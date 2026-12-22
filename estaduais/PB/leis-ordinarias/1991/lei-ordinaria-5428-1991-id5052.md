@@ -13,33 +13,35 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.428, de 16 de julho de 1991
 
-lit GOVERNO DA PARA ÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5.428 , de 16 de julho de 1991
+GOVERNO DA PARAÍBA
 
-Conce de o título de cidad ã paraib ana a Madre Carol ina.
+LEI NO 5.428 , de 16 de julho de 1991
 
-O GOVE RNAD OR DO ESTAD O DA PARA ÍBA: Faço saber que o Poder Legislativo decreta e eu sancio no a seguin te Lei:
+Concede o título de cidadã paraibana a Madre Carolina.
 
-Art. lQ - t conce dido o título de cidadã paraib ana a Irmã Maria Carol ina Schwa rz.
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 2Q - Esta Lei entra em vigor na data de sua public ação.
+**Art. 1º** - É concedido o título de cidadã paraibana a Irmã Maria Carolina Schwarz.
 
-Art. 3Q - Revog am-se as dispo sições em contr ário.
+**Art. 2º** - Esta Lei entra em vigor na data sua publicação.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pesso a,16 de julho de 1991; 103Q da Procla mação da Repúb lica.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-/~~ t~ALDO CU A LIMA GOVERNADOR
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 16 de julho de 1991; 1038 da Proclamação da República.
 
-Inaldo Rocha Leitão Secre tário da Justiç a
+RONALDO CUNHA LIMA
 
-José Soare s Nuto Secre tário das Finan ças
+Inaldo Rocha Leitão Secretário da Justiça
 
-Migue l Barre iro Neto Secre tário da Agric ultura , Irriga ção e Abast ecime nto
+José Soares Nuto Secretário das Finanças
 
-CAE/n vs
+Miguel Barreiro Neto secretário da Agricultura, Irrigação e Abastecimento
 
-,-----·+-----=== PU&UCADO NO D. 0PICI4L DFSTA DATA t. 41ü Jl .. 0 } 1 I It!i).\_ lNEtE CI vIL DO GOVUNADOJl
+CAE/nvs MALICADO NO D. OFICIAL
+
+DESTA DATA → 17 07/1991 GABINETE CIVIL DO GOVERNADOR
 
 -2-
 
@@ -55,10 +57,10 @@ Gleryston Holanda de Lucena Secretário Chefe do Gabinete Civil
 
 José Gomes Lima Irmão Secretário Chefe do Gabinete Militar
 
-Solon Henriques de Sá e Benevides Secretário da Administr ação
+solon Henriques de Sá e Benevides Secretário da Administração
 
-Fernando Rodrigues Catão Secretário do Planejame nto
+Fernando Rodrigues Catão Secretário do Planejamento
 
-Sônia Maria Germano de Figueired o Secretári a do Trabalho e Ação Social
+Sônia Maria Germano de Figueiredo Secretária do Trabalho e Ação Social
 
-João da Mata de Sousa Secretário da Indústria , Comércio, Turismo, Ciência e Tecnologi a
+João da Mata de Sousa Secretário da Indústria, Comércio, Turismo, Ciência e Tecnologia

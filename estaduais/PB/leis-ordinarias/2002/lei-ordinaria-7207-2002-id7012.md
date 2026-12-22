@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.207, de 23 de dezembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLlCAOO DIAfuO OFICIAL NESTA DATA em. .,.:O,f 1,/{z 1oe1
 
 LEI Nº 7 .207 , DE 23 DE DEZEMBRO DE 2002

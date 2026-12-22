@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.680, de 20 de abril de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que asta
 
 LEI foi publicada no DOE, ," Nesta Dat9/,\_'\_, . -. 'jj'l I; - .)- () " ,/ \_~"\.;, r , ,') (' .,-,·-1 ..,-::- r )0:1 Q\ W ~.l2...\_ ""G."',,,""n"i-cia-"EJ(&Cutiva de Registro de Alos e Legislação da Casa Civil do Governador ESTADO DA PARAiBA

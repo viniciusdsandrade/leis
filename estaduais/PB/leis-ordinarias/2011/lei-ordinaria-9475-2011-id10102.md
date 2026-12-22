@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.475, de 27 de outubro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi publicada no DOE, - CC L./ ~ Nesta ata,\_. ,L D' :~ \_\_ L,I..::.r )2) c.. ,,",\_<2l. Gerênr:la Exaçutiva de Registro de Atos e Legislação da Casa Civil do Governador

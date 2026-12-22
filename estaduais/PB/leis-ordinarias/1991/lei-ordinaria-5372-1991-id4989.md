@@ -13,30 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.372, de 24 de janeiro de 1991
 
-\* fl . ' . , ' GOVÊR NO DA PARAÍB A
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LFI N.0 5.372 , de 24 de janeiro de 19 91
+LEI N.º 5.372 . de 24 de janeiro de 1991
 
-Reconh ece de Utilida de Públic a a ASSOCIAÇÃO DOS MORADORES DO Z~ DE MOU RA, no Municí pio de Umbuz eiro-Pb , e dá outras provid ências .
+Reconhece de Utilidade Pública a ASSOCIAÇÃO DOS MORADORES DO ZÉ DE MOU RA, no Município de Umbuzeiro-pb, e dá outras providências.
 
-O GOVER NADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder L e g is 1ativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconh ecida de Utilida de Públic a a Associ ação dos Morado res do zé de Moura, com sede e fôro na Cidade de Umbuz eiro, neste Estado .
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Associação dos Moradores do Zé de Moura, com sede e fôro na Cidade de Umbuzeiro, neste Estado.
 
-Art. 2Q - Esta Lei entrar á em vigor na data de sua publica ção.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
 
-Art. 3Q - Revoga m-se as dispos ições em contrá rio.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes soa, 24 de janeiro de 1991; 1030 da Proclam ação da Repúbl ica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 24 de janeiro de 1991; 1038 da Proclamação da República.
 
-f 4 ! ----------
+TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
-TARC!S IO DE MIRANDA BURITY
+Artur Gonçalves Ribeiro Secretário da Justiça
 
-i--; )\_ GOVERNADOR
-
-Artur Gonçal ves Ribeiro Secret ário da Justiça
-
-/nvs
-
-fll
+/nvs 25 01 1991

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.935, de 04 de janeiro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 111.JBLICADO NO ÓIARlO OFICllll. NESTA DJ!TA EM:\_,!?..2-1,,ºJ.,,,j \_,(2,JÍ- Casa Civfl do Governador ESTADO DA PARAÍBA
 
 LEI N" 1. 935 ,DE 04 DE JANEIRO DE2006

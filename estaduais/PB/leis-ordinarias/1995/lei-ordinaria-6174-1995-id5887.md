@@ -13,24 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.174, de 11 de dezembro de 1995
 
-GJlado da Paraíba Assembléia Legislativa LaJa de Cpilácio PeJtJoa LeJ\_ nQ 6.174, de li de dezembltO de 1995.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Vã nova denominru;ão ao MwilcÃp.i.o de Rw.1t0 1Le.cem-de..6menbll.ado do MwLidpi.o de Ja.caJtaÍÍ, ü..ta.do da PaJL.alba.
+Estado da Paraiba
 
-O PRESIVEl./TE VA ASSEMBLrIA LEGISLATIVA VO ESTAVO VA PARAfBA, 6az ~abe~ qtte a A.Memb.t'va Legú.t'w.va ap1tovou e eu, 6u.t'Vtado no Pa!tág1ta60 7Q do 4.itt. 65 da Ca111.>titu.Jciio ff,tadua.t', P!tomu.t'go a 1.>egu.Jn,te LeJ:
+Assembléia Legislativa
 
-M.t. 1Q - O Mun,i\_cJpi\_o do Re:tiJto, dumemb!tado 1tecel'Ltemel'Lte do Municlµio de Jaca1taü', fte1.>te F1.>tado, paMa a l.>e!t denom/nado de Mun,i.cJpi\_o de PFVRO RtGIS, eom 1.>ede do mumo nome.
+Casa de Epitácio Pessoa
 
-M.t. 2Q - F1.> ta Lei el'Lt!ta em v/go!t na data de <1ua pubV-caciio.
+Lei. nº 6.174, de 11 de dezembro de 1995.
 
-M.t. 3Q - Revogam-<\ e iu dúpo<1J\_çÕe1.> em co~o.
+Dá nova denominação ao Município de Retiro recém-desmenbrado do Municipio de Jacaraù, Estado da Paraiba.
 
-P~o da A4<1emblv11 LegJ,r,lat.i\_va\_ do F-i..ta.do da Pall.alba, em João Pu<1oa, 11 de dezembllo de 1995.
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAIBA, faz saber que a Assembleia Legislativa aprovou e eu, fulcrado no Parágrafo 7o do Art. 65 da Constituição Estadual, Promulgo a seguinte Lei:
 
-V \
+**Art. 1º** - 0 Município do Retiro, desmembrado recentemente do Municipio de Jacaraù, neste Estado, passa a ser denominado de Municipio de PEDRO REGIS, com sede do mesmo nome.
 
-\
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-" 1IJttet11l.o Uiári.o Ofiiclal DCSTA DATI\
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-. ,(!~~yi1 ~~
+Paço da Assembléia Legislativa do Estado da Paraiba, em João Pessoa, 11 de dezembro de 1995.
+
+Pabacado Diério Oficial
+
+DESTA DATA
+
+16. 120rm255

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.565, de 05 de novembro de 1997
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N.0 6. 565 \* ESTADO DA. PA.BA.ÓIA.
 
 , DE 05 DE NOVEMBRO DE 1997

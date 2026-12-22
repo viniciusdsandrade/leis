@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.999, de 27 de abril de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO OIt.RIO OFICIAL NESTA OAIA ... .:. ~i:> I "'d"{f .Gov v..Q,-- 1:.,..... 0.6.- ... .'.ernad or Casa CIvil o
 
 ESTADO DA PARAÍ.BA

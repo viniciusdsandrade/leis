@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.682, de 19 de novembro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 P\JBUCADO tlO DIÁRIO OFICIAL NESTA DATA~ } em.n,\_\_.u\_ 1.J!jL.
 
 LEI N" 7. 682 \* ESTADO DA PARAÍBA

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 48, de 24 de abril de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAÍBA
 
 LEI COMPLEMENTAR Nº 48 , DE 24 ABRIL DE 2003

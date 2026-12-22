@@ -13,146 +13,148 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.359, de 16 de janeiro de 1991
 
-GOV ÊRN O DA PARAIBA
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
+GOVÊRNO DA PARAIBA
 
 LEI N. 0 5. 359 , de 16 de jane iro de 19 91
 
-Disp õe sobr e o Cons elho Esta dual de Defe sa dos Dire itos da Cria nça e do Adolesc ente , e dá outr as prov idên cias .
+Dispõe sobre o Conselho Estadual de Defesa dos Direitos da Criança e do Adolescente, e dá outras providências.
 
-O GOV ERN ADO R DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-Art. lO - O Cons elho Esta dual de Defe sa dos Dire itos da Cria nça e do Ado lesce nte - CEDCA, se con stitu i, nos term os do
+Art. lO - O Conselho Estadual de Defesa dos Direitos da Criança e do Adolescente - CEDCA, se con stitui, nos termos do art. 248 da cons titui ção do Esta do da Para íba, no órgão normativo, deliberativo, controlador e fiscalizador das ações e políticas de atendimento à infância e à adolescência.
 
-art. 248 da cons titui ção do Esta do da Para íba, no órgã o norm ativo , deli bera tivo , cont rola dor e fisc aliz ado r das açõe s e polí tica s de aten dime nto à infâ ncia e à adol escê ncia .
+Art. 2Q - O Conselho deverá assegurar o cumprimento dos dispositivos do Estatuto da Criança e do Adolescente.
 
-Art. 2Q - O Cons elho deve rá asse gura r o cump rime nto dos disp osit ivos do Esta tuto da Cria nça e do Ado lesc ente .
+**Art. 30** - Ao Conselho Estadual de Defesa dos Direitos da Criança e do Adolescente compete:
 
-**Art. 30** - Ao Cons elho Esta dual de Defe sa dos Dire itos da Cria nça e do Ado lesce nte com pete:
+I - formular a política estadual de atendime nto, promoção e defesa dos direitos da criança e do adolescente, de conformidade com os preceitos estabelecidos na Con stituição Federal, na Carta Estadual e no Estatuto da Criança e do Adolescente;
 
-I - form ular a polí tica esta dual de aten dime nto, pro- moçã o e defe sa dos dire itos da cria nça e do adol esce nte, de conf or- mida de com os prec eito s esta bele cido s na Con stitu ição Fede ral, na Cart a Esta dual e no Esta tuto da Cria nça e do Ado lesc ente ;
-
-II - exer cer a coor dena ção, cont role e fisc aliz ação dess a polí tica ;
+II - exer cer a coor dena ção, cont role e fisc aliz ação dessa política;
 
 /nvs
 
 D. OFICIAL -. IC A D O NOD A T A DF~'>TA
 
-t .a \_ /f .
+t.a\_/f .
 
-.. PI -~-·-1 1'-1!\_ .
+.. PI-~-·-1 1'-1!\_.
 
 -2- pla
 
-III - elab orar a prop osta orça men tária para da cria nça e do nos e prog rama s de aten dime nto dos dire itos adol esce nte;
+III - elaborar a proposta orçamentária para da criança e do nos e programas de atendimento dos direitos adolescente;
 
 das
 
-IV - expe dir reso luçõ es norm ativa s acer ca elas cons tant es maté rias de sua com petê ncia , sobr etud o daqu 248, da Cons - dos inci sos I, II e III do pará graf o lQ, art. titu ição Esta dual ;
+IV - expedir resoluções normativas acerca elas constantes matérias de sua competência, sobretudo daqu 248, da Consdos incisos I, II e III do parágrafo lQ, art. tituição Estadual;
 
-V - man ter inter cãm bio com enti dade s públ icas ang eira s que ou priv adas , naci onai s, inte rnac iona is ou estr da cria nça e do atuem na prom oção e na defe sa dos dire itos adol esce nte;
+V - manter intercãmbio com entidades públicas angeiras que ou privadas, nacionais, internacionais ou estr da criança e do atuem na promoção e na defesa dos direitos adolescente;
 
 se-
 
-VI - prom over e ince ntiv ar a real izaç ão de de cons cien tiza - min ário s, deba tes e camp anha s prom ocio nais com petê ncia ; ção sobr e os assu ntos afet os a sua área de
+VI - promover e incentivar a realização de de conscientizaminários, debates e campanhas promocionais competência; ção sobre os assuntos afetos a sua área de
 
 Po-
 
-VII - man ter perm anen te ente ndim ento com os enca minh ar su- dere s Exec utiv o, Leg islat ivo e Judi ciár io e m a cria nça e o gest ões para elab oraç ão de leis que bene ficie adol esce nte no ãmb ito do Esta do;
+VII - manter permanente entendimento com os encaminhar suderes Executivo, Legislativo e Judiciário e m a criança e o gestões para elaboração de leis que beneficie adol esce nte no ãmb ito do Esta do;
 
-sobr e
+sobre
 
-VIII - rece ber, apre ciar e pron unci ar-s e omis são, excl u- denú ncia s e toda s as form as de negl igên cia, opre ssão de que dênc ia, expl oraç ão, viol ênci a, crue ldad e e forem vítim as as cria nças e o adol esce nte;
+VIII - receber, apreciar e pronunciar-se omissão, excludenúncias e todas as formas de negligência, opressão de que dência, exploração, violência, crueldade e forem vítimas as crianças e o adolescente;
 
 s
 
-IX - esta bele cer crit ério s sobr e os requ isito do ao ingr es- técn icos e prof issio nais a serem exig idos quan enti dade s e so, perm anên cia e colo caçã o de serv idor es nas nte, resp eita da órgã os de aten dime nto à cria nça e ao adol esce cont emp lada na a desc entr aliz ação polí tico -adm inis trati va nal dess es ser Con stitu ição Fede ral e a atua liza ção prof issio vido res;
+IX - estabelecer critérios sobre os requisito do ao ingrestécnicos e profissionais a serem exigidos quan entidades e so, permanência e colocação de servidores nas nte, respeitada órgãos de atendimento à criança e ao adolesce contemplada na a desc entr aliz ação polí tico -adm inis trati va nal desses ser Constituição Federal e a atualização profissio vidores;
 
 l
 
-X - cada stra r as enti dade s da soci edad e civi tivo a prom o- e os mov imen tos popu lares que tenh am por obje cria nça e do ção, o aten dime nto, a defe sa dos dire itos da há mais de um adol esce nte e que este jam em func iona men to ano;
+X - cadastrar as entidades da sociedade civi tivo a promoe os movimentos populares que tenham por obje criança e do ção, o atendimento, a defesa dos direitos da há mais de um adolescente e que estejam em funcionamento ano;
 
 n-
 
-XI - apoi ar, no camp o de sua atua ção, o dese aspe ctos sóci o- volv imen to de pesq uisa s que dêem ênfa se aos psic o-pe dagó gico s e de aten dime nto.
+XI - apoiar, no campo de sua atuação, o dese aspectos sóciovolvimento de pesquisas que dêem ênfase aos psico-pedagógicos e de atendimento.
 
 -3-
 
-Art. 4Q - Fica assegu rado o livre acesso a órgãos govern amenta is e não govern amenta is, dos membro s do Conselh o ou de qualqu er pessoa por ele devidam ente creden - ciada, com o fim de inspec ionar delega cias, presíd ios, entidades de interaç ão, entidad es de abrigo e demais estabe lecimentos onde possam encont rar-se crianç as e adoles centes .
+Art. 4Q - Fica assegurado o livre acesso a órgãos govern amenta is e não govern amenta is, dos membro s do Conselh o ou de qualqu er pessoa por ele devidam ente creden - ciada, com o fim de inspecionar delegacias, presídios, entidades de interação, entidades de abrigo e demais estabelecimentos onde possam encontrar-se crianças e adolescentes.
 
-Art. SQ - Serão colocad os à dispos ição do Co~ selho os servido res público s necess ários ao seu funcion amento.
+Art. SQ - Serão colocados à disposição do Co~ selho os servidores públicos necessários ao seu funcionamento.
 
-Art. 6Q - As resoluç ões do Consel ho só terão validad e quando aprova das pela maiori a absolu ta de seus membros e publica das no D.iário Oficia l do Estado .
+Art. 6Q - As resoluções do Conselho só terão validade quando aprovadas pela maioria absoluta de seus membros e publicadas no D.iário Oficial do Estado.
 
-Art. 7Q - O Consel ho será compos to por 14 (quator ze) membro s com mandat o bienal , admitin do-se a recondução por igual período e será presid ido por um membro eleito entre os consel heiros .
+Art. 7Q - O Consel ho será compos to por 14 (quatorze) membros com mandato bienal, admitindo-se a recondução por igual período e será presidido por um membro eleito entre os conselheiros.
 
-§ lQ - A compos ição de Consel ho, guarda da a paridad e entre os repres entant es govern amenta is e nao gover- nament ais, deverá obedec er:
+§ lQ - A composição de Conselho, guardada a paridade entre os representantes governamentais e nao governamentais, deverá obedecer:
 
-I - a represe ntação de 7 (sete) membro s e 7 (sete) suplen tes designa dos por órgãos ou entidad es oficiais, com partici pação efetiva nas polític as sociai s, cabend o ao govern o do Estado escolh er 4 (quatro ) membro s e seus respectivo s suplen tes e ao Tribun al de Justiç a, a Procur adoria Geral da Justiça e a Procur adoria Geral da Defens oria Pública indica r o seu represe ntante e o suplen te respec tivo;
+I - a representação de 7 (sete) membros e 7 (sete) suplentes designados por órgãos ou entidades oficiais, com participação efetiva nas políticas sociais, cabendo ao governo do Estado escolher 4 (quatro) membros e seus respectivos suplentes e ao Tribunal de Justiça, a Procuradoria Geral da Justiça e a Procuradoria Geral da Defensoria Pública indica r o seu represe ntante e o suplen te respec tivo;
 
-II - a represe ntação de 7 (sete) membro s e seus respec tivos suplen tes, eleito s por entidad es da sociedade civil e movime ntos popula res cadastr ados no Consel ho, que tenham por finalid ade estatu tária o atendim ento, promoçao e defesa da crianç a e do adoles cente, cabend o a OAB a in dicação de um desses repres entant es e seu respec tivo suplen - te;
+II - a representação de 7 (sete) membros e seus respectivos suplentes, eleitos por entidades da sociedade civil e movimentos populares cadastrados no Conselho, que tenham por finalidade estatutária o atendimento, promoçao e defesa da criança e do adolescente, cabendo a OAB a in dicação de um desses representantes e seu respectivo suplente;
 
-III - os atos de nomeaç ão dos repres entant es do Conselh o editado s pelo Govern ador e publica dos no Diário Oficial do Estado , até 5 (cinco) dias após sua assina tura;
+III - os atos de nomeação dos representantes do Conselho editados pelo Governador e publicados no Diário Oficial do Estado, até 5 (cinco) dias após sua assinatura;
 
 -4-
 
-IV - a partic ipaçã o no Conse lho não poderá ser, a qualq uer título , remun erada e será reconh ecida como função públic a releva nte, sendo seu exerc ício prior itário , em conso nãncia com o art. 227 da Const ituiçã o Feder al.
+IV - a participação no Conselho não poderá ser, a qualquer título, remunerada e será reconhecida como função pública relevante, sendo seu exercício prioritário, em consonãncia com o art. 227 da Constituição Federal.
 
-2Q - Cada entida de da socied ade civil e ca- § da movim ento popul ar inscr ito na forma desta Lei, terá direito a 1 (um) voto na escolh a de seus repres entan tes e res- pectiv os suple ntes.
+2Q - Cada entidade da sociedade civil e ca- § da movimento popular inscrito na forma desta Lei, terá direito a 1 (um) voto na escolha de seus representantes e respectivos suplentes.
 
-§3Q - Serão consid erado s suplen tes das Entidades civis e movim entos popul ares, com exceçã o da OAB, os candid atos classi ficado s do 7Q ao 12Q lugar, na ordem de votação.
+§ 3Q - Serão considerados suplentes das Entidades civis e movimentos populares, com exceção da OAB, os candidatos classificados do 7Q ao 12Q lugar, na ordem de votação.
 
-4Q - No caso de renún cia, destit uição § ou morte de qualq uer Conse lheiro dos órgão s ou entida des gover - namen tais, bem como da OAB será convo cado o respe ctivo suplente .
+4Q - No caso de renún cia, destit uição § ou morte de qualq uer Conse lheiro dos órgão s ou entida des gover - namentais, bem como da OAB será convocado o respectivo suplente.
 
-SQ - No caso de renún cia, destit uição § ou morte de qualq uer Conse lheiro das demai s entida des não gove~ namen tais, será convo cado pela ordem o suplen te mais votado .
+SQ - No caso de renúncia, destituição § ou morte de qualquer Conselheiro das demais entidades não gove~ namen tais, será convo cado pela ordem o suplen te mais votado .
 
-§ 6Q - Por decisã o do coleg iado, a desti tuição de qualq uer Conse lheiro poderá ocorr er por infrin gênci a de dispo sitivo s legais e/ou regim entais , bem como, por soli- citaçã o expre ssa de mais de 50% (cinqu enta por cento) das entida des cadas tradas na forma da presen te Lei.
+§ 6Q - Por decisão do colegiado, a destituição de qualquer Conselheiro poderá ocorrer por infringênci a de dispositivos legais e/ou regimentais, bem como, por solicitação expressa de mais de 50% (cinquenta por cento) das entidades cadastradas na forma da presente Lei.
 
-Art. 8Q - O Conse lho deverá exerc er rigoro sa fiscal izaçã o sobre a aplica ção dos recurs os de que trata o
+Art. 8Q - O Conselho deverá exercer rigorosa fiscalização sobre a aplicação dos recursos de que trata o
 
-art. 248 da Const ituiçã o Estad ual, bem como, sobre todos os outros que lhe forem destin ados a zelar pela efetiv a obser - vância das diretr izes estabe lecida s no sobre dito dispo sitivo const itucio nal.
+art. 248 da Constituição Estadual, bem como, sobre todos os outros que lhe forem destinados a zelar pela efetiva obser - vância das diretrizes estabelecidas no sobredito dispositivo constitucional.
 
-Art. 9Q - Os recurs os financ eiros destin ados pelos podere s públic os, pelos contr ibuin tes do impos to de renda ou, quaisq uer outros meios legalm ente permi tidos, cons tituir ão o Fundo para Infân cia e Adole scênci a (FIA), que sera admin istrad o pelo Conse lho nos termos da Lei nQ 8.069 , de 13 de julho de 1990, que dispõe sobre o estatu to da Crianç a
+Art. 9Q - Os recursos financeiros destinados pelos poderes públicos, pelos contribuintes do imposto de renda ou, quaisquer outros meios legalmente permitidos, cons tituirão o Fundo para Infância e Adolescência (FIA), que sera administrado pelo Conselho nos termos da Lei nQ 8.069, de 13 de julho de 1990, que dispõe sobre o estatuto da Criança
 
-~ e do Adole scente .
+~ e do Adolescente.
 
 -5-
 
-**Art. 10** - ~ da comp etênc ia do Cons elho a dis- tribu ição dos recu rsos, bene fício s e doaç ões as entid ades cada strad as na forma da pres ente Lei.
+**Art. 10** - ~ da competência do Conselho a distribuição dos recursos, benefícios e doações as entidades cadastradas na forma da presente Lei.
 
-**Art. 11** - O Cons elho pres tará cont as, obrig a- toria ment e ao Trib unal de Cont as do Estad o.
+**Art. 11** - O Conselho prestará contas, obrigatoriamente ao Tribunal de Contas do Estado.
 
-**Art. 12** - O Cons elho Esta dual de Defe sa dos Dire itos da Crian ça e do Adol escen te terá a segu inte estru - tura :
+**Art. 12** - O Conselho Estadual de Defesa dos Direitos da Criança e do Adolescente terá a segu inte estrutura:
 
-I - Pres iden te
+I - Presidente
 
-II - Vice -Pres iden te
+II - Vice-Presidente
 
-III - Secr etári a Exec utiva
+III - Secretária Executiva
 
-IV - Câma ras Seto riais
+IV - Câmaras Setoriais
 
-V - Cons elho Deli bera tivo
+V - Conselho Deliberativo
 
-**Art. 13** - As norm as de funci onam ento do Conselho serão estab elec idas em seu Regim ento Inter no, aprov ado pelo s Cons elhei ros, 30 (trin ta) dias após o encam inham ento do ante -pro jeto às entid ades cada strad as, para que essa s a- prese ntem suas suge stões e final men te, será homo logad o por Decr eto Gove rnam ental .
+**Art. 13** - As normas de funcionamento do Conselho serão estabelecidas em seu Regimento Inter no, aprovado pelos Conselheiros, 30 (trinta) dias após o encaminhamento do ante-projeto às entidades cadastradas, para que essas apresentem suas sugestões e finalmente, será homo logado por
 
-**Art. 14** - O Cons elho Esta dual de Defe sa dos Dire itos da Crian ça e do Adol escen te vinc ula-s e ao Gabi nete Civi l do Gove rnado r.
+Decreto Governamental.
 
-**Art. 15** - Para asse gura r o pleno funci onam ento do Cons elho adot ar-se -ão as segu intes prov idên cias:
+**Art. 14** - O Conselho Estadual de Defesa dos Direitos da Criança e do Adolescente vincula-se ao Gabinete Civil do Governador.
 
-I - nos 5 (cinc o) prim eiros dias , a part ir da vigê ncia da pres ente Lei o Pode r Exec utivo desig nará um Grupo de Trab alho que, em cons onân cia com o disp osto no para - grafo 2Q do art. 248, da Cons titui ção Esta dual , terá o prazo de 55 (cinq uent a e cinco ) dias para ultim ar as prov idên cias nece ssári as a dota r o Cons elho da infra -estr utur a básic a a sua insta laçã o e funci onam ento;
+**Art. 15** - Para assegurar o pleno funcionamento do Conselho adotar-se-ão as seguintes providên cias:
 
-II - no prazo estab elec ido no incis o ante rior as entid ades da socie dade civi l e dos movi ment os popu lares que atend am aos requ isito s desta Lei indic arão seus repr e- senta ntes e resp ectiv os supl ente s, esco lhido s em assem bléia dess as entid ades .
+I - nos 5 (cinco) primeiros dias, a partir da vigência da presente Lei o Poder Executivo desig nará um Grupo de Trabalho que, em consonância com o disposto no paragrafo 2Q do art. 248, da Constituição Estadual, terá o prazo de 55 (cinquenta e cinco) dias para ultimar as providências necessárias a dotar o Conselho da infra-estrutur a básica a sua instalação e funcionamento;
 
--6- § lQ - O Grupo de Traba lho de que trata este artigo , será compo sto de forma paritá ria por duas entida des govern ament ais e duas não gover namen tais, compr ometid as com a promo ção e defesa da crianç a e do adole scente .
+II - no prazo estabelecido no inciso anterior as entid ades da socie dade civi l e dos movi ment os populares que atendam aos requisitos desta Lei indicarão seus representantes e respectivos suplentes, escolhidos em assembléia dessas entidades.
 
-§ 2Q - No sexagé simo dia, a parti r da vigên - eia da presen te Lei, o Conse lho deverá ser instal ado, elegendo , na sessão inaug ural, o Presid ente e o Vice- Presid ente.
+-6- § lQ - O Grupo de Trabalho de que trata este artigo, será composto de forma paritária por duas entidades governamentais e duas não governamentais, comprometidas com a promo ção e defesa da crianç a e do adole scente .
 
-**Art. 16** - Para ocorr er com as despe sas decor - rentes da aplica ção desta Lei, fica o Poder Execu tivo autorizado a abrir no corren te exerc ício, um crédit o espec ial no valor de até Cr$ 2.000. 000,00 (dois milhõ es de cruze iros) alocado ao orçam ento do Gabin ete Civil do Gover nador.
+§ 2Q - No sexagé simo dia, a parti r da vigên - eia da presen te Lei, o Conse lho deverá ser instal ado, elegendo, na sessão inaugural, o Presidente e o Vice-Presidente.
 
-**Art. 17** - Esta Lei entrar á em vigor na data de sua public ação, revoga das as dispo sições em contr ário.
+**Art. 16** - Para ocorrer com as despesas decorrentes da aplicação desta Lei, fica o Poder Executivo autorizado a abrir no corrente exercício, um crédito especial no valor de até Cr$ 2.000.000,00 (dois milhões de cruzeiros) alocado ao orçamento do Gabinete Civil do Governador.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pesso a, 16 de janeir o de 1991; 103Q da Procla ma- ção da Repúb lica.
+**Art. 17** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-r; ~ rJ\_,,, <..\_ (.\_\_ TARC! SIO DE MIRANDA BURITY GOVERNADOR
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 16 de janeiro de 1991; 103Q da Proclamação da República.
 
-Anton io Carlo s Escor e! de Almei da SECRETARIO CHEFE DO GABINETE CIVIL
+r;~ rJ\_,,, <..\_ (.\_\_ TARC!SIO DE MIRANDA BURITY GOVERNADOR
+
+Antonio Carlos Escore! de Almeida SECRETARIO CHEFE DO GABINETE CIVIL

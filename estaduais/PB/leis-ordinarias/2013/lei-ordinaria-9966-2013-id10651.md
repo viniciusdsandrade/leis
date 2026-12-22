@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.966, de 20 de fevereiro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9.966 ,DE 20 DE fevereiro DE 2013. A lJTORIA: PODER JUDICIÁRIO
 
 Altera dispositivos da Lei Estadual nO 9.316. de 29 de dezembro de 2011, e revoga a Lei Estadual nO 9.872, de 14 de agosto de 20l2.

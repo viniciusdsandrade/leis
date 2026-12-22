@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.041, de 26 de junho de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 pUBLICADO NO mARIO OFICIAL NESTA DATA /'lI!
 
 EM: :; e ()g I 1f.i!.L- Cala Civil do Governador

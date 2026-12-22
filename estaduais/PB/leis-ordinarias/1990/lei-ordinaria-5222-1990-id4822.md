@@ -13,26 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.222, de 17 de janeiro de 1990
 
-GOVÊRN O DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5.222 , de 17 de janeiro de 1990
+LEI N.° 5.222 de 17 de janeiro de 1990
 
-Reconhec e de Utilidad e Pública a Associação Comunit ária Caio Correia de Araújo, e dá outras providê ncias.
+Reconhece de Utilidade Pública a Associação Comunitária Caio Correia de Araújo, e dá outras providências.
 
-O GOVERN ADOR DO ESTADO DA PARAÍBA : Faço saber que o Poder Legislativo decreta e eu s:inc10110 a seguinte 1 ei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhe cida de Utilidad e Pública a As·- sociação Cor.mni tária Caio Correia de Araújo, estabele cida em Juripira! .l. ga - Pb.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Associação Comunitária Caio Correia de Araújo, estabelecida em Juripiran ga - Pb.
 
-**Art. 29** - A Associaç ão Comunit ária Caio Correia de Araújo tem os seus estatuto s devidam ente registra dos no Cartório de Re gistro Civil de pessoas jurídica s na forma da Lei.
+**Art. 2º** - A Associação Comunitária Caio Correia de Araújo tem os seus estatutos devidamente registrados no Cartório de Re gistro Civil de pessoas jurídicas na forma da Lei.
 
-**Art. 39** -· Esta Lei entrará em vigor na data de sua publicação , revogada s as disposiç ões em contrár io.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de janeiro de 1990; 1029 da Proclama ção da Repúbli ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de janeiro de 1990; 1028 da Proclamação da República.
 
--5 ------ - ~ j\_\_\_.. (- TARCfSIO DE MIRANDA BURITY GOVERNADOR
+TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
-José Morais de Souto Secretá rio da Justiça
+José Morais de Souto Secretário da Justiça
 
-/nvs
+/nvs PUBLICADO NO D. OFICIAL
 
-JVmlCADO NO D. ORCIAL DESTA DATA !a ,;//;\_Oi\_ / 19~ VERNADOR
+DESTA DATA Era 2//\_ 0/ / 1970 GABINETE CIVIL DO GOVERNADOR

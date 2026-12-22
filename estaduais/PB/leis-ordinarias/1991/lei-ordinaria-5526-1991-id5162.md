@@ -13,31 +13,33 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.526, de 26 de dezembro de 1991
 
-GOVÊ RNO DA PARAÍBA
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-, de 26 de dezem bro de 19 91
+GOVÊRNO DA PARAÍBA
+
+, de 26 de dezembro de 19 91
 
 LEI N.0 5.526
 
-Recon hece de Utili dade Públi ca o Sin- dicat o dos Cabe leire iros, Barb eiros , Mani cures , Este ticis tas e Maqu iadore s do Estad o da Paraí ba, e dá outra s providên cias.
+Reconhece de Utilidade Pública o Sindicato dos Cabeleireiros, Barbeiros, Manicures, Esteticistas e Maquiadores do Estado da Paraíba, e dá outras providências.
 
-O GOVE RNAD OR DO ESTA DO DA PARAÍBA: Faço saber que o Pode r Legis lativo decreta e eu sanc10no a seguinte Lei :
+O GOVE RNAD OR DO ESTA DO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei :
 
-**Art. 10** - Fica recon hecid a de Utili dade Públi ca o tiéis tas e Ma Sindi cato dos Cabe leire iros, Barb eiros , Mani cures , Este foro na cidad e quiad ores do Estad o da Paraí ba - ECABAMEM, com sede e de João Pesso a-Pb.
+**Art. 10** - Fica reconhecida de Utilidade Pública o tiéistas e Ma Sindicato dos Cabeleireiros, Barbeiros, Manicures, Este foro na cidade quiadores do Estado da Paraíba - ECABAMEM, com sede e de João Pessoa-Pb.
 
-**Art. 20** - Revog am-se as dispo siçõe s em contr ário.
+**Art. 20** - Revogam-se as disposições em contrário.
 
-**Art. 30** - Esta Lei entra rá em vigor na data de sua
+**Art. 30** - Esta Lei entrará em vigor na data de sua
 
-publi cação .
+publicação.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes soa,2 6 de dezem bro de 1991; 1030 da Procl amaç ão da Repú blica .
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes soa,26 de dezembro de 1991; 1030 da Proclamação da República.
 
 GOVERNADOR
 
-Inald o Rocha Leitã o Secre tário da Cidad ania e Justi ça
+Inaldo Rocha Leitão Secretário da Cidadania e Justiça
 
-CAE/n vs
+CAE/nvs
 
 ·· ·· ·-.. ,,\{\_r: - -, - -~
 

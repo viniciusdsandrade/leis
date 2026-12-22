@@ -13,28 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.577, de 19 de maio de 1992
 
-GOVÊ RNO DA PARAIBA
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
+GOVÊRNO DA PARAIBA
 
 LEI N. 0 5 .577 , de 19 de maio de 19 92
 
-Recon hece de Utili dade Públi ca a ASSOCIAÇÃO COMUNITÃRIA EDUCATIVA DOS AMIGOS DE MIGUEL DE OLIVE IRA CAVALCANTI DE JURIPIRANGA - ACEMOCJ e dá outra s provi dênci as.
+Reconhece de Utilidade Pública a ASSOCIAÇÃO COMUNITÃRIA EDUCATIVA DOS AMIGOS DE MIGUEL DE OLIVEIRA CAVALCANTI DE JURIPIRANGA - ACEMOCJ e dá outra s providências.
 
-O GOVE RNAD OR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - Fica recon hecid a de utilid ade públi ca a Associa ção Comu nitári a Educ ativa dos Amigo s de Migu el de Olive ira Cavalca nti de Jurip irang a - ACEMOCJ, com sede no muni cípio de Jurip i- ranga e foro na Coma rca de Itaba iana, deste Estad o.
+Art. lQ - Fica reconhecida de utilidade pública a Associação Comunitária Educativa dos Amigos de Miguel de Oliveira Cavalcanti de Juripiranga - ACEMOCJ, com sede no município de Juripiranga e foro na Comarca de Itabaiana, deste Estado.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publica ção.
+Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revog am-se as dispo siçõe s em contr ário.
+Art. 3Q - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de maio de 1992; 104Q da Procl amaç ão da Repú blica .
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de maio de 1992; 104Q da Proclamação da República.
 
 GOVERNADOR
 
-Inald o Rocha Leitã o Secre tário da Cidad ania e Justi ça
+Inaldo Rocha Leitão Secretário da Cidadania e Justiça
 
-CAE/n vs
+CAE/nvs
 
-N O D. OFICIA D.ESTA DATA L 1 a \_ lj )J tJ5 1 19 'i2
+NO D. OFICIA D.ESTA DATA L 1a\_lj)J tJ5 1 19 'i2
 
 '--")

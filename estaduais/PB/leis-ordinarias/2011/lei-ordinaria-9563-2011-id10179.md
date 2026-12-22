@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.563, de 06 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico. para os devidos fins, que est8
 
 LEI foi publicado::l no DOE, Nesta Data. • l'/~ LQ\_\_ ,b~. Q.1.1 O];)2' (, / \_\_\_ I< l&1C\ \0 (2\ ~ ~\_ Gerência Executiva de Registro de Atos e LeglstaçAO da Casa Civil do Governador

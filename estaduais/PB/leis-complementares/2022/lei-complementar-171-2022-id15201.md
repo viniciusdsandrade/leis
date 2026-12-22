@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 171, de 05 de abril de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEICOMPLENTARNº iti DE 05 DE ABf\tl- DE 2022. AUTORIA: TRIBUNAL DE JUSTIÇA DA PARAÍBA
 
 Altera a redação do parágrafo único do art. 329 da Lei Complementar nº 96, de 03 de dezembro de 2010.

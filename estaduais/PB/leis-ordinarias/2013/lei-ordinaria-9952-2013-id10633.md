@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.952, de 11 de janeiro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Cortifico, p<lra os devidos rin:; , que esta L E I foi pu!:l icada no O O E,
 
 Ner.ltO~ {1l. fi:!:.L ;}~q --1L.3JLÇ6\_\_L\_ . .". ~.-:. y ~\_S'" G~rcn{'.i~ E::({~i..: ll tiv;; de RI!g lstr ; ~>! ;~: .•.• e L'z g i!i la çã~l t! ~ G:l'Sd Ci'J il do G(lV (!H! ;~ ~i l ; ;

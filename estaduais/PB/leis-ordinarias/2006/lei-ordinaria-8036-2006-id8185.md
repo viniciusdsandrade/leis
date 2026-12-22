@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.036, de 19 de junho de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAÍBA
 
 LEI Nº a.036 ,DE 19 DE JUNHO DE2006

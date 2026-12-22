@@ -13,26 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.656, de 25 de setembro de 1992
 
-li GOVERNO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 s . 6 s6 , de 2s de setembro de 19 92
+LEI N.° 5.656 , de 25 de setembro de 1992
 
-Reconhece de Utilidade Pública o Sindica to dos Trabalhad ores Rurais de Ma manguape - Pb.
+Reconhece de Utilidade Pública o Sindicato dos Trabalhadores Rurais de Ma manguape - pb.
 
-O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10nn a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica reconhecid a de Utilidade Pública o Sindicato dos Trabalhad ores Rurais de Mamanguap e, situado a Rua Duque de Caxias nQ 49, Centro, Mamanguap e - Pb., com foro e sede na cidade do mesmo nome.
+**Art. 1º** - Fica reconhecida de Utilidade Pública o Sindicato dos Trabalhadores Rurais de Mamanguape, situado à Rua Duque de Caxias ne 49, Centro, Mamanguape - Pb., com foro e sede na cidade do mesmo nome.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua publicaçã o.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
 
-Art. JQ - Revogadas as disposiçõ es em contrário .
+**Art. 3º** - Revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 25 de setembro de 19921 104Q da Proclamaç ão da República.
+|  | PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em | João |
+|---|---|---|
+| Pessoa, 25 de setembro | de 1992; 1048 da Proclamação da | Repúbli- |
 
-(;J\_:.,z.\_.. CÍCERO LUCENA GOVERNADOR, EM
+ca.
+
+CÍCERO LUCENA GOVERNADOR, EM
 
 Inaldo Rocha Leitão Secretário da Justiça, Cidadania e Meio Ambiente
 
-CAE/nvs
+CAE/ nvs MELICADO NO D OFICIAL
 
-.·· .. .. J:C\DO NO D.~ J)I .,TA DAT~ • · · . . .\_~, .. ~,Y I U.~·-=---
+DESTA DATA 119%
+
+MAINETE CIViL DO EOVERNADO

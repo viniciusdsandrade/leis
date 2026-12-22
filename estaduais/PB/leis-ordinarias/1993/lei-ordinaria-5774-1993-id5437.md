@@ -13,26 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.774, de 12 de julho de 1993
 
-lt GOVERNO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEIN. 0 5.774 , de 12 de julho de 19 93
+GOVERNO DA PARAÍBA
 
-Reconhece de Utilidade Pública e dá outras providênc ias.
+| LEI N.° | 5.774 | , de 12 de | julho | de 1993 |
+|---|---|---|---|---|
+|  |  |  |  | Reconhece de Utilidade Pública e dá |
 
-O GOVEHNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+outras providências.
 
-**Art. 10** - Fica reconhecid a de utilidade pública a Associaçã o Comunitár ia do Canteiro da PLANCOL - ASCOPLAN, com sede e foro na cidade de João Pessoa, Estado da Paraíba.
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicaçã o.
+**Art. 1º** - Fica reconhecida de utilidade pública a Associação Comunitária do Canteiro da PLANCOL - ASCOPLAN, com sede e foro na cidade de João Pessoa, Estado da Paraíba.
 
-**Art. 30** - Revogam-s e as disposiçõ es em contrário .
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 12 de julho de 1993; 1050 da Proclamaç ão da República •
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-• LDO CUN GOVERNADOR'
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 12 de julho de 1993; 1058 da Proclamação da República.
+
+GOVERNADOR
 
 Carlos Marques Dunga Secretário da Justiça, Cidadania e Meio Ambiente
 
-CAE/nvs
+CAE/nvs PUBLICADO NO D. OFICIAL
 
-IAL O N O D. OFIC JIUtJ.lCAD
+DESTA DATA
+
+07/1993
+
+BAENETE LIVIL DO GOVERNADOR

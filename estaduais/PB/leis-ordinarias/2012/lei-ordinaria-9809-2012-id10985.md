@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.809, de 20 de junho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico. para os devidos fins. que asla
 
 LEI foi publicada no DOr.' I O f "):2. i f)p1CJ N061a D~~~.>~ \_\_.,\_ . \_..1 oL C')()'JOj ~(2L~!":{" Gerêocia Exc,cullva dfj Rogl slt u dI.! h ::;" E.,<ir,\DQ nA l'AK}\fOA Legisla~o d~ Cosa Civil do Go ... ernn dcv ASSF.MBUIA I.I!:CISLAllVA Clrlll dI! /:'pil6cJo Pa,spa

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.688, de 21 de dezembro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DlA.RIO OFICIAL
 
 Em .. ~ I k2\_ I df. GABINEIE...ClV.tL.00 GOVEfilJAO~

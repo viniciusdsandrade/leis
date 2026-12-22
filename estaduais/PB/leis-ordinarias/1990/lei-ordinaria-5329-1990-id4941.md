@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.329, de 19 de novembro de 1990
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~-cio "4 P.,.,M ,4rientbi•1a e.,1.lalioo e..a Jo ~plldcia fJes.o.
 
 LEI Ng 5.329 DE 19 DE NOVEMBRO DE 1990.

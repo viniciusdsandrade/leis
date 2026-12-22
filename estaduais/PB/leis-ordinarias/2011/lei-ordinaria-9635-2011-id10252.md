@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.635, de 27 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos lins, que esta
 
 LEI foi publicada no DOE, ... I,;.. L'J.' ~6 No.ta Dala, 2? I !:ZZ ..1JlL ( ;<';J cA d;\c., (Ã::: (1 .. Gerência Executiva de Registro de AIos e Leglstaçlo da Casa Civil do Governador

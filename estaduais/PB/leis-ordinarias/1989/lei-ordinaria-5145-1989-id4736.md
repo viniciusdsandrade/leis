@@ -13,31 +13,31 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.145, de 01 de junho de 1989
 
-GOV ÊRNO DA PARAIBA
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
+GOVÊRNO DA PARAIBA
 
 LEI N.º 5 .145 , de 01 de junho de 1989
 
-Autor iza o Chefe do Poder Execu tivo reali zar, garan tir, ou contr agara ntir opera ções de as-
+Autoriza o Chefe do Poder Executivo realizar, garan tir, ou contr agara ntir opera ções de as-
 
-sunçã o, confissão e compo sição de dívid as con trada s ou firma das em regim e de auto financi~ mente , por Empre sas Const rutor as Nacio nais junto ao Banco do Norde ste do Brasi l S/A, e
+sunção, confissão e composição de dívidas con tradas ou firmadas em regime de auto financi~ mente, por Empresas Construtoras Nacionais junto ao Banco do Nordeste do Brasil S/A, e
 
-dá outra s provi dênci as,
+dá outras providências,
 
-O GOV ERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguin te Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
 
-a rea- Art. lQ - Fica o Chefe do Poder Execu tivo autor izado confissão e compo si- lizar , garan tir ou contr agara ntir opera ções de assun ção, Nacio nais, decor rente s de ção de dívid as direta mente com EMpre sas Const rutora s de respo nsabi lidad es do contr atos para execu ção de servi ços e obras públi cas como lastre ar opera - Estad o da Paraí ba, em regim e de auto financ iamen to, bem a ser contr atada s por çÕes semel hante s às acima descr itas que foram ou venham ste do Brasi l S/A, pro- empre sas const rutor as nacio nais junto ao Banco do Norde aludi das obras , até o venie nte de repas se de mútuo exter no, em benef ício de nta milhõ es de dolar es equiv alente em cruza dos novos a US$ 70.00 0.000 ,00 (sete Norte - Amer icano s).
+a rea- Art. lQ - Fica o Chefe do Poder Executivo autorizado confissão e composilizar , garan tir ou contr agara ntir opera ções de assun ção, Nacionais, decorrentes de ção de dívidas diretamente com EMpresas Construtoras de responsabilidades do contratos para execução de serviços e obras públicas como lastrear opera- Estado da Paraíba, em regime de auto financiamento, bem a ser contratadas por çÕes semelhantes às acima descritas que foram ou venham ste do Brasil S/A, proempresas construtoras nacionais junto ao Banco do Norde aludidas obras, até o veniente de repasse de mútuo externo, em benefício de nta milhões de dolares equivalente em cruzados novos a US$ 70.000.000,00 (sete Norte- Americanos).
 
-abran -
+abran-
 
-Art. 2Q - A autor izaçã o de Que trata a prese nte Lei, nQ 4312, 04.12 .81, 4373, gera somen te os Contr atos firma dos com escop o nas Leis de 30.04 .82 e 4382, de 114.05 .82.
+Art. 2Q - A autorização de Que trata a presente Lei, nQ 4312, 04.12.81, 4373, gera somente os Contratos firmados com escopo nas Leis de 30.04.82 e 4382, de 1 14.05.82.
 
-as de
+as de Art. 3Q - O Estado da Paraíba poderá assumir as dívid a u t o r i z a ç a 0 das que trata esta le~, ap6s privia e específica limites de autoridades fedenill. .colllpetentes, respettados em todo o caso, os endividamento previstos na Legislação Federal.
 
-Art. 3Q - O Estad o da Paraí ba poder á assum ir as dívid a u t o r i z a ç a 0 das que trata esta le~, ap6s privi a e espec ífica limit es de autoridades fedenill. .colllpetentes, respe ttado s em todo o caso, os endiv idame nto previ stos na Legis lação Feder al.
+-----·--- --·-·w-- JUILICAU0 'ro D. OFICIAL D' DATA :Em\_\_ t),t!' . Ç?ó."\_,\_ j 19~ CABIN ' ' :,·,)GOVERNA DOR
 
------·--- - - · - ·w-- JU IL IC A U 0 'r o D. OFICIAL D' D AT A :Em\_\_ t) ,t !' . Ç?ó."\_,\_ j 19~ CABIN ' ' :,· ,)G OV ER NA DO R
-
-til OOVB<NO DO EOTADO DA PARAISA
+tilOOVB<NO DO EOTADO DA PARAISA
 
 **Art. 49** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

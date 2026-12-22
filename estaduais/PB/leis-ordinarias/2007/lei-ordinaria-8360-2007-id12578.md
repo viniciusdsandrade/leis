@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.360, de 09 de novembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 c ,,,= ~ J: :.: < (: ·:;, naiZ\ cJ:~ :}.;: V : ;. :() !~ q ~ :; ( ! ',: -8 ~;' Sti~
 
 ~ /l/~~..,t[:!i~ ,;:,~,,~C)"iil " ,\_~-lg,~,,\_ ~0.,, , .ó<..<i.':'\_.,... \_ \_ ....~e r{~t' ·:! <.'. ~~~: ~~ lj tivt:~ ciro;! RI':;':j:it t !u n ) ~ Í'. ~.-.!:. C l r~ tl::'o!<lC::jc j ,: G::.::;a Ci"i: (Jt\ G;) ,, ~ ! J ! ,"1 ~)~:~ ESTADO DA PARAÍBA

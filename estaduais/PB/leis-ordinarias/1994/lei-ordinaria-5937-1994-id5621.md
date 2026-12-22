@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.937, de 06 de maio de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 li GOVERNO DA PARAÍBA
 
 LEI N. 0 s.937 , ele 06 de maio <le 1994

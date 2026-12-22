@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.017, de 29 de maio de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLIC ADO NO mARIO OfICIAl. NESTA DATA EM:J39-.J ....6...\_\_../ l!.á\_ C ~sa Civil do Governador
 
 ESTADO DA PARAíBA

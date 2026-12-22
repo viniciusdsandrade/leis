@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.772, de 23 de junho de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO 01A0 1à ô 1"lA~ NFS" \ 11
 
 i:M·~G , o~ e <\ 1 ! 1I '1 'l os41. . ., ,J , .. r \

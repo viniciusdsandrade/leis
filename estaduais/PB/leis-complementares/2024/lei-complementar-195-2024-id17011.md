@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 195, de 01 de julho de 2024
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins que est2
 
 LEI COMPLEMENTAR fol publicada nc DOE. Nesta Data ~ I Oi- I ~!J

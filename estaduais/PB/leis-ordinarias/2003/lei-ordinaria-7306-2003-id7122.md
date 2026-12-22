@@ -13,24 +13,33 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.306, de 10 de janeiro de 2003
 
-Publícád9 Diáríq Oficial
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-• ~ DEáTA DATA Em, JJ. I l /O 3 OABINf!Te CIVlt. DO GOV!FtNA&OR
+Publicado Diário Oficial DESTA DATA
+
+CANETE II DO
 
 ESTADO DA PARAÍBA
 
-LEIN.0 7.306 • DE l O DE JANEIRO DE 2003
+| LEIN.° | 7,306 | « DE 10 DE JANEIRO DE 2003 |
+|---|---|---|
+|  |  | Reconhece • Utilidade Pública |
+|  |  | Para'iwa Coletivo Assessoria |
 
-Reconhece de Uflffdade Pública o Para'lwa Coletivo de Assessoria e Documentação e dá outras providências.
+Documentação e dá outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAIBA:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreta e eu sanciono o seguinte Lei;
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-Alt. 1° • Rco reconhecido de Utilidade Pública o Para'lwa - Coletivo de Assessoria e Documentação. nesta capital.
+**Art. 1°** - Fica reconhecida de Utilidade Pública o Para'iwa - Coletivo de Assessoria e Documentação, nesta capital.
 
-Alt. 2° - Esta Lei entro em vigor o doto de suo publicoçõo.
+**Art. 2°** - Esta Lei entra em vigor a data de sua publicação.
 
-Alt. 3" - Revogam..., as disposições em con1rór1o.
+**Art. 3°** - Revogam-se as disposições em contrário.
 
-em Joõo Pessoa. 1o de janeiro de
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 10 de janeiro de 2003; 1139 des Proclamação da República.
+
+CASSTO CUNHA IMA
+
+Governador

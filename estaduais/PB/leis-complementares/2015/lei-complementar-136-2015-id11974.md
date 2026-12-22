@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 136, de 03 de dezembro de 2015
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 DOE, Ne5ts ata ESTADODAPARAI~B~~~ 6U D~~~~~~ Gerência Executiva de Reg ~tro de Atos e LEr COMPLEMENTAR N° 1 X ,DE O~i5IMt~l~'~ MGcDEa~cÓ1 5. AUTORIA: DEPUTADO RICARDO BARBOSA
 
 Autoriza a representação judicial de servidores estaduais que, no exercício de suas funções institucionais, desempenhem atividades pelas quais possam ser responsabilizados judicialmente, inclusive na condição de ordenador de despesas, e dá outras providências.

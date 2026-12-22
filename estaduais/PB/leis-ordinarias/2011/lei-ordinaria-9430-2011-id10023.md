@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.430, de 14 de julho de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos lins, que esto
 
 LEI foi publicada no DOE, N•• ,. Da~.. . C; O 1- I 9EJ./ ( Rn0'~' I • LA 0\ I ~ CA. ' -~ / V \_ \_ \_\_

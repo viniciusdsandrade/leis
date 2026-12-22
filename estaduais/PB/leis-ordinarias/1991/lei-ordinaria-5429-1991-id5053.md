@@ -13,30 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.429, de 16 de julho de 1991
 
-Ili GOV ERN O DA PAR AÍB A
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 s,42 9 , de 16 de julh o de 1991
+LEI N.° 5,429 , de 16 de julho de 1991
 
-Reco nhec e de Util idad e Púb lica a Fun daçã o Uni vers o e Vida - UNIDA.
+Reconhece de Utilidade Pública a Fun dação Universo e Vida - UNIDA.
 
-O GOV ERN ADO R DO EST ADO DA PAR AÍB A: Faço sabe r que o Pode r Legislativo decr eta e eu sanc10no a segu inte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica reco nhe cida de Util idad e Púb lica a FUNDAÇÃO UNIVERSO E VIDA - UNIDA, com sede em João Pess oa -Pa raíba.
+**Art. 1º** - Fica reconhecida de Utilidade Pública | FUNDAÇÃO UNIVERSO E VIDA - UNIDA, com sede em João Pessoa -Paraíba.
 
-Art. 2Q - Esta Lei entr a em vigo r na data de sua pub l ic.r- ção.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. JQ - Revo gam -se as disp osiç ões em con trár io.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAlBA , em João Pess oa, 16 de julh o de 1991 ; 103Q da Proc lama ção da Rep úbli ca.
+PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 16 de julho de 1991; 1038 da Proclamação da República.
 
-,l(O ~ ~DO /~ CUNHA LIMA (GOVERNA DOR
+LDO CUNHA LIM GOVERNADO!
 
-Inal do Roch a Leit ão Sec retá rio da Jus tiça
+Inaldo Rocha Leitão Secretário da Justica
 
-CAE /nvs
+CAE/nvs MALICADO NO D. OFICIAL
 
-,- -- -- -- .-- .•. \_.- \_\_\_\_ ,,
-
-PU IUC AJ; () l<O D. OFICIAL \_\_\_ r::~'.sf':, DA TA
-
-1a\_j\_1- .. \_\_()\_ f / 1,v\_ G.ü lNE TE CI v'IL DO GOVEANADO :P.
+DESTA DATA Ba 17. 07 / 199/ GABINETE CIVIL DO GOVERNADOR

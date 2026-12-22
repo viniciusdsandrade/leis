@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.605, de 27 de fevereiro de 1998
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA. P/UlAÍBA.
 
 LEI N.0 6.605 , DE 27 DE FEVEREIRO DE 1998

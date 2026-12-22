@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.212, de 14 de maio de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ç zortificO:. pnr.a .o~deyidos fins,.que eeta .... ~, u:1 foi pub~ic?.dr, '10 .O.OF .:usstaoà&a.. ' . '~~ :2iSdro)=. ~ .... • . •
 
 ESTADO DA PARAÍBA y(AfÃ.c

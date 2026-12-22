@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 82, de 03 de março de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certi1~~c. para os devidos~·.·,:·. f - .. · · · 1 ,, EI COMPLEMENTAR fot puf •Ire ...~ . :;. ,\_ ' ~! Q ;JOE nesta Data .12.Li...J 01:\_.J)•..i.1.. r -... .... ,..~
 
 b . --·-·-,..-'Xli:::EIWWWft17n1~

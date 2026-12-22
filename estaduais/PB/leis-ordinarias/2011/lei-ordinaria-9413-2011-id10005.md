@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.413, de 12 de julho de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esla
 
 LEi foi publicad[~ no DOE, Nesta ~ZJLQX\_JJ.4- ---"~l3.--~~~ ~e::\_" Gerência Executiva Lle H-c~·;nro de 1\1os e Legisiaç,ão d;:i Casél Civil do Gc•;ornador

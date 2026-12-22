@@ -13,22 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.374, de 16 de julho de 2003
 
-ESTADO DA PARA fBA ASSE MBLÉ IA LEGIS LATIVA Casa do Epitác lo Pesso a
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Nº 7.374 DE 16 DE JULH O DE 2003
+Certifico pura os devidos file; que esta
 
-Asse gura Espa ço Ambu latorial a Gesta ntes, Lacte ntes, Idoso s e Defic ientes , e dá outra s provi dênc ias.
+LEI foi publicada no DOE, Nesta Data, 18t. Q7/ 2003
 
-LATIV A DO O PRES IDEN TE EM EXERCiCIO DA ASSEMBLÉIA LEGIS decre ta, e eu, em razão ESTADO DA PARA(BA: faz saber que a Assem bléia Legislativa da Constituição Estadual, da sanção tácita, nos termos do § 3° c/c o 7°, do art. 65, Promulgo a segui nte Lei:
+erência Executiva de Registro de Atos
 
-dos no Estndo da
+ESTADO DA PARAÍBA egislação da Casa Civil do Governador ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
 
-**Art. 1º** Ficam assegurados nos hospitais públicos e privados, instala , espaço ambulatorial =>araíba e conve niado s com o Sistema Unice de Saúde (SUS) s e deficientes. destinado ao atendimento preferencial a gestantes, lactentes, idoso
+LEI N° 7.374 DE 16 DE JULHO DE 2003
+
+Assegura Espaço Ambulatorial a Gestantes, Lactentes, Idosos e Deficientes, e da outras providências.
+
+O PRESIDENTE EM EXERCÍCIO DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA: faz saber que a Assembléia Legislativa decreta, e eu, em razão Promulgo o seguinte termos do § 3º c/c o 7°, do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
+
+**Art. 1º** Ficam assegurados nos hospitais públicos e privados, instalados no Estado da Paraíba e conveniados com o Sistema Único de Saúde (SUS), espaço ambulatorial destinado ao atendimento preferencial a gestantes, lactentes, idosos e deficientes.
 
 **Art. 2º** A Secretária da Saúde regulamentará esta Lei.
 
 **Art. 3°** Esta Lei entra em vigor na data de sua publicação.
 
-de Epitá cio Paço da Assembléia Legislativa do Estad o da Paraíba, "Casa =>essoa", João Pessoa, 1·.6 de julho de 2003.
+Paço da Assembléia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pessoa, 1:6 de julho de 2003.
 
-. ,· · · ·Presi dente Em Exer cf. c.io
+LACERDA NETO
+
+Em Exexcício

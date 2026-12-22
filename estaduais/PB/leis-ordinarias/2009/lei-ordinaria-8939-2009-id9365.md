@@ -13,20 +13,37 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.939, de 27 de outubro de 2009
 
-Certifico, ;l8ra os devidos fins ,~ .I'! í:'m~.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI fo: pubHcad:; no DOE, nesta Dalé: \_~çIZL \_ !6n~.wl7\,,--,:5=ql...~\_ \_~\_ G0rpncia Exccut:Vé< (;ç R!!g'strtl d(·l\fl)~; t' lt'(l'slõll:~o Ôi.' Cas~, Civil do GO\lf~rnart(V
+Certifico, para os devidos fins, que esta
 
-LEI N°. 8.939 DE 27 DE OUTUBRO DE 2009 AUTORIA: DEPUTADO JOÃO GONÇALVES
+LEI foi publicada no DOE, nesta Data 28/10/09 Cura désia Sá Gerência Executiva de Registro de Atos c Legislacão da Casa Civil do Governador
 
-Institui feriado estadual aos Bancários e aos Economiários.
+| LEI N°. 8.939 | DE 27 DE OUTUBRO | DE 2009 |
+|---|---|---|
+|  | AUTORIA: DEPUTADO JOÃO GONÇALVES |  |
+|  |  | Institui feriado estadual aos |
 
-O GOVERNADOR DO ESTADO DA PARAÍBA:
+Bancários e aos Economiários.
 
-Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA
 
-**Art. 1°** Fica instituído dia 28 de agosto, feriado estadual aos Bancários e aos Economiários em comemoração ao dia.
+PARAÍBA:
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+Faço saber que o Poder Legislativo decreta e eu
 
-PALÁCIO DO GOVERNO,-,D~.o;',STADO DA PARAÍBA, em João Pessoa, 27 de outubro e 2009; 121° da Proclamação da Repúb .c
+sanciono a seguinte Lei:
+
+**Art. 1º** Fica instituído dia 28 de agosto, feriado
+
+estadual aos Bancários e aos Economiários em comemoração ao dia.
+
+**Art. 2°** Esta Lei entra em vigor na data de sua
+
+publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA
+
+PARAÍBA, em João Pessoa, 27 de outubro de 2009:/ /121° da Proclamação da República.
+
+RONORAR

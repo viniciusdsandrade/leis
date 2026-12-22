@@ -4,7 +4,7 @@
   "pendentes": [
     {
       "path": "estaduais/PB/leis-ordinarias/2023/lei-ordinaria-12713-2023-id16224.md",
-      "sha256_md": "41c3087f366827b2bd92385f19569f7cc117a2da91fe2c80e38d2e9651645cce",
+      "sha256_md": "b8f4f9f8318b79c2c283b0b194e7463f404eccf2bf9f8366d7335b9d36e491f0",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O texto da fonte traz 21 caracteres perdidos (U+FFFD) no lugar de letras ou sinais.",
       "evidencia": {

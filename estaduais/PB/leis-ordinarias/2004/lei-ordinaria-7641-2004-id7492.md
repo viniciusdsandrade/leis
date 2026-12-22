@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.641, de 28 de julho de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAÍBA
 
 nº 7.31 O, de 16 de janeiro de 2003, e dá outras providências.

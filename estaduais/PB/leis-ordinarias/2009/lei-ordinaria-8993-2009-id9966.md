@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.993, de 15 de dezembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAISA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
 
 LEI N° ~--~sa, DE 15 DE DEZEMBRO DE 2009.

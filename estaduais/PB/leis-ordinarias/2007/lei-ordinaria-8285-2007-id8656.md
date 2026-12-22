@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.285, de 06 de julho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 cc" para os devidos foros , qUF. ,:: :,t~ .. d foi publicada no DOE. nesta Data oi I 0 7- I O~ ~ 4Ma ....Gerêncidxecutiva de Registro de Atos 6 Le(l'~! ,rJS " ria Casa Civil do Govemador
 
 ESTADO DA PARAÍBA

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.613, de 27 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devIdos trns, que esta
 
 LEI foi publicada no DOE , Nesta Da~ ~ ,1" .1 J..1!?f/. ./:1(; A ," r u C ~::éÁ < - Gerência Executiva de Registro de Atos a Legislação da Casa Civil do GO\lernador

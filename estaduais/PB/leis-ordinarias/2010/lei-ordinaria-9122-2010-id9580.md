@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.122, de 19 de maio de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N" 9.122 DE 19 DE MAIO DE 2010 AUTORIA: PODER EXECUTIVO
 
 Altera a Lei n' 8.999, de 30 de d\_bro de 2009, que ''Displle sobre a revlsio do Plano plurianual 2008-2011; altera dispositivos da Lei o' 8.484, de 09 de janeiro de 2008, e dá outras providências".

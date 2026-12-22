@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.194, de 28 de março de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO OIARIO OACIAb NESTA DATA
 
 :i.S. .t ...Q.~...P~81 EM: \_\_ ESTADO DA PARAÍBA cosa Civil do ~

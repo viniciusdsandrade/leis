@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.259, de 27 de junho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 c!ert'llicet, pará ()9 devidos fins, Qd~ ·:."- Lf:l foi publicada no DOE, nesta Data
 
 \* ;Jf 6 o

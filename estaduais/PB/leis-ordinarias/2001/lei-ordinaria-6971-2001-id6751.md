@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.971, de 30 de maio de 2001
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN.º 6.971 ,DE 30 DE MAIO DE 2001
 
 Autoriza o Estado da Paraíba a incluir no Edital de Venda do PARAIBAN - Banco do Estado da Paraíba S.A. a oferta do depósito das Disponibilidades de Caixa do Tesouro Estadual e dos Fundos Estaduais, a contratação do serviços financeiros e dá outras providências.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.934, de 14 de dezembro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N" 9.934 , DE 14 DE DEZEMBRO DE 2012 AUTORIA: PODER EXECUTIVO
 
 Dispõe sobre a Tabela de Taxas de Prestação de Serviços do DETRAN-P8, a que se refere à Lei n° 7.656, de 10 de setembro de 2004 e dá outras providências.

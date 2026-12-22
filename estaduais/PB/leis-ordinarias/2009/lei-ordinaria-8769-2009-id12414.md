@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.769, de 15 de abril de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 EST ADO DA PARAIBA
 
 LEI N" B. 769 DE 15 DE /lBRIl. DE 2009.

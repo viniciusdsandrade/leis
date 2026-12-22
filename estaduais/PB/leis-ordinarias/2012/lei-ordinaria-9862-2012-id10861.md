@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.862, de 13 de julho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Cf: rti1ico , p:t ra os devidos fil1 ~ , il'J" .... . 1 L Ei fo i put·li ca d a r'H,:1
 
 '\* ESTADO DA PARAlBA ASSEMBLÉIA LEGISLATIVA Casa de Epi!.éclo Pessoa

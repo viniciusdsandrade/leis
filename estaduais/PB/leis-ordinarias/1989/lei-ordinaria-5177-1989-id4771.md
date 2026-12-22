@@ -13,54 +13,54 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.177, de 30 de agosto de 1989
 
-GOVÊRNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5.177 , de 30 de agosto de 19a9
+LEI N.° 5.177 , de 30 de agosto de 1989
 
-Concede abono provisório e dá outras providências.
+Concede abono provisório e dá outras provi-
 
-O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
+dências.
 
-**Art. 19** - ~ concedido aos servidore s estaduais , civis e militares , ativos e inativos da Administr ação Direta do Poder Executivo, um abono de NCz$ 129,00 (cento e vinte e nove cruzados novos), à cada nível ou referência de venciment o, soldo ou provento, para o mês de agosto.
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
 
-**Art. 29** - O benefício desta Lei será concedido aos servidore s das autarquia s, dos órgãos de regime especial e fundações , mediante Decreto do Chefe do Poder Executivo .
+**Art. 1º** - É concedido aos servidores estaduais, civis e militares, ativos e inativos da Administração Direta do Poder Executivo, um abono de NCZ$ 129,00 (cento e vinte e nove cruzados novos), à cada nível ou referência de vencimento, soldo ou provento, para o mês agosto.
 
-**Art. 39** - Fica o Poder Executivo autorizad o a esten - der benefício s desta Lei aos pro-tempe res, emergenci ados e pensionis tas.
+**Art. 2º** - O benefício desta Lei será concedido servidores das autarquias, dos órgãos de regime especial e fundações, mediante Decreto do Chefe do Poder Executivo.
 
-**Art. 49** - As despesas decorrent es de aplicação desta Lei, correrao por conta da dotação orçamentá ria própria.
+**Art. 3º** - Fica o Poder Executivo autorizado a esten - der benefícios desta Lei aos pro-tempores, emergenciados e pensionistas.
 
-**Art. 59** - Esta Lei entra em vigor na data de sua pu - blicação, retroagind o seus efeitos ao dia 19 de agosto de 1989.
+**Art. 4º** - As despesas decorrentes de aplicação desta Lei, correrão por conta da dotação orçamentária própria.
 
-**Art. 69** - Revogam-s e as disposiçõ es em contrário .
+**Art. 5º** - Esta Lei entra em vigor na data de sua pu - blicação, retroagindo seus efeitos ao dia 18 de agosto de 1989.
 
-P( '""ur· J~. .. \_.\_,,·, \_\_ ', .-. -- '.·. r)FJCIAL
+Axt. 69 - Revogam-se as disposições em contrário.
 
-E:n\_ .:3} i t::>\_J\_\_\_ j 19\_~? GA:aIN .e·;.:. · iVí". DO GOVERNADOR
+PUBLICA O OFICIAL
 
-• GOVERNO DO ESTADO DA PARA!BA
+In 31: 08 .. 1989 GABINET: : IVIL DO GOVERNADOR GOVERNO DO ESTADO DA PARAÍBA
 
-PALÁC IO DO GOVERNO DO ESTADO DA PARAÍB A, em João Pesso a, 30 de agosto de 1989; 1019 da Procla mação da RepQ blica .
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de agosto de : 1989; 1018 da Proclamação da Repú blica.
 
-Sa,.\_\_...,\_~---' ~fP~ ?~ TARCI SIO DE MIRANDA BURIT Y.) GOVERNADOR
+TARCISIO DE MIRANDA BURITY GOVERNADOR
 
-Waldy r Lira dos Santos Lima Secre tário da Justiç a
+Waldyr Lira dos Santos Lima Secretário da Justiça
 
-Otací lio Silva da Silve ira Secre táriod as Finan ças Carlo s Marqu es Dunga Secret ãrio da Agricu ltura, I=igaç ão e Abaste cimento
+Otacílio Silva da Silveira Secretáriodas Finanças Carlos Marques Dunga Secretário da Agricultura, Irrigação e Abastecimento
 
-Gerald o Anorim Navarro Secre tãrio da Segura nça Públic a
+Geraldo Amorim Navarro Secretário da Segurança Pública
 
-Carlos Pereir a de Carva lho e Silva Secre tário da Educa ção e Cultu ra
+Carlos Pereira de Carvalho e Silva Secretário da Educação e Cultura
 
-José Carlos Dias de Freita s Secre tário dos Trans portes e Obras
+José Carlos Dias de Freitas Secretário dos Transportes e Obras
 
-Gilvan Amorim Navar ro Secre tário da Saúde ' ~~~i'R' ~igu~ de~~{d' Secret ãrio Chefe do Gabine te Civil, em exercí cio
+Gilvan Amorim Navarro Secretário da Saúde x42 azureik Miguel de Morais Secretário Chefe do Gabinete Civil, em exercício Ramilton Sobral Cordeiro de Morais Secretário Chefe do Gabinete Militar
 
-Ramil ton Sobra l Corde iro de Morai s Secre tário Chefe do Gabin ete Milita r
+Levy Leite Secretário da Administração
 
-Levy Leite Secre tário da Admin istraçã o
+Luiz Carlos Buriti Pereira Sec. Chefe do Gabinete do Planejamento e Ação Governamental
 
-Luiz Carlos Burit i Pereir a Sec. Chefe do Gabine te do Planeja mento e Ação Gove:maroental Maria Nely Caval canti de Carva lho Secret ãria do Trabalh o e Serviço s Sociai s
+Maria Nely Cavalcanti de Carvalho Secretária do Trabalho e Serviços Sociais
 
-Jovan i Paulo Neto Secret ário da Indust ria, comérc io e Turisrr o
+Jovani Paulo Neto Secretário da Industria, Comércio e Turismo
 
-Jael Carva lho Santo s Secret ãrio de Desenv olvimen to Urbano e RegiCJ<- nal, em exerci cio
+Jael Carvalho Santos Secretário de Desenvolvimento Urbano e Regio nal, em exercicio

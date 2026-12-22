@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 32, de 03 de agosto de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PAftABA ASSB/fBLBA LEGISLATIVA CASA DE EP1TACIO PESSOA
 
 DECRETO LEGISLATIVO N° 32/93

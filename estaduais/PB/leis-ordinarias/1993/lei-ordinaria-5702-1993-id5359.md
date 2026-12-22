@@ -13,66 +13,92 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.702, de 08 de janeiro de 1993
 
-li GOVERNO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5. 102 , de os de janeiro de 19 93
+LEI N.° 5.702 , de 08 de janeiro de 1993
 
 Disciplina a apreensão e devolução de veículos auto-motores, e determina ou tras providências.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-Art. lQ - Esta Lei disciplina a apreensão e devolução de veículos auto-motores, no ãmbito das Polícias Civil e Mi litar, por condução irregular prevista em Lei.
+**Art. 1º** - Esta Lei disciplina a apreensão e devo-
 
-Art. 2Q - A disciplina a que alude o artigo anterior se expressará em documento digno de "fé pública", exarado em 03 (três) vias.
+lução de veículos auto-motores, no âmbito das Polícias Civil e Mi litar, por condução irregular prevista em Lei.
 
-§ lQ - Entende-se como "fé pública" para este fim:
+**Art. 2º** - A disciplina a que alude o artigo ante-
 
-I - o timbre da Secretaria da Segurança Pública;
+rior se expressará em documento digno de "fé pública", exarado em 03 (três) vias.
 
-II - o timbre do Departamento Estadual de Trãn sito - DETRAN.
+$ 18 - Entende-se como "fé pública" para este fim:
 
-2Q - As vias exaradas por ocasião da § apreensão do veículo auto-motor, constarão:
+I - o timbre da Secretaria da Segurança pública;
+
+II - o timbre do Departamento Estadual de Trân
+
+sito - DETRAN.
+
+**§ 29** - As vias exaradas por ocasião da apreensão
+
+do veículo auto-motor, constarão:
 
 I - características do veículo apreendido com descrição dos acessórios;
 
 II - dados completos do condutor;
 
-CAE/nvs
+CAE/nvs PUBLICADO NO D. OFICIAL Em 09 PATA
+
+01 / 1993 AENETE CINE DO GOVERNADOI
 
 -2-
 
-III - hora, data e local onde se deu o fato;
+III - hora, data e local onde se deu o
 
-IV - nome legíve l, assina tura e cargo ou função da autorid ade polici al apreen dedora do veícul o;
+fato;
 
-V - numera ção em ordem cresce nte e sucess iva, rigoros amente , por veí culo apreen dido.
+IV - nome legível, assinatura e cargo ou função da autoridade policial apreendedora do veículo;
 
-§ 3Q - As vias exarad as na forma do parágrafo anterio r, dar-se -ão median te:
+V - numeração em ordem crescente sucessiva, rigorosamente, por vei culo apreendido.
 
-I - lª via ao condut or do veículo a- preend idoi
+**§ 38** - As vias exaradas na forma do para-
 
-II - 2ª via à Secret aria da Segura nça Públic ai
+grafo anterior, dar-se-ão mediante:
 
-III - 3ª via ao Departa mento Estadu al de Trânsi to - DETRAN.
+I - 1a via ao condutor do veículo apreendido;
 
-§ 4Q - As vias exarad as por ocasiã o da devolução do veículo auto-m otor, dar-se -ão nas formas dos §§ 2Q e 3Q deste artigo , observ ada a estrita coincid ência dos dados constantes nestes .
+II - 2ª via à Secretaria da Segurança Pública;
 
-Art. 3Q - A Secret aria da Segura nça Pública e o Departa mento Estadu al de Trânsi to - DETRAN, farão public ar no Diário Oficia l do Estado todo ato de apreen são e devolu ção de veículo auto-m otor, imedia tament e após sua efetuaç ão.
+III - 3ª via ao Departamento Estadual de Trânsito - DETRAN.
 
-§ lQ - o Estado será respon sabiliz ado por qualqu er dano que possa vir a sofrer o veículo apreen dido, obrigando- se ao pagame nto da indeniz ação quando da devolu ção do mesmo.
+**§ 49** - As vias exaradas por ocasião da de-
 
-2Q - A publica ção do ato de que trata o §
+volução do veículo auto-motor, dar-se-ão nas formas dos $$ 28 3º deste artigo, observada a estrita coincidência dos dados constantes nestes.
 
-"caput" deste artigo , far-se- á com rigoro sa observ ação ao que pr~ ceitua o art. 2Q desta Lei.
+**Art. 3º** - A Secretaria da Segurança Públi-
+
+ca e o Departamento Estadual de Trânsito - DETRAN, farão publicar no Diário Oficial do Estado todo ato de apreensão e devolução de veículo auto-motor, imediatamente após sua efetuação.
+
+**§ 18** - 0 Estado será responsabilizado por
+
+qualquer dano que possa vir a sofrer o veículo apreendido, obrigando-se ao pagamento da indenização quando da devolução do mesто.
+
+**§ 20** - A publicação do ato de que trata o
+
+"caput" deste artigo, far-se-á com rigorosa observação ao que pre ceitua o art. 2º desta Lei.
 
 -3-
 
-Art. 4Q - Esta Lei entra em vigor na data da sua publicaçã o.
+**Art. 4º** - Esta Lei entra em vigor na data
 
-Art. 5Q - Revogam-s e as disposiçõ es em contrário .
+da sua publicação.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA,em João Pessoa, 08 de janeiro de 1993; 10 Q da Proclamaç ão da República .
+|  |  | Art. 58 - Revogam-se as disposições | em |
+|---|---|---|---|
+| contrário. |  |  |  |
+|  |  | PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em |  |
+| João Pessoa, 08 | de | janeiro de 1993; 10 e da Proclamação | da |
 
-r.~Â.~i GOVERNADOR
+República.
+
+RONALDO CUNHA LIMA GOVERNADOR
 
 Marcos Benjamin Soares Secretário da Segurança Pública

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.571, de 07 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 V..-- Certifico"para os devidos fins, que esta
 
 LEI fOI publicada no DOE, Ne) •• [- '-, - ~-'3\_L\_j\_l.. r ...LQQ1,j ,- - cr~~~-::;-"""'- " . \_ \_ 54\_\_\_",::::-::- G er~ncla\_ ~)(8cutbd 00 núgisiro de Alo!> e Leglslaçao da Casa Civil do Governador

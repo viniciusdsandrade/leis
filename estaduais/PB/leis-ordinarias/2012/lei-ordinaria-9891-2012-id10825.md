@@ -13,20 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.891, de 27 de setembro de 2012
 
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
+Certifico, para os devidos fins, que esta
+
+LEI foi publicada no DOE, Nesta Data, 2X1 24 :20/R xe. Lúcia vi Gerencie Executiva co Magistro de rio. e Legislação de Casa Ciyil do Guramador
+
 ESTADO DA PARAÍBA
 
-LEI N" 9.891 ,DE 27 DE SE'l'EMDRO DE 2012 AUTORIA: DEPllTADO TIÃO GOMES
+LEI N° , DE 27 DE SETEMBRO DE 2012
 
-Denomina de Rodoyia Estadual Prefeit.o Muzart llezerra , a estrada PR-I03, que interliga o Distrito de Tabulcil'o ao J\-Iunicípio de Bananeiras, neste Estado.
+AUTORIA: DEPUTADO TIÃO GOMES
 
-o GOVERNADOR DO ESTADO DA PARAÍUA: Faço saber que o Poder Legislativu decreta e eu sanciono a seguinte Lei:
+Denomina de Rodovia Estadual Prefeito Mozart Bezerra, a estrada PB-103, que interliga o Distrito de Tabuleiro ao Município de Bananeiras, neste Estado.
 
-ArL .1 Fica delwminada ele Rodovia Estadual Prefeito U
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Mozalt Bezerra, a estrada PB -I03, !lO trecho quc interliga o Distrito dc Tabuleiro ao Município de Bailaneiras, Ilt'ste Estado.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-A,,!. 2° Esta Lei clltra e m vigor na data de sua publicação.
+**Art. 1°** Fica denominada de Rodovia Estadual Prefeito Mozart Bezerra, a estrada PB-103, no trecho que interliga o Distrito de Tabuleiro ao Município de Bananeiras, neste Estado.
 
-PALÁcrO DO GOVERNO DO ESTADO nA PARAÍBA. em João Pessoa. 27 de !'letembro . de 20 12: J 2"/" d"
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-P"d,m'ç'o d, ~""Ii" ~ ~ .A- . /I RI~EIRÃC~( Governador
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de setembro • de 2012: 124° da Proclamação da República.
+
++ !
+
+RICARDO VIEIRA COUTINHO
+
+Governador

@@ -13,58 +13,60 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.729, de 23 de abril de 1993
 
-m GOVERNO DA PAf{A ÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEIN. 0 5.729 , de 23 de abril de 19 93
+LEI N.° 5.729 , de 23 de abril de 1993
 
-Conce de o Título de Cidadã o Paraib ano ao DR. LUIZ JOS~ GUIMARÃES FALCÃO, e dá outras provid ências .
+Concede o Título de Cidadão Paraibano ao DR. LUIZ JOSE GUIMARÃES FALCÃO, e dá outras providências.
 
-O GOVEI~NADOR DO ESTAD O DA PARA ÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica conce dido o Título de Cidadã o Parai - bano ao DR. LUIZ JOS~ GUIMARÃES FALCÃO.
+**Art. 1º** - Fica concedido o Título de Cidadão Paraibano ao DR. LUIZ JOSE GUIMARÃES FALCÃO.
 
-**Art. 20** - Esta Lei entrar á em vigor na data de sua public ação.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
 
-**Art. 30** - Revog am-se as dispo sições em contr ário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pesso a, 23 de abril de 1993; 1050 da Procla mação da Repúb lica.
-
-,
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 23 de abril de 1993; 1058 da Proclamação da República.
 
 GOVERNADOR
 
-Ina~tão Secre tário da Justiç a, Cidad ania e Meio Ambie nte
+Inaldo Rocha Leitão Secretário da Justiça, Cidadania e Meio Ambiente
 
-José Soare s Nuto Secre tário da Finah ças
+José Soares Nuto Secretário • das Finanças
 
-~ ~ Migue l a· Sec~etá ltura, Irriga ç c ente
+Miguel Neto secret 210011 Agricultura,
 
-CAE/n vs
+Irrigação e Aba tecimento
 
-ctz :j 1913 . •. ~t' ,.
+CAE/nvs METICATO CO D. OFICIAL
 
-,. ~ .~. ,-j.... ·;~:--~
+24 .1093
 
-""
+IO GOVERNADOR ЗАНОТК
 
 -2-
 
-Marco s Benjam in Soares Secre tário da Segura nça Públic a
+Marcos Benjamin Soares Secretario da Segurança Pública
 
-Sebas tião Guima rães Vieira Secre tário da Educa ção e Cultu ra
+Sebastião Guimarães Vieira Secretário da Educação e Cultura
 
-Zenób io Toscan o de Olive ira Secre tário da Infra Estru tura
+Zenóbio Toscano de Oliveira Secretário da Infra Estrutura
 
-Newton Vital Figue iredo Secre tário da Saú -e\_,- cícero Lucena i Secre tário Chefe
+Newton Vital Figueiredo
 
-José Gomes Lima Irmão Secre tário Chefe do Gabin ete Milit ar
+lie
 
-Arthu r Cunha Lima Secre tário da Admin istraçã o, em exerc ício
+Secretario Chefe do Gabinete Civil
 
-Fernan do Rodrig ues Catão Secre tário do Planej ament o
+José Gomes Lima Irmão Secretário Chefe do Gabinete Militar
 
-Sônia Maria Germa no de Figue iredo Secre tária do Traba lho e Ação Socia l
+Arthur Cunha Lima Secretário da Administração, em exercício
 
-Arlind o Pereir a de Almei da Secre tário da Indús tria, Comér cio, Turism o, Ciênc ia e Tecno logia
+Fernando Rodrigues Catão Secretário do Planejamento
 
-Milton Gomes Soares Secre tário de Contr ole da Despe sa Públic a
+Sônia Maria Germano de Figueiredo Secretária do Trabalho e Ação Social
+
+Arlindo Pereira de Almeida Secretário da Indústria, Comércio, Turismo, Ciência e Tecnologia
+
+Milton Gomes Soares Secretário de Controle da Despesa Pública

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.393, de 07 de março de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICAl)QNOD.OFICIAL · DESTA DATA
 
 1m l\ '·-~~-1-..~L- 11111uE CIYIL 10 GOYEHIDll

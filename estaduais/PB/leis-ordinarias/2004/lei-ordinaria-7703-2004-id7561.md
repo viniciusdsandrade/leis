@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.703, de 22 de dezembro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO rnARlll fl<fCIAl NESTA fl.<\TA
 
 LEI N" 7. 7o3 • ESTADO DA PARAiBA

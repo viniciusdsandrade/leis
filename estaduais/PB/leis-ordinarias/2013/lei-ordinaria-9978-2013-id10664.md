@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.978, de 09 de maio de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para osdevidos fins, que sstí L E í foi publicada no DOS, Kesta D^áQ^Áp5 / &Oj£ Gerência Executiva cio Registro de Atos e Legislação cs Casa Civil doGovernador
 
 LEIN° 9.978 ,DE 09 DE maio DE 2013 AUTORIA: PODER EXECUTIVO

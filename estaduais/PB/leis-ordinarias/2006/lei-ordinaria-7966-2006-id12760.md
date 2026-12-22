@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.966, de 06 de abril de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIARIO OFICIAL
 
 ., NESTA DATA EM:\_.::1:\_-, .É\_.\_j \_06 C~sa Civil do Gov ernador

@@ -13,32 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.725, de 12 de dezembro de 2008
 
-r
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-I L: !!, "'J.I·":-".;~r.. ·1 .~:
+Certifico para os dendir i
 
-.L .J1-Lj..J.. ~j!j? :---:- ~::~.--::. .. :-.~ .. I ': ~TA()() nA PARAíBA " (. ;
+LEI to publicada no DOE 13/12 108
 
-L FI ;--l o n. ·os DL p IJ 1:: Z 1':~tII 11 () DL 2008
+ESTADO DA PARAÍBA
 
-Ohr'iga , 11 0 :lI l1bito do Esta d o da I':l f'"íb a , :1 tod o c qualq\ll"r est:l h e lecimel1to de acesso an público q ue (l' llha pOrl:l ~ com d etccior de fllt' l ais . disf1ositivos antifu!'to , r o utl"ll S eq uip a m en tos, a q uai sqll l' r exih ir a\'lSO sob r e os ri scos do eq uipalllen to pnra os portadores de JJl:l n:a -passo.
+LEI N° 8.725 , DE 12 DE DEZEMBRO DE 2008
 
-o (;OVI(R~ADOR])O ESTADO DA P!\RAÍBi\:
+Obriga, no âmbito do Estado da Paraíba, a todo e qualquer estabelecimento de acesso ao público que tenha portas com detector de metais, dispositivos antifurtos quaisquer outros equipamentos, a exibir aviso sobre os riscos equipamento para os portadores de marca-passo.
 
-~ ~ g llilll <' I.ci:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-A rI". I ° T odo C LI ualq UCI' cs l;1 belcci I11Cilltl de ill'CSSO ao pl'lhlicü 110 r:: .. lat!(l 0:1 P:lraíba. ljll<' ll'llhn p ll r ( iI ~: com delec tO!' de I11l'lai~, di s p(l s it i\ ' ()~ :l ll til'u rtn, l' q lla i sq lJ~r O lllro ~ ~ quipall1~lll() S l'i lP,17CS de prl)\(l~:lr illlerfc rCl1cias 11 0 rU llc iu lI<lI1l Cl1tl) de aparc lhos til)(l l1l ::t rciI-pas so, lica o bri gado :1 C\ihir. em 10c<1 1 vis íve l p(l l'rl os que adcllt ralll o csm hc lec illleJllo, (\\,íso sohre os ri scos de tai s <'ljU i pall1clllO s il s,túde cio, pu rtad orc ,; de m arca-pilsso.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-A rI. 2" Em caso ela pl't~ sc nç<1 de UIl1 port,ldor dc marca- pass() ,I port a tl l1 cstrlbc lec i ll1 cl110 dcv(;-~e prnceder o de. I igamcllt() do cquipi"llllclltn C: l p::rZ de illtcrl'erir no i'UI1Ci OIl<1I11C llltl do ll1:-rrca-p".'so Oll. cnlÚll . CIICillllil1h:lr () pnrt,;dor 8 lIlll;) t'l l lrad8 alternaliv8.
+**Art. 1°** Todo e qualquer estabelecimento de acesso ao público no Estado da Paraíba, que tenha portas com detector de metais, dispositivos antifurtos e quaisquer outros equipamentos capazes de provocar interferências no funcionamento de aparelhos tipo marca-passo, fica obrigado a exibir, em local visivel para os que adentram o estabelecimento, aviso sobre os riscos de tais equipamentos à saúde dos portadores de marca-passo.
 
-, \ 1'1. ~"
+**Art. 2º** Em caso da presença de um portador de marcapasso à porta do estabelecimento deve-se proceder o desligamento do equipamento capaz de interferir no funcionamento do marca-passo ou, então. encaminhar o portador a uma entrada alternativa.
 
--"ç...
+**Art. 3º** lista Lei entra em vigor na data de sua publicação.
 
-- '·: -;~;:' -'I. ·· • '4 • .• . r. .. ... ~ f":!; ... . .' .O./. ""'" """ ESTADO DA PAHAiB A
+**Art. 4º** Revogam-se as disposições em contrário.
 
-PAL /\ C IO 1)0 COVr.RNO DO ESTA DO D .·\ I'AR:\IHA. CI1 1.1 0[iO l'css,,:1. ·1;' (!c- , l cz(, lfIhr-n de ~O()X: 1200 dn 1'!"<l..:lalll:l<;,l ,) .1:1 /{ cl't"thlic ;1.
+ESTADO DA PARAÍBA
 
-I I (
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA. em João Pessoa. • 12 de dezembro de 2008: 120° da Proclamação da República.
 
-GO "crnador
+j 7/1
+
+CASSTOEUNITLIMA Governador

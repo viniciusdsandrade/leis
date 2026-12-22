@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.820, de 06 de julho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAíBA
 
 LEI NU 9 . 8 20 ,DE 0 6 DE .JULHO DE 2012 AUTORIA: DEPUTADO CAIO ROBERTO

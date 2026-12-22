@@ -13,24 +13,20 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.688, de 13 de novembro de 2008
 
-.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
--- -~\- :. ~~--:I- . .. . . . '
+LEI N° 8.688 , DE 13 DE NOVEMBRO DE 2008
 
-• ESTADO DA PARAÍB A
+Reconhece de Utilidade Pública Estadual a Associação das Travestis da Paraíba - ASTRAPA, localizada no município de João Pessoa, neste Estado.
 
-LEI N° 8 . 688 , DE 13 De NOVEM13nO DE 20()8
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Reco nhece de Ut ilidade Púb li ca Esta dual a Associ a ção das Tnlvcstis da l'anlíba - ASTRAPA, loca lizada no Illunicípio de João Pesso a , neste Estado .
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-O GOVERNADOR DO ESTADO DA PARAÍBA :
+**Art. 1º** Fica reconhecida de Utilidade Pública Estadual a Associação das Travestis da Paraíba - ASTRAPA, localizada no município de João Pessoa, neste Estado.
 
-Faço sabe r CJue o Pode r Legislativo decreta e eu sane io no a segu inte Lei:
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-Art. I" h c~ reco nh ec iela ele Utilidad e Pública Estad ua l a Assoc ia ção das Tnlvcs tis da l'anlÍba - ASTRAPA, loca lizada no muni cíp io ele João Pessoa, nes te I ~ s taelo\_
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 13 de novembro de 2008; 120° da Proclamação da República.
 
-A rt. 2" l s ta Lei e ntra e m v igo r na data dc s ua publicação.
-
-PALAclO DO GOVERNO DO ESTADO DA PARAíBA , e m João Pessoa, )3 ele nove mbro de 2008; 120 0 ela Proclamação ela RepLlb li ca\_
-
-Governador
+CÁSSIO CUNHA LIMA Governador

@@ -13,28 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.729, de 23 de dezembro de 2008
 
-I.) ,-: I Certifico. p.~ ~· 3 C5 (iC'/IC"'- . ~\_;-: I 1 ~) ' nul!liç,l{1,-"1 n,~ [;';-';"', .:- .. ..?.Ji.L,/..;ll-l;;L. O" · ,:-:,~~~-:;-r::~·-;-;~··-::it , a:;'\.-::. ': ':"', -;r t· '~.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-L '
+Certifico, para os devidos fire. c
 
-L EI N" n. '/;>9 ,DF n DE 1l1-:i'.l·:Mnno 1)[ 2001l
+LEI for publicada no DOE, nesta 24117 108
 
-Dispõ e ~ ohn~ a proihição das {' llIpn~sas locado r'as de autom<'>veis que at ualll no Est ad u da Paraíha d e u t ilizarelll ve ículos li ee nl~i"d os {' m Olllros f.s tadns da Fc{kra,,~o c ti:; ulltras pruvid ê ncia s.
+Gerencia Execuliva de
 
-o GOVE R NAL>O I~ DO ESTADO DA PAR AíBA : I:aço sa ber que o Pode r I,cgislali vo dec reta e cu sanciono ,I seguinl(' I.ci:
+ESTADO DA PARAÍBA
 
-Ar't, I" Fi cam as cll1presas locadora s el e ve iculos <J ut ll J1l11 tp res (<l ni bus, auto ll1 óvl: is c motocic letas) que atuaJIl no lós tmlo (\;J I' a raíb~ proibidas de ulili zilr, para locaç1ín, ve ícu los li ce nc iados em out ros ht ac1 ps da I:edcra.,:ilu.
+LEI N° 8.729 , DE 23 DE DEZEMBRO DE 2008
 
-Pa r:ígraf() llllic o. /\ s empresas locac! or<l s de vc ícul l.ls au tOJ1l0tOrcs (ô nibus, au lo111ó e is c ll1otocicletas) tem o prazo de 12ll (cc \11 0 e vinte) d ias a CO \1tar ela publi caç80 desta Lei , pa ra li ce nciarelll se us veículos \10 l~ slaelo ela Paraíba.
+Dispõe sobre a proibição das empresas locadoras de automóveis que atuam no Estado da Paraíba de utilizarem veículos licenciados em outros Estados da Federação e dá outras providências.
 
-Al'L 2" Os veíc ulos autolllotOJ'CS (ôllihus, autollloveis e nlOtocic1ctas) liccnci;1dns em outros [s tados que !'o rcJ1l locados J1 0 Ls tad(l d,1 PaJ'aíha SC I'iio apreendido:; c SOl11eJl le li be J'ac!os apó,; () paga meJlt o de Illulta c\J rrespoJlelcnl c a t .000 UI: Rs/I'U (l11i l Unidades fisca is de l{c!CI'ência do L-:swdo da I'maiha), que se rú ap li cada em dobnl, JlO caso dc rein cidê Jlc ia.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Parúgrafo IHIICO . A, lllultas ap li cadas no caso de o \\:iC lll o se r li cenciado el11 ouU'O F.slado seriio ele respon sabilidade ela L'1ll l'rcsn prop ri e t ~Jria ,~
+Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
 
-Art. 3" i\ ClllprCS:l de IOCêlÇãQ de ve icul as ;!U lIllll ol mc s CO Ill dOllli c ili ú cm oUlro I ~ S I ;tdo da Federa çiio que lenha sido \ encedol';1 de li ciraçün púhl iea n" Ls lad o da Paraíba para locilçiio de w icul L's l erá o rrai'.o de ()O (no ve nl a) dias para adeq uar-se ao d isrtlSlo nl'sl a L ei.
+**Art. 1°** Ficam as empresas locadoras de veiculos automotores (ônibus, automóveis e motocicletas) que atuam no Estado da Paraíba proibidas de utilizar, para locação, veículos licenciados em outros Estados da Federação.
 
-AI't, 4" 1,':sI8 L ei entra em v ig or na clata cl e surl puhlic:!<;Jo .
+**Parágrafo único.** As empresas locadoras de veículos automotores (ônibus, automóveis e motocicletas) têm o prazo de 120 (cento e vinte) dias a contar da publicação desta Lei, para licenciarem seus veículos no Estado da Paraíba.
 
-Art. 5" I ~ev oga l\'l -se as di sposições cm eonln'u·i o .
+**Art. 2º** Os veículos automotores (ônibus, automóveis e motocicletas) licenciados em outros Estados que forem locados no Estado da Paraíba serão apreendidos e somente liberados após o pagamento de multa correspondente a 1.000 UFRs/PB (mil Unidades Fiscais de Referência do Estado da Paraiba), que será aplicada em dobro, no caso de reincidência.
 
-PALAUO DO COVERNO DO I( STADO DA r A RA I BA, Cl ll .I (>üo I'cs so:!, n de d0. z e rnbr o el e 200X: 120" d;! 1'I'(>clalll;H,:,io da RCpLlb li ca . ) (' '-j ( \. .~ CASS ~ UNI-IA LIMA Governador
+**Parágrafo único.** As multas aplicadas no caso de o veiculo ser licenciado em outro Estado serão de responsabilidade da empresa proprietária.
+
+ESTADO DA PARAÍBA
+
+**Art. 3º** empresa de locação de veículos automotores com domicilio em outro Estado da Federação que tenha sido vencedora de licitação pública no Estado da Paraíba para locação de veiculos terá o prazo de 90 (noventa) dias para adequar-se ao disposto nesta Lei.
+
+**Art. 4°** Esta Lei entra em vigor na data de sua publicação.
+
+**Art. 5º** Revogam-se as disposições em contrário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 23 de dezembro de 2008; 120° da Proclamação da República.
+
+-CÁSSIO CUNHA LIMA Governador

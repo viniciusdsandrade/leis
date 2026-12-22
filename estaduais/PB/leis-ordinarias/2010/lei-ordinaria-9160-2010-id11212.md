@@ -13,26 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.160, de 10 de junho de 2010
 
-Codifico , para os devidos fl f ::'), ~: ... ; ':; ~,t;:.. '.EI foi publicada no DOE. nesta Data 1)1J~JW() {:',: cl!:\V~· '(" "3 .. .. , <. (
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-SI.~ré nr.i 3 Exe::utiva de F<egislrc cio Atos r: I r' r)l":;)~O c1C\ C::lS() CPJil da '::-;O·.JBi n OO0'
+Certitico, para os devidos fins, - esta \_El foi publicada no DOE, nesta Data 1110E 20110
 
-LEi N" 9.160 , DE 10 DE JUNHO DE 2010 AUTORIA: DEPUTADO RODRIGO SOARES
+Gerência Executiva de Registre de Atos r 1 egistação da Casa Civil do Governado
+
+LEI N° 9.160 , DE 10 DE JUNHO DE 2010
+
+AUTORIA: DEPUTADO RODRIGO SOARES
 
 Dispõe sobre a criação do Dia Estadual dos Desbravadores, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço sabel' que o Poder Legislativo decreta c cu sanciono fi seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica instituído o Dia Estadual dos Desbravadores. a ser co memorado no quarto sábado do mês de abril de cada ano .
+**Art. 1º** Fica instituído o Dia Estadual dos Desbravadores, a ser comemorado no quarto sábado do mês de abril de cada ano.
 
-Arl. 2 0 O Poder Público, por meio de órgão competente, organi zará eventos para comemorar a data.
+**Art. 2°** O Poder Público, por meio de órgão competente, organizará eventos para comemorar a data.
 
-**§ 10** • Participarão da organização cios eventos, me mb ros designados pelo Conselho dos Desbravadores.
+**§ 1°** - Participarão da organização dos eventos, membros designados pelo Conselho dos Desbravadores.
 
-**§ 2** 0 • O Poder Público dará o apo io necessário tanto para a ex.ecução dos eventos e ações organizadas pelo Conselho, quanto para a amp la divulgação no Estado.
+$ 2° - O Poder Público dará o apoio necessário tanto para a execução dos eventos e ações organizadas pelo Conselho, quanto para a ampla divulgação no Estado.
 
-Art. 3" Esta Lei entra em vigor na data de s ua publi cação.
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 10 de junho , de 2010: 122" da Proc lamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 10 de junho , de 2010; 122° da Proclamação da República.
+
+Governador

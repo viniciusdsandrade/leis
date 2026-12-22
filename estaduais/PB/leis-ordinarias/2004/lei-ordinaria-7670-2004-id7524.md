@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.670, de 06 de outubro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PIJBLICADO NO DIÁRIO OFICIAL NESTJ\ DATA Em,\_fJj\_1-1t1\_ ,..dí\_.
 
 GABINETE CIVIL DO GOVERNADOR

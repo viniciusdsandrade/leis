@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.655, de 05 de janeiro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que .~a
 
 LEI foi publicada no DO:.:, Ne •• apa.a, ~:rl1LL?Q~\_2\_ n \ -g 0\ :!6J <'.J c~ .,,~í..!\- Gerência Executiva de Registro de Ato" e ESTADO DA PARAíBA Legislação da Casa Civil do Go .... ernador ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa

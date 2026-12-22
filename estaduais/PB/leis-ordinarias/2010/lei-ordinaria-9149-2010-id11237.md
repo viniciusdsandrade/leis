@@ -13,22 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.149, de 10 de junho de 2010
 
-'it' " ,.I;~.., , "'~
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-•
+Certifico, para os devidos fins. que esta -al joi publicada no DOS, nesta Dat 1 1.00 лом dezana Gerência Executiva do Registro de Atos t Lep slacio da Casa Civii de Governado•
 
-LEI N" 9.149 ,DE 10 DE JUNHO DE 2010 AUTORIA: DO DEPUTADO AGUINALDO RIBEIRO
+LEI N° 9.149 , DE 10 DE JUNHO DE 2010
 
-Autoriza o uso dos equipamentos públicos por entidades com reconhecimento de utilidade pública eslad ual.
+AUTORIA: DO DEPUTADO AGUINALDO RIBEIRO
 
-o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+Autoriza o uso dos equipamentos públicos por entidades com reconhecimento de utilidade pública estadual.
 
-Arl. 10 Ficam autorizadas as Fundações, Assoc iações e Entidades Filantrópicas sem fins lucrativ os, que tenh am reconh ecimenlo de utilidade pública estadual, a divulgarem se us trabalhos na rede de esçolas pLlb licas estaduais. bem co mo. a utilização elos es tádios de fut ebo l e gi n ~sios de esportes para realização ele seus e.ventos .
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-**Art. 2°** Os poss íve is dano s ca usad os nos eq uip ame ntos se rão de res ponsabilidade das entidades requerentes.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 3°** Esta Lei entra em vigo r na data de sua publicação .
+**Art. 1°** Ficam autorizadas as Fundações, Associações e Entidades Filantrópicas sem fins lucrativos, que tenham reconhecimento de utilidade pública estadual, a divulgarem seus trabalhos na rede de escolas públicas estaduais, bem como, a utilização dos estádios de futebol e ginásios de esportes para realização de seus eventos.
 
-**Art. 4** 0 Revogam-se as dispos ições em cOlllr5rio.
+**Art. 2°** Os possíveis danos causados aos equipamentos serão de responsabilidade das entidades requerentes.
 
-PAI"ÁCTO DO GOVERNO DO ESTADO DA PARAÍB A. em J,,:lo Pessoa. 10 de junho , de 2010; 122° da Proclamação da República.
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação.
+
+**Art. 4°** Revogam-se as disposições em contrário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. em João Pessoa, 10 de junho , de 2010; 122° da Proclamação da República.
+
+Governador

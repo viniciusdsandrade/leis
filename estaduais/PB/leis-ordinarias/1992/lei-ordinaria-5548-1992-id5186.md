@@ -13,53 +13,55 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.548, de 14 de janeiro de 1992
 
-GOV ÊRN O DA PARAIBA
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
+GOVÊRNO DA PARAIBA
 
 LEI N. 0 5.548 , de 14 de janei ro de 1992
 
-Cria a auta rqui a Rádi o Taba jara - Sup~ rinte ndên cia de Rád iodi fusã o, e dá outras prov idên cias .
+Cria a autarquia Rádio Tabajara - Sup~ rintendência de Rádiodifusão, e dá outras providências.
 
 O GOV ERN ADO R DO ESTA DO DA PARA ÍBA: Faço saber que o Poder Legislativo decre ta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Vinc ulad a ao Gab inete Civ il do Gov erna dor fica cria da a auta rqui a Rádi o Taba jara - Supe rinte ndên cia de Rádi o- difu são, com sede e foro nest a Cap ital, dota da de pers onal idad e juri dica de Dire ito Públ ico Inte rno, auto nom ia adm inis trati va e patr imô - nio próp rio.
+**Art. 10** - Vinculada ao Gabinete Civil do Governador fica cria da a auta rqui a Rádi o Taba jara - Supe rintendência de Rádio-difusão, com sede e foro nesta Capital, dota da de personalidade juri dica de Direito Público Interno, autonomia administrativa e patrimônio próp rio.
 
-Pará graf o Onic o - A auta rqui a ora inst ituí da rege r- se-á por esta Lei e pelo Regi ment o Inte rno que será baix ado por Decret o do Pode r Exec utiv o.
+Parágrafo Onico - A autarquia ora instituída rege rse-á por esta Lei e pelo Regimento Interno que será baix ado por Decreto do Poder Executivo.
 
-**Art. 20** - A auta rqui a tem por obje tivo a exec uçao dos serv iços de rádi odif usão e tran smis são de imag em, com ênfa se à divu l gaçã o de prog rama s e even tos de inte ress e da Adm inist raçã o Púb lica Esta dual .
+**Art. 20** - A autarquia tem por objetivo a exec uçao dos serviços de rádiodifusão e transmissão de imagem, com ênfase à divul gação de programas e eventos de interesse da Administração Pública Estadual.
 
-**Art. 30** - Con stitu em rece itas da Rádi o Taba jara Supe - rinte ndên cia de Rád iodi fusã o:
+**Art. 30** - Constituem receitas da Rádio Taba jara Supe - rintendência de Rádiodifusão:
 
-I O resu ltad o da expl oraç ão dos seus serv iços ;
+I O resultado da exploração dos seus serviços ;
 
-II - Dota ções cons igna das no orça men to do Esta do;
+II - Dotações consignadas no orçamento do Esta do;
 
 CAE /nvs
 
-..,\_JC.-.oo NO ' CrICIAL 1. DE.51'.A. !); , T. '• .. .\_\_ /{- . . i! ( \_\_\_\_\_ / 19J..,t,l V!llNAOOT tiM NE .T f: G v·u. DO ;;O
+..,\_JC.-.oo NO ' CrICIAL 1. DE.51'.A. !);,T.'• .. .\_\_ /{- . . i! ( / 19J..,t,l V!llNAOOT tiMNE.Tf: G v·u. DO ;;O
 
 -2-
 
-III - Recursos transfer idos de entidade s governam en- tais e institui ções privada s;
+III - Recursos transferidos de entidades governamentais e instituições privadas;
 
-IV - Doações , auxílios , contribu ições, subvenç ões e outras receitas eventua is.
+IV - Doações, auxílios, contribuições, subvenções e outras receitas eventua is.
 
-Parágraf o Onico - As aquisiçõ es de bens, rendas e serviços da Rádio Tabajara - Superin tendênc ia de Rádiodi fusão, bem como as alienaçõ es que fizer, gozam dos benefíc ios legais atribuí - dos aos órgãos autárqu icos.
+Parágrafo Onico - As aquisições de bens, rendas e serviços da Rádio Tabajara - Superintendência de Rádiodifusão, bem como as alienações que fizer, gozam dos benefícios legais atribuídos aos órgãos autárqu icos.
 
-**Art. 40** - A autarqu ia será dirigida por um Superin - tendente , um Diretor Adminis trativo e Finance iro e um Diretor de Program ação, auxiliad os por um Conselho Técnico -Consul tivo e uma Assesso ria Técnica , cuja composi ção, competê ncia e atribuiç ões serão definida s no Regimen to Interno, a ser baixado por Decreto do Poder Executiv o.
+**Art. 40** - A autarquia será dirigida por um Superintendente , um Diretor Adminis trativo e Finance iro e um Diretor de Programação, auxiliados por um Conselho Técnico-Consultivo e uma Assessoria Técnica, cuja composição, competência e atribuições serão definidas no Regimento Interno, a ser baixado por Decreto do Poder Executiv o.
 
-Parágraf o Onico - O regime de pessoal será o estatutário. Decreto do Poder Executiv o disporá sobre o Quadro de Pessoal, nos quantita tivos necessá rios ao funciona mento da autarqu ia e sobre a realizaç ão de concurso público para o provime nto dos car gos respecti vos.
+Parágraf o Onico - O regime de pessoal será o estatutário. Decreto do Poder Executiv o disporá sobre o Quadro de Pessoal, nos quantitativos necessários ao funcionamento da autarquia e sobre a realização de concurso público para o provimento dos car gos respecti vos.
 
-**Art. 50** - O Regimen to Interno, a ser baixado no pr~ zo de sessenta (60) dias, disporá sobre a estrutur a interna da autarquia e sobre as atribuiç ões e competê ncia de seus Órgãos e serviços.
+**Art. 50** - O Regimen to Interno, a ser baixado no pr~ zo de sessenta (60) dias, disporá sobre a estrutur a interna da autarquia e sobre as atribuições e competência de seus Órgãos e serviços.
 
-**Art. 60** - Fica o Poder Executiv o, através de seu re presenta nte legal junto à Empresa Rádio Tabajara da Paraíba S.A., autoriza do a adotar as providên cias legais cabívei s, visando à con vocação extraord inária da Assembl éia Geral para propor:
+**Art. 60** - Fica o Poder Executiv o, através de seu re presenta nte legal junto à Empresa Rádio Tabajara da Paraíba S.A., autorizado a adotar as providências legais cabíveis, visando à con vocação extraordinária da Assembléia Geral para propor:
 
-I - A dissoluç ão, liquidaç ão e extinção da Empresa ;
+I - A dissolução, liquidação e extinção da Empresa;
 
-II - A transfer ência do seu acervo patrimo nial para a autarqu ia instituí da por esta Lei;
+II - A transferência do seu acervo patrimonial para a autarquia instituída por esta Lei;
 
-III - Demais providê ncias legais relacion adas com a adminis tração da empresa , na fase de liquidaç ão.
+III - Demais providências legais relacionadas com a administração da empresa, na fase de liquidação.
 
-**Art. 70** - Fica o POder Executiv o autoriza do adotar as providên cias necessá rias à transfer ência de recurs orçamentário s para a Autarqu ia ora criada.
+**Art. 70** - Fica o POder Executiv o autoriza do adotar as providên cias necessá rias à transfer ência de recurs orçamentários para a Autarquia ora criada.
 
 -3-
 
@@ -67,29 +69,27 @@ Art. 8Q - V E T A D O.
 
 Art. 9Q - V E T A D O.
 
-**Art. 10** - Esta Lei entra em vigor na data de sua publi cação , revog ada a Lei nQ 3.770 , de 10 de dezem bro de 1974 e dema is dispo siçõe s em contr ário.
+**Art. 10** - Esta Lei entra em vigor na data de sua publicação, revogada a Lei nQ 3.770, de 10 de dezembro de 1974 e demais disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAfBA, em João Pesso a,14 de janei ro de 1992; 104Q da Procl amaç ão da Repú blica .
+PALÃCIO DO GOVERNO DO ESTADO DA PARAfBA, em João Pessoa,14 de janeiro de 1992; 104Q da Proclamação da República .
 
 Gabin ete Civil
 
-Solon Henri ques de Sá e Benev ides Secre tário da Admi nistra ção
+Solon Henriques de Sá e Benevides Secretário da Administração
 
-ESTADO DA PARAISA GABINET E DO GOVERN ADOR
+ESTADO DA PARAISA GABINETE DO GOVERNADOR
 
 V E T O P A R C I A L
 
-Valendo -me da faculda de que me confere o artigo 86, inciso V, da Consti tuição Estadu al, veto parcial mente, o Projeto de
+Valendo-me da faculdade que me confere o artigo 86, inciso V, da Constituição Estadual, veto parcialmente, o Projeto de Lei no 210/91 , que cria a autarq uia Radio Tabaja ra-Sup erinten dência ' de Radiod ifusão.
 
-Lei no 210/91 , que cria a autarq uia Radio Tabaja ra-Sup erinten dência ' de Radiod ifusão.
+A negativa de sançao recai sobre os artigos 80 e 90 do Projeto, disposições estas que resultaram de emendas apresentadas no ãmbito do Poder Legislativo do seguinte teor:
 
-A negativ a de sançao recai sobre os artigo s 80 e 90 do Projeto , dispos ições estas que resulta ram de emenda s aprese ntadas no ãmbito do Poder Legisl ativo do seguin te teor:
+"Art. 80 - Fica assegurado o ingresso imediato dos funcionários no novo quadro com estabilidade constitucio nal.
 
-"Art. 80 - Fica assegu rado o ingress o imedia to dos funcio nários no novo quadro com estabil idade constitucio nal.
+**Art. 90** - Será garantido aos funcionários que tenham ingressado na empresa até um ano antes da aprQ vação do presente projeto de lei pela Assembléia Le gislativa, uma pontuação de cinco pontos de vanta - gem sobre os demais concorrentes no Concurso de Pro vas e Título s."
 
-**Art. 90** - Será garant ido aos funcio nários que tenham ingress ado na empres a até um ano antes da aprQ vação do presen te projeto de lei pela Assemb léia Le gislati va, uma pontua ção de cinco pontos de vanta - gem sobre os demais concor rentes no Concur so de Pro vas e Título s."
-
-O art. 80, acima, transc rito, se transfo rmado em lei, frustra ria um dos aspecto s mais import antes do Projeto , que e o de fazer a nova autarq uia funcion ar com quadro de pessoa l integra do por servido res concur sados, a fim de que a Radio Tabaja ra renasç a em condiç ões de atuar dentro dos modern os padrõe s de eficiên ci racio nalidad e admin istrativ a.
+O art. 80, acima, transcrito, se transformado em lei, frustraria um dos aspectos mais importantes do Projeto, que e o de fazer a nova autarquia funcionar com quadro de pessoal integrado por servidores concursados, a fim de que a Radio Tabajara renasça em condições de atuar dentro dos modernos padrões de eficiênci racio nalidade administrativa.
 
 à GOVERNO 00 ESTADO OA PARAíBA -2-
 
@@ -111,30 +111,28 @@ Ao se referir a esses servidores, o administrati vista CELSO ANTONIO BANDEIRA DE
 
 & GOVERNO DO ESTADO DA PARAffiA -3,-
 
-"A Lei Maior não lhes quis dar nada além disto. Recusou conferi r-lhe a efetivaç ão, isto e , a integraç ão em cargo público e respecti va carreira. Expressa mente denegou -lhes tal direito , ao exigir concurso para que se efetivas sem."
+"A Lei Maior não lhes quis dar nada além disto. Recusou conferir-lhe a efetivação, isto e , a integração em cargo público e respectiva carreira. Expressamente denegou-lhes tal direito, ao exigir concurso para que se efetivas sem."
 
-Também inaceitá vel, pela sua manifes ta ilegalid~ de, a disposiç ão constan te do artigo 9o, oriunda de emenda apr2 vada pela Assembl éia Legisla tiva, conferin do aos servidor es,que tenham ingressa do na empresa até um ano antes da aprovaçã o do Projeto,
+Também inaceitável, pela sua manifesta ilegalid~ de, a disposição constante do artigo 9o, oriunda de emenda apr2 vada pela Assembléia Legislativa, conferindo aos servidores,que tenham ingressado na empresa até um ano antes da aprovação do Projeto,
 
 " uma pontuaçã o de cinco pontos de vantagem sobre os demais concorr entes no concurso de pr2 vas e títulos. "
 
-A disposiç ão em causa fere o princípi o da compe- titivida de que deve nortear os concurso s público s, como instrumento que deverá ser posto à disposiç ão dos interess ados habili tados, com igual oportuni dade de particip ação. Exceção apenas para os servidor es "estabil izados" aos quais a Constitu ição Federal, no § lo, do art. 19, das Disposiç ões Constitu cionais Transitó rias assegura a contagem do tempo de serviço "como títu lo quando se submeter em a concurso para fins de efetivaç ão ... "
+A disposição em causa fere o princípio da competitividade que deve nortear os concursos públicos, como instrumento que deverá ser posto à disposição dos interessados habili tados, com igual oportunidade de participação. Exceção apenas para os servidores "estabilizados" aos quais a Constituição Federal, no § lo, do art. 19, das Disposiç ões Constitu cionais Transitó rias assegura a contagem do tempo de serviço "como títu lo quando se submeterem a concurso para fins de efetivação... "
 
 Nesse sentido, a lição de HELY LOPES MEIRELLES:
 
-"Desde que o concurso visa selecion ar os candid~ tos mais capazes, é inadmis sível e tem sido jul gado inconst ituciona l, a concessa o inicial de vantagen s ou privilég ios a determin adas pessoas ou categor ias de servido res, porque isto cria desigual dade entre os concorr entes."
+"Desde que o concurso visa selecion ar os candid~ tos mais capazes, é inadmis sível e tem sido jul gado inconst ituciona l, a concessa o inicial de vantagen s ou privilég ios a determin adas pessoas ou categor ias de servido res, porque isto cria desigualdade entre os concorrentes."
 
-Na hipótese , o que se poderia estabele cer seria uma pontuaçã o diferenc iada para os particip antes com comprov ada experiên cia profissi onal em radiodif usão, através de uma norma
+Na hipótese, o que se poderia estabelecer seria uma pontuação diferenciada para os participantes com comprovada experiência profissional em radiodifusão, através de uma norma é GOVERNO 00 '5TAOO DA PARAíBA -4-
 
-é GOVERNO 00 '5TAO O DA PARA íBA -4-
+de caráter genérico, que pudesse aproveitar a todos os participantes, e não, apenas, a uma categoria, como prete nde o dispos~ tivo vetad o.
 
-de cará ter gené rico, que pude sse apro veita r a todo s os part ici- pant es, e não, apen as, a uma cate gori a, como prete nde o dispos~ tivo vetad o.
+Por tudo isso, veto os artigos so e 90, do Proje to de Lei 210/91, e o faço com fundamento no artig o 65, pará gra fo lo, da Cons titui ção do Esta do, por cons iderá -lo inconstitu - cion al.
 
-Por tudo isso , veto os artig os so e 90, do Proje to de Lei 210/9 1, e o faço com funda ment o no artig o 65, pará gra fo lo, da Cons titui ção do Esta do, por cons iderá -lo inco nstit u - cion al.
+Encaminhe-se o Projeto à Assembléia Legislativa' para os fins constitucionais previstos.
 
-Enca minh e-se o Proj eto à Asse mblé ia Legi slati va' para os fins cons tituc iona is prev istos .
+PALÃCIO DO GOVERNO DA PARAÍBA, em João Pess oa,14 de janeiro de 1992; 1040 da Proclamação da Repú blica .
 
-PALÃCIO DO GOVERNO DA PARAÍBA, em João Pess oa,14 de jane iro de 1992 ; 1040 da Procl amaç ão da Repú blica .
-
-//} {\_ ·~ Gove rnado r
+//} {\_ ·~ Governador
 
 JSJ/C Q.

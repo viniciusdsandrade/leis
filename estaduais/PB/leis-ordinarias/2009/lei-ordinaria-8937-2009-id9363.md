@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.937, de 27 de outubro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins. q:;p eSt8
 
 LEI foi publicada no DOE, nesta Data 4U {Q L ,tL ~~~~~------- Gf!r-?n,-,;; ['«(:-.;WIIV,. dl' R,~(I,.3trD de AfO:; f l i'()' .-.;1;)"""1 (I rólS,1 Civil do Govern~I.J(I!

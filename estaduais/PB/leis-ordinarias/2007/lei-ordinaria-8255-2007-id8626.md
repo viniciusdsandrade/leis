@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.255, de 25 de junho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ·~;enntCU, VCIIG V"' ""'" • •- - "
 
 LEI foi publicada no DOE. nesta Data :J6 06 o Ger ia Executiva de Registro de Atos e ' -:>f\ic;l<>r~" rt~ Casa Civil do Gc.vernador

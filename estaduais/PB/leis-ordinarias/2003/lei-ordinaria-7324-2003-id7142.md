@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.324, de 24 de abril de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEINº 7.324 , DE 2 4 DE ABRIL DE 2003
 
 Altera a Lei nº 7.033, de 29 de novembro de 2001, e dá outras providências.

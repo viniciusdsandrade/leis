@@ -13,30 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.664, de 22 de setembro de 2008
 
-,," ,....~ c c!.:ta
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-"
-
-ESTADO DA PARAÍ13A
-
-LEI N° 8 , 66~ , DE 22 DE DE 2008
-
-Dispõc sob l'c a dis pcnsa dc créditos tributários dc ICMS, constituídos ou não, rclati vos às opcraçõcs com veículos autolllotorcs II OVO S, efetuadas por mcio dc fatul'a mcnto dil'cto ao consumidol" na modalidade de a rrendalllcnto Illcl'cantil, leasin.g, c dá outnls pJ"Ovidências.
-
-O GOVE RN ADOR DO U:STADO DA PARAÍBA:
-
-Faço saber que o Poder Legis lati vo decreta e eu sanciono a seguinte Lei:
-
-**Art. 10** Fica dispensada a ex igência dos créd itos tributários, constituídos ou não, relat ivos às operações co m ve ícul os auto motores novos, efetuadas até 30 ele junho de 2008, por meio de faturamento direto ao co nsumidor na moclalidade de arrendamento Ill ercan til , leasing, na hipótese de não ter havido reco lhi mento elo ICMS sujeito ao regime ele sujeição passiva por substituição para o Estado da Paraíba, na concli ção de Es tado de loca lização do arrendatá ri o,
-
-Par:'grafo úni co. O di sposto neste artigo não autoriza rest itui ção ou com pensação de import âncias já pagas,
-
-**Art. 2°** Ficam co nva lid adas as operações de venda direta de veículos auto motores novos na moda lidade de arrendamento Ill erca ntil , leasing, ocorrid as até 30 de junho de 2008, na hi pótese do pagamento do Imposto so bre Operações Relativas à C ircul ação ele Mercadorias e sobre Prestações de Serviços de Transporte J nte restadua l e Intermunicipal e de COll1 unicação - ICMS, suj eito ao regime ele sujeição pass iva por substitui ção, te r sido efetuado para a unidade fede rada de loca lização do ar renelador. cp-'
+Certifico, para co devido: fins, que esta LE bola Data 23 09 08 chan Gerent
 
 ESTADO DA PARAÍBA
 
-Art. 3" Esta Lei entra e m vigor na data de s ua pub li cação, produ z indo efe itos a part ir de 10 de ju lh o de 2008.
+LEI N° 8.664 , DE 22 DE SETEMBRO DE 2008
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, e m .I oão Pessoa, 22 de "r.t"mbro de 2008; 120 0 da Proc lamação da Repúb li ca .
+Dispõe sobre a dispensa de créditos tributários de ICMS, constituídos ou não, relativos às operações com veículos automotores novos, efetuadas por meio de faturamento direto ao consumidor na modalidade de arrendamento mercantil, leasing, e dá outras providências.
 
-) 7/ ( , ~ CÁssrlJ eGNHA LIMA Governador
+O GOVERNADOR DO ESTADO DA PARAÍBA:
+
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+
+**Art. 1°** Fica dispensada a exigência dos créditos tributários, constituídos ou não, relativos às operações com veículos automotores novos, efetuadas até 30 de junho de 2008, por meio de faturamento direto ao consumidor na modalidade de arrendamento mercantil, leasing, na hipótese de não ter havido recolhimento do ICMS sujeito ao regime de sujeição passiva por substituição para o Estado da Paraíba, na condição de Estado de localização do arrendatário.
+
+**Parágrafo único.** O disposto neste artigo não autoriza restituição ou compensação de importâncias já pagas.
+
+**Art. 2°** Ficam convalidadas as operações de venda direta de veículos automotores novos na modalidade de arrendamento mercantil, leasing, ocorridas até 30 de junho de 2008, na hipótese do pagamento do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS, sujeito ao regime de sujeição passiva por substituição, ter sido efetuado para a unidade federada de localização do arrendador./
+
+ESTADO DA PARAÍBA
+
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação, produzindo efeitos a partir de 1° de julho de 2008.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 22 de setembro de 2008; 120° da Proclamação da República.
+
+CÁSSIO CUNHA LIMA Governador

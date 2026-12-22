@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.130, de 27 de outubro de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \* ESTADO DA PARAÍBA
 
 LEI N" 6 .130 , DE 27 DE outubro DE1995

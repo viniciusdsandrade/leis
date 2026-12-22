@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.447, de 02 de janeiro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certlfico, para os de~os ~ns, oue esta
 
 \*. ~!JfJ~~:es~oaro • =-~ . ' ;:'"d At-s7' Qnrêndll E'xecutlvc de ~efl'·~ ESTADO DA PARAÍBA L~'~çtoc~ac.saCMtdo

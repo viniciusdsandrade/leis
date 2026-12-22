@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 101, de 12 de julho de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico. pare os devidos fins. que .Sl
 
 LEI foi publicada no ooe li",,!} P!l!~, • •1.21 Cf; i.J.l \_\_ ;::·::~~,.f!A(::;;~~I:'!1~(c,~;;S;:~fZ,;~~ '.:;\_,,1- , ...... ,.0 ,\_ ••••• ~ ,

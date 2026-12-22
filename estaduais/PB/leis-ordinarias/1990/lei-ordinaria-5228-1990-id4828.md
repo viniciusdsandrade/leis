@@ -13,26 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.228, de 17 de janeiro de 1990
 
-GOVÊRNO DA PARAÍB A
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 s. 220 , de 17 de janeiro de 19 90
+LEI N.° 5.228 , de 17 de janeiro de 1990
 
-Reconh ece de Utilida de Públic a a Associ ação Comun itária de Cubati .
+Reconhece de Utilidade Pública a Associação Comunitária de Cubati.
 
-O GOVERNADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconh ecida de Utilida de Públic a, a Asso- na ciação Comun itária de Cubati , localiz ada a rua Padre Apolon io s/n, Cidade de Cubati -Pb.
+**Art. 1º** - Fica reconhecida de Utilidade Pública, a Associação Comunitária de Cubati, localizada a rua Padre Apolonio s/n, na Cidade de Cubati-Pb.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua pu-
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-blicaçã o, revoga das as dispos ições em contrá rio.
+PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de janeiro de 1990; 1028 da Proclamação da República.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa , 17 de janeiro de 1990; 102Q da Proclam ação da Repúbl ica.
+TARCESTO DE MIRANDA BURITY GOVERNADOR
 
-\_f~, \_.,(!J y- TARC!S IO DE MIRANDA BURITY GOVERNADOR
+José Morais de Souto Secretário da Justiça
 
-José Morais de Souto Secret ário da Justiç a
+/nvs MALICADO NO D. OFICIAL
 
-/nvs
+DESTA DATA
 
-l'(llLICA DO NO D. OFICIAL DESTA DA TA !a -- l/ / o / I .,l!:\_ ,\_,.....7<{ E,R NA OO R
+11940 GABINETE CIVIL DO GOVERNADO

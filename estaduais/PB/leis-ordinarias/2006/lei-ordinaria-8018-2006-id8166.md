@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.018, de 29 de maio de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \* PUBLICADO NO DIÃRIO OFICIAL NESTA DATA EM:~.r\_J\_Q ..\_\_t \_\_Ç!.I\_
 
 LEIN° s.o~s •

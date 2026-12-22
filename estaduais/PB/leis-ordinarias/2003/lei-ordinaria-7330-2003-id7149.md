@@ -13,28 +13,35 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.330, de 24 de abril de 2003
 
-RepL•blicado Oiârlo Oficial pUJ!UCADO D!ÃIUO OFICIAL DESTA OATA NESTA?TA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Em. 3o / 4 //)3 GABINETE CIVIL 00 GOVER"\*AOOR Em 'lf5 t .g\_ '/ 5 GABmETE CIVIL DO GOVE NA00R
+|  | Republicado Diário Oficial | PUBLICADO DIÁRIO OFICIAL |
+|---|---|---|
+|  | DESTA DATA |  |
+|  | 30 14 103 | 15T 4* 103 |
+| Em. _ |  | Em, : 45L" |
+|  | GABINETE CIVIL DO GOVERNADOR | GABINETE CIVIL DO GOVERNADOR |
+|  | ESTADO DA PARAÍBA | Republicado Diário Oficial |
+|  |  | DESTA DATA |
+|  |  | Em. 26 14 103 |
+| LEI N° 7.330 | , DE 24 DE abril DE 2003 | GABINETE CIVIL DO GOVERNADCR |
 
-ESTADO DA PARAÍBA Rep ublicado Diârio Oficial DESTA DATA
+Altera o Anexo Il da Lei n.° 5.634/92, acrescendo o quantitativo do cargo de Assessor Técnico Judiciário e dá outras providências.
 
-LEI Nº 7. 330 , DE 24 DE abril DE 2003 ~ ,J ff:3 . ~tNÊE CIVIL oo GoV fitiAOCR
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Altera o Anexo li da Lei n.0 5.634192, acrescendo o quantitativo do cargo de Assessor Técnico Judiciário e dá outras providências.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
+**Art. 1°** - Fixa em dez (10) o quantitativo do Cargo de Assessor Técnico Judiciário, Símbolo TJ-APJ-408, no Grupo de Assessoria do Poder Judiciário, constante do Anexo Il da Lei n. 5.634/92.
 
-**Art. 1º** - Fixa em dez (10) o quantitativo do Cargo de Assessor Técnico Judiciário, Símbolo TJ-APJ-408, no Grupo de Assessoria do Poder Judiciário, constante do Anexo li da Lei n. 5.634/92.
-
-**Art. 2°** - As despesas decorrentes desta Lei correrão à conta de recursos orçamentários próprios do Poder Judiciário.
+**Art. 2º** - As despesas decorrentes desta Lei correrão à conta de recursos orçamentários próprios do Poder Judiciário.
 
 **Art. 3°** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 4°** - Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 24 de abrida 2003; 114º da Proclamação da Re · ica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 24 de abride 2003; 114° da Proclamação da República.
 
-~1L1, Governador
+CÁGSIO CÚNHA CIMA Governador
 
-Publicada no o.o. de 25.04.03 por Incorreiao Republicada por Incorreção na Numeração.
+Publicada no D.O. de 25.04.03 por Incorreção Republicada por Incorreção na Numeração.

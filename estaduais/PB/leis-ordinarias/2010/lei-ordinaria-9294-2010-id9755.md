@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.294, de 22 de dezembro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que ejjta
 
 LEI foi publicada no DOE. Nesta Data. ,23 I (&.. \_U1.Q.lo :::: M P L iii r~ p/r O' [6in '" b ",:,; CC~' Gerência Executiva de RegIstro de Atos a

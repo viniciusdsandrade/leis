@@ -13,22 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.758, de 15 de abril de 2009
 
-~1! ' ~~a9:~'.~~\_i1B~;a C'<}i'l •
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-fiiii ~ \"J: .. ~AJ ..~:';l! \.::: '~ .... t·.:r.:;~·!a:ji'\_' .:';' \_':':~.'~ •• ~
+Certifico, para os devidos fins, que esta LE cada no DOE, nesta Dala 12/04109 11 Shen Geriacis Expcutiva de Registro de Atos e Legistação de Cana Civi de Governador
 
-L-',::,\_ .,. ...:.:.~·2C=.,·;:.~:.:i\'· I t ',:,"'/a--,'1.:.;;(':
+ESTADO DA PARAIBA
 
-ESTADO DA I>ARAJBA
+| LEI N° | 8.758 | DE | 15 DE | ABRIL | DE 2009. |
+|---|---|---|---|---|---|
+|  |  |  |  |  | Concede o Título de Cidadão |
+|  |  |  |  |  | Paraibano ao Senhor Antonio José |
+|  |  |  |  |  | Cavalcante (Tom |
 
-LEI N° 8.758 DE 15 DE ABRIL DE 2009.
+Cavalcante).
 
-Concede o Título de Cidadão I)araibano ao Senhor Antonio José Rodrigues Cavalcante (Tom Cavalcante).
+O GOVERNADOR DO ESTADO DA PARAIBA:
 
-o GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Podcr Legislativo decreta e eu sanciono li seg uinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. )0 Fica concedido o Título de Cidadão Paraibano ao SenhOl' Antônio José Rodrigues Cavalcante (Tom Cavalcante).
+**Art. 1°** Fica concedido o Título de Cidadão Paraibano
 
-Art. 2" Esta Lei entra em vigor na data de sua publi cação.
+ao Senhor Antônio José Rodrigues Cavalcante (Tom Cavalcante).
 
-PALÁCIO DO GOVERNO DO ESTADO DAPARAIBA, em João Pessoa, 15 de abril de 2009.; 121 0 da Proclamação da República.
+**Art. 2°** Esta Lei entra em vigor na data de sua
+
+publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DAPARAIBA, em João Pessoa, 15 de abril de 2009.; 121° da Proclamação da República.

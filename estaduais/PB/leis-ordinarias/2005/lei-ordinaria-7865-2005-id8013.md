@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.865, de 18 de novembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIÁRIO OFICI'"'' \_C)f'\NESTA DATA \_ EM.~/ \\ /~ GABINETE CIVIL DO GOVERNA~~
 
 LEI Nº 1. 865

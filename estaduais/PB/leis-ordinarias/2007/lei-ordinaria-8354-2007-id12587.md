@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.354, de 19 de outubro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 CertIfico. para os devidos fins, Que e1)
 
 LEI foi PUiôlCada no DOE, nesta Dala :JLt 101- Ioh.vx GerênclaifxeCUiív8 de Registro,de AiOll e Le9'slaçao da Casa Civil do Governador

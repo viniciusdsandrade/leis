@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.622, de 14 de dezembro de 1961
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~~ iiJJé GOvE:RNO DA PARAIBA
 
 L[I N.2.622 de 14 d. dezembro d. 19 61

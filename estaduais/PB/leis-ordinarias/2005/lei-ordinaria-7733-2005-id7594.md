@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.733, de 18 de maio de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 l'lJBLICADO NO OIARIO OFlCIAi. ~STA DATA Em,J.Jí\_l\_ílQ\_ i.Lti. 'W!INETE CML DO GOl/ERNADOfl ESTADO DA PARAÍBA
 
 LEI N° ;. 733 ' DE 18 DE MAIO DE2005

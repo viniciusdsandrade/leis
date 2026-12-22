@@ -13,22 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.272, de 17 de dezembro de 2010
 
-LEI N° 9.272 ,DE 17 DEdezembro DE 2010 AUTORJA:DEPUTADO FABIANO LUCEN A
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Concede o Título de Cidadão Paraibano ao Professor Carlos Alberto .J ales Costa.
+Certifico, para os devidos fra, Que astr 15) 1. PAL Dele 18 .20.10
+
+Goa:
+
+LEI N° 9.272 , DE 17 DEdezembro DE 2010
+
+AUTORIA:DEPUTADO FABIANO LUCENA
+
+Concede o Título de Cidadão Paraibano ao Professor Carlos Alberto Jales Costa.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder LegislaHvo decreta e eu sanciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** Fica concedido o Título de Cidadão Paraibano ao Professor Carlos Alberto J ales Cos ta.
+**Art. 1º** Fica concedido o Título de Cidadão Paraibano ao Professor Carlos Alberto Jales Costa.
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publicação .
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTAI)O DA PAR ÍBA. em João Pessoa'17
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa,17 dedezembro , de 2010; 122° da Proclamação da República.
 
-/2i de.:i ez embro ,de 2010; 1220 da Proclamação da República. /
+JOSE TARCINO MARANHA
 
-, JOSE T ( r
-
-'INO I l/f / /Zdlc. .- Ç/ ÃRÀNHAO " /
+Governador

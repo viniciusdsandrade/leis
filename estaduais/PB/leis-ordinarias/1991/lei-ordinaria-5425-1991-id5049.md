@@ -13,26 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.425, de 16 de julho de 1991
 
-GOVERN O DA PARAÍB A
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.425 , de 16 de julho de 19 91
+LEI N.° 5.425 , de 16 de julho de 1991
 
-Reconhe ce de Utilidad e Pública a Sociedade Benefic ente João Alves de Car valho, com sede e foro na cidade de Caiçara , neste Estado e dá outras prQ vidênci as.
+Reconhece de Utilidade Pública a sociedade Beneficente João Alves de Car valho, com sede e foro na cidade de Caiçara, neste Estado e dá outras pro vidências.
 
-O GOVERN ADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica reconhe cida de Utilidad e Pública a Sociedad e Benefic ente João Alves de Carvalho , com sede e foro na cidade de Caiçara , no Estado da Paraíba.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Sociedade Beneficente João Alves de Carvalho, com sede e foro na cidade de Caiçara, no Estado da Paraíba.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicaç ão.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revogam -se as disposiç ões em contrár io.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 16 de julho de 1991; 103Q da Proclam ação da Repúbli ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 16 de julho de 1991; 103º da Proclamação da República.
 
-Inaldo Rocha Leitão Secretá rio da Justiça
+LIMA
 
-CAE/nvs
+GOVERNADOR
 
-CIAL PUILICADO NO D. OFI DFSTA DATA \_j I'U 1a-J-} -· ... O.l::\_VE
+Inaldo Rocha Leitão Secretário da Justiça
 
-GO ltNADOR ÇAlIN'ETF • • "L DO -! -~-·-
+CAE/nvs MALICADO NO D. OFICIAL
+
+DESTA DATA =a 17. 07 / 192) GABINETE :.!!!. DO GOVERNADOR

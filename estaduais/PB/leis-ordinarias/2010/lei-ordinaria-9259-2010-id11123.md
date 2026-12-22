@@ -13,18 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.259, de 23 de novembro de 2010
 
-t:.J :1d'(.0 , f)arc t ..... '. 5 ~l,~ " ." :- ' ,'; \_ ~ " , ," , ;".. ,~l , ~!', ~ ' I, ,
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI NU 9.259 ,DE 23 DE NOVEMl3RO DE 2010 AUTORIA:DEPUTADO NIVALDO MANOEL
+Certinco, para os dowdor fins. qur:
 
-Concede o Titulo de Cidadão Paraibano ao Sr. Cláudio E"erson de Lima Gomes.
+LEI foi publicada no DC.3. peste Da 2411112010 Liza dicia Ecí \*Terência Executiva de Registro de Atos e I apelarão da Casa Civil do Governado
 
-O GOVERNADOR DO ESTADO DA PARAfDA:
+LEI N° 9.259 , DE 23 DE NOVEMBRO DE 2010
 
-Faço saber que o Poder Lcgislnlivo dccretu e eu snnciono a seguinte Lei:
+AUTORIA: DEPUTADO NIVALDO MANOEL
 
-Art. lU Fica concedido o T ítulo de Cidadão Paraibano ao Sr. Cláudio Everson de Lima Gomes .
+Concede o Título de Cidadão Paraibano ao Sr. Cláudio Everson de Lima Gomes.
 
-Art. 2" EstaLei entra em vigor na data de sua publicação
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍlIA. em João Pessoa. "d, oo.,moco, do 2010, 12('i'ro'I'~~d' R"'li',, )/dI!krlfólfiXlfA1, ,I . overnador . ÁO
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+
+**Art. 1°** Fica concedido o Título de Cidadão Paraibano ao Sr. Cláudio Everson de Lima Gomes.
+
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 23 de novembro, de 2010; 122º da Proclamação da República.
+
+Governador

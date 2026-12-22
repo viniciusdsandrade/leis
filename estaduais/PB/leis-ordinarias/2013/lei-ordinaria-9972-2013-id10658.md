@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.972, de 22 de abril de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAÍBA
 
 LEI N° 9.972 , DE 22 DE ABRIL DE 2013. AUTORIA: DEPUTADO VITURIANO DE ABREU

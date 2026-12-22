@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.871, de 25 de novembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ' DE 25 DE NOVEMBRO DE 2005
 
 Institui os Titulos "Amigo do Idoso" e "Empresa Amiga do Idoso" para as pessoas fisicas e jurídicas responsáveis por ações voltadas para a melhoria da qualidade de vida das pessoas com idade acima de 60 (sessenta) anos.

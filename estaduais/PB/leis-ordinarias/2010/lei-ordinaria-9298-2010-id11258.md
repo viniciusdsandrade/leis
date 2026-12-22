@@ -13,22 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.298, de 29 de dezembro de 2010
 
-LEI N° 9.298 ,DE 29 DE ,. 'ilr " ." - ' 3 ~,' (' [ ; ci~~ 1::;-;1: ,)~; ~ rJ~1 : : (~ r-' ;': f: "~ : ', ':-::" ':":";';' e l cgls1açtío da C~i i:: jJ C/vi! .,:j'.} G t j', "r:;i J ;;':.~~ ;..! '
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DEZEMBRO DE 2010 AUTORIA: DEPUTADO JOÃO GONÇALVES
+Conife: para es devidos fns, que este •2il0 aulicada no DO, nesta Data 30 112 1-2010
 
-Concede o Título de Cidadão Parniballo ao Doutor Gilberto Carneiro da Gama.
+Serência Executiva de Papel : C2 Aos e Legislação da Casa Civil do Govonado
+
+LEI N° 9.298 29 DE DEZEMBRO DE 2010
+
+AUTORIA: DEPUTADO JOÃO GONÇALVES
+
+Concede o Título de Cidadão Paraibano ao Doutor Gilberto Carneiro da Gama.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica concedido o título de cidadão paraibano ao Douto!' Gilberto CarneiI'o da Gnma, pelos relevantes serviços prestados ao ESlado da Paraíba,
+**Art. 1º** Fica concedido o título de cidadão paraibano ao Doutor Gilberto Carneiro da Gama, pelos relevantes serviços prestados ao Estado da Paraíba.
 
-Arl. 2" Esta Lei entra em vigor na data de sua publicação,
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DA PARAÍBA, cm João Pessoa, 29.. .."
+PALÁCIO DO GOVERNO DA PARAÍBA, em João Pessoa, 29..... de dezembro de 2010, 122° ano da Proclamação da República e 190° da Indopendência.
 
-de "" ....... 0 .... de 2010, 122 ano da Proclam a~ão da República e 19 0-~a-l117 endêllCia. uezem 1'0 /
-
-Jos9d ' ~HÃO.' GOVE NADOR i
+GOVERNADOR

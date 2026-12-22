@@ -13,22 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.255, de 16 de novembro de 2010
 
-Certifico, para os devidos lins, Que esta
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi publicada no DOE.
+Certifico, para os devidos fins, que esta
 
-Nesla Data. ~kLtL--1.2Qj? (M L ~ oÇ0.- Gorência Executiva do Rtlglntro do Atos (:I
+LEI foi publicada no DOE. Nesta Data, 1+ 11112010 sera ducia 5or Gerência Executiva do Regintro de Atos e Legislação da Casa Civil do Governador
 
-'\* legislação da CO!:iD Civil do Govornado r
+LEI N° 9.255 , DE 16 DE NOVEMBRO DE 2010
 
-LEI NU 9.255 ,DE 16 DE NOVEMIJHO OE 201(1 AUTORIA:DEPUTADO LrNDOLFO PIRES
+AUTORIA:DEPUTADO LINDOLFO PIRES
 
-Inclui no C:llendárío de Eventos Turís ticos do Estado da Paraíba, o Festival Sousa Moto Fcs l.
+Inclui no Calendário de Eventos Turísticos do Estado da Paraíba, o Festival Sousa Moto Fest.
 
-o GOVERNADOR no ESTADO DA PARAÍBA: Faço sober que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Ar!. 1" Fica incluído no Ca lendário de Eventos Turísticos do Estado da Paraíba. o Festival Sousa Moto \<'est, renlizado anualmente no Munic ípio ele Sonsa .
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Ar!. 2° ESIa Lei entra em vigOl na daW de sua publicação .
+**Art. 1º** Fica incluído no Calendário de Eventos Turísticos do Estado da Paraíba, o Festival Sousa Moto Fest, realizado anualmente no Município de Sousa.
 
-l' ALÁCIO DO GOVERNO DO ESTADO OA l' ARAÍUA , em João Pe ssoa. ue 16 . de 2010: 122° da Proc!amaçao da República. de novembro '\ .. ; I / I I /' i . ; : I / l "" ! /" ".' J OSd'A'RdINO 1\~;'{ftÃNiI:;\õ Govt'rnaelol'
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa. de novembre 2010: 122° da Proclamação da República.
+
+JOSE TARCINO MARÁNTÃO
+
+Governador

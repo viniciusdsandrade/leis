@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 215, de 05 de novembro de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins que este
 
 DOE, te la D a ta „ O ê JJi\_ /\_ 2 0 â 5 ■ ( /zn c A \ ESTADO DA PARAÍBA Gerência Executiva de Registro de Atos e Leaislacão da Casa Civil do Governado-

@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 110, de 20 de junho de 2001
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA r
 
 Casa de Epitácio Pessoa

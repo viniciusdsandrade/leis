@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.954, de 29 de março de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIARIO OflCIAL NESTA DATA ..,. .50 3 J J (!) 6 Cua (" vil llo Governad or
 
 LEINº 7.9S4 \* ESTADO DA PARAÍBA ,DE 29 DE MARÇO DE2006

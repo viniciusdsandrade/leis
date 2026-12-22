@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.581, de 17 de junho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 CNtlfi co, para c.s de-.,icJot: fir~t... que· m.\<:.
 
 LEi 10, p-.tb'.:,c::d;. 1.:: DOE. nr.:!.lr.. l':l~la ~tl,..Q.~~. 1Qf...~. r ~~ M~Q} -;~"'""''m"•-<~>• G~~~:'l~~...:t- E\t:.>t:Ltlv~J til' Rr:gi$1!'"! ó,.. ft.t!):; ~~ ! ·~é~'~ o?"ti"O:. (;~3 ~-t!f. 0(' G'JW:maw:•

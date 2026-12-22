@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.287, de 06 de julho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 C ,rtitico . para os devidos fins, c;:;e I<.Sfr-.
 
 LEI foi publicada no DOE, nesta Data 02 101: IO r o fbc... Gerência Executiva de Registro de Atos L C"·~I ~~.!',, -I " Casa Civil do Govemad,:

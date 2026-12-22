@@ -13,54 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.701, de 28 de dezembro de 1961
 
-GOV~RNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 2 .701 d, 28 de dezembro de 19 61
+LEI N. 2.701 de 28 de dezembro de 1961
 
-Cria o Município de ITAPORO ROCA e dá outras providências . -
+Cria o Município de ITAPORO ROCA e dá outras providências.
 
-o Governador do Estado ela Pal"afba:
+O Governador do Estado da Paraíba:
 
-Faço saber que o Poder Legislativo decreta e eu ::la!!. ciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu san ciono a seguinte Lei:
 
-Art. lQ - É criado o Munioípio de ITAPOROROCA, tendo por séde a Vila do mesmo nome, que fica elevada à oategoria de cidade, desmembrado do município de Mamanguape.
+**Art. 1º** - É criado o Município de ITAPOROROCA, tendo por séde a Vila do mesmo nome, que fica elevada à categoria de cidade, desmembrado do município de Mamanguape.
 
-**Parágrafo único** - O município ora criado terá os me smos limites do atual Distrito e constantes da vigente Lei de Divisão Administra tiva do Estado.
+**Parágrafo único** - O município ora criado terá mesmos limites do atual Distrito e constantes da vigente Lei de Divisão Administrativa do Estado.
 
-Art. 2Q - As eleições para Prefeito, Vice-Pref eito e Vereadores realizar-se-ão em data fixada pelo Tribunal Regional Eleitoral, de acôrdo com a Legislaçao em vigor.
+**Art. 2º** - As eleições para Prefeito, Vice-Prefeito • Vereadores realizar-se-ão em data fixada pelo Tribunal Regionel Eleitoral, de acôrdo com a Legislação em vigor.
 
-**Parágrafo único** - Será de sete (7) o número de Ver~ adores do municípi o . Ar t . 3Q - Fic a exti nto o Suboomissariad o de Polícia do antigo dis t rito e cri ad o o Comissar iado de Polícia de Itapororoca, com oa res pectivos Suplentes na f orma da Lei.
+**Parágrafo único** - Será de sete (7) o número de Vere adores do município.
 
-**Art. 4** Q - Fica pertenoendo a o município ora criado o Cartório de Re g is t ~o Civil das Pessoas Naturais do extinto D~
+**Art. 3º** - Fica extinto o Suboomissariado de Polícia do antigo distrito e criado o Comissariado de Polícia de Itapororoca, com os respectivos Suplentes na forma da Lei.
 
-to de Itapororooa, re s peit a dos os direitos do atual serventuá-
+**Art. 4º** - Fica pertencendo ao município ora criado • Cartório de Registro Civil das Pessoas Naturais do extinto Dia to de Itapororoca, respeitados os direitos do atual serventuário.
 
-rio.
+**Art. 5º** - Para ocorrer às despesas com a execução da presente Lei, fica o Poder Executivo autorizado a abrir cre PUBLICADO NO D.O.
 
-**Art. 5** Q - Para ocorr er às despesas com a execuçao da pres ente Lei, fica o Poder Exec utivo au~. ori z ad o a abrir cre
+1511 1A1A Fm 29/12° /1061
 
-1 i: \ ' : . \ ! ". ; '\ J ..' ~ .' I . t i . • , .
+LAAD Rep. 13-1-62
 
-r: \_, ~ '1 tA ./li ~..... '" . '\, ..~ •. \ .. ...~ .. .. I .-: I.~ I.A .. .
+GOVÊRNO DA PARAÍBA - 2-
 
-.......... . J~. ....... ..... . ... 1 ~.... - ,1 B -L.:iU
+dito especial até a importância de 0$500.000,00(quinhentos m11 cruzeiros).
 
-ítj.~~ , , ~;;; \'. if.fr«.
+**Art. 6º** - A instalação do novo município se dará
 
-GOV~RNO DA PARArSA - 2 -
+com a posse dos eleitos, Prefeito, Vice-Prefeito e Vereadores, de acôrdo com o art. 18 da Lei Estadual ne 321, de 8 de Janeiro de 1949, revogadas as disposições em contrário. Palacio do Govêrno do Estado de Paraíba, em João
 
-dito especial até a importância de ~$500.000,OO(quinhent oB mil
+Pessoa, 28 de Dezembro de 1961; 728 da Proclemação Proclamação da Repúbl1 ca.
 
-cruzeiros).
+....
 
-Art. 6Q - A instalação do novo município se dará
-
-com a posse dos eleitos, Prefeito, Vic&-Prefeito e Vereadores, de acôrdo com o art. 18 da Lei Estadual n Q 321, de 8 de janei-
-
-ro de 1949, revogadas as disposições em contrário.
-
-Palaci o do Govêrn o do Estado 6a Paraíbe, em João
-
-Pessoa, 28 de Dezembro de 1961 ; Repúbl1.
-
-ca.
+- •

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.883, de 25 de agosto de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, Que esta
 
 LEI foi publicada no DOE neste Data ~~~~ , : (:\_.~'2> :::i GerênCIa Executiva de Registro de At~s e l ~nlslacêo da Casa Civil do Govt'tf'nado!

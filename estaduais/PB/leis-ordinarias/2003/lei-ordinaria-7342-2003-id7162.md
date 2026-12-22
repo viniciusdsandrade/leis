@@ -13,26 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.342, de 10 de junho de 2003
 
-• ESTADO DA PARAÍBA PUllLICAOO lllÁll!O OFICIAL Em• NESTA DATA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-.141 o6 t0f3 GAS!NETE C1V!L DO GOVERNAl'.'.IOA
+PUBLICADO DIÁRIO OFICIAL
 
-LEI Nº 7.342 • DE 10 DE JUNHO DE 2003
+ESTADO DA PARAÍBA NESTA DATA Em. 11/ 06/08 GABINETE CIVIL DO GOVERNADOR
 
-Autoriza a doaçõo de um terreno urbano a União Federal - Justiça Federal de Primeira lnstlincla. Seçlio Campina Grande, e adota outras providências.
+LEI N° 7.342 • DE 10 DE JUNHO DE 2003
+
+Autoriza a doação de um terreno urbano a União Federal - Justiça Federal de Primeira Instância,
+
+Seção Campina Grande, e adota outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreto e eu sanciono a seguinte Lei;
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Ar!. 1° - Fica o Poder Executivo autorizado a doar a UNIÃO FEDERAL. para utlllzaçõo da JUSTIÇA FEDERAL DE 1° GRAU, Seçõo Judlclória de Campina Granc;le. um terreno urbano pertencente ao domínio do Estado da Paraíba. com aproximadamente 2.000 metros quadrados. situado no Bairro da Liberdade, contíguo ao Fórum da Justiça Federal, o qual possui os seguintes limites e confrontações: ao norte com o estacionamento da Justiça do Trabaho; ao oeste com o Fórum referido; ao sul e leste com terrenos de terceiros.
+**Art. 7º** - Fica o Poder Executivo autorizado a doar a UNIÃO FEDERAL, para utilização da JUSTIÇA FEDERAL DE 1º GRAU, Seção Judiciária de Campina Grande, um terreno urbano pertencente ao domínio do Estado da Paraíba, com aproximadamente 2.000 metros quadrados, situado no Bairro da Liberdade. contíguo ao Fórum da Justiça Federal, o qual possui os seguintes limites e confrontações: ao norte com o estacionamento da Justiça do Trabalho; ao oeste com o Fórum referido: ao sul e leste com terrenos de terceiros.
 
-Ar!. 2º - O terreno descrito no artigo precedente destina-se à construçõo de um estacionamento para o Fórum da Justiça Federal, Seçõo Campina Grande.
+**Art. 2º** - O terreno descrito no artigo precedente destina-se à construção de um estacionamento para o Fórum da justiça Federal, Seção Campina Grande.
 
-Ar!. 3" • É estipulado o prazo de 02 (dois) anos. a contar da data da assinatura da escritura de doaçõo, para o início das obras de construçõo da referida dependência. sob pena de reversõo do mesmo ao patrimônio estadual. independentemente de notificaçõo judicial.
+**Art. 3°** - É estipulado o prazo de 02 (dois) anos, a contar da data da assinatura da escritura de doação, para o início das obras de construção da referida dependência, sob pena de reversão do mesmo ao patrimônio estadual. independentemente de notificação judicial.
 
-Ar!. 4° • A Procuradoria Geral do Estado. através da Procuradoria do Domínio, promoveró a elaboraçõo dos atos necessórios à efetívaçõo da doaçõo autorizada por esta Lei.
+**Art. 4º** - A Procuradoria Geral do Estado, através da Procuradoria do Domínio, promoverá a elaboração dos atos necessários à efetivação da doação autorizada por esta Lei.
 
-Ar!. 5" • Esta Lei entra em vigor na dolo de sua publicaçõo. revogados as disposições em contrório.
+**Art. 5º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-'QCLL. PALÁCIO DO GOVERNO DO ESlADO DA PARAÍBA. em Joõo Pessoa, 10 """"'""=' .... "'--"' CÁSSIO CUNHA LIMA Governador
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 10 de junho de 2003; 114º da Proclamação da Republica
+
+CÁSSIO CUNHA LIMA Governador

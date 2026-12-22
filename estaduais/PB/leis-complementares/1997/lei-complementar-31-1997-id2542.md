@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 31, de 26 de dezembro de 1997
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAÍBA
 
 LEI COMPLEMENTAR 31,26 DE DEZEMBRO DE 1997 \* Altera dispositivo da Lei Complementar n. 0 27, de 24 de abril de 1997.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.760, de 08 de junho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9.760 ,DE 08 DE JUNHO DE 2012 AUTORIA: DEPUTADO VITURIANO DE ABREU
 
 Dispõe sobre a afixação de cartazes ou adesivos indicativos sobre a proibição da exigência de caução, de qualquer natureza, ou depósito prévio, nas internações emergenciais ou atendimentos a pacientes em hospitais, clinicas médicas e odontológicas, públicos, credenciados pelo SUS e privados, localizados no Estado da Paraíba, nos termos das Leis nO' 6.841/2000 e 9.597/2011, na forma que menciona, e dá outras providências.

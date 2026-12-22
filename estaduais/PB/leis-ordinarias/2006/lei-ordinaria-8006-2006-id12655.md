@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.006, de 29 de maio de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLlCAOO NO OIt>.R\O OF\C\r.L NESTA OATA M' Qf) I 6 ..... . .0.6.- .i E, ·.... ÇJ. .......:'\ ·..d Gov ernado r Casa CIVI o ESTADO DA PARAÍBA
 
 LEI N° 8006 ,DE 29 DE MAIO DE 2006

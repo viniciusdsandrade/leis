@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.799, de 06 de setembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI D t o f ;pub~uda/OS no ::f'; E, nesta Data
 
 " ~..Q.m..s G~rénoa Executiva de Registro de Atos e \_

@@ -13,88 +13,100 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.077, de 14 de abril de 2010
 
-Cria a Secretaria Especial de Estado de POUlica8 pábUcas para as Mulheres - SEPM, com alteraçlo de dlsposlllvos da Lei 0° &.186, de 16 de março de 2007; DIspOe sobre o Conselho Estadual dos DIreitos da Mulher - CEDM; Altera dlS'posltlvos da LeI 0° 5,432, de 19 de agosto de 1991, qoe dlsplle sobre a crlaçlO de abrigos para acolhlmeoto provisório de mulheres e crlaoças vitimas de vlolênda; Revoga 8 Lei 0° 7,930, de 04 de jsoelro de 2006, e dá outras providências co,', etatas.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-o PRESIDENTE EM EXERCíCIO DA ASSEMBLÉlA LEGISLATIVA DO ESI'ADO DA PARAÍBA; Faço saber que o Governador do Estado da Parelba adotou a Medida Provisória nO 149 de 08 de março de 2010; que a Assembléia LegislatiVa aprovou, e eu, Ricardo Marcelo, Presidente em E:oerdcio da Mesa da Legislativa, para os efeitos do disposto no art 63,·§ 3° e art. 62, § 7° da Constituição Estadual, com a redação dada pela Emenda QlnstituclOnal n° 06/1994, comblDado oom O § 2° do art. 6° da Resolução nO 98212005., PROMULGO, a seguinte Lei:
+Certifico, para os devidos fins; que esta
 
-Art. Fica criada, na Estrutura Organizacional 1° AdniiniSlÍlltiva do Poder Executivo, Secretaria Especial de Estado de PoUbcas Públicas para as Mulheres - SEPM, passando o mciso IV do artigo 1° da Lei n° ~. I86, de. 16 de março de 2007, a vigorar acrescido da seguinte aUnea "p" "Art. lG • ............................................,:.........,...... .... .......................................................................... ,
+ESTADO DA PARAIBA LEl to pubicada no DOE, nesta Data ASSEMBLÉIA LEGISLATIVA 15/.04.1002 Casa de Epitácio Pessoa Laradiviará\_ Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governade:
 
-IV - Núcleo ·Finallstico: ............................................................... ............ . ~
+LEIN° A.077 , DE 14 DE ABRIL DE 2010.
 
-p) Secretaria Especial de Estado de Pollticas Públicas para ·as·Mulheres - SEPM:
+Cris a Secretaria Especial de Estado de Políticas Públicas para as Mulheres - SEPM, com alteração de dispositivos da Lei n° 8.186, de 16 de março de 2007; Dispõe sobre o Conselho Estadual dos Direitos da Mulher - CEDM; Altera dispositivos da Lei n° 5.432, de 19 de agosto de 1991, que dispõe sobre a criação de abrigos para acolhimento provisório de mulheres e crianças vítimas de violência; Revoga a Lei n° 7.930, de 04 de janeiro de 2006, e dá outras providências correlatas.
 
-Art 2" Os artigos 3° da Lei nO. 8.186, de 16 de março de 2007; passa a vieOCW' acrescido do seguinte inciso XXIV:
+O PRESIDENTE EM EXERCÍCIO DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA;
 
-~'Art: 3° ..................................................... ........... 0.0 •
+Faço saber que o Governador do Estado da Paraíba adotou a Medida Provisória n° 149 de 08 de março de 2010; que a Assembléia Legislativa aprovou, e eu, Ricardo Marcelo, Presidente em Exercício da Mesa da Assemblela Legislativa, para os efeitos do disposto no art. 63, § 3° e art. 62, § 7º da Constituição Estadual, com a redação dada pela Emenda Constitucional n° 06/1994, combinado com o § 2º do art. 6° da Resolução n° 982/2005, PROMULGO, a seguinte Lei:
 
-... ... ... ........... .......... ., ............. ..................................... .
+**Art. 1º** Fica criada, na Estrutura Organizacional Administrativa do Poder Executivo, Secretaria Especial de Estado de Políticas Públicas para as Mulheres - SEPM, passando o inciso IV do artigo 1° da Lei n° 8.186, de 16 de março de 2007, a vigorar acrescido da seguinte alínea "p"
 
-XXIV - SECRETARIA ESPECIAL DE ESTADO DE POLITICAS PÚBLICAS PARA AS MULIIERES
+"Art. 1°..
 
-a) prestar assessoramento direto ao Chefe do Pocler Executi"" nos asSWltos atinentes à Secretaria;
+IV - Núcleo Finalístico:
 
-b) fol'mular, <:oordenar e propor polfticas públicas para as mulheres;
+p) Secretaria Especial de Estado de Políticas Públicas para as Mulheres - SEPM:
 
-c) articular pollticas transversais de gênero do Governo no espaço mwticipal, estadual e federal que efetivem os direitos humanos das mUlheres e avance na superaçllo das desigualdades; ti) elaborar e implementar campanhas educativas de combate a todo o tipo de dillcriminaçllo contra a mulher no IImbito estadual;
+**Art. 2°** Os artigos 3º da Lei n°. 8.186, de 16 de março de 2007; passa a vigorar acrescido do seguinte inciso XXIV:
 
-e) promover e executar programas de <:ooperaçllo com organismos públicos, privados, nacionais e intemaciOlUlis, voltados à implementaçllo da polltica; 1) participar de organismos governamentais de polltica para mulheres;
+"Art: 3°
+
+XXIV - SECRETARIA ESPECIAL DE ESTADO DE POLÍTICAS PÚBLICAS PARA AS MULHERES
+
+a) prestar assessoramento direto ao Chefe do Poder Executivo nos assuntos atinentes à Secretaria;
+
+b) formular, coordenar e propor políticas públicas para as mulheres;
+
+c) articular políticas transversais de gênero do Governo no espaço municipal, estadual e federal que efetivem os direitos humanos das mulheres e avance na superação das desigualdades;
+
+d) elaborar e implementar campanhas educativas de combate a todo o tipo de discriminação contra a mulher no âmbito estadual;
+
+e) promover e executar programas de cooperação com organismos públicos, privados, nacionais e internacionais, voltados à implementação da política;
+
+f) participar de organismos governamentais de política para mulheres;
 
 g) criar, instrumentalizar e coordenar o Conselho Estadual dos Direitos da Mulher."
 
-Art 3° - A alínea b, inciso l, do ar!. 4° da Lei nO. 8.186, de 1.6 de março de 2007, passa a vigorar com a seguinte redação:
+**Art. 3º** - A alínea b, inciso I, do art. 4° da Lei n°. 8.186, de 16 de março de 2007, passa a vigorar com a seguinte redação:
 
-"Art. 4° .................................................................... ..... , ........................................................................... ..
+"Art. 4°
 
-1- Direçllo Superior
+I - Direção Superior
 
 b) Gabinete do Secretário Executivo ou do Secretário Especial;
 
-Art 4· Ficam criados, acrescidos e integrados à Estrutura Organizacional da Adruinistração Direta do Poder Executivo Estadual os cargos de Secretário Especial da Secretaria Especial de Estado de PoUticas Públicas para as Mulheres (Simbolo CDS2), Chefe de Gabinete da Secretaria Especial de Estado de Politi!;l!S Públicas para as Mulheres (Simbolo CAD-3l,
+**Art. 4°** Ficam criados, acrescidos e integrados à Estrutura Organizacional da Administração Direta do Poder Executivo Estadual os cargos de Secretário Especial da Secretaria Especial de Estado de Políticas Públicas para as Mulheres (Símbolo CDS2), Chefe de Gabinete da Secretaria Especial de Estado de Políticas Públicas para as Mulheres (Simbolo CAD-3), secretário do Secretário Especial da Secretaria Especial de Estado de Políticas Públicas para as Mulheres (CAD-6), Gerente de Administração, Planejamento, Orçamento e Finanças da Secretaria Especial de Estado de Políticas Públicas para as Mulheres (Símbolo CGl-1) e Gerente Operacional de Implementação de Programas e Ações Temáticas (Símbolo CGF-2) da Secretaria Especial de Estado de Políticas Públicas para as Mulheres.
 
-Secretário do Secretário Especial da Secretaria Especial de Estado de l'oliticas Públicas para as Mulhetes (CAD-6), Gerente de Administração, Planejamento, Ocçamento e Finanças da Secretaria Especial de Estado de Pollticas Públicas para as Mulheres (Sirnbolo CGl-I) e Gerente Operacional de Implementaçllo de Programas e Ações Temáticas (Sfmbolo CGF-2) da Secretaria Especial de Estado de Polfticas Públicas para as Mulheres.
+**Parágrafo único.** A equipe complementar de servidores necessaria ao funcionamento da Secretaria Especial de Estado de Políticas Públicas para as Mulheres - SEPM poderá ser composta mediante requisição, autorizada pela Secretaria de Administração, de membros do quadro de servidores efetivos do Estado ou por intermédio de cargos de suporte técnico, administrativo e operacional da Estrutura Organizacional da Administração Direta do Poder Executivo Estadual, nomeados pelo Governador do Estado na forma do art. 86, inciso XX, da Constituição Estadual.
 
-Parágrafo 6Dico. A equipe complementar de servidores necessaria ao funcionamento da Secretaria Especial de Estado de PoUticas Públicas para as Mulheres - SEPM poderá ser composta mediante requisição, autorinda pela Secretaria de Administraçao, de membros do quadro de servidores efetivos do Estado ou por intermédio de cargos de suporte técnico. adntinistrativo e operacional da Estrutura Organizacional da AdminiSll'llção Direta do Poder Executivo Estadual, nomeados pelo Governador do Estado na forma do art. 86, inciso xx, da Constituiçilo EstaduaL.
+**Art. 5º** O Anexo IV da Lei n°. 8.186, de 16 de março de 2007, passa a vigorar acrescido do item 24, constante no Anexo Único desta
 
-Art. 5· O Anexo IV da Lei n°. 8.186, de 16 de março de 2007. passa a vigorar acrescido do item 24, constante no Anexo Único desta Lei.
+**Art. 6º** A competência dos órgãos e as atribuições dos dirigentes da Secretaria de Estado de Políticas Públicas para as Mulheres - SEPM serão definidas no Decreto de regulamentação desta Lei.
 
-Art. . 6" A compet!ncia dos órgllos e as atribuições dos dirigentes da Secretaria de Estado de Polfticas Públicas para as Mulheres - SEPM ser1lo definidas no Decreto de regulamentação desta Lei.
+**Art. 7º** O Conselho Estadual dos Direitos da Mulher - CEDM passará, a partir da data de publicação desta Lei, a ser vinculado à Secretaria de Estado de Políticas Públicas para as Mulheres - SEPM.
 
-Art. 7' O Conselho Estadual dos Direitos da Mulher - CEDM passará, a partir da data de publicaçllo desta Lei, a ser vinculado à Secretaria de Estado de Polfticas Públicas para as Mulheres - SEPM.
-
-Parágrafo ÚDlco. A estrutura, a atribuições e o funcionamento do Conselho Estadual dos Direitos da Mulher - CEDM serão disciplinados pelo Regimento Interno, o qual deverâ ser aprovado por
+Parágrafo Único. A estrutura, a atribuições e o funcionamento do Conselho Estadual dos Direitos da Mulher - CEDM serão disciplinados pelo Regimento Interno, o qual deverá ser aprovado por
 
 Decreto pelo Chefe do Poder Executivo.
 
-Art. 8" A Secretaria Especial de Estado de Polfticas Públicas para as Mulheres - SEPM prestarâ ao Conselho Estadual dos Direitos da Mulher - CEDM o suporte técnico, administrativo e financeiro necessário ao seu funcionamento, assim como também as demais Secr.etarias de Estado nele representadas:
+**Art. 8º** A Secretaria Especial de Estado de Políticas Públicas para as Mulheres - SEPM prestará ao Conselho Estadual dos Direitos da Mulher - CEDM o suporte técnico, administrativo e financeiro necessário ao seu funcionamento, assim como também as demais Secretarias de Estado nele representadas:
 
-'0 Art. Os artigos 10 e 3' da Lei n° 5.432, de 19 de agosto de 1991, passam a vigorar com a seguinte redaçilo:
+**Art. 9°** Os artigos 1º e 3º da Lei n° 5.432, de 19 de agosto de 1991, passam a vigorar com a seguinte redação:
 
-«Art, 1° Ficam criados os Abrigos que comporão a Rede Pública de Casas de Apoio, vinculados à Secretaria Especial de Estado de
+"Art: 1º Ficam criados os Abrigos que comporão a Rede Publica de Casas de Apoio, vinculados à Secretaria Especial de Estado de Políticas Públicas para as Mulheres - SEPM, para acolhimento provisório de mulheres vítimas de violência doméstica, principalmente fisica e psicológica, garantida sua segurança, manutenção, assistência jurídica, médica, psico-social, educacional e de inclusão no mercado de trabalho.
 
-l'oUticils Públicas para as Mulheres - SEPM, para acolltimento provisório de mulhe~es vitimas de violência doméstica, principalmente flsica e psicológica, garantida sua segurança, manutenç!o, assisltncia jurfdica, médica, psico-social, 'educacional e de inclusao no mercado de trabalho.
+**§ 1°** As mulheres e crianças vítimas de violência física e sexual serão encaminhadas às Casas de Abrigos pela Delegacia Especializada da Mulher, pelos Conselhos dos Direitos da Mulher Municipais e Estadual, e instituições afins.
 
-**§ 10** As mulheres e crianças vitimas de violência flsica e sexual serao encaminhadas às Casas de Abrigos pela Delegacia Especializada da Mulher, pelos Conselhos dos Direitos da Mulher Municipais e Estadual, e instituições afrns.
+**§ 2°** A Rede Pública de Casa de Apoio se constituira dos Abrigos com endereço, funcionamento e atendimento sigiloso e humanizado, bem como de Centros e Núcleos de Atendimento com o mesmo perfil, com tratamento e encaminhamento de mulheres vítimas de violência; que serão instalados em locais onde a incidência de violência contra a mulher justifique
 
-**§ 20** A Rede Pública de Casa de Apoio se constituirtl dos Abrigos com endereço, funcionamento e atendimento sigiloso e bmnanizado, bem como de Centros e Núcleos de Atendimento com o mesmo perfil, com tratamento e encaminhamento de mulheres vitimas de violência; que serao instalados em locais onde a incidência de violência contra a mulher justifique
+**Art. 3º** Fica criada uma Comissão Especial, vinculada a Secretaria Especial de Estado de Políticas Públicas para as Mulheres - SEPM, com a função de coordenar a implantação e funcionamento dos abrigos criados por esta Lei, composta por:
 
-........................................................................... ........
+1 - 01 (um) representante da Secretaria Especial de Estado de Políticas Públicas para as Mulheres - SEPM;
 
-**Art. 3°** Fica criada uma Comissao Especial, vinculada a Secretaria Especial de Estado de PoUticas Públicas para as Mullieres - SEPM, com a f\mçIlo de coordenar a implantaçao e funcionamento dos abrigos criados por esta Lei, composta por:
-
-I - OI (um) reptesentante da Secretaria Especial de Estado de PoBticas Públicas para as Mulheres· SEPM;
-
-II - Ol(urn) representante da Secretaria de Estado da Segurança e da Defesa Social;
+II - 01(um) representante da Secretaria de Estado da Segurança e da Defesa Social;
 
 III - 01 (um) representante da Secretaria de Estado do Desenvolvimento Humano;
 
-IV - OI (um) representante da Defensoria Pública;
+IV - 01 (um) representante da Defensoria Pública;
 
-V-OI (um) representante da Procuradoria GelaI de Justiça; VI • 01 (um) representante do Consellio Estadual dos Direitos da Mullier -SEDM; VII • 02 (dois) representantes do Movimento Social Organiudo das Mulheres, de livre escollia do Governador.
+V - 01 (um) representante da Procuradoria Geral de Justiça;
 
-PJlrágrafo Único. Os representantes da Comissão Especial serllo nomeados por ato do Governador do Estad ."
+VI - 01 (um) representante do Conselho Estadual dos Direitos da Mulher -SEDM;
 
-**Art. 10.** Esta Lei entra em vigor. com forca de Lei, na data de sua publicação.
+VII - 02 (dois) representantes do Movimento Social Organizado das Mulheres, de livre escolha do Governador.
 
-**Art. 11.** Revogam-se as disposições em contrário, em especial o disposto nos·artigos ,1° e 2° da Lei n°. 8.981, de 15 de dezembro de 2009, e a Lei n°. 7.930. de Q4 de janeirO de 2006.
+Parágrafo Único. Os representantes da Comissão Especial serão nomeados por ato do Governador do Estado."
 
-Paço da Legislativa do Estado da Parálba, " Casa de Epltllclo Pessoa", I~, 14 de abril de 201 0.
+**Art. 10.** Esta Lei entra em vigor, com forca de Lei, na data de sua publicação.
+
+**Art. 11.** Revogam-se as disposições em contrário, em especial o disposto nos artigos 1° e 2° da Lei n°. 8.981, de 15 de dezembro de 2009, e a Lei n°. 7.930, de 04 de janeiro de 2006.
+
+Paço da Assembléia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pessoa, 14 de abril de 2010. RIO DÖMARCELO

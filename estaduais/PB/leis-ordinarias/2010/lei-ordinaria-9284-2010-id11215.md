@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.284, de 17 de dezembro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9 . 284 ,DE 17 DE dezembro DE 2010 AUTORIA: DEPUTADO IVALDO MORAES
 
 Denomina de Vereador Valdemar Pereira Leite, a Rodovia PB-IOl, que liga a PB-087 ao Município de Malinhas, no Brejo Pamibano.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.973, de 25 de abril de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 tY CartlOco, por3 os devidos fi nS, ~lil! e. t, L E I loi Ilublicado no D O E. ~ - O i l / 9-0(3 Nesl. Dala, ~ ~~ ESTADO DA PARAÍBA ASSEMBLEIA LEGISLATIVA i1 cJ\ ,- º';Q\ /'" r ti ( 4 Gerência Ex~C.uti\' a d!:. r~ ~ gistro de Atos Casa de Epitácio Pessoa e Legisl~çãO da Caoa CIVIl do Governador
 
 LEI N° 9. 973DE25DE ABRIL DE 2013. AUTORIA: PODER EXECUTIVO

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.448, de 22 de abril de 1997
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 < « » , pm t e m m , qm «ii» l e i foípubrtesáãfibôòE, Nesta Del
 
 éáÉlM^MèmâíZSt e Legislaçãom Cus\* 4»il «loSovémaí» ESTADO DA PARAÍBA

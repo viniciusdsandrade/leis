@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.428, de 10 de dezembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico , para os devrclos fins, que estr·.
 
 LEI foi publicada no OE , r.esta Data ii~ ~LL~ \~~~.-n, <r- r;e:--ênc!;i f::·=-ecutiva d',.; :;~e'~is:r.·.. \,'!:; t •t··~ e l~·l ''""".".i~ .......;...1 (.~<~" - .... i. 11·! · .:#·.\ :..:. , -'"\ ,f!~'

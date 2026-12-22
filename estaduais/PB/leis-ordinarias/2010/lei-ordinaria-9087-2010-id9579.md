@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.087, de 12 de maio de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Cár\itico, para os devidos fins, que es... LEI
 
 ESTADO DA PARAíBA Gerênt::ia Executiva dB Regi$!ra de Atos e l ~ÇllslélÇaO da Casa Civil do GO'lemadc'

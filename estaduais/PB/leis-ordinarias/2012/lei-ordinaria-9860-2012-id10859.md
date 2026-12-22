@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.860, de 13 de julho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certific o, para os dovldos fins, '.l"P o· , ~ L. E I f o i publi cada n .:. I',' ~I ,,·; '" YC'" \_,13; () 3" J ·01 ;L ...\_.k.:::,,[": ~l9cQ,\_ .•M ""9.>..5'o( . G l:ró~IICi d u l iv u (.~ !;:d~J hl r'.: dI .J LoOit: I;'J/; ào.:1 d a C iJ bG C ivi l do GO,/f!;rn:.:idv(
 
 ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa

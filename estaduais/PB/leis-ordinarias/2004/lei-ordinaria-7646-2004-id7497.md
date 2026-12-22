@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.646, de 18 de agosto de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N" 1. 646 \* ESTADO DA PARAiBA , DE 18 DE AGOSTO DE2004
 
 Dá denominação à Unidade Educacional e determina outras providências.

@@ -13,24 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.849, de 06 de janeiro de 1994
 
-li GOVERN O DA PAI~AÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.849 , de 06 de janeiro de 19 94
+LEI N.° 5.849 , de 06 de janeiro de 1994
 
-Modifica disposi tivo da Lei no 5.700, de 07 de janeiro de 1993, e dá outras providê ncias.
+Modifica dispositivo da Lei n° 5.700, de 07 de janeiro de 1993, e dá outras providências.
 
-O GOVEHN ADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lo - O§ 20, do artigo 30 da Lei no 5.700, de 07 de janeiro de 1993, com a redação alterada pela Lei no 5.827, de 26 de novembro de 1993, passa a vigorar com os seguinte s termos:
+**Art. 1º** - O$ 29, do artigo 38 da Lei ne 5.700, de 07 de janeiro de 1993, com a redação alterada pela lei ne 5.827, de 26 de novembro de 1993, passa a vigorar com os seguintes termos:
 
-"§ 20 - As diversas carreira s de cargos do mencionado Grupo Ocupaci onal compreen dem 05 (cinco) níveis vertica is, em ordem crescen te de A a E, cujos valores terão uma diferenç a de 25% (vinte e cinco por cento), a partir do cargo inicial sobre o vencimento do nível imediata mente anterio r".
+"§ 28 - As diversas carreiras de cargos do mencionado Grupo Ocupacional compreendem 05 (cinco) níveis verticais, em ordem crescente de A a E, cujos valores terão uma diferença de 25% (vinte e cinco por cento), a partir do cargo inicial sobre o vencimento do nível imediatamente anterior".
 
-**Art. 20** - As despesas decorre ntes da aplicaçã o desta Lei correrão à conta da dotação orçamen tária própria , consign a- da no orçamen to do Estado ao Ministé rio Público.
+**Art. 2º** - As despesas decorrentes da aplicação desta Lei correrão à conta da dotação orçamentária própria, consignada no orçamento do Estado ao Ministério Público.
 
-**Art. 30** - Revogad as as disposiç ões em contrár io, e~ ta Lei entrará em vigor na data da sua publicaç ão, retroagi ndo seus efeitos a lo de dezembro de 1993.
+**Art. 3º** - Revogadas as disposições em contrário, es
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 06 de janeiro de 1994; 1060 da Proclam ação da Repúbli - ca.
+| ta Lei entrará em vigor na data da sua publicação, | retroagindo |
+|---|---|
+| seus efeitos a 1º de dezembro de 1993. |  |
+| PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em | João |
+| Pessoa, 06 de janeiro de 1994; 1068 da proclamação da Repúbli- |  |
+
+ca.
+
+Dien CICERO DE LUCENA CORADOR EM ExpRES
 
 CAE/nvs
 
-q4 NO D. OFICIAL DEST1' DATA ~--ºi: Dl . ,9\_ -·
+LICADO NO D. OFICIAL
+
+DESTA DATA = 07 DT SETE CIVI DO GOVERNADOR
+
+Teresa.

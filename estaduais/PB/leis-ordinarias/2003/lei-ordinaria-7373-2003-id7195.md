@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.373, de 16 de julho de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO OFICIAL "''r·· ".
 
 • ESTADO DA PARAfBA ASSEMBl.ÉA LEGISLATIVA cm• Eplt.6clo Penoa

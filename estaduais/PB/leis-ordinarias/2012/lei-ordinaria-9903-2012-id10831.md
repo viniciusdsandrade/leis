@@ -13,26 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.903, de 05 de outubro de 2012
 
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
-LEI foi publicada no DOE, No.'. Ca'., (; 1- I (C I :;l<.:JIJ c.~ C?! :14", 0 ç ri: Geréncla Exocutiva ôn R.og l ~:\rQ d~ Atos e Legislaç<"lo da C a~w Civil do Governador
+LEI foi publicada no DOE,
 
-ESTADO DA PARAíBA
+Nosta ala, O71 10 12012 (ara dícia sá Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
 
-LEL N° 9.903 ,DE 05 l)E OUTUBRO DE 2012 AUTORIA: DEPUTADO RANIERY PAULlJ'IO
+ESTADO DA PARAÍBA
 
-Reconhece como Manifestação Cultural a música Gospel e os cvcn tos a cll. relacionados c dá outras providências.
+LEI N° 9.903 , DE 05 DE OUTUBRO DE 2012
 
-o GOVERNADOR DO ESTADO DA PARAÍBA : Faço sabcr que o Poder Legislativo decreta c cu sanciono a seguinte Lci:
+AUTORIA: DEPUTADO RANIERY PAULINO
 
-Arl. 10 Ficam reconhecidos como lI1:lni fcstação cultural, a músi ca Gospel e os eventos a ela relacionados. e as demais manifestações.
+Reconhece como Manifestação Cultural a música Gospel e os eventos a ela relacionados e dá outras providências.
 
-Arl. ZO Declara a música c os eventos Gospel como manifestação cu ltural para os beneficios legais previstos na legislação estadual de incentivo à cultura.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-**Art. 3°** Esta Lei entra em VIgor na data de sua publicação.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAíBA, em João Pessoa, 05 de outubro
+**Art. 1º** Ficam reconhecidos como manifestação cultural, a música Gospel e os eventos a ela relacionados, e as demais manifestações.
 
-P<o"oo",'o do T)~ GdL.J , de 2012; 1240 da
+**Art. 2°** Declara a música e os eventos Gospel como manifestação cultural para os beneficios legais previstos na legislação estadual de incentivo à cultura.
 
-HICARDO VIEIRA COUTINHO GovcnUldor
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de outubro , de 2012; 124° da Proclamação da República.
+
+Pando Balel
+
+RICARDO VIEIRA COUTINHO
+
+Governador

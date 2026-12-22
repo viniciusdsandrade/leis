@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.087, de 01 de novembro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DfA=l!O OFICIAl
 
 JJ. . ../ EcM: ... Q~../ ... j)(? \_\_ \_ asa Civil c.!o Governador

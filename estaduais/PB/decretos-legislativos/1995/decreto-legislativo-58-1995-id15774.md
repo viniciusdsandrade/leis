@@ -13,22 +13,24 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 58, de 23 de fevereiro de 1995
 
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
 ESTADO DA PARAÍBA
 
-ASSEMBLÉIA LEGISLATIVA CASA DE EPITÁCiO PESSOA
+ASSEMBLÉIA LEGISLATIVA
 
-VECRETO LEGISLATIVO NQ 58 195
+CASA DE EPITÁCIO PESSOA
 
-Reajuòta a& fiemmenacoeò do Go- veAnadon. e do VAJiQ.-GoveA.nadofi- do Eòtado .
+DECRETO LEGISLATIVO NO 58 /95
 
-A ASSEMBLÊA LEGISLATIVA DECRETA:
+Reajusta as remunerações do Governador e do Vice-Governador do Estado.
 
-AnJL. 1Q - Aò n.emunefiaç.0eò do GoveAnadofi e do lHce-Govennadon. do Eòtado, vigenteò no meò de janeifio, òão fieajuòtadaò em 22, 07% {vinte e doii> in - teifioò e òete centeòimoò pon. cento), pan.a oò meòeò de faeveAeifio e mafiço de 1995.
+A ASSEMBLÉA LEGISLATIVA DECRETA:
 
-Panãgfia^o UnLco - A pafitifi do meò de a b n il de 1995 oò òubòZdioò do Goven.na.dofi e do Vice-Goven.na.dofi cofifiebpondenão fieòpectivamente a R$ 6.000, 00 4 .
+**Art. 1º** - As remunerações do Governador e do Vice-Governador do Estado, vigentes no mês de janeiro, são reajustadas em 22, 07% (vinte e dois inteiros e sete centésimos por cento), para os meses de fevereiro e março de 1995.
 
-[òeiò mil fieaiò) e R$ 4.000, 00 {quatfio mil fieaiò), mantidas oò fiepfieòentaçoeò no valofi de 50% (cinquenta pon. cento) doò òubòZdioò.
+Parágrafo Unico - A partir do mês de abril de 1995 as subsídios do Governador e do Vice-Governador corresponderão respectivamente a R$ 6.000,00 (seis mil reais) e R$ 4.000,00 (quatro mil reais), mantidas as representações valor de 50% (cinquenta por cento) dos subsidios.
 
-Afvt. 2Q - Ei t e Vecfieto Legiòlativo entna em vigon. na. na data de òua publicação, fietfioagindoJòeuò efieitoò a 10. de janeifio 1995.
+**Art. 2º** - Este Decreto Legislativo entra em vigor na na data de sua publicação, retroagindo/ seus efeitos a 1° de janeiro 1995.
 
-Vaco da Aòòembléia Legiòlativa do Eòtado da PafiaZha em, João Peò- òoa, 23 de £even.eino de 1995:
+Paço da Assembléia Legislativa do Estado da Paraíba em, João Pessoa, 23 de fevereiro de 1995:

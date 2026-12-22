@@ -13,26 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.481, de 15 de outubro de 1991
 
-GOVÊRN O DA Pl'\'RAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.481 , de 15 de outubro
+LEI N.° 5.481 , de 15 de outubro de 1991
 
-Reconhe ce de Utilidad e Pública a LOJA SIMBÕLICA AROLDO CRUZ N9 2.375 e dá ou tras providê ncias.
+Reconhece de Utilidade Pública a LOJA SIMBÓLICA AROLDO CRUZ N° 2.375 e dá ou tras providências.
 
-O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhe cida de Utilidad e Pública a LOJA SIMBÕLICA N9 2.375, com sede e foro em Campina Grande, nesse Estado, no Municíp io de Campina Grande.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a LOJA SIMBÓLICA N° 2.375, com sede e foro em Campina Grande, nesse Estado, no Município de Campina Grande.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicação .
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
 
-**Art. 39** - Revogam -se as disposiç ões em contrár io.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 15 de outubro de 1991; 1039 da Proclama ção da Repúbli ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 15 de outubro de 1991; 1038 da Proclamação da República.
 
-Inaldo Rocha Leitão Secretá rio da Cidadan ia e Justiça
+GOVERNADOR
+
+Inaldo Rocha Leitão Secretário da Cidadania e Justiça
 
 CAE/nvs
 
-J ... r «"".·' •.. ":~ ,,,,. ,
+TAL
 
-;,9 ~/ ~--·------ .-d iil )O R -- --
+1 :16 10 19 41

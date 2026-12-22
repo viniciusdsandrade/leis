@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.356, de 19 de outubro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 (;;ertlfico, para os devidos fins, que esta
 
 LEI foi publícada no DOE, nesta Data oIi /'1!l .. :':~ ~lOT . .. .\ @J Gerên~utiva de Registro de Ato" Le,~ slaçãQ da Casa Civil do Govemàti.~J

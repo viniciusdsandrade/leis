@@ -13,28 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.277, de 28 de junho de 1990
 
-lt' Q ,
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-GOV:f:RNO DA PARAÍBA '
+LEI N.° 5.277 , de 28 • de junho de 1990
 
-LEI N. 0 5.277 , de 28 de junho de 1990
-
-Reajusta salários dos servidore s da Universidade Estadual da Paraíba, e dá outras pr~ vidências .
+Reajusta salários dos servidores da Universidade Estadual da Paraíba, e dá outras pro vidências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 19** - Ficam reajustado s em 140% (cento e quarenta por cento) os valores dos salários dos servidore s da Universid ade Estadual da Paraíba - UEPB.
+**Art. 1º** - Ficam reajustados em 1408 (cento e quarenta por cento) os valores dos salários dos servidores da Universidade Estadual da Paraíba - UEPB.
 
-**Art. 29** - Esta lei entra em vigor na data de sua publicação, retroagind o seus efeitos ao dia 19 de junho de 1990.
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, retroagindo seus efeitos ao dia 18 de junho de 1990.
 
-**Art. 39** - Revogam-s e as disposiçõ es em contrário .
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 28 de junho de 1990; 1029 da Proclamaç ão da República .
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 28 de junho de 1990; 1029 da Proclamação da República.
 
-TARC!sro DE MIRANDA BURITY GOVERNADOR
+TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
-Jovani Paulo Neto Secretário da Administr ação
+Jovani Paulo Neto Secretário da Administração
 
-/nvs
+/nus MELICADO NO D. OFICIAL
 
-ICIAL fU IL IC A O O N O D. OF DESTA D AT A .. Jí J o 6 1 1 ,) 0 VE.11.NADOR Cü lN ET E CIVIL DO GO
+DESTA DATA Ra 29106 /1990 GABINETE CIVIL DO GOVERNADOR

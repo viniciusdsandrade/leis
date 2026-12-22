@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.967, de 30 de outubro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 r;erenc!"t [K';!C\ 'b..., Lh: ~ ~E\i,s\,(t de /..1(:, I P'l,,<I<l( 2Ic\ (I;" C.":'.-,8 Civl; ,,0 C;e'mrn~~r
 
 LEI N" 8.967 ,DE 30 DE OUTUBRO DE 2009 AUTORIA: DEPUTADO TRÓCOLLI JÚNIOR

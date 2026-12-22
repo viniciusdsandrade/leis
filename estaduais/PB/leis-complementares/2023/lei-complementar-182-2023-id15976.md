@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 182, de 27 de janeiro de 2023
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Cert1nco, para os devidos fins quê esta
 
 LEI COMPLEMENTAR foi publicada no DOE Nesta Data :18 I Oi I &oJ.3 ck°'~lx~· Gerência Executiva de Registro de Atos e ESTADO DA PARAÍBA Leqislacão da Casa Civil do Governado-

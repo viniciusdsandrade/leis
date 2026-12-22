@@ -13,106 +13,144 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.857, de 06 de julho de 2012
 
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
-LEI foi publicada no DOE NO"I" 0''',,, / -~ flJ\_u3: \ .~. \_\_.l\_.2Q.i;Lt /.- - ...1L:&1q, <w.QL.<2l.. ~ o.. Gcr~ !) c.ia E xscu liva do Hegistrõõ-:" e ':-'AI""O,-e- t. r.glf; Jn ção da Cosa Civil do Governndo r
+LEI foi publicada no DOE, Nesia Data. 08/ 07/2012 Lera dicia Sá Gerência Executiva de Registro de Alos e Legisiação da Casa Civil do Governador
 
-ESTADO DA PARAlsA
+ESTADO DA PARAÍBA
 
-LEI N° 9.857 • DE 06 DE JULHO DE 2012 AUTORIA: DEPUTADO ASSIS QUINTANS
+LEI N° 9.857 . DE 06 DE JULHO DE 2012
 
-Dispõe sobre a utilização e proteção da vegetação do Bioma da Caatinga e dá uutras providências.
+AUTORIA: DEPUTADO ASSIS QUINTANS
 
-O GOVERNADOR 00 ESTADO DA PARAÍBA:
+Dispõe sobre a utilização e proteção da vegetação do Bioma da Caatinga e dá outras providências.
 
-Faço saber que o Poder Legislativu decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-**Art. 10** Para o" efeitos desta Lei consideram-se integrantes do Bioma Caatinga as seguintes formações florestais nativas e ecossistemas associados, definidos pelo Mapa de Vegetação do Instituto Brasi leiro de Geografia e Estatística - 113GE.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Parágrafo único.** A exploração da vegetação nati va do Bioma Caatinga compreende o regi1ne de manejo florestal sustentável e o regi me de supressão de vegetação para uso alternativo do solo, nos termos da legislação vigente.
+**Art. 1°** Para os efeitos desta Lei consideram-se integrantes do Bioma Caatinga as seguintes formações florestais nativas e ecossistemas associados, definidos pelo Mapa de Vegetação do Instituto Brasileiro de Geografia e Estatística - JBGE.
 
-Art. 2" Consideram-se para os efeitos desta Lei:
+**Parágrafo único.** A exploração da vegetação nativa do Bioma Caatinga compreende o regime de manejo florestal sustentável e o regime de supressão de vegetação para uso alternativo do solo, nos termos da legislação vigente.
 
-I - Bioma: conjunto de diferentes ecossistemas, que possuem eerto nível de homogeneidade. São as comunidades biológicas, ou seja, as populações dc organismos da fauna e da flora interagindo entre si e interagindo também eom o ambiente físico chamado biótopo.
+**Art. 2º** Consideram-se para os efeitos desta Lei:
 
-Il - Biótopo: região que apresenta regularidade nas condições ambientais e nas populações animais e vegetais . Corresponde à mcnor parcela de um habitat que é ros ~ ível discernir geograficamente.
+I - Bioma: conjunto de diferentes ecossistemas, que
 
-pé'
+possuem certo nível de homogeneidade. São as comunidades biológicas, ou seja, as populações de organismos da fauna e da flora interagindo entre si e interagindo também com o ambiente físico chamado biótopo.
 
-IH - Ecossistema: designa o conjunto formado por todas as comunidades que vivem e interagem em determinada região e pelos fatores abiótieos que atuam sohre essas comunidades.
+Il - Biótopo: região que apresenta regularidade nas
 
-IV - Fatores abióticos: todas as int1uências que os seres vivos possam receber em um ecossistema, derivadas de a<;peetos flsieos, químicos ou fisico-químicos do meio ambiente, tais como a luz, a temperatura, o vento e outros.
+condições ambientais e nas populações animais e vegetais. Corresponde à menor parcela de um habitat que é possível discernir geograficamente.
 
-V - Fatores Bi6ticos: fatores ocasionados pela presença de seres vivos ou suas relações.
+III - Ecossistema: designa o conjunto formado por
 
-VI - Vegetação nativa: é aquela existente em áreas com espécies típicas do bioma, constituída de ambientes que ainda permanecem sob as formas originais ou antropizados.
+todas as comunidades que vivem e interagem em determinada região e pelos fatores abióticos que atuam sobre essas comunidades.
 
-VII - Floresta ~ plantadas: são aquelas constituídas por espécies nativas ou exóticas Intencionalmente cultivadas pelo ser humano.
+IV - Fatores abióticos: todas as influências que os
 
-VlII - Caatinga: bioma dominado por tipos de vegetação com características xerMila, caducifólia e espinhosa. São formações vegetai s secas, que compõem uma paisagem cálida com estratos, compostos por gramíneas , él rbustos e árvores de porte bai xo ou médio 3 (três) a 7 (sete) metros clt: altura, podendo ocorrer espécies dl: maior porte, entremeadas de outras espécies como as leguminosas , as cactáceas e as bromel iáceas.
+seres vivos possam receber em um ecossistema, derivadas de aspectos fisicos, químicos ou físico-químicos do meio ambiente, tais como a luz, a temperatura, o vento e outros.
 
-IX - Reposição florestal é a compensação do vo lum e de matéria-prima extraído de vegetação natural pelo volume de matéria-prima resultante de plantio florestal para geração de estoque ou recuperação de cobertura florestal.
+V - Fatores Bióticos: fatores ocasionados pela
 
-X - Uso alternativo do solo: substituição de florestas e formações sucessoras por outras cobertu ra~ do solo, tais como projetos de assentamento para rcfomm agrá ria, agropecuários, loteamentos , industriai s, de geração e transmissão de energia, de mineração e de transporte.
+presença de seres vivos ou suas relações.
 
-**Art. 3°** Ficam declaradas imunes de corte as espécies nativas situadas no domínio do Bjoma Caatinga no Estado da Paraíba
+VI - Vegetação nativa: é aquela existente em áreas
 
-r ( ,i ,/
+com espécies típicas do bioma, constituída de ambientes que ainda permanecem sob as formas originais ou antropizados.
 
-definida,> em Deliberação Normativa do Conselho de Proteção Amb".. ,,,,,, do Estado da Paraíba - COP AM
+VII - Florestas plantadas: são aquelas constituídas
 
-Parágrafo UnlCO. Excluem-se desta proibição as árvores plantadas com finalidade de aproveitamento econômico, em projetos florestais licenciados pelos órgãos competentes, ficando autorizada a coleta e utilização da~ sementes para multiplicação e estudos científicos.
+por espécies nativas ou exóticas intencionalmente cultivadas pelo ser humano.
 
-Art. 4" O corte, a supressão e a exploração da vegetação do Bioma Caatinga ohedecerão aos critérios definidos pelo órgão ambiental competente, aos demais artigos dcsta Lei c à legislação pertinente.
+VIII - Caatinga: bioma dominado por tipos de
 
-AI.i . 5" A ~ upressão de vegetação somente será permitida mediante autorização para o uso alternativo do solo, expedid a pelo órgão ambiental competente e do cumprimento da repos ição florestal ob ri gatória, quando da utilizaçâo c0mercial da madeira .
+vegetação com características xerófila, caducifólia e espinhosa. São formações vegetais secas, que compõem uma paisagem cálida com estratos, compostos por gramíneas, arbustos e árvores de porte baixo ou médio 3 (três) a 7 (sete) metros de altura, podendo ocorrer espécies de maior porte, entremeadas de outras espécies como as leguminosas, as cactáceas e as bromeliáceas.
 
-**§ 1°** Deverá ser apresentado o Estudo Fitossociológico para áreas superiores a 5,0 ha (cinco hectares), quando da so licitação da autorização de que trata o caput deste artigo.
+IX - Reposição florestal é a compensação do volume
 
-**§ 2°** Deverá ~e r apresentado o Estudo de Viabilidade Ambiental - EVA para áreas superiores a 50,0 ha (einquenta hectares) e inferiores a 100,0 ha (cem hectares ), quando da solicitação da autorização de que trata o caput deste artigo.
+de matéria-prima extraído de vegetação natural pelo volume de matéria-prima resultante de plantio florestal para geração de estoque ou recuperação de cobertura florestal.
 
-**§ 3°** Deverá ser apresentado o Estudo de rmpacto Am biental - ElA para áreas superiores a 100 ha (cem hectares), quando da so licitação da autorização de que trata o caput deste artigo.
+X - Uso alternativo do solo: substituição de florestas
 
-**§ 4°** Os pequenos proprietários rurais e os posseiros rurais familiares, ass im definidos pela legislação vigente. ficam dispensados da apresentação do Estudo Fitossociológico quando do
+e formações sucessoras por outras coberturas do solo, tais como projetos de assentamento para reforma agrária, agropecuários, loteamentos, industriais, de geração e transmissão de energia, de mineração e de transporte.
 
-i/ requerimento da solicitação para o uso alternativo do solo para áreas inferiores a 10,0 ha (dez hectares).
+**Art. 3°** Ficam declaradas imunes de corte as espécies
 
-rt/
+nativas situadas no domínio do Bioma Caatinga no Estado da Paraíba definidas em Deliberação Normativa do Conselho de Proteção Ambrunas do Estado da Paraíba - COPAM
 
-Art. 6" Os procedimentos c formas de cumprimento da reposição florestal obrigatória serão regulamentados por ato normativo do órgão ambiental eompctente.
+**Parágrafo único.** Excluem-se desta proibição as árvores plantadas com finalidade de aproveitamento econômico, em projetos florestais licenciados pelos órgãos competentes, ficando autorizada a coleta e utilização das sementes para multiplicação e estudos científicos.
 
-Parágrafo IID1CO. Enquanto não ocorrcr a regulamentação de que trata o caput deste artigo, a reposição florestal decorrente do uso alternativo do so lo seguirá as normas do órgão ambiental federal.
+**Art. 4º** O corte, a supressão e a exploração da vegetação do Bioma Caatinga ohedecerão aos critérios definidos pelo órgão ambiental competente, aos demais artigos desta Lei e à legislação pertinente.
 
-Art. 7" Ficam declaradas com restrições de corte e exploração as espécies nativas situadas no domínio do Bioma Caatinga no Estado da Paraíba abaixo relacionadas e aquelas definidas em Deliberação Normativa do Conselho de Proteção Ambiental do Estado da Paraíba - COPAM, com base em inventilrio florístico e fitossociológico que considere, 110 mínimo e de forma conjwlta, os parâmetros de frequência e densidade e seus respectivos valores:
+**Art. 5°** A supressão de vegetação somente será permitida mediante autorização para o uso alternativo do solo, expedida pelo órgão ambiental competente e do cumprimento da reposição florestal obrigatória, quando da utilização comercial da madeira.
 
-1- Anadenanthera colubrina (Vel1.) Brenan - Angico ;
+**§ 1°** Deverá ser apresentado o Estudo Fitossociológico para áreas superiores a 5,0 ha (cinco hectares), quando da solicitação da autorização de que trata o caput deste artigo.
 
-II - Sideroxvlon obtusifolium (Roem & Schult) T.D .Penll. - Quixabeira; 1lI - Ceiba glaziovii (Kuntze) K. Schum. - Barriguda;
+**§ 2°** Deverá ser apresentado o Estudo de Viabilidade Ambiental - EVA para áreas superiores a 50,0 ha (cinquenta hectares) e inferiores a 100,0 ha (cem hectares), quando da solicitação da autorização de que trata o caput deste artigo.
 
-IV - Comruiphora leptophloeos (Marl.) l8. Gillelt - 1mburana de eambão; .
+**§ 3º** Deverá ser apresentado o Estudo de Impacto Ambiental - EIA para áreas superiores a 100 ha (cem hectares), quando da solicitação da autorização de que trata o caput deste artigo.
 
-V - Handrounthus impeti ginosus (Marl. ex De.) Mattos - Pau O'arco roxo;
+**§ 4°** Os pequenos proprietários rurais e os posseiros rurais familiares, assim definidos pela legislação vigente, ficam dispensados da apresentação do Estudo Fitossociológico quando do requerimento da solicitação para o uso alternativo do solo para áreas inferiores a 10,0 ha (dez hectares).
 
-Vl- Myracrodruon urundeuva (Al1emão) -Aroeira;
+**Art. 6°** Os procedimentos e formas de cumprimento
 
-VII - Libidibia ferrea (Marl. ex Tul.) L.R Queiroz - Pau ferro; VIII .- TabcbllÍa aurea (Silva Manso) S. Moore Cra ibeira
+da reposição florestal obrigatória serão regulamentados por ato normativo do órgão ambiental competente.
 
-IX - Schinopsis brasiJiensis (Engl.) - Barauna
+**Parágrafo único.** Enquanto não ocorrer
+
+regulamentação de que trata o caput deste artigo, a reposição florestal decorrente do uso alternativo do solo seguirá as normas do órgão ambiental federal.
+
+**Art. 7°** Ficam declaradas com restrições de corte e
+
+exploração as espécies nativas situadas no domínio do Bioma Caatinga no Estado da Paraíba abaixo relacionadas e aquelas definidas em Deliberação Normativa do Conselho de Proteção Ambiental do Estado da Paraíba - COPAM, com base em inventário florístico e fitossociológico que considere, no mínimo e de forma conjunta, os parâmetros de frequência e densidade e seus respectivos valores:
+
+1 - Anadenanthera colubrina (Vell.) Brenan - Angico;
+
+Il - Sideroxvlon obtusifolium (Roem & Schult)
+
+T.D.Penn. - Quixabeira;
+
+III - Ceiba glaziovii (Kuntze) K. Schum. - Barriguda;
+
+IV - Commiphora leptophloeos (Mart.) J.B. Gillett -
+
+Imburana de cambão; - Handroanthus imperiginosus (Mar. ex DC.) Mattos - Pau D'arco roxo;
+
+VI - Myracrodruon urundeuva (Allemão) -Aroeira;
+
+VII - Libidibia ferrea (Mart. ex Tul.) L.R. Queiroz -
+
+Pau ferro;
+
+VIII - Tabebuia aurea (Silva Manso) S. Moore -
+
+Craibeira
+
+IX - Schinopsis brasiliensis (Engl.) - Barauna
 
 X - Amburana cearensis (Ducke) - Cumaru
 
-re
+**Parágrafo único.** Excluem-se dessas restrições as árvores plantadas com finalidade de aproveitamento econômico, em projetos florestais licenciados pelo órgão ambiental competente, devendo-se, no entanto, a exploração, corte ou supressão, ser previamente aprovada.
 
-**Parágrafo único.** Excluem-se dessas restrições as árvores plantadas com finalidade de aproveitamento econômico, em projetos florestais licenciados pelo órgão ambiental competente, devcndo- se, no entanto, a exploração, corte ou supressão, ser previamente aprovada.
+**Art. 8°** Será exigida a autorização de uso alternativo
 
-**Art. 8°** Será exigida a autorização de uso alternativo cio solo, mediante procedimento específico, incluindo exigência do Plano de Corte e cálculo de estimativa de volume, de acordo com Termo ele Referência do órgão ambiental competente nos casos onde ocorrer a exploração comercial de produtos t: subprodutos vegetais, ou que o enriquecimento ecológico exigir a supressão de espécies exóticas não plantadas através de projetos aprovados pelo órgão ambiental competente.
+do solo, mediante procedimento específico, incluindo exigência do Plano de Corte e cálculo de estimativa de volume, de acordo com Termo de Referência do órgão ambiental competente nos casos onde ocorrer a exploração comercial de produtos e subprodutos vegetais, ou que o enriquecimento ecológico exigir a supressão de espécies exóticas não plantadas através de projetos aprovados pelo órgão ambiental competente.
 
-Art. 9" Esta l.ei entra em vigor na data de sua publicação e deverá ser regulamentada num prazo máximo de 180 (cento e oitenta) dias.
+**Art. 9°** Esta lei entra em vigor na data de sua
+
+publicação e deverá ser regulamentada num prazo máximo de 180 (cento e oitenta) dias.
 
 **Art. 10.** Revogam-se as disposições em contrário.
 
-PALÁCIO no GOVERNO DO ESTADO DA
+PALÁCIO DO GOVERNO DO ESTADO DA
 
-\ ]'ARAÍBA, em João Pessoa, Q!i. de julho I'm, lam.,'o da nu~ , de 2012', 1240 da '1
+PARAÍBA, em João Pessoa, Q6 de julho , de 2012; 124° da Proclamação da República.
 
-I RICARDO VllilRA COUTINHO Governador
+cando tala
+
+RICARDO VIEIRA COUTINHO
+
+Governador

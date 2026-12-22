@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 197, de 29 de julho de 2024
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, paraosdevidos fins que estê
 
 LEI COMPLtMENTAR foi publicada nc DO~ta . O l..JEj ~4 ESTADO DA PARAÍBA Gerência Executiva de Registro de Atos e Leaislacão da Casa Civil do Governadoy

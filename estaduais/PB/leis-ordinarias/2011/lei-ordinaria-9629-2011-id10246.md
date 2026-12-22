@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.629, de 27 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para 0& devldO~ fins, que esta
 
 LEI foi publicada no DOE, Ne.ta Date) 1/ m I.. " . i/J.. d% 0\ \_\_ ' .. LiA?(J. 0""--- . \(;\ C7\ ......- cÀ..\_ \_ Gerência Executiva de Registro de Alo,; e Legislaçio da Cala Civil do Gov"rnador

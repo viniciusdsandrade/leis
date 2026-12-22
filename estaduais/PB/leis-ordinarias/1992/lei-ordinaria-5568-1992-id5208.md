@@ -13,24 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.568, de 13 de abril de 1992
 
-GOV ÊRN O DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.56 8 , de 13 de abr il de 19 92
+LEI N.° 5.568 , de 13 de abril de 19 92
 
-Rec onh ece de util ida de púb lica a Assoc iaçã o dos Tra balh ado res Rur ais de Faz end inha , em Ped ras de Fog o-Pb .
+Reconhece de utilidade pública a Associação dos Trabalhadores Rurais de Fazendinha, em Pedras de Fogo-pb.
 
-O GOV ERN ADO R DO EST ADO DA PARAÍB A: faço saber que o Pode r Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art . 10 - Fic a reco nhe cida de util ida de púb lica a Assoc iaçã o dos Tra balh ado res Rur ais de Faz end inha , no Mun icíp io de Pedra s de Fog o-Pb .
+**Art. 1º** - Fica reconhecida de utilidade pública a Associação dos Trabalhadores Rurais de Fazendinha, no Município de Pedras de Fogo-pb.
 
-Art . 20 - Est a Lei ent ra em vig or na dat a de sua public açã o.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-Art . 30 - Rev ogam -se as disp osiç ões em con trár io.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PAR A!BA, em João Pes - soa, 13 de abr il de 199 2; 104 0 da Pro clam ação da Rep úbli ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 13 de abril de 1992; 1048 da Proclamação da República.
 
-Ina ldo Roc ha Lei tão Sec retá rio da Cid ada nia e Jus tiça
+GOVERNADOR
 
-CAE /nvs
+Inaldo Rocha Leitão Secretário da Cidadania e Justiça
 
-flWUCA DO N O D~TA D. OFIC IAL ,\_-!!iJ\_\_ DATA tl.f / l' '"l..Z.
+CAE/nvs
+
+MALICADO NO D. OFICIAL
+
+DESTA DATA 241. 04 / 1992 BIBINETE CIVIL DO GOYERYADOR

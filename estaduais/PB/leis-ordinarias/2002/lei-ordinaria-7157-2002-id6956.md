@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.157, de 23 de agosto de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN.º 7.157 , DE 23 DE AGOSTO DE 2002
 
 recursos estaduais para os respectivos Municípios, e

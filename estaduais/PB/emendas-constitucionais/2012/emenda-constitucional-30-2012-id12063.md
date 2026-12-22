@@ -13,30 +13,46 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 30, de 19 de dezembro de 2012
 
-ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA "Casa de Epitácio Pessoa"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-,•,·-.:-·--;-·, ' :·->-,-,-:.·.. ·,
+ESTADO DA PARAÍBA
 
-Altera o inciso VII do art. · 2P da/.Constituição Estadual para direçi.oriar oEstado e ós)NJ.-gnicípios, m.1. concretizaç~º d~~;:iJir~itos sociais, à reáli~~~ão da folicidade indtyid~~té:te:rêço.letiva; e acrescenf~;)\_cpmo objetivos p.tiQtitá:t,~f-E<Iô-. Estado••.· Paraibaiíot a ·"f ,tfti~::~:{tl~ll!~~if!!!Í-ÍÍ:~!lt•• e os diréif~if à
+ASSEMBLÉIA LEGISLATIVA
 
-A MESA ójiitssFJMÜJ.Jf.IA L·ÊÔiSLÂ.1:I~ÂtDO ESTADO n.A};\ PA.J{1íBA, nos termo~.dof{J 0 iij{?,)~.62, ·da•.G~'.ti~titµi9,~6iitadual, promulga~{::J segµit1te Emenda ao texto.f+911stitj.içípíj\_a1:,. · · · · · · ·· ·
+"Casa de Epitácio Pessoa"
 
-·.·-, .· ·.·\_ .,\_·•.•, . ··,\_·- ,,\_ ; · ·;
+EMENDA CONSTITUCIONAL N° 30, DE 19DEZEMBRO DE 2012.
 
-\ :·i>/-~-,r~ ·i ••••••••••••••••• º ..........:.}~\\ \_:\_~- ~ . .:,.~::-f/;}} }/~:;.
+Altera o inciso VII do art. 2º da Constituição Estadual para direcionar o Estado e os Municípios, na concretização dos direitos sociais, à realização da felicidade individual e coletiva, e acrescenta, como objetivos prioritários do Estado Paraibano, a assistência a pessoas desabrigadas e os direitos à saúde e ao bem-estar social.
 
-VHi--,garantia dos direitos sociais, essenciais à bus5ªr~.a/felicidade, dentre eles, o bém--e·· s.·.•.t·.·. ª.r. '·. .·. .ª· educação, a saúde, a segurida.·d·•···e. .· ·.·.·.•.·. . .s. . •o· ·.·.·. c·•·i·:i. t o ensino, a habitação, o transpõlt~/0º• laz~r, ·. a alimentação, . a .s~gµr:~ça, . a proteção à maternidade, à infância ({ft,v~lhice, e./~as~i~t,~.l}fi\_à\às<pessôas desabrigadas por determinação do Poder Píiblico, para >atêhdêr- :11.eêessidade de interesse da coletividade, e vítimas de desastres naturais." ·
+A MESA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA, nos termos do § 3° do art. 62, da Constituição Estadual, promulga a seguinte Emenda ao texto Constitucional:
 
-........................................................................................ "(NR)
+**Art. 1°** O inciso VII do art. 2° da Constituição Estadual passa a vigorar com a seguinte redação:
 
-**Art. 2º** Esta Emenda Constitucional entra em vigor na data de sua publicação.
+"Art. 2°
 
-Paço da Assembléia Leg· lativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pessoa, 19 d ezembro de 2012.
+VII - garantia dos direitos sociais, essenciais à busca da felicidade, dentre eles, o bem-estar, a educação, a saúde, a seguridade social, o ensino, a habitação, o transporte, o lazer, a alimentação, a segurança, a proteção à maternidade, à infância e à velhice, e a assistência às pessoas desabrigadas por determinação do Poder Público, para atender necessidade de interesse da coletividade, e vítimas de desastres naturais."
 
-.·:· ' ...:.·::::'.\:.' ... ·:: .-.\_ .
+"(NR)
 
-·.•§õ~ t ií
+**Art. 2°** Esta Emenda Constitucional entra em vigor na data de sua publicação.
 
-··~ · UCIAN 3º 'Vice-Presidente ; ,
+faço da Assembleia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pessoa, 19 de dezembro de 2012.
 
-·. 2 º :Secretário.
+RDO MARCEMA Presidente
+
+alado (mei TRÓCOLLI JUNIOR
+
+Калерии 2ª Vice-Presidente
+
+JAND VITY CARNEIRO
+
+3° Vice-Presidente Cine-Presidente
+
+ARTIDO MONTEIRO
+
+BRANCO MIA DES 1° Secretário 2º Secretário
+
+ausaumialo
+
+GILMA GERMANO

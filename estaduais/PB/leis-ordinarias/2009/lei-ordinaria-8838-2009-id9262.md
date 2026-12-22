@@ -13,20 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.838, de 12 de junho de 2009
 
-. . ... ~,
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-·t J· .. , '1 . '· .• 11 ,1• : • ... "í. .... • • 1 - ·~ :;.\_,1-
+Certifico, para oa devida fina, que esta
 
-LEI No 8 . R~n , DE 1 ? DE .ltJNIIO DE 2009 AUTORIA: l>l~: t>t J TAI)O GlJILIIERME ALMEIDA
+LEi foi publicado no D0E, nesta Data H106101
 
-Reconhece de Utilidade Pública a União Secundarista Estudantil da Paraiba USEP, localizada no Município de João Pessoa, neste Estado.
+Gerêncie Executiva e Registro de Atos e Legislação da Casa Civil do Govemador
+
+LEI N" 8.838 , DE 12 DE JUNHO DE 2009
+
+AUTORIA: DEPUTADO GUILHERME ALMEIDA
+
+Reconhece de Utilidade Pública a União Secundarista Estudantil da Paraíba - USEP, localizada no Município de João Pessoa, neste Estado.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legis lativo dec reta c c u sanciono a seguint e Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lo fica reconhecida de Utilidade Pública a União Secundarista Estudantil da Paraíba - USEP. local izada no Município de João Pes<;oa. neste I stado.
+**Art. 1°** Fica reconhecida de Utilidade Pública a União Secundarista Estudantil da Paraiba - USEP, localizada no Município de João Pessoa. neste Estado.
 
-Art. r Esta Lei e ntra e m vigor na data de sua publ icação.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO COVERNO DO I~STADO DA PARAÍBA. e m João Pessoa~ I ? de Jtmh o .dc2009: 12l :~ da Proclamação da Rcpúbli(;<t.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA. em João Pessoa. 1? de iunho , de 2009: 121ª da Proclamação da República.
+
+Governador

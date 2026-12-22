@@ -13,30 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.923, de 27 de novembro de 2012
 
-íW
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-li ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA Casa do Epil3Clo Pessoa
+Cataco, para os devidos fias, que est L. T.: foi publicada no D CE 155: 07.30 далиста . Gerias e Legislaçao de Cosa Cra A Comedor
 
-LEI N" 9.923, DE 27 DE NOVEMTIRO DE 2012. AUTORIA: DEPUTADO ASSJS QUINTANS
+ESTADO DA PARAÍBA
 
-Olwigu us empresas de planos de saúde u autoriWl" todos os exames, que exijam all1\lisc prévia, cm um prazo máximo dc 24hOO (vinte e quatro) horas, quando o pa cicn te for idoso.
+ASSEMBLÉIA LEGISLATIVA
 
-O PRESIDENTE DA ASSEMBLÉiA LEGISLATlV A DO ESTADO DA l)ARAÍBA Faz saber que 3 Assemblé ia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3° c/c o § 7° do art. 65, da Constituição Estadual, Promul go a seguint e Lei:
+Casa de Epitácio Pessoa
 
-**Art. 10** Fi cam as empresas de planos de saúde obr igadas a autori7A'lr todos os exames, que neccss ikm de análise préviü, em um p razo máximo de 24hOO (vinte c quatro) horas, contado a partir do momento em que fi empresa for demandada, qu ando o paciente for pessoa idosa.
+LEI N° 9.923, DE 27 DE NOVEMBRO DE 2012.
 
-Panígrnfo único. (~ cons id erada idosa, 3 pessoa aeima de 60 (sessenta) anos.
+AUTORIA: DEPUTADO ASSIS QUINTANS
 
-**Art. 20** As emp resas que descump rire m es ta Lei ficarão sujeitas os seguintes penalidades:
+Obriga as empresas de planos de saúde a autorizar todos os exames, que exijam análise prévia, em um prazo máximo de 24h00 (vinte e quatro) horas, quando o paciente for idoso.
 
-1- advcrtênci;J, quand o da pri me ira autuação da in fração;
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA
 
-II - multa, quando da segunda au tu ação.
+Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3° c/c o § 7° do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-Parágrnfo único. A l11ulta previsto no inci so li deste art igo scrá fixada no valor cle 5.000(cinco mil) UFIR's por dia ultrapa ssado.
+**Art. 1º** Ficam as empresas de planos de saúde obrigadas a autorizar todos os exames, que necessitem de análise prévia, em um prazo máximo de 24h00 (vinte e quatro) horas, contado a partir do momento em que a empresa for demandada, quando o paciente for pessoa idosa.
 
-Ar!. 3° Caberá ao Poder Executivo regulamentar a presente Lei .:m lodos os aspec tos necessá rios para a sua efetiva ap li cação ,
+**Parágrafo único.** É considerada idosa, a pessoa acima de 60 (sessenta) anos.
 
-AI't. 4° Esta Lei entra em vigor na data de s ua publicação,
+**Art. 2°** As empresas que descumprirem esta Lei ficarão sujeitas às seguintes penalidades:
 
-"Cosa
+I - advertência, quando da primeira autuação da infração;
+
+Il - multa, quando da segunda autuação.
+
+**Parágrafo único.** A multa prevista no inciso Il deste artigo será fixada no valor de 5.000(cinco mil) UFIR's por dia ultrapassado.
+
+**Art. 3°** Caberá ao Poder Executivo regulamentar a presente Lei em todos os aspectos necessários para a sua efetiva aplicação.
+
+**Art. 4°** Esta Lei entra em vigor na data de sua publicação.
+
+Paço da Assembléia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pessoa, 27 de novembro de 2012. CARDO MARCELO
+
+Presidente

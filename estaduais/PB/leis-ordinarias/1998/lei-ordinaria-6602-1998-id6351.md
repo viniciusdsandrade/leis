@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.602, de 19 de fevereiro de 1998
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \* ESTADO DA. PA.RA.ÍBA.
 
 LEI N. 0 6. 602 , DE 19 DE FEVEREIRO DE 1998

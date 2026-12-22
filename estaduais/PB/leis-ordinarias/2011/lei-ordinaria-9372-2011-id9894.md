@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.372, de 03 de junho de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 bermieo, ~ra os devidos rins, Que esta
 
 LEI foi publicada no DOE, No.t. Data, O SI", 6 t2r::Jj r h10 L c; c,,"o- -::; Gerlncia Exacutiva de Registro de Atos e ESTADO DA PARAÍBA Legislaçâo da Casa Civil do Governador

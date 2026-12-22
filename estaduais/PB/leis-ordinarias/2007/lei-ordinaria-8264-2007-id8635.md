@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.264, de 27 de junho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI Nº 8. 264 , DE 27 DE JUNHO DE 2007
 
 Dispõe sobre as diretrizes para a elaboração da Lei Orçamentária para o exercício de 2008 e dá outras providências.

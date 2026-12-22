@@ -13,22 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.853, de 06 de julho de 2012
 
-ESTADO DA PARAíBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEIN" 9.653 ,DE OG DE JUJ.\IO DE 2012 AUTORIA: DEPUTADA FRANCISCA MOTTA
+Certifico, para os devidos fins, ge est
 
-Institui no Estado da Paraíba fi Semana Es tadu"1 de Prevenção nos Acidentes de Moto.
+LEI foi publizada po Di Nesta Data,.. 08 1 07: 2012
 
-o GOVERNADOR IJO ESTADO IlA PAHAÍIIA: Faço saber que o Poder Legislativo dccrchl c cu s.lOciolJo fi seguinte Lei:
+Gertnera Excana . 230.0
 
-**Art. 1°** Fica instituída a Semana E ~ tadual de Prevenção aos Acidentes de Moto, a ser realizada anualmente nJ semana que antecede o dia 28 d~ maio.
+Legislação de Casa Cra a Governador
 
-Art. r A Semana Estadual de Prevenção aos Acidentes de Moto tem por finalidade a reflexão, a conscientização c a unálise da política estadual de prevenção a05 acidentes de moto.
+ESTADO DA PARAÍBA
 
-Art. 3" Caberá ao Poder Executivo regulamcnlrl.f a presente Lei em todos os aspectos necessários para a sua efetiva ap licação e consecução dos efeitos objetivados,
+LEI N° 9.853 , DE 06 JULHO DE 2012
 
-**Art. 4°** Esta Lei entra em vigo r na dalél de sua publicaç:io.
+AUTORIA: DEPUTADA FRANCISCA MOTTA
 
-PALÁCIO DO GOVF:RNO DO ESTADO IlA PARAÍBA, em João Pessoa, 06 de Jul ho • de 20 12; 124 0 da Proclamação da República.
+Institui no Estado da Paraíba a Semana Estadual de Prevenção aos Acidentes de Moto.
 
-RICARDO VIEIRA COUTINHO Governador
+O GOVERNADOR DO ESTADO DA PARAÍBA:
+
+Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
+
+**Art. 1º** Fica instituída a Semana Estadual de Prevenção aos Acidentes de Moto, a ser realizada anualmente na semana que antecede o dia 28 de maio.
+
+**Art. 2°** A Semana Estadual de Prevenção aos Acidentes de Moto tem por finalidade a reflexão, a conscientização e a análise da política estadual de prevenção aos acidentes de moto.
+
+**Art. 3º** Caberá ao Poder Executivo regulamentar a presente Lei em todos os aspectos necessários para a sua efetiva aplicação e consecução dos efeitos objetivados.
+
+**Art. 4°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de julho , de 2012; 124º da Proclamação da República.
+
+Park ef
+
+RICARDO VIEIRA COUTINHO
+
+Governador

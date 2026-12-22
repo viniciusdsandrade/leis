@@ -13,39 +13,39 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.005, de 29 de dezembro de 1994
 
-GOVÊ RNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 6.oos , de 29 de dezemb ro de 19 94
+LEI N.° 6.005 , de 29 de dezembro de 1994
 
-Cria a Funda ção de Meteo rologi a, Recursos Hídric os e Senso riamen to Remoto Prof. Luis Almei da - FUMEP - e dá outras provid ências .
+Cria a Fundação de Meteorologia, Recursos Hídricos e Sensoriamento Remoto Prof. Luis Almeida - FUMEP - e dá outras providências.
 
-O GOVE RNAD OR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu sancion o a seg111nte l\_ei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - t criada a Funda ção de Meteo rologi a, Recur sos Hídric os e Senso riamen to Prof. Luis Almei da - FUMEP - com perso - nalida de jurídi ca de Direit o Públic o, autono mia finan ceira, admin is- trativ a e patrim onial, com sede e foro na cidade de Campi na Grand e, vincu lada a Secre taria do Planej ament o.
+**Art. 1º** - E criada a Fundação de Meteorologia, Recur sos Hídricos e Sensoriamento Prof. Luis Almeida - FUMEP - com personalidade jurídica de Direito Público, autonomia financeira, administrativa e patrimonial, com sede e foro na cidade de Campina Grande, vinculada a Secretaria do Planejamento.
 
-Parág rafo Onico - A FUMEP terá como objeti vo básico promo ver, coord enar e realiz ar estudo s e pesqu isas Cient íficas e Tecno lógica s nas Areas de Meteo rologi a, Recur sos Hídric os e Senso - riame nte Remot o.
+Parágrafo Único - A FUMEP terá como objetivo básico promover, coordenar e realizar estudos e pesquisas Científicas e Tecnológicas nas Areas de Meteorologia, Recursos Hídricos e Sensoriamento Remoto.
 
-**Art. 20** - Compõ e a estrut ura organ izacio nal básica da FUMEP:
+**Art. 2º** - Compõe a estrutura organizacional básica da FUMEP:
 
-I - õrgão de Delibe ração Super ior
+I - Orgão de Deliberação Superior
 
-a) Conse lho de Admin istraçã o;
+a) Conselho de Administração;
 
-b) Conse lho Consu ltivo.
+b) Conselho Consultivo.
 
-II - õrgão de Direçã o Super ior
+II - Orgão de Direção Superior
 
-a) Presid ência - Depar tamen to Finan ceiro; - Depar tamen to de Recur sos Human os;
+a) Presidência - Departamento Financeiro;
 
-CAE/v ls
+CAE/v1s ALICADO NO D. OFICIAL
 
--..c AD O NO D. OFICIAL ! DEST A DATA 1 .\_\_J:o\_ .\_\_ j\_.J: J it9~ i
+DESTA DATA = 3017/194 AMNETE CIVIL DO GOVERNADOR,
 
-....llNETE CI{]L DO GOft &NA DO& ft, ~ ..IJ~
+Jae-Raie
 
-Fl.02
+F1.02
 
-• GOVERNO DO ESTADO DA PARAIBA
+GOVERNO DO ESTADO DA PARAÍBA
 
 - Departamento de Serviços Gerais.
 
@@ -53,26 +53,39 @@ b) Diretoria Técnica
 
 - Departamento de Meteorologia; - Departamento de Recursos Hídricos; - Departamento de Sensoriamento Remoto; - Departamento de Informática.
 
-**Art. 30** - Ficam criados os cargos de provimento em comissão constantes do anexo a esta Lei, vinculados a FUMEP. § lO - Os servidores da FUMEP regem-se pelas disposições do Estatuto dos Servidores Públicos Civis do Estado da Paraíba - Lei Complementar nQ 39, de 26 de dezembro de 1985, e demais normas atinentes aos Servidores Públicos em Geral.
+**Art. 3º** - Ficam criados os cargos de provimento em comissão constantes do anexo a esta Lei, vinculados FUMEP.
 
-**§ 20** - Os cargos de provimento efetivo necessários ao desenvolvimento das atividades fins da FUMEP, serão criados por Lei específica de acordo com o plano de cargos geral do Poder Executivo.
+**§ 1º** - Os servidores da FUMEP regem-se pe-
 
-**Art. 40** - Para os efeitos de remuneração de seus dirigentes a FUMEP fica classificada na categoria A.
+las disposições do Estatuto dos Servidores Públicos Civis do Estado da Paraíba - Lei Complementar no 39, de 26 de dezembro de 1985, e demais normas atinentes aos Servidores Públicos em Geral.
 
-Art. so - Decreto do Governador do Estado apr~ vará o Regimento Administrativo da FUMEP, especialmente no tocante a definir atribuições dos cargos ora criados, e competência dos Õrgãos.
+**§ 28** - Os cargos de provimento efetivo ne-
 
-**Art. 60** - Fica o Governador do Estado autoriza do a abrir crédito especial no orçamento do corrente exercício em favor da FUMEP, no valor de R$ 100.000,00 (cem mil reais).
+cessários ao desenvolvimento das atividades fins da FUMEP, serão criados por Lei especifica de acordo com o plano de cargos geral do Poder Executivo.
 
-**Art. 70** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Art. 4º** - Para os efeitos de remuneração de seus dirigentes a FUMEP fica classificada na categoria A.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa,29 de dezembro de 1994; 1060 da Proclamação da República.
+**Art. 5º** - Decreto do Governador do Estado apro vará o Regimento Administrativo da FUMEP, especialmente no tocante a definir atribuições dos cargos ora criados, e competência dos Orgãos.
 
-0~ C!CERO DE GOVERNADOR
+**Art. 6º** - Fica o Governador do Estado autoriza do a abrir crédito especial no orçamento do corrente exercício em favor da FUMEP, no valor de R$ 100.000,00 (cem mil reais).
 
-• \* GOVERNO DO ESTADO DA PARAISA
+**Art. 7º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-ANEXO A QUE SE REFERE O ART. JQ DA LEI NQ 6.005/94
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 29 de dezembro de 1994; 1068 da Proclamação da República.
 
-S!MBOLO DENOMINAÇÃO
+CÍCERO DE LUCEN GOVERNADOR GOVERNO DO ESTADO DA PARAÍBA
 
-SE-3 PRESIDENTE SE-4 DIRETOR ADMINISTRATIVO-FINANCEIRO SE-4 DIRETOR T!!:CNICO DAS-1 DIRETOR DO DEPARTAMENTO FINANCEIRO DAS-1 DIRETOR DO DEPARTAMENTO DE RECURSOS HUMANOS DAS-1 DIRETOR DO DEPARTAMENTO DE SERVIÇOS GERAIS DAS-1 DIRETOR DO DEPARTAMENTO DE METEOROLOGIA DAS-1 DIRETOR DO DEPARTAMENTO DE RECURSOS H!DRICOS DAS-1 DIRETOR DO DEPARTAMENTO DE SENSORIAMENTO REMOTO DAS-1 DIRETOR DO DEPARTAMENTO DE
+ANEXO A QUE SE REFERE O ARI. 38 DA LEI Nº 6.005/94
+
+| SÍMBOLO | DENOMINAÇÃO |
+|---|---|
+| SE-3 | PRESIDENTE |
+| SE-4 | DIRETOR ADMINISTRATIVO-FINANCEIRO |
+| SE-4 | DIRETOR TÉCNICO |
+| DAS-1 | DIRETOR DO DEPARTAMENTO FINANCEIRO |
+| DAS-1 | DIRETOR DO DEPARTAMENTO DE RECURSOS HUMANOS |
+| DAS-1 | DIRETOR DO DEPARTAMENTO DE SERVIÇOS GERAIS |
+| DAS-1 | DIRETOR DO DEPARTAMENTO DE METEOROLOGIA |
+| DAS-1 | DIRETOR DO DEPARTAMENTO DE RECURSOS HÍDRICOS |
+| DAS-1 | DIRETOR DO DEPARTAMENTO DE SENSORIAMENTO REMOTO |
+| DAS-1 | DIRETOR DO DEPARTAMENTO DE INFORMÁTICA |

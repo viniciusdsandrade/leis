@@ -13,32 +13,38 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.033, de 23 de março de 1995
 
-li GOVERNO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 6.033 , de 23 de março de 1995
+LEI N.° 6.033 , de 23 de março de 1995
 
-REAJUSTA VENCIMENTOS DOS INTEGRANTES DOS QUADROS DO TRIBUNAL DE CONTAS DO ESTADO DA PARA!BA E DÃ OUTRAS PROVI- D!NCIAS.
+REAJUSTA VENCIMENTOS DOS INTEGRANTES DOS QUADROS DO TRIBUNAL DE CONTAS DO BENCIO DA PARAIBA E DA OUTRAS PROVI-
 
-O GOVE!íNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - O venciment o básico dos cargos integrante s dos Quadros de Funcionár ios Permanent e, Suplement ar de Pessoal e de Servidore s Comission ados, do Tribunal de Contas do Estado da Pa raíba é reajustado em nove vírgula doze por cento (9,12%), a partir de lQ de janeiro de 1995.
+**Art. 1º** - O vencimento básico dos cargos integrantes dos Quadros de Funcionários Permanente, Suplementar de Pessoal de Servidores Comissionados, do Tribunal de Contas do Estado da Pa raiba é reajustado em nove vírgula doze por cento (9,128), a partir de 1º de janeiro de 1995.
 
-Art. 2Q - A aplicação do reajuste estabelec ido no artigo anterior extingue a parcela a que se refere o § lQ, do artigo lQ, da Lei 6.027, de 11/01/199 5.
+**Art. 2º** - A aplicação do reajuste estabelecido no artigo anterior extingue a parcela a que se refere o $ 1º, do artigo 18, da Lei 6.027, de 11/01/1995.
 
-Art. 3Q - O valor do reajuste correspon dente ao mês de janeiro de 1995 será pago em duas (2) parcelas iguais, nos meses de fevereiro e março.
+**Art. 3º** - O valor do reajuste correspondente ao mês de janeiro de 1995 será pago em duas (2) parcelas iguais, nos meses de fevereiro e março.
 
-Art. 4Q - O disposto nesta Lei se aplica aos proventos da inatividad e e aos valores percebido s pelos pensionis tas.
+**Art. 4º** - O disposto nesta Lei se aplica aos proventos da inatividade e aos valores percebidos pelos pensionistas.
 
-Art. SQ - As despesas resultante s da aplicação desta
+**Art. 5º** - As despesas resultantes da aplicação desta
 
-Lei correrão à conta dos recursos orçamentá rios próprios deste Tri
+Lei correrão à conta dos recursos orçamentários próprios deste Tri Publicario Diarlo Otilelal
 
-é GOVE RNO DO ESTADO DA PARAIBA Fl. 02
+F1.02
 
-bunal , para o corren te exerc ício.
+GOVERNO DO ESTADO DA PARAIBA
 
-Art. 6Q - Esta Lei entra em vigor na data de sua public ação, retroa gindo seus efeito s a lo de janeir o de 1995, revoga das as dispo sições em contr ário.
+bunal, para o corrente exercício.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pesso a, 23 de março de 1995; 1070 da Procla mação da Re públic a.
+**Art. 6º** - Esta Lei entra em vigor na data
 
-l...GS~· ANTONIJJMARQUES DA SI~~A MARIZ GOVERNADOR
+de sua publicação, retroagindo seus efeitos a 18 de janeiro de 1995, revogadas as disposições em contrário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA,
+
+em João Pessoa, 23 de março de 1995; 1078 da Proclamação da Re pública.
+
+ANTONIO MARQUES DA SILVA MARIZ GOVERNADOR

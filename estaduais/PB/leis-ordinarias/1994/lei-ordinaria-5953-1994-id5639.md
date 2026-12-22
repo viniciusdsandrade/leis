@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.953, de 23 de junho de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 m GOVERNO DA PARAÍBA
 
 LEI N.º 5. 953 , de 23 de junho de 19 94 Reconhece ele utilidade pública a Entidade Filantrópica Missão ele Fé, e dá outras providências.

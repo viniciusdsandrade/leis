@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.684, de 16 de dezembro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO OIARIO OFICIAI. NESTA DATA\_ / Em,....f§..1\_,L,(..1.,(L!!L ~ECMl.00 OOVERNADQll
 
 ESTADO DA PARAiBA

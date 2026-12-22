@@ -13,34 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.732, de 04 de junho de 2012
 
-Certifico, para os devidos finz, Qu e l!stJ
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi public"d ,-, 1',0 DOE, . ')---- Nesta Dal /";...\_\_\_---:> , O ~é.2\_ / --~ '?',. :ll .I .<4c' f' - -~
+Certifico, para os devidos fins, que esta
 
-L/'À ~]Q~~~'1 q~.\_~~~ \_\_\_
+LEI foi publicada no DOE,
 
-.. o
+Nosta Daa, 061 0612912
 
-Gor~nt.:ia r:~ C Ctj(;V 9 ~f} '~ :.: u ::. : rl) lU: }I.l!:::. ~ LcgislaçJlo dll Ca ~ r! Ci v:t .1 0 G o·... e fll ;)do r
+Legislação da Casa Civil do Governador
 
-ESTADO DA PARAíBA ASSEMBLÉIA LEGISLATIVA Casa de Epitacio Pessoa
+ESTADO DA PARAÍBA
 
-LEI N° 9, 73~, DE 04 DE JUNHO DE 2012 AUTORIA: DEPUTADO ,JOÃO GONÇAJ,vES
+ASSEMBLÉIA LEGISLATIVA
 
-Dispõe sobre a obrigatoriedade dos hospitais c prontos-socorros [Jossuírem macas e cadeiras de rodas dimcnsionadas [Jara pessoas obesas, c dá outras providências.
+Casa de Epitácio Pessoa
 
-O PRI~SIDENTE nA ASSEMBLF:IA LF:GISLATIVA DO EST AnO DA P ARAÍnA Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 30 c/c o § 7° do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
+LEI N° 9.732, DE 04 DE JUNHO DE 2012
 
-**Art. 10** Os hospitais e prontos-socorros localizados no Estado da Paraíba são obrigados a possuir macas e cadeiras de rodas dimensionadas para o atendimento de pessoas obesas.
+AUTORIA: DEPUTADO JOÃO GONÇALVES
 
-**§ 10** Os hospitais e prontos-socorros terão o prazo de 120 (cento e U vinte) dias para o cumprimento do dis[Josto no "caput deste artigo.
+Dispõe sobre a obrigatoriedade dos hospitais e prontos-socorros possuírem macas e cadeiras de rodas dimensionadas para pessoas obesas, e dá outras providências.
 
-**§ 20** O não cumprimento desta Lei acarretará ao infrator a aplicação de multa no valor de 100 UFR (cem Unidades Fiscais de Referênc ia do Estado da Paraíba), aplicada em dobro no caso de reincidência.
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA
 
-**Art. 2°** As despesas decorrent.es da prescnte Lei correrão por conta de dotação orçamentária própria, suplemcntada se necessário.
+Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3º c/c o § 7º do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-**Art. 3°** Esta Lei entra em vigor na data de sua publicação.
+**Art. 1°** Os hospitais e prontos-socorros localizados no Estado da Paraíba são obrigados a possuir macas e cadeiras de rodas dimensionadas para o atendimento de pessoas obesas.
 
-Paço da Assembléia L 'slativa do Estado da Paraíba, "Casa de Epitáeio Pessoa", João Pessoa, O JunhO de 2012.,
+**§ 1°** Os hospitais e prontos-socorros terão o prazo de 120 (cento e vinte) dias para o cumprimento do disposto no "caput" deste artigo.
 
-)
+**§ 2°** O não cumprimento desta Lei acarretará ao infrator a aplicação de multa no valor de 100 UFR (cem Unidades Fiscais de Referência do Estado da Paraíba), aplicada em dobro no caso de reincidência.
+
+**Art. 2º** As despesas decorrentes da presente Lei correrão por conta de dotação orçamentária própria, suplementada se necessário.
+
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação.
+
+Paço da Assembléia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pessoa, Of de junho de 2012.
+
+Presidente

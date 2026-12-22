@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 81, de 09 de janeiro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 f . ,\_,..,, para os devidos fins, que está
 
 LEI foi publicada no DOE, nesta Data . lO J \ /fJi •1 ' ' . •r .. """'1tfhi • • • • • - 4 .,, • \ t;

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.867, de 03 de agosto de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devIdos nns, Que esta
 
 LEI foI publicada no O,-,r-, C:r \_\_:.· -;;.:-f2 H.sI. Data. QL{ I (d 'rtA .1.))v: fÃ ~(,:\ .. .,..\_ ~rênd. EXctCutiva d. Regl,tro dQ At..::.. ~ LeglallIÇlIo da Casa Civil do GovomadOl

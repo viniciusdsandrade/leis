@@ -13,76 +13,80 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 131, de 16 de julho de 2015
 
-Lertlnco. Dara os devidos fins a~e e~l"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI COMPLE/I';:NTAR io. oub ,e::c:: no 00E, Nest ala.J...l;J. 01--' ~J5 )<Jl~ d-M0'Q\ ::)ç;(' ESTADO DA PARAÍllA ~e'Ê'nC ' 3 E";L. : ·.. : I\I ~ ,; ,-. ;:: e ""~ " j':é ":"t ~s ~ I :,-, •.I~::J Cê ((":'"u \.,'/ ' \_\_ ~ .. ~.n ~ ~.!ç'"
+Certifico. para os devidos fins que esta
 
-LEI COMPLEMENTAR N° 131 DE 16 DE JULHO DE 2015. AUTORIA : PODER EXECUTIVO E PODER JUDICIÁRIO
+LEI COMPLEMENTAR fo: publicada no DOE, Nesta Data 17 /, 07 / 2015
+
+| era | lúcia Já |
+|---|---|
+| ESTADO DA PARAÍBA | Gerencia Executiva de Registro de Atos e |
+|  | Leailação da Casa cine Soonrnacsi |
+| LEI COMPLEMENTAR N° 131 DE 16 DE JULHO DE 2015. |  |
+
+AUTORIA: PODER EXECUTIVO E PODER JUDICIÁRIO
 
 Dispõe sobre a utilização de parcela de depósitos judiciais e administrativos para pagamento de precatórios de qualquer natureza, outras finalidades previstas nesta lei e dá outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA :
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreta e eu sanciono a segu inte Lei :
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. l° Os depós itos j ud ic ia is e adm ini strati vos . em d inhe iro, re ferentes a processos j ud icia is e adm i ni sLra ti vo~, tri butários e não tri butários, ex iste nles na ins tituição fin a nce ira, co nve niada ou conLratada, na da ta da pub li cação desLa le i, bem como os respecti vos acessó rios e os de pós itos que vie rem a se r fe itos, poderão ser transferido s para pagamento de preca tó ri os de qualqu e r natureza e o utras fin alidades p revis tas na prese nte le i, até a proporção de 60% (sesse nta por ce n to) de se u va lo r atu a li zado, excelO os ine re ntes a p rocessos e m que sej a parte Municípi o do Estado da Paraíba ( Lei n.1 0.81912003) .
+**Art. 1°** Os depósitos judiciais e administrativos, em dinheiro, referentes a processos judiciais e administrativos, tributários e não tributários, existentes na instituição financeira, conveniada ou contratada, na data da publicação desta lei, bem como os respectivos acessórios e os depósitos que vierem a ser feitos, poderão ser transferidos para pagamento de precatórios de qualquer natureza e outras finalidades previstas na presente lei, até a proporção de 60% (sessenta por cento) de seu valor atualizado, exceto os inerentes a processos em que seja parte Município do Estado da Paraíba (Lei n.10.819/2003).
 
-§)O O d ispos to no ('aflul nã o se ap lica aos depós itos inere ntes ao Fu nd o do Poder Judi c iári o defi ni do em le i:
+**§ 1°** O disposto no caput não se aplica aos depósitos inerentes ao Fundo do Poder Judiciário definido em lei;
 
-**§ 2°** A parce la dos de pós itos. jud ic ia is e adm inis trativos, não repassada, nos termos do cap UI, se rá mantida na ins ti tu iç ão financeira, co nve niada o u co nLratada, e co ns titui rá F und o de Reserva . destinado a ga rantir a res ti tui ção o u p agame nt o~ re ferentes <l O~ depósitos, co nfo rm e decisão proferida no tJrocesso iudi c ia l 0r,'/) ad m in istrativo de referê nc ia. \JZ...
+**§ 2°** A parcela dos depósitos, judiciais e administrativos, não repassada, nos termos do caput, será mantida na instituição financeira, conveniada ou contratada, e constituirá Fundo de Reserva, destinado a garantir a restituição ou pagamentos referentes aos depósitos, conforme decisão proferida no processo iudicial ou administrativo de referência.
 
-· ~
+**§ 3°** O saldo do Fundo de Reserva, bem como da conta especial a que se refere o caput, deverão ter remuneração fixada em convênio ou contrato, que não poderá ser inferior à estabelecida pela legislação federal atinente, pagável mensalmente.
 
-~... ~- ~ '"' ~ ~
+$ 4° Sobre o valor atualizado da parcela transferida à conta vinculada às finalidades previstas no art.1° caput, o Poder Executivo repassará, mensalmente, ao Tribunal de Justiça, a diferença entre a renumeração atribuída originalmente aos depósitos judiciais e a fixada em convênio ou contrato firmado entre o Tribunal de Justiça e a instituição financeira, de forma a não causar prejuízo para o Tribunal de Justiça.
 
-EST ADO DA PARAÍU A
+**§ 5°** Mensalmente, para fins de apuração do Fundo de Reserva, na forma prevista no § 2º do art. 1°, deverá ser calculado o valor total do estoque de depósitos judiciais e administrativos, considerando o valor integral destes na data da publicação dessa lei, devidamente atualizado, mais os novos depósitos judiciais e administrativos que ocorrerem após a data da entrada em vigor desta e. ainda, os valores de restituições ou pagamentos de depósitos devendo da apuração do montante total dos depósitos judiciais e administrativos atualizado, ser verificado o seguinte:
 
-**§ 3°** O sa ldo do Fund o de Reserva. be m como d a conta es pec ial a qu e se re fere o COpUI , deve rão te r re mun eraç ão fix ada e m co nvê ni o o u co ntrato , qu e não pode rá se r infe ri o r à es tabe lecida pe la legis lação fede ral a tine nte , pagá ve l mensa lme nt e.
+I - se o saldo do Fundo de Reserva for inferior a 40% (quarenta por cento) do montante apurado atualizado, caberá ao Tesouro Estadual recompor o Fundo de Reserva, a fim de que volte a perfazer 40% (quarenta por cento) do montante equivalente ao estoque de depósitos judiciais e administrativos, no prazo de até 30 (trinta) dias;
 
-~ 4° So bre o valor atua li zad o da parce la trans fe rida à co nta v inc ul ada às fin a l idad es pre vi stas no art. 10 , capu l , o Pode r Exec uti vo re passa rá. mensa lm ente, ao Tribun a l de Jus ti ça. a dife re nça e ntre a re num e ração atribuíd a o ri g in a lme nte aos de pó s itos judic iai s e a fixada e m co nvê ni o ou cOlll.rato firmado entre o Tribunal de Justi ç a e a in slituição fina nceira, de fonm l a não c ausar preju ízo pa ra o Tribuna l de Justi ça.
+Il - se o saldo do Fundo de Reserva for superior a 40% (quarenta por cento) do montante apurado atualizado, deverá a instituição financeira depositária transferir para a conta vinculada a diferença entre o valor já transferido desde o início da vigência dessa lei e o montante equivalente à proporção de 40% (quarenta por cento) apurada;
 
-~ 5" Me nsalme nt e. pa ra fin s de apuração do Fun do de Rese rv<l. na fo rm a pre v is ta no ~ 2° do ar!. 1°. deve rá se r c a lc u lado o val o r LOta i do eSlo que de ele r ós itos judi c ia is e ad minis tra ti vos . co ns ide rando o va lor integra l destes na data da publ ieação dessa le i, de vid ame nte atuali zad o, ma is os novos depós itos ju d ic iai s e admini s tra ti vos qu e oco rre re m após a data d a e ntrada e m v igo r d es ta e. a inda . o s va lo re s de res titui ções o u pagam e nt os ele de pós ilos deve ndo ela apuração do mo ntant e to ta l dos de pós itos jud ic ia is e admini s trati vos atua l izado, se r ve ri ficado o seg u inte:
+IIl - na parte que superar o valor do Fundo de Reserva, conforme previsto no inciso anterior, à exceção dos créditos vinculados para quitação de precatórios, competirá 80% (oitenta por cento) para o Estado da Paraíba e 20% (vinte por cento) para o Tribunal de Justiça (PB), devendo o repasse da parte correspondente ao TJ (PB)
 
-I - se o sa ldo do Fund o de Rese r va fo r in fe ri o r a 40 % (qu a renta po r ce nto) do mo ntante apura do a tu a li zado, ca be rá ao Teso uro Es tad ual reco mpo r o Fun do ele Rese rva. <l rim ele qu e vo lt e a pe rfaze r 40 % (q ua re nt a po r ce nto ) el o mo ntant e e qui va le nte ao e s to qu e ele de pós itos Judi c iais e ad mini strati vos , no prazo de até 30 (trinta) di as ;
+ser feito pelo Estado da Paraíba, via suplementação sem vínculo orçamentário, obedecida a recomposição proporcional por cada ente, na forma prevista nos incisos 1 e Il deste artigo.
 
-II - se o sa ldo do Funel o de Reserva for s upe ri o r a 40% (q uarenta po r ce nt o) cio mo nt ante apurad o atua li zad o . deverá li institui ção finan ce ira depos it ári a trans l't: rir par;1 a cont a v inc ul ada a el ife re nça e ntre o va lor j á lrans feri do desele o in íc io da vi gê nc ia dess a lei e o mo nta nte e qu ival e nte à pro po rção de 40 % (q uar e nta po r ce nto ) ap urada; Til - na parte que supe ra r () va lo r do F un d o de Rese rva . co n fo rm e pre v isto no inc iso anteri o r, à exceção cios c ré d itos vinc ul ados para quita ção de preeató ri os . co mpetirá 80% (o ite nta po r ce nto) para o Estad o da Paraíba e 20% (v inte por cento) para o Tribun a l rI,· ( de Jus ti ça (P B), deve ndo o re passe el a part.e co rres po nd ente ao TJ ( PB )
+**§ 6°** Os recursos provenientes da transferência prevista no caput deverão constar no Orçamento do Estado como Fonte de Recursos específica, que deverá identificar a sua respectiva origem e aplicação, por exercício financeiro.
 
-ESTADO DA PARAÍBA
+$ 7° Até 50% (cinquenta por cento) da parcela transferida de que trata o caput deste artigo poderá ser utilizada, por determinação do Poder Executivo do Estado, para constituição de Fundo Garantidor de Parcerias Público-Privadas (PPP), contrapartidas de convênios federais ou para investimentos na área de infraestrutura do Estado, devendo o Poder Executivo suplementar até o 5° dia útil da data do levantamento dos recursos, o equivalente a 17,86% (dezessete virgula oitenta e seis por cento) do valor que corresponder em favor do Poder Judiciário, na forma de contrapartida para investimento na estrutura administrativo-operacional do Tribunal de Justiça e não vinculado aos orçamentos dos exercícios financeiros subseqüentes.
 
-ser feito pelo Es tad da Paraíba, via suplem e nta ção se m víne ulo o rça mentá ri o, o bedec ida a recompos ição proporc ional por cada ente . na forma prevista nos inc isos I e [[ des te ar1 igo.
+**§ 8º** A aplicação do disposto no caput deste artigo fica condicionada à celebração de Termo de Compromisso, a ser firmado entre o Poder Executivo e o Poder Judiciário, com tabela de temporariedade até retomada integral da gestão pelo TJ/PB, cujos termos serão imediatamente disponibilizados para consulta nos respectivos sítios do Governo do Estado e do Poder Judiciário.
 
-previ sta no capu! \* 6" Os rec ursos proven ie ntes da tTan s fe rê nc ia deverão co ns tar no Orçamento do Es tado co mo Fo nte de Recurs os es pecífi ca. qu e deve rá identificar a sua respectiva o ri ge m e apl icação, por exercíc io finan ceiro.
+**§ 9°** A transferência prevista no caput deste artigo será automaticamente suspensa sempre que o saldo do Fundo de Reserva for inferior à proporção de 40% (quarenta por cento) do valor integral dos depósitos judiciais e administrativos, devidamente atualizada na forma do art. 1°, § 5°, inciso 1, excetuados os inerentes a processos que tenha como parte Município do Estado da Paraíba.
 
-**§ 7°** A té 50% (c inquenta po r ce nto) da parcela transferida de que trata o cap ul des te art igo pode rá ser utili zad a. por determinação d o Poder Exec utivo do Estado. plLra co nstituição de Fund o Ganullido r de Parce rias Público- Pri vadas (PPP), co nu'apa rtid as de co nvê ni os federai s o u para in ves tim e nt os na área de infraestrutura do Es tad o. devendo o Poder Executivo suplementar até o 5° di a útil ela data do levantamento el os rec ursos , o e qui va lent e a 17,R6% (dezessete virgu la o itenta e se is por cento) elo va lor que co rrespo nd e r e m fav o r do Poder Jud ic iári o, na forma de co ntrapartid a para in ves time nt.o na es trutura administrativo-operacional do Tribunal de Ju stiça e não vi nc ulad o aos o rça mentos dos exercíc ios finance iros s ubseqüentes .
+**§ 10.** Os credores de precatórios de natureza alimentícia cujos titulares tenham 60 (sessenta) anos de idade ou mais, ou sejam portadores de doença grave, nos termos do art. 100. $ 2° da l4f Constituição Federal e art. 13 da Resolução 115 do CNJ, receberão seus créditos com preferência sobre todos os demais débitos, até o valor equivalente a 30 salários mínimos.
 
-**§ 8°** A ap l icação do d isposto no capul eles te a rti go fica co nd ic io nada ti ce lebração de Termo de Comprom isso. a ser fi rlll il do e nLre o Poder Executivo e o Poder Judi c iári o, com tabela de te mporari ed ade até retomada integra l da ges tão pe lo TJ/PB. c ujos termos serão imediatamente dispon ibil izados para co ns ult a nos respec ti vos s íti os do Governo do Estado e do Poder Judiciári o.
+**Art. 2°** Na hipótese de o saldo do Fundo de Reserva, definido no §2° do art.l°, não ser suficiente para honrar a restituição ou o pagamento de depósitos judiciais, conforme decisão judicial, o Tesouro Estadual deverá, mediante determinação do Tribunal de Justiça, por intermédio da autoridade judiciária expedidora da ordem de pagamento, disponibilizar em até 48 (quarenta e oito) horas ao Fundo de Reserva, a quantia necessária para honrar a devolução ou pagamento do depósito judicial, sob pena de sequestro.
 
-§ 9" A u'ansferên c ia prev is ta no COPU! de ste arti go será a ut omaticamente s uspe nsa se mpr'e qu e o sa ldo cio Fund o de Rese r-va for inferior à proporção de 40~ (qua renta por cen to) cio va lo r integ ral dos depós itos judiciais e administrativos, dev idame nte a tuali zada na forma do an, I 0 . ~ 5", in c iso r. excetuados os in e re nt.e ~ a processos que tenha como parte Mun icíp io cio Es tado da Paraíha.
+**Art. 3º** A instituição financeira responsável pelos depósitos deverá disponibilizar à Secretária de Estado de Planejamento, Orçamento, Gestão e Finanças e à Diretoria de Economia e Finanças do Tribunal de Justiça, diariamente, extratos com a movimentação dos depósitos judiciais e administrativos, indicando os saques efetuados, novos depósitos e rendimentos, bem como o saldo do Fundo de Reserva e o da conta vinculada de pagamento de precatórios, apontando eventual excesso ou insuficiência.
 
-\* 10. 0, credore, de preca ló rio s de natureza alimentícia cujos titulares tenham 60 (sessenta ) anos de idade o u mai s, ou sejam portadores d doença grave, nos te rm os do ar!. I 00. ~ 2° da re Co nstitui ção Federal e ar!. 13 da Resolução 115 do CNJ. receberão se us
+**§ 1°** Para o fim de apuração de excesso ou insuficiência do Fundo de Reserva de que trata o § 2° do art. 1° desta lei, haverá sempre obediência à regra de 40% (quarenta por cento) do montante total dos depósitos referidos no caput do art. 1°.
 
-EST ADO DA PA R AÍB A
+**§ 2°** A instituição financeira, conveniada ou contratada, deverá manter as contas individualizadas, referentes a cada depósito apontado no caput do art. 1°
 
-créditos co m preferên c ia sob re to dos os de mai s déb itos, até o valor eq ui val e nte a 30 sa lfu' ios mínim os.
+**Art. 4°** É vedada à Instituição Financeira, conveniada ou contratada, realizar saques do Fundo de Reserva, previsto no § 2º do art. 1º desta lei, para devolução ao depositante ou para conversão em renda do Estado, de importâncias relativas a depósitos efetuados não abrangidos por esta lei.
 
-ArL 2" Na hipó tese de o sa ld o do F und o ele Reserv a, de finid o no ~ 2° elo art.l o , não se r s ufici e nte pa ra ho nrar a rest ituição o u o paga me nto de depósitos judi c ia is, co n fo rm e dec isão judic ia l, o Teso uro ESLad ual deverá, med iant e de termin ação do T ribu na l de Ju s tiça. po r illle nnédio da auto ri dade j udi c iári a ex ped ielo ra ela ordem de paga me nto, di sponib ili zar em até 4R (quilre nt a e o ito) ho ras ao F u ndo de Rese rv a, a qu anti a necessári a para honrar a devo lu ção o u pagame nto do ele pós ito judi c ial , so b pena de sequestTo ,
+**Art. 5º** Fica o Poder Executivo autorizado a abrir crédito adicional especial ao orçamento do Estado no valor inferido no j4 caput do artigo 1°
 
-Art. 3" A insti tui ção fin ance ira responsável pelos depós it os deve rá el ispon ib ili zar à Sec retária ele E~ [ a d o ele Planej amento. O rça me nto , Ges tão c Fi nanças e à Di reto ri a de F:co nom ia e F inanças do Tribun a l de Ju sti ça, el iariam ellle, ex tratos co m a mov imentação el os depós itos judi c iais c admini strati vos , indi ca nd o os saqu es e fe tu ados . novos de pós itos e ren di me ntos. be m co rn o o saldo do Fund o ele Reserva e o da co nta vincu lada ele paga mento de preca tó ri os . apo nta ndo eve ntua l excesso o u ins ufic iência.
+**Art. 6°** O Poder Judiciário administrará o Fundo de Reserva e o Poder Executivo regulamentará esta lei no âmbito das ações que lhe couber, podendo a Secretaria de Estado de Planejamento, Orçamento, Gestão e Finanças, em conjunto com a Procuradoria Geral do Estado, editar normas internas necessárias à sua execução, e o Poder Judiciário regulamentará as suas rotinas internas relativas aos depósitos judiciais.
 
-**§ 1°** Para o fim de apuração de excesso ou ins u fic iê nc ia do Fun do de Reserv a de qu e trata o ~ 2° do art. I° desta le i, haverá semp re obed iência à regra de 40 % (q ua re nta po r cento) do mont a nte tota l cios depó s itos referidos no caplll do art. 1°.
+**Art. 7°** Esta Lei Complementar entra em vigor na data de sua publicação.
 
-**§ 2°** A in stitui ção fin ance ira, co n ve ni ada ou co ntratada, deverá man ter as co nt as indiv id unlizadas. refe re nt es a cada depós ito a po nt ado no capuf do art. l O.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 16 de julho de 2015; 127° da Proclamação da República.
 
-Art. 4" .É veel ada à Ins Litui ção F in a.nce ira , con ve ni ada o u conLratada, reali za r saq ues do Fundo de Rese rva, prev isto no § 2° do arL I° des ta le i, para devo lu ção ao depos itante ou p ara co nversão e m renela do Estado. de impo nfl nc ias re lati vas a de pós ito, efe tu ados não a brangidos po r esta le i.
+12.
 
-i\rL S" Fica o Poder Exec uli vo aut o ri za d o a ab rir crédito adi c io na l espec ia l ao o rça me nt o do Estado 110 va lor inferido no pe capllf do arti go 1°.
+RICARDO VIEIRA COUTINHO
 
-ESTADO DA PARAíBA
+Governador
 
-Art. 6" O Poder .Jud ic iári o ad mini slrará o Fund o de Reserva e o Pode r Executi vo reg ul a me ntar á es t:1 le i no âmb ito da s ações qu e lh e co ube r, podend o a Secretaria de Es tado de Planej ame nto, Orç ame nto, Gestão e Finan ças, em co njunto co m a Proc urad o ria Ge ra l do Es tado. edita r no rmas intern as necessárias à s ua exec ução . c o Pode r Judic iário reg ulam en tará as s uas ro tin as in te rnas re lativas aos d epós itos jud ic ia is.
+MARCOS CAVALCANTI DE ALBUQUERQUE
 
-Art. 7" Es ta Le i Co mpl e ment,u' enu'a em vigo r na data de s ua pub li cação.
-
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA . e m João Pessoa, 16 de j ulh o de 20 15: 127" da Proc la mação el a Re pClbli ca.
-
-Gove rn ado r -' -- .-' t---;-.::--!./ ~ (t- \(-' \_/~ ( -" MARCOSCA VALCAN1'IDE ALBUQUERQUE Presidente do Trihunal de .Justiça
+Presidente do Tribunal de Justiça

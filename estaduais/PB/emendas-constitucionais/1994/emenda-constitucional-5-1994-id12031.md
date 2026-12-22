@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 5, de 24 de novembro de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 EMENDA CONSTITUCIONAL Nº 5, DE 24 DE NOVEMBRO DE 1994
 
 Cria o Tribunal de Contas dos Municípios do Estado da Paraíba, dando nova redação, inserindo e revogando dispositivos que menciona na Constituição Estadual.

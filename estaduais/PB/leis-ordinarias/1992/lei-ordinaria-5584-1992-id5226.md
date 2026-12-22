@@ -13,58 +13,70 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.584, de 19 de maio de 1992
 
-GOVÊ RNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5.584 , de 19 de de maio de 19 92
+LEI N.° 5.584 , de 19 de de maio de 1992
 
-Transf orma a Audit oria Geral do Estado em Secre taria de Contr ole da Despesa Públic a, e dá outras provid ências.
+Transforma a Auditoria Geral do Estado em Secretaria de Controle da Despesa Pública, e dá outras providências.
 
-O GOVE RNAD OR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica transf ormad a em Secre taria de Contr ole da Despe sa Públic a a Audit oria Geral do Estad o, integr ante da Gover - nador ia, órgão do Sistem a de Contr ole Intern o do Poder Execu tivo pre visto no artigo 70 da Const ituiçã o Estad ual, tendo por finali dade:
+**Art. 1º** - Fica transformada em Secretaria de Controle da Despesa Pública a Auditoria Geral do Estado, integrante da Governadoria, órgão do Sistema de Controle Interno do Poder Executivo pre visto no artigo 70 da Constituição Estadual, tendo por finalidade:
 
-I - avalia r o cumpr imento das metas previ stas no plano pluria nual, a execuç ão dos progra mas de govern o e do orçam ento do Estado ;
+I - avaliar o cumprimento das metas previstas no plano plurianual, a execução dos programas de governo e do orçamento do Estado;
 
-II - compr ovar a legali dade e avalia r os result ados, quanto a eficác ia e eficiê ncia da gestão orçam entári a, financ eira e patrim onial dos órgãos e entida des da admin istraç ão estad ual, bem co mo da aplica ção de recurs os públic os por entida des de direit o priva - do;
+II - comprovar a legalidade e avaliar os resultados, quanto à eficácia e eficiência da gestão orçamentária, financeira e patrimonial dos órgãos e entidades da administração estadual, bem co mo da aplicação de recursos públicos por entidades de direito privado:
 
-III - exerc er o contro le das operaç ões de crédi to,ava is e garan tias, bem como dos direit os e havere s do Estado ;
+III - exercer o controle das operações de crédito, avais e garantias, bem como dos direitos e haveres do Estado;
 
-IV - apoia r o contr ole extern o no exerc ício mis são instit ucion al.
+IV - apoiar o controle externo no exercício sua mis são institucional.
 
-CAE/n vs
+CAE/nvs
 
-.. .ICA.Dô NO D.O~ CIAL DFSTA DATA a.À J fJ6" I lf~
+LICADO NO D. OFICIAL
+
+DESTA DATA
+
+0511092 NONETE CIVIL DO GOVERNADOA
 
 -2-
 
-da Des pe- Art . 20 - A Sec reta ria de Con trol e org aniz acio nal bás ica: sa Púb lica tem a seg uin te estr utu ra
+**Art. 2º** - A Secretaria de Controle da Despesa Pública tem a seguinte estrutura organizacional básica:
 
-I - NÍVEL DE DIREÇÃO SUPERIOR Pú- Sec retá rio de Con trol e da Des pesa blic a.
+I - NÍVEL DE DIREÇÃO SUPERIOR - Secretário de Controle da Despesa Pública.
 
-II - NÍVEL DE ASSESSORAMENTO - Che fia de Gab inet e - Pro cur ado ria Jur ídic a.
+II - NÍVEL DE ASSESSORAMENTO
 
-III - NÍVEL DE ATUAÇÃO INSTRUMENTAL - Uni dad e Set oria l de Adm inis traç ão - Uni dad e Set oria l de Fin anç as - Uni dad e Set oria l de Plan ejam ento - Uni dad e Set oria l de Info rmá tica .
+- Chefia de Gabinete - Procuradoria Jurídica.
 
-IV - NÍVEL DE EXECUÇÃO PROGRAMÃTICA ção - Coo rden ado ria de Aná lise e Ori enta l - Coo rden ado ria de Aud itor ia Con tábi gra - - Coo rden ado ria de Aud itor ia de Pro mas .
+III - NÍVEL DE ATUAÇÃO INSTRUMENTAL - Unidade setorial de Administração - Unidade Setorial de Finanças - Unidade Setorial de Planejamento - Unidade Setorial de Informática.
 
-de Con Art . 30 - A com petê ncia da Sec reta ria s dos resp ecti vos diri gen tes, tro le da Des pesa Púb lica , atri bui çõe serã o def inid os em reg ula - qua ntit ativ o e sim bolo gia dos carg os Che fe do Pod er Exe cuti vo. men to a ser baix ada por Dec reto do
+IV - NÍVEL DE EXECUÇÃO PROGRAMATICA - Coordenadoria de Análise e Orientação - Coordenadoria de Auditoria Contábil - Coordenadoria de Auditoria de Programas.
 
-il da Art . 40 - Fic a cria do no Ser viço Civ vo um carg o de prov ime nto em Adm inis traç ão Dir eta do Pod er Exe cuti bolo SE- 1. com issã o de Sec retá rio de Esta do, Sím
+**Art. 3º** - A competência da Secretaria de Con trole da Despesa Pública, atribuições dos respectivos dirigentes, quantitativo e simbologia dos cargos serão definidos em regulamento a ser baixada por Decreto do Chefe do Poder Executivo.
 
-rio Ad Art . 50 - Fic a tran sfor mad o em Sec retá de Aud itor Che fe da Aud itor ia jun to, sím bolo SE- 2, o atu al carg o Ger al do Esta do, Sím bolo SE- 2.
+**Art. 4º** - Fica criado no Serviço Civil da Administração Direta do Poder Executivo um cargo de provimento em comissão de Secretário de Estado, Símbolo SE-1.
 
-de estr u- Art . 60 - Fica m ext into s os carg os não fore m tran sfor mad os pa- tura da Aud itor ia Ger al do Esta do que Púb lica . ra a Sec reta ria de Con trol e da Des pesa
+**Art. 5º** - Fica transformado em Secretário Ad junto, Símbolo SE-2, o atual cargo de Auditor Chefe da Auditoria Geral do Estado, Símbolo SE-2.
 
-reta ria Art . 70 - Pass am a ser lota dos na Sec ocu pan tes dos carg os de Ana - de Con trol e da Des pesa Púb lica , os a Aux ilia r de Int er- list a de Con trol e Inte rno e Ana list Esta do. no, bem com o os dem ais serv ido res da
+**Art. 6º** - Ficam extintos os cargos de estrutura da Auditoria Geral do Estado que não forem transformados para a Secretaria de Controle da Despesa Pública.
 
--3- Art. BQ - São transferidos para a Secretaria de Controle da Despesa Pública os recursos, as dotações orçamentárias e o patrimõnio da Auditoria Geral do Estado.
+**Art. 7º** - Passam a ser lotados na Secretaria
 
-Art. 9Q - Esta Lei entra em vigor na data de sua publicação.
+de Controle da Despesa Pública, os ocupantes dos cargos de Analista de Controle Interno e Analista Auxiliar de Controle Interno, bem como os demais servidores da Auditoria Geral/do •Estado.
+
+-3-
+
+**Art. 8º** - São transferidos para a Secretaria de Controle da Despesa Pública os recursos, as dotações orçamentárias e o patrimônio da Auditoria Geral do Estado.
+
+**Art. 9º** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 10** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 1 9 de maio de 1992; 104Q da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de maio de 1992; 1048 da Proclamação da República.
 
-( ~~4 ~~:~~~D~R Inaldo Rocha Leitão Secretário da Cidadania e Justiça
+RONALDO CUNHA
 
-Arthur Cunha Lima Secretário da Administraçã o
+Inaldo Rocha Leitão Secretário da Cidadania e Justiça
+
+Arthur Cunha Lima Secretário da Administração

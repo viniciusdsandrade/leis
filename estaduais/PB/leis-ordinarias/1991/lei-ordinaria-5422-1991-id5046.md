@@ -13,26 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.422, de 16 de julho de 1991
 
-lt GOVERNO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5.422 , de 16 de julho de 19 91
+LEI N.° 5.422 , de 16 de julho de 1991
 
-Reconhe ce de Utilidad e Pública a Associação de Desenvo lvimento Comunitário de Juarez Távora, e dá outras providê ncias.
+Reconhece de Utilidade Pública a Associação de Desenvolvimento Comunitário de Juarez Távora, e dá outras providências.
 
-O GOVEl~NADOR DO ESTADO DA PARAÍBA: faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhe cida de Utilidad e Pública a Associaç ão de Desenvo lvimento Comunit ário de Juarez Távora.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Associação de Desenvolvimento Comunitário de Juarez Távora.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicaç ão.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** - Revogam -se as disposiç ões em contrár io.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 16 de julho de 1991; 1030 da Proclam ação da Repúbli ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 16 de julho de 1991; 1038 da Proclamação da República.
 
-Inaldo Rocha Leitão Secretá rio da Justiça
+COVERNADOR LIMA
 
-CAE/nvs
+Inaldo Rocha Leitão Secretário da Justiça
 
-l"UIL!CADO NO D. OFICIAL DES TA DATA ..\_p .! \_\_\_( )\_}:\_ - - • \_/
+CAE/nus MALICADO NO D. OFICIAL
 
-~TE Clv'IL DO ú'.:•V i,'1)\_ E.!.NADOll
+DESTA DATA Ba /7. 07 / 1091 GABINETE CIVIL DO GOVERNADOR

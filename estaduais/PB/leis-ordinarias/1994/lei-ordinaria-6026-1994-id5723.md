@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.026, de 29 de dezembro de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 • GOVER NO DO ESTAD O DA PARAÍ BA GABIN ETE DO GOVER NADOR
 
 LEI Nº 6.026 de 29 de dezembro de 1994.

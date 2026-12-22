@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.419, de 04 de dezembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 8.41 9 ,DE 04 DE DE ZEMBRO DE 2007
 
 Reconh ece de Utilidade Pública Estadual a Associação de Proteção e Assistência à Saúde e Educação de Uiraúna e dá outras providências.

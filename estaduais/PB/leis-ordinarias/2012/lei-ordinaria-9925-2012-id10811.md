@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.925, de 29 de novembro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 fi"" Ccrlific" , p~r~ ()f. .J"vloos ~II C esta ~\_ l E I I"i publicado "' 0 O O E. • 'losla O,a\.1, 30 ~t/~L 8o(c'). " -x.J7 Q. \_ . \ Ql..,:)(-'\ • . ,..~:-::.r.'::CllJh f.xocuti v" de Regl,.tro de AW< ESTAnO DA i>ARA~"çá0 tia C:"sa Civil do Governador ASSEMBLÉLA LEGISLA TIV A CasEI de Epiu\cio Pessoa
 
 LEI N° 9, 9.:L5 ,DEag DE NOVEMBRO DE 2012 AUTORIA: !'ODER EXECUTIVO

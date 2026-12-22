@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.002, de 27 de abril de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICAOO NO OIA~\O Of\C\AL NESTA OAiA . '!\02 f 04. . ().6.-- EM ..•a.U.····:·1 ···d· .I .. Governador Casa C1v1 o
 
 ESTADO DA PARAÍBA

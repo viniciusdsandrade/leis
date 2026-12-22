@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.977, de 11 de outubro de 1987
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 é GOVÊRNO DA PARAÍBA
 
 LEI N. 0 4. 977 , de 11 de outubro de 19 87

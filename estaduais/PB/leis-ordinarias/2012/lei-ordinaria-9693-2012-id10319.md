@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.693, de 04 de maio de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 CertKico, para os devidos fins, que esta
 
 LEI foi publicada no DOE, Nesta Data. (25i' ' L\_ OC .1 :cc;,lq ...2 \_.. t.,;;e.:;..J;.7< ('/, J,~, /<'" ( /~10\ ~ (/\ 0,.\_y\_,~.?\ ,\_ Gerência E. ... oculiva (Ia rb,gh.tlo Ij:;;;·,'i \_\_ ; '" Legislação da Casa Civil do Go\,erné.ldor ESTADO DA PARAiBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa

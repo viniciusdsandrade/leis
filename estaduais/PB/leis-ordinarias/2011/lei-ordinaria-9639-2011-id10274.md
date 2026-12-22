@@ -13,24 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.639, de 29 de dezembro de 2011
 
-Certifico, para os devidos fi.% . que esta
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi pUblicada no DOE. Nesta D~I".3Q I ~J J '101 .1 ~CA~ \_ \_ .\_ Gerêncl a f:)í€C':Utiv3 de Reglsiro C, .: ....I !. 9 Le gislaçao da Casa Civil do Governad or
+Certifico, para os devidos fins. que esta LEl foi publicada no DOE, Nesta Data, 30/12 12011 (era dúcita sá Gerência Executiva de Registro de / 0: e Legislação da Casa Civil do Governador
 
-ESTADO DA PARAisA
+ESTADO DA PARAÍBA
 
-LEI N° 9.639 , DE 29 DE DEZEMDRO DE 2011 AUTORIA: DEPUTADO VlTURIANO DE ABREU
+LEI N° 9.639 , DE 29 DE DEZEMBRO DE 2011
 
-Denomina de Doutora Valéria Maeambira Guedes, a Unidade de Prunto Atendimento - UPA, localizada no Município de Cajazciras, neste Estado.
+AUTORIA: DEPUTADO VITURIANO DE ABREU
 
-o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber (jue u Poder Legislativo decreta c eu sanciono a seguinte Lei:
+Denomina de Doutora Valéria Macambira Guedes, a Unidade de Pronto Atendimento - UPA, localizada no Município de Cajazeiras, neste Estado.
 
-**Art. 10** fica denomin ada de Do utora Valéria Macambira Guedes, a Unidade de Pronlo Atendimenlo - UPA, localizada no Município de Cajazeiras, neste Estado .
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Art. 2" Esta Lei entra em v igor na data de sua publicação.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de d e zembro , de 2011; 123
+**Art. 1°** Fica denominada de Doutora • Valéria Macambira Guedes, a Unidade de Pronto Atendimento - UPA, localizada no Município de Cajazeiras, neste Estado.
 
-da Proclamação da República. Ií\I . /k ! i ~ .Jv.; ;:;~. - -~~/1 '
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-RICARDO VmmA COUTINHO Govenwdor
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de dezembro , de 2011; 123° da Proclamação da República.
+
+RICARDO VIEIRA COUTINHO
+
+Governador

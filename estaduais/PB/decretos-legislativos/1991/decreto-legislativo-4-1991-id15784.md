@@ -13,18 +13,26 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 4, de 04 de junho de 1991
 
-ESTADO DA PARAÍBA ASSEMBLEIA LEGISLATIVA Casa de Epitácio Pessoa
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-\*\* M E S A A S S E M B L E I A I S L A T X V\*\* saber que o Plenário aprovou e ela promulga o seguinte
+ESTADO DA PARAIBA
 
-D E C R E T O L E G I S L A T I V O N. 04,de 04 de junho de 1991-
+ASSEMBLEIA LEGISLATIVA Casa de Epitácio Pessoa
 
-Aprova a nome do Senhor ANT0NI0 JUA- REZ F-AR IAS a ser nomeado para o cargo de Coumeihei.ro do Tribunal de Contas\* do h m l a d o „
+MESA ASSEMBLEIA LEGISLATIVA ie saber que o Plenário aprovou e ela promulga o seguinte
 
-**Art. 1.** - Fxca aprovado o nome de ANTONIG JUAREZ FARIAS p \* - a ser nomeado para o cargo de Conselheiro do Tribunal de Contas do Estado Par ai b\* , n a v a g a o c o r rida por f a i p c imeri t o do Conselheiro t)o»& Br\*? do ? j ( ) '\*
+DECRETO LEGISLATIVO N. 04, de 04 de junho de 1991.
 
-Art. ■ Este Decreto Legislativo entra em vigor na data sua pub 1 ic aç, & o , revogada s as d i s p o s i ç & e s em cor \*1.rário
+Aprova o nome do Senhor ANTONIO JUAFARIAS à ser nomeado para o cargo de Conselheiro do Tribunal de contas do Estado.
 
-Píicn da FV '-nm b,l ária L.eq i s 1a 1.1. /a d a 1 «•;t&da da p a r a i b a , em J q ?\o Ir-b^ua» em 04 de junho de 1991»
+**Art. 1.** - Fica aprovado o nome de ANTONIO JUAREZ FARIAS pa- : ser nomeado para o cargo de Conselheiro do Tribunal de Contas do Estado
 
-pAR/jtlí
+Paraiba, no vaga ocorrida por falecimento do Conselheiro dose Braz 310.
+
+**Art. 2.** » Este Decreto Legislativo entra em vigor nas data sun publicação, revogades as disposiches em contrário.
+
+Paco da Arsenbléla Legislativa do Estado da Paraiba, em João Frssoa, em dd de junho de 1991.
+
+ALDEAIR A THETES DE ALMEIDA
+
+Secretario

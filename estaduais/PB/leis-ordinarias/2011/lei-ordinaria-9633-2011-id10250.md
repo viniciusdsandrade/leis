@@ -13,28 +13,48 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.633, de 27 de dezembro de 2011
 
-lertifico, para os õevidos fins, qUI; ~~\a
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi pubficada no DOE, N•• I. Data. ~\_L{L.\_}.l:gil ! ,~- ~ . /' /' " . !d/C;' . ~l,, (f\ " ce:,.\_.\_.. \_\_ Gerência Exoculiva do Registro {jt: Ji.W·; e Loglalaç.êo dn enfia CI",II tio GovRrnA ÓO(
+Certifico, para os devidos fins, que esta
 
-ESTADO DA PARAíBA
+LEI foi publicada no DOE, Nasta Data, 28 1.12 12011
 
-LEl N" 9.63:3 ,DE 27 DE IlEZEMJ:lHO DE 2011 AUTORIA: DEPUTADO RANIERY l'AULINO
+Gerência Exocutiva de Registro de Atos e Legislação da Casa Civil do Governador
 
-Determina o cancelamento imediato da CNH - Carteira Nacional de Habilitação; junto ao DETRAN, dos falecidos no Estado da Puraíba.
+ESTADO DA PARAÍBA
+
+LEI N° 9.633 , DE 27 DE DEZEMBRO DE 2011
+
+AUTORIA: DEPUTADO RANIERY PAULINO
+
+Determina o cancelamento imediato da CNH - Carteira Nacional de Habilitação, junto ao DETRAN, dos falecidos no Estado da Paraíba.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu
 
-**Art. 10** Fica estabelecido que após o falecimento do portador da CNH - Carteira Nacional de Habil itação. o registro de Pessoas Falecidas . do Estado da Paraíba avisará ao DETRAN para o devidu cancelamento,
+sanciono a seguinte Lei:
 
-Art. r O prazo para o cancelamento da CNII será de 30 (trinta) dias a contar do falecimento do motorista.
+**Art. 1°** Fica estabelecido que após o falecimento do
 
-**Art. 3°** Caberá ao Cartório de Regi su'os Civis de Pessuas Naturais, de cada cidade, a devida comunicação junto ao DETRAN-PB ,
+portador da CNH - Carteira Nacional de Habilitação, o registro de Pessoas Falecidas do Estado da Paraíba avisará ao DETRAN para o devido cancelamento.
+
+**Art. 2°** O prazo para o cancelamento da CNI será de 30
+
+(trinta) dias a contar do falecimento do motorista.
+
+**Art. 3°** Caberá ao Cartório de Registros Civis de Pessoas
+
+Naturais, de cada cidade, a devida comunicação junto ao DETRAN-PB.
 
 **Art. 4°** Esta Lei entra em vigor na data de sua publicação.
 
-PAL.ÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, p de deze mbro . de 201/; 123" ela Proclamação da R~p.úflica, I I ( /' j / \ . ,I ../ ( / /
+PALÁCIO DO GOVERNO DO ESTADO DA
 
-( C ~"-.....>y:; '-...L<~~~/! RICARDO VIEIRA COUTINHO Governador
+PARAÍBA, em João Pessoa, 27 de dezembro , de 2011; 123° da Proclamação da República.
+
+teard
+
+RICARDO VIEIRA COUTINHO
+
+Governador

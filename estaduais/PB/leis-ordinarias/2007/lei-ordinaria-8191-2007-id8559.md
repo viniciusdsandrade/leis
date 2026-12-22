@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.191, de 28 de março de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIARIO OF1CIA1: NESTA DATA E~.L -··-º·~-~ () ~ Casa Civil do ~or
 
 ESTADO DA PARAÍBA

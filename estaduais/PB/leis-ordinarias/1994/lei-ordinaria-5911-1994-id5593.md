@@ -13,40 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.911, de 29 de abril de 1994
 
-li GOV[Imo DA PAr~ !\lnA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI :l," 5 . 911 , de 29 de ab ril d (~ 1')94
+LEI N.º 5.911 , de 29 de abril de 1994
 
-CRIA O MUNICíPIO DE E DETERMINA OUTRAS PROV IDE NCI AS .
+CRIA O MUNICÍPIO DE DAMIÃO E DETERMINA OUTRAS PROVIDÊNCIAS.
 
-o COVEI"(NADOH. DO EST ADO DA PAI-{AII:lA: f."l"O ,,,ocr CJue o Poder Legislati vo dec ret" c cu S8 11Cio1lO a s~gu illlc L f'i :
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art , ]O Fica c ri ad o o Mun ir.{pio de Dami;3 0 desmembrado Municipio de Barra de Santa Rosa, tendo pOl~ sede o povoado de igual nome , elevado à categoria de cid ade .
+**Art. 1º** - Fica Município
 
-P a rágrafo Único - Os limites do Municlpio de Damião sao os seguintes:
+Damião desmembrado Município de Barra de Santa Rosa, tendo sede o povoado de igual nome, elevado à categoria de cidade.
 
-I - Ao Norte : com o Municipio d e CUit6, começando no Sitio Canoas e seguindo um a linha reta ati o fina l do Sitio I.a goa do Boi .
+Parágrafo Único - Os limites do Município de
 
-TI - Ao Sul: com o Distrito policia] de "Telha", obade ce ndo as l imitaç;es do Munl cj plo de Bar r a de Sa n ta Rosa .
+Damião são os seguintes:
 
-111 - A Leste: com o di.stl'it o policial de "Te lha " , obed e eendo suas l imit aç0es lega i s .
+I - Ao Norte: com o Município de Cuité, começando Sítio Canoas e seguindo uma linha reta até o final do sítio La goa do Boi.
 
-IV - A Oeste: com o clistrito po li cial de "Telha" obede - cendo as suas limjt aç ~es
+II - Ao Sul: com o Distrito policial de "Telha", obede cendo as limitações do Município de Barra de Santa Rosa.
 
-F ' -"'O- '·'0 - -n. - -- OI" c rJ'..L
+III - A Leste: com o distrito policial de "Telha", obede cendo suas limitações legais.
 
-05 06 91 .;- . ... . ~
+- A Oeste: com o distrito policial de "Telha" obedecendo as suas limitações legais.
 
-\_. ... . \_~...\_ '
+IVIDRO U ON Ou..
 
-Art. 2' - O Muninlpio de Dam ii o fica i nt~grado a Comarca de Cui té .
+• L! 94 05 05
 
-Art . 3º - A instalação do Munir.Jpio da r - se - á em 1 2 de Janeiro , com a posse do rrefeito . Vi~e - Prefeilo e Verea- do res, eleitos em p)cj to direto e s imult~nco com os demais muni- <:Ípios do Pa is .
+Fitema
 
-Ar t . 4' - Esta Le i entra em vigor na data de sua pUblicaçio.
+**Art. 2º** - O Município de Damião fica integrado à Comarca de Cuité.
 
-Art. 5' Revogam-se as Di spos i ções em contrá - rio.
+**Art. 3º** - A instalação do Município dar-se-á em 1e de Janeiro, com a posse do Prefeito, Vice-Prefeito e Vereadores, eleitos em pleito direto e simultâneo com os demais municípios do País.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAISA . em J oio Pesso,"! , em 29 de a b ril de 1 994 ; 106' da Proclamaç~o da Re públi - ca .
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação.
 
-(2..' L-. CÍCERO GOVERNADOR
+**Art. 5º** Revogam-se as Disposições em contrário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 29 de abril de 1994; 106º da Proclamação da República.
+
+eie CÍCERO DE LUCEN GOVERNADOR

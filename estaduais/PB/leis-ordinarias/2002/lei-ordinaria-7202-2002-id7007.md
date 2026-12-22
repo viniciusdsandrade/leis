@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.202, de 20 de dezembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO DIÁRIO OFICIAL DESTA DATA Em, \@ 1 J;J, 10..:J; --A-- ESTADO DA PARAÍBA
 
 LEI Nº 7.202 , DE 20 DE DEZEMBRO DE 2002

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.844, de 25 de junho de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI ·. . . . . ·: foi publicada no DOE. nesta Data ?k I 0 G I 0 1 (AS (.\ J--Á Cl Si"' ; I.J( Gerênr:ia Executiva de Reg1stro de Atos e Lf~ni~l~cão da Casa Civil do Govemador

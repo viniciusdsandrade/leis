@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 19, de 10 de janeiro de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 li ESTAOO DA PARAÍBA
 
 LEI COMPLEMENTAR NQ 19 de 10 de janeíro de 1994

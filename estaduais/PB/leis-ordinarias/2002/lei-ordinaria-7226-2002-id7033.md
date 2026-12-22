@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.226, de 23 de dezembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO 'ilÁ .. i(• 0FICIAL DESTA IJATA Em, lft ! /.. 1• /,?...:i. 1;~) . ) ESTADO DA PARAÍBA
 
 LEI Nº 7. 226 , DE 23 DE DEZEMBRO DE 2002

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.131, de 26 de dezembro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO OIAqiO OFJCIAL NESTA DATA EM:\_2.1\_,1..g\_\_. () 6 Caaa Civil do Goverudor
 
 ESTADO DA PARAÍBA

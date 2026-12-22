@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.738, de 04 de junho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico. para os devidos fins, que e~a
 
 LEI foi publicada no DOte, /! OR' dfÕJcJ Nesta pata v ..Q'~""d!0"'''?'''' "... ~ ~A', ' ,<, '" "''',',~.1.0..-, .:i..n. Q,,",. .. ~..'?\ - .',. ' .. ' ., .. " Gorência E)Ii",Ç'.I~ I','.) C'\) r',';'í~l,,:.fU ,.."., ~ Legislação da Casa C!vi! do Govemnaor

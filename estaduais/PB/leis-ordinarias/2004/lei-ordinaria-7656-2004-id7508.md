@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.656, de 10 de setembro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 P\JBLICADO NO DIÁRIO OFICIAL NESTA DATA\_/ Em ) J ,\_L tfffL\_. GABINETE CIVIL DO GOVERNADOR
 
 LEI Nº 1. 656 ,DE 10 DE SETEMBRO DE 2004

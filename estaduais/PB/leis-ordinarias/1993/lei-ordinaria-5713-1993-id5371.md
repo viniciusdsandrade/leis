@@ -13,50 +13,60 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.713, de 20 de janeiro de 1993
 
-ESTADQ DA PARAIS , ·· ..-.-
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-J p 03 !97'~ .. -=-=---. ', .. OFICIAL ASSEMBLEIA. L,EGISLA~ VA? CASA DE EPIT ACIO PE OA .· · e•/
+AEI...
 
-Lei no 5.713 de 20 de janeiro de 1993.
+| ESTADO DA PARAÍBA | OFICIAL |
+|---|---|
+| ASSEMBLEIA LEGISLATIVA?.: | 03 |
+| CASA DE EPITÁCIO PESSOA L.A |  |
+| Lei nº 5.713 de 20 de janeiro de 1993. | E A ADOR |
 
-Revoga Lei que Concede u Título de Cidadão Paraiban o a ÃLVARO FIGUEI REDO MAIA DE MENDONÇA.
+38floita
 
-O PRESIDENTE DA ASSEMBL tIA LEGISLA TIVA DA PARAÍBA, faço saber que o Poder Legisla tivo aprovou , e eu, nos Termos do
+Revoga Lei que Concedeu Titulo de Cidadão Paraibano a ALVARO FIGUEI REDO MAIA DE MENDONÇA.
 
-art. 65, § 70 da Constitu ição do Estado da Paraíba , promulg ou a seguinte Lei:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DA PARAÍBA, faço saber que o Poder Legislativo aprovou, e eu, nos Termos
 
-Art. lO - Fica revogad a a Lei no 5.559 de 14 de janeiro de 1992, que concede u o Título de Cidadão Paraiban o ao ex- preside nte da Caixa Econômi ca F~deral, Ãlvaro Figueire do Maia de Mendonç a.
+Art. 65, s 78 da Constituição do Estado da Paraíba, promulgou seguinte Lei:
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publicaç ão.
+**Art. 1º** - Fica revogada a Lei nº 5.559 de 14 de janeiro de 1992, que concedeu o Título de Cidadão Paraibano ao ex-presidente da Caixa Econômica Federal, Alvaro Figueiredo Maia de Mendonça.
 
-**Art. 30** - Revogam -se as disposiç ões em contrár io.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
 
-ASSEMBL~IA LEGISLA TIVA .DO ESTADO DA PARAIBA, em João Pessoa, 12 de março de 1993.
+**Art. 38** - Revogam-se as disposições em contrário.
 
-~~ ~11R ;/ f7~ / ~ Preside nte
+|  |  |  | ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAIBA, em |
+|---|---|---|---|
+| João Pessoa, | 12 de | março | de 1993. |
 
-........ " -~··" ... ' ·--~-
+Presidente
 
-iAL ' ESTADO DA PARAI' ASSEfv1BLÉIA LEGISLA 1/. ca . . \_1 !9C/B CASA DE EPIT ÁCIO P ELE'--• 1 .!... Dó GOVCRN1.:0011. RESOLUÇÃO NO 497/93
+...... /p:
 
-Reajusta vencime ntos dos Servido res do Poder Legisla tivo, e dá outras providê ncias.
+ESTADO DA PARAÍBA is: 08 -\_/193 ASSEMBLÉIA LEGISLA VASENLIE LiVaL DO GOVERNADOR CASA DE EPITÁCIO PE SOA
 
-O PRESIDEN TE DA ASSEMBL~IA LEGISLAT IVA faz saber que o Plenário aprovou e ele promulga a seguinte ,
+RESOLUÇÃO Nº 497/93 Setora
 
-R E S O L U Ç Ã O
+Reajusta vencimentos dos Servidores do Poder Legislativo, e dá outras providências.
 
-Art. lo - Ficam reajusta dos, no percentu al de duzentos e seis por cento (206%), os vencime ntos dos servidor es do quadro de Pessoal da Secreta ria da Assembl éia Legisla tiva.
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA faz saber que o Plenário aprovou e ele promulga a seguinte,
 
-**Art. 20** - O reajuste de que trata o artigo anterior será pago em duas parcelas , não cumulat ivas, da ordem de cento e vinte por cento (120%) e oitenta e seis por cento (86%), nos meses de fevereir o e marco, respecti vamente .
+RESOLUÇÃO
 
-**Art. 30** - Estendem -se aos inativos e pension istas as disposiç ões constan tes desta Lei.
+**Art. 19** - Ficam reajustados, no percentual de duzentos e seis por cento (2068), os vencimentos dos servidores do quadro de Pessoal da Secretaria da Assembléia Legislativa.
 
-**Art. 40** - Fica o Poder Executiv o autoriza do a abrir Crédito Especia l equivale nte às despesas decorren tes da aplica cão desta Resoluçã o, que correrão à conta da dotação orçamen tária própria, consigna da no orçamen to do Estaqo ao Poder Legisla tivo.
+**Art. 29** - 0 reajuste de que trata o artigo anterior será pago em duas parcelas, não cumulativas, da ordem de cento vinte por cento (1208) e oitenta e seis por cento (86%), nos meses de fevereiro e março, respectivamente.
 
-**Art. 50** - Esta Lei entra em vigor na data de sua publicação , retroagi ndo seus efeitos financei ros a 10 de fevereir o de 1993.
+**Art. 3º** - Estendem-se aos inativos e pensionistas as disposições constantes desta Lei.
 
-**Art. 60** - Revogam -se as disposiç ões em contrár io.
+**Art. 4º** - Fica o Poder Executivo autorizado a abrir Crédito Especial equivalente às despesas decorrentes da aplicação desta Resolução, que correrão à conta da dotação orcamentária própria, consignada no orçamento do Estado ao Poder Legislativo.
 
-Paço da Assembl éia Legisla tiva do Estado da Paraíba, em 09 de Marco de 1993.
+**Art. 5º** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos financeiros a 10 de fevereiro de 1993.
 
-a2 · GILVAN F IRE Presiden te
+**Art. 6º** - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraiba, em 09 de Março de 1993.
+
+Presidente
+
+Publicar no Diario oficial de cantia 11103/03

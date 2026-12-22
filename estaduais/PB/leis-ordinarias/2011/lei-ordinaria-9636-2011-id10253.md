@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.636, de 27 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 (;ert~ico, para os devídos fins, Que esta
 
 LEI foi publicada no DO E, No.t. Data, :)!? I CÁ .J..l.pf{ k/):710. l{\(AQ\ ~Á \_ Gerência Executiva de Registro de Atos e Leglslaçlo da Casa CivH do Govornador

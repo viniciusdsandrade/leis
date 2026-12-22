@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.917, de 06 de outubro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI Nº 8. 917 DE 06 DE OUTUBRO DE 2009. AUTORIA: DEPUTADO JOÃO HENRIQUE
 
 Reconhece de Utilidade Pública a Associação Beneficente Cristã em Sapé, localizada no Município de Sapé, neste Estado.

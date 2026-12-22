@@ -13,24 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.413, de 07 de outubro de 2003
 
-P\JllUCADO DJÁ!\!O OFICIAL NESiA DATA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-em. \_fl.'O( /<J,"E~~ , GAB!NETEC\\l~LD•.)·\_,,.,,. ESTADO DA PARAÍBA
+PUBLICADO DIÁRIO OFICIAL NESTA DATA 081 10 103 Em, GABINETE CIVIL DO GOVERNADOR,
 
-LEINº 7.413 , DE 07 DE OUTUBRO DE 2003
+ESTADO DA PARAÍBA
 
-Denomina de Prefeito Jvarez Alves Tavares, a rodovia PB-393 que liga o Brejo das Freiras à sede do Município Poço José de Moura, e dá outras providências.
+LEI N° 7.413 • DE 07 DE OUTUBRO DE 2003
+
+Denomina de Prefelto Juarez Alves Tavares, a rodovia PB-393 que liga o Brejo das Freiras à sede do Município Poço josé de Moura, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreto e eu sanciono o seguinte Lei;
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-Ar!. 1º · Rca denominado de Prefeito Juarez Alves Tovares. o rodovia PB-393 que ligo o Brejo dos Freiras à sede do Município de Poço José de Mouro. neste Estado.
+**Art. 1º** - Fica denominada de Prefeito Juarez Alves Tavares, a rodovia PB-393 que liga o Brejo das Freiras à sede do Município de Poço José de Moura, neste Estado.
 
-Atl. 2' • Esta Lei entro em vigor no doto de suo publicaçõo.
+**Art. 2°** - Esta Lei entra em vigor na data de sua publicação.
 
-Ar!. 3° • Revogam-se os disposições em contrório.
+**Art. 3°** - Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em Joõo Pessoa. 07 de outubro de 2003; 114° do Proclamoçõo do Repúblico.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de outubro de 2003: 114º da Proclamação da República.
 
-~~ ~~"'-"""-~e,,... ~ ~;::';;\. MARIA LAUREMILIA ASSIS DE LUCENA Governadora em Exercício
+MARIA LAUREMIDA ASSIS DE LUCENA Governadora em Exercício

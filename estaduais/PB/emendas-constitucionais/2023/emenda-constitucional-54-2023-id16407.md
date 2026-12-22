@@ -13,24 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 54, de 31 de outubro de 2023
 
-Crrtifico, para os devidos fins, que este DOC UMENTO fo~Í lkado no DOE, NHU(: ;~°tf!~°'1 "$q I J,,W': Gerhcia becotin de Registro de Atos e ~islacio dJ Casa CMI do Governador ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAISA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-CASA DE EPI TÁC IO PES SOA GAB INE TE DA PRE SID tNC IA
+Certifico, para os devidos fins, que este DOCUMENTO foi públicado no DOE, Nesta Data 02/11 12023 Vera ducia sá Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
 
-EME NDA CON STI TUC ION AL Nº 54, DE 31 DE OUT UBR O DE 2023.
+ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAÍBA
 
-Alte r a o inciso 1, § 1º do Art. 73 da Con stituição do Estado da Para íba.
+CASA DE EPITÁCIO PESSOA GABINETE DA PRESIDÊNCIA
 
-A MES A DA ASSEMBLEIA LEGISL PARAÍBA, nos termos do § 3° do art. 62, ATI VA DO ESTADO DA da Constituição Estadl:lal, promulga a seguinte
+EMENDA CONSTITUCIONAL N° 54, DE 31 DE OUTUBRO DE 2023.
+
+Altera o inciso I, § 1º do Art. 73 da Constituição do Estado da Paraíba.
+
+A MESA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAÍBA, nos termos do § 3° do art. 62, da Constituição Estadual, promulga a seguinte
 
 Emenda Constitucional:
 
-**Art. 1º** O inciso I, § 1º do Art. 73 .da Constitu a vigorar com a seguinte redação: ição do Estado da Paraíba, pass a
+**Art. 1°** O inciso 1, § 1º do Art. 73 da Constituição do Estado da Paraíba, passa a vigorar com a seguinte redação:
 
-"Art. 73 . .... .... .... ... ...... .. .... ..... ...... ................... .. ....... ... ..................... . § ]º .... ... .. ..... ....... . .. ..... .. ....... . ... ....... .... ..... ..... . ....... .. .. ...... . ....... ....... .. .
+"Art. 73. $ 1°
 
-I - mais de 35 (trinta e cinco) e menos de 70 (setenta) anos de idade; "
+I - mais de 35 (trinta e cinco) e menos de 70 (setenta) anos de idade;"
 
-**Art. 2º** Esta Emenda Constitucional entrá em vigor na data de sua publ icação.
+**Art. 2°** Esta Emenda Constitucional entra em vigor na data de sua publicação.
 
-Paço da Assembleia Leg islativa do Estado Pess oa", João Pessoa, 31 de outubro de 2023 .. da Paraíba, "Casa de Epit ácio
+Paço da Assembleia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pessoa, 31 de outubro de 2023.
+
+Publicada em 01.11.2023 Republicada por Omissão dos nomes dos Secretários
+
+DEP ADRIANO GALDINO
+
+Presidente
+
+DEP JUNTOR ARAUJO DEP. PARÃO RAMALHO 1° Secretário

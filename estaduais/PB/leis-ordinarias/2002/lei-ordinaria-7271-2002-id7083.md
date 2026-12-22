@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.271, de 27 de dezembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 l>l.JBU<.:11 ')< "}i/\F!IQ OFICIAL u'. .. ,,., DATA
 
 Em, 'JY' (.. /,J tC:l-J- REPUbi.!<;flD!l lllÁR!O OFICIAL NESlA ilATA ESTADO DA PARAÍBA Em . ..!'>,q t .Á) t G'ef::

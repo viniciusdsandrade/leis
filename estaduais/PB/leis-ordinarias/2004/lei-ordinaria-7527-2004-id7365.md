@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.527, de 26 de março de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO DIÃ!UO OFICIAL NESTA DATA /,
 
 ll'º~ e~CNLOO ESTADO DA PARAÍBA

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.227, de 17 de janeiro de 1990
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~~ ~- GOV.8RNO DA PARAÍBA
 
 LEI N.º s.227 , de 17 de janeiro de 1990

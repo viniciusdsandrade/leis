@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.679, de 26 de outubro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Pl.JBUCADO NO DIARIO OFICIAL NESTA DATA Em,c2'::f-1\_\_,/t:;\_1~.
 
 LEI N" 7. 679 • ESTADO DA PARAÍBA , DE 26 DE OUTUBRO GABINETE CIVIL DO GOVERNAooii

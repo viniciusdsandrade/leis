@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 207, de 13 de junho de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR Nº 207 DE 13 DE JUNHO DE 2025. AUTORIA: DEFENSORIA PÚBLICA DA PARAÍBA
 
 Altera, revoga e modifica dispositivos da

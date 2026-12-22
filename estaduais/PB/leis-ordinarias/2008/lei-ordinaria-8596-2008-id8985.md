@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.596, de 30 de junho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI No 8.596 \* ESTADO DA PARAÍBA
 
 ,DE 30 DE JUNHO Gerêncta Executil{a (je Registro de Atos e Lrqtslaçào da Casa Civil do Governador

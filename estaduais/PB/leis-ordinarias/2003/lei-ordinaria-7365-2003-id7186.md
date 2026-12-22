@@ -13,24 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.365, de 01 de julho de 2003
 
-LJCADO DIÁRIO OFICIA~ NESTA DATA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-()l / o::t 103. !NETE CIVIL DO GOVERmo<>A
+LICADO DIÁRIO OFICIAL NESTA DATA 01/07103 INETE CIVIL DO GOVERNADOR
 
-UBLICADO DIÁRIO OFICIAL NESTA DATA ESTADO DA PARAÍBA Q-2-1 O~ tO!'\ llNETE CIVIL DO GOVERNADOR 7 .365 , DE 01 DE JULHO DE 2003
+UBLICADO DIÁRIO OFICIAL.
+
+NESTA DATA ESTADO DA PARAÍBA 02/ 07103 INETE CIVIL DO GOVERNADOR
+
+7.365 • DE 01 DE JULHO DE 2003
 
 Reconhece de Utilidade Pública o Instituto Cultural Casa do Beradeiro no Município de Catolé do Rocha, neste Estado.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreta e eu sanciono o seguinte Lei;
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 1°** • Fico reconhecido de Ulílidode Público o INSTITUTO CULTURAL CASA DO BERADEIRO. localizado no Município de Cololé do Rocha, neste Estado.
+**Art. 1º** Fica reconhecido de Utilidade Pública o INSTITUTO CULTURAL CASA DO BERADEIRO. localizado no Município de Catolé do Rocha, neste Estado.
 
-**Art. 2º** - Esta Lei entra em vigor no dolo de suo publicação.
+**Art. 2°** - Esta Lei entra em vigor na data de sua publicação.
 
-Ar!. 3º - Revogam-se os disposições em conlrório.
+**Art. 3°** - Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO/DA~ARAÍBA. em João Pessoa. 01 de julho de 2003; 114° da Procla tição &:. ~lica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 01 de julho de 2003; 114° da Proclamação da República.
 
-)i HlAL Governador Publicado D.O. 01.07.03 Republicàdo por incorreção na data
+CÁSSIO CUNHA LIMA Governador
+
+Publicado D.O. 01.07.03 Republicado por incorreção na data

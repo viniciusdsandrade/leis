@@ -13,11 +13,15 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.881, de 25 de agosto de 2009
 
-r·~ttmco para os devidos f: ;~ . '-'l '" estó '-EI fc1 publ.coda no DOE. n~sta Data ;:).0 L.Q..fT'~g\_T\_, r r ~ . .,- L ,&a.~-~~u. ~~~e~--- Gerência Execu,•va óe Registro de Atos e LP.Qtsl aç~o d<=.~ Cas~ Civil do Governarlor
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-ESTADO DA PARAffiA
+Certinico, para os devidos fins, que esta LEl foi publicada no DOE, nesta Data 26/0810 Ladina 50 Gerência Executiva de Registro de Atos e Legislação da Casa Civli do Governador
 
-LEI N° 8 . 881 DE 25 DE AGOSTO DE 2009. AUTORIA: DEPUTADO RANIERY PAULINO
+ESTADO DA PARAIBA
+
+LEI N° 8.881 DE 25 DE AGOSTO DE 2009.
+
+AUTORIA: DEPUTADO RANIERY PAULINO
 
 Reconhece de Utilidade Pública o Movimento de Apoio ao Atleta Carente - MAC, localizado no Município de João Pessoa, neste Estado.
 
@@ -25,8 +29,10 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1o** Fica reconhecido de Utilidade Pública o Movimento de Apoio ao Atleta Carente - MAC, localizado no Município de João Pessoa, neste Estado.
+**Art. 1º** Fica reconhecido de Utilidade Pública o Movimento de Apoio ao Atleta Carente - MAC, localizado no Município de João Pessoa, neste Estado.
 
-**Art. 2°** Esta Lei entra em Vlgor na data de sua publicação.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 25 de agosto de 2009 .~ 121° da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 25 de agosto de 2009.; 121° da Proclamação da República.
+
+Governador

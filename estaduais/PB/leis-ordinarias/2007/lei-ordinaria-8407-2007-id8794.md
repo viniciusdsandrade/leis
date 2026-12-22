@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.407, de 27 de novembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 .\_\_.. ;::rtltico i::<·crn os :.:lC"c!IC!o:.:; li'':" .,,.,.,. !...E i fqi puhiicada no [~<')E ne.:;ta Dul.c.,
 
 :-!Jili"Ji~t-L \_\_\_\_\_\_ \_ -::.-~,-~ ..-,:;:·:, ;:J,e.;:;J.i'-''' ~lr\_· r:.....!': ·\_,,\_", d!;-/ :~\_-.:~ '-' :. i•:::c.1:)c;e·~u ~-~.-, C a~.;-; L:--·. \_.,,\_, · >;,--,~:TiiJ!~r."

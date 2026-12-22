@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.452, de 04 de janeiro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 .\- ,',ue IlSI" Certlfico, para os devIdos f, ". ~ nr-:;13 Data LE! ;:'1 publicada n DOE . - 1"\ ' - .......Ia Executiva de Registro de.!~fi G'"~- "~~CM\doGove""""" teg,s,açao da """'"
 
 LEI N" 8.452 ,DE 04 DE JANEI RO DE 2008

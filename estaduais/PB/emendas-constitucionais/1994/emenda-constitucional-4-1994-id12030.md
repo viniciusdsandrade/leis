@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 4, de 24 de novembro de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 EMENDA CONSTITUCIONAL Nº 4, DE 24 DE NOVEMBRO DE 1994
 
 Dá nova redação aos incisos I e li do § 2º do art. 73 da Constituição Estadual.

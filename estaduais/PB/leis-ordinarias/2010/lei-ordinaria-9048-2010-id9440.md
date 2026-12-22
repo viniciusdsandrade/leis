@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.048, de 13 de janeiro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Cert ificc, par;) os de'lidos fins. qlí~ esta 1.. El foi publicad;j no DOE nes tr.: 0 8t:':l '~?f;~j,V!!Ij} H CA ~J'-: . -- L"" -0\_ ' M"~'c.a;,(;~~. \_ \_ ., , l:;nrórocifll:X1;");<:utiv3 do Rogi5tro de/:"!O!i e ESTADODAPARAIBA t t!(JI~!;;)c:10 d;~ Cr.:.;a Cillil 00 GOl/ern<:!d (,~ ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
 
 LEI N" 9.048, DE 13 DE JANEIRO DE 2010. AUTORIA: MESA DIRETORA DA ASSEMBLEIA

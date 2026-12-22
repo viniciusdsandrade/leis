@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.750, de 08 de junho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9.750 ,DE 08 DE JUNHO DE 2012 AUTORIA: PODER EXECUTIVO
 
 Autoriza a coucessão de Direito Real de Uso de uma diminuta área de terreuo localizada em frente à interseção das Ruas Coronel Benvenuto e Elias Pereira de Araújo, em Mangabeira, na Capital do Estado, para o Município de João Pessoa.

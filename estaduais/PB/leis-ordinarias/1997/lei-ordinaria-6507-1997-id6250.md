@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.507, de 30 de julho de 1997
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N. 0 6. 507 , DE 30 DE julho DE 1997
 
 Dispõe sobre o valor do soldo dos servidores militares; extingue e absorve gratificações, e dá outras providências.

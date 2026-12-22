@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 310, de 04 de setembro de 2024
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que este DOCUMENTO foi publicado no DOE,
 
 Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA

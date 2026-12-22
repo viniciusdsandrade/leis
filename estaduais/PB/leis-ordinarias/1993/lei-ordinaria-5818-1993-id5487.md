@@ -13,24 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.818, de 04 de novembro de 1993
 
-GOVÊRN O DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5. 818 , de 04 de novembro de 19 93
+LEI N.° 5.818 , de 04 de novembro de 1993
 
-Reconhe ce de Utilidad e Pública a Associação Municip al de Esperanç a-AME.
+Reconhece de Utilidade Pública a Associação Municipal de Esperança-AME.
 
-O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei :
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lO - Fica reconhe cida de utilidad e pública a Associação Municip al de Esperanç a - AME, com sede e foro na cidade de Esperan ça.
+**Art. 1º** - Fica reconhecida de utilidade pública a Associação Municipal de Esperança - AME, com sede e foro na cidade de Esperança.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua pu blicação .
+**Art. 2º** - Esta Lei entrará em vigor na data de sua pu blicação.
 
-**Art. 30** - Revogam -se as disposiç ões em contrár io.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 04 de novembro de 1993: 1050 da Proclama ção da Repúbli ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 04 de novembro de 1993; 1058 da Proclamação da República.
 
-/í~..,;,. RONALDO CUN GOVERNADOR
+/ GOVERNADOR
 
-a ~~"-..ll..\1 :~~ç a, Cidada · ·""""'"'.IC3"-:i'lmbi' ente
+Carlos Marques banga Secretaria Melo ambiente
 
-CAE/nvs
+CAE / nvs
+
+O D. OFICIAL FFL'"
+
+05 119
+
+INADOR Peresa.

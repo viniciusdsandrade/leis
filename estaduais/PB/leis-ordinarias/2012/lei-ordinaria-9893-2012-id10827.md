@@ -13,22 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.893, de 27 de setembro de 2012
 
-ESTADO DA PARAíBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N° 9.893 ,DE 27 DE SE'rEMORO DE 2012 AUTORIA: DEPUTADA LÉA TOSCANO
+Certifico, para os devidos fins, que esta
 
-Inclui no Calendário de Evcntos Turísticos do Estado da Paraíba a Festa dc Nossa Senhora da Piedade. JlO Município de Arara, Jleste Estado.
+LEI foi publicada no COF. Nesta Data, \_: 281 0112% 12/1022 Gerencia Execuliva da Reolatro de rios: Logislação da Casa Civil do Govamador
+
+ESTADO DA PARAÍBA
+
+LEI N° 9.893 , DE 27 DE SETEMBRO DE 2012
+
+AUTORIA: DEPUTADA LEA TOSCANO
+
+Inclui no Calendário de Eventos Turísticos do Estado da Paraíba a Festa de Nossa Senhora da Piedade, no Município de Arara, neste Estado.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber qU(' o Poder Legislativo decreta e cu : J nCÍollo a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu canciono a seguinte Lei:
 
-ArLl o Fica instituída no Calendário de Ev entos Turísti cos do Estado da Paraíbn. li Festa ele Nossa Senhora dn Piedade, a ser co memorada anualmente no dia 08 de setembro, no Município de Ararn. neste Estado.
+**Art. 1°** Fica instituída no Calendário de Eventos Turísticos do Estado da Paraíba, a Festa de Nossa Senhora da Piedade, a ser comemorada anualmente no dia 08 de setembro, no Município de Arara, neste Estado.
 
-**Art. 2** 0 Esta Lei entra em Vl o or na <lma de SWl pu bl icação. '"
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de setembro • de 2012: 124° da Proclamação da República.
 
-PARAÍBA. em João Pessoa. 2 7 de set e mbro . ele 20 12: 124 da Proclamação da ~~blica. " , .I '
+betal
 
-\ lG.~~ Vv,dLJ) RICARDO VIEIRA COUTINHO Governador
+RICARDO VIEIRA COUTINHO
+
+Governador

@@ -13,24 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.430, de 29 de outubro de 2003
 
-Plll!l.!CAOO DIÁRIO OFICIAL NESTA DATA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-~1.ia~ CMl.OOOOVE ESTADO DA PARAÍBA
+PUBLICADO DIÁRIO OFICIAL NESTA DATA 20110105 GABINETE CIVIL DO GOVERNADOR
 
-LEI N.0 7 .430 , DE 2 9 DE OUTUBRO DE 2003
+ESTADO DA PARAÍBA
 
-Reconhece de Utllldade Pública a FUNDAÇÃO PEDRO EULÃMPIO DA SILVA, no Município de São Bento, neste Estado.
+LEI N.° 7.430 • DE 29 DE OUTUBRO DE 2003
+
+Reconhece de Utilidade Pública a FUNDAÇÃO PEDRO EULÂMPIO DA SILVA, no Município de São Bento, neste Estado.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreto e eu sanciono o seguinte Lei;
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 1°** - Fico reconhecido de Utilidade Público o FUNDAÇÃO DE SAÚDE PEDRO EULÃMPIO DA SILVA, do Município de São Sento, neste Estado.
+**Art. 1°** - Fica reconhecida de Utilidade Pública a FUNDAÇÃO DE SAÚDE PEDRO EULÂMPIO DA SILVA, do Município de São Bento, neste Estado.
 
-Arl. 'J" - Esta Lei entrará em vigor no doto de suo publicação.
+**Art. 2°** - Esta Lei entrará em vigor na data de sua publicação.
 
-**Art. 3°** - Revogam-se os disposições em conlrário.
+**Art. 3°** - Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de outubro de 2003; 114º do Proclaf açõo.~o Repúblico.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de outubro de 2003; 114º da Proclamação da República.
 
-// ( / ; 1 ~N~~ Governador
+—CÁSSIO CUNHA LIMA- Governador

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.789, de 06 de setembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO OIÁRlOOFICIAL NESTA..Df.TA
 
 • EM. • -:; I ~ ,,oS GABINETE CIVIl 00 Gv . ERNADOR

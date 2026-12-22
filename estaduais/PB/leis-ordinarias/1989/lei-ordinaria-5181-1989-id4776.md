@@ -13,28 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.181, de 04 de setembro de 1989
 
-a GOVÊ RNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-5.181 , de 04 de setem bro de 19 89
+LEI N.º 5.181 , de 04 de setembro de 19 89
 
-LEI N.º
+Concede abono provisório e dá outras providências.
 
-Conce de abono prov isório e dá outra s provi dênci as.
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-O GOVE RNAD OR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu
+**Art. 1º** - É concedido aos servidores do Poder Judiciário, um abono provisório no valor de NCZ$ 129,00 (cento e vinte e nove cruzados novos), para o mês de agosto.
 
-sancion o a se~uinte Lei:
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. lQ - t conce dido aos servi dores do Poder Judi- (cent o e vinte e ciári o, um abono provi sório no valor de NCz$ 129,0 0 nove cruza dos novo s), para o mês de agost o.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publica ção.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 04 de setembro de 1989; 101º da Proclamação da República.
 
-Art. 3Q - Revog am-se as dispo siçõe s em contr ário.
+JOR FELAS DA STAVA JA SILV
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes Repú blica. soa, 04 de setem bro de 1989; lOlQ da Procl amaç ão da
+GOVERNADÓR EM EXERCÍCIO
 
-/nvs
+/nvs PUBLICADO NO D. OFICIAL : 05 09:189 «NADOR
 
-ff/BIJCADO :1'10 D. OFICIAL ,. -. ' .. \
-
-o} · 19\_\_\_r;\_
+fory

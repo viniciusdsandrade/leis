@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.940, de 05 de janeiro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN" 7.940 , DE os DE JANEIRO DE2006
 
 Fixa os valores da Gratificação de Produtividade de Controle Externo - GPCEX, para os servidores do Tribunal de Contas do Estado, cria cargos e dá outras providências.

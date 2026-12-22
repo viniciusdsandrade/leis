@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.100, de 15 de agosto de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N" 6. 100
 
 GOVERNO DO ESTADO DA PARAÍBA , de 15 de agosto de 1995

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.868, de 24 de novembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIA'dO OFI l•c NESTA DATA EM;. 2.S::.1\_.iL.1....J2.L Casa Civil do Gove~
 
 ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA ªCasa de Epitácio Pessoa"

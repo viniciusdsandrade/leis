@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.244, de 27 de dezembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PtmLi.::1,fJO DIA!llO OFICIAL NESTA DATA Eno. Õfl 1. L..21o.,J; r ESTADO DA PARAÍBA
 
 LEI Nº 7.244 , DE 27 DE DEZEMBRO DE 2002

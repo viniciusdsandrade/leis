@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.192, de 08 de novembro de 1989
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVÊRN O DA PARAIBA
 
 LEI N.º 5 .192 , de 08 de NOVEMBRO de 19 89

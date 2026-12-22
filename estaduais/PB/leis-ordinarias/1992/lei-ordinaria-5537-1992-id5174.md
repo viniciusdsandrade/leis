@@ -13,26 +13,20 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.537, de 09 de janeiro de 1992
 
-GOVÊ RNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.537 , de 09 de janei ro de 19 92
+LEI N.° 5.537 , de 09 de janeiro de 1992
 
-Denom ina "Tur ístico Trope iros da Bor- borem a" o Hotel e Centr o Integ rado de Conve nções de Camp ina Grand e.
+Denomina "Turístico Tropeiros da Borborema" o Hotel e Centro Integrado de Convenções de Campina Grande.
 
-O GOVE RNAD OR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lO - Fica denom inado "Tur ístico Trop eiros da Bo.!: borem a" o Hotel e Centr o Integ rado de Conve nções ora em const rução pelo Gover no do Estad o no Muni cípio de Camp ina Grand e.
+**Art. 1º** - Fica denominado "Turístico Iropeiros da BOI borema" o Hotel e Centro Integrado de Convenções ora em construção pelo Governo do Estado no Município de Campina Grande.
 
-**Art. 20** - Esta Lei entra rá em vigor na data de sua p~ blica ção.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua pu blicação.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 09 de janei ro de 1992; 1040 da Procl amaç ão da Repú blica .
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 09 de janeiro de 1992; 104º da Proclamação da República.
 
-CAE/n vs
+RONALDO CUNHA LIM GOVERNADOR
 
-~·-·
-
-' . ·. /1 rJ/' . '; 9) -
-
-/11 i
-
-l " . --- -- -
+CAE/nvs

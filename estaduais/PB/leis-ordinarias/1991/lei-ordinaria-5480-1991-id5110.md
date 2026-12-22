@@ -13,40 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.480, de 11 de outubro de 1991
 
-li GOVERNO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.480 , de 11 de outubro de 19 91
+LEI N.° 5.480 , de 11 de outubro de 1991
 
-Dá nova redação aos incisos I e II, e ao Parágrafo Onico do art. 90 da Lei n9 5.122, de 27 de janeiro de 1989, e dá outras providências.
+Dá nova redação aos incisos I e II, e ao parágrafo Único do art. 90 da Lei no 5.122, de 27 de janeiro de 1989, e dá outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei;
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 19** - Os incisos I e II e o parágrafo único do
+**Art. 18** - Os incisos I e II e o parágrafo único do Art. 90 da Lei n° 5.122/89, passam a vigorar com a seguinte redação:
 
-art. 90 da Lei n9 5.122/89, passam a vigorar com a seguinte redaçao:
+"Art. 90 - -••.
 
-"A:;r-t. 90 - • • . . . . . . . . . . • . . • . . . . . . . . . · · •••••..... · · · · .................. .................. .................. .............
+..... •...
 
-I - 10% (dez por cento) do valor do imposto, se recolhido dentro de 30 (trinta) dias, contados do término do prazo pr~ visto para o seu recolhimento;
+I - 108 (dez por cento) do valor do imposto, se recolhido dentro de 30 (trinta) dias, contados do término do prazo pre visto para o seu recolhimento;
 
-II - 20% (vinte por cento) do valor do imposto,se recolhido depois de 30 (trinta) e até 60 (sessenta) dia~contados do término do prazo previsto para o seu recolhimento".
+II - 208 (vinte por cento) do valor do imposto, se recolhido depois de 30 (trinta) e até 60 (sessenta) dias, contados término do prazo previsto para o seu recolhimento".
 
-**Art. 29** - Fica acrescentado ao art. 90 o inciso III, com a seguinte redação:
+**Art. 2º** - Fica acrescentado ao art. 90 o inciso III, com a seguinte redação:
 
-"III - 30% (trinta por cento) do valor do imposto, se recolhido depois de 60 (sessenta) e até 90 (noventa) dias, contados do término do prazo previsto para o seu recolhimento".
+"III - 308 (trinta por cento) do valor do imposto, se recolhido depois de 60 (sessenta) e até 90 (noventa) dias, contados do término do prazo previsto para o seu recolhimento".
 
-CAE/nvs
+CAE/nvs Ra 12: TVILL
 
---- --- --- ·-- --- \_\_\_\_ ,.. \_, . --r >. T - .... ll..Lt
+ABINETE CIVIL DO GO 165 0.
 
-.2
+•2
 
-"Parág rafo Onico - Após 30 (trinta ) dias, contad os do término do prazo previs to para o recolhi mento tempes tivo, além das penalid ades dispos tas nos incisos I, II e III deste artigo , o débito será acresc ido de juros de mora de 10 (um por cento) ao mês".
+"Parágrafo Único - Após 30 (trinta) dias, contados do término do prazo previsto para o recolhimento tempestivo, além das penalidades dispostas nos incisos I, II e III deste artigo, o débito será acrescido de juros de mora de 1° (um por cento) mês".
 
-**Art. 30** - Esta Lei entra em vigor na data de sua p~ blicaçã o.
+**Art. 3º** - Esta Lei entra em vigor na data de sua pu blicação.
 
-**Art. 40** - Revoga m-se as dispos ições em contrá rio.
+**Art. 4º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa , 11 de outubro de 1991; 1030 da Proclam ação da Repúbl i- ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 11 de outubro de 1991; 1038 da Proclamação da República.
 
-JOSJ;! SOARES NUTO Secret ário das Finanç as
+NALDO CUNHI GOVERNADOR
+
+JOSE SOARES NUTO Secretário das Finanças

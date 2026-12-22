@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.983, de 14 de maio de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para 05 devidos fins, que esta L E I foi pu bf:caón no 05' ~ /3 Dat, .~ NestCZ" 7 I / . . \_, . - - :0] 0\ Vi C7\ ::í0\ G;rênêiã'i~:wêütTv~~ÍI~fi~iistro di! fi. tos e Legislação da CilSil. Civil do Governador ESTADO DA PARAÍBA
 
 LEI N° 9.983 , DE 14 DE MAIO DE 2013. AUTORIA: DEPUTADA EVA GOUVEIA

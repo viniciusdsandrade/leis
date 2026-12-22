@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.394, de 17 de setembro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Em• • 'l!lfll /~ 11\'Ml. . . ..
 
 ct- ESTADO DA PARAJBA . LEINº 7.394 , DE 17 DE SETEMBRO DE 2003

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.881, de 22 de abril de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVÊRNO DA PARAIBA
 
 LEI N. 0 5.881 , de 22 de abril de 19 94 CRIA CARTÓRIOS NOS DISTRITOS DE IM- PUEIRA E VÁRZEA NOVA, E DÁ OUTRAS PROVIDJ;:NCIAS.

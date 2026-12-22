@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.616, de 30 de junho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEINº s.616 ,DE 30 DE .TUNHO DE2008
 
 Autoriza a criação de Plano de Benefício e Associação . de Previdência Privada Complementar da Assembléia Legislativa do Estado da Paraiba e dá outras providências.

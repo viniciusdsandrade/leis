@@ -13,24 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.152, de 10 de junho de 2010
 
-Certifico. para os devidos fin5, que ast:1
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI oi publicada n9, DOE. nesta Data , . ih . '),j , "
+Certifico, para os devidos fins. que esta El, foi publicada no DOE. nesta Dat 4116 200 Lera anti TAR REALM \*erência Executiva de Registro de Atos F temosneão ria Casa Civit de Govamado-
 
-j~~ \ ( 5:.-n FI. (;v," t ,"\ .-, '~ .. /!-,:.:, ''' --\_ \_
+LEI N° 9.152 , DE 10 JUNHO DE 2010
 
-- ~ ~~ ~ r6n ci~ [ :teculi'/8 d~ R~9istm fi::; .'.\.:~~'. {: < r"I";I,. I!", '.?'or: "irl Ca5~ Ci\/i l .:i~ :~.:')\I;.~ I; li.1' .!~~.
+AUTORIA: DEPUTADO RODRIGO SOARES
 
-LEI N" 9.152 , DE 10 DE JUNHO DE 2010 AUTO RIA: DEPUTADO RODRIGO SOARES
+Concede o Título de Cidadão Paraibano ao Senhor Ricardo Terra Teixeira.
 
-Concede o Título de C idadão Paraibano ao Senhor Ricardo Terra Teixeira.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-o GOVERNADOR DO ESTADO DA PARAÍBA : Faço saber que o Poder Legis lativo decreta e eu sanciono a s~, g llintc Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica Concedido o Título de Cidadão Paraibano ao Senhor RiclHdo TeITa Teixeira.
+**Art. 1º** Fica Concedido o Título de Cidadão Paraibano Senhor Ricardo Terra Teixeira.
 
-**Art. 2** ° Esta Lei entra e m vigor na data el e s ua publi cação.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVER..NO DO ESTADO DA PARAÍHA . em Juão Pessoa, 10 ele j unho de 20 10; 1220 el a Proc lam ação ela Rep ública,
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa. 10 de junho de 2010; 122° da Proclamação da República.
 
-11 %!~. ~I l ?~1'Útl / ~/ú'-&uL 0- JOS:,B TAKG ' M'ARÃNHA: GO,vcrnador •
+JOSETARĞINO
+
+Governador

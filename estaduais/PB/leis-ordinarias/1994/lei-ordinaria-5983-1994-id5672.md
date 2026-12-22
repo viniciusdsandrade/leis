@@ -13,30 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.983, de 06 de dezembro de 1994
 
-li GOVERNO DA I' ARA1BA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.983 , de 06 de dezembro de 19 94
+LEI N.° 5.983 , de 06 de dezembro de 19 94
 
-Autoriza a concessão de uso de um imó vel do Estado à Sociedade Pestalozz i da Paraíba.
+Dutorizas dona Soco de 4o estalo 2mi da Paraíba.
 
-O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:.
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Leis
 
-Art. lQ - Fica o Poder Executivo autorizado a conceder à Sociedade Pestalozz i da Paraíba, um imóvel localizado na Av. Raniere Mazilli, nQ 1.732, antiga Av. Dom Bosco, 920, com uma área de 2.040 m2 , sendo 842 m2 de construçã o, limitando -se ao norte com um terreno baldio, ao sul com a Av. Ranieri Mazilli, a leste com a Ceasa e a oeste com o Colégio José Lins do Rêgo.
+**Art. 1º** - Fica o Poder Executivo autorizado a conceder à Sociedade Pestalozzi da Paraíba, um imóvel localizado na Av. Raniere Mazilli, ne 1.732, antiga Av. Dom Bosco, 920, com uma área de 2.040 m2, sendo 842 ma de construção, limitando-se ao norte com um terreno baldio, ao sul com a Av. Ranieri Mazilli, a leste com a Ceasa e a oeste com o Colégio José Lins do Rêgo.
 
-Art. 2Q - O imóvel de que trata o artigo anterior, destina-se a abrigar a sede da SOCIEDADE PESTALOZZI DA PARA!BA.
+**Art. 2º** - O imóvel de que trata o artigo anterior, destina-se a abrigar a sede da SOCIEDADE PESTALOZZI DA PARAÍBA.
 
-Art. 3Q - O imóvel objeto desta Lei retornará à posse do Estado, caso a sociedade concessio nária deixe de utilizá-l a para o fim indicado no artigo precedent e, dentro do prazo de 10 (dez) anos, contados à partir da data da assinatur a do Contrato que regulará as condições em que se dará a concessão em considera - ção.
+**Art. 3º** - O imóvel objeto desta Lei retornará à posse do Estado, caso a sociedade concessionária deixe de utilizá-la para o fim indicado no artigo precedente, dentro do prazo de 10 (dez) anos, contados à partir da data da assinatura do Contrato que regulará as condições em que se dará a concessão em consideração.
 
-Art. 4Q - A entidade concessio nária utilizará o bem concedido com exclusivid ade, mas obedecerá às condições convencio - nadas com a administra ção através de instrumen to contratua l.
+**Art. 4º** - A entidade concessionária utilizará o bem concedido com exclusividade, mas obedecerá às condições convencionadas com a administração através de instrumento contratual.
 
-CAE/nvs
+CAE/nvs ALCADO NO D. OFICIA 07/ 12/192 ADINETE CIVIL DO GOVERNADORY GOVERNO DO ESTADO DA PARAÍBA -2-
 
-. OFI........,~ 'UM JCADO N O D ~-STA D A T A . .Q\_ . i\_ J.~ / 19
+**Art. 5º** - Esta Lei entra em vigor na data de
 
-\* GOVE RNO DO ESTADO DA PARAISA -2-
+sua publicação, revogam-se as disposições em contrário.
 
-Art. SQ - Esta Lei entra em vigo r na data de sua publ icaçã o, revog am-s e as disp osiçõ es em cont rãrio .
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pess oa, 06 de dezem bro de 1994 ; 106Q da Proc lama ção da Repú blica .
+João Pessoa, 06 de dezembro de 1994; 1068 da Proclamação República.
 
-e.: -- Ct CE RODE GOVERNAD
+e=u CICERO DE LUCENA PILHO OVERNADO

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.870, de 11 de abril de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 lt GOVERNO DA P ARA1BA
 
 LEI N.º 5.870 , de 11 de abril de 19 94

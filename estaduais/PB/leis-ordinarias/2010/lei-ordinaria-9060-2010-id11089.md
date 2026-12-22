@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.060, de 19 de março de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 C1M1ifICC, para os devidos fins. c, .. L~~ /Oi pub1icads r.o DOE. nesta D2ii.? ~.1.a.3...-L:..o... . r \_....J.:::ii:J..\a.;~.9-.I..Q...\_. Gerênôa E)-,ecufiva de Registro de I-\~,;;~~ f- leQlslação tia C~S8 Ci'/i) do Gov0rna(it~{
 
 LEI N". 9.060 DE 19 DE MARÇO DE 2010 AUTORIA: DEPUTADO ASSIS QUINTANS

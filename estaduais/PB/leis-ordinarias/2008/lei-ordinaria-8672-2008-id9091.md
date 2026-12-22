@@ -13,44 +13,97 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.672, de 29 de outubro de 2008
 
-o DOE, neslo
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-ESTADO DA P,' ,RI',iSA ASSEMBLEII-\ LEG IS L.ATIVA "l 'a";1 dl' F.p:lk il1 P";~ S() i!"
+Certifico, para os devidos fins, que este DE 58 o D go DOE, nesta Cata \_-
 
-U :! N" e . 07<: , Di ~ 29 D E OI JTl IBRO Dl( 20ÜS
+dormaa Executiva do Regisiro de Atos e Lesaca de Case Civido Governador
 
-I)i~p (je s obc'c os qt!aIlUí;lIi1:()~; de l' aq~os do G r'upú GP C-·('(J u c (~ Ú ou t r'a s a tr·j buiçõcs.
+ESTADO DA PARAÍBA
 
-o PRESIDI( i'lTE DA ASS EMBU; iA L F,G IS LAT i V!\ 00 ESTADO DA PARAÍBA; r:;]yO ~\aber que o (iOvcITl üa:Jr do L':s tgdo d~ t P ~t ra ibê! a(Íolnu C1 M ed ida 1-'I'O \'iS Ól'i,1 11 0 i 10 d" 22 d ~ selcml l ro etc 2008 ; q ue a ;\SSCõl1blé ia i ,cg.is lati va aprov ou, e L!U, i\ rlh ur CUilh a Lim a, P n~s idcllte da !\l tsa da Asscmhléia Lq!,islaliva , pa ra os elei tos d o di sposlO õl C ,OI\' 63. ~ :;0 c: an 62, ~ ]O da C () nst i l Ll i~'~io Lst,lcI u:.Ii , co m a rec! ;\(;ÜO J; lcI ,I, pC!;l c i ~: l1 l l'lld:: Constituc ional !I \1í11! 00/1. cl.'lll bim!do co m II ~ 'lo d •.: ,m . (, 0 c:" :?,(',,)l,l<:~\o 1'1 0 982/20U5, PROi\!lJU;O, C1 sq;l.I i!J iC i.e i:
+ASSEMBLEIA LEGISLATIVA
 
-Ar!. j " O qUélntilati vo ele cargos que Inlegram o Grupo Ocupacio nal cl e Polí cia C iv i l - GPC-600, em conl o rmidacl c co m I) di sposto 11:1 Lei C Ol11 p k\1, ~ ll t ar n" 8:'. d" \ ? ck :1 g,osto de 2008, cncmT':,:~Hd ..) elas a li v iel ~, cles de pol ic i,l,i ud:l:ici rin (\ uci! l1 iclo ela seguinle t"i.llTn.\ '
+"Casa de Epitácio Pessoa"
 
-Art. 2" As categorias fun cio nais integra ntes do (j rupo 1'01íc ia C iviL qu e es tarão s uj e itas ao Regi me .I miei ico es tabel ec ido l1 a Lei Compl e llle nwr nU ~5, de 12 de agosto de 2008, tê m direito :!ls progressões, na I'orma ela Lei , res pe itad as ,15 vagas disposl<ls na segu inte forl1l<l :
+LEI N° 8.672 , DE 29 DE OUTUBRO DE 2008
 
-Cargo --- S ímbolo +ChISSl~ N° de Vagas DC\(;g~\clOdc 1'01 i~1 C i ~I -' - G I'C-60 I "--::3.:..:"--=C="a-s-·s-c-·I----'-::3-,O-,O-"'--'--1 .\_ \_ \_\_ -- - \_ \_ 1\_.2 ",·7'C" ·-:: C:"I(::.:ls=·s..:.e\_I----':1õ':5~0---I , ~ I" C lasse 90 Especia l 60 IP erito Oficial Cr iminal GJ PC - 602 3" C lasse L '' 150 \_ \_ ~~=-\_-I 2" C lasse 7::> --- ~~-+--~~-~ I" C lasse 45 '-'.--,-\_\_c=- - -. - --, - .. , , - .- , Espec ial 30 Perito O fi ci al Médico Lega l G PC-604 3" C lasse 100 ! - - - --- - -- - - 2" C lassc 50 ~----------- - - - - - - - - - "'---=-c:.-=-:- ' - -I- - - - - : - c : - - - -I I " C lasse 30 - - - - - - - - - - - - -- -- - 1--,,--"- -,-,-:--- 1 - - -
+Dispõe sobre os quantitativos de cargos do Grupo GPC-000 e dá outras atribuições.
 
-I-=---:----,::-::--:--:-::~-- \_\_\_\_, \_ \_ \_ \_ E~ I,=)c-:-c\_i<1\_1\_ +-\_ \_-,:::-:--\_-1
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAÍBA:
 
-PC' f"lto O fi c ial Odo nto l .eg.<: 1 \_ .,G I'C-605 \_ ~ C lasse
+Faço saber que o Governador do Estado da Paraíba adotou a Medida Provisória n° i1O de 22 de setembro de 2008; que a Assembléia Legislativa aprovou, e eu, Arthur Cunha Lima, Presidente da Mesa da Assembléia Legislativa, para os efeitos do disposto no art. 63. § 3º e art. 62, $ 7º da Constituição Estadual, com a redação dada pela Emenda Constitucional n° 06/1994, combinado com o § 2º de ari. 6° da Resolação n° 982/2005. PROMULGO, a seguinte ler.
 
-~
+**Art. 1°** O quantitativo de cargos que integram o Grupo Ocupacional de Policia Civil - GPC-600, em conformidade com o disposto na Lei Complementar n" 85, de 12 de agosto de 2008, encarregado das atividades de polícia judiciária é definido da seguinte forma:
 
-- - - - - ----~--.::~~.:::..:...-I ---\_õ\_':\_--I 1,1 C lasse 30 I - - - - - \ - - ES= r).:..: cc ""i.::.a-'-I-~---c-,:---1
+| Cargo | Símbolo | Quantidade |
+|---|---|---|
+| Delegado de Policia Civil | GPC-601 | 600 |
+| Perito Oficial Criminal | GPC-602 | 300 |
+| Perito Oficial Médico Legal | GPC•604 | 200 |
+| Perito Oficial Odonto Legal | GPC-605 | 200 |
+| Perito Oficial Químico Legal | GPC-606 | 200 |
+| Agente de Investigação | GPC-608 | 4!00 |
+| Papiloscopista | GPC-609 | 230 |
+| Escrivão de Polícia | GPC-610 | 1600 |
+| Técnico em Perícia | GPC-611 | 300 |
+| Motorista Policial | CPC-612 | 600 |
+| Necrotomista | GPC-616 | 200 |
 
-~IO ~'-'- Oricial Q uími co Legal - - - GPC-606 3" C lasse ' - -,,--=-,--:" - - -1'- ---::-
+**Art. 2°** As categorias funcionais integrantes do Grupo Polícia Civil, que estarão sujeitas ao Regime Jurídico estabelecido na Lei Complementar n° 85, de 12 de agosto de 2008, têm direito às progressões, na forma da Lei, respeitadas as vagas dispostas na seguinte forma:
 
-~ I"Classe 30 Espec ia l 20 Agente del nvcs ti gaçiio GPC-608 I 3" C lasse 2 .050 i -~----~~~----~- I 2" C lasse 1.025 ----------+--------~~':.-=-:~-r--7~-\_\_I I" C lasse I 6 15 ~,-----,----- -r- - I I-::spec ial 4 10 PaptloscopiSla \_\_\_ 'i G I'C-6Qi) L 3" C I\_a\_ss\_'e\_-J--\_ \_100 ;c::-\_ \_ 1
+| Cargo | Símbolo | Classe | N° de Vagas |
+|---|---|---|---|
+| Delegado de Polícia Civil | GPC-601 | 3" Classe | 300 |
+|  |  | 2" Classe | 150 |
+|  |  | 1" Classe | 90 |
+|  |  | Especial | 60 |
+| Perito Oficial Criminal | GPC-602 | 3" Classe | 150 |
+|  |  | 2" Classe | 75 |
+|  |  | 1" Classe | 45 |
+|  |  | Especial | 30 |
+| Perito Oficial Médico Legal | GPC-604 | 3ª Classe | 100 |
+|  |  | 2" Classe | 50 |
+|  |  | 1" Classe | 30 |
+|  |  | Especial | 20 |
+| Perito Oficial Odonto Legal | GPC-605 | 3ª Classe | 100 |
+|  |  | 2" Classe | 50 |
+|  |  | 1ª Classe | 30 |
+|  |  | Especial | 20 |
+| Perito Oficial Químico Legal | GPC-606 | 3" Classe | 100 |
+|  |  | 2ª Classe | 50 |
+|  |  | 1ª Classe | 30 |
+|  |  | Especial | 20 |
+| Agente de Investigação | GPC-608 | 3ª Classe | 2.050 |
+|  |  | 2ª Classe | 1.025 |
+|  |  | 1" Classe | 615 |
+|  |  | Especial | 410 |
+| Papiloscopista | GPC-609 | 3" Classe | 100 |
+|  |  | 2" Classe | 60 |
+|  |  | 1" Classe | 40 |
+|  |  | Especial | 30 |
+| Escrivão de Polícia | GPC-610 | 3" Classe | 800 |
+|  |  | 2" Classe | 400 |
+|  |  | 1ª Classe | 240 |
+|  |  | Especial | 160 |
+| Técnico em Perícia | GPC-611 | 3ª Classe | 150 |
+|  |  | 2" Classe | 75 |
 
-1--- -, I 1 2" C lasse 60 , I" C lasse 40 ---- \ C:Specia l 30 ~-~--:--~~~-----r ---::-~-:, -~~~~-'~-~~~--I L::sc ri vão de Po lícia G I'C-GI O 3" C lasse 800 1-----c-'---'--'--'-----I -=-'-~-'--~\_r~~~~~-l--~~----~ 2" Classe 400 I" Classe 240 Especial 160 Téc nico em Perícia GPC-6 11 3" Classe 150 '---\_\_\_\_\_ \_ \_ \_ \_ \_ \_ \_ \_ \_.'\_\_ \_\_\_'\_\_\_---.JL-\_2" Classe -=--'-\_ \_ '-\_~=\_\_---'
+|  |  | 1" Classe | 45 |
+|---|---|---|---|
+|  |  | Especial | 30 |
+| Motorista Policial | GPC-612 | 3" Classe | 300 |
+|  |  | 2" Classe | 150 |
+|  |  | 1" Classe | 90 |
+|  |  | Especial | 60 |
+| Necrotomista | GPC-616 | 3" Classe | 100 |
+|  |  | 2ª Classe | 50 |
+|  |  | 1" Classe | 30 |
+|  |  | Especial | 20 |
 
-.\_~
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação.
 
-r--- --- - - -- I"C lasse 45
+Paço da Assembléia Legislativa do Estado da Paraiba, "Casa de Epitácio Pessoa", João Pessoa, 29 de outubro de 2008.
 
-I- Especial 30 Motori sta Poli cial GPC-6 12 3:' Classe 300 2" C lasse 150 i I" Classe 90 -- ~ - -- I I ~ s p ec ial 60 \ N ccrotolll iSla ~C-() 1 6 3" C lasse 100 -- -- -
+ARTHUR CUNHA LIMA
 
-I" C lasse 30 Especial 20
-
-Ar·!. 3" Es la L.ei en lra em v igor na data de sua publicação
-
-1' <1<,:0 ela J\sscl l\b léia Lcgi slüliva do ES laelo ela Para íba, ··Casa el e I::pitáeio I'essoa' ·, .l o ~o Pessoa , 29 ele Olllllbro el e 2008. /.I (~. I ~/;"'\_----'--t ARI I-IUR 'UNJ-IIA LIMA ; 1'1' , 'si dcll tc1
+Presidente

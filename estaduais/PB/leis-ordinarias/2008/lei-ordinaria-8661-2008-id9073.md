@@ -13,42 +13,52 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.661, de 16 de setembro de 2008
 
-sta
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-\_ .~; " • .. : : , , , , , ,
+3 esta -ala
 
-,, ~ .
+17 09 08 time
 
-LEI N° R . 661 , DE ] fi DE SETr::MBRO DE 2008
+ESTADO DA PARAÍBA
 
-Dispõe sobl'c a cl'Íação de cal'gos no quadl'O do Ministél'ÍO Público, c dá ollh'as pl'Ovidências,
+LEI N° 8.661 , DE 16 DE SETEMBRO DE 2008
+
+Dispõe sobre a criação de cargos no quadro do Ministério Público, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Leg islativo decreta e cu sanciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-AI't, 10 Ficalll criados no quadro do Ministério Públi co:
+**Art. 1°** Ficam criados no quadro do Ministério Público:
 
-I - OI (UIll) ca rgo de Promotor de Justiça, símbolo IvIP-2, classificado como 2° Prom otor de Justiça da Promotoria de Ju stiça da Comarca dc Queimadas;
+1 - 01 (um) cargo de Promotor de Justiça, símbolo MP-2, classificado como 2º Promotor de Justiça da Promotoria de Justiça da Comarca de Queimadas;
 
-II - OI (um) cargo el e Promotor de Justiça, símbolo MP-I , da Promotoria de Justiça ela Co marca de Jericó ; 111 - OI (um) cargo de Promotor de Justi ça, sí mbolo MP- I, da Promotoria de Justiça da Co marca ele 19aracy;
+II - 01 (um) cargo de Promotor de Justiça, símbolo MP-1, da Promotoria de Justiça da Comarca de Jericó;
 
-IV - Ol(um) cargo ele Promotor de Justi ça, sí mbol o MP-I. da Promotoria de .Justi ça da Co marca de Cubati ;
+III - 01 (um) cargo de Promotor de Justiça, símbolo MP-1, da Promotoria de Justiça da Comarca de Igaracy;
 
-V - Ol(um) ca rgo de Promotor de Justiça, sí mbol o MP- I, da Promotoria de Ju st iça da Comarca de Cac imba de Dentro;
+IV - 01(um) cargo de Promotor de Justiça, símbolo MP-1, da Promotoria de Justiça da Comarca de Cubati;
 
-VI - OI(um) cargo de Promotor de .Justiça , símbolo MP- I, da Promotoria de Justiça ela Comarca de Pauli sta;
+V - 01(um) cargo de Promotor de Justiça, símbolo MP-1, da Promotoria de Justiça da Comarca de Cacimba de Dentro;
 
-VII - OI (um) ca rgo de Promotor de Justiça, símbol o MP-I , ela Promotoria el e Ju sti ça da Co marca ele Lucena;
+VI - 01(um) cargo de Promotor de Justiça, símbolo MP-1, da Promotoria de Justiça da Comarca de Paulista;
 
-VIll - OI (u m) cargo ele Promotor ele Ju stiça, símbolo MP- I, ela Promotoria de Justi ça da Co marca ele Arara.
+VII - 01(um) cargo de Promotor de Justiça, símbolo MP-1, da Promotoria de Justiça da Comarca de Lucena;
 
-Art, 2" O atua l ca rgo ele Promotor ele Justi ça ele I" entrância, símbol o MP-I , ela Comarca de Queimadas fica elevado para o símbol o MP-2C2-
+VIII - 01 (um) cargo de Promotor de Justiça, símbolo MP-1, da Promotoria de Justiça da Comarca de Arara.
 
-Ar'L 3" As despesas dcco rrentes da ap li cação desta Le i co rrcrão à conta da dotaçiio OI"ça lll cntá ria próp ri a, co ns ignada ao Mini stér io Púb li co na Lei O rça mentá ria Estadual.
+**Art. 2°** O atual cargo de Promotor de Justiça de 1ª entrância, símbolo MP-1, da Comarca de Queimadas fica elevado para o símbolo MP-2P
 
-A r·t. 4° Rev ogadas as di s pos ições legai s e m co ntrá ri o, esta Lei cntra rá em vigo r na data de s ua publi cação.
+ESTADO DA PARAÍBA
 
-PALÁCIO DO GO V ERNO DO ESTADO DA PARAÍBA, e m João Pessoa . l ó de Proc lamação da Re públi ca.
+**Art. 3°** As despesas decorrentes da aplicação desta
 
-"'- CASsio:t'UNHA \, LIMA Gove rnador
+Lei correrão à conta da dotação orçamentária própria, consignada ao Ministério Público na Lei Orçamentária Estadual.
+
+**Art. 4°** Revogadas as disposições legais em contrário, esta Lei entrará em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 16 de setembro de 2008, 120° da Proclamação da República.
+
+U
+
+CÁSSIO CUNHA LIMA Governador

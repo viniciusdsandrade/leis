@@ -13,36 +13,50 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.925, de 29 de abril de 1994
 
-GOV ER :JO DA J>:\ I~ A ll lA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-I.EI N.o 5.925 , de 29 ue abril ue 1')94
+LEI N.° 5.925 , de 29 de abril de 1994
 
-CRIA O MUNICfPIO DE AARRA DE SANTANA E DETERMINA OUTRAS PROVrD~NCIAS .
+CRIA O MUNICÍPIO DE BARRA DE SANTANA E DETERMINA OUTRAS PROVIDÊNCIAS.
 
-o G O VE I ~ :J í\ DO R DO EST1\DO DA P AI ~A I Bi\ : F u(:o s8 bc r qu e ü Pouer Legisla livo d ec rel<t c c u sancIO no (l sC'g ui ll tc Lei:
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
 
-Art . :I 9 Fica criado o Município de Barra de San tana (ex - Bodo~ong6/Moror6) desmembrado do Munic[pio de Boqucir~o , tendo por sede o povoado de igllal nomc,e]evado a categoria de ci d ade .
+**Art. 1º** - Fica criado Município de
 
-Pa r iRrafo Único - Os limites do Munic!pio d e Barra de San tana sio os seguintes:
+Barra de Santana (ex-Bodocongó/Mororó) desmembrado do Município de Boqueirão, tendo por sede o povoado de igual nome, elevado à categoria de cidade.
 
-I - Ao No rt e : com o Distrito de r.aturité. iniciand o no Pico do Catori t6 , por' uma l i nha at~ e n contrar a estrada que vai de Pau da I mbira a Serraria deste , pe l a estrada que vai a Pi tombe i ra at~ o poço do Papagaio no Rio BOdocong6 , por este at~ encontrar uma passagem sobre pedra , dai com o MunicIpio de Queim! das , pela e s trada at~ a BR - I04, por esta a t 6 o povoado de sio Luiz deste peja estrada de Massap~ e Cedro , prosseguindo ao sul at~ en contraI" a estrada de Torr~es aos P1nh~es. por esta at~ o Riacho P inll ões .
+Parágrafo Único - Os limites do Município de
 
-11 - Ao Leste : na Cri junçi;i.o deste com os 1'1 unic! pi os de Queimadas e o Distrito de Gado Bravo, pelo Riacho dos Pinhões ate sua nascente na Ser r a das Gua r jbas , desta por uma linha at~ cn cOntrar as nascentes do Riacho Salinas, Dor este até sua foz na margem esquerda do Rio Pa r alba .
+Barra de Santana são os seguintes:
 
-I TI - Ao Sul. com o Munic!plo de Umbuzeiro , pelo
+I - Ao Norte : com o Distrito de Caturité, iniciando no Pico do Caturité, por uma linha até encontrar a estrada que vas do Pau da Imbira a sorraria deste, pola estrada que vai a ate tombeira até o poço do Papagaio no Rio Bodocongó, por este encontrar uma passagem sobre pedra, daí com o Município de Queima das, pela estrada até a BR-104, por esta até o povoado de são Luiz deste pela estrada de Massapê e Cedro, prosseguindo ao sul até en contrar a estrada de Torrões aos Pinhões, por esta até o Riacho Pinhões.
 
-Paralba at~ encontrar na margem direita a foz do Hja~ho da Cruz ,de - pois com o Distrito de A I ~antil, aL6 encontrar na margem direj ta do Rio Paraiba em Loango, o Riacho Grande, por este até encontr a r wn seu af luenL e . por este um pont i lhjo na DR-I04, por esta ati uma Ponte so bre o Riacho Grande. por este at~ o encont ro com o Riacho do s Ca nud os , dai com o Distrjto de Rjacho d e Santo Antonio , pejo Riacho Canudos at~ enco n trar a estrada de Dam~sio a Estiva .
+- Ao Leste : na trijunção deste com os Municípios de Queimadas e o Distrito de Gado Bravo, pelo Riacho dos Pinhões até sua nascente na Serra das Guaribas, desta por uma linha até contrar as nascentes do Riacho Salinas, por este até sua foz na margem esquerda do Rio Paraíba.
 
-TV - A Oeste : com o Municlpio de Boqucir~o , iniciando no Riacho dos Canudos pe l a estrada que vai de Dam~sio a Estiva , at~ encontrar a estrada de Tanques ao Gonçalo , a Boquci rjo , por este até sua foz na margem di r eiLa do Rio Par~{bD, deste por uma li nh a imagi - n~rja at~ o Pico da Se rra do Caturit~.
+ITI - Ao Sul : com o Município de Umbuzeiro, pelo
 
-**Art. 2** 9 - O Munl clplo de Barra de Santana f ica Integrado a Boquelrio.
+" D. C P= 05: 05 94 EII..
 
-Art . 3 2 - A instalaçio do Município dar - sc-~ em lº de Jan ei ro , com a posse elo Pr'efel.to , Vi ce-Prefci to e Vereadores , c 'l e i tos em pleito di relo e s imu lt~noo com os demais munic i pios do Pais .
+Vileria Paraíba até encontrar na margem direita a foz do Riacho da Cruz, de - pois com o Distrito de Alcantil, até encontrar na margem dircita do Rio Paraíba em Loango, o Riacho Grande, por este até encontrar um seu afluente, por este um pontilhão na BR-104, por esta até uma Ponte so bre o Riacho Grande, por este até o encontro com o Riacho dos Canudos, daí com o Distrito de Riacho de Santo Antonio, pelo Riacho Canudos até encontrar a estrada de Damásio a Estiva.
 
-Art. 4' - Esta Lei entra em vIgor na data de sua public:nção .
+IV - A Oeste : com o Município de Boqueirão, iniciando no Riacho dos Canudos pela estrada que vai de Damásio a Estiva, até encontrar a estrada de Tanques ao Gonçalo, a Boqueirão, por este até sua foz na margem direita do Rio Paraíba, deste por uma linha imaginária até o Pico da Serra de Caturité.
 
-Art . 52 - Hevogam - se as DjsposiçaCs e rn contrario .
+**Art. 2º** - O Município de Barra de Santana fica integrado á Boqueirão.
 
-PALÁCTO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa , em 29 de abr i l de 19 94 ; 106 9 da proclamaçio da RGplJb.l I ca .
+**Art. 3º** - A instalação do Município dar-se-á
 
-(];.e- CíCERO [)
+| em 1º de | Janeiro, com | posse do Prefeito, Vice-Prefeito e |
+|---|---|---|
+|  |  | Vereadores, cleitos em pleito direto e simultâneo com demais |
+
+municípios do País.
+
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação.
+
+**Art. 5°** - Revogam-sc as Disposições em contrário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, em 29 de abril de 1994; 106º da Proclamação da República.
+
+CICERO DE
+
+CERO D

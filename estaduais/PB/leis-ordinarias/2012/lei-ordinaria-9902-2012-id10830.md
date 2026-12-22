@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.902, de 05 de outubro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 (;:J\tjf:~ O, para o:: <j·:"",,:",: \:5 ;,;"'50 . ':." '1 \ ~ . E I f()j pu bl; \~:::., \ ,.:; 1'/ :' r. :: .:)
 
 LEI N" 9.902 ,DE os DE OU'l'UI:lRO DE 2012 AUTORIA: DEPUTADA GILMA GERMANO

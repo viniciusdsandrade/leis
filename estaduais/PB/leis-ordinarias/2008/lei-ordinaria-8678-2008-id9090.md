@@ -13,66 +13,84 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.678, de 29 de outubro de 2008
 
-Cerôncin Exüc!.I!lv:1 d~ Re91slro de A~~·, U\C}I:; I ;Jçü~.H!n G;:;:: B Ci'Il! ~IQ ~:;n·ierr.;;:!d::-
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-ESTADO DA PARAíBA
+Certifico, para os devidos fins, que e LE foi publicada no DOE, nesta Da 30/ 101108
 
-LEI N° R . o·/R ,DE ?!l DE DE 2008 OU'I' I/ BI10
+Gerência Executiva de Registro de Atos Legislação da Casa Civil do Governado
 
-Altera dispositivos da Lei nO 8.620, de 15 dc jlllho dc 2008, qlle dispõe sob.·c as di.·ct.·izcs pa.·a a cla bo .·a ção da
+ESTADO DA PARAÍBA
 
-Lei O.·çament;í.·i a pa.·a o cxc.·cício de 2009 c dú out .·as pnH'idências.
+LEI N° 8.678 , DE 29 DE OUTUBRO DE 2008
 
-o GOVERNADOR DO ESTADO DA PARAíBA: Faço sa ber que o Poder Legislati vo decreta ç eu sanciono a segu inte Lei:
+Altera dispositivos da Lei n° 8.620, de 15 de julho de 2008, que dispõe sobre as diretrizes para a elaboração da Lei Orçamentária para o exercício de 2009 e dá outras providências.
 
-A.·t. .I° O Art. II da Lei n° 8.620, de 15 ele ju lho ele 2008, passa a viger Gom a segu in le redação:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-"A I·C 11. Para fins de se ter um melhor eo ntrole na execução orçamcntária e atendcr às nccess idades dc registros co ntábeis, são facullados :
+Faço saber que o Poder Legislativo decreta e eu
 
-I - o desdobramcnto supl emen tar dos créd itos orçamcniúri os em elemcntos e subelementos de dcs pesas, pelos órgiios cenlrais de pla nejamenlo e de contab ilid ade do Estado e dos órgiios e entidades da Ad mini stração lndireta; 11 - a descentra li zação de créditos ol"«amenlários, mediante Decreto, no âmb ito dos Orçamentos Fisca l e da Seguridade Soe ial, com o till1 de dar cumprimento à disposição de co nvênio j·irl11ado cntre órgãos do Estado, vincu lados a estas esf"e ras orçamentári as.
+sanciono a seguinte Lei:
 
-"
+**Art. 1°** O Art. 11 da Lei n° 8.620, de 15 de julho de
 
-A.·L 2" S~o acrescidos ao art. 27 da Le i nO 8.620/2008 três parágrafos, que vigerào com as seguin tes redações:
+2008, passa a viger com a seguinte redação:
 
-" Art. 27 ..... ,... ..... .. .. ,.... ...... ........... ...... ...... ............ ..... ..
+"Art. 11. Para fins de se ter um melhor controle na
 
-ESTADO DA PA RA íB A
+execução orçamentária e atender às necessidades de registros contábeis, são facultados:
 
-1- 11- ·· ·· ·· ·· ··· ····· ····· ···· ······· ·· ····· ············ ...... ... .. ... ..... .. .. .... .. . ....... ........ .... ...... ........ .... ... ........ ......... .. ..... .... .. .... .. ... . I fi - ...... ............ .......... ....... .. ..... .... ..... .. ............ ...... .... .... I V - .. .... .............. .. ..... ......... .. ...... ....... ...... ............... .... ...
+I - o desdobramento suplementar dos créditos
 
-V - ..... ..................... ..... .. ...... .... .. .... ....... .... ... ...... ... ... .....
+orçamentários em elementos e subelementos de despesas, pelos órgãos centrais de planejamento e de contabilidade do Estado e dos órgãos e entidades da Administração Indireta;
 
-VI - .. .. ........... ....... ......... ...... .......... ............. .. ...... ...........
+Il - a descentralização de créditos orçamentários,
 
-§ I n A receita base para vi nculação dos gastos co m ações e serviços públicos de sa úde co mpreenderá a so ma dos va lores deco rrentes da arrecadação de "Receita de Jmpostos do Estado, inclusive dívida ativa, multas, juros e atuali zações monetárias decorrentes destes. e rccu rsos receb idos da Uni ão a títu lo de FPE, quota estadual do lPI- Exportaçiio, Le i Kand ir e IOF-Ouro, subtraindo-se do total a parcela constitucionalmente devid a é10S Muni cíp ios e 90% (noventé1 por cent o) dos va lores consignados a títu lo de perdas em [~l vor do rUNDEB.
+mediante Decreto, no âmbito dos Orçamentos Fiscal e da Seguridade Social, com o fim de dar cumprimento à disposição de convênio firmado entre órgãos do Estado, vinculados a estas esferas orçamentárias.
 
-§ 2" Excepc ionalmente, em 2009, nos gastos co m Manutenção e Desenvolvim cn to cio Ensíno, serão co mpu tados até 90% (noventa por ce nto) das despesas custeadas pe lo Tesouro com o pagament o de Inativos e Pensioni sté1s oriund os do Sistema Esté1dual ele Ensino.
+".
 
-§ 3" Exce pcionalmente, em 2009, nos gastos co m ações e serviços púb li cos de S<l Llde, sc rào comp utados até 90% (noventa po r cento) das despesas custeadas pelo Teso uro, relé1t ivé1s a encé1 rgos e à amortização de dív ida, co ntrat ada ;Interiormente a 10 de j aneiro de 2000, cuj o produto da corres ponde nte operação de crédit o tenha sido é1p licé1do cm gastos co m Saneamento, inclusive ambienta l. ".
+**Art. 2°** São acrescidos ao art. 27 da Lei n°
 
-**Art. 3°** Fica introd uzid o, na Lei nO 8620/2008, o ani go 67 -/\ co m a redação seguinte:
+8.620/2008 três parágrafos, que vigerão com as seguintes redações:
 
-"A rt. 67 -A. 1\ Co missão Interpoderes reuni r-se-á, ordin <l ri amcnte, para é1valim a exec ução do Orçamento do Estado, durante O exercício fin ance iro ele 2009, nos Illeses de ab ril , .iulho e outub ro.
+"Art. 27. .....
 
-§ I" Para é1ssessorar a Co missão Intcrpoderes, fica criado o Grupo Técni co de Acompanhamento Orçame ntário - GTAO, rormado por um servidor ele cé1e1a UIll dos Poderes e Órgãos ela Comi ssão Interpocleres.
+II - III
 
-ESTADO DA PARArBA
+IV -
 
-**§ 2°** Até 30 de março de 2009 , o titul a r de eada Poder o u Ó rgão da Comi ssão Tnterpode rcs ind ica rá ao Governado r d o Es tado o servid o r qu e o rep rese ntará no GTI-\ O.
+V - ...
 
-§ 3" Co m, pclo me nos, 15 (quinze) dias a ntes da rea li zação de cada um a das re uni ões da CO llli ss~io lnte rpoderes prev is tas no cap1l1 des te a rti go, o GTAO se re unirá pa ra e la bo ra r re lató ri o de a ná li se sobre a execução orça me nt á ri a do estael o até o mês a nte ri o r ao el a reun ião.
+VI -
 
-**§ 4°** Se, no cu rso cio exe rcício de 2009, o re latório do GTAO indicar a probab ilid ade da oco rrênc ia dc d~/;c if o rçame ntúri o, a Co mi ssão lnte rp oderes de ve rá ajustar os o rça me ntos dos P oderes e Ó rgãos, dc modo a ev ita r o u minimi za r o ri sco de oco rrênc ia de dé"ficit.
+**§ 1°** A receita base para vinculação dos gastos com ações e serviços públicos de saúde compreenderá a soma dos valores decorrentes da arrecadação de Receita de Impostos do Estado, inclusive dívida ativa, multas, juros e atualizações monetárias decorrentes destes, e recursos recebidos da União a título de FPE, quota estadual do IPI- Exportação, Lei Kandir e IOF-Ouro, subtraindo-se do total a parcela constitucionalmente devida aos Municípios e 90% (noventa por cento) dos valores consignados a título de perdas em favor do FUNDEB.
 
-**§ 5°** Os ac résc imos nos valores dos c réditos orç ame ntá rios vincu lad os à Assc mbléia Legislativa, ao Tribuna l de Co ntas do Estado, ao Tribuna l de Ju sti ça e ao M ini sté ri o Púb lico Es tadu a l deve rão se r ap rovados no â mbito da Comi ssão Inle rpode res .".
+**§ 2°** Excepcionalmente, em 2009, nos gastos com Manutenção e Desenvolvimento do Ensino, serão computados até 90% (noventa por cento) das despesas custeadas pelo Tesouro com o pagamento de Inativos e Pensionistas oriundos do Sistema Estadual de Ensino.
 
-A I·t. 4° O /\rl. 64 ela Le i 8.620/2008 passa a v lge r com a seguint e redação:
+**§ 3°** Excepcionalmente, em 2009, nos gastos com ações e serviços públicos de saúde, serão computados até 90% (noventa por cento) das despesas custeadas pelo Tesouro, relativas a encargos e à amortização de dívida, contratada anteriormente a 1° de janeiro de 2000, cujo produto da correspondente operação de crédito tenha sido aplicado em gastos com Saneamento, inclusive ambiental."
 
-"A r!. 64. O Projeto ela Lei Orçamentária será encaminhado à Asse mbl éia Legis lativa até o elia 07 (sete) de novembro elo co rrente a no e devo lv iel o para sa nção até o e ncerramento dos traba lhos legi slati vos elo exerc íc io .
+**Art. 3°** Fica introduzido, na Lei n° 8620/2008, o artigo 67-A com a redação seguinte:
 
-PlInlgrafo único .. ... .... ....... .. ........... ....................... ..
+"Art. 67-A. A Comissão Interpoderes reunir-se-á, ordinariamente, para avaliar a execução do Orçamento do Estado, durante o exercício financeiro de 2009, nos meses de abril, julho e outubro.
 
-A rt. 5" Esta Lei e ntra em vigor na data de s ua publicaçào .
+**§ 1°** Para assessorar a Comissão Interpoderes, fica criado o Grupo Técnico de Acompanhamento Orçamentário - GTAO, formado por um servidor de cada um dos Poderes e Orgãos da Comissão Interpoderes.
 
-PALÁCIO DO GOVERNO 00 ESTADO 0DA de ou"l:\J h r o ele 2008; 120 da PARAÍBA, e m João Pessoa, ;>9 Proc la maçào da Re plibl ica.
+**§ 2°** Até 30 de março de 2009, o titular de cada Poder ou Órgão da Comissão Interpoderes indicará ao Governador do Estado o servidor que o representará no GTAO.
+
+**§ 3°** Com, pelo menos, 15 (quinze) dias antes da realização de cada uma das reuniões da Comissão Interpoderes previstas no caput deste artigo, o GTAO se reunirá para elaborar relatório de análise sobre a execução orçamentária do Estado até o mês anterior ao da reunião.
+
+**§ 4°** Se, no curso do exercício de 2009, o relatório do GTAO indicar a probabilidade da ocorrência de déficit orçamentário, a Comissão Interpoderes deverá ajustar os orçamentos dos Poderes e Órgãos, de modo a evitar ou minimizar o risco de ocorrência de déficit.
+
+**§ 5°** Os acréscimos nos valores dos créditos orçamentários vinculados à Assembléia Legislativa, ao Tribunal de Contas do Estado, ao Tribunal de Justiça e ao Ministério Público Estadual deverão ser aprovados no âmbito da Comissão Interpoderes.".
+
+**Art. 4°** O Art. 64 da Lei 8.620/2008 passa a viger com a seguinte redação:
+
+"Art. 64. O Projeto da Lei Orçamentária será encaminhado à Assembléia Legislativa até o dia 07 (sete) de novembro do corrente ano e devolvido para sanção até o encerramento dos trabalhos legislativos do exercício.
+
+**Parágrafo único.** .....
+
+**Art. 5°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de outubro de 2008; 120° da Proclamação da República.
+
+JOSE LACERDA NETO Governador em Exercício

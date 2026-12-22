@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.272, de 27 de dezembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PúBllCAoo Oesi:{A~io OFICIAL Em .'?; ATA . • '..) \:::?d- REPUBLl "11.DO\_ l)fÁRIO OFICIAL° ESTADO DA PARAÍBA NESlA DATA
 
 Em, '2 te.'N"~?~ Q.a,, DE 27 DE DEZEMBRO DE 2002

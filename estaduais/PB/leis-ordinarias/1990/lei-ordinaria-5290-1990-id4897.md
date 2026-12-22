@@ -13,24 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.290, de 17 de julho de 1990
 
-GOVÊR NO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5. 290 , de 17 de julho de 19 90
+LEI N.° 5.290 , de 17 de julho de 1990
 
-Reconh ece de Utilida de Públic a a Comunidade DOCE MÃE DE DEUS, localiz ada no Conjun to Ernest o Geisel , nesta Capital.
+Reconhece de Utilidade Pública a Comunidade DOCE MÃE DE DEUS, localizada no Conjunto Ernesto Geisel, nesta Capital.
 
-O GOVER NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica reconh ecida de utilida de públic a a Co- munida de "DOCE MÃE DE DEUS", Entidad e Civil, sem fins lucrati vos, lo- calizad a no Conjun to Ernesto Geisel , nesta Capita l.
+**Art. 1º** - Fica reconhecida de utilidade pública a comunidade "DOCE MÃE DE DEUS", Entidade Civil, sem fins lucrativos, 10- calizada no Conjunto Ernesto Geisel, nesta Capital.
 
-Art. 2Q - Esta lei entrar á em vigor na data de sua publica ção, revoga das as dispos ições em contrá rio.
+**Art. 2º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 17 de julho de 1990; 102Q da Proclam ação da Repúbl ica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de julho 1990; 1028 da Proclamação da República.
 
-7~r~L TARC!S IO DE MIRANDA BURITY GOVERNADOR
+Tam -'Li TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
-Artur Gonçal ves Ribeiro Secret ário da Justiça
+Artur Gonçalves Ribeiro Secretário da Justiça
 
-/nvs
+/nvs TUBLICADO NO D. OFICIAL
 
-HJ"l-1.ICAOO NO D. OFICIAL DESTA DATA 1!.m\_/\_\_f/ Or / 19 'fO C.UINETE C!ViL DO GOVERNADOR
+DESTA DATA Bos 18/ 07/1990 GABINETE CIVIL DO GOVERNADOR

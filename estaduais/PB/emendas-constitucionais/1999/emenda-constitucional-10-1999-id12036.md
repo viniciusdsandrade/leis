@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 10, de 13 de janeiro de 1999
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 EMENDA CONSTITUCIONAL Nº 10, DE 13 DE JANEIRO DE 1999
 
 Dá nova redação ao inciso li do art. 10, ao caput do art. 79 e ao caput do art. 84 da Constituição Estadual.

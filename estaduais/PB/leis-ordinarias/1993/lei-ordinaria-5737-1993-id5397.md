@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.737, de 20 de maio de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 li GOVERNO DA PARAÍBA
 
 LEIN. 0 5.737 , de 20 de maio de 19 93

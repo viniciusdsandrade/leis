@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 45, de 27 de novembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 •
 
 LEI COMPLEMENTAR N.º 45 ,DE 27DE NOVEMBRO DE2002

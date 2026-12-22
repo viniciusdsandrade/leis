@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 33, de 12 de junho de 1998
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAÍBA GABINETE DO GOVERNADOR
 
 LEI COMPLEMENTAR N.º 033, , JOÃO PESSOA, 12 DE JUNHO DE 1998

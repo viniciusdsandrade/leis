@@ -13,22 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.830, de 12 de junho de 2009
 
-Certifice:, pr.::;a os d~v:,jcs :n:s, Clif1 c;.t:•
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEi f,\ pul,lk:GéJ... C-:.:~. :1csta Data \_:iill ~ G I p\_\_C[\_ \_ (L~ ~-.1.~~~-\_.\_~..:..'Ç?).:;,.: .~o---- Gcrén:-t3 E ·<er;ut va de F.~9i ;tfl.l Ol' Aios e 1\_..\_r·r:t•'i :J ..1 ';-tr~e: .,.... do Casa Ciliil de Govemaoor ESTADO DA PARAIBA
+Certifico, para os devidos lins, que esta
 
-LEI No A. 0:10 DE l ? DE JUNIIO DE 2009. AUTORIA: DEPUTADO BRANCO MENDES
+LEI foi publicada no DOE, nesta Data 14106109 -no Luca 50 Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
+
+ESTADO DA PARAIBA
+
+LEI N° 8.830 DE 12 DE JUNHO DE 2009.
+
+AUTORIA: DEPUTADO BRANCO MENDES
 
 Reconhece de Utilidade Pública a Associação Beneficente Multsaúde localizada no Município de João Pessoa, neste Estado.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Leg is lati vo decreta e cu sanciono a seguinte Le i:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. I o Fica reconhecida de Uti lidade Pública a Associação Beneficente Multsaúde, localizada no Município de João Pessoa, neste Estado.
+**Art. 1°** Fica reconhecida de Utilidade Pública a Associação Beneficente Multsaúde, localizada no Município de João Pessoa, neste Estado.
 
-Art. r Esta Lei entra e m vtgor na data de sua publicação.
+**Art. 2°** Esta Lei entra em vigor na data de sua puhlicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA , em João Pessoa, 1? de junho de 2009.; 121 ° da Proc lamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 12de junho de 2009.; 121º da Proclamação da República.
 
-(2 ~~h~/i JO (12(u.7 t l - A • O MARAN Gov rnador
+Governador

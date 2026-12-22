@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 87, de 02 de dezembro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 · r.ns que e~•a Certifico. pern os c1ev100~ '' • . . .. .. r-· f'Qª'\Pl EMENTAR foi publlc::\d:~ no
 
 \_\_\_\_\_\_\_\_ L~l '-' '"· . ~ L a\_J..of\_\_ DOE. m~~.tn Data -· .:1111.J......,- ...- ---------~ - (:-:;- .;~~i::i Exer.:11iv3 dee Regi!itro rlef·.tdo~ e ~ovema l)f • '( 'c;lnrào ºªessa .1v•1 (JÚ 0 jl,,; '- • .\_ • 'I • 1 , . ESTADO DA P ARAIBA t e,I·· . v

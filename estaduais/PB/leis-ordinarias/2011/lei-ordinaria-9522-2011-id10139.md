@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.522, de 24 de novembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico,.para os devidos fins, Que esta"
 
 LEI fOI publicada no DOE, No". D.t~,Q\_ "\_H---1) 011 ~/)In q ih\ º' -2-~ (A Ger~ncla Executi'la de Registro de A~;;- Legislação da Casa Civil do Governador

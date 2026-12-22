@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.702, de 22 de dezembro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN" 1.102 'DE 2 2 DE DEZEMBRO DE2004
 
 Dlsplie sobre a proibição, o Controle e a Comercialização de Cola e de Insumos Industriais que contenha solvente à base de Tolueno, e dá outras providências.

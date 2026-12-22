@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.206, de 24 de abril de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 C•rúfi~o, para os devidos fins, que esla r. EI foi publlca~a no DOE, nestá Data
 
 ESTADO DA PARAÍBA . ·:~~tà u-so' Gerência Executiva de Regístro de Atos o ASSEMBLÉIA LEGISLATIVA legaslaçlo da Casa Civil do GovemadOt "Casa de Epitãcio Pessoa"

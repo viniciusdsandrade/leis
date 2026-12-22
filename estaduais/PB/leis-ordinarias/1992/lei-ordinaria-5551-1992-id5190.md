@@ -13,27 +13,29 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.551, de 14 de janeiro de 1992
 
-GO VÊ RN O DA PARAIBA
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N. 0 5.5 51 , de 14 de jan eir o de 19 92
+GOVÊRNO DA PARAIBA
 
-Di spõ e sob re a cri aç ão do Co nse lho Es - tad ua l de De fes a do s Di rei tos do Homem e do Cid adã o.
+LEI N.0 5.551 , de 14 de janeiro de 19 92
 
-O GO VE RN AD OR DO ES TA DO DA PA RA ÍBA : Faço saber que o Poder Legisla tivo decreta e eu sanc10110 a seguinte Lei:
+Dispõe sobre a criação do Conselho Estadual de Defesa dos Direi tos do Homem e do Cidadão.
 
-Ar t. lO - Fic a cri ad o o Co nse lho Es tad ua l de De fes a dos Di rei tos do Homem e do Cid adã o, no s ter mo s do art das Di spo siç õe s Tr an sit óri igo 75 do Ato as da Co ns tit uiç ão Es tad ua l.
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legisla tivo decreta e eu sanc10110 a seguinte Lei:
 
-10 - O Co nse lho de ve rá ter § sed e pró pri a em Joã o Pes soa , loc ali za da pre fer en cia lm en te no ce ntr o da cid ad e.
+Art. lO - Fica criado o Co nselho Estadual de Defesa dos Direitos do Homem e do Cidadão, nos termos do art das Di spo siç õe s Tr an sit óri igo 75 do Ato as da Constituição Estad ual.
 
-20 - O CEDDHC ser á dir igi § do po r Di ret ori a com po sta po r um pre sid en te, um vic e-p res ide nte , um lO se cre tár io, um 20 sec re- tár io e um tes ou rei ro, ele ito s pe los co ns elh eir os na laç ão . ses são de ins ta-
+10 - O Conselho deverá ter § sede própria em João Pes soa, localizada preferencia lmente no centro da cidad e.
 
-I - A Di ret or ia, com pos ta pe los car go s cit ad os no Pa rág raf o 20 , ar t. lo, ser á - ele ita atr av és do vo to se da to de do is an os. cre to, pa ra um ma n
+20 - O CEDDHC será dirigi § do por Diretoria composta por um presidente, um vic e-presidente, um lO secre tário, um 20 secretário e um tesoureiro, ele itos pelos conselheiros na laç ão . ses são de ins ta-
 
-**§ 30** - Pa ra fin s do dis po sto no ar t. 75 , § loi do Ato das Di spo siç õe s Co ns tit uc ion ais Tr an sit óri as, de 5 de ou tub ro de 198 9, co nsi de ram -se órg ãos pú bli co s inc um bid os da exe cuç ão tad ua l de pro mo ção e de fes da po lít ica es - a dos dir eit os hum ano s tod os os que des em - pen har em sua s ati vid ad es ins tit uc ion al. no âm bit o do Es tad o da Pa co:TJ raí ba , fun ção ~ CA E/n vs
+I - A Diretoria, composta pelos cargos citados no Pa rág raf o 20 , ar t. lo, ser á - eleita através do voto se da to de do is an os. cre to, pa ra um ma n
+
+**§ 30** - Para fins do disposto no ar t. 75 , § loi do Ato das Disposições Constituc ionais Transitórias,de 5 de outubro de 1989, consideram-se órgãos públi cos incumbidos da execução tad ua l de pro mo ção e de fes da po lít ica es - a dos direitos humanos tod os os que desempenharem suas atividades institucional. no âmbito do Estado da Pa co:TJ raí ba , fun ção ~ CAE/nvs
 
 \_ . ..,. •DO ! ..., ~ "TO ""'· .1.:·. t'" '.' , , , 1\_,-.\_,J\_:i·~
 
-VESTA T'.'. - r '· Jr ;\_\_\_ o/ \_\_/ , , "! :L •'·'DOR
+VESTA T'.'. - r '· Jr ;\_\_\_o/ \_\_/ ,,"!:L •'·'DOR
 
 -2-
 
@@ -43,7 +45,7 @@ I - Um (01) representante da Secretaria da Cidadania e Justiça do Governo do Es
 
 II - Um (01) representante da Secretaria de Segurança Pública do Governo do Estado;
 
-III - Um (01) representante da Assembléia Legisla tiva;
+III - Um (01) representante da Assembléia Legislativa;
 
 IV - Um (01) representante da Corregedoria Geral de Justiça;
 
@@ -97,27 +99,27 @@ I - elaborar seu Regimento;
 
 II - propor as diretrize s para o poder público estadual atuar nas questões dos direitos do homem e do cidadão;
 
-III - auxiliar o poder público estadual a desenvolver suas atividade s dentro do respeito aos direitos fundamentais da pessoa humana;
+III - auxiliar o poder público estadual a desenvolver suas atividades dentro do respeito aos direitos fundamentais da pessoa humana;
 
-IV - propor mecanismo s legais que permitam a institucio nalização da promoção e defesa dos direitos do homem e do cidadão, como missão primordia l do poder público estadual;
+IV - propor mecanismos legais que permitam a institucionalização da promoção e defesa dos direitos do homem e do cidadão, como missão primordial do poder público estadual;
 
-V - estimular e promover a reaqualiza ção de estudos, pesquisas e eventos que incentivem o debate sobre os direi tos do homem e do cidadão;
+V - estimular e promover a reaqualização de estudos, pesquisas e eventos que incentivem o debate sobre os direi tos do homem e do cidadão;
 
-VI - estimular e promover programas educativo s para a conscient ização sobre os direitos humanos e da cidadania ;
+VI - estimular e promover programas educativos para a conscientização sobre os direitos humanos e da cidadania;
 
-VII - denunciar e investiga r violações dos direitos humanos ocorridos no Estado da Paraíba;
+VII - denunciar e investigar violações dos direitos humanos ocorridos no Estado da Paraíba;
 
-VIII - receber e encaminha r as autoridad es competentes petições, representa ções, denúncias ou queixas de qualquer pessoa ou entidades por desrespei to aos direitos individua is e coletivos assegurad os na legislação em vigor;
+VIII - receber e encaminhar as autoridades competentes petições, representações, denúncias ou queixas de qualquer pessoa ou entidades por desrespeito aos direitos individuais e coletivos assegurados na legislação em vigor;
 
-IX - manter intercãmb io e cooperaçã o com as entidades e órgãos públicos ou privados, nacionais ou internacio - nais de defesa dos direitos humanos e do cidadão;
+IX - manter intercãmbio e cooperação com as entidades e órgãos públicos ou privados, nacionais ou internacionais de defesa dos direitos humanos e do cidadão;
 
-X - instituir e manter atualizado um centro de documenta ção, onde sejam sistematiz ados dados e informaçõ es sobre as denúncias recebidas ;
+X - instituir e manter atualizado um centro de documentação, onde sejam sistematizados dados e informações sobre as denúncias recebidas;
 
-XI - editar boletim ou revista com periodicid ade no mínimo semestral ;
+XI - editar boletim ou revista com periodicidade no mínimo semestral;
 
-XII - instalar comissões e grupos de trabalho nas formas previstas no Regimento ;
+XII - instalar comissões e grupos de trabalho nas formas previstas no Regimento;
 
-XIII - solicitar as diligênci as que reputar necessárias para a apuração de fatos considerad os lesivos aos dir os fundament ais do homem e do cidadão;
+XIII - solicitar as diligências que reputar necessárias para a apuração de fatos considerad os lesivos aos dir os fundamentais do homem e do cidadão;
 
 -5-
 
@@ -147,12 +149,12 @@ Art. SQ - O CEDDHC nao poderá ter mais de vinte e um e menos de quinze membros 
 
 -6-
 
-**Art. 90** - Os órgãos e entidade s mencion ados na presente Lei indicarã o seus represe ntantes, titulare s e suplentes, até trinta dias após a publicaç ão da mesma.
+**Art. 90** - Os órgãos e entidades mencionados na presente Lei indicarã o seus represe ntantes, titulare s e suplentes, até trinta dias após a publicação da mesma.
 
-**Art. 10** - O Poder Executiv o Estadua l assegur ará as condiçõe s de funciona mento do Conselho 1 garantin do dotação orçamentá ria, e proporc ionará as garantia s necessá rias para o pleno exercíc io de suas funções.
+**Art. 10** - O Poder Executivo Estadual assegurará as condições de funcionamento do Conselho 1 garantindo dotação orçamentária, e proporcionará as garantias necessárias para o pleno exercício de suas funções.
 
-**Art. 11** - Os services prestado s pelos membros do Conselho nao serão remuner ados, sendo consider ados relevan tes ao Estado da Paraíba e tendo priorida de sobre atividad es dos Con selheiro s no serviço público .
+**Art. 11** - Os services prestados pelos membros do Conselho nao serão remunerados, sendo considerados relevantes ao Estado da Paraíba e tendo prioridade sobre atividades dos Con selheiros no serviço público.
 
-**Art. 12** - Esta Lei entra em vigor na data de sua publicaç ão, revogada s as disposiç ões em contrár io.
+**Art. 12** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA,em João Pessoa, 14 de janeiro de 1992; 1040 da Proclam ação da Repúbli - ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA,em João Pessoa, 14 de janeiro de 1992; 1040 da Proclamação da República.

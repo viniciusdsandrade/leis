@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.203, de 12 de abril de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~!fir.l) , j;ara os devidos fins,:, : r ' :.f : .~icada no DOE, nesta Oatà
 
 ;!ífL2! Gerência Executiva de Registro de Atos e leo ; ~I~('t'o da Casa eMI do Governador

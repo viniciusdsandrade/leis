@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.323, de 10 de setembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO UA J!lAl(AillA LEIN° 8.323 ,DE 10 DE SETEMBRO DE 1007
 
 Institui o dia 28 de setembro como o ~íia t:S'~ ..dufll do Botafogo Futebol Clube.

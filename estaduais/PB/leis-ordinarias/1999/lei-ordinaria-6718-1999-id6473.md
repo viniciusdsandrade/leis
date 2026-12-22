@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.718, de 12 de janeiro de 1999
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 l'tiaUCADQ NO OIAm o OFiCIAL
 
 NESTA DATA ' E:rn, J ,'3 r OJ\_ 1\_{i:1\_. CABll>lr'.TI:: ~Nl l ô-.";) ,JJ<JV'!!"Jie~Olí: -

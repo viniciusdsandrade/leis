@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.655, de 08 de setembro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 CcJ11fico. par'à os oév1CIOS f:ns, que esta
 
 r~arénci a Executiva de Registro de fi! - - ·' Lt·"!·:d~ç;1o da Cas8 Civil do Gove1 n:::dvl

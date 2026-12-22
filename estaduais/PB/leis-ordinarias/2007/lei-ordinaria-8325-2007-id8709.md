@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.325, de 28 de setembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 CertHico, para os devidos fins, que esta ~ foi publicada no DOE. nesta Data . q I 9 t&t Gerência Executiva de Registro de At~ e Legislação da Casn Civil do Govemaaor
 
 LEI N° 8.325 ,DE 28 DE SETEMBRO DE 2007

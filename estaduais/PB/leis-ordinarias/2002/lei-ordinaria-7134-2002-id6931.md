@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.134, de 15 de julho de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \* ESTADO DA PARAÍBA
 
 LEI N.º 7 .13 4 , DE 15 DE JULHO DE 2002

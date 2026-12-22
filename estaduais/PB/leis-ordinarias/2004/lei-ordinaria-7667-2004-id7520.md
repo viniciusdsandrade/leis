@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.667, de 16 de setembro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PuBUCADO NO DIARIO OFICIAL NESTA DATA J Em,Jj\_I q 1/J.Kf . GASINETE C!Vll DO GOVEÀ.NADOR
 
 ESTADO DA PARAÍBA

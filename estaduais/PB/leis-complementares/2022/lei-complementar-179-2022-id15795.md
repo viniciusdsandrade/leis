@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 179, de 20 de outubro de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins.que esta
 
 LEI COMPLEMENTAR foi publicada no DOE, Ne\_§,t,aData\* /.l.!2..)~ V g O\ ~e-\0 ~ Gerênci~ Executiva ~~ ~egistro de Atos ; ESTADO DA PARAÍBA Leais!acao da Casa Civil do Governado

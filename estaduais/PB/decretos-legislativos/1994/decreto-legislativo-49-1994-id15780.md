@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 49, de 21 de dezembro de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO OA PARAÍBA ASSEMBLÉIA LEGISLATIVA CASA DE EPITACÍO PESSOA
 
 DECRETO LEGISLATIVO N° 49/94

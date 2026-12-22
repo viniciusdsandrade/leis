@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.937, de 04 de janeiro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIARIO OFICIAL NESTA DATA OJ.-. ....1 \_\_Q \_\_g\_ EM:...:OS......l .. Casa Civil do Governador ESTADO DA PARAÍBA
 
 LEI N° 7. 937 , DE 04 DE JANEIRO DE2006

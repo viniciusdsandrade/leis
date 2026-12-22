@@ -13,66 +13,88 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.315, de 29 de dezembro de 2010
 
-. . w,. ' ;'I , , '
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI NU 9.315 ,DE 29 DE AUTORIA: DEPUTADO RODIUGO SOARES " Institui o Grupo de Trabalho USbicas, Gays, Bissexuais, Travestis e Transexuais - GT LGBT, c dá outras providências.
+Certilicu. para co devidos fins. que esta La foi publicada no DOE, nesta Data 12010
+
+-k20 dessa Gerência Executiva de Registro ogAuz e
+
+LEIN° 9.315 , DE 29 DE DEZEMBRO
+
+AUTORIA: DEPUTADO RODRIGO SOARES
+
+Institui o Grupo de Trabalho Lésbicas, Gays, Bissexuais, Travestis e Transexuais - GT LGBT, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Institui no âmbito da Secretaria de Estado da Segurança c Dcfesa Socia l, o Grupo de Trabalho Lésbicas, Gays, Bissexuais, Travestis e Transexuais - GT LGBT;
+**Art. 1º** Institui no âmbito da Secretaria de Estado da Segurança e Defesa Social, o Grupo de Trabalho Lésbicas, Gays, Bissexuais, Travestis e Transexuais - GT LGBT;
 
-**Art. 20** O Grupo de Trabalho Lésbicas, Gays, Bisscxuais. Travestis e Tran scx uai s - GT LGBT, terá os seguintes objetivos:
+**Art. 2°** O Grupo de Trabalho Lésbicas, Gays, Bissexuais, Travestis e Transexuais - GT LGBT, terá os seguintes objetivos:
 
-I - diagnosticar, elaborar e avaliar a promoção das pol(ticas de segura nça l>líblica para a população LGBT;
+I - diagnosticar, elaborar e avaliar a promoção das políticas de segurança pública para a população LGBT;
 
-Il - criar instrumentos técnicos para elaboração dc direlrizes. de rcçomendações c de linhas de apoio, visando o estabelecimento de ações de prevençrto à vio lência e combate à impunidade de crimes contra a população LGBT; JJJ - elaborar cursos, conteúdos e melodologias de cllsillO cspccíficos ao tema, a serem Ulilizados na capacitação das polícias estaduais e guardas municipais de acordo com a Matriz CUITicular Nacional das Polícias e Matriz Curricular das Guardas Municipais;
+II - criar instrumentos técnicos para elaboração de diretrizes, recomendações e de linhas de apoio, Visando o estabelecimento de ações de prevenção à violência e combate à impunidade de crimes contra a população LGBT;
+
+III - elaborar cursos, conteúdos e metodologias de ensino específicos ao tema, a serem utilizados na capacitação das polícias estaduais e guardas municipais de acordo com a Matriz Curricular Nacional das Polícias e Matriz Curricular das Guardas Municipais;
 
 IV - analísar casos de violência contra LGBT.
 
-**Art. 3°** A Secretaria Estadual de Segurança e da Defesa Social-SEDS dará apoio administrativo, financeiro e executivo para o bom andamento dos tTabalhos do Grupo de Trabalho, por tempo indeterminado.
+**Art. 3º** A Secretaria Estadual de Segurança e da Defesa Social-SEDS dará apoio administrativo, financeiro e executivo para o bom andamento dos trabalhos do Grupo de Trabalho, por tempo indeterminado.
 
-**Art. 4°** O GT LGBT será composto por 01 (um) titular e 0'1 (um) suplente indicados pelos órgãos públicos abaixo relac,ionados:
+**Art. 4°** O GT LGBT será composto por 01 (um) titular e 01 (um) suplente indicados pelos órgãos públicos abaixo relacionados:
 
-I - Secretaria de ESlado da Segurança c da Defesa Social - Coordenador-Geral do GT;
+I - Secretaria de Estado da Segurança e da Defesa Social - Coordenador-Geral do GT;
 
-Il - Secretaria de Cidadalúu e Admini stração Penitenciária; JJJ - Comando Geral da Polfcia Militar; rv - Comando Geral do Corpo de Bombeiros;
+II - Secretaria de Cidadania e Administração Penitenciária;
 
-V - Guarda Municipal de João Pessoa;
+III - Comando Geral da Polícia Militar;
 
-VI - Secretário Geral da Casa Civil; vn - Secretaria de Estado da Educação e Cultura;
+IV - Comando Geral do Corpo de Bombeiros;
 
-VlIl - Secretaria de Políticas Públicas pani as Mulheres;
+V- Guarda Municipal de João Pessoa;
+
+VI - Secretário Geral da Casa Civil;
+
+VII - Secretaria de Estado da Educação e Cultura;
+
+VIII - Secretaria de Políticas Públicas para as Mulheres;
 
 IX - Secretaria de Estado da Saúde;
 
 X - Ordem dos Advogados do Brasil - Seccional Paraíba;
 
-XI - Conselho Estadual de Defesa dos Direitos do Homem e do Cidadão:
+XI -- Conselho Estadual de Defesa dos Direitos do Homem e do Cidadão;
 
-XII - Minislério Público Estadual.
+XII - Ministério Público Estadual.
 
-Ar!. 5° A Sociedade Civil será representada no GT LGBT. através de OI (um) litul ar e OI (um) suplente indicado pelas entidades abaixo relacionadas:
+**Art. 5°** A Sociedade Civil será representada no GT LGBT, através de 01 (um) titular e 01 (um) suplente indicado pelas entidades abaixo relacionadas:
 
 I - Associação das Travestis da Paraíba - ASTRAPA;
 
-II - Movimenlo do Espfrito Li.lás-Mel;
+II - Movimento do Espírito Lilás-Mel;
 
 III - Grupo de Mulheres Maria Quitéria - GMMQ;
 
 IV - Gayrreiros do Vale do Paraíba - GVP;
 
-V - Associaçilo Homossexual de Campina Grande - AHCG;
+V - Associação Homossexual de Campina Grande - AHCG;
 
 VI - Associação do Orgulho LGBT de Cajazeiras - AOLGBTC;
 
-VIl - Rede de Negras e Negros LGBT.
+VII - Rede de Negras e Negros LGBT.
 
-Panígrafo único O GT LGBT será coordenado pelo Secretário de Estado da Segurança e da Defesa Social - SEDS.
+**Parágrafo único** O GT LGBT será coordenado pelo Secretário de Estado da Segurança e da Defesa Social - SEDS.
 
-**Art. 6°** Esla Lei entra cm vigor na data de sua publicação.
+**Art. 6°** Esta Lei entra em vigor na data de sua publicação.
 
-A rI. 7" Revogam-se as disposições em contrário.
+**Art. 7°** Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. em João Pessoa. 29
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29
+
+de dezembro, de 2010; 122° da Proclamação da República.
+
+JOSE TARGINO MARANHÃO
+
+Governador

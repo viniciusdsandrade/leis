@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.850, de 06 de julho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico. paw os d~v jn os fins . ['I"":.';é ' '- L EI f .:') ,· r u .bl ·, ............. '.- , ".',.., :.. 1 1 {\ t 'I 0 0 , O+- . Nt;,sIO D ~lt r~ \_\_ ...D..L ...... .. ~ . W('0 I~ J.M" ' ,// \_\_\_\_ V-~1fZ:... ,·-f."'~'·~ f ·O"><J\7\ .. Gafóndl' r..X'1C\J :I'HI t· ' " '::.) "":. ';- ': -:; ' . LO[llsJBç....~o di) CH$;) Civi l d ') (,o't'ernél"t)·
 
 ESTADO DA PARAíBA

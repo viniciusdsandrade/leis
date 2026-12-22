@@ -13,20 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.222, de 21 de setembro de 2010
 
-i1t ''·:I:'. n. ,) . .' -
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI NU 9.222 , DE 21 AlITORIA:DEPUTADO JOÃO GONÇALVES DE • SETEMnIlO DE 2010
+Certifleo, para os devidos fins, que este
 
-Concede o Título de C idadão Paraibano ao Dl'. Antônio Carlos Cid Júni or, Tenente-Coronel Médico do Exército Brasileiro.
+22129 DE nois Daisa
 
-O GOVERNADOR DO ESTADO DA PARAÍBA :
+-25249 25 Gerència Exocutiva de Registro de Atos 5 Legislação da Casa Civil do Governado'
 
-Faço saber que o Poder Legislativo decreta e eu s:m ciono a seg llint e Lei:
+LEI N° 9.222 , DE 21 DE SETEMBRO DE 2010
 
-Ar!. l ° Fica co ncedi do o Título de Cidadão Paraibano ao DL Antô n.i o Carl os Cid Júnior, Tenente-Coronel Méd ico do Exérc ito Brasil ei.ro, pelos re levantes s ervi~,os prestados ao Estado da Paraíba.
+AUTORIA:DEPUTADO JOÃO GONÇALVES
 
-Ar!. 2° Es ta Lei entra em vigor na data de sua publicação.
+Concede o Título de Cidadão Paraibano ao Dr. Antônio Carlos Cid Júnior, Tenente-Coronel Médico do Exército Brasileiro.
 
-PALÁCIO DO GOVER NO DO ESTADO DA PARAÍBA. em João Pessoa. 21 de flete mbro . de 2010: 122 0 da ~l oc~~ n1:~~~: Repúbli ca
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-~.' v':/. , '; LUIZ SILVIO RAi'rIALHO .JÚNIOR Governador em exercício
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+
+**Art. 1°** Fica concedido o Título de Cidadão Paraibano ao Dr. Antônio Carlos Cid Júnior, Tenente-Coronel Médico do Exército Brasileiro, pelos relevantes serviços prestados ao Estado da Paraíba.
+
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. em João Pessoa, 21 de setembro. de 2010; 122° da Proclamação da República.
+
+LUIZ SILVIO RAMALHO JÚNIOR
+
+Governador em exercício

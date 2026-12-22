@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.711, de 25 de maio de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAiBA
 
 LEI N° 9.711 , DE 25 DE MAIO DE 2012 AUTORIA: DEPUTADO ARNALDO MONTEmo

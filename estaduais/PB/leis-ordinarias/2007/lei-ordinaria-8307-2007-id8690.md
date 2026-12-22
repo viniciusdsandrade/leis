@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.307, de 22 de agosto de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, paro os devidos fins, que :: L~~kt PUbllca.&2~ DOE, ""sta Oc!::
 
 til o. l r8 ":ecenci" Ex"cutlv::: do Registro de Atos ~ . li""" .I.r~" <1;; Casa Civil do Govemaéc-!

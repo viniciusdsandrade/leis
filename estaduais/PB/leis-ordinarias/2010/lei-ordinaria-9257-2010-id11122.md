@@ -13,16 +13,22 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.257, de 23 de novembro de 2010
 
-LEI N" 9.257 , DE 23 AUTORJA:DEI'UTADO LINDOLFO PIRES '\* DE NOVEMBRO DE 2010
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Concede o Título de Cidadão Paraibano ao Dr. Ebcrhard Grube.
+Certitico, para os devrios 23, que esta -El foi publicada no DOe. nesta Dai: 2424 Lucia á Gerência Executiva de Registro de Atos e tenistacão da Casa Civildo Govemaso
 
-o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislutivo decretu e cu sunciono a seguinte Lei:
+LEI N° 9.257 , DE 23 DE NOVEMBRO DE 2010
 
-Arl. 10 Fica concedido o Títu lo dc Cidadão Paraibano ao Dr. Eberhard Grube.
+AUTORIA: DEPUTADO LINDOLFO PIRES
+
+Concede o Título de Cidadão Paraibano ao Dr. Eberhard Grube.
+
+O GOVERNADOR DO ESTADO DA PARAÍBA:
+
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+
+**Art. 1°** Fica concedido o Título de Cidadão Paraibano ao Dr. Eberhard Grube.
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-2010; PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, ?3 de nov embro. de 122)~7r~~7Jd da Repú I~-
-
-Ji#lUIJ6r:fftAvcrnador O
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 23 de novembro, de 2010; 122° da Proclamação da República.

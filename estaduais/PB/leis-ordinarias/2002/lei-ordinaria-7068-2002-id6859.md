@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.068, de 02 de abril de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N.º 7. 068 I DE 02 DE ABRIL DE 2002
 
 Cria o Sistema Unificado de Defesa Agropecuária e dá outras providências, em conformidade com o

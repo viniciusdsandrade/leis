@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.219, de 14 de setembro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN° 9.219 ,DE 14 DE SETEMBRO DE 2010 AUTORIA: PODER EXECUTIVO
 
 Acresce à Lei n° 8.680, de 04 de novembro de 2008, que fixa o subsídio de Defensor Público do Estado da Paraíba, o inciso IV ao artigo 4o e o artigo 4°-A e dá outras providências.

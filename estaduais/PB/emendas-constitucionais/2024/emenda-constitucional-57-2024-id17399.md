@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 57, de 18 de dezembro de 2024
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ® Certifico, para os devidos fins, que este DOClJMENTO fo i publicado no 00~ N~stlt ~ JLLJ O1 I ~~ ASSEMBLEIA -Lt2Dm cl&\c 4 a. .3~ LEGISLATIVA Gerêntia Executh'a de Registro de Atos e etll\lM)ODAPAHAdA l~islacâo da Casa Ch·il do Gonrnador
 
 CASA DE EPITÁCIO PESSOA GABINETE DA PRESIDÊ NCIA

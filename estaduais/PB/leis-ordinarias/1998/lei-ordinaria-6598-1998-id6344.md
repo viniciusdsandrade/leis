@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.598, de 12 de janeiro de 1998
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN. 0 6.598 \* ESTADO DA. PARAÍBA.
 
 , DE 12 DE JANEIRO DE 1998

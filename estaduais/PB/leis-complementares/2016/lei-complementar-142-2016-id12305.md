@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 142, de 28 de novembro de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAÍBA
 
 LEI COMPLEMENTAR N° 1Yl DE .213 DE NOVEMBRO DE 2016. AUTORIA:PODEREXECUTfVO

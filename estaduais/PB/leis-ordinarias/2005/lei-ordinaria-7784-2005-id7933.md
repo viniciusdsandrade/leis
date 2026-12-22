@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.784, de 07 de julho de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIÁRiO OFICIAL NESTA DATA
 
 EM,i2&\_/ 01::1~ ESTAD0 DA PARAÍBA GABINETF. r.rvu 00 G~~~~?OR

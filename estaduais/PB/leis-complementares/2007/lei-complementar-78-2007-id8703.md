@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 78, de 03 de setembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 -Ccrtiflc:'.'. para os devidos fins, que esta LEI. COMP.LEMi::NT~~oi ~ublicada no OOE, nesta Data l '9 -1 (J '1- -~~-~~t..'.Jll:\*rt.w&.\_\_\_ c.oawwwwwww.
 
 Gerônciêl Executiva de Registro de Atc..s e \.~ti1!~loç~q ds Ce.so Civil do Govcrn:;dor

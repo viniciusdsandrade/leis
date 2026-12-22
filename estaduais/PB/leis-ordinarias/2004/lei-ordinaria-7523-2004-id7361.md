@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.523, de 26 de março de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBUCADO DIÁRIO OFICIAL NESTA DATA
 
 Em. 2-r 1 o3 1olr m.SINETE CIVIL 00 GOVERNADOR ESTADO DA PARAÍBA

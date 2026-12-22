@@ -13,26 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.065, de 05 de julho de 2006
 
-PUBLICADO NO DIARIO OFICIAL: . NESTA DATA EM:\_\_6.. 1:... .. 1-12á \_ 1.... Casa Civil do Gov ern ador
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-ESTADO DA PARAÍBA
+LEI N° 8.065 , DE 05 DE JULHO
 
-LEI No 8.065 ,DE 05 DE JULHO DE 2006
-
-Declara de Utilidade Pública Estadual a ADCMVFSC Associação do Desenvolvimento Comunitário dos Moradores de Viração, Faixa Solidão e Canoinbas do Municfpio de Da miAo - PB.
+Declara de Utilidade Pública Estadual a ADCMVESC - Associação do Desenvolvimento Comunitário dos Moradores de Viração, Faixa Solidão e Canoinhas do Município de Damião - PB.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** Fica r~nhecida de IU~íl1i~ade Hütilina Estadual a ADCMVFSC - Associa~ do DeHn~olwúnedto Comunitário dos Moradores de Vira~o, Faixa S~idAo e Canflhlhas do Municfpio de Damião, neste Estado.
+**Art. 1º** Fica reconhecida de Utilidade Pública Estadual a ADCMVFSC - Associação do Desenvalvimento Comunitário dos Moradores de Viração, Faixa Solidão e Canoinhas do Município de Damião, neste Estado.
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 3°** Revogam-se as disposições em contrário.
+**Art. 3º** Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 0 5 de julho de 2006;
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de julho de 2006; 118º da Proclamação da República.
 
-í) 118° da Proclamação da República.
+CÁSSIO CUNHA LIMA- Governador
 
-Governador
+PUBLICADO NO DIÁRIO OFICIAL NESTA DATA 7 06 EM... il do Governador Casa Civil DE 2006

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.123, de 18 de dezembro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBUCAOO NO~~\*"'~\:. NESTA tll l A 6\_ EM:\_ J g. . / . .;.4. f . OA.r Cahctvll do ífv lff Rifl'l9 • ESTADO DA PARAffiA
 
 LEI No 8 .1 23 , DE 18 DE DEZEMBRO DE2006

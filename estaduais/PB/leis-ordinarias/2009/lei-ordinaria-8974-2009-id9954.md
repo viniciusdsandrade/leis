@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.974, de 24 de novembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N'. 8.974 DE 24 DE NOVEMBRO DE 2009 AUTORIA: DEPUTADO RODRIGO SOARES
 
 Concede Título de Cidadão Paraibano ao Or. Arnaldo José Duarte do Amaral.

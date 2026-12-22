@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.646, de 29 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 lJert\l \CP , )J m~ '..l$ m~ Yll.ms \\11';;, 4u~ Ij~\d
 
 LEI f o i publi c ada no D O E. Ne'" Dot,. 1 ~ \_\_L 2Q11 mo-. "D c, J;, 5"s<>L\_ Gerência Executiva de Registio de AIos e LegislaçAo da Casa Civil do Governador

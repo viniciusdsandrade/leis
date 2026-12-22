@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.211, de 14 de maio de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ç or(jfiiM : M~ d "d nns, que eeta ..'-':> 14-'•.o;; .oa; ev' . os
 
 U:l foi publicr-:dr. r')n 00~ ·. ,...!.~-

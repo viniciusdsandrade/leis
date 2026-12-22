@@ -13,22 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.067, de 29 de janeiro de 2002
 
-Publicado Diário Oficiai DESTA !.1ATA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-• ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA Casa de Epitáclo Petsoa
+Publicado Diário Oficial DESTA DATA
 
-LEI N" 7.067 DE 29 DE JANEIRO DE 2002
+Em 311 01 19002 ma GABINETE CIVIL DO GOVERNADOR
 
-Estabelece um percentual mlnimo de 30% e máximo de 70% para cada sexo, no provimento de C81'1/0S de dlreçllo dos órgilos subordinados a administração estadual.
+ESTADO DA PARAÍBA
 
-O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA, faz saber que a Assembléia Legislativa aprovou e eu, fulcrado nos Parágrafrn 30 e 'T°, do Art. 66, da Constituição Estadual, Promulgo a seguinte Lei:
+ASSEMBLÉIA LEGISLATIVA
 
-**Art. 1º** Os órgãos Instituídos ou mantidos pelo poder público estadual paraibano que compõem a admlnlstraçlo direta ,e Indireta, Incluindo secretarias estaduais, órg§os colegiados, autarquias, sociedades de economia mista e fundaçQBs, ler/lo seus cargos de d/reçilo providos com o percantual mlnimo de 30% e o máximo de 70% para cada sexo.
+Casa de Epitácio Pesso»
 
-Al1. 2" Esta Lei entrará em vigor a partir de 1° de janeiro de 2003.
+LEI N° 7.067 DE 29 DE JANEIRO DE 2002
 
-Al1. 3" Revogam-se as dlsposlç/Jes em contnirio
+Estabelece um percentual mínimo de 30% o máximo de 70% para cada sexo, no provimento de cargos de direção dos órgãos subordinados a administração estadual.
 
-Paço da Assembléia Legl•latlva do Estado da Paraíba, "Ca•a de Epltáclo Pessoa", João Pessoa, 29 de janeiro de 2002.
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO
 
-GE~A~ Presidente
+ESTADO DA PARAÍBA, faz saber que a Assembléla Legislativa aprovou e ou, fulcrado nos Parágrafos 3° e 7°, do Art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
+
+**Art. 1º** Os órgãos instituídos ou mantidos pelo poder público estadual paraíbano que compõem a administração direta e indireta, incluindo secretarias estaduais, órgãos colegiados, autarquias, sociedades de economia mista e fundações, terão seus cargos de direção providos com o percentual mínimo de 30% e o máximo de 70% para cada sexo.
+
+**Art. 2º** Esta Lei entrará em vigor a partir de 1° de janeiro de 2003.
+
+**Art. 3º** Revogam-se as disposições em contrário
+
+Paço da Assembléia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pessoa, 29 de Janeiro do 2002.
+
+GERVÁSIO MAIA
+
+Pres/dente

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.284, de 06 de julho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 C:ertlfico, para os devidos fins, que ê i;(a
 
 LEI foi publicada no DOE, nesta Data • 0-1- I ºl6P +- Gerênia8:ecutiva de Registro de AID6 8 Le,l'slac<~" da Casa Civil do Governador

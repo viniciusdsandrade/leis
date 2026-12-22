@@ -13,22 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.863, de 07 de janeiro de 1994
 
-Ili GOVERNO DA PARA ÍBA
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
+Ili GOVERNO DA PARAÍBA
 
 LEI N. 0 5.863 , de 07 de janei ro de 19 94
 
-Deno mina "Art ur Frei re de Figu eired o" a Rodo via PB-1 00, que dá aces so ao Dist rito de Gala nte e a cidad e de Fagu ndes.
+Denomina "Artur Freire de Figueiredo" a Rodovia PB-100, que dá acesso ao Distrito de Galante e a cidade de Fagundes.
 
-O GOVEHNADOR DO ESTA DO DA PARA ÍBA: Faço saber que o Pode r Legislativo decre ta e cu sanc10no a segui nte Lei:
+O GOVEHNADOR DO ESTA DO DA PARA ÍBA: Faço saber que o Poder Legislativo decreta e cu sanc10no a seguinte Lei:
 
-Art. lQ - Fica deno mina da "Art ur Frei re de Figu eire- do", a rodo via PB-1 00, que dá aces so ao Dist rito de Gala nte e a cidad e de Fagu ndes.
+Art. lQ - Fica denominada "Artur Freire de Figu eiredo", a rodovia PB-100, que dá acesso ao Distrito de Galante e a cidade de Fagundes.
 
-Art. 2Q - Esta Lei entr ará em vigo r na data de sua publ icaçã o, revog adas as disp osiçõ es em cont rário .
+Art. 2Q - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário .
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pess oa, 07 de janei ro de 199 4 ; 106Q da Procl amaç ão da Repú blica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 07 de janeiro de 199 4 ; 106Q da Proclamação da República.
 
 f2\_-~ C!CERO DE GOVERNADOR EM
 
-~fkcOiju..,,. ~~Secretário da Infra -Est rutu ra
+~fkcOiju..,,. ~~Secretário da Infra-Estrutura
 
-CAE /vls
+CAE/vls

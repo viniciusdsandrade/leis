@@ -13,18 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.580, de 17 de junho de 2008
 
-ESTADO DA PARAÍlJA LEJ N" 3. '">80 'I>E L'/ DE .JUNHO DE 2008
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Reconhece de Utilidade Pública Estadual a Associação Dcsenvolvimentalista Comunitária do Curimatau Paraibano ADECAP, e dá outr·as providências.
+Certifico, para os devidos fins, que esta
+
+LEi fol publicada no DOE, nesta Data 18/06 108
+
+G atic
+
+ESTADO DA PARAÍBA
+
+LEI N" 8.580 , DE 17 DE JUNIO DE 2008
+
+Reconhece de Utilidade Pública Estadual Associação Desenvolvimentalista Comunitária do Curimatau Paraibano ADECAP, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-raço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** Fica reconhecida de Utilidade Pública Estadual a Associação Dcscnvolvimentalista Comunitária do Curimatau Paraibano - ADI::CAP, com sede e toro no município de Algodão de Jandaíra, neste Estado.
+**Art. 1°** Fica reconhecida de Utilidade Pública Estadual a Associação Desenvolvimentalista Comunitária do Curimatau Paraibano - ADECAP, com sede e foro no município de Algodão de Jandaira, neste Estado.
 
-**Art. 2°** Esta I ,ei entra em v1gor na data de sua puhlicaç<1o.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de .iun,o de 2008; 120° da Proclamaç~1o da República. -----
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de . unho de 2008; 120° da Proclamação da República.
 
-) Governador
+CÁSSIO CUNHA LIMA Governador

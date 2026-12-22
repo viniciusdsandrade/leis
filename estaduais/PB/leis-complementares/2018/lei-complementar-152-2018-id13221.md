@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 152, de 29 de dezembro de 2018
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA P ARAjDA
 
 LEI COMPLEMENTAR N° 152 AUTORIA: PODER EXECUTIVO

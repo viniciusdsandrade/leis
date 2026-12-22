@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.480, de 03 de junho de 1997
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ... t.Ueaclo DtArto Ofllcta: DESTA DATA lia. 05 1 06 / 9-,J ESTADO DA PARAÍBA OzL' -~Qdp ASSEMBLÉIA LEGISLATIVA (:asa de Fpitácio Pessoa
 
 LEI Nº 6.480, de 03 de junho de 1997.

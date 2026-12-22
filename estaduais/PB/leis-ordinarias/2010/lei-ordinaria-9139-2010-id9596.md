@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.139, de 27 de maio de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI Nº 9 .139 , DE 27 DE MAIO DE2010 AUTORIA: DEPUTADO GERVÁSIO MAIA
 
 Reconhece de Utilidade Pública o Projeto Xiquexique, com sede e foro no Sítio dás Pedras - Cajueiro, no Município de Catolé do Rocha, neste Estado. ,

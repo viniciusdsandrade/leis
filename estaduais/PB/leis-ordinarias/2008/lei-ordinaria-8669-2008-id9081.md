@@ -13,22 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.669, de 25 de setembro de 2008
 
-· ~\
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-1 .. . . '1';-'.1"'1·· , .. .:);-,;; l'
+certifico, para os devidos fins, que esta 1 foi publicada na DOE. nesta Data 10/04a00
 
-ILSTADO DA PARAíBA :-:( ... . .· I :lrH"~."I t. )f.;'-:; lI tIV t.- . ,~: ~f':Çj'51:'"o dC:':"i':·~ • l . 'I \_:.;I ; . ~ \_::" '!,) r::~.;: ..~::, . 1,> '.,. ;1"1'-:':'~:
+Serine Executiva de Registro de Atos e
 
-LE I N" H , 66~J , DE :')1; DIL SE'I'EN13RO DE 200S
+ESTADO DA PARAÍBA Lecasse Soro Casa Civado Sovernarr
 
-Reconhecc ue Ut ilid ade Pública I!:s tadnal o Ce ntro Pastora l c Social Sl!nhora Sant' A na CEPAS, loca lizado 110 IlI111l1ClplO de Jo ão Pessoa , neste ILstallo.
+LEI N° 8.669 , DE 25 DE SETEMBRO DE 2008
 
-o GOVERNADOR DO ESTA DO DA PARAíBA : Faço saber que o Poder Leg islati vo decreta c cu sanciono a segu inte Le i:
+Reconhece de Utilidade Pública Estadual o Centro Pastoral e Social Senhora Sant'Ana - CEPAS, localizado no município de João Pessoa, neste Estado.
 
-Art. 1" l : i c~1 reco nhec ido de Ut ilid ade Públi ca Es tad ual o Centro Pa stora l e Soc ial Scnh ora Sa nt ' Ana - C LPAS , loca li zad o na cidack de João Pessoa, nestc Estado .
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-A rt. 2" !2sta Lei cnt ra em vigo r na data de sua publi cação.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍ BA, em João Pessoa, 2S de sete mb ro el e 2008, 120 0 ela Proclamação da Re pública .
+**Art. 1°** Fica reconhecido de Utilidade Pública Estadual o Centro Pastoral e Social Senhora Sant'Ana - CEPAS, localizado na cidade de João Pessoa, neste Estado.
 
-) ~ ~'-- CJ.\SSIU CUNHA LIMA Governador
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 25 de setembro de 2008, 120° da Proclamação da República.
+
+CU
+
+-CÁSSTO CUNHA LIMA Governador

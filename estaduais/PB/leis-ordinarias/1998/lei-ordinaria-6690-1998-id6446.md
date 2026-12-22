@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.690, de 07 de dezembro de 1998
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \* ESTADO DA. PA.RAÚIA.
 
 LEI N. 0 6. 690 , DE 07 DE DEZEMBRO DE 1998

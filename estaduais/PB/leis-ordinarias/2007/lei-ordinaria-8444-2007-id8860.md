@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.444, de 28 de dezembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 "ue esta dev\dOS f\1'\S, "' Cert\f\CO, para OS oQE.. nesta Oa\a ·--ada no LE\ foi pub ,,\_
 
 LEI No 8 . 444 ,DE 28 DE DEZEMBRO DE 2007

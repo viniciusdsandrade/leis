@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.359, de 06 de novembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~tmlTlCO, para os aellloos IfOs, que esta
 
 LEI foi publicada 110 DOE, • . ;-r-::z.! ~\ --'. ) :. '(;I/ f NBSl~ Dat , ...L-L-:.W----!-~J.-Vi , .. 'nl '\'" ,. .",.--:-I-.w:x.;;;:..t~/,\~JF-~VI~ ..;..~ Gerõncia Ex.ecutiv a de Registre de Atos a Legish:lç.ão da Casa Civil do Governador ESTADO OA PARAIBA ASSEMBLéiA LEGISLATIVA . ·Casa d. EpifQclo Pessoa·

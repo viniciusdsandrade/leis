@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.863, de 29 de julho de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI No 8. 863 , DE 29 DE JULHO AUTORIA: PODER EXECUTIVO
 
 Dispõe sobre as diretrizes para a elaboração da

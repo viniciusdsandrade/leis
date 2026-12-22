@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.056, de 19 de março de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~c'/a no DOE, nesta Data
 
 r'''r" ~<~ . E ~', enCI8 CA '0\ S or --- xecutiva de R.egistro dI:;; Atos t' l PG~slaçào rl8 r.asél rivji -.... "- r.: '.-, d0 \_ JovernaC/{y '

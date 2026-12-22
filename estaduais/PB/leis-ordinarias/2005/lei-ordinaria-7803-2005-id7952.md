@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.803, de 16 de setembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 r: ·~ : .'··ice. para os devidos fins, 4u\.:. ... .., -• " no . )E, nesta Da~ sfoi1publ e rda1o:s. /} l5!0-€Q:\<;3 •
 
 LEI N8 7.803 \* ESTADO DA PARAÍBA

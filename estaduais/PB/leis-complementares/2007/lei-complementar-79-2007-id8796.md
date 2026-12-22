@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 79, de 27 de novembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Gertifico, para os devidos.fins, ~ue esta L EI COMPLEMENTAR frn publ:cada no "KJ !. J A l 0~ DOE. nests D2t3 ~
 
 --------.::""---=-·----- = .. Gerência Executiva de Registro de Atos o Legislação da Casa Civil do Governador

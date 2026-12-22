@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.331, de 28 de abril de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO DIÁRIO OFICIAL NESTA 2TA Em, ,;t 9 I Jflj\_ GABL'\IETE QlfilOO GOVEft:N.ti,000
 
 ESTADO DA PARAÍBA

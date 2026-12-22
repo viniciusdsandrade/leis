@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.649, de 18 de setembro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 li GOVERNO DA PARA113A
 
 LEI N.º 5.649 , ele 18 de setembro de 19 92

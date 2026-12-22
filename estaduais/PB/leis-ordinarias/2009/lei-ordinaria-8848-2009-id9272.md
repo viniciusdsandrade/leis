@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.848, de 25 de junho de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico. para os devidos fins, que estér .
 
 LEI foi publicada no DOE. neste Data J~ ( c ~ Lc ~ . . l \ L \ v4Yd .

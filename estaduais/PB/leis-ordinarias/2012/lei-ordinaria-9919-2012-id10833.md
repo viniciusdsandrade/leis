@@ -13,24 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.919, de 21 de novembro de 2012
 
-Cortm c o~ P:H.3 0$ dr.vicJo!; fins, qw:! C1:t·) 1.. t~. t foi public3dil nü 1) O f: ,
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-I: ,:.:. . ,: :.~. 0... f ~ ~\ J...:I~.\_~ (l::::L;'&J0,. .JA~>Z\ ~.~ .. ';11 . \. · .... . ... , . .... ., ,' . " .' .... : . : . ', r; : ·.t'Y'; Q l~ ).:;:.4\..::~1 t.'i.J \:': :.. J ( ' ;,.: .; ~ ':': .•: ::'/ ::::~JI.
+Certifico, para os devidos fins, que esta L. El foi publicada no DO E,
 
-ESTADO DA PARAíBA
+|  |  |  | Nest | : 11: 12 |
+|---|---|---|---|---|
+|  |  | 3075. |  |  |
+|  |  |  |  | Cordei trait :0.106 |
+|  |  |  |  | a Legislação da cica |
+|  |  |  | ESTADO DA PARAÍBA |  |
+| LEI N° | 9.919 | , DE 21 | DE NOVEMBRO | DE 2012 |
 
-LEI N° 9.919 ,DE 21 DE NOVEMOflO DE. 2012 AUTORIA: DEPUTADA EVA GOUVEIA
+AUTORIA: DEPUTADA EVA GOUVEIA
 
-neconhece de Utilidade Pública a organização niio govemamental Rede Nacional de Pessoas Vivendo e Convivendo com HIV/AIDS Núcleo Campiun Grande - nNP+CG, localizada no Munidpio de Campinn (;rande, neste Estado.
+Reconhece de Utilidade Pública organização não governamental Rede Nacional de Pessoas Vivendo e Convivendo com HIV/AIDS - Núcleo Campina Grande - RNP+CG, localizada no Município de Campina Grande, neste Estado.
 
-O GOVERNADOR 00 ESTADO DA PARAíBA :
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Fnço saber que o Poder Legislativo decreta e eu sanciono 11 seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. I" Fica reconhecida de l.Itilidade Pública a organização não governamental Rede Nacional ele Pessoas Vi vendo ç Convivendo com HIV/A IDS - NLlcleo Ca mpina Grande - Rl"lf'+CG, loca lizada no Município de Campina Grande, neste Estado.
+**Art. 1°** Fica reconhecida de Utilidade Pública a organização não governamental Rede Nacional de Pessoas Vivendo e Convivendo com HIV/AIDS - Núcleo Campina Grande - RNP+CG, localizada no Município de Campina Grande, neste Estado.
 
-Art. 2" Esta Lei entra em v igo r na data de sua publicação, revogadas as di sposições em contrlÍrio.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍTIA, em João Pessoa , 21 de novembro P,oo',nw;o d\i:~ 1 ,ele :201~; 1240 da
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 21 de novembro • de 2012; 124° da Proclamação da República.
 
-RICARDO VIEIRA co ' INHO Governador
+lica RICARDO VIEIRA COUTINHO
+
+Governador

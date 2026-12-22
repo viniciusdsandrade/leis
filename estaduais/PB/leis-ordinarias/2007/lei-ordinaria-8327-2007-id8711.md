@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.327, de 28 de setembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 é ert ifico, parâ bs devidos fins, que esta ~ foi publicada no DOE, nesta Data 9I 9 /Ot Gerência Executiva de Registro de Atoe e Legislaçf'to da Casa Civil do Governador
 
 LEI N• 8 . 327 ,DE 28 DE SETEMBRO DE2007

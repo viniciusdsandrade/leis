@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.291, de 11 de julho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 CGrtUico, para os devidos fins, qlle esl.4t
 
 LEI foi publicada no DOE, fleste Data LJ I Oj- I Oy r Awo GerêncJiexecutiVa de Registro de Atb& e Leg1s l : dg Casa Civil do Govemador

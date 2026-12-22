@@ -13,144 +13,162 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.416, de 10 de outubro de 2003
 
-PUBLICADO DIÁRIO OFICIAL NESTA DATA Em, J2 t ,ÍQ !fJ.3\_ GABINETE CIVIL DO GOVERNADOR
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Nº 7 .416 , DE 10 DE OUTUBRO DE 2003
+PUBLICADO DIARIO OFICIAL NESTA DATA. Em, 121 10 103 GABINETE CIVIL DO GOVERNADOR
 
-Dlsclplina a exploração de atividade lotérica no âmbito do Estado da Paraíba, Institui outras modalidades de concursos de prognósticos e dá outras providências.
+ESTADO DA PARAÍBA
+
+LEI N° 7.416 , DE 10 DE OUTUBRO DE 2003
+
+Disciplina a exploração de atividade lotérica no âmbito do Estado da Paraíba, institui outras modalidades de concursos de prognósticos e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 1°** - O serviço público estadual de exploração de atividades lotéricas instituído pela Lei nº 1.192, de 2 de abril de 1955, seró executado no Estado da Paraíba de acordo com as disposições desta Lei.
+**Art. 1°** - O serviço público estadual de exploração de atividades lotéricas instituído pela Lei n° 1.192, de 2 de abril de 1955, será executado no Estado da Paraíba de acordo com as disposições desta Lei.
 
-**Parágrafo único** - Consideram-se atividades lotéricas, para os fins previstos no caput, a loteria de números, a loteria instantânea, videoloteria, o sistema lotérico em linha/tempo real. a loteria especial permónente ou eventual, a loteria convencional e a loteria mista.
+**Parágrafo único** - Consideram-se atividades lotéricas, para os fins previstos no caput, a loteria de números, a loteria instantânea, videoloteria, o sistema lotérico em linha/tempo real, a loteria especial permanente ou eventual, a loteria convencional e a loteria mista.
 
-**Art. 2°** - Fica atribuída a LOTEP - LOTERIA DO ESTADO DA PARAÍBA, órgão de Regime Especial da Administração Direta do Poder Executivo, vinculado à Secretaria do Trabalho e Ação Social, criada pela Lei nº 1.192, de 02 de abril de 1955. e ratificada pelo Decreto Federal nº 40.549, de 12 de dezembro de 1956, a competência administrativa para dirigir, coordenar, executar, credenciar, autorizar, fiscalizar, distribuir e controlar a exploração do serviço público de atividades lotéricas.
+**Art. 2º** - Fica atribuída a LOTEP - LOTERIA DO ESTADO DA PARAÍBA, órgão de Regime Especial da Administração Direta do Poder Executivo, vinculado à Secretaria do Trabalho e Ação Social, criada pela Lei n° 1.192, de 02 de abril de 1955, e ratificada pelo Decreto Federal n° 40.549, de 12 de dezembro de 1956, a competência administrativa para dirigir, coordenar, executar, credenciar, autorizar, fiscalizar, distribuir e controlar a exploração do serviço público de atividades lotéricas.
 
-Ar!. 3° - O serviço público estadual de exploração de atividades lotéricas tem como objetivo angariar recursos financeiros para o desenvolvimento de políticas estaduais de assistência e desenvolvimento social, fomento ao desporto, à cultura e para o incremento da segurança pública\l).
+**Art. 3º** - O serviço público estadual de exploração de atividades lotéricas tem como objetivo angariar recursos financeiros para o desenvolvimento de políticas estaduais de assistência e desenvolvimento social, fomento do desporto, à cultura e para o incremento da segurança pública. Q
 
 **§ 1°** - É vedada à inversão dos recursos de que trata este artigo para pagamento de pessoal, salvo para manutenção da própria LOTEP.
 
-**§ 2°** - O Poder Executivo. mediante decreto, disciplinará a aplicação dos recursos observados o disposto no caput deste artigo.
+**§ 2°** - O Poder Executivo, mediante decreto, disciplinará a aplicação dos recursos observados o disposto no caput deste artigo.
 
-**Art. 4°** - As autorizações para exploração dos serviços lotéricos de que trata a presente Lei serão concedidas em observância aos critérios e requisitos objetivos estipulados em regulamento editado através de resolução a cargo da LOTEP.
+**Art. 4°** - As autorizações para exploração dos serviços lotéricos de que trata a presente Lei serão concedidas em observância dos critérios e requisitos objetivos estipulados em regulamento editado através de resolução a cargo da LOTEP.
 
-**Parágrafo único** - O valor das autorizações constam do
-
-anexo 1a esta Lei.
+**Parágrafo único** - O valor das autorizações constam do anexo i a esta Lei.
 
 **Art. 5°** - Poderão ser exploradas, mediante prévia autorização, as seguintes modalidades lotéricas que terão premiação em bens ou em dinheiro:
 
-1- Loteria de Números - todo e qualquer concurso de sorteio manual. mecânico ou eletrônico de números, palavras. símbolos e loterias de qualquer natureza com distribuição de prêmios aos acertadores mediante rateio. prêmios pré-definidos ou prêmios bancados;
+1 - Loteria de Números - todo e qualquer concurso de sorteio manual, mecânico ou eletrônico de números, palavras, simboios e loterias de qualquer natureza com distribuição de prêmios aos acertadores mediante rateio, prêmios pré-definidos ou prêmios bancados;
 
-li - Loteria Instantânea - sorteios instantâneos realizados em bilhetes individuais próprios. mediante a cominação de números ou símbolos para a distribuição de premiação previamente estabelecida;
+Il - Loteria Instantânea - sorteios instantâneos realizados em bilhetes individuais próprios, mediante a cominação de números ou símbolos para a distribuição de premiação previamente estabelecida;
 
-Ili - Videoloteria - equipamentos de apostas eletrônicas e eletromecânicas que operam com fichas, moedas. cédulas. cartões magnéticos e sistemas de créditos ou qualquer outra forma de identificação das apostas, que funcionarão em ambientes fechados, próprios para a atividade, com expressa crutorizaçâo prévia da LOTEP. sendo terminantemente proibida a entrada de menores de 18 (dezoito) anos'.2
+ill - Videoloteria - equipamentos de apostas eletrônicas e eletromecânicas que operam com fichas, moedas, cédulas, cartões magnéticos e sistemas de créditos ou qualquer outra forma de identificação das apostas, que funcionarão em ambientes fechados, próprios para a atividade, com expressa autorização prévia da LOTEP, sendo terminantemente proibida a entrada de menores de 18 (dezoito) anos
 
-IV - Sistema Lotérico em linha/tempo real - loteria de prognósticos ooseados em técnicas e recursos de informótica em linha e tempo real;
+IV - Sistema Lotérico em linha/tempo real - loteria de prognósticos baseados em técnicas e recursos de informática em linha e tempo real;
 
 V - Loteria Especial - loteria em que se sorteiam ao acaso números de 01 até 90, mediante sucessivas extrações, até que um ou mais concorrentes atinjam o objetivo;
 
-VI - Loteria Convencional - venda de bilhetes previamente numerados. cujo sorteio efetivado em datas pré-fixadas, para dislribuiçõo aos acertadores de prêmios previamente anunciados;
+VI - Loteria Convencional - venda de bilhetes previamente numerados, cujo sorteio efetivado em datas pré-fixadas, para distribuição aos acertadores de prêmios previamente anunciados:
 
-VII - Loteria Mista - venda de bilhetes que reunam características de duas ou mais modalidades.
+VIl - Loteria Mista - venda de bilhetes que reunam características de duas ou mais modalidades.
 
-**Art. 6°** - Cada modalidade lotérica poderá dispor de outras caracteristicas regulamentadas através da ediçõo de resoluçõo a cargo da LOTEP.
+**Art. 6°** - Cada modalidade lotérica poderá dispor de outras características regulamentadas através da edição de resolução a cargo da LOTEP.
 
-**Art. 7°** - A premiaçõo da loteria especial permanente seró apenas em dinheiro, cujo montante nõo poderó exceder o valor ani>cadado por partida.
+**Art. 7°** - A premiação da loteria especial permanente será apenas em dinheiro, cujo montante não poderá exceder o valor arrecadado por partida.
 
-**Art. 8°** - A exploraçõo das atividades lotéricas. por autorlzaçõo ôs pessoas jurfdicas de direito privado, seró feita mediante destinaçõo a LOTEP de taxa mensal calculada da moda seguinte:
+**Art. 8º** - A exploração das atividades lotéricas, por autorização às pessoas jurídicas de direito privado, será feita mediante destinação a LOTEP de taxa mensal calculada do modo seguinte:
 
-1- Loteria de Números, Loteria lnstantõnea. Loteria Especial, Sistema Lotérico em linha/tempo real. Loteria Convencional e Loteria Mista. 103 (dez por cento) de receita bruta mensal;
+1 - Loteria de Números, Loteria instantânea, Loteria Especial, Sistema Lotérico em linha/tempo real, Loteria Convencional e Loteria Mista, 10% (dez por cento) de receita bruta mensal;
 
-li - Videoloteria, R$ 80,00 (oitenta reais) mensais por equipamento. corrigido o valor trimestralmente pela Unidade Fiscal de Referência do Estado do Paralba - UFR- PB.
+|| - Videoloteria, R$ 80,00 (oitenta reais) mensais por equipamento, corrigido o valor trimestralmente pela Unidade Fiscal de Referência do Estado da Paraíba - UFR - PB.
 
-**Parágrafo único** - Entende-se como receita bruta a valor proveniente da venda de cartelas deduzido o valor da premiaçõo e das impostos incidentes~
+**Parágrafo único** - Entende-se como receita bruta o valor proveniente do venda de cartelas deduzido o valor da premiação e dos impostos incidentes
 
-Ar!. 9" - A inobservõncia os disposições deste Lei e dos normas regulamentares implicaró na imposiçõo das seguintes sanções. que poderõo ser aplicadas cumulativamente, além das penalidades criminais previstas em lei própria:
+**Art. 9º** - A inobservância as disposições desta lei e das normas regulamentares implicará na imposição das seguintes sanções, que poderão ser aplicadas cumulativamente, além das penalidades criminais previstas em lei própria:
 
-1- mul!a:
+1 - multa:
 
-a) na primeira autuaçõo. no valor de R$ 5.000,00 (cinco mil reais), por equipamento e/ou infraçõo:
+a) na primeira autuação, no valor de R$ 5.000,00 (cinco mil
 
-b) na segunda autuaçõo, no valar de R$ 10.000.00 (dez mil reais), por equipamento e/ou infraçõo; e
+reais), por equipamento e/ou infração:
 
-c) na terceira autuaçõo, no valar de R$ 30.000.00 (trinta mil reais). por equipamento e/ou infraçõo.
+b) na segunda autuação, no valor de R$ 10.000,00 (dez mil
 
-li - apreensõo de equipamentos, materiais lotéricos e similares:
+reais), por equipamento e/ou infração: e
 
-Ili - suspensõo temporória de funcionamento:
+c) na terceira autuação, no valor de R$ 30.000.00 (trinta mil
 
-IV - cassaçõo da aulorizaçõo ou credenciamento.
+reais), por equipamento e/ou infração.
 
-**Parágrafo único** - O valor das multas dispostas neste artigo ser6 atualizado pela Unidade Fiscal de Referência do Estado da Paraíba - PS, em periodicidade anual.
+II - apreensão de equipamentos, materiais lotéricos e similares;
 
-Ar!. 10 - É terminantemente proibido aos menores de 18 anos de idade a utilizaçõo dos serviços lotéricos.
+III - suspensão temporária de funcionamento:
 
-Ar!. 11 - Nenhum tipo de modalidade lotérica poderó ser explorada no território do Estado da Poraiba sem a prévia autorizaçõo da LOTEP.
+IV - cassação da autorização ou credenciamento.
 
-**Parágrafo único** - A LOTEP deveró emitir. mensalmente, um selo de inspeçõo/fiscalizaçõo das atividades lotéricas exploradas por agentes privados, que comprove a adequaçõo dos estabelecimentos os normas legais.
+**Parágrafo único** - O valor das multas dispostas neste artigo será atualizado pela Unidade Fiscal de Referência do Estado da Paraíba - PB, em periodicidade anual.
 
-Ar!. 12- (VETADO) e.
+**Art. 10** - É terminantemente proibido dos menores de 18 anos de idade a utilização dos serviços lotéricos.
 
-**Art. 13** - O Poder Executivo. mediante decreto. regulamentaró a presente Lei. dispondo, inclusive. sobre os seus efeitos quanto aos serviços lotéricas que estejam sendo explorados à doto de sua vigência.
+**Art. 11** - Nenhum tipo de modalidade lotérica poderá ser explorada no território do Estado da Paraíba sem a prévia autorização da LOTEP.
 
-**Art. 14** - Após 180 (cento e oitenta) dias do vigência desta Lei, o LOTEP deveró apresentar ao Comitê Gestor de Finanças da Estado relatório circunstanciado ovoüondo o funcionamento do sistema aqui autorizado.
+**Parágrafo único** - A LOTEP deverá emitir, mensalmente, um selo de inspeção/fiscalização das atividades lotéricas explorados por agentes privados, que comprove a adequação dos estabelecimentos às normas legais.
 
-Art. 15- Esta Lei entro em vigor no doto de sua publicoçõo.
+**Art. 12** - (VETADO)
 
-**Art. 16** - Revogam-se os disposições em contrório.
+**Art. 13** - O Poder Executivo, mediante decreto. regulamentará a presente Lei, dispondo, inclusive, sobre os seus efeitos quanto aos serviços lotéricos que estejam sendo explorados à data de sua vigência.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. em Joõo Pessoa. 10 de outubro de 2003; 114º do Procfm~ do Repúblico. . /~,
+**Art. 14** - Após 180 (cento e oitenta) dias da vigência desta Lei, a LOTEP deverá apresentar do Comitê Gestor de Finanças do Estado relatório circunstanciado avaliando o funcionamento do sistema aqui autorizado.
 
-' / ' 1 ) ( / '1 \ ' \ ) ! ~CASS!~NHl<l-LIMA~"" Governador
+**Art. 15** - Esta Lei entra em vigor na data de sua publicação.
 
-ANEXO 1, Lei n• 7 .416 de 10.10.2003
+**Art. 16** - Revogam-se as disposições em contrário.
 
-RPOS AUTORIZAr.ao RENOVArÃO A1,1torizoçõo para funcionamento R$2.500,00 R$ 1.250.00 de Caso de Vfdeololeria Autorizaçõo para funcionamento dos R$51l00;00 R$2.500,00 demais modaHdade lotéricas Credenciamento de Gróficos R$ 11l00.00 - Autorizaçõo • poro lmpressõo de R$ 500,00 cartelas Para sél1e de - 12.000 ~
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 10 de outubro de 2003; 114° da Proclamação da República.
 
-~
+-CASSIO CUNHA LATA Governador
+
+ANEXO1, Lei n° 7.416 de 10.10.2003
+
+| TIPOS | AUTORIZAÇÃO | RENOVAÇÃO |
+|---|---|---|
+| Autorização para funcionamento | R$ 2,500,00 | R$ 1.250.00 |
+| de Casa de Vídeoloteria |  |  |
+| Autorização para funcionamento das | R$ 5.000.00 | R$ 2.500,00 |
+| demais modalidade lotéricas. |  |  |
+| Credenciamento de Gráficas | R$ 1.000,00 |  |
+| Autorização, para impressão | de R$ 500,00 |  |
+| cartelas | Para série de |  |
+
+12.000
 
 VETO PARCIAL
 
-Senhor Presidente ela Assembléia Legislativa do Estado da Paraíb~
+Senhor Presidente da Assembléia Legislativa do
 
-Comunico a Vossa Excelência que, nos termos do § 1º do art. 65 da Constituição Estadual, decidi vetar, por contrariar o interesse público e o art. 50 da Lei Federal nº 3.688/41 (Lei das Contravenções Penais), o art. 12 do Projeto de Lei de nº 261/03, que disciplina a exploração de atividade lotérica no âmbito do Estado da Paraíba, institui outras modalidades de concursos de prognósticos e dá outras prnvidências.
+Estado da Paraíba,
+
+Comunico a Vossa Excelência que, nos termos do §
+
+1º do art. 65 da Constituição Estadual, decidi vetar, por contrariar o interesse público e o art. 50 da Lei Federal n° 3.688/41 (Lei das Contravençõos Penais), o art. 12 do Projeto de Lei de n° 261/03, que disciplina a exploração de atividade lotérica no âmbito do Estado da Paraíba, institui outras modalidades de concursos de prognósticos e dá outras providências.
 
 "Art. 12 - Fica permitido o funcionamento de Cassinos nas cidades turísticas do Estado da Paraíba". (VETADO)
 
 Razões de Veto
 
-O veto se deve ao fato de jogos de azar, na modalidade cm paut~ serem proibidos pela Legislação Federal, senão vejamos o que dh o art. 50 da Lei das Contravenções Penais:
+O veto se deve ao fato de jogos de azar, na
 
-"Art. 5fJ - Estabelecer ou c..\71/orar jogo de azar cm lagar público ou 11cessí11el ao público, 111edia11tc o paga111e11to de entrada ou sem ele: Pena - prisão simples, de J(tré.\) meses a 1 (um) ano, e 11111/ta, estendendo-se os e.feitos da condenação à perda dos móveis e o~jetos de decoração do local. § J º - A pena é aumentada de um terço. se existe entre os empregados ou participa do jogo pessoa menor de 18 (dezoito) anos.
+modalidade em pauta, serem proibidos pela Legislação Federal, senão vejamos o que diz o art. 50 da Lei das Contravenções Penais:
 
-**§ 2º** - Incorre na pena de multa, quem é encontrado a participar do jogo, como ponteim 011 apostador.~
+"Art. 50) - Estabelecer ou explorar jogo de azar em lugar público ou acessível ao público, mediante o pugamento de entrada ou sem ele: Pena - prisão simples, de 3(Irés) meses a 1 (um) ano, e multa, estendendo-se os efeitos da condenação à perda dos móveis e objetos de decoração do local. $ 1°- A pena é aumentada de um terço, se existe entre os empregados ou participa do jogo pessoa menor de 18 (dezoito) anos. $' 2° - Incorre na pena de multa, quem é encontrado a participar do jogo, como ponteiro ou apostador.
 
-**§ 3º** - Consideram-se jogos de azar:
+$' 3° - Consideram-se jogos de «zar: «) o jogo em que o ganho e a perda dependem exclusiva on principalmente da sorte;
 
-a) o jogo em que o ganho e a perda depende111 excl11sim 011 prim.:ipalmente da sorte;
+b) as apostas sobre corrida de cavalos fora de hipódromo ou de local onde sejam autorizadas;
 
-h) as apostas sobre corrida de cavalos jóra de hipâdromo 011 de local 011de sejam autorizadas; <-) as apus/as sohre qualcfiter outra compeliçào e.\portim.
+c) as apostas sobre qualquer outro competição esportiu. $' 4º- Equiparam-se, para os efeitos penais, a lugar acessórel ao público:
 
-§ 4"- Equiparam-se, para os efeitos pclluis, a lugar acessfrel ao público:
+a) a casa particular em que se realizam jogos de azar, quando deles habitualmente participam pessoas que não sejam da familia de quem a ocupa;
 
-a) a casa particular em que se realizam jogos de azar. quando deles habitualmente participam pessoas que não sejam da.fi11nília de q11em a ocupa;
+b) o hotel ou caso de habitação coletiva, a cujos hóspedes e moradores se proporciona jogo de azar;
 
-b) o lzotcl ou casa de lwbitaçtlo coletfra, a ct~ios luh71cdcs e moradores se proporcio11ajot.:o de a:.ar;
+c) a sede ou dependência de sociedade ou associação, em
 
-e) ll sede 011 depe11dê11cia de sociedade ou associaç(io, cm que se realiza jogo de a:.ar,·
+que se realiza jogo de uzar;
 
-d) o estubelcci111c11lo destimu/o à e..\7J/oraçtio de jogo de a:.ar, ainda que se dissimule esse deslÍITo ''. (gr~fo 110...·.rn)
+d) o estabelecimento destinado à exploração de jogo de «zur, ainda que se dissimule esse destino". (grifo nosso)
 
-Estas, senhor Presidente, sào as razões que me levaram a vetar o dispositivo acima mencionado do projeto em causa, as quáis ora submeto à elevada apreciação dos senhores Membros da Assembléia Legislativa.
+Estas, senhor Presidente, são as razões que me
 
-João Pessoa, 10 de outubro--JOn . \
+levaram a vetar o dispositivo acima mencionado do projeto em causa, as quais ora submeto à elevada apreciação dos senhores Membros da Assembléia Legislativa.
 
-1 l
+João Pessoa, 10 de outubro-de 2003.
 
-Ci-\SSI~H1~J:d.t:i.\
-
-Governador
+CÁSSIO CUNHA LINÀ Governador

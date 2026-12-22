@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.844, de 04 de novembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIÁRIO OFICIAL NESTA DATA S EM, QS I \\ /~ GA6JNETE CIVIL DO GOVERNADOC~
 
 LEI Nº 1. 844 \* ESTADO DA PARAÍBA

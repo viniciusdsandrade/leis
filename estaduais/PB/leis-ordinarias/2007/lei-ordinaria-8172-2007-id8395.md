@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.172, de 17 de janeiro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 I'UBLICAOO NO DfARIO (IIICI& NES,TA DATA · ~M:.. ~L$! ,\_ \_\_ !!!\_, rot ,. ••• Civil d•q•••dor \_ ESTADO DA PARAffiA
 
 LEI No 8. 172 ,DE l7 DE JANEI RO DE 2007

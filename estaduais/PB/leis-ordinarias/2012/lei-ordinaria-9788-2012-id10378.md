@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.788, de 08 de junho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico. para os devidos fin5, ,"I!~ c sr ~
 
 LEI foi publi cada '"li.' ':) 0 ; ', Neste D3ta -<:" \-',.-, " .,j,.-9R l. : , ~ . ,: .:i%2 I \_\_\_,- =-+,,~~,l. Y.:l .....~.l,1 0.:.. .... "-' .ç", . \_ G (H ~r)d:,1 E ;. . ~(; ": : ··;~~ o:: :! r'. ~ .: ..., :. : ~ ,; '-. .1 Le ghi!fjcâo r..!B C : !.;.; t: \. ~ ! 1 ~ '. (,; ':.,1,,':-,-, :,':. 1

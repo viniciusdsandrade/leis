@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.283, de 17 de dezembro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Denomina de Engenheiro José Afonso Gonçlllves de Macêdo a Rodovia Estadual PB· 138, que liga os municípios paraibanos de Campina Grande, Catolé de Boa Vista e Boa Vista.
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:

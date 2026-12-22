@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 206, de 06 de maio de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA
 
 DECRETO LEGISLATIVO Nº 206/2004.

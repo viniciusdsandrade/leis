@@ -13,30 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 124, de 17 de setembro de 1948
 
-GOV:tRNO DA PARAfBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DA ASSEMBUIA
+GOVERNO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOÃO PESSOA, P.B.
 
-LEI N12 124
+LEI Nº 124
 
-~ Restaura a antiga denomi- naç~o da cidade e municip~o de IBI~ PINOPOLIS.
+Restaura a antiga denomi-
 
-, "O Presidente da Assemb1eia faz saber que o Po - der Legislativo do Estado decreta e promulga a seguinte lei:" ,
+PaPosidade e municipio de TBIA
 
-Art. 1V - A Cidade e Municipio de Ibiapinopo1i s ~
+"O Presidente da Assembléia faz saber que o Po -
 
-passam a ter a antiga denominaçao de Soledade. ,
+der Legislativo do Estado decreta e promulga a seguinte le1:"
 
-Art. 2~ - A presente lei entrara em vigor a par- ~ , tir de 1~ de Janeiro de 1949, revogadas as disposiçoes em contrario.
+**Art. 1º** - A Cidade e Municipio de Ibiapinópol1 s
 
-PAÇO DA ASSEMBLÉIA LEGISLATIVA DO EST~DO DA PARA - ÍBA, EM 17 DE SETEMBRO DE 1948.
+passam a ter a antiga denominação de Soledade.
 
-, ASS. Flavio Ribeiro - Presidente A , Clovis Bezerra Cavalcanti - Pelo 1 12 Secretã rio. A ,
+**Art. 2º** - A presente lei entrará em vigor a par-
 
-Antonio Santiago - Pelo 2~ Secretario.
+tir de 18 de Janeiro de 1949, revogadas as disposições em contrário.
 
-VIS O Aux. Escr1 ~~10 "Classe D"
+PAÇO DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARA ÍBA, EM 17 DE SETEMBRO DE 1948.
 
-PUBLIC.'DO NO DltRIO 01l'ICUL DE 18 De rmTEMBRO DI 1948. SBCIm'URU lU .4SSBVadULEGISL4UV.\i 18 de setembro de 1948.
+ASS. Flávio Ribeiro - Presidente Clovis Bezerra Cavalcanti - Pêlo 1º Secretá rio.
 
-J.I Sec'!'edrlo
+Antonio Santiago - Pêlo 28 Secretário.
+
+VISTO
+
+Botelho Luna ulouin de sauda Bravan Aux. Escritório "Classe D" herp PUBLICADO NO DIÁRIO OFICIAL DE 18 DE SETEMBRO DE 1948- SECRETARIA DA ASSEMBLÉIA IEGISLATIVAZ 18 de setenbro de 1948.
+
+mI secretário

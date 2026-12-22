@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.961, de 21 de janeiro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9.961, DE 21 DE JANEIRO DE 2013. AUTORIA: DEPUTADO TRÓCOLLI JÚNIOR
 
 Assegura ao consumidor, DO âmbito do Estado da Paraiba, o direito de livre escolba da oficina em casos de cobertura dos danos em veículos por seguradora.

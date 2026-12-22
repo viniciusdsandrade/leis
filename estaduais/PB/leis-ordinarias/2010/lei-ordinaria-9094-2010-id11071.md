@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.094, de 07 de maio de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico,para os davidos fins, que esta
 
 LEI fOI publicada no DOE, Na". D."". ",J1~j7Q ?\_\_ .!2QJi.l . .\(,) I \_' IJ\ 0\ ...-r '-' {7I.. Ge\_r~ncla Executiva de Registro de Atos '"", L.~lslaçAo da Casa Civil do Governador e EST}\J)() DA PARAÍBA

@@ -13,52 +13,62 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.005, de 30 de dezembro de 1953
 
-GOV~RNO DA PARAfsA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 1. 00 5,:1. 30 de dezembro de 1953.
+LEI N. 1.005yde 30 de dezembro de 1953.
 
-Cria o munic;pio e a c2 mar~a de Coremas e da outras pro videncias.
+Cria o município e a co manda da Coremas e dá outras pro
 
-o Goverõõ<:ldor do Estado da Parafbaj Faço saber que o Poder Legislativo de creta e eu sanciono a se - guinte Leil
+O Governador do Estado da Paraíba;
 
-**Art. 10** - Fica criado o munic1pio e a COmarca de Coremas, com sede na atual Vila de igual nome, elevada ~ cat~ goria de cidade. , ,
+Faço saber que o Poder Legislativo decreta e eu sanciono a se - guinte Le1:
 
-**Art. 20** - O municipio de Coremas tera os liml tes do at~ distrito, de acôrdo com a Lei nO 318, de 7 de Janel ro de 1949.
+**Art. 1º** - Fica criado o município e a comarca
 
-**Art. 30** - Enquanto não -se verificarem as ele! - , çoes para Prefeito, Vice-Prefeito e Vereedores do municipio de Coremas, o Poder Executivo deste, sera exercido por um Prefeito A '
+de Coremas, com sede na atual vila de igual nome, elevada à cate goria de cidade.
 
-, - , nomeado pelo Governador do Sstado, que, alem das atribuiçoes pr2
+**Art. 2º** - O município de Coremas terá os 11m1
 
-prias do cargo, podera elaborar o Orçamento e expedir decretos - • leis "ad-referendum" da Camara Municipal.
+tes do atual distrito, de acôrdo com a Lei nº 318, de 7 de Janel ro de 1949.
 
-**Art. 40** - As eleições para constituiÇão doa poderes inerentes ao novo munic1pio, ~ealizar-se-ão em data de - signada pelo Tribunal Regional Eleitoral, na forma da le gislação em vigor.
+**Art. 3º** - Enquanto não se verificarem as ole1
 
-**Art. 50** - O munic1pio de Coremas constituir~, tamb~m, uma comarca de IA entrância, com todos os cargos indis -
+ções para Prefeito, Vice-Prefeito e Vereadores do município de Coremas, o Poder Executivo dêste, será exercido por um Prefeito nomeado pelo Governador do Estado, que, além das atribuições pró prias do cargo, poderá elaborar o Orçamento e expedir decretos - leis "ad-referendum" da Câmara Municipal.
 
-pensayeis ao funcionamento da Justiça, previstos em lei, cuja j~ risdi9ão respeitar~ os mesmos limites do referido munic1piO.
+**Art. 4º** - As eleições para constituição dos
 
-**Art. 60** - Fica criadO na comarca de Coremas , , , um Cartorio do Publico e Notas, Oficial do Registro de I movei s ,
+poderes inerentes ao novo município, realizar-se-ão em data de - signada pelo Tribunal Regional Eleitoral, na forma da legislação em vigor.
 
-Publicada no DIÁRIO OFICIAL de 3 do corrente • SECR,>TARIA DO ... --...--/
+**Art. 5º** - O município de Coremas constituirá,
 
-SECRETARIO ;
+também, uma comarca de 18 entrância, com todos os cargos 1nd1s - pensáveis ao funcionamento da Justiça, previstos em le1, cuja ju risdição respeitará os mesmos limites do referido município.
 
-/
+**Art. 6º** - Fica criado na comarca de Coremas
 
-Registro Facultativo de Titulos e Documentos, de Protestos de ~ tras e Escrivão do Civel, 6rfãos e seus anexos, do Crime e Exe - cuções Criminais. , ,
+um Cartório do Público e Notas, Oficial do Registro de Imóveis, Publicada no DIÁRIO OFICIAL de 3 do corrente.
 
-**Art. 70** - Pertencera a nova comarca o atual , , cartorio de Registro Civil de casamentos, Nascimentos e Obitos do extinto distrito de Coremas, respeitado os direitos do atual se~
+LL SECRETÁRIO
 
-ventuario.
+Registro Facultativo de Títulos e Documentos, de Protestos de Le tras e Escrivão do Cível, Órfãos e seus anexos, do crime e Exe - cuções Criminais.
 
-**Art. 80** - Fica extinto o Sub-Comissariado de Policia da vila de Coremas e criado o Comissariado de Policia com os respectivos suplentes, na forma da L~gislação vigente.
+**Art. 7º** - Pertencerá à nova comarca o atual
 
-**Art. 90** - Esta Lei entrara em vigor a partir de 4 de Abril de 1954, quando ter~ lugar a instalação do novo m~ nic1pio de Coremas, da Comarca, Comissariado e Cartórios.
+cartório de Registro Civil de Casamentos, Nascimentos e Óbitos do extinto distrito de Coremas, respeitado os direitos do atual ser ventuário.
 
-**Art. 10** - Para ocorrer com as despesa s da pr~
+**Art. 8º** - Fica extinto o Sub-Comissariado de
 
-sente Lei, fica o Poder Executivo autorizado a abrir o credito especial até a importância de ~ 200. 000, 0 0 (duzentos mil cruze i - ros). Pal~ci o do Govêrno do Estado da Paralba, em - João Pessoa, 30 de dezembro de 1953; 650 da Proclamaçao da Repu-
+Polícia da vila de Coremas e criado o Comissariado de Polícia com os respectivos suplentes, na forma da Legislação vigente.
 
-blica.
+**Art. 9º** - Esta Lei entrara em vigor a partir
 
-ct= 7
+de 4 de Abr1l de 1954, quando terá lugar a instalação do novo my nicípio de Coremas, da Comarca, Comissariado e Cartórios.
+
+**Art. 10** - Para ocorrer com as despesas da pre
+
+sente Lei, fica o Poder Executivo autorizado a abrir o credito especial até a Importância de ($ 200.000,00 (duzentos m1l cruzeiros). Palácio do Govêrno do Estado da Paraíba, em
+
+João Pessoa, 30 de dezembro de 1953; 65º da Proclamação da República.
+
+oão.
+
+Dias hacre fono

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.023, de 13 de junho de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~·Vt-1L1ttt U O NO tJIÁRIO OFICIAL l'l i: ~n .~ Df\ T.i\ t~.•' ' ' IS ' · ·· EL ...... ,- t::::&I.-- /tf · d r ' \° •• ;: :o Go v e r na dor~ ó
 
 ESTADO DA PARAlBA ASSEMBL.É lA LEGISLATIVA "Casa de Epitácio Pessoa

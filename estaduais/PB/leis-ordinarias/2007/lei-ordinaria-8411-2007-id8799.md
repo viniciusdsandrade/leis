@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.411, de 29 de novembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N" 8.411 , DE 29 DE NOVEMBRO DE 2007
 
 Autoriza a desapropriação do imóvel que especifica e adota outras providências.

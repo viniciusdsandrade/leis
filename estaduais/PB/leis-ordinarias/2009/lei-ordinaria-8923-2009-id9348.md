@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.923, de 13 de outubro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Ce:1ific::.l , para ('15 deVidos fim;" ,.,~,,- ....... ii..
 
 LEI tO! pubilcada no DOE, nesta Data 1!l22 . cJrr'-"'~12 -LB:

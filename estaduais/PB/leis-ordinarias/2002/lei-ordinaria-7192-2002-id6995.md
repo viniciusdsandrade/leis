@@ -13,22 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.192, de 12 de dezembro de 2002
 
-Publlcodo {)lárlo Ohelel DliSTA OATA .,\_ ../,}L.... ..flL. ~~;;R,v~ ºº ~oo• ESTADO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 7 .192 , DE 12 DE DEZEMBRO DE 2002
+Publicado Diário Oficial
 
-Denomina de ex-Prefeito Oscar Torreão, a Quadra Poliesportiva, e dá outras providências.
+DISTA DATA D1R103 GABINETE CIVIL DO GOVERNADOR
+
+ESTADO DA PARAÍBA
+
+LEI N.º 7.192 , DE 12 DE DEZEMBRO DE 2002
+
+Denomina de ex-Prefeito Oscar Torreão, a Quadra Poliesportiva, \_e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 1** o - Fica denominada de ex-Prefeito Oscar Torreão, a Quadra Poliesportiva, localizada no município de São José dos Cordeiros, neste Estado.
+**Art. 1°** - Fica denominada de ex-Prefeito Oscar Torreão, a Quadra Poliesportiva, localizada no município de São José dos Cordeiros, neste Estado.
 
 **Art. 2º** - Esta Lei entra em vigor na data da sua aplicação.
 
-**Art. 3º** - Revogam-se as disposições em contrário.
+**Art. 3°** - Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 12 de dezembro de 2002; 113º da Procl ação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 12 de dezembro de 2002; 113° da Proclamação da República.
 
-r<
+verblet:
+
+ROBERTO PAULINO
+
+GOVERNADOR

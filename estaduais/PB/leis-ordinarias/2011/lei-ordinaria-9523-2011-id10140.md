@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.523, de 24 de novembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certífi~o,.para os devidos fins, que esta
 
 LEI fOI pub!icada no DOE, Ne"., Data, ~\_2<LjL< <U-o 1.1 «~ Gerê;b:~' . 0,- .~- ~~ç:9C~ \_ .xecu IV:l dp. Heglstro o\; Atu!.ie Leglslaçao da Casa Civil <10 Governador

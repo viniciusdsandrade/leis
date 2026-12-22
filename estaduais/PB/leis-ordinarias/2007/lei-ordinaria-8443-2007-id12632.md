@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.443, de 28 de dezembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico. pêra 05 devidos fins. que estl!1 L E I fO I Pu~lic2:r~ no D O E • Nesf O" •• 2 ..",::j2..1..U2..0 "1 Ge'---:-~CL.\_ ... O,!.0 ~q • . rCI1Cla :-"eclltlva tle Registro de-: A!:-oi " Leglslaçao dJ Casa Civil dn r.nvo'~2liol. • ESTADO DA PARAIBA
 
 LEI N° 8.443 ,DE 28 DE DEZEMBRO DE 2007

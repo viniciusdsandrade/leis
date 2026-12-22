@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 96, de 03 de dezembro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N° 96 AUTORIA:PODER JUDICIÁRIO \* DE 03 DE DEZEMBRO DE 2010
 
 Dispõe sobre a Lei de Organização e Divisão Judiciária do Estado da ParaIba e dá outras providências.

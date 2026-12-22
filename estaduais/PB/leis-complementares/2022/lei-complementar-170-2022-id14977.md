@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 170, de 17 de fevereiro de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 C3et[;;cia [:\~~c'...ltivH d~1 i·~'.sq!st::J d~:; / . ~Gs e ESTADO DA PARAÍBA Lcais!ac5o cia Casa Civi l do Go1, ernadw 1
 
 LEI COMPLEMENTAR Nº , 1 Q DE -i + DE FEVEREIRO DE 2022. AUTORIA: MINISTÉRIO PÚBLICO DA PARAÍBA

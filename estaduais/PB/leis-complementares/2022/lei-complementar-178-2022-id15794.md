@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 178, de 20 de outubro de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 tertifico, para os devidos fins que esta
 
 LEI COMPLEMENTAR foi publicada no DOE Nesta Data JA /J..QJ ~ ~~~ 4 Gerência Executiva de Registro de Atods e ESTADO DA PARAÍBA LerJistacão da Casa Civil do Governa ti'

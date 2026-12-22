@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 60, de 18 de junho de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Cmiko, pan os devidos fins, que este DOCUMENTO fo i publiudo no DOE, N~;:~ Gerência Executin1 de Registro de Atos e ASSEMBLEIA l.,~b h1cão da C1tsa Ci,·il do Governador LEGISLATIVA DO ESTADO OA PARAISA
 
 CASA DE EPIT ÁCIO PESSOA GABINETE DA PRESIDÊNCIA

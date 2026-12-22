@@ -13,22 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.687, de 13 de novembro de 2008
 
-- . ;~;, • { '" .I (3ere:1Cia E~eculiv8 de Registro de .4to~ e 'Lc':!t~J!:t\~.r~Q ~!"'l Casír Ci,,;: t:u Go"'c:l"\~c~·."· ". '
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-ESTADO DA PARAíBA
+C. titico. para os devidos fins, que 9ria -9 foi puticada no DOE, neste Dare
 
-LEI N° 80687 , DI!-: 13 DE NOVEMIJ110 DE 2008
+Gerência Executiva de Registro de Atos e Legetação da Casa Civil do Governare
 
-Reconhece de Utilidade P,o.blica Es tadual li Instituição Atlvcntista Nordeste Bnlsilei.oa dc EducaçflO e Assist'ência Social nome de fantasia Ce nt.oo Advcntista de Desenvolvimento C OlllullitÍtrio - CADEC, localizada no município de .João Pessoa, neste r~ stadoo
+ESTADO DA PARAÍBA
 
-O GOVERNADOR 00 ESTADO DA PARAÍBA:
+LEI N° 8.687 , DE 13 DE NOVEMBRO DE 2008
 
-Faço sa ber que o Poder Legis lati vo dec reta e e u sa nc iono a seguinte Le i:
+Reconhece de Utilidade Pública Estadual a Instituição Adventista Nordeste Brasileira de Educação e Assistência Social nome de fantasia Centro Adventista de Desenvolvimento Comunitário - CADEC, localizada no município de João Pessoa, neste Estado.
 
-Ar!. I" Fica recon hecida el e Ut ilid ade Pú b li ca I:sladual a Instituição Advcntisla Nonleste Brasileira de Educação e Assistência Social nome de l':lnt as ia Ce ntro J\dventi sta el e Desenvo lviment o CO lllunitúrio - C/\DEC, loca li za da no municípi o de João Pessoa, ne sle Estadoo
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Art. 2u Lsta Lei enlra e ll1 vigor na elata ele sua publi cação.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARA í BA, ell1 Jo ão Pessoa, 13 ele n ove mhro de 200R: 120 0 da Proclamaçào ela Re públi ca.
+**Art. 1º** Fica reconhecida de Utilidade Pública Estadual a Instituição Adventista Nordeste Brasileira de Educação e Assistência Social nome de fantasia Centro Adventista de Desenvolvimento Comunitário - CADEC, localizada no município de João Pessoa, neste Estado.
 
-Governador
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 13 de novembro de 2008; 120° da Proclamação da República.
+
+CUl
+
+-CÁSSIO CUNHA LIMA Governador

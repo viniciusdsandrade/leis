@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 37, de 16 de janeiro de 2001
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N.º 37 , DE 16 DE JANEIRO DE 2001
 
 Altera dispositivos da Lei Complementar nº 25, de 27 de junho de 1996 (Lei de Organização Judiciãria do Estado), e dã outras providências.

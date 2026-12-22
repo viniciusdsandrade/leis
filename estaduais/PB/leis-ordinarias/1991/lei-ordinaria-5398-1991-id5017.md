@@ -14,47 +14,51 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.398, de 15 de maio de 1991
 
-GOVÊ RNO DA PARAIBA
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N. 0 5 .398 , de 15 de maio de 19 91
+GOVÊRNO DA PARAIBA
 
-Auto riza o Poder Exec utivo a proce - der a fusão de empre sas estat ais e a insti tuir empre sa públi ca, e dá outra s provi dênc ias.
+LEI N.0 5 .398 , de 15 de maio de 19 91
+
+Autoriza o Poder Executivo a proceder a fusão de empresas estatais e a instituir empresa pública, e dá outras providências.
 
 O GOVE RNAD OR DO ESTA DO DA PARA ÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 10** - Fica o Poder Execu tivo autor izado a proce - der a fusão das segui ntes empre sas estat ais:
+**Art. 10** - Fica o Poder Executivo autorizado a proceder a fusão das seguintes empresas estatais:
 
-I - CIDAGRO - Comp anhia Integ rada de Desen volvi mento Agro pecuá rio da Paraí ba, autor izada pela Lei no 3.664 , de 06 de setem bro de 1971;
+I - CIDAGRO - Companhia Integrada de Desenvolvimento Agropecuário da Paraíba, autorizada pela Lei no 3.664, de 06 de setembro de 1971;
 
-II - CEASA - Cent rais de Abas tecim ento S/A, autor iza- da pela Lei no 3.710 , de 26 de julho de 1973;
+II - CEASA - Centrais de Abastecimento S/A, autorizada pela Lei no 3.710, de 26 de julho de 1973;
 
-III - CIDHORT - Cidad es Hort igran jeira s, autor izada pe la Lei no 4.179 , de 29 de outub ro de 1980.
+III - CIDHORT - Cidades Hortigranjeiras, autorizada pe la Lei no 4.179, de 29 de outubro de 1980.
 
-**Art. 20** - Fica també m o Poder Execu tivo autor izado a insti tuir, vincu lada à Secre taria da Agric ultur a, Irrig ação e Abas- tecim ento, uma Empre sa Públi ca, sob a denom inação de Empre sa Parai - bana de Abas tecim ento e Servi ços Agríc olas - EMPASA, com perso nali- dade juríd ica de direi to priva do, patrim ônio própr io, auton omia admini strat iva e finan ceira .
+**Art. 20** - Fica também o Poder Executivo autorizado a instituir, vinculada à Secretaria da Agricultura, Irrig ação e Abastecim ento, uma Empre sa Públi ca, sob a denom inação de Empre sa Parai - bana de Abastecimento e Serviços Agrícolas - EMPASA, com personalidade juríd ica de direi to priva do, patrim ônio própr io, autonomia administrativa e financeira.
 
 /nvs
 
--2- á res ult ant e da fus ão Par ágr afo úni co - A Em pre sa ser os obs erv ado s des sa form a, tod os pre vis ta no art igo pre ced ent e, e. cri tér ios da leg isla ção per tin ent
+-2- á resultante da fusão Par ágr afo úni co - A Em pre sa ser os obs erv ado s des sa form a, tod os prevista no artigo precedente, e. critérios da legislação pertinent
 
-Ab aste cim ent o e Ser - Art . 3Q - A Em pre sa Par aib ana de e e for o na Ca pit al do Est ado , viç os Ag ríco las - EMPASA, com sed da qua lqu er loc alid ade do Est ado pod e cri ar núc leo s téc nic os em Par aíb a.
+Abastecimento e Ser- Art . 3Q - A Em pre sa Par aib ana de e e foro na Capital do Estado, viç os Ag ríco las - EMPASA, com sed da qualquer localidade do Estado pode criar núcleos técnicos em Paraíba.
 
-etiv o bás ico pro gra - Art . 4Q - A Em pre sa ter á com o obj de líti ca glo bal de aba ste cim ent o ma r, exe cut ar e fis cal iza r a po ao des env olv ime nto das ati vid a- gên ero s alim ent ício s, com vis tas de ope rar na me lho ria da inf ra- des de pro duç ão e con sum o, além com pet ind o-lh e tam bém : est rut ura da pro duç ão agr íco la,
+etivo básico progra- Art . 4Q - A Em pre sa ter á com o obj de lítica global de abastecimento mar, executar e fiscalizar a po ao desenvolvimento das atividagêneros alimentícios, com vistas de operar na melhoria da infrades de produção e consumo, além competindo-lhe também: estrutura da produção agrícola,
 
-ofe rta de ho rti- I con trib uir par a reg ula riz açã o da - gra nje iro s; I I - ofe rta r os pro dut os da ces ta bás ica às pop ula çõe s de bai xa ren da; zaç ão dos pri nci pai s
+oferta de horti- I con trib uir par a reg ula riz açã o da - granjeiros;
 
-III - atu ar na áre a de com erc iali abi liz açã o dos pro dut os agr íco las , vis and o a est es; pre ços e dos est oqu es reg ula dor iza ção agr íco la, ob jet i-
+II - ofertar os produtos da cesta básica às populações de baixa renda; zação dos principais
 
-IV - pre sta r ser viç os de me can a pro duç ão agr íco van do apo iar e est imu lar a peq uen la; enh aria rur al, com
+III - atuar na área de comerciali abilização dos produtos agrícolas, visando a est es; preços e dos estoques regulador ização agrícola, objeti-
 
-V - exe cut ar as ativ ida des de eng rut ura das pro pri e- vis tas a for tal ece r a inf ra- est os efe ito s da s~ dad es par a me lho r con viv ênc ia com ca; taç ão e adm inis traç ão
+IV - prestar serviços de mecan a produção agríco vando apoiar e estimular a pequen la; enharia rural, com V - executar as atividades de eng rutura das proprievistas a fortalecer a infra-est os efeitos da s~ dades para melhor convivência com ca; taç ão e adm inis traç ão
 
-VI - rea liz ar ser viç os de imp lan de pro jet os de irri gaç ão; ida des de pis cic ult ura
+VI - realizar serviços de implan de projetos de irrigação; idades de piscicultura
 
-VII - pro mo ver a exp ans ão das ativ púb lico s e pri va- ext ens iva e int ens iva em açu des dos ; eam ent o rur al em peq uen as VII I - exe cut ar ser viç os de san com uni dad es; erc iali zaç ão de sem en-
+VII - promover a expansão das ativ públicos e privaextensiva e intensiva em açudes dos; eamento rural em pequenas
 
-IX - inc ent iva r a pro duç ão e com o Est ado aut osu - tes sel eci ona das , vis and o tor nar fic ien te; ão ani ma l uti liz and o-
+VIII - executar serviços de san comunidades; ercialização de semen-
 
-X - fab ric ar e com erc iali zar raç se as sob ras de sem ent es e grã os.
+IX - incentivar a produção e com o Estado autosutes selecionadas, visando tornar ficiente; ão animal utilizando-
+
+X - fabricar e comercializar raç se as sobras de sementes e grãos.
 
 -3-
 
@@ -78,39 +82,39 @@ Art. 9Q - O capital inicial da empresa será representado pela incorporação do
 
 -4-
 
-I - partic ipaçã o de outras Pesso as Jurídi cas de Direi - to Públic o e de entida des da Admin istraçã o Indire - ta do Estad o, da União e dos Munic ípios, asseg ura- da, sempr e, a partic ipaçã o major itária do Estad o;
+I - participação de outras Pessoas Jurídicas de Direito Público e de entidades da Administração Indireta do Estado, da União e dos Municípios, assegurada, sempre, a participação majoritária do Estado;
 
-II - incorp oração de lucros e reserv as e de outro s recursos que o Estado destin ar para esse fim.
+II - incorporação de lucros e reservas e de outros recursos que o Estado destinar para esse fim.
 
 **Art. 11** - Const ituirã o recurs os da empre sa:
 
-I - as transf erênc ias consig nadas nos orçam entos anuais e pluria nuais do Estado ;
+I - as transferências consignadas nos orçamentos anuais e plurianuais do Estado;
 
-II - os recurs os prove niente s de convê nios, contr atos ou ajuste s de presta ção de serviç os;
+II - os recurs os prove niente s de convê nios, contr atos ou ajustes de prestação de serviços;
 
-III - os crédit os aberto s em seu favor;
+III - os créditos abertos em seu favor;
 
-IV - os recurs os de capit al, inclus ive os result antes de conve rsão em espéc ie de bens e direit os;
+IV - os recurs os de capit al, inclus ive os result antes de conversão em espécie de bens e direitos;
 
-V - a renda dos bens patrim oniais ;
+V - a renda dos bens patrimoniais;
 
-VI - os recurs os de operaç ões de crédi to; VII doaçõ es e legado s; VIII receit as opera ciona is; IX recurs os decor rentes de lei espec ífica;
+VI - os recursos de operações de crédito; VII doações e legados; VIII receit as opera ciona is; IX recurs os decor rentes de lei espec ífica;
 
-X - recurs os prove niente s de fundos existe ntes ou a serem criado s, destin ados a promo ver a come rciali - zaçao de produ tos e o aumen to da produ ção e produ - tivida de agríco la;
+X - recursos provenientes de fundos existentes ou a serem criados, destinados a promover a comercializaçao de produ tos e o aumen to da produ ção e produ - tivida de agríco la;
 
-XI - outras recei tas.
+XI - outras receitas.
 
 **Art. 12** - V E T A D O.
 
-**Art. 13** - o Regime Jurídi co do Pesso al contra tado pela- la empre sa será o da Conso lidaçã o das Leis do Traba lho e legis ção federa l pertin ente.
+**Art. 13** - o Regime Jurídico do Pessoal contratado pelala empre sa será o da Conso lidaçã o das Leis do Traba lho e legis ção federal pertinente.
 
-**Art. 14** - A presta ção de Conta s da Admin istraçã o da e Empre sa será subme tida ao Secre tário da Agric ultura , Irriga ção docu- Abast ecime nto que, com o seu pronun ciame nto e a respe ctiva s pre- menta ção, envia rá ao Tribu nal de Conta s do Estad o, nos prazo vistos em lei.
+**Art. 14** - A prestação de Contas da Administração da e Empre sa será subme tida ao Secre tário da Agric ultura , Irriga ção docu- Abastecimento que, com o seu pronunciamento e a respectiva s prementação, enviará ao Tribunal de Contas do Estado, nos prazo vistos em lei.
 
 -5-
 
-**Art. 15** - A Empresa Paraibana de Abastecim ento e Serviços Agricolas - EMPASA-PB, terá o seu Estatuto expedido no prazo de 60 (sessenta) dias, contados da publicaçã o dessa Lei.
+**Art. 15** - A Empresa Paraibana de Abastecimento e Serviços Agricolas - EMPASA-PB, terá o seu Estatuto expedido no prazo de 60 (sessenta) dias, contados da publicação dessa Lei.
 
-**Art. 16** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposiçõ es em contrário .
+**Art. 16** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 15 de maio de 1991; 1030 da
 
@@ -124,7 +128,7 @@ No exercício da faculdade que me confere o art. 86, inciso V, da Constituição
 
 A negativa de sanção recai sobre o art. 12, alterado em decorrência de emenda aprovada pelo Poder Legislativo, estabelecendo que
 
-" . . . sejam respeitados os seus direitos e situaçÕes funcionais dos cargos originários e estabilidade de um ano."
+"... sejam respeitados os seus direitos e situaçÕes funcionais dos cargos originários e estabilidade de um ano."
 
 A disposição legal vetada pretende, na parte em que foi alterada, que a nova empresa respeite os direitos e situações funcionais dos empregados das três empresas a serem extintas.
 
@@ -132,7 +136,7 @@ No que diz respeito aos direitos trabalhistas desses empregados, a ressalva é i
 
 "Art. 228 - A fusão é a operação pela qual se unem duas ou mais sociedades para formar socie• dade nova, que lhes sucederá em todos os direitos e obrigações.
 
-Em verdade, já está na lei que entre as obriga- çoes a serem assumidas pela EMPASA, estão incluídas as de n reza trabalhista.
+Em verdade, já está na lei que entre as obrigaçoes a serem assumidas pela EMPASA, estão incluídas as de n reza trabalhista.
 
 /nvs
 
@@ -154,12 +158,12 @@ Por outro lado, nao se pode considerar precedentes os acordos decorrentes de dis
 
 -3-
 
-ESTADO DA PARAIBA GABINET E DO GOVERNA DOR
+ESTADO DA PARAIBA GABINETE DO GOVERNADOR
 
-não, do institut o da estabili dade. Neste caso, a obrigaçã o de- riva de um contrato (acordo salaria l), e não, da lei. Ademais , a empresa , ao garanti r o emprego , age soberana mente, no exercíc io de sua capacida de jurídica , podendo , se quiser, assumir tais o- brigaçõ es.
+não, do instituto da estabilidade. Neste caso, a obrigação deriva de um contrato (acordo salarial), e não, da lei. Ademais, a empresa, ao garantir o emprego, age soberanamente, no exercício de sua capacidade jurídica, podendo, se quiser, assumir tais obrigações.
 
-Nestas condiçõ es, nego sanção ao art. 12, do Pr~ jeto de Lei no 15/91, por conside rá-lo contrár io ao interess e público e inconst ituciona l e o faço com suporte no art. 65,§ 10, da Constitu ição Estadua l.
+Nestas condiçõ es, nego sanção ao art. 12, do Pr~ jeto de Lei no 15/91, por conside rá-lo contrár io ao interess e público e inconstitucional e o faço com suporte no art. 65,§ 10, da Constituição Estadual.
 
-Encamin he-se à Assembl éia Legisla tiva, para os fins constitu cionais previsto s.
+Encaminhe-se à Assembléia Legislativa, para os fins constitucionais previstos.
 
 GOVERNADOR

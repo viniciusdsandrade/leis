@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.712, de 08 de janeiro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 li GOVEI<NO DA PARAÍBA
 
 LEI N. 0 5. 712 , de os de janeiro de 1993

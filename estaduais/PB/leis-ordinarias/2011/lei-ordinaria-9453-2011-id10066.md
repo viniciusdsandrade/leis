@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.453, de 05 de outubro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que os ta
 
 LEI foi publicada no DOE, Ne.t~, Do'? ,~' ~P\_Li?<?/1 , (, .- r -:-::t:.:t'~C:,::·:-:; c, c-;-~.cll.-.....\_,,\_" Gerência Exocutiva da Registro {li! Atos (~ Legislação da Caaa Civil do GO'iernador

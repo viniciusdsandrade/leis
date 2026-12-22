@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.207, de 24 de abril de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Ccrt.i ft-.;o, para os devidos fins, que este .-t·, LEI foi pu~brda no DOE, nesta Data 4·':.::::. ·~t~ ~f~\z,f.~.~ c26c±- '!J:f:l-; : : 3J :;p ~ cn r ~'ff..J:~ t Gvrência Executiva de ~egistrode Atos e ~~:-tt~ ·•·· Leçtslação da Casa Clv1l do Governador ESTAOO DA PARAiBA ASSEMBLÉIA LEGlSLATIVA "Casa de Epi!ácio Pessoa'"
 
 LEI No 8 . 207 DE 24 DE ABRIL DE 2007

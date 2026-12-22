@@ -13,22 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.274, de 27 de dezembro de 2002
 
-PUBLICADO DIARIO OFICIAL DESTA DATA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-em, ,).;/," L? 1 o.;t- ESTADO DA PARAÍBA REPllBIJcADO DIÁRIO OFICIAL N\;\_@jr"·ºDAJA!u , DE 27 DE DEZEMBRO DE 2002 Em, Jff I ,(L1QJ:
+PUBLICADO DIÁRIO OFICIAL DESTA DATA em 2710102
 
-~ Concede Titulo de Cidadão paraibano ao Senhor Ministro Hamílton Carvalhido, e dá outras providências.
+ESTADO DA PARAÍBA
 
-O GOVERNADOR DO ESTADO DA PARAIBA:
+REPUBLICADO DIÁRIO OFICIAL NESTA DATPera , DE 27 DE DEZEMBRO DE 2002 Em 29 1 2107
+
+Concede Título de Cidadão paraibano ao Senhor Ministro Hamilton Carvalhido, e dá outras providências.
+
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 1º** • Fica concedido o Titulo de Cidadão Paraibano ao Senhor Ministro Hamflton Carvalhido.
+**Art. 1º** - Fica concedido o Titulo de Cidadão Paraibano ao Senhor Ministro Hamilton Carvalhido.
 
-**Art. 2°** • Esta Lei entrará em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
 
-**Art. 3º** • Revogam~se as disposições em contrário.
+**Art. 3°** - Revogam-se as disposições em contrário.
 
-PALACIO DO GOVERNO DO ESTADO DA PARAISA, em João Pessoa, 27 de dezembro de 2002; 113º da Pro mação da República. ~-
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de dezembro de 2002; 113° da Proclamação da República.
 
-==~·~íl'~--~-;~(f' . LIN .. ' /tt'•'' GOVERNJ!IDOR ! PUBLICADA NO D.O.E DE 27.12.02 REPUBLICADA POR INCORREÇÃO NO NÚMERO.
+ROBERTO PAULINO
+
+GOVERNADOR
+
+PUBLICADA NO D.O.E DE 27.12.02 REPUBLICADA POR INCORREÇÃO NO NÚMERO.

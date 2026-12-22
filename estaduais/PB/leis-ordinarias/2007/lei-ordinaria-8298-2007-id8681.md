@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.298, de 16 de agosto de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Cortlflco, para os devidos fins, que esta
 
 LEI foi pUbl~da no DOE, nesta Data lIi{;e \_ 2: ~~, 9 P> Aº'r Gerência Executiva de Registro de Atos o lCÇjls!:>çâo da Caso Civil do Govemodor

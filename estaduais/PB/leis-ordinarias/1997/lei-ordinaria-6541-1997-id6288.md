@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.541, de 09 de outubro de 1997
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 • ESTA.ao •A PABA.iBA
 
 LEI N.0 6.541 , DE 09 DE OUTUBRO DE 1997

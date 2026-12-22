@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.657, de 21 de dezembro de 1961
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVI!tRNO DA PARAIBA
 
 LEI N. 2.657,dz 21 de dezembro de 19 61

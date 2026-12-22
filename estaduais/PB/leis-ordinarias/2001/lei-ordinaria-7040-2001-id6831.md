@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.040, de 26 de dezembro de 2001
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N.0 7. 040 , DE 26 DE DEZEMBRO DE 2001
 
 Autoriza com visas ao disposto no § 2°, do

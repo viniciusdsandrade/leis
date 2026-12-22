@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.228, de 21 de setembro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN" 9.228 ,DE 21 DE AUTORIA: DEPUTADO RODRIGO SOARES '\* Dispõe sobre a criação do Relatório Anual Socioeconômico da População Negra do Estado da Paraíba, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:

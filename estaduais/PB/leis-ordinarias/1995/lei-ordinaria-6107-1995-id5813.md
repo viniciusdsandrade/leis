@@ -13,20 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.107, de 12 de setembro de 1995
 
-\* EST ADO DA PAR AÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEIN °6.10 7 , de 12 de setem bro de 1995
+LEI N° 6.107 , de 12 de setembro de 1995
 
-Reconhece de Utilidade Pública o NÚCLEO ESPÍR ITA EUNICE WEAVER, e dá outras provid ências.
+Reconhece de Utilidade Pública ( NÚCLEO ESPÍRITA FUNICE WEAVER, e dá outras providências.
 
-O GOVE RNAD OR DO ESTADO DA PARA ÍBA:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica reconhecida de Utilidade Pública o NÚCLEO x, neste Estado. ESPÍRITA EUNICE WEAVER, com sede e foro no município de Bayeu
+**Art. 1°** - Fica reconhecida de Utilidade Pública o NÚCLEO ESPÍRITA EUNICE WEAVER, com sede e foro no município de Bayeux, neste Estado.
 
-**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2°** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 3º** - Revogam-se as disposições em contrário.
+**Art. 3°** - Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVE RNO DO ESTADO DA PARAÍBA, em JoãoPessoa, 12 de setem bro de1995; 107"daProclamaçãodaRepública.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 12 de setembro de 1995; 107° da Proclamação da República.
+
+Publicado vário Oficie
+
+DLSA DITA "m, 13.\_ 09 95
+
+Gabbelo Cial! do Governera.
+
+Jyoky

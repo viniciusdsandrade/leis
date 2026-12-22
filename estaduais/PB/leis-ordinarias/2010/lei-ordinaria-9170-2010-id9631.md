@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.170, de 29 de junho de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para OS devidos fins, f" . -:!r:tt L
 
 -:....J.'-""-I.I""-=::.:.,"'~í P\ .s.: ç[ \_', Gerónci:~ Exect'tivd C;f;i fk'lli·;tm (1~; ,i.", "~o, f I. (''1'.<;I;)1;,!)':; d~l C<.iS8 CI';!' dD ;.:,")\J8r;',a'.Í')'

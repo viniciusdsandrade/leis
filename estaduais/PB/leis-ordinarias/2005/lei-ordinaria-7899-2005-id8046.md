@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.899, de 20 de dezembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIARIO OFICIAL NESTA DATA J.. EM:u.oZ... L ...í.?...1...0 S\_\_
 
 Casa Civil do Governador

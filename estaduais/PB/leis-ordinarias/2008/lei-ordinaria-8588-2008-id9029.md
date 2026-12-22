@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.588, de 25 de junho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI No 8.588 ,DE 25 DE JUNHO DE 2008
 
 Concede o Título de Cidadão Paraibano ao Artista José Domingos de Moraes - Dominguinhos.

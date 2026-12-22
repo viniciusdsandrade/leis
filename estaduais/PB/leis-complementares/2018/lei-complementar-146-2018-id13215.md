@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 146, de 02 de janeiro de 2018
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 "" ,'"o It'".... ra o:, Jt;;V iJOi 1Ins ,~ue ; i - .~ . J ., . ..
 
 LFI COMPLEMENTAR foi publrtoda n: ,

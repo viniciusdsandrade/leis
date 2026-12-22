@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.908, de 14 de julho de 1977
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Gova.RNO DA PARA.ISA
 
 , de 14 de de 19 77

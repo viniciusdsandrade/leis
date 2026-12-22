@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.940, de 30 de outubro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 . , ",,,"ifico ,ma os dev>cIOS ti",. ,,,,cC' """ l.EI fOi pub ir..:ads no DOE. nesta DH!;:l
 
 ."L ,', ( ~- /

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.078, de 18 de abril de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ...®. .. . . ' • ' ESTADO DA PARAÍBA
 
 LEI N. 0 7.078 I DE 18 DE ABRIL DE 2002

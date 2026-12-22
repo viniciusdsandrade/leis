@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.867, de 22 de novembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PliBLICAOO NO DIAr~IO OFICIAL NESTA DATA .f:f.. Qs:-\_\_ EM:...... ~~../ ....... ..1 \_\_\_\_ Casa C1vd do Gove~ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA "Casa de Epitácio Pessoa"
 
 LEI Nº 7.867 DE 22 DE NOVEMBRO DE 2005

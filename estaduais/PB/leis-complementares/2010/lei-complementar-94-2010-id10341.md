@@ -13,4 +13,56 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 94, de 13 de maio de 2010
 
-Certifico . para os clevidos fins , que est? LE f C OMP LEMENl~ foi publicada nr DOE, .tle~. [)c:~a~ u!Lij\_L{Q /{{)\_\_~ V..sú1~ I • -- (' ~a...~9..U-tl llUft~~l~d;:.\_,\_,9,..\_..\_\_...,,,Klft:,\_W- Gerência Executiva de Rea1stro de Atos E' Leoislacão ·- . dô Casa Ci vil do Governado 1
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
+LEI COMPLEMENTAR N° 94, DE 13 DE MAIO DE 2010.
+
+AUTORIA: PODER EXECUTIVO
+
+Altera dispositivos que menciona a Lei Complementar n° 85, de 12 de agosto de 2008 e da outras providências.
+
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA
+
+Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3º c/c o § 7° do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
+
+**Art. 1º** Os incisos VII, VIII e IX, do artigo 251 da Lei Complementar n° 85, de 12 de agosto de 2008, passam a vigorar com a seguinte redação :
+
+"Art. 251.
+
+VII - Técnico em Perícia: formação de nível superior;
+
+VIII - Papiloscopista: formação de nível superior;
+
+IX - Necrotomista: formação de nível superior;"
+
+**Art. 2°** O $ 4° do Art. 252 da Lei Complementar n° 85 de 12 de agosto de 2008, passa a vigorar com a seguinte redação:
+
+"Art. 252. (...)
+
+Certifico, para os devidos fins, que esta
+
+LEI COMPLEMENTAR foi publicada ne DOE, nesta Daja 14 1 05 40
+
+Vera rúcia 5á Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
+
+**§ 4°.** O interstício mínimo de permanência em cada classe é de 2 (dois) anos.
+
+**Art. 3°** O § 1° e "caput" do Art. 254 da Lei Complementar n° 85, de 12 de agosto de 2008 passam a vigorar com a seguinte redação:
+
+" Art. 254. Para concorrer à promoção, será exigido que o policial civil respeite, no mínimo, o interstício de 2 (dois)anos, na classe em que estiver classificado, ou no caso da primeira promoção, que tenha cumprido o período de estágio probatório.
+
+**§ 1°** Será considerada como data inicial para a apuração do interstício a da publicação da promoção anterior ou a data de sua entrada em exercício no cargo efetivo."
+
+**Art. 4º** O Parágrafo único do art. 269 da Lei Complementar n° 85 de 12 agosto de 2008, passa a vigorar com a seguinte redação:
+
+"Paragráfo Único - A remuneração do Agente de telecomunicações Policial corresponderá à mesma atribuída à categoria de apoio técnico, respeitadas as classes em que se encontrem na data da publicação desta Lei Complementar, bem como todas as prerrogativas atinentes ao cargo, com direito à promoção mediante os mesmos critérios estabelecidos para a categoria de apoio técnico"
+
+**Art. 5°** Esta Lei Complementar entra em vigor na data de sua publicação.
+
+**Art. 6°** Revogam-se as disposições em contrário.
+
+Paço da Assembléia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa". , João Pessoas 13 de maio de 2010.
+
+RICARDO MARCELO
+
+Presidente

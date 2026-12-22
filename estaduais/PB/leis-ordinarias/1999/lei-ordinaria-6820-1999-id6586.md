@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.820, de 16 de dezembro de 1999
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N.º 6. 820 \* ESTA.DO DA. PARAÍBA.
 
 , DE 16 DE DEZEMBRO DE 1999

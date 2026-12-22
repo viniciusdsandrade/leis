@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.914, de 06 de julho de 2000
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N. 0 6.914 , DE 06 DE JU1,..HO DE 2000
 
 Dispõe sobre a estrutura organizacional da Central de Transplante de Órgãos do Estado da Paraíba; cria cargos de provimento em com1ssao, e dá outras providências.

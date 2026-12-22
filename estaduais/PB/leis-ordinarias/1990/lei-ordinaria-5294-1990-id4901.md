@@ -13,26 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.294, de 17 de julho de 1990
 
-GOVÊ RNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5. 294 , de 17 de julho de 19 90
+LEI N.° 5.294 , de 17 de julho de 1990
 
-Recon hece de Utilid ade Públic a a"So- ciedad e Benef icente do Bairro São Se bastiã o "Tava res - Pb. - SEBAS .
+Reconhece de Utilidade Pública a"sociedade Beneficente do Bairro são se bastião "Tavares - Pb. - SEBAS.
 
-O GOVE RNAD OR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica reconh ecida de Utilid ade Públic a a "So ciedad e Benef icente do Bairro São Sebas tião" Tavare s-PB.S EBAS.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a "SO ciedade Beneficente Bairro São Sebastião" Tavares-PB.SEBAS.
 
-Art. 2Q - Revog am-se as dispo sições em contr ário.
+**Art. 2º** - Revogam-se as disposições em contrário.
 
-Art. 3Q - Esta Lei entrar á em vigor na data da sua publicaç ão.
+**Art. 3º** - Esta Lei entrará em vigor na data da sua publicação.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de julho de 1990; 102Q da Procla mação da Repúb lica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de julho de 1990; 1028 da Proclamação da República.
 
-Ç'.........------ 'L 't- TARct sro DE MIRANDA BURITY GOVERNADOR
+{m124
 
-Artur Gonça lves Ribeir o Secre tário da Justiç a
+TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
-/nvs
+Artur Gonçalves Ribeiro Secretário da Justiça
 
-PUBLICADO NO D. OF ICIAL f'" 'T ,\ D \T A lm \_ /f / .. qt\_\_\_\_ j 19\_1!!\_ Q, \lll N': T \_ · ; \ ·[\_ :10 GO VERNADOR
+/nvs PUBLICADO NO D. OFICIAL
+
+DESTA DATA Era 18. 07 / 1990 GABINETE: : i! L DO GOVERNADOR
+
+\*-=

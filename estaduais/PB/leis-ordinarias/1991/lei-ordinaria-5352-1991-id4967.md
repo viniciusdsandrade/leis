@@ -13,44 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.352, de 15 de janeiro de 1991
 
-GOVÊR NO DA PARAIBA
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N. 0 5.352 , de 15 de janeiro de 1991
+GOVÊRNO DA PARAIBA
 
-Cria o Gabine te do Vice-G overnad or do Estado e dá outras provid ências .
+LEI N.0 5.352 , de 15 de janeiro de 1991
 
-O GOVER NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu
+Cria o Gabinete do Vice-Governador do Estado e dá outras providências.
+
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu
 
 sanciono a seguinte Lei:
 
-**Art. 12** - Fica criado na estrutu ra da Admin istraçã o Direta do Poder Execut ivo, o Gabine te Civil do Vice-G overnad or do
+**Art. 12** - Fica criado na estrutura da Administração Direta do Poder Executivo, o Gabinete Civil do Vice-Governador do
 
-Estado .
+Estado.
 
-**Art. 22** - t criado no Quadro Perman ente do Serviç o Civil da Admin istração Direta do Poder Execut ivo, o cargo de Chefe de Gabine te do Vice-G overna dor, de provim ento em Comiss ão, Símbol o SE-2.
+**Art. 22** - t criado no Quadro Permanente do Serviço Civil da Administração Direta do Poder Executivo, o cargo de Chefe de Gabinete do Vice-Governador, de provimento em Comissão, Símbolo SE-2.
 
-**Art. 32** - A compet ência e atribui ções do Gabine te Civil do Vice-G overnad or do Estado , serão definid as em Decret o do
+**Art. 32** - A competência e atribuições do Gabinete Civil do Vice-Governador do Estado, serão definidas em Decreto do
 
-Poder Execut ivo.
+Poder Executivo.
 
-**Art. 42** - Para atende r às despes as decorr entes da
+**Art. 42** - Para atender às despesas decorrentes da
 
-aplicaç ão desta Lei, fica o Poder Execut ivo autoriz ado a abrir, no corren te exercí cio, crédito especi al até a import ância de Cr$
+aplicação desta Lei, fica o Poder Executivo autorizado a abrir, no corren te exercí cio, crédito especi al até a import ância de Cr$
 
-15.000 .000,00 (quinze milhõe s de cruzei ros).
+15.000.000,00 (quinze milhões de cruzeiros).
 
-**Art. 52** - Revoga das às dispos ições em contrá rio, es ta Lei entra em vigor na data de sua publica ção.
+**Art. 52** - Revogadas às disposições em contrário, es ta Lei entra em vigor na data de sua publicação.
 
-/nvs
+/nvs r•JILICAOO NO D. OFICIAL DL,"l . f', " ra\_}\_f\_/ ti/
 
-r • JILICAOO NO D. OFICIAL DL,"l . f', " ra\_}\_f\_/ ti/
+-2-
 
--2 -
+em ESTADO DA PARA!BA, PALÂCIO DO GOVERNO DO de 1991; 103Q da Proclamação oa, 15 de janeiro João Pess da República.
 
-em ESTADO DA PARA!BA, PALÂCIO DO GOVERNO DO de 19 91 ; 10 3Q da Pr oc lam aç ão oa , 15 de ja ne iro Jo ão Pe ss da Re pú bl ica .
+; -------Jlr'1 RANDA BURITY TARC!SIO DE MI GOVERNADOR
 
-; ----- -- J lr '1 RANDA BURITY TA RC !SI O DE MI GOVERNADOR
+Ú·/~~~ lm eid a Anton~~caflos Esco rel Secretário Chefe do
 
-Ú·/~~~ lm eid a Anton~~caflos Es co re l Se cr et ár io Ch efe do
-
-Jo va ni Pa ul o Ne to str aç ão Se cr et ár io da Ad mi ni
+Jovani Paulo Neto stração Secretário da Admini

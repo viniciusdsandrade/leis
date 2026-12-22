@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.527, de 24 de novembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos trns, que esta
 
 LEI foi pub!ic3dCl no DOE, N.,ta D"ta,.";~J~L!. \_\_ L~Q1.1 I,' ',~ .- i /"'"'''' "",.~ ;:G::Ce,,,,.bl?cé'iãE~Cü'\;~ã"de k"gi;~eAtó~ Legislação da Casa Civil do Governador

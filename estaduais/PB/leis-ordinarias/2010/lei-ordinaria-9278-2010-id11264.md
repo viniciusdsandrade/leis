@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.278, de 17 de dezembro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Institui o Dill Estadual da Pessoa com Deficiência
 
 o GOVERNADOR DO ESTADO DA PARAíBA: Faço saber que o Poder Legislntivo decreta e eu sanciono a seguinte Lci:

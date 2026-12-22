@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.922, de 08 de novembro de 2000
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N.º 6. 922 \* ESTADO DA PARAÍBA
 
 DE 08 DE NOVEMBRO DE 2000

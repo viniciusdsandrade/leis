@@ -13,22 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.944, de 27 de dezembro de 2012
 
-r::~ : ·~:-:t·:'. f!:'l r :l C~ ;.!e'Ji:ks ;;":~J q;l': .; : ~ " " . .-:, ' , : '. ~ ' ~ '; -; ~) ( : ,- "~'"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-- · .~. . d ' [ .': /,;!.J.(;I,C!L:(. ·· . ;;., '7~: !:.~ k~,~~ôiri ,é·;-~, ,,1:: c:' ::': Ci"n! ~ .:; i.~0\: .~; ! , -:r: ':·r
+Ce: fien, para es devidos fins, que car
+
+27:12/2012 i70. Матія CL. 11 Ora: Civil do Geremer
 
 ESTADO DA PARAÍBA
 
-LEI N° 9 . 9 '1'1 , DE 27 DE DEZEMBRO DE 2012 AUTORIA: DEPUTADO RANIERY PAULlNO
+LEI N° 9.944 ,DE 27 DE DEZEMBRO DE 2012
 
-Inclui no Calendário Turístico do Estado da Paraíba a Festa de São Sebastião, d() Município de Pilõezinhos.
+AUTORIA: DEPUTADO RANIERY PAULINO
 
-o GOVERNADOR DO ESTADO DA PARAÍBA : Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+Inclui no Calendário Turístico do Estado da Paraíba a Festa de São Sebastião, do Município de Pilõezinhos.
 
-Art. 1" Fica instituído no Calendário Turís tico do Estado da Paraíba a Festa de São Sehastião do Município de Pilõezinhos, que se realiza, anualmente, no dia L1 de janeiro.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-**Art. 2°** Esta Lei entra em vigo r na data de sua publicação.
+Faço saber que o Poder Legislativo decreta e eu
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 2 7 de deze mbro , de 201 2', 1240 da Proclamação da Re( p~lica. } ./ \ i I
+sanciono a seguinte Lei:
 
-\ 1.- ~.5l/.\_) ~:i. kl\_ -~ '. ' /j RICARDO VIEIRA COUTINHO Governador
+**Art. 1º** Fica instituído no Calendário Turístico do
+
+Estado da Paraíba a Festa de São Sebastião do Município de Pilõezinhos, que se realiza, anualmente, no dia 11 de janeiro.
+
+**Art. 2°** Esta Lei entra em vigor na data de sua
+
+publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA
+
+PARAÍBA, em João Pessoa, 27 de dezembro , de 2012; 124° da Proclamação da República.
+
+....
+
+RICARDO VIEIRA COUTINHO
+
+Governador

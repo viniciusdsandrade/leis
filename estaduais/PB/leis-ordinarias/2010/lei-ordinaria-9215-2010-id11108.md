@@ -13,22 +13,38 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.215, de 31 de agosto de 2010
 
-Certifico. paF8 05 del/irJos Ens, q1..:0 ~·':.01.t;
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi publi 'ucla no DOE, nestR Duli! .J2',' ,~' r- i &i '" -' .:r.<;2L\_--. G·9rén~a Ex.ecutiva dE! Rcgisl~~) l~l~ J\~.; -.; E ESTADO DA PARAÍBA Lc9,si3Çi\O cI~ Cas~, Civil de> GO'/IOrnadr.' ASSEMBLÉIA'LEGISLATIVA Casa de Epitácio Pessoa
+Certifico, para os devidos fins, que este \_El foi publicada no DOE, nesta Dat 241609/201 Lerarecia se Gerência Executiva de Registro de Alas e
 
-LEI NU 9.215, DE 31 DE AGOSTO DE 2010. AUTORIA : DEPUTADO DINALDO WANDERLEY
+ESTADO DA PARAÍBA Legislação da Casa Civil do Governado
 
-Assegura aos servidores públicos da Administração Pública Estadual Direta e Indireta que passaram à inatividade por problemas de saúde o fornecimento de cesta de medicamentos para a manutenção do trulamellto de saúde, e dá providência~ co rrela tus.
+ASSEMBLÉIA LEGISLATIVA
 
-O 1'1lliSlDENTE nA ASSEMBLtIA LEGISLATIVA DO ESTADO D!\ PARAÍBA Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3° c/c. o § 7° do art. 65, da Constituição Estadual, Promulgo a seguinte Lei: Art. lU Está Lei assegura aos funcionários públicos da Administraç,ão Pública Direta e Indireta do Estado da Paraíba, que passaram à inatividade por problemas de saúde o fornecimento de cesta de medicamentos, compatível e necessária para a manutenção d;J U'atamcnto mt:dico-clínico.
+Casa de Epitácio Pessoa
 
-At't. 2° Para os efeitos da presente Lei, o fOl11ccimento de cesta de medicamentos, ficará a cargo da Secretaria dc Estado da Saúde da Paraíba,
+LEINº 9.215, DE 31 DE AGOSTO DE 2010.
 
-**Art. 3°** A conce,ssão do direito previsto no a rt igo 1°, desta Lei, estarn cOI1l! icionada à apresentação de competente receita médi ca prescrita por proJjssional ela área da saúde credenciado da rede pública de saúde do Estado da Paraíba.
+AUTORIA: DEPUTADO DINALDO WANDERLEY
 
-Ar!'. 4° As despesas decorrentes da aplicaçflO desta Lei correrão à conta c1e dotações próprias, consignadas no orçamento vigente.
+Assegura aos servidores públicos da Administração Pública Estadual Direta e Indireta que passaram à inatividade por problemas de saúde o fornecimento de cesta de medicamentos para a manutenção do tratamento de saúde, e dá providências correlatas.
 
-**Art. 5°** Esta Lei enlra em vigor na data de sua publicação.
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA
 
-Paço da Assembléia Legislativa do Estado da Paraíba, "Casa de Epi I:ício Pessua" , João Pessoa, 3 1 ( .;.osto de 2010,
+Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3° c/a o § 7º do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
+
+**Art. 1°** Esta Lei assegura aos funcionários públicos da Administração Pública Direta e Indireta do Estado da Paraíba, que passaram à inatividade por problemas de saúde o fornecimento de cesta de medicamentos, compatível e necessária para a manutenção do tratamento médico-clínico.
+
+**Art. 2º** Para os efeitos da presente Lei, o fornecimento de cesta de medicamentos, ficará a cargo da Secretaria de Estado da Saúde da Paraíba.
+
+**Art. 3º** A concessão do direito previsto no artigo 1°, desta Lei, estará condicionada à apresentação de competente receita médica prescrita por profissional da área da saúde credenciado da rede pública de saúde do Estado da Paraíba.
+
+**Art. 4º** As despesas decorrentes da aplicação desta Lei correrão à conta de dotações próprias, consignadas no orçamento vigente.
+
+**Art. 5°** Esta Lei entra em vigor na data de sua publicação.
+
+Paço da Assembléia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pessoa, 31 de agosto de 2010.
+
+поросилии
+
+Presidente

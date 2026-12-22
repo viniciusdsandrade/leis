@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.571, de 10 de junho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certi fico. para os devidos fins, ~e ~stt. L f: fc1 i i~ ~". i bl 'c?.:.da no DOE nesta Oi~D .À.. / -~ \ . ,,.- r - ·-- ....&ti. . - Ct\ ~~~ ..- -. C::e• ,~nc'.1<1 F~ 1.1.~cutiva ele Registro de Jl,tci:.; e L1'<::sl0ç!~o da Casa C:1vii do Governa<;o•
 
 LEI Nº a.s11 , DE lo DE JUNHO DE 2008

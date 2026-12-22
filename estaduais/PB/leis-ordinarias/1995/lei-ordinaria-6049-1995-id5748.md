@@ -13,11 +13,13 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.049, de 10 de maio de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 à ~ GOVÊRNO DA PARAIBA
 
 LEI N.º 6.049 , de 10 de maio de 19 95
 
-Reconhece de Utilidade Pública o INSTITUTO TEREZINHA ALMEIDA, e dá outras providências .
+Reconhece de Utilidade Pública o INSTITUTO TEREZINHA ALMEIDA, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -29,4 +31,4 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa 10 de maio de 1995; 1070 da Proclamação da República.
 
-P ub li ca do D iá ri o O fi ic ia l Em, AA~1TA OS 1 ,~Có\_ ~~~ GabiD.ete Cí vH do Go ve m ad o1
+Publicado Diári o Ofiicial Em, AA~1TAOS 1 ,~Có\_~~~ GabiD.ete CívH do Govemado1

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.509, de 16 de dezembro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 pfjjjtftAOO DIÁRIO OF!C!Ai N-ESTA DATA
 
 Hc' • ESTADO DA PARAÍBA ~m R tos. o,),~iN~!VIL OOGOIJERNAOOR

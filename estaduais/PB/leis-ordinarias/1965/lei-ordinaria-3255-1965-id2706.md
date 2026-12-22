@@ -13,52 +13,54 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.255, de 13 de janeiro de 1965
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOV~RNO DA PARAIBA
 
 LEI N : 3.255 ,de 13 de janeiro de 19 65
 
-Cria o municfplo de Cal das Bran dão e dá outra s providên -=- cias.
+Cria o municfplo de Cal das Brandão e dá outras providên -=- cias.
 
 o GOVERNADOR DO ESTADO DA PARAIBA, Faço saber que o Pod9r Legislativo decreta e eu sanciono a seguinte Lei :
 
 **Art. 19** - É criado o munlc{pio de Calda.a Brandão. tendo
 
-por sede a atual vila do mesmo nome, que fica elevada. à categoria de cidade .
+por sede a atual vila do mesmo nome, que fica elevada. à categoria de cidade.
 
 **Parágrafo único** - O munlc{pio ora criado terá os mellmos
 
-limites do a tual Distrito de igual nome .
+limites do atual Distrito de igual nome.
 
-**Art. 29** - As eleições para Prefeito, Vice -Prefeito e V e -
+**Art. 29** - As eleições para Prefeito, Vice -Prefeito e Ve -
 
-readores realizar -se -ão em data fixada p elo Tribunal Regional Eleitoral.
+readores realizar -se -ão em data fixada pelo Tribunal Regional Eleitoral.
 
-Parágrafo úni c o - Será de sete (7) o número de Verea do -
+**Parágrafo único** - Será de sete (7) o número de Verea do -
 
 res do munic{plo.
 
 **Art. 39** - A inatalaçlio do novo munic{pio da.r -se -á com
 
-a posse dos eleitos, Pr efeito, Vice-Prefeito e Vereadores, na forma da Lei
+a posse dos eleitos, Prefeito, Vice-Prefeito e Vereadores, na forma da Lei
 
 em vigor.
 
 **Art. 49** - Para fazer face às despesas com a execuça.o da
 
-presente Lei, fica o Poder Exec uti vo aut oriza do a abrir o crédito es pecial de
+presente Lei, fica o Poder Executivo autorizado a abrir o crédito especial de
 
-Cr$ 500.000 (quinhentos mil c ruz ei ros ).
+Cr$ 500.000 (quinhentos mil cruzeiros ).
 
-PUBLICADO NO D. cr~ ....... DESTA D!~T :, Em/- y 1. \_\_ / .; ....1: ) 6? ) ' .
+PUBLICADO NO D. cr~ ....... DESTA D!~T:, E m/-y1.\_\_/ .;....1:) 6? ) ' .
 
 ~\_' \_ ".' L~' \_ \_ ••• " • •,
 
 - 2
 
-**Art. 59** - Esta Lei entra r á em vigo r na data de sua publ~
+**Art. 59** - Esta Lei entrar á em vigor na data de sua publ~
 
-cação. revogadas as disposições em contrári o .
+cação. revogadas as disposições em contrário.
 
-Palácio do Govêrno do E s tado da para.iha, em João Pe ssoa,
+Palácio do Govêrno do E s tado da para.iha, em João Pessoa,
 
 13 de janeiro de 1965.; ano 719 da Proclamação

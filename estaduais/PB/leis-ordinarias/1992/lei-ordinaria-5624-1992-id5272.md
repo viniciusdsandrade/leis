@@ -13,94 +13,104 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.624, de 06 de julho de 1992
 
-GOVÊR NO DA PARAIB A
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5.624 , de 06 de julho de 19 92
+LEI N.° 5.624 , de 06 de julho de 1992
 
-Dispõe sobre a criação da FUNDAÇÃO DE APOIO A PESQUIS A DO ESTADO DA PARAlB A- FAPESQ e dá outras provid ências .
+Dispõe sobre a criação da FUNDAÇÃO DE APOIO A PESQUISA DO ESTADO DA PARAÍBAFAPESO e dá outras providências.
 
-O GOVER NADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica criada a Fundaç ão de Apoio à Pesqui sa do Estado da Paraíb a - FAPESQ , de acordo com o dispos to no art. 79 das Dispos ições Transi tórias da Consti tuição Estadu al promul gada a 05 de outubro de 1989.
+**Art. 1º** - Fica criada a Fundação de Apoio à Pesquisa do Estado da Paraíba - FAPESO, de acordo com o disposto no art. 79 das Disposições Transitórias da Constituição Estadual promulgada a 05 de outubro de 1989.
 
-Parágr afo Onico - A FAPESQ será órgão de direito Público, admini strativ amente , vincula do à Secret aria da Indúst ria, Comércio , Turism o, Ciênci a e Tecnol ogia, com sede e foro na cidade de Campin a Grande - Pb., com prazo de duração indeter minado .
+Parágrafo Único - A FAPESO será órgão de direito Público, administrativamente, vinculado à Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia, com sede e foro na cidade de Campina Grande - Pb., com prazo de duração indeterminado.
 
-Art. 2Q - O objetiv o da FAPESQ , será o de foment ar e coorde nar a pesqui sa cientí fica e tecnoló gica, de conform idade com as determ inações do Conselh o Estadu al de Ciênci a e Tecnol ogia, Orgão Colegia do Superi or do Sistem a Estadu al da Ciênci a e Tecnol ogia, ao qual fica subord inada.
+**Art. 2º** - O objetivo da FAPESO, será o de fomentar e coordenar a pesquisa científica e tecnológica, de conformidade com as determinações do Conselho Estadual de Ciência e Tecnologia, Orgão Colegiado Superior do Sistema Estadual da Ciência e Tecnologia, ao qual fica subordinada.
 
-Art. JQ - Para a consec ução dos seus objetiv os, a FAPESQ seguirá diretri zes, critéri os, mecanis mos e proced imento s definidos no Plano Estadu al de Ciênci a e Tecnol ogia, aprovad o pelo Con selho Estadu al de Ciênci a e Tecnol ogia e sancion ado pelo do Estado .
+**Art. 3º** - Para a consecução dos seus objetivos, FAPESO seguirá diretrizes, critérios, mecanismos e procedimentos definidos no Plano Estadual de Ciência e Tecnologia, aprovado pelo Con selho Estadual de Ciência e Tecnologia e sancionado pelo GOT arnador do Estado.
 
-CAE/nv s
-
--.ICA00 N O D. OFIC DEST;. 1a\_!!\_i~ D Ar - p\_\_/ IAL
+CAE/ nvs RELICADO NO D. OFICIAL 1a 07. DESTA DET -11992 BENETE CIVIL DO GOVERNAL Youpr
 
 -2-
 
-Art. 4Q - Os instr umen tos de fome nto imple ment ados pela FAPESQ serão de natu reza exclu sivam ente insti tucio nal não podendo bene ficia r dire ta e indiv idua lmen te pesso as físic as e empr e- sas isola das.
+**Art. 4º** - Os instrumentos de fomento implementados pela FAPESO serão de natureza exclusivamente institucional não podendo beneficiar direta e individualmente pessoas físicas e empresas isoladas.
 
-Art. SQ - A FAPESQ, subo rdina da ao Cons elho Esta - dual de Ciên cia e Tecn olog ia, será orga nizad a de acord o com a seguin te estru tura :
+**Art. 5º** - A FAPESO, subordinada ao Conselho dual de Ciência e Tecnologia, será organizada de acordo com a guinte estrutura:
 
-a) Asse ssori a Técn ico-C ientí fica;
+a) Assessoria Técnico-Científica;
 
-b) Cons elho Fisc al;
+b) Conselho Fiscal;
 
-c) Dire toria Exec utiva ;
+c) Diretoria Executiva;
 
-d) Dire toria de Adm inist ração e Fina nças .
+d) Diretoria de Administração e Finanças.
 
-Art. 6Q - O Dire tor Exec utivo será esco lhido e no- mead o pelo Gove rnado r, ouvid o o Cons elho Esta dual de Ciên cia e Tecnolo gia.
+**Art. 6º** - O Diretor Executivo será escolhido e nomeado pelo Governador, ouvido o Conselho Estadual de Ciência e Tecnologia.
 
-Art. 7Q - O Dire tor de Adm inistr ação e Fina nças se rã nome ado pelo Gove rnado r por indic ação do Dire tor Exec utivo .
+**Art. 7º** - O Diretor de Administração e Finanças se rá nomeado pelo Governador por indicação do Diretor Executivo.
 
-Art. 8Q - A Asse ssori a Técn ico-C ienti fica cont ará com oito memb ros a sabe r:
+**Art. 8º** - A Assessoria Técnico-Científica contará com oito membros a saber:
 
-a) o Pres iden te;
+a) o Presidente;
 
-b) um repre senta nte do Cons elho Esta dual de Ciên - cia e Tecn olog ia (CEC T);
+b) um representante do Conselho Estadual de Ciên-
 
-c) cinco memb ros da comu nidad e técn ico- cien tífic a, esco lhido s para repr esen tar cada uma das segui~ tes área s do conh ecim ento: Enge nhar ias;C iênci as da Saúd e; Ciên cias Agrá rias; Ciên cias Exat as e da Natu reza; Huma nidad e e Ciên cias Soci ais;
+cia e Tecnologia (CECT);
 
-d) o Dire tor de Adm inist ração e Fina nças .
+c) cinco membros da comunidade técnico-científica,
 
-§lQ - O Pres iden te da Asse ssori a Técn ico-C ienti fi co sera o Dire tor Exec utivo da FAPESQ.
+escolhidos para representar cada uma das seguin tes áreas do conhecimento: Engenharias;Ciências da Saúde; Ciências Agrárias; Ciências Exatas e da Natureza; Humanidade e Ciências Sociais;
 
-§ 2Q - Os repre senta ntes da comu nidad e técn ico- ci- entí fica serao esco lhido s pelo Cons elho Esta dual de Ciên cia e Tecnolo gia, segun do crité rios estab eleci dos nos Esta tutos da FAPESQ.
+a) o Diretor de Administração e Finanças.
 
-Art. 9Q - o Cons elho Fisc al será comp osto por 3 (três ) memb ros efeti vos e igua l núme ro de supl ente s, esco l 'dos e nome ados pelo Gove rnado r do Estad o.
+**§ 19** - O Presidente da Assessoria Técnico-Científico será o Diretor Executivo da FAPESQ.
 
--3-
+**§ 29** - Os representantes da comunidade técnico-científica serão escolhidos pelo Conselho Estadual de Ciência e Tecnologia, segundo critérios estabelecidos nos Estatutos da FAPESO.
 
-**Art. 10** - A Assessoria Técnico-Científica poderá organizar Câmaras Técnicas ad-hoc presididas pelos Assessores repr~ sentantes da comunidade técnico-científica .
+**Art. 9º** - O Conselho Fiscal será composto por 3 (três) membros efetivos e igual número de suplentes, escolhidos e nomeados pelo Governador do Estado.
+
+- 3-
+
+**Art. 10** - A Assessoria Técnico-Científica poderá organizar Câmaras Técnicas ad-hoc presididas pelos Assessores repre sentantes da comunidade técnico-científica.
 
 **Art. 11** - Constituirão recursos da FAPESQ:
 
-a) a parcela mínima de 20% (vinte por cento) do or çamento anual do Fundo Estadual de Ciência e Tecnologia - FECT, repassado em duodécimos mensais, durante o exercício;
+a) a parcela mínima de 208 (vinte por cento) do or
 
-b) recursos adicionais do Fundo Estadual de Ciência e Tecnologia - FECT, mediante aprovação de seus programas pelo Conselho Estadual de Ciência e Tecnologia, em competição com as propostas das demais instituições pertencentes ao Sis tema de Ciência e Tecnologia do Estado;
+çamento anual do Fundo Estadual de Ciência Tecnologia - FECT, repassado em duodécimos mensais, durante o exercício;
 
-e) rendas provenientes de parcelas sobre direitos de propriedade, decorrentes de pesquisas realizadas com seu apoio;
+b) recursos adicionais do Fundo Estadual de Ciên-
 
-d) doações e contribuições de pessoas físicas ou jurídicas, de direito público ou privado;
+cia e Tecnologia - FECT, mediante aprovação de seus programas pelo Conselho Estadual de Ciência e Tecnologia, em competição com as propostas das demais instituições pertencentes ao sis tema de Ciência e Tecnologia do Estado;
 
-e) legados e subvenções;
+c) rendas provenientes de parcelas sobre direitos
+
+de propriedade, decorrentes de pesquisas realizadas com seu apoio;
+
+a) doações e contribuições de pessoas físicas ou
+
+jurídicas, de direito público ou privado;
+
+el legados e subvenções;
 
 f) saldos de exercícios anteriores;
 
-g) rendas de seu patrimõnio.
+9) rendas de seu patrimônio.
 
-**Parágrafo único** - A Fundação poderá aplicar recursos na formação de um patrimônio rentável.
+Parágrafo Único - A Fundação poderá aplicar recursos na formação de um patrimônio rentável.
 
-**Art. 12** - As despesas com atividades administrativas, bem como salários e honorários, inclusive despesas de instalação da FAPESQ, não poderão ultrapassar 3% (três por cento), do seu orçamento anual.
+**Art. 12** - As despesas com atividades administrativas, bem como salários e honorários, inclusive despesas de instalação da FAPESO, não poderão ultrapassar 38 (três por cento), do seu orçamento anual.
 
-**Parágrafo único** - Os membros da Assessoria Técnico-Científica não perceberão remuneração.
+Parágrafo Único - Os membros da Assessoria Técnico-Científica não perceberão remuneração.
 
-**Art. 13** - O Conselho Estadual de Ciência e Tecnologia - CECT disporá sobre o Estatuto da FAPESQ a ser sane nado p~ lo Governador do Estado.
+**Art. 13** - O Conselho Estadual de Ciência e Tecnologia - CECI disporá sobre Estatuto 1o Governador do Estado.
 
 -4-
 
-**Art. 14** - A presen te Lei entrará em vigor na data de sua publica ção.
+**Art. 14** - A presente lei entrará em vigor na data de sua publicação.
 
-**Art. 15** - Ficam revoga das as dispos ições em contrário .
+AIt. 15 - Ficam revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa , 06 de julho de 1992; 1040 da Proclam ação da Repúbl ica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em • João Pessoa, 06 de julho de 1992; 104º da Proclamação da República.
 
-N\* NADOR
+GOVERNADOR

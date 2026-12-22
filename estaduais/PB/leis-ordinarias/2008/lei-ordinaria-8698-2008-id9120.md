@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.698, de 27 de novembro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 c ..n.o, ICO l>ai d t.ss d(:Vioos rths C:UP esta
 
 '3erência Exe:etJ!JVa Je Registro de At - L"<ftslação da Casa Ci•11l do Govema~~re

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 38, de 14 de março de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR Nº 038/2002, DE 14 DE MARÇO DE 2002
 
 Altera artigos da Lei Complementar n. 0 25, de 27 de junho de 1996, cria cargos e dá outras providências.

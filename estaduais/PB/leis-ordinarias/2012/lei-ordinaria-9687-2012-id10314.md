@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.687, de 24 de abril de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os ~evidos lins, ~e(~~ta.
 
 LEI foi publlca~a. no, :( , ') ,~ , (,.1 e ,{ ,- Nesta~"""- --~ (~dâ'Weg~r~Jê'Aiõs"o . GerêncIa Ex&Cut C' 11 do GOl/ernado r ESTADO DA PARAIBA Leg;slação da Casa IV ASSEMBLÉIA LEGISLATIVA Casa de Epltacio Pessoa

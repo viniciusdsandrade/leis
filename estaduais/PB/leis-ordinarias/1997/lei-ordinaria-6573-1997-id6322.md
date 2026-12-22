@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.573, de 18 de dezembro de 1997
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N. 0 6. 5 7 3 \* ESTADO DA PA.KA.ÍBA.
 
 , DE 18 DE DEZEMBRO DE 1997

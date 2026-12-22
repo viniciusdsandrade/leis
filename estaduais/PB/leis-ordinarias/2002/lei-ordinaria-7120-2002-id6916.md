@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.120, de 28 de junho de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI Nº7. 120 , 2 B, DE JUNHO DE 2002
 
 Dá nova redação à Lei nº 7.032, de 29 de novembro de 2001.

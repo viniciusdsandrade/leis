@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.842, de 29 de dezembro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI No. 5.842 29 de Dezeml:Jro de 1993. EStima a Receita e fixa a Despesa do Estado para o exercício financeiro de 1994
 
 1- Despesa por Categoria Econômica

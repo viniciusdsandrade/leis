@@ -13,32 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.273, de 31 de maio de 1990
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N!! 5.273 DE 31 DE MAIO DE 1990.
 
-Concede isenção do Imposto sobre Circulaçã o de Mercadori as e Serviços - ICMS - na aquisição d~
+Concede isenção do Imposto sobre Circulação de Mercadorias e Serviços - ICMS - na aquisição d~
 
 autom~veis e dá outras providên-
 
 cias.
 
-Faço saber que o Poder Legislativ o decreta e eu promulgo, nos termos do Art. 65 parágrafo 72 da Constitui ção Estadual, a seguinte Lei: Art. l!! - Ficam isentos do Imposto sobre Circulaçã o de Mercador• as e Serviços - ICMS - os autom~veis de passageir os de at~ 100 HP de potência bruta (SAE), quando adquirido por:
+Faço saber que o Poder Legislativo decreta e eu promulgo, nos termos do Art. 65 parágrafo 72 da Constituição Estadual, a seguinte Lei: Art. l!! - Ficam isentos do Imposto sobre Circulação de Mercador•as e Serviços - ICMS - os autom~veis de passageiros de at~ 100 HP de potência bruta (SAE), quando adquirido por:
 
-I - Motorista s profissio nais que, na data da public~ ção desta LE~ exerçam, comprovad amente, em veículo de sua propried~ de, a atividade de condutor autônomo de passageir os, na condição de titular de autorizaç ão do poder cencedent e, e desde que destinem o autom~vel à utilizaçã o nessa atividade ,na categoria de aluguel (taxi);
+I - Motoristas profissionais que, na data da public~ ção desta LE~ exerçam, comprovadamente, em veículo de sua propried~ de, a atividade de condutor autônomo de passageiros, na condição de titular de autorização do poder cencedente, e desde que destinem o autom~vel à utilizaçã o nessa atividade ,na categoria de aluguel (taxi);
 
-II - Motorista s profissio nais autônomos titulares de permissão ou cencessão para exploraçã o do serviço de transport e individual de passageir os ( Taxi), impedidos de continuar exercendo essa atividade em virtude de destruiçã o completa, furto ou roubo do do veículo;
+II - Motoristas profissionais autônomos titulares de permissão ou cencessão para exploração do serviço de transporte individual de passageiros ( Taxi), impedidos de continuar exercendo essa atividade em virtude de destruição completa, furto ou roubo do do veículo;
 
-III - Cooperati vas de trabalho que sejam permissio - nárias ou concessio nárias de transport es p~blicos de passageir os, , na categoria de aluguel (Taxi ), e desde que se destinem tais veiculos à autorizaç ão nessa atividade .
+III - Cooperativas de trabalho que sejam permissionárias ou concessionárias de transportes p~blicos de passageiros, , na categoria de aluguel (Taxi ), e desde que se destinem tais veiculos à autorização nessa atividade.
 
-JIF.JCA I/. ) ;). OFICIAL DF::.: .).,TA 1-\_t?r r ,(/b\_ \_\_\_ j 19"'° QAJIINJ'.'i . ADOR
+JIF.JCAI/. ) ;). OFICIAL DF::.: .).,TA 1-\_t?r r ,(/b\_ \_\_\_j 19"'° QAJIINJ'.'i . ADOR
 
 t•l11Jo Ja '/Jtr•lb11 Assembldia eeg1slalioa Casa de .fp;/dcio Pessoa
 
-**Art. 22** - A isenç ão de que trata o artig o anter ior e exten siva aos moto ristas profission ais de trans porte s indiv iduai s de passa geiro s (Taxi ) que, na data da publi cação desta lei, exerç am comp rovad amen te, ativi dade em veicu lo de terce iros, desde que a aquis ição se desti ne ~quela final idade e que o inter essad o obten ha a autor izaçã o do poder conce dente .
+**Art. 22** - A isenção de que trata o artigo anterior e extensiva aos motoristas profissionais de transporte s individuais de passageiros (Taxi) que, na data da publicação desta lei, exerçam comprovadamente, atividade em veiculo de terceiros, desde que a aquisição se destine ~quela finalidade e que o inter essado obtenha a autorização do poder concedente.
 
-**Art. 32** - Ficam igual ment e isent os do ICMS, os veicu los autom otore s que se desti narem ao uso exclu sivo de parap légic os ou de pesso as porta doras de defei tos fÍsic os que as impo ssibi litem r de utili zar os veicu los comu ns, desde que tenha m renda mens al nao - supe rior ao valor de três mil BÔnus do Tesou ro Nacio nal = BTN - ou suced âneo.
+**Art. 32** - Ficam igualmente isentos do ICMS, os veicu los automotores que se destinarem ao uso exclusivo de paraplégicos ou de pessoas portadoras de defeitos fÍsicos que as impossibilitem r de utili zar os veicu los comu ns, desde que tenha m renda mens al nao - superior ao valor de três mil BÔnus do Tesouro Nacio nal = BTN - ou sucedâneo.
 
-**Art. 42** - O Secr etári o das Finan ças baixa rá as ins - truçÕ es nece ssári as ao cump rimen to desta Lei até trint a dias de sua publi cação ,
+**Art. 42** - O Secretário das Finanças baixará as ins - truçÕes necessárias ao cumprimento desta Lei até trint a dias de sua publicação,
 
-**Art. 52** - Esta, lei entra em vigor na data de sua pu blica ção revog ando as dispo siçõe s em contr ário.
+**Art. 52** - Esta, lei entra em vigor na data de sua pu blicação revogando as disposições em contrário.
 
-Paço da Assem bléia Legi slativ a do Estad o da Paraí ba, em João Pesso a, 31 de maio de 1990.
+Paço da Assembléia Legislativa do Estado da Paraíba, em João Pessoa, 31 de maio de 1990.

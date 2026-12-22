@@ -13,40 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.284, de 09 de julho de 1990
 
-GOVÊRNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5.284 , de 09 de julho de 19 90
+LEI N.° 5.284 , de 09 de julho de 1990
 
-Fixa novos valores para os níveis iniciais de venciment o das Categoria s Funcionais do Grupo Ocupacion al Ciência, Pesquisa e Tecnologi a - CIPES - 1100, e dá outras providênc ias.
+Fixa novos valores para os níveis iniciais de vencimento das Categorias Funcionais do Grupo Ocupacional Ciência, Pesquisa e Tecnologia - CIPES - 1100, e dá outras providências.
 
-O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Os valores dos níveis iniciais de venciment o das Categoria s Funcionai s do Grupo Ocupacion al Ciência, Pesquisa e Tecnologia -CIPES-11 00, do Serviço Civil da Administr ação Direta do Poder Executivo , passam a ser os constante s do Anexo único a esta Lei.
+**Art. 1º** - Os valores dos níveis iniciais de vencimento das Categorias Funcionais do Grupo Ocupacional Ciência, Pesquisa Tecnologia-CIPES-1100, do Serviço Civil da Administração Direta do Poder Executivo, passam a ser os constantes do Anexo Único a esta Lei.
 
-**Art. 29** - V E T A D O.
+**Art. 2º** - VE TA DO.
 
-**Art. 39** - Esta Lei entra em vigor na data de sua publicação com efeitos financeiro s a partir de 19 de junho de 1990, ?ara o disposto no Art. 19.
+**Art. 3º** - Esta Lei entra em vigor na data de sua publicação com efeitos financeiros a partir de 18 de junho de 1990, para o disposto no Art. 18.
 
-**Art. 49** - Revogam-s e as disposiçõ es em contrário .
+**Art. 4º** - Revogam-se as disposições em contrário.
 
-PALÂCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 09 de julho de 1990; 1 029 da Proclamaç ão da República .
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 09 de julho de 1990; 1028 da Proclamação da República.
 
-- BURITY
+TARCISIO DE MIBANDA BURITY GOVERNADOR
+
+Jovani secretário da Administração
 
 /nvs
 
-) D . e·: lCL'>.L ' \ lJ.(\"1:';:\.
+IN DATA 07 1 9
 
-b a \_ /! 'J -~t:\_; 1 9~
+Em / GABINETE CIVIL DO GOVERNADOR
 
-ANEXO ÚNICO DA LEI N9 5.284, de 09 de julho de 1990 TABELA ÚNICA
+ANEXO ÚNICO DA LEI N$ 5.284, de 09 de julho de 1990 TABELA UNICA
 
-SERVIÇO CIVIL DA ADMINISTRAÇÃO DIRETA AO PODER EXECUTIVO
+SERVIÇO CIVIL DA ADMINISTRAÇÃO DIRETA AO PODER EXECUTIVO GRUPO OCUPACIONAL: CIÊNCIA, PESQUISA E TECNOLOGIA CÓDIGO: CIPES-1100
 
-GRUPO OCUPACIONAL: CIENCIA, PESQUISA E TECNOLOGIA
-
-CÓDIGO; CIPES-1100
-
-CÓDIGO CLASSES NÍVEL INICIAL DE VENCIMENTO Cr$
-
-CIPES-1101 A 16.395,50 CIPES-1102 B 20.494,38 CIPES-1103 c 25·.617 ,96 CIPES-1104 D 32.022,46 E 40.028,08
+| CÓDIGO |  | CLASSES NÍVEL INICIAL DE VENCIMENTO Cr$ |
+|---|---|---|
+| CIPES-1101 | A | 16.395,50 |
+| CIPES-1102 | B | 20.494,38 |
+| CIPES-1103 | C | 25:617,96 |
+| CIPES-1104 | D | 32.022,46 |
+|  | E | 40.028,08 |

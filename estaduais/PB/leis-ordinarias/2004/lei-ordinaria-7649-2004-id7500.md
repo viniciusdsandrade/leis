@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.649, de 26 de agosto de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PliBLICADO NO DIARIO OFICIAL NESTA DATA Em, t2.f 1.\_L 1QÍ:\_. GABINETE CML DO GOVERNADOR
 
 ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio P<.-ssoa

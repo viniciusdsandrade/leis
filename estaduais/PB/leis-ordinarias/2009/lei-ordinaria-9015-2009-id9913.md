@@ -13,28 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.015, de 30 de dezembro de 2009
 
-ESTADO DA PARAíBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEIN.O 'J.(n~J DE,:3O DE nEZI':MBiW DE >"í"9
+31222
+
+ESTADO DA PARAÍBA
+
+LEIN° 9.015 DE, 30 DE DEZEMBRO DE 20409
 
 AUTORIA: DEPUTADO AGUINALDO RIBEIRO
 
-Fica obrigada a inclusão de telefone e endereço do PROCQN nas notas fiscais de venda ao consumidor emitidas pelos estabelecimentos comerciais do Estado.
+Fica obrigada a inclusão de telefone e endereço do PROCON nas notas fiscais de venda ao consumidor emitidas pelos estabelecimentos comerciais doestado pelos estabelecimentos
 
-O GOVERNADOR DO ESTADO DA PARAíBA:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-Art. 1~ Fica obrigada a inclusão de telefone e endereço do PROC0N na nota ficai de venda ao consumidor emitidas pelos estabelecimentos r:omerc~aiS scdiôdos ou que efetuem vendas no Estado da Paraíba
+**Art. 1°** Fica obrigada a inclusão de telefone e endereço do PROCON na nota fical de venda ao consumidor emitidas pelos estabelecimentos comerciais sediados ou que efetuem vendas no Estado da Paraíba.
 
-Parágrafo Único - Os estabelecimentos a que se refere o "capuf deste artigo terão o prazo de 02 (dois) anos para se adequarem a esta LeI
+Parágrafo Único - Os estabelecimentos a que se refore o "caput deste artigo terão o prazo de 02 (dois) anos para se adequarem a esta Ler
 
-**Art. 2°** O Poder Executivo regulamentará esta Lei no prazo de OG (Selsl meses, estabelecendo as sanções legais pelo descumprimento.
+**Art. 2º** O Poder Executivo regulamentará esta Lei no prazo de 06 (seis) meses, estabelecendo as sanções legais pelo descumprimento.
 
-**Art.3** Q Esta Lei entra em vigor na data de sua plIblicaçao
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAíBA, em Jcão Pessoa, de de 2009,121 0 da Proclamaç~\_~,,~a RepubllcJ
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. em João Pessoa. 30 de de 2009. 121° da Proclamação da Republica
 
-/) a/. ~·m ,lc7.cmb,·o ")
+dezembro
 
-.JOSí(~tG~IlANU;/ Governador de Estado
+Governador de Estado

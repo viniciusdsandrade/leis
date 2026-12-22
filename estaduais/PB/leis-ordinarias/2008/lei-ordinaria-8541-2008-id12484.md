@@ -13,20 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.541, de 20 de maio de 2008
 
-ESTADO DA P ARAí.BA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N° B. 54l ,DE 20 DE MAIO DE 2008
+Certifico, para os devidos fins, que esta
 
-Recon hece de Utilidade Pública Estadual a Fundação J1JLU - Júniol' e Lucianll, localizada na cidade de São José da Lagoa Tapada, neste Estado e dá outras providências.
+LEI foi publicada no DOE, neste Data 21105 Lira sísia sá Gerência Execuliva de Registro de Atos e Legislação da Casa Civil do Goverador
 
-o GOVERNADOR DO ESTADO DA PARAÍBA : Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+ESTADO DA PARAÍBA
 
-Art. l° Fica reconhecida de Utilidade P ública Estadual a Fundação JULU - Jú nior e Luciana, pessoa juríd ica de dire ito privado, de natureza ti lantróp ica sem f"tns lucrativos, localizada na cidade de São José da Lagoa Tapada, neste Estado .
+LEI N° 8.541 , DE 20 DE MAIO DE 2008
 
-**Art. 2°** Es ta l ,ei entra em vigor na data da sua publ icação.
+Reconhece de Utilidade Pública Estadual a Fundação JULU - Júnior e Luciana, localizada na cidade de São José da Lagoa Tapada, neste Estado e dá outras providências.
 
-**Art. 3°** Revogam-se as dispos ições em contTário.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-PALÁCIO 00 GO VERNO DO ESTADO DA PARAÍBA, em João Pessoa, 20 de maio de 2008; '120 0 ela Proclamação da Repúbli ca.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-AR IMA Go ernado em E x, rcicio
+**Art. 1°** Fica reconhecida de Utilidade Pública Estadual a Fundação JULU - Júnior e Luciana, pessoa jurídica de direito privado, de natureza filantrópica sem fins lucrativos, localizada na cidade de São José da Lagoa Tapada, neste Estado.
+
+**Art. 2°** Esta Lei entra em vigor na data da sua publicação.
+
+**Art. 3°** Revogam-se as disposições em contrário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 20 de maio de 2008; 120° da Proclamação da República.
+
+ARTHUR CUNHA LIMA Governador em Exercício

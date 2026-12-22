@@ -13,20 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.277, de 17 de dezembro de 2010
 
-LEI NU 9.277 • DE 17 DEde zembro DE 2010 AUTORIA: DEPUTADO GUILHERtvffi ALMEIDA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Inclui no Calendário de Eventos Turísticos da Paraíba, o Campina Grande Moto Fest, c dá outras providências.
+Certos, para os devido \*\*. \* 1E: 18 12 Sucias trema xeria eu Prete de Aros e GerEncio Exociva de Registro de Aior e Legislação da Ceca Civil de Govornado
+
+LEI N" 9.277 , DE 17 DEdezembro DE 2010
+
+AUTORIA: DEPUTADO GUILHERME ALMEIDA
+
+Inclui no Calendário de Eventos Turísticos da Paraíba, o Campina Grande Moto Fest, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder I.egislativo decreta e eu sllnciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. I" Fica inclui no Calendário de Eventos Turísticos da Paraíba. o Campina Grande Moto Fest, realizado no IDlmicípio de Campina Grande.
+**Art. 1°** Fica Inclui no Calendário de Eventos Turísticos da Paraíba, o Campina Grande Moto Fest, realizado no município de Campina Grande.
 
-Art. 2" O Campina Grande Moto Fest ocorre no mês de o utubro, promov ido peja Associação Motociclista - Moto Clube 23 0, em parceria com a Prefeitura MW1icipaJ de Campina Grande.
+**Art. 2°** O Campina Grande Moto Fest ocorre no mês de outubro, promovido pela Associação Motociclista - Moto Clube 230, em parceria com a Prefeitura Municipal de Campina Grande.
 
-**Art. 3°** Esta Lei enu'a em vigor na data de sua publicação.
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA , em João Pessoa.17 dec1ezembro . de 2010; 122° da Proclamação da Repúbl.i
-
-/ 7 ~'1 Jos~k ~/ ÃíÍXN , /
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa.17 dedezembro , de 2010; 122° da Proclamação da República

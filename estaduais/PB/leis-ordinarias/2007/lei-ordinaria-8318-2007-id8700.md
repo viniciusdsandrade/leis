@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.318, de 03 de setembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 -Certifico, para oo devido~ fin~, q~~ ~;;;~;,r L4 puM \* foi
 
 ..... - = J ~ ooe, rtQ§t4 C'ltet .1/2 . • ~·-!'!?> r

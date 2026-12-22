@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.577, de 07 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi publicada no DOE, Ncc,\<, r"ta, G~ -QM'I;". ieJ.J."IJü.l1 r \_.,::JúJ.t:Lo.\_~'-1 0\ ;::.QJ.~\_ GcrcHcia [xücuUV:J ti€! Hegi5tro ds Atos e Legislação da Casa. Civil do Governador

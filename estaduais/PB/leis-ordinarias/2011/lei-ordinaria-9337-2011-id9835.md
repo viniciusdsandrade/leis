@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.337, de 30 de março de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N' 9.337, DE 30 DE MARÇO DE 2011 AUTORIA: PODER EXECUTIVO
 
 Dá nova redação a dispositivos d~i Lei nO 6.379, de 02 de dezembro de 1996, que trata do ICMS, e dá outras providências.

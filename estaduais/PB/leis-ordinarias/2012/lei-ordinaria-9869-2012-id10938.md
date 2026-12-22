@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.869, de 14 de agosto de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 • A. .~ •, I. ~ ..
 
 t.~ ~J~ .. ... . . . .. '

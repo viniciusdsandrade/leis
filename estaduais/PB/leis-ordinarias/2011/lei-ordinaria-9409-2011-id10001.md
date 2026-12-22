@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.409, de 12 de julho de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico. para os devidos lins, que es!"
 
 LEI foi publicad" no DOE:. N••t. -~'.- D~ BIcO .\.:', -r. 141.- - Qa.M.~.~:L0 ........\_ ~ r \_\_ o " "' \_\_ .\_.1"-~- t::- .", .. , I~i··'" ·.,,'~·,-·,·'.·\_,·· do '-'.<.;:'''Jk'-,,,, ..... ',",'. ," .,1., ,·u .. .. ( ··':rl''' ..•• ,",<-,·,,"·~·> -, " ESTADO DA PARAÍBA l,;gi~l~vjlU dEi -Caso Cil/li do {;,)\;;,;;;",.O:\_iM

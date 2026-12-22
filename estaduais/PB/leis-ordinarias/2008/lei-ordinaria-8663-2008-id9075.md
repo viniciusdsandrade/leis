@@ -13,36 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.663, de 22 de setembro de 2008
 
-ESTADO DA PARAíBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N" 8.663 ,DE 22 DE DE 2008
+Cari
 
-Auto.-iza o Podei· Execut ivo 3 contl·3tm· openlção de cl·édito cxtel·ml, na fomla que indica , e dá outras p I"Ovidên cias.
+23.09 08
 
-O GOVERNADOR 00 ESTADO DA PARAÍBA :
+ESTADO DA PARAÍBA
 
-Faço saber que o Poder Legislat ivo decreta e eu sa nciono a seguinte Lei:
+LEI N° 8.663 • DE 22 DE SETEMBRO DE 2008
 
-Alt. I" Fica o Poder Executivo autorizado a contratar, em nome do Estado da Paraíba, junto ao Banco Interameri cano de Desenvo lvimento - BlD, operação de crédito externo até o limite de US$ 7.479.000,00 (sete milhões quatrocentos e setenta e nove mil dólares norte-americanos), destinados a linanciar parcialmente a execução do Programa de Modernização fiscal do Estado da Paraíba - PROFISCO/PB observadas as normas legais pertinentes.
+Autoriza o Poder Executivo a contratar operação de crédito externa, 1a forma que indica, e dá outras providências.
 
-Art. 2" Os recu rsos provenientes da operação de crédito de que trata esta Lei serão dcpositados em conta específica para tal final idade.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Art. 3" O Poder Executivo consignará, no Plano Plurianua l do Estado e nos Orçamentos Anuais, durante o prazo estabe lec ido para o financiamento, os recursos necessários ao atendimento da con trapartida financeira do Es tado no projeto e dotações suficientes para a amorti zação do principal c dos acessórios resultantes, em confo rm idade co m as di spos ições co ntidas no ar!. 10 ela presente Lei .
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 4°** fica o Poder Executivo autorizado a vincular, para efeito das garan tias e co ntraga rantias a serem oferec id as para o cumprim ento do estabe lecido nesta Lci, durante o prazo dc vigência do contrato, parcelas necessárias c su li cien tes das cotas de repa rti ção const ituciona l das receitas de que o Estado é titular, na forma dos artigos eL.
+**Art. 1°** Fica o Poder Executivo autorizado a contratar, em nome do Estado da Paraíba, junto ao Banco Interamericano de Desenvolvimento - BID, operação de crédito externo até o limite de US$ 7.479.000,00 (sete milhões quatrocentos e setenta e nove mil dólares norte-americanos), destinados a financiar parcialmente a execução do Programa de Modernização Fiscal do Estado da Paraíba - PROFISCO/PB observadas as normas legais pertinentes.
 
-.\_• = . • 'r!\~ ,;. ~( ..1
+**Art. 2°** Os recursos provenientes da operação de crédito de que trata esta Lei serão depositados em conta específica para tal finalidade.
 
-ESTADO DA PARAiBA
+**Art. 3°** O Poder Executivo consignará, no Plano Plurianual do Estado e nos Orçamentos Anuais, durante o prazo estabelecido para o financiamento, os recursos necessários ao atendimento da contrapartida financeira do Estado no projeto e dotações suficientes para a amortização do principal e dos acessórios resultantes, em conformidade com as disposições contidas no art. 1° da presente Lei.
 
-157 e 159, co mpl e me ntad as pe las rcccitas dos impos tos re fe ri do s no a rti go 155, co nform e pre vi sto no ~ 4° do artigo 167, todo s da Co ns tituição Fede r·8 1.
+**Art. 4°** Fica o Poder Executivo autorizado a vincular, para efeito das garantias e contragarantias a serem oferecidas para o cumprimento do estabelecido nesta Lei, durante o prazo de vigência do contrato, parcelas necessárias e suficientes das cotas de repartição constitucional das receitas de que o Estado é titular, na forma dos artigos
 
-Pa rá g l'afo Ílnico. O procedimento auto rizado no cap /ll des te artigo so mentc poderá se r aelo tado na hipótese de inadimpl e me nto, na da ta do vcneime nto, das ob ri gações pact uadas pe lo Poder Executivo co m o l3anco Int erarncricano de Desc nvo lv imento - BI D.
+ESTADO DA PARAIBA
 
-A I·t. 5" Revoga-se a Lei nO 8.5 16, de 23 de ab ril de 2008, e demais di spos ições e m co ntrá ri o.
+157 e 159, complementadas pelas receitas dos impostos referidos no artigo 155, conforme previsto no § 4° do artigo 167, todos da Constituição Federal.
 
-AI"t. 6" Es ta Le i entra em vigo r na data de s ua pu b li caç50 .
+**Parágrafo único.** O procedimento autorizado no caput deste artigo somente poderá ser adotado na hipótese de inadimplemento, na data do vencimento, das obrigações pactuadas pelo Poder Executivo com o Banco Interamericano de Desenvolvimento - BID.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, ?2 de sp.tf,,"bro ele 2008; 120 0 da Proclamação da Repúbl ica.
+**Art. 5°** Revoga-se a Lei n° 8.516, de 23 de abril de 2008, e demais disposições em contrário.
 
-j , -7! \ . ~/ '~\ CASSIO CUNHA LIIVrA Governador
+**Art. 6°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 22 de setembro de 2008; 120° da Proclamação da República.
+
+CÁSSIO CUNHA LIMA Governador

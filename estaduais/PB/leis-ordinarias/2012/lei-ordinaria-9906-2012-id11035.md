@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.906, de 10 de outubro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~.rtiflco, para os devidos fins, que esl\!
 
 LEI foi publicada no DOE, Nesta Dat~. 'tJ-'- {O f flOf,'] -~--,.,,,-, .. ,

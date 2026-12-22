@@ -13,20 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.764, de 15 de abril de 2009
 
-<~
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-• .~". .. .
+Certifico para os devidos fins, que esta
+
+LEI E ino DOE, nesta Data 1b/ 04/09 3l Irene Ger- Legash e
 
 ESTADO DA PARAIBA
 
-LEI N° 8. 7fi4 DE 15 IlE ABRIL DE 2009.
+LEI N° 8.764 DE 15 DE ABRIL DE 2009.
 
 Concede o Título de Cidadão Paraibano ao Senhor Diocélio Bezerra Barbosa.
 
-o GOVERNADOR DO ESTADO DA PARAlBA: Faço saber que o Poder Legislat ivo decreta e eu sanciono a scguinte Lci:
+O GOVERNADOR DO ESTADO DA PARAIBA:
 
-**Art. 1°** Fica concedido o Títu lo de Cidadão Paraibano ao Senhor Diocélio Bezerra Barbosa, pclos relevantes e notórios selviços prestados ao Estado.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Ar!. 2° Esta Lei entra em vigor na data de sua publicação.
+**Art. 1°** Fica concedido o Título de Cidadão Paraibano ao Senhor Diocélio Bezerra Barbosa, pelos relevantes e notórios serviços prestados ao Estado.
 
-PALÁCIO DO GOVERNO DO ESTADO DAPARAIBA, em João Pessoa, E, de abr·il de 2009.; 12 1° da Proclamação da República.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DAPARAIBA, em João Pessoa, 15 de abril de 2009.; 121° da Proclamação da República.

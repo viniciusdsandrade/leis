@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.834, de 12 de junho de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ·.h .'1· ... ·J. . .' .l'~\ :1\_.kfi ':.J,:;; ·i· • •. , ..\ • ...,.~ • ·l · ..... • • ·j..\ ·:-: " ~'
 
 LEI N" R. R:-31\ , DE 12 DE ,JU NHO DE 2009 AUTORIA: DEPUTADO GERVÁSIO MAIA

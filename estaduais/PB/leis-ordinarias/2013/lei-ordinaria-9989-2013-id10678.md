@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.989, de 22 de maio de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9.989 , DE '\* ESTADO DA PARAíBA 22 DE AUTORIA: DEPUTADO DOMICINO CABRAL MAIO DE 2013.
 
 Dispõe a obrigatoriedade das locadoras de veícUios terem veículos adaptados.

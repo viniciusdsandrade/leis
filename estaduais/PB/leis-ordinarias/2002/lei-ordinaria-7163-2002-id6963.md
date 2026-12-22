@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.163, de 27 de setembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO OIARIO OFICIAL DESTA DATA. em, ..V..:// 051 IQfJ...
 
 V ESTADO DA PARAÍBA

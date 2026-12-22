@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 293, de 19 de outubro de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que este DOCUMENTO foi publicado no DOEi C) Nes~ ta\_\_\_, ~ / j O I ~O~ { g 'i8¾ ~ ® ESTADO DA PARAÍBA Gerência Extcutin dt Rrgistro de Ato, t Le;istação dii Ca~a Ch'il do Gonrnador
 
 ASSEMBLEIA LEGISLATIVA "Gabinete da Presidência"

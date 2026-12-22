@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.612, de 30 de junho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 C(~rti11"::C para os devidos !Jn~.~: .c
 
 LEI fOi put>~ii~ada nq..Ç>OE. nesta Data 1ll.»J.\_~\_.l.ax ,\_ " (&Q. ~ "'~:;::'?)~-- GerênCia Executiva de Registro de Atos E l rq,slaçilo da Casa Civil do GovemadQ'

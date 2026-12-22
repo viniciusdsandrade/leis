@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.569, de 06 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para 03 devidos fins, qUê ,,,'tH
 
 LEI foi publicada no r',~,"\_,"···, Nesta Data. . 3...Lj..~ ... J .2 Oi ;I (/'on,·" / G';;'orê::itoo~ia"'E-:'lxec::::'lUI';êiv.:l.l:'de~R~":-:g~lst~'j~tt;; ü- Leglslaçllo da Casa Civil do Governador

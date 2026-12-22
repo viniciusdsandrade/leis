@@ -13,20 +13,22 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.665, de 25 de setembro de 2008
 
-. ,', ,r I ( 1 ~.. • .• 1 •
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
+.,', ,r I ( 1 ~.. • .• 1 •
 
 ESTADO DA PARAÍBA t . '< " "',1' " ,j:, l " r I' I ~:
 
 LEI N° 8, 6fiS , OE ;>s DE SE '1'l': r~HI1(l DE 2008
 
-C oncede Tí tulo de C idadã Pa ra ib ana a Emba ix ah'iz M a,'ia João de Otivei,'a Monte i,'o J: n Jim França,
+Concede Título de Cidadã Paraibana a Embaixah'iz Ma,'ia João de Otivei,'a Montei,'o J: n Jim França,
 
-o GOVERNADO R DO ESTADO DA PARAÍBA : Faço saber que o Poder Leg is lat ivo decreta e c u sa nc iono a segu inte Le i:
+o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
 
-A rt. 10 Fica conced ido o Título de C idadã Pa ra ibana a Embai xatri z Mari a João de O li veira Mon te iro Ja rdim França, pe los re leva nt es serv iços pres tado s ao I"\s tado da Para íba.
+**Art. 10** Fica concedido o Título de Cidadã Paraibana a Embaixatriz Maria João de Oliveira Monteiro Jardim França, pelos relevantes serviços prestados ao I "\stado da Paraíba.
 
-A rt, 2" Es ta Lei entra em v igo r na data d e s ua publ ieação .
+Art, 2" Esta Lei entra em vigor na data de sua publieação.
 
-PALÁCIO DO GOVE RNO DO ESTADO DA PARAÍ13A, em João Pessoa, ? '; de setembro Proc lamação da Repúb l ica .
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍ13A, em João Pessoa, ? '; de setembro Proclamação da República.
 
 Governador

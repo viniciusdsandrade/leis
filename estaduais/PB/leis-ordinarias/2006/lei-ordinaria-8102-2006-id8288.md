@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.102, de 14 de novembro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N" a .102 ,DE 14 DE NOVEMBRO DE2006
 
 Cria, no Estado da Paraíba, o Fundo Especial de Proteção dos Bens, Valores e Interesses Difusos, dispõe sobre seus objetivos, constituição e gestão e dá outras providências.

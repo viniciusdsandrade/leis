@@ -13,24 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.726, de 22 de abril de 1993
 
-- GOVERNO DA PAR AÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 s. 726 , de 22 de abri l de 1993
+LEI N.° 5.726 , de 22 de abril de 1993
 
-Reco nhece de Utili dade Públ ica o Centro Evan gélic o de Assi stênc ia à Cria n- ça e ao Adol escen te e dá outr as prov i- dênc ias.
+Reconhece de Utilidade Pública o Centro Evangélico de Assistência à Criança e ao Adolescente e dá outras providências.
 
-O GOVERNADOR DO ESTA DO DA PAR AÍBA : Faço saber que o Pode r Legislativo decreta e eu sanci ono a segui nte Lri:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica recon hecid a de utili dade públ ica o Cent ro Evan gélic o de Assi stênc ia à Crian ça e ao Adol escen te "CENC~' e dá outr as prov idên cias.
+**Art. 1º** - Fica reconhecida de utilidade pública Centro Evangélico de Assistência à Criança e ao Adolescente "CENCA' e dá outras providências.
 
-**Art. 20** - Esta Lei entra em vigo r na data de sua publica ção.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 3o** - Revo gam- se as disp osiçõ es em cont rário .
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pess oa, 22 de abri l de 1993 ; 1050 da Procl amaç ão da Repú blica .
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 22 de abril de 1993; 1058 da Proclamação da República.
 
-Inald o Roch a Leitã o Secr etári o da Just iça, Cida dania e Meio Amb iente
+RONALDO CANHA LIMA
 
-CAE/ nvs
+Inaldo Rocha Leitão secretário da Justiça, Cidadania e Meio Ambiente
 
-\TEl.NA DO& , ,, ': DO GO 6 .u l< N L !. ' ,-,
+CAE/nvs
+
+Mr) 1 vene L ANTA 04\_| 1993 GLENE CIV! DO GOVERNADOR

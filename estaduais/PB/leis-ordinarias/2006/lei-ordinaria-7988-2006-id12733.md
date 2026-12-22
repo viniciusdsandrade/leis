@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.988, de 27 de abril de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO mARIO OflCIAl. -. . . ,~"'-~ . .~. ~~ NESTA DATA C. tJ6 ... ',.~ ~ ~~ f . . .. .... "." , ' EM:...(7..V..·..I .............. ..I ....··':..ti·;;r C~sa Civil do Gov erna
 
 ESTADO DA PARAÍBA

@@ -13,32 +13,50 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.965, de 20 de fevereiro de 2013
 
-Cortlnr..), p;UJ os (! ~·. . :d( !; nll '" !tIl '? í'liti\ l E I 1"0: Pllbl!C:"Ld~ 1:\) J :J f.: , :Jc,'!~2LL) 2#,L13\_\_ \_ I.,.-~ ,\_\_J?"7lQ,,,.L~YJdSÇ..\_\ )t'fI! i1r.:I ~"l f':ú)I:UI,I':;1 . ~ :: 1 '.':.' :.· I~; :. r: : ,I;: ;lt~: ·-
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-I) L[!fji :~ J aç;"I.' d.l C:;::~:;1 C,',';; ~':: =.}: ,';';.': c.. • .
+Certifico, para os deviaca lins, que esta LE! foi publicada no DO E Nesta Raia 21/28/13
 
-LEIN " 9.955 , DE 20 DEfeve eeü-o DE 201.3. AUTOlUA: TRIBUNAL DE CONTAS DO ESTADO
+Gerencia Executiva Ce Casua o Legislação da Casa Cra de Oerem...
 
-DiS(lÕI ~ so bre o subsielio tios Con se lheiros do T ribunal ele COllras d o E~ tado da ])araíba , A udi tores Su bsrit"u [os de Conse l h eh·os c dos Procu radar es do M ini sté rio Público Especial, e dá outra s providências.
+ESTADO DA PARAÍBA
 
-O GOVEHNADI)R DO ESTADO DA PARAíBA :
+, DE DE fevereiro DE 2013.
 
-Faço saber qlle o l' ode r Legislativo dccrda c CII sallciullO a segu in te Lei :
+AUTORIA: TRIBUNAL DE CONTAS 20 DO ESTADO
 
-A r!. 1" O sub ~ idi o mcnsa l do Co nse lh eiro cio TI'ibunal de Contas do Estado ela Pilraiha será de:
+Dispõe sobre 0 subsídio dos Conselheiros do Tribunal de Contas do Estado da Paraíba, Auditores Substitutos de Conselheiros e dos Procuradores do Ministério Público Especial, e dá outras providências.
 
-[ - R$ 25.323,5 1 (v in tc e cinco mi l, trezenl OS c vinle Irês reais e cin quenta e UIll cenlavos) a IJarli r de 10 de j aneiro de 20 I 3; 11 - R$ 26 .589,(·8 (vinte e seis mil , quinlH':l1los e oitenta e nove reais e sessenta e oito e';nlavos) a parlir ele I" lk janeiro de 20 1 <1; c, [lI - RS 27 .9 19,16 (vinte e sete l11i l, 11OI'eCelllOS é dezenove reais e dezesse is centa vos) a Ila rlir de 10 de janeiro ele 20 15.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Art. 2" Para os cargos de Aud ito r Subslitulo de Conse lh eiro e de Proc urador do Mini stéri o Pú blico Especia l. o subsid io ser;i ele:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-J - R$ 22.791, 10 (vill te e dois l11i l. setecentos e noventa e UI11 rea is e dezesseis celltavo,) a partir de 10 el e j aneiro de 20 l:li ' \.,; \ ..
+**Art. 1°** O subsídio mensal do Conselheiro do Tribunal de Contas do Estado da Paraiha será de:
 
-II - R$ 23 .930,71 (vinte e três mil, novecen tos c ll'inla rea is e setenta e um centavos) a part ir de I" dcjaneiro de 20 14; e, II\ - R$ 25 .1 27,25 (vi nte e cin eo mil, cento c vi nte sete rea is c vintc cinco centavos) a partir de I" de janeiro de 20 15.
+1 - R$ 25.323,51 (vinte e cinco mil, trezentos e vinte três reais e cinquenta e um centavos) a partir de 1° de janeiro de 2013;
 
-Art. 3" Os subsídios fixa dos nes ta Le i ap li ca m-se aos Conselheiros ci o Tri bun al de Contas cio Estado d~ Pma íba, ;\Os Aud itores Subs tit utos de Conselhei ros e aos I'roc uradn res do M i n isté ri n Público Es pecial, inati vos e pens ionistas.
+II - R$ 26.589,08 (vinte e seis mil, quinhentos e oitenta e nove reais e sessenta e oito centavos) a partir de 1° de janeiro de 2014; C,
 
-Ar!. 4° As despesas resu ltantes c1~ apl icação desta Lei correrão à co nta dos reeu rsos orçamcnlúios co nsignados na Lei Or<;a rn enlú ria Anual em favo r do TI'ibu nal ele Co ntas cio [s lado .
+III - R$ 27.919,16 (vinte e sete mil, novecentos e dezenove reais e dezesseis centavos) a partir de 1º de janeiro de 2015.
 
-Art. 5" Esta Le i entra em vigo r na da ta de sua publi cação.
+**Art. 2°** Para os cargos de Auditor Substituto de Conselheiro e de Procurador do Ministério Público Especial, o subsidio sera de:
 
-DO GOVERNO DO ESTADO DA I' AR AíI3 A, em J 01~ 1 ssoa, 20 de [e de 20 I ; 125" da Pmc lanwção da Re\ úb !c~ :"'.,t:;~=3:2~:::"'\_\_\_\_\_ RI CARDO VIE IR A COUTI NHO Go vern a dor
+1 - R$ 22.791,16 (vinte e dois mil, setecentos e noventa e um reais e dezesseis centavos) a partir de 1° de janeiro de 2013;
+
+ESTADO DA PARAÍBA
+
+II - R$ 23.930,71 (vinte e três mil, novecentos e trinta reais e setenta e um centavos) a partir de 1° de janeiro de 2014; e,
+
+III - R$ 25.127,25 (vinte e cinco mil, cento e vinte sete reais e vinte cinco centavos) a partir de 1° de janeiro de 2015.
+
+**Art. 3º** Os subsídios fixados nesta Lei aplicam-se aos Conselheiros do Tribunal de Contas do Estado da Paraíba, aos Auditores Substitutos de Conselheiros e aos Procuradores do Ministério Público Especial, inativos e pensionistas.
+
+**Art. 4º** As despesas resultantes da aplicação desta Lei correrão à conta dos recursos orçamentários consignados na Lei Orçamentária Anual em favor do Tribunal de Contas do Estado.
+
+**Art. 5°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 20, Proclamação da Repúbie de revereiro 0 o 2017. 125 de.
+
+RICARDO VIEIRA COUTINHO
+
+Governador

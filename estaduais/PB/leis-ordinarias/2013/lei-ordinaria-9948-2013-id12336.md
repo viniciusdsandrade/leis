@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.948, de 02 de janeiro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 (' ~ n\f\r;':l . i:·Í!l" ,n d:~t· !·:I ·.)' : j"!" , qw: I~!'I:', L r.: !;:i i'IU!:l:-:;."Id " ..c·:' f: ('J r.:.,
 
 I'" ,?",,~\_(L éxC.) l.J.O.L2 \_\_ V.Q7.r7.l.. ~y)lZ\ ,\_5:.c; t ' "'..• ' ' .1 ' L:;':':llj' I':;' f·" ':1t" ii';;' I ',I I:" .lH· ' ·, ",l l;~!>,1.;,,~I, : ! :~ :.;~1!i~ r;\,. : r ~::. "di ..

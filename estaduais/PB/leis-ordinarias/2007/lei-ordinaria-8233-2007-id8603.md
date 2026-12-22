@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.233, de 31 de maio de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certlflco, para os devidos fins, que esta ~ foi P~blr"a norE, nesta Data :r:á~ ~ /tr~~~c( Gerê\_ncfa Executiva de Registro de Atos e leg•slaçao da Casa Civil do Governador
 
 ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA •eaaa de Eplticlo Pessoa"

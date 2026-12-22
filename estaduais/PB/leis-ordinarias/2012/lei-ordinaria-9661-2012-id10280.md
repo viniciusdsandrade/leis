@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.661, de 23 de fevereiro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certltlco, para os dt-)vl(lCS. Pn:"., ':,:::,:"" c<"1 LE! foi rut--,!k:~){J:?: ',,',
 
 az p\_>", .,,' Ne"\_, D"

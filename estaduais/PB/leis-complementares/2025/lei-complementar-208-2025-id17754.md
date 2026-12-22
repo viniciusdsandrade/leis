@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 208, de 17 de junho de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os aeviaos uns que es,.-'
 
 LEI COMPLEMENTAR foi publicada no DOE, Nesta Data J ESTADO DA PARAÍBA ÇyzrcK rlXÁOi^Ã Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Govern?ri<v

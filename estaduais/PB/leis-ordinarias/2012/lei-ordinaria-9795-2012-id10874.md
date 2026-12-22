@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.795, de 14 de junho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, pero os devidos íins, que asta
 
 LEI foi publlcada no DO I:'. , Nesla Oôl,... -1..JE;,º6.J.. :J./?!:J..\_ '-, ..("" r

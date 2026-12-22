@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 4, de 06 de novembro de 1990
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 /^sscmUêla Éémteiahaa f3asa és & p ila a ú JD& \* •
 
 &$$€>& •\*

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.386, de 14 de novembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ·~execut~V&cli"""""odf:,e do\_, l<9118Çào do casa Ctvtl
 
 LEI N• 8.386 , DE 14 DE NOVEMBRO DE2007

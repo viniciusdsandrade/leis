@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.422, de 12 de julho de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N" 9.422 ,DE 12 DE julho DE 2011 AUTORIA:DEPUTADO Dr. ANÍBAL
 
 Dispõe sobre a obrigatoriedade de empresas que fizerem uso do serviço de entrega através de motoboys, ou que possuam frota própria para o serviço, contratarem apólice de seguro para seus funcionários, e dá outras providencias.

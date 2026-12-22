@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 254, de 15 de maio de 2019
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAÍBA
 
 CASA DE EPIT ÁCIO PESSOA GABINETE DA PRESIDÊNCIA

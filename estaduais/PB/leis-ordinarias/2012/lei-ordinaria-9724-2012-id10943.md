@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.724, de 29 de maio de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins , que esla
 
 LEI foi publicada n o D OE, Nosta Data, ~:LfzÇ jjlC!.f:!. --L:.:&.. !.ç~\_,='?1.~\_ Gerl.·n r;ir, i.~. Á d·:: lI: l"" tl :jl! i-::ü Qi\.ttfQ ;.'::i:. GE" .\ IG$ 'J Legislaç~o d~ CO~ <! Civil ó'c Gr)'lomi:dor

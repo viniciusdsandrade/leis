@@ -13,20 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.861, de 15 de julho de 2009
 
-~ ®, .
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-o. ~. ·~·.f • \_ Ce rtifI co, pa ra os devklos fins. que esta -1 1 0 bl o • \_ !... ..."to O I pu teada no DOE, AeSW Data '- fjç; aí !":.
+Certifico, para os devidos fins, que esta Ei foi publicada no DOE, Resta Data 16107/09
 
-LEI N" 8.861 ,DE 15 DE JULHO DE :':9 26~ ;;~q~ AUTORIA: MESA DIRETORA DA ASSEMBLÉIA LÉe~t~"I,'í~xad.RagISlro d.AI"". , - - .~ .,. ,-lvlI dn Gov~n'
+LEIN° 8.861 , DE 15 DE JULHO DE 2009379
 
-Revoga a Lei nO 8.222, de 14 de maio de 2007.
+AUTORIA: MESA DIRETORA DA ASSEMBLEIA LEGISLATIVa de Registro de Atos sa Civil do Governado
+
+Revoga a Lei n° 8.222, de 14 de maio de 2007.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** Fica revogada a Lei nO, 8.222 de 14 de maio de 2007.
+**Art. 1º** Fica revogada a Lei n°. 8.222 de 14 de maio de 2007.
 
-Art. ZO Esta Lei entra em vigor na data de sua publicação.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAíBA, em João Pessoa, 15 dc julho , de 2009; 12 1" da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 15 de julho , de 2009; 121° da Proclamação da República.
+
+Governador

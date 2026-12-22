@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.959, de 30 de outubro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 8.959 , DE 3Q DE :OUTUBRO DE 2009 AUTORIA: DEPUTADO RODRIGO SOARES
 
 Dispõe sobre a divulgação, no Site Oficial do Governo do Estado da Paraíba e nos Centros de Distribuição de Medicamentos Excepcionais - CEDMEX de relação dos medic31mentos existentes, daqueles que estão em falta e a previsão de recebimento dos mesmos e dá outras providências.

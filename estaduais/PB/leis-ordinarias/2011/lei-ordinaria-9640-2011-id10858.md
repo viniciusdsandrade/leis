@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.640, de 29 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico. para os devidos fL~fi. que esta
 
 LEI foi publicada no DOE, Ne.l:' Co"\_(2 ( 1 )'\_\_I..J-ºi.1 - -~!\_~~ :;0l:-".,.--\_ GercnC:la t:. " ~(; tltiv.1 de R e gistro de Aios B Legi slao;ão da Case Civil cJo Governador

@@ -13,48 +13,50 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.317, de 11 de outubro de 1990
 
-GOVÊRN O DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5.317 , de 11 de outubro de 1990
+LEI N.° 5.317 , de 11 de outubro de 1990
 
-Concede título de Cidadão Paraiban o ao Sr. ANTONIO DE OLIVEIRA SANTOS e dá outras providê ncias.
+Concede título de Cidadão Paraibano ao Sr. ANTONIO DE OLIVEIRA SANTOS e dá outras providências.
 
-O GOVERN ADOR DO ESTADO DA PARAÍBA : Paço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lo - t concedid o o título de Cidadão Paraiban o ao Sr. Antônio de Oliveira Santos.
+**Art. 1º** - É concedido o título de Cidadão Paraibano ao Sr. Antônio de Oliveira Santos.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicação .
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** - Revogam -se as disposiç ões em contrár io.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 11 de outubro de 1990; 1020 da Proclama ção da Repúbli ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 11 outubro de 1990; 102º da Proclamação da República.
 
-/ . . . . .,. . .---~JÚ l. TARC!SIO DE MIRANDA BURITY GOVERNADOR
+i milz TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
-Artur Gonçalv es Ribeiro Secretá rio da Justiça
+sete Condia Ribeiro
 
-Levy Leite Secretá rio das Finanças
+Levy Leite Secretário das Finanças
 
-Humberto Batista do Rêgo Secretá rio da Agricul tura, Irrigaçã o e Abasteci mento /nvs
+Humberto Batista do Rêgo Secretário da Agricultura, Irrigação e Abastecimento
 
-r- \_ ;3 /tL \_\_\_\_ / 19\_\_ ,!! VE RN AD OR Qi l!N ET E' ,\•1 - DO GO
+/nvs PUBLICADO NO D. OFICIAL
 
-Geraldo Amorim Navarro Secretário da Segurança Pública
+DE TA DATA E=\_13 10. \_| 19 90 GABINETE : ¡VIL. DO GOVERNADOR Geraldo Amorim Navarro Secretário da Segurança Pública
 
 Carlos Pereira de Carvalho e Silva Secretário da Educação e Cultura
 
-José Carlos Dias de Freitas Secretário dos Transport es e Obras
+José Carlos Dias de Freitas Secretário dos Transportes e Obras
 
-Gilvan Amorim Nav'l-"~'---.... Secretário da Saú
+Gilvan Amorim Navarro Secretário da Saúde
+
+Anton Et168 750701 Almeida Secretário Chefe do Gabinete Civil
 
 Ramilton Sobral Cordeiro de Morais Secretário Chefe do Gabinete Militar
 
-Jovani Paulo Neto Secretário da Administr ação
+Jovani Paulo Neto Secretário da Administração
 
-Luiz Carlos Burity Pereira Secretário Chefe do Gabinete do Planejame nto e Ação Govername ntal
+Luiz Carlos Burity Pereira Secretário Chefe do Gabinete do Planejamento e Ação Governamental
 
 José Ricardo Porto Secretário do Trabalho e Serviços Sociais
 
-Otacílio Dantas Cartaxo Secretário da Indústria , Comércio e Turismo
+Otacílio Dantas Cartaxo Secretário da Indústria, Comércio e Turismo
 
-Adernar Pereira Vieira Secretário do Desenvolv imento Urbano e Regional
+Ademar Pereira Vieira Secretário do Desenvolvimento Urbano Regional

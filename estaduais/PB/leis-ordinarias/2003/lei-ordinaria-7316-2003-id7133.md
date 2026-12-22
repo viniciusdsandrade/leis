@@ -13,24 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.316, de 16 de abril de 2003
 
-• ESTADO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEIN.0 7.316 , DE 16 DE ABRIL DE 2003
+PUBLICADO DIARIO OFICIAL NESTA Em... A O40S GABINETE CIVIL DO GOVERNADOR
 
-Denomina de Manoel Florentino de lima a Quadra Pollesporllva. localizada em Barreiras, distrito do Município de Caraúbas, neste Estado.
+ESTADO DA PARAÍBA
+
+LEIN.° 7.316 .DE 16 DE ABRIL DE 2003
+
+Denomina de Manoel Florentino de Lima a Quadra Poliesportiva, localizada em Barreiras, distrito do Município de Caraúbas, neste Estado.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreta e eu sanciono o seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-Arl. 1° • fica denominada de Manoel Florentino de Uma, a Quadra Poliesportiva, localizada em Barreira. no distrito do Município de Caraúbas. neste Estado.
+**Art. 1º** - Fica denominada de Manoel Florentino de Lima, a Quadra poliesportiva, localizada em Barreira, no distrito do Município de Caraúbas, neste Estado.
 
-Arl. 2" • Esta Lei entra em vigor na data de sua publicaçõo.
+**Art. 2°** - Esta Lei entra em vigor na data de sua publicação.
 
-Arl. 3" - Revogam-se as disposições em contrório.
+**Art. 3°** - Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. em Joõo Pessoa, 16 de abnl de 2003; 114° da Proclamaçõo da R T J ~ /
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 16 de abril de 2003; 114° da Proclamação da Repúblis
 
-/
-
-~HA-LIM~~" Governador
+-CÁSSIO CUNHA UMA -" Governador

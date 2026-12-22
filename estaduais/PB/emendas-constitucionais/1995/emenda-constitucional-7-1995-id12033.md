@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 7, de 28 de setembro de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 EMENDA CONSTITUCIONAL Nº 7, DE 28 DE SETEMBRO DE 1995
 
 Acrescenta alínea c ao inciso VIII do art. 54 da Constituição Estadual.

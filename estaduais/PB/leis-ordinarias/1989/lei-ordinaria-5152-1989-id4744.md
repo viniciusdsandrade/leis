@@ -13,28 +13,31 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.152, de 22 de junho de 1989
 
-GOV Ê,RN O DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.15 2 , de 22 de junh o de 1989
+GOVÊRNO DA PARAIBA
 
-Deno mina de Rebe ca Furt ado da Cost a e Souz a, o Banc o de Leit e Huma no da cida de
+| LEI N.° | 5.152 | , de 22 | de | junho | de 1989 |
+|---|---|---|---|---|---|
+|  |  |  |  |  | Denomina de Rebeca Furtado da Costa e |
+|  |  |  |  |  | Souza, o Banco de Leite Humano da cidade |
 
-de Pato s.
+de Patos.
 
-O GOV ERN ADO R DO ESTA DO DA PARA ÍBA: Faço saber que o Poder Legislativo decreta e eu s~nc1ono a seguinte 1 ei: da Cost a e
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-**Art. 19** - Fica deno mina do de Rebe ca Furt ado de Pato s-Pb . Souz a, o Banc o de Leit e Hum ano, na cida de de sua pub li-
+**Art. 1º** - Fica denominado de Rebeca Furtado da Costa Souza, o Banco de Leite Humano, na cidade de Patos-Pb.
 
-**Art. 29** - Esta Lei entr a em vigo r na data caçã o. trár io.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 39** - Revo gam- se as disp osiç ões em con João Pes- PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em úbli ca. soa, 22 de junh o de 1989 ; 1019 da Proc lama ção da Rep
+**Art. 3º** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 22 de junho de 1989; 1018 da Proclamação da República.
 
-Se~., ~~r- TAR c1sro DE MIRANDA BURI'l'4 GOVERNADOR
+TARCÍSIO DE MIRANDA BURIP GOVERNADOR
 
-GILVAN AMORE1 NAVARRO Secr etár io da Saúd e
+GILVAN AMORIM NAVARRO Secretário da Saúde
 
-~luRErl'" MI~L D~<f RÃfs- inete Civ il Secr etár io Chef e do Gab em exer cíci o
+MAZURETK MIGUEL DE MORÄTS Secretário Chefe do Gabinete CiVil em exercício
 
-nvs
+nvs PUBLICADO NO D. OFICIAL
 
-t(JB UC AD O NO D. OF ICI AL DESTA DA TA ,,\_\_23; 06 1 19~ CAl lNE TE ( iv;L no GOVERNADOR.
+DESTA DATA 1 231 06/1982 GABINETE (IVIL IO GOVERNADOR

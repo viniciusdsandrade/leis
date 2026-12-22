@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.806, de 14 de junho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 CertIfico, paro os devIdos fIns, que es la
 
 LEI foI p'-!blicada no D C' ;:: , No.ta A i6íJ 6J.fJpJ~ C ~ o.. ~ 0.' !2L.\_\_ ::;9.\ \_ G erOncla Exocutíva de Rogl:;tro i! l ! "\:I.I~ c Loglsloçllo dD Ca," Civil du GOI' o:nil.J or ESTADO DA PARAIsA ASSEMBLÉIA LEGISLATIVA Casa de Epilácio PeSSOB

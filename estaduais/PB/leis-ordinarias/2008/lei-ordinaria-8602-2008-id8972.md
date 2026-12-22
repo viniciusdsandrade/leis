@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.602, de 30 de junho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certi fico, pai::t os devidos fins. qu8 e. ~ I El foi publicada no DOE. nesta Date :dLoLl o[ . r ~~~-a..§..S- -·-· ên-..cla Execu\IV8 de Regl~tro da Atos e G-;r... LNllSiaçjo da Casa Civil do Governadc'
 
 ESTADO DA PARAÍBA

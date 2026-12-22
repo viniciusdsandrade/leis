@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.385, de 16 de junho de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins. que tsta
 
 LEI foi pUblicada no DGÉ, Nesta D~t , J2.&--1.4 , .l . ." ,- )01 OI U::.'::iSiQ,\_~.cL.\_ Gerência Exet~utiva de Regislro de Aio<; (7 LegJslsção da Casa Civil do Governador

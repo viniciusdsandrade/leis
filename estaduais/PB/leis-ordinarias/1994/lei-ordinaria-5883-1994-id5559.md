@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.883, de 29 de abril de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 - GOVERNO DA PARA ÍBA
 
 LEI N. 0 5.883 , de 29 de ABRIL de 19 94

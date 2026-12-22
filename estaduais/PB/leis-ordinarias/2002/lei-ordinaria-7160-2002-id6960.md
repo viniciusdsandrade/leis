@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.160, de 29 de agosto de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 . \* ,. ~- , ·: •"1-<.~ Gl•1CIAI Jl ' ". -.
 
 Em ~ 'U1~ DATA \_O ·- . · L..sr:.J.,\_ ~ESTADO DA PARAÍBA , •

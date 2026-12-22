@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.719, de 12 de janeiro de 1999
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N.º 6. 719 , DE 12 DE JANEIRO DE 1999
 
 "Cria cargos no Quadro de Serviços Auxiliares do Ministério Público, e dá outras providências".

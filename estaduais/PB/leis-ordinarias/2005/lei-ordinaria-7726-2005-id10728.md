@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.726, de 28 de abril de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Cortrneo, para M dévldoil ftM, que êSt3 L E 1 foi publicada no D O E,
 
 No11t~ ºªt:·~. otú~§

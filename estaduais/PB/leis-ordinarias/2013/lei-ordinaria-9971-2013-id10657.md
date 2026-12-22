@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.971, de 12 de março de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN" 9.971 ,DE 12 DE MARÇO DE 2013. AUTORIA: PODER EXECUTIVO
 
 Autoriza o Estado da Paraíba a prestar garantia em operações de crédito a serem celebradas entre a Companhia de Água e Esgotos da Paralba - CAGEPA e a Caixa Econômica Federal - CAIXA e dá outras providências.

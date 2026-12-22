@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.354, de 19 de abril de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os ~evldas fins, que osta
 
 LEI foi publIcada no DOE' f ti [ .". di 1,•• ,. Dal~LLC

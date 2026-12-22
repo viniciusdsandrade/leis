@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.246, de 12 de abril de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI Nº 6.246 , DE 12 DE ABRIL DE 1996
 
 Estabelece penalidades a quem praticar atos de discriminação contra a pessoa portadora com o vírus da AIDS.

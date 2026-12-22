@@ -13,24 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.792, de 14 de junho de 2012
 
-li ESTADO DA PARAfsA ASSEMBLÉIA LEGISLATIVA Co!>o do Epltodo POS50<l
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEJ N° 9.792. DE 14 DE JUNHO DE 2012 AUTORIA: DEPUTADO JANDUHY CARNEIRO
+Cortifico, para os devidos fins, que esta
 
-Dispõe sobre 11 denominnçào de rodovios. obros. serviços e monumentos públic os c dn outros providêncins.
+LEI foi publicada no D0\*. No Di 16/ 02: 2012
 
-o PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAmA Faz saber que a Assembléia Legislativa decreta, c cu, em razão da sanção tácita. nos termos do § 3° c/c o § 7° do art. 65, da Constituiçilo EstaduaJ, Promulgo a seguinte Lei:
+Saroncla Exacutiva de Registro 0u -. Legislação da Casa Civll do Guvornador
 
-**Art. 10** Fica proibido, em todo Estado da Paraiba, atribuir à bem público, de qualquer natureza, pertencente 00 Estado ou às pessoas jurídicas da Adminislnlçilo Direta e Indireta, nome de pessoa q u e já esteve ou está enquadrado entre as hipóteses previstos no inciso I, do ar!. 10 da Le i Complementar nO 64, de 18 de maio de 1990, que estabelece casos de inel egibilidade.
+ESTADO DA PARAIBA
 
-Pnrúgrnfo único. A vedaçilo prevista no caput do presente artigo niío se aplica à hipótese prevista na allnea " a" , do inciso I do art. 10 da referida
+ASSEMBLEIA LEGISLATIVA
+
+Casa do Epitácio Possoa
+
+LEI N° 9.792, DE 14 DE JUNHO DE 2012
+
+AUTORIA: DEPUTADO JANDUHY CARNEIRO
+
+Dispõe sobre a denominação de rodovias, obras, serviços e monumentos públicos e dá outras providências.
+
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA
+
+Faz saber que a Assembléia Legislativa decreta, e cu, em razão da sanção tácita, nos termos do § 3° c/c o § 7° do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
+
+**Art. 1º** Fica proibido, em todo Estado da Paraiba, atribuir à bem público, de qualquer natureza, pertencente ao Estado ou às pessoas jurídicas da Administração Direta e Indireta, nome de pessoa que já esteve ou está enquadrada entre as hipóteses previstas no inciso I, do art. 1º da Lei Complementar n° 64, de 18 de maio de 1990, que estabelece casos de inelegibilidade.
+
+**Parágrafo único.** A vedação prevista no caput do presente artigo não se aplica à hipótese prevista na alínea "a", do inciso I do art, 1° da referida
 
 Lei Complementar.
 
-**Art. 20** As vedações constantes desta Lei silo aplicávei s os entidades que, a qu alquer titul o, recebam subvenção ou auxílio dos cofres públicos estaduais.
+**Art. 2°** As vedações constantes desta Lei são aplicáveis as entidades que, a qualquer título, recebam subvenção ou auxílio dos cofres públicos estaduais.
 
-**Art. 3°** Esta Le i entra em vigor na data de suo publicação.
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação.
 
-Paço da Assembléia Legislati va do Estudo da Paralba, "Coso d e Epitácio Pessoa". Joõo Pessoa, 14 d 'unho de 2012.
+Paço da Assembléia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pessoa, 14 deljunho de 2012.
 
-PI' 'sidcnte
+recheassesto
+
+Presidente

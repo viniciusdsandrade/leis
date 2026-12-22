@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.811, de 16 de setembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 : ,\_~fico, para os devidos fins, que esta L~ I foi publicada no DOE, nesta Data , Si° /09 /OS • Azz:..,, 3 1
 
 Gerêtn6f2 Executiva de Registro de Atos e Lf?f!;s l<ir1t,.., "'A Casa Civil do Governador ESTADO DA PARAÍBA

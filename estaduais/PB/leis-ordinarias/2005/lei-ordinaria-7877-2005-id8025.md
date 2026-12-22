@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.877, de 30 de novembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBUC/\DO NO OIARIO OFICIAL NE.STA DATA .t .Ol.~ ..- EM: ...Q./..../ ..... /tJ... Casa Civil do Governador
 
 \* .\ 9f • ESTADO DA PARAÍBA .

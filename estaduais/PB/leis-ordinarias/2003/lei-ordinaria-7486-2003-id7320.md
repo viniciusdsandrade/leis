@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.486, de 01 de dezembro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO DIÁRIO OFICIAL NESTA DATA
 
 • ESTADO DA PARAÍBA Em ü.2 I A.2: I 03 GABiNET!;: CIVIL 00 GOVERNADOR

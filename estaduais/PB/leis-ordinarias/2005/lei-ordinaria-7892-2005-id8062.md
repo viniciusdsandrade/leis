@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.892, de 13 de dezembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO OIÃRIO OFICIAL ,/~ESTA OATA EM~M\_1J2..Ó
 
 \* Caaa Clvll do Governador

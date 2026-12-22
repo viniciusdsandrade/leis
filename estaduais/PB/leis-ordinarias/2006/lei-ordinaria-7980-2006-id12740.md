@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.980, de 10 de abril de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO mARIO OFICIAL NESTA DATA .tl.:.) . .0.4.\_-1\_.0.6- EM:..•. Cas a Civil do Gov ernador ESTADO DA PARAÍBA
 
 LEI N° 7.980 ,DE 10 DE ABRIL DE 2006

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.332, de 05 de outubro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 8.332 ,DE 05 DE OUTUBRO DE 2007
 
 Reconhece de Utilidade Pública Estadual a Central dos Idosos, Pensionistas e Aposentados do Estado da Parafba - CENIPA, localizada na cidade de JoAo Pessoa, neste Estado, e dá outras providências.

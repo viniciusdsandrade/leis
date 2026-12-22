@@ -13,106 +13,88 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 972, de 02 de dezembro de 1953
 
-GOV~RNO DA PARAf.SA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-lEI N, 972, de 2 de dezembro de 1953.
+GOVÊRNO DA PARAIBA
 
-, Cria o munj,cipio de Ui r~una, a ComarcaAde igual none e- ela outras providenci,as.
+1EI N. 972, de 2 de dezembro de 1953.
 
-o Governador do Estado da Parafba, • "!?aço saber nue o Poder Legislativo decreta e eu sanciono a :::egu1ll
+Cria o municipio de U1 nome e
 
-**Art. 12** - Fica criado o municinio de Uirauna.•
+ra outras providências. Sanal
 
-com seele na atual vila elo me~nlo nome, elevada a categoria ele ci- da,l e.
+O Governador do Estado da Paraíba,
 
-, Art. 2º - O municipio de Uirauna consti ttüdo pelos territorios ,lo ,Hstri to elo mesmo nome e de narte do de Po-
+Faço raber que o Poder legislativo decreta e eu sanciono a seguin te lei: Arto 1l - Fica criado o municínio de Tiraúna,
 
-çoDantas, passara a te~ os seguintes limites: A Oeste: com o ~stado do Cear~; Ao Ilorte: com o Bstado do lia Grande elo Norte; . ,, . A Leste: con os limites atuais elo mUnlClpJ.O Souza; , Ao Sul: nartindo dos limites com o municipio
+com sede na atual vila do mesmo nome, elevada à categoria de eidade. Arte 28 - O município de tiraúna constituido
 
-cl e '; ouza , seguira obrervan~o o pender das aguas da serra ela "')u.i , . - xaba" "te alcançar a extremidade oeste da mesma se'ra, don']e a -
+pelos territórios do distrito do mesmo nome e de narte do de Poço Dantas, passará a ter os seguintes limites:
 
-vançara C'1 linha reta para o serrote do "Bronzeado", elali segui.- , ~
+A Oeste: com o Estado do Ceará; Ao Norte: com o Estado do lio Grande do Norte; A leste: com os limites atuais do município de
 
-ra ainda er] linha reta, pa'Ssando por sobre o , serrote elo "Cabeço",
+Souza; 4o Sul: partindo dos limites com o município
 
-ate alcançar os limites o]stac1o do Ceara, ress~lvada, nO"em, a prop;;ieeJa,le ar'ro-pastoril. elenominacJ1!" "Ria 4-0 Peixe" pertencen- , , , , , te a far]ilia dos Pinto,, 1ue integrara
+de Souza, seguira observando o pender das aguas da serra da "Qu1 xala" até alcançar a extremidade oeste da mesma serra, donde a - vançará en linha reta para o serrote do "Bronzeado", dali seguirá ainda em linha reta, passando por sôbre o serrote do "Cabeço", até alcançar os limites con o Estado do Ceará, ressalvada, norém, a propriedale acro-pastoril denominada "Rio do Peixe" pertencen-
 
-o municipio de Uiranna. Paragrafo unico '- VETADO.
+à família dos pinto, que integrara o município de Viraua.
 
-**Art. 3** 2 - Enquanto nao se veri·ficaret:1, as elei
+Paragrafo unico - VETADO.
 
-çoes para Prefeite, Vice-PrBfeito e Vereadores
+**Art. 38** - Enquanto não se verificarem as ele1
 
-do municipio de sera exercido por um Prefeitono Uirauna, o , - -
+ções para Prefeito, Vice-Prefeito e Vereadores do município de Viraúna, o Poder trecutivo dêste será exercido por um Prefeitong meado pelo Governador do Estalo, o qual, além das atribuições pró prias do cargo, poderá elaborar o orgamento e expedir decretos-leis "ad-referendum" da Câmara Municipal.
 
-rnea,10 pelo Governad c)r Jo Bsi;a~o, o qual, alem das atribuicoes , , - pro prias do cargo, po:Jera elaborar o orçamento e expedir c18cretos- " leis "ad-referendum" da Cai-1ara 'funicipal.
+Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVÊRNO, 5-Dezembro-1953
 
-Publicada no DI1RIO OFICIAL desta data. SECRETARIA DO GOv!RNO, 5-Dezembro-1953
+SECRETÁRIO
 
-•
+**Art. 42** - As eleições para a constituição dos
 
-**Art. 4º** - As eleiç5es para a constit ui ç ~o dos , - Poderes inerentes ao nov o Municipio reaJ.izar-se-ao e M data d e s i ~ na - , - d:1 nela Tri buna l 1egiona', .nei toral., na f or ma rIa legi~la ça o en vigor.
+Poderes inerentes ao novo município realizar-se-ão em data designa da pelo Trihunal regiona! Ileitoral, na forma da legislação en vigor•
 
-)< . . J\_ el.e Uirauna f'era com
+**Art. 58** - A Câmara Municipal de Viraúna será com
 
-**Art. 5** Q - A aamara.unlClpa A
+posta de sete (7) vereadores.
 
-po s ta de sete (7) verea d ore~.
+**Art. 69** - O município de Viraúna constituirá,
 
-**Art. 6º** - ° , mu~ ieipio de T A Jirauna c 'ltls t i tuira, tambem, uma c omarca el e la entr a neia, com todos os cargo s indispeó-
+também, uma comarca de 1a entrância, com todos os cargos indispensáveis ao funcionamento da Justiça, previstos em lei, cuja jurisdi ção respeitará os mesmos limites do referido município.
 
-saveis ao funci onamento da JUf.ti ça, previstos em l ei, cuja juris d.!. - , , çao res peitara os mes mo s limite s do r eferido muni e i pio.
+**Art. 78** - Fica criado na comarca de Viraúna um
 
-, , Art. 7º - Fica criado na comarca oe , Uirauna um Cartorio do Publico e Notas, Oficial do Registro de Imoveis, qegi~
+Cartório do Público e Notas, Oficial do Registro de Imóveis, Regis tro Facultativo de Títulos e Documentos, de Protestos de Letras e Escrivão do cível, Órfãos e seus anexos, do Crime e Execuções Criminais.
 
-tro Fac ultativo él e Titula s e Documentos, de Protestos de Letras e ... , , Escriva o do Civel, Orfaos e seus anexos, do Crime e Execuç oes Cri- ... minais. -,
+**Art. 89** - Pertencerão à nova comarca os Cartó -
 
-**Art. 8º** - PertenceraO a nova comarca os Carto -
+rios do Registro Civil de Casamentos, Nascimentos e Óbitos, •..(VE TADO) do extinto distrito de Uiraúna... (VETADO) respeitados os di reitos dos atuais serventuários.
 
-rios do Re gi s tr o Civil <le Ca s aMentos, Nascimentos e Obi tos, ... (V~
+**Art. 9º** - Ficam extintos os sub-comissariados
 
-TADO) do extinto distrito de Uirauna ... (VETADO) respeitados os di
+de polícia da vila de Viraúna ... (VETADO) e criados o Comissariado de Polícia do município de Viraúna, ... (VETADO) com os respecti vos suplentes, na forma da lei.
 
-rei tos dos atuais serventuari os.
+**Art. 10** - Para ocorrer às despesas com a execu-
 
-**Art. 9º** - Ficam extintos os sub-comis s ariados
+ção da presente lei, fica o Poder Executivo autorizado a abrir um crédito especial até a importância de 3: 200.000,00 (duzentos mil cruzeiros), revogadas as disposições em contrário.
 
-de PoJ\_ieia da vila de Uirauna ••• (V~TAnO) e criados o eon' lssaria- , , , do de Policia do municipio de Uirauna, ••• (VETADO) com o ~ respect.!. vos suplentes, na forma da lei.
+**Art. 11** - Esta lei entrará em vigor no dia 27
 
-**Art. 10** - Para ocorrer as d.e s pesas com a execu-
+de Dezembro do corrente ano de 1953, quando serão instalados o novo município de Viraúna, a Comarca, o Comissariado, o Sub-Comissariado e os Cartórios. Palácio do Govêrno do Estado da Paraíba, em João
 
-çao da presente lei, fica o Poder Executivo autorizado a abrir um , , A credito espec l\_a l ate a importancia de 8 200.000, 00 (duzentos mil
+Pessoa, 2 de dezembro de 1953; 65º da Proclamação da República.
 
-cruzeiros), revogadas as disposi ç oes em contrario.
+Nerfom
 
-**Art. 11** - Es ta lei entrara em vigor no dia 27
+VEIO PARCIAL
 
-de Dezembro do corrente ano de 1953, quando serao instalados o no-
+O paragrafo único do artigo 2º é votado pelo motivo eg sencial de escapar à Assembléia Legislativa do Estado, competência para a criação de distritos, em face do disposto na Lei ne 321, de 8 de janeiro de 1949, que deu nova organização aos municípios, arti go 37, alínea X.
 
-vo municipio de Ui r auna, a Comarca, o Comissariado, o Sub-Comissa-
+Essa competência é privativa das Câmaras Municipais, cujas resoluções dependem ainda de Sanção dos Prefeitos.
 
-riado e os Cartorios. , A , Palacio do Governo do Estado da Paraiba, em JOao
+O Legislativo Estadual terá atribuições quando muito para ratificar ou confirmar os atos das Câmaras Municipais, pelos quais ocorra a criação de distritos.
 
-Pessoa, 2 de dezembro de 1953; 65º da proclama ç ao da Republica.
+**Art. 8º** - Vetadas as expressões "Respectivamente";"e do antigo distrito de Poço Dantas", em consequência do veto aposto ao parágrafo único do artigo 28.
 
-VETO PARCIAL
+**Art. 9º** - Vetadas as expressões "e do ex-distrito de Poço Dantas'" e "° Sub-Comissariado do Distrito de Poço Dantas, do município de Uiraúna," por idêntica razão.
 
-" , O paragra fo uni co do a r ti go 2 Q e vetad o pel o rroUvo elS , , - ~ e ncial de e s caear a Assenbleia Legisl.ativa do Estado,competincia
-
-para a cria ça o de d i s t ~itos , em face d o disposto na Lei n2 321, de , - 8 d e j a neiro de 1949 , que deu nova organizaçao aOs municipios, arti , - go 37, aJ.inea X. A , A Essa competencia e privativa das Ca'!laras l1unicipais,
-
-cUjas resoluç oes dependem ainda de Sançao dos Prefeitos. -
-
-O Legislativo Estadual ter a atribuiçoes quando muito
-
-A para ratificar ou confirmar os atos das Cama ras Hunicipais, pelos
-
-quais ocorra a criaç a o de dis tri to s.
-
-**Art. 82** - Vetadas as ex pressoe s "Respeetivamente";",2 A • do antig o distrito de Poço Dantas", e m consequenc1a do veto aposto
-
-ao pa ragrafo unieo do arti go 22.
-
-**Art. 9** 2 - Veta das as expressoe! "e do ex-distri.to - de Poço Dantas" e ".Q Sub-Comissariad o do Distrito de Po ço Dantas, do , , A ... municipio de Uirauna," por identica razao. , A , ...
-
-Palaeio do Governo do Estado da Paraiba, em Joao Pes- - , soa, 2 de dezembro de 1953; 65 2 da proelamaçao d a1epub1ica.
+Palácio do Govêrno do Estado da Paráiba, em João Pessoa, 2 de dezembro de 1953; 658 da Proclamação da República.

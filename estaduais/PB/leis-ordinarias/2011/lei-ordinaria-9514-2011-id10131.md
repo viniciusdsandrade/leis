@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.514, de 14 de novembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~~:fico,.para os devidos fins, Que esta fOI publicada no DOE,
 
 Nos/o Da':> I.fLLtL \_( !fi'!.) { -<":r..~~v,(~ -o~ Gerência Execut'v - .!L L' . \_ M M M n , ••••• o legisleçio d I a aa <'.l2'gI5tro do /\tos ti a Casa Civil do GOlo'ernador ESTADO DA PARAiBA

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.346, de 19 de outubro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Gertlfico, para os devidos ilns, Q'J ~ ","
 
 LEI foi publicada no DOE, nesta Data ~ :J/ O

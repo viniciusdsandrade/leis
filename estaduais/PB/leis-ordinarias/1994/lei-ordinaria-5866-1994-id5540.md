@@ -13,24 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.866, de 30 de março de 1994
 
-- GOVE RNO DA P ARA113A
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 s. 866 , de 30 de marÇo de 19 94
+LEI N.° 5.866 , de 30 de marco de 1994
 
-Auto riza a doaçã o de dois terre nos do domín io do Estad o ao TRIBUNAL REGIONAL DO TRABALHO, da 13ª Regiã o e a JUSTI ÇA FEDERAL DE lQ GRAU, Seção Judic iária da Paraí ba.
+Autoriza a doação de dois terrenos do domínio do Estado ao TRIBUNAL REGIONAL DO TRABALHO, da 13ª Região e a JUSTIÇA FEDERAL DE 18 GRAU, Seção Judiciária da Paraíba.
 
-O GOVE RNAD OR DO ESTA DO DA PARA ÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lri:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica o Poder Execu tivo autor izado a doar ao TRIBUNAL REGIONAL DO TRABALHO - 13ª Regiã o, e a JUSTI ÇA FEDERAL DE lQ GRAU, Seção Judic iária da Paraí ba, para a edificação de suas sedes em Camp ina Grand e-PB, dois terre nos contí guos de sua propr iedad e, situa dos na Trave ssa Prude nte de Mora is,da mesma cidad e.
+**Art. 1º** - Fica o Poder Executivo autorizado a doar ao TRIBUNAL REGIONAL DO TRABALHO - 13ª Região, e a JUSTIÇA FEDERAI DE 1º GRAU, Seção Judiciária da Paraíba, para a edificação de suas sedes em Campina Grande-PB, dois terrenos contíguos de sua propriedade, situados na Travessa Prudente de Morais,da mesma cidade.
 
-Art. 2Q - Os terre nos de que trata o artig o anterior, com uma área de 3.600 metro s quadr ados, cada um, têm os segui ntes limit es• O terre no em forma de losan go, a oeste , limi- se, pela frent e, com a Trave ssa Prude nte de Mora is, pelos fundo s com terre no da Crech e proje tada, pelo lado direi to com área ge- minad a de igual forma e taman ho, e pelo lado esque rdo com a rua Proje tada de acess o a crech e, este desti nado ao TRT; o terre no a leste tem, pelo seu lado esque rdo a área retro desc rita, pelo lado direi to terre no de terce iro, na frent e, a Trave ssa Prude nte de Mora is e pelos fundo s o terre no da Crech e proje tada, desti nan- do-se à const rução da sede da Justi ça Fede ral.
+**Art. 2º** - Os terrenos de que trata o artigo anterior, com uma área de 3.600 metros quadrados, cada um, têm …os seguintes limites: O terreno em forma de losango, a oeste, limi-se, pela frente, com a Travessa Prudente de Morais, pelos fundos com terreno da Creche projetada, pelo lado direito com área geminada de igual forma e tamanho, e pelo lado esquerdo com a rua Projetada de acesso à creche, este destinado ao TRT; o terreno a leste tem, pelo seu lado esquerdo a área retro descrita, pelo lado direito terreno de terceiro, na frente, a Travessa Prudente de Morais e pelos fundos o terreno da Creche projetada, destinando-se à construção da sede da Justiça Federal.
 
-Art. JQ - Os imóve is de que trata esta lei rever - terão ao patrim ônio do Estad o, caso não sejam utiliz ados para o fim indic ado no art. lQ, dentr o do prazo de 12 (doze ) meses , con tados a parti r da data da assin atura da escri tura de doaçã o.
+**Art. 3º** - Os imóveis de que trata esta lei reverterão ao patrimônio do Estado, caso não sejam utilizados para o fim indicado no art. 1º, dentro do prazo de 12 (doze) meses, con tados a partir da data da assinatura da escritura de doação.
 
--2 -
+. o n. OFICIAL •/2: 04/191.
 
-Ar t. 49 - A Pr oc ur ad or ia Ge ral do Es tad o, atr av és da Pr oc ur ad or ia do Do mí nio , pro mo ve rá a do s ato s ne ce ss ár io s à ela bo raç ão ef eti va çã o da do aç ão au es ta Le i. to riz ad a po r
+-2-
 
-Ar t. SQ - Es ta Le i en tra de su a pu bli ca çã o, rev og em vig or na da ta ad as as di sp os içõ es em co nt rá rio .
+**Art. 4º** - A Procuradoria Geral do Estado,
 
-PALÃCIO DO GOVERNO DO EST ADO DA PA em Jo ão Pe sso a, :rn de mà rçó de 19 94 ; 10 69 da Pr RAfBA, da Re pú bli ca . oc lam aç ão
+através da Procuradoria do Domínio, promoverá a elaboração dos atos necessários à efetivação da doação autorizada por esta Lei.
+
+**Art. 5º** - Esta Lei entra em vigor na data
+
+de sua publicação, revogadas as disposições em contrário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA,
+
+em João Pessoa, 30 de março de 1994; 1068 da Proclamação da República.
+
+GOVERNADOR

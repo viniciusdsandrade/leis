@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.508, de 03 de abril de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \* '" Certifico. para .os \l.t:~ pu~~da de~QOOEs fin\OeSs·~U;a~:1B
 
 \_ • • • ;\:" •

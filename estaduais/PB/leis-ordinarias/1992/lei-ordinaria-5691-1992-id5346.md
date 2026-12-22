@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.691, de 22 de dezembro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 c;ov l'.l~NO PA "" R i\lllA
 
 LI!! N.0 !io.6~~ do 22 ele 1i ~2 "" n!i~Õe eobro o limite ~R nbert ura U-. êi'á.l,l Loc p:u'k.\_lemaritrJ.rQli.

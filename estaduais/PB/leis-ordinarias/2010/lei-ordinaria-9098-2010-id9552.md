@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.098, de 07 de maio de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9.098 ,DE 07 DE AUTORIA: DEPUTADO BRANCO MENDES
 
 Dispõe sobre a elaboração de campanha de prevenção e detecção precoce do câncer de boca, e dá outras providências.

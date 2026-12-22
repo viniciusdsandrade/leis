@@ -13,32 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.901, de 05 de outubro de 2012
 
-Ci;rtifico , para 0$ (! cvhkEi 1lns, que \'1 5\3
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi publi c.[I(ja no DOE, NO S lO DOIa, ~.:.T L\_.LQ\_..1.~a / .-<" .1 " , / ' /' \_\_ .• ~.::Q1...~........i.,0...,... Gerência Exo ~ \Jti'/3 ~~ H,r :l/:-lr o 012 1\ ((l S (J l eGjslaç~o da C ·.~ ~ r1 C:-ril j~\) (.,Ul( ~ rnador
+Certifico, para os devidos fins, que esta
 
-LEI N° 9.901 ,nE 05 DE aUTUARO DE 2012 AUTOIUA: DEPUTADO ASSIS QUINTANS
+LEI foi publicada no DOE, Nosta Data, 971 10 12012 Lera Gerencia Executiva da Registra de Atos d Legislação da Casa Civil do Governador
 
-Dispõe sobre a implantação de um serviço denominado " Disque Álcool" que servirá para deuunciar condutores de veículos motorizados que abusam na ingestão de bebidas alcoólicas, além do limite permitido, no trânsito do Estádo da Paraíba.
+ESTADO DA PARAÍBA
+
+LEI N° 9.901 , DE 05 DE OUTUBRO DE 2012
+
+AUTORIA: DEPUTADO ASSIS QUINTANS
+
+Dispõe sobre a implantação de um serviço denominado "Disque Álcool" que servirá para denunciar condutores de veículos motorizados que abusam na ingestão de bebidas alcoólicas, além do limite permitido, no trânsito do Estado da Paraíba.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreta c cu sanciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art.1** ° fica instituído, no Estado da Paraíba, o serviço "Disque Álcool", a fim de acolher e encaminhar denúncias a respeito de pessoas alcoolizadas conduzindo veículos motori zados.
+**Art. 1°** Fica instituído, no Estado da Paraíba, o serviço "Disque Álcool", a fim de acolher e encaminhar denúncias a respeito de pessoas alcoolizadas conduzindo veículos motorizados.
 
-**Parágrafo único.** Deverá ser criado um número de telefone (0800-) para o registro de denúncias .
+**Parágrafo único.** Deverá ser criado um número de telefone (0800-) para o registro de denúncias.
 
-**Art. 2°** O Disque Álcool Funcionará como um a instància de recebimento de denúncias que serão encaminhadas ao sistema de Segurança Pública com a fin alidade de serem tomadas as providências elc est il o para pcnalizar a pessoa que estcja conduzindo veículo motorizado sob ingestão de bebidas alcoólicas além do limite permitido em Lei.
+**Art. 2°** O Disque Álcool funcionará como uma instância de recebimento de denúncias que serão encaminhadas ao sistema de Segurança Pública com a finalidade de serem tomadas as providências de estilo para penalizar a pessoa que esteja conduzindo veículo motorizado sob ingestão de bebidas alcoólicas além do limite permitido em Lei.
 
-Art. 3" As penalidades aos infratores são aquelas
+**Art. 3°** As penalidades aos infratores são aquelas previstas no Código Nacional de Trânsito.
 
-~t previstas no Código Nacional de Trânsi to .
+ESTADO DA PARAÍBA
 
-Art. 4" Esta Lei depois de sancionada será veiculada nos meios de comunicação a título de divulgação.
+**Art. 4º** Esta Lei depois de sancionada será veiculada nos meios de comunicação a título de divulgação.
 
 **Art. 5°** Esta Lei entra em vigor após a publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAíBA, em João Pessoa, 05 de ou tubro , de 2012; 1240 da Proclamação da ~e~blica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de outubro , de 2012; 124° da Proclamação da República.
 
-\L~(1 RICARDO VIEIRA COUTINHO Governador
+cardo
+
+RICARDO VIEIRA COUTINHO
+
+Governador

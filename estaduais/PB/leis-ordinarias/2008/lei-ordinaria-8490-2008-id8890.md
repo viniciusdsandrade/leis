@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.490, de 11 de março de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico. para os d!Wkfos fins, que esta t E 1 foi publicada no D O E, •) 9 ~ta r~~-"i~\_\_t,\_0\_3\_il008 \_\_\_ L/\_0ITTQ ~·J; ' <cL .·.~erênéiãEÃecutiva de Registro de Ato~ 'teaislai;ão .... , da Casa Civil do Governado
 
 ESTADO DA PARAÍBA

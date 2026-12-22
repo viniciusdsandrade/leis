@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.531, de 30 de novembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi publicada no DO r , Ne••• Da.a/llL.\_/:i\_j)lofl G [/~.;J.s:~~Sd0\_ .. \_~&::. erênç!a Executíva de Heghtiú da Ato:; li LegtstaçAo da Casa Civil do Governador

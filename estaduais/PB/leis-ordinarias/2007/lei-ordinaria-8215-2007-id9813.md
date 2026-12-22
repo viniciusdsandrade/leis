@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.215, de 14 de maio de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, Qfle esta L,EI foi publicadn no DOE, n~.sta Oalil
 
 -v: e:~!-'\/~ 7t:Q& . c. ' '1;11~·- -à~rêncla E.xacutrva do R~stro eda Atos ESTADO DA PARAÍBA lo!J•Gtao;a•JdoC""'CMI --o•

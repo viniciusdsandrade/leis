@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.289, de 17 de dezembro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Dcnomina de Satnrnino Gil de Medeiros a PB 293, trecho que inicia no município de Malta e chega ao município de Vista Scrrana.
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Podcr Legisllltivo decreta e cu sanciono a seguinte Lei:

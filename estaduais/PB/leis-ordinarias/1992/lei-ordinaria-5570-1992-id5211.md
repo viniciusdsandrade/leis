@@ -13,26 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.570, de 13 de abril de 1992
 
-GOVÊ RNO DA PARAIBA
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
+GOVÊRNO DA PARAIBA
 
 LEI N. 0 5.570 , de 13 de abril de 19 92
 
-Recon hece de utilid ade públi ca a Asso- ciaçã o Comu nitári a Grupo de Apoio dos Amigo s e Mora dores do Conde , com sede e foro na cidad e do Conde , neste Estado e dá outra s provi dênc ias.
+Reconhece de utilidade pública a Associação Comunitária Grupo de Apoio dos Amigos e Moradores do Conde, com sede e foro na cidade do Conde, neste Estado e dá outras providências.
 
-O GOVE RNAD OR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica recon hecid a de utilid ade públi ca a Associa ção Comu nitári a Grupo de Apoio dos Amigo s e Mora dores do Conde , com sede e foro na cidad e do Conde , no Estad o da Paraí ba.
+Art. lQ - Fica reconhecida de utilidade pública a Associação Comunitária Grupo de Apoio dos Amigos e Mora dores do Conde, com sede e foro na cidade do Conde, no Estado da Paraí ba.
 
-Art. 2Q - Esta Lei entra rá em vigor na data de sua publi cação .
+Art. 2Q - Esta Lei entrará em vigor na data de sua publicação.
 
-Art. 3Q - Revog am-se as dispo siçõe s em contr ário.
+Art. 3Q - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 13 de abril de 1992; 104Q da Procl amaç ão da Repú blica .
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 13 de abril de 1992; 104Q da Proclamação da República .
 
 GOVERNADO
 
-Inald o Rocha Leitã o Secre tário da Cidad ania e Justi ça
+Inaldo Rocha Leitão Secretário da Cidadania e Justiça
 
-CAE/n vs
+CAE/nvs
 
 ~AOO NO D. OFICIAL DEJTA DATA \_\_ ).!\_\_ t:/~ / 19~ .\_\_$

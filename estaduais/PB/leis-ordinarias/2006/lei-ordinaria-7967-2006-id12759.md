@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.967, de 06 de abril de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO orARIO OFIGIAL
 
 ., ESTADO DA PARAÍBA NE ST/\ Cf. r!" EM:•.T...\_. \_I Lt I tO 6 CU8 Civil "d'~"'Gii'~ ';-;'~;;-d'';;-

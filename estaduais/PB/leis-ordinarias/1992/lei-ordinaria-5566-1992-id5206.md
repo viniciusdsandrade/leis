@@ -13,33 +13,37 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.566, de 08 de abril de 1992
 
-- GOVERNO DA PAR AÍBA
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
+- GOVERNO DA PARAÍBA
 
 LEI N. 0 5.56 6 , de os de abri l de de 19 92
 
-Exti ngue e tran sfor ma carg os de prQ vime nto em com issão no Serv iço Civ il do Pode r Exec utivo e dá outr as ,ffi:o vidên · cias .
+Extingue e transforma cargos de prQ vimento em comissão no Serviço Civil do Poder Executivo e dá outras ,ffi:ovidên · cias.
 
-O GOVEI~NADOR DO EST ADO DA PAR AÍBA : Faço sabe r que o Pode r Legislativo decre ta e eu sanc10no a seguinte Lei:
+O GOVEI~NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 19** - Fica o Chef e do Pode r Exec utivo auto riza do a. extin guir, por Dec reto , 30% (trin ta por cent o) dos carg os de prov imen to em co miss ão dos órgã os inte gran tes na Adm inist raçã o Dire ta e Indi reta do Pode r Exec utiv o.
+**Art. 19** - Fica o Chefe do Poder Executivo autorizado a. extinguir, por Decreto, 30% (trinta por cento) dos cargos de provimento em co missão dos órgãos integrantes na Administraçã o Dire ta e Indi reta do Pode r Executivo.
 
-**Art. 29** - Em subs titui ção aos carg os exti ntos na for ma do artig o prec eden te, pode rá o Chef e do Pode r Exec utiv o, por Dec reto , es- tend er às Secr etar ias de Esta do e órgã os inte gran tes da Gov erna dori a, a função de Asse ssor de Gab inete , prev ista no art. 13, da Lei 5.40 4 de 17.0 5.91 ,em núme ro de atê 03(t rês) por órgã o ou secr etar ia.
+**Art. 29** - Em substituição aos cargos extintos na for ma do artigo precedente, poderá o Chefe do Poder Executivo, por Decreto, estend er às Secr etar ias de Esta do e órgã os inte grantes da Governadoria, a função de Assessor de Gabinete, prevista no art. 13, da Lei 5.404 de 17.05.91,em número de atê 03(três) por órgão ou secretar ia.
 
-**Art. 39** - Os valo res do venc imen to e da grat ifica ção de exer cíci o dos carg os clas sific ado s nos símb olos DAS e DAI ficam reaj usta - dos na form a da tabe la anex a a esta Lei. Pará graf o únic o - A fixa ção a que se refe re o capu t dest e artig o será exte nsiv a, conf orme o caso , aos carg os com issio nado s corr es pend ente s da Adm inist raçã o Autá rqui ca e Fund acio nal do Pode r Exec utiv o.
+**Art. 39** - Os valores do vencimento e da grat ificação de exercício dos cargos classificados nos símbolos DAS e DAI ficam reajustados na forma da tabela anexa a esta Lei.
 
-**Art. 49** - os valo res dos símb olos SE-3 e SE-4 , serã o fixa dos por Dec reto , resp eita do o limi te máxi mo de até 0,7( sete décim os) da retr ibui ção do símb olo SE-2 .
+**Parágrafo único** - A fixação a que se refere o caput deste artigo será extensiva, conforme o caso , aos cargos comissionados corres pendentes da Administração Autárquica e Fund acional do Poder Executivo.
 
-**Art. 59** - Esta Lei entr a em vigo r na data de sua public ação , prod uzin do seus efei tos fina ncei ros a part ir do dia 19 de març o de 1992 .
+**Art. 49** - os valores dos símbolos SE-3 e SE-4 , serão fixados por Decreto, respeitado o limite máxi mo de até 0,7(sete décimos) da retribuição do símbolo SE-2.
 
-r - - - - ------- 1191.JCAUO NO D. OFICIAL DESTA r;;;,TA ..• ..\_ffj\_\_\_ / 19~. ADOR.
+**Art. 59** - Esta Lei entra em vigor na data de sua publicação, produzindo seus efeitos financei ros a partir do dia 19 de março de 1992.
 
-**Art. 69** - Revogam-s e as disposiçõ es em contrário .
+r---- ------- 1191.JCAUO NO D. OFICIAL DESTA r;;;,TA ..• ..\_ffj\_\_\_ / 19~. ADOR.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 08 de abril de 1992; 1049 da Proclamaç ão da República .
+**Art. 69** - Revogam-se as disposições em contrário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 08 de abril de 1992; 1049 da Proclamação da República.
 
 ~LD-0 ~ CU HA GOVERNADOR
 
-\NEXO rABELA 3ERVIÇO CIVIL DA ADMINISTRAÇÃO DIRETA DO PODER EXECUTIVO ;RUPO: DIREÇÃO E ASSESSORAMENTO SUPERIOR ;ô DIGO: DAS-10 O
+\NEXO rABELA 3ERVIÇO CIVIL DA ADMINISTRAÇÃO DIRETA DO PODER EXECUTIVO ;RUPO: DIREÇÃO E ASSESSORAMENTO SUPERIOR ;ôDIGO: DAS-10O
 
 ~ I V E I S R E T R I B U I ç Ã o
 

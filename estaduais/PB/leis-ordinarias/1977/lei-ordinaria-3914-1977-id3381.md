@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.914, de 08 de setembro de 1977
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 DIÁRIO OFICIAL - Domingo, 9 de outubro de 197"/
 
 -- l.El t!O 3 . 91•1 IX U~ t'f: S~TETrol\0 J"!!=: i 9 77 --- IX1.ta o Dbtdto d111 Pi.c..-~ \_ dtÍ .outros P'O'Ii d(-.'}C lf.,.J •

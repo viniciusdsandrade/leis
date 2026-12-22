@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.196, de 09 de julho de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 G", rênçi:1 t;,·.(; ::L!L\{~l de F(q]i:, i ~'i dr, , I, ;,.::' t; Lt'lj,~~klr.ji:' J: Cas8 C:','ii da GO\,6rf1<.lCj,y
 
 LEI N° 9.196 , DE 09 DE JULHO DE 2010 AUTORIA: PODER EXECUTIVO

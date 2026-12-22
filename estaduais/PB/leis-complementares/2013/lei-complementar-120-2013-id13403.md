@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 120, de 06 de março de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 C!l.rtlflco, p:"r~·: ';i, ';'""":'-~:.' fins, que esta U] C~i,,:;", ...... i ,:, [c'; ,)<7ttitadil f'.'J t, 0. E.
 
 LEI'. COMPLEMENTAR 120 , DE 06 DE MARÇO DE 2013. AUTORIA: PODER JUDICIÁRIO

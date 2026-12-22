@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 59, de 15 de abril de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que este DOCUMENTO foi publicado no DOE, s í - l, \* . iw .. A i rs!J
 
 A S S EM B LÉIA GerNcia Emotiva de Registro de Atos e LEG IS LA TIV A Lcgbbelo da Caso Civil do Gavemodor DG ESTADO DA PARAlSA

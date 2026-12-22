@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.915, de 08 de setembro de 1977
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 DIÁRIO O F ICIAL - Domingo, 9 de ontubro de 1977
 
 Crie o Dhtr1to de Silo P&dro,no 1'\.mlo!pio do Ocgoa Seca, a d8 outra• prov1dônoica.

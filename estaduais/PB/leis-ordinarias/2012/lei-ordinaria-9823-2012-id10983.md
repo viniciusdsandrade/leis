@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.823, de 06 de julho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, pa;;) os devirio~ í\ !~ :' . q '." ~ ~ ~t n LE~ foi publi c',Li :' ;. ., \::>::i ,:: ,
 
 Nos t" ";">-. ,.. Og ii . () :i-. '';;-dD/~ ;- \_\_\_lLPI0.. ... .. . .0 i?\ ..;,. ':li. .... '.' , G&10: .\: :.;.: •... .... . " .,:.. , • . ~ •~ " Lc ~l ; ~':- J; i~ .~. :) i j •.! (: .• ;' .; ':~., , \_ ..: ,\_ :.' ~ , :', : . ' .-: ';.i

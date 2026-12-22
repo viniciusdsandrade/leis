@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 326, de 10 de março de 2026
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que este D O CU M EN TO foi publicado no Nesta
 
 ESTADO DA PARAÍBA (lêrinciã Executiva de Registro de Atos e ASSEMBLÉIA LEGISLATIVA LcabilacSo da Casa Civil do Governador "Gabinete da Presidência"

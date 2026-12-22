@@ -13,36 +13,41 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.583, de 19 de maio de 1992
 
-GOVÊ RNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5. 583 , de 19 de maio de 19 92
+LEI N.° 5.583 , de 19 de maio de 1992
 
-Altera a Estru tura Organ izacio nal Básica do Poder Execu tivo, e dá outras provid ências .
+Altera a Estrutura Organizacional Básica do Poder Executivo, e dá outras providências.
 
-O GOVE RNAD OR DO ESTAD O DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - A Estru tura Organ izacio nal Básica do Poder Execu tivo, de que trata a Lei nQ 3.936 , de 22 de novem bro de 1977, com as altera ções da Lei nQ 5.404 , de 06 de maio de 1991, fica modificada de confor midad e com o dispo sto nesta Lei.
+**Art. 1º** - A Estrutura Organizacional Básica do Poder Executivo, de que trata a Lei n° 3.936, de 22 de novembro de 1977, com as alterações da Lei n° 5.404, de 06 de maio de 1991, fica modificada de conformidade com o disposto nesta Lei.
 
-Art. 2Q - A Secre taria da Cidad ania e Justiç a passa a denom inar-s e SECRETARIA DA JUSTIÇ A, CIDADANIA E MEIO AMBIE NTE.
+**Art. 2º** - A Secretaria da Cidadania e Justiça passa a denominar-se SECRETARIA DA JUSTIÇA, CIDADANIA E MEIO AMBIENTE.
 
-Art. 3Q - Para os efeito s do artigo anter ior fica denomina do de Secre tário da Justiç a, Cidad ania e Meio Ambie nte, o Cargo de Secre tário da Cidad ania e Justiç a.
+**Art. 3º** - Para os efeitos do artigo anterior fica denominado de Secretário da Justiça, Cidadania e Meio Ambiente, o Cargo de Secretário da Cidadania e Justiça.
 
-Art. 4Q - À Secre taria de Justiç a, Cidad ania e Meio Ambie nte, órgão de prime iro nível hierár quico na Admin istraçã o Estadual, vincu la-se a SUPERINTEND~NCIA DE ADMINISTRAÇÃO DO MEIO AMBIENTE (SUDEMA) •
+**Art. 4º** - À Secretaria de Justiça, Cidadania e Meio Ambiente, órgão de primeiro nível hierárquico na Administração Estadual, vincula-se a SUPERINTENDÊNCIA DE ADMINISTRAÇÃO DO MEIO AMBIENTE (SUDEMA) .
 
-Art. 5Q - Fica revoga da a alínea ~' do inciso
+**Art. 58** - Fica revogada a alínea e, do inciso
 
-art. 8Q da Lei nQ 5.404 de 06 de maio de 1991.
+**Art. 88** da Lei ne 5.404 de 06 de maio de 1991.
 
-CAE/n vs
+CAE/nvs ROLICADO NO D. OFICIAL
 
-.- .r c A D 0 N O D. OFICIAL DESTA DATA ta 2 \_ J \_\_J )5 / lt~ REPUBLICADO NO DE:STA DATA D. OFICIAL 1 eA llN !T E av IL Em\_j\_/J fJ? { 1~!J:t:' GABINETE CIVIL DO G P \_. /
+|  | DESTA DATA | REPUBLICADO NO D. OFICIAL |
+|---|---|---|
+| 1 201. | 05 / 1992 | DESTA DATA |
+|  |  | Em dl1_ 05:193 |
+
+LEINETE CIVIL DO GOVERNADOR GABINETE CIVIL DO GOALESHBOR 1
 
 -2-
 
-**Art. 60** - Esta Lei entrar á em vigor na data de sua publica ção.
+**Art. 6º** - Esta Lei entrará em vigor na data de sua publicação.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa , 19 de maio de 1992; 1040 da Proclam ação da Repúbl ica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de maio de 1992; 1048 da Proclamação da República.
 
-~~- ' GOVERNADOR
+MALDO CUNHA TAO GOVERNADOR
 
-Inaldo Rocha Leitão Secret ário da Cidada nia e Justiç a
+Inaldo Rocha Leitão Secretário da Cidadania e Justiça

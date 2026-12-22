@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.647, de 28 de agosto de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 li GOVERNO DA PARAÍBA
 
 LEI N. 0 s.647 , de 28 de agosto de 19.l2

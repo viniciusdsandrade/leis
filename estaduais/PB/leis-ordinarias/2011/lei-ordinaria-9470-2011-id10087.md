@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.470, de 11 de outubro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos iins, que esta
 
 LEI foi publicada no DOE. Ne.'. at';!~ (51. tJé? . J.~CJ./f /J07CA (. 0! ·C.i\ Z-c",'1" GerêncJa Executiva de Registro de AIos e legislaÇlo da Casa Civil do Governador

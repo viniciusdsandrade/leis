@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 99, de 25 de maio de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 C>.,';;;k';]. pam os dGVfdO$ ns, que éS~~ :' \_: :'~ ,; ";,', i:,,:;::.~,jT!~'~ f) i''j~, c~~d:J';o DDt,
 
 ESTADO DA PARAÍBA

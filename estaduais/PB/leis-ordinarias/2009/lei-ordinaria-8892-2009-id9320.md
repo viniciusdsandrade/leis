@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.892, de 23 de setembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico , para os devidos fins, <l'.lê esta
 
 lEI foi publicada no DOE, neste Data .L 03 L D'f ~7~'CG~~ r~~:~~~~~~q~'\_\_\_\_\_ \_ ESTADO DA PARAÍBA Gwénciê Execllt:va de Reg:slro de J\,ng (I. ASSEMBLÉIA LEGISLATIVA l en'!:':üçtio c!Lt C~Sil Civil do GO.... 6ma d~r Casa de Epitácio Pessoa

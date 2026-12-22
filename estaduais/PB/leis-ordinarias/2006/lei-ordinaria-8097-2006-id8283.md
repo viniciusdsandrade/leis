@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.097, de 01 de novembro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO N ..... O DIARIO OFICIAl Nt.::HA DATA EM· ~ Ca~-;;· c lVI/ .:J.J..../ OG ......./. ..C:o G ............\_\_\_
 
 \* overnador

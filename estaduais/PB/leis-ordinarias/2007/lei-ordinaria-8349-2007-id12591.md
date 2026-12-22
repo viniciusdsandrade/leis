@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.349, de 19 de outubro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 é crtliico, pará os devidos fins, que esta
 
 LEI foi publicada no DOE, nesta Data .21 , (O IOi . .4u s. , Gerênci;i:;;ecutiva de Registro de Atos e' Leg<slação da Casa Civil do Governador

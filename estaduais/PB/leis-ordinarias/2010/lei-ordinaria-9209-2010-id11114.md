@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.209, de 03 de agosto de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N" 9. 209 ,DE 03 DE AGOSTO DE 2010 AUTORIA: DEPUTADO RUY CARNEIRO
 
 Estadualiza a Rodovia que liga o Município de Salgado de São Félix ao Município de Mogeiro, e dá outras providências.

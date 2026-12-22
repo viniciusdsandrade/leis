@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.127, de 27 de maio de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 -·:t~rtifico. para os devidos fins, q,.;ó: i~.sl{-
 
 I\_EI foi publicada no DOE, nesta Data

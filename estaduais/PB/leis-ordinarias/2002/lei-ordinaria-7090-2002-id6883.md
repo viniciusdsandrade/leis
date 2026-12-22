@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.090, de 19 de junho de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 REPUBLICADO DIAHIO OFICIAL DESTA OAT/\
 
 GABINETE DO GOVERNADOR

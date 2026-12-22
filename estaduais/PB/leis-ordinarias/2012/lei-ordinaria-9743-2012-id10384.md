@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.743, de 08 de junho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os aevidos fins, QIW %'0
 
 LEI foi publicada no D~-'" , N•• t~ Data, º-7-./-;:Qk ,,', :iJ "1'1 -LG :::;;;l,~2d:,\_v."2\",\_.:;;-tÍ",, erêne,:ia E)(&cmiy~'l de f~;oogf~;tl-(' Ij; ,ldJ" ~." Legistação da Casa Givi! do ü{)VarM(!r:;,

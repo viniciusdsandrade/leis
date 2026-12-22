@@ -13,32 +13,34 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 65, de 19 de outubro de 1995
 
-4- & Q
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
 ESTADO DA PARAÍBA
 
-Casa de Epitácio Pessoa
+ASSEMBLÉIA LEGISLATIVA Casa Epitácio Pe550a
 
-DECRETO LEGISLATIVO N-
+DECRETO LEGISLATIVO N- 65/95
 
-F I C A A P R O V A D O 0 N O M E D O :::n g e n h e i ■■■■ RO JOSÉ MARQUES MARIZ, ARA 0 C U - PAR 0 CARGO DE CONSELHEIRO CO T R I B U N A L D E C O N T A S D O ESTADO.,
+FICA APROVADO O NOME DO ENGENHEIRO JOSÉ MARQUES MARIZ, PARA OCUPAR ° CARGO DE CONSELHEIRO TRIBUNAL DE CONTAS DO ESTADO.
 
-A
+A ASSEMBLÉIA LEGISLATIVA DECRETA
 
-F' i c a aprovado o nomo do E n 3 e n h o ir o A r t: .. io .. o c:a r g o do C o n r»o l h o i r o do T r ib u n a I JOSÉ MARQUES MARIZ? para ocupai
+**Art. 1º** - Fica aprovado o nome do Engenheiro
 
-L í lí C o n í: a s .Ml do E s t ad o da P ara í ba „
+JOSE MARQUES MARIZ: para ocupar o cargo de Conselheiro do Tribunal
 
-r a » >.\* \*\*, Í ,\* , i... fc. I v U ív. í 1 1 I <:t V; IVi \ I
+de Contas Estado da Paraíba.
 
-A r t: .. 2 o « 1::. l t\*. | t í\*\* í í I
+Art. 2o" - Este Decreto Legislativo entra em vi.
 
-sua p u b I i c:aç:aa M o i «•< " na d a ta de
+901 data de sua publicação.
 
-R e v o g a i)! se •• .Ml ««% .•«1 d i s p o s i ç o t<:> v.> M f ôm A r t. 11
+Art:. 30.- Revogam-se as disposições em contra-
 
-ii
+rio.
 
-L E G I S L A T I V A DO ESTADO DA PA PACO DA ASSEMBLÉIA R A x13A , EM DE OUTUBRO DE 1995.,
+DA ASSEMBLÉIA LEGISLATIVA DO ESTADO PA..
 
-CARLOS MARO UNGA PR ES
+RAÍBA, EM 19 DE OUTUBRO DE 1995.
+
+CARLOS MARQUI

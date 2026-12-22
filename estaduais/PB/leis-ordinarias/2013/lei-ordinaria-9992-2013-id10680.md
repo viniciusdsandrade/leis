@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.992, de 29 de maio de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 EST ADO DA PARAÍBA ASSEMBLEIA LEGISLA TIV A Casa de Epitácio Pessoa
 
 LEI N° 9.992, DE 29 DE MAIO DE 2013. AUTORIA: DEPUTADO FREI ANASTÁCIO

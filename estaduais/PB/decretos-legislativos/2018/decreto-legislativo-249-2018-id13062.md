@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 249, de 19 de abril de 2018
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAÍBA ASSEMBLEIA LEGISLATIVA CASA DE EPITÁCIO PESSOA GABINETE DA PRESID!NCIA
 
 DECRETO LEGISLATIVO Nº 249, DE 19 DE ABRIL DE 2018.

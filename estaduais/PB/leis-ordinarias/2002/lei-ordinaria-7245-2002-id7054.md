@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.245, de 27 de dezembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO DIÁRIO OFICIAL NESTA DATA Em, act ( /[.), 1Qi(. 7?1 ~ ESTADO DA PARAÍBA
 
 LEI N°7.245 , DE 27 DE DEZEMBRO DE 2002

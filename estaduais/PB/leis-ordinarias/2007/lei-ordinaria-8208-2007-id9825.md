@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.208, de 07 de maio de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Cortlfico, para os devidos fins, que Li .; LE~r·pallllcád;;;r&•rtnta.Oak . I fi .1< , Í/V! €> J W.CAA -;;, 0V \_ Gmên~·~xecutl; do Registro <I& Atos e 1 f'I\W•!a~1e Cae~ Civil do~
 
 ESTADO D \PARAÍBA

@@ -13,26 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.470, de 20 de novembro de 2003
 
-PUBLICADO DIÁllIO OFICIAL NESTA DA'T'A
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Em, .JiL .IÂ L 0.3 QASINETE CMl OÔGOVESBAOOR
+PUBLICADO DIÁRIO OFICIAL NESTA DATA Em 211 11 1 03 SABINETE CIVIL DO GOVEBNADOR.
 
 ESTADO DA PARAÍBA
 
-LEI N.º 7 .470 , DE 20 DE NOVEMBRO DE 2003
+LEI N.° 7.470 , DE 20 DE NOVEMBRO DE 2003
 
 Concede Título de Cidadania Paraibana ao enxadrista Klebber Maux Dias e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei;
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 1º** - Rca concedido o título de Cidadania Paraibana ao enxadrista Klebber Maux Dias.
+**Art. 1º** . Fica concedido o título de Cidadania Paraibana do enxadrista Klebber Maux Dias.
 
-**Art. 2º** - Esta lei entrará em vigor na data de sua publicaçõo.
+**Art. 2°** - Esta lei entrará em vigor na data de sua publicação.
 
 **Art. 3°** - Revogam-se as disposições em contrário.
 
-Pessoa, 20 j ,. · · PALÁCIO DO GOVERNO DO ESTADO 9k-~RAÍBA. em Joõo "" oo~m"'° Oo "'°'" " óo "='omooOo ~
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 20 de novembro de 2003: 115° da Proclamação da República.
 
-Governador
+CÁSSIO CUNHA tIMA- Governador

@@ -13,18 +13,29 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.510, de 25 de novembro de 1991
 
-LEI Nc::> - 5-5.1..C> .1.. 9 9 .:1. -
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Denomina de Escola Estadual de lo, Grau "Maria Teotônio Teódulo" a Escola Estadual do Si tio Limoli'iro no Município de Santana dos Garrotes,PB.
+EBTADO DA PARAIBA
 
-O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAIBA Faço saber aue a Assembléia Legislativa Decreta e eu, com fundamento no parágrafo 7o., do art. 65, da Constituiç~o do Estado da;Paraiba, promulgo a seguinte•
+ASSEMEL TAILECTSLATE VA Casa de Epi tacio Pessoa
 
-UE I
+| LEI | No. | 5-510 |
+|---|---|---|
+| de 25 de |  | novembro 1991- |
+|  |  | Denomina de Escola Estadual de |
+|  | 10. Grau | "Maria Teotônio Teódulo" |
+|  | Escola | Estadual do Sítio Limoeiro no |
 
-**Art. 1.** - Fica denomipada de Es1:CJla Estadual df! .t. Grau Ma~ia Teot6nio Teódulo, a atual ~scola Estadual do Sitio Limoeiro, no Muni~íoio de Santana dos Garrote~-PB.
+Município de Santana dos Garrotes, PB.
 
-**Art. 2.** Esta Lei entraré em vigor na data de sua publicaç:lo,
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAIBA Faço saber que a Assembléia Legislativa Decreta e eu, com no parágrafo 70., do art. 65, da Constituição do Estado da Paraíba, promulgo a seguinte:
 
-GABINETE DA PRESIDENCIA DA ASSEMBLÉIA LEGISLATIVA Dà'ESTADO DA PARAIBA. em Jo:lo Pessoa. 25 dtj novembro de 1991
+4 E I
 
-// 9/
+**Art. 1.** - Fica denominada de Escola Estadual de 1. Grau Maria Teotônio Teódulo, a atual Escola Estadual do Sítio Limoeiro, no Mundeídio de Santana dos Barrotes 7B.
+
+**Art. 2.** - Esta entrara em vigor na data de sua publicação.
+
+**Art. 3.** - Revogam-se as disposições em contrário-
+
+GABINETE DA PRESIDENCIA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAIBA, em João Pessoa, 25 de novembro de 1991

@@ -13,28 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.619, de 15 de julho de 2008
 
-ESTAOO IM. PARAíBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI NU 11.1'19 ,nE I~ OI': J" LI 10 OE 2008
+Certifico, para os devidos fins.
 
-""tflriz>I I'ode,' Executivo >I o illstlllar bcrçílrios c cl'cches nos presidios c penitenciárias femininos.
+E) Mi publicada no DOE, nesta Dat 16/ 07108 • Se
 
-o GOVERNAIlOR DO ESTADO DA PARAíBA: Faço saber que o Poder Legislativo dccrcta e cu sancio no a seguinte Lci:
+Gerênce Executiva de Registro de Atos e Legistação da Casa Civil do Govemador
 
-A,'t, I" Fico () Poder I'XCC Ulivo aUlo r';zado " instol"r herçários e creches nos presídios c n<l~ penitcnciárias dc.stinadas à privação de liherdade de mulheres.
+ESTADO DA PARAÍBA
 
-PlInígnlfo Imko. Tanio IlS berçários como as creches deverào contar COI11 equipe multidiscipli nar Dura ~llendil11ento ús crianças c llu lri 7cs,
+LEI N° 8.619 , DE 15 DE JULHO DE 2008
 
-Art. 2" Fiea o Poder ExeclItivo autorizado a firmar <.:on vênios eom Orgllllizaçücs Não Governa11le ntais com o escopo de garantir o atendimento ao disposto no Ar\. 10 da presente Lci.
+Autoriza • Poder Executivo a instalar berçários e creches nos presídios e penitenciárias femininos.
 
-Art. 3" A l11ulher privada de liberdade tem direito de amamentar seus mhos pelo tllCSmo lcmpo garantindo às mulheres trabal hadoras, em ambiente adcquHdo Cjue garanla a saúde das crianças,
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Art. ,f' Fica vedado o aleitamellto materno no interior de celas de pri sões e prcsidios.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 5" 12sta lei entra em vigor na data de sua Pllbl i caçiiO~
+**Art. 1°** Fica o Poder Executivo autorizado a instalar berçários e creches nos presídios e nas penitenciárias destinadas à privação de liberdade de mulheres.
 
-ESTAOO DA I>ARAíBA
+**Parágrafo único.** Tanto os berçários como as creches deverão contar com equipe multidisciplinar para atendimento às crianças e nutrizes.
 
-PALÁC IO DO GOVERNO DO ESTADO DA I> ARAí BA, el11 João Pessoa. I ~, de .lu 10,0 de 2008: 1200 da Proclamação da Repúbl ica.
+**Art. 2º** Fica o Poder Executivo autorizado a firmar convênios com Organizações Não Governamentais com o escopo de garantir o atendimento ao disposto no Art. I° da presente Lei.
 
-J /) ( \, CÁsS;U=CU~.lMA Governador
+**Art. 3º** A mulher privada de liberdade tem direito de amamentar seus filhos pelo mesmo tempo garantindo às mulheres trabalhadoras, em ambiente adequado que garanta a saúde das crianças.
+
+**Art. 4°** Fica vedado o aleitamento materno no interior de celas de prisões e presidios.
+
+**Art. 5°** Esta lei entra em vigor na data de sua publicação, t
+
+ESTADO DA PARAÍBA
+
+PALÁCIO DO GOVERNO DO ESTADO DA
+
+PARAÍBA, em João Pessoa, 15 de Julho de 2008: 120° da Proclamação da República.
+
+CASSTO CUNHA LIMA Governador

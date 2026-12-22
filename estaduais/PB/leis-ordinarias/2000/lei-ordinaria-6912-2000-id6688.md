@@ -13,22 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.912, de 17 de julho de 2000
 
-Publicado D" . llFSJ'A O Of·ic10/ · 'º"º ~m· ..<??\_. D AT~ ~lAbJ/'41.r, . . ;. 1 ·-·-·\_- •• ?$:\_\_\_ / ;(Q>~ '- • ,.\_ L10 '. -(;y1\_·;..;~-
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-<>.\_ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
+Publicado Diário Oficial DESTA DATA Em. 09 GABINET: 08/2000
 
-!.EI N.º 6.912. de 17 de julho de 2000.
+ESTADO DA PARAÍBA
+
+ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
+
+1.EI N.° 6.912. de 17 de julho de 2000.
 
 Concede o Título de Cidadão Paraibano ao Empresário e apresentador Carlos Massa
 
-O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA, faz saber que a Assembléia Legíslativa aprovou e eu, fulcrado nos Pqrágrafos 3° e 7°, do Art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA, faz saber que a Assembléia Legislativa aprovou e eu, fulcrado nos Parágrafos 3º e 7°, do Art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-**Art. 1°** Fica concedido o Título de Cidad.'.io Paraibano ao empresário e apresentador Carlos Massa.
+**Art. 1º** Fica concedido o Título de Cidadão Paraibano ao Empresário e apresentador Carlos Massa.
 
 **Art. 2°** Esta Lei entrará em vigor na data de sua publicação.
 
-**Art. 3°** Revogam-se as disposições em :;ontrário.
+**Art. 3º** Revogam-se as disposições em contrário.
 
-Paço da Assembléia Legislativ~do Estad da Pa aiba, "Casa de Epitácio Pessoa'', João Pessoa, 17 ~julho de 2000. '
+Paço da Assembléia Legislativa;do Estadq ‹la Paraiba, "Casa de Epitácio Pessoa", João Pessoa, 17 de julho de 2000.
 
-NOMINANDO Dlfl!IZ Presidente
+NOMINANDO DINIZ
+
+Presidente

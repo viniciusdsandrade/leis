@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.507, de 14 de novembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, qUg I3sla
 
 LEI foi publicadCl no DÇ: , No.t. Dat •• .J..!i.L...iL\_) :gc(j ; (/'MQ: J!::Í ~C~C\, C<:3 Gerênda Execuliva de Registro de Atv~ íS'~ LegIIIaQIo da Caaa CtvH do GO\lernador

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.811, de 27 de junho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAiBA ASSEMBLÉIA LEGISLATIVA Casa de Epltácio Pessoa
 
 LEI N° 9.811 DE 27 DE JUNHO DE 2012 AUTORIA: DEPUTADO JOÃO GONÇALVES

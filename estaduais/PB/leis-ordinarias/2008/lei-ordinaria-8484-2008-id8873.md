@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.484, de 09 de janeiro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifh:;. ,Ji;ira OB d e',II(1():: fi r'..:) , c.~ ; v 0Sté.
 
 ~5t;&.~t, ff1' \_, \_\_ :";~ Data tl.~ c;.o.,.!Z..~':'.~\_ Gerên ci ~. r~):B·~~ulj '!a de Heg istr;) ~ Atos (! leQ I~;a",: :~t~ ~f8 '.:f-'-:;,?' Ch'l! ( J(! G~i','J.;.'IJ~ 3d01

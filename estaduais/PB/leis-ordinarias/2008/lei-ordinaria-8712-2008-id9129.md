@@ -13,46 +13,58 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.712, de 05 de dezembro de 2008
 
-·,
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-':. ~": ,l JrI i.. ~' .,,, ~ ' -,-~.I!,;;·~-:" :"I'A. .. ,." E "cLniva (~e Re ...-l IS\íO Lti: .A,!0 ~ c: .".. ~..I.-= . :::f.. L. ':~.laC~() da C;;;s.a Civil do Govern.a·,-r
+Certifico. para os devidos fins, que esta
 
-ESTADO DA I'ARAÍI3A
+LEI foi publicada no DOE. nesta Data 06/42108
 
-L 1\_', I Nr" 8 . 7 :1 2 , DE O:l DE IJIo:ZEM13RO D E 2008
+Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
 
-Autol'izll a abel'tunl de C rédito Es pccial 110 ()n;alllcllto Gentl do Estado, 110 valo.' dc R$ 15,500.000,00 (quinzc milhões c quinhentos mil rca is), c di! outras 1)I'ovidências,
+ESTADO DA PARAÍBA
 
-O GOVERNADOR DO ESTADO DA PARAÍI3A:
+LEI N° 8.712 , DE 05 DE DEZEMBRO DE 2008
 
-Faço saber que o Podei' Legislati vo el eereta e eu sa nci ono <I seguinlc Lci:
+Autoriza a abertura de Crédito Especial no Orçamento Geral do Estado, no valor de R$ 15.500.000,00 (quinze milhões e quinhentos mil reais), e dá outras providências.
 
-Art. I" Fi ca o Pode r I~ xee ut i vo au tori /.aelo a ab l'ir, no Orçil lm:nto Cicral elo eo rrcllle exc rcíc io, em Cava r ela Uni ve rs idade I:::s tad ual ela Paraíba LJ[ PI3. C I'édit o I:spccia l até () va lor dc R$ 15.500.000.00 (q uin /.e milhões e quinhentos mil rcai s) . sob a seguinte class ili cac,:ão :
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-I - 22.000 - Secretari a cle Estado da Educação e Cu llUra;
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-II - 22.204 ·, Uni ve rsiclade I': stadua l da Pamib ~l ; II I - 13 - Culll11'a; IV 39 1 Patrimôni o H istó l'i co, Ártísli co e i\ rlJ u.:o lógico;
+**Art. 1°** Fica o Poder Executivo autorizado a abrir, no Orçamento Geral do corrente exercício, em favor da Universidade Estadual da Paraiba - UEPB, Crédito Especial até o valor de R$ 15.500.000,00 (quinze milhões e quinhentos mil reais), sob a seguinte classificação:
 
-V - 5083 - Edificações Pú blieas; V I - 230 1 - ExecuçJo de Obras Públicas; V II - 4 - Despesa de Capita l; V III - 4 - ln ves timcntos;
+I - 22.000 - Secretaria de Estado da Educação e Cultura;
 
-IX - 90 - Ap li cac,:ões Di l'ctas,
+II - 22.204 - Universidade Estadual da Paraíba;
 
-l'an'lg;nlfo único, () Decretu lJu e abrir o crédito e s pec i ~d autori zado nos termos !lo COp /I! deste arti go 1~lr ú o detalhillllento dos e lementos dc despcsas .
+II - 13 - Cultura;
 
-Art. 2" Pam abe rtura cio crédito especia l es pec ificado no
+IV - 391 - Patrimônio Histórico, Artístico e Arqueológico;
 
-**Art. 10** desta Lei , li ca o Governador du Estado au torizado a rema ne jar sa ldos de C1'éd itos ol'ça lll enl ári os vineu lados a ~
+V - 5083 - Edificações Públicas;
 
-ESTA DO DA PARAÍBA
+VI - 2301 - Execução de Obras Públicas;
 
-1- 30 .000 - I·:nclt·gos Cie rrtis do Estado; 11 - 30. 102 - l{ cc ursllS sob a Super v isão d a Scerctnria de Es tado da s Fina nças.
+VII - 4 - Despesa de Capital;
 
-Parág rafo IIIIICO . Para os lin s elesta L ei, ent enda-se por sa ldo de créd it o orça l1l en[úri o di spo ní ve l o va lor ele cré eli to orça ll1en[úri o não lI\ilii'.<lClo até a data ele plIblic<lção desta L ei, cleclu z id o das reservas orça mentári as e da prev isão de despesas aLé o enccrram ento do prese nte exe rcíc io I~nê!nc e iro.
+VIII - 4 - Investimentos;
 
-A rL 3" Esta Lei entra em v igo r n<l data de sua publi cação .
+IX - 90 - Aplicações Diretas.
 
-PALÁCIO no GOVERNO DO ESTADO DA PAR AIB A, em João Pessoa, O~) de ri c7.p. rnl)r o . el e 2008:
+**Parágrafo único.** O Decreto que abrir o crédito especial autorizado nos termos do caput deste artigo fará o detalhamento dos elementos de despesas.
 
-120 ela Proc lamação da Re plib l iCê! .
+**Art. 2º** Para abertura do crédito especial especificado no Art. 1° desta Lei, fica o Governador do Estado autorizado a remanejar saldos de créditos orçamentários vinculados aR
 
-JC/LL CASSIO CUNHA LIMA Governador
+ESTADO DA PARAÍBA
+
+1 - 30.000 - Encargos Gerais do Estado;
+
+II - 30.102 - Recursos sob a Supervisão da Secretaria de Estado das Finanças.
+
+**Parágrafo único.** Para os fins desta Lei, entenda-se por saldo de crédito orçamentário disponível o valor de crédito orçamentário não utilizado até a data de publicação desta Lei, deduzido das reservas orçamentárias e da previsão de despesas até o encerramento do presente exercício financeiro.
+
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 05 de dezembro, de 2008; 120° da Proclamação da República.
+
+CÁSSIO CUNHA LIMA Governador

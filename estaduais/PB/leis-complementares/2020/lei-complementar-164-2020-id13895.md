@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 164, de 21 de dezembro de 2020
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 .\*. Gerência Exe(ufiva de·~etistro. 'de ~to . eJegisJoçóo d.J '.-' ·~ CNi! ~ G~ v ~, "º ~ 'l RtiPUBUCADA 6M il~~.~~ • \*
 
 PoR GRRD :Do' iV~ 1)0 A-f\J6XV

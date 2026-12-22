@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.957, de 12 de julho de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 - GOVERNO DA P ARA1BA
 
 LEI N. 0 .5.957 , de 12 de julho de 19 94

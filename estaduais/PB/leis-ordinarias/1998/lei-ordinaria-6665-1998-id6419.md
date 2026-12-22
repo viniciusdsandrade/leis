@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.665, de 26 de outubro de 1998
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \* ESTADO DA PARA.ÚIA.
 
 LEI N.º 6 • 665 , DE 26 DE OUTUBRO DE 1998

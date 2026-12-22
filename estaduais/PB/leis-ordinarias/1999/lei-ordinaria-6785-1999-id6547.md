@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.785, de 30 de agosto de 1999
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \* ESTADO DA PABA.ÍBA.
 
 LEI N. 0 6.785 , DE 30 DE AGOSTO DE 1999

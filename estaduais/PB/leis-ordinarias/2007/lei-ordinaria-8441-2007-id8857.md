@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.441, de 28 de dezembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEINº 8.441 ,DE 28 DE DEZEMBRO DE2007
 
 Institui o Plano de Cargos, Carreira e Remuneração do Pessoal Docente da Universidade Estadual da Paraíba - UEPB e dá outras providências.

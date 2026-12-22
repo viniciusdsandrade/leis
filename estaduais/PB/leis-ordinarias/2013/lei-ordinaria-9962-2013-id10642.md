@@ -13,16 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.962, de 21 de janeiro de 2013
 
-ESTADO DA PARAlBA ASSEMBLÉIA LEGISLATIVA Caaa de EpitãcIo Pesaoa
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N" 9.962, DE 11 DE JANEIRO DE 2013. AUTORIA: DEPUTADO RANlERY PAULINO
+Certifico, para os devidos fins. que era 1. El foi publicada no DO E Nesta Data, 22/01/2:13 -
 
-Estadualiza a estrada que liga a cidade de PiIõezi.b08 a Pilões.
+sucia se
 
-o PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADODA ·PARAÍBA Faz saber que a Assembleia Legisl8tiva decreta, e eu, em razão da sanção tácita. nós termos do § 3° c/c o§ "P do art. 65, da Constituição Estadual. Promulgo 8 seguinte Lei:
+o Legislação de Cesa Civil do Gaene Als
 
-Art. r Fica estadualizada a estrada que 'se origina na PB-015. ligando a cidade de PilõezfuhoS a Pilões, neste Estado.
+ESTADO DA PARAÍBA
+
+ASSEMBLÉIA LEGISLATIVA
+
+Casa de Epitácio Pessoa
+
+LEI N° 9.962, DE 21 DE JANEIRO DE 2013.
+
+AUTORIA: DEPUTADO RANIERY PAULINO
+
+Estadualiza a estrada que liga a cidade de Pilöezinhos a Pilões.
+
+PRESIDENTE DA ASSEMBLEIA LEGISLATIVA D ESTADO DA PRASBENTE DA ASSEMBLEIA LEGISLATIVA DO
+
+Faz saber que a Assembleia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3° c/c o § 7° do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
+
+**Art. 1°** Fica estadualizada a estrada que 'se origina na PB-075, ligando a cidade de Pilõezinhos a Pilões, neste Estado.
 
 **Art. 2°** Esta Lei entra em vigor a partir de sua publicação.
 
-Paço da Assemblcia LegisJativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pessoa, 21 de janeiro de 2013.
+Paço da Assembleia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pessoa, , 21 de janeiro de 2013.
+
+desidente

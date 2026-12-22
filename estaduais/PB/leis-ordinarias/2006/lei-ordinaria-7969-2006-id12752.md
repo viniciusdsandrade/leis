@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.969, de 06 de abril de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLlCAOO NO OltlRIO OfICIAL NESTA OATA 6 -'1. I 4 1./2.... - EM:··\_·::J;;·;\_··I .. ·ii·····G"o~ ar na dor Casa Clvl o
 
 ESTADO DA PARAÍBA

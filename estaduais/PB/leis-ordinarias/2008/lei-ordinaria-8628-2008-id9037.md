@@ -13,26 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.628, de 31 de julho de 2008
 
-Cert'ifico. para os devidos fins . que esta
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi publicadl3 no DOE. neste Data
+Certifico, para os devidos fins, que esta
 
-::1t 2 ~ogÍÃ S~ Ge,énci3 éxecuUva de Registro de Atos e Lcr.,s1aç.Jo da Casa C ivil do Governador
+LEI foi publicada no DOE, nesta Data 01/ 08/08 Vera duca U Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
 
 ESTADO DA PARAÍBA
 
-LEr N° 8.6 2 8 , DE 3] DE JULHO DE 2008
+LEI N° 8.628 , DE 31 DE JULHO DE 2008
 
-Reconhece de Utilidade Pública Estadual a Associação Mãos que se Aj udam dos Artesãos e Produtores Caseiros de Cocada na Kenga e Ma terial de Limpeza, localizada na cidade de Lucena, neste Estado.
+Reconhece de Utilidade Pública Estadual a Associação Mãos que se Ajudam dos Artesãos e Produtores Caseiros de Cocada na Kenga e Material de Limpeza, localizada na cidade de Lucena, neste Estado.
 
-O GO VERNADOR DO ESTADO DA PARAÍBA:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** Fica reconhecida de Utilidade Pública Estad ual a Associação Mãos que se Aj udam dos Artesãos e Produtores Caseiros de Cocada na Kenga e Material de Limpeza, localizada na cidade de Lucena, neste Estado.
+**Art. 1°** Fica reconhecida de Utilidade Pública Estadual a Associação Mãos que se Ajudam dos Artesãos e Produtores Caseiros de Cocada na Kenga e Material de Limpeza, localizada na cidade de Lucena, neste Estado.
 
-A/i . 2° Esta Lei entra em vtgor na data de sua pu blicação.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVE RNO DO ESTADO DA PARAÍBA, em João Pessoa, 31 de julho de 2008; 1200 da Proclamação da República. ) (1 (
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 31 de 2008; 120° da Proclamação da República.
 
-" ~ ~ ---"C...-IÁr-rs"""sIr.:'Õ CUNH LIMA Governador
+CÁSSIO CUNHA LIMA

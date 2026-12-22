@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.357, de 06 de novembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para 0$ devidos tins, Que esta
 
 LEI foi publicada no D OE NS8ta Dat.~ "'-' ~-; I '+ AI, I .:ll'" CC ' (~ . C\. ~ D'. ("";f LJq'- GertriCiII Exea.tllva de Regl.1n> de Ato s e I agistaçlt) da Caea CIvil do Governador

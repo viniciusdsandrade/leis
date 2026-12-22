@@ -13,24 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.258, de 16 de abril de 1990
 
-~~ ~- GOVBRNO DA PARAÍB A
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5.258 , de 16 de abril de 19 90
+LEI N.° 5.258 , de 16 de abril de 1990
 
-Reconh ece de Utilida de Públic a a Associ ação Comun itária dos Morado res da Cidade de Bayeux.
+Reconhece de Utilidade Pública a Associação Comunitária dos Moradores da Cidade de Bayeux
 
-O GOVERNADOR DO ESTADO DA PARAÍ BA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconh ecida de Utilida de Públic a a Associação Comun itária dos Morado res da Cidade de Bayeux .
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Associação Comunitária dos Moradores da Cidade de Bayeux.
 
-**Art. 29** - A presen te lei entrará em vigor na data de sua public ação, revoga das as dispos ições em contrá rio.
+**Art. 2º** - A presente lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa , 16 de abril de 1990; 1029 da Proclam ação da Repúbl ica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, abril de 1990; 1028 da Proclamação da República.
 
-,- 1 ~· ~ ()1\_\_; J,-- TARCfS IO DE MIRANDA BURITY GOVERNADOR
+panicos TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
-Artur Gonçal ves Ribeiro Secret ário da Justiç a
+Artur Gonçalves Ribeiro Secretário da Justiça
 
 /nvs
 
-laiilllilETE líV JL DO GO VE RN AD OR
+!A!
+
+-18 08/1,90 BABINETE CIVIL DO GOVERNADOR

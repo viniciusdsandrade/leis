@@ -13,65 +13,73 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.641, de 28 de agosto de 1992
 
-- GOVERNO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5.64l , de 28 de agosto de 1992
+LEI N.º 5.641 , de 28 de agosto de 1992
 
-Reajusta vencimentos, salários, sol- dos, proventos e pensões dos servidores do Poder Executivo, e dá outras providências.
+Reajusta vencimentos, salários, so1- dos, proventos e pensões dos servidores do Poder Executivo, e dá outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei;
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Ficam reajustados em 157% (cento e cinquenta e sete por cento) os valores dos níveis iniciais de vencimento, referências, salários, proventos e soldos dos servidores ci vis e militares, ativos e inativos, do Poder Executivo.
+**Art. 1º** - Ficam reajustados em 1578 (cento e cinquenta e sete por cento) os valores dos níveis iniciais de vencimento, referências, salários, proventos e soldos dos servidores ci vis e militares, ativos e inativos, do Poder Executivo.
 
-S 10 - O benefício ora concedido será extensivo aos servidores das Autarquias, Orgãos de Regime Especial e Fundações mantidas pelo Estado.
+**§ 18** - O benefício ora concedido será extensivo aos servidores das Autarquias, Órgãos de Regime Especial e Fundações mantidas pelo Estado.
 
-S 20 - O reajuste de que trata este artigo será ef~ tuado em duas parcelas iguais, não cumulativas de 78,5% (setenta e oito vírgula cinco por cento), nos meses de agosto e setembro de 1992.
+**§ 28** - O reajuste de que trata este artigo será efe tuado em duas parcelas iguais, não cumulativas de 78,58 (setenta e oito vírgula cinco por cento), nos meses de agosto e setembro de 1992.
 
-**Art. 20** - Os cargos de provimento em comissão e as funções de confiança serão reajustados na forma prevista no artigo precedente.
+**Art. 2º** - Os cargos de provimento em comissão e as funções de confiança serão reajustados na forma prevista no artigo precedente.
 
-Art. JQ - Os valores das pensões pagas a conta do Tesouro do Estado e de cada cota do auxílio família serão reajustados nos mesmos Índices e condições estabelecidos no artigo ri- meiro, desta Lei.
+**Art. 3º** - Os valores das pensões pagas a conta do Tesouro do Estado e de cada cota do auxílio família serão reajustados nos mesmos índices e condições estabelecidos no artigo Iimeiro, desta Lei.
 
-CAE/nvs
+CAE/nvs VELC.I.) NO D. OFICIA
 
-!U aU C . .L ) NO D. OFICIAL '.X-::;TA D A TA ,\_\_\_J(f.i \_ Oi 1 !!1~ R
+DESTA DATA 2029.. 08 1 19%2 ABINETE CIVIL DO GOVERNADOR
 
--2-
+- 2-
 
-Art . 4Q - Fic a man tido o abon o pro visó rio de junh o de 199 2. con ced ido pel a Lei nQ 5.59 9, de 05
+**Art. 4º** - Fica mantido o abono provisório concedido pela Lei n° 5.599, de 05 de junho de 1992.
 
-exte n Art . 5Q - Os ben efic ies des ta Lei são regi me "pro -tem pere " e aos sivo s aos pre stad ore s de serv iço em eme rgen ciad os.
+**Art. 5º** - Os benefícios desta Lei são exten sivos aos prestadores de serviço em regime "pro-tempore" e aos emergenciados.
 
-de ven - Art . 6Q - Na elab ora ção das tab elas ind ices esta bel ecid os nes - cim ento s res ulta nte s da apli caç ão dos de cru zeir o. ta Lei , serã o des prez ada s as fraç ões
+**Art. 6º** - Na elaboração das tabelas de vencimentos resultantes da aplicação dos índices estabelecidos ta Lei, serão desprezadas as frações de cruzeiro.
 
-pac io- Art . 70 - Este nde m-s e aos grup os ocu dos na form a da Lei Com ple- nai s que obti vera m rea jus tes neg ocia 199 2, os ind ices esta bel eci - men tar nQ 11/9 1, no mês de julh o de ao ind ice de 157% (cen to e cin dos nes ta Lei , com o com plem enta ção que nta e sete por cen to).
+**Art. 7º** - Estendem-se aos grupos ocupacio-
 
-dat a Art . BQ - Est a Lei ent ra em vig or na osiç ões em con trár io. de sua pub lica ção , revo gad as as disp
+nais que obtiveram reajustes negociados na forma da Lei Complementar ne 11/91, no mês de julho de 1992, os índices estabelecidos nesta Lei, como complementação ao índice de 1578 (cento e cin quenta e sete por cento).
 
-AÍBA, em PALÃCIO DO GOVERNO DO ESTADO DA PAR da Re- João Pes soa , 28 de ago sto de 199 2; 104Q da Pro clam ação púb lica .
+**Art. 8º** - Esta Lei entra em vigor na data
 
-oZDo GOVERNADOR cuN
+de sua publicação, revogadas as disposições em contrário.
 
-Ina ldo Roc ha Lei tão Cid ada nia e
+PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em
 
-Soa res Sec retá rio das Fin anç as
+João Pessoa, 28 de agosto de 1992; 104° da Proclamação da pública.
 
-Mig uel Bar reir o Net o Sec retá rio da Agr icu ltur a, Irri gaç ão e Aba stec ime nto
+GOVERNADOF
 
-Mar cos Ben jam in Soa res Sec retá rio da Seg uran ça Púb lica
+Inaldo Rocha Leitão Secretário da Justiça,
 
-Seb asti ão Gui mar ães Vie ira Sec retá rio da Edu caçã o e Cul tura
+cast Soares Nuto Secretário das Finanças
+
+Miguel Barreiro Neto Secretário da Agricultura, Irrigação e Abastecimento
+
+Marcos Benjamin Soares Secretário da Segurança Pública
+
+Sebastião Guimarães Vieira Secretário da Educação e Cultura
 
 -3-
 
 Zenóbio Toscano de Oliveira Secretário da Infra Estrutura
 
-Newton Vital Figueiredo Secr
+Newton Vital Figueiredo Secretário-da Saude
 
-' Civil,
+žo Telino de Lacerda secretário Chefe do Gabinete Civil,
 
-Lima Irm o Chefe do abinete Militar
+José Gomes Lima Irmão Secretário Chefe do Gabinete Militar
 
-Arthur Cunha Lima Secretário da Administração, exercício
+Arthur Cunha Lima Secretário da Administração, em exercício
+
+Pernando Rodrigues catão Secretário do Planejamento
 
 Sônia Maria Germano de Figueiredo Secretária do Trabalho e Ação Social
 

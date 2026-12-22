@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.336, de 11 de outubro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 8. 336 ,DE 11 DE OUTUBRO DE 2007
 
 Concede o Titulo de Cidadão Paraibano ao Doutor Roberto Smith e d á outras providências.

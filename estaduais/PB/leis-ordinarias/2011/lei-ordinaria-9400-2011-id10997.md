@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.400, de 12 de julho de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, pt~m os dGv\~jos fln!1, qUB ~~:.i;
 
 LEI -foi pub!iC::,'ld,:~ r',O D\.j::~ Ne.'" D"'''\_ .A~?,)....tC.7 . ,J,iL, L::::::~,d.Ms:A:",- ,:[.9L",c Il~;:~; ~~;~~~;~;!i.:L~:i!~ ~l ~~:I; (~-~ ~6;·,~'\. '~~:, ;\_~;;;",::!.. ,J

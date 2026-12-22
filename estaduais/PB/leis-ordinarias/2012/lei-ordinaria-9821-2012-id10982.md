@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.821, de 06 de julho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, parn os devidos fins, Qu e e>.;U
 
 LEI foi puI,Jli c a ,ia n ,') [V'<: , Nos t" "ate" \_QO.. t, .?? ' 2ol.-Z- \_\_ 0.7\_9\" . ,~ç-i.0...(;:: . .... Gerõn;:.i.(! ~': ; . .:": .. ' .,}' :.: . ~ " .' ;' , .~ Lcg i!"-.I:;:Çi';;J "' ':J r.: .~ :i ::. : ~.' < • • ' .... 1. . •' .": : . : :.,~;'; :

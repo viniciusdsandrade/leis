@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.193, de 28 de março de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO OIARIO OFICIAL NESTA DATA . ../2:3.. EM:\_\_\_~.fl...J ..1 0 ±:.\_ Casa Civil do Governador ·
 
 ESTADO DA PARAÍBA ~

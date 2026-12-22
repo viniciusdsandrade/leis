@@ -13,20 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.278, de 27 de dezembro de 2002
 
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
+NESTA DATA
+
+em29 120s
+
 ESTADO DA PARAÍBA
 
-LEINº 7.278 , DE 27 DE DEZEMBRO DE 2002
+LEI N° 7.278 , DE 27 DE DEZEMBRO DE 2002
 
-Denomina de Eládio Clementino de Carvalho o Ginásio Poliesportivo, localizada na cidade de ltaporanga, neste Estado, e dá outras providências.
+Denomina de Eládio Clementino de Carvalho o Ginásio Poliesportivo, localizada na cidade de Itaporanga, neste Estado, dá outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAIBA:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 1º** Fica denominado de Eládio Cleméntino de Carvalho o Ginásio Poliesportivo da Escola Estadual Padre Diniz, no Município de ltaporanga, neste Estado.
+**Art. 1°** Fica denominado de Eládio Clementino de Carvalho o Ginásio Poliesportivo da Escola Estadual Padre Diniz, no Município de Itaporanga, neste Estado.
 
-**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 3º** Revogam-se as disposições em contrário.
 
-A PARAISA, em João Pessoa, 27 de dezembro de ·oc!'fuli•ção da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de dezembro de 2002; 113% da Proclamação da República.
+
+ROBERTO PAULINO
+
+GOVERNADOR

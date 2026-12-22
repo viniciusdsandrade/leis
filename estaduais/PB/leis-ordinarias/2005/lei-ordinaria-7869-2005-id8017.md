@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.869, de 24 de novembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIAHIO OFICIAL NESTA DATA EM:. ..... ft~..1 ..........ÍÍ.! o~ Casa Civil do Gov;·r·ii~-i!ãr {/;rtO'\.
 
 ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLA TIVA "Casa de Epitácio Pessoa"

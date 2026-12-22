@@ -13,34 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.680, de 22 de dezembro de 1961
 
-GOV~RNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LCI N. 2.680 d, 22 d. dezembro d. 19 61
+LEI N. 2.680 de 22 de dezembro de 19 61
 
-Cria o município de Junco do Seri- d6, e dá outras providências .
+Cria o município de Junco do Seridó, e dá outras providências.
 
-o Gov ernador do Estado da Par·arba: Faç o saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O Governador do Estado da Paraíba:
 
-**Art. 12** - Fica criado o município de Junco do Serid6 desmembrado do município de Santa Luz ia, com 8~de n a atual vila do mesmo n ome, que fica elevada à categori a de cidade.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Parágrafo único** - O municí pio de Junco do Serid6 ~ conSti tu ido do territ6rio do Dis t rito de i gual denominaç ão, com os limites estabelecidos pela Le i n 2 1.198, de 2 de abril de 19 55, que Fixa a Divis ão Adminis t rativa e Judiciária do Estado.
+**Art. 1º** - Fica criado o município de Junco do Seridó , desmembrado do município de Santa Luzia, com séde na atual vila do mesmo nome, que fica elevada à categoria de cidade.
 
-**Art. 22** - As eleições para Prefeito, Vice-Prefeito e Vereadores realizar-se-ão em data designada pelo Tribunal Regional E - l e itoral, de acôrdo com a Leg isl ação em vigor.
+**Parágrafo único** - O município de Junco do Seridó é constituido do território do Distrito de igual denominação, com os 11m1- tes estabelecidos pela lei ne 1.198, de 2 de abril de 1955, que Fixa a Divisão Administrativa e Judiciária do Estado.
 
-**Parágrafo único** - Será de sete (7) o número de Vereado - res o. Câmara Municipal do Mun icípio ora criado.
+**Art. 2º** - As eleições para Prefeito, Vice-Prefeito e Vereadores realizar-se-ão em data designada pelo Tribunal Regional E - leitoral, de acôrdo com a Legislação em vigor.
 
-**Art. 32** - En quanto não se verificarem as eleições p ara Prefeito, Vice - Prefeito e Vereadores, o Governador do Estado nomeará um Prefeito, que exe rcerá o cargo, com todas ae atribuições legais que lh e são in erentes.
+**Parágrafo único** - Será de sete (7) o número de Vereado - res à Câmara Municipal do Município ora criado.
 
-Art . 4 2 - Fi ca extin t o o Subco missariado de Polícia do a ntigo distrito de J unco do Serid 6 e criado em seu l ugar o Comi ssari
+**Art. 3º** - Enquanto não se verificarem as eleições para Prefeito, Vice-Prefeito e Vereadores, o Governador do Estado nomeará um Prefeito, que exercerá o cargo, com todas as atribuições legais que lhe sao inerentes.
 
---- - - --~
+**Art. 4º** - Fica extinto o Subcomissariado de Polícia do antigo distrito de Junco do Seridó e criado em seu lugar o Comissari PUDLICADO NO D.O.
 
-pmuu \1JO i·. U I:. U. i : ~ ,· ' i · : \ i;\ ." :\.
+ISTAINA Em 24 12:196/
 
-- 2 -
+- 2-
 
-• ado de Políc i a do município ora cri ado , com os r e s pectivos suplen tes , na forma da Le i v i gente .
+ado de Polícia do município ora criado, com os respectivos suplen tes, na forma da Lei vigente.
 
-Art . 5º - Para oco rr er às des p s sss com a execuçao da presente Le i, fica o Poder Bxecut i vo a utorizado a ab rir um crê di t o espec i a l até a i mportância de Cr$ 300.000,00 ( trezentos mil cruze i ros) . Art . 62 - Esta Lei entrará em vigor em lQ de ja - neiro de 1 962 , quando será instalado o município.
+**Art. 5º** - Para ocorrer às despesas com a execução
 
-Pal ác io do Govêrno do Estado da Para íba, em João Pes '.> oa , 22 de dezembro da Re públl ca ,
+da presente Lei, fica o Poder Executivo autorizado a abrir um cré dito especial até a importância de Cr$ 300.000,00 (trezentos mil cruzeiros).
+
+**Art. 6º** - Esta Lei entrará em vigor em le de ja -
+
+neiro de 1962, quando será instalado o município.
+
+Palácio do Govêrno do Estado da Paraíba, em João
+
+Pessoa, 22 dezembro de 1961; 732 da Proclamação da Repúbli ca.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 173, de 20 de abril de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Cerlifico, parn os devidos fins que est2
 
 LEI COMPLEMEt~TAR foi publicada no DOE\_,Ns~\J ~~-/~ /ma Ç16 - - ' - - - " - - --<--=-..>..----'-'-- Gerência E,.:0cutiva de Registro de .A.tos e ESTADO DA PARAÍBA lec1isLx2io da Casa Civil do Governad 0 •

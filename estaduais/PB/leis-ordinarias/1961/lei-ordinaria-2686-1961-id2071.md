@@ -13,96 +13,56 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.686, de 26 de dezembro de 1961
 
-GOV~RNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.' 2.686 ,de 26 de dez~mbro de 19 61
+LEI N.° 2.686 , de 26 de dezembro de 19 61
 
-Cria o municipio d" Mãe D'Água e dá outras providên CiBS.
+Não D'Água dou o Pioneio do cias.
 
-o GOVERNADOR 00 ESTADO DA PARAIBAI Faço saber quO) o Podsr Legislativo, decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo, decreta e eu sanciono a seguinte Lei:
 
-Art. I! - Fica criado o municipio de Mã. D'Água , tendo por s~ue a atual vila do mesno nane, Blevada ;. categoria de cida
+**Art. 1º** - Fica criado o município de Não D'Água ,
 
-de. PDr~grafo ~ico - O mWlicipio de Mãe DtÁgua CQn
+tendo por séde a atual vila do mesmo nane, elevada à categoria de cida - de.
 
-preende o territ~rio do antigo distrito, com os limiteB estotuidoe n A
+**Parágrafo único** - O município de Mãe D'Água con -
 
-Lei n! 318, de 7 de Janeiro de 1949.
+preende o território do antigo distrito, com os limites estatuídos na Lei n° 318, de 7 de Janeiro de 1949.
 
-Art. 2! - Fica extinto o Sub-Comissariado de PolL
+**Art. 2º** - Fica extinto o Sub-Comiasariado de Polí-
 
-cio do antigo distrito e criado, em seu lugar, o Comiseariado de POll-
+cia do antigo distrito e criado, em seu lugar, o Comissariado de Polícia, do município de lãe D'Água, con os seus respectivos suplentes, tudo na forma da legislação em vigôr.
 
-cio, do município de l.Gie DI r~gUtl, can os seus respectivos suplentes, tudo
+**Art. 3º** - As eleições para Prefeito, Vice-Prefeito
 
-na forma da legislação em vig ôr.
+e Vereadores realizar-se-ão em data fixada pelo Tribunal Regional Eleito ral (art. 17, letra "d", do Código Eleitoral).
 
-Art. 3! - As eleições pora Prefeito, Vic ...... Prefctito
+**Art. 4º** - Para fazer face às despesas decorrentes
 
-e Verel\uores rcalizor-se-ão em data fixada pelo Tribunal Regional Eleito
+da presente Lei, fica, desde logo, o Poder Executivo autorizado a abrir um crédito especial até a importância de quatrocentos mil cruzeiros GĐ.. 400.000,00.
 
-ra1 (art. 17, letra "d", do Código Eleitoral). , i'.rt. 4~ - Par.,i fnzer foce as despesas decorrentes
+PUBLICADO NO D.O.
 
-dn presente Lei, fico, desde logo, o Poder Executivo autori"'l\do a abrir
+LESTA LA Em 271 12/1061
 
-um cr~dito c sp ccinl ot~ [1 im port;ncia de (luotrocelltoB mil cruzeiros G::9 ••
+**Art. 5°** - À instalação do novo município ocorrerá con
 
-400.000,00.
+a posse do Prefeito, (... VETADO) procedenda-se no mesmo dia a instalação do Comissariado de Polícia, revogadas as disposições em contrário.
 
-PLiDL1CADO i'.: ~ i D. O. L bT.\ i li l .\ Em--Ín ..\_Al / Hl ..G.4 \_- -\_.........~ .... .....\_......
+Palácio do Govôrno do Estado da Paraipa, em João Peg
 
-J\rt. 52 \_ J\ instolação do novo municlpio oc:orrerli can
-
-n posse do Prefeito, ( .• o VETADf;) proceucndO-Sc no mesmo dia 8 instalação
-
-do Comissoriud o ele l'ollciv, rev(:godns os dis!1 c·aiçÕes em contrario.
-
-Pnl~cio do Govârno da em Joio Pe!!.
-
-soa, 26 de Dezembro de 19611 12~ da roc1amoçüo da
-
-, ./ // / /
-
-/ / I
-
-I
-
-~ ~
+soa, 26 de Dezembro de 1961, 72º da Proclamação da República.
 
 VETO PARCIAL
 
-Nego sançao, pal'cialmente, ("vice-PreCeito e VerEli!.
+Nego sanção, parcialmente, ("vice-Prefeito e Verea
 
-dores eleit06, de acôrdo com o disposto no art, 18 da Lei n~ 321, de 8
+dores eleitos, de acôrdo com o disposto no art. 18 da Lei n° 32l, de 8 de janeiro de 1949", expressões contidas no art. 59) ao Decreto Legislati vo nº 39l, de 30 de novembro de 196l, que visa a criação do Municípiode Mãe d'Agua e dá outras providências. O interêsse público recomenda a instalação, dentro
 
-de janeiro de 1<)4<)", exprcssoes contidas no aN. 5~ I ao Decreto LegislaEi
+do mais breve prazo possível, das novas comunas, afim de que possam elas, a partir do próximo exercício, auferir os benefícios decorrentes da nova distribuição de rendes, por força da emenda constitucional que confere ao município maior participação na receita federal. Assim, vetando parcialmente o art. 5º do Decreto
 
-vo n~ 3<)1, de 30 de novem bro de 1961, que visa a criação do Municrpiode
+Legislativo em causa, a instalação do Município de Mãe d'Agua far-se-á depois de 45 dias, a contar da publicação da Lei lart. 1º do Decreto Lei nº 4,657, de 4 de setembro de 1942 - Lei de introdução do Código Civil Brasileiro). Devolva-se o Decreto a Assembléia Legislativa, pa-
 
-Mãe d'Agua e dá outI'US providências.
+ra os fins previstos no $ 3º, do art, 33, da Constituição do Estado.
 
-O interêsse público recom cnda a Instalação, dentro
-
-do mais breve p r azo [lossfvel, das novas com unas, a Cim de que possam
-
-elas, a pU Nir do próximo exercrcio, auferir os beneCrcios decorrentes da
-
-nova distribuição de rend" s , por Corça da emenda constitucional que cun-
-
-Cere ao municrpio maiur paNicipação na I'eceita Cedera!.
-
-Assi m, vetllndo paI'cial mente o art. 5~ do Decreto
-
-Leg isléJtivo enl causa , a inStalação do I\t:unicrpio de tvlãe d' Agua tar-se-á
-
-depois de 45 dias, a contar da publicação da Lei (art. l~ do Decreto Lei
-
-n~ 4,657, de -1 de setembro de 194 2 - Lei de introdução do CÓdigo Civil
-
-Brasileiro).
-
-Devolva-se o DecI'''to a Assembléia Legislativa, pa.
-
-ra os Cins prcvistcs no § --\_ 3 2 , do art. 33, da Constituição do Estado, .. .-- .\_--
-
-./ -- /
+GOVERNADOR

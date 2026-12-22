@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 2, de 24 de janeiro de 1990
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ..ertltico, para os 01::v1uu;, '""'' .,-- - - - ~~ LEI COMPLEMENT ·· •cada no DOE i~
 
 GOVÊRNO DA PARAIBA :rz=~~± Gerência Execut1v<1 de hC91:.tro de Atos Legislacào da Casa Civil do Governad~

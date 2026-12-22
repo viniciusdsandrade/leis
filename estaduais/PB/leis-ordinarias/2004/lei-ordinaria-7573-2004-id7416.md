@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.573, de 21 de maio de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 nlJBUCADO DIÁRIO OFICIAL J: NESTA DATA <? <7... 1 f2( I 0~ Em. ~c·,•11 i'n ~ovt.RM~001
 
 LEINº 7. 573 \* ESTADO DA PARAÍBA

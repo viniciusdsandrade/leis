@@ -13,22 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.312, de 03 de setembro de 2007
 
-r~ncia Executiva de Registro de AtOl; e "f",,.",,., (la Casa Civil do Gowmaáor
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-ESTADO DA PARARA
+•Sia, para os devidos fins, 4. -- : fol publicada no DOE, nesta Data 107
 
-LEI~ 8. 312 ,DE 03 DE SETEMBRO DE 1007
+rência Executiva de Registro de Atos e atarin da Casa Civi do Govemador
 
-Concede Tftulo de Cidadlo Paraibano ao Doutor Joio Femando Silveira e dá outras providências.
+ESTADO DA PARAÍBA
 
-o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+LEIN® 8.312 , DE 03 DE SETEMBRO DE 2007
 
-**Art. 10** Fica concedido o TftiJllo de Cidadão Paraibano ao Doutor Joio Fernando Silveira.
+Concede Título de Cidadão Paraibano ao Doutor João Fernando Silveira e dá outras providências.
 
-**Art. 20** Esta Lei entra em vigor na data da sua publicação.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
+
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+
+**Art. 1°** Fica concedido o Títilo de Cidadão Paraibano ao Doutor Joño Fernando Silveira.
+
+**Art. 2°** Esta Lei entra em vigor na data da sua publicação.
 
 **Art. 3°** Revogam-se as disposições em contrário.
 
-PALÁCIO 00 GOVERNO DO ESTADO DA PARAÍBA, em Joio Pessoa, 03 de setembro de 2007; ll~ da Proclamaçao da República
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 03 de setembro de 2007; 119° da Proclamação da República.
+
+CÁSSIO CUNHK LIMA
 
 Governador

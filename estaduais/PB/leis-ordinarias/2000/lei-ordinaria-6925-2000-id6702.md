@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.925, de 17 de novembro de 2000
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \* JJfl
 
 LEI N." 6. 925 , DE 17 DE NOVEMBRO DE 2000

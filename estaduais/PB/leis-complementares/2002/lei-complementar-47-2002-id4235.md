@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 47, de 27 de dezembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PüllUCAuo DIÁRIO OFICIAL DESTA DATA :l/1.R10J- \Em, - ESTADO DA PARAÍBA
 
 LEI COMPLEMENTAR N' 47 , OE 27 DE DEZEMBRO DE 2002

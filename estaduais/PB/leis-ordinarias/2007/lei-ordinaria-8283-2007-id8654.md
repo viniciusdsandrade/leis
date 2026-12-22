@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.283, de 06 de julho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 CertIfico. para os devidos fins. que c'sta
 
 LEI foi publicada no DOE, nesta Dala V+ I 0+ I 0+ &16 Gerência CcUtiva de Registro de AI06 e Leg lslaç~o da Casa Civil do Governador

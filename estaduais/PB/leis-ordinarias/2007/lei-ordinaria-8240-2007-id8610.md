@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.240, de 01 de junho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 C.urtltico, para os devidos fins, que esta LEI· for pubticàda·no DOE, nesta.Data 03 .J o6 1 oi l1n6 . .
 
 LEI~ 8.240 ,DE ot DE .i unho DE2007

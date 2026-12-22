@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.923, de 04 de janeiro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBL11 ADO NO ARIO OFI -IAl NESTA
 
 EM: E.. . . /. . . J.. . ../ .0.&.\_\_\_ caâã Clvll do Gov rnador

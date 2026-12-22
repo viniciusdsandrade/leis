@@ -13,58 +13,66 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.892, de 19 de maio de 2000
 
-' ....."''• .. .à.'>. . 0\ i. Dú ~' i :-e:. '·'.; /O;i:\"!/.l.C~-'~
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-q.v...,
+Publiendo Diario Oficia: DESTA DATA 0725 00/02
 
-ESTADO DA l1AllAÚIA ASSEMBLÉIA LEGISLl\'l'IVA (lua u E,il6do -
+ESTADO DA PARAÍBA
 
-LEI Nº 6.892 t>E 19 l>E MAl:O l>E 2000.
+ASSEMBLÉIA LEGISLATIVA
 
-ESTABECELE NORMAS PARA A CRIAÇÃO DE CONSELHOS ANTI-DROGAS NAS INSTITUIÇÕES l>E ENSINO 1>0 ESTADO, E DÁ OUTRAS PROVID~NCIAS.
+Casa de Epitácio Pessoa
 
-O PRESIDENTE l>A ASSEMBLÉIA l.E6ISl.ATIVA l>O ESTADO DA PARAÍBA; Faço saber que a Assembléia Legislativo manteve. e eu. nos termos do § 7°, do ort. 65, do Constltulçllo Estadual. PROMULGO, o seguinte Lei, cujo veto total foi rejeitado pelo Plenório na sess&> ordinória do dia 13 de abril de 2000:.
+LEI N° 6.892 DE 19 DE MAIO DE 2000.
 
-**Art. 1** • As instituições de ensino estaduais, públicos ou privadas. deverao implantar Gonselhos Anti-Drogas (CONAD's). orgonizoçêfo do sociedade civil sem fins lucrativos, na forma da Lei.
+ESTABECELE NORMAS PARA A CRIAÇÃO DE CONSELHOS ANTI-DROGAS NAS INSTITUIÇÕES DE ENSINO ESTADO, E DÁ OUTRAS PROVIDÊNCIAS.
 
-Art. 2• Os CONAD's desenvolverllo atividades de prevenç& no combate ao uso e tráfico de drqgos e SUbS'tdncios oluclnc!genos de qualquer natureza ou origem, nos estobelccimentps de que trata o artigo anterior, incumbindo-lhes:
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA:
 
-o) promover componhas preventivos no sentido de alertar o sociedade, os corpos dlseennt. aocente: e funcional paro os perigos, as conseqUências e os danos decorrentes do uso ilegal ':!e drogas e àntol'pecellte$;
+Faço saber que a Assembléia Legislativa manteve, e eu, nos termos do § 7°, do art. 65, da Constituição Estadual, PROMULGO, a ordlinte deiicujo vedo de coi rejeitado pelo plenário na sessão
 
-ESTADO DA PARAÍBA ASSEMBIÉIA. ~ISLATIVA Casa de Epll4db PalOa
+**Art. 1º** As instituições de ensino estaduais, públicas ou privadas. deverão implantar Conselhos Anti-Drogas (CONAD's). organização da sociedade civil sem fins lucrativos, na forma da Lei.
 
-b) assessorar. apoiar e incentiVCll' as políticas e as açaes governamentais e privadas dirigidas à prevençi!o e ao combate ao trófico " consumo de drogas:
+**Art. 2°** Os CONAD's desenvolverão atividades de prevenção no combate ao uso e tráfico de drogas e substâncias alucinógenas de qualquer natureza ou origem, nos estabelecimentos de que trata o artigo anterior, incumbindo-lhes:
 
-c) desenvolver. conjuntamente com a direçi!o dos estabelecimentos de ensino. progromClS especiais de identificaçi!o e recuP"raçi!o de alunos deP"ndentes de drogas:
+a) promover campanhas preventivas no sentido de alertar a sociedade, os corpos discente, cocente e funcional para os perigos, as conseqilêncios e os danos decorrentes do uso ilegal te drogas e entorpecentes:
 
-d) propor medidas --•P"cificas de. combate ao trófico junto às instituiçiJes de segurança pública do Estado.
+b) assessorar, apoiar e incentivar as políticas e as ações
 
-**Art. 3** ° As entidades de que trata esta Lei seri!o dirigidos:
+governamentais e privadas dirigidas à prevenção e ao combate do tráfico e consumo de drogas;
 
-I - por um Conselho df: Administraçllo composto por representantes do Estado. da sociedada. dos corpos discente e docente, dos pais de alunos e dos servidores doS estabelecimentos.
+c) desenvolver, conjuntamente com e direção dos
 
-II - por uma Diretoria Executiva com.posta por um Presidente. um Secretário e um Te.sourejro.
+estabelecimentos de ensino, programas especiais de identificação e recuperação de alunos dependentes de drogas;
 
-**Parágrafo único.** As atribuiçi!es do Conselho de Administraçllo e da Diretoria Executiva seri!o definidos no Estatuto respectivo. resP"itada a legislaçi!o própria à espécie.
+d) propor medidas específicas de combate ao tráfico junto
 
-**Art. 4** ° Os Conselhos Anti-Drogas seri!o cadastrados junto ao Conselho Estadual de Entor'P"CBntes " poderi!o contar com a assessoria e apoio técnico dos 6rgi!os governam..ntais encarregados dos políticas de prevençi!o e combaita ao tráfico, além de entidades e especialistas na área de prevençi!o ao uso de drogos. tratamento e recuperaçi!o de usuários
+às instituições de segurança pública do Estado.
 
-\* ESTADO DA~ ASSEMBLÚA.'l&GISLATIV A Casa de Epitácià Pessoa
+**Art. 3º** As entidades de que trata esta Lei serão dirigidos:
 
-**Art. 5º** É facultado aos Conselhos Anti-Drogas:
+I- por um Conselho de Administração composto por representantes do Estado, da sociedade, dos corpos discente e docente, dos pais de alunos e dos servidores dos estabelecimentos.
 
-I - obter recursos governamentais no forma da legislaçllo que trata da espécie;
+II - por uma Diretoria Executiva composta por um Presidente, um Secretário e um Tesoureiro.
 
-II - firmar convênios. contratos, ajustes ou similares!
+**Parágrafo único.** As atribuições do Conselho de Administração e da Diretoria Executiva serão definidas no Estatuto respectivo, respeitada a legislação própria à espécie.
 
-III - firmar termo de parceria com o Poder Executivo;
+**Art. 4º** Os Conselhos Anti-Drogas serão cadastrados junto 0o Conselho Estadual de Entorpecentes e poderão contar com a assessoria e apoio técnico dos órgãos governamentais encarregados das políticas de prevenção e combate ao tráfico, além de entidades e especialistas na área de prevenção do uso de drogas, tratamento e recuperação de usuários
 
-IV - estabelecer. em conjunto com a direç& do educandário respectivo. de procedimentos técnicos. sanitários e administrativos capazes de auxiliar nos objetivos de que tratCl esta Lei.
+**Art. 5º** É facultado dos Conselhos Anti-Drogas:
 
-**Art. 6°** Anualmente, reunir-se-ilo os repre.!lentantes de todos os Conselhos Anti-Drogas em atividade no Estado, para estabelecimento de polfticas comuns, bem como instituir programas e atividades conjuntas.
+I - obter recursos governamentais na forma da legislação que trata do espécie:
 
-**Art. 7°** Esta Lei entra .em vigor no data de sua publicaç&.
+II - firmar convênios, contratos, ajustes ou similares:
 
-**Art. 8** • Revogam-se as disposiç8es em contrário.
+III - firmar termo de parceria com o Poder Executivo:
 
-Paço da Assembléia Legislativa do Estado do Parafba. "Casa de Epitócio Pessoa·. Joõo Pessoa. em 22 de ma· 000.
+IV - estabelecer, em conjunto com a direção do educandário respectivo, de procedimentos técnicos, sanitários e administrativos capazes de auxiliar nos objetivos de que trata esta Lei.
+
+**Art. 6°** Anualmente, reunir-se-ão os representantes de todos os Conselhos Anti-Drogas em atividade no Estado, para estabelecimento de políticas comuns, bem como instituir programas e atividades conjuntas.
+
+**Art. 7°** Esta Lei entra em vigor na data de sua publicação.
+
+**Art. 8°** Revogam-se os disposições em contrário.
+
+Paço da Assembléia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pessoa, em 22 de majo de 2000.

@@ -13,18 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.709, de 03 de dezembro de 2008
 
-ESTADO DA Pi\RAíI3A
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI i" U . 709 , DE o:J Df: DE 2008
+Certifico, para os devidos fins. que esia
 
-C Ollcede Títu lo de C idadiiu Paraibano ao Doutol' José Maria Eyl1lae l.
+LEI foi publicada no DOE, nesta Data 0412212
 
-o GOVERNADOR DO ESTADO DA PARAíBA: raça saber CJU " o Poder Legis lativo dec reta e eu sanciono a seguint e Lei:
+tensincão da Casa Civil do Gorams
 
-AI'! , I" \-"i ca cu nced ido o Título de C idad ão Paraibano ao Do utor Jos0 iV!<II'ia Eymael.
+ESTADO DA PARAÍBA
 
-A rt. 2" Es ta Lei entra elll vIgo r na data de sua pub licaç,'io.
+LEI N" 8.709 , DE 03 DE DEZEMBRO DE 2008
 
-PALÁ C I O DO GOVERNO DO ESTADO DA PA RA I SA, elll .I oão I-'esso.), 03 Procla lll uçào da Repúb lica. d, )"om" (' ~08; 120" d,
+Concede Título de Cidadão Paraibano ao Doutor José Maria Eymael.
 
-\ . L~,--- \_ CASSIO CUNHA LlIVfA Governador
+O GOVERNADOR DO ESTADO DA PARAÍBA:
+
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+
+**Art. 1°** Fica concedido o Título de Cidadão Paraibano ao Doutor José Maria Eymael.
+
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 03 de dezembro. de 2008; 120° da Proclamação da República.
+
+CÁSSIO CUNHA LIMA Governador

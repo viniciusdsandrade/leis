@@ -13,26 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.583, de 13 de dezembro de 2011
 
-Certifico. para os devidos fins, que H$~:3
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi publicada no DO' , N\:Ista Data, \_/ 4 l\_.. ' " \_\_ ""ai} ~' ..f,J.• ;~" l/.. . . ";1 ..1'. .\_,..' ==clkÔ:h::".+.'.lZu.õ:>I'" ,'" \_,-'4..... Gertnda Executiva de R9gistro da AI\)~ ~) Leol8la9lo da CaGa Civil do Güvernadqr
+Certifico, para os devidos lins, que esta
 
-ESTADO DA PARAíBA
+LEI foi publicada no 00: Nasta Data, 14/1 12/201.
 
-LEI N° 9 .583 , DE 13 DE DEZEMBRO DE 2011 AlITORIA: DEPUTADO JOÃO GONÇALVES
+Gerencia Executiva de Registro de Alos u Legislação da Casa Civil do Governacler
+
+ESTADO DA PARAÍBA
+
+LEI N° 9,583 DE 1 DE DEZEMBRO DE 2011
+
+AUTORIA: DEPUTADO JOÃO GONÇALVES
 
 Concede o Título de Cidadão Paraibano ao Capitão-de-Fragata Paulo Santos Oliveira.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Põder Legislativo decreta e eu sanciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu
 
-**Art. 1°** Fica concedido o Título de Cidadão Paraibano ao Capitão-de-Fragata Paulo Santos Oliveira, da Capitania dos PortoslPB, pelos inestimáveis serviços prestados ao Estado da Paraíba.
+sanciono a seguinte Lei:
 
-Art. ZO Esta Lei entra em vigor na data de sua publicação.
+**Art. 1°** Fica concedido o Título de Cidadão Paraibano
+
+ão Capitão-de-Fragata Paulo Santos Oliveira, da Capitania dos Portos/PB, pelos inestimáveis serviços prestados ao Estado da Paraíba.
+
+**Art. 2°** Esta Lei entra em vigor na data de sua
+
+publicação.
 
 PALÁCIO DO GOVERNO DO ESTADO DA
 
-PARAÍBA, em João Pessoa, 13 de dezembro , de 20!!; 123 da Proclamação da ~blica, • Í, : I. \ L ,,- l ~~ ~li"/" ,-';"'--'--" . .:..\_,~.. / - ·L..--/ ' /// .
+PARAÍBA, em João Pessoa, 13 de dezembro , de 2011; 123° da Proclamação da República.
 
-RICARDO VIEIRA COUTINHO Governador
+Pant Ente 1
+
+RICARDO VIEIRA COUTINHO
+
+Governador

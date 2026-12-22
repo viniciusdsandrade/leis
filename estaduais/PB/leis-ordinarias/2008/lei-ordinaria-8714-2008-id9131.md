@@ -13,28 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.714, de 05 de dezembro de 2008
 
-~:ortifico. para os devidos fins. ql!\,:- ::-SI~1
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-I.tl 101 pubi:caca 110 gOE, 'leSte Da!~ ( (" , I ) \_ ,.I
+Certifico, para os devidos fins, que esta LEl foi publicada no DOE, nesta Data 06/12
+
+Gerência Exacótiva de Registro de Atos e Legistação da Casa Civil do Governade'
 
 ESTADO DA PARAÍBA
 
-LFI N" 0 . 7 1'1 ,DE O~) DE DE 200S
+LEI N° 8.714 , DE 05 DE DEZEMBRO DE 2008
 
-I{ ecollhcce de Uti lidad e Pública I':st:ll.lll:ll () Instituto Soc ial Ma no el Morcira D'Núbr'ega, loc:lliza do lia cidade de .João Pessoa, lIes t e Est ado.
+Reconhece de Utilidade Pública Estadual o Instituto Social Manoel Moreira D'Nóbrega, localizado na cidade de João Pessoa, neste Estado.
 
-O GOVERNADOR DO I::1:;TAOO DA PARAÍBA:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Fayo sabe,' que o Poder Legis l<l li vo deerela e eu sa nci o no a sl'guillle Le i:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Ar!. I" I;icn n;<;ll nhec id o de Ut il idade Pú bli ca I-:st; ,(\u a l () In Slillll () S(lc ia l ivbnoel Morei,'" 1 )' Nú brc~a, local i/.aLlo na eilk,d e d e Joào ~
+**Art. 1°** Fica reconhecido de Utilidade Pública Estadual o Instituto Social Manoel Moreira D'Nóbrega, localizado na cidade de João Pessoa, neste Estado.
 
-" (',soa, ne ste Es wdo.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-Art. 2" Lst;t Lei ent m em vigo r na clata de sua pllhli caçiio.
+**Art. 3º** Revogam-se as disposições em contrário.
 
-Ar!. 3" RC VOg[) lll-SC "s di s posiçôes e m co ntdri o.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 05 de dezembro de 2008; 120° da Proclamação da República.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 0 ,- el e dczcmbro .) el e 200 8; 1200 da Proc lam ação dn Re plibl iea.
+('(
 
-Go v e rn ador
+-CASSTO CUNHA LIMA Governador

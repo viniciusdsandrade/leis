@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.672, de 19 de março de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico,.para os devidos fins, que esta
 
 LEI fOI publicada no DOf' Ne.,. Data . ..2Ql ClL,' y,,;y(;l, í . j;"Tl º. ,Jllc-<.cA ~.;;: Ge~ncla ExocutlllS de Registro de Ato~; ti Legislação da Casa Cil/lI do Governador

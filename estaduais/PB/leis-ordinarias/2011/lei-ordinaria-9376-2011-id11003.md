@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.376, de 03 de junho de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 tertifico, para os devidos fins, que esta
 
 LEI foi publicada no DOE, Nesta lI>'a, çyÇ I"" {; t'}.o.lf I / I,,~\_ \/ W7 O\. JvI..A v-. C>., '-' CI\ Gerência Executiva de Registro de Aios e LegislaçAo da Casa CIV« do Governador

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.956, de 05 de abril de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADC\ ;:~ m t.~·::-· OFICIAL f '' :·. \ N. tA
 
 tj 6 \_.' .. oJt..1 -°-~ ~"' ···;....(;\.,, ,': "" (1over 1U1dor uG· . -A.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.253, de 25 de junho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 c · 'tltico, para os devidos tml.>, ~. L.EI foi publicada no DOE, nesta Data .:26 ~6 10?- ·fb6 <erén~ ··~ Executiva de Registro de Atos e ··. ,., ... ~"1~.-4~ Casa Civil 0o G(W~rriador
 
 ESTADO DA PARAÍBA

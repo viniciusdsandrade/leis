@@ -13,66 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.689, de 26 de dezembro de 1961
 
-GO V ~RNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N: 2 . 689 , de 26 de dezembro de 19 61
+LEI N° 2.689 , de 26 de dezembro de 1961
 
-Crin o Município de Co. cimbn de Are i a e d~ outrus p r ovidên =- cius .
+Cria o Municipio do Ca
 
-o GOVERNA D OR DO ESTADO DA PARA I6AI Faço saber qU3 o Pod er Legi slativo, decreta e eu sanciono a seguinte L ei :
+Cinto de Areia e da outras providen -
 
-Art. l~ - É criado o Municipio de Cacimba de Ar eio tendo por
+O GOVERNADOR DO ESTADO DA PARAIBA, Faço saber qua o Poder Legislativo, decreta e eu sanciono a seguinte Lei:
 
-B~de n v il a do mesmo ncme, desmembr ado do ~.Iunicipio de: Patos e e l eva do ~ cu
+**Art. 1º** - É criado o Município de Cacimba de Areia tendo por séde a vila do mesmo nome, desmembrado do Município de Patos e elevado à ca tegoria de cidade.
 
-teooria de cidade .
+**Parágrafo único** - O Município ora criado terá os mesmos 1 imi tes dos atunis Distritos de Cacimba de Areia e Quixabas, constantes da vi - gente Lei de Divisão Administrativa do Estado.
 
-Pur~ c rnfo ~nico - O Municipio Oro criado ter~ os mesmos l im.!;
+**Art. 2º** - Enquanto não se verificarem as eleições para Pro - feito, Vice-Prefeito e Vereadores, o Poder Executivo será exercido por um Prefeito de livre nomeação do Sr. Governador do Estado, o qual além das atribuições definidas em Lei, poderá elaborar o Orçamento e expedir Decrotos-Leis "ad-referendum" da futura Câmara Municipal.
 
-tes dos atuais Distritos de Cacimba de Areia e OuiXllbllS , c onstonhs do vi -
+**Art. 3º** - As eleições para Prefeito, Vice-Prefeito e Verea - dores realizar-se-ão em data fixada pelo Tribunal Regional Eleitoral, do acôrdo con a Legislação em vigor.
 
-gente Lei do Div i são Ad.ministrútivn do Es tudo .
+**Parágrafo único** - Será de sete (7) o número de Vereadores do Município.
 
-Art, 2~ - Enquanto não B C verificarem os eleições poro Pra - , feito , Vice-Prcfc i to e Vereadoro s , o Poder Executivo S ere exercido por um
+PUBLICADO IS D.O.
 
-Pr efeito de l ivre l'1011CaçnC do Sr. Governtidor do Estudo , o quol o l ~m dllS 0\_
+LESA ININ Im 27/ 12/061
 
-tribu i çÕes definidos ern Lei, poderá elab oror o Orçamento e expedir Decra-
+**Art. 1°** - Fica extinto o Sub-Comissariado de Polícia do an
 
-tos-Leis lI nd- referendum ll du futuro Câmara hfunicipo l.
+tigo Distrito e criado o Comissariado de Polícia do Município de Cacimba de Areia, com os respectivos suplentes na forma da Lei.
 
-Art . 3!! - As elei ç õe s puru Prefeito, Vice- Prefeito o Vere.a -
+**Art. 5º** - Fica pertencendo ao Município ora criado o Cartó
 
-dores rculizor- s e-uo em dato fixado pe l o Tribunal Re g i onnl El c i t orú l, do a-
+rio do Registro Civil das Pessons Naturais do extinto Distrito de Cacimba de Areia, respeitados os direitos do atual serventuário.
 
-côrdo con u Lcgisloção em v igor.
+**Art. 6º** - Para ocorrer às despesas com a execução da pro-
 
-Por~crafo ~nic o - Ser~ de s ete (7) o numero de Verend orcs do
+sente Lei, fica • Poder Executivo autorizado a abrir o crédito especial a té a importância de OS 500,000,00 (quinhentos mil cruzeiros).
 
-hlunicÍ.pio .
+**Art. 7º** - Esta Lei entrará em vigor na data de sua publica
 
-Art . 42 Fico extinto o Sub\_Cc:miseuriodo de Pol icio do nn
+ção, revogadas as disposições em contrírío. Palácio do Govêyho do Estado da Paraiba, em João Pesson,26
 
-ti co Distrito c criado o COlrli ssn rindo de Policio do ~ Iunicl p io de Cucimba
-
-de ,\rela , cem 09 respectivos suple ntes na forma dn Lei.
-
-Art . 52 - F'ico. pertencendo ao Municl p io oru criado o Cortó
-
-rio elo nC3istro Civil dos PCS SOt'S Naturais do extinto Distrito ele Cacimba
-
-de Arein , re spe i tados 09 direit os do atual scrvcntu~rioo
-
-**Art. 62** - Poro ocorr~r ~s despesoR cem a exccuçiio dn pre-
-
-sente Lei, fica o Pode r Executivo t'lutorizuclo o llb rir o cr~di to c s recial ~
-
-t~ o. im!)ortâncio de eiS 500 , 000 , 00 ( q uinhentos mil cruzeiros) ..
-
-r\rt. 7~ - Esta Lei en t rar~ em vi!j o r no uota de suo puhlic.!!.
-
-em JO{)O Pc sson,26
-
-i eu .
-
-I
+de Dezembro de 1961; 72º da roclamação da República.

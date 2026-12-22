@@ -13,18 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.309, de 29 de dezembro de 2010
 
-LEI N" 9.309 , DE 29 DE DEZEMBRO DE 2010 AIJTORIA: DEPUTADO LINDOLFO PIRES
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Rec()nhe r~ de utilidadepública a Associação dos Motociclistas "Pegadas no Asfalto", localizada no município de Sousa, neste Estado.
+Certifico para or de dor nos este cola Daia
+
+30L 1212010 Vita Vicia Sá Gerência Executiva de Regizi: G1.. 05 € Legislação da Casa Civil du Devernado:
+
+LEI N° 9.309 29 DE DEZEMBRO DE 2010
+
+AUTORIA: DEPUTADO LINDOLFO PIRES
+
+Reconhece de utilidade pública a Associação dos Motociclistas «Pegadas no Asfalto", localizada no município de Sousa, neste Estado.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica reconhecida de utilidadc púb lica a Associação dos MOtocicli stas "Pegada s no Asfa lto", locali zada no Município de Sousa, neste Estado.
+**Art. 1º** Fica reconhecida de utilidade pública a Associação dos Motociclistas "Pegadas no Asfalto", localizada no Município de Sousa, neste Estado.
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publicação.-'" . /
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVEJ3,Nl1 DA lj de . . .... ...... .. . de 2010.122 0 ano da pro~allfoçflP d · .m ·fLJ..< cndênc ia. dezembro . JOS . 1;1
+PALÁCIO DO GOVERNO DA PARAÍBA, ein João Pessoa, ...29. de dezembro de 2010, 122° ano da Proclamação dapstpbtica e 190° da Independência. JOSE TARGINO MARANHAO.
 
-GOVERfDOR
+GOVERYADOR

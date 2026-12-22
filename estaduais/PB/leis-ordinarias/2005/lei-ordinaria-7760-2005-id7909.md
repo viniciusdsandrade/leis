@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.760, de 15 de junho de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PU8UCAOO NO DIARIO OflCIM. NESTA DATA EM~ ./~ 1•./lÁ\_1 tl:L
 
 \* Cu~ do Governedor

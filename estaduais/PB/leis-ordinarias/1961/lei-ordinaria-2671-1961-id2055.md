@@ -13,11 +13,13 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.671, de 22 de dezembro de 1961
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOV~RNO DA PARAISA
 
 Lí. 1 '1-1. 2.671 d, 22 de dezembro de '19 61
 
-Cria o Munici~io de Pitimbu e da outras providenc ias.
+Cria o Munici~io de Pitimbu e da outras providencias.
 
 o Governaclor dQ Estado da Pararba: Paço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -35,58 +37,58 @@ limites: AO NORTE; oom o munioipio de Jo;o Peseoa (di8- trito de Conde), começa
 
 dras de Fogo (distrito de Caaporã). Com o municipio de Alhan
 
-dra, com eça na passagem da estrada de rodagem Joã o Pessoa-Re aife, DO rio Acaia; segue pelo talvergue dêste ri o , à ju sante, até sua afluência na margem direita do rio Atêrro; segue
+dra, começa na passagem da estrada de rodagem João Pessoa-Re aife, DO rio Acaia; segue pelo talvergue dêste ri o, à jusante, até sua afluência na margem direita do rio Atêrro; segue
 
--\_.\_--------, PL'LlLL.M.:n Ml !l. O. • , .. . \ I ., .. \ I .\_ . . I ; l , :\ I,
+-\_.\_ , PL'LlLL.M.:n Ml !l. O. • , .. . \ I ., .. \ I .\_ . . I ; l , :\ I,
 
-VETO [' r ,R CI!\L
+VETO [' r,R CI!\L
 
-No us o das illr i buições r; u e In e conf ere o 3 f1t.5 2 , inci\_
+No uso das illri buições r;ue In e confere o 3 f1t.52 , inci\_
 
-50 11. da Constituição do E ~;LaUO t VETO PARC I.L\ l:~~ Ef':T E o D ecrelo Lc gis l 3t i -
+50 11. da Constituição do E~;LaUO t VETO PARCI.L\ l:~~ Ef':TE o D ecrelo Lcgisl3ti -
 
 va n2 3 /1'1 . de ~!~l de n ovcr~': bro P. péJs sndo, o r ig i n(IC'io do P ,... ojelo de t ,ei n 2 ,"
 
-;J.ú() /5 9 . flue c pi [l o rn uni c l p i o d e Pi til110U e d .~ out 1"'8S ~ . r·o.ridê nci ê;ls .
+;J.ú() /59. flue c pi[l o rnuni cl pio d e Pi til110U e d .~ out1"'8S ~ .r·o.ridênciê;ls .
 
-/'. 5 r estr ições , OClu i ,Jpostas . 8ti ngen"1. eill p-r im ei r o tg
+/'.5 restrições, OClui ,Jpostas. 8ti ngen"1. eill p-rimei r o tg
 
 gQ f', o ~ T'r. 2 !2 , n,a p:J rt e crr l (l Ue se diz :
 
-" C a in sta léJ çÃo do novo liWniCr ~i i o se uarj corn
+"C a instaléJçÃo do novo liWniCr~ii o se uarj corn
 
-a posse tIOS el e i tos, ! l I"' c ( c i CO , Vice \_Pref eito e V ~
+a posse tIOS el eitos, ! lI"' c ( c i CO, Vice \_Prefeito e V~
 
 r ctHJoP l -. S. nos têrn "I Qs do é:' f't. l e , Ur! L ei n 2 3:21 .
 
-C0l11 e r eito , c abe sublinh~l r r:ue. po r ( ôrça de emenda
+C0l11 ereito, cabe sublinh~l r r:ue. por (ôrça de emenda
 
-constituc i on;ll. dé1-se . no rnO fTle!1Co . l30S rnu ni c fp ic·s m;li o r q u ota de partic i pa
+constituci on;ll. dé1-se. no rnOfTle!1Co. l30S rnuni c fpic·s m;li or quota de partici pa
 
-ção nélS r e nd;JS (cue r ;.lis . ~lcontcccndo ITlélis que tri l) ut oS até então portencentc s
+ção nélS r end;JS (cuer ;.lis. ~lcontcccndo ITlélis que tri l) utoS até então portencentcs
 
-ao Esti-\clo , f o r nnl trDn s ( c ri dc-1S 8111 r':J vor das nOV;]5 conlunél S. Dessil r orma, Pf.L
+ao Esti-\clo, f or nnl trDns (c ri dc-1S 8111 r':J vor das nOV;]5 conlunélS. Dessil rorma, Pf.L
 
-rê\ que 8s u n i dm.lcs administr::ltivn s . ar,or;"\ Cl"'i 8 c1 <Js , pOSSO lll élu Cerir' o s benc ri ci \_
+rê\ que 8s uni dm.lcs administr::ltivns. ar,or;"\ Cl"'i8c1<Js, pOSSO lll éluC erir' os bencri ci \_
 
-os decor r enLes ela n o va d i str'ibu i ção de )'cnd<'IS , urge (tendo enl vista q ue o int e
+os decorr enLes ela nova d i str'ibuição de )'cnd<'IS, urge (tendo enl vista que o inte
 
-r' êssc púb l ico élssinl rec l iln)é1) a SUll i nSl<:1 l üç ...;o , q UêJ nto n ntes .
+r'êssc públ ico élssinl recliln)é1) a SUll i nSl<:1 lüç...;o, q UêJ nto n ntes.
 
-De eu t:r'Q l ado , nEl o posso d n f' ~lcoilJ inl ente da d i s~ , os t o
+De eut:r'Q lado, nEl o posso dn f' ~lcoilJ inl ente da d i s~ ,os to
 
 no <:J rt. 5~ do D oe r' e t o cnl ~xamc , Unlí1 v ez f"'; ue 6 norn1ií iJdnlinislr.:1ti v a d as
 
-n1nis provo i tosas sonlc nte c r i~.I I"\ e in sw !; r 61'&<:105 D rr ec r-do::l d c)('(! s, na. opo r (un i ~
+n1nis provoi tosas sonlcnte c ri~.I I"\ e insw !; r 61'&<:105 Drr ecr-do::l d c )('(!s, na. opor(un i ~
 
-de enl rlue ilS pcnd':ls locl"Iis jusliri 'l uenl , r'0<.,ln"]enle , essn nlccl ida , ,) lu z de da \_
+de enl rlue ilS pcnd':ls locl"Iis jusliri'luenl , r'0<.,ln" ]enle, essn nlcc l ida , ,) luz de da \_
 
-d os e in r U'rT1 CS cont::H>c i s rornecidos rel(1 SeCr c t8[ i a ài'5 Fina nçu s . Tem siclo
+dos e inrU'rT1CS cont::H>cis rornecidos rel(1 SeCrc t8[ ia ài'5 Finançu s . Tem siclo
 
-CSS.:J , él li .1.ls , a d ir etriz ;:l(jotadri P.rr. Vo toS Ro tGPiol'CS ,
+CSS.:J , élli.1.ls, a d iretriz ;:l(jotadri P.rr. VotoS RotGPiol'CS,
 
-Dev o l va se o a lO c nl ;l né1 1i se , acompa nha do da ti pô -
+Devol va se o a lO c nl ;lné1 1i se, acompanhado dati pô -
 
-zoes (jo pr e6c nt 0 Ve l o . [lO Pode r r ,ec í s1 o. t i vo P;:H'~ os ri ns pre vi slos na Ca rta
+zoes (jo pre6cnt0 Ve lo. [lO Poder r,ecís1o.ti vo P;:H'~ os ri ns pre vislos na Ca rta
 
-;-:stilu u él l,
+;-:stiluuél l,

@@ -13,74 +13,46 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.115, de 28 de novembro de 1963
 
-••
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-. ~
+LEI N.° 3.115 , de 28 de novembro de 1963
 
-• ~"".' .;.; GOV~RNO DA PARAlElA .
+Cria o Município de E
 
-LE I N .' 3 . 11 5 ,de 28 de novembro de 1963
+mas e dá outras providências.
 
-Cria o Munic{pio de E mas e dá outras providências. -
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-o GOVERNADOR 00 ESTADO DA PARAIBA, Faço sa ber que o Podar L egislativo deçret a e eu sanciono a seguinte Lei :
+**Art. 1º** - Fica criado o Município de Emas, desmembrado do Município de Caatingueira, tendo por sede, a vila do mesmo nome, que pas sará à categoria de cidade.
 
-Arl. 11' - Fica c riado o Município de Emas, desmembrado
+**Parágrafo único** - O Município de Emas é constituido pe - los territórios do distrito de igual denominação, com os mesmos limites esta belecidos na Lei que fixa a Divisão Administrativa do Estado.
 
-do Muni cípio de Caatingueira, t e n do por s ede , a vi l a do me s mo nome, que pa~
+**Art. 2º** - Enquanto não se verificarem as eleições para Pre feito, Vice-Prefeito e Vereadores, o Poder Executivo do novo Município será exercido por um Prefelto nomeado pelo Governador do Estado, o qual, além das atribuições previstas em Lei, poderá elaborar o Orçamento e expedir decretos-leis "ad-referendum" da Câmara Municípal.
 
-sará à categoria de c idade.
+**Art. 3º** - As eleições para Prefeito, Vice-Prefeito e Vere adores realizar-se-ão em data designada pelo Tribunal Regional Eleitoral, de acôrdo com a Legislação em vigor.
 
-Parágrafo úni co , ' - O M uni c lpi o d e E ma s e constituido pe -
+**Parágrafo único** - Será de sete (7) o número de Vereadores PUBLICADO NO D. OFICIAL
 
-los t e rritórios do dis trito de igual de no minação , co m os m esm os li:mites e s ta
+DESTA DATA Em 171/2 / 763 REPim 19:12.63
 
-bel eci dos na Lei que fixa a Divisão Administrativa do Estado.
+•\*: - 2
 
-Art . 29 - Enquanto não se v er ifi care m as eleições para ~
+à Câmara Municipal do Município ora criado.
 
-feito , Vice -P refeito e Vereadores, o Poder Exe cuti vo do n ovo Muni c{pio será
+**Art. 4º** - Fica extinto o Sub-Comissariado de Polícia do
 
-exercido por um Pre fe it o n omeado p elo Governado r do Estado, O qual, além
+antigo distrito de Emas e criado em seu lugar, o Comissariado de Polícia do Município ora criado, com os respectivos suplentes, na forma da Lei vigente.
 
-das atribuições previstas e m Lei, poderá elab orar o Orçamento e expedir de-
+**Art. 5º** - Para ocorrer às despesas com a execução da
 
-eretos -leis "ad-referendum" da Câmara Municipal.
+presente Lei, fica o Poder Executivo autorizado a abrir o crédito especial de Cr$ 50.000,00 (cinquenta mil cruzeiros).
 
-Art. 3'1 - As el ei ções para Prefeito, Vic e-Prefeito e Vere
+**Art. 6º** - Esta Lei entrará em vigor na data de sua pu -
 
-adores realizar-se-ão ezn data designada pelo Tribunal Regional Eleitoral, de
-
-acôrdo com a Legislação em v i gor .
-
-Pa rá grafo úni co - Se r á de se t e (7) o número de Ve r eado res
-
-- 2
-
-à câmara Municipal do Município ora criado.
-
-Ar!. 49 - F ic a extinto o Sub-C omi ssarilldo de Polícia <b
-
-antigo distrito de Emas e criado em seu lugar, o Com issariado de Polícia do
-
-Munic{pio ora criado , com os re s pe ctivos suplentes, na forma da Lei vigente.
-
-A rt. 59 - Para ocorrer às despesas com a execução da
-
-presente Lei. fica o Poder Execu ti vo autorizado a abrir o crédito especial de
-
-C r$ 50.000,00 (cinquenta mil c ruzeiros).
-
-**Art. 69** - E sta Lei entrará em vigor na data de s ua pu -
-
-blicação, revogadas as dispo s içõ es em contrário.
+blicação, revogadas as disposições em contrário.
 
 Palácio do Govêrno do Estado da Paraíba, em João Pes -
 
-soa, 28 de novembro de 1963 ; 75 9 da Proclamação da República.
+soa, 28 de novembro de 1963; 759 da Proclamação da República.
 
-,/ / i I /
-
-( /
-
-/
+Leato

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.154, de 05 de janeiro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DlARIO 0f'Icw. NESTA DATA EM: 1:. '\_.a.J.. ....I ..a.i..•.• Casa Civil dD GoY"n ~~
 
 ESTADO DA PARAíBA

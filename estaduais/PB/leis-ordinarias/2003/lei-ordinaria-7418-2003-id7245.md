@@ -13,22 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.418, de 15 de outubro de 2003
 
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
+PUBLICADO DIÁRIO OFICIAL NESTA DATA 161 10103 Em, GABINETE CIVIL DO GOVERNADOR
+
 ESTADO DA PARAÍBA
 
-LEI Nº 7 .418 , DE 15 DE OUTUBRO DE 2003
+LEI N° 7.418 • DE 15 DE OUTUBRO DE 2003
 
-Denomina o Centro de Extensão Universitária e Biblioteca do Campus Ili da Universidade Estadual da Paraíba de Professor Tarcísio de Miranda Burlly.
+Denomina o Centro de Extensão Universitária e Biblioteca do Campus lil da Universidade Estadual da Paraíba de Professor Tarcísio de Miranda Burity.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder legislativo decreta e eu sanciono a seguinte Lei;
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Ar!. 1º - Rca denominado de Professor Tarcísio de Mirando Burity, o centro de Exlensõo Universi!6rio e Biblioteca do Compus Ili do Universidade Estadual da Paralba, localizado no Município de Guorobiro. neste Estado.
+**Art. 1°** - Fica denominado de Professor Tarcísio de Miranda Burity, o centro de Extensão Universitária e Biblioteca do Campus Ill da Universidade Estadual da Paraíba, localizado no Município de Guarabira, neste Estado.
 
-Ar!. 2° • Esta Lei entra em vigor na data de sua publlcaçõo.
+**Art. 2°** - Esta Lei entra em vigor na data de sua publicação.
 
-Arl. 3° - Revogam-se os disposições em contr6rio.
+**Art. 3°** - Revogam-se as disposições em contrário.
 
-PAl.ÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em Joõo Pessoa, 15 de outubro de 2003; 114º da Proclfâo da. Re:ública.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 15 de outubro de 2003: 114° da Proclamação da República.
 
-' ) .1/ ,Í'J \ '\ ' í ;' ·· CÁSSICH;UMHÀ'HMh.J> Governador
+Governador

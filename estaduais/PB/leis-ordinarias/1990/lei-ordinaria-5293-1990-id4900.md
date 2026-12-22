@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.293, de 17 de julho de 1990
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVÊR NO DA PARAIBA
 
 LEI N. 0 5. 293 , de 17 de julho de 19 90

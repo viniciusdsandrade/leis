@@ -13,30 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.221, de 14 de maio de 2007
 
-Cert!ficc, para oa\'lev1ao~ t1n·s. ·q~está·
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi publicada J DOE, nest.i-Oam· i5.Ui fQ · = Vwe.\_./Wciez <sot.\_. Gerência !xacuUIIII d R I - L""Of51ll'"!l.... d: C e G9 stro d$-Afos e ESTADO DA PARAíBA. ,... e soaCMicioG<MtM<~or
+Certifico, para os devidos tins, qué está LE to publicada no DOE, nesta Date 15/5102
 
-LEI N" a .221 ,DE 14 DE MAIO DE2007
+Sa
 
-Altera a redaçAo do § 3" do Art. 8", da
+Gerência Executiva de Registro de Atos e
 
-Lei n• 8.136, de 26 de dezembro de 2006, e dá outras providências.
+ESTADO DA PARAÍBA Legislação de Casa Civil do Governador
 
-O GOVERNADOR DO ESTADO DA PARAíBA:
+LEI N° 8.221 , DE 14 DE MAIO DE 2007
+
+Altera a redação do § 3° do Art. 8°, da Lei n° 8.136, de 26 de dezembro de 2006, e dá outras providências.
+
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lo O § 3" do Art. 8", da Lei n• 8.136, de 26 de de2embro de 2006, passa a vigorar com a seguinte redação:
+**Art. 1°** O § 3º do Art. 8°, da Lei n° 8.136, de 26 de dezembro de 2006, passa a vigorar com a seguinte redação:
 
-"Art. 8° ( ...................................................................... )
+"Art. 8 (............ .....)
 
-**§ 3°** A Secretaria de Turismo e Desenvolvimento Econômico Estadual, em convênio com o M1UR, poderá estabelecer custo operacional da emissão. e concessão de selo de trânsito livre em todo o Estado da Paraíba, para fazer frente às despesas.".
+**§ 3°** A Secretaria de Turismo e Desenvolvimento Econômico Estadual, em convênio com o MTUR, poderá estabelecer custo operacional da emissão. e concessão de selo de trânsito livre em todo o Estado da Paraíba, para fazer frente às despesas.".
 
-**Art. 2°** Esta Lei entra em vigor na data da sna publicação.
+**Art. 2°** Esta Lei entra em vigor na data da sua publicação.
 
 **Art. 3°** Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 14 de maio de 2007; 119" da ProclaniaÇão da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 14 de maio de 2007; 119° da Proclamação da República.
 
-) J ~~ \ cxsrcu Governador
+Governador

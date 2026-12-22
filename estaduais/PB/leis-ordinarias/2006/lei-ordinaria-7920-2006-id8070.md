@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.920, de 04 de janeiro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO l'IARIO OFICIAL NESTA DATA EM: \_\_ s\_r . l .... .06- ..1 cªªª Civil do Governador ESTADO DA PARAÍBA
 
 LEI N" 7. 920 • DE 04 DE JANEIRO DE2006

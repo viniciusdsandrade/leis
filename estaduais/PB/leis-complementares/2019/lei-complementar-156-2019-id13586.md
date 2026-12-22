@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 156, de 25 de novembro de 2019
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 CerliTico, para os eVI os fins, Clue e SlQ
 
 LEI COMPLEMENTAR foi publicada no DOEz')~:a~t; C. (li, /.2g'c, ;(0, Gorõncio E,ccul,vo de Registro de Aios ESTADO DA P ARAiBA ! l~J~IQ\QO " Civ,1 ~~ G o ver o n ~ O

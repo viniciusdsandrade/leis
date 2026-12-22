@@ -13,22 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.979, de 06 de dezembro de 1994
 
-li GOVERNO DA PARAÍB A
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.979 , de 06 de dezembro de 19 94
+LEI N.° 5.979 , de 06 de dezembro de 19 94
 
-Autoriza a concessã o de pensão especia l e dá outras providê ncias.
+Autoriza a concessão de pensão especial e dá outras providências.
 
-O GOVERN ADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legislativo decreta e eu .sanc10110 a seg11inte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executiv o autoriza do a concede r pe~ são, no valor correspo ndente ao menor nível de vencime ntos do Quadro Permane nte do Estado, à RITA FRANCISCA DE SOUZA, que vivia em união estável com José Gomes da Silva ex-serv idor do extinto Departam ento dos Serviços Elétrico s da Capital , aposenta do em 14 de agosto de 1971 e falecido em 04 de dezembro de 1988.
+**Art. 1º** - Fica o Poder Executivo autorizado a conceder pen são, no valor correspondente ao menor nível de vencimentos do Quadro Permanente do Estado, à RITA FRANCISCA DE SOUZA, que vivia em união estável com José Gomes da Silva ex-servidor do extinto Departamento dos Serviços Elétricos da Capital, aposentado em 14 de agosto de 1971 e falecido em 04 de dezembro de 1988.
 
-**Art. 29** - As despesas para execução desta Lei correrão a conta da dotação orçamen tária própria .
+**Art. 2º** - As despesas para execução desta Lei correrão à conta da dotação orçamentária própria.
 
-**Art. 39** - Esta Lei entra em vigor na data de sua publica - çao, revogada s as disposiç ões em contrár io.
+**Art. 3º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em 06 de de .. 2embro de 1994; 1069 da Proclama ção da Repúblic a .
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em 06 de der zembro de 1994; 1068 da Proclamação da República.
 
-./2:-e-. C!CERO DE
+e-c CICERO DE LUCENA EXLHO GOVERNADO RELICADO NO D. OFICIAL
 
-]'), OFICIAL fUtt.T<'ADO N O 0' "' :r"' D A T A a.\_ 01".;t / a ; 1,\_ ~-
+DEITA DATA Ba. 07 12 1199 ANNETE CIVIL DE CarLiNADO
+
+teresa.

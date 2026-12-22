@@ -13,62 +13,59 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.007, de 29 de dezembro de 1994
 
-GOVÊRNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 6. 007 29 dezembro ' de de de 1g9 4
+LEI N.° 6.007 , de 29 de dezembro de 1994
 
-Cria Cargos do Poder Judiciário e dá outras providênc ias.
+Cria Cargos do Poder Judiciário e dã outras providências.
 
-O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lo - Ficam criados, no Quadro instituído pela
+**Art. 1º** - Ficam criados, no Quadro instituído pela Lei n° 5.634, de 15 de agosto de 1992, os cargos em comissão de:
 
-Lei no 5.634, de 15 de agosto de 1992, os cargos em comissão de:
+I - Assessor Técnico, Símbolo TJ-APJ-409;
 
-I - Assessor Técnico, Símbolo TJ-APJ-40 9;
+II - Coordenador de Engenharia, Simbolo TJ-CPJ-513;
 
-II - Coordenad or de Engenhari a, Símbolo TJ-CPJ-51 3;
+III - Coordenador de Arquitetura, Simbolo IJ-CPJ-514;
 
-III - Coordenad or de Arquitetu ra, Símbolo TJ-CPJ-51 4;
-
-IV - Assessor Especial de Engenhari a, Símbolo TJ-APJ- 410;
+IV - Assessor Especial de Engenharia, Símbolo IJ-APJ- 410;
 
 V - Analista Judiciário de Sistemas, Símbolo TJ-GEI- 801, em número de dois;
 
-VI - Programad or Judiciário , Símbolo TJ-GEI-80 2, em número de dois;
+VI - Programador Judiciário, Símbolo IJ-GEI-802, em número de dois;
 
 VII - Operador Judiciário de Sistema, Símbolo TJ-GEI- 803, em número de dois.
 
-**Parágrafo único** - As atribuiçõe s dos cargos de que tratam os incisos I a VII serão definidas na forma do § lo, do 70, da Lei 5.634/92.
+Parágrafo Único - As atribuições dos cargos de que tratam os incisos I a VII serão definidas na forma do § 19, do art. 78, da Lei 5.634/92.
 
-CAE/nvs
+CAE/nvs ALICADO NO D. OFICIAL
 
-L 1 -. .. cA D 0 N O D. O Pl aÃ t DFSTA DA TA \_3.r;\_ . -l~--1 lffit\_ 1 ~CMLDOOO,Íe..~ /:6/)...,............ 1 ..
+DESTA DATA 30 12 / 1994 ALINETE CIVIL DO GOVERNADOR
 
-1'
+fuen tie GOVERNO DO ESTADO DA PARAIBA -2-
 
-ai GOVERNO DO ESTADO DA PARAIBA -2-
+**Art. 2º** - Os vencimentos dos cargos de que trata artigo anterior são os definidos no Anexo Único desta Lei.
 
-Art. 2Q - Os venciment os dos cargos de que trata o artigo anterior são os definidos no Anexo Onico desta Lei.
+**Art. 3º** - As despesas decorrentes desta Lei correrão às contas de recursos orçamentários consignados em favor do Poder Judiciário.
 
-Art. 3Q - As despesas decorrent es desta Lei correrão as contas de recursos orçamentá rios consignad os em favor do Poder Judiciári o.
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 4Q - Esta Lei entra em vigor na data de sua publicação.
+**Art. 5º** - Revogam-se as disposições em contrário.
 
-Art. SQ - Revogam-s e as disposiçõ es em contrário .
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 29 de dezembro de 1994; 1068 da Proclamação da República.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes soa, 29 de dezembro de 1994; 106Q da Proclamaç ão da República .
+CÍCERO DE LUCENA GOVERNADOR DO ESTADO GOVERNO DO ESTADO DA PARAÍBA -3-
 
-~....\_.\_. C!CERO DE GOVERNADOR DO E
+ANEXO ÚNICO A LEI Nº
 
-\* GOVERNO DO ESTADO DA PARAIBA -3-
+| SÍMBOLO | VENCIMENTO (EM R$) |
+|---|---|
+| TJ-APJ-409 |  |
+| TJ-APJ-410 |  |
+| TJ-CPJ-513 | 397,22 |
+| TJ-CPJ-514 |  |
+| NJ-0B1-801 |  |
+| TJ-GEI-802 | 361,11 |
 
-ANEXO ÚNICO A LEI NQ
-
-SÍMBOLO VENCIMENTO (EM R$)
-
-TJ-APJ-409 TJ-APJ-410 TJ-CPJ-513 397,22 TJ-CPJ-514 TJ-GEI-801
-
-TJ-GEI-802 361,11
-
-TJ-GEI-803 240,74
+TJ-GEI-803

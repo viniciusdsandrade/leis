@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.809, de 16 de setembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 C\.; ~&fico , para os devidos fir.s, 4\. ... \....: • LÉI foi publicada no DOE, nesta Data . q 5"
 
 LEIN9 7.809 • ESTADO DA PARAÍBA , DE 16 DE SETEMBRO 1... ~ ~n ,a Executiva de Registro de Atos 1r..-i-;!~~ da Casa CiVll do Governador

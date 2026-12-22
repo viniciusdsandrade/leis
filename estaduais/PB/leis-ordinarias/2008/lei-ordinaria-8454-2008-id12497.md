@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.454, de 08 de janeiro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~ Certifico, para os devidos fins, que esta ~ LEI foi PUbTd8 no DOE, nesta Data
 
 F.sTA~ ~ARAIBA 'º !fhIL~c, fS $;LI?) D'A ASSEMBLÉIA LEGISLATIVA Gerência Executiva de Registro de Atos e Casa de E{Jlláclo Pusoa ' nn'cl"r "" <1" Casa Civil do Govemador

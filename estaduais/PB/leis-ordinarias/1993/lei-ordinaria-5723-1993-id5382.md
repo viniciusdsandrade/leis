@@ -13,28 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.723, de 22 de abril de 1993
 
-- GOVER NO DA PARAÍB A
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEIN.º 5.723 , de 22 de abril de 1993
+LEI N.° 5.723 , de 22 de abril de 1993
 
-Reconh ece como de Utilida de Públic a a Associ ação de Desenv olvime nto Comuni - tário de Jericó , em Jericó- PB.
+Reconhece como de Utilidade Pública a Associação de Desenvolvimento Comunitário de Jericó, em Jericó-pB.
 
-O GOVER NADOR DO ESTAD O DA PARAÍ BA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lO - Fica reconh ecida de utilida de públic a, a ASSOCIAÇÃO DE DESENVOLVIME~TO COMUNITÃRIO DE JERICÔ , com sede e foro no municí pio de Jericó- PB.
+**Art. 1º** - Fica reconhecida de utilidade pública, a ASSOCIAÇÃO DE DESENVOLVIMENTO COMUNITÁRIO DE JERICO, com sede foro no município de Jericó-pB.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu blicaçã o.
+**Art. 2º** - Esta Lei entra em vigor na data de sua pu blicação.
 
-**Art. 30** - Revoga m-se as dispos ições em contrá rio.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa , 22 de abril de 1993; 1050 da Proclam ação da Repúbl ica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 22 de abril de 1993; 1058 da Proclamação da República.
 
-(Í.ALDO CU GOVERNADO
+plut
 
-Inaldo Rocha Leitão Secret ário da Justiç a, Cidada nia e Meio Ambien te
+Inaldo Rocha Leitão Secretário da Justiça, Cidadania e Meio Ambiente
 
-CAE/nv s
+CAE/nvs MALCAS NO D. OFICIAL
 
-ll'!IU ·~ - ' • · ., :o D. OFICIAL :J ·; -. D A T A .:
+TA DATA
 
-;.>,•• ~~&' tJ!j\_ \_\_\_ j l~ ERNA.DO& · ; i>O GOV ~l.AiN~:,
+04 |193 i23.
+
+•¡ IXO GOVERNADOR
+
+sesbota

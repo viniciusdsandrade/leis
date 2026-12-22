@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.401, de 27 de novembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 C:!ftlfico, para os devidos fins, que estê-1 :.ra\_t1J"J"on}DOE, nesta Data
 
 ~"""(;erência Executiva de Registro de Atos e ~Legislação da Casa Civil do Governador

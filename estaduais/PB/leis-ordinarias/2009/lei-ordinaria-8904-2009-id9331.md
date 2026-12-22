@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.904, de 23 de setembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Cer1ifico , para os devidos tini, 4~:8 e~•tr:
 
 LEI foi publicada no DOE, neste Data

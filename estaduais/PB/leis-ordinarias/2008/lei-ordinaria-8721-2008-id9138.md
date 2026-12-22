@@ -13,98 +13,84 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.721, de 06 de dezembro de 2008
 
-(',IHtiiico , P,1r<j os devidos fin s, que esti1
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-,~éQ?JL1J,:a~3 ci9 0E , r.es !e Dal,j
+Certifico, para os devidos fins. que esta
 
-·-I~~·. ~( '@ . . 1 ""-",-,, ,',;r--JI- - -,- - - - - . ./ ·:"·': n,? rici... ' cuii a de F<p.oistro ri ? ~.\·l:-; ,,' '. .h ,,~ -~ ''':;: I ( ~ ;-I r di r; SêI C IvI l cio Gov(~rn;vi,....
+LEI foi publicada no DOE, nesta Data -071
 
-ESTADO DA PARAÍBA
-
-LEI N" 8 . 721 , OE OG DI;: DEZEMBRO DE 2008
-
-Alte ra e acresce dispositivos nas Leis nOs 6.402/96 e 5.672/92, da ndo outras providênc ias .
-
-O GOVERNADOR DO ESTADO DA PARAÍ13A:
-
-F(lço sa ber qu e o Poder Leg islat ivo dec rela e eu ~a ll e i o ll o a seguinle Lei:
-
-ArL 1" O arl. I() ela Lei Estadu a l n" 6.402, el e 23 de cl ezembro de I 99(i, passa a vigo rar co m a seguinte redação:
-
-"Art. )" No túri o ou Tabe li ão, e Oficial de Reg istro ou Registraclm, são profi ss iona is ci o direilo, dotad os de fé pLlblie(l , a qu ell1 é del egado pelo Poder Público o exercíc io da ativ id ade Notarial e Reg istra l, em c,u'úl er pri vado c se rão, para fin s cl e tribUla ção , cons iderad os pessoas f'í sicas nos lerm os d(l leg islação rederal atinente à matéri a,"
-
-Art. 2" O (i 2° do arl. 2° da Le i Estad ual n° 6.402, de 23 de deze mbro de 1996, passa a vigo rar co m a seguin te redação:
-
-"§ 2° O titu lar do Serv iço Nota ri al e de Regi stro, qua nd o dos se us im pedim enlos e a raslall1entos lega is, devidamente rormali za dos, designar;:) se u substiluto lega l qu e entrará im ed iatam ente no eXCi"cício da fun ção do Not.ári o ou Reg istrador, ind ependenl e de alo de qualq uer auto ri dade, perm anecend o na titu larid ade em caso de morle, apose ntadori a ou perd a ela delegação, até a rea li zação ci o concurso púb li co."
-
-A rt. TI O ,l i"\. 4° da Le i htadua l n" 6.402. de 23 de de/em bro de 1996, passa ct vigo rar com a seguinte redação:~
-
-ESTADO DA PARAíBA "Ar·t. 4 u O co ncurso de provas e títulos para a de legação do exercíci o na ati vidad e No tari al e Registra l, e o de títul os para remoção de titul ar ele Serviço Notari al e de Regi stro, se rão rea li zaclos pelo Trihunal de .Justi ça, através el e um a Co mi ssão el e Concurso, por aquele dcsi gnada, intcgrada pelo se u Vice- Pres idente, qu e a pres idirá, ele um Jui z ele Direito, ele um representante da Ordem elos Advoga dos do Bras il , ele um rep resent ante el o Min istéri o Públi co, de Ulll No tél ri o e el e um Registrador indi cados I ela Associação cios otcí ri os e Registrael ores el o Estado ela Paraíba ou por outra in stitui ção que vier succel ê.-I a na representação ."
-
-Art. 4" O in ciso V el o arl. 5° ela Lei Estaelualno 6.402. de 23 el e de ze mbro de 1996, passa a vigo rar co m a seguinte rcel ação :
-
-" V - Para e feito el e co ncurso el e in gresso ou ele remoção, na função el e Notári o ou Reg istraclor, va lerá co mo título o tempo de serv iço exercielo na fun ção ele substitu to dos se rviços notariai s e ele registro, por período igualou superi or a cin co anos, anOlado em Ca rte ira ele Traba lho ou dev idam ente co mprovado por ato ele nomeação anteri or a L,ei Fecl era l nO 8.935, de 18 ele nove lll bro de 1994, e rece berá ponlu açiio cO ITespond ente ~l mai or atribuída a outros títul os ."
-
-Ar/. 5° O arl. 14 ela Le i Esta elu nl n° 6.402, de 23 de elezembro de 1996, pn ss,l a vigo rar CO Ill a seguinte redação :
-
-"Are 14. Respe itadas as funções atribuíd as, suas co mpetê ncias e os dire itos nelq uirid os dos No tári os e Reg istrado res in ves tid os na fun ção até a data da pro mul gação da Co nstituição Fede ra l, a delegação será conced ida por ato do Pres idente do Tr ibun al de Ju stiça, aos aprovados em co ncurso públ ico, obse rvada, ri go rosa ment e, a o rd em de clnss ilicação. "
-
-Ar-!. (í0 I:ica m ncresc icl os os it.cn s X I c X lf na tabela '"E", da Lei n° 5.672/92, co m a seg uint e redação:
-
-"X I - Atas notari ais, o mes mo previ sto na letra "a" do it em 11 elesta Tabe l a~
+serencia executiya de Registro de Alos e •dacão da Casa Civil do Governador
 
 ESTADO DA PARAÍBA
 
-X II - Pela aut enti cação digital de doc um ento, por I'o lha, o mes mo previ sto no item X II da Tabela "F"."
+LEI N° 8.721 , DE 06 DE DEZEMBRO DE 2008
 
-A rt. 7° Os iten s \I ela Télbela "G", 111 e I V da Tabela " Ir, da Lei nO5.672/92, passa m a v igor,lr co m a seguinte redação:
+Altera e acresce dispositivos nas Leis n's 6.402/96 e 5.672/92, dando outras providências.
 
-" 11 - A averb açiio cle pagamento, eancelmllc l1t o o u anul aç:'lo cio protcsto serú processada automa ti ca m ente após O pagamcnt o d" titul o, e os emolumentos dev idos serão os m es m os previstos na let ra "a" do inci so III - Certidões, da mcsma Tabe la."
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-" 111 - In scri ção ele pe ssoas jurídi cas de direito privado téli s co mo assoc iações; t'undações c orga ni zações reli giosas, in clu si ve todos os atos cio rroeesso."
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-" I V - In scr ição de Soc iedades Sim ples, inc lu si ve para 8to s do pro ec~so , reg istro c :1rqlliv:1mento sobre cap ital - O mesm o v,1 lm lix~ldo \lO item II de sta T abe la."
+**Art. 1°** O art. 1° da Lei Estadual n° 6.402, de 23 de dezembro de 1996, passa a vigorar com a seguinte redação:
 
-A rt. 8" Ficam acrescidos os i ten s V I e V II na tabela "C', da I ,ei nO 5.672/92, CO I1l a seguinte redação :
+"Art. 1° Notário ou Tabelião, e Oficial de Registro ou Registrador, são profissionais do direito, dotados de fé pública, a quem é delegado pelo Poder Público o exercício da atividade Notarial e Registral, em caráter privado e serão, para fins de tributação, considerados pessoas fisicas nos termos da legislação federal atinente à matéria."
 
-"V I - I)e lo regis tro d igital de documento, por rol ha, o llI es mo prev isto no item X II da Tabe la "F"."
+**Art. 2º** O § 2° do art. 2° da Lei Estadual n° 6.402, de 23 de dezembro de 1996, passa a vigorar com a seguinte redação:
 
-"V II - No tili cação eletrôni ca, o m es m o prev isto no item " I", let ra "b" cle sta Té1b ela."
+"§ 2° O titular do Serviço Notarial e de Registro, quando dos seus impedimentos e afastamentos legais, devidamente formalizados, designará seu substituto legal que entrará imediatamente no exercício da função do Notário ou Registrador, independente de ato de qualquer autoridade, permanecendo na titularidade em caso de morte, aposentadoria ou perda da delegação, até a realização do concurso público."
 
-Ar!. 9" Os se rv iços de Registro C i v is de Pessoas Na tura is, de sede de co marca, I1lllnicípi o ou dist ri ro, que por qualquer motivo demon strem inclicéicia ele rUl1ciol1al1lcllto pela loca li 7.açào . incficiêl1c i<l ope rac iona l e lin élnce ira, cs tando vago, poderá o Pres idente el o Tribu nal de .Ju st iça por ato adm ini strat ivo, dec larar sua extin ção, del ega r competênc ia dos atos e translcrir o arquivo do se rviço ex tinto para o Registm de Pessoas Natu rais el e ond e ten ha sid o des membrado, o da sede ~
+**Art. 3º** O art. 4º da Lei Estadual n° 6.402, de 23 de dezembro de 1996, passa a vigorar com a seguinte redação:
 
-cio muni cípi o Oll para muni cíp io v izillh0 eQ
+"Art. 4° O concurso de provas e títulos para a delegação do exercício na atividade Notarial e Registral, e o de títulos para remoção de titular de Serviço Notarial e de Registro, serão realizados pelo Tribunal de Justiça, através de uma Comissão de Concurso, por aquele designada, integrada pelo seu Vice-Presidente, que a presidirá, de um Juiz de Direito, de um representante da Ordem dos Advogados do Brasil, de um representante do Ministério Público, de um Notário e de um Registrador indicados pela Associação dos Notários e Registradores do Estado da Paraíba ou por outra instituição que vier sucedê-la na representação."
 
-(1>'
+**Art. 4°** O inciso V do art. 5º da Lei Estadual n° 6.402, de 23 de dezembro de 1996, passa a vigorar com a seguinte redação:
 
-til ESTADO 1);\ PARAÍBA
+"V - Para efeito de concurso de ingresso ou de remoção, na função de Notário ou Registrador, valerá como título o tempo de serviço exercido na função de substituto dos serviços notariais e de registro, por período igual ou superior a cinco anos, anotado em Carteira de Trabalho ou devidamente comprovado por ato de nomeação anterior a Lei Federal n° 8.935, de 18 de novembro de 1994, e receberá pontuação correspondente à maior atribuída a outros títulos."
 
-Pa rúgra 1'0 11 1\ ico. Quand o o se rvi ço de reg i stro de I'essoas N aturai s ro r di strital , a delegação ele sua competênc ia e a transferência do seu arqu i vo se rú !C ita na form a do cap1/t deste arti go, c se riio re speitados os limit es lega is elos atos a serem praticad os, fienndo co nso I idad as anexações an tcrime s procecl id as por aUlori dade co m petent e.
+**Art. 5º** O art. 14 da Lei Estadual n° 6.402, de 23 de dezembro de 1996, passa a vigorar com a seguinte redação:
 
-**Art. 10.** Os notúrins c oficia i s de reg istro goza m de imlcpendêneiêl no excrc íc io de sua s :Itribui ções , têm direito à per cepção do s emol ulll ent os int egl'a is, li vres ele taxas el e quai squer naturezas, in c lu si ve o ressa rcim ent o das despesas de int.eresse e ele res po nsab ilid ade das pa rtes, co mo tarifas postai s, conelução, eeliw l, remessa ou env io de exped ientes.
+"Art. 14. Respeitadas as funções atribuídas, suas competências e os direitos adquiridos dos Notários e Registradores investidos na função até a data da promulgação da Constituição Federal, a delegação será concedida por ato do Presidente do Tribunal de Justiça, aos aprovados em concurso público, observada, rigorosamente, a ordem de classificação."
 
-Ar!. 11. Os emo lum ent os, previ sto s nas Tabe las anexas ú Le i Es tadual nO 5.6 72 /92 , serão ex pressos em m oeda eorrenle do Paí s. se rão at uali zados anuallll ent.e, no mês de setembro, pelo índi ee acu l1lul ado da variação da U niel ade Fisca l ele Referência (UFR) do Es tad o ela Panlí ba , ci os últim os doze Ill cses, ou por out ro índi ce que vie r a substituí-l o, cntrand o em vigo r, aU lolll<tliGllllcnt e no dia I n de jan eiro .
+**Art. 6°** Ficam acrescidos os itens XI e XII na tabela "E", da Lei n° 5.672/92, com a seguinte redação:
 
-A rt. 12. Os not<Íri os e o li ciai s de reg islro pode rão celeb rar eonve nl os co m ent idad es pLlbl icas. pr i vadas, autarqu ias e fundações, tend o co mo objet i vo a prestação de servi ço de toda s as com pclêneias Pl'ev i stas na L ei Fede ral n° 8.935/94, podend o se r es tabelec ido o pa ga mento poster ior dos emo lum entos, quand o se r<Í feil o o reco lhilll ento da s ta xas devida s pe los ato s prat.ieados, prev isto s nos respectivos convê ni os.
+"XI - Atas notariais, o mesmo previsto na letra "a" do item Il desta Tabela p
 
-ArL 13. Compreendem-se como títulos c o ut ros doculll entos de dív ida s, suj eitos a proteslo co mulll o u fal im elllal', os títul os de crédito. eo mo tal dc linicl os elll , e os documentos co nsid erados como lillll os exec uti vos .iudi c inis c cxt r'l.i udi c i ~li s pela leg islação process ual, in clu si ve as certi dões da elí v icl~l ati va inscrita ele interesse da U ni ão. dos I':stados e dos M uni c ípi os, bem COIllO o créd ito decorrente de alu guel c el e seu s encargos, desde qu e provado por co ntrato escrito, e ainda o crédit o do co nd omíni o, decorrent e das quotas de rate io de despesas c da ap li cação de Illultas, na forma da lei Oll co nvençiio de co ndomínio, dev id as pel o co ncl omin o ou poss uid or da unidad e. Os CO nLréltos de locação c demai s
+XII - Pela autenticação digital de documento, por folha, o mesmo previsto no item XII da Tabela "F""
 
-Q1
+**Art. 7°** Os itens II da Tabela "G", II e IV da Tabela "D" , da Lei n° 5.672/92, passam a vigorar com a seguinte redação:
 
-' ~~ ' ~,-..<-.~~~ , , ~
+"II - A averbação de pagamento, cancelamento ou anulação do protesto será processada automaticamente após o pagamento do título, e os emolumentos devidos serão os mesmos previstos na letra "a" do inciso III - Certidões, da mesma Tabela."
 
-• ';\_01.: ~
+"III - Inscrição de pessoas jurídicas de direito privado tais como associações; fundações e organizações religiosas, inclusive todos os atos do processo."
 
-E,sTADO DA PARAÍBA
+"IV - Inscrição de Sociedades Simples, inclusive para atos do processo, registro e arquivamento sobre capital - O mesmo valor fixado no item Il desta Tabela."
 
-docum entos demonstrativos el a dí vid a poderão ser aprese ntados por meio de có pia auten ticada ; n80 es tando indi ca do no títul o o u no docull1ento de dí vid a o va lor exa to do créd it o, ou qW\Jl do este se referir a parce la ve ncid a, () ;Iprese nt ante, so b éI ~ 1I ; 1 inkin1 responsa bi lid ade, devení juntar dem onstrati vo de seu val or.
+**Art. 8º** Ficam acrescidos os itens VI e VII na tabela "C"', da Lei n° 5.672/92, com a seguinte redação:
 
-Panígrafo Havendo lIllIeo . int eresse da admini stração pública feel eral, estad ual ou Illuni c ipal , os tabeli onatos de protesto de títul os e de outros doc um entos de d ívida f i cam obrigados a recepcio nar para protesto cO lllum ou fa l im entar, as certi dões de dí v id a at i va . devidam ente in scrita , incl epend entemente de prév io depósito dos emolum entos, custa s, co ntribui ções c de qualqu er outra des pesa , cuj os v,dores se rão pa gos pelos res pecti vos interessados no ato e I isi vo do protesto ou, quando protestad o o títul o ou doc um ento, no ato do pedid o ele ca ncelamento de se u reg istro, observados os va lo res cio s em o lum entos e das des pesas v igentes na dat(l da protoco li znç80 cio títul o ou doc u1l1 ent o. nos C1S0S el e ace it e, devo lu ção, paga ment o o u des istênc ia do protesto, ou os va lores v igentes na data do ca nce lamento do protes t'o. O p rotes to poderá ser ti nlClo, além do devedor prin cipal , contra qualquer dos co -d evedores, co nstan tes do docum ento, in clu si ve l'i ado res, des cl e qu e so li ci tado pelo (l preselllan te.
+"VI - Pelo registro digital de documento, por folha, o mesmo previsto no item XII da Tabela "F""
 
-A rt. 14. ES(8 I~ e i en Lra em VI gol' na data el e sua p ubl icação .
+"VII - Notificação eletrônica, o mesmo previsto no item "I", letra "b" desta Tabela."
 
-A r I. 15. Revoga m-se as di spos ições em eO Il trár io .
+**Art. 9°** Os serviços de Registro Civis de Pessoas Naturais, de sede de comarca, município ou distrito, que por qualquer motivo demonstrem ineficácia de funcionamento pela localização, ineficiência operacional e financeira, estando vago, poderá o Presidente do Tribunal de Justiça por ato administrativo, declarar sua extinção, delegar competência dos atos e transferir o arquivo do serviço extinto para o Registro de Pessoas Naturais de onde tenha sido desmembrado, o da sede do município ou para município vizinho.
 
-PALAclO DO GOVERNO DA PARAIBA, em .J oào Pessoa, ~06 de deze mbr.o ,~, 2008; 120 0 da Proc lamação da Repúblic a.
+**Parágrafo único.** Quando o serviço de registro de Pessoas Naturais for distrital, a delegação de sua competência e a transferência do seu arquivo será feita na forma do caput deste artigo, e serão respeitados os limites legais dos atos a serem praticados, ficando consolidadas anexações anteriores procedidas por autoridade competente.
 
-'---~~OO::c1JN H Governa dor
+**Art. 10.** Os notários e oficiais de registro gozam de independência no exercício de suas atribuições, têm direito à percepção dos emolumentos integrais, livres de taxas de quaisquer naturezas, inclusive o ressarcimento das despesas de interesse e de responsabilidade das partes, como tarifas postais, condução, edital, remessa ou envio de expedientes.
+
+**Art. 11.** Os emolumentos, previstos nas Tabelas anexas à Lei Estadual n° 5.672/92, serão expressos em moeda corrente do País, serão atualizados anualmente, no mês de setembro, pelo índice acumulado da variação da Unidade Fiscal de Referência (UFR) do Estado da Paraíba, dos últimos doze meses, ou por outro indice que vier a substitui-lo, entrando em vigor, automaticamente no dia 1° de janeiro.
+
+**Art. 12.** Os notários e oficiais de registro poderão celebrar convênios com entidades públicas, privadas, autarquias e fundações, tendo como objetivo a prestação de serviço de todas as competências previstas na Lei Federal n° 8.935/94, podendo ser estabelecido o pagamento posterior dos emolumentos, quando será feito o recolhimento das taxas devidas pelos atos praticados, previstos nos respectivos convênios.
+
+**Art. 13.** Compreendem-se como títulos e outros documentos de dívidas, sujeitos a protesto comum ou falimentar, os títulos de crédito, como tal definidos em, e os documentos considerados como
+
+títulos executivos judiciais e extrajudiciais pela legislação processual, inclusive as certidões da dívida ativa inscrita de interesse da União, dos Estados e dos Municipios, bem como o crédito decorrente de aluguel e de seus encargos, desde que provado por contrato escrito, e ainda o crédito do condomínio, decorrente das quotas de rateio de despesas e da aplicação de multas, na forma da lei ou convenção de condomínio, devidas pelo condômino ou possuidor da unidade. Os contratos de locação e demais documentos demonstrativos da dívida poderão ser apresentados por meio de cópia autenticada; não estando indicado no título ou no documento de dívida o valor exato do crédito, ou quando este se referir a parcela vencida, o apresentante, sob a sua inteira responsabilidade, deverá juntar demonstrativo de seu valor.
+
+**Parágrafo único.** Havendo interesse da administração pública federal, estadual ou municipal, os tabelionatos de protesto de títulos e de outros documentos de dívida ficam obrigados a recepcionar para protesto comum ou falimentar, as certidões de dívida ativa, devidamente inscrita, independentemente de prévio depósito dos emolumentos, custas, contribuições e de qualquer outra despesa, cujos valores serão pagos pelos respectivos interessados no ato elisivo do protesto ou, quando protestado o título ou documento, no ato do pedido de cancelamento de seu registro, observados os valores dos emolumentos e das despesas vigentes na data da protocolização do título ou documento. nos casos de aceite, devolução, pagamento ou desistência do protesto, ou os valores vigentes na data do cancelamento do protesto. O protesto poderá ser tirado, além do devedor principal, contra qualquer dos co-devedores, constantes do documento, inclusive fiadores, desde que solicitado pelo apresentante.
+
+**Art. 14.** Esta Lei entra em vigor na data de sua publicação.
+
+**Art. 15.** Revogam-se as disposições em contrário.
+
+PALÁCIO DO GOVERNO DA PARAÍBA, em João Pessoa, 06 de dezembro 2008; 120º da Proclamação da República.
+
+ASSIOT UNH Governador

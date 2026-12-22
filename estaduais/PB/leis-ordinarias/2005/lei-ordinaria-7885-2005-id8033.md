@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.885, de 02 de dezembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIÃRIO OFICIAL NESTA DATA EM:···ª·····-··; J-R\_.1 .. C11sa Civil elo Governador /?ti
 
 LEI Nº 7. 885 \* ESTADO DA PARAÍBA 'DE 02 DE DEZEMBRO DE2005

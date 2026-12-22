@@ -13,25 +13,27 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.373, de 24 de janeiro de 1991
 
-... & • GOVÊRN O DA PARAÍBA ,
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
+... & • GOVÊRNO DA PARAÍBA ,
 
 LEI N.0 5.373 , de 24 de janeiro de 1991
 
-Reconhe ce de Utilidad e Pública a Associaç ão de Pais e Amigos dos Ex- cepcion ais de Santa Rita-Pb .
+Reconhece de Utilidade Pública a Associação de Pais e Amigos dos Excepcionais de Santa Rita-Pb.
 
-O GOVERN ADOR DO ESTADO DA PARAÍBA : Faço saber que o Poder L e g is 1ativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legis1ativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhe cida de Utilidad e Pública a Associaç ão de Pais e Amigos dos Excepci onais de Santa Rita -APAE- Santa Rita-Pb .
+**Art. 10** - Fica reconhecida de Utilidade Pública a Associação de Pais e Amigos dos Excepcionais de Santa Rita -APAE- Santa Rita-Pb.
 
-**Art. 20** - A presente Lei entrará em vigor na data de sua publicaç ão, revogada s as disposiç ões em contrár io.
+**Art. 20** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes soa, 24 de janeiro de 1991; 1030 da Proclam ação da Repúbli ca.
 
 1 (/ '(\_
 
-I ----- -- t~ TARC!SIO DE MIRANDA BURITY GOVERNADOR
+I ------- t~ TARC!SIO DE MIRANDA BURITY GOVERNADOR
 
-Artur Gonçalv es Ribeiro Secretá rio da Justiça
+Artur Gonçalves Ribeiro Secretário da Justiça
 
 /nvs
 

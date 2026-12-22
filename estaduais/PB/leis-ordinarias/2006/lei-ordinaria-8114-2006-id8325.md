@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.114, de 11 de dezembro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO Oll~IO OI'ICIAI. NESTA DATA ~.J.Z... .a\_ 6\_ \_. C•aa Clwll do Olnl\*l61f
 
 ESTADO DA PARAÍBA

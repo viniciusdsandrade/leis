@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.585, de 29 de dezembro de 1997
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI Nº 6.585 de 29 de dezembro de 1997
 
 Estima a Receita e Fixa a Despesa do Estado para o Exercício Financeiro de 1998.

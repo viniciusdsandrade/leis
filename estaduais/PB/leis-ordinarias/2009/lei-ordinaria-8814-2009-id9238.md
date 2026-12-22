@@ -13,34 +13,55 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.814, de 09 de junho de 2009
 
-ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Casa de Epit:icio J>cssua
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-I .E I N'' A. 01 4 , D E 09 DE .J UNHO DE 2009
+Certifico, para os devidos fins, yi i ela
 
-C onn~de redução nas bases de cálculo do ICMS, em relação às OI)Crações a·ealizadas por mica·oem pa·csas c cmpr·csas de pe<Jucuo porte optantes pelo Regime Especial llniticado de Arrecadação de Tributos c C ont.-ibuiçõcs -, Simples Nacion4tl, c dá outr·as providências.
+LEI foi publicada no DOE, nesta Dats 14/06109
 
-O PR ESIDE NTE DA ASSEMBLÉIA LEGISLATIVA DO I•:STADO DA PARAÍBA; Faço saber q ue o Governador do Estado da Paraíba ado tou a Medida Provisória nu 123 ele 04 de rcvereiro de 2009; que a Assembléia Legislai i va ilprovou, c cu, Arthur Cunha Lima, Presidente da !\'lesa da Asscmhlt.'ia I .cgislativa, pma os c reitos do disposto na Emenda Constitucional ttl' 32 de 200 I da Constituição Federal c do Art. 63, \* 3° da Constituição do Es tado dél Para íba c;/c él Resolução n() 982/2005 da Assemblé ia Legislati va, PROMULGO, a seguinte Lei:
+| ESTADO DA PARAÍBA | tra dússà sá |
+|---|---|
+| ASSEMBLÉIA LEGISLATIVA | Gerência Executiva ce Registro de Atos e |
+| Casa de Epitácio Pessoa | tersaçan da Casa Civi do Goverero: |
 
-Art. I" Fica reduzida, a partir de I o de março de 2009, a base de cúlculo do ICMS nas operações realizadas por microempresas e empresas de pequeno porte optantes pelo Regime Especial Uni ficado de Arrccaclaç<\o de Tributos c Contribuições - Simples Nacional, instituído pela
+LEI N" 8.814 , DE 09 DE JUNHO DE 2009
 
-Lei Con.:1p lcmcntar 11° 123, 14 de dezembro de 2006, de modo que a carga tributúria resulte 110s percentuais constantes no /\nexo Único desta Lei.
+Concede redução nas bases de cálculo do ICMS, em relação às operações realizadas por microempresas e empresas de pequeno porte optantes pelo Regime Especial Unificado de Arrecadação de Tributos e Contribuições - Simples Nacional, e dá outras providências.
 
-A.-t. 2" Esta Lei eutra em vigor na data de sua publicação.
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA;
 
-Paço da Assembléia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa", Joàor~)eSSgll:S 09 de junho de 2009. f', • 11 (
+Faço saber que o Governador do Estado da Paraíba adotou a Medida Provisória n° 123 de 04 de fevereiro de 2009; que a Assembléia Legislativa aprovou, e eu, Arthur Cunha Lima, Presidente da Mesa da Assembléia Legislativa, para os efeitos do disposto na Emenda Constitucional "1° 32 de 2001 da Constituição Federal e do Art. 63, $ 3° da Constituição do Estado da Paraiba c/c a Resolução n° 982/2005 da Assembléia Legislativa, PROMULGO, a seguinte Lei:
 
-i 't l \ '::..---->
+**Art. 1º** Fica reduzida, a partir de 1° de março de 2009, a base de cálculo do ICMS nas operações realizadas por microempresas e empresas de pequeno porte optantes pelo Regime Especial Unificado de Arrecadação de Tributos e Contribuições - Simples Nacional, instituído pela Lei Complementar n° 123, 14 de dezembro de 2006, de modo que a carga tributária resulte nos percentuais constantes no Anexo Único desta Lei.
 
-t\.RTHUR CUNHA LI !VIA Presidente l,
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-ANEXO ÚNICO Percentual de ICMS a ser observado pelas empresas optantes pelo Simples Nacional no Estado da Paraíba
+Paço da Assembléia Legislativa do Estado da Paraiba, "Casa de Epitácio Pessoa", João Pessoa, 09 de junho de 2009.
 
-de 09 ct ~\_ -~nh o = de 2009 - --=-=- -~ · - =
+ARTHUR CUNHA LIMA Presidente
 
-Percentual de ICMS a ser observado pelas Percentual de empresas optantes redução a ser l{cccila Bruta em 12 meses (em Jl$) pelo Simples informado no Nacional no Estado PGDAS da l'nraíb~• = -=-- L/\té 12o.ooo.oo ~ - ]i [ O.SOo/o Jl 6o,ooo/o 1 [ De WOOO,O I a 240.000,00 li L\_ 1,00% 46,24% I ==-- \_O]L \_\_ Í•)c 240.0()(l\_O I a 360.000.00 ~ ------ [}?c 360.000.Q I a 480.000.00 [Q\_c 48\_Q.OOO.Q!\_ a úOO.OOO.OO J[ - 2,00% ~l J [\_ 2.oo%
+ANEXO ÚNICO
 
-2,00% - lC
+Percentual de ICMS a ser observado pelas empresas optantes pelo
 
-- l4. J6<Yo 2 1.88% - ,, - 22\_48%
+Simples Nacional no Estado da Paraíba
 
-~ Q)c 60()\_000.0la 720.000,00 - \_][ - -2,00% li 29,08% I [Qc 720.000,0 I a 840.000,00 = Jc 2,00% ~I 29,58% J QJc 840.000,0 I a 960.00~.00 = - II 2,00% li 30,3 1% I [ De 960.000.0 I a 1.080.00Ô,OO - 1,-\_ ~ 2,00%184,85% .~ IDe l:\_ORO.OOO,O I a 1\_.20Q~OOO,~O - j l\_~ 2,00% --===: -] - 35,48~] -- - .
+TEI N° 8.814 de 09 de junho de 2009 Percentual de ICMS
+
+|  | , a ser observado pelas | Percentual de |
+|---|---|---|
+|  | empresas optantes | redução a ser |
+| Receita Bruta em 12 meses (em R$) |  |  |
+|  | pelo Simples | informado no |
+|  | Nacional no Estado | PGDAS |
+|  | da Paraiba |  |
+| Até 120.000,00 | 0,50% | 60,00% |
+| De 120.000,01 a 240.000,00 | 1,00% | 46,24% |
+| De 240.000,01 a 360.000,00 | 2.00% | 14,16% |
+| De 360.000.01 a 480.000,00 | 2,00% | 21,88% |
+| De 480.000,01 a 600.000,00 | 2,00% | 22,48% |
+| De 600.000,01 a 720.000,00 | 2,00% | 29,08% |
+| De 720.000,01 a 840.000,00 | 2,00% | 29,58% |
+| De 840.000,01 a 960.000,00 | 2,00% | 30,31% |
+| De 960.000.01 a 1.080.000,00 | 2,00% | 34,85% |
+| De 1.080.000,01 a 1.200.000,00 | 2,00% | 35,48% |

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.419, de 27 de dezembro de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Publicado Diário Oficial DESTA DATA Em, \_\_\_;.\_§\_;\_ "" ;-3\_\_±\_\_ GABINETE CIVll DO GOVrn~
 
 ESTADO DA PARAÍBA ASSEM 81 ,1:;1A l ••;G ISI ,ATIVA Casa de Hpilúcio Pessoa

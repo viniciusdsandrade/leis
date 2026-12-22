@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.590, de 25 de junho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 -...~ooor:;...-:;.~~i..t::::.~. Ú \ C\ ~ r-,... Geréncta Executiva d~ Regí!ltro de Atos eu· r •"ntsl~c:8o d.:: Casa Civíl do Governarfof
 
 LEI N° 8.590 , DE 25 DE JUNHO DE 2008

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.630, de 19 de junho de 1998
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 "1Lf1codo Dr6rto ôfid DESTA DATA Em,~ !~ 1!2:i GABINETE CIVIL ~ERNA'
 
 LEI N.º 6.630, de 19 de junho de 1998.

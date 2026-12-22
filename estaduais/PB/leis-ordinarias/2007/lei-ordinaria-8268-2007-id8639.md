@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.268, de 05 de julho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 "ara 08 devidos fins. 4;;':' ·.:Sta i~ í foi publicada no DOE. nesta Data \_~ I rH Iof v:; \_\_ ~~~9,=-\_ .\ . .- '-der~na a i:xê"CU1lV8C1e Reg1;JltvU'CI nt\.)6 e Leg'sl8Ç~O da Casa Civil do Govema<lor
 
 ESTADO DA P ARAmA

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.809, de 26 de maio de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI No B. 809 , I> E .?6 0~ MAIO DE 2009
 
 Oispõe sobre a abertura das escolas públicas estaduais nos finais de semana, feriados e períodos de recesso, para a oferta de atividades culturais e esportivas, na forma que indica.

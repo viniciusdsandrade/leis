@@ -13,24 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.815, de 06 de julho de 2012
 
-Certifico. para os c1ovldor. fin s, que Of.!" LE I foi P LI bli c:a d 2 >,n DO I:: .
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-- ~~~ No ".. ln D o.ld 0' OY ! O ). . o \_\_\_\_\_ ...... ~ ... ~ .. " . , . •.: .. ,Lv " IJ.../ .. . \_....\_~:l0 (~.\_:;C;\_. Gorl, ncl'i EXttc,;ulJ v,J t: o r" .If.I'·:.lr v Il!.: f" ,~,~ \' .' ~ Loo,sla ç.1 o d.'-:I C<1 ~; 1 C ivil di) Gn "' ~ II ',;J;j (J(
+Certifico, para os devidos fins, que esta
 
-~
+LEI foi publicada no DOE. Nosta Data, . 08: 07 2 2012
 
-ESTADO DA PARAíBA
+Gordncia Exacutiva da fingistro ne Aids i Logislação da Casa Civil de Governador
 
-LEr N" 9.[115 ,DE 06 DE .JU L IIO DE2012 AUTORIA: DEPUTADO ANDRÉ GADELHA
+ESTADO DA PARAÍBA
 
-Denomina li PB-387 de Rodovia José Júlio Gonçalves que liga PB-383 li cidade de Vicil'ópolis, neste Estado.
+LEI N° 9.815 , DE 06 DE JULHO DE 2012
 
-O GOVERNADOR DO ESTADO DA PARAÍBA :
+AUTORIA: DEPUTADO ANDRÉ GADELHA
 
-Fllço slIber quc o Podcr Legisllltivo decreta c cu slInciono II seguinte Lei:
+Denomina a PB-387 de Rodovia José Júlio Gonçalves que liga PB-383 à cidade de Vieirópolis, neste Estado.
 
-AI·t. ]" fica denominada de Rodovia José Júli o Gonçalves, a Rodovia 1'13-387 quc liga :J Pfl·-383 à cidade de Vieiropoli s, neste Estado .
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Art. 2" Esta Lei entra CIll Vll'-,o r na data de s ua publicação .
+sanciono a seguinte Laço saber que o Poder Legislativo decreta e eu
 
-PALÁCIO DO GOVERNO DO ESTADO DA I' ARAÍBA, elll Joiío Pessoa, OG de Julh o , de 2012; 124 0 da P"oI,,"",'o do RT~i". 1 ! co----"l RICARDO VIEIRA COUTINHO Governador
+**Art. 1°** Fica denominada de Rodovia José Júlio Gonçalves, a Rodovia PB-387 que liga a PB-383 à cidade de Vieiropolis, neste Estado.
+
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, no de julho , de 2012; 124° da Proclamação da República.
+
+bell lean
+
+RICARDO VIEIRA COUTINHO
+
+Governador

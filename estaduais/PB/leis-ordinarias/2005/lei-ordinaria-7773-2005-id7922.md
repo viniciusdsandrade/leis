@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.773, de 23 de junho de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 C ~rtl'! co, para os devidos fins, Q!,;& asw ~I foi pubtbja no QOE, nesta Data hl 0 oS . ab+ Gerência Executiva de Registro de Atos e · L ,.~ · r.1-.~-. · ·'a Casa Civil do GovemadC1r
 
 LEIN• 7.773 ,DE 23 DE junho DE2005

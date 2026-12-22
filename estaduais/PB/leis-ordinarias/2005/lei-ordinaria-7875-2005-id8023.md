@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.875, de 30 de novembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ru-:.1'' Af'lO NO OlàRIO OFICIAL NESTA DATA .L\'fl.J (),/" LM;. (lL...:J .. Casa Civil do Governador
 
 ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa"

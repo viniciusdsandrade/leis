@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.525, de 24 de novembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico"para os devidos fins, que estio
 
 LEI fOI pUhlicada no DOE • Nos,," Dula, 21j~1.t\_.!JJ2..~ 1 - Geri, /~7 cz\_.~ ~ .. -~~0\_, ..\_ç~ - . nCI~ ·xecul.llla \.1(- Reg",tfO di;JAtos e: Leglslaçao da Casa CjY;1 do Governadar

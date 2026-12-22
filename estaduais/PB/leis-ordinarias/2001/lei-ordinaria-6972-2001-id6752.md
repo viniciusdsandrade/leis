@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.972, de 31 de maio de 2001
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN.º 6.972 \* ESTADO DA PARAÍBA
 
 , DE 31 DE MAIO DE 2001

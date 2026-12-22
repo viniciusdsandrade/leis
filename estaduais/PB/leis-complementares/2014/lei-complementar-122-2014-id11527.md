@@ -13,24 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 122, de 10 de abril de 2014
 
-ESTADO DA PARAíBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LE1 C OMPLEMILNTARN" 1:1';) , Dr: fa DE H01-"? I L DE 201-1 . AUTORIA: PODER .J UDI C I;\R I O DA PARAíBA
+vortifico, para os devidos fins, que esta
 
-Altera di s (lo ~ ilivo da Lei C lIlll(lil'lllcntar n" ')(" de .1 de dez e mhrll de 21lJJ
+LEI COMPLEMENTAR foi publicada no D0E Nasty Dara 11. 104/2314
 
-O COVE R rADOR DO ESTADO DA PA RA íB A:
+Gerência Executiva de Registro dn Atos Legislação da Casa Civil do Governador
 
-faço sa ber fi 11 L' 11 Pllder Legislativo decreta c ,'11 s anciono a seg uinte Lei:
+ESTADO DA PARAIBA
 
-A 1'1. I " O (,ofilll do :In. ~ ,I ~ eI:I I .ei COlllp lcm cnt :rr Il" 96. el e 3 ele cle Ze lll bl'O de :20 I O. pa ss:I :I v igora r com :1 seg uint e reLi",,::',,> :
+LEI COMPLEMENTAR N" 123, DE 10 DE AGRIL DE 2014.
 
-.. A 1'1. 242. Fica lll I'csc rv:lclos, nos 13:1I1 COS ele l{cclll's()S Humanos ela s C O'Ill:lI'C:l s- scelc tI :I PI'ilm:inl c Seguncl :1 C il'CunsCI' i,;iiL's .lLtcli c iól·ias, 35 ( trin ta e cin co) ca rgos tiL' asseSSO t· de ( i "bi nclc do .Jui zo. send o ~I (v int e e um ) no eb pri llleira L' 1,1 (qu:il o rl.l'I 1111 tia Sl'gull(l:! C i rcunsc r ição .Judiciflri<l.'·
+AUTORIA: PODER JUDICIÁRIO DA PARAÍBA
 
-A l'I. 2" Fi c:lm cr iado s 15 (ljuin 7c) c:lI'gos dc !\ SSl'S SOI' ele Ciabinetl! do .J uí zo . Sí mbo lo P.J- SI:.I-JOO.
+Altera dispositivo da Lei Complementar n" 96, de 3 de dezembro de 2013
 
-publ icaçiio .
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Ir"'.~ ~~ "~p ~ :~~. I' i\L;\ClO DO C;OVF:RNO DO I':STA D() D f\ . A, em Jouo Pesso a. PA I<A IB i O de <:.(t)' ,~ .. -I I' de ~O I 4: I ~C>" d"
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-P,,,\,,,,,<',, d, -". .. /} 1<I C A I<I10 V l r ll{ ;\ C OUT I N IIO ~ / (;ol'crnadll r
+**Art. 1º** O caput do art. 242 da Lei Complementar n° 96, de 3 de dezembro de 2010, passa a vigorar com a seguinte redação:
+
+"Art. 242. Ficam reservados, nos Bancos de Recursos Humanos das Comarcas-sede da Primeira e Segunda Circunscrições Judiciárias, 35 (trinta e cinco) cargos de assessor de Gabinete do Juizo. sendo 21 (vinte e um) no da primeira e 14 (quatorze) no da segunda Circunscrição Judiciária."
+
+**Art. 2º** Ficam criados 15 (quinze) cargos de Assessor de Gabinete do Juízo, Símbolo PJ-SFJ-300.
+
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa. 10 de abnit de 2014: 126° da Proclamação da República.
+
+RICARDO VIEIRA COUTINHO
+
+Governador

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.442, de 16 de setembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 éertlfÍco, para os devídos lins, Que asla c
 
 LEI foi publicada no DC " Nesta oato"l-+ l (' Cf .J JI ,j A' I~ ~A1 g i {(\ b> ---v.!?t."r ".'.,\_ Gerência Exaeutirae Registro de Atui; >J Legislaçlo da Casa Civil do Governador

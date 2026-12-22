@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.699, de 04 de maio de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi publicada no DOr' N•• ta pata, 9Ji..L..Q!L.Li?P.1YZ L,,~:?-~~w~:C.{ ,n,~\_ "G....ro-::-'AC"',."'E"'·xecutiva do H~gi5tro da I\k.: tl LegisfaçãO da Casa Civil do Governador ESTADO DA PARAíBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa

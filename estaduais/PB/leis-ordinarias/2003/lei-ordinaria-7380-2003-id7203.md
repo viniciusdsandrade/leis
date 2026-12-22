@@ -13,26 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.380, de 19 de agosto de 2003
 
-Publicado Diário lll'í!ta!
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
--~ DESTA DATA
+Publicado Diário DEcial DESTA DATA
 
-~v!tõ!~ - ESTADODAPARAiBA
+20/08/03 GABINETE CIVIL DO COVE SALDO
 
-LEI N'i 7. 380 , DE l!I DE AGOSTO DE 2003
+ESTADO DA PARAÍBA
 
-Denomina de João do Sffva Monteiro. a Escola Estadual de Ensino fundamenfal e Médio, no Município de Gado Bravo.
+LEI N° 7.380 • DE 19 DE AGOSTO DE 2003
+
+Denomina de João da Silva Monteiro, a Escola Estadual de Ensino Fundamental e Médio, no Municíplo de Gado Bravo.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-faço saber que o Poder legislativo decreta e eu sanciono o seguinte Lei;
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 1º** - Fica denominado de Joõo da Silva Monteiro a fscoio Estadual de Ensino fundamental e Médio. no Municlpio de Gado Bravo, neste Estado.
+**Art. 1º** - Fica denominado de João da Silva Monteiro a Escola Estadual de Ensino Fundamental e Médio, no Município de Gado Bravo, neste Estado.
 
-Art. 2" - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2°** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3" - Revogam-se as disposições em contrório.
+**Art. 3°** - Revogam-se as disposições em contrário.
 
-!'Al..ÁCIO 00 GOVl!ll:NO 00 l!STAOO ~l'All:,tJllA. em João Pessoa, 19 de agosto de 2003; 114° da Proclorrfaçã°J rbr~·
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de agosto de 2003; 114° da Proclamação da República.
 
-'- elssJO'--e/ CUHH}n,.Q t\_, Governador
+CÁSSIO CUNHA LIMA Governador

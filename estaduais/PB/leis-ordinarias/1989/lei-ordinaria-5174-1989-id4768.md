@@ -13,28 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.174, de 28 de agosto de 1989
 
-.,, ~A GOVf:RNO DA P ARAíBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5 . 174 , de 28 de agosto de 1989
+LEI N.° 5.174 , de 28 de agosto de 1989
 
-Reconhece de Utilidade Pública o Grupo Teatral Infantil Ernando Teixeira, e dá outras providênc ias.
+Reconhece de Utilidade Pública o Grupo Teatral Infantil Ernando Teixeira, e dá outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei;
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-Art. lQ - Fica reconhecid o de Utilidade Pública o Grupo Teatral Infantil Ernando Teixeira, com sede em Cabedelo-P B.
+**Art. 1º** - Fica reconhecido de Utilidade Pública Grupo Teatral Infantil Ernando Teixeira, com sede em Cabedelo-PB.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revogam-s e as disposiçõ es em contrário .
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 28 de agosto de 1989; lOlQ da Proclamaç ão da República .
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 28 de agosto de 1989; 1018 da Proclamação da República.
 
-r----::.~ fi3 TARC!SIO DE MIRANDA BURITY ),,.., GOVERNADOR
+TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
-Waldyr Lira dos Santos Lima Secretário da Justiça
+Waldyr Lira dos Santos Lima secretário da Justiça
 
-/nvs
+Invs ULICADO NO D. OFICIAL
 
-...--------"- " - - IUaUCADO N~) •). OFICIAL ,--~ ... ·:~. '\!
-
-O:l 1 19 'l ·- -·-·· 1 ... , \_\_ -
+DESTA CA Em 29 08: 1089 C.130NL.. IQVERNADOR

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.730, de 23 de abril de 1999
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 •- ESTADO DA. PA.BA.ÍBA.
 
 LEI N.º 6. 730 , DE 23 DE ABRIL DE 1999

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.016, de 17 de outubro de 2001
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 • ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Casa de Epltécio Pessoa
 
 LEI Nº 7.016 DE 17 DE OUTUBRO DE 2001

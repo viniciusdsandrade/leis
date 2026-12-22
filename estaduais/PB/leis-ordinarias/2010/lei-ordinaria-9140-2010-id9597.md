@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.140, de 27 de maio de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 r~'0Ti"tk~·:. rX'd<~ ()S d,.';-I/idos fin-::" ',: .. c' ,,'.>ú ,\_\_ ~':'i L,; i)dlii::,::KJ:' rir) D'.:':;['~, nef,te D~l~8. .i21.L..QS.;Hº.. ~ r ....~!."-'..........Sd.91 .•".-":\.\_ .•\_~.••••.
 
 LEIN° 9.140 ,DE 27 DE ., MALO DE 2010 AUTORIA: DEPUTADO RODRIGO SOARES

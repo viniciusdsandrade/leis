@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.173, de 22 de janeiro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ?JULICAOO NO Dt/IHIO u; iC::IL
 
 :.. M· ... c; I •' :11 l .. JJ.l..; . .I G . rJ.. i\_ . . Í\_. : : • \ I~ I) 1 1 •J ! i r •) :l i~ r~ (

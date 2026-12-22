@@ -13,22 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.823, de 12 de junho de 2009
 
-Ceiiiofi.:o. para os devi:-!c.:: r 11$. 00 ··.l~ tJSt:J
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi public3d:'l nn [' ':1~ . ..::si;:; Da!::J
+Certifico, para os devidos fins, que esta LEl foi publicada no DOE, nesla Data 14106109 Cara dicia sá Gerência Executiva de Registro de Alos a Legislação da Casa Civi do Guvernador
 
---f!:in~~l<.i:\_\_\_ Gcnér..:i~ f::o r,<. ··c: h o fi' AI"" o t:ec· ltÍV<i ,. o Le;1~!:JÇ..'1od.: Casa~::1.;iJ d~.:Guv~;n~Cl~;-
+LEI N° 8.823 , DE 12 DE JUNHO DE 2009
 
-LEI No R. R?3 , DF. 1? DE JUNHO DE 2009 AUTORIA: DEPUTADODUNGAJÚNIOR
+AUTORIA: DEPUTADO DUNGA JUNIOR
 
-Inclui no Calendário de Eventos Turísticos da Paraíba o "São .João no meio do caminho", no Município de Alcantil, neste Estado.
+Inclui no Calendário de Eventos Turísticos da Paraíba o "São João no meio do caminho", no Município de Alcantil, neste Estado.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1o** Fica incluído no Calendário de Eventos Turísticos da Paraíha o São .loão no meio do caminho, do Município de Alcantil, neste l ~ stado o
+**Art. 1°** Fica incluído no Calendário de Eventos Turísticos da Paraíba o São João no meio do caminho, do Município de Alcantil, neste Estado.
 
-Art. r Esta lei entra em vigor na data de sua publicação.
+**Art. 2°** Esta lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. em João Pessoa.l? de ,itmho , d~ o2{) ~ 121 a da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 12 de junho , de 2009; 121ª da Proclamação da República.
+
+Governador

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 59, de 30 de dezembro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO DIARIO OfICIAI . ~. NE STA DATA
 
 • '~ ~~ . ". . .. ./rt,. , . Em, 3f2/ /0/(1)3 GABINETE CIVIL DO GOVERNADOR ~. s-.J.

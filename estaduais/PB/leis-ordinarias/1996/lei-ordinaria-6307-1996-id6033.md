@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.307, de 02 de julho de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI Nº 6. 307 , DE 02 DE JULHO DE 1996
 
 Autoriza o Poder Executivo a proceder a Incorporação da Companhia de Investimentos e Incorporações da Paraiba - CINPAR. pela Companhia de Industrlalizaçlo do Estado da Paraiba - CINEP, e dá outras providências.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.379, de 11 de agosto de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Publicado )iário Offcral PI!!! 1 DATA
 
 Em, fl.. l e;> GAS!NETE CJV!L DC t· ,. ll. !:/H-;.oeR '2.3-- ESTADO DA PARAÍBA

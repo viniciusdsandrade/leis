@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 160, de 19 de março de 2020
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTARNº 1G0 DE 19 DE MARÇO DE 2020. AUTORIA: PODER JUDICIÁRIO
 
 Recompõe o quantitativo de juizados auxiliares de circunscrição, altera os arts. 118, 163, 178, 180, 182, 183 e 287 da Lei Complementar n º 96/2010 e dá outras providências.

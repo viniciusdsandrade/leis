@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 8, de 20 de dezembro de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 EMENDA CONSTITUCIONAL Nº 8, DE 20 DE DEZEMBRO DE 1996
 
 Dá nova redação aos §§ 1° e 2º e acrescenta § 8º ao art. 15 da Constituição Estadual.

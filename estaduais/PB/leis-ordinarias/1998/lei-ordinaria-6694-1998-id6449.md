@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.694, de 14 de dezembro de 1998
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \* ESTADO DA. PARA.ÍBA.
 
 LEI N. 0 6.694 , DE 14 DE DEZEMBRO DE 1998

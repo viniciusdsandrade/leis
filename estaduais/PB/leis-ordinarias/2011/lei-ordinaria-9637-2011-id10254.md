@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.637, de 27 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi publicada no DOE, Ne.t.Oat•• ;) F I (:t. ' 2.qfj.' , ' .. , dM" i , )0/0. ~9 C3 2;. ,.( .... \_ Gerência Executiva de Registro (,Ia Atos a Legj"açlo da C.u CtvM do Governador

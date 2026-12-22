@@ -13,60 +13,57 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.304, de 14 de setembro de 1990
 
-GOV ÊRNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-14 de setem bro de 1990
+LEI N.° 5.304 , de 14 de setembro de 1990
 
-LEI N.º 5. 304 , de
+Estabelece novos valores de remuneração para cargos de provimento em comissão, do Poder Executivo, e adota providências correlatas.
 
-Esta belec e novo s valo res de remu neraç ão para cargo s de prov imen to em comi ssão, do Poder Exec utivo , e adot a prov idên cias corr ela- tas.
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-O GOV ERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu
+**Art. 1º** - Os níveis de remuneração dos cargos de provimento em comissão que integram os Grupos Ocupacionais Direção e Assessoramento Superior - DAS-100 e Direção e Assistência Intermediária - DAI-200 passam, a partir de 18 de agosto de 1990, a ter os valores constantes dos Anexos I e II, a esta lei.
 
-sancio no a seguinte l\_\_ei:
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação.
 
-pro-
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-**Art. 10** - Os níve is de remu neraç ao dos carg os de acion ais Dire ção e As- vime nto em comi ssão que integ ram os Grup os Ocup stênc ia Inter medi á- sesso rame nto Supe rior - DAS- 100 e Dire ção e Assi de 1990 , a ter os varia - DAI- 200 passa m, a part ir de 10 de agos to lores cons tante s dos Anex os I e II, a esta lei.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 14 de setembro de 1990; 1028 da Proclamação da República.
 
-pu-
+TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
-**Art. 20** - Esta lei entra em vigo r na data de sua blica ção.
+Levy Leite Secretário das Finanças
 
-.
+Jovani Paulo Neto Secretário da Administração
 
-**Art. 30** - Revo gam- se as disp osiçõ es em cont rário
+/nvs PLICADO NO D. OFICIAL
 
-João Pes- PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em soa, 14 de setem bro de 1990 ; 1020 da Procl amaç ão da Repú blica .
+DESTA DATA Ba /5 1 09/1990 GABINETE CIVIL DO GOVERNADOR Iei no 5.301 190 (Artigo 18)
 
-I ~......--~' ç TARCÍSIO DE MIRANDA BURITY !Y3-::=::J GOVERNADOR
+ANEXO I ADMINISTRAÇÃO DIRETA DO PODER EXECUTIVO GRUPO: DIREÇÃO E ASSESSORAMENTO SUPERIORES CÓDIGO: DAS-100
 
-Levy Leite Secr etári o das Fina nças
+| SIMBOLO | REMUNERAÇÃO | (Cr$) |
+|---|---|---|
+|  | VENCIMENTO GRATIFICAÇÃO DE EXERCÍCIO |  |
+| DAS-1 | 20.949,00 | 41.898,00 |
+| DAS-2 | 16.760,00 | 33.520,00 |
+| DAS-3 | 13.387,00 | 26.774,00 |
+| DAS-4 | 9.784,00 | 19.568,00 |
+| DAS-5 | 6.390,00 | 12.780,00 |
+| DAS-6 | 5.133,00 | 10.266,00 |
 
-Jova ni Paulo Neto Secr etári o da Adm inist ração
+Lei ne 5.304 190 (Artigo 18)
 
-/nvs
+ANEXO II ADMINISTRAÇÃO DIRETA DO PODER EXECUTIVO GRUPO: DIREÇÃO E ASSISTENCIA INTERMEDIÁRIA CÓDIGO: DAI-200
 
-NO D. OFICIAL DF.STA DATA ~! 09 / 19 9tJ Qt\llmTE ÇíV1L DO GOVEllNADOB.
+REMUNERAÇÃO (CI$)
 
-Lei nQ 5.304 /90 (Artigo lQ)
+SIMBOLO
 
-ANEXO I ADMINISTRAÇÃO DIRETA DO PODER EXECUTIVO GRUPO: DIREÇÃO E ASSESSORAMENTO SUPERIORES CÕDIGO: DAS-100
-
-S 1 M B O L O R E M U N E R A Ç Ã O (Cr$) VENCIMENTO GRATIFICAÇÃO DE EXERC!CIO
-
-DAS-1 20.949,00 41.898,00 DAS-2 16.760,00 33.520,00 DAS-3 13.387,00 26.774,00 DAS-4 9.784,00 19.568,00 DAS-5 6.390,00 12.780,00 DAS-6 5.133,00 10.266,00
-
-t
-
-Lei nQ 5. 304 /90 (Artigo lQ)
-
-ANEXO II ADMINISTRAÇÃO DIRETA DO PODER EXECUTIVO GRUPO: DIREÇÃO E ASSIST~NCIA INTERMEDIÃRIA CÕDIGO: DAI-200
-
-R E MU N E R A Ç Ã O (Cr$) S ! M B O L O
-
-VENCIMENTO GRATIFICAÇÃO DE EXERCÍCIO
-
-DAI-1 3.340,0 0 6.680,0 0 DAI-2 2.983,0 0 5.966,0 0 DAI-3 2.672,0 0 5.344,0 0 DAI-4 2.449,0 0 4.898,0 0 DAI-5 2.000,0 0 4.000,0 0 DAI-6 1.958,0 0 3.916,0 0
-
-~ - 1 '
+|  | VENCIMENTO | GRATIFICAÇÃO DE EXERCÍCIO |
+|---|---|---|
+| DAI-1 | 3.340,00 | 6.680,00 |
+| DAI-2 | 2.983,00 | 5.966,00 |
+| DAI-3 | 2.672,00 | 5.344,00 |
+| DAI-4 | 2.449,00 | 4.898,00 |
+| DAI-5 | 2.000,00 | 4.000,00 |
+| DAI-6 | 1.958,00 | 3.916,00 |

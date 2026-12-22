@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.246, de 01 de junho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 c ~ rtlrlco, para- devidos fins, que e~a Ll;:l foi P.Ublicada no DOE. nesta Data '//.3 ~~- '!: t 17~1 I '
 
 ,J.:t;; . ~ ÊXec.-.J.. ~ Regiltiu de Aios e ~- .l.egislaç:lo da Casa Civil.do.GoYemador·-

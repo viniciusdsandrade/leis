@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.467, de 28 de maio de 1997
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 "11•lleacto DlArto Oftlc\a& ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA DESTA DATA ( 'u.\·t1 tle l~'pittíci<J JYes.\·ot1 ,, .... tJ.f / /26 / fi.:i::\_\_ ~-boto~
 
 LEI N." 6.467, de 28 de Maio de 1997.

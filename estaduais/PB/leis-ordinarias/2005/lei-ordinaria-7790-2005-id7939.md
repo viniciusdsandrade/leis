@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.790, de 06 de setembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIÁRIO OFICIAL NESTA~TA EM, 1 I :!f 1125\_ GABINETE CIVIL DO GOVERNADOR ESTADO DA PARAÍBA
 
 LEI Nº 7. 790 ' DE o6 DE SETEMBRO -DE 2005

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.627, de 27 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico •. para os devidos fins. que esta
 
 LEI fOI publicada no DO'"'. "osta Data, ).$' l.R ....Lloll. Ge~ncia ....-- /~, Executiva de ,,- .- ~ R~iS:;o·'c;';'~;,. (.t legIslação da Casa Civil do GOvernador

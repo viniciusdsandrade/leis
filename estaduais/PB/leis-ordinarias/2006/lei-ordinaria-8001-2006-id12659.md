@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.001, de 27 de abril de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO OI~qIO OFICIAL NES'T ti. Op.'T A
 
 'c1'tS EM ......... Casa CIVI lt.-. . .fJ6.- .J .1 -:.. I ' d Go verna dor o

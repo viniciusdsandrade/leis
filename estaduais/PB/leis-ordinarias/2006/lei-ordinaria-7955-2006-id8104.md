@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.955, de 05 de abril de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO ~:O OIARIO OflCIAL t.:t:.sT.1'; o:\TA
 
 EM:.. \_§\_\_) ....~.k..1 D ~ Caaa Civil d~ or ·

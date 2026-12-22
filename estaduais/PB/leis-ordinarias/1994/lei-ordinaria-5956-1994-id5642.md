@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.956, de 12 de julho de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 lt GOVERNO DA PARAÍBA
 
 LEI N. 0 5.956 , de 12 de julho de 19 94 REAJUSTA OS VENCIMENTOS DOS SERVIDORES DO QUADRO DE SERVIÇOS AUXILIARES DO MINIS T:eRIO P0BLICel.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 203, de 20 de setembro de 2024
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 u í i i i h u i , [M d us ueviuus iii is que esid
 
 LEI COMPLEMENTAR foi publicada nc DOE, Nesta Data âA I &ò 12 & fy fXCTCT fí-Mj&b' -SáeC ESTADO DA PARAÍBA Gerência Executiva de Registro de Atos e Leaislacão da Casa Civil do Governado--

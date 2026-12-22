@@ -13,58 +13,52 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.147, de 22 de julho de 1959
 
-GovERNO DA PARAIGlA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 2.147 d. 22 d. Julho d. 19 59
+LEI N. 2.147 de 22 de Julho de 1959
 
-Cria o Jf!unicípio de A raçagí .... (V:;'rAD(; ) e dá outras- providencias.
+Cria o município de
 
-o Governador da Estado da Paralba I
+raçagi 2••• (VETADO) e dá outras providências.
 
-Faço saber que o Poder Le g islativo decreta e eu sanciono a se \_u inte Lei: c\rt. 12 - Fica criado o município de Araçac í, tendo por sóde a atual vila do lIlesmo nome, elevada à c a te:;oria de cidade. Pará3r a fo único - O município de ArC',çagí compreende o territ6rio do distrito do mesmo nome, conforme li mites constantes da
+O Governador do Estado da Paraíba:
 
-Lei n2 318, de 7 de j a neiro de 1949.
+Faço saber que o Poder Legislativo decreta e eu sanciono a se uinte Lei:
 
-**Art. 22** - As eleições para Prefeito, Vice-Prefeito e Vereadores re a li z.ar-se-ao em data de signada pelo 'T ribunal Regional E- leitoral, observado o disposto no art. 17, da Lei n 9 321, de 8 de janeiro de 1949. Art. 3º • .• (VE'rADO )
+**Art. 1º** - Fica criado o município de Araçarí, tendo por séde a atual vila do mesmo nome, elevada à categoria de cidade.
 
-Art. 4Q • .• (VBTADO)
+**Parágrafo único** - O município de Araçagí compreende o território do distrito do mesmo nome, conforme limites constantes da Lei n° 318, âe 7 de janeiro de 1949.
 
-**Art. 5** g • .• (VETADO)
+**Art. 2º** - As eleições para Prefeito, Vice-Prefeito e Vereadores realizar-se-ão em data designada pelo Tribunal Regional E- leitoral, observado o disposto no art. 17, da Lei nº 321, de 8 de janeiro de 1949.
 
-**Art. 6** 2 - Fica extinto o úub-Gomissariado de Policia do antigo distrito de Araçagí e criado, em seu lugar, o Comi ssariado- de POlícia do municipio de igual denomina ,;·ão, com os seus respectivos suplentes, na forma estabelecida pela Lei estadual em vigor.
+**Art. 3º** ... (VETADO)
 
-**Art. 7** Q - Para fazer face às desp ó; sas decorrentes da execuçao ,la :presente Lei, fica, desde 10i o, o Poder Executivo, au torá. zado a abrir WIl crédito especial até a i lil:lortância de eIS 120. 000,00 - (cento e vinte mil cruzeiros).
+**Art. 4º** ... (VETADO)
 
--- P(J~LlCAPQ NO 11. U. PESTA UIiA ~ Em~/~ i i!t~.~- .. ....... .... ....... .. .. ,:7.::-........... \_..\_.......- '::'.";
+**Art. 5º** ... (VETADO)
 
-**Art. 8º** - Esta Lei en tr ará em vigor no dia lQ de dezembro de 1959, data e m que será instalado o muni"ipio com a po~ se do Prefe ito n omeado pelo lZo vern a d or do Ss to.do.
+**Art. 6º** - Fica extinto o ub-Comissariado de Polícia do antigo distrito de Araçagí e criado, em seu lugar, o Comissariadode Polícia do município de igual denomina ão, com os seus respectivos suplentes, na forma estabelecida pela lei estadual em vigor.
 
-Palácio do Govêrno do Estad o da ~araiba, em Joáo Pessoa, 2;~ de Julho de 19 59 ; 712 da Proclamação da Repúb
+**Art. 7º** - Para fazer face às despesas decorrentes da execução da presente lei, fica, desde logo, o Poder Executivo, autori zado a abrir um crédito especial até a importância de Ci$ 120.000,00 - (cento e vinte mil cruzeiros).
 
-PAIlCI ,\L -V - E TO -- - ------
+PUBLICADO NO D.U.
 
-Usondo das atrihuições ~ue me confere o art. 52, inciso I, da Constitui
+DESTA FAiA ef EM 2417/19.59
 
-çao do Estado, e de acôrdo Com o § 12, do art. 33, da Co do Mogna Estadual, V7.I'O PA:l\_ CIAU.n:: '{i'E o Decreto Le gislativo, oriundo do Pro,jdo de Ld n2 1(,7/59, que dispõe so \_
+**Art. 8º** - Esta lei entrará em vigor no dia 1º de dezembro de 1959, data em que será instalado o município com a pos se do Prefeito nomeado pelo Governador do Estado.
 
-bre a criação do município de Araçagi.
+Palácio do Govêrno do Estado da Paraíba, Pessoa, 22 de Julho de 1959; 718 da Proclamação da Hepúbitem João
 
-UnS projetos de criação de novos municípios têm sido vetados os art1.sos
+YEIO PARCIAL
 
-que dispõem sôbrc 8 instituição dos comorcos corrcsnondentes ~s novos unidades cria \_
+Usando das atribuições que me confere o art. 52, inciso I, da Constitui ção do Estado, e de acôrdo com o § 1º, do art. 33, da Carta Magna Estadual, VETO PARCIALIENTE o Decreto Legislativo, oriundo do Projeto de Lei n° 167/59, que dispõe sô - bre a criação do município de Araçagi.
 
-doe e disciplinwn 0\1 rceulnmentam os demais ntos decorrentes.
+Nos projetos de criação de novos municípios têm sido votados os artigos que dispõem sôbre a instituição dos comarcas corregnondentes às novas unidades cria - das e disciplinam ou regulamentam os demais atos decorrentes.
 
-o fundamento tem sido o ônus pora o l:::stndo que decorrer ia, necessar lá - mente, da instalação dos novos serviços e do pessoal imprescindlvel ao fl.locionllmento
+•) fundamento tem sido o ônus para o Estado que decorreria, necessariá - mente, da instalação dos novos serviços e do pessoal imprescindível ao funcionamento das entidades jurisdicionais.
 
-das entidades jurisdicionoia.
+Esta a motivação do VITO PARCIAL (arts. 3º, 4º e 5°), que ora anonho ao projeto de nº 167/59.
 
-Esta a motivação do VlITO PARCIAL (arts. 3 2 , 4 e 52), que oro aronho ao
+Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 22 de Julho de 1959; 71º da Proclamação da República.
 
-projeto de n~ 167/59.
-
-Pal~cio do Govêroo do Est.ado da Para!!>a, em João Pessoa, 22 de Julho de
-
-111591 712 da l'roclamaçno da Rep';hlica.
-
-Pedro Moreno Gondim GIDVEnl'! ADOR
+Pedro Moreno Gondim GOVERNADOR

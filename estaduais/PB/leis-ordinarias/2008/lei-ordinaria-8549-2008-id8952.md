@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.549, de 04 de junho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 C\_mi"ifü:o , psra os devido:-: fins, que esta
 
 LEI fel publk~adB no DOf.·, nest~ Data ~1rQQ\_or442=, - r -~~...-M..~.~=g;:~l===:""""""""\_.:nr ESTADO DA PARAISA Gerência Executh/8 de i~egistro de Atos r ASSEMBLÉIA LEGISLATIVA LPi- .-.!,· :'.""'~.~ i~cr:: ···:·": -i.--·G0vernadn: "Casa de Epitácio'Pessoa"

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.991, de 22 de maio de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 C^co, para (jsdev^osfínMué esta Ceft\flco, para os devidos I\n~ . que esi.a LL6 E IHoi publicada no foi publiçada no O O DOE,E. <, (l1;, , 0<) cA. Nesta Oatar-rr 2 ,^ ' "^T>
 
 ?L^stóçio ciaGm Civil do Govorn.dor e LeglslaçOO da Cata Civil dO Gaveft1'

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.666, de 15 de março de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 '\* ESTADO DA PARAiBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
 
 LEI N° 9.666, DE 15 DE MARÇO DE 2012 AUTORIA: DEPUTADO HERVÁZIO BEZERRA

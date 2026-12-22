@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.280, de 06 de julho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 c altHico . para 09 devidos fins. <:\_0 ""la
 
 LEI foi publicada no DOE. nesta Data 0+ I 0+ I ar k Gerênciá{xecutiva de Registro de Atos e Leg lsl ac~o da Casa Civil do Governador

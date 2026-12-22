@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.166, de 23 de junho de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9. 166 , DE 23 DE JUNHO DE 2010 AUTORIA: PODER EXECUTIVO
 
 Altera e introduz dispositivos na

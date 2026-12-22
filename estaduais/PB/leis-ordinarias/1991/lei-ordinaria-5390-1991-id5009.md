@@ -13,22 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.390, de 18 de fevereiro de 1991
 
-·• • , ' GOVÊR NO DA PARAÍBA
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
+·• • , ' GOVÊRNO DA PARAÍBA
 
 LEI N.0 5.390 , de 18 de fevere iro de 1991
 
-Dispõe sobre o admini strador , nos termos da Lei Federa l nQ 4.769/6 5 , quando assumi r funçõe s especí ficas perante a admini stração direta e indire ta do Estado .
+Dispõe sobre o administrador , nos termos da Lei Federal nQ 4.769/65 , quando assumir funções específicas perante a administração direta e indireta do Estado.
 
-O GOVER NADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legisla tivo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - O Admin istrado r, nos termos da Lei Federa l nQ 4.769/6 5, quando assumi r funções especí ficas perant e a admini stração direta e indire ta do Estado , é obrigad o a aprese ntar registr o prévio do Consel ho Regi~ nal de Admini stração -CRA-P b •
+Art. lQ - O Administrador, nos termos da Lei Federal nQ 4.769/65, quando assumir funções específicas perante a administração direta e indireta do Estado, é obrigado a apresentar registro prévio do Consel ho Regi~ nal de Administração-CRA-Pb •
 
-Art. 2Q - A partir da publica ção da presen te Lei, será nula de pleno direito , a investi dura em desaco rdo com as exigên cias do artigo anterio r.
+Art. 2Q - A partir da publicação da presente Lei, será nula de pleno direito, a investidura em desacordo com as exigências do artigo anterior.
 
-Art. JQ - Esta Lei entrar á em vigor na data de sua publicaçã o, revoga das as dispos ições em contrá rio.
+Art. JQ - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa , 18 de fevereir o de 1991; 103Q da Proclam ação da Repúbl ica •
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 18 de fevereiro de 1991; 103Q da Proclamação da República•
 
-.5 /fL-" v TARC!S IO DE MIRANDA BURITY GOVERNADOR
+.5 /fL-"v TARC!S IO DE MIRANDA BURITY GOVERNADOR
 
-Jovani Paulo Neto Secret ário da Admin istração
+Jovani Paulo Neto Secretário da Administração

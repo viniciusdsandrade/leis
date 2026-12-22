@@ -13,24 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.426, de 16 de julho de 1991
 
-lt GOVERNO DA PARA1BA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5. 426 , de 16 de julho de 19 91
+LEI N.° 5.426 , de 16 de julho de 19 91
 
-Recon hece de Utilid ade Públic a o CENTRO EVANG~LICO MISSIONÃRIO e dá outras provid ências .
+Reconhece de Utilidade Pública o CENTRO EVANGELICO MISSIONÁRIO e dá outras providências.
 
-O GOVERNADOR DO ESTAD O DA PARA ÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a scglJintc Lf'i:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconh ecida de Utilid ade Públic a o CENTRO EVANG~LICO MISSIO NÃRIO , com sede e foro na cidade de Cacim - ba de Dentro -PB.
+**Art. 1º** - Fica reconhecida de Utilidade Pública o CENTRO EVANGÉLICO MISSIONÁRIO, com sede e foro na cidade de Cacimba de Dentro-PB.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua p~ blicaç ão.
+**Art. 2º** - Esta Lei entra em vigor na data de sua pu blicação.
 
-**Art. 30** - Revog am-se as dispo sições em contr ário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA1BA, em João Pesso a, 16 de julho de 1991; 1030 da Procla mação da Repúb lica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 16 de julho de 1991; 103º da Proclamação da República.
 
-Inaldo Rocha Leitão Secre tário da Justiç a
+RONALDO CUN LIMA GOVERNADOR
 
-CAE/n vs
+Inaldo Rocha Leitão Secretário da Justiça
 
-' ~ADO NO D. OFICI AL DE ST A DA TA ..-J-1 \_J o + \_J it/iDOj..\_J. Gil lNE TE CI >'IL DO GOVllNA
+CAE/nvs MALICADO NO D. OFICIAL
+
+DESTA DATA -7. 07/ 152) GLANETE CIVIL DO GOVERNADOR

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.629, de 19 de junho de 1998
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Publlcodo Dl6rlo Oficial ~~TA DATA A'in.~ a.t 1 &?'1' CABINETE CIVIL DO GOVERNi'IOC ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Casa de f,iútúcio Pessoa '?
 
 LEI N.º 6.629, de 19 de junho de 1998.

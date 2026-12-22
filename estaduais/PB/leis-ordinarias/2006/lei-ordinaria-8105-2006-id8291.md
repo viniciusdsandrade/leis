@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.105, de 21 de novembro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIARIO·Of1CW. NESTA DATA 0 EM:JJlt\_l.\_/J.\_t-0- Casa Civil do Gourn ad
 
 " ESTADO DA PARAIBA

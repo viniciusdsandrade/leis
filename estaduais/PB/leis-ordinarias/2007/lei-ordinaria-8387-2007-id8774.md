@@ -13,32 +13,53 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.387, de 14 de novembro de 2007
 
-ESTADO DA PARAtBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N° 8.387 ,DE 14 DE NOVEMDRO DE 2007
+c. ittico, para os devidos fins, que tore
 
-Dispõe sobre a polftica de conservaçAo e manejo do bioma Caatinl!B e dá out ras providências.
+LEI lai publicate no DOE, neste Deta 2al 11.207
 
-O GOVERNADOR DO ESTADO DA PARAíBA:
+Geréncia Executiva de Registro de Alis e Layslac"o-da Calsa Civil de Govemade:
 
-Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
+ESTADO DA PARAÍBA
 
-**Art. 1°** Fica o Poder Executivo autorizado a instituir a política de conservação e manejo do bioma Caati nga no Estado da Paraíba.
+| LEIN° 8.387 | , DE | 14 | DE NOVEMBRO | DE 2007 |
+|---|---|---|---|---|
+|  |  |  | Dispõe sobre | política |
+|  |  |  | conservação | manejo do bioma |
 
-**Parágrafo único.** A polltica de que trata o caput deste artigo será aplicada, com base em estudos cient! ficos, com o objetivo de delimitar as ecorregiões 'da Caatinga, analisar a representatividade da vegetação e áreas protegidas do bioma, com o propósito de promover o ordenamento e o uso sustentável dos recursos naturais.
+Caatinga e dá outras providências.
 
-**Art. 2°** Serâ adotado, como metodologia, o planejamento e a gestãc biorregionais, considerando-se os seguintes componentes:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-1- estudo da representatividade ecológica;
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-ll- estudo de monitommento dll bíodíversidade;
+**Art. 1°** Fica o Poder Executivo autorizado a instituir a política de conservação e manejo do bioma Caatinga no Estado da Paraíba.
+
+**Parágrafo único.** A política de que trata o caput deste artigo será aplicada, com base em estudos científicos, com o objetivo de delimitar as ecorregiões da Caatinga, analisar a representatividade da vegetação e áreas protegidas do bioma, com o propósito de promover o ordenamento e o uso sustentável dos recursos naturais.
+
+**Art. 2°** Será adotado, como metodologia, o planejamento e a gestãc biorregionais, considerando-se os seguintes componentes:
+
+I - estudo da representatividade ecológica;
+
+Il - estudo de monitoramento da biodiversidade;
 
 III - identificação de áreas para a criação de novas unidades de conservação ambiental;
 
-IV - definição e estabelecimento de corredores ecológicos; V estudos de valorização econômica da biodiversidade. CiL
+IV - definição e estabelecimento de corredores ecológicos;
 
-llil. i\l}o nA PARAiRA.
+V estudos de valorização econômica da biodiversidade. @
 
-Art, 3" Esta Lei entra em "igor r.D data de SUl! publicação.
+ESTADO DA PARAÍBA
 
-, AL.\ ClO 1)0 (,OIlE I{NO no ESTADO DA PARAíBA, (.-rn l U 0 PCS30 ll l -i de f'oveJllbr-o Oi! 2007; 11<JG dJ Proclam"ção da Rcpúblicii.
+**Art. 3°** Esta Lei entra em vigor na data de sua
+
+publicação.
+
+**Art. 4°** Revogam-se as disposições em contrário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA
+
+PARAÍBA, em João Pessoa, 14 de novembro de 2007; 119° da Proclamação da República.
+
+CÁSSIO CUNHA LARG Governador

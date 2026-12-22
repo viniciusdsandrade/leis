@@ -13,26 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.288, de 12 de julho de 1990
 
-GOV ÊRNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.288 , de 12 de julho de 19 90
+LEI N.° 5.288 , de 12 de julho de 19 90
 
-Deno mina de Amél ia Mari a da Luz a Esco la Esta dual de lQ Grau do bairr o de Petr ópol is, em Pomb al - Pb.
+Denomina de Amélia Maria da Luz a Escola Estadual de 18 Grau do bairro de petrópolis, em Pombal - pb.
 
-O GOV ERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica deno mina da de Amél ia Mari a da Luz a Esco la Esta dual de lQ Grau do bairr o de Petró polis ,em Pomb al- Pb.
+**Art. 1º** - Fica denominada de Amélia Maria da Luz a Escola Estadual de 18 Grau do bairro de Petrópolis, em Pombal-
 
-Art. 2Q - Esta Lei entra em vigo r na data de sua publ icaçã o.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revo gam- se as disp osiçõ es em cont rário .
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA,em João Pess oa, 12 de julho de 1990 ;102Q da Procl amaç ão da Repú blica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 12 de julho de 1990;1028 da Proclamação da República.
 
-7 a..- ' . f!L--.> (.\_\_ TARC !SIO DE MIRANDA BURITY GOVERNADOR
+TarA TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
-Carl os Pere ira de Carv alho e Silv a Secr etári o da Educ ação e Cult ura
+Carlos Pereira de Carvalho e Silva Secretário da Educação e Cultura TU!! →.iO D. OECIAL
 
-) . ;u '), Of 'C lA L
-
-oo\_\_ L7; \_ O ?1 19 \_. tq VE RN AD OI . C ..UI NE TE C!VlL DO GO ' ..\_\_\_\_\_\_\_\_ - -- ·- - - - - - -
+DESA DATA 171 07 19.90 GABINETE CIVIL DO GOVERNADOR

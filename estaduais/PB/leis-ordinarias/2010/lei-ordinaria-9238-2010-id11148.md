@@ -13,30 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.238, de 21 de setembro de 2010
 
-Certifico, pare os devidos fins , qu e- est2
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi publicada no DOE ," a :J.CH ..a-:""-,.LI--,D"'-~L\_L \_\_ d? I '" ~c:,
+Certifico, para os devidos fins, que esta
 
-º' ~ ., - oJ...Q\. \_ \_\_ ::G:-effl-.'ncl~-:-8::;:E:7X'::9CU'?:I;-;:lv~a~d 8 Rogl.lro da AIos o LaglalaçOo da Casa Civil do Governaoor
+LEI foi publicada no DOE,
 
-LEI N" 9.238 ,DE 21 DE SETE MB!!O DE 20tO AUTORIA:PODER JUDICIARIO
+Nesta Data, 22 1 09 12018 Lera aúgia Sa Gerência Executiva de Rogistro da Atos e Legialação da Casa Civil do Governador
 
-R eajusta () vencimento dos cargos efeti vos do Poder ,Judiciário elo Es tado da Paraíba (. de termina outrHs providências.
+LEI N° 9.238 DE SETEMBRO DE 2010
 
-o GOVERNADOR DO ESTADO DA l'Al{AÍ13A :
+AUTORIA: PODER JUDICIÁRIO DE 21
 
-Faço saber que n Poder Legislativo dccre.ta c cu sanciono :1 seJ!uint<.' L<:'l:
+Reajusta o vencimento dos cargos efetivos do Poder Judiciário do Estado da Paraíba e determina outras providências.
 
-Art. ] 0 Fica reaj ustadQ o venc imento dos cargos integr;l llles das c:! tcgori;ls de Anali sta Judiciário, ~íll1bo lo PJ-SFJ-OOI. Técnico Judici,írio. símbolo PJ- SFJ -002 . Técni co Judiciário - Especialidade Exec uçào de Mandados, sLlll bú lo PJ-SFJ·002 . c Auxiliar Jud iciário, sLmbolo I'J-SFJ- 003 , do Q uadro Efe tivo do Poder Jud iciário do Es ta(\o da Pal'3iba.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Parágra fo único. O percentual do reajuste a que se refere o c:nplll cleSte arti go . sení aplicado em duns parcelas n;,o cumulativ<1s de quntro por cento cada um;\. sendo a primeira tl pnri ir de 1° de agosto de 20 11), c a scgund:t n parti r de 1" de novembro de 2010 .
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Ileces s (irio~ ao cumprimt'nLO do di spos to nesta Lei
+**Art. 1°** Fica reajustado o vencimento dos cargos integrantes das categorias de Analista Judiciário, símbolo PJ-SFJ-001, Técnico Judiciário, símbolo PJ-SFJ-002. Técnico Judiciário - Especialidade Execução de Mandados, símbolo PJ-SFJ-002. c Auxiliar Judiciário, símbolo PJ-SFJ-003, do Quadro Efetivo do Poder Judiciário do Estado da Paraíba.
 
-**Art. 2** 11 Os recursos con eroo à conta do Orçame mo do Poder J lI d i ('i~ rio do Estado da Paraíba do e.xcrde i" de 20 10.
+**Parágrafo único.** O percentual do reajuste a que se refere o caput deste artigo, será aplicado em duas parcelas não cumulativas de quatro por cento cada uma. sendo a primeira a partir de l° de agosto de 2010, e a segunda a partir de l° de novembro de
 
-**Art. 3** Revogam-se as dispos içõe-$ em contdri o.
+**Art. 2°** Os recursos necessários ao cumprimento do disposto nesta Lei correrão à conta do Orçamento do Poder Judiciário do Estado da Paraíba do exercício de
 
-Art. 4" Esta Lei e nt ra em vigor na data de sua publ ica,flo. rctroagilldu us seus efeit os fin anceiros a pani r de I" de agosto de 20 10.
+**Art. 3º** Revogam-se as disposições em contrário.
 
-PALÁ C ro DO GOVER NO DO ESTADO DA I'ARAíllA . em João Pessoa. 21 de s ete mbro', de 201 0: 122° ela ProcJal1l ~ ã o da República. ,/.,. "- " '" - ..., LUIZ SILVIO RAMALHO ,1(JNIOR Governad or etn exercício
+**Art. 4º** Esta Lei entra em vigor na data de sua publicação. retroagindo os seus efeitos financeiros a partir de 1° de agosto de 2010.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 21 de setembro, de 2010; 122° da Proclamação da República.
+
+LUIZ SILVIO RAMALHO JÚNIOR
+
+Governador em exercício

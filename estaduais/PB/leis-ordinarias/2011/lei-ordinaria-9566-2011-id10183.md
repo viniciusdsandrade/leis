@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.566, de 06 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi publicada no DOE, Nesta?ata;,rll 1) -LduL1 I 1;0 /><:n~•••cltl.~\_~\_ -" <'" r- GerêncIa Executiva de ROf}istro de Atos e Legislação da Casa Civil do Governador

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.931, de 14 de dezembro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9.931 ,DE 14 DE DEZEMBRO DE 2012 AUTORIA: PODER EXECUTIVO
 
 Autoriza o Poder Executivo do Estado da Paraíba a contrair empréstimo interno junto ao Banco Nacional de Desenvolvimento Econômico e Social - BNDES com 11 finalidade de financiar a construção e instalação de empreendimento denominado "Complexo Administrativo do Ministério Público do Estado da Paraíha", e dá outras providências.

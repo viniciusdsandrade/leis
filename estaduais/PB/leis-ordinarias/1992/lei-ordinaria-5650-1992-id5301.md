@@ -13,48 +13,52 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.650, de 18 de setembro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ll GOVERNO DA PARAÍBA
 
 LEI N. 0 5.650 , de 18 de setembro de 19 92
 
-Modifica os artigos 20 e 30 da Lei no 5.584, de 19 de maio de 1992 e dá outras providências .
+Modifica os artigos 20 e 30 da Lei no 5.584, de 19 de maio de 1992 e dá outras providências.
 
-O GOVERNADO R DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 10** - Os artigos 20 e 30 da Lei no 5.584, de 19 de maio de 1992, passam a vigorar com a seguinte redação:
 
-"Art. 20 - A Secretaria de Controle da Despesa Pública tem a seguinte Estrutura Organizacion al Básica:
+"Art. 20 - A Secretaria de Controle da Despesa Pública tem a seguinte Estrutura Organizacional Básica:
 
 I - NÍVEL DE DIREÇÃO SUPERIOR - Secretário de Estado - Secretário Adjunto
 
-II - NÍVEL DE ASSESSORAMENTO A. Assessoramen to Imediato - Assessor de Imprensa - Secretária Executiva
+II - NÍVEL DE ASSESSORAMENTO A. Assessoramento Imediato - Assessor de Imprensa - Secretária Executiva
 
-B. Assessoramen to Consultivo - Assessor Jurídico - Assessor Técnico
+B. Assessoramento Consultivo - Assessor Jurídico - Assessor Técnico
 
 III - NÍVEL DE DIREÇÃO ESPECIAL - Diretoria de Ouvidoria Geral
 
 CAE/nvs
 
-R m JC A D () N O D. oFiaM. D : ,T /1 D A TA i.m\_'"13\_,- \_.!!L11, ~TEU'/ IL
+RmJCAD() NO D. oFiaM. D: ,T/1 DATA i.m\_'"13\_,- \_.!!L11, ~TEU'/ IL
 
 -2-
 
-IV - NIVEL DE EXECUÇÃO PROGRAMÃTICA - Depar tamen to de Contr ole da Admi nistra - ção Diret a - Depar tamen to de Contr ole da Admi nistra - ção Diret a Desc entra lizad a - Depa rtame nto de Contr ole da Admi nistra - ção Indir eta
+IV - NIVEL DE EXECUÇÃO PROGRAMÃTICA - Departamento de Controle da Administração Direta - Departamento de Controle da Administração Direta Descentralizada - Departamento de Controle da Administração Indireta
 
-V - NIVEL DE ATUAÇÃO INSTRUMENTAL - Depar tamen to de Admi nistra ção - Depar tamen to de Plane jamen to e Finan - ças - Depar tamen to de Infor mátic a - Depar tamen to de Docum entaçã o
+V - NIVEL DE ATUAÇÃO INSTRUMENTAL - Departamento de Administração - Departamento de Planejamento e Finanças - Departamento de Informática - Departamento de Documentação
 
-"Art. 3Q - A comp etênc ia da Secre taria de Cog trole da Despe sa Públi ca, atrib uiçõe s dos respe ctivo s dirig entes, quan titati vo e simbo logia dos cargo s e, bem assim , a estru - tura do Sistem a de Contr ole Inter no do Poder Exec utivo ,serão de- finid os, confo rme o caso, em regul amen tos baixa dos por Decre tos do Chefe do Poder Exec utivo ".
+"Art. 3Q - A competência da Secretaria de Cog trole da Despesa Pública, atribuições dos respectivo s dirigentes, quantitativo e simbologia dos cargos e, bem assim , a estrutura do Sistem a de Contr ole Inter no do Poder Exec utivo ,serão definidos, conforme o caso, em regulamentos baixados por
 
-Art. 2Q - O Cargo de Anal ista de Contr ole Interno , do Grupo Ocup acion al "ACI - AUDITORIA E CONTR OLE INTER - NO", passa a denom inar-s e Audi tor de Conta s Públi cas.
+Decretos do Chefe do Poder Executivo".
 
-Art. 3Q - Esta Lei entra em vigor na data de sua publi cação .
+Art. 2Q - O Cargo de Analista de Controle Interno, do Grupo Ocupacional "ACI - AUDITORIA E CONTR OLE INTERNO", passa a denominar-se Auditor de Contas Públicas.
 
-Art. 4Q - Revog am-se as dispo siçõe s em contrári o.
+Art. 3Q - Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pesso a, 18 de setemb ro de 1992; 104Q da Procl amaç ão da Repúbli ca.
+Art. 4Q - Revogam-se as disposições em contrário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 18 de setembro de 1992; 104Q da Proclamação da República.
 
 GOVERNADOR
 
-Arthu r Cunha Lima Secre tário da Admi nistra ção, em exerc ício
+Arthur Cunha Lima Secretário da Administração, em exercício
 
-Milto n Gomes Soare s Secre tário de Contr ole da Despe sa Públi ca
+Milton Gomes Soares Secretário de Controle da Despesa Pública

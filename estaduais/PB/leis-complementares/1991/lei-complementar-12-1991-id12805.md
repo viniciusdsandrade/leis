@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 12, de 21 de novembro de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, pata os devidos fI(\s que esta
 
 LEI COMPlEMEN1~.R lOI plJblicad~ 1\0

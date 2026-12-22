@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 68, de 31 de outubro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO OIARIO OFICIAL NEStA DATA .l.. . ../.. . . JJ 05. EM: ....... I Casa Civil do Go~~~r~
 
 LEI COMPLEMENTAR Nº 68 •

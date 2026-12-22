@@ -13,24 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.865, de 29 de julho de 2009
 
-·· \?.~'tlfico. para os devidos fins, que b~tG. •\_El foi publicada no DOE, neste Data
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-<c~· 3~- to~ c-~ ·:r:.c~ . '';erência Execut~va de Registro de Atos e
+•ertifico, para os devidos fins, que esta -El foi publicada no DOE, nesta Data 30/07/09 Cara dicià sá Gerência Executiva de Registro de Atos e 1 paislação da Casa Civil do Governador
 
-• I
+LEI N° 8.865 , DE 29 DE JULHO DE 2009
 
-. ' r -rw:hc8i':l da C<.1sa Civ1! do GovernmJor .
+AUTORIA: DEPUTADO JOÃO GONÇALVES
 
-LEI No 8. 865 , DE 29 DE JULno DE 2009 AllTORIA: DEPllTADO JOÃO GONÇALVES
-
-Concede o Título de Cidadão Paraibano ao Enólogo João Valduga.
+Concede o Título de Cidadão Paraibano 30 Enólogo João Vaiduga.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreta c eu sanciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta o cu sanciono a seguinte l.ci:
 
-**Art. 1o** Fica concedido o Título de Cidadão Paraibano ao Enólogo João Yalduga, pelos inestimáveis serviços prestados à sociedade.
+**Art. 1°** Fica concedido o Título de Cidadão Paraibano ao linólogo João Valduga, polos inestimáveis serviços prestados à sociedade.
 
-Art. r Esta Lei entra em vtgor na data de sua publicação.
+**Art. 2º** Lista Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de julho , de 2009; 12P da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, . 29 de julho , de 2009: 121" da Proclamação da República.
+
+JOSETÁRGINO VULGANHAO
+
+Governador

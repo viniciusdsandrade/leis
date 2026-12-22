@@ -13,30 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.547, de 13 de janeiro de 1992
 
-GOVÊ RNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.547 , de 13 de janeir o de 19 92
+LEI N.° 5.547 , de 13 de janeiro de 19 92
 
-Dispõe sobre a aliena ção de ações da PETROBRÃS, e dá outras provid ências .
+Dispõe sobre a alienação de ações da PETROBRAS, e dá outras providências.
 
-O GOVE RNAD OR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica o Poder Execu tivo Estad ual autori zado a aliena r 571.08 5 ações prefe rencia is nomin ativas e 694.61 8 ações o~ dinár ias nomin ativas da Empre sa PETROBRÃS - PETRÕLEO BRASILEIRO S/A, perten centes ao Estado e incorp orada s ao patrim ônio do FUNDE SP - FlJ!! DO DE INDUSTRIALIZAÇÃO DO ESTADO DA PARA!BA, criado pelo Decre to no 4.457, de 13 de novem bro de 1967 e admin istrad o pela SINEP - SUPE- RINTEND~NCIA DE INDUSTRIALIZAÇÃO DO ESTADO DA PARA!BA.
+**Art. 1º** - Fica o Poder Executivo Estadual autorizado a alienar 571.085 ações preferenciais nominativas e 694.618 ações or dinárias nominativas da Empresa PETROBRÁS - PETRÓLEO BRASILEIRO S/A, pertencentes ao Estado e incorporadas ao patrimônio do FUNDESP - FUN DO DE INDUSTRIALIZAÇÃO DO ESTADO DA PARAÍBA, criado pelo Decreto ne 4.457, de 13 de novembro de 1967 e administrado pela SINEP - SUPERINTENDENCIA DE INDUSTRIALIZAÇÃO DO ESTADO DA PARAÍBA.
 
-**Art. 20** - Os recurs os obtido s com o resga te das ações destin am-se à expan são dos distri tos indus triais da Paraíb a e à promo ção da políti ca de desenv olvim ento indus trial, espec ificad a nos objeti vos do FUNDESP.
+**Art. 2º** - Os recursos obtidos com o resgate das ações destinam-se à expansão dos distritos industriais da Paraíba e à promoção da política de desenvolvimento industrial, especificada nos objetivos do FUNDESP.
 
-**Art. 30** - As ações serão aliena das de acordo com a cotaçã o e condiç ões de merca do, no dia de sua liquid ação, atravé s de corre toras creden ciadas pelas Bolsas de Valor es do País, em leilão a ser realiz ado.
+**Art. 3º** - As ações serão alienadas de acordo com a cotação e condições de mercado, no dia de sua liquidação, através de corretoras credenciadas pelas Bolsas de Valores do País, em leilão a ser realizado.
 
-**Art. 40** - Esta Lei entra em vigo na data de sua u- blicaç ão. Revog am-se as dispo sições em contr ário
+**Art. 4º** - Esta lei entra em vigor na data de sua BUblicação. Revogam-se as disposições em contrário:
 
-CAE/n vs
+CAE/nvs POLTIO NO O. OFICIAL
 
-O. OPTCIAL
-
---· -· -- -- -- '
+== 14. 01 1992 CASTETE ::ViL. i. NADOR
 
 -2-
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 13 de janeiro de 1992; 1040 da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 13 de janeiro de 1992; 104° da Proclamação da Repúbli-
 
-, Comércio, ência e T enologia
+GOVERNADOR
+
+Jose soares Secretário das Finança
+
+Ciência Tecnologia

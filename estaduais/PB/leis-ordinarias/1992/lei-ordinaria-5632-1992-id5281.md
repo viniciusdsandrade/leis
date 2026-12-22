@@ -13,32 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.632, de 30 de julho de 1992
 
-fl GOV ERNO DA PARA ÍBA
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
+fl GOVERNO DA PARAÍBA
 
 LEI N.º s. 632 , de 30 de julho de 1992
 
-Auto riza o Pode r Exec utivo a rees ca- lona r junto à CAIXA ECONÔMICA FEDERAL suas divid as, inclu ídas as da Adm inis traçã o Dire ta e Indi reta, bem como cons titui r gara ntias e dá outr as providê ncia s.
+Auto riza o Pode r Exec utivo a rees calonar junto à CAIXA ECONÔMICA FEDERAL suas dividas, incluídas as da Adminis tração Direta e Indireta, bem como constituir garantias e dá outras providências.
 
-O GOV EHNA DOR DO ESTA DO DA PARA ÍBA: Fac,:o saber que o Pode r Legislativo decre ta e eu sanc10no a segui nte Lei:
+O GOV EHNA DOR DO ESTA DO DA PARA ÍBA: Fac,:o saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - Fica o Pode r Exec utivo auto rizad o a con- trata r, junto à Caix a Econ ômic a Fede ral, oper açõe s de créd ito de~ tinad as à cons olida ção e ao reesc alona ment o dos débi tos, da Admi - nistr ação Dire ta e Indi reta do Estad o da Para íba, oriun dos dos cont ratos firma dos com aque la Inst ituiç ão, venc idos e não pago s do perío do de outu bro/9 1, até a data de assin atura do cont rato de refin ancia ment o a que se refe re a Lei Fede ral nQ 8.38 8, de 30-1 2-91 , em cond ições e term os perm itido s pela legis laçã o vige n- te.
+Art. lQ - Fica o Poder Executivo autorizado a contratar, junto à Caixa Econômica Federal, operaçõe s de crédito de~ tinadas à consolidação e ao reescalonamento dos débitos, da Administração Direta e Indireta do Estado da Paraíba, oriundos dos contratos firmados com aquela Instituição, venc idos e não pagos do período de outubro/91, até a data de assinatura do contrato de refinanciamento a que se refere a Lei Federal nQ 8.388, de 30-12-91, em condições e termos permitidos pela legislação vigente.
 
-Art. 2Q - Fica o Pode r Exec utivo auto rizad o a ga- rant ir e refin anci ar, junto à Caix a Econ ômic a Fede ral, os débi tos dos órgã os da Adm inistr ação Dire ta e Indi reta, venc idos e não pagos até a assin atura dos cont ratos e reesc alona ment o, oriun dos do Fund o de Gara ntia por Temp o de Serv iço - FGTS , em cond ições per- mitid as pela s norm as em vigo r.
+Art. 2Q - Fica o Poder Executivo autorizado a garantir e refinanciar, junto à Caixa Econômica Fede ral, os débitos dos órgãos da Administração Direta e Indireta, vencidos e não pagos até a assinatura dos contratos e reescalona mento, oriundos do Fundo de Garantia por Tempo de Serviço - FGTS, em condições permitidas pelas normas em vigor.
 
-Art. 3Q - As oper açõe s de reesc alona ment o de que trata esta Lei pode rão ser gara ntida s por quot as do FPE - Fund o de Part icipa ção dos Esta dos, em mont ante nece ssári o à cobe rtura dos enca rgos deco rrent es das
+Art. 3Q - As operações de reescalonamento de que trata esta Lei poderão ser garantidas por quotas do FPE - Fundo de Part icipa ção dos Esta dos, em mont ante nece ssári o à cobe rtura dos encargos decorrentes das lei.
 
-CAE/ nvs
+CAE/nvs
 
--.xcA OO NO D. OFICIAL DfSTA DATA .. 0~ I (Y:l I l,Q'i CI
+-.xcAOO NO D. OFICIAL DfSTA DATA .. 0~ I (Y:l I l,Q'i CI
 
 -2-
 
 **Art. 40** - Fica o Poder Executivo, inclusive os órgãos da Administração Indireta, autorizados a abrir créditos su plementares destinados a atender as despesas decorrentes do reescalonamento dos débitos mencionados nesta lei.
 
-**Art. 50** - Os orçamentos anuais dos órgãos da Administração Direta e Indireta do Estado consignarão as dotações necessárias ao atendimento dos encargos decorrentes da presente
+**Art. 50** - Os orçamentos anuais dos órgãos da Administração Direta e Indireta do Estado consignarão as dotações necessárias ao atendimento dos encargos decorrentes da presente lei.
 
 **Art. 60** - Esta Lei entra em vigor na data de sua publicação, revogadas às disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA,em João Pessoa, 30 de julho de 1992; 1040 da Proclamação da República.
 
-Nu to das Finanças
+Nuto das Finanças

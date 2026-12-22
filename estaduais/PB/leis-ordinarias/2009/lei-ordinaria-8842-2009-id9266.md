@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.842, de 25 de junho de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins. que esta
 
 LEI . ; - . . · '; : . .. : foi publicada no DOE, nesta Pata 1 c; I c-b I o 7' (Ã TI L4 rJM 0\ 0. :; ~'\~ - ~ Gerência Executiva de Registro de Atos e ~ Leo;<t•cao da Casa Civil do Governador

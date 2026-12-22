@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.512, de 09 de abril de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 . \* ~ 1~ ~ . G!.:: ~'~(:::';:I (; XHCUÜ'.'C) ci o R.6gistro de Atos ~-~ LeÇj · :' ~':: ~: :·!i:· do C3 S~ Civil Gü Governaçi9J •~- . ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA "Casu de Epitácio Pessoa"
 
 LEI N° 8.512 ,DEo9 DE ABRIL DE 2008

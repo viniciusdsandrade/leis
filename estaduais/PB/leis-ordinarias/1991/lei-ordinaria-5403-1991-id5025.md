@@ -13,24 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.403, de 26 de abril de 1991
 
-GOVÊR NO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5. 403 , de 26 de abril de 19 91
+LEI N.° 5.403 , de 26 de abril de 1991
 
-Reconh ece de Utilid~decPública e dá outras provid ências .
+Reconhece de Utilidade: Pública e dã outras providências.
 
-O GOVER NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconh ecido de utilida de públic a o Sindic ato dos Trabal hadore s em Empres as Ferrov iária do Estado .da Paraíba, com sede e foro na Cidade de João Pessoa .
+**Art. 1º** - Fica reconhecido de utilidade pública Sindicato dos Trabalhadores em Empresas Ferroviária do Estado da Paraíba, com sede e foro na Cidade de João Pessoa.
 
-**Art. 20** - Revoga m-se as dispos ições em contrá rio.
+**Art. 2º** - Revogam-se as disposições em contrário.
 
-**Art. 30** - Esta Lei entra em vigor na data da sua publicaçã o.
+**Art. 3º** '- Esta Lei entra em vigor na data da sua publicação.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa,26 de abril de 1991; 1030 da Proclam ação da Repúbl ica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 26 de abril de 1991; 1038 da Proclamação da República.
 
-Rz~DO CU GOVERNADOR ~\.,.12-.,~\_G..;t.,~ Inaldo Rocha Leitão Secret ário da Justiça
+GOVERNADOR' Saboto Rocho Leitos Inaldo Rocha Leitão secretário da Justiça
 
-/nvs
+/nvs PUELICADO NO D. OFICIAL
 
---CAD --Jl'llaU --O--NO--D.-·- - .. OF!Cl/IL • DiST A DAT A in\_ Á\_/ ' t?.~! 19 ~
+DISTA DATA Ra 27: 04/19. GLINETE CIVIL DO GOVERNA

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.786, de 31 de agosto de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIÁRIO OFICIAL ~ ~ESTAOATA ~- EM. JLJ..\_/ 0 q QL I
 
 ,,-~~ GABINETE CIVIL 00 GOVE=-

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.570, de 10 de junho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN° 8.570 ,DE 10 DE SIJNT-10 DE 2008
 
 Cria o Programa de Recuperação de Créditos - REFIN/CINEP e dá outras providências.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.562, de 04 de junho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Cer'.ifi-::o. pa:-a os devic!os fins, que esta
 
 LEI fo; D:cL-'·ic<:Jd2 no DOE, nesta Data :11..-LLU. '·~ ~.R:: u;:;~~;\_;,.{ \_\_\_\_, Get-t-ncia ExecutiVD dto ~~eqi;;i:rJ Lle Atos e ESTADO DA PARAÍBA LP~;:slaçãu J,-,t C as;:, c; v,\ dL' Governadc·~ ASSEMBLÉIA LEGISLATIVA "Ca~a de Epilácio Pessoa"

@@ -13,76 +13,50 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.096, de 05 de novembro de 1963
 
-GOV ÊIlNO DA P,IRA i DA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N<? 3.096 de 5 de novenlbro de 1963
+LEI N° 3.096 de 5 de novembro de 1963
 
-Cria o municl pio de B om Jesus e dá ou tras providênciat:> .
+Cria o municí
 
-o Governador do Estado d a P ara fba , Faço saber que o P ode r Legislativo decreta e eu pr o mu~
+pio de Bom Jesus e dá ou tras providências.
 
-go a seguinte Lei :
+O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu promul
 
-At'l. 1 <? - " Fica criado o mUI11Clpio de BOln Je su s, des -
+go a seguinte Lei:
 
-membrudo do município de Cajazeiras . com sede na atual vila du Ine s mo nOrne
+**Art. 1º** - Fica criado o município de Bom Jesus, des-
 
-que iica e l evada à categoria de cidade.
+membrado do município de Cajazeiras, com sede na atual vila do mesmo nome que fica elevada à categoria de cidade.
 
-**Parágrafo único** - O município de Bom J esua é consti -
+**Parágrafo único** - O município de Bom Jesus é consti -
 
-tuido pel os territórios do Distrito de igual denominação, com os mesmos limi
+tuido pelos territórios do Distrito de igual denominação, com os mesmos limi - tes que a êste foram estabelecidos pela Lei n° 1.198, de 2 de Abril de 1955, que "Fixa a Divisão Administrativa e Judiciária do Estado".
 
-tes que a êste foram estabelecidos pela Lei n9 1. 19 8, de 2 de Abril de 1955, que
+**Art. 2º** - As eleições para Prefeito, Vice-Prefeito e
 
-"Fix a a Divisão Administrativa e Judiciária do E s tado",
+Vereadores realizar-se-ão em data designada pelo Tribunal Regional Eleitoral de acôrdo com a legislação em vigor.
 
-Arl. 2'1 - As eleições para Prefeito, ViCe-PI"efeito e
+**Parágrafo único** - Será de sete (7) o número de Verea -
 
-Vereadores r ealizar - se-ão em data d esignada pelo Tribunal R egional Eleitoral
+dores à Câmara Municipal do município ora criado.
 
-de acôrdo com a legi s l ação em vigor.
+**Art. 3º** - Fica extinto o Sub-Comissariado de Polícia
 
-Parágl'afo úni co Será de sete (7) o num ero de Vere a -
+do antigo Distrito de Bom Jesus e criado em seu lugar o Comissariado de Polícia do município ora criado, com os respectivos suplentes, na forma da Lei em vi - PUBLICADO NO D. OFICIAL
 
-dores a Câmara M unicipal cio município ora criado.
-
-**Art. 39** - Fica ex ti nto o Sub - Comissariado de Polícia
-
-do antigo Distrito de Bom J esus e criado em se" l u gar o Comissariado de Policia
-
-do munic{pio ora criado, com os respectivos suplent es, na forn1a da Lei en1 vi
-
-...... \_. \_ . ~- .,..
+. CESTA DATA Em É 1 1A / 1:3
 
 - 2-
 
-goro
+gor.
 
-**Art. 49** - Para ocorrer as despesas com a exec u çao da pr~
+**Art. 4º** - Para ocorrer às despesas com a execução da pre sente Lei, fica o Poder Executivo autorizado a abrir um crédito especial até a importância de Cr$ 300. 000, 00 (trezentos mil cruzeiros).
 
-sente Lei, fica o Poder Exec utiv o autorizado a abrir um cré dito es p ecial até a
+**Art. 5º** - Fica mantido o Cartório do Registro Civil das Pessoas Naturais do extinto Distrito de Bom Jesus, respeitados os direitos do a tual Serventuário.
 
-importância de Cr$ 300.000 , 00 (trezentos mil cruze iros ) .
+**Art. 6º** - Esta Lei entrará em vigor na data de sua publica ção, devendo a instalação ocorrer com a posse do Prefeito, Vice-Prefeito e Ve - readores eleitos na conformidade do disposto no art. 17, letra "d", do Código E leitoral a no art. 18, da Lei n° 321, de 8 de janeiro de 1949.
 
-**Art. 59** - Fica mantido o Car tório do Regis t ro Civil das
+**Art. 7º** - Revogam-se as disposições em contrário.
 
-Pessoas Naturais do extinto Distrito d e Bom Jesus, re sp eitados o s direitos do a
-
-tuai Serventuári o.
-
-Art . 69 - Esta Le i entra rá em vigor na data de s ua public~
-
-çao , devendo a instalação OCOl'['er CQln a posse do Pre feito, V i ce - Pre feito e Ve -
-
-r eadores e l eitos na conformidade do disposto no arl. 17, letra "d" , do Có d igo E
-
-leitoralo no art . 18, da Lei n9 321 , de 8 de janeiro de 1949.
-
-**Art. 79** - Revogam -se as disposições em cont r ário.
-
-Palácio do Govêrno do Estado da Paraíba , em João Pessoa,
-
-5 de novembro de 1963; 7 59 da Proclamação da República.
-
-/ /
+Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 5 de novembro de 1963; 759 da Proclamação da República.

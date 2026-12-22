@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.241, de 27 de dezembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICAOO DIÁRIO OFICIAL NESTA DATA Em, ,\_Pg t ,l.l 1Qd:::\_;t- ESTADO DA PARAÍBA
 
 LEINº 7.241 , DE 27 DE DEZEMBRO DE 2002

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.184, de 12 de dezembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Publicod.:> 016rio Oficial Dl~s1·A l~\TA
 
 Em.\_.{..J.:\_\_ '....l.J..1.\_tJ t\_ GAl:HNET ~ CIVIL 00 GOVE.ltNAPOa 1( ,,. . .,,A.,.

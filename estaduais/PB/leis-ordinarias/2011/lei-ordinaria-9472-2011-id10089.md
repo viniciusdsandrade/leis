@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.472, de 13 de outubro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 " Que esta Certifico, para os devidos fins,
 
 LEI foi publicada no DOE, .J..4-..,.L'0",-.IJi! oli '-C/\ cj;;r Gerência Executiva de Registro de los a Leglslaçlo da Casa Civil do Governador

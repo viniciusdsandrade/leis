@@ -13,28 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.666, de 09 de novembro de 1992
 
-GOVÊRN O DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.666 , de 09 de novembro de 19 92
+LEI N.° 5.666 , de 09 de novembro de 1992
 
-Altera o valor do abono provisó rio concedido pela Lei no 5.599, de 05 de junho de 1992.
+Altera o valor do abono provisório concedido pela lei ne 5.599, de 05 de nho de 1992.
 
-O GOVERN ADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica alterado , para o valor equivale nte à di ferença entre a remunera ção atual e o salário mínimo vigente no mês de setembro , o abono provisó rio concedid o pela Lei no 5.599 de 05 de junho de 1992.
+**Art. 1º** - Fica alterado, para o valor equivalente à di ferença entre a remuneração atual e o salário mínimo vigente no mês de setembro, o abono provisório concedido pela Lei ne 5.599 de 05 de junho de 1992.
 
-Parágraf o Onico - Para os servidor es com remunera ção igual ou superio r a Cr$ 523.000, 00 (quinhen tos e vinte e três mil cru zeiros) ficam mantida s as disposiç ões da Lei no 5.599, de 05 de junho de 1992.
+Parágrafo Único - Para os servidores com remuneração igual ou superior a CI$ 523.000,00 (quinhentos e vinte e três mil cru zeiros) ficam mantidas as disposições da Lei ne 5.599, de 05 de junho de 1992.
 
-**Art. 22** - Esta Lei entra em vigor na data de sua publi cação, retroagi ndo seus efeitos finance iros a 12 de setembro de 1992.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publi cação, retroagindo seus efeitos financeiros a 18 de setembro de 1992.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 09 de novembro de 1992; 1042 da Proclam ação da Repúbli ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 09 de novembro de 1992; 1048 da Proclamação da República.
 
-GOVERNADOR
+depu CÍCERO LUCENA GOVERNADOR EM EXERCÍCIO
 
-Inaldo Rocha Leitã9 Secretá rio da Justiça, Cidadan ia e Meio Ambiente CAE/nvs
+recrea rocha sist Justiça, Cidadania
 
-') ..J. OFICIAL :·,,,\,·-1't.\.
+• Meio Ambiente
 
-..aiNl!Tf ~'. ü UO GOVERN ~~~~~~-+fH~·~
+CAE/nvs
 
-J
+D OFICIAL I1 : 1942 GABINETE UVIL DU GOVERNAPOR

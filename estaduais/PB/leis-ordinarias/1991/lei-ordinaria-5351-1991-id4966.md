@@ -13,30 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.351, de 15 de janeiro de 1991
 
-GOVÊRNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.0 5.351 , de 15 de janeiro de 19 91
+LEI N.° 5.351 , de 15 de janeiro de 19 91
 
-Autoriza a doação de terreno do Do mínio do Estado à Casa do Pequeno Davi, e dá outras providências.
+Autoriza a doação de terreno do DO mínio do Estado à Casa do Pequeno Davi, e dá outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica o Poder Executivo autorizado a doar à Casa do Pequeno Davi, de assistência ao Menor Carente, um terreno localizado na rua João Ramalho (antiga Travessa Genésio de Andrade), no baixo RÓger, nesta Capital, com as respectivas benfeitorias, destinado a servir de sede da instituição e de abrigo para os trabalhos que realiza em benefício dos habitantes do bairro.
+**Art. 1º** - Fica o Poder Executivo autorizado a doar à Casa do Pequeno Davi, de assistência ao Menor Carente, um terreno localizado na rua João Ramalho (antiga Travessa Genésio de Andrade), no baixo Róger, nesta Capital, com as respectivas benfeitorias, destinado a servir de sede da instituição e de abrigo para os trabalhos que realiza em benefício dos habitantes do bairro.
 
-Art. 2Q - O terreno de que trata o artigo anterior tem as seguintes dimensões e confrontações: 33,00 m de frente para a citada rua João Ramalho; 29,00 m de fundos, limitando-se com o terreno pertencente ao Sr. MALAQUIAS DE CARVALHO; 35,00 m do lado esquerdo, limitando-se com o terreno pertencente ao Sr. PAULO ALVES; 37,00 m do lado direito, limitando-se com o terreno do Sr. LUIZ ANTONIO RIBEIRO DA SILVA.
+**Art. 2º** - O terreno de que trata o artigo anterior tem as seguintes dimensões e confrontações: 33,00 m de frente para a citada rua João Ramalho; 29,00 m de fundos, limitando-se com terreno pertencente ao SI. MALAQUIAS DE CARVALHO; 35,00 m do lado esquerdo, limitando-se com o terreno pertencente ao Sr. PAULO ALVES; 37,00 m do lado direito, limitando-se com o terreno SI. LUIZ ANTONIO RIBEIRO DA SILVA.
 
-Art. 3Q - O imóvel reverterá ao patrimõnio do Estado, caso nao seja utilizado, para os fins indicados no art. lQ, den tro do prazo de 01 (um) ano, contado da data de assinatura da Escri tura de Doação.
+**Art. 3º** - O imóvel reverterá ao patrimônio do Estado, caso não seja utilizado, para os fins indicados no art. 19, den tro do prazo de 01 (um) ano, contado da data de assinatura da Escri tura de Doação.
 
 /nvs
 
-O/ \_; i9Ljj\_ \_. \_\_\_\_\_\_\_\_ ·. , : d :,DOR.\_,
+A VO CHCIAL
 
--2- Art . 40 - A Pro cur ado ria Ger al do Esta do, a- trav és da Pro cur ado ria do Dom ínio , prom ove rá a elab ora ção dos ato s nec essá rios à efe tiva ção da doa ção ora aut oriz ada .
+9/11! T5GF 10
 
-Art . 50 - Est a Lei ent ra em vig or na dat a de sua pub lica ção , revo gad as as disp osiç ões em con trár io.
+-2-
 
-PALÃCIO DO GOVERNO DO ESTADO DA PAR AÍBA , em Joã o Pes soa , 15 de jan eiro de 199 1; 1030 da Pro clam ação da Rep úbli ca.
+**Art. 4º** - A Procuradoria Geral do Estado, através da Procuradoria do Domínio, promoverá a elaboração dos atos necessários à efetivação da doação ora autorizada.
 
-\ I \_\_\_\_\_\_\_\_\_\_.,,- ;!-" I L TAR C!SI O DE MIRANDA BURITY GOVERNADOR
+**Art. 5º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-Art ur Gon çalv es Rib eiro Sec retá rio da Jus tiça
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 15 de janeiro de 1991; 1038 da Proclamação da República.
+
+TARCÍSIO DE MIRANDA BURITY GOVERNADOR
+
+Artur Gonçalves Ribeiro Secretário da Justiça

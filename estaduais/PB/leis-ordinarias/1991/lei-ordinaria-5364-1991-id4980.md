@@ -13,24 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.364, de 18 de janeiro de 1991
 
-GOV ÊRNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.364 , de 18 de jane iro de 1991
+LEI N.º 5.364 , de 18 de janeiro de 1991
 
-Reco nhece de Utili dade Públ ica a Asso ciaçã o Para iban a dos Amig os da Natu reza (APAN) - João Pesso a - Pb, e dá outr as prov idên cias.
+Reconhece de Utilidade Pública a Associação Paraibana dos Amigos da Natureza (APAN) - João Pessoa - Pb, e dá outras providências.
 
-O GOV ERNA DOR DO ESTA DO DA PARA ÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica recon hecid a de Utili dade Públ ica a Asso ciaçã o Para ibana dos Amig os da Natu reza (APA N), com Sede e Foro nesta Capi tal.
+**Art. 1º** - Fica reconhecida de Utilidade Pública Associação Paraibana dos Amigos da Natureza (APAN), com Sede e Foro nesta Capital.
 
-Art. 2Q - Esta Lei entr ará em vigo r na data de sua publ icaçã o, revog adas as disp osiçõ es em cont rário .
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes soa, 18 de jane iro de 1991 ; 1030 da Procl amaç ão da Repú blica .
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João pes soa, 18 de janeiro de 1991; 103º da Proclamação da República.
 
-r;-- - !.\_' '- I TAR ctsro DE MIRANDA BURITY GOVERNADOR
+'ARCÍSIO DE MIRANDA BURIT GOVERNADOR
 
-Artu r Gonç alves Ribe iro Secr etári o da Just iça
+Artur Gonçalves Ribeiro Secretário da Justiça
 
-/nvs
+/nvs TU!:
 
-OI '11 1 i9 --·· ··- ./ OV ER NA DO R
+01/1091 GINETE AVI DOGOVERNADOR

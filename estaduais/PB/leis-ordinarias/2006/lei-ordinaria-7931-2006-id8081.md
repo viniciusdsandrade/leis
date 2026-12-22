@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.931, de 04 de janeiro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIÂRIO OFICIAL NESTA DATA EM:•...'2 '5° l ...t'J.L.J lfl/f5 Casa mvit do Governaatr
 
 LEI N" 7. 931 ,DE 04 DE JANEIRO DE2006

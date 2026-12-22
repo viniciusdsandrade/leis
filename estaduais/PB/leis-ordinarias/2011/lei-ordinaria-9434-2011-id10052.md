@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.434, de 06 de setembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAÍBA
 
 LEI N° 9.434 ,DE 00 DE SETEMBRO DE 2011 AUTORIA: DEPUTADA EVA GOUVEIA

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.445, de 07 de outubro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Cartllico, parI! 0$ devidos tins, que Mia
 
 LEI foi publicada no DOE, Ne.te Data, 0.8' ('O'r-- Lia

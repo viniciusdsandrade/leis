@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.209, de 07 de maio de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 r:pr:tlficQ. para.O,II devidos fins,.q~~Qesta .. a1 foí.publlcadano coa. nesta.l:~ta \_jd; i 12i"' ~q,- aoi·~! I ~ r=.xecuttva do Registro d&Aios e l ::( !'', -:à' 1.13 Cas~ Civil do Gclt~ ESTADO DA PARAíBA
 
 LEI N" e . 209 , DE n1 DE MAIO DE2007

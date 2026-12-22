@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 224, de 19 de junho de 2026
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ^ rtitico , para os devidos fins, que est\*.
 
 LEI COMPLEMENTAR foi publicada no D 0 E

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.434, de 19 de agosto de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N! 5.434, DE 19 DE AGOSTO DE 1991.
 
 ALTERA o CÓDIGO DE ORGANIZAÇÃO JUDICIÁRIA DO ESTADO, CRIA CARGOS E DÁ - OUTRAS PROVIDENCIAS,

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.706, de 27 de novembro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 8 . 706 ,DE 27 DE NOVEM8RO DE 2008
 
 Institui a Lei Orgânica de Segu.-ança Alimentar e Nutricional - LOSAN, cria o Sistema Estadual de Segurança Alimentar e Nutricional - SESAN, com vistas a assegurar direito humano à alimentação adequada, e dá outras p,·ovidências.

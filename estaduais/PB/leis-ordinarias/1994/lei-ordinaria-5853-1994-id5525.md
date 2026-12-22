@@ -13,26 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.853, de 07 de janeiro de 1994
 
-- GOVER NO DA P ARA1BA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.853 07 janeiro ' de de de 19 94
+LEI N.° 5.853 , de 07 de janeiro de 19 94
 
-Denomi na de LUIS CESAR LOUREIRO, a atual Estação de Piscic ultura de Itapora nga-Pb .
+Denomina de LUIS CESAR LOUREIRO, a atual Estação de Piscicultura de Itaporanga-pb.
 
-O GOVER NADOR DO ESTAD O DA PARAÍ BA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica denomi nada de Luiz Cesar Lourei ro a atual Estaçã o de Piscic ultura da cidade de Itapora nga-Pb .
+**Art. 1º** - Fica denominada de Luiz Cesar Loureiro a atual Estação de Piscicultura da cidade de Itaporanga-pb.
 
-Art. 2Q - Esta Lei entra em vigor na datQ de sua publica ção.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revoga m-se as dispos ições em contrá rio.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa , 07 de janeiro de 1994 ; 1069 da Proclam ação da Repúbl i ca.
+PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de janeiro de 1994 ; 1088 da Proclamação da Repúbli ca.
 
-Edivan Pereir a Leite Secret ário da Agricu ltura, Irrigaç ão e Abaste ciment o
+Ge CICERO DE ЕДНО
 
-CAE/vl s
+Edivan Pereira Leite Secretário da Agricultura, Irrigação e Abastecimento
 
-,, "" ·· -· -- j'- \- · •"'· or.l."lrc1AL
+CAE/vIs
 
-~. .... OI ·~ ..oo a
+" OFICIAL
+
+::04
+
+DOR Mereso

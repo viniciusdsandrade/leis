@@ -13,24 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.689, de 13 de novembro de 2008
 
-. 'rtf .,
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N° 8 . 689 -.' ' . ,
+LEI N° 8.689 , DE 13 DE NOVEMBRO DE 2008
 
-ESTADO DA PARAíBA
+Reconhece de Utilidade Pública Estadual a Associação Paraibana de Esclerose Múltipla APBEM, localizada no município de João Pessoa, neste Estado.
 
-,DE 13 DE DE 2008
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Reconhece de Utilidade Pública Estad ual a Associação Pal'llibana de Es clerosc Múltipla APBEM, localizad a 110 município de João Pessoa, neste E stado ,
+Faço saber que o Poder Legislativo decreta e eu
 
-O GOVERNADOR DO ESTADO DA PARAíBA:
+sanciono a seguinte Lei:
 
-Faço saber que o Poder Legi slativo decreta e cu sanciono a seguinte Lci :
+**Art. 1°** Fica reconhecida de Utilidade Pública
 
-Art. I " Fi ca reconhecida de Utilidade Pliblica Estadual a Associação l'anlibanil de Esclcrose M últipla - API3EM, loca li zada no Illunicípio de João Pessoa, neste Estado .
+Estadual a Associação Paraibana de Esclerose Múltipla - APBEM, localizada no município de João Pessoa, neste Estado.
 
-. A rt. 2" Esta Lei entra em vigo r na elata ele sua publicação.
+**Art. 2°** Esta Lei entra em vigor na data de sua
 
-PALÁClO DO GOVERNO DO ESTADO DA PARAíBA , em .I oão Pessoa, 13 dc no v emn r' o de 2008; 120° ela Proclamação da Repúbl ica.
+publicação.
 
-Gov ernador
+PALÁCIO DO GOVERNO DO ESTADO DA
+
+PARAÍBA, em João Pessoa, 13 de novembro de 2008; 120° da Proclamação da República.
+
+CÁSSIO CUNHA LIMA Governador

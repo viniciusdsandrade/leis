@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.670, de 13 de novembro de 1998
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \* ESTADO DA. PARA.ÍBA.
 
 LEIN.º 6.670 , DE 13 DE NOVEMBRO DE 1998

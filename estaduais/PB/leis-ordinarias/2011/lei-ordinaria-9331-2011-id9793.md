@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.331, de 12 de janeiro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~~'~co, pera 08 devidos fins que I oi republIcada n~ DO
 
 l.gi.iã~ d. SUPLEMENTO\_ c.". Cl' ESTADO DA PARAÍBA

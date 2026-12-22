@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.415, de 03 de julho de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 • t:.•. .,Jo da P11rotbo fJssett1bléia /2egislali11 Casa de .f;pilácio Pessoa
 
 LEI NI 5.415, de 03 de julho de 1991.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 37, de 21 de outubro de 2014
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 • . -
 
 ESTADO DA PARAíBA ASSEMBLEIA LEGISLATIVA "Casa de Epitácio Pessoa"

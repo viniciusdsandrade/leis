@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.413, de 04 de dezembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N• 8.413 , DE 04 DE DEZEMBRO DE 2007
 
 Concede "Comenda de Incentivo à Educação Darcy Ribeiro" à Fundação Perseu Abramo, representada pelo Presidente da Instituição, Ricardo de Azevedo, e dá outras providências.

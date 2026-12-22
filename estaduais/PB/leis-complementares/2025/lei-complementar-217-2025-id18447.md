@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 217, de 22 de dezembro de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~.para os dévldos fins, que es16
 
 LEI COMPlEMENTA'R foi publicada no ooE

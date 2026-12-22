@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.559, de 06 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico,para os devidos fins, que esta
 
 LEI fOI publicada no DOE, N.sta!oat~ • .J.íJ:.L..11\_. 1J.oi"d~ Gerê I :i -~ \_':'.rzC\_ 10 .... . nc a xeculiva dú F:.eglsiro de Atose legislação da Casa Civil do GovernadO!"

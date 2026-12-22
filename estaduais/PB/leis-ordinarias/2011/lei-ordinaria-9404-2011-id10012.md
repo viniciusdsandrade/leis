@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.404, de 12 de julho de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fin~, qua}~,\a
 
 LEI foi pUblic'Jda no DuE" :.~ta. '~-,J\_lt- r ~ ~ . ! lV CA- v,' ~ ~,\_- Gerênçla ExeCU11yade R.ug!stro de Ata0; <l , LogislaçAo da C€lsa Civil do GO't'Grnador ESTADODAPARAmA

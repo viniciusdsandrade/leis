@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 175, de 02 de maio de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Cert\_ T\CQ, para Ü Q(:,'/hJ I l:j Ili I l\Ut; ç: ;:i t c
 
 LEl COtJPLEMElH/!,K foi publicada nc º(%Qata \03~/Jli.j~ 9~ Gerência Executiva de Registro de Atos e ESTADO DA PARAÍBA Ltt0i~lp,Cb,Q da Casa Civil do Governado·

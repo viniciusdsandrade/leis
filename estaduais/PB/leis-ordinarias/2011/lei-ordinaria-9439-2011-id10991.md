@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.439, de 14 de setembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certl/ico, para os dey;ooG fins, que estn
 
 LEI foi publicada no DOE, Ne.ta D~ U;- J QCf ~!Jl;P.1L [.1110. tlM"c7\ 5<1 \_\_ \_ Gerência EXEJCutiva de Registro de Atas fi Leglslaçlo da Cosa Civil do Governador

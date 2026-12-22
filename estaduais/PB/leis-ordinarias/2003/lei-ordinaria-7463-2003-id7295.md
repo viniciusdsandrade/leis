@@ -13,24 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.463, de 18 de novembro de 2003
 
-PllllLlCADO DIÁRIO OFICIAL N!:;STA DATA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Em,.f9t. &fl 03 '.iAlllNETE Ctv!L DO GQVERNA0011
+PUBLICADO DIÁRIO OFICIAL NESTA DATA Em, 19L 1/ 03 GABINETE CIVIL DO GOVERNADOR
 
 ESTADO DA PARAÍBA
 
-LEI N.0 7. 463 , DE 18 DE NOVEMBRO DE 2003
+LEI N.° 7.463 , DE 18 DE NOVEMBRO DE 2003
 
-Denomina de Dr.º Vilani Kehrle Sezelmencz, o Banco de Leite da cidade de Patos-PB e dá outras providências.
+Denomina de Dr.° Vilani Kehrle Sezelmencz, o Banco de Leite da cidade de Patos-PB e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreto e eu sanciono o seguinte Lei;
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-Arl. 1° - Fico denominado de Dr.º Viloni Kehrie Sezelmencz. o Banco de Leite do Estado. do cidade de Potos-PB. Arl. 2" - Esta Lei entro em vigor no doto de suo publicoçõo.
+**Art. 1°** - Fica denominado de Dr." Vilani Kehrle Sezelmencz, o Banco de Leite do Estado, da cidade de Patos-PB.
 
-Arl. 3° - Revogam-se os disposições em confrório.
+**Art. 2°** - Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTA[O DA ARAfBA. em Joõo Pessoa, 18 de novembro de 2003; 115º do Ploclomo r~público.
+**Art. 3°** - Revogam-se as disposições em contrário.
 
-\\_ CÁ&&~L~Governador
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João
+
+Pessoa, 1a de novembro de 2003; 115° da Proclamaçãoda República.
+
+CÁSSIO CUNHA-LIMA? Governador

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.391, de 27 de novembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Cert'ifico, para os devidos fins, que esta ' r.:l -l'.-~j oubli/.da no DOE, nesta Data ·.~d~/\_/ I 0 ~
 
 LEI N° 8.391 ,DE 27 DE NOVEMBRO DE 2007

@@ -13,28 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.319, de 11 de outubro de 1990
 
-GOVÊR NO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.319 , de 11 de outubro de 1990
+LEI N.º 5.319 , de 11 de outubro de 1990
 
-Reconh ece de utilida de públic a o Sindic ato dos Músico s do Estado da Pa raíba e dá outras provid ências .
+Reconhece de utilidade pública o Sindicato dos Músicos do Estado da Pa raíba e dá outras providências.
 
-O GOVER NADOR DO ESTADO DA PARAÍB A: faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica reconh ecido de utilida de públic a o Sindic ato dos Músico s do Estado da Paraíb a.
+**Art. 1º** - Fica reconhecido de utilidade pública Sindicato dos Músicos do Estado da Paraiba.
 
-Art. 2Q - Revoga das as dispos ições em contrá rio, esta Lei entrar á em vigor na data de sua publica ção.
+**Art. 2º** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 11 de outubro de 1990; 102Q da Proclam ação da Repúbl ica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 11 de outubro de 1990; 102º da Proclamação da República.
 
-r; \_\_\_\_\_\_\_\_\_. ~ J,-- TARC!S IO DE MIRANDA BURITY GOVERNADOR
+Emitir TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
-Artur Gonçal ves Ribeiro Secret ário da Justiç a
+Artur Gonçalves Ribeiro Secretário da Justiça
 
-/nvs
+/nvs TERLIC/DO O D. OFICIAL
 
-L i 91!~l' :---: L IC '.D -' C• ; ;o D. O F IC IA l' C 1~)(1·r,.\
+DAST: DATA 13. 10. / 19;
 
-\_J 19.ffl "iJ-'.-:·:,-r ·.
-
-f o.. / 3 . /tJ R VERNADO DO G O e \' ? IL
+DO GOVERNADOR

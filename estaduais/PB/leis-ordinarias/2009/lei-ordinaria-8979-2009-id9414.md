@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.979, de 26 de novembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico ~;3r8 (\~- c,p'v!,1r )~; !I~l~:; que CSIe. neste Dala
 
 ;.,." ':1 !: xecut(va de Reg:svo 4f' AI": e ;<>'j(' '1,\ '::ai";-j '-'UII r:c. ,:',()>(" .,{]o"

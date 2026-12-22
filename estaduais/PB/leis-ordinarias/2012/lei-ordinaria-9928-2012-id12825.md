@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.928, de 07 de dezembro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9.928 ,DE 07 DE DEZEMBRO DE 2012 AUTORIA: PODER EXECUTIVO
 
 Altera a lei n° 7.131, de 05 de julho de 2002, que trata do Imposto sobre a Propriedade de Veículos Automotores - IPVA e dá outras providências.

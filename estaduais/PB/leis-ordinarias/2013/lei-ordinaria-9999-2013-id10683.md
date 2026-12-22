@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.999, de 29 de maio de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 CertifiCO, para C5 de'lido.s finS, Cltle esta \* .,. . 1" ' ))5':)~J/~ :{JA3 ".l"l~t::.c-··\_··.L·7"··i·'·- ~ y
 
 li ESTADO DA PARAIBA , ~<?1·-·~~~e Ã~ ê;'e;~ncia-E xecutjva de Reg;s ..ro Ci .~ e l.egislação da Ca!;a C!ViJ dt> G()vernaClor

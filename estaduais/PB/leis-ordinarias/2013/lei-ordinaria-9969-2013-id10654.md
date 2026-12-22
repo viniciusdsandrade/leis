@@ -13,56 +13,146 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.969, de 08 de março de 2013
 
-LEI N" 9.969 ,DE 08 DE MARÇO DE 2013 AUTORIA: MESA DIRETORA DA ASSEMBLEJA LEGISLATIVA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Dispõe sohre os cargos CJue integram a Estrutura Organizacional da Assclllbleia Legislativa do Estado da Paraíba prevista na Resolução N° 1.58] de 19 de fevereiro de 2013, extingue e transforma cnrgos e d:í outras Jlrovidên cias.
+Certifico, para as devidos fins, que esta 1. E1 t paticade no DOE, 103/2013 Lera \_aucia Sá 2a06da Bacoliva de Registro de Atos e Legislação da Casa Civil do Govornador
+
+ESTADO DA PARAÍBA
+
+LEI N° 9.969 , DE 08 DE MARÇO DE 2013
+
+AUTORIA: MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA
+
+Dispõe sobre cargos que integram a Estrutura Organizacional da Assembleia Legislativa do Estado da Paraíba prevista na Resolução N° 1.581 de 19 de fevereiro de 2013, extingue e transforma cargos e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber quc o Podei' Lcgislntivo decreta e eu sanciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu
 
-1° AI'C Os cargos que integrulll ~ estrutura organizacional da Assembleia Legislativa do Estado da Paraiba, previstos na Resolução N° 1.581, de 19 de fevereiro de 2013, serão compostos pel o Vencimento e pela Gratificação de Representação prevista 110 inciso XV elo A11. 57 da Lei Complementar 58, de 30 de dezembro de 2003, na fonna disposta no
+sanciono a seguinte Lei:
 
-Anexo Único desta Lei.
+**Art. 1°** Os cargos que integram a estrutura
 
-1. Cm'gos de Direção Supelior a. AL-DS-OOl b. AL-DS-002 c. AL-PJ-OOI d. AL-PJ-002 I!. Cargos ele Assessoramento Superiul' a. AL- AS-OOI b. AL- AS-002 c. AL-AS-003 d. AL-AS-004 p( e. AL-AS-005 1Il. Cargos de Ouvidaria a. AL-OG-OO I
+organizacional da Assembleia Legislativa do Estado da Paraíba, previstos na Resolução N° 1.581, de 19 de fevereiro de 2013, serão compostos pelo Vencimento e pela Gratificação de Representação prevista no inciso XV do Art. 57 da Lei Complementar 58, de 30 de dezembro de 2003, na forma disposta no Anexo Único desta Lei.
 
-ESTADO DA PI\RAÍBA
+1. Cargos de Direção Superior a. AL-DS-001 b. AL-DS-002 c. AL-PJ-001 d. AL-PJ-002
 
-b. I\L -OG-002 c. A L-OG-003 d. AL-OG-004 e. AL-OG-005 IV. Cargos de Direção Gerencial 3. AL-DG-OOl b. AL-DG-002 c. AL-OG-003 V. Cargos de Assessoramento Gcrenciul a. AL-AG-OO I b. AL-AG-002 c. AL-I\G-003 VI. Cargos de Suporte Estrutural a. AL-SP-OOI b. AL-SP-002 c. AL-SP-003
+Il. Cargos de Assessoramento Superior a. AL- AS-001 b. AL-AS-002 c. AL-AS-003 d. AL-AS-004 e. AL-AS-005 III. Cargos de Ouvidoria a. AL-OG-001
 
-**Art. 2°** Ficam extintos todos os cargos comissionados c funções da estLUtura adm inistrativa da Assembleia Legislativa representados pelos sí mbolos:
+b. AL-OG-002 c. AL-OG-003 d. AL-OG-004 e. AL-OG-005 IV. Cargos de Direção Gerencial
 
-I. AL-DAL-IOO.I n. AL-DAL-100.2 JJI. AL-DAL-100.3 IV. AL-DAL-IOO.4 V. AL-DAL-IOO.5 VI. AL-AP-200.1 VIL AL-AP-200.2 Vll/ . AL-AI'-200.4 IX. AL-AP-200.5 X. AL-AI'-200.6 XL AL-AP-200.7 XII. AL- FC. 01 XIII. AL- FC. 02 (~/ XlV. AL- FC. 03
+a. AL-DG-001 b. AL-DG-002 c. AL-DG-003
 
-AI·t. 3° A Direção Geral e a Gerência Administrativa el a Escola elo Legislativo, de que trata a Lei n° 7.125 , de 03 de ju lho de 2002, passam a denominar-se, respectivameilte, Coordenadoria Geral e Coordenadoria Administrati V3.
+V. Cargos de Assessoramento Gerencial a. AL-AG-001 b. AL-AG-002 c. AL-AG-003 VI. Cargos de Suporte Estrutural
 
-Art. 4" As atuais funções de confiança serão substituídas pelos cargos de Assistente Operacional: I, II e 111, símbolos AL-SP-OO I, AL-SP- 002 e AL-SP-003, respectivamente, limitados ao número de até dez por unidade administrativa.
+a, AL-SP-001 b. AL-SP-002 c. AL-SP-003
 
-**Parágrafo único.** Os ocupantes dos cargos de que trata o caplll do artigo poderão scr designados por portaria do Diretor Geral, por delegação da Mesa Diretora.
+**Art. 2°** Ficam extintos todos os cargos comissionados e funções da estrutura administrativa da Assembleia Legislativa representados pelos símbolos:
 
-**Art. 5°** Ficam revogadas as Leis n" 7.124 de 03 de julho ele 2002, n" 7 .204 de 20 de dezembro de 2002 e n° 8.187 de 16 de março de 2007 e ainda o artigo 2° da Lei n° 8.643 de 28 de agosto de 2008 e demais disposições legais contrárias ao disposto na presente Lei.
+I. AL-DAL-100.1 II. AL-DAL-100.2 III. AL-DAL-100.3 IV. AL-DAL-100.4 V. AL-DAL-100.5 VI. AL-AP-200.1 VII. AL-AP-200.2 VIII. AL-AP-200.4 IX. AL-AP-200.5 X. AL-AP-200.6 XI. AL-AP-200.7 XII. AL- FC. 01 XIII. AL- FC. 02 XIV. AL- FC. 03
 
-**Art. 6°** Ficam igualmente revogados os Anexos Únicos das Leis 11" 7.125, de 03 de julho de 2002, e n° 7.269, ele 27 dc dezcmbro ele 2002, e 0311.2° ela Lei n° 9.319, de 30 de dezembro de 2010.
+**Art. 3°** A Direção Geral e a Gerência Administrativa da Escola do Legislativo, de que trata a Lei n° 7.125, de 03 de julho de 2002, passam a denominar-se, respectivamente, Coordenadoria Geral e Coordenadoria Administrativa.
 
-**Art. 7°** As despesas decon'c11tes da apl icaç50 desta lei ocolTerão II conta das dotações orçamentárias próprias.
+**Art. 4º** As atuais funções de confiança serão substituídas pelos cargos de Assistente Operacional: I, II e III, símbolos AL-SP-001, AL-SP- 002 e AL-SP-003, respectivamente, limitados ao número de até dez por unidade administrativa.
 
-**Art. 8°** Esta Lei entra em vigor na elata de sua publicação.
+**Parágrafo único.** Os ocupantes dos cargos de que trata o caput do artigo poderão ser designados por portaria do Diretor Geral, por delegação da Mesa Diretora.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAíI3A, em João Pessoa, DB de março ,de 2013; 125 0 da Proclamação da República. Cl ~~~- \ C- '. () r\ ~~\_.~ ! \_\_\_\_\_/ IUCARDO VlElRA COUTINHO Governador
+**Art. 5°** Ficam revogadas as Leis n° 7.124 de 03 de julho de 2002, n" 7.204 de 20 de dezembro de 2002 e n° 8.187 de 16 de março de 2007 e ainda o artigo 2° da Lei n° 8.643 de 28 de agosto de 2008 e demais disposições legais contrárias ao disposto na presente Lei.
 
-LEI Nº 9 . 9 69, d e 11 d e março d e 2013
+**Art. 6°** Ficam igualmente revogados os Anexos Únicos das Leis n° 7.125, de 03 de julho de 2002, e n° 7.209, de 27 de dezembro de 2002, e o art. 2° da Lei n° 9.319, de 30 de dezembro de 2010.
 
-ANEXO ÚNI CO
+**Art. 7º** As despesas decorrentes da aplicação desta lei ocorrerão à conta das dotações orçamentárias próprias.
 
-~'""UOO' C ~ A TI flCAÇ,\ O CARGOS SiM ROl.O OF. TOTAL Cr\ nGOS VI::NCI MENTO REP RES f. NTA Ç'\O Sl'crct,'lrio c Diretor Gemi - AL·DS·"O I 11.750,30 5.~75, 1 5 17 . tl~5,45 Cílrgos ele Direção Sccrcládo Adjumo AL· D5·002 10.575,27 5 . ~ R7,64 1 5 . B6~ ,91 Supe riN l'nlcllrador AL·P.I·I)OI 8.8 12,73 R.RI2,7J 17.fj25,45 J'rocurndor A t.l jullln AL-PJ -II02 7.93 1,45 7 . ~J 1,.15 15.SI,2,9 1 Consu lt or Jurid it:o AL-AS·IIO I 11 .750JO 5.875 ,1 5 1 7 . ó2 5 , 4~ SL"-TL'tária Chefe d. Prcsidcllcia Chefe de Gabinete d, Presidênci a Coordenntlor Gera l Jo AL-AS ·002 3.000,00 1 500,00 I 4.500,00 Ct"rillloniol. .\_ --- --- - Assessor Es~ecia l l Set.Tete ri :1 Auxi liar d, ('residência Asse.~su r Mi litar Le~islll( i \"o
+**Art. 8°** Esta Lei entra em vigor na data de sua publicação.
 
-Assessor Bombeiro Militar CoonlcnDllor dn Cerimonial Coorcla-.ador do ' JlnlC'on AL-As-n03 1.800,00 900,00 l.700 ,00 Lceisldli\'o As~eS50r Ju ríd ico J
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, D8 de março , de 2013; 125º da Proclamação da República.
 
-Chefe de G"bincle ü lrgos de SccrC(oirio Particular de A sscs!'ur<l mClllo Sec:etário c Sl"\:I'Clário Superior AJjUIlIO. A s ses~l r ~ I í l ilar Adj unto
+Read latin
 
-.-\ s ~eS5nr Técn ico As!'cssor Esnccia! 11 Assessor Jurídico 11 Assis fentc Tcenico I Set.Tctario POl1 icul ar do AL·As·n04 10400,00 700,00 ~ . l nn,OO Coordcnodor Geral do Ceri mon ial Secrelã!io Pa l1 icnlnr da Consultoda .Iu ricJ icn Scc.:rclario Particular de DC"Pu lado AssislClll c Téc nico 11 Sccretá rio Pm1icular do AL-AS·II05 1.000.00 500.00 U OO,OO Coordcnador do ("rocon L c~ i sblf i ,'o
+RICARDO VIEIRA COUTINHO
 
-Ou vidor PlJblicCl AL·OG-{lOI 2.600,00 1.300,00 3.900.00 OUViJ(lf PúlJli co r\dilJ ll to AL-OCi ·IIO} 20400,00 1.200.00 3ó9.Q,QQ" ;\ SSl"Sso r JuríJico da C<lrg o~ dr: Ou\!it.loria Ou vidNio AL·OG·(103 1.200.00 600,00 uno.oo C{ll.'ortlnmdor Executivo AL·OG ·II0 4 1.000,00 500,00 1.500.00 .'\SSCS$nr I'ollu lar Sccrl'tãrio 11u1tic ulnr ele Ouv idQr AL·OG ·OO5 SOO,OO '1(,0.00 1,200.00
+Governador
 
-,---- Diretor de OffiOl'tamcntu Coordenador GCl'al rl. AL-DG-fJOI 1.800,00 900,00 2.700.00 Escola dll L-=sislmí\'o Cargos de Direç50 Diretor <!c Di visão Gerencia l Coordenador da Escola do .~L- D G - r I02 1.4 00,00 700.00 1. 100.00 -.bE:ni$lat ivo CI)tlrdcandor da Cn:..:hc SubcoordcnoLiur tia CH.'cht' AL·DG-tlOJ 1.000,00 500,00 1.50000 SccrclMiô PQrticular d. OL"O:lrt a l11Cn ltl AL-AG·1101 1.200.00 600.00 I.RO O,OO Sccrelãrio Geral da Escola do LCJZ. isl:ni vtl As~essor Gerendall Cnrgos de A:;scssorame nl o Sccre l ~riu Pnrt icular Je AL-AG-002 1. 000.00 500.00 1.500.00 Coordenador LIa Creche Gcrenciíll - ---- Secretario J'nl1iculnr de CuurdC:líldor do Escola do legisl:nivo "L-AG-no) 800 400,00 I.~OO.OO Assessor Gt;rCl1ci:l 11l A ssesso r de Psicol(1s;! iot Assislente Ollcr.lciorlill t Al.-SI'-OOI 1.000,00 500,00 1.50000 Cargos de Suporte Assistente Opcl'fciollO l lJ AL-SI'-002 800,00 400.00 l.200.00 ESlru:ural Assis tente Operacicnallll AI.-SP-003 466,00 234,00 700,00
+LEI Nº 9.969, de 11 de março de 2013
+
+ANEXO ÚNICO
+
+GRATIFICAÇÃO
+
+NATUREZA DOS
+
+| CARGOS | CARGOS | SİMBOI.O VENCIMENTO |  | DE | TOTAL |
+|---|---|---|---|---|---|
+|  |  |  |  | REPRESENTAÇÃO |  |
+|  | Secretário e Diretor Geral | AL-DS-101 | 11.750,30 | 5.875,15 | 17.625,45 |
+|  | Cargos de Direção Secretário Adjunto | AL-DS-002 | 10.575,27 | 5.287,64 | 15.862,91 |
+| Superior | Procurador | AL-P.LL001 | 8.812,73 | 8.812,73 | 17.625,45 |
+|  | Procurador Adjunto | AL-PJ-002 | 7.931,45 | 7.931,45 | 15.862,91 |
+|  | • Consultor Juridico | AL-AS-001 | 11.750,30 | 5.875,15 | 17.625,45 |
+|  | Secretária Chefe | da |  |  |  |
+|  | Presidência |  |  |  |  |
+|  |  | Chefe de Gabinete da AL-AS-002 | 3.000,00 | 1.500,00 | 4.500,00 |
+|  | Presidência |  |  |  |  |
+|  | Coordenador Geral do |  |  |  |  |
+|  | Cerimonial. |  |  |  |  |
+|  | Assessor Especial 1 |  |  |  |  |
+|  | Secretária | Auxiliar da |  |  |  |
+|  | Presidência |  |  |  |  |
+|  | Assessor Militar Legislativo |  |  |  |  |
+|  | Assessor Bombeiro Militar |  |  |  |  |
+|  | Coordenador do Cerimonial |  |  |  |  |
+|  | Coordenador | AL-AS-003 | 1.800,00 | 900,00 | 2.700.00 |
+|  | Coordenador do Procon |  |  |  |  |
+|  | Legislativo |  |  |  |  |
+|  | Assessor Jurídica! |  |  |  |  |
+|  | Chefe de Gabinete |  |  |  |  |
+| Cargos de |  |  |  |  |  |
+|  | Secretário Secretário Particular de |  |  |  |  |
+| Assessoramento | Secretário e Secretário |  |  |  |  |
+
+Superior
+
+Adjunto. Assessor Militar Adjunto Assessor Técnico Assessor Especial I! Assessor Jurídico II Assistente Técnico 1 Secretário Particular do AL-AS-004 1.400,00 700,00 2.100,00 Cerimonidor Geral do
+
+Secretário Particular da Consultoria Juridica Secretário Particular de Deputado Assistente Técnico II
+
+| Secretário Particular do AL-AS-NOS |  | 1.000,00 | 500.00 | 1.500,00 |
+|---|---|---|---|---|
+| Coordenador do Procon |  |  |  |  |
+| Legislativo |  |  |  |  |
+| Ouvidor Público | AL-OG-10I | 2.600,00 | 1.300,00 | 3.900,00 |
+| Ouvidor Piblico Adiunto. AL-OG-002 |  | 2.400,00 | 1.200.00 | 3.600,00 |
+| Cargos de Ouvidoria Ouvidoria | AL-OG-003 | 1200,00 | 600,00 | 1.800.00 |
+| Coordenador Executivo | AL-OG-004 | 1.000,00 | 500,00 | 1.500,00 |
+| Assessor Popular |  |  |  |  |
+| Secretário Particular de |  |  |  |  |
+| Ouvidor | AL-OG-005 | 800,00 | 400.00 | 1 1.200,00 |
+
+Diretor de Departamento
+
+| Coordenador Geral da AL•DG-001 |  | 1.800,00 | 900,00 | 2.700,00 |
+|---|---|---|---|---|
+| Escola do Legislativo |  |  |  |  |
+| Cargos de Direção Diretor de Divisão |  |  |  |  |
+| Gerencial |  |  |  |  |
+| Coordenador da Escola Escola do AL-DG-002 |  | 1.400,00 | 700,00 | 2.100,00 |
+| Legislativo |  |  |  |  |
+| Coordenador da Creche |  |  |  |  |
+| Subcoordenador da Creche AL-DG-003 |  | 1.000.00 | 500,00 | 1.500,00 |
+| Secretário Particular de |  |  |  |  |
+| Departamento | AL-AG-001 | 1.200,00 | 600,00 | 1.800,00 |
+| Secretário Geral da Escola |  |  |  |  |
+| do Legislativo |  |  |  |  |
+| Assessor Gerencial I |  |  |  |  |
+| Cargos de | Secretário Particular de AL-AG-002 | 1.000,00 | 500,00 | 1.500,00 |
+| Assessoramento |  |  |  |  |
+| Gerencial Coordenador da Creche |  |  |  |  |
+| Secretario Particular de |  |  |  |  |
+| Coordenador da Escola do |  |  |  |  |
+| Legislativo | AL-AG-003 | 800 | 400,00 | 1.200,00 |
+| Assessor Gerencial I! |  |  |  |  |
+| Assessor de Psicologia |  |  |  |  |
+| Assistente Operacional 1 | AL-SP-001 | 1.000,00 | 500,00 | 1.500,00 |
+| Cargos de Suporte Assistente Operacional I! | AL.-SP-002 | 800,00 | 400,00 | 1.200.00 |
+| Estrutural |  |  |  |  |
+| Assistente Operacional III AL-SP-003 |  | 466,00 | 234,00 | 700,00 |

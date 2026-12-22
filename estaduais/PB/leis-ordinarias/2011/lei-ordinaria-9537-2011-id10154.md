@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.537, de 30 de novembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAIBA
 
 LEI N° 9.537 ,DE 30 DE NOVEMBRO DE 2011 AUTORIA: DEPUTADO GENlVAL MATlAS

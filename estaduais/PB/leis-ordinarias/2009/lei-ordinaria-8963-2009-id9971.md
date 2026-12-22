@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.963, de 30 de outubro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Gerência Executiva de Registro de Ato.'3 ~ Leol'5laçaO da Casa Civíl do GovernadC'~ Crê0 .
 
 LEI N° 8.963 , DE 30 DE OUTUBRO DE 2009 AUTORIA: DEPUTADO JOÃO GONÇALVES

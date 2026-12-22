@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.168, de 05 de janeiro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 FiUBLICAOO NO OIARIO OFICfAL NESTA DATA §)\_;.t-\_/ .....QA..../ EM:\_\_ Casa Civil do Governador 0±. ~, ~ .
 
 LEI No 8.168 ,DE os DE JANEIRO DE 2007

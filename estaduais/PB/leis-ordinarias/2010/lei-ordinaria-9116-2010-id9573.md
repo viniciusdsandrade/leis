@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.116, de 07 de maio de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 (~8rênci2 EX(-1CLltiv.". df.! Fi~E!9:st:(J de Atos f3 Lf>(],-,:lê.!Ç:") '1'J Casa Civil de GovmnGlí:!r:"
 
 LEI N° 9.116 ,DE 07 DE MAIO DE 2010 AUTORIA: DEPUTADO JOÃO HENRIQUE

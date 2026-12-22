@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.880, de 25 de agosto de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 tertifi co. para os devidos t1ns , Q'..:E! esta
 
 LEI foi publicada no DOE, nesta Data ~J...~~u r ~~~~~ . \* Gerênda Executiva de Registro de Atos e LP.QISiação da Casa Civil do Governador .

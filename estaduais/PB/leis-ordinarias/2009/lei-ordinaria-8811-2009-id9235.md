@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.811, de 26 de maio de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI No o .8 11 , DE ?6 DE MAIO DE 2009
 
 Torna obrigatória a informação do fator RH e tipo sanguíneo nas identidades funcionais e estudantis no âmbito do Estado da Paraíba.

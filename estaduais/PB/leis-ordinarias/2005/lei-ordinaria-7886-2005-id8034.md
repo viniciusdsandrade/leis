@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.886, de 02 de dezembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO [ iflCIAL NESTA EM' :3. I J..t. @\_\_!i .1 \_\_\_ c~s~ êfiv"i'l ···Cio Governader
 
 ESTADO DA PARAÍBA

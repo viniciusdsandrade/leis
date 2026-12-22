@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.067, de 19 de março de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certlnco, para os devidos fins, qUi" e:\_~,,\'
 
 LEI foi public:::de no DOE, neste DHt3 r!JtJ:!l,.t \_.. . ,JCJ. r q\_~!a.~~\_""'~'h '-;orén:\_T'\_l E:dl::.utIV8 d'.:~ r~\'1(:1ist; () d'2;' t(,~·; f.- i el~,:,I;:lc-'k) ();I CJ~,a CIV;l fi, . ,:'( ,,,.~:ri .,:~,·\_i,."

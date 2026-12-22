@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.536, de 10 de setembro de 1997
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N.º 6.536 \* ESTADO DA PARAÍBA
 
 , DE 10 DE SETEMBRO DE 1997

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.466, de 11 de outubro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidOS IIns, que e.ta
 
 LEI foi publicada no DOE, Ne.t. o t.. 1xl' O \_Jik'.i( N CÁ <, ,-- v. C.J\ ;S c-;.(

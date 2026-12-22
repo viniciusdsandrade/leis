@@ -13,74 +13,88 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.781, de 13 de agosto de 1993
 
-- GOVERNO DA P ARA1BA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5. 781 , de 13 de agosto de 19 93
+LEI N.º 5.781 , de 13 de agosto de 1993
 
 Reajusta vencimentos, soldos, referências, proventos e pensões dos servidores do Poder Executivo, e dá outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lo - Os níveis de vencimentos básicos, soldos e referências, dos servidores do Poder Executivo, são reajustados nas formas e valores fixados nos Anexos I a XVI desta Lei.
+**Art. 1º** - Os níveis de vencimentos básicos, soldos e referências, dos servidores do Poder Executivo, são reajustados nas formas e valores fixados nos Anexos I a XVI desta Lei.
 
-**Art. 20** - ~ devida gratificação de isonomia nas for mas e valores discriminados nos Anexos.
+**Art. 2º** - E devida gratificação de isonomia nas for mas e valores discriminados nos Anexos.
 
-**Art. 30** - Respeitados os critérios de identidade de categorias ou equivalência de funções o reajuste de que trata esta
+**Art. 3º** - Respeitados os critérios de identidade de categorias ou equivalência de funções o reajuste de que trata esta
 
-Lei estende-se aos servidores do quadro especial, aos regidos pela CLT, e, em duas parcelas, aos pertencentes a autarquias, órgãos de regime especial e fundações.
+Lei estende-se aos servidores do quadro especial, aos regidos pela CLI, e, em duas parcelas, aos pertencentes a autarquias, órgãos de regime especial e fundações.
 
-**Art. 40** - O disposto nesta Lei estende-se aos proventos de aposentadoria e pensões de conformidade com os §§ 30 e 40 do art. 34 da Constituição do Estado, e na Lei Complementar no 39, de 26 de dezembro de 1985.
+**Art. 4º** - O disposto nesta lei estende-se aos proventos de aposentadoria e pensões de conformidade com os S$ 38 e 48 do art. 34 da Constituição do Estado, e na Lei Complementar ne 39, de 26 de dezembro de 1985.
 
-**Art. 50** - A quota do salário família fica reajustada em duzentos por cento (200%).
+**Art. 5º** - A quota do salário família fica reajustada em duzentos por cento (2008).
 
-**Art. 60** - As despesas decorrentes desta Lei correrão à conta de recursos orçamentários próprios do Poder Execut·
+**Art. 6º** - As despesas decorrentes desta Lei correrão à conta de recursos orçamentários próprios do poder Executivo.
 
 CAE/nvs
 
--------·-·-- ... --- -~.... .. \_. \_\_ \_ " ' ''"";"'' ,'...:'.'.
+CIAL \* 213"
 
-\_\_\_\_\_\_\_\_\_\_ \_\_\_f)\_\_'?\_ .\_ .... / 1 . \_\_\_\_ "' :' ." "\_
+= 19: -11093)
 
-QG\_cu
+GABINETE CIVIL DO GOMADOR Brico
 
--02- Parágr afo Onico - Fica o Poder Execut ivo autoriz ado a abrir crédito suplem entar no valor de Cr$ s.000.0 00.000 .000,00 (cinco trilhõe s de cruzeir os) para fazer face as despes as decorr entes desta Lei.
+-02-
 
-**Art. 70** - A retribu ição dos cargos comissionado s classif icados nos símbol os SE-2, SE-3 e SE-4, ficam reajustado s em 85% (oitent a e cinco por cento) .
+Parágrafo Onico - Fica o Poder Executivo
 
-Art. ao - Esta Lei entra em vigor na data de sua publica ção, retroag indo seus efeito s a lo de julho de 1993.
+autorizado a abrir crédito suplementar no valor de Cr$ 5.000.000.000.000,00 (cinco trilhões de cruzeiros) para fazer face as despesas decorrentes desta Lei.
 
-**Art. 90** - Revoga m-se as dispos ições em contrá rio.
+**Art. 7º** - A retribuição dos cargos comis-
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa , 13 de agosto de 1993; 1050 da Proclam ação da Repúbl ica.
+sionados classificados nos Símbolos SE-2, SE-3 e SE-4, ficam reajustados em 858 (oitenta e cinco por cento).
 
-e-=4.- C!CERO DE L CE)IA,\_,,FILHO GOVERNADOR EM~ERCfCIO
+**Art. 8º** - Esta Lei entra em vigor na data
 
-Carlos Marque s Dunga Secret ário da Justiç a, Cidad ia e Meio Ambien te
+| de sua publicação, retroagindo seus efeitos a 18 de julho | de |
+|---|---|
+| 1993. |  |
+| Art. 98 - Revogam-se as disposições | em |
+| contrário. |  |
+| PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, |  |
+| em João Pessoa, 13 de agosto de 1993; 105º da Proclamação | da |
 
-~~~~uto Finanç as
+República.
 
-Edvan Pereir a Leite Secret ário da Agricu ltura, Irrigaç ão e Abaste ciment o
+l=e CICERO DE LUCENA FILHO GOVERNADOR EM EXERCÍCIO
 
-Marcos Benjam in Soares Secret ário da Segura nça Públic a
+Carlos Marques Dunga Secretário da Justiça,
 
-Sebast ião Guimar ães Vieira Secret ário da Educaç ão e Cultur a
+cidadania e Maio sabiente
 
-Zenóbio Toscan o de Olivei ra Secret ário da Infra Estrut ura
+plJose Soares vuto Secretário das Finanças
+
+Edvan Pereira Leite Secretário da Agricultura, Irrigação e Abastecimento
+
+Marcos Benjamin Soares Secretário da Seguranca Pública
+
+Sebastião Guimarães Vieira Secretário da Educação e Cultura
+
+Zenóbio Toscano de Oliveira Secretário da Infra Estrutura
 
 -03-
 
-Newt on Vita l Figu eired o Secr etári o da Saúd e
+Newton Vital Figueiredo Secretário da Saúde
 
-Tarc izo Telin o de Lace rda Secr etári o.Ch efe do Gabi nete Civi l, em exer cicio
+Tarcizo Telino de Lacerda Se exercio Chefe do Gabinete Civil,
 
-o Gabi nete Mili tar
+José Gomes Lima Irmão Secretário Chefe do Gabinete Militar
 
-strac ão,
+Arthur Cunha Lima Secretário da Administração, exercício
 
-ru-rlP.o~rigues Catão io do Plane jame nto
+Fernando Podrigues Catão Secretário do Planejamento
 
-Sôni a Mari a Germ ano de Figu eired o Secr etári a do Trab alho e Ação Soci al
+Sônia Maria Germano de Figueiredo Secretária do Trabalho e Ação Social
 
-Arlin do Pere ira de Alme ida Secr etári o da Indú stria , Com ércio , Turis mo, Ciên cia e Tecn olog ia
+Arlindo Pereira de Almeida Secretário da Indústria, Comercio, Turismo, Ciência e Tecnologia
 
-Milto n Gome s Soar es Secr etári o de Cont role da Desp esa Públ ica
+Milton Gomes Soares Secretário de Controle da Despesa Pública

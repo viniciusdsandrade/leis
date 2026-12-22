@@ -13,56 +13,60 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.303, de 29 de dezembro de 2010
 
-· m'
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 9.303 , DE 29 DE AUTORIA: DEPUTADO CARLOS nATINGA ti DEZEMBRO DE 2010
+Conifer para os civis: or que esie
 
-Altera di spositivos das Leis nO 5.672 de 17 de novembro de 1992 c nO 7.410 de 03 de outubro de 2003.
+332112010
 
-O GOVER.!'lADOR DO ESTADO DA PARAíBA:
+Gerência Excrutiva ChAD 2. 20\*10
 
-Faço saber que'o Poder Legislntivo decreta e ell snllciono n seguinte Lei:
+LEI N° 9.303 , DE 29 DE DEZEMBRO DE 2010
 
-Art. l' Fica acrescida a leu'a "r" ao item li da Tabela "E" com a seguinte redação:
+AUTORIA: DEPUTADO CARLOS BATINGA
 
-"r) Inventário negativo e Divórcio sem bens a partilhar - o mesmo previsto na let ra "a" do it em II desta tabe la."
+Altera dispositivos das Leis n° 5.672 de 17 de novembro de 1992 e n° 7.410 de 03 de outubro de 2003.
 
-Art. 2' Inclui-se 11 Tabela "E" a nota de número 4, com a segui nte redação:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-4. Escritura Pública de Inventário, Par tilha, divórcio, Restabelecimento da Sociedad e Conjugal, Conversão da separação Li tigiosa ou Consensua l em Divórcio, quando houver pal1ilha de bens - os valores previstos no irem "I" de.sta tabela.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Att. 3° Os itens lU e XlI da Tabela "E" passam a ter a seguinte redação :
+**Art. 1°** Fica acrescida a letra "'" ao item II da Tabela "E" com a seguinte redação:
 
-111) Procuração e Substabelecimento, incluindo o primeiro traslado:
+"T) Inventário negativo e Divórcio sem bens a partilhar - o mesmo previsto na letra "a" do item Il desta tabela."
 
-a) ('''om valor Econômico c Financdro - o mesmo prev i ~ro na leu'a 'T' do item 11 da Tabela "E";
+**Art. 2°** Inclui-se à Tabela "E" a nota de número 4, com a seguinte redação:
 
-b) Sem valor econômico e finaJ)cc i.ro - o mesmo previsro na IctrJ "eI" elo item 11 da Tabela "E";
+4. Escritura Pública de Inventário, Partilha, divórcio, Restabelecimento da Sociedade Conjugal, Conversão da separação Litigiosa ou Consensual em Divórcio, quando houver partilha de bens - os valores previstos no item "l" desta tabela.
 
-c) Para U'iII0 de assunto de natureza previdenciária - o mesmo prcvisLO no item VI da 'T'nbela "E".
+**Art. 3°** Os itens III e XII da Tabela "E" passam a ter a seguinte redação:
 
-Xl[ - Pela autenticação eletrôni ca de documento, por fo lh a - o mesmo previsto no item IX da Tabela "P'.
+TII) Procuração e Substabelecimento, incluindo o primeiro traslado:
 
-Ar!. 4° O itcm VI da Tabela "C' passa a lcr a seguinte redação:
+a) Com valor Econômico e Financeiro - o mesmo previsto na letra "f" do item Il da Tabela "E":
 
-q;p
+b) Sem valor econômico e financeiro - o mesmo previsto na letra "‹" do item Il da Tabela "E";
 
-VI - Pelo regi su'o eleu'ônico de ducumento, por folha - o mesmo previsto no item IX, da Tabela "F'.
+Para trato de assunto de natureza previdenciária - o mesmo previsto no item VI da Tabela "E".
 
-,.
+XII - Pela autenticação eletrônica de documento, por folha - o mesmo previsto no item IX da Tabela "F".
 
-Ar!. 5· Fica acrescida a letra "i" ao item I - NOS ATOS LANÇADOS OS TABELIONATOS DE NOTAS E DE PROTESTO do ANEXO I da Le i Estadu al n· 7.4 10/ 2003, com a seguinte redação:
+**Art. 4°** O item VI da Tabela "C" passa a ter a seguinte redação:
 
-.. i) Autenticação eletrônica por documento - R$ 0,06"
+VI - Pelo registro eletrônico de documento, por folha - o mesmo previsto no item IX, da Tabela "F".
 
-Ar!. 6° Ficam acrescidas as letras "p" e "q" ao item 11 - NOS ATOS LANÇADOS NOS LIVROS DE REGISTROS PÚBLICOS - do Anex o J da Lei Estadual n° 7.410/2003, com a seguinte redação :
+**Art. 5º** Fica acrescida a letra "¡" ao item I - NOS ATOS LANÇADOS OS TABELIONATOS DE NOTAS E DE PROTESTO do ANEXO I da Lei Estadual n° 7.410/2003, com a seguinte redação:
 
-.. p) Pelo Regisu-o eletrônico de documcnto, por folha - R$0,06
+"i) Autenticação eletrônica por documento - R$ 0,06"
 
-q) Pela Notificação elelJ'ôlúca - RSO.06"
+**Art. 6º** Ficam acrescidas as letras "p" e "q" ao item II - NOS ATOS LANÇADOS NOS LIVROS DE REGISTROS PÚBLICOS - do Anexo I da Lei Estadual n1° 7.410/2003, com a seguinte redação:
 
-**Art.7°** Esta Lei entra em vigor na data de sua publicação.
+"P) Pelo Registro eletrônico de documento, por folha - R$0,06
 
-PALÁCIO DO GOVERNO DA PARAÍB A, em João Pessoa ..... !?9.. de ................. de 2010. 122· ano da ProcJamaçflO da República e 190· da Indepcndência. de"embro \_
+q) Pela Notificação eletrônica - R$0,06"
 
-GOVEI · ADOR ~il
+**Art. 7°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DA PARAÍBA, em João Pessoa, ...29. de ............... de 2010, 122º ano da Proclamação da República e 190° da Independência. dezembro
+
+GOVERNADOR

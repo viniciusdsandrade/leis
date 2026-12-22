@@ -14,6 +14,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 309, de 27 de junho de 2024
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLEIA LEGISLATIVA llO F.~lADO D.\ PARAÍBA
 
 CASA DE EPITÁCIO PESSOA GABINETE DA PRESIDÊNCIA

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.896, de 19 de dezembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 NO O\~R\0 ()f\C\ll\. fUSUCt>.00 . O"lt>. NES1A .... -1tfJ I j~ .I . 125'. . . EM. !t/.M.··· ···ô··· Governador e~;;· C\vil 0
 
 LEI Nº 7. 896 'DE 19 DE DEZEMBRO DE 2005

@@ -13,22 +13,29 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.796, de 06 de setembro de 2005
 
-Cert.\ficc. para os devidos fins, quci osta dlt, w l
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI publrda no . JE, neata Oàta ª-' e\_1 ºã" ~ Ge!Mcia Execuuva de Registro de Atos e lM·~ 1 ~ da Casa Crvíl do Governador • ESTADO DA PARAÍBA LEIN• 1. 796 'DE 06 DE SETEMBRO DE2005
+Certifice, para os devidos fins, que osta
 
-Concede Titulo de Cidadão Paraibano ao Senhor Joezil dos Anjos Barros e dé outras providências.
+|  | (02 | Sena |
+|---|---|---|
+|  |  | Gerência Executiva de Registro de Atos e |
+|  |  | Lemetacto da Casa Civil do Governador |
+|  | ESTADO DA PARAÍBA |  |
+| LEIN° 1.796 | , DE 06 DE SETEMBRO | DE 2005 |
+
+Concede Título de Cidadão Paraibano ao Senhor Joezil dos Anjos Barros e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** Fica concedido o Titulo de Cidadão Panubano ao Senhor Joezil dos Anjos Barros.
+**Art. 1°** Fica concedido o Título de Cidadão Paraibano ao Senhor Joezil dos Anjos Barros.
 
-Art. 1• Esta Lei entra em vigor na data de sua publicação.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação
 
-**Art. 3º** ~vogam-se as disposições em contrário.
+**Art. 3°** Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de setembro de 2005; 117° da Proclamação da República
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 06 de setembro de 2005; 117° da Proclamação da República.
 
-) Governador
+Governador

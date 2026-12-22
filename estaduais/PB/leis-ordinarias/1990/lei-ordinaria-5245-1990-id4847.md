@@ -13,40 +13,51 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.245, de 19 de março de 1990
 
-GOVÊ RNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5.245 , de 19 de março de 19 90
+LEI N.° 5.245 , de 19 de março de 1990
 
-Fixa valore s dos níveis inicia is de vencim ento dos cargos do Grupo Ocupa - ciona l Serviç os de Inform ática, e dá outras provid ências .
+Fixa valores dos níveis iniciais de vencimento dos cargos do Grupo Ocupacional serviços de Informática, e dá outras providências.
 
-O GOVE RNAD OR DO ESTAD O DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu s:inc10110 a seguinte I ei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço • saber que o Poder Legislativo decreta e eu sanciona 1 seguinte lei:
 
-**Art. 10** - Os valore s dos níveis inicia is de vencim ento dos servid ores do Grupo Ocupa cional Serviç os de Inform ática são reajus tados para os valore s consta ntes do Anexo Onico a esta Lei.
+**Art. 1º** - Os valores dos níveis iniciais de vencimento dos servidores do Grupo Ocupacional Serviços de Informática são reajustados para os valores constantes do Anexo Único a esta Lei.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicaç ão, retroa gindo seus efeito s financ eiros ao dia 10 de fever ei- ro de 1990.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos financeiros ao dia 18 de fevereiro de 1990.
 
-**Art. 30** - Revog am-se as dispo sições em contr ário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 19 de março de 1990; 1020 da Procla mação da Repúb lica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de março de 1990; 1028 da Proclamação da República.
 
-\_) ·~~2- TARC! SIO DE MIRANDA BURITY GOVERNADOR
+Sanisßs TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
-Levy Leite Secre tário das Finan ças
+Levy Leite Secretário das Finanças
 
-Jovan i Paulo Neto Secre tário da Admin istraçã o
+Jovani Paulo Neto Secretário da Administração
 
 /nvs
 
---T1T--'l -- -· -- -- -- -- -- - rc: \. · -1 : · '. \ ();"~CIAL .- ' . r, jo 03 .. , qo- \_\_ , 19---- C,U frL.c ' e )', .L DO GOV ERN ADO R
+.. 1 1:20 03 \_| 19 90 CABINETE II.L DO GOVERNADOR
 
-ANF.XO ÚNICO AO PRO.TB'l'O DF: LEI NQ GRUPO OCUPACIONAL: SF.RVICOS DE INFORMÃTICA CÕDIGO: SF.I-200 0
+ANEXO ÚNICO AO PROJETO DE LEI NO GRUPO OCUPACIONAL: SERVIÇOS DE INFORMATICA CÓDIGO: SFI-2000
 
-C Õ D I G O CLA SSES NÍVEL INICIAL DE VENCIMENTO
+| CÓDIGO | CLASSES | NÍVEL INICIAL DE VENCIMENTO |
+|---|---|---|
+| SEI - 2001 | A | 10.082,07 |
+| SET - 2002 |  | 11.215,42 |
+|  |  | 12.337,93 |
+| SEI - 2003 | A | 9.165,52 |
+| SEI - 2004 | B | 10.082,07 |
+| SEI - 2005 | C | 11.090,28 |
 
-SEI - 2001 A 10.082 ,07 SEI - 2002 B 11. 215, 42 c 12.337 ,93
+SEI - 2006
 
-SEI - 2003 A 9.165,5 2 SEI - 2004 B 10.082 ,07 SEI - 2005 c 11.090 ,28 SEI - 2006
+SEI - 2007 5.265,32
 
-SEI - 2007 A 5.265,3 2 SEI - 2008 B 5.797,3 2 SEI - 2009 c 6.375,2 4
+SEI - 2008 5.797,32
 
-SEI - 2010 A 2.568,0 0 SEI - 2011 B 2.824,8 0 SEI - 2012 c 3.107,2 8
+SEI - 2009 6.375,24
+
+SEI - 2010 2.568,00
+
+SEI - 2011 2.824,80 SEI - 2012 3.107,28

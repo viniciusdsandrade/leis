@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.684, de 07 de novembro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 { ' ~r~jfico , para os devidos fIOS, que €sta neste Data
 
 Ger(onCJa Executiva de Registro de Atos e Lí'f;:Slaçllo da Casa Civil do Govemaria

@@ -13,30 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.756, de 12 de julho de 1993
 
-Ili GOVE RNO DA PARA ÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5. 756 , de 12 de julho de 19 93
+LEI N.° 5.756 , de 12 de julho de 19 93
 
-Autor iza a doação de um terren o do Domínio do Estado para à FUNDAÇÃO DESENVOLVIMENTO DA CRIANÇA E DO ADOLESCENTE "ALICE DE ALMEIDA" - FUNDAC, e dá outras provid ências .
+Autoriza a doação de um terreno do Domínio do Estado para à FUNDAÇÃO DESENVOLVIMENTO DA CRIANÇA E DO ADOLESCENTE "ALICE DE ALMEIDA" - FUNDAC, e dá outras providências.
 
-O GOVE RNAD OR DO ESTAD O DA PARA ÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lO - Fica o Poder Execu tivo autori zado a doar DE a FUNDAÇÃO DESENVOLVIMENTO DA CRIANÇA E DO ADOLESCENTE "ALICE insta- ALMEIDA" - FUNDAC, um terren o do Domín io do Estad o, para a tor - lação do PROJETO CRES/ SER,e do Centro de Atend imento ao Infra CEA.
+**Art. 1º** - Fica o Poder Executivo autorizado a doar a FUNDAÇÃO DESENVOLVIMENTO DA CRIANÇA E DO ADOLESCENTE "ALICE DE ALMEIDA" - FUNDAC, um terreno do Domínio do Estado, para a insta- Lação do PROJETO CRES/SER, e do Centro de Atendimento ao Infrator - CEA.
 
-**Art. 20** - O terren o de que trata o artigo preced en- es: te, com uma área de 6,58 hecta res, tem as segui ntes confro ntaçõ 0; ao ao norte com via de ligaçã o do Proje to Costa do Sol com BR-23 com sul com a Rua Projet ada e Escola de Serviç o Públic o; ao leste com os terren os da Zona de Proces samen to e Expor tação; ao oeste Rua Projet ada e CEHAP.
+**Art. 2º** - O terreno de que trata o artigo precedente, com uma área de 6,58 hectares, tem as seguintes confrontações: ao norte com via de ligação do Projeto Costa do Sol com BR-230; ao sul com a Rua Projetada e Escola de Serviço Público; ao leste com os terrenos da Zona de Processamento e Exportação; ao oeste com Rua Projetada e CEHAP.
 
-**Art. 3o** - O imóve l de que trata esta Lei, rever terá indi- ao Patrim ônio do Estado , caso não seja utiliz ado para o fim par- cado no artigo 10, dentro do prazo de 01 (um) ano, contad o a tir da data da assina tura da Escri tura de Doaçã o.
+**Art. 3º** - O imóvel de que trata esta Lei, reverterá ao patrimônio do Estado, caso não seja utilizado para o fim indicado no artigo 19, dentro do prazo de 01 (um) ano, contado a partir da data da assinatura da Escritura de Doação.
 
-**Art. 4o** - A Procu radori a Geral do Estad o, atrav~s neces - da Procu radori a do Domín io, promo verá a elabor ação dos atos
+**Art. 4º** - A Procuradoria Geral do Estado, através da Procuradoria do Domínio, promoverá a elaboração dos atos necessários à efetivação da doação autorizada por esta lei.
 
-~ sários à efetiv ação da doação autori zada por esta Lei.
+CAE/nVs FUNDADO NO D. OFICIAR
 
-CAE/n vs
-
-P:1.·r. :".'.DO NO D. OPJCIAti •·· e.Ti e:,TA . .~ r.:""j\ Dr ' 1tt7.~- - ..... ""'"· ' . .- ·- , .. \_ -....-..,-, ,v~·,• ~ f" r - ~l'V.;:\\. «•.:. J. --~ ----~ '( .c,;.J UV C·v \ i:.-•"d:-: :.:1.1,.i 01.t
+•°T/ DATA Fira 14 07 : 199-3 GARD DVA DO GOVERNADOR
 
 -02-
 
-Art. so - Esta Lei entra em vigor na da ta de sua publicaç ão, revogada s as disposiç ões em contrár io.
+**Art. 5º** - Esta Lei entra em vigor na da
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 12 de julho de 1993; 1050 da Proclam a- çao da Repúbli ca.
+ta de sua publicação, revogadas as disposições em contrário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAI-
+
+BA, em João Pessoa, 12 de julho de 1993; 105º da Proclamação da República.
+
+GOVERNAROR

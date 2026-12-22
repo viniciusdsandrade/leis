@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.528, de 10 de setembro de 1997
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N.0 6. 528 , DE lO \* ESTADO DA PARAÍBA
 
 DE SETEMBRO DE 1997

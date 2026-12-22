@@ -13,40 +13,52 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.262, de 03 de dezembro de 2010
 
-Gc,er.c,:i t::..:(::cut: ,,'~ :"::tJ Hf:fJ :::· trc:. ':h~ !'·.! ':':S ~ :. e q;.~l ;': (:~)(1 G:, C~J ~ a Civ Il (\;:~ (., \)'.' ~·1 :"'1 ~1 1 10
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEi :'>I" 9.262 DE 0.3 DE DEZEMBlW DE 20\0 At ITOR\i\:PODER EXEC UTTVO
+Certifico, para os devidos fins, que est
 
-Autoriza li abertura de créditos suplcmcntarc~ até U limite d~ R:!- 495.0110.UOO ,l){) e dú outras prol'id~ncias.
+LEI COMPLEMENTAR foi pyblicada pr DOS resta Dato 04 1122 2012
 
-o t;OVER NADOR DO ESTADO DA PARAÍllA : Faço saber quc o Poder Legislativo d ecreta c cu sanciollu a ~cg uilltc Lei :
+Gerênca Execuliva de Registro de AtOS E Legislação da Casa Civil do Governano
 
-Art. I" O Go vernador do Estado ri ca autorizado a suplementar dOlayÓe~ nr~ (j l n en l;ir ias relativas a:
+LEI N" 9.262 DE 03 DE DEZEMBRO DE 2010
 
-I - Pessoa l e En cargos Sociais. até (l limite de RS .:170.000.000.00
+AUTORIA:PODER EXECUTIVO
 
-li - OUU'as Des pes as. até o lim ite de RS 25.000.000.00
+Autoriza a abertura de créditos suplementares até o limite de R$ 495.000.000.00 e dá outras providências.
 
-\*10 A autori zaçiio de quc trata o capllt é limitado em até R$ 495.000.0no.oo (qua:rocentos c noventa e cinco milh ões de reais).
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-§ 2" Para rea liz ar as s uplemcntações. exclusivall1<!l1 te p:lra :ncnJer iJ., im ufl cienci as regIs tr adas nas dotações das despesas co nstante.1 dos lI \cisos I c [\ do caput. é II (;pv~:'naclor rio Estado mll orizaclo a realiza r:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-,,) anul aç50 tota l ou parcial de dOlaçôes de uma mes ma c:lI egüna de prot!ral1lação e órgão:
+**Art. 1º** O Governador do Estado fica autorizado a suplementar dotações orçamentárias relativas a:
 
-\.1) remanejamento total Oll jJ~u'ci<l1 das dotaç.ões de programaS. m;úes e/ou 1IJ1<:!I""'0es ~speciais dentru de Ulll mesmo órgão ou não. podendo. a inda. alterar a c ate~l1ria da programação:
+1 - Pessoal e Encargos Sociais. até o limite de R$ 470.000.000.00
 
-c) " xc esso de alTecadaç:io lk receilas orçamentárias: C
+Il - Outras Despesas. até o limite de R$ 25.000.000,00
 
-d) anulação da reserva de co ntingência
+$ 1° A autorização de que trata o caput é limitado em até R$ 495.000.000.00 (quatrocentos e noventa e cinco milhões de reais).
 
-§ :10 As mlldanl'as de c ategoria ue programação ou a lJ":l.lls fcrência de dotações de lilll órg:io para o utro . do mcsmo poder Ull ll[iO, rar- se - ~ n<l cstrita obe d iência aos li mites e ~I , e\>l.ld içôes estabelecid as nc:; ta lei. ou seja . no limite fixado no § l a deste arti go.
+$ 2° Para realizar as suplementações, exclusivamente para atender às insuficiências registradas nas dotações das despesas constantes dos incisos 1 e Il do capur. é o Govurador do Estado autorizado a realizar:
 
-**Art. 2** u O~ dccrcto~ de ubcrturJ dos créd j( o~ adic iul\ al~ ora ;JulorizaJo~ ;:\ I.' he lt,u·:io a$ dotações a serelll anu ladas c os programas c as ucspesas para us qWlls scrãl) (J '" lS láidos us valores daquel as dotações. de acordo com o § 6". do ,u·!. 101\. d a Lei bl.ldu<11 nU 3 .65417 I. observ ado a inda. o dis posto nos artigos 42. 43 . I". 111. e ,16 da Lei F,'oer<11 n° 4.320/64. benl assi m o ~ 2" . an o9°. da Le i de Responsa b ilidade Fiscal.
+a) anulação total ou parcial de dotações de uma mesma categoria de programação e órgão;
 
-A rt. 3° Esta Lei entra em vigor na data de sua pub li cação.
+b) remanejamento total ou parcial das dotações de programas, ações e/ou operações especiais dentro de um mesmo órgão ou não. podendo. ainda, alterar a categoria da programação:
 
-AI'l. 4 ° Revo gam-se as di spos içôes em co ntr:\rio.
+c) excesso de arrecadação de receitas orçamentárias: e
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍllA. elIl João Pessoa. 1.1 .' de dezcmbro de 'lO J O: 122" da Proclamação da KepLiblica.
+d) anulação da reserva de contingência
 
-G ~ ernatlor
+$ 3º As mudanças de categoria de programação ou a transferência de dotações de um órgão para outro, do mesmo poder ou não, far-se-á na estrita obediência aos limites e às condições estabelecidas nesta lei, ou seja. no limite fixado no $ 1° deste artigo.
+
+**Art. 2°** Os decretos de abertura dos créditos adicionais ora autorizados explicitarão as dotações a serem anuladas e os programas e as despesas para os quais serão uansferidos os valores daquelas dotações, de acordo com o § 6°. do art. 108, da Lei Estadual n° 3.654/71. observado ainda, o disposto nos artigos 42. 43. 1°. Il, e 46 da Lei Federal n° 4.320/64. bem assim o § 2°, art. 9°. da Lei de Responsabilidade Fiscal.
+
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação.
+
+**Art. 4°** Revogam-se as disposições em contrário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. em João Pessoa. O de dezembro de 2010: 122° da Proclamação da República.
+
+JOSTARGINONAARANIÃO
+
+Gorernador

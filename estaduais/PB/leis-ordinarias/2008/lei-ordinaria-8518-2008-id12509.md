@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.518, de 23 de abril de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ,", ,-:;erência Executiva de Reflistro de Atos e LPr-; S':'l.:-"1 ..... ~ :J Casa Civi: \J oJ .3overna~('Ir
 
 ESTADO DA P ARAÍBA

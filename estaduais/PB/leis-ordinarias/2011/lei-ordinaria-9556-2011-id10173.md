@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.556, de 06 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi publicada no DOE, Na,ta, Data. \_0.3:1. j .2 L~ ~ I ,\_ \ r, ./ r i, / -Q1 CA. ,UA Cj 9\ '-" <3 Gerência Executiva de Registro de Atos e Legislação da Casa CIvil do Governador ESTADO DA PARAíBA

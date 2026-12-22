@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.611, de 27 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi publicada no DOE. N•• t.p.t~~.JL.L)5;l! ~0'C\ ~\0(/\ ~n Garénçia Executiva de Registro o;;Ato$-o"" Legislação da Casa Civil do Governador

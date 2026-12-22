@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Regimento Interno nº 1.578, de 19 de dezembro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Estado da Paraíba ASSEMBLÉIA LEGISLATIVA “Casa de Epitácio Pessoa”
 
 RESOLUÇÃONs 1578/2012 JT

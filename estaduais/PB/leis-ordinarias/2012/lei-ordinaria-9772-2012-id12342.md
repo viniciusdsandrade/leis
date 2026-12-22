@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.772, de 08 de junho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEJ N° 9.772 ,DE 08 DE JUNHO DE 2012 AUTORIA: DEPUTADO JOÃO HENRIQUE
 
 Dispõe sobre a obrigatoriedade de instalação e uso de aparelho sensor de vazamento de gás nos estabelecimentos industriais, comerciais e prédios residenciais no Estado.

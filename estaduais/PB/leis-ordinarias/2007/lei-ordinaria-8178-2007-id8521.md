@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.178, de 07 de fevereiro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI No 8.178 \* ESTADO DA PARAÍBA
 
 ,DE o7 DE FEVEREIRO DE 2007

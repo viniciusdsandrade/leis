@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.388, de 21 de junho de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico. para 08 devidos fins. que esla
 
 LEI foi publicada no DOre, f)/J.. I C6 L~OJ1 N.... o.l•. , {.; /Wa ~'C410 <r '-'0I, - Gerência Executiva de Regittro de Atos e Leglslaçlo da C ... eMI do Go>Iernador

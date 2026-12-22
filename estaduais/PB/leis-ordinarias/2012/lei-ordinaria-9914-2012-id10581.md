@@ -13,48 +13,77 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.914, de 01 de novembro de 2012
 
-Cér1ificó. p~rà às devidos fins. qUê asla
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi publicada no DOE N•• 'A D.t •. ( cA l.d..i ! 21i / :. : ". -:::-;:: ... ê~nQ\ .lt!~C1C?\ -",-'--:'C. • . " \_ ./
+Certifico, para os devidos fins, qué esta
 
-G ar, nc 8 XGCuliv\J dI) RC~ljsl.-.., !li::;' . 1..;;, H LeOlslaçêo do Cosa Civil do GOlicrnAll N
+LEI foi publicada no DOE, Naela Dala, (4 1 11 12012
 
-LEI N° 9.9111 ,DE 01 DE NOVEMBnO DE 2012 AUTORIA: PODER EXECUTIVO
+Gerência Executiva da Registro de /.u» # Legislação da Casa Civil do Governador
 
-Autoriza o Poder Executivo a efetivar Remanejamento de Dotações Orçamentárias no valor que especifica c dá outras providências.
+ESTADO DA PARAÍBA
 
-o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta c cu sanciono a seguinte Lei:
+LEI N° 9.914 , DE 01 DE NOVEMBRO DE 2012
 
-Art. 1" Fica o Poder Exec utiv o autorizado a efetivar remanejamento de dotações orçamentárias. até o valor de RS 1.968.321,00 (um milhão novecentos e sessenta c oito mil tTezentos e vinte e um reais), ~' ara atender as programações constantes elo Anexo I, dest.a Lei.
+AUTORIA: PODER EXECUTIVO
 
-**Art. 2°** Os recursos necessários à execução cio disposto no artigo anterior decorrerão da anulação parcial ou total de dotações constantes do orçamento do Ministério Público Estaelual. no vaiar e rubricas indicados no Anexo n desta Lei.
+Autoriza o Poder Executivo a efetivar Remanejamento de Dotações Orçamentárias no valor que especifica e dá outras providências.
 
-**Art. 3** 0 Esta Lei entra em vtgor na ·elalfl de sua publicação
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. em J\07-0 Pessoa. 01 de novembro
+Faço saber que o Poder Legislativo decreta e eu
 
-, de 2012; 124 da Proclal1la~'ão da ~ep 'lblica. ~" .\ (i II .~~:~{ RICARDO VIEIRA COUTINHO Governador
+sanciono a seguinte Lei:
 
-ANEXO I SlliJLEIVlENT AÇÃO
+**Art. 1°** Fica o Poder Executivo autorizado a efetivar
 
-06.{)()O - MINISTÉRIO PÚBLICO 06.101- iVUNISTÉRIO PÚBLICO
+remanejamento de dotações orçamentárias, até o valor de R$ 1.968.321,00 (um milhão novecentos e sessenta e oito mil trezentos e vinte e um reais), para atender as programações constantes do Anexo 1, desta Lei.
 
-ESPECIFI CAÇAO NATUREZA FONTE VALOR 03.122j{}4h -4216 - MANUTENÇAo DE SERV iÇOS ADMINISTRAT IVOS ~390 . 3Y 00 1.1 86.223.m
+**Art. 2°** Os recursos necessários à execução do
 
-0.\ .126.;1146·4219 - SERViÇOS DE INfORMATIZAÇÃO 4·90.52 00 236.527.00
+disposto no artigo anterior decorrerão da anulação parcial ou total de dotações constantes do orçamento do Ministério Público Estadual, no valor e rubricas indicados no Anexo II desta Lei.
 
-2~JS46.fX)l)(). 700.1 - DESPESAS DE EXERCíCIOS ANTERIO RES J 190.92 UU 4~ ·1 .5"1Y .()1J .13911.92 (Kl "} .()'J2 J)(J
+**Art. 3°** Esta Lei entra em vigor na data de sua
 
-TOTAL I 1.%8.32 1,1lU
+publicação
 
-ANEXO JI ANlJLAÇAO
+PALÁCIO DO GOVERNO DO ESTADO DA
+
+PARAIBA, em João Pessoa, 01 de novembro , de 2012; 124° da Proclamação da República.
+
+do (
+
+RICARDO VIEIRA COUTINHO
+
+Governador
+
+ESTADO DA PARAÍBA
+
+## ANEXO I
+
+SUPLEMENTAÇÃO
 
 06.000 - MINISTÉRIO PÚBLICO 06.101 - MINISTÉRIO PÚBLICO
 
-F.5PEClf1CA!;;,\O NATUREZA FONTE VAl.O R
+| ESPECIFICAÇÃO | NATUREZA | FONTE | VALOR. |
+|---|---|---|---|
+| 03.122.5046-4216 - MANUTENÇÃO DE SERVIÇOS |  |  |  |
+| ADMINISTRATIVOS | 3390.39 | 00 | 1.186.223.00 |
+| 03.126.5046-4219 - SERVIÇOS DE INFORMATIZAÇÃO |  |  |  |
+|  | 4490.52 | 00 | 286.527.00 |
+| 2X.846.(X)(X)-7003 - DESPESAS DE EXERCÍCIOS |  |  |  |
+| ANTERIORES | 3190.92 | 00 | 487.579.00 |
+|  | 3.390.92 | 00) | 7.992.00 |
+|  | TOTAL |  | 1.968.321.00 |
 
-0.\ .122 .;046· 4217 - ENCARGOS COM PESSO>\L ATIVO 3 1 ~O . 11 ... ou -1lIJ.:\4 .\OQ ) 1~1.1J 00 (,7 .1.'-I.IX\
+ANEXO II ANULAÇÃO
 
-03 .122.50.16- 1696 - CONSTRUÇÃO DE SEDES MINISTERIAIS JI .l90.51 !lO 1.': 80.7·12 .00
+06.000 - MINISTÉRIO PÚBLICO 06.101 - MINISTÉRIO PÚBLICO
 
-TOTAL I. 96M\_'1 1.00 -
+| ESPECIFICAÇÃO | [NATUREZA | FONTE | / VALOR |
+|---|---|---|---|
+| 03.122.5046-4217 - ENCARGOS COM PESSOAL ATIVO | 3190.11 | - | 420.345,00 |
+|  |  | 88 |  |
+|  | 319L1 |  | 67.134,00 |
+| 03.122. 5056-1696 - CONSTRUÇÃO DE SEDES MINISTERIAIS | 4490.51 | 00 | 1.480.742.00 |
+| TOTAL |  |  | 1.968.321.00 |

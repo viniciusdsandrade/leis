@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.252, de 20 de junho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 l,ertlfico, pâl'a 09 devidos fins, que esta
 
 LEI foi publicada no DOE, nesta Data . r21 I 06 I o+ k p,. '";erência Efecutiva de Registro de At06 r .

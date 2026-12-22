@@ -13,22 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.354, de 01 de julho de 2003
 
-ESTADO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI Nº 7. 354 , DE 01 DE JULHO DE 2003
+PUBLIC DIÁRIO OFICIAL ... TA DATA
+
+|  |  | ESTADO DA PARAÍBA Em, 01.07,00 |
+|---|---|---|
+|  |  | GABINETE CIV |
+|  |  | DO GOVERNADOR |
+| LEI N° | 7,354 | , DE 01 DE JULHO DE 2003 |
 
 Concede Titulo de Cidadania Paraibana ao Ministro Francisco César Asfor Rocha.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faça saber que o Poder Legi~otivo decreto e eu sanciono o seguinte Lei;
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-Alt. 1° - Fico concedido o Tdulo de Cidadania Paraibano ao Ministro Francisco César Asfor Rocha.
+**Art. 1°** - Fica concedido o Titulo de Cidadania Paraibana do Ministro Francisco César Asfor Rocha.
 
-Alt. 2" - Esta Lei entro em vigor no doto de suo publicoçõo.
+**Art. 2°** - Esta Lei entra em vigor na data de sua publicação.
 
-Alt. 3" - Revogam-se os disposições em conlrório.
+**Art. 3°** - Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO A BA, em Joõo Pessoa, 01
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em joão Pessoa, 01 de Julho de 2003: 114° da Proclamação da República.
 
-'---oíssl1:rciJNHA-tl ~ Governador
+"CÁSSIO CUNHA LIMA" Governador

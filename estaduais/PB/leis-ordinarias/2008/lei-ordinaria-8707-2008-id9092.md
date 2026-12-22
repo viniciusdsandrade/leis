@@ -13,22 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.707, de 27 de novembro de 2008
 
-, rÍiI~ s . ~. , ,,
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-IW . .. .. . . . .. " . ESTADO DA PARAíBA
+Certos: pora os devidos 115, 2: 12 a publicada no DOE, nesta Data 1/0-
 
-LEIN" 8 . 707 ,DE 27 DE NOVEMBRO DE 200R
+Gerência Executiva de Registro de Atos e Legislação da Casa Civii do Governador
 
-Alt e ra o A"L 3" da Le i nO 6.275, de 09 <1 (, llIaio d e I 99/l.
+ESTADO DA PARAÍBA
 
-o GOVER NADOR DO ESTADO DA PARAÍBA: Faço sa be r que o Pode r Le gi s lat ivo de c re ta e e u s8ncio no ;] seguinte Lei:
+LEI N° 8.707 , DE 27 DE NOVEMBRO DE 2008
 
-A,·l. I '" O Arl. 3° da Le i nO 6 .275, de 09 de ma io de 1996, pass a a v ige r eo m a seg uinte reda ção:
+Altera o Art. 3° da Lei n" 6.275, de 09 de maio de 1996.
 
-" Ar!. 3" Os po rt ado res de doe nça al coó lica se rão tratados no Co mplexo Ps iqui óll'i co .I u li a no M o re ira, e m reg im e ambu lato rial o u d e intername nt o ." .
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-A "L 2" I':s tél I.t: i c ntnt C IIl v lgo l' na d a ta de SU8 public a<;<Io .
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-PALÁCIO DO COVERNO DO ESTADO DA PARAÍBA, e m .João PeSSOa , ?7 de nov clllbro de 2008, 120 0 da Proc la ma ç ão da Rt:p úb l ica .
+**Art. 1°** O Art. 3º da Lei n° 6.275, de 09 de maio de 1996, passa a viger com a seguinte redação:
 
-Governador
+"Art. 3" Os portadores de doença alcoólica serão tratados no Complexo Psiquiátrico Juliano Moreira, em regime ambulatorial ou de internamento.".
+
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 denovembro de 2008, 120° da Proclamação da República.
+
+CASSTO CUNHA LIMA Governador

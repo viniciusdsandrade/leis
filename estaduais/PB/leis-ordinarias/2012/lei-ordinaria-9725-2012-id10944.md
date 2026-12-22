@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.725, de 29 de maio de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9.725 ,DE 29 DE HAlO DE 2012 AUTORIA: DEPUTADA OLENKA MARANHÃO
 
 Obriga os Hospitais públicos ou particulares a comunicarem às Delegacias de Polícias mais próximas, sobre os atendimentos de casos de mulheres, crianças e adolescentes vítimas de agressão fisica realizados em seus pronto-socorros.

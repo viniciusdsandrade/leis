@@ -13,22 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.300, de 16 de agosto de 2007
 
-eG, \lsro os devidos fins, que 05t.1
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi publicada no DOE, nesta Data {lA 108 19+ ESTADO DA PARAlsA Gerênci;;, Ú ecullva de. Registro de At: e ASSEMBLÉIA LEGISLATIVA L~!l:s!a~DdaC~.,aCivUdnGovema or ' Casa de Epifácio Pessoa"
+co, para os devidos fins, que esta
+
+LEI foi publicada no DOE, nesta Data 21108 0z
+
+ESTADO DA PARAÍBA Gerência Executiva de Registro de Atos Legislação da Casa Civil do Governador
+
+ASSEMBLÉIA LEGISLATIVA
+
+"Casa de Epitácio Pessoa"
 
 LEI N° 8.300, DE 16 DE AGOSTO DE 2007
 
-Altera o Art. 10 da Lei n° 7.779, de 07 de julho de 2005, que cria a Agência Executiva de Gestão das Águas do Estado da Paraíba - AESA c dá outrn Il l ·ovi dências.
+Altera o Art. 10 da Lei n° 7.779, de 07 de julho de 2005, que cria a Agência Executiva de Gestão das Águas do Estado da Paraíba - AESA e dá outra providências.
 
-o PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAíUA; Faço saber que o Governador do Estado da Paraiba adotou a Medida Provisória nO 73 de 08 de agosto de 2007; que a Assembléia Legislativa aprovou, e eu, ArtllUr Cudha Lima, Presidente da Mesa da Assembléia Legislativa, para os efeitos do disposto no art. 63, § 3° e art. 62, § 7° da Constituição Estadual, com a redação dada pela Emenda Constitucional n° 06/1994, combinado com o § 2° do art. 6° da Resolução n° 982/200<; PROMULGO, a seguinte Lei:
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA;
 
-Art. I" .O caput do Art. 10 da Lei n° 7.779, de 07 de julho de 2007, passa a viger com a seguinte redação:
+Faço saber que o Governador do Estado da Paraíba adotou a Medida Provisória n° 73 de 08 de agosto de 2007; que a Assembléia Legislativa aprovou, e eu, Arthur Cunha Lima, Presidente da Mesa da Assembléia Legislativa, para os efeitos do disposto no art. 63, § 3º e art. 62, § 7º da Constituição Estadual, com a redação dada pela Emenda Constitucional n° 06/1994, combinado com o § 2º do art. 6º da Resolução n° 982/2005 PROMULGO, a seguinte Lei:
 
-"Art. 10. Ficam criados, para provimento em comissão, extraordinariameute, 18 (dezoito) cargos de Técnico de Recursos Hídricos, Simbolos CRH-l, CRH-2 e CRH-3, e 5 (cinco) cargos de Assessor Técnico Especial, Símbolo CCS-2, constantes do Anexo I, que se extinb'llirão com o primeiro provimento dos cargos efetivos do Quadro de Pessoal da AESA ou rio prazo de até 48 (quarenta e oito) meses, a contar da vigência desta Lei, para o fim de prestação dos serviços de assessoramento técnico necessários para ~ implemento das atividades da Autarquia."
+**Art. 1º** •O caput do Art. 10 da Lei n° 7.779, de 07 de julho de 2007, passa a viger com a seguinte redação:
 
-Art. r Esta Lei entra em vigor na data de sua publicação.
+"Art. 10. Ficam criados, para provimento em comissão, extraordinariamente, 18 (dezoito) cargos de Técnico de Recursos Hídricos, Símbolos CRH-1, CRH-2 e CRH-3, e 5 (cinco) cargos de Assessor Técnico Especial, Simbolo CCS-2, constantes do Anexo 1, que se extinguirão com o primeiro provimento dos cargos efetivos do Quadro de Pessoal da AESA ou no prazo de até 48 (quarenta e oito) meses, a contar da vigência desta Lei, para o fim de prestação dos serviços de assessoramento técnico necessários para ~ implemento das atividades da Autarquia."
 
-Paço da Assembléia Legislativa do Estado da Paraíba, "Casa de Epitádo Pessoa", João Pessoa, 16 de gost e 2007 .
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-President
+Paço da Assembléia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa" , João Pessoa, 16 de agosto de 2007.
+
+ARTHUR CÙNHA LIMA
+
+Presidente

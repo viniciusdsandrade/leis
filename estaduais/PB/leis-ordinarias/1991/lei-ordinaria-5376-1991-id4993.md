@@ -13,26 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.376, de 24 de janeiro de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVÊRNO DA PARAÍBA
 
 LEI N.º 5.376 . de 24 de janeiro de 19.n
 
-Reconhece de Utilidade Pública a "Loja Simbólica Aroldo Cruz", e dá outras providênc ias.
+Reconhece de Utilidade Pública a "Loja Simbólica Aroldo Cruz", e dá outras providências.
 
-O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o P o d e r L e g i s 1a ti v o decreta e eu sanc10no a seguinte Lei :
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Po d er Le gis1a ti v o decreta e eu sanc10no a seguinte Lei :
 
-**Art. 10** - Fica reconhecid a de Utilidade Pública a "Loja Simbólica Aroldo Cruz", com sede e fôro na cidade de Campina Grande, neste Estado.
+**Art. 10** - Fica reconhecida de Utilidade Pública a "Loja Simbólica Aroldo Cruz", com sede e fôro na cidade de Campina Grande, neste Estado.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publicaçã o.
+**Art. 20** - Esta Lei entrará em vigor na data de sua publicação.
 
-**Art. 3o** - Revogam-s e as disposiçõ es em contrário .
+**Art. 3o** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pe~ soa, 24 de janeiro de 1991; 1030 da Proclamaç ão da República .
 
-'7 ----------- f 1- v TARC!SIO DE MIRANDA BURITY GOVERNADOR
+'7 f 1-v TARC!SIO DE MIRANDA BURITY GOVERNADOR
 
 Artur Gonçalves Ribeiro Secretário da Justiça
 
 /nvs
 
-HT' lfi:
+HT'lfi:

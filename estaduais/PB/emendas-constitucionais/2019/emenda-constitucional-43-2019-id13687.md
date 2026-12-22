@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 43, de 08 de outubro de 2019
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Qnfftco.\_pam os devidos fins. que est~ DOCUMENTO foi publicado no O O E
 
 ~~t~~ ,9rência Executiva de Registro de Atos rotsl3CAo da Casa Clvll do Governador

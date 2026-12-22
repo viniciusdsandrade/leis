@@ -13,24 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.110, de 02 de dezembro de 1988
 
-.,. ~jj GOVERNO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5.110 , de 02 de dezembro de 19 88
+LEI N.° 5.110 , de 02 de dezembro de 19 88
 
-Reconhece de Utilidade Pública o "CLUBE DA CRIANÇA GLAUCE BURITY", com séde na cidade de João Pessoa - Pb.
+Reconhece de Utilidade Pública o
+
+"CLUBE DA CRIANÇA GLAUCE BURITY", com séde na cidade de João Pessoa - Pb.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ Fica reconhecid o de Utilidade Pública, o "CLUBE DA CRIANÇA GLAUCE BURITY", com sede nesta Capital e dá outras providências.
+**Art. 1º** Fica reconhecido de Utilidade Pública, o "CLUBE DA CRIANÇA GLAUCE BURITY", com sede nesta Capital e dá outras providências.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. JQ - Revogam-s e as disposiçõ es em contrário .
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 02 de dezembro de 1988; lOOQ da Proclamaç ão da República .
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 02 de dezembro de 1988; 1008 da Proclamação da República.
 
-~'~~ (l:)\_\_..\_...\_c ),- TARCfSIO DE MIRANDA BURirY GOVERNADOR
+PARCESTO DE MIRANDA BURITY
 
-Waldyr Lira
+GOVERNADOR
 
-PUBLICADO N"O D. OFICIAL f:'::c: ; '\TA Em 03; \_/\_.td\_\_/ 19\_\_\_\_7] G,\BINEI E 11·,L DO GOVLRNADOR
+Waldyr Lira dos Santos Lima
+
+saton Henriques Secretário Chefe Civil PUBLICADO NO D. OFICIAL
+
+DEST. DATA Em... 03; 122/1078 GABINETE EVIL DO GOVERNADOR

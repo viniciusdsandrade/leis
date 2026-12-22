@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.046, de 05 de julho de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 pUBLlCAOO NO OIÁRIO OFICIAL . NESTA OATA/()(i\_ 6.:. ) 1 EM.,.... Cása ,c Ivil ···d ··G ······ o QV ~rrI ador ESTADO DA PARAÍBA
 
 LEI N° 8. 0 46 ,DE 05 DE JULHO DE 2006

@@ -13,24 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.438, de 07 de novembro de 2003
 
-PUBLICADO DLÍllio OFICIAL NESTA DATA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-ESTADO DA PARAíBA Em, ~J'-11 ~ GAB1NifrEc1vr 00\IE"frufÓÕR
+PUBLICADO DIÁRIO OFICIAL NESTA DATA
 
-LEI N.0 7. 438 • DE 07 DE NOVEMBRO DE 2003
+ESTADO DA PARAÍBA Em, 09/11 103 GABINETE CIVIL DO GOVERNADOR
 
-Concede Título de Cidadão Paraibano ao Ministro Valmir Campeio, e dá outras providências.
+LEI N.° 7.438 • DE 07 DE NOVEMBRO DE 2003
+
+Concede Título de Cidadão Paraibano ao Ministro Valmir Campelo, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 1°** - Rca concedido o ntulo de Cidadão Paraibano ao Ministro Valmir Campeio. pelos relevantes serviços prestados ao Estado da Paraíba.
+**Art. 1º** - Fica concedido o Título de Cidadão Paraibano do Ministro Valmir Campelo, pelos relevantes serviços prestados ao Estado da Paraíba.
 
-**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2°** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 3°** - Revogam-se as disposições em contrório.
+**Art. 3°** - Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO/DAfARAÍllA. em João Pessoa, 07 de novembro de 2003; 114° da Pro~lam,nública.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em joão Pessoa, 07 de novembro de 2003; 114° da Proclamação do República.
 
-'--CÁss1<:te1JNLL Governador
+~CÁSSIO CUNHA tIMA P Governador
+
+LAt

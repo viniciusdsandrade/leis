@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.135, de 27 de maio de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ' : '-- '~"-;:, 1:::' 8 C!,II!'.',:1' ,: " Q'; <l: :', ,': ' ', ; ; ,, ", "" I ( : ":"" ,. . '; ,; , {- ', ;, , ,,' " .' LEIN' 9 . 13 5 , DE 27 DE MAIO DE 2010 AUTORIA: DEPUTADO NIVALDO MANOEL
 
 Estabelece sanções aos estabelecimentos comerciais que vendam as pulseiras coloridas, conhecidas como "Pulseiras do Sexo", a menor de 18 anos e proíbe a utilização pelos alunos nas escolas da rede pública e privada do Estado da Paraíba, conforme especifica.

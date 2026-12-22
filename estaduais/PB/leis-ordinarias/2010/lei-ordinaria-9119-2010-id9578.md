@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.119, de 13 de maio de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 'ê.êr\;1icO, para oS devidos fins, que estC· LEI. foi publicada no DOE, neste Data
 
 l/L~Z!!f}!t ~ id \_ :::erênCi3 Executiva de Registro de Atos,e ~ - d Casa f"ivil do Governado LeqlslaçaO a 'J

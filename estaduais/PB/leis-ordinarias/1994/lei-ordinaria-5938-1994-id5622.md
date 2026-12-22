@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.938, de 15 de junho de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 li GOVERNO DA PARAÍBA
 
 LEI N.º 5.938 , de 15 de junho de 19 94
@@ -29,19 +31,19 @@ Art. lQ - Os vencimentos básicos dos servidores dos quadros Permanente e Suplem
 
 Art. 2Q - Pa ra os fins desta Lei, incorpora-se aos vencimentos básicos iniciais vigentes em dezembro de 1993, de cada cargo do Grupo Ocupacional Controle Externo, a gratificação de ati vidade especial criada pelo artigo 3Q, da Lei 5.824/93, mantida progressão existente e a diferença entre as classes.
 
-Fl . 02
+Fl. 02
 
-A rt. 30 - Os ve nc im go s em co mi ss ão fic am en to s bá si co s do s ca re aj us ta do s no mê s r- co m os va lo re s fix ad de ja ne iro , de ac or do os no An ex o II .
+**Art. 30** - Os vencim go s em co mi ss ão fic am en to s bá si co s do s ca re aj us ta do s no mê s rco m os va lo re s fix ad de ja ne iro , de ac or do os no Anexo II.
 
-Pa rá gr af o ún ic o - No e ma rço a m aj or aç ão s me se s de fe ve re iro se rá de 33 .33 4% e 25 ,00 %, re sp ec tiv am en te .
+**Parágrafo único** - No e ma rço a m aj or aç ão s me se s de fe ve re iro será de 33.334% e 25 ,00%, respectivamen te.
 
-A rt. 40 - O di sp os to ao s pr ov en to s de ap ne st a Le i, es te nd e- os en ta do ria e pe ns õe se no A rt. 35 , SS 30 e s em ob ed iê nc ia ao di sp os to 40 da Co ns tit ui çã o Es ta du al .
+**Art. 40** - O disposto ao s pr ov en to s de ap ne st a Le i, es te nd eosentadoria e pensões e no A rt. 35 , SS 30 e s em ob ed iê nc ia ao di sp os to 40 da Constituição Estadual.
 
-A rt. 50 - As de sp es le i, co rr er ão a co nt as de co rr en te s de st a da s do ta çõ es pr óp a me nt o do Tr ib un al de ria s, co ns ig na da s no or ça - Co nt as pa ra o pr es en te ex er cí ci o fin an ce iro .
+**Art. 50** - As despes le i, co rr er ão a co nt as de co rr en te s de st a da s do ta çõ es pr óp a me nt o do Tr ib un al de ria s, co ns ig na da s no or ça - Contas para o presen te exercício finance iro.
 
-A rt. 60 - Es ta Le i de su a pu bl ic aç ão , en tra em vi go r na da pr od uz in do se us ef ei ta to s a lO de ja ne iro de 19 94 .
+**Art. 60** - Esta Lei de su a pu bl ic aç ão , en tra em vi go r na da pr od uz in do se us ef ei ta tos a lO de janeiro de 1994.
 
-A rt. 70 - Re vo ga m- se tr ár io . as di sp os iç õe s em co n
+**Art. 70** - Revogam-se tr ár io . as di sp os iç õe s em co n
 
 PALÃCIO DO GOVERNO em Jo ão Pe ss oa , 15 DO ESTADO DA PARAÍB de ju nh o de 19 94 ; 10 A, bl ic a. 60 da Pr oc lam aç ão da Re pú -
 
@@ -51,13 +53,13 @@ PALÃCIO DO GOVERNO em Jo ão Pe ss oa , 15 DO ESTADO DA PARAÍB de ju nh o de 1
 
 GRUPO OCUPACIONAL: CO NTROLE EXTERNO
 
-CÓDIGO CLASSE VENCIMENTO BÃSICO CR$ TC -E XT -01 A TC -E XT -02 12 8. 63 8, 00 A 16 0. 79 8, 00
+CÓDIGO CLASSE VENCIMENTO BÃSICO CR$ TC-EXT-01 A TC -E XT -02 12 8. 63 8, 00 A 160.798,00
 
 ## ANEXO II
 
 CARGOS EM COMISSÃO
 
-CÓDIGO VENCIMENTO CR$ TC -C OM -01 -A TC -C OM -01 -B 13 0. 28 2, 00 TC -C OM -01 -C 11 7. 25 4, 00 TC -C OM -02 -A 11 7. 25 4, 00 TC -C OM -02 -B 11 7. 25 4, 00 TC -C OM -03 -A 11 7. 25 4, 00 TC -C OM -03 -B 10 0. 07 1, 00 TC -C OM -03 -D 10 0. 07 1, 00 TC -C OM -03 -F 10 0. 07 1, 00 TC -C OM -03 -E 10 0. 07 1, 00 TC -C OM -03 -G 92 .7 79 ,0 0 TC -C OM -03 -C 92 .7 79 ,0 0 TC -C OM -04 -A 92 .7 79 ,0 0 TC -C OM -04 -B 92 .7 79 ,0 0 TC -C OM -04 -C 92 .7 79 ,0 0 TC -C OM -05 -A 74 .2 23 ,0 0 TC -C OM -05 -B 53 .1 92 ,0 0 TC -C OM -06 -A 53 .1 92 ,0 0 35 .2 80 ,0 0
+CÓDIGO VENCIMENTO CR$ TC-COM-01-A TC -C OM -01 -B 13 0. 28 2, 00 TC -C OM -01 -C 11 7. 25 4, 00 TC -C OM -02 -A 11 7. 25 4, 00 TC -C OM -02 -B 11 7. 25 4, 00 TC -C OM -03 -A 11 7. 25 4, 00 TC -C OM -03 -B 10 0. 07 1, 00 TC -C OM -03 -D 10 0. 07 1, 00 TC -C OM -03 -F 10 0. 07 1, 00 TC -C OM -03 -E 10 0. 07 1, 00 TC -C OM -03 -G 92 .7 79 ,0 0 TC -C OM -03 -C 92 .7 79 ,0 0 TC -C OM -04 -A 92 .7 79 ,0 0 TC -C OM -04 -B 92 .7 79 ,0 0 TC -C OM -04 -C 92 .7 79 ,0 0 TC -C OM -05 -A 74 .2 23 ,0 0 TC -C OM -05 -B 53 .1 92 ,0 0 TC -C OM -06 -A 53 .1 92 ,0 0 35.280,00
 
 - GOVERNO DA PARAÍBA
 
@@ -81,17 +83,17 @@ Art. 4Q - O disposto nesta lei aplica-se aos prov
 
 ~.
 
-Fl.0 2
+Fl.02
 
-tos de inat ivid ade e às pens ões.
+tos de inatividade e às pensões.
 
-Art. SQ - Esta lei entr a em viqo r na data de sua publ icaç ão, retro agin do seus efei tos a lQ de abri l de 1994 .
+Art. SQ - Esta lei entra em viqor na data de sua publicação, retroagindo seus efei tos a lQ de abril de 1994.
 
-Art. 6Q - Revo gam- se as disp osiç ões em con trári o.
+Art. 6Q - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA em João Pess oa, 15 de junh o de 1994 ; 106Q da Proc lama ção da Repú - blic a.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA em João Pessoa, 15 de junho de 1994; 106Q da Proclamação da República.
 
-a- cICE RO DE
+acICERO DE
 
 ## ANEXO I
 
@@ -101,13 +103,13 @@ CÕDIGO VENCIMENTO INICIAL
 
 TC-BAS-01 24,68 TC-BAS-02 27,14 TC-BAS-03 29,85 TC-BAS-04 30,71 TC-INT-01 a 06 38,84 TC-SUP-01 a 04 45,44 TC-AJU-01 45,44
 
-ANE XO II
+## ANEXO II
 
 C A R GO S E F E T I V O S
 
-CÕDIGO VENCIMENTO INICI AL
+CÕDIGO VENCIMENTO INICIAL
 
-TC-EX T-01 138,1 7 TC-EX T-02 172, 71
+TC-EXT-01 138,17 TC-EXT-02 172, 71
 
 A N E X O III
 

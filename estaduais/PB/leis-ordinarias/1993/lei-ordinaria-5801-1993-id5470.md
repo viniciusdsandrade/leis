@@ -13,24 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.801, de 24 de setembro de 1993
 
-- GOVERNO DA P ARA1BA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEIN.º s.001 , de 24 de setembro de 19 93
+LEI N.° 5.801 , de 24 de setembro de 1993
 
-Reconhece de Utilidade Pública o Clube de Mães Santa Terezinha , de Massarand uba, e dá outras pro vidências .
+Reconhece de Utilidade Pública o Clube de Mães Santa Terezinha de Massaranduba, e dá outras pro vidências.
 
-O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lO - Fica reconhecid o de utilidade publica, o Clube de Mães Santa Terezinha , daquele município , neste Estado.
+**Art. 1º** - Fica reconhecido de utilidade publica, Clube de Mães Santa Terezinha, daquele município, neste Estado.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publicaçã o, revogadas as disposiçõ es em contrário .
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 24de setembro de 1993; 1050 da Proclamaç ão da República .
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 24 de setembro de 1993; 105º da Proclamação da República.
+
+GOVERNÁDOR
 
 Carlos Marques Dunga Secretário da Justiça, Cidadania e Meio Ambiente
 
-CAE/vls
+CAE/vIs FALCADO NO D. OFICIAL
 
-IAL 1',. ., . " ~J''.J ... 1V ...,.w.~'\_i\_--',, N O D • OF"IC r"'I'\_r: r •· T\_A D A T A 1 19 \_,!\_ L -. . --' .• .."--.~-
-
-- J. \_\_ \_o\_í.'.\_ \_\_\_\_ \_\_ , HADOa D O c: :.;-.-~.:c E C iv 'l l. (i .\'.'~NE'f
+ESTA DATA 25/ 02 / 1923 CAINETE CIVIL DO COLINADOR

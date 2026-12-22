@@ -13,13 +13,18 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.463, de 08 de janeiro de 2008
 
-Certifico, para os d~os fins, que esta t E i 1oi publicada no D O E,
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-~i- ~o~ Gcrênd;:;, E.xecutí'la de Reg1s.ro de Ato~ ESTADO DA p ARAÍBA " Legi~;lação da Casa Civil do Governado
+Certifico, para os devidos fins, que esta LEl foi publicada no DO E Nesta rata, 09/0112008
 
-LEI Nº 8.463 , DE os DE JANEIRO DE 2008
+|  |  |  |  |  | Vera Lúcia 20 |
+|---|---|---|---|---|---|
+|  |  |  |  |  | Gerência Executiva de Registro de Atos |
+|  |  |  |  |  | e Legisiação da Casa Civil do Governado |
+|  | ESTADO DA PARAÍBA |  |  |  |  |
+| LEI N° 8.463 | , DE | 08 | DE | JANEIRO | DE 2008 |
 
-Concede Título de Cidadão Paraibano ao Presidente do Conselho Regional de Óptica e Optometria do Estado da Paraíba - CROOIPB, Senhor José Acélio de Queiroz, e dá outras providências.
+Concede Título de Cidadão Paraibano ao Presidente do Conselho Regional de Óptica e Optometria do Estado da Paraíba - CROO/PB, Senhor José Acélio de Queiroz, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
@@ -27,8 +32,12 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** Fica concedido o Título de Cidadão Paraibano ao Presidente do Conselho Regional de Óptica e Optometria do Estado da Paraíba - CROO/PB, Senhor José Acélio de Queiroz, pelos inestimáveis serviços prestados à sociedade paraibana.
 
-**Art. 2º** Esta Lei entra em vi gor na data de sua publicação.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 3º** Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, os de janeiro de 2008; 120° da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 08 de janeiro de 2008; 120° da Proclamação da República.
+
+ANTONIO DE PÁDUA LIMA MONTENEGRO
+
+Governador em Exercício

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.912, de 04 de janeiro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLIº AOO NO OIARIO OFICIAL NESTA DATA EM: 5 1.L10t \* Casa Civil do Governador
 
 ESTADO DA PARA.ÍBA

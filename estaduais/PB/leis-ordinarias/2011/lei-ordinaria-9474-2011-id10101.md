@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.474, de 27 de outubro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Cerlillco, para os devidOS fins, Que esla
 
 LEI foi publicada no DOE, ,~L-L,;".ULLLL , r / \_\_\_ JU vº,-\_. GeréfllCi8 ElIiecutlva da Rogiatro de Atos I} Legislação da Casa Civil do Governador

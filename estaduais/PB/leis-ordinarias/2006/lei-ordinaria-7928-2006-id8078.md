@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.928, de 04 de janeiro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUSLICAOO NO DIARIO OFICIAL NESTA nATA
 
 EM:..•.J.2 l j /\_ &.{.. / {) h Casa ~I do Governador

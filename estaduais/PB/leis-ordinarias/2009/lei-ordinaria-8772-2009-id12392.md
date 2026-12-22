@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.772, de 15 de abril de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 8.772 ,DE 15 DE AmUl. DE 2009
 
 Institui a Semana Estadual da Saúde do Homem c dá outras providências.

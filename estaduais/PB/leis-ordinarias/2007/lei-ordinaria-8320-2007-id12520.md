@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.320, de 03 de setembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 8.320 ,DE 03 DE SETEMBRO DE 1007
 
 Institui o Sistema Estadual de Habitação de Interesse Social - SEIDS e o Conselho Estadual de HabitaçAo de Interesse Social, cria o Fundo Estadual de HabitaçAo e Regularizaçlo Fundiária de Interesse Social - FEIlREF e dá outras providências.

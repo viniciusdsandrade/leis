@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.697, de 26 de novembro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 .•i.. CertHic i> , para os devidos fim;, que esm
 
 L~~~ f .oi pub!icada no DOE, nesta Data ct:::s....~l. '::1 L~~~ ..-.. . -.. Z12.~. ,- ' - r "· ~·-~.,.~u.t0w...\_\_. .\_H'Uo\~·-..1 C erênc1f1 Í::(~1 :;.•t?ve tfo ~!, •.-,j~\"''i .i··' '\to•' e ESTADO DA p ARAÍBA Legi~laçao da Casa CivH·;ü'(i~v~~:~g~r ASSEMBLÉIA LEGISLATIVA "Casa de Epitácio Pessoa"

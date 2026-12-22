@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.061, de 05 de julho de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICAOO NO OIAqiQ Of\C\Al 6\_ NESlA OAlA a. . -- . /). ' . .1-. . ..~ .
 
 LEI No a .061 \* ESTADO DA PARAÍBA

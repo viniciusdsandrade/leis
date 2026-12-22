@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 157, de 17 de fevereiro de 2020
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 velIIIU , ~ li (J!I aev/O(l5 nas que ek
 
 LEI Cet.lPLWENTAR 1oi1W~ieida rlI\ 00E,Nesta Da~a 18 I ro, I «DiZ) r-

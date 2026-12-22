@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.539, de 30 de novembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, q\;~..~2!f.\
 
 LEI foi pubiicfJda no L. ...)t.::~. "":]"'f " .11 Ne"a( Da~ ·Q-I"t7-L,~"J::"",;; Iq I. --,:-:t.::':'/-.::& ;(".0-.!id.I4.0---",.-,eL..- Gerência EXOC\JtjYd d::: f-,',IO'l)'I::.tro Q(l Atos e Legislação da Casa Ci','1I do Govornador

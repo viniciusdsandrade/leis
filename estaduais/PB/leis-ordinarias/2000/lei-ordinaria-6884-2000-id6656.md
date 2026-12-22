@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.884, de 04 de maio de 2000
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \* ESTADO DA PABAÍBA
 
 LEI N. 0 6. 884 , DE <Y4 DE MAIO DE 2000

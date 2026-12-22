@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.032, de 19 de junho de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO OIARIO OACIAL NESTA DATA EM:\_tl...é2\_1 ..tJ.. ~/ \_czfz Cas a Civil do Gov ern ado r
 
 ESTADO DA PARAÍBA

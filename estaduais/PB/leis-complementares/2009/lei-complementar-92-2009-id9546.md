@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 92, de 11 de dezembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N°. 92 DE 11 ~~~t.~~b'a dfllil9iJOO1kA'os e AUTORIA: DEPUTADOAGUlNALDO RIBEIRO 9 ÇiJê a .saCTvlldoGovernaQcr
 
 Institui a Região Metropolitana de Campina Grande e dá outras providências.

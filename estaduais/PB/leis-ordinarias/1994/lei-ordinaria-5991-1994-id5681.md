@@ -13,24 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.991, de 06 de dezembro de 1994
 
-- GOVERNO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.991 , de 06 de dezembro de 19 94
+LEI N.° 5.991 | , de 06 de dezembro de 19 94
 
-Denomina de Demóstene s Cunha Lima, o Estádio de Futebol da cidade de Araruna-PB.
+Denomina de Demóstenes Cunha Lima, o Estádio de Futebol da cidade de Araruna-PB.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica denominad o de Demóstene s Cunha Lima, o Estádio de Futebol da cidade de Araruna-PB .
+**Art. 1º** - Fica denominado de Demóstenes Cunha Lima, • Estádio de Futebol da cidade de Araruna-PB.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicaçã o.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. JQ - Revogam-s e as disposiçõ es em contrário .
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 06 de dezembro de 1994; 106Q da Proclamaç ão da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de dezembro de 1994; 1068 da Proclamação da República.
 
-.Q\_--<.- CICERO DE
+lin CICERO DE LUCENA COVERADOR SO
 
-CAE/nvs
+CAE / nvs PUBLICADO NO D. OFICIAL
 
-DE ST A DA Th .. 04- ,\_\_\_ l~ ' l'
+DESTA DATA =07 12:8 MINETE CIVIL DO GUVERNADOR ineresa.

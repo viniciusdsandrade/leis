@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.276, de 17 de dezembro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 w
 
 LEI N° 9.276 fi ,DE 17 DEdez emb ro DE 2010 AUTORIA: DEPUTADA IRAÊ LUCENA

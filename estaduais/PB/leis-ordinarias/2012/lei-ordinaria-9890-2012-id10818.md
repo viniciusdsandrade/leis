@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.890, de 27 de setembro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAíBA
 
 LEI N" 9.890 ,DE ~'l DE SE'l'EMHFlO DE 2012 ,Â UTORIA: DEPUTADO TIÃO GOMES
@@ -23,10 +25,10 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
 
-**Art. 10** Fi.ca denominada ele Rodovia Estad u ~lI Pecuarista Ourval da Costa Lira, a es trada PB·I 07. n() trecho qu e interli ga os Municípios de Cas screngue à Solânea , neste Estado.
+**Art. 10** Fi.ca denominada ele Rodovia Estad u ~lI Pecuarista Ourval da Costa Lira, a estrada PB·I 07. n() trecho que interliga os Municípios de Casscrengue à Solânea, neste Estado.
 
 **Art. 2°** Esta Le i entra em V1gor na data dc sua publicação.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. cm João Pessoa, 27 de setembro . ele 2012: 12'1° e1n
 
-Proclamação da\~Übli'\ ( (J /1 ! U2~ .• -=id"--../ RICARDO VIEIRA COUTINHO Governador
+Proclamação da\~Übli'\ ( (J /1 !U2~ .•-=id"--../ RICARDO VIEIRA COUTINHO Governador

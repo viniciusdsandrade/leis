@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 206, de 21 de fevereiro de 2025
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins .' queesta ~ LEI COMPLEMENTAR foi publicada no ~ DOE. Nesta Data~~/~ ESTADO DA PARAÍBA - ~O\ . ~~ Gerencia Executiva de Registro de Atos e o., ~ A Leaislacão da Casa Civil do Governadw
 
 LEI COMPLEMENTAR Nº o<JVP DE ~/ I DE FEVEREIRO DE 2025. AUTORIA: PODER EXECUTIVO

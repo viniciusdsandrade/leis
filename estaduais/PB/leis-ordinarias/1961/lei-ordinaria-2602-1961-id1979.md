@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.602, de 01 de dezembro de 1961
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVeRNO DA PARAlsA
 
 LEI N.2.602 de lQ de Dazambro de 19 61
@@ -21,33 +23,31 @@ Cria o r;'~unicí" ) io d8 A.r:J.ra e dá ou tr: .s l) rovid~nc i ~'!s :
 
 o Governador do Estado da Parafba:
 
-Art. lQ - ~ criad o o I.';unicípio d e Ar a ra, com séde n a atual vila do i;!.:smo nome, (lue f i e::.:. el eve.da h c r·. te30r i a de Ciô.adea
+Art. lQ - ~ criado o I.';unicípio de Arara, com séde n a atual vila do i;!.:smo nome, (lue f i e::.:. el eve.da h c r· .te30ri a de Ciô.adea
 
-:E\lrál,;rafo único - O l.itu'Jicíiüo de Al.'ara , constitui do em suo "total i d adié p310 t " r l' i tório (lo ',>1"1 ';;1:; 0 distr i "to , tem os seus li i:iit" s fi. :udos no a tunl L" i de Diviu;;'o Adrdnistrat ivn e Ju
+:E\lrál,;rafo único - O l.itu'Jicíiüo de Al.'ara , constitui do em suo "total i dadié p310 t "r l'i tório (lo ',>1"1';;1:;0 distri "to , tem os seus lii:iit" s fi.:udos no a tunl L" i de Diviu;;'o Adrdnistrativn e Ju
 
-dici~ri ~ do ~ s t ado .
+dici~ri~ do ~s tado .
 
-**Art. 22** - As elei'Jõ'3F) parD, PreL:: i "o, Vice-Pr~fei to e
+**Art. 22** - As elei'Jõ'3F) parD , PreL::i "o, Vice-Pr~feito e
 
-Ver ',~ G.tlor , ; s l' ;" ü iz a r-:õe-ão e m <'''-<ta c ser f i xada p'llo Tribunal Re-
+Ver',~G.tlor ,;s l';" ü izar-:õe-ão em <'''-<ta c ser f i xada p'llo Tribunal Re-
 
-g i onrü ;;:1 eitor,,Ü, obGervado o dispos to n o a rti ;;o 17 da Lei n2. 321, de C d~ j une i ro de 1949.
+g i onrü ;;:1 eitor,,Ü, obGervado o dispos to no arti;;o 17 da Lei n2. 321, de C d~ j unei ro de 1949.
 
 P~ll'á(;r~f'o único - Jer~ tl," s,-,t" (7) o nÚlilero de b5~
 
 dor,cs do r;uni c í l,io .
 
-Ar"0. 3 2 - Fico. e::tinto o Sub-Co mi 8s ariado ~ícia
+Ar"0. 32 - Fico. e::tinto o Sub-Comi 8sariado ~ícia
 
-do ~ t-v,'-ü dú,'tr'i 1;0 de Ara:ca, que passará a const i tuir.II.'mmissa-
+do ~ t-v,'-ü dú,'tr'i 1;0 de Ara:ca, que passará a consti tuir.II.'mmissa-
 
-ri a do ·:;o m os :clJspecti vos sU:91L~ ntcs, na forma da leill'• •iJreo eC:l v i
+riado ·:;om os :clJspectivos sU:91L~ntcs, na forma da leill '••iJreo eC:l vi
 
-b oro .t\.r"t. 4Q - Fica p iJr ·~.::ncendo ao 1iunica8n.~b Ca rt6rio
+boro .t\.r"t. 4Q - Fica p iJr ·~.::ncendo ao 1iunica8n.~b Ca rt6rio r': f\~) D. O. •.J ,,;.·t d~
 
-r': f\~) D. O. •. J ,,;. ·t d~
-
-; m.. E!.. I ...fi... ,' '''.9./
+; m..E!..I...fi... ,' '''.9./
 
 GOV!RNO DA PARAIIA
 
@@ -57,4 +57,4 @@ pública . / / -- ---
 
 .1
 
---------------------~~pp
+~~pp

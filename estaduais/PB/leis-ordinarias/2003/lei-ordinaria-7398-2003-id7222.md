@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.398, de 17 de setembro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO DIÁRIO OFICIA 1 NES'rA OATA.
 
 ~m \_,jl2/ ..•'i ...Ll7f!:! '3A,RtNE ! f: :-1·,::J <">"' r:J-11/Ff-lN•\:\_'\');~-

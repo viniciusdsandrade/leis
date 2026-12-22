@@ -13,88 +13,60 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.614, de 11 de dezembro de 1961
 
-·,· iI. , ,.' .
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-GOvltRNO DA PARAIBA
+LEI N. 2.614 de 11 de dezembro de 1961
 
-LP N. 2 .614 d, 11 de dezembro d. 19 61
+Cria o município de Dentro e cápto de ta outras
 
-Cria o municipio de La goa de Dentro c dá outraã providências.
+providências.
 
-o Govern ad or do Estado da Para(ba:
+O Governador do Estado da Paraíba:
 
-Faço saber que o Poder Legi s lativo decreta e eu sanei o
+Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-no a seguinte Lei:
+**Art. 1º** - Fica criado o município de lagoa de Dentro, des membrado do município de Calçara, com séde na atual vila do mesmo nome, que fica elevada à categoria de cidade.
 
-**Art. 19** - Fica criado o mun icipio de Lagoa de Dentro.de~ membrado do municipio de Caiçara, c om séde na atua l vila do mes-
+**Art. 2º** - O município de lagoa de Dentro será constitui do pelo território do atual distrito, criado pela lel ne 1.990, de 4 de fevereiro de 1959, e pequena faixa do distrito séde, de acôrdp com os seguintes limites:
 
-mo no:p1e, 'l.u e fi c a elevada à ca tegoria de cidade.
+a) - AO NORTE, com o distrito séde, partindo de propri. dade (lalifórnia, pela estrada que passa na porteira de bater, na limites da propriedade Tatú, pertencente a Pedro Madruga, cor a propriedade Califórnia, até Pé de Serra, antiga residência a e Manoe} Jooa; daí, segue em linha reta à estrada de São Miguel a Gravatá, saindo em frente à residência de Prudente Fernandes, se guindo pela dita estrada até Lagêdo, residência de Antônio BasI 1io; dai segue em linha reta a Gravatá, até a regidêncta de João Pedro, que fica pertencendo a Lagoa de Dentro, seguindo, ainda, em 1in/ha reta até o Rio Pitomba, onde limita-se com o distrito de Jacaral, munioípio de Mamanguape.
 
-Art. 2Q - O munic i pio de Lagoa de Dentro será constitui d o peJl o territÓrio do atual dis tr ito, criad o pe la Lei n Q 1.990 , de 4 1e fevereiro de 1959, e pequena feixa do dis t rit o séde , de acô r d,) com os segui ntes limites:
+PERCACO NO
 
-a) - AO NORTE, c om o distrito séde, partin d o da pro pri.
-
-dade ()alifórnia, pela es trada que pasea n a porteira de b ater,lV B limi t,IS da propriedede Tatú, pertence nte a P edr o Madruga , COIr a proprjledade Cali fórnia , até pé de Serra , antiga residência d e
-
-Manoe). Jooa; dai, segus em linha reta à estrada de são Mi8uel a
-
-Gravatá, s ain d o em fr ente à res idên c i a de Prudent e Fernanles, se
-
-guindo pela dita estrada até Lag êdo, residência de Antônlo Ba s i lio I ótai segue em linha r eta a Gravatá, até a residênc j.a de J oão
-
-Pedro, que fica pertencendo a Lagoa de Dentro , seguindo , ainda, em linJha reta até o Rio Pi tílmba, onde limita-se com o distrito <e
-
-Jacaralú, lBunioipi o de lIIamanguape .
-
-rL'I 'l ;"·" . I: . ! \r. O .~ ." \_\_ , : . i: . ".! I '.,. " "'. \ L. , ', ; :~ 1 I •
-
-:';'/3. l ",/J.,, ' ;'.'\ ..6./ ; I . ~
-
-,-.....'... fQ1,. . ,~ ~~. ~ . ~' L-'~\_.) A I .. C
+13341L 2/3! /2: 1061 Rep- por incorrecão um : 22- 12-61)
 
 - 2 -
 
-GOVERNO DA PARA(BA
+GOVERNO DA PARAÍBA
 
-b) - AO NASCENTE, com o municipio de Mamanguape, atá Es tacada, obedecendo a linha divis 6ria in ter-mun i~ipal, nos termos da atual Lei de Divisa0 Administrativa do Estado.
+b) - AO NASCENTE, com o município de Mamanguape, até Es tacada, obedecendo a linha divisória inter-municipal, nos termos da atual Lei de Divisão Administrativa do Estado.
 
-c) - AO SUL, c om o municipio de Serra da Raiz, partindo de Estscada, até Lagoa da Mata, em Eloi Severino, obedecendo os li.llites atuais .
+c) - AO SUL, com o município de Serra da Raiz, partindo de Estacada, até Lagoa da Mata, em Elo1 Severino, obedecendo os limites atuais.
 
-d) - AO POEN'rE, ainds com o municipio de Serrs da Raiz, ai é a propriadade Califórnia e encontrar a astrada de Caiçara a Dl ~s Estradas, observando-se igualm ente os limites atuais.
+d) - 10 POENTE, ainda com o município de Serra da Raiz, até a propriedade Califórnia e encontrar a estrada de Caiçara a Dias Estradas, observando-ge igualmente os limites atuais.
 
-Art. 3~ - Enquanto não se verificsram as elai çõe s pa ra
+**Art. 3º** - Enquanto não se verificarem as eleições para P.efeito, Vice-Prefeito e Vereadores, o Poder Executivo do novo Município será exercido por um Prefeito nomeado pelo Governador do Estado, o qual, além das atribuições previstas em Lei, elabor:é o orçamento e expedirá Decretos-Leis "ad-referendum", da Câ mare Municipal.
 
-P , ~feito, Vice-Pre feito e Vereadores, o Poder Executivo do novo tün icipio será exercido por um Prefeito nomeado pelo Governad o r
+**Art. 4º** - As eleições para Prefeito, Vice-Prefeito e Ve re ores, realizar-se-ão em data designada pelo Tribunal Regio - nel Eleitoral, de acôrdo com a legislação em vigor.
 
-do Es ta d o , o q u al, além das atribuições prev i st as em Lei, elabo- r~ ~á o orçamento e expedirá Decretos-Leis uad-refer endum ", da Câ ma: '!!. Municipal .
+**Parágrafo único** - Será de sete (7) o número de Vereadores à Câmara Municipal do município ora criado.
 
-**Art. 4** Q - As eleições pa rs Prefeito, Vice-Prefeito e Ve
+**Art. 5º** - O município de Lagoa de Dentro passa a perten cer à comarca de Caiçara.
 
-re ~rea, realizar-se-ão em data designada pelo Tribunal Regio -
+**Parágrafo único** - Fica criado, no município de Lagoa de Dentro, um Cartório do Registro Civil das Pessoas Naturais.
 
-nel Eleitora l, de ac ôrdo com a leg is lação em vigor.
-
-**Parágrafo único** - Será de sete (7) o número de Vereado-
-
-res à Câmara Municipal do munici pio ora criad o . Art. 5~ - O município de Lagoa de Dentro passa a perte~
-
-c er à comarca de Caiçara.
-
-**Parágrafo único** - Fica criado, no município de Lagoa de
-
-Dentr o , um Cart6rio do Registro Civil das Pessoas Naturais .
-
-**Art. 6** Q - Fica extinto o Sub-Comissariado de Polícia do antigo distrito de Lagoa de Dentro e criado o Comissariado de Po lioia do municipio de Lagoa de Dentro, com os r espe ctivos s uple ~
-
-tas, na forma da Lei vigente.
+**Art. 6º** - Fica extinto o Sub-Comissariado de Polícia do antigo distrito de Lagoa de Dentro e criado o Comissariado de Po líola do município de Lagoa de Dentro, com os respectivos suplen tes, na forma da le1 vigente.
 
 - 3 -
 
-GOvtRNO DA PARAIBA
+311193
 
-**Art. 7** Q - Para ocorrer às deepeeas com a execução da uresente Lei, :fica o Poder Executivo autori",ado a abrir o cré - - dito especial até a i.Jnportância de Cr$ 200 . 000 , 0 0 (duzen t o s mil cruzeiros).
+GOVERNO DA PARAÍBA
 
-Art. 8Q - Esta Lei entrará em vigo r no dia 20 de De zembro de 1961, quando te r á lugar a i nsta l ação do Munic i p io , do Cart6rio e do Comissa r iado de Lagoa de Dentr o , revoga das as dis pos i ções em contrário.
+**Art. 7º** - Para ocorrer às despesas com a execução da presente Lei, fica • Poder Executivo autorizado a abrir o cré dito especial até a importância de Cr$ 200.000,00 (duzent o s m1l cruzeiros).
 
-Palácio do Govêrno João Pessoa , 11 de dezembro de 72P amação da República.
+**Art. 8º** - Esta lei entrará em vigor no dia 20 de De zembro de 1961, quando terá lugar a instalação do Município , do Cartório e do Comissariado de Lagoa de Dentro, revoga da s as disposições em contrário.
+
+Palácio do Govêrno do Batedo da Paraiba, em João Pessoa, 11 de dezembro de 1961; 728 de Proclamação da República.
+
+pope.

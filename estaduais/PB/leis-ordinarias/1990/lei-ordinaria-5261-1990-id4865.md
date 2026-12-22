@@ -13,28 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.261, de 16 de abril de 1990
 
-)~
-
-, . GOVÊRNO DA PARA1BA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
 LEI N.º 5.261 , de 16 de abril de 1990
 
-Reconhece de Utilidade Pública a Associaçã o Comunitár ia do Alto da Boa Vista-Bay eux-Pb.
+Reconhece de Utilidade Pública a Associação Comunitária do Alto da Boa Vista-Bayeux-Pb.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 19** - Fica reconhecid a de utilidade pública a Associação Comunitár ia do Alto da Boa Vista - Bayeux - Pb.
+**Art. 1º** - Fica reconhecida de utilidade pública a Associação Comunitária do Alto da Boa Vista - Bayeux - Pb.
 
-**Art. 29** - Revogam-s e as disposiçõ es em contrário .
+**Art. 2º** - Revogam-se as disposições em contrário.
 
-**Art. 39** - Esta Lei entrará em vigor a partir da data de sua publicaçã o.
+**Art. 3º** - Esta Lei entrará em vigor a partir da data sua publicação.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAfBA, em João Pessoa, 16 de abril de 1990; 1029 da Proclamaç ão da República .
+|  |  | PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, |
+|---|---|---|
+| 16 | de abril | de 1990; 1028 da Proclamação da República. |
 
-,.,-- l ~~ f!J---"~,-- TARCfSIO DE MIRANDA BURITY GOVERNADOR
+TARCÍSIO DE MIRANDA BURITI GOVERNADOR
 
 Artur Gonçalves Ribeiro Secretário da Justiça
 
-/nvs
+/nvs PUBLICADO NO D. OFICIAL
 
-PlBl.IC.'l.DO T· ') '), OF IC IAL I; :.-\_;-:',.-\\_ A)/1.i'1.\ • J 'I ! . . ~---1 19\_\_~\_ ea .JI NE Ti'.
+SIA DATA Be 18! 04/199 CASINET: :
+
+• LO GOVERNAPOR

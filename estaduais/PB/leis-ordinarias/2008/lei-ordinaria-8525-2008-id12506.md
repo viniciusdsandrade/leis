@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.525, de 07 de maio de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 C'~"Hico, parti Os devidos fins, que es1a LU foi publicada no OE, nesta Data -- Gerência Executiva de Registro de Atos o Leglslaçêo da Casa CMI do Governador ESTADO DA PARAÍBA
 
 LEI N° 8 . 525 ,DE 07 DE MAIO DE 2008

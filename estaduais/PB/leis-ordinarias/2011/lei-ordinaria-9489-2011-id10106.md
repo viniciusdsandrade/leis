@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.489, de 27 de outubro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Carlil,co, para os devidos fins, que esta
 
 LEI foi publicada no DOE, -~ (1 ' Ne.ta Data,:;!=..",.j..~.U.LLL.L I <u7"- r. \_\_ ~.\_.\_~~ \_:1.k1.P\ . . ." ,"4... Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador ESTADO DA PARAIBA

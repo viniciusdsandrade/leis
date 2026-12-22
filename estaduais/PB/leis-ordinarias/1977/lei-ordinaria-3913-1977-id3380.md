@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.913, de 08 de setembro de 1977
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 DIÁRIO OFiC'TAL- Domingo, 9 de outubro de 1977
 
 LEl N' 3.9'13 OE 08 DE ~~l'E~T.Ir.""''m"r' - - Crio o Oh ~t· ito da .taqueirinhoa " d.5 oub"ti& pf'W1dinciae .

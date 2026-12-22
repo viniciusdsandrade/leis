@@ -13,24 +13,22 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.620, de 06 de julho de 1992
 
-GOV ÊRN O DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.62 0 , de 06 de julh o de 19 92
+LEI N.° 5.620 , de 06 de julho de 1992
 
-Reco nhec e de Util idad e Púb lica a Asso - ciaç ão Bra sile ira das Mulh eres de Car- reir a Jurí dica - Com issão da Para íba.
+Reconhece de Utilidade Pública a Associação Brasileira das Mulheres de Carreira Jurídica - Comissão da Paraíba.
 
-O GOV ERN ADO R DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reco nhec ida de Util idad e Púb lica a As- soci ação Bra sile ira das Mulh eres de Carr eira Jurí dica - Com issão da Para íba, com sede nest a Cap ital.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Associação Brasileira das Mulheres de Carreira Jurídica - Comissão Paraíba, con sede nesta Capital.
 
-**Art. 20** - Esta Lei entr a em vigo r na data de sua public ação .
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** - Revo gam- se as disp osiç ões em con trár io.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 06 de julh o de 1992 ; 1040 da Proc lama ção da Rep úbli ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 06 de julho de 1992; 1048 da Proclamação da República.
 
-Inal do Roch a Leit ão Secr etár io da Just iça, Cida dani a e Meio Amb iente
+Inaldo Rocha Leitão Secretário da Justiça, Cidadania e Meio Ambiente
 
-CAE /nvs
-
--I C :\ ! O ~·O D. OFICI AL DFS:T,\ DATA .\_\_§\_\_.{.,' \_ tJ-/' I I , \_ ~TE Civ lL DO G01V .Q)llJúJQl..l
+CAE/nvs RELICA O NO D. OFICIAL DESTA DATA E 07: 07/1992 MAINETE CIVIL DO GOVERTADOR

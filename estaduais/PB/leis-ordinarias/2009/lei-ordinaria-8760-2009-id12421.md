@@ -13,20 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.760, de 15 de abril de 2009
 
-Certi::i. '~':-'-; r'~ !~J'l~dc:. ~·i~~r.'., q::S ~~:!:)lt;1 I FI f. " ~' .: '.,-: 1:::0 ~>:J=, r"iGsta D,:;ta
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-1l2..e . f2Jl, ..Q3 íi:\* • Y.\_.JP-=d. -\_. \_\_.\_-\_..\_-\_., (j.~I'~; ;;.,: Li"q!~.;i}~' ' •. , ,'H" !-.;::7-,>i::~:-,:.~·~ .':":--::St.;; ,,: ''::: '.. i. (h,i: !j:) G.).",emer!c·r
+Certifico, para os devidos fins, que esta
+
+LEI fol prbicaria no DOE, nesta Data 10/ 041 09
+
+Gerência ilus Diva de Registro de Atos e Legislaçao de Case Civil do Geverneder
 
 ESTADO DA PARAIBA
 
-LEI N° 8 , 760 DE 1 5 DE AIJRIL DE 2009.
+LEI N° 8.760 DE 15 DE ABRIL DE 2009.
 
-Concede o Título de Cidadão Paraibano ao Senhor Marco Antônio Vicsti.
+Concede o Título de Cidadão Paraibano a0 Senhor Marco Antônio Viesti.
 
-o GOVERN ADOR DO I~STADO IlA l'ARAíBA: paço saber que o Poder Legislativo dec reta e eu sanciono a seguin te Lei :
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-**Art. 10** Fica concedido o Título de Cidadão Paraibano ao Senhor Marco Antônio Viesti, pelos inesti máve is serviços prestados à sociedade paraibana.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 20** Esta Lei entm em vigor na data de sua publicação.
+**Art. 1°** Fica concedido o Título de Cidadão
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 1 5 de abril de 2009.; 121 0 da Proclamação da Repúbl ica.
+Paraibano ao Senhor Marco Antônio Viesti, pelos inestimáveis serviços prestados à sociedade paraibana.
+
+**Art. 2°** Esta Lei entra em vigor na data de sua
+
+publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 15 de abril de 2009.; 121° da Proclamação da República.
+
+Governador

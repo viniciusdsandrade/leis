@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.506, de 24 de julho de 1997
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 t'••.uo&do ,-..! . ~·~.;.,, 1 ~f~-;
 
 DIEST A DA 1 1 . -~ ... ~\_/ - .Q:L\_\_ e; l

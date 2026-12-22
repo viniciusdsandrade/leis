@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.197, de 17 de dezembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PuDllcado Oi6rio Oficial DESTA DATA Em. ft-, ~~,o~ GABINETE CML DO GOVERtoiADOR
 
 • ESTADO DA PARAÍBA

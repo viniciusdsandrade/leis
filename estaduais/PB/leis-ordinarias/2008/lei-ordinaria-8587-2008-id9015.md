@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.587, de 18 de junho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certificn, para os devJcJq~, · · - .....;:8
 
 LEI io1 pub!JC:'!Ga JF} DC..:.. n<:;!.>~G iJDt"' b~J...O.~- ~ - I' ~ rO'\. <rx ~ ·-...:~-...---- \_,..\_ Get ência Execulv'-a ,,I:) Ro~.JJS! •· ''I' · "

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.981, de 10 de abril de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIAqlO OFlCIAL NESTA DATA
 
 04. . ,; .06.-- .1...A...../ .... EM:.. Casa Civil do Gov ern ador

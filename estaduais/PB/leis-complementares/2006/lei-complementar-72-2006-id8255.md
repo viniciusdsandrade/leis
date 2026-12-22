@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 72, de 05 de julho de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIARIO OFICIAL NESTA DATA . ../ . . .Q±. Çb\_\_ EM: ......9.~ .1 \_\_\_\_\_ Cas8';0ivil do Governador
 
 LEI COMPLEMENTAR Nº 12 ' DE 05 DE JULHO DE 2006

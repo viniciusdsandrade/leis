@@ -13,34 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.307, de 14 de setembro de 1990
 
-GOVÊR NO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5. 307 , de 14 de setemb ro de 193 O
+LEI N.° 5.307 , de 14 de setembro de 1990
 
-Fixa o valor do soldo do Corone l, sim bolo PM-14, e dá outras provid ências .
+Fixa o valor do soldo do Coronel, sím bolo PM-14, e dá outras providências.
 
-O GOVER NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a segu111te I ei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-Art. lQ - O valor do soldo do Corone l, símbolo PM-14, ativo e inativo , é fixado em Cr$ 30.370 ,00 (trinta mil, trezen tos e setenta cruzeir os) a partir de lQ de agosto de 1990,e em Cr$ 47.840 ,00 (quaren ta e sete mil, oitoce ntos e quaren ta cruzei ros), a partir de lQ de setemb ro de 1990, obedec idos para os demais postos e gradua ções os Índice s da Tabela de Escalon amento Vertic al da Lei nQ 4.975, de 17 de outubro de 1987, bem como o dispos to no Parágr afo Onico do art. 112,da
+**Art. 1º** - O valor do soldo do Coronel, símbolo PM-14, ativo e inativo, é fixado em Cr$ 30.370,00 (trinta mil, trezentos e setenta cruzeiros) a partir de 18 de agosto de 1990,e em Cr$ 47.840,00 (quarenta e sete mil, oitocentos e quarenta cruzeiros), a partir de 1º de setembro de 1990, obedecidos para os demais postos e graduações os índices da Tabela de Escalonamento Vertical da Lei nº 4.975, de 17 de outubro de 1987, bem como o disposto no Parágrafo Único do art. 112, da Lei nº 4.410, de 12 de agosto de 1982.
 
-Lei nQ 4.410, de 12 de agosto de 1982.
+**Art. 2º** - 0 adicional por tempo de serviço será pago, a partir de 1º de agosto de 1990, na forma prevista nos artigos 19 20, da Lei ne 4.410, de 12 de agosto de 1982.
 
-Art. 2Q - O adicio nal por tempo de serviço será pago, a partir de lQ de agosto de 1990, na forma previs ta nos artigo s 19 e 20, da Lei nQ 4.410, de 12 de agosto de 1982.
+**Art. 3º** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Esta Lei entra em vigor na data de sua publicação.
+**Art. 4º** - Revogam-se as disposições em contrário.
 
-Art. 4Q - Revoga m-se as dispos ições em contrá rio.
+/nvs MALICADO NO D. OFICIAL
 
-I> -
+DESTA DATA Era 15/ 09/1990 CABINETE CIVIL DO GOVERNADOR
 
-/nvs
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em
 
-. OFICIAL JIUILICA.00 N O D DESTA DATA r. .\_ \_ jj ,1\_\_\_\_ r2!1\_1 i9 !iOR Q . GOVERNAD C. llI N ET E CIViL DO
+João Pessoa, 14 de setembro de 1990; 1028 da Proclamação da República.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em Joã o Pe sso a, 14 de set em bro de 199 0; 102 0 da Pro cla ma - ção da Re pú bli ca.
+TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
-r1~ LJ..\_;-1 u TARCISIO DE MIRANDA BURITY GOVERNADOR
+Levy Leite Secretário das Finanças
 
-Lev y Le ite Se cre tár io das Fin anç as
-
-Jov ani Pau lo Ne to Se cre tár io da Ad mi nis tra ção
+Jovani Paulo Neto Secretário da Administração

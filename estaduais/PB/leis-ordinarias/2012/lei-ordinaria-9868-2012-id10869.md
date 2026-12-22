@@ -13,28 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.868, de 03 de agosto de 2012
 
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
-LEI foi publicada no DOE, Nu.laDalO. o/l i os' .JY.O(c'l. ~ ~' .\ ' , ~. ~ / ~I' O\ M\ " .CI c' ,,),. \_ a Gerênc Executiva d. RegIstro de .Q,(CJ .• e Leglolaçêo da Coas Civil do Governador
+LEI foi publicada no DOE, Nesta Dara, 04 1 08 \_1.2012
 
-ESTADO DA PARAlsA
+Gerênca Executiva de Registro de Alo: E Legislação da Casa Civil do Governador
 
-LEI N° 9.868 , DE 03 DE AGOSTO DE 2012 AUTORIA: DEPUTADO RANIERY PAULINO
+ESTADO DA PARAÍBA
 
-Reconhece de Utilidade Pública a Associação Comunitária Nossa Senhora da Paz, localizada 110 município dc Jtapororoca, neste Estado.
+LEI N° 9.868 , DE 03 DE AGOSTO DE 2012
+
+AUTORIA: DEPUTADO RANIERY PAULINO
+
+Reconhece de Utilidade Pública a Associação Comunitária Nossa Senhora da Paz, localizada no município de Itapororoca, neste Estado.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber qne o Poder Legislativo decreta e eu sanciono 11 seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu
 
-**Art. 10** Fica reconhecida de Utilidade Pública a Associação Comunitária Nossa Senhora da Paz, locali zada no município de ltapororoca, neste Estado.
+sanciono a seguinte Lei:
 
-Art. 2" Esta Lei entra em vigor na data de sua publicação.
+**Art. 1°** Fica reconhecida de Utilidade Pública a
 
-) (' PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 03 de agosto , de 2012; 124 0 da
+Associação Comunitária Nossa Senhora da Paz, localizada no município de Itapororoca, neste Estado.
 
-Proclamação da Rrr~ ,
+**Art. 2°** Esta Lei entra em vigor na data de sua
 
-/, ~ (\" (L? R[~ETRA cOuTI N'-....--O-------
+publicação.
 
-GovcrDlldor
+PALÁCIO DO GOVERNO DO ESTADO DA
+
+PARAÍBA, em João Pessoa, 03 de agosto , de 2012; 124° da Proclamação da República.
+
+Icar
+
+RICARDO VIEIRA COUTINHO
+
+Governador

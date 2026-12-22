@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.747, de 27 de maio de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NU DIARlíl OFJClfl! VESTAílATA
 
 -- <1() EM. 1k<.::J • Úí 1rr.c ·~ ~ GAPl'·!r,-,,\_ ,.'.'.~RNÀOb'R

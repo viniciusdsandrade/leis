@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.509, de 14 de novembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \.:ertifico, para os devidos fins, que esta
 
 LEI foi publicada no DOE, \_1!LL.ij\_1 ~ç:if f../ Nesla Dala, I,, ,'&10~".s.:L\_ \_\_ ~

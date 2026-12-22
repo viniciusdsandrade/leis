@@ -13,19 +13,21 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.855, de 07 de janeiro de 1994
 
-·• a GOVÊ RNO DA PARAÍ BA
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
+·• a GOVÊRNO DA PARAÍBA
 
 LEI N .0 5 .855 , de 07 de janeiro de 1994.
 
-Recon hece de Utilid ade Públic a a Associação Comu nitária do Mutirã o Marav a- lha - ACOMUMAR, e dá outra s provid ências.
+Reconhece de Utilidade Pública a Associação Comunitária do Mutirão Maravalha - ACOMUMAR, e dá outra s provid ências.
 
-O GOVE RNAD OR DO ESTAD O DA PARAÍ BA: Faço saber que o P o d e r L e g i s 1a ti v o decreta e eu sanc10no a seguinte Lei :
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o P o d e r Le gi s1a ti v o decreta e eu sanc10no a seguinte Lei:
 
-**Art. 10** - Fica reconh ecida de utilid ade públic a a Associaç ão Comu nitária do Mutirã o Marav alha - ACOMUMAR, com sede e foro na cidade de são Migue l de Taipú- PB.
+**Art. 10** - Fica reconhecida de utilidade pública a Associação Comunitária do Mutirão Maravalha - ACOMUMAR, com sede e foro na cidade de são Miguel de Taipú-PB.
 
-**Art. 20** - Esta Lei entrar á em vigor na data de sua public ação.
+**Art. 20** - Esta Lei entrará em vigor na data de sua publicação.
 
-Art. 3Q - Revog am-se as dispo sições em contr ário.
+Art. 3Q - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de janeiro de 1994; 106Q da Procla mação da Repúb lica.
 
@@ -33,6 +35,6 @@ J2\_-~
 
 CÍCERO DE F GOVERNADOR EM EXE
 
-Carlo s Marqu es Dunga Secre tário da Justiç a, Cidad ania e Meio Ambie nte
+Carlos Marques Dunga Secretário da Justiça, Cidadania e Meio Ambiente
 
-CAE/n vs
+CAE/nvs

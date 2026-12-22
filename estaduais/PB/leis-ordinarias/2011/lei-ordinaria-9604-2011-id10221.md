@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.604, de 21 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi publicada no DOE, 'E :idL I·.:ifi NOSt2C:.D::";'./~ .. h' ~'~ .:lfl/ "--..,\_~,,;·2/.-J. . " " ' - - ,-- \_\_\_ . :...&.:10.... \_. c, '3c.\_;;-.'l.. \_ Ger(,nci;~ E:.e,~utj ... a (lü R0\jisi'r!J J\o' Ato;, (1 LegiSlação da Casa Civil do Governador

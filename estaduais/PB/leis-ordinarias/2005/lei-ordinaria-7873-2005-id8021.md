@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.873, de 28 de novembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO OIAR•O O,\_t,A\:. NESTA DATA EM:n.:t.!J..~1 ...i.L ....1 JJ,6:\_'"' casa Civil do GoverntdUf
 
 LEI Nº 1. 873

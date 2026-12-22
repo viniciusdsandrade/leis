@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.932, de 24 de novembro de 2000
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \* ESTADO DA PARAISA ASSEllP' ÉIA LEGISLATIVA Casa de EpHiclo Pessoa
 
 LB tr6..932 DE 24 DE NOVEMBRO DE 2000

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.713, de 28 de maio de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certlfioo, para 08 devidO\! fiM, que eS\2
 
 LEI foi put>licarl" . N&&ts IJat@,. Cf I O c-,"0 C'CF-, ",,,,,q \_,./.\_..f,.\_ .. ,"".~",;t.~,.\_ ..,.. " ---:ux I '\"':;;\_ =;;:±f.ó-i&l1lÀ\_~ça.0...,"", .. 0\ " " G8fên<:ia EXOCUtiV8 de Registm ;In !".\_ "J Laglslaç,lo da Casa Civil do Governadot

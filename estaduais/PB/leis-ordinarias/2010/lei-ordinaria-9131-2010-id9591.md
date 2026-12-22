@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.131, de 27 de maio de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9 .1 3 1 ,DE 27 DE MA IO DE 2010 AUTORIA: DEPUTADO JOÃO HENRIQUE
 
 Torna obrigatória a instalação de dispositivos de segurauça uos setores de embarques das rodoviárias do Estado da Paraíba.

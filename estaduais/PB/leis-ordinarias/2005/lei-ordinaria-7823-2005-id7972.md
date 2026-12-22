@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.823, de 06 de outubro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 CértmcO. par:! OS devidos fiM . qun ~~\:l L E I foi publicada no O O E. a;.-\_Lr16 r .1:20\_\_ 0;; 17 cJ\ v'O ~· erência Execu tiva -de eglstro de Atos ESTADO DA PARAÍBA • Legislaçao da Casa Civil do Governador
 
 LEI N" 7.823 ,DE oG DE OUTUBRO DE 2005

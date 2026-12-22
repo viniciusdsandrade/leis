@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 14, de 08 de janeiro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devid0sfins que esta
 
 LEI COMPLEMENT;"i\ f01 ~~blicad9 no é.~ DOE. Ne~2:J 1~11g.fl3 V)l}]<Z\ , 01 k 5 0;.,. ESTADO DA PARAíB-,ªerêncla E"'G :!:!iv~ de Re;;'sl ro ce Aios e LCGis lac~J C~ Cõsõ (,v:1 C~ GO'iernadof

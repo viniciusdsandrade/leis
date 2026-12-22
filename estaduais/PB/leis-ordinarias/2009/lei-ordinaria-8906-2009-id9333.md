@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.906, de 24 de setembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico. para os devidos f11:s. '.'~IP ost;o. L~l. foi PUblicada no DOE. nesta Data · ;I\ '""2 ,Á r/.., /c'I;\_ . ..---r \...- à-;•Cô'<•:J-s,.,.. ,;O"i
 
 Gerêocia Execüliva de Registro de Aios e Le'l,sl'ocan da Casa C1vil do Gove.rna<;lo~

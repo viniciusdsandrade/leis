@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.793, de 06 de maio de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ( ,;!"''''I ,...\_.- 1"';".. o( ...... " ... " . . , -;:.- v .... tICVjno~. 1ft',. "", I ,
 
 i ~; '. \ , , .' - I" Dn- O.z. , O '~L O'" .. " 'li) , ! r , ~~--;J '\_~. \_~~:.. w \_ \_ \_ ...

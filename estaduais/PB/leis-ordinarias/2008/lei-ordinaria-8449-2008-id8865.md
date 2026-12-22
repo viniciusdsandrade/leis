@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.449, de 04 de janeiro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ra os devidos nns . '1~~....:::~ cortlf1co. pa DOE nesta'· . \ LE~ foi publICada no.. ". \_ ...
 
 . ~~dNadeRegistrO~~

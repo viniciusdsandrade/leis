@@ -13,22 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.521, de 07 de maio de 2008
 
-! .... ,-·~nd\" E:(ccuUva de Registro de Ai
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-ESTADO DA PA RAÍBA I '-·'í-'da Casg Civil do Govem-aol
+Certifico, para os devidos fins, que esta .El foi publicada no DOE, nesta Dat 08102/08 Atadina la Ferência Executiva de Registro de Ai
 
-LEIN° H . 52 \. ,D E 07 DE MAIO DE 2008
+|  |  | ESTADO DA PARAÍBA |  |  | inela-linda Casa Civil do Governaa.- |
+|---|---|---|---|---|---|
+| LEI N° | 8.521 | , DE 07 | DE | MATO | DE 2008 |
 
-Co ncede o Título dc Cidadão Paraibano ao Excclentíssimo Scnhor Em baixador da Rcpública Bolivariana da Venezuela lia República Fcderativa do Brasil, JúLio César Garcia MOlltoya, e dá ou tras providências.
+Concede o Título de Cidadão Paraibano ao Excelentíssimo Senhor Embaixador da República Bolivariana da Venezuela na República Federativa do Brasil, Júlio César Garcia Montoya, e dá outras providências.
 
-o GOVERNADOR DO "~STAD O DA PARAÍBA: Fa«o saber que o Poder Legis lativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Art. I" Fica concedido o Títu lo de Cidadão Paraibano ao Excelentíssimo ScnhoJ" EmbaixadoJ" da República Bolivadana da Venezuela na República Federativa do Brasil, Júlio César Garcia Montoya.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 2" Esta Lei entra em vigor na da ta da sua rub iicação.
+**Art. 1°** Fica concedido o Título de Cidadão Paraibano ao Excelentíssimo Senhor Embaixador da República Bolivariana da Venezuela na República Federativa do Brasil, Júlio César Garcia Montoya.
 
-Ar!. 3° Rcvogam -se as di sposições em contrário.
+**Art. 2°** Esta Lei entra em vigor na data da sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAíBA, em João Pessoa , 07 de m"i ele 2008; 120° da Proclamação da República.
+**Art. 3°** Revogam-se as disposições em contrário.
 
-,;st(J CU A LIMA Governador
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, o7 de de 2008; 120° da Proclamação da República. ICiC
+
+CÁSSIO CUNHA LIMA Governador

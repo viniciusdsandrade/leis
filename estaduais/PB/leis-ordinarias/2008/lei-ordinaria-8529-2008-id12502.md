@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.529, de 07 de maio de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~ê rtifico , para os devidos fins, que esta
 
 LÓ' ~i PU~bIi C<>lSl no OO~' nesta; ta :4 ..~..., ..0g"...\_- :~\_~""'lÃc-I! L Gerência Executiva d~; Registro de Atos e legislação ela Casa Civil do Governador

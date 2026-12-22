@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.433, de 17 de dezembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 - ···'r: ·'"' pa·ra os devidos fins, ... . • ·V"'s t.· ~: asU ..:1 foi publicada no QOE, nesta Data /BIA~ o7- .. - ~ Lun'o, · ; 'erência Executiva de Registro de Atr-~ · I ,.. r . - , \_\_:- - - ~ CasP Civll r!~ JC"S'lfl~·- ,\_ I
 
 \* ESTADO DA PARAÍBA

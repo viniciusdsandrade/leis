@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 228, de 31 de agosto de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAiBA ASSEMBLÉIA LEGISLATNA
 
 DECRETO LEGISLATIVO Nº 22a, DE 31 DE AGOSTO DE 2010.

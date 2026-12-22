@@ -13,74 +13,86 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 513, de 08 de fevereiro de 1951
 
-GOVERNO QA PARAIBA .
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
 LEI N 513 de 8 de fevereiro de 1951.
 
-Cria o Munic1pio de, Sume, a C,2 marca do mesmo nome e da outras pr.Q .. videncias.
+Cria o Municípto de Sumé, a co marca do mesmo nome e dá outras pro vidências.
 
-o Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O Governador do Estado da Paraíba,
 
-, Art. U - Fica criado o Municlpio, de Sume, tendo por sede a atual vila do mesmo nome, elevada a categoria de cidade. , , Art. 211 - O território do Munlc1pio de Sume e constituido do atual Distrito do mesmo nome com as alte N
+Faço saber que o Poder Legislativo decreta
 
-raçoes çonstantes da presente lei, observados os seg~ntes
+e eu sanciono a seguinte le1:
 
-limites: - começa dos limites intermunicipais com são João do CarirI, na Fazenda Co,!! .. ceiçao, a"" margem do rio do Meio, sobe por esse A ' rio ate a foz .., . do riacho Caraibeira" seguindo , por esse ate as suas nascentes, e por uma linha reta , ate a Fazenda Jerimum, prosseguin- do em outra linha reta ate a Fazenda Curupaiti. COM O DISTRITO , DE MONTEIRO - da, Fazenda Cu rupaiti segue em linha reta ate a Lagoa de Carnauba, e
+**Art. 1º** - Fica criado o Município de Sumé,
 
-daI , , por linha reta ate a Fazenda Areial, por uma linha reta ate A , o serrote Verde, fazendo ponto na eonfluencia do rio Sucuriu com o riacho do cariri, seguindo dai em diante pelos atuais, , , limites existentes entre , os distritos de Sume e Prata ate al cançar a linha divisoria com o estado de Pernambuco, ficando
+tendo por séde a atual vila do mesmo nome, elevada à categoria de cidade.
 
-o povoado de Amparo pertencendo ao novo municipio de sumé.
+**Art. 2º** - O território do Município de Su-
 
-~ Publicada no DI4RIO OFICUL desta data. SECRET.4RU DO ~ro, 10-Fevere1ro-1951
+mé é constituido do atual Distrito do mesmo nome com as alte rações constantes da presente le1, observados os seguintes limites: COM O DISTRITO DE CAMALAÚ - começa dos 11-
 
-SECRET RIO
+mites intermunicipais com São João do Carirí, na Fazenda Con ceição, à margem do rio do Meio, sobe por êsse rio até a foz do rlacho Caralbeiras, seguindo por êsse até as suas nascentes, e por uma linha reta até a Fazenda Jerimum, prosseguindo em outra linha reta até a Fazenda Curupait1.
 
-COM O MUNICIPIO DE SAO
+COM O DISTRITO DE MONTEIRO - da Fazenda Cu
 
-- , JOSE DO EGITO (Pernambuco) e COM O MUNICIPIO DE SÃO JOÃO DO CARIRÍ (Paraíba) \_ permanecem os atuais limites interestaduaiS e intermunicipais.
+rupaiti segue em 11nha reta até a Lagoa de Carnaúba, • daí por 11nha reta até a Fazenda Areial, por uma linha reta até o serrote Verde, fazendo ponto na confluência do r1o Sucuriú com o rlacho do Cariri, seguindo daí em diante pelos atuais. 11mites existentes entre os distritos de Sumé e Prata até al cançar a linha divisória com o estado de Pernambuco, ficando o povoado de Amparo pertencendo ao novo município de Sumé.
 
-**Art. 3** D - Enquanto nao tomarem posse o Pr~ A feito, o Vice-Prefeito e os Vereadores, eleitos de acordo com \_ A ,
+Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVÊRNO, 10-Fevere1ro-1951
 
-a Legislaçao Eleitoral , em vigor, o Poder Executivo do Municl pio ora cr iado sera exercido por um prefeito nomeado pelo G2 vernador do Estado, que, ' - inerentes ao , das atribuiçoes alem
+COM O MUNICIPIO DE SÃO JOSÉ DO EGITO (Per-
 
-cargo, podera elaborar o Orçamento e expedir decretos-leis A ad-referendum da Camara Hunicipal.
+nambuco) e COM O MUNICIPIO DE SÃO JOÃO DO CARIRÍ (Paraíba) - permanecem os atuais limites interestaduais e intermunicipais.
 
-Art. 4a - A eleição para constituição dos
+**Art. 3º** - Enquanto não tomarem posse o pre
 
-novos poderes \_municipais reallzar-se-a em data designada pe- , - lo Tribunal ;~egional Eleitoral, na forma da leglslaçao em v..! A goro
+feito, o Vice-Prefeito e os Vereadores, eleitos de acôrdo com a Legislação Eleitoral em vigôr, o Poder Executivo do Municí pio ora criado será exercido por um prefeito nomeado pelo Go vernador do Estado, que, além das atribuições inerentes ao cargo, poderá elaborar o Orçamento e expedir decretos-leis ad-referendum da Câmara Municipal.
 
-**Art. 5** D - e Município de sumé constituirá , A tambem , uma Comarca de la Entrancla, com todos os cargos pensaveis ao funci onamento da Justiça, previstos em lei, e t..!!, indis
+**Art. 4º** - A eleição para constituição dos
 
-rá os mesmos limites do referido município.
+novos poderes municipais realizar-se-á em data designada pe- 1o Iribunal Regional Eleitoral, na fórma da legislação em v1
 
-Art. 6a - Fica criado na Comarca de Sume um , -, -, Cartorio de Tabeliao do Publico e Notas e Escrivao do Civel,
+**Art. 5º** - E Município de Sumé constituirá
 
-Execuçoes , Criminais, Crime, , - Orfaos , e seus anexos, bem assim, umCartorl0 de Registro , de Imoveis, , anexado ao Tabelionato., Paragrafo , unico - Fica ext i.nto o Cartorio
+também uma Comarca de 1a Entrância, com todos os cargos indis pensáveis ao funcionamento da Justiça, previstos em lel, e te rá os mesmos limites do referido município.
 
-do antigo distrito de Sume,passando a pertencer ao Cartorio A de que trata este artigo, todo o arquivo referente aos atos
+**Art. 6º** - Fica criado na Comarca de Sumé um
 
-de Escrivao e Tabeliao. -
+Cartório de Tabelião do Público e Notas e Escrivão do Cível, Execuções Criminais, Crime, Órfãos e seus anexos, bem assim, um Cartório de Registro de Imóveis, anexado ao Tabelionato.
 
-**Art. 7.** - Ficam criados na Comarca um Cartório de Registro Civil de Casamentos, Nascimentos e 6bitos, e um Cartório do Registro Facultativo de T!tulos e Documen , - tos, ambos , exercidos pelo mesmo oficial àt atual cartorio, que sera nomeado efetivo, , independente , de concurso. Paragrato unico - O -arquivo referente aos atos do Registro Civil de Nascimentos, Casamentos e 6bitos
+**Parágrafo único** - Fica extinto o Cartório
 
-do Cartorio ext i nto pela presente lei, passa a pertencer ao
+do antigo distrito de Sumé, passando a pertencer ao Cartório de que trata êste artigo, todo o arquivo referente aos atos de Escrivão e Tabelião.
 
-Cartorio correspondente ora cr:la do.
+**Art. 7º** - Ficam criados na Comarca um Car-
 
-, Art. 80 - Fica , ext i nta a atual Sub-Delega- cia de Pol1c i. a da Vila de Sume e criada uma Delegacia de Po-
+tório de Registro Civil de Casamentos, Nascimentos e Óbitos, e um Cartório do Registro Facultativo de Iétulos e Documen - tos, ambos exercidos pelo mesmo oficial de atual cartório, que será nomeado efetivo, independente de concurso.
 
-licia com os respectivos suplentes, na forma da legislaçao - vigente.
+**Parágrafo único** - O arquivo referente aos
 
-**Art. 9** Q - A instalação do novo Munic1pio, Comarca, Delegacia e Cart~rios realizar-se-~ a la de Abril do corrente ano.
+atos do Registro Civil de Nascimentos, Casamentos e Óbitos do Cartório extinto pela presente le1, passa a pertencer ao Cartório correspondente ora criado.
 
-, Art. loe -, Fica o Poder Executivo autoriza - do a abrir o credito necessario ao cumprimento da presente lei. .-
+**Art. 8º** - Fica extinta a atual Sub-Delega-
 
-**Art. 11** - ~evo g am-se aS disposiçoes em con - trario.
+cia de Polícia da Vila de Sumé e criada uma Delegacia de Polícia com os respectivos suplentes, na forma da legislação vigente.
 
-Pal~cio do Govêrno do Estado da Para1ba,em
+**Art. 9º** - A Instalação do novo Município,
 
-Joao, Pessoa, 8 de fevereiro de 1951; 63~ da Proclamação da Republica.
+Comarca, Delegacia • Cartórios Cartórios realizar-se-á realizar-será a 12 19 de Abril Abr11 do corrente ano.
 
-I <[ -. / . \'---. -S .. '- . . , \_ 1::.. ,
+**Art. 10º** - Fica o Poder Executivo autoriza
 
-' \_L. r 2---.- ri r:z---
+do a abrir o crédito necessário ao cumprimento da presente lei.
+
+**Art. 11** - Revogam-se as disposições em con
+
+trario.
+
+Palácio do Govêrno do Estado da Paraíba, em
+
+João Pessoa, 8 de fevereiro de 1951; 630 da Proclamação da República.
+
+Jeitaic
+
+Cria, Mae

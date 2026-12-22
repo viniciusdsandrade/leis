@@ -13,24 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.099, de 30 de novembro de 1988
 
-11l-J
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-, • GOVERNO DA PARA ÍBA
+LEI N.° 5.099 , de 30 de novembro de 1988
 
-LEI N.Q s.099 , de 30 de novem bro i;le 1900
+Reconhece de Utilidade Pública a FUNDAÇÃO PARAIBANA DE ASSISTENCIA-FPA, e dá outras providências.
 
-Reco nhece de Utili dade Públ ica a FUNDAÇÃO PARAIBANA DE ASSIST~NCIA-FPA, e dá outr as prov idên cias.
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-O GOVERNADOR DO ESTADO DA PARA ÍBA: Faço saber que o Pode r Legislativo decre ta e e\l sanciono a seguinte Lei;
+**Art. 1º** - Fica reconhecida de Utilidade Pública a FUNDA ÇÃO PARAIBANA DE ASSISTENCIA-FPA, associação com fim especifico de assistência social, com sede e foro na cidade de Bananeiras - pb.
 
-**Art. 19** - Fica recon hecid a de Utili dade Públ ica a FUNDA ÇÃO PARAIBANA DE ASSIST~NCIA-FPA, asso ciaçã o com fim espe cífic o de as- sistê ncia soci al, com sede e foro na cidad e de Bana neira s - Pb.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 29** - Esta Lei entra em vigo r na data de sua publ i- caçã o.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-**Art. 39** - Revo gam- se as disp osiçõ es em cont rário .
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de novembro de 1988; 1008 da Proclamação da República.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pesso a, 30 de novem bro de 1988 ; lOOQ da Procl amaç ão da Repú blica .
+TAREITO DE VIRANDA BURETY TARCISIO DE MIRANDA BURIT GOVERNADOR
 
-\_)~,' .(/L-'j~ TARC ISIO DE MIRANDA BURITY GOVERNADOR
+waldyr tira dos santos Lima Secretário da Justiça
 
-D . () fl C lA L ll lB IJ C ti D ó N O "!J'c::·s ··• D :\ T A Em.\_\_Ql\_ !,i /#,, li 19 .1 1 ll Vl::Jm.ADOR j C AD U IT ií: :. n·\_:;. JiJO GO
+Solon Henrique de Sá e Benevides Secretário Chefe do Gabinete Civi PUBLICADO NO D. OFICIAL
+
+DESTA DATA O17... 12 | 19 83 GAENITE IN I DO GOVERNADOR

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.745, de 02 de abril de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 · ::~:'·~n ...:ia E ,(HCU~IVa de Regl51ro de .At; ',C;-, I::' L·.... · ' l.'t~ .,"--:1. ,'~;;' Ca~... Civil ( i ~ ,::;cY~.. 'n~!t ','
 
 LEI N° 8.745 DE O? DE ABRIL DE 2009.

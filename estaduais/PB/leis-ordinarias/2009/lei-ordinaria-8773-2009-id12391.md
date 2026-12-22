@@ -13,14 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.773, de 15 de abril de 2009
 
-LEI N" 8.773 • DE 15 DE A8RI I. DE 2009
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Inclui no Calendário de Eventos Turísticos da Paraíba a Festança do Bode do Município de Riacho de Santo Antônio, neste Estado.
+Certifico para os devidos fins. toe esta o publicada no DOE. resto Dela
 
-o GOVERNADOR DO .ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu saneiono a seguinte Lei:
+Gerência Exculiva de Racisto g0 Als e Legistação da Casa Civil do Goverador
 
-**Art. 1°** Fica incluído no Calendário de Eventos Turísticos dél Paraíba a "Festança do Bode" que se realiza, anua lmente, no mês de junho, no Município de Riacho de Santo Antônio, neste Estado.
+LEI N° 8.773 , DE 15 DE ABRIL DE 2009
 
-Art. ZO Esta Lei entra em vigor na data de sua publ icação.
+Inclui no Calendário de Eventos Turísticos da Paraíba a Festança do Bode de Município de Riacho de Santo Antônio, neste Estado.
 
-PALÁCIO 00 GOVERNO DO ESTADO DA PARAíBA, em João Pessoa, 15 de abr il , de 2009; 121 a da Proclamação da Repúbl ica.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
+
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+
+**Art. 1°** Fica incluído no Calendário de Eventos Turísticos da Paraíba a "Festança do Bode" que se realiza, anualmente, no mês de junho, no Município de Riacho de Santo Antônio, neste Estado.
+
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 15 de abril , de 2009; 121" da Proclamação da República.
+
+Goyernador

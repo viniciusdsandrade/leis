@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.359, de 01 de julho de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Pr!BucADO DIÁíW' 1 "'~CL~L NEST/\ D:~:. ESTADO DA PARAÍBA ..A 111c3 ·- : C:VIL DO GOVERNAOC':i
 
 LEI Nº 7 .359 , DE 12 DE JULHO DE 2003

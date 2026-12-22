@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.157, de 27 de novembro de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N" 6 .157 , DE 27 DE NOVEMBRO DE 1995
 
 Estabelece crlt~rios de adequação da Lei Estadual nº 5.466, de 26 de setembro de 1991, à Lei Federal nº 9.099, de 26 de setembro de 1995.

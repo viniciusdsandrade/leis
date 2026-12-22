@@ -13,24 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.365, de 03 de junho de 2011
 
-tertifico, para os devIdos fins, Que esta
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi publicada no DOE, N••ttz0at, O ç I o t.; ! â ô.1( .1.: • ./ r l.:J"-10 .:Y-A,v·0 ";"'o:Ó.. \_ \_ Gerência Exacutiva de Registro de MOS e leglslaçAo da Casa Civtl do Governador
+Certifico, para os devidos fins, que esta
+
+LEI foi publicada no DOE, Nesta Data, 051 061201 Gerencia Executiva de Registro de Acos e Legislação da Casa Civil do Governador
 
 ESTADO DA PARAÍBA
 
-LEI N° 9.365 ,DF 03 DE JUNHO DE 2011 \.UTORIA: DEPUTADO BRANCO MENDES
+LEI N° 9.365 , DF 03 DE JUNHO DE 2011
 
-Ilenomina de Antônio Lopes Filho o trecho da Rodovia PB 342, no trecho ,'m que liga o Muuicípio de Coremas iI BR 361.
+AUTORIA: DEPUTADO BRANCO MENDES
+
+Denomina de Antônio Lopes Filho o trecho da Rodovia PB 342, no trecho em que liga o Município de Coremas à BR 361.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreta e eu ,anciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** Fica denominado de Antônio Lopes Filho o rrecho da Rodovia PB 342, no trecho em que liga o Município de Coremas I BR 361.
+**Art. 1º** Fica denominado de Antônio Lopes Filho o recho da Rodovia PB 342, no trecho em que liga o Município de Coremas 1 BR 361.
 
-**Art. 2°** Esta Lei entra em vIgor na data de sua rJUblicação,
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 03 de Junho , de 2011; 1230 da ;:>roclamação da República,
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 03 de Junho , de 2011; 123° da Proclamação da República.
 
-D48.' RICARDO VIEIRA COUTINHO Governador
+RICARDO VIEIRA COUTINHO
+
+Governador

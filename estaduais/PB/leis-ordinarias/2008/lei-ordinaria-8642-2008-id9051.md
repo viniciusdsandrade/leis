@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.642, de 28 de agosto de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI Nº 8.642 , DE 28 DE AGOSTO DE.2008
 
 Institui o Plano de Cargos, Carreira e Remuneração dos servidores efetivos do Quadro de Pessoal da JUCEP e define normas para sua consolidação.

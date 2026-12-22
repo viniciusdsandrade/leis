@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.810, de 26 de maio de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI No B.8JO , DE ?6 DE MAIO DE 2009
 
 Dispõe sobre a Ca·iação do Conselho de Desenvolvimento Econômico e Social do Estado da Paraíba - CDES/PB, e do Fundo de Desenvolvimento Econômico e Social da Paraíba - FOES/PB, c dá outras providências.

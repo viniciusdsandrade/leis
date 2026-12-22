@@ -13,42 +13,56 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 41, de 17 de julho de 2002
 
-l"U13l.ICAOO DfÁIUO OFICIAL oa:STA DATA em, ~ i J.. to/
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-ESTADO DA PARAISA -r--- ASSEMBLÉIA LEGISLATIVA Cnsa tle 1•:1•ifáeio l~t>ssoa
+PUBLICADO DIÁRIO OFICIAL DESTA DATA
 
-LEI COMPLEMENTAR Nº 41 DE 17 DE JUL/10 DE 2002
+Em. 201#103
 
-l?ag11/n11101,t.1 o artigo 33, VI da Co11slltulção do Estado da Paralba e dá outras providências.
+3 PA\*
 
-O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAIBA, faz saber que a Assembléia Legislativa aprovou e eu, fulcrado nos Parágrafos 3° e 7°, do Art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
+ESTADO DA PARAÍBA
 
-Art. 1• O auxilio-familia é devido é base de 6% (cinco por cento) por cada dependente, incidente sobre o vencimento básico do servidor público estadual de baixa renda, independente da modalidade de vinculo empreglJtlfcio mantido com o Estado, percebidos como conlribuiçlJo do custeia de manutenção de sua famlfia.
+ASSEMBLÉIA LEGISLATIVA
 
-§ 1• Compreende-se por servidor público estadual de baixa renda aquele qr10 percebo de 1 a 5 snltirios-1r1/11ü•10s, co11t!)/darn11<fo-so n s11a ro1nunor~ção illl!'rlflll
+Casa de Epitácio l'esson
 
-§ 2" Pom uloitus úo úuli11iç'10 loyol dus du11011<le11tes, ficam ma11tfdrn classiflcaçôos insnrlas 11ns §§ 1",2",3"o 4"<fo llrt. 184 da Lei Complement$r 39186.
+LEI COMPLEMENTAR N° 41 DE 17 DE JULHO DE 2002
 
-Art. 2• NlJo /lá perlodo de caréncia para o auxilio-familia, podem/o o servidor requere-lo a qualquer tempo, bastando apresentar cerlidlio (ôosl} de nascimento de seus fil/lo(s) ou equiparados, documenlaçilo relativa ao dependente ou invâl/do.
+Regulamenta o artigo 33, VI da Constituição do Estado da Paraiba e dá outras providências.
 
-**Parágrafo único** O beneficiário fica obrigado a apresentar enua/1nente atestado de vacinaçiJo obrigatória, de flf/Jo ou equiparado, até seis a110:1 de Idade; e comprovaçllo anual de freqOl!lncia ê escola, a partir dos seis ano$ de idade, sob pena de suspensão do beneficio.
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA, faz saber que a Assembléia Legislativa aprovou e eu, fulcrado nos Parágrafos 3° e 7°, do Art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-**Art. 3º** O direito ao auxlllo famllia cessará automaticamente: ()\_
+**Art. 1°** O auxilio-familia é devido à base de 5% (cinco por cento) por cada dependente, incidente sobre o vencimento básico do servidor público estadual de baixa renda, independente da modalidade de vinculo empregatício mantido com o Estado, percebidos como contribuição do custeia de manutenção de sua família.
 
-I - por morte do fi/110, equiparado ou dependente legal, a contar da mês seguinte ao óbito;
+**§ 1°** Compreende-se por servidor público estadual de baixa renda aquele que percebe de 1 a 5 salários-mínimos, considorando-se a sua romuneração infosual
 
-li - quando o filho ou equiparado completar (18) dezoito anos de t"'rlade, concluir curso superior, atá o limite de vinte e quatro (24) anos, a contar d~> mês seguinte ao da data do aniversário.
+§ 2" Para ufoilos do dolinição logal dos depondentes, ficam mantida: classificações insortas nos 5$ 1",2",3ºo 1°do Ail. 184 da Lei Complementar 39/85.
 
-Ili - pela recuperação da capacidade do filho ou equiparado inváli'do, a contar do mês seguinte ao da cassação da incapacidade.
+**Art. 2°** Não há período de carência para o auxilio-familia, podendo o servidor requere-lo a qualquer tempo, bastando apresentar certidão (ões) de nascimento de seus filho(s) ou equiparados, documentação relativa ao dependente ou inválido.
 
-IV·· polo closompmun <lo soo11mclo. \!-··/mia motlo do sou111 mio.
+**Parágrafo único** O beneficiário fica obrigado a apresentar anualmente atestado de vacinação obrigatória, de filho ou equiparado, alé seis anos de idade; e comprovação anual de frequência à escola, a partir dos seis anos de idade, sob pena de suspensão do benefício.
 
-**Parágrafo único.** Por tratar-se de benefício previdenciário, o auxílio família não se incorpora sob nenhuma hipótese à remuneração do segura,10.
+**Art. 3º** O direito ao auxlio familia cessará automalicamente:
+
+1 - por morte do filho, equiparado ou dependente legal, a contar da mês seguinte ao óbito;
+
+Il - quando o filho ou equiparado completar (18) dezoito anos de idade, concluir curso superior, alé o limite de vinte e quatro (24) anos, a contar do mês seguinte ao da data do aniversário.
+
+III - pela recuperação da capacidade do filho ou equiparado inválido, a contar do mês seguinte ao da cassação da incapacidade.
+
+N-. polo dosemprego do soguraro.
+
+V- pela malo de segundo.
+
+**Parágrafo único.** Por tratar-se de beneficio previdenciário, o auxilio familia não se incorpora sob nenhuma hipólese à remuneração do segura to.
 
 **Art. 4º** Esta Lei Complementar entra em vigor na data de sua publicação.
 
-**Art. 5º** Revogam-se as disposições em contrário,,
+**Art. 5°** Revogam-se as disposições em contrário,
 
-Paço da Assembléia Legislativa do Estado da Paralba, "Casa de Epitáclo Pessoa", João Pessoa, 17 de Ju/110 de 2002.
+Paço da Assembléia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pessoa, 17 de Julho de 2002.
 
-u,J,t \_ G~,iv~SIO MAiA Presidente
+GERVÁSIO MAIA
+
+Presidente

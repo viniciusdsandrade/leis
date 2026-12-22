@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.480, de 01 de dezembro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PllllLICADO DlÀRIO OFICIAL NESTA DATA Em, Q,J tA;2 [O~ GABINETE C/V/l DO GOVERNAoôfi ESTADO DA PARAÍBA
 
 LEI N.0 7. 480 , DE 01 DE DEZEMBRO DE 2003

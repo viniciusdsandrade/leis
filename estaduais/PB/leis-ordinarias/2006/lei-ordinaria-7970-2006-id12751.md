@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.970, de 06 de abril de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO OIARIO OFICIAL NESTA DATA EM: 1 I\_~ \_\_\_ I \_\_C!.P.\_ Caso Civil do Governador
 
 LEI N° 7.970 ,DE 06 DE abril DE 2006

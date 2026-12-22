@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.402, de 27 de novembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ;.:~ice, para os devidos fins, que 65~..:. 1.• Li .Wi puqltçada nQ DOE, nesta Data ...&t?Ll ~~ 110-:t\_ Gerência Executiva de Registro de Atos e Lcgls!ac'-lo da Casa Civil do Governador
 
 LEI N° s .402 , DE 21 DE NOVEMBRO DE 2007

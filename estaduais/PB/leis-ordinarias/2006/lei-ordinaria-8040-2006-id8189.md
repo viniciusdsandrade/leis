@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.040, de 19 de junho de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ISO'BLICADO Pro orARIO OFICIAL NESTA DATA EM:d{) 1~-ft2á- Clllla Civil do Go vernador ESTADO DA PARAÍBA
 
 LEI N° 8.040 ,DE 19 DE JUNHO DE 2006

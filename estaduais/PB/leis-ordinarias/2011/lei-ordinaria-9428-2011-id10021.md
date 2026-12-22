@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.428, de 12 de julho de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9.428 ,DE 12 DE julho DE 2011 AUTORIA: DEPUTADO FREI ANASTÁCIO
 
 Dispõe sobre a criação da Comissão Permanente de Inspeção e Fiscalização do Comércio de Produtos Derivados do Petróleo e do Álcool Combustivel no Estado da Paraíba - COMPER e dá outras providências.

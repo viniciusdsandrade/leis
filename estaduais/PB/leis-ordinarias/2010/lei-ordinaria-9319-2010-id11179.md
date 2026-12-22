@@ -13,24 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.319, de 30 de dezembro de 2010
 
-Certlllco, para os devidos flns, que t81
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi publicada no DOE ~$.Ia o.. ta.311.i~ t.20t?O ~. M<:Áo- ~v:: Gorêncla 6ecuuva ce Registro d. Atos, l8Qlolaç.\o d. C ••• Civ il do Governador
+Certifico, para os devidos fins, que ee
 
-LEI N° 9.319 ,DE 30 DE DEZEMBRO DE 2010 AUTORIA: MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA
+LEI foi publicada no DOE
 
-Fixa os subsidl08 dos Il&eIltes públicos da Poder Legislativo e dá outras providências.
+Nosta Dara, 211 12 12010 Vera dúva 5á Serêncía Executiva de Registro de Atos egislação da Casa Civil do Governado
 
-o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder ~slativo decreta e eu sanciono a seguinte UI:
+LEI N° 9.319 , DE 30 DE DEZEMBRO DE 2010
 
-**Art. 1°** Os subsídios mensais dos Deputados EstJlduais ficam estabelecidos em R$ 20.042,00 (vinte mil e quarenta e dois reais).
+AUTORIA: MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA
 
-Art. 2" Os subsidias de Secretário do Poder Legislativo ficam atualizados para RS 17.625,45 (dezessete mil seiscentos e vinte e cinco reais e quarenta e cinco centavos).
+Fixa os subsídios dos agentes públicos da Poder Legislativo e dá outras providências.
 
-**Art. 3°** As despesas decorrentes da execução da presente Lei correrão por conta das dotações consignadas no orçamento do Poder Legisltivo.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-**Art. 40** Esta Lei entra em vigor na data de sua publicação. produzindo efciros a patir de 10 de fevereiro de 2011.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-PALÁCIO DO GOVERNO DA PARAÍBA. em João Pessoa....iH? .. de .. ............... de 2010.122 0 ano da Proclamação da República e 190" da Independência. dezembro
+**Art. 1°** Os subsídios mensais dos Deputados Estaduais ficam estabelecidos em R$ 20.042,00 (vinte mil e quarenta e dois reais).
 
-JO~ IUW.~~ GO RNADOR
+**Art. 2º** Os subsídios de Secretário do Poder Legislativo ficam atualizados para R$ 17.625,45 (dezessete mil seiscentos e vinte e cinco reais e quarenta e cinco centavos).
+
+**Art. 3°** As despesas decorrentes da execução da presente Lei correrão por conta das dotações consignadas no orçamento do Poder Legisttivo.
+
+**Art. 4°** Esta Lei entra em vigor na data de sua publicação, produzindo efeitos a patir de 1° de fevereiro de 2011.
+
+PALÁCIO DO GOVERNO DA PARAÍBA, em João Pessoa, ….3O.. de dezembro de 2010, 122° ano da Proclamação da República e 190° da Independência.
+
+Silene

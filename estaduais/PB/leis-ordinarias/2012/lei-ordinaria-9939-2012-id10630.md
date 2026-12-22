@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.939, de 27 de dezembro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9.939 ,DE 2'7 DE lJEZEMDRO DE 2012 AUTORIA: PODER EXECUTIVO
 
 Dispõe sobre os planos de custeio e de beneficios do regime próprio de previdência social do Estado da Paraíba, altera e acrescenta dispositivo à Lei n° 7.517/2003 e dó outras providências.

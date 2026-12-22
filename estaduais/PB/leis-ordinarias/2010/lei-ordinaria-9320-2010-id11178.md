@@ -13,34 +13,38 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.320, de 30 de dezembro de 2010
 
-Certilioo, pflro os devidos fins, que asl8
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi public~da no DOE , I" ~'J 3 1:,..1 .,.G ') ' } Nesta D at a . \_ \_ \_1}(5J f / " I r . ' V.k/rv\ ("',)..-\.1\1.."\ é/\ :,... ~ ~ G'ê7êíicia Executiva de Re gl&tro do Ato:; o Legisiação da Casa Civil do Govern ador
+Certifico, para os devidos fins, que asia
 
-LEI N" 9,320 ,DE 30 DE DEZEMBRO DE 2010 AUTORIA : PODER EXECUTIVO
+LEI foi publicada no DOE, 311/2 12040 Nesta Data, Vera duna Gerência Executiva de Registro de Atos e Legisiação da Casa Civil do Governador
 
-Altera li lei n" 7.131, de 05 de julho d e 2002, que trata do Imposto sobre Propriedade de Veículos AutomotOl'es - IPV A, c dá outras providênci as .,
+LEI N° 9.320 DE DEZEMBRO DE 2010
+
+AUTORIA: PODER EXECUTIVO DE 30
+
+Altera a lei n° 7.131, de 05 de julho de 2002, que trata do Imposto sobre Propriedade de Veículos Automotores - IPVA, e dá outras providências..
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Al·!. 1 Os dispositivos da Lei n° 7.J 31, de 05 de juU10 de 2002, a seg.uir Q
+**Art. 1°** Os dispositivos da Lei n° 7.131, de 05 de julho de 2002, a seguir enunciados, passam a vigorar com a seguinte redação:
 
-enunciados. passam a vigorar com a seguinte redação: Q "Art.4 • •••• " ••• " • • " . " " • • •••••• " ••• , , , . , , . , , " " . . . . . " •••••••• • • • " ••• " •••• •• " . . . . . . . . . . . . . . . . . . . . . . . . " .
+"Art.4°
 
-IV - os veícu los rodov iários utilizados na categoria de táxi. inclusive motoc icletas, com capacidade para até 07 (sete) passageiros. de propriedade de motorista profissional autônomo Oll cooperativo. limitada a 1 (um) veículo por benefici(u'io:
+IV - os veículos rodoviários utilizados na categoria de táxi, inclusive motocicletas, com capacidade para até 07 (sete) passageiros, de propriedade de motorista profissional autônomo ou cooperativo, limitada a 1 (um) veículo por beneficiário:
 
-**Art. 16** ....... ........ ..... " .. " "" .. ,," .. "" ..." ........ " ......... " ....... ... " ......... ... ,........ ," .. ,..
+Art. 16.
 
-§ 6" ... ........ '" ................ "" .............. " ............. ......... " ... .... ,..................... " ....... ..
+§ 6°
 
-11 - pela existência de débitos referentes a fatos geradores posteriores à data do parcelamento."
+Il - pela existência de débitos referentes a fatos geradores posteriores à data do parcelamento."
 
-Ar!. 2" Esta Lei entra em vigor na data de sua publ icação.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GO~ENO João Pessoa. ..3 0 .. ..
+PALÁCIO DO GOVERNO
 
-de ... ..... " ....... ele 20 10. 122 ano d Pro Iam: ° da independência . d e7..c mbro I J . 'Av·R'D... ""
+JOSETARGIN RAMA NÃO.
 
-I
+COYERNADON

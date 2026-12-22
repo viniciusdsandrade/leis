@@ -13,20 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.780, de 08 de junho de 2012
 
-ESTADO DA PARAíBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N" 9.780 ,DE 08 DE JUNHO DE 2012 AUTORIA: DEPUTADO JANDLl1IY CARNEIRO
+Certifico, para os devidos fins, que esta
+
+LEI foi publicada no DOs. Nesta Data, 09106/2012 Ara lúcia éci Gerência Executiva do Repasto den 9 Legislação da Casa Civil do Governador
+
+ESTADO DA PARAIBA
+
+LEI N° 9.780 , DE 08 JUNHO DE 2012
+
+AUTORIA: DEPUTADO JANDUHY CARNEIRO
 
 Institui o Dia Estadual de Combate aos Maus-Tratos Contra os Animais.
 
-O GOVERi'lADOR DO ESTADO DA PARAÍBA:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saher que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 1" fica instituído o Dia Estadual de Combate aos Maus- Tratos Contra os Animais, no Calendário Otlcia l do Estado da Para íba, a ser comemorado anualmente no dia 4 de outubro, em homenagem ao nascimento de São Francisco de Assis, patrono dos anllnalS.
+**Art. 1°** Fica instituído o Dia Estadual de Combate aos Maus- Tratos Contra os Animais, no Calendário Oficial do Estado da Paraíba, a ser comemorado anualmente no dia 4 de outubro, em homenagem ao nascimento de São Francisco de Assis, patrono dos animais.
 
-Art. 2" Esta Lei entra em vigo r na data de sua- publicação\_
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 08 de junho , de 2012; 124° da Proc lamação da R~ública\_
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 08 de junho , de 2012; 124° da Proclamação da República.
 
-()~~~ RICARDO VIEIRA COUTlNHO Governador
+Peards atal
+
+RICARDO VIEIRA COUTINHO
+
+Governador

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.210, de 14 de maio de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N" s .210 ,DE 14 DE MAIO DE2007
 
 Reconhece de Utilidade Pública a Fundação Oton Guanaes Dourando Júnior, com sede uo Município de João Pessoa, neste Estado, e dá outras providências.

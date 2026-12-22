@@ -13,25 +13,25 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.575, de 15 de maio de 1992
 
-GOVÊ RNO DA PARAIBA
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
+GOVÊRNO DA PARAIBA
 
 LEI N. 0 5 .575 , de 15 de maio de 19 92
 
-Alter a dispo sitivo s da Lei nQ 4.907 de 23 de Dezem bro de 1986, e dá outras provi dÃnc ias.
+Altera dispositivos da Lei nQ 4.907 de 23 de Dezem bro de 1986, e dá outras providÃncias.
 
-O GOVE RNAD OR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ- Os artig os 51, incis os VIII e IX e 83, da
-
-Lei nQ 4.907 , de 23 de dezem bro de 1986, que dispn e sobre n Magis tério Públi co do Estad o da Paraí ba, passa m a vigor ar com a segui n te redaç ão:
+Art. lQ- Os artigos 51, incisos VIII e IX e 83, da Lei nQ 4.907, de 23 de dezembro de 1986, que dispne sobre n Magis tério Público do Estado da Paraíba, passam a vigorar com a seguin te redação:
 
 " Art. 51 - .••
 
-VIII - Grati ficaç ão de Iacent~vo a Produ tivida de do Magi stério , por regên cia de Class e, até o limit e de 80% (oite~ ta por cento ) sobre o venci mento básic o, incid ente propo rcion al- mente as horas /aula s efetiv amen te minis trada s.
+VIII - Gratificação de Iacent~vo a Produtividade do Magistério, por regência de Classe, até o limite de 80% (oite~ ta por cento) sobre o vencimento básico, incidente propo rcionalmente as horas/aulas efetivamente ministradas.
 
-IX - Grati ficaç ão de Incen tivo a Produ tivida de Técnica do magi stério de 40% (quar enta por cento ) sobre o venci mento básic o, ao Espe cialis ta em Educa ção que estiv er em efeti vo exerc í- cio de suas ativid ades e ao Profe ssor desig nado para exerc er funçã o técni ca no âmbit o da Secre taria da Educa ção e Cultu ra.
+IX - Gratificação de Incentivo a Produtividade Técnica do magistério de 40% (quarenta por cento) sobre o vencimento básico, ao Especialista em Educação que estiver em efeti vo exercício de suas atividades e ao Professor designado para exercer função técni ca no âmbit o da Secre taria da Educa ção e Cultu ra.
 
-5Q - Para o atend iment o ao que prece itua o incis o § VIII do Art. 51, menci onado o caput do art. lQ desta Lei, a Secre - taria da Educa ção e Cultu ra exerc erá perma nente fisca lizaç ão das
+5Q - Para o atendimento ao que preceitua o inciso § VIII do Art. 51, mencionado o caput do art. lQ desta Lei, a Secretaria da Educação e Cultura exercerá permanente fisca lização das
 
 -.111...onuv NO D. OFICIAL DESTA DATA .. li\_ j tJt) ~Clvll
 
@@ -39,7 +39,7 @@ IX - Grati ficaç ão de Incen tivo a Produ tivida de Técnica do magi stério d
 
 aulas efetivamente ministradas, junto às Unidades de Ensino.
 
-**Art. 83** - O integrante do Grupo magistério ao atingir metade do tempo de serviço necessário para aposentadori a volunta ria somente poderá ser removido, de um município para outro, a pedido".
+**Art. 83** - O integrante do Grupo magistério ao atingir metade do tempo de serviço necessário para aposentadoria volunta ria somente poderá ser removido, de um município para outro, a pedido".
 
 Art. 2Q - Esta Lei entra em vigor na data de sua publ! cação.
 

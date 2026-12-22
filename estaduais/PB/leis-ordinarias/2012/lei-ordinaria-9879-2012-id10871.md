@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.879, de 13 de setembro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~ertifico, par" O~ do'ti(!)~ fins. qu e es til
 
 LEI foi public;'l rJ,', n o [)OE , No e l;. o";y:.J L.L.º.~ ... ..'..)..()(,) d, ~7sz..~ . . ..<~. . ' =.C:'I14 ESTADO DA PARAÍBA Ger. nela de F(c~ j ~llrú c;1 !(;:. ,. E xoGuliva C<.. . ••• • ..\_

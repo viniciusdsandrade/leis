@@ -13,26 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.368, de 03 de junho de 2011
 
-Certlfico,.para os devidos fins, Que esta
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-lEI fOI PUblicada no DOE , Nesta e:t;' O 2 J ~) q !-!'!f . >0"10\. ,Ib;, (/. 0 ',,:. <:~ Ger~nCJa Execufiva de Regi::Jtro d;; Atos o LegIslação da Casa Civil do Governador
+Certifico, para os devidos fins, que esta
 
-ESTADO nA PARAÍBA
+LEI foi publicada no DOE, Nesta Data, 021.0612011 Vira Gerência Executiva de Registro de Atos o Legislação da Casa Civil do Governador
 
-I.EI N° 9.368 , Dt 03 DE JUNHO DE 2011 é\UTORIA: DEPUTADO FREI ANASTÁCIO
+ESTADO DA PARAÍBA
 
-Reconhece de Utilidade Pública a Associação Francesa de Solidariedade Internacional ESSOR, localizada no Município de João Pessoa, neste Estado.
+LEI N° , DI 03 JUNHO DE 2011
+
+9.368 •UTORIA: DEPUTADO FREI ANASTÁCIO
+
+Reconhece de Utilidade Pública a Associação Francesa de Solidariedade : Internacional - ESSOR, localizada no Município de João Pessoa, neste Estado.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreta e eu ,anciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu
 
-**Art. 1°** Fic" recouhecida de Utilidade Pública a Associação Francesa de Solidaricdl.de Internacional - ESSOR, localizada no Município de João Pessoa, nest< Estado.
+sanciono a seguinte Lei:
 
-**Art. 2°** Est" Lei entra em vIgor na data de sua publicação.
+**Art. 1º** Fica reconhecida de Utilidade Pública a
 
-PALÁCIO no GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 03 de Junho , de 2011', 123" da Proclamação da República.
+Associação Francesa de Solidariedade Internacional - ESSOR, localizada no Município de João Pessoa, neste Estado.
 
-\ j
+**Art. 2°** Esta Lei entra em vigor na data de sua
 
-RICARDO VIEIRA COUTINHO (;u\lernador
+publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA
+
+PARAÍBA, em João Pessoa, 03 de Junho , de 2011; 123° da Proclamação da República.
+
+Real, Calal
+
+RICARDO VIEIRA COUTINHO
+
+Governador

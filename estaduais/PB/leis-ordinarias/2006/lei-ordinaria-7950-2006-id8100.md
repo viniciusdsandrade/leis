@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.950, de 22 de março de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 pUBLICADO NO OIAR10 OACIAL l'JESTA DATA ~?2-1 ".. EM:.... Q.?J. \_1Q6d\_\_ caaa Civil do Gover~
 
 ESTADO DA PARAiBA ASSEMBLÉIA LEGISLATIVA "Casa de Epitácio Pessoa

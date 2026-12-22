@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.205, de 29 de julho de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N" 9. 205 \_ , DE 29 DE JULHO DE 2010 AUTORIA: DEPUTADO JOAO HENRIQUE
 
 Inclui no Calendário de Eventos do Estado da ParaIba, a Festa da Padroeira de Nossa Senhora da Conceição do Município de Serra Branca.

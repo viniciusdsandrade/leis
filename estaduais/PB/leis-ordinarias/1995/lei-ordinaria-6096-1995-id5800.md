@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.096, de 04 de julho de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEINº 6.096 195, 04 de julho de 1995
 
 Dispõe sobre o Censo Estadual do Portador de Deficiência e dá outras providências.

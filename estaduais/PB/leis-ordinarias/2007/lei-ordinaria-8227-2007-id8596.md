@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.227, de 24 de maio de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 C' iJara os devidos fins, l~,\_:f; esta
 
 \* L .I foi publicada no DOE, nesta Dat>a .Y-s-t Qfít~'f ~.A./. . 0 ~

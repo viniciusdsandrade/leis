@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.416, de 04 de dezembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 8 .416 , DE 04 DE DEZEMBRO DE 2007
 
 Den omina de Joaquim de Souza Rolim o Conjunto Habitacional com 20 residências construídas pela CEHAP, localízado na cidade de Sobrado, neste Estado, e dá outras providências .

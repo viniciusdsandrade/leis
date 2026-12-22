@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.261, de 03 de dezembro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N" ':1.261 , DE 03 DE DEZEl'villRO DE 2010 A( 'TORIA:l'ODER EXEC UTIVO
 
 Auluri'l u o Governado!' dI) Estadu u realiza r reman ejnmento de dotações orçament á rias at i> o "'I!or de R$ 24.766.0(JO,OO.

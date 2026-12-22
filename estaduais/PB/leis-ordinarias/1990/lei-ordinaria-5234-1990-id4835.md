@@ -13,22 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.234, de 17 de janeiro de 1990
 
-GOVERNO DA PARAÍB A
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5. 234 , de 17 de janeiro de 1990
+LEI N.° 5.234 , de 17 de janeiro de 1990
 
-Reconhe ce de Utilidad e Pública a Associa - çao dos Amigos do Bairro Dr. Bernard ino Lemos, e determin a outras providê ncias.
+Reconhece de Utilidade Pública a Associação dos Amigos do Bairro Dr. Bernardino Lemos, e determina outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhe cida de Utilidad e Pública a Associação dos Amigos do Bairro Dr. Bernard ino Lemos, com sede e forum na cidade de Monteir o-Pb.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Associação dos Amigos do Bairro DI. Bernardino Lemos, com sede e forum na cidade de Monteiro-Pb.
 
-**Art. 29** - Esta Lei entrará em vigor a partir de sua publicação , revogand o-se as disposiç ões em contrár io.
+**Art. 2º** - Esta Lei entrará em vigor a partir de sua publicação, revogando-se disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17de janeiro de 1990; 1029 da Proclam ação da Repúbli ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de janeiro de 1990; 1028 da Proclamação da República.
 
-José Morais de Souto Secretá rio da Justiça
+PARESTO DE MIRANDA BURITY MOT GOVERNADOR
 
-/nvs
+José Morais de Souto Secretário da Justiça
 
-l'VIU CADO NO D. OFICIAL DESTA DATA '-» // rJ/ /19,YY GPJ~NAOOR
+/nvs PUBLICADO NO D. OFICIAL
+
+DESTA DATA
+
+\_/ 1972 GABINETE CIVIL DO GOVERNADOR

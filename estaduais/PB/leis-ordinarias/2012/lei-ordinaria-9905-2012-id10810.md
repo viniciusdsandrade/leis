@@ -13,30 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.905, de 05 de outubro de 2012
 
-Certifico, para os devidos tins, que esta
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-..
+Certifico, para os devidos fins, que esta
 
-LEI foi publicada no DOE, ~
+LEI foi publicada no DOE, Nesta Data, 071 10 1 20/2 Serenda exal dício do Legislação da Casa Civil do Governador
 
-• " No.ta Data, O 1/ (o I :;!.ot1. ~> (4<7> "LYú -sp( ' 0\ Gerência EX6culiv; de Heglstro de Atos o Legi~laç:,o da Ca!o Civil do Govürnaoor
+ESTADO DA PARAÍBA
 
-ESTADO DA PARAíBA
+LEI N° 9.905 , DE 05 DE OUTUBRO DE 2012
 
-LEI N° 9.905 , DE 05 OE OU1'UBRO DE2012 At !TORIA: DEPUTADO CAIO ROBERTO
+AUTORIA: DEPUTADO CAIO ROBERTO
 
-O:i nova rculIção 1I0 Parágrafo Ílnico do Art, 2" da Lei nO 9.624. de 27 de dnembro de 2011.
+Da nova redação ao Parágrafo único do Art. 2" da Lei n° 9.624, de 27 de dezembro de 2011.
 
-o GOVERNADOR DO ESTADO DA PARAíBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-**Art. 10** O Parágrafo único do art. 2° da Lei n° 9.624. de 27 de dezembro de 2011, passa a vigorar com a seguinte redação:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-"Parágrafo único. No prazo de 5 (cinco) dias úteis. o P!'>.lgrama Estadual de Orientação c Derc ~a do Consumidor - PROCON/PB com a incumbência de fixar cartazes nos po, IOS de venda de \:ombustívt!is afil iados sobre a proibição da cobrança diferenciada de preços. so b p ena de ser o estubelecimento revendedor destes combustíveis passíve is de serem multados por este órgão em valores que variam de R$ 5.000.00 (cinco mi l reais) em primeira desobediência e em até R$ 250 .000,00 (duzento s e einquenta mil reais) f!l1 caso de reincidência in fracion ária,"
+**Art. 1°** O Parágrafo único do art. 2° da Lei n° 9.624, de
 
-Art. 2" Esta I ei entra em vigor na data de sua puhlicação.
+27 de dezembro de 2011, passa a vigorar com a seguinte redação:
 
-**Art. 3°** Revogam .. se as disposições em c.ontrário.
+"Parágrafo único. No prazo de 5 (cinco) dias úteis, o
 
-PALÁCIO DO GOVERNO no I~STADO DA jl;.\ RA1BA, em João Pessoa, 05 de outubro. de 2012; 124" da Proclamaç<1o
+Programa Estadual de Orientação e Defesa do Consumidor - PROCON/PB com a incumbência de fixar cartazes nos postos de venda de combustíveis afiliados sobre a proibição da cobrança diferenciada de preços, sob pena de ser o estabelecimento revendedor destes combustíveis passíveis de serem multados por este órgão em valores que variam de R$ 5.000,00 (cinco mil reais) em primeira desobediência e em até R$ 250.000,00 (duzentos e cinquenta mil reais) em caso de reincidência infracionária."
 
-",R,p",';". :')~ ~ f RICARDO VIEIIU COUTINHO Govcl'llador
+**Art. 2°** Esta lei entra em vigor na data de sua publicação.
+
+**Art. 3°** Revogam-se as disposições em contrário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de outubro , de 2012; 124º da Proclamação da República.
+
+rand Cati
+
+RICARDO VIEIRA COUTINHO
+
+Governador

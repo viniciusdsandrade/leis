@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.849, de 25 de junho de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Cert1flco. para os devidos fins, que esta DOE neste Data LEl foi publicada n,o , •' • 11·-'·· ·~'' ·r~ ·I· - - } .- \/; ,. . \_L,~,\- i!.(cL/CI\_ . •' -~-~jl)"~ : •t~rf'nC\<'\ ExecuC \_, d A.tose ti va dP Regis\ro e C"v+1 do Governado~ -
 
 ·f • !.~>-·~. 1 ,n,:o:J:lç~nrl<\ asa 1 , •!i---'!Y;;;..\_'t' -·

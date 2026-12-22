@@ -13,24 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.101, de 30 de novembro de 1988
 
-... ~Ji GOVBRNO DA PARAÍB A
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º s.101 , de 30 de novemb ro de 1988
+LEI N.° 5.101 , de 30 de novembro de 1988
 
-Reconh ece de Utilida de Públic a a ASSOCIAÇÃO DE MORADORES DE CARRAPATEIRA, e dá outras provid ências .
+Reconhece de Utilidade Pública a ASSOCIAÇÃO DE MORADORES DE CARRAPATEIRA, e dá outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconh ecida de Utilida de Públic a a ASSOCIAÇÃO DE MORADORES DA CARRAPATEIRA, no municí pio de Carrap ateira- Pb, e dá outras provid ências .
+**Art. 1º** - Fica reconhecida de Utilidade Pública a ASSOCIAÇÃO DE MORADORES DA CARRAPATEIRA, no município de Carrapateira-pb, e dá outras providências.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 39** - Revoga m-se as dispos ições em contrá rio.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa , 30 de novemb ro de 1988; 1009 da Proclam ação da Repúbl ica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de novembro de 1988; 1008 da Proclamação da República.
 
-\_r(Ã - - ~ ~ (11. \_\_\_;r TARCIS IO DE MIRANDA BURITY GOVERNADOR
+TARCISIO DE MIRANDA BURITY GOVERNADOR
 
-yr Lira dos ecretá rio da Ju
+Waldyr Lira dos Santos secretário da Justiça
 
-ronucr~·,) t~O D. OFICIAL ~· <:·.'. D. \T A l\m \_Q { l . \_\_.f .L\_\_ J 19.."ÍI G.\Bll~l'T L l\' L no GO VF RN AD OR
+solon Henriquès de Sá serenidade Secretário Chefe do Gabinete PUBLICATO NO D. OFICIAL
+
+TIT: DATA I'm C1 1 12 / 1987 GABINETE IN'L DO GOVERNADOR

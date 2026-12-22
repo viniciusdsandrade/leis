@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.510, de 14 de novembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, pata os devidos lins, que esta
 
 LEI foi publicada no DOE, .J!i..1....J.LLÊ!..(! Nesla Dal", C· \. -' 1<n c.s 0lJ..),\_~..::.\_S;~.:-:-:-\_ Gerência EXGCutiva da Heij!\,\i"O üe NU:> C legislação da Gasa ClvU do Governador

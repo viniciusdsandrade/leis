@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.468, de 11 de outubro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certihcô, pata os devidos fins, que esta
 
 LEI foi publicada no DOE, Ne.t. O ta. 2. Li 0-12-"1/ c -",' ,~

@@ -13,26 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.266, de 18 de abril de 1990
 
-•
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-GOVÊRNO DA PARAIBA
+LEI N.° 5.266 , de 18 de abril de 19 90
 
-LEI N.º 5.266 , de 18 de abril de 19 90
+Autoriza a conceder pensão especial à viúva e filhos menores do ex-serventuário da Justiça LUIZ GALVÃO DE LUCENA.
 
-Autoriza a conceder pensão especial a viúva e filhos menores do ex-serven tuá- rio da Justiça LUIZ GALVÃO DE LUCENA.
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
+**Art. 1º** - Fica o Governador do Estado autorizado conceder a D. Severina Morais de Lucena, viúva do Ex-Servidor da Justiça Luiz Galvão de Lucena, falecido no cargo de Depositário Público, bem como aos seus filhos menores, pensão mensal no valor correspondente ao Depositário Público, Código PJ-STAE - 206, 1a Entrância.
 
-**Art. 10** - Fica o Governado r do Estado autorizad o a conceder a D. Severina Morais de Lucena, viúva do Ex-Servid or da Justiça Luiz Galvão de Lucena, falecido no cargo de Depositár io Público, bem como aos seus filhos menores, pensão mensal no valor correspon - dente ao Depositár io Público, Código PJ-STAE - 206, 1ª Entrância .
+**Art. 2º** - Esta lei entrará em vigor na data de sua pu blicação.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua p~ blicação.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-**Art. 30** - Revogam-s e as disposiçõ es em contrário .
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 18 de abril de 1990; 102º da Proclamação da República.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 18 de abril de 1990; 1020 da Proclamaç ão da República .
-
-TARC!SIO DE MIRANDA BURITY GOVERNADOR
+TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
 Artur Gonçalves Ribeiro Secretário da Justiça
 
-/nvs
+/nvs ILICADO NO D. OFICIAL
+
+DESTA DATA Een: 251 \_/ 1590 GABINETE : TVIL DO SOUERNADOR

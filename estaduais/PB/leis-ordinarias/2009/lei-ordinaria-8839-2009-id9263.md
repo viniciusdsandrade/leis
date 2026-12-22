@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.839, de 12 de junho de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 C.,.... L' .-1-1'': .;..A c c-=- i, ....-,~. J. i'• • ?r~ .\_· ,·c .,;· ••.-. l·r .. ... (l' ... "'',.,,r. .. •.~; Lt:l f\:' ' !"'bli~ a rl" r r . \_, r·:.-.;ta Dal3 1Jj ,·\_o ~ !.. (2 Cf... e ( Á}( (Ã J~,M@ ;';;:g;Q.:\_.,- --·-•--
 
 LEI No R . 8:19 , DE DE JUNHO 12 DE 2009 AlJTORIA: RANIERY PAULINO

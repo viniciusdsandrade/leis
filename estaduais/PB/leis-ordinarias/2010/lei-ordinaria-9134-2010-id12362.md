@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.134, de 27 de maio de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN° 9.134 , DE 27 DE MAI O DE 2010 AUTORIA:DEPUT ADO ASSIS QUINT ANS
 
 Institui o Selo Empresa Amiga da Terceira Idade, para pessoas jurídicas e o Título de Amigo da Terceira Idade para pessoas físicas, no Estado da Paraíba, e dá outras providências.

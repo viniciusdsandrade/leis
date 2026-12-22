@@ -13,26 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.088, de 28 de setembro de 1988
 
-~li ~- GOVf:RNO DA P ARAíBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.088 , de 28 de setembro de 19 88
+LEI N.° 5.088 , de 28 de setembro de 1988
 
-Reconhece de Utilidade Pública o Centro Espírita "MISSIONÃRIO DA LUZ" Cristo Redentor-Pb.
+Reconhece de Utilidade Pública o Centro Espírita "MISSIONÁRIO DA LUZ" Cristo Redentor-Pb.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Pública o Centro Espírita "MISSIONÃRIO DA LUZ" - Cristo Redentor-Pb.
+**Art. 1º** - Fica reconhecida de Utilidade Pública o Centro Espírita "MISSIONÁRIO DA LUZ" - Cristo Redentor-pb.
 
-**Art. 20** - Revogam-se as disposições em contrário.
+**Art. 2º** - Revogam-se as disposições em contrário.
 
-**Art. 30** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 3º** - Esta Lei entra em vigor na data de sua publicação.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 28 de setembro de 1988; 1000 da Proclamação da República,
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 28 de setembro de 1988; 1008 da • Proclamação da República,
 
-TARC!SIO DE MIRANDA BURITY GOVERNADOR
+TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
-Waldyr Lira do ecretário
+Waldyr Lira dos Santos Lima Secretário da Justiça
 
-PCJBUc·, T''" · ) D. OFICIAL '\
+SOLOn Henrique ie Benevide secretário Chefe lo Gabinete divi PUBLICIA: O D. OFICIAL
 
-f'.'.m d8 o..9 . / l~R.. iGAB!N I' . ~~lihDOR
+Em J9 Q9 \_/ 1588 GABINE: ANADOR

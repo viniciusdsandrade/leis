@@ -13,36 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.306, de 14 de setembro de 1990
 
-GOVÊRNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5. 306 , de 14 de setembro de 1930
+LEI N.° 5.306 , de 14 de setembro de 1990
 
-Modifica denominaç ão do Grupo Ocupacional Técnico de Nível Superior da SUDEMA, e dá outras providên cias.
+Modifica denominação do Grupo Ocupacional Técnico de Nível Superior da SUDEMA, e dá outras providências.
 
-O GOVERNA DOR DO ESTADO DA PARAÍBA: faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - O Grupo Ocupacio nal Técnico de Nivel Superior, código TNS-400, integrant es do Quadro de Pessoal da Superinte n- dência de Administ ração do Meio Ambiente - SUDEMA, passa a denomina r- se Atividade s Técnicas de Nível Superior, designado pelo código ATNS- 1800.
+**Art. 1º** - O Grupo Ocupacional Técnico de Nível Superios, código INS-400, integrantes do Quadro de Pessoal da Superintendência de Administração do Meio Ambiente - SUDEMA, passa a denominar-se Atividades Técnicas de Nível Superior, designado pelo código AINS- 1800.
 
-**Parágrafo único** - As categoria s funciona is e valor do respectiv o nível inicial de vencimen to do Grupo Ocupacio nal de que trata o "caput" deste artigo, são os constante s do Anexo Onico a esta lei.
+**Parágrafo único** - As categorias funcionais e valor do respectivo nível inicial de vencimento do Grupo Ocupacional de que trata o "caput" deste artigo, são os constantes do Anexo Único a esta lei.
 
-**Art. 20** - Aos ocupantes do cargo de Técnico de Planejamento Agrícola , do Quadro de Pessoal da Comissão Estadual de Planejamento Agrícola - CEPA, portadore s de diploma de curso superior de graduação , fica atribuído o piso salarial de que trata o artigo anterior.
+**Art. 2º** - Aos ocupantes do cargo de Técnico de Planejamento Agrícola, do Quadro de Pessoal da Comissão Estadual de Planejamento Agrícola - CEPA, portadores de diploma de curso superior de graduação, fica atribuído o piso salarial de que trata o artigo anterior.
 
 /nvs
 
-Art. 3Q - Esta lei entra em vigor na data de sua publicaç ão, retroagin do seus efeitos ao dia lQ de agosto de 1990.
+**Art. 3º** - Esta lei entra em vigor na data de sua publicação, retroagindo seus efeitos ao dia 1º de agosto de 1990.
 
-**Art. 40** - Revogam-se as disposiç ões em centrá- rio.
+**Art. 4º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 14 de setembro de 1990; 102Q da Proclama ção da Repúblic a.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 14 de setembro de 1990; 1028 da Proclamação da República.
 
-r; ~/.-'-b- TARC!SIO DE MIRANDA BURITY GOVERNADOR
+TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
-Jovani Paulo Neto Secretar io da Administ ração
+Jovani Paulo Neto Secretario da Administração
 
-ANEXO ÚNICO {ART. lO, PARÃGRAFO ÚNICO) SUPERINTENDtNCIA DE ADMINISTRAÇÃO DO MEIO AMBIENTE - SUDEMA GRUPO OCUPACIONAL: ATIVIDADES T!CNICAS DE N!VEL SUPERIOR CÕDIGO: SUDEMA-ATNS-1800
+ANEXO ONICO (ART. 18, PARÁGRAFO ONICO) •PERINTENDENCIA DE ADMINISTRAÇÃO DO MEIO AMBIENTE - SUDEMA GRUPO OCUPACIONAL: ATIVIDADES TÉCNICAS DE NÍVEL SUPERIOR CÓDIGO: SUDEMA-ATNS-1800
 
-CÕDIGO DENOMINAÇÃO N!VEL INICIAL DE VENCIMENTO
+| CÓDIGO | DENOMINAÇÃO | NÍVEL INICIAL DE VENCIMENTO |
+|---|---|---|
+| ATNS-1801 | Advogado |  |
+| ATNS-1802 | Assistente Social |  |
+| ATNS-1803 | Bibliotecário |  |
+| ATNS-1804 | Contador | 30.142,99 |
+| ATNS-1805 | Economista |  |
+| ATNS-1806 | Geográfo |  |
+| ATNS-1807 | Supervisor Educacional |  |
 
-ATNS-1801 Advogado ATNS-1802 Assistente Social ATNS-1803 Bibliotecário ATNS-1804 Contador 30.142,99 ATNS-1805 Economista ATNS-1806 Geográfo ATNS-1807 Supervisor Educacional
+MALICADO NO D. OFICIAL
 
-. OFICIAL IUIUCADO N ODADTA DESTA º' 1 19 9í7 'lta\_\_fff\_/VI\_.L DO GOVERNADOR <M IIN ET E CI
+DESTA DATA 1a 15 / 09/1990 GABINETE CIVIL DO GOVERNADOR

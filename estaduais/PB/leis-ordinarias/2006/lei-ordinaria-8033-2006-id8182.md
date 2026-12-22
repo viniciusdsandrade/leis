@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.033, de 19 de junho de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 .\* ~ PUBLICADO NO DIÃRIO OFTCIAL NESTA DATA
 
 LEI Nº 8 . 033 • ESTADO DA PARAÍBA

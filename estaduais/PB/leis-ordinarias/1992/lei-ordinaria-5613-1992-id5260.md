@@ -13,24 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.613, de 30 de junho de 1992
 
-GOVÊ RNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5. 613 30 junho ' de de de 1992
+LEI N.º 5.613 , de 30 de junho de 1992
 
-Recon hece de Utilid ade Públic a o Conselho do Desen volvim ento Comu nitário do Munic ípio do Conde - Pb.
+Reconhece de Utilidade Pública o Conselho do Desenvolvimento Comunitário do Município do Conde - pb.
 
-O GOVE RNAD OR DO ESTADO DA PARAÍBA: faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica reconh ecida de Utilid ade Públic a o Conse lho do Desen volvim ento Comu nitário do Munic ípio do Conde , com sede e foro no Munic ípio do Conde , neste Estado .
+**Art. 1º** - Fica reconhecida de Utilidade Pública Conselho do Desenvolvimento Comunitário do Município do Conde, com sede e foro no Município do Conde, neste Estado.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicaç ão.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revog am-se as dispo sições em contr ário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 30 de junho de da Repúb lica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de junho de 1992; 104º da Proclamação da República.
 
-Inaldo Rocha Leitão Secre tário da Justiç a, Cidad ania e Meio Ambie nte
+RONALDO CUNHA LIMA GOVERNADOR
 
-CAE/n vs
+Inaldo Rocha Leitão Secretário da Justiça, Cidadania e Meio Ambiente
 
-IUUCADO NO D. O DESTA DAT FICIAL A . . tl/ J Cl/
+CAE/nys RELICADO NO D. OFICIAL
+
+DESTA DATA EOl1\_ GABINETE CIVIL DO GOVERNADOR

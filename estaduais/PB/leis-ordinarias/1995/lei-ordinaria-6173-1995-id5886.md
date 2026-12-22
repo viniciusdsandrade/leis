@@ -13,56 +13,68 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.173, de 11 de dezembro de 1995
 
-~lado da Paraíba Assembléia Legislativa La.1a de Cpllácio Pe.1.1oa Le,i. n.Q 6.173, 11 de. dczembll.O de. 1995.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Ve.nom.i.na. de são Vomi..ngo.s do CtvtiJLi o a.t:ua.t Ml.uti~.pi..o de. Sã.o Oom.i..ngo.s de Ca- ~eilulA do Eh.ta.do da. Pa.IUÚl>o.. e. dá. ouVuu pMvi.dênc.i.al..
+Estado da Paraiba
 
-O PRfSIVENTF. OA ASSEMBLEIA LEGJSU.nVA 00 F.sTAOO VA PARAfM. 6az Mbell qu<' a ~6Umbté.ia Le.g.í.õ.f.a..ti.va. ap11.ovou. e eu, 6ui.c.Jta.do 110 Pa.1Uig1t.t160 79. do .-'Vt.t. 65 da Co116titu.icão F~tad.uCLt, P11.omutgo a -6eguhite Le.J.:
+Assembléia Legislativa
 
-M.t:.. JQ - FJ.ca. de11omÁ.nado de Sã.o VomJ.ngo-6 do r.w.JLJ. o atu.a.l Mwv.cJ pi.o de São VomJ.1190.1, de Cabac.e.JJUl.-6, c.Jti.a.do pe.la. LeJ. nQ 5. 903, de 29 de a.W.t de 1994.
+Casa de Epitácio Pessoa
 
-M:t.. 2Q - F..1,ta Le) en.tlt.tl em v..i.golL na da.ta. de -6ua. pu.b.U.c.a.c;â.o .
+Lei n° 6.173, 11 de dezembro de 1995.
 
-A!Lt.. 3Q - Revogam-H M dJ..li po1.h;õu em c.ol'LtJtÃJr.J.o.
+Denomina de São Domingos do Cariri o atual Municipio de São Domingos de Cabaceiras do Estado da Paraíba, e outras providencias.
 
-Paço da. ~6e.mblv.a. Le.gi.1..ta;t;.va do f.6.ta.do da. PaJJ.JÜ.ba. em João Pu~oa, 11 de de.ze.mblt.o de. 7995.
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAIBA, faz saber que a Assembleia Legislativa aprovou e eu, fulcrado no Parágrafo 1º do Art. 65 da Constituição Fstadual, Promulgo a seguinte Lei:
 
-· ·:;. ! o Diário Oftfct&J O!i'.STA DATA .,,,\_/Li a J~ ~W..m.~tl.o-GG~~
+**Art. 19** - Fica denominado de São Domingos do Cariri o atual Município de São Domingos de Cabaceiras, criado pela Lei nº 5.903, de 29 de abril de 1994.
 
-• GOVERNO DA PARA113A
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
-LEI N. 0 s. 903 , de 29 de abri l de 1994
+**Art. 39** - Revogam-se as disposições em contrário.
+
+Paço da Assembléia Legislativa do Estado da Paraíba, em João Pessoa, 11 de dezembro de 1995.
+
+•#to Diário Oficial
+
+DESTA DATA
+
+GOVERNO DA PARAÍBA
+
+LEI N.° 5.903 , de 29 de abril de 1994
 
 CRIA O MUNICÍPIO DE SÃO DOMINGOS DE CABACEIRAS, E DETERMINA OUTRAS PRO VIDÊNCIAS.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA: Fac,;o saber que o Poder Legi~lativo decreta e e u sa ndono a seguinte Le i:
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica criado o Município de são Do mingos de Cabaceiras, desmembrado do Município de Cabaceiras,tendo por sede o povoado de igual nome , .elevado à categoria de cidade .
+**Art. 1º** - Fica criado o Município de São Do
 
-Parágrafo Úni co - Os limites do Município de São Domingos de Cabac e iras são os seguintes :
+mingos de Cabaceiras, desmembrado do Município de Cabaceiras, tendo por sede o povoado de igual nome, elevado à categoria de cidade.
 
-I - Ao Nor te e Leste : com o Muni cíp io de Cabaceiras começa na foz do Riacho Macambi r a no Riacho Algodoais, segue por este riacho à jusante até o cruzamento da estrada Cabaceiras/Ria- c ho Fu ndo , segu e por esta estrada até confrontar o Rio Paraíba .
+Parágrafo Único - Os limites do Município de
 
-II - Ao Sul : com o MunicÍpio de Barra de São Miguel :e~ meça na confrontaç ~o da estrada Cabace iras /Riacho Fundo, no Rio Paraíba, segue por este rio à mont a nte até a foz do Riacho Bolão, segue por este riacho à mon tan te até a foz do Riacho Doce, daí vai por Jinha reta até a foz do Riacho do Ao i no Rio ParaÍba;ainda ao Sul, com o Município de S~o João do Carir i, começa na foz do Riacho do Boi no Rio Paraíba, vai por uma linha reta a foz do Riacho Cachoeirinha no Riacho Salgadinho.
+São Domingos de Cabaceiras são os seguintes:
 
-IV - A Oeste : com o Mun icí p io d e S~o João do Cariri ~.::hJ/ meç a na foz do Riacho Cachoeirinha no Riacho Salgadinho, daí po~
+- Ao Norte e Leste: com o Município de Cabaceiras : começa na foz do Riacho Macambira no Riacho Algodoais, segue por este riacho à jusante até o cruzamento da estrada Cabaceiras/Riacho Fundo, segue por esta estrada até confrontar o Rio Paraíba.
 
-uma ljnha reta vai at~ a foz do Riacho Macambira n o Ri acho Algo- doais.
+II - Ao Sul: com o Município de Barra de São Miguel :co meça na confrontação da estrada Cabaceiras/Riacho Fundo, no Rio Paraíba, segue por este rio à montante até a foz do Riacho Bolão, segue por este riacho à montante até a foz do Riacho Doce, daí vai por linha reta até a foz do Riacho do Boi no Rio Paraíba; ainda ao Sul, com o Município de São João do Cariri, começa na foz do Riacho do Boi no Rio Paraíba, vai por uma linha reta a foz do Riacho Cachoeirinha no Riacho Salgadinho.
 
-Ar t . 2º - O MunicÍpio de São Domingos de Caba ce iras fica in teg rado à Coma r ca de Cabaceiras.
+IV - A Oeste: com o Município de São João do Cariri : co
 
-**Art. 3º** - A in stalação do Muni cíp i o dar-se -á e m 1º de Jane iro, com a p osse do Prefe ito ,Vi c e-Pre fei t o e Verea- d o res, ele ito s e m pl e 1to direto e simultâneo com os de mais muni- cÍ.pios do Pais .
+Rogo na fox do Riacho Cachoeirinha no Riacho Suigadinho, dal o il uma linha reta vai até a foz do Riacho Macambira no Riacho Algodoais.
 
-Ar t. 42 - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - O Municipio de São Domingos de Caba ceiras fica integrado a Comarca de Cabaceiras.
 
-Art . 5º Revogam-se as Disposições em c entrá- r io.
+**Art. 3º** - A instalação do Município dar-se-á em 1º de Janeiro, com a posse do Prefeito, Vice-Prefeito e Vereadores, eleitos em pleito direto e simultâneo com os demais municípios do País.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, e m 29 de abril de 1994; 106º da P roclamaç?.o da RepÚb l i- ca .
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação.
 
-a:~ CÍCERO DE LUC N GOVERNADOR
+**Art. 5º** Revogam-se as Disposições em contrário.
 
-..-. . .... 06 o6 q~
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, em 29 de abril de 1994; 106º da Proclamação da República.
 
-•• 1
+CÍCERO DE LUCEN GOVERNADOR PORTADO MO D. OT TAL
 
-- - -~
+05 0 5
+
+Vilema

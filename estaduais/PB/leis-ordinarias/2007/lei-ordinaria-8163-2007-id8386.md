@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.163, de 05 de janeiro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 P\)BLICAOO NO OIARIO OACIAL NESTA DATA EM:~ l .....f).A....t ...O~- '\*H ç~~H ~~ ª~~~r?ador -- vh..o..
 
 LEI No 8.163 ,DE os DE JANEI RO DE2007

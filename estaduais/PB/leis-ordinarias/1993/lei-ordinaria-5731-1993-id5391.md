@@ -13,28 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.731, de 26 de abril de 1993
 
-li GOVERNO DA PARA ÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEIN. 0 5.731 , de 26 de abril de 19 93
+LEI N.° 5.731 , de 26 de abril de 19 93
 
-Recon hece de Utilid ade Públic a a Cara- vana da Frater nidad e Cristã com sede e foro nesta Capit al e dá outras provi - dênci as.
+Reconhece de Utilidade Pública a Caravana da Fraternidade Cristã com sede e foro nesta Capital e dá outras providências.
 
-O GOVE RNAD OR DO ESTAD O DA PARA ÍBA: Faço saber que o Poder Legisla tivo decreta e eu sanc10no a seguin te Lei:
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica reconh ecida de utilid ade públic a a Carava na da Frater nidad e Cristã com sede e foro nesta Capit al.
+**Art. 1º** - Fica reconhecida de utilidade pública a Caravana da Fraternidade Cristã com sede e foro nesta Capital.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicaç ão.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** - Revog am-se as dispo sições em contr ário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pesso a, 26 de abril de 1993; 1050 da Procla mação da Repúb lica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 26 de abril de 1993; 1058 da Proclamação da República.
 
-GOVERNADOR
+Inaldo Rocha Leitão Secretário da Justiça, Cidadania e Meio Ambiente
 
-Inaldo Rocha Leitão Secre tário da Justiç a, Cidad ania e Meio Ambie nte
+CAE / nvs PUBLICADO NO D. OFICIAL
 
-CAE/n vs
-
-fllJJIUCADO NO D. OFIC IAL
-
-;)(.) GOVEitNADOI.
+TATA 05/ 198 DO GOVERNADOR

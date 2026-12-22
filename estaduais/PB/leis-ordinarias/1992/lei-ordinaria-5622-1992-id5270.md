@@ -13,24 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.622, de 06 de julho de 1992
 
-GOVÊRNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5.622 , de 06 de julho de 19 92
+Certifico, para os devida fins, que esta
 
-Altera a estrutura organizaci onal básica da Secretaria de Eduçação e Cultura e dá outras providênc ias.
+LEI foi "DE, 07 92
+
+NODd DAd. lúcia Eis
+
+Gerencie Executiva 02 Ad
+
+GOVÊRNO DA PARAIBA Legislação da Casa Curto Governador
+
+LEI N.° 5.622 , de 06 de julho de 1992
+
+Altera a estrutura organizacional básica da Secretaria de Educação e Cultura e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lo - Ficam criadas, na estrutura organizaci onal básica da Secretaria de Educação e Cultura, a Sub-Secre taria de Educação e a Sub-Secre taria de Cultura.
+**Art. 1º** - Ficam criadas, na estrutura organizacional básica da Secretaria de Educação e Cultura, a Sub-Secretaria de Educação e a Sub-Secretaria de Cultura.
 
-**Art. 20** - Fica extinta, na mesma estrutura organizacional, a Diretoria de Educação e Cultura, devendo os órgãos a ela subordinad os ser distribuíd os entre as duas Sub-Secre tarias criadas por esta Lei, na forma que dispuser o Regimento Interno da referida Secretaria de Estado.
+**Art. 2º** - Fica extinta, na mesma estrutura organizacional, a Diretoria de Educação e Cultura, devendo os órgãos a ela subordinados ser distribuídos entre as duas Sub-secretarias criadas por esta Lei, na forma que dispuser o Regimento Interno da referida Secretaria de Estado.
 
-**Art. 30** - Extinto, no Quadro de Direção da Secretaria de Educacão e Cultura, o cargo de Diretor de Educacão, ficam criados, no mesmo quadro, os cargos de Sub-Secre tário de Educacão, e Sub-Secre tário de Cultura, Símbolo SE-3.
+**Art. 3º** - Extinto, no Quadro de Direção da Secretaria de Educação e Cultura, o cargo de Diretor de Educação, ficam criados, no mesmo quadro, os cargos de Sub-secretário de Educação, e Sub-secretário de Cultura, símbolo SE-3.
 
-Art. 4Q - Fica o Poder Executivo autorizado a expedir por decreto os demais atos normativos para cumprimen to desta lei.
+**Art. 4º** - Fica o Poder Executivo autorizado a expedir por decreto os demais atos normativos para cumprimento desta lei.
 
-**Art. 50** - Esta lei entra em vigor na data de sua publicacão, revogadas as disposiçõe s em contrário.
+**Art. 5º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-CAE/nvs
+CAE/nVs
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAfBA, em João Pessoa, 06 de julho de 1992i 1040 da Proclamação da República.
+|  |  |  | PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em |
+|---|---|---|---|
+| João Pessoa, 06 | de | julho | de 1992; 104° da Proclamação da Re- |
+
+pública.
+
+RONALDO CUNHA LIMA SOVERNADO

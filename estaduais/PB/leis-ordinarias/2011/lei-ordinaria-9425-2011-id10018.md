@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.425, de 12 de julho de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9.425 ,DE 12 DE julho DE 2011 A1TORIA: DEPUTADO VITURIANO DE ABREU
 
 Obriga os postos de saúde, emergências de hospitais, consultórios médicos e farmácias a fixarem cartazes informaudo o endereço e telefone do Couselho Regional de Medicina do Estado da Paraíba e dá outras providências.

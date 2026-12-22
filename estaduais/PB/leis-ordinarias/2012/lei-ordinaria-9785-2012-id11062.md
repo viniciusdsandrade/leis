@@ -13,26 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.785, de 08 de junho de 2012
 
-Certifico, para os devidos fins, qu e osia
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi pLlblic8dn no DO,,' , - ,--n I ~ ,6 I yof;J NSOIO q .il a . ~\_":\ ~~" . .... .. \_... . ..~ . \_\_, (, ~'?s.::,\\_@.:ç.Ú?\\_~\_~:C GerOncla Exocu tiY<:3 :iH R".i'f,Jis!r.) d::· ·'~i 0;' :~ Leglslnçllo dn Cosa Civil do Govorn ad o!'
+Certifico, para os devidos fins, que esta
 
-ESTADO DA PARAíBA
+LEI foi publicada no DOE, Nesta Data. 01/ 06: 2012 Lera ducia Ser Gerência Exocutiva de Registro de AtOs e Legislação da Casa Civil do Governador
 
-LEI N° 9 \_785 ,DE 00 DE JUNHO DE 2012 AUTORiA: DEPUTADO ASSIS QUINTANS
+ESTADO DA PARAÍBA
 
-Institui no âmbito do Calendário Cultural do Estado da Paraíba, o ano de 2012, consagrado ao centenário de nascimento de Luiz Gonzaga- O Rei do Baião,
+LEI N° 9.785 , DE 08 DE JUNHO DE 2012
+
+AUTORIA: DEPUTADO ASSIS QUINTANS
+
+Institui no âmbito do Calendário Cultural do Estado da Paraíba, o ano de 2012, consagrado 20 centenário de nascimento de Luiz : Gonzaga- O Rei do Baião.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-F:lço saber que Q Poder Legislativo decreta e eu sanciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. Jo Fica dctcn11inado no âmbito do Calendário Cultural do Estado da Paraíba, o ano 2012, consagrado ao Centenário de na sci mento de Luiz Gonzaga - O Rei do Baião, que será comemorado em pa rceria com o GOVCl1l0 do Estado, Assemblcia Lcgislativa da Paraíba, Secretaria de Estado da Cultura, Conselho Estadual de Cultura, Instituto Pairimônio Histórico Artistico do Estado - lPHAEP, Fundação Casa de José América,
+**Art. 1°** Fica determinado no âmbito do Calendário Cultural do Estado da Paraíba, o ano 2012, consagrado ao Centenário de nascimento de Luiz Gonzaga - O Rei do Baião, que será comemorado em parceria com o Governo do Estado, Assembleia Legislativa da Paraíba, Secretaria de Estado da Cultura, Conselho Estadual de Cultura, Instituto Patrimônio Histórico Artistico do Estado - IPHAEP, Fundação Casa de José Américo.
 
-**Art. 2°** Esta Lei entra em vIgor na clata de sua publ icação.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** Revogam-se as disposições em contrario.
+**Art. 3°** Revogam-se as disposições em contrario.
 
-PALÁCIO DO GOVrmNO DO ESTADO DA PARAÍBA, em João Pc'S'soa, 08 de junho , de 201-2.,; 1240 da Proclamação
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 08 de junho , de 2013; 124º da Proclamação da República.
 
-da República. I )t...9~ ~\_~x..-....;. /"'. . ../ RlCARDO VIEIRA COUTINHO Governador
+Veado ante
+
+RICARDO VIEIRA COUTINHO
+
+Governador

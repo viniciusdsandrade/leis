@@ -13,30 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.100, de 30 de novembro de 1988
 
-~JI ~- GOVÊRNO DA PARA ÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.100 , de 30 de novem bro de 19 !!B
+LEI N.° 5.100 , de 30 de novembro de 19 88
 
-Recon hece de Utili dade Públi ca o INS- TITUTO DOS CEGOS DE PATOS.
+Reconhece de Utilidade Pública o INSTITUTO DOS CEGOS DE PATOS.
 
-O GOVERNADOR DO ESTADO DA PARA ÍBA: Faço saber que o Poder Legislativo decret a e eu sanciono a seguin te Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica recon hecid a de utilid ade públi ca o INST
+**Art. 1º** - Fica reconhecida de utilidade pública o INSTITUTO DOS CEGOS DE PATOS, fundado de 04 de julho de 1954, com séde e foro naquela cidade.
 
-I- TUTO DOS CEGOS DE PATOS, funda do de 04 de julho de 1954, com séde e foro naque la cidad e.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publica ção.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua public~ çao.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-**Art. 39** - Revog am-se as dispo siçõe s em contr ário.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de novembro de 1988; 1008 da Proclamação da República.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pesso a, 30 de novem bro de 1988; 1009 da Procl amaç ão da Repú blica .
+TARCISIO DE MIRANDA BURITY GOVERNADOR
 
-..\_f-- \_,L z\_ TARC ISIO DE MIRANDA BURITY GOVERNADOR
+Waldyr Lira dos santos Lima Secretário da Justiça
 
-Waldy r Lira dos Se etári o da J
+e Benevidel
 
-ide abine te v 1
+soton Henriques de da Bene jvL1 PUBLICATO NO D. OFICIAL
 
-L . OFla.A CI\ n o NO D \TA PUBLI \: ·, r,-. D 19.:ff. ! \_\_. \_ ! J L NADOR Em\_ O/ ~,. i .
+COVA DITA
 
-. ; ; O GO VER
+12 / 19 P8
+
+I!!. DO GOVERNADOR GABININ E

@@ -13,74 +13,84 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.227, de 21 de setembro de 2010
 
-CertiJi c::. . ~C rF.! 05 devidos ti,.,s, lh ;í: r;::. :,'
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-I':; - . ~,-
+Certifico, para os devidos fins, Que vair
 
-fl.'& ./
+LEI foi publicada no DOE, nesta Data 20 102 1201 a sucatá Gerência Executiva de Registro de /tos e
 
-LEI lo! P'jo!:ca da no DOE. , 1l"GI8 (lali>
+LEI N° 9.227 , DE 21 DE SETEMBRO Legislacägot 261 fivil do Gevernador
 
-'~5%: - . ./""~ :JM , ..é.-"--l..Y.\ ... " \ \_ ,,,. ~ c'\ '-" \:z.\-... \_.\_ ., Gcréncía E X1:tcIJl!va dO Regi::, !r'J d::! I" ~O:; i~ l r9'Slaç5c><l"'f'.<V<~ /tivil cJo Cc·ver",;,);)'
+AUTORIA: DEPUTADO RANIERY PAULINO
 
-LEI N" 9.227 ' DE!. 21 DE SETEMBRO UIÇ.ro •. AUTORIA: DEPUTADO RAN"IERY PAULINO
+Dispõe sobre a vedação para ocupar os cargos ou funções de Secretários de Estado, Despesas, Diretores
 
-Dispõe sobre a vedação para ocupar os cargos oU [W1ÇÕCS de Secretários de Estado, Ordcnadores de Despesas, Diretores de Empresas Estatais, Sociedades dI' Economia Mista, Fundações e Autarquias do Estado da Paraíba, c (lá outras providências,
+Empresas Estatais, Sociedades de Economia Mista, Fundações e Autarquias do Estado da Paraíba, e dá outras providências.
 
-O GOVERNADOR DO ESTADO DA PAR AÍBA:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Pod eI" Legislativo decreta e eu sanciono a s eguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Ficam vt!dados de ocupar cargos ou funções de Secre lários de Estado, Ordenadores de Despesas, Diretores de Empresas Es tatais, Sociedades de Economia Mista. Fundações e Autarquias do Estado da ParaO.l a os que esti ve rem inclu ídos nas seguintes hipóteses que visam proteger a probidade! e a moral id ade administrati vas :
+**Art. 1º** Ficam vedados de ocupar cargos ou funções de Secretários de Estado, Ordenadores de Despesas, Diretores de Empresas Estatais, Sociedades de Economia Mista, Fundações e Autarquias do Estado da Paraíba os que estiverem incluídos nas seguintes hipóteses que visam proteger a probidade e a moralidade administrativas:
 
-I - os agenles políticos que perderem seus cargos eletivos por infringênc ia a di spositivo da Constituição Fedeml. da Constituição Estadual ou da Lei Org5n ica do Muni cípio, no período remanescente e nos 8 (o ito) anos subscquentes ao lérmino do mand ato para a qual tenham sido eleitos:
+I - os agentes políticos que perderem seus cargos eletivos por infringência a dispositivo da Constituição Federal, da Constituição Estadual ou da Lei Orgânica do Município. no período remanescente e nos 8 (oito) anos subsequentes ao término do mandato para a qual tenham sido eleitos:
 
-II - os que tenham contra sua pessoa representação ju lgada procedelll e pela Justiça Eleitoral, em deci são transitada cm ju lgado ou proferida por 6rgão co leg iado, em processo de apuração de. abuso do poder econômico ou político, para a eleição na qual concorre m ou tenham sido diplomados, pe.lo prazo de 8 (oi to) anos a contar da dec isão: JIl - os que forem condenados, em decisão ITansiwcla em julgado ou proferida por órgão judicial colegiado, desde a condenação até o transcurso. do praz.o rle S (oi rol anos após o cumprimento da pena. pelos crimes de:
+I1 - os que tenham contra sua pessoa representação julgada procedente pela Justiça Eleitoral, em decisão transitada em julgado ou proferida por órgão colegiado, em processo de apuração de abuso do poder econômico ou político, para a cleição na qual concorrem ou tenham sido diplomados, pelo prazo de 8 (oito) anos a contar da decisão;
 
-a) contra a economia popular, a fé pública. a admini stração púb lica e o pal rimõnio público:
+I11 - os que forem condenados, em decisão transitada em julgado ou proferida por órgão judicial colegiado, desde a condenação até o transcurso. do prazo de 8 (oito) anos após o cumprimento da pena, pelos crimes de:
 
-h) contra o parrimõnio privado, o sistema fina nce iro, o mercad o de capilai s e os previstos na lei que regula a falência:
+a) contra a economia popular, a fé pública, a administração pública e o patrimônio público;
 
-c) contra o meio ambiente e a saúde pública:
+b) contra o patrimônio privado, o sistema financeiro, o mercado de capitais e os previstos na lei que regula a falência:
 
-d) eleitorais, para os quai s a lei comine pena privativa de liberdade:
+c) contra o meio ambiente e a saúde pública;
 
-e) de ahu so de au torid ade , nos casos em que ho uver condenação fI perda do cargo ou h inabililação para o exerc ício de fun ção pública;
+d) eleitorais, para os quais a lei comine pena privativa de liberdade:
 
-f) de lavagem ou ocu ltação de bens. direitos e va lores:
+e) de abuso de autoridade, nos casos em que houver condenação à perda do cargo ou à inabilitação para o exercício de função pública;
 
-g) de lráfico de enlorpecenles c drogas afins. racismo, tortura, terrori smo c hediondos:
+f) de lavagem ou ocultação de bens, direitos e valores:
 
-h) de reduçiio à cond ição an<Í loga '1de escraVO:
+g) de tráfico de entorpecentes e drogas afins. racismo, tortura, terrorismo e hediondos:
 
-i) conlra a vida e fi di gn.idade sex ual; e
+h) de redução à condição análoga à de escravo:
 
-j) praticados por organização criminosa . quadrilha ou hando:
+i) contra a vida e a dignidade sexual; e
 
-IV \_ os que forem d"c\arados indignos do oficial ato. ou com ele incompatíveis, pelo prazo de 8 (oito) anos: . ' . . \_, .
+j) praticados por organização criminosa, quadrilha ou bando:
 
-V- os que ti verem suas contas relatlvas ao exerclclo de cargo,. Oll funçocs públicas rejeitadas por irregul aridade insanável que configurc ato doloso de Jlnprob ld ade administrativa. e por decisão irrecOITível do órglio competente, salvo se es ta houver s:do suspensa ou anul ada pelo Poder Jucliciário, peJo praz.o de 8 (.:'ito) ,anos a co ntar da declsao: VI \_ os detentores de cargo na admmlstraçao pubhca (!treta. Inc!treta O ll funda cional. que beneficiarem a si ou a terceiros. pelo abuso do podcr cconômic.:,o ~u potítico . que forem condcnados cm dec isão tramitada em julgado ou profenda por orguo jud icial co legiado, paru a eleição na qual concorrem ou tenllUlTI SIdo dIplomados. pelo prazo de 8 (oito) anos a contar da decisão;
+IV - os que forem declarados indignos do oficialato, ou com ele incompatíveis, pelo prazo de 8 (oito) anos:
 
-VlI - os que forem condenados. em dec isão transitada em julgado ou proferida por órgão colegiado da Justiça Eleitoral. por corrupção elcitoral. po r captação ilícita de sufrágio, por doação. captação ou gastos ilíci tos úe recursos de campanha ou por condllta vedada aos agentes públicos em campanhas eleitorais que impli quem cassação do re gistro ou do diploma. pelo prHZo de 8 (oito) anos a contar da e leiçiío;
+V- os que tiverem suas contas relativas ao exercício de cargos ou funções públicas rejeitadas por irregularidade insanável que configure ato doloso de improbidade administrativa, e por decisão irrecorrível do órgão competente, salvo se esta houver sido suspensa ou anulada pelo Poder Judiciário, pelo prazo de 8 (oito) anos a contar da decisão;
 
-VIII - os agemes políticos que renunciarem a seus mandatos desde o oferecimento de representação ou petição ç.apaz de autorizar a abertura de processo por in fringência a disposiLivo da Consti tuição Federal, da Constituição Estadual. da Lei Orgânica do Di strito Federal ou da Lei Orgânica do Muni cípio. pc:lo prazo de 8 (oito) anos a contar da renúncia;
+VI - os detentores de cargo na administração pública direta, indireta ou fundacional, que beneficiarem a si ou a terceiros, pelo abuso do poder econômico ou político, que forem condenados em decisão transitada em julgado ou proferida por órgão judicial colegiado, para a eleição na qual concorrem ou tenham sido diplomados. pelo prazo de 8 (oito) anos a contar da decisão;
 
-IX - os que forem condenados" suspensão dos direitos pollt ieos, em decisão tra nsi tada em julgado Ou proferida por órgão judicial colegiado. por aro doloso de iIl1probiúade admi ni strati va que importe lesão ao patrimônio público e enriquecimen to ilíci to. desde a condenação ou o trânsito em julgado até o transcurso do pra7.0 de 8 (oito) anos após o cu mprimento da pena:
+VII - os que forem condenados. em decisão transitada em julgado ou proferida por órgão colegiado da Justiça Eleitoral, por corrupção eleitoral, por captação ilícita de sufrágio, por doação, captação ou gastos ilícitos de recursos de campanha ou por conduta vedada aos agentes públicos em campanhas eleitorais que impliquem cassação do registro ou do diploma, pelo prazo de 8 (oito) anos a contar da eleição;
 
-X - os qu e forem excluídos do exercício da pro fissão. por dec isão sancionatória do órgão profissiona l compe.tente. em decon'ência de infração ético- proli ssionaJ. pelo prazo de 8 (oito) anos. salvo se o alO houver sido anu lado ou suspcn,o pelo Pode r Judiciário:
+VIII - oS agentes políticos que renunciarem a seus mandatos desde o oferecimento de representação ou petição capaz de autorizar a abertura de processo por infringência a dispositivo da Constituição Federal, da Constituição Estadual, da Lei Orgânica do Distrito Federal ou da Lei Orgânica do Município, pelo prazo de 8 (oito) anos a contar da renúncia;
 
-XI - os que forcm condenados, em decisão trans it ada em jul gado ou proferida por órglio judicial co legiado, em razão de terem desfeito Ou simulado desfazer vínculo conj ugal ou de urüão estável para evitar caracterização de inelegibilidade, pelo prazo de 8 (oito) anos após a decisão que reconhecer ti rraude: X II - os que forc lII demitidos do serviço público em decolTência de processo administrativo ou judicial. pelo prazo de 8 (oito) anos, contado da decisão, salvo se (l ato houver sido suspenso ou anulado pelo Poder Judiciário:
+IX - os que forem condenados à suspensão dos direitos políticos, em decisão transitada em julgado ou proferida por órgão judicial colegiado, por ato doloso de improbidade administrativa que importe lesão ao patrimônio público e enriquecimento ilícito, desde a condenação ou o trânsito em julgado até o transcurso do prazo de 8 (oito) anos após o cumprimento da pena;
 
-XIII - ti pes soa física e os dirigt' ll\es de pessoas jurídicas responsiíveis por c1oaçõe.1 eleitorais tidas por ilegais Jlor decisào transitada em julgado ou proferi da Jlor 6rgiio co legiado da Justiça Eleitoral pelo prazo de 8 (oito) anos após a decisão; X l V - os magistrados e os membros do Ministério Público que rorem aposentados co mpulsoriamente por decisfi o sanciona tória. que tenham perdido o cargo po r sentença ou que tenham pedido exoneração ou aposellladoria voluntá ri a na pendência de processo administrativo di scipli nar. pelo prazo de 8 (oito) anos;
+X - os que forem excluídos do exercício da profissão. por decisão sancionatória do órgão profissional competente, em decorrência de infração ético-profissional, pelo prazo de 8 (oito) anos, salvo se o ato houver sido anulado ou suspenso pelo Poder Judiciário:
 
-Par{lgral'o único A vedação prevista no inci so lI! , alínea "a" . dcste art igo. não se apl ica aos crimes culposos c àqucles definidos em lei como de menor potenc ial ofC'JlSivo, nem aos crimes' de ação penal privada.
+XI - os que forem condenados, em decisão transitada em julgado ou proferida por órgão judicial colegiado, em razão de terem desfeito ou simulado desfazer vínculo conjugal ou de união estável para evitar caracterização de inelegibilidade, pelo prazo de 8 (oito) anos após a decisão que reconhecer a fraude;
 
-Art. 2" O !vlinistério Públi co Estadual deveriÍ manter o acompanhamento das nomeações rea lizadas pelo Govern ador do Estado da Paraíba para os car gos ou funções públicas especificadas no arl. I", a rim de verificw' eventuais desc umprimentos. promovendo. quundo for o caso. a devida responsabili zaçào.
+XII - os que forem demitidos do serviço público em decorrência de processo administrativo ou judicial. pelo prazo de 8 (oito) anos, contado da decisão, salvo se o ato houver sido suspenso ou anulado pelo Poder Judiciário;
 
-Art. ) " Esta Lei entra em vigor na data de sua publicução.
+XIII - a pessoa física e os dirigentes de pessoas jurídicas responsáveis por doações eleitorais tidas por ilegais por decisão transitada em julgado ou proferida por órgão colegiado da Justiça Eleitoral pelo prazo de 8 (oito) anos após a decisão;
 
-ArL 4" Revog.am-sc as disposições em con trário.
+XIV - os magistrados e os membros do Ministério Público que forem aposentados compulsoriamente por decisão sancionatória, que tenham perdido o cargo por sentença ou que tenham pedido exoneração ou aposentadoria voluntária na pendência de processo administrativo disciplinar, pelo prazo de 8 (oito) anos:
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍ BA . em João Pessoa. 21 de sete mbro, de 20 10; 122" da Proc17Ção da República.
+**Parágrafo único** A vedação prevista no inciso III, alínea "a". deste artigo, não se aplica aos crimes culposos e àqueles definidos em lei como de menor potencial ofensivo, nem aos crimes de ação penal privada.
 
-LUIZ SIL VIO R~~I:;~~~N?oR Governador em exercício
+**Art. 2º** O Ministério Público Estadual deverá manter o acompanhamento das nomeações realizadas pelo Governador do Estado da Paraíba para os cargos ou funções públicas especificadas no art. 1°, a fim de verificar eventuais descumprimentos promovendo, quando for o caso, a devida responsabilização.
+
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação.
+
+**Art. 4°** Revogam-se as disposições em contrário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 21 de setembro, de 2010; 122° da Proclamação da República.
+
+LUIZ SILVIO RAMALHO JÚNÍOR
+
+Governador em exercício

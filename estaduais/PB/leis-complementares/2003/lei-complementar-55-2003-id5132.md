@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 55, de 24 de novembro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO DIÀRIO OFICIAL NESTA DATA
 
 Em J7j/Jj !03 GABiNETE CIVIL DO GOVERNADOR

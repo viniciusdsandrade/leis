@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.615, de 30 de junho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 8.6i!> , DE 30 DE JUNHO DE 2008
 
 Dispõe sobre a criação do Serviço Voluntá rio Ambiental no âmbito do Estado da Paraíba e dá outl'as providências.

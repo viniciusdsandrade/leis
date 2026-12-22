@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.217, de 29 de dezembro de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 , ASSEMBLEIA LEGISLA , TIVA ESTADO DA PARAIBA
 
 LEI Nº 6.217 DE 29 DE DEZEMBRO DE 1995

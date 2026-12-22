@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 124, de 03 de outubro de 2014
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~E CO/IPLWEY' D í" ". r· :
 
 r \_ l é cJ~..!2.!:1.JJQJ~tf (ó5LoL.JA9'OI :sós-- ESTADO DA PARAÍBA ( "~,' . - "

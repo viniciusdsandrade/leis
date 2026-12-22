@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 91, de 29 de outubro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico. para \,15 devidos r;.n.s, Que est?
 
 LEI COMPLEMENTAR l0' p"blic.da no DOE. nzsl'o,,'" \_:;J,O \_\ . , L/o k 'l ~ ~ ( q.\_~Y' C?l..Jol-O\"'~ \_ \_\_ Gerência EXCcülivB. ce Regslro de Atos e leglsla ~o da Casa Civil do Governad"r

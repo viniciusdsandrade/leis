@@ -128,6 +128,10 @@ class Rotulos(unittest.TestCase):
     def test_numero_pela_sequencia(self):
         r = leiaute.rotulos_em_sequencia
         self.assertEqual(r("Art. 19 Fica\n\nArt. 2º Esta\n"), "Art. 1º Fica\n\nArt. 2º Esta\n")
+        self.assertEqual(r("Art. 1º Fica\n\nArt. 28 Esta\n\nArt. 38 Esta\n\nArt. 45 Esta\n"), "Art. 1º Fica\n\nArt. 2º Esta\n\nArt. 3º Esta\n\nArt. 4º Esta\n")
+        self.assertEqual(r("Art. 1e - Fica\n\nArt. 28 Esta\n\nArt. 3º Esta\n").split("\n\n")[1], "Art. 2º Esta")
+        self.assertEqual(r("Art. 3º O\n\nArt. 4e - As\n\nArt. 58... (VETADO)\n\nArt. 6º Os\n").split("\n\n")[1:3], ["Art. 4º - As", "Art. 5º ... (VETADO)"])
+        self.assertEqual(r("Art. 8º O\n\nArt. 98 Esta\n\nArt. 10 Os\n").split("\n\n")[1], "Art. 9º Esta")
         alteracao = "Art. 1º A lei passa a vigorar assim:\n\nArt. 29 Fica\n\nArt. 30 Fica\n\nArt. 2º Esta\n"
         self.assertEqual(r(alteracao), alteracao)
         self.assertEqual(r("Art. 1º O\n\nArt. 2º O\n\nArt. 3º Fica\n\nArt. A\"' As\n\nArt. 5º Esta\n").split("\n\n")[3], "Art. 4º As")

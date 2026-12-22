@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.162, de 11 de junho de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI W 9.162 , DE 11 DE JUNHO DE 2010 AUTORIA: DEPUTADO JOÃO GONÇALVES
 
 Reconhece de Utilidade Pública a Associação de Desenvolvimento Comunitário de Santo André- ADECOSA, localizada no Município de Santo André, neste Estado.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.289, de 11 de julho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certjfico . para os devidos fins. que esta
 
 LEI foj pUblicada no DOE. nesta Data /.2 I Oj I O t , k Gerência E)(Juliva de Registro de Atos e Leglslaç.~0 d3 Casa Civil do Governador

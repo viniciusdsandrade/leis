@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.305, de 02 de julho de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 , ESTADO DA PARAIBA
 
 LEINº 6.305 , DE 02 DE JULHO DE 1996

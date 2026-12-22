@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.778, de 08 de junho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9.778 , DE 08 DE JUNHO DE 2012 AUTORIA: DEPUTADO DOMICIANO CABRAL
 
 Institui o Prêmio Paraibano de Qualidade da Gestão - I'I>QG no âmbito do Estado da Paraíba.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.844, de 06 de julho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9.844 ,DE 06 DE JULHO DE 2012 AUTORIA: DEPUTADO RANlERV PAULINO
 
 Dispõe sobre campanha permanente de divulgação da Tarifa Social de Ene'·gia Elétrica no Estado da Paraíba e dá ouh·as providências.

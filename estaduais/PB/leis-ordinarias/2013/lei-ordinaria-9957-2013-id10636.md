@@ -13,34 +13,60 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.957, de 11 de janeiro de 2013
 
-LEIN° 9.957 ,DE 11 DE JANEIRO DE 2()13. AUTORIA: DEPlJTADA EVA GOUVEIA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Dispõe sobre li oferta de merenda escolar diferenciada para alunos das escolas públicas do Estado da Paraíba portadores do dia betes
+Certifico, para os devidos fins, que esia L.El loi publicada no DOE, Nesta Deu» 1311213
 
-O GOVERNADOR DO ESTADO DA PARAÍUA:
+Gerência Erecutiva de Registro di o Legiação de Caet Chil do Cocor
 
-Fnço snbcr que o Poder Lcgislativo decl'ctn c cu sanciono a seguinte Lci:
+ESTADO DA PARAÍBA
 
-Art. 1" Fica instituída a obrigatoriedade das escolas públicas da rede estadual de ensino de oferecer merenda escolnr diferenciada, orientada por nutrici onista e/ou e ndocrinol ogista. para crianças e adolescentes portadores do diabetes.
+LEI N° 9.957 , DE 11 DE JANEIRO DE 2013.
 
-Art. ZO Fica ainda instituída a exigência de informações no ato da matrícula, transferência ou qualquer outra forma dc ingresso na escola, de alunos portadores do diabetes ou de qualquer olltra doença que exija atenção especial quanto à sua ai imentação
+AUTORIA: DEPUTADA EVA GOUVEIA
 
-**Art. 30** Os pais Oll respons ávei s pelos alunos portadores deverão compartilhar com a escola, informações cspecílicas sobre a rotina prescrita pelo médico para a criança e/oll adolescente pOlia dor do diabetes Oll qualquer outra doença que exija atençiio cspecial quanto à sua alimentação.
+Dispõe sobre a oferta de merenda escolar diferenciada para alunos das escolas públicas do Estado da Paraíba portadores do diabetes
 
-Art. 4" A escola lica obrigada ainda a orit:ntar/trt:inar seus professores quanto a: I()
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-1 - liberar a criança diabética para Ir ao banheiro, sempre que este relatar a necessidade de faze-lo ;
+Faço saber que o Poder Legislativo decreta e eu
 
-Il - incentivar o rtutomonitoramcnto; IH - prestar auxílio na aplicação da insulina ou outro med icamento, devidamente prescrito c orientado pelos pais ou responsáveis, caso necessário;
+sanciono a seguinte Lei:
 
-IV - observar e acompanhar o plano nlimentnr c o horário correto para arcai ização do lanche ou refeição;
+**Art. 1°** Fica instituída a obrigatoriedade das escolas
 
-**Art. 5°** !\ escola que possuir cm se u corpo disccnte criança e/ou adolescente portador do diabetes, deverá incluir em seu currículo escolar informações sobre fi doença, sua relaçiio com a obcsidade c desta com a má alimentação, como ['orma de evitar o preconceito co ntra os portadores da doença pela ausência de informações.
+públicas da rede estadual de ensino de oferecer merenda escolar diferenciada, orientada por nutricionista e/ou endocrinologista, para crianças e adolescentes portadores do diabetes.
 
-**Art. 6°** Esta Lei entra em v igor na data de sua publicação
+**Art. 2°** Fica ainda instituída a exigência de
 
-PALÁCIO DO GOVERNO DO ESTADO DA
+informações no ato da matrícula, transferência ou qualquer outra forma de ingresso na escola, de alunos portadores do diabetes ou de qualquer outra doença que exija atenção especial quanto à sua alimentação
 
-l'ARAÍDA, em João Pessoa, 11 de janeiro , de 2013; 125 da Proclamação da ~.I.blica. , ') (
+**Art. 3°** Os pais ou responsáveis pelos alunos
 
-\{~ ~~~~ RICARDO VlElRA COUTINHO r;ovcrll:Jdor
+portadores deverão compartilhar com a escola, informações específicas sobre a rotina prescrita pelo médico para a criança e/ou adolescente portador do diabetes ou qualquer outra doença que exija atenção especial quanto à sua alimentação.
+
+**Art. 4°** A escola fica obrigada ainda a orientar/treinar
+
+seus professores quanto a:
+
+ESTADO DA PARAÍBA
+
+1 - liberar a criança diabética para ir ao banheiro, sempre que este relatar a necessidade de fazê-lo;
+
+II - incentivar o automonitoramento;
+
+III - prestar auxílio na aplicação da insulina ou outro medicamento, devidamente prescrito e orientado pelos pais ou responsáveis, caso necessário;
+
+IV - observar e acompanhar o plano alimentar e o horário correto para à realização do lanche ou refeição;
+
+**Art. 5°** A escola que possuir em seu corpo discente criança e/ou adolescente portador do diabetes, deverá incluir em seu currículo escolar informações sobre a doença, sua relação com a obesidade e desta com a má alimentação, como forma de evitar o preconceito contra os portadores da doença pela ausência de informações.
+
+**Art. 6°** Esta Lei entra em vigor na data de sua publicação
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 11 de janeiro , de 2013; 125° da Proclamação da República.
+
+Icando Cantil
+
+RICARDO VIEIRA COUTINHO
+
+Governador

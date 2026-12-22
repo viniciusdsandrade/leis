@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.438, de 14 de setembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certi~co, para os devidos fins, que esla
 
 LEI foi publicada no DOE, Ne.tat i C55;:l.J211. =~~~~~'-'''''~:-::7:'v;.s2t..-\_AO \_\_ Ge nela Executiva de Registro de Atos e Leglalaçlo da Casa CI .... II do GQvernadQf

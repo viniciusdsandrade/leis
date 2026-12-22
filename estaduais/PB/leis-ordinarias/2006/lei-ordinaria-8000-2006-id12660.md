@@ -13,22 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.000, de 27 de abril de 2006
 
-"O 01t.r.l10 OFIClf>.L pUBUC~00 .. NES1A OATA 6 . !).~ 4 EM .\_ ... ·-I···d·· \_..•....... o .\_ C"sa CIV\ ' o Governa dor ESTA DO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N° 8 . 000 ,DE 27 DE ABRIL DE 2006
+LEI N° 8.000 , DE 27 DE ABRIL
 
-Concede Título de Cidadã Paraibana à Senhora TUJereza Madalena e dá outras providências.
+Concede Título de Cidada Paraibana à Senhora Thereza Madalena e dá outras providências.
 
-o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-**Art. 10** Fica concedido ~ Titulo de <cWlldâ Pat~jbMa à Senhora Thereza Madalena, pelos relevantes serMiços p~tadós aQ Estado.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. r Esta Lei entra em vigor na data de sua publicação.
+**Art. 1º** Fica concedido o Título de Cidada Paraibana à Senhora Thereza Madalena, pelos relevantes serviços prestados ao Estado.
 
-Art. 3" Revogam-se as disposições em contrário.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO 00 ESTADO DA PARAÍBA, em João Pessoa, 27 de abril de 2006~ ll8° da Proclamação da República.
+**Art. 3°** Revogam-se as disposições em contrário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de abril de 2006; 118° da Proclamação da República.
 
 Governador
 
-I~
+PUBLICADO NO DIÁRIO OFICIAL NESTA DATA 4 00. EM: 38 ..... Governador Casa Civil do DE 2006

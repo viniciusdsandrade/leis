@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 36, de 11 de junho de 2014
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAÍBA ASSEMBLEIA LEGISLATIVA "Casa de Epitácio Pessoa"
 
 EMENDA CONSTITUCIONAL Nº 36, DE 11 DE JUNHO DE 2014.

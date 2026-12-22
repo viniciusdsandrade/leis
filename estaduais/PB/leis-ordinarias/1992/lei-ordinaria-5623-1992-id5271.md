@@ -13,82 +13,89 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.623, de 06 de julho de 1992
 
-GOVÊRNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.623 , de 06 de julho de 19 92
+LEI N.° 5.623 , de 06 de julho de 1992
 
-INSTITUI O FUNDO ESTADUAL DE CI~NCIA E TECNOLOGIA (FECT).
+INSTITUI O FUNDO ESTADUAL DE CIENCIA E TECNOLOGIA (FECT).
 
-O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lO - Fica instituído o Fundo Estadual de Ciência e Tecnologi a da Paraíba (FECT).
+**Art. 1º** - Fica instituído o Fundo Estadual de Ciência e Tecnologia da Paraiba (FECT).
 
-**Art. 20** - O Fundo Estadual de Ciência e Tecnologi a da Paraíba (FECT) tem por finalidade apoiar financiam ento de programas e projetos de pesquisas e desenvolv imento, que sejam considera dos, por maioria simples do Conselho Estadual de Ciência e Tecnologi a (CECT), de relevância para o desenvolv imento científico e tecnológic o do Estado.
+**Art. 2º** - O Fundo Estadual de Ciência e Tecnologia da Paraíba (FECT) tem por finalidade apoiar financiamento de programas e projetos de pesquisas e desenvolvimento, que sejam considerados, por maioria simples do Conselho Estadual de Ciência e Tecnologia (CECT), de relevância para o desenvolvimento científico e tecnológico do Estado.
 
-**Art. 30** - O apoio financeiro a que se refere o artigo anterior será concedido a instituiçõ es de ensino, pesquisa e desenvolviment o, formalmen te constituíd as, públicas ou privadas, em operação no Estado da Paraíba, de acordo com os critérios , mecanismo s e procedime ntos do Plano de Ciência e Tecnologi a.
+**Art. 3º** - O apoio financeiro a que se refere o artigo anterior será concedido a instituições de ensino, pesquisa e desenvolvimento, formalmente constituídas, públicas ou privadas, em operação no Estado da Paraíba, de acordo com os critérios, mecanismos e procedimentos do Plano de Ciência e Tecnologia.
 
-**Art. 40** - Constitui rão recursos do FECT:
+**Art. 4º** - Constituirão recursos do FECT:
 
-I - 2,5% (dois e meio por cento), da receita líquida corrente do Estado (art. 224, parágrafo 3 , da Constituiç ão Estadual) ;
+I - 2,58 (dois e meio por cento), da receita líquida
 
-CAE/nvs
+corrente do Estado (art. 224, parágrafo 39, Constituição Estadual) ;
 
-~ NO D. OFICIAL DESTA D~Y, .. 1!{1 -·--· ~1 V/ "-.--·•··
+CAE/nvs RELICADO NO D. OFICIAL
 
--2- zaç ões e qua l-
+DESTA DATA 07 :
 
-II - jur os, div ide ndo s, ind eni da apl ica - que r out ra rec eit a dec orr ent e ção dos rec urs os do Fun do;
+QUANETE NA DO COM ANAD
 
-çõe s da Un ião ,
+-2-
 
-III - doa çõe s, rep ass es e sub ven ou de agê g do Est ado , de out ras ent ida des nto cie n- cia s de fom ent o ao des env olv ime ou est ran tif ico e tec nol ógi co, nac ion ais gei ras ;
+II - juros, dividendos, indenizações e qualquer outra receita decorrente da aplicação dos recursos do Fundo;
 
-os ou rec urs os a
+III - doações, repasses e subvenções da União, do Estado, de outras entidades ou de agên cias de fomento ao desenvolvimento científico e tecnológico, nacionais ou estran geiras;
 
-IV - em pré stim os, fin anc iam ent em ; fun do per did o, de qua lqu er orig
+IV - empréstimos, financiamentos ou recursos a fundo perdido, de qualquer origem;
 
-de orig em in-
+V - outras fontes de recursos de origem in-
 
-V - out ras fon tes de rec urs os ter na ou ext ern a.
+terna ou externa.
 
-am ent ária re- Par ágr afo úni co - A dot açã o orç
+Parágrafo Único - A dotação orçamentária referida no item I será consignada de forma progressiva, nos próximos três anos, de acordo com os seguintes valores: 1992 - 18 • (hum por cento): 1993 - 1,58 (hum e meio por cento); 1994 - 2,58 (dois e meio por cento).
 
-xi-a de form a pro gre ssi va, nos pró fer ida no item I ser á con sig nad (hum trê s ano s, de aco rdo com os seg uin tes val ore s: 199 2 - 1% mos (do is mei o por cen to) ; 199 4 - 2,5% por cen to) ; 199 3 - 1,5% (hum e e mei o por cen to) .
+**Art. 5º** - O saldo disponível da conta especial "Fundo Estadual de Ciência e Tecnologia" poderá ser aplicado no mercado financeiro, através de banco integrante da rede bancaria Federal ou Estadual, revertendo ao Fundo o resultado dessas aplicações.
 
-con ta esp e- Art . 5Q - O sal do dis pon ive l da ica do l "Fu ndo Est adu al de Ciê nci a e Tec nol ogi a" pod erá ser apl cia cá- de ban co int egr ant e da red e ban no mer cad o fin anc eir o, atr avé s des sas ndo ao Fun do o res ult ado ria Fed era l ou Est adu al, rev erte apl ica çõe s.
+**Art. 6º** - A aplicação dos recursos do FECT
 
-os do FECT Art . 6Q - A apl ica ção dos rec urs selh o IlCDDmas est abe lec ida s pel o Con obe dec erá dir etr ize s, pla nos e ado r adu al de Ciê nci a e Tec nol ogi a (CE CT) , pre sid ido pel o Gov ern Est do Est ado .
+obedecerá diretrizes, planos e normas estabelecidas pelo Conselho Estadual de Ciência e Tecnologia (CECI), presidido pelo Governador do Estado.
 
-os do FECT Art . 7Q - A apl ica ção dos rec urs ão: obe dec erá a seg uin te dis trib uiç
+**Art. 7º** - A aplicação dos recursos do FECT
 
-a Fun daç ão Ceg
+obedecerá a seguinte distribuição:
 
-I - 20% (vi nte por cen to) par a Par aib a- tro de Tec nol ogi a Ind ust ria l da Pla no de FUN CET I, me dia nte apr ova ção de al de Ciê n- Ap lica ção pel o Con selh o Est adu cia e Tec nol ogi a;
+I - 208 (vinte por cento) para a Fundação Cen tro de Tecnologia Industrial da Paraíba- FUNCETI, mediante aprovação de Plano de Aplicação pelo Conselho Estadual de Ciência e Tecnologia;
 
-a a Fun daç ão de
+II - 208 (vinte por cento) para a Fundação de Apoio à Pesquisa - FAPESO, mediante aprovação de Plano de Aplicação pelo Conselho
 
-II - 20% (vi nte por cen to) par dia nte apr o- Apo io à Pes qui sa - FAP ESQ , me o Con selh o vaç ão de Pla no de Ap lica ção pel
+-3-
 
--3- Est adu al de Ciê nci a e Tec nol ogi a;
+Estadual de Ciência e Tecnologia;
 
-III - 60% (se sse nta por cen to) par a o CONSELHO ESTADUAL DE CitN CIA E TECNOLOGIA, par a a- plic açã o med iant e cot ejo e ava liaç ão dos pro gram as set ori ais de Ciê nci a e Tec nol o- gia enc ami nha dos pel as Sec reta rias de Estad o, Em pres as e Uni dad es de Pes qui sa e Des env olv ime nto Est ata is, bem com o pel a FAPESQ, FUNCETI e UEPB - Uni ver sida de Estad ual da Par aíb a.
+III - 608 (sessenta por cento) para o CONSELHO ESTADUAL DE CIENCIA E TECNOLOGIA, para aplicação mediante cotejo e avaliação dos programas setoriais de Ciência e Tecnologia encaminhados pelas Secretarias de Estado, Empresas e Unidades de Pesquisa e Desenvolvimento Estatais, bem como pela FAPESO, FUNCETI e UEPB - Universidade Estadual da Paraíba.
 
-Par ágr afo úni co - Os rec urs os, qua ndo dis po- nív eis , ser ão rep ass ado s à FUN CET I, à FAPESQ e ao CECT, man tida em cad a tran sfe rên cia , a pro por cio nal ida de a que se ref ere est e art i- go.
+Parágrafo Único - Os recursos, quando disponíveis, serão repassados à FUNCETI, à FAPESO e ao CECT, mantida em cada transferência, a proporcionalidade a que se refere este artigo.
 
-Art . 80 - Os rec urs os do FECT ser ão exc lus i- vam ente orie nta dos par a inv esti me nto s em Ciê nci a e Tec nol ogi a bem com o par a o cus teio de ativ ida des de Pes qui sa e des env olv ime nto , não pod end o ser apl ica dos par a pag ame nto de folh a de pes soa l reg u- lar das Fun daç ões , Em pres as, Ins titu tos e Õrg ãos das Sec reta rias de Est ado , ou par a con stru ção de obr as civ is, a men os que exp res sarn ente apr ova do pel o Con selh o Est - adu al de Ciê nci a e Tec nol ogi a - CECT e san cio nad o pel o Gov erna dor do Est ado .
+**Art. 8º** - Os recursos do FECT serão exclusivamente orientados para investimentos em Ciência e Tecnologia bem como para o custeio de atividades de Pesquisa e desenvolvimento, não podendo ser aplicados para pagamento de folha de pessoal regular das Fundações, Empresas, Institutos e Orgãos das Secretarias de Estado, ou para construção de obras civis, a menos que expressamente aprovado pelo Conselho Estadual de Ciência e Tecnologia - CECT e sancionado pelo Governador do Estado.
 
-Art . 90 - Gra tifi caç ões e car gos com issi ona - dos pod erão ser pag os com rec urs os do FEC T, des de que apr ova dos em núm ero, fun ção e val or pel o Con selh o Est adu al de Ciê nci a e Tec no- log ia, obe dec ida s as norm as adm inis trat iva s vig ent es no Est ado .
+**Art. 9º** - Gratificações e cargos comissionados poderão ser pagos com recursos do FECT, desde que aprovados em número, função e valor pelo Conselho Estadual de Ciência e Tecnologia, obedecidas as normas administrativas vigentes no Estado.
 
-Art . 10 - A Sec reta ria Exe cut iva do CECT, de- sem pen had a pel a Sec reta ria da Ind úst ria, Com érci o, Tur ism o, Ciê n- cia e Tec nol ogi a, res pon sab iliz ar- se- á pel o apo io ger enc ial, téc - nic o e adm inis trat ivo do FEC T.
+**Art. 10** - A Secretaria Executiva do CECT, desempenhada pela Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia, responsabilizar-se-á pelo apoio gerencial, técnico e administrativo do FECT.
 
-Art . 11 - Fic a ext into o Fun do de Des env olv i- men to Cie ntíf ico e Tec nol ógi co do Est ado da Par aíb a - FDC T, cria do pel a Lei no 4.4 16, de 27 de ago sto de 198 2.
+**Art. 11** - Fica extinto o Fundo de Desenvolvimento Científico e Tecnológico do Estado da Paraíba - FDCT, criado pela Lei nº 4.416, de 27 de agosto de 1982.
 
-Par ágr afo úni co - O pat rim ôni o mo bili ário e imo bili ário per ten cen te ao Fun do de que tra ta o "ca put " des te artigo inc orp ora r-se -á ao FEC T.
+Parágrafo Único - O patrimônio mobiliário imobiliário pertencente ao Fundo de que trata o "caput" deste artigo incorporar-se-á ao FECT.
 
 -4-
 
-**Art. 12** - Esta Lei entra em vigor na data de sua publica ção, revoga das as dispos ições em contrá rio.
+**Art. 12** - Esta Lei entra em vigor na data de
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa , 06 de julho de 1992; 104Q da Proclam ação da República.
+| sua publicação, revogadas | disposições em contrário. |  |
+|---|---|---|
+|  | PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em |  |
+| João Pessoa, 06 de julho | de 1992; 104º da Proclamação da | Repú- |
 
-GOVERNADO
+blica.
+
+Ao inte NALDO CUNHA LIMA
+
+GOVERNADOR

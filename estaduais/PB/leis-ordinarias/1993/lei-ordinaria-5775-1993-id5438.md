@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.775, de 12 de julho de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 lt GOVERNO DA PARAÍBA
 
 LEI N.º 5. 775 , de 12 de julho de 1993
@@ -29,7 +31,7 @@ lQ - Fica assegurado o livre acesso dos fiscais § às dependências onde estive
 
 2Q - A inobservância, por ação ou omissão § ao disposto nesta Lei, será considerada infração punível de acordo com o disposto na Lei Estadual nQ 4.427/82.
 
-Art. 3Q - Incumbe ao órgão fiscalizador cadastrar, pessoas físicas e/ou jurídicas, comprovadamente capacitada, para proceder os serviços de limpeza, higienização, desinfecção e coleta de amostra dos reservatórios, mediante documento compr bató- rio de capacidade técnica.
+Art. 3Q - Incumbe ao órgão fiscalizador cadastrar, pessoas físicas e/ou jurídicas, comprovadamente capacitada, para proceder os serviços de limpeza, higienização, desinfecção e coleta de amostra dos reservatórios, mediante documento compr batório de capacidade técnica.
 
 CAE/nvs
 
@@ -37,30 +39,32 @@ CAE/nvs
 
 -02-
 
-Pará grafo Onic o - O pres tado r do serv iço fica obrig ado a forne cer o "Ate stado de Sane amen to".
+Pará grafo Onic o - O pres tado r do serv iço fica obrigado a fornecer o "Atestado de Saneamen to".
 
-Art. 4Q - Ficam obrig ados os respo nsáv eis pelo s rese rvató rios pred iais de água desti nada ao consu mo huma no a prov iden ciar a higie niza ção e desin fecçã o dess es rese rvat ório s, bem como a mant er a sua boa cons ervaç ão e a proc eder ao cont role sani tário da água nele s cont ida confo rme os padr ões de pota bilidade vige ntes.
+Art. 4Q - Ficam obrigados os responsáveis pelos reservatórios prediais de água destinada ao consumo humano a providenciar a higienização e desinfecção dess es reservatórios, bem como a manter a sua boa conservação e a proc eder ao cont role sanitário da água neles contida conforme os padr ões de pota bilidade vige ntes.
 
-Art. SQ - A higie niza ção e desin fecçã o dos rese rvató rios pred iais de água deve ter cará ter prev entiv o, sendo obri gató rio a sua execu ção perió dica de quat ro em quat ro mese s, no máxim o.
+Art. SQ - A higienização e desinfecção dos reservatórios prediais de água deve ter caráter preventivo, sendo obrigatório a sua execução periódica de quatro em quatro meses, no máxim o.
 
-Art. 6Q - A boa cons ervaç ão dos rese rvató - rios pred iais de água comp reend e a segu rança físic a de estru tura ; ausê ncia de rach adur as, vazam entos ou infil traç ões; a veda ção que impe ça a pene traçã o de inse tos, anim ais e outro s agen tes pato gê- nico s; e, a segu rança sani tária da água nele s cont ida.
+Art. 6Q - A boa conservação dos reservatórios prediais de água compreende a segurança físic a de estrutura; ausência de rachaduras, vazamentos ou infiltraç ões; a veda ção que impeça a penetração de insetos, animais e outro s agentes patogênicos; e, a segurança sanitária da água neles cont ida.
 
-Art. 7Q - O cont role sani tário da água con tida nos rese rvató rios pred iais será feito mens alme nte, deve ndo os seus respo nsáv eis prov iden ciar a exec ução da resp ectiv a anál i- se bact eriol ógic a a cada 30 (trin ta) dias .
+Art. 7Q - O controle sanitário da água con tida nos reservatórios prediais será feito mens almente, devendo os seus responsáveis providenciar a execução da respectiva análi-se bacteriológica a cada 30 (trinta) dias.
 
-§ lQ - O resu ltado dess as anál ises deve rá ser reme tido ao órgão fisca lizad or comp etent e e divu lgado aos usu ários do estab eleci men to.
+§ lQ - O resultado dessas análises deverá ser remetido ao órgão fiscalizador competente e divu lgado aos usu ários do estabelecimento.
 
-Art. SQ - Os pres tado res dess es serv iços ficar ão impe didos do exer cício de outr as ativi dade s que, por en- volv er cont atos com subs tãnc ias conta mina das ou polu ente s, possa m ser cons idera das inco mpat íveis com o sanea ment o de rese rvató rios de água desti nada ao consu mo huma no; salvo possa m comp rovar , a crité rio da auto ridad e sani tária a abso luta segu rança oper acio - nal, obten do licen ça espe cial.
+Art. SQ - Os prestadores desses serviços ficarão impedidos do exercício de outras atividade s que, por envolver contatos com substãncias contaminadas ou poluentes, possam ser cons idera das inco mpat íveis com o sanea ment o de reservatórios de água desti nada ao consu mo huma no; salvo possa m comprovar, a critério da autoridade sanitária a absoluta segu rança oper acio - nal, obtendo licença especial.
 
-Art. 9Q - O órgão comp etent e fica incum bi- do de cria r e regu lame ntar um progr ama de cont role dos rese rvató - rios pred iais de água desti nada ao consu mo huma no.
+Art. 9Q - O órgão competente fica incumbido de criar e regulamentar um programa de controle dos reservatórios prediais de água destinada ao consumo huma no.
 
--03- Pará grafo único - Ficam suje itos a este progr ama toda s edificaçõ es públ icas e part icula res no Estad o da Para íba.
+-03-
 
-**Art. 10** - Cabe rá ao Pode r Exec utivo regulam entar a pres ente Lei, no prazo de 60 (sess enta) dias .
+**Parágrafo único** - Ficam sujeitos a este progr ama toda s edificaçõ es públ icas e part icula res no Estad o da Para íba.
 
-**Art. 11** - Esta Lei entra em vigo r na data de sua publ icaçã o, revog adas as disp osiçõ es em cont rário .
+**Art. 10** - Caberá ao Poder Executivo regulamentar a presente Lei, no prazo de 60 (sess enta) dias .
+
+**Art. 11** - Esta Lei entra em vigo r na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pess oa, 12 de julho de 1993 ; lOSQ da Proc lama ção da Repúbl ica.
 
 GOVERNADOR
 
-Zenó bio Tosc ano de Oliv eira Secr etári o da Infra Estr utur a
+Zenóbio Toscano de Oliveira Secretário da Infra Estrutura

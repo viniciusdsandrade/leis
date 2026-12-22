@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.669, de 15 de março de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins. que esta
 
 LEI foi publ~C8d:::; nc' DOE, .. .'lj'7 . 4!t2 ~ , ~ -',- ", Ne",,-, l..",e'", " ........-., ,\_~.r\_ \_';-:"', \_, \_ ·0'"'0\. 01·0\ SJ -.---"" -"'-\_.\_-- ~----\_.\_ ...\_-.f4 GGr('iIU3 t~~,;;;.;';i"'.'é1 Oc h:e~::;t, c' de AtGS e legisJaç&o da Ca~a Civil do Governador

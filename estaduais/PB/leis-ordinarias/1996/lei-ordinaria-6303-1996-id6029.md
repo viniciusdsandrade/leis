@@ -13,36 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.303, de 02 de julho de 1996
 
-\* .
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-• ESTADO DA PARAÍBA
+LEI N° 6.303 , DE 02 DE JULHO DE 1996
 
-LIUNº 6.303 , DB 02 DB JULHO DB 1996
+Fixa o valor de vencimento de cargos comissionados
 
-Fixa o valor de wnclmento de cargos c:onünionadoe que especifica; eleva lndice percentual de gratificaç6es do Grupo Magistério, e dá outras provfdêneiu.
+percentual de gratificações do Grupo Magistério, e dá outras
 
-O Governador do Estado da Paraíba : Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
+O Governador do Estado da Paraíba:
 
-**Art. 1°** - O valor do vencimento dos cargos comissionados classificados nos Símbolos SE-2 a SE-4 passa a ser o constante do anexo a esta Lei, com efeito retroativo ao dia 1° de maio de 1995.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 2°** - Os índices percentuais das gratificações de que tratam os incisos VII e IX, do art. 51, da Lei nº 4.907, de 23 de dezembro de 1985, ficam elevados para 100% (cem por cento) e 50% (cinqüenta por cento), respectivamente, com efeito retroativo ao dia 1° de agosto de 1995.
+**Art. 1°** - O valor do vencimento dos cargos comissionados classificados nos Símbolos SE-2 a SE-4 passa a ser o constante do anexo a esta Lei, com efeito retroativo ao dia 1º de maio de 1995.
 
-**Art. 3°** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Os índices percentuais das gratificações de que tratam os incisos VII e IX, do art. 51, da Lei n° 4.907, de 23 de dezembro de 1985, ficam elevados para 100% (cem por cento) e 50% (cinqüenta por cento), respectivamente, com efeito retroativo ao dia 1º de agosto de 1995.
 
-**Art. 4°** - Revogam-se as disposições em conttário.
+**Art. 3º** - Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARMBA, em João Pessoa, O2 de julho de 1996; 1070 da Proclamação da Re:)}JÍll~
+**Art. 4°** - Revogam-se as disposições em contrário.
 
-T:\USUAJUOS\SOLONI WIN\LEl8.DOC
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 02 de julho de 1996; 107º da Proclamação da Repúblies
 
-PUBLICADO DIÁRIO OFICIAL
+GOVERNADOR
 
-, ESTADO DA PARAIBA
+SECRETÁRIO CHEFE DO GABINETE CIVIL DO GOVERNADOR SOLON HENRIQUES DE SA
+
+TAUSUARIOSISOLON WINL.EIS.DOC
+
+PUBLICADO DIÁRIO OFICIAL DESTA LATA
+
+ESTADO DA PARAÍBA
 
 ANEXO A QUE SE REFERE O ART. 1°
 
-SÍMBOLO VENCIMENTO
-
-SE-2 950.00 SE-3 700.00 SE-4 600,00
-
-F:\USUARIQS\SOLON\ WJN\l..EJS.IXX
+| SÍMBOLO | VENCIMENTO |
+|---|---|
+| SE-2 | 950,00 |
+| SE-3 | 700,00 |
+| SE-4 | 600,00 |

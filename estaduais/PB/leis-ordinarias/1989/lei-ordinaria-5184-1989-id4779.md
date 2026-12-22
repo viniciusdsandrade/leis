@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.184, de 20 de setembro de 1989
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ,l!--l•" , t:y-r:~ "i :.....~~: ~--;..~ '.::;. !";TM)O D.\ l'.\RA!nA ASSEMP.L~IA LEGISLATIVA CASA DE EPITAC}O PESSOA
 
 .João Pessoa • Pb.

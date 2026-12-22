@@ -13,18 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.089, de 17 de setembro de 1979
 
-GOVI::RNO DA PARAIOA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-- •o
+ara os devidos fins, que esta
 
-LEI N .0 4. o 89 , de 17 de eetembro de 19 79
+|  |  | Corte. | nesta Data |
+|---|---|---|---|
+|  |  |  | 79 |
+|  | GOVERNO DA PARAIBA |  | 18/09 |
+|  |  |  | M «E e |
+|  |  |  | ador |
+| LEI N.° 4.089 | , de 17 de | setembro | de 1979 |
 
-Institui o dia do Op~ rodor do Faixn do Cidadõo, na ParaÍba
+Institui o dia do Ope rador da Faixa do Cidadão, na Paraíba
 
-O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Foder Legislativo decreta e eu
 
-.Art.lD Fico ~nstituÍdo, no dia 15 de maio, o "Dia Estódual do Operador dn Fnixo do CidodÕo", na ParaÍba.
+sanciono a seguinte Lei:
 
-Art.zc R8 vogadas os disposições em con trtrio,es to Lei entro em vigor na dntn de suo public~ .., ao. , Palacio do Governo do Estado dn ParaÍba, em Joõo Pessoa, 1-7 de sote::~bro de 1979 ,9ltl do Proclomoç ~o do RepÚblica
+**Art. 1º** - Fica Instituído, no dia 15 de maio, o "Dia Estadual do operador do Faixa do cidadão", na Paraíba.
 
-TARCfSIO D[ MIRANDA BURITY
+AIt. 2º - Revogadas as disposições em con
+
+| trário, esta Lel | entro em vigor na dato de sun | publica |
+|---|---|---|
+| ção. |  |  |
+|  | Palácio do Governo do Estado dn |  |
+|  | Paraíba, em João Pessoa, 1.7 de setembro de 1979,919 | do |
+
+Proclamação do República
+
+TARCISIO DE MIRANDA BURTIT —
+
+Anantas

@@ -13,38 +13,38 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.602, de 21 de dezembro de 2011
 
-Certif!GO, pêl(a O~\ r!evidos rins, qu e 6::{a , L E: I f ·~ " i r l..!~)f ,;CI.:':(j a nü O ( ) ~~~ .
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-• ,;.J;l~( : , . . .~
+Certifico, para os devidos fins, que esta LEl foi publicada no DOE, Mesa D: 22/ 12/3011 (erei súcia Ec Gerencia Executiva da Ragistro de Atos e
 
-.' - ~
+ESTADO DA PARAÍBA Legislação da Casa Civil do Governador
 
-ESTADO DA PARAíBA '. '
+ASSEMBLÉIA LEGISLATIVA
 
-ASSEMBLÉIA LEGISLATIV A Casa de Epitacio Pessoa
+Casa de Epitácio Pessoa
 
-LEI N° 9.602, DE 21 DE DEZEMBRO DE 2011 AUTO.RIA : DEPUTADO DOUTOR ANÍBAL
+LEI N" 9.602, DE 21 DE DEZEMBRO DE 2011
 
-Dispõe sobre a obdgatoriedade de afixação nos H ospita is e Materni dades de placas informando o direito à presença de acompanhante durante todo o período de trabalho de parto e p ós-parto imediato.
+AUTORIA: DEPUTADO DOUTOR ANÍBAL
 
-O l>RESIDEi'lTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faz sabe r que a Assembléi a Legislativa decreta, e eu, em razão ela sanção tácita, nos termos do § 3° c/c o § 7° do art. 65, da Co nsti tuição Estadual, l>roI11ulgo a seguinte Lei:
+Dispõe sobre a obrigatoriedade de afixação nos Hospitais e Maternidades de placas informando o direito à presença de acompanhante durante todo o período de trabalho de parto e pós-parto imediato.
 
-Art. 1" Ficam os hospitais e maternid ades do Estado da Paraíba, que ate ndem pelo Sistema de Único dc Saúdc - SUS, nos termos da I~ ci Federa l nO 11.108, dc 7 de abril de 2005 , obri gados a afixar placas de informação em suas dependências, orientando sobre o direito da parlmi ente scr acompa nhada durante todo o período de trabalho de parto e pós-parto imediato, bem como a indicação do acompanhante.
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA
 
-§ 1" A informação deve rá scr afixada em loca is de fácil acesso ela popu lação c, especialmcnte, nos locais de pré-atendimento às pl\1'tu ri cn tes .
+Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3° c/c o § 7° do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-§ 2" As placas dc informação serão co nfecc ionadas com letras CI1l
+**Art. 1°** Ficam os hospitais e maternidades do Estado da Paraíba, que atendem pelo Sistema de Único de Saúde - SUS, nos termos da Lei Federal n° 11.108, de 7 de abril de 2005, obrigados a afixar placas de informação em suas dependências, orientando sobre o direito da parturiente ser acompanhada durante todo o período de trabalho de parto e pós-parto imediato, bem como a indicação do acompanhante.
 
-Jv,\ tamanho deaci l v is ual ização e deverão também csta r em alfabeto
+**§ 1°** A informação deverá ser afixada em locais de fácil acesso da população c, especialmente, nos locais de pré-atendimento às parturientes.
 
-lJ"illo. t~
+**§ 2°** As placas de informação serão confeccionadas com letras em tamanho de fácil visualização e deverão também estar em alfabeto
 
 **Art. 2°** O Poder Executivo regulamentará a presente Lei no que for necessário, especialmente sobre sua fiscalização e aplicação das penalidades em caso de descumprimento, no prazo máximo de 180 (cento e oitenta) dias.
 
-**Art. 3°** Esta Lei entra em vigor na data de sua publicação.
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 4°** Revogam-se as disposições em contrário.
 
-Paço da Assembléia egislativa do Estado da Paraíba, "Casa de Epitácio P essoa", João Pesso 21 de dezembro de 2011.
+Paço da Assembléia Legislativa do Estado da Paraíba, "Casa le Epitácio Pessoa", João Pessoa, 21 de dezembro de 2011
 
-esidentc
+Presidente

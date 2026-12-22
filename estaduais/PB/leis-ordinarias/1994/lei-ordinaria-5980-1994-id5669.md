@@ -13,11 +13,13 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.980, de 06 de dezembro de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 fl GOVERNO DA PARAÍBA
 
 LEI N. 0 5. 980 , de 06 de dezembro de 19 94
 
-Dispõe sobre a criação de cargos e Serventias para instalação da Comarca de MAR! de primeira entrância, e dá outras providências .
+Dispõe sobre a criação de cargos e Serventias para instalação da Comarca de MAR! de primeira entrância, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -37,18 +39,18 @@ Art. lQ - Ficam criados, para efeito de instalação na Comarca de Marí, de que
 
 CAE/nvs
 
-• GO VE RN O DO ESTADO DA PAR AÍBA -2-
+• GOVERNO DO ESTADO DA PAR AÍBA -2-
 
-Ar t. 2Q - A atu al Se rve nti a do Re gis tro Ci vil de Pes soa s Na tur ais int eg rar á a nov a Co ma rca , na tig o 187 , let ra "b" , do Có for ma do ar- dig o de Or gan iza ção Ju dic iár do, com as atr ibu içõ es pró ia do Es ta- pri as e as pre vis tas nos art do mes mo dip lom a leg al. igo s 215
+Art. 2Q - A atual Serventi a do Registro Ci vil de Pessoas Naturais int egrará a nova Comarca, na tig o 187 , let ra "b" , do Có for ma do ardigo de Organização Judiciár do, com as atr ibu içõ es pró ia do Es taprias e as previstas nos art do mes mo dip lom a leg al. igo s 215
 
-Ar t. 3Q - Of ici al do Re gis tro Ci vil de Pes soa s Na tur ais exe rce rá cum ula tiv am ent e, e sem pre juí zo atr ibu içõ es esp ec ífi ca s, as das sua s fun çõe s de Re gis tra do r, até car go sej a leg alm ent e pro vid que est e o.
+Art. 3Q - Oficial do Regis tro Ci vil de Pes soas Naturais exercerá cum ulativamente, e sem prejuízo atr ibu içõ es esp ec ífi ca s, as das sua s funções de Registrador, até car go sej a leg alm ent e pro vid que est e o.
 
-Ar t. 4Q - As des pes as ne ces sár ias ao cum - pri me nto de sta Le i, no pre sen te ex erc íci o, oco rre m po r con ta dos rec urs os orç am ent ári os pró pri os do Po der Ju dic iár io do Es tad o.
+Art. 4Q - As despesas neces sárias ao cumprimento desta Lei, no pre sente exercício, ocorrem po r con ta dos recursos orçamentários pró prios do Poder Judiciário do Estado.
 
-Ar t. SQ - Es ta Le i en tra rá em vig or na data de sua pu bli caç ão.
+Art. SQ - Esta Lei entrará em vigor na data de sua publicação.
 
-Ar t. 6Q - Rev oga m-s e as dis po siç õe s em con trá rio .
+Art. 6Q - Revogam-se as dis posições em con trário.
 
-PALÃCIO DO GOVERNO DO ESTADO Joã o Pe sso a, DA PARA1BA,em 06 de dez em bro de 199 4; 106 Q da Pro cla ma ção da Re pú bli ca.
+PALÃCIO DO GOVERNO DO ESTADO Joã o Pe sso a, DA PARA1BA,em 06 de dez em bro de 199 4; 106 Q da Pro cla ma ção da República.
 
 12---- CfCERO DE

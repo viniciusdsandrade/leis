@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 240, de 09 de setembro de 2014
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAÍBA ASSEMBLEIA LEGISLATIVA Casa de Epitácio Pessoa
 
 DECRETO LEGISLATIVO N° 240, DE 09 DE SETEMBRO DE 2014.

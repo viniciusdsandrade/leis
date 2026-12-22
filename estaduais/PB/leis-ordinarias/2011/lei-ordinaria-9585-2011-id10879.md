@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.585, de 13 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico. para os devidos fins. Que e""
 
 LEI foi publicada no [) . N.... Da'., ! r Lj~--1.~J~ºj rí \ .\_\_ r ~ "XJ - C <Jç.j"..... ertõcla Executiva de Registro de Alo" <.! LeglataçAo da Case Civil do Governador

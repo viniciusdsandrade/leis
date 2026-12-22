@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.586, de 18 de junho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 r;ertifico, para os deviuos ftns, •.; •;·=:t=:: i\_EI fo, pub!1C.a ':-; lt(· DOE, ilE:Stu Data
 
 -~~if~~-·- · ;,,rénnd E....h ..U<Na ds 1-:eclistr~ •k: :· ••t":o.:;laç;'h' ··1;1 Casa Civil d(1 i.?.Ovr)õl)~t1•\_•·

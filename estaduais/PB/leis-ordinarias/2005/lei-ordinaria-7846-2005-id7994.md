@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.846, de 04 de novembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIÁRIO OFICIAL l\SNESTA DATA . C"" EM U I \\ / t)~ GABINETE CIVIL DO GOVE~
 
 LEI Nº 7. 846 \* ESTADO DA PARAÍBA

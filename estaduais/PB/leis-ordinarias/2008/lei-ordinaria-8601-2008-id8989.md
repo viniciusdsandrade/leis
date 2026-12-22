@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.601, de 30 de junho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico. p:::Hd os deVIdo<.: fms , qut.~ (;:SL<:o LEI&icada no DOE. nesta Dat2 .Q ..J:J.t;,..l ~ I , r- .. .-:: ;) 0\ ~cz, J.~~-~ c~erénc•c f:-:oculr.tél d1;! Re~Jistro ele Atos e Lr•q,c;laç.ao da Casa Civi 1 do Governador
 
 ESTADO DA PARAÍBA

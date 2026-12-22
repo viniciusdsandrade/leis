@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.952, de 10 de novembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N' 8.952 , DE 10 DE NOVEMBRO DE 2009 AUTORIA: MINISTÉRIO PÚBLICO DO ESTADO
 
 Dispõe sobre a revisão do subsidio dos Membros do Ministério Público, referido no inciso XI do art. 37 e no § 4' do art. 39, de o

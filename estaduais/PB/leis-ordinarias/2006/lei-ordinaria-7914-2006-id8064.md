@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.914, de 04 de janeiro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 O NO otÂ'\\O Qf\CIAI.. pusucA~EST A oAT A e 1\_· -'QA\_\_ EM. :.J,.•.•.... / ...d·--9-0 .. 8 rnador c~'Sã" civil o ..
 
 LEINº 7. 914 \* ESTADO DA PARAÍBA 'DE 04 DE JANEIRO DE2006

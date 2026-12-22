@@ -13,27 +13,29 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.576, de 15 de maio de 1992
 
-GOV ÊRNO DA PARAIBA
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
+GOVÊRNO DA PARAIBA
 
 LEI N.0 5.576 , de 15 de maio de 19 92
 
-Alte ra a Lei nQ 5.15 4, de 30 de junho de 1989 , que inst ituiu a Comp anhia de Inve stim ento s e Inco rpora ções da Para i ba e, dá outr as prov idên cias.
+Altera a Lei nQ 5.154, de 30 de junho de 1989, que instituiu a Companhia de Investimentos e Incorporações da Parai ba e, dá outras providências.
 
-O GOV ERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanc10no a seguinte Lei:
 
-Art. lQ - O art. 3Q, da Lei nQ 5.15 4, de 30 de junho de 1989 , pass a a vigo rar com a segu inte redaç ão.
+Art. lQ - O art. 3Q, da Lei nQ 5.154, de 30 de junho de 1989, passa a vigorar com a seguinte redação.
 
-" Art. 3Q - A Comp anhia terá como obje tivo:
+" Art. 3Q - A Companhia terá como objetivo:
 
-a) a impl antaç ão e admi nistr ação da Zona de Proc es- same nto de Expo rtaçã o da Para íba (ZPE) ;
+a) a implantação e administração da Zona de Proc essamento de Exportação da Paraíba (ZPE) ;
 
-b) a impl antaç ão e admi nistr ação do Polo Pesq ueiro de Cabe delo;
+b) a implantação e administração do Polo Pesqueiro de Cabedelo;
 
-c) a atuaç ão como instr umen to de indu ção, apoio e prom oção de inve stim ento s no Esta do, medi ante a exec ução de ativ idade s de inco rpora ção, admi nistr ação de bens , parti cipa ção soci etá ria em empr esas, plane jame nto e impl antaç ão de proj etos estru tura - dore s e outr as açõe s corr elata s".
+c) a atuação como instrumento de indução, apoio e prom oção de inve stim ento s no Esta do, medi ante a execução de atividades de incorporação, administração de bens, parti cipação societá ria em empresas, planejamento e implantação de projetos estruturadores e outras ações correlatas".
 
-Art. 2Q - Fica revog ado o § 2Q, do art. 5Q da Lei acim a refe rida , trans form ado em pará grafo único o seu § lQ.
+Art. 2Q - Fica revogado o § 2Q, do art. 5Q da Lei acima referida, transformado em parágrafo único o seu § lQ.
 
-llm.IC ADO NO D. OFICIAL DESTA DATA a.\_/f\_\_ J. tJ~ TE CI vIL OOOO i7Utl)M lll()
+llm.ICADO NO D. OFICIAL DESTA DATA a.\_/f\_\_J. tJ~ TE CIvIL OOOOi7Utl)Mlll()
 
 -2-
 

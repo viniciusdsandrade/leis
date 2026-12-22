@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.915, de 04 de janeiro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 l>UBLICAOO NO DIÃRIO OFICIAL NESTA DATA ECM:.••.5.C.-1.....k~J.Ô 6
 
 • asa ivU do GovernadÕ(-

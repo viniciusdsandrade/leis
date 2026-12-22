@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.273, de 17 de dezembro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 G{., ,·.~ jH:l :. ~ ~y :-. '':;I':::'''::, ,::..: ;-ü-: L;::::, I':,,~ -:l·..: ,~·,:I.J:;:' " I ,;"!:.i' '.,: ::>~I: ·. . I:! G~ :-;::' ;,'~~ ~ 'I;: Gi.' t.::·.·. ,:1("'-,:::.-::::'
 
 LEI N° 9 . 273 ,DE 17 DE de zembro DE 2010 AOTORIA: DEPUTADO LJNDOLFO PIRES

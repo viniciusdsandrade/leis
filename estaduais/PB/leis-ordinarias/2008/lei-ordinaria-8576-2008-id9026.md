@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.576, de 16 de junho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 C!'Inili co. p"mi os deY·[tlos frns , C',1.:e es(;..
 
 '.i - ~& LJ1íC i/,lI~C?,c'.'Sr&:§,OE, I1m;la 0<:13 ~ Mê;;'º, pci \_\_ {-~~ r,~(!r:J ~ E.x·~cl)ti'le de Registro de Atos e l ('~I :';! OÇÜ0 d? Casa Civil do Governado!

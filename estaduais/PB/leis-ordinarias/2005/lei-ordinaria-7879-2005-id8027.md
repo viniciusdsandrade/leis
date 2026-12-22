@@ -13,20 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.879, de 02 de dezembro de 2005
 
-ILST <\DO DA l'A RAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N" 7. 879 ~ DE 02 DE dezembro
+ELICADO NO DIÁRIO OFICIAL NESTA DATA 05. Manary-mi civil do Govergader :88P
 
-Concede Titulo de Cidadão Paraibano ao Exeeleotissimo Senhor uer11ld11 ,José Rodrigues Alekm111.
+ESTADO DA PARAÍBA
+
+LEIN° 7.879 •DE 02 DE dezembro DE 2005
+
+Concede Título de Cidadão Paraibano ao Excelentíssimo Senhor Geraldo José Rodrigues Alckmin:
 
 O GOVERNADOR DO ESTADO DA PARAIBA:
 
-!'aço saoer que o Pooer Leg1s1at1vo decreta e eu sanciuuo a seguinte Lei,
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei.
 
-Art I" Fica concedido e Título de Cidadão Paraibano ao Excelentíssimo Senhor Geraldo José Rodrigues Alekmin, pelos relevantes serviços prestados ao Estudo,
+**Art. 1º** Fica concedido o Titulo de Cidadão Paraibano ao Excelentíssimo Senhor: Geraldo José Rodrigues Alckmin, pelos relevantes serviços prestados ao Estado.
 
-Art 2" Esta Lei entra em víeor na data de sua l'ublícação
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação
 
-Art. 3• Revogam·se as disposições em contrário.
+**Art. 3º** Revogam-se as disposições em contrário.
 
-PALÁCIO DU GOVERNO 00 ESTADO llA PA RAÍHA, em Joílo Pessoa. o2 de dezembro de 2005, 117' da Proclamacllo da República,
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa. 02 de dezembro de 2005, 117: da Proclamação da República
+
+. ........
+
+ASSTO CUNHA LIMA Governador

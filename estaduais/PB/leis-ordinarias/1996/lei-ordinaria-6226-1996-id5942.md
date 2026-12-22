@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.226, de 26 de fevereiro de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 IC8TADD DA PAAAf8A ASSEMBLtlA LEGISLATIVA
 
 LFI NQ 6.226 , VF 26 VF FFVfRFIRO Vf 1996.

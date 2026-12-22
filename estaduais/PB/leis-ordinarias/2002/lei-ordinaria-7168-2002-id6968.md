@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.168, de 14 de novembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Publicado Diário Oficial Dl~.TA DATA Em,\_/{J\_\_..1..:-!/\_\_/ () ,?- GABINETE CIVIL DO ~ADG>â
 
 ESTADO DA PARAÍBA

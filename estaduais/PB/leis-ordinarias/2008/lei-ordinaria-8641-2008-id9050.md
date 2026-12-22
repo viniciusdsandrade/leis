@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.641, de 28 de agosto de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEINº 8 . 641 , DE 28 DE AGOSTO DE 2008
 
 Cria o Grupo Ocupacional Fiscalização Agropecuária - FAP- 1300 no Quadro Permanente do Estado e estrutura seu Plano de Cargos, Carreiras e Remuneração.

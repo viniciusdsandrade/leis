@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.509, de 21 de novembro de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVÊRNO DA PARAIBA
 
 LEI N.º 5. 509 , de 21 de novembro de 19 91
@@ -47,34 +49,34 @@ CAE/nvs
 
 -2-
 
-Art. 2Q - Ficam extinto s do quadro do Minist é- rio Público Estadu al, na medida em que forem vagand o, os seguin - tes cargos :
+Art. 2Q - Ficam extintos do quadro do Ministério Público Estadual, na medida em que forem vagando, os seguintes cargos:
 
-a) na Comarc a de Espera nça, 02 (dois) cargos de Promot or de Justiç a, Símbol o MP-1;
+a) na Comarca de Esperança, 02 (dois) cargos de Promotor de Justiça, Símbolo MP-1;
 
-b) na Comarc a de Santa Luzia, 01 (hum) cargo de Promot or de Justiç a, Símbol o MP-1;
+b) na Comarca de Santa Luzia, 01 (hum) cargo de Promotor de Justiça, Símbolo MP-1;
 
-c) na Comarc a de Alhand ra, 01 (hum) cargo de Promot or de Justiç a, Símbol o MP-1;
+c) na Comarca de Alhandra, 01 (hum) cargo de Promotor de Justiça, Símbolo MP-1;
 
-d) na Comarc a de Cruz do Espíri to Santo, 01 (hum) cargo de Promot or de Justiç a, Símbol o MP-2.
+d) na Comarca de Cruz do Espírito Santo, 01 (hum) cargo de Promotor de Justiça, Símbolo MP-2.
 
-Art. 3Q - Fica criado nas Comarc as de Pombal , Itapora nga e Espera nça, respec tivame nte, 01 (hum) cargo de Promotor de Justiça Curado r do Meio Ambien te, do Consum idor, do Pa- trimôn io Públic o, dos bens e direito s de valor artísti co, estético, histór ico, turísti co e paisag ístico, símbol o MP-2.
+Art. 3Q - Fica criado nas Comarcas de Pombal, Itaporanga e Esperança, respectivamente, 01 (hum) cargo de Promotor de Justiça Curador do Meio Ambiente, do Consumidor, do Patrimônio Público, dos bens e direitos de valor artístico, estético, histórico, turístico e paisagístico, símbolo MP-2.
 
-Art. 4Q - Ficam criado s no quadro do Minist ério Públic o Estadu al, para os fins da Lei institu idora dos Juizad os Especi ais, os seguin tes cargos :
+Art. 4Q - Ficam criados no quadro do Ministério Público Estadual, para os fins da Lei instituidora dos Juizados Especi ais, os seguin tes cargos :
 
-a) na Comarc a da Capita l, 02 (dois) cargos de Promot or de Justiç a, Símbol o MP-3;
+a) na Comarca da Capital, 02 (dois) cargos de Promotor de Justiça, Símbolo MP-3;
 
-b) na Comarc a de Campin a Grande , 02 (dois) cargos de Promot or de Justiç a, Símbol o MP-3;
+b) na Comarca de Campina Grande, 02 (dois) cargos de Promotor de Justiça, Símbolo MP-3;
 
-c) 60 (sessen ta) cargos de Promot or de Justiç a, Símbol o MP-2.
+c) 60 (sessenta) cargos de Promotor de Justiça, Símbolo MP-2.
 
-Parágr afo Onico - Os cargos a que alude o caput deste artigo soment e serão objeto de provim ento em Curado ria Especiai s Cíveis , após Resolu ção do Egrégi o Colégi o de Procur ado- res de Justiç a, nos termos da Lei Orgâni ca do Minist ério Público.
+Parágrafo Onico - Os cargos a que alude o caput deste artigo somente serão objeto de provimento em Curadoria Especiais Cíveis, após Resolução do Egrégio Colégio de Procuradores de Justiça, nos termos da Lei Orgânica do Ministério Público.
 
-Art. SQ - As despes as decorr entes de aplicaç ão desta Lei correrã o à conta das dotaçõ es orçame ntárias própri as, consign adas no Orçame nto do Estado ao Minist ério Públic o, suple- mentad as, se necess ário, nos termos da legisla ção em vigor.
+Art. SQ - As despesas decorrentes de aplicação desta Lei correrão à conta das dotações orçamentárias próprias, consignadas no Orçamento do Estado ao Ministério Público, suplementadas, se necessário, nos termos da legislação em vigor.
 
 -3-
 
-Art. 6Q - Esta Lei entrará em vigor na data da sua publicaç ão, revogada s as disposiç ões legais em contrár io.
+Art. 6Q - Esta Lei entrará em vigor na data da sua publicação, revogadas as disposições legais em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 21 de novembro de 1991; 103Q da Proclam ação da Repúbli ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 21 de novembro de 1991; 103Q da Proclamação da República.
 
 e,.,...e-.-- C!CERO DE LUCE ILHO GOVERNADOR EM EXERC!CIO

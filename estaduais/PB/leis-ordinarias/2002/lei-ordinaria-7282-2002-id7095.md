@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.282, de 27 de dezembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUllLICilllD DIÁRIO OFICIAL NE;SUI DATA •'m, • .2:! 1,,A: iO<i::. ESTADO DA PARAÍBA
 
 LEI N• 7 .282 , DE 27 DE DEZEMBRO DE 2002

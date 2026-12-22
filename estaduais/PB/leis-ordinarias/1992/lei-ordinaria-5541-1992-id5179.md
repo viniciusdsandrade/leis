@@ -13,28 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.541, de 09 de janeiro de 1992
 
-GOVÊR NO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5. 541 , de 09 de janeiro de 19 92
+LEI N.° 5.541 , de 09 de janeiro de 1992
 
-Reconh ece de Utilida de Públic a a As- sociaçã o dos Engenh eiros do Depart a- mento de Estrad as de Rodagem do Estado da Paraíb a.
+Reconhece de Utilidade Pública a Associação dos Engenheiros do Departamento de Estradas de Rodagem do Estado da Paraíba.
 
-O GOVER NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconh ecida de Utilida de Públic a a As- sociaçã o dos Engenh eiros do Departa mento de Estrad as de Rodagem do Estado da Paraíb a, com foro em João Pessoa e sede à Av. Minist ro José Améric o de Almeid a, s/n.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Associação dos Engenheiros do Departamento de Estradas de Rodagem Estado da Paraíba, com foro em João Pessoa e sede à AV. Ministro José Américo de Almeida, s/n.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicaçã o.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** - Revoga m-se as dispos ições em contrá rio.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João PEssoa, 09 de janeiro de 1992; 1040 da Proclam ação da Repúbl ica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João PEssoa, 09 de janeiro de 1992; 1048 da Proclamação da República.
 
-~ Inaldo Rocha Leitão Secret ário da Cidada nia e Justiç a
+LIMA
 
-CAE/nv s
+ii
 
-- ·- t . . . • . . .......\_\_,\_.\
+Inaldo Rocha Leitão Secretário da Cidadania e Justiça
 
-. '.l !
-
-tJ/
+CAE/ nvs

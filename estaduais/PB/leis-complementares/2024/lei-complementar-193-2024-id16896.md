@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 193, de 15 de maio de 2024
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos rins que esc
 
 LEI COMPLEMENTAR foi publicada nc DOE, Nesta,Data \Ç> / 05 I M Ít ÇyxnOy ^ A £/\C \ \_\_ E S T A D O D A P A R A ÍB A Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Govemadrr

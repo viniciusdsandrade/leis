@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.679, de 18 de abril de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi publicada no DOE, Nesta Dela, .J,;l...,L. O~.\_.LfK!1 J v, .,.L..... -:" .\ /'~ ,)..IvI~~\_.~f.;~ \_\_ \_ Gerência Executiva de RegIstro da Atos e EST~ Di\. I'ARAJBA legislação da Casa Civil do Governador .4$SEMBl.I':IA LEGISLATIVA Gua de Epilácfu P~(la

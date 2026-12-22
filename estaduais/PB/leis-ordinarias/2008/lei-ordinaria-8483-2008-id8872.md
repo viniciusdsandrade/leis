@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.483, de 09 de janeiro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fim;, (;we est;., l.E'J foi publiçada 10 DOE, ne•::.la Oata I -í - "(/'' ....:40\ , < --',2:r\_\_\_ S;;réncia Exer.utiva ele R~Jistm de Ato:; e I •''1 1 :"';1~~('\ d8 cm~~J Civil d(l (:;{j'{l)IT\ad(l•
 
 LEI N' 6.463 ,DE og DE JANEIRO DE2008

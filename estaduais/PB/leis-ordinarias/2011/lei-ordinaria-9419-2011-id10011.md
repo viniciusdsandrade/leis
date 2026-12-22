@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.419, de 12 de julho de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9;419 ,DE 12 DE julho DE 2011 AlfTORIA: DEPUTADO RANIERY PAULINO
 
 Dispõe sobre a obrigatoriedade das casas de shows, boates, bares, salões de festas e estabelecimentos afins exibirem, de modo destacado, advertência sobre o perigo da associação de ingestão de bebida alcoólica e direção no trânsito e dá outras providências.

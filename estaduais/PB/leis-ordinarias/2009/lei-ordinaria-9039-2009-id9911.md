@@ -13,26 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.039, de 30 de dezembro de 2009
 
-C€lríl·flcc. para os devidm-. {in::: . que.: eSl:-,
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-(',,'rÓ;'(.1,1 i~:""'''''lIt.;·,.,,, ,~ .', i.!,,·.~l:C.·:,' 1.(~.:".';'(";+I\(i,\ >.~\_".; :, ,.,.) :.; :o/VI'"ljC'~
+Certifico. para os devidos fina, que esta
 
-ESTADO DA PARAI BA
+LEI foi policota ro DOE, nesta Data 311212009
 
-LEIN. 9.039 DE,30 DE DEZE.!BRO DE 2009
+::a00c\*
+
+ESTADO DA PARAÍBA
+
+LEIN. 9.039 DE, 30 DE DEZEMBRO DE 2009
 
 AUTORIA: DEPUTADO AGUINALDO RIBEIRO
 
-Reconhece de Utilidade Pública a Associação dos Ostomlzados do Agreste e Sertão da Paraiba - ASSOASP, localizada no Municipio de Campina Grande, neste Estado.
+Reconhece de Utilidade Pública a Associação dos Ostomizados do Agreste e Sertão da Paraíba - ASSOASP, localizada no Município de Campina Grande, neste Estado.
 
-O GOVERNADOR DO ESTADO DA PARAíBA:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
+seguinte lei Faço sabor que o Poder Legislativo decreta e eu sanciono a
 
-**Art. 1°** Fica reconhecida de Utilidade Pública a Assoclaç Ostomizados do Agreste e Sertão da Parafba - ASSOASP, localizada no Município de Campina Grande. neste Estado.
+**Art. 1º** Fica reconhecida de Utilidade Pública a Associaç Ostomizados do Agreste e Sertão da Paraíba - ASSOASP, localizada no Municipio de Campina Grande, neste Estado.
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOV~NO DO ESTADO DA PARAíBA. em João Pessoa, 30 de de:temb de 201i19, 121 0 da Proclamaçêo da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de dezemb de 2089, 121º da Proclamação da República.
 
-JOSÉ~~~'-"\ Governador de Estado
+rose Fill
+
+Governador de Estado

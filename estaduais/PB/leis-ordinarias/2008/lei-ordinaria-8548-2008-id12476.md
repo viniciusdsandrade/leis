@@ -13,24 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.548, de 20 de maio de 2008
 
-Celtifico. pa:-(! 0f'. (!eviOo~ '-'f1~. ,: -.• :.. ~!:::.;,;.:
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi puhlic •.Y'. d'~ OOF. 11" !;·L ~!i1~;~! J/;di\_0:2\_f .O~\_. . - \_ça...h;.>c.:~.\_~.~\_.\_.--- I ~tJrêf1C:,~ E-.xE;~lJ:í··:n ct=' 1::Çh1.!;tr(, (i~ J.;, j : ", f ESTADO DA PARAíBA L.'n'SIOC;'jl; .ja Cz::;a (',1'.'1 1do Gnver;lon ro '
+Certifico, para os devidos ins, qui: este
 
-LEI N° 8 .548 ,DE 20 DE MAIO DE 2008
+LEI foi publicada no DOE, neste Data 21/ 05/0
 
-Reconhece de Utilidade Pública Estadual a Fundação Assistencial Mãe Aninha de Albuquerque - F AMAA, localizada na cidade dc Cajazeims, neste Estado, e dá outras providências,
+Gerência Executiva de Registro de Atos e
+
+|  | ESTADO DA PARAÍBA |  |  |  | Legislação da Casa Civil do Governane |
+|---|---|---|---|---|---|
+| LEI N° 8.548 | , DE | 20 | DE | MAIO | DE 2008 |
+
+Reconhece de Utilidade Pública Estadual a Fundação Assistencial Mãe Aninha de Albuquerque - FAMAA, localizada na cidade de Cajazeiras, neste Estado, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 1" Fica reconhecida de Utilidade Pública Estadual a Fundação Assistencial Mãe Aninha de Albuquerque - FAMAA, neste Estado.
+**Art. 1°** Fica reconhecida de Utilidade Pública Estadual a Fundação Assistencial Mãe Aninha de Albuquerque - FAMAA, neste Estado.
 
-AI-t. 2" Esta Lei entra em vIgor na data da sua publ icação,
+**Art. 2°** Esta Lei entra em vigor na data da sua publicação.
 
-AI,t, 3° Revogam-se as disposições em contrário.
+**Art. 3°** Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 20 de maio de 2008; 120 0 da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 20 de maio de 2008; 120° da Proclamação da República.
 
-AR". 'ffR {tRA LMA Go erna dor em Exer 'ício
+aS
+
+IR CUNHA LIMA Governador em Exercicio

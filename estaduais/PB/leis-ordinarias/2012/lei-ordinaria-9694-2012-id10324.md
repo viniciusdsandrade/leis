@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.694, de 04 de maio de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para 0$ devidos fins, que esta
 
 LEI foi publicada no DOE. N••t. Data. t2Jf..J....Q.!Í-.1;;LqJ(,2 I ,\.,:".--r " ( ~<;lg ~(.?\.~,,,':-'fc\ \_ - -' o E X'2CUtn/a GeriH1~1G Cf:R -" ,b'.;l'~,\:Cf '" "" ,-' Legislação d.1 Cafn C!vil d,) Goverf\a-:lOr

@@ -13,50 +13,50 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.488, de 15 de outubro de 1991
 
-GOVÊRNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.488 , de 15 de outubro de 19 91
+LEI N.° 5.488 , de 15 de outubro de 1991
 
-Concede o Título de Cidadão Paraibano ao Dr. EDINALDO DE HOLANDA BORGES.
+Concede o Título de Cidadão Paraibano ao DI. EDINALDO DE HOLANDA BORGES.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - t concedido o título de Cidadão Paraibano ao Dr. EDINALDO DE HOLANDA BORGES.
+**Art. 1º** - É concedido o título de Cidadão Paraibano ao Dr. EDINALDO DE HOLANDA BORGES.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 39** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 15 de outubro de 1991; 1039 da lamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 15 de outubro de 1991; 1038 da Proc "lamação da República.
 
-•
+RONALDO CUNA GOVERNADOR
 
-ldo Rocha Leitão etário a Cidadania e Justiça
+Inaldo Rocha Leitão Sopretário ga Cidadania e Justiça Eset soares Nuto Secretário das Finanças
 
 CAE/nvs
 
--~·-----
-
-.J~
-
 -2-
 
-Migu el Barre iro Neto Secre tário da Agri cultu ra, Irrig ação e Abas tecim ento
+Miguel Barreiro Neto Secretário da Agricultura, Irrigação e Abastecimento
 
-Marco s Benja min Soare s Secre tário da Segur ança Públi ca
+Marcos Benjamin Soares Secretário da Segurança Pública
 
-Seba stião Guim arães Vieir a Secre tário da Educa ção e Cultu ra
+Sebastião Guimarães Vieira Secretário da Educação e Cultura
 
-Zenób io Tosca no de Olive ira Secre tário da Infra Estru tura
+Zenóbio Toscano de Oliveira Secretário da Infra Estrutura
 
-oreir a Lusto sa d Saúde
+José tuca Moreira Lustosa Secretário da Saúde
 
-José Gomes Lima Irmão Secr etári o Chefe do Gabin ete Mili tar
+Lucena
 
-Solon Henri ques de Sá e Bene vides Secr etári o da Admi nistra ção
+Secretário Chefe do Gabinete Civil
 
-Ferna ndo Rodri gues Catão Secre tário do Plane jamen to
+José Gomes Lima Irmão Secretário Chefe do Gabinete Militar
 
-Sônia Maria Germa no de Figue iredo Secr etári a do Traba lho e Ação Socia l
+SOlon Henriques de Sá e Benevides secretario da Administração
 
-João da Mata de Sousa Secr etári o da Indú stria , Comé rcio, Turis mo, Ciênc ia e Tecn ologi a
+Fernando Rodrigues Catão Secretário do Planejamento
+
+Sônia Maria Germano de Figueiredo Secretária do Trabalho e Ação Social
+
+Joao da Mata de Sousa Secretário da Indústria, Comércio, Turismo, Ciência e Tecnologia

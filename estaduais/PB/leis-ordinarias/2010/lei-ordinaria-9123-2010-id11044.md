@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.123, de 27 de maio de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 f>:.,:tiflco, par;.'! os devidos t:n:>-, t; .. ,' es!: U:':I foi ~Juh:!C'3da ,.... 0 [IOE, nesta Data
 
 -=:~~itt3Q,..d.O:- \_\_ --""~ ·,.f: ,; ~ ;~;~, ~:\_.~,~,:.;l:~ I;:;':~',;':',', ~:,:,: (:é\_ \\_~;~:\~;õ':' <::~~~ ;-' LEIN" 9.123 ,DE 27 DE MAIO DE 2010 AUTORIA: DEPUTADO ASSIS QUINTANS

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 198, de 29 de julho de 2024
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins que e~t-
 
 LEI COMPLtMENTAR foi publicad;, r,.: DO~. Nes~ata 30 I 0-1-- I aM4 . Vmo CJ;i:q °' ~ , Gerência Executiva de Registro de Atos e ESTADO DA PARAIBA Leaislacão da casa Civil do Governadw

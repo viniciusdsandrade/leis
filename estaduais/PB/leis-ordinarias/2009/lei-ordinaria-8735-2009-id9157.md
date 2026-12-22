@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.735, de 10 de março de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Cerlífíco J)éira O$ devidos fins, que ;·stc.
 
 LEI }o' publicada no DOE nesta Data ..d-"áe~/4~ ,;· s e{ .. Gerência Executiva de Regtstro de Atos e ESTAOO DA PARAÍBA LPq•stt=~<;ao da Casa Civtl do Governadnr ASSEMBLÉIA LEGISLATIVA C'asa de Epitilcio Pcsso<~

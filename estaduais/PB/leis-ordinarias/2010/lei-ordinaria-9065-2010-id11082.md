@@ -13,28 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.065, de 19 de março de 2010
 
-'CtcJrtlfico, para os devii~OS fiilS, \..:;, •.;. ,;':;~a
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi publicada no DOE:, ne::ta D~li;) I::;; ,,~,
+Certifico, para os devidos fins, que esta LEL foi publigada no DOE, nesta Dsla 21103/10
 
-~ ~
+Gerência Executive de Registro de Alos e Leaslacão da Cena Cistro Gruemade:
 
-\_\_ ;...;:I,.~,l;'.~ - :±;::-""Aa.."",-,", \_\_\_ \_ , , ,-
+LEI N°. 9.065 DE 19 DE MARÇO DE 2010
 
-C;p'n~ncia l;:xecutiI.'L< 1.1e R8~!jStr<:t Cltl AI,),; (-' I. P(Jlo;;léiCJO :h'l C2:;';' (>:j! ri(, ;~()'fI'r,-,;.,,\_i('·
-
-LEI N°. 9.065 DE 19 DE MARÇO DE 2010 AUTORIA: DEPUTADO ASSIS QUlNTANS
+AUTORIA: DEPUTADO ASSIS QUINTANS
 
 Inclui no calendário de Eventos Turísticos do Estado, a Festa de São Sebastião, Padroeiro do Município de São Sebastião do Umbuzeiro.
 
-o GOVERNADOR DO ESTADO DA PARAíBA:
+O GOVERNADOR DO ESTADO DA
+
+PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** Fica incluido no Calendário de Eventos Turistico do Estado a Festa de São Sebastião. Padroeiro de São Sebastião do Umbuzeiro, neste Estado.
+**Art. 1°** Fica incluído no Calendário de Evento
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+Turístico do Estado a Festa de São Sebastião, Padroeiro de São Sebastião d Umbuzeiro, neste Estado.
+
+**Art. 2°** Esta Lei entra em vigor na data de sua
+
+publicação.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de março de 2010; 122° da Proclamação da República.
 
-Gove ador
+Governador

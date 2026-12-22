@@ -13,22 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.187, de 09 de julho de 2010
 
-.1 O; publif:ada no DOE. nesta Data ')
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-. . .... da Exect.ltiva de Rea istro dCl ,t..lr'$ t: .!.1(:1; ' ., r~~: ' . . .i\li! t.j( , ."':.n1Ilunndo'
+.i foi publicada no DOE, nesta Data 101 27 12010 Lara mícia Ea
 
-LEI N° 9.187 , DE 09 DE JULHO DE 2010 AUTORIA: DEPUTADA IRAÊ LUCENA
+LEI N° 9.187 , DE 09 DE JULHO DE 2010
 
-Institui 110 Calendário Oficial do Estado da Paraíba o Dia de Comemoração da
+AUTORIA: DEPUTADA IRAÊ LUCENA
 
-Lei Maria da Penha.
+Institui no Calendário Oficial do Estado da Paraíba o Dia de Comemoração da Lei Maria da Penha.
 
-O GOVERt'lADOR DO ESTADO DA PARAÍBA:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica instituído o Dia Estadual de Comemoração da Lei Maria da Penha, que cria mecanismos para coibir a violência doméstica e familiar contra a mulher, celebrado, anualmente, no di a 7 de agosto.
+**Art. 1°** Fica instituído o Dia Estadual de Comemoração da Lei Maria da Penha, que cria mecanismos para coibir a violência doméstica e familiar contra a mulher, celebrado, anualmente, no dia 7 de agosto.
 
-**Art. 2°** Esta Lei entra em vigor na da ta da sua publicação.
+**Art. 2°** Esta Lei entra em vigor na data da sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pt;Ssoa, 09 de julho , de 2010; 1220 da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 09 de julho , de 2010; 122° da Proclamação da República.
+
+Gpvernador /

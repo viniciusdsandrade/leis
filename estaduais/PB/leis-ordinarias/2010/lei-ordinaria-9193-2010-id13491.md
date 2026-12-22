@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.193, de 09 de julho de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 (.. ertITlCo, para os aevlUu~ 1l11~, lIUt:: t:~ll·.
 
 (?,erência Executiva de Registro de Atos e

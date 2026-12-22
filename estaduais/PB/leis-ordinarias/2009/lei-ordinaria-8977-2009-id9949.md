@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.977, de 24 de novembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI V'. e. 9'17 !lE 21 UE NOV>:MBRO DE 2009 Al'TORIA: DEPlITAllO BRANCO MléNDES
 
 [),'d.u"a o Município de Cabm:l'Íras OI (';.'pital Pantilmna di' C'lpríno.

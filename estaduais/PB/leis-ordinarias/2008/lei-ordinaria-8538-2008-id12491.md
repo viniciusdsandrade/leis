@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.538, de 07 de maio de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 8.538
 
 ESTA DO DA P ARAÍBA ,DE 07 DE MAIO Gerência Executlva de Raois!f(l de Atos " L('9 'S'J.~:': da Casa Civil àú Governador

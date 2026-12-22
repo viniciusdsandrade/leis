@@ -13,18 +13,20 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 57, de 21 de dezembro de 1994
 
-Estada da Paraíba Diário do Poder Legislativo \*• 2742 JOiO FSSSOA \_ asm uiEIBA., 23 BS OaaSHMO DE 1994
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-mHÍJO LEGISLATIVO HS57 Í 94 HZQCL Lictxça. p&A/L plíOCiMOA o Veputã da SEBASTIÃO TIÍO GOMES<
+Estada da Paraíba Diário doPoder Legislativo \*• 2742 JOiO FSSSOA \_ asmuiEIBA., 23 BS OaaSHMO DE 1994
 
-A ASSmtltA LEGISLATIVA VECKtU
+mHÍJO LEGISLATIVO HS57 Í94 HZQCL Lictxça. p&A/L plíOCiMOA o Veputã da SEBASTIÃO TIÍO GOMES<
 
-A/tt. 12 - He.£& Licença pcJui piiactiia/L o Deputada SEMSTI&O HÃO GOMES, OÒ/Ç&J du PtOCtÃiO n? 49/93 - C l a s e e I V , do T r i b u n a l R e g i o n a l £ l s i - to v a l a
+AASSmtltA LEGISLATIVA VECKtU
 
-ÀJtC Í 2 - Eite VtCAttQ LtgiA&Ltíva wtAa. em vÂíio\* m ta da, Aufl pu- b t íe a ç ã o .
+A/tt. 12 - He.£& Licença pcJui piiactiia/L o Deputada SEMSTI&O HÃO GOMES, OÒ/Ç&J du PtOCtÃiO n? 49/93 - Clasee IV, do Tribunal Regional £ lsitoval a
+
+ÀJtC Í2 - Eite VtCAttQ LtgiA&Ltíva wtAa. em vÂíio\* m ta da, Aufl pub t íe a ç ã o .
 
 Mí. 32 - feyagíwt-Ae oá díépoÀXÇoe\* ta çamVivuõ
 
-Vaco da. An e jA líia LtgZilaXÀMa do Eòtado da PataZba, fifl João PtÁtoa 1 í da diiwhKa d l 1994»
+Vaco da. An ejA líia LtgZilaXÀMa do Eòtado da PataZba, fifl João PtÁtoa 1í da diiwhKa dl 1994»
 
-/ //>» e iú in feeiiíe Pnziidintt.
+/ //>» eiúin feeiiíe Pnziidintt.

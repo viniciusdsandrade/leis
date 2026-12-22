@@ -13,20 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.212, de 23 de agosto de 2010
 
-Cerlif iGo, para os devidos fios, Q~() ~ sl ~ ,-,u 'o,Ii C - =I 1'"...\_ i !-) "\_'1,. I\_ f\_\_ 1Cia ",>. \_ no i-:I
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N" 9.212 ,DE 23 DE AGOSTO DE 2010 AI -T ORlA: DEPUTADO RAN1ERY PAULlNO
+Certifico, para os devidos fins, que esta
 
-Reconhece de Utilidade Pública a Assodaçüo dos I\-laçons do Gstado da Paraíba - Al\-IEP, localizada no Município de João Pessoa, neste Estado.
+LEI foi publicada no DOE,
 
-o GOVERNADOR DO ESTADO DA PARAÍnA : Faço saber que o Poder Legislativu decreta c eu s:urdull" a seguinte Lei:
+Nesta D: 24:08 : 10 Vera duna 5á. Serência Executiva de Registro de Alos o Legislação da Casa Civil do Governador
 
-Ar!. lU Fica reconhecida de Uti lidade Pública a Assoc iação dos M a\:ons do Es tado da 1-".. ,,,11a - AMEP. localizada no Município de João Pessoa. nes te Estado.
+LEI N" 9.212 , DE 23 DE AGOSTO DE 2010
 
-**Art. 2** Esta Lei entra em vigor na data Ui] ~ l1 a pu blicaç?io. U
+AUTORIA: DEPUTADO RANIERY PAULINO
 
-PALÁCIO DO GOVER1'i0 DO ESTADO DA l'ARAÍllA . em J o~o Pessoa. 2} . de 20 10: 122" da Proclamaçiio da Re pública.
+Reconhece de Utilidade Pública a Associação dos Maçons do Estado da Paraíba - AMEP, localizada no Município de João Pessoa, neste Estado.
 
-11 , n
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-JO~aRGJ G vernador
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+
+**Art. 1°** Fica reconhecida de Utilidade Pública a Associação dos Maçons do Estado da l'araíba - AMEP. localizada no Município de João Pessoa, neste Estado.
+
+**Art. 2º** Esta Lei entra em vigor na data da sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 23 de agosto , de 2010; 122ª da Proclamação da República.
+
+Gøvernador

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.345, de 19 de outubro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 t:ertifico, para os devidos iins, C;
 
 LEI foi publicada no DOE, neste Data .)J I /0 I 01 W'- " 0

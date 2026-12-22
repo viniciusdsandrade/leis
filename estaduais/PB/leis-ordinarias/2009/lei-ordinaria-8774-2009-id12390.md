@@ -13,16 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.774, de 15 de abril de 2009
 
-ESTADO DA I)ARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N° 8 .774 DE 15 DE IIBRIL DE 2009.
+Certifico, para os devidos fine, que 2
 
-Inclui no Calendário de Eventos Turísticos da Paraíba o São .João do Município de Itapororoca, neste Estado.
+16: 04/00
 
-o GOVERNADOR DO ESTADO DA PARAIBA : Faço saber que o Poder Legis lativo decreta e eu sanc iono a seguinte Lei:
+Gerência Exacutiva de Registo de 4105 9 Legislação da Casa Civil do Govemader
 
-Art. )0 Fica incluído no Calendário de Eventos Turísticos da Paraíba o São João do Município de ftapororoea. neste Estado.
+ESTADO DA PARAIBA
 
-Art. ZO Esta Lei ent ra em vigor na data de sua publicação.
+LEI N° 8.774 DE 15 DE ABRIL DE 2009.
 
-PALÁCIO DO GOVERNO DO ESTADO DAPARAIBA, em João Pessoa, 1.5 de abril de 2009.: 121°da Proclamação da República.
+Inclui no Calendário de Eventos Turísticos da Paraíba o São João do Município de Itapororoca, neste Estado.
+
+O GOVERNADOR DO ESTADO DA PARAIBA:
+
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+
+**Art. 1º** Fica incluído no Calendário de Eventos Turísticos da Paraíba o São João do Município de Itapororoca, neste Estado.
+
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DAPARAIBA, em João Pessoa, 15 de abril de 2009.; 121° da Proclamação da República.
+
+Governador

@@ -13,18 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.831, de 12 de junho de 2009
 
-Certifico. par?. os devidos fins. r:;u12 estõ ... LEI fc. PUDiic:.ldél no oor::: fiCSta Oatél ..... I.I I '\ , 'l' . ... . ,, ' . 11 [; ! '\., ~. .I.. tf f,t;: v C\_~ L a.;J\_ .-- ~ ,~·} ~ . ~· .. ~t· ---1....::&:1.9> 'ZM S1..0-~~----- ·~· ·t~ (;.-,.!!•~..: <1 Execl.íU'va de t~t.::glsiro de Atos e i. 1·s!u·~.J da Ccs2 Civtl do Gcvernao0!" L EI N° R.A~ l , DE 1 ? D E JUNHO DE 2009 AUTORIA : OEPUTAOOJ EOVÁ C AMPOS
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
+Certifico, para os devidos fins, que esta
+
+LEI foi publicada no DOE, nesta Data 14/06/09 Lara dúcia 5á Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
+
+LEI N° 8.831 , DE 12 DE DE 2009
+
+AUTORIA: DEPUTADO JEOVÁ CAMPOS
 
 Denomina de Francisco Assis de Souza o Posto Fiscal de Placas, localizado no Município de Uiraúna, neste Estado.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-faço saber que o Poder Legislativo decreta e eu sanciono a seguinte I,c i:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1o** Fica denominado de Francisco de Assis de Souza o Posto Fiscal de Placas. localizado no Município de U iraúna, neste Estado.
+**Art. 1°** Fica denominado de Francisco de Assis de Souza o Posto Fiscal de Placas, localizado no Município de Uiraúna, neste Estado.
 
-**Art. 2°** Esta Le i entra em vigor na data de sua publicação, revogadas as d isposiçõcs em co ntrári o.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-PALÁC IO DO GOVERNO DO EST ADO DA PARAÍBA, em João Pessoa. 1? de junh o , de 2009; 12 1a da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 12 de junho , de 2009; 121" da Proclamação da República.
 
-.lOS~
+Governador

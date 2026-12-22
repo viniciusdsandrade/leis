@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.541, de 26 de abril de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N" 7. 541 • ESTADO DA PARAÍBA
 
 ,DE 26 DE ABRIL DE2004

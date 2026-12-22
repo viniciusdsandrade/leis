@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.886, de 04 de maio de 2000
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ·;& . • ESTADO DA PA.RAÍBA
 
 LEI N.º 6.886 , DE O?. DE MAIO DE 2000

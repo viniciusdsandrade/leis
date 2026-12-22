@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.459, de 10 de setembro de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVÊRNO DA PARAIBA
 
 LEI N. 0 5.459 , de 10 de setembro de 19 91
@@ -35,12 +37,14 @@ Lei correrao a conta das dotações próprias consignadas no Orçamento do Minis
 
 CAE/nvs
 
-JUN lC:· ~ ", . -') D. OFICIAL , 1' . ·- . ' ·~ 1\ ·' \
+JUN lC:· ~ ", . -') D. OFICIAL , 1' .·- . ' ·~ 1\ ·' \
 
 -:.:\_ // o'! . <? 'f/ 1 ~·· úC,
 
--2 - Ar t. 69 - Es ta Le i en tra rá em vig or na da ta de pu bli ca çã o, rev og ad as su a as dis po siç õe s em co nt rá rio .
+-2-
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em Pe sso a, 10 de set em bro Jo ão de 19 91 ; 10 39 da Pr oc lam ca . aç ão da Re pú bli -
+**Art. 69** - Esta Lei entra rá em vigor na data de pu bli ca çã o, rev og ad as su a as disposições em cont rário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em Pe sso a, 10 de set em bro Jo ão de 1991; 1039 da Proclam ca . aç ão da Re pú bli -
 
 (

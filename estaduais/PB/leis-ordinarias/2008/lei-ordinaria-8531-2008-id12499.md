@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.531, de 07 de maio de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 • ESTADO DA PARAÍBA
 
 ,DE Gor6nc/a Executiva de Registro de Atos '" L~Il 's1(lÇIl~ da Cssa Chllldo Govemador"

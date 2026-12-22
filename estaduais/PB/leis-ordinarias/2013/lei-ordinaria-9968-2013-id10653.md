@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.968, de 20 de fevereiro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certlflco, pam os Ó~vidú" rin~, quo ed L E I foi publicadn no D O E, ';~HIa Oab, L 0.0...2..1. ;;;'0n . I" -- () ~ GCr~"cla .acutiva dã Registro de Alo. e Lcginlaçà0 da Casa Civil do Governa0", .
 
 LEI N° 9 968 o ,DE 20 DE fevereiro DE 2013, AUTORIA: MINISTÉRIO PÚBLICO DO ESTADO

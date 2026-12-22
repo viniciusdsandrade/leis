@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.927, de 04 de janeiro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Pf.18J
 
 EM· O\_í1 -, - :.rl / • · / •.......~/. Y.é. / !/D Casa Civil do G-õVê-rnãdõr

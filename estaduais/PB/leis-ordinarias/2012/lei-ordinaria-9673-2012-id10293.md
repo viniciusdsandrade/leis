@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.673, de 19 de março de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico,.par. os devidos fins, Que esta
 
 LEI fOI publicada no De- co • :2:0 .J-.S::?.... i.. . ~. ),o(~ . Nesta D;ata,

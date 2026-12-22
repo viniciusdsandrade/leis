@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.103, de 07 de maio de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N" 9.103 , DE 07 DE AUTORIA: DEPUTADO RODRIGO SOARES
 
 Reconhece de Utilidade Pública a Associação Atlética dos Portadores de Deficiência da Paraíba - AAPDIPB, localizada no Município de João Pessoa, neste Estado.

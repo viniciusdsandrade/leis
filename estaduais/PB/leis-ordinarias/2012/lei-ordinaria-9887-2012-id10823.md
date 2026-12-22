@@ -13,22 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.887, de 27 de setembro de 2012
 
-ESTADO DA PARAíBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N° 9.887 ,DE 27 DE SETEMBRO DE 2012 AUTORIA: DEPUTADO ANTÔNIO MINERAL
+Certifico, para os devidos fins, nue esta
 
-Denomina de Alexandrino Rodrigues de Oliveira a Ponte, na Rodovia Pil- 262, que liga () Bairro d(\ J atobá à cidade de Patos, neste E~tado.
+LEI foi publicada en 2os. Nasta roma 28LC1:171
 
-O GOVERNADOR DO ESTADO DA PARAíBA:
+Gerência Executiva do Registro duri... Logislação da Casa Civil rio Governador
 
-Faço saber que o Poder Legislativo decreta e eu sa nciono a seguin te Lei:
+ESTADO DA PARAÍBA
 
-**Art. 1°** Fica denominada de Alc:xnnclrino Rodrigues de Oliveira, a nova Ponte, na Rodovia PB-262. que liga o BaiiTo do Jatobú à cidade de Patos, neste Estado.
+LEI N° 9.887 , DE 27 DE SETEMBRO DE 2012
 
-Ar!. 2" Esta Lei entra em vIgor na elata ele slIa
+AUTORIA: DEPUTADO ANTÔNIO MINERAL
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAíBA. em João Pessoa, 27 ele setembro , de 2012: l24" da
+Denomina de Alexandrino Rodrigues de Oliveira a Ponte, na Rodovia PB- 262, que liga o Bairro do Jatobá à cidade de Patos, neste Estado.
 
-'Proclamação ela fe~blica. ( : \_
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-t {~\J . (~ <~:.- /~ RTCARD~EIR'A éOUTINHO I Governador
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+
+**Art. 1º** Fica denominada de Alexandrino Rodrigues de Oliveira, a nova Ponte, na Rodovia PB-262, que liga o Bairro do Jatobá à cidade de Patos, neste Estado.
+
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de setembro , de 2012: 124" da Proclamação da República.
+
+Lean RICARDO VIEIRA COUTINHO
+
+Governador

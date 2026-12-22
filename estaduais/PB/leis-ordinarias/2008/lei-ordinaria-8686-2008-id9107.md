@@ -13,20 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.686, de 13 de novembro de 2008
 
-', ,". ."'I ·th\· ~;:~'l I . , ' , , .~. ~ ~. . ESTADO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI NU o , 6 fl6 ,DI~ 13 DE NOVEMflRO DE 2008
+¿ :\*ac. para os devidos fina, yue esta
 
-Rt!conhece de Utilidade Pública Estadua l o Movi mento Intel'nacional pela Paz e Niio Vio lência de Joiio Pessoa - MOVPAZ, localizada na cidade de .'oiio Pessoa, neste Estado,
+LEi Joi publicada no DOE, nesta Data
 
-O GOVERNADOR DO ESTADO DA P A RAíBA:
+110000
 
-Faço saber qu e o Poder Legislati vo decreta e eu sanciono a seguinte Le i:
+Gerência Executiva de Registro de Atos 8 Legislação do Casa Civil de Goverador
 
-A rL 1" Fi ca reco nhecido de Uti lid ade Públi ca Es tadu al o Mov illl ento I nternacion:ll pela Paz e não Violência de João Pcssoa , loca li zado na c idade de .I oãu Pessoa, neste Estado.
+ESTADO DA PARAÍBA
 
-AI'L 2" Esta Le i entra e111 vigo r na elata ele sua publ icação ,
+LEI N° 8.686 , DE 13 DE NOVEMBRO DE 2008
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA , e111 João Pessoa, 13 ele no v e mhro ele 200 8; 120° da Pro clamação ela Repúbli ca,
+Reconhece de Utilidade Pública Estadual o Movimento Internacional pela Paz e Não Violência de João Pessoa - MOVPAZ, localizada na cidade de João Pessoa, neste Estado.
 
-G overnador
+O GOVERNADOR DO ESTADO DA PARAÍBA:
+
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+
+**Art. 1°** Fica reconhecido de Utilidade Pública Estadual o Movimento Internacional pela Paz e não Violência de João Pessoa, localizado na cidade de João Pessoa, neste Estado.
+
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 13 de novembro de 2008; 120° da Proclamação da República.
+
+OCuL
+
+CÁSSIO CUNHA LÍMA Governador

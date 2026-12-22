@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.617, de 30 de junho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ··''•;rJeA.tc.sf! · ,,.. ,;·r~:oi:Jcr
 
 LEI Nº B.6L7 ,DE w DE JUNHO DE2008

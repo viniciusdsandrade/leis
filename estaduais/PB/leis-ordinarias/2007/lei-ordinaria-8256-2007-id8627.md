@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.256, de 25 de junho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 -Certifico. para os devidos t111~. :.\ :.:
 
 LEI foi publicada no DOE, nesta Data , rJt I o6 I o ::r ~6 '3erênc'tá'ÊX8cutiva de Registro de Atr" · ·~·~1~':'?>~ ~~Casa Civi! de G·~~·.:Grnt:íou:

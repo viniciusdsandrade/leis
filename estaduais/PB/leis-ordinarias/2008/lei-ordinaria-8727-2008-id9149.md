@@ -13,20 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.727, de 23 de dezembro de 2008
 
-•
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-. ' /1 L/-fL·...4.J...9- - - - .. \_ ..- .4-. ... \_':t . ' .1: \.."': CS'L \ DO DA PARAíBA • '~ 1
+Certifico, para os devans lira. LEt foi publicada no DOE, nesta 24/12100
 
-1,17 1 ;\" f) , 'I;>'! , DF 2:1 DF o L 200X
+ESTADO DA PARAÍBA
 
-Ins ti tlli" Dia ESlaclll a l ti" Age n te de ScgllJ'<lll ça PCll it c lll: i ~l ri a ,
+LEI N" 8.727 , DE 23 DE DEZEMBRO DE 2008
 
-o GOV EIH\ ADO I< DO ESTADO DA I'AR . \ TBA: I'aço s:1her qu t.: o I' nc!c- r I,cgis lal ivo decrc ta e cu s,lllcin ll O a ~ eguillle I,ei:
+Institui o Dia Estadual do Agente de Segurança Penitenciária.
 
-A rt. In Fi ca ill stitllÍd() o Dia l~ sw d ll,,1 do Agen te' (lê SCél"r;IIlÇ;J Pt.: lli te m:i,ü ia. :1 se r CllIll CIl I<V, I(\\.' <l ll ua llllC IlI C IH) dia 20 de junllU. neste I~ SI;tdll .
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-A I' !. 2" F Sl a I.c i ell lr;1 L'11l vigC1r 11<1 dal;1 de Sl la pllb li c;JÇ:IO.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-PALÁC IO DO COV I':I~ 'm DO ESTAD O IH I' A Ri\ I BA, em .J oão Pl:ssua. ,,:,\ de cl c"e ntl )['o ele 200:'\ : 12()O da l'roc l:l111a 110
+**Art. 1°** Fica instituído o Dia Estadual do Agente de Segurança Penitenciária, a ser comemorado anualmente no dia 28 de junho, neste Estado.
 
-I \ )C (j~CASS IO eUN H!\ LI M A G o ve rn ado r
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 23 de dezembro de 2008; 120° da Proclamação da República.
+
+CASSIO CUNHA LIMA
+
+Governador

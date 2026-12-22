@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.618, de 02 de julho de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PllBUCADO DIÁRIO OFICIAL NESTA DATA
 
 t1~tat '~ \* Em r,ABitiEfE ÍVILOOGOvER

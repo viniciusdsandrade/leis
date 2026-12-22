@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 2, de 16 de agosto de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 EMENDA CONSTITUCIONAL Nº 2, DE 16 DE AGOSTO DE 1993
 
 Acrescenta incisos Ili e IV ao art. 62 da Constituição Estadual.

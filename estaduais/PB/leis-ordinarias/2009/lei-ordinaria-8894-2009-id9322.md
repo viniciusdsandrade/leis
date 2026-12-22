@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.894, de 23 de setembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico , para os devidos fins, que esta
 
 LEI foi publicada no DOE, neste Data íJI. t i 0::u. o:r. ESTADO DA PARAÍBA \_(I.o'A=·"::'Q."",-bJl"\_"'~S",4;J;'; ,.. '\_S">.;9,.,..-\_.\_ \_ H . . .. .

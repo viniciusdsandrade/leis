@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.644, de 29 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins. que esta
 
 LEI foi public:ada no DOE. NN·'" "0:,' r..~-{\_,LL.JJo!L;j \_ lJ....t.\.\_\_~~ ...8!lQ,..\_\_\_\_ '\ .,,:\_,:O\"-- ~,.

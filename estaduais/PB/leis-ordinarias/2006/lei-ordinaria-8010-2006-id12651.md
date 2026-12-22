@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.010, de 29 de maio de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIAtllO OAC1AL NESTA DATA EM: ..B.º\_I. fi . . ..I.Q á C ~ sa Civil do Govern ador
 
 ESTADO DA PARAÍBA

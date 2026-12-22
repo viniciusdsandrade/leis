@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.045, de 05 de julho de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBUCADO NO D/ARro OFrCIAl NESTA DATA íM:'~Ci asa ..J\_.9.:\_\_..J.f2~ vII do Govern ~dor , ESTADO DA PARAIBA
 
 LEI N° 8.045 , DE 05 DE J UL HO DE 2006

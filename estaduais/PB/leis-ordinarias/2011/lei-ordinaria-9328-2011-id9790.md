@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.328, de 11 de janeiro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico,.para os devidos fins, que esta
 
 LEI fo, publicada no DOE, N••'a Data, 1-2 / O '1-.J..:!/.Qjf ~ .. O-- -....) (/JÍ.J/ 0(....., ~~ o- Gerência Executiva de Reglslro de Atos til r Legistaçao da Casa Civil do GOI/&rnaaor

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 177, de 20 de outubro de 2022
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico. para os devidos fins que esta
 
 LEI COMPLEMENTAR foi publicada no DOE. Nesta Data ci1 /\_\_iQ\_I M<;}Jj C/2:ii °' êLi; q ~ Gerência Executiva de Registro de Atos e ESTADO DA PARAÍBA Leaislacão da Casa Civil do Governado-

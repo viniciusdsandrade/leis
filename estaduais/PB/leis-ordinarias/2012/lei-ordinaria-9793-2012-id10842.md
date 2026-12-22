@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.793, de 14 de junho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Cer1WicO , parU os devidos fins, que os la
 
 LEI foi p'.Jblicada no D O F: . '''lo ",. \_,{f2j;2.º\_G.L~ "'-\ '!{fl.. /r =~:c5Võ?: . :::\_0. .\_\_\_""\_~.\_"-0\_\_ GorOnc:la EXl'}cu!lva dl'l ilflgl:tro cl t' ,'\!"'S d Loglslação do Casô1 Civil do Govurni\do(

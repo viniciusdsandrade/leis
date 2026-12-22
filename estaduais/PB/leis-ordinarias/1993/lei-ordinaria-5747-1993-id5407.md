@@ -13,64 +13,84 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.747, de 09 de junho de 1993
 
-- GOVERNO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEIN. 0 5.747 , de 09 de junho de 1993
+LEI N.° 5.747 , de 09 de junho de 1993
 
 Reajusta vencimentos dos servidores do Poder Judiciário.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lO - Os vencimentos iniciais dos cargos efetivos do Poder Judiciário ficam reajustados em sessenta e hum virgula oito por cento (61,8%).
+**Art. 1º** - Os vencimentos iniciais dos cargos efetivos do Poder Judiciário ficam reajustados em sessenta e hum vírgula oito por cento (61,88).
 
-lO - Adiciona-se à remuneração dos cargos mencio- § nados no caput deste artigo gratificação isonômica relativa níveis e cargos nos seguintes valores:
+S 18 - Adiciona-se à remuneração dos cargos mencionados no caput deste artigo gratificação isonômica relativa níveis e cargos nos seguintes valores:
 
-I - Nível Superior, Cr$ 2.613.894,00 (dois milhÔes, seiscentos e treze mil, oitocentos e noventa e quatro cruzeiros), referente aos cargos: Assessor Judiciário Titular, Símbolo TJ-STJ- 101, Assessor Judiciário Adjunto, TJ-STJ-102, Administrador Judiciário, TJ-SAJ-201, e Escrivão, PJ-SFJ-101;
+I- Nível Superior, Cr$ 2.613.894,00 (dois milhões, seiscentos e treze mil, oitocentos e noventa e quatro cruzeiros), referente aos cargos: Assessor Judiciário Titular, Símbolo IJ-STJ- 101, Assessor Judiciário Adjunto, IJ-STJ-102, Administrador Judiciário, IJ-SAJ-201, e Escrivão, PJ-SFJ-101;
 
-II - Nível Médio Técnico, Cr$ 2.260.791,00 (dois milhões, duzentos e sessenta mil, setecentos e noventa e hum cruzeiros), referente aos cargos: Assessor Judiciário Assistente,TJ-STJ- 103, Administrador Judiciário Assistente, TJ-SAJ-202, e Oficial de Justiça, PJ-SFJ-102;
+II - Nível Médio Técnico, Cr$ 2.260.791,00 (dois mi- Ihões, duzentos e sessenta mil, setecentos e noventa e hum cruzeirOs), referente aos cargos: Assessor Judiciário Assistente, TJ-STJ- 103, Administrador Judiciário Assistente, IJ-SAJ-202, e Oficial de Justiça, PJ-SFJ-102;
 
-III - Nível Médio, Cr$ 1.864.375,00 (hum milhão, oitocentos e sessenta e quatro mil, trezentos e setenta e cinco cruzeiros), referente aos cargos: Assessor Judiciário Auxiliar, TJ- STJ-104, Administrador Judiciário Auxiliar, TJ-SAJ-203, e scre- vente, PJ-SFJ-103;
+III - Nível Médio, Cr$ 1.864.375,00 (hum milhão, oitocentos e sessenta e quatro mil, trezentos e setenta e cinco cruzeiros), referente aos cargos: Assessor Judiciário Auxiliar, TJSTJ-104, Administrador Judiciário Auxiliar, IJ-SAJ-203, e Escrevente, PJ-SFJ-103;
 
-CAE/nvs
+CAE/nVs FUBLICADO NO D. OFICIAL
 
-CIAL O D. OF! ,"f~O N T t$. UJJJCJl ~ ~.\. I / i9?!l\_'k , ·i -\_ ., ,
+" 1993
 
-. \_ t:.c /!~ ú L ü O GOVEP-N O (> l.DO .1 ú . :. ~E
+10 06 adINETE CIVIL DO GOVERNADOR ES.
 
 -02-
 
-IV - Níve l Bási co, Cr$ 1.09 7.06 8,00 (hum milhão , nove nta e sete mil e sesse nta e oito cruz eiro s), refe rent e aos carg os: Agen te de Serv iços Judi ciári os, TJ-S TJ-1 05, Agen te de Serv iços Judi ciári os, TJ-S AJ-2 04, e Ofic ial de Serv entia , PJ-S FJ- 104.
+IV - Nível Básico, Cr$ 1.097.068,00 (hum mi- 1hão, noventa e sete mil e sessenta e oito cruzeiros), referente aos cargos: Agente de Serviços Judiciários, IJ-STJ-105, Agente de Serviços Judiciários, IJ-SAJ-204, e Oficial de Serventia, PJ-SFJ- 104.
 
-§ 2Q - A grat ifica ção de que trata o pará gra fo ante rior não serv irá como base de cálcu lo a nenhu m títul o, nem se esten de a serv idore s que não estej am em efeti vo exer cício , com lotaç ão deter mina da.
+**§ 28** - A gratificação de que trata o parágra fo anterior não servirá como base de cálculo a nenhum título, nem se estende a servidores que não estejam em efetivo exercício, com lotação determinada.
 
-Art. 2Q - Os venc imen tos dos carg os em co- miss ão e as grat ifica ções das Funç ões de Conf iança da Secr etari a do Trib unal e da Corr eged oria da Just iça são os fixad os no Anex o dest a Lei.
+**Art. 2º** - Os vencimentos dos cargos em comissão e as gratificações das Funções de Confiança da Secretaria do Tribunal e da Corregedoria da Justiça são os fixados no Anexo desta Lei.
 
-Art. 3Q - O disp osto nesta Lei aplic a-se aos prov entos e pens ões.
+**Art. 3º** - O disposto nesta Lei aplica-se aos proventos e pensões.
 
-Art. 4Q - Fica o Pode r Exec utivo auto rizad o a abri r créd ito suple ment ar até o limi te das desp esas deco rrent es desta Lei.
+**Art. 4º** - Fica o Poder Executivo autorizado a abrir crédito suplementar até o limite das despesas decorrentes desta Lei.
 
-Art. SQ - Esta Lei entra em vigo r na data de sua publ icaçã o, retro agin do seus efei tos finan ceiro s a lQ de març o de 1993 .
+**Art. 5º** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos financeiros a 18 de março de 1993.
 
-Art. 6Q - Revo gam- se as disp osiçõ es em contrári o.
+**Art. 6º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pess oa, 09 de junho de 1993 ; lOSQ da Procl amaç ão da Repú - blica .
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 09 de junho de 1993; 105º da Proclamação da República.
 
-GOVERNADOR EM
+lie CICERO LUCENA FILH GOVERNADOR EM ERERCICIO
 
--03-
+- 03-
 
-A N E X O 0 N I C O CARGOS EM COMISSÃO
+ANEXO ONICO CARGOS EM COMISSÃO
 
-GRUPO S!MBOLO VENCIMENTO
+| GRUPO | SÍMBOLO | VENCIMENTO |
+|---|---|---|
+| SECRETÁRIO DO PODER JUDICIARIO | TJ-SPJ-100 | 9.250.000,00 |
+| SUBSECRETARIO DO PODER JUDICIÁRIO | TJ-SSJ-200 | 8.556.250,00 |
+|  | TJ-CCJ-301 | 8.556.250,00 |
+| CONSULTORIA DO PODER JUDICIÁRIO | TJ-CCJ-302 | 7.931.875,00 |
+|  | TJ-CCJ-303 | 8.556.250,00 |
+|  | TJ-APJ-401 |  |
+|  | TJ-APJ-402 | 7.306.113,00 |
+|  | TJ-APJ-403 |  |
+| ASSESSORIA DO PODER JUDICIÁRIO | TJ-APJ-401 |  |
+|  | TJ-APJ-405 |  |
+|  |  | 6.306.419,00 |
+|  | TJ-APJ-406° |  |
+|  | TJ-APJ-407 |  |
+|  | TJ-APJ-408 | 5.189.000,00 |
+|  | TJ-CPJ-501 |  |
+|  | TJ-CPJ-502 |  |
+|  | TJ-CPJ-503 |  |
+|  | TJ-CPJ-504 |  |
+|  | IJ-CPJ-505 |  |
+|  |  | 5.503.750,00 |
 
-SECRETARIO DO PODER JUDICIARIO TJ-SPJ-100 9.250.000,00 SUBSECRETARIO DO PODER JUDICIARIO TJ-SSJ-200 8.556.250,00 TJ-CCJ-301 8.556.250,00 CONSULTORIA DO PODER JUDICIÃRIO TJ-CCJ-302 7 .931.875,00 TJ-CCJ-303 8.556.250,00 TJ-APJ-401 - TJ-Apj:.:402 7.306.113,00 TJ-APJ-403 ASSESSORIA DO PODER JUDICIÃRIO TJ-APJ-401 TJ-APJ-405 6.306.419,00 TJ-APJ-406' TJ-APJ-407
+COORDENADORIA DO PODER JUDICIÁRIO TJ-CPJ-506 TJ-CPJ-507 TJ-CPJ-508 TJ-CPJ-509 TJ-CPJ-510 TJ-CPJ-511
 
-TJ-APJ-408 5.189.000,00
-
-TJ-CPJ-501 TJ-CPJ-502 TJ-CPJ-503 TJ-CPJ-504 TJ-CPJ-505 5.503.750,00 COORDENADORIA DO PODER JUDICIÃRIO TJ-CPJ-506 TJ-CPJ-507 TJ-CPJ-508 TJ-CPJ-509 TJ-CPJ-510 TJ-CPJ-511
-
-APOIO DE GABINETE TJ-AG-601 7.306.113,00 TJ-AG-602 5.503.750,00
-
-FUNÇÕES DE CONFIANÇA
-
-FUNÇÃO S!MBOLO GRATIFICAÇÃO OFICIAL JUDICIARIO I TJ-FC-701 6.083.000,00 OFICIAL JUDICIARIO II TJ-FC-702 4,790.265,00 OFICIAL JUDICIARIO III TJ-FC-703 .708.363,00
+| APOIO DE GABINETE | TJ-AG-601 | 7.306.113,00 |
+|---|---|---|
+|  | TJ-AG-602 | 5.503.750,00 |
+|  | FUNÇÕES DE CONFIANÇA |  |
+| FUNÇÃO | SÍMBOLO | GRATIFICAÇÃO |
+| OFICIAL JUDICIÁRIO I | TJ-FC-701 | 6.083.000,00 |
+| OFICIAL JUDICIÁRIO II | TJ-FC-702 | 4.790.265,00 |
+| OFICIAL JUDICIÁRIO III | TJ-FC-703 | 13.708.363,00 |

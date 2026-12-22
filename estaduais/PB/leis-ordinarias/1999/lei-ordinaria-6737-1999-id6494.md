@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.737, de 21 de maio de 1999
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \* ESTADO DA PAB.tÚBA
 
 LEI N.º 6. 737 , DE 21 DE MAIO DE 1999

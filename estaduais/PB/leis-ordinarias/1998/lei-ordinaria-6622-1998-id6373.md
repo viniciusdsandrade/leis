@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.622, de 17 de junho de 1998
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 • GOVERNO DO ESTADO DA PARAÍBA
 
 LEINº 6.622 ,DE 17 DE junho DE 1998

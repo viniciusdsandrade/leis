@@ -13,24 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.909, de 19 de outubro de 2012
 
-• .. ~ .. " ... • . ESTADO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N° 9.909 ,DE 19 DE OUTURRO DE 2012 AUTOlUA: DEPUTADO .JUTAY MENESES
+Certifico, para os devidos fins, ne
 
-Reconhece de Utilidade Pública a Associação Mão Amiga - AMA, localizada 110 lVlunicípio de .João Pessoa, neste Estado.
+LEI foi buhlicada •: 20 10 12 Nesta Datig
 
-O GOVERNADOR DO ESTADO DA PARAlBA:
+Gerência Executiva da Rugiras n7 Lagisiação da Casa Civil do Governado:
 
-Faço saber qUl' o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+ESTADO DA PARAÍBA
 
-**Art. 1°** Fica reconhecida de lItilidade Pllblica a Associação Mão Amiga - AMA, localizada no Município de João Pessoa, neste Estado.
+LEI N° 9.909 , DE 19 DE OUTUBRO DE 2012
 
-Art. 2" Esta Lei entra em vigor na data de sua publicação.
+AUTORIA: DEPUTADO JUTAY MENESES
 
-PALÁCIO 00 GOVERNO DO ESTADO DA
+Reconhece de Utilidade Pública a Associação Mão Amiga - AMA, localizada no Município de João Pessoa, neste Estado.
 
-PARAÍBA, em João Pessoa, 19 de outubro , de 2012; 124 da
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-P,oc'"m'ç'o d"T)~
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-JUCARDO VIEIRA COUTINHO Governador
+**Art. 1°** Fica reconhecida de Utilidade Pública a Associação Mão Amiga - AMA, localizada no Município de João Pessoa, neste Estado.
+
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de outubro , de 2012; 124° da Proclamação da República.
+
+Learl aten
+
+RICARDO VIEIRA COUTINHO
+
+Governador

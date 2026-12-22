@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.952, de 23 de março de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 7.95 2 '\* ESTADO DA PARAÍBA ,DE 23 DE março DE 2006
 
 Denomina de "Garden Hotel Campina Grande Resort & Centro de Convenções" o Hotel Turistico Tropeiros da Borborema e dá outras providências.

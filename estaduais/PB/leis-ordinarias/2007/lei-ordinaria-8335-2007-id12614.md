@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.335, de 11 de outubro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N" 8.335
 
 Concede Título de Cidadão Paraibano ao Médico Cardiologista Doutor Marcelo Gentil Almeida Guedes e dá outras providências.

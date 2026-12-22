@@ -13,28 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.721, de 22 de abril de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 - GOVERNO DA PARA ÍBA
 
 LEI N.º s. 721 , de 22 de abril de 19 93
 
-Recon hece de Utili dade Públi ca a Associa ção Comu nitári a de Amigo s do Santo s Dumo nt - ACASD, e dá outra s provi dênc ias.
+Reconhece de Utilidade Pública a Associação Comunitária de Amigos do Santos Dumont - ACASD, e dá outras providências.
 
 O GOVERNADOR DO ESTA DO DA PARA ÍBA: Faço saber que o Poder Legislativo decret a e eu sanc10110 u seguin te Lei:
 
-Art. lQ - Fica recon hecid a de utilid ade públi ca a Assoc iação Comu nitári a de Amigo s do Santo s Dumo nt - ACASO , com se de no Muni cípio de São Mame de, neste Estad o.
+Art. lQ - Fica reconhecida de utilidade pública a Associação Comunitária de Amigos do Santos Dumont - ACASO , com se de no Município de São Mamede, neste Estado.
 
 Art. 2Q - Esta Lei entra em vigor na data de sua pu blica ção.
 
-Art. 3Q - Revog am-se as dispo siçõe s em contr ário.
+Art. 3Q - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pesso a, 22 de abril de 1993; lOSQ da Procl amaç ão da Repú blica .
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 22 de abril de 1993; lOSQ da Proclamação da Repú blica .
 
-Inald o Rocha Leitã o Secre tário da Justi ça, Cidad ania e Meio Ambi ente
+Inaldo Rocha Leitão Secretário da Justiça, Cidadania e Meio Ambi ente
 
-CAE/n vs
-
-r; ;r;; ., ' ~ · ~ . ·. ~.n"-r.~ 11 . . ~~1r+i .:: J - --··-·. ·.. . ,. " ., oil'9 ou· ., - -q5- \9
+CAE/n vs r; ;r;; ., ' ~ · ~ . ·. ~.n"-r.~ 11 . . ~~1r+i .:: J - --··-·. ·...,. " ., oil'9 ou· ., - -q5- \9
 
 t ··- · ,... .. .....• -,. . GJ· . :·, ·,:''." 1 \_
 
-L\_ ::: ;:- -·· · -- ·-. ·• t.A.1. ' \4~
+L\_:::;:--··· -- ·-. ·• t.A.1. ' \4~

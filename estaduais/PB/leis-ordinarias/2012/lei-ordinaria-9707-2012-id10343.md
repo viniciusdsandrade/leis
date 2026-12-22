@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.707, de 25 de maio de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9.707 ,DE 25 DE MAIO DE 2012 AUTORIA: PODER EXECUTIVO
 
 Autoriza o Poder Executivo a abrir, uo Plano Plurianual 2012-2015 e no Orçamento vigente, crédito especial, no valor que específica, e dá outras providências.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.726, de 01 de junho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N" 9 . 726 , DE Ol DE JUNHO DE 2012 AUTORIA: DEPUTADO DODA DF TTÃO
 
 Estadualiza a Rodovia que liga os Muuicípios de Pocinhos a Barra de Santa Rosa, entroncamento da BR-I04 e dá outras providências.

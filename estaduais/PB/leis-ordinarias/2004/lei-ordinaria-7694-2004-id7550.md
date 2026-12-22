@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.694, de 22 de dezembro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIARIO OFICIAL NESTA DATA Em, cf2.?J /~ /\_d/\_ GABINETE CIVILQO GOVERNADO~
 
 LEI Nº 7. 694 'DE 22 DE DEZEMBRO DE 2004.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 56, de 09 de dezembro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO DIÁRIO OFICIAL NESTA DATA Em, j\_ ()! /.t. t{J !;, GAB1NE1E CIVR. 00 GOVERllAOOll
 
 LEICOMPLEMENTARN". 56 , DE 09 DE DEZEMBRO DE 2003.

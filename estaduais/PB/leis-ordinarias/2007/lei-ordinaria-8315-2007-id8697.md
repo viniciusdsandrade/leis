@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.315, de 03 de setembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ncln Executiva de Regi~tro de Atos e · Geré\_ L~slaçi!o r:~.casa Civil do Govem~dor
 
 LEIN° 8.315 • ESTADO DA PARAÍBA

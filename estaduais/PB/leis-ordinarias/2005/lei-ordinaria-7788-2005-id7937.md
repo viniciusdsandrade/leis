@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.788, de 06 de setembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBUCADO NO DIÁRIO OFICIAL
 
 • :1. -~ESTA ~TA EM, T t ~ tOS GABINETE CIVIL 00 GOVriRNAOOR ESTADO DA PARAÍBA

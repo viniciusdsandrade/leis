@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.384, de 13 de novembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 (•.,~rt'lfico, para os devidos fins, que esta U~í fji publicada r:o DOE, nesta Data -it!iirJt,-LQL -""-·'"4'~.~.,~.::SC,~ Sg ,,\_ ... Gcrôncia t:'.:{C'.::un.\_,,\_, elo R~gistro de Atos e Lt'.:-J!S.l<.?Çblc: ,::1 C.;,:::.:' C!vil do Governador
 
 LEI Nº 8.384 ,DE 13 DE NOVEMBRO DE 2007

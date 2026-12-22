@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.083, de 13 de maio de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 tiâi ·~ ESTADO DA PARAÍBA
 
 LEI N.º 7 .083 , DE 13 DE MAIO DE 2002

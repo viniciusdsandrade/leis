@@ -13,32 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.019, de 29 de dezembro de 1994
 
-GOVÊRNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 6. 019 , de 29 de dezembro de 19 94
+LEI N.° 6.019 , de 29 de dezembro de 1994
 
-Reajusta os vencimentos dos Servidores do Quadro de Serviços Auxiliares do Ministério Público e dá outras providências.
+Reajusta os vencimentos dos Servidores do Quadro de Serviços Auxiliares do Ministério público e dá outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lO - Ficam reajustados em 11,87% (onze inteiros e oitenta e sete centésimos por cento) os vencimentos e gratificaçõe s dos Servidores do Ministério Público, a partir do mês de setembro de 1994.
+**Art. 1º** - Ficam reajustados em 11,878 (onze inteiros e oitenta e sete centésimos por cento) os vencimentos e gratificações dos Servidores do Ministério Público, a partir do mês de setembro de 1994.
 
-Parágrafo Onico - A diferença havida no mês de julho, em razão da aplicação da Unidade Real de Valor (URV), a partir do mês de agosto de 1994, fica mantida nas remunerações como parcela a ser compensada posteriormen te.
+Parágrafo Único - A diferença havida no mês de julho, em razão da aplicação da Unidade Real de Valor (URV), a partir do mês de agosto de 1994, fica mantida nas remunerações como parcela a ser compensada posteriormente.
 
-**Art. 20** - Estendem-se os efeitos desta Lei aos proventos de aposentadori a e as pensões.
+**Art. 2º** - Estendem-se os efeitos desta lei aos proventos de aposentadoria e as pensões.
 
-**Art. 30** - As despesas resultantes desta Lei correrão a conta de recursos próprios consignados no Orçamento do Estado em favor do Ministério Público.
+**Art. 3º** - As despesas resultantes desta Lei correrão à conta de recursos próprios consignados no Orçamento do Estado em favoi do Ministério Público.
 
-**Art. 40** - Esta Lei entrará em vigor na data de sua publicação, retroagindo seus efeitos na forma dos artigos anteriores.
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, retroagindo seus efeitos na forma dos artigos anteriores.
 
-CAE/nvs
+CAE/nys MILICADO NO D. OFICIAL
 
--- .ic A O O NO D. OPIO.AL ! f DESTA DATA .\_\_)()\_,\_ dJJ-- l 'ª GOVF; . I i ~ TE Ch 'IL DO e... 'fi>~
+DESTA DATA 1 90: 12 / 1994 MINETE CIVIL DO GOVIRNADOR GOVERNO DO ESTADO DA PARAÍBA -2-
 
-\* GOVER NO DO ESTADO DA PARAIBA -2-
+**Art. 5º** - Revogam-se as disposições em contrário.
 
-Art. SQ - Revoga m-se as dispos ições em contrá rio.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de dezembro de 1994; 1068 da Proclamação da República.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 29 de dezemb ro de 1994 i 106Q da Proclam ação da Repúbl ica.
+CÍCERO DE LUCENA FILHO
 
-~-e-- C!CERO
+GOVERNADOR

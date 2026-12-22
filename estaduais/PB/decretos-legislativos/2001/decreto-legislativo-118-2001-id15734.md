@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 118, de 20 de junho de 2001
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa D E C R E TO L E G IS L A T IV O N° 118/2001
 
 Reconhece o Estado de Calam idade Pública no M unicípio de M arizópolis - PB, e dá outras providências.

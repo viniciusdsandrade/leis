@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.913, de 06 de outubro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, quD eSl::.
 
 LEI foi publicada no DOE, nesta ClBta .-J2}-~ ) O ~ O~J ~I :;p;çn+-e. RW) . Gerência Executiva de Regi3tro de Atos e l.eqlsla<;ao da Casa Civil do Governada,

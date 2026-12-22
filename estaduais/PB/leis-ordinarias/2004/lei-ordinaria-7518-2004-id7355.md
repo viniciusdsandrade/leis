@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.518, de 09 de janeiro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI Nº 7. 518 João Pessoa , DE 09 DE JANEIRO DE 2004.
 
 Dispõe sobre o Plano Plurianual para o periodo 2004/2007.

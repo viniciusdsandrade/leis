@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.121, de 13 de maio de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Curü7: ....,:., para 08 dev\(lOS U"S, :.lue estB ~.'1 ~ publicada no DOE., nesta Dala . iLJJ5~- r -<-~~g ~ y~ .. -- ESTADO DA PARX~~ia E'(ecuti .... a d~. ~egis~o de Atos,e I. eqlslacão da Casa CIVIl do Governado
 
 LEI N° 9.121 , DE 13 DE MAIO DE 2010 AUTORIA: PODER EXECUTIVO

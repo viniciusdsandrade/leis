@@ -13,20 +13,24 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 60, de 20 de abril de 1995
 
-4\* 4
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-ESTADO DA P A R A ÍB A
+ESTADO DA PARAÍBA
 
-ASSEMBLÉIA LEGISLATIVA CASA DE EP ITÁ C ID PESSOA
+ASSEMBLÉIA LEGISLATIVA
 
-VECRETO LEGISLATIVO NQ 60/95
+CASA DE EPITÁCIO PESSOA
 
-AutofUza o TfUbunat Regtonat EleÃtofiat MUjJtÁxaJi con&utta ptehl&cÁtã/Ua na comunidade de Santa C e c ília , município de. Umbuzeifio.
+DECRETO LEGISLATIVO Nº 60/95
 
-A ASSEMBLÉIA LEGISLATIVA VECRETA
+Autoriza o Tribunal Regional Eleitoral realizar consulta plebiscitária na comunidade de Santa Cecilia, município de Umbuzeiro.
 
-Ant. 1Q - Fica o TfU.bu.naJL Regional EleiXofwüL auto fUz ado a fieaJüzaA con&ulta p leb U citã fU a na comunidade de Santa C e c ília , município de Umbuzeifio.
+A ASSEMBLEIA LEGISLATIVA DECRETA
 
-AhJt. 20. - E&te VecAeto L eg isla tivo entfia em vigofi na data de &ua publicação . Afit. 30 - Revogam-òe as disposições em contfiÕnio.
+**Art. 1º** - Fica o Tribunal Regional Eleitoral autorizado a realizar consulta plebiscitária na comunidade de Santa Cecília, municipio de umbuzeiro.
 
-Paço da Assembléia. L eg isla tiva do Estado da Panxuba, em João Pessoa 20 de a b n il de 1995.
+**Art. 2º** - Este Decreto Legislativo entra em vigor na data de sua publicação.
+
+**Art. 3º** - Revogam-se as disposições em contrário.
+
+Paço da Assembléia Legislativa do Estado da Paraíba, em João Pessoa 20 de abril de 1995.

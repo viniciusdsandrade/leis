@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.307, de 29 de dezembro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N' 9 \_307. ,DE 29 DE DEZEMBRO AUTORIA: DEPUTADO GUILHERME ALMEIDA til DE 2010
 
 Denomina de Cabo ROIllualdo Brito de Figueiredo, o prédio do 10' Batalhão de Polícia Militar do Município de Campina Grande, neste Estado.

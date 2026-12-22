@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 153, de 05 de setembro de 2001
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa D EC RETO LE G IS LA T IV O N° 153/2001
 
 RECONHECE O ESTADO DE CALAMIDADE PÚBLICA NO MUNICÍPIO DE LIVRAMENTO - PB, E DÁ OUTRAS PROVIDÊNCIAS.

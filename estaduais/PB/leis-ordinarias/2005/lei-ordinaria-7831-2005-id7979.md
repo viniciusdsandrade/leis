@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.831, de 27 de outubro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIÁRIO OFICIAL A a NESTA DATA Q, EM.~1 \O 105 GABINETE CIVIL DO GOVE~
 
 LEI Nº 1. 831 \* ESTADO DA PARAÍBA ,DE 21 DE OUTUBRO DE2005

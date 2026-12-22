@@ -13,24 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.239, de 21 de setembro de 2010
 
-Certifico, para os devidos fins, qU <l es~a
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi publicada no DOI:: ,
+Certifico, para os devidos fins, que esta
 
-g) ~. O L/f!:jQ ~
+LEI foi publicada no DOE, Nesta Data, 221 09 120/0
 
-• GerêncJa Exocullva de Registro de AIos c Laglstaç..ao da Ca sa Civil do Govorn ador
+Gerência Executiva de Registro de Alos e Legislação da Casa Civil do Governador
 
-LEI N" 8. 238 ,DE 21 DE SETEt1Il llO DE 2010 AUTORIA:DEPUTADO RODRIGO SOARES
+LEI N° 9.239 , DE 21 DE SETEMBRO DE 2010
 
-Concede o Título de Cidadão l'ar'lIibano ao Senhor Malias Francisco nias.
+AUTORIA:DEPUTADO RODRIGO SOARES
 
-O GOVERNADOR DO ESTADO DA PARAÍIlA :
+Concede o Título de Cidadão Paraibano ao Senhor Matias Francisco Dias.
 
-Faço saber que o Poder Legi slativo dccreta e cu sanciono li seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Art. 1" Fi ca conced ido o Tíllll o de Cidadão Paraibano ao Se nhor lvIa li as Frnncisco Dias .
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Arl. 2" Esta Lei enl ra em vigor na cla la de sua publica çno.
+**Art. 1°** Fica concedido o Título de Cidadão Paraibano ao Senhor Matias Francisco Dias.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. em J(l~" Pessoa, 21 de "c·! :emhro . dc 20 I O: 122" da Pruclamação du República. J ,I . ,.'~ ' . i...- .. j LUIZ SILVIO RAMALHO .JÚNIOR Governador em exercício
+**Art. 2º** Esta Lei entra em vigor na dara de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 21. de setembro, de 2010; 122° da Proclamação da República.
+
+LUIZ SILVIO RAMALHO JÚNIOR
+
+Governador em exercício

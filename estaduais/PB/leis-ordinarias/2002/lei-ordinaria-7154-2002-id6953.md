@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.154, de 02 de agosto de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBUCADO DIÁRIO OFICIAL NESTA DATA Em. '/'.(, I ~ tSJr!J R( ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
 
 LEI Nº 7.154 DE 2 DE AGOSTO DE 2002

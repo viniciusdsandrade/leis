@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 66, de 23 de junho de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO .DIARIÔ OFICIAL NEST~ DAJA EM: ..~/ \_\_\_\_\_fÇ\_\_ \_\_\_\_./ ...Q\_\_ 5\_ Casa Civil do Governador
 
 LEI COMPLEMENTAR Nº 66 , DE 23 DE JUNHO DE 2005

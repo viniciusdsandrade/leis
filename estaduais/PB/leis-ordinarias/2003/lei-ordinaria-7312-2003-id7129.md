@@ -13,22 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.312, de 16 de abril de 2003
 
-• ESTADO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LflN.0 7.312 • DE 16 DE ABRIL DE 2003
+PERDICADO DIÁRIO OPICUAL NESTA DATA 17.04/03 Em... GABINETE CIVIL DO GOVERNADOR
 
-Denomina de Governador Cl6vis Bezerra Cavalcanll, a Escola Estadual de Ensino Fundamental e Médio de Dona Inês e determina outras providências .
+ESTADO DA PARAÍBA
+
+LEIN.° 7.312 . DE 16 DE ABRIL DE 2003
+
+Denomina de Governador Clóvis Bezerra Cavalcanti, a Escola Estadual de Ensino Fundamental e Médio de Dona Inês e determina outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 1• • Fica denominada de Gavemador Clóvis Bezerra Cavalcanli, a atual Escala Estadual de Ensino Fundamental e Médio do município de Dona Inês. neste Estado.
+**Art. 1°** - Fica denominada de Governador Clóvis Bezerra Cavalcanti, a atual Escola Estadual de Ensino Fundamental e Médio do município de Dona Inês, neste Estado.
 
-Ar!. 2" - Esta Lei entra em vigor na data de sua publicaçõo.
+**Art. 2°** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3" - Revogam-se as disposições em contrório.
+**Art. 3°** - Revogam-se as disposições em contrário.
 
-114° PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, Pessoa, 16 de abnl de 2003; da Proclamaçõo da Rn /) em Joõo
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 16 de abril de 2003; 114° da Proclamação da República,
 
-~lM(p Governador
+CÁSSIO CUNHA LÍMA Governador

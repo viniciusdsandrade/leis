@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.458, de 07 de outubro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi pUblicada no DOE, Ne." D.la, º- 8. l\_~ ar v '! "O\_\_ J1\_",.J\_ f/' -).M' ~- k .<::.'-/0. ~'-;l c;'\ ~ ':L-- Ger6ncia Executiva de Rogistro de Atos e Legtstaçlo da Casa Civil do Governador

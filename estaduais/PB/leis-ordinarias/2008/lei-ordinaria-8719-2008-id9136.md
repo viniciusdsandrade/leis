@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.719, de 06 de dezembro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 8.719 ,DE 06 DE DEZEMBRO DE 2008
 
 Institui, no Estado da Paraíba, o Programa "Pedala Paraíba", destinado aos alunos da rede pública estadual, na forma como menciona, e dá outras providências.

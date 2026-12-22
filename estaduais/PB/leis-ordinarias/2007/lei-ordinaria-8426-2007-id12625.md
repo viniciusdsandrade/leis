@@ -13,28 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.426, de 07 de dezembro de 2007
 
-'· ir el~ rti/jco . p;;:ra os devlctos flfl~; , qUE! é::;i~1 li(:",da~;2E. r~<lsle 0 2.t8
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-a ' I' LE I ioi pu
+Certifico, para os devidos fins, que ésia
 
-XS7 ' ~\_S r
+128 11007
 
-Gerência Executiva de Regi.trn de Alos c ESTADO DA PARAÍBA Lcglslaçã,)(laCasaCivi!doGovernado'
+Gerência Executiva de Registro de Atos e
 
-LEI N° 8.426 , DE 07 DE DE ZEMBRO DE 2007
+ESTADO DA PARAÍBA Legislação da Casa Civil do Governado
 
-Concede Título de Cidadão Par aibano ao Doutor Aloysio Campos da Paz .Júnior e dá outras providências.
+LEI N° 8.426 , DE 07 DE DEZEMBRO DE 2007
+
+Concede Título de Cidadão Paraibano ao Doutor Aloysio Campos da Paz Júnior e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-AI"t. 1° Fica concedido o Título de Cidadão ao Doutor Aloysio Campos da Paz Júnior, médico, pelos relevantes serviços prestados ao nosso Estado, no atend imento aos paraibanos que aconem à Rede Sarah de Hospitais de Reabilitação .
+**Art. 1º** Fica concedido o Título de Cidadão ao Doutor Aloysio Campos da Paz Júnior, médico, pelos relevantes serviços prestados ao nosso Estado, no atendimento aos paraibanos que acorrem à Rede Sarah de Hospitais de Reabilitação.
 
-**Art. 2°** Esta Lei entra em vigor na data da sua publicação .
+**Art. 2°** Esta Lei entra em vigor na data da sua publicação.
 
 **Art. 3°** Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de d e zemb ro de 2007; 1190 da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de dezembro de 2007; 119° da Proclamação da República.
 
-Governador
+CÁSSIO CUNHA LIMA Governador

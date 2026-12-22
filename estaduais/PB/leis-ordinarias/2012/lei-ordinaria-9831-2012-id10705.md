@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.831, de 06 de julho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que està LE I f oi publica da n o DOE ,
 
 NestaCf;{!k~~J~ Gerência Exe cu ti vD de f ~ eQ l z tr o de Atos e Legisl açã o .:13 Ca sa Civil do Governa dor

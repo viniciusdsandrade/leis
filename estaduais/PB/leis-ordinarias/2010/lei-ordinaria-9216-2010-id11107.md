@@ -13,18 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.216, de 08 de setembro de 2010
 
-LEI N" 9.216 • DE 08 DE SETEMBRO DE 2010 Al'TORIA: DEPUTADO JOSÉ ALDEMIR
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Reconhece de Utilidade Pública o Institulo d o Fissurado Labiopalatal da Paraíba - Instituto Palule, localizado no Município de J oão Pessoa, ncste Estado.
+Certifico, para os devidos fins, que esta
+
+LEI foi publicada no DOE, 29 09 2010 Ne: Cera dúcia Ja •ico Registro Rogicio 202058
+
+LEI N° 9.216 , DE 08 DE SETEMBRO DE 2010
+
+AUTORIA: DEPUTADO JOSÉ ALDEMIR
+
+Reconhece de Utilidade Pública o Instituto do Fissurado Labiopalatal da Paraíba - Instituto Palate, localizado no Município de João Pessoa, neste Estado.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber quc o Poder Lc~i s l ativo decreta c cu sanciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 1" Fi ca reconhecido de Uti lidade Pública o Institu to do Fissurado L lblOpalatal da Paraíba - Instituto Palate, localizado no Município de João Pessoa, neste Estado.
+**Art. 1º** Fica reconhecido de Utilidade Pública o Instituto do Fissurado Lahopalatal da Paraíba - Instituto Palate, localizado no Município de João Pessoa, neste Estado.
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publi cação.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVEfu'lO DO ESTADO DA PARAÍ13A. em João Pe,:· oa. 08 de setembro . de 20 10; 122 0 da Procl amação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa. 08 de setembro , de 2010; 122° da Proclamação da República.
 
-I Gov~'nador
+Governador

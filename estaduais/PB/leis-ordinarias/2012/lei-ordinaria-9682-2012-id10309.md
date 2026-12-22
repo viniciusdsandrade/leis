@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.682, de 20 de abril de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, Que esta
 
 LEI foi publicada no DOE, ~ : 1 ,;' , ' / } - Nesta Data. ;:é~ w\_,,)... .. ,:./..... \_,f',. L • (" -

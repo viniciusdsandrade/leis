@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.932, de 14 de dezembro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9.932 ,DE 14 DE DEZEMBRO DE 2012 AUTORIA: PODER EXECUTIVO
 
 Dispõe sobre a criação do Programa de Estímulo à cidadania Fiscal do Estado da Paraíba, e dá outras providências

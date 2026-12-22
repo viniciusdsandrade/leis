@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.643, de 06 de agosto de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEINº 7.643 , DE 06 DE Jl.OOSTO DE 2004.
 
 Dispõe sobre a autonomia da Universidade Estadual da Paraiba e dá outras providências.

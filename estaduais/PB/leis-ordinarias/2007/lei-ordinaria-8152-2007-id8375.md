@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.152, de 05 de janeiro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PU8LICA00 NO OIARIO OFICIAL NESTA DATA EM:\_.\_.]\_\_ /.\_Q ) I Of d Casa Civ il f;lo Govern~~ ~
 
 ESTADO DA PARAIBA

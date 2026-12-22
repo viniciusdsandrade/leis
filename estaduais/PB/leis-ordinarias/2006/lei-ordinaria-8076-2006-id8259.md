@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.076, de 18 de outubro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO mARIO OFICIAL NE STA OIrTA .. .t9 to OS EM ..............\_1 .... .. ......... ./ .... \_ .... - C.. sa ,C iv~ 1 do Governador ESTADO DA PARAÍBA
 
 LEI N° 8.076 ,DE 18 DE OUTUBRO DE 2006

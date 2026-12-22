@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.092, de 07 de maio de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Autoriza o Governador do Estado a realizar remauejameuto de dotações orçamentárias até o valor de R$ 3.509. 545,68.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:

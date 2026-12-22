@@ -13,28 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.302, de 29 de dezembro de 2010
 
-Curtifico pnra os dovhi l);i fi nt;. qlJt 85th L '" I',)' ' '',b','-ad" n ~ ,. ,(,1" .., ~.", <> ...... ""'" \_ " " ... (J \.- .. , p,.,- .\_ , I . ~. ~ . \_ .1. .....
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-:~ C~ i . .til." .QQI,ü -r-~---·\_~~r'..,· ~- .. <" /' --w.':S..tLc~\_, 'Lõ...A l o', 'r.:.} •....;-'.;.;~\,\_.\_. Y'- "' \_\_ '" G'i'!r{! i1C;~1 Ex("'.:l!l:va d :;, r~ ~ ,: :.;:·.:.· .:. ~.'e .\k' ::) e L C~ I :~ :~J Ç;~O dEI C i:;3tl C h:i} ~ J G~\'0 ma <.! C!~
+Certifico para os devidos fins, que esta
 
-LEI N" 9.302 , DE 29 DE DEZEMBRO DE 2010 AUTORIA: PODER EXECUTIVO
+e penado no pas, neste Dala 1212010 14a min
 
-Autoriza o Poder Executivo a doar um terreno à Cooperativa Habitacional dos SCl'Vidores Públicos Municipais, Estaduais e Federais do Estudo da Paraíba - COOPERCASA, e dá outrus providências,
+Geréncia Execuliva do Rogistro de Alos e Legislação da Casa Civil du Governado:
 
-o GOVERNADOR DO ESTADO DA PARAíBA : Fuço saber que o Podei' Legislativo dcçrcuI c cu sanciono a seguinte Lei:
+LEI N° 9.302 DE DEZEMBRO DE 2010
 
-Art. lU Fica o Poder Executivo, através da Companhia Estadual de Habitação Popular - CEHAP. autorizado a doar à Cooperativa Habitacional dos Servidores Públi cos Municipais. Estaduais e Federais do Estado da Paraíba - COOPERCASi\, o tCITeno localizado no bairro de Mangabeira, João Pessoa - Paraíba, medindo 6.39 hectares, com as segui ntes confrontações: ao NORTE, lIum segmcnto reto. medindo 2 l 3,00m, limitando com telTas do Governo do Estado; ao SUL, num segmento reto, medindo 2l3.00m. com a I' B-08; a LESTE:. num segmento reto, medindo 300,oom, com a Comu nidade Jacarapé: c ao OEST E. num segmento reto. medindo 300.00111, com terreno da Compan hia E stadual de Habi tação Popular - CEI-IAP.
+AUTORIA: PODER EXECUTIVODE 29
 
-Arl. 2° O terreno objeto da presente doação destina· se it construção ele unidades habitacionais para as famílias de baixa renda no âmbito do Progra ma Minh a Cosa. MínJla Vida - PMCMV. com recursos oriundos da C"ixa Econômica Federal. nos termos da Lei n" 9.091, de 07 de ma io de 20 10.
+Autoriza o Poder Executivo a doar um terreno à Cooperativa Habitacional dos Servidores Públicos Municipais, Estaduais e Federais do Estado da Paraíba - COOPERCASA, e dá outras providências.
 
-**Art. 3°** No caso de desv irtuamento do fim a que se destina a presente doação Oll, aindll , desc umpündo o enclu'go da construç:io por parte do ente donalúrio, oterreno. com as benfeitorias nele existentes reverterá ao pau-imônlo do Estado.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
+
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+
+**Art. 1°** Fica o Poder Executivo, através da Companhia Estadual de Habitação Popular - CEHAP, autorizado a doar à Cooperativa Habitacional dos Servidores Públicos Municipais, Estaduais e Federais do Estado da Paraíba - COOPERCASA, o terreno localizado no bairro de Mangabeira, João Pessoa - Paraíba, medindo 6,39 hectares, com as seguintes confrontações: ao NORTE, num segmento reto, medindo 213,00m, limitando com terras do Governo do Estado; ao SUL, num segmento reto, medindo 213,00m, com a PB-08; a LESTE, num segmento reto, medindo 300,00m, com a Comunidade Jacarapé: e ao OESTE, num segmento reto, medindo 300,00m, com terreno da Companhia Estadual de Habitação Popular - CEHAP.
+
+**Art. 2°** O terreno objeto da presente doação destina-se à construção de unidades habitacionais para as famílias de baixa renda no âmbito do Programa Minha Casa. Minha Vida - PMCMV, com recursos oriundos da Caixa Econômica Federal, nos termos da Lei n° 9.091, de 07 de maio de 2010.
+
+**Art. 3°** No caso de desvirtuamento do fim a que se destina a presente doação ou, ainda, descumprindo o encargo da construção por parte do ente donatário, o terreno, com as benfeitorias nele existentes reverterá ao patrimônio do Estado.
 
 **Art. 4°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DA PARAÍBA/e! oão Pessoa, .... 29..
+PALACIO DO GOVERNO DA PARAIBA, em João Pessoa, ....29. de ..... ..... de 2010, 122° ano da Proclamação da Repúbliçá e 190° da Independência. dezembro
 
-/
+JOSE TARGIN MARANHÃO.
 
-de ........... ..... . de 20 10. 122 ano da Pro' mação da Rell ' bli e [90" a Independênc ia. de ze mbro .
-
-GOV RNADOR
+GOVERNADOR

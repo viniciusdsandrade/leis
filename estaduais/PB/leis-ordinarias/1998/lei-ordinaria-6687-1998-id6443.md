@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.687, de 02 de dezembro de 1998
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \* ESTADO DA. PA.BA.ÍBA.
 
 LEI N.º 6.687 ' DE 02 DE ,DEZ;EMB.RO DE 1998

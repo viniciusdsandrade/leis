@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.047, de 10 de maio de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~ ~ GOVÊRNO DA PARAIBA
 
 LEI N. 0 6.047 , de 10 de maio de 19 95
@@ -29,4 +31,4 @@ Art. 3Q - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa 10 de maio de 1995; 107Q da Proclamação da República.
 
-l>ubllcaclo D iá ri o O fi ic ia l Em, AA:,;TAo5';:15 \~~. Ga bi ne te Ci vi l do Go ve rn ad or
+l>ubllcaclo Diário Ofiicial Em, AA:,;TAo5';:15 \~~. Gabinete Civil do Governador

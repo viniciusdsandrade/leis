@@ -13,58 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.612, de 11 de dezembro de 1961
 
-GOV e. R N O D A PARA / SI\,
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LU N. 2 . 6 12 , d. 11 de De ?cmbro de de 19 6 1
+GOVERNO DA PARAÍBA
 
-Cria o mu n jcípi o de Car~ e - pute il'a e dá outr8s previdências.
+LEF N. 2.612, de 11 de Dezembro de de 1961 Cria o município de Carrepateira e dá outras providêncas.
 
-o Governador do Est a do da Para(ba : Faço saber que o Poder Legislativo decreta e eu s3nci~
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no 2 seguinte Lei:
 
-no ~ seguinte Le i :
+**Art. 1º** - É criado o município de Carrapateira com se na vila do mesmo nome que fica elevado a categoria de Cidade.
 
-Art . l Q - É criado o município de Carrapat eire. com s~
+**Parágrafo único** - O município de Carrapateira será constituído na sua totalidade pelo território do atual distrito que terá os mesmos limites.
 
-de pa vila do mesmo nome que fi c a elevado a ca tee oria de Cidade .
+**Art. 2º** - Enquanto nao se verificarem as eleições para Prefeito, Vice-Prefeito e Vereadores no município, o Poder Executivo será exercido por um Prefeito, nomeado pelo Governador ăc: Estado, o qual além das atribuições deferidas em Lei, poderá e leporar o orçamento e expedir Decretos-Leis "ad-referendum" da 0g mar & Municipal.
 
-**Parágrafo único** - O mun i cípi o de Ca rrapateira s erá
+**Art. 3º** - As eleições pare Prefeito, Vice-Prefeito e Vereadores do Município, realizar-se-ão em data designada pelo T:-bunal Regional Eleitoral de acördo com a Legislação vigente.
 
-c~nstituído na sua tot a l idade pelo terri tori o do atual di st r ito que terá os mesmos l imite s . Ar t. 2Q - Enqu anto nao se verifica rem as el ei ç o e s pa-
+**Parágrafo único** - Será de 7 (sete) o número de Verea do do Município.
 
-r~ Prefeito , Vice-Prefei to e Ver eadores no município , o Poder Eyec u tivo será exercido por um Prefei t o , n omeado pel o Governador
+**Art. 4º** - Fica extinto o Sub-comissariado de Políol: do antigo distrito e criado o Comissariado de Polícia do mur pio de Carrapateira con os respectivos suplentes na for gislayao em vigor.
 
-d e Eetado , o qu a l a lim da s atribui çoee def eri das em Lei, poderá 2 l ap or a r o orçrup ento e exp etl ir De c ret.os- Leis "ad-referendum" da O~
+of ..12 1 2 61. ....
 
-ma r.a Munici pal.
+GÊRNO DA PARAÍBA - 2-
 
-**Art. 3** Q - As e leiç oes paJ~ Pref eit o , Vice-Prereit o e Ve reador e s do Município , realizar-se- ao em data designada p elo
+**Art. 5º** - Para ocorrer as despesas com a execução da prese Lei, fica • Poder Executivo autorizado a abrir o crédito esial • necessário de Cr$200.000,00 (duzentos mil cruzeiros).
 
-T:"'"".bunal Regional El eitoral de acordo com a Legi slaçao vi g ente .
+**Art. 6º** - Esta Lei entrará em vigor na data de sua pub a0, revogadas as disposições em contrário.
 
-ParágrafO únic o - Será de 7 (s e te ) o múmer o de Verea
-
-do do MunicípiO . Art . ~Q - Fi c a extinto o Sub- comissariad o de Pol i oi, do aritigo dis ~ rito e criBdo o Comissar iado de Po}{cia do mu r
-
-pi o de Ca rr apat eira c om os respectivos suplentes n a fom"
-
-gislayao em vigor .
-
-. .J.J... ·.1 .3- +- G.A .
-
-G~RNO DA PARAf B A - 2-
-
-Art . 52 - Para ocorr er as despesas c om a e x ecuçao da
-
-pres€ Lei , fica o Po d er Ex e cutivo aut o ri z ado a abri r o c réõi -
-
-to eoia l necessári o d e Cr$ 200 . 000 , OO(duzc [J ~o a mil c ruzeiros) .
-
-Art . 6 Q - Esta Lei entrará em vigo r na data de sua
-
-pub ao , revoga das as disposições em contrário .
-
-Palácio do Govêrno áo Est a do da ParAíba , em Joao P es
-
-. ~ de dezembro de 1961 ; 722 da Proclamaçio da Rep~blica •
-
-/ I .· (
+Palácio do Govêrno do Estado da Paraíba, em Joao Peg de dezembro de 1961; 728 da Proclamação da República.

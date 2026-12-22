@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.680, de 26 de outubro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Plií-JUC:!\DO ~'G DIÁRIO Or-H f.JE- e,-.--,.. LnAIA • • - "- 1 •, \
 
 ~:~n;;-t(/::f- ,r\_/L2\_ 1\_#\_\_ l>A!lo1-lt: Te CIVIL üO GOVERNAC

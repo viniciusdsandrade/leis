@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.620, de 15 de julho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEINº 8.620 , DE 15 DE JULHO DE 2008
 
 Dispõe sobre as diretrizes para a elaboração da Lei Orçamentária para o exercício de 2009 e dá outras providências.

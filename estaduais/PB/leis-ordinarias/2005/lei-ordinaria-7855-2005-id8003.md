@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.855, de 10 de novembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBllC~OO NO DIÁRIO OFICl~L NESTA DATA s- K1 '' ,~ ~SINETE CIVÍL DO GOVERNAD~
 
 LEINº 7. 865 • ESTADO DA PARAÍBA 'DE 10 DE NOVEMBRO DE 2005

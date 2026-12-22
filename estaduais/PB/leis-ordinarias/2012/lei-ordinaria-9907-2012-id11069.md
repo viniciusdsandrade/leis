@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.907, de 10 de outubro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 .... - •• , •• - . """1"-..,. ... "',",'IUV~ 111 ' -.lI, '1V ... V~'Q
 
 LEI foi publlcadé] no DO~, Nesta Deta, LJ,Q\_.. 1G).c:f/:l. .\ r { ",.. / .. o.. ().M Vi 0\ ..>C.\ Gerência Executiva da RegiSt;õdã·;~·.v. -ã Leglalaçllo da Casa Civil do Governador

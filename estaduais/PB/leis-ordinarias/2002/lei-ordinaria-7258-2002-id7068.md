@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.258, de 27 de dezembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBUCllfJO DIÁ!UO (l!'fClAL f\IESTA DATA
 
 e"' .à!-J\_.LJJ.. l.fXt.. "./'j ESTADO DA PARAÍBA

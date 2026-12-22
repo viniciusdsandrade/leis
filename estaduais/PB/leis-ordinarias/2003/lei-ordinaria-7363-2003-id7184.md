@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.363, de 01 de julho de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO mk;m OFICIAL NF:STA üATA
 
 Em, ÍJ\_\_\_\_ / d~·-·---ffl .3 ESTADO DA PARAÍBA GABINETE CIVIL :: FW\OOR

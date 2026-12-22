@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.873, de 15 de agosto de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que está
 
 LEI foi publicada no DOE, '~ rj\C),'IIC) Nect;3 Dat.l, \_i\_' I \_~\_,\_,,\_.J.\_~+!:~ \_ Ld >::n 0\~ ~.VJ .,.'La'l \_.\_ í2I r- Gerência Execulfv3de Registro de Atos e Legislação da Casa ClvU do Governador

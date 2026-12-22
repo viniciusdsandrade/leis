@@ -13,28 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.213, de 23 de agosto de 2010
 
-Certific o, para os devidos fin s, OU8 "SUl
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi r:; ubli cac1r- r ' :" ;... \ [ .. ... • -- '. • ' I
+Certifico, para os devidos fins, que esta LEl foi publicada no
 
-•- ~-
+|  |  | Nesta Da13 24/08 10. |
+|---|---|---|
+|  |  | GereRia Exacutiva de Regisiro vc m..• |
+|  |  | Legislação da Casa Civil do Governadoi |
+| LEI N" 9.213 , DE 23 | DE AGOSTO | DE 2010 |
 
-'. ::.::' ,
+AUTORIA: DEPUTADO ZENÓBIO TOSCANO
 
-"
+Autoriza o Governo do Estado a estadualizar a Rodovia Sertãozinho/Itapororoca e dá outras providências.
 
-LEI N" 9,213 ,DE 23 DE AGOSTO DE 2010 At'l'OR IA: DEPUTADO ZENÓmO TOSCANO
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Autoriza o Govcmo do Estado a esladualizar a Rodovia Sc rtãozinhoffta pororoca c dá outras providências.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-o GOVERNADOR DO EST ADO DA PARAÍBA:
+**Art. 1°** Fica autorizado o governo do Estado a estadualizar a Rodovia Serãozinho/Itapororoca.
 
-Faço sabe r que o Poder Lcgi.,lati vo decreta c cu sanciono li seguinte Le i:
+**Art. 2°** Esta Lei entra em vigor na data da sua publicação.
 
-Art. l ° Fica autorizado o governo do Es tado a csracl ualizar a Rouovia SC'I ! ~ozi nho/ Il apororoca .
+**Art. 3°** Revogam-se as disposições em contrário.
 
-Ar!. 2° Esta Lei ent ra em vigor na data da sua publicação.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pr coa.23 de agosto , de 2010: 122° da Proclamação da República.
 
-Art. 3" Revogam-se as di sposições ~m contrário,
-
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João de agosto ,de 2010: 122° da Proc lamação da Repúb lica.
+Governador

@@ -13,28 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.647, de 01 de setembro de 2008
 
-t~rtiftco para os dev1:ic::; fin~. v,u ~ <, \_
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi public3da no DOE, nasta Data
+Certifico, para os devidos fins, que L. »
 
-}%!} Mftc~ S •.; G éncia Executiva de Registro de Atos e 'l~~!'liSI:Jr..~o d:1 cas~ Civil do Governador ESTADO DA PARAÍBA
+LEI foi publicada no DOE, nesta Data 02101/08 Vera sucia Sa Gerência Executiva de Registro de Atos e Lenisiação da Casa Civil do Governador
 
-LEINo 8 . 647 , DE 01 DE SETEMBRO DE 2008
+ESTADO DA PARAÍBA
+
+LEIN° 8-647 , DE 01 DE SETEMBRO DE 2008
 
 Institui a semana Estadual de Luta contra o Câncer de Pele.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber q ue o Poder Legis lativo decreta e eu sanciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** Fica instituída a Semana Estadual de Luta contra o Câncer de Pele, a ser rea li zada anualmente na segunda semana do mês de dezembro.
+**Art. 1°** Fica instituída a Semana Estadual de Luta contra o Câncer de Pele, a ser realizada anualmente na segunda semana do mês de dezembro.
 
-**Parágrafo único.** Na semana a que se refere o "caput" deste artigo, o Poder Público, as Empresas c as Entidades C iv is pro moverão atend imentos, exames, palestras e outras ati vidades que v isem à conscient ização da po pulação e à redução dos índices de incidência d o câncer de pele.
+**Parágrafo único.** Na semana a que se refere o "caput" deste artigo, o Poder Público, as Empresas e as Entidades Civis promoverão atendimentos, exames, palestras e outras atividades que visem à conscientização da população e à redução dos índices de incidência do câncer de pele.
 
-**Art. 2°** O Poder Exec uti vo regulamentará esta le i no prazo de 60(sessenta) dias.
+**Art. 2°** O Poder Executivo regulamentará esta lei no prazo de 60(sessenta) dias.
 
-**Art. 3°** Esta Lei entra em v tgor na data de sua publi cação.
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 01 de se t e mbro de 2008; 120° da Proclamação da Re pública . ) / \
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 01 de setembro de 2008; 120° da Proclamação da República.
 
-Governador
+NHA LIMA Governador

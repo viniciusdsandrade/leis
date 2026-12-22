@@ -13,42 +13,44 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.916, de 29 de abril de 1994
 
-LE l t\.º s . 916 , de 29 ele abril de 1994
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-CR I A O MUNI CÍPIO LOGRADOURO E DETERMINA OUTRAS PROV I D ~ NC I AS .
+LEI N.° 5.916 , de 29 de abril de 1994
 
-O GOVE J ~NADOR DO ESTA DO DJ\ PAl{A lBA: F c11,:o sa ber que o Porler L cgisla livcJ decre ta e cu s;rn cion <.i n segu i nte L ei:
+CRIA O MUNICÍPIO LOGRADOURO E DETERMINA OUTRAS PROVIDENCIAS.
 
-Art . lQ - Fica criad o o Muni cípio de Logra douro , des - membr ado do Munic í pio de Caiça ra, tendo p o r sede o povoa do de igual n ome , eleva d o à categ or i a de cidad e.
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Parág rafo único - Os limit es do Muni cípio de Logrado~ ro sao os segu intes :
+**Art. 1º** - Fica criado o Município de Logradouro, desmembrado do Município de Caiçara, tendo por sede o povoado de igual nome, elevado à categoria de cidade.
 
-I - Ao Norte , com o Estad o do Rio Grand e do Norte ;
+**Parágrafo único** - Os limites do Município de Logradou ro são os seguintes:
 
-II - Ao Sul , pela estra da que passa entre João Ri - beiro e Joaqu im Verís simo , no sítio Esco rregu ento até Ag r ipino Que~ roz em l i nha r eta até a propr iedad e Girau ;
+I - Ao Norte, com o Estado do Rio Grande do Norte;
 
-I I I - A Leste , part i ndo da prop r iedad e Girau em
+II - Ao Sul, pela estrada que passa entre João Ribeiro e Joaquim Veríssimo, no sítio Escorreguento até Agripino Quei roz em linha reta até a propriedade Girau;
 
-li - nha reta à prop r iedad e Pime nta, ainda em linha reta até o l ugar são Bent o a enco ntrar os limit es do Rio Grand e do Nor te ;
+III - A Leste, partindo da propriedade Girau em linha reta à propriedade Pimenta, ainda em linha reta até • lugar São Bento a encontrar os limites do Rio Grande do Norte;
 
-IV - A Oeste , com o Muni cípio de Tacir na, pelo Rio Curir nataú , até enco ntrar os limit es do Mu nicí pio de Nova Cruz , Es - tado do Rio Grand e do Norte .
+IV - A Oeste, com o Município de Tacima, pelo Rio Curimataú, até encontrar os limites do Município de Nova Cruz, Estado do Rio Grande do Norte.
 
-Art . 20 - O Muni cípio de Logra uro fica integ rado a
+**Art. 2º** - O Município de Logragguro fica integrado a
 
-CAE/ vls
+off
 
-,.. 0 :-TCii\T. ~ i os os ••••t:11:-.; '- :... '?lf. 1 ... ~" .
+CAE/v1s
 
-Fl. 02
+05 05 941 BALN
 
-Coma rca de Ca içar a.
+F1.02
 
-Art . 30 - A insta laçã o do Mun icípi o dar-se-á em lo de jane iro, com a poss e do Pref eito, Vice-Prefe~to e Vere adore s , elei tos em plei to dire to e simu ltâne o com os dema is muni cípio s do Pais .
+Comarca de Caiçara.
 
-**Art. 40** - Esta Lei entra em vigo r na data de sua pub l icaçã o.
+**Art. 3º** - A instalação do Município dar-se-á em 1e de janeiro, com a posse do Prefeito, Vice-Prefeito Vereadores, eleitos em pleito direto e simultâneo com os demais municípios do País.
 
-**Art. 50** - Revog am-se as disp osiç ões em cont rá r io.
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARA !BA , em João Pesso a , 29 de abri l de 1994 ;1 060 da Proc lama ção da Repú blica .
+**Art. 5º** - Revogam-se as disposições em contrário.
 
-e..·..e-- C1CERO DE GOVERNADOR
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA , em João Pessoa, 29 de abril de 1994;106° da Proclamação da República.
+
+lie CICERO DE LUCENA GOVERNADOR

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.819, de 06 de julho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LElN" 9.819 ,DE 06 DE JULHO DE 2012 AlJTORIA DEPUTADA OLENKA MARANHÃO
 
 Determina a disponibilização e manutenção de exemplares da Constituição Federal e da Constituição Estadual, atualizados, nos acervos das bibliotecas e das unidades escolares e instituições de ensino público e privado do Estado da Paraíba.

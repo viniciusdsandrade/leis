@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 128, de 30 de março de 2015
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico. para os eVl os fins Que est
 
 LEI COMPLEMENTAR (OI publicada n DOE, Ne la 3 /.9.D15 <õ: Ge<éroa ExecutIVa de Reglslro de AIos • Leoislaçào da Casa Civd do Governado ESTADO DA PARAIBA

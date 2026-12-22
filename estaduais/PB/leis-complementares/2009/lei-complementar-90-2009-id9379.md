@@ -14,6 +14,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 90, de 23 de setembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico , para os devidos fin s, que ests
 
 LEI COMPLEMENTAR fo ; pub!;cada no OOE. nesla Data ;21-{ .[2-'1. l o r c.cXíí Q) ~~~\_:;"o,,,,'-\_\_\_ Gerência EXeCLJt.vd de R e(~i~tro de A!os f. ESTADO DAPARAÍBA l soisl<lção da Casa Civil <1(.' GovElnmdo ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa

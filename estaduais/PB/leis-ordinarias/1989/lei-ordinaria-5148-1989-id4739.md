@@ -13,40 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.148, de 07 de junho de 1989
 
-GOVI~RNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5.148 , de 07 de junho de 19 89
+LEI N.° 5.148 , de 07 de junho de 1989
 
-Auto riza o Chefe do Poder Execu tivo reali zar, gara ntir, ou contr agara ntir opera - ções de assun ção, confissão e comp osição de divid as contr atada s ou firma das, em regim e de autof inanc iame nto, por empre sas const ru- toras nacio nais junto ao Banco do Nord este do Bras il S/A e dá outra s provi dênc ias.
+Autoriza o Chefe do Poder Executivo realizar, garantir, ou contragarantir operações de assunção, confissão e composição de dividas contratadas ou firmadas, em regime de autofinanciamento, por empresas construtoras nacionais junto ao Banco do Nordeste do Brasil S/A e dá outras providências.
 
-O GOVE RNAD OR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu sancion o a seguinte I ei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta sanciono i seguinte lei:
 
-a
+**Art. 1º** - Fica o Chefe do Poder Executivo autorizado a realizar, garantir, ou contragarantir junto a empresas construtoras nacionais e ao Banco do Nordeste do Brasil S/A, operações de assunção, confissão e composição de dívidas, até o equivalente em cruzados novos a US$ 70.000.000,00 (setenta milhões de dólares Norte-Americanos).
 
-**Art. 19** - Fica o Chefe do Poder Execu tivo autor izado cons truto ras reali zar, gara ntir, ou contr agara ntir junto a empre sas ções de assun ção, nacio nais e ao Banco do Nord este do Bras il S/A, opera em cruza dos novos confissão e comp osição de divid as, até o equiv alent e -Ame rican os). a US$ 70.00 0.000 ,00 (sete nta milhõ es de dólar es Norte
+**Art. 2º** - A autorização de que trata a presente Lei abrangerá somente obrigações de contratos firmados com escopo nas leis estaduais n9s. 4312, de 04.12.81, 4373, de 30.04.82 e 4382, de 14.05.82, ou obrigações relacionadas direta ou indiretamente com os referidos contratos.
 
-Lei
+**Art. 3º** - 0 Estado da Paraíba poderá assumir as dividas de que trata esta Lei, após prévia e específica autorização das au toridades federais competentes, respeitados, em todo o caso, os limites de endividamente previstos na legislação federal.
 
-**Art. 29** - A autor izaçã o de que trata a prese nte escop o nas leis abran gerá somen te obrig ações de contr atos firma dos com e 4382, de 14.05. 82, estad uais n9s. 4312, de 04.12 .81, 4373, de 30.04 .82 os refer idos ou obrig ações relac ionad as diret a ou indir etam ente com contr atos.
+**Art. 4º** - Como garantia ou contra garantia para as operações referidas nesta Lei, o Chefe do Poder Executivo poderá vincular parcelas do Fundo de Participação dos Estados-FPE ou outras fontes de recursos do Tesouro do Estado.
 
-**Art. 39** - O Estad o da Parai ba poder á assum ir as divi- autor izaçã o das au das de que trata esta Lei, após prévi a e espec ifica o caso, os limi- torid ades feder ais comp etent es, respe itado s, em todo tes de endiv idame nte previ stos na legis lação feder al.
+NVS PUBLICATO NO D. OFICIAL
 
-**Art. 49** - Como garan tia ou contr a garan tia para as ope- poder á vincu lar raçoe s refer idas nesta Lei, o Chefe do Poder Execu tivo outra s fonte s de parce las do Fundo de Parti cipaç ão dos Estad os-FP E ou recur sos do Tesou ro do Estad o.
-
-NVs
-
-PC/llJCArO NO D. OPIQAL l>r'.• l ,, DATA Ba.QP ·' \_ C?\_6\_/ 111 OAllNB.1'E ' ', ~ DO GOVl&NADO&
-
-Ili GOVERNO 00 ESTAOO OA PARAISA
+Dila DATA Ba08: \_06 / 19P2 GABINETE i I. i DO GOVERNADOR GOVERNO DO ESTADO DA PARAÍBA
 
 -2-
 
-**Art. 59** - Esta Lei entra em vigor na data de sua publicaçã o, revogadas as disposiçõ es em contrãrio .
+**Art. 5º** - Esta Lei entra em vigor na data de
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de junho de 1989; 1019 da Proclamaç ão da República .
+sua publicação, revogadas as disposições em contrário.
 
-\_5,-;~,\_.\_,.j\_ ; ~ (A\_\_\_\_\_\_\_\_\_ 7 2 .• TARCÍSIO DE MIRANDA BURITY GOVERNADOR
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em
 
-~~ -64!~ c1?'~'h1o sfLVA DA ~li~ SILVEIRA - Secretário das Finanças
+João Pessoa, 07 de junho de 1989; 1018 da Proclamação da República.
 
-LUIZ CARLOS BURITY PEREIRA Secretário Chefe do Gabinete do Planejame nto e Ação Govername ntal
+TARCISIO DE MIRANDA BURITY GOVERNADOR
+
+A SILVEIR
+
+Secretário das Finanças
+
+Wain LUIZ CARLOS BURITY PEREIRA Secretário Chefe do Gabinete do Planejamento e Ação Governamental

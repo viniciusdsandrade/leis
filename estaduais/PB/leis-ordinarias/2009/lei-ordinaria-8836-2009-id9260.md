@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.836, de 12 de junho de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAIBA
 
 L li: I N" 8. 8Jfi DE 12 DE JUNHO DE 2009. AUTORIA: DEPUTADA IRAÊ LUCENA

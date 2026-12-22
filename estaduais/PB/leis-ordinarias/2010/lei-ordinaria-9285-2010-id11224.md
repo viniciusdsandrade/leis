@@ -13,18 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.285, de 17 de dezembro de 2010
 
-LEI N° 9 . 285 ,DE \_u\_ DE dezemb r o DE 2010 AUTORIA: DEPUTADO DR. VERISSINHO
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Denonúna de Deputado Francisco Pereira Vieira a Rodovia PB·337.
+Certifico, para os devidos fins, que esta
+
+LEI o publicado no DOE, neste Data 18
+
+Parencia broculta de Regietro de Aros i
+
+DE 2010
+
+AUTORIA: 9.285 DEPUTADO DR. VERISINZO DE dezembro
+
+Denomina de Deputado Francisco Pereira Vieira a Rodovia PB-337.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica denominada de Deputado Francisco Pereira Vieira a Rodovia PB-337.
+**Art. 1º** Fica denominada de Deputado Francisco Pereira Vieira a Rodovia PB-337.
 
-Ar!. 2° Esta Lei entra em vigor na data de sua publicação.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALACIOnO GOVERNO DO ESTADO DA PARAÍBA. em João Pessoa' 17 dedezembro . de 2010~ 1220 da Proclamação da República.
-
-JOSÉGtG~'A~~' Gove' lador
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 1 7 dedezembro , de 2010; 122° da Proclamação da República.

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.804, de 11 de maio de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI Nº 8. 804 , DE 11 DE \* MAIO DE2009
 
 Dispõe sobre a obrigatoriedade da ~·ixação de cartazes ou placas em todos os Estabelecimentos comerciais que prestam serviço de acesso a Internet no âmbito do Estado . da Paraíba, com informações da nova Redação dos Arts. 240 e 241 da Lei Federal Nº 8.069/90, que aprimora o combate à Pedofilia na Internet.

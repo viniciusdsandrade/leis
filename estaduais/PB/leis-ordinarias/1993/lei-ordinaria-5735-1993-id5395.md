@@ -13,24 +13,22 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.735, de 12 de maio de 1993
 
-lt GOVERNO DA PARAÍB A
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEJ N. 0 5. 735 , de 12 de maio de 1993
+LEI N.° 5.735 , de 12 de maio de 1993
 
-Reconhe ce de Utilidad e Pública a Fundação ANA MARIA MARTINS - FAMMA, e dá outras providê ncias.
+Reconhece de Utilidade Pública a Fundação ANA MARIA MARTINS - FAMMA, e dá outras providências.
 
-O GOVERNADOR DO ESTADO DA PARA1B A: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhe cida de Utilidad e Pública a Fundação ANA MARIA MARTINS - FAMMA, com sede e foro na cidade de Piancó, Estado da Paraíba .
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Fundação ANA MARIA MARTINS - FAMMA, com sede e foro na cidade de Piancó, Estado da Paraíba.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicaç ão.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** - Revogam -se as disposiç ões em contrár io.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 12 de maio de 1993; 1050 da Proclama ção da Repúbli ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 12 de maio de 1993; 1058 da Proclamação da República.
 
---- ~NALD O GOVERNAD O
+Inaldo Rocha Leitão Secretário da Justiça, Cidadania e Meio Ambiente
 
-Inaldo Rocha Leitão Secretá rio da Justiça, Cidadan ia e Meio Ambient e
-
-CAE/nvs
+CAE/ nvs La 25 0r 93 IN DOR Peterto

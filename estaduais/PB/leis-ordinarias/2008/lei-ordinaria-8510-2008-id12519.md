@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.510, de 09 de abril de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA "Casa de Epltáclo P""Boa"
 
 LEI N° 8.510 , DE09 DE ABRIL DE 2008

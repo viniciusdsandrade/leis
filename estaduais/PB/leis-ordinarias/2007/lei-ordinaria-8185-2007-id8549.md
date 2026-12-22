@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.185, de 08 de março de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 pUBLICADO NO OIARIO OflClAL NESTA OAlA
 
 EM· ~o J ...o..3.\_.1 ~-L C~aa C\vll do Gonr~

@@ -13,27 +13,29 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.549, de 14 de janeiro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 qovíl.R NO DA PARAIBA
 
 LEI N. 0 5.549 , de 14 de janeir o de 1992
 
-Dá nova denom inação aos cargos de pro- vimen to efetiv o de Servid ores Auxil ia- res do Minis tério Públic o, cria e extingue cargos em Comis são do referi do quadr o, altera a estrut ura organ iza- ciona l básica da Procu radori a Geral de Justiç a, e dá outras provid ências .
+Dá nova denom inação aos cargos de provimento efetivo de Servidores Auxiliares do Ministério Público, cria e extingue cargos em Comis são do referi do quadro, altera a estrutura organizacional básica da Procuradoria Geral de Justiça, e dá outras providências.
 
-O GOVE RNAD OR DO ESTAD O DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - Os cargos efetiv os do quadro de Servid ores Auxil iares do Minis tério Públic o passam a ser os consta ntes dos anexos I, II e III e respe ctivas tabela s da presen te Lei.
+Art. lQ - Os cargos efetivos do quadro de Servidores Auxiliares do Ministério Público passam a ser os constantes dos anexos I, II e III e respectivas tabelas da presente Lei.
 
-Art. 2Q - Incumb e aos titula res dos cargos referi dos no anexo I:
+Art. 2Q - Incumb e aos titulares dos cargos referidos no anexo I:
 
-a) generi camen te: mante r relati va intera ção de sua área espec ífica com os objeti vos da Instit uição Minis terial ;
+a) genericamente: manter relativa interação de sua área específica com os objetivos da Instituição Ministerial;
 
-b) espec ificam ente: atend er ao Órgão de execuç ão do Minis tério Públic o em matér ias de sua espec ializa ção.
+b) especificamente: atender ao Órgão de execução do Ministério Público em matérias de sua especialização.
 
-aos titula res dos cargos referi dos no anexo II:
+aos titulares dos cargos referidos no anexo II:
 
-a) generi camen te: mante r relati va intera ção de sua área técnic a com os objeti vos da Instit uição Minis terial ;
+a) genericamente: manter relativa interação de sua área técnica com os objetivos da Instituição Ministerial;
 
-b) espec ificam ente: mante r em funcio namen to a estru - tura neces sária à concr etizaç ão dos objeti vos da Instit uição teria! .
+b) especificamente: manter em funcionamento a estrutura necessária à concretização dos objetivos da Instituição teria! .
 
 CAE/n vs
 
@@ -47,63 +49,61 @@ O!f \_\_ 1l9\_"1L\ ! ...... ··-()!·~·. ,.,, f\~ Ll.\_ CA:--:::::-''). ~··�
 
 i ,\ ..... , ''·-· 1 ~E (\_l.vlL [)() <;()VERN.'\DOR 1 Fm /f 0/ . . i l'l.t(/,~
 
--2- aos titul ares dos cargo s refer idos no anexo III, Códi go SAAI -501:
+-2- aos titulares dos cargos referidos no anexo III, Código SAAI-501:
 
-a) gene ricam ente: mant erse atua lizad o com as noções elem entar es da Insti tuiçã o Min ister ial;
+a) genericamente: manter-se atualizado com as noções elementares da Instituição Ministerial;
 
-b) espe cific amen te: cump rir os mand ados de noti ficação expe didos pelo s órgã os de exec ução da Insti tuiçã o Mini ste- rial , certi fican do sobre o exato cump rimen to ou não da ordem nele s inse rida s.
+b) especificamente: cumprir os mandados de noti ficação expedidos pelos órgãos de execução da Insti tuição Ministerial, certificando sobre o exato cumprimento ou não da ordem nele s inseridas.
 
-aos titul ares dos carg os refer idos no anexo III, Códi go SAAI -502:
+aos titulares dos cargos referidos no anexo III, Código SAAI-502:
 
-a) gene ricam ente: mant erse atua lizad o com as noções elem entar es da Insti tuiçã o Min ister ial:
+a) genericamente: manter-se atualizado com as noções elementares da Instituição Ministerial:
 
-b) espe cific amen te: aten der ao serv iço da Secr eta- ria dos órgã os de exec ução da Insti tuiçã o Min ister ial.
+b) especificamente: atender ao serviço da Secr etaria dos órgãos de execução da Instituição Minister ial.
 
-aos titul ares dos cargo s refer idos no anexo III, Códi go SAAI -503:
+aos titulares dos cargos referidos no anexo III, Código SAAI-503:
 
-a) gene ricam ente: mant erse em sinto nia com o tipo de serv iço inere nte a Insti tuiçã o Min ister ial:
+a) genericamente: manter-se em sintonia com o tipo de serviço inerente a Instituição Ministerial:
 
-b) espe cific amen te: aten der ao serv iço de apoio ele ment ar com vista à perf eita atuaç ão dos Órgã os da Insti tuiçã o Mi- nist eria l.
+b) especificamente: atender ao serviço de apoio ele mentar com vista à perfeita atuação dos Órgãos da Instituição Ministerial.
 
-**Art. 30** - Ficam extin tos do quad ro de Serv idore s Au xilia res do Mini stéri o Públ ico os cargo s de prov imen to efeti vo a que alude o anexo II da Lei no 5.24 0, de 24.0 1.90 , e os dos anex os IV e V, da Lei no 5.36 6, de 21.0 1.91 .
+**Art. 30** - Ficam extin tos do quad ro de Serv idore s Au xiliares do Ministério Público os cargos de prov imento efetivo a que alude o anexo II da Lei no 5.240, de 24.01.90 , e os dos anex os IV e V, da Lei no 5.366, de 21.01.91.
 
-§lo - Os titul ares dos carg os efeti vos ora extin - tos pass arão a ocup ar os cargo s efeti vos criad os por esta Lei, na segu inte corre spon dênc ia de Códi gos e quan titat ivos : Carg os Exti ntos (NO) Carg os Criad os (No) 1. STC- 301 a STC- 312=6 0 (sess enta) 1. SATI -301= 60 (sess enta) 2. STAE -401 e STAE -402= 05 (cinc o) 2. SAAE -401= 05 (cinc o) 3. SEA- 501 e SAS- 600=4 5 (qua renta e 3. SAA I-501 /II=4 5 (quar en cinco ) ta e cinco ) 4. SEA- 502=1 5 (quin ze) 4. SAA I-501 /I=lS (quin ze) 5. SEA- 503=0 4 (qua tro) s. SAA I-502 /II=0 4 (quatro) 6. SEA- 504=0 9 (nove ) 6. SAA I-502 /I=09 (nove ) 7. SEA- 505=3 1 (trin ta e um) 7. SAAI-503•~t<into e um)
+§ lo - Os titulares dos cargos efetivos ora extin - tos passarão a ocupar os cargos efetivos criados por esta Lei, na seguinte correspondência de Códigos e quantitat ivos : Carg os Exti ntos (NO) Carg os Criad os (No) 1. STC- 301 a STC- 312=6 0 (sess enta) 1. SATI -301= 60 (sess enta) 2. STAE -401 e STAE -402= 05 (cinc o) 2. SAAE -401= 05 (cinc o) 3. SEA- 501 e SAS- 600=4 5 (qua renta e 3. SAA I-501 /II=4 5 (quar en cinco ) ta e cinco ) 4. SEA- 502=1 5 (quin ze) 4. SAA I-501 /I=lS (quin ze) 5. SEA- 503=0 4 (qua tro) s. SAA I-502 /II=0 4 (quatro) 6. SEA- 504=0 9 (nove ) 6. SAA I-502 /I=09 (nove ) 7. SEA- 505=3 1 (trin ta e um) 7. SAAI-503•~t<into e um)
 
--3- 20 - Os aprova dos no último concu rso realiz ado p~ § la Procu radori a Geral de Justiç a poderã o no prazo de valida de do re ferido concu rso ser nomea dos, atend ida a corres pondê ncia de código a que se refere o parág rafo anter ior.
+-3- 20 - Os aprovados no último concurso realizado p~ § la Procuradoria Geral de Justiça poderão no prazo de valida de do re ferido concu rso ser nomea dos, atend ida a corres pondê ncia de código a que se refere o parágrafo anterior.
 
-30 - Atos do Procu rador Geral de Justiç a, que de- § verão ser devida mente apost ilados , estabe lecerã o os assent ament os funcio nais na confor midad e dos novos cargo s, respe ctivos código s e símbo los.
+30 - Atos do Procurador Geral de Justiça, que de- § verão ser devidamente apostilados, estabelecerão os assentamentos funcionais na conformidade dos novos cargos, respectivos código s e símbo los.
 
-40 - A mudan ça do servid or para os novos § cargo s não implic a em mudan ça da classe em a qual atualm ente se encon tra.
+40 - A mudança do servidor para os novos § cargo s não implica em mudança da classe em a qual atualmente se encon tra.
 
-**Art. 40** - Fica mantid o o dispo sto no art. 30, da
-
-Lei no 5.240 , de 24.01 .90, substi tuindo -se os grupos ocupa cionai s ali consta ntes pelos grupo s ocupa cionai s referi dos nos anexos I, II e III desta Lei.
+**Art. 40** - Fica mantid o o dispo sto no art. 30, da Lei no 5.240 , de 24.01 .90, substi tuindo -se os grupos ocupa cionai s ali constantes pelos grupos ocupacionais referidos nos anexos I, II e III desta Lei.
 
 **Art. 50** - O art. 20 da Lei no 5.241 , de 24 de janeiro de 1990 passa a vigor ar com as seguin tes altera ções:
 
-**Art. 20** - . . ... . . . . . . . ... . .. . .. .. . . . . . . . . . .. .... .. . . . . . . . .. I . . ... . . .. . . . . . .. . .. .
+**Art. 20** - ..... .. ...................................... .. .. I ..... ......... ......
 
 a) . .. ...
 
-b) .. . .. . . .. ..
+b) ....... .. ..
 
 c) .. . .
 
 d) .. ... .
 
-e) ... ... . . .. . .
+e) ... .... ... ..
 
-II - . . . . . . .
+II - .......
 
-a) .. . .. . . . .. . . . .. . .. . . . .
+a) ..... ..... ..... .......
 
-b) .. ... .. .... .. .. 1) . . . .... .. . . . . . . . . .. . . 2) .. . .. . . . .. . .. . . 3) .. . . ... . . .. .. .. . ..
+b) .. ... .. .... .. .. 1) ... ........ .... .... .. 2) ..... ..... ... .. 3) .. . . ... . . .. .. .. . ..
 
 c) . . . . . . .. . .. . 1. .. ... . .. 1.1 . . .. 1.1.1 . . . . . . . . . . . . . . . . . . . . .. 1.2 - Coord enado ria de Pagam ento de Pesso al 1. 2 .1 Chefia de Prepa ro de Pagam ento de Pes-
 
 ~ soal;
 
--4- 1.3 - Coordenadori a de Material e Patrimônio; 1.4 - Coordenadori a de Serviços Gerais; 1.4.1 - Divisão de Transportes e Veículos; 1.4.2 - Divisão de Vigilância e Serviços; 1.5 - . ... . . .. . . . . . . .. . . . . .. .. . . . . . . . . . . . . . . . . . . . . .. . . . ... .. .. . . . . .. . . . . . . . . . .. . . . . . . . . .. . ..
+-4- 1.3 - Coordenadori a de Material e Patrimônio; 1.4 - Coordenadori a de Serviços Gerais; 1.4.1 - Divisão de Transportes e Veículos; 1.4.2 - Divisão de Vigilância e Serviços; 1.5 - ........................................ ..............................................
 
 Art. 6Q - Ficam criados, no quadro de Servidores Auxiliares do Ministério Público, os cargos de provimento em Comissão a que se reporta o anexo IV e respectiva tabela, desta Lei.
 
@@ -115,7 +115,7 @@ Art. 8Q - Os cargos de provimento efetivo do quadro de servidores auxiliares do 
 
 Art. 9Q - As despesas decorrentes da aplicação desta Lei correrão à conta das dotações orçamentâria s próprias, consignadas no orçamento do Estado ao Minsitério Público.
 
-**Art. 10** - Revogadas as disposições legais em con- trârio, esta Lei entrará em vigor na data de sua publicação.
+**Art. 10** - Revogadas as disposições legais em contrârio, esta Lei entrará em vigor na data de sua publicação.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAlBA, em João Pessoa, 14 de janeiro de 1992; 104Q da da República.
 
@@ -213,6 +213,6 @@ i
 
 TABELA REFERENTE AO ANEXO IV
 
-SECRETARIA DA PROCURADORIA GERAL DE JUST IÇA CARGOS DE PROVIMENTO EM COMISSÃO GRUPOS: DIREÇÃO SUPERIOR E ASSESSORAME NTO ESPE CIAL CÕDIGO: PGJ- DSA E
+SECRETARIA DA PROCURADORIA GERAL DE JUST IÇA CARGOS DE PROVIMENTO EM COMISSÃO GRUPOS: DIREÇÃO SUPERIOR E ASSESSORAME NTO ESPE CIAL CÕDIGO: PGJ-DSAE
 
-CÕDIGO VENCIMENTO (Cr$ ) GRATIFICAÇÃO (Cr$ ) DSAE-1 161 .672 ,46 323 .344 ,92 DSA E-2 114 .968 ,35 229 .936 ,67 - ~1
+CÕDIGO VENCIMENTO (Cr$) GRATIFICAÇÃO (Cr$) DSAE-1 161.672,46 323.344,92 DSAE-2 114.968,35 229.936,67 - ~1

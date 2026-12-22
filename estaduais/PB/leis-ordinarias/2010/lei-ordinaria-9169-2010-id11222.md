@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.169, de 29 de junho de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9.169 , DE 29 DE JUNHO DE 20!O AUTORIA: DEPUTADO JOÃO GONÇALVES
 
 Fica o DETRAN/PB autorizado li proceder alteração nas placas dos automóveis que tenham sido comprovadamente donadas, mesmo se o uso delas ocorrerem em outros Estados da Federação.

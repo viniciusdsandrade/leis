@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.162, de 20 de setembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBtrCAOo DIARIO OFICIAL OESTA DATA
 
 Em,\_~ / 98 /~.

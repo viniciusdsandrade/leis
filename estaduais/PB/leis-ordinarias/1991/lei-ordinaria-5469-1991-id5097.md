@@ -13,34 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.469, de 04 de outubro de 1991
 
-GOVÊRNO DA, PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.469 , de 04 de outubro de 19 91
+LEI N.º 5.469 , de 04 de outubro de 19 91
 
 Define os vencimentos básicos dos membros da Magistratura e dá outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - O vencimento básico mensal dos Desembargadores é fixado em Cr$ 675.000,00 (seiscentos e setenta e cinco mil cruzeiros), mantida, para as entrâncias inferiores, a diferença referida no art. 93, inciso V, da Constituição Federal.
+**Art. 1º** - 0 vencimento básico mensal dos Desembargadores é fixado em Cr$ 675.000,00 (seiscentos e setenta e cinco mil cruzeiros), mantida, para as entrâncias inferiores, a diferença referida no art. 93, inciso V, da Constituição Federal.
 
-**Art. 29** - A verba de representação e os adicionais dos membros da Magistratura são os estabelecidos no art. 19, parágrafo único, e art. 29, da Lei n9 5.117, de 07 de dezembro de 1988.
+**Art. 2º** - A verba de representação e os adicionais dos membros da Magistratura são os estabelecidos no art. 18, parágrafo único, e art. 28, da Lei n° 5.117, de 07 de dezembro de 1988.
 
-**Art. 39** - Os proventos da inatividade e os valores das pensões serao calculados com observância do art. 19, desta Lei.
+**Art. 3º** - Os proventos da inatividade e os valores das pensões serão calculados com observância do art. 19, desta Lei.
 
-**Art. 49** - A quota de auxílio-família fica reajustada em cem por cento (100%).
+**Art. 4º** - A quota de auxílio-família fica reajustada em cem por cento (1008).
 
-**Art. 59** - Os reajustes estabelecidos nesta Lei serão efetivados parceladamente, pagando-se cinquenta por cento (50%) em ou tubro, vinte e cinco por cento (25%) em novembro, e vinte e cinco por cento (25%) em dezembro do corrente exercício.
+**Art. 5º** - Os reajustes estabelecidos nesta Lei serão efetivados parceladamente, pagando-se cinquenta por cento (508) em ou tubro, vinte e cinco por cento (25%) em novembro, e vinte e cinco por cento (25%) em dezembro do corrente exercício.
 
-CAE/nvs
-
-v '.. r \_\_'..·-~ v/U 19\_'71 < ·- ·,.·
+CAE/nVs =. 05 1° 1091
 
 -2-
 
-**Art. 69** - Correrã o por conta das dotaçõ es própria scog signad as no orçame nto do Poder Judici ário as despes as decorr entes da presen te Lei e, para cobert ura destas , até o respec tivo limi te, fica o Poder Execut ivo autoriz ado a abrir crédito suplem entar.
+**Art. 6º** - Correrão por conta das dotações próprias con signadas no orçamento do Poder Judiciário as despesas decorrentes da presente Lei e, para cobertura destas, até o respectivo te, fica o Poder Executivo autorizado a abrir crédito suplementar.
 
-**Art. 79** - Esta Lei entrar á em vigor na data de sua p~ blicaçã o, revoga das as dispos ições em contrá rio.
+**Art. 7º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 04 de outubro de 1991; 1039 da Proclam ação da Repúbl ica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 04 de outubro de 1991; 1038 da Proclamação da República.
 
-?(\_\_.................> RONALDO GOVERN
+NALDO CUNHA GOVERNADOR
+
+---

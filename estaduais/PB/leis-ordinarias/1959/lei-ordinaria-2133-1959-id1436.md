@@ -13,72 +13,60 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.133, de 18 de maio de 1959
 
-GOvf,:RNO DA PARAlelA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N 2 2 .l3 3 de 1 8 d. Mai o de 1959
+GOVÊRNO DA PARAIBA
 
-Cria o Município e a Coma r ca de Borborema e dá outras prõ vidªncias. -
+LEI Nº2.133 de 18 de Maio de 1959
 
-o Governador do Estado da Parafba : Faço saber que o Poder Le gisla tivo decreta e eu sanciono a seguinte Leil
+Cria o Município e a Comar ca de Borborema e dá outras pro vidências.
 
-**Art. 12** - E'criado o município de Borborema, com s~
+• Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-de na atual vila de Borborema , e elevada à categoria de cidade. Parágrafo Unico - O município de Borborema terá os seguintes l imi tes : com o mun ic í pio de Bananeiras, partindo do ponto onde o riacho Bananeiras penetra em Pirpirituba , na margem esquerda dêst e mesmo riacho e po r ela seguindo até a cachoeira do Roncador; pro ss egue daí em linha reta até o cruzame nt o da rodovia Pirpirituba - Borborama, com a linha férrea, no lugar Samambaia, prosseguindo por esta linha férrea até o prédio da Fecularia do Dr. José Amâncio, de onde segue em linha reta para a a~
+**Art. 1º** - E'criado o município de Borborema, com sé de na atual vila de Borborema, e elevada à categoria de cidade.
 
-a1 estação f erroviária de Manitu, continuando desta, também em li nha reta, até encontrar a divisa com o município de Solânea passando entre as casas séd es dos engenhos Canafístula e Camará. Com os muni cí pios de Solinea, Serraria e Pirpirituba , os limiteo saO os mesmos es t abelecidos pela Lei nQ 1.198 , de 2 de abril de
+**Parágrafo único** - O município de Borborema terá o8 seguintes limites: com o município de Bananeiras, partindo do ponto onde o riacho Bananeiras penetra em Pirpirituba, na margem esquerda dêste mesmo riacho e por ela seguindo até a cachoeira do Roncador; prossegue daí em linha reta até o cruzamento da rodovia Pirpirituba - Borborema, com a linha férrea, no lugar Samambaia, prosseguindo por esta linha férrea até o prédio da Fecularia do Dr. José Amâncio, de onde segue em linha reta para a atu al estação ferroviária de Manitu, continuando desta, também em linha reta, até encontrar a divisa com o município de Solânea , passando entre as casas sédes dos engenhos Canafístula e Camará. Com os municípios de Solânea, Serraria e Pirpirituba, os limites são o mesmos estabelecidos pela Lei n° 1.198, de 2 de abril de 1955, que fixa a Divisão Administrativa e Judiciária do Estado.
 
-1955, que fixa a Divisão Administrativa e Judiciária do Estado.
+**Art. 2º** - Enquanto não se verificarem as eleições pa ra Prefeito, Vice-Prefeito e Vereadores, o Poder Executivo do no PUBLICADO NO 1:C.
 
-**Art. 22** - Enquanto não se verificarem as eleições p~ ra Prefeito, Vice-Prefeito e Vereadores, o Poder Execu t ivo do n~
+1.NTA CATA
 
-q 'nl .lI:fl DO NO l '. l' : i . '·TA CAi r\ ." J '1 /.. ......7...... í 1p ) ~
+" 19/ 5/ 1959
 
-vo munic :! pio será exercido por um Prefeito, nomeado pelo Gover~
+vo município será exercido por um Prefeito, nomeado pelo Governa dor do Estado, o qual, além das atribuições previstas em lei, ela borará o orçamento e expedirá decretos-leis "ad-referendum" da Câmara Municipal.
 
-dor do Estado, o qual, além das atribuições previstas em le i , el~ b orará o orçamento e expedirá decretos-leis "ad-r eferendum " da
+**Art. 3º** - As eleições para Prefeito, Vice-Prefeito e Vereadores realizar-se-ão em data designada pelo Tribunal Regional Eleitoral, de acôrdo com a legislação em vigor.
 
-Câmara Municipal . Art . 3 2 - Às eleições para Prefeito, Vice - Prefeito e
+**Parágrafo único** - Será de 7 (sete) o número de Verea dores à Câmara Municipal do município ora criado.
 
-Vereadores realizar-se - ão em data designada pelo Tri bunal Regi o- nal Eleitoral, de acôrdo c om a l egislaç ão em vigo r.
+**Art. 4º** - ••• (VETADO) •
 
-**Parágrafo único** - Será de 7 (sete) o número de Verea dores à Câmara Municipal do municipio ora criado .
+**Art. 5º** ••• (VETADO).
 
-**Art. 4** 2 - ·.. (VETAllO) •
+**Art. 6º** ••• (VETADO).
 
-**Art. 52** - · .. (VETADO) •
+**Art. 7º** - Fica extinto o Sub-Comissariado de Polícia do antigo distrito de Borborema e criado o Comissariado de Polícia do município de Borborema, com os respectivos suplentes, na forma da lei vigente.
 
-**Art. 62** - ·.. (VETAllO) •
+**Art. 8º** - Para ocorrer às despesas com a execução da presente lei, fica o Poder Executivo autorizado a abrir um crédi to especial até a importância de C$ 500.000,00 (quinhentos mil cruzeiros).
 
-**Art. 7** 2 - Fica extinto o Sub- Comissariado de P ol :! ci a do a ntigo distr i to de Borborema e criado o Comi ssari a do de Poli-
+**Art. 9º** - A presente lei entrará em vigor no dia 1º de Novembro de 1959, quando terá lugar a instalação do município, ... (VETADO), do Comissariado ... (VETADO) de Borborena, revoga - das as disposições em contrário.
 
-cia do munic:!pio de Borborema, com os respectivos supl entes , na forma da lei vigente.
+Palácio do Govêrno do Estado da Paraíba, João Pes soa, 18 de Maio de 1959; 718 da Proclamação da República.
 
-**Art. 82** - Para ocorrer às despesas com a execuçao da pres e nte lei , fica o Poder Executivo autorizado a abrir um crédl to especial até a importância d e C~ 500 . 000 , 0 0 (quinhentos mil
+VEIO PARCIAL
 
-cruzeiros) •
+Usando das atribuições que ne confere o art. 52, 1g ciso II, da Constituição do Estado, e na forma do art. 33, § 18 da Carta Magna Estadual, VETO PARCIALMLNTE o decreto legislativo, oriundo do Projeto de Lei nº 120/58, que dispõe sôbre a cri ação do município e da comarca de Borborema e dá outras provl - dências.
 
-**Art. 9** 2 - A presente le i entrará em vigor no dia 12 de Novembro de 1959, quando terá lugar a instal ação do munic :! pio ,
+São vetados, do projeto de lei, os artigos 47, 58 . 62 e parte do 9º, que dispõem sôbre a criação e instalação da comarca e dos cartórios no novo município de Borborema.
 
-... (VETADO) , do Comissariado • • . (VETADO) de Borborema, re v oga - das as disposições em contrário.
+Excede as possibilidades atuais do Estado a onerosa providência de instalação de novas comarcas en todos os municípios que têm sido criados últimamente. Cabe restringí-las aos casos onde, do ponto de vista de organização judiciária e da ad ministração da Justiça a medida é decorrência necessária e insu perávol da criação da nova comuna, o que não acontece no caso eg pecífico do município de Borborema.
 
-Palácio do Govêrno do Estado da Pa ra i ba , ~~o~o Pes
+Esta a motivação do veto parcial que ora oponho 80 Projeto de Le1 nº 120/58.
 
-soa , 18 de Maio de 1959; 71 2 d~\_ocl~aç~~ da R:p \_QJ.~ \.
+Paldolo do Govêrno do Estado da Paraíba, em João Peg 8oa, 18 de Maio de 1959; 71º da Proclamação da Repíblica.
 
-P - A-R-
+(Pedro Moreno Gondim)
 
-C-I - A-L -V -E -- T O -
+Fi ADO NO D.O. GOVERNADOR
 
-Usando dao atribuições que Ue confere o art. 52, ~ ciso lI, da Consti tui<,ão do Estado, e na forma do art. 33, § 1\ da Carta 11a@1a Estadual, VETO PARCIALM1::NTE o decreto legislati-
-
-vo, oriundo do Projeto d!l Lei nO 120/58, que diSpÕe s5bre a 0t1, a ç ão do município e da comarca de Borbo:"sma e dá outras provi - d ências.
-
-são vetados, do pro j eto ~e lei, 06 artigos 4 A , 5 Q ,
-
-60 e parte do 9 Q , que dispõem sô bre a criaçüo e i nstalação da comarca e dos cart6rios no novo munic í pio de Borborema. Excede as pos:iJibilidadeo atuais do Estado a onerosa providência de instalação de novas C0marcao em todo s os municípios que têm sido criados Ultimanente. Cabe restri ngi-lao ao s casos anele , do ponto ele vista da or ganização judiCiária e da a4. ~ i ~ i8tração da Just i ça a med i da' decorrên cia necessária e in~
-
-perávol da criu<"ão du nova coreuna, o que n..::to ucontece no caso ~ pec ífico do :nw1ic ípio de Jorboremn.. Esta a moti vu,;ão do veto Y<l rcio.1 que ora oponho ao Projeto de Lei nO 120/58 .
-
-Paláoio do GovêrTlO do Estado da Paraíba, em João Pe~ Boa, 18 de :,la10 de 19;;9; 71 Q da Procl amaçüo da J1ermblica.
-
-(?ed ro ;.; oreno Gondim) h 'H LiQ NO O, O, ; ', GOVF..RNADOR "(. ';\ \ .' !'T\ 'I' j1 • I rn . },.~/. 'l.... i lH ..~.9..
+•IA LATA 1m 19. 5/ 1939

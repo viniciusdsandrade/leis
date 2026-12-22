@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.842, de 01 de novembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIÁRIO OFICIAL (\ (i'\NEST1 rTA EM, V;:J I ~ ,\_üSO
 
 LEI Nº 1. 842 \* ESTADO DA PARAÍBA DE lQ DE NOVEMBRO GABINETE CIVIL DO GOVERNADOC ~

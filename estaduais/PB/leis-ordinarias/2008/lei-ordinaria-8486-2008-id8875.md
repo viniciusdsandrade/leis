@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.486, de 09 de janeiro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N" 8.486 ,DE 09 DE JANEIRO DE 2008
 
 Cria o Fundo de Modernização do Poder Legislativo Estadual da Paraíba e dá outras providências.

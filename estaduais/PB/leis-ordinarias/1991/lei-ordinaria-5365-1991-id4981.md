@@ -13,25 +13,27 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.365, de 18 de janeiro de 1991
 
-GOVÊ RNO DA PARAIBA
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
+GOVÊRNO DA PARAIBA
 
 LEI N. 0 5.365 , de 18 de janei ro de 19 91
 
-Auto riza o Gover no do Estad o •a perm utar imóve l de sua propr iedad e e dá outra s provi dênc ias.
+Autoriza o Governo do Estado •a permutar imóvel de sua propriedade e dá outras providências.
 
-O GOVE RNAD OR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sancio no a seguint e Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica o Gover no do Estad o autor izado a perm utar, com a Prefe itura Muni cipal de Várze a, imóve l de sua propr iedad e, por outro , de propr iedad e desta , para o fim de integ ração , em unida de única de ensin o, da prim eira e segun da fase do Prime iro Grau.
+Art. lQ - Fica o Governo do Estado autorizado a perm utar, com a Prefeitura Municipal de Várzea, imóvel de sua propriedade, por outro, de propriedade desta, para o fim de integração, em unida de única de ensino, da primeira e segunda fase do Primeiro Grau.
 
-Art. 2Q - Os imóve is a que se refer e o artig o anter ior são os atual ment e ocupa dos pela Escol a de Prime iro Grau Profe ssor Odilo n Fi- gueir edo e Escol a Muni cipal Cine cista Deoli nda Araú jo, local izado s naque le muni cípio .
+Art. 2Q - Os imóveis a que se refere o artigo anterior são os atualmente ocupados pela Escola de Primeiro Grau Professor Odilon Figueiredo e Escola Municipal Cinecista Deolinda Araú jo, localizados naquele muni cípio.
 
-Art. 3Q - Caso não seja utiliz ado, para a final idade indicada no art. lQ dentr o do prazo de seis (06) meses . conta dos da data de assin a- tura da escri tura da perm uta, o imóve l rever terá ao patrim ônio do Estad o.
+Art. 3Q - Caso não seja utilizado, para a finalidade indicada no art. lQ dentro do prazo de seis (06) meses. contados da data de assinatura da escritura da permuta, o imóvel reverterá ao patrimônio do Estado.
 
-Art. 4Q - A Procu rador ia Geral do Estad o, atrav és da Proc~ rador ia do Domí nio, promo verá a elabo ração dos atos neces sário s à efeti vaçã o da permu ta ora autor izada .
+Art. 4Q - A Procuradoria Geral do Estado, através da Proc~ radoria do Domínio, promoverá a elaboração dos atos necessários à efetivação da permuta ora autorizada.
 
 I "';r - --'(....'' .
 
-h \_ /f ,.. ül! NE TF , , •/ L.
+h\_/f ,..ül!NETF , ,•/ L.
 
 Art. SQ - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

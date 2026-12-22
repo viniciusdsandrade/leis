@@ -13,50 +13,54 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.630, de 07 de julho de 1992
 
-ª ~;, •
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-GOVÊ RNO DA PARAIBA
+LEI N.° 5.630 , de 07 de julho de 19 92
 
-LEI N. 0 5. 630 , de 07 de julho de 19 92
+Concede Título de Cidadão Paraibano ao Doutor EDMO SALVATORE.
 
-Conce de Título de Cidadã o Paraib ano ao Douto r EDMO SALVATORE.
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-O GOVE RNAD OR DO ESTAD O DA PARAÍ BA: Paço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+**Art. 1º** - Fica concedido o Título de Cidadão Paraibano ao DR. EDMO SALVATORE, Superintendente da Polícia Federal da Paraiba.
 
-Art. lQ - Fica conce dido o Título de Cidadã o Paraib a- no ao DR. EDMO SALVATORE, Super intend ente da Políc ia Feder al da Paraíba.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicaç ão.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. em João Pessoa, 07 de julho de 1992; 1048 da Proclamação da República.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA. em João Pessoa, 07 de julho de 1992; 104Q da Procla mação da Repúb lica.
+RONALDO CUNHA LIMA GOVERNADOF
 
-Inaldo Rocha Leitão Cidad ania
+Inaldo Rocha Leitão Secretário da Justiça, Cidadania maig Ambignte
 
-Secre tário das Finan ças
+José Soares Nuto Secretário das Finanças POLICADO NO D. OFICIAL
 
--. x: :A D O NO D. OFIC IAL DF.STA DATA .\_\_jj\_,gj - !!J\_~ ERN~~
+DESTA DATA 08 07 GABINETE CIVIL DO GOVERNADOR
 
-~\.\\\ ~~ a -2-
+-2-
 
-Mi 'U~l\ Se ret · Irtigação e
+MigueL NE barreito N
 
-Marcos Benjamin Soares Secretár' da Segurança
+Net
 
-imarães Vieira Secretário Educação e
+secretákio da Agricultura, Irtigação e Abastecimento
+
+Marcos Benjamin Soares Secretário da Segurança Pública
+
+sebastião duimarães Vierra Secretário da Educação e Cultura
 
 Zenóbio Toscano de Oliveira Secretário da Infra Estrutura
 
-José Moreira Lustosa Secretário Saúde
+José Moreira Lustosa Secretário da Saude
 
-' Civil,
+Tarcizo exino de Lacerda
 
-Militar
+Secretário Chefe do Gabinete civil, em exercicio
 
-ação,
+Gomes Lima Secretario Gabinete Militar MEt Arthur Cunha Lima Secretário da Administração,
 
-Fernando odrigues Catão Secretário do Planejamento
+Fernando Rodrigues Catão Secretário do Planejamento
 
 Sônia Maria Germano de Figueiredo Secretária do Trabalho e Ação Social
 
-João da Mata de Sousa Secretário da Indústria, Comércio, Turismo, Ciéncia e Tecnologia
+João da Mata de Sousa Secretário da Indústria, Comércio, Turismo, Ciência e Tecnologia
 
 Milton Gomes Soares Secretário de Controle da Despesa Pública

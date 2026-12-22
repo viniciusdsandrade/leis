@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.263, de 27 de junho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 (; ertlfico. para os devidos MS. que ",::OI"
 
 LEI foi publicada no DOE. nesta Data .J{( I 06 I O~

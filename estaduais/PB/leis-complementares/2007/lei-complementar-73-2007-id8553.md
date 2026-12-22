@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 73, de 16 de março de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 'PUBLICADO NO DIÃRIO OACIAL NESTA DATA EM:... Á.'/.\_/ . . tJ..3..../.~ Casa Civil êfõ Gover'lt>~
 
 -LEI COMPLEMENTAR Nº -73 , DE l6 DE MARço DE 2007

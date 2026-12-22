@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.518, de 24 de novembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devídos fins, que esta
 
 LEI foi publicada no DOE, Ne.ta D~ u S 1 \_.aQ3) /, -<"'" H \_ - C\ 5:J QL..\_ Gerência Executiva de Registro d,. . AIO.'; ., Legislaçao da Casa Civil do GovGrnador

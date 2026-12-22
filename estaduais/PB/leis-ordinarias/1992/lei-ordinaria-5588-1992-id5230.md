@@ -13,28 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.588, de 20 de maio de 1992
 
-GOVÊR NO DA P ARAIBA
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
+GOVÊRNO DA PARAIBA
 
 LEI N. 0 5. 588 , de 20 de maio de 19 92
 
-Denomi na de OLIVIA SARAIVA MAIA o Grupo Estadu al do Distri to de São José, em Brejo do Cruz.
+Denomina de OLIVIA SARAIVA MAIA o Grupo Estadu al do Distri to de São José, em Brejo do Cruz.
 
-O GOVER NADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica denomi nado de OLIVIA SARAIVA MAIA o Grupo Estadu al do Distri to de São José, no municí pio de Brejo do Cruz.
+Art. lQ - Fica denominado de OLIVIA SARAIVA MAIA o Grupo Estadual do Distrito de São José, no município de Brejo do Cruz.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicaçã o.
+Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revoga m-se as dispos ições em contrá rio.
+Art. 3Q - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 20 de maio de 1992; 104Q da Proclam ação da Repúbl ica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 20 de maio de 1992; 104Q da Proclamação da República.
 
 GOVERNADOR
 
-Sebast ião Guimar ães Vieira Secret ário da Educaç ão e Cultur a
+Sebastião Guimarães Vieira Secretário da Educação e Cultura
 
-CAE/nv s
+CAE/nvs
 
--.ic A: O NO D. OFICIAL
+-.icA: O NO D. OFICIAL
 
-III - ,.~ DATA laÁ .' -~::;-
+III -,.~ DATA laÁ.' -~::;-

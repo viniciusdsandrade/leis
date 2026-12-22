@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.938, de 18 de dezembro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 9.938 ,DE 18 DE DEZ EMBRO DE 2012 AUTORIA: PODER EXECUTIVO
 
 Autoriza o Poder Executivo a efetivar Remanejamento de Dotações Orçamentárias no valor que especifica e dá outras providências.

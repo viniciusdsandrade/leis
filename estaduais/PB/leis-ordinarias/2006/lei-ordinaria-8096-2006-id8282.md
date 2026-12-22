@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.096, de 01 de novembro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \* . PUBLICADO NO DIARIO OACIAL NESTA DATA
 
 • ESTADO DA PARAÍBA EM:jl\_~ \_\_! .\.\_; . . Q§\_\_ Casa Civ il do Gov erna dor

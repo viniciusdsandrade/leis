@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.883, de 02 de dezembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 'DE \* 02 DE DEZEMBRO DE2005
 
 Concede Titulo de Cidadão Paraibano ao Editor e Soci61ogo Sérgio Machado.

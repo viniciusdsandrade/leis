@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.733, de 04 de junho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico. para os devidos fins, que esta
 
 LEI foi publicada no DOE, Da/E:.G.L~,L~~1~ Nosta ~ :" -<;-rC2í..~::L,""-,,","\,,,\_ -1.. Ge,,,,nCf8 EX€lCljtiv~ dl~ Rf.lj:li,;!ro vú J\'\(I:;" logislaçt;iú da C':.Isa Civil do Governador

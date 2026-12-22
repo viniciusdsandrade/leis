@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.924, de 29 de novembro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 til ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA Casa de Epilâcio Pessoa
 
 LEI N" 9.9:< 4, DE .~. 9 DE NOVEMBRO DE 2012. AUTORIA: DO DEPUTADO RANTF,RY PAULTNO

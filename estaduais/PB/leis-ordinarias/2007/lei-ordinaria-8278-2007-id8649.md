@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.278, de 06 de julho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 !" r; !~ 'i: ,:\_\_ • para os devidos fins ... ",(: esl& l r:::1 foi publicada no DOE. nesta Data 07- 1 Oi 10+ &v;e> ' eréncia Êlecutiva de Registro de Atos e " \_r'\_ "'~ Casa Civil do Governador
 
 ESTADO DA PARAíBA

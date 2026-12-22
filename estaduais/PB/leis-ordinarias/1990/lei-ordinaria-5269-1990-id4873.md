@@ -13,28 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.269, de 14 de maio de 1990
 
-GOVÊRNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5. 269 , de 14 de maio de 1990
+LEI N.º 5.269 , de 14 de maio de 1990
 
-Reconhece de Utilidade Pública o Centro Paraibano de Ostomizad os - CPO, e adota outras providênc ias.
+Reconhece de Utilidade Pública o • Centro Paraibano de Ostomizados - CPO, e adota outras providências.
 
-O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seg1iinte lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lo - Fica reconhecid o de Utilidade PÚblica o "Centro Paraibano de Ostomizad os - CPO", e adota outras providênc ias.
+**Art. 1º** - Fica reconhecido de Utilidade Pública o "Centro Paraibano de Ostomizados - CPO", e adota outras providências.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 3o** - Revogam-s e as disposiçõ es em contrário .
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 14 de maio de 1990; 1020 da Proclamaç ão da República .
+|  |  | PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- |
+|---|---|---|
+| soa, 14 de | maio | : 1990; 1028 da Proclamação da República. |
 
-\ I ~~rn\_-~'/,,,r TARC!SIO DE MIRANbA""IiURrofY GOVERNADOR
+TASCASTO DE MIRAIBA SORTE
+
+GOVERNADOR
 
 Artur Gonçalves Ribeiro Secretário da Justiça
 
-/nvs
+/nvs PUBLICADO NO D. OFICIAL
 
-f'<JILICADO NO D. OFI~
-
-rm\_\_L.r:fí \_\_ ?' .f t 19 ~ I. OAaL"li::Ti: UV tL DO GOV ERN ADO
+DESTA DATA Em 15: 05/19 90 GABINETE CIVIL DO GOVERNADOR

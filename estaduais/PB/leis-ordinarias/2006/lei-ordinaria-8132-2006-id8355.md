@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.132, de 26 de dezembro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIAqiO OfiCIAL NESTA DATA EM: 1\_1: t- /f 06 Casa Civil -d·o...GÕvern •.d~;·
 
 ESTADO DA PARAÍBA

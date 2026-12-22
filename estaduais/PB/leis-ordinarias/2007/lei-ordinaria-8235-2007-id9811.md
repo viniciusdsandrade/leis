@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.235, de 31 de maio de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTA DO DA PARAÍHA ASSI!~ M BLÉIA LEG ISLATI VA ··casa de Epitácio Pt!sso;l"
 
 LEI N° s . 235DE 31 DE l\1AIO OE 2007

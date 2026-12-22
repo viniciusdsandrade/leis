@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.173, de 14 de novembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Public.odo Oiério Oflclc:il D~STA PATA fl,'m.;f r-; ./ ----~ 'J.".··. -·-~. 1 , à:. f'2 i.-lVUi. DO GOVERNA&eR
 
 '1-- ESTADO DA PARAÍBA

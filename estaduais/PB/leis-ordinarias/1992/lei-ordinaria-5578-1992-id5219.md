@@ -13,26 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.578, de 19 de maio de 1992
 
-GOV ÊRNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5.578 , de 19 de maio de 1992
+LEI N.° 5.578 , de 19 de maio de 1992
 
-Reco nhece de Utili dade Públ ica a Asso - ciaçã o do Pess oal da Caix a Econ ômic a Fede ral da Paraí ba-A PCEF /PB., e dá outras prov idên cias.
+Reconhece de Utilidade Pública a Associação do Pessoal da Caixa Econômica Federal da Paraiba-APCEF/PB., e dá outras providências.
 
-O GOV ERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica recon hecid a de utili dade públ ica a A~ socia ção do Pess oal da Caix a Econ ômic a Fede ral da Para íba - APCE F/ PB., com sede e foro no muni cípio de João Pess oa, neste Estad o.
+**Art. 1º** - Fica reconhecida de utilidade pública a As sociação do Pessoal da Caixa Econômica Federal da Paraíba - APCEF/ PB., com sede e foro no município de João Pessoa, neste Estado.
 
-Art. 2Q - Esta Lei entra em vigo r na data de sua publica ção.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revo gam- se as disp osiçõ es em cont rário .
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 19 de maio de 1992 ; 104Q da Procl amaç ão da Repú blica .
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de maio de 1992; 104º da Proclamação da República.
 
-~CÚNH~ª '1 GOVERNADOR
+XONADO CONHA TIMA GOVERNADOR
 
-Inald o Roch a Leitã o Secr etári o da Cida dania e Just iça
+Inaldo Rocha Leitão Secretário da Cidadania e Justiça
 
-CAE/ nvs
+CAE/nvs RALICADO NO D. OFICIAL
 
-.-x :A D O NO D. OFICIAL DESTA DA TA la 1 ./ \_ 05 J 1, \_i
+DESTA DATA 10 05/1992 ANETE CIVIDO GOVERNADOR

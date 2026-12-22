@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.434, de 07 de novembro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO DIÁl!IO OFICIAL ESTADO DA PARJÚBA Em, ~;\_s:,:ltTA/lrJ
 
 LEIN.0 7.434 , DE 07 DE NOVEMBRO DE 2003

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.261, de 27 de junho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 CetÚiiCú, para os devidos hns.t, . .- ns\a
 
 LEI foi publicada no DOE, nesta Data ,;)\_r , a6 L o ~ y. ks 'erência 2xecutiva de Registro de Atos ( .. - •- -"- "'" casa Civil do Governado.

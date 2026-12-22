@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.379, de 02 de dezembro de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI Nº 6. 379 DE 02 DE DEZEMBRO DE 1996
 
 TRATA DO IMPOSTO SOBRE OPERAÇÕ~S RELATIVAS À CIRCULAÇAO DE MERCADORIAS E SOBRE PRESTAÇÕES DE SERVIÇOS DE TRANSPORTE INTERESTADUAL E INTERMUNICIPAL E DE COMUNICAÇÃO - ICMS, E DÁ OUTRAS PROVIDÊNCIAS.

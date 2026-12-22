@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.020, de 03 de junho de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIARIO OACIAL NESTA DATA EM:"tl.. ú\_\_\_ /...C!..~. ..1.0.L Casa Civil do Gov ernador
 
 ESTADO DA PARAÍBA

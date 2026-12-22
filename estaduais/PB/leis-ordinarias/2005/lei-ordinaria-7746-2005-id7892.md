@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.746, de 27 de maio de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIARIO OFICIAL NESTA "'ITA tJt9 til ESTADO DA PARAÍBA EM, 1 ÜS-' f1? GABiN~rl."";;~~ . - . "'i\IFRNADOR:
 
 LEINº 1.746 'DE 27 DE MAIO DE2005

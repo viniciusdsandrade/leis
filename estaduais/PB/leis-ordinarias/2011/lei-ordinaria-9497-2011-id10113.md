@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.497, de 27 de outubro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi publicada no DOE, N••ta Data, 3-~L.1Q \_\_LJOl} C( /::Q,'Q, d4' L10 /:..;c,a/ G8r~nc::ia ExecuU'w'a de Registro de Alos';- Uglsla~o da Casa Civil do Governador

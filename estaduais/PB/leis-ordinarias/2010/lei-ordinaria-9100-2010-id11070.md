@@ -13,18 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.100, de 07 de maio de 2010
 
-Certifico. para os devidos fim;, '-l ·'·' U=I foi public3da no DOE, ne~la D
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-. '. , <1"""';. 'i •. ~ ..,..<!:' O rM!:: ffd(?' U Gcrénc:a Execuliva de P.egisi.r, I~e A l eg, sla~a.CD.sa. Civil do GOVõi'nZ
+Certifico, para os devidos fins, q\* LEl foi publicada no DOE, neste D 11105 12000 Vara disiand Gerência Executiva de Registro de A
 
-LEI N° 9.100 , DE 07 DE MAIO 'IJE ZUIU AUTORIA:DEPUTADA OLENKA MARANHÃO
+LEIN° 9.100 ,DE 07 MAIO Leçislarine 20018 Civil de Governa
+
+AUTORIA: DEPUTADA OLENKA MARANHÃO
 
 Reconhece de Utilidade Pública a Associação dos Usuários da EMPASA, localizada no Município de João Pessoa, neste Estado.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreta ~ eu sanciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica reconhecida de Utilidade Pública a Associação dos Usuários da EMPASA, localizada no Município de João Pessoa, neste Estado,
+**Art. 1º** Fica reconhecida de Utilidade Pública a Associação dos Usuários da EMPASA, localizada no Município de João Pessoa, neste Estado.
 
-Art. r Esta Lei entra em vigor na data de sua publicação, , , PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 07 de maio , de 2010; 1220 da Pro a o da República,
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de maio , de 2010; 122º da Proclamação da República.
+
+Governador

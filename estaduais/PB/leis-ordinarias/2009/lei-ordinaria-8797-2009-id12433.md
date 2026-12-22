@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.797, de 06 de maio de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 • ';4\ . ' ......-. , . . LEIN° 8.797 ,DE 06 DE MAIO DE 2009
 
 Dispõe sobre a instituição do Dia e da Semana Estadual da Mobilização para o Registro Civil de Nascimento e dá outras providências.

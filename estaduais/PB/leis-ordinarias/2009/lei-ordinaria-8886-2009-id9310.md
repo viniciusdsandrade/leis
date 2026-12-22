@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.886, de 02 de setembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAÍBA •: l '·:\_•:: .,;\_.:1 ',,\_,i : .. c\_ '~ ASSEMBLÉIA LE(;JSLATIVA Casa d{' Epitácio Pes.wa .f?..~i-)~~'1.." /~--C.~~· ·-· ~ . . . . \_\.,.".'..>~: ... :::.-...~~.;...:..\_, ' I'' l, •.':••\_.,- ,, 1:,,;,.
 
 LEI N" 8.886, DE 02 DE SETEMBRO '"'' ~~"'" AUTORIA: DO DEPUTADO JOÃO GONÇALVES

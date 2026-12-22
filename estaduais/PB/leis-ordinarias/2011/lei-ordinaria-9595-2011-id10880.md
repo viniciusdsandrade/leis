@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.595, de 16 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico,.para os devi~os fins, Que es!,
 
 LEI fOI publicada no DOE • '0· Nesla Da:? l .... ~c.. -f q .I~ .' .... .- ("

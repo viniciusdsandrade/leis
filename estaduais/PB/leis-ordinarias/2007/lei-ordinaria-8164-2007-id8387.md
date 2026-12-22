@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.164, de 05 de janeiro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIARIO OFICIAL NESTA DATA ~: \_ ç-\* ,\_\_ \_ Qf..\_.~ ···º~-- Çttu C\vU do Gov er nador V:h, ESTADO DA PARAÍBA
 
 LEI No :a. l64 ,DE 05 DE JANEIRO DE2007

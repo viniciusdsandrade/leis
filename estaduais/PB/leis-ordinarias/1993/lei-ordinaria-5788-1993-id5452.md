@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.788, de 03 de setembro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 m GOVERNO DA PARAÍBA
 
 LEI N.º s. 788 , de 03 de setembro de 19 ~~

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 43, de 02 de dezembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ruoL1vl'\uv u'""'''-' '"'' ,..,., .... DESTA DATA
 
 LEI COMPLEMENTAR NQ 43 DE 02 OUTUBRO DE 20~~. /0 / h'l/ tJ?

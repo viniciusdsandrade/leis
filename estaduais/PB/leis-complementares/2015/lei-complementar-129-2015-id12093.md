@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 129, de 13 de maio de 2015
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA I>ARAÍBA
 
 LEI COMPLEMENTAR N° 12 i1 DE n DE MA ' O DE 2015. AUTORIA: PODER JUDICIÁRIO

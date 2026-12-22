@@ -13,20 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.070, de 30 de março de 2010
 
-I.EI N° ••-70. DE 30 DE MARço DE 2010. AUTORIA, DEPl.'TADO BRANCO MENDES
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Dlsplie sobre a obrigatoriedade do plantio de uma muda de árvore, preferencialmente Dativa, em todas a. unidades imobiliárias residenciais e prédios públicos edificado. no Estado da Paralba, construidos com o aporte de recursos do Tesouro do Estado ou através do.proaramas habitacionais da CEHAP.
+\* rtifico, para os devidos fins, que esta \*Toi publicada no DOE, nesta Data
 
-O PRESIDEN'IE DA ASSEMBLÉIA LEGISLA'I'lVA DO ESTADO DA PARAÍBA . Faz saber que a Assembléia Legislativa decreta, e eu, considerando a decisllo da Comissllo de Constituiyão, Justiça e Redação pela INCONS'ITI'UCIONALIDADE DO VETO do Governador do Estado, em fase de sua intempestividade e, ainda, com fundamento no que dispõe os §§ \0 e 7" do art. 6S, da ConstituiçAo do Estado, Promulgo a seguinte Lei:
+ESTADO DA PAlLiR3 120.20
 
-**Art. 10** Fica determinado o plantio de uma muda de árvore, preferencialmente nativa, em todas as unidades imobiliárias residenciais e demais prédios públicos, que forem edificados com recursos oriundos do Tesouro do Estado da Paraíba, ou através dos prognunas habitacionais da Companhia Estadual de Habitayllo Popular - CEHAP.
+Casa de Epitácio Peis6l Executiva de Registro de Aten é Legislação da Casa Civil de Governado
 
-Parágrafo únieo - Nas edificações com área construída acima de 500 metros quadrados, deverá ser plantada uma árvore a cada 500 metros ou ftaçllo.
+LEI N° 9,070, DE 30 DE MARÇO DE 2010.
 
-Art.. l° O lilIo cumprimento do disposto na presente Lei, implicAm ..... 1>8D~ de .:aráter administrativo aos responsáveis pelo serviço jiRibfico, conforme regulame"raçllo a ser expedida pelo Poder Executi'le WI1adlllll.
+AUTORIA: DEPUTADO BRANCO MENDES
 
-Ar!. 3° Esta Lei entra em vigor 90 (noventa) dias após a sua pubJiC<IÇllo.
+Dispõe sobre a obrigatoriedade do plantio de uma muda de árvore, preferencialmente nativa, em todas as unidades imobiliárias residenciais e prédios públicos edificados no Estado da Paraíba, construídos com o aporte de recursos do Tesouro do Estado ou através dos programas habitacionais da CEHAP.
 
-Paço da Assembléia do Estado da Paralba, "Casa de Epitácio Pessoa". João PClISOl de 2010.
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA
 
-LIMA Presidente
+Faz saber que a Assembléia Legislativa decreta, e eu, considerando a decisão da Comissão de Constituição, Justiça e Redação pela INCONSTITUCIONALIDADE DO VETO do Governador do Estado, em fase de sua intempestividade e, ainda, com fundamento no que dispõe os §$ 1° e 7º do art. 65, da Constituição do Estado, Promulgo a seguinte Lei:
+
+**Art. 1º** Fica determinado o plantio de uma muda de árvore, preferencialmente nativa, em todas as unidades imobiliárias residenciais e demais prédios públicos, que forem edificados com recursos oriundos do Tesouro do Estado da Paraíba, ou através dos programas habitacionais da Companhia Estadual de Habitação Popular - CEHAP.
+
+**Parágrafo único** - Nas edificações com área construída acima de 500 metros quadrados, deverá ser plantada uma árvore a cada 500 metros ou fração.
+
+**Art. 2º** O não cumprimento do disposto na presente Lei, implicara em sanções de caráter administrativo aos responsáveis pelo serviço público, conforme regulamentação a ser expedida pelo Poder Executivo Estadual.
+
+**Art. 3º** Esta Lei entra em vigor 90 (noventa) dias após a sua publicação.
+
+Paço da Assembléia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pessoa, , 30 de março de 2010.
+
+ARTHURICUNHA LIMA
+
+Presidente

@@ -13,16 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.812, de 06 de julho de 2012
 
-ESTADO DA PARAíBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEl N" 9 .8 12 ,DE OG Dg JUI.IIO DE2012 AUTORIA: DEPUTADO ANDRÉ GADELHA
+Certifico, para os devidos fins, que este
 
-Denomina de Escola Estad ual Vicente Quitêrio lia Silva, a escola recém constnlÍua 110 Distrito d e Campo Alegre, loca lizada 110 Município de Vieirópolis, neste Es tado .
+LEI foi publicada no Dr Nesta Dai,- 08 107. . 2012 cara súcia 2e oroncia Exoculiva de Registra a: Logislação da Casa Civil do Governador
 
-o GOVERNADOR 00 ESTADO DA PARAÍnA: Faço saber que o Poder Leg islativo decreta e ell sanciono li seguinte Lei:
+ESTADO DA PARAÍBA
 
-Art.l u Fica denominada de Esco la Estadual Vicente Quitério da Silva, a escola recém consLruída 110 Distrito dc Campo A legre, rv!unicípio de Vicirópolis, neste Estadn.
+LEI N° 9.812 , DE 06 DE JULHO DE 2012
 
-AI·t. 2" Esta Lei e ntra cm vigor na data de sua publicação.
+AUTORIA: DEPUTADO ANDRÉ GADELHA
 
-PALÁCIO DO GOVERNO DO ESTA DO DA l' ARAÍBA, e m João Pessoa, 06 de .iulho , de 20 12; 124 0 da p",I,m,," d, R'T\~ ~ !<Lfl~0l RICARDO VJEIRA COUTINHO Governador
+Denomina de Escola Estadual Vicente Quitério da Silva, a escola recém construída no Distrito de Campo Alegre, localizada no Município de Vieirópolis, neste Estado.
+
+O GOVERNADOR DO ESTADO DA PARAÍBA:
+
+Faço saber que o Poder Legislativo decreta e en sanciono a seguinte Lei:
+
+**Art. 1°** Fica denominada de Escola Estadual Vicente Quitério da Silva, a escola recém construída no Distrito de Campo Alegre, Município de Vicirópolis, neste Estado.
+
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de julho , de 2012; 124° da Proclamação da República.
+
+Peado Canti 1
+
+RICARDO VIEIRA COUTINHO
+
+Governador

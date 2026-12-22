@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.342, de 11 de outubro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 , :~I(2I-" ;'j~"".: I)I :~" , " " ' DC' '' n r!.;." I",loJ :.."'"·.·l,,,•. .~ - . ,\. . t: , l, ~~ j ~: , i
 
 ,:, ." ."i3ig:~!.~g~Ü?~"",çd.:, .\_~, G,.; r Ú:- ~ t~!a E:x -eGuti·~· ,:~ (~ :~~ ;:.: ,~;.Ú: fr ·.i .:k: .'\i ·:·! :~ I?

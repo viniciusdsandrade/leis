@@ -13,22 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.473, de 07 de outubro de 1991
 
-GOVÊ RNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5 .473 , de 07 de outub ro de 19 91
+LEI N.° 5.473 , de 07 de outubro de 19 91
 
-Denom ina de Verea dor Sever ino Silva no dos Santo s, o Centr o de Saúde Estadual de Gurin hém-P b.
+Denomina de Vereador Severino Silvano dos Santos, o Centro de saúde Estadual de Gurinhém-pb.
 
-O GOVE RNAD OR DO ESTA DO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica denom inado de Verea dor Sever ino Silva - no dos Santo s, o Centr o de Saúde Estad ual da cidad e de Gurin hém-P b.
+**Art. 1º** - Fica denominado de Vereador Severino Silvano dos Santos, o Centro de Saúde Estadual da cidade de Gurinhém-pb.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publica ção.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 39** - Revog am-se as dispo siçõe s em contr ário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa,0 7 de outub ro de 1991; 1039 da Procl amaç ão da Repú blica .
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa,07 de outubro de 1991; 1039 da Proclamação da República.
 
-José Zuca More ira Lusto sa Secre tário da Saúde
+RONALDO CUNHA LIMA GOVERNADO
 
-CAE/n vs
+José Zuca Moreira Lustosa Secretário da Saúde
+
+CAE/nvs
+
+SOCIAL FULLIO:
+
+Reu 08 : 10 /10.91 INADOR

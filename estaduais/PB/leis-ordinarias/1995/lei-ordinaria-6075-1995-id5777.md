@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.075, de 14 de junho de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \* GOVERNO DO ESTADO DA PARAÍBA
 
 LEIN" 6.075 , de 14 de junho de 1995

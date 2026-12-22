@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 967, de 26 de novembro de 1953
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOV~RNO DA PARAlsA
 
 LEI N. 967, de 26 de novembro de 1953.

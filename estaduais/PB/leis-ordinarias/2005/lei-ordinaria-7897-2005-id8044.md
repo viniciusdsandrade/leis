@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.897, de 20 de dezembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEINº 7.897 • ESTADO DA PARAiBA , DE 20 DE DEZEMBRO DE2005
 
 Concede Titnlo de Cidadã Paraibana à Desembargadora Maria Berenice Dias e dá ontras providências.

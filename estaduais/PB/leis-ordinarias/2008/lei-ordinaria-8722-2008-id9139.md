@@ -13,24 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.722, de 06 de dezembro de 2008
 
-ESTADO DA PARAÍBA / Lfl N" B , 722 ,DE Cl6 DE flEZEMAI10 DE 2008
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Autor iza o Pode I' Exec uti vo a doaI' um im óvel do acervo patl'imoni al d o l!:stacIo da Para íba para a Assembléia Leg is lativa da Paraíba e adota outras pl'ov id ênc ias.
+LEI N" 8.722 , DE 06 DE DEZEMBRO DE 2008
 
-o GOVERNADOR DO ESTADO DA PARAíBA: Faço saber que o Poder Legis lativo dcneta c cu sanc io no é1 segu int e Lei: ~
+Autoriza o Poder Executivo a doar um imóvel do acervo patrimonial do Estado da Paraíba para a Assembléia Legislativa da Paraíba e adota outras providências.
 
-A rt. 1<l f ica o I)oder exec uti vo ~i lltor i z.a cl o ,i d O~ ir ,i i\ssembl0i:1 Leg is lati va ela Paraíba o im óve l com úrea el e 97 (novenlrl e sete) hecl~ lre s , o qU:11 se lim ita, ao nmle, em 06 (se is) segmentos retos med in do 517,38m , :2~~ .OOI1l , I R6 ,% m, 160,50m, In ,07m c 7 1.68m, lim ítro le COIll a {t rea pertence nt e;i lInive rsidad e Fed era l da Par:1íb:1; :10 sul, ell1 03 (três ) segmentos retos medi ndo -166 ,:: 1111 , -I12,03m e 224,7 1111 , limí tl'oll.' ao Conj unto Cid ade Verde c tCITCllll perte nce nte ao acervo patrimo ni a l do Estado; a les te, c nl 03 (tres) seg me ntos retos Illedinclo 44 1.30m, 837,92 m e 332, 12m, lilllítrol'e a terreno pert encente :1l' acervo 1'<1triml1ni rl l do hta cl o c, a ocs te. CI1l 02 (dois) segmentos re~o s l1ledind o 750J-:Rm c 5 17.5-1111. limítrofe ao conju nto Cidalk Ve rde e a terreno pertencent e ao acervo pat rimonia l elo Es tac! Cl,
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-A rt. 2" O imó ve l descrito no a rtigo ante ri or des tina-se ,I cOll struçãCl ela no va sede da Asselll blCia Legislati va elo Estado da Pa ra íba ,
+Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
 
-Art. 3" O imó vel objeto destA Le i retornarú ~I posse do Estado doador. caso a Asse mbl éia Legislat iva donatitri,l, no pra zo de 04 (quatl'O ) mlO S, a cont,ir da publi cH\~iio desta I.ci. nclO in stale S U ~I nova sede, n ~i l'urll1 :1 da I,c i,
+**Art. 1°** Fica o Poder Executivo autorizado a doar à Assembléia Legislativa da Paraíba o imóvel com área de 97 (noventa e sete) hectares, o qual se limita, ao norte, em 06 (seis) segmentos retos medindo 517,38m, 288.00m. 186,96m, 160,50m, 173,97m e 71,68m, limítrofe com a área pertencente à Universidade Federal da Paraíba; ao sul, em 03 (três) segmentos retos medindo 466,21m. 412,03m e 224,7lm, limitrofe ao Conjunto Cidade Verde e terreno pertencente ao acervo patrimonial do Estado; a leste, em 03 (três) segmentos retos medindo 441,30m, 837,92m e 332,12m, limitrofe a terreno pertencente ao acervo patrimonial do Estado e, a oeste, em 02 (dois) segmentos retos medindo 750,88m e 517,54m, limitrofe ao conjunto Cidade Verde e a terreno pertencente ao acervo patrimonial do Estado.
 
-A r t. 4" Lsta Lei cntl'C\ cm vigo r na dal<J de sua publ ic,lç,\O,
+**Art. 2º** O imóvel descrito no artigo anterior destina-se à construção da nova sede da Assembléia Legislativa do Estado da Paraíba.
 
-~
+**Art. 3°** O imóvel objeto desta Lei retornará à posse do Estado doador, caso a Assembleia Legislativa donatária, no prazo de 04 (quatro) anos, a contar da publicação desta Lei. não instale sua nova sede, na forma da Lei.
 
-ESTADO nA PARAíBA
+**Art. 4º** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁ C IO D{) GOVE RNO DO ESTADO DA 1'1'1. RA 113'\ , Cl1l .I oào l)esso",06 de d c zc lIlb r o el e 2 00 8; 120 0 d,l I-' roc lamaçã o da Repúb lica.
+ESTADO DA PARAÍBA
 
-) 'I ~ CÁSSIO CUN HA LI A Co\"tTnador
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 06 de dezembro de 2008; 120° da Proclamação da República.
+
+ICU
+
+CASSIO CUNHA LIMA Governador

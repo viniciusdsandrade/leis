@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.569, de 13 de abril de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOV ÊRN O DA PARAIBA
 
 LEI N. 0 5.5 69 , de 13 de abr il de 19 92

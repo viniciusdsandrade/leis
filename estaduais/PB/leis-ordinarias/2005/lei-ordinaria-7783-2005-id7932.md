@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.783, de 07 de julho de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBUCAOO NO DIÁRrO OfiCIAl
 
 NESTA DATA EM, O~, ~ Qt ESTADO DA PARAÍBA GABINETs: r.Mt OOG~~

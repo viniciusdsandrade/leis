@@ -13,22 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.873, de 18 de agosto de 2009
 
-"'rt.ifico, para os devidos fins, -: ~~ ·- ,-:~t.a :i foi publicada no DOE., nesta Data o ESTADO DA AA1RAtiJA:~~~;;:,....;; .A SSEllllBtlÉ\A LE~~cutiva de Registro ele Atos e Casa de Epitácio Feii>.WBlacão da Casa Civil do Govemar.J;y
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI l\J~s.873 , DE 18 DE AGOSTO DE 2009
+Certifico, para os devidos fins, yut esta El foi publicada no DOE, nesta Data 19/08 109
 
-Dispõe sobre a ctiaçã'O dos Cal'g<lS de Delegado Titular e de Chefe de Cartório da Delegacia Especializada de Crimes Homofóbicos da Capital, alterando o
+ESTADO DA PARAÍBA dica Sa ASSEMBLÉIA LEGISLATaN Acutiva de Registro de Atos e Casa de Epitácio Ressoalação da Casa Civil do Governador
 
-anexo II, da lei no 8.186/2007 e dá outras providências.
+LEI N° 8.873 , DE 18 DE AGOSTO DE 2009
 
-O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA; Faço saber que ·o Governador do Estado da Paraíba adotou a Medida Provisória nº 129 de 16 de jullio de 2009; que a Assembléia Legislativa
+Dispõe sobre a criação dos Cargos de Delegado Titular e de Chefe de Cartório da Delegacia Especializada de Crimes Homofóbicos da Capital, alterando o anexo II, da lei no 8.186/2007 e dá outras providências.
 
-aprovou, e eu, Arthur Cunha Lima, ·Presidente da Mesa da Assembléia Legislativ~ para os efeitos do disposto na Emenda Constitucional nº 32 de 200 l da Constituição Federal e do Art. 63, § 3º da Constituição do Estado da Paraíba cf.c a Resolução nº 98212005 da Assembléia Legislativa, PROMULGO, a segumte Lei:
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA;
 
-**Art. 1°** Ficam ·criados os Cargos de Del~gado Titular e de, Chefe de Cartório da Delegacia Especializada de Crimes Homofóbicos da· Capital. Parágrafo únic-o. Os cargos referidos no caput deste artigo passam a integrar o Anexo acrescidos ao anexo IV. l l da Lei nº 8. I 861200'7 e acrescidos ao anexo II, da mesma Lei, relativamente aos "serviços de segurança púb\\(4"
+Faço saber que o Governador do Estado da Paraíba adotou a Medida Provisória n° 129 de 16 de julho de 2009; que a Assembléia Legislativa aprovou, e eu, Arthur Cunha Lima, Presidente da Mesa da Assembléia Legislativa, para os efeitos do disposto na Emenda Constitucional n° 32 de 2001 da Constituição Federal e do Art. 63, § 3º da Constituição do Estado da Paraíba c/c a Resolução n1° 982/2005 da Assembléia Legislativa, PROMULGO, a seguinte Lei:
 
-**Art. 2°** Esta Lei entra em vigor na data de sua pubhcação.
+**Art. 1º** Ficam criados os Cargos de Delegado Titular e de Chefe de Cartório da Delegacia Especializada de Crimes Homofóbicos da Capital.
 
-**Art. 3°** Revogam-se as disposições em oontrário.
+**Parágrafo único.** Os cargos referidos no caput deste artigo passam a integrar o Anexo acrescidos ao anexo IV.Il da Lei n° 8.186/2007 e acrescidos ao anexo II, da mesma Lei, relativamente aos "serviços de segurança pública"
 
-Paço da Assembléia Le · ·va' do Estado da Paraíba, "Casa de t11itácio Pessoa", João Pessoa, 1 8 f.\eJ~~ . e 2009.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+**Art. 3°** Revogam-se as disposições em contrário.
+
+Paço da Assembléia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pessoa, (28 de gosto de 2009.
+
+ARTHUR CUNHA DIMA
+
+Presidente

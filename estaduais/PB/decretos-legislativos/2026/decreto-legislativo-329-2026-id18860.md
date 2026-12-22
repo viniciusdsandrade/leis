@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 329, de 14 de maio de 2026
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico» para os devidos fins, que este DOCUMENTO foi publicado no DOE, NwlaDitteHáj /.JÕfi ' Gerência Executiva de Registro de Atos e j A\* C «na rivil ítf> Governador
 
 ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA “Gabinete da Presidência”

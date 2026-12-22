@@ -13,11 +13,17 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.797, de 06 de setembro de 2005
 
-Cert:.: ic:~, oara os devidos fln~. qu~ 0sta LE0Joi ;:>ub[ícada no !:.il"JE. nesta Data 12..z::. ! (} J\_\_ I o "fi.. ~-----~iÊ.8.\_"Ah Geremc1::? .~xecutiva de Rcgis'r·:> d~ Ato;;:- ll' .,.,q:1.,. .... et... e -. i . ., "' - ·· · ~ • - ....:. asa v.\". ce; G:,vc:mador
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
+
+Certifica, para os devidos fins, que esta
+
+LEI foi publicada no TE, nesta Data 07109/05 bena.
+
+Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
 
 ESTADO DA PARAÍBA
 
-LEI Nº 7. 797 , DE o6 DE SEa'EMBRO DE2005
+LEI N° 7.797 , DE 06 DE SETEMBRO DE 2005
 
 Denomina de Engenheiro Raimundo Adolfo a Rodovia PB/79 (Anel do Brejo) e dá outras providências.
 
@@ -25,10 +31,12 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art 1º Fica denominada de Engenheiro Raimundo Adolfo a Rodovia PB/79 Anel do Brejo, neste Estado.
+**Art. 1º** Fica denominada de Engenheiro Raimundo Adolfo a Rodovia PB/79 Anel do Brejo, neste Estado.
 
-**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 3º** Revogam-se as disposições em contrário.
+**Art. 3°** Revogam-se as disposições em contrário.
 
-l PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de setembro de 2005 ; 117º da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 06 de setembro de 2005; 117° da Proclamação da República.
+
+-CASSIO CUNHA LIMA Governador

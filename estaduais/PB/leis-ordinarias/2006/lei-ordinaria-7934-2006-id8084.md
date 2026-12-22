@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.934, de 04 de janeiro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO OIÃRlO OACllL NESTA OAlA
 
 EM·........'1"1&; I <2.i.... ..1.\_f.2L <.:~--·=-,-·.l- Governaíler Casa C1v1 uO

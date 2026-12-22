@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.925, de 04 de janeiro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIÁRIO OFICIAL NESTA DATA • ç::\_ 1 J\_\_J (J 6 EM.~ci"v1l ···do Gtívernador e-asa
 
 ESTADO DA PARAÍBA

@@ -13,26 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.350, de 17 de junho de 2003
 
-P!ll!LICAOO ll!Ãl!IO OPICIAL NESTA DATA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Em, • J&~ fe>
+PUBLICADO DIÁRIO OFICIAL NESTA DATA 18/06 03 GABINETE CIVIL DO GOVERNADOR
 
-• ESTADO DA PARAÍBA GAfllNel'E CIVIL 00 VERNADOR
+ESTADO DA PARAÍBA
 
-LEI Nº 7.350 • DE 17 DE JUNHO DE 2003
+LEI N° 7,350 . DE 17 DE JUNHO DE 2003
 
-Denomino de Elinoldo Andrade Pereira (Zaldo), o Ginásio Poliesportlvo Estadual da cidade de Natuba, e dá outras providências.
+Denomina de Elinaldo Andrade Ginásio
 
-O GOVERNADOR DO ESTADO DA PARAIBA:
+Poliesportivo Estadual da cidade de Natuba, e dá outras providências.
+
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 1º** - Fica denominado de Binaldo Andrade Pereira (Zaldo), o Ginásio Poliesportivo Estadual da cidade de Natuba, neste Estado.
+**Art. 1°** - Fica denominado de Elinaldo Andrade Pereira (Zaldo). o Ginásio Poliesportivo Estadual da cidade de Natuba, neste Estado.
 
-**Art. 2°** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 3°** - Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAfBA. em João Pessoa, 17 de junho de 2003; 114° da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de junho de 2003: 114º da Proclamação da República.
 
-/) ('I \. CÃSSld:dÍNHA.l.~.4> Governador
+-CÁSSIO CUNHA LIMA Governador

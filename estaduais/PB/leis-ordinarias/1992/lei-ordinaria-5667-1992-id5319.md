@@ -13,24 +13,38 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.667, de 13 de novembro de 1992
 
-GOVÊRN O DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5.667 , de 13 de novembro de 19 92
+LEI N.° 5.667 , de 13 de novembro de 1992
 
-Autoriza o Governo do Estado da Paraíba a realizar a permuta de 02 (duas) Aeronaves de sua propried ade por outra de maior utilidad e, e adota outras providências .
+Autoriza o Governo do Estado da Paraíba a realizar a permuta de 02 (duas) Aeronaves de sua propriedade por outra de maior utilidade, e adota outras providências.
 
-O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-Art. lQ - Fica o Governo do Estado da Paraíba autorizado, sem necessid ade de nova licitaçã o, em razão dos 02 (dois) leilões negativo s anterior mente realizad os e aprovaçã o pela Comissão es- pecialm ente designad a a procede r permuta de 02 (duas) Aeronav es de sua propried ade, uma modelo Bandeir ante EMB 110 Pl e outra Sêneca II EMB 810 c, pela Aeronave modelo CHEYENNE III, de propried ade da firma ARISTEK - Comércio e Aeronáu tica Ltda., nas condiçõe s estabele cidas nesta Lei.
+**Art. 1º** - Fica o Governo do Estado da Paraíba autorizado, sem necessidade de nova licitação, em razão dos 02 (dois) leilões negativos anteriormente realizados e aprovação pela Comissão especialmente designada a proceder permuta de 02 (duas) Aeronaves de sua propriedade, uma modelo Bandeirante EMB 110 P1 e outra Sêneca II EMB 810 C, pela Aeronave modelo CHEYENNE III, de propriedade da firma ARISTEK - Comércio e Aeronáutica Itda., nas condições estabelecidas nesta Lei.
 
-Art. 2Q - O valor estipula do para as 02 (duas) Aeronaves de propried ade do Estado, descrita s no art. lQ desta Lei, é de Cr$ 4.829.12 9.500,00 (quatro bilhões , oitocen tos e vinte e nove milhões, cento e vinte e nove mil e quinhen tos cruzeiro s), e o valores tipulado para a Aeronave de propried ade da firma ARISTEK - Comércio e Aeronáu tica Ltda., também descrita no art. lQ, desta Lei, é de Cr$ 8.915.31 6.000,00 (oito bilhões , novecen tos e quinze milhões e trezen tos e dezesse is mil cruzeiro s), que serão consider ados para efeito de realizaç ão da permuta prevista no artigo anterio r.
+**Art. 2º** - 0 valor estipulado para as 02 (duas) Aeronaves de propriedade do Estado, descritas no art. 1º desta Lei, é de Cr$ 4.829.129.500,00 (quatro bilhões, oitocentos e vinte e nove milhões, cento e vinte e nove mil e quinhentos cruzeiros), e o valor es tipulado para a Aeronave de propriedade da firma ARISTEK - Comércio e Aeronáutica Itda., também descrita no art. 1º, desta Lei, é de CI$ 8.915.316.000,00 (oito bilhões, novecentos e quinze milhões e trezen tos e dezesseis mil cruzeiros), que serão considerados para efeito de realização da permuta prevista no artigo anterior.
 
-CAE/nvs
+CAE/nvs PUILIDADO NO D. OFICIAL
 
--2 - Ae ro - va lo r da s 02 (d ua s) §lo - A di fe re nç a do ve qu e Pa ra íb a, em re la çã o ao va lo r da Ae ro na na ve s do Es tad o da EK - Co mé rci o e iri da pe lo Po de r Pú bl ico da fir ma AR IST se rá ad qu me nc io - se rã o pa ga s pe lo Es tad o da Pa ra íb a, à Ae ro ná ut ica Lt da ., in te fo rm a: na da Em pr es a, da se gu bi lh ão , - O va lo r de Cr $ 1. 11 4. 41 7. 50 0, 00 (hu m I e m il e quinhe~ at or ze m ilh õe s, qu at ro ce nt os e de ze ss et ce nt o e qu da ta rá pa go , em mo ed a co rre nt e na ci on al , na to s cr uz ei ro s) , se ve rn o do Es tad o da Pa - ve CH EY EN NE II I ao Go da en tre ga da Ae ro na ao Es ta - rto Ca str o Pi nt o, no Ha ng ar pe rte nc en te ra íb a, no Ae ro po Go ve r- o té cn ic a da Co mi ssã o de sig na da pe lo do e ap ós a ap ro va çã no .
+E2..
 
-ga me nto se rá fe ito em
+CARNIE CIVIL DO GOVEGNADOR
 
-II - O re st an te do pa id as p~ ns ais de ig ua l va lo r, de vi da me nt e co rr ig (d ez ) pa rc el as me ra vi er a su bs tipo r ou tro Ín di ce of ic ia l qu e po rv en tu la TR ou ra 05 (c in - ter mi na çã o le ga l, ve nc en do -se a pr im ei tu í- la , po r de in ci so ga me nto da pa rc el a in ic ia l re fe rid a no co ) me se s ap ós o pa I. co n- da Pa ra íb a, se lh e 20 - Po de rá o Es tad o § II , in ci so o pa ga me nto da s pa rc el as pr ev is ta s no vi er , in ic ia r az o de ro , do ar t. 20 , an te s de de co rri do o pr do pa rá gr af o pr im ei tig o. 05 (c in co ) me se s, es ta be le ci do ne ste ar ca rê nc ia de ge ra is ga da s as di sp os iç õe s Ar t. 30 - Fi ca m re vo rs a à ma dis po nh am em co nt rá rio ou de fo rm a di ve ou es pe ci ai s qu e en te Le i. té ri a co nt id a na pr es su a - Es ta Le i en tra em vi go r na da ta de Ar t. 40
+-2-
 
-pu bl ic aç ão . Jo ão ESTADO DA PA RA !B A, em PALÃCIO DO GOVERNO DO Re pú - da de 19 92 ; 10 40 da Pr oc lam aç ão Pe ss oa , 13 de no ve mb ro bl ic a.
+**§ 18** - A diferença do valor das 02 (duas) Aeronaves do Estado da Paraíba, em relação ao valor da Aeronave que será adquirida pelo Poder público da firma ARISTEK - Comércio e Aeronáutica Ltda., serão pagas pelo Estado da Paraíba, à mencionada Empresa, da seguinte forma:
+
+I - O valor de Cr$ 1.114.417.500,00 (hum bilhão, cento e quatorze milhões, quatrocentos e dezessete mil e quinhen tos cruzeiros), será pago, em moeda corrente nacional, na data da entrega da Aeronave CHEYENNE III ao Governo do Estado da pacaiba, no Aeroporto Castro Pinto, no Hangar pertencente ao Estado e após a aprovação técnica da Comissão designada pelo Governo.
+
+II - O restante do pagamento será feito em 10 (dez) parcelas mensais de igual valor, devidamente corrigidas pe la TR ou por outro índice oficial que porventura vier a substituí-la, por determinação legal, vencendo-se a primeira 05 (cinco) meses após o pagamento da parcela inicial referida no inciso I.
+
+**§ 28** - Poderá o Estado da Paraíba, se lhe convier, iniciar o pagamento das parcelas previstas no inciso II, do parágrafo primeiro, do art. 29, antes de decorrido o prazo de carência de 05 (cinco) meses, estabelecido neste artigo.
+
+**Art. 3º** - Ficam revogadas as disposições gerais ou especiais que disponham em contrário ou de forma diversa à ma téria contida na presente Lei.
+
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 13 denovembro de 1992; 1048 da Proclamação da República.
+
+Dier CÍCERO LUCENA GOVERNADOR EM EXERCICIO

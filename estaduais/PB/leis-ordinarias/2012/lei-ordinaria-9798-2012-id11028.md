@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.798, de 14 de junho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, q'J8 esta
 
 LEI foi publicada rôo DOE , ftL.Q..6... i fi.q,(J.. Nesla Oála , (A)-,(Ã (Ã U\_ • .\_9.~("~ \ /'---- Gorência Exocutiva de RefJk.:!:"u :.!i'i Ato:,; o

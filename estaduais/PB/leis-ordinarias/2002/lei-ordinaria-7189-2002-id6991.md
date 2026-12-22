@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.189, de 12 de dezembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 [liubliccdD [li6rl•..· Oficial t)t<:S':i"A S}.J.'f.lt Em. ji!c i .)!2:\_\_1~ GABIN<k LiVIL ~VERNAOOR
 
 ESTADO DA PARAÍBA

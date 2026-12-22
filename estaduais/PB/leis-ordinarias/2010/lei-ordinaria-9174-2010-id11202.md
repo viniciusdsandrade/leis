@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.174, de 09 de julho de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ( . ·.. ' i/Ír;o , p~\ iá os devidOs fin:::, q ~: ': :;- ' : .U foi publicada no DOE, neslil De ",
 
 /Io/?;)\_~; i~ (CO 5 ,,,' \_\_..\_ . -:-' ~: r.~ r1 cia Executiva de Renistro dG;.\to:.'~ i. f'O l:~I ;'Jr.~". rI::J C~sa C iV il (i '1 GOVI11! "'~r.Io.."

@@ -13,24 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.733, de 12 de maio de 1993
 
-- GOVERNO DA PARA1BA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º s. 733 , de 12 de maio de 19 93
+LEI N.° 5.733 , de 12 de maio de 1993
 
-Reconh ece de Utilida de Públic a o Sindicato dos Advoga dos do Estado da Paraíba e dá outras provid ências .
+Reconhece de Utilidade Pública o Sindicato dos Advogados do Estado da Paraíba e dá outras providências.
 
-O GOVERNADOR DO ESTADO DA PARA1BA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica reconh ecida de Utilida de Públic a o Sindic ato dos Advoga dos do Estado , com sede e foro nesta Capita l.
+**Art. 1º** - Fica reconhecida de Utilidade Pública Sindicato dos Advogados do Estado, com sede e foro nesta Capital.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua p~ blicaçã o.
+**Art. 2º** - Esta Lei entra em vigor na data de sua pu blicação.
 
-**Art. 30** - Revoga m-se as dispos ições em contrá rio.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!B A, em João Pessoa , 12 de maio de 1993; 1050 da Proclam ação da Repúbl ica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 12 de maio de 1993; 105° da Proclamação da República.
 
-4DO G6v~~NADOR CUN
+GOVERNADOR
 
-Inaldo Rocha Leitão Secret ário da Justiç a, Cidada nia e Meio Ambien te
+Inaldo Rocha Leitão Secretário da Justiça, Cidadania e Meio Ambiente
 
-CAE/nv s
+CAE/nvs iAL
+
+25 05 z3
+
+•'ADOR

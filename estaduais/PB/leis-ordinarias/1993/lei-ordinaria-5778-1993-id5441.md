@@ -13,50 +13,76 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.778, de 13 de agosto de 1993
 
-- GOVERNO DA PARAÍ BA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5. 778 , de 13 de agosto de 19 93
+LEI N.° 5.778 , de 13 de agosto de 1993
 
-Reajus ta os vencim entos dos servido res da Secret aria do Tribun al de Contas e dá outras provid ências .
+Reajusta os vencimentos dos servidores da Secretaria do Tribunal de Contas dá outras providências.
 
-O GOVEH.NADOR DO ESTAD O DA PARAÍ BA: Faço saber que o Poder Legislativo decreta e eu sancion o a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Os vencim entos básico s dos cargos de pro- viment o efetivo dos servido res da Secret aria do Tribun al de Contas são reajust ados nas formas e valore s consta ntes do Anexo desta Lei.
+**Art. 1º** - Os vencimentos básicos dos cargos de provimento efetivo dos servidores da Secretaria do Tribunal de Contas são reajustados nas formas e valores constantes do Anexo desta Lei.
 
-Parágr afo único - Ficam mantid as as vantag ens pecuniária s adicion adas aos vencim entos de cada servid or, nos meses de maio e junho, obedec idos os valore s e/ou índice s consta ntes dos
+Parágrafo Único - Ficam mantidas as vantagens pecuniárias adicionadas aos vencimentos de cada servidor, nos meses de maio e junho, obedecidos os valores e/ou indices constantes
 
-Anexos .
+Anexos.
 
-Art. 2Q - Ficam reajust adas as remune rações dos car gos de provim ento em comiss ão em oitent a e cinco por cento (85%), sendo a majora ção paga em duas parcel as iguais , não cumula tivas, nos meses de julho e agosto .
+**Art. 2º** - Ficam reajustadas as remunerações dos car gos de provimento em comissão em oitenta e cinco por cento (858), sendo a majoração paga em duas parcelas iguais, não cumulativas, nos meses de julho e agosto.
 
-Art. 3Q - O dispos to nesta Lei aplica -se aos proventos de aposen tadoria e pensõe s na forma do art. 34, § 3Q da Consti tuição Estadu al.
+**Art. 3º** - O disposto nesta Lei aplica-se aos proventos de aposentadoria e pensões na forma do art. 34, $ 38 da Constituição Estadual.
 
-Art. 4Q - As despes as decorr entes da aplicaç ão desta Lei correrã o à conta das dotaçõ es própri as, consign adas no Or- çament o do Tribun al de Contas , ficando o Poder Execut ivo autoriz a- do a abrir, no corren te exercí cio financ eiro, crédito s suplem enta- res de até Cr$ 10.000 .000.00 0,00 (dez bilhõe s de cruzei ros).
+**Art. 4º** - As despesas decorrentes da aplicação desta Lei correrão à conta das dotações próprias, consignadas no Orcamento do Tribunal de Contas, ficando o Poder Executivo autorizado a abrir, no corrente exercício financeiro, créditos suplementa-
 
-CAE/nv s
+CAE/nvs ROZROS MO D. OFICIAL 5. 19 08 1073 GALIN
 
 -02-
 
-Art. SQ - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a lQ de julho de 1993.
+**Art. 5º** - Esta Lei entra em vigor na da-
 
-Art. 6Q - Revogam-se as disposições em contrário.
+ta de sua publicação, retroagindo seus efeitos a 18 de julho de 1993.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 13 de agosto de 1993; lOSQ da Proclamação da República.
+|  | Art. 68 - Revogam-se as disposições | em |
+|---|---|---|
+| contrário. |  |  |
+|  | PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, |  |
+| em João Pessoa, 13 de agosto | de 1993; 1058 da | Proclamação |
 
-~..,\_\_\_\_ C!CERO DE
+da República.
+
+l=e CÍCERO DE LUCENA FILH GOVERNADOR EM EXERCÍCIO
 
 -03-
 
-ANEXO I VENCIMENTOS DOS SERVIDORES DO TRIBUNAL DE CONTAS
+## ANEXO I
 
-VENCIMENTOS VENCIMENTOS CARGOS BÁSICOS INICIA IS BÁSICOS INICIA IS lQ/07/ 1993 l0/08/ 1993
+VENCIMENTOS DOS SERVIDORES DO TRIBUNAL DE CONTAS
 
-Agente s. Gerais 2.449. 684,00 3.303 .300,0 0 Agent e de Porta ria 2.695. 441,00 3.633 .630,0 0 Agent e C. de Veícu lo 2.964. 721,00 3.996 .993,0 0 Agente P. TRami tação 3.137 .507,0 0 4.111 .300,0 0 S. Auxil iares N. Médio 4.242. 495,00 5.200 .000,0 0 Apoio Gradua do 5.932 .633,0 0 6.083 .682,0 0
+|  | VENCIMENTOS | VENCIMENTOS |
+|---|---|---|
+| CARGOS |  |  |
+|  | BÁSICOS INICIAIS | BÁSICOS INICIAIS |
+|  | 18/07/1993 | 18/08/1993 |
+| Agente S. Gerais | 2.449.684,00 | 3.303.300,00 |
+| Agente de Portaria | 2. 695.441,00 | 3.633.630,00 |
+| Agente C. de Veículo | 2.964.721,00 | 3.996.993.00 |
+| Agente P. TRamitação | 3.137.507,00 | 4.111.300,00 |
+| S. Auxiliares N. Médio | 4.242.495,00 | 5.200.000,00 |
+| Apoio Graduado | 5.932.633,00 | 6.083.682,00 |
+| Auditor de C. Públicas | 9.944.324,50 | 14.107.065,00 |
+| Auxiliar de A. C. Públicas | 7.955.459,50 | 11.285.652,00 |
 
-Audit or de C. Públic as 9.944 .324,5 0 14.10 7.065 ,00 Auxil iar de A. C. Públic as 7.955. 459,50 11.28 5.652 ,00
+## ANEXO II
 
-ANEXO II GRATIFICAÇÃO COMPLEMENTAR
+GRATIFICAÇÃO COMPLEMENTAR
 
-Perce ntual incide nte sobre o CARGO vencim ento e a repres entaçã o de cada servid or.
+Percentual incidente sobre
 
-Agent e de Serviç os Gerai s 35% Agente de Porta ria 35% Agente Condu tor de Veícu los 30% Agente Protoc olo e Trami tação 30% Serviç os Auxil iares de Nível Médio 40% Apoio Gradua do 100%
+| CARGO | vencimento e a representação de |
+|---|---|
+|  | cada servidor. |
+| Agente de Serviços Gerais | 358 |
+| Agente de Portaria | 358 |
+| Agente Condutor de Veículos | 308 |
+| Agente Protocolo e Tramitação | 308 |
+| Serviços Auxiliares de Nível Médio | 408 |
+| Apoio Graduado | 1008 |

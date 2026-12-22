@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.636, de 18 de agosto de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certi fico, para os devidos fins, que cc-•<:t L~Jt publicadaQº DOE, nesro oa •.. : ~ o&~ :5~ '·~erência \_Ex~cut1v?. de Regist,.o de Ato~ '~qislaç~:>ca Casa Civil do Gcvemad.-• ESTADO DA PARAÍBA
 
 LEI Nº s .636 , DE 1s DE AGOSTO DE 2008

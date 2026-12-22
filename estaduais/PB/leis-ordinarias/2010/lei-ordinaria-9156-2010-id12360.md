@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.156, de 10 de junho de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 t;"rt,tico , para os devidos tln ~ , Qdf: eS!i-,
 
 LEI foi publicada no DOE, nesta Data '. . }~<k·&,'\_7' ~ aC (..?qIO \_\_ ' W~· ~,.( ,.;. =-. .' r';e rénClô Execullva de Reg istro t:1~ Atos f I p n, ~ I i'H-:;J0, Ofl Casa Civil tio GOVP'r; ;aQ'.~ '

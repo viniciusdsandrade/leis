@@ -13,22 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.420, de 21 de outubro de 2003
 
-ESTADO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.0 7. 420 , DE 21 DE OUTUBRO DE 2003
+PUBLICADO DIÁRIO OFICIAL NESTA DATA Em, 22/ 10/2003
 
-Assegura aos estudantes portadores de Deficiência Locomotora, malrfcula nas escolas estaduais mais próximas de sua residência.
+ESTADO DA PARAÍBA GABINETE CIVIL DO GOVERNADOR
+
+LEI N.° 7.420 • DE 21 DE OUTUBRO DE 2003
+
+Assegura aos estudantes portadores de Deficiência Locomotora, matrícula nas escolas estaduais mais próximas de sua residência.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreta e eu sanciono o seguinte Lei;
+Faço saber que o Poder Legisiativo decreta e eu sanciono a seguinte Lei;
 
-Ar!. 1° - Fica assegurado aos estudantes portadores de Deficiência Locomotora, matrícula nas escolas estaduais mais próximas de sua residência.
+**Art. 1°** . Fica assegurado dos estudantes portadores de Deficiência Locomotora, matricula nas escolas estaduais mais próximas de sua residência.
 
-Ar!. 2° - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-Ar!. 3° - Revógam-se as disposições em contrório.
+**Art. 3°** - Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 21 de outubro de 2003; 114° da Prociamoçóo da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 21 de outubro de 2003: 114º da Proclamação da República.
 
-( ) // ····7 J l '·. . \,,êÁSs1~CONHA~~ Governador
+CÁSSIO CUNHA UMA Governador

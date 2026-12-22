@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.424, de 12 de julho de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 CsrlJfir.o; para os dGvhio31'im~, qUG p'~,:<;i
 
 LEI foi publlCf;1r,l;.::. n,~' f)::JE." N.si",·,,,,,,,.lj.U[Lirdl \_\_ .-V~>A:'1'--·~~7:':'·'-- (',"ti·";r.~':; f~:<2r::I,:!';íl dO R;":u'"'lô,,, ".l".'. ,-",J",,:J ESTADO DA PARAÍBA C,;çj~!~?i~i:i dn Gali:;: Civli cio (J':;-;,;2i;',""dúl"

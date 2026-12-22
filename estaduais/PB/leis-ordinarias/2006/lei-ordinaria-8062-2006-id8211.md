@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.062, de 05 de julho de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIARIO OACIAL NESTA DATA EM:.... ~....../ ....1.:.. . Orf ESTADO DA PARAÍBA Casa C1vll do Gov ern ad or
 
 LEI No a . o62 ,DE 05 DE JULHO DE2006

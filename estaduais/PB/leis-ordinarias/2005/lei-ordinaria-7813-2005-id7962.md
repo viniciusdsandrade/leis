@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.813, de 16 de setembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 .- ";;n:i'fico, para os devidos fins, qllt: 1;1.,ta EI foi publicada no DOE, nesta Dáta .J? I 09 I OS- u~- ~ GerêncgExecutiva de Registro de Atos e Lerw::laci'ío da Casa Civil do Governador ESTADO DA PARAÍBA
 
 LEI Nº 7.813 , DE 16 DE SETEMBRO DE 2005

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 88, de 25 de junho de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ·:'.~r~incia EX e C(l~i-l~1 ~1': AIOS € LeLJisl<1çàO l1a Cf.lSéJ C' iivi' (
 
 LEI COMPLEMENTAR N° 88 ,DE 25 DE JUNHO DE 2009 AUTORIA: PODER JUDICIÁRIO

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.964, de 24 de agosto de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ll GOVERNO DA PARAÍBA
 
 LEI N. 0 s.964 , de 24 de agosto de 19 RECONHECE DE UTILIDADE PÚBLICA A FUNDAÇÃO CONSTEX/FUNDAÇÃO CLODOA~ DO GOUVEIA, E DÃ OUTRAS PROVID~N-

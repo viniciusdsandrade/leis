@@ -13,92 +13,100 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.395, de 24 de abril de 1991
 
-GOVÊRNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5. 395 , de 24 de abril de 1991
+LEI N.° 5.395 , de 24 de abril de 1991
 
-Dispõe sobre concessão de Anistia e Remissão de Créditos Tributário s e dá outras providênc ias.
+Dispõe sobre concessão de Anistia e Remissão de Créditos Tributários e dá outras providências.
 
-O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Os créditos tributário s do Imposto sobre Operações Relativas à Circulaçã o de Mercadori as - ICM ou do Imposto sobre Operações Relativas à Circulação de Mercadori as e sobre Prestações de Serviços de Transport e Interestad ual e Intermuni cipal e de Comunicaç ão - ICMS, relativos a operações realizada s até 28 de fevereiro de 1991, constituíd os ou não, inclusive com cobrança ajui zada, atualizado s monetariam ente, poderão ser pagos:
+**Art. 1º** - Os créditos tributários do Imposto sobre Operações Relativas à Circulação de Mercadorias - ICM ou do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal de Comunicação - ICMS, relativos a operações realizadas até 28 de fevereiro de 1991, constituídos ou não, inclusive com cobrança ajui zada, atualizados monetariamente, poderão ser pagos:
 
-I - integralm ente, até 30 de abril de 1991, com dispensa de multas e juros;
+I - integralmente, até 30 de abril de 1991, com dispensa de multas e juros;
 
-II - em até 3 (três) parcelas mensais e sucessiva s, com abatimento de 75% (setenta e cinco por cento) de multas e juros; e
+II - em até 3 (três) parcelas mensais e sucessivas, com abatimento de 758 (setenta e cinco por cento) de multas e juros; e
 
-III - em até 6 (seis) parcelas mensais e sucessiva s, com abatiment o de 50% (cinqüenta por cento) de multas e juros.
+III - em até 6 (seis) parcelas mensais e sucessivas, com abatimento de 508 (cinglenta por cento) de multas e juros.
 
-lQ - Os parcelame ntos de que tratam os incisos II § e III deste artigo serão requerido s pelos contribui ntes a Secretaria das Finanças, através das repartiçõe s arrecadad oras, devendo a'1 primeira parcela eer recolhi~\'~ª 30 de abril de 1991. ~
+**§ 18** - Os parcelamentos de que tratam os incisos II e III deste artigo serão requeridos pelos contribuintes à Secretaria das Finanças, através das repartições arrecadadoras, devendo primeira parcela ser recolhida até o dia 30 de abril de 1991.
 
-/nvs ~
+Stat
+
+/nvs
+
+.CO HO D. ONCIAL 117A DAT REs 25. 04 -11991 ...ipp...
+
+CANET:
 
 -2-
 
-§ 2Q - A apresentação do requerimento implica confissão irretratável do débito fiscal e expressa renúncia a qualquer defesa ou recurso administrativo, bem como desistência dos já interpostos.
+**§ 29** - A apresentação do requerimento implica confissão irretratável do débito fiscal e expressa renúncia a qualquer defesa ou recurso administrativo, bem como desistência dos já interpostos.
 
-§ JQ - Aplicam-se as disposições deste artigo, no que couber, aos saldos devedores dos processos de parcelamento inscritos ou não na Dívida Ativa do Estado.
+**§ 39** - Aplicam-se as disposições deste artigo, no que couber, aos saldos devedores dos processos de parcelamento inscritos ou não na Dívida Ativa do Estado.
 
-§ 4Q - O não pagamento, na data aprazada, de qualquer das parcelas, na forma prevista nos incisos II e III deste artigo implicará na cessação do benefício concedido e pro vidências com vista à execução judicial.
+**§ 49** - O não pagamento, na data aprazada, de qualquer das parcelas, na forma prevista nos incisos II e III deste artigo implicará na cessação do benefício concedido e pro vidências com vista à execução judicial.
 
-§ SQ - V E T A D O.
+**§58** - VETADO.
 
-Art. 2Q - Ficam cancelados os créditos tributários principais constituídos ou não, até 31 de dezembro de 1989, decorrentes do Imposto sobre Circulação de Mercadorias- ICM, cujo valor atualizado monetariamente não ultrapasse a 100 (cem) Unidades Fiscais de Referência (UFR-PB), estabelecida para o mês de marco do ano em curso, relativamente à totalidade do débito de cada contribuinte.
+**Art. 2º** - Ficam cancelados os créditos tributários principais constituídos ou não, até 31 de dezembro de 1989, decorrentes do Imposto sobre Circulação de Mercadorias- ICM, cujo valor atualizado monetariamente não ultrapasse a 100 (cem) Unidades Fiscais de Referência (UFR-PB), estabelecida para o mês de março do ano em curso, relativamente à totalidade do débito de cada contribuinte.
 
-§ lQ - O benefício de que trata este artigo, independe de requerimento do interessado e alcança o débito, se ja qual for a fase em que se encontre o respectivo processo.
+**§ 18** - O benefício de que trata este artigo, independe de requerimento do interessado e alcança o débito, se ja qual for a fase em que se encontre o respectivo processo.
 
-§ 2Q - Os processos em fase de execução judicial serão extintos a requerimento do representante da Fazenda Pública em juízo.
+**§ 28** - Os processos em fase de execução judicial serão extintos a requerimento do representante da Fazenda Pública em juízo.
 
-§ JQ - Para os efeitos deste artigo, considera-se crédito tributário o somatório dos valores atualizados do imposto e da multa, bem como dos demais acréscimos legais.
+**§ 38** - Para os efeitos deste artigo, considera-se crédito tributário o somatório dos valores atualizados do imposto e da multa, bem como dos demais acréscimos legais.
 
-Art. JQ - A anistia e a remissão concedidas por esta lei não conferem ao sujeito passivo beneficiado qualquer direito à restituição ou compensação de importância recolhidas até a data de sua vigência.
+**Art. 3º** - A anistia e a remissão concedidas por esta lei não conferem ao sujeito passivo beneficiado qualquer direito à restituição ou compensação de importância recolhidas até a data de sua vigência.
+
+Souto
 
 -3-
 
-Art. 4Q - O sujeito passivo cujo débito se encontre ajuizado deverá, para usufruir os benefícios desta lei, fazer prova perante à Fazenda Estadual do pagamento das custas e demais despesas processuais.
+**Art. 4º** - O sujeito passivo cujo débito se encontre ajuizado deverá, para usufruir os benefícios desta lei, fazer prova perante à Fazenda Estadual do pagamento das custas e demais despesas processuais.
 
-Art. SQ - o disposto nesta lei não se aplica aos débitos tributários decorrentes de dolo, fraude ou simula- çao do sujeito passivo ou de terceiro, em benefício daquele.
+**Art. 5º** - O disposto nesta lei não se aplica aos débitos tributários decorrentes de dolo, fraude ou simulação do sujeito passivo ou de terceiro, em benefício daquele.
 
-Art. 6Q - Fica o Chefe do Poder Executivo autorizado a baixar os atos regulamentares que se fizerem necessários à execução desta lei.
+**Art. 6º** - Fica o Chefe do Poder Executivo autorizado a baixar os atos regulamentares que se fizerem necessários à execução desta lei.
 
-Art. 7Q - Esta lei entra em vigor na data de sua publicação.
+**Art. 7º** - Esta lei entra em vigor na data de sua publicação.
 
-Art. SQ - Revogam-se as disposições em contrário.
+**Art. 8º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 24 de abril de 1991; 103Q da Proclamação da Repú blica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 24 de abril de 1991; 1038 da Proclamação da Repú blica.
 
-ESTADO DA PARAISA GABINETE DO GOVERNADOR
+RONALDO CUNHA LIM GOVERNADOR
 
-MENSAGEM GG. nQ 021 /91. João Pessoa, 24 de abril de 1991.
+Secretário das Finanças
+
+ESTADO DA PARAIBA GABINETE DO GOVERNADOR
+
+MENSAGEM GG. nº 021 /91. João Pessoa, 24 de abril de 1991.
 
 Senhor Presidente,
 
-Comunico a Vossa Excelência e aos Excelentíssimos Senhores membros da Assembléia Legislativa que, no uso da prerrogativa que me confe re o Artigo 86, inciso V, da Constituição do Estado, resolvi vetar, parcialmente, o Projeto de Lei nQ 17/91, originário da Mensagem nQ GG/014/91 , que dispõe sobre a concessão de anistia e remissão de crédito tributário.
+Comunico a Vossa Excelência e aos Excelentíssimos Senhores membros da Assembléia Legislativa que, no uso da prerrogativa que me confe re o Artigo 86, inciso V, da Constituição do Estado, resolvi vetar, parcialmente, o Projeto de Lei n° 17/91, originário da Mensagem ne GG/014/91, que dispõe sobre a concessão de anistia e remissão de crédito tributário.
 
-A negativa de sanção recai precisamente sobre o § 50, do art. lO , resultante de emenda aprovada por essa Augusta Assembléia, pelos fundamentos a seguir expostos:
+A negativa de sanção recai precisamente sobre o 5 58, do art. 18 , resultante de emenda aprovada por essa Augusta Assembléia, pelos fundamentos a seguir expostos:
 
-A inserção do § 50, decorrente de emenda ao art.lo, do Projeto de
+A inserção do $ 58, decorrente de emenda ao art.18, do Projeto de Lei ne 017/91, aprovado nessa Casa Legislativa, inviabiliza a consecução do principal objetivo visado pelo Poder Executivo, com a e dição do diploma legal em causa, que é o ingresso, imediato, nos cofres do Erário, de receita oriunda de sua própria fonte, face à crítica situação financeira que o Estado atravessa.
 
-Lei no 017/91, aprovado nessa Casa Legislativa, inviabiliza a consecução do principal objetivo visado pelo Poder Executivo, com a e dição do diploma legal em causa, que é o ingresso, imediato, nos ' cofres do Erário, de receita oriunda de sua própria fonte, face a crítica situação financeira que o Estado atravessa.
+A urgente necessidade de suprimento de caixa é que deu margem a se estabelecer, entre os critérios de pagamento dos créditos, o do in ciso I, do art. 1e, do Projeto, que prevê a dispensa integral multas e juros, desde que o recolhimento ocorra até 30 de abril do corrente ano.
 
-A urgente necessidade de suprimento de caixa é que deu margem a se estabelecer, entre os critérios de pagamento dos créditos, o do in ciso I, do art. lo, do Projeto, que prevê a dispensa integral de multas e jur9s, desde que o recolhimento ocorra até 30 de abril do corrente ano.
-
-A Sua Excelência, o Senhor Deputado CARLOS ~RQUES DUNGA Digníssimo Presidente da Assembléia Legislativa N E S T A/
+A Sua Excelência, o Senhor Deputado CARLOS MARQUES DUNGA Digníssimo Presidente da Assembléia Legislativa NESTA/
 
 JSJ/CQ.
 
-GOVE RNO DO ESTAD O DA PARA ISA
+GOVERNO DO ESTADO DA PARAÍBA MENSAGEM GG. ne 021/91. 2.
 
-MENSAGEM GG. no 021/ 91. 2.
+A prevalecer o dispositivo ora vetado, ocorrerá situações em que o contribuinte será induzido a não aceitar as vantagens que lhe são oferecidas, em troca do recolhimento imediato, que é o objeto principal da anistia, para preferir o pagamento parcelado, frus tando, assim, aquele objetivo.
 
-A prev alece r o disp ositi vo ora vetad o, ocor rerá situa ções em que o cont ribu inte será indu zido a não acei tar as vanta gens que lhe são ofer ecid as, em troca do reco lhim ento imed iato, que é o obje to prin cipa l da anis tia, para pref erir o pagam ento parc elad o, fru~ tand o, assim , aque le obje tivo.
+Isso ocorreria em decorrência da disposição contida no art. 20 :
 
-Isso ocor reria em deco rrênc ia da disposiçã~ cont ida no art. 20 , do Proj eto, que prev ê o canc elam ento de créd itos tribu tário s, quan do este s não ultra pass arem o limi te de 100 Unid ades Fisc ais de Refe rênc ia, valo r estab elec ido para o mês de març o do ano em curs o, corre spon dent e a CR$ 183. 300, 00.
+do Projeto, que prevê o cancelamento de créditos tributários, quando estes não ultrapassarem o limite de 100 Unidades Fiscais de Referência, valor estabelecido para o mês de março do ano em curso, correspondente a CR$ 183.300,00.
 
-Bast a que se imag ine a hipó tese de um cont ribu inte que tenh a um saldo rema nesc ente de mult as e juro s, no mont ante de CR$ •••• .•• 720. 000, 00, que pode ndo reco lher o seu débi to, imed iatam ente, com o abati ment o do incis o I, pref erirá fazê -lo, parc elada ment e, com a reduç ão do incis o II, (75%) quan do seu débi to fica ria redu zido para CR$ 180. 000, 00, confo rme prev isto no pará grafo so, art. lo, débi to este que seria , imed iatam ente, canc elado , "ex-vi" do dis posto no art. 20, já refe rido .
+Basta que se imagine a hipótese de um contribuinte que tenha um saldo remanescente de multas e juros, no montante de CR$ ....... 720.000,00, que podendo recolher o seu débito, imediatamente,com o abatimento do inciso I, preferirá fazê-lo, parceladamente, com a redução do inciso II, (758) quando seu débito ficaria reduzido para CR$ 180.000,00, conforme previsto no parágrafo 58, art. 18, débito este que seria, imediatamente, cancelado, "ex-vi" do dis posto no art. 2º, já referido.
 
-Do expo sto ress alta a evid ênci a de que o disp ositi vo inse rido no proj eto inva lida os obje tivos colim ados pelo proj eto, que é o de poss ibili tar o aume nto imed iato da rece ita públ ica para aten der às nece ssida des prem entes do Erár io, o que o torna cont rário ao inter esse públ ico.
+Do exposto ressalta a evidência de que o dispositivo inserido no projeto invalida os objetivos colimados pelo projeto, que é o de possibilitar o aumento imediato da receita pública para atender às necessidades prementes do Erário, o que o torna contrário ao interesse público.
 
-Esta s as razo es que me obrig am a veta r, parc ialm ente , o proj eto em caus a, as quai s estou subm etend o à clari vide nte apre ciaçã o dos Senh ores Memb ros do Pode r Legi slati vo Esta dual .
-
-Gove rnado r
+Estas as razões que me obrigam a vetar, parcialmente, o projeto em causa, as quais estou submetendo à clarividente apreciação dos Senhores Membros do Poder Legislativo Estadual.

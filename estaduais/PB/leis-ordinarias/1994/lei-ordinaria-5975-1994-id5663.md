@@ -13,17 +13,17 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.975, de 06 de dezembro de 1994
 
-- GOVERNO DA PARA1BA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.975 , de 06 de dezembro de 19 94
+LEI N.° 5.975 , de 06 de dezembro de 1994
 
 Institui o Fundo de Risco de Operações de Fomento e dá outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica instituído o Fundo de Risco de Operações de Fomento - FUNDEF, com o objeto de assegurar a cobertura de inadimplência de financiamentos de projetos e programas prioritários ao desenvolvimento económico e social do Estado da Paraíba.
+**Art. 1º** - Fica instituído o Fundo de Risco de Operações de Fomento - FUNDEF, com o objeto de assegurar a cobertura de inadimplência de financiamentos de projetos e programas prioritários ao desenvolvimento econômico e social do Estado da Paraíba.
 
-Art. 2Q - Constituem recursos do FUNDEF:
+**Art. 2º** - Constituem recursos do FUNDEF:
 
 I - dotações orçamentárias;
 
@@ -33,72 +33,98 @@ III - recuperação de créditos cobertos pelo Fundo;
 
 IV - outras fontes não onerosas.
 
-Art. 3Q - Os recursos do FUNDEF serão depositados no PARAIBAN - Banco do Estado da Paraíba S/A e aplicados na cobertura de eventuais inadimplências de financiamentos rurais, industriais e agroindustriais, realizados pelo banco depositário com recursos próprios ou oriundos de repasses e refinanciamentos de órgãos financeiros e/ou de desenvolvimento, no ãmbito do Governo Estadual ou Federal.
+**Art. 3º** - Os recursos do FUNDEF serão depositados no PARAIBAN - Banco do Estado da Paraíba S/A e aplicados na cobertura de eventuais inadimplências de financiamentos rurais, industriais e agroindustriais, realizados pelo banco depositário com recursos próprios ou oriundos de repasses e refinanciamentos de órgãos financeiros e/ou de desenvolvimento, no âmbito do Governo Estadual ou Federal.
 
-**Art. 40** - o Fundo será administrado por um Conselho Diretor integrado pelos seguintes membros:
+**Art. 4º** - 0 Fundo será administrado por um Conselho Diretor integrado pelos seguintes membros:
 
-CAE/nvs
+CAE/nvs PLICADO NO D. OFICIA
 
-\* GOVER NO DO ESTADO DA PARAIBA -2-
+DESTA DATA -07 12/1994 AUNETE CIVIL EN GOVERNADOS:
 
-I - Secret ário das Finanç as;
+Aheroba.
 
-II - Secret ário do Planeja mento;
+GOVERNO DO ESTADO DA PARAIBA -2-
 
-III - Secret ário da Indúst ria, Comérc io, Turismo, Ciênci a e Tecnol ogia;
+I - Secretário das Finanças;
 
-IV - Secret ário da Agricu ltura; e
+II - Secretário do Planejamento;
 
-V - Direto r Presid ente do PARAIBAN - Banco do Estado da Paraíb a S/A.
+III - Secretário da Indústria, Comércio, Turismo, Ciência e Tecnologia;
 
-Parágr afo Onico - O Conselh o Direto r terá co mo Presid ente o Secret ário das Finanç as e como Secret ário Execut i- vo, o Direto r Presid ente do PARAIBAN - Banco do Estado da Paraíb a S.A.
+IV - Secretário da Agricultura; e
 
-Art. SQ - Compet e ao Conselh o Direto r do FUNDEF:
+V - Diretor Presidente do PARAIBAN - Banco do Estado da Paraíba S/A.
 
-I - aprova r program as de financi amento s con- siderad os priori tários ao desenv olvime n- to econôm ico e social do Estado da Paraíba~
+Parágrafo Único - O Conselho Diretor terá co
 
-II - indica r provid ências para compa tibiliza - ção dos program as de financi amento s com os planos de ações de desenv olvime nto do Estado da Paraíb a;
+mo Presidente o Secretário das Finanças e como Secretário Executivo, o Diretor Presidente do PARAIBAN - Banco do Estado da Paraíba S.A.
 
-III - autoriz ar a utiliza ção dos recurs os, em conson ãncia com os objetiv os do Fundo, à vista de propos ta formula da pelo banco deposi tário.
+**Art. 5º** - Compete ao Conselho Diretor do
 
-Art. 6Q - Fica designa do o PARAIBAN - Banco segui~ do Estado da Paraíb a S/A como órgão gestor do FUNDEF, com as tes atribui ções:
+FUNDEF :
 
-I - firmar convên ios, acordo s e contra tos vi sando à consec ução dos objetiv os do Fundo;
+I - aprovar programas de financiamentos considerados prioritários ao desenvolvimento econômico e social do Estado da Paraiba;
 
-II - formal izar, em articul ação com a Secretaria de Estado corresp ondent e, os pro-
+II - indicar providências para compatibilização dos programas de financiamentos com os planos de ações de desenvolvimento do Estado da Paraíba;
 
-\* GO VE RN O DO ESTADO DA PAR AIBA \_,\_
+III - autorizar a utilização dos recursos, em consonância com os objetivos do Fundo, à vista de proposta formulada pelo banco depositário.
 
-gra ma s de fin anc iam ent os rur ais , ind us- tri ais e ag roi nd us tri ais ;
+**Art. 6º** - Fica designado o PARAIBAN - Banco
 
-III - lev an tar ba lan cet es me nsa is e bal anç os anu ais do Fun do, par a apr eci açã o do Co n- sel ho Di ret or.
+do Estado da Paraíba S/A como órgão gestor do FUNDEF, com as seguin tes atribuições:
 
-Pa rág raf o On ico - Se rá ass egu ge sto r, às exp ens as do Fun rad o ao órg ão do, uma tax a de adm ini str açã por cen to) ao ano , cal cu lad o de 2% (do is a sob re os sal do s diá rio s do ex igí ve is me nsa lm ent e. Fun do e
+I - firmar convênios, acordos e contratos vi sando à consecução dos objetivos do Fundo:
 
-Ar t. 7Q - Fic a o Po der Ex ecu tiv o au tor iza do a ab rir cré dit o esp eci al no va lor de R$ 500 .00 0,0 0 (qu rea is) , ao Orç am ent o da Se inh ent os mi l cre tar ia das Fin anç as, de sti tit uiç ão do Fun do de Ris co na do s à con s- de Op era çõe s de Fom ent o - FUN DEF.
+II - formalizar, em articulação com a Secretaria de Estado correspondente, os pro-
 
-Ar t. SQ - O Po der Ex ecu tiv o far á incluir,an~ alm ent e, nos orç am ent os da Se cre tar ia das Fin anç as, do nad as do FUNDEF, par a cad a taç ões de sti - ex erc íci o, sen do sup lem ent ada sár io. s se nec es-
+GOVERNO DO ESTADO DA PARAÍBA -3-
 
-Ar t. 9Q - O Po der Ex ecu tiv o, no pra zo de 60 (se sse nta ) dia s, ba ixa rá De cre to reg ula me nta ndo est a Le das as seg uin tes dir etr ize s: i, ob ser va-
+gramas de financiamentos rurais, industriais e agroindustriais;
 
-I - os rec urs os do FUNDEF co bri rão os ris co s exc lus iva me nte de op era çõe s rea liz ad as com peq uen os e mi nip rod uto res rur ais e peq uen as e mi cro em pre sas , sua s ass oc ia- çõe s e co op era tiv as, dos set ore s agr op e- cu ári o, ag roi nd us tri al e ind us tri al;
+III - levantar balancetes mensais e balanços anuais do Fundo, para apreciação do Conselho Diretor.
 
-II - na sua con diç ão de ge sto r do FUNDEF, o PARAIBAN des env olv erá açõ es int eg rad as com os dem ais órg ãos res po nsá vei s pe las ati vid ad es de fom ent o no Es tad o;
+Parágrafo Único - Será assegurado ao órgão
 
-III - con jug açã o do cré dit o com ass ist ên cia téc nic a, ext ens ão rur al e aco nse lha me nto ad mi nis tra tiv o;
+gestor, às expensas do Fundo, uma taxa de administração de 28 (dois por cento) ao ano, calculada sobre os saldos diários do Fundo e exigíveis mensalmente.
 
-\* GO VER NO DO ESTADO DA PARAIBA -4-
+**Art. 7º** - Fica o Poder Executivo autorizado
 
-IV - pre serv açã o do mei o amb ien te;
+a abrir crédito especial no valor de R$ 500.000,00 (quinhentos mil reais), ao Orçamento da Secretaria das Finanças, destinados à constituição do Fundo de Risco de Operações de Fomento - FUNDEF.
 
-V - trat am ent o pre fer enc ial a emp reen dim entos loc aliz ado s no int eri or, obj etiv and o cri ar nov os pol os din ãmi cos na eco nom ia par aib ana .
+**Art. 8º** - 0 Poder Executivo fará incluir, anu
 
-Art . 10 - O Fun do de que tra ta est a Lei ter á nat ure za e ind ivid ual iza ção con táb il, car áte r rot ativ o e ges tão autôno ma, não se lhe apl ican do o dis pos to no Art . 10 da Lei no 3.9 16, de 14 de sete mbr o de 197 7.
+almente, nos orçamentos da Secretaria das Finanças, dotações destinadas do FUNDEF, para cada exercício, sendo suplementadas se necessário.
 
-Art . 11 - Est a Lei ent ra em vig or na dat a de sua pub lica ção .
+**Art. 9º** - o Poder Executivo, no prazo de 60
 
-Art . 12 - Rev oga m-s e as dis pos içô es em con - trá rio .
+(sessenta) dias, baixará Decreto regulamentando esta Lei, observadas as seguintes diretrizes:
 
-PALÃCIO DO GOVERNO DO ESTADO DA PAR A!BA, em Joã o Pes soa , 06 de dez emb ro de 199 4; 106 0 da Pro clam açã o da Rep bli ca. ú-
+I - os recursos do FUNDEF cobrirão os riscos exclusivamente de operações realizadas com pequenos e miniprodutores rurais pequenas e microempresas, suas associações e cooperativas, dos setores agropecuário, agroindustrial e industrial;
 
-a -- C!CERO DE LU N GOVERNAD
+II - na sua condição de gestor do FUNDEF, PARAIBAN desenvolverá ações integradas com os demais órgãos responsáveis pelas atividades de fomento no Estado;
+
+III - conjugação do crédito com assistência técnica, extensão rural e aconselhamento administrativo;
+
+GOVERNO DO ESTADO DA PARAIBA -4-
+
+IV - preservação do meio ambiente;
+
+V- tratamento preferencial a empreendimentos localizados no interior, objetivando criar novos polos dinâmicos na economia paraibana.
+
+**Art. 10** - O Fundo de que trata esta Lei terá
+
+natureza e individualização contábil, caráter rotativo e gestão autônoma, não se lhe aplicando o disposto no Art. 10 da Lei nº 3.916, de 14 de setembro de 1977.
+
+**Art. 11** - Esta Lei entra em vigor na data de
+
+sua publicação.
+
+**Art. 12** - Revogam-se as disposições em con
+
+trário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em
+
+João pessoa, 06 de dezembro de 1994; 1068 da Proclamação da República.
+
+delo

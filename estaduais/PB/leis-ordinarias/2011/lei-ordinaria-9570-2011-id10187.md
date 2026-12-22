@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.570, de 07 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi publicada no DOE, °L' ~ Nesta ()éta,. . .0....q \_\_I ~"1'1 \_~ ~. , r- ,--- ~ .... ' / --, . ~~~ZL\_, \_\_ Gerência Exocutiva de n.egistrc dli.' /\t05 li:! Legislação da Casa Civil do Governador

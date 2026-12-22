@@ -13,32 +13,50 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.904, de 05 de outubro de 2012
 
-LE I N" 9,904 , DE 05 DE OUTUBRO DE 2012 AI'TORIA: DEPUTADO RANlER\ PAULINO
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Rq~ulamcnta a oferta de serviços do tipo "collvert artístico" no Estado da Paraíba e dá outras providências,
+vertifico, para os devidos fins, qua esta
 
-O GOVI~RNAD()R DO ESTADO DA PARAÍBA:
+LEI foi publicada no DOE. Nascaa Ot1 L0 : 2012
 
-Faço saber que o Podcr Legislativo decreta c eu sanciono a seguinte Lei:
+Gerencia Exacutiva ia Registre de Alos • Legislação de Casa Cmil do Govemade
 
-Ar'" 1" Os eSlabelecimcntos comerCiaIS do tipo re~la\1 ra llte s, lanchonetes, bares e congêneres, quc oferecem serviços de CP\lvcrl artístico, deverào afixar eni local de visível acesso ao consumidor a descrição clara do preço pago a mais [wlo serv iço,
+ESTADO DA PARAÍBA
 
-**§ 10** Para os fin ~ desta Lei, entende-se como cOllvert arri ~ tico a taxa pré-estabelecida que o cliente paga pela música , shows ou ap r<:scn lações ao vivo, de qualquer lIatureza cultural e artística, que é repassada integral ou parcialmente a(1 músico ou artista, dependendo do ~KMdo fei to com o dono do estabelecilllcnto.
+LEI N° AETORIA: DEPUTADO RANIERI PAULIOURUBRO DE 2012
 
-§ ZO O aviso colocado pelo estabelecimento dcvcd\ ler as dimensões mínimas de 50 (cinljuema) centímetros oe altura e 4() (quarenta) centímetros de largu rn.
+AUTORIA: DEPUTADO RANIER\ PAULINO
 
-**§ 3°** O esta belecimento comcrcial somente poderá cubrar o couvcrt artístico se anterio!'nh:nte informar ao cliente o valor ou 1l1;1JIter afixado em local de fáci l v i ~i bilidade os va lores repassados no :lrl ista com a arrccadação da cobrança.
+Regulamenta a oferta de serviços do tipo "couvert artístico" no Estado da Paraiba e dá outras providências.
 
-A 11". 2" Fica Vt'dado aos estabelecimentos descritos 11\' artigo anterior a cobrança do scrv io,:o dc couvert art ísti co ao co nsumi dor que se encontre no estabelecimcmo C ' I1 área reservada ou em local que não p"ssa usufhli r integralmente do servi,'o sem que o mesmo tenha solicitado .
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Parágrafo IInICO. O serviço prestado em ,.ksco nformidade com o previsto 110 ( aput deste arti go não ge rará qualquer 'l hri gaçào de pagamento .
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 3" A infração às dis posições da presente Lei ~\carretarú ao responsável infrator a~ sanções previstas no art.56, da Lei FL'deral na 8.078, de II de se lelllbr'o de 1990 - Código de Defesa do C'.l\1sllmidor, ap licáve is na forma de ~eus arts. 57 Ú 60.
+**Art. 1°** Os estabelecimentos comerciais do tipo
 
-Art. 4" Esta L L ~ i entra em vigor em 30 (trinta) dias após a sua publicação.
+restaurantes, io, danes bar e foi dereis, eu efere em serio da
 
-PALÁCIO DO GOVERNO DO ESTADO DA I' A RAÍBA , em João Pessoa, 05 ck outubro • de 2012 : 124 0 da
+descrição clara do preço pago a mais pelo serviço.
 
-I" odmn,~,o d, R'D':~ \ 1"-"""\_\_\_\_ \_ -c.....-
+**§ 1°** Para os fins desta Lei, entende-se como couvert artistico a taxa pré-estabelecida que o cliente paga pela música, shows ou apresentações ao vivo, de qualquer natureza cultural e artística, que é repassada integral ou parcialmente an músico ou artista, dependendo do acordo feito com o dono do estabelecimento.
 
-RICARDO VIEI RA COUTINHO Governauor
+**§ 2°** O aviso colocado pelo estabelecimento deverá ter as dimensões mínimas de 50 (cinquenta) centimetros de altura e 40 (quarenta) centímetros de largura.
+
+**§ 3°** O estabelecimento comercial somente poderá cobrar o couvert artístico se anteriormente informar ao cliente o valor ou manter afixado em local de fácil visibilidade os valores repassados ao artista com a arrecadação da cobrança.
+
+ESTADO DA PARAÍBA
+
+**Art. 2°** Fica vedado aos estabelecimentos descritos no artigo anterior a cobrança do serviço de couvert artístico ao consumidor que se encontre no estabelecimento em área reservada ou em local que não possa usufruir integralmente do servico sem que o mesmo tenha solicitado.
+
+**Parágrafo único.** O serviço prestado em desconformidade com o previsto no caput deste artigo não gerará qualquer obrigação de pagamento.
+
+**Art. 3º** A infração às disposições da presente Lei acarretará ao responsável infrator as sanções previstas no art.56, da Lei Federal n° 8.078, de 11 de setembro de 1990 - Código de Defesa do Consumidor, aplicáveis na forma de seus arts. 57 à 60.
+
+**Art. 4°** Esta Lei entra em vigor em 30 (trinta) dias após a sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de outubro , de 2012; 124° da Proclamação da República.
+
+Icardi la RICARDO VIEIRA COUTINHO
+
+Governador

@@ -13,26 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.654, de 08 de setembro de 2008
 
-Ccri"ific:J, p3m os àevidos fins, que cst<t
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI fc.i ::•Jbl.cod:: no ~o;:., r...:..;;t~ Ca!<.1
+Certifico, para os devidos fins, que esta
 
-~ 9/ !?0~~R~- :3 erência Execut1va de f?.P.ç,i :~tn rJr: /•.'·"·<' - , r-·; <;IJç:f"í~· rl::t C~!'t'l CivlluC· •• ~:11\; TI Ié.r~••y
+LEI foi publicada no JOE, nesta Data 09/0910
+
+Gerência Executiva de Registro de Ator a Leg slação da Casa Civil de Govemador
 
 ESTADO DA PARAÍBA
 
-LEI N° 8.654 ,DE 08 DE SETEMBRO DE 2008
+LEI N° 8.654 , DE 08 DE SETEMBRO DE 2008
 
-Reconhece de Utilidade Pública Estadual a Associação de Cabos e Soldados da Policia Militar- ACSPM- PB, localizada na cidade de João Pessoa, neste Estado.
+Reconhece de Utilidade Pública Estadual a Associação de Cabos e Soldados da Policia Militar - ACSPMPB, localizada na cidade de João Pessoa, neste Estado.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. )° Fica reconhecida de Util idade Pública Estadual a Associação de Cabos e Soldados da Policia M ili tar - ACSPM-PB, localizada na cidade de João Pessoa, neste Estado.
+**Art. 1°** Fica reconhecida de Utilidade Pública Estadual a Associação de Cabos e Soldados da Policia Militar - ACSPM-PB, localizada na cidade de João Pessoa, neste Estado.
 
-A r t. 20 Esta Lei entra em vtgor na data de sua publicação.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-J PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 08 de setembro de 2008, 120° da Proclamação da República. /~
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 08 de setembro de 2008, 120° da Proclamação da República. 7
 
-\ CÁSLN Governador
+CÁSSIOCUNHA Governador

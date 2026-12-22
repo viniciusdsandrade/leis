@@ -13,42 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.917, de 29 de abril de 1994
 
-- GOVERNO DA PARA ÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º s.917 , de 29 de abril de 19 94
+LEI N.° 5.917 , de 29 de abril de 1994
 
-CRIA O MUNIC !PIO DE CAPIM E DÃ OUTRAS PROVID~NCIAS.
+CRIA O MUNICÍPIO DE CAPIM E DA OUTRAS PROVIDENCIAS.
 
-O GOVEJ(NADOR DO ESTAD O DA PARA ÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguin te Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica criado o Munic ípio de Capim , desmem - brado do Munic ípio de Maman guape, tendo por sede o povoad o de
+**Art. 1º** - Fica criado o Município de Capim, desmembrado do Município de Mamanguape, tendo por sede o povoado de igual nome, elevado à categoria de cidade..
 
-i- gual nome, elevad o à categ oria de cidad e.
+**Parágrafo único** - Os limites do Município de Capim são os seguintes:
 
-Parág rafo único - Os limite s do Munic ípio de Capim são os segui ntes:
+I - Ao Norte, com o Município de Itapororoca come cando no ponto em que o Rio Ribeiro despeja no Rio Mamanguape, na propriedade denominada "Telha"; dai segue o curso deste Rio até confrontar-se com a foz do Rio Itapecerica;
 
-I - Ao Norte , com o Munic ípio de Itapor oroca com~ çando no ponto em que o Rio Ribeir o despe ja no Rio Maman guape, na propri edade denom inada "Telha "; daí segue o curso deste Rio até confr ontar- se com a foz do Rio Itapec erica;
+II - Ao Sul começando no lugar Varjota, limita-se com o Município de Sapé, segue o curso do Rio Miriri até atingir a ponte sobre o mesmo rio na estrada Mamanguape/Sapé;
 
-II - Ao Sul começ ando no lugar Varjo ta, limita -se com o Munic ípio de Sapé, segue o curso do Rio Mirir i até ating ir a ponte sobre o mesmo rio na estrad a Maman guape/ Sapé;
+III - A Leste, com o Município de Mamanguape, partindo da confrontação da foz do Rio Itapecirica; daí, segue em 1i nha reta até alcançar o lugar Varjota nos limites com o Município de Sapé;
 
-III - A Leste , com o Munic ípio de Maman guape, partindo da confro ntação da foz do Rio Itape cirica ; daí, segue em li nha reta até alcan çar o lugar Varjo ta nos limite s com o Munic ípio de Sapé;
+IV - Ao Oeste, com o Distrito de Cuité de Mamangua pe, partindo da ponte do Rio Miriri, mencionada, segue em linha reta até alcançar as nascentes do Rio Ribeiro; dai segue o curso
 
-IV - Ao Oeste , com o Distr ito de Cuité de Mamangu!!\_ pe, partin do da ponte do Rio Mirir i, menci onada , segue em linha reta até alcan çar as nasce ntes do Rio Ribei ro; daí segue o curso
+CAE/v1s VARO NO D. ONCIAL
 
-CAE/v ls
+12.20 =. 05: 05 194 MONETE CIVIL DOTA
 
-Fl.02
+F1.02
 
-do aludido rio até a sua foz no Rio Mamangu ape.
+do aludido rio até a sua foz no Rio Mamanguape.
 
-Art. 2Q - O Municíp io de Capim fica integrado à Comarca de Mamangu ape.
+**Art. 2º** - O Município de Capim fica integrado à Comarca de Mamanguape.
 
-Art. JQ - A instalaç ão do Municíp io dar-se-á em lQ de janeiro, com a posse do Prefeito , Vice-Pr efeito, Vereado res, eleitos em pleito direto e simultân eo com os demais municíp ios do Pais.
+**Art. 3º** - A instalação do Município dar-se-á em 18 de janeiro, com a posse do Prefeito, Vice-Prefeito, Vereadores, eleitos em pleito direto e simultâneo com os demais municípios do país.
 
-Art. 4Q - Esta Lei entra em vigor na data de sua publicaç ão.
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. SQ - Revogam -se as disposiç ões em contrár io.
+**Art. 5º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de abril de 1994;106 Q da Proclama ção da Repúbli ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de abril de 1994;1068 da Proclamação da República.
 
-(J,..:e-. CÍCERO FILHO GOVERNADOR
+lie CICERO DE LUCENA FILHO GOVERNADOR

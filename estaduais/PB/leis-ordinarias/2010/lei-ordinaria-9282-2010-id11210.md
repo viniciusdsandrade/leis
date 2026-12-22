@@ -13,20 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.282, de 17 de dezembro de 2010
 
-CE: rtii: !;r." par. ., O~ l~lJ'lklDS r.~H:. q:) ~' es~ ::. J. [~J f\~i f: ~,:::i;':, i,:~ :'~ n~') DOt:':, ! '(~.:; t~ Dí:'; ~ (j "d-2 ...f..l~ ..iJ12.11/ r , \_\_ ......\_.. (L.:!&iJ"w.:-,\_\_di.:\~\_i.S:\....::L9\_\_\_•. • :.,~ i' ~': ')': : .~ ;:.;;::; ::'::..: ~: \.:-.) j;} r' ~l';) if:li :. :'-f ~' i .. ~(::::: I~ 1 i.:'..:· ~~:.) ·: ;. I.': ;.f:;:. t:.::J '.':::i ."':::.f, i (;(:. :. ~ ·:,: ,;::·;',a~jn'
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N° 9 . 28 2 ,DE 17 DE de zemb r o DE 2010 AUTORIA: DEPUTADO NIVALDO MANOEL
+Certifico, para os devidos fins, que est El fs publicada no DOS, nosta Data 18:12 204 era tuiana. •Aprensa Execulivo do Regisiro de Pdos e Depenedoda Caso Cinico Borgado
 
-Denomina de Muda do Socorro Paixão, o Prédio do Centro de Saúde - Unidade Básica do Município de Jericó. neste Estado.
+LEI N° 9.282 , DE 17 DE dezembro DE 2010
 
-O GOVERNADOR DO ESTADO DA PARAÍBA :
+AUTORIA: DEPUTADO NIVALDO MANOEL
+
+Denomina de Maria do Socorro Paixão, o Prédio do Centro de Saúde - Unidade Básica do Município de Jericó, neste Estado.
+
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Ar!. 1° Fica denomin ado de Mari a do Socorro Paixão, o prédi o do Centro de Saúde - Unidade Básica de Saúde do Muruefpio de Jericó, nesle Es tado.
+**Art. 1º** Fica denominado de Maria do Socorro Paixão, o prédio do Centro de Saúde - Unidade Básica de Saúde do Município de Jericó, neste Estado.
 
-**Art. 2°** Esta Lei entra em vi gor na data de sua publi cação.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa' 17 de dezembt'o' de 2010; 122" da Procla mação da República
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 1 7 de dezembro, de 2010; 122° da Proclamação da República
 
-(] r/ftl, ~ \_ JOSE~~~ tl~NH Govc nador
+JOSÉ FARCINONRIANL

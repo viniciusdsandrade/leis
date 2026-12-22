@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.981, de 15 de dezembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ··,dico l.-afil 05 (~f'"'/lCJv~ f, -;~,t! r: '" LI tl ("JlJk:ada no D;A:. I'L~"\j4 O;lfA
 
 16[5f;; Ç> I i}",\"." ;: cf ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA Casa de Epilácio PUMa

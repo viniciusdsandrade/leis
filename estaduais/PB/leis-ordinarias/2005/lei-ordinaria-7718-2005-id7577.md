@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.718, de 06 de janeiro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, µaru os d-.::v;dos fin::;, :iue est::1 t. E:! f () i ,.-. ; : ·.::· 1~·:·~,;\_;d ;;ii ,.,,.,, r-.,,:\_"' ,-.
 
 LEI Nº 7. 718 ' DE 06 DE JANEIRO DE2005

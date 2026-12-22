@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.383, de 08 de setembro de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Publicado Diário QR . DESTA DATA .. c1al
 
 Em, or I º?. / GABINETE CIVIL úO cÓ\,~['R~fü1R

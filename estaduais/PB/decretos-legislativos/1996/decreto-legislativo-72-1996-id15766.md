@@ -13,20 +13,24 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 72, de 21 de junho de 1996
 
-C^âtado d a jp a r a d a Assembléia Legislativa aáa daL eââoa
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-DECRETO LEGISLATIVO NQ 72 /96.
+Estado da Paraiba
 
-Nega ao Tolbunal de Ju stiç a do Estado cuito- nlzação paoa Pooccssao. Colmlnalmente o Deputado SEBASTIÃO GOMES PEREIRA.
+Assembléia Legislativa
 
-A ASSEMBLÉIA LEGISLATIVA DECRETA:
+Casa de Epitácio Pessoa
 
-Ant. 1Q - Elca negada autonlzação ao Tolbunal de Ju stiç a do Estado da Paoalba paoa Ptiocessaa Colmlnalmente o Deputado SEBASTIÃO GOMES PEREIRA, na Ação Penal nQ 91.001194-1, oalgJjiÕAla e concennete ã denúncia loomulada pelo oepacsen tante do M lnlsteolo Público Estadual.
+DECRETO LEGISLATIVO N° 12/96.
 
-Ant. 2Q - Este DecJieto Legislativo entoa em vlgoo. na data de sua publicação .
+Nega ao Tribunal de Justiça do Estado autorização para Processar Criminalmente o Deputado SEBASTIÃO GOMES PEREIRA.
 
-Aot. 32 - Revogam-se as disposições em conpváolo.
+A ASSEMBLEIA LEGISLATIVA DECRETA:
 
-Paço da Assembléia Legislativo do Estado da PaoaZba, em Joao Pessoa, 21 de junho de 1996.
+**Art. 1º** - Fica negada autorização ao Tribunal de Justiça do Estado da Paraíba para Processar Criminalmente o Deputado SEBASTIÃO GOMES PEREIRA, na Ação Penal nº 91.001194-1, originária e concernete à denúncia formulada pelo represen tante do Ministério Público Estadual.
 
-CARLO S Poesl
+**Art. 2º** - Este Decreto Legislativo entra em vigor na data de sua publicação.
+
+**Art. 3º** - Revogam-se as disposições em contrário.
+
+Paço da Assembléia Legislativo do Estado da Paraíba, em João Pessoa, 21 de junho de 1996.

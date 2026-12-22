@@ -13,36 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.730, de 23 de dezembro de 2008
 
-Ce'1if,co p"ra OS ,j", .. !. " , ,.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LE; r,~' nubl/-" ~~fjt: ( :~J r;l.~t, -' .. !. !.. 1 \_. : J;.J.....,...A...ri\_·Lt1..J,:: --~~:'~~-:G:':;;:':;" ~-;.~i.R~~::.·· ESTADO I)A PARAíBA '.' ':', ~'. dd d .. ',: .1">,J C" , ;: \,Iç (.i .. ·....'I!, ~
+Certifico. para os devidos lina. ge
 
-I .E IN" R . 730 , DE ?3 DF DF 2008
+LEI foi publicada no DOE, ness Da. 34: 12/02
 
-Dispõc sobre a ol),'igato,'i('(!adc dos propriet(II'ios de ha/'cs, rcst:llll'antcs e sim ilarcs, afixa/'cm /lO cxk/'inr do estahe lccimcnto c cm local v isível ao públ ico O eanhipio eom SCllS respectivos va lores,
+Geréncia Executi
 
-o GOVERNADOR DO ESTADO DA PARAíBA : 1':1(;0 sabe r que o Pod er I.c.gi s lati vo cl CcrCtil e Clt s;lI1 cio l1o a S C~U iI11e I.ei:
+|  | ESTADO DA PARAÍBA |  | Erosaçao da Casa Civitdo Govera |
+|---|---|---|---|
+| LEI N° 8.730 | , DE 23 DE | DEZEMBRO | DE 2008 |
 
-A/'I'. I" I:ica il1 siilllída a (,brigaloriedadc de colocaçiio ele card:lpios, com selt S respecti vos pr<::ços, n;1 parte eXl.Cl'll<l de n: s taltl'~lll(c S , hares é similares, C IIl local de lúc il açcsso e gl',lllcle visibil idat.le pmél o co nsumid o r, no úl11b ito do e stado el a Pilraíba\_
+Dispõe sobre a obrigatoriedade dos proprietários de bares, restaurantes e similares, afixarem no exterior do estabelecimento e em local visível 20 público o cardápio com seus respectivos valores.
 
-Art. 2" Na elaboração ci os carclnp ios, cada estabel ecimcnt o (!cverú espcei liçar as modalid ades de pratos servidos, se têm açolllpanh ;lill ént o, o pl'CÇO t,)ta l. e se hú opção de co nsulllo cm separado.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Ar!. 3" Nos res taurantes do tipo se ll'-scrviec, o eClrclúpi o e a tabela clc\'crào especil-icar o preço por quilo , o tipo de comida servida e o tiro c preço de pratns que poclelll S CI' conslImidos s cp~lr~l d:JJ) l c ntc.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-A/'I. 4" O descumprimcnto do di sposto nesta Le i impli earú silnç;in pilra os propriclflrios do çSlnhc lccimcllto comerc ial , indo da ad vertência ú apl icaç:io de multa, até sua int crdiçào.
+**Art. 1º** Fica instituída a obrigatoriedade de colocação de cardápios, com seus respectivos preços, na parte externa de restaurantes, bares e similares, em local de fácil acesso e grande visibilidade para o consumidor, no âmbito do Estado da Paraíba.
 
-Art 5" O Podcl' F.xcç utivo regu lame ntará es ta Le i no prazo de 90 (no vc nt:l) dias.
+**Art. 2º** Na elaboração dos cardápios, cada estabelecimento deverá especificar as modalidades de pratos servidos, se têm acompanhamento, o preço total, e se há opção de consumo em separado.
 
-ArL 6" [sta I.ei entra ell1 vigor na data de sua pub licação.
+**Art. 3º** Nos restaurantes do tipo self-service, o cardápio e a tabela deverão especificar o preço por quilo, o tipo de comida servida e o tipo e preço de pratos que podem ser consumidos separadamente.
 
-~
+**Art. 4°** O descumprimento do disposto nesta Lei implicará sanção para os proprietários do estabelecimento comercial, indo da advertência à aplicação de multa, até sua interdição.
 
-ESTADO nA PARAíBA
+**Art. 5°** O Poder Executivo regulamentará esta Lei no prazo de 90 (noventa) dias.
 
-Ar!. 7" l\c voga l11 -se as di sPll Siç(lCS Clll (;OI1! I-;'lri o\_
+**Art. 6°** Esta Lei entra em vigor na data de sua publicação.
 
-PALA C I O DO COVERNO no ESTADO DA rl cze mbro el c 200S~ ela Proc l alll~ çii()
+ESTADO DA PARAÍBA
 
-PARAIRA, em .l oiio Pes soa. ;> :\ de 120
+**Art. 7º** Revogam-se as disposições em contrário.
 
-d, R'I"'''Ii,,'. I )\ I ( ( \ CÁSS~ CU;'\J~iM-k G overnador
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 23 de dezembrode 2008; 120° da Proclamação da República.
+
+CÁSSIO CUNHA LIMA Governador

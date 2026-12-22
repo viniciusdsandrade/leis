@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.962, de 21 de janeiro de 1959
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 M'd iiifIl GOV~RNO OA PARAIBA
 
 LEI N. 1.962 de 21 de Janeiro de 19> 9 Dispõe sôbre a criação do municipio ê da comarca de - Serra da Raiz e dá outras nro- vidências. ..

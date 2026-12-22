@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.071, de 24 de julho de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIARIO OACIAL NESTA DATA. ~J..~...I2S\_' EM:.•• Casa Civil do'""'Gov.d;;
 
 ,DE 24 DE JULHO DE2006

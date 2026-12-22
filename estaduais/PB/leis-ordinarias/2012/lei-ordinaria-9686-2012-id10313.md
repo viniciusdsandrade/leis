@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.686, de 24 de abril de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico para os d
 
 LEI ,di pubr evId os fins, queest. \_'cad,! no DOE Nesta Data, ~') l .\_ /. ' " '\_ ...\ , \_\_\_\_ - - - . ....... L - V-Wq cb:í, ...~ r c;... ~~""ft.\_, Ger,ênCIEl EXBCUtiv legislação da Cas: g'fVI/ ! ~a(lfSrro de Ato'$ ti·- do Governador

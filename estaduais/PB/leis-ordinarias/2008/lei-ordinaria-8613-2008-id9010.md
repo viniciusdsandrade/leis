@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.613, de 30 de junho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta L E I fo i p u b lic a d a n o D O E , Q\ / /£ocg r ---------------------- - — S^.0^ \_\_ '2-^0.,,.\_\_\_\_ Gerõnclc. Executiva de Registro de Atos e Legislação da Casa Civil do Governador
 
 LEIN0 8 . 6 1 3 , DE 30 DE JUNHO DE 2008

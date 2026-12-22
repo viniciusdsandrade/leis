@@ -13,26 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.540, de 09 de janeiro de 1992
 
-GOVÊ RNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.540 , de 09 de janeir o de 1992
+LEI N.° 5.540 , de 09 de janeiro de 1992
 
-Recon hece de utilid ade públic a a Associação Comu nitária de Bairro do Cruzeiro e dá outras provid ências .
+Reconhece de utilidade pública a Associação comunitária de Bairro do Cruzeiro e dá outras providências.
 
-O GOVE RNAD OR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lO - Fica reconh ecida de utilid ade públic a a Associaç ão Comu nitária do Bairro do Cruze iro, com sede e foro no município de Itapor oroca .
+**Art. 1º** - Fica reconhecida de utilidade pública a Associação Comunitária do Bairro do Cruzeiro, com sede e foro no município de Itapororoca.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicaç ão.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. Jo - Revog am-se as dispo sições em contr ário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 09 de janeir o de 1992; 1040 da Procla mação da Repúb lica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 09 de janeiro de 1992; 1048 da Proclamação da República.
 
-' ~ Inaldo Rocha Leitão Secre tário da Cidad ania e Justiç a
+GOVERNADOR
 
-CAE/n vs
+Inaldo Rocha Leitão Secretário da Cidadania e Justiça
 
-r • ... \_,'
-
-l /C C/ , ::>\_r~ R C ·,
+CAE/nvs 01 : =42 Patrio

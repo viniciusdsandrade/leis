@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.515, de 22 de novembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta I.EI foi publicada no DO'"
 
 Ne,t. D~ta •.~~ /).(.,"10 r" dc;/~,!j . 'o. ",:.,.Ç?, Gerência Executiva de Registro de Atos v Legislação da Caso Civil do Governador

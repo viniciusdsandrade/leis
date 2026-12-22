@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.260, de 27 de junho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ( .,.,, ... . t.stiCO, · pa· ra os devidos fins, que ~1 :.:-:t<ll
 
 LEI foi publicada no DOE. nesta Data Jl 1 06 I o~ . 4vvo "·, : r..rênci? Executiva de Registro de Ato~ e · ~eglslsç-2 0 da casa Civil do Governador

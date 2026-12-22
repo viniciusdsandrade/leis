@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.317, de 03 de setembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 , ESTADODAPARAffiA LEIN° 8.317 ,DE 03 DE SETEMBRO DE2007
 
 Dispõe sobre a inclusio da Cavalgada de Joio Duré no Calendário de Eventos Turísticos da Paraíba.

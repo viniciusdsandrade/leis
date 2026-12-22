@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.543, de 06 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi publicada no DOE, .<L '1,1 1 0 '-,11 Nestij Dat':J,.---..!;.;lJ-!.~~\_. ~-",~,~ ... 1/ (, /'" /.x...; C\ /" , C' I~ Ge ncia Executiva de Registro de Atos e Legislação da Casa Civil do Governador

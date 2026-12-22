@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.967, de 20 de fevereiro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 COr'ilfico, para os dovldos fins, que egta L E I fClI publicada no [J O E, 1.... ". ""V:;:;D,t. ,., 10<7 J:},o!3 t', ~.:0../\_\_ \_\_ r . .J<J,º,- \_ 0 C\ v (7) Ger~ncia EX~CUliv2 de Hl.'gistro dtl Atol; fi Legh~lilçilo da Casa Civil de Gavernz...: ....
 
 LEI N° 9 967 , DE 20 DE 1:evereiro DE 2013. AUTORIA': PODER JUDICIÁRIO

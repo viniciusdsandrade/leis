@@ -13,20 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.106, de 07 de maio de 2010
 
-Certh'ico , para os devid os fins, I,;:i.l':: ,j ;~\ ~.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI no DOE, neste Data r "\->" 'I'" Gerénci" l:}C~cu\ivél de Reo j ~ii.ro ckJ P,.k'~; 0
+Certifico, para os devidos fins, qum 05le
 
-." ". ~ ......"" I, .. l C9i ~;l a r,:M da C ~sa Civil de GOvl=tn....J(lc'
+LEI foi publicada no DOE, nesta Dat 0910s 1200 Cara antia Ja. Gerencia Execuliva de Regisim de Atos e Legislação da Casa Civil do Governador
 
-LEI N° 9.106 , DE 07 DE MAIO DE 2010 AUTORIA: DEPUTADO ASSIS QUINTANS
+LEI N° 9.106 9.106 DE MAIO DE 2010
+
+AUTORIA: DEPUTADO ASSIS QUINTANS
 
 Denomina de Genival Aires de Queiroz a Rodovia Estadual PB-202, que liga os Municípios de São João do Cariri, Parari, Santo André e Gurjão.
 
-o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que O Poder Legislatl vo decreta e eu sanciono a, seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-**Art. 10** Fica denominada de Genival Aires de Queiroz a Rodovia Estadual PB-202, que liga os Municípios de São João do Cariri, Parari, Santo André e GUljão,
+seguinte Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publicação,
+**Art. 1º** Fica denominada de Genival Aires de Queiroz a Rodovia Estadual PB-202, que liga os Municípios de São João do Cariri, Parari, Santo André e Gurjão.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em JoãoPessoa,07 de maio , de 2010; 1220 da da República,
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de maio , de 2010; 122° da Proclamação da República.
+
+Governador

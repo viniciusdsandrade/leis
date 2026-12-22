@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.503, de 14 de novembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi publicada no DOE, N.... D.t., ' / / I /&1 Q\ 00 Lu (1---i~MI. J!LL (~ Li C) .- r- .:;-.(4. \_\_ 0 \_\_ 0 .

@@ -13,22 +13,38 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.062, de 19 de março de 2010
 
-Certifico, para os devj(Jos fll':Õ, q... .;..... ';1,'. Ai fOI Publlcad., no DOE. nesle Data
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
---~!tt~Q, :)~ Regj~lro G"!((:rlcia FX9<;u\jYJl de de At:.'S;- l\_eq'sl<:lçàrlda Ca::'i:l Ch'il do G::Jvarn'ldo'
+Certifico, para os devidos ms, que mili-
 
-LEI N'. 9.062 DE 19 DE MARÇO DE 2010 AUTORIA: DEPUTADO JOÃO HENRIQUE
+LEi foi publicada no DOE, nesta Data
 
-Denomlona de Mário Cavalcanti de Albuquerque o Conjunto Habitacional localizado no Loteamento Eduardo Augusto Meireles, no Municfpio de Sapé, neste Estado.
+Geréncia Execuliva de Registro do Atos e Leristação da Casa Civil do Governador
 
-o GOVERNADOR DO ESTADO DA PARAÍBA:
+LEI N°. 9.062 DE 19 DE MARÇO DE 2010
 
-Faço saber que o Poder Legislativo decreta e eu SaociODO a seguinte Lei:
+AUTORIA: DEPUTADO JOÃO HENRIQUE
 
-Ar!. lO Fica denominada de Mário Cavalcanti de Albuquerque o Conjunto Habitacional localizado no loteamento Eduardo Augusto Meireles, no Município de Sapé, neste Estado.
+Denomiona de Mário Cavalcanti de Albuquerque o Conjunto Habitacional localizado no Loteamento Eduardo Augusto Meireles, no Município de Sapé, neste Estado.
 
-Art. 1:' Esta Lei entra em vigor na data de sua publicação.
+O GOVERNADOR DO ESTADO DA
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de março de 2010; 1220 da Proclamação da República.
+PARAÍBA:
 
-Gove
+Faço saber que o Poder Legislativo decreta e eu
+
+sanciono a seguinte Lei:
+
+**Art. 1º** Fica denominada de Mário Cavalcanti de
+
+Albuquerque o Conjunto Habitacional localizado no loteamento Eduardo Augusto Meireles, no Município de Sapé, neste Estado.
+
+**Art. 2º** Esta Lei entra em vigor na data de sua
+
+publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA
+
+PARAÍBA, em João Pessoa, 19 de março de 2010; 122° da Proclamação da República.
+
+Governador

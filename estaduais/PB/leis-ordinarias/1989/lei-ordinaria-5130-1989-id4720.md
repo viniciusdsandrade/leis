@@ -13,112 +13,126 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.130, de 28 de março de 1989
 
-GOVERNO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 s .130 , de 28 de março de 1989
+LEI N.° 5.130 , de 28 de março de 1989
 
-Reajusta vencime ntos, salários , r~ presenta ções, gratific ações e provento s dos funcion ários das Secretá rias do Tribu nal de Justiça e Correge doria da Justiça do Estado, e dá outras providê ncias.
+Reajusta vencimentos, salários, re presentações, gratificações e proventos dos funcionários das Secretárias do Tribu nal de Justiça e Corregedoria da Justiça do Estado, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 19** - Os niveis de vencime ntos e as represen tações-d os cargos e funções bem como as gratific ações dos servido res das Secreta rias do Tribuna l de Justiça e da Correge doria da Justiça do Estado são reajustados de acordo com os Anexos I a XII, da presente Lei.
+**Art. 1º** - Os níveis de vencimentos e as representações dos cargos e funções bem como as gratificações dos servidores das Secretarias do Tribunal de Justiça e da Corregedoria da Justiça do Estado são reajustados de acordo com os Anexos I a XII, da presente Lei.
 
-**Art. 29** - Respeita dos os critério s de identida de de cate - gerias e de equivalê ncia de funções , definido s no art. 73, em seu § 19, da Constitu ição do Estado, e bem assim o disposto nos artigos 39, § 49, e 37, XV, da Constitu ição Federal em vigor, os provento s dos funcion ários a posentad os são reajusta dos nos mesmos percent uais concedid os aos servido - res em atividad e.
+**Art. 2º** - Respeitados os critérios de identidade de cate - gorias e de equivalência de funções, definidos no art. 73, em seu § 19, da Constituição do Estado, e bem assim o disposto nos artigos 39, § 48, e 37, XV, da Constituição Federal em vigor, os proventos dos funcionários a posentados são reajustados nos mesmos percentuais concedidos aos servidores em atividade.
 
-**Art. 39** - Fica reajusta do 900% lnovecen tos por cento) o va lor de cada cota do Auxilio -Familia .
+**Art. 3º** - Fica reajustado 9008 (novecentos por cento) o va lor de cada cota do Auxílio-Família.
 
-**Art. 49** - Passam a integra r o Grupo Direção e Assessorame~ to Especia l, Código TJ-SPJ e CJ-SPJ no nivel 2, os atuais cargos de Diretor da Secreta ria da OAB, Diretor do Conselho Peniten ciário e Diretor da Secreta ria da Correge doria da Justiça , com a denomin ação de Secretá rio Adminis trativo da OAB, Secretá rio Adminis trativo do Conselho Peniten ciá - rio e Secretá rio Adminis trativo da Correge doria da Justiça , respectivame~ te.
+**Art. 4º** - Passam a integrar o Grupo Direção e Assessoramen to Especial, Código IJ-SPJ e CJ-SPJ no nível 2, os atuais cargos de Diretor da Secretaria da OAB, Diretor do Conselho Penitenciário e Diretor da Secretaria da Corregedoria da Justiça, com a denominação de Secretário Administrativo da OAB, Secretário Administrativo do Conselho Penitenciá - rio e Secretário Administrativo da Corregedoria da Justiça, respectivamen te.
 
-PCJHLIC/\UO NO D. OFICIAL DE~TA DATA
+PUBLICADO NO D. OFICIAL
 
-Em \_\_ .$1/\_\_ o.J / 19ll\_ C,\111, ·I , ' IV L DO GOVERNADO R
+DESTA DATA Em\_. 29103/1989
 
-- GOVERNO DO ESTADO DA PARAIBA
+IV 1. DO GOVERNADOR GOVERNO DO ESTADO DA PARAÍBA
 
-**Art. 59** - As despesas necessárias ao cumprimento desta Lei, no presente exercicio, correm por conta dos recursos orçamentário s próprios do Poder Judiciário do Estado.
+**Art. 5º** - As despesas necessárias ao cumprimento
 
-**Art. 69** - Esta Lei entrará em vigor em 19 de mar ço do corrente ano, revogadas as disposições em contrário.
+desta Lei, no presente exercício, correm por conta dos recursos orçamentários próprios do Poder Judiciário do Estado.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 28 de março de 1989; 1019 da Proclamação da República.
+**Art. 6º** - Esta Lei entrará em vigor em 19 de mar
 
-TARCISIO DE MIRANDA BURITY GOVERNADOR
+ço do corrente ano, revogadas as disposições em contrário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 28 de março de 1989; 1018 da Proclamação da República.
+
+TARCISIO DE MIRANDA BURITY GOVERNADOR TRIBUNAL DE JUSTIÇA
+
+ANEXO I CARGOS DE PROVIMENTO EM COMISSÃO GRUPO: DIREÇÃO E ASSESSORAMENTO ESPECIAIS CODIGO: TJ-SPJ
+
+| CODIGO |  | RETRIBUIÇÃO (NCZ$) |
+|---|---|---|
+|  | VENCIMENTO | GRATIFICAÇÃO DE EXERCÍCIO |
+| SPJ-1 | 448,64 | 897,28 |
+| SPJ-2 |  |  |
+|  | 403,78 | 897,28 |
+
+ANEXO II CARGOS DE PROVIMENTO EM COMISSÃO GRUPO: DIREÇÃO SUPERIOR E ASSESSORAMENTO ESPECIALIZADO CÓDIGO: TJ-DSAE
+
+| CODIGO | RETRIBUIÇÃO | (NCZ$.) |
+|---|---|---|
+|  | VENCIMENTO GRATIFICAÇÃO DE EXERCÍCIO |  |
+| DSAE-1 |  |  |
+|  | 175,98 351,96 |  |
+| DSAE-2 |  |  |
+|  | 150,33 300,66 |  |
 
 TRIBUNAL DE JUSTIÇA
 
-ANEXO I CARGOS DE PROVIMENTO EM COMISSÃO GRUPO: DIREÇÃO E ASSESSORAMENTO ESPECIA IS CÔDIGO: TJ-S PJ
+ANEXO III CARGOS DE PROVIMENTO EFETIVO GRUPO: SERVIÇOS TÉCNICOS-CIENTÍFICOS JUDICIÁRIOS CODIGO: TJ-STCJ-300
 
-C Ô D I G O R E T R I B U I Ç 1 O (NCZ$) VENCIMENTO GRATIFICAr~o DE EXERC1CIO SPJ -1 448 ,64 897 ,28 SPJ -2 403 ,78 897 ,28
-
-ANEXO II CARGOS DE PROVIMENTO EM COMISSIO GRUPO: DIREÇÃO SUPERIOR E ASSESSORAME NTO ESPECIALIZADO CÔDIGO: TJ-DSAE
-
-C Ô D I G O R E T R I B U I Ç X O (NCZ$) VENCIMENTO GRATIFICAcXO DE EXERC1CIO DSAE-1 175 ,98 351 ,96 DSAE-2 150 ,33 300 ,66.
-
-'
-
-I /)-A\_\_
-
-TRIBUNAL DB JUSTIÇA
-
-.ARDG III CARGOS DE PROVIMBN'l'O EPETIVO GRUPO: SERVIÇOS '1'8cHICOS-CIENT1FIC OS .roDICIÃRIOS ca>:mo: 'l'J-S'l'CJ-300
-
-CÕDIGO NfvEL-i:NICIAL-DE-VE NCIMENTO ~(NCZ$)
+CODIGO NIVEL INICIAL DE VENCIMENTO (NCZ$)
 
 STCJ-301 a 311 411,86
 
-ARDO XV CARGOS DB PROVIMENTO EFETIVO GRUPO: SERVIÇOS T2CNICOS AUXILIARES ESPECIALIZADOS c<lDIGO: TJ-STAE-400
+ANEXO IV CARGOS DE PROVIMENTO EFETIVO GRUPO: SERVIÇOS TÉCNICOS AUXILIARES ESPECIALIZADOS • CODIGO: TJ-STAE-400
 
-CÕDIGO N!vEL INICIAL DE VENCIMENTO (NCZ$)
+CÓDIGO NIVEL INICIAL DE VENCIMENTO (NCZ$)
 
 STAE-401 e 402 250,00
 
-ANEXO V CARGOS DE PROVIMENTO EFETIVO GRUPO: SERVXÇOS AUXXLIARES DE SAODB c<lo:IGO: TJ-SAS-600
+ANEXO V CARGOS DE PROVIMENTO EFETIVO GRUPO: SERVIÇOS AUXILIARES DE SAODE CODIGO: TJ-SAS-600
 
-CÕDIGO N!vEL INICIAL DE VENCIMENTO (NCZ$)
+| CÓDIGO | NIVEL INICIAL DE VENCIMENTO | (NCZ$) |
+|---|---|---|
+| SAS-601 | 174,60 |  |
 
-SAS-601 174,60
+ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA
 
-,/V
+ANEXO VI CARGOS DE PROVIMENTO EFETIVO GRUPO: SERVIÇOS AUXILIARIES CÓDIGO: TJ-GSA-500
 
-F.Sl'.\DO DA PARAlBA ASSEMBLl!:IA LEGISLATIVA
+CÓDIGO NÍVEL INICIAL DE VENCIMENTO (NCZ$]
 
-ANEXO VI CARGOS DE PROVIMENTO EFETIVO GRUPO: SERVIÇOS AUXILIARIES CÕDIGO: TJ-GSA-50.0
+GSA-501 a GSA-5Q7 109,05
 
-CÔDIGO N1\TE.L INICIAL DE VENCIMENTO (NCZ$l
+ANEXO VII FUNÇÕES GRATIFICADAS SIMBOLO: FAG
 
-GSA-501 a GSA..-507 109,05
+SIMBOLO VENCIMENTO (NCZ$I
 
-ANEXO VII FUNÇÕES GRATIFICADAS S!MBoLO; FAG
+FAG 250,00
 
-S!MBOLO VENCIMENTO (NCZ$l
+ANEXO VIII GRUPO: SERVIÇOS JURÍDICOS CÓDIGO: SEJ-PJ-500
 
-FAG 250,a.a.
-
-ANEXO VIII GRUPO: SERVIÇOS JU~ICOS CÕDIGO: SEJ~J ....500
-
-CÕDIGO VENCIMENTO REPRESENTAÇÃO (NCZ$l
-
-PJ-501 448,64 8':17,28
-
-/' /f / /çl' ' I
+| CÓDIGO | VENCIMENTO | REPRESENTAÇÃO (NCZ$) |
+|---|---|---|
+| PJ-501 | 448,64 | 897,28 |
 
 TRIBUNAL DE JUSTIÇA
 
-ANEXO IX CORREGEDORIA DA JUSTIÇA GRUPO: ASSESSORAMENTO ESPECIAIS CÕDIGO: AE
+ANEXO IX CORREGEDORIA DA JUSTIÇA GRUPO: ASSESSORAMENTO ESPECIAIS CODIGO: AE
 
-R E T R I B U I Ç Ã O (NCZ$) C Ô D I G O VENCIMENTO GRATIFICAÇÃO DE EXERCÍCIO AE-1 403,78 897,28
+| CODIGO |  | BEIR IBU IS A O (NCZ$)_ |
+|---|---|---|
+|  | VENCIMENTO | GRATIFICAÇÃO DE EXERCÍCIO |
+| AE-1 | 403,78 | 897,28 |
 
-ANEXO X CORREGEDORIA DA JUSTIÇA GRUPO: DIREÇÃO SUPERIOR E ASSESSORAMENTO ESPECIALIZADO CÔDIGO: DSAE ·~ (NCZ$)
+ANEXO X CORREGEDORIA DA JUSTIÇA GRUPO: DIREÇÃO SUPERIOR E ASSESSORAMENTO ESPECIALIZADO CÓDIGO: DSAE
 
-e 0 D I G O NÍVEL INICIAL DE VENCIMENTO (NCZ$)
+RETRIBUIÇÃO (NCZ$)
 
-. , , . GSA-30 1 a 305 109,05
+CODIGO
 
-.ESTADO DA PARAm A
+|  | VENCIMENTO | GRATIFICAÇÃO DE EXERCICIO |
+|---|---|---|
+| DSAE-1 | 175,98 | 351,96 |
 
-i.. ASSE MBLJ !:IA LEGI SLA'l 'IVA
+E CORREGIT CORREGEDORIA DA JUSTIÇA GRUPO: SERVIÇOS AUXILIARES CÓDIGO: CJ-GSA-300
 
-JUm:m la! C:ORRBGBDORIA DA. JUS!'X ÇA .~ GltUU ICAD llS B!nlm x> 1 F.AO
+CODIGO NIVEL INICIAL DE VENCIMENTO (NCZ$)
 
-S!MBOLO· VENCIMENTO (NBZ$)
+GSA-301 a 305 109,05 ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA
 
-FAG 250,0 0
+ANEXO XII CORREGEDORIA DA JUSTIÇA PUNÇÕES GRATIFICADAS BIMBODO: FAG
+
+SIMBOLO VENCIMENTO (NE2$) т..
+
+PAG 250,00

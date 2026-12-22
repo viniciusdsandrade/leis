@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.908, de 30 de setembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico. rara os devidos fins, qUfÕ esta
 
 LEI f : p\ bn da.f.1 DOE, nesta Delta O .. ~~.~.~/..\_--\_. F C;im:: . "u'a Ex .(~ Itl\/ de !~e,J,f.tr,.". Cf ",y,,;.;; ESTADO DA PARAIBA Lcg<..'ilação n C a Civil do Go,ICíf\~(jQ: ASSEMBLillA LEGISLATIVA Casa de Epitácio Pessoa

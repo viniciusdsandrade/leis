@@ -13,24 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.963, de 20 de fevereiro de 2013
 
-ESTADO DA PARA[BA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N" 9 .963 , DE 20 DE fevereiro DE 2013. AUTORIA: MLNISTÉRIO PÚBLICO DO ESTADO
+Cortffico, para os devidos fins, que esta L. El fof pubileada no DO E, Mas0 21 /02:2013
+
+Gorencia Executiva de Registro de Aton e Legislação da Caan Civil do Governador
+
+ESTADO DA PARAÍBA
+
+LEI N" 9.963 , DE 20 DE fevereiro DE 2013.
+
+AUTORIA: MINISTÉRIO PÚBLICO DO ESTADO
 
 Fixa percentual de reajuste salarial aos Servidores Auxiliares do Ministério Público da Paraíba, e dá outras providências
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Leg islativo decreta e cu sanciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** Fica estahelecido o percentual de 5% (cinco por cento) para o reajuste salarial dos servidores do Quadro ele Serviços Auxiliares do Ministério Público da Par:lÍba.
+**Art. 1º** Fica estabelecido o percentual de 5% (cinco por cento) para o reajuste salarial dos servidores do Quadro de Serviços Auxiliares do Ministério Público da Paraíba.
 
-Art. 2" As despe'ias decorrentes da ap li cação elesta
+**Art. 2°** As despesas decorrentes da aplicação desta
 
-Lei correrão à conta de dotações próprias, co nsignadas ao M in istério Público Estadual na Lei Orçamentária An ual do Estado, observado o \* disposto no 1°, do artigo 169 da COJ1~tituição Federal e nos dispositivos pertinentes da Lei Complementar nO10 1 , de 04 de maio de 2000.
+Lei correrão à conta de dotações próprias, consignadas ao Ministério Público Estadual na Lei Orçamentária Anual do Estado, observado o disposto no § 1°, do artigo 169 da Constituição Federal e nos dispositivos pertinentes da Lei Complementar n° 101, de 04 de maio de 2000.
 
-**Art. 3°** Esta Lei entra em vigor na data de sua publicação, retroaginclo seus efeitos lin:tnceiros a partir ele 10 ele janeiro de 20\.3.
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos financeiros a partir de 1° de janeiro de 2013.
 
-~ ALÁCIO DO GOVERNO DO ESTADO DA ~9 PARAí.BA, em Jopo essoa, 20 ele reve;±L.e. ' dt; 20 13 ; 125 0 da Proclamação da R~pú Iica. ~\ ( . '-.V"'-\_. ', . , i ' - . !. I: \ # ...,t:..., I &..1-' .','...... ."--"~ " .' \_\_ , • ./ •
+\_PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 2o de cevereito , dę 2013; 125° da Proclamação da República.
 
-RICARDO VIEIRA COUTINHO Governador
+Proclamação da ReLica l 3
+
+RICARDO VIEIRA COUTINHO
+
+Governador

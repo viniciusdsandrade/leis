@@ -13,38 +13,62 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.836, de 06 de julho de 2012
 
-ESTADO DA PARAíBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N" 9 .11 3G , DE OG DE JULHO DE 2012 AUTOR IA: DEPUTADO VlTUlZ1 MW DE AB REU
+Certifico, para os devidos fins, que enta LEl foi publicada do por 07
 
-Dispo e soure 11 ubl-igutol"icdndc dos hospi tais, pr OIl (o -sOCO ITOS c ullidades h:ís iclIs d e s:lúd~ de :1fixur (j 1l :1dro illformn li vo, U:1 formll q u c m c nci o n a .
+Nasta Dan, 08 1. +:2012 1270s sucie 30 Lopistação do Casa Cil do Govercacor
 
-o GOVERNADOR DO ESTA DO nA l'ARAin .· \ : Faço souer que o Pod er Lcr; is bti vo decreta c cu sn ncíono n seguin te Lei:
+ESTADO DA PARAIBA
 
-Art.!" Fi c;!lll os hospir:l is. píOflt o-soco rros c un idades u:'ts icas de saúde, púb li cos nu privados, no âmbi to do Eslado d:1 Pora iba, obrigados a alixar quadro il1 f'onnativo CO I1I :1 esca l:r men sa l dl! Irabalho de toelos O!; médicm: qu e naquela re spec ti v:! unidade laborem.
+LEI N° 9.836 , DE 00 DE JULHO DE 2012
 
-Art, 2" () q uadro in lorl1lati vo c.o l1t cni . obrigatoriamente, as seguintes inl'orn1!\(;iics de cn da UI!! dos Il1c:di cos:
+AUTORIA: DEPUTADO VITURIANO DE ABREU
 
-I - nome completo; Tl -- lllllncro de rcgislro no ó l'gão profi ss io nn l ;
+Dispõe sobre a obrigatoriedade dos hospitais, pronto-socorros e unidades básicas de saúde de afixar quadro informativo, na forma que menciona.
 
-III - especiul idadc;
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-IV - dins e horórios do~ plantões.
+Faço saber que o Poder Legislativo decreta e cu
 
-Art. 3" A li .xp.çilo do quadro sc rú nu su i<~ de \! Sp~ l'~ principal, em local visíve l c de Ii\cil :lCCSSO.
+sanciono a seguinte Lei:
 
-A.l't. 4° O Pode r I:xcclltivo r cg ul ~me.nt:1rá :1 presente
+**Art. 1°** Ficam os hospitais, pronto-socorros e
 
-Lei .
+unidades básicas de saúde, públicos ou privados, no âmbito do Estado da Paraiba, obrigados a afixar quadro informativo com a escala mensal de trabalho de todos os médicos que naquela respectiva unidade laborem.
 
-lê"
+**Art. 2°** () quadro informativo conterá,
 
-ESTADO DA PARAi BA
+obrigatoriamente, as seguintes informações de cada um dos médicos:
 
-Art. 5" Estu l..::i Cl1i ra em v igor na data de sua publ icação.
+• - nome completo;
 
-l'ALÁCIO DO GOVERNO DO ESTADO DA PARArUA, em João Pessoa, OG de J u lh o , ele 20 \ 2; \ 24 0 da RT\lica. &á,W Proclamilçào da
+II - número de registro no órgão profissional;
 
-~ !u,,-t I "') ')
+III - especialidade;
 
-RlCARDO VIElRA C O UT1NHO Governaúor
+IV - dias e horários dos plantões.
+
+**Art. 3º** A fixação do quadro scrá na sala de espera
+
+principal, em local visível e de fácil acesso.
+
+**Art. 4°** O Poder Executivo regulamentará a presente
+
+Lei.
+
+ESTADO DA PARAÍBA
+
+**Art. 5º** Esta lei entra em vigor na data de sua
+
+publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA
+
+PARAÍBA, em João Pessoa, o6 de Julho , de 2012; 124° da Proclamação da República.
+
+bo Catal Lou
+
+RICARDO VIEIRA COUTINHO
+
+Governador

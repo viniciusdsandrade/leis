@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.589, de 09 de junho de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PlJBLICADo D , NESTA ~RIO OFICIAL E ATA m. o
 
 LEI N° 7.589 'DE 09 DE JUNHO DE 2004.

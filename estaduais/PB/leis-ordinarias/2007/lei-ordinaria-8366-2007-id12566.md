@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.366, de 09 de novembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 '. ;~:'~1 f ~ çc" para os devidos fin s. que estCa ,. d fO I publicada no DOE, neste Data
 
 .....iQL,J,J !oj. ..- '

@@ -13,14 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.978, de 24 de novembro de 2009
 
-LEI 'f'. fi, q'lH DE ?4 IlE NOVt:MHHO J)E 21"'9 .\l TOlHA; DEPUTADO RICARDO MARCI·:I.O
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Inclui no calendário de EH'ntns Turístico!' do Estado da Paraíba n "F('sCh:al dt' Arlt' Ja('ksun dtl Pandeim" realizado nn l\lunicílJio dl' Alal!HH Grande, ncstc Estado.
+25 11. 09 a.r.. Vera diaa 5á
 
-o GOVERNADOR DO ESTADO nA I'ARAÍBA; bço saber que o Poder Legislativo decreta l' l'lI '<t!1l"HJ1l\.' :1
+LEI V". 8.978 DE 24 DE NOVEMBRO DE 2009
 
-Art. I" Jiica incluído no (':1lcndário de ('\,Cl1lo, l'un\til'~), dI) Lslado da P:ll":líh:l. li "Festival de Arte Jackson do Pandeiro", Icaliz:ldo 110 \llJl1icípin (k Alago:! Grande. no período de 17 ri 31 de agosto.
+ALTORIA: DEPUTADO RICARDO MARCELO
 
-PAI.ÁClO no GOVERNO DO ESTAIlO IH P·\R\ÍBA, ,'111
+Inclui no calendário de Eventos Turisticos do Estado da Paraíba o "Festival de Arte Jackson do Pandeiro" realizado no Município de Alagoa Grande, neste listado.
 
-GOl! rnador
+O GOVERNADOR DO ESTADO DA PARAÍBA:
+
+Faço saber que o Poder Legislativo decreta e eu sanciono n seguinte Lei:
+
+**Art. 1º** fica incluído no Calendário de eventos Turisticos do Estado da Paraíba o "festival de Arte Jackson do Pandeiro": realizado no Município de Alagoa Grande, no período de 17 a 31 de agosto.
+
+**Art. 2º** lista Lei entrarem vigor na data da sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. cm João Pessoa, 21 de novembro de 2009: 121° da Proclamação da República.
+
+Governador

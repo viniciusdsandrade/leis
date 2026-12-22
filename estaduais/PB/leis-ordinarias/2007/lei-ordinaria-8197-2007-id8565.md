@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.197, de 28 de março de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIARIO OFICIAL
 
 ~M:asa .. NESTA DATA ..~ª·../ 9\_;5.\_\_\_\_ / o+ Civil do Goverõã\_d\_Õr\_ ESTADO DA PARAÍBA elo

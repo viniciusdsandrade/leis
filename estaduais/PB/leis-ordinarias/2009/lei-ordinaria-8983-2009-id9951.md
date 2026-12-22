@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.983, de 11 de dezembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 • ~." '" ir '"
 
 LEI N".8. 983 DE 11 DE DEZEMBRO DE 2009 AUTORIA: DEPUTADO IVALDO MORAES

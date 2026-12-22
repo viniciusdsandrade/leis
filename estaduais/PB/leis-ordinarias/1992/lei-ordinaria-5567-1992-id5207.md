@@ -13,22 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.567, de 14 de abril de 1992
 
-lt GOVER NO DA PARAÍB A
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.567 , de 14 de abril de 19 '3.1
+LEI N.° 5.567 , de 14 de abril de 1992
 
-Altera dispos itivo da Lei 5.565, de 08 de abril de 1992, e dá outras provid ências .
+Altera dispositivo da Lei 5.565, de 08 de abril de 1992, e dá outras providências.
 
-O GOVER NADOR DO ESTAD O DA PARAÍ BA: Fac;o saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Artigo lQ - O artigo 5Q, da Lei 5.565, de 08 de abril de 1992, passa a vigora r com a seguin te redaçã o:
+**Artigo 18** - O artigo 58, da Lei 5.565, de 08 de abril de 1992, passa a vigorar com a seguinte redação:
 
-"Artigo 5Q - O Chefe do Poder Execut ivo estend erá, por Decret o, os benefí cios desta lei aos servido res dos órgãos de regime especi al, autarq uias, fundaçõ es e empresas pfiblic as."
+"Artigo 5º - 0 Chefe do Poder Executivo estenderá, por Decreto, os benefícios desta lei aos servidores dos órgãos de regime especial, autarquias, fundações e empresas públicas."
 
-Artigo 2Q - Esta Lei entra em vigor na data de sua publica ção, revoga das as dispos ições em contrá rio.
+**Artigo 2º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa , 14 de abril de 1992; 104Q da Proclam ação da Repfib lica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 14 de abril de 1992; 1048 da Proclamação da República.
 
-CAE/nv s
+RONALDO CUNHA LIMA
 
-------·-----··-- - - - - -
+GOVERNADOR
+
+CAE/nvs MALICADO NO D. OFICIAL
+
+DESTA DATA ta 15. 04 / 1992 LANETE CIVIL DO GOVERNADO

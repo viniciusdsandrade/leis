@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.059, de 17 de janeiro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ' ·ri'J:·
 
 LEIN. 0 7.059 , DE 17 DE JANEIRO DE 2002

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.999, de 30 de dezembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEIN. 8.999 AUTORIA: PODER EXECUTIVO
 
 Dispõe sobre a revisão do Plano Plurianual 2008-2011, Altera dispositivos da Lei n' 8.484, de 09 de janeiro de 2008, e dá outras providências.

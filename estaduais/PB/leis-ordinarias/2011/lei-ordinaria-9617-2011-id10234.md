@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.617, de 27 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certificá, para os devidos fins, que esta
 
 LEI foi publicada no DOE, Nesta D/0 ;;2 P l ( :l..L'J.1?.J./ L ~í(1 l-kt(j0 ~c:Á Ge~ncia Executiva de Registro da-Ãtõ-se- Leglliilaçtiio da Casa Civil do Governador

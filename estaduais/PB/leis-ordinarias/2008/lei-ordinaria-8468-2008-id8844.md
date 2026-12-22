@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.468, de 08 de janeiro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certlfico, para os devidos fins, que as$
 
 LEI i publicada no DOE, nesta Data o Gerência Executlva de Registro de Ato!; o L('r-·c:•~r-" - ,..a Casa Civil dv Governador ESTADO DA PARAÍBA

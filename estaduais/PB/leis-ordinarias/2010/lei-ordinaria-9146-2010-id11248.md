@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.146, de 01 de junho de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 DE 2010
 
 Autoriza o Poder Executivo a contratar operação de crédito junto ao Banco Naciona1 de Desenvolvimento Econômko e Socia1 - BNDES " voltada à viabilização de despesas de capital constantes dos orçamentos anuais, mediante prestação de garantia pela Uillão e dá outras providências.

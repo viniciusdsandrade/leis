@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.657, de 15 de setembro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIÁRIO OFICIAL NESTA DATA Em,\_1.]\_1 'f 1..BÍ\_ , GABIHE.TE.Cl\fll... 00 GOVSRNADCR ESTADO DA PARAIBA
 
 LEI Nº 7 .657 , DE 15 DE SETEMBRO DE2004

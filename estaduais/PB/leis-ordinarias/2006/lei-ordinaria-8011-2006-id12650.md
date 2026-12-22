@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.011, de 29 de maio de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIA RIO OFICIAL NESTA DATA
 
 ~M:·asa\_·?!?J . Õ /.tZ'V.\_ Civil do G- Lo ovur nador

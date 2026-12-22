@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.192, de 19 de dezembro de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI Nº 6 • 19 2 , DE \* ESTADO DA PARAÍBA
 
 19 DE DEZEMBRO DE 1995

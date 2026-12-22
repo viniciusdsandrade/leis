@@ -13,24 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.400, de 26 de abril de 1991
 
-GOVÊR NO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5. 400 , de 26 de abril de 19 91
+LEI N.° 5.400 , de 26 de abril de 19 91
 
-Reconh ece de Utilida de Públic a e dá outras provid ências .
+Reconhece de Utilidade Pública e dá outras providências.
 
-O GOVER NADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica reconh ecida de Utilida de Públic a a FAESSOL - Fundaç ão de Assist ência à Educaç ão e Saúde de Solãne a- Ca sa Adélia Araújo com sede e foro na cidade de Solâne a.
+**Art. 1º** - Fica reconhecida de Utilidade Pública FAESSOL - Fundação de Assistência à Educação e Saúde de Solânea- Ca sa Adélia Araújo com sede e foro na cidade de Solânea.
 
-Art. 2Q - Revoga m-se as dispos ições contrá rias.
+**Art. 2º** - Revogam-se as disposições contrárias.
 
-Art. JQ - Esta Lei entra em vigor na data de sua pu blicaçã o.
+**Art. 3º** - Esta Lei entra em vigor na data de sua pu blicação.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa , 26 de abril de 1991; 103Q da Proclam ação da Repúbl ica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 26 de abril de 1991; 103º da Proclamação da República.
 
-O~ GOVERNADOR A~ ~ a,.J,.\_,~~\... <. Inaldo Rocha Leitão Secret ário da Justiça
+RONALDO CUNHA LIMA GOVERNADOR Sualdo Rocha hestos Inaldo Rocha Leitão Secretário da Justiça
 
-/nvs
+/nvs FURLICADO NO D. OFICIAL.
 
-AL O N O D . OFICI D I U m J C A r:ST1\ DATA D - ~ ( ' \_; g ~ ,/ ia~ / / -
+GILBINETE CIVA. DO GOVERN

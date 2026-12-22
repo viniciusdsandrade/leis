@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.744, de 02 de abril de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N" n. 7'111 ()E O? ()E i\BIHT.. DE 2009.
 
 Determina que as consultas médicas e exames dc saúde sejam realizados no prazo máximo de três dias, em pacientes com idade superior a 65 (sessenta e cinco) anos, em portadores de deficiência física e quando for gestante.

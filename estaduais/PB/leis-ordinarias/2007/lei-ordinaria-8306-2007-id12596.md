@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.306, de 22 de agosto de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ;:.ara os devidos fins. C;~ ~ .. .. (oi publicada no DOE. nesta Data ~<t:51 ~ oi- :;;;da Executiva de Registro de Atos e leqlsl.. ç ~v de Casa Civil do Governador
 
 LEI N° 8.306 • ESTADO DA PARAÍBA ,DE 22 DE AGOSTO DE 2007

@@ -13,26 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.221, de 21 de setembro de 2010
 
-Certi rl G'':: . par8 OS devldos f! ( I S, (:1.1'~ ~~ ~.I.,.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI (rJi t)ublicada roa DOE , n0 sta D(l l.~i l.~· , .:..L~ ~.~....... <') G .': ~~ c.: r
+Certifico, para os devidos fins, que este.
 
-• . ·~ilt : . \_ .. . 1J1'!/,:" C' • 'Ç>, =:'..5:'> .. \_\_\_ . G e rr~n ci <1 E):oc;u!iva do R€lÇjislro de:: A~i:':; (I • A
+LEI foi publicada no DOE, nesta Dala 2210912010
 
-LEI N° 9 ,221 ! DE 21 DE - l e rps l aç ~ D o;; Ça~ 8 Ci vil do G Q'/om:h h)'
+Gerência Executiva de Registro de Atos e Legistação da Casa Civil do Governado'
 
-S E 'l'EMBIlO DE 2010 AUTORIA:DE I'UTADO JOÃO GONÇALVES
+LEI N° 9.221 , DE 21 DE SETEMBRO DE 2010
 
-Concede o Títul o de C idadão Paraib ano ao empresári o Antônio Luis Macedo.
+AUTORIA: DEPUTADO JOÃO GONÇALVES
 
-O GOVERN ADOR DO E STADO D A PAR AÍBA:
+Concede o Título de Cidadão Paraibano ao empresário Antônio Luis Macedo.
 
-Faço saber que o Poder Legisl ativo decreta e eu sanci ono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Ar!. 1" F ica concedido o T ítulo c.lc Cidadão Paraibano ao Empresário Antônio Luis Macedo pelos relevantes serviços prestados ao Estado da Paraíba.
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 2°** Esta Lei entra em vigor na data de sua pub licaç ão.
+**Art. 1º** Fica concedido o Título de Cidadão Paraibano ao Empresário Antônio Luis Macedo pelos relevantes serviços prestados ao Estado da Paraíba.
 
-PALÁCIO DO GOVERNO DO ESTADO DA P A R AÍBA , em João Pessoa , 21 de s e t e mbro de 20 lO: 1220 da p~~c l a1~ç~~t ~~ Repúbli ca.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-v..//v-· J LUIZ SILVIO RAMALHO J ÚNiOR G overnador cm excl'cício
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 21 de setembro de 2010: 122° da Proclamação da República.
+
+LUIZ SILVIO RAMALHO JÚNIOR
+
+Governador em exercício

@@ -419,6 +419,8 @@ def rotulos_em_sequencia(texto):
     # "- Art. 1°", "Art, 1°", "rt. 1°", 'Art. 1". Fica'
     texto = re.sub(r"(?m)^(?:[-–—•*_.|]+ ?)?(?:[Aa]rt|rt|ART)[.,;:] ?(?=\d{1,3}\D)", "Art. ", texto)
     texto = re.sub(r"(?m)^(Art\. [1-9])[\"'”’*ª](?=[.\s-])", r"\1º", texto)
+    texto = re.sub(r"(?m)^(\W{0,3}Art\. ?[1-9])e(?= ?[-–])", r"\1º", texto)       # "Art. 4e - As eleições"
+    texto = re.sub(r"(?m)^(Art\. ?\d{1,3})(?=\.{3}|…|•)", r"\1 ", texto)          # "Art. 38... (VETADO)"
     texto = re.sub(r"(?m)^(Art\. ?\d{1,3}[º°.]?)[-–](?=\s)", r"\1 -", texto)
     texto = artigos_que_faltam(texto)
     texto = re.sub(r"(?m)^(\W{0,3})(Art)\.?\s*(\d{1,3})\s?([º°])(?=[A-ZÀ-Ü])", r"\1\2. \3\4 ", texto)
@@ -430,13 +432,16 @@ def rotulos_em_sequencia(texto):
         n, esperado = numeros[i], anterior + 1
         lido = m.group(2).replace("I", "1").replace("l", "1").replace("O", "0")
         seguinte = numeros[i + 1] if i + 1 < len(achados) else None
-        if n != esperado and esperado < 10 and lido[:1] == str(esperado) and lido[1:] in ("", "0", "9", "2") and (
-                seguinte is None or str(seguinte)[:1] == str(esperado + 1)) and esperado not in numeros[i + 1:]:
-            trocas.append((m.start(2), m.end(3), f"{esperado}º"))
-            n = esperado
+        # o "º" vira 8, 9, 0, 2, 5 ou 6; o rótulo de antes pode ter ficado ilegível, e aí o que vale é o seguinte ("Art. 1e", "Art. 28", "Art. 38")
+        certo = next((e for e in (esperado, esperado + 1) if n != esperado and e < 10 and lido[:1] == str(e) and lido[1:] in ("", "0", "2", "5", "6", "8", "9")
+                      and e not in numeros[i + 1:] and (seguinte is None or str(seguinte).startswith(str(e + 1)) or seguinte > 9 and str(seguinte)[0] == str(e + 2))), None)
+        if certo:
+            trocas.append((m.start(2), m.end(3), f"{certo}º"))
+            n = certo
         elif n is not None and n == esperado and n < 10 and m.group(3) in ('"', "'", "*", "”", "’"):
             trocas.append((m.start(3), m.end(3), "º"))
-        anterior = n or anterior
+        if n and not (anterior < 9 and n >= 10 and n != esperado):  # o artigo citado de outra lei não muda a conta
+            anterior = n
     # "Art. A"' As despesas", entre o art. 3º e o art. 5º, é o art. 4º
     for m in re.finditer(r"(?m)^(\W{0,3}Art\.?\s*)(\S{1,4})\s+(?=[A-ZÀ-Ü])", texto):
         antes = next((n for a, n in zip(reversed(achados), reversed(numeros)) if a.start() < m.start()), None)

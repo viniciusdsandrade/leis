@@ -13,26 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.619, de 06 de julho de 1992
 
-GOVÊRN O DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 5.619 , de 06 de julho de 1992
+LEI N.° 5.619 , de 06 de julho de 1992
 
-Reconhe ce de Utilidad e Pública a Congregação das Irmãs Mission árias Carmelitas da cidade de Cajazei ras, e dá ou tras providê ncias.
+Reconhece de Utilidade Pública a Congregação das Irmãs Missionárias Carmelitas da cidade de Cajazeiras, e dá ou tras providências.
 
-O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica reconhe cida de Utilidad e Pública a Congregação das Irmãs Mission árias Carmeli tas, com sede e foro na cidade de Cajazei ras.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Congregação das Irmãs Missionárias Carmelitas, com sede e foro na cidade de Cajazeiras.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicação .
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. ]Q - Revogam -se as disposiç ões em contrár io.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de julho de 1992; 1040 da Proclama ção da Repúbli ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de julho de 1992; 1048 da Proclamação da República.
 
-GOVERNADOR
+Inaldo Rocha Leitão Secretário da Justiça, Cidadania e Meio Ambiente
 
-Inaldo Rocha Leitão Secretá rio da Justiça , Cidadan ia e Meio Ambient e
+CAE/nvs PELICADO NO D. OFICIAL
 
-CAE/nvs
+DEST DATA 07/1092
 
-lmlC A.0 0 NO D. OFICIAL
+TORO O MI ANITO

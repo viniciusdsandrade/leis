@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.960, de 30 de outubro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Ce rtifico, para os de'!idos 1,i"lS, q\.:e t:;,I<:,
 
 LEI foi publicada no DOE, nest6 Data

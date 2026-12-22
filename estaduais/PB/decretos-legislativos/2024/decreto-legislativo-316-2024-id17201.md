@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 316, de 12 de novembro de 2024
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que este DOCUMENTO foi publicado no DOE, , Nesta Daftr ^ 1 5 J A â \_\_ L Â á lÈ h ( / í r \ < r x cn n o ..... n M ^
 
 Gerência Executiva de Registro de Atos c Ujtfslaç&o da Casa Civil do Governador ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA

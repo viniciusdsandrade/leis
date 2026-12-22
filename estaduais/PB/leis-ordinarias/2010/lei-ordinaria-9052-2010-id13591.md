@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.052, de 09 de março de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 C}11 Iti CO. para os devidOs fIl1~. ljut! esta
 
 LEI foi publicada no DOE, nesta Data

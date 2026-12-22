@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.263, de 27 de dezembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N' 7.263 , DE 27 DE DEZEMBRO DE 2002
 
 Denomina de Manoel Lopes da Silva, o conjunto de Casas Populares da comunidade de Pirauã no municipio de Natuba -PB.

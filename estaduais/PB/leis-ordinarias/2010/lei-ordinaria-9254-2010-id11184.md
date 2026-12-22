@@ -13,28 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.254, de 16 de novembro de 2010
 
-Certifico. para os devidos fins. que esta
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi publicada no D OE. Nosta Dala. il~L-\_Lf1:q[q (~ <": \_\_ mo, r. ~ Ç\ ~Q.c \_\_\_ \_
+Certifico, para os devidos fins, que esta
 
-Gerôncla Exocutiva do H f,.lg islro de /\t(', ;) u LoginlaçAo da Ca!Ul Civil do GO\lcrna,jor
+LEI foi publicada no DOE, Nesta Data, 171, 11 1 2010 Lera dúcia ta Gerência Executiva de Registro de Atos u Legislação da Casa Civil do Governador
 
-LEI N" 9.254 ,DE 16 DE NOVEMU RO UE 2010 AUTO RIA :PODER EXECUTIVO
+LEI N° 9.254 9.254 DE NOVEMBRO DE 2010
 
-Au to riza a Paraiba Previdência - PIIPREV " alienar bens imóveis de seu pa trimôni o. n ~l forma que menciona, c tlá outras providências.
+AUTORIA PODER EXECUTIVO DE 16
 
-o GOVEILl\IADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta c cu sanciOJICI " segu int e Lei:
+Autoriza a Paraíba Previdência - PBPREV a alienar bens imóveis de seu patrimônio. na forma que menciona, e dá outras providências.
 
-Ar!. 1° rica a Paraíba Prcvidência - PBPREV au torizada a a li c n~r. tIl cd i:tllI~ ('olll,-ato de compra c venda. ao Estado da Paraíba, 04 (quatro) lotes de terra. de nOs 4. 5. 11" 7. da quadra 33, medindo uma área lOta i de 1.440.00 m', situados no Loteamento Visão Panorâmica. Conjunto Pró-Moradia, no município de Santa Luzi a, neste Estado. p OSS UI nelo os seguintes limites e confronwções : NORTE: Num segmento de reta . medindo }1).OOm. limit ando-se com área remanescente da PAPREV: SUL; Num segmento cle reta. med indo :lO.OOm limitando-se com área remanescente cln PBPREV: LESTE: Num segJllento de rela. medindo 48,00m li mi tando-se com a Rua MW'ia de Lourdes de Araújo; OESTE: 1' 11111 segmento de reta. medindo 48,OOm limitando-se com fund os uo casas existentes.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Arl. 2u A área, a que se rerere o artigo anterior. destina-se à const rução cio sistema de esgotamento sanitário do conjnnto PR()-MORADIA. eonstnl ído p"'l n Companhia Estadual de Habitação Popular - CEHAP .
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 3" A presente alienação far-sC - {1 mediante <.lispcnsa ue lil'l l a~·;l o . cu m iundamento na w'L 17. inci so I. alínca "e" ua Lei na 8.666. de 21 de jun.ho de 1993 . com a redação dada pela Lei n° 8.883/1994.
+**Art. 1º** Fica a Paraíba Previdência - PBPREV autorizada a alienar, mediante contrato de compra e venda, ao Estado da Paraíba, 04 (quatro) lotes de terra. de n°s 4. 5. 6 e 7, da quadra 33, medindo uma área total de 1.440,00 m', , situados no Loteamento Visão Panorâmica. Conjunto Pró-Moradia, no município de Santa Luzia, neste Estado. possuindo os seguintes limites e confrontações: NORTE: Num segmento de reta, medindo 30,00m. limitando-se com área remanescente da PBPREV: SUL; Num segmento de reta, medindo 30,00m limitando-se com área remanescente da PBPREV: LESTE; Num segmento de reta. medindo 48,00m limitando-se com a Rua Maria de Lourdes de Araújo; OESTE: Num segmento de reta, medindo 48,00m limitando-se com fundos de casas existentes.
 
-Arl. 4° Os 04 (quatro) lOtes foram avaliaelos pela CEHAP. no valor (Otal ,k RS·1 2.240.00 (rloze mil. duzentos e quaren ta rcn is) .
+**Art. 2º** A área, a que se refere o artigo anterior, destina-se à construção do sistema de esgotamento sanitário do conjunto PRÓ-MORADIA, construído pela Companhia Estadual de Habitação Popular - CEHAP.
 
-Ar!. 5° Esta Lei entra em vigor n:r data de stla publicaçiio .
+**Art. 3º** A presente alienação far-sc-á mediante dispensa de licitação. com fundamento no art. 17, inciso I, alínea "e" da Lei n° 8.666, de 21 de junho de 1993. com a redação dada pela Lei n° 8.883/1994.
 
-PALAcIO DO GOVERNO DO ESTADO UA I'AHAÍBA. em João P~"oa . uo 16 . de 20 I O; 122" da Proclamação da República. de novenbro f I /
+**Art. 4º** Os 04 (quatro) lotes foram avaliados pela CHAP. no valor total de RS.12.240,00 (doze mil, duzentos e quarenta reais).
 
-JOSÉ +;\R(~::~b ~'{Á~ÁK;~ . Govcnlador'
+**Art. 5º** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. em João Pessoa. de 16 . de 2010; 122° da Proclamação da República. de novenbro
+
+JOSÉ TÄRGINO MARÁNHÃO
+
+Governador

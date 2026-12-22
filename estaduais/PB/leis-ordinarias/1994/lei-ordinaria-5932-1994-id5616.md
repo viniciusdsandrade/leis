@@ -13,38 +13,40 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.932, de 29 de abril de 1994
 
-LEI!\.º s.9 3 2 1 d (' 29 de abri l de 1994
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-CR I A O MUNICÍPI O DE CARAÜBAS E DETERMINA OUTRAS PROVIDENCIAS .
+LEI N.° 5.932 , de 29 de abril de 1994
 
-O GOVEHNADOR DO ESTADO DJ\ PAH.AlBA: f e1~·0 .:-abcr que o Porler LPgisl<ltivc.1 dcc relíl 1: eu s;111cio 11 0 n sc:gu inlc L ei :
+CRIA O MUNICÍPIO DE CARAOBAS E DETERMINA OUTRAS PROVIDENCIAS.
 
-Art. lo - Fica criado o Munic í pio de Caraúbas , desmembrado do Mun icípio de São João do Cariri , tendo por sede o po - voado de igua l nome , e levado a categoria de cidade.
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Parágrafo único** - Os limites do Município de Caraúbas são os segu i nt es :
+**Art. 1º** - Fica criado o Município de Caraúbas, desmembrado do Município de São João do Cariri, tendo por sede o povoado de igual nome, elevado à categoria de cidade.
 
-I - Ao Norte , com o Distrito de Coxixola, come- cando no cruzamento da est r ada Poço Cumprido - Várzea Nova com Rio Sucuru , daI segue à jusante deste rio a té sua foz no Rio Pa - raíba, daí por uma linha reta à ponta sudoeste da Serra das três Barras , daí. segue pela cumeada desta Serra até a sua ponta nordes te na confrontação da estrada Coxixola/Caraúbas , (PB-2 00); com o Munic i pio de São João do Cari r i , começando na estrada Coxixola / Caraúbas , PB - 200 , na confrontação da ponta no rd este de Serra das Três Barr as , daí por uma linha reta a té a nascente do Riacho Cur - ralinho , por uma outra linha reta a nascente do Riacho do Boi se - gue por este Riacho à jusante até a sua foz no Rio Paraiba ;
+**Parágrafo único** - Os limites do Município de Caraúbas são os seguintes:
 
-I I - A Leste , com o Município de Barra de São Ml\_ guel , começando na foz do Riacho do Boi , no Rio Pa r a i ba, dai por uma reta ao cruzamento do Riacho Jaques com a Rodovia Cara6bas/ Barra de são Miguel , PB-196 , daí por outra l inha reta até o pico da Serra das Umbura nas , limite i nt erestadua l com o Esta;fcf1{1 Pernambuco . ~
+I - Ao Norte, com o Distrito de Coxixola, comecando no cruzamento da estrada Poço Cumprido - Várzea Nova com Rio Sucuru, daí segue à jusante deste rio até sua foz no Rio Paraíba, daí por uma linha reta à ponta sudoeste da Serra das três Barras, dai segue pela cumeada desta Serra até a sua ponta nordes te na confrontação da estrada Coxixola/Caraúbas, (PB-200); com o Município de São João do Cariri, começando na estrada Coxixola / Caraúbas, PB-200, na confrontação da ponta nordeste de Serra das Três Barras, dai por uma linha reta até a nascente do Riacho Curralinho, por uma outra linha reta à nascente do Riacho do Boi segue por este Riacho à jusante até a sua foz no Rio Paraíba;
 
-,.
+II - A Leste, com o Município de Barra de São Mi guel, começando na foz do Riacho do Boi, no Rio Paraíba, dai por uma reta ao cruzamento do Riacho Jaques com a Rodovia Caraúbas/ Barra de São Miguel, PB-196, dai por outra linha reta até o pico da Serra das Umburanas, limite interestadual com o Estado Pernambuco.
 
-l o i" 5 º -5-....... 1º/ ':d·-· . . ,.... ·- y~~'- 9! j
+05 05 941
 
-Fl. 02
+Vile
 
-III - Ao Sul , com o Estado de Pernambuco;
+F1.02
 
-IV - A Oeste, com o Municipio do Congo, começando no Pico da Serra Barriguda, na divisa com o Estado de Pernambuco, dai por urna linha reta ao centro da Lagoa do Pau de Ferro , daí por uma linha reta até a nascente do Riacho Cur imatã , por outra linha reta à nascente do Riacho da Areia , segue à jusante por este riacho até sua foz no Riacho das Salinas, dai por uma linh a reta até a ponta n ordeste da Serra da Cachoeira , por outra linha reta ao Baldo do Açude da T apera , daí desce pelo d e- saguadouro deste açude até sua foz no Riacho da Cachoeira, daí segue à jusante por este riacho até o cruzame nto da estrada Poço Comprido - Várzea Nova, segue por esta estrada até o cruzamento com o Rio Sucuru , ponto de partid a .
+III - Ao Sul, com o Estado de Pernambuco;
 
-**Art. 20** - O Município de Caraúbas fica integrado a Comarca de são João do Cariri.
+IV - A Oeste, com o Município do Congo, começando no Pico da Serra Barriguda, na divisa com o Estado de Pernambuco, daí por uma linha reta ao centro da Lagoa do Pau de Ferro, daí por uma linha reta até a nascente do Riacho Curimatã, por outra linha reta à nascente do Riacho da Areia, segue à jusante por este riacho até sua foz no Riacho das Salinas, daí por uma linha reta até a ponta nordeste da Serra da Cachoeira, por outra linha reta ao Baldo do Açude da Tapera, dai desce pelo desaguadouro deste açude até sua foz no Riacho da Cachoeira, dai segue à jusante por este riacho até o cruzamento da estrada Poço Comprido - Várzea Nova, segue por esta estrada até o cruzamento com o Rio Sucuru, ponto de partida.
 
-Art. Jo - A instalação do Mun icípio dar-se-á em lO de janeiro , com a posse do Prefeito, Vice - Prefeito e Verea - dores , eleitos em pleito direto e simu l tâneo com os demais municí - pios do Pais.
+**Art. 2º** - O Município de Caraúbas fica integrado à Comarca de São João do Cariri.
 
-Art . 40 - Esta Lei entra em vigor na data de sua publicação .
+**Art. 3º** - A instalação do Município dar-se-á em 1º de janeiro , com a posse do Prefeito, Vice-Prefeito e Vereadores, eleitos em pleito direto e simultâneo com os demais municípios do País.
 
-Art . so - Revogam-se as disposições em contrário.
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação.
 
-PALÂCIO DO GOVERNO DO ESTADO DA PARAÍBA , em João Pessoa, 29 de abril de 1 994 ; 1060 da Proclamação da República .
+**Art. 5º** - Revogam-se as disposições em contrário.
 
-e:-~ C!CERO DE
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 29 de abril de 1994; 106º da Proclamação da República.
+
+lie CICERO DE LUCENA FILHO GOVERNADOR

@@ -13,38 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.356, de 16 de janeiro de 1991
 
-GOVÊRN O DA PARAISA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.356 , de 16 de janeiro de 19 91
+LEI N.° 5.356 , de 16 de janeiro de 1991
 
-Dispõe sobre a remuner ação do Grupo Ocupaci onal Ciência , Pesquisa e Tecnolo gia - CIPES - 1100, e adota pro vidência s correla tas.
+Dispõe sobre a remuneração do Grupo Ocupacional Ciência, Pesquisa e Tecnologia - CIPES - 1100, e adota pro vidências correlatas.
 
-O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lO - Os níveis iniciais de vencime nto das Categor ias Funcion ais do Grupo Ocupaci onal Ciência , Pesquisa e Tecnolo gia - CIPES - 1100, do Plano de Classificação de Cargos e Funções do Serviço Civil da Adminis tra - cão Direta do Poder Executiv o, passam a ter, a partir de lO de setembro de 1990, os valores constan tes do Anexo único a esta Lei.
+**Art. 1º** - Os níveis iniciais de vencimento das Categorias Funcionais do Grupo Ocupacional Ciência, Pesquisa e Tecnologia - CIPES - 1100, do Plano de Classificação de Cargos e Funções do Serviço Civil da Administra - ção Direta do Poder Executivo, passam a ter, a partir de 1º de setembro de 1990, os valores constantes do Anexo Único a esta Lei.
 
-**Art. 20** - Os níveis de vencime nto estabele cidos no Artigo lO, desta Lei, serão corrigid os, a partir de lO de outubro de 1990, de acordo com os Artigos 43 a 45 do Ato das Disposiç ões Constitu cionais Transit órias da Constitu ição do Estado.
+**Art. 2º** - Os níveis de vencimento estabelecidos no Artigo 1e, desta Lei, serão corrigidos, a partir de 1º de outubro de 1990, de acordo com os Artigos 43 a 45 do Ato das Disposições Constitucionais Transitórias da Constituição do Estado.
 
-**Art. 30** - Os critério s de reajusta mento determin ados pelo Artigo anterio r vigorarã o até o mês de abril de 1991, não se aplicand o, nesse interreg no, aos integran tes do Grupo Ocupaci onal Ciência , Pesquisa e Tecnolo - gia - CIPES - 1100, a Sistemá tica de correção salaria l instituí da pelos Artigos 90 a 13 da Lei no 5.189,.d e 07 de novembro de 1989.
+**Art. 3º** - Os critérios de reajustamento determinados pelo Artigo anterior vigorarão até o mês de abril de 1991, não se aplicando, nesse interregno, aos integrantes do Grupo Ocupacional Ciência, Pesquisa e Tecnologia - CIPES - 1100, a Sistemática de correção salarial instituída pelos Artigos 9º a 13 da Lei nº 5.189, de 07 de novembro de 1989.
 
-**Art. 40** - Esta Lei entra em vigor na data de sua publica - cão.
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação.
 
-D. OFICIAL FCDUCADO "NO0 :\ Te \ I)~-~r~ ...;-.. \
+PUBLICADO NO D. OFICIAL
 
-pI 1 19\_ ~I ia\_\_ // 1
+DESTA DATA Em 11: 01 119.91 GABINETE CIV.L DO GOT
 
-Art. SQ - Revogam -se as disposiç ões em contrár io.
+wwwww
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 16 de janeiro de 1991; 1039 da Proclama ção da Repúbli ca.
+**Art. 5º** - Revogam-se as disposições em contrário.
 
-c:~/Ú9 TARC!SIO DE MIRANDA BURITY GOVERNADOR
+PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 16 de janeiro de 1991; 103º da Proclamação da República.
 
-Jovani Paulo Neto Secretá rio da Adminis tração
+TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
-ANEXO ÚNICO À LEI Nª SERVIÇO CIVI L DA ADMINIS'l'HAÇÃO DIHETA DO PODEH EXEC U'l'l VO CHUPO OCUPACIONAL: Cif:N CIA, PESQ UISA E 'l'ECNOLOG IA CÓDIGO: CIPE S - 1100
+Jovani Paulo Neto Secretário da Administração
 
-CÓDIGO CLASSES NÍVE L INIC IAL DE VEl'ICIMEN'l'O (Cr$ )
+ANEXO ÚNICO À LEI NE 5.356/91 SERVIÇO CIVIL DA ADMINISTRAÇÃO DIRETA DO PODER EXECUTIVO GRUPO OCUPACIONAL: CIÊNCIA, PESQUISA E TECNOLOCIA CÓDIGO: CIPES - 1100
 
-CIPE S-110 1 A 25.7 39,5 0 CIPE S-110 2 D 32.1 74,3 8 CIPE S-110 3 c 40.2 17,9 '/ CIPE S-110 4 D 50.27 2,4G E G2.8 40,5G
-
-~
+| CÓDIGO | CLASSES | NÍVEL INICIAL DE VENCIMENTO (Cr$) |
+|---|---|---|
+| CIPES-1101 | A | 25.739,50 |
+| CIPES-1102 | B | 32.174,38 |
+| CIPES-1103 |  | 40.217,97 |
+| CIPES-1104 | D | 50.272,40 |
+|  |  | 62.840,56 |

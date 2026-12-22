@@ -13,34 +13,52 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.998, de 29 de maio de 2013
 
-CertiÍico, pa rz os devidos fins, que esta . E i fGi pllh!ic<ld ~ no D O E,
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-\* N'dê?,;L~?\_-ff.L~2r ., \_.,.\_\_lL2Ql.0..\_\_.\_.\_,....~cQ,..;>....Q\ Gei'[:r: r.iGi :'-: xêclni ·.''::l (~;,;. t\. ?~i!sí.IO ~"1t} Atos E' Leg:s!ação da Ca5a Ci'i;; do Gov ernador ESTA DO DA PAR AÍBA ASS EMB LEIA LEG ISLA TIVA Casa de Epitácio Pessoa
+Certifico, para os devidos fins, que esta
 
-LEI N" 9.998, DE 29 DE MAI O DE 2013. AUT ORIA : DEPU TAD O JUTA Y MENESES
+LEi foi publicada no DO E Nesta Data, 30 05,2013 Lera ducia 5a Gerencia Executiva de Registro de Atos e Legislação da Casa Civil do Governador
 
-Cria o Prog rama Esta dual de Incen tivo à Pisci cultu ra e Agro indú stria , nos Mun icípi os com açud es e rios, no âmbi to do Esta do da Para íba e dá outra s prov idênc ias.
+ESTADO DA PARAÍBA
 
-O PRES IDEN TE DA ASSEMBLEIA LEG ISLA TIVA DO ESTA DO DA PAR AÍBA Faz saber que a Asse mble ia Legis lativa decreta, e eu, em razão da sançã o tácita , nos termo s do § IOdo ArL 196 da Reso lução n° 1.578 /2012 (Reg imen to Interno) c/c o § 7° do art. 65, da Cons tituiç ão Estad ual, Prom ulgo a segui nte Lei:
+ASSEMBLEIA LEGISLATIVA
 
-**Art. 10** Fica criado o Progr ama Estad ual de Incen tivo à Práti ca da Pisci cultu ra e Agro indús tria, nos Muni cípio s com açude s e nos, no âmbi to do Estad o da Paraí ba.
+Casa de Epitácio Pessoa
 
-Ali:. 2 0 O progran1a terá como objetivo:
+LEI N° 9.998, DE 29 DE MAIO DE 2013.
 
-I - povo ar os açudes paraibanos de peIxe s, espec ialme nte espéc ies comerCIaiS; 11 - incentivar, através da assistência técni ca e financeira, produ tores rurais à práti ca da piscicultura; 111 - desen volve r cooperativas para a corre ta mani pulaç ão, refrigeração, come rciali zação e exportação do pesca do.
+AUTORIA: DEPUTADO JUTAY MENESES
 
-IV - desen volve r a agroindústria ligada à ativid ade pesqu eira, com apoio à produ ção de enlatados e demais deriv ados do peixe , como tamb ém à produ ção de farin ha do pescado, entre outros produ tos;
+Cria o Programa Estadual de Incentivo à Piscicultura e Agroindústria, nos Municípios com açudes e rios, no âmbito do Estado da Paraíba e dá outras providências.
 
-V - desen volve r métodos de criad ouros de peixe s, junto aos produ tores rurais situa dos as margens dos açudes e rios;
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAÍBA
 
-VI - contr ibuir para \_d~&. ,er 1Volvimento da rizipi scicu ltura no Estad o. ~
+Faz saber que a Assembleia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 1º do Art. 196 da Resolução n° 1.578/2012 (Regimento Interno) c/c o § 7° do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
+
+**Art. 1°** Fica criado o Programa Estadual de Incentivo à Prática da Piscicultura e Agroindústria, nos Municípios com açudes e rios, no âmbito do Estado da Paraíba.
+
+**Art. 2°** O programa terá como objetivo:
+
+I - povoar os açudes paraibanos de peixes, especialmente espécies comerciais;
+
+II - incentivar, através da assistência técnica e financeira, produtores rurais à prática da piscicultura;
+
+III - desenvolver cooperativas para a correta manipulação, refrigeração, comercialização e exportação do pescado.
+
+IV - desenvolver a agroindústria ligada à atividade pesqueira, com apoio à produção de enlatados e demais derivados do peixe, como também à produção de farinha do pescado, entre outros produtos;
+
+V - desenvolver métodos de criadouros de peixes, junto aos produtores rurais situados as margens dos açudes e rios;
+
+VI - contribuir para desenvolvimento da rizipiscicultura no Estado.
 
 **Art. 3°** As despesas, decorrentes da aplicação desta Lei, correrão a conta das dotações orçamentárias próprias da Secretaria de Estado do Desenvolvimento da Agropecuária e da Pesca, suplementadas se necessário.
 
-**Art. 4°** O Poder Executivo regulamentará esta Lei no prazo de 60 (sessenta) dias contados da data de sua publicação.
+**Art. 4º** O Poder Executivo regulamentará esta Lei no prazo de 60 (sessenta) dias contados da data de sua publicação.
 
 **Parágrafo único.** Quando da regulamentação, o Executivo definirá, se entender útil à aplicação desta Lei, convênios que serão estabelecidos com institutos de pesquisa agropecuária, objetivando a obtenção de conhecimentos específicos para as finalidades do projeto.
 
-**Art. 5°** Esta Lei entra em vigor na data de sua publicação.
+**Art. 5º** Esta Lei entra em vigor na data de sua publicação.
 
-Paço da Assembleia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pessoa 9 de maio de 2013.
+Paço da Assembleia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pessoa, 29 de maio de 2013.
+
+Presidente

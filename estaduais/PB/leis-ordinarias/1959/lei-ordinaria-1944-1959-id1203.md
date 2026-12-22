@@ -13,15 +13,17 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.944, de 13 de janeiro de 1959
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOvl':RNO DA PARAIBA
 
 Janeiro de 19 59.
 
-Cr io o 1,[uniclpio e ComnrCll 2c Pedra Lovradn, e da outro s providen eias.
+Crio o 1,[uniclpio e ComnrCll 2c Pedra Lovradn, e da outro s providen eias.
 
 o Governador do Estado d .. Parefba:
 
-Faço sube r que o Poder Legislativo decreto c cu sanc iono o
+Faço suber que o Poder Legislativo decreto c cu sanciono o
 
 seguinte LEI:
 
@@ -31,7 +33,7 @@ vro.dn, tendo por s~dc u ntua l vila do me s mo nome, elevado ~ cnteGoria de
 
 cidade.
 
-Art. 2!:! \_ O ~\funicIpio de Ped ro Lovrodn fico constituído do ti
+Art. 2!:! \_ O ~\funicIpio de Pedro Lovrodn fico constituído do ti
 
 tual distrito do meSmo nome Com os atuais limites fixados no. Divisão Admi-
 
@@ -39,13 +41,13 @@ Jlistrativu e Judici~ri8 do Estudo .
 
 Art. 3~ - Enquanto não se verificarem llS eleições pare PTC -
 
-feito, Vice-Prefeit o e Vereadores, o Poder Execut ivo serú exercido por um - ~ Prefeito de livre nomcnçuo do Governador do üstndo , das ntrl- , o qun l, alem
+feito, Vice-Prefeito e Vereadores, o Poder Executivo serú exercido por um - ~ Prefeito de livre nomcnçuo do Governador do üstndo , das ntrl- , o qunl, alem
 
-buiçõC8 definidas em lei, po<lcrn eJoborar orç[uncntos c expedir decre tos-
+buiçõC8 definidas em lei, po<lcrn eJoborar orç[uncntos c expedir decretos-
 
-leis "nd-referendum" dn futuro cnrnara t,h.m ici pa l.
+leis "nd-referendum" dn futuro cnrnara t,h.micipal.
 
-Art. 4!! - As e leições para Prefeito, Vice-Prcfcito e Vcreud~
+Art. 4!! - As eleições para Prefeito, Vice-Prcfcito e Vcreud~
 
 res rculizar-sc-ão em data desienndn pelo Tribunal ncgionol f.lcitoral, de
 
@@ -55,7 +57,7 @@ Parúgrafo ~nico - Ser~ de sete (7) o n~ero de Vereadores do Município oro. cri
 
 **Art. 5.** - ... ( VETADO ).
 
-PUBLICADO NO D.o.1 IJI:.'STA DATA EII....M /\_.).... \_/ 19 .';)~L \_ \_ o . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .. .. . . . . .
+PUBLICADO NO D.o.1 IJI:.'STA DATA EII....M /\_.).... \_/ 19 .';)~L \_ \_ o ........ . .............................. ..
 
 - 2 -
 
@@ -63,25 +65,25 @@ Art . 62 \_ VETADO ).
 
 Art . 72 \_ VET.\DO ).
 
-Art . 82 - Ficu criado iGualmente lUn Comissurludo de Po l i
+Art . 82 - Ficu criado iGualmente lUn Comissurludo de Pol i
 
-eia c om 08 r espect i vos sup l entes , no f orrn.n dn les i slnção vice n te .
+eia com 08 respecti vos supl entes , no forrn.n dn les i slnção vicente .
 
-Art . 9 2 - VETADO) •
+**Art. 92** - VETADO) •
 
 '" ( VETADO ) .
 
-Art . 11 - raru ocorrer ~8 despeso s com n cxe ouçoo da p r~
+Art . 11 - raru ocorrer ~8 despesos com n cxeouçoo da pr~
 
-s ente Lei, fico o Poder Exe cutivo autorizado C1 nhrir um cr~dito c s pcci,
+s ente Lei, fico o Poder Executivo autorizado C1 nhrir um cr~dito cspcci,
 
-8 1 a t é u i mpor t unc i o de Cr$ 1 00 . 000,00 (cem mi l cruzeiros) .
+8 1 at é u i mport unci o de Cr$ 100. 000,00 (cem mil cruzeiros) .
 
-**Art. 12** A presente Lei cntro r~ em v i cor nfi <loto. de S llLl
+**Art. 12** A presente Lei cntror~ em v i cor nfi <loto. de S llLl
 
-publ i cnç~o , revogado s 09 di S l)osiç~cs em contr~rio .
+publ icnç~o , revogados 09 diSl)osiç~cs em contr~rio .
 
-Pnl~cio do Covê r no do Estado do Paraíba , em João Pe ssoa ,
+Pnl~cio do Covêrno do Estado do Paraíba, em João Pessoa,
 
 oe
 
@@ -91,14 +93,14 @@ li : t: ", I. ----- J.
 
 ::0 aoo .:1: . ~, I• . , Lael ' C
 
-do P'!.'O jcto (' ~ 1"..-.1 n ct in ~ t ~. "ni o (:1'), ' ) rc:,'
+do P'!.'O jcto ('~ 1"..-.1 nct in~ t ~. "ni o (:1'),') rc:,'
 
 -..;), : !t: r , V ~'G :1-,)
 
 'onv t"- o-L! '.. . n e 1"'o ~ ;n , 'o . :~' I t:,do
 
-, f"l'·ntr. ~.J :' = l"'V ' ' i'~ t.'\ ril)' ~ u..:'.
+, f"l'·ntr. ~.J:'=l"'V' 'i'~ t.'\ ril)' ~ u..:'.
 
-, l"' l l! . , t :", I··,: ~O 1 1 < : ~1!~ O :' ,
+, l"' l l!. , t:", I··,: ~O 1 1< : ~1!~O:' ,
 
-Pedro ',\or,-no C ~) r\( : J..n
+Pedro ',\or,-no C~)r\( : J..n

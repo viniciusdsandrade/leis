@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.050, de 09 de fevereiro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N°. 9.050 DE 09 DE FEVEREIRO DE 2010 AUTORIA: DEPUTADO MANOEL LUDGERIO
 
 Institui o dia 27 de abril como o Dia da Secretária do Lar.

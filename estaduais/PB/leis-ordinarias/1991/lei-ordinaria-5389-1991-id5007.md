@@ -13,30 +13,37 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.389, de 08 de fevereiro de 1991
 
-·itr ~ ~: GOVÊRNO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.0 5. 389 , de 08 de fevereiro de 19 91
+GOVÊRNO DA PARAÍBA
 
-Acresce Parágrafo único ao artigo 20 da Lei no 5.282, de 09 de julho de 1990, e determina outras providênc ias.
+| LEI N.° 5.389 | , de 08 de | fevereiro | de 1991 |
+|---|---|---|---|
+|  |  | Acresce Parágrafo Único ao artigo 2º |  |
+|  |  | da Lei ne 5.282, de 09 de julho de | 1990, |
 
-O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativ o decreta e eu sanciono a seguinte Lei:
+e determina outras providências.
 
-**Art. 10** - O artigo 20 da Lei no 5.282, de 09 de julho de 1990, publicada no Diário Oficial do Estado de 17.07.199 0, passa a ter parágrafo único, com a seguinte redação:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Parágrafo único** - A partir de janeiro de 1991, os servidores de que trata este artigo poderão requerer ascensão funcional para a classe a que tiverem direito por seu currículo .
+**Art. 1º** - O artigo 2º da Lei no 5.282, de 09 de julho de 1990, publicada no Diário Oficial do Estado de 17.07.1990, passa a ter parágrafo único, com a seguinte redação:
 
-**Art. 20** - Os servidore s ativos e inativos ocupantes da categoria funcional que compõe o Grupo Ocupacion al: Atividade de Consultor ia Superior, Código ACS-1.500 , passarão a integrar, auto- maticamen te, o Grupo Ocupacion al Ciência, Pesquisa e Tecnologi a, código CIPES-1.1 00, nas respectiv as classes.
+Parágrafo Único - A partir de janeiro de 1991, os servidores de que trata este artigo poderão requerer ascensão funcional para a classe a que tiverem direito por seu currículo.
 
-**Art. 30** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Os servidores ativos e inativos ocupantes da categoria funcional que compõe o Grupo Ocupacional: Atividade de Consultoria Superior, Código ACS-1.500, passarão a integrar, automaticamente, o Grupo Ocupacional Ciência, Pesquisa e Tecnologia, código CIPES-1.100, nas respectivas classes.
 
-**Art. 42** - Revogam-s e as disposiçõ es em contrário .
+**Art. 3º** - Esta Lei entra em vigor na data de sua publicação.
 
-/nvs
+**Art. 4º** - Revogam-se as disposições em contrário.
 
--- -·- -- -- ... ··-- ~--- NO D. OF IC IA L 'K fll. J< ; 11 ){) '>ES'L'. DATA ,\_\_o e; {) ef -\_ j 1'1 I CWA.llNET~. ·. v'lL DO GOVER.N~
+/nvs MALICIDO NO D. OFICIAL
 
--2- PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pess oa, 08 de feve reiro de 1991 ; 103Q da Procl amaç ão da Repú blica.
+DESTA DATA 1a 09 07/101 CARINETE : IVIL DO GOVERNADOR
 
-r ( TARC ISIO DE MIRANDA BURITY GOVERNADOR
+-2-
 
-Jova ni Paulo Neto SECRETÃRIO DA ADMINISTRAÇÃO
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 08 de fevereiro de 1991; 103º da Proclamação da República.
+
+TARCÍSIO DE MIRANDA BURITY GOVERNADOR
+
+Jovani Paulo Neto SECRETÁRIO DA ADMINISTRAÇÃO

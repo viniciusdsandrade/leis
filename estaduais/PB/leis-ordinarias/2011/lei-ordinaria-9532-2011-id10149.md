@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.532, de 30 de novembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certilicô, pàre os devidos fins, que esta
 
 LEI foi publicada no DO .aL.t...JJI..... tM( Neste Data, (,. JM ---~ /JS)JO\.:.\_~ ~...s.<\,\_,\_...." Gerência Execuilv,J de Hegi~l\;0 de Aio',;;) Legislação da Casa Civil do Govürnaóor

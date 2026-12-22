@@ -13,24 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.944, de 22 de junho de 1994
 
-- GOVERNO DA PARAÍBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5. 944 , de 22 de junho de 19 94
+LEI N.° 5.944 , de 22 de junho de 1994
 
-Denomina de ANTCNIO Rl\MALHO LEITE, o Hospital Regional do IlUl- nicípio de Coremas-PB.
+Denomina de ANTONIO RAMALHO LEITE, O Hospital Regional do município de Coremas-PB.
 
-O GOVERNADO R DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei;
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica denominado de ANIDNIO RAMl\IRO LEITE o Hospital
+**Art. 1º** - Fica denominado de ANTONIO RAMALHO LEITE O Hospital Regional do município de Coremas-PB.
 
-legiona! do IlUlnicípio de Coremas-PB.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-**Art. 39** - Revogam-se as disposicões em contrário.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João. Pessoa 22 de junho de 1994; 1068 da Proclamação da República.
 
-PALÃCIO DO OOl1ERNO DO ESI'AOO DA PARA1BA, em João Pessoa 22 de junho de 1994; 1069 da Pr=larnacão da República •
+CIE DE LUCERNA FALO
 
-OOVERNAOOR
+GOVERNADOR MALICADO NO D. OFICIAL
 
-~.
+DESTA DATA 123. 06/194 MINETE CIVIL DO GOVERNADO
+
+veresa.

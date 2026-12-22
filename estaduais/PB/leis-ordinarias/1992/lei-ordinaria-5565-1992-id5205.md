@@ -13,48 +13,50 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.565, de 08 de abril de 1992
 
-GOVÊ RNO DA PARAIBA
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N.º 5.565 , , de 08 de abril de 19 92
+GOVÊRNO DA PARAIBA
 
-Reaju sta vencim entos, salári os, provento s e pensõ es dos servid ores públicos civis e milita res do Poder Execu tivo e dá outras provid ências .
+LEI N.º 5.565, , de 08 de abril de 19 92
 
-O GOVE RNAD OR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+Reajusta vencimentos, salários, proventos e pensões dos servidores públicos civis e militares do Poder Executivo e dá outras providências.
 
-Art. 10- Os níveis de vencim entos, referê ncias , salá tivo , rios e soldos dos servid ores civis e milita res, do Poder Execu índice s. ativos e inativ os, são reajus tados de acordo com os seguin tes
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+
+Art. 10- Os níveis de vencimentos, referências, salá tivo , rios e soldos dos servidores civis e militares, do Poder Execu índices. ativos e inativ os, são reajus tados de acordo com os seguin tes
 
 CÕDIGO ÍNDICE GRUPO OCUPACIONAL
 
-MAG-400 110% Magis tério SSA-12 00 110% Serviç os de Saúde ANS-9 00 90% Ativid ades de Nível Super ior Ativid ades Interm ediári as ATI-13 00 90% Divulg ação e Promo ção DPS-1 600 90%
+MAG-400 110% Magistério SSA-1200 110% Serviços de Saúde ANS-900 90% Atividades de Nível Superior Ativid ades Interm ediári as ATI-13 00 90% Divulg ação e Promo ção DPS-1 600 90%
 
-Quadro Perma nente e Suplem entar QPE-QSE 90% Políc ia Milit ar 110% GPC-6 00 110% Políc ia Civil Apoio Judic iário GAJ-1 700 110%
+Quadro Perma nente e Suplem entar QPE-QSE 90% Políc ia Milit ar 110% GPC-600 110% Polícia Civil Apoio Judic iário GAJ-1 700 110%
 
-Serviç os de Inform ática SEI-20 00 110% CIPES -1100 90% Ciênc ia, Pesqu isa e Tecno logia STC-19 00 90% Outro s Serviç os Técni co-Ci entífi cos Tribu tação, Arreca dação e Fisca lizaçã o TAF-5 00 60%
+Serviç os de Inform ática SEI-20 00 110% CIPES-1100 90% Ciência, Pesquisa e Tecnologia STC-1900 90% Outros Serviços Técnico-Científicos Tribu tação, Arreca dação e Fisca lizaçã o TAF-5 00 60%
 
 Fl.02
 
-SAJ-1 401 80% Servi ços de Asist ência Judic iária SAJ-1 402 90% Servi ços de Asist ência Judic iária SEJ-3 00 80% Servi ços Juríd icos ACI-1 800 90% Audi toria e Contr ole Inter no
+SAJ-1401 80% Serviços de Asistência Judiciária SAJ-1402 90% Serviços de Asistência Judiciária SEJ-300 80% Serviços Jurídicos ACI-1800 90% Auditoria e Controle Interno
 
-Parág rafo Prime iro - Os servi dores integ rante s regid os pela do Quadr o Espe cial (Lei Comp lemen tar NQ 25/81 ) e os nome nclatu ra C.L.T ., cujos cargo s e funçõ es guard em ident idade s de e, serão rea- e corre lação de ativid ades com os do Quadr o Perm anent . justa dos de acord o com os índic es conce didos a estes
+Parágrafo Primeiro - Os servidores integrantes regidos pela do Quadro Especial (Lei Complementar NQ 25/81) e os nomenclatura C.L.T., cujos cargos e funções guardem identidades de e, serão reae correlação de atividades com os do Quadro Permanent . justados de acordo com os índices concedidos a estes
 
-Parág rafo segun do - Os servi dores do Quadr o Es- drado s na si- pecia l e os regid os pela C.L.T ., que não esteja m enqua mento s rea- tuaçã o prev ista no parág rafo anter ior, terão seus venci justa dos em 90%. Parág rafo Terce iro - Os índic es estab eleci dos ntado s no nesta Lei serão divid idos em 03 parce las,se ndo 50% impla entes não mês de março , 25% em abril e 25% no mês de maio, incid , soldo ou cumu lativa mente sobre o venci mento , salár io, refer ência prove nto, do mês de janei ro de 1992. Parág rafo Quart o - A parce la refer ente ao mês de despe sa de maio sera antec ipada para abril , desde que o total estab eleci do. com a folha de pesso al não ultra passe o limit e legal Parág rafo Quint o - Aplic ado o reaju ste, se o io mínim o venci mento ou soldo do servi dor ficar infer ior ao salár dido um abono nacio nal vigen te no mês de janei ro de 1992, será conce prov isório comp lemen tar.
+Parágrafo segundo - Os servidores do Quadro Esdrados na sipecial e os regidos pela C.L.T., que não estejam enqua mentos reatuação prevista no parágrafo anterior, terão seus venci justados em 90%. Parágrafo Terceiro - Os índices estabelecidos ntados no nesta Lei serão divididos em 03 parcelas,sendo 50% impla entes não mês de março, 25% em abril e 25% no mês de maio, incid , soldo ou cumulativamente sobre o vencimento, salário, referência provento, do mês de janeiro de 1992. Parágrafo Quarto - A parcela referente ao mês de despesa de maio sera antecipada para abril, desde que o total estabelecido. com a folha de pessoal não ultrapasse o limite legal Parágrafo Quinto - Aplicado o reajuste, se o io mínimo vencimento ou soldo do servidor ficar inferior ao salár dido um abono nacional vigente no mês de janeiro de 1992, será conce provisório complementar.
 
-Art. 2Q - Resp eitad os os crité rios de ident ida- , os prove ntos de de categ oria ou a equiv alênc ia de funçõ es, ou ambos s e condi ções da inati vidad e são reaju stado s nos mesmo s perce ntuai confe ridos aos servi dores em ativi dade .
+Art. 2Q - Respeitados os critérios de identida- , os proventos de de categoria ou a equivalência de funções, ou ambos s e condições da inatividade são reajustados nos mesmos percentuai conferidos aos servidores em atividade.
 
-Art. 3Q - Os valor es das pensõ es pagas à conta são reaju s- do Tesou ro do Estad o e de cada cota do auxíl io famí lia, condi ções esta- tados em 100% (cem por cento ) e nos mesmo s prazo s e belec idos no art. lQ, desta Lei.
+Art. 3Q - Os valores das pensões pagas à conta são reajusdo Tesouro do Estado e de cada cota do auxílio família, condições estatados em 100% (cem por cento) e nos mesmos prazos e belecidos no art. lQ, desta Lei.
 
-Art. 4Q - Os prest adore s de servi ço em regim e es guard em iden "Pro- tempe re" ou emerg encia dos, cujos cargo s e funçõ os do quadr o tidad e de nome nclatu ra ou corre lação de ativid ades com do art.lQ d perm anent e, terão seus salár ios reaju stado s na forma Lei.
+Art. 4Q - Os prestadores de serviço em regime es guardem iden "Pro-tempere" ou emergenciados, cujos cargos e funçõ os do quadro tidade de nomenclatura ou correlação de atividades com do art.lQ d permanente, terão seus salários reajustados na forma Lei.
 
-Fl.0 3
+Fl.03
 
-Art. SQ - O Pode r Exec utivo nego ciará com as enti dade s repr esen tativ as dos serv idor es de Órgã os de regim e especi al, auta rqui as, fund açõe s e emp resas púb lica s, o reaj uste dos seus venc imen tos.
+Art. SQ - O Poder Executivo negociará com as entidades representativas dos servidores de Órgãos de regime especial, autarquias, fundações e empresas púb licas, o reajuste dos seus vencimentos.
 
-**Art. 60** - Para todo s os efei tos dest a Lei, será obse rvad o o disp osto no pará graf o lo, do art. 30, da Lei Compleme~ tar no 11, de 11 de setem bro de 1991 .
+**Art. 60** - Para todos os efeitos desta Lei, será observado o disposto no parágrafo lo, do art. 30, da Lei Compleme~ tar no 11, de 11 de setembro de 1991.
 
-**Art. 70** - Ficam revo gada s a Lei nQ 5.49 1, de 13 de nove mbro de 1991 , e dem ais disp osiç ões em con trár io.
+**Art. 70** - Ficam revogadas a Lei nQ 5.491, de 13 de novembro de 1991, e demais disposições em contrário.
 
-Art. ao - Esta Lei entr a em vigo r na data de sua publ icaç ão, retro agin do seus efei tos pecu niár ios ao dia lO de marc o de 1992 .
+Art. ao - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos pecu niários ao dia lO de marco de 1992.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pess oa, 08 de abri l de 1992 ; 1040 da Proc lama ção da Rep úbli ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 08 de abril de 1992; 1040 da Proclamação da Rep ública.
 
-CAE /vls
+CAE/vls

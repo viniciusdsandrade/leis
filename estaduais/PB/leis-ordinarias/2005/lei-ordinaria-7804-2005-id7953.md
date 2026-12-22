@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.804, de 16 de setembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Gt'rtifico. para os devidos fins, que es'a Llil foi p1.1blicada no U)"JE, nesta Data ~ } ..,wia.; .: 1 .e ôL-?. er}'P\ ... Ge:rê"ncia Executiva de Registro de Atos o l.i<>111slação d!l Casa Civil do Governador
 
 ESTADO DA PARAÍBA

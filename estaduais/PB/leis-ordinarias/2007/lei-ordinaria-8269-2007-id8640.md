@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.269, de 06 de julho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 :: ~ ".'~.:, tl8ra os devidos fIns, .,.EI foi publicada no DOE, nesta Data .OI I 0;t0t 7cUíiV;;; .. , erência E Registro de Atos r, ." .. '- " »CasaCivildoGovemadol
 
 ESTADO DA PARAÍBA

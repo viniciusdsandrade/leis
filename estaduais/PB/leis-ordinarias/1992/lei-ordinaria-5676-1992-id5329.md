@@ -13,66 +13,80 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.676, de 03 de dezembro de 1992
 
-GOVÊRNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.676 , de 03 de dezembro de 1992
+LEI N.° 5.676 , de 03 de dezembro de 1992
 
 Altera e Revoga Dispositivos do Código de Organização Judiciária.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - O art. 4Q e seus §§ lQ, 4Q e 5Q; as alíneas ~e~' do art. 95; e as alíneas g, h e ! 1 do art. 187, do Código de Organização Judiciária, passam a viger com a seguinte redação:
+**Art. 1º** - O art. 49 e seus S$ 19, 49 e 59; as alineas b e g, do art. 95; e as alíneas g, h e i, do art. 187, do Código Organização Judiciária, passam a viger com a seguinte redação:
 
-I - Art. 4Q - O território do estado, para os efeitos da administração da Justiça Comum, divide-se em distritos,municípios, comarcas e comarcas integradas.
+I- Art. 48 - O território do estado, para os efeitos da administração da Justiça Comum, divide-se em distritos, municípios, comarcas e comarcas integradas.
 
-§ lQ - Cada Comarca, que será constituída de um (1) ou mais municípios e respectivos distritos, terá a denominação do município onde estiver a sua sede.
+**§ 18** - Cada Comarca, que será constituída de um (1) Ou mais municípios e respectivos distritos, terá a denominação do município onde estiver a sua sede.
 
-§ 2Q - •••••••••••••••••••••••••••••••••••••••••••••••
+$ 20- ....
 
-§ 3Q - •••••••••••••••••••••••••••••••••••••••••••••••
+530 - ......
 
-§ 4Q - O Tribunal de Justiça, para os efeitos de comunicação de atos processuais e da realização de diligências e atos pr~ batórios, poderá reunir duas (2) ou mais Comarcas para que constituam Comarcas Integradas, desde que sejam próximas e de fácil comunicação entre as sedes, disciplinada a matéria pelo Conselho da M~g'stratura, através de ato normativo.
+§ 49- 0 Tribunal de Justiça, para os efeitos de comunicação de atos processuais e da realização de diligências e atos pro batórios, poderá reunir duas (2) ou mais Comarcas para que constituam Comarcas Integradas, desde que sejam próximas e de fácil comunicação entre as sedes, disciplinada a matéria pelo Conselho da Magistratura, através de ato normativo.
 
-CAE/nvs
+CAE/nvs MALICADO NO D. OFICIAL
 
-P'VaUCll.DO NO D. OFIC IAL ..\_li~~~~~·i·.\_:/ ~g\_
+2181345 \_! 1992 GANETE CHIO COM NADON
 
-Cl.UINETE cr V
+-2-
 
--2- § so - Disp ensa -se, entre Coma rcas Integ ra- das, a expe dição de carta s prec atóri as para cump rimen to de atos pro cess uais ou de reali zaçã o de atos prob atóri os, pode ndo os Ofic iais de Just iça das mesm as exer cer suas funçõ es e cump rir os mand ados em toda a área sob sua juris diçã o.
+$ 5º - Dispensa-se, entre Comarcas Integra-
 
-II - Art . 9 5 - ....•..........................
+das, a expedição de cartas precatórias para cumprimento de atos pro cessuais ou de realização de atos probatórios, podendo os Oficiais de Justiça das mesmas exercer suas funções e cumprir os mandados em toda a área sob sua jurisdição.
 
-a) . • • • • . • • • • . • • . • • • • • • • .. • . • • . • . • • . • • . • •
+II - Art. 95 - ....
 
-b) desig nar os serv idore s da Just iça, em subs titui ção, nos caso s de licen ça, féria s e vacâ ncia;
+....... .... •\*••• ‹
 
-c) abri r, nume rar, rubr icar e ence rrar os
+b) designar os servidores da Justiça, Cem
 
-livro s das Serv entia s do Foro Judi cial que não estej am subo rdina dos dire ta e priva tivam ente a outro Juiz ;
+substituição, nos casos de licença, férias e vacância;
 
-d) •..•..•..•..•..••••.••..•..•..••..•.• .
+C) abrir, numerar, rubricar e encerrar os
 
-III - Art. 187 - ............................. .
+livros das Serventias do Foro Judicial que não estejam subordinados direta e privativamente a outro Juiz;
 
-a) ..•....••••••••.••.••.••.•..•..•.••.• .
+a) .
 
-b) •••• •••• •••• •••• •••• •••• •••• •••• •••• ••
+III - Art. 187 -
 
-e) .. • .. • .. • . • • • • • . • • . • • • • .. • . • • . • .. • .. • .
+a) .
 
-d) •••• •••• •••• •••• •••• •••• •••• •••• •••• •• e)
+b).
 
-f) .•..•..•..•.••.••.••.•..•..•..•..•..• .
+C).
 
-g) Ofic iais de Just iça;
+d) .
 
-h) Escr even tes;
+e) .
 
-i) Ofic iais de Serv entia .
+f) .
 
-**Art. 20** - Ficam revog ados as alíne as i• l• m, n e~' § 20, do art. 187.
+9) Oficiais de Justiça;
 
-**Art. 30** - Esta Lei entra em vigo r na data de sua publ icaçã o, revog adas as disp osiçõ es em cont rário .
+h) Escreventes;
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pess oa, 03 de dezembro de 1992 ; 1040 da Procl amaç ão da Repú - blic a.
+i) Oficiais de Serventia.
+
+**Art. 2º** - Ficam revogados as alíneas j, 1, m,
+
+neo, s 28, do art. 187.
+
+**Art. 3º** - Esta Lei entra em vigor na data de
+
+sua publicação, revogadas as disposições em contrário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em
+
+João Pessoa, 03 de dezembro de 1992; 1048 da Proclamação da República.
+
+CICÈRO LUCENAS GOVERNADOR EM EXERCÍCIO

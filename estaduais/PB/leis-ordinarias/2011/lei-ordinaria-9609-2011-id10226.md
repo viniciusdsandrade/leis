@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.609, de 21 de dezembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi 1'",.blieada no DOE, Na". D,->i,!,1,jJ1...\_\_\_lB! ==~G ..gn0,\_ ..cW\_l.' G ;-cL GerênCia E ...,,'cu!ilia de Regi5tro de AIos H Legislação da Casa Civil do Governador

@@ -13,40 +13,48 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.010, de 29 de dezembro de 1994
 
-GOVÊR NO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 6.010 , de 29 de dezembro de 1994
+LEI N.° 6.010 , de 29 de dezembro de 1994
 
-Autori za a conces são de uso de um imóvel do Estado ao NÚCLEO ESP!RIT A EUNICE WEAVER, sediado no municí pio de Bayeux .
+Autoriza a concessão de uso de um imóvel do Estado ao NÚCLEO ESPIRITA EUNICE WEAVER, sediado no município de Bayeux.
 
-O GOVER NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica o Poder Execut ivo autoriz ado a conceder ao NÚCLEO ESP!RIT A EUNICE WEAVER, C.G.C. nQ 08.608 .598/00 01-08, socieda de civil de direito privado sem fins lucrati vos, que tem por objeto o assiste ncialis mo amplo, com sede e foro no municí pio de Bayeux, uma área de terreno , com 1,48 hectar es, destaca da de uma extensão maior, limitan do-se aquela ao sul (fundo s), com a borda de um bra ço de Mata Atlânt ica; ao norte (frente ), com uma linha que passa a 122 metros da borda da referid a Mata Atlânt ica; ao leste (lado direito), com uma linha que passa a 50 metros da parede do prédio sede da entidad e conces sionári a; e ao oeste (lado esquer do), com uma linha que passa a 65 metros da parede do prédio acima mencio nado.
+**Art. 1º** - Fica o Poder Executivo autorizado a conceder ao NÚCLEO ESPÍRITA EUNICE WEAVER, C.G.C. n° 08.608.598/0001-08, sociedade civil de direito privado sem fins lucrativos, que tem por objeto o assistencialismo amplo, com sede e foro no município de Bayeux, uma área de terreno, com 1,48 hectares, destacada de uma extensão maior, limitando-se aquela ao sul (fundos), com a borda de um bra ço de Mata Atlântica; ao norte (frente), com uma linha que passa à 122 metros da borda da referida Mata Atlântica; ao leste (lado direito), com uma linha que passa a 50 metros da parede do prédio sede da entidade concessionária; e ao oeste (lado esquerdo), com uma linha que passa a 65 metros da parede do prédio acima mencionado.
 
-Art. 2Q - A área de que trata o artigo anterio r ,de"'tin!!\_ \_ se a amplia ção dos trabalh os encetad os pela institu ição conces sioná- ria.
+**Art. 2º** - A área de que trata o artigo anterior, destina se a ampliação dos trabalhos encetados pela instituição concessionária.
 
-Art. 3Q - A área objeto desta Lei retorn ará à posse do Estado da Paraíb a conced ente, caso a entidad e conces sionár ia, a qualqu er tempo, paralis e os trabalh os assiste nciais que desenv olve com a popula ção carent e, próxim a à sua sede, ou passe a ra outros fins.
+**Art. 3º** - A área objeto desta Lei retornará à posse do Estado da Paraíba concedente, caso a entidade concessionária,
 
-CAE/vls
+| qualquer tempo, paralise os trabalhos assistenciais que |  | desenvolve |
+|---|---|---|
+| ra outros população fins. | passe | t3125 |
 
-nP <;7 '\ <r),\'li"h
+MEXICADO NO D. OFICIAL
 
-....\_&-o .. / ~--.J W-: i'.JL l \_'?~~~ .. -m n : ,.iv 'IL DO ~e,;
+DESTA DATA 1 30 1711024 CUNETE IVIL DU COV-INADOR;
 
-ti Fl.02
+Jare Bire
 
-GOVER NO DO ESTADO DA PARAIBA
+F1.02
 
-**Art. 40** - Um contra to de estilo regula rá as condiç ões em que se dará a conces são em consid eração .
+GOVERNO DO ESTADO DA PARAÍBA
 
-**Art. 50** - A entidad e conces sionári a utilizará o bem conced ido com exclus ividad e, mas obedec erá às condiç ões conven cionada s com a Admin istraçã o, atravé s de instrum ento contra - tual.
+**Art. 4º** - Um contrato de estilo regulará
 
-**Art. 60** - Esta Lei entra em vigor na data de sua public ação, revoga das as dispos ições em contrá rio.
+as condições em que se dará a concessão em consideração.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA[BA, m João
+**Art. 5º** - A entidade concessionária utili-
 
-PESSOA, 29 de dezembro de 1994; 106Q da Proclama ção da
+zará o bem concedido com exclusividade, mas obedecerá às condições convencionadas com a Administração, através de instrumento contratual.
 
-~- C!CERO DE
+**Art. 6º** - Esta Lei entra em vigor na data
 
-Afrâni o Ataíde Bezerr a Cavalc ante Secret ário da Justiç a, Cidada nia e Meio Ambien te
+de sua publicação, revogadas as disposições em contrário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, qm João
+
+CICERO DE LUCENA FILHO
+
+Afrânio Ataíde Bezerra Cavalcante Secretário da Justiça, Cidadania e Meio Ambiente

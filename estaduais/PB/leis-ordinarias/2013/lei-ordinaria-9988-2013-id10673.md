@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.988, de 14 de maio de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta L E I fúi rUb!iC ~ no D O E, Nesta~ Oata, L~ I<' 05UjJ ~ r
 
 \_\_ .\_w:L0....\_\_\_ : ç:L0>...2..?L Gerência Executivil d2 ~8gjstro de ,:\105 ESTADO DA PARAÍBA e Legislação dil Ca,," Civii do Governildor

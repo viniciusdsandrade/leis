@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.812, de 26 de maio de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 , DE ? 6 DE MATO DE 2009
 
 Revoga a Lei n° 7.487, de ] 0 de dezembro de 2003, que estabelece a escrituração fiscal digital para contribuintes do ICMS, e dá outras providências.

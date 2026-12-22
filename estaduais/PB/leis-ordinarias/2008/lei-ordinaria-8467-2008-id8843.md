@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.467, de 08 de janeiro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 p7: Certifico, para os devidos fins, que esta L~ foi t'!t1~ ~ ~ DOE, nes; Data r0 l)cn Gerência Executiva de Registro de Atos e t f'g•slnc::l!!o da Casa Civil cki Governador
 
 ESTADO DA PARAÍBA

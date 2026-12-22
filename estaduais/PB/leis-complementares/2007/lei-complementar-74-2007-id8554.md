@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 74, de 16 de março de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO !J!ARIO OFICIAL NESTi\ o.nA
 
 EM: ... Á..1....1 ../).3 . ../t3Jl:.\_\_ Casa Civil do Gove~

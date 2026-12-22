@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.281, de 06 de julho de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Csrtlfico , para os devidos fins, que esta
 
 LEI foi publicada no DOE, neste Data 01-lott!+ : o.. . GerênCla~ de Registro deAt06 e Lcg' sl aç~n da Casa Civil do Governador

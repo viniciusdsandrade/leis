@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.128, de 26 de dezembro de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO rliAqtO OACIAL NESlA DATA
 
 fi\_, ,!.g· · O 6 EM: ... Cua Civil do Governa do!

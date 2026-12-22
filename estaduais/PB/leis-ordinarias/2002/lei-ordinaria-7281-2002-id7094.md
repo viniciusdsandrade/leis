@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.281, de 27 de dezembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Pllll!JCADO Df.ÁRIO OV!C!AL NESTA DATA Em.. d!Z t P, 1 tJc;:}-- •
 
 ESTADO DA PARAÍBA

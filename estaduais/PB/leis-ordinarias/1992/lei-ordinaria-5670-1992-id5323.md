@@ -13,25 +13,27 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.670, de 16 de novembro de 1992
 
-- GOVERN O DA P ARA1BA
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
+- GOVERNO DA PARA1BA
 
 LEI N. 0 5.670 , de 16 de novembro de 19 92
 
-Autoriza o Poder Executiv o a contratar financia mentos com a União para liquidaç ão da dívida contraíd a junto a Credore s Estrang eiros e dá outras providê ncias.
+Autoriza o Poder Executivo a contratar financiamentos com a União para liquidação da dívida contraída junto a Credore s Estrang eiros e dá outras providências.
 
-O GOVERN ADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executiv o do Estado da Paraíba autoriza do a contrata r financia mentos com a União, destina - dos à liquidaç ão de comprom issos originad os de emprésti mos obtidos, junto a credores estrang eiros, de respons abilidad e da administraçã o direta.
+**Art. 19** - Fica o Poder Executivo do Estado da Paraíba autoriza do a contrata r financia mentos com a União, destina - dos à liquidação de compromissos originados de empréstimos obtidos, junto a credores estrangeiros, de responsabilidade da administração direta.
 
-Parágraf o único - Nos financia mentos de que trata este artigo - limitado s aos valores da dívida externa vencida e vincenda - serão observad as as mesmas condiçõe s obtidas nos acordos de renegoc iação, firmados pela União com os credore s estrangeiros.
+**Parágrafo único** - Nos financiamentos de que trata este artigo - limitados aos valores da dívida externa vencida e vincenda - serão observadas as mesmas condições obtidas nos acordos de renegociação, firmados pela União com os credores estrangeiros.
 
-**Art. 29** - As operaçõ es de financia mento autoriza - das por esta Lei serão garantid as pela cessão de créditos relativos às quotas próprias do Estado, a que se refere o art. 159, incisos I, alínea "a", e II, da Constitu ição Federal . Também poderão ser vinculad as aos financia mentos outras garantia s de praxe.
+**Art. 29** - As operações de financiamento autorizadas por esta Lei serão garantidas pela cessão de créditos relativos às quotas próprias do Estado, a que se refere o art. 159, incisos I, alínea "a", e II, da Constituição Federal. Também poderão ser vinculadas aos financiamentos outras garantias de praxe.
 
-**Art. 39** - O Poder Executiv o do Estado fica também autoriza do a oferece r as garantia s referida s no artigo anterio r, aos financia mentos concedid os pela União, para liquidaç ão das dividas vencida s e vincenda s de respons abilidad e de órgãos e entidades da adminis tração indireta estadua l, decorre ntes de emprés- times obtidos junto a bancos estrang eiros.
+**Art. 39** - O Poder Executivo do Estado fica também autoriza do a oferece r as garantia s referida s no artigo anterio r, aos financiamentos concedidos pela União, para liquidação das dividas vencidas e vincendas de responsabilidade de órgãos e entidades da administração indireta estadual, decorrentes de empréstimes obtidos junto a bancos estrangeiros.
 
 CAE/nvs
 
--LA''-'.n>J~ NO D. OFICIAL D''ST A DATA tx~ / 1. //\_\_/ 19\_
+-LA''-'.n>J~ NO D. OFICIAL D''STA DATA tx~ / 1. //\_\_/ 19\_
 
 -2-
 

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.790, de 14 de junho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 G&rtiflco, para os devld08 fins, QUO 8s10
 
 LEI fül put'"cada no 00 :::- , Na.'. "'~, (.{i.LtJ!.: :;ia(,;( -:::--:-",;\_ &1.0 c., 'o, \_S-o( Gerênda t xo cvt!V13 da Ro{}latItJ da I '.h :-:' 11 Leglsloç..-10 da Ca~8 Civil do Governador

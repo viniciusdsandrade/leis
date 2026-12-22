@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.364, de 09 de novembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~~ l'rti f'lc o. para os devid0:; t 'q:.~. \/ .: ; ',:3k i\_EI fo; pj.}:.~i; ~:a dCl ;'lO DOE. r:'::stH Dét~ .:l.e~.. ..l~ ;:.. r ' .. t1 ..!2)..~....-.,.:-ç",..\_.. -,,- r.;p'ré~ cl.~ ::; '~!~(1I tiv~ de r-<:'~gj sIJC (i.~: /\' .... : (' ~. • 'r:I·: ;;:" !: :Z:' r l:,:j C?~:::, Gi\;il do (i f: l/lõn ·~:\_! r . · "
 
 ESTADO DA }> ARAíBA

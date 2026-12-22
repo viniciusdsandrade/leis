@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.990, de 22 de maio de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 tertifico, pa;a os d~vidos fins. que esta L E I foi publicada no O O E. ,
 
 ~ S ..1 oWJ 3 Nesta Da I r ~ /' ,.- .0 C> CZ\ "" Ge~r;i-'n-5cl~a"i"Ex~e:'.t':c,ili;j~ dE' f,eHistl'Ode Adtos <o ~, ' I d Governa or e Legislação da Cosa \. 'VI . o

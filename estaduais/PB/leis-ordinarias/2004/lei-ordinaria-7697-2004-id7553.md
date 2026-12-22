@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.697, de 22 de dezembro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 O:ertifico, para os deYldos fins · e 1 •'º'• PUblrcada 1 • no oo E , que esta
 
 '" fi n;.r.:::-141 1:; i Joo/t L/S<)'Ji 1\ "';~~:-:;,. . 01 ( 9 $ê( · '-'ª Executiva de Regfst 91 J l ···. !~ iação da Casa °' Civil d Gro de Atm o ovemado

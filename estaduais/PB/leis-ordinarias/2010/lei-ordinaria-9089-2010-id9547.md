@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.089, de 07 de maio de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para oS'devidos fins,
 
 LEI foi publicada no DOE, nestE Qg~5e r 2~~9 Gerência Executiva de Registro dE LEIN" 9.089 ,DE 07 DE MAIO Leq's'3fft~61lf Civil do Gover

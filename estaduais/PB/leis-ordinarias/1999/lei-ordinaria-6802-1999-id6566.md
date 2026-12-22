@@ -13,26 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.802, de 10 de novembro de 1999
 
-·~,
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-• ESTADO DA PARAÍBA ASSEMDLtIA LEGISLATIVA Cn.,a df! l!pitácin PP..una
+ESTA DAIA 26 11/99 GAbINETE CIVIL DO GOVERMADOR jeca
 
-LEI Nª 6.802 DE 10 DE NOVEM8RO DE 1999
+bort
 
-Com:ede o Tit'llo de Cidade da Cerâmica, à Cidade de Santa Rita, nesh~ Etttado.
+ESTADO DA PARAÍBA
 
-O PRESIDENTE DA ASSEMBLtIA LEGISLATIVA DO ESTADO DA PARAÍBA, faz saber que a Assembléia Legislltth·a apnwou e eu, fulcrado nos Pari2rafns 3" e 7", do Art. 65, d11 Constit11içAo F.dndnnl, Prnm11lgo n seg11i11te l .ei:
+ASSEMBLÉIA LEGISLATIVA
 
-Art. 1<1 Fica concedido o Título de Cidade da Cerâmica, à Cidade de Santa Rita, neste Estado.
+Casa de Epitácio Pessoa
 
-**Art. 2.11** Esta Lei entra em vigor na data de sua publicação.
+LEI N° 6.802 DE 10 DE NOVEMBRO DE 1999
+
+Concede o Título de Cidade da Cerâmica, à Cidade de Santa Rita, neste Estado.
+
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA, faz saber que a Assembléia Legislativa aprovou e eu, fulcrado nos Parágrafos 3° e T, do Art, 65, da Constituição stadual, Promulgo a seguinte lei:
+
+**Art. 1º** Fica concedido o Título de Cidade da Cerâmica, à Cidade de Santa Rita, neste Estado.
+
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 3°** Revogam-se as disposições em contrário.
 
-Paço da Assembléia Legislativa 1 ó F.st Paraiba, "Casa de Rpitátio Pesso11", Joio Pessoa, :22 dt> nove d.
+Paço da Assembléia legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pessoa, 22 de novembro de 199
 
-• OMINANDO O Presidente
-
-'
-
-j
+ATOMINANDO DIA

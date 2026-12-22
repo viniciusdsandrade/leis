@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.545, de 29 de outubro de 1997
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 . • "\ .•
 
 ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA ( 'c1su tle l~i1ilcícitJ /'e,\·st><I

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.383, de 13 de novembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ( ::{~ico, para os devidos fins, que esta L E! f o! publicada no DOE, nesta Data
 
 ~4---r ... ., ~ç.. S,) tx ... Gerência Er.:::cutiv<:l de f~egistro de Atos e L(:g:sJaçãv c!3 Ca2o C~vii de Governador

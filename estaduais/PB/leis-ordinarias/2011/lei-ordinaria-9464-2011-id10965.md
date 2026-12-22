@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.464, de 11 de outubro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico. para os devidos fins. que esta
 
 LEI foi publicada no De;.:'. Nesta Qat8y,'- (;I. 1'..j \_\_ .L~ i I Cl \*'L> .. \_.~MI ...\_\_l (/;qo cl<-iCIC3 \_;::;-, \... \_ Gerência Executiva de Registro de Ato:! e Legillaçlo da Casa Civil do Governador

@@ -13,36 +13,46 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.322, de 30 de dezembro de 2010
 
-Certifico. para os devidos fins, que Gsta
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi publicsda no DOE, Nesta Data •• ....'3,ILL1.:2 l;(~dlJ 'm.' " . ', ~~~~~ . ~l~~üP"-~~'~~/~~\_\_\_ " Gerência r.:).ô'':'Ui S Ii ,,~ da Hf!lgistro de Atos e Legislaçáo da CiHW Civil dl.l Govornsdor •
+Certifico, para os devidos fins, que esta
 
-LEI N° 9.322 ,DE 30 DE DEZEMBRO DE 2010 AUTORIA: DEPUTADO ASSIS QUINTANS
+LEI foi publicada no DOE,
 
-Estabelece a obrigatoriedade de instalação de comitês comunitários de acompanhamento na execução de obnlS públicas c serviços dc engenhal'ia do Governo do Estado da Paraíba.
+Nesta Data, 3/1/2 12020
+
+Gerência Exacuilva da Registro de Atos e Legislação da Casa Civil de Governador
+
+LEI N° 9.322 , DE 30 DE DEZEMBRO DE 2010
+
+AUTORIA: DEPUTADO ASSIS QUINTANS
+
+Estabelece a obrigatoriedade de instalação de comitês comunitários de acompanhamento na execução de obras públicas e serviços de engenharia do Governo do Estado da Paraíba.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o l'odcr Legislativo decrcla e cu sanciono a seg uinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Ar!. 1" É obrigatória a cri aç.ão e instalação de comitês comunitários de acompanhamento nas obras públicas e serviços de engenharia do Govemo do Estado ela P,u'aíba, cujo valor scja igual ou superior ao estabelecido na Lei Fedcral 8.666/93 para as moelalidüdes -de licitação tomada de preços e concorrência.
+**Art. 1°** É obrigatória a criação e instalação de comitês comunitários de acompanhamento nas obras públicas e serviços de engenharia do Governo do Estado da Paraíba, cujo valor seja igual ou superior ao estabelecido na Lei Federal 8.666/93 para as modalidades de licitação tomada de preços e concorrência.
 
-Ar!. 2° Os comitês terão a seguinte composição:
+**Art. 2°** Os comitês terão a seguinte composição:
 
-a) um membro do ConseUJO Regional de Engenharia e Arqu itetura - CREA;
+a) um membro do Conselho Regional de Engenharia e Arquitetura -- CREA;
 
-b) um membro de cada associação de moradores abrangidas pela obra ;
+b) um membro de cada associação de moradores abrangidas pela obra;
 
-c) um membro escolhido do Conselho Municipal aJeito à obra em questão:
+c) um membro escolhido do Conselho Municipal afeito à obra em questão:
 
-d) um membro escolhido diretamen te entre os beneficiários da obra.
+d) um membro escolhido diretamente entre os beneficiários da obra.
 
-ArL 3° Os comitês terão atribui ção de acompanhar a aplic ação. dos recursos, o cumprimento dClO pftiZOS e a qunlidade de material utilizado.
+**Art. 3°** Os comitês terão atribuição de acompanhar a aplicação dos recursos, o cumprimento dos prazos e a qualidade de material utilizado.
 
-**Art. 4°** O poder executivo regulamentará a preseme Lei no prazo de 60 (sessentn) dias .
+**Art. 4°** O poder executivo regulamentará a presente Lei no prazo de 60 (sessenta) dias.
 
-.I\.I't. 5° Esta Lei entraá em vigor na data de sua publicação.
+**Art. 5°** Esta Lei entraá em vigor na data de sua publicação.
 
-Art. 6· Revogam·se as disposições em contrário.
+**Art. 6º** Revogam-se as disposições em contrário.
 
-ão Pessoa. ...30...
+PALÁCIO DO GOVERNO DA PARAIBA, em João Pessoa, ….3O... "dezembro e 2010, 122° ano da Proclamação da República c 190° da Independência.
+
+GOVERNADOR

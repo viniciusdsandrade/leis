@@ -13,32 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.008, de 29 de dezembro de 1994
 
-GOVÊ RNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 6.008 , de 29 de dezemb ro de 19 94
+LEI N.° 6.008 , de 29 de dezembro de 1994
 
-Conce de Reaju ste Salar ial aos servid ores do Poder Judic iário, e dá outra s provid ências .
+Concede Reajuste Salarial aos servidores do Poder Judiciário, e dá outras providências.
 
-O GOVE RNAD OR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lo - Os vencim entos dos cargos efetiv os e co- missio nados e gratif icaçõ es dos servid ores da Secre taria do Poder Judic iário e das Serve ntias do Foro Judic ial são reajus tados no perce ntual de onze virgu la oiten ta e sete por cento (11,87 %), a parti r de 10 de setemb ro de 1994.
+**Art. 1º** - Os vencimentos dos cargos efetivos e comissionados e gratificações dos servidores da Secretaria do Poder Judiciário e das Serventias do Foro Judicial são reajustados percentual de onze virgula oitenta e sete por cento (11,878), partir de 18 de setembro de 1994.
 
-Parág rafo Onico - A parce la result ante da difere nça entre as Unida des Reais de Valor devid as aos servid ores no mês de julho de 1994 e pagas no mês de julho do mesmo ano fica incorp ora- da à remun eração respe ctiva.
+Parágrafo Único - A parcela resultante da diferença entre as Unidades Reais de Valor devidas aos servidores no mês de julho de 1994 e pagas no mês de julho do mesmo ano fica • incorporada à remuneração respectiva.
 
-**Art. 20** - O dispo sto nesta Lei aplica -se aos inativos e às pensõ es.
+**Art. 2º** - O disposto nesta Lei aplica-se aos inativos e às pensões.
 
-Art. Jo - As despe sas decor rentes desta Lei à conta de recurs os orçam entári os consig nados em favor do Judic iário.
+**Art. 3º** - As despesas decorrentes desta Lei correrão à conta de recursos orçamentários consignados em favor do Judiciário.
 
-CAE/v ls
+CAE/vls ALICADO NO D. OFICIAL
 
-\* GOVERNO DO ESTADO DA PARAIBA -2-
+DESTA DATA 1 30. - 12 / 1094 ALBINETE CIVIL DO GOVERNADOR ;
 
-**Art. 40** - Esta Lei entr a em vigo r na data de sua public ação , retro agin do seus efei tos a lo de setem bro de 1994 .
+GOVERNO DO ESTADO DA PARAIBA -2-
 
-**Art. 50** - Revo gam- se as disp osiç ões em con trár io.
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 1º de setembro de 1994.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 29 de dezembro de 1994 ; 1060 da Proc lama ção da Rep úbli ca.
+**Art. 5º** - Revogam-se as disposições em contrário.
 
-J2...:--- CtCERO DE GOVERNADOR
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de dezembro de 1994; 106º da Proclamação da República.
 
-Anto nio Fern ande s Neto Secr etár io da Adm inist raçã o
+CICERO DE LUCENA FILHO GOVERNADOR
+
+Antonio Fernandes Neto Secretário da Administração

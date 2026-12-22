@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.262, de 27 de dezembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 l'Ufür,c:;,;,1?1) LllÁRIO OflCIAI. Nf:li! A DATA Fm,,iZ;?. ..... J.,.Ál,.1.a.&~ ESTADO DA PARAíBA
 
 LEI Nº 7.262 , DE 27 DE DEZEMBRO DE 2002

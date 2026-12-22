@@ -13,24 +13,24 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.175, de 09 de julho de 2010
 
-Cortifico , p êra OS devidOS íins . <1'J8 ""i., .E I fo i putJlicada no DOE, nesta Dai,;
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-(y :1jOIJ1) .AO~~; '-' r I c" " ~ ~"" \ (>- . ~ -- \_
+Certifico, para os devidos fins, que esli .El foi publicada no DOE, nesta Data -10L 07/2040
 
-·'\ ~r.i., Exp.cutiva dl~ Re~!i:::;lr~) (i '';: l\t0.~ ':: I. ' "::' -.; i: t r.;:'i:) d8 Casa Civil dl) Gr:'\II?,piBij'.l'
+•incia Executiva de Registro de Atos e A eslacăo ria Casa Civa do Governador
 
-LEI N" 9.175, DE 09 DE JULHO DE 2010 AUTORIA: DEPUTADO IVALDO MORAES
+LEI N° 9.175 , DE 09 DE JULHO DE 2010
 
-Concede oTítulo de Cidadão Paraibano aos Empresários Agnelo Cândido do Nascimento e Alberto Pereira Nascimento.
+AUTORIA: DEPUTADO IVALDO MORAES
+
+Concede 0 Título de Cidadão Paraibano aos Empresários Agnelo Cândido do Nascimento e Alberto Pereira Nascimento.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica concedido o Título de Cidadão Paraiban o aos Empresários Agl1elo Cândido do Nascimento e Alberto Pereira Nascimento.
+**Art. 1º** Fica concedido o Título de Cidadão Paraibano aos Empresários Agnelo Cândido do Nascimento e Alberto Pereira Nascimento.
 
-**Art. 2** 0 Esta Lei entra em vigor na data de sua publicação.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-l)ALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA . em João Pessoa, 09 de julho , de 2010; 1220 da Proclamação da República.
-
-/
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 09 julho , de 2010; 122° da Proclamação da República.

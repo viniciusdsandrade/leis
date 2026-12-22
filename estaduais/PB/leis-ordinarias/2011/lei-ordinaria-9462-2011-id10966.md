@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.462, de 11 de outubro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 certifico, para os devidos fins, que esta
 
 LEI foi publicada no DOE, (; Ne.te oatar O I<-e . ..:l\_iL. LJS2..\_rJi..,1/' C/JiRC? M,~ cp., C>eL\_ Gerência Executiva de RegIstro de AIOS e Leglslaçlo da Casa Civil do Governador

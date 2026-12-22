@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.777, de 08 de junho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins . q:" " .; !~
 
 LEI foi public8d ~.i no ;.JU · . Nesta r;aI3.J29..L\\_,?Cí.. ... :;Jp!,i} .",..-:->-(<-L~'1c:t> .c... \_ . " -' ~ Gerr:ncl3 E Y,.') ,',':.>> -:.':, ~.'\ ~.. ' . , , ,0\ . ' ':.- . • \_ r w C', ..

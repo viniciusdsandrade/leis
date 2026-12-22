@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 137, de 29 de dezembro de 2015
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \, !~ .' " '.
 
 LEI COMPLEMENTAR N°nr, DE ~9 DE 1)tl;GtvlBIill DE 2015. AUTORIA: PODER JUDICIÁRIO

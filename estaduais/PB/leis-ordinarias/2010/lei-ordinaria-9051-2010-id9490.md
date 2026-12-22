@@ -13,28 +13,34 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.051, de 09 de março de 2010
 
-Certifico . pa ra os devidoS fim:i , 4 . . 1<..: este:. l EI foi publicada no DOE. neste Data
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-ru:; ~ií~ b"q r Gerênc1a Executiva de Registro de Atc.s e Litp+,laçao da Casa Civil clQ 9ºVe:rnec1 C"
+Certifico, para os devidos fins, que esta
 
-ESTADO DA PARAíBA
+LEI foi publicada no DOE, nesta Data 10182 глава
 
-LEI N.' 9 . 051 DE, 0 9 DE MAR ÇO DE 2010. AUTORIA: Poder Executivo
+Gerência Executiva de Registro de Atos e Legisiação da Casa Civil do Governador
 
-Autoriza a doação de imóvel que especifica, localizado no Município de Santa Rita à Universidade Federal da Paraíba UFPB, e dá outras providências.
+ESTADO DA PARAIBA
 
-o GOVERNADOR DO ESTADO DA PARAíBA: Faço sabe que o Poder Legislalivo decrela e eu sanciono a seguinle lei:
+LEI N.º 9.051 DE, 09 DE MARÇO DE 2010.
 
-Art. l ' Fica o Governo do Eslado da Paraíba por meio da CINEP - Companhia de Desenvolvimenlo da Paraíba aulorizada a doar à Universidade Federal da Paraíba- UFPB, área de lerreno de sua propriedade, siluada no Município de Sanla Rila, com as seguinles coordenadas geográficas, limites e confronlações: S; 7' 08 '13" e w; 34" 57" 36 ", à margem esquerda da rodovia BR-230-km 37, Trecho João Pessoa- Sanla Rila. Lote 02 do núcleo induslrial de Sanla Rita, com os seguintes limiles e confrontações: Ao norte - em 120.04m com faixa de domínio da Br-230. Ao Sul - em 126.25m com terras do palrimônio público da união. Ao lesle- em 193.23m, com o lote 01 do núcleo industrial de Santa Rila. Ao oesle - em 231.55 com o lote 03 do referido núcleo, lolalizando uma área de 25.574m'.
+AUTORIA: Poder Executivo
 
-Art. 2' A área objeto da doação tem como destinação exclusiva a implanlação pela Universidade Federal da Paraíba - UFPB, das futuras instalações do Campus da UFPB no Município de Santa Rita.
+Autoriza a doação de imóvel que especifica, localizado no Município de Santa Rita à Universidade Federal da Paraíba - UFPB, e dá outras providências.
 
-Art. 3' O imóvel objeto desta doação retornará ao acervo do Estado da Paraíba, independentemente de notificação judicial, caso a entidade donatária, no prazo de 24 (vinte e quatro) meses, a contar da promulgação desta, deixe de
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço sabe que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-iniciar as obras de implantação das futuras instalações do Campus da UFPB no Município de Santa Rita.
+**Art. 1º** Fica o Governo do Estado da Paraíba por meio da CINEP - Companhia de Desenvolvimento da Paraíba autorizada a doar à Universidade Federal da Paraíba- UFPB, área de terreno de sua propriedade, situada no Município de Santa Rita, com as seguintes coordenadas geográficas, limites e confrontações: S= 7°08'13" e w= 34°57' 36" , à margem esquerda da rodovia BR-230-km 37, Trecho João Pessoa- Santa Rita. Lote 02 do núcleo industrial de Santa Rita, com os seguintes limites e confrontações: Ao norte - em 120.04m com faixa de domínio da Br-230. Ao Sul - em 126.25m com terras do patrimônio público da união. Ao leste- em 193.23m, com o lote 01 do núcleo industrial de Santa Rita. Ao oeste - em 231.55 com o lote 03 do referido núcleo, totalizando uma área de 25.574m2.
 
-**Art. 42** Esta lei entra em vigor na data de sua publicação.
+**Art. 2º** A área objeto da doação tem como destinação exclusiva a implantação pela Universidade Federal da Paraíba - UFPB, das futuras instalações do Campus da UFPB no Município de Santa Rita.
 
-**Art. 52** Revogam·se as disposições em contrário.
+**Art. 3º** O imóvel objeto desta doação retornará ao acervo do Estado da Paraíba, independentemente de notificação judicial, caso a entidade donatária, no prazo de 24 (vinte e quatro) meses, a contar da promulgação desta, deixe de iniciar as obras de implantação das futuras instalações do Campus da UFPB no Município de Santa Rita.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAíBA, em João PessoaP9 de março de 2010, 1222 da Proclamação da República.
+**Art. 4º** Esta lei entra em vigor na data de sua publicação.
+
+**Art. 5º** Revogam-se as disposições em contrário.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa,09 de março de 2010, 122° da Proclamação da República.
+
+Governador de Estado Governador de Estado

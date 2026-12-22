@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.459, de 11 de outubro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos li~s, qU@ ésta
 
 LEI foi publicada no DOE, Nasta Dat~~ 12' / C , :;1!z/'t' -~.J---I\_:..l..\_.\_.,.~.',\_

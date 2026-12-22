@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.238, de 31 de maio de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEr pu!'f"gOE, nesta Cert'ifico, para os devidos fins, que esta
 
 Da~a ~LI y;º ' 'á g, Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador

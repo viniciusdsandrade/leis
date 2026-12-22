@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.479, de 08 de janeiro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certlflco, para os devidos fins, que esta
 
 LEI ~i publicada no DOE, nesta Data .. o ~i ~se-e> §:9>,- ··.1\nci::~ Executiva de Registro de Atos • ('<;:><":. Civil de ~ovems'.';1! ESTADO DA PARAÍBA

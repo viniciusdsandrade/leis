@@ -13,42 +13,72 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.247, de 30 de outubro de 2010
 
-Gerén ciil ExecutIva d e Registro da 1\1(\5 r~ ' Lf"!nr~:é.Jc rio da Casa Clvi! .~o (;('\·./ ernadn. ESTADO DA PARAÍBA .-
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N' 9.247, DE 30 DE OUTUBRO DE 2010.
+Certifico, para os devidos fins, que esta
 
-Cria o sub5ldio do Grupo Ocupacional de Apolo Judiciário - GAJ1700, e dá oulras provldênclas.
+LEi foi publicada no DOE, nesta Data
 
-o Governador do E,tndo da Paralba: Faço saber que o Poder Legislativo decrctou c cu sanciono a seguinte Lei:
+311,10/10 -Cena tico
 
-Ar!. I' Fica criado o subsIdio pura o Grupo Ocupacional de Apoio Judiciário - GAJ - 1700, a ser implanlRdo a partir de janeiro de 20 I I, garantida a paridade aos inativos e pensionislRS.
-
-Parágrafo Qnico. A titulo de subsIdio, serno pagos aos integrantes do Grupo Ocupacional de Apoio Judiciário - GAJ - 1700 os valores constantes nos Anex.os I e 11 desta leI.
-
-Ar!. 2' Os atuais vencimentos OU proventos dos integrantes do Grupo Ocupacional de Apoio Judiciário - GAJ - 1700, conforme o caso, bem como as pensões previdenciárias percebidas pelos seus dependentes, dcvem ser re-enquadrados e recalculados nos tennos desta Lei, assegurada. em qualquer hipótese, a irredutibilidade salarial.
-
-§ l' Nos casos em que os subsldios, proventos e pensões deçorrentes da aplicação da sistemática remuneratória prevista nesta Lei, forem inferiores aos valores percebidos cotn base na legislação estadual anlerior, a respectiva diferença deve ser paga ao integrante do Grupo Ocupacional de Apoio Judiciário - GAJ - 1700 ou ao seu dependente a tftulo de vantagem pessoal, que não pode ser majorada, mas deve ser reduzida progressivamente A medida que tor sendo absorvida por reajustes rell1unerat6rio~ posteriores.
-
-§2' Os atos de transferêncin para n inatividade remunerada, bem como os de concessão de pensa0 previdenciária a dependentes de integrante do Grupo Ocupacional de Apoio Judiciário - Gi\J - 1700, que até a data da vigência desta Lei não tenham sido julgados e registrados pelo Tribunal de ConlRS do Estado, devem retomar A Parelba Previdência - PJ3PREY, para adequação à nova sistemálica de provenlos estabelecida por esta Lei.
+Gerência Executiva de Registro de Atos c ¿ cgisiactio de Casa Civil do Governado'
 
 ESTADO DA PARAÍBA
 
-Art. 3' As despesas decorrentes da execução ou aplicação desta Lei devem correr à conta das dotações próprias, consignadas no Orçamento do Estado para o Poder Executivo Estadual.
+LEI N° 9.247, DE 30 DE OUTUBRO DE 2010.
 
-Art. 4' ESta Lei entra em vigor na data de sua publicação, surtindo seus efeitos a partir de I' de janeiro de 2011.
+Cria o subsídio do Grupo Ocupacional de Apoio Judiciário - GAJ1700, e dá outras providências.
 
-Art. 5' Fica extinta a Gratificação dc Risco de Vida paga ao Grupo Ocupacional de Apoio Jtidieiàrio - GAJ 1700, nos termos da legi slaçl!o em vigor.
+O Governador do Estado da Paraíba:
 
-Art. 6' Revogam-se as disposiçílcs em contnàrio, em especial, a Lei n° 8.561, de 04 de junho de 2008.
+Faço saber que o Poder Legislativo decretou e eu sanciono a seguinte Lei:
 
-PALÁCIO DO GOVERNO DO ESTADO BA, em Jono Pessoa, 30 de outubro de 2010; 21
+**Art. 1°** Fica criado o subsídio para o Grupo Ocupacional de Apoio Judiciário - GAJ - 1700, a ser implantado a partir de janeiro de 2011, garantida a paridade aos inativos e pensionistas.
 
-F-STADO DA PARAÍBA
+arágrafo único. A título de subsídio, serão pagos aos integrantes d Grupo Ocupacional de Apoio Judiciário - GAJ - 1700 os valores constantes no Anexos I e II desta Lei.
+
+**Art. 2º** Os atuais vencimentos ou proventos dos integrantes do Grupo Ocupacional de Apoio Judiciário - GAJ - 1700, conforme o caso, bem como as pensões previdenciárias percebidas pelos seus dependentes, devem ser re-enquadrados c recalculados nos termos desta Lei, assegurada, em qualquer hipótese, a irredutibilidade
+
+**§1°** Nos casos em que os subsídios, proventos e pensões decorrentes da aplicação da sistemática remuneratória prevista nesta Loi, forem inferiores aos valores percebidos com base na legislação estadual anterior, a respectiva diferença deve ser paga ao integrante do Grupo Ocupacional de Apoio Judiciário - GAJ - 1700 ou ao seu dependente a título de vantagem pessoal, que não pode ser majorada, mas deve ser reduzida progressivamente 4 medida que for sendo absorvida por reajustes remuneratórios posteriores.
+
+**§2°** Os atos de transferência para a inatividade remunerada, bem como os de concessão de pensão previdenciária a dependentes de integrante do Grupo
+
+tenham sido julgados e registrados pelo Tribunal de Contas do Estado, devem retornar à Paralba Previdência - PBPREV, para adequação à nova sistemática de proventos estabelecida por esta Lei.
+
+**Art. 3°** As despesas decorrentes da execução ou aplicação desta Lei devem correr à conta das dotações próprias, consignadas no Orçamento do Estado para o Poder Executivo Estadual.
+
+**Art. 4°** Esta Lei entra em vigor na data de sua publicação, surtindo seus efeitos a partir de 1° de janeiro de 2011.
+
+**Art. 5º** Fica extinta a Gratificação de Risco de Vida paga ao Grupo Ocupacional de Apoio Judiciário - GAJ1700, nos termos da legislação em vigor.
+
+**Art. 6°** Revogam-se as disposições em contrário, em especial, a Lei n° 8.561, de 04 de junho de 2008.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de outubro de 2010; 122° da Proclamação da República.
+
+OSE TARGINO MARANHA
+
+Gorefiador
 
 ## ANEXO I
 
-Cargo' ,,,rnu,,,u -ciIiS.. ~ Valores 1--\_ \_ \_ \_ \_-+-\_ \_-+\_.,----+'~~::;I1' MIJ.2õ11 aUTo: )11 A 2.549.00 2.704,00 Agente de Segurança GAJ-1700 B 2.804.00 2.975.00 3.145.00 PenHenciárla C
+Tabela Subsidio de Grupo Ompacional de Apoio Judiciário - GAl exercido Valores de 2011
 
-Técnico PenKenciário GAJ -1707 I-~\_+-~ :.975.00 .272 .00
+|  |  | JAN-2011 | MAI-2011 | OUT-2011 |
+|---|---|---|---|---|
+|  |  | A | 2.549,00 2.704,00 | 2.859,00 |
+| Agente de Segurança GAJ-1700 |  | B | 2.804,00 | 3.145,00 |
+| Penitenciária |  | C | 3.085,00 | 3.459,00 |
+|  |  | A | 2.549,00 | 2.859,00 |
+| Técnico Penitenciário | GAN -1707 | B | 2.975,00 | 3.145,00 |
+|  |  | C | 3.085,00 3.272,00 | 3.459,00 |
 
-ANExon Tabela Subsidio do Grupo Ocupacional de Apoio Judiciário - GAJ exerclcio de 2012 Cargo 51mbolo Cla""" Va lores JAN-2012 ABR-2012 JULH -2012 A 3.01300 3.16800 3.323 00 Agente de Segurança GAJ-1700 B 3.31500 3.485.00 3.655 00 Penitenciária C 3.64600 3.83300 4.021 00 A I 3.01300 3.16800 3.32300 Técnico Pen~.nciárlo GAJ -1707 B í 3.31500 3.485,00.\_\_ 3.65500 C -r 3.64600 3.83300 4.02100
+## ANEXO II
+
+|  |  |  | ABR-2012 | JULH-2012 |
+|---|---|---|---|---|
+|  |  |  |  | 3.323,00 |
+| Agente de Segurança | GAM-1700 | 3.315,00 | 3.485,00 | 3.655,00 |
+| Penitenciária | C | 3.646,00 | 3.633,00 | 1.023,00 |
+|  | A | 3.013,00 | 3.168,00 |  |
+| Técnico Penitenciário GAN - 1707 | B | 3.315,00 | 3.485,00 | 3.655,00 |
+|  | C | 3.646,00 | 3.833,00 | 4.021,00 |

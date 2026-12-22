@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.131, de 28 de março de 1989
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 é GOV:E:RNO DA PARAÍBA
 
 LEI N.º 5 .131 , de 28 de março de 19 89

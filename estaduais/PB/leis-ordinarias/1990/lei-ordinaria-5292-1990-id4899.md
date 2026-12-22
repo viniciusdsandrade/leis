@@ -13,36 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.292, de 17 de julho de 1990
 
-l~i'
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-, •
+LEI N.° 5.292 , de 17 de julho de 1990
 
-GOV:E:RNO DA PARAÍBA
-
-LEI N. 0 s. 292 , de 17 de julho de 19 90
-
-Reconhece de Utilidade Pública a Associação Beneficente de Minadouro de Tavares-Pb. (ABEM).
+Reconhece de Utilidade Pública a Associação Beneficente de Minadouro de Tavares-pb. (ABEM).
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de utilidade pública a Associação Beneficente de Minadouro de Tavares-Pb. (ABEM).
+**Art. 1º** - Fica reconhecida de utilidade pública a Associação Beneficente de Minadouro de Tavares-Pb. (ABEM) .
 
-**Art. 20** - Revogam-se as disposições em contrário.
+**Art. 2º** - Revogam-se as disposições em contrário.
 
-**Art. 30** - Esta Lei entrará em vigor na data de sua publicação.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAfBA, em João Pessoa, 17 de julho de 1990; 1020 da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de julho de 1990; 102º da Proclamação da República.
 
--l ........\_\_\_\_ 1" ' / (L(/l-~
-
-TARCfSIO DE MIRANDA BURITY
-
-L--
-
-GOVERNADOR
+TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
 Artur Gonçalves Ribeiro Secretário da Justiça
 
 /nvs
 
-1 19 \_%:\_7 1 a \_ t f /\_ \_ tO!GrO\_V\_ERNADOR. JL D llll1161iJNETE CiV
+PUBLICADO Bo 181

@@ -13,36 +13,46 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.310, de 22 de agosto de 2007
 
-Jertifico , para os devidos tin;"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi publicada no DOE, nesta O" ,.. OS' O=t -----,~~==;::::' . -- Gerência ecutiva de Registro de Ai I.P.O,slar)'i0 ri" Casa Civil do Governac,,)f
+vertifico, para os devidos fins,
 
-LEI N° 8.310 ,DE 22 DE AGOSTO DE 2007
+LEI foi publicada no DOE, nesta De.:. 23/08 / 07
+
+Gerência Executiva de Registro de Ai Leaislação da Casa Civil do Governacor
+
+ESTADO DA PARAÍBA
+
+LEI N° 8.310 , DE 22 DE AGOSTO DE 2007
 
 Altera dispositivos da Lei n° 8.250, de 18 de junho de 2007, e dá outras providências.
 
-O G OVERNADOR DO ESTADO DA PARAÍBA:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** O caput e o inciso II do Art. 20 da Lei na 8.250, de 18 de junho de 2007, passam a viger com a seguinte redação:
+**Art. 1°** O caput e o inciso II do Art. 2° da Lei n° 8.250, de 18 de junho de 2007, passam a viger com a seguinte redação:
 
-"A rt. r O Conselho será constituído por 12 (doze) membros, sendo:
+"Art. 2° O Conselho será constituído por 12 (doze) membros, sendo:
 
-1- \_\_.\_ .. .\_... ... ... \_.. \_\_ \_\_\_\_ \_\_\_\_\_ .\_\_.\_ .\_. \_\_\_ .\_\_\_ .\_\_ . \_.... \_..................... \_\_.
+I-....
 
-II - 02 (dois) representantes da Federação das Associações de Municlpios da Paralba; IH - .\_\_ ....... \_\_..... \_\_\_ .. \_\_.. \_.. \_.\_.\_...... \_.. \_....... \_...... \_................. .
+II - 02 (dois) representantes da Federação das Associações de Municípios da Paraíba;
 
-IV - \_..... \_..\_\_.\_.. \_\_\_ \_.. .. \_. \_\_.. \_. \_\_ .. \_....... ... .. ..... ... ..... ... \_........ ... .
+1II -
 
-V - ........................... \_\_............. \_.................................. .
+IV -
 
-VI - ..\_... \_.\_.\_ ... .. .... \_.\_...................... ................ .............. ..
+V-
 
-VII - \_.\_\_ ...... \_\_..\_.\_\_\_ \_.\_..... \_... \_... \_.... \_\_ ............ \_...\_\_ .............. "
+VI - 55
 
-Art. r Esta Lei entra em vigor na data de sua publi caçã0<E.
+VII -
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAíBA, em João Pessoa, 2 2 de agosto de 2007; 119" da Proclamação da República
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação l
 
-) ) Governador
+ESTADO DA PARAÍBA
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, , 22 de agosto de 2007; 119° da Proclamação da República.
+
+CÁSSIO CUNHA LIM Governador

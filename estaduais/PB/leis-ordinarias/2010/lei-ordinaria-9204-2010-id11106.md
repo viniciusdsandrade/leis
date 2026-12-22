@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.204, de 29 de julho de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 '"."í' I~::'.~,.
 
 LEI N° 9 . 204 ,DE 29 DE • "= .. JULHO DE 2010 AUTORIA: DEPUTADO BRANCO MENDES

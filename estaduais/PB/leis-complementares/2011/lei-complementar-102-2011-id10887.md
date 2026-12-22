@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 102, de 24 de novembro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAisA
 
 LEI COMPLEMENTAR N° 102 ,DE 24 DE NOVEMBRO DE 2011 AUTORIA: PODERJUDICIÁRJO

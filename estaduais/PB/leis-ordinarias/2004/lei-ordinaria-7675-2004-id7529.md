@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.675, de 18 de outubro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO DIARIO OFICIAL NESTA DATA Em,\_\_),g\_1\_\_\_À.D /~ .
 
 LEI Nº 1. 675 \* ESTADO DA PARAÍBA

@@ -13,22 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.312, de 29 de dezembro de 2010
 
-C~r t i fit;::J. ;:18, :-,) oz devidos fin~;;, quI? eSH·, Lt::'l ft fl !Jtl bji::: ..:::~::l no r...;c'l: . n ~: !;liJ Da\il -':i.t\l~,UL'~l2.jj.Ç' .\_ ,' \_\_I, .. :..t:,,~.~'~.•aJ:..i..,.~"\ { " (;, ::.-:" ..ç.j.....,... \_ . (;r: : ~::·.d:) c:-.I!cdi'"líJ cl f: R.::'-'~~; : ' . :1... ,- ' OS ~ L tii l ~.I i;HrÍ:jlJ d ;3 .:..:~~ ..; Ch.';; :;\:. .,\ ·..";Ol l~~C~
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N° 9 . 3 1 2 ,DE 29 DE DEZEMBRO DE 2010 AUTORIA: DEPUTADO JOÃO GONÇALVES
+Certifico, para os devidos fins, que este
 
-Heconhece de Utilidade PÚ blica a Uniíio Brasileira de Escritores, Seeçíio da Parníb:l, loculiz:lda no Municípiu de João Pessoa, neste Estudo.
+Lei foi publicada no DCE, nesta Data 30112 1000
 
-O GOVERNADOR DO ESTADO DA PARAÍBA :
+Gertruia Executiva de Rool: 120 0se Legislação da Cape Civis arengo;
 
-Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
+LEI N° 9.312 , DE 29 DE DEZEMBRO DE 2010
 
-Art. 1" Fica reconhecida de Utilidade Pública a Ulúão Brasil eira de Escri tores. Secção da Paraíb a, localizada no Municfpio de João Pessoa, neste Estado,
+AUTORIA: DEPUTADO JOÃO GONÇALVES
 
-Arl. 2° Esta Lei entra em vigor na data de sua publicação,
+Reconhece de Utilidade Pública a União Brasileira de Escritores, Secção da Paraíba, localizada no Município de João Pessoa, neste
 
-PALÁCIO DO GOVERNO DO E.."iTADO DA PARAÍBA . , elll João Pessoa ,29 . ~ \_..
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-de dezembro , de 2010 ; 122° da Proclamação da República. " --
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Goven dor
+**Art. 1°** Fica reconhecida de Utilidade Pública a União Brasileira de Escritores, Secção da Paraíba, localizada no Município de João Pessoa, neste Estado.
+
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pess0a,29 de dezembro, de 2010; 122° da Proclamação da República.
+
+sovernado

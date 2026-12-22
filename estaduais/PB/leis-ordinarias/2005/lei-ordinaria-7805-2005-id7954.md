@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.805, de 16 de setembro de 2005
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 . .. . t 11 .v, '1 - · ~ 1. , .•.::ira os dev'.dos L:...• foi publicada no DOE, nesta· Data
 
 \* ~STADO DA PARAÍBA \_.lt.LO.l~~ ---~~ . r<lnc1a EX«C l ';a da Registro deAk .~ ( • ., Casa Civil do Govcrnadot . LEJN• 1 .aos , DE 16 DE SETEMBRO DE2005

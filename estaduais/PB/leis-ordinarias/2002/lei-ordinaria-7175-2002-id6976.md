@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.175, de 26 de novembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Publicado Diário Oficial DESTA DATA Em .~-6..1.\_l\_L1 a0. GABINETE CIVIL DO GOVERNADOR
 
 ESTADO DA PARAÍBA

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.297, de 16 de agosto de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico. para os devidos fins , que esl< LE! foi pu!.~licada no DOE, nesta Data
 
 -~ .. :ti! 'f;f:. . ~ ~~o, r- "" P> Gcréncin Executiva de r~e9islrn de Atos o Lcr,1.~l::·~~fü, ~!~ C~sa Civil do Govomacor

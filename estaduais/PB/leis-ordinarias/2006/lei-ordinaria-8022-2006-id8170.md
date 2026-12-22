@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.022, de 12 de junho de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 -PUBLICADO NO DIA~IO O~H~IAb. NESTA DATA EM:... J .3.J. . .O~. 06\_ Casa Civil do ~'l§ffiai!J§t
 
 ESTADO DA PARAÍBA

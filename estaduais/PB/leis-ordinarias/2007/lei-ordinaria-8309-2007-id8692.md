@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.309, de 22 de agosto de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Cerfifico, para os devidos fins , :,·.le € f. t
 
 LEI foi publicada nQ. DOE, nesta Data ,)3 I vt I fJ-t IbM Gerência ~eculiva de Registre de Atm.' G

@@ -13,24 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.034, de 08 de maio de 1995
 
-GOVÊ RNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º 6.034 , de 08 de maio de 1995
+LEI N.° 6.034 , de 08 de maio de 1995
 
-Denom ina a Rodov ia Estad ual de Via Expre ssa Marga rida Maria Alves .
+Denomina a Rodovia Estadual de Via Expressa Margarida Maria Alves.
 
-O GOVE RNAD OR DO ESTAD O DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sancion o a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Denom ina de Via Expre ssa Marga rida Maria Al ves, a Rodov ia PB-075 que liga Alago a Grande a Guara bira.
+**Art. 1º** - Denomina de Via Expressa Margarida Maria A1 ves, a Rodovia PB-075 que liga Alagoa Grande a Guarabira.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua pu- blicac ão.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. JQ - Revog am-se as dispo sições em contr ário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA....----.eJI~ João Pesso a, 08 de maio úbli ca.
+|  |  | PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA. João |
+|---|---|---|
+| Pessoa, 08 de | maio | de 1995; 1078 da Proclamação da Repúbli |
 
-CAE/m fxt
+ca.
 
-f>ub üead o i 'i{1 r;o 1 >f1 <'.ifll OE~ST,\ DA-, ,, Em o'( ; o) 9''7 - ' ~~··
+As Mas
 
-Gabin ete Civil do Gover navor e "'~"'
+GOVERNADOR 'EM EXERCICIO
+
+CAE/mfxt Publicado Mário Ob cial
+
+DESTA DATA Em 04105 95. Gablnete Civil do Goveratra

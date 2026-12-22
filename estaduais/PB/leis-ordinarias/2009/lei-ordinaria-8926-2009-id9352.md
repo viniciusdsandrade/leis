@@ -13,22 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.926, de 27 de outubro de 2009
 
-Certifico. para os devidos fins. Que dSlf,
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi publicada no DOE, nesta Date:!
+Certifico, para os devidos fins, que esta
 
-.i;t; iB! 5 c{ GerénCla Executiva de RegIstro deAI"Js 0- l .f>q'~lac" . ~JO d e CIvIl a ~asa · do Goverr;ü(1." ' •.
+LEI foi publicada no DOE, nesta Data 28/10/29
 
-LEI N° 8.926 ,DE 27 DE OUTUBRO DE 2009 AUTORIA: DEPUTADO ASSIS QUlNTANS
+Gerência Executiva de Registro de Atos e Legistação da Casa Civil do Governador
 
-Concede o Título de Cidadã Paraibana à Juíza de Direito Isabella Joseanne Assunção Lopes Andrade de Souza.
+LEI N° 8.926 , DE 27 DE OUTUBRO DE 2009
+
+AUTORIA: DEPUTADO ASSIS QUINTANS
+
+Concede 0 Título de Cidada Paraibana à Juíza de Direito Isabella Joseanne Assunção Lopes Andrade de Souza.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 1" Fica concedido o Título de Cidadã Paraibana à juíza de Direito Isabella Joseanne Assunção Lopes Andrade de Souza.
+**Art. 1º** Fica concedido o Título de Cidadã Paraibana à juíza de Direito Isabella Joseanne Assunção Lopes Andrade de Souza.
 
-Ar!. 2° Esta Lei entra em vigor na data de sua publicação.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de outubro , <\I>-m09;;'121 ° da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de outubro , de 2009; \21° da Proclamação da República.
+
+Governador

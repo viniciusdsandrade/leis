@@ -13,22 +13,32 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.318, de 30 de dezembro de 2010
 
-~ertlflco"para os dovidos fins, que esta EI fOI publicada no DOE, Nesla Dal~, -?1., /.g ,2C)c/
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-• ":r c;k f\_ V ':lÃ ' ~("1G-\ /-' ~ f~ Y, ~er~7cla Execuliva do Reg istro de Atos a eg • ação da Casa Civil do Governador
+Certifico, para os devidos fins, que esta
 
-LEI N° 9,318 ,DE 30 DE DEZEMBRO DE 1010 AUTORIA: DEPUTADO RODRIGO SOARES
+LEI foi publicada no DOE, Nesta Data, 3/ 1.12 12010 liga 5a
 
-Fica autorizado o Poder Executivo a instituir no Estado da Paraíba, o Programa "Paraíba sem Homofobia" c dá outras providências,
+Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
 
-o GOVERNADOR DO ESTADO DA PARAí~A: Faço sabel' que o Poder Lcgislativo dCC1'cta c cu sanciono a seguinte Lei:
+LEI N° 9.318 , DE 30 DE DEZEMBRO DE 2010
 
-Ar!. 1" Fica autorizado o Poder Executivo a instituir no âmb ito do Es tado da Paraíba, vinculado a Secretaria de Estado do Governo - Casa ,Civil do Governador, o Programa Estadual Promoção da Cidadan ia e Direitos Humanos de Lésbicas , Gays . Bissexuais, Traves tis e Transex l1uis "Pm'aíba sem Homofobia", com o objetivo de viab il izm' o acesso a políticas públicas dc enfrenlamenlO a discriminação . a vi olência homofóbica c a promoção da cidadania plena de lésbicas. gays. bissexuais, travestis e u'ansexuais - LGBT.
+AUTORIA: DEPUTADO RODRIGO SOARES
 
-**Art. 2°** As dotações neccssárias para execução das ações previstas, será consignada na LDO/PPNLOA, no orçamento da Secretaria de Estado do Governo,
+Fica autorizado o Poder Executivo a instituir no Estado da Paraíba, o Programa "Paraíba sem Homofobia" e dá outras providências.
 
-Ar!. 3" Esta Lei entra em vigor na data de sua publicação,
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-**Art. 4°** Rcvogmn-se as disposições em contrário,
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-PALÁCIO DO GOVERNO DA PARAÍBA. em João Pessoa, ..3.0 .... de ....... .. .... .... de 20 10,1220 ano da Proclamação da República e 1900 da Independência , dezembro
+**Art. 1°** Fica autorizado o Poder Executivo a instituir no âmbito do Estado da Paraíba, vinculado a Secretaria de Estado do Governo - Casa.Civil do Governador, o Programa Estadual Promoção da Cidadania e Direitos Humanos de Lésbicas, Gays, Bissexuais, Travestis e Transexuais "Paraíba sem Homofobia", com o objetivo de viabilizar o acesso a políticas públicas de enfrentamento a discriminação, a violência homofóbica e a promoção da cidadania plena de lésbicas, gays, bissexuais, travestis e transexuais - LGBT.
+
+**Art. 2°** As dotações necessárias para execução das ações previstas, será consignada na LDO/PPA/LOA, no orçamento da Secretaria de Estado do Governo.
+
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação.
+
+**Art. 4°** Revogam-se as disposições em contrário.
+
+PALÁCIO DO GOVERNO DA PARAÍBA, em João Pessoa, .30... de .... de 2010, 122º ano da Proclamação da República e 190° da Independência. dezembro
+
+GOVERNADOR

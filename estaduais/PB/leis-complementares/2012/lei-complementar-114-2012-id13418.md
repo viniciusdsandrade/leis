@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 114, de 14 de dezembro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N° 114 , DE 14 DE DEZEMBRO DE 2012 AUTORIA: PODER JUDICIÁRiO
 
 Altera o inciso lU, do art. 9° e o art.13 das Disposições Transitórias da Lei Complementar nO 96, de 3 de dezembro de 2010.

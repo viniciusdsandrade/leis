@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.424, de 07 de dezembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 8 .424 '\* ESTADO DA PARAÍBA
 
 ,DE 07 DE DEZEMBRO DE 2007

@@ -13,31 +13,33 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.582, de 19 de maio de 1992
 
-GOVÊ RNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º s. 582 , de 19 de maio de 19 92
+LEI N.° 5.582 , de 19 de maio de 1992
 
-Recon hece como Cidadã o Paraib ano o Cel. Renato Macár io de Brito .
+Reconhece como Cidadão Paraibano Cel. Renato Macário de Brito.
 
-O GOVE RNAD OR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Art. lQ - Fica reconh ecido como Cidadã o Paraib ano o Cel. Renato Macár io de Brito .
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 2Q - Esta Lei entra rá em vigor na data da sua pu blicaç ão.
+**Art. 1º** - Fica reconhecido como Cidadão Paraibano o Cel. Renato Macário de Brito.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 19 de maio de 1992; 104Q da Procla mação da Repúb lica.
+**Art. 2º** - Esta Lei entrará em vigor na data da sua pu blicação.
 
-Inaldo Rocha Leitão Secre tário da Cidad ania e Justiç a
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de maio de 1992; 104º da Proclamação da República.
 
-José Soare s Nuto Secre tário das Finanç as
+RONALDO CUNHA GOVERNADOF
 
-Migue l Barre iro Neto Secre tário da Agric ultura , Irriga ção e Abaste cimen to
+Inaldo Rocha Leitão Secretário da Cidadania e Justiça
 
-CAE/n vs
+José Soares Nuto Secretário das Finanças
 
-lm JC A. 00 NO D. OFICIA L DESTA DATA .. . ti f J. (} j' I lt""" L/I ...a lN ET E Clv 'IL DO
+Miguel Barreiro Neto Secretário da Agricultura, Irrigação e Abastecimento
 
-Marcos Benjamin Soares Secretário da Segurança Pública
+CAE/nvs MALICADO NO D. OFICIAL
+
+DESTA DATA 201. 05 / 1592 ASSINETE CIVE DO GOVERNADOR Marcos Benjamin Soares Secretário da Segurança Pública
 
 Sebastião Guimarães Vieira Secretário da Educação e Cultura
 

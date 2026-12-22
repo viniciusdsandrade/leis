@@ -13,22 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.544, de 10 de janeiro de 1992
 
-GOVÊRN O DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.544 , de 10 de janeiro de 19 92
+LEI N.° 5.544 , de 10 de janeiro de 1992
 
-Denomin a de Malaqui as Batista Feitosa , a Escola Estadua l de 10 Grau de São Se bastião do Umbuzei ro e dá outras providência s.
+Denomina de Malaquias Batista Feitosa, a Escola Estadual de 18 Grau de são se bastião do Umbuzeiro e dá outras providências.
 
-O GOVERN ADOR DO ESTADO DA PARAÍBA : Faço saber que o Poder Legislativo decreta e cu sanc10no a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
 
-Art. lO - Fica denomin ada de Malaqui as Batista Feitosa, a Escola Estadua l de lo Grau de São Sebastiã o do Umbuzei ro, no municíp io do mesmo nome.
+**Art. 1º** - Fica denominada de Malaquias Batista Feitosa, a Escola Estadual de 18 Grau de São Sebastião do Umbuzeiro, no município do mesmo nome.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publicaç ão.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
 
-**Art. 30** - Revogam -se as disposiç ões em contrár io.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 10 de janeiro de 1992; 1040 da Proclam ação da Repúbli ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 10 de janeiro de 1992; 1048 da Proclamação da República.
 
-::AE/nvs
+ONALDO CANHA LIM GOVERNADOR
 
-Kn~L. .r-:. ' ' .·'.·) ~:o D. OFICIAL ·, (A D A T A '•--)L J\_o)\_. --·-1 i~ G. U! Nl !T E Ci v'l L DO GOVERNADO!I.
+sebastião Guimarães Vieir Secretário da Educação e Cultura
+
+CAE/nvs PUBLICO NO D. OFICIAL
+
+•LA DATA Ta/ 01 /1092 GIRINETE CIVIL DO GOVERNADOR

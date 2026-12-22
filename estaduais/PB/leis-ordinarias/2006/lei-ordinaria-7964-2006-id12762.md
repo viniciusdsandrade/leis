@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.964, de 06 de abril de 2006
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO NO olARIO OFlcl NESTA DATA .4.. \_j(}Q ECM:...3.......I..
 
 LEI N° 7.964 '\* ESTADO DA PARAÍBA ,DE 06 DE abril asa Civil do GovernadQ(

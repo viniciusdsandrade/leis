@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.628, de 09 de setembro de 1970
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Ccr( •. ... ~-.., r- r"' irl4"" fi'l':' I que esta lC Data d-21 05,.{ 1, o dJ~ GOV~RNO DA PARA lBA Jf
 
 • 3. 628 , de 09 de s etembro de 1970

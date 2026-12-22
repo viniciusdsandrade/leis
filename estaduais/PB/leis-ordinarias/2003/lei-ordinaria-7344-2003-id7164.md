@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.344, de 17 de junho de 2003
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLJCADO DIÁRIO OFICIAL ''[:STA 9ATA
 
 LEI N.º 7 .344 I DE • ESTADO DA PARAÍBA

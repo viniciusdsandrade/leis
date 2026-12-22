@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.447, de 22 de abril de 1997
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Crnmoú, pm m ám $m fim,%m mo
 
 Nesta O .......... e Leaislaçlo da Casa Civfl do Gcverrado ESTADO DA PARAÍBA

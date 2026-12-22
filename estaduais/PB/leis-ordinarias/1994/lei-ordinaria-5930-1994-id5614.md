@@ -13,40 +13,42 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.930, de 29 de abril de 1994
 
-(;OVERl\'U li 1);\ r'i\R:\lLJA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI ;'\0 5.930 ,ele 29 ele abril de [')94
+LEI N.º 5.930 , de 29 de abril de 1994
 
-CRIA o HUNIClPIO DE CURRAL DE CHIA E DÂ OUTRAS PROVIDI':NCIAS
+CRIA O MUNICÍPIO DE CURRAL DE CIMA E DA OUTRAS PROVIDÊNCIAS
 
-o GOVEI~N(\DOR DO ESTADO DA PA~A1BA: Faço sa ber que Q Pode r Legislativo decreta c e u S;JIlClOIHI n sc~ uint e L~i:
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art . lQ - Fica criado o Município de Curral de Cima , desmembrado do Hunicipio de Mamanguape , tendo por sede o povoad o de igua l nome , e l evado à categoria de cidade.
+**Art. 1º** - Fica criado o Município de Curral de Cima, desmembrado do Município de Mamanguape, tendo por sede o povoado de igual nome, elevado à categoria de cidade.
 
-Parigrafo 6nico - Os limites do Municipio de Curral de Cima são os seguintes:
+**Parágrafo único** - Os limites do Município de Curral de Cima são os seguintes:
 
-I - Ao Norte , pelo Município de Jacaraú, a partir do ponto em que o Rio Camaratuba penetra no munic í pio d e Mamangua - pe, daí segue o curso de referido rio até a propriedade jardim;
+I - Ao Norte, pelo Município de Jacaraú, a partir do ponto em que o Rio Camaratuba penetra no município de Mamanguape, dai segue o curso de referido rio até a propriedade jardim;
 
-11 - Ao Sul , pelo Municipio de Itaporo r oca ,a par - tir do lugar em que o Rio Itapec erica ou Ipióca corta os limites com Município de Caiçara, seguindo o curso desse rio ati o ponti - lhão na estrada da Campinas - It apororoca ;
+II - Ao Sul, pelo Município de Itapororoca,a partir do lugar em que o Rio Itapecerica ou Ipióca corta os limites com Município de Caiçara, seguindo o curso desse rio até o ponti- 1hão na estrada da Campinas-Itapororoca;
 
-111 - A Leste, com O Município de ~lamangua pe , come - çando no Rio Camaratuba no lugar em que a propriedade jardim faz limites com a propriedade Brejinho, segue os limites das referidas propriedades , rumo sul , até atingir a estrada do Tabu l e iro , deste ponto continuando em linha reta até O Engenho Laranjeiras , compre - endido no Municrpio ora criado ; desse linha r eta
+III - A Leste, com o Município de Mamanguape, comecando no Rio Camaratuba no lugar em que a propriedade jardim faz limites com a propriedade Brejinho, segue os limites das referidas propriedades , rumo sul, até atingir a estrada do Tabuleiro, deste ponto continuando em linha reta até o Engenho Laranjeiras, compreendido no Município ora criado; desse ponto continua em linha reta
 
-CAE/vls
+CAE/ vls 05 05 94
 
-Fl. 02
+Vitema
 
-até encontrar o pontilhão do Rio Ip~óca , na estrada Itapororoca - Campinas , já referidoi
+F1.02
 
-IV . - A Oeste , com O Município de Caiçara começando no ponto e m que o Rio Camaratuba penetra no Município de Mamanguape; daí obedece os a tuais limites Mamanguape/ Caiçara ru mo su l, até o ponto em que o Rio It a pecerica, ou Ipióca, corta os limites com Caiçara.
+até encontrar o pontilhão do Rio Ipióca, na estrada Itapororoca - Campinas, já referido;
 
-Art . 20 - O Mun~cipio de Curral de Cima passa a integrar a Comarca de f\1amanguape.
+IV. - A Oeste, com o Município de Caiçara começando no ponto em que o Rio Camaratuba penetra no Município de Mamanguape; daí obedece os atuais limites Mamanguape/ Caiçara rumo sul, até o ponto em que o Rio Itapecerica, ou Ipióca, corta os limites com Caiçara.
 
-Art . 3Q - A instalação do Município dar - se - á em 1 0 de janeiro , com a posse do Prefeito, Vice - Prefeito e Vereadores , eleitos em pleito direto e simultâneo com os demais municípios do País .
+**Art. 2º** - O Município de Curral de Cima passa a integrar à Comarca de Mamanguape.
 
-Art . 40 - Esta Lei entra em vigor na data de sua publicação .
+**Art. 3º** - A instalação do Município dar-se-á em 1º de janeiro, com a posse do Prefeito, Vice-Prefeito e Vereadores, eleitos em pleito direto e simultâneo com os demais municípios do País.
 
-Art . SQ - Revogam - se as disposiç6es em contrário .
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação.
 
-PALÂCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 29 d e abril de 1994;106Q da Proclamação da Repúbll ca .
+**Art. 5º** - Revogam-se as disposições contrário.
 
-f2-.;v- C1CERO DE GOVERNADOR
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de abril de 1994;1062 da Proclamação da Repúbli ca.
+
+CICERO DE LUCENA/F GOVERNADOR

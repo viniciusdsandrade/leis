@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.668, de 16 de setembro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 .\* ~ .PUlU...lli,·:twu ,;,.·:;wt"U:h.\_,; JfiCIAL NESTA DATA + 9 &ti
 
 LEI Nº 7. 668 •

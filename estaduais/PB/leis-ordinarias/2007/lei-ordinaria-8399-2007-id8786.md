@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.399, de 27 de novembro de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ,. . ·::rtlfico, para os devidos fins, que esta &i ilB ;..[J puLda no DOE, nesta Data rt 1 J\_m?
 
 LEI N° 8.399 - ESTADO DA PARAÍBA

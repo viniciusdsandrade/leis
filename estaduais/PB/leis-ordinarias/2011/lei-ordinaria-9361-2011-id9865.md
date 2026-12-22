@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.361, de 01 de junho de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico para os devidos fins, que esta
 
 LEI f~i publ!G2Id~! no DO~~', J:.i)j l/f ... (xclf Nes'a Da\2. \_L~, C~é"-,0,\_: 0 \_ (créncia Executiva de l';'êlL' i -,I 1,1 ,-" 'o,,'. '.0 d legislação da Casa Civil do,) GuvernadDr

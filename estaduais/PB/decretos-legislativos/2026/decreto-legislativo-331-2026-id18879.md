@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 331, de 21 de maio de 2026
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAÍBA ASSEM BLÉIA LEGISLATIVA “Gabinete da Presidência”
 
 DECRETO LEGISLATIVO N° 331, DE 21 DE MAIO DE 2026

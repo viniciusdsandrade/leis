@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.591, de 26 de junho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N" 8.591 , DE 2n DE JUNHO DE 2008
 
 Institui o Plano de Cargos, Carreira e Remuneração dos servidores efetivos do Instituto de Terras e Planejamento Agrícola do Estado da Paraíba - INTERPA, criado pela Lei n• 5.517, de 28 de novembro de 1991, e define normas para sua consolidação.

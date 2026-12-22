@@ -13,28 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.722, de 22 de abril de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ll GOVERNO DA PARAÍBA
 
 LEI N.º 5. 722 ' de 22 de abril de 19 93
 
-Recon hece de Utili dade Públi ca a Associa ção Evan gélic a de Enco ntro de Ca sais com Crist o,com sede em Jagu ari- be, João Pesso a-Pb.
+Reconhece de Utilidade Pública a Associação Evangélica de Encontro de Ca sais com Cristo,com sede em Jaguaribe, João Pessoa-Pb.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decret a e eu sancio no a seguin te Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica recon hecid a de utilid ade públi ca a Assoc iação Evan gélic a de Enco ntro de Casai s com Cristo -ASE EC des ta cidad e, entid ade esta com sede prov isóri a à Av. Prefe ito Osvaldo Pesso a, 416, Jagua ribe.
+Art. lQ - Fica reconhecida de utilidade pública a Associação Evangélica de Encontro de Casais com Cristo -ASEEC des ta cidade, entidade esta com sede provisória à Av. Prefeito Osvaldo Pessoa, 416, Jaguaribe.
 
-Art. 2Q - Esta Lei entra rá em vigor na data de sua publi cação .
+Art. 2Q - Esta Lei entrará em vigor na data de sua publicação.
 
-Art. 3Q - Revog adas as dispo siçõe s em contr ário.
+Art. 3Q - Revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍ BA, em João Pesso a, 22 de abril de 1993; 105Q da Procl amaç ão da Repú blica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pesso a, 22 de abril de 1993; 105Q da Procl amaç ão da Repú blica.
 
 /
 
 /R~ALDO CUNH ( GOVERNADOR
 
-Inald o Rocha Leitã o Secre tário da Justi ça, Cidad ania e Meio Ambi ente
+Inaldo Rocha Leitão Secretário da Justiça, Cidadania e Meio Ambiente
 
-CAE/n vs
+CAE/nvs
 
 ,· ~TEC

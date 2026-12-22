@@ -13,66 +13,80 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.252, de 11 de abril de 1990
 
-~Ji ~- GOV.f.:RNO DA PARAlBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.252 , de 11 de abril de 1990
+LEI N.° 5.252 , de 11 de abril de 1990
 
-Dispõe sobre os valores iniciais dos níveis de venciment o do Grupo Ocupacion al Serviços de Saúde das Fundações mantidas pelo Estado, e dá outras providênc ias.
+Dispõe sobre os valores iniciais dos níveis de vencimento do Grupo Ocupacional Serviços de Saúde das Fundações mantidas pelo Estado, e dá outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 19** - Os valores dos níveis iniciais de venciment o dos integrante s do Grupo Ocupacion al Serviços de Saúde da Fundação Estadual do Bem Estar do Menor "Alice de Almeida" e da Fundação de Saúde do Estado da Paraíba, passam a ser, a partir de 19 de fevereiro de 1990, os constante s dos Anexos I e II, a esta Lei.
+**Art. 1º** - Os valores dos níveis iniciais de vencimento dos integrantes do Grupo Ocupacional Serviços de Saúde da Fundação Estadual do Bem Estar do Menor "Alice de Almeida" e da Fundação de Saúde do Estado da Paraíba, passam a ser, a partir de 19 de fevereiro de 1990, os constantes dos Anexos I e II, a esta Lei.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publicaçao.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 39** - Revogam-s e as disposiçõ es em contrário .
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 11 de abril de 1990; 1029 da Proclamaç ão da República .
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 11 de abril de 1990; 1028 da Proclamação da República.
 
-I ~....;;...- (/.),\_\_ / l,,.- TARcf sio DE MIRANDA BURiiY GOVERNADOR
+Tanninia(3 TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
 Gilvan Amorim Navarro Secretário da Saúde
 
-/nvs
+/nvs i:"!
 
-'1 l •• r 1, ·.) :\ o:·;c1AL
+\* A DECIAL
 
-CAZ.Ji'il:T! ;; ,L D O GOVERN ADO&
+Em 12: 07/199 GABINETE
 
-ANEXO: I TABELA: ÚNICA FUNDAÇÃO ESTADUAL DO BEM ESTAR DO MENOR ALICE DE ALMEIDA - FEBEMAA
+IVIL DO GOVERNADOR
+
+ANEXO: I TABELA: ÚNICA FUNDAÇÃO ESTADUAL DO BEM ESTAR DO MENOR ALICE DE ALMEIDA - FEBEMAA GRUPO OCUPACIONAL: SERVIÇOS DE SAÚDE
 
 CATEGORIA FUNCIONAL NÍVEL INICIAL DE VENCIMENTO
 
-Assistente Social Enfermeiro Psicólogo 14.028,00 Nutricionist a Dentista
+Assistente Social Enfermeiro Psicólogo 14.028,00
 
-~
+Nutricionista Dentista
 
-TABELA: 1 FUNDAÇÃO DE SAÚDE DO ESTADO DA PARAÍBA - FUSEP GRUPO OCUPACIONAL SERVIÇOS DE SAÚDE NÍVEL SUPERIOR
+TABELA: 1
 
-Medico Odontólogo Enfermeiro Fisioterap euta Farmacêut ico SSAF-I 14.028,00 Bioquímic o Assistente Social Nutricion ista Psicólogo
+GRUPO OCUPACIONAL SERVIÇOS DE SAÚDE NÍVEL SUPERIOR
 
-1:·
+CATEGORIA FUNCIONAL CÓDIGO VENCIMENTO
 
-TABELA: 2 FUNDAÇÃO DE SAÚDE DO ESTADO DA PARAÍBA - FUSEP
+Medico Odontólogo Enfermeiro Fisioterapeuta Farmacêutico SSAF-I 14.028,00 Bioquímico Assistente Social Nutricionista Psicólogo
 
-NÍVEL INTERMEDIÁRIO
+TABELA: 2
 
-Técnico de Enfermagem Técnico de Laboratório SSAF-II 3.100,00 Técnico de Raio X Técni·co em Saneamento
+GRUPO OCUPACIONAL: SERVIÇOS DE SAÚDE NÍVEL INTERMEDIÁRIO
 
--f
+| CATEGORIA FUNCIONAL | CÓDIGO | VENCIMENTO |
+|---|---|---|
+| Técnico de Enfermagem |  |  |
+| Técnico de Laboratório |  |  |
+| Técnico de Raio x | SSAF-II | 3.100,00 |
 
-TABELA: 3 FUNDAÇÃO DE SAÚDE DO ESTADO DA PARAÍBA - FUSEP
+Técnico em Saneamento
 
-NÍVEL MÉDIO
+TABELA: 3
 
-Auxiliar de Enfermagem Auxiliar de Laboratório SSAF-III 2.700,00 Auxiliar de Raio X
+GRUPO OCUPACIONAL: SERVIÇOS DE SAÚDE NÍVEL MÉDIO
 
-+
+| CATEGORIA FUNCIONAL | CÓDIGO | VENCIMENTO |
+|---|---|---|
+| Auxiliar de Enfermagem |  |  |
+| Auxiliar de Laboratório | SSAF-III | 2.700,00 |
 
-TABELA: 4 FUNDAÇÃO DE SAUDE DO ESTADO DA PARAÍBA - FUSEP
+Auxiliar de Raio X
 
-NÍVEL BÁSICO
+TABELA: 4
 
-Atendente Protético SSAF-IV 2.200,00 Parteira
+GRUPO OCUPACIONAL: SERVIÇOS DE SAÚDE NÍVEL BÁSICO
 
-~
+| CATEGORIA FUNCIONAL | CÓDIGO | VENCIMENTO |
+|---|---|---|
+| Atendente |  |  |
+| Protético | SSAF-IV | 2.200,00 |
+
+Parteira

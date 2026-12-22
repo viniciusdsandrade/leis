@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.653, de 06 de setembro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEINº 7.653 ' DE o6 DE SETEMBRO DE2004
 
 Dispõe sobre o Conselho Estadual de Educação e dá outras providências

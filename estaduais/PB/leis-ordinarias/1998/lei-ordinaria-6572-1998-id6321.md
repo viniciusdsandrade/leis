@@ -13,40 +13,56 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.572, de 03 de fevereiro de 1998
 
-l•:ST1\l>O l>i\ PAHi\Íll1\ ASSEl\I Bl.ÉIA LE<;fSl.ATI\' A ( ·a.\o 1/e J..j>il1.iL·;,, J'e·'·'º"
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-J ,EJ N.º 6.572, tlc O.l tlc ÍC\'crciro 1k lfJ9H.
+LEI N.° 8.572, de 003 de fevereiro de 1998.
 
-1Je110111ina de LJenjamim Maranhão •.1 J Juspilal de L>una Inês, . e d<i outras pwv id0m:i as.
+Denomina de Benjamim Maranhão •) Hospital de Dona Inês, e dá outras providências.
 
-O PRESIDENTE DA ASSEJ\tJBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA: faz saber que 11 Assembléia Legislativa ap1·ovou e eu, fulcrado nos Panígr11fos 3º e 7º do Arligo 65, da Constituição Esladual, Promulgo a seguinte Lei:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAIBA: faz saber que a Assembléia Legislativa aprovou e cu, fulcrado nos Parágrafos 3° e 7º do Artigo 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-Art. 1" - 1-ica denominado de "l:lenjamim Maranhão" o I lospital de Dona Inês. localizado no Município de Dona Inês. neste Estado.
+**Art. 1º** - fica denominado de "Benjamim Maranhão" o
 
-A11. 2''- Esta lei entra em vigor na data de sua publicaçoão.
+I lospital de Dona Inês, localizado no Município de Dona Inês, neste Estado
 
-Art. 3" - Revogam-se as disposições em contrário.
+**Art. 2°** - Esta Lei entra em vigor na data de sua publicação.
 
-Paço da Assembléia legislativa cio t=slaclo ela Paraiba, João Pessoa em 03 de feverei · de 1993.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PUBLICADO NO D.O. DE ll.02.98 BEl'UllLICADO POR INCORREÇÃO
+Paço da Assembléia Legislativa do Estado da Paraíba,
 
-"l'tl, . .
+Joso Pessoa om 03 de fevereiro ne 1987,
 
-' '• .
+Lui:
 
-F.STAOO DA PARAÍRA ASSEMBI .Í:IA 1.EGISl.ATIVA <\_ ·a.;.,u tft?- /..j>ifât.··ú> J•e.t;.,,>ü
+INALDO LEITÃO
 
-J.ET N. º 6.572, ele 03 ele fevereiro ele 1998.
+Presidente
 
-Uenomina d~ llenia111i111 Maranhão•) Hospital de Uona Inês. e dü outras providências.
+PUBLICADO NO D.O. DE 11.02.98 REPUBLICADO FOR INCORREÇÃO 1 1998 one Vital 1199 ue
 
-O PRESIDENTE DA ASSEl\IBLÉJ.\ LEGISLA TIVA UO l;SlAUO UA PAR.A.iBA: faz sabei· que a Assembléia Legislativa a11rovot1 teu, fuk1·ado nos Vaníg1·afo~ 3º e 7º, da ( oostiluii;iio Esla<loal, Promulg1ra seguinte Lei:
+Publicado Diario Oticial ORTA DATA 1/ O6 92 SUNET CIVI
 
-Art. 1" - 1-ica denominado de "l:Jenjamim Maranhão" o l lospital de Dona Inês, localizado no Município de Dona Inês. neste Estado.
+ESTADO DA PARAÍBA
 
-Art. 2°- Esta Lei entra em vigor na data de sua publicação
+ASSEMBLÉIA LEGISLATIVA
 
-**Art. 3º** - Revogam-se as disposições em contrãrio.
+Casa de lepitácio Pessoa
 
-Paço da Assembléia Legislativa cio Estado ela Paraíba, João Pessoa em 03 de feverei de 1998.
+L.EI N.° 6.572, de 13 de fevereiro de 1998.
+
+Denomina de Benjamim Maranhão o Hospital de Dona Inês. e dá outras providências.
+
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA: faz saber que a Assembléia Legislativa aprovou e eu, fulerado nos Parágrafos 3° e 7º, da Constituição Estadual, Promulgo a seguinte lei:
+
+Art. 1"' - Fica denominado de "Benjamim Maranhão" o I lospital de Dona Inês, localizado no Município de Dona Inês, neste Estado
+
+**Art. 2°** - Esta Lei entra em vigor na data de sua publicação
+
+**Art. 3°** - Revogam-se as disposições em contrário.
+
+Paço da Assembléia Legislativa do Estado da Paraiba, João Pessoa em 03 de fevereiro de 1998.
+
+( носійно
+
+Presidente

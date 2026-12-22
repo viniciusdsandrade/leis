@@ -13,28 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.103, de 02 de dezembro de 1988
 
-~Ji ~- GOVf:RNO DA PARAÍB A
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N.º s. 10 3 , de m2 de dezembro de 1988
+LEI N.° 5.103 , de 02 de dezembro de 1988
 
-Autoriza a abertura de Crédito Especia l para os fins que especif ica.
+Autoriza a abertura de Crédito Especial para os fins que especifica.
 
-O GOVERNADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-Art. lQ - Fica o Poder Executiv o autoriza do a abrir Crédi to Especia l no valor de Cz$ 3.400.00 0.000,00 (três bilhões e quatroce ntos milhões de cruzado s), destinad o ao Aumento de Capital da Empresa Serviço Estadua l de Transpo rtes Urbanos S/A - SETUSA.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir Crédi to Especial no valor de Cz$ 3.400.000.000,00 (três bilhões e quatrocentos milhões de cruzados), destinado ao Aumento de Capital da Empresa Serviço Estadual de Transportes Urbanos S/A - SETUSA.
 
-Art. 2Q - Os recursos para abertura do Crédito de que trata o artigo anterio r são os previsto s no art. 43, da Lei Federal 4.320/64 , combinad o com o art. 108, da Lei Estadua l no 3.654/71 .
+**Art. 2º** - Os recursos para abertura do Crédito de que trata o artigo anterior são os previstos no art. 43, da Lei Federal 4.320/64, combinado com o art. 108, da Lei Estadual nº 3.654/71.
 
-Art. 3Q - Esta Lei entra em vigor na data de sua publicaç ão.
+**Art. 3º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 40** - Revogam -se as disposiç ões em contrár io.
+**Art. 4º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 02 de dezembro de 1988; 1000 da Proclama ção da Repúbli ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, de dezembro de 1988; 1008 da Proclamação da República.
 
-\_5~ \_\_\_, '.'. (P,,,,. 'lr TARC!SIO DE MIRANDA BURITY I
+TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
-Joseride ilveira de Lucena Secretá Finanças
+Joseride ›liveira de Lucena secretário das Financa.
 
-IAL PUBLICADO NO D. OFIC Di ''iT ,\ DA TA q\_.;3 / \_\_ \_.('.<.?\_\_\_\_ / 19 p, j Em \_\_
+Hệlio Papedes cunha Lima Secretário de manso lues e Obras PUBLICADO NO D. OFICIAL
 
-CA BIN , 11 • í\'. L DO
+DESTA DATA
+
+Em 031 12/1988 GABINI IT: : iVIL DO GOVERNADOR

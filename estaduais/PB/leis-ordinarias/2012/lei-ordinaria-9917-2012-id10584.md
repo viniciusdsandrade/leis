@@ -13,22 +13,43 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.917, de 21 de novembro de 2012
 
-t .:; I r.-o, M··!, :',· .. ,t· " ", ~.,. i:· ::" '. ' '"·'j '; i ·' ·.l··· ·: A~ . ,o0"(h' ~ ,:.'. ...;.. .... ... ~ . ~.- \_' 0'0' ; ' 0'7 .0\ ............ ... ... .. 'v. 0\ ......... -:;0\ .: : ': , . 1 : : '. I ." I. . v '" ..:. '.1:, ~ ;.; ~ ·':9; :i: : I ; ·:, ' : : .: ..:;•.. . ',. :,' I .·l.;:: ..·. /{l :.:.\..
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-ESTADO DA PARAíBA
+Cordilico, para os devidos fos, que cala
 
-LEI N° 9.917 ,DE 2 1 DE NOVEMDRO DE 2012 AUTORIA: DEPUTADO GERVÁSIO MAIA
+- 12
 
-Concede o Titulo de Cidadão Paraibano ao Senhor Doutor Mnrio Ângelo Leitão Fmtn.
+Comu Vera dicia sor
 
-O GOVERNADOR DO ESTADO DA PARAÍBA :
+|  |  |  | ü :3000 | 1 Cor:102 |
+|---|---|---|---|---|
+|  |  |  | ESTADO DA PARAÍBA |  |
+| LEI N° | 9.917 | , DE 21 | DE NOVEMBRO | DE 2012 |
 
-Faço saber que o Podcr Legislativo decreta e cu sanciono li seguinte Lei:
+AUTORIA: DEPUTADO GERVÁSIO MAIA
 
-Art. 1U Fica concedido o Titulo de C icladfio P~raiba no ao Doutor Mári o Ângelo Lcitào forota , pelos rele va ntes e notórios se rviços prestados ao Estado.
+Concede o Titulo de Cidadão Paraibano ao Senhor Doutor Mário Ângelo Leitão Frota.
 
-Art. 2" Esta Lei entra em vigor na uata da sua publicação.
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARA LBA, em João Pessoa, 21 de P,oc',m,,'o do \t'~ , ,de 2012; 124 0 da
+Faço saber que o Poder Legislativo decreta e eu
 
-lUCARDO VlEIRA COUTiNHO Governador
+sanciono a seguinte Lei:
+
+**Art. 1°** Fica concedido o Titulo de Cidadão
+
+Paraibano ao Doutor Mário Ângelo Leitão Frota, pelos relevantes e notórios serviços prestados ao Estado.
+
+**Art. 2°** Esta Lei entra em vigor na data da sua
+
+publicação.
+
+PALÁCIO DO GOVERNO DO ESTADO DA
+
+PARAIBA, em João Pessoa, 21 de novembro , de 2012; 124° da Proclamação da República.
+
+brando latin
+
+RICARDO VIEIRA COUTINHO
+
+Governador

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.751, de 02 de abril de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 8 - 7S1 ,DE 02 DE AnRIL DE 2009
 
 Reconhece de Utilidade Pública Estadual o Centro de Reintegração e Capacitação Fabiana Maria Lobo da Silva CEIFA, localizado DO Município de Pombal, neste Estado.

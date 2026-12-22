@@ -13,22 +13,36 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 58, de 15 de abril de 2025
 
-CWtííeo, para os devidos fins, que e$te DOCUMENTO foi puMicadi ao DOE, ---------- -
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-ASSEM BLÉIA Gm\* « “ Emotiva dt Registro de Atos e LEGISLATIVA Ufhlaeio da Casa Civil do Governador 00 ESTADOD\* PARAÍBA
+Certifico, para os devidos fins, que este DOCUMENTO foi publicado no DOE, Nesta Date 16 1 04 1202E a aura
 
-C A SA D E E P IT Á C IO P E SSO A G A B IN E T E D A P R E SID Ê N C IA
+ASSEMBLEIA Gerência Executiva de Registro de Atos e LEGISLATIVA DO ESTADO DA PARAÍBA Legislação de Casa Civil do Governader
 
-E M E N D A C O N S T I T U C I O N A L N ° 5 8 , D E 15 D E A B R I L D E 2 0 2 5 .
+CASA DE EPITÁCIO PESSOA GABINETE DA PRESIDÊNCIA
 
-A lte r a o a r tig o 136 da C o n s titu iç ã o do E s ta d o d a P a r a íb a .
+EMENDA CONSTITUCIONAL N° 58, DE 15 DE ABRIL DE 2025.
 
-A M E S A D A A S S E M B L É IA L E G IS L A T IV A D O E S T A D O DA nos termos do § 3o do art. 62 da Constituição Estadual, promulga a P A R A ÍB A , seguinte Emenda Constitucional:
+Altera o artigo 136 da Constituição do Estado da Paraíba.
 
-A r t. I o O inciso II do § 2o do art. 136 da Constituição do Estado passa a vigorar com a seguinte redação:
+A MESA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAÍBA, nos termos do § 3º do art. 62 da Constituição Estadual, promulga a seguinte Emenda Constitucional:
 
-“II - o exercício da advocacia contra a Fazenda Pública Estadual da Paraíba; (NR)
+**Art. 1°** O inciso II do § 2° do art. 136 da Constituição do Estado passa a vigorar com a seguinte redação:
 
-A r t. 2o Esta Emenda Constitucional entra em vigor na data da sua publicação.
+"II - o exercício da advocacia contra a Fazenda Pública Estadual da Paraíba; ". . (NR)
 
-Paço da Assembléia Legislativa do Estado da Paraíba, “ C asa de E p itá c io P e s s o a ” , João Pessoa, 15 de abril de 2025.
+**Art. 2°** Esta Emenda Constitucional entra em vigor na data da sua publicação.
+
+Paço da Assembleia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pessoa, 15 de abril de 2025.
+
+Cont
+
+DEP. ADRIANO CALDINO
+
+Presidente
+
+1 21-
+
+DEP. EDUARDO CARNEIRO
+
+1° Secretário 2° Secretário

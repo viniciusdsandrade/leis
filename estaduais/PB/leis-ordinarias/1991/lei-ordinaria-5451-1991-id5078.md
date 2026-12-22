@@ -13,26 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.451, de 06 de setembro de 1991
 
-GOVÊRN O DA ,PAR,AIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.451 , de 06 de setembro de 1991
+LEI N.° 5.451 , de 06 de setembro de 1991
 
-Reconhe ce de Utilidad e Pública a Associação Comunit ária do Bairro dos Novais e dá outras providê ncias.
+Reconhece de Utilidade Pública a Associação comunitária do Bairro dos Novais e dá outras providências.
 
-O GOVERN ADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhe cida de Utilidad e Pública a "As- sooiação Comunit ária do Bairro dos Novais" , com sede e foro em João Pessoa, Estado da Paraíba .
+**Art. 1º** - Fica reconhecida de Utilidade Pública a "Assooiação Comunitária do Bairro dos Novais", com sede e foro em Pessoa, Estado da Paraiba.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publicação .
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
 
-**Art. 30** - Revogam -se as disposiç ões em contrár io.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 06 de setembro de 1991; 1030 da Proclama ção da Repúblic a •
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de setembro de 1991; 103º da Proclamação da República.
 
-.e\_:\_.........\_ C!CERO DE Governa dor em exercíc io
+aen Governador em exercício
 
-Inaldo Rocha Leitão Secretá rio da Cidadan ia e Justiça
+Inaldo Rocha Leitão Secretário da Cidadania e Justiça
 
-CAE/nvs
+CAE/nvs TUSITONDO
 
-·..·•.:!AL
+== 07.

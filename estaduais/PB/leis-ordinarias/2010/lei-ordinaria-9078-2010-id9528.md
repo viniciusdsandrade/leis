@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.078, de 15 de abril de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devIdos fins, que esta
 
 LEI foi pub icada no DOE. neste Data ~ 01.· r ESTADO DA PARAIBA \_.\_ ::..lU.'1..Ql.....:..~.l.L!~~'-- ASSEMBLÉIA LEGISLATIVA Gerência E.lI.'2.(;!j~jVt'l rj'3 Registro de Atos e Casa de Epitácio Pessoa L eo'sl:l{~:~C da Cas8 Civii do Governadc'

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.551, de 04 de junho de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos finsy qL~8 esta
 
 LEI foi publicada no DOE, nesta Data ~..12.fiL..o.fJ.\_/f/11\_\_ r ESTADO DA PARAÍBA -·= ~0~~ ~9,).,\_, \_... ..........- - ASSEMBLÉIA LEGISLATIVA (C,cíôncia Executiv.0 dr:~ P<,:·1i~· ;rode Atos e [ ......~· .-:'" ,r:: . ..-. ,.~~ C:as:.:: (;ivH '-..'.:~ . .jOVernador "Casa de Epitâcio Pessoa"

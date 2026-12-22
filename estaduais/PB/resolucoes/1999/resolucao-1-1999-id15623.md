@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 1, de 09 de novembro de 1999
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DA PARAÍBA ASSEM BLÉ1A LEG ISLA TIV A C asa E pitácio Pessoa Comissão Permanente de Saúde
 
 RESO LU ÇÃ O N° 01/99

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.996, de 22 de dezembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 8.996 , DE 22 DE DEZEMBRO DE 2009. AUTORIA: DEPUTADO ASSIS QUINTANS
 
 Autoriza o afaslameuto de servidora pública que possua filbo(a) portador(a) de deficiêucia e dá outras providêucias.

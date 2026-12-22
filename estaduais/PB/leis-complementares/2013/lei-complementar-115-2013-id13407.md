@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 115, de 21 de janeiro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certlfiat\, patà (\~ cl.WI: ' ;''3 fins, q~\{, !";,;(,.
 
 LEI C'.lM(l;'~:'::!TNTAR f(li 'il'!tlI!c-act" ~(-, n () (~,

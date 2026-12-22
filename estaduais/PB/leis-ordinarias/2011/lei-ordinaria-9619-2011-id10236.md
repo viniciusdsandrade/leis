@@ -13,15 +13,17 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.619, de 27 de dezembro de 2011
 
-CertifiCO, patã Oà dêvldos fins, qUê esta
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi publicada no DOE, Nesta Data, /;v,O' . , 2, ,L2;?i-j CA c: . . . , '"1.....\_
+Certifico, para os devidos fins, que esta
 
-Gerência Executiva de Registro de Ato:~ (l legislsqlo d&l Casa Civil do Governador
+LEI foi publicada no DOE, Nesta Data, 281 12 12041 Gerência Executiva de Registro de Atos o Legislação da Casa Civil do Governador
 
-ESTADO DA PARAlsA
+ESTADO DA PARAÍBA
 
-LEI N° 9,619 ,DE 27 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO TIÃO GOMES
+LEI N° 9:619 , DE 27 DE DEZEMBRO DE 2011
+
+AUTORIA: DEPUTADO TIÃO GOMES
 
 Institui o dia 04 de setembro como o Dia Estadual da Música Brega.
 
@@ -29,12 +31,20 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica instituído o dia 04 de setembro como o Dia Estadual da Música Brega, em homenagem ao dia do falecimeoto do cantor e compositor Eurípedes Waldick Soriano, o Rei do Brega.
+**Art. 1°** Fica instituído o dia 04 de setembro como o
 
-Art. 2" Esta Lei entra em vigor na data de sua publicação.
+Dia Estadual da Música Brega, em homenagem ao dia do falecimento do cantor e compositor Eurípedes Waldick Soriano, o Rei do Brega.
+
+**Art. 2°** Esta Lei entra em vigor na data de sua
+
+publicação.
 
 PALÁCIO DO GOVERNO DO ESTADO DA
 
-PARAÍBA, em João Pessoa, 27 de dezembro ' de 2011; 123 da
+PARAÍBA, em João Pessoa, 27 de dezembro , de 2011; 123° da Proclamação da República.
 
-P,ocl~",oo mRor~i:~ l~~k~) RICARDO VIEIRA COUTINHO Governador
+Raul Caten
+
+RICARDO VIEIRA COUTINHO
+
+Governador

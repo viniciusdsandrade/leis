@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.308, de 22 de agosto de 2007
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, par~ os devidos fins . que esta
 
 LEI fo i pub lic a da no DOE, Nesta Deta • .2...~\_\_ L Q1.\_\_\_L ,;ypj -p I Amo... \_ .------ -;::-Ge-re~ · n":7 ciã·rtscUtTva <iéRegistro de Atos e Legi s lação da Casa Civil do GovernaOOr , ESTADO DA PARAffiA

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 46, de 20 de dezembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PUBLICADO DIARIO OFICIAL DESTA DATA .1-n I Á2, tOJ.. Em, ~ - 7t ESTADO DA PARAÍBA
 
 LEI COMPLEMENTAR N. 0 46 , DE 20 DE DEZEMBRO DE 2002

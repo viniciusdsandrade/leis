@@ -13,26 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.274, de 18 de maio de 1990
 
-GOVf:RNO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.274 , de 18 de maio de 19 90
+LEI N.° 5.274 , de 18 de maio de 19 90
 
-Reconhece de Utilidade Pública a Fundação Hospitala r "Pedro Viana da Costa", de Cuité-Pb.
+Reconhece de Utilidade Pública a Fundação Hospitalar "Pedro Viana da Costa", de Cuité-pb.
 
-O GOVERNA DOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecid a de Utilidade Pública a Fundação Hospitala r "Pedro Viana da Costa", de Cuité-Pb.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Fundação Hospitalar "Pedro Viana da Costa" , de Cuité-pb.
 
-**Art. 20** - Revogam-s e as disposiçõ es em contrário .
+**Art. 2º** - Revogam-se as disposições em contrário.
 
-**Art. 39** - Esta Lei entrará em vigor na data da sua publicação.
+**Art. 3º** - Esta Lei entrará em vigor na data da sua publicação.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 18 de maio de 1990; 1020 da Proclamaç ão da República .
+|  |  |  | PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- |
+|---|---|---|---|
+| soa, 18 | de | maio | de 1990; 1028 da Proclamação da República. |
 
-· - - - - '~ !''--.>< "2·~ /)11 ~.·L TARC!SIO DE MIRANDA BURITY GOVERNADOR
+TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
 Artur Gonçalves Ribeiro Secretário da Justiça
 
-/nvs
+/nvs PALICADO NO D. OFICIAL
 
-RIAUCADO NO D. OFICIAL DESTA DYI'A La\_f\_'!.\_1\_\_\_ (J:i\_\_1 19\_ "° GAl'lINETE ( i11L DO GOVERNADOR
+DESTA DATA
+
+05\_ | 19 90 GABINETE CIVIL DO GOVERNADOR

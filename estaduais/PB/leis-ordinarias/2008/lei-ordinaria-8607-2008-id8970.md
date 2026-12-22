@@ -13,15 +13,19 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.607, de 30 de junho de 2008
 
-Certifico para os deviclos ftns. que f:Stc.
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-\* \* LEI foi pLblicada no DOE. ncst~ Data ~çdj\_a4:r • ESTADO DA PARAÍBA ~ .c:.. ...b~~.S?~.~~ r .,-- ;'
+Certifico, para os devidos fins, que esta
 
-Gerenctr: Execul:va de Hegístro de Atos e L"Qaslaçào da Casa C•vil do Govemac!or .
+LEI foj publicada no DOE, nesta Data 91101108 dicia 5
 
-LEI N° a .607 , DE 30 DE JUNHO DE 2008
+Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
 
-Institui o Dia do lnstrumentador Cirúrgico.
+ESTADO DA PARAÍBA
+
+LEI N° 8.607 , DE 30 DE JUNHO DE 2008
+
+Institui o Dia do Instrumentador Cirúrgico.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
@@ -31,6 +35,6 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, de 2008, 120° da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de de 2008, 120° da Proclamação da República.
 
-Governador
+\_CÁSSIO CUNHA LIMI Governador

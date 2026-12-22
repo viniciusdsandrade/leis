@@ -13,24 +13,30 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.814, de 06 de julho de 2012
 
-Cel1ifico, paro os dovidoG 'in ~, que ~s;c
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI i o i publicBd;~ '-' 0 DOr:: , \_DJ/L 0'f. .W(,,'(., / No"" [o,''", \,~ ,i /~ \_.\_ J./ m.º,,- "CJ.,Y,,0 'eJ. .""C\" , , , \_ GllrOn::;:/. ~.xor.utiVf.l GH ;~i:~!:~t r o d ·:: ,te., ! lJl pi s!aç.:1o d" Cosa Civil do (~r)lt,JffI.·hi ,~ .
+Certifico, para os devidos lins, que esta LEl foi publicada no 00E. Nosta Data 081 07:2012 27a ouviasa Logislação da Casa Civil do Govarnado,
 
-ESTADO DA PARAíBA
+ESTADO DA PARAIBA
 
-LEI N° 9.814 • DE 06 DE JULlI O DE 2012 AUTORIA: DEPUTADO ADRIANO GALDINO
+LEI N° 9.814 . DE 06 DE JULIO DE 2012
 
-Denomina de narrn~em Prefeito Alípio BezclTlI de Mclo li Barragelll de Call1llní, neste Estlldo.
+AUTORIA: DEPUTADO ADRIANO GALDINO
 
-o GOVERNADOR DO ESTADO DA I'ARAínA :
+Denomina de Barragem Prefeito Alípio Bezerra de Melo a Barragem de Camará, neste Estado.
 
-Fa\:n saber que I) Podcl' Legisla tivo dccl'cta c eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Art. 1" Fica denominada de Darl'agern Prefeito Alípio Bezerra de Melo a Barragem de Call1ará, neste Estado,
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Ar!'. 2" Esta Lei entra elll vigor na data de s ua pllblicação,
+**Art. 1º** Fica denominada de Barragem Prefeito Alípio Bezerra de Melo a Barragem de Camará, neste Estado.
 
-Q'"Ir ~(' - , I'AL...\CIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de ' li de '0 \ 2' J?4" da
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-P,"d~"ção d, Ror")" 'I . \ ! ~\_.G'~~<'/ d ~ RTCARDO VIEIHA COUTINHO Govcrnndor
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, o6 de julho , de 2012; 124° da Proclamação da República.
+
+le Catil
+
+RICARDO VIEIRA COUTINHO
+
+Governador

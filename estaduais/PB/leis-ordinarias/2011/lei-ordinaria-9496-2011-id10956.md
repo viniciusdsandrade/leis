@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.496, de 27 de outubro de 2011
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certifico, para os devidos fins, que esta
 
 LEI foi publicada no DOE, No.taData. :2 ~iJ\_0.:--.L§-(l!J (/" r' ,/' / x....:7O"v,.{/\,,'~......\o<'..Q..,.\_ Gerêocia Execullva de Registro de Ato;-, a L9$lislaçâo dõl Caga Civil do Governador

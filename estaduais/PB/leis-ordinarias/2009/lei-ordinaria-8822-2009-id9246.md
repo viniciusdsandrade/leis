@@ -13,13 +13,17 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.822, de 12 de junho de 2009
 
-Lf I ic1 (!IJbhc::-d· r. . . i) )L", m·r e Da!n
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-~i;~~~-- j; •
+Certifico, para os devidos ins, que esta
 
-Ge.é';.c ~E vecuttva d:J 1-1. .:.sl'l:; r~91\t::\_,$ c t~.s:ar...al) da Ca~3 Ci\•11 do Governa~or
+LEI foi publicada no DoL, neste Data 14106109
 
-LEI N° R . 822 , OE 1? DE JUNHO DE 2009 AUTORIA: DEPUTADO DUNGA .JÚNIOR
+Genericia Executiva de Registro de Atos e Legislação da Casa Civil do Governador
+
+LEIN° 8.822 , DE 12 DE JUNHO DE 2009
+
+AUTORIA: DEPUTADO DUNGA JÚNIOR
 
 Denomina de Ernesto Heráclito do Rêgo o Conjunto Habitacional da CEHAP, localizado no Município de Boqueirão, neste Estado.
 
@@ -27,10 +31,10 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. I o Fica dcnom i nado de Ernesto Heráclito do Rego o Conjunto I labitac ional da CEHAP, localizado no Município de Boqueirão, neste Estado.
+**Art. 1°** Fica denominado de Ernesto Heráclito do Rego o Conjunto Habitacional da CEHAP, localizado no Município de Boqueirão, neste Estado.
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA. em João Pessoa, 1? de Junho , de 2009; 121a da Proclamação da Repúhlica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 12 de junho , de 2009; 121" da Proclamação da República.
 
-Gov rnador
+Governador

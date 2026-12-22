@@ -13,26 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.413, de 12 de junho de 1991
 
-GOVÊR NO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.413 , de 12 de junho de 1991
+LEI N.° 5.413 , de 12 de junho de 1991
 
-Dá denomi nação a área reside ncial e determ ina outras provid ências .
+Dá denominação a área residencial e determina outras providências.
 
-O GOVER NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica denomi nada de JARDIM UNIVER SITÃRIO a área reside ncial compre endida entre o Ginásio de Esport e da Univer - sidade Federa l da Paraíb a, o Hospit al Unive rsitário e o conjun to Castelo Branco I.
+**Art. 1º** - Fica denominada de JARDIM UNIVERSITÁRIO a área residencial compreendida entre o Ginásio de Esporte da Universidade Federal da Paraíba, o Hospital Universitário e o conjunto Castelo Branco I.
 
-**Art. 22** - Esta Lei entra em vigor na data de sua publicaçã o.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 32** - Revoga m-se as dispos ições em contrá rio.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa , 12 de junho de 1991~ 1032 da
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 12 de junho de 1991; 1038 da Proclamação da República.
 
-GOVE
+GOVERNADOR
 
-cZ""0 Zenob1 0 Toscan o de Olivei ra Secret ário da Infra-E strutur a
+Zenobio Toscano , de Oliveira Secretário da Infra-Estrutura
 
-vls
+vIs BULICADO TO CASTAL
 
-llWICADO
+80n/3. 06 GABINETE C." ANADOR

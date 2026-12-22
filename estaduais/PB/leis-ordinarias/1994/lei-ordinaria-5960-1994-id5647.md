@@ -13,28 +13,26 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.960, de 24 de agosto de 1994
 
-ll GOVERNO DA PARA1BA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 s.960 , de 24 de agosto de 1994
+LEI N.° 5.960 , de 24 de agosto de 1994
 
-RECONHECE DE UTILIDADE PÚBLICA A COOPERATIVA DE ASSIST~NCIA Ml!:DICA DOS SERVIDORES DO DER LTDA- COMSEDER, em JOÃO PESSOA /PB.
+RECONHECE DE UTILIDADE PÚBLICA A COOPERATIVA DE ASSISTENCIA MÉDICA DOS SERVIDORES DO DER LTDA- COMSEDER, em JOÃO PESSOA /PB.
 
-O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lO - Fica reconheci da de utilidade pública a Cooperati va de Assistênc ia Médica dos Servidore s do DER Ltda COMSEDER, com foro no municipio de João Pessoa e sede na Av. Ma ximiano Figueired o 311, centro, nesta capital, CEP no 58.013~470.
+**Art. 1º** - Fica reconhecida de utilidade pública a Cooperativa de Assistência Médica dos Servidores do DER Ltda - COMSEDER, com foro no município de João Pessoa e sede na Av. Ma ximiano , Figueiredo 311, centro, nesta capital, CEP nº 58.013-470.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicaçã o.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** - Revogam-s e as disposiçõ es em contrário .
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 24 de agdsto de 19941 1060 da Proclamaç ão da República .
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 24 de agosto de 1994; 1068 da Proclamação da República.
 
-e..:.e.-- CtCERO
+CICERO DE LUCENÁ GOVERNADOR
 
-CAE/vls
+CAE/v1s DUCADO NO D. OFICIAL
 
-.\_ Lr a.ADO NO D. OFICIAL i)fo $T • OA TA
+DESTA DATA
 
-la \_j 15 • 08 .J lt~.
-
-- - - • l~-- 00 GOVU .N~ j
+08 1 1994. NETE IV, DO GOVERNADOR

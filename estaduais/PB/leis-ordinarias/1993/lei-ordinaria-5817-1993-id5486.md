@@ -13,24 +13,28 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.817, de 04 de novembro de 1993
 
-GOVÊR NO DA PARAIBA
+> Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI N. 0 5.817 , de 04 de novemb ro de 19 93
+LEI N.° 5.817 , de 04 de novembro de 19 93
 
-Reconh ece de Utilida de Públic a e dá ou tras provid ências .
+Reconhece de Utilidade Pública e dá ou tras providências.
 
-O GOVER NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-sanciono a seguinte Lei:
+**Art. 1º** - Fica reconhecida de utilidade pública a Associação dos Moradores do Sítio Santa Gertrudes, com sede e foro na cidade de Patos, Estado da Paraíba.
 
-Art. lQ - Fica reconh ecida de utilida de públic a a As- sociaçã o dos Morado res do Sítio Santa Gertru des, com sede e foro na cidade de Patos, Estado da Paraíb a.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicaçã o.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-Art. 3Q - Revoga m-se as dispos ições em contrá rio.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 04 de novembro de 1993; 1058 da Proclamação da República.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 04 de novemb ro de 19931 105Q da Proclam ação da Repúbl ica.
+GOVERNADOR
 
-Ambien te
+Carlos Carlos Marques Dunga Secretár a Tustiça, Cidade delo Ambiente
 
-CAE/nv s
+CAE/nvs
+
+OFICIAL
+
+=-= 05 1 1993

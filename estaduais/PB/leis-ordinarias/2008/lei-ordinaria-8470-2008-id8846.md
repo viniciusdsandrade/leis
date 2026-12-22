@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.470, de 08 de janeiro de 2008
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Certlflco, para os devidos fins, que esta L~/!{ublicada no ODE. nesta Data o :;tU!; VI Gerêncla Executiva de Registro de Atos e Lcgistac:\0 da Casa Civil do Governador
 
 ESTADO DA PARAÚIA
