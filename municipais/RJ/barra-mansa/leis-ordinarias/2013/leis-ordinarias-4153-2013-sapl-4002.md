@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.barramansa.rj.leg.br/norma/4002"
 fonte_texto: "https://sapl.barramansa.rj.leg.br/ta/1410/text"
 sha256_fonte: "286e3fd0c4b693559d40dcfaba0599186b8b2a4973de835810cb945f6dd6354a"
-sha256_texto: "8d0bf18a7251f5c7a90da1fc866dcb46d4fb17f15907ba412fc54813f7e1133b"
+sha256_texto: "90aac486deb0443b44605e5866cd92e7b348305b31560e73e06b47c1a6ba2834"
 capturado_em_fonte: "2026-10-27T17:57:04.984509-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -52,7 +52,7 @@ Caberá à Comissão Organizadora o planejamento e coordenação de todas as aç
 
 Art. 3º.
 
-A "Exposição Gospel e Cristă" deverá contemplar programação religiosa, apresentações musicais, palestras/pregações, programação infantil, além de oferecer praça de alimentação e área para comercialização de produtos religiosos.
+A "Exposição Gospel e Cristã" deverá contemplar programação religiosa, apresentações musicais, palestras/pregações, programação infantil, além de oferecer praça de alimentação e área para comercialização de produtos religiosos.
 
 
 Parágrafo único

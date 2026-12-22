@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.buritis.mg.leg.br/norma/1986"
 fonte_texto: "https://sapl.buritis.mg.leg.br/ta/1891/text"
 sha256_fonte: "f8dc76afd10ba468539fce8e1bd3c1f5c400beb6c1eb871b086a9549b7ded148"
-sha256_texto: "d453e39e6e599f1842afe51500f117ee2dec0f71e543bb1b3f0e4132645a78c9"
+sha256_texto: "f3de2c27d89c5dc762367ac85db72223631d9501017e0ec53e16a88c0cc0ed3d"
 capturado_em_fonte: "2026-10-27T20:32:35.840284-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -21,7 +21,7 @@ revogada: null
 
 # Resolução nº 90, de 01 de setembro de 1992
 
-CONCEDE O TÍTULO DE CIDADĂ HONORARIA A SENHORA IVANILDE SANTANA BARROS
+CONCEDE O TÍTULO DE CIDADÃ HONORARIA A SENHORA IVANILDE SANTANA BARROS
 
 
 A Câmara Municipal de Buritis-MG, no uso de suas atribuições legais, aprova e promulga a seguinte.

@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.barramansa.rj.leg.br/norma/3944"
 fonte_texto: "https://sapl.barramansa.rj.leg.br/ta/1467/text"
 sha256_fonte: "06a7bef1a6395f508cfeb7ae5ccc3f87a4992105a379cf13678454c4e11ad621"
-sha256_texto: "0125fc6ee72ca381e6515b24650523ee6ad7d183cb6de901e467fc105e5854c1"
+sha256_texto: "201b4c2cfaeb3984dcc096439645c3556f38647c050c0a4e7aea0320c16859c6"
 capturado_em_fonte: "2026-10-27T17:59:08.734226-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -42,7 +42,7 @@ Nesta semana as escolas municipais de ensino fundamental deverão promover ciclo
 
 Art. 3º.
 
-O objetivo desta "Semana de Conscientização Política" é aproximar os estudantes da realidade dos trabalhos desenvolvidos pela Prefeitura Municipal e Câmara dos Vereadores, bem como, das diversas Secretarias existentes nessas duas instituições públicas, formando os estudantes para que adquiram uma visão cidadă e política, tornando-se futuramente, eleitores conscientes e comprometidos com o processo democrático de nossa cidade e nosso País.
+O objetivo desta "Semana de Conscientização Política" é aproximar os estudantes da realidade dos trabalhos desenvolvidos pela Prefeitura Municipal e Câmara dos Vereadores, bem como, das diversas Secretarias existentes nessas duas instituições públicas, formando os estudantes para que adquiram uma visão cidadã e política, tornando-se futuramente, eleitores conscientes e comprometidos com o processo democrático de nossa cidade e nosso País.
 
 
 Art. 4º.

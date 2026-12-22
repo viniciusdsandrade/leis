@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.barramansa.rj.leg.br/norma/5471"
 fonte_texto: "https://sapl.barramansa.rj.leg.br/ta/2468/text"
 sha256_fonte: "d270d260ca46f03b8c8686f233bd510db6d55a3f918c2ab9eb2a79d87aa873c1"
-sha256_texto: "6ebb34e81c3eb183871f2ad08907bc0f947e261f09c9a758155c8f61da1a4ff9"
+sha256_texto: "d661c25d880df868890bb3259c45323949b6519954cb1ed8c0c01e46ebf58b3f"
 capturado_em_fonte: "2026-10-27T17:16:23.135261-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -57,7 +57,7 @@ Fica instituído o Prêmio "Assembleiano de Valor", destinado a reconhecer membr
 
 I –
 
-firmeza e integridade da fé cristă;
+firmeza e integridade da fé cristã;
 
 
 II –
@@ -82,7 +82,7 @@ defesa e promoção dos valores familiares cristãos;
 
 VI –
 
-contribuição à educação cristă e à formação espiritual;
+contribuição à educação cristã e à formação espiritual;
 
 
 VII –

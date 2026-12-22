@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.amontada.ce.leg.br/norma/548"
 fonte_texto: "https://sapl.amontada.ce.leg.br/ta/1022/text"
 sha256_fonte: "2e49f7021e7ac8280bee2ccfd7752d5b5296262382aa0a9d8f59277eefa4a22e"
-sha256_texto: "bba4c0402b5dccb99c31090bb87d590aa9c9595db090c37ba235e1a33158df3d"
+sha256_texto: "9965bd3f12b2f026b7803feee20b9f6f93cc8336f89c1fe9fa585afa29e7cc7f"
 capturado_em_fonte: "2026-10-21T06:50:57.115603-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-21"
@@ -29,7 +29,7 @@ Concede o Título de Cidadã Amontadense e dá outras providências.
 
 Art. 1º.
 
-É concedido Título de Cidadă Amontadense à Sra. **ERICA MORYA**, pelos seus relevantes serviços prestados ao município de Amontada, na área da Educação.
+É concedido Título de Cidadã Amontadense à Sra. **ERICA MORYA**, pelos seus relevantes serviços prestados ao município de Amontada, na área da Educação.
 
 
 Art. 2º.
