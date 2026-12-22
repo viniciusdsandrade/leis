@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 6.899, de 20 de junho de 2024"
+titulo: "Lei Ordinária nº 6.899, de 19 de junho de 2024"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "6899"
-data: 2024-06-20
+data: 2024-06-19
+data_da_ficha: 2024-06-20
 ementa: "Assegura a pais e responsáveis o direito de vedarem a participação de seus filhos em atividades pedagógicas de gênero."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2206"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13360"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2024/13360/6899.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 6.899, de 20 de junho de 2024
+# Lei Ordinária nº 6.899, de 19 de junho de 2024
 
 LEI Nº 6.899, DE 19 DE JUNHO DE 2024.
 

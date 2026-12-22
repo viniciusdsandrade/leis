@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 729, de 13 de outubro de 2017"
+titulo: "Decreto Legislativo nº 729, de 11 de outubro de 2017"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "729"
-data: 2017-10-13
+data: 2017-10-11
+data_da_ficha: 2017-10-13
 ementa: "CONCEDE MEDALHA DO MÉRITO LEGISLATIVO AO SENHOR JOSÉ CORDEIRO DA SILVA, PASTOR PRESIDENTE DA IGREJA EVANGÉLICA ASSEMBLEIA DE DEUS, CAMPO PIMENTA BUENO."
 publicacao: "D.O.ALE Nº 171"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8089"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8089/8089_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 729, de 13 de outubro de 2017
+# Decreto Legislativo nº 729, de 11 de outubro de 2017
 
 Autor~:- W f}QJ ~ D. O. nO ~t1 de.JlJ2J~ ~
 

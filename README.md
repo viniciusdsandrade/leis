@@ -197,6 +197,9 @@ Várias fontes só dizem que a norma foi revogada numa nota no alto do texto. `s
 nota para `situacao` e marca `revogada: true`; rode-o depois de cada coleta. `vigente_fonte: false` quer dizer que a
 fonte dá a norma como sem vigor por outro motivo, como inconstitucionalidade ou efeitos cessados.
 
+Quando a ficha da fonte traz a data da publicação em vez da data da norma, `data` segue a epígrafe e `data_da_ficha`
+guarda a outra (`scripts/data_da_epigrafe.py`).
+
 O campo `tipo` usa o vocabulário canônico de `CANONICO`, em `scripts/comum.py`, que
 `scripts/normalizar.py` reaplica ao acervo gravado; por isso `lei-ordinaria` e
 `leis-ordinarias`, ou `Lei` e `LEI ORDINARIA`, não coexistem.

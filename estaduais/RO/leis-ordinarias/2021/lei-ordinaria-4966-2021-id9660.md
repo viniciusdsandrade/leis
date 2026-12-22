@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.966, de 08 de abril de 2021"
+titulo: "Lei ordinária nº 4.966, de 07 de abril de 2021"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4966"
-data: 2021-04-08
+data: 2021-04-07
+data_da_ficha: 2021-04-08
 ementa: "Reconhece como patrimônio cultural de natureza imaterial do Estado de Rondônia a Marcha para Jesus."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/9660"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2021/9660/l4966.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.966, de 08 de abril de 2021
+# Lei ordinária nº 4.966, de 07 de abril de 2021
 
 08/04/2021 SEI/ABC - 0017214925 - Lei
 

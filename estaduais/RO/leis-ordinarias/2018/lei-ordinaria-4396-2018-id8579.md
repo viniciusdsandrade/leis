@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.396, de 19 de outubro de 2018"
+titulo: "Lei ordinária nº 4.396, de 18 de outubro de 2018"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4396"
-data: 2018-10-19
+data: 2018-10-18
+data_da_ficha: 2018-10-19
 ementa: "AUTORIZA O PODER EXECUTIVO A ABRIR CRÉDITO SUPLEMENTAR POR SUPERÁVIT FINANCEIRO, ATÉ O MONTANTE DE R$ 4.330.402,00, EM FAVOR DA UNIDADE ORÇAMENTÁRIA: FUNDO ESTADUAL DE COMBATE A ERRADICAÇÃO DA POBREZA DE RONDÔNIA - FECOEP/RO."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 192"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8579"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8579/l4396.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.396, de 19 de outubro de 2018
+# Lei ordinária nº 4.396, de 18 de outubro de 2018
 
 Diário Oficial do Estado de Rondônia nº 192 Disponibilização: 19/10/2018 Publicação: 19/10/2018
 

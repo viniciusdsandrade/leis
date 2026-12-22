@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 307, de 23 de dezembro de 2009"
+titulo: "Decreto Legislativo nº 307, de 17 de dezembro de 2009"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "307"
-data: 2009-12-23
+data: 2009-12-17
+data_da_ficha: 2009-12-23
 ementa: "CONCEDE TÍTULO HONORÍFICO DE CIDADÃ DO ESTADO DE RONDÔNIA A DESEMBARGADORA ZELITE ANDRADE CARNEIRO."
 publicacao: "DOA.118"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/4974"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2009/4974/4974_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 307, de 23 de dezembro de 2009
+# Decreto Legislativo nº 307, de 17 de dezembro de 2009
 
 ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 

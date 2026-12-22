@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 7.236, de 17 de dezembro de 2024"
+titulo: "Lei Ordinária nº 7.236, de 13 de dezembro de 2024"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "7236"
-data: 2024-12-17
+data: 2024-12-13
+data_da_ficha: 2024-12-17
 ementa: "“Institui a Semana Estadual da Cultura Cristã no Estado do Amazonas”"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2257"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13632"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2024/13632/7236.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 7.236, de 17 de dezembro de 2024
+# Lei Ordinária nº 7.236, de 13 de dezembro de 2024
 
 LEI Nº 7.236, DE 13 DE DEZEMBRO DE 2024.
 

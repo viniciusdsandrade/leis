@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 5.249, de 12 de janeiro de 2022"
+titulo: "Lei ordinária nº 5.249, de 11 de janeiro de 2022"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "5249"
-data: 2022-01-12
+data: 2022-01-11
+data_da_ficha: 2022-01-12
 ementa: "Denomina de Desembargador Walter Waltenberg Silva Júnior, o antigo prédio sede do Fórum da Comarca de Ariquemes/RO, hoje sede Tudo Aqui."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 7.1 - SUPLEMENTO"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/10345"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2022/10345/l5249.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 5.249, de 12 de janeiro de 2022
+# Lei ordinária nº 5.249, de 11 de janeiro de 2022
 
 13/01/2022 08:45 SEI/ABC - 0023099147 - Lei
 

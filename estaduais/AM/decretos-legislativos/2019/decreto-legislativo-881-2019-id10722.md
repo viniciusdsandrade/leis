@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 881, de 13 de dezembro de 2019"
+titulo: "Decreto Legislativo nº 881, de 10 de dezembro de 2019"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "881"
-data: 2019-12-13
+data: 2019-12-10
+data_da_ficha: 2019-12-13
 ementa: "APROVA A INDICAÇÃO DOS NOMES PARA A COMPOSIÇÃO DO CONSELHO SUPERIOR DA FUNDAÇÃO DE AMPARO À PESQUISA DO ESTADO DO AMAZONAS - FAPEAM."
 publicacao: "e-DOALEAM N. 1.427"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10722"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10722/decreto_881.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 881, de 13 de dezembro de 2019
+# Decreto Legislativo nº 881, de 10 de dezembro de 2019
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

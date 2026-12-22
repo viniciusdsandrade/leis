@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 7.386, de 14 de fevereiro de 2025"
+titulo: "Lei Ordinária nº 7.386, de 13 de fevereiro de 2025"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "7386"
-data: 2025-02-14
+data: 2025-02-13
+data_da_ficha: 2025-02-14
 ementa: "DISPÕE sobre a criação de políticas públicas para pessoas que sofrem de distúrbios e deficiências vocais permanentes no âmbito do Estado do Amazonas."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2277"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13838"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2025/13838/7386.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 7.386, de 14 de fevereiro de 2025
+# Lei Ordinária nº 7.386, de 13 de fevereiro de 2025
 
 LEI Nº 7.386, DE 13 DE FEVEREIRO DE 2025.
 

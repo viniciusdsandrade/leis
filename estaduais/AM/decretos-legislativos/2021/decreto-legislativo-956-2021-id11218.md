@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 956, de 26 de fevereiro de 2021"
+titulo: "Decreto Legislativo nº 956, de 24 de fevereiro de 2021"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "956"
-data: 2021-02-26
+data: 2021-02-24
+data_da_ficha: 2021-02-26
 ementa: "Reconhece, para os fins do art. 65 da Lei Complementar nº 101, de 04 de maio de 2000, a ocorrência do estado de calamidade pública, no Município de BOCA DO ACRE, pelo prazo de 180 dias, em razão do desastre classificado e codificado como INUNDAÇÕES – COBRADE nº 1.2.1.0.0, conforme IN/MI nº 36/2020, solicitada por meio de Mensagem que encaminha o Decreto Municipal n° 142, de 23 de fevereiro de 2021."
 publicacao: "e-DOALEAM N. 1.643"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11218"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11218/956.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 956, de 26 de fevereiro de 2021
+# Decreto Legislativo nº 956, de 24 de fevereiro de 2021
 
 DECRETO LEGISLATIVO N. 956, DE 24 DE FEVEREIRO DE 2021.
 

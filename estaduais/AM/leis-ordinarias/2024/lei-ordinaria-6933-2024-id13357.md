@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 6.933, de 02 de julho de 2024"
+titulo: "Lei Ordinária nº 6.933, de 26 de junho de 2024"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "6933"
-data: 2024-07-02
+data: 2024-06-26
+data_da_ficha: 2024-07-02
 ementa: "Altera, na forma específica, a Lei n°5.797, de 23 de fevereiro de 2022, que \"Dispõe sobre a obrigatoriedade das concessionárias e permissionárias do serviço de fornecimento de energia elétrica e água a notificar previamente o consumidor, por meio de carta com aviso de recebimento (AR), da necessidade de se fazer inspeção ou vistoria técnica no medidor\"."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2208"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13357"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2024/13357/6933.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 6.933, de 02 de julho de 2024
+# Lei Ordinária nº 6.933, de 26 de junho de 2024
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 859, de 16 de maio de 2019"
+titulo: "Decreto Legislativo nº 859, de 15 de maio de 2019"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "859"
-data: 2019-05-16
+data: 2019-05-15
+data_da_ficha: 2019-05-16
 ementa: "APROVA OS NOMES INDICADOS PARA COMPOR O CONSELHO FISCAL DA AGÊNCIA AMAZONENSE DE DESENVOLVIMENTO CULTURAL – AADC, PARA MANDATO DE QUATRO ANOS, A CONTAR DE 1.º DE MARÇO DE 2019."
 publicacao: "e-DOALEAM N. 1.317"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10426"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10426/decreto_859.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 859, de 16 de maio de 2019
+# Decreto Legislativo nº 859, de 15 de maio de 2019
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

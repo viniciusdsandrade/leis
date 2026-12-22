@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 86, de 06 de dezembro de 1963"
+titulo: "Lei Ordinária nº 86, de 04 de dezembro de 1963"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "86"
-data: 1963-12-06
+data: 1963-12-04
+data_da_ficha: 1963-12-06
 ementa: "ESTABELECE regras pelas quais as sociedades civis são declaradas de utilidade pública. (Lei Promulgada n. 15, de 04.08. 86 - Altera dispositivo nos artigos 1º e 5º desta Lei)."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/2906"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/1963/2906/lei_no_86-63.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 86, de 06 de dezembro de 1963
+# Lei Ordinária nº 86, de 04 de dezembro de 1963
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

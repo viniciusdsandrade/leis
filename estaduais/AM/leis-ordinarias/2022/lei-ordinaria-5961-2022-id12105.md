@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.961, de 11 de agosto de 2022"
+titulo: "Lei Ordinária nº 5.961, de 10 de agosto de 2022"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5961"
-data: 2022-08-11
+data: 2022-08-10
+data_da_ficha: 2022-08-11
 ementa: "ESTABELECE A PRÁTICA DO CED (CAPTURAR-ESTERILIZAR-DEVOLVER) EM ANIMAIS DOMÉSTICOS NO ÂMBITO DO ESTADO DO AMAZONAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 1921"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/12105"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2022/12105/5961.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.961, de 11 de agosto de 2022
+# Lei Ordinária nº 5.961, de 10 de agosto de 2022
 
 LEI Nº 5.961, DE 10 DE AGOSTO DE 2022.
 

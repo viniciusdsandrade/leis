@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 7.009, de 16 de setembro de 2024"
+titulo: "Lei Ordinária nº 7.009, de 04 de setembro de 2024"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "7009"
-data: 2024-09-16
+data: 2024-09-04
+data_da_ficha: 2024-09-16
 ementa: "Reconhece como de relevante interesse cultural do Estado, o Festival Folclórico de Silves, no Município de Silves."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2230"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13412"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2024/13412/7009.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 7.009, de 16 de setembro de 2024
+# Lei Ordinária nº 7.009, de 04 de setembro de 2024
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

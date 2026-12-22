@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.458, de 26 de fevereiro de 2019"
+titulo: "Lei ordinária nº 4.458, de 22 de fevereiro de 2019"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4458"
-data: 2019-02-26
+data: 2019-02-22
+data_da_ficha: 2019-02-26
 ementa: "AUTORIZA O PODER EXECUTIVO A ESTABELECER PARCERIA COM A PREFEITURA MUNICIPAL DE VILHENA, POR MEIO, RESPECTIVAMENTE, DA POLÍCIA MILITAR E DA SECRETARIA MUNICIPAL DE EDUCAÇÃO, PARA IMPLANTAÇÃO DA MILITARIZAÇÃO NA ESCOLA MUNICIPAL DE ENSINO FUNDAMENTAL CRISTO REI E CEDE MILITARES DA POLICIA MILITAR DO ESTADO DE RONDÕNIA."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 038"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8809"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2019/8809/l4458.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.458, de 26 de fevereiro de 2019
+# Lei ordinária nº 4.458, de 22 de fevereiro de 2019
 
 CASA CIVIL - CASA CIVIL
 

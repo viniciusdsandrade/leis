@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.127, de 20 de fevereiro de 2020"
+titulo: "Lei Ordinária nº 5.127, de 19 de fevereiro de 2020"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5127"
-data: 2020-02-20
+data: 2020-02-19
+data_da_ficha: 2020-02-20
 ementa: "DISPÕE SOBRE A PRESENÇA DE “AUXILIARES DE VIDA ESCOLAR” PARA AUXÍLIO DE ALUNOS DEFICIENTES FÍSICOS NOS ESTABELECIMENTOS DE ENSINO NO ESTADO DO AMAZONAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 1454"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10861"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2020/10861/5127.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.127, de 20 de fevereiro de 2020
+# Lei Ordinária nº 5.127, de 19 de fevereiro de 2020
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

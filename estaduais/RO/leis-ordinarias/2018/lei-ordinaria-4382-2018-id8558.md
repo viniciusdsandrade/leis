@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.382, de 25 de setembro de 2018"
+titulo: "Lei ordinária nº 4.382, de 24 de setembro de 2018"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4382"
-data: 2018-09-25
+data: 2018-09-24
+data_da_ficha: 2018-09-25
 ementa: "AUTORIZA O PODER EXECUTIVO A ABRIR CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO, ATÉ O MONTANTE DE R$ 3.132.905,70, EM FAVOR DAS UNIDADES ORÇAMENTÁRIAS: FUNDO ESTADUAL DE SAÚDE - FES E FUNDAÇÃO ESTADUAL DE ATENDIMENTO SOCIOEDUCATIVO - FEASE."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 177"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8558"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8558/8558_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.382, de 25 de setembro de 2018
+# Lei ordinária nº 4.382, de 24 de setembro de 2018
 
 CASA CIVIL - CASA CIVIL
 

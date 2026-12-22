@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.387, de 28 de setembro de 2018"
+titulo: "Lei ordinária nº 4.387, de 27 de setembro de 2018"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4387"
-data: 2018-09-28
+data: 2018-09-27
+data_da_ficha: 2018-09-28
 ementa: "AUTORIZA O PODER EXECUTIVO A ABRIR CRÉDITO SUPLEMENTAR POR EXCESSO DE ARRECADAÇÃO, ATÉ O MONTANTE DE R$ 86.930,03, EM FAVOR DA UNIDADE ORÇAMENTÁRIA: FUNDAÇÃO RONDÔNIA DE AMPARO AO DESENVOLVIMENTO DAS AÇÕES CIENTÍFICAS E TECNOLÓGICAS E À PESQUISA DO ESTADO DE RONDÔNIA - FAPERO."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 180"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8569"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8569/l4387.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.387, de 28 de setembro de 2018
+# Lei ordinária nº 4.387, de 27 de setembro de 2018
 
 CASA CIVIL - CASA CIVIL
 

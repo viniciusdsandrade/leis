@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.088, de 17 de setembro de 2024"
+titulo: "Decreto Legislativo nº 1.088, de 11 de setembro de 2024"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1088"
-data: 2024-09-17
+data: 2024-09-11
+data_da_ficha: 2024-09-17
 ementa: "APROVA a indicação dos nomes que especifica para composição do Conselho Penitenciário do Estado do Amazonas – COPEN."
 publicacao: "e-DOALEAM nº 2231"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13431"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2024/13431/1088.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.088, de 17 de setembro de 2024
+# Decreto Legislativo nº 1.088, de 11 de setembro de 2024
 
 DECRETO LEGISLATIVO Nº 1.088, DE 11 DE SETEMBRO DE 2024.
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 928, de 28 de agosto de 2020"
+titulo: "Decreto Legislativo nº 928, de 26 de agosto de 2020"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "928"
-data: 2020-08-28
+data: 2020-08-26
+data_da_ficha: 2020-08-28
 ementa: "APROVA os nomes para composição do 2º e 5º Conselhos Permanentes de Disciplina da Polícia Militar do Estado do Amazonas."
 publicacao: "e-DOALEAM N. 1.545"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10983"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2020/10983/928.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 928, de 28 de agosto de 2020
+# Decreto Legislativo nº 928, de 26 de agosto de 2020
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 708, de 03 de agosto de 2017"
+titulo: "Decreto Legislativo nº 708, de 02 de agosto de 2017"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "708"
-data: 2017-08-03
+data: 2017-08-02
+data_da_ficha: 2017-08-03
 ementa: "CONCEDE MEDALHA DE MÉRITO LEGISLATIVO A SENHORA MARIA ELISIA ALVES DE MIRANDA BONFIM."
 publicacao: "D.O.E. nº 124"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8027"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8027/8027_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 708, de 03 de agosto de 2017
+# Decreto Legislativo nº 708, de 02 de agosto de 2017
 
 Assembleia Legislativa do Estado de Rondônia
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 902, de 09 de abril de 2020"
+titulo: "Decreto Legislativo nº 902, de 08 de abril de 2020"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "902"
-data: 2020-04-09
+data: 2020-04-08
+data_da_ficha: 2020-04-09
 ementa: "RECONHECE, PARA OS FINS DO ART. 65 DA LEI COMPLEMENTAR Nº 101, DE 4 DE MAIO DE 2000, A OCORRÊNCIA DO ESTADO DE CALAMIDADE PÚBLICA, NO MUNICÍPIO DE BOCA DO ACRE, NOS TERMOS DA SOLICITAÇÃO DO PREFEITO MUNICIPAL DE BOCA DO ACRE COM EFEITOS ATÉ O DIA 31/12/2020, EM RAZÃO DA PANDEMIA DA COVID-19, ENCAMINHADA POR MEIO DA MENSAGEM Nº 03, DE 03 DE ABRIL DE 2020."
 publicacao: "e-DOALEAM N. 1.482"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10868"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2020/10868/902.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 902, de 09 de abril de 2020
+# Decreto Legislativo nº 902, de 08 de abril de 2020
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

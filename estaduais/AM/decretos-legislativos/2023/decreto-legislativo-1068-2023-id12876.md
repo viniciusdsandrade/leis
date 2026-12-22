@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.068, de 18 de dezembro de 2023"
+titulo: "Decreto Legislativo nº 1.068, de 13 de dezembro de 2023"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1068"
-data: 2023-12-18
+data: 2023-12-13
+data_da_ficha: 2023-12-18
 ementa: "Aprova a Prestação de Contas Anual do Governo do Estado do Amazonas, exercício de 2021."
 publicacao: "e-DOALEAM nº 2147"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/12876"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2023/12876/1068.doc.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.068, de 18 de dezembro de 2023
+# Decreto Legislativo nº 1.068, de 13 de dezembro de 2023
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

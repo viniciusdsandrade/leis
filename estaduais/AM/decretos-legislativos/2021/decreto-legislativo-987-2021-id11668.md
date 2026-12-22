@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 987, de 16 de dezembro de 2021"
+titulo: "Decreto Legislativo nº 987, de 15 de dezembro de 2021"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "987"
-data: 2021-12-16
+data: 2021-12-15
+data_da_ficha: 2021-12-16
 ementa: "APROVA a indicação do nome para compor o CONSELHO ESTADUAL DOS DIREITOS HUMANOS – CEDH."
 publicacao: "e-DOALEAM n. 1806"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11668"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11668/987.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 987, de 16 de dezembro de 2021
+# Decreto Legislativo nº 987, de 15 de dezembro de 2021
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

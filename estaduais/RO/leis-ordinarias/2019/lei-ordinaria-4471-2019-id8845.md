@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.471, de 26 de abril de 2019"
+titulo: "Lei ordinária nº 4.471, de 25 de abril de 2019"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4471"
-data: 2019-04-26
+data: 2019-04-25
+data_da_ficha: 2019-04-26
 ementa: "ALTERA DISPOSITIVOS DA LEI Nº 150, DE 6 DE MARÇO DE 1987, QUE \"DISPÕE SOBRE O QUADRO DE OFICIAIS DE ADMINISTRAÇÃO DA POLÍCIA MILITAR DO ESTADO E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 076"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8845"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2019/8845/l4471.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.471, de 26 de abril de 2019
+# Lei ordinária nº 4.471, de 25 de abril de 2019
 
 Casa Civil - CASA CIVIL
 

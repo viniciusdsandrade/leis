@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 4.803, de 17 de abril de 2019"
+titulo: "Lei Ordinária nº 4.803, de 03 de abril de 2019"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4803"
-data: 2019-04-17
+data: 2019-04-03
+data_da_ficha: 2019-04-17
 ementa: "ALTERA AS EMENDAS IMPOSITIVAS QUE ESPECIFICA, CONSTANTES DO ANEXO XI DA LEI N. 4.540, DE 29 DE DEZEMBRO DE 2017, QUE “ESTIMA A RECEITA E FIXA A DESPESA DO ESTADO PARA O EXERCÍCIO FINANCEIRO DE 2018”."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 33.984"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10396"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10396/4803.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.803, de 17 de abril de 2019
+# Lei Ordinária nº 4.803, de 03 de abril de 2019
 
 LEI N. 4.803, DE 3 DE ABRIL DE 2019. ALTERA as emendas impositivas que especifica, constantes do Anexo XI da Lei n. 4.540, de 29 de dezembro de 2017, que “ESTIMA a receita e fixa a despesa do Estado para o exercício financeiro de 2018.
 

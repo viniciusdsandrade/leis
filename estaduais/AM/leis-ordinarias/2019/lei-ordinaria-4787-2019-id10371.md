@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 4.787, de 01 de março de 2019"
+titulo: "Lei Ordinária nº 4.787, de 27 de fevereiro de 2019"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4787"
-data: 2019-03-01
+data: 2019-02-27
+data_da_ficha: 2019-03-01
 ementa: "DISPÕE SOBRE A OBRIGATORIEDADE DA EXPOSIÇÃO E VENDA DE OBRAS LITERÁRIAS DE AUTORES AMAZONENSES, DE QUALQUER ÁREA DE CONHECIMENTO, NAS ESTANTES DAS LIVRARIAS E BIBLIOTECAS DO ESTADO DO AMAZONAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 1273"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10371"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10371/lei_4787.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.787, de 01 de março de 2019
+# Lei Ordinária nº 4.787, de 27 de fevereiro de 2019
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

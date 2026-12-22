@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 844, de 19 de dezembro de 2018"
+titulo: "Decreto Legislativo nº 844, de 18 de dezembro de 2018"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "844"
-data: 2018-12-19
+data: 2018-12-18
+data_da_ficha: 2018-12-19
 ementa: "APROVA OS NOMES INDICADOS PARA A COMPOSIÇÃO DO CONSELHO ESTADUAL DE REGULAÇÃO E CONTROLE DOS SERVIDORES PÚBLICOS CONCEDIDOS DO ESTADO DO AMAZONAS – CERCON, PARA O BIÊNIO 2018/2020."
 publicacao: "e-DOALEAM, N. 1.236"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10271"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2018/10271/dec_844.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 844, de 19 de dezembro de 2018
+# Decreto Legislativo nº 844, de 18 de dezembro de 2018
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

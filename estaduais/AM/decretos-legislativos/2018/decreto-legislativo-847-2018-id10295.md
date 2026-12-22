@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 847, de 27 de dezembro de 2018"
+titulo: "Decreto Legislativo nº 847, de 21 de dezembro de 2018"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "847"
-data: 2018-12-27
+data: 2018-12-21
+data_da_ficha: 2018-12-27
 ementa: "APROVA OS NOMES INDICADOS PARA A COMPOSIÇÃO DOS CONSELHOS PERMANENTES DE DISCIPLINA DA POLÍCIA MILITAR DO ESTADO DO AMAZONAS."
 publicacao: "e-DOALEAM, N. 1.239"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10295"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2018/10295/decreto_847.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 847, de 27 de dezembro de 2018
+# Decreto Legislativo nº 847, de 21 de dezembro de 2018
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

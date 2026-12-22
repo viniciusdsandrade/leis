@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.429, de 12 de dezembro de 2018"
+titulo: "Lei ordinária nº 4.429, de 11 de dezembro de 2018"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4429"
-data: 2018-12-12
+data: 2018-12-11
+data_da_ficha: 2018-12-12
 ementa: "Institui o Dia do Espírita do Estado de Rondônia."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E nº 227"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8740"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8740/l4429.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.429, de 12 de dezembro de 2018
+# Lei ordinária nº 4.429, de 11 de dezembro de 2018
 
 11/12/2018 SEI/ABC - 3988769 - Lei
 

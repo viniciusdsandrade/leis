@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Complementar nº 271, de 13 de janeiro de 2025"
+titulo: "Lei Complementar nº 271, de 07 de janeiro de 2025"
 uf: "AM"
 tipo: "Lei Complementar"
 numero: "271"
-data: 2025-01-13
+data: 2025-01-07
+data_da_ficha: 2025-01-13
 ementa: "DISPÕE sobre a Sustentabilidade Fiscal do Estado do Amazonas e dá outras providências."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 35.383"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13698"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2025/13698/271.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 271, de 13 de janeiro de 2025
+# Lei Complementar nº 271, de 07 de janeiro de 2025
 
 LEI COMPLEMENTAR Nº 271, DE 7 DE JANEIRO DE 2025.
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.069, de 08 de março de 2024"
+titulo: "Decreto Legislativo nº 1.069, de 06 de março de 2024"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1069"
-data: 2024-03-08
+data: 2024-03-06
+data_da_ficha: 2024-03-08
 ementa: "APROVA a indicação dos nomes que especifica para composição do Conselho Permanente de Disciplina do Corpo de Bombeiros Militar do Estado do Amazonas."
 publicacao: "e-DOALEAM nº 2172"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13090"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2024/13090/1069.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.069, de 08 de março de 2024
+# Decreto Legislativo nº 1.069, de 06 de março de 2024
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

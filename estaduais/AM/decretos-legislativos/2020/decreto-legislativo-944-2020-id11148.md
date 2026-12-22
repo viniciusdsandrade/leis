@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 944, de 21 de dezembro de 2020"
+titulo: "Decreto Legislativo nº 944, de 16 de dezembro de 2020"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "944"
-data: 2020-12-21
+data: 2020-12-16
+data_da_ficha: 2020-12-21
 ementa: "APROVA a indicação de nomes para a composição do Conselho Estadual de Regulação e Controle dos Serviços Públicos – CERCON."
 publicacao: "e-DOALEAM N. 1.606"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11148"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2020/11148/944.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 944, de 21 de dezembro de 2020
+# Decreto Legislativo nº 944, de 16 de dezembro de 2020
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

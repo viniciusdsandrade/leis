@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 887, de 19 de dezembro de 2019"
+titulo: "Decreto Legislativo nº 887, de 18 de dezembro de 2019"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "887"
-data: 2019-12-19
+data: 2019-12-18
+data_da_ficha: 2019-12-19
 ementa: "APROVA A INDICAÇÃO DOS NOMES PARA A COMPOSIÇÃO DO CONSELHO ESTADUAL DE TRÂNSITO DO AMAZONAS – CETRAN/AM."
 publicacao: "e-DOALEAM N. 1.430"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10750"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10750/decreto_887.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 887, de 19 de dezembro de 2019
+# Decreto Legislativo nº 887, de 18 de dezembro de 2019
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

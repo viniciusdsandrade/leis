@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 745, de 25 de outubro de 2017"
+titulo: "Decreto Legislativo nº 745, de 23 de outubro de 2017"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "745"
-data: 2017-10-25
+data: 2017-10-23
+data_da_ficha: 2017-10-25
 ementa: "CONCEDE MEDALHA DE MÉRITO LEGISLATIVO, A EXCELENTÍSSIMA JUÍZA DRA. EUMA MENDONÇA TOURINHO."
 publicacao: "D.O.ALE Nº 178"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8110"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8110/8110_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 745, de 25 de outubro de 2017
+# Decreto Legislativo nº 745, de 23 de outubro de 2017
 
 Auto"""I:::..::...f~=-:"''::'':'";''---:';:::'-'''':=;':'''
 

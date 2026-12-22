@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 442, de 20 de dezembro de 2017"
+titulo: "Lei Promulgada nº 442, de 19 de dezembro de 2017"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "442"
-data: 2017-12-20
+data: 2017-12-19
+data_da_ficha: 2017-12-20
 ementa: "DISPÕE sobre a obrigatoriedade de divulgação na Internet das listagens dos pacientes que aguardam por consultas com especialistas, exames e cirurgias, nos Hospitais e Unidades de Saúde do Estado do Amazonas."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 1047"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9984"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2017/9984/9984_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 442, de 20 de dezembro de 2017
+# Lei Promulgada nº 442, de 19 de dezembro de 2017
 
 LEI PROMULGADA N. 442, DE 19 DE DEZEMBRO DE 2017.
 

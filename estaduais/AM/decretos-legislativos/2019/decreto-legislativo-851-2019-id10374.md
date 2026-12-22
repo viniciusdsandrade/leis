@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 851, de 22 de março de 2019"
+titulo: "Decreto Legislativo nº 851, de 21 de março de 2019"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "851"
-data: 2019-03-22
+data: 2019-03-21
+data_da_ficha: 2019-03-22
 ementa: "APROVA OS NOMES INDICADOS QUE CUMPRIRÃO O MANDATO JUNTO AO CONSELHO ESTADUAL DE REGULAÇÃO E CONTROLE DOS SERVIÇOS PÚBLICOS, COMO REPRESENTANTES DO PROGRAMA ESTADUAL DE PROTEÇÃO E ORIENTAÇÃO AO CONSUMIDOR - PROCON."
 publicacao: "e-DOALEAM N. 1.283"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10374"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10374/decreto_851.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 851, de 22 de março de 2019
+# Decreto Legislativo nº 851, de 21 de março de 2019
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 7.438, de 28 de abril de 2025"
+titulo: "Lei Ordinária nº 7.438, de 23 de abril de 2025"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "7438"
-data: 2025-04-28
+data: 2025-04-23
+data_da_ficha: 2025-04-28
 ementa: "Dispõe sobre a realização do curso de libras – Língua Brasileira de Sinais, para a equipe médica de plantão que atue no serviço de Atendimento Móvel de Urgência – SAMU."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2302"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13910"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2025/13910/7438.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 7.438, de 28 de abril de 2025
+# Lei Ordinária nº 7.438, de 23 de abril de 2025
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

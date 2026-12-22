@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 716, de 01 de setembro de 2017"
+titulo: "Decreto Legislativo nº 716, de 31 de agosto de 2017"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "716"
-data: 2017-09-01
+data: 2017-08-31
+data_da_ficha: 2017-09-01
 ementa: "CONCEDE A MEDALHA DO MÉRITO LEGISLATIVO AO SUBTENENTE PM VERALDINO MARINHO DA SILVA."
 publicacao: "D.O.ALE Nº 145"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8046"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8046/8046_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 716, de 01 de setembro de 2017
+# Decreto Legislativo nº 716, de 31 de agosto de 2017
 
 Autor~~~~~~WM D. O. nO ,J.q,5 de~/~/Q?OJ1-
 

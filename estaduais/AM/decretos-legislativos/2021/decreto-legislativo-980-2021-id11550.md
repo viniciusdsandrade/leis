@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 980, de 21 de outubro de 2021"
+titulo: "Decreto Legislativo nº 980, de 20 de outubro de 2021"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "980"
-data: 2021-10-21
+data: 2021-10-20
+data_da_ficha: 2021-10-21
 ementa: "APROVA os nomes indicados para a composição do Conselho de Patrimônio Histórico e Artístico do Estado do Amazonas."
 publicacao: "e-DOALEAM N. 1.777"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11550"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11550/980.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 980, de 21 de outubro de 2021
+# Decreto Legislativo nº 980, de 20 de outubro de 2021
 
 DECRETO LEGISLATIVO N. 980, DE 20 DE OUTUBRO DE 2021.
 

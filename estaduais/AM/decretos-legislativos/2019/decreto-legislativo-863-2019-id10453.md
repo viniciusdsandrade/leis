@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 863, de 05 de junho de 2019"
+titulo: "Decreto Legislativo nº 863, de 23 de maio de 2019"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "863"
-data: 2019-06-05
+data: 2019-05-23
+data_da_ficha: 2019-06-05
 ementa: "APROVA OS NOMES INDICADOS PARA COMPOR O CONSELHO PERMANENTE DE DISCIPLINA DO CORPO DE BOMBEIROS MILITAR DO ESTADO DO AMAZONAS, A CONTAR DE 26 DE FEVEREIRO DE 2019."
 publicacao: "e-DOALEAM N. 1.330"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10453"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10453/decreto_863.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 863, de 05 de junho de 2019
+# Decreto Legislativo nº 863, de 23 de maio de 2019
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

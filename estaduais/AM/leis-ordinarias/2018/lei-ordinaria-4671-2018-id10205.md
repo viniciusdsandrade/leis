@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 4.671, de 26 de outubro de 2018"
+titulo: "Lei Ordinária nº 4.671, de 23 de outubro de 2018"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4671"
-data: 2018-10-26
+data: 2018-10-23
+data_da_ficha: 2018-10-26
 ementa: "DISPÕE SOBRE A NOTIFICAÇÃO COMPULSÓRIA DA NEOPLASIA MALIGNA, NO ÂMBITO DO ESTADO DO AMAZONAS E DÁ OUTRAS PROVIDÊNCIAS"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 33.872"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10205"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2018/10205/4671.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.671, de 26 de outubro de 2018
+# Lei Ordinária nº 4.671, de 23 de outubro de 2018
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

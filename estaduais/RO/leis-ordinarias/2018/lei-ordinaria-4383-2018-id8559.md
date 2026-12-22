@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.383, de 25 de setembro de 2018"
+titulo: "Lei ordinária nº 4.383, de 24 de setembro de 2018"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4383"
-data: 2018-09-25
+data: 2018-09-24
+data_da_ficha: 2018-09-25
 ementa: "AUTORIZA O PODER EXECUTIVO A ABRIR CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO, ATÉ O MONTANTE DE R$ 17.752.668.17, EM FAVOR DAS UNIDADES ORÇAMENTÁRIAS: EPR, SUGESP, SEFIN, RS-SEFIN, UFNESBOM, FUMRESPOM, SEJUCEL, FESA E SEJUS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 177"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8559"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8559/8559_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.383, de 25 de setembro de 2018
+# Lei ordinária nº 4.383, de 24 de setembro de 2018
 
 CASA CIVIL - CASA CIVIL
 

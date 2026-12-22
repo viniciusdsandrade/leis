@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 364, de 28 de dezembro de 2016"
+titulo: "Lei Promulgada nº 364, de 22 de dezembro de 2016"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "364"
-data: 2016-12-28
+data: 2016-12-22
+data_da_ficha: 2016-12-28
 ementa: "DISPÕE SOBRE O PROGRAMA ESTADUAL DE UNIVERSALIZAÇÃO DAS BIBLIOTECAS NOS ESTABELECIMENTOS DE ENSINO INTEGRANTES DO SISTEMA DE EDUCAÇÃO DO ESTADO DO AMAZONAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9975"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2016/9975/9975_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 364, de 28 de dezembro de 2016
+# Lei Promulgada nº 364, de 22 de dezembro de 2016
 
 LEI PROMULGADA N. 364, DE 22 DE DEZEMBRO DE 2016.
 

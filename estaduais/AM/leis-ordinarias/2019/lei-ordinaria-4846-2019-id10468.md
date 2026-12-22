@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 4.846, de 28 de junho de 2019"
+titulo: "Lei Ordinária nº 4.846, de 25 de junho de 2019"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4846"
-data: 2019-06-28
+data: 2019-06-25
+data_da_ficha: 2019-06-28
 ementa: "INSTITUI o “Programa Estadual de Orientação sobre Síndrome de Down” e dispõe sobre a criação da “Semana de Conscientização sobre a Síndrome de Down” e dá outras providências."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 1344"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10468"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10468/4846_8S38Lxt.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.846, de 28 de junho de 2019
+# Lei Ordinária nº 4.846, de 25 de junho de 2019
 
 LEI N. 4.846, DE 25 DE JUNHO DE 2019.
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.465, de 26 de março de 2019"
+titulo: "Lei ordinária nº 4.465, de 25 de março de 2019"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4465"
-data: 2019-03-26
+data: 2019-03-25
+data_da_ficha: 2019-03-26
 ementa: "Transforma e acrescenta parágrafos ao artigo 13 da Lei nº 4.455, de 7 de janeiro de 2019, que \"Estima a receita e fixa a despesa do Estado de Rondônia para o exercício financeiro de 2019\"."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 055"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8814"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2019/8814/l4465.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.465, de 26 de março de 2019
+# Lei ordinária nº 4.465, de 25 de março de 2019
 
 Casa Civil - CASA CIVIL
 

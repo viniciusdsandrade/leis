@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 877, de 18 de novembro de 2019"
+titulo: "Decreto Legislativo nº 877, de 13 de novembro de 2019"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "877"
-data: 2019-11-18
+data: 2019-11-13
+data_da_ficha: 2019-11-18
 ementa: "APROVA A INDICAÇÃO DOS NOMES PARA A COMPOSIÇÃO DO CONSELHO ESTADUAL DE SAÚDE – CES."
 publicacao: "e-DOALEAM N. 1.409"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10679"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10679/decreto_877.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 877, de 18 de novembro de 2019
+# Decreto Legislativo nº 877, de 13 de novembro de 2019
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

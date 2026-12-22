@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 4.919, de 16 de setembro de 2019"
+titulo: "Lei Ordinária nº 4.919, de 12 de setembro de 2019"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4919"
-data: 2019-09-16
+data: 2019-09-12
+data_da_ficha: 2019-09-16
 ementa: "ALTERA A LEI ESTADUAL N. 2.826, DE 29 DE SETEMBRO DE 2003, QUE “REGULAMENTA A POLÍTICA ESTADUAL DE INCENTIVOS FISCAIS E EXTRAFISCAIS NOS TERMOS DA CONSTITUIÇÃO DO ESTADO E DÁ OUTRAS PROVIDÊNCIAS”."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 1382"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10565"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10565/lei_n._4919.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.919, de 16 de setembro de 2019
+# Lei Ordinária nº 4.919, de 12 de setembro de 2019
 
 LEI N. 4.919, DE 12 DE SETEMBRO DE 2019.
 

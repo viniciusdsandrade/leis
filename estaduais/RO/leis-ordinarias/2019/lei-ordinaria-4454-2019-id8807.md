@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.454, de 14 de janeiro de 2019"
+titulo: "Lei ordinária nº 4.454, de 07 de janeiro de 2019"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4454"
-data: 2019-01-14
+data: 2019-01-07
+data_da_ficha: 2019-01-14
 ementa: "DISPÕE SOBRE AS ALTERAÇÕES DOS ANEXOS I E II, DE QUE TRATA O ARTIGO 2º DA LEI Nº3.971, DE 28 DE DEZEMBRO DE 2016, QUE ALTEROU O ARTIGO 3º DA LEI Nº3.647, DE 6 DE NOVEMBRO DE 2015 - PLANO PLURIANUAL PARA O PERÍODO DE 2016 - 2019."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 008"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8807"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2019/8807/l4454.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.454, de 14 de janeiro de 2019
+# Lei ordinária nº 4.454, de 07 de janeiro de 2019
 
 CASA CIVIL - CASA CIVIL
 

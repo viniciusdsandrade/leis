@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 6.208, de 17 de março de 2023"
+titulo: "Lei Ordinária nº 6.208, de 15 de março de 2023"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "6208"
-data: 2023-03-17
+data: 2023-03-15
+data_da_ficha: 2023-03-17
 ementa: "DETERMINA A GRATUIDADE DE INSCRIÇÃO EM CONCURSOS PÚBLICOS PARA CARGOS ESTADUAIS A CANDIDATOS COM DEFICIÊNCIA."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 2016"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/12377"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2023/12377/6208.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 6.208, de 17 de março de 2023
+# Lei Ordinária nº 6.208, de 15 de março de 2023
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

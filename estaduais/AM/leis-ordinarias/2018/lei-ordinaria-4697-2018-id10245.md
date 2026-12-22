@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 4.697, de 29 de novembro de 2018"
+titulo: "Lei Ordinária nº 4.697, de 28 de novembro de 2018"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4697"
-data: 2018-11-29
+data: 2018-11-28
+data_da_ficha: 2018-11-29
 ementa: "CRIA O PROGRAMA DE FISIOTERAPIA PARA IDOSOS (FISIOTERAPIA GERIÁTRICA) EM TODA REDE PÚBLICA ESTADUAL DE SAÚDE E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 33.890"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10245"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2018/10245/4697.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.697, de 29 de novembro de 2018
+# Lei Ordinária nº 4.697, de 28 de novembro de 2018
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

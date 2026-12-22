@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 7.811, de 07 de novembro de 2025"
+titulo: "Lei Ordinária nº 7.811, de 05 de novembro de 2025"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "7811"
-data: 2025-11-07
+data: 2025-11-05
+data_da_ficha: 2025-11-07
 ementa: "RECONHECE a Feira e Exposição Agropecuária de Manacapuru – Expomanacá, realizada no Município de Manacapuru, como Patrimônio Cultural de Natureza Imaterial do Estado do Amazonas."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2375"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/14415"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2025/14415/7811.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 7.811, de 07 de novembro de 2025
+# Lei Ordinária nº 7.811, de 05 de novembro de 2025
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

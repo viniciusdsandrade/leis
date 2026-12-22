@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Complementar nº 477, de 22 de setembro de 2008"
+titulo: "Lei Complementar nº 477, de 18 de setembro de 2008"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "477"
-data: 2008-09-22
+data: 2008-09-18
+data_da_ficha: 2008-09-22
 ementa: "ALTERA DISPOSITIVOS DA LEI COMPLEMENTAR Nº 361, DE 20 DE DEZEMBRO DE 2006 E DA LEI COMPLEMENTAR Nº 461, DE 11 DE JULHO DE 2008, E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE 1086"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/4263"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2008/4263/4263_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 477, de 22 de setembro de 2008
+# Lei Complementar nº 477, de 18 de setembro de 2008
 
 T
 

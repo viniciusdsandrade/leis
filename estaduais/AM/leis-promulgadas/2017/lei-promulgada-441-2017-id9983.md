@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 441, de 20 de dezembro de 2017"
+titulo: "Lei Promulgada nº 441, de 19 de dezembro de 2017"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "441"
-data: 2017-12-20
+data: 2017-12-19
+data_da_ficha: 2017-12-20
 ementa: "INSTITUI NO ÂMBITO DO ESTADO DO AMAZONAS O BANCO DE PLANILHAS DE CUSTO DAS ESCOLAS PARTICULARES E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 1047"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9983"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2017/9983/9983_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 441, de 20 de dezembro de 2017
+# Lei Promulgada nº 441, de 19 de dezembro de 2017
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

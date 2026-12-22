@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 874, de 11 de outubro de 2019"
+titulo: "Decreto Legislativo nº 874, de 10 de outubro de 2019"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "874"
-data: 2019-10-11
+data: 2019-10-10
+data_da_ficha: 2019-10-11
 ementa: "APROVA O NOME INDICADO PARA COMPOR O 2º CONSELHO PERMANENTE DE DISCIPLINA DA POLÍCIA MILITAR DO ESTADO DO AMAZONAS."
 publicacao: "e-DOALEAM N. 1.394"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10594"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10594/decreto_874.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 874, de 11 de outubro de 2019
+# Decreto Legislativo nº 874, de 10 de outubro de 2019
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

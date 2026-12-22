@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.076, de 30 de abril de 2024"
+titulo: "Decreto Legislativo nº 1.076, de 29 de abril de 2024"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1076"
-data: 2024-04-30
+data: 2024-04-29
+data_da_ficha: 2024-04-30
 ementa: "APROVA a recondução dos nomes que especifica para composição do 5º e 6.º Conselhos Permanentes de Disciplina da Polícia Militar do Estado do Amazonas."
 publicacao: "e-DOALEAM nº 2190"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13167"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2024/13167/1076.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.076, de 30 de abril de 2024
+# Decreto Legislativo nº 1.076, de 29 de abril de 2024
 
 DECRETO LEGISLATIVO Nº 1076, DE 29 DE ABRIL DE 2024.
 

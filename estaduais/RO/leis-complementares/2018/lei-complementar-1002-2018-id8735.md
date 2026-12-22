@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Complementar nº 1.002, de 20 de novembro de 2018"
+titulo: "Lei Complementar nº 1.002, de 19 de novembro de 2018"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "1002"
-data: 2018-11-20
+data: 2018-11-19
+data_da_ficha: 2018-11-20
 ementa: "ACRESCENTA O INCISO IX AO ARTIGO 1º E O ARTIGO 13-A À LEI COMPLEMENTAR Nº 996, DE 27 DE SETEMBRO DE 2018, QUE \"INSTITUI O FUNDO DE AMPARO E PROTEÇÃO A VÍTIMAS E TESTEMUNHAS AMEAÇADAS\"."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.ALE nº 211"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8735"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8735/lc1002.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 1.002, de 20 de novembro de 2018
+# Lei Complementar nº 1.002, de 19 de novembro de 2018
 
 20/11/2018 SEI/ABC - 3721291 - Lei Complementar
 

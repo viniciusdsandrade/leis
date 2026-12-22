@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.529, de 15 de julho de 2021"
+titulo: "Lei Ordinária nº 5.529, de 14 de julho de 2021"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5529"
-data: 2021-07-15
+data: 2021-07-14
+data_da_ficha: 2021-07-15
 ementa: "ALTERA, NA FORMA QUE ESPECIFICA A LEI N. 442, DE 19 DE DEZEMBRO DE 2017 QUE “DISPÕE SOBRE A OBRIGATORIEDADE DE DIVULGAÇÃO NA INTERNET DAS LISTAGENS DOS PACIENTES QUE AGUARDAM POR CONSULTAS COM ESPECIALISTAS, EXAMES E CIRURGIAS, NOS HOSPITAIS E UNIDADES DE SAÚDE DO ESTADO DO AMAZONAS”."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.722"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11404"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11404/5529.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.529, de 15 de julho de 2021
+# Lei Ordinária nº 5.529, de 14 de julho de 2021
 
 LEI N. 5.529, DE 14 DE JULHO DE 2021.
 

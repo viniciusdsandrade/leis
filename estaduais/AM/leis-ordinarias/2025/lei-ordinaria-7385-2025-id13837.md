@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 7.385, de 14 de fevereiro de 2025"
+titulo: "Lei Ordinária nº 7.385, de 13 de fevereiro de 2025"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "7385"
-data: 2025-02-14
+data: 2025-02-13
+data_da_ficha: 2025-02-14
 ementa: "DISPÕE sobre a obrigatoriedade de kit de primeiros socorros nas escolas da rede pública e privada de ensino do Amazonas, e dá outras providências."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2277"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13837"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2025/13837/7385.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 7.385, de 14 de fevereiro de 2025
+# Lei Ordinária nº 7.385, de 13 de fevereiro de 2025
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 922, de 04 de junho de 2020"
+titulo: "Decreto Legislativo nº 922, de 03 de junho de 2020"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "922"
-data: 2020-06-04
+data: 2020-06-03
+data_da_ficha: 2020-06-04
 ementa: "Reconhece, para os fins do art. 65 da Lei Complementar nº 101, de 4 de maio de 2000, a ocorrência do estado de calamidade pública, no Município de Guajará, nos termos da solicitação do Prefeito Municipal de Guajará com efeitos até o dia 31/12/2020, em razão da pandemia da COVID-19, que encaminha Decreto nº 38/2020-GMG, de 18 de maio de 2020."
 publicacao: "e-DOALEAM N. 1.504"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10959"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2020/10959/922.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 922, de 04 de junho de 2020
+# Decreto Legislativo nº 922, de 03 de junho de 2020
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 1.865, de 15 de fevereiro de 2008"
+titulo: "Lei ordinária nº 1.865, de 13 de fevereiro de 2008"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "1865"
-data: 2008-02-15
+data: 2008-02-13
+data_da_ficha: 2008-02-15
 ementa: "DISPÕE SOBRE A AUTORIZAÇÃO PARA O PARCELAMENTO ADMINISTRATIVO DOS CRÉDITOS DO DEPARTAMENTO ESTADUAL DE TRÂNSITO DO ESTADO DE RONDÔNIA -– DETRAN, E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE. 936 15/02/2008"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/3950"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2008/3950/3950_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 1.865, de 15 de fevereiro de 2008
+# Lei ordinária nº 1.865, de 13 de fevereiro de 2008
 
 LEI N° 1865, DE 13 DE FEVEREIRO DE 2008.
 

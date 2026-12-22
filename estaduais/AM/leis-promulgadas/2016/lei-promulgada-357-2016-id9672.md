@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 357, de 28 de dezembro de 2016"
+titulo: "Lei Promulgada nº 357, de 21 de dezembro de 2016"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "357"
-data: 2016-12-28
+data: 2016-12-21
+data_da_ficha: 2016-12-28
 ementa: "RECONHECE o ato de Batizar na Praia da Ponta Negra, realizado pela Igreja Assembleia de Deus, Patrimônio Cultural de Natureza Imaterial para o Estado do Amazonas."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9672"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2016/9672/9672_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 357, de 28 de dezembro de 2016
+# Lei Promulgada nº 357, de 21 de dezembro de 2016
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

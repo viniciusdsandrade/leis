@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 906, de 30 de abril de 2020"
+titulo: "Decreto Legislativo nº 906, de 29 de abril de 2020"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "906"
-data: 2020-04-30
+data: 2020-04-29
+data_da_ficha: 2020-04-30
 ementa: "RECONHECE, PARA OS FINS DO ART. 65 DA LEI COMPLEMENTAR Nº 101, DE 4 DE MAIO DE 2000, A OCORRÊNCIA DO ESTADO DE CALAMIDADE PÚBLICA, NO MUNICÍPIO DE SANTO ANTÔNIO DO IÇÁ, NOS TERMOS DA SOLICITAÇÃO DO PREFEITO MUNICIPAL DE SANTO ANTÔNIO DO IÇÁ COM EFEITOS ATÉ O DIA 31/12/2020, EM RAZÃO DA PANDEMIA DA COVID-19, SOLICITADA POR MEIO DO OFÍCIO Nº 013-GPM/SAI/2020, DE 16 DE ABRIL DE 2020, QUE ENCAMINHA DECRETO Nº 09/2020-GPM/SAI, DE 13 DE ABRIL DE 2020."
 publicacao: "e-DOALEAM N. 1.489"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10872"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2020/10872/906.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 906, de 30 de abril de 2020
+# Decreto Legislativo nº 906, de 29 de abril de 2020
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

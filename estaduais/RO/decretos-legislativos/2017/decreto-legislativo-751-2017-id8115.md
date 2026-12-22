@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 751, de 25 de outubro de 2017"
+titulo: "Decreto Legislativo nº 751, de 23 de outubro de 2017"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "751"
-data: 2017-10-25
+data: 2017-10-23
+data_da_ficha: 2017-10-25
 ementa: "CONCEDE MEDALHA DE MÉRITO LEGISLATIVO AO DOM GÉRARD JEAN PAUL ROGER VERDIER, CONHECIDO COMO (GERALDO VERDIER), EM REFERÊNCIA AOS RELEVANTES SERVIÇOS PRESTADOS EM FAVOR DO ESTADO DE RONDÔNIA EM ESPECIAL NO MUNICÍPIO DE GUAJARÁ-MIRIM."
 publicacao: "D.O.ALE Nº 178"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8115"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8115/8115_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 751, de 25 de outubro de 2017
+# Decreto Legislativo nº 751, de 23 de outubro de 2017
 
 .-AutorUp. JJfG· nb"(J;6iiiC D. O. nO ~8 de~üQ\_'-02l1+
 

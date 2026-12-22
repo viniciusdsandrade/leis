@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.414, de 20 de novembro de 2018"
+titulo: "Lei ordinária nº 4.414, de 19 de novembro de 2018"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4414"
-data: 2018-11-20
+data: 2018-11-19
+data_da_ficha: 2018-11-20
 ementa: "AUTORIZA O PODER EXECUTIVO A ABRIR CRÉDITO SUPLEMENTAR POR SUPERÁVIT FINANCEIRO, ATÉ O MONTANTE DE R$22.000.000,00, EM FAVOR DA UNIDADE ORÇAMENTÁRIA: DEPARTAMENTO ESTADUAL DE ESTRADAS DE RODAGEM, INFRAESTRUTURA E SERVIÇOS PÚBLICOS - DER."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8636"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8636/l4414.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.414, de 20 de novembro de 2018
+# Lei ordinária nº 4.414, de 19 de novembro de 2018
 
 CASA CIVIL - CASA CIVIL
 

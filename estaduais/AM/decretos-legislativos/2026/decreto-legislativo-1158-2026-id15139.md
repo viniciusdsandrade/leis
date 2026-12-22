@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.158, de 08 de setembro de 2026"
+titulo: "Decreto Legislativo nº 1.158, de 25 de agosto de 2026"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1158"
-data: 2026-09-08
+data: 2026-08-25
+data_da_ficha: 2026-09-08
 ementa: "APROVA a recondução e designação como Membros para comporem o CONSELHO ESTADUAL DE REGULAÇÃO E CONTROLE DOS SERVIÇOS PÚBLICOS CONCEDIDOS DO ESTADO DO AMAZONAS – CERCON."
 publicacao: "e-DOALEAM nº 2502"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/15139"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15139/1158.doc.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.158, de 08 de setembro de 2026
+# Decreto Legislativo nº 1.158, de 25 de agosto de 2026
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

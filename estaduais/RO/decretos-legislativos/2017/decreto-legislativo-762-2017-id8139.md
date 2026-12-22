@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 762, de 06 de novembro de 2017"
+titulo: "Decreto Legislativo nº 762, de 01 de novembro de 2017"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "762"
-data: 2017-11-06
+data: 2017-11-01
+data_da_ficha: 2017-11-06
 ementa: "CONCEDE A MEDALHA DO MÉRITO LEGISLATIVO \"IN MEMEORIAM\" A DOM GÉRARD JEAN PAUL ROGER VERDIER."
 publicacao: "D.O.ALE Nº 184"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8139"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8139/8139_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 762, de 06 de novembro de 2017
+# Decreto Legislativo nº 762, de 01 de novembro de 2017
 
 Autor.lt'p· DIG· nQ.l~ D. Ó. n° )g4 de OOIlLJ@l~
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.043, de 07 de junho de 2023"
+titulo: "Decreto Legislativo nº 1.043, de 06 de junho de 2023"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1043"
-data: 2023-06-07
+data: 2023-06-06
+data_da_ficha: 2023-06-07
 ementa: "APROVA os nomes indicados para composição do Conselho Curador da Universidade do Estado do Amazonas."
 publicacao: "e-DOALEAM nº 2062"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/12438"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2023/12438/1043.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.043, de 07 de junho de 2023
+# Decreto Legislativo nº 1.043, de 06 de junho de 2023
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

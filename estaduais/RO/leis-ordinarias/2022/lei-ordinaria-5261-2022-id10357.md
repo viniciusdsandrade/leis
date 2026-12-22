@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 5.261, de 12 de janeiro de 2022"
+titulo: "Lei ordinária nº 5.261, de 11 de janeiro de 2022"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "5261"
-data: 2022-01-12
+data: 2022-01-11
+data_da_ficha: 2022-01-12
 ementa: "Veda a nomeação para cargos em comissão e função de confiança de pessoas que tenham sido condenadas pela Lei Federal 11.340/2006 (Lei Maria da Penha)."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 7.1 - SUPLEMENTO"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/10357"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2022/10357/l5261.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 5.261, de 12 de janeiro de 2022
+# Lei ordinária nº 5.261, de 11 de janeiro de 2022
 
 13/01/2022 09:36 SEI/ABC - 0023097647 - Lei
 

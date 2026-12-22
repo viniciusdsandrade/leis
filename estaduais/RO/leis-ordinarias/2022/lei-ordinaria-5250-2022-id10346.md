@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 5.250, de 12 de janeiro de 2022"
+titulo: "Lei ordinária nº 5.250, de 11 de janeiro de 2022"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "5250"
-data: 2022-01-12
+data: 2022-01-11
+data_da_ficha: 2022-01-12
 ementa: "Institui no âmbito do Estado de Rondônia o “Dia do Sargento”, a ser comemorado no dia 4 de maio de cada ano, e dá outras providências."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 7.1 - SUPLEMENTO"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/10346"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2022/10346/l5250.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 5.250, de 12 de janeiro de 2022
+# Lei ordinária nº 5.250, de 11 de janeiro de 2022
 
 13/01/2022 08:52 SEI/ABC - 0023246881 - Lei
 

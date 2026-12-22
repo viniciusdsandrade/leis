@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 126, de 29 de dezembro de 1995"
+titulo: "Decreto Legislativo nº 126, de 15 de dezembro de 1995"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "126"
-data: 1995-12-29
+data: 1995-12-15
+data_da_ficha: 1995-12-29
 ementa: "SUSTA DISPOSITIVOS DO DECRETO GOVERNAMENTAL Nº 7239, DE 29 DE NOVEMBRO DE 1995."
 publicacao: "DOE. 3419"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/4501"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/1995/4501/4501_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 126, de 29 de dezembro de 1995
+# Decreto Legislativo nº 126, de 15 de dezembro de 1995
 
 \_\_\_ .•••••••• \_\_ •.••• --\_ --::o"'" rr K'''' . •• ,"\*"
 

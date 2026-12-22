@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.051, de 12 de julho de 2023"
+titulo: "Decreto Legislativo nº 1.051, de 11 de julho de 2023"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1051"
-data: 2023-07-12
+data: 2023-07-11
+data_da_ficha: 2023-07-12
 ementa: "Aprova a indicação do 1.º Tenente QCOBM Antônio Ferreira De Oliveira Júnior como 1º membro do Conselho Permanente Disciplinar do Corpo de Bombeiros Militar do Estado do Amazonas."
 publicacao: "e-DOALEAM nº 2078"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/12510"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2023/12510/1051.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.051, de 12 de julho de 2023
+# Decreto Legislativo nº 1.051, de 11 de julho de 2023
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

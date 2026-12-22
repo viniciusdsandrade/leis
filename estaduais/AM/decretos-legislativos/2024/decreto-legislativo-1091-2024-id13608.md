@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.091, de 02 de dezembro de 2024"
+titulo: "Decreto Legislativo nº 1.091, de 28 de novembro de 2024"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1091"
-data: 2024-12-02
+data: 2024-11-28
+data_da_ficha: 2024-12-02
 ementa: "APROVA a recondução dos nomes que especifica para composição dos 3.º, 5.º e 6.º Conselhos Permanentes de Disciplina da Polícia Militar do Estado do Amazonas."
 publicacao: "e-DOALEAM nº 2251"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13608"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2024/13608/1091.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.091, de 02 de dezembro de 2024
+# Decreto Legislativo nº 1.091, de 28 de novembro de 2024
 
 DECRETO LEGISLATIVO Nº 1.091, DE 28 DE NOVEMBRO DE 2024.
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.512, de 05 de julho de 2021"
+titulo: "Lei Ordinária nº 5.512, de 01 de julho de 2021"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5512"
-data: 2021-07-05
+data: 2021-07-01
+data_da_ficha: 2021-07-05
 ementa: "DISPÕE SOBRE A IMPLANTAÇÃO DO SERVIÇO DE VERIFICAÇÃO DE ÓBITO – SVO."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.717"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11392"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11392/5512.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.512, de 05 de julho de 2021
+# Lei Ordinária nº 5.512, de 01 de julho de 2021
 
 LEI N. 5.512, DE 1.º DE JULHO DE 2021.
 

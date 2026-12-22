@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 7.389, de 14 de fevereiro de 2025"
+titulo: "Lei Ordinária nº 7.389, de 13 de fevereiro de 2025"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "7389"
-data: 2025-02-14
+data: 2025-02-13
+data_da_ficha: 2025-02-14
 ementa: "Altera, na forma que especifica, a Lei nº 6.458, de 22 de setembro de 2023, que \"CONSOLIDA a legislação relativa à pessoa com o Transtorno do Espectro do Autismo - TEA e dá outras providências.\" (Leitos hospitalares especializados no atendimento de pacientes com Transtorno do Espectro Autista)."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2277"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13841"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2025/13841/7389.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 7.389, de 14 de fevereiro de 2025
+# Lei Ordinária nº 7.389, de 13 de fevereiro de 2025
 
 LEI Nº 7.389, DE 13 DE FEVEREIRO DE 2025.
 

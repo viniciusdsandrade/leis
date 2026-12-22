@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.038, de 28 de abril de 2023"
+titulo: "Decreto Legislativo nº 1.038, de 26 de abril de 2023"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1038"
-data: 2023-04-28
+data: 2023-04-26
+data_da_ficha: 2023-04-28
 ementa: "APROVA os nomes indicados para composição do Conselho Deliberativo do Programa de Proteção aos Defensores de Direitos Humanos, Comunicadores e Ambientalistas – PEPDDH/AM."
 publicacao: "e-DOALEAM n. 2038"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/12398"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2023/12398/1038.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.038, de 28 de abril de 2023
+# Decreto Legislativo nº 1.038, de 26 de abril de 2023
 
 DECRETO LEGISLATIVO Nº 1.038, DE 26 DE ABRIL DE 2023.
 

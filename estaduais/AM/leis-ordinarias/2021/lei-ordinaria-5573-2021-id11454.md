@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.573, de 18 de agosto de 2021"
+titulo: "Lei Ordinária nº 5.573, de 17 de agosto de 2021"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5573"
-data: 2021-08-18
+data: 2021-08-17
+data_da_ficha: 2021-08-18
 ementa: "INSTITUI A POLÍTICA DE SUPERPRIORIDADE AOS IDOSOS MAIORES DE OITENTA ANOS, EM CONSONÂNCIA COM A LEI N. 10.741/2003 E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.741"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11454"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11454/5573.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.573, de 18 de agosto de 2021
+# Lei Ordinária nº 5.573, de 17 de agosto de 2021
 
 LEI N. 5.573, DE 17 DE AGOSTO DE 2021.
 

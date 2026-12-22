@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 647, de 14 de dezembro de 2011"
+titulo: "Decreto Legislativo nº 647, de 13 de dezembro de 2011"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "647"
-data: 2011-12-14
+data: 2011-12-13
+data_da_ficha: 2011-12-14
 ementa: "APROVA a indicação dos nomes de MARIA DO SOCORRO FERREIRA DA SILVA e PEDRO PRAXEDES DE LIMA, em substituição a MICHEL DA SILVA GUERREIRO e VITAL DA COSTA MELO, para comporem, o Conselho Estadual de Cultura da Secretaria de Estado de Cultura - SEC, na vaga destinada aos representantes da Sociedade Civil Organizadas ligadas aos setores artísticos e culturais, especificamente do teatro e circo."
 publicacao: ""
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/644"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2011/644/644_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 647, de 14 de dezembro de 2011
+# Decreto Legislativo nº 647, de 13 de dezembro de 2011
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

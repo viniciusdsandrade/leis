@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 843, de 19 de dezembro de 2018"
+titulo: "Decreto Legislativo nº 843, de 18 de dezembro de 2018"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "843"
-data: 2018-12-19
+data: 2018-12-18
+data_da_ficha: 2018-12-19
 ementa: "APROVA os nomes indicados para a composição do Conselho Estadual de Saúde Animal – CESA, no biênio de 2018/2020."
 publicacao: "e-DOALEAM, N. 1.236"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10270"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2018/10270/dec_843.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 843, de 19 de dezembro de 2018
+# Decreto Legislativo nº 843, de 18 de dezembro de 2018
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.033, de 17 de março de 2023"
+titulo: "Decreto Legislativo nº 1.033, de 15 de março de 2023"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1033"
-data: 2023-03-17
+data: 2023-03-15
+data_da_ficha: 2023-03-17
 ementa: "APROVA os nomes indicados para composição do Conselho Estadual de Regulação e Controle dos Serviços Públicos Concedidos do Estado do Amazonas - CERCON."
 publicacao: "e-DOALEAM n. 2016"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/12375"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2023/12375/decreto_no_1033.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.033, de 17 de março de 2023
+# Decreto Legislativo nº 1.033, de 15 de março de 2023
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

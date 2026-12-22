@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.476, de 30 de abril de 2019"
+titulo: "Lei ordinária nº 4.476, de 29 de abril de 2019"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4476"
-data: 2019-04-30
+data: 2019-04-29
+data_da_ficha: 2019-04-30
 ementa: "Autoriza o Poder Executivo a abrir crédito suplementar por superávit financeiro, até o montante de R$ 3.453.927,07, em favor da Unidade Orçamentária: Entidade Autárquica de Assistência Técnica e Extensão Rural do Estado de Rondônia - EMATER."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 078"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8854"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2019/8854/l4476.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.476, de 30 de abril de 2019
+# Lei ordinária nº 4.476, de 29 de abril de 2019
 
 Casa Civil - CASA CIVIL
 

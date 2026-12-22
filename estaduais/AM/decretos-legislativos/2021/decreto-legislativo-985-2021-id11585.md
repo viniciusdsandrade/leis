@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 985, de 11 de novembro de 2021"
+titulo: "Decreto Legislativo nº 985, de 10 de novembro de 2021"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "985"
-data: 2021-11-11
+data: 2021-11-10
+data_da_ficha: 2021-11-11
 ementa: "Reconhece, para os fins do art. 65 da Lei Complementar nº 101, de 04 de maio de 2000, a ocorrência do estado de calamidade pública, no Município de Envira, nos termos da solicitação do Prefeito do Município de Envira, pelo prazo de 180 (cento e oitenta) dias, a contar de 27 de Outubro de 2021, em razão da estiagem prolongada e do comprometimento das reservas hídricas."
 publicacao: "e-DOALEAM N. 1.787"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11585"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11585/985.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 985, de 11 de novembro de 2021
+# Decreto Legislativo nº 985, de 10 de novembro de 2021
 
 DECRETO LEGISLATIVO N. 985, DE 10 DE NOVEMBRO DE 2021.
 

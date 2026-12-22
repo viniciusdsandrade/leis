@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Complementar nº 338, de 22 de fevereiro de 2006"
+titulo: "Lei Complementar nº 338, de 10 de fevereiro de 2006"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "338"
-data: 2006-02-22
+data: 2006-02-10
+data_da_ficha: 2006-02-22
 ementa: "DISPÕE SOBRE A CONTRIBUIÇÃO PREVIDENCIÁRIA DOS SERVIDORES PÚBLICO ATIVOS, INATIVOS E PENSIONISTAS DE TODOS OS PODERES, INCLUINDO OS MAGISTRADOS, OS MEMBROS DO MINISTÉRIO PÚBLICO E OS CONSELHEIROS DO TRIBUNAL DE CONTAS DO ESTADO CONTRIBUIÇÃO PREVIDÊNCIÀRIA"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE N 461"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/4035"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2006/4035/4035_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 338, de 22 de fevereiro de 2006
+# Lei Complementar nº 338, de 10 de fevereiro de 2006
 
 T
 

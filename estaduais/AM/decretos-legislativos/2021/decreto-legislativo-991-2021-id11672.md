@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 991, de 16 de dezembro de 2021"
+titulo: "Decreto Legislativo nº 991, de 15 de dezembro de 2021"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "991"
-data: 2021-12-16
+data: 2021-12-15
+data_da_ficha: 2021-12-16
 ementa: "APROVA os nomes indicados para composição do Conselho Estadual de Cultura - CONEC/AM."
 publicacao: "e-DOALEAM n. 1806"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11672"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11672/991.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 991, de 16 de dezembro de 2021
+# Decreto Legislativo nº 991, de 15 de dezembro de 2021
 
 DECRETO LEGISLATIVO N. 991, DE 15 DE DEZEMBRO DE 2021.
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.233, de 11 de janeiro de 2018"
+titulo: "Lei ordinária nº 4.233, de 09 de janeiro de 2018"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4233"
-data: 2018-01-11
+data: 2018-01-09
+data_da_ficha: 2018-01-11
 ementa: "DECLARA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DOS FERROVIÁRIOS DA ESTRADA DE FERRO MADEIRA MAMORÉ – ASFEMM, COM SEDE NO MUNICÍPIO DE PORTO VELHO."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 07"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8231"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8231/8231_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.233, de 11 de janeiro de 2018
+# Lei ordinária nº 4.233, de 09 de janeiro de 2018
 
 Autor:.~I'..L.I~~...:.....L~~4""" D. O. nO
 

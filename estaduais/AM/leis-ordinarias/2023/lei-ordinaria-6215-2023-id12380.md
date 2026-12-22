@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 6.215, de 16 de março de 2023"
+titulo: "Lei Ordinária nº 6.215, de 15 de março de 2023"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "6215"
-data: 2023-03-16
+data: 2023-03-15
+data_da_ficha: 2023-03-16
 ementa: "ALTERA a Lei n.º 6.107, de de 23 de dezembro de 2022, que estabelece fonte adicional de recursos ao Fundo de Promoção Social e Erradicação da Pobreza - FPS, instituído pela Lei n.º 3.584, de 29 9 de dezembro de 2010, e dá outras providências."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 34.946"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/12380"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2023/12380/6215.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 6.215, de 16 de março de 2023
+# Lei Ordinária nº 6.215, de 15 de março de 2023
 
 LEI Nº 6.215, DE 15 DE MARÇO DE 2023.
 

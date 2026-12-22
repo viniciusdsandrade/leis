@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 740, de 25 de outubro de 2017"
+titulo: "Decreto Legislativo nº 740, de 23 de outubro de 2017"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "740"
-data: 2017-10-25
+data: 2017-10-23
+data_da_ficha: 2017-10-25
 ementa: "CONCEDE TÍTULO DE CIDADÃO HONORÍFICO DO ESTADO DE RONDÔNIA AO SENHOR EDSON AFONSO RODRIGUES."
 publicacao: "D.O.ALE Nº 178"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8105"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8105/8105_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 740, de 25 de outubro de 2017
+# Decreto Legislativo nº 740, de 23 de outubro de 2017
 
 Autor~\~!":":c~~~~-I o.o.e J~8
 

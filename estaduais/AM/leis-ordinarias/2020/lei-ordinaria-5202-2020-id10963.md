@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.202, de 08 de junho de 2020"
+titulo: "Lei Ordinária nº 5.202, de 06 de junho de 2020"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5202"
-data: 2020-06-08
+data: 2020-06-06
+data_da_ficha: 2020-06-08
 ementa: "ESTABELECE A PROMOÇÃO DE AÇÕES QUE VISEM À VALORIZAÇÃO DE MULHERES E MENINAS E À PREVENÇÃO E COMBATE À VIOLÊNCIA CONTRA AS MULHERES."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 34.264"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10963"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2020/10963/5202.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.202, de 08 de junho de 2020
+# Lei Ordinária nº 5.202, de 06 de junho de 2020
 
 LEI N. 5.202, DE 6 DE JUNHO DE 2020.
 

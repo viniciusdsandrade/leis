@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 960, de 25 de março de 2021"
+titulo: "Decreto Legislativo nº 960, de 24 de março de 2021"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "960"
-data: 2021-03-25
+data: 2021-03-24
+data_da_ficha: 2021-03-25
 ementa: "APROVA a indicação de nomes para a composição do Conselho Estadual de Assistência Social - CEAS."
 publicacao: "e-DOALEAM N. 1.659"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11251"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11251/960.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 960, de 25 de março de 2021
+# Decreto Legislativo nº 960, de 24 de março de 2021
 
 DECRETO LEGISLATIVO N. 960, DE 24 DE MARÇO DE 2021.
 

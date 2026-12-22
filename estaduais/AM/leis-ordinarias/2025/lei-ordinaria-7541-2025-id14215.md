@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 7.541, de 25 de junho de 2025"
+titulo: "Lei Ordinária nº 7.541, de 18 de junho de 2025"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "7541"
-data: 2025-06-25
+data: 2025-06-18
+data_da_ficha: 2025-06-25
 ementa: "Dispõe sobre a obrigatoriedade da disponibilização do exame PrecivityAD2, para detecção da doença de Alzheimer, na Rede Pública de Saúde."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2326"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/14215"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2025/14215/7541.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 7.541, de 25 de junho de 2025
+# Lei Ordinária nº 7.541, de 18 de junho de 2025
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

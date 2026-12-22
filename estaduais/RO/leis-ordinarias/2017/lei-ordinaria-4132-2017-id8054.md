@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.132, de 14 de setembro de 2017"
+titulo: "Lei ordinária nº 4.132, de 05 de setembro de 2017"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4132"
-data: 2017-09-14
+data: 2017-09-05
+data_da_ficha: 2017-09-14
 ementa: "INSTITUI NO ÂMBITO DO ESTADO DE RONDÔNIA MARIA DA PENHA COM O OBJETIVO DE PREVENIR E COMBATER A VIOLÊNCIA DOMÉSTICA CONTRA MULHER, E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 172"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8054"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8054/8054_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.132, de 14 de setembro de 2017
+# Lei ordinária nº 4.132, de 05 de setembro de 2017
 
 Assembleia Legislativa do Estado de Rondônia
 

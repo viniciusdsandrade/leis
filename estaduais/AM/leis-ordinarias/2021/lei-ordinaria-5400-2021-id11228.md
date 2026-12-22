@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.400, de 25 de fevereiro de 2021"
+titulo: "Lei Ordinária nº 5.400, de 24 de fevereiro de 2021"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5400"
-data: 2021-02-25
+data: 2021-02-24
+data_da_ficha: 2021-02-25
 ementa: "DISPÕE sobre a obrigação das funerárias utilizarem saco translúcido em cadáveres de vítimas do novo Corona Vírus – COVID – 19, e dá outras providências."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.642"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11228"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11228/5400.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.400, de 25 de fevereiro de 2021
+# Lei Ordinária nº 5.400, de 24 de fevereiro de 2021
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

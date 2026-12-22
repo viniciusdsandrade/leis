@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 5.254, de 12 de janeiro de 2022"
+titulo: "Lei ordinária nº 5.254, de 11 de janeiro de 2022"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "5254"
-data: 2022-01-12
+data: 2022-01-11
+data_da_ficha: 2022-01-12
 ementa: "Institui no Estado de Rondônia o Dia do Concertinista."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 7.1 - SUPLEMENTO"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/10350"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2022/10350/l5254.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 5.254, de 12 de janeiro de 2022
+# Lei ordinária nº 5.254, de 11 de janeiro de 2022
 
 13/01/2022 09:09 SEI/ABC - 0023109089 - Lei
 

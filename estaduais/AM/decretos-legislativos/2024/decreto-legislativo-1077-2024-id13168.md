@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.077, de 30 de abril de 2024"
+titulo: "Decreto Legislativo nº 1.077, de 29 de abril de 2024"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1077"
-data: 2024-04-30
+data: 2024-04-29
+data_da_ficha: 2024-04-30
 ementa: "APROVA a indicação do nome que especifica para composição do Conselho Estadual de Regulação e Controle dos Serviços Públicos."
 publicacao: "e-DOALEAM nº 2190"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13168"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2024/13168/1077.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.077, de 30 de abril de 2024
+# Decreto Legislativo nº 1.077, de 29 de abril de 2024
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

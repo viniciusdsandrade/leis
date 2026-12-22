@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.362, de 22 de agosto de 2018"
+titulo: "Lei ordinária nº 4.362, de 21 de agosto de 2018"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4362"
-data: 2018-08-22
+data: 2018-08-21
+data_da_ficha: 2018-08-22
 ementa: "DENOMINA O NOME “PRAÇA JOAQUIM DANTAS”, A PRAÇA DO CENTRO TECNOLÓGICO DO AGRONEGÓCIO VANDECI RACK, ÁREA DE PROPRIEDADE DO ESTADO DE RONDÔNIA, LOCALIZADO NA RODOVIA BR 364, KM 333, ZONA RURAL, JI-PARANÁ – RONDÔNIA."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 154"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8535"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8535/8535_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.362, de 22 de agosto de 2018
+# Lei ordinária nº 4.362, de 21 de agosto de 2018
 
 22/08/2018 SEI/ABC - 2715448 - Lei
 

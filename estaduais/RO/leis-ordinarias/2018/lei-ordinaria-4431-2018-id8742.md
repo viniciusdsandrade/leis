@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.431, de 13 de dezembro de 2018"
+titulo: "Lei ordinária nº 4.431, de 12 de dezembro de 2018"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4431"
-data: 2018-12-13
+data: 2018-12-12
+data_da_ficha: 2018-12-13
 ementa: "Autoriza o Poder Judiciário a utilizar e remanejar os recursos do Fundo de Informatização, Edificação e Aperfeiçoamento dos Serviços Judiciários (Fuju) na forma que especifica."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E nº 228"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8742"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8742/l4431.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.431, de 13 de dezembro de 2018
+# Lei ordinária nº 4.431, de 12 de dezembro de 2018
 
 CASA CIVIL - CASA CIVIL
 

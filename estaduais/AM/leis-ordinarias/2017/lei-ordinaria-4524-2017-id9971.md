@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 4.524, de 14 de novembro de 2017"
+titulo: "Lei Ordinária nº 4.524, de 13 de novembro de 2017"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4524"
-data: 2017-11-14
+data: 2017-11-13
+data_da_ficha: 2017-11-14
 ementa: "CONCEDE O TÍTULO DE CIDADÃO DO AMAZONAS AO CANTOR E COMPOSITOR JOSÉ WANDERLEY ANDRADE LOPES"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE - n. 33.644"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9971"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2017/9971/9971_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.524, de 14 de novembro de 2017
+# Lei Ordinária nº 4.524, de 13 de novembro de 2017
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

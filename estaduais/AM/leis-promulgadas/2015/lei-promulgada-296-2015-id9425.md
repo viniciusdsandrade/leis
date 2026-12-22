@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 296, de 18 de dezembro de 2015"
+titulo: "Lei Promulgada nº 296, de 15 de dezembro de 2015"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "296"
-data: 2015-12-18
+data: 2015-12-15
+data_da_ficha: 2015-12-18
 ementa: "RECONHECE a Festa do Leite como Patrimônio Cultural de Natureza Imaterial para o Estado do Amazonas"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9425"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2015/9425/296.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 296, de 18 de dezembro de 2015
+# Lei Promulgada nº 296, de 15 de dezembro de 2015
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

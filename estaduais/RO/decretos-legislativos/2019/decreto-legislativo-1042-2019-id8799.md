@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.042, de 28 de janeiro de 2019"
+titulo: "Decreto Legislativo nº 1.042, de 22 de janeiro de 2019"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "1042"
-data: 2019-01-28
+data: 2019-01-22
+data_da_ficha: 2019-01-28
 ementa: "DÁ NOVA REDAÇÃO AO ARTIGO 1º DO DECRETO LEGISLATIVO Nº 1.033, DE 12 DE DEZEMBRO DE 2018."
 publicacao: "D.O.ALE Nº 13"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8799"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2019/8799/dec_1042.docx"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.042, de 28 de janeiro de 2019
+# Decreto Legislativo nº 1.042, de 22 de janeiro de 2019
 
 **DECRETO LEGISLATIVO Nº 1.042, DE 22 DE JANEIRO DE 2019.**
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 780, de 09 de março de 2018"
+titulo: "Decreto Legislativo nº 780, de 06 de março de 2018"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "780"
-data: 2018-03-09
+data: 2018-03-06
+data_da_ficha: 2018-03-09
 ementa: "CONCEDE MEDALHA DE MÉRITO LEGISLATIVO AO CAPITÃO DA PM/RO, GLENERVAN ROBERTO DOS SANTOS, PELOS RELEVANTES SERVIÇOS PRESTADOS NA ÁREA DE SEGURANÇA PÚBLICA DE RONDÔNIA."
 publicacao: "D.O.ALE Nº 039"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8251"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8251/8251_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 780, de 09 de março de 2018
+# Decreto Legislativo nº 780, de 06 de março de 2018
 
 · Autor •.•l~~~~~:""---I D. O. nO o3C1 de!:!1.l.Q3)
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.144, de 26 de setembro de 2017"
+titulo: "Lei ordinária nº 4.144, de 25 de setembro de 2017"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4144"
-data: 2017-09-26
+data: 2017-09-25
+data_da_ficha: 2017-09-26
 ementa: "DISPÕE SOBRE O PRAZO E CONDIÇÕES DE RESTAURAÇÃO DA PAVIMENTAÇÃO DANIFICADA POR SERVIÇOS REALIZADOS PELAS PRESTADORAS DE SERVIÇOS PÚBLICOS E PRIVADOS, CONTRATADAS, PERMISSIONÁRIAS E CONCESSIONÁRIAS DE SERVIÇOS PÚBLICOS E PRIVADOS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 181"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8076"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8076/8076_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.144, de 26 de setembro de 2017
+# Lei ordinária nº 4.144, de 25 de setembro de 2017
 
 Autor..sB:.~~~~-t--1 D. O. nO
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 4.617, de 16 de julho de 2018"
+titulo: "Lei Ordinária nº 4.617, de 11 de julho de 2018"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4617"
-data: 2018-07-16
+data: 2018-07-11
+data_da_ficha: 2018-07-16
 ementa: "INSTITUI NO CALENDÁRIO OFICIAL DO ESTADO DO AMAZONAS O DIA DOS GRUPOS VOLUNTÁRIOS DE AÇÕES SOCIAIS DA IGREJA UNIVERSAL."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. n. 33.803"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10118"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2018/10118/10118_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.617, de 16 de julho de 2018
+# Lei Ordinária nº 4.617, de 11 de julho de 2018
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

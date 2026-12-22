@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.046, de 07 de junho de 2023"
+titulo: "Decreto Legislativo nº 1.046, de 06 de junho de 2023"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1046"
-data: 2023-06-07
+data: 2023-06-06
+data_da_ficha: 2023-06-07
 ementa: "APROVA os nomes indicados para composição do Conselho de Recursos Fiscais da Secretaria de Estado da Fazenda."
 publicacao: "e-DOALEAM nº 2062"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/12441"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2023/12441/1046.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.046, de 07 de junho de 2023
+# Decreto Legislativo nº 1.046, de 06 de junho de 2023
 
 DECRETO LEGISLATIVO Nº 1.046, DE 6 DE JUNHO DE 2023.
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 937, de 21 de dezembro de 2020"
+titulo: "Decreto Legislativo nº 937, de 16 de dezembro de 2020"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "937"
-data: 2020-12-21
+data: 2020-12-16
+data_da_ficha: 2020-12-21
 ementa: "APROVA OS NOMES DOS MEMBROS PARA COMPOR O CONSELHO ESTADUAL DOS DIREITOS HUMANOS – CEDH."
 publicacao: "e-DOALEAM N. 1.606"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11141"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2020/11141/937.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 937, de 21 de dezembro de 2020
+# Decreto Legislativo nº 937, de 16 de dezembro de 2020
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

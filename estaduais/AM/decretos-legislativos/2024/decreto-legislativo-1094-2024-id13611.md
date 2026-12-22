@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.094, de 02 de dezembro de 2024"
+titulo: "Decreto Legislativo nº 1.094, de 28 de novembro de 2024"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1094"
-data: 2024-12-02
+data: 2024-11-28
+data_da_ficha: 2024-12-02
 ementa: "APROVA a indicação do nome que especifica para composição do Conselho Estadual de Trânsito do Amazonas – CETRAN/AM."
 publicacao: "e-DOALEAM nº 2251"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13611"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2024/13611/1094.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.094, de 02 de dezembro de 2024
+# Decreto Legislativo nº 1.094, de 28 de novembro de 2024
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

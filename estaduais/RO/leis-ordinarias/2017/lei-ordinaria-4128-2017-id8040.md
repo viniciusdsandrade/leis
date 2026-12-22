@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.128, de 25 de agosto de 2017"
+titulo: "Lei ordinária nº 4.128, de 24 de agosto de 2017"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4128"
-data: 2017-08-25
+data: 2017-08-24
+data_da_ficha: 2017-08-25
 ementa: "DECLARA DE UTILIDADE PÚBLICA, À ASSOCIAÇÃO EVANGÉLICA POR CRISTO, DO MUNICÍPIO DE PRESIDENTE MÉDICI."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 160"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8040"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8040/8040_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.128, de 25 de agosto de 2017
+# Lei ordinária nº 4.128, de 24 de agosto de 2017
 
 d~lt IO'Õ 11::t-- ---
 

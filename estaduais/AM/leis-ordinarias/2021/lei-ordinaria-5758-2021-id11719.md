@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.758, de 29 de dezembro de 2021"
+titulo: "Lei Ordinária nº 5.758, de 23 de dezembro de 2021"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5758"
-data: 2021-12-29
+data: 2021-12-23
+data_da_ficha: 2021-12-29
 ementa: "Estima a receita e fixa a despesa do Estado para o exercício financeiro de 2022 (PLOA)"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 34.652"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11719"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11719/5758.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.758, de 29 de dezembro de 2021
+# Lei Ordinária nº 5.758, de 23 de dezembro de 2021
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

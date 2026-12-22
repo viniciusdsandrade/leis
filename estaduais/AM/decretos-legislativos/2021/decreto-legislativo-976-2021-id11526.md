@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 976, de 01 de outubro de 2021"
+titulo: "Decreto Legislativo nº 976, de 29 de setembro de 2021"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "976"
-data: 2021-10-01
+data: 2021-09-29
+data_da_ficha: 2021-10-01
 ementa: "Reconhece, para os fins do art. 65 da Lei Complementar nº 101, de 04 de maio de 2000, a ocorrência do estado de calamidade pública, no Município de Careiro, nos termos da solicitação do Prefeito Municipal de Careiro, pelo prazo de 180 (cento e oitenta) dias, a contar de 14 de Julho de 2021, em razão da continuidade e agravamento da pandemia da COVID-19."
 publicacao: "e-DOALEAM N. 1.766"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11526"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11526/976.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 976, de 01 de outubro de 2021
+# Decreto Legislativo nº 976, de 29 de setembro de 2021
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

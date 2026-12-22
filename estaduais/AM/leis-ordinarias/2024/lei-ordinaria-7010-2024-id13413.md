@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 7.010, de 16 de setembro de 2024"
+titulo: "Lei Ordinária nº 7.010, de 04 de setembro de 2024"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "7010"
-data: 2024-09-16
+data: 2024-09-04
+data_da_ficha: 2024-09-16
 ementa: "Altera, na forma que especifica, a Lei nº 6.530, de 20 de outubro de 2023, que ESTABELECE diretrizes de Atenção Integral à Saúde da Mulher no Estado do Amazonas."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13413"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2024/13413/7010.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 7.010, de 16 de setembro de 2024
+# Lei Ordinária nº 7.010, de 04 de setembro de 2024
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

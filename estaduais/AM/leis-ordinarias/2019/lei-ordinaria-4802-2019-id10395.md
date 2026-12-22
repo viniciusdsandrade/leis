@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 4.802, de 12 de abril de 2019"
+titulo: "Lei Ordinária nº 4.802, de 03 de abril de 2019"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4802"
-data: 2019-04-12
+data: 2019-04-03
+data_da_ficha: 2019-04-12
 ementa: "ALTERA A LEI N. 3.633, DE 29 DE JUNHO DE 2011, QUE “INSTITUI, NO ÂMBITO DO ESTADO DO AMAZONAS, O CADASTRO PARA O BLOQUEIO DO RECEBIMENTO DE LIGAÇÕES DE TELEMARKETING” E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 1298"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10395"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10395/4802.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.802, de 12 de abril de 2019
+# Lei Ordinária nº 4.802, de 03 de abril de 2019
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

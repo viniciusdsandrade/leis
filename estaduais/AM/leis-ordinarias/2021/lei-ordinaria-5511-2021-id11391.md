@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.511, de 05 de julho de 2021"
+titulo: "Lei Ordinária nº 5.511, de 01 de julho de 2021"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5511"
-data: 2021-07-05
+data: 2021-07-01
+data_da_ficha: 2021-07-05
 ementa: "MODIFICA A LEI N. 4.719, DE 12 DE DEZEMBRO DE 2018, QUE “AUTORIZA O PODER EXECUTIVO A CONCEDER PARCELAMENTO E REMISSÃO DE DÉBITOS FISCAIS DE ICMS, IPVA E ITCMD E A DISPENSAR CRÉDITOS TRIBUTÁRIOS DE IPVA, ISENTA DE IPVA, NA FORMA E NAS CONDIÇÕES QUE ESPECIFICA”, NA FORMA QUE ESPECIFICA."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.717"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11391"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11391/5511.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.511, de 05 de julho de 2021
+# Lei Ordinária nº 5.511, de 01 de julho de 2021
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

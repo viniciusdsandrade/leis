@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.065, de 30 de dezembro de 2019"
+titulo: "Lei Ordinária nº 5.065, de 27 de dezembro de 2019"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5065"
-data: 2019-12-30
+data: 2019-12-27
+data_da_ficha: 2019-12-30
 ementa: "ESTIMA A RECEITA E FIXA A DESPESA DO ESTADO PARA O EXERCÍCIO FINANCEIRO DE 2020 (LOA)."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 34.153"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10764"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10764/5065.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.065, de 30 de dezembro de 2019
+# Lei Ordinária nº 5.065, de 27 de dezembro de 2019
 
 LEI N. 5.065, DE 27 DE DEZEMBRO DE 2019.
 

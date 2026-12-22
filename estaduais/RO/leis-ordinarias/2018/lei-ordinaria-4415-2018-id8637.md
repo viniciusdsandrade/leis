@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.415, de 20 de novembro de 2018"
+titulo: "Lei ordinária nº 4.415, de 19 de novembro de 2018"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4415"
-data: 2018-11-20
+data: 2018-11-19
+data_da_ficha: 2018-11-20
 ementa: "ALTERA E ACRESCENTA DISPOSITIVOS À LEI Nº 3.843, DE 27 DE JUNHO DE 2016, QUE \"CRIA O PROGRAMA BOLSA-ATLETA NO ESTADO DE RONDÔNIA E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8637"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8637/l4415.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.415, de 20 de novembro de 2018
+# Lei ordinária nº 4.415, de 19 de novembro de 2018
 
 CASA CIVIL - CASA CIVIL
 

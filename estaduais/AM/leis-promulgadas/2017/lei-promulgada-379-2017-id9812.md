@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 379, de 05 de junho de 2017"
+titulo: "Lei Promulgada nº 379, de 31 de maio de 2017"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "379"
-data: 2017-06-05
+data: 2017-05-31
+data_da_ficha: 2017-06-05
 ementa: "DISPÕE SOBRE A ASSISTÊNCIA ESPECIAL A SER FORNECIDA ÀS PARTURIENTES CUJOS FILHOS RECÉM-NASCIDOS SEJAM PORTADORES DE DEFICIÊNCIA."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 947"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9812"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2017/9812/9812_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 379, de 05 de junho de 2017
+# Lei Promulgada nº 379, de 31 de maio de 2017
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

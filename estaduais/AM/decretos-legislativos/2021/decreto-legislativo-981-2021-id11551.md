@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 981, de 21 de outubro de 2021"
+titulo: "Decreto Legislativo nº 981, de 20 de outubro de 2021"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "981"
-data: 2021-10-21
+data: 2021-10-20
+data_da_ficha: 2021-10-21
 ementa: "Reconhece, para os fins do art. 65 da Lei Complementar nº 101, de 04 de maio de 2000, a ocorrência do Estado de Calamidade Pública, no Estado do Amazonas, nos termos da solicitação do Governador do Estado do Amazonas, pelo prazo de 90 (noventa) dias, a contar de 27 de setembro de 2021, em razão da continuidade e agravamento da pandemia da COVID-19, solicitada por meio de Mensagem nº 119/2021, do Chefe do Executivo Estadual, datada de 30 de setembro de 2021, que encaminha Decreto Estadual nº 44.598, de 27 de setembro de 2021."
 publicacao: "e-DOALEAM N. 1.777"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11551"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11551/981.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 981, de 21 de outubro de 2021
+# Decreto Legislativo nº 981, de 20 de outubro de 2021
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

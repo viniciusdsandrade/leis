@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.420, de 03 de dezembro de 2018"
+titulo: "Lei ordinária nº 4.420, de 30 de novembro de 2018"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4420"
-data: 2018-12-03
+data: 2018-11-30
+data_da_ficha: 2018-12-03
 ementa: "AUTORIZA O PODER EXECUTIVO A ABRIR CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO, ATÉ O MONTANTE DE R$ 800.000,00 EM FAVOR DA UNIDADE ORÇAMENTÁRIA: DEPARTAMENTO ESTADUAL DE ESTRADAS DE RODAGEM, INFRAESTRUTURA E SERVIÇOS PÚBLICOS - DER."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E nº 220"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8744"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8744/l4420.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.420, de 03 de dezembro de 2018
+# Lei ordinária nº 4.420, de 30 de novembro de 2018
 
 CASA CIVIL - CASA CIVIL
 

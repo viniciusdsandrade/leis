@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 834, de 11 de outubro de 2018"
+titulo: "Decreto Legislativo nº 834, de 10 de outubro de 2018"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "834"
-data: 2018-10-11
+data: 2018-10-10
+data_da_ficha: 2018-10-11
 ementa: "APROVA OS NOMES INDICADOS PARA COMPOR OS CONSELHOS DE ADMINISTRAÇÃO E FISCAL DA AMAZONASTUR."
 publicacao: "e-DOALEAM N. 1.199"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10195"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2018/10195/decreto_834.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 834, de 11 de outubro de 2018
+# Decreto Legislativo nº 834, de 10 de outubro de 2018
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

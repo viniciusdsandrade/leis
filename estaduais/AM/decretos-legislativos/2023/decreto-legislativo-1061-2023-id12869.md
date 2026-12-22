@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.061, de 18 de dezembro de 2023"
+titulo: "Decreto Legislativo nº 1.061, de 12 de dezembro de 2023"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1061"
-data: 2023-12-18
+data: 2023-12-12
+data_da_ficha: 2023-12-18
 ementa: "APROVA os nomes que especifica para composição do Conselho Estadual dos Direitos da Criança e do Adolescente do Amazonas – CEDCA/AM."
 publicacao: "e-DOALEAM nº 2147"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/12869"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2023/12869/1061.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.061, de 18 de dezembro de 2023
+# Decreto Legislativo nº 1.061, de 12 de dezembro de 2023
 
 DECRETO LEGISLATIVO Nº 1061, DE 12 DE DEZEMBRO DE 2023.
 

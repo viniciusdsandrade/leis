@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 4.798, de 12 de abril de 2019"
+titulo: "Lei Ordinária nº 4.798, de 03 de abril de 2019"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4798"
-data: 2019-04-12
+data: 2019-04-03
+data_da_ficha: 2019-04-12
 ementa: "INSTITUI O PARCELAMENTO DE DÉBITOS EM ATRASO PARA O PAGAMENTO REFERENTE AO IMPOSTO SOBRE PROPRIEDADE DE VEÍCULO AUTOMOTOR (IPVA), NO ESTADO DO AMAZONAS"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 1298"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10391"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10391/4798.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.798, de 12 de abril de 2019
+# Lei Ordinária nº 4.798, de 03 de abril de 2019
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

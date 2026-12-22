@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Complementar nº 1.004, de 29 de novembro de 2018"
+titulo: "Lei Complementar nº 1.004, de 28 de novembro de 2018"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "1004"
-data: 2018-11-29
+data: 2018-11-28
+data_da_ficha: 2018-11-29
 ementa: "CRIA O DIÁRIO OFICIAL ELETRÔNICO DA DEFENSORIA PÚBLICA DO ESTADO DE RONDÔNIA."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E nº 218"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8749"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8749/lc1004.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 1.004, de 29 de novembro de 2018
+# Lei Complementar nº 1.004, de 28 de novembro de 2018
 
 CASA CIVIL - CASA CIVIL
 

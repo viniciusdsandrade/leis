@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 929, de 28 de agosto de 2020"
+titulo: "Decreto Legislativo nº 929, de 26 de agosto de 2020"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "929"
-data: 2020-08-28
+data: 2020-08-26
+data_da_ficha: 2020-08-28
 ementa: "APROVA os nomes para composição do Conselho de Patrimônio Histórico e Artístico do Estado do Amazonas."
 publicacao: "e-DOALEAM N. 1.545"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10984"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2020/10984/929.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 929, de 28 de agosto de 2020
+# Decreto Legislativo nº 929, de 26 de agosto de 2020
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

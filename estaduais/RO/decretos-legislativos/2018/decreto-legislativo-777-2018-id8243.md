@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 777, de 09 de março de 2018"
+titulo: "Decreto Legislativo nº 777, de 06 de março de 2018"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "777"
-data: 2018-03-09
+data: 2018-03-06
+data_da_ficha: 2018-03-09
 ementa: "CONCEDE TÍTULO HONORÍFICO DE CIDADÃO DO ESTADO DE RONDÔNIA AO DR. MARCO TÚLIO COSTA TEODORO."
 publicacao: "D.O.ALE Nº 039"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8243"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8243/8243_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 777, de 09 de março de 2018
+# Decreto Legislativo nº 777, de 06 de março de 2018
 
 Au~\~~~~~~~~- 0.0. nO
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 875, de 21 de outubro de 2019"
+titulo: "Decreto Legislativo nº 875, de 17 de outubro de 2019"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "875"
-data: 2019-10-21
+data: 2019-10-17
+data_da_ficha: 2019-10-21
 ementa: "APROVA A INDICAÇÃO DOS NOMES PARA COMPOSIÇÃO DO CONSELHO ESTADUAL DE ACOMPANHAMENTO E CONTROLE SOCIAL DO FUNDO DE MANUTENÇÃO E DESENVOLVIMENTO DA EDUCAÇÃO BÁSICA E DE VALORIZAÇÃO DOS PROFISSIONAIS DA EDUCAÇÃO BÁSICA – CONSELHO DO FUNDEB."
 publicacao: "e-DOALEAM N. 1.398"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10616"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10616/decreto_875.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 875, de 21 de outubro de 2019
+# Decreto Legislativo nº 875, de 17 de outubro de 2019
 
 DECRETO LEGISLATIVO N. 875, DE 17 DE OUTUBRO DE 2019.
 

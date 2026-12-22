@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.397, de 19 de outubro de 2018"
+titulo: "Lei ordinária nº 4.397, de 18 de outubro de 2018"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4397"
-data: 2018-10-19
+data: 2018-10-18
+data_da_ficha: 2018-10-19
 ementa: "AUTORIZA O PODER EXECUTIVO A ABRIR CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO, ATÉ O MONTANTE DE R$ 946.544,44, EM FAVOR DAS UNIDADES ORÇAMENTÁRIAS: SUPERINTENDÊNCIA ESTADUAL DE DESENVOLVIMENTO ECONÔMICO E INFRAESTRUTURA - SEDI, SUPERINTENDÊNCIA ESTADUAL DE PATRIMÔNIO E REGULARIZAÇÃO FUNDIÁRIA - SEPAT E FUNDO ESPECIAL DE MODERNIZAÇÃO E REAPARELHAMENTO DA POLÍCIA MILITAR DO ESTADO - FUMRESPOM."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 192"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8580"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8580/l4397.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.397, de 19 de outubro de 2018
+# Lei ordinária nº 4.397, de 18 de outubro de 2018
 
 Diário Oficial do Estado de Rondônia nº 192 Disponibilização: 19/10/2018 Publicação: 19/10/2018
 

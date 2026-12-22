@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 4.795, de 12 de abril de 2019"
+titulo: "Lei Ordinária nº 4.795, de 03 de abril de 2019"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4795"
-data: 2019-04-12
+data: 2019-04-03
+data_da_ficha: 2019-04-12
 ementa: "DISPÕE SOBRE A CRIAÇÃO DE NÚCLEOS DE TERAPIA OCUPACIONAL DENTRO DAS ESCOLAS PÚBLICAS DE ENSINO DO ESTADO DO AMAZONAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 1298"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10388"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10388/4795.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.795, de 12 de abril de 2019
+# Lei Ordinária nº 4.795, de 03 de abril de 2019
 
 LEI N. 4.795, DE 3 DE ABRIL DE 2019.
 

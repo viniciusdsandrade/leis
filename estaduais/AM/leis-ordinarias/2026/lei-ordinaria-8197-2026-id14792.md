@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 8.197, de 28 de abril de 2026"
+titulo: "Lei Ordinária nº 8.197, de 22 de abril de 2026"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "8197"
-data: 2026-04-28
+data: 2026-04-22
+data_da_ficha: 2026-04-28
 ementa: "Altera a Lei nº 1.762 DE 14 DE NOVEMBRO DE 1986, que “DISPÕE sobre o Estatuto dos Funcionários Públicos Civis do Estado do Amazonas.” (pessoa com fibromialgia terá prioridade na Readaptação Permanente)"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2435"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/14792"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/14792/8197.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 8.197, de 28 de abril de 2026
+# Lei Ordinária nº 8.197, de 22 de abril de 2026
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

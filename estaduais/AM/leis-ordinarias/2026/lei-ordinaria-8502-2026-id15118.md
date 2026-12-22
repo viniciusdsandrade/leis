@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 8.502, de 13 de agosto de 2026"
+titulo: "Lei Ordinária nº 8.502, de 12 de agosto de 2026"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "8502"
-data: 2026-08-13
+data: 2026-08-12
+data_da_ficha: 2026-08-13
 ementa: "Altera a Lei 4.672, de 23 de outubro de 2018, que “INSTITUI o Dia do Adventista no Estado do Amazonas.”"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2488"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/15118"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15118/8502.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 8.502, de 13 de agosto de 2026
+# Lei Ordinária nº 8.502, de 12 de agosto de 2026
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

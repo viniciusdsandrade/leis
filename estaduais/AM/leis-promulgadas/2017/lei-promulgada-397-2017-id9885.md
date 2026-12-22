@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 397, de 06 de julho de 2017"
+titulo: "Lei Promulgada nº 397, de 05 de julho de 2017"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "397"
-data: 2017-07-06
+data: 2017-07-05
+data_da_ficha: 2017-07-06
 ementa: "ALTERA A LEI ESTADUAL Nº 2.346, DE 20 DE SETEMBRO DE 1995, PARA INCLUIR A ANOTAÇÃO DO USO DE MARCA-PASSO CARDÍACO NOS DOCUMENTOS DE IDENTIFICAÇÃO EXPEDIDOS PELOS ÓRGÃO OFICIAIS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 964"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9885"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2017/9885/9885_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 397, de 06 de julho de 2017
+# Lei Promulgada nº 397, de 05 de julho de 2017
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

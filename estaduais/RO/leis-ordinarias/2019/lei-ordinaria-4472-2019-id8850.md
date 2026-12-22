@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.472, de 26 de abril de 2019"
+titulo: "Lei ordinária nº 4.472, de 25 de abril de 2019"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4472"
-data: 2019-04-26
+data: 2019-04-25
+data_da_ficha: 2019-04-26
 ementa: "ALTERA O ANEXO ÚNICO DA LEI Nº 3.821, DE 14 DE JUNHO DE 2016, QUE, INSTITUI ABONO PECUNIÁRIO AOS SERVIDORES ATIVOS DO QUADRO DA SECRETARIA DE ESTADO DA EDUCAÇÃO, SEDUC, DESIGNADOS PARA ATUAREM NA ORGANIZAÇÃO, COORDENAÇÃO E EXECUÇÃO DOS JOGOS ESCOLARES DE RONDÔNIA, JOER E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 076"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8850"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2019/8850/l4472.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.472, de 26 de abril de 2019
+# Lei ordinária nº 4.472, de 25 de abril de 2019
 
 Casa Civil - CASA CIVIL
 

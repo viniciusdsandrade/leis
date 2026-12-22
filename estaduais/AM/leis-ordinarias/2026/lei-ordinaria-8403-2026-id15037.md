@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 8.403, de 24 de junho de 2026"
+titulo: "Lei Ordinária nº 8.403, de 23 de junho de 2026"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "8403"
-data: 2026-06-24
+data: 2026-06-23
+data_da_ficha: 2026-06-24
 ementa: "Dispõe sobre o reconhecimento do Bosque da Ciência como Patrimônio Ambiental, Científico e Educacional do Estado do Amazonas, e dá outras providências."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2464"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/15037"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15037/8403.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 8.403, de 24 de junho de 2026
+# Lei Ordinária nº 8.403, de 23 de junho de 2026
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

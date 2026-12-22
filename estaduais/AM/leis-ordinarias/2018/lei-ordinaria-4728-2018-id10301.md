@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 4.728, de 27 de dezembro de 2018"
+titulo: "Lei Ordinária nº 4.728, de 19 de dezembro de 2018"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4728"
-data: 2018-12-27
+data: 2018-12-19
+data_da_ficha: 2018-12-27
 ementa: "ALTERA A LEI N. 4.579, DE 09 DE ABRIL DE 2018 NA FORMA QUE ESPECIFICA (REAJUSTA O VENCIMENTO DOS SERVIDORES EFETIVOS, ATIVOS E APOSENTADOS DA ALEAM)."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 33.908"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10301"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2018/10301/4728.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.728, de 27 de dezembro de 2018
+# Lei Ordinária nº 4.728, de 19 de dezembro de 2018
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

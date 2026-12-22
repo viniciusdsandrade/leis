@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 883, de 10 de janeiro de 2000"
+titulo: "Lei ordinária nº 883, de 03 de janeiro de 2000"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "883"
-data: 2000-01-10
+data: 2000-01-03
+data_da_ficha: 2000-01-10
 ementa: "AUTORIZA O PODER EXECUTIVO A PROCEDER ENCONTROS DE CONTAS DE CONTRIBUINTES QUE POSSUAM DÉBITOS DE IPVA E CRÉDITO DE SALÁRIOS POR SERVIÇOS PRESTADOS JUNTO AO ESTADO, NA FORMA DA LEI N° 789, DE 10 DE NOVEMBRO DE 1998 E DO DECRETO N° 8669, DE 25 DE MARÇO DE 1999."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D. O. n° 4439, 23/02/2000"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/1406"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2000/1406/1406_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 883, de 10 de janeiro de 2000
+# Lei ordinária nº 883, de 03 de janeiro de 2000
 
 -
 

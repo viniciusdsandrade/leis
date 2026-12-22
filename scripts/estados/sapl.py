@@ -24,6 +24,7 @@ from comum import (  # noqa: E402
     extrair_texto, html_para_md, imagem_bruta, sem_campo_pagina_word,
 )
 
+from data_da_epigrafe import corrigir as com_a_data_da_epigrafe
 from integridade_texto import motivo_retencao
 from robots_txt import RedeConformeRobots
 from avisos_fonte import avisos_de_omissao
@@ -136,6 +137,7 @@ def existentes(uf, pasta, n, tipo):
     encontrados = []
     for caminho in sorted(ano.glob(f"*-id{n['id']}.md")):
         meta = metadados(caminho)
+        meta["data"] = meta.get("data_da_ficha") or meta.get("data", "")
         divergencias = [f"{k}: arquivo={meta.get(k, '')!r}, índice={v!r}"
                         for k, v in esperada.items() if str(meta.get(k, "")) != str(v)]
         if divergencias:
@@ -306,6 +308,7 @@ def processar_factory(uf, tipos):
             ("fonte", f"https://{HOSTS[uf]}/norma/{n['id']}"),
             ("arquivo", url),
         ]
+        titulo, meta = com_a_data_da_epigrafe(titulo, meta, corpo)
         gravar(md, fonte, bruto, meta, f"# {titulo}\n\n{corpo}")
         return "ok", None
 

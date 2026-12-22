@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 7.799, de 29 de outubro de 2025"
+titulo: "Lei Ordinária nº 7.799, de 21 de outubro de 2025"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "7799"
-data: 2025-10-29
+data: 2025-10-21
+data_da_ficha: 2025-10-29
 ementa: "Altera a lei promulgada 241 de 2015 que consolida a legislação relativa à pessoa com deficiência no Estado do Amazonas, e dá outras providências (incluir fibromialgia como deficiência)"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2372"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/14343"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2025/14343/7799.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 7.799, de 29 de outubro de 2025
+# Lei Ordinária nº 7.799, de 21 de outubro de 2025
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

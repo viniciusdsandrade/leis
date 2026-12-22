@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.392, de 04 de outubro de 2018"
+titulo: "Lei ordinária nº 4.392, de 28 de setembro de 2018"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4392"
-data: 2018-10-04
+data: 2018-09-28
+data_da_ficha: 2018-10-04
 ementa: "DETERMINA A OBRIGATORIEDADE DE AFIXAÇÃO DE PLACA INFORMATIVA ACERCA DO CRIME DE PEDOFILIA, DENTRO DO ESTADO DE RONDÔNIA."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 182"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8571"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8571/l4392.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.392, de 04 de outubro de 2018
+# Lei ordinária nº 4.392, de 28 de setembro de 2018
 
 CASA CIVIL - CASA CIVIL
 

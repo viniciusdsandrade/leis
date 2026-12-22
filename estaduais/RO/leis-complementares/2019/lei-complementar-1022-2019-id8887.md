@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Complementar nº 1.022, de 16 de maio de 2019"
+titulo: "Lei Complementar nº 1.022, de 15 de maio de 2019"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "1022"
-data: 2019-05-16
+data: 2019-05-15
+data_da_ficha: 2019-05-16
 ementa: "Acrescenta o § 4º ao artigo 2º, extingue o Departamento Médico e altera o Anexo I e Anexo VII da Lei Complementar nº 967, de 10 de janeiro de 2018, que \"Estabelece a Estrutura Organizacional Administrativa e o Quadro Gerencial e de Assessoramento da Assembleia Legislativa do Estado de Rondônia\"."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 089"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8887"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2019/8887/lc1022.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 1.022, de 16 de maio de 2019
+# Lei Complementar nº 1.022, de 15 de maio de 2019
 
 GOVERNADORIA - CASA CIVIL
 

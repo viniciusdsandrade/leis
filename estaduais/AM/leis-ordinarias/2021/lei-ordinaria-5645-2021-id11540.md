@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.645, de 21 de outubro de 2021"
+titulo: "Lei Ordinária nº 5.645, de 20 de outubro de 2021"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5645"
-data: 2021-10-21
+data: 2021-10-20
+data_da_ficha: 2021-10-21
 ementa: "Proíbe a prática de fidelização nos contratos de consumo e dá outras providências."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.777"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11540"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11540/5645.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.645, de 21 de outubro de 2021
+# Lei Ordinária nº 5.645, de 20 de outubro de 2021
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

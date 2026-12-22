@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 7.228, de 17 de dezembro de 2024"
+titulo: "Lei Ordinária nº 7.228, de 13 de dezembro de 2024"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "7228"
-data: 2024-12-17
+data: 2024-12-13
+data_da_ficha: 2024-12-17
 ementa: "“Institui a obrigatoriedade de inclusão de atrações artísticas regionais do segmento cristão em suas variadas expressões nos eventos constantes do calendário oficial de eventos do estado”"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2257"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13629"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2024/13629/7228.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 7.228, de 17 de dezembro de 2024
+# Lei Ordinária nº 7.228, de 13 de dezembro de 2024
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

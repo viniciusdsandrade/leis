@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.032, de 17 de março de 2023"
+titulo: "Decreto Legislativo nº 1.032, de 15 de março de 2023"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1032"
-data: 2023-03-17
+data: 2023-03-15
+data_da_ficha: 2023-03-17
 ementa: "APROVA os nomes indicados para a composição dos 2º, 3º, 5º e 6º Conselhos Permanentes de Disciplina da Polícia Militar do Estado do Amazonas."
 publicacao: "e-DOALEAM n. 2016"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/12374"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2023/12374/decreto_no_1032.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.032, de 17 de março de 2023
+# Decreto Legislativo nº 1.032, de 15 de março de 2023
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 4.540, de 29 de dezembro de 2017"
+titulo: "Lei Ordinária nº 4.540, de 28 de dezembro de 2017"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4540"
-data: 2017-12-29
+data: 2017-12-28
+data_da_ficha: 2017-12-29
 ementa: "ESTIMA A RECEITA E FIXA A DESPESA DO ESTADO PARA O EXERCÍCIO FINANCEIRO DE 2018 (LOA)."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE - n. 33.673"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10005"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2017/10005/10005_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.540, de 29 de dezembro de 2017
+# Lei Ordinária nº 4.540, de 28 de dezembro de 2017
 
 LEI N. 4.540, DE 28 DE DEZEMBRO DE 2017.
 

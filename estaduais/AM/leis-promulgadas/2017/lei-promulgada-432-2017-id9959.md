@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 432, de 19 de outubro de 2017"
+titulo: "Lei Promulgada nº 432, de 18 de outubro de 2017"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "432"
-data: 2017-10-19
+data: 2017-10-18
+data_da_ficha: 2017-10-19
 ementa: "DISPÕE sobre a obrigatoriedade de utilização da Caderneta de Saúde da Pessoa Idosa nas unidades de saúde do Estado do Amazonas e dá outras providências."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9959"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2017/9959/9959_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 432, de 19 de outubro de 2017
+# Lei Promulgada nº 432, de 18 de outubro de 2017
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

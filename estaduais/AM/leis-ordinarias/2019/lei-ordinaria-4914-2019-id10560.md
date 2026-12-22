@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 4.914, de 16 de setembro de 2019"
+titulo: "Lei Ordinária nº 4.914, de 12 de setembro de 2019"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4914"
-data: 2019-09-16
+data: 2019-09-12
+data_da_ficha: 2019-09-16
 ementa: "CRIA A SEMANA ESTADUAL DE COMBATE À AGRESSÃO AO PROFESSOR NO ESTADO DO AMAZONAS E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 1382"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10560"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10560/lei_n._4914.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.914, de 16 de setembro de 2019
+# Lei Ordinária nº 4.914, de 12 de setembro de 2019
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

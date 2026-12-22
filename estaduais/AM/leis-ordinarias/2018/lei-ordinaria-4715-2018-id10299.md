@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 4.715, de 27 de dezembro de 2018"
+titulo: "Lei Ordinária nº 4.715, de 18 de dezembro de 2018"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4715"
-data: 2018-12-27
+data: 2018-12-18
+data_da_ficha: 2018-12-27
 ementa: "ALTERA A REDAÇÃO DO ARTIGO 1.º, DA LEI 4.426, DE 09 DE JANEIRO DE 2017, QUE INSTITUI O DIA ESTADUAL DO MESTRE DE CERIMÔNIA NO ÂMBITO DO ESTADO DO AMAZONAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 33.908"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10299"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2018/10299/lei_4715.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.715, de 27 de dezembro de 2018
+# Lei Ordinária nº 4.715, de 18 de dezembro de 2018
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

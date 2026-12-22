@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Complementar nº 990, de 10 de agosto de 2018"
+titulo: "Lei Complementar nº 990, de 09 de agosto de 2018"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "990"
-data: 2018-08-10
+data: 2018-08-09
+data_da_ficha: 2018-08-10
 ementa: "ALTERA O ARTIGO 190 DA LEI COMPLEMENTAR Nº 965, DE 20 DE DEZEMBRO DE 2017."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 146"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8523"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8523/8523_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 990, de 10 de agosto de 2018
+# Lei Complementar nº 990, de 09 de agosto de 2018
 
 10/08/2018 SEI/ABC - 2599708 - Lei
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.429, de 25 de março de 2021"
+titulo: "Lei Ordinária nº 5.429, de 24 de março de 2021"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5429"
-data: 2021-03-25
+data: 2021-03-24
+data_da_ficha: 2021-03-25
 ementa: "DETERMINA, a suspensão do cumprimento de mandados de reintegração de posse e imissão na posse, despejos e remoções judiciais e extrajudiciais enquanto medida temporária de prevenção ao contágio e de enfrentamento da propagação decorrente do novo coronavírus (COVID-19) no âmbito do Estado do Amazonas."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.642"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11258"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11258/5429.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.429, de 25 de março de 2021
+# Lei Ordinária nº 5.429, de 24 de março de 2021
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

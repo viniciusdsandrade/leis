@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 8.399, de 24 de junho de 2026"
+titulo: "Lei Ordinária nº 8.399, de 23 de junho de 2026"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "8399"
-data: 2026-06-24
+data: 2026-06-23
+data_da_ficha: 2026-06-24
 ementa: "Dispõe sobre a proibição da instalação de tirolesas e outros atrativos turísticos que interfiram em áreas de ninhos ou abrigos naturais de fauna silvestre."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2464"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/15033"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15033/8399.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 8.399, de 24 de junho de 2026
+# Lei Ordinária nº 8.399, de 23 de junho de 2026
 
 LEI Nº 8.399, DE 23 DE JUNHO DE 2026.
 

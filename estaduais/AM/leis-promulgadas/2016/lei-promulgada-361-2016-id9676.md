@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 361, de 28 de dezembro de 2016"
+titulo: "Lei Promulgada nº 361, de 21 de dezembro de 2016"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "361"
-data: 2016-12-28
+data: 2016-12-21
+data_da_ficha: 2016-12-28
 ementa: "Proíbe a instalação de divulgação de publicidade em forma de outdoor ee assemelhados contendo propaganda de bebidas alcoólicas e/ou fazendo menção às mesmas,a menos de 250 metros de instituições de ensino e clínicas e/ou associações de tratamento ao alcoolismo."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 869"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9676"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2016/9676/9676_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 361, de 28 de dezembro de 2016
+# Lei Promulgada nº 361, de 21 de dezembro de 2016
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

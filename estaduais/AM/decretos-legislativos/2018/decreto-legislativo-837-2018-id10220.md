@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 837, de 06 de novembro de 2018"
+titulo: "Decreto Legislativo nº 837, de 31 de outubro de 2018"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "837"
-data: 2018-11-06
+data: 2018-10-31
+data_da_ficha: 2018-11-06
 ementa: "APROVA OS NOMES INDICADOS PARA COMPOR OS CONSELHOS FISCAL E ADMINISTRATIVO DA AMAZONASTUR."
 publicacao: "e-DOALEAM N. 1.210"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10220"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2018/10220/dec._837.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 837, de 06 de novembro de 2018
+# Decreto Legislativo nº 837, de 31 de outubro de 2018
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 733, de 26 de outubro de 2017"
+titulo: "Decreto Legislativo nº 733, de 24 de outubro de 2017"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "733"
-data: 2017-10-26
+data: 2017-10-24
+data_da_ficha: 2017-10-26
 ementa: "CRIA A MEDALHA DO MÉRITO CULTURAL PROFESSOR AMIZAEL GOMES DA SILVA, E DÁ OUTRAS PROVIDÊNCIAS."
 publicacao: "D.O.ALE Nº 179"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8126"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8126/8126_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 733, de 26 de outubro de 2017
+# Decreto Legislativo nº 733, de 24 de outubro de 2017
 
 Auto~~1 &42~~!J:t!..l.J...!:::~~
 

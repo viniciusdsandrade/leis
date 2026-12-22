@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.876, de 13 de maio de 2022"
+titulo: "Lei Ordinária nº 5.876, de 11 de maio de 2022"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5876"
-data: 2022-05-13
+data: 2022-05-11
+data_da_ficha: 2022-05-13
 ementa: "“Inclui dia 2 de maio no calendário Cultural do Estado do Amazonas, data em que se comemoram as aparições de Nossa Senhora do Rosário e da Paz, no município de Itapiranga.”"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 1879"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11901"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2022/11901/5876.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.876, de 13 de maio de 2022
+# Lei Ordinária nº 5.876, de 11 de maio de 2022
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.156, de 17 de outubro de 2017"
+titulo: "Lei ordinária nº 4.156, de 16 de outubro de 2017"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4156"
-data: 2017-10-17
+data: 2017-10-16
+data_da_ficha: 2017-10-17
 ementa: "DECLARA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DOS SERVIDORES SÓCIOS EDUCATIVOS E SISTEMA PENITENCIÁRIO DE ARIQUEMES E REGIÃO."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 194"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8094"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8094/8094_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.156, de 17 de outubro de 2017
+# Lei ordinária nº 4.156, de 16 de outubro de 2017
 
 Assemb1eiaLegislativa do Estado de Rondônia
 

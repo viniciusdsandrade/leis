@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.110, de 28 de abril de 2025"
+titulo: "Decreto Legislativo nº 1.110, de 23 de abril de 2025"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1110"
-data: 2025-04-28
+data: 2025-04-23
+data_da_ficha: 2025-04-28
 ementa: "APROVA a indicação dos nomes que especifica para composição do Conselho Estadual de Regulação e Controle dos Serviços Públicos Concedidos do Estado do Amazonas – CERCON."
 publicacao: "e-DOALEAM nº 2302"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13904"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2025/13904/1110.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.110, de 28 de abril de 2025
+# Decreto Legislativo nº 1.110, de 23 de abril de 2025
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

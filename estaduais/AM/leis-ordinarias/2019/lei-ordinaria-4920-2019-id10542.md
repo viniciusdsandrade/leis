@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 4.920, de 11 de setembro de 2019"
+titulo: "Lei Ordinária nº 4.920, de 09 de setembro de 2019"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4920"
-data: 2019-09-11
+data: 2019-09-09
+data_da_ficha: 2019-09-11
 ementa: "DISPÕE SOBRE A IMPLANTAÇÃO DE TERMINAIS DE AUTOATENDIMENTO, INCLUSIVE CAIXAS ELETRÔNICOS 24 HORAS, ESPECIALMENTE ADAPTADOS AO ACESSO E USO POR PESSOAS COM DEFICIÊNCIA QUE FAZEM USO DE CADEIRAS DE RODAS E PESSOAS COM NANISMO, CONFORME CARACTERÍSTICAS ATRIBUÍDAS PELO DECRETO 5.296 DE 2004 DA PRESIDÊNCIA REPÚBLICA, QUE ESPECIFICA, E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 34.082"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10542"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10542/lei_n._4920.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.920, de 11 de setembro de 2019
+# Lei Ordinária nº 4.920, de 09 de setembro de 2019
 
 LEI N. 4.920, DE 9 DE SETEMBRO DE 2019.
 

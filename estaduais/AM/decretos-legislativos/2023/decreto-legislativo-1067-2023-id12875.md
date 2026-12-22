@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.067, de 18 de dezembro de 2023"
+titulo: "Decreto Legislativo nº 1.067, de 12 de dezembro de 2023"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1067"
-data: 2023-12-18
+data: 2023-12-12
+data_da_ficha: 2023-12-18
 ementa: "APROVA a indicação do nome que específica para composição do Conselho Estadual de Regulação e Controle dos Serviços Públicos."
 publicacao: "e-DOALEAM nº 2147"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/12875"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2023/12875/1067.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.067, de 18 de dezembro de 2023
+# Decreto Legislativo nº 1.067, de 12 de dezembro de 2023
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

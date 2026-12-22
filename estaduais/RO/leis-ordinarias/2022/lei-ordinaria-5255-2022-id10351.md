@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 5.255, de 12 de janeiro de 2022"
+titulo: "Lei ordinária nº 5.255, de 11 de janeiro de 2022"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "5255"
-data: 2022-01-12
+data: 2022-01-11
+data_da_ficha: 2022-01-12
 ementa: "Declara de Utilidade Pública a Associação dos Produtores Rurais Juruá e Região – ASPROJUR."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 7.1 - SUPLEMENTO"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/10351"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2022/10351/l5255.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 5.255, de 12 de janeiro de 2022
+# Lei ordinária nº 5.255, de 11 de janeiro de 2022
 
 13/01/2022 09:10 SEI/ABC - 0023104859 - Lei
 

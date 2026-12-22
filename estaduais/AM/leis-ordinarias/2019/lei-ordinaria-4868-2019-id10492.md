@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 4.868, de 16 de julho de 2019"
+titulo: "Lei Ordinária nº 4.868, de 15 de julho de 2019"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4868"
-data: 2019-07-16
+data: 2019-07-15
+data_da_ficha: 2019-07-16
 ementa: "INSTITUI O “JUNHO VERMELHO”, NO ÂMBITO DO ESTADO DO AMAZONAS, MÊS DEDICADO À REALIZAÇÃO DE AÇÕES E CAMPANHAS DE INCENTIVO E CONSCIENTIZAÇÃO À IMPORTÂNCIA DA DOAÇÃO DE SANGUE. I"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10492"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10492/4868.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.868, de 16 de julho de 2019
+# Lei Ordinária nº 4.868, de 15 de julho de 2019
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

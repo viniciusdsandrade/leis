@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.425, de 25 de março de 2021"
+titulo: "Lei Ordinária nº 5.425, de 24 de março de 2021"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5425"
-data: 2021-03-25
+data: 2021-03-24
+data_da_ficha: 2021-03-25
 ementa: "ESTABELECE A COMUNICAÇÃO COMPULSÓRIA DE CASOS DE VIOLÊNCIA AUTOPROVOCADA, INCLUINDO TENTATIVAS DE SUICÍDIO E A AUTOMUTILAÇÃO."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.642"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11254"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11254/5425.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.425, de 25 de março de 2021
+# Lei Ordinária nº 5.425, de 24 de março de 2021
 
 LEI N. 5.425, DE 24 DE MARÇO DE 2021.
 

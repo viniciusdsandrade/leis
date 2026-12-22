@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.036, de 28 de abril de 2023"
+titulo: "Decreto Legislativo nº 1.036, de 26 de abril de 2023"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1036"
-data: 2023-04-28
+data: 2023-04-26
+data_da_ficha: 2023-04-28
 ementa: "APROVA os nomes indicados para composição do Conselho Fiscal da Fundação Fundo Previdenciário do Estado do Amazonas - AMAZONPREV."
 publicacao: "e-DOALEAM n. 2038"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/12396"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2023/12396/1036.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.036, de 28 de abril de 2023
+# Decreto Legislativo nº 1.036, de 26 de abril de 2023
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

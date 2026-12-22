@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 822, de 22 de maio de 2018"
+titulo: "Decreto Legislativo nº 822, de 17 de maio de 2018"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "822"
-data: 2018-05-22
+data: 2018-05-17
+data_da_ficha: 2018-05-22
 ementa: "APROVA OS NOMES INDICADOS PARA COMPOR O CONSELHO ESTADUAL DE EDUCAÇÃO ESCOLAR INDÍGENA/CEEI-AM."
 publicacao: "e-DOALEAM N. 1.125"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10093"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2018/10093/10093_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 822, de 22 de maio de 2018
+# Decreto Legislativo nº 822, de 17 de maio de 2018
 
 DECRETO LEGISLATIVO N. 822, DE 17 DE MAIO DE 2018.
 

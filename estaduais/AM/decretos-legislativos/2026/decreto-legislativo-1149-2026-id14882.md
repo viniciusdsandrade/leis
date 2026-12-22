@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.149, de 21 de maio de 2026"
+titulo: "Decreto Legislativo nº 1.149, de 20 de maio de 2026"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1149"
-data: 2026-05-21
+data: 2026-05-20
+data_da_ficha: 2026-05-21
 ementa: "APROVA a indicação dos nomes dos Auditores Fiscais de Tributos Estaduais da Secretaria de Estado da Fazenda do Amazonas, para exercerem as funções de Julgadores de Primeira Instância e de Suplentes, integrantes de Turmas de Julgamento colegiadas, no âmbito da Auditoria Tributária da SEFAZ."
 publicacao: "e-DOALEAM nº 2446"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/14882"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/14882/1149.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.149, de 21 de maio de 2026
+# Decreto Legislativo nº 1.149, de 20 de maio de 2026
 
 DECRETO LEGISLATIVO Nº 1.149, DE 20 DE MAIO DE 2026.
 

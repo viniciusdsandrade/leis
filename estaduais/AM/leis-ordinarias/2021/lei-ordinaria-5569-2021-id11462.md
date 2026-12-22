@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.569, de 20 de agosto de 2021"
+titulo: "Lei Ordinária nº 5.569, de 17 de agosto de 2021"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5569"
-data: 2021-08-20
+data: 2021-08-17
+data_da_ficha: 2021-08-20
 ementa: "DISPÕE SOBRE A DIVULGAÇÃO, EM DELEGACIAS DE POLÍCIA, DO DIREITO À ISENÇÃO DO IPVA ÀS VÍTIMAS DE ROUBO OU FURTO DE VEÍCULO AUTOMOTOR NO ÂMBITO DO ESTADO DO AMAZONAS, PREVISTO NA LEI COMPLEMENTAR N. 19, DE 29 DE DEZEMBRO DE 1997, ART. 149, X – CÓDIGO TRIBUTÁRIO ESTADUAL."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.743"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11462"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11462/5569.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.569, de 20 de agosto de 2021
+# Lei Ordinária nº 5.569, de 17 de agosto de 2021
 
 \*LEI N. 5.569, DE 17 DE AGOSTO DE 2021.
 

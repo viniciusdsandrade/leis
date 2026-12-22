@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 7.234, de 17 de dezembro de 2024"
+titulo: "Lei Ordinária nº 7.234, de 13 de dezembro de 2024"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "7234"
-data: 2024-12-17
+data: 2024-12-13
+data_da_ficha: 2024-12-17
 ementa: "Institui diretrizes para a implantação dos Centros de Referência e Atendimento Especializado às pessoas com deficiência e neurodivergentes."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2257"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13630"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2024/13630/7234.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 7.234, de 17 de dezembro de 2024
+# Lei Ordinária nº 7.234, de 13 de dezembro de 2024
 
 LEI Nº 7.234, DE 13 DE DEZEMBRO DE 2024.
 

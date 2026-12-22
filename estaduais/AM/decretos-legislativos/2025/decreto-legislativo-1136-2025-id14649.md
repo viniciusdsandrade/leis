@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.136, de 15 de dezembro de 2025"
+titulo: "Decreto Legislativo nº 1.136, de 11 de dezembro de 2025"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1136"
-data: 2025-12-15
+data: 2025-12-11
+data_da_ficha: 2025-12-15
 ementa: "APROVA a indicação do nome que especifica para composição do Conselho Estadual de Trânsito Do Amazonas – Cetran/Am."
 publicacao: "e-DOALEAM nº 2386"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/14649"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2025/14649/1136.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.136, de 15 de dezembro de 2025
+# Decreto Legislativo nº 1.136, de 11 de dezembro de 2025
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

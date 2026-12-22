@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 840, de 29 de novembro de 2018"
+titulo: "Decreto Legislativo nº 840, de 28 de novembro de 2018"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "840"
-data: 2018-11-29
+data: 2018-11-28
+data_da_ficha: 2018-11-29
 ementa: "APROVA OS NOMES INDICADOS PARA COMPOR O CONSELHO ESTADUAL DE TRÂNSITO."
 publicacao: "e-DOALEAM N. 1.222"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10238"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2018/10238/decreto_840.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 840, de 29 de novembro de 2018
+# Decreto Legislativo nº 840, de 28 de novembro de 2018
 
 DECRETO LEGISLATIVO N. 840, DE 28 DE NOVEMBRO DE 2018.
 

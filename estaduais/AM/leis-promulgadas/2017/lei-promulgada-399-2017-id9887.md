@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 399, de 06 de julho de 2017"
+titulo: "Lei Promulgada nº 399, de 05 de julho de 2017"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "399"
-data: 2017-07-06
+data: 2017-07-05
+data_da_ficha: 2017-07-06
 ementa: "DETERMINA A TRADUÇÃO DE EXPRESSÕES OU PALAVRAS ESTRANGEIRAS PARA A LÍNGUA PORTUGUESA EM DOCUMENTOS DE PUBLICIDADE, MATERIAIS INFORMATIVOS, PROPAGANDAS, MANUAIS DE INSTRUÇÃO OU DADOS TÉCNICOS DE PRODUTOS COMERCIALIZADOS NO ESTADO DO AMAZONAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 964"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9887"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2017/9887/9887_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 399, de 06 de julho de 2017
+# Lei Promulgada nº 399, de 05 de julho de 2017
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

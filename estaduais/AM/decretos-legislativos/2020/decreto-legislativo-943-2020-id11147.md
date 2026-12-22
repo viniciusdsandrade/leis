@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 943, de 21 de dezembro de 2020"
+titulo: "Decreto Legislativo nº 943, de 16 de dezembro de 2020"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "943"
-data: 2020-12-21
+data: 2020-12-16
+data_da_ficha: 2020-12-21
 ementa: "APROVA a indicação dos nomes para a composição do Conselho Estadual de Educação Indígena – CEEI/AM."
 publicacao: "e-DOALEAM N. 1.606"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11147"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2020/11147/943.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 943, de 21 de dezembro de 2020
+# Decreto Legislativo nº 943, de 16 de dezembro de 2020
 
 DECRETO LEGISLATIVO N. 943, DE 16 DE DEZEMBRO DE 2020.
 

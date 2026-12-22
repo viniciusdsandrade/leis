@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.391, de 28 de setembro de 2018"
+titulo: "Lei ordinária nº 4.391, de 27 de setembro de 2018"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4391"
-data: 2018-09-28
+data: 2018-09-27
+data_da_ficha: 2018-09-28
 ementa: "ALTERA E ACRESCENTA DISPOSITIVOS À LEI Nº 3.590, DE 15 DE JULHO DE 2015, QUE “CRIA O COMITÊ ESTADUAL PARA A POLÍTICA DE JUVENTUDE NO ESTADO DE RONDÔNIA – COEJUV/RO E DÁ OUTRAS PROVIDÊNCIAS. ”"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 180"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8564"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8564/8564_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.391, de 28 de setembro de 2018
+# Lei ordinária nº 4.391, de 27 de setembro de 2018
 
 CASA CIVIL - CASA CIVIL
 

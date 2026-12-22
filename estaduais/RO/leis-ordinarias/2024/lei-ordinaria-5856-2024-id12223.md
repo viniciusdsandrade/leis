@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 5.856, de 06 de setembro de 2024"
+titulo: "Lei ordinária nº 5.856, de 04 de setembro de 2024"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "5856"
-data: 2024-09-06
+data: 2024-09-04
+data_da_ficha: 2024-09-06
 ementa: "Institui o Sistema Transcolar Rural como meio oficial de gerenciamento de informações do Transporte Escolar do Estado de Rondônia."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E nº 168"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/12223"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2024/12223/l5856.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 5.856, de 06 de setembro de 2024
+# Lei ordinária nº 5.856, de 04 de setembro de 2024
 
 Diário Oficial do Estado de Rondônia nº 166 Disponibilização: 04/09/2024 Publicação: 04/09/2024
 

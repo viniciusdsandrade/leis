@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 864, de 07 de junho de 2019"
+titulo: "Decreto Legislativo nº 864, de 29 de maio de 2019"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "864"
-data: 2019-06-07
+data: 2019-05-29
+data_da_ficha: 2019-06-07
 ementa: "APROVA OS NOMES INDICADOS PARA COMPOR O CONSELHO PENITENCIÁRIO DO ESTADO DO AMAZONAS – COPEN."
 publicacao: "e-DOALEAM N. 1.332"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10454"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10454/decreto_864.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 864, de 07 de junho de 2019
+# Decreto Legislativo nº 864, de 29 de maio de 2019
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.576, de 18 de agosto de 2021"
+titulo: "Lei Ordinária nº 5.576, de 17 de agosto de 2021"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5576"
-data: 2021-08-18
+data: 2021-08-17
+data_da_ficha: 2021-08-18
 ementa: "Considera como de Utilidade Pública o Instituto Amigos da Saúde e Assistência Social Asas Pela Amazônia."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.741"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11457"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11457/5576.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.576, de 18 de agosto de 2021
+# Lei Ordinária nº 5.576, de 17 de agosto de 2021
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 6.062, de 01 de julho de 2025"
+titulo: "Lei ordinária nº 6.062, de 27 de junho de 2025"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "6062"
-data: 2025-07-01
+data: 2025-06-27
+data_da_ficha: 2025-07-01
 ementa: "Autoriza o Poder Executivo a proceder, administrativamente, à revisão dos créditos tributários não extintos, vencidos e vincendos, em conformidade com a tese fixada pelo Supremo Tribunal Federal por ocasião do julgamento do Tema n° 1.062 do ementário da Repercussão Geral, bem como o julgamento proferido pelo Tribunal de Justiça de Rondônia - TJRO na Ação Direta de Inconstitucionalidade n° 0806128-48.2022.8.22.0000"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 121"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/12828"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2025/12828/l6062.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 6.062, de 01 de julho de 2025
+# Lei ordinária nº 6.062, de 27 de junho de 2025
 
 Diário Oficial do Estado de Rondônia nº 121 Disponibilização: 01/07/2025 Publicação: 01/07/2025
 

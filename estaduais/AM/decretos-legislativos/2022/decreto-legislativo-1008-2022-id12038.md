@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.008, de 20 de julho de 2022"
+titulo: "Decreto Legislativo nº 1.008, de 13 de julho de 2022"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1008"
-data: 2022-07-20
+data: 2022-07-13
+data_da_ficha: 2022-07-20
 ementa: "APROVA o nome indicado para compor o 2.º Conselho Permanente de Disciplina da Polícia Militar do Amazonas da Corregedoria Geral do Sistema de Segurança Pública."
 publicacao: "e-DOALEAM n. 1911"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/12038"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2022/12038/1008.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.008, de 20 de julho de 2022
+# Decreto Legislativo nº 1.008, de 13 de julho de 2022
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

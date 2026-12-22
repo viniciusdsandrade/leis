@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.422, de 03 de dezembro de 2018"
+titulo: "Lei ordinária nº 4.422, de 30 de novembro de 2018"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4422"
-data: 2018-12-03
+data: 2018-11-30
+data_da_ficha: 2018-12-03
 ementa: "CRIA NO ÂMBITO DA POLICIA CIVIL, A DELEGACIA DE POLÍCIA CIVIL NO MUNICÍPIO DE ALTO PARAÍSO, E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E nº 220"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8746"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8746/l4422.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.422, de 03 de dezembro de 2018
+# Lei ordinária nº 4.422, de 30 de novembro de 2018
 
 30/11/2018 SEI/ABC - 3871302 - Lei
 

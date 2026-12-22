@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 826, de 04 de setembro de 2018"
+titulo: "Decreto Legislativo nº 826, de 29 de agosto de 2018"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "826"
-data: 2018-09-04
+data: 2018-08-29
+data_da_ficha: 2018-09-04
 ementa: "APROVA OS NOMES INDICADOS PARA COMPOR O CONSELHO PENITENCIÁRIO DO ESTADO DO AMAZONAS - COPEN."
 publicacao: "e-DOALEAM N. 1.180"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10167"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2018/10167/10167_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 826, de 04 de setembro de 2018
+# Decreto Legislativo nº 826, de 29 de agosto de 2018
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

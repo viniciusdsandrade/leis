@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.444, de 21 de dezembro de 2018"
+titulo: "Lei ordinária nº 4.444, de 20 de dezembro de 2018"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4444"
-data: 2018-12-21
+data: 2018-12-20
+data_da_ficha: 2018-12-21
 ementa: "Declara como Patrimônio Cultural a \"Festa do Guerreiro\" que é realizada na Terra Indígena Rio Guaporé no Município de Guajará-Mirim no Estado de Rondônia e dá outras providências."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 234"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8783"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8783/l4444.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.444, de 21 de dezembro de 2018
+# Lei ordinária nº 4.444, de 20 de dezembro de 2018
 
 20/12/2018 SEI/ABC - 4141312 - Lei
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.486, de 16 de maio de 2019"
+titulo: "Lei ordinária nº 4.486, de 15 de maio de 2019"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4486"
-data: 2019-05-16
+data: 2019-05-15
+data_da_ficha: 2019-05-16
 ementa: "Autoriza o Poder Executivo a abrir crédito suplementar por superávit financeiro, até o montante de R$ 12.728.039,08, em favor da Unidade Orçamentária: Secretaria de Estado do Planejamento, Orçamento e Gestão - SEPOG."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 089"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8860"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2019/8860/l4486.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.486, de 16 de maio de 2019
+# Lei ordinária nº 4.486, de 15 de maio de 2019
 
 GOVERNADORIA - CASA CIVIL
 

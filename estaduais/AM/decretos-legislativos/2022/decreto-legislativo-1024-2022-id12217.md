@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.024, de 15 de dezembro de 2022"
+titulo: "Decreto Legislativo nº 1.024, de 12 de dezembro de 2022"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1024"
-data: 2022-12-15
+data: 2022-12-12
+data_da_ficha: 2022-12-15
 ementa: "APROVA a alteração na titularidade dos representantes indicados pela Companhia de Gás do Amazonas – CIGÁS para composição do Conselho Estadual de Regulação e Controle dos Serviços Públicos do Estado do Amazonas – CERCON."
 publicacao: "e-DOALEAM n. 1971"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/12217"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2022/12217/1024.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.024, de 15 de dezembro de 2022
+# Decreto Legislativo nº 1.024, de 12 de dezembro de 2022
 
 DECRETO LEGISLATIVO Nº 1.024, DE 12 DE DEZEMBRO DE 2022.
 

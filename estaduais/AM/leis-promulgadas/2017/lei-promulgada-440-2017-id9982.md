@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 440, de 20 de dezembro de 2017"
+titulo: "Lei Promulgada nº 440, de 19 de dezembro de 2017"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "440"
-data: 2017-12-20
+data: 2017-12-19
+data_da_ficha: 2017-12-20
 ementa: "FIXA as hipóteses de concessão de adiantamento na Administração Pública Estadual, e dá outras providências."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 1.047"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9982"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2017/9982/9982_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 440, de 20 de dezembro de 2017
+# Lei Promulgada nº 440, de 19 de dezembro de 2017
 
 LEI PROMULGADA N. 440, DE 19 DE DEZEMBRO DE 2017.
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Complementar nº 324, de 30 de setembro de 2005"
+titulo: "Lei Complementar nº 324, de 21 de setembro de 2005"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "324"
-data: 2005-09-30
+data: 2005-09-21
+data_da_ficha: 2005-09-30
 ementa: "ALTERA OS INCISOS I E II DO ARTIGO 90 E DÁ NOVA REDAÇÃO AO ARTIGO 146 DO CÓDIGO DE DIVISÃO E ORGANIZAÇÃO JUDICIÁRIA DO ESTADO, INSTITUÍDO PELA LEI COMPLEMENTAR N° 94, DE 3 DE NOVEMBRO DE 1993."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE 364"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/3782"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2005/3782/3782_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 324, de 30 de setembro de 2005
+# Lei Complementar nº 324, de 21 de setembro de 2005
 
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 

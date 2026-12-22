@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.428, de 25 de março de 2021"
+titulo: "Lei Ordinária nº 5.428, de 24 de março de 2021"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5428"
-data: 2021-03-25
+data: 2021-03-24
+data_da_ficha: 2021-03-25
 ementa: "Declara de Utilidade Pública o Instituto Criarte do Amazonas – ICA."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.642"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11257"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11257/5428.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.428, de 25 de março de 2021
+# Lei Ordinária nº 5.428, de 24 de março de 2021
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

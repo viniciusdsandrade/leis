@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.134, de 21 de setembro de 2017"
+titulo: "Lei ordinária nº 4.134, de 18 de setembro de 2017"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4134"
-data: 2017-09-21
+data: 2017-09-18
+data_da_ficha: 2017-09-21
 ementa: "DISPÕE SOBRE A DIVULGAÇÃO DA CAMPANHA \"CORAÇÃO AZUL CONTRA O TRÁFICO DE PESSOAS\" NO ESTADO."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 177"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8059"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8059/8059_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.134, de 21 de setembro de 2017
+# Lei ordinária nº 4.134, de 18 de setembro de 2017
 
 Autor'..L· )kf2..;.p$~~~~1,?( D. O. n°.1l!:-de~~~)~/.L
 

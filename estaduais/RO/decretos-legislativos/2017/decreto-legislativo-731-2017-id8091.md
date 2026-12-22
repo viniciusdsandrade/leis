@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 731, de 13 de outubro de 2017"
+titulo: "Decreto Legislativo nº 731, de 11 de outubro de 2017"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "731"
-data: 2017-10-13
+data: 2017-10-11
+data_da_ficha: 2017-10-13
 ementa: "SUSTA OS EFEITOS DE DISPOSITIVOS DO DECRETO Nº 22.303, DE 29 DE SETEMBRO DE 2017, \"DISPÕE SOBRE A REALIZAÇÃO DE ATUALIZAÇÃO DE DADOS CADASTRAIS DOS SERVIDORES CIVIS E MILITARES ATIVOS EMERGENCIAIS E COMISSIONADOS, PERTENCENTES AO QUADRO DA ADMINISTRAÇÃO DIRETA E INDIRETA DO PODER EXECUTIVO ESTADUAL, REVOGA OS DECRETOS Nº 19.604, DE 24 DE MARÇO DE 2015, E 19.792, DE 28 DE ABRIL DE 2015, E DÁ OUTRAS PROVIDÊNCIAS\"."
 publicacao: "D.O.ALE Nº 171"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8091"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8091/8091_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 731, de 13 de outubro de 2017
+# Decreto Legislativo nº 731, de 11 de outubro de 2017
 
 Autor:~~~::::.\.!.!:!L.L!:~i.!tl.Liv
 

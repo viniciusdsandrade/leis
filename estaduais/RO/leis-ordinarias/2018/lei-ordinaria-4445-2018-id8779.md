@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.445, de 21 de dezembro de 2018"
+titulo: "Lei ordinária nº 4.445, de 20 de dezembro de 2018"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4445"
-data: 2018-12-21
+data: 2018-12-20
+data_da_ficha: 2018-12-21
 ementa: "PROÍBE A LIMITAÇÃO DE VALOR PARA O CUSTEIO DE DESPESAS COM TRATAMENTO CLÍNICO, CIRÚRGICO E DE INTERNAÇÃO HOSPITALAR, NOS CONTRATOS DE PLANO E SEGURO PRIVADOS DE ASSISTÊNCIA À SAÚDE FIRMADOS NO ESTADO DE RONDÔNIA."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 234"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8779"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8779/l4445.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.445, de 21 de dezembro de 2018
+# Lei ordinária nº 4.445, de 20 de dezembro de 2018
 
 20/12/2018 SEI/ABC - 4138604 - Lei
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 5.569, de 05 de julho de 2023"
+titulo: "Lei ordinária nº 5.569, de 04 de julho de 2023"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "5569"
-data: 2023-07-05
+data: 2023-07-04
+data_da_ficha: 2023-07-05
 ementa: "Institui o Dia do Influenciador Digital a ser comemorado, anualmente, no dia 29 de outubro no âmbito do Estado de Rondônia."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DO-e-ALE nº 124"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/11522"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2023/11522/l5569.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 5.569, de 05 de julho de 2023
+# Lei ordinária nº 5.569, de 04 de julho de 2023
 
 Diário Oficial do Estado de Rondônia nº 124 Disponibilização: 05/07/2023 Publicação: 04/07/2023
 

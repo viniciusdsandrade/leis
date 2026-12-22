@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.003, de 28 de abril de 2022"
+titulo: "Decreto Legislativo nº 1.003, de 27 de abril de 2022"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1003"
-data: 2022-04-28
+data: 2022-04-27
+data_da_ficha: 2022-04-28
 ementa: "APROVA os nomes indicados para composição do Conselho Estadual de Cultura do Amazonas – CONEC/AM."
 publicacao: "e-DOALEAM N. 1872"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11876"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2022/11876/1003.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.003, de 28 de abril de 2022
+# Decreto Legislativo nº 1.003, de 27 de abril de 2022
 
 DECRETO LEGISLATIVO N. 1003, DE 27 DE ABRIL DE 2022.
 

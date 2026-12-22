@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 7.976, de 15 de dezembro de 2025"
+titulo: "Lei Ordinária nº 7.976, de 12 de dezembro de 2025"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "7976"
-data: 2025-12-15
+data: 2025-12-12
+data_da_ficha: 2025-12-15
 ementa: "Dispõe sobre a revisão geral anual dos vencimentos e proventos dos servidores públicos ativos e inativos e pensionistas do Tribunal de Contas do Estado do Amazonas e dá outras providências."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 35.605"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/14512"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2025/14512/7976.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 7.976, de 15 de dezembro de 2025
+# Lei Ordinária nº 7.976, de 12 de dezembro de 2025
 
 LEI Nº 7.976 DE 12 DE DEZEMBRO DE 2025.
 

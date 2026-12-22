@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 373, de 18 de maio de 2017"
+titulo: "Lei Promulgada nº 373, de 17 de maio de 2017"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "373"
-data: 2017-05-18
+data: 2017-05-17
+data_da_ficha: 2017-05-18
 ementa: "ESTABELECE a meia-entrada para professores da rede pública e privada em estabelecimentos que promovam lazer, entretenimento, esporte e cultura, no âmbito do Estado do Amazonas."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 937"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9800"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2017/9800/9800_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 373, de 18 de maio de 2017
+# Lei Promulgada nº 373, de 17 de maio de 2017
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.413, de 20 de novembro de 2018"
+titulo: "Lei ordinária nº 4.413, de 19 de novembro de 2018"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4413"
-data: 2018-11-20
+data: 2018-11-19
+data_da_ficha: 2018-11-20
 ementa: "AUTORIZA O PODER EXECUTIVO A ABRIR CRÉDITO SUPLEMENTAR POR SUPERÁVIT FINANCEIRO, ATÉ O MONTANTE DE R$ 2.748.082,37, EM FAVOR DA UNIDADE ORÇAMENTÁRIA: SECRETARIA DE ESTADO DA ASSISTÊNCIA E DO DESENVOLVIMENTO SOCIAL - SEAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 211"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8635"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8635/l4413.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.413, de 20 de novembro de 2018
+# Lei ordinária nº 4.413, de 19 de novembro de 2018
 
 CASA CIVIL - CASA CIVIL
 

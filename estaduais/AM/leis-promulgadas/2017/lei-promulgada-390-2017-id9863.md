@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 390, de 05 de julho de 2017"
+titulo: "Lei Promulgada nº 390, de 28 de junho de 2017"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "390"
-data: 2017-07-05
+data: 2017-06-28
+data_da_ficha: 2017-07-05
 ementa: "DISPÕE SOBRE A COBRANÇA DE SERVIÇO NA VENDA DE INGRESOS PELA INTERNET PARA SHOW, TEATRO, CINEMA, EVENTO ESPORTIVO OU QUALQUER ESPETÁCULO REALIZADO, FICA LIMITADA A 8% SOBRE O VALOR DO INGRESSO."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 963"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9863"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2017/9863/9863_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 390, de 05 de julho de 2017
+# Lei Promulgada nº 390, de 28 de junho de 2017
 
 LEI PROMULGADA N. 390, DE 28 DE JUNHO DE 2017.
 

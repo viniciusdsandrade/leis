@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.123, de 17 de janeiro de 2020"
+titulo: "Lei Ordinária nº 5.123, de 15 de janeiro de 2020"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5123"
-data: 2020-01-17
+data: 2020-01-15
+data_da_ficha: 2020-01-17
 ementa: "DISPÕE SOBRE A CRIAÇÃO DO CADASTRO ESTADUAL DE PROTETORES E CUIDADORES DE ANIMAIS NO AMAZONAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 34.165"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10824"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2020/10824/5123.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.123, de 17 de janeiro de 2020
+# Lei Ordinária nº 5.123, de 15 de janeiro de 2020
 
 LEI N. 5.123, DE 15 DE JANEIRO DE 2020.
 

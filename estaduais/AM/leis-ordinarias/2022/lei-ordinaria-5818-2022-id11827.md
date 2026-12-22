@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.818, de 04 de abril de 2022"
+titulo: "Lei Ordinária nº 5.818, de 31 de março de 2022"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5818"
-data: 2022-04-04
+data: 2022-03-31
+data_da_ficha: 2022-04-04
 ementa: "Proíbe a cobrança pelo restabelecimento de serviços públicos e dá outras providências."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.858"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11827"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2022/11827/5818.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.818, de 04 de abril de 2022
+# Lei Ordinária nº 5.818, de 31 de março de 2022
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

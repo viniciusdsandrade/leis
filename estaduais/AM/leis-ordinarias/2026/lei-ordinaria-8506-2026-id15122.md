@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 8.506, de 13 de agosto de 2026"
+titulo: "Lei Ordinária nº 8.506, de 12 de agosto de 2026"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "8506"
-data: 2026-08-13
+data: 2026-08-12
+data_da_ficha: 2026-08-13
 ementa: "Declara os Bumbás Precioso e Preferido, do Município de Carauari, patrimônio cultural de natureza imaterial do Estado do Amazonas."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2488"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/15122"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15122/8506.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 8.506, de 13 de agosto de 2026
+# Lei Ordinária nº 8.506, de 12 de agosto de 2026
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

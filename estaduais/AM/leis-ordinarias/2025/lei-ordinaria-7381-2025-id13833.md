@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 7.381, de 14 de fevereiro de 2025"
+titulo: "Lei Ordinária nº 7.381, de 13 de fevereiro de 2025"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "7381"
-data: 2025-02-14
+data: 2025-02-13
+data_da_ficha: 2025-02-14
 ementa: "DISPÕE sobre veiculação de músicas que desvalorizem, incentivem a violência, exponham mulheres à situação de constrangimento, manifestações de preconceito de qualquer espécie e façam apologia ao uso de drogas ilícitas, nas escolas públicas e privadas do Estado do Amazonas."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2277"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13833"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2025/13833/7381.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 7.381, de 14 de fevereiro de 2025
+# Lei Ordinária nº 7.381, de 13 de fevereiro de 2025
 
 LEI Nº 7.381, DE 13 DE FEVEREIRO DE 2025.
 

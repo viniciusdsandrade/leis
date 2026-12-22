@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 377, de 05 de junho de 2017"
+titulo: "Lei Promulgada nº 377, de 31 de maio de 2017"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "377"
-data: 2017-06-05
+data: 2017-05-31
+data_da_ficha: 2017-06-05
 ementa: "DISPÕE sobre a instalação de banheiros químicos, adaptados às necessidades de pessoas com mobilidade reduzida ou que utilizem cadeira de rodas, no espaço público em âmbito do Estado do Amazonas, cedido a terceiros para realização de eventos de qualquer natureza."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 947"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9810"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2017/9810/9810_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 377, de 05 de junho de 2017
+# Lei Promulgada nº 377, de 31 de maio de 2017
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

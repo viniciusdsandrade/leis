@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.470, de 26 de abril de 2019"
+titulo: "Lei ordinária nº 4.470, de 25 de abril de 2019"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4470"
-data: 2019-04-26
+data: 2019-04-25
+data_da_ficha: 2019-04-26
 ementa: "Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o montante de R$ 3.171.500,00, em favor da Unidade: Estado para Resultados - EpR."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E nº 076"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8849"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2019/8849/l4470.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.470, de 26 de abril de 2019
+# Lei ordinária nº 4.470, de 25 de abril de 2019
 
 Casa Civil - CASA CIVIL
 

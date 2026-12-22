@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 832, de 11 de outubro de 2018"
+titulo: "Decreto Legislativo nº 832, de 10 de outubro de 2018"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "832"
-data: 2018-10-11
+data: 2018-10-10
+data_da_ficha: 2018-10-11
 ementa: "APROVA OS NOMES INDICADOS PARA COMPOR O CONSELHO FISCAL DA AGÊNCIA DE DESENVOLVIMENTO SUSTENTÁVEL DO AMAZONAS – ADS."
 publicacao: "e-DOALEAM N. 1.199"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10193"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2018/10193/decreto_832.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 832, de 11 de outubro de 2018
+# Decreto Legislativo nº 832, de 10 de outubro de 2018
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 968, de 18 de junho de 2021"
+titulo: "Decreto Legislativo nº 968, de 16 de junho de 2021"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "968"
-data: 2021-06-18
+data: 2021-06-16
+data_da_ficha: 2021-06-18
 ementa: "Aprova os nomes indicados para composição do Conselho Fiscal da Agência de Desenvolvimento Sustentável do Amazonas - ADS."
 publicacao: ""
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11361"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11361/968.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 968, de 18 de junho de 2021
+# Decreto Legislativo nº 968, de 16 de junho de 2021
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

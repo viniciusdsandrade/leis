@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Complementar nº 999, de 16 de outubro de 2018"
+titulo: "Lei Complementar nº 999, de 15 de outubro de 2018"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "999"
-data: 2018-10-16
+data: 2018-10-15
+data_da_ficha: 2018-10-16
 ementa: "EXTINGUE A ESTAÇÃO ECOLÓGICA SOLDADO DA BORRACHA, LOCALIZADA NOS MUNICÍPIOS DE PORTO VELHO E CUJUBIM, CRIADA PELO DECRETO N] 22.690, DE 20 DE MARÇO DE 2018."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 189"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8586"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2018/8586/lc_999_TULPsqu.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 999, de 16 de outubro de 2018
+# Lei Complementar nº 999, de 15 de outubro de 2018
 
 Diário Oficial do Estado de Rondônia nº 189 Disponibilização: 16/10/2018 Publicação: 16/10/2018
 

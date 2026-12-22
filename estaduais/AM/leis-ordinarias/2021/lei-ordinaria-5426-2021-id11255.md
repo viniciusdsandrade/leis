@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.426, de 25 de março de 2021"
+titulo: "Lei Ordinária nº 5.426, de 24 de março de 2021"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5426"
-data: 2021-03-25
+data: 2021-03-24
+data_da_ficha: 2021-03-25
 ementa: "Altera a redação do Parágrafo 6º do Artigo 110 da Lei nº 5.106, de janeiro de 2020, que Altera a Lei n. 241, de 31 de março de 2015 (Consolidação da Legislação Relativa à Pessoa com Deficiência)."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.642"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11255"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11255/5426.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.426, de 25 de março de 2021
+# Lei Ordinária nº 5.426, de 24 de março de 2021
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

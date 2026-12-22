@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 767, de 25 de junho de 2015"
+titulo: "Decreto Legislativo nº 767, de 18 de junho de 2015"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "767"
-data: 2015-06-25
+data: 2015-06-18
+data_da_ficha: 2015-06-25
 ementa: "APROVA os nomes indicados pela Presidente da Empresa Estadual de Turismo do Amazonas, para comporem o Conselho de Administração e Conselho Fiscal da AMAZONASTUR."
 publicacao: ""
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/764"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2015/764/764_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 767, de 25 de junho de 2015
+# Decreto Legislativo nº 767, de 18 de junho de 2015
 
 PODER LEGISLATIVO
 

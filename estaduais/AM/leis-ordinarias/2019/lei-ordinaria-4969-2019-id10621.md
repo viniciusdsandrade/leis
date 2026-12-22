@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 4.969, de 21 de outubro de 2019"
+titulo: "Lei Ordinária nº 4.969, de 15 de outubro de 2019"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4969"
-data: 2019-10-21
+data: 2019-10-15
+data_da_ficha: 2019-10-21
 ementa: "CONCEDE O TÍTULO DE CIDADÃO DO AMAZONAS AO SENHOR NELSON AZEVEDO DOS SANTOS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 34.110"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10621"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10621/lei_4969.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.969, de 21 de outubro de 2019
+# Lei Ordinária nº 4.969, de 15 de outubro de 2019
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

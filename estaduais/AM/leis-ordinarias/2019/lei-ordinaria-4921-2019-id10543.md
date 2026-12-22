@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 4.921, de 11 de setembro de 2019"
+titulo: "Lei Ordinária nº 4.921, de 09 de setembro de 2019"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4921"
-data: 2019-09-11
+data: 2019-09-09
+data_da_ficha: 2019-09-11
 ementa: "DISPÕE SOBRE O EMBARQUE E DESEMBARQUE DE PESSOAS COM DEFICIÊNCIA FÍSICA USUÁRIAS DO SISTEMA DE TRANSPORTE COLETIVO INTERMUNICIPAL RODOVIÁRIO NO ÂMBITO DO ESTADO DO AMAZONAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 34.082"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10543"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10543/lei_n._4921.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.921, de 11 de setembro de 2019
+# Lei Ordinária nº 4.921, de 09 de setembro de 2019
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.398, de 25 de fevereiro de 2021"
+titulo: "Lei Ordinária nº 5.398, de 24 de fevereiro de 2021"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5398"
-data: 2021-02-25
+data: 2021-02-24
+data_da_ficha: 2021-02-25
 ementa: "Dispõe sobre um plano de emergência para a entrega regular de remédios aos doentes crônicos durante a pandemia (COVID-19)."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.642"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11226"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11226/5398.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.398, de 25 de fevereiro de 2021
+# Lei Ordinária nº 5.398, de 24 de fevereiro de 2021
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

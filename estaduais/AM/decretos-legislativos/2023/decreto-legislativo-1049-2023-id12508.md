@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.049, de 12 de julho de 2023"
+titulo: "Decreto Legislativo nº 1.049, de 11 de julho de 2023"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1049"
-data: 2023-07-12
+data: 2023-07-11
+data_da_ficha: 2023-07-12
 ementa: "APROVA a recondução dos nomes que especifica para composição do Conselho Permanente de Disciplina do Corpo de Bombeiros Militar do Estado do Amazonas."
 publicacao: "e-DOALEAM nº 2078"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/12508"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2023/12508/1049.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.049, de 12 de julho de 2023
+# Decreto Legislativo nº 1.049, de 11 de julho de 2023
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

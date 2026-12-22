@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 967, de 18 de junho de 2021"
+titulo: "Decreto Legislativo nº 967, de 16 de junho de 2021"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "967"
-data: 2021-06-18
+data: 2021-06-16
+data_da_ficha: 2021-06-18
 ementa: "APROVA a recondução e designação de membros do Conselho Estadual de Trânsito do Amazonas – CETRAN/AM."
 publicacao: "e-DOALEAM N. 1.708"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11360"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11360/967.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 967, de 18 de junho de 2021
+# Decreto Legislativo nº 967, de 16 de junho de 2021
 
 DECRETO LEGISLATIVO N. 967, DE 16 DE JUNHO DE 2021.
 

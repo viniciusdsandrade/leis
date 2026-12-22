@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.152, de 19 de junho de 2026"
+titulo: "Decreto Legislativo nº 1.152, de 16 de junho de 2026"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1152"
-data: 2026-06-19
+data: 2026-06-16
+data_da_ficha: 2026-06-19
 ementa: "APROVA a indicação do nome que especifica para exercer a função de Presidente do Conselho Estadual de Trânsito – CETRAN/AM."
 publicacao: "e-DOALEAM nº 2461"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/15015"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15015/1152.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.152, de 19 de junho de 2026
+# Decreto Legislativo nº 1.152, de 16 de junho de 2026
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

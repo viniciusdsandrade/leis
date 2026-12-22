@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.344, de 18 de dezembro de 2020"
+titulo: "Lei Ordinária nº 5.344, de 16 de dezembro de 2020"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5344"
-data: 2020-12-18
+data: 2020-12-16
+data_da_ficha: 2020-12-18
 ementa: "DISPÕE SOBRE CAMPANHA DE INCENTIVO DE DOAÇÃO DE ITENS ALIMENTÍCIOS, FARMACÊUTICOS, PRODUTOS DE HIGIENE E LIMPEZA PARA ASILOS, CASA DE REPOUSO E ESTABELECIMENTOS SIMILARES DESTINADOS AO ATENDIMENTO DE IDOSOS, ORFANATOS E CLÍNICAS OU ABRIGOS DE RECUPERAÇÃO DE DEPENDENTES QUÍMICOS QUE TENHAM COMO MEDIDA PREVENTIVA O ISOLAMENTO DOS INTERNOS, COMO FORMA DE CONTENÇÃO DE EPIDEMIAS VIRAIS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 1605"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11174"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2020/11174/5344.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.344, de 18 de dezembro de 2020
+# Lei Ordinária nº 5.344, de 16 de dezembro de 2020
 
 LEI N. 5.344, DE 16 DE DEZEMBRO DE 2020.
 

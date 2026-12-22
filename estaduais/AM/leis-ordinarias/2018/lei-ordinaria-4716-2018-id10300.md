@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 4.716, de 27 de dezembro de 2018"
+titulo: "Lei Ordinária nº 4.716, de 18 de dezembro de 2018"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4716"
-data: 2018-12-27
+data: 2018-12-18
+data_da_ficha: 2018-12-27
 ementa: "OBRIGA HOSPITAIS, PÚBLICOS E PARTICULARES, A NOTIFICAREM A POLÍCIA CIVIL DA INTERNAÇÃO DE PACIENTE QUE NÃO POSSUA IDENTIFICAÇÃO NO ÂMBITO DO ESTADO DO AMAZONAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 33.908"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10300"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2018/10300/lei_4716.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.716, de 27 de dezembro de 2018
+# Lei Ordinária nº 4.716, de 18 de dezembro de 2018
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

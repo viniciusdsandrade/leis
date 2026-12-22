@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 7.429, de 28 de abril de 2025"
+titulo: "Lei Ordinária nº 7.429, de 23 de abril de 2025"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "7429"
-data: 2025-04-28
+data: 2025-04-23
+data_da_ficha: 2025-04-28
 ementa: "ALTERA o Parágrafo único do art.1º da Lei Ordinária n.º 5.617, de 29 de setembro de 2021, que “DISPÕE sobre a Isenção do Imposto sobre Transmissão Causa Mortis e Doação – ITCMD, enquanto durar o período de calamidade pública, em decorrência da pandemia de COVID-19”"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2302"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13908"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2025/13908/7429.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 7.429, de 28 de abril de 2025
+# Lei Ordinária nº 7.429, de 23 de abril de 2025
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

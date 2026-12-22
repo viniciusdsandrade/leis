@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.884, de 26 de maio de 2022"
+titulo: "Lei Ordinária nº 5.884, de 25 de maio de 2022"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5884"
-data: 2022-05-26
+data: 2022-05-25
+data_da_ficha: 2022-05-26
 ementa: "DISPÕE SOBRE A DIVULGAÇÃO DE DADOS DA SEGURANÇA PÚBLICA NO PORTAL DA TRANSPARÊNCIA PELO GOVERNO DO ESTADO DA AMAZONAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 1886"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11928"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2022/11928/5884.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.884, de 26 de maio de 2022
+# Lei Ordinária nº 5.884, de 25 de maio de 2022
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

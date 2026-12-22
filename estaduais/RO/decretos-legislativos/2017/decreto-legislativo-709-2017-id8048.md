@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 709, de 17 de agosto de 2017"
+titulo: "Decreto Legislativo nº 709, de 16 de agosto de 2017"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "709"
-data: 2017-08-17
+data: 2017-08-16
+data_da_ficha: 2017-08-17
 ementa: "APROVA A INDICAÇÃO DE NOME SABATINADO PARA O CARGO DE MEMBRO DO MECANISMO ESTADUAL PARA PREVENÇÃO E COMBATE A TORTURA. CANDIDATO: ANA VALESKA DUARTE."
 publicacao: "D.O.ALE Nº 134"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8048"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8048/8048_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 709, de 17 de agosto de 2017
+# Decreto Legislativo nº 709, de 16 de agosto de 2017
 
 Autor:...../J1d&1~~~..;:;....;;..--1
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.710, de 02 de dezembro de 2021"
+titulo: "Lei Ordinária nº 5.710, de 01 de dezembro de 2021"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5710"
-data: 2021-12-02
+data: 2021-12-01
+data_da_ficha: 2021-12-02
 ementa: "DISPÕE SOBRE O DIREITO A FILHOS E/OU DEPENDENTES LEGAIS DE MULHERES VÍTIMAS DE VIOLÊNCIA DOMÉSTICA DE PREFERÊNCIA NA TRANSFERÊNCIA INSTITUCIONAL NA REDE PÚBLICA E PARTICULAR DE ENSINO DO ESTADO DO AMAZONAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.799"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11653"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11653/5710.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.710, de 02 de dezembro de 2021
+# Lei Ordinária nº 5.710, de 01 de dezembro de 2021
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

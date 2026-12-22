@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.129, de 29 de outubro de 2025"
+titulo: "Decreto Legislativo nº 1.129, de 21 de outubro de 2025"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1129"
-data: 2025-10-29
+data: 2025-10-21
+data_da_ficha: 2025-10-29
 ementa: "APROVA a recondução dos nomes que especifica para composição dos 1.º e 6.º Conselhos Permanentes de Disciplina e o Conselho Permanente de Justificação da Polícia Militar do Estado do Amazonas."
 publicacao: "e-DOALEAM nº 2372"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/14345"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2025/14345/1129.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.129, de 29 de outubro de 2025
+# Decreto Legislativo nº 1.129, de 21 de outubro de 2025
 
 DECRETO LEGISLATIVO Nº 1.129, DE 21 DE OUTUBRO DE 2025.
 

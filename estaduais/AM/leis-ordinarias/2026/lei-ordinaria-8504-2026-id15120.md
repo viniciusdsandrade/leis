@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 8.504, de 13 de agosto de 2026"
+titulo: "Lei Ordinária nº 8.504, de 12 de agosto de 2026"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "8504"
-data: 2026-08-13
+data: 2026-08-12
+data_da_ficha: 2026-08-13
 ementa: "Dispõe sobre o reconhecimento do Palacete Provincial como Patrimônio Cultural de Natureza Material e Imaterial do Estado do Amazonas e dá outras providências"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2488"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/15120"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15120/8504.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 8.504, de 13 de agosto de 2026
+# Lei Ordinária nº 8.504, de 12 de agosto de 2026
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

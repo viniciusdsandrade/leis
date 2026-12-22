@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 4.922, de 11 de setembro de 2019"
+titulo: "Lei Ordinária nº 4.922, de 09 de setembro de 2019"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4922"
-data: 2019-09-11
+data: 2019-09-09
+data_da_ficha: 2019-09-11
 ementa: "INSTITUI A “SEMANA DE PREVENÇÃO E COMBATE AO PRECONCEITO DA HANSENÍASE”."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 34.082"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10544"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10544/lei_n._4922.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.922, de 11 de setembro de 2019
+# Lei Ordinária nº 4.922, de 09 de setembro de 2019
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.027, de 16 de dezembro de 2022"
+titulo: "Decreto Legislativo nº 1.027, de 13 de dezembro de 2022"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1027"
-data: 2022-12-16
+data: 2022-12-13
+data_da_ficha: 2022-12-16
 ementa: "APROVA o Relatório de Atividades referente ao 3.º Trimestre de 2019 do Tribunal de Contas do Amazonas."
 publicacao: "e-DOALEAM n. 1972"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/12227"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2022/12227/1027.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.027, de 16 de dezembro de 2022
+# Decreto Legislativo nº 1.027, de 13 de dezembro de 2022
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 4.845, de 28 de junho de 2019"
+titulo: "Lei Ordinária nº 4.845, de 25 de junho de 2019"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4845"
-data: 2019-06-28
+data: 2019-06-25
+data_da_ficha: 2019-06-28
 ementa: "DISPÕE sobre a criação da Semana Estadual de Conscientização e Prevenção de Doenças Crônicas não transmissíveis e dá outras providências."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 1344"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10467"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10467/4845_wgBDT2S.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.845, de 28 de junho de 2019
+# Lei Ordinária nº 4.845, de 25 de junho de 2019
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

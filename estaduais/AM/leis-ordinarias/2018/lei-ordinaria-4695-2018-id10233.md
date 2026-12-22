@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 4.695, de 14 de novembro de 2018"
+titulo: "Lei Ordinária nº 4.695, de 09 de novembro de 2018"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4695"
-data: 2018-11-14
+data: 2018-11-09
+data_da_ficha: 2018-11-14
 ementa: "MODIFICA DISPOSITIVOS DA LEI N. 2.826 DE 2003, QUE REGULAMENTA A POLÍTICA ESTADUAL DE INCENTIVOS FISCAIS E EXTRAFISCAIS NOS TERMOS DA CONSTITUIÇÃO DO ESTADO E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 33.883"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10233"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2018/10233/4695.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.695, de 14 de novembro de 2018
+# Lei Ordinária nº 4.695, de 09 de novembro de 2018
 
 LEI N. 4.695, DE 9 DE NOVEMBRO DE 2018.
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.487, de 16 de maio de 2019"
+titulo: "Lei ordinária nº 4.487, de 15 de maio de 2019"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4487"
-data: 2019-05-16
+data: 2019-05-15
+data_da_ficha: 2019-05-16
 ementa: "Dá nova redação ao inciso VII do artigo 9º, revoga o inciso III e a alínea \"a\" do inciso IX do artigo 9º da Lei nº 150, de 6 de março de 1987, que \"Dispõe sobre o Quadro de Oficiais de Administração da Polícia Militar do Estado e dá outras providências.\", e revoga o artigo 2º da Lei nº 1.353, de 9 de julho de 2004, que \"Fixa a altura e idade para ingresso na Polícia Militar e Corpo de Bombeiros Militar do Estado de Rondônia.\""
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 089"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8861"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2019/8861/l4487.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.487, de 16 de maio de 2019
+# Lei ordinária nº 4.487, de 15 de maio de 2019
 
 GOVERNADORIA - CASA CIVIL
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.010, de 13 de novembro de 2019"
+titulo: "Lei Ordinária nº 5.010, de 11 de novembro de 2019"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5010"
-data: 2019-11-13
+data: 2019-11-11
+data_da_ficha: 2019-11-13
 ementa: "OBRIGA OS HOSPITAIS PÚBLICOS E PRIVADOS A COMUNICAREM ÀS DELEGACIAS DE POLÍCIA, QUANDO DO ATENDIMENTO EM SUAS UNIDADES DE PRONTO ATENDIMENTO, OS CASOS DE IDOSOS, MULHERES, CRIANÇAS E ADOLESCENTES VÍTIMAS DE AGRESSÕES FÍSICAS E SEXUAIS NO ESTADO DO AMAZONAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 34.124"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10663"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10663/5010.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.010, de 13 de novembro de 2019
+# Lei Ordinária nº 5.010, de 11 de novembro de 2019
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

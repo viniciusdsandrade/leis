@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.478, de 30 de abril de 2019"
+titulo: "Lei ordinária nº 4.478, de 29 de abril de 2019"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4478"
-data: 2019-04-30
+data: 2019-04-29
+data_da_ficha: 2019-04-30
 ementa: "Autoriza o Poder Executivo a abrir crédito adicional suplementar e especial por superávit financeiro, até o valor de R$ 36.804.075,52, em favor da Unidade Orçamentária: Fundo de Aperfeiçoamento dos Serviços Judiciários FUJU e cria a Ação 1616 - Implantar Usina Fotovoltaica no Poder Judiciário de Rondônia, Programa 2065."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 078"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8856"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2019/8856/l4478.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.478, de 30 de abril de 2019
+# Lei ordinária nº 4.478, de 29 de abril de 2019
 
 Casa Civil - CASA CIVIL
 

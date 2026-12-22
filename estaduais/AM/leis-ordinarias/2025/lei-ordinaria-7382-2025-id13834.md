@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 7.382, de 14 de fevereiro de 2025"
+titulo: "Lei Ordinária nº 7.382, de 13 de fevereiro de 2025"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "7382"
-data: 2025-02-14
+data: 2025-02-13
+data_da_ficha: 2025-02-14
 ementa: "Veda a nomeação para cargos em comissão de pessoas que tenham sido condenadas por crime, tentado ou consumado, contra a vida, contra a liberdade ou de lesão corporal, quando cometido contra agentes responsáveis pela Aplicação da Lei, na forma que esta lei específica."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2277"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13834"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2025/13834/7382.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 7.382, de 14 de fevereiro de 2025
+# Lei Ordinária nº 7.382, de 13 de fevereiro de 2025
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 4.915, de 16 de setembro de 2019"
+titulo: "Lei Ordinária nº 4.915, de 12 de setembro de 2019"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4915"
-data: 2019-09-16
+data: 2019-09-12
+data_da_ficha: 2019-09-16
 ementa: "OBRIGA HIPERMERCADOS, SUPERMERCADOS E ESTABELECIMENTOS SIMILARES A DISPOREM DE LOCAL ESPECÍFICO PARA A VENDA DE PRODUTOS PROVENIENTES DA AGRICULTURA FAMILIAR."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 1382"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10561"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10561/lei_n._4915.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.915, de 16 de setembro de 2019
+# Lei Ordinária nº 4.915, de 12 de setembro de 2019
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

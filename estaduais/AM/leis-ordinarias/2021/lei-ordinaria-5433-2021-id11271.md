@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5.433, de 15 de abril de 2021"
+titulo: "Lei Ordinária nº 5.433, de 14 de abril de 2021"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "5433"
-data: 2021-04-15
+data: 2021-04-14
+data_da_ficha: 2021-04-15
 ementa: "DISPÕE sobre as condições de trabalho das policiais militares, bombeiros militares e policiais civis quando gestantes e lactantes, na forma que menciona."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.672"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11271"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11271/5433.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5.433, de 15 de abril de 2021
+# Lei Ordinária nº 5.433, de 14 de abril de 2021
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

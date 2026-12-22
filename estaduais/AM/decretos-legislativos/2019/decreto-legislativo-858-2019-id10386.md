@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 858, de 22 de abril de 2019"
+titulo: "Decreto Legislativo nº 858, de 15 de abril de 2019"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "858"
-data: 2019-04-22
+data: 2019-04-15
+data_da_ficha: 2019-04-22
 ementa: "APROVA OS NOMES INDICADOS PARA COMPOR O CONSELHO FISCAL DA FUNDAÇÃO DE AMPARO À PESQUISA DO ESTADO DO AMAZONAS - FAPEAM."
 publicacao: "e-DOALEAM N. 1.301"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/10386"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2019/10386/decreto_858.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 858, de 22 de abril de 2019
+# Decreto Legislativo nº 858, de 15 de abril de 2019
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

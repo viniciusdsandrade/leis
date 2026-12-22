@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.163, de 18 de setembro de 2026"
+titulo: "Decreto Legislativo nº 1.163, de 16 de setembro de 2026"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1163"
-data: 2026-09-18
+data: 2026-09-16
+data_da_ficha: 2026-09-18
 ementa: "APROVA a indicação dos nomes que especifica para a composição do Conselho Superior da Fundação de Amparo à Pesquisa do Estado do Amazonas – FAPEAM."
 publicacao: "e-DOALEAM nº 2508"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/15165"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15165/1163.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.163, de 18 de setembro de 2026
+# Decreto Legislativo nº 1.163, de 16 de setembro de 2026
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

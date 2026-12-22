@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.009, de 11 de agosto de 2022"
+titulo: "Decreto Legislativo nº 1.009, de 10 de agosto de 2022"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1009"
-data: 2022-08-11
+data: 2022-08-10
+data_da_ficha: 2022-08-11
 ementa: "APROVA os nomes indicados para a composição do Conselho Estadual de Cultura - CONEC/AM."
 publicacao: "e-DOALEAM n. 1921"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/12107"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2022/12107/decreto_1009.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.009, de 11 de agosto de 2022
+# Decreto Legislativo nº 1.009, de 10 de agosto de 2022
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

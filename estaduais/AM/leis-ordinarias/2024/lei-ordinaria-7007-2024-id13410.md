@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 7.007, de 16 de setembro de 2024"
+titulo: "Lei Ordinária nº 7.007, de 04 de setembro de 2024"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "7007"
-data: 2024-09-16
+data: 2024-09-04
+data_da_ficha: 2024-09-16
 ementa: "Dispõe sobre a isenção de pagamento de fatura de energia elétrica para os ribeirinhos em municípios afetados por efeitos de inundação ou estiagem."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 2230"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/13410"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2024/13410/7007.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 7.007, de 16 de setembro de 2024
+# Lei Ordinária nº 7.007, de 04 de setembro de 2024
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

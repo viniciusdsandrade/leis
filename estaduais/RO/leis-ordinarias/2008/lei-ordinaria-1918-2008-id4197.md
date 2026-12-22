@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 1.918, de 11 de julho de 2008"
+titulo: "Lei ordinária nº 1.918, de 10 de julho de 2008"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "1918"
-data: 2008-07-11
+data: 2008-07-10
+data_da_ficha: 2008-07-11
 ementa: "DISPÕE SOBRE AS DIRETRIZES PARA A ELABORAÇÃO DA LEI ORÇAMENTÁRIA DE 2009."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE.  1035,"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/4197"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2008/4197/4197_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 1.918, de 11 de julho de 2008
+# Lei ordinária nº 1.918, de 10 de julho de 2008
 
 LEI N° 1918 ,DE 10 DE JULHO DE 2008.
 

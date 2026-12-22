@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Complementar nº 475, de 22 de setembro de 2008"
+titulo: "Lei Complementar nº 475, de 18 de setembro de 2008"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "475"
-data: 2008-09-22
+data: 2008-09-18
+data_da_ficha: 2008-09-22
 ementa: "ALTERA E ACRESCENTA DISPOSITIVOS À LEI COMPLEMENTAR Nº 328, DE 13 DE DEZEMBRO DE 2005."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE. 1086"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/4261"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2008/4261/4261_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 475, de 22 de setembro de 2008
+# Lei Complementar nº 475, de 18 de setembro de 2008
 
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 

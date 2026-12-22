@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 395, de 05 de julho de 2017"
+titulo: "Lei Promulgada nº 395, de 28 de junho de 2017"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "395"
-data: 2017-07-05
+data: 2017-06-28
+data_da_ficha: 2017-07-05
 ementa: "Institui, na rede pública de ensino do Estado do Amazonas, a Semana Boa Respiração."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 963"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9878"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2017/9878/9878_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 395, de 05 de julho de 2017
+# Lei Promulgada nº 395, de 28 de junho de 2017
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

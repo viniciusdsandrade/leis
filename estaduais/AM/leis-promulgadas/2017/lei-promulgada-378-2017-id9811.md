@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 378, de 05 de junho de 2017"
+titulo: "Lei Promulgada nº 378, de 31 de maio de 2017"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "378"
-data: 2017-06-05
+data: 2017-05-31
+data_da_ficha: 2017-06-05
 ementa: "DISPÕE sobre a obrigatoriedade da implantação de sistema para a captação e armazenamento de águas pluviais, para uso potável ou não potável, em empreendimentos multifamiliares e demais edificações, com área de cobertura superior a 500m² (quinhentos metros quadrados), no Estado do Amazonas e dá outras providências."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 947"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9811"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2017/9811/9811_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 378, de 05 de junho de 2017
+# Lei Promulgada nº 378, de 31 de maio de 2017
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

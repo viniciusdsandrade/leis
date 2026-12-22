@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Promulgada nº 435, de 13 de dezembro de 2017"
+titulo: "Lei Promulgada nº 435, de 06 de dezembro de 2017"
 uf: "AM"
 tipo: "Lei Promulgada"
 numero: "435"
-data: 2017-12-13
+data: 2017-12-06
+data_da_ficha: 2017-12-13
 ementa: "DISPÕE sobre a obrigatoriedade de implantação de banheiros sanitários em estabelecimentos comerciais de departamentos no Estado do Amazonas e dá outras providências. De autoria do Deputado Walzenir Falcão"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 1.042"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/9976"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2017/9976/9976_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Promulgada nº 435, de 13 de dezembro de 2017
+# Lei Promulgada nº 435, de 06 de dezembro de 2017
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.137, de 15 de dezembro de 2025"
+titulo: "Decreto Legislativo nº 1.137, de 11 de dezembro de 2025"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1137"
-data: 2025-12-15
+data: 2025-12-11
+data_da_ficha: 2025-12-15
 ementa: "APROVA a recondução dos nomes que especifica para composição dos Conselhos Permanentes de Disciplina e de Justificação do Corpo de Bombeiros Militar do Amazonas."
 publicacao: "e-DOALEAM nº 2386"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/14650"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2025/14650/1137.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.137, de 15 de dezembro de 2025
+# Decreto Legislativo nº 1.137, de 11 de dezembro de 2025
 
 DECRETO LEGISLATIVO Nº 1.137, DE 11 DE DEZEMBRO DE 2025.
 

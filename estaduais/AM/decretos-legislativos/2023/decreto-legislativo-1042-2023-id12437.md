@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.042, de 07 de junho de 2023"
+titulo: "Decreto Legislativo nº 1.042, de 06 de junho de 2023"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1042"
-data: 2023-06-07
+data: 2023-06-06
+data_da_ficha: 2023-06-07
 ementa: "APROVA os nomes indicados para composição do Conselho Permanente de Justificação da Polícia Militar do Amazonas."
 publicacao: "e-DOALEAM nº 2062"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/12437"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2023/12437/1042.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.042, de 07 de junho de 2023
+# Decreto Legislativo nº 1.042, de 06 de junho de 2023
 
 DECRETO LEGISLATIVO Nº 1.042, DE 6 DE JUNHO DE 2023.
 

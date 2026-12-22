@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.146, de 16 de abril de 2026"
+titulo: "Decreto Legislativo nº 1.146, de 14 de abril de 2026"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1146"
-data: 2026-04-16
+data: 2026-04-14
+data_da_ficha: 2026-04-16
 ementa: "APROVA a indicação dos nomes que especifica para composição do Conselho Estadual de Assistência Social - CEAS."
 publicacao: "e-DOALEAM nº 2429"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/14768"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/14768/1146.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.146, de 16 de abril de 2026
+# Decreto Legislativo nº 1.146, de 14 de abril de 2026
 
 DECRETO LEGISLATIVO Nº 1.146, DE 14 DE ABRIL DE 2026.
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 741, de 25 de outubro de 2017"
+titulo: "Decreto Legislativo nº 741, de 23 de outubro de 2017"
 uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "741"
-data: 2017-10-25
+data: 2017-10-23
+data_da_ficha: 2017-10-25
 ementa: "CONCEDE A MEDALHA DO MÉRITO LEGISLATIVO AO TC PM ANTÔNIO MATIAS DE ALCÂNTARA."
 publicacao: "D.O.ALE Nº 178"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8106"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8106/8106_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 741, de 25 de outubro de 2017
+# Decreto Legislativo nº 741, de 23 de outubro de 2017
 
 · Auto~l..!..1~~~...L.ll.~~~ o.o.e
 

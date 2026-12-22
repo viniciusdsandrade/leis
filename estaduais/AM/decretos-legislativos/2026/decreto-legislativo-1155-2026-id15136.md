@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 1.155, de 21 de agosto de 2026"
+titulo: "Decreto Legislativo nº 1.155, de 19 de agosto de 2026"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "1155"
-data: 2026-08-21
+data: 2026-08-19
+data_da_ficha: 2026-08-21
 ementa: "APROVA a recondução dos Membros para continuarem a compor os 1.º, 2.º, 6.º Conselhos Permanentes de Disciplina e o Conselho Permanente de Justificação da Polícia Militar do Amazonas."
 publicacao: "e-DOALEAM nº 2493"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/15136"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15136/1155.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 1.155, de 21 de agosto de 2026
+# Decreto Legislativo nº 1.155, de 19 de agosto de 2026
 
 DECRETO LEGISLATIVO Nº 1.155, DE 19 DE AGOSTO DE 2026.
 

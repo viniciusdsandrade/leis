@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.155, de 17 de outubro de 2017"
+titulo: "Lei ordinária nº 4.155, de 16 de outubro de 2017"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4155"
-data: 2017-10-17
+data: 2017-10-16
+data_da_ficha: 2017-10-17
 ementa: "DECLARA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DE ENSINO MUSICAL E ARTÍSTICO – PREPARARTE, COM SEDE NO MUNICÍPIO DE ROLIM DE MOURA."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 194"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/8093"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2017/8093/8093_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.155, de 17 de outubro de 2017
+# Lei ordinária nº 4.155, de 16 de outubro de 2017
 
 Assembleia Legislativa do Estado de Rondônia
 

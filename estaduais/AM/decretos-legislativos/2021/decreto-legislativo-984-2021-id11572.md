@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 984, de 04 de novembro de 2021"
+titulo: "Decreto Legislativo nº 984, de 27 de outubro de 2021"
 uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "984"
-data: 2021-11-04
+data: 2021-10-27
+data_da_ficha: 2021-11-04
 ementa: "APROVA os nomes indicados para composição dos 1º, 2º, 3º, 4º e 6º Conselhos Permanentes de Disciplina e Conselho Permanente de Justificação da Polícia Militar do Estado do Amazonas, e Conselho Permanente de Disciplina do Corpo de Bombeiros Militar do Estado do Amazonas."
 publicacao: "e-DOALEAM N. 1.783"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.am.leg.br/norma/11572"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2021/11572/984.pdf"
 baixado_em: 2026-10-15
 ---
-# Decreto Legislativo nº 984, de 04 de novembro de 2021
+# Decreto Legislativo nº 984, de 27 de outubro de 2021
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
