@@ -120,8 +120,8 @@ def ler(raiz):
 def gravar(raiz, pendentes, data):
     """Grava `pendentes`, o registro inteiro, cada entrada no arquivo da sua pasta e na ordem em que vem na lista.
 
-    Só reescreve o arquivo cujas entradas mudam, e ele guarda a data e o critério; apaga o que fica sem entrada e cria o
-    que falta com a data `data`."""
+    Só reescreve o arquivo cujas entradas mudam, e ele guarda a data e o critério; apaga o que fica sem entrada, deixa como
+    está o que já estava vazio e cria o que falta com a data `data`."""
     por_arquivo, vistos = {}, set()
     for item in pendentes:
         if item['path'] in vistos:
@@ -144,4 +144,5 @@ def gravar(raiz, pendentes, data):
         provisorio.write_text(formatar(dados), encoding='utf-8')
         os.replace(provisorio, destino)
     for nome in sorted(existentes.keys() - por_arquivo.keys()):
-        (base / nome).unlink()
+        if json.loads(existentes[nome])['pendentes']:
+            (base / nome).unlink()

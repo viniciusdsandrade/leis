@@ -54,6 +54,7 @@ PENDENCIAS = "scripts/dados/pendencias-integralidade-publicadas/"
 
 VERSAO_CACHE = "catalogo-site 1"
 VERSAO_JULGADO = "2"        # de assunto_do_julgado(): mudando, só os julgados são lidos de novo, e não o acervo
+VERSAO_FEDERAL = "2"        # do que só vale para as normas federais (forca_legal_fonte): mudando, só elas são lidas de novo
 VERSAO_TERMOS = 2           # regras de termos() e formato do índice; o site confere antes de buscar
 LIMITE_CABECALHO = 16384    # bytes lidos do começo de cada norma
 LIMITE_RESUMO = 300         # caracteres do resumo nas listas do site
@@ -298,6 +299,10 @@ def assunto_do_julgado(corpo):
 def sem_vigor(campos):
     if campos.get("revogada") is True or campos.get("vigente_fonte") is False:
         return True
+    # a situação na base do Senado, que não diz o motivo (revogação, prazo vencido, efeito esgotado); `revogada: false` é a exceção
+    # conferida à mão
+    if "NotInForce" in str(campos.get("forca_legal_fonte") or "") and campos.get("revogada") is not False:
+        return True
     situacao = campos.get("situacao")
     if isinstance(situacao, str):
         s = chave(situacao)
@@ -501,7 +506,9 @@ def ler_pendencias(repo, itens):
 # --- cache por blob -----------------------------------------------------------------------------------
 
 def chave_do_cache(pasta, blob):
-    return f"{blob}:{VERSAO_JULGADO}" if pasta.startswith("jurisprudencia/") else blob
+    if pasta.startswith("jurisprudencia/"):
+        return f"{blob}:{VERSAO_JULGADO}"
+    return f"{blob}:f{VERSAO_FEDERAL}" if pasta.startswith("federal/") else blob
 
 
 def carregar_cache(arquivo):
@@ -631,8 +638,12 @@ def gerar(args):
         por_pasta[pasta].sort()
 
     cache = carregar_cache(args.cache)
-    # na ordem dos ids, sem repetir: é a ordem em que o laço abaixo consome o cat-file
-    faltam = list(dict.fromkeys(b for p in pastas for _n, b in por_pasta[p] if chave_do_cache(p, b) not in cache))
+    # na ordem dos ids, uma vez por chave: é a ordem em que o laço abaixo consome o cat-file
+    por_chave = {}
+    for p in pastas:
+        for _n, b in por_pasta[p]:
+            por_chave.setdefault(chave_do_cache(p, b), b)
+    faltam = [b for k, b in por_chave.items() if k not in cache]
     print(f"cache: {len(cache)} registros; {len(faltam)} blobs a ler", file=sys.stderr, flush=True)
     if args.buscar_ausentes:
         buscar_ausentes(repo, faltam + [b for _c, b in itens_pendencias], args.lote)

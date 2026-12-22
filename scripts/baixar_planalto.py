@@ -208,15 +208,18 @@ def extrair_anexos(html, url, rede):
     return "\n\n".join(partes), fontes, usou_ocr
 
 
-def complementar_pendencias(rps, maximo=0, tipos=None):
+def complementar_pendencias(rps, maximo=0, tipos=None, refazer=False):
+    """Traz as leis do índice do Senado que o acervo não tem; com `refazer`, também converte de novo as que já vieram daqui."""
     import hashlib
     import unicodedata
     import urllib.parse
     from html import unescape
     from pathlib import Path
     from comum import Rede
+    import baixar_federal as federal
+    from baixar_decretos_planalto import SEM_O_RISCO, corpo_da_pagina, versao_do_texto
     from baixar_federal import carregar_indice, montar, numero_oficial
-    rede = Rede(rps)
+    rede, federal.LIMITE = Rede(rps), Limitador(4)  # a situação da norma vem da base do Senado
     tipos = tipos or {"LEI-n", "LCP"}
     lct_urls = {}
     indice_lct = BASE + "LEIS/LCT/Quadro_Lct.htm"
@@ -237,7 +240,8 @@ def complementar_pendencias(rps, maximo=0, tipos=None):
     alvos = []
     for d in carregar_indice(tipos):
         info = montar(d)
-        if Path(info["md"]).exists():
+        md = Path(info["md"])
+        if md.exists() and not (refazer and '\nfonte: "' + BASE in md.read_text(encoding="utf-8")[:8000]):
             continue
         ano = int(info["data"][:4])
         numero = d["numero"] + ("-" + d["complemento"].lower() if d.get("complemento") else "")
@@ -292,16 +296,33 @@ def complementar_pendencias(rps, maximo=0, tipos=None):
                 anexos, fontes_anexos, ocr_anexos = extrair_anexos(html, url, rede)
             cabeca = re.split(r"\bArt(?:igo)?\.?\s*1\b", texto, maxsplit=1, flags=re.I)[0]
             revogada = bool(re.search(r"Revogad[oa]\s+pel[oa]\s+(?:Decreto|Lei)", cabeca, re.I))
-            if revogada:
-                html = re.sub(r"</?(?:strike|del|s)\b[^>]*>", "", html, flags=re.I)
-                html = re.sub(r"text-decoration\s*:\s*line-through", "", html, flags=re.I)
-            corpo = convert(html) + ("\n\n" + anexos if anexos else "")
+            imagens, forca = 0, None
+            if d["tipo"] in ("LEI-n", "LCP"):
+                corpo, nota, imagens = corpo_da_pagina(html, numero, "LEI COMPLEMENTAR" if d["tipo"] == "LCP" else "LEI")
+                revogada = bool(nota)
+                _, meta = federal.obter_metadados(info["urn"], d["id"])
+                forca = federal.como_lista(meta.get("legislationLegalForce")) if meta else None
+            else:
+                if revogada:
+                    html = re.sub(r"</?(?:strike|del|s)\b[^>]*>", "", html, flags=re.I)
+                    html = re.sub(r"text-decoration\s*:\s*line-through", "", html, flags=re.I)
+                corpo = convert(html)
+            corpo += "\n\n" + anexos if anexos else ""
             if "\x00" in corpo or len(corpo) < 150 or (not re.search(r"\bArt(?:igo)?[*.\s]{0,8}(?:\d|[úu]nico)", corpo, re.I)
                                and not (excecao_lct4 and re.search(r"Par[áa]grafo\s+[úu]nico", corpo, re.I))):
                 raise ValueError("fonte sem corpo normativo extraível")
             valores = {"titulo": d["normaNome"], "tipo": info["nome"], "numero": numero_oficial(d), "data": info["data"],
-                       "ementa": d.get("ementa", ""), "revogada": revogada, "versao_texto": "texto histórico da fonte oficial" if revogada else "texto da fonte oficial",
+                       "ementa": d.get("ementa", ""), "revogada": revogada or None, "versao_texto": "texto histórico da fonte oficial" if revogada else "texto da fonte oficial",
                        "urn": info["urn"], "fonte": url, "id_senado": d["id"], "baixado_em": dt.date.today().isoformat()}
+            if d["tipo"] in ("LEI-n", "LCP"):
+                valores["versao_texto"] = versao_do_texto(corpo, nota)
+                if nota:
+                    valores["observacao_fonte"] = f"{nota}. {SEM_O_RISCO.replace('do decreto revogado', 'da norma revogada').replace('ele está', 'está')}"
+            if forca is not None:
+                valores["forca_legal_fonte"] = json.dumps(forca)
+                valores["fonte_metadados"] = federal.API_NORMA.format(info["urn"])
+            if imagens:
+                valores["imagens_nao_transcritas"] = f"{imagens} {'imagem' if imagens == 1 else 'imagens'} na página da fonte, sem transcrição neste arquivo"
             if fontes_anexos:
                 valores["fontes_anexos"] = "; ".join(fontes_anexos)
                 if ocr_anexos:
@@ -310,7 +331,7 @@ def complementar_pendencias(rps, maximo=0, tipos=None):
                 valores["fonte_indice"] = indice_lct
             if excecao_lct4:
                 valores["observacao_fonte"] = "Cabeçalho Planalto: Lei nº 4 de 18/9/1940; índice oficial LCT, fecho e publicação indicam 20/9/1940. Corpo preservado."
-            cab = "---\n" + "".join(f"{k}: {str(v).lower() if isinstance(v, bool) else yaml_str(v)}\n" for k, v in valores.items()) + "---\n"
+            cab = "---\n" + "".join(f"{k}: {str(v).lower() if isinstance(v, bool) else 'null' if v is None else yaml_str(v)}\n" for k, v in valores.items()) + "---\n"
             path = Path(info["md"])
             path.parent.mkdir(parents=True, exist_ok=True)
             tmp = path.with_suffix(".tmp")
@@ -334,11 +355,11 @@ def main():
     ap.add_argument("--tipos", default="LEI-n,LCP")
     ap.add_argument("--pendencias", action="store_true")
     ap.add_argument("--limite", type=int, default=0)
-    ap.add_argument("--refazer", action="store_true")
+    ap.add_argument("--refazer", action="store_true", help="converte de novo também o que já veio do Planalto")
     ap.add_argument("--rps", type=float, default=1, help="o Planalto é lento e não gosta de pressa")
     a = ap.parse_args()
     if a.pendencias:
-        return complementar_pendencias(a.rps, a.limite, set(a.tipos.split(",")))
+        return complementar_pendencias(a.rps, a.limite, set(a.tipos.split(",")), a.refazer)
     limite = Limitador(a.rps)
     cont = {"ok": 0, "pulado": 0, "erro": 0}
     for doc in DOCUMENTOS:

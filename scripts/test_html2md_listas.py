@@ -23,5 +23,25 @@ class ListaNumerada(unittest.TestCase):
         self.assertEqual(convert('<ol><li> </li></ol><p>depois</p>'), "depois\n")  # item vazio não numera o parágrafo seguinte
 
 
+class RotuloInterno(unittest.TestCase):
+    def test_marcas_do_sistema_do_senado(self):
+        self.assertEqual(convert('<p>###LEI-000001-0-000-08-12-2011-PUB-01@@@</p><p>RET01+++</p><p><b>REP01+++</b></p><p><b>VET01+++ Lei</b></p>'
+                                 '<p>C+++ e RET</p>'), "**Lei**\n\nC+++ e RET\n")
+        for marca in ("##DEC-000000-0-026-23-12-2011-PUB-01@@@", "###DEC – 000000-0-004-01-02-1991@@@RET1+++", "###DEC -000000-0-000-02-12-1994@@@RET01",
+                      "###Lei-010061-0-000-15-12-2000 @@@", "RET 01+++", "@REP001+++", "RETO1+++", "RET01++", "Ret01 +++"):
+            self.assertEqual(convert(f"<p>{marca}</p><p>Fim.</p>"), "Fim.\n", marca)
+        self.assertEqual(convert("<p>&lt;&lt;ANEXOS&gt;&gt;</p>"), "&lt;&lt;ANEXOS>>\n")
+
+
+class Ordinal(unittest.TestCase):
+    def test_fica_junto_do_numero(self):
+        self.assertEqual(convert("<p>Art. 1 º Fica.</p><p><b>Art. 2</b> ° Revoga.</p><p>§ 1 º Sem multa.</p>"),
+                         "**Art. 1º** Fica.\n\n**Art. 2°** Revoga.\n\n**§ 1º** Sem multa.\n")
+
+    def test_o_sublinhado_do_ordinal_nao_e_texto_revogado(self):
+        self.assertEqual(convert("<p>Lei n<strike>º</strike> 8.987 e art. 3<s>º</s>, <strike>revogado</strike></p>"),
+                         "Lei nº 8.987 e art. 3º, ~~revogado~~\n")
+
+
 if __name__ == "__main__":
     unittest.main()

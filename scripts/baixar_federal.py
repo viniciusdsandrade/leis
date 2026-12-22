@@ -1,8 +1,9 @@
 """Baixa a legislação federal (normas.leg.br) e grava em Markdown.
 
 Índice: listas do Senado em federal/_indice/*.json.
-Texto: versão compilada vigente ("Current") quando existe; senão Original antes de Intermediate.
-Decretos com apenas errata ou sem artigo próprio ficam pendentes de revisão da íntegra.
+Texto: versão compilada vigente ("Current") quando existe; senão a última publicação da norma inteira (a original ou a
+republicação integral), seguida das retificações e dos vetos rejeitados que a fonte publicou depois dela.
+Norma de que a fonte só tem a errata, e decreto sem artigo próprio, ficam pendentes de revisão da íntegra.
 Retomável: pula normas cujo .md já existe. HTML bruto fica em federal/_fonte (gzip).
 
 Uso: python3 -I scripts/baixar_federal.py [--limite N] [--tipos LEI,LCP,...] [--workers 4] [--rps 4]
@@ -132,6 +133,21 @@ def expandir_tipos(tipos):
     return selecionados
 
 
+# Datas que o índice do Senado traz erradas: a "norma" dele e a data certa. A URN continua com a data errada, porque é por ela que
+# a API responde.
+DATAS_CORRIGIDAS = {
+    "DEC-13162-2026-12-13": "12/11/2026",  # o fecho do próprio texto, a sequência dos decretos e o Planalto
+}
+
+
+def com_a_data_certa(d):
+    certa = DATAS_CORRIGIDAS.get(d.get("norma"))
+    if not certa:
+        return d
+    return {**d, "dataassinatura": certa, "data_na_fonte": d["dataassinatura"],
+            "normaNome": d["normaNome"].replace(d["dataassinatura"], certa)}
+
+
 def carregar_indice(tipos):
     selecionados = expandir_tipos(tipos)
     itens = []
@@ -143,7 +159,7 @@ def carregar_indice(tipos):
         for d in docs if isinstance(docs, list) else [docs]:
             if d["tipo"] not in selecionados:
                 continue
-            itens.append(d)
+            itens.append(com_a_data_certa(d))
     if not itens:
         raise ValueError("seleção de tipos sem documentos no índice oficial")
     return itens
@@ -162,18 +178,19 @@ def montar(d):
     pasta, prefixo, autoridade, tipo_urn, nome = TIPOS[d["tipo"]]
     dia, mes, ano = d["dataassinatura"].split("/")
     data = f"{ano}-{mes}-{dia}"
+    data_urn = "-".join(reversed(d["data_na_fonte"].split("/"))) if d.get("data_na_fonte") else data
     # as séries "sem número" (lei e decreto não numerados) se identificam pela data mais um
     # sequencial do próprio Senado, que entra na URN como `seq-sf-N`
     if d["tipo"].endswith("-sn") or d["tipo"] == "LEI-sn":
         seq = d.get("sequencia", "0")
-        urn = f"urn:lex:br:{autoridade}:{tipo_urn}:{data};seq-sf-{seq}"
+        urn = f"urn:lex:br:{autoridade}:{tipo_urn}:{data_urn};seq-sf-{seq}"
         slug = f"{prefixo}-{data}-s{seq}"
     else:
         # medida provisória reeditada: o número oficial carrega a reedição ("1.463-2"), e é assim
         # que ela entra na URN. Antes da EC 32/2001 uma MP podia ser reeditada dezenas de vezes,
         # e cada reedição é uma norma distinta, com texto próprio.
         numero = numero_oficial(d).lower()
-        urn = f"urn:lex:br:{autoridade}:{tipo_urn}:{data};{numero}"
+        urn = f"urn:lex:br:{autoridade}:{tipo_urn}:{data_urn};{numero}"
         slug = f"{prefixo}-{numero}-{data}"
     md = os.path.join(RAIZ, pasta, ano, slug + ".md")
     fonte = os.path.join(RAIZ, "_fonte", pasta, ano, slug + ".html.gz")
@@ -229,21 +246,50 @@ def como_lista(v):
     return v if isinstance(v, list) else [v]
 
 
-def escolher_texto(meta):
+# O nome que a fonte dá a cada publicação da norma: "Publicação Original", "Republicação Integral", "Retificação" e
+# "Publicação de Veto Parcialmente Rejeitado" (os trechos que o Congresso manteve). As duas últimas não trazem a norma.
+REPUBLICACAO = re.compile(r"\s*republica[çc][ãa]o", re.I)
+SO_UM_TRECHO = re.compile(r"\s*(?:retifica[çc][ãa]o|publica[çc][ãa]o de veto)", re.I)
+VEICULO = re.compile(r"\[([^\]]+)\]\s*(?:\((p\.[^)]*)\))?\s*$")
+
+
+def textos_da_norma(meta):
+    """As publicações em HTML que a fonte tem da norma, da mais antiga para a mais nova."""
     encs = [
         e
         for e in como_lista(meta.get("encoding"))
         if isinstance(e, dict) and e.get("contentUrl") and "html" in (e.get("encodingFormat") or "text/html")
     ]
-    if not encs:
-        return None
+    return sorted(encs, key=lambda e: e.get("datePublished") or "")
+
+
+def norma_inteira(enc):
+    return enc.get("version") == "Original" or bool(REPUBLICACAO.match(enc.get("name") or ""))
+
+
+def escolher_texto(meta):
+    encs = textos_da_norma(meta)
     atual = [e for e in encs if e.get("version") == "Current"]
     if atual:
         return atual[0]
-    originais = [e for e in encs if e.get('version') == 'Original']
-    if originais:
-        return sorted(originais, key=lambda e: e.get('datePublished') or '')[-1]
-    return sorted(encs, key=lambda e: e.get("datePublished") or "")[-1]
+    return ([e for e in encs if norma_inteira(e)] or encs or [None])[-1]
+
+
+def publicacoes_posteriores(meta, enc):
+    """O que completa o texto escolhido: as retificações e os vetos rejeitados que saíram depois dele."""
+    if not norma_inteira(enc):
+        return []
+    desde = enc.get("datePublished") or ""
+    return [e for e in textos_da_norma(meta) if e.get("version") != "Current" and not norma_inteira(e)
+            and (e.get("datePublished") or "") >= desde]
+
+
+def nome_da_publicacao(enc):
+    """"Retificação (Diário Oficial da União de 12/12/2011, p. 2, col. 1)", do nome que a fonte dá à publicação."""
+    nome = " ".join((enc.get("name") or "Publicação posterior").split())
+    especie = re.split(r"\s*[\[(]", nome, maxsplit=1)[0]
+    onde = VEICULO.search(nome)
+    return especie[:1] + especie[1:].lower() + (f" ({', '.join(filter(None, onde.groups()))})" if onde else "")
 
 
 _MESES_FECHO = "|".join(MESES)
@@ -368,24 +414,26 @@ def _e_so_republicacao(md):
 
 IMAGEM = re.compile(r"<img\b[^>]*>", re.I)
 VISUAL_PENDENTE = "_conteudo_visual_pendente.jsonl"
-_trava_visual = threading.Lock()
+ANEXO_PENDENTE = "_anexo_pendente.jsonl"
+_trava_pendentes = threading.Lock()
 
 
-def anotar_visual_pendente(registro):
-    """Anota em federal/_conteudo_visual_pendente.jsonl o decreto gravado sem as imagens da página (uma linha por
-    arquivo), de onde ele vai para o registro de pendências de integralidade."""
-    arquivo = os.path.join(RAIZ, VISUAL_PENDENTE)
-    with _trava_visual:
+def anotar_pendente(arquivo, md, registro):
+    """Anota em federal/`arquivo` o decreto gravado em `md` sem as imagens da página ou sem o anexo (uma linha por norma), de
+    onde scripts/registrar_lacunas_federais.py o leva para o registro de pendências de integralidade."""
+    destino = os.path.join(RAIZ, arquivo)
+    registro = {"path": os.path.relpath(md, os.path.dirname(RAIZ)).replace(os.sep, "/"), **registro}
+    with _trava_pendentes:
         linhas = []
-        if os.path.exists(arquivo):
-            with open(arquivo, encoding="utf-8") as f:
+        if os.path.exists(destino):
+            with open(destino, encoding="utf-8") as f:
                 linhas = [l for l in f.read().splitlines() if l.strip() and json.loads(l)["path"] != registro["path"]]
         linhas.append(json.dumps(registro, ensure_ascii=False, sort_keys=True))
-        with open(arquivo, "w", encoding="utf-8") as f:
+        with open(destino, "w", encoding="utf-8") as f:
             f.write("".join(l + "\n" for l in sorted(linhas)))
 
 
-def processar(d, *, revisao_identidade=False, refazer_republicacao=False, visual_pendente=False):
+def processar(d, *, revisao_identidade=False, refazer_republicacao=False, visual_pendente=False, anexo_pendente=False):
     """Exige epígrafe própria; modo de revisão só prepara material privado.
 
     O modo explícito não invalida datas/números completos divergentes e marca
@@ -406,6 +454,9 @@ def processar(d, *, revisao_identidade=False, refazer_republicacao=False, visual
         return "sem_texto", info["slug"], {"id": d["id"], "norma": d["norma"], "urn": urn}
 
     url = enc["contentUrl"].replace("/api/binario/", "/api/public/binario/")
+    if SO_UM_TRECHO.match(enc.get("name") or ""):
+        return "sem_texto", info["slug"], {"id": d["id"], "norma": d["norma"], "urn": urn, "url": url,
+                                           "motivo": f"A fonte só tem um trecho da norma: {nome_da_publicacao(enc)}"}
     st, html = http_get(url, "text/html")
     if st != 200 or not html:
         return "sem_texto", info["slug"], {"id": d["id"], "norma": d["norma"], "urn": urn, "url": url, "http": st}
@@ -414,7 +465,7 @@ def processar(d, *, revisao_identidade=False, refazer_republicacao=False, visual
     with gzip.open(info["fonte"], "wb") as f:
         f.write(html)
 
-    imagens = []
+    imagens, ausente = [], None
     # Algumas publicações vêm em PDF apesar do encoding anunciado como HTML pela API.
     if html.startswith(b"%PDF"):
         _, texto = extrair_texto(html, url)
@@ -441,7 +492,7 @@ def processar(d, *, revisao_identidade=False, refazer_republicacao=False, visual
             parsed = Visivel()
             parsed.feed(html_texto)
             ausente = anexo_proprio_ausente(corpo, parsed)
-            if parsed.visual or ausente:
+            if parsed.visual or (ausente and not anexo_pendente):
                 return "sem_texto", info["slug"], {"id": d["id"], "norma": d["norma"], "urn": urn,
                     "url": url, "motivo": "Conteúdo visual exige validação" if parsed.visual else "Anexo próprio ausente do HTML",
                     "elementos_visuais": parsed.visual, "evidencia_anexo": ausente}
@@ -461,7 +512,21 @@ def processar(d, *, revisao_identidade=False, refazer_republicacao=False, visual
     if divergencia and not data_na_epigrafe:
         return "sem_texto", info["slug"], {"id": d["id"], "norma": d["norma"], "urn": urn,
                                            "url": url, **divergencia}
+    posteriores = []
+    for n, e in enumerate(publicacoes_posteriores(meta, enc), 1):
+        endereco = e["contentUrl"].replace("/api/binario/", "/api/public/binario/")
+        st, trecho = http_get(endereco, "text/html")
+        if st != 200 or not trecho:
+            return "sem_texto", info["slug"], {"id": d["id"], "norma": d["norma"], "urn": urn, "url": endereco, "http": st,
+                                               "motivo": "Publicação posterior indisponível na fonte"}
+        with gzip.open(info["fonte"].replace(".html.gz", f".posterior-{n}.html.gz"), "wb") as f:
+            f.write(trecho)
+        texto = texto_pdf_para_md(extrair_texto(trecho, endereco)[1]) if trecho.startswith(b"%PDF") else convert(trecho.decode("utf-8"))
+        if texto.strip():
+            posteriores.append((nome_da_publicacao(e), texto.strip()))
     versao = {"Current": "compilada (texto vigente)", "Original": "original", "Intermediate": "republicação/retificação"}
+    if REPUBLICACAO.match(enc.get("name") or ""):
+        versao["Intermediate"] = "republicação integral"
     forca = como_lista(meta.get("legislationLegalForce"))
     revogada = False if forca == ["InForce"] else None
     with gzip.open(meta.captura["path"], "rb") as f:
@@ -486,10 +551,14 @@ def processar(d, *, revisao_identidade=False, refazer_republicacao=False, visual
         "---",
         "",
     ]
+    if posteriores:
+        cab.insert(-2, "publicacoes_posteriores: " + yaml_str("; ".join(nome for nome, _ in posteriores)))
     if epigrafe_pendente:
         cab.insert(-2, 'identidade_pendente_revisao: true')
     if data_na_epigrafe:  # a redação da fonte fica no corpo; o cabeçalho diz qual data ela traz
         cab.insert(-2, f"data_na_epigrafe_da_fonte: {yaml_str(data_na_epigrafe)}")
+    if ausente:
+        cab.insert(-2, "anexos_nao_transcritos: " + yaml_str("o anexo não está na página da fonte"))
     if imagens:
         n = len(imagens)
         cab.insert(-2, "imagens_nao_transcritas: " + yaml_str(
@@ -501,14 +570,18 @@ def processar(d, *, revisao_identidade=False, refazer_republicacao=False, visual
     titulo = d["normaNome"].strip()
     # o portal às vezes serve um documento vazio (só um espaço). Guarda os metadados e diz por quê.
     aviso = "" if corpo.strip() else AVISO_SEM_TEXTO
+    if posteriores:
+        corpo = "\n\n".join([corpo.strip()] + [f"## {nome}\n\n{texto}" for nome, texto in posteriores]) + "\n"
     with open(tmp, "w", encoding="utf-8") as f:
         f.write("\n".join(cab) + f"# {titulo}\n\n" + aviso + corpo)
     os.replace(tmp, info["md"])
-    if imagens:
+    registro = {"norma": d["norma"], "urn": urn, "url": url, "sha256_html": hashlib.sha256(html).hexdigest()}
+    if ausente:
+        anotar_pendente(ANEXO_PENDENTE, info["md"], {**registro, **{k: ausente[k] for k in ("estado", "motivo") if ausente.get(k)},
+                                                     **({"remissao": ausente["remissao"][:300]} if ausente.get("remissao") else {})})
+    elif imagens:
         tamanhos = [len(m.group(1)) * 3 // 4 for i in imagens for m in [re.search(r"base64,([^\"']*)", i)] if m]
-        anotar_visual_pendente({"path": os.path.relpath(info["md"], os.path.dirname(RAIZ)).replace(os.sep, "/"),
-                                "norma": d["norma"], "urn": urn, "url": url, "sha256_html": hashlib.sha256(html).hexdigest(),
-                                "imagens": len(imagens), "maior_imagem_bytes": max(tamanhos, default=None)})
+        anotar_pendente(VISUAL_PENDENTE, info["md"], {**registro, "imagens": len(imagens), "maior_imagem_bytes": max(tamanhos, default=None)})
     return "ok", info["slug"], None
 
 
@@ -576,6 +649,8 @@ def main():
     ap.add_argument("--amostra", default="", help="lista de normas do Senado (ex.: LEI-10406-2002-01-10,...)")
     ap.add_argument("--visual-pendente", action="store_true",
                     help="grava o decreto com imagem na página sem ela e o anota em federal/" + VISUAL_PENDENTE)
+    ap.add_argument("--anexo-pendente", action="store_true",
+                    help="grava também o decreto cuja página não traz o anexo e o anota em federal/" + ANEXO_PENDENTE)
     a = ap.parse_args()
     if not 0 < a.rps <= 4 or a.workers <= 0:
         ap.error("rps deve estar entre0 e4; workers deve ser positivo")
@@ -605,7 +680,7 @@ def main():
     inicio = time.time()
     with ThreadPoolExecutor(a.workers) as ex, open(falhas_path, "a", encoding="utf-8") as falhas:
         futs = {ex.submit(processar, d, refazer_republicacao=a.refazer_republicacao,
-                          visual_pendente=a.visual_pendente): d for d in itens}
+                          visual_pendente=a.visual_pendente, anexo_pendente=a.anexo_pendente): d for d in itens}
         for n, fut in enumerate(as_completed(futs), 1):
             d = futs[fut]
             try:
