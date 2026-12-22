@@ -6,7 +6,7 @@
  * raw.githubusercontent.com, no commit do catálogo, e renderizado com o markdown-it (vendor/).
  *
  * Rotas, no hash: #/ · #/p/<pasta>[?filtro=…&ordem=…] · #/d/<arquivo.md>[?art=N ou ?sec=<id>] ·
- * #/busca?q=…&em=<pasta>&ordem=…&pag=…
+ * #/busca?q=…&em=<pasta>&ordem=…&de=<ano>&ate=<ano>&vigor=1&tipo=<classe>&pag=…
  *
  * Fica só no navegador (localStorage, chaves "leis:…"): o tema escolhido, as normas e as buscas
  * recentes, as notas de alteração ocultas e o atalho de teclado desligado.
@@ -457,7 +457,7 @@
     })(arvore, '', null);
     folhas.sort(function (a, b) { return a.i - b.i; });
     inicios = folhas.map(function (f) { return f.i; });
-    folhas.forEach(function (f) { f.ano = anoDe(f); f.peso = pesoDaPasta(f); });
+    folhas.forEach(function (f) { f.ano = anoDe(f); f.peso = pesoDaPasta(f); f.classe = classeDaPasta(f); });
   }
 
   // a pasta (nó com normas próprias) que contém o id
@@ -3767,15 +3767,30 @@
 
   // ---------------------------------------------------------------- filtro da busca
 
-  // {de, ate, vigor} do endereço: o período, em anos (0 = sem limite), e se as normas sem vigor saem da lista
+  // Tipos de norma do filtro. O tipo é o da pasta: o nome dela logo abaixo da esfera, da UF ou do município.
+  var CLASSES = { constituicao: 'Constituições e emendas', leis: 'Leis, códigos e medidas provisórias', decretos: 'Decretos',
+    atos: 'Resoluções, portarias e outros atos', jurisprudencia: 'Jurisprudência', tratados: 'Tratados' };
+
+  function tipoNoCaminho(p) { return p[{ federal: 1, estaduais: 2, municipais: 3 }[p[0]]] || ''; }
+
+  function classeDaPasta(no) {
+    var p = no.caminho ? no.caminho.split('/') : [], tipo = tipoNoCaminho(p);
+    if (!p.length) return 'constituicao';  // a Constituição Federal, na raiz
+    if (p[0] === 'jurisprudencia' || p[0] === 'tratados') return p[0];
+    if (/^(?:constituic|emendas-|leis-constitucionais|lei-organica)/.test(tipo)) return 'constituicao';
+    if (/^(?:leis-|decretos-lei|medidas-provisorias|codigo|plano-diretor)/.test(tipo)) return 'leis';
+    return /^(?:decretos(?!-legislativos)|regulamentos)/.test(tipo) ? 'decretos' : 'atos';
+  }
+
+  // {de, ate, vigor, tipo} do endereço: o período, em anos (0 = sem limite), se as normas sem vigor saem da lista e a classe da norma
   function lerFiltro(params) {
     function ano(nome) { var v = params.get(nome) || ''; return /^[12]\d{3}$/.test(v) ? Number(v) : 0; }
-    var de = ano('de'), ate = ano('ate');
-    return de && ate && de > ate ? { de: ate, ate: de, vigor: params.get('vigor') === '1' } : { de: de, ate: ate, vigor: params.get('vigor') === '1' };
+    var de = ano('de'), ate = ano('ate'), tipo = params.get('tipo') || '', troca = de && ate && de > ate;
+    return { de: troca ? ate : de, ate: troca ? de : ate, vigor: params.get('vigor') === '1', tipo: tem(CLASSES, tipo) ? tipo : '' };
   }
 
   function textoDoFiltro(f) {
-    return f ? (f.de ? '&de=' + f.de : '') + (f.ate ? '&ate=' + f.ate : '') + (f.vigor ? '&vigor=1' : '') : '';
+    return f ? (f.de ? '&de=' + f.de : '') + (f.ate ? '&ate=' + f.ate : '') + (f.vigor ? '&vigor=1' : '') + (f.tipo ? '&tipo=' + f.tipo : '') : '';
   }
 
   // [valor, quantas vezes seguidas, valor, quantas...] do catálogo, para um valor por id
@@ -3786,9 +3801,13 @@
 
   // As normas de {ids, pontos} que passam no filtro. Num período, a norma sem data sai, e `semData` diz quantas saíram por isso.
   function filtrar(r, f, datas) {
-    var ids = new Int32Array(r.ids.length), pontos = new Uint8Array(r.ids.length), n = 0, semData = 0;
+    var ids = new Int32Array(r.ids.length), pontos = new Uint8Array(r.ids.length), n = 0, semData = 0, p = 0;
     for (var k = 0; k < r.ids.length; k++) {
       var id = r.ids[k], ano = datas.anos[id];
+      if (f.tipo) {
+        while (p + 1 < folhas.length && folhas[p + 1].i <= id) p++;  // ids crescentes: a pasta só avança
+        if (folhas[p].classe !== f.tipo) continue;
+      }
       if (f.vigor && datas.semVigor[id]) continue;
       if (f.de || f.ate) {
         if (!ano) { semData++; continue; }
@@ -3832,7 +3851,7 @@
     if (!p.length) return 15;  // a Constituição Federal, na raiz
     if (p[0] === 'jurisprudencia' || p[0] === 'tratados') return 2 * 4 + 3;
     if (!ESFERA[p[0]]) return 1 * 4 + 3;  // reguladores
-    var tipo = p[{ federal: 1, estaduais: 2, municipais: 3 }[p[0]]] || '';
+    var tipo = tipoNoCaminho(p);
     return (TIPO_ALTO.test(tipo) ? 3 : TIPO_MEDIO.test(tipo) ? 2 : 1) * 4 + ESFERA[p[0]];
   }
 
@@ -4015,7 +4034,7 @@
       acoes.length ? el('p', { class: 'acoes-vazio' }, acoes) : null);
   }
 
-  // Período e vigência. O botão ou o Enter aplicam o período; a caixa vale na hora.
+  // Período, tipo e vigência. O botão ou o Enter aplicam o período; o tipo e a caixa valem na hora.
   function formularioDoFiltro(consulta, escopo, ordem, filtro) {
     function ano(id, valor) {
       return el('input', { id: id, type: 'text', inputmode: 'numeric', pattern: '[12][0-9]{3}', maxlength: '4', placeholder: 'ano', title: 'Ano com quatro algarismos',
@@ -4024,14 +4043,18 @@
     var de = ano('filtro-de', filtro.de), ate = ano('filtro-ate', filtro.ate);
     var vigor = el('input', { id: 'filtro-vigor', type: 'checkbox', onchange: function () { aplicar('#filtro-vigor'); } });
     vigor.checked = filtro.vigor;
+    var tipo = el('select', { id: 'filtro-tipo', onchange: function () { aplicar('#filtro-tipo'); } }, el('option', { value: '' }, 'Todos os tipos'),
+      Object.keys(CLASSES).map(function (k) { return el('option', { value: k }, CLASSES[k]); }));
+    tipo.value = filtro.tipo;
     function aplicar(foco) {
-      var valores = { de: de.value.trim(), ate: ate.value.trim(), vigor: vigor.checked ? '1' : '' };
+      var valores = { de: de.value.trim(), ate: ate.value.trim(), vigor: vigor.checked ? '1' : '', tipo: tipo.value };
       var novo = linkBusca(consulta, escopo, ordem, 0, lerFiltro({ get: function (nome) { return valores[nome]; } }));
       if (novo === location.hash) return;
       proximoFoco = foco;  // a tela é refeita: o foco volta para cá
       location.hash = novo;
     }
-    return el('form', { class: 'filtro-busca', 'aria-label': 'Filtrar os resultados por período e vigência', onsubmit: function (ev) { ev.preventDefault(); aplicar('#filtro-aplicar'); } },
+    return el('form', { class: 'filtro-busca', 'aria-label': 'Filtrar os resultados por tipo, período e vigência', onsubmit: function (ev) { ev.preventDefault(); aplicar('#filtro-aplicar'); } },
+      el('div', { class: 'filtro-tipo' }, el('label', { for: 'filtro-tipo' }, 'Tipo'), tipo),
       el('div', { class: 'filtro-periodo', role: 'group', 'aria-label': 'Período' },
         el('label', { for: 'filtro-de' }, 'De'), de, el('label', { for: 'filtro-ate' }, 'até'), ate,
         el('button', { id: 'filtro-aplicar', class: 'botao', type: 'submit' }, 'Aplicar')),
