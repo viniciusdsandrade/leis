@@ -23,7 +23,7 @@ atualização deste repositório.
 
 ## O acervo
 
-Em 22/12/2026 eram **1.604.365 documentos**. As contagens por série, com meta, fonte e pasta,
+Em 22/12/2026 eram **1.606.060 documentos**. As contagens por série, com meta, fonte e pasta,
 são regeneradas a cada commit em **[PROGRESSO.md](PROGRESSO.md)**, a partir do escopo definido em
 [`scripts/plano.py`](scripts/plano.py).
 
@@ -31,8 +31,8 @@ são regeneradas a cada commit em **[PROGRESSO.md](PROGRESSO.md)**, a partir do 
 | --- | --- | ---: | ---: |
 | 1 | Legislação federal e leis estaduais | 532.378 | 92,2% |
 | 2 | Infralegal e jurisprudência | 899.410 | 38,3% |
-| 3 | Direito municipal | 172.577 | 1,5% |
-| | **Total** | **1.604.365** | |
+| 3 | Direito municipal | 174.272 | 1,6% |
+| | **Total** | **1.606.060** | |
 
 [COBERTURA.md](COBERTURA.md) traz os números por esfera e tipo, com as lacunas.
 [estatisticas.html](estatisticas.html) reúne gráficos sobre o acervo num arquivo único, que abre
@@ -58,7 +58,7 @@ coletadas e conferidas aqui, além de 34.020 normas de colaboradores, revisadas 
 | **CONFAZ** | 15.741 atos do portal do conselho (`www.confaz.fazenda.gov.br`): 6.628 convênios (1970 a 2026), 3.119 protocolos (1967 a 2026), 836 ajustes SINIEF (1971 a 2026), 3.871 despachos (1999 a 2026) e 1.287 atos COTEPE (1977 a 2026); 389 entram sem as imagens do corpo, como pendência de integralidade; limite: 493 retidos em `reguladores/confaz/_falhas.jsonl` | #150, #157, #158, #161, #164, #196, #198, #208, #209 |
 | **CONAMA** | 471 resoluções de 1984 a 2016, do portal do conselho (`conama.mma.gov.br`), coletadas com a exceção ao `robots.txt` registrada no coletor; somam 497 com as 26 anteriores | #128, #134, #137, #139, #140 |
 | **Paulínia, Valinhos e Vinhedo (SP)** | 10.019 atos dos diários oficiais dos três municípios: Paulínia, 4.260 (2.292 decretos, 1.304 leis ordinárias, 625 decretos legislativos, 38 leis complementares e a Lei Orgânica; 2011 a 2026); Valinhos, 4.685 (3.223 decretos, 1.313 leis ordinárias e 149 decretos legislativos; 2017 a 2026); Vinhedo, 1.074 (729 decretos legislativos, 204 decretos, 129 leis ordinárias e 12 leis complementares; 2021 a 2026) | #101, #104 a #106, #108, #113, #115 a #118, #121 |
-| **Belo Horizonte (MG)** | 30.276 normas do SIL da Câmara Municipal: 12.165 leis ordinárias (1948 a 2026) e 18.111 decretos (1967 a 2026), com o arquivo de origem de cada uma em `municipais/_fonte`; limite: os decretos de 1966 e anteriores ainda não entraram, e 11 leis e cerca de 340 decretos estão retidos (documento de outra norma, epígrafe sem data ou anexo que a fonte não entregou) | #290 a #307, #332 a #338, #357 a #369, #372, #377 |
+| **Belo Horizonte (MG)** | 31.971 normas do SIL da Câmara Municipal: 12.165 leis ordinárias (1948 a 2026) e 19.806 decretos (1947 a 2026), com o arquivo de origem de cada uma em `municipais/_fonte`; limite: 11 leis e 59 dos 19.865 decretos numerados estão retidos (documento de outra norma, epígrafe sem data, imagem ou ficha que a fonte não entregou) | #290 a #307, #332 a #338, #357 a #369, #372, #377, #380 |
 | **Natal (RN)** | 6.843 leis do SAPL da Câmara Municipal, de dezembro de 1961 a novembro de 2026, entre elas o plano diretor de 1984 e os códigos tributários de 1968, 1969 e 1989; 263 fichas do SAPL com o número, a data, a ementa ou o anexo trocado foram conferidas uma a uma, e o que mudou está dito em cada arquivo; em 445 leis de 1961 a 1989 a data é a do fecho do Prefeito, porque a ficha traz a da publicação; limite: 33 fichas retidas, com o motivo em [`scripts/dados/sapl-fichas-conferidas.json`](scripts/dados/sapl-fichas-conferidas.json), 82 sem texto na fonte, e as leis anteriores, as complementares e as promulgadas, que ainda não entraram | #378 |
 | **Bahia, Minas Gerais, Goiás e Mato Grosso** | 4.080 normas: 983 da Bahia (982 portarias de 2014 a 2026 e 1 instrução normativa), 2.851 de Minas Gerais pelos dados abertos da ALMG (1.357 decretos, 787 deliberações, 359 decretos não numerados, 188 resoluções, 150 portarias e 10 leis; 1947 a 2026), 159 de Goiás de 2026 e 87 de Mato Grosso (2017 a 2026) | #97, #98, #100, #103 |
 | **Atos federais recentes** | 32 normas federais e resoluções da Câmara (lote de outubro e novembro de 2026) e 331 atos recentes da Receita Federal (Sijut) | #96, #99 |

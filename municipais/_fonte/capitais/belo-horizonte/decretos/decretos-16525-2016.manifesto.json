@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "16525",
+  "data": "2016-12-27",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 16.525, de 27 de dezembro de 2016",
+  "slug": "decretos-16525-2016",
+  "arquivo_sil": "dec16525.doc",
+  "ementa_sil": "Dispõe sobre a transferência, a utilização e a prestação de contas de recursos financeiros destinados às Caixas Escolares da Rede Municipal de Educação.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/16525/2016",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f765940f49601594a580d1d00b4",
+  "sil_id_doc_da_norma": "2c907f765940f49601594a580d1d00b4",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/2016/decretos-16525-2016.md",
+  "sha256": "ec5133b77ce67bf9d0393f282413c6b28fa2b6c222f419ce1b3e1fdfa0cd9c9c",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-16525-2016.doc",
+  "sha256_fonte": "27cf728c45b55b36c863826d0d8fabe9fe4522dcf029900f6837ba8137aa28cf",
+  "sha256_corpo": "e3f486e48ecf5f347e91593c1756983fb6e727c5324d8bdad3fcbb7a1a3a179e",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-22T06:54:13.541745",
+  "anexos": [
+    {
+      "nome": "dec16525-anexo-atual.doc",
+      "sil_id_doc_da_norma": "2c907f765940f49601594a583a4c00b6",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f765940f49601594a583a4c00b6",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec16525-anexo-atual.doc",
+      "sha256_fonte": "b69bbe5ed9a26ea520f27810460af2fce7c276e5b9442910404a6fd4e09d1306",
+      "bytes": 762368
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}

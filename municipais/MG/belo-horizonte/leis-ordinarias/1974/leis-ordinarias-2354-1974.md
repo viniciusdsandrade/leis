@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei2354-atual.doc); promul
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/2354/1974"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7688b9664f0188d3ebd97700ed"
 sha256_fonte: "311d554ce046af0268ed9d77e6c1fc4568ca7b052e355521bbaa46519408ac49"
-sha256_texto: "ab5d9e237716509613dfc358004995cf235d344dfc9e8a562d14228e252f2757"
+sha256_texto: "cbd1b9cff5fed8e0e3d0549d440da6d6fb76a3beefa8b3397cb42679643efdbe"
 baixado_em: "2026-12-09"
 revogada: null
 ---
@@ -47,7 +47,7 @@ Parágrafo Único - Se o tempo de serviço prestado em cargo de nível especial 
 
 **Art. 8º** - Ficam criados 3 (três) cargos de Conservador Chefe do Museu e 1 (um) de Chefe do Teatro, nível 19 (dezenove), de provimento em comissão, de recrutamento amplo, e extintos 3 (três) cargos de Chefe de Setor, nível 18, todos vinculados ao Departamento de Cultura da Secretaria Municipal de Cultura, Informação, Turismo e Esportes (SMCITE).
 
-**Art. 9º** - Fica acrescida de 2 (dois) cargos, de provimento em caráter efetivo, a classe de Advogado, do Grupo Ocupacional de Consultoria e Procuradoria, constante do ANEXO I de Lei Municipal n 620, de 19 de junho de 1957.
+**Art. 9º** - Fica acrescida de 2 (dois) cargos, de provimento em caráter efetivo, a classe de Advogado, do Grupo Ocupacional de Consultoria e Procuradoria, constante do ANEXO I de Lei Municipal nº 620, de 19 de junho de 1957.
 
 **Art. 10** - VETADO.
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei3504.doc); promulgaçã
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/3504/1982"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f761de31c85011e2694968b0848"
 sha256_fonte: "74673167bd52ae515103a0c4360a7de2449616154a603d691bfa1ea5b99061a0"
-sha256_texto: "db2cc49a957950ec9d142d14c9898f39eecbb2cf4adf163b1465ce17ad378c5e"
+sha256_texto: "2d1d7e2e04baca1f46fe9e405c48be4761c09d8b33b665b9d26f723e0852bd87"
 baixado_em: "2026-12-08"
 revogada: null
 ---
@@ -77,7 +77,7 @@ I - oferecer em garantia da dívida a quota-parte do município na arrecadação
 
 II - a abrir créditos especiais ao orçamento, até o limite e para fins estabelecidos no artigo 1º desta Lei.
 
-**Art. 4º** - Fica o financiador, na condição de mandatário, autorizado a receber nas fontes pagadoras competentes, se, decorridos 5 (cinco) dias do vencimento da obrigação, o Município não a houver liquidado, os recursos vinculados na forma do art. 3, inciso I, desta Lei, podendo utilizá-los como pagamento do que lhe for devido, na forma do contrato.
+**Art. 4º** - Fica o financiador, na condição de mandatário, autorizado a receber nas fontes pagadoras competentes, se, decorridos 5 (cinco) dias do vencimento da obrigação, o Município não a houver liquidado, os recursos vinculados na forma do art. 3º, inciso I, desta Lei, podendo utilizá-los como pagamento do que lhe for devido, na forma do contrato.
 
 **Art. 5º** - Anualmente, a partir da proposta orçamentária de 1983, o orçamento consignará recursos próprios para amortização das prestações do principal e pagamento dos acessórios da dívida.
 
