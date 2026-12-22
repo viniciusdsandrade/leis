@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "160"
 data: "1987-09-19"
+ementa: "MODIFICA A UNIDADE TERRITORIAL SECCIONAL INTENSIVA 71 E CRIA AREA DE RECUPERACAO URBANA NA AREA ABRANGIDA ATUALMENTE PELA VILA CHACARA DO BANCO."
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 3423934239/198
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/23877"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20160.pdf"
 sha256_fonte: "ef39ff4610f264567b305efd9d79e9d8ed0e216f2b53c92e7d2a9caf73d4a973"
-sha256_texto: "7c5eaa0a52edcc2f5626bf24f37acd44dde40e0d4b932f125324b08b16ce3a20"
-baixado_em: "2026-12-07"
+sha256_texto: "920047c97eb405dc9d377d4963994d9a5c7ba4398d3b7bdc6c1a610a95b54d58"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 160, de 19 de setembro de 1987
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 LEI COMPLEMENTAR Nº 1<;"0
 

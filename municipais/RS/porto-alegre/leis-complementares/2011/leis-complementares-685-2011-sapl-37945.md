@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "685"
 data: "2011-12-28"
+ementa: "Altera os arts. 2º, inc. II, al. c, 3º, inc. II, al. b, a denominação do Capítulo V e os arts. 49, 50, 51, 52 e inclui Seção IV com art. 52-A nesse Capítulo, todos na Lei Complementar nº 7, de 7 de dezembro de 1973, e alterações posteriores, dispondo sobre a Taxa de Aprovação e Licença de Parcelamento do Solo, Edificações e"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,8 +12,8 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 2.074469.11.8 
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/37945"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2011/37945/lei_complementar_no_685.pdf"
 sha256_fonte: "fafd94f6645f76d4bbf9acdf6fb1d5aafdb9aa5fb57722c28935fc58798b0950"
-sha256_texto: "f0d615171229f6b2abbc540b7df0c90dbaa003df5a24999b3f5681a74f099031"
-baixado_em: "2026-12-07"
+sha256_texto: "cacf952903377188e94d21457d1b75f6246388f069bd6874f7fb38eab9285997"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 685, de 28 de dezembro de 2011
@@ -303,9 +304,7 @@ X – Aprovação de Estudo de Viabilidade Urbanística
 
 a) Aprovação de EVU, sem tramitação em comissões 500
 
-b) Aprovação de projeto urbanístico da Gerência de Regularização
-
-de Loteamentos – GRL 1.000
+b) Aprovação de projeto urbanístico da Gerência de Regularização de Loteamentos – GRL 1.000
 
 XI – Análise, aprovação e licenciamento de parcelamento do solo e edificação pela Comissão de Análise e Aprovação de Demanda Habitacional Prioritária – CAADHAP
 

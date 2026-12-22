@@ -11,11 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Norma_358_19951124_1.ht
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/28287"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20358.pdf"
 sha256_fonte: "461128e9fa2ffb02ba941bbf24a30e35221c9f63450553217a49ed54d407b2fc"
-sha256_texto: "01847f0b478c4073b6f3a0d54ca330a9907388a118f3d2e090866b0137ecdc0a"
-baixado_em: "2026-12-07"
+sha256_texto: "a89d8e01546930936b03a91e52421f7ddb3a2043ec6a54c6e499deebf02b7968"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 358, de 24 de novembro de 1995
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 ? C o )-%/rs /2c
 

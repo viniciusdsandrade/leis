@@ -47,6 +47,16 @@ class LetrasEspacadas(unittest.TestCase):
                            ("Art. 2º - Esta Lei entra", "Art. 2º -Esta Leientra\nA Lei que entra em vigor")):
             self.assertEqual(le.corrigir(linha, cru), linha)
 
+    def test_o_documento_fragmentado_sem_linha_espacada(self):
+        ruim = ("Cria a Secretaria Especial dos Direit os\natribuições que me confere a Lei Or gâ nica d o Município\n"
+                "Fica cr iada a Secretar ia E special do s D ireitos no âmbito d a administração cent ralizada\né o órgão c entra l d e formulação")
+        certo = ("Cria a Secretaria Especial dos Direitos\natribuições que me confere a Lei Orgânica do Município\n"
+                 "Fica criada a Secretaria Especial dos Direitos no âmbito da administração centralizada\né o órgão central de formulação")
+        self.assertTrue(le.fragmentado(ruim))
+        self.assertEqual(le.corrigir(ruim, certo), certo)
+        self.assertFalse(le.fragmentado(certo))
+        self.assertFalse(le.fragmentado("\n".join(f"{c}) multa de 10 kg ou 5 km por m, conforme a alínea {c} do art. 2º" for c in "bcdfghjk")))
+
     def test_a_segunda_linha_igual_e_procurada_adiante(self):
         linha = "A l ter a a L ei O r d in ár ia"
         self.assertEqual(le.corrigir(f"{linha}\n{linha}", "Altera a Lei Ordinária\nAltera a Lei Ordinária"), "Altera a Lei Ordinária\nAltera a Lei Ordinária")

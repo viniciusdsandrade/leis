@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "363"
 data: "1995-12-28"
+ementa: "CRIA O SERVICO DE ILUMINACAO PUBLICA (SIP) NO MUNICIPIO DE PORTO ALEGRE INSTITUI A TAXA DE ILUMINACAO PUBLICA E AUTORIZA O PODER EXECUTIVO MUNICIPAL A FIRMAR CONVENIO COM A CEEE PARA SUA COBRANCA"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,23 +12,25 @@ versao_texto: "texto integral anexado no SAPL municipal; Norma_363_19951228_1.ht
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/28339"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20363.pdf"
 sha256_fonte: "beae35a3372fca4a870d7c2faafb3b2cc31a62a992aa2299929d2bd61d956ccd"
-sha256_texto: "64084d9b4d120f1b42dc522e7323a05e46d5079fb3bb0b129aad4d56ca3e87eb"
-baixado_em: "2026-12-07"
+sha256_texto: "d3ededcde9dd1bc0472b7bac503a8f45af56f65cc98a5cdde1f44acf904f711b"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 363, de 28 de dezembro de 1995
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 PlvCE J~ frzoc-. ~~ 8«$/95
 
 Cria o Serviço de Iluminação Pública (SIP) do Município de Porto Alegre, insti tui a Taxa de Iluminação Pública e autoriza o Poder Executivo Municipal a firmar convênio com a Companhia Estadual de Energia Elétrica CEEE, para sua cobrança, e dá outras providências.
 
-o PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei Complementar:
+o PREFEITOMUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei Complementar:
 
-**Art. 1º** - Fica o Poder Executivo Municipal autorizado a criar o Serviço de Iluminação Pública - SIP, que consistirá na prestação dos serviços periódicos e especiais de ilu- minaçao pública pelo Município.
+**Art. 1º** - Fica o Poder Executivo Municipal autorizado a criar o Serviço de Iluminação Pública - SIP, que consistirá na prestação dos serviços periódicos e especiais de iluminaçao pública pelo Município.
 
 **Art. 2º** - Fica insti tuida a Taxa de Iluminação Pública, cujo fato gerador é o fornecimento da iluminação pública, bem como a prestação dos serviços de manutenção, conservação e implantação da rede de iluminação pública em logradouros públicos, no território do Município.
 
-**Art. 3** º - A base de cálculo da Taxa é o custo mensal do serviço de iluminação pública integrado pelos seguintes itens:
+**Art. 3 º** - A base de cálculo da Taxa é o custo mensal do serviço de iluminação pública integrado pelos seguintes itens:
 
 11 - custo de administração, manutenção e operação do serviço; 111 - despesas com salários e encargos dos funcionários dedicados ao serviço de manutenção, conserto, reposição e conservação de postes, fios, instalações e luminárias, afetado à iluminação;
 

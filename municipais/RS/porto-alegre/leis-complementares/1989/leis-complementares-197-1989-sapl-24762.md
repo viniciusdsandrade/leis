@@ -11,11 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 56731/1988 Nor
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/24762"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_197_19890321_1.html"
 sha256_fonte: "5f4689189247168fa3e7dc954a119991ba182ad839cef6d89365115e8ea31d77"
-sha256_texto: "372d0b207fec6b53bad9824aa5742e59680155185afebc32d7688cda0e717faf"
+sha256_texto: "3da31aaff4ac9f2a10c7d7202880b7b65ce38df2d4b5339e2c5a3da9c207252a"
 baixado_em: "2026-12-07"
 ---
 
 # Lei Complementar municipal nº 197, de 21 de março de 1989
+
+> O arquivo da fonte junta palavras e, em alguns pontos, perde a que ficava na quebra da linha. Os espaços foram repostos por programa; a palavra perdida, não. Confira na fonte.
 
 <table><tr><td><p></p></td><td>Prefeitura Municipal de Porto Alegre</td></tr></table>
 
@@ -33,7 +35,7 @@ DA INCIDÊNCIA
 
 **Art. 2º** - O Imposto sobre a transmissão "inter-vivos",como fato gerador:
 
-I - a transmissão "inter-vivos", a qualquer título, por ato oneroso, dasica, como definidos na lei civil;
+I - a transmissão "inter-vivos", a qualquer título, por ato oneroso, da sica, como definidos na lei civil;
 
 II - a transmissão "inter-vivos", a qualquer título, por ato oneroso, de direitos reais sobre imóveis, exceto os de garantia;
 
@@ -79,7 +81,7 @@ I - o solo com sua superfície, os seus acessórios e adjacências naturais, com
 
 II - tudo quanto o homem incorporar permanentemente ao solo, como as construções e a semente lançada à terra, de modo que não se possa retirar sem destruição, modificação, fratura ou dano.
 
-**Art. 5º** - O Imposto é devido quando os bens imóveis transmitidos, ou sobre os quais versarem os direitos, se situarem no território deste Município, ainda que a mutação patrimonial decorra de ato ou contrato celebrado ou de sucessãoaberta fora do respectivo território.
+**Art. 5º** - O Imposto é devido quando os bens imóveis transmitidos, ou sobre os quais versarem os direitos, se situarem no território deste Município, ainda que a mutação patrimonial decorra de ato ou contrato celebrado ou de sucessão aberta fora do respectivo território.
 
 DA IMUNIDADE, DA NÃO-INCIDÊNCIA E DA ISENÇÃO
 
@@ -87,7 +89,7 @@ DA IMUNIDADE
 
 **Art. 6º** - São imunes ao Imposto:
 
-I - a União, os Estados, o Distrito Federal e os Municípios, inclusive suas autarquias e as fundações instituídas e mantidas pelo Poder Público,no que se refere aos imóveis vinculados às suas finalidades essenciais oudelas decorrentes;
+I - a União, os Estados, o Distrito Federal e os Municípios, inclusive suas autarquias e as fundações instituídas e mantidas pelo Poder Público,no que se refere aos imóveis vinculados às suas finalidades essenciais ou delas decorrentes;
 
 II - templos de qualquer culto;
 
@@ -95,13 +97,13 @@ III - os partidos políticos, inclusive suas fundações, as entidades sindicais
 
 IV - a transmissão de bens ou direitos incorporados ao patrimônio de pessoas jurídicas em realização de capital e a transmissão de bens ou direitos decorrentes de fusão, incorporação, cisão ou extinção de pessoa jurídica salvo se, nesses casos, a atividade preponderante do adquirente for a compra e venda desses bens ou direitos, locação de bens imóveis ou arrendamento mercantil.
 
-**§ 1º** - A imunidade prevista no inciso I não se aplica aos imóveis relacionados com exploração de atividades econômicas regidas pelas normas aplicáveis a empreendimentos privados, ou em que haja contraprestação ou pagamento de preços ou tarifas pelousuário, nem exonera o promitente comprador de obrigação de pagar o imposto relativo ao bem imóvel.
+**§ 1º** - A imunidade prevista no inciso I não se aplica aos imóveis relacionados com exploração de atividades econômicas regidas pelas normas aplicáveis a empreendimentos privados, ou em que haja contraprestação ou pagamento de preços ou tarifas pelo usuário, nem exonera o promitente comprador de obrigação de pagar o imposto relativo ao bem imóvel.
 
 **§ 2º** - A imunidade prevista nos incisos II e III, compreende somente osncionadas.
 
 **§ 3º** - Considera-se caracterizada a atividade preponderante referida no
 
-a) se mais de 50% da receita operacional da pessoa jurídica adquirentedos bens ou direitos decorrentes das transações mencionadas no inciso IV,e
+a) se mais de 50% da receita operacional da pessoa jurídica adquirente dos bens ou direitos decorrentes das transações mencionadas no inciso IV,e
 
 b) se a preponderância ocorrer:
 
@@ -165,7 +167,7 @@ DO RECONHECIMENTO, DA IMUNIDADE, DA NÃO-INCIDÊNCIA E DA ISENÇÃO
 
 **Art. 9º** - As exonerações tributárias por imunidades, não-incidência e isenção ficam condicionadas ao seu reconhecimento pelo Secretário Municipal da Fazenda.
 
-**Art. 10** - O reconhecimento da exoneração tributária não gera direito adquirido, tornando-se devido ao imposto respectivo corrigido monetariamente desde a data da transmissão, se apurado que o beneficiado prestouprova falsa ou, quando for ocaso, deixou de utilizar o imóvel para os fins que lhe asseguraram o benefício.
+**Art. 10** - O reconhecimento da exoneração tributária não gera direito adquirido, tornando-se devido ao imposto respectivo corrigido monetariamente desde a data da transmissão, se apurado que o beneficiado prestou prova falsa ou, quando for ocaso, deixou de utilizar o imóvel para os fins que lhe asseguraram o benefício.
 
 DA BASE DE CÁLCULO
 
@@ -177,13 +179,13 @@ DA BASE DE CÁLCULO
 
 **§ 3º** - A estimativa fiscal prevalecerá pelo prazo de 60 (sessenta) dias, contado na data que tiver sido realizado, findo o qual, sem o pagamento do imposto, deverá ser feita nova estimativa fiscal.
 
-**§ 4º** - Serão reestimados os imóveis ou os direitos reais a eles relativos, na extinção de usufruto, na dissolução da sociedade conjugal e na cessão de direitos hereditários no curso do iventário, sempre que o pagamento do imposto não tiver sidoefetivado dentro do prazo de 180 (cento e oitenta) dias, contados na datada estimativa fiscal.
+**§ 4º** - Serão reestimados os imóveis ou os direitos reais a eles relativos, na extinção de usufruto, na dissolução da sociedade conjugal e na cessão de direitos hereditários no curso do iventário, sempre que o pagamento do imposto não tiver sido efetivado dentro do prazo de 180 (cento e oitenta) dias, contados na datada estimativa fiscal.
 
 **§ 5º** - O disposto nos parágrafos 3º e 4º deste artigo terá aplicação após a constituição do crédito tributário.
 
 **Art. 12** - São, também, bases de cálculo do imposto:
 
-I - quando houver transmissão "inter-vivos" por ato oneroso, o valor dos imóveis ou dos direitos reais a eles relativos, incluidos no quinhão hereditário ou no legado, sem quaisquer deduções, no momento da estimativa fiscal, ainda que judicial, nastransmissões por sucessão legítima ou testamentária;
+I - quando houver transmissão "inter-vivos" por ato oneroso, o valor dos imóveis ou dos direitos reais a eles relativos, inclui dos no quinhão hereditário ou no legado, sem quaisquer deduções, no momento da estimativa fiscal, ainda que judicial, nas transmissões por sucessão legítima ou testamentária;
 
 II - o valor venal do imóvel aforado, na transmissão do domínio útil;
 
@@ -203,7 +205,7 @@ III - certidão de regularidade da situação da obra fornecida pelo Instituto d
 
 **Art. 14** - Não serão deduzidas da base de cálculo do imposto os valores de quaisquer dívidas que onerem o bem ou o direito transmitido, nem
 
-**Art. 15** - Nas transmissões realizadas com financiamento no Sistema Financeiro de Habitação, para fins de cálculo do imposto os agentes financeiros deverão informar na guia do imposto, no campo destinado às observações, o valor efetivamentefinanciado, e, quando essas transmissões tiverem sido celebradas por instrumento particular, sem que tenha havido o pagamento do imposto, a data do contrato.
+**Art. 15** - Nas transmissões realizadas com financiamento no Sistema Financeiro de Habitação, para fins de cálculo do imposto os agentes financeiros deverão informar na guia do imposto, no campo destinado às observações, o valor efetivamente financiado, e, quando essas transmissões tiverem sido celebradas por instrumento particular, sem que tenha havido o pagamento do imposto, a data do contrato.
 
 DA ALÍQUOTA
 
@@ -237,9 +239,9 @@ DO PAGAMENTO DO IMPOSTO
 
 **Art. 18 -** No pagamento do imposto não será admitido parcelamento, devendo o mesmo se efetuar nos prazos previstos no artigo 21,u na Tesouraria da Secretaria Municipal da Fazenda, mediante apresentação da guia do imposto, observadosº do artigo 11.
 
-**Art. 19** - A Secretaria Municipal da Fazenda instituirá os modelos da guia a que se refere o artigo anterior e expedirá as instruções relativas à sua impressão pelos estabelecimentos gráficos, ao seu preenchimentodestinação das suas vias.
+**Art. 19** - A Secretaria Municipal da Fazenda instituirá os modelos da guia a que se refere o artigo anterior e expedirá as instruções relativas à sua impressão pelos estabelecimentos gráficos, ao seu preenchimento destinação das suas vias.
 
-**Art. 20** - A guia processada em estabelecimento bancário será quitada mediante aposição de carimbo identificador da agência e autenticaçãomecânica que informe a data, a importância paga, o número da operação e oda caixa recebedora.
+**Art. 20** - A guia processada em estabelecimento bancário será quitada mediante aposição de carimbo identificador da agência e autenticação mecânica que informe a data, a importância paga, o número da operação e oda caixa recebedora.
 
 DO PRAZO DO PAGAMENTO
 
@@ -253,7 +255,7 @@ III - na arrematação, no prazo de 60 (sessenta) dias, contados da datada assin
 
 IV - na adjudicação, no prazo de 60 (sessenta) dias, contados da data da assinatura do auto ou, havendo licitação, do trânsito em julgado da sentença de adjudicação e antes da expedição da respectiva carta;
 
-V - na adjudicação compulsória, no prazo de 60 (sessenta) dias, contadosua transcrição no ofício competente;
+V - na adjudicação compulsória, no prazo de 60 (sessenta) dias, contado sua transcrição no ofício competente;
 
 VI - na extinção do usufruto, no prazo de 120 (cento e vinte) dias, contado do fato ou ato jurídico determinante da extinção e:
 
@@ -283,7 +285,7 @@ XII - nas transmissões de bens imóveis ou de direitos reais a eles relativos n
 
 **Art. 22** - Fica facultado o pagamento antecipado do imposto correspondente à extinção do usufruto, quando da alienação do imóvel com reserva daquele direito na pessoa do alienante, ou com a sua concomitante instituição em favor de terceiro.
 
-**Parágrafo único** - O pagamento antecipado nos moldes deste artigo elidea exigibilidade do imposto quando da ocorrência do fato gerador da respectiva obrigação tributária.
+**Parágrafo único** - O pagamento antecipado nos moldes deste artigo elide a exigibilidade do imposto quando da ocorrência do fato gerador da respectiva obrigação tributária.
 
 **Art. 23** - Fica prorrogado para o primeiro dia útil subseqüente oe expediente normal da rede bancária autorizada e da Prefeitura Municipal.
 
@@ -297,7 +299,7 @@ II - quando for declarado, por decisão judicial passada em julgado, a nulidade 
 
 III - quando for considerado indevido por decisão administrativa final ou por decisão judicial transitada em julgado.
 
-**Art. 25** - A restituição será feita a quem prove ter pago o valora restituição protocolada na Secretaria Municipal da Fazenda.
+**Art. 25** - A restituição será feita a quem prove ter pago o valor a restituição protocolada na Secretaria Municipal da Fazenda.
 
 DAS OBRIGAÇÕES DE TERCEIROS
 
@@ -305,7 +307,7 @@ DAS OBRIGAÇÕES DE TERCEIROS
 
 **§ 1º** - Tratando-se de transmissão de domínio útil, exigir-se-á, também,aso.
 
-**§ 2º** - Os Tabeliães ou Escrivães farão constar, nos atos e termos que lavrarem, a estimativa fiscal, o valor do imposto, a data de seu pagamentoe o número atribuído à guia pela Secretaria Municipal da Fazenda ou, se for o caso, a identificação do documento comprobatório da exoneração tributária.
+**§ 2º** - Os Tabeliães ou Escrivães farão constar, nos atos e termos que lavrarem, a estimativa fiscal, o valor do imposto, a data de seu pagamento e o número atribuído à guia pela Secretaria Municipal da Fazenda ou, se for o caso, a identificação do documento comprobatório da exoneração tributária.
 
 **Art. 27** - Mediante intimação escrita são obrigados a prestar à Fiscalização da Receita Municipal todas as informações de que disponham com
 
@@ -327,17 +329,17 @@ DA ESTIMATIVA FISCAL E DA FISCALIZAÇÃO DO IMPOSTO
 
 **Art. 28** - A estimativa fiscal de bens imóveis e a fiscalização do imposto competente, privativamente, aos Agentes Fiscais da Receita Municipal.
 
-**Parágrafo único** - Estão sujeitos à fiscalização os contribuintes e as pessoas físicas ou jurídicas que interferirem em atos ou negócios jurídicosdicial ou extrajudicial,pratiquem ou perante as quais devam praticar atos que tenham relação com o
+**Parágrafo único** - Estão sujeitos à fiscalização os contribuintes e as pessoas físicas ou jurídicas que interferir em em atos ou negócios jurídicosdicial ou extrajudicial,pratiquem ou perante as quais devam praticar atos que tenham relação com o
 
 DA RECLAMAÇÃO E DO RECURSO
 
 **Art. 29** - Discordando da estimativa fiscal, o contribuinte poderá encaminhar, por escrito, reclamação fundamentada à Fiscalização da Receita Municipal que procederá uma reestimativa fiscal.
 
-**Art. 30** - Ao discordar da reestimativa fiscal, é facultado ao contribuinte encaminhar, mediante requerimento, recurso à Secretaria Municipal da Fazenda, juntando, às suas expensas, laudo de avaliação elaborado por profissionalhabilitado.
+**Art. 30** - Ao discordar da reestimativa fiscal, é facultado ao contribuinte encaminhar, mediante requerimento, recurso à Secretaria Municipal da Fazenda, juntando, às suas expensas, laudo de avaliação elaborado por profissional habilitado.
 
 **§ 1º** - A Fiscalização da Receita Municipal emitirá parecer fundamentado
 
-**§ 2º** - O requerimento e o laudo de avaliação apresentados pelo contribuinte, juntamente com o parecer fundamentado referido no parágrafo anterior, serão encaminhadas ao Secretário da Fazenda Municipal para julgamento, que para tanto poderádeterminara realização de diligência fixando o prazo para apresentação de laudo de avaliação.
+**§ 2º** - O requerimento e o laudo de avaliação apresentados pelo contribuinte, juntamente com o parecer fundamentado referido no parágrafo anterior, serão encaminhadas ao Secretário da Fazenda Municipal para julgamento, que para tanto poderá determinar a realização de diligência fixando o prazo para apresentação de laudo de avaliação.
 
 **Art. 31** - Ao recurso, nas transmissões formalizadas procedimento
 

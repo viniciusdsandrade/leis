@@ -4,18 +4,21 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "340"
 data: "1995-01-12"
+ementa: "INSTITUI O SISTEMA MUNICIPAL DO DESPORTO - CRIA CONSELHO MUNICIPAL DO DESPORTO - FUNDO MUNICIPAL DE DESENVOLVIMENTO DESPORTIVO - DIA DO DESPORTO MUNICIPAL"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
-versao_texto: "texto integral anexado no SAPL municipal;  Processo 4635246352/1994 "
+versao_texto: "texto integral anexado no SAPL municipal; Processo 4635246352/1994"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/27973"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20340.pdf"
 sha256_fonte: "8dcc00db90d99ae6223ed3a34eb07e94fe4062513f1f37e581deeb7dcd1031b4"
-sha256_texto: "49ed5e3e8f19b59b69b09fe4f5f81a8c14f02f7afc276fe3ee168ebaa79474ba"
-baixado_em: "2026-12-07"
+sha256_texto: "d89507c8a5cf2273c68555c3d4b30e4fad35858021e602acf032b31552e6b093"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 340, de 12 de janeiro de 1995
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 f/rOc
 
@@ -25,7 +28,7 @@ Institui o Sistema Municipal do Desporto e dá outras providências.
 
 o PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei Complementar:
 
-**Art. 1** º - O desporto municipal abrange práticas formais e não formais e obedece às normas gerais desta Lei Complementar, inspirado nos fundamentos constitucionais do estado democrático de direito. § lº - A prática desportiva formal é regulada por normas e regras nacionais e pelas regras internacionais aceitas em cada modalidade.
+**Art. 1 º** - O desporto municipal abrange práticas formais e não formais e obedece às normas gerais desta Lei Complementar, inspirado nos fundamentos constitucionais do estado democrático de direito. § lº - A prática desportiva formal é regulada por normas e regras nacionais e pelas regras internacionais aceitas em cada modalidade.
 
 **§ 2º** - A prática desportiva não formal é caracterizada pela liberdade lúdica de seus praticantes e abrange as atividades de recreação e lazer, desde que desenvolvida de forma predominantemente fisica.
 
@@ -63,19 +66,19 @@ I - o Conselho Municipal do Desporto; 11 - a Secretaria Municipal de Esportes, R
 
 111 - as pessoas físicas e jurídicas de direi to privado, com ou sem fins lucrativos, estabelecidas no Município, que desenvolvem ou explorem serviços ligados à prática de qualquer atividade física e que se enquadrem nas definições capituladas no art. 3º desta Lei Complementar.
 
-**§ 1** º - O Sistema Municipal de Desporto tem por objetivo garantir a prática desportiva regular e melhorar-lhe o padrão de qualidade, através do aprimoramento das práticas desportivas educacionais, de participação e de rendimento.
+**§ 1 º** - O Sistema Municipal de Desporto tem por objetivo garantir a prática desportiva regular e melhorar-lhe o padrão de qualidade, através do aprimoramento das práticas desportivas educacionais, de participação e de rendimento.
 
 **§ 2º** - Poderão ser incluídas no Sistema Municipal do Desporto as pessoas jurídicas que desenvolvam práticas não- -formais, promovam a cultura e as ciências do desporto e formem ou aprimorem especialistas.
 
-**Art. 5** º À Secretaria Municipal de Esportes, Recreação e Lazer, através de seu órgão competente, cumpre elaborar o Plano Municipal do Desporto, observadas as diretrizes da Consti tuição Federal, da Lei Orgânica do Município e desta
+**Art. 5 º** À Secretaria Municipal de Esportes, Recreação e Lazer, através de seu órgão competente, cumpre elaborar o Plano Municipal do Desporto, observadas as diretrizes da Consti tuição Federal, da Lei Orgânica do Município e desta
 
 Lei Complementar.
 
 **Art. 6º** - Caberá à Secretaria Municipal de Espor :te, Recreação e Lazer ;:riar Comissão especificamente incumbi ,de representar o Municipio nos eventos desportivos intra e i Itermunicipais e cerimoniais afins. L
 
-**Art. 7** º -As entidades descri tas no inciso 111 do art. 4º, ficam sujeitas a registros, supervisão e orientações normativas definidas nesta Lei Complementar.
+**Art. 7 º** -As entidades descri tas no inciso 111 do art. 4º, ficam sujeitas a registros, supervisão e orientações normativas definidas nesta Lei Complementar.
 
-**Art. 8** º - O Conse lho Munic ipal do Desporto é o órgão colegiado de caráter consultivo, normativo, deliberativo e fiscalizador, representativo da comunidade desportiva do Municipio de Porto Alegre, cabendo-lhe: , I fazer cumprir e preservar os principios e preceitos desta Lei Complementar; 11 oferecer subsidios técnicos à elaboração do Plano Municipal do Desporto; 111 dirimir os conflitos de superposiçao de
+**Art. 8 º** - O Conse lho Munic ipal do Desporto é o órgão colegiado de caráter consultivo, normativo, deliberativo e fiscalizador, representativo da comunidade desportiva do Municipio de Porto Alegre, cabendo-lhe: , I fazer cumprir e preservar os principios e preceitos desta Lei Complementar; 11 oferecer subsidios técnicos à elaboração do Plano Municipal do Desporto; 111 dirimir os conflitos de superposiçao de
 
 IV - emitir pareceres e recomendações sobre questões esportivas municipais;
 
@@ -145,7 +148,7 @@ ria Municipal de Esporte, Recreação e Lazer;
 
 VI - possuir viabilidade e autonomia financeira.
 
-I prioridade pública; I I referente 11 beneficios à utilidade pública; Vig On~/ I I
+I prioridade pública; I I referente 11 beneficios à utilidade pública; VigOn~/ I I
 
 L "'~\_I
 

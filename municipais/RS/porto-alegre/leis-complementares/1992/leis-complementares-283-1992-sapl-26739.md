@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "283"
 data: "1992-10-23"
+ementa: "DISPOE SOBRE O INCENTIVO FISCAL PARA REALIZACAO DE PROJETOS CULTURAIS NO AMBITO DO MUNICIPIO DE PORTO ALEGRE"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 17600/1992 Nor
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/26739"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20283.pdf"
 sha256_fonte: "c866f2731a0ee71e4d8fea05d2f183821ab3c66a3b0bfe477b71dcad218970fe"
-sha256_texto: "72dd07a76239b1cd43ceb75128c32386a7537f59d1f2bb02dfc6fe6465097f14"
-baixado_em: "2026-12-07"
+sha256_texto: "1bfb3cb9612f82f88df8d125e6c77b15ef6c68a44990fbf68d28f089b03fb9c7"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 283, de 23 de outubro de 1992
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 CÂMARA MUNICIPAL DE PORTO ALEGRE PROC. Nº 0130/91 ,.~ AV. LOUREIRO DA SILVA, 266 - FONE \*28·6056 '~ ' . RIO GRANDE DO SUL PLCL Nº 14/91
 
@@ -41,7 +44,7 @@ para sua utilização, a contar da sua expedição com o respectivo valor corrig
 
 **Art. 2º.** O beneficio fiscal estabelecido no "caput" do artigo 12 não poderá ser inferior a 3% (três por cento) nem exceder o teto de 5% (cin co por cento) da receita proveniente do ISSQN e do IPTU.
 
-§ lº. Atingido o limite de 5% (cinco por cento) da receita do ISSQN e do IPTU, os projetos deverão aguardar o próximo exercicio financeiro.
+§ lº. Atingido o limite de 5% (cinco por cento) da receitado ISSQN e do IPTU, os projetos deverão aguardar o próximo exercicio financeiro.
 
 **§ 2º.** Para o exercicio de 1992, fica estipulado a quantia equivalente a 3% (três por cento) da receita proveniente do ISSQN e do IPTU.
 

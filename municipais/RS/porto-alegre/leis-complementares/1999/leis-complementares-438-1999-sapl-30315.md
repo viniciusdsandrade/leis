@@ -11,11 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 111201099/1905
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/30315"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_438_19991230_1.html"
 sha256_fonte: "bb9f3ea10b33ff85d179de0255ce55222fa008e78bc6e7d2613db9b2960895dd"
-sha256_texto: "001fa55477843c3f95a03cb8f04086b8009312420e15767b6666d6e1d28a8991"
+sha256_texto: "fe0f42bb9108607a7d149a72220e9e80a1b8e0f81aadd9d8a176ce3925f7b219"
 baixado_em: "2026-12-07"
 ---
 
 # Lei Complementar municipal nº 438, de 30 de dezembro de 1999
+
+> O arquivo da fonte junta palavras e, em alguns pontos, perde a que ficava na quebra da linha. Os espaços foram repostos por programa; a palavra perdida, não. Confira na fonte.
 
 <table><tr><td><p></p></td><td>Prefeitura Municipal de Porto Alegre</td></tr></table>
 
@@ -27,11 +29,11 @@ baixado_em: "2026-12-07"
 
 Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei Complementar:
 
-**Art. 1º** - Fica estabelecido que a variação do Impostosobre a Propriedade Predial e Territorial Urbana (IPTU), para o exercício de 2000,exceder o limite da inflação, tendo como base o IPTU lançado de acordo com legislação vigente para o exercício de 1999, sendo, para os exercícios seguintes,limitado à inflação, igualmente tendo como base o IPTU lançado de acordo com a legislação vigente.
+**Art. 1º** - Fica estabelecido que a variação do Imposto sobre a Propriedade Predial e Territorial Urbana (IPTU), para o exercício de 2000,exceder o limite da inflação, tendo como base o IPTU lançado de acordo com legislação vigente para o exercício de 1999, sendo, para os exercícios seguintes,limitado à inflação, igualmente tendo como base o IPTU lançado de acordo com a legislação vigente.
 
 **Art. 2º** - Fica instituída alíquota fixa adicional do IPTU,exclusivamente para os proprietários de imóveis residenciais e não-residenciais, nos seguintes percentuais, aplicados sobre o valor venal dos imóveis:
 
-I - imóveis prediais utilizados exclusivamente para residências: 0,05%(cincocentésimos por cento);
+I - imóveis prediais utilizados exclusivamente para residências: 0,05%(cinco centésimos por cento);
 
 II - imóveis prediais não-residenciais 0,10 (dez centésimos por cento).
 
@@ -41,7 +43,7 @@ II - imóveis prediais não-residenciais 0,10 (dez centésimos por cento).
 
 ...
 
-**§5º** - A No caso do Imposto sobre a Propriedade Predial e Territorial Urbana e da Taxade Coleta de Lixo, a multa será de 2% (dois por cento) sobre o valor monetariamenteatualizado do tributo se:
+**§5º** - A No caso do Imposto sobre a Propriedade Predial e Territorial Urbana e da Taxa de Coleta de Lixo, a multa será de 2% (dois por cento) sobre o valor monetariamente atualizado do tributo se:
 
 I - o pagamento do débito vencido ocorrer até o dia 8 do mês seguinte ao do vencimento;
 

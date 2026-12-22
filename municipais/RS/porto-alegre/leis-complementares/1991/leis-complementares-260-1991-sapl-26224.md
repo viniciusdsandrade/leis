@@ -11,11 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 3698036980/199
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/26224"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20260.pdf"
 sha256_fonte: "2062a6fecd0658a456c4fa07d4d52ddd94103c879e5e0aef42ab20d1e2153b1c"
-sha256_texto: "8abfaac5e983d2f5bddfbb351c530b32e02a5de393fe349e5e9ec15941972b0d"
+sha256_texto: "cb82ca2a29b8a5c59fcd23491be2c57aa1af0ccfc5de518340e5ea6dae394ab6"
 baixado_em: "2026-12-07"
 ---
 
 # Lei Complementar municipal nº 260, de 11 de dezembro de 1991
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 ~ 25ffi19t p ,,~
 

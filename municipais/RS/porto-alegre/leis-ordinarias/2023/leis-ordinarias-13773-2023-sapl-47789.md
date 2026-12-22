@@ -1,0 +1,84 @@
+---
+titulo: "Lei municipal nº 13.773, de 18 de dezembro de 2023"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei municipal"
+numero: "13773"
+data: "2023-12-18"
+ementa: "Cria o Programa de Banco de Materiais de Construção no Município de Porto Alegre."
+municipio: "Porto Alegre"
+uf: "RS"
+codigo_ibge: "4314902"
+versao_texto: "texto integral anexado no SAPL municipal; PLL 318-21 23.0.000144580-4"
+fonte: "https://legislacao.portoalegre.rs.gov.br/norma/47789"
+fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2023/47789/13.773_-_r0775-21_-_pll_318-21_-_cria_o_programa_de_banco_de_materiais_de_construcao_-_23.0.000144580-4.docx"
+sha256_fonte: "064de8c79852c57c6c6077b686a88c01c91e90eda33aaad474e98cfb000deb6a"
+sha256_texto: "b18639b754f8cd5472f5e985dc53a267e0b5b4421f882b1f9bf89ff08839e3c4"
+baixado_em: "2026-12-22"
+---
+
+# Lei municipal nº 13.773, de 18 de dezembro de 2023
+
+**LEI Nº 13.773, DE 18 DE DEZEMBRO DE 2023.**
+
+**Cria o Programa de Banco de Materiais de Construção no Município de Porto Alegre.**
+
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
+
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+
+**Art. 1º** Fica criado o Programa de Banco de Materiais de Construção no Município de Porto Alegre.
+
+**Parágrafo único.** O Programa criado por esta Lei tem o objetivo de transformar as sobras de materiais da construção civil em benefício social, por meio do armazenamento e da redistribuição de:
+
+I – sobras de matérias-primas da construção civil;
+
+II – resíduos sólidos que possam ser utilizados em obras; e
+
+III – materiais doados por empresas, entidades não governamentais e comunidade.
+
+**Art. 2º** O repasse dos materiais que integram o Banco de Materiais de Construção será realizado preferencialmente à população em situação de vulnerabilidade social inscritas no Cadastro Único (CadÚnico), a fim de garantir condições dignas de moradia, nas seguintes situações:
+
+I – construção, reforma ou recuperação de moradia própria, a fim de melhorar o nível de habitabilidade;
+
+II – recuperação de moradia em virtude de emergência ou calamidade; e
+
+III – famílias em situação de regularização fundiária junto ao Executivo Municipal.
+
+**§ 1º** Para os efeitos do disposto neste artigo, consideram-se emergência ou calamidade os incêndios, os desabamentos, os alagamentos, os deslizamentos, os vendavais, a queda de granizo e outros fenômenos que causem danos a habitações.
+
+**§ 2º** Para a concessão do repasse, deverá ser preenchido cadastro socioeconômico e emitido laudo social, com parecer da autoridade competente.
+
+**§ 3º** Fica vedado o repasse de materiais para famílias residentes em área de preservação ambiental, famílias que estejam ocupando de maneira irregular imóvel de propriedade de pessoa ou entidade privada ou imóvel de área pública do Município e para famílias que estejam em imóvel com processo judicial de reintegração de posse.
+
+**§ 4º** Terão preferência as moradias das famílias que se encontrem na situação descrita no inc. II deste artigo.
+
+**Art. 3º** Os beneficiados por esta Lei terão o prazo de 30 (trinta) dias corridos para apresentarem a prestação de contas do material adquirido, sob pena de apreensão e recolhimento dos bens.
+
+**Parágrafo único.** Decorrido o prazo estabelecido no *caput* deste artigo, os donatários serão notificados para que apresentem justificativa à autoridade competente no prazo de 15 (quinze) dias, sob pena de apreensão e recolhimento dos materiais.
+
+**Art. 4º** O Banco de Materiais de Construção reserva-se o direito de selecionar os materiais a ele destinados, abstendo-se de receber entulhos ou materiais não passíveis de utilização.
+
+**Art. 5º** Fica o Executivo Municipal autorizado, desde que se responsabilize pela fiscalização e pelo controle, a celebrar convênios com órgãos e entidades que aderirem ao Programa criado por esta Lei, inclusive para o gerenciamento das ações do Banco, condicionados à prestação de contas das partes conveniadas.
+
+**Art. 6º** Para o acondicionamento dos materiais, o Executivo Municipal poderá utilizar espaços públicos como terrenos ou prédios e poderá firmar convênio com particulares para o uso de espaços de sua titularidade.
+
+**Art. 7º** O Executivo Municipal realizará campanhas publicitárias educativas a fim de:
+
+I – incentivar a participação da população na doação dos materiais descritos no art. 1º desta Lei; e
+
+II – divulgar o Programa criado por esta Lei para que famílias interessadas possam se cadastrar e receber as doações.
+
+**Art. 8º** Esta Lei entra em vigor em 90 (noventa) dias, contados da data de sua publicação.
+
+PREFEITURA MUNICIPAL DE PORTO ALEGRE, 18 de dezembro de 2023.
+
+Sebastião Melo,
+
+Prefeito de Porto Alegre.
+
+Registre-se e publique-se.
+
+Nelson Nemo Franchini Marisco,
+
+Procurador-Geral do Município, em exercício.
+

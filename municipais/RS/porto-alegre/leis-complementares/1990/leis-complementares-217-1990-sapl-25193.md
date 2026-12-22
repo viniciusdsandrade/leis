@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "217"
 data: "1990-01-12"
+ementa: "ACRESCENTA DISPOSITIVO AO ARTIGO 180 DA L.C 133/85 SOBRE INCORPORACAO DA GRATIFICACAO INSALUBRIDADE PERICULOSIDADE AOS PROVENTOS."
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 4841848418/198
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/25193"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20217.pdf"
 sha256_fonte: "504292328fa1e0af7f6bbf39769a2a83daad043b37cea30b8309960b8efc978d"
-sha256_texto: "592e6bcb74047bdffb51f2ea3d09e4248c06030a22be4771c7ee9105f4d37eb9"
-baixado_em: "2026-12-07"
+sha256_texto: "682e951d2e7ae993549c1be7a5146abbaaac0a457ae3dd86a1f58a010d36508d"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 217, de 12 de janeiro de 1990
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 - ------ ~ -~I l2
 

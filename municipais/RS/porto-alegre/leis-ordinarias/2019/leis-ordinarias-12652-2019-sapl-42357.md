@@ -1,0 +1,46 @@
+---
+titulo: "Lei municipal nº 12.652, de 13 de dezembro de 2019"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei municipal"
+numero: "12652"
+data: "2019-12-13"
+ementa: "Autoriza o Executivo Municipal a indenizar os servidores públicos municipais ativos e inativos, vinculados a estatutos próprios, pensionistas e agentes políticos do Município de Porto Alegre em caso de não pagamento da obrigação pecuniária relativa à gratificação natalina de 2019 (13º salário) até a data estabelecida no § 4º do art. 98 da Lei Complementar nº 133, de 31 de dezembro de 1985, que estabelece o Estatuto dos Funcionários Públicos do Município de Porto Alegre, e alterações posteriores."
+municipio: "Porto Alegre"
+uf: "RS"
+codigo_ibge: "4314902"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 17.0.000103819-2/ http://dopaonlineupload.procempa.com.br/dopaonlineupload/3139_ce_275889_1.pdf\""
+fonte: "https://legislacao.portoalegre.rs.gov.br/norma/42357"
+fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2019/42357/3139_ce_275889_1.pdf"
+sha256_fonte: "6690f163f966fad945cfc032a095701ad4a73a9fb42e35c5c04df403725f27ca"
+sha256_texto: "6f90b5b4658558832bb9070f5efe8f51e1e321dd42a1cfcfa918a2387b39292e"
+baixado_em: "2026-12-22"
+---
+
+# Lei municipal nº 12.652, de 13 de dezembro de 2019
+
+LEI Nº 12.652, DE 13 DE DEZEMBRO DE 2019.
+
+Autoriza o Executivo Municipal a indenizar os servidores públicos municipais ativos e inativos, vinculados a estatutos próprios, pensionistas e agentes políticos do Município de Porto Alegre em caso de não pagamento da obrigação pecuniária relativa à gratificação natalina de 2019 (13º salário) até a data estabelecida no § 4º do art. 98 da Lei Complementar nº 133, de 31 de dezembro de 1985, que estabelece o Estatuto dos Funcionários Públicos do Município de Porto Alegre, e alterações posteriores.
+
+O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+
+**Art. 1º** Fica o Executivo Municipal autorizado a indenizar os servidores públicos municipais ativos e inativos, vinculados a estatutos próprios, pensionistas e agentes políticos do Município de Porto Alegre em caso de não pagamento da obrigação pecuniária relativa à gratificação natalina (13º salário) de 2019 até a data estabelecida na Lei Complementar nº 133, de 31 de dezembro de 1985, e alterações posteriores.
+
+**Parágrafo único.** A indenização estabelecida no caput deste artigo dar-se-á em relação à gratificação natalina (13º salário) do exercício de 2019, à qual serão acrescidos juros e eventuais despesas equivalentes aos custos inerentes a possíveis contratos bancários, até a taxa de 2,1927% (dois inteiros e um mil, novecentos e vinte e sete décimos de milésimo por cento) ao mês, pro-rata-die.
+
+**Art. 2º** Observado o disposto no art. 1º desta Lei, o Executivo Municipal realizará o pagamento do valor referente à gratificação natalina de 2019, acrescido da correção monetária pelo Índice Nacional de Preços ao Consumidor Amplo (IPCA) e de juros legais de 1% (um por cento) ao mês, pro-rata-die, aos servidores públicos municipais ativos e inativos, vinculados a estatutos próprios, pensionistas e agentes políticos do Município de Porto Alegre que optarem por não contratar a operação de antecipação da gratificação natalina.
+
+**Parágrafo único.** O pagamento referido no caput deste artigo dar-se-á em parcela única, até 31 de março de 2020, sendo facultado ao Executivo Municipal a antecipação do pagamento.
+
+**Art. 3º** As despesas decorrentes desta Lei serão correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.
+
+**Art. 4º** Esta Lei entra em vigor na data de sua publicação.
+
+PREFEITURA MUNICIPAL DE PORTO ALEGRE, 13 de dezembro de 2019.
+
+Nelson Marchezan Júnior, Prefeito de Porto Alegre.
+
+Registre-se e publique-se.
+
+Simone Somensi, Procuradora-Geral do Município, em exercício.
+

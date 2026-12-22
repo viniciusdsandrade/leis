@@ -11,7 +11,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from comum import AVISO_OCR_COLUNAS, decodificar, documento_para_md, normalizar_chave, ocr_disponivel, sem_html, yaml_str
+from comum import AVISO_OCR_COLUNAS, camada_de_ocr, decodificar, documento_para_md, normalizar_chave, ocr_disponivel, sem_html, yaml_str
 from leiaute_ocr import artigo_ausente
 import riscos_pdf
 import transcricao_da_camara
@@ -140,6 +140,33 @@ def corpo_de_fonte(bruto, url, content_type="", colunas=False, carimbo_1doc=Fals
         html = html_sem_imagens(decodificar(bruto, content_type))
         return documento_para_md(html.encode("utf-8"), url, "text/html; charset=utf-8")
     return documento_para_md(bruto, url, content_type, colunas=colunas, carimbo_1doc=carimbo_1doc, timbre=timbre, leiaute=leiaute)
+
+
+# a figura do brasão no HTML do SIREL (Porto Alegre) e no PDF impresso dele: '<table><tr>; font-size: 10pt ... alt="brasao.gif (2807 bytes)" ...' e
+# "brasao.g Prefeitura Municipal de Porto (2807 Alegre bytes)"
+BRASAO_DO_SIREL = re.compile(r"\A((?:> [^\n]*\n\n)*)(?:<table><tr>[^<]*brasao\.gif[^<]*</tr></table>|"
+                             r"(?=[^\n]*brasao)(?:(?:brasao\.g(?:if?)?|if|\(?2807|bytes\)?|Prefeitura|Municipal|de|Porto|Alegre)[ \n]+)+)\s*")
+
+
+def uma_copia_do_html(bruto):
+    """(HTML, nota) com uma cópia só do documento: o HTML do SIREL guardado no SAPL de Porto Alegre traz o mesmo <html> três ou mais
+    vezes, iguais byte a byte. Se as cópias não são iguais, o arquivo fica como está."""
+    if bruto[:4] == b"%PDF" or not re.match(rb"(?i)\s*(?:<!doctype[^>]*>\s*)?<html\b", bruto[:400]):
+        return bruto, None
+    partes = [p for p in re.split(rb"(?i)(?=<html\b)", bruto) if re.match(rb"(?i)<html\b", p)]
+    # em 25 leis a última cópia só troca o servidor do link do anexo, do de desenvolvimento para o oficial: vale ela, e a sobra do fim
+    # do arquivo, cortado no tamanho das outras, não conta
+    semelhantes = [re.sub(rb"//legislacaosirel[\w.-]*", b"//", p).strip() for p in partes]
+    tamanho = min(map(len, semelhantes), default=0)
+    if len(partes) < 2 or len({p[:tamanho] for p in semelhantes}) != 1 or max(map(len, semelhantes)) - tamanho > 20 or (
+            tamanho < 1000 and len(set(semelhantes)) != 1):
+        return bruto, None
+    vezes = {2: "duas", 3: "três", 4: "quatro", 5: "cinco"}.get(len(partes), str(len(partes)))
+    return partes[-1], f"o arquivo oficial traz o mesmo documento {vezes} vezes, iguais, e este arquivo traz uma"
+
+
+def sem_brasao_do_sirel(corpo):
+    return BRASAO_DO_SIREL.sub(r"\1", corpo)
 
 
 def categoria_norma(tipo, norma=None):
@@ -746,6 +773,8 @@ def legibilidade(corpo, lexico):
     return sum(1 for w in palavras if w in lexico) / len(palavras)
 
 
+# o texto que o aplicativo do escâner pôs por baixo da imagem também é OCR, e passa pela mesma trava
+AVISO_CAMADA_DE_OCR = AVISO_OCR_INICIO + ": é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.\n\n"
 LEGIBILIDADE_MINIMA = 0.85
 # no texto lido duas vezes (HOSTS_LEIAUTE), quem mede a leitura é o acordo dos dois leitores (leitura_dupla.acordo): a lei que dá
 # nome a trinta ruas, com aves e flores que o léxico não tem, fica em 0,6
@@ -908,6 +937,8 @@ def executar(fontes, rps, modo="organicas", max_documentos=0, ano_filtro=None, s
                             b_texto, nota_recorte, recorte = b, None, None
                             if host in HOSTS_TRANSCRICAO_E_DIARIO and b[:4] == b"%PDF":
                                 b_texto, nota_recorte, recorte = transcricao_da_camara.recortar(b)
+                            else:
+                                b_texto, nota_recorte = uma_copia_do_html(b)
                             if host in HOSTS_LEIAUTE and lexico is None:
                                 lexico = lexico_do_municipio(pasta_municipio, cache)
                             corpo, motivo = corpo_de_fonte(b_texto, url, colunas=livro_de_leis, carimbo_1doc=host in HOSTS_CARIMBO_1DOC,
@@ -915,6 +946,7 @@ def executar(fontes, rps, modo="organicas", max_documentos=0, ano_filtro=None, s
                                                            leiaute=(*HOSTS_LEIAUTE[host], lexico, conferida.get("artigos_que_a_lei_nao_tem", ())) if host in HOSTS_LEIAUTE else None)
                             if motivo:
                                 raise RuntimeError(motivo)
+                            corpo = sem_brasao_do_sirel(corpo)
                             notas_texto = [nota_recorte] if nota_recorte else []
                             situacao = ""
                             if recorte:
@@ -951,6 +983,8 @@ def executar(fontes, rps, modo="organicas", max_documentos=0, ano_filtro=None, s
                                     raise RuntimeError("epígrafe da norma no meio de uma frase: página do Diário Oficial em duas colunas entrelaçadas; revisar")
                                 if "1948" in tipo["descricao"] and not abre_com_a_propria_epigrafe(corpo, tipo["descricao"], n["numero"]):
                                     raise RuntimeError("página do livro de leis não abre com a epígrafe da própria norma; recortar o ato antes de publicar")
+                            if not corpo.startswith(AVISO_OCR_INICIO) and camada_de_ocr(b_texto):
+                                corpo = AVISO_CAMADA_DE_OCR + corpo
                             if corpo.startswith(AVISO_OCR_INICIO):
                                 if lexico is None:
                                     lexico = lexico_do_municipio(pasta_municipio, cache)

@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "128"
 data: "1985-11-27"
+ementa: "DISPOE SOBRE INSTALACOES HIDRAULICAS DE PROTECAO CONTRA INCENDIO EM EDIFICACOES.REVOGA ART.152 A 185 DA L.C.32/77"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 7560175601/198
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/23237"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20128.pdf"
 sha256_fonte: "1895b1c2d45c881b2e01fad222364e5e9449a1a01bba575b605d545ef1a359d1"
-sha256_texto: "e830ec8989e59f42de8ecba0c0204f1fb5df986ac2fedf5ab723eeea9e7e9c86"
-baixado_em: "2026-12-07"
+sha256_texto: "730c1c8aded4c51b8f4e0e781818eb5973abdbd2b8096875115195c7e0ce4ed1"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 128, de 27 de novembro de 1985
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 0076 ·"l../,
 
@@ -27,9 +30,9 @@ Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei Complem
 
 **Art. 1º** - Esta Lei Complementar fixa asco ições ml nimas para as instalações hidráulicas prediais de proteç contra incêndio.
 
-**Art. 2** º - As instalações hidráulicas de p oteção con tra incêndio poderão ser sob comando ou automáticas. -
+**Art. 2 º** - As instalações hidráulicas de p oteção con tra incêndio poderão ser sob comando ou automáticas. -
 
-**§ 1** º - Instalação sob comando é aquel9,/em que o afl~ xo da água ao ponto de aplicação faz-se mediante manobra manual de dispositivos adequados.
+**§ 1 º** - Instalação sob comando é aquel9,/em que o afl~ xo da água ao ponto de aplicação faz-se mediante manobra manual de dispositivos adequados.
 
 **§ 2º** - Instalação automática é aquela em que o aflu xo da água ao ponto de aplicação faz-se independentemente de qualquer intervenção, uma vez atingidas certas condições ~mbientais preestabelecidas.
 
@@ -39,7 +42,7 @@ I - a altura das edificações será medida da soleira de entrada ao piso do úl
 
 **Art. 4º** - As edificações deverão ser dotadas de ins talação sob comando quando:
 
-I - com altura superior a 12m; 11 - não residenciais com altura até 12m e área to- ulda superior a 750m2 ; 111 - destinadas a postos de serviço ou garagens com
+I - com altura superior a 12m; 11 - não residenciais com altura até 12m e área toulda superior a 750m2 ; 111 - destinadas a postos de serviço ou garagens com
 
 0077
 
@@ -61,7 +64,7 @@ abastecimento, a depósitos de GLP acima de 520Kg e a depósitos de líquidos in
 
 **§ 3º** - Na hipótese dos §§ 1º e 2º deste artigo, com reservatório inferior, a moto-bomba do sistema geral de abastecimento poderá ser, suplementarmente, acoplada ao sistema próprio de moto-bomba da reserva de incêndio.
 
-**Art. 8º** - A capacidade de armazenamento de água para :incêndJ.-o verá ser tal que possa alimentar duas tomadas de incên- pio dur te 30 minutos com as vazões indicadas no artigo 14. I
+**Art. 8º** - A capacidade de armazenamento de água para :incêndJ.-o verá ser tal que possa alimentar duas tomadas de incênpio dur te 30 minutos com as vazões indicadas no artigo 14. I
 
 ..... J
 
@@ -81,7 +84,7 @@ b) na fachada ou em outro local, desde que desimpedido e devidamente sinalizado 
 
 **§ 2º** - O registro a que se refere este artigo sera de 63mm de diâmetro, dotado de junta de união "Storz", com tampão cuja boca ficará situada à profundidade máxima de 0,15m. ,
 
-**§ 3º** - Quando um imóvel for atingido por recuo via- rio, a caixa do registro de passeio deverá ser implantada em função do alinhamento projetado, em local visivel e desimpedido.
+**§ 3º** - Quando um imóvel for atingido por recuo viario, a caixa do registro de passeio deverá ser implantada em função do alinhamento projetado, em local visivel e desimpedido.
 
 **Art. 11** - As caixas de incêndio abrigarão as tomadas de incêndio e as mangueiras com os respectivos esguichos e ju~ tas de união, e terão as seguintes dimensões minimas:
 
@@ -203,7 +206,7 @@ f) registros de recalque, para uso do Corpo de Bombeiros, localizado externament
 
 **Art. 29** - Os prédios ou dependências de prédios, on de o emprego da água seja contra-indicado, serão objeto de projetõ especial de proteção, utilizando sistema e agente extintor adequado, ouvida, previamente, a Comissão Consultiva para Proteção contra Incêndio - CCPI.
 
-**Art. 30** - Esta Lei Complementar não restringirá a novas tecnologias ou soluções alternativas que mante- de segurança adotado, cabendo à Comissão Consul tiva p~
+**Art. 30** - Esta Lei Complementar não restringirá a novas tecnologias ou soluções alternativas que mantede segurança adotado, cabendo à Comissão Consul tiva p~
 
 . .J
 

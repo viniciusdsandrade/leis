@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "359"
 data: "1995-11-29"
+ementa: "REGULA A PRESTACAO DE GARANTIAS PARA APLICACAO DO DISPOSTO NO ART. 200 PARAGRAFO 3 DA LC 43 DE 21-7-79COM A REDACAO DADA PELA LC 316 DE 24-01-94 (PLANO DIRETOR)"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Norma_359_19951129_1.ht
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/28289"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20359.pdf"
 sha256_fonte: "fce7ec49f0396165b76995eb47b0499d2ed5930d62ba74350f9d8f1763595f4f"
-sha256_texto: "5cf0546ea1f0e87d270b4bb536ecaf4ac88fe90ff2af4bd618785f2590a59bd1"
-baixado_em: "2026-12-07"
+sha256_texto: "eb6b83ef605c4cad952d43191b6ce908ddf00dd48096e214c2782076d7704eee"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 359, de 29 de novembro de 1995
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 Regula a prestação de garantias para aplicação do disposto no art. 200, § 3º, da Lei Complementar nº 43, de 21 de julho de 1979, com a redação dada pela Lei Complementar nº 316, de 24 de janeiro de 1994, e dá outras providências.
 
@@ -25,7 +28,7 @@ o PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovo
 
 **Art. 2º** - Para aplicação do § 3º do art. 200 da Lei Complementar nº 43, de 21 de julho de 1979, será obrigatório o oferecimento de garantia hipotecária ou de fiança bancária no valor equivalente à fração de área de destinação pública.
 
-**Art. 3** º Os imóveis objeto de desmembramento que, em face de aplicação do § 3º do art. 200 da Lei Complementar nº 43, de 21 de julho de 1979, não sofrer.em alteração da matricula de origem, deverão, após a aprovação do Estudo de Viabilidade Urbanistica, ter requerida aval~ação da parcela do imóvel relativa à área de destinação pública para, após concordância expressa do prop'rietário, encaminhar o expediente único ao setor jur{dico dompetente com vi~tas ~ formalização da garantia.
+**Art. 3 º** Os imóveis objeto de desmembramento que, em face de aplicação do § 3º do art. 200 da Lei Complementar nº 43, de 21 de julho de 1979, não sofrer.em alteração da matricula de origem, deverão, após a aprovação do Estudo de Viabilidade Urbanistica, ter requerida aval~ação da parcela do imóvel relativa à área de destinação pública para, após concordância expressa do prop'rietário, encaminhar o expediente único ao setor jur{dico dompetente com vi~tas ~ formalização da garantia.
 
 L .J
 

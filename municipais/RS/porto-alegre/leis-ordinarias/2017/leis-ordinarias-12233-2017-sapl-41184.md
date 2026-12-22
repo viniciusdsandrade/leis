@@ -1,0 +1,64 @@
+---
+titulo: "Lei municipal nº 12.233, de 28 de março de 2017"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei municipal"
+numero: "12233"
+data: "2017-03-28"
+ementa: "Obriga os promotores de competições esportivas a conceder desconto de 50% (cinqüenta por cento) sobre o valor da inscrição a atletas idosos e a para-atletas."
+municipio: "Porto Alegre"
+uf: "RS"
+codigo_ibge: "4314902"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 0629/16/ Norma_12233_20170328_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_12233_20170328_1.html)"
+fonte: "https://legislacao.portoalegre.rs.gov.br/norma/41184"
+fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Lei%2012233.pdf"
+sha256_fonte: "afcb902c9dea00475d160f1639338aebc49fd24dd4ac22b57d71826d5b128c0b"
+sha256_texto: "6f386e08884727cc8bf062f00a63bf8f19fa78613f6b2fca7d2b530f0d4d23e8"
+baixado_em: "2026-12-22"
+---
+
+# Lei municipal nº 12.233, de 28 de março de 2017
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
+Câmara Municipal PROC. N" 0629/16 PLL N° 054/16 de Porto Alegre
+
+L E I N° 12.233, DE 28 DE MARÇO DE 2017.
+
+Obriga os promotores de competições esportivas a conceder desconto de 50% (cinqüenta por cento) sobre o valor da inscrição a atletas idosos e a para-atletas.
+
+0 P R E S I D E N T E DA CÂMARA MUNICIPAL DE PORTO A L E G R E o o Faço saber, no uso das atribuições que me obrigam os §§ 3 e 7 do art. 77 da Lei Orgânica do Município de Porto Alegre, que a Câmara Municipal aprovou e eu promulgo a Lei n° 12.233. de 28 de março de 2017. como segue:
+
+**Art. 1°** Ficam os promotores de competições esportivas obrigados a conceder desconto de 50% (cinqüenta por cento) sobre o valor da inscrição a atletas idosos e a paraatletas.
+
+**Parágrafo único.** Para o fim do disposto no caput deste artigo, consideram-se:
+
+1 - atleta idoso a pessoa com idade igual ou superior a 60 (sessenta) anos. comprovada mediante a apresentação de documento com foto; e
+
+II - para-atleta a pessoa com deficiência verificável que impacte o seu desempenho atlético, comprovada mediante a apresentação de documento que possua fé pública, sendo dispensável no caso de deficiência evidente.
+
+o
+
+**Art. 2** Por ocasião da divulgação e da promoção de competições esportivas, seus promotores deverão informar o direito assegurado por esta Lei.
+
+**Art. 3°** O descumprimento ao disposto nesta Lei sujeitará os promotores de competições esportivas às seguintes sanções:
+
+I - multa de 3.000 (três mil) Unidades Financeiras Municipais (UFMs). aplicada na primeira incidência; e
+
+II - multa de 6.000 (seis mil) UFMs. aplicada na reincidência.
+
+**Parágrafo único.** Os valores arrecadados com a aplicação das sanções serão depositados no Fundo Municipal de Desenvolvimento Desportivo.
+
+Câmara Municipal PROC. N° 0629/16 dcPorto PLL N° 054/16 Alegre o
+
+**Art. 4** Esta Lei entra em vigor na data de sua publicação.
+
+CÂMARA MUNICIPAL DE PORTO A L E G R E , 28 DE MARÇO DE 2017.
+
+Ver. Cassio TSrogiíaoy Presidente.
+
+Registre-se e publique-se:
+
+Ver. Mauro Pinheiro, o I Secretário.
+
+JPCP/
+

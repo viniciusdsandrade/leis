@@ -11,11 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 1054437059/200
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/34064"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_533_20051228_1.html"
 sha256_fonte: "5fa82ebac2722416778df76969de8e3dfe2b6607258674cf971e04178c39dc95"
-sha256_texto: "0bc99223a611da6e4a8f5d68f483955c0ecd4108c99ee29aef4ff9f0def86a5d"
+sha256_texto: "34c703eafe58d499fdfcd245d3bb0634305cc9a032e3d536c8a233e556b69f6e"
 baixado_em: "2026-12-07"
 ---
 
 # Lei Complementar municipal nº 533, de 28 de dezembro de 2005
+
+> O arquivo da fonte junta palavras e, em alguns pontos, perde a que ficava na quebra da linha. Os espaços foram repostos por programa; a palavra perdida, não. Confira na fonte.
 
 <table><tr><td><p></p></td><td>Prefeitura Municipal de Porto Alegre</td></tr></table>
 
@@ -33,11 +35,11 @@ Faço saber, no uso das atribuições que me obriga o parágrafo 7º, do art. 77
 
 **Art. 2º** Fica alterada a redação do art. 184 da Lei Complementar nº 284, de 1992, que passa a vigorar com a seguinte redação:
 
-“Art. 184. Os reservatórios, pré-fabricados ou não, serão de concretoarmado, admitindo-se o emprego de outro material, desde que atendam às especificações da Legislação da Associação Brasileira de Normas Técnicas – ABNT.” (NR)
+“Art. 184. Os reservatórios, pré-fabricados ou não, serão de concreto armado, admitindo-se o emprego de outro material, desde que atendam às especificações da Legislação da Associação Brasileira de Normas Técnicas – ABNT.” (NR)
 
 **Art. 3º** No caso de demolição de construções que contenham o amianto ou seus compostos, o dirigente técnico será responsável pelozinhança e correta disposição final do material.
 
-**Art. 4º** Nas construções e reformas de edificações queconstituam ou venham a constituir bem municipal, não poderão ser utilizados o amianto ou qualquer dos seus compostos, ressalvadas as licitações e os
+**Art. 4º** Nas construções e reformas de edificações que constituam ou venham a constituir bem municipal, não poderão ser utilizados o amianto ou qualquer dos seus compostos, ressalvadas as licitações e os
 
 **Art. 5º** As empresas que não utilizarem materiais à base de amianto nas construções deverão inserir inscrição nas placas indicativas das obras públicas, nas quais conste que o mineral ou qualquer dos seus compostos não estão sendo utilizados por serem prejudiciais à saúde e ao meio ambiente.
 

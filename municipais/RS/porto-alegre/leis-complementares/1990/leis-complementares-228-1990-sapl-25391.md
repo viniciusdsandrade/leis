@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "228"
 data: "1990-06-27"
+ementa: "ALTERA O PARAGRAFO 6. DO ART.69 DA LEI COMPLEMENTAR 07/73(DISCIPLINA OS TRIBUTOS DO MUNICIPIO), COM A REDACAO DADA PELO INCISO XXXI DO ART. 1. DA LEI COMPLEMENTAR N.209/89(IMPOSTOS E TAXAS) QUE FICAM DISPENSA DOS DOS JUROS DE MORA OS CONTRIBUINTES DOS IMPOSTOS"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 47784778/1990 
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/25391"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20228.pdf"
 sha256_fonte: "3e1b1c8b678e13295a14bf8a0dd4fe67b2c55ae6d408ce1e9f622eb0114407ff"
-sha256_texto: "5cfd3ce7b01e0bb6f107cf179ed79f137a8dd1ba4aed56db0c2cbd0ba6b97003"
-baixado_em: "2026-12-07"
+sha256_texto: "6555848183da932bce1816be4fad84b58a8d666e9952f6f38b57efbbcbde8b63"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 228, de 27 de junho de 1990
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 í::J"poc: c~C/0t?/7~" p~ cc CIY-/;C:-
 

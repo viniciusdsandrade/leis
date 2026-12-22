@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "377"
 data: "1996-05-27"
+ementa: "ALTERA O INCISO I DO ART. 38 DA L.C. 234, DE 10-10-90."
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 1868118681/199
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/28507"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20377.pdf"
 sha256_fonte: "dee8b94ecef87ab18330cf0ba1157c711ca7e13ce741fd257072a9708caf037e"
-sha256_texto: "d46179691af5856673e439c4a2025d453da88c2d070f48fa0844ebfe201b0eb4"
-baixado_em: "2026-12-07"
+sha256_texto: "f8bf261580f48939e15b8065565a0f763f36ed8c384a258976a4eb6d2c796677"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 377, de 27 de maio de 1996
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 Altera o inciso I do artigo 38 da Lei Complementar nO234, de 10 de outubro de 1990.
 

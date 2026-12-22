@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "147"
 data: "1986-12-16"
+ementa: "ALTERA ART.38,40,98,99,118,174,178 E 180 DA LC.133/85 QUE TRATAM DO SERVICO EXTRAORDINARIO,GRATIFICACAO NATALINA,GRATIFICACAO POR ATIVIDADE TRIBUTARIA,APOSENTADORIA,ATIVIDADES INSALUBRES OU PERIGOSAS"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 5335253352/198
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/23576"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20147.pdf"
 sha256_fonte: "db8175fb635a7b51247989c24aeb5a63120ac424bfb64b11a85c10eab607d2f1"
-sha256_texto: "f22e287bbd82e90fc239fa3c1a0c18c6a3a4ea409f6dc650afdc97be8fbdba92"
-baixado_em: "2026-12-07"
+sha256_texto: "31f182c0386469113f91a8bf8c82e44ae55432a47e505d73d67887344e55d5c0"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 147, de 16 de dezembro de 1986
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 Altera dispositivos da Lei Complementar nº 133, de 31 de dezembro de 1985 e dá outras providências.
 
@@ -23,7 +26,7 @@ Faço saber que a C~mara Municipal aprovou e eu san ciono a seguinte Lei:
 
 **Art. 1º** - Ficam alterados na Lei Complementar nº 133, de 31 de dezembro de 1985, os dispositivos abaixo discrimina dos, que passam a vigorar com a seguinte redação: 1) Art. 38 - altera parágrafo único "Parágrafo lmico - Considerar-se-á ainda extraordi nário o trabalho realizado em horas ou dias em que não houver expediente, quando não compensado por folga, facultada a opção do servidor no limite do art. 40." 2) Art. 40 - inclui parágrafo unico "Parágrafo único - O limite de que trata este art.:!:. go não se aplica na hip6tese de necessidade de prestação de serv.:!:. ço, caracterizada pela excepcional idade e emergência, para atividade de natureza essencial, observado o procedimento previsto no artigo 118."
 
-"§ 2º - O valor da gratificação de que trata este artigo será acrescido de até cem por cento (100%), na proporção do tempo de percepção durante o exercicio, da gratificação por Regime Especial de Trabalho, serviço extraordinário, atividade tributária, aulas excedentes, parcela autônoma e incentivo à produtiv.:!:. dade." .------.... ,,§ 3º - Em se tratando de serviço extraordinário e aulas excedentes, o acréscimo será calculado tendo como base o va lar da respectiva média mensal do número de horas ou aulas perce= s~ft0--exercicio não podendo, entretanto, ultrapassar o limite ------bA--'t-i-FdHia .•....
+"§ 2º - O valor da gratificação de que trata este artigo será acrescido de até cem por cento (100%), na proporção do tempo de percepção durante o exercicio, da gratificação por Regi-me Especial de Trabalho, serviço extraordinário, atividade tributária, aulas excedentes, parcela autônoma e incentivo à produtiv.:!:. dade." .------.... ,,§ 3º - Em se tratando de serviço extraordinário e aulas excedentes, o acréscimo será calculado tendo como base o va lar da respectiva média mensal do número de horas ou aulas perce= s~ft0--exercicio não podendo, entretanto, ultrapassar o limite ------bA--'t-i-FdHia .•....
 
 03~
 

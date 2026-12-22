@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "180"
 data: "1988-08-18"
+ementa: "ALTERA DISPOSITIVOS DA LEI COMPLEMENTAR 170/87(QUE ESTABELECE NORMAS DE INSTALACOES HIDROSSANITARIAS E TARIFARIAS P/ SERVICOS DE ABASTECIMENTO DE AGUA E COLETA DE ESGOTOS)."
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 3442734427/198
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/24368"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20180.pdf"
 sha256_fonte: "47d708e94e39c0f9cabb2998eaf02c630fee8447d8d525461ea475208bd3e714"
-sha256_texto: "d4cd3cc980343facfba7d7eca434a58545f5733959ebdffa3b4748a1ea034eb5"
-baixado_em: "2026-12-07"
+sha256_texto: "20668195a9dde8436dcffbc1f2bdf4262f35604dd82dfe42ec5cb34b218aa454"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 180, de 18 de agosto de 1988
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 LEI COMPLEMENTAR Nº -'"&0
 
@@ -27,7 +30,7 @@ Faço saber que a Câmara Municipal aprovou eeu san ciono a seguinte Lei Complem
 
 **§ 1º** - Os serviços referidos no "caput" deste a.!:. tigo serão executados às expensas do proprietário que os solici tar ou deles se beneficiar, se executados pelo DMAE independentemente de solicitação, a bem da saúde pública". "Art. 24 -
 
-**§ 1º** - Os serviços referidos no "caput" deste a.!:. tigo serão executados às expensas do proprietário ou usuário que o solicitar ou deles se beneficiar, se executados pelo DMAE independentemente de solicitação, a bem da saúde pública." "Art. 36 - A tarifa mensal de água será calculada através de preços básicos por metro cúbico e por categoriadeco~ sumidor, fixados - VETADO - mediante proposta aprovada pelo Con selho Deliberativo do DMAE, de acordo com os seguintes critérios~
+**§ 1º** - Os serviçosreferidos no "caput" deste a.!:. tigo serão executados às expensas do proprietário ou usuário que o solicitar ou deles se beneficiar, se executados pelo DMAE independentemente de solicitação, a bem da saúde pública." "Art. 36 - A tarifa mensal de água será calculada através de preços básicos por metro cúbico e por categoriadeco~ sumidor, fixados - VETADO - mediante proposta aprovada pelo Con selho Deliberativo do DMAE, de acordo com os seguintes critérios~
 
 I - consumo até 20m3: PB x C (valor do preço básico multiplicado pelo consumo de água em metros cúbicos); 11 - consumo de 20m3 a 1000m3: PB x 0,2711 x (c1,43577), desprezada a fração; 111 - consumo acima de 1000m3: PB x C x 5,5.
 

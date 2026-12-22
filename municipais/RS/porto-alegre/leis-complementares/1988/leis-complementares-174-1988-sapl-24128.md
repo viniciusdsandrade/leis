@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "174"
 data: "1988-01-13"
+ementa: "DA NOVA REDACAO AO PARAGR.1 DO ART.181 DA LC 133/85(ESTATUTO)QUANTO A INCORPORACAO DAS GRATIFICACOES POR SERVICO EXTRAORDINARIO E AULAS EXCEDENTES; RESTABELECE, COM NOVA REDACAO, O PARAGR.5 DO ART.181 DA LC 133/85(ESTATUTO)QUANTO AO CALCULO DA MEDIA DO SERVICO EXTRAORDINARIO P/EFEITOS DE INCORPORACAO AO PROVENTO.RETROAGE EFEITOS A 9-1-1986."
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 5091050910/198
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/24128"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20174.pdf"
 sha256_fonte: "e04b01ed77a5a9d657339f094c28594325db5d6b8e0e8f4eb7cfc247165c2b91"
-sha256_texto: "9b5348241d4cc2d4203d8d281ff1c6d5b67f412e0c020d3a58cb9f9cda56176a"
-baixado_em: "2026-12-07"
+sha256_texto: "7ce8a9133684558acbe43a01c64b41aa0680ed5a991e0f92936ee4ebcb71b6ae"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 174, de 13 de janeiro de 1988
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 flilJe J,ftJIJ, jJttt= Ilf/!Y :' ,." ~!:1 ...l
 
@@ -33,11 +36,11 @@ o PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovo
 
 **Art. 3º** - As despesas decorrentes da aplicação des ta Lei Complementar correrão à conta das dotações orçamentária~ próprias.
 
-**Art. 4º** - Esta Lei Complementar entrará em vigor na data de sua publicação, retroagindo seus efeitos a 09 de janei
-
-I • • •
+**Art. 4º** - Esta Lei Complementar entrará em vigor na data de sua publicação, retroagindo seus efeitos a 09 de janei I I I • • • I
 
 L ~
+
+I
 
 ro de 1986, data da vigência da Lei Complementar nº 133, de 31 dezembro de 1985.
 

@@ -11,11 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 2822528225/199
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/29870"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_429_19990514_1.html"
 sha256_fonte: "f186532056c232d3ba455244771dc0262c2c003ef8198db2a1c04e9b82efdf3e"
-sha256_texto: "f8166c0ed794bbaf53519524d6b746fcd3c350b4f6d33c6508ea90b85ef1fdbb"
+sha256_texto: "68d26f3d2d7cf0950842cc5b0a92cb0e02f15c11462324c97d6bf892e36784c0"
 baixado_em: "2026-12-07"
 ---
 
 # Lei Complementar municipal nº 429, de 14 de maio de 1999
+
+> O arquivo da fonte junta palavras e, em alguns pontos, perde a que ficava na quebra da linha. Os espaços foram repostos por programa; a palavra perdida, não. Confira na fonte.
 
 <table><tr><td><p></p></td><td>Prefeitura Municipal de Porto Alegre</td></tr></table>
 
@@ -33,11 +35,11 @@ Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei Complem
 
 ...
 
-VII – dependência de zelador, com área mínima útil de 45m² ou equivalente àmenor unidade autônoma, quando o prédio possuir mais de 16 apartamentos;
+VII – dependência de zelador, com área mínima útil de 45m² ou equivalente à menor unidade autônoma, quando o prédio possuir mais de 16 apartamentos;
 
 ...
 
-**§3º** - A dependência prevista no inciso VII deverá ser adequada à moradia dozelador e de sua família, com luminosidade e ventilação, não podendo se localizarpróxima a caixas d’água, poços de elevadores, casas de máquinas, centrais de gásou de quaisquer equipamentos operacionais ou de manutenção do prédio, quecausemincômodo aos seus habitantes.”
+**§3º** - A dependência prevista no inciso VII deverá ser adequada à moradia do zelador e de sua família, com luminosidade e ventilação, não podendo se localizar próxima a caixas d’água, poços de elevadores, casas de máquinas, centrais de gásou de quaisquer equipamentos operacionais ou de manutenção do prédio, que causem incômodo aos seus habitantes.”
 
 **Art. 2º** - Acrescenta nova alínea “d” ao inciso VIII doart. 128 da Lei Complementar nº 284, de 27 de outubro de 1992, passando aser“e” a atual alínea “d”, com a seguinte redação:
 
@@ -49,7 +51,7 @@ VIII - ...
 
 ...
 
-d) refeitório ou local destinado à alimentação do empregado ou prestadores deserviços em área privativa para essa finalidade;
+d) refeitório ou local destinado à alimentação do empregado ou prestadores de serviços em área privativa para essa finalidade;
 
 ...”.
 

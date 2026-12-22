@@ -11,11 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 4008140081/198
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/25133"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_203_19891228_1.html"
 sha256_fonte: "62ccca383870bbd7685bc32f2447b204f7f7657313c7de52f17f2f5109ed4c81"
-sha256_texto: "51d4a9308fef23f085ef8697d8d90a0c37990f1da96a270521945ffaa018b6a1"
+sha256_texto: "66fde0cb46f528bee24a304fa210655d021441bef5e48e26de52295e58f5e2c1"
 baixado_em: "2026-12-07"
 ---
 
 # Lei Complementar municipal nº 203, de 28 de dezembro de 1989
+
+> O arquivo da fonte junta palavras e, em alguns pontos, perde a que ficava na quebra da linha. Os espaços foram repostos por programa; a palavra perdida, não. Confira na fonte.
 
 <table><tr><td><p> </p></td><td>Prefeitura Municipal de Porto Alegre</td></tr></table>
 
@@ -25,9 +27,9 @@ LEI COMPLEMENTAR Nº 203
 
 O PREFEITO MUNICIPAL DE PORTO ALEGRE.
 
-Faço saberque a Câmara Municipal aprovou e eu sanciono a seguinte Lei Complementar:
+Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei Complementar:
 
-Art. 1ºserviços do Município, de que resultem expedição de documentos, fornecimento deatestados e declarações em geral, cópias e autenticações, protocolização derequerimentos, fornecimento de coletâneas de legislação ou guias informativas delogradouros e serviços públicos, ou outros serviços congêneres, passam a serremunerados mediante a cobrança de preços públicos.
+Art. 1ºserviços do Município, de que resultem expedição de documentos, fornecimento de atestados e declarações em geral, cópias e autenticações, protocolização de requerimentos, fornecimento de coletâneas de legislação ou guias informativas de logradouros e serviços públicos, ou outros serviços congêneres, passam a ser remunerados mediante a cobrança de preços públicos.
 
 Art. 2ºfixação dos preços públicos referidos no art. 1º far-se-á - VETADO -por base a natureza do serviço, o seu custo e o valor de mercado para a realização do serviço igual ou semelhante.
 
@@ -35,7 +37,7 @@ Art. 2ºfixação dos preços públicos referidos no art. 1º far-se-á - VETADO
 
 **§ 2º** -VETADO.
 
-Art. 3ºvalores dos preços públicos serão atualizados mensalmente, de acordo com avariação da URM - Unidade de Referência Municipal.
+Art. 3ºvalores dos preços públicos serão atualizados mensalmente, de acordo com a variação da URM - Unidade de Referência Municipal.
 
 Art. 4ºEsta Lei Complementar entra em vigor na data de sua publicação.
 

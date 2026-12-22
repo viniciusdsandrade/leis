@@ -11,11 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 7129671296/198
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/26076"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20252.pdf"
 sha256_fonte: "8997b89fb00ed73facc170d98a805125ed61625090e49813f8c6cb5bf57faf5c"
-sha256_texto: "96b67d14aa6ad8adb387b5b5575f6ffbc5efe38c5ab2f0c619fb780b07963059"
+sha256_texto: "c719797a2173e26d86fb14b9032b57f037a565431aaa8bda675f0a604ae55757"
 baixado_em: "2026-12-07"
 ---
 
 # Lei Complementar municipal nº 252, de 08 de outubro de 1991
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 ? IJ o (. I eF Je2/I'JP'" ~ ;f>~ .~ ',):. ?'- c tr Or/r:ft:? -l
 

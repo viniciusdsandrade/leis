@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "218"
 data: "1990-01-16"
+ementa: "DISPOE SOBRE A ALIENACAO E CONCESSAO DE DIREITO REAL DE USO DE PROPRIOS MUNICIPAIS NO PORTO SECO"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 4011140111/198
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/25202"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20218.pdf"
 sha256_fonte: "442749a290d707045375e99c7296a8181c36de58234ac273c3b1fe4b6b116886"
-sha256_texto: "cd10539c48a9ca019d5437dbdb10be3a693cd6e6cd5bae48d5be32a9032b4740"
-baixado_em: "2026-12-07"
+sha256_texto: "50c5c5553c1a99a7aa10e796ea02460e18c756924c85d8beb520791a03805b9e"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 218, de 16 de janeiro de 1990
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 ----~.~------~-~-~- 324 31K9,~-;; ri -,
 
@@ -43,7 +46,7 @@ O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Cimara Municipal aprovou
 
 ,-- .....
 
-**§ 12** - O Executivo Municipal atualizará, na convocação de cada licitação, o valor estabelecido neste artigo, de acordo com o preconizado na NBR - Norma Brasileira para Avalia- ç~o de Imóveis Urbanos da ABNT - Associação Brasileira de Normas Tecnicas.
+**§ 12** - O Executivo Municipal atualizará, na convocação de cada licitação, o valor estabelecido neste artigo, de acordo com o preconizado na NBR - Norma Brasileira para Avaliaç~o de Imóveis Urbanos da ABNT - Associação Brasileira de Normas Tecnicas.
 
 **§ 22** - A venda das áreas territoriais será ~ vista ou a prazo, observada neste ~ltimo cáso a correção monetária estabelecida em Edital.
 
@@ -55,7 +58,7 @@ I - 250m2 (duzentos e cinqüenta metros quadrados) por empregado de transportado
 
 **§ 22** - Em qualquer hipótese, a área objeto de com pra e venda não poderá ser inferior a 2.000m2 (dois mil metros quadrados).
 
-**Art. 62** - Os instrumentos de compra e venda de áreas territoriais firmados com base na presente Lei Complementar, atendidas as demais formalidades essenciais à validade do nee0- cio jur1dico, deverão conter, obrigatoriamente, as seguintes Clrul sul as e condições:
+**Art. 62** - Os instrumentos de compra e venda de áreas territoriais firmados com base na presente Lei Complementar, atendidas as demais formalidades essenciais à validade do nee0- cio jur1dico, deverão conter, obrigatoriamente, as seguintes Clrul sulas e condições:
 
 I - efetiva utilização das áreas adquiridas em conformidade com sua destinação institucional, nos termos da Lei Complementar nº 82, de 17 de janeiro de 1983; 11 - a edificação de, no m1nimo, 12,5% (doze e meio) da área territorial adquirida, no prazo máximo de 18 (dezoito)m~ ses, a contar da assinatura do contrato; lI! - a multa de 2% (dois por cento) do valor total do contrato por mês de atraso, na edificação de que trata o inc! so 11 deste artigo; "
 
@@ -63,9 +66,11 @@ IV - a reversão da área objeto de alienação, ao pa trimônio p~blico municip
 
 '. c' ) V",~ V '0\!1) 1".
 
+I
+
 v - o direito de preferincia do Municipio ~ aquisi ção da área alienada ao preço histórico corrigido na forma da lei-:- pelo prazo de 20 (vinte) anos, na hipótese do adquirente pretender revendi-Ia, atribuindo-se às benfeitorias, acaso existentes,o valor determinado pela avaliação do órgão municipal competente;
 
-VI - o direito de ressarcimento do Município, na hi pótese de que venha custear obras de implantação e conservação de passeios públicos com os quais a área alienada tenha testada;
+VI - o direito de ressarcimento do Município, na hi pótese de que venha custear obras de implantação e conservação de passeios públicos com osquais a área alienada tenha testada;
 
 VII - pacto comissório expresso,'na hipótese de venda a prazo e a faculdade~do Municipio rescindir o contrato no caso de atraso de pagamento das prestações devidas por periodo sup~ rior a 90 (noventa) dias.
 
@@ -75,13 +80,13 @@ VII - pacto comissório expresso,'na hipótese de venda a prazo e a faculdade~do
 
 I - pagamento pelo concessionário de importância mensal equivalente, no mínimo, a 0,5% do valor a que se refere o artigo 42 e seu parágrafo primeiro desta Lei Complementar, por me tro quadrado de terreno concedido; 11 - a área, objeto de concessão, não excederá, em cada caso, de 30.000m2 (trinta mil metros quadrados); 111 - efetiva instalação pelo concessionário de atividade prevista no Anexo 2 da Lei Complementar nº 82, de 17 de j~ neiro de 1983, de acordo com setor de localização da área conce- '. ' dida, observados os prazos de inicio ' e termino . da obra estabelec~ dos no Edital, como condição resolutória do ajuste, nos termos do artigo 72, § 32 do Dec!:,eto-Lei n2 271, de 27 de fevereiro de 1967;
 
-IV - prazo de 20 (vinte) anos, renovável a exclusi- I VO critério do Município, se conveniente ao interesse público;
+IV - prazo de 20 (vinte) anos, renovável a exclusi- I VO critério do Município, se conveniente ao interesse público; I I I
 
 L -'
 
 "I
 
-v - perda das benfeitorias de qualquer natureza~em direito ~ indenizaçio, na hip6tese de rescisio contratual, por í- nadimplemento do concessionirio e, em especial, pelo descumprimen to da condiçio resolut6ria do ajuste; -
+v - perda das benfeitorias de qualquer natureza~em direito ~ indenizaçio, na hip6tese de rescisio contratual, por ínadimplemento do concessionirio e, em especial, pelo descumprimen to da condiçio resolut6ria do ajuste; -
 
 VI - incorporaçio das benfeitorias realizadas no pa trimônio público municipal, sem direito ~ indenização, na hip6te- se de extinçio da concessio por decurso do prazo;
 
@@ -89,7 +94,7 @@ VII - prévia e expressa anuêncià do Munic!pio ~ trans ferência pelo concessi
 
 **Art. 92** - A construçio e exploraçio de terminaisde carga no setor de Terminal Público e da Central de Fretes no Parque de Estacionamento do Porto Seco, poderi ser objeto de conces sio, mediante prévia licitaçio, na forma de concorrência. DISPOSIÇÕES GERAIS E FINAIS
 
-**Art. 10** - Som~nte ap6s a alienaçio da totalidade das ireas disponlveis no Setor dos Terminais Privados, será admitida a instalaçio de empresas transportadoras de cargas fraciona- das ou parceladas em outras Unidades Territoriais de Planejamento do Municlpio, observado o zoneamento de uso vigorante.
+**Art. 10** - Som~nte ap6s a alienaçio da totalidade das ireas disponlveis no Setor dos Terminais Privados, será admitida a instalaçio de empresas transportadoras de cargas fracionadas ou parceladas em outras Unidades Territoriais de Planejamento do Municlpio, observado o zoneamento de uso vigorante.
 
 **Art. 11** - O Executivo Municipal determinari restr! ções progressivas ~ circulaçio de veiculos de carga nos logradouros da cidade, bem como desestimulari a expansio e melhoria de terminais rodoviirios de carga fracionada ou parcelada localizados fora do Porto Seco.
 
@@ -97,9 +102,13 @@ VII - prévia e expressa anuêncià do Munic!pio ~ trans ferência pelo concessi
 
 **Art. 13** - Esta Lei Complementar entrari em vi p,or na data de sua publicaçio.
 
-I
+I I
+
+I I
 
 L -'
+
+I
 
 **Art. 14** - Revogam-se as disposições em contrário. PREFEITURA MUNICIPAL DE PORTO ALEGRE, JG de janei-
 
@@ -108,6 +117,8 @@ Tarso G~ Prefeito et exerçicio.
 Clóvis Ilgenfritz da Silva, Secretário do Planejamento Municipal. Registre-se e publique-se .
 
 . W\M"~b~ Flavio Koutzii, Secretário do Governo Municipal, respondendo.
+
+I I I I
 
 L \_I
 

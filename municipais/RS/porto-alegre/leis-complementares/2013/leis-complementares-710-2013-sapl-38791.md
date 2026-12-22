@@ -11,27 +11,29 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 001.006214.13.
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/38791"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_710_20130218_1.html"
 sha256_fonte: "d7a931fbcc7c7e98d396138ece11768123cffa04183192ecf6c7f8f8afcaac20"
-sha256_texto: "87b507f27bfeea73b9da4772ca90af15f2aef12e9daf4b8be8c139dc54d06907"
+sha256_texto: "17d94e0695ab04dcf8cc32d126caf1a17e67618511dede7628d7e10cb1f42f72"
 baixado_em: "2026-12-21"
 ---
 
 # Lei Complementar municipal nº 710, de 18 de fevereiro de 2013
 
+> O arquivo da fonte junta palavras e, em alguns pontos, perde a que ficava na quebra da linha. Os espaços foram repostos por programa; a palavra perdida, não. Confira na fonte.
+
 <table><tr><td><p></p><p> </p></td><td>Prefeitura Municipal de Porto Alegre</td></tr></table>
 
-LEI COMPLEMENTAR Nº 710, DEFEVEREIRO DE 2013.
+LEI COMPLEMENTAR Nº 710, DE FEVEREIRO DE 2013.
 
-<table><tr><td></td><td>Inclui o logradouro Avenida Ecoville naFigura 2 do Anexo 1 e no Anexo 2 da Lei Complementar nº 626, de 15 de julhode 2009 – que institui o Plano Diretor Cicloviário Integrado e dá outrasprovidências.</td></tr></table>
+<table><tr><td></td><td>Inclui o logradouro Avenida Ecoville na Figura 2 do Anexo 1 e no Anexo 2 da Lei Complementar nº 626, de 15 de julho de 2009 – que institui o Plano Diretor Cicloviário Integrado e dá outras providências.</td></tr></table>
 
 O PREFEITO MUNICIPAL DE PORTO ALEGRE
 
-Faço saber que a Câmara Municipalaprovou e eu, no uso das atribuições que me confere o inciso II do artigo94 daLei Orgânica do Município, sanciono a seguinte Lei Complementar:
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo94 da Lei Orgânica do Município, sanciono a seguinte Lei Complementar:
 
-**Art. 1º** Fica incluído o logradouroAvenida Ecoville na Figura 2 do Anexo 1 da Lei Complementar nº 626, de 15dejulho de 2009.
+**Art. 1º** Fica incluído o logradouro Avenida Ecoville na Figura 2 do Anexo 1 da Lei Complementar nº 626, de 15 de julho de 2009.
 
-**Art. 2º** Fica incluído o logradouroAvenida Ecoville, trecho toda a via, na Tabela Descritiva das Vias da RedeCicloviária Estrutural, Anexo 2 da Lei Complementar nº 626, de 2009.
+**Art. 2º** Fica incluído o logradouro Avenida Ecoville, trecho toda a via, na Tabela Descritiva das Vias da Rede Cicloviária Estrutural, Anexo 2 da Lei Complementar nº 626, de 2009.
 
-**Art. 3º** Esta Lei Complementar entra emvigor na data de sua publicação.
+**Art. 3º** Esta Lei Complementar entra em vigor na data de sua publicação.
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE,18 de fevereiro de 2013.
 

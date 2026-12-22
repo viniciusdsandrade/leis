@@ -11,11 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 602602/1991 No
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/26363"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20258.pdf"
 sha256_fonte: "ffa04ef742777520c4d20dad76015882601320a8b20839cb81378fe90e30e880"
-sha256_texto: "3231de715d8b9c16f9804bd80a39d237dfbfd834055019a0bef8b1fa031ebfb7"
+sha256_texto: "d5b2f97f5a141921b11c1a00a342ed383418372caa5cc45d4729ffb4e67c0dee"
 baixado_em: "2026-12-07"
 ---
 
 # Lei Complementar municipal nº 258, de 28 de fevereiro de 1992
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 · !I {'1 1 ,.\_ \.J .••••• I' ~
 

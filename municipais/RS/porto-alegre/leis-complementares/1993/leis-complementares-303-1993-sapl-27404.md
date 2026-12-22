@@ -11,11 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 2980229802/199
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/27404"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_303_19931220_1.html"
 sha256_fonte: "2efa2c175c70697b8aecf25d87e1d7a00ebde1ceede0de5daebeffae5f158381"
-sha256_texto: "b2f58dc9200b3fee9d8e5aad0e77f5d3ef04b43eb5df0536397519a24bb0caf2"
+sha256_texto: "28ce92e76681bcff73dd4a67a497f69dc7c9be3f7e14b0bd72777f84a949a002"
 baixado_em: "2026-12-07"
 ---
 
 # Lei Complementar municipal nº 303, de 20 de dezembro de 1993
+
+> O arquivo da fonte junta palavras e, em alguns pontos, perde a que ficava na quebra da linha. Os espaços foram repostos por programa; a palavra perdida, não. Confira na fonte.
 
 <table><tr><td><p></p></td><td>Prefeitura Municipal de Porto Alegre</td></tr></table>
 
@@ -35,11 +37,11 @@ Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei Complem
 
 **Art. 2º** - O valor da UFM corresponderá, em 1º de janeiro de 1994, ao valor da Unidade Fiscal de Referência (UFIR) instituída pela Lei Federal nº 8383, de 30 de dezembro de 1991.
 
-**§ 1º** - A partir de 1º de janeiro de 1994, todos os valores expressos outido na divisão da URM do mês de dezembro de 1993 pela UFIR do mesmo período.
+**§ 1º** - A partir de 1º de janeiro de 1994, todos os valores expressos ou tido na divisão da URM do mês de dezembro de 1993 pela UFIR do mesmo período.
 
 **§ 2º** - A expressão monetária da UFM mensal será fixa em cada mês-calendário, enquanto que a da UFM diária ficará sujeita à variação em cada dia,correspondendo o seu valor, no primeiro dia de cada mês, ao da UFM mensal.
 
-**§ 3º** - O valor da UFM será atualizado com base na variação da UFIR ou qualquer outro índice que venha a substituí-la como indexadora de tributosfederais.
+**§ 3º** - O valor da UFM será atualizado com base na variação da UFIR ou qualquer outro índice que venha a substituí-la como indexadora de tributos federais.
 
 **§ 4º** - Em caso de extinção da UFIR, o valor da UFM será atualizado pelotualização das cadernetas de poupança, pelo IPC ou pelo INPC.
 
@@ -59,7 +61,7 @@ Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei Complem
 
 **Art. 5º** - A multa de mora incidirá a partir do dia seguinte ao da data assinalada para o cumprimento da obrigação; os juros, a contar do início do mês seguinte.
 
-**§ 1º** - Ficam dispensados dos juros de mora os contribuintes do Imposto Sobre a Propriedade Predial e Territorial Urbana (IPTU), Taxa de Coleta de relativo à prestação deserviços sob a forma de trabalho pessoal do próprio contribuinte (profissionais autônomos), que efetuarem o pagamento até a data da inscrição do débito em dívida ativa.
+**§ 1º** - Ficam dispensados dos juros de mora os contribuintes do Imposto Sobre a Propriedade Predial e Territorial Urbana (IPTU), Taxa de Coleta de relativo à prestação de serviços sob a forma de trabalho pessoal do próprio contribuinte (profissionais autônomos), que efetuarem o pagamento até a data da inscrição do débito em dívida ativa.
 
 **§ 2º** - No caso do parágrafo anterior, não paga a dívida até a data de sua inscrição, os juros de mora serão restabelecidos à data assinalada para
 

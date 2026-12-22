@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "287"
 data: "1993-01-08"
+ementa: "INCLUI INCISO XLIX NO ARTIGO 4 DA LC 277/92(INCLUI REPRESENTANTE NO CONSELHO MUNICIPAL DE SAUDE)"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 4252342523/199
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/26282"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20287.pdf"
 sha256_fonte: "0672f75654bb44e52f9db7920ee8274bcf4d9d2ae5f0a1021768a3059392f46c"
-sha256_texto: "e77e5feb344a9eea174a7f86aea39d1c7beaad2d8c6ba597846020f946e71181"
-baixado_em: "2026-12-07"
+sha256_texto: "b44d811ffb1bb9dc03026faad15dbe66d76d2e1cfc2407765e90c0bdb78efa91"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 287, de 08 de janeiro de 1993
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 Inclui inciso XLIX n0 artig0 4º da Lei Complem~ntar n2 277/92 e dá outra.s provldên-- cias.
 

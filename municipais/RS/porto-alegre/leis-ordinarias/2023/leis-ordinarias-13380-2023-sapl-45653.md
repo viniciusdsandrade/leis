@@ -1,0 +1,80 @@
+---
+titulo: "Lei municipal nº 13.380, de 06 de março de 2023"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei municipal"
+numero: "13380"
+data: "2023-03-06"
+ementa: "Institui a Política Municipal de Combate à Desigualdade Educacional no Pós-Covid."
+municipio: "Porto Alegre"
+uf: "RS"
+codigo_ibge: "4314902"
+versao_texto: "texto integral anexado no SAPL municipal; PLL 240-22"
+fonte: "https://legislacao.portoalegre.rs.gov.br/norma/45653"
+fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2023/45653/13.380_-_r0466-22_-_pll_240-22_-_politica_municipal_de_combate_a_desigua....docx"
+sha256_fonte: "f1dde836f29272b66efb4192c6b83651b36e1ca989f95ee25855045d24b9c003"
+sha256_texto: "d4afa10cc40c7728f5c9da3fd8ae13777fc41b41b004f8e26df95c2da9ad5d32"
+baixado_em: "2026-12-22"
+---
+
+# Lei municipal nº 13.380, de 06 de março de 2023
+
+**LEI Nº 13.380, DE 6 DE MARÇO DE 2023.**
+
+**Institui a Política Municipal de Combate à Desigualdade Educacional no Pós-Covid.**
+
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
+
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+
+**Art. 1º** Fica instituída a Política Municipal de Combate à Desigualdade Educacional no Pós-Covid.
+
+**Parágrafo único.** A Política instituída por esta Lei tem por objetivo atender alunos da Rede Municipal de Ensino que tiveram perdas no processo de aprendizagem devido à pandemia de Covid-19 e ao distanciamento social.
+
+**Art. 2º** A Política instituída por esta Lei observará as seguintes diretrizes:
+
+I – normalização da frequência escolar de todas as crianças e de todos os adolescentes;
+
+II – promoção do acolhimento socioemocional dos estudantes e dos profissionais da educação;
+
+III – participação das famílias no processo de retorno às atividades presenciais e de recuperação da aprendizagem;
+
+IV – adoção de referenciais de políticas públicas exitosas no enfrentamento dos efeitos adversos da pandemia de Covid-19 na educação;
+
+V – mapeamento dos objetivos de aprendizagem não trabalhados adequadamente no período de pandemia de Covid-19, com o reordenamento curricular; e
+
+VI – avaliações diagnósticas para nortear o processo de recuperação da aprendizagem.
+
+**Art. 3º** Para o cumprimento da Política instituída por esta Lei, o Executivo Municipal poderá:
+
+I – instituir a participação de profissionais da educação, tais como professores das disciplinas que compõem o currículo escolar da Rede Municipal de Ensino, pedagogos, fonoaudiólogos, psicólogos, assistentes sociais, psicopedagogos e psicomotricistas;
+
+II – fornecer material didático elaborado com base nas necessidades apontadas pelo mapeamento dos objetivos de aprendizagem prejudicados pela pandemia de Covid-19;
+
+III – promover a capacitação de profissionais da educação para que promovam estratégias adequadas ao processo de recuperação da aprendizagem;
+
+IV – apoiar a elaboração, o monitoramento e o aprimoramento de políticas públicas educacionais baseadas em evidências científicas, com vistas à recuperação da aprendizagem afetada pela crise sanitária;
+
+V – monitorar a frequência dos estudantes e a busca ativa de estudantes faltosos;
+
+VI – fomentar a participação das famílias no processo de retorno às atividades presenciais e de recuperação da aprendizagem; e
+
+VII – promover a premiação de escolas que apresentarem as melhores práticas educacionais no contexto da pandemia de Covid-19 e disseminar experiências de excelência.
+
+**Art. 4º** As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.
+
+**Art. 5º** O Executivo Municipal regulamentará esta Lei, no que couber, no prazo de 90 (noventa) dias, contados da data de sua publicação.
+
+**Art. 6º** Esta Lei entra em vigor na data de sua publicação.
+
+PREFEITURA MUNICIPAL DE PORTO ALEGRE, 6 de março de 2023.
+
+Sebastião Melo,
+
+Prefeito de Porto Alegre.
+
+Registre-se e publique-se.
+
+Roberto Silva da Rocha,
+
+Procurador-Geral do Município.
+

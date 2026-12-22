@@ -11,11 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; adin; 70005412986; POR 
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/28813"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_395_19961226_1.html"
 sha256_fonte: "bc45914a032743703640ad24c3c08e5f1d215a0f75b2ea6413da4e2f38e5320d"
-sha256_texto: "24aac188621573e659b4d86fee11701b3bda7ae41207f87a9a47e113e4b26eae"
+sha256_texto: "43641411209d7b692d277f47491b65b4e1fa29df8bbeb7068a2c61c2d35bd817"
 baixado_em: "2026-12-07"
 ---
 
 # Lei Complementar municipal nº 395, de 26 de dezembro de 1996
+
+> O arquivo da fonte junta palavras e, em alguns pontos, perde a que ficava na quebra da linha. Os espaços foram repostos por programa; a palavra perdida, não. Confira na fonte.
 
 <table><tr><td><p></p></td><td>Prefeitura Municipal de Porto Alegre</td></tr></table>
 
@@ -29,17 +31,17 @@ Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei Complem
 
 #### CAPÍTULO I — OBJETIVOS
 
-**Art. 1º** - Esta Lei Complementar tem por objetivo normatizar, em caráter supletivo à legislação estadual e federal pertinente, os direitoseobrigações que se relacionam com a saúde individual e coletiva; dispor sobre o Sistema Municipal de Vigilância à Saúde e aprovar normas sobre promoção, proteçãoerecuperação da saúde pública no Município de Porto Alegre.
+**Art. 1º** - Esta Lei Complementar tem por objetivo normatizar, em caráter supletivo à legislação estadual e federal pertinente, os direito se obrigações que se relacionam com a saúde individual e coletiva; dispor sobre o Sistema Municipal de Vigilância à Saúde e aprovar normas sobre promoção, proteção e recuperação da saúde pública no Município de Porto Alegre.
 
 #### CAPÍTULO II — DAS DEFINIÇÕES
 
-**Art. 2º** - Para efeitos deste Código são aplicáveis asseguintesdefinições:
+**Art. 2º** - Para efeitos deste Código são aplicáveis as seguintes definições:
 
-I - AÇÕES DE VIGILÂNCIA EPIDEMIOLÓGICA - São um conjunto de ações queproporcionam o conhecimento, a detecção ou prevenção de qualquer mudança nos fatoresdeterminantes e condicionantes de saúde individual ou coletiva, com finalidade derecomendar e adotar medidas de prevenção e controle de doenças ou agravos.
+I - AÇÕES DE VIGILÂNCIA EPIDEMIOLÓGICA - São um conjunto de ações queproporcionam o conhecimento, a detecção ou prevenção de qualquer mudança nos fatores determinantes e condicionantes de saúde individual ou coletiva, com finalidade de recomendar e adotar medidas de prevenção e controle de doenças ou agravos.
 
-II - AGROTÓXICOS - Produtos e agentes de processos físicos, químicos ou destinados ao uso nos setores de produção, no armazenamento e beneficiamento de produtosagrícolas, nas pastagens, na proteção de florestas nativas ou implantadas,ecossistemas e também de ambientes urbanos, hídricos, industriais, cuja finalidade seja alterar a composição da flora ou da fauna, a fim de preservá-las da ação danosa dosseres vivos considerados nocivos, bem como as substâncias e os produtos empregados comodesfoliantes, dessecantes, estimuladores e inibidores de crescimento.
+II - AGROTÓXICOS - Produtos e agentes de processos físicos, químicos ou destinados ao uso nos setores de produção, no armazenamento e beneficiamento de produtos agrícolas, nas pastagens, na proteção de florestas nativas ou implantadas,ecossistemas e também de ambientes urbanos, hídricos, industriais, cuja finalidade seja alterar a composição da flora ou da fauna, a fim de preservá-las da ação danosa dos seres vivos considerados nocivos, bem como as substâncias e os produtos empregados comodesfoliantes, dessecantes, estimuladores e inibidores de crescimento.
 
-III - ALIMENTOS E PRODUTOS DESTINADOS AO CONSUMO HUMANO - Substâncias de origem animale vegetal, produtos dietéticos, gêneros alimentícios, águas minerais e de fontes,leite humano, leites infantis usados como substitutos do leite materno, outros produtos,substâncias e bebidas à base de leite ou não.
+III - ALIMENTOS E PRODUTOS DESTINADOS AO CONSUMO HUMANO - Substâncias de origem animal e vegetal, produtos dietéticos, gêneros alimentícios, águas minerais e de fontes,leite humano, leites infantis usados como substitutos do leite materno, outros produtos,substâncias e bebidas à base de leite ou não.
 
 IV - ALIMENTO SUCEDÂNEO - Todo alimento elaborado para substituir alimento natural,assegurando o valor nutritivo deste.
 
@@ -49,11 +51,11 @@ VI - ANIMAIS SELVAGENS - Os pertencentes às espécies não domésticas.
 
 VII - APROVAÇÃO - Ato de consentimento da autoridade sanitária no exercício de sua competência.
 
-VIII - ATIVIDADES HEMOTERÁPICAS - Captação de doadores, seleção e triagem clínicade doadores, coleta, classificação, sorologia, manipulação, fracionamento,armazenamento, industrialização, proscrição e transfusão de sangue e hemoderivados,bem como as instalações e equipamentos hemoterápicos.
+VIII - ATIVIDADES HEMOTERÁPICAS - Captação de doadores, seleção e triagem clínica de doadores, coleta, classificação, sorologia, manipulação, fracionamento,armazenamento, industrialização, proscrição e transfusão de sangue e hemoderivados,bem como as instalações e equipamentos hemoterápicos.
 
-IX - AUTORIZAÇÃO - Ato privativo do órgão competente do Sistema Municipal de Vigilância à Saúde, incumbido da vigilância à saúde dos produtos e serviços de que trata este código, contendo permissão para que as pessoas físicas ou jurídicasexerçam as atividades sob regime de vigilância.
+IX - AUTORIZAÇÃO - Ato privativo do órgão competente do Sistema Municipal de Vigilância à Saúde, incumbido da vigilância à saúde dos produtos e serviços de que trata este código, contendo permissão para que as pessoas físicas ou jurídicas exerçam as atividades sob regime de vigilância.
 
-X - CENTROS DE REFERÊNCIA À SAÚDE DO TRABALHADOR - São Serviços de Saúde comequipes multiprofissionais desenvolvendo ações interdisciplinares nas áreas de assistência, vigilância e educação para a saúde do trabalhador.
+X - CENTROS DE REFERÊNCIA À SAÚDE DO TRABALHADOR - São Serviços de Saúde com equipes multiprofissionais desenvolvendo ações interdisciplinares nas áreas de assistência, vigilância e educação para a saúde do trabalhador.
 
 XI - COLEÇÕES LÍQUIDAS - Qualquer quantidade de água parada.
 
@@ -61,55 +63,55 @@ XII - CONSERVANTE - Substância aditiva que impede ou retarda a alteração dos 
 
 XIII - CONTAMINAÇÃO - Presença de partículas, substâncias ou microorganismosestranhos e indesejáveis que podem causar alteração física, química ou biológica no ambiente e nas substâncias e produtos de interesse da saúde.
 
-XIV - CORANTE ARTIFICIAL - Substância sintética adicionada aos produtosfinalidade de alterar a sua cor original.
+XIV - CORANTE ARTIFICIAL - Substância sintética adicionada aos produtos finalidade de alterar a sua cor original.
 
-XV - CORRELATO - Produto, dispositivo ou acessório, não encontrado em outrosconceitos, cujo uso ou aplicação esteja ligado à defesa ou proteção da saúde individual ou coletiva ou a diagnósticos e análises.
+XV - CORRELATO - Produto, dispositivo ou acessório, não encontrado em outros conceitos, cujo uso ou aplicação esteja ligado à defesa ou proteção da saúde individual ou coletiva ou a diagnósticos e análises.
 
-XVI - CRITÉRIO DA AUTORIDADE SANITÁRIA - Parecer baseado em parâmetrosestabelecidosneste Código, normas técnicas especiais, legislação vigente ou em parâmetros de conhecimento técnico internacionalmente reconhecido.
+XVI - CRITÉRIO DA AUTORIDADE SANITÁRIA - Parecer baseado em parâmetros estabelecidos neste Código, normas técnicas especiais, legislação vigente ou em parâmetros de conhecimento técnico internacionalmente reconhecido.
 
-XVII - DISPENSAÇÃO - Ato de fornecer e orientar quanto ao uso adequadodemedicamentos e produtos farmacêuticos, a título remunerado ou não, pressupondo o conhecimento da ação farmacológica, dos possíveis efeitos adversos e demais ações defarmacovigilância.
+XVII - DISPENSAÇÃO - Ato de fornecer e orientar quanto ao uso adequado de medicamentos e produtos farmacêuticos, a título remunerado ou não, pressupondo o conhecimento da ação farmacológica, dos possíveis efeitos adversos e demais ações defarmacovigilância.
 
 XVIII - DN - Declaração de nascido-vivo.
 
 XIX - DROGA - Toda substância capaz de modificar sistemas fisiológicosou estadospatológicos utilizada com ou sem intenção de benefício do receptor ou apenas como auxílio em investigação científica.
 
-XX - DROGARIA - Unidade de Serviço de Saúde destinada a prestar assistênciafarmacêutica, individual ou coletiva, onde se procede à dispensação e comércio deespecialidades farmacêuticas em suas embalagens originais, produtos de higiene,cosméticos e perfumes.
+XX - DROGARIA - Unidade de Serviço de Saúde destinada a prestar assistência farmacêutica, individual ou coletiva, onde se procede à dispensação e comércio de especialidades farmacêuticas em suas embalagens originais, produtos de higiene,cosméticos e perfumes.
 
-XXI - EMBALAGEM - Invólucro, recipiente, ou qualquer forma de acondicionamentoremovível ou não, destinado a cobrir, empacotar, conferir, envasar, proteger ou manterprodutos de que trata este Código, sem alterar suas características originais.
+XXI - EMBALAGEM - Invólucro, recipiente, ou qualquer forma de acondicionamentoremovível ou não, destinado a cobrir, empacotar, conferir, envasar, proteger ou manter produtos de que trata este Código, sem alterar suas características originais.
 
 XXII - EPC - Equipamento de Proteção Coletivo.
 
 XXIII - EPI - Equipamento de Proteção Individual.
 
-XXIV - EPIDEMIA - Ocorrência, numa coletividade ou região, de casos deumadeterminada doença ou agravo à saúde em número que ultrapasse significativamente aincidência esperada.
+XXIV - EPIDEMIA - Ocorrência, numa coletividade ou região, de casos deumadeterminada doença ou agravo à saúde em número que ultrapasse significativamente a incidência esperada.
 
-XXV - ESTABELECIMENTO - Local ou unidade da empresa onde se produza, manipule,beneficie, rebeneficie, extraia, transforme, prepare, sintetize, purifique, fracione,embale, reembale, comercialize, importe, exporte, armazene, expeça, dispense, depositepara venda, distribua ou venda substâncias e produtos de interesse da saúde, utensíliose equipamentos destinados a entrar em contato com os mesmos, ou de prestação deserviços de interesse à saúde ou aqueles que se dedicam à promoção, proteção,preservação e recuperação da saúde: estâncias hidrominerais, balneários, terminaisclimáticas, de repouso e congêneres, ou que explorem atividades comerciaisatacadistas, industriais, filantrópicas, com a participação de agentes queprofissões ou ocupações técnicas ou auxiliares relacionadas com a saúde.
+XXV - ESTABELECIMENTO - Local ou unidade da empresa onde se produza, manipule,beneficie, rebeneficie, extraia, transforme, prepare, sintetize, purifique, fracione,embale, reembale, comercialize, importe, exporte, armazene, expeça, dispense, depositepara venda, distribua ou venda substâncias e produtos de interesse da saúde, utensílios e equipamentos destinados a entrar em contato com os mesmos, ou de prestação de serviços de interesse à saúde ou aqueles que se dedicam à promoção, proteção,preservação e recuperação da saúde: estâncias hidrominerais, balneários, terminais climáticas, de repouso e congêneres, ou que explorem atividades comerciaisatacadistas, industriais, filantrópicas, com a participação de agentes que profissões ou ocupações técnicas ou auxiliares relacionadas com a saúde.
 
-XXVI - ESTABELECIMENTOS HEMOTERÁPICOS - Serviços que, em parte ou no seu todo,realizem, entre outras, as atividades de captação e seleção de doadores, coleta desangue, processamento, fracionamento, armazenamento, testes sorológicos, transporte,aplicação, produção industrial de hemoderivados e insumos. Serão considerados também como estabelecimentos hemoterápicos os serviços integrados de hematologiae hemoterapiade funcionamento hospitalar ou ambulatorial.
+XXVI - ESTABELECIMENTOS HEMOTERÁPICOS - Serviços que, em parte ou no seu todo,realizem, entre outras, as atividades de captação e seleção de doadores, coleta de sangue, processamento, fracionamento, armazenamento, testes sorológicos, transporte,aplicação, produção industrial de hemoderivados e insumos. Serão considerados também como estabelecimentos hemoterápicos os serviços integrados de hematologiae hemoterapiade funcionamento hospitalar ou ambulatorial.
 
-XXVII - ESTABELECIMENTOS INDUSTRIAIS - Aqueles que, com controle de qualidade,manipulem, industrializem, embalem, produzam, distribuam, transportem substâncias e produtos, tais como indústrias farmacêuticas e de correlatos, gêneros alimentícios,indústrias de saneantes, domissanitários, inseticidas, raticidas, agrotóxicos deinsumos farmacêuticos, substâncias e produtos biológicos e imunobiológicos
+XXVII - ESTABELECIMENTOS INDUSTRIAIS - Aqueles que, com controle de qualidade,manipulem, industrializem, embalem, produzam, distribuam, transportem substâncias e produtos, tais como indústrias farmacêuticas e de correlatos, gêneros alimentícios,indústrias de saneantes, domissanitários, inseticidas, raticidas, agrotóxicos de insumos farmacêuticos, substâncias e produtos biológicos e imunobiológicos
 
-XXVIII - ESTABILIZANTE - Substância aditiva que favorece e mantém as característicasfísicas das induções e suspensões.
+XXVIII - ESTABILIZANTE - Substância aditiva que favorece e mantém as características físicas das induções e suspensões.
 
-XXIX - FABRICAÇÃO - Todas as operações que se fizerem necessárias paraaobtenção de substâncias e produtos abrangidos por este Código.
+XXIX - FABRICAÇÃO - Todas as operações que se fizerem necessárias para a obtenção de substâncias e produtos abrangidos por este Código.
 
-XXX - FARMÁCIA - Unidade de serviço de saúde destinada a prestar assistênciafarmacêutica, individual ou coletiva, onde se procede à dispensação e comércio dedrogas, medicamentos, insumos farmacêutico, correlatos, cosméticos, produtos de higienee perfume e manipulação de fórmulas magistrais e oficinais.
+XXX - FARMÁCIA - Unidade de serviço de saúde destinada a prestar assistência farmacêutica, individual ou coletiva, onde se procede à dispensação e comércio de drogas, medicamentos, insumos farmacêutico, correlatos, cosméticos, produtos de higiene e perfume e manipulação de fórmulas magistrais e oficinais.
 
 XXXI - FAUNA EXÓTICA - Animais de espécies que não ocorrem no território nacional.
 
-XXXII - FISCALIZAÇÃO - Atividade de poder de polícia desempenhada peloPoderPúblico, através das autoridades de vigilância à saúde, em ambientes, substâncias e produtos, procedimentos e técnicas sujeitos a este Código, com o objetivo de cumprir ou fazer cumprir as determinações estabelecidas na legislação em vigor.
+XXXII - FISCALIZAÇÃO - Atividade de poder de polícia desempenhada pelo Poder Público, através das autoridades de vigilância à saúde, em ambientes, substâncias e produtos, procedimentos e técnicas sujeitos a este Código, com o objetivo de cumprir ou fazer cumprir as determinações estabelecidas na legislação em vigor.
 
 XXXIII - FMS - Fundo Municipal de Saúde.
 
-XXXIV - GÊNEROS ALIMENTÍCIOS - Todo alimento derivado de matéria-primaalimentar oude alimento "in natura", adicionado ou não de outras substâncias permitidas,obtido por processo tecnológico adequado.
+XXXIV - GÊNEROS ALIMENTÍCIOS - Todo alimento derivado de matéria-prima alimentar oude alimento "in natura", adicionado ou não de outras substâncias permitidas,obtido por processo tecnológico adequado.
 
-XXXV - INFRAÇÃO GRAVE - A que provoque danos temporários à integridadefísica oupsíquica de indivíduo ou população.
+XXXV - INFRAÇÃO GRAVE - A que provoque danos temporários à integridade física ou psíquica de indivíduo ou população.
 
-XXXVI - INFRAÇÃO GRAVÍSSIMA - A que provoque danos definitivos à integridadefísica ou psíquica de indivíduo ou população.
+XXXVI - INFRAÇÃO GRAVÍSSIMA - A que provoque danos definitivos à integridade física ou psíquica de indivíduo ou população.
 
 XXXVII - INFRAÇÃO LEVE - A que possa interferir no bem-estar de indivíduo ou população, não provocando danos à integridade física ou psíquica.
 
-XXXVIII - INSPEÇÃO - Atividade de vigilância desempenhada pelo Poder Público,através das autoridades de vigilância à saúde, em ambientes, produtos, procedimentos,métodos ou técnicas sujeitos a este Código e outras legislações, com o objetivo deaveriguar e levantar evidências relativas ao cumprimento ou não das determinaçõesestabelecidas na legislação sanitária em vigor.
+XXXVIII - INSPEÇÃO - Atividade de vigilância desempenhada pelo Poder Público,através das autoridades de vigilância à saúde, em ambientes, produtos, procedimentos,métodos ou técnicas sujeitos a este Código e outras legislações, com o objetivo de averiguar e levantar evidências relativas ao cumprimento ou não das determinações estabelecidas na legislação sanitária em vigor.
 
 XXXIX - INSUMO - Matéria-prima de qualquer natureza destinada à elaboração de produtos de interesse à saúde.
 
@@ -117,21 +119,21 @@ XL - INSUMOS PARA ATIVIDADE HEMOTERÁPICA - Bolsas de coleta de sangue,equipos e
 
 XLI - INTERDIÇÃO - Ato administrativo constituído através de processo regular, que determina a paralisação de atividade, estabelecimento ou local de trabalho.
 
-XLII - INVESTIGAÇÃO EPIDEMIOLÓGICA - Conjunto de ações desencadeadas, acasos notificados, destinado a identificar os comunicantes e outros possíveis casos, bem como estudar a ocorrência, a distribuição e os fatores condicionantes de doenças eagravos à saúde. Este conceito abrange, ainda, a avaliação do impacto da atenção àsaúde sobre as origens, a expressão e o curso de enfermidades.
+XLII - INVESTIGAÇÃO EPIDEMIOLÓGICA - Conjunto de ações desencadeadas, a casos notificados, destinado a identificar os comunicantes e outros possíveis casos, bem como estudar a ocorrência, a distribuição e os fatores condicionantes de doenças e agravos à saúde. Este conceito abrange, ainda, a avaliação do impacto da atenção à saúde sobre as origens, a expressão e o curso de enfermidades.
 
 XLIII - LABORATÓRIO OFICIAL - Órgão técnico específico de caráter público destinado à análise de produtos de interesse à saúde.
 
 XLIV - LICENCIAMENTO PARA FUNCIONAMENTO DA EMPRESA - Ato de autorização funcionamento de estabelecimentos de interesse à saúde.
 
-XLV - LOCAL DE TRABALHO - Local onde se desenvolvem atividades laborativas em que aforça de trabalho e o capital se transformam em produtos e serviços, compreendendocomércio, indústrias, atividades extrativas, agropecuária, prestadoras deserviços e outras, de caráter público ou privado.
+XLV - LOCAL DE TRABALHO - Local onde se desenvolvem atividades laborativas em que a força de trabalho e o capital se transformam em produtos e serviços, compreendendo comércio, indústrias, atividades extrativas, agropecuária, prestadoras de serviços e outras, de caráter público ou privado.
 
-XLVI - MONITORAMENTO - Acompanhamento e verificação contínua de que o processamentoou as operações, no ponto crítico de controle, estão sendo adequadamente realizados.
+XLVI - MONITORAMENTO - Acompanhamento e verificação contínua de que o processamento ou as operações, no ponto crítico de controle, estão sendo adequadamente realizados.
 
 XLVII - NEUROPSICOMOTOR - Coordenação das ações neurológicas para a áreapsicomotora.
 
 XLVIII - NIOSH - National Institut of Ocupational Safety and Health.
 
-XLIX - NOTIFICAÇÃO COMPULSÓRIA - Ato de comunicação à autoridade sanitária dasdoenças ou agravos à saúde.
+XLIX - NOTIFICAÇÃO COMPULSÓRIA - Ato de comunicação à autoridade sanitária das doenças ou agravos à saúde.
 
 L - NTE - Normas Técnicas Específicas regulamentadoras e complementares Código.
 
@@ -143,15 +145,15 @@ LIII - PÔNDERO-ESTATURAL - Relação peso-altura.
 
 LIV - PROCEDÊNCIA - Lugar de produção, extração ou industrialização do produto.
 
-LV - PRODUTOS SUJEITOS À FISCALIZAÇÃO DA VIGILÂNCIA À SAÚDE - São produtos de interesse à saúde: alimentos, gêneros alimentícios, aditivos para alimentos, águasenvasadas, bebidas, fumo e seus derivados, drogas, medicamentos, cosméticos, produtos dehigiene, dietéticos e seus correlatos, saneantes, domissanitários, seus insumos eembalagens, bem como os demais produtos que interessem à saúde pública e utensílios e equipamentos com os quais entre em contato.
+LV - PRODUTOS SUJEITOS À FISCALIZAÇÃO DA VIGILÂNCIA À SAÚDE - São produtos de interesse à saúde: alimentos, gêneros alimentícios, aditivos para alimentos, águasenvasadas, bebidas, fumo e seus derivados, drogas, medicamentos, cosméticos, produtos de higiene, dietéticos e seus correlatos, saneantes, domissanitários, seus insumos e embalagens, bem como os demais produtos que interessem à saúde pública e utensílios e equipamentos com os quais entre em contato.
 
-LVI - RATICIDA - Destinado ao combate de ratos, camundongos e outros roedores emdomicílios, embarcações, recintos e lugares de uso público, contendo substânciasativas, isoladas ou em associação, que não ofereçam risco à vida ou à saúde dohomem e dos animais úteis de sangue quente, quando aplicado em conformidade com asrecomendações contidas em sua apresentação.
+LVI - RATICIDA - Destinado ao combate de ratos, camundongos e outros roedores em domicílios, embarcações, recintos e lugares de uso público, contendo substâncias ativas, isoladas ou em associação, que não ofereçam risco à vida ou à saúde do homem e dos animais úteis de sangue quente, quando aplicado em conformidade com as recomendações contidas em sua apresentação.
 
-LVII - RESPONSÁVEL TÉCNICO - Profissional habilitado e responsável oficialmenteperante a autoridade sanitária por atividade sujeita ao controle da vigilânciasanitária.
+LVII - RESPONSÁVEL TÉCNICO - Profissional habilitado e responsável oficialmente perante a autoridade sanitária por atividade sujeita ao controle da vigilância sanitária.
 
-LVIII - SANEANTE DOMISSANITÁRIO - Substância destinada à higienização edesinfecção em ambientes privados ou públicos, bem como no tratamento da água.
+LVIII - SANEANTE DOMISSANITÁRIO - Substância destinada à higienização e desinfecção em ambientes privados ou públicos, bem como no tratamento da água.
 
-LIX - SERVIÇOS DE SAÚDE - Todos os estabelecimentos destinados precipuamente a:proteger a saúde dos indivíduos de doenças e agravos; prestar assistência às doençasou lesões sob a forma de prevenção ou tratamento; prevenir e limitar os danos por elescausados; reabilitar os indivíduos quando sua capacidade física, psíquicaou social forafetada. Ainda, consideram-se serviços de saúde os estabelecimentos que prestamassistência ou cuidados ou albergam indivíduos que necessitam de auxílio ou suportepara realização de suas tarefas cotidianas e para seus cuidados pessoais,sejam elescrianças, idosos, doentes mentais, portadores de deficiências ou outros definidos neste Código e nas N.T.E.
+LIX - SERVIÇOS DE SAÚDE - Todos os estabelecimentos destinados precipuamente a:proteger a saúde dos indivíduos de doenças e agravos; prestar assistência às doenças ou lesões sob a forma de prevenção ou tratamento; prevenir e limitar os danos por eles causados; reabilitar os indivíduos quando sua capacidade física, psíquica ou social forafetada. Ainda, consideram-se serviços de saúde os estabelecimentos que prestam assistência ou cuidados ou albergam indivíduos que necessitam de auxílio ou suporte para realização de suas tarefas cotidianas e para seus cuidados pessoais,sejam eles crianças, idosos, doentes mentais, portadores de deficiências ou outros definidos neste Código e nas N.T.E.
 
 LX - SMVS - Sistema Municipal de Vigilância à Saúde.
 
@@ -159,21 +161,21 @@ LXI - TRABALHADOR - Todo o indivíduo que exerça atividade remunerada noou rura
 
 LXII - TRANSPORTADORA - Pessoa física ou jurídica, de direito público ou privado,que exerça a atividade de transporte de substâncias e produtos sujeitos àvigilânciaà saúde.
 
-LXIII - VIGILÂNCIA SANITÁRIA - Conjunto de ações capazes de diminuir, eliminar ouprevenir riscos e intervir nos problemas sanitários decorrentes da produção e circulação de mercadorias, da prestação de serviços e da intervenção sobre ambiente, objetivando a proteção da saúde do consumidor, do trabalhador edapopulação em geral.
+LXIII - VIGILÂNCIA SANITÁRIA - Conjunto de ações capazes de diminuir, eliminar ou prevenir riscos e intervir nos problemas sanitários decorrentes da produção e circulação de mercadorias, da prestação de serviços e da intervenção sobre ambiente, objetivando a proteção da saúde do consumidor, do trabalhador edapopulação em geral.
 
 LXIV - VISTORIA - Inspeção efetuada pela autoridade de vigilância à saúde com o objetivo de verificar o atendimento das condições explicitadas na legislação sanitária, relativamente aos procedimentos, métodos ou técnicas e às substâncias e produtos de interesse à saúde.
 
-LXV - ZOONOSES - Infecção ou doença infecciosa transmissível naturalmente entre osanimais e o homem, e vice-versa.
+LXV - ZOONOSES - Infecção ou doença infecciosa transmissível naturalmente entre os animais e o homem, e vice-versa.
 
 #### CAPÍTULO III — DO SISTEMA ÚNICO DE SAÚDE E DO SISTEMA MUNICIPAL
 
 DE VIGILÂNCIA À SAÚDE
 
-**Art. 3º** - O Sistema Único de Saúde (SUS), no âmbito municipal,regido por esta Lei, é constituído pelo conjunto de ações e serviços de saúde do setor público na cidade, integrante de uma rede regionalizada e hierarquizada, edesenvolvido por órgãos e instituições públicas federais, estaduais e municipais, deadministração direta e indireta, além da participação complementar da iniciativaprivada.
+**Art. 3º** - O Sistema Único de Saúde (SUS), no âmbito municipal,regido por esta Lei, é constituído pelo conjunto de ações e serviços de saúde do setor público na cidade, integrante de uma rede regionalizada e hierarquizada, e desenvolvido por órgãos e instituições públicas federais, estaduais e municipais, de administração direta e indireta, além da participação complementar da iniciativa privada.
 
-**Parágrafo único.** O setor privado participa do SUS em caráter complementar, segundo diretrizes deste, mediante contrato ou convênio, com preferência para as entidadesfilantrópicas e sem fins lucrativos.
+**Parágrafo único.** O setor privado participa do SUS em caráter complementar, segundo diretrizes deste, mediante contrato ou convênio, com preferência para as entidades filantrópicas e sem fins lucrativos.
 
-**Art. 4º** - O Sistema de Saúde, no nível do Município, possui um gestor único constituído pela autoridade municipal a quem compete exercero controle e aregulação das ações executadas pelos integrantes do Sistema.
+**Art. 4º** - O Sistema de Saúde, no nível do Município, possui um gestor único constituído pela autoridade municipal a quem compete exercer o controle e a regulação das ações executadas pelos integrantes do Sistema.
 
 **Art. 5º** - O Sistema Municipal de Vigilância à Saúde será integrado por:
 
@@ -225,7 +227,7 @@ I - avaliar a situação da saúde no âmbito do município;
 
 II - propor diretrizes para formulação de políticas de vigilância à saúde.
 
-**Art. 7º** - A Conferência Municipal de Saúde realizar-se-á,ordinariamente, a cada 04 (quatro) anos e será convocada pelo Prefeito, mediante Decreto Municipal, ou, extraordinariamente, quando convocada por este ou pelo Conselho Municipalde Saúde.
+**Art. 7º** - A Conferência Municipal de Saúde realizar-se-á,ordinariamente, a cada 04 (quatro) anos e será convocada pelo Prefeito, mediante Decreto Municipal, ou, extraordinariamente, quando convocada por este ou pelo Conselho Municipal de Saúde.
 
 DO CONSELHO MUNICIPAL DE SAÚDE
 
@@ -255,7 +257,7 @@ I - realizar diagnóstico da situação da mortalidade materna;
 
 II - manifestar-se, conclusivamente, sobre a evitabilidade das mortes investigadas;
 
-III - manifestar-se sobre a eventual responsabilidade institucional, bem como sobre ascausas sociais, econômicas e culturais que influenciam na mortalidade materna;
+III - manifestar-se sobre a eventual responsabilidade institucional, bem como sobre as causas sociais, econômicas e culturais que influenciam na mortalidade materna;
 
 IV - propor medidas visando à melhoria da qualidade dos serviços de assistênciapré-natal, ao parto, ao aborto e ao puerpério;
 
@@ -277,9 +279,9 @@ III - organizar e definir as competências dos serviços incumbidos das ações 
 
 IV - zelar pelo cumprimento da legislação sanitária vigente;
 
-V - adotar, em articulação com a Defesa Civil, medidas ou soluções de emergência ecalamidade pública;
+V - adotar, em articulação com a Defesa Civil, medidas ou soluções de emergência e calamidade pública;
 
-VI - informar a população a respeito das situações ou produtos que constituam riscoà saúde ou à qualidade de vida, bem como as medidas a serem adotadas parao seu controle;
+VI - informar a população a respeito das situações ou produtos que constituam risco à saúde ou à qualidade de vida, bem como as medidas a serem adotadas para o seu controle;
 
 VII - inspecionar, normatizar, controlar e fiscalizar o funcionamento de estabelecimentos relacionados a produtos e serviços de interesse à saúde;
 
@@ -299,9 +301,9 @@ f) as medidas de controle de risco e proteção coletiva e individual;
 
 g) as condições de saúde dos trabalhadores;
 
-h) as condições sanitárias de produção, beneficiamento, acondicionamento,transporte, armazenamento, depósito, distribuição e comercialização de produtos ealimentos destinados ao consumo humano;
+h) as condições sanitárias de produção, beneficiamento, acondicionamento,transporte, armazenamento, depósito, distribuição e comercialização de produtos e alimentos destinados ao consumo humano;
 
-i) a qualidade da água distribuída pelo sistema de abastecimento público e sistemasindividuais de abastecimento de água.
+i) a qualidade da água distribuída pelo sistema de abastecimento público e sistemas individuais de abastecimento de água.
 
 IX - organizar o sistema municipal de informações de vigilância à saúde, quecontrolará dados relativos a:
 
@@ -309,7 +311,7 @@ a) óbitos;
 
 b) estatísticas de morbi-mortalidade;
 
-c) doenças infecto-contagiosas, do trabalho, zoonoses e as de notificaçãocompulsória;
+c) doenças infecto-contagiosas, do trabalho, zoonoses e as de notificação compulsória;
 
 d) registros de produção ambulatorial, internações hospitalares, rendimento dos recursos físicos, materiais e dos trabalhadores da saúde;
 
@@ -317,7 +319,7 @@ e) nascidos-vivos, vacinações e pré-natal, e de concentração de consultas;
 
 f) qualidade dos serviços e dos programas municipais de saúde;
 
-g) diagnóstico da saúde da população e sua área de abrangência, os principaisriscos e agravos à saúde;
+g) diagnóstico da saúde da população e sua área de abrangência, os principais riscos e agravos à saúde;
 
 h) acidentes de trabalho.
 
@@ -329,9 +331,9 @@ XII - supervisionar, controlar e avaliar a execução de vacinações;
 
 XIII - repassar ao Conselho Municipal de Saúde, à União e ao Estado, informações referentes às ações de vigilância à saúde desenvolvidas no Município;
 
-XIV - fiscalizar as agressões ao meio ambiente com repercussão na saúdeatuando em conjunto com os organismos municipais competentes para controlá-las;
+XIV - fiscalizar as agressões ao meio ambiente com repercussão na saúde atuando em conjunto com os organismos municipais competentes para controlá-las;
 
-XV - colaborar com a União e com o Estado na vigilância sanitária do aeroporto e dosportos localizados no Município;
+XV - colaborar com a União e com o Estado na vigilância sanitária do aeroporto e dos portos localizados no Município;
 
 XVI - normatizar, controlar e fiscalizar as condições sanitárias de criação,manutenção, alojamento e remoção de animais;
 
@@ -339,9 +341,9 @@ XVII - realizar o controle de vetores e hospedeiros intermediários responsávei
 
 XVIII - exigir estudo prévio sobre os efeitos para a saúde nos casos de obras ou de instalação de atividade potencialmente causadora de grave risco à vida ouà saúde;
 
-XIX - incentivar ações de restrição ao tabagismo, alcoolismo e substânciastóxicas, criadoras de dependências químicas;
+XIX - incentivar ações de restrição ao tabagismo, alcoolismo e substânciastóxicas, criador as de dependências químicas;
 
-XX - normatizar, controlar, inspecionar e fiscalizar as condições sanitárias daspiscinas;
+XX - normatizar, controlar, inspecionar e fiscalizar as condições sanitárias das piscinas;
 
 XXI - exercer o poder de polícia sanitária.
 
@@ -349,7 +351,7 @@ DA SECRETARIA MUNICIPAL DO MEIO AMBIENTE
 
 **Art - 11**. Compete à Secretaria Municipal do Meio Ambiente (SMAM):
 
-I - fiscalizar agressões ao meio ambiente com repercussão na saúde humana, atuandoem conjunto com outros organismos municipais;
+I - fiscalizar agressões ao meio ambiente com repercussão na saúde humana, atuando em conjunto com outros organismos municipais;
 
 II - monitorar a qualidade do ar e a emissão de gases poluentes urbanos;
 
@@ -359,7 +361,7 @@ IV - realizar o controle da poluição hídrica e da poluição sonora;
 
 V - fiscalizar o transporte de cargas perigosas no território do Município;
 
-VI - outras atribuições, no que couber, além das previstas na Lei nº 4235/76 e naLei Orgânica do Município.
+VI - outras atribuições, no que couber, além das previstas na Lei nº 4235/76 e na Lei Orgânica do Município.
 
 DA SECRETARIA MUNICIPAL DA PRODUÇÃO, INDÚSTRIA
 
@@ -373,7 +375,7 @@ II - licenciar o funcionamento dos estabelecimentos relacionados a produtos e se
 
 III - proceder à suspensão ou cassação do alvará de localização de estabelecimento ou atividade por descumprimento ao disposto neste Código;
 
-IV - outras atribuições, no que couber, além das previstas na Lei nº 4062/75 e naLei Orgânica do Município.
+IV - outras atribuições, no que couber, além das previstas na Lei nº 4062/75 e na Lei Orgânica do Município.
 
 DO DEPARTAMENTO MUNICIPAL DE ÁGUAS E ESGOTOS
 
@@ -387,7 +389,7 @@ III - contribuir para a preservação dos cursos d'água;
 
 IV - auxiliar no controle da qualidade de água distribuída pelo sistema individual para consumo humano;
 
-V - cadastrar poços artesianos e outros de natureza privada localizadosdo Município;
+V - cadastrar poços artesianos e outros de natureza privada localizados do Município;
 
 VI - encaminhar, mensalmente, relatório relativo à qualidade de água àSMS.
 
@@ -397,15 +399,15 @@ DO DEPARTAMENTO DE ESGOTOS PLUVIAIS
 
 **Art. 14** - Compete ao Departamento Municipal de Esgotos
 
-I - conservar e proceder à limpeza e desobstrução dos condutores e bocas coletorasde esgotos pluviais;
+I - conservar e proceder à limpeza e desobstrução dos condutores e bocas coletoras de esgotos pluviais;
 
-II - articular-se com os demais órgãos do Sistema de Vigilância à Saúde, visandoà elaboração de programas integrados que envolvam a conservação dos cursos
+II - articular-se com os demais órgãos do Sistema de Vigilância à Saúde, visando à elaboração de programas integrados que envolvam a conservação dos cursos
 
-III - outras atribuições, no que couber, além das previstas na Lei nº 3780/73 e naLei Orgânica do Município.
+III - outras atribuições, no que couber, além das previstas na Lei nº 3780/73 e na Lei Orgânica do Município.
 
 DO DEPARTAMENTO MUNICIPAL DE LIMPEZA URBANA
 
-**Art. 15** - As ações do Departamento Municipal de Limpeza Urbana(DMLU) reger-se-ão pelo disposto na Lei Complementar nº 234/90 (Código deLimpezaUrbana).
+**Art. 15** - As ações do Departamento Municipal de Limpeza Urbana(DMLU) reger-se-ão pelo disposto na Lei Complementar nº 234/90 (Código de Limpeza Urbana).
 
 DOS ÓRGÃOS DE VIGILÂNCIA SOCIAL
 
@@ -421,13 +423,13 @@ IV - propor ao Conselho Municipal de Saúde medidas de aperfeiçoamento dos serv
 
 V - zelar pelo cumprimento das normas de vigilância à saúde no âmbito de sua competência;
 
-VI - expedir notificações por descumprimento do disposto neste Código,desde quehabilitados pela Secretaria Municipal de Saúde (SMS).
+VI - expedir notificações por descumprimento do disposto neste Código,desde que habilitados pela Secretaria Municipal de Saúde (SMS).
 
 #### CAPÍTULO IV — DA ASSISTÊNCIA À SAÚDE
 
 ##### SEÇÃO I — Das Disposições Gerais
 
-**Art. 17** - As ações e serviços de saúde constituem um sistemaorganizado conforme as diretrizes de:
+**Art. 17** - As ações e serviços de saúde constituem um sistema organizado conforme as diretrizes de:
 
 a) atendimento integral;
 
@@ -447,29 +449,29 @@ h) descentralização político-administrativa, com direção única a nível mu
 
 i) capacidade de resolutividade dos serviços em todos os níveis de assistência;
 
-j) organização dos serviços de modo a evitar duplicidade de meios parafinsidênticos.
+j) organização dos serviços de modo a evitar duplicidade de meios para fins idênticos.
 
 **Art. 18** - Os leitos hospitalares conveniados com o SUSexclusivo dos pacientes do Sistema Único de Saúde.
 
-**Art. 19** - Os estabelecimentos de interesse à saúde deverão afixar,de modo visível, no ambiente de recepção, dados referentes aos procedimentosexecutados, bem como o nome dos respectivos responsáveis técnicos, a qualificaçãoprofissional, número de profissionais por categoria e sua respectiva jornada de trabalho.
+**Art. 19** - Os estabelecimentos de interesse à saúde deverão afixar,de modo visível, no ambiente de recepção, dados referentes aos procedimentos executados, bem como o nome dos respectivos responsáveis técnicos, a qualificação profissional, número de profissionais por categoria e sua respectiva jornada de trabalho.
 
 **Art. 20** - Os prestadores de serviços de saúde deverão informar à população seus direitos quanto ao acesso a laudos, prontuários e resultados de exames.
 
-**Parágrafo único** - Os registros dos prontuários e laudos deverão ser legíveis eobedecer ao disposto na classificação internacional de doenças.
+**Parágrafo único** - Os registros dos prontuários e laudos deverão ser legíveis e obedecer ao disposto na classificação internacional de doenças.
 
-**Art. 21** - Os receituários profissionais deverão conter, impressos oucarimbados, o nome completo do profissional, sua localização e seu númerodeinscrição no Conselho da respectiva categoria, bem como o endereço profissional dosignatário.
+**Art. 21** - Os receituários profissionais deverão conter, impressos oucarimbados, o nome completo do profissional, sua localização e seu número de inscrição no Conselho da respectiva categoria, bem como o endereço profissional do signatário.
 
 **Art. 22** - Em todas as placas indicativas e anúncios deverá constar,com destaque, o número de inscrição no respectivo conselho profissional.
 
-**Art. 23** - Os estabelecimentos hospitalares deverão fornecer aopaciente ou responsável, por ocasião da alta, boletim contendo as informaçõesclínicas do período de internação, acompanhadas do demonstrativo de gastos.
+**Art. 23** - Os estabelecimentos hospitalares deverão fornecer ao paciente ou responsável, por ocasião da alta, boletim contendo as informações clínicas do período de internação, acompanhadas do demonstrativo de gastos.
 
-**Art. 24** - Os veículos utilizados na remoção de pacientes deverão possuir equipamentos e medicamentos necessários a garantir um suporte vital mínimo aopaciente, conforme Norma Técnica Específica.
+**Art. 24** - Os veículos utilizados na remoção de pacientes deverão possuir equipamentos e medicamentos necessários a garantir um suporte vital mínimo ao paciente, conforme Norma Técnica Específica.
 
 **Parágrafo único** - A remoção de pacientes em estado crítico deverá ser realizada por pessoal habilitado, com a assistência do responsável técnico médico.
 
-**Art. 25** - Todas as internações psiquiátricas devem serà vigilância de saúde do Município em até 72 (setenta e duas) horas após ainternação, no caso de voluntárias, e, em até 24 (vinte e quatro) horas, no caso decompulsórias.
+**Art. 25** - Todas as internações psiquiátricas devem serà vigilância de saúde do Município em até 72 (setenta e duas) horas após a internação, no caso de voluntárias, e, em até 24 (vinte e quatro) horas, no caso de compulsórias.
 
-**Art. 26.** - É vedada a administração de qualquer forma de tratamentoinvoluntário em instituição psiquiátricas.
+**Art. 26.** - É vedada a administração de qualquer forma de tratamento involuntário em instituição psiquiátricas.
 
 **Parágrafo único** - No caso do paciente estar incapacitado para o consentimento, o tratamento deve ser autorizado por familiares ou responsáveis.
 
@@ -477,41 +479,41 @@ j) organização dos serviços de modo a evitar duplicidade de meios parafinsid�
 
 **Art. 28** - A gestante terá assegurado atendimento pré e através do Sistema Único de Saúde.
 
-**Art. 29** - É obrigatório o atendimento de pacientes com estabelecimentos hospitalares conveniados com o SUS, que tenham comprovadaseu tratamento.
+**Art. 29** - É obrigatório o atendimento de pacientes com estabelecimentos hospitalares conveniados com o SUS, que tenham comprovada seu tratamento.
 
 ##### SEÇÃO II — Da Atenção à Criança e ao Adolescente
 
-**Art. 30** - As ações básicas de saúde da criança e do adolescentedeverão reduzir as taxas de morbi-mortalidade, produzindo especial impactomortalidade infantil, constando, obrigatoriamente, de:
+**Art. 30** - As ações básicas de saúde da criança e do adolescente deverão reduzir as taxas de morbi-mortalidade, produzindo especial impacto mortalidade infantil, constando, obrigatoriamente, de:
 
-I - incentivo ao aleitamento materno, monitorização do crescimento e do desenvolvimento, controle de doença diarréica e desidratação, controle dasrespiratórias de infância, suplementação alimentar, controle das doenças preveníveispor imunização, acompanhamento e vigilância de recém-nascidos e prevençãoda cáriee doença periodontal a partir da atenção primária até os equipamentos maisoferecendo respostas eficazes, garantindo atendimento à totalidade da demanda referida aos serviços de retaguarda emergencial ou especializada;
+I - incentivo ao aleitamento materno, monitorização do crescimento e do desenvolvimento, controle de doença diarréica e desidratação, controle das respiratórias de infância, suplementação alimentar, controle das doenças preveníveispor imunização, acompanhamento e vigilância de recém-nascidos e prevenção da cáriee doença periodontal a partir da atenção primária até os equipamentos mais oferecendo respostas eficazes, garantindo atendimento à totalidade da demanda referida aos serviços de retaguarda emergencial ou especializada;
 
 II - manter registro das ações de saúde prestadas ou controladas nas crianças de 0(zero) a 5 (cinco) anos de idade em todos os serviços de atenção à criança;
 
-III - nas maternidades, identificar o recém-nascido mediante o registroimpressão plantar e digital e da impressão digital da mãe, emitir Declaração deNascidos Vivos ao Sistema Municipal de Vigilância à Saúde, onde conste,necessariamente, as intercorrências do parto e do desenvolvimento do neonato;
+III - nas maternidades, identificar o recém-nascido mediante o registro impressão plantar e digital e da impressão digital da mãe, emitir Declaração de Nascidos Vivos ao Sistema Municipal de Vigilância à Saúde, onde conste,necessariamente, as intercorrências do parto e do desenvolvimento do neonato;
 
-IV - toda unidade de saúde com serviço de parturição deve contar com equipe deneonatologia que envolve serviço médico e de enfermagem em neonatologia, além da equipede obstetrícia à mãe;
+IV - toda unidade de saúde com serviço de parturição deve contar com equipe deneonatologia que envolve serviço médico e de enfermagem em neonatologia, além da equipe de obstetrícia à mãe;
 
-V - todas as maternidades da cidade deverão oferecer sistema de internação conjuntamãe-bebê, por ocasião da alta do Centro Obstétrico, garantindo o direito da mãe e dobebê de permanecerem juntos e, ambos, sob cuidados de internação. A internaçãoconjunta da maternidade deve garantir, também, o direito à permanência dopai, em tempo integral, junto à mãe e bebê internados.
+V - todas as maternidades da cidade deverão oferecer sistema de internação conjuntamãe-bebê, por ocasião da alta do Centro Obstétrico, garantindo o direito da mãe e do bebê de permanecerem juntos e, ambos, sob cuidados de internação. A internação conjunta da maternidade deve garantir, também, o direito à permanência dopai, em tempo integral, junto à mãe e bebê internados.
 
-**Art. 31** - A criança e o adolescente participarão das ações de saúde com a prerrogativa de prioridade no que se refere à proteção da vidaà saúde, especialmente através de:
+**Art. 31** - A criança e o adolescente participarão das ações de saúde com a prerrogativa de prioridade no que se refere à proteção da vida à saúde, especialmente através de:
 
 I - todos os nascimentos ocorridos no Município devem ser atendidos em serviços de saúde;
 
-II - toda e qualquer internação hospitalar de crianças ocorrerá, preferencialmente,em unidade de pediatria, com pessoal médico e de enfermagem com habilitaçãoespecífica;
+II - toda e qualquer internação hospitalar de crianças ocorrerá, preferencialmente,em unidade de pediatria, com pessoal médico e de enfermagem com habilitação específica;
 
-III - manter vigilância e registro sob posse da família, nas ações básicas de saúde, crescimento pôndero-estatural, desenvolvimento neuropsicomotor e cuidadosprioritários específicos a cada grupo etário (recém-nascido, lactente, pré-escolar,escolar, adolescente), através do cartão da criança e do adolescente, desde o nascimento (primeira consulta ambulatorial) até os 18 (dezoito) anos de idade.
+III - manter vigilância e registro sob posse da família, nas ações básicas de saúde, crescimento pôndero-estatural, desenvolvimento neuropsicomotor e cuidados prioritários específicos a cada grupo etário (recém-nascido, lactente, pré-escolar,escolar, adolescente), através do cartão da criança e do adolescente, desde o nascimento (primeira consulta ambulatorial) até os 18 (dezoito) anos de idade.
 
 **Art. 32**. Toda internação de crianças e adolescentes, desde o nascimento até a adolescência, deve respeitar o direito à permanência dos pais ou responsáveis, em tempo integral, em sistema de familiar acompanhante.
 
-**§ 1º** - A internação de crianças e adolescentes deve oferecer, sempre, no mínimo,cadeira de conforto para o repouso de familiar ou responsável acompanhantee quatro) horas.
+**§ 1º** - A internação de crianças e adolescentes deve oferecer, sempre, no mínimo,cadeira de conforto para o repouso de familiar ou responsável acompanhante e quatro) horas.
 
 **§ 2º** - A internação de crianças e adolescentes deve oferecer, sempre, serviço de apoio em recreação e pedagogia.
 
-**§ 3º** - A alta hospitalar de crianças e adolescentes deve ser sempre acompanhada de Resumo de Alta, em documento padronizado, para acompanhamento de saúde integral em nívelambulatorial.
+**§ 3º** - A alta hospitalar de crianças e adolescentes deve ser sempre acompanhada de Resumo de Alta, em documento padronizado, para acompanhamento de saúde integral em nível ambulatorial.
 
-**Art. 33** - Os exames visando ao diagnóstico e à terapêutica deanormalidades no metabolismo do recém-nascido compreenderão, prioritariamente, o testepara hipotireoidismo (TSH) e, de forma complementar, o teste para a fenilcetonúria (PKU),devendo ser realizados pela rede ambulatorial pública e estabelecimentos hospitalares do Município com normas de biossegurança.
+**Art. 33** - Os exames visando ao diagnóstico e à terapêutica de anormalidades no metabolismo do recém-nascido compreenderão, prioritariamente, o teste para hipotireoidismo (TSH) e, de forma complementar, o teste para a fenilcetonúria (PKU),devendo ser realizados pela rede ambulatorial pública e estabelecimentos hospitalares do Município com normas de biossegurança.
 
-**Art. 34** - Às crianças com suspeita de problemas de saúde quelimitem a prática de exercícios físicos será solicitado, pela escola, laudo técnico de recomendação de cuidados especiais com o exercício e com a saúde.
+**Art. 34** - Às crianças com suspeita de problemas de saúde que limitem a prática de exercícios físicos será solicitado, pela escola, laudo técnico de recomendação de cuidados especiais com o exercício e com a saúde.
 
 **Parágrafo único** - As demais crianças ficam dispensadas de exame obrigatório para fins de educação física.
 
@@ -521,25 +523,25 @@ III - manter vigilância e registro sob posse da família, nas ações básicas 
 
 **Art. 36** - VETADO.
 
-**Art. 37** - Todo estabelecimento de prestação de cuidados à criançae ao adolescente, excetuados aqueles de cunho comunitário, em regime de 6(seis) horasdiárias por 5 (cinco) dias consecutivos ou mais, rotineiramente, deverá contar com responsável técnico de uma das áreas de saúde entre médico, enfermeiro, nutricionistaou terapeuta ocupacional com papel de vigilância à saúde coletiva.
+**Art. 37** - Todo estabelecimento de prestação de cuidados à criança e ao adolescente, excetuados aqueles de cunho comunitário, em regime de 6(seis) horas diárias por 5 (cinco) dias consecutivos ou mais, rotineiramente, deverá contar com responsável técnico de uma das áreas de saúde entre médico, enfermeiro, nutricionista ou terapeuta ocupacional com papel de vigilância à saúde coletiva.
 
 **Parágrafo único** - Os estabelecimentos comunitários deverão contar com equipamentos públicos e seus especialistas na área de saúde pública, através de uma rede de atendimento regionalizada, com cobertura em toda a cidade.
 
-**Art. 38** - As lactantes admitidas à doação deverão sersubmetidas a exames periódicos.
+**Art. 38** - As lactantes admitidas à doação deverão ser submetidas a exames periódicos.
 
-**Art. 39** - Os atendimentos em neurologia pediátrica ficam impedidos de determinar a classificação do desenvolvimento infantil quanto à prescriçãoou escolas especiais.
+**Art. 39** - Os atendimentos em neurologia pediátrica ficam impedidos de determinar a classificação do desenvolvimento infantil quanto à prescrição ou escolas especiais.
 
 **Parágrafo único** - Os estabelecimentos devem prestar informações e orientações aos pais sobre resultados dos exames, bem como aos profissionais do Serviço de Escolar quando solicitados, desde que resguardada a especificidade desta instância.
 
-**Art. 40** - Os casos de suspeita ou confirmação de maus-tratos contracrianças ou adolescentes serão obrigatoriamente comunicados ao Conselho Tutelar da respectiva localidade, sem prejuízo de outras providências legais.
+**Art. 40** - Os casos de suspeita ou confirmação de maus-tratos contra crianças ou adolescentes serão obrigatoriamente comunicados ao Conselho Tutelar da respectiva localidade, sem prejuízo de outras providências legais.
 
-**Art. 41** - A rede municipal de saúde promoverá programas de assistência médica e odontológica para a prevenção das enfermidades queordinariamente afetam a população infantil e campanhas de educação sanitária para pais, educadores e alunos.
+**Art. 41** - A rede municipal de saúde promoverá programas de assistência médica e odontológica para a prevenção das enfermidades que ordinariamente afetam a população infantil e campanhas de educação sanitária para pais, educadores e alunos.
 
 ##### SEÇÃO III — Da Atenção à Saúde do Trabalhador
 
-**Art. 42** - A atenção à saúde do trabalhador compreendeas açõesindividuais e coletivas desenvolvidas pelos serviços de saúde e incluirão,obrigatoriamente:
+**Art. 42** - A atenção à saúde do trabalhador compreende as açõesindividuais e coletivas desenvolvidas pelos serviços de saúde e incluirão,obrigatoriamente:
 
-I - estabelecimento de instância de referência hierarquizada e especializada na atenção à saúde do trabalhador, individual e coletiva, através de procedimentos que visem a estabelecer o nexo causal entre o quadro nosológico apresentado eas condiçõese organização do trabalho, de forma a chegar a diagnósticos e tratamentosadequados;
+I - estabelecimento de instância de referência hierarquizada e especializada na atenção à saúde do trabalhador, individual e coletiva, através de procedimentos que visem a estabelecer o nexo causal entre o quadro nosológico apresentado e as condições e organização do trabalho, de forma a chegar a diagnósticos e tratamentos adequados;
 
 II - garantia de diagnóstico e tratamento, por rede municipal própria ou conveniada,a todos os suspeitos de doenças profissionais e de trabalho.
 
@@ -547,31 +549,31 @@ II - garantia de diagnóstico e tratamento, por rede municipal própria ou conve
 
 ##### SEÇÃO IV — Da Atenção à Saúde da Mulher
 
-**Art. 44** - A atenção à saúde da mulher compreende um conjunto de ações educativas, preventivas, de diagnóstico, tratamento ou recuperação,objetivandoa melhoria do nível de vida da população feminina, nas fases da adolescência, adulta epós-reprodutiva.
+**Art. 44** - A atenção à saúde da mulher compreende um conjunto de ações educativas, preventivas, de diagnóstico, tratamento ou recuperação,objetivando a melhoria do nível de vida da população feminina, nas fases da adolescência, adulta epós-reprodutiva.
 
-**Parágrafo único** - Nas ações da saúde da mulher incluem-se as áreas da saúdereprodutiva, especialmente as ações de planejamento familiar, atendimento dos casos deaborto previstos em lei e mortalidade materna.
+**Parágrafo único** - Nas ações da saúde da mulher incluem-se as áreas da saúdereprodutiva, especialmente as ações de planejamento familiar, atendimento dos casos de aborto previstos em lei e mortalidade materna.
 
-**Art. 45** - As atividades básicas de atenção à saúde damulherserão desenvolvidas através da assistência clínico-ginecológica, assistênciapré-natal e assistência ao parto e puerpério.
+**Art. 45** - As atividades básicas de atenção à saúde da mulher serão desenvolvidas através da assistência clínico-ginecológica, assistênciapré-natal e assistência ao parto e puerpério.
 
-**§ 1º** - A assistência clínico-ginecológica constitui um conjunto de ações e procedimentos voltados à prevenção, investigação, diagnóstico e tratamentopatologias sistêmicas e das patologias do aparelho reprodutivo, câncer docolo uterino emama, doenças infecto-contagiosas e sexualmente transmissíveis e orientação sobre osmétodos de regulação da fertilidade.
+**§ 1º** - A assistência clínico-ginecológica constitui um conjunto de ações e procedimentos voltados à prevenção, investigação, diagnóstico e tratamento patologias sistêmicas e das patologias do aparelho reprodutivo, câncer do colo uterino e mama, doenças infecto-contagiosas e sexualmente transmissíveis e orientação sobre os métodos de regulação da fertilidade.
 
-**§ 2º** - A assistência pré-natal compreende um conjunto de procedimentosclínicos eeducativos com o objetivo de promover a saúde e identificar, precocemente,que possam resultar em risco para a saúde da gestante e do concepto.
+**§ 2º** - A assistência pré-natal compreende um conjunto de procedimentos clínicos e educativos com o objetivo de promover a saúde e identificar, precocemente,que possam resultar em risco para a saúde da gestante e do concepto.
 
-**§ 3º** - O acompanhamento clínico-obstétrico do período pré-natal dar-se-á demaneira periódica e sistemática, observando os níveis de risco da gestanteconcepto.
+**§ 3º** - O acompanhamento clínico-obstétrico do período pré-natal dar-se-á de maneira periódica e sistemática, observando os níveis de risco da gestanteconcepto.
 
-**§ 4º** - A assistência ao parto e ao puerpério compreende o acompanhamento do trabalho de parto, a assistência ao recém-nascido e o atendimento periódico esistemático nos primeiros cinco meses de pós-parto.
+**§ 4º** - A assistência ao parto e ao puerpério compreende o acompanhamento do trabalho de parto, a assistência ao recém-nascido e o atendimento periódico e sistemático nos primeiros cinco meses de pós-parto.
 
 **§ 5º** - Será dada assistência especial à gestante adolescente.
 
-**Art. 46** - A atenção integral à saúde da mulher será prestada pela rede ambulatorial de Atenção Primária à Saúde (APS) do Município, devidamenteequipada para este fim.
+**Art. 46** - A atenção integral à saúde da mulher será prestada pela rede ambulatorial de Atenção Primária à Saúde (APS) do Município, devidamente equipada para este fim.
 
-**Art. 47** - Os casos de atenção mais complexos deverão ser atendidos,devidamente referenciados em unidades de maior complexidade, distribuídosde acordo com critérios epidemiológicos e sócio-demográficos.
+**Art. 47** - Os casos de atenção mais complexos deverão ser atendidos,devidamente referenciados em unidades de maior complexidade, distribuídos de acordo com critérios epidemiológicos e sócio-demográficos.
 
-**Art. 48** - As unidades de Atenção Primária à Saúde (APS) e as unidades de maior complexidade contarão com equipes multiprofissionais, com amplautilização de pessoal auxiliar no desenvolvimento de ações integradas de saúde da mulher.
+**Art. 48** - As unidades de Atenção Primária à Saúde (APS) e as unidades de maior complexidade contarão com equipes multiprofissionais, com ampla utilização de pessoal auxiliar no desenvolvimento de ações integradas de saúde da mulher.
 
 **Art. 49** - A direção das Ações e Serviços, de acordo com o incisoI do art. 198 da Constituição Federal, será exercida pela Secretaria de Saúde do Município.
 
-**Art. 50** - Compete aos estabelecimentos de saúde a comunicação à Delegacia da Mulher, num prazo de 24 (vinte e quatro) horas, dos atendimentos prestadosàs mulheres vítimas de violência.
+**Art. 50** - Compete aos estabelecimentos de saúde a comunicação à Delegacia da Mulher, num prazo de 24 (vinte e quatro) horas, dos atendimentos prestados às mulheres vítimas de violência.
 
 **Art. 51** - Os prestadores de serviços na área da regulação dafertilidade deverão ser cadastrados junto ao Conselho Municipal de Saúde.
 
@@ -579,7 +581,7 @@ II - garantia de diagnóstico e tratamento, por rede municipal própria ou conve
 
 ##### SEÇÃO I — Do Controle da Qualidade da Água e das Águas Residuais
 
-**Art. 52** - O serviço coletivo de abastecimento de águapotável devemanter estações de tratamento, redes de distribuição, reservatórios e demais equipamentos e instalações em condições de operação e higiene que garantamsegurança sanitária, a potabilidade e a fluoretação da água a ser distribuída.
+**Art. 52** - O serviço coletivo de abastecimento de água potável deve manter estações de tratamento, redes de distribuição, reservatórios e demais equipamentos e instalações em condições de operação e higiene que garantam segurança sanitária, a potabilidade e a fluoretação da água a ser distribuída.
 
 **Art. 53** -VETADO.
 
@@ -589,43 +591,43 @@ II - garantia de diagnóstico e tratamento, por rede municipal própria ou conve
 
 **Art. 56** - VETADO.
 
-**Art. 57** - Os reservatórios de água domiciliares deverão ser submetidos à inspeção, no mínimo uma vez a cada seis meses, e limpos em intervalosmáximos de doze meses.
+**Art. 57** - Os reservatórios de água domiciliares deverão ser submetidos à inspeção, no mínimo uma vez a cada seis meses, e limpos em intervalos máximos de doze meses.
 
 **Parágrafo único** - A autoridade, sempre que necessário, e em ocasiões de saúde, poderá obrigar que a limpeza seja realizada em menor periodicidade.
 
 **Art. 58** - As piscinas e suas instalações anexas deverão ser mantidas em perfeito estado de conservação e limpeza, com padrões de funcionamento ebalneabilidade previstos em Norma Técnica Específica.
 
-**Art. 59** - Toda e qualquer edificação situada em zona rural terásuprimento adequado de água potável e disposição adequada de esgotos sanitários eresíduos sólidos.
+**Art. 59** - Toda e qualquer edificação situada em zona rural terá suprimento adequado de água potável e disposição adequada de esgotos sanitários e resíduos sólidos.
 
-**Art. 60** - É obrigatória a ligação predial de esgoto sanitário àrede pública coletora de esgotos sanitários.
+**Art. 60** - É obrigatória a ligação predial de esgoto sanitário à rede pública coletora de esgotos sanitários.
 
-**§ 1º** - Sempre que, por razões técnicas, não for possível a ligação predial àrede pública coletora de esgotos sanitários existente no logradouro, seráprovidenciada, junto aos proprietários, moradores e beneficiários, autorização para passagem de rede coletora por propriedades para construção de coletores de casos excepcionais, poderão existir áreas desapropriadas, nos fundos ou laterais de terrenos, para passagem de rede, constituindo as chamadas vielas sanitárias.
+**§ 1º** - Sempre que, por razões técnicas, não for possível a ligação predial à rede pública coletora de esgotos sanitários existente no logradouro, será providenciada, junto aos proprietários, moradores e beneficiários, autorização para passagem de rede coletora por propriedades para construção de coletores de casos excepcionais, poderão existir áreas desapropriadas, nos fundos ou laterais de terrenos, para passagem de rede, constituindo as chamadas vielas sanitárias.
 
-**§ 2º** - Edificações situadas em logradouros não servidos de rede pública de esgotos sanitários deverão adotar, para tratamento dos despejos domésticos, o sistema de fossa séptica, com instalações complementares, ligando seu efluente à rede pública de esgoto pluvial.
+**§ 2º** - Edificações situadas em logradouros não servi dos de rede pública de esgotos sanitários deverão adotar, para tratamento dos despejos domésticos, o sistema de fossa séptica, com instalações complementares, ligando seu efluente à rede pública de esgoto pluvial.
 
-**§ 3º** - Edificações não atendidas por redes públicas coletoras de esgotosanitário ou pluvial deverão prever soluções individuais ou coletivas para tratamento e destino final dos esgotos.
+**§ 3º** - Edificações não atendidas por redes públicas coletoras de esgoto sanitário ou pluvial deverão prever soluções individuais ou coletivas para tratamento e destino final dos esgotos.
 
-**Art. 61** - É proibido o lançamento direto ou indireto de esgotossanitários e outras águas residuárias em vias públicas.
+**Art. 61** - É proibido o lançamento direto ou indireto de esgotos sanitários e outras águas residuárias em vias públicas.
 
-**Art. 62** - É proibido o lançamento direto ou indireto de águaspluviais em canalizações de esgotos sanitários.
+**Art. 62** - É proibido o lançamento direto ou indireto de águas pluviais em canalizações de esgotos sanitários.
 
 **Art. 63** - As fossas sépticas, além do disposto no Código de Edificações e nas Normas Técnicas Especiais, deverão satisfazer as seguintes condições:
 
 I - não receber águas pluviais nem despejos industriais que possam prejudicar as condições de seu funcionamento;
 
-II - possuir capacidade adequada ao número de pessoas a atender, com dimensionamentomínimo para a contribuição de cinco pessoas;
+II - possuir capacidade adequada ao número de pessoas a atender, com dimensionamento mínimo para a contribuição de cinco pessoas;
 
 III - ser construídas com material de durabilidade e estanqueidade adequadas ao fim aque se destinam;
 
 IV - ser localizadas em áreas livres com facilidade de acesso, tendo em necessidade periódica de remoção do lodo digerido.
 
-**Art. 64** - O lodo digerido das fossas sépticas deverá ser removido acada 24 (vinte e quatro) meses, em volume igual a 2/3 (dois terços) da capacidade total da fossa.
+**Art. 64** - O lodo digerido das fossas sépticas deverá ser removido a cada 24 (vinte e quatro) meses, em volume igual a 2/3 (dois terços) da capacidade total da fossa.
 
-**§ 1º** - A não-remoção do lodo digerido, no prazo estabelecido, permitiráintervenção do SMVS para sua remoção compulsória.
+**§ 1º** - A não-remoção do lodo digerido, no prazo estabelecido, permitirá intervenção do SMVS para sua remoção compulsória.
 
-**§ 2º** - Pelo serviço de remoção executado será cobrado, do usuário, seucustocorrespondente, acrescido de taxa de administração de 20% (vinte por cento) do valorestipulado.
+**§ 2º** - Pelo serviço de remoção executado será cobrado, do usuário, seu custo correspondente, acrescido de taxa de administração de 20% (vinte por cento) do valor estipulado.
 
-**Art. 65** - Os efluentes provenientes de caminhões limpa-fossa serãodispostos em locais adequados, tais como estações de tratamento de esgotossecagem de lodos, conforme normatização específica.
+**Art. 65** - Os efluentes provenientes de caminhões limpa-fossa serão dispostos em locais adequados, tais como estações de tratamento de esgotos secagem de lodos, conforme normatização específica.
 
 ##### SEÇÃO II — Da Saúde do Trabalhador
 
@@ -633,9 +635,9 @@ IV - ser localizadas em áreas livres com facilidade de acesso, tendo em necessi
 
 **§ 1º** - O processo de produção engloba os aspectos ergonômicos, organizacionais e ambientais na produção de bens e serviços.
 
-**§ 2º** - A organização do trabalho deverá ser adequada às condiçõespsicofisiológicas dos trabalhadores, tendo em vista as possíveis repercussões negativassobre a saúde, quer diretamente, através dos fatores que a caracterizam, quer pelapotencialização dos riscos de natureza física, química e biológica presentes no processo de produção.
+**§ 2º** - A organização do trabalho deverá ser adequada às condiçõespsicofisiológicas dos trabalhadores, tendo em vista as possíveis repercussões negativas sobre a saúde, quer diretamente, através dos fatores que a caracterizam, quer pela potencialização dos riscos de natureza física, química e biológica presentes no processo de produção.
 
-**Art. 67** - Constituem-se objetivos básicos das ações detrabalhador, em quaisquer situações de trabalho:
+**Art. 67** - Constituem-se objetivos básicos das ações de trabalhador, em quaisquer situações de trabalho:
 
 I - a promoção, a proteção, a recuperação e a reabilitação;
 
@@ -645,9 +647,9 @@ III - a vigilância dos ambientes e processos de trabalho;
 
 IV - a educação para a saúde.
 
-**Art. 68** - Dentre outras obrigações no âmbito da saúde pública,relativamente à saúde do trabalhador, compete à Secretaria Municipal de Saúde assegurar o cumprimento da normatização, a fiscalização e o controle das condições de produção, extração, armazenamento, transporte, distribuição, destinaçãode resíduos e manuseio de substâncias e produtos, de máquinas e equipamentos, do processo e da organização do trabalho.
+**Art. 68** - Dentre outras obrigações no âmbito da saúde pública,relativamente à saúde do trabalhador, compete à Secretaria Municipal de Saúde assegurar o cumprimento da normatização, a fiscalização e o controle das condições de produção, extração, armazenamento, transporte, distribuição, destinação de resíduos e manuseio de substâncias e produtos, de máquinas e equipamentos, do processo e da organização do trabalho.
 
-**Art. 69** - Cabe à Secretaria Municipal de Saúde assegurar a assistência integral à saúde do acidentado de trabalho e do portador de doençarelacionada ao trabalho.
+**Art. 69** - Cabe à Secretaria Municipal de Saúde assegurar a assistência integral à saúde do acidentado de trabalho e do portador de doença relacionada ao trabalho.
 
 **Art. 70** - Cabe à Secretaria Municipal de Saúde:
 
@@ -657,7 +659,7 @@ II - revisar periodicamente a legislação pertinente à defesa da saúde dos tr
 
 III - exigir de todos os serviços de saúde a integração de informações específicas de saúde do trabalhador em seus sistemas de informações.
 
-**Art. 71** - São de notificação compulsória os agravos àsaúde dotrabalhador, como acidentes e doenças relacionadas com o trabalho.
+**Art. 71** - São de notificação compulsória os agravos à saúde do trabalhador, como acidentes e doenças relacionadas com o trabalho.
 
 **Art. 72** - São obrigações da Secretaria Municipal de Saúde, no desempenho de suas atividades:
 
@@ -671,7 +673,7 @@ IV - assegurar o direito de participação dos sindicatos de trabalhadores na fo
 
 V - garantir aos sindicatos de trabalhadores o direito de participação nos atos de fiscalização, de avaliações ambientais, de saúde, de pesquisas e acesso aos resultados das mesmas;
 
-VI - reconhecer o direito de recusa ao trabalho em situações de risco grave ouiminente à saúde e a segurança dos trabalhadores e/ou da população residente na áreade abrangência do ambiente em questão;
+VI - reconhecer o direito de recusa ao trabalho em situações de risco grave ou iminente à saúde e a segurança dos trabalhadores e/ou da população residente na área de abrangência do ambiente em questão;
 
 VII - considerar o conhecimento dos trabalhadores como tecnicamente fundamental para o levantamento das situações de risco no trabalho e agravos à saúde;
 
@@ -681,11 +683,11 @@ IX - utilizar critérios epidemiológicos na definição de prioridades, nade re
 
 X - promover e realizar pesquisas sobre saúde e trabalho;
 
-XI - interditar, total ou parcialmente, processos e ambientes de trabalho consideradoscomo de risco grave ou iminente à vida ou à saúde dos trabalhadores;
+XI - interditar, total ou parcialmente, processos e ambientes de trabalho considerados como de risco grave ou iminente à vida ou à saúde dos trabalhadores;
 
 XII - notificar os agravos à saúde dos trabalhadores, conforme orientação do Sistema de Informação em Saúde do Trabalhador do Sistema Único de Saúde;
 
-XIII - exigir do empregador a adoção de medidas de correção nos ambientes detrabalho, observando a seguinte ordem de prioridade:
+XIII - exigir do empregador a adoção de medidas de correção nos ambientes de trabalho, observando a seguinte ordem de prioridade:
 
 a) eliminação da fonte de risco;
 
@@ -699,47 +701,47 @@ XIV - admitir a utilização de Equipamento de Proteção Individual (EPI)soment
 
 a) nas emergências;
 
-b) dentro do prazo estabelecido no cronograma de implantação de medidade proteçãocoletiva;
+b) dentro do prazo estabelecido no cronograma de implantação de medida de proteção coletiva;
 
-c) sempre que as medidas de proteção coletiva forem tecnicamente inviáveis ou nãooferecerem completa proteção contra os riscos de acidentes e doenças relacionadas ao trabalho, a critério da autoridade de vigilância.
+c) sempre que as medidas de proteção coletiva forem tecnicamente inviáveis ou não oferecerem completa proteção contra os riscos de acidentes e doenças relacionadas ao trabalho, a critério da autoridade de vigilância.
 
 **Art. 73** - São obrigações do empregador urbano e rural,privado, sem prejuízo de outras exigências legais:
 
 I - manter as condições de trabalho e a organização de trabalho adequadas às condições psicofisiológicas dos trabalhadores;
 
-II - facilitar o acesso das autoridades de vigilância da saúde aos ambientes detrabalho, fornecendo as informações e os dados solicitados;
+II - facilitar o acesso das autoridades de vigilância da saúde aos ambientes de trabalho, fornecendo as informações e os dados solicitados;
 
-III - dar conhecimento à população, residente na área de abrangência, sobre os riscos decorrentes do processo produtivo, bem como das recomendações e medidas adotadaspara sua eliminação e controle;
+III - dar conhecimento à população, residente na área de abrangência, sobre os riscos decorrentes do processo produtivo, bem como das recomendações e medidas adotadas para sua eliminação e controle;
 
-IV - custear estudos e pesquisas que visem a esclarecer, eliminar e controlarsituações de risco de trabalho, especialmente as ainda não conhecidas;
+IV - custear estudos e pesquisas que visem a esclarecer, eliminar e controlar situações de risco de trabalho, especialmente as ainda não conhecidas;
 
 V - facilitar o acesso de representantes do sindicato e/ou outros representantes por este indicado no acompanhamento da vigilância aos ambientes de trabalho;
 
-VI - paralisar as atividades produtivas, em situações de risco grave ougarantindo os direitos dos trabalhadores;
+VI - paralisar as atividades produtivas, em situações de risco grave ou garantindo os direitos dos trabalhadores;
 
 VII - notificar os agravos à saúde dos trabalhadores, conforme orientação do Sistema de Informações em Saúde do Trabalhador do Sistema Único de Saúde (SIST/SUS);
 
 VIII - comunicar imediatamente à autoridade de vigilância qualquer situação de risco no trabalho, acompanhada de cronograma de adoção de medidas de controle e correção dos mesmos;
 
-IX - dar conhecimento aos trabalhadores das situações de risco nos ambientes detrabalho e de monitoramento biológico e ambiental dos mesmos;
+IX - dar conhecimento aos trabalhadores das situações de risco nos ambientes de trabalho e de monitoramento biológico e ambiental dos mesmos;
 
 X - custear a realização dos exames médicos admissionais, periódicos edemissionaisdos trabalhadores;
 
-XI - realizar os exames médicos de que trata o item acima considerandoa finalidade de monitoramento da exposição aos riscos presentes no ambiente de trabalho, obedecendocritérios técnicos atualizados e adequados à garantia da qualidade dos mesmos;
+XI - realizar os exames médicos de que trata o item acima considerando a finalidade de monitoramento da exposição aos riscos presentes no ambiente de trabalho, obedecendo critérios técnicos atualizados e adequados à garantia da qualidade dos mesmos;
 
 XII - fornecer os resultados (originais ou cópias) dos exames complementares, aos quais os próprios trabalhadores forem submetidos, assim como do Atestado de Saúde Ocupacional;
 
-XIII - assegurar aos portadores de deficiências ou doenças orgânicas condições detrabalho compatíveis com sua limitação.
+XIII - assegurar aos portadores de deficiências ou doenças orgânicas condições de trabalho compatíveis com sua limitação.
 
-**Art. 74** - A autoridade de vigilância terá a prerrogativa de exigir o cumprimento das Normas Técnicas Específicas relativas à defesa da saúde dotrabalhador.
+**Art. 74** - A autoridade de vigilância terá a prerrogativa de exigir o cumprimento das Normas Técnicas Específicas relativas à defesa da saúde do trabalhador.
 
-**Parágrafo único** - Em caráter complementar ou na ausência de Norma Técnica Específica, a autoridade de vigilância terá a prerrogativa de adotar normas, preceitose recomendações de organismos nacionais e internacionais referentes à proteção àsaúde dos trabalhadores.
+**Parágrafo único** - Em caráter complementar ou na ausência de Norma Técnica Específica, a autoridade de vigilância terá a prerrogativa de adotar normas, preceitos e recomendações de organismos nacionais e internacionais referentes à proteção à saúde dos trabalhadores.
 
-**Art. 75** - Cabe ao Conselho Municipal de Saúde criar emanterComissões Intersetoriais de Saúde do Trabalhador (CIST) a ele subordinadas.
+**Art. 75** - Cabe ao Conselho Municipal de Saúde criar e manter Comissões Intersetoriais de Saúde do Trabalhador (CIST) a ele subordinadas.
 
 ##### SEÇÃO III — Da Saúde da Mulher
 
-**Art. 76** - A saúde da mulher é resultante das características degênero e de suas relações biopsicossociais, que se estabelecem durante toda a sua vida,dentro ou fora das relações de produção.
+**Art. 76** - A saúde da mulher é resultante das características de gênero e de suas relações biopsicossociais, que se estabelecem durante toda a sua vida,dentro ou fora das relações de produção.
 
 **Art. 77** - Cabe à Secretaria Municipal de Saúde:
 
@@ -749,25 +751,25 @@ II - cobrar de todos os serviços de saúde a integração de informações espe
 
 III - a divulgação de informações, quanto ao potencial dos serviços e a utilização pelas usuárias;
 
-IV - promover a articulação com órgãos de fiscalização do exercício profissionale outras entidades representativas da sociedade civil, para a definição e controle dos padrões éticos para pesquisa, ações e serviços de saúde da mulher.
+IV - promover a articulação com órgãos de fiscalização do exercício profissional e outras entidades representativas da sociedade civil, para a definição e controle dos padrões éticos para pesquisa, ações e serviços de saúde da mulher.
 
 **Art. 78** - São obrigações da Secretaria Municipal de Saúde:
 
-I - fiscalizar e controlar, através do sistema de vigilância, o atendimento dasmulheres em todas as situações, principalmente dando atenção às nosologiasfreqüentes;
+I - fiscalizar e controlar, através do sistema de vigilância, o atendimento das mulheres em todas as situações, principalmente dando atenção às nosologiasfreqüentes;
 
 II - fiscalizar para que o atendimento seja efetuado com igualdade e respeito a todas as mulheres, sem preconceitos ou privilégios de qualquer espécie;
 
 III - informar às pessoas assistidas sobre sua saúde;
 
-IV - comunicar ao Ministério Público e às demais autoridades competentes as situações de risco e agravos à saúde da mulher, resultantes de agressões eviolências;
+IV - comunicar ao Ministério Público e às demais autoridades competentes as situações de risco e agravos à saúde da mulher, resultantes de agressões e violências;
 
 V - utilizar critérios epidemiológicos na definição de prioridades, naalocaçãode recursos e na orientação programática das ações dirigidas às mulheres;
 
 VI - promover e realizar pesquisas sobre a saúde da mulher.
 
-**Art. 79** - A Secretaria Municipal de Saúde organizará os serviços demodo a evitar a duplicidade de meios para fins idênticos.
+**Art. 79** - A Secretaria Municipal de Saúde organizará os serviços de modo a evitar a duplicidade de meios para fins idênticos.
 
-**Art. 80** - Cabe ao Conselho Municipal de Saúde criar emanterComissões Intersetoriais de Saúde da Mulher (CISM) a ele subordinadas.
+**Art. 80** - Cabe ao Conselho Municipal de Saúde criar e manter Comissões Intersetoriais de Saúde da Mulher (CISM) a ele subordinadas.
 
 ##### SEÇÃO IV — Do Controle de Alimentos
 
@@ -775,7 +777,7 @@ VI - promover e realizar pesquisas sobre a saúde da mulher.
 
 I - denominação, definição e composição, compreendendo a descrição do alimento,o nome científico, quando houver, e os requisitos que permitam fixar um critério de qualidade;
 
-II - requisitos de higiene, compreendendo medidas sanitárias concretase demais disposições necessárias à obtenção de um alimento puro, comestível e de qualidade comercial;
+II - requisitos de higiene, compreendendo medidas sanitárias concretas e demais disposições necessárias à obtenção de um alimento puro, comestível e de qualidade comercial;
 
 III - aditivos intencionais que podem ser empregados, abrangendo a finalidade do emprego e o limite de adição;
 
@@ -785,19 +787,19 @@ V - requisitos relativos à rotulagem e apresentação do produto;
 
 VI - métodos de colheita de amostra, ensaio e análise do alimento.
 
-**§ 1º** - Os requisitos de higiene, adotados e observados, abrangerão também o padrãomicrobiológico do alimento e o limite residual de agrotóxicos e contaminantestoleráveis.
+**§ 1º** - Os requisitos de higiene, adotados e observados, abrangerão também o padrão micro biológico do alimento e o limite residual de agrotóxicos e contaminantestoleráveis.
 
-**§ 2º** - Os alimentos de fantasia ou artificiais, ou ainda não padronizados, deverãoobedecer, na sua composição, às especificações que tenham sido declarada se aprovadaspor ocasião do respectivo registro.
+**§ 2º** - Os alimentos de fantasia ou artificiais, ou ainda não padronizados, deverão obedecer, na sua composição, às especificações que tenham sido declarada se aprovadas por ocasião do respectivo registro.
 
-**§ 3º** - Os alimentos substitutos deverão ter aparência diferente daquelaalimentos naturais ou permitir, por outra forma, a sua identificação, de acordo com asdisposições da legislação vigente.
+**§ 3º** - Os alimentos substitutos deverão ter aparência diferente daquela alimentos naturais ou permitir, por outra forma, a sua identificação, de acordo com as disposições da legislação vigente.
 
-**Art. 82** - Caso ainda não exista padrão de identidade e estabelecido pelo órgão competente para determinado alimento, serão adotados ospreceitos bromatológicos constantes dos regulamentos federais vigentes e,na sua ausência, os dos regulamentos estaduais pertinentes, ou as normas e padrõesinternacionalmente aceitos.
+**Art. 82** - Caso ainda não exista padrão de identidade e estabelecido pelo órgão competente para determinado alimento, serão adotados os preceitos bromatológicos constantes dos regulamentos federais vigentes e,na sua ausência, os dos regulamentos estaduais pertinentes, ou as normas e padrões internacionalmente aceitos.
 
-**Art. 83** - Só poderão ser expostos ao consumo alimentoque:
+**Art. 83** - Só poderão ser expostos ao consumo alimento que:
 
 I - estejam em perfeito estado de conservação;
 
-II - não sejam nocivos à saúde, não tenham o valor nutritivo prejudicado e nãoapresentem aspecto repugnante;
+II - não sejam nocivos à saúde, não tenham o valor nutritivo prejudicado e não apresentem aspecto repugnante;
 
 III - sejam provenientes ou se encontrem em estabelecimentos licenciados pelo órgão competente;
 
@@ -805,13 +807,13 @@ IV - obedeçam às disposições da legislação federal e estadual vigentes,ao 
 
 **Art. 84** - Os alimentos destinados ao consumo imediato,sofrido processo de cocção, só poderão ser expostos à venda devidamente protegidos.
 
-**Art. 85** - Os alimentos e produtos destinados ao consumo humanodeverão ser produzidos, acondicionados, armazenados e transportados de acordo com norma técnica específica, devendo ser mantidos distantes de produtos que possamcontaminá-losou alterar suas características.
+**Art. 85** - Os alimentos e produtos destinados ao consumo humano deverão ser produzidos, acondicionados, armazenados e transportados de acordo com norma técnica específica, devendo ser mantidos distantes de produtos que possamcontaminá-losou alterar suas características.
 
 **Art. 86**. É vedado:
 
-I - reaproveitar vasilhame de saneantes, seus congêneres e de outros produtos capazesde produzir danos à saúde para o envasilhamento de alimentos, bebidas e produtosdietéticos;
+I - reaproveitar vasilhame de saneantes, seus congêneres e de outros produtos capazes de produzir danos à saúde para o envasilhamento de alimentos, bebidas e produtosdietéticos;
 
-II - fraudar, falsificar ou adulterar alimentos e outros produtos de interesse àsaúde;
+II - fraudar, falsificar ou adulterar alimentos e outros produtos de interesse à saúde;
 
 III - expor ao consumo alimento que:
 
@@ -825,7 +827,7 @@ d) estiver fora dos padrões estabelecidos por lei.
 
 IV - expor à venda em estabelecimento de gêneros alimentícios, tubérculos, bulbos,rizomas, sementes e grãos em estado de germinação;
 
-V - entregar ao consumo, desviar, alterar ou substituir, total ou parcialmente, oalimento interditado.
+V - entregar ao consumo, desviar, alterar ou substituir, total ou parcialmente, o alimento interditado.
 
 **Art. 87** - Não poderão ser comercializados os alimentos
 
@@ -833,23 +835,23 @@ I - provierem de estabelecimento não licenciado pelo órgão competente,quando 
 
 II - não possuírem registro no órgão federal competente, quando a ele sujeitos;
 
-III - não estiverem rotulados, quando obrigados à exigência, ou quandodesobrigados,não puder ser comprovada a sua procedência;
+III - não estiverem rotulados, quando obrigados à exigência, ou quando desobrigados,não puder ser comprovada a sua procedência;
 
 IV - estiverem rotulados em desacordo com a legislação vigente.
 
-**Art. 88** - Em todas as fases de seu processamento, das fontes de produção até o consumidor, o alimento deve estar livre e protegido de contaminaçãofísica, química e biológica, proveniente do homem, dos animais e do meio ambiente.
+**Art. 88** - Em todas as fases de seu processamento, das fontes de produção até o consumidor, o alimento deve estar livre e protegido de contaminação física, química e biológica, proveniente do homem, dos animais e do meio ambiente.
 
-**§ 1º** - Os produtos, substâncias, insumos ou outros devem ser oriundos de fontesaprovadas ou autorizadas pela autoridade sanitária e se apresentarem em perfeitascondições de consumo ou uso.
+**§ 1º** - Os produtos, substâncias, insumos ou outros devem ser oriundos de fontes aprovadas ou autorizadas pela autoridade sanitária e se apresentarem em perfeitas condições de consumo ou uso.
 
 **§ 2º** - Os alimentos perecíveis devem ser transportados, armazenados oudepositadossob condições de temperatura, umidade, ventilação e luminosidade que os protejam dedeteriorações.
 
-**Art. 89** - A distribuição de amostras grátis de alimentos infantis,mamadeiras e bicos somente será permitida aos profissionais de saúde na época delançamento e nas campanhas promocionais.
+**Art. 89** - A distribuição de amostras grátis de alimentos infantis,mamadeiras e bicos somente será permitida aos profissionais de saúde na época de lançamento e nas campanhas promocionais.
 
-**Art. 90** - Os estabelecimentos de comércio de aves e outros pequenosanimais vivos deverão ter um responsável técnico Médico Veterinário.
+**Art. 90** - Os estabelecimentos de comércio de aves e outros pequenos animais vivos deverão ter um responsável técnico Médico Veterinário.
 
-**Parágrafo único** - É vedado a tais estabelecimentos tanto o abate como aanimais abatidos.
+**Parágrafo único** - É vedado a tais estabelecimentos tanto o abate como a animais abatidos.
 
-**Art. 91** - É obrigatória a existência de água, em condiçõesjulgadas satisfatórias pelo órgão competente, para a irrigação do terrenoe/ou regados cultivos.
+**Art. 91** - É obrigatória a existência de água, em condições julgadas satisfatórias pelo órgão competente, para a irrigação do terreno e/ou regados cultivos.
 
 **Parágrafo único** - A juízo da autoridade sanitária, poderá ser determinado o tratamento da água ou desinfecção das hortaliças e frutas rasteiras no próprio estabelecimento produtor, por método aprovado.
 
@@ -857,75 +859,75 @@ IV - estiverem rotulados em desacordo com a legislação vigente.
 
 I - o emprego, como adubo, de dejetos humanos e estrume não humificado;
 
-II - a utilização de águas contaminadas ou suscetíveis de sofrer contaminação poresgotos e efluentes de fossas sépticas, bem como as que contenham agentespatogênicos ecom produtos químicos em concentrações nocivas à saúde.
+II - a utilização de águas contaminadas ou suscetíveis de sofrer contaminação por esgotos e efluentes de fossas sépticas, bem como as que contenham agentespatogênicos ecom produtos químicos em concentrações nocivas à saúde.
 
-**Art. 93** - O Poder Executivo definirá por decreto os estabelecimentoscujo alvará somente será concedido após aprovação por parte da SecretariaMunicipalde Saúde.
+**Art. 93** - O Poder Executivo definirá por decreto os estabelecimentos cujo alvará somente será concedido após aprovação por parte da Secretaria Municipal de Saúde.
 
-**Art. 94** - Será obrigatório o uso, por parte do vendedor ambulante dealimentos, de vestuário adequado e limpo.
+**Art. 94** - Será obrigatório o uso, por parte do vendedor ambulante de alimentos, de vestuário adequado e limpo.
 
 **Parágrafo único** - Os vendedores deverão manter-se rigorosamente asseados.
 
-**Art. 95** - Toda a água utilizada na manipulação ou preparo degêneros alimentícios, inclusive gelo, deverá provir da rede pública de abastecimentoou ser sanitariamente tratada com produtos à base de cloro.
+**Art. 95** - Toda a água utilizada na manipulação ou preparo de gêneros alimentícios, inclusive gelo, deverá provir da rede pública de abastecimento ou ser sanitariamente tratada com produtos à base de cloro.
 
 **Art. 96**. Os estabelecimentos deverão possuir normas de equipamentos e dispositivos em suas instalações que:
 
-I - garantam boas condições de higiene, sendo obrigatório o uso de recipientes defácil limpeza;
+I - garantam boas condições de higiene, sendo obrigatório o uso de recipientes de fácil limpeza;
 
-II - assegurem varredura úmida, aspiração ou outro método que evite a suspensão departículas, sendo proibido o uso de papel picado, areia, serragem ou outros afins nopiso;
+II - assegurem varredura úmida, aspiração ou outro método que evite a suspensão departículas, sendo proibido o uso de papel picado, areia, serragem ou outros afins no piso;
 
-III - proporcionem boas condições ambientais de iluminação e ventilação, sendoproibido o fumo, exceto em salas destinadas exclusivamente para este fim;
+III - proporcionem boas condições ambientais de iluminação e ventilação, sendo proibido o fumo, exceto em salas destinadas exclusivamente para este fim;
 
-IV - estabeleçam e assegurem a existência de áreas de circulação apropriadas aos fins a que se destinam, sendo proibido manter móveis, plantas, veículos, equipamentos ouobjetos estranhos no seu interior;
+IV - estabeleçam e assegurem a existência de áreas de circulação apropriadas aos fins a que se destinam, sendo proibido manter móveis, plantas, veículos, equipamentos ou objetos estranhos no seu interior;
 
 V - impeçam a entrada ou criadouro de quaisquer animais;
 
-VI - possibilitem a perfeita higienização de maquinários, equipamentose estrados em locais apropriados;
+VI - possibilitem a perfeita higienização de maquinários, equipamentos e estrados em locais apropriados;
 
 VII - garantam a proteção coletiva e individual de seus funcionários.
 
 **Art. 97** - Para fins de desinfecção e higienização dos estabelecimentos, deverão ser utilizadas substâncias e/ou produtos aprovados pelo órgão oficial competente e cuja utilização esteja regulamentada em legislação específica.
 
-**Art. 98** - Os proprietários e trabalhadores, mesmo os eventuais etemporários, dos estabelecimentos relacionados a alimentos e produtos destinados ao consumo humano apresentar-se-ão em satisfatórias condições de saúde e higiene,conforme estabelecido em Normas Técnicas Específicas (NTE).
+**Art. 98** - Os proprietários e trabalhadores, mesmo os eventuais e temporários, dos estabelecimentos relacionados a alimentos e produtos destinados ao consumo humano apresentar-se-ão em satisfatórias condições de saúde e higiene,conforme estabelecido em Normas Técnicas Específicas (NTE).
 
-**Art. 99** - Nos estabelecimentos não será permitida a guarda ou avenda de substâncias que possam servir à alteração, adulteração ou falsificaçãodos alimentos.
+**Art. 99** - Nos estabelecimentos não será permitida a guarda ou a venda de substâncias que possam servir à alteração, adulteração ou falsificação dos alimentos.
 
-**Parágrafo único** - Só será permitida nos estabelecimentos de consumo ou venda dealimentos o comércio de saneantes, desinfetantes e produtos similares, quando o estabelecimento interessado possuir local apropriado e separado.
+**Parágrafo único** - Só será permitida nos estabelecimentos de consumo ou venda de alimentos o comércio de saneantes, desinfetantes e produtos similares, quando o estabelecimento interessado possuir local apropriado e separado.
 
-**Art. 100** - É proibida a entrada de pessoas estranhas nos locais de elaboração, fracionamento, acondicionamento, depósito ou armazenamento dealimentos.
+**Art. 100** - É proibida a entrada de pessoas estranhas nos locais de elaboração, fracionamento, acondicionamento, depósito ou armazenamento de alimentos.
 
-**Parágrafo único** - Excetuam-se as pessoas que, pela natureza de suas atividades, taiscomo entrega de mercadoria, consertos ou visita sanitária, sejam obrigadasreferidos locais, estando, todavia, sujeitas às disposições referentes à higiene do pessoal.
+**Parágrafo único** - Excetuam-se as pessoas que, pela natureza de suas atividades, tais como entrega de mercadoria, consertos ou visita sanitária, sejam obrigadas referidos locais, estando, todavia, sujeitas às disposições referentes à higiene do pessoal.
 
-**Art. 101** - Os utensílios, aparelhos, vasilhames e outros materiaisempregados no preparo, fabrico, manipulação, acondicionamento, transporte,distribuição, depósito, conservação e venda de gêneros alimentícios deverão ser de materiais inócuos e mantidos em perfeito estado de limpeza e conservação.
+**Art. 101** - Os utensílios, aparelhos, vasilhames e outros materiais empregados no preparo, fabrico, manipulação, acondicionamento, transporte,distribuição, depósito, conservação e venda de gêneros alimentícios deverão ser de materiais inócuos e mantidos em perfeito estado de limpeza e conservação.
 
-**Art - 102** - Os vasilhames ou frascos de retorno, destinados aalimentos, devem ser inspecionados antes e após as operações de lavagem edesinfecção, as quais se realizarão de acordo com processos aprovados pelo competente.
+**Art - 102** - Os vasilhames ou frascos de retorno, destinados a alimentos, devem ser inspecionados antes e após as operações de lavagem e desinfecção, as quais se realizarão de acordo com processos aprovados pelo competente.
 
 **Parágrafo único** - É proibida a reutilização de embalagens não suscetíveis à limpeza e desinfecção.
 
 **Art. 103** - É proibido elaborar, extrair, fabricar, manipular,armazenar, fracionar, vender ou servir alimentos em instalações inadequadas para a finalidade e que possam determinar a perda ou impropriedade dos produtos para o consumo,prejuízos à saúde ou à segurança do trabalho.
 
-**Art. 104** - Todo o estabelecimento que servir alimentossituação transitória de emergência, não contar com instalações adequadas eeficientes para a limpeza e desinfecção dos utensílios e recipientes deverá operar com os de tipo descartável.
+**Art. 104** - Todo o estabelecimento que servir alimentos situação transitória de emergência, não contar com instalações adequadas e eficientes para a limpeza e desinfecção dos utensílios e recipientes deverá operar com os de tipo descartável.
 
 **§ 1º** - Os utensílios e recipientes descartáveis não poderão ser reutilizados.
 
-**§ 2º** - O emprego de utensílios e recipientes descartáveis é obrigatóriocomércio ambulante de alimentos e outras modalidades congêneres.
+**§ 2º** - O emprego de utensílios e recipientes descartáveis é obrigatório comércio ambulante de alimentos e outras modalidades congêneres.
 
 ##### SEÇÃO V — Do Controle do Sangue
 
-**Art. 105** - Os estabelecimentos hemoterápicos realizarão,obrigatoriamente, em todas as amostras, provas sorológicas para pesquisasde sífilis,doença de Chagas, hepatite B, hepatite C e AIDS, cujos resultados serão anotados emfichários e livros próprios.
+**Art. 105** - Os estabelecimentos hemoterápicos realizarão,obrigatoriamente, em todas as amostras, provas sorológicas para pesquisas de sífilis,doença de Chagas, hepatite B, hepatite C e AIDS, cujos resultados serão anotados emfichários e livros próprios.
 
 **§ 1º** - Recomenda-se a realização de duas provas sorológicas adequadas e dentre as metodologias de maior sensibilidade existente.
 
-**§ 2º** - Novos procedimentos e testes laboratoriais para outras doençastransmissíveis poderão vir a ser executados sempre que houver necessidade,ou disposição em legislação pertinente.
+**§ 2º** - Novos procedimentos e testes laboratoriais para outras doenças transmissíveis poderão vir a ser executados sempre que houver necessidade,ou disposição em legislação pertinente.
 
-**Art. 106** - Os exames sorológicos para controle de sangue coletadopoderão ser executados fora dos estabelecimentos hemoterápicos por unidades oulaboratórios devidamente autorizados pelo SMVS, mediante convênio ou contrato.
+**Art. 106** - Os exames sorológicos para controle de sangue coleta do poderão ser executados fora dos estabelecimentos hemoterápicos por unidades ou laboratórios devidamente autorizados pelo SMVS, mediante convênio ou contrato.
 
-**Art. 107** - Os estabelecimentos hemoterápicos terão livro próprio,com folhas numeradas e datadas, para o registro diário de entrada, saída esangue e hemoderivados.
+**Art. 107** - Os estabelecimentos hemoterápicos terão livro próprio,com folhas numeradas e datadas, para o registro diário de entrada, saída e sangue e hemoderivados.
 
 **§ 1º** - O livro de que trata este artigo permanecerá obrigatoriamente no estabelecimento, sendo assinado pelo farmacêutico responsável.
 
 **§ 2º** - Nos estabelecimentos hemoterápicos que possuírem sistema eletrônico de processamento de dados, o registro em livro próprio poderá ser feito em fitasmagnéticas ou em disquetes, que ficarão ali arquivados.
 
-**Art. 108** - Os estabelecimentos hemoterápicos deverão manter, durante180 (cento e oitenta) dias, uma soroteca, conservando 5cm cúbicos de sangue e/ouderivados de cada doação ou unidade recebida, em recipientes apropriados,hermeticamentefechados e lacrados, devidamente identificados, armazenados em refrigerador dotado demonitoração de temperatura.
+**Art. 108** - Os estabelecimentos hemoterápicos deverão manter, durante180 (cento e oitenta) dias, uma soroteca, conservando 5cm cúbicos de sangue e/ou derivados de cada doação ou unidade recebida, em recipientes apropriados,hermeticamentefechados e lacrados, devidamente identificados, armazenados em refrigerador dotado demonitoração de temperatura.
 
 **Art. 109**. Os estabelecimentos hemoterápicos manterão arquivados emfichário próprio, em ordem cronológica, por cinco anos, os comprovantes dos procedimentos efetuados.
 
@@ -939,37 +941,37 @@ VII - garantam a proteção coletiva e individual de seus funcionários.
 
 ##### SEÇÃO VI — Do Controle de Produtos de Interesse à Saúde
 
-**Art. 112** - Nenhum estabelecimento industrial de fabrico oumanipulação de drogas e de outros produtos químicos que interessam à medicina e àsaúde pública poderá funcionar sem prévia licença da autoridade sanitáriacompetentee sem ter, na sua direção técnica, um farmacêutico devidamente habilitado.
+**Art. 112** - Nenhum estabelecimento industrial de fabrico ou manipulação de drogas e de outros produtos químicos que interessam à medicina e à saúde pública poderá funcionar sem prévia licença da autoridade sanitária competente e sem ter, na sua direção técnica, um farmacêutico devidamente habilitado.
 
 **Parágrafo único** - Os estabelecimentos referidos no "caput" deverão manter,em cada um de seus setores de atividade, todo material necessário à avaliação da identidade, produção e qualidade dos produtos.
 
-**Art. 113** - Todo estabelecimento industrial e/ou comercial, atacadistae/ou varejista de substâncias e medicamentos controlados só poderá industrializar ecomercializar substâncias e produtos sujeitos ao controle sanitário especial, desde que:
+**Art. 113** - Todo estabelecimento industrial e/ou comercial, atacadista e/ou varejista de substâncias e medicamentos controlados só poderá industrializar e comercializar substâncias e produtos sujeitos ao controle sanitário especial, desde que:
 
 I - registre as entradas e saídas destas substâncias e produtos, conforme orientação da autoridade sanitária competente e legislação pertinente;
 
 II - guarde em local ou armário com chave substâncias e produtos.
 
-**Art. 114**. Os sais, reativos, matérias-primas, substâncias e produtosutilizados conterão, obrigatoriamente, nas embalagens, o número de lote ou data de fabricação, o prazo de validade e o número de registro no órgão sanitáriocompetente, sem prejuízo das demais exigências legais.
+**Art. 114**. Os sais, reativos, matérias-primas, substâncias e produtos utilizados conterão, obrigatoriamente, nas embalagens, o número de lote ou data de fabricação, o prazo de validade e o número de registro no órgão sanitário competente, sem prejuízo das demais exigências legais.
 
 **Art. 115**. É proibido:
 
-I - aviar receitas em desacordo com a prescrição médica, veterinária ouodontológica, ou contrariando expressa determinação legal;
+I - aviar receitas em desacordo com a prescrição médica, veterinária ou odontológica, ou contrariando expressa determinação legal;
 
 II - aviar receitas em código em farmácias públicas, que atendam diretamente ao consumidor;
 
 III - prescrever receituário, prontuário e assemelhados de natureza médica,odontológica ou veterinária, em desacordo com a legislação vigente;
 
-IV - fabricar ou manipular, anunciar ou vender preparados secretos e atribuir aoslicenciados propriedades curativas ou higiênicas que não tenham sido mencionadas naslicenças, relatórios, rótulos e bulas respectivas;
+IV - fabricar ou manipular, anunciar ou vender preparados secretos e atribuir aos licenciados propriedades curativas ou higiênicas que não tenham sido mencionadas nas licenças, relatórios, rótulos e bulas respectivas;
 
-V - fornecer, vender ou praticar atos de comércio em relação a medicamentos, drogase correlatos sujeitos à prescrição médica, sem observância dessa exigênciacontrariando as normas legais vigentes.
+V - fornecer, vender ou praticar atos de comércio em relação a medicamentos, drogas e correlatos sujeitos à prescrição médica, sem observância dessa exigênciacontrariando as normas legais vigentes.
 
-**Art - 116**. É vedada qualquer modalidade de comercialização desangue e derivados, placentas, órgãos, glândulas ou hormônios, bem como quaisquersubstâncias ou partes do corpo humano.
+**Art - 116**. É vedada qualquer modalidade de comercialização de sangue e derivados, placentas, órgãos, glândulas ou hormônios, bem como quaisquer substâncias ou partes do corpo humano.
 
 **Art. 117** - A distribuição de amostras grátis de medicamentos sóserá permitida exclusivamente aos profissionais de saúde, sendo vedada a distribuição de produtos que contenham substâncias entorpecentes ou psicotrópicos.
 
-**Parágrafo único** - Os estabelecimentos comerciais não poderão manter, distribuir edispensar amostras grátis de substâncias e produtos destinados à distribuiçãogratuita pelos órgãos integrantes do Sistema Único de Saúde.
+**Parágrafo único** - Os estabelecimentos comerciais não poderão manter, distribuir e dispensar amostras grátis de substâncias e produtos destinados à distribuição gratuita pelos órgãos integrantes do Sistema Único de Saúde.
 
-**Art. 118** - As substâncias e produtos de interesse da saúde,importados ou não, somente serão entregues ao consumo após seu registro junto ao órgão oficial competente, em embalagens originais ou em outras previamentepelo referido órgão.
+**Art. 118** - As substâncias e produtos de interesse da saúde,importados ou não, somente serão entregues ao consumo após seu registro junto ao órgão oficial competente, em embalagens originais ou em outras previamente pelo referido órgão.
 
 **Art. 119.** É vedado:
 
@@ -977,119 +979,119 @@ I - expor à venda ou entregar ao consumo produtos de interesse da saúde, cujo 
 
 II - extrair, produzir, fabricar, transformar, preparar, manipular, fracionar,purificar, embalar ou , transportar ou utilizar produtos ou resíduos perigosos, tóxicos,explosivos inflamáveis, corrosivos, emissores de radiações ionizantes, contrariando a legislação em vigor;
 
-III - fabricar, operar, comercializar máquinas ou equipamentos que ofereçam risco àsaúde.
+III - fabricar, operar, comercializar máquinas ou equipamentos que ofereçam risco à saúde.
 
-**Art. 120** - O comércio de drogas, medicamentos e insumosfarmacêuticos só poderá ser exercido, mediante responsabilidade técnica defarmacêutico legalmente habilitado e sejam cumpridas as determinações da legislação federal pertinente.
+**Art. 120** - O comércio de drogas, medicamentos e insumos farmacêuticos só poderá ser exercido, mediante responsabilidade técnica de farmacêutico legalmente habilitado e sejam cumpridas as determinações da legislação federal pertinente.
 
-**Art. 121**. Os produtos de higiene, cosméticos, perfumescongêneres que interessam à medicina e à saúde pública somente poderão serfabricados, manipulados, beneficiados, acondicionados e expostos à venda,após teremsido licenciados nos órgãos competentes.
+**Art. 121**. Os produtos de higiene, cosméticos, perfumes congêneres que interessam à medicina e à saúde pública somente poderão ser fabricados, manipulados, beneficiados, acondicionados e expostos à venda,após terem sido licenciados nos órgãos competentes.
 
 ##### SEÇÃO VII — Do Controle Epidemiológico
 
-**Art. 122** - As instituições do Poder Público, os estabelecimentos de atenção e assistência à saúde, estabelecimentos de interesse da saúde, quer seja no setor agropecuário, industrial, comercial ou de prestação de serviços e outros, e os profissionais de saúde e os cidadãos relacionados pela autoridade de vigilânciaepidemiológica deverão, quando solicitados, colaborar no desenvolvimento de ações e medidas necessárias para a promoção e proteção da saúde pública e controledoenças e agravos.
+**Art. 122** - As instituições do Poder Público, os estabelecimentos de atenção e assistência à saúde, estabelecimentos de interesse da saúde, quer seja no setor agropecuário, industrial, comercial ou de prestação de serviços e outros, e os profissionais de saúde e os cidadãos relacionados pela autoridade de vigilância epidemiológica deverão, quando solicitados, colaborar no desenvolvimento de ações e medidas necessárias para a promoção e proteção da saúde pública e controle doenças e agravos.
 
-**Art. 123** - Constituem objeto de notificação compulsória os casossuspeitos ou confirmados de doenças, que devido a sua magnitude, transcendência evulnerabilidade, sejam considerados prioritários pelos órgãos públicos responsáveispela saúde pública do Município, Estado e União.
+**Art. 123** - Constituem objeto de notificação compulsória os casos suspeitos ou confirmados de doenças, que devido a sua magnitude, transcendência e vulnerabilidade, sejam considerados prioritários pelos órgãos públicos responsáveis pela saúde pública do Município, Estado e União.
 
 **§ 1º** - É obrigatória a notificação ao SMVS dos óbitos decorrentes de doenças de notificação compulsória e outros agravos à saúde.
 
-**§ 2º** - A notificação compulsória das doenças e outros agravos poderá ser feitapor qualquer cidadão, sendo obrigatória aos profissionais de saúde e a todos os serviços de atenção e assistência à saúde, quer públicos ou privados.
+**§ 2º** - A notificação compulsória das doenças e outros agravos poderá ser feita por qualquer cidadão, sendo obrigatória aos profissionais de saúde e a todos os serviços de atenção e assistência à saúde, quer públicos ou privados.
 
 **§ 3º** - A notificação compulsória de casos de doenças tem caráter sigiloso.
 
 **§ 4º** - Excepcionalmente, a identificação do paciente poderá ser feita em caso de autoridade sanitária municipal deverá, imediatamente, tomar medidas pertinentes,podendo, inclusive, ser providenciado o fechamento total ou parcial do estabelecimento,centro de reuniões ou diversão, escolas, creches e quaisquer locais abertos ao público,durante o tempo julgado necessário por aquela autoridade.
 
-**Parágrafo único** - Poderá a autoridade sanitária requisitar o auxílio estadual ou federal para a execução das medidas necessárias ao controle de doenças e agravos àsaúde.
+**Parágrafo único** - Poderá a autoridade sanitária requisitar o auxílio estadual ou federal para a execução das medidas necessárias ao controle de doenças e agravos à saúde.
 
-**Art. 125** - O isolamento domiciliar estará sujeito à vigilânciadireta da autoridade sanitária, a fim de garantir a execução das medidas de controle necessárias e o tratamento clínico, que poderá ficar a cargo de profissional de saúde de livre escolha do doente.
+**Art. 125** - O isolamento domiciliar estará sujeito à vigilância direta da autoridade sanitária, a fim de garantir a execução das medidas de controle necessárias e o tratamento clínico, que poderá ficar a cargo de profissional de saúde de livre escolha do doente.
 
 **§ 1º** - O período de isolamento, em cada caso particular, será determinado pela autoridade sanitária, tendo em vista os interesses da saúde coletiva.
 
-**§ 2º** - A autoridade sanitária fornecerá, para efeitos legais, documentoscomprobatórios de imposição e duração do isolamento.
+**§ 2º** - A autoridade sanitária fornecerá, para efeitos legais, documentos comprobatórios de imposição e duração do isolamento.
 
-**Art. 126** - É dever de todo cidadão submeter-se à vacinaçãoobrigatória, assim como as crianças e adolescentes sob sua guarda ou responsabilidade.
+**Art. 126** - É dever de todo cidadão submeter-se à vacinação obrigatória, assim como as crianças e adolescentes sob sua guarda ou responsabilidade.
 
-**Art. 127** - A comprovação da obrigatoriedade da vacinaserá feitapor atestado de vacinação padronizado pelo Ministério da Saúde e emitido pelos serviços de saúde que aplicarem as vacinas.
+**Art. 127** - A comprovação da obrigatoriedade da vacina será feita por atestado de vacinação padronizado pelo Ministério da Saúde e emitido pelos serviços de saúde que aplicarem as vacinas.
 
-**Art. 128** - Toda pessoa vacinada deverá receber o correspondenteatestado, a fim de satisfazer exigências legais.
+**Art. 128** - Toda pessoa vacinada deverá receber o correspondente atestado, a fim de satisfazer exigências legais.
 
-**Parágrafo único** - Em situações excepcionais, a autoridade sanitária poderádispensar a emissão do atestado.
+**Parágrafo único** - Em situações excepcionais, a autoridade sanitária poderá dispensar a emissão do atestado.
 
-**Art. 129** - Os atestados de vacinação obrigatória não poderão serretidos, sob qualquer motivo, por pessoa física ou jurídica.
+**Art. 129** - Os atestados de vacinação obrigatória não poderão ser retidos, sob qualquer motivo, por pessoa física ou jurídica.
 
-**Art. 130** - O atestado de óbito deverá ser preenchido em formuláriopróprio, padronizado, sendo documento indispensável para o sepultamento.
+**Art. 130** - O atestado de óbito deverá ser preenchido em formulário próprio, padronizado, sendo documento indispensável para o sepultamento.
 
 **Art. 131** - As declarações de nascidos vivos corresponderão a umneonato.
 
 **§ 1º** - Na hipótese de gestação dupla ou múltipla, deverá ser preenchida Declaração de Nascimento para cada produto desta gestação
 
-**§ 2º** - Quando o nascimento ocorrido no domicílio ou via pública não contar com atendimento neonatal imediato em serviço de saúde, a DN será preenchida pelo Cartóriode Registro Civil em 03 (três) vias.
+**§ 2º** - Quando o nascimento ocorrido no domicílio ou via pública não contar com atendimento neonatal imediato em serviço de saúde, a DN será preenchida pelo Cartório de Registro Civil em 03 (três) vias.
 
-**§ 3º** - Quando o nascimento ocorrido for a nível hospitalar, a DN deverápreenchida por profissional de medicina ou de enfermagem.
+**§ 3º** - Quando o nascimento ocorrido for a nível hospitalar, a DN deverá preenchida por profissional de medicina ou de enfermagem.
 
 **Art. 132** - Para cada natimorto, em qualquer tipo de gestação,deverá ser preenchida a Declaração de Óbito (DO) como óbito fetal.
 
-**Art. 133** - É obrigatório notificar ao SMVS para registro os casos denascidos vivos e natimortos, portadores de mal formações congênitas, atestado por profissional competente.
+**Art. 133** - É obrigatório notificar ao SMVS para registro os casos de nascidos vivos e natimortos, portadores de mal formações congênitas, atestado por profissional competente.
 
 **Art. 134** - A recuperação de qualquer via extraviada dade Nascimento somente poderá ser obtida por fotocópia autenticada da primeira via, sendo vedado o preenchimento de nova declaração para o mesmo nascimento.
 
 ##### SEÇÃO VIII — Da Higiene da Criação de Animais e do Controle de Zoonoses
 
-**Art. 135** - É vedada a criação e manutenção de animaiscomfinalidade comercial nas áreas urbanas e de expansão urbana do Município.
+**Art. 135** - É vedada a criação e manutenção de animais com finalidade comercial nas áreas urbanas e de expansão urbana do Município.
 
 **§ 1º** - Só serão permitidas criações de cães, gatos e pássaros ornamentais,licenciadas pelo Poder Público Municipal.
 
-**§ 2º** - Excetuam-se da proibição do "caput" deste artigo os estabelecimentos licenciados para alojamento, treinamento, competição e venda deanimais.
+**§ 2º** - Excetuam-se da proibição do "caput" deste artigo os estabelecimentos licenciados para alojamento, treinamento, competição e venda de animais.
 
 **§ 3º** - Criações de subsistência poderão ser permitidas desde que autorizadas pelo Poder Público Municipal e normatizadas por Norma Técnica Específica.
 
-**Art. 136** - Não são permitidos, em residência particular, a criação, o alojamento e a manutenção de animais que por sua espécie ou quantidadepossam causar incômodo ou risco de agravo à saúde da coletividade.
+**Art. 136** - Não são permitidos, em residência particular, a criação, o alojamento e a manutenção de animais que por sua espécie ou quantidade possam causar incômodo ou risco de agravo à saúde da coletividade.
 
-**§ 1º** - A criação, o alojamento e a manutenção de mais de 05 (cinco) animais, no total, das espécies canina e felina, com idade superior a 90 (noventa) dias,caracterizará o canil ou gatil de propriedade privada, cujo funcionamentoestarávinculado à liberação de alvará emitido pela Secretaria Municipal da Produção,Indústria e Comércio (SMIC).
+**§ 1º** - A criação, o alojamento e a manutenção de mais de 05 (cinco) animais, no total, das espécies canina e felina, com idade superior a 90 (noventa) dias,caracterizará o canil ou gatil de propriedade privada, cujo funcionamento estará vinculado à liberação de alvará emitido pela Secretaria Municipal da Produção,Indústria e Comércio (SMIC).
 
-**§ 2º.** Os canis e os gatis de propriedade privada somente poderão funcionar apósvistoria efetuada pelo técnico competente, em que serão examinadas as condições dealojamento e manutenção dos animais, destino dado aos resíduos (dejetos erestos de alimentação) e expedição de licença de funcionamento.
+**§ 2º.** Os canis e os gatis de propriedade privada somente poderão funcionar após vistoria efetuada pelo técnico competente, em que serão examinadas as condições de alojamento e manutenção dos animais, destino dado aos resíduos (dejetos e restos de alimentação) e expedição de licença de funcionamento.
 
 **§ 3º.** Os canis e gatis de que trata este artigo deverão possuir um responsável técnico médico veterinário que ateste pelas boas condições dos animais ali
 
-**Art. 137** - São proibidas, salvo em situações excepcionais, a juízodo órgão responsável, a criação, a manutenção e o alojamento de animais selvagensda fauna exótica.
+**Art. 137** - São proibidas, salvo em situações excepcionais, a juízo do órgão responsável, a criação, a manutenção e o alojamento de animais selvagensda fauna exótica.
 
-**Art. 138** - Toda e qualquer instalação destinada à criação,manutenção e produção de animais será construída, mantida e operada em condiçõessanitárias adequadas, que não causem incômodo à população e estejam situadas em zonarural ou urbana.
+**Art. 138** - Toda e qualquer instalação destinada à criação,manutenção e produção de animais será construída, mantida e operada em condições sanitárias adequadas, que não causem incômodo à população e estejam situadas em zona rural ou urbana.
 
 **Art. 139** - Os restos de alimentos destinados à alimentação decriações de animais domésticos com fins comerciais e de subsistência deverão sersanitariamente tratados.
 
-**Art. 140** - É proibida a permanência de animais nos recintos e locaispúblicos ou privados, de uso coletivo, cinemas, teatros, clubes esportivosestabelecimentos comerciais, industriais e de saúde, escolas, piscinas, feiras e"playgrounds".
+**Art. 140** - É proibida a permanência de animais nos recintos e locais públicos ou privados, de uso coletivo, cinemas, teatros, clubes esportivos estabelecimentos comerciais, industriais e de saúde, escolas, piscinas, feiras e"playgrounds".
 
 **Parágrafo único** - Excetuam-se da proibição referida no "caput", os locais, recintos e estabelecimentos, legal e adequadamente instalados, destinados à criação, pesquisa, venda, treinamento, competição, alojamento, tratamento,exposição, exibição e abate de animais.
 
 **Art. 141** - É proibida a permanência de animais soltosou amarradosnas vias e logradouros públicos ou locais de livre acesso ao público.
 
-**Art. 142** - É proibido o passeio de cães nas vias e logradourospúblicos, exceto com uso adequado de coleira e guia, conduzidos por pessoas com idade eforça suficientes para controlar os movimentos do animal.
+**Art. 142** - É proibido o passeio de cães nas vias e logradouros públicos, exceto com uso adequado de coleira e guia, conduzidos por pessoas com idade e força suficientes para controlar os movimentos do animal.
 
-**Parágrafo único** - Os cães mordedores e bravios somente poderão sair àsruas usandofocinheiras.
+**Parágrafo único** - Os cães mordedores e bravios somente poderão sair às ruas usandofocinheiras.
 
-**Art. 143** - É proibida a exibição de toda e qualquer espécie deanimal selvagem, ainda que domesticado, em vias públicas.
+**Art. 143** - É proibida a exibição de toda e qualquer espécie de animal selvagem, ainda que domesticado, em vias públicas.
 
-**Art. 144** - Os danos causados por animais serão de responsabilidade deseus proprietários, respondendo solidariamente aqueles a quem foi conferida a guarda, em conformidade com o art. 1527 do Código Civil Brasileiro.
+**Art. 144** - Os danos causados por animais serão de responsabilidade de seus proprietários, respondendo solidariamente aqueles a quem foi conferida a guarda, em conformidade com o art. 1527 do Código Civil Brasileiro.
 
-**Art. 145** - Será de responsabilidade dos proprietáriosa manutenção dos animais em perfeitas condições de alojamento, alimentação, saúde e bem-estar, bem como as providências pertinentes à remoção dos dejetos por eles deixados nas viaspúblicas.
+**Art. 145** - Será de responsabilidade dos proprietários a manutenção dos animais em perfeitas condições de alojamento, alimentação, saúde e bem-estar, bem como as providências pertinentes à remoção dos dejetos por eles deixados nas vias públicas.
 
 **§ 1º** - Os animais não mais desejados por seus proprietários serão encaminhados ao órgão sanitário responsável.
 
 **§ 2º** - Em caso de falecimento do animal, caberá ao proprietário a disposição adequada do cadáver ou seu encaminhamento ao serviço municipal competente.
 
-**§ 3º** - A remoção de animais mortos poderá ser realizada em propriedadesmediante solicitação do proprietário do animal e pagamento das despesas decorrentes da execução do serviço.
+**§ 3º** - A remoção de animais mortos poderá ser realizada em propriedades mediante solicitação do proprietário do animal e pagamento das despesas decorrentes da execução do serviço.
 
 **Art. 146** - VETADO.
 
-**Art. 147** - Será recolhido ou sacrificado o animal que,técnico competente, apresentar doença que venha causar risco à saúde pública ouperigo à integridade física de pessoas ou outros animais.
+**Art. 147** - Será recolhido ou sacrificado o animal que,técnico competente, apresentar doença que venha causar risco à saúde pública ou perigo à integridade física de pessoas ou outros animais.
 
-**Parágrafo único.** Em caso de sintomatologia clínica de raiva, o animal deverá serprontamente isolado e/ou sacrificado, caso em que seu cérebro será encaminhado a umlaboratório oficial.
+**Parágrafo único.** Em caso de sintomatologia clínica de raiva, o animal deverá ser prontamente isolado e/ou sacrificado, caso em que seu cérebro será encaminhado a um laboratório oficial.
 
-**Art. 148** - Os depósitos de cereais, grãos, rações ou forragensserão construídos e mantidos de forma a evitar condições de proliferação de roedoresou outros animais.
+**Art. 148** - Os depósitos de cereais, grãos, rações ou forragensserão construídos e mantidos de forma a evitar condições de proliferação de roedores ou outros animais.
 
-**Art. 149** - Os estabelecimentos que estoquem ou comercializempneumáticos serão obrigados a mentê-los permanentemente isentos de coleçõeslíquidas, de forma a evitar a proliferação de mosquitos.
+**Art. 149** - Os estabelecimentos que estoquem ou comercializempneumáticos serão obrigados a mentê-los permanentemente isentos de coleções líquidas, de forma a evitar a proliferação de mosquitos.
 
-**Art. 150** - É proibida a aplicação de raticidas, produtos químicospara desinsetização ou atividade congênere, agrotóxicos e demais substânciasprejudiciais à saúde, em estabelecimentos de prestação de serviços de interesse paraa saúde, estabelecimentos industriais e comerciais e demais locais de trabalho, galerias,porões, sótãos ou locais de possível comunicação com residências ou outrosfreqüentados por pessoas ou animais, sem os procedimentos necessários paraintoxicações ou outros danos à saúde.
+**Art. 150** - É proibida a aplicação de raticidas, produtos químicos para desinsetização ou atividade congênere, agrotóxicos e demais substâncias prejudiciais à saúde, em estabelecimentos de prestação de serviços de interesse para a saúde, estabelecimentos industriais e comerciais e demais locais de trabalho, galerias,porões, sótãos ou locais de possível comunicação com residências ou outrosfreqüentados por pessoas ou animais, sem os procedimentos necessários paraintoxicações ou outros danos à saúde.
 
-**Art. 151** - Os estabelecimentos que fazem desinfecção,desinsetização e desratização só poderão usar produtos licenciados e devemum certificado do trabalho realizado, constando o nome e os caracteres dosmisturas que utilizarem.
+**Art. 151** - Os estabelecimentos que fazem desinfecção,desinsetização e desratização só poderão usar produtos licenciados e devem um certificado do trabalho realizado, constando o nome e os caracteres dos misturas que utilizarem.
 
 **§ 1º** - No caso de mistura, deverão ser fornecidas as proporções de seus componentes.
 
@@ -1101,43 +1103,43 @@ III - fabricar, operar, comercializar máquinas ou equipamentos que ofereçam ri
 
 ##### SEÇÃO IX — Do Controle sobre os Estabelecimentos de Saúde
 
-**Art. 153** - Ficam sujeitos ao controle da Secretaria Municipal de Saúde os estabelecimentos que exerçam atividades relacionadas com a saúde,empresas de limpeza e desinsetização, laboratórios de análise, hemocentros, hospitais,creches, casas de saúde, maternidades, clínicas médicas, dentárias, veterinárias,pronto-socorros odontológicos e congêneres, laboratórios e oficinas de próteseodontológica, instituições e clínicas de fisioterapia, serviços de raio Xmédicos eodontológicos e de medicina nuclear (diagnóstico e tratamento), casas de artigoscirúrgicos, ortopédicos, fisioterápicos e odontológicos, bancos de olhos,de leitehumano, locais de comercialização de lentes oftálmicas, asilos de idosos,casasgeriátricas, de repouso e outros localizados no Município.
+**Art. 153** - Ficam sujeitos ao controle da Secretaria Municipal de Saúde os estabelecimentos que exerçam atividades relacionadas com a saúde,empresas de limpeza e desinsetização, laboratórios de análise, hemocentros, hospitais,creches, casas de saúde, maternidades, clínicas médicas, dentárias, veterinárias,pronto-socorros odontológicos e congêneres, laboratórios e oficinas de prótese odontológica, instituições e clínicas de fisioterapia, serviços de raio Xmédicos e odontológicos e de medicina nuclear (diagnóstico e tratamento), casas de artigoscirúrgicos, ortopédicos, fisioterápicos e odontológicos, bancos de olhos,de leite humano, locais de comercialização de lentes oftálmicas, asilos de idosos,casasgeriátricas, de repouso e outros localizados no Município.
 
-**Parágrafo único** - Os estabelecimentos referidos neste artigo deverão possuir alvaráde localização e cumprir as Normas Técnicas Especiais para cada estabelecimento.
+**Parágrafo único** - Os estabelecimentos referidos neste artigo deverão possuir alvará de localização e cumprir as Normas Técnicas Especiais para cada estabelecimento.
 
-**Art. 154** - O uso de edificação já constituída para fins de interesse à saúde dependerá do atendimento às Normas Técnicas, mediantemanifestações da Secretaria Municipal de Obras e Viação, observado o Código de Edificações.
+**Art. 154** - O uso de edificação já constituída para fins de interesse à saúde dependerá do atendimento às Normas Técnicas, mediante manifestações da Secretaria Municipal de Obras e Viação, observado o Código de Edificações.
 
 **Art. 155** - Todas as instalações físicas dos serviços de saúde que possam ser expostas ao contato com fluidos orgânicos de pacientes ou usuários deverão ser submetidos à desinfecção adequada, conforme estabelecido em Norma Técnica.
 
 **Art. 156** - Os serviços de saúde, que executarem procedimentos em regime de internação e/ou procedimentos invasivos, deverão implantar Comissões Técnicas de Autocontrole e dar condições plenas de funcionamento contínuo,atividades desenvolvidas.
 
-**Parágrafo único** - Caberá à direção do estabelecimento e ao responsáveltécnicocomunicar à autoridade de vigilância à saúde a instalação, composição e eventuaisalterações na comissão mencionada neste artigo.
+**Parágrafo único** - Caberá à direção do estabelecimento e ao responsável técnico comunicar à autoridade de vigilância à saúde a instalação, composição e eventuais alterações na comissão mencionada neste artigo.
 
-**Art. 157** - Todo material estéril reprocessado deverá possuiridentificação, data de esterilização, prazo de validade, número de lote eindicadorquímico e ser embalado em material definido em Norma Técnica Específica (NTE).
+**Art. 157** - Todo material estéril reprocessado deverá possuir identificação, data de esterilização, prazo de validade, número de lote e indicador químico e ser embalado em material definido em Norma Técnica Específica (NTE).
 
-**Art. 158** - É obrigatória a execução sistemática de testebiológico, ou outro que venha a substituí-lo, que comprove a eficiência dos equipamentos destinados à esterilização de materiais, o qual deverá ser registrado e assinado pelo responsável técnico.
+**Art. 158** - É obrigatória a execução sistemática de teste biológico, ou outro que venha a substituí-lo, que comprove a eficiência dos equipamentos destinados à esterilização de materiais, o qual deverá ser registrado e assinado pelo responsável técnico.
 
-**Art. 159** - Os equipamentos, utensílios e/ou instrumentais utilizadosnos serviços de interesse à saúde deverão sofrer desinfecção entre um usuário eoutro, e, na ocorrência de exposição a sangue e outros fluidos corpóreos,deverãosofrer esterilização.
+**Art. 159** - Os equipamentos, utensílios e/ou instrumentais utilizados nos serviços de interesse à saúde deverão sofrer desinfecção entre um usuário e outro, e, na ocorrência de exposição a sangue e outros fluidos corpóreos,deverão sofrer esterilização.
 
-**Art. 160** - Os estabelecimentos de saúde deverão contaradequados para o transporte interno de pacientes, produtos, artigos, resíduos,medicamentos e correlatos, roupas e outros que venham a ser definidos em Norma Técnica.
+**Art. 160** - Os estabelecimentos de saúde deverão contar adequados para o transporte interno de pacientes, produtos, artigos, resíduos,medicamentos e correlatos, roupas e outros que venham a ser definidos em Norma Técnica.
 
-**Art. 161** - Os veículos dos serviços de saúde deverão ser utilizados exclusivamente para a remoção e transporte de pacientes, produtos e insumosmedicamentosos, partes humanas, ficando vedado o transporte conjunto, observando-se as normas vigentes.
+**Art. 161** - Os veículos dos serviços de saúde deverão ser utilizados exclusivamente para a remoção e transporte de pacientes, produtos e insumos medicamentos os, partes humanas, ficando vedado o transporte conjunto, observando-se as normas vigentes.
 
-**Art. 162** - A limpeza e a desinfecção dos veículos de remoção e transporte, bem como o processo de desinfecção e esterilização de artigose/ouequipamentos utilizados nos mesmos, serão de responsabilidade dos estabelecimentosmantenedores destes veículos.
+**Art. 162** - A limpeza e a desinfecção dos veículos de remoção e transporte, bem como o processo de desinfecção e esterilização de artigo se/ou equipamentos utilizados nos mesmos, serão de responsabilidade dos estabelecimentosmantenedores destes veículos.
 
 **Parágrafo único** - Os veículos, seus equipamentos e artigos devem possuir registro da manutenção e limpeza, conforme Norma Técnica.
 
-**Art. 163** - Os serviços de saúde deverão padronizar procedimentosinternos em relação aos seus resíduos, quanto à geração, acondicionamento,segregação, fluxo, transporte, armazenamento e destinação final.
+**Art. 163** - Os serviços de saúde deverão padronizar procedimentos internos em relação aos seus resíduos, quanto à geração, acondicionamento,segregação, fluxo, transporte, armazenamento e destinação final.
 
-**Art. 164** - Os estabelecimentos de interesse à saúde devem garantircondições de desinfecção das roupas a serem reutilizadas.
+**Art. 164** - Os estabelecimentos de interesse à saúde devem garantir condições de desinfecção das roupas a serem reutilizadas.
 
 **Parágrafo único** - Roupas utilizadas em procedimentos cirúrgicos devem seresterilizadas.
 
-**Art. 165** - A manipulação de produtos e medicamentos em hospitalar deve ser realizada de acordo com as boas práticas de fabricaçãopráticas de laboratório do Ministério da Saúde e Normas Técnicas vigentes.
+**Art. 165** - A manipulação de produtos e medicamentos em hospitalar deve ser realizada de acordo com as boas práticas de fabricação práticas de laboratório do Ministério da Saúde e Normas Técnicas vigentes.
 
 **Art. 166** - Todos os reativos preparados no laboratório, inclusive os meios de cultura, deverão possuir rotulagem com identificação, data de elaboração,prazo de validade, composição e responsável técnico.
 
-**Art. 167** - Os estabelecimentos de interesse à saúde devem possuirlocal específico, equipamentos e/ou produtos apropriados para a esterilização de materiais, obedecendo à Norma Técnica vigente.
+**Art. 167** - Os estabelecimentos de interesse à saúde devem possuir local específico, equipamentos e/ou produtos apropriados para a esterilização de materiais, obedecendo à Norma Técnica vigente.
 
 #### CAPÍTULO VI — DO EXERCÍCIO DO PODER DE POLÍCIA
 
@@ -1167,13 +1169,13 @@ X - revogação de concessão ou permissão de uso;
 
 XI - suspensão temporária de participação em licitação e impedimento decom a administração pública municipal, por prazo não superior a 2 (dois) anos.
 
-**Art. 169** - Além do disposto neste Código, será consideradainfração a transgressão de outras normas legais federais, estaduais e municipaisdestinadas à promoção, recuperação e proteção da saúde.
+**Art. 169** - Além do disposto neste Código, será considerada infração a transgressão de outras normas legais federais, estaduais e municipais destinadas à promoção, recuperação e proteção da saúde.
 
 ##### SEÇÃO II — Da Fiscalização
 
-**Art. 170** - É de responsabilidade da fiscalização municipal cumprire fazer cumprir as disposições deste Código.
+**Art. 170** - É de responsabilidade da fiscalização municipal cumprir e fazer cumprir as disposições deste Código.
 
-**Art. 171** - A autoridade fiscalizadora terá livre ingresso em todos os locais, em instituições privadas ou públicas, de nível municipal, estadual áreas de segurança nacional, embarcação, aeroporto e veículos de qualquer natureza em trânsito, a qualquer dia e hora, quando no exercício de suas atribuições,podendoutilizar-se de todos os meios necessários à avaliação sanitária.
+**Art. 171** - A autoridade fiscalizadora terá livre ingresso em todos os locais, em instituições privadas ou públicas, de nível municipal, estadual áreas de segurança nacional, embarcação, aeroporto e veículos de qualquer natureza em trânsito, a qualquer dia e hora, quando no exercício de suas atribuições,podendo utilizar-se de todos os meios necessários à avaliação sanitária.
 
 ##### SEÇÃO III — Do Procedimento Administrativo
 
@@ -1189,7 +1191,7 @@ II - pelo correio;
 
 III - por edital.
 
-**§ 1º** - A notificação pessoal será lavrada pela autoridade de saúde, emtrêsvias, devendo conter:
+**§ 1º** - A notificação pessoal será lavrada pela autoridade de saúde, em três vias, devendo conter:
 
 I - nome, domicílio ou residência do infrator ou responsável e identificação do estabelecimento;
 
@@ -1207,13 +1209,13 @@ VII - assinatura da autoridade notificante, nome, matrícula e cargo;
 
 VIII - assinatura do notificado ou de seu representante.
 
-**§ 2º** - Na hipótese de o infrator se recusar a assinar o auto de notificação, a autoridade notificante deverá registrar o fato na presença de, no mínimo,duastestemunhas, que igualmente deverão assinar o auto de notificação, após serem devidamente identificadas.
+**§ 2º** - Na hipótese de o infrator se recusar a assinar o auto de notificação, a autoridade notificante deverá registrar o fato na presença de, no mínimo,duas testemunhas, que igualmente deverão assinar o auto de notificação, após serem devidamente identificadas.
 
 **§ 3º** - O prazo previsto no inciso VI não poderá exceder a 30 (trinta) dias, ecomeçará a correr do primeiro dia útil após a notificação.
 
-**§ 4º** - A notificação pelo correio dar-se-á por carta registrada, devendo a cópiae o aviso de recebimento serem juntados ao processo.
+**§ 4º** - A notificação pelo correio dar-se-á por carta registrada, devendo a cópia e o aviso de recebimento serem juntados ao processo.
 
-**§ 5º** - A notificação por edital far-se-á quando desconhecido ou incertoinfrator, ou quando for ignorado o lugar onde se encontra.
+**§ 5º** - A notificação por edital far-se-á quando desconhecido ou incerto infrator, ou quando for ignorado o lugar onde se encontra.
 
 **§ 6º** - O edital será publicado uma vez na imprensa oficial e, pelo menos, uma vez na imprensa local, considerando-se efetivada a notificação 5 (cinco) dias após a publicação.
 
@@ -1225,51 +1227,51 @@ VIII - assinatura do notificado ou de seu representante.
 
 **§ 1º** - O termo de apreensão especificará a natureza, quantidade, nome,marca, tipo,procedência, nome e endereço do estabelecimento e do detentor do produto.
 
-**§ 2º** - A apreensão de amostras para efeito de análise fiscal ou de controle não será acompanhada de interdição, excetuando-se os casos em que sejam flagrantes osindícios de alteração ou adulteração do produto.
+**§ 2º** - A apreensão de amostras para efeito de análise fiscal ou de controle não será acompanhada de interdição, excetuando-se os casos em que sejam flagrantes os indícios de alteração ou adulteração do produto.
 
-**§ 3º** - A apreensão consistirá na coleta de amostra representativa do estoqueexistente, a qual, dividida em três partes, será tornada inviolável, para que seassegurem as características de conservação e autenticidade, sendo uma delas entregueao detentor ou responsável, a fim de servir de contraprova, e as duas outras imediatamente encaminhadas ao laboratório oficial para realização das análises.
+**§ 3º** - A apreensão consistirá na coleta de amostra representativa do estoque existente, a qual, dividida em três partes, será tornada inviolável, para que se assegurem as características de conservação e autenticidade, sendo uma delas entregue ao detentor ou responsável, a fim de servir de contraprova, e as duas outras imediatamente encaminhadas ao laboratório oficial para realização das análises.
 
-**§ 4º** - Se a quantidade ou natureza do produto inviabilizar a coleta deamostras,determinar-se-á seu transporte ao laboratório oficial, lavrando-se termo respectivo.
+**§ 4º** - Se a quantidade ou natureza do produto inviabilizar a coleta de amostras,determinar-se-á seu transporte ao laboratório oficial, lavrando-se termo respectivo.
 
 **§ 5º** - Na hipótese do parágrafo anterior, poderá o detentor do produto,pessoalmente ou por representante, acompanhar a análise fiscal.
 
 **Art. 175** - A análise fiscal será efetuada em laboratório oficial,que terá prazo não superior a 30 (trinta) dias a contar do recebimento do produto para emitir laudo conclusivo e minucioso da sua segurança para consumo.
 
-**§ 1º** - Quando se tratar de produtos perecíveis, o prazo para emissão doultrapassará 24 (vinte e quatro) horas.
+**§ 1º** - Quando se tratar de produtos perecíveis, o prazo para emissão do ultra passará 24 (vinte e quatro) horas.
 
-**§ 2º** - Havendo motivo justificado, poderá a autoridade, por uma vez, prorrogar oprazo para apresentação do laudo.
+**§ 2º** - Havendo motivo justificado, poderá a autoridade, por uma vez, prorrogar o prazo para apresentação do laudo.
 
 **§ 3º** - O laudo conclusivo será arquivado no laboratório oficial e cópias deste deverão ser entregues ao detentor ou responsável pelo produto, ao fabricante do produto,e uma anexada à instrução do processo.
 
-**Art. 176** - O infrator, discordando do resultado condenatório da análise, poderá, com o pedido de revisão da decisão emitida, requerer perícia decontraprova, apresentando a amostra em seu poder e indicando seu perito próprio.
+**Art. 176** - O infrator, discordando do resultado condenatório da análise, poderá, com o pedido de revisão da decisão emitida, requerer perícia de contra prova, apresentando a amostra em seu poder e indicando seu perito próprio.
 
 **§ 1º** - Da perícia de contraprova será lavrada ata circunstanciada, contendo todos os quesitos formulados pelos peritos, extraindo-se cópia para integrar os autos do processo.
 
-**§ 2º** - A perícia de contraprova não será efetuada se houver indícios deviolação da amostra em poder do infrator, e, nesse caso, prevalecerá comodefinitivo olaudo condenatório.
+**§ 2º** - A perícia de contraprova não será efetuada se houver indícios de violação da amostra em poder do infrator, e, nesse caso, prevalecerá como definitivo o laudo condenatório.
 
-**§ 3º** - Aplicar-se-á à perícia de contraprova o mesmo método empregado na análisefiscal, salvo se os peritos acordarem método diverso.
+**§ 3º** - Aplicar-se-á à perícia de contraprova o mesmo método empregado na análise fiscal, salvo se os peritos acordarem método diverso.
 
-**Art. 177** - Havendo divergência entre os resultados da análise fiscale da perícia de contraprova, será o produto submetido a novo exame pericial, a ser realizado sobre a outra amostra em poder do laboratório oficial.
+**Art. 177** - Havendo divergência entre os resultados da análise fiscal e da perícia de contraprova, será o produto submetido a novo exame pericial, a ser realizado sobre a outra amostra em poder do laboratório oficial.
 
-**Art. 178** - Resultando a análise fiscal e a perícia decontraprova emcondenação do produto, será lavrado respectivo auto de infração e adotadasnecessárias a sua apreensão.
+**Art. 178** - Resultando a análise fiscal e a perícia de contra prova em condenação do produto, será lavrado respectivo auto de infração e adotadas necessárias a sua apreensão.
 
-**§ 1º** - O resultado condenatório será comunicado aos órgãos de vigilânciasanitária federal, bem como à unidade estadual de origem do produto.
+**§ 1º** - O resultado condenatório será comunicado aos órgãos de vigilância sanitária federal, bem como à unidade estadual de origem do produto.
 
-**§ 2º** - Os produtos, embalagens, equipamentos e utensílios condenados pela análisefiscal ou peritagem deverão ser acondicionados, lacrados e grafados com os PRODUTOS IMPRÓPRIOS PARA CONSUMO HUMANO ou EQUIPAMENTO/UTENSÍLIO PERIGOSOHUMANA.
+**§ 2º** - Os produtos, embalagens, equipamentos e utensílios condenados pela análise fiscal ou peritagem deverão ser acondicionados, lacrados e grafados com os PRODUTOS IMPRÓPRIOS PARA CONSUMO HUMANO ou EQUIPAMENTO/UTENSÍLIO PERIGOSOHUMANA.
 
-**Art. 179** - O detentor do produto condenado em análisefiscal deverá manter, em local visível no seu estabelecimento, informações a respeito docondenatório, por prazo não inferior a 30 (trinta) dias.
+**Art. 179** - O detentor do produto condenado em análise fiscal deverá manter, em local visível no seu estabelecimento, informações a respeito docondenatório, por prazo não inferior a 30 (trinta) dias.
 
-**Art. 180** - Não sendo comprovada a infração através deanálisefiscal ou de perícia de contraprova e sendo considerado o produto próprio para o consumo, a autoridade lavrará despacho liberando-o e determinando o arquivamento do processo.
+**Art. 180** - Não sendo comprovada a infração através de análise fiscal ou de perícia de contraprova e sendo considerado o produto próprio para o consumo, a autoridade lavrará despacho liberando-o e determinando o arquivamento do processo.
 
 ###### SUBSEÇÃO III — Da Interdição Cautelar
 
-**Art. 181** - Em casos excepcionais, onde haja fundado receio de lesãoà saúde da população, poderá a autoridade determinar medidas cautelares deinterdição de produtos, independentemente da quantidade.
+**Art. 181** - Em casos excepcionais, onde haja fundado receio de lesão à saúde da população, poderá a autoridade determinar medidas cautelares de interdição de produtos, independentemente da quantidade.
 
-**§ 1º** - Determinada a interdição, proceder-se-á à coleta de amostras para a análise fiscal, lavrando termo próprio, em 3 (três) vias, com a identificação do produto, quantidade, procedência, nome e endereço do estabelecimento e dodetentor do produto.
+**§ 1º** - Determinada a interdição, proceder-se-á à coleta de amostras para a análise fiscal, lavrando termo próprio, em 3 (três) vias, com a identificação do produto, quantidade, procedência, nome e endereço do estabelecimento e do detentor do produto.
 
 **§ 2º** - A interdição não poderá exceder o prazo de 90 (noventa) dias, contado da data da lavratura do termo, findo o qual o produto será liberado.
 
-**§ 3º** - A análise fiscal na interdição cautelar obedecerá aos mesmos procedimentosda apreensão de amostras.
+**§ 3º** - A análise fiscal na interdição cautelar obedecerá aos mesmos procedimentos da apreensão de amostras.
 
 ###### SUBSEÇÃO IV — Do Auto de Infração
 
@@ -1281,7 +1283,7 @@ II - decorrido o prazo fixado pela notificação e no caso de não cumprimento d
 
 III - concluída a análise fiscal pela condenação do produto.
 
-**Art. 183**. O auto de infração será lavrado, contendoobrigatoriamente os seguintes elementos:
+**Art. 183**. O auto de infração será lavrado, contendo obrigatoriamente os seguintes elementos:
 
 I - dia, mês, ano, hora e local em que foi lavrado;
 
@@ -1303,9 +1305,9 @@ II - pelo correio;
 
 III - por edital.
 
-**Parágrafo único** - Aplica-se ao disposto neste artigo, no que couber, osadotados na notificação.
+**Parágrafo único** - Aplica-se ao disposto neste artigo, no que couber, os adotados na notificação.
 
-**Art. 185** - No caso de infração resultante de análise fiscalcondenatória, o auto de infração deverá ser acompanhado de cópia do laudoconclusivo.
+**Art. 185** - No caso de infração resultante de análise fiscal condenatória, o auto de infração deverá ser acompanhado de cópia do laudo conclusivo.
 
 **Art. 186** - O infrator terá prazo de 10 (dez) dias para defesa, através de requerimento dirigido ao Secretário Municipal de Saúde.
 
@@ -1317,7 +1319,7 @@ III - por edital.
 
 ##### SEÇÃO IV — Da Aplicação das Penalidades
 
-**Art. 189** - A autoridade, considerando os antecedentesdo infrator notocante ao respeito aos dispositivos deste Código, as circunstâncias agravantes eatenuantes, à gravidade da infração e suas conseqüências, estabelecerá as penalidades aplicáveis e sua graduação, dentro dos limites previstos.
+**Art. 189** - A autoridade, considerando os antecedentes do infrator no tocante ao respeito aos dispositivos deste Código, as circunstâncias agravantes e atenuantes, à gravidade da infração e suas conseqüências, estabelecerá as penalidades aplicáveis e sua graduação, dentro dos limites previstos.
 
 **Art. 190** - Na fixação da pena de multa, a autoridade observará a situação econômica do infrator.
 
@@ -1325,7 +1327,7 @@ III - por edital.
 
 I - serem cometidas:
 
-a) em época de grave crise econômica no setor de saúde ou por ocasião decalamidade;
+a) em época de grave crise econômica no setor de saúde ou por ocasião de calamidade;
 
 b) por servidor público.
 
@@ -1339,7 +1341,7 @@ b) a fim de obter vantagem para si ou para outrem.
 
 IV - ter o agente:
 
-a) retardado ou deixado de adotar as providências de sua alçada, a fim de evitar ousanar ato ou fato lesivo à saúde pública;
+a) retardado ou deixado de adotar as providências de sua alçada, a fim de evitar ou sanar ato ou fato lesivo à saúde pública;
 
 b) coagido ou induzido outrem à execução material da infração;
 
@@ -1355,7 +1357,7 @@ III - a incapacidade de o agente entender o caráter ilícito do fato;
 
 IV - ter o agente:
 
-a) procurado, por sua espontânea vontade e com eficiência, evitar ou minorar asconseqüências da infração ou reparar o dano;
+a) procurado, por sua espontânea vontade e com eficiência, evitar ou minorar as conseqüências da infração ou reparar o dano;
 
 b) cometido a infração sob coação ou indução ou no cumprimento de ordem autoridade superior.
 
@@ -1363,7 +1365,7 @@ V - ser o agente não-reincidente na prática de infrações sanitárias.
 
 **Art - 193** - Quando o agente praticar mais de uma infração,aplicam-se cumulativamente as penalidades em que haja incorrido.
 
-**Parágrafo único** - Na hipótese prevista no "caput" deste artigo, a penademulta será aplicada distintamente para cada infração.
+**Parágrafo único** - Na hipótese prevista no "caput" deste artigo, a pena de multa será aplicada distintamente para cada infração.
 
 **Art. 194** - Compete:
 
@@ -1395,7 +1397,7 @@ a) revogação de concessão ou permissão de uso;
 
 b) suspensão temporária de participação em licitações e impedimento decontratarcom a Administração Pública Municipal.
 
-**Parágrafo único** - O Secretário da SMS poderá delegar a aplicação das penalidadesprevistas nas alíneas "a", "b", "c" e "f" do inciso I a servidores investidos em função de chefia.
+**Parágrafo único** - O Secretário da SMS poderá delegar a aplicação das penalidades previstas nas alíneas "a", "b", "c" e "f" do inciso I a servidores investidos em função de chefia.
 
 ##### SEÇÃO V — Das Penalidades
 
@@ -1411,35 +1413,35 @@ b) suspensão temporária de participação em licitações e impedimento decont
 
 **§ 1º** - As multas serão estabelecidas em função da Unidade Fiscal de Referência(UFIR), ou índice que venha a substituí-la, e terão os seguintes valores:
 
-I - multas de 01 (uma) a 100 (cem) Unidades Fiscais de Referência parainfraçõesleves;
+I - multas de 01 (uma) a 100 (cem) Unidades Fiscais de Referência para infrações leves;
 
-II - multa de 101 (cento e uma) a 1000 (mil) Unidades Fiscais de Referência parainfrações graves;
+II - multa de 101 (cento e uma) a 1000 (mil) Unidades Fiscais de Referência para infrações graves;
 
-III - multas de 1001 (mil e uma), a 2000 (duas mil) Unidades Fiscais depara infrações gravíssimas.
+III - multas de 1001 (mil e uma), a 2000 (duas mil) Unidades Fiscais de para infrações gravíssimas.
 
 **§ 2º** - Na reincidência, a multa será aplicada em dobro.
 
-**Art. 197** - Imposta a multa, o infrator será notificadoproceda ao pagamento no prazo de 15 (quinze) dias, contados do primeiro dia útil após oda notificação, cabendo recurso ao Prefeito Municipal no mesmo prazo, o qual somente será recebido se acompanhado do comprovante de depósito.
+**Art. 197** - Imposta a multa, o infrator será notificado proceda ao pagamento no prazo de 15 (quinze) dias, contados do primeiro dia útil após oda notificação, cabendo recurso ao Prefeito Municipal no mesmo prazo, o qual somente será recebido se acompanhado do comprovante de depósito.
 
 **§ 1º** - Indeferido o recurso, o valor depositado será convertido em receita.
 
-**§ 2º** - Na falta de recolhimento no prazo estabelecido, o valor da multainscrito em dívida ativa e encaminhado para execução fiscal.
+**§ 2º** - Na falta de recolhimento no prazo estabelecido, o valor da multa inscrito em dívida ativa e encaminhado para execução fiscal.
 
-**Art. 198** - A pena de multa não excluirá, conforme a natureza e agravidade da infração, a aplicação de qualquer outra penalidade prevista neste Código.
+**Art. 198** - A pena de multa não excluirá, conforme a natureza e a gravidade da infração, a aplicação de qualquer outra penalidade prevista neste Código.
 
 ###### SUBSEÇÃO III — Da Apreensão
 
-**Art. 199** - No caso de apreensão, a coisa apreendida será recolhidaao depósito do Município, constando de termo lavrado pela autoridade, com sua respectiva especificação.
+**Art. 199** - No caso de apreensão, a coisa apreendida será recolhida ao depósito do Município, constando de termo lavrado pela autoridade, com sua respectiva especificação.
 
 **§ 1º.** A devolução da coisa apreendida far-se-á após o pagamento da multa devida,bem como das despesas do Município com a apreensão, transporte e depósito.
 
-**§ 2º.** No caso da coisa apreendida não ser reclamada ou retirada dentro de 30(trinta) dias, contados da data da apreensão, poderá o Município promover sua venda emleilões públicos, ressalvada a hipótese do artigo 201.
+**§ 2º.** No caso da coisa apreendida não ser reclamada ou retirada dentro de 30(trinta) dias, contados da data da apreensão, poderá o Município promover sua venda em leilões públicos, ressalvada a hipótese do artigo 201.
 
-**§ 3º** - O leilão público será realizado em dia e hora designados por editalpublicado na imprensa local, com antecedência mínima de 5 (cinco) dias.
+**§ 3º** - O leilão público será realizado em dia e hora designados por edital publicado na imprensa local, com antecedência mínima de 5 (cinco) dias.
 
 **§ 4º** - A importância apurada no leilão será aplicada na indenização das de que trata o § 1º deste artigo, bem como naquelas resultantes do próprio sendo o saldo destinado ao FMS.
 
-**§ 5º** - Os produtos manifestamente deteriorados ou alterados de forma aseremconsiderados impróprios para o consumo serão apreendidos e inutilizados sumariamente.
+**§ 5º** - Os produtos manifestamente deteriorados ou alterados de forma a serem considerados impróprios para o consumo serão apreendidos e inutilizados sumariamente.
 
 **Art. 200** - VETADO.
 
@@ -1457,7 +1459,7 @@ V - cuja criação, comércio ou uso sejam vedados pela lei;
 
 VI - que provoque incômodo ou dano à população vizinha;
 
-VII - que circule em vias e logradouros públicos desrespeitando as exigênciasestabelecidas neste Código.
+VII - que circule em vias e logradouros públicos desrespeitando as exigências estabelecidas neste Código.
 
 **Art - 202**. Os animais apreendidos, quando não reclamados no prazo legal, serão destinados, a critério da autoridade sanitária:
 
@@ -1477,9 +1479,9 @@ VI - ao abate de emergência com inspeção e destino da carne.
 
 ###### SUBSEÇÃO IV — Da Pena Educativa
 
-**Art. 203**. A pena educativa poderá ser aplicada àquelesas infrações graves e gravíssimas, consistindo em determinar ao infrator:
+**Art. 203**. A pena educativa poderá ser aplicada àqueles as infrações graves e gravíssimas, consistindo em determinar ao infrator:
 
-I - a divulgação, em qualquer meio de comunicação, das medidas adotadasrelação à infração cometida, com o objetivo de esclarecer seu público consumidor;
+I - a divulgação, em qualquer meio de comunicação, das medidas adotadas relação à infração cometida, com o objetivo de esclarecer seu público consumidor;
 
 II - a divulgação, em qualquer meio de comunicação, de mensagens informativas,educativas ou de orientação social, expedidas pelo SMVS.
 
@@ -1487,23 +1489,23 @@ II - a divulgação, em qualquer meio de comunicação, de mensagens informativa
 
 ###### SUBSEÇÃO V — Da Interdição
 
-**Art. 204** - A interdição, total ou parcial, poderá ser aplicada à atividade, produto ou estabelecimento, público ou privado, onde se considerar que a produção, o comércio ou os vícios de qualidade ou quantidade tornam geradores de riscoiminente à vida ou à saúde pública, ou comprometem de modo irreversível a proteção,promoção, preservação e recuperação da saúde da população.
+**Art. 204** - A interdição, total ou parcial, poderá ser aplicada à atividade, produto ou estabelecimento, público ou privado, onde se considerar que a produção, o comércio ou os vícios de qualidade ou quantidade tornam geradores de risco iminente à vida ou à saúde pública, ou comprometem de modo irreversível a proteção,promoção, preservação e recuperação da saúde da população.
 
-**Parágrafo único** - A autoridade lavrará auto de interdição especificandoatividade e seu responsável, a identificação, quantidade, nome e endereçodoestabelecimento e do detentor do produto, nome e endereço do proprietárioouresponsável técnico do estabelecimento, bem como os motivos da aplicação da sanção.
+**Parágrafo único** - A autoridade lavrará auto de interdição especificando atividade e seu responsável, a identificação, quantidade, nome e endereço do estabelecimento e do detentor do produto, nome e endereço do proprietário ou responsável técnico do estabelecimento, bem como os motivos da aplicação da sanção.
 
-**Art. 205** - A interdição perdurará até que vistoria, aserrealizada pela autoridade de Vigilância à Saúde, comprovar estarem sanadasirregularidades que motivaram a sua aplicação.
+**Art. 205** - A interdição perdurará até que vistoria, aserrealizada pela autoridade de Vigilância à Saúde, comprovar estarem sanadas irregularidades que motivaram a sua aplicação.
 
 **Parágrafo único** - A autoridade, quando solicitada, deverá proceder à vistoria no prazo de 24 (vinte e quatro) horas.
 
-**Art. 206** - A interdição do produto será obrigatória quandoresultarem provadas, através de análises laboratoriais ou exame do processo, açõesfraudulentas que implicam a falsificação e adulteração do produto.
+**Art. 206** - A interdição do produto será obrigatória quando resultarem provadas, através de análises laboratoriais ou exame do processo, açõesfraudulentas que implicam a falsificação e adulteração do produto.
 
 ###### SUBSEÇÃO VI — Das Demais Penalidades
 
-**Art. 207** - As penas de inutilização, suspensão de fornecimento oufabricação de produto e de revogação de concessão ou permissão de uso serão aplicadas pela autoridade, ou por quem detém competência para tanto, quando foremconstatados vícios de qualidade ou quantidade, por inadequação ou insegurança do produto ou serviço.
+**Art. 207** - As penas de inutilização, suspensão de fornecimento ou fabricação de produto e de revogação de concessão ou permissão de uso serão aplicadas pela autoridade, ou por quem detém competência para tanto, quando forem constatados vícios de qualidade ou quantidade, por inadequação ou insegurança do produto ou serviço.
 
-**Parágrafo único** - As penalidades previstas no "caput" somente ocorrerãoapós a prolatação de decisão irrecorrível.
+**Parágrafo único** - As penalidades previstas no "caput" somente ocorrerão após a prol a tação de decisão irrecorrível.
 
-**Art. 208** - As penas de suspensão ou cassação de alvaráestabelecimentos ou atividades, bem como a suspensão temporária de participação em licitação e impedimento de contratar com a administração, por prazo não superior a 2(dois) anos, serão aplicadas quando o infrator reincidir na prática de infração de maior gravidade prevista neste Código.
+**Art. 208** - As penas de suspensão ou cassação de alvará estabelecimentos ou atividades, bem como a suspensão temporária de participação em licitação e impedimento de contratar com a administração, por prazo não superior a 2(dois) anos, serão aplicadas quando o infrator reincidir na prática de infração de maior gravidade prevista neste Código.
 
 ##### SEÇÃO VI — Da Prescrição
 
@@ -1513,29 +1515,29 @@ II - a divulgação, em qualquer meio de comunicação, de mensagens informativa
 
 #### CAPÍTULO VII — DAS DISPOSIÇÕES FINAIS
 
-**Art. 210** - É vedado fazer propaganda enganosa ou abusiva de produtosou serviços de interesse da saúde.
+**Art. 210** - É vedado fazer propaganda enganosa ou abusiva de produtos ou serviços de interesse da saúde.
 
-**Art. 211** -Os serviços de saúde públicos e privados deverãoregistrar, nos dados de identificação, a cor ou raça dos usuários nos moldespreconizados pelo Instituto Brasileiro de Geografia e Estatística (IBGE),e publicar asestatísticas das condições de saúde dos diferentes grupos étnicos da população.
+**Art. 211** -Os serviços de saúde públicos e privados deverão registrar, nos dados de identificação, a cor ou raça dos usuários nos moldes preconiza dos pelo Instituto Brasileiro de Geografia e Estatística (IBGE),e publicar as estatísticas das condições de saúde dos diferentes grupos étnicos da população.
 
-**Art. 212** - Todos os serviços de saúde deverão implementar açõesindividuais e coletivas, com ênfase nas educativas, com capacitação de pessoal de saúde para execução de programas preventivos e assessoria sistemática aosConselhosTutelares, no que se refere aos maus-tratos na infância e na adolescência.
+**Art. 212** - Todos os serviços de saúde deverão implementar açõesindividuais e coletivas, com ênfase nas educativas, com capacitação de pessoal de saúde para execução de programas preventivos e assessoria sistemática aos Conselhos Tutelares, no que se refere aos maus-tratos na infância e na adolescência.
 
-**Art. 213** - Os casos de violência contra crianças e adolescentes, bem como toda e qualquer forma de imprudência e negligência, serão obrigatoriamentecomunicados ao Conselho Tutelar da respectiva microrregião.
+**Art. 213** - Os casos de violência contra crianças e adolescentes, bem como toda e qualquer forma de imprudência e negligência, serão obrigatoriamente comunicados ao Conselho Tutelar da respectiva microrregião.
 
-**Art. 214** - Os prestadores de serviços e fornecedores de substânciase produtos de interesse da saúde deverão fixar, em local visível ao público, otelefone e o endereço do órgão responsável pela fiscalização, bem como telefone de órgão de recebimento e encaminhamento de queixas, denúncias e consultas do Municipal de Vigilância à Saúde.
+**Art. 214** - Os prestadores de serviços e fornecedores de substâncias e produtos de interesse da saúde deverão fixar, em local visível ao público, o telefone e o endereço do órgão responsável pela fiscalização, bem como telefone de órgão de recebimento e encaminhamento de queixas, denúncias e consultas do Municipal de Vigilância à Saúde.
 
 **Art. 215** - As farmácias e drogarias poderão manter serviços de atendimento ao público para aplicação de injeções a cargo de técnico habilitado, em local apropriado, conforme legislação vigente.
 
 **Parágrafo único** - O técnico referido no "caput" deste artigo pode ser profissional de nível médio que tenha curso específico para aplicação de injeções.
 
-**Art. 216** - Compete ao proprietário o manejo adequado do ambiente, deforma a evitar a proliferação de fauna sinantrópica em sua propriedade.
+**Art. 216** - Compete ao proprietário o manejo adequado do ambiente, de forma a evitar a proliferação de fauna sinantrópica em sua propriedade.
 
 **Art. 217** - Acrescenta-se ao Capítulo III do Título VIIComplementar nº 284/92, artigo que passará a ser o de nº 25, renumerando-se os demais,com o seguinte teor:
 
-"Art. 25. Nas obras de construção civil é obrigatória a drenagem permanente decoleções líquidas, originadas ou não pelas chuvas, e a retirada dos materiaisinservíveis (restos/entulhos) de forma a impedir a proliferação de animaissinantrópica."
+"Art. 25. Nas obras de construção civil é obrigatória a drenagem permanente de coleções líquidas, originadas ou não pelas chuvas, e a retirada dos materiais inservíveis (restos/entulhos) de forma a impedir a proliferação de animaissinantrópica."
 
 **Art. 218 -** Acrescenta-se ao Capítulo V do Título II da Complementar nº 12/75, artigo que passará a ser o de nº 31, renumerando-secom a seguinte redação:
 
-"Art. 31. Todas as instalações sanitárias, tanques, banheiros, mictórios elatrinas de uso coletivo, seus aparelhos e acessórios, serão mantidos no mais rigorosoasseio e em perfeito funcionamento, com papel higiênico fornecido pelo responsável."
+"Art. 31. Todas as instalações sanitárias, tanques, banheiros, mictórios elatrinas de uso coletivo, seus aparelhos e acessórios, serão mantidos no mais rigoroso asseio e em perfeito funcionamento, com papel higiênico fornecido pelo responsável."
 
 **Art. 219.** Acrescenta-se ao art. 34 da Lei nº 7234/93,inciso XI, coma seguinte redação:
 

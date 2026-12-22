@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "204"
 data: "1989-12-28"
+ementa: "ALTERA DISPOSITIVOS DA LEI COMPLEMENTAR 48/79, 113/84, 194/88, QUE ESTABELECEM A COBRANCA DA TAXA DE LIXO E IPTU EM URM."
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 41158/1989 Nor
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/25134"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20204.pdf"
 sha256_fonte: "dca1aee52e96bf583efea354573d10357e7f8a0b4266e50eeece8f5aef2d8a0b"
-sha256_texto: "950d73be26570b157aea62edb5abbf7de7e525dc6bded3acc5522e8bbed8f4d7"
-baixado_em: "2026-12-07"
+sha256_texto: "a7c601235ba306f72db206384fc4f71fdc8659c4a4b1fdef645e1f2afdd7bfc0"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 204, de 28 de dezembro de 1989
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 . ' ·; ~ .
 
@@ -29,7 +32,7 @@ O'PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovo
 
 I - o arte 4º passa a ter a seguinte redação: "Art. 42 - A taxa de Coleta de Lixo será calculada, anualmente, com base na Unidade de Referência Municipal,em função da destinação de uso, localização e da área do imóvel beneficiado (art. 32, § 1º), correspondendo seu valor ao constante nos Anexos I, 11 e 111."
 
-**Art. 3º** - Revoga-se a Lei Complementar n2 153, de 04 de fevereiro de 1987 • .Art. 4º - O arte 22 da Lei Complementar n2 194, de 29 de dezembro de 1988, passa a ter a seguinte redação: "Art. 2º - Fica isento do pagamento do Imposto sobre a Propriedade Predial e Territorial Urbana, no exercicio de 1990, o prédio residencial que preencha, simultaneamente, os segui~ tes requisitos: I tenha, em 1990, valor ve Dal de até 140 URM; 11 - possua área territorial ~ributável inferior
+**Art. 3º** - Revoga-se a Lei Complementar n2 153, de 04 de fevereiro de 1987 • .Art. 4º - O arte 22 da Lei Complementar n2 194, de 29 de dezembro de 1988, passa a ter a seguinte redação: "Art. 2º - Fica isento do pagamento do Imposto sobre a Propriedade Predial e Territorial Urbana, no exercicio de 1990, o prédio residencial que preencha, simultaneamente, os segui~ tes requisitos: I tenha, em 1990, valor veDal de até 140 URM; 11 - possua área territorial ~ributável inferior
 
 L
 

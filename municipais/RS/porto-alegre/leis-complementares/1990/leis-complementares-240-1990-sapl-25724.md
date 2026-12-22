@@ -11,11 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 3280732807/199
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/25724"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20240.pdf"
 sha256_fonte: "fda734726e9a2e011af173ceda662613c444883983738f6a033033a443836a1e"
-sha256_texto: "7c207bc33fd63f732047cf69fb7252c539ab4947e546bcf6779043d70a79660d"
-baixado_em: "2026-12-07"
+sha256_texto: "fde52f4cfda40d289f3f07b9e9fd2c98b943efdf6eae39e79c2312e3d6f09eff"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 240, de 28 de dezembro de 1990
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 C 'A" rnB B.!0. . .I~,\it. c'}Q (5'· C ", \. \ c· " ..,tOx '.t> ()/~t t1Í'
 

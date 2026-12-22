@@ -11,21 +11,23 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 1004896084/200
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/36856"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_648_20100802_1.html"
 sha256_fonte: "738a3dc4cee78f694142131513da2d762200ecec26d5046321e7fa5932c5764f"
-sha256_texto: "a3728589d7721b656d2e697c88d4536c4339e1e3cc26cec076ee317db28ff557"
+sha256_texto: "868976014ceb98c66d92f91b366619fe1140fda97084ca8e5e2b2fb37ab6c00a"
 baixado_em: "2026-12-20"
 ---
 
 # Lei Complementar municipal nº 648, de 02 de agosto de 2010
 
+> O arquivo da fonte junta palavras e, em alguns pontos, perde a que ficava na quebra da linha. Os espaços foram repostos por programa; a palavra perdida, não. Confira na fonte.
+
 <table><tr><td><p></p></td><td>Prefeitura Municipal de Porto Alegre</td></tr></table>
 
 **LEI COMPLEMENTAR Nº 648, DE 2 DE AGOSTO DE 2010.**
 
-<table><tr><td></td><td><em>Altera a redação do § 2º do art.Complementar nº 605, de 29 de dezembro de 2008, e inclui o inc. XXVIII noart. 70 da LeiComplementar nº 7, de 7 de dezembro de 1973, e alterações posteriores, dispondo sobreisenções de pagamento de impostos e taxas.</em></td></tr></table>
+<table><tr><td></td><td><em>Altera a redação do § 2º do art.Complementar nº 605, de 29 de dezembro de 2008, e inclui o inc. XXVIII noart. 70 da Lei Complementar nº 7, de 7 de dezembro de 1973, e alterações posteriores, dispondo sobre isenções de pagamento de impostos e taxas.</em></td></tr></table>
 
-OPREFEITO MUNICIPAL DE PORTO ALEGRE
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
 
-Façosaber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere oinciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte LeiComplementar:
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei Complementar:
 
 **Art.1º** Fica alterada a redação do § 2º do art.Lei Complementar nº 605, de 29 de dezembro de 2008, conforme segue:
 
@@ -33,27 +35,27 @@ Façosaber que a Câmara Municipal aprovou e eu, no uso das atribuições que me
 
 ...................................................................................................
 
-**§2º** Estão abrangidos pela isenção previstano “caput” deste artigo:
+**§2º** Estão abrangidos pela isenção prevista no “caput” deste artigo:
 
-I - a pessoa física, jurídicaou equiparada, nacional ou estrangeira, inclusive delegação esportiva, previamentecredenciada pela Fédération Internationale de Football Association (FIFA),fornecerá a relação oficial à Secretaria Municipal da Fazenda (SMF); e
+I - a pessoa física, jurídica ou equiparada, nacional ou estrangeira, inclusive delegação esportiva, previamente credenciada pela Fédération Internationale de Football Association (FIFA),fornecerá a relação oficial à Secretaria Municipal da Fazenda (SMF); e
 
-II- as operações e os serviços necessários à construção, à ampliação, à reformaou à modernização do Estádio Beira-Rio e da Arena do Grêmio Foot-Ball PortoAlegrense, o que inclui seus estacionamentos e as obras e medidas compensatórias emitigatórias, determinadas pela Prefeitura Municipal de Porto Alegre.
+II- as operações e os serviços necessários à construção, à ampliação, à reforma ou à modernização do Estádio Beira-Rio e da Arena do Grêmio Foot-Ball Porto Alegrense, o que inclui seus estacionamentos e as obras e medidas compensatórias e mitigatórias, determinadas pela Prefeitura Municipal de Porto Alegre.
 
 .........................................................................................”(NR)
 
-**Art.2º** Fica incluído inc. XXVIII no art. 70 daComplementar nº 7, de 7 de dezembro de 1973, e alterações posteriores, conforme segue:
+**Art.2º** Fica incluído inc. XXVIII no art. 70 da Complementar nº 7, de 7 de dezembro de 1973, e alterações posteriores, conforme segue:
 
 “Art.70. ....................................................................................
 
 ...................................................................................................
 
-XXVIII – o estádio defutebol, o estacionamento e a área de imprensa respectiva utilizados regularmente porclube de futebol profissional sem fins lucrativos.
+XXVIII – o estádio de futebol, o estacionamento e a área de imprensa respectiva utilizados regularmente por clube de futebol profissional sem fins lucrativos.
 
 .........................................................................................”(NR)
 
-**Art.3º** O Poder Executivo regulamentará esta LeiComplementar no prazo de 60 (sessenta) dias, a contar da data de sua publicação.
+**Art.3º** O Poder Executivo regulamentará esta Lei Complementar no prazo de 60 (sessenta) dias, a contar da data de sua publicação.
 
-**Art.4º** EstaLei Complementar entra em vigor na data de sua publicação.
+**Art.4º** Esta Lei Complementar entra em vigor na data de sua publicação.
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE, 2 de agosto de 2010.
 
@@ -67,9 +69,9 @@ Secretário Municipal da Fazenda.
 
 Registre-se e publique-se.
 
-NewtonBaggio,
+Newton Baggio,
 
-SecretárioMunicipal de Gestão e
+Secretário Municipal de Gestão e
 
-AcompanhamentoEstratégico.
+Acompanhamento Estratégico.
 

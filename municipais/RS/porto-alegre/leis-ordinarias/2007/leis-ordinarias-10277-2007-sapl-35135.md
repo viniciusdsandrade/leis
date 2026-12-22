@@ -1,0 +1,50 @@
+---
+titulo: "Lei municipal nº 10.277, de 23 de outubro de 2007"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei municipal"
+numero: "10277"
+data: "2007-10-23"
+ementa: "Concede o título honorífico de Cidadão de Porto Alegre ao Senhor Kleiton A lves Ramil."
+municipio: "Porto Alegre"
+uf: "RS"
+codigo_ibge: "4314902"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 1005011071/2007 Norma_10277_20071023_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_10277_20071023_1.html); o arquivo oficial traz o mesmo documento três vezes, iguais, e este arquivo traz uma"
+fonte: "https://legislacao.portoalegre.rs.gov.br/norma/35135"
+fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_10277_20071023_1.html"
+sha256_fonte: "27e1c3cc38d2f414efe2ac86656630b08d091121624efbb18fb633525df0445e"
+sha256_texto: "b482597c327950f7cf58b8ef975c9a3003f8be500e73a3ad09dbc2d7a5a9572f"
+baixado_em: "2026-12-22"
+---
+
+# Lei municipal nº 10.277, de 23 de outubro de 2007
+
+> O arquivo da fonte junta palavras e, em alguns pontos, perde a que ficava na quebra da linha. Os espaços foram repostos por programa; a palavra perdida, não. Confira na fonte.
+
+<table><tr><td><p></p></td><td>Prefeitura Municipal de Porto Alegre</td></tr></table>
+
+**LEI Nº 10.277, de 23 de outubro de 2007.**
+
+<table><tr><td></td><td><em>Concede o título honorífico de Cidadão de Porto Alegre ao Senhor Kleiton Alves Ramil.</em></td></tr></table>
+
+**O PREFEITO MUNICIPAL DE PORTO ALEGRE.**
+
+Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:
+
+**Art. 1º** Fica concedido o título honorífico de Cidadão de Porto Alegre ao Senhor Kleiton Alves Ramil, nos termos da Lei nº 9.659, de 22 de 2004.
+
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+PREFEITURA MUNICIPAL DE PORTO ALEGRE, 23 de outubro de 2007.
+
+*José Fogaça,*
+
+*Prefeito.*
+
+Registre-se e publique-se.
+
+*Clóvis Magalhães,*
+
+*Secretário Municipal de Gestão e*
+
+*Acompanhamento Estratégico.*
+

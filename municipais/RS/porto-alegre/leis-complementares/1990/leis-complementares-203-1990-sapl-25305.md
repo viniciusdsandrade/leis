@@ -11,11 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 2695/1989 Norm
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/25305"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_203A_19900502_1.html"
 sha256_fonte: "132faa71405b4a9f42cffe6ce95ac7115eb6279fd26e1428bd2e926b450ff859"
-sha256_texto: "7f44b1133e675ead18cb7134933804e14f4dc4ec2cc3bc6e4ff2bfbb2f10ce1e"
+sha256_texto: "f14148a1bd1dffc8a735f8a636d862765888bab802faa68307c2f3215de34b43"
 baixado_em: "2026-12-07"
 ---
 
 # Lei Complementar municipal nº 203, de 02 de maio de 1990
+
+> O arquivo da fonte junta palavras e, em alguns pontos, perde a que ficava na quebra da linha. Os espaços foram repostos por programa; a palavra perdida, não. Confira na fonte.
 
 <table><tr><td><p> </p></td><td>Prefeitura Municipal de Porto Alegre</td></tr></table>
 
@@ -25,9 +27,9 @@ LEI COMPLEMENTAR Nº 203
 
 O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE.
 
-Faço saber, no uso das atribuições que me obriga o §7º, do art. 77, da Lei Orgânica, que a Câmara Municipal manteve e eu promulgo dispositivos da Lei Complementar nº 203, de 28de dezembro de 1989.
+Faço saber, no uso das atribuições que me obriga o §7º, do art. 77, da Lei Orgânica, que a Câmara Municipal manteve e eu promulgo dispositivos da Lei Complementar nº 203, de 28 de dezembro de 1989.
 
-"Art. 2º - ... mediante Projeto de Lei do Executivo, encaminhado à Câmara Municipal e por estaapreciado,...
+"Art. 2º - ... mediante Projeto de Lei do Executivo, encaminhado à Câmara Municipal e por esta apreciado,...
 
 **§1º** - Enquanto tramitar o Projeto de Lei referido no art. 1º e até a publicação da lei, dele resultante,......"
 

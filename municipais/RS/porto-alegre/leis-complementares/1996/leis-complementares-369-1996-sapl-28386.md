@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "369"
 data: "1996-01-16"
+ementa: "DISPOE SOBRE A IMPLANTACAO DO SISTEMA MINICIPAL DO MEIO AMBIENTE SISMA M,DO CONSELHO MUNICIPAL DO MEIO AMBIENTE,COMAM SOBRE A POLITICA DO MEI O AMBIENTE E DA OUTRAS PROVIDENCIAS"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 52833/1995 Nor
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/28386"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20369.pdf"
 sha256_fonte: "910a1fcb2a468c979ccd3d0675763db52cb279b1c77ee513fa92ee8bb65d5103"
-sha256_texto: "a5616fc3a13d9b2d74153efb73cc48cf76b5a182cf15f0a397c2c131de197e51"
-baixado_em: "2026-12-07"
+sha256_texto: "0860be7aeaf889567a8666fd6221009e1f458ad4b5821956b209acf39f3bd11f"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 369, de 16 de janeiro de 1996
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 \' JL&lC. ~ otX-r; (VJlf ~À-eL riS /9\1'
 
@@ -23,7 +26,7 @@ Dispõe sobre a implantação do Sistema Municipal do Meio Ambiente (SISMAM), do
 
 O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei ComRlementar:
 
-**Art. 1** º Fica consti tuído, através desta Lei Complementar, o Si stema Municipal do Meio Ambiente (SISMAM), órgão responsável pela formulação, aplicação, controle e fiscalização da política Municipal do Meio Ambiente.
+**Art. 1 º** Fica consti tuído, através desta Lei Complementar, o Si stema Municipal do Meio Ambiente (SISMAM), órgão responsável pela formulação, aplicação, controle e fiscalização da política Municipal do Meio Ambiente.
 
 **Art. 2º** - são objetivos do Sistema Municipal do
 
@@ -65,7 +68,7 @@ c) Departamento Municipal de Limpeza Urbana;
 
 d) Departamento Municipal de Água e Esgotos;
 
-e) Departamento de Esgotos Pluviais.
+e) Departamento de EsgotosPluviais.
 
 **Art. 6º** - O Conselho Municipal do Meio Ambiente - COMAM, é o órgão de participação direta da sociedade civil, na Administração Pública Municipal.
 
@@ -105,7 +108,7 @@ VIII - 1 (um) representante indicado pelas entidades setoriais de saúde; IX 2 (
 
 X - 1 (um) representante da UAMPA - União das Associações de Moradores de Porto Alegre;
 
-XI - 3 (três) representantes indicados por e~ti- dade ecológica, cada um por uma, com sede e atuação no municipio de Porto Alegre;
+XI - 3 (três) representantes indicados por e~tidade ecológica, cada um por uma, com sede e atuação no municipio de Porto Alegre;
 
 XII - 1 (um) representante de entidade ambientalista, com sede e atuação na Região Metropolitana de Porto Alegre;
 

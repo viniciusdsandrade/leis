@@ -11,11 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 110504199/1905
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/30317"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_440_19991230_1.html"
 sha256_fonte: "29ad3a647340d99589c5e6e9fee009e12b030b0f4d57ec5fcb8fde4771e65f14"
-sha256_texto: "2a1a03cbc4aadf73aef3bac1822795fd26b6f218e3c6147e3b66f3e529a882c0"
+sha256_texto: "b5864aa14f076247f2140eec4102818c2e434f1629c54b270aa372bab265f812"
 baixado_em: "2026-12-07"
 ---
 
 # Lei Complementar municipal nº 440, de 30 de dezembro de 1999
+
+> O arquivo da fonte junta palavras e, em alguns pontos, perde a que ficava na quebra da linha. Os espaços foram repostos por programa; a palavra perdida, não. Confira na fonte.
 
 <table><tr><td><p></p></td><td>Prefeitura Municipal de Porto Alegre</td></tr></table>
 
@@ -37,7 +39,7 @@ IV - o apartamento, incluindo o de hotel e similares, hospital e similares, dota
 
 ...
 
-VII - colégio, quartel, repartição pública, posto de gasolina e lavagem, entidadeassistencial e caritativa, clube esportivo e similares;
+VII - colégio, quartel, repartição pública, posto de gasolina e lavagem, entidade assistencial e caritativa, clube esportivo e similares;
 
 ..."
 

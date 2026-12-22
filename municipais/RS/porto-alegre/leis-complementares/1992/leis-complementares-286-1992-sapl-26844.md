@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "286"
 data: "1992-12-29"
+ementa: "Estabelece parcelamento de débito referente ao Imposto sobre a Propriedade idências."
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 43489/1992 Nor
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/26844"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20286.pdf"
 sha256_fonte: "b2810306fe4995ff0fa3e213977588c4a380e2be5f9cf43df26e8acb9e6b751a"
-sha256_texto: "f904c06f562e0b9d62dbc8f867fff9f07cee824a60ea96c6212dab0b1e49d042"
-baixado_em: "2026-12-07"
+sha256_texto: "308ff5d743bb7447065aa0c108e15ee48d4e07e2702ec7df1ea078ada8019ef2"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 286, de 29 de dezembro de 1992
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 Estabelece parcelamento de débito referente ao Imposto sobre a Propriedade Predial , e Ter - ritorial Urbana - IPTU no exercicio de 1992 e d~ outras provid~ncias.
 

@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "270"
 data: "1992-02-20"
+ementa: "ESTABELECE O REAJUSTE DO IPTU PARA O EXERCICIO DE 1992"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,17 +12,17 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 33033303/1992 
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/26353"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20270.pdf"
 sha256_fonte: "4cc140ba439679776bb24dd347a62c57a67a5242409d80c636d3e3fe7985a25b"
-sha256_texto: "be5c773fe5ce57381e26c6bd7f86a307f543b8b952642b3875b89ffb79e13a9d"
-baixado_em: "2026-12-07"
+sha256_texto: "369bdee4038bafae1f48f4c3af907574504b0461d1a636c59bde2afa309a4336"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 270, de 20 de fevereiro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~-:.-~ ~~ - .. ...•....
 
-'" .... \"
-
-AV. LOUREIRO DA SILVA, 255 - RIO GRANDE DO SUL FONE ·28-6055 nQ 0242/92 .' nº 03/92
+'" .... \" CAMARA MUNICIPAL DE PORTO ALEGRE AV. LOUREIRO DA SILVA, 255 - RIO GRANDE DO SUL FONE ·28-6055 nQ 0242/92 .' nº 03/92
 
 O'ba.1 Declarada inconstitúcionalEstabe1ece o reajuste do IPTU pelo TJEROS em 29.6.92. Imposto Predial e Territoria1
 
@@ -37,7 +38,7 @@ I - mai s 20% (vi nte por cento) de desconto sobre o valor lançado para pagamen
 
 **Parágrafo único** - Inobservado o prazo disposto no "caput" deste artigo, os valores serão corrigidos monetariamente a contar da data do efetivo pagamento.
 
-AV. LOUREIRO DA SILVA, 255 - FONE ·28·6055 RIO GRANDE DO SUL Proc. n9 0242/92 PLCL n9 03/92
+CAMARA MUNICIPAL DE PORTO ALEGRE AV. LOUREIRO DA SILVA, 255 - FONE ·28·6055 RIO GRANDE DO SUL Proc. n9 0242/92 PLCL n9 03/92
 
 o boxe de estacionamento em edificio residencial vinculado economia que ja paga esta taxa.
 

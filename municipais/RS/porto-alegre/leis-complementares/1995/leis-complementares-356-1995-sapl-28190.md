@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "356"
 data: "1995-09-15"
+ementa: "INCLUI PARAGRAFO UNICO NO ART 82 DA LC 12 DE 7-1-75 (CODIGO DE POSTURAS)"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 2741927419/199
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/28190"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20356.pdf"
 sha256_fonte: "7716173b90d8a229b45d083d2a75d20e9675ecf838bba5586eb40c12ad826949"
-sha256_texto: "786316ffa0f27d1da6dec77cacd9f06d61b9ccfac9f46b59a14661f6ec6b1376"
-baixado_em: "2026-12-07"
+sha256_texto: "c2c3606532fe2e113f300d8ee3c03fde64faaaf47140a4defd6863ddee828fc6"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 356, de 15 de setembro de 1995
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 PROC. N° 0295/95 CAMARA MUNICIPAL DE PORTO ALEGRE AV. LOUREIRO DA SILVA, 265 - FONE !28-6056 PLCL NO 0001195 RIO GRANDE DO SUL
 

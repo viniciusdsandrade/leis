@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "173"
 data: "1987-01-08"
+ementa: "ALTERA ARTIGOS N.11,16,26,29,33,56,58,163,166,179,207 DA L.C.133/85 (ESTATUTO DO FUNC.PUBLICO MUNICIPAL). RETROAGE S/EFEITOS A 09-01-1986."
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,15 +12,17 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 3070330703/198
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/23646"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20173.pdf"
 sha256_fonte: "c087b96742b5216747ff3dae3c6795797d3ea10db8bfeed01e1a2ac282889f0d"
-sha256_texto: "c74122cb54e9da15e6103d5680a74670a69deee841d68e09255f8c1373d38efb"
-baixado_em: "2026-12-07"
+sha256_texto: "436103092944bf7a360dea0088df13273aea4d8d45be63cd4615f4af0d1c2f2f"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 173, de 08 de janeiro de 1987
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ./ 11.1. ~ -..:.
 
-Altera dispositivos da Lei Comple- mer.tar nº 133, de 31 de dezembro de 1985, e dá outras providências.
+Altera dispositivos da Lei Complemer.tar nº 133, de 31 de dezembro de 1985, e dá outras providências.
 
 Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte Lei Complementar:
 
@@ -67,7 +70,7 @@ b) nos casos do inciso 111, no dia imediato à última falta ou cumprimento de p
 
 "IV - ausências excessivas ao serviço, em núme ro superior a sessenta (60) dias úteis, interpoladas durante um (1) ano."
 
-**Art. 22** - As despesas decorrentes da aplicação de~ ta Lei Complementar correrão à conta das dotações orçamentárias próprias.
+**Art. 22** - As despesas decorrentes da aplicaçãode~ ta Lei Complementar correrão à conta das dotações orçamentárias próprias.
 
 **Art. 32** - Esta Lei Complementar entrará em vigor na data de sua publicação, retroagindo seus efeitos a 09 de janeiro de 1986, data de inicio da vigência da Lei Complementar n2 133, de 31 de dezembro de 1985.
 

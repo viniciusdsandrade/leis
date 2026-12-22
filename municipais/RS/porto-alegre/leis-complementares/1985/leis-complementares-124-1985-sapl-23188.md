@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "124"
 data: "1985-10-22"
+ementa: "DISPOE SOBRE A COLOCACAO DE ANUNCIOS DE PROPAGANDA EM VEICULOS DE TRANSPORTE COLETIVO.REVOGA O ART.12 DA LEI 2758/64 E SEU PARAGRAFO UNICO ACRESCIDO PELA LEI 4403/78 QUE PERMITIAM A PROPAGANDA SO NAS FACES LATERAIS EXTERNAS DOS VEICULOS"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 3590535905/198
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/23188"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20124.pdf"
 sha256_fonte: "4ee8aa2d00ce201f591df085b1f1f9feabd85c1a34c7907b738e03c9326ed919"
-sha256_texto: "c77f38a60f8a5c48bc9f436a8d8946dc951d3a13e449b124dfc6e34cbeb445f5"
-baixado_em: "2026-12-07"
+sha256_texto: "18a172f2da1a67f2093af02b7e12807237db33998024734dc7b8be9afcb34a45"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 124, de 22 de outubro de 1985
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 I 1. ~. / )ll; '., 0070 :r;.J
 
@@ -33,7 +36,7 @@ Faço saber que a Câmara Municipal aprovou e eu san ciono a seguinte Lei Comple
 
 **Parágrafo único** - O cumprimento do que dispõe o terá acompanhamento e fiscalização da Secretaria Munici- Transportes - SMT . . Art. 3º - O Executivo deverá regulamentar a prese~
 
-~ - c;: ti: RUBRICA
+L ~ - c;: ti: RUBRICA
 
 X
 
@@ -51,5 +54,5 @@ te Lei Complementar, no prazo de 60 (sessenta) dias.
 
 Ayrton Moraes Teixeira, Secretário Municipal dos Transportes.
 
-/AB
+L /AB
 

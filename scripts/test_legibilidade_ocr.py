@@ -113,6 +113,33 @@ class TravaEmTodoHost(unittest.TestCase):
         self.assertEqual(condicoes, ["corpo.startswith(AVISO_OCR_INICIO)"])
 
 
+class CopiasDoHtml(unittest.TestCase):
+    def test_fica_uma_copia_do_documento_repetido(self):
+        doc = b"<html><body>LEI</body></html>"
+        self.assertEqual(b.uma_copia_do_html(doc * 3), (doc, "o arquivo oficial traz o mesmo documento três vezes, iguais, e este arquivo traz uma"))
+        longo = b"<html><body>" + b"LEI " * 300 + b'<a href="http://legislacaosirel-des.procempa.com.br/a.pdf">Anexo</a><p>MAPA</p>'
+        oficial = longo.replace(b"-des.procempa.com.br", b".portoalegre.rs.gov.br")[:-3]
+        self.assertEqual(b.uma_copia_do_html(longo * 2 + oficial)[0], oficial)
+        for bruto in (longo + longo.replace(b"MAPA", b"TABELA"), doc, doc + doc.replace(b"LEI", b"LEI 2"), b"%PDF-1.4 <html><html>", b"\xd0\xcf\x11\xe0"):
+            self.assertEqual(b.uma_copia_do_html(bruto), (bruto, None))
+
+
+class BrasaoDoSirel(unittest.TestCase):
+    def test_sai_so_o_resto_da_figura(self):
+        for lixo in ('<table><tr>; font-size: 10pt"&gt;gif" alt="brasao.gif (2807 bytes)" width="50"&gt;</tr></table>\n\n',
+                     "brasao.g Prefeitura Municipal de Porto (2807 Alegre bytes)\n\n", "brasao.gif Prefeitura Municipal de Porto (2807 bytes) Alegre\n\n"):
+            self.assertEqual(b.sem_brasao_do_sirel(lixo + "LEI Nº 1"), "LEI Nº 1")
+        self.assertEqual(b.sem_brasao_do_sirel("Prefeitura Municipal de Porto Alegre\n\nLEI"), "Prefeitura Municipal de Porto Alegre\n\nLEI")
+
+
+class CamadaDoEscaner(unittest.TestCase):
+    def test_o_aviso_da_camada_do_escaner_liga_a_trava(self):
+        """26 leis de Porto Alegre de 1991 sairiam com "a Despesa d~ Administraç~o ~ireta", sem aviso nenhum."""
+        self.assertTrue(b.AVISO_CAMADA_DE_OCR.startswith(b.AVISO_OCR_INICIO))
+        codigo = Path(b.__file__).read_text(encoding="utf-8")
+        self.assertLess(codigo.index("corpo = AVISO_CAMADA_DE_OCR + corpo"), codigo.index("leg = legibilidade(corpo, lexico)"))
+
+
 class MotorDeOCR(unittest.TestCase):
     """Sem o Vision nem o Tesseract, o PDF escaneado saía como ilegível, em silêncio: a worktree do piloto de João
     Pessoa não tinha o link para o scripts/bin/ocr, em 7/12/2026."""

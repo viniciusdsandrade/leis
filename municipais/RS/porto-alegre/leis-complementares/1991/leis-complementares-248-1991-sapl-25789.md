@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "248"
 data: "1991-01-23"
+ementa: "CRIA O CONSELHO MUNICIPAL DE EDUCACAO DE PORTO ALEGRE"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 253/1991 Norma
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/25789"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20248.pdf"
 sha256_fonte: "fa29c81c564f4aa8c9d215cf1a2b2a554dfae6f897361eb0fbb884983e6dbf09"
-sha256_texto: "36733b838c9e7db09d758c57166783ab4ab4759113c8c29492968604ca44e555"
-baixado_em: "2026-12-07"
+sha256_texto: "d2fa67e771965771110c96cd3211c17e015f11d9b75ab1b021c086f6ddb1f7f1"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 248, de 23 de janeiro de 1991
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 ;71< cOe. / rr,(J i/ f(!?) . :. ~.,~ 1 ... :,~:V •.••..••
 
@@ -45,7 +48,7 @@ d) um membro escolhido pelo movimento comunitário, através de sua entidade;
 
 e) dois membros escolhidos pelos pais de através de sua entidade;
 
-f) um membro escolhido pelos funcionários de esco- ~as municipais.
+f) um membro escolhido pelos funcionários de esco- ~as municipais. I
 
 L.\_\_
 
@@ -89,7 +92,7 @@ f) traçar normas para os planos municipais de plicação de recursos em educaç
 
 g) emitir parecer sobre:' - assuntos e questões de natureza educacional que lhe forem submetidos pelo Poder Executivo Municipal; - concessão de auxilios e subvenções educacionais; - convênios, acordos ou contratos relativos a assuntos educacionais que o Poder Público Municipal pretenda celebrar;
 
-h) estabelecer critérios para 'concessão de I de estudo a serem custeadas I
+h) estabelecer critérios para 'concessão de I de estudo a serem custeadas I I I
 
 L com recursos municipais;
 
@@ -113,7 +116,7 @@ n) deliberar sobre alterações no curriculo escolar respeitando o disposto na L
 
 Esther Pillar Grossi, Secretária Municipal de Educação. Registre-se e publique-se.
 
-~ , io Corbellini, ecretário do Governo Municipal. I
+~ , io Corbellini, ecretário do Governo Municipal. I I I I
 
 L \_I /KO
 

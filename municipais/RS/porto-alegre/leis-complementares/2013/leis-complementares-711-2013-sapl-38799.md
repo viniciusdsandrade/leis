@@ -11,27 +11,29 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 001006361137/2
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/38799"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_711_20130219_1.html"
 sha256_fonte: "e349eeeb102eae7b5d479ffde65ea20fb6c118067e1fab909b99faf862cc58e8"
-sha256_texto: "398f82deb9977a51866d2d7bc04aa344d3d533923d9949f285773e23af6c29ff"
+sha256_texto: "31afbee937437cf2b0cf7b14e25b034b7b33dc432c3786285c8a1eb69acd893c"
 baixado_em: "2026-10-28"
 ---
 
 # Lei Complementar municipal nº 711, de 19 de fevereiro de 2013
 
+> O arquivo da fonte junta palavras e, em alguns pontos, perde a que ficava na quebra da linha. Os espaços foram repostos por programa; a palavra perdida, não. Confira na fonte.
+
 <table><tr><td><p></p><p> </p></td><td>Prefeitura Municipal de Porto Alegre</td></tr></table>
 
-**LEI COMPLEMENTAR Nº 711, DE 19 DE FEVEREIRODE 2013.**
+**LEI COMPLEMENTAR Nº 711, DE 19 DE FEVEREIRO DE 2013.**
 
-<table><tr><td></td><td><p><strong>Inclui art. 3º-A na Lei Complementar nº 65, de 22 dedezembro de 1981 – que dispõe sobre a prevenção e controle da poluição domeio ambiente no Município de Porto Alegre e dá outras providências –,alterada pela Lei Complementar nº 236, de 10 de dezembro de 1990, dispondosobre os níveis máximos permitidos de emissão de ruídos nas zonas destinadasà instalação de indústrias.</strong></p></td></tr></table>
+<table><tr><td></td><td><p><strong>Inclui art. 3º-A na Lei Complementar nº 65, de 22 de dezembro de 1981 – que dispõe sobre a prevenção e controle da poluição do meio ambiente no Município de Porto Alegre e dá outras providências –,alterada pela Lei Complementar nº 236, de 10 de dezembro de 1990, dispondo sobre os níveis máximos permitidos de emissão de ruídos nas zonas destinadas à instalação de indústrias.</strong></p></td></tr></table>
 
 O PREFEITO MUNICIPAL DE PORTO ALEGRE
 
-Faço saber que a Câmara Municipal aprovou e eu, no uso dasatribuições que me confere o inciso II do artigo 94 da Lei Orgânica doMunicípio, sanciono a seguinte Lei Complementar:
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei Complementar:
 
-**Art. 1º** Fica incluído art. 3º-A na Lei Complementar nºde 22 de dezembro de 1981, alterada pela Lei Complementar nº 236, de 10 dedezembro de 1990, conforme segue:
+**Art. 1º** Fica incluído art. 3º-A na Lei Complementar nºde 22 de dezembro de 1981, alterada pela Lei Complementar nº 236, de 10 de dezembro de 1990, conforme segue:
 
-“Art. 3º-A Os níveis máximos permitidos de emissão de ruídos naszonas destinadas à instalação de indústrias, estabelecidas conforme a LeiFederal nº 6.803, de 2 de julho de 1980, e a Lei Complementar nº 434, de 1º dedezembro de 1999 – Plano Diretor de Desenvolvimento Urbano Ambiental (PDDUA) –,e alterações posteriores, serão fixados com a observância do disposto naResolução nº 1, de 8 de março de 1990, do Conselho Nacional do Meio Ambiente (Conama).”
+“Art. 3º-A Os níveis máximos permitidos de emissão de ruídos nas zonas destinadas à instalação de indústrias, estabelecidas conforme a Lei Federal nº 6.803, de 2 de julho de 1980, e a Lei Complementar nº 434, de 1º de dezembro de 1999 – Plano Diretor de Desenvolvimento Urbano Ambiental (PDDUA) –,e alterações posteriores, serão fixados com a observância do disposto na Resolução nº 1, de 8 de março de 1990, do Conselho Nacional do Meio Ambiente (Conama).”
 
-**Art. 2º** Esta Lei Complementar entra em vigor na data de suapublicação.
+**Art. 2º** Esta Lei Complementar entra em vigor na data de sua publicação.
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE, 19 de fevereiro de 2013.
 

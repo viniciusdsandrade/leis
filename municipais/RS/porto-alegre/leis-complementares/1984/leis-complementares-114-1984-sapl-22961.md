@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "114"
 data: "1984-12-28"
+ementa: "ESTABELECE PRAZO PARA REGULARIZACAO DE EDIFICACOES. INSTITUI AREA FUNCIONAL DE INTERESE URBANISTICO E OUTRA DE INTERESSE PUBLICO, DA CATEGORIA URBANA, A QUE SE REFERE O ART. 49, INCISOS I E II DA LC 43. AUTORIZA O MUNICIPIO A RECEBER EM DOACAO DA COHAB, AREA DE TERRENO. (CONTEM ANEXOS)."
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 5018850188/198
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/22961"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20114.pdf"
 sha256_fonte: "085abbfe796f196d5a0319563acbf6c0f7ba5786a28cd71a57a4124a08e29f63"
-sha256_texto: "7ce22702a02690e722c41e3af897cb51d85b4e58af44793686b6c7f5fcd540e0"
-baixado_em: "2026-12-07"
+sha256_texto: "f6928c507bbfe91d27c2139c0978d38c7d9ef168227435f70d219caee3e49ac6"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 114, de 28 de dezembro de 1984
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 - PrOc.n9
 
@@ -33,9 +36,9 @@ Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei Complem
 
 **Art. 2º** - Ficam instituídas por esta Lei Complementar uma Área Funcional de Interesse Urbanístico, da categoria Recuperação Urbana, a que se refere o arte 49, incisos I e II,da
 
-Lei Complementar nº 43, de 21 de julho de 1979, e outra de Interesse Público, na forma do arte 45, inciso 111, da mesma Lei Co~ plementar, as quais Áreas Funcionais correspondem à vila Farra- pos, na Unidade Territorial Residencial 11 da Unidade Territorial Seccional Intensiva 06, do Primeiro Plano Diretor de Desenvolvimento Urbano e cujos limites e convenções constam da planta que acompanha esta Lei Complementar, sob a forma de Anexo 1.
+Lei Complementar nº 43, de 21 de julho de 1979, e outra de Interesse Público, na forma do arte 45, inciso 111, da mesma Lei Co~ plementar, as quais Áreas Funcionais correspondem à vila Farrapos, na Unidade Territorial Residencial 11 da Unidade Territorial Seccional Intensiva 06, do Primeiro Plano Diretor de Desenvolvimento Urbano e cujos limites e convenções constam da planta que acompanha esta Lei Complementar, sob a forma de Anexo 1.
 
-**Art. 3º** - A instituição da Área Funcional de Re- cuperaçao - Urbana objetiva, em especial:
+**Art. 3º** - A instituição da Área Funcional de Recuperaçao - Urbana objetiva, em especial:
 
 I - a regularização do loteamento implantado pela Companhia de Habi tação do Estado do Rio Grande do Sul -COHAB/RS, a que se refere o arte 1º desta Lei Complementar, em conformidade com o disposto no arte 180 da Lei Complementar nº 43, de 21 de julho de 1979, com a redação dada pela Lei Complementar nº 85, de 27 de janeiro de 1983; 11 - a regularização das edificações localizadas dentro de seu perímetro, na data da vigência desta Lei complementar; 111 - a instituição de regime urbanístico próprio, o qual compatibilizado com a ocupação existente e o regime urb~
 
@@ -57,9 +60,7 @@ t tituem a área pública do loteamento, cuja regularizaçãoé disciP1I nada pe
 
 >.... 22 da Lei Federal nº 6766, de 19 de dezembro de 1979.
 
-**Art. 6º** - Com vista à recuperação urbana do lote~ mento "Vila Farrapos", as obras de infra-estruturá, nomeadamente a instalação de redes de equipamentos para o abastecimento de água potável, energia elétrica e iluminação das vias públicas, redes de drenagem pluvial e esgotos sanitários e de pavimentação e tra tamento das áreas de uso comum, serão complementadas ou corrigi-
-
-gidas pela Municipalidade, de acordo com as prioridades do plan~ jamento municipal.
+**Art. 6º** - Com vista à recuperação urbana do lote~ mento "Vila Farrapos", as obras de infra-estruturá, nomeadamente a instalação de redes de equipamentos para o abastecimento de água potável, energia elétrica e iluminação das vias públicas, redes de drenagem pluvial e esgotos sanitários e de pavimentação e tra tamento das áreas de uso comum, serão complementadas ou corrigigidas pela Municipalidade, de acordo com as prioridades do plan~ jamento municipal.
 
 **Art. 7º** - Observado o traçado constante da planta do Anexo 2, os prédios cuja construção, reforma ou ampliação tenha sido executada irregular ou clandestinamente, nas Área Funci onais ora instituidas, anteriormente à data da vigência desta Lei Complementar, poderão ser regularizados, observados os procedimentos administrativos estabelecidos em decreto de regulamentação. § lº - Fica estabelecido o prazo de 180 (cento e oitenta) dias, a contar da data do registro do loteamento, devidamente regularizado, no oficio Imobiliário competente, para os interessados requererem a regularização das edificações autoriza da no presente artigo.
 
@@ -79,11 +80,11 @@ gidas pela Municipalidade, de acordo com as prioridades do plan~ jamento municip
 
 OO~3
 
-**Art. 9** º - O regime urban::l.stico,a ser observado na Área Funcional de Interesse Público, é o que se expressa, nos ter mos do art. 81 da Lei Complementar nº 43, de 21 de julho de 1979, através do seguinte código numérico:
+**Art. 9 º** - O regime urban::l.stico,a ser observado na Área Funcional de Interesse Público, é o que se expressa, nos ter mos do art. 81 da Lei Complementar nº 43, de 21 de julho de 1979, através do seguinte código numérico:
 
 000 I I I 90 05 05/ 17 03
 
-**Art. 10** - As atividades já implantadas nas Áreas por esta Lei Complementar, à data de sua Funcionais institu::l.das entrada em vigor, que estiverem em desacordo com o regime urba- n::l.stico estabelecido nos termos dos artigos 8º e 9º, serão classificados em:
+**Art. 10** - As atividades já implantadas nas Áreas por esta Lei Complementar, à data de sua Funcionais institu::l.das entrada em vigor, que estiverem em desacordo com o regime urban::l.stico estabelecido nos termos dos artigos 8º e 9º, serão classificados em:
 
 I - toleradas: aquelas que, embora não se enquadrando entre os usos permitidos, têm condicionantes tais, relati vas a suas dimenções e operações, que não descaracterizam de sua ocorrência; 11 - incompat::l.veis:aquelas que descaracterizam cla ramente as Áreas Funcionais de que esta Lei Complementar trata.
 
@@ -93,9 +94,7 @@ I - toleradas: aquelas que, embora não se enquadrando entre os usos permitidos,
 
 **Art. 11** - À edificação na Área Funcional deRecup~ ração Urbana ora institu::l.da, a partir da vigência desta Lei Complementar, aplicar-se-á o regime urbanistico estabelecido no art. 8º, combinado com as seguintes normas:
 
-I - nos lotes decorrentes do loteamento a que se refere o art. 1 º, enquanto mantidos os padrões adotados para sua
-
-regularização, na forma do art. 42 desta Lei Complementar, somen te será admitida a edificação para habitação unifamiliar e ativi dades residenciais, tal como definidas no art. 107 parágrafo úni co, da Lei Complementar n2 43, de 21 de julho de 1979; 11 - as edificações destinadas à implantação de at! vidades previstas no respectivo regime urbanístico, excetuado o disposto no inciso I deste artigo, somente serão permitidas eml~ tes decorrentes de remembramento, os quais resultem com uma área mínima de 300m2 (trezentos metros quadrados), testada mínima de 10m (dez metros), e possuam frente para vias com gabarito de 12m (doze metros), no mínimo; 111 - os estacionamentos obrigatórios, gerados pelas atividades a serem implantadas, deverão ter acesso exclusiva mente por vias com gabarito de 12m (doze metros), no mínimo. -
+I - nos lotes decorrentes do loteamento a que se refere o art. 1 º, enquanto mantidos os padrões adotados para sua regularização, na forma do art. 42 desta Lei Complementar, somen te será admitida a edificação para habitação unifamiliar e ativi dades residenciais, tal como definidas no art. 107 parágrafo úni co, da Lei Complementar n2 43, de 21 de julho de 1979; 11 - as edificações destinadas à implantação de at! vidades previstas no respectivo regime urbanístico, excetuado o disposto no inciso I deste artigo, somente serão permitidas eml~ tes decorrentes de remembramento, os quais resultem com uma área mínima de 300m2 (trezentos metros quadrados), testada mínima de 10m (dez metros), e possuam frente para vias com gabarito de 12m (doze metros), no mínimo; 111 - os estacionamentos obrigatórios, gerados pelas atividades a serem implantadas, deverão ter acesso exclusiva mente por vias com gabarito de 12m (doze metros), no mínimo. -
 
 **§ 12** - As obras de ampliação ou reforma das edif! cações, instalações e equipamentos, com ou sem mudança da sua atividade originária, deverão observar o recuo para ajardinamento constante do projeto de regularização da edificação, instalação ou equipamento, não lhes sendo aplicável o disposto no art. 128,
 
@@ -113,9 +112,7 @@ Y Estado do R10 Grande do Sul - COHAB/RS e entidades de carater cul- AI A
 
 , tural. esportivo, religioso e de assistencia social, demarcadas . na planta do Anexo 2 e descritasno Anexo 3, ambos desta Lei Complementar.
 
-**Parágrafo único** - O Município manterá os contratos de comodato a que se refere este artigo, em todos os seus termos,
-
-durante o prazo de sua vigência, salvo acordo entre as partes,e, em ocorrendo o seu término, destinará os respectivos imóveis à implantação de equipamentos de interesse comunitário e de serviço ao p~blico, por iniciativa própria ou mediante cessão de seu uso a terceiros.
+**Parágrafo único** - O Município manterá os contratos de comodato a que se refere este artigo, em todos os seus termos, durante o prazo de sua vigência, salvo acordo entre as partes,e, em ocorrendo o seu término, destinará os respectivos imóveis à implantação de equipamentos de interesse comunitário e de serviço ao p~blico, por iniciativa própria ou mediante cessão de seu uso a terceiros.
 
 **Art. 14** - são documentos integrantes desta Lei Com plementar, como parte complementar de seu texto, os seguintes A- nexos:
 
@@ -135,11 +132,11 @@ CÂMARA MUNICIPAL DE PORTO ALEGRE RIO GRANDE DO SUL - 1 -
 
 Descrição das arcas a serem recebidas em doacao peJo Municipio.
 
-I - li.rC.\_l d(~stinada 21 regularização do núcleo populacional ne L1 ill\pLmtado (urt. 12, desta Lt'~i Complementar):
+I - li.rC.\_l d(~stinada 21 regularização do núcleo populacional ne L1 ill\pLmtado (urt. 12, desta Lt'~iComplementar):
 
 Lote n9 I da Quadra A - Uma Fração de terras
 
-com 26685,99m de área, tendo as seguintes medidas e confron tações: partindo do ponto situado na Rua Frederico Mentz e distante 168,89m do alinhamento predial par da Rua Dona Teo- dcrn, sogue, no alinhamento par da Rua Frederico Mentz, em :>4,J 1m, 11,1 dircç<~o sudoeste-nordeste confron tando a noroeste com 2 citada rua; dai, deflete a direita e confronta a nordeste em 68,OOm com o Lote n9 2; dai, deflete a esquerda e cor.fronta a noroeste em 47,OOm com os fundos dos Lotes n9s 2 e 3; dai, dcflete a esquerda e confronta a sudoeste com 63,OOm com o Lote nQ 3; dai, deflete a direita e confronta a noroeste em 46,71m com a Rua Frederico Mentz; dai, deflete a dir(?it~ e confronta a nordeste em 33,OOm com o Lote n9 4 da mesma s~adra; dai, deflete a esquerda e confronta a noroeste em 24,OOm com os fundds do mesmo Lote nQ 4; dai, deflete a direita e confronta a nordeste em 28,50m com o alinhamento da Rua I; dai, deflete novamente a direita e confronta a nor deste em ll,30m com a mesma . rua; dai, deflete e confronta a nordeste em 43,50m com o alinhamento da mesma rua; a esquerda
+com 26685,99m de área, tendo as seguintes medidas e confron tações: partindo do ponto situado na Rua Frederico Mentz e distante 168,89m do alinhamento predial par da Rua Dona Teodcrn, sogue, no alinhamento par da Rua Frederico Mentz, em :>4,J 1m, 11,1 dircç<~o sudoeste-nordeste confron tando a noroeste com 2 citada rua; dai, deflete a direita e confronta a nordeste em 68,OOm com o Lote n9 2; dai, deflete a esquerda e cor.fronta a noroeste em 47,OOm com os fundos dos Lotes n9s 2 e 3; dai, dcflete a esquerda e confronta a sudoeste com 63,OOm com o Lote nQ 3; dai, deflete a direita e confronta a noroeste em 46,71m com a Rua Frederico Mentz; dai, deflete a dir(?it~ e confronta a nordeste em 33,OOm com o Lote n9 4 da mesma s~adra; dai, deflete a esquerda e confronta a noroeste em 24,OOm com os fundds do mesmo Lote nQ 4; dai, deflete a direita e confronta a nordeste em 28,50m com o alinhamento da Rua I; dai, deflete novamente a direita e confronta a nor deste em ll,30m com a mesma . rua; dai, deflete e confronta a nordeste em 43,50m com o alinhamento da mesma rua; a esquerda
 
 dai, deflete a direita e confronta a sudeste em 30,OOm com o Lote n9 5; dai, deflete a esquerda c confronta em 50,OOm a norJcste com os fundos do Lote nQ 5; dai, deflete a esquerda e confronda a noroeste em 30,QOm tamb6m com O Lote nQ 5; daI, dcflcte a direita c confronta a nordeste em 94,OOm com a Rua
 
@@ -149,7 +146,7 @@ dai, deflete a direita e confronta a sudeste em 30,OOm com o Lote n9 5; dai, def
 
 '\::i)' ~~"J RIO GHANDE DO SUL - ? -
 
-li L1i1í, defle~c a esquerda e confront.a a noroeste em S,OOm com a Rua CBi dai, deflete a direita e confronta a nordeste em 45,55m com a area da Escola (2) i dai, deflete a direita e confronta a nordeste em 111,14m com a propriedade de Raul Santa maria, divisa que possui um rumo magnético de 21° 30' 21" SOi dai, seguindo o alinhamento, deflete a direita confrontando a sudoeste, em l3l,03m, acompanhando a margem es- qucrd~ do canal do DNOS, com parte da divisa norte do im6vel pertencente a LBA (Legião Brasileira de Assistência), num ru
+li L1i1í, defle~c a esquerda e confront.a a noroeste em S,OOm com a Rua CBi dai, deflete a direita e confronta a nordeste em 45,55m com a area da Escola (2) i dai, deflete a direita e confronta a nordeste em 111,14m com a propriedade de Raul Santamaria, divisa que possui um rumo magnético de 21° 30' 21" SOi dai, seguindo o alinhamento, deflete a direita confrontando a sudoeste, em l3l,03m, acompanhando a margem esqucrd~ do canal do DNOS, com parte da divisa norte do im6vel pertencente a LBA (Legião Brasileira de Assistência), num ru
 
 mo magnético de 41 40' 43" NOi dai, deflete a direita e con front~ a noroeste em S,OOm com terras que foram de Porfirio Per~ira, alinhamento que possui rumo magnético corresponden-
 
@@ -257,9 +254,7 @@ A: 26 685,99 m2 a• N N
 
 JOOO cx: .,o CD N
 
-o o • ~o ., 8 ,.,.., i o EMPRESA PlAKALTO o ,.,.., • ,.,.., o N ••o
-
-i'5 N (5 \_,\_::dJ o oo.e" <» VI <» • A ~ ,o 8 8 O 009 <» 00'1 00 .• CIl • U'I VI o U'I ,- 8 o 8 ~ o \ ç I: 9 ç ~ ~ ~ 9 V ~ 't <» L 1 !li !Il I ó N C7' C7' I.D 8 O 8 O ,t tW\fj ~ N "1Y--- • ao ": O ~ 'O • ••• •8 21 i ç, vI !;I p> 01 vi Çl (I) • ao N g ~ O ao " ~- 00'8 ::u 8 C ~ " 00'8 00 .• O ClDO ''"" CIl r;"
+o o • ~o ., 8 ,.,.., i o EMPRESA PlAKALTO o ,.,.., • ,.,.., o N ••o i'5 N (5 \_,\_::dJ o oo.e" <» VI <» • A ~ ,o 8 8 O 009 <» 00'1 00 .• CIl • U'I VI o U'I ,- 8 o 8 ~ o \ ç I: 9 ç ~ ~ ~ 9 V ~ 't <» L 1 !li !Il I ó N C7' C7' I.D 8 O 8 O ,t tW\fj ~ N "1Y--- • ao ": O ~ 'O • ••• •8 21 i ç, vI !;I p> 01 vi Çl (I) • ao N g ~ O ao " ~- 00'8 ::u 8 C ~ " 00'8 00 .• O ClDO ''"" CIl r;"
 
 \_I. O 8 l.O N C7' óO Q oo.z • ~ c 'oD (I) zeOO'gçç I :, z-oo'gçç'J ., il X N i· A o '" Õ U'I ~ õ ~- c 80O (I) CIl N N U'I Vi 8 A 8 ti> ti> ~ N Ã g ~ N VI 8 VI Ã N c 11I (I) Ol N N t:;i 8 t:;i N t:;i VI •8 • A\_\_ trZ • o LZ o !Il CIl , A+ 8 ~ • N Z N rlVYd g A O <:> U' N ~VYd ~ ClD CIl N C7' Vi O U'I B 8 Õ (I) ãi ClD c ~ õ
 
@@ -405,7 +400,7 @@ X º Q N O A: I 536.00~ CIl Ao 1.536,00112
 
 cr- ':> ~ 2400-- o":; CD
 
-c c.D 8 O U \_'J N C7l OCD CIl c(l- '"o ID :;)' 1100 e.oo eoo '!!g r- ao o '1Ii N ao 8 g::: CIl '"o, 15 14 t-i 12 11 10 15 14 13 I 12 1I ,.... ao •... o ê 8 N •8 •o ;o, •. + --AL·· '" fAM) c.D
+c c.D 8 O U \_'J N C7l OCD CIl c(l- '"o ID :;)' 1100 e.oo eoo '!!g rao o '1Ii N ao 8 g::: CIl '"o, 15 14 t-i 12 11 10 15 14 13 I 12 1I ,.... ao •... o ê 8 N •8 •o ;o, •. + --AL·· '" fAM) c.D
 
 U") o 'li o o g 2 3 4 5 6 7
 
@@ -473,7 +468,7 @@ a; '1&00." A'lIa.«ío1:i" I I6 7 I I ~ 2 3 t 41 5 6 7i '. 8( -- I 8.00 1. \_\_ 
 
 LC 114 Mapa 2
 
-64. (j- aoo 800" 00 '.00 8.00 Folha 16/33
+64. (jaoo 800" 00 '.00 8.00 Folha 16/33
 
 13 , 12 13
 
@@ -539,9 +534,9 @@ li '"
 
 LC 114 Mapa 2 Folha 18/33
 
-Z 1.00 r .•. -t •" o Jl rT1 ~ ." • \_uo '"... ~l: ti) ~. ~ ••• "" o oe> .. Cr uo • li "'.~ n ,.., li '" n ...• • I O '-o- rft '" <li 01 ~ t- a.> -a ~I O. C
+Z 1.00 r .•. -t •" o Jl rT1 ~ ." • \_uo '"... ~l: ti) ~. ~ ••• "" o oe> .. Cr uo • li "'.~ n ,.., li '" n ...• • I O '-o- rft '" <li 01 ~ ta.> -a ~I O. C
 
-g 1'1 ~ .;;4 ~( •.... • ." :0 -, ." '0 1\ r- li l!l 7t IV O '"••• \/~ .~ -1 "... :) .r -.00 •"...• D .•. rT1 .,. I'~ I ,.... N ... ~ , ~ Nl Uo .. '" O IIJ I ,.., ~! " C O r ' 01 " ~ <011 N rv '" t"
+g 1'1 ~ .;;4 ~( •.... • ." :0 -, ." '0 1\ rli l!l 7t IV O '"••• \/~ .~ -1 "... :) .r -.00 •"...• D .•. rT1 .,. I'~ I ,.... N ... ~ , ~ Nl Uo .. '" O IIJ I ,.., ~! " C O r ' 01 " ~ <011 N rv '" t"
 
 6400 ,--" - 3200 8400 3200 10400- 8,00 800 800 I I ~OO 1.00 ,1.00 1.00 8.001.00 1.00 1.00 800 '.00 '.0 r.:a.oo {)(I \I 00' 80C I '• .00 'ea>. I 8.00 1.00 Ii00 • ...00 - 1I' c:n ",,;-;~ , ""2:'1o..z8 1I ~ 10 ;~9:- 8 41128\_•• AJIZa.oo.i !I' 1&.00 16.00 UI g ~ g•• N <.11
 

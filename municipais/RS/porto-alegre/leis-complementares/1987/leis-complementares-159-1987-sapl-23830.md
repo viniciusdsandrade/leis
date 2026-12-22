@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "159"
 data: "1987-07-22"
+ementa: "INSTITUI O FUNDO MUNICIPAL PARA O DESENVOLVIMENTO URBANO DE POA (DE ACORDO COM O DISPOSTO NO ART.4,INCISO 2,DA L.C.43/79)DE NATUREZA CONTABIL ESPECIAL,CUJOS RECURSOS SE DESTINAM A APOIAR EM CARATER SUPLETIVO OS PROGRAMAS E PROJETOS RELACIONADOS COM O DESENVOLVIMENTO URBANO,IMPLANTADOS OU COORDENADOS PELA SPM"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 5380853808/198
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/23830"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20159.pdf"
 sha256_fonte: "50e5f3ab9ec7035efbbc47c66eef5844fd981ce660476be21e03f49147e2f958"
-sha256_texto: "0022fd2e6a7a511dd931d9f10bd2feed87db4860ad0e571739b911d479bbe8d3"
-baixado_em: "2026-12-07"
+sha256_texto: "6a74ffe09e9b6ae6403017004bbe5e252616ab0fe8def7e8b29c966ae3fd5dff"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 159, de 22 de julho de 1987
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 . 099 ~ U?C· &.-0 '8.;2. I ~6> f L.C6 ti ~ (8 b
 
@@ -41,11 +44,11 @@ a) bens integrantes do patrimônio dominial do Munici pio, que vierem a ser dest
 
 i I! I
 
-1 'I . I Cm:rn.ffi.01X I I
+I 1 'I . I Cm:rn.ffi.01X I I
 
 I --1
 
-b) glebas ou lotes de terrenOR reAIl-1 tnnt,pn rje pnrce- lamento do solo, na forma do artigo 188, inciso 11, e artigo 198 da Lei Complementar n 43, de 21 de julho de 1979; Q
+b) glebas ou lotes de terrenOR reAIl-1 tnnt,pn rje pnrcelamento do solo, na forma do artigo 188, inciso 11, e artigo 198 da Lei Complementar n 43, de 21 de julho de 1979; Q
 
 c) reserva de índice construtivo, nos termos do arti go 170, inciso 11, da Lei Complementar nQ 43, de 21 de julho de 1979, e do disposto no pa~ágrafo único deste artigo; 111 - de contribuições ou transferências dos setores públicos e privado;
 
@@ -59,7 +62,7 @@ Art. 4Q - A aplicação da reserva de índice construti vo adquirida do Municíp
 
 Art. 5Q - Da aplicação da reserva de índice construtivo adquirida do Município não poderá resultar, para qualquer im~ vel, aproveitamento superior ao dobro daquele vigorante na respectiva Unidade Territorial de Planejamento, observado, em qualquer hipótese, um índice máximo igual a 3 (três), garantido até este li mite o disposto no p~rágrafo único do art. 171 da Lei Complementa; nQ 43, de 21 de julho de 1979.
 
-**Parágrafo único** - Aplicam-se às edificações referi Q das neste artigo as disposições da Lei Complementar n 43, de 21 de julho de 1979, relativas ao aumento da taxa de ocupação e da áltura, por decorrência da aplicação da reserva de índice constru- ~ivo.
+**Parágrafo único** - Aplicam-se às edificações referi Q das neste artigo as disposições da Lei Complementar n 43, de 21 de julho de 1979, relativas ao aumento da taxa de ocupação e da áltura, por decorrência da aplicação da reserva de índice constru- ~ivo. I
 
 **Art. 62** - Dos recursos provenientes da alienação da reserva de indice construtivo, observado o disposto no arte 170, inciso 11, da Lei Complementar n2 43, de 21 de julho de 1979, fic~ rá obrigatoriamente, vinculado um percentual de cinqüenta por cento (50%) à aquisição de áreas, destinando-se o restante ao atendimento dos objetivos postos no arte 22 desta Lei Complementar.
 
@@ -72,6 +75,8 @@ I - quanto ao requerimento de aprovação do estudo de viabilidade, a reversão 
 **Art. 82** - O procedimento para alienação da reserva de lndice construtivo, nas hipóteses previstas na presente Lei Com plementar, observará as seguintes normas gerais:
 
 I - determinação, através de Lei anual, do montante da reserva de índices a ser alienado, com aprovação do respectivo Plano de Distribuição e do Plano de Aplicação dos correspondentes recursos, observado o disposto no artigo 62; 11 - instituição do processo licitatório para a alienação da quantidade nunca inferiGr a cinqüenta por cento (50%) do montante da reserva, com avaliação prévia para efeito da fixação do preço base da licitação; . , r
+
+I I
 
 L .1
 

@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "233"
 data: "1990-10-05"
+ementa: "DISPOE SOBRE O REGIME JURIDICO DOS FUNCIONARIOS DO MUNICIPIO DE PORTO ALEGRE E DISPOE SOBRE OS CELETISTAS APROVADOS POR CONCURSOS"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 37973797/1990 
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/25553"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20233.pdf"
 sha256_fonte: "c791640d6b82aa31d0b72c3d35c46f41f4a366dd30fab6fcd2baa6c965a5455e"
-sha256_texto: "3a98b003d1cf838fe91a4d8f7edfbd0080b0092187d8c747986ffc2499737429"
-baixado_em: "2026-12-07"
+sha256_texto: "522202fe7d235e3471e88c178da5726b9638176bce5aa74d8e1f5488a45d2e05"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 233, de 05 de outubro de 1990
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 " j/? ~- . . ~ , "~.'
 

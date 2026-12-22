@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "328"
 data: "1994-07-27"
+ementa: "ALTERA LEI COMPLEMENTAR 241 DE 04/31/91(COMEN)"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 2193121931/199
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/27707"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20328.pdf"
 sha256_fonte: "aa927de75e15f2cc75eea0f79b040871e2dce29d1de1f82ed5cca9c3b63599bb"
-sha256_texto: "13201cd1e9fe414a0636ca81e31624622e1f77e48822e62f6d87f81fad8b1c1f"
-baixado_em: "2026-12-07"
+sha256_texto: "f904016c184decf53b6383d5a23fffc343e313b4219e89e90c51e32024671288"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 328, de 27 de julho de 1994
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 CAMARA MUNICIPAL DE PORTO ALEGRE PROC. Nº 0970/94 AV. LOUREIRO DA SILVA, 255 - FONE \*28-8055 PLCL Nº 015/94 v/ ("f"'! RIO GRANDE DO SUL () ól
 
@@ -57,7 +60,7 @@ V - 2 (dois) representantes dos Pais, de Escolas Públicas e Particulares, indic
 
 **Parágrafo único** - Para cada representante titular caberá um suplente, da mesma fonte de indicação, com presença , e palavra asseguradas , em todas as reuniões do COMEN, e voto, ,quando no exercicio da titularidade."
 
-,
+, I
 
 L
 
@@ -65,7 +68,7 @@ L
 
 **Art. 2º** - O "caput" do art. 7º da Lei Complementar nº 241, de 04 de janeiro de 1991, passa a ter a seguinte redação: "Art. 7º - O Conselho Municipal de Entorpecentes (COMEN) reunir-se-á, ordinariamente, no m1nimo, 1 (uma) vez por mês, e extraordinariamente, sempre que convocado na forma de seu regimento.
 
-**Art. 3** º - Ficam acrescentados os artigos 8 º, 9 º e 10 à Lei Complementar nº 241, de 04 de janeiro de 1991, renumerando-se os demais, com as seguintes redações: "Art. 8º - O COMEN procederá e manterá atualizado um cadastro de todas as entidades que, no Munic1pio de Porto Alegre, atuem, direta ou indiretamente, em estudo, pesquisa, prevenção, tratamento, acompanhamento e formação de recursos humanos, de processos e programas, ligados ao uso inadequado de substâncias psicoativas e às dependências disso resultantes.
+**Art. 3 º** - Ficam acrescentados os artigos 8 º, 9 º e 10 à Lei Complementar nº 241, de 04 de janeiro de 1991, renumerando-se os demais, com as seguintes redações: "Art. 8º - O COMEN procederá e manterá atualizado um cadastro de todas as entidades que, no Munic1pio de Porto Alegre, atuem, direta ou indiretamente, em estudo, pesquisa, prevenção, tratamento, acompanhamento e formação de recursos humanos, de processos e programas, ligados ao uso inadequado de substâncias psicoativas e às dependências disso resultantes.
 
 **Parágrafo único** - As entidades referidas no 'caput I deste artigo, para seu cadastramento voluntário, devem preencher os seguintes requisitos:
 
@@ -75,7 +78,7 @@ I - existência legal, mediante arquivamento dos atos constitutivos e seqüênci
 
 **Art. 4º** - VETADO.
 
-**Art. 5** º - Esta Lei Complementar entra em vigor na data de sua publicação. I
+**Art. 5 º** - Esta Lei Complementar entra em vigor na data de sua publicação. I I I I
 
 L -'
 
@@ -86,6 +89,8 @@ I..... 3 I
 Luiz Henriq e de Almeida Mata, Secretário unicipal de Saúde. ~~UbliqUe-se.
 
 á;~:r~~rno Municipal.
+
+I I I I
 
 L .J /Kü
 

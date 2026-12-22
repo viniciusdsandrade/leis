@@ -11,11 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 40083/1989 Nor
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/25140"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_210_19891228_1.html"
 sha256_fonte: "9d696113390b714e4efc280edea78cc1eb7ff5ba1bd5750390e2c3f08aabcc94"
-sha256_texto: "58eacd1603159a103cfe49b345171d09844c06bdb203c07c03e8cb6bffb95bea"
+sha256_texto: "c03351bb7a5a9e68ef721d6315803a227c22b1e8c00a827f0b01a72da74ff3e9"
 baixado_em: "2026-12-07"
 ---
 
 # Lei Complementar municipal nº 210, de 28 de dezembro de 1989
+
+> O arquivo da fonte junta palavras e, em alguns pontos, perde a que ficava na quebra da linha. Os espaços foram repostos por programa; a palavra perdida, não. Confira na fonte.
 
 <table><tr><td><p></p></td><td>Prefeitura Municipal de Porto Alegre</td></tr></table>
 
@@ -39,15 +41,15 @@ II - construção e ampliação de praças;
 
 III - outras obras requeridas pela comunidade e autorizadas pela Câmara
 
-**Art. 4º** - A Contribuição de Melhoria será determinadapela divisão do custo da obra na proporção da metade pela atestada e a outra metade pela área dos imóveis beneficiados.
+**Art. 4º** - A Contribuição de Melhoria será determinada pela divisão do custo da obra na proporção da metade pela atestada e a outra metade pela área dos imóveis beneficiados.
 
 **Art. 5º** - No custo da obra pública não serão computados os gastos com estudos, projetos, administração e fiscalização.
 
-**Art. 6º** - O sujeito passivo da obrigação tributária éo titular do domínio útil, o proprietário ou possuidor a qualquer título do imóvel beneficiado ao tempo do lançamento do tributo, transmitindo-se a responsabilidade aosadquirentes e sucessores.
+**Art. 6º** - O sujeito passivo da obrigação tributária éo titular do domínio útil, o proprietário ou possuidor a qualquer título do imóvel beneficiado ao tempo do lançamento do tributo, transmitindo-se a responsabilidade aos adquirentes e sucessores.
 
 **Parágrafo único** - Fica estabelecido em 50% (cinqüenta por cento) o limite máximo de cobrança da Contribuição de Melhoria dos imóveis residenciais
 
-**Art. 7º** - Fica suspenso do pagamento da Contribuição de Melhoria e da Taxa de Expediente o contribuinte proprietário de um únicoue comprove possuir rendafamiliar mensal inferior a 06 (seis) Salários Mínimos.
+**Art. 7º** - Fica suspenso do pagamento da Contribuição de Melhoria e da Taxa de Expediente o contribuinte proprietário de um únicoue comprove possuir renda familiar mensal inferior a 06 (seis) Salários Mínimos.
 
 **Art. 8º** - Decorrido o prazo de 05 (cinco) anos a contar do despacho deferitório da suspensão, será o débito automaticamente cancelado, desde que não tenha havido alteração das condições econômicas do contribuinte.
 
@@ -61,13 +63,13 @@ II - EXTRAORDINÁRIO - quando referente à obra de interesse geral e no público
 
 **§ 1º** - Em qualquer das hipóteses previstas nos incisos I e II deste artigo, o Executivo Municipal obriga-se a consultar, previamente, a comunidade que será atingida pela melhoria, informando-a de sua participação prevista e o valor do rateio, com base no artigo 9º e incisos desta Lei.
 
-**§ 2º** - Somente poderá ser cobrada a Contribuição de Melhoria se a obrapública, prevista no inciso I deste artigo, for executada com a concordância prévia de 80% (oitenta por cento) dos proprietários dos imóveis devidamente informados do valor dorateio ou mediante lei específica aprovada por maioria absoluta da Câmara.
+**§ 2º** - Somente poderá ser cobrada a Contribuição de Melhoria se a obra pública, prevista no inciso I deste artigo, for executada com a concordância prévia de 80% (oitenta por cento) dos proprietários dos imóveis devidamente informados do valor do rateio ou mediante lei específica aprovada por maioria absoluta da Câmara.
 
-**Art. 10** - A fixação da zona de influência das obras públicas e dos coeficientes de participação dos imóveis nela situados será procedida pelo órgão competente do Município em relação a cada uma delas e obedeceráaos seguintes critériosbásicos:
+**Art. 10** - A fixação da zona de influência das obras públicas e dos coeficientes de participação dos imóveis nela situados será procedida pelo órgão competente do Município em relação a cada uma delas e obedecerá aos seguintes critérios básicos:
 
 I - a zona de influência será fixada em função do benefício direto queda obra resultar;
 
-II - a determinação da Contribuição de Melhoria referente a cada imóvell da obra, entre todos imóveis incluídos na respectiva zona de influênciaou área delimitada em funçãodalocalização do imóvel, da sua testada, área, valor venal, destinação econômica, etc.
+II - a determinação da Contribuição de Melhoria referente a cada imóvell da obra, entre todos imóveis incluídos na respectiva zona de influência ou área delimitada em função da localização do imóvel, da sua testada, área, valor venal, destinação econômica, etc.
 
 **Art. 11** - Para a cobrança da Contribuição de Melhoria a Administração publicará aviso de edital contendo, entre outros, os seguintes elementos:
 
@@ -87,7 +89,7 @@ V - VETADO.
 
 I - valor lançado;
 
-II - prazo para pagamento, número de parcelas, vencimento e acréscimosincidentes;
+II - prazo para pagamento, número de parcelas, vencimento e acréscimos incidentes;
 
 III - local de pagamento;
 

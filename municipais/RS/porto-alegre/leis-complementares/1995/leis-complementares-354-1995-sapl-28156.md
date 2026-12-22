@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "354"
 data: "1995-08-23"
+ementa: "ALTERA O LIMITE DA AREA URBANA CRIA UNIDADES TERRITORIAIS DEFINE REGIME URBANISTICO DA UNIDADE TERRITORIAL SECCIONAL INTENSIVA E ALTERA LIMITES DE UNIDADES TERRITORIAIS"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 7704177041/199
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/28156"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20354.pdf"
 sha256_fonte: "a3bd05c9e857fb98fa5ef1d129b8b502c9a517adb7cbe48be515956b9d04abfa"
-sha256_texto: "6cdfd7e7c2a75504460d338060400850fb9d70724b9a033f6a927fafc6d1642d"
-baixado_em: "2026-12-07"
+sha256_texto: "f919c611281f79023ad727893e969f97333469f8c3689a145a4c2a6b53d4f72d"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 354, de 23 de agosto de 1995
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 f)t?/~~S C?~/?5
 
@@ -23,7 +26,7 @@ Altera o limite da Área Urbana, cria Unidades Territoriais, define Regime Urban
 
 o PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei Complementar:
 
-**Art. 1** º -Fica alterado o limi te da Área Urbana de Ocupação Intensiva pela agregação de partes das Unidades Terri toriais de Planejamento 01 e 03 da Seccional Rural 82 à Unidade Territorial Seccional Intensiva 71.
+**Art. 1 º** -Fica alterado o limi te da Área Urbana de Ocupação Intensiva pela agregação de partes das Unidades Terri toriais de Pl-anejamento 01 e 03 da Seccional Rural 82 à Unidade Territorial Seccional Intensiva 71.
 
 , Art. 2º - Fica extinta a UTSE 73, agregando-se as UTPs 01 e 03 a UTSI 71.
 
@@ -39,7 +42,7 @@ o PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovo
 
 , Art. 6º - Fica ajustado o limite do Pólo de Comercio e Serviços 96, atingindo toda a periferia da UTR 15 ao longo da Estrada João Antônio da Silveira.
 
-**Art. 7** º O regime urbanistico a ser observado nas Unidades Territoriais criadas por esta Lei é o seguinte:
+**Art. 7 º** O regime urbanistico a ser observado nas Unidades Territoriais criadas por esta Lei é o seguinte:
 
 175 07 02 07 17 03
 
@@ -55,9 +58,7 @@ Art. Sº - O regime urbanistico a ser observado nas Unidades Territoriais Reside
 
 Lei Complementar.
 
-**Art. 9º** - O disposto nos artigos 1º e 8º encontra-se graficado em Planta Anexa, que faz parte da presente Lei Complementar. I
-
-~ ..~
+**Art. 9º** - O disposto nos artigos 1º e 8º encontra-se graficado em Planta Anexa, que faz parte da presente Lei Complementar. I I I I ~ ..~
 
 **Art. 10** - O SMPCDU (Sistema Municipal de Planejamento e Coordenação de Desenvolvimento Urbano) definirá e detalhará, junto com os organismos que representam a comunidade da região, especialmente os que constituem o Orçamento Participativo, as áreas passiveis de aproveitamento para implantação de um cemitério, de caráter público ou particular.
 
@@ -75,7 +76,7 @@ PREFEITURA MUNICIPAL DE PORTO ALEGRE, 23 de agosto de 1995.
 
 Tarso Genro, Prefeito.
 
-,Registre-se e
+,Registre-se e I
 
 ,tecretario IRaul Pont, '
 

@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "361"
 data: "1995-12-19"
+ementa: "ALTERA A LEGISLACAO TRIBUTARIA MUNICIPAL (LC 7/73, LC 285/92,LC 303/93 LC 306/93, LC 327/94, LC 113/84)"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,13 +12,15 @@ versao_texto: "texto integral anexado no SAPL municipal; Republicação: DOPA Da
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/28320"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20361.pdf"
 sha256_fonte: "c39f3410b80352da5780869332969d1047a68f9c514b152deda7ae5ccab06c87"
-sha256_texto: "c41da7296333d720e5b4ca2183c373e632dae86dcb93beac3abdc0ed799ceb9e"
-baixado_em: "2026-12-07"
+sha256_texto: "68ddd2efc278ea92976bb9f11f43cadcdad6ff6bedf68a20572cccb4473f21b2"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 361, de 19 de dezembro de 1995
 
-~. ó( l31-{ClS- y((!j~ Jo IqJ'/
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
+~. ó( l31-{ClSy((!j~ Jo IqJ'/
 
 Altera a legislação tributária municipal e dá outras providências.
 
@@ -35,7 +38,7 @@ Lei Complementar nº 303, de 20 de dezembro de 1993, acrescido da variação oco
 
 xado pela taxa referencial do Sistema Especial de Liquidação e Custódia SELIC, divulgada pelo Banco Central do Brasil, acumulada mensalmente, ou outro que venha a substitui-lo.
 
-**§ 1** º - Os juros de mora incidirão a partir do primeiro dia do mês subseqüente ao do vencimento.
+**§ 1 º** - Os juros de mora incidirão a partir do primeiro dia do mês subseqüente ao do vencimento.
 
 **§ 2º** - O percentual de juros de mora relativo ao mês em que ~ pagamento estiver sendo efetuado será de 1% (um por cento) ao mes.
 

@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "226"
 data: "1990-06-07"
+ementa: "ACRESCE INCISO AO ART.21 DA L.C 12/75 (DOS DIVERTIMENTOS PUBLICOS E DAS CASAS E LOCAIS DE ESPETACULOS)"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -11,11 +12,13 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 1212612126/199
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/25350"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20226.pdf"
 sha256_fonte: "934ec89b3b7707eda4317e2332e8d27b6109cc272f21c8e1988b533dbafe08a1"
-sha256_texto: "1efeb7a323752c3306024b9e4ee76f9ac807b63c3ce37ae46f5e0ee53d90cfcc"
-baixado_em: "2026-12-07"
+sha256_texto: "0d2e490837e7214528cd050c54130a13518d9ec334cdc3e06272ba6b819275ce"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar municipal nº 226, de 07 de junho de 1990
+
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
 j}/?Oé'/f?f/~) j/.L CL.. /~r
 
