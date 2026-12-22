@@ -546,7 +546,7 @@
     },
     {
       "path": "federal/decretos/1988/dec-95744-1988-02-23.md",
-      "sha256_md": "2503478b78ee34e568ae58a6b0eafd56f035bc9f33d4d73a20f3e6835d121e66",
+      "sha256_md": "2b4b1e1ee12418cc34353d04dc1aa944a572a3f52c7f7bc89a46b16ab77fd8cc",
       "estado": "anexo_ausente_na_fonte_textual",
       "motivo": "Suplemento próprio baixado pelo decreto ausente do HTML: somente fecho, assinaturas e eventual nota de publicação; sem tabela, conteúdo visual ou link.",
       "evidencia": {
@@ -938,7 +938,7 @@
     },
     {
       "path": "federal/decretos/2000/dec-3457-2000-05-12.md",
-      "sha256_md": "b8d7d56cc4cf38fdea2a6585c5f9b944f99cf5bfdd6437d2ca00e1422e2973c2",
+      "sha256_md": "529cad6091dab18d64109ab75ad10d1dcabf979f9cd8b47eb8f230c88e09b948",
       "estado": "objeto_proprio_ausente_na_transcricao",
       "motivo": "Aprovação própria aponta suplemento; fonte e MD terminam no fecho/assinaturas/notas/rótulo sem texto, tabela ou conteúdo visual do objeto. Rótulo/link não é suplemento transcrito.",
       "evidencia": {
@@ -978,7 +978,7 @@
     },
     {
       "path": "federal/decretos/2000/dec-3450-2000-05-09.md",
-      "sha256_md": "66c0ebac1559abdd65ec12e19cedf065fcda855f69d7d41ac17c86ebb249ac45",
+      "sha256_md": "e1afa54a1d03081383bdb7887c83fc5b7bf04b8634323e65b5bac810b340c01c",
       "estado": "objeto_proprio_ausente_na_transcricao",
       "motivo": "Aprovação própria aponta suplemento; fonte e MD terminam no fecho/assinaturas/notas/rótulo sem texto, tabela ou conteúdo visual do objeto. Rótulo/link não é suplemento transcrito.",
       "evidencia": {
@@ -999,7 +999,7 @@
     },
     {
       "path": "federal/decretos/2000/dec-3446-2000-05-04.md",
-      "sha256_md": "d2236cf7e9dfe4fb03263bc89e85456894b7b5d38232e67fe6896c2244c71f7f",
+      "sha256_md": "1e0b090e9d378377732a5ab4bba892fbad6044132f3512ac62ef9afedcc37ebe",
       "estado": "objeto_proprio_ausente_na_transcricao",
       "motivo": "Aprovação própria aponta suplemento; fonte e MD terminam no fecho/assinaturas/notas/rótulo sem texto, tabela ou conteúdo visual do objeto. Rótulo/link não é suplemento transcrito.",
       "evidencia": {
@@ -1039,7 +1039,7 @@
     },
     {
       "path": "federal/decretos/2000/dec-3400-2000-04-03.md",
-      "sha256_md": "3abd9c84890fa4c0c885e2a9ada654c5f87e5c90af6fbf137bf87fd1465e0b2d",
+      "sha256_md": "e150d98cbbecde7e277b2d831d06b8d9d53985db3bcd9b0e81c305193bcc615b",
       "estado": "objeto_proprio_ausente_na_transcricao",
       "motivo": "Aprovação própria aponta suplemento; fonte e MD terminam no fecho/assinaturas/notas/rótulo sem texto, tabela ou conteúdo visual do objeto. Rótulo/link não é suplemento transcrito.",
       "evidencia": {
@@ -1079,7 +1079,7 @@
     },
     {
       "path": "federal/decretos/2000/dec-3382-2000-03-14.md",
-      "sha256_md": "c72e59aec8ae94a1f2038740b99861c775e603c461c6aaeb29efb0db5cf52938",
+      "sha256_md": "f8d6ccccb1c6a4a565c0b791aab827190922019954c0ca4887898b27533217e5",
       "estado": "objeto_proprio_ausente_na_transcricao",
       "motivo": "Aprovação própria aponta suplemento; fonte e MD terminam no fecho/assinaturas/notas/rótulo sem texto, tabela ou conteúdo visual do objeto. Rótulo/link não é suplemento transcrito.",
       "evidencia": {
@@ -1100,7 +1100,7 @@
     },
     {
       "path": "federal/decretos/2000/dec-3354-2000-01-28.md",
-      "sha256_md": "9d9820ea1364db92fad4b7a953babc01db504ec53503ab898f8a756a4d233c50",
+      "sha256_md": "4fd3f80acf00206b1ca8052aed3152e484d0dbfb1692c7fc9a578ed5308bca3a",
       "estado": "objeto_proprio_ausente_na_transcricao",
       "motivo": "Aprovação própria aponta suplemento; fonte e MD terminam no fecho/assinaturas/notas/rótulo sem texto, tabela ou conteúdo visual do objeto. Rótulo/link não é suplemento transcrito.",
       "evidencia": {
@@ -1183,7 +1183,7 @@
     },
     {
       "path": "federal/decretos/1999/dec-3153-1999-08-26.md",
-      "sha256_md": "cb6f81b119ce96eb6a7c776bfab3dacf7786177e790fa08d3cdb65495ce00801",
+      "sha256_md": "197cab3ae5cdfc5fb8947a1a385f462450210656401b9f0d8c5b16c50fea83e8",
       "estado": "objeto_proprio_ausente_na_transcricao",
       "motivo": "Aprovação própria aponta suplemento; fonte e MD terminam no fecho/assinaturas/notas/rótulo sem texto, tabela ou conteúdo visual do objeto. Rótulo/link não é suplemento transcrito.",
       "evidencia": {
@@ -1204,7 +1204,7 @@
     },
     {
       "path": "federal/decretos/1999/dec-3129-1999-08-09.md",
-      "sha256_md": "cde57593ef46dabc3a4545e22d2a58c4174f37664a750d0f45da7162ad3f3eca",
+      "sha256_md": "b5009b0be864b4eeed4df5345b75405d27065b6b4f1949bda3158a50bf8d03c2",
       "estado": "objeto_proprio_ausente_na_transcricao",
       "motivo": "Aprovação própria aponta suplemento; fonte e MD terminam no fecho/assinaturas/notas/rótulo sem texto, tabela ou conteúdo visual do objeto. Rótulo/link não é suplemento transcrito.",
       "evidencia": {
@@ -1225,7 +1225,7 @@
     },
     {
       "path": "federal/decretos/1999/dec-3059-1999-05-14.md",
-      "sha256_md": "8f470c739ead086551ddeb492978b6aa6b21600b5d8d6d83a384a5a16f1548ff",
+      "sha256_md": "bf64be5aa7eaf9d7e92f2c37b81a1c86b1daff78f3195e3ec848af98a1e34f46",
       "estado": "objeto_proprio_ausente_na_transcricao",
       "motivo": "Aprovação própria aponta suplemento; fonte e MD terminam no fecho/assinaturas/notas/rótulo sem texto, tabela ou conteúdo visual do objeto. Rótulo/link não é suplemento transcrito.",
       "evidencia": {
@@ -1267,7 +1267,7 @@
     },
     {
       "path": "federal/decretos/1999/dec-3034-1999-04-27.md",
-      "sha256_md": "c955c74d48b3e1fb7ff890ba60632e07d2cf00e70788fca5272dadb882480269",
+      "sha256_md": "0ef1c249a69bebf0710da93efd07c41dfc182b16e2ff464e41699ffb49aeb31c",
       "estado": "objeto_proprio_ausente_na_transcricao",
       "motivo": "Aprovação própria aponta suplemento; fonte e MD terminam no fecho/assinaturas/notas/rótulo sem texto, tabela ou conteúdo visual do objeto. Rótulo/link não é suplemento transcrito.",
       "evidencia": {
@@ -1288,7 +1288,7 @@
     },
     {
       "path": "federal/decretos/1999/dec-3029-1999-04-16.md",
-      "sha256_md": "ee8307078306bd0b8db09f06e88457b5f4332bf5739a09c8b3aa58e9f42caeb2",
+      "sha256_md": "2c713529f9e1c57407e8924169547a7af37951770de9050291fe2316f0cfc9e3",
       "estado": "objeto_proprio_ausente_na_transcricao",
       "motivo": "Aprovação própria aponta suplemento; fonte e MD terminam no fecho/assinaturas/notas/rótulo sem texto, tabela ou conteúdo visual do objeto. Rótulo/link não é suplemento transcrito.",
       "evidencia": {
@@ -1309,7 +1309,7 @@
     },
     {
       "path": "federal/decretos/1999/dec-2971-1999-02-26.md",
-      "sha256_md": "288706f71b9fdeccde75c945397efa780465ef1c3a3bb53a66198d7e0240a854",
+      "sha256_md": "aa53da83aa8b4b2952d5cf9bff43fcc506bda622d187a1e4f38a4af623e647d9",
       "estado": "objeto_proprio_ausente_na_transcricao",
       "motivo": "Aprovação própria aponta suplemento; fonte e MD terminam no fecho/assinaturas/notas/rótulo sem texto, tabela ou conteúdo visual do objeto. Rótulo/link não é suplemento transcrito.",
       "evidencia": {
@@ -1350,7 +1350,7 @@
     },
     {
       "path": "federal/decretos/1998/dec-2912-1998-12-29.md",
-      "sha256_md": "a02789e110eede5ddf455ee601b9a34a599539d67cae1ee80daf98919296af05",
+      "sha256_md": "d3aaf9356c5fbae6fce87b9e843a435482bd8947622b03b469237ae3699f0d99",
       "estado": "objeto_proprio_ausente_na_transcricao",
       "motivo": "Aprovação própria aponta suplemento; fonte e MD terminam no fecho/assinaturas/notas/rótulo sem texto, tabela ou conteúdo visual do objeto. Rótulo/link não é suplemento transcrito.",
       "evidencia": {
@@ -12496,7 +12496,7 @@
     },
     {
       "path": "federal/decretos/1977/dec-79108-1977-01-11.md",
-      "sha256_md": "e89c1af1b603950c66fa7bd5c8f95af737efc1917b137ba8102a57119079f15c",
+      "sha256_md": "3f770fa487fa3363779f2014e11b9a4c7091b3fdbad24ff5aa9c5265219780d6",
       "estado": "suplemento_ausente_na_transcricao",
       "motivo": "Suplemento próprio referido pelo decreto ausente da transcrição: somente fecho, assinaturas, nota ou rótulo/link vazio, sem corpo do objeto.",
       "evidencia": {
@@ -20908,7 +20908,7 @@
     },
     {
       "path": "federal/decretos/1975/dec-75741-1975-05-19.md",
-      "sha256_md": "344b1396a62ccc1f6817f603f5844767d876482ab4096590751ce2b92080d404",
+      "sha256_md": "c5fcd3a50121bc247cc1f315ccb7b0b4ad96b86c02756b3ef6443ec0621ab8b0",
       "estado": "integra_suplemento_proprio_nao_validada",
       "motivo": "Comando proprio remete a anexo deste decreto; a transcricao termina em assinaturas e rotulos vazios, sem tabela/objeto representado. Indicador forte reproduzido individualmente; nao afirma inexistencia em outra publicacao nem revisao humana universal.",
       "evidencia": {
@@ -132154,7 +132154,7 @@
     },
     {
       "path": "federal/decretos/1990/dec-99289-1990-06-06.md",
-      "sha256_md": "5b11566fb542167e6fd68e139bc7b1822a884214eb62fbc64136fbb58533c5f0",
+      "sha256_md": "bf57fa77b7eabb58761dffb43b4a444133e742bfa66dd4cf31ee8f9273ea48fe",
       "estado": "integra_suplemento_proprio_nao_validada",
       "motivo": "Comando proprio remete a anexo deste decreto; a transcricao termina em assinaturas e rotulos vazios, sem tabela/objeto representado. Indicador forte reproduzido individualmente; nao afirma inexistencia em outra publicacao nem revisao humana universal.",
       "evidencia": {
@@ -132283,7 +132283,7 @@
     },
     {
       "path": "federal/decretos/1990/dec-99305-1990-06-15.md",
-      "sha256_md": "b9aefe7631fa74cbfef52f8eee7403d9a7c9f8610718b072889b945224b6764a",
+      "sha256_md": "47c3e02c5da7b9b2dadcfeab0fef6d8e71b30f284637ccde5c5f656c8a2a39db",
       "estado": "integra_suplemento_proprio_nao_validada",
       "motivo": "Comando proprio remete a anexo deste decreto; a transcricao termina em assinaturas e rotulos vazios, sem tabela/objeto representado. Indicador forte reproduzido individualmente; nao afirma inexistencia em outra publicacao nem revisao humana universal.",
       "evidencia": {
@@ -132347,7 +132347,7 @@
     },
     {
       "path": "federal/decretos/1990/dec-99307-1990-06-15.md",
-      "sha256_md": "127814c6827c50f69ee3c8efb7bc710b1575c3c95b1c390cec0a59c60dffbb27",
+      "sha256_md": "5d47ef700d040505dbe5202ed6738ebd7766b64ba87b8d2aeeea7e939a1deb07",
       "estado": "integra_suplemento_proprio_nao_validada",
       "motivo": "Comando proprio remete a anexo deste decreto; a transcricao termina em assinaturas e rotulos vazios, sem tabela/objeto representado. Indicador forte reproduzido individualmente; nao afirma inexistencia em outra publicacao nem revisao humana universal.",
       "evidencia": {
@@ -132379,7 +132379,7 @@
     },
     {
       "path": "federal/decretos/1990/dec-99308-1990-06-15.md",
-      "sha256_md": "fa08b35bf666783faab538bca128b3cb9cff07b11f1216f449a2c2ea3a48bde3",
+      "sha256_md": "4412cb1eb630514842ed3fdbbe39567264fa257e86501ac64092b0aa0688b326",
       "estado": "integra_suplemento_proprio_nao_validada",
       "motivo": "Comando proprio remete a anexo deste decreto; a transcricao termina em assinaturas e rotulos vazios, sem tabela/objeto representado. Indicador forte reproduzido individualmente; nao afirma inexistencia em outra publicacao nem revisao humana universal.",
       "evidencia": {
@@ -132475,7 +132475,7 @@
     },
     {
       "path": "federal/decretos/1990/dec-99311-1990-06-15.md",
-      "sha256_md": "a8bd51db858bd69108d437946f8ec509028bf3696b9df88cdc64cbf2839bfdec",
+      "sha256_md": "f18b7607e16f02995bb56521ec3402f33d77b72ce3f39afd69281887de2d9066",
       "estado": "integra_suplemento_proprio_nao_validada",
       "motivo": "Comando proprio remete a anexo deste decreto; a transcricao termina em assinaturas e rotulos vazios, sem tabela/objeto representado. Indicador forte reproduzido individualmente; nao afirma inexistencia em outra publicacao nem revisao humana universal.",
       "evidencia": {
@@ -132539,7 +132539,7 @@
     },
     {
       "path": "federal/decretos/1990/dec-99314-1990-06-18.md",
-      "sha256_md": "657081ce5db68ce5281feb7cf6f3ece05892c2ed4f5abd70759f60dcf8531324",
+      "sha256_md": "b0e3e012bcf3f4701b947eea98d8f5dfabb974d0f4981d8c46adb4435216482c",
       "estado": "integra_suplemento_proprio_nao_validada",
       "motivo": "Comando proprio remete a anexo deste decreto; a transcricao termina em assinaturas e rotulos vazios, sem tabela/objeto representado. Indicador forte reproduzido individualmente; nao afirma inexistencia em outra publicacao nem revisao humana universal.",
       "evidencia": {
@@ -132604,7 +132604,7 @@
     },
     {
       "path": "federal/decretos/1990/dec-99316-1990-06-18.md",
-      "sha256_md": "eec3970fcf2ed11c235adf1132ca4897ea3e8959ec11c330e14a64ad6d9c608a",
+      "sha256_md": "d0446c971fc0a7e9c1dcee32858e012fd1362b4c99d9c09c0ed09b623c6f8a36",
       "estado": "integra_suplemento_proprio_nao_validada",
       "motivo": "Comando proprio remete a anexo deste decreto; a transcricao termina em assinaturas e rotulos vazios, sem tabela/objeto representado. Indicador forte reproduzido individualmente; nao afirma inexistencia em outra publicacao nem revisao humana universal.",
       "evidencia": {
@@ -132636,7 +132636,7 @@
     },
     {
       "path": "federal/decretos/1990/dec-99321-1990-06-19.md",
-      "sha256_md": "6d6840652c1d824e5247c7602cfcea978d46640959d878c06f116e40f65e758f",
+      "sha256_md": "b1ebd8cd595fef32a5d2bb8e9be6498079a7bed11dbdf3b2d3bfd2d5ecbf295b",
       "estado": "integra_suplemento_proprio_nao_validada",
       "motivo": "Comando proprio remete a anexo deste decreto; a transcricao termina em assinaturas e rotulos vazios, sem tabela/objeto representado. Indicador forte reproduzido individualmente; nao afirma inexistencia em outra publicacao nem revisao humana universal.",
       "evidencia": {
@@ -132668,7 +132668,7 @@
     },
     {
       "path": "federal/decretos/1990/dec-99322-1990-06-19.md",
-      "sha256_md": "77ba91a918ae78e2c940892f3f17db3699f384c09f4c099cd04057b067f512ba",
+      "sha256_md": "d7d394aceba127c58ec3f96286ae19052a430b7df9f7bfab1c86036c552528ff",
       "estado": "integra_suplemento_proprio_nao_validada",
       "motivo": "Comando proprio remete a anexo deste decreto; a transcricao termina em assinaturas e rotulos vazios, sem tabela/objeto representado. Indicador forte reproduzido individualmente; nao afirma inexistencia em outra publicacao nem revisao humana universal.",
       "evidencia": {
@@ -132700,7 +132700,7 @@
     },
     {
       "path": "federal/decretos/1990/dec-99323-1990-06-19.md",
-      "sha256_md": "2f7a79122e3c0035d7a84ebaabd3386f694a3444d8db5498eb67d962de27bffa",
+      "sha256_md": "419650e19a7ed63b58fe9ed466dbfb97fda2ecfcc786336ba880589f57625a4f",
       "estado": "integra_suplemento_proprio_nao_validada",
       "motivo": "Comando proprio remete a anexo deste decreto; a transcricao termina em assinaturas e rotulos vazios, sem tabela/objeto representado. Indicador forte reproduzido individualmente; nao afirma inexistencia em outra publicacao nem revisao humana universal.",
       "evidencia": {
@@ -132732,7 +132732,7 @@
     },
     {
       "path": "federal/decretos/1990/dec-99324-1990-06-19.md",
-      "sha256_md": "6fc9b5448f1c0614375991751b29247550cfb14257a347feca5933db908b9dbc",
+      "sha256_md": "056df70f6f667fbc4910e7d362b40fc2a2dd1ffc821448e387f8c9aa9cd66900",
       "estado": "integra_suplemento_proprio_nao_validada",
       "motivo": "Comando proprio remete a anexo deste decreto; a transcricao termina em assinaturas e rotulos vazios, sem tabela/objeto representado. Indicador forte reproduzido individualmente; nao afirma inexistencia em outra publicacao nem revisao humana universal.",
       "evidencia": {
@@ -132902,7 +132902,7 @@
     },
     {
       "path": "federal/decretos/1990/dec-99334-1990-06-20.md",
-      "sha256_md": "18e8091d95534e9bd9e4846a4adda67cd17f745692447a4da0c368349e01f1f7",
+      "sha256_md": "e63b5b61a731199359811deb5bfbe7ac58a63e12ba0d86ee9d6dc86998e39d54",
       "estado": "integra_suplemento_proprio_nao_validada",
       "motivo": "Comando proprio remete a anexo deste decreto; a transcricao termina em assinaturas e rotulos vazios, sem tabela/objeto representado. Indicador forte reproduzido individualmente; nao afirma inexistencia em outra publicacao nem revisao humana universal.",
       "evidencia": {
@@ -132934,7 +132934,7 @@
     },
     {
       "path": "federal/decretos/1990/dec-99335-1990-06-20.md",
-      "sha256_md": "075a66aa08c4daac4becfe88836034a8f664d650e3d4c152742074780777bc08",
+      "sha256_md": "3dfe66a0d57e41da45404b71271c6bebe143b1585e5246ffa430ece43b2d1d57",
       "estado": "integra_suplemento_proprio_nao_validada",
       "motivo": "Comando proprio remete a anexo deste decreto; a transcricao termina em assinaturas e rotulos vazios, sem tabela/objeto representado. Indicador forte reproduzido individualmente; nao afirma inexistencia em outra publicacao nem revisao humana universal.",
       "evidencia": {
@@ -132966,7 +132966,7 @@
     },
     {
       "path": "federal/decretos/1990/dec-99336-1990-06-21.md",
-      "sha256_md": "4a9f90cb3c8ecae8936a8c26871be3ffa7c465768fbaf57e4f2902d1b0ab5223",
+      "sha256_md": "1f5a5e96b5ae120bafec1e06d7939bb1689420078786d26d5da5f0eef64f44a6",
       "estado": "integra_suplemento_proprio_nao_validada",
       "motivo": "Comando proprio remete a anexo deste decreto; a transcricao termina em assinaturas e rotulos vazios, sem tabela/objeto representado. Indicador forte reproduzido individualmente; nao afirma inexistencia em outra publicacao nem revisao humana universal.",
       "evidencia": {
@@ -132998,7 +132998,7 @@
     },
     {
       "path": "federal/decretos/1990/dec-99339-1990-06-22.md",
-      "sha256_md": "11259aa3bb5cf38b23f3f4285aa323acdcd5806164276cf35e12a330c83eb541",
+      "sha256_md": "31c286df847a8782fd344af75b5456717523c73194ee4cd77a79a62afb947de8",
       "estado": "integra_suplemento_proprio_nao_validada",
       "motivo": "Comando proprio remete a anexo deste decreto; a transcricao termina em assinaturas e rotulos vazios, sem tabela/objeto representado. Indicador forte reproduzido individualmente; nao afirma inexistencia em outra publicacao nem revisao humana universal.",
       "evidencia": {
@@ -133030,7 +133030,7 @@
     },
     {
       "path": "federal/decretos/1990/dec-99344-1990-06-25.md",
-      "sha256_md": "c855b599e4e24f70fe7fc68c9a2009ec5969f961ce8314f1df3570f3471629ad",
+      "sha256_md": "4a8f5331ab7edc37bd9992d0f2c927b92f72ccdab2880bc6c2fb54b7c754ff99",
       "estado": "integra_suplemento_proprio_nao_validada",
       "motivo": "Comando proprio remete a anexo deste decreto; a transcricao termina em assinaturas e rotulos vazios, sem tabela/objeto representado. Indicador forte reproduzido individualmente; nao afirma inexistencia em outra publicacao nem revisao humana universal.",
       "evidencia": {
@@ -133062,7 +133062,7 @@
     },
     {
       "path": "federal/decretos/1990/dec-99345-1990-06-25.md",
-      "sha256_md": "5ac2d59d7c936934dbfaca53b7840796cd6e962dc24562924a706f27b04fc0cf",
+      "sha256_md": "9adc5088c092834333f2a475060d09a5f16043f8b2bfb57a61a13dd910079a13",
       "estado": "integra_suplemento_proprio_nao_validada",
       "motivo": "Comando proprio remete a anexo deste decreto; a transcricao termina em assinaturas e rotulos vazios, sem tabela/objeto representado. Indicador forte reproduzido individualmente; nao afirma inexistencia em outra publicacao nem revisao humana universal.",
       "evidencia": {
@@ -133168,7 +133168,7 @@
     },
     {
       "path": "federal/decretos/1990/dec-99366-1990-07-03.md",
-      "sha256_md": "2fee9db7ad939b17b01de982fddc057cecb5b42240f4b363d2dc6d02f815893a",
+      "sha256_md": "bfd888574631681774753bc853b1684c11e813f77484a43f75bc7e3238067b8f",
       "estado": "integra_suplemento_proprio_nao_validada",
       "motivo": "Comando proprio remete a anexo deste decreto; a transcricao termina em assinaturas e rotulos vazios, sem tabela/objeto representado. Indicador forte reproduzido individualmente; nao afirma inexistencia em outra publicacao nem revisao humana universal.",
       "evidencia": {
@@ -133232,7 +133232,7 @@
     },
     {
       "path": "federal/decretos/1990/dec-99375-1990-07-09.md",
-      "sha256_md": "c088ceeaa5ec92bd1348e7004a2ef4535ae88c8b8e8191e775dd8cc403dbdc25",
+      "sha256_md": "de288d7f0f78bfa483e93e8900322e65da4e1db2e3eb57a94b46ab3cc5fa096a",
       "estado": "integra_suplemento_proprio_nao_validada",
       "motivo": "Comando proprio remete a anexo deste decreto; a transcricao termina em assinaturas e rotulos vazios, sem tabela/objeto representado. Indicador forte reproduzido individualmente; nao afirma inexistencia em outra publicacao nem revisao humana universal.",
       "evidencia": {
@@ -133380,7 +133380,7 @@
     },
     {
       "path": "federal/decretos/1990/dec-99386-1990-07-12.md",
-      "sha256_md": "c70159c26e81c7cc1124c2abef6de0dc633ffd4c74de5d57131b3233cc757db1",
+      "sha256_md": "60cc2b05723571c3e343ed20e7791b0e31eddadc1a94b2ffeca1404951a5aa1f",
       "estado": "integra_suplemento_proprio_nao_validada",
       "motivo": "Comando proprio remete a anexo deste decreto; a transcricao termina em assinaturas e rotulos vazios, sem tabela/objeto representado. Indicador forte reproduzido individualmente; nao afirma inexistencia em outra publicacao nem revisao humana universal.",
       "evidencia": {
@@ -133729,7 +133729,7 @@
     },
     {
       "path": "federal/decretos/1990/dec-99419-1990-07-26.md",
-      "sha256_md": "39c681256fd37043746b1c32ce921955efce39d2c2f3c22467aa3b7a1b5bf404",
+      "sha256_md": "afaed6b8124fc8a4fe3537fbb8035dfa8fb02ba24182d7aa83f6e9c69446f46e",
       "estado": "integra_suplemento_proprio_nao_validada",
       "motivo": "Comando proprio remete a anexo deste decreto; a transcricao termina em assinaturas e rotulos vazios, sem tabela/objeto representado. Indicador forte reproduzido individualmente; nao afirma inexistencia em outra publicacao nem revisao humana universal.",
       "evidencia": {
@@ -133761,7 +133761,7 @@
     },
     {
       "path": "federal/decretos/1990/dec-99420-1990-07-26.md",
-      "sha256_md": "051b507653aeb4ad2d2d1b49c58cef95dd6a8e061a35ca102c4fa69f021c2867",
+      "sha256_md": "f745e7ee319d9ae7f814b88296a70cfac50fe8c5260cc9f7ac4f8d9aaad7ef4a",
       "estado": "integra_suplemento_proprio_nao_validada",
       "motivo": "Comando proprio remete a anexo deste decreto; a transcricao termina em assinaturas e rotulos vazios, sem tabela/objeto representado. Indicador forte reproduzido individualmente; nao afirma inexistencia em outra publicacao nem revisao humana universal.",
       "evidencia": {
@@ -143673,7 +143673,7 @@
     },
     {
       "path": "federal/decretos/1988/dec-97409-1988-12-23.md",
-      "sha256_md": "94d96861e8c3f5f84f29c6245f8ded13878e52273b7d5fac8b2c42b67bc3a74f",
+      "sha256_md": "2a5d13fedaf537cb623ccb60b1c1c0c3bcbfe78edbed99da4dda86abfbb49f86",
       "estado": "suplemento_ausente_na_transcricao",
       "motivo": "Suplemento próprio referido pelo decreto ausente da transcrição: somente fecho, assinaturas, nota ou rótulo/link vazio, sem corpo do objeto.",
       "evidencia": {
@@ -143886,7 +143886,7 @@
     },
     {
       "path": "federal/decretos/1989/dec-98602-1989-12-19.md",
-      "sha256_md": "981c91be55b89128533712f10b592eb334c7ffcf0c13f20f56e3b960c6af9aa1",
+      "sha256_md": "7e802fdde00c49f4c4872f5894a9471994d69041500ed3b6d935393a5f485c58",
       "estado": "suplemento_ausente_na_transcricao",
       "motivo": "Suplemento próprio referido pelo decreto ausente da transcrição: somente fecho, assinaturas, nota ou rótulo/link vazio, sem corpo do objeto.",
       "evidencia": {
@@ -145662,7 +145662,7 @@
     },
     {
       "path": "federal/decretos/1994/dec-1355-1994-12-30.md",
-      "sha256_md": "a95a26646643951385d05bf6d0fbb958f36477c25ae9f5f989b188c4644ead70",
+      "sha256_md": "d7f4dd17cb614854abd12ef212308995206ea3c767582902b392d0f233ff0d6e",
       "estado": "suplemento_ausente_na_transcricao",
       "motivo": "Suplemento próprio referido pelo decreto ausente da transcrição: somente fecho, assinaturas, nota ou rótulo/link vazio, sem corpo do objeto.",
       "evidencia": {
@@ -152012,7 +152012,7 @@
     },
     {
       "path": "federal/decretos/1963/dec-52795-1963-10-31.md",
-      "sha256_md": "f0f364551352dcfa786721b261a6bd540bb82fe47601ce6f48a8db5856f6edab",
+      "sha256_md": "e82f23e38b72901154ab8e22c2ac9beef80711ab6524605b4c9e4e0ce0eb7c93",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -211639,7 +211639,7 @@
     },
     {
       "path": "federal/decretos/1950/dec-28500-1950-08-14.md",
-      "sha256_md": "5190afa800b8e52838cd7534944f93eedd8cc373f02a22f94622be7362494510",
+      "sha256_md": "69f6154b13050d241d7bd22cf5e9f034d9e57763eafc43bbfd68ef3dfdd42b65",
       "estado": "ausencia_na_transcricao",
       "motivo": "Suplemento próprio referido pelo decreto ausente da transcrição: somente fecho, assinaturas, nota ou rótulo/link vazio, sem corpo do objeto.",
       "evidencia": {
@@ -221975,7 +221975,7 @@
     },
     {
       "path": "federal/decretos/1958/dec-43838-1958-06-06.md",
-      "sha256_md": "41ad5ec1ec849f5be07b32e9cbc6bb293926cf5e10e874a59095a449d07cd3f3",
+      "sha256_md": "3b863af4ae00fe51c93f8beba153441e152fce475068c85f0874d5448141e33b",
       "estado": "ausencia_na_transcricao",
       "motivo": "Suplemento próprio referido pelo decreto ausente da transcrição: somente fecho, assinaturas, nota ou rótulo/link vazio, sem corpo do objeto.",
       "evidencia": {
@@ -222887,7 +222887,7 @@
     },
     {
       "path": "federal/decretos/1959/dec-45207-1959-01-09.md",
-      "sha256_md": "68495f807884bae443dea5b4d1cc649d083949fd39b2848dbc4f90d26c5fed36",
+      "sha256_md": "d17add4e2169a0e37168aec3bb188ff5ffa28b3dc32ec61a062a05f06108eabf",
       "estado": "ausencia_na_transcricao",
       "motivo": "Suplemento próprio referido pelo decreto ausente da transcrição: somente fecho, assinaturas, nota ou rótulo/link vazio, sem corpo do objeto.",
       "evidencia": {
@@ -237241,7 +237241,7 @@
     },
     {
       "path": "federal/decretos/1999/dec-2936-1999-01-11.md",
-      "sha256_md": "0a973eb639b0e3fdab758125eb64efc673469537951a36dd497b287ead7a7e58",
+      "sha256_md": "81df8e7542363449e2a5be0e449ab2afc1c34cd2e49f6b3e3eda2f50d0b4f940",
       "estado": "ausencia_na_transcricao",
       "motivo": "Suplemento próprio referido pelo decreto ausente da transcrição: somente fecho, assinaturas, nota ou rótulo/link vazio, sem corpo do objeto.",
       "evidencia": {

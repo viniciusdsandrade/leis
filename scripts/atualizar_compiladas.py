@@ -37,6 +37,7 @@ ESPECIES = {"leis-ordinarias": "LEI", "leis-complementares": "LEI COMPLEMENTAR",
             "leis-delegadas": "LEI DELEGADA"}
 DO_TEXTO_ANTERIOR = ("texto_conferido_em", "imagens_nao_transcritas", "recuperacao_integralidade", "sha256_md_historico")  # campos que saem com ele
 ORIGINAL = re.compile(r"original|publica|republica", re.I)
+PARTE_DA_NORMA = re.compile(r"(?i)\b(?:art(?:s|igos?)?\b|incisos?|al[íi]neas?|par[áa]grafos?|anexos?|item|itens)|§")
 # o parágrafo que só avisa onde saíram os anexos ou por que o texto foi republicado, e o dispositivo que só tem uma nota: "Art. 19-X (Vide Lei nº 15.390)"
 ACESSORIO = re.compile(r"(?im)^.*\b(?:publicad[oa]s?|republica-se|republicad[oa]|republica[çc][ãa]o)\b.*\b(?:suplement|incorre[çc])\S*.*$|^\W*Art\.?\s*[\d.]+[ºo°]?(?:-[A-Z]{1,2})?\W*\([^()]*\)\W*$")
 MESES = ("janeiro", "fevereiro", "marco", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro")
@@ -219,6 +220,26 @@ def numero_citado(quem, corpo):
     return bool(re.search(rf"(?<!\d){algarismos}(?!\d)", corpo))
 
 
+def revogadora_confirma(nota, norma):
+    """O texto da norma que a `nota` diz ter revogado `norma` está no acervo e a revoga inteira: ela é um item da lista ("LXIX – Decreto nº
+    2.984, de 5 de março de 1999;") ou vem logo depois de "Fica revogado", sem artigo, inciso ou anexo antes."""
+    m = re.search(r"(Decreto|Lei)\s+n\S*\s+([\d.]*\d)(?:/|\D*?(?:\d{1,2}\.\d{1,2}\.)?)(\d{4})\b", nota, re.I)
+    if not m:
+        return False
+    pasta, sigla = ("decretos", "dec") if m[1].lower() == "decreto" else ("leis-ordinarias", "lei")
+    numero, data = numero_e_data(norma)
+    citada = re.compile(rf"(?<![\d.]){re.escape(f'{int(numero):,}'.replace(',', '.'))}(?!\.?\d)[^;\n]{{0,40}}?\b{data[:4]}\b") if numero.isdigit() else None
+    for arq in glob.glob(os.path.join(RAIZ, pasta, m[3], f"{sigla}-{m[2].replace('.', '')}-*.md")) if citada else ():
+        with open(arq, encoding="utf-8") as f:
+            texto = f.read().split("\n---\n", 1)[1]
+        for paragrafo in texto.split("\n"):
+            for achada in citada.finditer(paragrafo):
+                antes = re.split(r"(?i)\brevoga(?:d[oa]s?|[çc][ãa]o)\b", paragrafo[:achada.start()])[-1]
+                if re.search(r"(?i)\brevoga(?:d[oa]|[çc][ãa]o)", texto[:texto.index(paragrafo) + achada.start()]) and not PARTE_DA_NORMA.search(antes):
+                    return True
+    return False
+
+
 def conferir(norma, atual, novas, pagina):
     """(texto novo ou None se o original é o que vale, nota de revogação, imagens, erratas), ou ValueError com o que impede a troca."""
     pasta, (numero, data) = norma.split("/")[0], numero_e_data(norma)
@@ -254,11 +275,13 @@ def conferir(norma, atual, novas, pagina):
             return corpo, None, imagens, erratas  # o arquivo só tinha a errata: a página traz o texto que faltava
         return None, None, 0, []
     vigentes = artigos(RISCADO.sub("", "\n".join(em_markdown(preparar(pagina))))) if nota else artigos(RISCADO.sub("", corpo))
-    if nota and len(vigentes) > len(artigos(corpo)) / 3:
-        raise ValueError("a página diz que a norma foi revogada, mas deixa artigos sem risco")
+    if nota and len(vigentes) > len(artigos(corpo)) / 3:  # nos decretos que revogaram centenas de uma vez, o Planalto só pôs a nota
+        if not revogadora_confirma(nota, norma):
+            raise ValueError("a página diz que a norma foi revogada, mas deixa artigos sem risco")
+        return corpo_da_pagina(pagina, numero, ESPECIES[pasta], manter_risco=True)[0], f"{nota}.", imagens, erratas
     if not nota and artigos(corpo) and not vigentes:
         raise ValueError("a página risca todos os artigos e não diz que a norma foi revogada")
-    return corpo, nota, imagens, erratas
+    return corpo, nota and f"{nota}. O Planalto risca o texto inteiro da norma revogada; aqui ela está sem o risco.", imagens, erratas
 
 
 def trocar_campos(cabecalho, **valores):
@@ -295,7 +318,7 @@ def texto_novo(atual, corpo, nota, imagens, erratas, url, hoje):
     if ementa:
         valores["ementa"] = yaml_str(ementa)
     if nota:
-        valores.update(revogada="true", observacao_fonte=yaml_str(f"{nota}. O Planalto risca o texto inteiro da norma revogada; aqui ela está sem o risco."))
+        valores.update(revogada="true", observacao_fonte=yaml_str(nota))
     if imagens:
         valores["imagens_nao_transcritas"] = yaml_str(f"{imagens} {'imagem' if imagens == 1 else 'imagens'} na página da fonte, sem transcrição neste arquivo")
     junto = "".join(f"\n## Retificação\n\n{e}\n" for e in erratas)  # as que a fonte trazia no corpo do texto
