@@ -1,0 +1,40 @@
+---
+titulo: "Decreto nº 81, de 28 de novembro de 1950"
+tipo: "Decreto"
+tipo_na_fonte: "Decreto"
+numero: "81"
+data: "1950-11-28"
+municipio: "Belo Horizonte"
+uf: "MG"
+codigo_ibge: "3106200"
+versao_texto: "texto integral oficial do SIL da CMBH (dec81.doc); data 1950-11-28, da epígrafe do texto (a ficha do SIL não traz data); não certifica atualização posterior"
+fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/81/1950"
+fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762cac0aff012ce1b600af0280"
+sha256_fonte: "e9ddbf532fb0a7be3b9bdedaee21c99ab555c42410460fe36ca9950b9b3f7a84"
+sha256_texto: "0a87697b952098b0b97a58ffc2734c44949eed9e6c158d3be42629306093cd3d"
+baixado_em: "2026-12-22"
+revogada: null
+---
+
+# Decreto nº 81, de 28 de novembro de 1950
+
+**DECRETO N. 81, DE 28 DE NOVEMBRO DE 1950**
+
+**Ratifica a fusão das Escolas de Belas Artes – “de Belo Horizonte” e “de Minas Gerais”.**
+
+O Prefeito Municipal de Belo Horizonte, no uso atribuição legal, tendo em vista o desligamento da Escola de Arquitetura, do Instituto criado pelo dec. n. 151, de 1944, para sua incorporação à Universidade de Minas Gerais, e considerando a conveniência de reunir, num só curso, as escolas de belas artes existentes na Capital resolve ratificar, como ratifica a fusão levada a efeito, em 8 de agosto do corrente ano, pelas Congregações das Escolas de Belas Artes "de Belo Horizonte" e "de Minas Gerais", sob a denominação de "Escola de Belas Artes de Minas Gerais" tudo de acordo com a ata que se lavrou e foi registrada sob nº 14.179, do livro B-24, do cartório privativo do Registro de Títulos e Documentos, desta Capital.
+
+Mando, portanto, a quem o conhecimento e execução do presente decreto pertencerem, que o cumpra e faça cumprir tão inteiramente como nele se contém.
+
+Belo Horizonte, 28 de novembro de 1950
+
+Octacílio Negrão de Lima.
+
+Prefeito de Belo Horizonte
+
+Abílio Barreto
+
+Secretário
+
+Publicado e registrado nesta Secretaria da Prefeitura, aos vinte e oito (28) dias do mês de novembro de mil novecentos e cinquenta (1950).
+
