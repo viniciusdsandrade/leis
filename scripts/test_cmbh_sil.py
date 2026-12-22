@@ -499,6 +499,40 @@ class Decretos(unittest.TestCase):
         self.assertEqual((ultima["numero"], ultima["status"]), (18521, "ausente"))
         self.assertEqual((penultima["numero"], penultima["ementa_sil"]), (18600, "Abre créditos."))
 
+    def test_segunda_passada_traz_os_anexos_que_faltaram(self):
+        import json
+        import tempfile
+        from types import SimpleNamespace
+        url = cmbh_sil.url_download
+
+        def falha(numero, nome, id_doc, status="anexo"):
+            return {"numero": numero, "ano": 1991, "status": status, "arquivo_sil": nome, "motivo": f"HTTP 200 {url(id_doc)}"}
+
+        with tempfile.TemporaryDirectory() as tmp, patch.object(cmbh_sil, "RAIZ", Path(tmp)), patch("builtins.print"):
+            pasta, falhas = Path(tmp) / "decretos", Path(tmp) / "decretos/_falhas.jsonl"
+            pasta.mkdir()
+            falhas.write_text("".join(json.dumps(f) + "\n" for f in [
+                falha(6942, "dec6942-anexo.jpg", "a1"), falha(15201, "dec15201 - anexo.doc", "a2"), falha(7000, "Mapa.jpg", "a3"),
+                falha(7001, "Mapa.jpg", "a4"), falha(7002, "dec7002.doc", "a5", "materializacao")]))
+            for n, anexos in (6942, []), (15201, []), (7000, [{"nome": "Mapa.jpg"}]), (7002, []):  # a 7001 não foi gravada
+                (pasta / f"decretos-{n}-1991.manifesto.json").write_text(json.dumps({"slug": f"decretos-{n}-1991", "anexos": anexos}))
+            pedidos = []
+
+            def get(endereco, **_):
+                pedidos.append(endereco)
+                return 200, b"\xff\xd8\xffmapa" if endereco == url("a1") else b"<html>erro</html>", None
+
+            self.assertEqual(cmbh_sil.repassar_anexos(SimpleNamespace(get=get), self.DECRETO, pasta, falhas), 1)
+            self.assertEqual(pedidos, [url("a1"), url("a2")])
+            anexo, = json.loads((pasta / "decretos-6942-1991.manifesto.json").read_text())["anexos"]
+            self.assertEqual((anexo["nome"], anexo["sil_id_doc_da_norma"], anexo["bytes"], anexo["arquivo_fonte"]),
+                             ("dec6942-anexo.jpg", "a1", 7, "decretos/dec6942-anexo.jpg"))
+            self.assertEqual((Path(tmp) / anexo["arquivo_fonte"]).read_bytes(), b"\xff\xd8\xffmapa")
+            self.assertIn("17 bytes que começam por b'<html>erro</'", json.loads(falhas.read_text().splitlines()[-1])["motivo"])
+            # outra passada pede só o que continua faltando
+            self.assertEqual(cmbh_sil.repassar_anexos(SimpleNamespace(get=get), self.DECRETO, pasta, falhas), 0)
+            self.assertEqual(pedidos[2:], [url("a2")])
+
     def test_decreto_curto_de_artigo_unico_e_reconhecivel(self):
         curto = ("**DECRETO Nº 10.001, DE 2 DE JANEIRO DE 2000**\n\nTorna sem efeito o Decreto nº 9.999, de 30 de "
                  "dezembro de 1999.\n\nO prefeito de Belo Horizonte decreta:\n\n**Artigo único** – Fica sem efeito o "
