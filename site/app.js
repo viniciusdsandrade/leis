@@ -1041,6 +1041,16 @@
           ', em Markdown: dá para baixar tudo, citar um arquivo exato e acompanhar o histórico de cada norma.')));
   }
 
+  // As normas federais mais novas do acervo, pela data da norma: vêm em estado.json, de normas_recentes(), em scripts/catalogo_site.py.
+  function blocoNovas() {
+    var novas = estado.recentes || [];
+    if (!novas.length) return null;
+    return el('section', { class: 'bloco', 'aria-labelledby': 't-novas' },
+      el('div', { class: 'bloco-cabeca' }, el('h2', { id: 't-novas' }, 'Normas federais mais recentes'),
+        el('a', { class: 'botao fantasma', href: 'novidades.xml', title: 'Endereço para acompanhar por um leitor de RSS' }, 'Acompanhar por RSS')),
+      el('ul', { class: 'normas' }, novas.map(function (x) { return itemNorma(x[0], x[1], 0, { tipos: [] }); })));
+  }
+
   function telaInicio(minha) {
     definirTitulo('');
     trocar(app,
@@ -1057,6 +1067,7 @@
         painelAcervo()),
       blocoRecentes(),
       blocoCodigos(),
+      blocoNovas(),
       blocoAreas(),
       blocoGarantias());
     telaPronta(minha);
