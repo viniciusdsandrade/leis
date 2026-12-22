@@ -25,6 +25,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import baixar_federal as federal  # noqa: E402
 from comum import yaml_str  # noqa: E402
 from html2md import convert  # noqa: E402
+from integridade_anexos_decreto import anexo_proprio_ausente  # noqa: E402
+from integridade_html_federal import Visivel  # noqa: E402
 from robots_txt import RedeConformeRobots  # noqa: E402
 
 PAGINA = "https://legis.senado.leg.br/norma/{}"
@@ -87,8 +89,8 @@ def transcricoes(ficha):
             for p in sorted(com_texto, key=lambda p: "-".join(reversed((p.get("data") or "").split("/"))))]
 
 
-def corpo_da_pagina(pagina):
-    """(Markdown da transcrição, número de imagens nela), sem a moldura do portal."""
+def transcricao(pagina):
+    """O HTML da transcrição, sem a moldura do portal."""
     inicio = pagina.find(AVISO_DO_SENADO)
     if inicio < 0:
         raise ValueError("a página não traz a transcrição")
@@ -96,7 +98,19 @@ def corpo_da_pagina(pagina):
     abre, fecha = re.search(r"<body\b[^>]*>", trecho, re.I), re.search(r"</body\s*>", trecho, re.I)
     if not abre or not fecha or fecha.start() < abre.end():
         raise ValueError("a página não traz a transcrição")
-    trecho = trecho[abre.end():fecha.start()]
+    return trecho[abre.end():fecha.start()]
+
+
+def sem_o_anexo(pagina):
+    """Se o texto do decreto manda ver um anexo que a transcrição não traz."""
+    trecho, visivel = federal.IMAGEM.sub("", transcricao(pagina)), Visivel()
+    visivel.feed(trecho)
+    return bool(anexo_proprio_ausente(convert(trecho), visivel))
+
+
+def corpo_da_pagina(pagina):
+    """(Markdown da transcrição, número de imagens nela)."""
+    trecho = transcricao(pagina)
     imagens = federal.IMAGEM.findall(trecho)
     return convert(federal.IMAGEM.sub("", trecho)).strip(), len(imagens)
 
@@ -155,6 +169,8 @@ def baixar(rede, d, info):
     textos, imagens = [], 0
     for tipo, binario, nome in inteiras + [p for p in pubs[pubs.index(inteiras[0]) + 1:] if p[0] != "PUB"]:
         pagina = ler(rede, PAGINA.format(d["id"]) + "/publicacao/" + str(binario), f"{info['slug']}.{binario}.html").decode("utf-8")
+        if d["tipo"].startswith(("DEC", "DPL")) and tipo in ("PUB", "REP") and sem_o_anexo(pagina):
+            raise ValueError("a transcrição não traz o anexo do decreto")
         texto, n = corpo_da_pagina(pagina)
         imagens += n
         textos.append((tipo, nome, texto))
@@ -174,12 +190,17 @@ def main():
     ap.add_argument("--de", type=int, default=1808)
     ap.add_argument("--ate", type=int, default=dt.date.today().year)
     ap.add_argument("--amostra", default="", help="lista de normas do Senado (AIT-5-1968-12-13,...)")
+    ap.add_argument("--sem-texto-no-normas", action="store_true", help="só as que federal/_falhas.jsonl dá como sem nenhum texto no normas.leg.br")
     ap.add_argument("--rps", type=float, default=1.5)
     ap.add_argument("--limite", type=int, default=0)
     a = ap.parse_args()
     if not 0 < a.rps <= 3:
         ap.error("rps deve estar entre 0 e 3")
     amostra = set(filter(None, a.amostra.split(",")))
+    if a.sem_texto_no_normas:
+        with open(os.path.join(federal.RAIZ, "_falhas.jsonl"), encoding="utf-8") as f:
+            registros = [json.loads(x) for x in f if x.strip()]
+        amostra = {r["norma"] for r in registros if r.get("norma") and r.get("status") == "sem_texto" and not r.get("motivo") and not r.get("url")}
     falhas = os.path.join(federal.RAIZ, "_falhas_senado.jsonl")
     vistas = set()
     if os.path.exists(falhas):
