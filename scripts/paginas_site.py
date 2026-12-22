@@ -127,7 +127,7 @@ def grupo_da_norma(caminho, data):
     if len(p) < 3:
         return None
     if p[0] == "federal":
-        if p[1] in ("emendas-constitucionais", "leis-complementares", "regulamentos"):
+        if p[1] in ("emendas-constitucionais", "leis-complementares", "regulamentos", "atos-institucionais", "constituicoes-historicas"):
             return 1
         if p[1] == "leis-ordinarias" and data >= DESDE_A_CONSTITUICAO:
             return 2

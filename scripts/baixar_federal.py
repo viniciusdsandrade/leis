@@ -54,13 +54,16 @@ TIPOS = {
     "DEL-mpv": ("decretos-lei", "del", "federal", "decreto.lei", "Decreto-Lei"),
     "EMC-n": ("emendas-constitucionais", "emc", "federal", "emenda.constitucional",
               "Emenda Constitucional"),
+    "EMC-sn": ("emendas-constitucionais", "emc-sn", "federal", "emenda.constitucional", "Emenda Constitucional"),
     "EMR": ("emendas-constitucionais", "emr", "federal", "emenda.constitucional.revisao",
             "Emenda Constitucional de Revisão"),
     "DEC-n": ("decretos", "dec", "federal", "decreto", "Decreto"),
     "DEC-sn": ("decretos-nao-numerados", "dec-sn", "federal", "decreto", "Decreto (não numerado)"),
+    "DEC-cl": ("decretos", "dec", "federal", "decreto", "Decreto"),  # "Decreto A de 17/11/1834"
     "DLG": ("decretos-legislativos", "dlg", "federal", "decreto.legislativo", "Decreto Legislativo"),
     "DPL-n": ("decretos-legislativos", "dpl", "federal", "decreto.legislativo",
               "Decreto do Poder Legislativo"),
+    "DPL-sn": ("decretos-legislativos", "dpl-sn", "federal", "decreto.legislativo", "Decreto do Poder Legislativo (não numerado)"),
     "MPV-ss": ("medidas-provisorias", "mpv", "federal", "medida.provisoria", "Medida Provisória"),
     "MPV-cs": ("medidas-provisorias", "mpv", "federal", "medida.provisoria", "Medida Provisória"),
     "MPV-n": ("medidas-provisorias", "mpv", "federal", "medida.provisoria", "Medida Provisória"),
@@ -69,6 +72,19 @@ TIPOS = {
             "Resolução do Congresso Nacional"),
     "RRC": ("resolucoes-congresso", "rrc", "congresso.nacional", "resolucao",
             "Resolução da Revisão Constitucional"),
+    "AIT": ("atos-institucionais", "ait", "federal", "ato.institucional", "Ato Institucional"),
+    "ACP": ("atos-complementares", "acp", "federal", "ato.complementar", "Ato Complementar"),
+    "ACR": ("atos-institucionais", "acr", "federal", "ato.comando.supremo.revolucao", "Ato do Comando Supremo da Revolução"),
+    # a legislação da Corte no Brasil e do Primeiro Reinado que não é lei nem decreto, numa pasta só
+    "ALV": ("alvaras-e-cartas", "alv", "federal", "alvara", "Alvará"),
+    "CAI": ("alvaras-e-cartas", "cai", "federal", "carta.imperial", "Carta Imperial"),
+    "CDL-sn": ("alvaras-e-cartas", "cdl", "federal", "carta.lei", "Carta de Lei"),
+    "CRE": ("alvaras-e-cartas", "cre", "federal", "carta.regia", "Carta Régia"),
+    "MAN": ("alvaras-e-cartas", "man", "federal", "manifesto", "Manifesto"),
+    "PRL": ("alvaras-e-cartas", "prl", "federal", "proclamacao", "Proclamação"),
+    "PRT": ("alvaras-e-cartas", "prt", "federal", "portaria", "Portaria Real"),
+    "RCA": ("alvaras-e-cartas", "rca", "federal", "reclamacao", "Reclamação"),
+    "REG-sn": ("alvaras-e-cartas", "reg", "federal", "regulamento", "Regulamento"),
 }
 
 
@@ -125,7 +141,7 @@ def expandir_tipos(tipos):
         tipo = valor.strip()
         if not tipo:
             raise ValueError("seleção de tipos vazia")
-        if tipo in {"LEI", "MPV", "DPL", "EMC", "DEC", "DEL"}:
+        if tipo in {"LEI", "MPV", "DPL", "EMC", "DEC", "DEL", "CDL", "REG"}:
             selecionados.update(t for t in TIPOS if t == tipo or t.startswith(tipo + "-"))
         elif tipo in TIPOS:
             selecionados.add(tipo)
@@ -138,6 +154,8 @@ def expandir_tipos(tipos):
 # a API responde.
 DATAS_CORRIGIDAS = {
     "DEC-13162-2026-12-13": "12/11/2026",  # o fecho do próprio texto, a sequência dos decretos e o Planalto
+    "AIT-12-1969-08-31": "01/09/1969",  # a epígrafe, o fecho e o Planalto
+    "AIT-15-1969-09-09": "11/09/1969",  # idem
 }
 
 
@@ -167,7 +185,7 @@ def carregar_indice(tipos):
 
 
 def numero_oficial(d):
-    numero = str(d.get("numero") or "")
+    numero = str(d.get("numero") or d.get("identificacaoLetra") or "")
     if d.get("complemento"):
         numero += "-" + str(d["complemento"]).upper()
     if d.get("reedicao"):
@@ -182,7 +200,7 @@ def montar(d):
     data_urn = "-".join(reversed(d["data_na_fonte"].split("/"))) if d.get("data_na_fonte") else data
     # as séries "sem número" (lei e decreto não numerados) se identificam pela data mais um
     # sequencial do próprio Senado, que entra na URN como `seq-sf-N`
-    if d["tipo"].endswith("-sn") or d["tipo"] == "LEI-sn":
+    if d["tipo"].endswith("-sn") or not numero_oficial(d):
         seq = d.get("sequencia", "0")
         urn = f"urn:lex:br:{autoridade}:{tipo_urn}:{data_urn};seq-sf-{seq}"
         slug = f"{prefixo}-{data}-s{seq}"
@@ -715,6 +733,8 @@ def main():
     ap.add_argument("--completar-numeros", action="store_true")
     ap.add_argument("--limite", type=int, default=0)
     ap.add_argument("--tipos", default=None)
+    ap.add_argument("--de", type=int, default=0, help="primeiro ano")
+    ap.add_argument("--ate", type=int, default=9999, help="último ano")
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--rps", type=float, default=4)
     ap.add_argument("--refazer-republicacao", action="store_true",
@@ -744,6 +764,7 @@ def main():
     if a.amostra:
         alvo = set(a.amostra.split(","))
         itens = [d for d in itens if d["norma"] in alvo]
+    itens = [d for d in itens if a.de <= int(d["dataassinatura"][-4:]) <= a.ate]
     ementas_do_dia = {}
     for d in carregar_indice({"DEC-n"}):
         ementas_do_dia.setdefault(montar(d)["data"], []).append((d["norma"], d.get("ementa") or ""))

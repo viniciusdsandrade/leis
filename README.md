@@ -29,16 +29,16 @@ estado, município e órgão, e os anos sem nenhuma norma.
 
 ## O acervo
 
-Em 22/12/2026 eram **1.624.207 documentos**. As contagens por série, com meta, fonte e pasta,
+Em 22/12/2026 eram **1.624.359 documentos**. As contagens por série, com meta, fonte e pasta,
 são regeneradas a cada commit em **[PROGRESSO.md](PROGRESSO.md)**, a partir do escopo definido em
 [`scripts/plano.py`](scripts/plano.py).
 
 | Fase | Escopo | Documentos | Cobertura da meta |
 | --- | --- | ---: | ---: |
-| 1 | Legislação federal e leis estaduais | 532.378 | 92,2% |
+| 1 | Legislação federal e leis estaduais | 532.530 | 92,2% |
 | 2 | Infralegal e jurisprudência | 899.410 | 38,3% |
 | 3 | Direito municipal | 192.419 | 1,7% |
-| | **Total** | **1.624.207** | |
+| | **Total** | **1.624.359** | |
 
 [COBERTURA.md](COBERTURA.md) traz os números por esfera e tipo, com as lacunas.
 [estatisticas.html](estatisticas.html) reúne gráficos sobre o acervo num arquivo único, que abre
@@ -127,7 +127,7 @@ Contribuições de outras pessoas, revisadas, ajustadas ao padrão do acervo e i
 
 ```
 constituicao.md                      Constituição Federal de 1988 (texto compilado do Planalto)
-federal/<tipo>/AAAA/*.md             legislação federal, de 1822 a hoje
+federal/<tipo>/AAAA/*.md             legislação federal, de 1808 a hoje
 federal/_relacoes/<tipo>/AAAA.jsonl  quem mudou, revogou ou regulamentou quem, por década, segundo a base do Senado
 estaduais/UF/<tipo>/AAAA/*.md        legislação estadual e distrital
 estaduais/PR/cadastros-repetidos.json  números do Paraná com mais de um registro na fonte (só os agrupa)
@@ -243,7 +243,7 @@ dia, não mostrava mudança nenhuma.
 | Esfera ou UF | Fonte | Texto |
 | --- | --- | --- |
 | Constituição | Planalto | texto compilado; edição e data no cabeçalho |
-| Federal | Dados abertos do Senado (índice), normas.leg.br (texto e relações entre as normas) e Planalto (decretos até 2000 e texto compilado das normas mudadas depois da publicação) | compilado vigente quando existe; senão, a publicação original |
+| Federal | Dados abertos do Senado (índice), normas.leg.br (texto e relações entre as normas), a página de legislação do Senado (atos institucionais e complementares) e Planalto (decretos até 2000 e texto compilado das normas mudadas depois da publicação) | compilado vigente quando existe; senão, a publicação original |
 | AC, AL, AM, PB, PI, RO, RR, TO | SAPL das Assembleias (API REST); no AC, também o Legis (`legis.ac.gov.br`), única fonte de 2010 em diante; no TO, até 2019, o portal da Assembleia (`www.al.to.leg.br`) | PDF anexado, com OCR quando escaneado. Na PB, 11.259 normas têm só o texto que o escâner reconheceu, e agora dizem isso no começo; as 1.646 mais estragadas foram lidas de novo da imagem; em RR são 2.814, com 997 relidas |
 | AP | e-Legis da Assembleia | HTML do texto integral (em 1.118 atos, o do projeto ou da redação final, único que a fonte traz, como diz `versao_texto`); Constituição consolidada em PDF |
 | BA | Portal de Legislação (Casa Civil) | HTML |

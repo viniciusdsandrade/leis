@@ -44,12 +44,16 @@ PLANO = [
          "https://www.planalto.gov.br"),
     Item("Constituição Federal", "Constituições históricas (1824, 1891, 1934, 1937, 1946, 1967, 1969)",
          "federal/constituicoes-historicas", 7, 1, "https://www.planalto.gov.br"),
-    Item("Constituição Federal", "Emendas constitucionais e de revisão", "federal/emendas-constitucionais", 172, 1,
+    Item("Constituição Federal", "Emendas constitucionais e de revisão (desde a de 1926)", "federal/emendas-constitucionais", 198, 1,
          "https://normas.leg.br"),
+
+    Item("Constituição Federal", "Atos institucionais e do Comando Supremo da Revolução (1964–1969)", "federal/atos-institucionais", 26, 1,
+         "Senado (legis.senado.leg.br)"),
 
     Item("Leis federais", "Leis ordinárias, numeradas e não numeradas (1822–hoje)", "federal/leis-ordinarias", 16883, 1,
          "Senado (índice) + normas.leg.br (texto)"),
-    Item("Leis federais", "Leis complementares", "federal/leis-complementares", 239, 1, "normas.leg.br"),
+    Item("Leis federais", "Leis complementares", "federal/leis-complementares", 244, 1, "normas.leg.br"),
+    Item("Leis federais", "Atos complementares (1965–1978)", "federal/atos-complementares", 105, 1, "Senado (legis.senado.leg.br)"),
     Item("Leis federais", "Leis delegadas (série encerrada)", "federal/leis-delegadas", 13, 1, "normas.leg.br"),
     Item("Leis federais", "Leis constitucionais da Carta de 1937 (1938–1946)", "federal/leis-constitucionais", 21, 1,
          "https://www.planalto.gov.br/ccivil_03/LEIS/LCT/Quadro_Lct.htm"),
