@@ -816,11 +816,7 @@
         else ativar(ativa < 0 ? itens.length - 1 : ativa - 1);
       } else if (ev.key === 'Enter' && aberta && ativa >= 0) {
         ev.preventDefault();
-        var escolhida = itens[ativa];
-        fechar();
-        if (escolhida.busca) registrarBusca(escolhida.busca);
-        if (op.aoSair) op.aoSair();
-        location.hash = escolhida.href;
+        lista.children[ativa].click();  // o mesmo caminho de quem toca nela
       } else if (ev.key === 'Escape') {
         if (aberta) { ev.preventDefault(); fechar(); }
         else if (op.aoSair) op.aoSair();
