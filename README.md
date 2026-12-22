@@ -23,7 +23,7 @@ atualização deste repositório.
 
 ## O acervo
 
-Em 22/12/2026 eram **1.595.463 documentos**. As contagens por série, com meta, fonte e pasta,
+Em 22/12/2026 eram **1.597.522 documentos**. As contagens por série, com meta, fonte e pasta,
 são regeneradas a cada commit em **[PROGRESSO.md](PROGRESSO.md)**, a partir do escopo definido em
 [`scripts/plano.py`](scripts/plano.py).
 
@@ -31,8 +31,8 @@ são regeneradas a cada commit em **[PROGRESSO.md](PROGRESSO.md)**, a partir do 
 | --- | --- | ---: | ---: |
 | 1 | Legislação federal e leis estaduais | 532.378 | 92,2% |
 | 2 | Infralegal e jurisprudência | 899.410 | 38,3% |
-| 3 | Direito municipal | 163.675 | 1,5% |
-| | **Total** | **1.595.463** | |
+| 3 | Direito municipal | 165.734 | 1,5% |
+| | **Total** | **1.597.522** | |
 
 [COBERTURA.md](COBERTURA.md) traz os números por esfera e tipo, com as lacunas.
 [estatisticas.html](estatisticas.html) reúne gráficos sobre o acervo num arquivo único, que abre

@@ -3,6 +3,230 @@
   "criterio": "Textos preservados; integralidade não validada. Pendências não contam para progresso até revisão com fonte complementar. Estado conservador não afirma ausência definitiva.",
   "pendentes": [
     {
+      "path": "municipais/MG/belo-horizonte/decretos/1968/decretos-1623-1968.md",
+      "sha256_md": "9f14be366435199f3a6bc87b11d854225e8d5fa480f7f1696dcebec86fb45426",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz em imagem o mapa dos valores por metro quadrado dos lotes da zona urbana (Anexo 1): o arquivo traz o texto, com a marca [imagem não transcrita] no lugar de cada uma.",
+      "evidencia": {
+        "fonte": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76507b41700150ae7b67180347",
+        "sha256_fonte": "c44d56650f63d407458df4cfe9018bf107a0cb71c75e64893e7fb7ec0a26a3c6",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com imagem, objeto ou caixa de texto no texto do ato, e com_imagens_marcadas diz o lugar de cada um",
+        "detectado_por": "conversão dos .doc retidos da coleta com marcar_imagens, 2026-12-22",
+        "trecho": {
+          "motivo_do_conversor": "imagem ou objeto do Word que o textutil não traz (1 em linha); conferir o documento",
+          "marcas_no_texto": 1
+        }
+      }
+    },
+    {
+      "path": "municipais/MG/belo-horizonte/decretos/1968/decretos-1627-1968.md",
+      "sha256_md": "90c32300a57d87feca5d7ead44266897de2b93dea5e61d090990ba4879a37e6d",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz em imagem as cinco páginas do Anexo 1, com a despesa do Gabinete do Prefeito, do Serviço Administrativo e da Assessoria, por trimestre: o arquivo traz o texto, com a marca [imagem não transcrita] no lugar de cada uma.",
+      "evidencia": {
+        "fonte": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7622ea41930123716b74921a68",
+        "sha256_fonte": "2ded60fd97f1f20a7633365b1018d445f5d73ad9b5ddd6ccab38d3873cdc5ae6",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com imagem, objeto ou caixa de texto no texto do ato, e com_imagens_marcadas diz o lugar de cada um",
+        "detectado_por": "conversão dos .doc retidos da coleta com marcar_imagens, 2026-12-22",
+        "trecho": {
+          "motivo_do_conversor": "imagem ou objeto do Word que o textutil não traz (5 em linha); conferir o documento",
+          "marcas_no_texto": 5
+        }
+      }
+    },
+    {
+      "path": "municipais/MG/belo-horizonte/decretos/1970/decretos-1899-1970.md",
+      "sha256_md": "daf4eefe5a9e463a87304dc6df0c4ecdae032eca884aaadda30398107a6c7400",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz em imagem o organograma da Secretaria Municipal de Administração: o arquivo traz o texto, com a marca [imagem não transcrita] no lugar de cada uma.",
+      "evidencia": {
+        "fonte": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762380a8600123e3488ca60bdf",
+        "sha256_fonte": "6c8fa08cf33773507ace93d52ffaa8576cdcffdba0cb03ca3c1bc4bfda6e567f",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com imagem, objeto ou caixa de texto no texto do ato, e com_imagens_marcadas diz o lugar de cada um",
+        "detectado_por": "conversão dos .doc retidos da coleta com marcar_imagens, 2026-12-22",
+        "trecho": {
+          "motivo_do_conversor": "imagem ou objeto do Word que o textutil não traz (1 em linha); conferir o documento",
+          "marcas_no_texto": 1
+        }
+      }
+    },
+    {
+      "path": "municipais/MG/belo-horizonte/decretos/1970/decretos-1916-1970.md",
+      "sha256_md": "32de9279a49dad962bcc5cfa3b8a7dfd952b286c8536eb3dd4dd095a3aad56f7",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz em imagem o organograma da Secretaria Municipal de Educação e Cultura, cortado na margem direita: o arquivo traz o texto, com a marca [imagem não transcrita] no lugar de cada uma.",
+      "evidencia": {
+        "fonte": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762380a8600123e349fb8f0beb",
+        "sha256_fonte": "cafc23992ff86c75e6db4ab58800048711680b27e23b1f3013922588880e6918",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com imagem, objeto ou caixa de texto no texto do ato, e com_imagens_marcadas diz o lugar de cada um",
+        "detectado_por": "conversão dos .doc retidos da coleta com marcar_imagens, 2026-12-22",
+        "trecho": {
+          "motivo_do_conversor": "imagem ou objeto do Word que o textutil não traz (1 em linha); conferir o documento",
+          "marcas_no_texto": 1
+        }
+      }
+    },
+    {
+      "path": "municipais/MG/belo-horizonte/decretos/1970/decretos-1944-1970.md",
+      "sha256_md": "e75f46998c4ff22fdb26756318524451958b2835ed09c63a5ed99b35a9136d68",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz em imagem o organograma da Superintendência Municipal de Transportes: o arquivo traz o texto, com a marca [imagem não transcrita] no lugar de cada uma.",
+      "evidencia": {
+        "fonte": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762380a8600123e87953190da5",
+        "sha256_fonte": "d377dbf9a6e11d9c945584df1fe3049a9b7ccfd19f78e14f0e1123b7f1a5a73d",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com imagem, objeto ou caixa de texto no texto do ato, e com_imagens_marcadas diz o lugar de cada um",
+        "detectado_por": "conversão dos .doc retidos da coleta com marcar_imagens, 2026-12-22",
+        "trecho": {
+          "motivo_do_conversor": "imagem ou objeto do Word que o textutil não traz (1 em linha); conferir o documento",
+          "marcas_no_texto": 1
+        }
+      }
+    },
+    {
+      "path": "municipais/MG/belo-horizonte/decretos/1971/decretos-2038-1971.md",
+      "sha256_md": "8bcf460335c4a80bb204d55c1c2d2f5a79165909e7b3d456a3b2eba031bda83a",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz em imagem o organograma da Superintendência Municipal de Transportes (Anexo III): o arquivo traz o texto, com a marca [imagem não transcrita] no lugar de cada uma.",
+      "evidencia": {
+        "fonte": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762375dd2201237c7596370298",
+        "sha256_fonte": "c3680b1e9a826617dfb2a2f7e83e4e04d2f5d2dc706e6bd0ba0e1d835870ef29",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com imagem, objeto ou caixa de texto no texto do ato, e com_imagens_marcadas diz o lugar de cada um",
+        "detectado_por": "conversão dos .doc retidos da coleta com marcar_imagens, 2026-12-22",
+        "trecho": {
+          "motivo_do_conversor": "imagem ou objeto do Word que o textutil não traz (1 em linha); conferir o documento",
+          "marcas_no_texto": 1
+        }
+      }
+    },
+    {
+      "path": "municipais/MG/belo-horizonte/decretos/1972/decretos-2203-1972.md",
+      "sha256_md": "3d1f1ef21f4902a6c8e4d2d42931352871c968516274216cde81f402f5757a69",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz em imagem o organograma da Secretaria Municipal de Educação e Cultura (Anexo II): o arquivo traz o texto, com a marca [imagem não transcrita] no lugar de cada uma.",
+      "evidencia": {
+        "fonte": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762380a860012401549ce211ab",
+        "sha256_fonte": "ac942211876824226f167cf3ccfe2bac338c02b568e863bc484531c691ba017f",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com imagem, objeto ou caixa de texto no texto do ato, e com_imagens_marcadas diz o lugar de cada um",
+        "detectado_por": "conversão dos .doc retidos da coleta com marcar_imagens, 2026-12-22",
+        "trecho": {
+          "motivo_do_conversor": "imagem ou objeto do Word que o textutil não traz (1 em linha); conferir o documento",
+          "marcas_no_texto": 1
+        }
+      }
+    },
+    {
+      "path": "municipais/MG/belo-horizonte/decretos/1973/decretos-2395-1973.md",
+      "sha256_md": "f5f080269739eb4a12d641cea20a4230f62e4477c0cc4f8861763c2c7932cf2c",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz em imagem a tabela das alíquotas, da base de cálculo e dos prazos do ISSQN (Anexo I) e os modelos dos livros, dos documentos fiscais e das guias dos Anexos II a X: o arquivo traz o texto, com a marca [imagem não transcrita] no lugar de cada uma.",
+      "evidencia": {
+        "fonte": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762c836d29012c97981e7301c9",
+        "sha256_fonte": "08582290d0b1e2aa1c171721daf856c225c8bf9b9b51a59fd86a27a0bc33a83b",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com imagem, objeto ou caixa de texto no texto do ato, e com_imagens_marcadas diz o lugar de cada um",
+        "detectado_por": "conversão dos .doc retidos da coleta com marcar_imagens, 2026-12-22",
+        "trecho": {
+          "motivo_do_conversor": "imagem ou objeto do Word que o textutil não traz (8 em linha); conferir o documento",
+          "marcas_no_texto": 8
+        }
+      }
+    },
+    {
+      "path": "municipais/MG/belo-horizonte/decretos/1976/decretos-2911-1976.md",
+      "sha256_md": "e5e938c08e770a563bc54fd5b3dbbc054bd3909516b9b1af948a5d1dbbace70d",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz em imagem o formulário Pedido de Prestação de Serviços: o arquivo traz o texto, com a marca [imagem não transcrita] no lugar de cada uma.",
+      "evidencia": {
+        "fonte": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7622ea419301233e3721301224",
+        "sha256_fonte": "ad49a1926abefc86f9f3464037c8fe4506bc2b0db974d4a3c1ba43a0565e4fbd",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com imagem, objeto ou caixa de texto no texto do ato, e com_imagens_marcadas diz o lugar de cada um",
+        "detectado_por": "conversão dos .doc retidos da coleta com marcar_imagens, 2026-12-22",
+        "trecho": {
+          "motivo_do_conversor": "imagem ou objeto do Word que o textutil não traz (1 em linha, 1 em figura ancorada; SHAPE); conferir o documento",
+          "marcas_no_texto": 1
+        }
+      }
+    },
+    {
+      "path": "municipais/MG/belo-horizonte/decretos/1976/decretos-2912-1976.md",
+      "sha256_md": "b5372dcd4696c1895c9b424c705f774b71f34333f94d750f150bd70dcfc62cdd",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz em imagem os Anexos I a VI: as convenções para o traçado de plantas, os memoriais descritivos da construção, de prevenção e combate a incêndios e industrial, e os requerimentos ao Corpo de Bombeiros: o arquivo traz o texto, com a marca [imagem não transcrita] no lugar de cada uma.",
+      "evidencia": {
+        "fonte": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76515d93b10152127cdf890787",
+        "sha256_fonte": "b6dbcb4d8d03f7fc8f42402e4f1e8219ba489320286b8a33ab012932be738b5a",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com imagem, objeto ou caixa de texto no texto do ato, e com_imagens_marcadas diz o lugar de cada um",
+        "detectado_por": "conversão dos .doc retidos da coleta com marcar_imagens, 2026-12-22",
+        "trecho": {
+          "motivo_do_conversor": "imagem ou objeto do Word que o textutil não traz (5 em linha, 2 em figura ancorada; SHAPE); conferir o documento",
+          "marcas_no_texto": 5
+        }
+      }
+    },
+    {
+      "path": "municipais/MG/belo-horizonte/decretos/1976/decretos-2985-1976.md",
+      "sha256_md": "e246f439f46878e6f2662a5bdfb17f49cd38542faaefecea57f8d7110277b2ca",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz em imagem a Guia de Arrecadação Municipal (Anexo I), os códigos da receita (Anexo II) e as instruções de preenchimento (Anexo III): o arquivo traz o texto, com a marca [imagem não transcrita] no lugar de cada uma.",
+      "evidencia": {
+        "fonte": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76515d93b10152128627f40798",
+        "sha256_fonte": "a1078f84c7536c1c1a242a0a60b43bbf7bd9fe10d99a4b2d0581727b4eeff768",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com imagem, objeto ou caixa de texto no texto do ato, e com_imagens_marcadas diz o lugar de cada um",
+        "detectado_por": "conversão dos .doc retidos da coleta com marcar_imagens, 2026-12-22",
+        "trecho": {
+          "motivo_do_conversor": "imagem ou objeto do Word que o textutil não traz (4 em linha, 2 em figura ancorada; SHAPE); conferir o documento",
+          "marcas_no_texto": 4
+        }
+      }
+    },
+    {
+      "path": "municipais/MG/belo-horizonte/decretos/1978/decretos-3241-1978.md",
+      "sha256_md": "3587417e704c14cdd5d22e299bd0a4f0042b57e5e04f78dcd1b26c3a14a0ee70",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz em imagem os modelos da capa de processo e dos requerimentos (Anexos I e II): o arquivo traz o texto, com a marca [imagem não transcrita] no lugar de cada uma.",
+      "evidencia": {
+        "fonte": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76515d93b101528453d97f1001",
+        "sha256_fonte": "6cc22d48c0d34751d73d7be0a896b18cf0133f2d10e3887dead7153240683e40",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com imagem, objeto ou caixa de texto no texto do ato, e com_imagens_marcadas diz o lugar de cada um",
+        "detectado_por": "conversão dos .doc retidos da coleta com marcar_imagens, 2026-12-22",
+        "trecho": {
+          "motivo_do_conversor": "imagem ou objeto do Word que o textutil não traz (6 em linha); conferir o documento",
+          "marcas_no_texto": 6
+        }
+      }
+    },
+    {
+      "path": "municipais/MG/belo-horizonte/decretos/1978/decretos-3352-1978.md",
+      "sha256_md": "4271b9959aaa8f5d09aa4a37478062a4ff72c6e213f6219b02f72328ca6f0342",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz em imagem a Guia de Arrecadação Municipal e as especificações do carimbo do contribuinte: o arquivo traz o texto, com a marca [imagem não transcrita] no lugar de cada uma.",
+      "evidencia": {
+        "fonte": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76515d93b1015212e98bc907e5",
+        "sha256_fonte": "71bac75926ed129fe36d430280e6b10dbba511508729683573e88074d373a69f",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com imagem, objeto ou caixa de texto no texto do ato, e com_imagens_marcadas diz o lugar de cada um",
+        "detectado_por": "conversão dos .doc retidos da coleta com marcar_imagens, 2026-12-22",
+        "trecho": {
+          "motivo_do_conversor": "imagem ou objeto do Word que o textutil não traz (2 em linha); conferir o documento",
+          "marcas_no_texto": 2
+        }
+      }
+    },
+    {
+      "path": "municipais/MG/belo-horizonte/decretos/1979/decretos-3463-1979.md",
+      "sha256_md": "f71fedc30a0b9e21200b822d81b428ea6455760a62deed3f333a61be1899c48d",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O .doc da fonte traz em imagem o formulário Cadastro de Construções - Especificação de Material: o arquivo traz o texto, com a marca [imagem não transcrita] no lugar de cada uma.",
+      "evidencia": {
+        "fonte": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762375dd2201237a5f974500f8",
+        "sha256_fonte": "8d2bfa9c62f1dce62aaf12d621b26f21127509e17665e03a059bd07d42e3c4b1",
+        "regra": "scripts/comum.py: motivo_retencao_word retém o .doc com imagem, objeto ou caixa de texto no texto do ato, e com_imagens_marcadas diz o lugar de cada um",
+        "detectado_por": "conversão dos .doc retidos da coleta com marcar_imagens, 2026-12-22",
+        "trecho": {
+          "motivo_do_conversor": "imagem ou objeto do Word que o textutil não traz (1 em linha); conferir o documento",
+          "marcas_no_texto": 1
+        }
+      }
+    },
+    {
       "path": "municipais/MG/belo-horizonte/decretos/1981/decretos-4032-1981.md",
       "sha256_md": "9a242c02f84bdddf31b29ee7ac58af01fce646417c4d14a30bb0db594d779833",
       "estado": "conteudo_visual_sem_transcricao",
