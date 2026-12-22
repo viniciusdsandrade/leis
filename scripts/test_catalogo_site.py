@@ -247,6 +247,21 @@ class Geracao(unittest.TestCase):
             no = next(f for f in no["s"] if f["n"] == parte)
         return no
 
+    def test_ano_e_vigencia_na_ordem_dos_ids(self):
+        datas = ler_json(self.base, "datas.json")
+        anos, sem = ([v for v, n in zip(s[::2], s[1::2]) for _ in range(n)] for s in (datas["anos"], datas["sem_vigor"]))
+        self.assertEqual((len(anos), len(sem)), (self.estado["total"],) * 2)
+        def conferir(no, pasta):
+            if no.get("q"):
+                for k, doc in enumerate(ler_json(self.base, catalogo_site.arquivo_pasta(pasta))["docs"]):
+                    esperado = int(doc[3][:4]) if doc[3] else 0, doc[6] & catalogo_site.SEM_VIGOR
+                    self.assertEqual((anos[no["i"] + k], sem[no["i"] + k]), esperado, pasta + "/" + doc[0])
+            for filho in no.get("s", []):
+                conferir(filho, pasta + "/" + filho["n"] if pasta else filho["n"])
+
+        conferir(self.arvore, "")
+        self.assertGreater(sum(sem), 0)
+
     def id_de(self, caminho):
         pasta, _, nome = caminho.rpartition("/")
         docs = ler_json(self.base, catalogo_site.arquivo_pasta(pasta))["docs"]
@@ -929,6 +944,30 @@ class Pastas(unittest.TestCase):
         self.assertEqual([vizinhas[n] for n in ordem], [[a, b] for a, b in zip([None] + ordem[:-1], ordem[1:] + [None])])
         acoes = [["adc-9", "", "", "", "9"], ["adi-10", "", "", "", "10"], ["adi-9", "", "", "", "9"], ["adpf-10", "", "", "", "10"]]
         self.assertEqual(no_site(["pastas"], programa, acoes), [[None, None], ["adi-9", None], [None, "adi-10"], [None, None]])
+
+
+@com_o_site
+class FiltroDaBusca(unittest.TestCase):
+    DATAS = {"anos": catalogo_site.sequencias([1990, 1990, 0, 2001, 2010]), "sem_vigor": catalogo_site.sequencias([0, 1, 0, 0, 1])}
+
+    def filtrar(self, endereco):
+        return no_site(["filtro da busca"], """
+            var f = lerFiltro(new URLSearchParams(entrada.endereco));
+            var datas = { anos: expandir(entrada.datas.anos, new Uint16Array(5)), semVigor: expandir(entrada.datas.sem_vigor, new Uint8Array(5)) };
+            var r = filtrar({ ids: Int32Array.from([0, 1, 2, 3, 4]), pontos: Uint8Array.from([5, 6, 7, 8, 9]) }, f, datas);
+            console.log(JSON.stringify([Array.from(r.ids), Array.from(r.pontos), r.semData, textoDoFiltro(f)]));""",
+                       {"endereco": endereco, "datas": self.DATAS})
+
+    def test_periodo(self):
+        self.assertEqual(self.filtrar("de=1990&ate=2001"), [[0, 1, 3], [5, 6, 8], 1, "&de=1990&ate=2001"])
+        self.assertEqual(self.filtrar("de=2001"), [[3, 4], [8, 9], 1, "&de=2001"])
+
+    def test_periodo_ao_contrario_e_ano_torto(self):
+        self.assertEqual(self.filtrar("de=2001&ate=1990")[3], "&de=1990&ate=2001")
+        self.assertEqual(self.filtrar("de=90&ate=abcd"), [[0, 1, 2, 3, 4], [5, 6, 7, 8, 9], 0, ""])
+
+    def test_sem_as_que_perderam_o_vigor(self):
+        self.assertEqual(self.filtrar("vigor=1"), [[0, 2, 3], [5, 7, 8], 0, "&vigor=1"])
 
 
 @com_o_site

@@ -19,6 +19,7 @@ Saída, dentro de --saida (com --estatico, os arquivos do site vão junto):
     dados/atual.json                 a versão publicada; o site o lê sem cache
     dados/<versão>/estado.json       commit, datas, totais e parâmetros da busca
     dados/<versão>/arvore.json       árvore de pastas, com contagens e intervalos de ids
+    dados/<versão>/datas.json        ano e vigência de cada norma, em sequências na ordem dos ids
     dados/<versão>/p/<pasta>.json    normas da pasta (`p/_raiz.json` para a Constituição)
     dados/<versão>/r/<pasta>.json    relações das normas da pasta com as outras (só na pasta federal)
     dados/<versão>/b/<prefixo>.json  índice invertido dos termos com o mesmo prefixo
@@ -709,6 +710,18 @@ def gravar_json(caminho, dados):
         json.dump(dados, f, ensure_ascii=False, separators=(",", ":"))
 
 
+def sequencias(valores):
+    """[valor, quantas vezes seguidas, valor, quantas...]. As normas de uma pasta de ano têm quase todas o mesmo ano: 1,7 milhão de normas
+    cabem em 23 mil sequências."""
+    saida = []
+    for v in valores:
+        if saida and saida[-2] == v:
+            saida[-1] += 1
+        else:
+            saida += [v, 1]
+    return saida
+
+
 def deltas(ids):
     anterior, saida = 0, []
     for i in ids:
@@ -793,6 +806,7 @@ def gerar(args):
     inicio_pasta = {}
     federais = {}  # {caminho: (título, data, sem vigor?)}, para as relações
     contagem = collections.Counter()
+    anos, sem_vigor = array("H"), array("B")  # por id
 
     i = 0
     for pasta in pastas:
@@ -824,6 +838,8 @@ def gerar(args):
                 postings[t].append(2 * i + identifica)
             if municipio and pasta.startswith("municipais/"):
                 municipios["/".join(pasta.split("/")[:3])][municipio] += 1
+            anos.append(int(data[:4]) if re.match(r"[12]\d{3}", data or "") else 0)
+            sem_vigor.append(bool(marcas & SEM_VIGOR))
             contagem["sem_vigor"] += bool(marcas & SEM_VIGOR)
             contagem["ocr"] += bool(marcas & OCR)
             contagem["inicio_do_texto"] += bool(marcas & INICIO_DO_TEXTO)
@@ -834,6 +850,7 @@ def gerar(args):
             dados["pend"] = pend
         gravar_json(os.path.join(base, arquivo_pasta(pasta)), dados)
     total = i
+    gravar_json(os.path.join(base, "datas.json"), {"anos": sequencias(anos), "sem_vigor": sequencias(sem_vigor)})
     for _resto in lidos:  # esgota o gerador e espera o git terminar
         raise RuntimeError("git cat-file devolveu blobs a mais")
 

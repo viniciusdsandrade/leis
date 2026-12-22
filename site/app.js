@@ -824,7 +824,7 @@
       fechar();
       if (!campo.value.trim()) return;
       if (op.aoSair) op.aoSair();
-      irParaBusca(campo.value, op.fixo ? op.fixo.caminho : '');
+      irParaBusca(campo.value, op.fixo ? op.fixo.caminho : '', op.filtro);
     });
     return { fechar: fechar, campo: campo };
   }
@@ -839,7 +839,7 @@
           autocomplete: 'off', autocapitalize: 'off', spellcheck: 'false', enterkeyhint: 'search' }),
         el('button', { class: 'botao primario', type: 'submit' }, 'Buscar')),
       el('div', { class: 'sugestoes', role: 'listbox', 'aria-label': 'Sugestões', hidden: true }));
-    limpezas.push(ligarBusca(form, { fixo: op.fixo }).fechar);
+    limpezas.push(ligarBusca(form, { fixo: op.fixo, filtro: op.filtro }).fechar);
     // com este campo à vista, o do topo some; quando ele sai da tela, o do topo volta
     document.body.classList.add('busca-na-pagina');
     if (window.IntersectionObserver) {
@@ -861,11 +861,11 @@
     gravar('buscas', lista.slice(0, MAX_RECENTES));
   }
 
-  function irParaBusca(consulta, escopo) {
+  function irParaBusca(consulta, escopo, filtro) {
     consulta = (consulta || '').trim();
     if (!consulta) return;
     registrarBusca(consulta);
-    location.hash = '#/busca?q=' + encodeURIComponent(consulta) + (escopo ? '&em=' + encodeURIComponent(escopo) : '');
+    location.hash = '#/busca?q=' + encodeURIComponent(consulta) + (escopo ? '&em=' + encodeURIComponent(escopo) : '') + textoDoFiltro(filtro);
   }
 
   // ---------------------------------------------------------------- início
@@ -3747,6 +3747,63 @@
 
   function contarEm(r, no) { return limiteInferior(r.ids, no.i + no.t) - limiteInferior(r.ids, no.i); }
 
+  // ---------------------------------------------------------------- filtro da busca
+
+  // {de, ate, vigor} do endereço: o período, em anos (0 = sem limite), e se as normas sem vigor saem da lista
+  function lerFiltro(params) {
+    function ano(nome) { var v = params.get(nome) || ''; return /^[12]\d{3}$/.test(v) ? Number(v) : 0; }
+    var de = ano('de'), ate = ano('ate');
+    return de && ate && de > ate ? { de: ate, ate: de, vigor: params.get('vigor') === '1' } : { de: de, ate: ate, vigor: params.get('vigor') === '1' };
+  }
+
+  function textoDoFiltro(f) {
+    return f ? (f.de ? '&de=' + f.de : '') + (f.ate ? '&ate=' + f.ate : '') + (f.vigor ? '&vigor=1' : '') : '';
+  }
+
+  // [valor, quantas vezes seguidas, valor, quantas...] do catálogo, para um valor por id
+  function expandir(sequencias, saida) {
+    for (var i = 0, k = 0; k < sequencias.length; k += 2) { saida.fill(sequencias[k], i, i + sequencias[k + 1]); i += sequencias[k + 1]; }
+    return saida;
+  }
+
+  // As normas de {ids, pontos} que passam no filtro. Num período, a norma sem data sai, e `semData` diz quantas saíram por isso.
+  function filtrar(r, f, datas) {
+    var ids = new Int32Array(r.ids.length), pontos = new Uint8Array(r.ids.length), n = 0, semData = 0;
+    for (var k = 0; k < r.ids.length; k++) {
+      var id = r.ids[k], ano = datas.anos[id];
+      if (f.vigor && datas.semVigor[id]) continue;
+      if (f.de || f.ate) {
+        if (!ano) { semData++; continue; }
+        if ((f.de && ano < f.de) || (f.ate && ano > f.ate)) continue;
+      }
+      ids[n] = id;
+      pontos[n++] = r.pontos[k];
+    }
+    return { ids: ids.subarray(0, n), pontos: pontos.subarray(0, n), semData: semData };
+  }
+
+  // ---------------------------------------------------------------- resultados
+
+  var memoDatas = null;
+
+  function obterDatas() {
+    if (memoDatas && memoDatas.base === base) return Promise.resolve(memoDatas);
+    return obterJSON(base + 'datas.json').then(function (d) {
+      memoDatas = { base: base, anos: expandir(d.anos, new Uint16Array(estado.total)), semVigor: expandir(d.sem_vigor, new Uint8Array(estado.total)) };
+      return memoDatas;
+    });
+  }
+
+  // a busca vista pelo filtro: a mesma consulta, com as contagens e a ordem só das normas que passam nele
+  function vistaDoFiltro(b, filtro) {
+    var chave = textoDoFiltro(filtro);
+    if (!chave) return b;
+    if (!b.vista || b.vista.chave !== chave) {
+      b.vista = { chave: chave, consulta: b.consulta, itens: b.itens, datas: b.datas, inteira: b.geral, geral: filtrar(b.geral, filtro, b.datas), ordens: new Map() };
+    }
+    return b.vista;
+  }
+
   // Peso da pasta na ordem por relevância: hierarquia do tipo de norma e, no empate, a esfera.
   var TIPO_ALTO = /^(constituicao$|lei-organica|leis-|emendas-|decretos-lei|medidas-provisorias|plano-diretor|codigo)/;
   var TIPO_MEDIO = /^(decretos$|decretos-legislativos|resolucoes|sumulas|regulamentos)/;
@@ -3763,13 +3820,13 @@
 
   // ordem: "relevancia" (pontos, peso da pasta, ano), "recentes" (ano) ou "acervo" (id); no empate,
   // o id maior (a norma mais nova da pasta) vem antes
-  function ordenar(r, ordem) {
+  function ordenar(r, ordem, anos) {
     if (ordem === 'acervo') return r.ids;
     var ids = r.ids, D = 8388608;  // 2^23, acima do maior id
     var chaves = new Float64Array(ids.length), f = 0;
     for (var k = 0; k < ids.length; k++) {
       while (f + 1 < folhas.length && folhas[f + 1].i <= ids[k]) f++;  // ids crescentes: a pasta só avança
-      var chave = folhas[f].ano;
+      var chave = anos[ids[k]] || folhas[f].ano;
       if (ordem === 'relevancia') chave += (r.pontos[k] * 16 + folhas[f].peso) * 4096;
       chaves[k] = -(chave * D + ids[k]);
     }
@@ -3793,16 +3850,16 @@
 
   var ORDENS_BUSCA = { relevancia: 'Mais relevantes', recentes: 'Mais recentes', acervo: 'Pasta do acervo' };
 
-  function linkBusca(consulta, escopo, ordem, pagina) {
+  function linkBusca(consulta, escopo, ordem, pagina, filtro) {
     return '#/busca?q=' + encodeURIComponent(consulta) + (escopo && escopo !== arvore ? '&em=' + encodeURIComponent(escopo.caminho) : '') +
-      (ordem && ordem !== 'relevancia' ? '&ordem=' + ordem : '') + (pagina ? '&pag=' + pagina : '');
+      (ordem && ordem !== 'relevancia' ? '&ordem=' + ordem : '') + textoDoFiltro(filtro) + (pagina ? '&pag=' + pagina : '');
   }
 
   function telaBusca(params, minha) {
     var consulta = (params.get('q') || '').trim();
     var ordem = tem(ORDENS_BUSCA, params.get('ordem')) ? params.get('ordem') : 'relevancia';
     var pagina = Math.max(0, parseInt(params.get('pag') || '0', 10) || 0);
-    var escopo = porCaminho.get(params.get('em') || '') || arvore;
+    var escopo = porCaminho.get(params.get('em') || '') || arvore, filtro = lerFiltro(params);
     var noEscopo = escopo !== arvore;
     var ondeBusca = noEscopo ? 'Buscar em ' + tituloDaPasta(escopo) : 'Buscar no acervo';
     contexto = noEscopo ? escopo : null;
@@ -3814,9 +3871,9 @@
       trilha(noEscopo ? escopo : null, 'Busca'),
       el('header', { class: 'cabeca' },
         el('h1', null, consulta ? 'Resultados para “' + consulta + '”' : ondeBusca),
-        criarBusca({ rotulo: ondeBusca + ' por número, ano ou palavras da ementa', valor: consulta, fixo: noEscopo ? escopo : null, dica: noEscopo ? ondeBusca : null }),
+        criarBusca({ rotulo: ondeBusca + ' por número, ano ou palavras da ementa', valor: consulta, fixo: noEscopo ? escopo : null, filtro: filtro, dica: noEscopo ? ondeBusca : null }),
         noEscopo ? el('p', { class: 'escopo-linha' }, icone('pasta'), el('span', null, 'Só em ', el('strong', null, nomeDaPasta(escopo))),
-          el('a', { href: consulta ? linkBusca(consulta, arvore, ordem, 0) : '#/busca' }, 'Buscar no acervo inteiro')) : null),
+          el('a', { href: consulta ? linkBusca(consulta, arvore, ordem, 0, filtro) : '#/busca' }, 'Buscar no acervo inteiro')) : null),
       corpo);
 
     var itens = analisarConsulta(consulta);
@@ -3838,12 +3895,12 @@
     trocar(corpo, esqueleto('Buscando…', 4));
     cabecaPronta(minha);
     var pronto = ultimaBusca && ultimaBusca.consulta === consulta ? Promise.resolve(ultimaBusca) :
-      buscarIds(itens).then(function (r) {
-        ultimaBusca = { consulta: consulta, itens: itens, geral: r, ordens: new Map() };
+      Promise.all([buscarIds(itens), obterDatas()]).then(function (r) {
+        ultimaBusca = { consulta: consulta, itens: itens, geral: r[0], datas: r[1], ordens: new Map() };
         return ultimaBusca;
       });
     pronto.then(function (b) {
-      if (minha === rota) mostrarResultados(corpo, b, consulta, escopo, ordem, pagina, minha, cartao);
+      if (minha === rota) mostrarResultados(corpo, vistaDoFiltro(b, filtro), consulta, escopo, ordem, filtro, pagina, minha, cartao);
     }).catch(function (e) {
       talvezVersaoNova(e);
       if (minha !== rota) return;
@@ -3854,11 +3911,11 @@
 
   // "Onde": do acervo inteiro até a pasta da busca e, abaixo dela, as subpastas que têm resultado.
   // Um clique estreita ou alarga a busca; em tela estreita a lista abre pelo botão.
-  function refinar(b, escopo, consulta, ordem) {
+  function refinar(b, escopo, consulta, ordem, filtro) {
     var cadeia = [], linhas = [], filhos = [], escondidos = [];
     for (var n = escopo; n; n = n.pai) cadeia.unshift(n);
     function linha(nome, quantas, no, nivel) {
-      return el('li', { class: 'nivel-' + Math.min(nivel, 5) }, el('a', { href: linkBusca(consulta, no, ordem, 0), 'aria-current': no === escopo ? 'true' : null },
+      return el('li', { class: 'nivel-' + Math.min(nivel, 5) }, el('a', { href: linkBusca(consulta, no, ordem, 0, filtro), 'aria-current': no === escopo ? 'true' : null },
         el('span', null, nome), el('span', { class: 'num' }, numeroBR(quantas), el('span', { class: 'visualmente-oculto' }, quantas === 1 ? ' norma' : ' normas'))));
     }
     cadeia.forEach(function (no, nivel) {
@@ -3910,26 +3967,28 @@
   }
 
   // sem resultado: diz o que faltou e oferece saídas (alargar a busca, tirar ou encurtar um termo)
-  function semResultados(b, consulta, escopo, ordem) {
+  function semResultados(b, consulta, escopo, ordem, filtro) {
     var noAcervo = b.geral.ids.length, acoes = [];
+    var semFiltro = b.inteira ? (escopo === arvore ? b.inteira : recorte(b.inteira, escopo)).ids.length : 0;
+    if (semFiltro) acoes.push(el('a', { class: 'botao primario', href: linkBusca(consulta, escopo, ordem, 0) }, 'Tirar os filtros (' + plural(semFiltro, 'norma', 'normas') + ')'));
     var faltam = b.itens.filter(function (it) { return !it.encontrados || !it.encontrados.length; });
     var palavras = consulta.split(/\s+/);
     var tem = function (palavra, it) { return analisarConsulta(palavra).some(function (x) { return x.termo === it.termo; }); };
     if (escopo !== arvore && noAcervo) {
-      acoes.push(el('a', { class: 'botao primario', href: linkBusca(consulta, arvore, ordem, 0) }, 'Buscar no acervo inteiro (' + plural(noAcervo, 'norma', 'normas') + ')'));
+      acoes.push(el('a', { class: 'botao primario', href: linkBusca(consulta, arvore, ordem, 0, filtro) }, 'Buscar no acervo inteiro (' + plural(noAcervo, 'norma', 'normas') + ')'));
     }
     faltam.slice(0, 2).forEach(function (it) {
       var resto = palavras.filter(function (p) { return !tem(p, it); }).join(' ');
       if (resto !== consulta && analisarConsulta(resto).length) {
-        acoes.push(el('a', { class: 'botao', href: linkBusca(resto, escopo, ordem, 0) }, 'Buscar sem “' + it.termo + '”'));
+        acoes.push(el('a', { class: 'botao', href: linkBusca(resto, escopo, ordem, 0, filtro) }, 'Buscar sem “' + it.termo + '”'));
       }
       if (!it.prefixo && /^[a-z]{6,}$/.test(it.termo)) {
         var comeco = it.termo.slice(0, it.termo.length - 2);
         var nova = palavras.map(function (p) { return tem(p, it) ? comeco + '*' : p; }).join(' ');
-        acoes.push(el('a', { class: 'botao', href: linkBusca(nova, escopo, ordem, 0) }, 'Buscar palavras que começam com “' + comeco + '”'));
+        acoes.push(el('a', { class: 'botao', href: linkBusca(nova, escopo, ordem, 0, filtro) }, 'Buscar palavras que começam com “' + comeco + '”'));
       }
     });
-    var explicacao = faltam.length ?
+    var explicacao = semFiltro ? 'As normas com ' + (b.itens.length > 1 ? 'esses termos' : 'esse termo') + ' ficaram todas fora dos filtros.' : faltam.length ?
       'Nenhuma norma tem ' + (faltam.length > 1 ? 'os termos ' : 'o termo ') +
         faltam.map(function (it) { return '“' + it.termo + (it.prefixo ? '*' : '') + '”'; }).join(', ') + ' no título ou na ementa.' :
       escopo !== arvore ? 'Nenhuma norma de ' + nomeDaPasta(escopo) + ' tem todos esses termos no título ou na ementa.' :
@@ -3938,7 +3997,31 @@
       acoes.length ? el('p', { class: 'acoes-vazio' }, acoes) : null);
   }
 
-  function mostrarResultados(alvo, b, consulta, escopo, ordem, pagina, minha, cartao) {
+  // Período e vigência. O botão ou o Enter aplicam o período; a caixa vale na hora.
+  function formularioDoFiltro(consulta, escopo, ordem, filtro) {
+    function ano(id, valor) {
+      return el('input', { id: id, type: 'text', inputmode: 'numeric', pattern: '[12][0-9]{3}', maxlength: '4', placeholder: 'ano', title: 'Ano com quatro algarismos',
+        autocomplete: 'off', value: valor || '' });
+    }
+    var de = ano('filtro-de', filtro.de), ate = ano('filtro-ate', filtro.ate);
+    var vigor = el('input', { id: 'filtro-vigor', type: 'checkbox', onchange: function () { aplicar('#filtro-vigor'); } });
+    vigor.checked = filtro.vigor;
+    function aplicar(foco) {
+      var valores = { de: de.value.trim(), ate: ate.value.trim(), vigor: vigor.checked ? '1' : '' };
+      var novo = linkBusca(consulta, escopo, ordem, 0, lerFiltro({ get: function (nome) { return valores[nome]; } }));
+      if (novo === location.hash) return;
+      proximoFoco = foco;  // a tela é refeita: o foco volta para cá
+      location.hash = novo;
+    }
+    return el('form', { class: 'filtro-busca', 'aria-label': 'Filtrar os resultados por período e vigência', onsubmit: function (ev) { ev.preventDefault(); aplicar('#filtro-aplicar'); } },
+      el('div', { class: 'filtro-periodo', role: 'group', 'aria-label': 'Período' },
+        el('label', { for: 'filtro-de' }, 'De'), de, el('label', { for: 'filtro-ate' }, 'até'), ate,
+        el('button', { id: 'filtro-aplicar', class: 'botao', type: 'submit' }, 'Aplicar')),
+      el('label', { class: 'filtro-vigor', title: 'Tira as que a fonte dá como revogadas ou sem vigor. Muitas fontes não informam a vigência.' }, vigor, 'Ocultar as marcadas “Sem vigor”'),
+      textoDoFiltro(filtro) ? el('a', { class: 'filtro-limpar', href: linkBusca(consulta, escopo, ordem, 0) }, 'Limpar os filtros') : null);
+  }
+
+  function mostrarResultados(alvo, b, consulta, escopo, ordem, filtro, pagina, minha, cartao) {
     var noEscopo = escopo !== arvore;
     var r = noEscopo ? recorte(b.geral, escopo) : b.geral;
     var total = r.ids.length, avisos = [];
@@ -3949,35 +4032,39 @@
       }
     });
     if (!total) {
-      trocar(alvo, cartao, semResultados(b, consulta, escopo, ordem), avisos, dicas());
+      trocar(alvo, cartao, b.inteira && b.inteira.ids.length ? formularioDoFiltro(consulta, escopo, ordem, filtro) : null,
+        semResultados(b, consulta, escopo, ordem, filtro), avisos, dicas());
       anunciar('Nenhuma norma encontrada.');
       telaPronta(minha);
       return;
+    }
+    if (b.geral.semData && !noEscopo) {
+      avisos.push(aviso('info', plural(b.geral.semData, 'norma sem data no acervo ficou', 'normas sem data no acervo ficaram') + ' fora do período.'));
     }
     var paginas = Math.ceil(total / POR_PAGINA);
     if (pagina >= paginas) pagina = paginas - 1;
     if (pagina) definirTitulo('Busca: ' + consulta + ' (página ' + numeroBR(pagina + 1) + ' de ' + numeroBR(paginas) + ')');
     var chave = escopo.caminho + '\u0000' + ordem, ordenados = b.ordens.get(chave);
     if (!ordenados) {
-      ordenados = ordenar(r, ordem);
+      ordenados = ordenar(r, ordem, b.datas.anos);
       if (b.ordens.size >= 4) b.ordens.delete(b.ordens.keys().next().value);
       b.ordens.set(chave, ordenados);
     }
     var seletor = el('select', { id: 'ordem-busca', onchange: function () {
       proximoFoco = '#ordem-busca';  // a tela é refeita: o foco volta para cá
-      location.hash = linkBusca(consulta, escopo, seletor.value, 0);
+      location.hash = linkBusca(consulta, escopo, seletor.value, 0, filtro);
     } }, Object.keys(ORDENS_BUSCA).map(function (k) { return el('option', { value: k }, ORDENS_BUSCA[k]); }));
     seletor.value = ordem;
     var lista = el('div', null, esqueleto('Carregando os resultados…', 4));
     var re = regexDestaque(b.itens);
     trocar(alvo, cartao,
       el('div', { class: 'busca-grade' },
-        refinar(b, escopo, consulta, ordem),
+        refinar(b, escopo, consulta, ordem, filtro),
         el('section', { class: 'resultados', 'aria-label': 'Resultados' },
           el('div', { class: 'ferramentas' },
             el('p', { class: 'contador' }, el('strong', null, numeroBR(total)), total === 1 ? ' norma' : ' normas', noEscopo ? ' em ' + nomeDaPasta(escopo) : ''),
             total > 1 ? el('div', { class: 'rotulado em-linha' }, el('label', { for: 'ordem-busca' }, 'Ordenar por'), seletor) : null),
-          avisos, lista)));
+          formularioDoFiltro(consulta, escopo, ordem, filtro), avisos, lista)));
 
     var ids = Array.prototype.slice.call(ordenados.subarray(pagina * POR_PAGINA, (pagina + 1) * POR_PAGINA));
     var pastas = new Map();
@@ -3994,13 +4081,13 @@
         ul.appendChild(itemNorma(f.caminho, doc, id - f.i, d, re, f));
       });
       trocar(lista, comSelo ? legendaSelos() : null, ul,
-        paginacao(pagina, paginas, function (p) { return linkBusca(consulta, escopo, ordem, p); }));
+        paginacao(pagina, paginas, function (p) { return linkBusca(consulta, escopo, ordem, p, filtro); }));
       anunciar(plural(total, 'norma encontrada', 'normas encontradas') + (paginas > 1 ? '. Página ' + (pagina + 1) + ' de ' + numeroBR(paginas) + '.' : '.'));
       telaPronta(minha);
     }).catch(function (e) {
       talvezVersaoNova(e);
       if (minha !== rota) return;
-      erro(lista, 'Não foi possível carregar os resultados.', e, function () { mostrarResultados(alvo, b, consulta, escopo, ordem, pagina, minha, cartao); });
+      erro(lista, 'Não foi possível carregar os resultados.', e, function () { mostrarResultados(alvo, b, consulta, escopo, ordem, filtro, pagina, minha, cartao); });
       telaPronta(minha);
     });
   }
