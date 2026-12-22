@@ -205,6 +205,7 @@ details.tecnico > p { margin: 6px 0 0; font-family: var(--mono); font-size: .812
 .vazio.grande { max-width: 720px; margin: 24px 0; padding: 40px 28px; text-align: left; border-style: solid; background: var(--superficie); }
 .vazio.grande h1, .vazio.grande h2 { margin-bottom: 10px; color: var(--texto); }
 .vazio.grande p { margin: 0; }
+.vazio.grande .busca-grande { margin-top: 20px; }
 .acoes-vazio { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 16px 0 0 !important; }
 .vazio.grande .acoes-vazio { justify-content: flex-start; margin-top: 20px !important; }
 
@@ -277,9 +278,16 @@ details.tecnico > p { margin: 6px 0 0; font-family: var(--mono); font-size: .812
 .recente { display: flex; flex-direction: column; gap: 4px; height: 100%; padding: 14px 16px; }
 .recente strong { font: 600 1rem/1.3 var(--serifa); }
 .recente span { font-size: .875rem; line-height: 1.4; color: var(--suave); }
+.curiosas { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+.curiosas .recente strong { font-size: 1.125rem; }
+.curiosas .recente span { color: var(--texto-2); font-size: .9375rem; }
+.curiosas .recente .de-onde { margin-top: auto; padding-top: 6px; font-size: .8125rem; color: var(--suave); }
+.rota-interna #capa { display: none; }
+.sem-dados { margin-top: 16px; }
 .nota-local { margin: 12px 0 0; font-size: .8125rem; color: var(--suave); }
 
 .codigos { grid-template-columns: repeat(auto-fill, minmax(248px, 1fr)); gap: 10px; }
+.js .codigos:not(.todos) > li:nth-child(n+13) { display: none; }
 .codigo { display: grid; grid-template-columns: 64px minmax(0, 1fr); align-items: center; align-content: center; gap: 2px 12px; height: 100%; min-height: 64px; padding: 12px 14px; }
 .codigo-sigla { grid-row: span 2; color: var(--realce); font: 700 1.0625rem/1 var(--serifa); letter-spacing: -.01em; }
 .codigo-nome { font-size: .9375rem; font-weight: 600; line-height: 1.25; }
@@ -517,7 +525,7 @@ select:focus-visible { outline: 2px solid var(--foco); outline-offset: -1px; box
 .texto .mudanca strong { font-weight: 600; }
 .texto .mudanca.varias > span { display: block; }
 .texto.sem-notas .nota:not(.situacao), .texto.sem-notas .mudanca { display: none; }
-.texto .alvo { background: var(--grifo); box-shadow: 0 0 0 8px var(--grifo); border-radius: 2px; }
+.texto .alvo, .texto p:target, .texto li:target { background: var(--grifo); box-shadow: 0 0 0 8px var(--grifo); border-radius: 2px; }
 .texto a[target="_blank"]::after { content: "\2197"; content: "\2197" / " (abre em outra aba)"; display: inline-block; margin-left: .15em; font-family: var(--sans); font-size: .72em; vertical-align: .25em; }
 .texto blockquote { margin: 1.2em 0; padding: 12px 16px; border-left: 3px solid var(--realce-borda); border-radius: 0 6px 6px 0; background: var(--superficie-2); color: var(--texto-2); font-family: var(--sans); font-size: .82em; line-height: 1.55; }
 .texto blockquote p:last-child { margin-bottom: 0; }
@@ -539,6 +547,24 @@ select:focus-visible { outline: 2px solid var(--foco); outline-offset: -1px; box
 .texto .bruto > summary { display: inline-flex; align-items: center; min-height: 28px; color: var(--suave); }
 .texto .bruto pre { margin: 8px 0 0; font-size: .88em; }
 .texto .aviso, .texto .esqueleto { font-family: var(--sans); font-size: .9375rem; line-height: 1.5; }
+
+/* o nome da norma, quando o título já saiu da tela: quem chega pelo link de um artigo vê de que lei ele é */
+.norma-atual { position: fixed; top: var(--topo); left: 0; right: 0; z-index: 20; padding: 8px 0; border-bottom: 1px solid var(--borda); background: var(--superficie); color: var(--texto-2); font-size: .875rem; font-weight: 600; line-height: 1.35; visibility: hidden; transform: translateY(-100%); transition: transform .15s, visibility .15s; }
+.norma-atual.visivel { visibility: visible; transform: none; }
+.norma-atual .env { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.norma-atual span { color: var(--suave); font-weight: 400; }
+.com-barra { scroll-padding-top: calc(var(--topo) + 52px); }
+
+/* páginas estáticas (scripts/paginas_site.py): o título com a referência da norma e o sumário que abre no lugar, em tela estreita */
+.pagina h1 small { display: block; margin-top: 8px; color: var(--suave); font: 400 1.0625rem/1.4 var(--sans); letter-spacing: 0; }
+.pagina .texto del::before, .pagina .texto s::before, .pagina .texto strike::before { content: none; }  /* o rótulo vai no próprio texto */
+.pagina .texto.extenso > p { content-visibility: auto; contain-intrinsic-block-size: auto 6em; overflow-clip-margin: 8px; }
+.pagina .indice > summary { display: flex; align-items: center; min-height: 48px; padding: 0 4px; border-radius: 6px; color: var(--texto-2); font-size: .9375rem; font-weight: 600; }
+@media screen and (max-width: 1023px) {
+  .pagina .indice { display: block; margin-bottom: 28px; border-top: 1px solid var(--borda); border-bottom: 1px solid var(--borda); }
+  .pagina .indice[open] { padding-bottom: 16px; }
+}
+@media (min-width: 1024px) { .pagina .lateral { top: calc(var(--topo) + 48px); max-height: calc(100vh - var(--topo) - 64px); } }
 
 .vizinhas { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; max-width: var(--medida); margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--borda); }
 .vizinha { display: flex; flex-direction: column; gap: 4px; min-width: 0; padding: 14px 16px; }
@@ -610,7 +636,14 @@ dialog.folha.sem-modal { position: fixed; inset: auto 0 0 0; z-index: 60; margin
   .areas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 899px) {
-  .heroi { grid-template-columns: minmax(0, 1fr); }
+  /* numa coluna só, o que chama a pessoa vem antes do gráfico */
+  #capa { display: flex; flex-direction: column; }
+  .heroi { display: contents; }
+  #capa > *, .heroi > * { min-width: 0; }
+  .heroi-texto { padding-top: clamp(40px, 7vw, 88px); }
+  .painel { order: 1; margin-top: 48px; }
+  #capa > .bloco { order: 2; }
+  #capa > .bloco.antes { order: 0; }
   .garantias { grid-template-columns: minmax(0, 1fr); gap: 24px; }
   .rodape-grade { grid-template-columns: minmax(0, 1fr); }
   .busca-grade { grid-template-columns: minmax(0, 1fr); gap: 20px; }
@@ -647,7 +680,7 @@ dialog.folha.sem-modal { position: fixed; inset: auto 0 0 0; z-index: 60; margin
   body.busca-na-pagina:not(.rolou) #abrir-busca { visibility: hidden; }
   .exemplos a:nth-of-type(n+5) { display: none; }
   .areas, .codigos { grid-template-columns: minmax(0, 1fr); }
-  .codigos:not(.todos) > li:nth-child(n+7) { display: none; }  /* numa coluna só, metade basta até o "Mostrar todos" */
+  .js .codigos:not(.todos) > li:nth-child(n+7) { display: none; }  /* numa coluna só, metade basta até o "Mostrar todos" */
   .norma { grid-template-columns: minmax(0, 1fr); padding: 16px 0; }
   .norma-data { display: none; }
   .ferramentas .contador { margin-left: 0; min-height: 0; flex-basis: 100%; }
@@ -686,7 +719,7 @@ dialog.folha.sem-modal { position: fixed; inset: auto 0 0 0; z-index: 60; margin
   .sug.ativa, .sumario a[aria-current], .refinar li a[aria-current], .paginas li a[aria-current] { outline: 2px solid Highlight; outline-offset: -2px; }
   .calor-1, .calor-2, .calor-3, .calor-4, .calor-5 { background: Canvas; }
   .grifo { background: none; text-decoration: underline; }
-  .texto .alvo { outline: 2px solid Highlight; outline-offset: 2px; }
+  .texto .alvo, .texto p:target, .texto li:target { outline: 2px solid Highlight; outline-offset: 2px; }
 }
 
 /* ------------------------------------------------------------------ impressão: só a norma, em preto sobre branco */
@@ -695,7 +728,7 @@ dialog.folha.sem-modal { position: fixed; inset: auto 0 0 0; z-index: 60; margin
   @page { margin: 18mm 16mm; }
   html { scroll-padding-top: 0; }
   body { display: block; font-size: 11pt; }
-  .topo, .rodape, .pular, .recados, .trilha, .busca, .acoes, .doc-leitura, .lateral, .flutuante, .vizinhas, .detalhes, dialog, .esqueleto { display: none !important; }
+  .topo, .rodape, .pular, .recados, .trilha, .busca, .acoes, .doc-leitura, .lateral, .flutuante, .vizinhas, .detalhes, .norma-atual, dialog, .esqueleto { display: none !important; }
   main { padding: 0; }
   .env { max-width: none; padding: 0; }
   .doc { max-width: none; }

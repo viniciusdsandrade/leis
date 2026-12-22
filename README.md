@@ -11,7 +11,11 @@ Mantido por **[Vinícius Andrade](https://github.com/viniciusdsandrade)** · [de
 
 **[Consulta no navegador](https://viniciusdsandrade.github.io/leis/)**: busca por número, ano ou
 palavras da ementa, navegação pelas pastas e leitura de cada norma, com sumário, link direto para
-cada artigo, para as normas que o texto cita e para a fonte oficial. O site é refeito a cada
+cada artigo, para as normas que o texto cita e para a fonte oficial. A Constituição, os códigos, as
+leis federais desde 1988 e as normas mais citadas têm página própria, com endereço curto nos casos
+mais procurados ([/leis/cdc](https://viniciusdsandrade.github.io/leis/cdc),
+[/leis/clt](https://viniciusdsandrade.github.io/leis/clt)); para agentes de IA, há o
+[llms.txt](https://viniciusdsandrade.github.io/leis/llms.txt). O site é refeito a cada
 atualização deste repositório. A página
 [O que o acervo cobre](https://viniciusdsandrade.github.io/leis/#/cobertura) mostra os anos de cada
 estado, município e órgão, e os anos sem nenhuma norma.
@@ -136,6 +140,8 @@ scripts/                             coletores, conversores, auditorias e testes
 scripts/municipios/campinas/         verificação do acervo de Campinas
 scripts/plano.py                     o escopo: todo tipo de norma que deve estar aqui
 scripts/catalogo_site.py             catálogo e índice de busca do site de consulta, lidos do git
+scripts/paginas_site.py              páginas das normas, capa, mapa do site e llms.txt
+scripts/marcacao_site.py             o Markdown de uma norma em HTML, com as mesmas âncoras do leitor
 site/                                o site de consulta, publicado no GitHub Pages
 .github/workflows/auditoria.yml      auditoria e testes no CI
 .github/workflows/site.yml           gera o catálogo e publica o site a cada atualização da main
@@ -434,7 +440,8 @@ python3 -I scripts/relatorio.py                   # atualiza COBERTURA.md
 python3 -I scripts/progresso.py                   # atualiza PROGRESSO.md e progresso.svg
 python3 -I scripts/estatisticas.py                # atualiza estatisticas.html
 python3 -I scripts/catalogo_site.py --saida /tmp/site --estatico site   # site de consulta, que
-python3 -m http.server -d /tmp/site 8000          # abre em http://localhost:8000/
+python3 -m http.server -d /tmp/site 8000          # abre em http://localhost:8000/ (aqui, a página de
+                                                  # uma norma pede ".html" no fim; no GitHub Pages, não)
 ```
 
 Os quatro scripts de manutenção são **idempotentes** e rodam em simulação por padrão: só gravam

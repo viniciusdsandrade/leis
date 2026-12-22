@@ -7,6 +7,8 @@
  *
  * Rotas, no hash: #/ · #/p/<pasta>[?filtro=…&ordem=…] · #/d/<arquivo.md>[?art=N ou ?sec=<id>] ·
  * #/busca?q=…&em=<pasta>&ordem=…&de=<ano>&ate=<ano>&vigor=1&tipo=<classe>&pag=…
+ * O buscador não lê o que vem depois do "#": as normas mais procuradas têm também página própria, em
+ * /<caminho sem .md>#art-N, escrita por scripts/paginas_site.py. É dela o link que se copia daqui.
  *
  * Fica só no navegador (localStorage, chaves "leis:…"): o tema escolhido, as normas e as buscas
  * recentes, as notas de alteração ocultas e o atalho de teclado desligado.
@@ -14,7 +16,7 @@
 (function () {
   'use strict';
 
-  var SEM_VIGOR = 1, INICIO_DO_TEXTO = 2, OCR = 4, PENDENTE = 8;
+  var SEM_VIGOR = 1, INICIO_DO_TEXTO = 2, OCR = 4, PENDENTE = 8, TEM_PAGINA = 16;
   var VERSAO_TERMOS = 2;          // a de scripts/catalogo_site.py
   var POR_PAGINA = 30;            // resultados de busca por página
   var PASSO_LISTA = 100;          // normas exibidas por vez numa pasta
@@ -195,6 +197,13 @@
     return location.origin + location.pathname + (semParametros ? location.hash.split('?')[0] : location.hash);
   }
 
+  // o endereço da norma aberta para passar adiante: o da página própria, com o artigo pedido, ou o desta tela
+  function enderecoDaNorma(caminho, marcas, semArtigo) {
+    if (!(marcas & TEM_PAGINA)) return enderecoDaTela(semArtigo);
+    var parametros = new URLSearchParams(location.hash.split('?')[1] || ''), artigo = semArtigo ? null : idDoArtigo(parametros.get('art'));
+    return location.origin + location.pathname + codificar(caminho.replace(/\.md$/, '')) + (artigo ? '#art-' + artigo : '');
+  }
+
   function urlTexto(caminho) {
     return 'https://raw.githubusercontent.com/' + estado.repo + '/' + estado.commit + '/' + codificar(caminho);
   }
@@ -211,7 +220,9 @@
 
   function caminhoDe(pasta, arquivo) { return pasta ? pasta + '/' + arquivo : arquivo; }
 
-  function definirTitulo(t) { document.title = t ? t + ' · Legislação brasileira' : 'Legislação brasileira · consulta ao acervo'; }
+  var TITULO_DA_CAPA = document.title;
+
+  function definirTitulo(t) { document.title = t ? t + ' · Legislação brasileira' : TITULO_DA_CAPA; }
 
   // Ementas e resumos que vieram da fonte com HTML (<a class="…">, &nbsp;): fica só o texto. O
   // <template> não executa nem carrega nada do que recebe.
@@ -626,38 +637,13 @@
   // escolhida (ou busca o que foi digitado) e Esc fecha a lista. As sugestões saem do que já está
   // no navegador: códigos e leis mais citados, pastas do acervo e o histórico local.
 
-  // [sigla, nome, referência, arquivo]; quem não tem sigla consagrada entra pelo número
-  var CODIGOS = [
-    ['CF', 'Constituição Federal', 'de 1988, com o ADCT', 'constituicao.md'],
-    ['CC', 'Código Civil', 'Lei 10.406/2002', 'federal/leis-ordinarias/2002/lei-10406-2002-01-10.md'],
-    ['CPC', 'Código de Processo Civil', 'Lei 13.105/2015', 'federal/leis-ordinarias/2015/lei-13105-2015-03-16.md'],
-    ['CP', 'Código Penal', 'Decreto-Lei 2.848/1940', 'federal/decretos-lei/1940/del-2848-1940-12-07.md'],
-    ['CPP', 'Código de Processo Penal', 'Decreto-Lei 3.689/1941', 'federal/decretos-lei/1941/del-3689-1941-10-03.md'],
-    ['CLT', 'Consolidação das Leis do Trabalho', 'Decreto-Lei 5.452/1943', 'federal/decretos-lei/1943/del-5452-1943-05-01.md'],
-    ['CDC', 'Código de Defesa do Consumidor', 'Lei 8.078/1990', 'federal/leis-ordinarias/1990/lei-8078-1990-09-11.md'],
-    ['CTN', 'Código Tributário Nacional', 'Lei 5.172/1966', 'federal/leis-ordinarias/1966/lei-5172-1966-10-25.md'],
-    ['ECA', 'Estatuto da Criança e do Adolescente', 'Lei 8.069/1990', 'federal/leis-ordinarias/1990/lei-8069-1990-07-13.md'],
-    ['LGPD', 'Lei Geral de Proteção de Dados', 'Lei 13.709/2018', 'federal/leis-ordinarias/2018/lei-13709-2018-08-14.md'],
-    ['8.112', 'Regime Jurídico dos Servidores Federais', 'Lei 8.112/1990', 'federal/leis-ordinarias/1990/lei-8112-1990-12-11.md'],
-    ['14.133', 'Lei de Licitações e Contratos', 'Lei 14.133/2021', 'federal/leis-ordinarias/2021/lei-14133-2021-04-01.md'],
-    ['CTB', 'Código de Trânsito Brasileiro', 'Lei 9.503/1997', 'federal/leis-ordinarias/1997/lei-9503-1997-09-23.md'],
-    ['LAI', 'Lei de Acesso à Informação', 'Lei 12.527/2011', 'federal/leis-ordinarias/2011/lei-12527-2011-11-18.md'],
-    ['LRF', 'Lei de Responsabilidade Fiscal', 'Lei Complementar 101/2000', 'federal/leis-complementares/2000/lcp-101-2000-05-04.md'],
-    ['LINDB', 'Lei de Introdução às Normas do Direito Brasileiro', 'Decreto-Lei 4.657/1942', 'federal/decretos-lei/1942/del-4657-1942-09-04.md'],
-    ['LEP', 'Lei de Execução Penal', 'Lei 7.210/1984', 'federal/leis-ordinarias/1984/lei-7210-1984-07-11.md'],
-    ['8.429', 'Lei de Improbidade Administrativa', 'Lei 8.429/1992', 'federal/leis-ordinarias/1992/lei-8429-1992-06-02.md'],
-    ['12.965', 'Marco Civil da Internet', 'Lei 12.965/2014', 'federal/leis-ordinarias/2014/lei-12965-2014-04-23.md'],
-    ['11.340', 'Lei Maria da Penha', 'Lei 11.340/2006', 'federal/leis-ordinarias/2006/lei-11340-2006-08-07.md'],
-    ['10.741', 'Estatuto da Pessoa Idosa', 'Lei 10.741/2003', 'federal/leis-ordinarias/2003/lei-10741-2003-10-01.md'],
-    ['10.257', 'Estatuto da Cidade', 'Lei 10.257/2001', 'federal/leis-ordinarias/2001/lei-10257-2001-07-10.md'],
-    ['6.404', 'Lei das Sociedades por Ações', 'Lei 6.404/1976', 'federal/leis-ordinarias/1976/lei-6404-1976-12-15.md']
-  ].map(function (c) { return { sigla: c[0], nome: c[1], ref: c[2], caminho: c[3] }; });
-  var CODIGOS_NA_CAPA = 12;
+  var CODIGOS = [];               // de site/destaques.json, por estado.json; quem não tem sigla consagrada entra pelo número
   var apelidos = new Map();       // consulta normalizada -> código ("cdc", "codigo civil", "lei 8078"…)
 
   function semPontuacao(s) { return normalizar(s).replace(/[^a-z0-9]+/g, ' ').trim(); }
 
   function prepararCodigos() {
+    CODIGOS = (estado.codigos || []).map(function (c) { return { sigla: c[0], nome: c[1], ref: c[2], caminho: c[3], apelidos: c[4] }; });
     CODIGOS.forEach(function (c) {
       var corte = c.caminho.lastIndexOf('/');
       c.existe = porCaminho.has(corte >= 0 ? c.caminho.slice(0, corte) : '') && (corte >= 0 || !!arvore.q);
@@ -665,14 +651,10 @@
       var ref = semPontuacao(c.ref), semAnoRef = ref.replace(/ \d{4}$/, ''), numero = /\d{3,}/.exec(semAnoRef);
       c.chave = semPontuacao(c.sigla + ' ' + c.nome);
       c.numero = numero ? numero[0] : '';
-      [semPontuacao(c.sigla), c.chave, semPontuacao(c.nome), ref, semAnoRef, c.numero.length > 3 && c.numero].forEach(function (a) {
+      [semPontuacao(c.sigla), c.chave, semPontuacao(c.nome), ref, semAnoRef, c.numero.length > 3 && c.numero].concat(c.apelidos.map(semPontuacao)).forEach(function (a) {
         if (a && !apelidos.has(a)) apelidos.set(a, c);
       });
     });
-    var cf = CODIGOS[0];
-    if (cf.existe) ['constituicao', 'constituicao federal de 1988', 'constituicao de 1988', 'cf 88', 'cf 1988', 'carta magna'].forEach(function (a) { apelidos.set(a, cf); });
-    var lrf = apelidos.get('lrf');
-    if (lrf) apelidos.set('lc 101', lrf);
   }
 
   var indicePastas = null;        // pastas que não são de ano, com o texto em que a sugestão procura
@@ -782,7 +764,7 @@
     }
 
     function abrir() {
-      itens = sugerir(campo.value, op.fixo || (op.pasta ? op.pasta() : null));
+      itens = !estado ? [] : sugerir(campo.value, op.fixo || (op.pasta ? op.pasta() : null));
       if (!itens.length) { fechar(); return; }
       trocar(lista, itens.map(function (it, k) {
         return el('a', { class: 'sug' + (it.classe ? ' ' + it.classe : ''), id: lista.id + '-' + k, role: 'option', 'aria-selected': 'false', tabindex: '-1', href: it.href },
@@ -862,7 +844,12 @@
         el('button', { class: 'botao primario', type: 'submit' }, 'Buscar')),
       el('div', { class: 'sugestoes', role: 'listbox', 'aria-label': 'Sugestões', hidden: true }));
     limpezas.push(ligarBusca(form, { fixo: op.fixo, filtro: op.filtro }).fechar);
-    // com este campo à vista, o do topo some; quando ele sai da tela, o do topo volta
+    vigiarBusca(form);
+    return form;
+  }
+
+  // com este campo à vista, o do topo some; quando ele sai da tela, o do topo volta
+  function vigiarBusca(form) {
     document.body.classList.add('busca-na-pagina');
     if (window.IntersectionObserver) {
       var olheiro = new IntersectionObserver(function (entradas) {
@@ -873,7 +860,6 @@
     } else {
       document.body.classList.add('rolou');
     }
-    return form;
   }
 
   function registrarBusca(consulta) {
@@ -892,16 +878,10 @@
 
   // ---------------------------------------------------------------- início
 
-  var DESCRICAO = {
-    federal: 'Leis, decretos, decretos-leis, medidas provisórias e emendas, de 1822 a hoje.',
-    estaduais: 'Constituições e legislação das 27 unidades da federação.',
-    municipais: 'Leis orgânicas, leis, decretos e resoluções municipais.',
-    reguladores: 'Atos de agências, conselhos e ministérios: CONTRAN, ANVISA, Receita, Banco Central…',
-    jurisprudencia: 'Súmulas, repercussão geral, recursos repetitivos, incidentes de demandas repetitivas e controle concentrado, dos tribunais superiores, regionais e estaduais.',
-    tratados: 'Tratados internacionais internalizados.'
-  };
-  var AREAS = ['federal', 'estaduais', 'municipais', 'reguladores', 'jurisprudencia', 'tratados'];
-  var EXEMPLOS = ['Lei 8.078/1990', 'licitações e contratos', 'imposto de renda', 'proteção de dados pessoais', 'ICMS', 'plano diretor'];
+  // A capa vem pronta no index.html, com os números e as listas que scripts/paginas_site.py pôs nela: quem não roda JavaScript, como
+  // boa parte dos robôs, a lê inteira. Aqui ela ganha a busca com sugestões, o histórico e o gráfico que responde ao toque.
+  var modeloDaCapa = document.getElementById('capa').cloneNode(true);
+
   var memoDecadas = null;
 
   // normas por década, pela pasta do ano; o que não está em pasta de ano fica de fora
@@ -994,7 +974,7 @@
   function blocoRecentes() {
     var docs = recentesGuardados(), buscas = buscasGuardadas();
     if (!docs.length && !buscas.length) return null;
-    var secao = el('section', { class: 'bloco', 'aria-labelledby': 't-recentes' },
+    var secao = el('section', { class: 'bloco antes', 'aria-labelledby': 't-recentes' },
       el('div', { class: 'bloco-cabeca' }, el('h2', { id: 't-recentes' }, 'Continue de onde parou'),
         el('button', { class: 'botao fantasma', type: 'button', onclick: function () {
           gravar('recentes', null);
@@ -1013,87 +993,38 @@
     return secao;
   }
 
-  function blocoCodigos() {
-    var lista = CODIGOS.filter(function (c) { return c.existe; });
-    if (!lista.length) return null;
-    var itens = lista.map(function (c, k) {
-      return el('li', { hidden: k >= CODIGOS_NA_CAPA }, el('a', { class: 'codigo', href: '#/d/' + codificar(c.caminho) },
-        el('span', { class: 'codigo-sigla' }, c.sigla), el('span', { class: 'codigo-nome' }, c.nome), el('span', { class: 'codigo-ref' }, c.ref)));
+  // em tela larga os doze primeiros códigos, em tela estreita os seis: quem esconde os outros é o CSS
+  function ligarCodigos(grade, botao) {
+    var rotuloDoBotao = 'Mostrar todos (' + grade.children.length + ')';
+    botao.hidden = grade.children.length <= 12;
+    botao.textContent = rotuloDoBotao;
+    botao.addEventListener('click', function () {
+      var abrir = grade.classList.toggle('todos');
+      botao.setAttribute('aria-expanded', String(abrir));
+      botao.textContent = abrir ? 'Mostrar menos' : rotuloDoBotao;
     });
-    var mais = null, grade = el('ul', { class: 'codigos' }, itens);
-    if (lista.length > CODIGOS_NA_CAPA) {
-      mais = el('button', { class: 'botao fantasma', type: 'button', 'aria-expanded': 'false', onclick: function () {
-        var abrir = mais.getAttribute('aria-expanded') !== 'true';
-        itens.forEach(function (li, k) { if (k >= CODIGOS_NA_CAPA) li.hidden = !abrir; });
-        grade.classList.toggle('todos', abrir);  // em tela estreita o CSS mostra metade até aqui
-        mais.setAttribute('aria-expanded', String(abrir));
-        mais.textContent = abrir ? 'Mostrar menos' : 'Mostrar todos (' + lista.length + ')';
-      } }, 'Mostrar todos (' + lista.length + ')');
-    }
-    return el('section', { class: 'bloco', 'aria-labelledby': 't-codigos' },
-      el('div', { class: 'bloco-cabeca' }, el('h2', { id: 't-codigos' }, 'Códigos e leis de referência'), mais),
-      grade);
   }
 
-  function blocoAreas() {
-    var filhos = (arvore.s || []).slice().sort(function (a, b) {
-      var x = AREAS.indexOf(a.n), y = AREAS.indexOf(b.n);
-      return (x < 0 ? 99 : x) - (y < 0 ? 99 : y) || colacao.compare(rotulo(a), rotulo(b));
-    });
-    if (!filhos.length) return null;
-    return el('section', { class: 'bloco', 'aria-labelledby': 't-areas' },
-      el('div', { class: 'bloco-cabeca' }, el('h2', { id: 't-areas' }, 'Navegar pelo acervo'),
-        el('a', { class: 'botao fantasma', href: '#/cobertura' }, 'Ver o que o acervo cobre')),
-      el('ul', { class: 'areas' }, filhos.map(function (no) {
-        return el('li', null, el('a', { class: 'area', href: '#/p/' + codificar(no.caminho) },
-          el('span', { class: 'area-nome' }, rotulo(no)), el('span', { class: 'area-num' }, plural(no.t, 'norma', 'normas')),
-          DESCRICAO[no.n] ? el('span', { class: 'area-texto' }, DESCRICAO[no.n]) : null, icone('seta-dir')));
-      })));
-  }
-
-  function blocoGarantias() {
-    var c = estado.contagem || {};
-    return el('section', { class: 'bloco garantias', 'aria-label': 'Como ler este acervo' },
-      el('div', { class: 'garantia' }, icone('escudo'), el('h2', null, 'A fonte oficial em cada norma'),
-        el('p', null, 'Cada texto leva ao lugar de onde veio: Planalto, Senado, assembleias, câmaras e diários oficiais. O que está aqui é informativo; na dúvida, vale a publicação oficial.')),
-      el('div', { class: 'garantia' }, icone('alerta'), el('h2', null, 'Avisos de qualidade à vista'),
-        el('p', null, 'Normas sem vigor, textos lidos por OCR e textos ainda não conferidos por inteiro aparecem marcados' +
-          (c.sem_vigor ? ': ' + numeroBR(c.sem_vigor) + ' sem vigor, ' + numeroBR(c.ocr || 0) + ' por OCR e ' + numeroBR(c.pendentes || 0) + ' com a integralidade pendente.' : '.'))),
-      el('div', { class: 'garantia' }, icone('ramo'), el('h2', null, 'Aberto e versionado'),
-        el('p', null, 'O acervo é um ', externo('https://github.com/' + estado.repo, 'repositório público no GitHub'),
-          ', em Markdown: dá para baixar tudo, citar um arquivo exato e acompanhar o histórico de cada norma.')));
-  }
-
-  // As normas federais mais novas do acervo, pela data da norma: vêm em estado.json, de normas_recentes(), em scripts/catalogo_site.py.
-  function blocoNovas() {
-    var novas = estado.recentes || [];
-    if (!novas.length) return null;
-    return el('section', { class: 'bloco', 'aria-labelledby': 't-novas' },
-      el('div', { class: 'bloco-cabeca' }, el('h2', { id: 't-novas' }, 'Normas federais mais recentes'),
-        el('a', { class: 'botao fantasma', href: 'novidades.xml', title: 'Endereço para acompanhar por um leitor de RSS' }, 'Acompanhar por RSS')),
-      el('ul', { class: 'normas' }, novas.map(function (x) { return itemNorma(x[0], x[1], 0, { tipos: [] }); })));
-  }
-
+  // na abertura do site a capa já está na tela, e isto roda antes de os dados do acervo chegarem
   function telaInicio(minha) {
+    var capa = document.getElementById('capa');
+    if (!capa) { capa = modeloDaCapa.cloneNode(true); trocar(app, capa); }
+    var form = capa.querySelector('.busca-grande');
+    if (!capa.classList.contains('ligada')) {
+      capa.classList.add('ligada');
+      ligarBusca(form);
+      ligarCodigos(capa.querySelector('.codigos'), capa.querySelector('#todos-os-codigos'));
+      capa.insertBefore(blocoRecentes() || document.createTextNode(''), capa.children[1]);
+    }
+    if (estado) completarCapa(capa);
+    vigiarBusca(form);
     definirTitulo('');
-    trocar(app,
-      el('section', { class: 'heroi' },
-        el('div', { class: 'heroi-texto' },
-          el('p', { class: 'sobretitulo' }, 'Acervo aberto · atualizado em ' + dataBR(estado.data_commit.slice(0, 10))),
-          el('h1', null, 'Legislação brasileira em ', el('span', { class: 'grifo' }, 'texto aberto'), ', num lugar só'),
-          el('p', { class: 'heroi-apoio' }, numeroBR(estado.total) + ' normas, cada uma com o link para a fonte oficial: a Constituição, leis federais, ' +
-            'estaduais e municipais, atos de órgãos reguladores e jurisprudência.'),
-          criarBusca({ rotulo: 'Buscar no acervo por número, ano ou palavras da ementa' }),
-          el('p', { class: 'exemplos' }, el('span', null, 'Exemplos:'), EXEMPLOS.map(function (x) {
-            return el('a', { href: '#/busca?q=' + encodeURIComponent(x) }, x);
-          }))),
-        painelAcervo()),
-      blocoRecentes(),
-      blocoCodigos(),
-      blocoNovas(),
-      blocoAreas(),
-      blocoGarantias());
     telaPronta(minha);
+  }
+
+  function completarCapa(capa) {
+    capa.querySelector('.painel').replaceWith(painelAcervo());
+    capa.querySelectorAll('.sem-dados').forEach(function (e) { e.remove(); });
   }
 
   // ---------------------------------------------------------------- cobertura
@@ -1236,7 +1167,7 @@
         el('h1', null, tituloDaPasta(no)),
         el('p', { class: 'cabeca-sub' }, el('span', { class: 'contador' }, plural(no.t, 'norma', 'normas')),
           no.s && no !== arvore ? el('a', { class: 'ligacao', href: '#/busca?em=' + encodeURIComponent(caminho) }, icone('lupa'), 'Buscar só nesta pasta') : null),
-        no.pai === arvore && DESCRICAO[no.n] ? el('p', { class: 'descricao' }, DESCRICAO[no.n]) : null),
+        no.d ? el('p', { class: 'descricao' }, no.d) : null),
       no.s ? blocoSubpastas(no) : null,
       lista ? el('section', { class: 'bloco', 'aria-label': 'Normas desta pasta' },
         no.s ? el('div', { class: 'bloco-cabeca' }, el('h2', null, 'Normas nesta pasta')) : null, lista) : null);
@@ -1668,7 +1599,7 @@
 
   // referência no modelo da ABNT NBR 6023 (jurisdição, epígrafe, ementa, publicação, endereço e data
   // de acesso); a jurisdição sai da pasta e do cabeçalho, e fica de fora quando não dá para saber
-  function referencia(c, caminho, titulo, ementa) {
+  function referencia(c, caminho, titulo, ementa, endereco) {
     var p = caminho.split('/'), autor = '', hoje = new Date();
     if (caminho === 'constituicao.md') { autor = 'BRASIL. [Constituição (1988)]'; titulo = 'Constituição da República Federativa do Brasil de 1988'; }
     else if (p[0] === 'federal' || p[0] === 'tratados') autor = 'BRASIL';
@@ -1680,7 +1611,7 @@
       var mes = MESES_POR_EXTENSO[Number(m) - 1];
       return mes ? ', de ' + (Number(d) === 1 ? '1º' : Number(d)) + ' de ' + mes + ' de ' + a : tudo;
     });
-    var fonte = /^https?:\/\//.test(c.fonte || '') ? c.fonte : enderecoDaTela(true);
+    var fonte = /^https?:\/\//.test(c.fonte || '') ? c.fonte : endereco;
     return [autor, epigrafe, ementa, c.publicacao, 'Disponível em: ' + fonte,
       'Acesso em: ' + hoje.getDate() + ' ' + MESES_ABREVIADOS[hoje.getMonth()] + ' ' + hoje.getFullYear()]
       .filter(Boolean).map(function (x) { return String(x).trim().replace(/[.\s]+$/, ''); }).join('. ') + '.';
@@ -1773,9 +1704,9 @@
     var citacoes = buscaDeCitacoes(c, ctx.pasta);
     var acoes = el('div', { class: 'acoes' },
       fonte ? externo(fonte, 'Fonte oficial', 'botao primario') : null,
-      el('button', { class: 'botao', type: 'button', onclick: function (ev) { copiarComAviso(enderecoDaTela(), 'Link copiado.', 'Link desta norma', ev.currentTarget); } }, icone('link'), 'Copiar link'),
+      el('button', { class: 'botao', type: 'button', onclick: function (ev) { copiarComAviso(enderecoDaNorma(ctx.caminho, marcas), 'Link copiado.', 'Link desta norma', ev.currentTarget); } }, icone('link'), 'Copiar link'),
       el('button', { class: 'botao', type: 'button', onclick: function (ev) {
-        copiarComAviso(referencia(c, ctx.caminho, titulo, ementa), 'Referência copiada. Confira os dados antes de usar.', 'Referência (modelo ABNT)', ev.currentTarget);
+        copiarComAviso(referencia(c, ctx.caminho, titulo, ementa, enderecoDaNorma(ctx.caminho, marcas, true)), 'Referência copiada. Confira os dados antes de usar.', 'Referência (modelo ABNT)', ev.currentTarget);
       } }, icone('citar'), 'Copiar referência'),
       citacoes ? el('a', { class: 'botao', href: linkBusca(citacoes.q, porCaminho.get(citacoes.em) || arvore, 'relevancia', 0),
         title: 'Busca o número desta norma no título e na ementa das outras' }, icone('lupa'), 'Buscar quem cita') : null,
@@ -1818,7 +1749,7 @@
     }
     trocar(ctx.corpo, grade, vizinhas,
       el('p', { class: 'so-impressao' }, 'Texto informativo, que não substitui a publicação oficial' + (fonte ? ' (' + fonte + ')' : '') +
-        '. Impresso de ' + enderecoDaTela(true) + ' em ' + dataBR(new Date().toISOString().slice(0, 10)) + '.'));
+        '. Impresso de ' + enderecoDaNorma(ctx.caminho, marcas, true) + ' em ' + dataBR(new Date().toISOString().slice(0, 10)) + '.'));
     registrarRecente(ctx.caminho, titulo, ementa);
     cabecaPronta(ctx.minha);
 
@@ -4317,9 +4248,10 @@
     docAberto = null;
     fecharFolhas();
     document.body.classList.remove('busca-na-pagina', 'rolou', 'busca-aberta');
-    document.body.classList.toggle('inicio', h === '/');
+    document.documentElement.classList.remove('rota-interna');  // era para a capa não passar na abertura do site
     if (h !== '/busca') campoTopo.value = '';
     if (h === '/') telaInicio(minha);
+    else if (!estado) trocar(app, esqueleto('Carregando o acervo…', 3));  // a rota se abre quando os dados chegarem
     else if (h.indexOf('/p/') === 0) telaPasta(decodificar(h.slice(3)).replace(/\/+$/, ''), params, minha);
     else if (h.indexOf('/d/') === 0) telaDocumento(decodificar(h.slice(3)), params, minha);
     else if (h === '/busca') telaBusca(params, minha);
@@ -4439,7 +4371,12 @@
         el('p', null, 'Na pasta do site: ', el('code', null, 'python3 -m http.server 8000'), ' e abra ', el('code', null, 'http://localhost:8000/'), '.')]));
       return;
     }
-    trocar(app, esqueleto('Carregando o acervo…', 3));
+    if (!ligado) {
+      ligado = true;
+      prepararHistorico();
+      window.addEventListener('hashchange', aoMudarHash);
+    }
+    rotear();
     obterJSON('dados/atual.json', true).then(function (atual) {
       base = 'dados/' + atual.versao + '/';
       return Promise.all([obterJSON(base + 'estado.json'), obterJSON(base + 'arvore.json')]);
@@ -4452,14 +4389,15 @@
       indexarArvore();
       prepararCodigos();
       rodape();
-      if (!ligado) {
-        ligado = true;
-        prepararHistorico();
-        window.addEventListener('hashchange', aoMudarHash);
-      }
-      rotear();
+      var capa = document.getElementById('capa');
+      if (capa) completarCapa(capa); else rotear();
     }).catch(function (e) {
-      erro(app, 'Não foi possível carregar o catálogo do acervo.', e, iniciar);
+      var capa = document.getElementById('capa'), alvo = app;
+      if (capa) {  // a capa continua servindo de índice; o que falta é a busca
+        alvo = capa.querySelector('.sem-dados') || el('div', { class: 'sem-dados' });
+        capa.querySelector('.busca-grande').after(alvo);
+      }
+      erro(alvo, 'Não foi possível carregar o catálogo do acervo.', e, iniciar);
     });
   }
 
