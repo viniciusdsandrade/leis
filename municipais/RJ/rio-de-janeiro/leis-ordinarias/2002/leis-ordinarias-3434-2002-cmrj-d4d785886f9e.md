@@ -16,6 +16,7 @@ sha256_fonte: "ca0f947b8b81c71898166489ce5e235e27444a309619e9a6031ece6ba1d1e277"
 sha256_texto: "327ba3ad5c26b392ea8cb7a37b8121f93de9b2651a26c22f30702fcade050c92"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3434, de 10 de setembro de 2002

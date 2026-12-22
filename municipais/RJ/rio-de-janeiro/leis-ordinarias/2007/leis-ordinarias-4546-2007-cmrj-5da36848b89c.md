@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/5D
 sha256_fonte: "d8b29ea457001e11a5c341d5fbf1166df89c614885de95d73e15616f892b9d17"
 sha256_texto: "9f5286f628128ac09a510b46f1559c7e6abc07579fc899991da30bad55f9ee9a"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4546, de 12 de julho de 2007

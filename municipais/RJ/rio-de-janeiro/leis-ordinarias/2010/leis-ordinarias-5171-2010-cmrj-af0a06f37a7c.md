@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/AF
 sha256_fonte: "06f031148aa43245e4720c4c1b07f4f93cbc89bb1c8f1757bb316b2bf869495d"
 sha256_texto: "e4903e6d58bcdf30b96b5167216a6ad16a1f6a66843a91261084b3ff7f6d1812"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5171, de 4 de maio de 2010

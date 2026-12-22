@@ -16,6 +16,7 @@ sha256_fonte: "8b9060b9a986b912b5d43d9c5ac6a9d755e61ce5618cc2b3908d88236e1d7b16"
 sha256_texto: "45218fcdd372a1b66e1db73c4e03c8629bbf6643fee1dfaddd38bb3f43d7045d"
 baixado_em: "2026-10-28"
 revogada: null
+vigente_fonte: false
 ---
 
 # Emenda à Lei Orgânica nº 31, de 6 de dezembro de 2018

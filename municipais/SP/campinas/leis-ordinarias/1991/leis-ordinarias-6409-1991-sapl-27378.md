@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "daa705edd2769507945acaf5327973bb5b30037d8e3881d69bb71ba6f63aa407"
 sha256_texto: "956ad2ab6851b7b6ecdc9e145fbf73d7dcce264c0e9f5518434657234d197085"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 7878"
+revogada: true
 ---
 
 # Lei nº 6.409, de 12 de março de 1991

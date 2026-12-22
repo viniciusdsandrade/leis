@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/99
 sha256_fonte: "85de91176b68a84efb63b004649f68fdf21ed8e847c584de05483e8339bf7a7c"
 sha256_texto: "7c602c1d2a49003c74964de636e784bf453a55acf8bb027be623bae0a5ec7a7a"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5101, de 5 de maio de 1980

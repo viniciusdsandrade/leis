@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-4655-de-23-de-dezembro-de-1985"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 12 da Lei nº 7.885, de 23 de agosto de 2001"
+revogada: true
 ---
 # Lei Ordinária nº 4655, de 23/12/1985
 

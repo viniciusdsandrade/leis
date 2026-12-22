@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/F9
 sha256_fonte: "12a7a025b666dfa15018148e04e9ba8631828d58e29ceddff302868fa19b1f78"
 sha256_texto: "d8c2e0bca556bc3ba6948a99cd08024f83acef13e1468a1bebf2e09038005a84"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2525, de 16 de dezembro de 1996

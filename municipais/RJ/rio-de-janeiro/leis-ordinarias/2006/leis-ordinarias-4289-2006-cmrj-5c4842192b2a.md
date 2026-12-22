@@ -16,6 +16,7 @@ sha256_fonte: "22d4bdb2c4bd0b4751a0ccf107014107c83b9bd6c22fd6153f42dbf79effaafb"
 sha256_texto: "b72165879bc8d64c0998364d0a5ed1976557b819b64743d9b3a9f0fe21056b02"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4289, de 5 de abril de 2006

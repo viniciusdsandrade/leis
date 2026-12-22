@@ -16,6 +16,7 @@ sha256_fonte: "dcd91d49648b0126611821bc39fd7e2fe9210ef34a13685ad2a13e2a8020f384"
 sha256_texto: "2d13e8edca17ca0f432a2e6570ecb24fa7f2d05a1a9b1700f6b6a4cfdc226b51"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5699, de 31 de março de 2014

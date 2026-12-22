@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "ae68580415478203f52524979e4fda374eeb3df438f4c103badd63c4b05724f9"
 sha256_texto: "828d2a513eb57113a7dbb359ef8e5c79dea247b1f6526018795a9a58f1397ad5"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela lei nº 712"
+revogada: true
 ---
 
 # Lei nº 6.994, de 15 de maio de 1992

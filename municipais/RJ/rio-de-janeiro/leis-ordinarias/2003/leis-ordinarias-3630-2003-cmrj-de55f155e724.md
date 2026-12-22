@@ -16,6 +16,7 @@ sha256_fonte: "25e773cd631f627486d30d354871725e930d989aa7baecb2bd83fec8afd3c3d3"
 sha256_texto: "9970d0d32ffde130f0a61732f93aa978c523ed3427066dd4f2edb805270f1bb2"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3630, de 3 de setembro de 2003

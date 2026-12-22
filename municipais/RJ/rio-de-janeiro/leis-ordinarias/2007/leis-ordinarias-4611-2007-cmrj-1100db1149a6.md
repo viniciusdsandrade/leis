@@ -16,6 +16,7 @@ sha256_fonte: "66d25dbbd29045b83db8896db72d4d115c72784e016abf021495d330cb52bb3d"
 sha256_texto: "12b4504db7d2e5f86365cea2084f7bbff43976bb0405066f8f7805842f15e97c"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4611, de 25 de setembro de 2007

@@ -16,6 +16,7 @@ sha256_fonte: "7839037f2f3e224bf9a07e19b24ee26da5c1f15106927e2d17af3e61fac08674"
 sha256_texto: "b5bab7155843625249bee074044cdc7551159d0b568896df51e6006cdfaf0e77"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5509, de 17 de agosto de 2012

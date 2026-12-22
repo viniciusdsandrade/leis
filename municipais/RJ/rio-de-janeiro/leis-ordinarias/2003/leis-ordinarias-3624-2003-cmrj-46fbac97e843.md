@@ -16,6 +16,7 @@ sha256_fonte: "b627fcb45a9aa811a055b322d329df79592d8616f18336fd0e54688866239d9c"
 sha256_texto: "b43b49215ae3d0ab846531d447dcb67774c486ab969e954840bddd4f55aff8d5"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3624, de 28 de agosto de 2003

@@ -16,6 +16,7 @@ sha256_fonte: "1d352f9b4a3cead8642b0e667ae95a33ce4f0f97e9e1cbe2324e25e92cbcde2c"
 sha256_texto: "1f6b6dd18db02ff31f033f8c545df99e69560b95325efff15a78546549a1e804"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5861, de 25 de maio de 2015

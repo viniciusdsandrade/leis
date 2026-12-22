@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/86
 sha256_fonte: "1e9db8437fb9d4058f0046355969df1e9fed756c191e957087accc221dd61f79"
 sha256_texto: "6737e7ecb66fa58d387e37ec966b2ef48ac372b41cf6e49bcbbf8bc2ade088b5"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3968, de 31 de março de 2005

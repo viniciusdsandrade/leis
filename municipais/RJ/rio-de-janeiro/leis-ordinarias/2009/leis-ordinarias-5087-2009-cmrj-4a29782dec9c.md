@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/4A
 sha256_fonte: "238d72343cada71fdcf12883dd77946129c4d4c3a6dbc070ca5f75eef9e78156"
 sha256_texto: "e8b80fc22660e4fb2ffef806931bb29175e26dc7c2a68ec04cdd50aceabee0f8"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5087, de 29 de setembro de 2009

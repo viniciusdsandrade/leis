@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "a6fa3375ecfd665da2f29f7199630eec71170a9fde4f1d9a8ed91343141de37e"
 sha256_texto: "51922a3d8822e442a6ff76f9615dcca0214966be84b1f2ac00a676b8ff990d9e"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 10176"
+revogada: true
 ---
 
 # Lei nº 6.452, de 29 de abril de 1991

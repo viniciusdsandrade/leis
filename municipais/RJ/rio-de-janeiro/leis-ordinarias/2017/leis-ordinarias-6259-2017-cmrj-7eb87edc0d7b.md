@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/7E
 sha256_fonte: "3d6801287e219fcb8334aeca7fd74b5c463b29a128fa508df2b7329b7135b5dd"
 sha256_texto: "0fbf9241aef66a5110bdf229f218a67299ab9518ed7e11c234a4266a484989a6"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 6259, de 11 de outubro de 2017

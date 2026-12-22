@@ -9,6 +9,8 @@ publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-32946-de-14-de-marco-de-1986"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo Decreto n° 34.288 de 30 de dezembro de 1986"
+revogada: true
 ---
 # Decreto nº 32946, de 14/03/1986
 

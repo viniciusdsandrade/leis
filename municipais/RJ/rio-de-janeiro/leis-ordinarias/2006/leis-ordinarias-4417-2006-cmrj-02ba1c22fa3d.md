@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/02
 sha256_fonte: "58728205778ed321aed3e79f363f49afcb2e9c778d4d113841cd48c1e2c53d7f"
 sha256_texto: "d466158c67b3d4a233f01a0eae6a0c6b0bb92e05be5a8a56b2cfed94c566fcf6"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4417, de 17 de outubro de 2006

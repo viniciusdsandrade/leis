@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "09e1a53eb5188e6bde7e20134af0ce07e6a41421ea6fe913cc268d282ca02b48"
 sha256_texto: "3102f3d515b069638dc9499dd676406490ecd5881e0797d7ba890130fb27023e"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 5897"
+revogada: true
 ---
 
 # Lei nº 5.509, de 29 de novembro de 1984

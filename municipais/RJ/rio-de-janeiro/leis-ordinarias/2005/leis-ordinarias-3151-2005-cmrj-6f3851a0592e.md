@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/6F
 sha256_fonte: "fd11deeb683a8f34bffa9094284b83175c4f7558620b07a473407fe16b328a3d"
 sha256_texto: "7a75e5e441e3648259c5ed42e76b47f2866024a5db8022010ac38d96a142c1d3"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3151, de 11 de maio de 2005

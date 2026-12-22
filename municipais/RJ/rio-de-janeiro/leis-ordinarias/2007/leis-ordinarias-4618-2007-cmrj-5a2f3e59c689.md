@@ -16,6 +16,7 @@ sha256_fonte: "3277092fc23c340d4df0f4cc1211024ea565f14c0ea45196f003f4b4aa3fdaa4"
 sha256_texto: "4719d714559bb0a50c2c02d1ef774faeb9c413d1b23096941ece3ff8b1dad57c"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4618, de 25 de setembro de 2007

@@ -16,6 +16,7 @@ sha256_fonte: "edf2f7a8ebdc794f76923a6af4ab6d8ec56566925779f3d490db581f57ac057f"
 sha256_texto: "bf1ad18975f17f58122145c0dcbb63fc941c3379f5ddb25caf66e884254c76e5"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4080, de 24 de maio de 2005

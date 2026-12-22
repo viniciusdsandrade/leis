@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/E4
 sha256_fonte: "ab787b4c23366d2aa95f2e873749ab22ce8ae0c377415e132e53e8fd593647c1"
 sha256_texto: "0f2c57f3ac0725b2bda9fff1b4160006346d409170f0cd03173311a7ebb890c2"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3577, de 6 de junho de 2003

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/A3
 sha256_fonte: "6ddc3d99d70fafc7691bb9f8da8578c1e6cf0f99e5ddf12829c0b4dc41fbd9c1"
 sha256_texto: "23375cdabbded330de0c771f393651a98adf9f61e464212cbf6bc409ba9752b5"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4768, de 25 de janeiro de 2008

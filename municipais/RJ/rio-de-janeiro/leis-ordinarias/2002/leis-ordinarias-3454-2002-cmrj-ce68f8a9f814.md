@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/CE
 sha256_fonte: "4963891706ba48b4b7c19c6168b214bfea3ab1d34b7a9a731cadcb5f10f66f66"
 sha256_texto: "f9e2b295cc90142467686b8fb732e5eea6f2bbbc4c9f09147625fd0d472c532d"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3454, de 2 de dezembro de 2002

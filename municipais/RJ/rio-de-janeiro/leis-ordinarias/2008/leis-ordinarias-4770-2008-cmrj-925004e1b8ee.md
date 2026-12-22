@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/92
 sha256_fonte: "ea553903732948dfa741b1499c3626fbf9ea498e51c516f82afa4a513e3e6d72"
 sha256_texto: "85180d742f315cc41f0e6fe21a7f064f638c690785026121404c7dc26c5d237f"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4770, de 28 de janeiro de 2008

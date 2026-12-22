@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/36
 sha256_fonte: "f38709bee403b420cca3d623be19f0d669621e32216579eb11abe8691b3a2087"
 sha256_texto: "20165623f205228a61d84f0badc8ab1f41fd4a52c5c07a9d6e450f40ae230234"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5738, de 13 de maio de 2014

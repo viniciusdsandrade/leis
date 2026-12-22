@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-3095-de-26-de-dezembro-de-1972"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 15 da Lei nº 3.385, de 06 de junho de 1975"
+revogada: true
 ---
 # Lei Ordinária nº 3095, de 26/12/1972
 

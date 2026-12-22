@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/75
 sha256_fonte: "7f757f4bf8d814c9fc100763e2328d8f85d3fe3146928d25dcf84ef73c04a655"
 sha256_texto: "92b9cd0cb3f24306d0d1422b5cdabab3804453b641c835a21cbfa961a5fa3eb1"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 6539, de 22 de abril de 2019

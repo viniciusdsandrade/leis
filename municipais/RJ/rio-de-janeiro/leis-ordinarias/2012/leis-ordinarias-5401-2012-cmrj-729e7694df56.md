@@ -16,6 +16,7 @@ sha256_fonte: "3f62828058ae4cb12fb7a047f7d329829318ff3af1b611720e3e63cb0f28b6b3"
 sha256_texto: "d84da42d5684ef8d3172534323bbcf9bad711365fe74a46062b956472f46edfa"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5401, de 14 de maio de 2012

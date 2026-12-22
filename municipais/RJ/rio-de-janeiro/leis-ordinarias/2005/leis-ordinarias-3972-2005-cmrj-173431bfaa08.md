@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/17
 sha256_fonte: "2362964254cba030ef71ab8721622470a55f650fecddc02ad3ff6dd25dfff25b"
 sha256_texto: "9cc8bec3a90781c3eb5a9c80dce15a439413fc756834eaf226bf1cee7c74aa85"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3972, de 5 de abril de 2005

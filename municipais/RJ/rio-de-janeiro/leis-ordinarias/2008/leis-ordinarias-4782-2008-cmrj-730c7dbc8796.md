@@ -16,6 +16,7 @@ sha256_fonte: "b2830093013316b64fa5e1153cfc0a3eaa61df97d8f26d270d3ce83e2c6f7186"
 sha256_texto: "c3badd46f4bbc963928be4a4b55c9dcf7c14a6913ba4d6dbe800440f03dd551e"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4782, de 26 de março de 2008

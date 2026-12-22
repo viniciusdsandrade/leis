@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/38
 sha256_fonte: "793be5fc1fbe7f12f052619bca701e36411be7251ed6e114b959ab5200ae94d5"
 sha256_texto: "ea98c47a42ce4520ff52230e1951a7eb3febd5fb29640f4ee39d4d827c6bab06"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4509, de 24 de maio de 2007

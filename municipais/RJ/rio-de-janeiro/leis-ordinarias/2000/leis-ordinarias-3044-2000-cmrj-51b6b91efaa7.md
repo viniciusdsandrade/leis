@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/51
 sha256_fonte: "3494e1e156a18b783896b08ae68ebd444cc17119558229a8da0df9812bdc3a69"
 sha256_texto: "db406978a20e1208bd7f1dc58b82e4433c0cd74ca711ff9267c3d3d69ce09d61"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3044, de 16 de junho de 2000

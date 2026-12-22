@@ -16,6 +16,7 @@ sha256_fonte: "4c9c07c66a3c7994df792cdcc16264955a5d06c9c5ba65812c488c81e44501d1"
 sha256_texto: "0f4d0b073f1980a1167f61e5cabc2f3fe138de38e29a21938dcd81949fc97bdc"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4651, de 26 de setembro de 2007

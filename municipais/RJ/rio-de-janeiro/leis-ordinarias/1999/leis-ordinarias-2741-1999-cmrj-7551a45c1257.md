@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/75
 sha256_fonte: "db375b7087d051d0df39efe3459276a103df8b5b7e409350ec6e4b38b2e12397"
 sha256_texto: "c5e502337be799ff35c500a6a3f7693155dace536cc50287c320a09ceec1ce12"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2741, de 4 de janeiro de 1999

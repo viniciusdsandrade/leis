@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/5A
 sha256_fonte: "15a85f5438377282de0e8ad68d1d63786a2738ebce75f7f4a9907557e2f1307c"
 sha256_texto: "dc868fcae6fbf855263b9c73adc2aeb9accba4eecec58df713c1898f41826d92"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3447, de 29 de novembro de 2002

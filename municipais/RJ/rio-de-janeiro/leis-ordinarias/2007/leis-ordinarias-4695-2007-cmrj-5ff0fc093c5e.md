@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/5F
 sha256_fonte: "a85e32947d8411e4790ec13f57502115ad9f5dbd7861b7351d0bf897484811e5"
 sha256_texto: "d21ac62ec5a3f17f4340838e9a58fd55e7e75cca7de4d193f88227532f883fd0"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4695, de 26 de outubro de 2007

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/CA
 sha256_fonte: "c29decad2fc3a8402d815873b93b2d75b78207d59dba714b78ef9151a65cf5a0"
 sha256_texto: "cb7f01e27cdbe0286003e1f2105c168e8359a62386868cd1e64e07c6d2f26c71"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5199, de 30 de junho de 2010

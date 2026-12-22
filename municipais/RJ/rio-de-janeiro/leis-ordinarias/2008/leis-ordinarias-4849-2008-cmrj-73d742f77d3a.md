@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/73
 sha256_fonte: "5ede7cd27ddbcaf43c061f41b331a9fd352300a636d595787ad21b61b37a91cc"
 sha256_texto: "ee7892f73ba918a41f6b5c5b46e71eeb495be9a3877736c2a000fecd94153001"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4849, de 30 de maio de 2008

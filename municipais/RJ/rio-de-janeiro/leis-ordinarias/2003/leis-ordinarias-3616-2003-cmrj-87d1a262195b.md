@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/87
 sha256_fonte: "089957571128eba8975a2169aab175b2cca74efbc2f0d86ffb3f0ac74b617585"
 sha256_texto: "b116fda98961404fda9552bdb74e06e5cdc7fa34cd52aa495a2d9faa13250190"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3616, de 22 de agosto de 2003

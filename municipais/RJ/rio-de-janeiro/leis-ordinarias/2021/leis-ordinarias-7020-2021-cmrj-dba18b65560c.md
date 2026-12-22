@@ -16,6 +16,7 @@ sha256_fonte: "cf6590da0e3996c8628c7c5079f9087cfbc051bde61ae8fbcf9c8e31c9aa3d18"
 sha256_texto: "00eba8903faf18e149f8b114ae6fff7e5e1da186bfb5b3d61fe4b065a1815260"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 7020, de 1 de setembro de 2021

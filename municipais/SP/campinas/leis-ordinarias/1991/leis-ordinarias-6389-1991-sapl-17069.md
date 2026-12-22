@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "90f88c451f9fd533376b4407bbc4b29175e946a15267295396c8e957acfa70a5"
 sha256_texto: "7e5f1f7a166f10cec6587fe7e67abe31c9e46121998141d1708cfe1a1e430564"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 7348"
+revogada: true
 ---
 
 # Lei nº 6.389, de 19 de fevereiro de 1991

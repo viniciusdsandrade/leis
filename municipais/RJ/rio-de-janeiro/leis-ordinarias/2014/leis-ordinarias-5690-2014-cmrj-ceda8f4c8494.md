@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/CE
 sha256_fonte: "f6f4621325c0f455f4d991534ebf4165626eab6ace6acbdbf1033ae20fb984fa"
 sha256_texto: "6dedc6328c40150a45bb444d4494aea7781cf1469a925c745f405c0ff1e1a0ec"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5690, de 24 de março de 2014

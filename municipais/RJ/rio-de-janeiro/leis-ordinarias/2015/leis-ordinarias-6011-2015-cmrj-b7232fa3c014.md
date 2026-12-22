@@ -16,6 +16,7 @@ sha256_fonte: "e700724b57c0559c70d1e00fd79f58598bb2955a50ad9eddd044275fbc06037b"
 sha256_texto: "5f16768f117d6112ca32319dddaeb5e45e9c89bfffcaf03496b1d16c1db4a989"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6011, de 28 de outubro de 2015

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/D9
 sha256_fonte: "db5460980b1380e420a3711add4f91b2bb179c23c1f6cfcf2a86297f24d3f745"
 sha256_texto: "f2ef25ea083fc36cd739d7cef024087a1485c50d2d644bcdeac345e4180e9b59"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3473, de 16 de dezembro de 2002

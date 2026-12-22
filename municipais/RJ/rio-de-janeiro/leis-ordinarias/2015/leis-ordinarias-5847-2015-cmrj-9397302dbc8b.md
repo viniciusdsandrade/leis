@@ -16,6 +16,7 @@ sha256_fonte: "6fcab98c8c9d986afa95022bbbecb34af1ae248fd5f389b29dbaa8cef6eddd2d"
 sha256_texto: "a57be4fb882244e4ce780751772b0b18de37d56a393b0c19a1157e38f5877ef9"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5847, de 30 de março de 2015

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/6F
 sha256_fonte: "4ce0d8dc49bf650750cc0ebbe786e6dc702f9c0492202439639141e1a22a79b3"
 sha256_texto: "9c9d0af90666680eb0fa0d082d0c72fc6c68ee4b167784d8034e01f5a300a958"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5140, de 7 de janeiro de 2010

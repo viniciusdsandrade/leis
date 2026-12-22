@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/01
 sha256_fonte: "fc679f01b8a8c3859b7c8e3d77178f5b5c63cf9b0cc76cee402edd863363ee14"
 sha256_texto: "d60e61c4c2532af1db8c2e8766755c2df362a71d4bb3d7879aef3521614096d4"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5152, de 30 de abril de 2010

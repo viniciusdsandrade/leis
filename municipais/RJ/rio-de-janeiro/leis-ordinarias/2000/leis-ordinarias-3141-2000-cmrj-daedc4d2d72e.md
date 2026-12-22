@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/DA
 sha256_fonte: "a544ca7704a8e58c21844c25d8ec8e6cb85e5a1504d0b0e9a3ae43045a884d72"
 sha256_texto: "0eb32a9bcbb7b1107ebee405111d4314bdd4381baca05d2dae8f12c3ad7590dc"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3141, de 5 de dezembro de 2000

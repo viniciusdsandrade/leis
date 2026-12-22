@@ -16,6 +16,7 @@ sha256_fonte: "01471d6a40d3ca4c3936a0c48767ee836eb93642c498c4e7026a20692f9299b5"
 sha256_texto: "ebefe0548d96cf605778c1a008fa806cde8227192069bc8b53f74a582a5ade9b"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4257, de 27 de dezembro de 2005

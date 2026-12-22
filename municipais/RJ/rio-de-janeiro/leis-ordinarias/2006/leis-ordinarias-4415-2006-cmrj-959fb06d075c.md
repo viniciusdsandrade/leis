@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/95
 sha256_fonte: "e20ee159eb42aaca93b18d6a205b8b9dad714b0e051fd354c506ecd23bf42a3b"
 sha256_texto: "06bfbaff9ae29013954b2a79239a9df994e16497b70b8e14c9dedb832dc23dba"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4415, de 29 de setembro de 2006

@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-3248-de-18-de-abril-de-1974"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 15 da Lei nº 3.385, de 06 de junho de 1975"
+revogada: true
 ---
 # Lei Ordinária nº 3248, de 18/04/1974
 

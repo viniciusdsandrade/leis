@@ -16,6 +16,7 @@ sha256_fonte: "be1abb3bc06c0a78008efe8252e26ff080a15ac72ad94ffd8169f9aad2591493"
 sha256_texto: "f3f383c9e1a7e0ceb96adc190a19e655244e12a3fb39901f20fbc730a5c575b3"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3397, de 15 de maio de 2002

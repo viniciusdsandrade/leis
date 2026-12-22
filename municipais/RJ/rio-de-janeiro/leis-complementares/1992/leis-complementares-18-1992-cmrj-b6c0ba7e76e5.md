@@ -16,6 +16,7 @@ sha256_fonte: "a26ecd9a0174d1053308ae048577fbd40fd669d1ff28d38c4f9498b2c943f8f9"
 sha256_texto: "4a7d3a540bbfe5435d4f0b2258030cdf793b4d920e6f7e53feaa2337064ebeac"
 baixado_em: "2026-10-28"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Complementar nº 18, de 7 de dezembro de 1992

@@ -9,7 +9,8 @@ publicacao: "DOE quinta-feira, 24 de Abril de 2025"
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-23608-de-23-de-abril-de-2025"
 baixado_em: 2026-10-16
-revogada: null
+situacao: "Revogado pelo Art. 1º do Decreto de nº 24.048 de 13 de outubro de 2025"
+revogada: true
 ---
 # Decreto nº 23608, de 23/04/2025
 

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/80
 sha256_fonte: "8fef96440091f913003db2a15ff9540269413f61e430f8da42194fa4efa0f37b"
 sha256_texto: "be31b9e181fc37386b410838df4fee9acd42557b0e069000266bd080add57349"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3499, de 16 de janeiro de 2003

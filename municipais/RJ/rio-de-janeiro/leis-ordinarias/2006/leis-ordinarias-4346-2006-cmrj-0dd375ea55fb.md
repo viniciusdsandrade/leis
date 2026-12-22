@@ -16,6 +16,7 @@ sha256_fonte: "e87760fda4c9cf6102495bddca58f113aecde52629eda08666a4a2eece2feaba"
 sha256_texto: "bc5356860b52b1d03673cf1ff5daed2277a84a2ea05c96e3d2fd7415c83b5c0e"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4346, de 18 de maio de 2006

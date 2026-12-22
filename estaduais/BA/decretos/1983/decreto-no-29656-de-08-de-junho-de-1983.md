@@ -9,6 +9,8 @@ publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-29656-de-08-de-junho-de-1983"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo Decreto nº 1.214 de 22 de junho de 1988"
+revogada: true
 ---
 # Decreto nº 29656, de 08/06/1983
 

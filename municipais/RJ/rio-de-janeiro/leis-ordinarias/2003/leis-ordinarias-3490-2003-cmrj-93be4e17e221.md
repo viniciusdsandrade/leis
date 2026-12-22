@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/93
 sha256_fonte: "4aa14ea3c9bfef53355985f16f00c29143498aa10d2c903e5f5c74bb86d9bc78"
 sha256_texto: "fe66de9b1ad9fe61cb8c3a10c783bf9bdb08ca09e6e0ae56c6c3b4614a4b17dc"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3490, de 14 de janeiro de 2003

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/2C
 sha256_fonte: "289e59d70919468badc96f8ece4309078caa1ff2c84014a1b67948a794a843df"
 sha256_texto: "f043f445759fbab72ad3b4c55d197bb7f348bbab50af7b866aa48ad524154937"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2701, de 8 de dezembro de 1998

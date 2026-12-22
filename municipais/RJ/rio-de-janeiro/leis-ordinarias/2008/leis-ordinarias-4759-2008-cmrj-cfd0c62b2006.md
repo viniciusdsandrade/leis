@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/CF
 sha256_fonte: "b9618648061b7b929bf3824ca90db6da09885cdf58548c55c9e59ac24fe464ef"
 sha256_texto: "32a60aeaffd360e534046a148c624036df8f4a9f5e3b0d23e234beed7854edad"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4759, de 23 de janeiro de 2008

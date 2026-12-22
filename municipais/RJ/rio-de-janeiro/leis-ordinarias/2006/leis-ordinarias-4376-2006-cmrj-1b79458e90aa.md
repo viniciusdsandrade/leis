@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/1B
 sha256_fonte: "078cbb438107baa2270679b7c7743d340c17e168aad35703cc9aa841696cfba8"
 sha256_texto: "5778f56944d639e6deb1f7dd464addeae8a10ff43075c856e60159fbbab886c1"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4376, de 19 de junho de 2006

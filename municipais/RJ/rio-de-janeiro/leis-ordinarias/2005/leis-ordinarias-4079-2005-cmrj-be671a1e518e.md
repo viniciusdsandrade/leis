@@ -16,6 +16,7 @@ sha256_fonte: "a653d9fd43755e2bc1b51dfdb5fb113b9114c05b3ceb64beb9e5ac18db5c421e"
 sha256_texto: "4d17fe2f7e8c4952a703c37e02b4be3a15fb90fdd41d17209fceb58568ce79d8"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4079, de 24 de maio de 2005

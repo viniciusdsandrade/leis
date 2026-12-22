@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/7D
 sha256_fonte: "f65c08c4466a751b7fb56982637659e7ed437494b1d712422bbe713c9118746a"
 sha256_texto: "822578e7a1058b44de447abfacdfb2d9f35b1875e229c7a09f8d41dd26a8fb4b"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5082, de 22 de setembro de 2009

@@ -16,6 +16,7 @@ sha256_fonte: "27add3f644fed29320c196535c4181eb649e654cbf1374e75dfd277a67b24350"
 sha256_texto: "098de4d96f8a9d2484b41d6cf8a65a26500d9788fdb21e3480ac0409891f2939"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4097, de 15 de junho de 2005

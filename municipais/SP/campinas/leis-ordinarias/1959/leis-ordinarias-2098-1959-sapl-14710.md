@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "405eb022121c810255876d33467f32a5152e65f5bfcb7435190e284286ec2b74"
 sha256_texto: "1e16752bb94119a4e2c7bbfd0b0773649db83c16b6ab80f497700f272826f326"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 2452"
+revogada: true
 ---
 
 # Lei nº 2.098, de 12 de agosto de 1959

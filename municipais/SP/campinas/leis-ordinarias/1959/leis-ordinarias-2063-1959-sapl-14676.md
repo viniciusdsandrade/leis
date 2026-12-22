@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "c873f5d9eef3a1cfc7eb65fbf2c807fa97617d03c2632d5745a26275413ec2f1"
 sha256_texto: "a7ca1894553df699cdd3c7d959fc3e5e8328495e3420f7623e49442d5bda23e4"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 4070"
+revogada: true
 ---
 
 # Lei nº 2.063, de 09 de junho de 1959

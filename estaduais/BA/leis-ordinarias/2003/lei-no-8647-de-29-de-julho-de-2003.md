@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-8647-de-29-de-julho-de-2003"
 baixado_em: 2026-10-13
+situacao: "Revogada pela Lei nº 15.176 de 25 de junho de 2026"
+revogada: true
 ---
 # Lei Ordinária nº 8647, de 29/07/2003
 

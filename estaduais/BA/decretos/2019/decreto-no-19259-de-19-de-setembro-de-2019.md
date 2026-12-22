@@ -9,6 +9,8 @@ publicacao: "DOE sexta-feira, 20 de Setembro de 2019"
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-19259-de-19-de-setembro-de-2019"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo Decreto 22.914 de 09 de julho de 2024"
+revogada: true
 ---
 # Decreto nº 19259, de 19/09/2019
 

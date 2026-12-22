@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-11050-de-06-de-junho-de-2008"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 149 da Lei nº 12.212 , de 04 de maio de 2011"
+revogada: true
 ---
 # Lei Ordinária nº 11050, de 06/06/2008
 

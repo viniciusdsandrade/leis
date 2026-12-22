@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "d151ff7c1d9cebbe3ac4a9bef1fd18b1921e07dd9c421a4cdf7d0fdb4c6d8e7f"
 sha256_texto: "a524ccd017e4926c078f6011a87dd8d5d4a0312af94ea9c301c0dcc775fc1e26"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 9694"
+revogada: true
 ---
 
 # Lei nº 6.526, de 13 de junho de 1991

@@ -16,6 +16,7 @@ sha256_fonte: "03cd587abf390247ceee71b8cd3ba136545b24feda84569e03a86071e598c8b1"
 sha256_texto: "bbfe7d796bec08221bf80577fd32b19b052f5e8537dacdb1dff790e7859f1bfb"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4581, de 18 de setembro de 2007

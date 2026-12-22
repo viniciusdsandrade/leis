@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "a49f9182fa71c52f63a809c46a98dc95e144d90f87a426c53316947d858ef12c"
 sha256_texto: "643785c860142c95b0013d19ad94155a1c5bb6e114c656b3363819adc3e41cc6"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 7876"
+revogada: true
 ---
 
 # Lei nº 6.210, de 03 de maio de 1990

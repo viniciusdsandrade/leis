@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-1982-de-10-de-dezembro-de-1963"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 5º da Lei nº 2.244, de 16 de novembro de 1965"
+revogada: true
 ---
 # Lei Ordinária nº 1982, de 10/12/1963
 

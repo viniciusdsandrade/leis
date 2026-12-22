@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "545eb2ee87d4f390ebd0e3cf5adbdf04f9696cf1391f04fb0d5b80e279456a1f"
 sha256_texto: "fb54796bab9bdf5e8ff764444d9420b1d26d14c6b7d48c6241452935d25627b3"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 6.239"
+revogada: true
 ---
 
 # Lei nº 6.208, de 03 de maio de 1990

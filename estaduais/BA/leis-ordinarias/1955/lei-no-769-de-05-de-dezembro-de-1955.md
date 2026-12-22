@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-769-de-05-de-dezembro-de-1955"
 baixado_em: 2026-10-13
+situacao: "Revogada pela Lei nº 963, de 03 de setembro de 1957"
+revogada: true
 ---
 # Lei Ordinária nº 769, de 05/12/1955
 

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/4F
 sha256_fonte: "161caf343cf6ebecbe4e69da9fdc11ff6549c5ed28bc37179860320982f596b7"
 sha256_texto: "9098a587854d246e4dcdfd18852fd7e8d72df3556639f7f74c4f374bf68d91c4"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3978, de 6 de abril de 2005

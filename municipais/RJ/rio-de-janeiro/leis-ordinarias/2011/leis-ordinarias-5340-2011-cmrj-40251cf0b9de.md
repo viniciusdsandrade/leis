@@ -16,6 +16,7 @@ sha256_fonte: "498b963c93e6a927899886241d3b7f3df6b0832b8938a76d385b2d7f4617c317"
 sha256_texto: "e861a79209d2b4c073ac668201400280d54593f1367420df4a71723658cdd007"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5340, de 19 de dezembro de 2011

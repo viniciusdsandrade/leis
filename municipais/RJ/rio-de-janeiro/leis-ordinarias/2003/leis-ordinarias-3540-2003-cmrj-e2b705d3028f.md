@@ -16,6 +16,7 @@ sha256_fonte: "c5bd6bb5823b16810fbc5202f6acba88afd1d4b30594511c4b21811f3473a74f"
 sha256_texto: "e31449e04c7c57a93345998365fd4fac651742d21d2229993a8850d0a6f78b50"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3540, de 16 de abril de 2003

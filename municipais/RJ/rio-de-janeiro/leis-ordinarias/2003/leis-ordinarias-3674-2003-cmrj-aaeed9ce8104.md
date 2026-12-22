@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/AA
 sha256_fonte: "2f1e2535c6d818fabcb89b84963ac2abad67d6b7bf8b9eb3319ccfd9ba535575"
 sha256_texto: "1bc39fa80b5aa5999c89514bdc95ed3bc887b4d27859d56e8a6e821702037701"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3674, de 4 de novembro de 2003

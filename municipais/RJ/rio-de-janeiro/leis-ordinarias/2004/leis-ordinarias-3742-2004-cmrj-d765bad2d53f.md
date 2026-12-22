@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/D7
 sha256_fonte: "8c979e802650283293fd8ea27c80681429a0e46e2f0340615ddffc9f57fa20c1"
 sha256_texto: "a31939b2e378be35151a7eec01ac7537a3911e464b2bb3d887ca052f982e6d24"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3742, de 4 de maio de 2004

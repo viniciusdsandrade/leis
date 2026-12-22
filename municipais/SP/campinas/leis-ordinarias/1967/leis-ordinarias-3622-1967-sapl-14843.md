@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "5377401a000c8c2cfc4704579fb7a622318ccde24304725082da659fd287f457"
 sha256_texto: "87bd411e184ef829fd0fcd2e423239ade91d607d192abe3e2aa7553afc08f2dc"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 7558"
+revogada: true
 ---
 
 # Lei nº 3.622, de 27 de outubro de 1967

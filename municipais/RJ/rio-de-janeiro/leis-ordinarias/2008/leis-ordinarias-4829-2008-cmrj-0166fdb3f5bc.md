@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/01
 sha256_fonte: "0491dbf9133bf8a19d5466a6abf4befc4254d546ae9fa71778262a90a60617cd"
 sha256_texto: "afdbdfa0cc8aa2bffdf13007c304da7154f0c9f33668c842eb25cb165360fbe2"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4829, de 14 de maio de 2008

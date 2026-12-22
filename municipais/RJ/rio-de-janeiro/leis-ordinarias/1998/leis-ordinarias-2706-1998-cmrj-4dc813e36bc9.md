@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/4D
 sha256_fonte: "6a55eefa3c2dd352f1584b8e902273d3594a852280fe7fc4b5650d9c5a4ec48a"
 sha256_texto: "58e898978abb21241fb501c63ff388678e5bd0e9d1c655d5acd98f12b49cb986"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2706, de 10 de dezembro de 1998

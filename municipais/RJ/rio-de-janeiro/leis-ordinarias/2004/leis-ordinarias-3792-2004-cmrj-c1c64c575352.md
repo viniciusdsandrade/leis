@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C1
 sha256_fonte: "eb3b9c08b86d2b657c961c70ec36a07bc0b79290d15a1cd681fcf084dc83dbfb"
 sha256_texto: "f247586ca9fe28f321eba1d1500c7a30b13d8e4131e3665dfb7989e08923ca36"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3792, de 6 de julho de 2004

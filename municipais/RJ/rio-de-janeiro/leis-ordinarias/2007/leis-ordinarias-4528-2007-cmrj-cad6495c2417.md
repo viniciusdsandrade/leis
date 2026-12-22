@@ -16,6 +16,7 @@ sha256_fonte: "265f07e1bc29317572fd9e57b5de961bc6a78a910e3fdb5a6815824d73147b58"
 sha256_texto: "31971799c01fad36944c00127a9103fa36b94936555a0b8a1a963d9cba17d252"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4528, de 21 de junho de 2007

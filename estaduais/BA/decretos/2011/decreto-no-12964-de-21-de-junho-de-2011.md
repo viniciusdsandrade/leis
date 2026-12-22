@@ -9,6 +9,8 @@ publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-12964-de-21-de-junho-de-2011"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo art. 10º do Decreto nº 23.785 de 05 de junho de 2025"
+revogada: true
 ---
 # Decreto nº 12964, de 21/06/2011
 

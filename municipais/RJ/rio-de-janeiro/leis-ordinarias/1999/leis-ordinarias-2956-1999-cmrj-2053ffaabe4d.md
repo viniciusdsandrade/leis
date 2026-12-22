@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/20
 sha256_fonte: "57bf512ed195c02317486f8671cecab5a842879942927bda1314eaf47f972091"
 sha256_texto: "463f924747e01670705ca30c50bb28a841118883bd35a8ac1e5307c995cb9eec"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2956, de 29 de dezembro de 1999

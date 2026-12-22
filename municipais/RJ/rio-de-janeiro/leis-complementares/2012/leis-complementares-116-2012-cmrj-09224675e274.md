@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/09
 sha256_fonte: "ad54c580d2ca8e04e2841fb1a92d6063eeaa406174a7fb2d64b750344ad8f7ca"
 sha256_texto: "b7613cfb60abfddbf7cce0dfe38147285ac6d82353169193c8e312dbaa869585"
 baixado_em: "2026-10-28"
-revogada: null
+revogada: true
 ---
 
 # Lei Complementar nº 116, de 25 de abril de 2012

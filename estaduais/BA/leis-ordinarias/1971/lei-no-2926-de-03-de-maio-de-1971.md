@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-2926-de-03-de-maio-de-1971"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 2º da Lei nº 3.011, de 30 de maio de 1972"
+revogada: true
 ---
 # Lei Ordinária nº 2926, de 03/05/1971
 

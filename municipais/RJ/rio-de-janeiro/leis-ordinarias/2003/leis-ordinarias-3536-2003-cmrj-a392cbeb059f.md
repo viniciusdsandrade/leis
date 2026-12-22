@@ -16,6 +16,7 @@ sha256_fonte: "090b302bc3b7c9ba628fd7213d9b78187c8b06b0f96a877d384e0dc3cbde3cc0"
 sha256_texto: "43ff2c6471777ea9163c519129e7b29b70524eeddb40e6d61a7fb691071f79db"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3536, de 14 de abril de 2003

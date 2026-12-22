@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-6411-de-19-de-junho-de-1992"
 baixado_em: 2026-10-13
+situacao: "Revogada pela Lei nº 11.170 , de 26 de agosto de 2008"
+revogada: true
 ---
 # Lei Ordinária nº 6411, de 19/06/1992
 

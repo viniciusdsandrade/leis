@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/84
 sha256_fonte: "df566b162faed25ec681b8e01dcd7336cd13129090f49da185248e709cff5c25"
 sha256_texto: "13eefb911cebb13216c4ff86f3f8e78477e19c06a8e76276bc1801e849cff483"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4285, de 3 de abril de 2006

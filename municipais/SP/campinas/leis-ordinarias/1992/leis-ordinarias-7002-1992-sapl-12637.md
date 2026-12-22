@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "1bf6bd20556d24b63c31f51e923c90acf16e04ceb02fd9d03de56a16e6810443"
 sha256_texto: "9fd1573bc36b8701923e7f8978177941dfc633941da20526599ba4f17b7ef9e5"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela lei nº 7854"
+revogada: true
 ---
 
 # Lei nº 7.002, de 21 de maio de 1992

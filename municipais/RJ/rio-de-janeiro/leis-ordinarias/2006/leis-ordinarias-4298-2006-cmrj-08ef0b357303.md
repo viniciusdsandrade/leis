@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/08
 sha256_fonte: "8712536f3c485a83d78db65656c0257d3c101e4a0a0597525652bd9bcaf7d662"
 sha256_texto: "1095d11f0b14b56e55b592c3074f8149585627f4a41d7698d89074e613b4ee29"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4298, de 11 de abril de 2006

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/89
 sha256_fonte: "9bd54240eb3eebafa22d796b3ef5e01148ed91a78a39e623b648f75f8c4b970d"
 sha256_texto: "3bac907ebe1202fe1cc0e129d0f029f679b99b306c24285df2439ff04414cd24"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5153, de 30 de abril de 2010

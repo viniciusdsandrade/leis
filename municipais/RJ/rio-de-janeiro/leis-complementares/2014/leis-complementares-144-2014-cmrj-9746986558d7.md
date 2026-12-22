@@ -16,6 +16,7 @@ sha256_fonte: "31bcdb933d17025ec80550272c0db8b89097de3333387bde9a166265892ee6f1"
 sha256_texto: "a5b752d63c43a68a2b8ab19980743539ff461a8dd21f11d7b8da1d32ed0b51fd"
 baixado_em: "2026-10-28"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Complementar nº 144, de 29 de setembro de 2014

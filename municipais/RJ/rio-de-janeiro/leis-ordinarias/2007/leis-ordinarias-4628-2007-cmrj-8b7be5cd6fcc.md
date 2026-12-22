@@ -16,6 +16,7 @@ sha256_fonte: "373c068c4f0e3a512bbe0631b6a77ba51ef05a216be6a637a96511b0c840c17d"
 sha256_texto: "da973f498182f67a99682484f59abeacce7cdd64d66f4cbc11dc5f407ccdecdd"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4628, de 25 de setembro de 2007

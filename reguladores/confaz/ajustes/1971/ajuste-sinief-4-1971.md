@@ -4,7 +4,6 @@ orgao: "Conselho Nacional de Política Fazendária (CONFAZ)"
 tipo: "Ajuste SINIEF"
 numero: "4"
 data: 1971-09-15
-revogada: null
 situacao_fonte: "Revogado, a partir de 21.12.72, pelo Conv. AE-09/72."
 versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
 publicacao: "Publicado no DOU de 04.10.71;"
@@ -12,6 +11,8 @@ data_publicacao: "1971-10-04"
 fonte: "https://www.confaz.fazenda.gov.br/legislacao/ajustes/1971/AJ_004_71"
 sha256_html_fonte: "9c6bc747b648a8b8a8713d653f5e703807fd2b5ad17777f22c4875771cbf5e33"
 baixado_em: 2026-11-23
+situacao: "Revogado, a partir de 21.12.72, pelo Conv. AE-09/72"
+revogada: true
 ---
 # Ajuste SINIEF nº 4, de 15 de setembro de 1971
 

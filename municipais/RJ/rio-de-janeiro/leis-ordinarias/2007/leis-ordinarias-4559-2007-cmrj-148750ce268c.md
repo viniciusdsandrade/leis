@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/14
 sha256_fonte: "744921863c6b210c09694025486e296376eab660751020c77237e8236a01c333"
 sha256_texto: "e5751cfd7c27e6351b19de870d287c2dbb5ded61835a6a1fc16d700c7358b95f"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4559, de 18 de julho de 2007

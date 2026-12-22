@@ -16,6 +16,7 @@ sha256_fonte: "9c7d30de2bfec99e6b8a35468d41b7192f9bd9c73a71746c56fabc579c90be04"
 sha256_texto: "d7adce9efc23db65cba964edc9c4da04697e1410b686a26592d86d852130c034"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4276, de 29 de março de 2006

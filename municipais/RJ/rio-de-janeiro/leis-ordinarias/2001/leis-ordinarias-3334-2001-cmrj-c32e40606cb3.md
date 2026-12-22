@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C3
 sha256_fonte: "34bd5f69531a30d1618962c22bb5f6ee2a6236e524be263e4732504f5f8e4528"
 sha256_texto: "8abc894ee6890c1b33c6cec14370a3322dc695ceacc9bc86697429907b4545bd"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3334, de 18 de dezembro de 2001

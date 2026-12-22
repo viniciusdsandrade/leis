@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/02
 sha256_fonte: "394de29f0474ca5ff67b179c728a54d6233d9a03ee8c57d118f38a0aeb593501"
 sha256_texto: "5dac4982dd7c6d4d1f5b0da12c678a8bbf798064d49a0c6727df1584a8604937"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4776, de 29 de janeiro de 2008

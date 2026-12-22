@@ -16,6 +16,7 @@ sha256_fonte: "e5a21e85a9260e6441d1600d1615a96d86c0b580fc0115fdd7b1ea22ebbf185f"
 sha256_texto: "b85102e37f8fc652931368ea4af77f1f00adf1ca2e2270fbf86a2b56fb9f563a"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3370, de 27 de março de 2002

@@ -16,6 +16,7 @@ sha256_fonte: "ee4da219c2f06a73ec0595108ddf78707494aa73179571c639cb5b19e49094fc"
 sha256_texto: "ce08588557b3245a4ad4da56a504f191a66a395027684f29b12ffb3e806d421e"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6796, de 29 de outubro de 2020

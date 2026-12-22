@@ -16,6 +16,7 @@ sha256_fonte: "de836adabae2e5c6de73518be3b8082f1dfa3d8184819c876ddf8297834b353d"
 sha256_texto: "179de319b014c6693aa37f241afb41bf4f04315396352a1329e563e9b595fb86"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4798, de 2 de abril de 2008

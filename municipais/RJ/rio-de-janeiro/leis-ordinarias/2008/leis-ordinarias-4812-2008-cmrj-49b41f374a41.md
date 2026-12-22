@@ -16,6 +16,7 @@ sha256_fonte: "304991c0bba24f1d99a69d23656bcc35c8785e4637bf48b63a687bf85a46226c"
 sha256_texto: "f8fbc12814ac192e2f8b8c31aaf9ba0aa4d1e8d65a8dc89979f3dda741e64ed1"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4812, de 2 de abril de 2008

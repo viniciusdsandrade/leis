@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-12906-de-24-de-setembro-de-2013"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo Art. 1º da Lei nº 13.226, de 23 de janeiro de 2015"
+revogada: true
 ---
 # Lei Ordinária nº 12906, de 24/09/2013
 

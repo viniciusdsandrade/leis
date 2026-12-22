@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/9C
 sha256_fonte: "95c626816ea6515ed835a3a3f5975bf64337d635dc8073158ea5c58e03b86d5f"
 sha256_texto: "332ddcbb01b260e9d96f3bfa07fa28b2722c4945bd24640e2bfc7d40ceb72613"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4882, de 22 de julho de 2008

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/56
 sha256_fonte: "05bf6aea61916f2e1f20ad3245c3668fbeacf185ea7cc3a0ac61ac009f9e00f3"
 sha256_texto: "b1c1996eb71690112699544bcd16b27eb5d19e30a911b4667f253095322a6ac8"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2501, de 26 de novembro de 1996

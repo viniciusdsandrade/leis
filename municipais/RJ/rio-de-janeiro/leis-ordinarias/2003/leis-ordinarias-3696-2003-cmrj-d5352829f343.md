@@ -16,6 +16,7 @@ sha256_fonte: "db7afa059408fea1174b390dac9623d1d59d94baa9354526b66f4edbf68fb141"
 sha256_texto: "7f0a71c66efea23439c8dcab42104d03633f526780fe428cadcb6ee1a26d260c"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3696, de 9 de dezembro de 2003

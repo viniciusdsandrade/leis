@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/34
 sha256_fonte: "c56a056a45e375f31a586b80c1274843e2e0c54fdec023194156fd7f6a592435"
 sha256_texto: "b19d8cb230207ca00e0e44a8a8ece8710932c9a1b67a230b22a6d96a90d94092"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3631, de 28 de dezembro de 2015

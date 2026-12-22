@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/FF
 sha256_fonte: "8d196260c8d0898f6405dc4ed30b37a1f70f3e82ed1670381d9be1f52703bec1"
 sha256_texto: "fa787337b4501e132f6cfb5a623672b4386ef745ea9868914af3d4e1b610728f"
 baixado_em: "2026-10-28"
-revogada: null
+revogada: true
 ---
 
 # Lei Complementar nº 157, de 23 de setembro de 2009

@@ -16,6 +16,7 @@ sha256_fonte: "8d510e7fe4b0bd072a7bc6ce73118c7dbb6b5339da3af8c593619c0be16d00f5"
 sha256_texto: "0914ee0694aaa5a71406b4c4eccc4574db262685ebebf16f36ff5ffb93a2fa14"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4026, de 4 de maio de 2005

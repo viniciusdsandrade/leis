@@ -16,6 +16,7 @@ sha256_fonte: "1b7a8e517bd07c9510196b5a10b221d1a371018902070303f72440591fb932bb"
 sha256_texto: "e580103448e0e481f4dfbfefca15d775c8b0b96ac6e3a9847c7958865bc5a9dc"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5430, de 5 de junho de 2012

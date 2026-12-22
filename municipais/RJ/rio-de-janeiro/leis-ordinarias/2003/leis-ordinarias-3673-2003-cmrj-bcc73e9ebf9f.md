@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/BC
 sha256_fonte: "ca2c3f1ce55126f66a8183d29724605e0335aa6e2ce741e98c46e63d07b759db"
 sha256_texto: "88acff149e3d7a7193f31dd0936adc7e52a85846d9478ebdc16b8a4410e2f3e6"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3673, de 4 de novembro de 2003

@@ -16,6 +16,7 @@ sha256_fonte: "a55c6a9d596019a37aacda8628e1bb3541a42ae7ad57302ecdd8ffbbf91f0d21"
 sha256_texto: "14fc693e2d94ba7b513279aba3dc5183bdb6de7caf5d3f338c6c52f3af5130f6"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5701, de 31 de março de 2014

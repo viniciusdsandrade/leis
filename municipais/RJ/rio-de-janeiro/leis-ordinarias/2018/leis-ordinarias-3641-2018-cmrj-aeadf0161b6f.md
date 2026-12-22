@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/AE
 sha256_fonte: "79d9e2f2c9d018b27ee3730dd4124e891eaee60130656dce310ca7163c93ffae"
 sha256_texto: "d6d7d0eea089356190de8488cb2a63ab82715df7ef8ce2c7c3cb4fed7ef5a75d"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3641, de 27 de dezembro de 2018

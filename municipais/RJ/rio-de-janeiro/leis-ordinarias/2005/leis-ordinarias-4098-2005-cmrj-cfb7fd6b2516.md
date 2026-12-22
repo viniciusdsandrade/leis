@@ -16,6 +16,7 @@ sha256_fonte: "1511915b98e74867c8847181378419a0c6b42b8c119b0d7f2c6877d475fc7286"
 sha256_texto: "79983e000f5778e35fba14e0a9e233c87725262673e3c779a4a0b227e8f5658c"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4098, de 15 de junho de 2005

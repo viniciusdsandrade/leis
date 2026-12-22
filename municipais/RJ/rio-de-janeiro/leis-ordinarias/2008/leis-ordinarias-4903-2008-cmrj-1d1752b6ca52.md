@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/1D
 sha256_fonte: "a7c5922ef14708b9d229f321c1febfd2c019ff56bf6e99c371f26b2dc26ab169"
 sha256_texto: "54f27d7891de3657b91ba5427b844ff99ae90996ecab693802387358643c50cd"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4903, de 22 de setembro de 2008

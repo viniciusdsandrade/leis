@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/00
 sha256_fonte: "cdfe7c8750bb3e421cb3b637dc00aa4a9a63a4af3ba51ed59b9ea06a371bb5df"
 sha256_texto: "4303825517b3578e188807e7c227160f3435654f82ac2f978bdf422e2b5f066e"
 baixado_em: "2026-10-28"
-revogada: null
+revogada: true
 ---
 
 # Lei Complementar nº 70, de 16 de janeiro de 2024

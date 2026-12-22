@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/B8
 sha256_fonte: "85ccc4f1d29d0e9fadbc17bfecdbdaf159d4868438157b86dfed5a23f1fc7390"
 sha256_texto: "cc76ea67ee3441d30bdc470fe601844cc4bba1a1a28ac7750f199cdc4dcbaffe"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4673, de 5 de outubro de 2007

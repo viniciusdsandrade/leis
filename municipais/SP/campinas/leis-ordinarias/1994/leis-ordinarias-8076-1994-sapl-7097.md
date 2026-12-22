@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "ed341b26cf596097c7aaa526e37a945b228dcf40d9394d723fb0c7a14493fe51"
 sha256_texto: "049ec74896983083e17295fc9ebc6c057ea5aaef358d48453fa0fafc4e16650a"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 8.923"
+revogada: true
 ---
 
 # Lei nº 8.076, de 18 de novembro de 1994

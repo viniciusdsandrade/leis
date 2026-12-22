@@ -16,6 +16,7 @@ sha256_fonte: "53ac36608c4ffedf3141576e9b405e93a91ce7d7d04433b4154d6f564e824268"
 sha256_texto: "187d4af9061cd9094788b22f6a249f7e5f9bb6c54f7613a4e0c031cbc87608d7"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 7836, de 30 de março de 2023

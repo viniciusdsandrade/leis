@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C0
 sha256_fonte: "f0c5aace57a1f14e2fb6dfe3a13aff2466af148d7df77f2f5bd59a76478a30bb"
 sha256_texto: "08023e664e137033fdcfcf2c1c5b13064093cf5cbf63845691d1baf7cc6827ec"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3804, de 16 de julho de 2004

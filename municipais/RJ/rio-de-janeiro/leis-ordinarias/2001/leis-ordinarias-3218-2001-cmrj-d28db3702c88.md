@@ -16,6 +16,7 @@ sha256_fonte: "896bec37f1c52f6a9bf2fe3220c2bd74f30e9e8dbbccbb052dd0f43a9afba24b"
 sha256_texto: "76e1471451a1bda97d6b79e40cb21f984ad0b290173d05e6e75f7ddc8c23e801"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3218, de 16 de abril de 2001

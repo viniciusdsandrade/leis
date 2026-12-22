@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/4C
 sha256_fonte: "1287dfb6fe0544a490e41ce97c3e41a41c8e6ae09e9a42bb7a4213959fd76d99"
 sha256_texto: "7cd0684c9fa7fc07f26f30d8f27dc96df590b344cf76eb222e2c1808a408774a"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4846, de 30 de maio de 2008

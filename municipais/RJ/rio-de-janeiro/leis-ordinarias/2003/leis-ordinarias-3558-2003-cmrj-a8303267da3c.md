@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/A8
 sha256_fonte: "9ace519db997dbd28f4570581162b480870a9018799c331c6aac4e0e79c8e3fc"
 sha256_texto: "886fac5915567971a9f4438aec823b8f52ea536dd6a352df6e15fcb52d9affea"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3558, de 16 de maio de 2003

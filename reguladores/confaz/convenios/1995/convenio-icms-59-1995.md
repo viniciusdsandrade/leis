@@ -5,13 +5,14 @@ tipo: "Convênio ICMS"
 numero: "59"
 data: 1995-06-28
 ementa: "Estabelece procedimentos para o transporte, no território nacional, de mercadorias ou bens contidos em encomendas aéreas internacionais."
-revogada: null
 versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
 publicacao: "Publicado no DOU de 30.06.95. Ratificação Nacional DOU de 19.07.95 pelo Ato COTEPE-ICMS 05/95. Alterado pelos Convs. ICMS 106/95, 38/96, 175/13. Vide Prots. ICMS 08/97 e 24/97. Revogado, a partir de 01.09.18, pelo Conv. ICMS 60/18."
 data_publicacao: "1995-06-30"
 fonte: "https://www.confaz.fazenda.gov.br/legislacao/convenios/1995/CV059_95"
 sha256_html_fonte: "84a31fbe9aab653ba1bb2f89435517fac1ad9e01c8dcab494384c3dcb95d300b"
 baixado_em: 2026-11-23
+situacao: "Revogado, a partir de 01.09.18, pelo Conv. ICMS 60/18"
+revogada: true
 ---
 # Convênio ICMS nº 59, de 28 de junho de 1995
 

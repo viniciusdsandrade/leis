@@ -16,6 +16,7 @@ sha256_fonte: "eae69a3cc7852586fe800b880f297b49861bcee13c85f16fe91fe3f07b80728a"
 sha256_texto: "1633a01cd01874f27928df485327460ecbe185876607a3027127d96b3daeb5c6"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3901, de 8 de março de 2005

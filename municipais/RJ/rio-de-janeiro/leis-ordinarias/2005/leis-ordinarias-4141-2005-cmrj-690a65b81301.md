@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/69
 sha256_fonte: "d92509f29e9c71c4dc8616edc4797bb3fc730acbb10f9edcfa5a480a96a4b0c1"
 sha256_texto: "94733c9123e9e91501803b283f626b095a0507a5f3686d5efb29e575a4f89709"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4141, de 19 de julho de 2005

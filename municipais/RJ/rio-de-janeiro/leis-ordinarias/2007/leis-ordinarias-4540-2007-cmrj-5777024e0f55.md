@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/57
 sha256_fonte: "1c2b6ee5e2ba66c8ae6b76d7821bbb63032c007742bce2d5a379132ffb5d8362"
 sha256_texto: "8921a97de9cb073863edbd2d01d7574e7fa7ab540f6073537f718ea407474d01"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4540, de 9 de julho de 2007

@@ -16,6 +16,7 @@ sha256_fonte: "f4b0a44e36573a7052571fc2b85071928ca3b4ea95aa9a93fe0e0beda3758279"
 sha256_texto: "7b31d1845ad7ad7c6c095e118a1da33e1440509f9e8a006b86e8071b07067081"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4996, de 24 de março de 2009

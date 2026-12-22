@@ -16,6 +16,7 @@ sha256_fonte: "16214a1a3b5917341481f4735117ede67d936a0525ff3a599d6a02e50afdce11"
 sha256_texto: "79e973981dfd7168bb39890fae396919ee3ab4e483c7d4e9127cb61ac23e176e"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5041, de 18 de junho de 2009

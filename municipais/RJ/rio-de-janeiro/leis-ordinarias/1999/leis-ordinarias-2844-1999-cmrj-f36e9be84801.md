@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/F3
 sha256_fonte: "740fd258400cdde79c99a098187005ee6bf85974137b451788a6aa7eea19d32a"
 sha256_texto: "91341b8fdb7578c0acd73d7cd4b4328519f573009f79d2a848d155bda80375d8"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2844, de 22 de julho de 1999

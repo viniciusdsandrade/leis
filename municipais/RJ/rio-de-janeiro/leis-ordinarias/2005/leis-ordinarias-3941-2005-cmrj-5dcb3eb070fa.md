@@ -16,6 +16,7 @@ sha256_fonte: "c093c38826d54668228e99af59f1ad6941e21a5233d39a45b2feecc07282c62c"
 sha256_texto: "98861209e6fb805ff3900d74b053d91a273d0063704944436be60dddabc5cef3"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3941, de 16 de março de 2005

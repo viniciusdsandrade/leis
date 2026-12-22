@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/AD
 sha256_fonte: "366167ca0f1b71df1077fdefc88420a1ed863a651fd485d1ff6b6a4411f1c297"
 sha256_texto: "de7a24347e5e1a688f422c6355610018a618a3858f6d1982c9f251cdacebce67"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3967, de 31 de março de 2005

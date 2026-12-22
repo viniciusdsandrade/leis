@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "a434bbfa2fc491c01fc50a8a56a1a88e61d3cd9758a3d9de41a1cf2f3bc3ebd3"
 sha256_texto: "0ed77146e724760903afd39b39a22522f39faf7f24c534bb3d7fdd7f9b08320b"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 8484 de 04 de outubro de 1995"
+revogada: true
 ---
 
 # Lei nº 7.294, de 24 de novembro de 1992

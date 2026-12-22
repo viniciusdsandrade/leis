@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "1dc368b7b7933644ded5df99d55510cf4bc9924741d72dd56cc583d9a6d00df8"
 sha256_texto: "72c506b574d2ebef6cfe3832ff45e7d2cfd1aef92d20f8a4cc80cabbebd62287"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 6849"
+revogada: true
 ---
 
 # Lei nº 6.277, de 27 de setembro de 1990

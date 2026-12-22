@@ -14,6 +14,8 @@ fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1987/
 sha256_fonte: "74d01d91f268f947650d94ef5031af8270c7524c54d6fe4c09df6946de8abbcf"
 sha256_texto: "f16e79040c7486c1f7f9e10347108545c55d24f4be09bbda6cb7c14530878e11"
 baixado_em: "2026-12-22"
+situacao: "Revogada pela Lei nº 3.981, de 07 de janeiro de 1991"
+revogada: true
 ---
 
 # LEI ORDINÁRIA nº 3.638, de 10 de dezembro de 1987

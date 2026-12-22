@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-6961-de-12-de-julho-de-1996"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 7º da Lei nº 10.029, de 26 de abril de 2006"
+revogada: true
 ---
 # Lei Ordinária nº 6961, de 12/07/1996
 

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/4B
 sha256_fonte: "53d9f6bb58f3255c65e35e1a71d7e155e55666feb9e792b222e31699bd4685e1"
 sha256_texto: "545252bbc48705dfc0f2bcb403838a5f8a76a1a41529996969d07511de636c2e"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3843, de 9 de novembro de 2004

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/2F
 sha256_fonte: "fa83471725bc1edeedf71e48037dd72d79141b4b0cd80f887f03c61da36de879"
 sha256_texto: "7599df06c3ef72681d71e378f5978daa1ac3b59b183d7d44476644d2139cb9df"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2653, de 5 de junho de 1998

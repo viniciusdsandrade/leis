@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/06
 sha256_fonte: "b71a9e8dfd6e587baf1a1f70f8ad966c485cd9942efac966926fa520ae647e62"
 sha256_texto: "396ee37df815c49bc4c17433ecc11de050cd684ce0f9181b36bef7e21c194cc7"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5912, de 16 de julho de 2015

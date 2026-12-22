@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-256-de-27-de-marco-de-1950"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 51 da Lei nº 2.906, de 15 de fevereiro de 1971"
+revogada: true
 ---
 # Lei Ordinária nº 256, de 27/03/1950
 

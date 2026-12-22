@@ -16,6 +16,7 @@ sha256_fonte: "af2aca1ea4224e154b99a7813445a70ebde00c10881fc89ae0bc362a604ac6ad"
 sha256_texto: "2f7f855335bd02428438bf49ec58cdac3a80b6362affcfa0611b67fb2a929789"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 7173, de 2 de dezembro de 2021

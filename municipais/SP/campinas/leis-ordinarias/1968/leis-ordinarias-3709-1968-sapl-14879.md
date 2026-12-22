@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "ff6bebabf622672e6ca3d1be866d3dbf9e6d280ab08c209c7fc5bb5b49376eea"
 sha256_texto: "8186152b00278b8d0981c77ee2085e594eb4b716a568f4654eee8c4d9af09bf9"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 4.984/80"
+revogada: true
 ---
 
 # Lei nº 3.709, de 18 de novembro de 1968

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/BB
 sha256_fonte: "e7067e2532214175ab34ee34c0c6bae881fb5677d679bf8bf15445efad6df7f4"
 sha256_texto: "7bc184c45951af95a491542e7796b6d3fae047781da1218f0f40ca271b7dee08"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4854, de 9 de junho de 2008

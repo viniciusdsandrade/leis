@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-13454-de-10-de-novembro-de-2015"
 baixado_em: 2026-10-13
+situacao: "Revogada pela Lei nº 14.082 de 07 de janeiro de 2019"
+revogada: true
 ---
 # Lei Ordinária nº 13454, de 10/11/2015
 

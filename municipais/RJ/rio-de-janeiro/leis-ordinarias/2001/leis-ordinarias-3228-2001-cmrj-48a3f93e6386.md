@@ -16,6 +16,7 @@ sha256_fonte: "d56fa6cd860f62899acda1b0d99fb92e64983e1e0e6e54890fb010df5ca33fd0"
 sha256_texto: "adcc6a71b7133dcacb0a01fb5a43114754de2614cf0cfc1fdcab82ebceae4ce8"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3228, de 26 de abril de 2001

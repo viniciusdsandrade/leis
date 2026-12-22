@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/F3
 sha256_fonte: "422e8ac14a457fb01ba89750367bebfe6ecadbd464d6edaff1b99d53aa22b0c9"
 sha256_texto: "673a00368b6d1ce2c3db5c7b5aaffbbdb85546eddd8cb1e41589ef374b61b19a"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4412, de 26 de setembro de 2006

@@ -9,6 +9,8 @@ publicacao: "DOE sexta-feira, 17 de Agosto de 2001"
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-8016-de-16-de-agosto-de-2001"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo Art. 4º do Decreto de nº 24.043 de 09 de outubro de 2025"
+revogada: true
 ---
 # Decreto nº 8016, de 16/08/2001
 

@@ -16,6 +16,7 @@ sha256_fonte: "d99bd9a3c0c85af91ccfceb66fd1426d26ae89cfc7d41a6686d7aff267262559"
 sha256_texto: "db4e46a2107ac159cc19cb54663b500cf08dcfcf6bcb0624a1ca4d23886b216d"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4148, de 10 de agosto de 2005

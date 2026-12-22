@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/B7
 sha256_fonte: "2db4452234c545183246b2ccbbc4ae921ce049c32ce517bc9feb7fb42bb577bf"
 sha256_texto: "7631c6e5e7fa3fc67b678d47cd53d00e6ba6df69e510b3e0fa9d2042c56367e4"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4548, de 12 de julho de 2007

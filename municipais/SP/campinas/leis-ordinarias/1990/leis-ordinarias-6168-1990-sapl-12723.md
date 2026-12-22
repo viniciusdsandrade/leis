@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "faffed057ecd55d5a7f2d13559aaea100b2aec46512d397d2e58184e2caa4d99"
 sha256_texto: "fbb4d7a4657e27eb7f94e604adae09d2ff2557e4d25019dc366db600e0eba5f9"
 baixado_em: "2026-10-30"
+situacao: "Revogado pela Lei 8244 de 2/1/95"
+revogada: true
 ---
 
 # Lei nº 6.168, de 08 de janeiro de 1990

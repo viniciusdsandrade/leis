@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/45
 sha256_fonte: "7086edfe3b5edbb2760b5dccc0c757be5c145bfc34d7d13161c1a648fc6fde14"
 sha256_texto: "bef0c7906103ded6ed400c7590005c4e10438c5efc657fb0174541734e682042"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2745, de 16 de março de 1999

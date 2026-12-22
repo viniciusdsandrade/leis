@@ -16,6 +16,7 @@ sha256_fonte: "51e1fece868d5841cea048752e6b21df61d4f886f91dbb1970107c266040d521"
 sha256_texto: "37c61628f45dee2aac019b8fab7d763ff9bfa5ea453adc3190a6c8942a767da5"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4238, de 17 de novembro de 2005

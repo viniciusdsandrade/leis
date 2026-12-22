@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-3464-de-17-de-maio-de-1976"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 9º da Lei nº 4.562, de 01 de novembro de 1985"
+revogada: true
 ---
 # Lei Ordinária nº 3464, de 17/05/1976
 

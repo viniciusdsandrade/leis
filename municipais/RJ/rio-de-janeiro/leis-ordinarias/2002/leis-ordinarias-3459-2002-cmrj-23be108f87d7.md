@@ -16,6 +16,7 @@ sha256_fonte: "1b9663c8c4421899c84654e107ebfc5f7c9500c146433c4b375ea63e7ded9ecc"
 sha256_texto: "de202be401fe590fb9520f264717b6b41bde6deb0022aa0af128b07c2b6dadb6"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3459, de 9 de dezembro de 2002

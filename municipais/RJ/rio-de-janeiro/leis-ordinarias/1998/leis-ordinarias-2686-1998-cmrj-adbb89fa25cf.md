@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/AD
 sha256_fonte: "a68f185abe73d54bf5d05911a2af3983be6ca523fde2a58aad350e9bfddbc89f"
 sha256_texto: "a08cb5442569b62f16d55b1ea65da77aeeac0c244c0aeacaba33277c1d05f25d"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2686, de 26 de novembro de 1998

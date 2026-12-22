@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/DE
 sha256_fonte: "488458a9e9d5618e7133b870c54fa4c664e8992a2eeb00c376b65b7e48363e0e"
 sha256_texto: "756b11c2e02f72681725f8a9059194d2616eaf186a6b76b355d5f0444fd47ba4"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4471, de 16 de janeiro de 2007

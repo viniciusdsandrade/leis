@@ -16,6 +16,7 @@ sha256_fonte: "acac0b8be6c72dc0e306ca42c58059411dbf26c0bd6bd173aca39cec6f25582a"
 sha256_texto: "e76b645cb3711f4e73b36e667c30007d49acbe8f27584dfb3aad17b71c7b5c77"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3786, de 28 de junho de 2004

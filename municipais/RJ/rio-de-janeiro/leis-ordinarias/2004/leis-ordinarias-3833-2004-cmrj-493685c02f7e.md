@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/49
 sha256_fonte: "4a78ab5e8b2575433c36c10ca971fae9b3f05e721ae8e2f95269e6d001061cf0"
 sha256_texto: "c63b727d46922b72d679e8ec14cc12bfdd5079b8dbd15a87b604a886539ff795"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3833, de 9 de setembro de 2004

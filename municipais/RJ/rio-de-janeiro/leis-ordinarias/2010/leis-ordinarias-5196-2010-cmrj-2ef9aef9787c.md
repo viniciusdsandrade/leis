@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/2E
 sha256_fonte: "537c4db698e342c6e2881cf97b4661f94d71d1c5db14b2f728af8e0f27e6dc98"
 sha256_texto: "ac18903ae5f7403228823aa65ed35721c1b66fec150fe184a25c7b0e7d72fafa"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5196, de 30 de junho de 2010

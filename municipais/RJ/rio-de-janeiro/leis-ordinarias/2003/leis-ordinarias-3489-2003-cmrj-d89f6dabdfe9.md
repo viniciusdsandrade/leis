@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/D8
 sha256_fonte: "dc7d2f09e2226bf4ae483a0c5adfb5cf83ccc362f5b231eb70d9be153ac9733a"
 sha256_texto: "7857ef45290e396f752013d777abc8965648378cd858f0d20e8201f9ebb3a55d"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3489, de 14 de janeiro de 2003

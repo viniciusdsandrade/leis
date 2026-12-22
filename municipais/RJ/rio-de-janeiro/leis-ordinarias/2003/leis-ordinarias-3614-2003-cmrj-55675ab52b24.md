@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/55
 sha256_fonte: "2b4f4f057177f53f39ba39c087523d2e3a74a419fa2916af827080a42ac96fc8"
 sha256_texto: "3e6dcf8bd69a95bc5b6776d74fad2723b39c4642662eaebbea94452832464300"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3614, de 22 de agosto de 2003

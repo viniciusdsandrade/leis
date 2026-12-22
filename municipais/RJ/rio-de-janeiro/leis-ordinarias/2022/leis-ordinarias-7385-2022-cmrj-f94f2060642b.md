@@ -16,6 +16,7 @@ sha256_fonte: "9ceee94235bdcd9d778ac3bdd17a07cf004cdfb1f383953d7c1fe871723d6f7b"
 sha256_texto: "8fe4cae0f5b30381626de236b6b4ed7d2dcd858bbef1ff2cd34eec5316823228"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 7385, de 26 de maio de 2022

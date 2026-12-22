@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/26
 sha256_fonte: "dc0a79ef1c1289fb2d111ad827c94729b65dae3bf2297cf05c5ba1a8710596b9"
 sha256_texto: "384e90e6ffe900e0238118df4fe42f7d6f87fdaaaf4c0fe3d1abd7bc854ef33e"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2870, de 23 de setembro de 1999

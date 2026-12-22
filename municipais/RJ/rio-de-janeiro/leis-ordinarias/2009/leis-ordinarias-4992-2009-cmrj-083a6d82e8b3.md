@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/08
 sha256_fonte: "532e2bb0eb90902613da7c65f0061cd35b3bc781d26aff0c4911fc8eb84ac912"
 sha256_texto: "ea920fa1b062b9f3b97ed5e61232aa67097deafc8389db498cb6317335566ded"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4992, de 22 de janeiro de 2009

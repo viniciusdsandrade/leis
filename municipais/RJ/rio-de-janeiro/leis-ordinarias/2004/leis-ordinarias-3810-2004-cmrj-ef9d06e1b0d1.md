@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/EF
 sha256_fonte: "a26d8fbfd4a11cef06d2c98074d37f60d51e048d110109b9db6a1cd01b67b672"
 sha256_texto: "d42b1598977d4eacb3af1544f138905713ff4f039c6a2d53dfecfdda58645c6c"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3810, de 27 de julho de 2004

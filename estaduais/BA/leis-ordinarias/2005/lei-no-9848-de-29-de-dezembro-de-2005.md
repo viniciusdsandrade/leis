@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-9848-de-29-de-dezembro-de-2005"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 76 da Lei nº 13.201, de 09 de dezembro de 2014"
+revogada: true
 ---
 # Lei Ordinária nº 9848, de 29/12/2005
 

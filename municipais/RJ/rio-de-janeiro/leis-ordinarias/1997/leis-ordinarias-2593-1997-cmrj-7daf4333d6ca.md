@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/7D
 sha256_fonte: "7e43be9522d0b5028ec47a48a8910743b8f0e9e80d72fe6c89b7779315a5cc4a"
 sha256_texto: "78002acf57e3e8d7c0690cbb39294b4692df3724c0e5b33408bc046e54cd591c"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2593, de 3 de dezembro de 1997

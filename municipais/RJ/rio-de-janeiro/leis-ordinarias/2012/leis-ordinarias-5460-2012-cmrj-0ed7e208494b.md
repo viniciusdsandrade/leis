@@ -16,6 +16,7 @@ sha256_fonte: "d7a0cdb163d7122fbba1b4bfe447313a01a9419abe31d2d93090301401d8689e"
 sha256_texto: "d05779bb222aaa223090ce18f985ce5da64652d96bcdd3a94ef753bb50b62c54"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5460, de 20 de junho de 2012

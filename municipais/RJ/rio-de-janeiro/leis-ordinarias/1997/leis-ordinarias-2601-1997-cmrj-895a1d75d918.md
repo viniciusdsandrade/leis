@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/89
 sha256_fonte: "c4acf0311e416dde418932df743523dcba9b9390bff4403ad1c2d50e58ac7b7d"
 sha256_texto: "e17836b9515b9941be98876f099ff1d41a6c052926a25084a28079dcedaf0d65"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2601, de 8 de dezembro de 1997

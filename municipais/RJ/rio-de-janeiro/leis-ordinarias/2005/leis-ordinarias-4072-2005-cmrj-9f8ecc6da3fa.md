@@ -16,6 +16,7 @@ sha256_fonte: "240148726c64fb5e90050058058f266eb70381cad4c157ecfc54bf37d2c1770c"
 sha256_texto: "743d9146a38afce2dfb0e40e1d29233668bb62fe20f817cdb55408ed3426c975"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4072, de 24 de maio de 2005

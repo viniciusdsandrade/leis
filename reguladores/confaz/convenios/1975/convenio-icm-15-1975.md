@@ -5,7 +5,6 @@ tipo: "Convênio ICM"
 numero: "15"
 data: 1975-07-15
 ementa: "Estabelece estímulo fiscal nas exportações para o estrangeiro dos produtos classificados no Código da NBM 02.01.04.00."
-revogada: null
 situacao_fonte: "Revogado a partir de 01.03.76 pelo Conv. ICM 52/75."
 versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
 publicacao: "Publicado no DOU de 23.07.75."
@@ -13,6 +12,8 @@ data_publicacao: "1975-07-23"
 fonte: "https://www.confaz.fazenda.gov.br/legislacao/convenios/1975/CV015_75"
 sha256_html_fonte: "b80be3731273b41e507dc55b850ddf31fb7c18c388531a5ca1e9cc8338f8629f"
 baixado_em: 2026-11-23
+situacao: "Revogado a partir de 01.03.76 pelo Conv. ICM"
+revogada: true
 ---
 # Convênio ICM nº 15, de 15 de julho de 1975
 

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/4E
 sha256_fonte: "898575d9c604ac90f3e0c965fa96d8e243f0ba4918916fd1b3baed58940789a1"
 sha256_texto: "1b4dc4a0286a56aa09e9230b06a74ffad5ffe777be84765409426a33ec770dba"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3694, de 4 de dezembro de 2003

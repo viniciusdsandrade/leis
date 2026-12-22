@@ -16,6 +16,7 @@ sha256_fonte: "429d89f00e0893f94e97543296f7536fdbe3adc2476a3edddbc66a400c45ab62"
 sha256_texto: "d6a6d228aab0bc068a128a81b07ecbd19a8227cffd5a2a485abbdee0b4e2cd5a"
 baixado_em: "2026-10-28"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Complementar nº 25, de 23 de março de 1994

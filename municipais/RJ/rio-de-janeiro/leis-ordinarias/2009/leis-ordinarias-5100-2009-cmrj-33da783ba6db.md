@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/33
 sha256_fonte: "7bb2c3afdb407676350d752db86842a39e59f8ce4c3f21e35a6b63b5edbbd46e"
 sha256_texto: "07d77c540fa9764896298e5f35d26a66eb55857f370a44fcba18ce999248f37f"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5100, de 15 de outubro de 2009

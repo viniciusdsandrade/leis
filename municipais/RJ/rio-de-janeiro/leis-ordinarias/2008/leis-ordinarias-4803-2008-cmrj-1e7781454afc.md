@@ -16,6 +16,7 @@ sha256_fonte: "0ce1e87dc1458a2924e610397e6e9b7e5e5cca0fecf6d19b5744244db9b27f8a"
 sha256_texto: "e6f1ca7613cc9e186153510293663485ae9e2c50d71c09af274825483f67d1e9"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4803, de 2 de abril de 2008

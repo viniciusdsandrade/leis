@@ -16,6 +16,7 @@ sha256_fonte: "8430a2db43c64ebb1b1419a8d7880d132071f2bbe0ae86831134c582fa4e9eb0"
 sha256_texto: "bb9587b334379658806aa22fa5561c06662e0d3341792bbf8e515438220de161"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3994, de 14 de abril de 2005

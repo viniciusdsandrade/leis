@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/8B
 sha256_fonte: "3c6eccea782aa4cb8f4b5245467b6f4d6c6657d7acfaa629511694012902aaa8"
 sha256_texto: "bbeea796b1cbda2b7dce3eb58950e22bf1dbf72d5e1e508f10effce43f2ad943"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2775, de 19 de abril de 1999

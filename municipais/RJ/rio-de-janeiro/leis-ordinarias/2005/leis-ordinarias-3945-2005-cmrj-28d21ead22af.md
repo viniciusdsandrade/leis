@@ -16,6 +16,7 @@ sha256_fonte: "b35d7965c6b137bc4531f3d645418ac0d28f25d696d6fe9dadcbac3d9f9c398a"
 sha256_texto: "a11ead53f89f05ab4043e21c2875c06624ed95e31a5c3169fe48c91b47708135"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3945, de 16 de março de 2005

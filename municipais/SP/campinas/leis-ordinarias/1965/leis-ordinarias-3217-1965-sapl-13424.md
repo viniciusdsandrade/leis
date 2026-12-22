@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "d429130d2d1e9e531efdc20314056dcdf17b803b9a07ec0e74aa2969ff83c913"
 sha256_texto: "cad95ae4193a10abedbdc6c872fd4e928a423e509c58703ad037d490e6221c5f"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 3014/67"
+revogada: true
 ---
 
 # Lei nº 3.217, de 24 de fevereiro de 1965

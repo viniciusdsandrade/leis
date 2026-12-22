@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C5
 sha256_fonte: "422acd556736e18e4f3161e746448333e1bbb16373481ed36e5da60b6c6ecd8f"
 sha256_texto: "71ce27287e9b55dea005efe62e2edf8b9106a0aa42806e960de64a9cf5a35eb9"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4851, de 30 de maio de 2008

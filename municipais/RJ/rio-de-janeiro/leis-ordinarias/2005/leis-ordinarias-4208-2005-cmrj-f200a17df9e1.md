@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/F2
 sha256_fonte: "a3e3bb8b257c49f8ac52f53bcb4013cd77df49c22e4c0b6656f64be85d9fe003"
 sha256_texto: "176ed0aca553fb2f16ce76e8c941529bb150123d3d3443a1658b018d0f30b8a9"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4208, de 17 de outubro de 2005

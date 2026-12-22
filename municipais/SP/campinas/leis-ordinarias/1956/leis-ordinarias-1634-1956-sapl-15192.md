@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "ed67260fc3b08feba5dd6c7ef8536bee559ceb6fbc6cf4c84530b493a2e26c2f"
 sha256_texto: "6ecbac33af8f32274809367ac5c3bffa0b4be1d901dd8332a80236041a19aa50"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 3.870/70"
+revogada: true
 ---
 
 # Lei nº 1.634, de 31 de outubro de 1956

@@ -16,6 +16,7 @@ sha256_fonte: "507ccfb65e2a91042659f9b1cd52871a9a5e195e8f8def8aead873d731110534"
 sha256_texto: "023e7f5cd03985fa975b6ff4285ee858f339b19de762f44e8abb1866b16726be"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4726, de 12 de dezembro de 2007

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/B4
 sha256_fonte: "e30119e816b62406b8733130a9535e7f9d147e93ffe9348997a9851d80a9cfb7"
 sha256_texto: "1142afe3aa78aa0349c43328c5e43234004bfc18d0d8b0ee39fd4ea9044f4ff9"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4275, de 29 de março de 2006

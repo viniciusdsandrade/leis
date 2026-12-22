@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "9f49fa7dddee98fef0a25f4292d6971086887dff30e6c25110dcfe1d14655318"
 sha256_texto: "9a2d56e3c46e96a8e09691054574c0f931c28384cda0c535991224c419185108"
 baixado_em: "2026-10-30"
+situacao: "Revogado pela Lei nº 3757/69"
+revogada: true
 ---
 
 # Lei nº 3.357, de 15 de outubro de 1965

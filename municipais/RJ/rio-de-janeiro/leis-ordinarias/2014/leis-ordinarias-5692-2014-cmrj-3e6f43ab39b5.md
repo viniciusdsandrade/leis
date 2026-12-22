@@ -16,6 +16,7 @@ sha256_fonte: "26582be7ecb4abab44726f952d2e597a55486ca1be93f9658ed62ec2ece213bd"
 sha256_texto: "1ae3e6056490a1ac45669d8679b267edebcb4efa818fb86f00bd519182d150d2"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5692, de 24 de março de 2014

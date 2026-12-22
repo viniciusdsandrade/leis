@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/50
 sha256_fonte: "09b61b4457b38e5ddbcee0d8b644a01791a4e9a8ff6b3b18ff27435c58b01b9c"
 sha256_texto: "7fb20947ed458ad1924ddd9ad8edae55505c30ac313f436c1e7fe7ab30e0ec1f"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 8483, de 15 de julho de 2024

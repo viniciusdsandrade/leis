@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/1B
 sha256_fonte: "ae8b79b94a13334b4b6275a0f61347ac9b5de50c860206b6579477c46fccaed2"
 sha256_texto: "328951cabfa8b795593f6484eb8141ab1c4238d2f7ac37e3654309227fd380c9"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 7094, de 28 de outubro de 2021

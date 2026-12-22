@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-3497-de-08-de-julho-de-1976"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 4º da Lei nº 8.643, de 21 de julho de 2003"
+revogada: true
 ---
 # Lei Ordinária nº 3497, de 08/07/1976
 

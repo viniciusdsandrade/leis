@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/8F
 sha256_fonte: "7ce6689200ab31ebae9f11b1efea614723c08868edcbab76d0a4267a5c2a0718"
 sha256_texto: "3255e6593ed5d49bc88d6acfbda915f7d5b058490cbd25c0e5c921eb00918c8e"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4128, de 12 de julho de 2005

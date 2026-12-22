@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "ca8d8ff877c86b72a7e8ae5ecc949bff720668c055263d8578507ca0c30b9013"
 sha256_texto: "3ca79bc8121c281a75927eddca1b329ed128a093d309675c8ea6ebddd6f000ef"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 4954/80"
+revogada: true
 ---
 
 # Lei nº 3.612, de 06 de outubro de 1967

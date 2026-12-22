@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/DC
 sha256_fonte: "a37b4b5d42972421822335761f2f72c803ae708cf28a5ad5f3d2e218b9ebb796"
 sha256_texto: "1253ea274c786091507cf025ba780e20a36beecee225cba607ef21152b33deed"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4906, de 22 de setembro de 2008

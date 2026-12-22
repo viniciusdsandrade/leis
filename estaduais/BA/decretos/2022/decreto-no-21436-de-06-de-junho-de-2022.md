@@ -9,7 +9,8 @@ publicacao: "DOE terça-feira, 7 de Junho de 2022"
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-21436-de-06-de-junho-de-2022"
 baixado_em: 2026-10-16
-revogada: null
+situacao: "Revogado pelo Decreto 21.823 de 28 de dezembro de 2022"
+revogada: true
 ---
 # Decreto nº 21436, de 06/06/2022
 

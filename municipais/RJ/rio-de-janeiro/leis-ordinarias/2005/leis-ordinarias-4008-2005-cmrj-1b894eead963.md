@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/1B
 sha256_fonte: "473c187be44a28ce454b823a8c73f935b00217890bac34e1c19e71586baf319a"
 sha256_texto: "56758a43afea019f45471c8cc1fb8a2a3ab51311911408445fae9e5af663e8bf"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4008, de 18 de abril de 2005

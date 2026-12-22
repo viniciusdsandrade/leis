@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/27
 sha256_fonte: "cd19628f6a9f31100f6b267fbeaee6a8203d62792ef2c1f972040912df214869"
 sha256_texto: "a496ea4c61461ca27ed0aa1cf96cfece660bf7b552566f64f5b651f40c55c730"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3829, de 9 de setembro de 2004

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/73
 sha256_fonte: "33649c1d1a9fe99300358af8f2866cd180c718bd9ede2c630fa1ed51a3d8c220"
 sha256_texto: "2526db4c398088f05a69e6692b7e6f20bd28c3b117aea754857d94fcb2e50656"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4210, de 18 de outubro de 2005

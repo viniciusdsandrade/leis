@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/13
 sha256_fonte: "8287cf0d6e363c21cf6a4173e658dc59ac56848828762944fdca8ba5a966e574"
 sha256_texto: "eb7627a484c7cce6209c15e1e0b18dbae42f5faaff2ec72ba003ef37988bdb73"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2596, de 3 de dezembro de 1997

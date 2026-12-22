@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C9
 sha256_fonte: "5bca4c30022784dc4f2bd4731c8453b9e629016b337b41bf93afc366db5825f1"
 sha256_texto: "bbd78c679e5f511934f711b129f65b8c59def22db83529a1ac7f0d32f7791868"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3830, de 9 de setembro de 2004

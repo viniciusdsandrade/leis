@@ -6,10 +6,11 @@ numero: "14"
 data: 2024-10-03
 ementa: ""
 publicacao: "DOE sexta-feira, 4 de Outubro de 2024"
-revogada: null
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/portaria-casa-civil-no-14-de-03-de-outubro-de-2024"
 baixado_em: 2026-11-14
+situacao: "Revogada pela Portaria 09 de 22 de agosto de 2025"
+revogada: true
 ---
 # Portaria nº 14, de 03/10/2024
 

@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-2557-de-01-de-julho-de-1968"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 7º da Lei nº 2.587, de 10 de outubro de 1968"
+revogada: true
 ---
 # Lei Ordinária nº 2557, de 01/07/1968
 

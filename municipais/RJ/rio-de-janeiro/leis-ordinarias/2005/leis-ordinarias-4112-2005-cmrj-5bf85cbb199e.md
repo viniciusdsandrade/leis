@@ -16,6 +16,7 @@ sha256_fonte: "7d360a28a7e0c004e2d6c63d2bea2f0d257dd0fb554cb789ec0a3dc10ae413ee"
 sha256_texto: "89eca35407715e36ceedbd887272f75c3b77c79c1e5eb52015321c6aa0ed4189"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4112, de 22 de junho de 2005

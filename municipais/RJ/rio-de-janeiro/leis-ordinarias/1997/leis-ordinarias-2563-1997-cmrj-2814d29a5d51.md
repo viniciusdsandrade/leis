@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/28
 sha256_fonte: "f7d557ccb4456e9ace38710542ea63235ad1b496e3bac02e08fdd11f1ec8d25c"
 sha256_texto: "14f74494539dea0658e777c8e3768a7955b3a14ab29368b327b0c4a2424ecf9c"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2563, de 16 de setembro de 1997

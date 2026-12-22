@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/8A
 sha256_fonte: "6f5212f824f5a67cb8b12b185c82983bf8ec2dd09cebb6f091e3a9afe4edb46c"
 sha256_texto: "45db0a368838fba745c0ab27a501633b9e2093c1cf80b1e4c06af3f5fa51147d"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5000, de 14 de abril de 2009

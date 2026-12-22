@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-1046-de-09-de-setembro-de-1958"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 51 da Lei nº 2.906, de 15 de fevereiro de 1971"
+revogada: true
 ---
 # Lei Ordinária nº 1046, de 09/09/1958
 

@@ -16,6 +16,7 @@ sha256_fonte: "4434e0d1f657b71fe0962eb99733f927ec1385306612fcb9dbae0c02335a3c98"
 sha256_texto: "bc7242570214dce38165325c3204984a778b4d5c957cb1aa6abb2c5e52712374"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4652, de 26 de setembro de 2007

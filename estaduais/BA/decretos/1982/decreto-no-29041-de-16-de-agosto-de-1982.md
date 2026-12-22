@@ -9,6 +9,8 @@ publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-29041-de-16-de-agosto-de-1982"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo Decreto nº 1.332 de 07 de julho de 1992"
+revogada: true
 ---
 # Decreto nº 29041, de 16/08/1982
 

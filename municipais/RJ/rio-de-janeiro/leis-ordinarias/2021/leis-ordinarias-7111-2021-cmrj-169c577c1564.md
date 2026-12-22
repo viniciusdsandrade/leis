@@ -16,6 +16,7 @@ sha256_fonte: "3690ba8ac893936dfe154a87153f36a94f6a462e7c09a11de1c24e86f9df0c73"
 sha256_texto: "36a02e4b2ec33ccf49debada47b7b99479db286b260b3299446c9a8c4589d31f"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 7111, de 5 de novembro de 2021

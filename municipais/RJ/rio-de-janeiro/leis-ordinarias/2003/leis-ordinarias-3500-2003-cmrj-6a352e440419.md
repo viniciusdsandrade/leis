@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/6A
 sha256_fonte: "8d196e6f6c4993a972f742db7d147feaaf8c331355374f00a31f8e48688235ed"
 sha256_texto: "4ed52ec9c256cb45cd0888bae8815cabc952007cba2e21f141b76c25a369a885"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3500, de 16 de janeiro de 2003

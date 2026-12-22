@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/16
 sha256_fonte: "7f718fb32a64cb702a65d9f2837d6fecde3e7f55fdd011f4a42ad093924a635b"
 sha256_texto: "b6b30a35d07492d3b39180384f69f41fa82e297e684ccc32e7b85b3d337c41eb"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4362, de 24 de maio de 2006

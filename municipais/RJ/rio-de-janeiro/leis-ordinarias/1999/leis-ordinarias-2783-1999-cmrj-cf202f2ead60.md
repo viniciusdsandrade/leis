@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/CF
 sha256_fonte: "d1f26701e8e63343f7c0a8220545df5bc97d9abb972b1f5868270d2cf58a3994"
 sha256_texto: "629d7baf10aae8120a5e7e466fb99b076958e7ce192d0882164bbfa3c6f989eb"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2783, de 20 de abril de 1999

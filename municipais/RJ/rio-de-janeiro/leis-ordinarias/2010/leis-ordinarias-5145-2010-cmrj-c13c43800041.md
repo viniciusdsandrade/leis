@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C1
 sha256_fonte: "42307c88b4c1fe27b5df0e077ab5b84732d7a989c188e533cdafd4a71494c959"
 sha256_texto: "9da6fa21713fc73ca02d8c02b4797e027b55c444127c1f2d81bf91076c2021a1"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5145, de 7 de janeiro de 2010

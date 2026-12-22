@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/EE
 sha256_fonte: "dc32db4dc99c3b1246fe3f0301028e9bc79bfef63852f5bd726a6963713429a7"
 sha256_texto: "924d51754d8793f7b0d12184fabc2cdf93ae374210463d5833d8fdc1a08f34d9"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4904, de 22 de setembro de 2008

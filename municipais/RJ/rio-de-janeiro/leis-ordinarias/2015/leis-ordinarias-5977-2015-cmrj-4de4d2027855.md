@@ -16,6 +16,7 @@ sha256_fonte: "ff9d5218fb7f4595a24c5b3b50de62c05e1df5c651c35a2e67d0321829f17dc7"
 sha256_texto: "0b75659baebb420f1372a90f5e0f03065ebfaae82aa72d994fa2ad0cc23ddf1f"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5977, de 23 de setembro de 2015

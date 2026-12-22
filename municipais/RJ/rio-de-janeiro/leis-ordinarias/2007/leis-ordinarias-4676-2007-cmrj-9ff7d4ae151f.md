@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/9F
 sha256_fonte: "5d646100a230245a3afb202e87f6cd276ae34d6aef4ce5a35c692ba0d9e7fe85"
 sha256_texto: "5eda61f6425782caed7dc49e1415881e20b3577ca4cc34cc9505efffd7c23a17"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4676, de 9 de outubro de 2007

@@ -10,6 +10,8 @@ publicacao: ""
 fonte: "https://sapl.al.al.leg.br/norma/148"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2000/148/148_texto_integral.doc"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 31 da Lei nº 6.423, de 17/12/2003"
+revogada: true
 ---
 # LEI ORDINARIA nº 6.173, de 31 de julho de 2000
 

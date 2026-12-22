@@ -5,7 +5,6 @@ tipo: "Ajuste SINIEF"
 numero: "11"
 data: 2014-08-15
 ementa: "Dispõe sobre a concessão de regime especial na remessa interna e interestadual de implantes e próteses médico-hospitalares para hospitais ou clínicas."
-revogada: null
 situacao_fonte: "Revogado, a partir de 01.08.24, pelo Ajuste SINIEF 2/24."
 versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
 publicacao: "Publicado no DOU de 19.08.14, pelo Despacho 148/14."
@@ -13,6 +12,8 @@ data_publicacao: "2014-08-19"
 fonte: "https://www.confaz.fazenda.gov.br/legislacao/ajustes/2014/AJ_011_14"
 sha256_html_fonte: "358bc6c3ac203928f38be83a35c24f61c5ee26bc0291b5e5aa087e07569d0687"
 baixado_em: 2026-11-23
+situacao: "Revogado, a partir de 01.08.24, pelo Ajuste SINIEF 2/24"
+revogada: true
 ---
 # Ajuste SINIEF nº 11, de 15 de agosto de 2014
 

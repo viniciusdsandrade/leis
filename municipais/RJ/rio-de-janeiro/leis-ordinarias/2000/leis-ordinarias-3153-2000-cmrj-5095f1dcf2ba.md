@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/50
 sha256_fonte: "0ba5b98e745d3bfc01dc9ca2686d9a85b52ef886094f4aef857923190e8d7ca1"
 sha256_texto: "0d8858218ade63d840c7e8bae401ecefc77a478b76966d897e7e855545cdf622"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3153, de 12 de dezembro de 2000

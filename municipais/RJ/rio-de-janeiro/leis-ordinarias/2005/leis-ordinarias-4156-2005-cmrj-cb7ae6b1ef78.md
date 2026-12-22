@@ -16,6 +16,7 @@ sha256_fonte: "b8d90f019d7e83dfb32ceac0220764b2fd28be7b59be9a7f9400892f9c4e8390"
 sha256_texto: "aff45b68717cb78353c82e84a031ac24b95822657716d4e7c5e47234ef38fd21"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4156, de 25 de agosto de 2005

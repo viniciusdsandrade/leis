@@ -6,10 +6,11 @@ numero: "08"
 data: 2019-03-20
 ementa: ""
 publicacao: "DOE quinta-feira, 21 de Março de 2019"
-revogada: null
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/portaria-casa-civil-no-08-de-20-de-marco-de-2019"
 baixado_em: 2026-11-14
+situacao: "Revogada pela portaria nº 17 de 08 de novembro de 2024"
+revogada: true
 ---
 # Portaria nº 08, de 20/03/2019
 

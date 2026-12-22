@@ -5,7 +5,6 @@ tipo: "Convênio ICM"
 numero: "17"
 data: 1975-11-05
 ementa: "Isenta as saídas de aeronaves, acessórios e outros produtos aeronáuticos que especifica, quando de produção nacional."
-revogada: null
 situacao_fonte: "Revogado a partir de 01.01.76 pelo Conv. ICM 10/76."
 versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
 publicacao: "Publicado no DOU de 13.11.75."
@@ -13,6 +12,8 @@ data_publicacao: "1975-11-13"
 fonte: "https://www.confaz.fazenda.gov.br/legislacao/convenios/1975/CV017_75"
 sha256_html_fonte: "5ef40d6c0a3903419f0d82ca0f5cd5848684b593fd4ba8b84deacef1c2172648"
 baixado_em: 2026-11-23
+situacao: "Revogado a partir de 01.01.76 pelo Conv. ICM"
+revogada: true
 ---
 # Convênio ICM nº 17, de 5 de novembro de 1975
 

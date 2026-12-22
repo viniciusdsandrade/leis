@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/F8
 sha256_fonte: "99cd1e11591e1c4b40ee963499152eb2c13d5d1afb0b2976c07c2c5c400c343c"
 sha256_texto: "3391d76c87fd57502965e303cad0922db2dd1768ae47912d27e3fff97b2d2127"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 6585, de 29 de maio de 2019

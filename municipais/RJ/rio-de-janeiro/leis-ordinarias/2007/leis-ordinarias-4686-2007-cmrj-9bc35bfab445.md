@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/9B
 sha256_fonte: "a05a7fc76e1665a1041a8845409068d48d59f0ad2d81205c168182b852a4c1ab"
 sha256_texto: "a8b3dba854ccb9e708a7c36c310d92f992f2a1344b16c473440e43173c4ed47c"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4686, de 24 de outubro de 2007

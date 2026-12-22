@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/D0
 sha256_fonte: "36199c9d3a034ae8cc5ffaf0713195e38ba88ffd7f94361ca310c15dfbbaa566"
 sha256_texto: "932ddfb8a4c86052948e0de1d586370f1ae7a098048c1432a287cbd5b60c068b"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4530, de 26 de junho de 2007

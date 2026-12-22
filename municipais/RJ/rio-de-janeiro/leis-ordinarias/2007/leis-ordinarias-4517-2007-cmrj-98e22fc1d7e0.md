@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/98
 sha256_fonte: "dc3baf92bf136970b999600b09fdbfd1e53adf19b05abe53c22870c889fba1a7"
 sha256_texto: "5b62d24db49ff06b8a2af55ad10c74417153394c5669cd7b36fcde39f30d2692"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4517, de 29 de maio de 2007

@@ -16,6 +16,7 @@ sha256_fonte: "2bb381c7991070b27d1edbb348f1935ad0ae04e581a996ee33c0bc75bdd8cbc3"
 sha256_texto: "a99f9e2458c608f267efc54e1adb120891b8c995427902a03dbf2e720f6132eb"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 7271, de 22 de março de 2022

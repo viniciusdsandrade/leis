@@ -16,6 +16,7 @@ sha256_fonte: "c422840963c64414bbcce840d7bc098dcff7b044cb9383708816319ef443cdb2"
 sha256_texto: "a60859255c12fc1f3826fbf761595256ee15eea0c40a8f17a2e0d0b9969f4870"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6766, de 24 de agosto de 2020

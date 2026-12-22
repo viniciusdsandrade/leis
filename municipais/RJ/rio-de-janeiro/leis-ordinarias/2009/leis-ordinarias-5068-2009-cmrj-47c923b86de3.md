@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/47
 sha256_fonte: "6f0469a28d3ad7dc81e4d4d3842213b27028871b60acc8988ab99027f1119f48"
 sha256_texto: "8d4a8bd70275e1ba2afecdbd0ea91f0e09a3055e0b80d72f604989a91a91c4ce"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5068, de 21 de agosto de 2009

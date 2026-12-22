@@ -16,6 +16,7 @@ sha256_fonte: "71ef1a5d30a117d1592a5f3db25ba754dd524e1762c212402fd39cac14103167"
 sha256_texto: "f51e6ddb92ac6aed86d8d87909f044bf5f703d11d04a851d44ec6ec6b9b3652d"
 baixado_em: "2026-10-28"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Complementar nº 162, de 7 de janeiro de 2016

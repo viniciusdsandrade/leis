@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "a958e1a958d3f162fced36c68b3236c797f91611b2ae4c4ae20a4e769b27eb33"
 sha256_texto: "937a72c0fff72d19c0bbebbc949e7905943b98dbae4975b074ced249a94b2c9c"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 4467/75"
+revogada: true
 ---
 
 # Lei nº 3.635, de 18 de dezembro de 1967

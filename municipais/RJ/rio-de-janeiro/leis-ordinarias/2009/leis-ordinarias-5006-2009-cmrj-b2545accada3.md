@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/B2
 sha256_fonte: "e1434171cc2b0372b83c8d0cf5d61ab86d0c882b72a61501295b62a522b0bafa"
 sha256_texto: "d078de81c6088f5ca50bfcc150694e78fb16931b6e182886185ebf36c276f753"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5006, de 22 de abril de 2009

@@ -14,6 +14,8 @@ fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1980/
 sha256_fonte: "4222ae4ae042c444e06d62df9d83e7d8f490e56b390b8e052cf28cbee19c56b6"
 sha256_texto: "436ce81fb8e6c7267dbe09af54a74198976a802ac571ec53e71ba307493d5fdd"
 baixado_em: "2026-12-22"
+situacao: "Revogada pela Lei nº 3.981, de 07 de janeiro de 1991"
+revogada: true
 ---
 
 # LEI ORDINÁRIA nº 2.704, de 08 de julho de 1980

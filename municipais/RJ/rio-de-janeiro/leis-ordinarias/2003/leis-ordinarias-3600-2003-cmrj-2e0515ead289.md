@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/2E
 sha256_fonte: "b6cdb36c7f7798acd1d8d3fee65d89470d84d1ecdf8b0974e326c7e8fad417c6"
 sha256_texto: "5cee3d535f2dd69f691a71bc1d8da275bbdd232d40c777007995831ea38da331"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3600, de 1 de julho de 2003

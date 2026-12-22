@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-5343-de-05-de-outubro-de-1989"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 10 da Lei nº 6.347, de 17 de dezembro de 1991"
+revogada: true
 ---
 # Lei Ordinária nº 5343, de 05/10/1989
 

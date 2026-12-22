@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/29
 sha256_fonte: "53f520c6e3b8d2c20695c333b4404801f577e94304d9bf241e7a94d2c0672bab"
 sha256_texto: "afde3003c3a1df0d5fc48f97e9b22175a81a475151b74740265b735306f1d369"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3874, de 14 de dezembro de 2004

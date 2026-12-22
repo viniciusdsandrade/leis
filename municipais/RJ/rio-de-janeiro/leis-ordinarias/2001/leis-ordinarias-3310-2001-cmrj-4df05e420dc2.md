@@ -16,6 +16,7 @@ sha256_fonte: "e5775ff54858cf820533d927f6e9133bb7e2d110cfe41479daada14da6921233"
 sha256_texto: "d8d3d363358971b380e90787a2b59b30cde7cbc83033e680f213f5cec98a4369"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3310, de 23 de novembro de 2001

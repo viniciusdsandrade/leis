@@ -16,6 +16,7 @@ sha256_fonte: "9d90b7f9cfe311c5f5932998da441ecd86913bd378944816b3a97e0ee7333e95"
 sha256_texto: "0b8cc6a3f10e941fc7e40e9958ae6077333b370f7f1069e7d17e065519128374"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4353, de 23 de maio de 2006

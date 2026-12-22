@@ -16,6 +16,7 @@ sha256_fonte: "3a3cad16ca6ce5ccaeaa8f782e3501c41e5a34ea947cba647d7cfb59b37a30b6"
 sha256_texto: "320559044a65ca8ceae211ce52b85e8bfb40a7984a134233f9aac9d5149c6da5"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4258, de 4 de janeiro de 2006

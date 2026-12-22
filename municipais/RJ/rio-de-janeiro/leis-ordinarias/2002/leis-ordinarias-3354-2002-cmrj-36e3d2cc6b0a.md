@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/36
 sha256_fonte: "fde413d2c36c86d7f2ee6cebf5f05473814dbe95e3055bf563bf85ee5144e559"
 sha256_texto: "d91756ef85f5673e3506f30ffa71192e75925b94c7b8997fbcb999cc95dce4e0"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3354, de 2 de janeiro de 2002

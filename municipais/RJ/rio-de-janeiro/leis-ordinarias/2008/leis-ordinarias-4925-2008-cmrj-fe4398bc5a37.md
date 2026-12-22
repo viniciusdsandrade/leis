@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/FE
 sha256_fonte: "d70b1238c61b5aca4177a5c20455e795fcb6e25434edd4144c1e036bb3aa511a"
 sha256_texto: "d5b891f40c0791316c61d7dd8c187b1996f35483c2570b4173111e53d8a88e1a"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4925, de 12 de outubro de 2008

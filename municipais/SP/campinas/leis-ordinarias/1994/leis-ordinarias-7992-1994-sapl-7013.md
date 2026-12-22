@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "4ee355baa93e5c722614e434b62c334d66c07d388c3cccbe07db86d874eb0930"
 sha256_texto: "0837e7e0e6cbd838b6eda8c7cac8d41693422d4cbd1af0ca631b2c2a2ab8fd0e"
 baixado_em: "2026-10-30"
+situacao: "Revogado pela Lei nº 11.883, de 12/01/04"
+revogada: true
 ---
 
 # Lei nº 7.992, de 04 de agosto de 1994

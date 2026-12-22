@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/9B
 sha256_fonte: "f4043a46199ba32ba1b2ebbb51e853290e13d5fa87a33300bef199df818bc413"
 sha256_texto: "6a16d856e93f548c341ae944a2a300a04e365cf29ac9c4c50310892e60337eee"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3062, de 20 de julho de 2000

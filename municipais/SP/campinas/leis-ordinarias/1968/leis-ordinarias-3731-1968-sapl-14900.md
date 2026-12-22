@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "ddf4cc5d0e328f433896be2284f2c4d38960f886d812841d3e7f80d3c2093d08"
 sha256_texto: "188829fd383c55fce35fa43ada7b07bea471cd3dc62f7d5ad515e8dfc7245bc2"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 3831"
+revogada: true
 ---
 
 # Lei nº 3.731, de 27 de dezembro de 1968

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/4A
 sha256_fonte: "4bc8d0e6da6a46d77d907409dc787f6d55b8c1e8b11625dbd6ab35beea6c0a12"
 sha256_texto: "26369da4a70ec174e44bb57500fb5be31d136cc18982cff5d2b2f5ce943e8c61"
 baixado_em: "2026-10-28"
-revogada: null
+revogada: true
 ---
 
 # Lei Complementar nº 156, de 6 de julho de 2015

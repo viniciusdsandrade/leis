@@ -16,6 +16,7 @@ sha256_fonte: "1ff49828418a5f6c17fc97bbd20030a501571dad798da93bb4c3a4e32aa259c4"
 sha256_texto: "683ab0d206aa4535a1cbaaff8e33614bd213481b74a28b5df15bbf48ca6c9ed6"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4360, de 24 de maio de 2006

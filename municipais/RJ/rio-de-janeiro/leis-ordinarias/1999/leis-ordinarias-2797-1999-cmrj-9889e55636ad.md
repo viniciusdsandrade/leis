@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/98
 sha256_fonte: "96c833d271ddb59000320a02f5769769fadd8dbe2aa3c58448c087d6e0065bb3"
 sha256_texto: "5a1a22eab06c0961ac5a1cffe49d79314e7d1a521a5b370692c195a9dc7321d0"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2797, de 30 de abril de 1999

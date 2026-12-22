@@ -16,6 +16,7 @@ sha256_fonte: "4e6bd9d417fc716e164802213c0d7fa7f57a18de17beae5ca45c2ee608272309"
 sha256_texto: "5380135b3c9ce55c20fb6424e3c4d1a5484031cdb70c6278ed2d471b6a9869e5"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4219, de 19 de outubro de 2005

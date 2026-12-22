@@ -16,6 +16,7 @@ sha256_fonte: "a1409b81c12f8c2f3304448fa3c6cdf040b2da0a8868e38e67f5025f99008b9d"
 sha256_texto: "ace8952a5d78dd0d3b8d687eada20ea7181f3489dd2918f78c33a3318591b2ac"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4492, de 26 de abril de 2007

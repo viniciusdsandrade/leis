@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/F1
 sha256_fonte: "0161c541319fc865d08f87c98acbcdf910266b9371fa666af3f40093810f7d92"
 sha256_texto: "e107a134dbe3e9e018087acd5e0133a0830b32b5ed3fffd083b6796c664dd23e"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3380, de 27 de março de 2002

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/D9
 sha256_fonte: "1d8869be760731e96c7b0811286e2ea1515d3d8329fc544efffb76f75bc5e866"
 sha256_texto: "d075b6efb836349d5c5ec4a131623669074c7e9759a9839177c2784df2e15e89"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4934, de 26 de novembro de 2008

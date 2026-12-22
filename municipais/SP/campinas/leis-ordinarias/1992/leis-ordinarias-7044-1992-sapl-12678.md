@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "28df00933e3dc43678ef980ee722a3ae22a4d9fdd7286d37224c5d28f0e3b0b4"
 sha256_texto: "9c9538e55d6c70a77beeea533e88317433d8caec8c7afa531c9aecc502720ca0"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 7256"
+revogada: true
 ---
 
 # Lei nº 7.044, de 23 de junho de 1992

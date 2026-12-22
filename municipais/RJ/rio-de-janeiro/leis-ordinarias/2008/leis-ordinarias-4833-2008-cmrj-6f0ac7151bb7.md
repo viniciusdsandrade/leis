@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/6F
 sha256_fonte: "8e8f71cea3e5599a6084fea71d6750871fd17deb66483eb3526c086b30425426"
 sha256_texto: "8d75c9fe730969e19969decd261396e607a92d8420f70d06db39c51ea5a0c815"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4833, de 14 de maio de 2008

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C4
 sha256_fonte: "39423238f8186abceda8b96e814f0f9dad9aa0334781671cc3e2df729107fde3"
 sha256_texto: "051e0593f9a1a5b41f5818b89dc5b410c43c7440640c7b4f089e9b9683f7731f"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4762, de 16 de janeiro de 2024

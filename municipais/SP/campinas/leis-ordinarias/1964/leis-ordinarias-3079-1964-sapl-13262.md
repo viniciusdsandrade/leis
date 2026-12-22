@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "b0ee274b4e78c4a4d1110e7aa55a7607ffe00d70a001e74ce0276960ab4367d7"
 sha256_texto: "47fadc06acc231b55f303e6127a51fc9f4fd351732c1bf1e64a680a07275ce24"
 baixado_em: "2026-10-30"
+situacao: "Revogado pela Lei n° 4.984/80"
+revogada: true
 ---
 
 # Lei nº 3.079, de 17 de julho de 1964

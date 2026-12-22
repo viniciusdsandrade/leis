@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/1D
 sha256_fonte: "8e33a5eedd2f554576345bc7001d1e48a3cf8527d144cc1c9dafa492d80db81f"
 sha256_texto: "6763b86658998e474d56424824c609f08dd3a049d4e9962e18d35c6ba2ac7752"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4503, de 17 de maio de 2007

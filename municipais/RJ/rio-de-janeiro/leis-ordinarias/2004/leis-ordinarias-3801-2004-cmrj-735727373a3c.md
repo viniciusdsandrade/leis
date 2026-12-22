@@ -16,6 +16,7 @@ sha256_fonte: "e6dae384a518d1bc6ba22ca0af36b77b6e9b65ef86c7109ebd0c8df303522e7c"
 sha256_texto: "314e2c6a8d8210d6afd2b76332c4a52473b551edc6625cb6da01a0f5ba9d3312"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3801, de 15 de julho de 2004

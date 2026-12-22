@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-13202-de-09-de-dezembro-de-2014"
 baixado_em: 2026-10-13
+situacao: "Revogada pela Lei nº 14.572 de 25 de maio de 2023"
+revogada: true
 ---
 # Lei Ordinária nº 13202, de 09/12/2014
 

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/7B
 sha256_fonte: "3ea7d35f2abdd3e07b79a35c064d5692ecd806c0a02bc6ad0e70b49d1059de4c"
 sha256_texto: "2763dc25357988961163e5efa027d219505c774e1a92785a8a7fd5939e3f5b94"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 8744, de 13 de dezembro de 2024

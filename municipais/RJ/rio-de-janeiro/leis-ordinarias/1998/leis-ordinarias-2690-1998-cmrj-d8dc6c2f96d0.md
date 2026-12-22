@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/D8
 sha256_fonte: "c92a49e4b64f3ff1ad019df378fb2266eddde47d720c939ee31ac4035de87594"
 sha256_texto: "c211461f2c06b21a650880721b2791b670380140e15b3bac76bf5a4b474f73b4"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2690, de 2 de dezembro de 1998

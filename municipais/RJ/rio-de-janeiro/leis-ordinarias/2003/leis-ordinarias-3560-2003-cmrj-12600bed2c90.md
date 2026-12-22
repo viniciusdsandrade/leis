@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/12
 sha256_fonte: "0188eee7fcc86a3d84afb239ae145b7a5e21245ef2e65303bcbbb21b7f82892b"
 sha256_texto: "b22a19f408401abbe4d82a9f1ecb91b61a60d8fd6f468887c6d1af0e31666d80"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3560, de 16 de maio de 2003

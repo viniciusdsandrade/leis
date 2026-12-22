@@ -9,6 +9,8 @@ publicacao: "DOE sábado, 22 de Fevereiro de 1986"
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-32921-de-21-de-fevereiro-de-1986"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo Decreto nº 979 de 18 de março de 1988"
+revogada: true
 ---
 # Decreto nº 32921, de 21/02/1986
 

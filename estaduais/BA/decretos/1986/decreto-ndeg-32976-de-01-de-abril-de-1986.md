@@ -9,6 +9,8 @@ publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-ndeg-32976-de-01-de-abril-de-1986"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo art. 2º do Decreto nº 34.346 de 27 de janeiro de 1987"
+revogada: true
 ---
 # Decreto nº 32976, de 01/04/1986
 

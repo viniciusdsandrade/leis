@@ -10,6 +10,8 @@ publicacao: ""
 fonte: "https://sapl.al.am.leg.br/norma/7171"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2002/7171/7171_texto_integral.pdf"
 baixado_em: 2026-10-13
+situacao: "Revogada pela Lei nº 2783/2003"
+revogada: true
 ---
 # Lei Ordinária nº 2.716, de 04 de janeiro de 2002
 

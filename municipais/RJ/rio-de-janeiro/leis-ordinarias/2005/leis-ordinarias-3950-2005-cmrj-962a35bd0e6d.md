@@ -16,6 +16,7 @@ sha256_fonte: "bf2acb72c56b74b67b33cf9820e22dbac07f2f5a588f5625c72dd39eaf932ba5"
 sha256_texto: "20cab1d760baa22f1c05a26275ce62676b26454d0bd9f6f06db0fa8058822e9c"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3950, de 16 de março de 2005

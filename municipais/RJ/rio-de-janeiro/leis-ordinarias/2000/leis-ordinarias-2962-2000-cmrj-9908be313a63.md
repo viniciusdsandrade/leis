@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/99
 sha256_fonte: "085ec476412aa4d696d2e05b9d28c81c8d2650619f01a2d33e656796e3e1b1b1"
 sha256_texto: "6e2b9d860e2cde9a9a23266a8c5412ddfca4c3376ef6478c1562476df8e5a50b"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2962, de 7 de janeiro de 2000

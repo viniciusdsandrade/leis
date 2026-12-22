@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/1A
 sha256_fonte: "8222b2b236b150d86b723a51fd5a00ce19d833dec21c368f4dbb27a7599d44f8"
 sha256_texto: "9479974a93068fcede8c234e465baad79339ecb1127402e2e1cdfcca1e01b561"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2882, de 8 de outubro de 1999

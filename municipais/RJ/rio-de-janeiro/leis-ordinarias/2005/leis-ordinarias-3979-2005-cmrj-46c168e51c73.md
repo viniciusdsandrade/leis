@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/46
 sha256_fonte: "8ff7d9655985139544f167d905015a17fd50f42626bca3bc8768b9883d7cfe65"
 sha256_texto: "4cef3cd303000ca67c46835caa00f529156c4d220cd2504cd01e155edfe5ad7a"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3979, de 6 de abril de 2005

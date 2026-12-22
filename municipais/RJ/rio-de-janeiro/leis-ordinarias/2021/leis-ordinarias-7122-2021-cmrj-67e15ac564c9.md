@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/67
 sha256_fonte: "e783c74b39cbd3d85d5ef925786b1846a9fa4bf16159fa0486be3b633a5bd9cc"
 sha256_texto: "11437b7253ea715a411db8e1463c385ee9f382dcfa1f3c23a1494c03cb985a65"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 7122, de 18 de novembro de 2021

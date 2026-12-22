@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-8207-de-04-de-fevereiro-de-2002"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 93 da Lei Complementar nº 34, de 06 de fevereiro de 2009"
+revogada: true
 ---
 # Lei Ordinária nº 8207, de 04/02/2002
 

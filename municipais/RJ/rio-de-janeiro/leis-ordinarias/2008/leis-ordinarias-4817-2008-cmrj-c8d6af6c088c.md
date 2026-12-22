@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C8
 sha256_fonte: "2782f5cf27985f10f5f0e38048c16a97361014bd5c95588e4d076c272a92937c"
 sha256_texto: "240dd03f4eb6c60611994eebafe5fefd4b0dadae014a3893fadc0ccd6b9a4663"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4817, de 6 de maio de 2008

@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-7019-de-16-de-dezembro-de-1996"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 7º da Lei nº 9.832, de 05 de dezembro de 2005"
+revogada: true
 ---
 # Lei Ordinária nº 7019, de 16/12/1996
 

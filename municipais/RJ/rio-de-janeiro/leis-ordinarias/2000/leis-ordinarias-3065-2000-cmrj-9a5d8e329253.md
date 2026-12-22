@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/9A
 sha256_fonte: "1cdd159d42a577030cd272436315364783f0a3d0944fe4cf3b4e373c70beb122"
 sha256_texto: "1f3eb6d1f3cd28fe13b6f10bfbbeadeccc7e1336a2678343e980a411d24e1758"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3065, de 24 de julho de 2000

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/F1
 sha256_fonte: "2270ec8b7f1e039e5f281ce77e7df4cdd7aac159ca7fa2bbc6828acc4a336466"
 sha256_texto: "1a20ae1a566083138cfb34bdfa4aac95c32472c49ed53cfc0038e9639c3e4498"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2544, de 12 de maio de 1997

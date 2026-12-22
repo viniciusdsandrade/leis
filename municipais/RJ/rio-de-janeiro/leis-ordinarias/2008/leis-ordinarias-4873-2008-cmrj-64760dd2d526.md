@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/64
 sha256_fonte: "beecedf0beaaf7584168696f3ce58f87770de0b1c9c721074212bdeb05eab6e3"
 sha256_texto: "6c1d105d8d33d58d3ad1376560130c1e01b4deaecb4018dc135ae66fa463cfa7"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4873, de 16 de julho de 2008

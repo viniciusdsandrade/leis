@@ -16,6 +16,7 @@ sha256_fonte: "3ddb93ffee1d6caa8ff45a428bb1d9afbdf65fb27e6930ce561fbaeae698f15f"
 sha256_texto: "f7265cafbc0fb1431a8555d3c4e0744e6233360bd1b050fa6607f11765222d76"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 2620, de 27 de março de 1998

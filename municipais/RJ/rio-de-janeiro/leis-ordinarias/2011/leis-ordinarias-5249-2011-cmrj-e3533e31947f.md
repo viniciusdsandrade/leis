@@ -16,6 +16,7 @@ sha256_fonte: "e49311ac7c6591d46af1476ec593c5c08adaad20f4000bceb0bd99fbe6e3fb1d"
 sha256_texto: "e2cb9782ab4ca9c7bc0819b7806cb498a1bace06d9a611af2d6037ce39625e1d"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5249, de 25 de março de 2011

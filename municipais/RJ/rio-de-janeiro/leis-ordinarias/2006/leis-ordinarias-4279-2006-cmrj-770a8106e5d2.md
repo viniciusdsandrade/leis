@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/77
 sha256_fonte: "c0a83971cecdb13c911a37e67de0ac2330b2caf76be45314c63c4ac2c8e83a4a"
 sha256_texto: "8c11924146322f8f5e8be6da17baab1b3f97652ad65a0c321734039e36ea214a"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4279, de 3 de abril de 2006

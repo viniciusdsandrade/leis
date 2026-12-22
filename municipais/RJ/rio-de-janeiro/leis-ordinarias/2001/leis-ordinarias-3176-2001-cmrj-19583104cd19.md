@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/19
 sha256_fonte: "6d4aab500619178d67ed0177c61598124254e6212b1224b1156c92aee5ca8c2c"
 sha256_texto: "ec0891eb81f21701eedcbdb5337ba6824322c2e1d0c759c0f731273792123369"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3176, de 10 de janeiro de 2001

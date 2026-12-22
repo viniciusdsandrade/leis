@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/55
 sha256_fonte: "6fd78bfe7af15d571f5e3918eb6867a17b10bdb570e0204734a18f51fdf7c06e"
 sha256_texto: "f6eaf309510dd28f7d6d8e6917b08ad6d74927771af3d2bcff04010d26eb43dc"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5894, de 15 de julho de 2015

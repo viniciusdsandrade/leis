@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/5B
 sha256_fonte: "1b233b71247c03d70235e75ef6e2f10ee3569987eb0d1dc8797998a13a9012e9"
 sha256_texto: "4ee3fa92c2993c4101b309c564942e4585a5760e2996acb63e7a04a27011ac2d"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3068, de 24 de julho de 2000

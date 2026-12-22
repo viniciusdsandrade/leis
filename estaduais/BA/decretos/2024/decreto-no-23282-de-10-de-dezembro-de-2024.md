@@ -9,7 +9,8 @@ publicacao: "DOE quarta-feira, 11 de Dezembro de 2024"
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-23282-de-10-de-dezembro-de-2024"
 baixado_em: 2026-10-16
-revogada: null
+situacao: "Revogado pelo Decreto 23.726 de 29 de Maio de 2025"
+revogada: true
 ---
 # Decreto nº 23282, de 10/12/2024
 

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/77
 sha256_fonte: "5e92a78c4d142985ed0e12188bf5a0df35ded26d0c644d1423081f9f4d7d3bed"
 sha256_texto: "43824a9aac2d242e67cff65bbbe1a72eff15cd5f3e8604c75bd1b8631c6aea8f"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4827, de 14 de maio de 2008

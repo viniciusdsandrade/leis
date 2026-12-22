@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/37
 sha256_fonte: "2cf879f37aafb9d5798f4c1df65d4f4584fec124b890c2f2e0cb2bb71205dd85"
 sha256_texto: "54877d78b5598b31ddcd9d1549f816bfec9083ded421fad3e7560832fcdf294c"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3845, de 12 de novembro de 2004

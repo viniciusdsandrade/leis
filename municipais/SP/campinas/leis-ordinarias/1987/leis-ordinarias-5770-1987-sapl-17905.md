@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "02f3f41ceb4707e7e16d1c8fa9eb9581fdc303fa2bc46e3cf55dd657eb19b9ba"
 sha256_texto: "8b28985bb2770ea5c3bc5eb46cf01d91a5f5e76622f479ba9cd9fc4492f42490"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 8219"
+revogada: true
 ---
 
 # Lei nº 5.770, de 19 de janeiro de 1987

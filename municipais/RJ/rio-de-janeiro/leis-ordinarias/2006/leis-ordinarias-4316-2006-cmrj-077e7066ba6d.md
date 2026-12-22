@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/07
 sha256_fonte: "e369bc9580b44572c3fa176fb73f72e812789e2a37d04a65eae780ef061b886a"
 sha256_texto: "f53adbb4487f13680379e0c2978557c6f6f8ba6362d1a5148deba2ea0d100c51"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4316, de 26 de abril de 2006

@@ -16,6 +16,7 @@ sha256_fonte: "dfeaf7274fe8aca0fa4bab5f789f31840899fb8044f6d1d5f9362973a6cf70ae"
 sha256_texto: "4e804f7f69cb002002d95157d1cd36bd25d23911c2a205cc1393f7726e7abf1e"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 8936, de 12 de junho de 2025

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/E3
 sha256_fonte: "acfdce3bd40ae4634008067286d4980b6bcc799da6016192896bc7eeddeedf0f"
 sha256_texto: "ffae512aa359897bb891d9d362ee3d8f94d9c6842d02a0bf29590f69248dbe9a"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5803, de 24 de outubro de 2014

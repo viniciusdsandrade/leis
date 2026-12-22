@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C9
 sha256_fonte: "e27ba2fb86b872f61ee5d377d4587b115ea0ec83ef5d3ea32b44c584e967f32a"
 sha256_texto: "cdd49a75ee47aae58b61932f7b3eda58996f02da1aa8d6b02ce52ef1428612ca"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4021, de 28 de abril de 2005

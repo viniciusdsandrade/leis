@@ -16,6 +16,7 @@ sha256_fonte: "40abfed6ede16a5064904f1bc2167698eded69db2b8dff66da2460f067b54ea0"
 sha256_texto: "bb4d63fca11cd6891da23df1a8efb64d84a3e72c5811cb29219eec215dd52548"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3775, de 21 de junho de 2004

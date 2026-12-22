@@ -16,6 +16,7 @@ sha256_fonte: "7bf830ffcafa496a766ded443eadaf416ae7df18cf89b5557a01f26c00f51513"
 sha256_texto: "0bf7f6cd710e90b1c9d0edf8d7a0d0ae529a3d2234525a263b9cb9171c873ba6"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 7240, de 23 de fevereiro de 2022

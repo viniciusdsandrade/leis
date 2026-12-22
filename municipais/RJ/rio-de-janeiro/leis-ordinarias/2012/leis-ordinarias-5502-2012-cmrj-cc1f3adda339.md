@@ -16,6 +16,7 @@ sha256_fonte: "116168cd575e962345edfff83c5e3c40506ffd48a1950fe088559f8aa528c1ec"
 sha256_texto: "7ac1797f921f98270e8fdd02b65dfaa36e6a8acb1101ef19a41f3260d3562706"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5502, de 17 de agosto de 2012

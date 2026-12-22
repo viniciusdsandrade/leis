@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/19
 sha256_fonte: "1343a167316aa2a01462339971545f198b6b4bb543d676cb23c7a79a1191bcf9"
 sha256_texto: "a8ff64259c6217f908139acada35f4da88a0f6018c7d7886df60c6f8d2ac946c"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 6936, de 14 de junho de 2021

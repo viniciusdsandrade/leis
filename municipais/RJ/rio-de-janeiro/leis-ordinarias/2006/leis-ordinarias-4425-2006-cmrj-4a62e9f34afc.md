@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/4A
 sha256_fonte: "c4c3ba51bdfbb672ee9346de71a6a460563d7154db5b12af1ff05dbb902952fa"
 sha256_texto: "d06b8b1eed1527f7493fd250c1939466b29d36952d888a9cd55c56770f04cad5"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4425, de 14 de dezembro de 2006

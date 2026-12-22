@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/09
 sha256_fonte: "3f806ca9e26f13ea7da2f71dc0b962ade40588aa688b514dcdd971348a32b7c2"
 sha256_texto: "a7f9f1173978e462de9ce63889511b7c43704944028638e5795bee5d17978fdc"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4830, de 14 de maio de 2008

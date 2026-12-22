@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/34
 sha256_fonte: "b802abe2a942b4eef798daa2df480918c402af8f279866b095bc8e5f1a70bf96"
 sha256_texto: "3b71a0fab40c527758fff555dc47a7387dba17bd5a7d3d12dccea8cdd7fe2ee8"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5182, de 7 de junho de 2010

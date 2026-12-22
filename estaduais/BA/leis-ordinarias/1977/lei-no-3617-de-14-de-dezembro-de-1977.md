@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-3617-de-14-de-dezembro-de-1977"
 baixado_em: 2026-10-13
+situacao: "Revogada pela Lei nº 11.350 , de 19 de dezembro de 2008"
+revogada: true
 ---
 # Lei Ordinária nº 3617, de 14/12/1977
 

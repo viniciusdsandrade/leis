@@ -9,6 +9,8 @@ publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-6267-de-11-de-marco-de-1997"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo Decreto nº 11.175 , de 18 de agosto de 2008"
+revogada: true
 ---
 # Decreto nº 6267, de 11/03/1997
 

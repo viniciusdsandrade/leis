@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/95
 sha256_fonte: "064735c8a8ea73332d1f3d2ad63dbd3775c325bbf6837ba181eef06f670116a2"
 sha256_texto: "ae805b0e9992ce888f5de6ec503c919a52d1f85349e1a982804e1e94ac0308ab"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3564, de 20 de maio de 2003

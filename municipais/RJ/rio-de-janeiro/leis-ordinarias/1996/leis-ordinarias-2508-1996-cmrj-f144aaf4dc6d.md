@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/F1
 sha256_fonte: "50467e01534cb748c402f9e65b82f7090811275716d58770c338d1f089f7f785"
 sha256_texto: "a6636df66f2fd828f4bb66b4d7119aeb0648097f4b55fedaffaa186453b8cebf"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2508, de 27 de novembro de 1996

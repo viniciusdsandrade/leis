@@ -16,6 +16,7 @@ sha256_fonte: "4f2728500db7eadb56d948a254729718947943db311728d7f2cf37ac928e58ec"
 sha256_texto: "d2a255bb4263f23de7bd306271beb8295d0c075b79ec9946ae320a4634d42a44"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4169, de 31 de agosto de 2005

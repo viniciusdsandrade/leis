@@ -16,6 +16,7 @@ sha256_fonte: "3bc4d4a6895745d6a85ff7309c80df30eb5990bd1d8b420ae2ad2a13bb157aa2"
 sha256_texto: "f1c12ff55728474c48611e4da59c52c4647ea774b586bb93fd1889dcf04f1fb4"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4297, de 5 de abril de 2006

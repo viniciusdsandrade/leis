@@ -16,6 +16,7 @@ sha256_fonte: "2147c01d2d216cf17c0fee9156de40d5fe5934175a71f675b0d14875c76c83f9"
 sha256_texto: "08a91ab1f65139c24b0c73c8df13187522646639c4a381a85deb7f39e704b954"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6090, de 29 de agosto de 2016

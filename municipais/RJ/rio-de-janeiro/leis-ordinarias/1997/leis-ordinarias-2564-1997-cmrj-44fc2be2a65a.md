@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/44
 sha256_fonte: "7671ca3d73f9d188e6a0d816b680e3c3f9d0bd5092ad2608c98ad334f988ff29"
 sha256_texto: "c37e35aee719fd6676bfd49d5ea5a3b0aae250d3395619b1539b9b249e43eb52"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2564, de 16 de setembro de 1997

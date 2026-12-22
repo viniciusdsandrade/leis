@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/8F
 sha256_fonte: "d381baada5308c90a1337f28304743d80834a329eaaa650feb9128bacf0bead6"
 sha256_texto: "39d0b9e2095806b0fb3e59b46bae25a670f95eb9e5d7d48804681ea1b9c5c60e"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5649, de 18 de dezembro de 2013

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/20
 sha256_fonte: "b4bf364facd7f1e03db8d92d739549f57869a4ec1812e9b63f9fec1a8aff488b"
 sha256_texto: "cf52fa3697b1403fc2b48993093973c1fa7456339458016ac2a7026af316a277"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2600, de 8 de dezembro de 1997

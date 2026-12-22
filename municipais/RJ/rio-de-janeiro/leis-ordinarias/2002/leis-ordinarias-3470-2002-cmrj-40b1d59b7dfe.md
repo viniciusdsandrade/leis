@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/40
 sha256_fonte: "4093d471e1a07feb1b14b022a9b82cada257466295f5bc93d7b5a726a4aab14e"
 sha256_texto: "bdb34b6d5e8e58f239852a705618626d4dc74c4cdc527bdb07faed6df5ffb215"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3470, de 16 de dezembro de 2002

@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-3788-de-19-de-dezembro-de-1979"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 20 da Lei nº 4.117, de 29 de abril de 1983"
+revogada: true
 ---
 # Lei Ordinária nº 3788, de 19/12/1979
 

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/7B
 sha256_fonte: "ca21bd6a988e9ce7382f5d54ca3b44aee00f844ba2240d583afa93726f83ab82"
 sha256_texto: "d967fb3d1194c934fedbe19e5b7de8be8f8a29736f5c25b481640b1f06613095"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4429, de 14 de dezembro de 2006

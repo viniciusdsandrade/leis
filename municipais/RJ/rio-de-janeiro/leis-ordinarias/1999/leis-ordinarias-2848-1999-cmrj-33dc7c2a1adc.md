@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/33
 sha256_fonte: "78dd375d677a0247304fc9d076a6046976ee64da059c3d1cb8e25a6dcb560d9f"
 sha256_texto: "1e8527c9867b2dfd4e74885d24a99a5b8e300759c478243f572d6a4b11e4784b"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2848, de 22 de julho de 1999

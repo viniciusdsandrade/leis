@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/F2
 sha256_fonte: "d5a9f7da6eef200905cf8561fa48cc1edb6eb9288e6a30d7a774fe6ef8ef4f7b"
 sha256_texto: "54607432f55c721fd8f8569d33b29ce0f7f499f86964f2273b6b2c148a41c62c"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4746, de 7 de janeiro de 2008

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/6F
 sha256_fonte: "4fef394bb6cf488377dcb5bafcbbec73bbb32848db78c121c71fa9a62c008c3b"
 sha256_texto: "5c7fdc56b5c08f184d87744ba377ced0031452dcc427b0df96aaf6c98e031464"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4514, de 25 de maio de 2007

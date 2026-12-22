@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/1B
 sha256_fonte: "b2013469ca0bb405da3f3ca2a088a57c833695ed5c533126288821a268bc265b"
 sha256_texto: "b9ef335c7b4be7ddc085002be850602794b8fc6a1bf85f8876f76df02b5ebd28"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3498, de 12 de dezembro de 2023

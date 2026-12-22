@@ -16,6 +16,7 @@ sha256_fonte: "622d412141e4068bc38e12670254819d95e047f143f646c59a0b750ed5431115"
 sha256_texto: "2aabc6479acb81135e0e3e2c0ee856d7b7ccab7acadd9f94d08b6b7bb3186c9d"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4334, de 10 de maio de 2006

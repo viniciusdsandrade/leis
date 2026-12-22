@@ -16,6 +16,7 @@ sha256_fonte: "b981daad7904b3e43ff613252aa14f5858e66c66042de3644d3ee878d5628e25"
 sha256_texto: "d23f200ce3e383de6dfb4312985cff3f9768416af75a2a07067581bb68ed6a79"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5122, de 19 de novembro de 2009

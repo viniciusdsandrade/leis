@@ -16,6 +16,7 @@ sha256_fonte: "2d4c6c43d3c92f5d823f1f16f9b8b751cbdf74e78ad29d1a5c0ae5d25552aa0c"
 sha256_texto: "554dc5ac9aabfeb73eaa1280a1929d23327013b02626c909059eec8acf076ddf"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4995, de 17 de março de 2009

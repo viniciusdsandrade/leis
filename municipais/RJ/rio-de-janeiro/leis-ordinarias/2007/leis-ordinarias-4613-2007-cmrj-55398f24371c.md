@@ -16,6 +16,7 @@ sha256_fonte: "e1eb292ca3d922f2fdb87ccdbfb07de9cd70b8ba8fe8faea2b8b931eeb96a6e1"
 sha256_texto: "8a82425491df4898c65617f27d276c8ce86704cb4a8e5524dae67c4746685d7c"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4613, de 25 de setembro de 2007

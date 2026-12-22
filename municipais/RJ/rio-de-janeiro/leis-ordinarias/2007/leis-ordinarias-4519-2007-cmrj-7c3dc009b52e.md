@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/7C
 sha256_fonte: "885d33679f41b36e750376f4a330348389e900e8a6ba65cde78f6e836e519e48"
 sha256_texto: "63a413f53d6930239b060e16c5ecdaaa3289960513b0d29e02ee33c24a0c1d4a"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4519, de 29 de maio de 2007

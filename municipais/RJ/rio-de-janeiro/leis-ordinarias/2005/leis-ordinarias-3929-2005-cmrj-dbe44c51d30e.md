@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/DB
 sha256_fonte: "53b9c3d122a82d13c04f654e0045860c215b945d99e4b22ee804d044dc7134c2"
 sha256_texto: "4b1227c43cc3dfde363a909e39eed32a97db14bddff0b5a908052c274c6a63f2"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3929, de 15 de março de 2005

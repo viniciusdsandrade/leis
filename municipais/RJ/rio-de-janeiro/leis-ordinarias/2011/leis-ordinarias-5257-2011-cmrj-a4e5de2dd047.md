@@ -16,6 +16,7 @@ sha256_fonte: "5804898b5135ae92bd1f3722e1847df3f0b8156491a9435597029c14cc5e2777"
 sha256_texto: "b4adc74d7ddc6bb6692ade9e5dd86366d558fea70a63be36ade0def69ef9f0d5"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5257, de 28 de março de 2011

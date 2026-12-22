@@ -16,6 +16,7 @@ sha256_fonte: "c9f93d9403f06260528678bfc37bfd21635187d945cc5c777b0e20e2265cdfab"
 sha256_texto: "1b6c005b5535b06c35af9cd9e932cc4a74d7ceac524e0fa001841f14a6474ef9"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5281, de 27 de junho de 2011

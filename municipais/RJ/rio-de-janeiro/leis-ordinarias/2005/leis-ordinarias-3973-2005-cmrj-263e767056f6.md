@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/26
 sha256_fonte: "a60e754484182f08d16923f160d5688b36fcbd4a762d59906c1a06dcecc1ba4a"
 sha256_texto: "9bef99a895c2c083d087e8100cd033f8d162d19a05268e9fb7a25ee56dc62f4a"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3973, de 6 de abril de 2005

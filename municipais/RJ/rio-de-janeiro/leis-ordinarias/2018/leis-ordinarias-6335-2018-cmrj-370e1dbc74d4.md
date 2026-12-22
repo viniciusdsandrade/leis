@@ -16,6 +16,7 @@ sha256_fonte: "f7ffaf7e520f74e14a70d3643ffe931a419d73a95cc172ef296c2180178c4752"
 sha256_texto: "d6df1812521f053ce692fbb313b924f354d7ffa0a9f188b3913409d38e6d6433"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6335, de 3 de abril de 2018

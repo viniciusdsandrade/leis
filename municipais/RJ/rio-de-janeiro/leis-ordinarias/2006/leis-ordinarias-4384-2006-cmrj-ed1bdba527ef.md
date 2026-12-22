@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/ED
 sha256_fonte: "59fe35a63dc1d8d0538a7a462fbb694131380c2e34aef8adb0ab0555c35959c9"
 sha256_texto: "90f7a8158d32e3c19f75c5a1ae97aa6551a7a0a827330101ae291bd8e0b4cfc4"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4384, de 28 de junho de 2006

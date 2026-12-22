@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/33
 sha256_fonte: "15da7eb76bb900979619d9d9990c2117ecc6fba292d2869646bda017edeb662e"
 sha256_texto: "8de389a136c852841d542c50a5310750d622b12e5a85c7a31aff6c7b19f45a9b"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4690, de 24 de outubro de 2007

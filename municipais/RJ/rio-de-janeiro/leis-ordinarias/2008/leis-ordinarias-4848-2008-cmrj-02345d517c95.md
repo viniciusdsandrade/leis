@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/02
 sha256_fonte: "03f7b86fccab8581e6b979cf1646c1fdf6518de0040815bc2e25cad4912524d0"
 sha256_texto: "7a6a67266addf57ab5d6f86074fa5e2cdf8189a9036aa6433d803e292fcb0dab"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4848, de 30 de maio de 2008

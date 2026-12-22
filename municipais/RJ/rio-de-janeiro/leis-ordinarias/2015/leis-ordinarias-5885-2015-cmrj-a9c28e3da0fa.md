@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/A9
 sha256_fonte: "e6aa3f1dc707a8727cef286f1dba108d1dea79ed88de1bf715f184e48fce8b83"
 sha256_texto: "f46053b7f80f2c459c5407dfd59936a4fd55ff243514e4f70413f8dad8ae4b14"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5885, de 15 de julho de 2015

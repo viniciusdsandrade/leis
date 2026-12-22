@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "b0aba0fc99b8d03874699d153c41398deab1ced5140970a294667e8a3f186520"
 sha256_texto: "69aa9171ad10b620170a4ebfe1a788b529f6a16d060b1e399d44e0522bd1f825"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 3842"
+revogada: true
 ---
 
 # Lei nº 3.638, de 26 de dezembro de 1967

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/FE
 sha256_fonte: "79ab06b2ded1f0600661e3d2420c4635c9b08fc5725572cfb8a9576d229a4732"
 sha256_texto: "becf31a3d66bb1f38d000d00a573b65cb41a3f0c5816376aa4524ac82b3345e5"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3243, de 9 de julho de 2001

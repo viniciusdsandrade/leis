@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "4ef0448280d7993efdc066983707b9ef48dc51a6ced8387554eabeea558b4c14"
 sha256_texto: "6d9561a87b3a6b813ba7730e63a30ff3844f8979cee73524de975dfc10ccc784"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 8.686"
+revogada: true
 ---
 
 # Lei nº 7.998, de 10 de agosto de 1994

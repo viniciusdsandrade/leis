@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/13
 sha256_fonte: "dc141e8fc9e48ef8f981ef7f8a6dab332ab592e19eb87fc5aa30c89c96193d59"
 sha256_texto: "7797d0ecc6b256b7be51bc1b36d2625d173e5b83e6eb7a7051bc8c8e28b52c93"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5168, de 4 de maio de 2010

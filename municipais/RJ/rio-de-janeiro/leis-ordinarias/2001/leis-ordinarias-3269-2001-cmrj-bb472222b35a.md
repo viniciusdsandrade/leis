@@ -16,6 +16,7 @@ sha256_fonte: "b84675dcbba1dda975e73145803946a6e66307ff2c16b99201126856fbc7bdb3"
 sha256_texto: "6b7edc75b08948ec6c782eb431d3f3cc54d5c964fe9dad0fa5ef6fdac4f8721f"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3269, de 30 de agosto de 2001

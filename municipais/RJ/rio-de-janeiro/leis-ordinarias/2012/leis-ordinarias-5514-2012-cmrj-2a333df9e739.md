@@ -16,6 +16,7 @@ sha256_fonte: "432b7c85988f1c1b9345773edb58171858b73066451eb68ca23c357c86698b2f"
 sha256_texto: "623fe47e4667e245537a5a22f1814b4bf9c32b07b20ddf319fedfff206e7ec7c"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5514, de 30 de agosto de 2012

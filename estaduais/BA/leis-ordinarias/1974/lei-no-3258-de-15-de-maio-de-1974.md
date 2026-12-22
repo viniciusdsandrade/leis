@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-3258-de-15-de-maio-de-1974"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 2º da Lei nº 3.303, de 29 de agosto de 1974"
+revogada: true
 ---
 # Lei Ordinária nº 3258, de 15/05/1974
 

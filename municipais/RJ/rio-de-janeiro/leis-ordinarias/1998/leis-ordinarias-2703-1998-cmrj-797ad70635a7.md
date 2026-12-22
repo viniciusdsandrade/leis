@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/79
 sha256_fonte: "f86fd081f17a499c604f2cde2225660d46f4d0be3b748eb85b34e84afa3cb5b2"
 sha256_texto: "b333cfcd3910ef7014046cddeb678d1254b29b0866d5aae5783ec133fb29fdfc"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2703, de 8 de dezembro de 1998

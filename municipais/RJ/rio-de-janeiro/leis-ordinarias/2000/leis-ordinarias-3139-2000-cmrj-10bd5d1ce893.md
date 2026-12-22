@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/10
 sha256_fonte: "d3d67385d8e87905ad97eb4768751892d1271be7c9f7910039959da4680ae730"
 sha256_texto: "6b63f2d064b3c419aad85b83ca893c0433c93ce931598c94f14d165f46c23824"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3139, de 5 de dezembro de 2000

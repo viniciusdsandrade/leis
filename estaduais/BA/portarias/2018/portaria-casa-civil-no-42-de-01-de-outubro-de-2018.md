@@ -6,10 +6,11 @@ numero: "42"
 data: 2018-10-01
 ementa: ""
 publicacao: "DOE terça-feira, 2 de Outubro de 2018"
-revogada: null
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/portaria-casa-civil-no-42-de-01-de-outubro-de-2018"
 baixado_em: 2026-11-14
+situacao: "Revogada pela portaria nº 17 de 08 de novembro de 2024"
+revogada: true
 ---
 # Portaria nº 42, de 01/10/2018
 

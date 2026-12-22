@@ -9,6 +9,8 @@ publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-32953-de-17-de-marco-de-1986"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo Decreto nº 3.295 de 06 de julho de 1994"
+revogada: true
 ---
 # Decreto nº 32953, de 17/03/1986
 

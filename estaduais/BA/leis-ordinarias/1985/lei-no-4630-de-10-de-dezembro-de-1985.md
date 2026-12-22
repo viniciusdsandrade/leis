@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-4630-de-10-de-dezembro-de-1985"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 25 da Lei nº 6.371, de 18 de março de 1992"
+revogada: true
 ---
 # Lei Ordinária nº 4630, de 10/12/1985
 

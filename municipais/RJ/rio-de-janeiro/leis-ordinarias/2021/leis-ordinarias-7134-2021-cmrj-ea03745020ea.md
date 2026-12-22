@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/EA
 sha256_fonte: "21c092ea7104a4b21b5cefcadde7159aa810dc4969a33e9c6b197c58e027d4e0"
 sha256_texto: "5f7c73c19b0da0224a9d74b41356499499da833076e890fef89530bdd7bfa44b"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 7134, de 22 de novembro de 2021

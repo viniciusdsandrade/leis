@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/D5
 sha256_fonte: "63734611c91b5e6675e2ec2022ec93a0ce2232e076e7a647a8fe4684b88072c8"
 sha256_texto: "1f4846781fc2e8fc02bd86a540cc44039144e62281e12f34b4847af163a1a71a"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3407, de 11 de junho de 2002

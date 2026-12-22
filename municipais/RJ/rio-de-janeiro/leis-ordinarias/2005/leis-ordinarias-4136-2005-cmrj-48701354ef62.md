@@ -16,6 +16,7 @@ sha256_fonte: "03ee8f2a06329df8e3dee3db82462a7d762327667f943006ca6c5b63788a966c"
 sha256_texto: "3f4712874e44a7e44ba0a83e634030409edc2842d36a2f0bb088f12fe40e3e4c"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4136, de 18 de julho de 2005

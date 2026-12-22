@@ -16,6 +16,7 @@ sha256_fonte: "eb0cb88076949b6b633ca3c04012955ba289d67c3f7019bb661606bc6faddaa1"
 sha256_texto: "91461c3fdad811298064125834c2ce11cbaf0f00cd0e5997d67c8ea31eac41d2"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3670, de 24 de outubro de 2003

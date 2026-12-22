@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "f82c7714a2fb88dea88cec3fdd75ae949393c379b9fb2d78409f4aac546afc47"
 sha256_texto: "332395b434b16877c92e0a60ef96f7f8690758c1d9786903fdd5d1250b2c7591"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei n.º 4760/77"
+revogada: true
 ---
 
 # Lei nº 4.650, de 10 de setembro de 1976

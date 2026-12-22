@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/41
 sha256_fonte: "81ad35bcfc6120e31e587ec6ce51691c66ce8c19e30e61a15963a63386dec689"
 sha256_texto: "6cf659ddedb8e9a0fe493adc266ece32739eca0401e2224b078b345e87bd8221"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3066, de 24 de julho de 2000

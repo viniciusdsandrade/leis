@@ -16,6 +16,7 @@ sha256_fonte: "ab66e0f313e2bd1aecdb6ae40c90f35414324ea415d47bf7cbe0d93b9a8c4971"
 sha256_texto: "207e1586055e37833ed277594b05df3ff8450b2ad814af3e5b50fe4dd80dc28a"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6801, de 16 de novembro de 2020

@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-3785-de-14-de-dezembro-de-1979"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 7º da Lei nº 4.655, de 23 de dezembro de 1985"
+revogada: true
 ---
 # Lei Ordinária nº 3785, de 14/12/1979
 

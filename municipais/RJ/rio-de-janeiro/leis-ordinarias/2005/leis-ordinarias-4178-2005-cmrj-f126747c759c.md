@@ -16,6 +16,7 @@ sha256_fonte: "ce7f1260bf0a2b3ecf2bf8555b8d6ad230c3f759d68ef0235d64bc3513e51879"
 sha256_texto: "208c02a7ea6a65610971f1b18ff76ccfee60c0dc0cbfae8129c24851016d1653"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4178, de 8 de setembro de 2005

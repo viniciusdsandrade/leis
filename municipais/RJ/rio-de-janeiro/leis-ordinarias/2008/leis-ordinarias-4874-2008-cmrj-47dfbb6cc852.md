@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/47
 sha256_fonte: "d9c7d10da6601da16d0cea4227e22605335d4910338fd304727f5321e077c270"
 sha256_texto: "002021d270145590766c64072a5ebd72ef7a0d45956fdabdda39be1827e0f68a"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4874, de 16 de julho de 2008

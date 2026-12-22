@@ -6,10 +6,11 @@ numero: "10"
 data: 2024-07-17
 ementa: ""
 publicacao: "DOE quinta-feira, 18 de Julho de 2024"
-revogada: null
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/portaria-casa-civil-no-10-de-17-de-julho-de-2024"
 baixado_em: 2026-11-14
+situacao: "Revogada pela portaria n° 16 de 06 de novembro de 2026"
+revogada: true
 ---
 # Portaria nº 10, de 17/07/2024
 

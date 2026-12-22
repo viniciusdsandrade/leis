@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-11911-de-18-de-maio-de-2010"
 baixado_em: 2026-10-13
+situacao: "Revogada pela Lei nº 14.249 de 18 de fevereiro de 2020"
+revogada: true
 ---
 # Lei Ordinária nº 11911, de 18/05/2010
 

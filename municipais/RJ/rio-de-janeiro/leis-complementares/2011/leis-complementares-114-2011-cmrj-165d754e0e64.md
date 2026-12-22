@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/16
 sha256_fonte: "6d6d8e622fbfa24451aabfd6e4655c259fd6ecbb7692ee3befe968d8266c996c"
 sha256_texto: "a51413068677fbc9eef344e49d16db04c354585d483f9a87af5fc822b7ea73df"
 baixado_em: "2026-10-28"
-revogada: null
+revogada: true
 ---
 
 # Lei Complementar nº 114, de 26 de dezembro de 2011

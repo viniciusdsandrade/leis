@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "04844a2f2fabb4e3a41c3bd16cd118902334920fbde2716c48b66318a5b8fe2e"
 sha256_texto: "d9bcc268bbad5ccb171ad37c68a2b9e02a163ed5d3f5311d07bb95ec3e2f51ed"
 baixado_em: "2026-11-01"
+situacao: "Revogada pela Lei 6652"
+revogada: true
 ---
 
 # Lei nº 6.368, de 27 de dezembro de 1990

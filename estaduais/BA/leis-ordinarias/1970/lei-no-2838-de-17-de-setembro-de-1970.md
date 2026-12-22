@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-2838-de-17-de-setembro-de-1970"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 23 da Lei nº 3.366, de 16 de janeiro de 1975"
+revogada: true
 ---
 # Lei Ordinária nº 2838, de 17/09/1970
 

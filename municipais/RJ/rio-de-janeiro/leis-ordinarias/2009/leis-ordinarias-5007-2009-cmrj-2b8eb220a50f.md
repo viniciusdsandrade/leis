@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/2B
 sha256_fonte: "397c6b57b080b9368af5ed58a07aa664b041f402c4030df1cbfbb2d9c5432ebe"
 sha256_texto: "832b4d5bdfee114194246c8bb2477106797a0ca3a038020af2349e5416f7f2c9"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5007, de 22 de abril de 2009

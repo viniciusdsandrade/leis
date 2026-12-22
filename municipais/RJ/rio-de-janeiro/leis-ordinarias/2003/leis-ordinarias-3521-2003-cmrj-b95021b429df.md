@@ -16,6 +16,7 @@ sha256_fonte: "4f2649d9770a0ccf598da5617b6b4363161448d268338817aa3c03575eb5ff4d"
 sha256_texto: "4c1c33a5c88b59cd207bb0170400347dd6c7cb0a74b0338675845b514e6e16b7"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3521, de 25 de março de 2003

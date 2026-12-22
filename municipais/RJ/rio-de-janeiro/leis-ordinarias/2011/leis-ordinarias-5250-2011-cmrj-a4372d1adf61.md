@@ -16,6 +16,7 @@ sha256_fonte: "bf5e0405081a77f6c2b29c06bd970bce4c130dc5ac6be364a3c6721ac174aed2"
 sha256_texto: "d9d4d023913902f393d8de6ab8c2c70e59e503fba30135cbeba97a0902077438"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5250, de 25 de março de 2011

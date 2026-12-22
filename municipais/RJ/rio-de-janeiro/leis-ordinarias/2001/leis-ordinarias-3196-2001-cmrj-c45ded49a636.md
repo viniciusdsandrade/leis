@@ -16,6 +16,7 @@ sha256_fonte: "ea58f9b8973ad5af9cb8c0f391bc574cabfbae164ebe7731958adbfae1d9170e"
 sha256_texto: "0988c4f5aacdfab8807062b0bc458155caff7f5db39278b0423c9d086d1c5c28"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3196, de 23 de março de 2001

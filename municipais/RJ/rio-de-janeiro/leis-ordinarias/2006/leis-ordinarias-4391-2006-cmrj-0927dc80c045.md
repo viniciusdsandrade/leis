@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/09
 sha256_fonte: "2fe8870c4b2d168ff7d225d06fc222d943fe9066a8704415e9f7cbc8a0893c70"
 sha256_texto: "23be4b1e98432a41e9227362fa9f957a9a2696aeae4c592fd0dd84c82aa66e38"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4391, de 11 de setembro de 2006

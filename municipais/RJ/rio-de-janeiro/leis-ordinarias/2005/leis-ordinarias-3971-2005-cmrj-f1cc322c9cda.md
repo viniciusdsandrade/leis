@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/F1
 sha256_fonte: "a94dfb6b4e6e6439677ba05b3a9fdd98917d64c98e2189eecacf65f821da8617"
 sha256_texto: "f4abcfc2bd75f373c9285fe5eff737170ed05e52b7749c144b89abe79d676889"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3971, de 5 de abril de 2005

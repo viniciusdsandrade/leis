@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/78
 sha256_fonte: "0577ee8c4525da2d5c5f3bb4f93087878796cc84fef1f2bff5a41677df2fae83"
 sha256_texto: "2a0a44d862eeccb45813632ca6375b2bd28b1b446d958aa7261a38be2cd0d2ed"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4262, de 9 de janeiro de 2006

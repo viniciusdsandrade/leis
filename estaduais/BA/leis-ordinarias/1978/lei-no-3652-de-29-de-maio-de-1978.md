@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-3652-de-29-de-maio-de-1978"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 6º da Lei nº 3.787, de 19 de dezembro de 1979"
+revogada: true
 ---
 # Lei Ordinária nº 3652, de 29/05/1978
 

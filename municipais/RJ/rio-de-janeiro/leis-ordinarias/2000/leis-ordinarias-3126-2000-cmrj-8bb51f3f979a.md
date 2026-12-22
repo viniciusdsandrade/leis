@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/8B
 sha256_fonte: "3958a5430204e920a2ae418de81f74be7d3171a90086d5097c21ea50f725a08b"
 sha256_texto: "e10f0ac93657b674feb62a5f3c9a0c7d5192d11ab50b37371ce743804c6b635a"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3126, de 1 de dezembro de 2000

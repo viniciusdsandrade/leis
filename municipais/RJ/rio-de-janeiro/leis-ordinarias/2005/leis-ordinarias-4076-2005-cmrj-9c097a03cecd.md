@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/9C
 sha256_fonte: "9f9354fd2f9d1a09dc2950b62039b16e56533ee245aa43d9cd6f8b2cc77cb138"
 sha256_texto: "c420dba33a748f4ae447fbed4c2d30d1ee02a57694ebdd858e97cb532c2bff9f"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4076, de 24 de maio de 2005

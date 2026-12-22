@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/68
 sha256_fonte: "bb2ae429cc822aba651648b3fbb5f1e7e076b933a4ef2eeed8ed333240dc5e84"
 sha256_texto: "4794bdefd801b70ae4b48ccb8f94d8231e52f783b4bf2b9e6cfc36ab62e2f41d"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3818, de 28 de julho de 2004

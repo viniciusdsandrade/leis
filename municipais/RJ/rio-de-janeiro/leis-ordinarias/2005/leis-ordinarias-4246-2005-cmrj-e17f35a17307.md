@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/E1
 sha256_fonte: "f1abf8dad8d2159138c709bb89339cd39b093476ca57c2823cc40cdd9f759b02"
 sha256_texto: "6ca1c966620faa6557e8af7e5b1c2ac0333d208ed9ebe2ec19fd116483b5c54e"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4246, de 16 de dezembro de 2005

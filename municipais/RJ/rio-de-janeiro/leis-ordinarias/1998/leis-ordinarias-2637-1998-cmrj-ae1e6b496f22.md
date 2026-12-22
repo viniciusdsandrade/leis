@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/AE
 sha256_fonte: "b2a7330dc9762eb869c0533e330568ac3fadf0517c7d04b56fb466c9c8fe3643"
 sha256_texto: "febe1184b824c90c333a1d5090b4801833099445e13e3185e54a11735bf1465a"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2637, de 26 de maio de 1998

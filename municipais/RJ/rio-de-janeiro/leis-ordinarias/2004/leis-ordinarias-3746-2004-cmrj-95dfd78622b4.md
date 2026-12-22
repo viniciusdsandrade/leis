@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/95
 sha256_fonte: "fc72be48cba3485639b3e46937a29b783851a98a4d23ee82b78c1cf3e93e2003"
 sha256_texto: "3579141d94de451b778feb8e0e545f9b4d59f2f363540e12d27e70652ee708bc"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3746, de 11 de maio de 2004

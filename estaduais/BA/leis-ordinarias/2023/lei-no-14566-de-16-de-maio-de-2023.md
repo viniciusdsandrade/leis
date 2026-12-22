@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: "DOE quarta-feira, 17 de Maio de 2023"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-14566-de-16-de-maio-de-2023"
 baixado_em: 2026-10-13
+situacao: "Revogada pela Lei 15.167 de 29 de maio de 2026"
+revogada: true
 ---
 # Lei Ordinária nº 14566, de 16/05/2023
 

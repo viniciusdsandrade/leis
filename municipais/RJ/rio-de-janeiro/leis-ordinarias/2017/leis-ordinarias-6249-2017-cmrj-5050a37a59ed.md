@@ -16,6 +16,7 @@ sha256_fonte: "ef13935681d5ef211ae9d87d2b4e54c0d816a380d79319995597c808d6bb5722"
 sha256_texto: "7134226c237712fa0cd6547d3e3bbef24b044b3336406f0bd545f4becbb8b032"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6249, de 19 de setembro de 2017

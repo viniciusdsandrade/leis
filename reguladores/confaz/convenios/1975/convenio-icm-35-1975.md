@@ -5,7 +5,6 @@ tipo: "Convênio ICM"
 numero: "35"
 data: 1975-11-05
 ementa: "Estende às saídas de gado ovino e carnes ovinas o tratamento tributário estabelecido para o gado bovino e carnes bovinas."
-revogada: null
 situacao_fonte: "Revogado a partir de 02.01.78 pelo Conv. ICM 35/77."
 versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
 publicacao: "Publicado no DOU de 13.11.75."
@@ -13,6 +12,8 @@ data_publicacao: "1975-11-13"
 fonte: "https://www.confaz.fazenda.gov.br/legislacao/convenios/1975/CV035_75"
 sha256_html_fonte: "4c2a21db423cb7e6b8754331b88555cedfdc7b2e9796874f931a142250f3a097"
 baixado_em: 2026-11-23
+situacao: "Revogado a partir de 02.01.78 pelo Conv. ICM"
+revogada: true
 ---
 # Convênio ICM nº 35, de 5 de novembro de 1975
 

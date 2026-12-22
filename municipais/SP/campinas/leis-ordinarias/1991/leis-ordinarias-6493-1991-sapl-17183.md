@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "c174961b73a27f37bb7ccf6ff983803149344cb9e60129c53358b288bfd73327"
 sha256_texto: "dfcf87fc8cd3e6de9aebe585ed55131de5f5f76d568df38b0dbfd8bc39b93fc6"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 7142"
+revogada: true
 ---
 
 # Lei nº 6.493, de 03 de junho de 1991

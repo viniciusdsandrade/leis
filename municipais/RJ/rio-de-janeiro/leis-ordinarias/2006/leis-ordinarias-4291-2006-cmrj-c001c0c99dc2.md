@@ -16,6 +16,7 @@ sha256_fonte: "fc06da41cfcc3b2b16320d49fd25da37f0e79930d8443926bfd574a269bbe236"
 sha256_texto: "20d65599e615e350c7e3eeb8a06dba8795019b363a3abc0bdadfcaa0e04b41e7"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4291, de 5 de abril de 2006

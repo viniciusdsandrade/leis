@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/83
 sha256_fonte: "184ab3fb5511feb15a6463ba41bb57159fa50b614c9a158070105d322990b1f7"
 sha256_texto: "8da75b2250282dfc02927a86e3ec43a61342409621b2e8d153c8b2f10a7414dd"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3025, de 5 de maio de 2000

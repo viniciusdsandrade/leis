@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/20
 sha256_fonte: "dff04a4c5ce3df44293355e93a29616618043ed093b0e35af9cbacb22be15393"
 sha256_texto: "1bc789216a29e84941e7a0052090ba079050699e5936a3575909e89d31c584e1"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3291, de 31 de outubro de 2001

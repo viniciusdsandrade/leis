@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/77
 sha256_fonte: "17955e329a4d145176a395cdd69cfab352ae1c014805f67a019be177621e3adc"
 sha256_texto: "34c7cb248fbf5c37068e4fd0c45570f7b329de337a412029c5bd88fde61b545d"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4758, de 23 de janeiro de 2008

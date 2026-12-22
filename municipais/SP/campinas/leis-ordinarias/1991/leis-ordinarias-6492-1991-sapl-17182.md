@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "f9a1a33879eecdf73c912e2251356470e29243698d3a5a0e45dd75d13a575a64"
 sha256_texto: "eb4bb27cff50393930c54c46bc5421ef6b82ed7f1a72f4c0b2ac2e4c6598ed72"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 8963"
+revogada: true
 ---
 
 # Lei nº 6.492, de 03 de junho de 1991

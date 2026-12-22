@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/03
 sha256_fonte: "001771858edc4db32a86ca8e2cb7a8007fcca5aeebeea1139b1205672e007f33"
 sha256_texto: "a7c3c6438654bbaf903017799690c7bc06665e7bc3d6a4fa4c876bd79d6d6600"
 baixado_em: "2026-10-28"
-revogada: null
+revogada: true
 ---
 
 # Lei Complementar nº 112, de 17 de março de 2011

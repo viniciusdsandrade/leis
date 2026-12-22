@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/E8
 sha256_fonte: "f155b8f8f8d9960ac0528f04a72bf9036fbceeacf6bb972ac033d3de944def5b"
 sha256_texto: "2e1b40c1a080a65ad95d7e4d772e61a1b286a5b5a96314e4da02862024afb9f9"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5090, de 6 de outubro de 2009

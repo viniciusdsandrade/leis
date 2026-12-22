@@ -16,6 +16,7 @@ sha256_fonte: "224a7328faacaa689eff3ffd077157c8c76d60e1ccb8c1e815c8c3042885d4be"
 sha256_texto: "63c4abb249f552af13de7f1019830737308793db973df1a53ef254129ebb2d98"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5113, de 12 de novembro de 2009

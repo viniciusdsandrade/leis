@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "eb9fb9a71e662c00a73d1ac69e7859c00e9a0b5c7610773ea975a312b68a724f"
 sha256_texto: "60c190bf07a54810b6a7e944507480691b34e3a439a669922336c3e2cb230a59"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 7857"
+revogada: true
 ---
 
 # Lei nº 7.003, de 21 de maio de 1992

@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-3935-de-06-de-novembro-de-1981"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 3º da Lei nº 4.191, de 07 de dezembro de 1982"
+revogada: true
 ---
 # Lei Ordinária nº 3935, de 06/11/1981
 

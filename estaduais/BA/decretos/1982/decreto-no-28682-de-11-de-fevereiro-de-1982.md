@@ -9,6 +9,8 @@ publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-28682-de-11-de-fevereiro-de-1982"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo Decreto n° 28.808 de 20 de maio de 1982"
+revogada: true
 ---
 # Decreto nº 28682, de 11/02/1982
 

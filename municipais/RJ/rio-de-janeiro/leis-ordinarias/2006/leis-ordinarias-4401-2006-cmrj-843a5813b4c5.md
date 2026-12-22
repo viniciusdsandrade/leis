@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/84
 sha256_fonte: "e1479c5f84de643736498500524fa560ef35deca204ef162f23f5035445fa68e"
 sha256_texto: "6b22bdf2d2a9942b2c74ea2ad107888ac69bed6eaebd4fa536b11d6a81eb927b"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4401, de 19 de setembro de 2006

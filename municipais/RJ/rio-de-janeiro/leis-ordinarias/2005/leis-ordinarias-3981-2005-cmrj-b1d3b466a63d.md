@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/B1
 sha256_fonte: "b82c66a1b71599fe5eb6978596b3d53b3aa53817abd8bd2a26bb53db6a2568a9"
 sha256_texto: "d10d746821022b1f664553b2e1b15aea4cd99c64725c8a18645d68137a48d785"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3981, de 8 de abril de 2005

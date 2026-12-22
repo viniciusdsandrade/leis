@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "14596205c50e13391ddfa753a2c6b7b8a0864ed17dfe03ade8dc80e7bf3e1af1"
 sha256_texto: "8f1f24fb915a8ae6006914abf9bf76e3d17a27f223d0db89bb0460a2a07b11bc"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei n° 6642"
+revogada: true
 ---
 
 # Lei nº 6.330, de 14 de dezembro de 1990

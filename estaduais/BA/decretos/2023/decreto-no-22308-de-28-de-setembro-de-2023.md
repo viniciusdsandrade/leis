@@ -9,7 +9,8 @@ publicacao: "DOE sexta-feira, 29 de Setembro de 2023"
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-22308-de-28-de-setembro-de-2023"
 baixado_em: 2026-10-16
-revogada: null
+situacao: "Revogado pelo Decreto 22.902 de 09 de julho de 2024"
+revogada: true
 ---
 # Decreto nº 22308, de 28/09/2023
 

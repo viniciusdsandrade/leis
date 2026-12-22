@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/A1
 sha256_fonte: "6d0f2014c09b2c05a462f1df1502630ce4faa618dc1e677499d60fb6c497dc81"
 sha256_texto: "d53f7fbaa537ea80fa072315a33cef169c384fd827db8bf14d6ae307326a8f68"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3077, de 27 de julho de 2000

@@ -16,6 +16,7 @@ sha256_fonte: "96bc1483901195ce65a669715beab767f209a8bb716f55cbabe8ed9cbaff4334"
 sha256_texto: "04b3d170219e37c184242a8be9da5adb4e1c42161187c647fc244f5912cabc78"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5506, de 17 de agosto de 2012

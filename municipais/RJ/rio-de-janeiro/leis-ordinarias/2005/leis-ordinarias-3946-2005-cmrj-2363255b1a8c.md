@@ -16,6 +16,7 @@ sha256_fonte: "08524790759d598d6eb4765577a1425a5c2f2a641cd08bb16402ac4cea8dd7b3"
 sha256_texto: "110e32c3afb3eb0f64281f378be575409bd18a605e374a65f9f00979b5e8806d"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3946, de 16 de março de 2005

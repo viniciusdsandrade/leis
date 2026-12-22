@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/64
 sha256_fonte: "3899d515724fcd0734883f97bb5cb2aeac88b169cfcd8e2d5d3a99bc5d728c46"
 sha256_texto: "6cee4ff0e85b8fc3556a5bc04abbc38b7c23c2ed9d93c63b5b495ec1b673bf63"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4432, de 14 de dezembro de 2006

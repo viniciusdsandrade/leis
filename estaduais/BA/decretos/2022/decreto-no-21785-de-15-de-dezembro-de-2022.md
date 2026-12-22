@@ -9,7 +9,8 @@ publicacao: "DOE sexta-feira, 16 de Dezembro de 2022"
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-21785-de-15-de-dezembro-de-2022"
 baixado_em: 2026-10-16
-revogada: null
+situacao: "Revogado pelo Decreto nº 23.109 de 09 de outubro de 2024"
+revogada: true
 ---
 # Decreto nº 21785, de 15/12/2022
 

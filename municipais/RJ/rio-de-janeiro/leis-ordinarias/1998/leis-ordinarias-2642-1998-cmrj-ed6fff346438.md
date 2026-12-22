@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/ED
 sha256_fonte: "777231a84bd5b1262a4b49d9563f7ba3aae625d7cafc3924a722f02c29fa8aa9"
 sha256_texto: "3c1b422d9d1e43e1f7b31c9fdf43cbd9efac87c0bea6c0700cdc0e7b251aea80"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2642, de 27 de maio de 1998

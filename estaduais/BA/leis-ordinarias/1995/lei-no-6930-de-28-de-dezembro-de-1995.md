@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-6930-de-28-de-dezembro-de-1995"
 baixado_em: 2026-10-13
+situacao: "Revogado pela Lei nº 14.637 de 29 de novembro de 2023"
+revogada: true
 ---
 # Lei Ordinária nº 6930, de 28/12/1995
 

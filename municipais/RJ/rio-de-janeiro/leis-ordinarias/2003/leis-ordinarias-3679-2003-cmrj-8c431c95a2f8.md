@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/8C
 sha256_fonte: "1695c1876172654a7220ee745c586707224d7a9a5bd0bf6012c31a31a82d067b"
 sha256_texto: "826e9cb84e4a84cceca7e09554dd5cc265ae5342b7595b442adab7ae5f2d8606"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3679, de 7 de novembro de 2003

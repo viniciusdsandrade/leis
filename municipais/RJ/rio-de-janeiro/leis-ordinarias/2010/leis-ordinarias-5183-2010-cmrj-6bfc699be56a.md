@@ -16,6 +16,7 @@ sha256_fonte: "3aa66f6e30e4109263ca37fa5c0e203595ca3de68a9693faf4d160c462f748d2"
 sha256_texto: "ab90727a0177a6542cfcda8176be216bf228a836a7c3a3d4df44c34214867fb7"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5183, de 7 de junho de 2010

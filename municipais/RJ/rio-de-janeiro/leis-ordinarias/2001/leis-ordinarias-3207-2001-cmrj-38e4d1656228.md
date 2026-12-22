@@ -16,6 +16,7 @@ sha256_fonte: "ca8825613f2b75d99be76c9a0c6e626cbbd34a037850dee5ba52b2697242e8b5"
 sha256_texto: "7f33a46993ec10fb8614df17f59f43e85505acb2467f003e603e0322254aeb27"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3207, de 30 de março de 2001

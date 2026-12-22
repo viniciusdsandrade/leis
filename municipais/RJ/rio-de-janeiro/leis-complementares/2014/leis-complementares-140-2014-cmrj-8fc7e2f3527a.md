@@ -16,6 +16,7 @@ sha256_fonte: "296d1e46de9335d8f4985860a0129c7cfdf22d6c9a2b317a8a52feb02122c963"
 sha256_texto: "c38335ac0160ef0c2ec7b5272cd00d3bc01179f44354ea4c08c63d5b2d8cc921"
 baixado_em: "2026-10-28"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Complementar nº 140, de 20 de junho de 2014

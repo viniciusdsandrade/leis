@@ -16,6 +16,7 @@ sha256_fonte: "d27c1a5f89fd5577f8ecea203daef493f58d86461eeeefb349c6725f70074888"
 sha256_texto: "4531bd63b6057c837f2507b8472e061d40d625f7aecb42ec8bd437342ab79841"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3860, de 29 de novembro de 2004

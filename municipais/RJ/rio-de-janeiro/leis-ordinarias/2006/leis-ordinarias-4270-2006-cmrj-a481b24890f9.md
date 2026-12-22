@@ -16,6 +16,7 @@ sha256_fonte: "f4eb7e068948479a9b51b9e82a9b94c7675bc9e5efbe452cd124723409edc1d5"
 sha256_texto: "1b7acaf5229b0d19d8f0bfc74e41f0ba110addf115d03816db38c39fb83d1ddf"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4270, de 13 de janeiro de 2006

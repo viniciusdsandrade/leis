@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/BF
 sha256_fonte: "66c35ef7a7094cebf44074a3a92da85a1c1d6e58837654d47906772ec1e113cd"
 sha256_texto: "6cb27269e03cb1226ecb62e0b66650f68f4ef5e9cb872d846ff522173e772317"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4935, de 1 de dezembro de 2008

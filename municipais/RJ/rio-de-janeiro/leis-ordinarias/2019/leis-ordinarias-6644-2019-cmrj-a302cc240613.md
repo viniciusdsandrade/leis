@@ -16,6 +16,7 @@ sha256_fonte: "83e3629b851cb01b5bb8d7a9942595dc753a31126861bf37face2d0a85147423"
 sha256_texto: "30cad81d217f0681e611d7294d36332560e6545e25d23b5b19a8e8a5aa5a7a62"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6644, de 24 de setembro de 2019

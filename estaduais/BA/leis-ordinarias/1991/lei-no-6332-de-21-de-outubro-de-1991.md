@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-6332-de-21-de-outubro-de-1991"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 4º da Lei nº 6.981, de 25 de junho de 1996"
+revogada: true
 ---
 # Lei Ordinária nº 6332, de 21/10/1991
 

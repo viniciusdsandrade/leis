@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/8B
 sha256_fonte: "c9f1960d635cfd9d8cce9954f5b96af8f6eb41e519158016f665f3b410cf7860"
 sha256_texto: "43e8031888404b68f782821aec6ae0591105475b75af7be83690ac1a92cf0432"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4395, de 12 de setembro de 2006

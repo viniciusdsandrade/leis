@@ -16,6 +16,7 @@ sha256_fonte: "0d476c03c44075ea26774d72679205bdce7816a8acad79d8dcccd0f1d691628c"
 sha256_texto: "0127ef7d52c2c61f23f1996514a84415c9d90293900c0ceb5861b5a08f151c87"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3956, de 16 de março de 2005

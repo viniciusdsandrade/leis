@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/7E
 sha256_fonte: "4f4e542eb7ba2628a6554cf79733431e8446077670e69942c264b0c2c9783a29"
 sha256_texto: "9bd2fcbef7d2d7a32dc455dd1a83189c9e8fde947040f9111aceb1d02d2b6bbb"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3098, de 13 de setembro de 2000

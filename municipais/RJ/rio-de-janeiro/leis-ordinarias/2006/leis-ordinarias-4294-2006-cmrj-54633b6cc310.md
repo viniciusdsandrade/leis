@@ -16,6 +16,7 @@ sha256_fonte: "645c2c67cc0b3790de746e5f9902999dda7eec16b662d75825b6cfa682056c83"
 sha256_texto: "234625dea5ca2204fc6d59cd19e32c36d9122cba3d4103ed0970c066c7d9f06a"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4294, de 5 de abril de 2006

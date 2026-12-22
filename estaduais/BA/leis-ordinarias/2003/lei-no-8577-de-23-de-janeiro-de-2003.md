@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-8577-de-23-de-janeiro-de-2003"
 baixado_em: 2026-10-13
+situacao: "Revogado pelo Decreto nº 19.207 de 30 de agosto de 2019"
+revogada: true
 ---
 # Lei Ordinária nº 8577, de 23/01/2003
 

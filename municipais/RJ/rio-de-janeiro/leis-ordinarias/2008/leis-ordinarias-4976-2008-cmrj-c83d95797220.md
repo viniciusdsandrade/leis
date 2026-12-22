@@ -16,6 +16,7 @@ sha256_fonte: "91228bf4e0b42a6853fea554e4294e061051076adb58614ded7219b93abe15c6"
 sha256_texto: "536e1fb4bd5e6bbfa14333eae8a568f80a4ae5b35b123b88ead0b6b162329289"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4976, de 3 de dezembro de 2008

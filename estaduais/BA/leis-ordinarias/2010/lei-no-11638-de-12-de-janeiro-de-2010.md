@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-11638-de-12-de-janeiro-de-2010"
 baixado_em: 2026-10-13
+situacao: "Revogada pela Lei nº 13.376 de 24 de setembr de 2015"
+revogada: true
 ---
 # Lei Ordinária nº 11638, de 12/01/2010
 

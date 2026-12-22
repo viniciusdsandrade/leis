@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/20
 sha256_fonte: "536e948a1d120ae82fc28683f5c739a4cd793f4e7e1f27efc5127a8708110895"
 sha256_texto: "f816ed7892a10e564f592470f83e2e65f568e9d833fc18658fe9479cf7e21270"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5150, de 15 de abril de 2010

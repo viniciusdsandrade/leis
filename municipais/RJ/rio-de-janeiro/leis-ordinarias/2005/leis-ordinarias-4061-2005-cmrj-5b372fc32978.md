@@ -16,6 +16,7 @@ sha256_fonte: "5939275750eecc142dbdd43610c2cab146e1b30691d218c23a04685cc52aba53"
 sha256_texto: "9b8734fba6791879e035ace190cd6b9cf8a886db3e1924d32b7da8427c5d2459"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4061, de 24 de maio de 2005

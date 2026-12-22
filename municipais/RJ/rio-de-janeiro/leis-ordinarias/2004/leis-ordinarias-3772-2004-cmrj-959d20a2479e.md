@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/95
 sha256_fonte: "3ffb44f13db1c999dd96090ab2cdd5d76c420695b96493f872c3247108890b00"
 sha256_texto: "2891e7c389987418e4fc811ff418b35425f3aeaf30716612235daa4a0a40157e"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3772, de 15 de junho de 2004

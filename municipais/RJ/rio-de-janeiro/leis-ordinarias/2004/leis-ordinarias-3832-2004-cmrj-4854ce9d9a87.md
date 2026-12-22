@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/48
 sha256_fonte: "6b9557704ee42b37e9509f92ed8df248801c5147b56f8732eeb22bf9e709f961"
 sha256_texto: "e91bcfc824d822d4c299b351d2921862fc0039223b2adea4a84dd6ceec1975c4"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3832, de 9 de setembro de 2004

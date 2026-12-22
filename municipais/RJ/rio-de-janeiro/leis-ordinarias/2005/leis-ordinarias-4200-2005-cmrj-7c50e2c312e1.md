@@ -16,6 +16,7 @@ sha256_fonte: "8d1740469da3cea5cf92ac284ae78172590195d3c5a5087ff069b050e5b996ef"
 sha256_texto: "2c4f387e0a232165616a46edd26df318a89f597108078757c567eedcce4fd0ce"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4200, de 13 de outubro de 2005

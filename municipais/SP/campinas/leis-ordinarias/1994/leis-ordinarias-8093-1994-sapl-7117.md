@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "297a7fd1f800fe67afcc7aebbed6ddb7ab11f7f0029c1c249afe26b066e048ef"
 sha256_texto: "76cbf4901fac4f312d125c5371c78f2f52bd61bb3c9352d4cfda2bf12dc4f7f3"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 9.313"
+revogada: true
 ---
 
 # Lei nº 8.093, de 07 de dezembro de 1994

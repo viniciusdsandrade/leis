@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-313-de-16-de-agosto-de-1950"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 7º da Lei nº 848, de 13 de outubro de 1956"
+revogada: true
 ---
 # Lei Ordinária nº 313, de 16/08/1950
 

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/1A
 sha256_fonte: "9123c8b88fd7ffc97972919b5b261b0173d31e2e5c3a91072ba524fb794affb6"
 sha256_texto: "61ab8baa58f1ae2bad7941206ae357ffd82c14c00d387bb3ed0ba6d0ca13916e"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4009, de 20 de abril de 2005

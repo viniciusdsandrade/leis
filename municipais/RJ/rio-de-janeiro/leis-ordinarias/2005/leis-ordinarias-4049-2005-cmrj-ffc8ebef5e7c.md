@@ -16,6 +16,7 @@ sha256_fonte: "5f2d8b7439d42a96424e94a4c9cd9ae6bd9eae87ec547e8bcd7c4053d37c0472"
 sha256_texto: "d66e2a00cff5d78fab1f36f2f92d6618e34b4538ded892abe5d8cd452127404c"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4049, de 18 de maio de 2005

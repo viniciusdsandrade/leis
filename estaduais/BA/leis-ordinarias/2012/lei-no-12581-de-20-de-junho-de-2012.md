@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-12581-de-20-de-junho-de-2012"
 baixado_em: 2026-10-13
+situacao: "Revogada pela Lei 14.260 de 16 de abril de 2020"
+revogada: true
 ---
 # Lei Ordinária nº 12581, de 20/06/2012
 

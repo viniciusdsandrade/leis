@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/7D
 sha256_fonte: "997901c6b5d993b60cfd974b7250ed7267655acb7b18606bae8a4a80d9f485d6"
 sha256_texto: "815ca410974b786e1bf39a11d08ffede9d9eede429fdc055af180ee94927c7ba"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4898, de 17 de setembro de 2008

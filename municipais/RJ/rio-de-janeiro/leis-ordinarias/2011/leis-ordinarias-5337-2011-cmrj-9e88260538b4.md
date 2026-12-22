@@ -16,6 +16,7 @@ sha256_fonte: "4e76aab3e2b307d96d50a1c754b32744f99bdc655f50e9a726bc37dfdd6cdacf"
 sha256_texto: "6f15da785b028e730f38f21b3e1aeb9dc8904c4d5409b0360ff5549b86140f7e"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5337, de 19 de dezembro de 2011

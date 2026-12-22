@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/62
 sha256_fonte: "064accd8caab155c31f056ae697d4c2d8e8e92abf0b64a62763e810955025d4b"
 sha256_texto: "07cae1c05e27463d4214c82e4fa176a289268dee8c97af7611ccc5e8017083ac"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5184, de 9 de junho de 2010

@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-4800-de-22-de-agosto-de-1988"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 57 da Lei nº 8.971, de 05 de janeiro de 2004"
+revogada: true
 ---
 # Lei Ordinária nº 4800, de 22/08/1988
 

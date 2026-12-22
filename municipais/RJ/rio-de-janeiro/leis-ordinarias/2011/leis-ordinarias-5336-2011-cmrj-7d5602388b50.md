@@ -16,6 +16,7 @@ sha256_fonte: "8cdd0f9bf63f06a6137b4a9ef48912aaead311d39f2b3f4b03ff749d534aa199"
 sha256_texto: "4073c7333e82ddd375c335577614255a9457f48bff23454f91b401a5c8ef8606"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5336, de 19 de dezembro de 2011

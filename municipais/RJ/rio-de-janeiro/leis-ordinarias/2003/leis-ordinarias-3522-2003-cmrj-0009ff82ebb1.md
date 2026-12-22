@@ -16,6 +16,7 @@ sha256_fonte: "fb50fa70b62d10e93c7ed60c8aec3ac1ef5b9a22e15532f3c4186e8e5034fa2e"
 sha256_texto: "52877206bb381300facdd4b787acdb73bfb71aeaa73ac4dcd90a8d3458a11b2f"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3522, de 25 de março de 2003

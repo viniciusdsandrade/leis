@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/06
 sha256_fonte: "ae91cf6687665a94005348aa80f3050be7e4932ada5e3b17eeeaaae2f313b743"
 sha256_texto: "041e287f0be33c374aba2346aea52c056ac885b6071ce4d9a77fafa882fd55a9"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3824, de 30 de agosto de 2004

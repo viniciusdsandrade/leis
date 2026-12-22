@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/F8
 sha256_fonte: "702da9ef6452a5c39af07893d497a5b54c4817495c6cfbd87edfafe39f12b722"
 sha256_texto: "2ac0511b7721403ad7eba92b5fc748b022617f7457a8593198af902dabc8bdb6"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 6670, de 11 de dezembro de 2019

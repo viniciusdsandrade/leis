@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/46
 sha256_fonte: "db1a564fa9cf9ab8d0e1889ddae5794a7ed9f5dbe9297020cb318695c47751e7"
 sha256_texto: "da605c03238bbb8eceb79eb1ddbb391c6668cf1417afd43ffa347490299536a7"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3501, de 16 de janeiro de 2003

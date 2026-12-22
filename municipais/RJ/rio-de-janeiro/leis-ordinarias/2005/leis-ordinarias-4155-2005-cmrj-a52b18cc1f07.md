@@ -16,6 +16,7 @@ sha256_fonte: "c1d1147f936bcef600fcbc1585942a628c4c2e56b8b6e1d20e4272c3172c87ad"
 sha256_texto: "28aa83161cc7205e8867e32ec57a9b044414876925e69b14f171375df942ed9f"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4155, de 17 de agosto de 2005

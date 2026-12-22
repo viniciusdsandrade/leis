@@ -16,6 +16,7 @@ sha256_fonte: "13339c853a6bd9416b911b254eaf0a61111c2c0b551e6ec92daecc0233665dc7"
 sha256_texto: "95101d79edf0bbd18986beeee3e3ab03fa3205ddedc34cfbbf211b6d884042de"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 7149, de 26 de novembro de 2021

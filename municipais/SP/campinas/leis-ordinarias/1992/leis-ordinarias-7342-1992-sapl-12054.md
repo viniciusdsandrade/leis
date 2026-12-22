@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "6d90cd9b806953255225eda947152aeb84b3c1946391875b4433a5cabf0c9c25"
 sha256_texto: "518e52214e627abd5d8012afc292a321e08e63fbdbd0f5f629e31cae3bfb03cd"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 9624"
+revogada: true
 ---
 
 # Lei nº 7.342, de 01 de dezembro de 1992

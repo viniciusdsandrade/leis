@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/08
 sha256_fonte: "1e4621b25531ce74cb07bc0470e689c04cf40adf9bab2167ffb129336f6d00ad"
 sha256_texto: "c1721a14e2c52402794a3c6300217a3cec3bf377c60cfc820a867d6cf23d7016"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4531, de 27 de junho de 2007

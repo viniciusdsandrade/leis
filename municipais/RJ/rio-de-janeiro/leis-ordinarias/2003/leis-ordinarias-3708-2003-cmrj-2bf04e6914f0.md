@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/2B
 sha256_fonte: "3b2c18fc7c5d6026cab03310d0f05cba5c8b83ce53169f7cf7e5999bdee07e49"
 sha256_texto: "0165f57f03c58b8452d909c0299464c1d50eda6a39450f7bc71aadfc8fe301a4"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3708, de 12 de dezembro de 2003

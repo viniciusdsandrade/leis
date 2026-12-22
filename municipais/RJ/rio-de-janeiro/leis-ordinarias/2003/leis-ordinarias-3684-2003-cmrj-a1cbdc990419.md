@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/A1
 sha256_fonte: "f8d9b3dc7be2877d77d2f227c1a4c2cbfea04f743dcec20b12a52cdae335d3b8"
 sha256_texto: "2ae6033b6c5e6f63c1cd223dae1d2358cf4827b76dfd374bdae4891f15f849d5"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3684, de 7 de novembro de 2003

@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "6aa71ba96be8a93c53c02dad52fe63ef6e4ccd97b01efde4fe55228d3f28272e"
 sha256_texto: "ea9eec4869c31d92487a879e1a0b8a667271cb9a47a4b30a83cd90865d58cffd"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 7857"
+revogada: true
 ---
 
 # Lei nº 6.274, de 14 de setembro de 1990

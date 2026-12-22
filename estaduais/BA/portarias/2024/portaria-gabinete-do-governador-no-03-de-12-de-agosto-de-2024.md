@@ -6,10 +6,11 @@ numero: "03"
 data: 2024-08-12
 ementa: ""
 publicacao: "DOE terça-feira, 13 de Agosto de 2024"
-revogada: null
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/portaria-gabinete-do-governador-no-03-de-12-de-agosto-de-2024"
 baixado_em: 2026-11-14
+situacao: "Revogada pela Portaria 03 de 06 de agosto de 2025"
+revogada: true
 ---
 # Portaria nº 03, de 12/08/2024
 

@@ -16,6 +16,7 @@ sha256_fonte: "99151b292a0a8ae98276807d5a272463ed6b7d79d5352604ab3f93908cd96132"
 sha256_texto: "6749fa8af95f3a5a6a48f4233f1e9e3cbe3320f2c098fa212fda0523d7ee6203"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3246, de 9 de julho de 2001

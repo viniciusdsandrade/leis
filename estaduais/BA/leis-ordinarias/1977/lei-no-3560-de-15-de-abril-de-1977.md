@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-3560-de-15-de-abril-de-1977"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 5º da Lei nº 4.256, de 24 de maio de 1984"
+revogada: true
 ---
 # Lei Ordinária nº 3560, de 15/04/1977
 

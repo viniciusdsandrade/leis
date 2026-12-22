@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/3F
 sha256_fonte: "b1670ef1268d3568dc97be2fd2cd56346fd4cb93c190a9a6def9afa7ed78271f"
 sha256_texto: "ea2fbf9a333168d15bad1d42841cd4939f77226396c0d327b142bde07bdb05b6"
 baixado_em: "2026-10-28"
-revogada: null
+revogada: true
 ---
 
 # Lei Complementar nº 91, de 27 de novembro de 2008

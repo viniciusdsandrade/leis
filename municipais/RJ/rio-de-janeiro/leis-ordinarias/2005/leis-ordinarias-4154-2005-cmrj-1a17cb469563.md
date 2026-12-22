@@ -16,6 +16,7 @@ sha256_fonte: "361f025cd19a16086a5b14a3503bb9e6d43dcd53f7bc799b727627ca73819f8c"
 sha256_texto: "5aafa6192bffcdc38c3ceab8f9b70a8b8d981ceacb0ca77fb571bb82c851e914"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4154, de 10 de agosto de 2005

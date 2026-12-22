@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/F5
 sha256_fonte: "29c1450b9a25091a571f545dbd3ae2baa5854c61137f0cd69ecc62270bb197eb"
 sha256_texto: "7dd4de061fd81cab96fbe633a5e880cd7dc2291428604725d6695f076db6d017"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2890, de 18 de outubro de 1999

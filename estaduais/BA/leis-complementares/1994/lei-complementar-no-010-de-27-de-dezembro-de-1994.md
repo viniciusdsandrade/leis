@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: "DOE quarta-feira, 28 de Dezembro de 1994"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-complementar-no-010-de-27-de-dezembro-de-1994"
 baixado_em: 2026-10-13
+situacao: "Revogado pela Lei Complementar 53 de 31 de agosto de 2022"
+revogada: true
 ---
 # Lei Complementar nº 010, de 27/12/1994
 

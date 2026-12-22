@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/11
 sha256_fonte: "5621605c1265ee214745cce9ab686353f3029a8cfdb766aa9951c1ea26053b63"
 sha256_texto: "8ea831dde3cfec5472ea99355a4ea08b2783d4576122f7737188254ab3a65719"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3389, de 6 de maio de 2002

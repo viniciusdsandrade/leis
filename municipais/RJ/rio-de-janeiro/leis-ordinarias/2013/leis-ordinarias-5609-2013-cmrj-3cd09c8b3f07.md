@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/3C
 sha256_fonte: "6a768915697c751b7319237f44b9a9cd25a193e8e600cdd3a4dbcd87bb907cfa"
 sha256_texto: "1c33d97db862d077fae23718c9c89fd899b5db093e40b20339ec874172804d73"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5609, de 12 de julho de 2013

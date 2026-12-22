@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/6E
 sha256_fonte: "39761306a54e83c582c5a28f11db4f3d07137a8f4267b387c1a65ed3b2cb3108"
 sha256_texto: "5575d134da12ae57177c42f0a0e4c6fc2809041600145b826922e84d84a53fb1"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3646, de 17 de setembro de 2003

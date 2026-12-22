@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/D8
 sha256_fonte: "0d8fa2415991eee62cdc87828ec220a9bca2617b0e9f1a32cb85d7478eebc3de"
 sha256_texto: "83fe5ba0403d908a3b6be53a8a65961bd3581118e6d3c56b4531347c1167ce1a"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3849, de 18 de novembro de 2004

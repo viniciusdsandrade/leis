@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-4823-de-18-de-janeiro-de-1989"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 37 da Lei nº 7.879, de 29 de junho de 2001"
+revogada: true
 ---
 # Lei Ordinária nº 4823, de 18/01/1989
 

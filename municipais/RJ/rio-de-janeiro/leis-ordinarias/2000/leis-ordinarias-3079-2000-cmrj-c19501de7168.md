@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C1
 sha256_fonte: "7a1a181fb0b7afa42d6e0b6fd472468beede2c931ba5bd084a7c9a5798eaca9d"
 sha256_texto: "9788e1f6b90d0508d2289e0fb6feee59f4491c53ac136cf811f88305e221e02a"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3079, de 28 de julho de 2000

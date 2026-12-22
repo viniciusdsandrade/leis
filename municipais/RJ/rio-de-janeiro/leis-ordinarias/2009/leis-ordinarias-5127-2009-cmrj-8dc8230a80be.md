@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/8D
 sha256_fonte: "f52775d725b2e5fe4464f2492bffc3533c79c3a2cd853145849ebfab5ecb5015"
 sha256_texto: "33c23ced34994b315b5459466c03e589fd5062cccc053a69c8c19b1378eeee3a"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5127, de 14 de dezembro de 2009

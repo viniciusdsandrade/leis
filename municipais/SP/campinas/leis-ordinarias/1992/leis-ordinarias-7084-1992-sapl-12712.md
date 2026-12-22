@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "f668ace35b72fac8f3078a818dd34180095b42d3be174b660c1cab2ca1b38c99"
 sha256_texto: "eebf93e0ad3da71db583127b4980d77835aa5a4d9550a712f257483d1889c191"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 7887"
+revogada: true
 ---
 
 # Lei nº 7.084, de 16 de julho de 1992

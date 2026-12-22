@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/8D
 sha256_fonte: "5a20cb512357e7fc2b8b4999abccccfa9a2a2746439688b7d81951a6fe0b04ed"
 sha256_texto: "17c6a590d09a69e16227b0c14b2dd91caff0926f2db40991d0eefcb9f1fc7c4c"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 6336, de 2 de maio de 2018

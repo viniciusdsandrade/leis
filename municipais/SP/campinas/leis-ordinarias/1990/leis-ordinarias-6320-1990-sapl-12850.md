@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "22801dce48e070f54a00a4abbc55dcf14d2e7a2a9f4b9e8b4601609ce781721a"
 sha256_texto: "2fe49407b4be66046d04f8c43fef81e5883d06971ca33b5d48efb2569e1e941c"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 8165 de 19/25/94"
+revogada: true
 ---
 
 # Lei nº 6.320, de 11 de dezembro de 1990

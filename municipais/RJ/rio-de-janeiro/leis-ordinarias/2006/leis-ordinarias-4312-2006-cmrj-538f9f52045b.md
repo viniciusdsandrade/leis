@@ -16,6 +16,7 @@ sha256_fonte: "79e93ef98e40576aaf0ec5738968b20c33b5be6db6a3e091620ca86bf0b0928b"
 sha256_texto: "298449526c4a9d0b539c402ae28a9cefc93d73ee2d871f988759d3e5e7b7e0a0"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4312, de 19 de abril de 2006

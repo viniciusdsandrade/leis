@@ -9,6 +9,8 @@ publicacao: "DOE sexta-feira, 25 de Janeiro de 1980"
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-27186-de-24-de-janeiro-de-1980"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo Decreto nº 31.647 de 02 de maio de 1985"
+revogada: true
 ---
 # Decreto nº 27186, de 24/01/1980
 

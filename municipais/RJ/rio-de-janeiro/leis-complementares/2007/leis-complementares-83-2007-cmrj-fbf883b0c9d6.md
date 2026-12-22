@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/FB
 sha256_fonte: "4bc3011b42e933f4c4026a4324abc351e64e4acccdc2a99b85622b50dd1ab91d"
 sha256_texto: "bf34b8a2167d5f5c54358aa4a1bef20bcc5bf8a4a4d3242015eb45b519fd1f85"
 baixado_em: "2026-10-28"
-revogada: null
+revogada: true
 ---
 
 # Lei Complementar nº 83, de 19 de junho de 2007

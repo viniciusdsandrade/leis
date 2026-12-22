@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/78
 sha256_fonte: "3c10654a11f7a30f962f1fb33ed99716266715922e1124a80bd66ef90f328d75"
 sha256_texto: "01f769b7d26788fa86a16a34519fcae6df7a53d2343416118aa1fd4cab541b01"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4527, de 15 de junho de 2007

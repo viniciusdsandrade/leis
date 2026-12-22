@@ -16,6 +16,7 @@ sha256_fonte: "152be2f6f206387c95ab99738e018a9d87ee6f3b946fd243bfb7a76f614760d1"
 sha256_texto: "f88453c93a5c3ff7ff5ab5931699118f00f860e9635645cf596d2082b7c86e22"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 7446, de 6 de julho de 2022

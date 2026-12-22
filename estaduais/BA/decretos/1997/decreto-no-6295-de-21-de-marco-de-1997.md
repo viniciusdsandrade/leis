@@ -9,6 +9,8 @@ publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-6295-de-21-de-marco-de-1997"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo art. 3º do Decreto nº 8.247, de 08 de maio de 2002"
+revogada: true
 ---
 # Decreto nº 6295, de 21/03/1997
 

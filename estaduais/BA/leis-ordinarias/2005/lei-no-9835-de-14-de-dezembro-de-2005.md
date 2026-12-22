@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-9835-de-14-de-dezembro-de-2005"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 62 da Lei nº 12.044, de 04 de janeiro de 2011"
+revogada: true
 ---
 # Lei Ordinária nº 9835, de 14/12/2005
 

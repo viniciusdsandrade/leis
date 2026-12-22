@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/48
 sha256_fonte: "9ed02db93b27554235298004e19b210cee9f6d37b854c376f5c06ffee25cf9ca"
 sha256_texto: "076ba41934485988595699ef6e0674298ce9215328ae2bf8bf4193e9fe676b83"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 6501, de 26 de março de 2019

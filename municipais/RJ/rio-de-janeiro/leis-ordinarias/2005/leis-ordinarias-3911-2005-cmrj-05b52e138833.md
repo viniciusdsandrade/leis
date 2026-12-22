@@ -16,6 +16,7 @@ sha256_fonte: "c2a3ee59227abb35318540513f18e0a813860ae089c822d52b79bd092071ce03"
 sha256_texto: "58ca0ddbef3c458c811886a27319dcea5f2c4a0c6d987e8bb1dd9cd140c1ee2a"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3911, de 10 de março de 2005

@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "93e1202bf37de7cfb1e9369926929ae4d9b8278a737b7bd14e0d662712de0f43"
 sha256_texto: "02712c68ceee6811427463b3ec77b0004c45c19a0e9778aa70bce57d2ae711fb"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 10296 de 28 de outubro de 1999"
+revogada: true
 ---
 
 # Lei nº 7.288, de 23 de novembro de 1992

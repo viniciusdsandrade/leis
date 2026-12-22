@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/81
 sha256_fonte: "d6513e8eadee4d10c23d5a56eef7ad2ced7cd53aee891a35619a907c8153b08e"
 sha256_texto: "932f85f1a64e9caa08c660918b95f6d54c8676494dc531b2d1f62443d747f92d"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4539, de 6 de julho de 2007

@@ -16,6 +16,7 @@ sha256_fonte: "282855fc9ced6733cb06d481bd7ce7f0d36a3f309651373d2e3cf434a1296f6d"
 sha256_texto: "a0c92add00d0b28f5bbb4d0ab35bef6f81ce3ac63fa7136081f6f227f2a0d253"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 8211, de 5 de dezembro de 2023

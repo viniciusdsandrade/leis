@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C4
 sha256_fonte: "16815622786abaf1367f4ad7c7f6720e1cea80f8616df3a81cce27fce2fb1d53"
 sha256_texto: "131dcc9764930d00313a8917e41c5563ee6e31e3949720cdfde09fdab4751dbf"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5185, de 9 de junho de 2010

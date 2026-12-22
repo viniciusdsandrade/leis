@@ -16,6 +16,7 @@ sha256_fonte: "6659d4145bff1f467a1eab122cd8edcd7b8d60bba12bab91ca45d6d88d55b950"
 sha256_texto: "affd4522024be0a92ed3ef43b0ee637d5539d9bba85c840a5ad46870fe0772d1"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3947, de 16 de março de 2005

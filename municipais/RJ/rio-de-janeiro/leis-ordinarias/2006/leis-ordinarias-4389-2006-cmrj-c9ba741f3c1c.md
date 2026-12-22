@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C9
 sha256_fonte: "195680afa4d129a9ffc2fefbe8bcfdfa6ebd14551367353cce1e765b879a0b76"
 sha256_texto: "37c33cea06360717a4a73e1f8f1dba45e86666fa7f93b1f68701e87a9186c4ac"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4389, de 1 de setembro de 2006

@@ -16,6 +16,7 @@ sha256_fonte: "ce0c3999ee96f6fc193eefe2e3bedb3a950b21df56e29622d4f7fa39ff6582a8"
 sha256_texto: "35fd08abbe0ab9adc514f7e01bc779f1c60bb28e5aa1b7c96e8fadd6a9f98d29"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6364, de 29 de maio de 2018

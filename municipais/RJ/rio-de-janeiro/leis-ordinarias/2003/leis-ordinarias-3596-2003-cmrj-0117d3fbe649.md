@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/01
 sha256_fonte: "22cf2becfbd6f30855dc13593becd63d07253ace80b430f6d5f55865b63d3668"
 sha256_texto: "c313883f44ab09d3d3a89cfbc1dd6bc24a48f0f2266ac5b96b1e954c4570b638"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3596, de 30 de junho de 2003

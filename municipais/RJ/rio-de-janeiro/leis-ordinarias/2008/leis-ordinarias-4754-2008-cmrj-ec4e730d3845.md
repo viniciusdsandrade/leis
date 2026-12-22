@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/EC
 sha256_fonte: "02078d5b0d5fb264ba3ae73c89c08678ea1781a8bdad7279e8a7aac4a53a0d50"
 sha256_texto: "58b9bdd149575a3531b625d709a2ce6dabb35ac690a7e1a871276145719cfa2f"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4754, de 23 de janeiro de 2008

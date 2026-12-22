@@ -9,6 +9,8 @@ publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-28187-de-31-de-agosto-de-1981"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo Decreto nº 14.407 de 09 de abril de 2013"
+revogada: true
 ---
 # Decreto nº 28187, de 31/08/1981
 

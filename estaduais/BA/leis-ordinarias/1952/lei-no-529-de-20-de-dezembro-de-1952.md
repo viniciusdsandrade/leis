@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-529-de-20-de-dezembro-de-1952"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 270 da Lei nº 6.677, de 26 de setembro de 1994"
+revogada: true
 ---
 # Lei Ordinária nº 529, de 20/12/1952
 

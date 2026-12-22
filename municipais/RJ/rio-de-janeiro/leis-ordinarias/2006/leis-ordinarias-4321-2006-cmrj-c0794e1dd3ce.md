@@ -16,6 +16,7 @@ sha256_fonte: "1784df313c7f4495ef4441961ba71b002938c11569c68b47086acc81fe562d00"
 sha256_texto: "e42db7b0fd08205c530b1fd90446ce647b6a894f300adba22848a19c3dfd31c2"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4321, de 27 de abril de 2006

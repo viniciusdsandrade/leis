@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/4F
 sha256_fonte: "465e4512fcfc4e72e9735d0409c9a7477a4bb4d5ea52e2f6b2062f5f42843433"
 sha256_texto: "f0d65569cb1ef62611c4b3d2d7eeb90254239915f29ccf051758fc47b989d6e3"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4932, de 26 de novembro de 2008

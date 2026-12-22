@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/E2
 sha256_fonte: "e229b2e73a85ec0212d6cf886287c347ddf454fc4fa451cf53c74636befaf4db"
 sha256_texto: "ab46537e7c66839db302a4d8afdba1030aa15950764cf0da3fad173838c3da43"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2733, de 24 de dezembro de 1998

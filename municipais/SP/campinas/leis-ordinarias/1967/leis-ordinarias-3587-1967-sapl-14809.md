@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "bee0b2e7055e9e4e00faa49519a7ff40678d3e460e46ce982c8afe09fdea92d3"
 sha256_texto: "0ff4f82487568b507a6573ef6ab52636ea01ceb80292baf6f4dade9e20c1069c"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 3706"
+revogada: true
 ---
 
 # Lei nº 3.587, de 09 de maio de 1967

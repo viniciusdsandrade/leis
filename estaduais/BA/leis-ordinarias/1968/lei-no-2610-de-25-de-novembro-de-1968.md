@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-2610-de-25-de-novembro-de-1968"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 132 da Lei nº 3.803, de 16 de junho de 1980"
+revogada: true
 ---
 # Lei Ordinária nº 2610, de 25/11/1968
 

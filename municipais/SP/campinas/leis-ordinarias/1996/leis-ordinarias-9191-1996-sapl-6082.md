@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "0e91666ee2ad116b83ab40d3ef596ae92c1e3452456fc72204551d4a2814e830"
 sha256_texto: "c6e00640da1a6daa9173aa5e7706ced822d9ce367007da904ac99da89b689428"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 9.927"
+revogada: true
 ---
 
 # Lei nº 9.191, de 26 de dezembro de 1996

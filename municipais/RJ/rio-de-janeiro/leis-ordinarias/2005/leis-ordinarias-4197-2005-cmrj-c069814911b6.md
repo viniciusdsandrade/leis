@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C0
 sha256_fonte: "43f9e51cbe2a750d2203fa74b0b0a67915a6ec599088fcf7ce75c56218961174"
 sha256_texto: "a7fe2ec1ddc46fc6c2aade548fe3787c0e3ebf0d42cab9939aa3ff73d788e332"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4197, de 4 de outubro de 2005

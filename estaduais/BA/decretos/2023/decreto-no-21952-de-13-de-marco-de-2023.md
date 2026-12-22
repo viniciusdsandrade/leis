@@ -9,7 +9,8 @@ publicacao: "DOE terça-feira, 14 de Março de 2023"
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-21952-de-13-de-marco-de-2023"
 baixado_em: 2026-10-16
-revogada: null
+situacao: "Revogado pelo Art. 1º do Decreto nº 24.058 de 15 de outubro de 2025"
+revogada: true
 ---
 # Decreto nº 21952, de 13/03/2023
 

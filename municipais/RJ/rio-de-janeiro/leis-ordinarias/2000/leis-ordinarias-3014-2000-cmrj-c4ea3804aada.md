@@ -16,6 +16,7 @@ sha256_fonte: "8f0b9fe58e589d448cc0f9ac0363b27a120241e8a30c450edbdb0376888beadc"
 sha256_texto: "11b6c4c9f81e195be386398b5de274f34fdba7dc5c0ead1325dd932d61b0cc91"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3014, de 30 de março de 2000

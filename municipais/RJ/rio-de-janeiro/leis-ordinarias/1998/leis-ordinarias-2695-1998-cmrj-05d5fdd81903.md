@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/05
 sha256_fonte: "db7cfdb18fd649b3965df7ce66c85158f8bb2b29f6a5fe748c1385d9202d50d9"
 sha256_texto: "d72244836852b7d329ff2fcce9df282f7579ac53f8b579553b8b6901ae4bf90e"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2695, de 2 de dezembro de 1998

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/B0
 sha256_fonte: "e689c77020c06af534856c02993a1d9bc784c1fb9fec37cd928a05b943166659"
 sha256_texto: "adb4ac57f309874152a47c0e3b40bf5719ad1c1bacc55a52c681c79163cede66"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3639, de 12 de setembro de 2003

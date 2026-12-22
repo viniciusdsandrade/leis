@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/61
 sha256_fonte: "1db4b9a13ee6898d5aabca052106fc069302b04ff03f7be91e5087c67c335689"
 sha256_texto: "251ebe416e2a4352f37d4c7d1dad104329e7f1a67aa764338778cd412ba75e71"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3114, de 3 de outubro de 2000

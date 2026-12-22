@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/EF
 sha256_fonte: "088a0d942f887c51d4ab58a2041fc6bcc690948f96da672feac3a978c1c625e5"
 sha256_texto: "3cdc3c1d471b97ef709f5754e62509e1697d242e8595d262b38d556d8b4fe0b7"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2824, de 22 de junho de 1999

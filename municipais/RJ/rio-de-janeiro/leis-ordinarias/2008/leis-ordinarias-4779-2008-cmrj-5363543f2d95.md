@@ -16,6 +16,7 @@ sha256_fonte: "bec5e69e0054dc9f515dc8b3bc40a90826b305ae7d266f24b2cb2bd6499522ed"
 sha256_texto: "f9c0b3645b70ec45f997200dc30bc63acbd7e4c680a05975ef4b0f57fbd5b7b8"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4779, de 19 de março de 2008

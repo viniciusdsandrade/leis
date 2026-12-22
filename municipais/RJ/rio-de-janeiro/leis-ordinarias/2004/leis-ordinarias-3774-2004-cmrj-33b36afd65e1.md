@@ -16,6 +16,7 @@ sha256_fonte: "7ace9b33da01be0e9f273b2d794866fd940ee38a52e1afac3336514ddfd06981"
 sha256_texto: "6197bdb8087f984a008db3981d5daf15ca5430191f5095f4fafa8d1e1cd7b328"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3774, de 16 de junho de 2004

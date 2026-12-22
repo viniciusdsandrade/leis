@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/BD
 sha256_fonte: "fc7ad81081f67f4fd2781351f8111e5c2be6d3247e337d910b8239620202197e"
 sha256_texto: "0b247432b2c2d4c8e89a046293db46218cb9a884474cc50a2ffacd5d01f50c2d"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5096, de 6 de outubro de 2009

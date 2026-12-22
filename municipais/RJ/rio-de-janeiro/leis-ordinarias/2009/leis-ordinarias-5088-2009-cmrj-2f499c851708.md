@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/2F
 sha256_fonte: "9cb727a736a006cdf470aa05422cc2fa34715e6d3032283d7ce3769987d467cf"
 sha256_texto: "8b661059e4c6d5fa5b3dd4db823d4b3afae3b4efe353ce1a5c71cde6cbfa2a28"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5088, de 29 de setembro de 2009

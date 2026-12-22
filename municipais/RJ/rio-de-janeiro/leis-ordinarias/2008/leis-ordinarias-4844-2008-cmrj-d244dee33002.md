@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/D2
 sha256_fonte: "855d4d9e3f2245d4676428fea3d9fd280024cb5d7d89ca3b3a707e93bb9a1bdf"
 sha256_texto: "af8f5def6e3703b0eda5cb2dea1a15e078e85ae8d1e32e079f0b1912afd2f89d"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4844, de 30 de maio de 2008

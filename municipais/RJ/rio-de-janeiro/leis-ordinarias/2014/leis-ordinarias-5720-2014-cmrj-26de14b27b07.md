@@ -16,6 +16,7 @@ sha256_fonte: "e8a44951e030231a9de7357cfe295c569e090f4ce958a46ee6d70bcaea08df78"
 sha256_texto: "214319cbdb495e6a64560ae840c912c3e5c70e3fd1e017414dfd54a31e4b3eb8"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5720, de 31 de março de 2014

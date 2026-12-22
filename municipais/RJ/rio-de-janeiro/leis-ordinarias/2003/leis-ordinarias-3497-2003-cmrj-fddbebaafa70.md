@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/FD
 sha256_fonte: "9249f2024e15d90699a67639daf6ff1c20b3cf6798f512eed0a649b71a118a34"
 sha256_texto: "53c3cc66be0d01fa268056e7e82ce31b89059f3808872338d0a6dc9163597af0"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3497, de 14 de janeiro de 2003

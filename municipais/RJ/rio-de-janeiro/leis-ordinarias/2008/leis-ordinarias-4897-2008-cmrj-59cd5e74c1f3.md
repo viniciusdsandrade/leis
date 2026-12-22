@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/59
 sha256_fonte: "491f6b15cc8cec5dfc1e24e3d7cc73f600072387dc2d4e256b4659cc50fa4baf"
 sha256_texto: "ebb9ef348e40ccfa366196c41aa0a326e200a3453f692e66e23f13792545d9b3"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4897, de 17 de setembro de 2008

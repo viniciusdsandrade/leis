@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/FD
 sha256_fonte: "8a97cc00c602216c5de87b2efa75fe404dff5fa2a48f47d8bd5712cf513e558b"
 sha256_texto: "5c4769ab9970ddf66b8db7e756f9d0152f1d2bf99c7e705d8a84dafbb6d8d9a3"
 baixado_em: "2026-10-28"
-revogada: null
+revogada: true
 ---
 
 # Lei Complementar nº 99, de 1 de dezembro de 2000

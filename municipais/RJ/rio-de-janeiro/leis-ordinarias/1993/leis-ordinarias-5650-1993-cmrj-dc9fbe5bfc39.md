@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/DC
 sha256_fonte: "cc5f45636feae85230031a3ea3122802f9067e78358e03e8f9d014965e43c0f6"
 sha256_texto: "694c014f1550d9379e912c5fb9485d7ff11f09492d46de19e4fd08b72a1f5e43"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5650, de 2 de julho de 1993

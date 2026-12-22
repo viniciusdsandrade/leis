@@ -16,6 +16,7 @@ sha256_fonte: "7814187c253538d1fdd3a42a9bac84b1dd75659cbf99094d7002d53c16f9ae8d"
 sha256_texto: "6ec480c425ad311cb17ea1f6501b3cb893086f9d9747685d86cdefe120b1bbd4"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5072, de 9 de setembro de 2009

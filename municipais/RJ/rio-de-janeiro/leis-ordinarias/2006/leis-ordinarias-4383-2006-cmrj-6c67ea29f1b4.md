@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/6C
 sha256_fonte: "3714b417412b76daad231ca4562d89c28f4b1054469e6cf5e55659b407c29784"
 sha256_texto: "82461544bf1aa05dc5bfa67b5c3dd0bedf33fe0c3c926888f610a102bf0a42cf"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4383, de 28 de junho de 2006

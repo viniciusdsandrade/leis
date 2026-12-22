@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/E1
 sha256_fonte: "fb41cf7a981156206f1d611b14835f82b9e4a0c9815f65e4a4f1eacdb614a7e1"
 sha256_texto: "06740e6d2388b83426b47ee41d242c0a358068be66fe6590683fd3a872a9fd51"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4469, de 16 de janeiro de 2007

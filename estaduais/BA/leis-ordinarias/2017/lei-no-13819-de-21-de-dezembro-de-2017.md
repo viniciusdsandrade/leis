@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-13819-de-21-de-dezembro-de-2017"
 baixado_em: 2026-10-13
+situacao: "Revogado pela Lei 14.806 de 26 de dezembro de 2024"
+revogada: true
 ---
 # Lei Ordinária nº 13819, de 21/12/2017
 

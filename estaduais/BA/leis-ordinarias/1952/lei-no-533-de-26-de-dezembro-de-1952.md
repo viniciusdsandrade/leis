@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-533-de-26-de-dezembro-de-1952"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 37 da Lei nº 2.490, de 27 de novembro de 1967"
+revogada: true
 ---
 # Lei Ordinária nº 533, de 26/12/1952
 

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/93
 sha256_fonte: "42802ef45e29c8e3587947fafe0afb6835f4088203f46d57dfb43ff8f29bb355"
 sha256_texto: "ec47e5f56a56ad1da286f44092dbc943d8245d0a88eb68b61c5ee17dd6a8b23c"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5159, de 30 de abril de 2010

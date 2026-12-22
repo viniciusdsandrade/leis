@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/09
 sha256_fonte: "da1c098509a845a2565b65503834e8d23e09482cc88a7a6c5a37bde3306af312"
 sha256_texto: "e4d885a08e62ffdab5803bda27bfee0a4d271a53305723def683f30f108ec36a"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4217, de 19 de outubro de 2005

@@ -16,6 +16,7 @@ sha256_fonte: "9e08f2dbff7d83cfc8c4812ce2a3d198c96d6b129855ff84778a7dbb19762fe7"
 sha256_texto: "113483feac18749887935bf7a6f0e8e4bda53f4ee034b887b226fba2fa318eb2"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 2883, de 14 de outubro de 1999

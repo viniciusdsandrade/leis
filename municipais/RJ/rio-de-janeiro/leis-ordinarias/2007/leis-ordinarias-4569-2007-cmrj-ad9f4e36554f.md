@@ -16,6 +16,7 @@ sha256_fonte: "15dd1a97cd46f7a4365aaf4a9156a5927d2fb01c537d3936c661e49d34615d5e"
 sha256_texto: "d79fbc615200ff68e3af4c8722bcc110c748b64657be2fb3f810b9c6c7c242f9"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4569, de 18 de setembro de 2007

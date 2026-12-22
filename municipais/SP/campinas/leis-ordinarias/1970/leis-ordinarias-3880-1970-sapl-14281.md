@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "918b54364e809d722c9b098608202b0ff96184fd9a01277dcda6c01f54e35b84"
 sha256_texto: "ec3e1624b76ba2336055969d96f23b811045e63282a4c30fb04f7180584f280c"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 4.740"
+revogada: true
 ---
 
 # Lei nº 3.880, de 14 de agosto de 1970

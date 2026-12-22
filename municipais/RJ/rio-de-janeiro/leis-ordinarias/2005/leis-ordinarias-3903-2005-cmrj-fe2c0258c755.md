@@ -16,6 +16,7 @@ sha256_fonte: "8ea04c540e4ebb69d8b00bf5e47295cd6cc52d64beec0e4ca1c69245ed4df5d6"
 sha256_texto: "9ddae87f5f8c463141e29b5dfddc624989a2dc67ca6cb4daa30e120b192a54cf"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3903, de 8 de março de 2005

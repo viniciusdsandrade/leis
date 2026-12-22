@@ -16,6 +16,7 @@ sha256_fonte: "706f31dc52f927515791daf99e2ff9c20af58825d2ceb1a3d4218269c23a0d32"
 sha256_texto: "b5ce4b4a7cadeace5d0f7d4cc0ea1473da48f356beda067dacd7f4c54acb0ead"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4483, de 10 de abril de 2007

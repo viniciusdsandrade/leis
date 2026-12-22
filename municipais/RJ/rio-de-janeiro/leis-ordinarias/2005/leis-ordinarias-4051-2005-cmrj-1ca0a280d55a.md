@@ -16,6 +16,7 @@ sha256_fonte: "2a33e5bc4338230442167c92512bfd257c80fde599cdcabb8418f4cb2077afde"
 sha256_texto: "90839b2ca0545419cd4ae0b1812cbdef041a1fe7140ceda8ae6cc00ac397d461"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4051, de 18 de maio de 2005

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/AF
 sha256_fonte: "068c2a74497a3bdc1b94efec5919ee9b62579175983ccabe05d87769582aa20d"
 sha256_texto: "91ce36b24b764a3a3a8fc25c229508f7d5ba03e61750529a7827eaed57a49624"
 baixado_em: "2026-10-28"
-revogada: null
+revogada: true
 ---
 
 # Lei Complementar nº 104, de 16 de janeiro de 2024

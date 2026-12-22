@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/99
 sha256_fonte: "e1d7c9ea7cd91df71d3f267fd977e1bbb2e5e153abd6e608142f93ce41578b78"
 sha256_texto: "5ee8e1ecce227b126c0d51174ffb31790443f424fe2d8ba9d2b9dec89a42b206"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2729, de 24 de dezembro de 1998

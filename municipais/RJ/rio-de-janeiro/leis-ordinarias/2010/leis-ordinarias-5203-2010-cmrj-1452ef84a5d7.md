@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/14
 sha256_fonte: "fe72638264cab5998f67d2a1f92e9bff493eacdc8273d608a20b33b9bf8092a7"
 sha256_texto: "7df7e8b547ef9e598a293d2335de6203e5201848b2939c28e0622e89875ce22a"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5203, de 1 de julho de 2010

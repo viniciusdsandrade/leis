@@ -16,6 +16,7 @@ sha256_fonte: "0b97ef5af19d96d06cdd2334c576c99e3f704576f83ee2a479661eec19a0f3b2"
 sha256_texto: "230b141001d9dbcf696016b30bcacd15495149de57e23fc101ee6075f464e75b"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3436, de 10 de setembro de 2002

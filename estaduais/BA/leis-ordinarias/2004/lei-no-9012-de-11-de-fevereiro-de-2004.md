@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-9012-de-11-de-fevereiro-de-2004"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 4º da Lei nº 10.643, de 12 de junho de 2007"
+revogada: true
 ---
 # Lei Ordinária nº 9012, de 11/02/2004
 

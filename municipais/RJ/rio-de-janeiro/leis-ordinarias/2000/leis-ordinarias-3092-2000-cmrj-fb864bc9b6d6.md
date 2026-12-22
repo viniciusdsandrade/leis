@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/FB
 sha256_fonte: "50686ed7d9a881693fdbdb94e4e0fbbbfc457bb6022e584fca98f467ef85e3c7"
 sha256_texto: "14f64e04dcc5c0921152b62fd07b9d7606f208842b3b787d6da1240edf14ad53"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3092, de 5 de setembro de 2000

@@ -16,6 +16,7 @@ sha256_fonte: "f7f1b12629deb6d6b758ead0be536901c677eb51ba5626f346bce99148c09830"
 sha256_texto: "95a64ab1181cbaa960b7ad35b385019bcf6ea479600b114447b64a8704811a5e"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5840, de 12 de março de 2015

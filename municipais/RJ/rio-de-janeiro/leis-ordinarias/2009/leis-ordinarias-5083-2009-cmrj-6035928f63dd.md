@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/60
 sha256_fonte: "c8c552f054d61f6021ad4a1b14a20c6959177be50f93650465761134cf4721ea"
 sha256_texto: "685616d0da83c9d4a153d40f76288939a8904b1b4cc7aaade8e03b8629c1ff5c"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5083, de 22 de setembro de 2009

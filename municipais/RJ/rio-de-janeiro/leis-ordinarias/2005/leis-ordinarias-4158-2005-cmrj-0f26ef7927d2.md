@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/0F
 sha256_fonte: "81c3a2d3328cd6f7e93177316de60ec2b1416c203622fc3b85e027b3923bca40"
 sha256_texto: "47a1fe3cf55d5e97695421b2d2b23a1cc832932b7728ab935e150e54be5cbcef"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4158, de 26 de agosto de 2005

@@ -16,6 +16,7 @@ sha256_fonte: "baeeb91e549a3f5b904506f22f741cc2c59b75ade616ac751e241009d49a599e"
 sha256_texto: "ef1c95b2945f07b7f03b20e970dde27a797f0a0e83bdf02ec320e736a976158d"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3371, de 27 de março de 2002

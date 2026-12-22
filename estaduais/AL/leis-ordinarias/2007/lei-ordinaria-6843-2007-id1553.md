@@ -10,6 +10,8 @@ publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/1553"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2007/1553/lei_no_6.843_de_15-08-07_-_ale.pdf"
 baixado_em: 2026-10-13
+situacao: "Revogada pela Lei nº 6.975, de 25 de agosto de 2008"
+revogada: true
 ---
 # LEI ORDINARIA nº 6.843, de 15 de agosto de 2007
 

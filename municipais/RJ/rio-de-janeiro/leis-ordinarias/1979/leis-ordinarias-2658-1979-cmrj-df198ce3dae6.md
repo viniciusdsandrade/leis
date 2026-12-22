@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/DF
 sha256_fonte: "f904b3342624438aaba9b8de162a174e9e4a3d4b24299d1338cde69b91ff5679"
 sha256_texto: "7aedabcbbc7384ad1336bd5e5d95ee8c812b6dc93ec979a9159e3d2d99d39aa2"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2658, de 20 de setembro de 1979

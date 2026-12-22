@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/14
 sha256_fonte: "c497a7c40b76326fbc8816692434e8025d87215b67377d7ad7593ad6ef944a7d"
 sha256_texto: "1d939ffb056a6158faeba7b93b961230295973eec139640378effe84c7d769a7"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3073, de 27 de julho de 2000

@@ -16,7 +16,8 @@ sha256_texto: "6d62f41db202a5ae781b1fb1fedc2b34f16c87e648df0d62b89092a2862cad95"
 capturado_em_fonte: "2026-10-27T21:51:57.943944-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
-revogada: null
+situacao: "Revogada pela Lei nº 3087/2015"
+revogada: true
 ---
 
 # Lei Ordinária nº 1.844, de 09 de dezembro de 1998

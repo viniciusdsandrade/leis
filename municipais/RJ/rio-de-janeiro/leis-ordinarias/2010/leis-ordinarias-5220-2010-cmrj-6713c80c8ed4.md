@@ -16,6 +16,7 @@ sha256_fonte: "3efefadea1064367ddedf30008493cca57b08182a23e7db7dacf84dc8fa52be7"
 sha256_texto: "018ead012f6c6ecd2b77d5b916aab6c1859be9ab14ca3948ca29d0bb32b27497"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5220, de 21 de setembro de 2010

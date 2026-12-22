@@ -16,6 +16,7 @@ sha256_fonte: "5ecdc17f984fa43254614fb4b468d7eee21226e36cbb95f425e83743678c413a"
 sha256_texto: "42627e31cc77d1efa6167b5982ec9e92b6c51203bdc2ef38a47c04c935c4c8a3"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3751, de 14 de maio de 2004

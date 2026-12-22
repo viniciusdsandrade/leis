@@ -16,6 +16,7 @@ sha256_fonte: "be9f80364697c8b65ec66be5ae54457234d2f8e049688cc1cfb78e4553be644a"
 sha256_texto: "bc6f47f6373f2c9e682ead3eb9a6a12017a253e84136f1c6a2b9f3f227c5ca00"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3580, de 13 de junho de 2003

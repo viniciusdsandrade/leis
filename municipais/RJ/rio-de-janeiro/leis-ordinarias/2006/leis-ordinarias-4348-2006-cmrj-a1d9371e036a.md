@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/A1
 sha256_fonte: "acec896118a933fd00657966884e58a5a174b92f67a13b6c343aadc17dec9b86"
 sha256_texto: "2f7ed86769fc486321c7254e616e523fa2ef3d276f09a1524eb33f8ed98144a9"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4348, de 19 de maio de 2006

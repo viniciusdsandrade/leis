@@ -16,6 +16,7 @@ sha256_fonte: "40dbeef1ef1c3bdfff97d23eca3512ea7b5139aa60cc124c2561287e3fdca63f"
 sha256_texto: "2867492bc7e2278d720b8adcf1139af6491a84685379285e7f55f87205d26c6e"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3201, de 27 de março de 2001

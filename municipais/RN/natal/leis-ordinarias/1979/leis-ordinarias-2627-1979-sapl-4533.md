@@ -14,6 +14,8 @@ fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1979/
 sha256_fonte: "6bc4a23b7945b20552bba4316ae5fbad8eac9c5533cf3f8e7e7b95a82ff1636d"
 sha256_texto: "ec8e6bd913985576bc7f2be9b7190963ae7948031d880cc459b7e09387c40b85"
 baixado_em: "2026-12-22"
+situacao: "Revogada pela Lei nº 2.637, de 11 de junho de1979"
+revogada: true
 ---
 
 # LEI ORDINÁRIA nº 2.627, de 10 de maio de 1979

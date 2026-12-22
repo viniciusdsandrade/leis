@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/FC
 sha256_fonte: "d8e3e704b06a8aef1b1a925821b986383f45ba0415f1e0913715068077aabd79"
 sha256_texto: "137684ed8c5121dde3f433a4c20ce2dc91021387fb3566c55501683dff1f3de3"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3759, de 27 de maio de 2004

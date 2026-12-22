@@ -16,6 +16,7 @@ sha256_fonte: "fa7ff518638da164f54410c39f2f65f3d9f971b46fb1dad9adb3732d351f156a"
 sha256_texto: "7b1c7c1dee704eb5e67d2d82f0f495ba91532039e8f07b0dbfe1f847820a275e"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4274, de 29 de março de 2006

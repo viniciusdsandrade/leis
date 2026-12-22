@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/52
 sha256_fonte: "4fc4e31d775174c5ec24cdbc0397c24e2c7dc3e0e0e965dc586ca4c1dffeb030"
 sha256_texto: "8c74b44bfa2bccf34f17bab813fd7636cb0932e40c45e9ffa7f400535a04a2eb"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3037, de 15 de junho de 2000

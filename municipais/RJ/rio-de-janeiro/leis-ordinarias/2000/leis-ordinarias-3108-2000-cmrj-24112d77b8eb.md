@@ -16,6 +16,7 @@ sha256_fonte: "73ddd890153d63eeb71041724572bf474fe39e404ffb01e53b8582470013e243"
 sha256_texto: "d9111d700a30da46866b88e0f6b8c8abe5ec998c67832c7092f8a1aae31a48b9"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3108, de 18 de setembro de 2000

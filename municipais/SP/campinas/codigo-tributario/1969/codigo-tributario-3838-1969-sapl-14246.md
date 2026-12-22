@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "a0e383d1b5e07656fdcb90ce292c90987721257724b22ebe4cbd40994e49a9a6"
 sha256_texto: "fdcfdbf45b5d9533e22cfa4372eedc8f71bc3682d5bf5d885f347c0332f80c6f"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 4.353/73"
+revogada: true
 ---
 
 # Lei nº 3.838, de 30 de dezembro de 1969

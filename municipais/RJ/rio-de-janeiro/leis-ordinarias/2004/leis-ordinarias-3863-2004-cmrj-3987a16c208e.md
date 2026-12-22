@@ -16,6 +16,7 @@ sha256_fonte: "666879fea665c5746ba4d9036cae92f3d60d6c26ac49db853d625ec9ce4f29f5"
 sha256_texto: "b717a2e55674b8ffe44221b47a1d88969e6eaabf6616846db6a47d18297bde1c"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3863, de 2 de dezembro de 2004

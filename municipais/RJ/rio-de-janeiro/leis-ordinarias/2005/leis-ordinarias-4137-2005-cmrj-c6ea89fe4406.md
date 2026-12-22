@@ -16,6 +16,7 @@ sha256_fonte: "4bf7ca6b1ebda1fee97e5b9ded7e607358883029d4abe17253c3bcf825ce666a"
 sha256_texto: "16bb028f025173fe30f4061c6689cbd849df69048c05b7a09f997a37b92c8cf4"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4137, de 18 de julho de 2005

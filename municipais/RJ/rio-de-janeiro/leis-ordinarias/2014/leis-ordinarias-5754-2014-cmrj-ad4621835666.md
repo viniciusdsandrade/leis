@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/AD
 sha256_fonte: "2bc313c3e2f4300786e6376f656bae178f814b87865a2d0a01e57412803e7820"
 sha256_texto: "d0a03ca276b41d4e1a3e3b57c835013cef607fc347bef5059fd4760f0156f1e8"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5754, de 16 de junho de 2014

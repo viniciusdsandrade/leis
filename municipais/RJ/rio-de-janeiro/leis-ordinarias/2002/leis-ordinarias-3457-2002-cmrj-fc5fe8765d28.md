@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/FC
 sha256_fonte: "0a3ecd091f3a06440ec049b7a61f60df7cb27ea1fdb89515206b5b626c896da5"
 sha256_texto: "b96d65c47c13302234a9aeb2d6b7a8490eadd0fbd63ffe0763e3be9e7cd4944a"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3457, de 2 de dezembro de 2002

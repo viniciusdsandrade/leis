@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/41
 sha256_fonte: "400ec15288d21aa475be4d3065583cda6ada0e07f552fc435835f27848915e53"
 sha256_texto: "45c242844fe25b1af08e275d9a1c75d3b4adac4fa652bfed3b5bba96ca385bbe"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4513, de 25 de maio de 2007

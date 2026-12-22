@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/EB
 sha256_fonte: "3a20e7ac68a824547f093812bb38c195aa9179edfbea963ee483958e922ddf1e"
 sha256_texto: "0abe6a756415cec0f98167ed43dc5deb24107a7e81311215aa12a8e242601055"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3607, de 18 de julho de 2003

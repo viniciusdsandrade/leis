@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/6F
 sha256_fonte: "0c0090ca9e1e8f297bab89aba8c3a0667ce2510a3c77204844974e5ea279c84d"
 sha256_texto: "69204e6bb9378f1fa2bba175bb2f1c506d50cd3c65993bebe1a7d0cfabe87966"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5162, de 30 de abril de 2010

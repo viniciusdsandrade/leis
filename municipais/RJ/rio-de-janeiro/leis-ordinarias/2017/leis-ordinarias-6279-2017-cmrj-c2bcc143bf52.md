@@ -16,6 +16,7 @@ sha256_fonte: "1feac8fc39f60b512a43c4cb91a27806849132e9bb4a89a603e4f5f5fb61487a"
 sha256_texto: "0c084b36d1b3ecc5e27b7c13b5b8c8d92549f9eaabe0dd36aa9f7501c55bc770"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6279, de 21 de novembro de 2017

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/D7
 sha256_fonte: "ff8fc519e1088b62d7e6f8dd27bb5834907ce8a6e9ccc539fc92a6177c8d7a08"
 sha256_texto: "76f595859bf5224efcec7e0d87e0d0e53f56c8de4b146bc3233508fa09a4a49a"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4560, de 18 de julho de 2007

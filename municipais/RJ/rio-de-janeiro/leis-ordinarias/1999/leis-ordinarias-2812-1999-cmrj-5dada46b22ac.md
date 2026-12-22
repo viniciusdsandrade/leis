@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/5D
 sha256_fonte: "5a1ca1c53e6e8e024a9212d8158090dc0a031a7a9b60ac432251464e7e9d92f7"
 sha256_texto: "913a265b58ca6db4e8aa722796a5a322c913fffbd4a45b3011826e5468481172"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2812, de 14 de junho de 1999

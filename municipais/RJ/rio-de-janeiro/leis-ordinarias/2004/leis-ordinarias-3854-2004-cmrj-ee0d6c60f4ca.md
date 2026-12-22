@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/EE
 sha256_fonte: "273be79ff136a335b9a55b6527dc426f9998286cda61823fa4294f1fe019e8e5"
 sha256_texto: "cc472f0a531c403ee856c4205aa8c866004de7233cd593f13bb837e3614f4ab2"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3854, de 24 de novembro de 2004

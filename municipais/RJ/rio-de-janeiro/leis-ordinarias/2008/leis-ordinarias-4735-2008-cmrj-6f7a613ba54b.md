@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/6F
 sha256_fonte: "b53460a1e91c17397b26974401fbda20923de160e1a376216a633cd5d0894455"
 sha256_texto: "48db0b204bed7309c1609d890c735ea3a63fc97c42e5ec8b77f114e206e4a986"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4735, de 7 de janeiro de 2008

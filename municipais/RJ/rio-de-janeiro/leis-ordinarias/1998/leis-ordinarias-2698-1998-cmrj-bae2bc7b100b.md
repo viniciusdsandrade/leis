@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/BA
 sha256_fonte: "c12ec6977e62ce90a607ca49004654aad60a6d2664720329429272f2c13ea6cc"
 sha256_texto: "4a7fedbb083ab27c4b6f9ab7683bcee8457086c1256575325d0640444b163098"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2698, de 8 de dezembro de 1998

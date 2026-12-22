@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/11
 sha256_fonte: "82ed6ce3268b7a035470c7729be58c6d76dccf8f1aba1085e81f1dc25209f9c6"
 sha256_texto: "dd368822648783528d1b3f5ee61368e7fb52f0f702a7961a841283cd7e98ec5b"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5193, de 30 de junho de 2010

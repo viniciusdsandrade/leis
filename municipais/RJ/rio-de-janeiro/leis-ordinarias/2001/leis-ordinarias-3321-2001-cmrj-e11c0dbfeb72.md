@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/E1
 sha256_fonte: "0ee5b1d9b031f5b7673c03147c8a934470d832eb6a93a657fbd38261397f8c4a"
 sha256_texto: "dd2a0b2179ca7cd7842eb80c46f81b610f2e52b40d75dea1dfdee01789b144e5"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3321, de 10 de dezembro de 2001

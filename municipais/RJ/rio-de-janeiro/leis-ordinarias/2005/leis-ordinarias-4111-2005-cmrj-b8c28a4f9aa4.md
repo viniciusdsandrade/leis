@@ -16,6 +16,7 @@ sha256_fonte: "e76f0bb336f944b969ef97444afec92ea0c824f8aa5c85b794f8fb4319f4db79"
 sha256_texto: "3144b30f797dee37c7c6f75046aa4860385c52bb7f9a04f4bab60063fbb5639f"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4111, de 22 de junho de 2005

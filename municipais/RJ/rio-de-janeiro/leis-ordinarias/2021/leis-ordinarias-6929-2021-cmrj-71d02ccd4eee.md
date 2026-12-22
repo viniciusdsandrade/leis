@@ -16,6 +16,7 @@ sha256_fonte: "0141f58a25bc776c8431615cdc068fe9e9e7227af8fefba9a88093fcf5ff0583"
 sha256_texto: "a10b7fe8d0bfd77ac95b96c78aabdb7f94c90dd6221928e38b88c5b37906e264"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6929, de 2 de junho de 2021

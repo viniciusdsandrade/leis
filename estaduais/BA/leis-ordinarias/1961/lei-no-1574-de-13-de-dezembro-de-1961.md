@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-1574-de-13-de-dezembro-de-1961"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 211 da Lei nº 2.322, de 11 de abril de 1966"
+revogada: true
 ---
 # Lei Ordinária nº 1574, de 13/12/1961
 

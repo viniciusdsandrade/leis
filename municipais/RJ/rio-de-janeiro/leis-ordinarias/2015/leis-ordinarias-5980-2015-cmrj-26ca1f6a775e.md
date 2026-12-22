@@ -16,6 +16,7 @@ sha256_fonte: "6843e3871fe86c39ce952886f9c79fc63650ee5b2c5dfa66633315dbd9d7f0fa"
 sha256_texto: "62f07280f9229156c74de965be2a8ab6b81b583e73eaeed1e06075af26745f0c"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5980, de 23 de setembro de 2015

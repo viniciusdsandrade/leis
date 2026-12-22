@@ -16,6 +16,7 @@ sha256_fonte: "6c12e8139293c62a7dd62473c8a2af4f7ce8e818e90bf4b2157d88183daaabfa"
 sha256_texto: "96c14942d3f1aa844128aa91413b08ca64cab257f8caa4a1453c5e1eec5d615d"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5691, de 24 de março de 2014

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/7F
 sha256_fonte: "a89b4c0f5fc7aa8d3eda74bdc8cfec80ac612f7be5bf9dd52dfaad9b718fc05b"
 sha256_texto: "75b68b0d9100b8f626cb4eb2a8c40b1740bbb53016c2310720946d8c7ca4fed4"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4753, de 21 de janeiro de 2008

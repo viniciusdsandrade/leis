@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/14
 sha256_fonte: "17d9bf83307dbc5fa2f80e96652a612ba0d37ec445da9789ba90c4ec66d4c4a0"
 sha256_texto: "dab942c376776676f55316da12b74a034cf0bbc1e598a7e0fc6d6c9c62e22f4b"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4769, de 28 de janeiro de 2008

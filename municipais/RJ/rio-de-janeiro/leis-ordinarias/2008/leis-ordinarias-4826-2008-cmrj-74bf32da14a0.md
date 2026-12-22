@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/74
 sha256_fonte: "1dd06fe9f886613fcc6a126492037a346ab46f358b8f9a92e1cf210653ac37e6"
 sha256_texto: "9700b16761c2c04f3fc59046fa66b6b0d7f48edb5ed76483ecba09b99791121e"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4826, de 14 de maio de 2008

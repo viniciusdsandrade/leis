@@ -16,6 +16,7 @@ sha256_fonte: "641c19a64af02368e895819159429b02c89ee7a41c059c4bf583a731ce26f010"
 sha256_texto: "50d0bd2f4bc0a00d3e685480c4ec9b6c374616999ec748ef8b6d72bf13683462"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3900, de 2 de março de 2005

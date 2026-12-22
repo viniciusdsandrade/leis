@@ -9,6 +9,8 @@ publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-10349-de-22-de-maio-de-2007"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo art. 3º do Decreto nº 16.489, de 23 de dezembro de 2015"
+revogada: true
 ---
 # Decreto nº 10349, de 22/05/2007
 

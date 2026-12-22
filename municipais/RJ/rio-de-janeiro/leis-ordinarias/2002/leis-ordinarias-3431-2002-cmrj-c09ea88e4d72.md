@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C0
 sha256_fonte: "2e014e5254aecf083d6ba26b9709418b684e872594c3012bb37c07b9d2d7e83a"
 sha256_texto: "cec0e35c8ae34a3ad471a005dcae3dabc9424f5b32ba5fa303cdb602c5b1c0d0"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3431, de 9 de setembro de 2002

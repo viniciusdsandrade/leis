@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/2D
 sha256_fonte: "7e598d4d226e03443696236b2a1898d024ea421ffad078483583d231a4539f74"
 sha256_texto: "c76154f4a6de483c909aa9d9e8b2ded38166a44290347d1df12bf669ed40e6e4"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4304, de 12 de abril de 2006

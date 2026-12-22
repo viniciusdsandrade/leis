@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "398382af8d8ab481880aaee5b79271895b6ad2deed0b6036ff9c1386d532840e"
 sha256_texto: "f728d06d3f57141d1175f91f41ed55d13274238ce78c96893a6e2f3f29779247"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 8244 de 2/01/95"
+revogada: true
 ---
 
 # Lei nº 6.479, de 22 de maio de 1991

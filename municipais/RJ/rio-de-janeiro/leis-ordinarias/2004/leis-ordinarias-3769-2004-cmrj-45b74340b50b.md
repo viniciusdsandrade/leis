@@ -16,6 +16,7 @@ sha256_fonte: "03f715128821736f1eb1cb3bd8561b8875747dceaf4e15d0abf71dffadfc5246"
 sha256_texto: "26dc267ef11e34399d669de7ae95e6ad26576022635516c7c75a18fbb42da82a"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3769, de 9 de junho de 2004

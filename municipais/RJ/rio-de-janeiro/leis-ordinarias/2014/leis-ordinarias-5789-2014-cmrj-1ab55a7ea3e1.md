@@ -16,6 +16,7 @@ sha256_fonte: "2247c89bbbe78323558383082b4b5ced93f9421fcbdcdef8f115275c960cabad"
 sha256_texto: "2fdaf54a068ca3996c0cf949ce1b473894993baa509b40f77c01f9ca309f4801"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5789, de 24 de setembro de 2014

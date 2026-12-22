@@ -16,6 +16,7 @@ sha256_fonte: "19e9e058b744aeae20a7700bd598ebf4740784ea71a4313dac630ae76eded023"
 sha256_texto: "0796463578b93eb50f38d67a2e58a86dd4d53d63038a1af3e8b837cad532a3f9"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3180, de 15 de março de 2001

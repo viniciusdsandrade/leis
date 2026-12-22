@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/34
 sha256_fonte: "d7dd668ce43ff5ee809901857a71b5d593f86cd8a6599602e412c3222164c228"
 sha256_texto: "64a18a6dcaeaa0b3c9e0bf4d272bb1744746f3676b333476e419a575ea7bdf3d"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4382, de 28 de junho de 2006

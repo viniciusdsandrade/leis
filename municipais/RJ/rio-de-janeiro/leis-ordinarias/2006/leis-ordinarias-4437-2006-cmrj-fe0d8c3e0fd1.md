@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/FE
 sha256_fonte: "ce3ebeeb4a2dcf48aca8c25e4b5c2995b110c6ab65e81737f211b702f4a0a323"
 sha256_texto: "7b285a3539afe27b7a2cb9903e8b63d28fb721dad0866505495b35a260bcf6bd"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4437, de 14 de dezembro de 2006

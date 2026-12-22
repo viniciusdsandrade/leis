@@ -16,6 +16,7 @@ sha256_fonte: "ecd5541010c16d63ef08842fb9b82a40d5acdd7503eb4d6e55063a67a66692fb"
 sha256_texto: "6a0cbfa215da93506271d48abf8df80ed759278a86956565d47ab2e0b82d9b5d"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4493, de 26 de abril de 2007

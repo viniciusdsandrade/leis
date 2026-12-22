@@ -16,6 +16,7 @@ sha256_fonte: "c29f39e16c701480d284b3504000a46850e4246ebf71a00383b2e19ca1caaa88"
 sha256_texto: "6e90dd30aeb27a1b8a8f748acf294f9127be8725ed74055ad31cfec1e40f12a6"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5839, de 12 de março de 2015

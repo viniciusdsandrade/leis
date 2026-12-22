@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/B7
 sha256_fonte: "a516e66d70a0a322d8a9737d0b98bad055cc792f9a199ff44c98d16d6c2a9cae"
 sha256_texto: "761e9f948adfabc4afe5687e7707b6fd2de01b2e5e4c83debeaeb24201b438f4"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3150, de 12 de dezembro de 2000

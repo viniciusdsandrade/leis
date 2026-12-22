@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-4264-de-20-de-junho-de-1984"
 baixado_em: 2026-10-13
+situacao: "Revogada pela Lei Complementar nº 11, de 18 de janeiro de 1996"
+revogada: true
 ---
 # Lei Ordinária nº 4264, de 20/06/1984
 

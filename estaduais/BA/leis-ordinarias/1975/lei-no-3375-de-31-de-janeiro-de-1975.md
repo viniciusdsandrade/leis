@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-3375-de-31-de-janeiro-de-1975"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 98 da Lei nº 8.261, de 29 de maio de 2002"
+revogada: true
 ---
 # Lei Ordinária nº 3375, de 31/01/1975
 

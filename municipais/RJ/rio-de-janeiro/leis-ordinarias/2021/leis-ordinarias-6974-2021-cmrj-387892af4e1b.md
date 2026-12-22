@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/38
 sha256_fonte: "a7cb124f9553e4396f27500a850abf92510fc8bc35da9f8ce6ca5f3d3d1d7c36"
 sha256_texto: "7acff28eb5e3a9a89ef0eee8e56d4e568aa3a2b2e114930fe2433308eccd2cd7"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 6974, de 28 de junho de 2021

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/41
 sha256_fonte: "90ba4d6fb54e59d6f9ae8743bcbbe6f9ebd03d0ce7d48040049e3fe288adc495"
 sha256_texto: "cf48ba7952aaa1313c576f6919011f71d7bddcca3d6d4b96ed3765cbe15f9601"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2868, de 23 de setembro de 1999

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/BB
 sha256_fonte: "a8bc667ee47e1b394744916ae9d2b9d21064c775a4c7fc49b83ec39e79e08308"
 sha256_texto: "674753d4693306e9b54b0207543e5aca14f9281a18936abbb60daf086402c731"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2618, de 28 de agosto de 2003

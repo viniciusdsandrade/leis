@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-3853-de-17-de-outubro-de-1980"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 127 da Lei nº 4.660, de 08 de abril de 1986"
+revogada: true
 ---
 # Lei Ordinária nº 3853, de 17/10/1980
 

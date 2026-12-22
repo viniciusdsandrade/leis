@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/07
 sha256_fonte: "e693bdde451aab7afd48c2282803218cc57a5aa27297a2931efacddacaff0bce"
 sha256_texto: "c6e67d53f7abd96eff1aff073549800cdfad22ce94ba8c12e23cfd73d32de210"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4252, de 16 de dezembro de 2005

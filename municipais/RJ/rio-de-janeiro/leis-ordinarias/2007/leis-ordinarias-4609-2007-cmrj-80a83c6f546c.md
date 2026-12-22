@@ -16,6 +16,7 @@ sha256_fonte: "0300a729bafafda94795a2065636e383e67b63c659a86159715a4e5a7bf589cf"
 sha256_texto: "ad49e24b857fe32951b5b2b12d9f056501318d3deeb7be49792828ced1debd14"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4609, de 25 de setembro de 2007

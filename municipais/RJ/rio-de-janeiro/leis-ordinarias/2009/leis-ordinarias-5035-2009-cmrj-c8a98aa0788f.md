@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C8
 sha256_fonte: "3bce54df02df2cd00bd014aba2cc0e78c2df07fa8c5a6292454618f775d7b7d8"
 sha256_texto: "285f205c59c002b92e1a699921923aaa04d110023c13f8ebf2e334710184ce83"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5035, de 26 de maio de 2009

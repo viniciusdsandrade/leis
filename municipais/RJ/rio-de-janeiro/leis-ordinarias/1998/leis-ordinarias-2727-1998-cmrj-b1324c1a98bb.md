@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/B1
 sha256_fonte: "6efa633f5a049957a668ab4db81051000f1ea9913693f69f5215ef2f360747c9"
 sha256_texto: "d18c5f7c21c86cbeb6ddc15f7d94e8f4bdc244bc948f31894ca697896bc9d926"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2727, de 23 de dezembro de 1998

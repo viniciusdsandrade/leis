@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/39
 sha256_fonte: "0c48d32244186df1d92cf85f2c3926866db0a765b9620bcca4d61b8f423ecf67"
 sha256_texto: "aeb50a29ece741a99dfe116b46844a697125ccaa01d3dc712abdfc751fb42855"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3469, de 16 de dezembro de 2002

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/BD
 sha256_fonte: "2c3cb75ce1fc269f54804657396f86e19f5bdcf3fc01e7fef63092c92395ffc8"
 sha256_texto: "212fc38104cb2786389f933bfbada6bc739a1e0c89782880e6f696fc16ca5fe3"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4819, de 6 de maio de 2008

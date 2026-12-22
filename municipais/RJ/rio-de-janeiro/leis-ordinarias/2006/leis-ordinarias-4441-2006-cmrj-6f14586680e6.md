@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/6F
 sha256_fonte: "95baefe08114db18fd610cc727c112e8044dd8af5aa262eae1fc4c15105557e0"
 sha256_texto: "50cbf229d16c7afec94dae752a66e0d3c06adaf35c96d7e8c1e4a0193555e1ea"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4441, de 22 de dezembro de 2006

@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-3731-de-22-de-novembro-de-1979"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 317 da Lei nº 10.845, de 27 de novembro de 2007"
+revogada: true
 ---
 # Lei Ordinária nº 3731, de 22/11/1979
 

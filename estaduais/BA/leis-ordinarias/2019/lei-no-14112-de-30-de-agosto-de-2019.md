@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: "DOE sábado, 31 de Agosto de 2019"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-14112-de-30-de-agosto-de-2019"
 baixado_em: 2026-10-13
+situacao: "Revogado pela Lei 14.969 de 08 de Setembro de 2025"
+revogada: true
 ---
 # Lei Ordinária nº 14112, de 30/08/2019
 

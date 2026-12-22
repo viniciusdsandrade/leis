@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/5A
 sha256_fonte: "51ba38e10b27c3100c1fb5caa660456cde3d8afa47d31df14ce1913b20f25212"
 sha256_texto: "41d62e7594b31743f4f09cbd98bb5eb1e87f4082df7bc05d821c3ea7266175be"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3493, de 14 de janeiro de 2003

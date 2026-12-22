@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-1003-de-07-de-abril-de-1958"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 125 da Lei nº 2.902, de 12 de fevereiro de 1971"
+revogada: true
 ---
 # Lei Ordinária nº 1003, de 07/04/1958
 

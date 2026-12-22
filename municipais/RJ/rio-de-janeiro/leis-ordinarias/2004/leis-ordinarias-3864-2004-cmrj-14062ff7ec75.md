@@ -16,6 +16,7 @@ sha256_fonte: "d31c846c9d2fe368eb2b3f01fe2209e14b1a6302e5285770a3bd1ced27f78a6a"
 sha256_texto: "8bdea06e312a2365b3afd702df9a17bb43fccb20a5c4b6b58554473da5f24987"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3864, de 2 de dezembro de 2004

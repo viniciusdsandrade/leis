@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/39
 sha256_fonte: "29b60574886c8b2d8c5259781c09b3d960eba1c2c8d1ddee18dad42aeb355cb1"
 sha256_texto: "645c1745bb3386d76399855999d12c3e684a03d8d4aeef56c8ec89faa3342f48"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3741, de 4 de maio de 2004

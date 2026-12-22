@@ -16,6 +16,7 @@ sha256_fonte: "0f96228a158b4c95ea793381de7e54ecd49098a6f3412a49a796518909b09da8"
 sha256_texto: "59d6f0855db006ba9d9876a015ef5d82a5128ec4a0577456128a1b7cdf94e618"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5343, de 19 de dezembro de 2011

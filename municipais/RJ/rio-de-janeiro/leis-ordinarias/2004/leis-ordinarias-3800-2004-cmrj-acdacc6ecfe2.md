@@ -16,6 +16,7 @@ sha256_fonte: "f8421c1c131d16ebadbfe922b285b1daba56b1e09f6d13985304e7763e3613c2"
 sha256_texto: "490a91856704cf97404fa63a9b5446c4e55d328000391a19afe520555a664101"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3800, de 13 de julho de 2004

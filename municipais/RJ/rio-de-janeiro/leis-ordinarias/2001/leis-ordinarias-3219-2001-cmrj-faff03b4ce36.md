@@ -16,6 +16,7 @@ sha256_fonte: "d750bf3395b665b9c4d40d3b729f49dd82222e7883290ab5d29c1a63ee3f08f4"
 sha256_texto: "5067e09863d6d29932722ede41a66994364489c1dc8a9bf5633394dff274904c"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3219, de 16 de abril de 2001

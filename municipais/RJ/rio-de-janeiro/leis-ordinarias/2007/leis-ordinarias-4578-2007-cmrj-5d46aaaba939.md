@@ -16,6 +16,7 @@ sha256_fonte: "3c0c5b806f4f73f7196e0b87b8d3508ea87aa187190bc89a372152ca2647f618"
 sha256_texto: "c9e3af9b17b5f4995884e0b2a38649dd5f6596e7dcba9eabf7b96bfa4a4d2f63"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4578, de 18 de setembro de 2007

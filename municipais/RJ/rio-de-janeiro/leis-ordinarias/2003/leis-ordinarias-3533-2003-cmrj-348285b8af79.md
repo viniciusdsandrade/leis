@@ -16,6 +16,7 @@ sha256_fonte: "18a44fe13eaa9b187fea5d2935b579836d8472f24689062b1db3afd172ec2853"
 sha256_texto: "dd39af819d04f009022a1d88bcf93c32188620f5f6778bdea43e7d36f8d140bf"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3533, de 7 de abril de 2003

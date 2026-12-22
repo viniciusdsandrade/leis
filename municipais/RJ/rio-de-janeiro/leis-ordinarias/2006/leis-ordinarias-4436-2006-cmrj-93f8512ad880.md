@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/93
 sha256_fonte: "99ad2c4a2d76d6e34ef097a39a04388569c56d3cf5088e3ab5299057db500af7"
 sha256_texto: "4521dfe72cc36fa89ca315bc027dde300d3207be55697facf79b04f4d05c6318"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4436, de 14 de dezembro de 2006

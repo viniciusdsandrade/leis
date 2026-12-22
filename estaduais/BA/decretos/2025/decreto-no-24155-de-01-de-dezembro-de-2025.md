@@ -9,7 +9,8 @@ publicacao: "DOE terça-feira, 2 de Dezembro de 2025"
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-24155-de-01-de-dezembro-de-2025"
 baixado_em: 2026-10-16
-revogada: null
+situacao: "Revogado pelo Decreto 24.402 de 04 de março de 2026"
+revogada: true
 ---
 # Decreto nº 24155, de 01/12/2025
 

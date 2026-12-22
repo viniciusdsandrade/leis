@@ -16,6 +16,7 @@ sha256_fonte: "8a49e1d28e10ece53096bb5f0478e9e5076f4a866f56ad651f9775190efa3c71"
 sha256_texto: "d6849c8c4871b8da6a464cfd023266528774944a57c5fa5b34b45e216d9cb23e"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4809, de 2 de abril de 2008

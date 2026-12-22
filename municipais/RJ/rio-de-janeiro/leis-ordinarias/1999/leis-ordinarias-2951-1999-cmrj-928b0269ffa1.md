@@ -16,6 +16,7 @@ sha256_fonte: "2999dd0f22821d7050a4b689432c284258ac2af0d9374521732a75e88e25e598"
 sha256_texto: "acecb8670571e83aaf6d9444e28e8f237f84e495db8434643461f4d773d8e907"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 2951, de 23 de dezembro de 1999

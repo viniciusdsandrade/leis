@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-6699-de-16-de-dezembro-de-1994"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 13 da Lei nº 12.054, de 07 de janeiro de 2011"
+revogada: true
 ---
 # Lei Ordinária nº 6699, de 16/12/1994
 

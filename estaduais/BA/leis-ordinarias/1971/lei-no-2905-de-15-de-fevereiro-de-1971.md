@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-2905-de-15-de-fevereiro-de-1971"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 259 da Lei nº 3.982, de 29 de dezembro de 1981"
+revogada: true
 ---
 # Lei Ordinária nº 2905, de 15/02/1971
 

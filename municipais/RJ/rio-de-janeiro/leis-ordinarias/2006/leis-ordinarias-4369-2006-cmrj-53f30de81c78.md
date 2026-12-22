@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/53
 sha256_fonte: "00afe25352069958dad56fc8be65ccad887692ae2c1a14ae2825875e254292ee"
 sha256_texto: "06a92f9a6ffa9bd2fb36dcf497982612cd7f197de54bb127083e49f05a02c1e8"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4369, de 5 de junho de 2006

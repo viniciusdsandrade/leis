@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/7E
 sha256_fonte: "f1fe080d794b0616748d11c9754ff894be000c3ae9e77fa3df329850022fa81a"
 sha256_texto: "7614d095e7bdfa24bb18e80c1628734272bf405d80cf18edfe103680a9aaf5e1"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4006, de 18 de abril de 2005

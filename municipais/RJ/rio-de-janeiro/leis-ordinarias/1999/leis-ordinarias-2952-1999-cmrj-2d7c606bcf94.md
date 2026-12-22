@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/2D
 sha256_fonte: "53123c0cc19f9326e82c3f5908ae6652a74896c4e570ae915857557ef9352df8"
 sha256_texto: "a151ce6af6df4d8ee827dd767bd0bea868198ad6384ed97ad2aa1c50fe080193"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2952, de 23 de dezembro de 1999

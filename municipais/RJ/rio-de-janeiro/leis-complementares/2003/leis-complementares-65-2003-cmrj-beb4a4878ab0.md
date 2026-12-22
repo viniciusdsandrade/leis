@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/BE
 sha256_fonte: "11669368c0924cc478a23c125347fe6322de876dc3dd6bbfddba9bd9dec2b31d"
 sha256_texto: "71643eb7c3d79e0df41230dc0b4cc5ce42a667d30a1474b248c00873a7a38f60"
 baixado_em: "2026-10-28"
-revogada: null
+revogada: true
 ---
 
 # Lei Complementar nº 65, de 16 de abril de 2003

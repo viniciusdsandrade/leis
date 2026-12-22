@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/F2
 sha256_fonte: "e9672bdcb4fba93b66fcb657828466047addb07df2b421769b71ebdc39541338"
 sha256_texto: "a29bb8a5d8348d1c67cfe18c995a6ed6f3dc3380d3c8d0e4ba7d5584affe324d"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4001, de 14 de abril de 2005

@@ -16,6 +16,7 @@ sha256_fonte: "afb54bd89dd6a113da0863f6ac8b7d2360405bb3a9dc81363d4735b6f1fbddf6"
 sha256_texto: "63c575d275bd2bc224bdbff3e020fe1320e69e92a525df6fe172e8db71228b85"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3709, de 15 de dezembro de 2003

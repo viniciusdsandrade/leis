@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-7483-de-17-de-junho-de-1999"
 baixado_em: 2026-10-13
+situacao: "Revogada pela Lei nº 12.810 , de 13 de maio de 2013"
+revogada: true
 ---
 # Lei Ordinária nº 7483, de 17/06/1999
 

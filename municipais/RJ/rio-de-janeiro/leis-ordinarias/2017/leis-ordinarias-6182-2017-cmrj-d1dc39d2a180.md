@@ -16,6 +16,7 @@ sha256_fonte: "f8f1487149ae114d18cafb6e09b00b1ef12db6d1f5c034625075488fccff507b"
 sha256_texto: "e26fab2735840480dbaa30937241a245d17fce6d18706fd99f5bb3bca2998494"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6182, de 29 de maio de 2017

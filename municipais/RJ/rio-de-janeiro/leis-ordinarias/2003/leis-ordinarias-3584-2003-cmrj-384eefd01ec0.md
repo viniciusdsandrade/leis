@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/38
 sha256_fonte: "6a343064f7464cef5ef04252b36ef027d8491258d12d61fcc856ede62d530124"
 sha256_texto: "85fdbbd02fd2aadbda999e003e9f7a3ff82b3c28a3b80ab3857c802056e2c131"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3584, de 17 de junho de 2003

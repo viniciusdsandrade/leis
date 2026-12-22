@@ -16,6 +16,7 @@ sha256_fonte: "2f283ce02150f587c0242a843019490c45c8607f8e21f50a6fd2ad52f649fbed"
 sha256_texto: "5778f421d1744ba547a32dd6b34f8ee4c23c4deabb0a04f1c0e0f4fead6ec15f"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 7784, de 1 de março de 2023

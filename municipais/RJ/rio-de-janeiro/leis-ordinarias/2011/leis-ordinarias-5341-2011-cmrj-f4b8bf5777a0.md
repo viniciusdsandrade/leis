@@ -16,6 +16,7 @@ sha256_fonte: "19bb42dfa623d3bcd0ecc130bbcb43771193a91c59f19957da9cf78717b737b0"
 sha256_texto: "4b02294d064852139312a432c6e0a30e6eea48e3185e653d9f8c7698d17be7c4"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5341, de 19 de dezembro de 2011

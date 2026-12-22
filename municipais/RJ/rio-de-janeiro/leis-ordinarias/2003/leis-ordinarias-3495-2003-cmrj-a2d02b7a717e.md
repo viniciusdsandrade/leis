@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/A2
 sha256_fonte: "60603706aa5e6a54ba4d582d2f270ccca9a7f27d42ba4614e9d77d23eee7a6a3"
 sha256_texto: "8ae9abb5c3a98553f50e1f4945b16b29ac683dcbba674060b4b07db5d23980e5"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3495, de 14 de janeiro de 2003

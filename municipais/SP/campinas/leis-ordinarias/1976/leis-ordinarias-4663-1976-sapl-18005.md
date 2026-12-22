@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "7392832edebf53a77b9062e22be6720f1468f5a4eeda2955369047daf8c461ee"
 sha256_texto: "901dce95976f744ae1a333163f704503cbc05f16e4916372b2c304b0e46f3f32"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei n.º 5775"
+revogada: true
 ---
 
 # Lei nº 4.663, de 21 de outubro de 1976

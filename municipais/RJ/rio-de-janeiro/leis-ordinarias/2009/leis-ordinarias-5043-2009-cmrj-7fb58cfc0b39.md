@@ -16,6 +16,7 @@ sha256_fonte: "700330fc8225f190faca60602c0e70443a5630a59762bd2762856434c3655ca9"
 sha256_texto: "9847a465bec898d7ae78c7f92d63b610cbe91f67912e0970d1e905a87063041d"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5043, de 18 de junho de 2009

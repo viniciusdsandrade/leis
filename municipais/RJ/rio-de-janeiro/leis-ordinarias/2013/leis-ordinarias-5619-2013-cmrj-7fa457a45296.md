@@ -16,6 +16,7 @@ sha256_fonte: "aca61a5930d31282ca49b21e681ecccd09ed57473f51710943257004c6acc62d"
 sha256_texto: "f35eaf21061ff4a837df92ccb300af1910e22447a5e35b8ed6f3b0b59f081ba1"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5619, de 10 de setembro de 2013

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/0C
 sha256_fonte: "9b2ff189a9b82a939371b53fc8ba8ac1b18580f868c2254e2a4956f3af3e9b93"
 sha256_texto: "34dbe7ad1bcfcc64598bbe8c50c0d8ed30b8531f12b70b8bf1441e26938001d6"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4377, de 20 de junho de 2006

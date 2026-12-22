@@ -16,6 +16,7 @@ sha256_fonte: "1c7eb04b978a2dba32831e87289ffc33c475facc9ea8073fba100e99890e110e"
 sha256_texto: "642fd254872e98b02857112b88948472d8525599cd9fcfb617716d5335d06493"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3249, de 11 de julho de 2001

@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-4771-de-12-de-maio-de-1988"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 12 da Lei nº 4.827, de 31 de janeiro de 1989"
+revogada: true
 ---
 # Lei Ordinária nº 4771, de 12/05/1988
 

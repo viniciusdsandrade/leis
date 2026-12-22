@@ -16,6 +16,7 @@ sha256_fonte: "eb90b81bf3c2305bef2ef199d0e37bf4aad7e21f7686d380cff8d55e225c9043"
 sha256_texto: "036f96f82b2c21a3707b516303d84515ceb0fe7cd4f736a46a70440d41144800"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5603, de 1 de julho de 2013

@@ -16,6 +16,7 @@ sha256_fonte: "e73a51f90d673db0f2e2a06ce066e3d99c2278214c6a734340253afdfe064698"
 sha256_texto: "71714747102f59b5f642a5e0c92d6eae9bc27427f6f27dd5e8b41ccfc993eaed"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3660, de 6 de outubro de 2003

@@ -16,6 +16,7 @@ sha256_fonte: "384b455c8b923b17ebdf2a62dc78671ef87fdfcb9af711da8856996ca1bf625a"
 sha256_texto: "db52a6ce9873f47f4e52f5e6052363f3c44ac212f3594a853fb18a8d48b80240"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5504, de 17 de agosto de 2012

@@ -16,6 +16,7 @@ sha256_fonte: "e43a2be8109f94ac4c50a4167821c1257b24364cebb60fcbd4eb9a63297218d0"
 sha256_texto: "1114ccb8de9dcfe3a31ed1d93a547994394b8bb8ded081876b0dc1f68077b6d6"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6361, de 22 de maio de 2018

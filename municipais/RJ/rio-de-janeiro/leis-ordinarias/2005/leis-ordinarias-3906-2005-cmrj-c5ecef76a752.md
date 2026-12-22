@@ -16,6 +16,7 @@ sha256_fonte: "8e6d2e90fe169ca4c4bc96e164b9ea6d68887c2832f3f5e37e6bee519ceee1ef"
 sha256_texto: "646910c4d430ae5a898d13ddc6018779badcc1df4081cd988e0e5ef4975a43c1"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3906, de 8 de março de 2005

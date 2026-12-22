@@ -16,6 +16,7 @@ sha256_fonte: "385f34f6bb2504723b51678c89039c759c36cb702dde523e0b718925371b222e"
 sha256_texto: "3919726cebd06b1a0286db894618fdae3d2847e822918bcaa70bf70e9734cdd6"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4661, de 2 de outubro de 2007

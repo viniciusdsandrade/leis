@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/A2
 sha256_fonte: "76aa8b9f7096eb51e2f900263b285ae6677dda29d79cd792d21ae637c7db9630"
 sha256_texto: "6e5db16e4dec39a417ad5c110e9b762eec8a8af929ed2127588d0821c0c5b307"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2663, de 30 de junho de 1998

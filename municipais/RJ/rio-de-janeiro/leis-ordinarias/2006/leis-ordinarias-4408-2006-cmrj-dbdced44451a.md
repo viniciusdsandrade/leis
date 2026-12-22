@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/DB
 sha256_fonte: "cda495590265b1ea445b78bf2e8b66c6823de4fd724c429f8bef5541d07a29c1"
 sha256_texto: "8072d4cd9ae0627dec842ad2fac671ccd6cb386b6cbf324b05f0b6db278773db"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4408, de 19 de setembro de 2006

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/9A
 sha256_fonte: "8a20ee3dad43bedf74bd184b0a65ee99b3e6c980d22ed706cfc32e8057500beb"
 sha256_texto: "4ae19bc60391254142e89b6b5a46fc181043219a96a24581991c676eb6d94987"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4894, de 12 de setembro de 2008

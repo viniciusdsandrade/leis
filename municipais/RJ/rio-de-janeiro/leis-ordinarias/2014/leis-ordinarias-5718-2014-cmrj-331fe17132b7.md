@@ -16,6 +16,7 @@ sha256_fonte: "481ac2b74537dee1a8844f1e0d349663586092a116893d091572681916273ed1"
 sha256_texto: "f65f0d86c959b4343090ce2ed73d8ae48d523a4494ed8f0f30eaa69102101d68"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5718, de 31 de março de 2014

@@ -9,6 +9,8 @@ publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-29700-de-01-de-julho-de-1983"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo Decreto nº 31.696 de maio de 1985"
+revogada: true
 ---
 # Decreto nº 29700, de 01/07/1983
 

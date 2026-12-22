@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/DD
 sha256_fonte: "251d4d7fe63e03f08ed9e3df6df7cbdafff741dfc2e64cf8ce7ab95385653653"
 sha256_texto: "1a14c72fa20f6bc7dd3458e708a602d0a74434094a90ba71f9f96d82a246b0b1"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4553, de 17 de julho de 2007

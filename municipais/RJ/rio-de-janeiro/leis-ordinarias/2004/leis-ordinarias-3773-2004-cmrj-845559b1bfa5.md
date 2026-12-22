@@ -16,6 +16,7 @@ sha256_fonte: "c172895bf6359242bbf2dd21a73ffdca8f7b6b8354c969c152a0f529432a456b"
 sha256_texto: "ade7245ac0d5a80e425ddcedc204528d8effc8df5fd8ac27297ba9d6a7e133d0"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3773, de 16 de junho de 2004

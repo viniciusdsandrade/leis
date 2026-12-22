@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/E2
 sha256_fonte: "a6cc1c2e9816f08583940838032cc3ed7c057c4347c4e7eaf81866fd34aa04a8"
 sha256_texto: "83ed247ff17882adc003ce1e84d9d9f5ffdd1fe4e5aa56f8813c9cfa23e2ad16"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2630, de 22 de maio de 1998

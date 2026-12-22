@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/D7
 sha256_fonte: "e526d2bba85009c350b8d236aface3248557443f3044cc56d18c6ad67da02f6f"
 sha256_texto: "b79c059e869becb03a229228b4755c1d00f0e9052e95ca0e69881660ffbce2ad"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4508, de 24 de maio de 2007

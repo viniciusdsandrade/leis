@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/3B
 sha256_fonte: "96421185972b22e380274b008321570343a3a758b5445276496947474cc26011"
 sha256_texto: "7b91dbf35289a1c198fc5adde667b86e9137fcf4f89cd33b1b273da973b01dc2"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4466, de 16 de janeiro de 2007

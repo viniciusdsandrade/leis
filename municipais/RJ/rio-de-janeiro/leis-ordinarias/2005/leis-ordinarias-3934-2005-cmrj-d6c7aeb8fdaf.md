@@ -16,6 +16,7 @@ sha256_fonte: "5504846d89ac14ba3a321666fa47f16dcf1a679e13deecc068f1b03bab4a10d0"
 sha256_texto: "51a4f9cf91c86916e0523d1644cad0876f144b0037cbf048ffc80ab56fe5a504"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3934, de 15 de março de 2005

@@ -16,6 +16,7 @@ sha256_fonte: "8db359d5b6257b16689e91da0e6e0f7f7ba5772318d9173cb209fc95ccbbb33f"
 sha256_texto: "ea75de876df0887619130e2e30124e1f0467b37ad3c7c3aefc2e88badeb9bad8"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4102, de 15 de junho de 2005

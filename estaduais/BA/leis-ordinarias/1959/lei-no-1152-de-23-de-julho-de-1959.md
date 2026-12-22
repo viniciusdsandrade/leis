@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-1152-de-23-de-julho-de-1959"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 20 da Lei nº 2.879, de 20 de janeiro de 1971"
+revogada: true
 ---
 # Lei Ordinária nº 1152, de 23/07/1959
 

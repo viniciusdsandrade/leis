@@ -10,6 +10,8 @@ publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/593"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2003/593/593_texto_integral.pdf"
 baixado_em: 2026-10-13
+situacao: "Revogada pelas Leis nº 6.422 de 17 de dezembro de 2003 e n° 6.423 de 17 de dezembro de 2003"
+revogada: true
 ---
 # LEI DELEGADA nº 2, de 16 de janeiro de 2003
 

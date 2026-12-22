@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/7F
 sha256_fonte: "b456252a51d9feba71eade0f97957808995e62d4977d4e29364015760d074af3"
 sha256_texto: "52b4dee58cbd956d203e0e460c516b94e61402912fc8098f1d717e5e3e7a6252"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3101, de 13 de setembro de 2000

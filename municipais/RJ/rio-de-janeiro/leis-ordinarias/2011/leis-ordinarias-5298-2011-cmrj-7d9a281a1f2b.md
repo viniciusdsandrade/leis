@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/7D
 sha256_fonte: "696c0799deff9b993b2e54ff1845314abcf66c600b5877449090ba89759ef804"
 sha256_texto: "7712254e8c30cd32e6105c82385e4cc754ac37ba009fd52f11963aaa8e45b322"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5298, de 2 de setembro de 2011

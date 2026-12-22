@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/84
 sha256_fonte: "fd77ec8bd359881ba54ac7caa36a07b33ad65a29f33c12c5dd03dc53197971c8"
 sha256_texto: "bbea45869be23617e540c006d23ca38d83a3de1ded0e5b3fa68a19fb38cf2e47"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4190, de 29 de setembro de 2005

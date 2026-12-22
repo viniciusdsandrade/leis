@@ -16,6 +16,7 @@ sha256_fonte: "5028c2094280c4cc1098d5c6314910feb0e1ff73ae7d2181ee84bbfa292e9fb4"
 sha256_texto: "75393760893b6f793e394a89c6a741d90a6b3eab9626a3c9369ecd023458f2fa"
 baixado_em: "2026-10-28"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Complementar nº 150, de 12 de março de 2015

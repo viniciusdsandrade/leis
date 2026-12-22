@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/2D
 sha256_fonte: "8ddbb4fbb030675bb29415eee06d64271dc14c571e432cd7385000fb24f781e0"
 sha256_texto: "d654c82a30b4a98407e69c37e29fa243d4f4368da0feee7523125906ca2b2db6"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2532, de 30 de dezembro de 1996

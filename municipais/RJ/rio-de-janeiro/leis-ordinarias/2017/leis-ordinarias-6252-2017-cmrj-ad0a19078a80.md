@@ -16,6 +16,7 @@ sha256_fonte: "1256571813347234c346a655f1cf354d89f0e58d2fdabd66aeed1500acc02464"
 sha256_texto: "ecfef2d3dbdceaca25ab11b9ad7c2b44a79a3bd14c02db045f65c98f71cd9a7d"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6252, de 3 de outubro de 2017

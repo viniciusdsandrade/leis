@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/9C
 sha256_fonte: "8bc0725b1d43225b40d80403f30cbfbd3b6fd0723bcc6c6ed4f1edef747548aa"
 sha256_texto: "3ab6b16f89502df9189b4cd840b82d1e7ae28a07adccc3fe703adeda575657f8"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4749, de 10 de janeiro de 2008

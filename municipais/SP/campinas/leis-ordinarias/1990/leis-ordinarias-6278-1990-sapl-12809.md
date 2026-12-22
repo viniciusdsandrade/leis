@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "10759829f4e18f101c6d7332bf0de98d4b0da6c95d1edd0968c060bba86836f6"
 sha256_texto: "110e3761defd494cf26bb2a396dd4f8645199ba4612516359f090c1514f2e670"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 8219"
+revogada: true
 ---
 
 # Lei nº 6.278, de 27 de setembro de 1990

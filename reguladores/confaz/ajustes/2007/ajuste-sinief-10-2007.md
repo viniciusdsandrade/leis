@@ -5,7 +5,6 @@ tipo: "Ajuste SINIEF"
 numero: "10"
 data: 2007-12-14
 ementa: "Estabelece procedimentos relacionados com a circulação de medicamentos adquiridos pelo Ministério da Saúde."
-revogada: null
 situacao_fonte: "Revogado, a partir de 31.07.13, pelo Ajuste SINIEF 13/13."
 versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
 publicacao: "Publicado no DOU de 18.12.07, pelo Despacho 107/07."
@@ -13,6 +12,8 @@ data_publicacao: "2007-12-18"
 fonte: "https://www.confaz.fazenda.gov.br/legislacao/ajustes/2007/AJ_010_07"
 sha256_html_fonte: "9ccc2223be2d16925dcc658f6a8c6fc20d069f09dc3cdb576de3e67c001daeb9"
 baixado_em: 2026-11-23
+situacao: "Revogado, a partir de 31.07.13, pelo Ajuste SINIEF 13/13"
+revogada: true
 ---
 # Ajuste SINIEF nº 10, de 14 de dezembro de 2007
 

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/81
 sha256_fonte: "cbd5675c0d743a95af41e8e6a52751fb36bd6d0a773a9796fe3739ba48dd1128"
 sha256_texto: "578db61aab2e0ff3e91d5587327f162f6585f4597f96f6b49a535006dd2bc68f"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5085, de 29 de setembro de 2009

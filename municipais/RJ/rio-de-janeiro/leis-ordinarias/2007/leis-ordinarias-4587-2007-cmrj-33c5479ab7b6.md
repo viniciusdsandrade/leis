@@ -16,6 +16,7 @@ sha256_fonte: "036ac08e9c3b24ef9d7bc0c80dc635179a1250d64df4c9f01a54bddb7d9bb2fe"
 sha256_texto: "bb10e2e1c0e8ab98bfd5f4a9ce0cd629458944f7692aaaf711d7b5ff169c23b3"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4587, de 19 de setembro de 2007

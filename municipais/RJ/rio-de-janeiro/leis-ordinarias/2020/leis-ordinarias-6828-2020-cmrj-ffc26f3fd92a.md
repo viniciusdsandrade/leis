@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/FF
 sha256_fonte: "59431328436180811a09c92667454cb33f85cdf76e0f6bebf70640bb18c1b5bb"
 sha256_texto: "841b28ecbad0c580c6f48697a0011e32161a72ff7215b258767cb95df3b1a41d"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 6828, de 14 de dezembro de 2020

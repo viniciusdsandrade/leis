@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C9
 sha256_fonte: "2b639d707d3b7b7ba014fdc16a2e60567d72fcf4b49f89d3b7a13d0ca8646933"
 sha256_texto: "82600bb9c6589ae13173e8e960caf1510baf67bc39305ced4581b6139d780b4d"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4431, de 14 de dezembro de 2006

@@ -16,6 +16,7 @@ sha256_fonte: "a6b2cc5e13101d5eb96c721023cb3ee587c2e6f53ad773ab70d2ecdb9103b63b"
 sha256_texto: "37d37f4b88d4eaec2c5bc0d107438c5a695de052363690e86729b5644abbafdb"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4538, de 5 de julho de 2007

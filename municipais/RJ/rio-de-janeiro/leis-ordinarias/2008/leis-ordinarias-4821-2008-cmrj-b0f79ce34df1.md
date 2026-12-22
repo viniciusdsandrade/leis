@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/B0
 sha256_fonte: "eddd7ba28ff9759766f3a608ae4c964a9c94530ed7458d3d8c83e3f9e2062133"
 sha256_texto: "63bd952596837bea563c476ac90e962204d10a1e6986adb5f79e618219b6dfd9"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4821, de 6 de maio de 2008

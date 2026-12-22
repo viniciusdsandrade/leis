@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/66
 sha256_fonte: "7434d24b8c6e675c9ec3390e97f8a63f69751aaa8cd205d6aa1a705fa6e0361e"
 sha256_texto: "4e0790e8be84b8243492406f600d37b8fa641eed399769b87ce61b926bf8aeeb"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3666, de 13 de outubro de 2003

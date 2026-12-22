@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C3
 sha256_fonte: "bf4b2b5c7b15230777771f3109de1ec8ccad9434f35725eded0abb96389dcff0"
 sha256_texto: "c9101af69715836b8b9e18632c95d57b667c164976ff2407314797d853f6547a"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5207, de 1 de julho de 2010

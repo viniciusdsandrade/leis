@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-4137-de-02-de-setembro-de-1983"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 84 da Lei Complementar nº 5, de 04 de dezembro de 1991"
+revogada: true
 ---
 # Lei Ordinária nº 4137, de 02/09/1983
 

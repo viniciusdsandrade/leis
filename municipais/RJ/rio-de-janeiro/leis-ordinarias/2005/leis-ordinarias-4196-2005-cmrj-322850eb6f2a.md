@@ -16,6 +16,7 @@ sha256_fonte: "2e53b9d2d8bbe305991519ac25400d98f768e392533b7943c7b0d0df595e0da2"
 sha256_texto: "efd53f6e806c2dae59d94e5a1bb9d67d4020e5142695aacf01e726e5e99a81ce"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4196, de 4 de outubro de 2005

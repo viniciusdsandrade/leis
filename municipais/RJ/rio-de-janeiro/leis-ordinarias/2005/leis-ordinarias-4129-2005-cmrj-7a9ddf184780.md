@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/7A
 sha256_fonte: "969ceab4116a42c1d5c2477538fa9133d1c71efdc1692579a8ac059d3eb26b1b"
 sha256_texto: "bee38817eaeaad16d170d339f93ef14aad25617a35a6969476977ee0f6ff2c2c"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4129, de 14 de julho de 2005

@@ -5,7 +5,6 @@ tipo: "Convênio ICM"
 numero: "9"
 data: 1975-04-15
 ementa: "Dispõe sobre incentivos fiscais na área do Imposto sobre Circulação de Mercadorias nas operações equiparadas à exportação, previstas no Decreto-lei nº 1.335, de 8 de julho de 1974, com a alteração introduzida pelo Decreto-lei nº 1.398, de 20 de março de 1975."
-revogada: null
 situacao_fonte: "Revogado a partir de 27.12.83 pelo Conv. ICM 26/83."
 versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
 publicacao: "Publicado no DOU de 25.04.75."
@@ -13,6 +12,8 @@ data_publicacao: "1975-04-25"
 fonte: "https://www.confaz.fazenda.gov.br/legislacao/convenios/1975/CV009_75"
 sha256_html_fonte: "521afae25bdb01ff77f15b8da77ff8c077de935022958bf6ecdf8f2b67e89f92"
 baixado_em: 2026-11-23
+situacao: "Revogado a partir de 27.12.83 pelo Conv. ICM"
+revogada: true
 ---
 # Convênio ICM nº 9, de 15 de abril de 1975
 

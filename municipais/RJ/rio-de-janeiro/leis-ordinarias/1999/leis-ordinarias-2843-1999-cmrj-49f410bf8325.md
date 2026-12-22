@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/49
 sha256_fonte: "e04d94ba9039549002ac159cb52ac36ffd555983b35e7498f8a9ec32e82939eb"
 sha256_texto: "d18b8778be9ca23b474d9e3342a9c93c65c8e81e21373e77a52898d59a9538ab"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2843, de 22 de julho de 1999

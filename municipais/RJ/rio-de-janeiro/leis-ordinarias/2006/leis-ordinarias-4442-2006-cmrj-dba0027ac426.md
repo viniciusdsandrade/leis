@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/DB
 sha256_fonte: "caf99f7584fd6063c09e68502c90f28fa839c86cec0ecd2f498b1bc1106ffd2b"
 sha256_texto: "e3ce3218428e006dc43568585d0b669e1d45a9689aed3022a7503c396486cd28"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4442, de 22 de dezembro de 2006

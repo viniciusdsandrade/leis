@@ -16,6 +16,7 @@ sha256_fonte: "c2be906dbf19bc00a9896373d0f1642a7ecbe1805e9b8baa0e0021f36b38bfa2"
 sha256_texto: "d9a84a45cc597d6eed09d31908d58535601e85c1596546818da643514883e1db"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3194, de 23 de março de 2001

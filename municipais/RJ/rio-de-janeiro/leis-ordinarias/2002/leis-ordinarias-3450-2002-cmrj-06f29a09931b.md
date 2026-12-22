@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/06
 sha256_fonte: "39a3a1250b406feff6663fa4c91629a12a25a20f3817cb86346b99a460f37bca"
 sha256_texto: "1f2e92eb813fadf3058c9369f93a623eb105f981f0d57e9b134b2e99815aefd8"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3450, de 29 de novembro de 2002

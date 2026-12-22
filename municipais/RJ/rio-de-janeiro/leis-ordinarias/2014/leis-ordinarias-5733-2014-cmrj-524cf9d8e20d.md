@@ -16,6 +16,7 @@ sha256_fonte: "0ec2d9393566ad993dfc0b890286d8e37497e6f1808bdd2ebdb6e88171ba3c82"
 sha256_texto: "62927366a3eac9ed481ae3191c8c232cca3efc68096d728042e14a73fce91fb1"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5733, de 10 de abril de 2014

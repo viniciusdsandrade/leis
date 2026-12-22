@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/DA
 sha256_fonte: "619bc38c701e3ade64d58684c767e9d1a0c79a3e9b5c4cef8a669f201c063b64"
 sha256_texto: "d91ff3c71322ba1cbc7532f844d9f5b4eefaf631ce6875af1c56d1e010db92e3"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 6487, de 27 de fevereiro de 2019

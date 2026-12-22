@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "5171757681aba9ddf0da828d7300c6fa1a55e8071db113de69a2490e2c9bb966"
 sha256_texto: "a4717277bf7e711d59c203031502a212cb06287fea670a5aa3e27a5eede0eb44"
 baixado_em: "2026-10-30"
+situacao: "Revogado pela Lei nº 3.558/67"
+revogada: true
 ---
 
 # Lei nº 3.504, de 09 de setembro de 1966

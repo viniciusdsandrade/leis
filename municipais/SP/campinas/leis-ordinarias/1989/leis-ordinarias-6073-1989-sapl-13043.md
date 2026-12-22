@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "fa4f4328046c1d263d2350831e96fecedbda37287a3d60f9cc14c60bdc13652c"
 sha256_texto: "a02ebc85465aed3500b444f73dec0dd683caed451924a04663f6e9bfc092ac38"
 baixado_em: "2026-10-30"
+situacao: "Revogado pela Lei 6360"
+revogada: true
 ---
 
 # Lei nº 6.073, de 25 de julho de 1989

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/FC
 sha256_fonte: "6806b8e9da19a3b0f6840734568f1799bd0d9df44ce24de7b10bc0cd09929212"
 sha256_texto: "83ac595f2a3af95cb197923df469d01ce59eac7ef943611f2d03db8ed8089ea9"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2826, de 25 de junho de 1999

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/EA
 sha256_fonte: "1f46cbeacd51a881fb8debb4f58e01adcf4e5f535f548fd882c07bc1c43e4269"
 sha256_texto: "e0d4e005abc101ce3a242e38fad94cecd7082d364b1c3c0c5ab0bba45d2c47d9"
 baixado_em: "2026-10-28"
-revogada: null
+revogada: true
 ---
 
 # Lei Complementar nº 66, de 9 de julho de 2003

@@ -16,6 +16,7 @@ sha256_fonte: "7e4e74c29d2a172cffdb7554b7c6dd0d913c4f6e0fb05a9e55ac1a21e2e9ab0d"
 sha256_texto: "f7bbec0c16491f7111871eba43dbd9bcbc076c1439fd8ffa86ea385766a966d1"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4340, de 10 de maio de 2006

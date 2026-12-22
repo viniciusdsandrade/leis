@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/02
 sha256_fonte: "ed60bffd0c0b371867003595ae9d7a743fe63bac7a6dcb77276ff537cec3ce8d"
 sha256_texto: "78812f4773eb5650249b8c947ddb709d6efe56f1ee047fd3a52b75b0f3c714f4"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5227, de 24 de novembro de 2010

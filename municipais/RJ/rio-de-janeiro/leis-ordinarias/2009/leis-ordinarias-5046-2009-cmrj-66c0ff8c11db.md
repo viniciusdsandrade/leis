@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/66
 sha256_fonte: "1028593fccbff8237244bf12a826fb20a20bc3fd3b5eedea491edba05b6dc8d7"
 sha256_texto: "5c5aa7b06292e2134a7453e3bce82c00f5a027915181692a26f0a4b0d4f5f20f"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5046, de 22 de junho de 2009

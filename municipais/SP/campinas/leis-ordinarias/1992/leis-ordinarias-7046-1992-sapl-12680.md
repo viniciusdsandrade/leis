@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "d6e81e1f09f5f7549bc235b7f37709816719e65eb567f1e9902e38f0b75e15bf"
 sha256_texto: "3c4c034959bb16f760c624bca341d3d2c502d37966f2a9c46833fb59e1fa86e1"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 7129"
+revogada: true
 ---
 
 # Lei nº 7.046, de 01 de julho de 1992

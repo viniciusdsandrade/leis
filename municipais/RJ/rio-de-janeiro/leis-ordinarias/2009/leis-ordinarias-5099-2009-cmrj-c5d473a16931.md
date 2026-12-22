@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C5
 sha256_fonte: "b099d906012e5d0c835ac42112ea7a0dca9a133e218ace581b241e78d6e2333f"
 sha256_texto: "09d574f55addcca35eb740242780aa7b3994b525424ee517f078540fae399379"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5099, de 15 de outubro de 2009

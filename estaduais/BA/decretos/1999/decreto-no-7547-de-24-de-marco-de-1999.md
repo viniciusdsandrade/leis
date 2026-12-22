@@ -9,6 +9,8 @@ publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-7547-de-24-de-marco-de-1999"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo Decreto nº 17.043 , de 28 de setembro de 2016"
+revogada: true
 ---
 # Decreto nº 7547, de 24/03/1999
 

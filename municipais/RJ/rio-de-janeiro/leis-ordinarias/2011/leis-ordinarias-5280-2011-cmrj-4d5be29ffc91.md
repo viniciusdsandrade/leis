@@ -16,6 +16,7 @@ sha256_fonte: "feeddf026b54ccac3c25e7b397df08e64c239f68dae04b90c54eeebf55ff7c47"
 sha256_texto: "0eb1538d381abd8224aeed52d4e4e0188ad7c9b31fa139b05b6637be71538116"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5280, de 27 de junho de 2011

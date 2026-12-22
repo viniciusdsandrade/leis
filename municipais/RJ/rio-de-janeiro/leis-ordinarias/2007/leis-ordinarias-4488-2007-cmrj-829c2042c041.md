@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/82
 sha256_fonte: "895ad9c51acf36a21c1ee198a9c985a6c889175ef222f03f24f12ba6606196e5"
 sha256_texto: "2e7403ab2e3443c1dcafd9cbf44038d2125f69c5a23f6038ee1fcf08086c24d0"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4488, de 13 de abril de 2007

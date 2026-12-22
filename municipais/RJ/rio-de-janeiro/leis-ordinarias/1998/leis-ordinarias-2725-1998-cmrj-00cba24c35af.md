@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/00
 sha256_fonte: "5d2e53c1f368eda0983e6853ec88e534072fc3a3da882dc8f3ad6e750399a1be"
 sha256_texto: "4ff5aaeefb0578704e494dc1de0fe6505500ff7ce1d693403fcdad490ba11811"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2725, de 16 de dezembro de 1998

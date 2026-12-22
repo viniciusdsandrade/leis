@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/F3
 sha256_fonte: "87f3b6f206e9405c9c2ea229490bc0a79fd2eb983f18048f72948454a181d75b"
 sha256_texto: "79bd6f94a30b3ee0d9de6649273e22048edc0d6129bb1dd125f92028af8825fa"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5379, de 25 de abril de 2012

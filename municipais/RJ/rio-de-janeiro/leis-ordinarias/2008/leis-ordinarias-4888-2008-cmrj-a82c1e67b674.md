@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/A8
 sha256_fonte: "935bc27f752f0fedbfde7ea4bad9010266548f27c733074a3ed38fb423a8a6ca"
 sha256_texto: "dcfcacea0c5b3cf3e92083ab7efdc4193cb694699fbf24ca22fe261c2310da62"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4888, de 5 de setembro de 2008

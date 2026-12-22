@@ -16,6 +16,7 @@ sha256_fonte: "b3eb1fff0ce0b370507ece67ac134b54e1a3befbb3284ee296885600e068ddd6"
 sha256_texto: "d451c752859fde43d9f3c9fbc090fcbe470c8728bdcef348f74c80d68e8c0a4b"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 2855, de 26 de agosto de 1999

@@ -16,6 +16,7 @@ sha256_fonte: "a8a11c0e96eecd489ee5a0dca2f5f3a89d56ba1141704ef879476173387b9137"
 sha256_texto: "d8902dfc9067afaf8b92be442b889f6d0b21f81110ca6fea41965a4f340ae7da"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3662, de 8 de outubro de 2003

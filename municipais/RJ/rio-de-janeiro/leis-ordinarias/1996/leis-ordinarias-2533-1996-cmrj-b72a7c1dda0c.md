@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/B7
 sha256_fonte: "dceeb3aa790660d94a4eebb8ed99dc25d804c3b6152922f3d4eb03ea58c584d8"
 sha256_texto: "0a3ea5d7e0c2e87deb76ef4ba4a73538be38f28513c9641e70b6d3fc910c03ce"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2533, de 30 de dezembro de 1996

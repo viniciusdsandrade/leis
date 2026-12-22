@@ -16,6 +16,7 @@ sha256_fonte: "dbe5c2a8c8e2d63165a914e0be4b95e363c102f0069edb9ed22c38ce330bb78a"
 sha256_texto: "4ff8151e0c654284a04e4229a5e055ce5260f0fc40d68985dca647bfdf084e74"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5928, de 17 de agosto de 2015

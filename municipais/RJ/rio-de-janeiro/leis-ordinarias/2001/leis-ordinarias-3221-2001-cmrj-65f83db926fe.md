@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/65
 sha256_fonte: "2ab51558fb7f5156de9de1bf23181ac6e9434776b0dca3053f1200aa9b01a6d5"
 sha256_texto: "226d6016adcd72698edf71e1e961728f889c3849b68487d7edaae30269b90d2b"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3221, de 23 de abril de 2001

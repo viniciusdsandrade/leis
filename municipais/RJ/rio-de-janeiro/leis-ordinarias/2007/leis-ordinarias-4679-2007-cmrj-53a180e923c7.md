@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/53
 sha256_fonte: "d22cc15c7d1e937ba8dfe3372a007b346ebf7ca87f138bdf373dfeea1249f231"
 sha256_texto: "65f330b290cb9ecafd76979fa65effb0e1406715e2d02002764749780400b179"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4679, de 15 de outubro de 2007

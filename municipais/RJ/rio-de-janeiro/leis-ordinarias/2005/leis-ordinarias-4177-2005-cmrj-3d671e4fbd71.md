@@ -16,6 +16,7 @@ sha256_fonte: "72be4a4365896fc083acd9563b4bcb8edfea46a36983f605d251334a3ba6be2c"
 sha256_texto: "e7bc9824d1379a9a4b98932609b199e247cdd73c0b06c97640f6ccb2d1b16077"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4177, de 8 de setembro de 2005

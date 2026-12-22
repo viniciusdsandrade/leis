@@ -16,6 +16,7 @@ sha256_fonte: "e86d2b5d63a3b166144cad15b59e9b0a3cd45cbf44b1b00e6feeb381cb6a63d6"
 sha256_texto: "c6402ea66cc6eeca65ef0ca5a36488ba84006bf07df74fda9e5e63a28f84a950"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4796, de 2 de abril de 2008

@@ -16,6 +16,7 @@ sha256_fonte: "7bbd458d34bd870d0d1308421760e8b061785154234b23591be7d7082f37e26b"
 sha256_texto: "24d399a3fcf19fff4d911a5ecfa7ef34fd77edf366298ca20b1613c3d063c809"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4122, de 30 de junho de 2005

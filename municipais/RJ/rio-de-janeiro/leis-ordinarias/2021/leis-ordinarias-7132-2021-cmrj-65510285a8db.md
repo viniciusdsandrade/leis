@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/65
 sha256_fonte: "c013071cda8ce760cabbe43caec5cdb79726cb2348c17d18ad92e8aa3d7a1115"
 sha256_texto: "163507c4895c9e55c31b269661d650e800d039fdba647d884a7f21d621535f04"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 7132, de 22 de novembro de 2021

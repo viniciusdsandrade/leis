@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/E8
 sha256_fonte: "e721ba8c0faae56c0c92851fc009ca117cd5102d669a8cecb3ed01298866c10b"
 sha256_texto: "23c254205f742000e15da7abf0e5ff330e904d633b9d0914062245984448ddc9"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5011, de 24 de abril de 2009

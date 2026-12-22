@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/59
 sha256_fonte: "737091bae53aa79da7bbd144eb6f25ad0832a186f97faf7cc58dfb5b4f72e0d4"
 sha256_texto: "261db7e7478094deb799bea5dd45b2d669609a691cdb905e2219df9230101c91"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 6377, de 25 de junho de 2018

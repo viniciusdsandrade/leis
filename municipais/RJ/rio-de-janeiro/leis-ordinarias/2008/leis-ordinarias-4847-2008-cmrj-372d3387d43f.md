@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/37
 sha256_fonte: "a15cd3ff74d9aed880ca752b1b758dfcd24317dc4f634dc18cd4bd1543e692bb"
 sha256_texto: "3ba7b9b9f3c95d28b493951691486e66a4b5595745018b57b14f94448ff12a15"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4847, de 30 de maio de 2008

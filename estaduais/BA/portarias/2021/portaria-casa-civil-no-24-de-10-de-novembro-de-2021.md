@@ -6,10 +6,11 @@ numero: "24"
 data: 2021-11-10
 ementa: ""
 publicacao: "DOE quinta-feira, 11 de Novembro de 2021"
-revogada: null
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/portaria-casa-civil-no-24-de-10-de-novembro-de-2021"
 baixado_em: 2026-11-14
+situacao: "Revogada pela Port. 01 de 24 de janeiro de 2024"
+revogada: true
 ---
 # Portaria nº 24, de 10/11/2021
 

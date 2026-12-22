@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/21
 sha256_fonte: "6963b8a42d0f528d21a8dd4ed865ee9688de63e619cff187645a1c7c2d311202"
 sha256_texto: "86e5890f3ef09c10d15247fedc4e31b8f2a7bdc5bb4a77f26ba683230aaac324"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2913, de 29 de outubro de 1999

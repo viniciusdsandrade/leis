@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/84
 sha256_fonte: "833696ec3c7e543899036810001d687a35db9fd499ec883c6684cc0e4641effc"
 sha256_texto: "58b86f5a4254731fa78d493988b4b86849fe5847ddd8484abdf57082b300cc82"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4125, de 16 de janeiro de 2024

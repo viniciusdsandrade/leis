@@ -16,6 +16,7 @@ sha256_fonte: "51ecf2b4d8a69278817004255fd4fcf06766853c8335a68fc0049a75e8e4c0a1"
 sha256_texto: "dafe3f65bef5c9a58df5402cd5d7ca54096808c3893d16e20041167f33ffea7d"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5727, de 31 de março de 2014

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/7E
 sha256_fonte: "a6292aa4842c2a1e42010912bf5a23fd197e964401fb76148dd554d62a6491dd"
 sha256_texto: "74ecaac9fb920cd42bfd77682e151a3a588ae413c07fe6d9aa5870165e0f7663"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3683, de 7 de novembro de 2003

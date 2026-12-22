@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/81
 sha256_fonte: "51927d7ffb8efa970c47b4531bc9ccc483a9b6c165eacc93d878a6207256142d"
 sha256_texto: "61a9e34d463dfb88919c4f17c4a5a9e2306a8b679ae0dd620dfa0a6cceb29bcd"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2524, de 16 de dezembro de 1996

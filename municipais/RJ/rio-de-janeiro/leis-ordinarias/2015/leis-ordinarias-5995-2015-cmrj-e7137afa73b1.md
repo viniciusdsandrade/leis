@@ -16,6 +16,7 @@ sha256_fonte: "394a5f77953cc56c5d74723d7c83f7e7fd3aa4b19bb90705af245fb9250f151f"
 sha256_texto: "75b85022b75e3db725ae685fe24a62d533d475a55524193d6ae70273db8c1d2d"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5995, de 19 de outubro de 2015

@@ -16,6 +16,7 @@ sha256_fonte: "729f238926abcec6d5cd6acd50e6d25a009baaa99ee5415098ea49200464c519"
 sha256_texto: "a1d626140cb1770ce07e6bf1c38c26a539e559e9de5defe09509f07f2acc26c3"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5498, de 17 de agosto de 2012

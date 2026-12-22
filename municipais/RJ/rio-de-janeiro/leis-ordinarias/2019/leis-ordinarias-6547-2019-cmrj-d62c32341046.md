@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/D6
 sha256_fonte: "d1c1d53ccbb6c89d4d6a3304b4298f211525af9231994bd8bd980f287d7a8e70"
 sha256_texto: "a34a434a239603e7f24f7c8beab202142ff2c4fa341b2d313779998183613220"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 6547, de 22 de abril de 2019

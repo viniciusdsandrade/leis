@@ -16,6 +16,7 @@ sha256_fonte: "e6d23dbca6a1f190a9f1cb9afabe26963eb698bd721d0e2a836ee3094300bcec"
 sha256_texto: "d62f1eb55429538de3785ab5509054467b3caa8bf8490b2903d6353dc0f31bb8"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5843, de 23 de março de 2015

@@ -4,13 +4,14 @@ orgao: "Conselho Nacional de Política Fazendária (CONFAZ)"
 tipo: "Convênio ICMS"
 numero: "31"
 data: 2016-04-08
-revogada: null
 versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
 publicacao: "Publicado no DOU de 13.04.16, pelo Despacho 55/16."
 data_publicacao: "2016-04-13"
 fonte: "https://www.confaz.fazenda.gov.br/legislacao/convenios/2016/CV031_16"
 sha256_html_fonte: "b2c35973e5ff9a14c9cbb6d3fa02fe48cb5f3d46b7b4b609c308c24622954c9e"
 baixado_em: 2026-11-23
+situacao: "Revogado, a partir de 24.05.16, pelo Conv. ICMS 42/16"
+revogada: true
 ---
 # Convênio ICMS nº 31, de 8 de abril de 2016
 

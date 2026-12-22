@@ -16,6 +16,7 @@ sha256_fonte: "cdc3e4d3d7cc2312ed350753895f9bb4c3b8d9bba9dec37b336d59e85c3cef28"
 sha256_texto: "5d27566b04651b1e158cb521d7848a3e4158fff7473487b454d74a4e87dd2f8f"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4086, de 1 de junho de 2005

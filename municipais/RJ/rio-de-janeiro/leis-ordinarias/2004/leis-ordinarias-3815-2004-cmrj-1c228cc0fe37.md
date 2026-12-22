@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/1C
 sha256_fonte: "a54c7298f0495b4ff36671233435c2fef51d218ad6f628912a86a5a471a32147"
 sha256_texto: "139746b42471a91b017fbb057b2cb0a6751b7cdf7dcde7367ff4fd8762078d41"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3815, de 28 de julho de 2004

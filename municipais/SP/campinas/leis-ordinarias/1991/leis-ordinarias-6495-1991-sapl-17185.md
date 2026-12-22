@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "0283199062fa4762877ae6189b0878ef833747e9f95aa3ef03fc2f113386654e"
 sha256_texto: "54d17be6657219fa9b7545fe4e877ea4663b1fbf46190600e3163896a7eec115"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 6693"
+revogada: true
 ---
 
 # Lei nº 6.495, de 03 de março de 1991

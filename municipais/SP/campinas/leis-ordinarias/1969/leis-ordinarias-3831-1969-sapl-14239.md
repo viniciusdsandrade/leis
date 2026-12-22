@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "a36ab6a1d70fde4c7a07229dc77e9180f8e053c489a1c3fe98899486741d2a68"
 sha256_texto: "cc9e76fdd991c78f5bfc5459ea820c0116c452ba8871aee1c9f8e0f785654754"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 5.446"
+revogada: true
 ---
 
 # Lei nº 3.831, de 15 de dezembro de 1969

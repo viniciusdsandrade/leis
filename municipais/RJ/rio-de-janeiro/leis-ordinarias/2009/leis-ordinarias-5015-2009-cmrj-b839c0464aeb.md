@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/B8
 sha256_fonte: "fcb27fe365dbbe0f929b2686a5bd3ce01e5aefc820e08c33e097db066b2ce6fa"
 sha256_texto: "e44ae4516207f9a00827d7329fd8a7b4ff37f698349e70aa2d0fc04d6990015f"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5015, de 6 de maio de 2009

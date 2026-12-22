@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-9525-de-21-de-junho-de-2005"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 21 da Lei nº 11.050, de 06 de junho de 2008"
+revogada: true
 ---
 # Lei Ordinária nº 9525, de 21/06/2005
 

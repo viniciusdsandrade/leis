@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/83
 sha256_fonte: "884618370f4cb1de1514352596664f52ba691651c253c83028a4b5551c3085a9"
 sha256_texto: "11ed09bbe92ae8b15b024aaf7b6c6d581a21fb8b7234b0cc6124ffd31710032f"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3822, de 24 de agosto de 2004

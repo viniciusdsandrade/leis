@@ -16,6 +16,7 @@ sha256_fonte: "b510351344218280cb2a3b8cb2dbe0b9315990fe8805955daf25e214feed37b0"
 sha256_texto: "7fed261066787e9e3f35c32b054fa9ad882a76596a027415c0d4c63cc589594b"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4733, de 4 de janeiro de 2008

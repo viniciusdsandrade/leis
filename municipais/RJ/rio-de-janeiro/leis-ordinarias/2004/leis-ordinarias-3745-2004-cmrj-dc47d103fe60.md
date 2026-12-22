@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/DC
 sha256_fonte: "00d43aeb359d6164cbbc04ce122ded99125acb0784ed9b34787eb4fa2e169607"
 sha256_texto: "9c3ad43cbe4ef7f1ba894610ee937e81df432d4eb448f35ead26937a033066aa"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3745, de 7 de maio de 2004

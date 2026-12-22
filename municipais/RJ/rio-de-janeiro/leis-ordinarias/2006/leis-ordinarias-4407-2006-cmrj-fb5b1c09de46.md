@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/FB
 sha256_fonte: "17de6696bcc3f6b97e913bd2d68ac979b1f7b2858999bcf789e2c9ca5e4922a0"
 sha256_texto: "4c054ee668dfd393e0fa50d5d29370d72302ef2166d19978692edf4c0bcc9441"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4407, de 19 de setembro de 2006

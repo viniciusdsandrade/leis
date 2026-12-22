@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/98
 sha256_fonte: "052168725ae90dca7466fa316305418568ee695c55a2ce50b58e35a8bef61033"
 sha256_texto: "15b14495f72667c3fd0443bc6aa5608c5e78b863a24dd76aec02c76fc3eb55b8"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4739, de 7 de janeiro de 2008

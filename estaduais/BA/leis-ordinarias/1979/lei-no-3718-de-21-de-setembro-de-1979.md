@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-3718-de-21-de-setembro-de-1979"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 2º da Lei nº 4.296, de 01 de outubro de 1984"
+revogada: true
 ---
 # Lei Ordinária nº 3718, de 21/09/1979
 

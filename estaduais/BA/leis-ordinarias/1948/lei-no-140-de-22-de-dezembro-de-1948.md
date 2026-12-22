@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-140-de-22-de-dezembro-de-1948"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 125 da Lei nº 2.902, de 12 de fevereiro de 1971"
+revogada: true
 ---
 # Lei Ordinária nº 140, de 22/12/1948
 

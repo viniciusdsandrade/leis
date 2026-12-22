@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "ffeb0d197f36008aee9f267f0426f1a56035f8ecd56e0fa008022c19bd905e0c"
 sha256_texto: "dc76c5c99c432b98a23204003531ef5fc66693b293be5ffbbf81ccba4f2dac1f"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 4446/74"
+revogada: true
 ---
 
 # Lei nº 3.753, de 30 de janeiro de 1969

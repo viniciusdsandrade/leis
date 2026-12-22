@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/A2
 sha256_fonte: "3c2dea1f6496a47a2aefa67472c9f89545898bdb977cbf6d3efcde79efc2bfd8"
 sha256_texto: "213f606c1ce819a1dc3a407d653cc1da318a0f531609ac62ad5a5a79cd192c5c"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2692, de 2 de dezembro de 1998

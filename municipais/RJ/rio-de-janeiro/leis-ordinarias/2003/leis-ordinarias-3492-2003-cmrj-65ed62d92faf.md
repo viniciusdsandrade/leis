@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/65
 sha256_fonte: "0388caf32e877a2d66a56a9d340f543201463cf22bcd01ef01c69f3933bd59bf"
 sha256_texto: "daf90334e351d3157c7662cc56e2a37449282b227525f78f81c16f227966ec82"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3492, de 14 de janeiro de 2003

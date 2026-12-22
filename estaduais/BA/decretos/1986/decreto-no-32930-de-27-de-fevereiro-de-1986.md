@@ -9,6 +9,8 @@ publicacao: "DOE sexta-feira, 28 de Fevereiro de 1986"
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-32930-de-27-de-fevereiro-de-1986"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo Decreto nº 506 de 10 de novembro de 1987"
+revogada: true
 ---
 # Decreto nº 32930, de 27/02/1986
 

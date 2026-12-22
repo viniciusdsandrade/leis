@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/89
 sha256_fonte: "ad1948428a0a333db02d37bb0a3e81d22f1e4aa3a584d89d9f2e5d6a293340cc"
 sha256_texto: "2d994185b8d32f024e8adacb110c97177a71f0f205d754a2638df2dd09cb8421"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4839, de 27 de maio de 2008

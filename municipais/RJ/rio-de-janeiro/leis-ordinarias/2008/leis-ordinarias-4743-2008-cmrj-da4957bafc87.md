@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/DA
 sha256_fonte: "610b329ace2f72652dc7a01c230d8b79307535e1c1182f7b47339b2d119c8d57"
 sha256_texto: "3860da8f38648655e5c2bb74f9287d28c60f66271b2be08660cf87d82489c02b"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4743, de 7 de janeiro de 2008

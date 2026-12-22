@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/7A
 sha256_fonte: "7770e8e99eca1696abc1df2810ad323f3ec4ea80f65387dca35e15e76a7c40c6"
 sha256_texto: "946991964786c025a0063b95307981c0deb324eb92f50cd2997b26c9a4fed62c"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4387, de 24 de agosto de 2006

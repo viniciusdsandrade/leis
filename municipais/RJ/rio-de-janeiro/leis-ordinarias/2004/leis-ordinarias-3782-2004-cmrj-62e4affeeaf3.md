@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/62
 sha256_fonte: "e34c40dfe95b237adb9cebb5c06debb2bf4613e53ef6694a223d4d9ca18227ed"
 sha256_texto: "b5d162e0e2355c976bcdd68e0dcc99d3f49cadbfa34131e5a08524377ea9205d"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3782, de 24 de junho de 2004

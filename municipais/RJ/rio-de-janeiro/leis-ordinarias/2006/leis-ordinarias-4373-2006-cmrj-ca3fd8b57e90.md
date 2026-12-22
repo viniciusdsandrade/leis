@@ -16,6 +16,7 @@ sha256_fonte: "a3dbc0721c0e95fa0758368fc37f5e58d78462a67b9e70c60316b05388977f4d"
 sha256_texto: "70054b04f8e460261bb1893fd64eb2bc716859403471c95120d939d6cd527ee4"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4373, de 14 de junho de 2006

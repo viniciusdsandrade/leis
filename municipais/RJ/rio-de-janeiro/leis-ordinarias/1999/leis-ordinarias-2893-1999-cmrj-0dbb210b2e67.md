@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/0D
 sha256_fonte: "e5db1447800ded60fac60750972687d4edd41f8e6d27ec07a4668799b2b4a043"
 sha256_texto: "bcc5f84c3f5108eef415b09974e5cc88a8455361ba549005612decb0c16a6c92"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2893, de 18 de outubro de 1999

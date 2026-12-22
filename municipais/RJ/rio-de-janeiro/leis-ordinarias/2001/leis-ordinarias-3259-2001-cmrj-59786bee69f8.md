@@ -16,6 +16,7 @@ sha256_fonte: "b4e9e391243bacbcf4480c6b82304947fd31cf020bebf3eca479167ca7a448db"
 sha256_texto: "96d10e510ed39a10daf011b8b9584e9888deb44626c6fc13e2d5fd9a92ede266"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3259, de 22 de agosto de 2001

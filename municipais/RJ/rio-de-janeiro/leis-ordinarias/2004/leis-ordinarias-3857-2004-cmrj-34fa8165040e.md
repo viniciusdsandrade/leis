@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/34
 sha256_fonte: "efe51835da72a8dc4474720e315c2db3994c64e98ff3bf090c69cc2e21bfed05"
 sha256_texto: "9907eebe20672c82b72472b67f10a875e56331a1fc91fca86bb47428318d606f"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3857, de 26 de novembro de 2004

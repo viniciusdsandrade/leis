@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/42
 sha256_fonte: "6609aea0d79de313f8eaa23d9c4ebc9a584ea02b11d26cb6bce2256eaf9561c3"
 sha256_texto: "fd2c6ab33c3eb02f43021455ba67ccdfd0d5ac019289570cf4763111f0ced84e"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2747, de 16 de março de 1999

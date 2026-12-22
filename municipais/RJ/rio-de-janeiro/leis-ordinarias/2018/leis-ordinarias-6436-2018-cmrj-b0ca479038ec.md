@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/B0
 sha256_fonte: "9d144a7c15b0d6a73342d2a8ed0ed628b1b24761c08d31124f85f20bc02c28f5"
 sha256_texto: "a9f977140bcb56217fb63684ee21bb202cb276cd8d7e0b80f7996128bd9999a9"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 6436, de 27 de dezembro de 2018

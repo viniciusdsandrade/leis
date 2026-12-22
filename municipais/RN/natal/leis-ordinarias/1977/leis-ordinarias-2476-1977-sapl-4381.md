@@ -14,6 +14,8 @@ fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1977/
 sha256_fonte: "423f1bb8836c175268873079fd13342c8425f36d7dc0f58c08bbc9d3a2c5c7a5"
 sha256_texto: "6e80a35327c14ee8edb3daf24381d59af2726c35c1742514e996d0785b035cff"
 baixado_em: "2026-12-22"
+situacao: "Revogada pela Lei nº 2.677, de 19 de novembro de 1979"
+revogada: true
 ---
 
 # LEI ORDINÁRIA nº 2.476, de 01 de julho de 1977

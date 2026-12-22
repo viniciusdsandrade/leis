@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/55
 sha256_fonte: "d30aab9b684accbb7380d901b5d30687034d157ab0ff695cd719163754c55b25"
 sha256_texto: "910b9db7ffb9d836021c9b4377d63fb28373e264b636307418b0a5fb662b56a6"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5053, de 29 de junho de 2009

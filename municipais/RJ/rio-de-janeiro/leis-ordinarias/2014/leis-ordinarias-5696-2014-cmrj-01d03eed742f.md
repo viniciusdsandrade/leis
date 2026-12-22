@@ -16,6 +16,7 @@ sha256_fonte: "b8cb9666ce95d5e44a7b5cbc67ead16a2371e1d9b7c53ffe4f61f59e7cbbf5b0"
 sha256_texto: "74a4bb69cf262558270437f6027e167a231ac203fed14cf3a4f83e52128a6ebf"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5696, de 31 de março de 2014

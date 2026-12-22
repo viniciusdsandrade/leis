@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-4825-de-27-de-janeiro-de-1989"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 54 da Lei nº 7.014, de 04 de dezembro de 1996"
+revogada: true
 ---
 # Lei Ordinária nº 4825, de 27/01/1989
 

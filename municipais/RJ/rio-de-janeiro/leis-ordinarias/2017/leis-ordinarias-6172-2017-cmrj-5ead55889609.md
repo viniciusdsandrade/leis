@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/5E
 sha256_fonte: "640fa3bb29bcf406431c2c1c736cb71e432c96ed6f0a4a4d1b034d21d4b0e5f8"
 sha256_texto: "dec4dd24c1ed527703b7d3017c9656164f492feebc155b7e68a6764cf7b46336"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 6172, de 18 de maio de 2017

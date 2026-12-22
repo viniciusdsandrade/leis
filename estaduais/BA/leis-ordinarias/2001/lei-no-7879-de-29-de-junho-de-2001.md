@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-7879-de-29-de-junho-de-2001"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 47 da Lei nº 13.192, de 06 de novembro de 2014"
+revogada: true
 ---
 # Lei Ordinária nº 7879, de 29/06/2001
 

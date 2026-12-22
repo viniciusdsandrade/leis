@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/F3
 sha256_fonte: "3a3fb567d6096b6943ec08c7252fc367a4e44ecb9a01718970800d2af1754875"
 sha256_texto: "c27f602c6649ac76206192b7797b500add8b3a68d5743ebd1039455e0bba30b7"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2759, de 7 de abril de 1999

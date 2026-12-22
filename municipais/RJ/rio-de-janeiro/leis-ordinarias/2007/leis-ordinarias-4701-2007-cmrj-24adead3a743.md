@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/24
 sha256_fonte: "3e73d17803557227dba3ec5dc2aacf67c950843d8c875d8443937b34c8425c38"
 sha256_texto: "27c369f7f96a0895629829a81f6ad15f90d6228f450b7dae8b5483fbecc9501b"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4701, de 26 de outubro de 2007

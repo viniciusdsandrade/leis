@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-7357-de-04-de-novembro-de-1998"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 10 da Lei nº 10.646 , de 03 de julho de 2007"
+revogada: true
 ---
 # Lei Ordinária nº 7357, de 04/11/1998
 

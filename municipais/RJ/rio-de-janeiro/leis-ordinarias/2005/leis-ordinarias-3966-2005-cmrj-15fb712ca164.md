@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/15
 sha256_fonte: "5d14dd37f413abc16b3806d8454196c91dd92949313824b4f50c14c379a127fd"
 sha256_texto: "3da67fcc542d26f7b394e9c5274ba24d8ba854cd77d9536875fad0732597ac50"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3966, de 31 de março de 2005

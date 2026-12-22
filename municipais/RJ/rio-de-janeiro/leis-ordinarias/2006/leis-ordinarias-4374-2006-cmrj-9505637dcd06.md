@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/95
 sha256_fonte: "aaef68f34e75f48176ce62941242e2bcf106b8d25b37e6f593e8a4c26adaa839"
 sha256_texto: "1e74876c8c43aa0db8f47457e0b520e31ccca6cd06243c6d100613cbcaf9efa4"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4374, de 19 de junho de 2006

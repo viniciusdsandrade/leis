@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/0F
 sha256_fonte: "e76da0c598f1aea2cbae19ac9ff9dd5ae517bf29d7ec32c20bca1aac03f8b95e"
 sha256_texto: "407a06e72c445ad8ce788b2ef93287548c3e83e9d746ea81b1494e1c41b7a65a"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3070, de 24 de julho de 2000

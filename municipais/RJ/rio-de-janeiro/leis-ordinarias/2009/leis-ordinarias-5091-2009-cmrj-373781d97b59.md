@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/37
 sha256_fonte: "a3718773dbebbadd7706c800f944ca396c1e50889a81e366981e6ffc79860e46"
 sha256_texto: "745595d757cbdfa2182298aa045b47862479ccb25c20f338e84514b3600e3676"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5091, de 6 de outubro de 2009

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/CA
 sha256_fonte: "effb445993b838a4ebc49ebcd8ce6e1336ab22602236c149af856c681bd26bdb"
 sha256_texto: "e0cf1cf21b87a30c9fe6e8692b87d8b9d0e7d4cd8c80b467f9b194944aa5f0c8"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4554, de 17 de julho de 2007

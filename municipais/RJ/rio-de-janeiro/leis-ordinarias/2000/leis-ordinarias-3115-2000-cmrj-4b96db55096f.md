@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/4B
 sha256_fonte: "5bc0760f6fe84ce1e4c7b41cbe49731dfd3f09390283350ccb614c690dade574"
 sha256_texto: "81cef390cd135d378fb501000759bf49dd29ae782cac58e2faa6f4bd8e418a6c"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3115, de 3 de outubro de 2000

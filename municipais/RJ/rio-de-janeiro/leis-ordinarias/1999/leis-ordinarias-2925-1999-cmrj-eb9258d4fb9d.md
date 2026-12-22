@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/EB
 sha256_fonte: "7f21bb3a64c3098d477535ca2820cf3729dbb5ce581d2399dc6da960aefd718f"
 sha256_texto: "5ba669b56cf2ceda8ddee9a5d86cc985b134135fa655e0444ec8cb6f5f322ec3"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2925, de 19 de novembro de 1999

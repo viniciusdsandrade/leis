@@ -16,6 +16,7 @@ sha256_fonte: "7464a01c48fb84e757d45d70ef222555fd8d6c8b5eaafea8abafa77d6ed95f01"
 sha256_texto: "8487baf4591313254115bd38f1b2672a7b435f8a3ce1d003415388d71b10a900"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5994, de 19 de outubro de 2015

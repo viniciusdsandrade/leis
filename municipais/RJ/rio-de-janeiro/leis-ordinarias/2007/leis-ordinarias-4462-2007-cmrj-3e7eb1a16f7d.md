@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/3E
 sha256_fonte: "870814f92ee7a2812dbc9070bb2701b57f1efaafc57ccb7888f56ae9ae1ab297"
 sha256_texto: "647779ad7667ffa0103d54e7d66ff162696391728ed7f118264b09cbb2193b7a"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4462, de 10 de janeiro de 2007

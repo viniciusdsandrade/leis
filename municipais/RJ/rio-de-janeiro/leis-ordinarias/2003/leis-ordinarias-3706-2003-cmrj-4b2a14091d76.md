@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/4B
 sha256_fonte: "0c94b4e8179295fa2db4fd0dde17622285e054e579535b571425581309a2eab7"
 sha256_texto: "e2152fb081638c95c425985246e17b84613668dd312f5f70f12d0a7750009653"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3706, de 12 de dezembro de 2003

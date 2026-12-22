@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/EB
 sha256_fonte: "94f9a9d1b070055c3f342112bfd8d589192580220652b00521d46ddfddeec689"
 sha256_texto: "31e11015ac74f8154ee9ec6cea07c42cce4590e5ac0a34e6923eaee56235f8af"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4910, de 22 de setembro de 2008

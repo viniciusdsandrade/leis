@@ -10,6 +10,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-1962-a-de-16-de-setembro-de-1963"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 116 da Lei nº 2.463, de 13 de setembro de 1967"
+revogada: true
 ---
 # Lei Ordinária nº 1962, de 20/09/1963
 

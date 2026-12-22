@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/5C
 sha256_fonte: "6c0e666a0e9626656159a1a1c39146b61396e3ad1c3dd65ab5490c53c876e6f0"
 sha256_texto: "eac2fd9dc3a0948d5f5005061b24c72972f4f8e4d65597b2df4a360544debd7f"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4946, de 2 de dezembro de 2008

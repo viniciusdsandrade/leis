@@ -16,6 +16,7 @@ sha256_fonte: "aef690138424916f11edcc868069b564818955248aa9b04a727db02dd19c925a"
 sha256_texto: "44fb4f53dee880533b00c32baea3f6368df8c0f61ee862e11101c852598e8b84"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4634, de 26 de setembro de 2007

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/F4
 sha256_fonte: "b0a8fbb8a703407f727fd4677ba0be851d6f922558405b05aeaf16986e8c3d49"
 sha256_texto: "6723e1f08991f061de4b39e273271a28ee5ca912b61d78e88ed8b511a45cc19c"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3578, de 6 de junho de 2003

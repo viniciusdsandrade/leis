@@ -16,6 +16,7 @@ sha256_fonte: "b4f1284594c4be0c3aac30ee2ef3801a090f59b06954a4e9a61a9aa15584b5d9"
 sha256_texto: "bb3028c412bd2b9bc7643ac656687cc3a743d112115966394b4a3ff61abc1e2d"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4482, de 10 de abril de 2007

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/29
 sha256_fonte: "51f34ff5e17d77f1138a9f643eb87c341af3abc28b9f93e7c11b0d316d6ab124"
 sha256_texto: "5a5a41f3ab9e8f0d75f63bd7d1848cf572f4dcce30f1eea445dd43f7a11cc0fe"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4757, de 23 de janeiro de 2008

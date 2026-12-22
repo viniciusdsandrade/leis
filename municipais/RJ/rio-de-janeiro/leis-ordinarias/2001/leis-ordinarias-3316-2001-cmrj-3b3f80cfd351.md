@@ -16,6 +16,7 @@ sha256_fonte: "24b1289b688715875d4a3ca9301ad7e9b24e90b6da3978522e8beab477c658cb"
 sha256_texto: "4aed1977136fecd9f556c400b24ca06e52880b88076c8f36bfee09b30896b6b1"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3316, de 7 de dezembro de 2001

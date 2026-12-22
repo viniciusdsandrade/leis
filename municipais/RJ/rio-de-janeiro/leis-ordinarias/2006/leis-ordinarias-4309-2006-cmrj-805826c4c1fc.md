@@ -16,6 +16,7 @@ sha256_fonte: "e166cbfc568e69494a9a1850e471f209e8d399ff692dfa02651f0ef92317e687"
 sha256_texto: "2b28b728285d5c32b983041ae2a1d0b62e6ee6a19e80147b387ca70031b27b86"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4309, de 19 de abril de 2006

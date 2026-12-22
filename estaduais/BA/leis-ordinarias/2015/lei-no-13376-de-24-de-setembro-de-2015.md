@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-13376-de-24-de-setembro-de-2015"
 baixado_em: 2026-10-13
+situacao: "Revogada pela Lei 14.112 de 30 de agosto de 2019"
+revogada: true
 ---
 # Lei Ordinária nº 13376, de 24/09/2015
 

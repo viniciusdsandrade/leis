@@ -16,6 +16,7 @@ sha256_fonte: "7c372aa399b287463b3d98ff487deea2ee1c1fc248f68ccbb1c7754d1df04385"
 sha256_texto: "13e50a0a032927a7b7df422bc9f8b086db42294eed1041be7d76919de5f5e3d9"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6353, de 8 de maio de 2018

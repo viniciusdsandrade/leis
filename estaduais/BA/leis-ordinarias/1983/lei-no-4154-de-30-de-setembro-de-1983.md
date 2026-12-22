@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-4154-de-30-de-setembro-de-1983"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 3º da Lei nº 4.289, de 17 de setembro de 1984"
+revogada: true
 ---
 # Lei Ordinária nº 4154, de 30/09/1983
 

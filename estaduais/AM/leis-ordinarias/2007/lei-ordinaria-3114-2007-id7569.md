@@ -10,6 +10,8 @@ publicacao: ""
 fonte: "https://sapl.al.am.leg.br/norma/7569"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2007/7569/7569_texto_integral.pdf"
 baixado_em: 2026-10-13
+situacao: "Revogada pela Lei nº 3656/2011"
+revogada: true
 ---
 # Lei Ordinária nº 3.114, de 08 de janeiro de 2007
 

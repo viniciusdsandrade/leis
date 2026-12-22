@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/E0
 sha256_fonte: "8d9a657c590b70f792dbc4d302de72b0e9d35ec617f406565cab56ddf7307205"
 sha256_texto: "c9a68b56566282c4e52b9aea69f7fa249ca94a57615c00e1a08b4aa27e5230eb"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2730, de 24 de dezembro de 1998

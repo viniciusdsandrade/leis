@@ -16,6 +16,7 @@ sha256_fonte: "09112b27912ec11157422e3c3b4defeca2c9d7374817b1ef896b26f42f514cb4"
 sha256_texto: "9c22941e3ba0769bd145e0dd65c96a4a6f050a7658329d10ed7e48166f95bcd0"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4150, de 10 de agosto de 2005

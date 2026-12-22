@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C2
 sha256_fonte: "824dcc090565f3a0ae9d07a898fcebb097959f56f3eb40135b6938a79fc87121"
 sha256_texto: "60d74cfe1592a613a032b8208413bfc2590811eaf43c1b8ca88bbff6b8402ecc"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4889, de 9 de setembro de 2008

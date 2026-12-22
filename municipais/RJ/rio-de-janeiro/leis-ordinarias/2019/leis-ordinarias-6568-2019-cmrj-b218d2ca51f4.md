@@ -16,6 +16,7 @@ sha256_fonte: "af2e19590bf49a8722078ddb61529b8865983f4296778b6fd0f2f083a5e3dc39"
 sha256_texto: "a20c12228a8bac7d938554e396db0b2c6c20968c942a2b5a578a7f9840361db9"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6568, de 29 de abril de 2019

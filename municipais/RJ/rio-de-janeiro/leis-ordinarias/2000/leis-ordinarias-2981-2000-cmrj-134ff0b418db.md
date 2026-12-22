@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/13
 sha256_fonte: "c5b9a81b997744d40d71f1b7adb4454cceaa594df5042419892e4d06507abdb4"
 sha256_texto: "35804258c67b030c70f7b200207433318197105f2c693d3151594c0147d7c8f2"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2981, de 11 de janeiro de 2000

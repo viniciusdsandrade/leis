@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/02
 sha256_fonte: "777143a43cd22be44d21f5f2c4d878159f9b153270afd2db1917ce9780887aff"
 sha256_texto: "ca80b96db34ae530af8073bea88a54063511d7e580395d096383a84e2d361797"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3074, de 27 de julho de 2000

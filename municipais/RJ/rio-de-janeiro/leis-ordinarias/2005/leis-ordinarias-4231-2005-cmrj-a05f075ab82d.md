@@ -16,6 +16,7 @@ sha256_fonte: "a701c0b00fb3dd1cb3a3dd605aa28c43ee7aa986b2f4c278fbca7cd089c0a9b1"
 sha256_texto: "f0f790fc9dd865b1746547e49fee1ff479c219a3e990b79fbe758471183c633d"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4231, de 3 de novembro de 2005

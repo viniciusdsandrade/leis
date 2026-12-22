@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/41
 sha256_fonte: "4d53880ceb01840349669c04111a64493e16bb2e3a4b992f6f1d9b4737605a2d"
 sha256_texto: "7538b00f9648dea0466ac3920a02d0d427de6a0c0076339b0a3cd21e93b26c83"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3076, de 27 de julho de 2000

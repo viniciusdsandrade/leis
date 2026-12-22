@@ -16,6 +16,7 @@ sha256_fonte: "7bb0757a037886f2e06ffeadc0d469170350bf8ead8ccf515580ea163bc357c0"
 sha256_texto: "ae937a65557addd0d1af8059cc5f3ff59a7422ee9d73e34fe584b490d1bcbcc6"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5971, de 23 de setembro de 2015

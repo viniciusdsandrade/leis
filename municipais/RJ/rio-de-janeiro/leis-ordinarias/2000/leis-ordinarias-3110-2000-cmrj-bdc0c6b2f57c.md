@@ -16,6 +16,7 @@ sha256_fonte: "b4f844a4f6a47197527e50a8776387d8d8359adbafc0613ebfd394500e94816a"
 sha256_texto: "4a2012a5d97e436f174f99ea16600729f6673750fb8f6569b903dfad13e03aa5"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3110, de 19 de setembro de 2000

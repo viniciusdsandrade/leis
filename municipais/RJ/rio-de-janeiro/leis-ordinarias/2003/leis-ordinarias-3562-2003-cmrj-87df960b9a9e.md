@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/87
 sha256_fonte: "de66717c443894feb331eca5b8e65bfb3dec477ec10c13a8aadc662152a90762"
 sha256_texto: "25a8d389db20ce35a81b6a7aab8cd08345f8f4a102980d739e4cf7002b76ccf5"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3562, de 19 de maio de 2003

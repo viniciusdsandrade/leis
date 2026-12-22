@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/25
 sha256_fonte: "75313d6a9dc3f7ce2e17176a106f9dc71f3a5eff21afc088920a4d50c41a87a5"
 sha256_texto: "323bdd62bfbe9fc996fb0275aa9353192743703c33569d396908e970cdab9aeb"
 baixado_em: "2026-10-28"
-revogada: null
+revogada: true
 ---
 
 # Lei Complementar nº 35, de 3 de março de 1998

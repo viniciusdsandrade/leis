@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/00
 sha256_fonte: "dd68db24fe68903a0e2a393663a11a9af36128baaec93a4414cb10a8c81227c7"
 sha256_texto: "a7747f2ee6179ce60777f747957317147280adea5c5ffbb991ee2b8a1e35ff43"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4199, de 6 de outubro de 2005

@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-13223-de-12-de-janeiro-de-2015"
 baixado_em: 2026-10-13
+situacao: "Revogada pela Lei n° 15.173 de 18 de junho de 2026"
+revogada: true
 ---
 # Lei Ordinária nº 13223, de 12/01/2015
 

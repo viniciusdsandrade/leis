@@ -16,6 +16,7 @@ sha256_fonte: "769be664ce624c799f60be32093734f42691eaf19fec05fe8c8d8cd731cfedb9"
 sha256_texto: "625229bc94dfda32003537e719f351655add8d7d6257fa1c90ad1a1be8af86ea"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3548, de 16 de abril de 2003

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C8
 sha256_fonte: "294a2bc2a57f1a4a3fcfba3717c65275733f628931c5b382ed7c4dd4d054ad9b"
 sha256_texto: "c7ea5be6df39b84650f0ac42349b67ae19725dea0970a599daa45355b9aed108"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 6063, de 31 de março de 2016

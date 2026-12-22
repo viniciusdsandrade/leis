@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "cfb96a7c0ab17c7186da464a62ed2074d03f2e291f032d7414d7fafaaa03c6f6"
 sha256_texto: "7fcd1e15677d6b8e1f581c72ee312a935340e02108d393bdcaf02b2743305701"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 6790"
+revogada: true
 ---
 
 # Lei nº 6.537, de 26 de junho de 1991

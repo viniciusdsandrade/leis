@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-221-de-17-de-dezembro-de-1949"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 296 da Lei nº 2.323, de 11 de abril de 1966"
+revogada: true
 ---
 # Lei Ordinária nº 221, de 17/12/1949
 

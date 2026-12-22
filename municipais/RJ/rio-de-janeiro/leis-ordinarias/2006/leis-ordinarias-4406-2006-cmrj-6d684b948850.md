@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/6D
 sha256_fonte: "a78a6c7a7f79a0bdf34e6763b66eef25f5f80457c2bfb0c1a4c711a3578ee2d7"
 sha256_texto: "4741096510a6f0440fb95dddac8aafb59aad427d3a252533a449058e5902d09b"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4406, de 19 de setembro de 2006

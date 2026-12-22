@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C5
 sha256_fonte: "174fca07a02a2c70bd93fa8bbb8198c403e50a61ec4421c6e974c4dbba2824bf"
 sha256_texto: "a707d64f053134f735533f554b8fa76d641688e89e4ce6f00e899fd8d2828742"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5178, de 31 de maio de 2010

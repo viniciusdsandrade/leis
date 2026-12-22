@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/E9
 sha256_fonte: "d0cdd5cb6ff0cbb60157793045584a897afe3ad6084512ec5257aa9bdc6c48ed"
 sha256_texto: "18b4656dd766d22446d1845fe429c648cd2495c0d657d727dec66d15ae86e050"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4856, de 9 de junho de 2008

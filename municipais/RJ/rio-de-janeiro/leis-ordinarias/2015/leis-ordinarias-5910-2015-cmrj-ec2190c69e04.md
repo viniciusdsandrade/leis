@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/EC
 sha256_fonte: "0633ade6fc2342cf2be2aa985c16c6b77284d1e1158ea4f1c305e765d40b7f31"
 sha256_texto: "480c6d3595791b726a51ba81b5cc0c89b99cb0fbf12ec00cf6e6c75218c6f8fb"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5910, de 16 de julho de 2015

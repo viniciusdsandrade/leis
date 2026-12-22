@@ -16,6 +16,7 @@ sha256_fonte: "0133ceeb3f4255b2d09c7232ee928bc0fb619f32113876df4ca4d4aa58b1e6c3"
 sha256_texto: "11b118333905046f69081f54064ad1f10d21cd75d45e307abbea1cf3e0cc2456"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3519, de 25 de março de 2003

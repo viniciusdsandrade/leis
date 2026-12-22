@@ -16,6 +16,7 @@ sha256_fonte: "cf920827c2b214aa6a27fc18b3a47ee7a06002959273df01854da9a25de92e05"
 sha256_texto: "a04de364ff38729f474c180d1c016dda2271ad9c723d16a22c5a98f499c49a1e"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4147, de 10 de agosto de 2005

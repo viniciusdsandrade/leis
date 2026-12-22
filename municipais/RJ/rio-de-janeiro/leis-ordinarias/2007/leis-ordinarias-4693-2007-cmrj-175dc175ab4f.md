@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/17
 sha256_fonte: "845da213cf1af7e4a91d4f950a3c9161ac6442da88ea84e5fe88d6b458bd89c8"
 sha256_texto: "c46272e82f9e6989bcd2a40b1ddca2a908417a803461135b844f5e9552121a63"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4693, de 26 de outubro de 2007

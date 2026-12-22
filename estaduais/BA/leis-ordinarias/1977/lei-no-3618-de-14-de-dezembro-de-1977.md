@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-3618-de-14-de-dezembro-de-1977"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 32 da Lei nº 3.957, de 16 de dezembro de 1981"
+revogada: true
 ---
 # Lei Ordinária nº 3618, de 14/12/1977
 

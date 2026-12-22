@@ -16,6 +16,7 @@ sha256_fonte: "5408198b745ee3ec01c12315c6d6359efa6e34c8b5182325cb63ec103f1b7d2f"
 sha256_texto: "b6cf622ce73aa4b1c4f751c60ed53bb84232147e858b040713a59f00b01cbd55"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5602, de 1 de julho de 2013

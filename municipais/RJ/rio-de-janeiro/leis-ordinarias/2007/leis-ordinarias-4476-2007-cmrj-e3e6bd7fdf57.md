@@ -16,6 +16,7 @@ sha256_fonte: "fd366eec9e5251a0b2a9e6c8b6c87473dcaa9e5b59e5b2623831734aad090e3a"
 sha256_texto: "119fdb85c9441e374715f59263e5baeb7b6ea81e2ccea2438f17f357f00bed26"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4476, de 20 de março de 2007

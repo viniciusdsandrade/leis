@@ -16,6 +16,7 @@ sha256_fonte: "9a1e75b215a57f5d6dac848a76e983e6ac977fc3b3fc1c4bbf295182a970c396"
 sha256_texto: "c3278b9e1f9ec388bb9c1c6701ab673c5c3abaf2c76981da9b57b85854b46172"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4046, de 11 de maio de 2005

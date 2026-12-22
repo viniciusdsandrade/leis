@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/D2
 sha256_fonte: "039896f501223e92df139fe29fae8d4700bafd33171d8100c4529f2ae73c50ab"
 sha256_texto: "fb218f6252858c6b3ea3c21cd39a839574bb3f65e67b34a8221526920e1a3952"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5057, de 29 de junho de 2009

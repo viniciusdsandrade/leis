@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/E0
 sha256_fonte: "bb874a5094fe376e0e5614284baef226c15827c01ffc720a537df40423aed930"
 sha256_texto: "e1b6dbba80703197477bdbf37e4881d53ee422684c8c4e1ee5b5f8829e801cdc"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2595, de 3 de dezembro de 1997

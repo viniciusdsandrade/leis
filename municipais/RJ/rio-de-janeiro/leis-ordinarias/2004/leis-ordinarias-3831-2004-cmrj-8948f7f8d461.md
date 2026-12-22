@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/89
 sha256_fonte: "2c9e75d2519d74ee429d6af0354e086088d80dfb7eba06315cfc7965cd43819a"
 sha256_texto: "6596bf2a2415a39feb46af91ca431336eb8a03d25ca5b6fa665e58d89d9d7f7a"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3831, de 9 de setembro de 2004

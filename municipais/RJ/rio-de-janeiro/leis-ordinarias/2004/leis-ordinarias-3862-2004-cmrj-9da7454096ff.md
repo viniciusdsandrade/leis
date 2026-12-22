@@ -16,6 +16,7 @@ sha256_fonte: "c1be06b4419c8b9e7a22f3c620da45023cca45ba62d7b30880885b5b8f151b98"
 sha256_texto: "1644b01ae0a837c6b743a30456c88ed4e6ae906e96ec2aaf41a2a4f6114fd9d5"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3862, de 29 de novembro de 2004

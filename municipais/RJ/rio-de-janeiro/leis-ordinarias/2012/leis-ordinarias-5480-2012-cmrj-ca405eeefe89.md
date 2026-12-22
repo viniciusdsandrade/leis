@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/CA
 sha256_fonte: "1894e4d5a253dda75f66e0953b01c29a4747c764f2aca85faaa6bad7febdff9b"
 sha256_texto: "1473661bb97940bc1cda571cb0af28ea456495e5fa760402021d8f6fd6e1281a"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5480, de 4 de julho de 2012

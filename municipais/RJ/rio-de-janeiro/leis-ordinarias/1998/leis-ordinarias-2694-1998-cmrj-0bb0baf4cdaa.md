@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/0B
 sha256_fonte: "085d198af188bd8c0094a755c2f05cb0a88163853f3ad60523a1f1a0a7bd2820"
 sha256_texto: "9954cc7bed9e4b63cae6eb06b672560a420bc86dcd75bbe109fb5127f71cba56"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2694, de 2 de dezembro de 1998

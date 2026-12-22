@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/5A
 sha256_fonte: "b3e0f441dcf53d9150673acb91006277ccbc68ae6494e4243b413413a4816477"
 sha256_texto: "63143358e38ad8ae2419d8bb73eb4ce0c438a476ebf493e8ab34a0a9afc16e25"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4745, de 7 de janeiro de 2008

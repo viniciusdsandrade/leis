@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/BC
 sha256_fonte: "ffc5c7b1fb8ceff3560bd5559336e38befea4eee03bb478f90bd7281a2bc0344"
 sha256_texto: "7e4a66ebb45a7cce8053e6482039dd9541f479c3b5c4ba4c3f05891a4343f2b1"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2660, de 26 de junho de 1998

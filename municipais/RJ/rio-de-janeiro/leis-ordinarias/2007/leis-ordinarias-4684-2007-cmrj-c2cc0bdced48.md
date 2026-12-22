@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C2
 sha256_fonte: "11e71ca5574758e0b00f1e6933d37dfed11b147c711de639b1c0744ddd7a1162"
 sha256_texto: "fd3ac174f368424e6f756dd9519ae926521fba7119bd79b22a8f9ba6610282d3"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4684, de 22 de outubro de 2007

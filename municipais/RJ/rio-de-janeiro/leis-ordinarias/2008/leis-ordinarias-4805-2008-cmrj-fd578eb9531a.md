@@ -16,6 +16,7 @@ sha256_fonte: "7efd4a99daf9669ba0d38bc7e45faf8bec7ffd1b7e47113c611bfa4552be7fdd"
 sha256_texto: "f4113ea23a58e56d37235840cc514eb2837ede9c809643f873f6ffd9748b089f"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4805, de 2 de abril de 2008

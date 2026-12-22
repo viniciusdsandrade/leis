@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/80
 sha256_fonte: "475118208a19a10c329dfeeaa32d87edc3d482d0f5b9c1d3eb357f5fdf68a150"
 sha256_texto: "48c1a886915c677f8fb60b224b19c9d20cfed1de0269a5e2c8dad312ca930021"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4263, de 9 de janeiro de 2006

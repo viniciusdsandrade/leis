@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/2C
 sha256_fonte: "188eb3efbb5db555bf0e28ba6e12583375f2cb7e307b5b922248910ddb58c730"
 sha256_texto: "45fe066b63b643c13ea1ed424ad2b3a3aa5afa772654fe1defc94a1766f1a50e"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4140, de 19 de julho de 2005

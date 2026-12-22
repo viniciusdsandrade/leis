@@ -16,6 +16,7 @@ sha256_fonte: "349e233c06541a227b01f2afcb8a91c41d91118f4f909b543f680d28f8ff4f9f"
 sha256_texto: "14a212259c96d3a5fe170065a648ad24b945459b21da0e594628506cc212de80"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3183, de 15 de março de 2001

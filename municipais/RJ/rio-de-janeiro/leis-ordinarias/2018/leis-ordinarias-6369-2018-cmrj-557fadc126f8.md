@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/55
 sha256_fonte: "c593f4043405587e72622170ecb0b615f2088a024062ec75381428d84330df33"
 sha256_texto: "e85722899e362a8f20c46a2705ee45eb5c39b42ff7352df6a5430ee6ee3fc1e3"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 6369, de 21 de junho de 2018

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/36
 sha256_fonte: "a50b1849b88a93658bb23e050c427706c2fd867b9ab915dd94dcc603c77e1751"
 sha256_texto: "266a97d2dc3c8fb19be5f417c881be5c339e7e7819624162874991ffc59ffca9"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4249, de 16 de dezembro de 2005

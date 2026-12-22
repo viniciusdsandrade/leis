@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/5A
 sha256_fonte: "729320586a0df1bb4f46a1c010477b997b3e0bcb07d5f9255400af65b60dd77f"
 sha256_texto: "3619cff07fb04ed91078ccabac215eb12f005807580913b5caea674cfc278f7f"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2644, de 27 de maio de 1998

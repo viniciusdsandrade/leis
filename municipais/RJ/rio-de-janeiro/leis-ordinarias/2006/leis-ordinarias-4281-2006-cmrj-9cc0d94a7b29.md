@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/9C
 sha256_fonte: "28ac138e584d746d095ca90c8ba7d1cff64ca46900ab67229358ae96b641b88d"
 sha256_texto: "e72a40b798c2f156375f0ea5eab59cc946ac579eada2b5c69f21854ff6849010"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4281, de 3 de abril de 2006

@@ -16,6 +16,7 @@ sha256_fonte: "739592633caf6372cc9e2c574ad9ab7cb343a19537ea476c760594808e49da4d"
 sha256_texto: "3ad8f92734f2da3839a1eb47c46aaef945fb4c4c2ca14f10767a26cd590c465e"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4134, de 18 de julho de 2005

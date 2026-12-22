@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-10851-de-10-de-dezembro-de-2007"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo Art. 16 da Lei nº 14.799 de 13 de dezembro de 2024"
+revogada: true
 ---
 # Lei Ordinária nº 10851, de 10/12/2007
 

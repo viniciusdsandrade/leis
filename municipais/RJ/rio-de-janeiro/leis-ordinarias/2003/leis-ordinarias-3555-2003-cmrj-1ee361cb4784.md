@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/1E
 sha256_fonte: "5285a85368d16f8e95fcb97da05a975102af82273c4eb3b4345c26ef475ef91a"
 sha256_texto: "e855542ce0f23a5bcd8ed04304993c9dfc8b22bc3b84d7546f53abc3c041da7e"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3555, de 13 de maio de 2003

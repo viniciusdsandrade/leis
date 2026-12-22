@@ -16,6 +16,7 @@ sha256_fonte: "8e0fb19673fb998e2ccf5d7cf6eaa70a831cb5423fa771efb1551d5fa1eea928"
 sha256_texto: "451a3bb8f1ff57c01a589b47c79759ebe912a7f4c5543d5167796b186dd5873a"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5516, de 30 de agosto de 2012

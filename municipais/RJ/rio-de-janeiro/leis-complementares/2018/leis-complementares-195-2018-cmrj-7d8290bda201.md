@@ -16,6 +16,7 @@ sha256_fonte: "d3de9103a80ce84b18f70b4240da4674a62c448f8b33780efd2067584679abcc"
 sha256_texto: "fe537b31c72d13c236839c102fb57df45305b6c6cb2f9d5ae4f0bbaad9567601"
 baixado_em: "2026-10-28"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Complementar nº 195, de 9 de outubro de 2018

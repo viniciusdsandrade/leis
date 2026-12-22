@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/9D
 sha256_fonte: "70301ef16d8a09d9d866fe175cb4696a633ccfb16a9a98c8b1fc799608a38dfb"
 sha256_texto: "62489cf3e7c7395edf78c08bc7467615f8a4718c06915e6de58b8c7dc5f577bf"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5029, de 19 de maio de 2009

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/B0
 sha256_fonte: "f2550c34d0cf3a86e7da5139fd49387b5b1339cecda60821131d7cd7d4ff0405"
 sha256_texto: "0140ea72b3e8140a7f392c61c88aacda12e38d378ff66d69ab017584d5f86635"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4763, de 23 de janeiro de 2008

@@ -16,6 +16,7 @@ sha256_fonte: "6e76db28a7ffe7e798c4a332f6af03f2ed50c08d526bbf8cd98e6ea0de6ba53d"
 sha256_texto: "af18fc64688029d1f246ebdf551529dea2bf3766c3e2618f862d52dfb3e60bdb"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3411, de 13 de junho de 2002

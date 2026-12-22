@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/10
 sha256_fonte: "8173713da91883507eaa24f4c5c9b988a1309e411d3902f379e9ab931404c70a"
 sha256_texto: "7c835eedd44ddd5cac2f9a06d684fed576431f56e744db401dea32b83e877e36"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3990, de 12 de abril de 2005

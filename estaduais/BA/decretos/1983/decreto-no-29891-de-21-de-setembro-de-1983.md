@@ -9,6 +9,8 @@ publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-29891-de-21-de-setembro-de-1983"
 baixado_em: 2026-10-16
+situacao: "Revogado pelo Decreto nº 30.260 de 30 de dezembro de 1983"
+revogada: true
 ---
 # Decreto nº 29891, de 21/09/1983
 

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/F5
 sha256_fonte: "6b012cd8c07a6aff7c4d64fbf0813a92a3fe154d4c5c8c177777907f804cb925"
 sha256_texto: "8a7dc7423023d4cd6ade8b6a0028e51ab6df75af80a3f16741a4b6ebc07dd8ab"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5206, de 1 de julho de 2010

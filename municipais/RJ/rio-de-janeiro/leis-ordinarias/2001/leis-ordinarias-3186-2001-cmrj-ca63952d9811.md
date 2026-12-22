@@ -16,6 +16,7 @@ sha256_fonte: "2b1781cd18f8c319241e931ce767d371e188fe8665de7560000f93c5141515cd"
 sha256_texto: "05aca22ddf3ee43701551cecad90ff081c2cbc405ea3930a997fb19c654ea4ca"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3186, de 19 de março de 2001

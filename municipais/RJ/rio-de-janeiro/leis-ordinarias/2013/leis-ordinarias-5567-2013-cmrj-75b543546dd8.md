@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/75
 sha256_fonte: "1e1b8078c71073744782f442522e6ce32d17c9a07f7661783f24281e11aa1291"
 sha256_texto: "a241d8a4848e69a467a934c0b5724f2900c28fc77441c37621b46a99b19d55ba"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5567, de 12 de abril de 2013

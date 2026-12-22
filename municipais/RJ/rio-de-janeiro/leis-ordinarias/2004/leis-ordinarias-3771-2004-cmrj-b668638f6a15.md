@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/B6
 sha256_fonte: "13b6a7be8cb1c4b2d1e8bb59f868fd1d78a510f1d8803c53e86302f02846b187"
 sha256_texto: "43d554cacb98fd66bf98c434c2bfac9e3c5a3835d79e3f07b3cfae0ec1f40529"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3771, de 14 de junho de 2004

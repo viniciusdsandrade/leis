@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "b9c5b75ec10d1e2635c5853c49332fb767f69511cad885fbc9aef333fa397598"
 sha256_texto: "f31c6ed853efa046bee70d019dcf28f7a8e5a499dac2171c6e541c29570c538d"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 7803"
+revogada: true
 ---
 
 # Lei nº 7.527, de 25 de junho de 1993

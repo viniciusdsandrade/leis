@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/0C
 sha256_fonte: "55e0221768a8f3625effb72d1df21ca818cf3537447076308e88554eefc8c15e"
 sha256_texto: "2ef4a8ddab80df3b7909e32afa1259ed9e5a281ac01306aed73c14d34e46698f"
 baixado_em: "2026-10-28"
-revogada: null
+revogada: true
 ---
 
 # Lei Complementar nº 149, de 1 de fevereiro de 2011

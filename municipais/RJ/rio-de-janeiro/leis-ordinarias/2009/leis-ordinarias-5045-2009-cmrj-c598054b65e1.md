@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C5
 sha256_fonte: "527db35b74cb008e586ec656418b3d43c73619a587ab3352a655b1ee13c364c6"
 sha256_texto: "689f6ea153f509375ae0889d2fefca628c5340342041a81615faf85c2cd2d08b"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5045, de 22 de junho de 2009

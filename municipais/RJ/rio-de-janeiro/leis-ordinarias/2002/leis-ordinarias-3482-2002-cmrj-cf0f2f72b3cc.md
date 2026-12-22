@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/CF
 sha256_fonte: "901f2eacdb95179f5ac4f2332fb2a4369a834140acfa1979c57dcb6107c3e78e"
 sha256_texto: "b46a32f99c6ef95afe77f8ad8a1b372f525b2029d1afbeb945d3a1825ee48260"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3482, de 20 de dezembro de 2002

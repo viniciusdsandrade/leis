@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/AA
 sha256_fonte: "e768dce9a94a80ba7dea31c2c59ff24a8dd4a5be10a148c7a58f4bf59b1df684"
 sha256_texto: "cf017b68366ffcb65765ab4b67ed73fddb98186f45f57bfc17d8b438c7c96c2c"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3113, de 3 de outubro de 2000

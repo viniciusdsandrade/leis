@@ -16,6 +16,7 @@ sha256_fonte: "619fef41bc51baf87989777c6f2f11e3794bf2e98dccf859085f7960e42e98f1"
 sha256_texto: "c385f5ec0f8baaa57d95e37456e052cfa672702d42a190e50a519c13bf5331f1"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3326, de 12 de dezembro de 2001

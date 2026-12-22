@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-6915-de-10-de-novembro-de-1995"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 75 da Lei nº 7.249 de 07 de janeiro de 1998"
+revogada: true
 ---
 # Lei Ordinária nº 6915, de 10/11/1995
 

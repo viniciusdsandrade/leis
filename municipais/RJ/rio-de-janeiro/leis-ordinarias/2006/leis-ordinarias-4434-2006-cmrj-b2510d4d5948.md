@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/B2
 sha256_fonte: "e371a9410128ddbe6b759eaf810a406ec9d1f3dd4e242f66417de8bdecf11d97"
 sha256_texto: "56b52da33c28c1ac7d939775bfb3214c0b8cd16ff8c1bcd7e60ed0803785ac4c"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4434, de 14 de dezembro de 2006

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/CA
 sha256_fonte: "64e64b47d7fb0f693064c472c34633316b344f03992ce41b297bc93eda7acc96"
 sha256_texto: "c2c9f1646d04c334a47eca1d7dc5dd0a4f3b00121d58e8171005eb7346aae68e"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4986, de 22 de janeiro de 2009

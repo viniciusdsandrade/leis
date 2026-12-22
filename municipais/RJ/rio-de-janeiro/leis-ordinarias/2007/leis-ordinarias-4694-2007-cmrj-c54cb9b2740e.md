@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C5
 sha256_fonte: "d3693bd6f1a71dd9c3e7c72d17ed003ba0e718ec5ed17d9a309b42b7663de86c"
 sha256_texto: "56056c57208e1c5504b0eb21f46c8d601a0b21217b8f5d940aae6ad9abd19ce6"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4694, de 26 de outubro de 2007

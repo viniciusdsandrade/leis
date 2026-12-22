@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/26
 sha256_fonte: "0fa3ceedf2baf0da2bca726884af7b763e5c00464ebdd3de0861c45ae4f0647f"
 sha256_texto: "cc18b6bdd339a9380e5949b1d8dbeb9bdfcd3bda54c0587d988e41248300df50"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2511, de 2 de dezembro de 1996

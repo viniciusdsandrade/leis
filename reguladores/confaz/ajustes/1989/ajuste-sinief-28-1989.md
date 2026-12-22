@@ -5,7 +5,6 @@ tipo: "Ajuste SINIEF"
 numero: "28"
 data: 1989-12-07
 ementa: "Dispõe sobre a concessão de regime especial relacionado com obrigações acessórias das concessionárias de serviço público de energia elétrica."
-revogada: null
 situacao_fonte: "Revogado, a partir de 01.02.19, pelo Ajuste SINIEF 19/18."
 versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
 publicacao: "Publicado no DOU de 12.12.89."
@@ -13,6 +12,8 @@ data_publicacao: "1989-12-12"
 fonte: "https://www.confaz.fazenda.gov.br/legislacao/ajustes/1989/AJ_028_89"
 sha256_html_fonte: "064796ae33cacdcf7d19b6f684ceab5b9c23836f353a3df8ab81029f67af303e"
 baixado_em: 2026-11-23
+situacao: "Revogado, a partir de 01.02.19, pelo Ajuste SINIEF 19/18"
+revogada: true
 ---
 # Ajuste SINIEF nº 28, de 7 de dezembro de 1989
 

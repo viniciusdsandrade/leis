@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/3F
 sha256_fonte: "44664d045a62fa572a5d44f993b89c9729f8ca30dfd4ceb2fc9a2c5d6aadc5b1"
 sha256_texto: "65c9f44e974ee5236c7a82eba7102d17288e74816d0d9d3acf78de288299d766"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5084, de 22 de setembro de 2009

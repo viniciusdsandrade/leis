@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/5E
 sha256_fonte: "20349e7c49c9f318c292d6b33d52b678f1b169e0fef5b367a8430e28d80e99c8"
 sha256_texto: "9042b335789ca305502e2edfdb33952e89263ecca6c0703254c50cfd7704ace0"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2902, de 22 de outubro de 1999

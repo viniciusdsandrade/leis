@@ -16,6 +16,7 @@ sha256_fonte: "46472b2e2cd8f517d15bb31c76550f669392628655c47993df4500e65aff51fa"
 sha256_texto: "f834694a6816f160d0d54732d00a9bf621e93d3f0668e0a83621823198d265e0"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3722, de 16 de março de 2004

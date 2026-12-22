@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/27
 sha256_fonte: "74ff1e98188ea6fd2446664593e4d928c208a68a7348786ad170edee5b9a2c3c"
 sha256_texto: "b75f1739b3d95290f247cb1602500f58dea3bac4556213f39aa3ba1aaca9471b"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4041, de 11 de maio de 2005

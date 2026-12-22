@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/E7
 sha256_fonte: "b3f474a416412fee54e900275483cbe2480a174de42f8091261a120ed3ce94e4"
 sha256_texto: "32207bbb76b799189fefdf09b79fdf5f45c2bf44f9333243acc14b79a6831b2f"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2666, de 1 de julho de 1998

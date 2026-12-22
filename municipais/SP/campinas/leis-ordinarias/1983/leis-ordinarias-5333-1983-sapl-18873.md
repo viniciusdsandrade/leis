@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "ee22e2dd1c85af8b680978748d6f15e091c425a2cce0bbfe9db5660b1437bcda"
 sha256_texto: "be84715627e51d4e0b132483ba1192b0d598464e071d9b544cd82ca4110ad44a"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 6.148"
+revogada: true
 ---
 
 # Lei nº 5.333, de 17 de maio de 1983

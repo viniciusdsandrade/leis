@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/0E
 sha256_fonte: "d293a29d306a8222f40c32398d4e7dd7dfa0736ca875ea48c9f292400aeb0b90"
 sha256_texto: "be439e92957b43708e428e9be5c00ffbac5bfe641fa60840f12f8968420db2dd"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4510, de 24 de maio de 2007

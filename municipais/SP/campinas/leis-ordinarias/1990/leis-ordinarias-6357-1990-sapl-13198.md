@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "73a10d769e4210ad251b5baac62ea7e8f0c6e6fb91f964526c90b3a467dcef43"
 sha256_texto: "d59141154a7b886383f42b661f9cb87d4dd00124a6e63bfc24168e4592b13486"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 7797"
+revogada: true
 ---
 
 # Lei nº 6.357, de 26 de dezembro de 1990

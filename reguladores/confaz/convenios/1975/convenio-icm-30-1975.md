@@ -5,7 +5,6 @@ tipo: "Convênio ICM"
 numero: "30"
 data: 1975-11-05
 ementa: "Altera a relação de equipamentos agrícolas beneficiados pelo Convênio ICM 06/75."
-revogada: null
 situacao_fonte: "Revogado a partir de 09.03.79 pelo Conv. ICM 11/79."
 versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
 publicacao: "Publicado no DOU de 13.11.75."
@@ -13,6 +12,8 @@ data_publicacao: "1975-11-13"
 fonte: "https://www.confaz.fazenda.gov.br/legislacao/convenios/1975/CV030_75"
 sha256_html_fonte: "14a6335fc5a361368fd790828cdd00fe9fdb89fa3f913744a293dba279e6a5ca"
 baixado_em: 2026-11-23
+situacao: "Revogado a partir de 09.03.79 pelo Conv. ICM"
+revogada: true
 ---
 # Convênio ICM nº 30, de 5 de novembro de 1975
 

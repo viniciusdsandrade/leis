@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/9E
 sha256_fonte: "b6fb001276a0c866435c01f4bfdb25b6150f63972403861c29f36415184c2143"
 sha256_texto: "dfdb9ecf2b324d505ddd252563c216561b77fbcc18d70c4a85e16da101b4f124"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4915, de 6 de outubro de 2008

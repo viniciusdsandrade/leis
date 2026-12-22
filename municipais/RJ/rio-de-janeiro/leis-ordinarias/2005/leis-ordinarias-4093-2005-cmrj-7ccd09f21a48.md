@@ -16,6 +16,7 @@ sha256_fonte: "15a3a4683bc78b48f84d4bee892615f6143b20719294e23c0f824c3db8ce7d4f"
 sha256_texto: "0c49a1c20a893f440f1c19fa7f273da722739d36d4f19f8b967c6d76dc6fa827"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4093, de 8 de junho de 2005

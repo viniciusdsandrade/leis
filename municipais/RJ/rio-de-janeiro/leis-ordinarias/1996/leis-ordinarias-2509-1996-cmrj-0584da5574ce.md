@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/05
 sha256_fonte: "648792ef21d34edce841a8a6df8fdd5e1dbe6a7b5b3e2df5b6739062c943e607"
 sha256_texto: "9fe13806be3a8efdd96a676f09f488b0f1d602329c17b56dd44a7ce85cd1cde5"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2509, de 27 de novembro de 1996

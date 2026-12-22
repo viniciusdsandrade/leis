@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "bcf528b9add13cc1ccdf13f963657510b73f458614823c5f9b7a83b371c1c174"
 sha256_texto: "31d965ee9f1fea2b442a5a15e82dc22c6fa078eeb0292ef3736d424b94ff8444"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 7558"
+revogada: true
 ---
 
 # Lei nº 6.540, de 28 de junho de 1991

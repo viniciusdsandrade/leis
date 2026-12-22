@@ -16,6 +16,7 @@ sha256_fonte: "e7876571495ee7ef9d5e6b4397d5c36673b5be444bfee798e2d13db73da5c094"
 sha256_texto: "c5490fd0346950c9cc45ecd49f46ccd279966f4ea2831d989c37103585248279"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5712, de 31 de março de 2014

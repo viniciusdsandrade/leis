@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/A0
 sha256_fonte: "e1500ce59ccaf5dee4121035b94c76ca29391d3d21223ee204d16b7d80bb580c"
 sha256_texto: "981d2ce3dc1ad35d8362a37bd380ebabf284be8388ddedb4ac72cf07c93bc258"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3040, de 16 de junho de 2000

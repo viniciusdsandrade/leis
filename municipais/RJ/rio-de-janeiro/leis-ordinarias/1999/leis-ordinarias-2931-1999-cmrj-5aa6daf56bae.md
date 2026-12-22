@@ -16,6 +16,7 @@ sha256_fonte: "642a7d9a9971ff506af0dccc4c0b5a656c11293856e099e73e0580bc2f70e7a7"
 sha256_texto: "88d0cbe6431e8a683f2b27f1a5e9dd9ba48844404dc19aff5c522b18b358530e"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 2931, de 25 de novembro de 1999

@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "310d4a34f6e32c8129ad15f9459162769a0a1d7f1f36405b392aac73ad170f52"
 sha256_texto: "cbbd95d0f593a03afd6d49bb1b57330e42e0472fbd9204c841ed6afd729f9b0a"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 3870"
+revogada: true
 ---
 
 # Lei nº 2.034, de 11 de maio de 1959

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/89
 sha256_fonte: "069ce49ea9662622e25f02fdcd4fb341ad35c04aafd6c6c74cc9beb0142b5c1d"
 sha256_texto: "b4c0366dd2b17469281b2eb4e1b93c85214b33f9f7342cec0339e76cd9e1f312"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3740, de 3 de maio de 2004

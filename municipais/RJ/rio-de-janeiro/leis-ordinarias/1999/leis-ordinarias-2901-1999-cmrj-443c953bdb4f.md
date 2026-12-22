@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/44
 sha256_fonte: "1ab13ca2aaffb7d6af1a5143b973d1bfdf69c0a2bf04259df06cb16a906b6be3"
 sha256_texto: "3bb6625fb15730454ea2372684b705ff5ba19cb354df140671152d9145be80a6"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2901, de 22 de outubro de 1999

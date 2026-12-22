@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/47
 sha256_fonte: "8efac084aeffa99fb35478c95acdad82db4eae216affa56b3154a536f81aec53"
 sha256_texto: "b15cf85455db28d83fa880eeaee78c070541b8cfa556178eb09ded8f78d4f431"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4187, de 27 de dezembro de 2018

@@ -9,7 +9,8 @@ publicacao: "DOE sábado, 30 de Julho de 2022"
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-21530-de-29-de-julho-de-2022"
 baixado_em: 2026-10-16
-revogada: null
+situacao: "Revogado pelo Decreto 21.831 de 29 de dezembro de 2022"
+revogada: true
 ---
 # Decreto nº 21530, de 29/07/2022
 

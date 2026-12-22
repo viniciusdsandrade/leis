@@ -16,6 +16,7 @@ sha256_fonte: "ec23e09c9d06e5ba37c94a2ad477873be36787b2298d4aae122f539675471d5c"
 sha256_texto: "7b6de8a84e7205ded4efc450becc5976fa83efe30cb0e3f133d5c7e8f30e0fb6"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6330, de 27 de março de 2018

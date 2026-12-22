@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/25
 sha256_fonte: "98638574b156b8086e3870c46a373ead575c60d2f2a54033100d0f8c8372f403"
 sha256_texto: "bb0533f0d2e6ec9da134f542238cd7dea7f1ce86694451c5030d93b9de7df0e2"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 5204, de 1 de julho de 2010

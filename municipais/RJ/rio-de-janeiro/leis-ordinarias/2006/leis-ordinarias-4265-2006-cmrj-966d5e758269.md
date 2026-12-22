@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/96
 sha256_fonte: "8715e61522237af70fb2fcf807833b24443cbbdbf5542665db7ec855fd59fdd6"
 sha256_texto: "164016de9d18ec365aa15321331d76c1cdefc174a785a322dd7ba51007c6f305"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4265, de 9 de janeiro de 2006

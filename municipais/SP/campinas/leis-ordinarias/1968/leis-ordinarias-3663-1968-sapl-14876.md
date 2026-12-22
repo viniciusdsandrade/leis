@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "88688e4fd160fb10bd1ea638404d7e3e5ad5a52bde6a219c2876aa21db118e65"
 sha256_texto: "102ea555c4dec828602fb139c5c8a205226ea56ae63d21bb1fe1fe94e57ce914"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei nº 3977/71"
+revogada: true
 ---
 
 # Lei nº 3.663, de 08 de maio de 1968

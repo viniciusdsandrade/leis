@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/3B
 sha256_fonte: "d85c34688fcda67c561b4f0a83f11ca076d6762e2fa74722da9bd71a797ed98e"
 sha256_texto: "d79c7a3609b6a243a9a3226e35c3abd990ae9e476cfb9e542f5ee4de54bd688c"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 7758, de 10 de janeiro de 2023

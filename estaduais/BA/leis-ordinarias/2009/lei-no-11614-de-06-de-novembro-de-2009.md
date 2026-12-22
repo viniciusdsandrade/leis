@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-11614-de-06-de-novembro-de-2009"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 3º da Lei nº 11.622, de 30 de dezembro de 2009"
+revogada: true
 ---
 # Lei Ordinária nº 11614, de 06/11/2009
 

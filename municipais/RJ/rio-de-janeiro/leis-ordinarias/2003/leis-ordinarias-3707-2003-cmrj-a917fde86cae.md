@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/A9
 sha256_fonte: "b2aefb6c4f3ca6925695ad8c2d5561bf9b25c3b2f51f441e69e242ab137a1bc0"
 sha256_texto: "8f308bf76fdff9ee2b7e1b3a31566c129ad3112c103e43200952596138207401"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3707, de 12 de dezembro de 2003

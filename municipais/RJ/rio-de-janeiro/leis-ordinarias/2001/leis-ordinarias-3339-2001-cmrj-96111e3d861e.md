@@ -16,6 +16,7 @@ sha256_fonte: "8dbbd3868d86da9aac61c28abd7f6e2ee0b0eef0555b7b563a9cc2d592e23fe9"
 sha256_texto: "cd36ccd8c70185c1237e17080f2a67fd4aaccf8d060b7f4fc96071592b082135"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3339, de 20 de dezembro de 2001

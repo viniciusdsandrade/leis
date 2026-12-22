@@ -16,6 +16,7 @@ sha256_fonte: "03e572409412886d9195bd1c76777a464a3b329230e292775a1b5a42b77d69e0"
 sha256_texto: "8b959c0d464c05aeae63f9b0890e2b5008d474c192d25d214ea204b4695c18d8"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3736, de 26 de abril de 2004

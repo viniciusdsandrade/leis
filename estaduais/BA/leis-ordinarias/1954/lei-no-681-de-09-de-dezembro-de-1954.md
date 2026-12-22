@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-681-de-09-de-dezembro-de-1954"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 12 da Lei nº 2.516, de 15 de fevereiro de 1968"
+revogada: true
 ---
 # Lei Ordinária nº 681, de 09/12/1954
 

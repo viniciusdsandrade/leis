@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/AD
 sha256_fonte: "016230140436ffb6d12a684482dc39a40b1088b8aa35f585ecfe499d195053d9"
 sha256_texto: "78d8834db0cbce61634b29e68183b5be4815a9a2908c9d3b6b69cb56dc453781"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2828, de 30 de junho de 1999

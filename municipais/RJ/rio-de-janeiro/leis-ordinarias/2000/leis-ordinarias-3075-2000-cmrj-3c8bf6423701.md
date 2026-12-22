@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/3C
 sha256_fonte: "e53c656e11cadbc175c6ceaf088aadfbbcad33a042c365be4e28ff372c8dd4d7"
 sha256_texto: "2f728214c6ea8d8738abf128936090e57810b1288e90724aaeb88b9fe61209dd"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3075, de 27 de julho de 2000

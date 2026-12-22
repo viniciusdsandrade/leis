@@ -16,6 +16,7 @@ sha256_fonte: "dc9c97c892ecdefe9684913bf57554ffb78e3af796baafdf1d50a9eebaeb850f"
 sha256_texto: "e6e2a9f3d34a4f24f30ca9bba46f8920654e103f776d81464f4696507faec699"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 6188, de 31 de maio de 2017

@@ -16,6 +16,7 @@ sha256_fonte: "15d1880b6c61e92fe03af744bc44459c2b4f9e3b8688ab9a55af53074bdc2fec"
 sha256_texto: "c0f5164bf876c7ce816ac443b26f0afc1483982f1e8d7d3c8811aa04088b26c0"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3724, de 16 de março de 2004

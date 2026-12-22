@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/5F
 sha256_fonte: "2dd375e5fa3c2c8a50cbcee3f3e7138d6f8e14f272d3bc7f4a82c7008e1e1e2d"
 sha256_texto: "d3f69cfa4540b7999254c04238f014a20d1324cb5b0cf2d2143e3d71804d9697"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2781, de 20 de abril de 1999

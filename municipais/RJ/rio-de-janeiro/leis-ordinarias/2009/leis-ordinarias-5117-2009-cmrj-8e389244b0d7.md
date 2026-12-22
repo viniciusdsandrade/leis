@@ -16,6 +16,7 @@ sha256_fonte: "963a5e0e39b1465f695299a9f40d7da7aa24fa7613760b7cd5a82ff0888b74ad"
 sha256_texto: "bb82b1b2babb6f70f7b7de8b1b91899ce61327af11e40f255da2ccb9f46f3c7d"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5117, de 12 de novembro de 2009

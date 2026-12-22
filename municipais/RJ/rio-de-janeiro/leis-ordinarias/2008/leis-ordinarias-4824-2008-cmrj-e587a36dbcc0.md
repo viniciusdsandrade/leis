@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/E5
 sha256_fonte: "65af13cc0f69191842640cb5d9d9b9c4ce3fb78c7a881b528fb0c743714725a3"
 sha256_texto: "47f1071dd14b51c606fac834bd558e2a83246e69ba74a6f721d5906f06cc1bb4"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4824, de 12 de maio de 2008

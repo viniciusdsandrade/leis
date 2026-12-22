@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/FD
 sha256_fonte: "b0c53d469229a88065df5a69f232270b3152e5b817e1fe2a13b6bbe401269f8e"
 sha256_texto: "f48831b93a5654d068f929a4462cd6bdada2bf5738be4ceaf78dac59197df05b"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3338, de 26 de dezembro de 2022

@@ -16,6 +16,7 @@ sha256_fonte: "d76e6059edd661cc8637baae10d2b131baa726f847033ba20af1e3fd9e3d989a"
 sha256_texto: "540351f497f6f65dfe6f18ff20c92f50464d50243a7534dc183205b1c5d738bb"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4336, de 10 de maio de 2006

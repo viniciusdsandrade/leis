@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/CA
 sha256_fonte: "10fd88a29d569da40495b9fd2d1480ea0e51d8f132a31a5548ebe36c788ef158"
 sha256_texto: "beef422159228c7eda7cfd64348549e1faaf8f31dd340ee555c07dcae2e294da"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2673, de 17 de setembro de 1998

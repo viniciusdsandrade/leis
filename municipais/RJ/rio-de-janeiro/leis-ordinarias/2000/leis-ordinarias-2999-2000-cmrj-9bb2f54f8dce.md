@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/9B
 sha256_fonte: "28fd8dfad5ffd7e00c4ad556fd0a586ac088e56fd38b62b687ef1627f99363a6"
 sha256_texto: "a31f3445505e1287846c161d164db55f622a79cfbbff6245835dcc3bbf091540"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2999, de 13 de janeiro de 2000

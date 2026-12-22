@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/65
 sha256_fonte: "af3ec35317f059548f62a5dd4f25adfb53cedbbeaa3acbb4445acb4b9f84ecdc"
 sha256_texto: "b412129ec7285bdf0fff8127dd3e75e420e3d972f378d93065f77f40e433c8a1"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4007, de 19 de abril de 2005

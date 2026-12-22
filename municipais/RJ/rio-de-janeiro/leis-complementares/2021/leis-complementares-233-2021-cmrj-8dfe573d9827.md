@@ -16,6 +16,7 @@ sha256_fonte: "85b468f3b1c59720306018a5fcaee582c0b63a56cfe3c8a24acb52136414862c"
 sha256_texto: "a2e9530638fdfe4818ad730e8927df1182da0836178c07616fdcc200d7b24f3f"
 baixado_em: "2026-10-28"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Complementar nº 233, de 14 de outubro de 2021

@@ -16,6 +16,7 @@ sha256_fonte: "757e19999712e1b47de2c5b55f3d9c13c081c15c02c665f854da2185da72b568"
 sha256_texto: "f5a88e86e7e20e21a0a1cbd4ca5fc7657f786151ad4c11a71abb3578918db158"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4792, de 2 de abril de 2008

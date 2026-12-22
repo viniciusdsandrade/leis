@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "dc6c48690dbe57e4d47720f89e783870033572bb92f2b15e53543a00fbbb9625"
 sha256_texto: "793595a880a43329814ef41adc00fddb6af02aff49e8a55a1d48f71c20452428"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 6211"
+revogada: true
 ---
 
 # Lei nº 6.160, de 28 de dezembro de 1989

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/0C
 sha256_fonte: "67a4ad8ab27c9bbeef0f2769d0682f3f020497798e937d82dcdd684f53279b4f"
 sha256_texto: "52db894dd7c6bf1acae2031f56718f1c67397db99c75f20d035cf8b2b840e44e"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4174, de 1 de setembro de 2005

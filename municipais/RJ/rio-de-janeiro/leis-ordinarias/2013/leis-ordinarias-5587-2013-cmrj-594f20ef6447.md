@@ -16,6 +16,7 @@ sha256_fonte: "b3bc88f47ee9fda5bd4fd7d16da777b1cc3bca725870b2422d808424e7d89811"
 sha256_texto: "90a865db182b88c9e40b00a9fdf8438be72a05f286877328a544df52ae8bac54"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 5587, de 29 de maio de 2013

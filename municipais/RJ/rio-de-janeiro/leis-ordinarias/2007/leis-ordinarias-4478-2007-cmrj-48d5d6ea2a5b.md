@@ -16,6 +16,7 @@ sha256_fonte: "44d5e1c9109d282c3465ad4622e1426b0d764cdad3ef45bce1a642020de46cff"
 sha256_texto: "1455e6fa310445d1d479f24d7c9f7139baea88c6df1f6623322417e868bb439c"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4478, de 21 de março de 2007

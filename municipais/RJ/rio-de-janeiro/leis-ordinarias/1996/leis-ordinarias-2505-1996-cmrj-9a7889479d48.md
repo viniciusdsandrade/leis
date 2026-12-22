@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/9A
 sha256_fonte: "3328e6869af13a9c62a54b3d917264eca0b25d7917554f3472cd9549e662f411"
 sha256_texto: "de8456628eeae1872bbec14ebe3de762b850f5d970d51998d592837edcd1a089"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2505, de 26 de novembro de 1996

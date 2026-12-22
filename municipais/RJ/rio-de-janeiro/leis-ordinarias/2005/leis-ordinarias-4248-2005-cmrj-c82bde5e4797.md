@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/C8
 sha256_fonte: "bcee7e116528e3b756abc64f160e9ee8e56fdccf7ff9a72b19ff3349d74183fa"
 sha256_texto: "00c0a71a02d36628d6fa9fa6c33f98d6122c7c263d447c39d2de4cdb30563f1b"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4248, de 16 de dezembro de 2005

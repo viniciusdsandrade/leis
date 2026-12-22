@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/0E
 sha256_fonte: "6900fb5243b60ccb5830bc0298d239c8c42db7097a8935cf2156d091038f7391"
 sha256_texto: "6f6a06c9e7225c05498b99b5f10e7ec44e3d16d73e870db5a17b209e1d1f7be8"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3675, de 4 de novembro de 2003

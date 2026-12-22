@@ -16,6 +16,7 @@ sha256_fonte: "b6489657a724bad615f3ce3f6ef5d5904f9e2c3feeb598ee735c008a76418aab"
 sha256_texto: "e4225443f600cc70da3a408c6ccb4f9f92285a96d94381ca38c8e0ed6bd56c36"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3884, de 29 de dezembro de 2004

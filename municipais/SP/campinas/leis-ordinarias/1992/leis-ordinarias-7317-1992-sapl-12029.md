@@ -13,6 +13,8 @@ fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/19
 sha256_fonte: "c16d5f78baba4de10c75fbf44b20b32e0b6cee4150a7c35eb6812ce261acbb6d"
 sha256_texto: "a57f810c71b859a2eba43429f736aefc1dd77a27182a1cd6f8fd072d68a6a31a"
 baixado_em: "2026-10-30"
+situacao: "Revogada pela Lei 7417"
+revogada: true
 ---
 
 # Lei nº 7.317, de 24 de novembro de 1992

@@ -5,7 +5,6 @@ tipo: "Convênio ICM"
 numero: "5"
 data: 1975-04-15
 ementa: "Estabelece estímulo fiscal nas saídas para o exterior de carne bovina congelada e industrializada."
-revogada: null
 situacao_fonte: "Revogado a partir de 02.01.78 pelo Conv. ICM 35/77."
 versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
 publicacao: "Publicado no DOU de 23.04.75."
@@ -13,6 +12,8 @@ data_publicacao: "1975-04-23"
 fonte: "https://www.confaz.fazenda.gov.br/legislacao/convenios/1975/CV005_75"
 sha256_html_fonte: "776198d9e116230539107ef7de0c7306af61f3e02740f68fd94f03eda38da5c7"
 baixado_em: 2026-11-23
+situacao: "Revogado a partir de 02.01.78 pelo Conv. ICM"
+revogada: true
 ---
 # Convênio ICM nº 5, de 15 de abril de 1975
 

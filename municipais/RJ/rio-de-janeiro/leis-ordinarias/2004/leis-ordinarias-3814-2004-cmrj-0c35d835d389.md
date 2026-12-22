@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/0C
 sha256_fonte: "6aa2f60a5883362d1e10d9379858b2701b5723f444456a2a75f94c68c9ed7205"
 sha256_texto: "deabfedebda304170169594094e162dd7a5f25046e4dad3f0b89ce1b74628536"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3814, de 28 de julho de 2004

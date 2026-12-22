@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/92
 sha256_fonte: "af0352b959aa520b4455e977c7ea3a84489d2978906de883d6afdbf0fc4dbb27"
 sha256_texto: "566ddc9549effd5257432231fda85a5ad124ff30444f892917b74c2d1946ad74"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3591, de 17 de junho de 2003

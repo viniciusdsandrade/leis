@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/BF
 sha256_fonte: "1ef4c7e00a2be49fb71b2cd20c30cc92ff606e5c46943353e4bf7f6d0ad70157"
 sha256_texto: "cf35e5d338d2863c2e9eea83768f75484299b852a37a98bcd80aa94d84867c0e"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3059, de 20 de julho de 2000

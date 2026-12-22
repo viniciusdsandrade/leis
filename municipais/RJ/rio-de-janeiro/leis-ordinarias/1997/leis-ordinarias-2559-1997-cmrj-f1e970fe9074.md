@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/F1
 sha256_fonte: "4363c0864db7791fb68ba5ad322c83a6c4ba4a6a966d703ab15824ae4b88bbd6"
 sha256_texto: "2afe53545aeafdddfc8a7cffbb648d4233503a42a32abaebcc9884b359d3aa26"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2559, de 15 de agosto de 1997

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/D2
 sha256_fonte: "822bf7c92b79f1d8b1a111ee3dcc678b2253f11ab46bfe3480744927095fb57b"
 sha256_texto: "0e30389cace551cc3340f35bef69ca9b2b4226c222530d56858084f19d72db32"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4858, de 10 de junho de 2008

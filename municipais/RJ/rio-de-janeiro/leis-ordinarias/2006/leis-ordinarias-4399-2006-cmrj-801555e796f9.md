@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/80
 sha256_fonte: "7b74bf83bb0ca8a8133eb28fdd289d104a4e21d1074f562a69dc780d7b5880ad"
 sha256_texto: "24a92a2e71f01bd9188fa9d4f202dad07e12f849180245c5654e07ae997fc4e9"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4399, de 19 de setembro de 2006

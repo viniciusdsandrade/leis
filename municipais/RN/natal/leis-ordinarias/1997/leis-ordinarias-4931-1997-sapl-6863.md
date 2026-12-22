@@ -14,6 +14,8 @@ fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1997/
 sha256_fonte: "ccd2ee2f907a3daa88cbd3e42b9bbc851558c6a97d9c9e62082117f420d0135d"
 sha256_texto: "b2f97867fb25d704ecb1c007d27348f91950df4e37b8f9e51ec720c125321cfe"
 baixado_em: "2026-12-22"
+situacao: "Revogada pela Lei Complementar nº 018, de 29 de dezembro de 1998"
+revogada: true
 ---
 
 # LEI ORDINÁRIA nº 4.931, de 30 de dezembro de 1997

@@ -16,6 +16,7 @@ sha256_fonte: "6d31bca2da6a1c32011bb25f6a3dd9c4e2f901c55526a6bd21ca9fdfc9a43c77"
 sha256_texto: "299eb3c509fa56f2ecd46f4370c4a5e0663cf6f910b9524d57b049469c15a3b2"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4036, de 11 de maio de 2005

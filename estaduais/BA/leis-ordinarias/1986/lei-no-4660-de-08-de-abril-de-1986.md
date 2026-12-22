@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-4660-de-08-de-abril-de-1986"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 217 da Lei nº 9.433, de 01 de março de 2005"
+revogada: true
 ---
 # Lei Ordinária nº 4660, de 08/04/1986
 

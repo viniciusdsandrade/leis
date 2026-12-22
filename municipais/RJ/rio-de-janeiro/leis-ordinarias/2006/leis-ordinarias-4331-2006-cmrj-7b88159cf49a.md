@@ -16,6 +16,7 @@ sha256_fonte: "5229f5414dd2e877bb7ccff18a2a53187cd2c386e84f565cb0842a3f699fa607"
 sha256_texto: "88e93e8840aea65d570cdf61dec163db7c50caaae8e4e41132821cf0e9d7fed8"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4331, de 10 de maio de 2006

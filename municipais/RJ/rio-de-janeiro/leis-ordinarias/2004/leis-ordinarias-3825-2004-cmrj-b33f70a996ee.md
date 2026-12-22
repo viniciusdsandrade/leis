@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/B3
 sha256_fonte: "36b494fab4366f5180644584ca26c75bb4700b218b201f534a2cb8e4ba8a9b31"
 sha256_texto: "e0218ef14844a41554c773732e1c96898e75a72868e8dab5ebd377464f3165a1"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3825, de 30 de agosto de 2004

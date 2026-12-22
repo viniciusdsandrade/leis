@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/01
 sha256_fonte: "256a42e982e61eded35f3487ee80e7b1e23893f5881ce5dfd6d22a3273f8aa63"
 sha256_texto: "256f4f4018a5128bf93809a45682c2881943f8ba7fc6089bfe7f2d941086e009"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3635, de 9 de setembro de 2003

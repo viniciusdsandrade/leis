@@ -16,6 +16,7 @@ sha256_fonte: "bfa27407a4d028112f6ef61c200346e73239362c7729e75c04cacbda4f872136"
 sha256_texto: "a3876f5bcfcdca47c5304fc8dd0cd70cd8316532c5f2b444efb19b72dd9cb477"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 3382, de 3 de abril de 2002

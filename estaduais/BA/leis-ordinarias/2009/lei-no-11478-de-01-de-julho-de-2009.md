@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-11478-de-01-de-julho-de-2009"
 baixado_em: 2026-10-13
+situacao: "Revogada pela art. 4º da Lei nº 13.597 , de 14 de dezembro de 2016"
+revogada: true
 ---
 # Lei Ordinária nº 11478, de 01/07/2009
 

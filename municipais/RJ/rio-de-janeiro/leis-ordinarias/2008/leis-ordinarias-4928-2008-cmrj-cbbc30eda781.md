@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/CB
 sha256_fonte: "341dffb712d695e3ac95024950678ef9b252babebfa4e6816e273578c8d89f3f"
 sha256_texto: "64f75806a7c0a67bc6307d74396eb56d771f8864affdd78c32dc85b42dcfb779"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4928, de 21 de outubro de 2008

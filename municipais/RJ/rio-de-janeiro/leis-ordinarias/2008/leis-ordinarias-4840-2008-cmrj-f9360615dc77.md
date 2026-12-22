@@ -16,6 +16,7 @@ sha256_fonte: "d97c3f8ee7ccf529c2cda009434d9e4f712419ce9eeda63c7a709a5d82f909e0"
 sha256_texto: "b6e9c83b3bd63c3b77824b99b642eded6bba7da397bfc7cd46e49d14f5f2f51f"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4840, de 27 de maio de 2008

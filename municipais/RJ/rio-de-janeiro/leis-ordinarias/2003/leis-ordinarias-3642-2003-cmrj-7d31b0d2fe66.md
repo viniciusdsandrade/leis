@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/7D
 sha256_fonte: "4048695e2e25c887b6d6a69fde1072ac51e4b783928afaf260466d3e7e0ce32c"
 sha256_texto: "36ce3793b373e4c1eafca42df7b82865e4dfc72aa8bf1318dde823ae4ed04e8b"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3642, de 12 de setembro de 2003

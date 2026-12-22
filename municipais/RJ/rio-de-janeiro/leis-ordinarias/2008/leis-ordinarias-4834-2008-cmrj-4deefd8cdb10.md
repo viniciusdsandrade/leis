@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/4D
 sha256_fonte: "bc15f34349a5fbd5e8d065f75ad7fb6eee7d137a87c0f33fa22aec8084cdc8dd"
 sha256_texto: "4f726969ba3474101f7fd657dd36b97aa24fff8e8bb6aa4f94ab89e0fe6486b7"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4834, de 14 de maio de 2008

@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/2C
 sha256_fonte: "f45e5a090f8151a6f2f6b4dd9ea0c46829397e443a6ba456eba918aecd056b9c"
 sha256_texto: "bfb3d2b953ac7e7b9a07bbb43b31f49073ca0e31fb89f5e7fdd710d3f345036c"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 4172, de 1 de setembro de 2005

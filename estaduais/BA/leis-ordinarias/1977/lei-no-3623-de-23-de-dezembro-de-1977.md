@@ -9,6 +9,8 @@ versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-3623-de-23-de-dezembro-de-1977"
 baixado_em: 2026-10-13
+situacao: "Revogada pelo art. 238 da Lei nº 4.264, de 20 de junho de 1984"
+revogada: true
 ---
 # Lei Ordinária nº 3623, de 23/12/1977
 

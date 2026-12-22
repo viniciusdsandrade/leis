@@ -16,6 +16,7 @@ sha256_fonte: "b7f9de0370a8d221d4e7d64a61ab532df4a852bc9b51c598ea4dab82f7a3839e"
 sha256_texto: "14eb1f00cc3da8c85f516da10d5a2e33558fb5f67053285b4da6237fcb4dc5b3"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4118, de 22 de junho de 2005

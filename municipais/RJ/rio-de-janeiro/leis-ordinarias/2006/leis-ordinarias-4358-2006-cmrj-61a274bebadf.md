@@ -16,6 +16,7 @@ sha256_fonte: "52a48fce009e88893e01b9093692f8a32b2adce4b99787900e768f6e5249d1e6"
 sha256_texto: "7c26ec43e116864f278de1d5ad01b6b93807031fc5109379f24e583eb8dad6d7"
 baixado_em: "2026-10-29"
 revogada: null
+vigente_fonte: false
 ---
 
 # Lei Ordinária nº 4358, de 24 de maio de 2006

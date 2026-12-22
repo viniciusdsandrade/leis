@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/CC
 sha256_fonte: "b573d037c8d52c45c2b4983a62a535abe60a07c6fc676ff8a73f2da635b245f2"
 sha256_texto: "bb69e56d302a53211511df69973a15f5b09f8d977bf4d17f24e8e0bcde8f189f"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 2774, de 19 de abril de 1999

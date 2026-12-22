@@ -15,7 +15,7 @@ fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/0C
 sha256_fonte: "dda9078802d2f686d8a70fa77a4f3f49b2c97c32c9f8c0e1e095920eac8f2ee1"
 sha256_texto: "0cbe700c5e5655714049a4161577bea12339fd804dec7eaa6bc3101d0ef1bc72"
 baixado_em: "2026-10-29"
-revogada: null
+revogada: true
 ---
 
 # Lei Ordinária nº 3747, de 11 de maio de 2004
