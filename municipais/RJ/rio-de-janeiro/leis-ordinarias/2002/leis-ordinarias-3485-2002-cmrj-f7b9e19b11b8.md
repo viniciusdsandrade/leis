@@ -1,9 +1,9 @@
 ---
-titulo: "Lei Ordinária nº 3485, de 26 de julho de 2002"
+titulo: "Lei Ordinária nº 3485, de 26 de dezembro de 2002"
 tipo: "Lei Ordinária"
 tipo_na_fonte: "Lei"
 numero: "3485"
-data: "2002-07-26"
+data: "2002-12-26"
 municipio: "Rio de Janeiro"
 uf: "RJ"
 codigo_ibge: "3304557"
@@ -18,7 +18,7 @@ baixado_em: "2026-10-29"
 revogada: null
 ---
 
-# Lei Ordinária nº 3485, de 26 de julho de 2002
+# Lei Ordinária nº 3485, de 26 de dezembro de 2002
 
 OBSERVAÇÃO:  
   

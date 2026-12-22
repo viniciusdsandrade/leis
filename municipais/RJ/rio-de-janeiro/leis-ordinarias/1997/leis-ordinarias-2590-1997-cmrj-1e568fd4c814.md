@@ -1,9 +1,9 @@
 ---
-titulo: "Lei Ordinária nº 2590, de 27 de novembro de 1997"
+titulo: "Lei Ordinária nº 2590, de 27 de dezembro de 1997"
 tipo: "Lei Ordinária"
 tipo_na_fonte: "Lei"
 numero: "2590"
-data: "1997-11-27"
+data: "1997-12-27"
 municipio: "Rio de Janeiro"
 uf: "RJ"
 codigo_ibge: "3304557"
@@ -18,7 +18,7 @@ baixado_em: "2026-10-29"
 revogada: null
 ---
 
-# Lei Ordinária nº 2590, de 27 de novembro de 1997
+# Lei Ordinária nº 2590, de 27 de dezembro de 1997
 
 LEI N.º 2.590 DE 27 DE DEZEMBRO DE 1997 *Dispõe sobre redução da alíquota do Imposto Sobre Serviços de Qualquer Natureza nas hipóteses que menciona e dá outras providências.***  
   

@@ -1,9 +1,9 @@
 ---
-titulo: "Lei Ordinária nº 3169, de 5 de setembro de 2000"
+titulo: "Lei Ordinária nº 3169, de 27 de dezembro de 2000"
 tipo: "Lei Ordinária"
 tipo_na_fonte: "Lei"
 numero: "3169"
-data: "2000-09-05"
+data: "2000-12-27"
 municipio: "Rio de Janeiro"
 uf: "RJ"
 codigo_ibge: "3304557"
@@ -18,7 +18,7 @@ baixado_em: "2026-10-29"
 revogada: null
 ---
 
-# Lei Ordinária nº 3169, de 5 de setembro de 2000
+# Lei Ordinária nº 3169, de 27 de dezembro de 2000
 
 LEI N.º 3.169 DE 27 DE DEZEMBRO DE 2000 *Altera a Redação da Lei Nº 3094, de 5 de Setembro de 2000, que declara de Utilidade Pública para fins de desapropriação os imóveis que Menciona***. Autor: Vereador Jorge Leite  
   

@@ -91,6 +91,24 @@ class CmrjTest(unittest.TestCase):
         self.assertEqual(cmrj.data_do_documento(
             "Data da Lei 11/23/2009", citado), "2025-12-01")
 
+    def test_grafias_da_epigrafe(self):
+        for numero, data, corpo in (
+                ("2658", "1998-06-29", "**LEI N. º 2.658 DE 29 DE JUNHO DE 1998 *Considera*** a Lei nº 120, de 20 de setembro de 1979"),
+                ("5650", "2013-12-18", "**LEI N.º 5.650 DE 18 DE dezembro DE 2013.** a Lei nº 2.008, de 2 de julho de 1993"),
+                ("2656", "1998-06-23", "LEI N.º 2.656 DE 23 JUNHO DE 1998"),
+                ("3239", "2001-06-12", "Lei Nº 3.239 de 12 de Junhode 2001"),
+                ("4214", "2005-10-19", "LEI N.º 4.214 DE 19 DEOUTUBRODE 2005"),
+                ("4452", "2006-12-27", "LEI N.º 4.452 DE 27 DE DEZMBRO DE 2006"),
+                ("5833", "2014-12-22", "LEI Nº 5.833 DE 22 DEZEMBRO DE DE 2014."),
+                ("5302", "2011-10-18", "LEI Nº 5.302 DE 18 DE OUTUBRO 2011."),
+                ("6212", "2017-06-28", "LEI Nº 6.212, 28 DE JUNHO DE 2017."), ("6005", "2015-10-22", "LEI 6005 DE 22 DE OUTUBRO DE 2015."),
+                ("286", "2025-09-08", "LEI COMPLEMENTAR Nº 286. DE 8 DE SETEMBRO DE 2025."),
+                ("118", "2012-06-11", "LEI COMPLENTAR Nº 118, de 11 de junho de 2012")):
+            self.assertEqual(cmrj.data_do_documento("", corpo, numero), data, corpo)
+        # sem a epígrafe, a data da lei citada não serve
+        self.assertEqual(cmrj.data_do_documento("", "Altera o art. 10 da Lei nº 3.282, de 10 de outubro de 2001.", "5622"), "")
+        self.assertEqual(cmrj.data_do_documento("Data da Lei 10/31/2013", "Altera a Lei nº 3.282, de 10 de outubro de 2001.", "5622"), "2013-10-31")
+
     def test_anexos_so_do_mesmo_unid(self):
         html = (
             '<a href="/APL/Legislativos/contlei.nsf/0/abc123/$FILE/Anexo%201.pdf">a</a>'

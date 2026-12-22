@@ -1,9 +1,9 @@
 ---
-titulo: "Lei Ordinária nº 3119, de 2 de agosto de 2000"
+titulo: "Lei Ordinária nº 3119, de 31 de outubro de 2000"
 tipo: "Lei Ordinária"
 tipo_na_fonte: "Lei"
 numero: "3119"
-data: "2000-08-02"
+data: "2000-10-31"
 municipio: "Rio de Janeiro"
 uf: "RJ"
 codigo_ibge: "3304557"
@@ -18,7 +18,7 @@ baixado_em: "2026-10-29"
 revogada: null
 ---
 
-# Lei Ordinária nº 3119, de 2 de agosto de 2000
+# Lei Ordinária nº 3119, de 31 de outubro de 2000
 
 LEI N.º 3.119 DE 31 DE OUTUBRO DE 2000 *Acrescenta e altera dispositivos da Lei n.º 3.084, de 2 de agosto de 2000, que dispõe sobre as diretrizes orçamentárias para o exercício financeiro de 2001, e dá outras providências.*** Autor: Poder Executivo  
 **O PREFEITO DA CIDADE DO RIO DE JANEIRO**,  

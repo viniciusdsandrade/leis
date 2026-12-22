@@ -1,9 +1,9 @@
 ---
-titulo: "Lei Ordinária nº 2614, de 30 de dezembro de 1997"
+titulo: "Lei Ordinária nº 2614, de 12 de dezembro de 1997"
 tipo: "Lei Ordinária"
 tipo_na_fonte: "Lei"
 numero: "2614"
-data: "1997-12-30"
+data: "1997-12-12"
 municipio: "Rio de Janeiro"
 uf: "RJ"
 codigo_ibge: "3304557"
@@ -18,7 +18,7 @@ baixado_em: "2026-10-29"
 revogada: null
 ---
 
-# Lei Ordinária nº 2614, de 30 de dezembro de 1997
+# Lei Ordinária nº 2614, de 12 de dezembro de 1997
 
 LEI N.º 2.614 DE 12 DE DEZEMBRO DE 1997 *Dispõe sobre o Orçamento Plurianual de Investimentos do Município do Rio de Janeiro para o triênio 1998/1999/2000.***  
   

@@ -1,9 +1,9 @@
 ---
-titulo: "Lei Ordinária nº 5330, de 17 de janeiro de 2011"
+titulo: "Lei Ordinária nº 5330, de 4 de novembro de 2011"
 tipo: "Lei Ordinária"
 tipo_na_fonte: "Lei"
 numero: "5330"
-data: "2011-01-17"
+data: "2011-11-04"
 municipio: "Rio de Janeiro"
 uf: "RJ"
 codigo_ibge: "3304557"
@@ -18,7 +18,7 @@ baixado_em: "2026-10-29"
 revogada: null
 ---
 
-# Lei Ordinária nº 5330, de 17 de janeiro de 2011
+# Lei Ordinária nº 5330, de 4 de novembro de 2011
 
 LEI Nº 5.330, DE 4 DE NOVEMBRODE 2011.**
 

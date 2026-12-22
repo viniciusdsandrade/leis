@@ -1,9 +1,9 @@
 ---
-titulo: "Lei Ordinária nº 3554, de 13 de maio de 2003"
+titulo: "Lei Ordinária nº 3554, de 15 de maio de 2003"
 tipo: "Lei Ordinária"
 tipo_na_fonte: "Lei"
 numero: "3554"
-data: "2003-05-13"
+data: "2003-05-15"
 municipio: "Rio de Janeiro"
 uf: "RJ"
 codigo_ibge: "3304557"
@@ -18,7 +18,7 @@ baixado_em: "2026-10-29"
 revogada: true
 ---
 
-# Lei Ordinária nº 3554, de 13 de maio de 2003
+# Lei Ordinária nº 3554, de 15 de maio de 2003
 
 **REVOGADA PELA LEI Nº 5.242/2011**
 

@@ -1,9 +1,9 @@
 ---
-titulo: "Lei Ordinária nº 4925, de 12 de outubro de 2008"
+titulo: "Lei Ordinária nº 4925, de 17 de outubro de 2008"
 tipo: "Lei Ordinária"
 tipo_na_fonte: "Lei"
 numero: "4925"
-data: "2008-10-12"
+data: "2008-10-17"
 municipio: "Rio de Janeiro"
 uf: "RJ"
 codigo_ibge: "3304557"
@@ -18,7 +18,7 @@ baixado_em: "2026-10-29"
 revogada: true
 ---
 
-# Lei Ordinária nº 4925, de 12 de outubro de 2008
+# Lei Ordinária nº 4925, de 17 de outubro de 2008
 
 LEI N.º 4.925 DE 17 DE OUTUBRO DE 2008 LEI REVOGADA *Dispõe sobre a criação da Semana de Comemoração da Comunidade do Caju.***  
 Autor: Vereador Dr. Nelson Ferreira  

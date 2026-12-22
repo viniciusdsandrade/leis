@@ -1,9 +1,9 @@
 ---
-titulo: "Lei Ordinária nº 3031, de 29 de maio de 2000"
+titulo: "Lei Ordinária nº 3031, de 24 de maio de 2000"
 tipo: "Lei Ordinária"
 tipo_na_fonte: "Lei"
 numero: "3031"
-data: "2000-05-29"
+data: "2000-05-24"
 municipio: "Rio de Janeiro"
 uf: "RJ"
 codigo_ibge: "3304557"
@@ -18,7 +18,7 @@ baixado_em: "2026-10-29"
 revogada: null
 ---
 
-# Lei Ordinária nº 3031, de 29 de maio de 2000
+# Lei Ordinária nº 3031, de 24 de maio de 2000
 
 LEI N.º 3.031 DE 24 DE MAIO DE 2000 DÁ O NOME DE “PONTAL TIM MAIA” AO MORRO DO PONTAL, NO RECREIO DOS BANDEIRANTES, E DÁ OUTRAS PROVIDÊNCIAS.**  
 Autor: Vereador Otavio Leite  
