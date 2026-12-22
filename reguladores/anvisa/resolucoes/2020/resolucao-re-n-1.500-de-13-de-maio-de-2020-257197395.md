@@ -12,12 +12,131 @@ edicao: "93"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-1.500-de-13-de-maio-de-2020-257197395"
 sha256_html_fonte: c1b2625d8853c8ff7f2a4da54e75d5bbb97be1d72616cc74844995753af93790
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 1.500, DE 13 DE MAIO DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE Nº 1.500, DE 13 DE MAIO DE 2020</p><p class="dou-paragraph" >A Gerente-Geral de Alimentos, no uso das atribuições que lhe confere o art. 126, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art.1º Deferir as petições relacionadas à Gerência-Geral de Alimentos, conforme anexo.</p><p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">THALITA ANTONY DE SOUZA LIMA</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >Relatório de Conferência de Alimentos. Publicação nr.: 294620</p><p class="dou-paragraph" >NOME DA EMPRESA CNPJ</p><p class="dou-paragraph" >NOME DO PRODUTO UF</p><p class="dou-paragraph" >NUMERO DO PROCESSO NUMERO DE REGISTRO</p><p class="dou-paragraph" >EMBALAGEM VALIDADE PRODUTO</p><p class="dou-paragraph" >CLASS/CAT DESCRIÇÃO VALIDADE REGISTRO</p><p class="dou-paragraph" >MARCA DO PRODUTO</p><p class="dou-paragraph" >ASSUNTO PETIÇÃO</p><p class="dou-paragraph" >----------------------------------------------</p><p class="dou-paragraph" >BABY ROO COMERCIO DE ALIMENTOS EIRELI 34.282.307/0001-44</p><p class="dou-paragraph" >PAPINHA DE MAÇÃ, CENOURA E BATATA DOCE</p><p class="dou-paragraph" >25351.721362/2019-05 6.7485.0001.001-5</p><p class="dou-paragraph" >PLASTICA 12 Meses</p><p class="dou-paragraph" >METALICA 12 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2025</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >PAPINHA DE BANANA, MIRTILO E QUINOA</p><p class="dou-paragraph" >25351.725540/2019-69 6.7485.0002.001-0</p><p class="dou-paragraph" >PLASTICA 12 Meses</p><p class="dou-paragraph" >METALICA 12 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2025</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >PAPINHA DE MANGA</p><p class="dou-paragraph" >25351.725561/2019-84 6.7485.0003.001-6</p><p class="dou-paragraph" >PLASTICA 12 Meses</p><p class="dou-paragraph" >METALICA 12 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2025</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >PAPINHA DE PERA</p><p class="dou-paragraph" >25351.725562/2019-29 6.7485.0004.001-1</p><p class="dou-paragraph" >PLASTICA 12 Meses</p><p class="dou-paragraph" >METALICA 12 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 04/2025</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >----------------------------------------------</p><p class="dou-paragraph" >FRESENIUS KABI BRASIL LTDA 49.324.221/0001-04</p><p class="dou-paragraph" >FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL - FRUTAS TROPICAIS ALEMANHA</p><p class="dou-paragraph" >25004.121201/2006-34 6.2047.9966.002-5</p><p class="dou-paragraph" >ELASTOMERICA 12 Meses</p><p class="dou-paragraph" >METALICA 12 Meses</p><p class="dou-paragraph" >PLASTICO 12 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 11/2022</p><p class="dou-paragraph" >437 Revalidação de Registro</p><p class="dou-paragraph" >FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL - ABACAXI COM COCO ALEMANHA</p><p class="dou-paragraph" >25004.121201/2006-34 6.2047.9966.003-3</p><p class="dou-paragraph" >ELASTOMERICA 12 Meses</p><p class="dou-paragraph" >METALICA 12 Meses</p><p class="dou-paragraph" >PLASTICO 12 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 11/2022</p><p class="dou-paragraph" >437 Revalidação de Registro</p><p class="dou-paragraph" >FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL - CAPUCCINO ALEMANHA</p><p class="dou-paragraph" >25004.121201/2006-34 6.2047.9966.004-1</p><p class="dou-paragraph" >ELASTOMERICA 12 Meses</p><p class="dou-paragraph" >METALICA 12 Meses</p><p class="dou-paragraph" >PLASTICO 12 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 11/2022</p><p class="dou-paragraph" >437 Revalidação de Registro</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 1.500, DE 13 DE MAIO DE 2020
 
+A Gerente-Geral de Alimentos, no uso das atribuições que lhe confere o art. 126, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art.1º** Deferir as petições relacionadas à Gerência-Geral de Alimentos, conforme anexo.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+THALITA ANTONY DE SOUZA LIMA
+
+## ANEXO
+
+Relatório de Conferência de Alimentos. Publicação nr.: 294620
+
+NOME DA EMPRESA CNPJ
+
+NOME DO PRODUTO UF
+
+NUMERO DO PROCESSO NUMERO DE REGISTRO
+
+EMBALAGEM VALIDADE PRODUTO
+
+CLASS/CAT DESCRIÇÃO VALIDADE REGISTRO
+
+MARCA DO PRODUTO
+
+ASSUNTO PETIÇÃO
+
+----------------------------------------------
+
+BABY ROO COMERCIO DE ALIMENTOS EIRELI 34.282.307/0001-44
+
+PAPINHA DE MAÇÃ, CENOURA E BATATA DOCE
+
+25351.721362/2019-05 6.7485.0001.001-5
+
+PLASTICA 12 Meses
+
+METALICA 12 Meses
+
+ALIMENTOS INFANTIS 04/2025
+
+456 Alteração de Rotulagem
+
+PAPINHA DE BANANA, MIRTILO E QUINOA
+
+25351.725540/2019-69 6.7485.0002.001-0
+
+PLASTICA 12 Meses
+
+METALICA 12 Meses
+
+ALIMENTOS INFANTIS 04/2025
+
+456 Alteração de Rotulagem
+
+PAPINHA DE MANGA
+
+25351.725561/2019-84 6.7485.0003.001-6
+
+PLASTICA 12 Meses
+
+METALICA 12 Meses
+
+ALIMENTOS INFANTIS 04/2025
+
+456 Alteração de Rotulagem
+
+PAPINHA DE PERA
+
+25351.725562/2019-29 6.7485.0004.001-1
+
+PLASTICA 12 Meses
+
+METALICA 12 Meses
+
+ALIMENTOS INFANTIS 04/2025
+
+456 Alteração de Rotulagem
+
+----------------------------------------------
+
+FRESENIUS KABI BRASIL LTDA 49.324.221/0001-04
+
+FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL - FRUTAS TROPICAIS ALEMANHA
+
+25004.121201/2006-34 6.2047.9966.002-5
+
+ELASTOMERICA 12 Meses
+
+METALICA 12 Meses
+
+PLASTICO 12 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 11/2022
+
+437 Revalidação de Registro
+
+FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL - ABACAXI COM COCO ALEMANHA
+
+25004.121201/2006-34 6.2047.9966.003-3
+
+ELASTOMERICA 12 Meses
+
+METALICA 12 Meses
+
+PLASTICO 12 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 11/2022
+
+437 Revalidação de Registro
+
+FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL - CAPUCCINO ALEMANHA
+
+25004.121201/2006-34 6.2047.9966.004-1
+
+ELASTOMERICA 12 Meses
+
+METALICA 12 Meses
+
+PLASTICO 12 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 11/2022
+
+437 Revalidação de Registro

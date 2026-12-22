@@ -12,33 +12,39 @@ edicao: "64"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-1.061-de-1-de-abril-de-2022-390392972"
 sha256_html_fonte: d23d4aba1b5f1ec9a76910d5362dc45568f0559d18a7bea36da4e50f41ec621a
 baixado_em: 2026-10-20
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO RE Nº 1.061, DE 1 DE Abril DE 2022
 
-<div class="texto-dou"><html>
- <head></head>
- <body>
-  <p class="identifica">RESOLUÇÃO RE Nº 1.061, DE 1 DE Abril DE 2022</p>
-  <p class="dou-paragraph" >O Coordenador de Autorização de Funcionamento de Empresas, no uso das atribuições que lhe confere o art. 144, aliado ao art. 203, I, §1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 585, de 10 de dezembro de 2021, resolve:</p>
-  <p class="dou-paragraph" >Art. 1º&nbsp;Cancelar, a pedido, a Autorização Especial&nbsp;das Empresas de Medicamentos e de Insumos Farmacêuticos&nbsp;constantes no anexo desta Resolução, de acordo com a Portaria nº. 344 de 12 de maio de 1998 e suas atualizações, observando-se as proibições e restrições estabelecidas.</p>
-  <p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p>
-  <p class="assina">DANIEL MARCOS PEREIRA DOURADO</p>
-  <p class="anexo">ANEXO</p>
-  <p class="dou-paragraph" >EASY FARMA COMERCIO DE MEDICAMENTOS E MATERIAIS MEDICOS ESPECIAIS LTDA / 78.082.724/0001-19</p>
-  <p class="dou-paragraph" >25351.938827/2016-03 / 1153325</p>
-  <p class="dou-paragraph" >7047 - AE - CANCELAMENTO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIDORA DO PRODUTO SUJEITO A CONTROLE ESPECIAL / 8507025218</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >NATBIO IMPORTADORA LTDA / 12.671.880/0001-07</p>
-  <p class="dou-paragraph" >25351.148948/2013-18 / 1070983</p>
-  <p class="dou-paragraph" >7047 - AE - CANCELAMENTO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIDORA DO PRODUTO SUJEITO A CONTROLE ESPECIAL / 0632075228</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MGM FARMA LTDA / 02.476.399/0005-30</p>
-  <p class="dou-paragraph" >25351.263475/2006-50 / 1376789</p>
-  <p class="dou-paragraph" >7053 - AE - CANCELAMENTO - FARMÁCIA DE MANIPULAÇÃO / 0798353221</p>
- </body>
-</html></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO RE Nº 1.061, DE 1 DE Abril DE 2022
 
+O Coordenador de Autorização de Funcionamento de Empresas, no uso das atribuições que lhe confere o art. 144, aliado ao art. 203, I, §1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 585, de 10 de dezembro de 2021, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º** Cancelar, a pedido, a Autorização Especial das Empresas de Medicamentos e de Insumos Farmacêuticos constantes no anexo desta Resolução, de acordo com a Portaria nº. 344 de 12 de maio de 1998 e suas atualizações, observando-se as proibições e restrições estabelecidas.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+DANIEL MARCOS PEREIRA DOURADO
+
+## ANEXO
+
+EASY FARMA COMERCIO DE MEDICAMENTOS E MATERIAIS MEDICOS ESPECIAIS LTDA / 78.082.724/0001-19
+
+25351.938827/2016-03 / 1153325
+
+7047 - AE - CANCELAMENTO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIDORA DO PRODUTO SUJEITO A CONTROLE ESPECIAL / 8507025218
+
+--------------------------------------
+
+NATBIO IMPORTADORA LTDA / 12.671.880/0001-07
+
+25351.148948/2013-18 / 1070983
+
+7047 - AE - CANCELAMENTO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIDORA DO PRODUTO SUJEITO A CONTROLE ESPECIAL / 0632075228
+
+--------------------------------------
+
+MGM FARMA LTDA / 02.476.399/0005-30
+
+25351.263475/2006-50 / 1376789
+
+7053 - AE - CANCELAMENTO - FARMÁCIA DE MANIPULAÇÃO / 0798353221

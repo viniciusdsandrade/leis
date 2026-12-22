@@ -12,62 +12,97 @@ edicao: "54"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-838-de-17-de-marco-de-2022-387086997"
 sha256_html_fonte: d7eb1a978d21962ea8d2f114e057a46bcae522119b7a34ec997f2098092f5282
 baixado_em: 2026-10-20
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO RE Nº 838, DE 17 DE Março DE 2022
 
-<div class="texto-dou"><html>
- <head></head>
- <body>
-  <p class="identifica">RESOLUÇÃO RE Nº 838, DE 17 DE Março DE 2022</p>
-  <p class="dou-paragraph" >A Gerente-Geral de Alimentos, no uso das atribuições que lhe confere o art. 96, aliado ao art. 203, I, §1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada-RDC nº 585, de 10 de dezembro de 2021, resolve:</p>
-  <p class="dou-paragraph" >Art.1º Indeferir as petições relacionadas à Gerência-Geral de Alimentos, conforme anexo.</p>
-  <p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p>
-  <p class="assina">PATRÍCIA FERNANDES NANTES DE CASTILHO</p>
-  <p class="anexo">ANEXO</p>
-  <p class="dou-paragraph" >Relatório de Conferência de Alimentos. Publicação nr.: 442522</p>
-  <p class="dou-paragraph" >NOME DA EMPRESA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;CNPJ</p>
-  <p class="dou-paragraph" >&nbsp;NOME DO PRODUTO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; UF</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;NUMERO DO PROCESSO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;NUMERO DE REGISTRO</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;EMBALAGEM&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VALIDADE PRODUTO</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;CLASS/CAT DESCRIÇÃO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VALIDADE REGISTRO</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCA DO PRODUTO</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ASSUNTO PETIÇÃO</p>
-  <p class="dou-paragraph" >-------------------------------------------</p>
-  <p class="dou-paragraph" >ATTIVOS MAGISTTRAIS INDÚSTRIA E COMÉRCIO LTDA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10.769.880/0001-19</p>
-  <p class="dou-paragraph" >&nbsp;MÓDULO DE PROTEÍNA ISOLADA PARA NUTRIÇÃO ENTERAL E ORAL</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.014254/2022-70&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;000000000</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS PARA NUTRIÇÃO ENTERAL</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4061&nbsp;Registro de módulo para nutrição enteral</p>
-  <p class="dou-paragraph" >&nbsp;MÓDULO DE L-GLUTAMINA PARA NUTRIÇÃO ENTERAL E ORAL</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.014258/2022-58&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;000000000</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS PARA NUTRIÇÃO ENTERAL</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4061&nbsp;Registro de módulo para nutrição enteral</p>
-  <p class="dou-paragraph" >-------------------------------------------</p>
-  <p class="dou-paragraph" >CEREALLE TECNOLOGIA EM ALIMENTOS LTDA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;06.280.632/0001-32</p>
-  <p class="dou-paragraph" >&nbsp;CEREAIS PARA ALIMENTAÇÃO INFANTIL ARROZ E AVEIA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.689077/2021-07&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;000000000</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4068&nbsp;Registro único de cereais para alimentação infantil</p>
-  <p class="dou-paragraph" >&nbsp;CEREAIS PARA ALIMENTAÇÃO INFANTIL ARROZ COM BANANA E MAÇÃ</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.689087/2021-34&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;000000000</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4068&nbsp;Registro único de cereais para alimentação infantil</p>
-  <p class="dou-paragraph" >&nbsp;CEREAIS PARA ALIMENTAÇÃO INFANTIL MULTICEREAIS</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.699706/2021-07&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;000000000</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4068&nbsp;Registro único de cereais para alimentação infantil</p>
-  <p class="dou-paragraph" >-------------------------------------------</p>
-  <p class="dou-paragraph" >NUTERAL INDÚSTRIA DE FORMULAÇÕES NUTRICIONAIS LTDA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;69.363.174/0001-15</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA PADRÃO PARA NUTRIÇÃO ENTERAL E ORAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25016.219214/01&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.7418.0019.001-6</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS PARA NUTRIÇÃO ENTERAL&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4095 Revalidação de registro de fórmulas padrão para nutrição enteral</p>
- </body>
-</html></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO RE Nº 838, DE 17 DE Março DE 2022
 
+A Gerente-Geral de Alimentos, no uso das atribuições que lhe confere o art. 96, aliado ao art. 203, I, §1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada-RDC nº 585, de 10 de dezembro de 2021, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art.1º** Indeferir as petições relacionadas à Gerência-Geral de Alimentos, conforme anexo.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+PATRÍCIA FERNANDES NANTES DE CASTILHO
+
+## ANEXO
+
+Relatório de Conferência de Alimentos. Publicação nr.: 442522
+
+NOME DA EMPRESA CNPJ
+
+NOME DO PRODUTO UF
+
+NUMERO DO PROCESSO NUMERO DE REGISTRO
+
+EMBALAGEM VALIDADE PRODUTO
+
+CLASS/CAT DESCRIÇÃO VALIDADE REGISTRO
+
+MARCA DO PRODUTO
+
+ASSUNTO PETIÇÃO
+
+-------------------------------------------
+
+ATTIVOS MAGISTTRAIS INDÚSTRIA E COMÉRCIO LTDA 10.769.880/0001-19
+
+MÓDULO DE PROTEÍNA ISOLADA PARA NUTRIÇÃO ENTERAL E ORAL
+
+25351.014254/2022-70 000000000
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4061 Registro de módulo para nutrição enteral
+
+MÓDULO DE L-GLUTAMINA PARA NUTRIÇÃO ENTERAL E ORAL
+
+25351.014258/2022-58 000000000
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4061 Registro de módulo para nutrição enteral
+
+-------------------------------------------
+
+CEREALLE TECNOLOGIA EM ALIMENTOS LTDA 06.280.632/0001-32
+
+CEREAIS PARA ALIMENTAÇÃO INFANTIL ARROZ E AVEIA
+
+25351.689077/2021-07 000000000
+
+ALIMENTOS INFANTIS
+
+4068 Registro único de cereais para alimentação infantil
+
+CEREAIS PARA ALIMENTAÇÃO INFANTIL ARROZ COM BANANA E MAÇÃ
+
+25351.689087/2021-34 000000000
+
+ALIMENTOS INFANTIS
+
+4068 Registro único de cereais para alimentação infantil
+
+CEREAIS PARA ALIMENTAÇÃO INFANTIL MULTICEREAIS
+
+25351.699706/2021-07 000000000
+
+ALIMENTOS INFANTIS
+
+4068 Registro único de cereais para alimentação infantil
+
+-------------------------------------------
+
+NUTERAL INDÚSTRIA DE FORMULAÇÕES NUTRICIONAIS LTDA 69.363.174/0001-15
+
+FÓRMULA PADRÃO PARA NUTRIÇÃO ENTERAL E ORAL
+
+25016.219214/01 5.7418.0019.001-6
+
+METALICA 24 Meses
+
+PLASTICO 24 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4095 Revalidação de registro de fórmulas padrão para nutrição enteral

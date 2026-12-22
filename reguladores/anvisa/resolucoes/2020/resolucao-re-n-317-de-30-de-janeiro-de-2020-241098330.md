@@ -12,12 +12,165 @@ edicao: "23"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-317-de-30-de-janeiro-de-2020-241098330"
 sha256_html_fonte: 293276437b2c95ee52380daef8d0006037b9665309beeef3b0520949a520aece
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 317, DE 30 DE JANEIRO DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE Nº 317, DE 30 DE JANEIRO DE 2020</p><p class="dou-paragraph" >O Gerente-Geral de Medicamentos e Produtos Biológicos, no uso das atribuições que lhe confere o art. 130, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art. 1º Prorrogar por até 20 (vinte) dias do prazo original, no caso de petições prioritárias, e por até 60 (sessenta) dias do prazo original, no caso de petições ordinárias, nos termos do § 5º do art. 17-A da Lei nº 6.360, de 23 de setembro de 1976, o(s) prazo(s) para publicação de decisão referente às petições de pós-registro listadas no ANEXO.</p><p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">GUSTAVO MENDES LIMA SANTOS</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >NOME DA EMPRESA CNPJ</p><p class="dou-paragraph" >NUMERO DE EXPEDIENTE DATA DO PROTOCOLO</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >ABBOTT LABORATÓRIOS DO BRASIL LTDA 56998701000116</p><p class="dou-paragraph" >3175215192 14/11/2019</p><p class="dou-paragraph" >3175355198 14/11/2019</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >AMGEN BIOTECNOLOGIA DO BRASIL LTDA. 18774815000193</p><p class="dou-paragraph" >2132106190 06/09/2019</p><p class="dou-paragraph" >2132155198 06/09/2019</p><p class="dou-paragraph" >2217158194 19/09/2019</p><p class="dou-paragraph" >2217315193 19/09/2019</p><p class="dou-paragraph" >2217449194 19/09/2019</p><p class="dou-paragraph" >2217335198 19/09/2019</p><p class="dou-paragraph" >2300333192 30/09/2019</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >BIOTEST FARMACÊUTICA LTDA 33348731000181</p><p class="dou-paragraph" >2145012199 10/09/2019</p><p class="dou-paragraph" >2183486195 13/09/2019</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >CSL BEHRING COMÉRCIO DE PRODUTOS FARMACÊUTICOS LTDA 62969589000198</p><p class="dou-paragraph" >2180333191 13/09/2019</p><p class="dou-paragraph" >2180341192 13/09/2019</p><p class="dou-paragraph" >2180366198 13/09/2019</p><p class="dou-paragraph" >2180330197 13/09/2019</p><p class="dou-paragraph" >2362675195 04/10/2019</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >GLAXOSMITHKLINE BRASIL LTDA 33247743000110</p><p class="dou-paragraph" >2115937198 04/09/2019</p><p class="dou-paragraph" >2115987194 04/09/2019</p><p class="dou-paragraph" >2115997191 04/09/2019</p><p class="dou-paragraph" >2114007193 04/09/2019</p><p class="dou-paragraph" >2115944191 04/09/2019</p><p class="dou-paragraph" >2116012191 04/09/2019</p><p class="dou-paragraph" >2182761193 13/09/2019</p><p class="dou-paragraph" >2300354195 30/09/2019</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >INSTITUTO BUTANTAN 61821344000156</p><p class="dou-paragraph" >2304907193 30/09/2019</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >JANSSEN-CILAG FARMACÊUTICA LTDA 51780468000187</p><p class="dou-paragraph" >2218325196 19/09/2019</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >MEDSTAR IMPORTAÇÃO E EXPORTAÇÃO EIRELI 03580620000135</p><p class="dou-paragraph" >2114215197 04/09/2019</p><p class="dou-paragraph" >2114236190 04/09/2019</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >MERCK SHARP &amp; DOHME FARMACEUTICA LTDA 45987013000134</p><p class="dou-paragraph" >2145202194 10/09/2019</p><p class="dou-paragraph" >3509117197 18/12/2019</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >NOVARTIS BIOCIENCIAS S.A 56994502000130</p><p class="dou-paragraph" >2300179198 30/09/2019</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >NOVO NORDISK FARMACÊUTICA DO BRASIL LTDA 82277955000155</p><p class="dou-paragraph" >2291533198 27/09/2019</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >SANOFI MEDLEY FARMACÊUTICA LTDA. 10588595001092</p><p class="dou-paragraph" >2163876194 12/09/2019</p><p class="dou-paragraph" >2310773191 01/10/2019</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >SANOFI-AVENTIS FARMACÊUTICA LTDA 02685377000157</p><p class="dou-paragraph" >2130488192 06/09/2019</p><p class="dou-paragraph" >2158023195 06/09/2019</p><p class="dou-paragraph" >2158024193 06/09/2019</p><p class="dou-paragraph" >2158280197 06/09/2019</p><p class="dou-paragraph" >2158293199 06/09/2019</p><p class="dou-paragraph" >2189162191 16/09/2019</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >SHIRE FARMACÊUTICA BRASIL LTDA. 07898671000160</p><p class="dou-paragraph" >3523807191 20/12/2019</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >TEVA FARMACÊUTICA LTDA. 05333542000108</p><p class="dou-paragraph" >2180257192 13/09/2019</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 317, DE 30 DE JANEIRO DE 2020
 
+O Gerente-Geral de Medicamentos e Produtos Biológicos, no uso das atribuições que lhe confere o art. 130, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º** Prorrogar por até 20 (vinte) dias do prazo original, no caso de petições prioritárias, e por até 60 (sessenta) dias do prazo original, no caso de petições ordinárias, nos termos do § 5º do art. 17-A da Lei nº 6.360, de 23 de setembro de 1976, o(s) prazo(s) para publicação de decisão referente às petições de pós-registro listadas no ANEXO.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+GUSTAVO MENDES LIMA SANTOS
+
+## ANEXO
+
+NOME DA EMPRESA CNPJ
+
+NUMERO DE EXPEDIENTE DATA DO PROTOCOLO
+
+----------------------------
+
+ABBOTT LABORATÓRIOS DO BRASIL LTDA 56998701000116
+
+3175215192 14/11/2019
+
+3175355198 14/11/2019
+
+----------------------------
+
+AMGEN BIOTECNOLOGIA DO BRASIL LTDA. 18774815000193
+
+2132106190 06/09/2019
+
+2132155198 06/09/2019
+
+2217158194 19/09/2019
+
+2217315193 19/09/2019
+
+2217449194 19/09/2019
+
+2217335198 19/09/2019
+
+2300333192 30/09/2019
+
+----------------------------
+
+BIOTEST FARMACÊUTICA LTDA 33348731000181
+
+2145012199 10/09/2019
+
+2183486195 13/09/2019
+
+----------------------------
+
+CSL BEHRING COMÉRCIO DE PRODUTOS FARMACÊUTICOS LTDA 62969589000198
+
+2180333191 13/09/2019
+
+2180341192 13/09/2019
+
+2180366198 13/09/2019
+
+2180330197 13/09/2019
+
+2362675195 04/10/2019
+
+----------------------------
+
+GLAXOSMITHKLINE BRASIL LTDA 33247743000110
+
+2115937198 04/09/2019
+
+2115987194 04/09/2019
+
+2115997191 04/09/2019
+
+2114007193 04/09/2019
+
+2115944191 04/09/2019
+
+2116012191 04/09/2019
+
+2182761193 13/09/2019
+
+2300354195 30/09/2019
+
+----------------------------
+
+INSTITUTO BUTANTAN 61821344000156
+
+2304907193 30/09/2019
+
+----------------------------
+
+JANSSEN-CILAG FARMACÊUTICA LTDA 51780468000187
+
+2218325196 19/09/2019
+
+----------------------------
+
+MEDSTAR IMPORTAÇÃO E EXPORTAÇÃO EIRELI 03580620000135
+
+2114215197 04/09/2019
+
+2114236190 04/09/2019
+
+----------------------------
+
+MERCK SHARP & DOHME FARMACEUTICA LTDA 45987013000134
+
+2145202194 10/09/2019
+
+3509117197 18/12/2019
+
+----------------------------
+
+NOVARTIS BIOCIENCIAS S.A 56994502000130
+
+2300179198 30/09/2019
+
+----------------------------
+
+NOVO NORDISK FARMACÊUTICA DO BRASIL LTDA 82277955000155
+
+2291533198 27/09/2019
+
+----------------------------
+
+SANOFI MEDLEY FARMACÊUTICA LTDA. 10588595001092
+
+2163876194 12/09/2019
+
+2310773191 01/10/2019
+
+----------------------------
+
+SANOFI-AVENTIS FARMACÊUTICA LTDA 02685377000157
+
+2130488192 06/09/2019
+
+2158023195 06/09/2019
+
+2158024193 06/09/2019
+
+2158280197 06/09/2019
+
+2158293199 06/09/2019
+
+2189162191 16/09/2019
+
+----------------------------
+
+SHIRE FARMACÊUTICA BRASIL LTDA. 07898671000160
+
+3523807191 20/12/2019
+
+----------------------------
+
+TEVA FARMACÊUTICA LTDA. 05333542000108
+
+2180257192 13/09/2019

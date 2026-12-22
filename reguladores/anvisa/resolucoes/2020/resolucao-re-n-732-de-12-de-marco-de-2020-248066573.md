@@ -12,12 +12,173 @@ edicao: "51"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-732-de-12-de-marco-de-2020-248066573"
 sha256_html_fonte: 52ff3e1adb560f33f595f11913461b82e817ec7a2a4d5bd0a3fd05858298ff89
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO -RE Nº 732, DE 12 DE MARÇO DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO -RE Nº 732, DE 12 DE MARÇO DE 2020</p><p class="dou-paragraph" >O Gerente-Geral de Toxicologia no uso das atribuições que lhe confere o art. 149, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art. 1º Aprovar os atos de avaliação toxicológica para fins de registro de produtos agrotóxicos, componentes e afins, identificados no anexo, com o respectivo resultado da análise.</p><p class="dou-paragraph" >Art. 2º A publicação do extrato deste informe de avaliação toxicológica não exime a requerente do cumprimento das demais avaliações procedidas pelos órgãos responsáveis pelas áreas de agricultura e de meio ambiente, conforme legislação vigente no país, aplicável ao objeto do requerimento.</p><p class="dou-paragraph" >Art. 3º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">CARLOS ALEXANDRE OLIVEIRA GOMES</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >RAZÃO SOCIAL/CNPJ</p><p class="dou-paragraph" >MARCA COMERCIAL</p><p class="dou-paragraph" >NÚMERO DO PROCESSO</p><p class="dou-paragraph" >PETIÇÃO(ÕES)/EXPEDIENTE(S)</p><p class="dou-paragraph" >CLASSIFICAÇÃO TOXICOLÓGICA</p><p class="dou-paragraph" >-----------------------------</p><p class="dou-paragraph" >ADAMA BRASIL S/A - 02.290.510/0001-76</p><p class="dou-paragraph" >DIFENOCONAZOL TÉCNICO ADAMA</p><p class="dou-paragraph" >25351.523819/2015-58</p><p class="dou-paragraph" >5041 - PRODUTO TÉCNICO EQUIVALENTE, 0761292/15-3</p><p class="dou-paragraph" >O PERFIL TOXICOLÓGICO FOI CONSIDERADO EQUIVALENTE AO PRODUTO TÉCNICO DE REFERÊNCIA</p><p class="dou-paragraph" >-----------------------------</p><p class="dou-paragraph" >AGRO IMPORT DO BRASIL LTDA - 05.625.220/0001-24</p><p class="dou-paragraph" >MEGASATO 480 SL</p><p class="dou-paragraph" >25351.552446/2014-77</p><p class="dou-paragraph" >5065 - PRODUTO FORMULADO COM BASE EM PRODUTO TÉCNICO EQUIVALENTE, 0769173/14-4</p><p class="dou-paragraph" >CATEGORIA 2: PRODUTO ALTAMENTE TÓXICO</p><p class="dou-paragraph" >-----------------------------</p><p class="dou-paragraph" >CCAB AGRO S.A. - 08.938.255/0001-01</p><p class="dou-paragraph" >DIFENOCONAZOLE TÉCNICO CCAB</p><p class="dou-paragraph" >25351.065595/2016-81</p><p class="dou-paragraph" >5041 - PRODUTO TÉCNICO EQUIVALENTE, 1758970/16-3</p><p class="dou-paragraph" >O PERFIL TOXICOLÓGICO FOI CONSIDERADO EQUIVALENTE AO PRODUTO TÉCNICO DE REFERÊNCIA</p><p class="dou-paragraph" >TIOFANATO CCAB 500 SC</p><p class="dou-paragraph" >25351.788527/2014-31</p><p class="dou-paragraph" >5065 - PRODUTO FORMULADO COM BASE EM PRODUTO TÉCNICO EQUIVALENTE, 1161204/14-5</p><p class="dou-paragraph" >CATEGORIA 4 - PRODUTO POUCO TÓXICO</p><p class="dou-paragraph" >-----------------------------</p><p class="dou-paragraph" >CROPCHEM LTDA - 03.625.679/0001-00</p><p class="dou-paragraph" >DIFENOCONAZOLE TÉCNICO CROPCHEM II</p><p class="dou-paragraph" >25351.042772/2017-03</p><p class="dou-paragraph" >5041 - PRODUTO TÉCNICO EQUIVALENTE, 0126914/17-1</p><p class="dou-paragraph" >O PERFIL TOXICOLÓGICO FOI CONSIDERADO EQUIVALENTE AO PRODUTO TÉCNICO DE REFERÊNCIA</p><p class="dou-paragraph" >-----------------------------</p><p class="dou-paragraph" >IHARABRAS S.A INDÚSTRIAS QUÍMICAS - 61.142.550/0001-30</p><p class="dou-paragraph" >FALCON</p><p class="dou-paragraph" >25351.681651/2015-11</p><p class="dou-paragraph" >5066 - PRODUTO FORMULADO NOVO - AVALIAÇÃO TOXICOLÓGICA DE PRODUTO COM INGREDIENTE ATIVO AINDA NÃO REGISTRADO NO PAÍS, 0969243/15-6</p><p class="dou-paragraph" >CATEGORIA 5: PRODUTO IMPROVÁVEL DE CAUSAR DANO AGUDO</p><p class="dou-paragraph" >KYOJIN</p><p class="dou-paragraph" >25351.358418/2015-08</p><p class="dou-paragraph" >5066 - PRODUTO FORMULADO NOVO - AVALIAÇÃO TOXICOLÓGICA DE PRODUTO COM INGREDIENTE ATIVO AINDA NÃO REGISTRADO NO PAÍS, 0516462/15-1</p><p class="dou-paragraph" >CATEGORIA 5: PRODUTO IMPROVÁVEL DE CAUSAR DANO AGUDO</p><p class="dou-paragraph" >25351.177376/2014-05</p><p class="dou-paragraph" >5066 - PRODUTO FORMULADO NOVO - AVALIAÇÃO TOXICOLÓGICA DE PRODUTO COM INGREDIENTE ATIVO AINDA NÃO REGISTRADO NO PAÍS, 0241094/14-0</p><p class="dou-paragraph" >YAMATO</p><p class="dou-paragraph" >CATEGORIA 5: PRODUTO IMPROVÁVEL DE CAUSAR DANO AGUDO</p><p class="dou-paragraph" >YAMATO SC</p><p class="dou-paragraph" >25351.681649/2015-12</p><p class="dou-paragraph" >5002 - PRODUTO FORMULADO - AVALIAÇÃO TOXICOLÓGICA DE PRODUTO COM INGREDIENTE ATIVO JÁ REGISTRADO NO PAÍS, 0969241/15-0</p><p class="dou-paragraph" >CATEGORIA 5: PRODUTO IMPROVÁVEL DE CAUSAR DANO AGUDO</p><p class="dou-paragraph" >-----------------------------</p><p class="dou-paragraph" >NORTOX S/A - 75.263.400/0001-99</p><p class="dou-paragraph" >ABAMECTIN NORTOX 400 WG</p><p class="dou-paragraph" >25351.457204/2014-71</p><p class="dou-paragraph" >5065 - PRODUTO FORMULADO COM BASE EM PRODUTO TÉCNICO EQUIVALENTE, 0636233/14-8</p><p class="dou-paragraph" >CATEGORIA 2: PRODUTO ALTAMENTE TÓXICO</p><p class="dou-paragraph" >DIFENOCONAZOLE TÉCNICO NORTOX IV</p><p class="dou-paragraph" >25351.407452/2018-01</p><p class="dou-paragraph" >5041 - PRODUTO TÉCNICO EQUIVALENTE, 0579052/18-1</p><p class="dou-paragraph" >O PERFIL TOXICOLÓGICO FOI CONSIDERADO EQUIVALENTE AO PRODUTO TÉCNICO DE REFERÊNCIA</p><p class="dou-paragraph" >FIPRONIL NORTOX WG</p><p class="dou-paragraph" >25351.005694/2013-22</p><p class="dou-paragraph" >5065 - PRODUTO FORMULADO COM BASE EM PRODUTO TÉCNICO EQUIVALENTE, 0008311/13-9</p><p class="dou-paragraph" >CATEGORIA 3: PRODUTO MEDIANAMENTE TÓXICO</p><p class="dou-paragraph" >-----------------------------</p><p class="dou-paragraph" >TAGROS BRASIL COMÉRCIO DE PRODUTOS QUÍMICOS LTDA - 21.545.388/0001-86</p><p class="dou-paragraph" >DIFENOCONAZOLE TÉCNICO TAGROS</p><p class="dou-paragraph" >25351.076835/2016-91</p><p class="dou-paragraph" >5041 - PRODUTO TÉCNICO EQUIVALENTE, 1783108/16-3</p><p class="dou-paragraph" >O PERFIL TOXICOLÓGICO FOI CONSIDERADO EQUIVALENTE AO PRODUTO TÉCNICO DE REFERÊNCIA</p><p class="dou-paragraph" >-----------------------------</p><p class="dou-paragraph" >YONON BIOCIENCIAS E DEFENSIVOS AGRICOLAS LTDA - 24.941.471/0001-62</p><p class="dou-paragraph" >SURVEY 250 FS</p><p class="dou-paragraph" >25351.367758/2013-69</p><p class="dou-paragraph" >5065 - PRODUTO FORMULADO COM BASE EM PRODUTO TÉCNICO EQUIVALENTE, 0517047/13-8</p><p class="dou-paragraph" >CATEGORIA 3: PRODUTO MEDIANAMENTE TÓXICO</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO -RE Nº 732, DE 12 DE MARÇO DE 2020
 
+O Gerente-Geral de Toxicologia no uso das atribuições que lhe confere o art. 149, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º** Aprovar os atos de avaliação toxicológica para fins de registro de produtos agrotóxicos, componentes e afins, identificados no anexo, com o respectivo resultado da análise.
+
+**Art. 2º** A publicação do extrato deste informe de avaliação toxicológica não exime a requerente do cumprimento das demais avaliações procedidas pelos órgãos responsáveis pelas áreas de agricultura e de meio ambiente, conforme legislação vigente no país, aplicável ao objeto do requerimento.
+
+**Art. 3º** Esta Resolução entra em vigor na data de sua publicação.
+
+CARLOS ALEXANDRE OLIVEIRA GOMES
+
+## ANEXO
+
+RAZÃO SOCIAL/CNPJ
+
+MARCA COMERCIAL
+
+NÚMERO DO PROCESSO
+
+PETIÇÃO(ÕES)/EXPEDIENTE(S)
+
+CLASSIFICAÇÃO TOXICOLÓGICA
+
+-----------------------------
+
+ADAMA BRASIL S/A - 02.290.510/0001-76
+
+DIFENOCONAZOL TÉCNICO ADAMA
+
+25351.523819/2015-58
+
+5041 - PRODUTO TÉCNICO EQUIVALENTE, 0761292/15-3
+
+O PERFIL TOXICOLÓGICO FOI CONSIDERADO EQUIVALENTE AO PRODUTO TÉCNICO DE REFERÊNCIA
+
+-----------------------------
+
+AGRO IMPORT DO BRASIL LTDA - 05.625.220/0001-24
+
+MEGASATO 480 SL
+
+25351.552446/2014-77
+
+5065 - PRODUTO FORMULADO COM BASE EM PRODUTO TÉCNICO EQUIVALENTE, 0769173/14-4
+
+CATEGORIA 2: PRODUTO ALTAMENTE TÓXICO
+
+-----------------------------
+
+CCAB AGRO S.A. - 08.938.255/0001-01
+
+DIFENOCONAZOLE TÉCNICO CCAB
+
+25351.065595/2016-81
+
+5041 - PRODUTO TÉCNICO EQUIVALENTE, 1758970/16-3
+
+O PERFIL TOXICOLÓGICO FOI CONSIDERADO EQUIVALENTE AO PRODUTO TÉCNICO DE REFERÊNCIA
+
+TIOFANATO CCAB 500 SC
+
+25351.788527/2014-31
+
+5065 - PRODUTO FORMULADO COM BASE EM PRODUTO TÉCNICO EQUIVALENTE, 1161204/14-5
+
+CATEGORIA 4 - PRODUTO POUCO TÓXICO
+
+-----------------------------
+
+CROPCHEM LTDA - 03.625.679/0001-00
+
+DIFENOCONAZOLE TÉCNICO CROPCHEM II
+
+25351.042772/2017-03
+
+5041 - PRODUTO TÉCNICO EQUIVALENTE, 0126914/17-1
+
+O PERFIL TOXICOLÓGICO FOI CONSIDERADO EQUIVALENTE AO PRODUTO TÉCNICO DE REFERÊNCIA
+
+-----------------------------
+
+IHARABRAS S.A INDÚSTRIAS QUÍMICAS - 61.142.550/0001-30
+
+FALCON
+
+25351.681651/2015-11
+
+5066 - PRODUTO FORMULADO NOVO - AVALIAÇÃO TOXICOLÓGICA DE PRODUTO COM INGREDIENTE ATIVO AINDA NÃO REGISTRADO NO PAÍS, 0969243/15-6
+
+CATEGORIA 5: PRODUTO IMPROVÁVEL DE CAUSAR DANO AGUDO
+
+KYOJIN
+
+25351.358418/2015-08
+
+5066 - PRODUTO FORMULADO NOVO - AVALIAÇÃO TOXICOLÓGICA DE PRODUTO COM INGREDIENTE ATIVO AINDA NÃO REGISTRADO NO PAÍS, 0516462/15-1
+
+CATEGORIA 5: PRODUTO IMPROVÁVEL DE CAUSAR DANO AGUDO
+
+25351.177376/2014-05
+
+5066 - PRODUTO FORMULADO NOVO - AVALIAÇÃO TOXICOLÓGICA DE PRODUTO COM INGREDIENTE ATIVO AINDA NÃO REGISTRADO NO PAÍS, 0241094/14-0
+
+YAMATO
+
+CATEGORIA 5: PRODUTO IMPROVÁVEL DE CAUSAR DANO AGUDO
+
+YAMATO SC
+
+25351.681649/2015-12
+
+5002 - PRODUTO FORMULADO - AVALIAÇÃO TOXICOLÓGICA DE PRODUTO COM INGREDIENTE ATIVO JÁ REGISTRADO NO PAÍS, 0969241/15-0
+
+CATEGORIA 5: PRODUTO IMPROVÁVEL DE CAUSAR DANO AGUDO
+
+-----------------------------
+
+NORTOX S/A - 75.263.400/0001-99
+
+ABAMECTIN NORTOX 400 WG
+
+25351.457204/2014-71
+
+5065 - PRODUTO FORMULADO COM BASE EM PRODUTO TÉCNICO EQUIVALENTE, 0636233/14-8
+
+CATEGORIA 2: PRODUTO ALTAMENTE TÓXICO
+
+DIFENOCONAZOLE TÉCNICO NORTOX IV
+
+25351.407452/2018-01
+
+5041 - PRODUTO TÉCNICO EQUIVALENTE, 0579052/18-1
+
+O PERFIL TOXICOLÓGICO FOI CONSIDERADO EQUIVALENTE AO PRODUTO TÉCNICO DE REFERÊNCIA
+
+FIPRONIL NORTOX WG
+
+25351.005694/2013-22
+
+5065 - PRODUTO FORMULADO COM BASE EM PRODUTO TÉCNICO EQUIVALENTE, 0008311/13-9
+
+CATEGORIA 3: PRODUTO MEDIANAMENTE TÓXICO
+
+-----------------------------
+
+TAGROS BRASIL COMÉRCIO DE PRODUTOS QUÍMICOS LTDA - 21.545.388/0001-86
+
+DIFENOCONAZOLE TÉCNICO TAGROS
+
+25351.076835/2016-91
+
+5041 - PRODUTO TÉCNICO EQUIVALENTE, 1783108/16-3
+
+O PERFIL TOXICOLÓGICO FOI CONSIDERADO EQUIVALENTE AO PRODUTO TÉCNICO DE REFERÊNCIA
+
+-----------------------------
+
+YONON BIOCIENCIAS E DEFENSIVOS AGRICOLAS LTDA - 24.941.471/0001-62
+
+SURVEY 250 FS
+
+25351.367758/2013-69
+
+5065 - PRODUTO FORMULADO COM BASE EM PRODUTO TÉCNICO EQUIVALENTE, 0517047/13-8
+
+CATEGORIA 3: PRODUTO MEDIANAMENTE TÓXICO

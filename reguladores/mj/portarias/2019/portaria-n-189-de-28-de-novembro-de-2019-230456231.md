@@ -12,12 +12,295 @@ edicao: "231"
 fonte: "https://www.in.gov.br/web/dou/-/portaria-n-189-de-28-de-novembro-de-2019-230456231"
 sha256_html_fonte: 0fae4c88dd9f70b92401051bc5bfd0b9393ff70305bb03b8789c17fbc8ac503e
 baixado_em: 2026-10-27
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # PORTARIA Nº 189, DE 28 DE NOVEMBRO DE 2019
 
-<div class="texto-dou"><p class="identifica">PORTARIA Nº 189, DE 28 DE NOVEMBRO DE 2019</p><p class="dou-paragraph" >A Coordenadora de Política de Classificação Indicativa, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 1.189, de 03 de agosto de 2018 e na Portaria DPJUS nº 1 de 22 de abril de 2019, resolve classificar:</p><p class="dou-paragraph" >Filme: GIRL (Bélgica - 2019)</p><p class="dou-paragraph" >Diretor(es): Lukas Dhont</p><p class="dou-paragraph" >Distribuidor(es): NETFLIX</p><p class="dou-paragraph" >Classificação Pretendida: não recomendado para menores de 16 (dezesseis) anos</p><p class="dou-paragraph" >Gênero: Drama</p><p class="dou-paragraph" >Classificação Atribuída: não recomendado para menores de 16 (dezesseis) anos</p><p class="dou-paragraph" >Contém: Violência , Conteúdo Sexual e Temas Sensíveis</p><p class="dou-paragraph" >Processo: 08017.001393/2019-10</p><p class="dou-paragraph" >Filme: JUMANJI - PRÓXIMA FASE (JUMANJI - NEXT LEVEL, Estados Unidos da América - 2019)</p><p class="dou-paragraph" >Produtor(es): Ted Field</p><p class="dou-paragraph" >Diretor(es): Jake Kasdan</p><p class="dou-paragraph" >Distribuidor(es): COLUMBIA TRISTAR FILMES DO BRASIL LTDA.</p><p class="dou-paragraph" >Classificação Pretendida: não recomendado para menores de 12 (doze) anos</p><p class="dou-paragraph" >Gênero: Aventura/Comédia</p><p class="dou-paragraph" >Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p><p class="dou-paragraph" >Contém: Violência Fantasiosa e Linguagem Imprópria</p><p class="dou-paragraph" >Processo: 08017.001642/2019-77</p><p class="dou-paragraph" >Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI</p><p class="dou-paragraph" >Filme: O REI (THE KING - 2019)</p><p class="dou-paragraph" >Diretor(es): David Michôd</p><p class="dou-paragraph" >Distribuidor(es): NETFLIX</p><p class="dou-paragraph" >Classificação Pretendida: não recomendado para menores de 18 (dezoito) anos</p><p class="dou-paragraph" >Gênero: Drama</p><p class="dou-paragraph" >Classificação Atribuída: não recomendado para menores de 16 (dezesseis) anos</p><p class="dou-paragraph" >Contém: Conteúdo Sexual , Violência Extrema e Drogas Lícitas</p><p class="dou-paragraph" >Processo: 08017.001648/2019-44</p><p class="dou-paragraph" >Filme: SIERRA BURGESS É UMA LOSER (SIERRA BURGESS IS A LOSER, Estados Unidos da América - 2018)</p><p class="dou-paragraph" >Diretor(es): Ian Samuels</p><p class="dou-paragraph" >Distribuidor(es): NETFLIX</p><p class="dou-paragraph" >Classificação Pretendida: não recomendado para menores de 12 (doze) anos</p><p class="dou-paragraph" >Gênero: Comédia</p><p class="dou-paragraph" >Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p><p class="dou-paragraph" >Contém: Drogas , Violência e Linguagem Imprópria</p><p class="dou-paragraph" >Processo: 08017.001674/2019-72</p><p class="dou-paragraph" >Filme: WESTERN STARS (Estados Unidos da América - 2019)</p><p class="dou-paragraph" >Produtor(es): Barbara Carr</p><p class="dou-paragraph" >Diretor(es): Bruce Springsteen/Thom Zimmy</p><p class="dou-paragraph" >Distribuidor(es): Warner Bros. (South), Inc.</p><p class="dou-paragraph" >Classificação Pretendida: livre</p><p class="dou-paragraph" >Gênero: Musical</p><p class="dou-paragraph" >Classificação Atribuída: não recomendado para menores de 10 (dez) anos</p><p class="dou-paragraph" >Contém: Drogas Lícitas</p><p class="dou-paragraph" >Processo: 08017.001718/2019-64</p><p class="dou-paragraph" >Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI</p><p class="dou-paragraph" >Filme: KLAUS (Espanha - 2019)</p><p class="dou-paragraph" >Diretor(es): Sergio Pablos</p><p class="dou-paragraph" >Distribuidor(es): NETFLIX</p><p class="dou-paragraph" >Classificação Pretendida: livre</p><p class="dou-paragraph" >Gênero: Animação</p><p class="dou-paragraph" >Classificação Atribuída: não recomendado para menores de 10 (dez) anos</p><p class="dou-paragraph" >Contém: Violência e Linguagem Imprópria</p><p class="dou-paragraph" >Processo: 08017.001722/2019-22</p><p class="dou-paragraph" >Filme: UM PASSADO DE PRESENTE (THE KNIGHT BEFORE CHRISTMAS, Estados Unidos da América - 2019)</p><p class="dou-paragraph" >Diretor(es): Monika Mitchell</p><p class="dou-paragraph" >Distribuidor(es): NETFLIX</p><p class="dou-paragraph" >Classificação Pretendida: não recomendado para menores de 10 (dez) anos</p><p class="dou-paragraph" >Gênero: Comédia/Romance</p><p class="dou-paragraph" >Classificação Atribuída: não recomendado para menores de 10 (dez) anos</p><p class="dou-paragraph" >Contém: Violência</p><p class="dou-paragraph" >Processo: 08017.001748/2019-71</p><p class="dou-paragraph" >Trailer: KURSK (Bélgica / França / Luxemburgo - 2019)</p><p class="dou-paragraph" >Produtor(es): Ariel Zeitoun</p><p class="dou-paragraph" >Diretor(es): Thomas Vinterberg</p><p class="dou-paragraph" >Distribuidor(es): SM Distribuidora de Filmes Ltda</p><p class="dou-paragraph" >Classificação Pretendida: não recomendado para menores de 10 (dez) anos</p><p class="dou-paragraph" >Gênero: Drama/Ação</p><p class="dou-paragraph" >Classificação Atribuída: não recomendado para menores de 10 (dez) anos</p><p class="dou-paragraph" >Contém: Violência</p><p class="dou-paragraph" >Processo: 08017.001762/2019-74</p><p class="dou-paragraph" >Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI</p><p class="dou-paragraph" >Trailer: SOUL (Estados Unidos da América - 2019)</p><p class="dou-paragraph" >Diretor(es): Pete Docter/Kemp Powers</p><p class="dou-paragraph" >Distribuidor(es): The Walt Disney Company (Brasil) Ltda.</p><p class="dou-paragraph" >Classificação Pretendida: livre</p><p class="dou-paragraph" >Gênero: Animação</p><p class="dou-paragraph" >Classificação Atribuída: livre</p><p class="dou-paragraph" >Processo: 08017.001763/2019-19</p><p class="dou-paragraph" >Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI</p><p class="dou-paragraph" >Trailer: UM ESPIÃO ANIMAL - TRAILER 3 (SPIES IN DISGUISE, Estados Unidos da América - 2019)</p><p class="dou-paragraph" >Diretor(es): Nick Bruno/Troy Quane</p><p class="dou-paragraph" >Distribuidor(es): Fox Film do Brasil Ltda.</p><p class="dou-paragraph" >Classificação Pretendida: livre</p><p class="dou-paragraph" >Gênero: Animação</p><p class="dou-paragraph" >Classificação Atribuída: livre</p><p class="dou-paragraph" >Contém: Violência Fantasiosa</p><p class="dou-paragraph" >Processo: 08017.001764/2019-63</p><p class="dou-paragraph" >Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI</p><p class="dou-paragraph" >Trailer: KING`S MAN - A ORIGEM - TRAILER 2 (THE KING`S MAN, Estados Unidos da América - 2019)</p><p class="dou-paragraph" >Diretor(es): Matthew Vaughn</p><p class="dou-paragraph" >Distribuidor(es): Fox Film do Brasil Ltda.</p><p class="dou-paragraph" >Classificação Pretendida: não recomendado para menores de 10 (dez) anos</p><p class="dou-paragraph" >Gênero: Ação</p><p class="dou-paragraph" >Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p><p class="dou-paragraph" >Contém: Violência</p><p class="dou-paragraph" >Processo: 08017.001765/2019-16</p><p class="dou-paragraph" >Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI</p><p class="dou-paragraph" >Trailer: JOJO RABBIT - TRAILER 2 (JOJO RABBIT, Estados Unidos da América - 2019)</p><p class="dou-paragraph" >Diretor(es): Taika Waititi</p><p class="dou-paragraph" >Distribuidor(es): Fox Film do Brasil Ltda.</p><p class="dou-paragraph" >Classificação Pretendida: não recomendado para menores de 10 (dez) anos</p><p class="dou-paragraph" >Gênero: Drama/Guerra</p><p class="dou-paragraph" >Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p><p class="dou-paragraph" >Contém: Violência e Temas Sensíveis</p><p class="dou-paragraph" >Processo: 08017.001766/2019-52</p><p class="dou-paragraph" >Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI</p><p class="dou-paragraph" >Trailer: STAR WARS - A ASCENÇÃO SKYWALKER - TRAILER 2 (STAR WARS - THE RISE OF SKYWALKER, Estados Unidos da América - 2019)</p><p class="dou-paragraph" >Diretor(es): J.J. Abrams</p><p class="dou-paragraph" >Distribuidor(es): The Walt Disney Company (Brasil) Ltda.</p><p class="dou-paragraph" >Classificação Pretendida: não recomendado para menores de 10 (dez) anos</p><p class="dou-paragraph" >Gênero: Ação/Ficção Científica</p><p class="dou-paragraph" >Classificação Atribuída: não recomendado para menores de 10 (dez) anos</p><p class="dou-paragraph" >Contém: Violência</p><p class="dou-paragraph" >Processo: 08017.001768/2019-41</p><p class="dou-paragraph" >Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI</p><p class="dou-paragraph" >Trailer: O CHAMADO DA FLORESTA (THE CALL OF THE WILD, Estados Unidos da América - 2019)</p><p class="dou-paragraph" >Diretor(es): Chris Sanders</p><p class="dou-paragraph" >Distribuidor(es): The Walt Disney Company (Brasil) Ltda.</p><p class="dou-paragraph" >Classificação Pretendida: não recomendado para menores de 10 (dez) anos</p><p class="dou-paragraph" >Gênero: Aventura</p><p class="dou-paragraph" >Classificação Atribuída: livre</p><p class="dou-paragraph" >Processo: 08017.001769/2019-96</p><p class="dou-paragraph" >Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI</p><p class="dou-paragraph" >Trailer: O PREÇO DA VERDADE - DARK WATERS (DARK WATERS, Estados Unidos da América - 2019)</p><p class="dou-paragraph" >Produtor(es): Mark Ruffalo/Christine Vachon/Pamela Koffler</p><p class="dou-paragraph" >Diretor(es): Todd Haynes</p><p class="dou-paragraph" >Distribuidor(es): SM Distribuidora de Filmes Ltda</p><p class="dou-paragraph" >Classificação Pretendida: não recomendado para menores de 10 (dez) anos</p><p class="dou-paragraph" >Gênero: Drama</p><p class="dou-paragraph" >Classificação Atribuída: não recomendado para menores de 10 (dez) anos</p><p class="dou-paragraph" >Contém: Violência e Temas Sensíveis</p><p class="dou-paragraph" >Processo: 08017.001777/2019-32</p><p class="dou-paragraph" >Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI</p><p class="dou-paragraph" >Trailer: A ILHA DA FANTASIA - 2020 (FANTASY ISLAND, Estados Unidos da América - 2019)</p><p class="dou-paragraph" >Produtor(es): Jason Blum</p><p class="dou-paragraph" >Diretor(es): Jeff Wadlow</p><p class="dou-paragraph" >Distribuidor(es): COLUMBIA TRISTAR FILMES DO BRASIL LTDA.</p><p class="dou-paragraph" >Classificação Pretendida: livre</p><p class="dou-paragraph" >Gênero: Terror</p><p class="dou-paragraph" >Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p><p class="dou-paragraph" >Contém: Violência , Medo e Drogas Lícitas</p><p class="dou-paragraph" >Processo: 08017.001779/2019-21</p><p class="dou-paragraph" >Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI</p><p class="assina">PATRÍCIA GRASSI OSÓRIO</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+PORTARIA Nº 189, DE 28 DE NOVEMBRO DE 2019
 
+A Coordenadora de Política de Classificação Indicativa, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 1.189, de 03 de agosto de 2018 e na Portaria DPJUS nº 1 de 22 de abril de 2019, resolve classificar:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+Filme: GIRL (Bélgica - 2019)
+
+Diretor(es): Lukas Dhont
+
+Distribuidor(es): NETFLIX
+
+Classificação Pretendida: não recomendado para menores de 16 (dezesseis) anos
+
+Gênero: Drama
+
+Classificação Atribuída: não recomendado para menores de 16 (dezesseis) anos
+
+Contém: Violência , Conteúdo Sexual e Temas Sensíveis
+
+Processo: 08017.001393/2019-10
+
+Filme: JUMANJI - PRÓXIMA FASE (JUMANJI - NEXT LEVEL, Estados Unidos da América - 2019)
+
+Produtor(es): Ted Field
+
+Diretor(es): Jake Kasdan
+
+Distribuidor(es): COLUMBIA TRISTAR FILMES DO BRASIL LTDA.
+
+Classificação Pretendida: não recomendado para menores de 12 (doze) anos
+
+Gênero: Aventura/Comédia
+
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
+
+Contém: Violência Fantasiosa e Linguagem Imprópria
+
+Processo: 08017.001642/2019-77
+
+Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI
+
+Filme: O REI (THE KING - 2019)
+
+Diretor(es): David Michôd
+
+Distribuidor(es): NETFLIX
+
+Classificação Pretendida: não recomendado para menores de 18 (dezoito) anos
+
+Gênero: Drama
+
+Classificação Atribuída: não recomendado para menores de 16 (dezesseis) anos
+
+Contém: Conteúdo Sexual , Violência Extrema e Drogas Lícitas
+
+Processo: 08017.001648/2019-44
+
+Filme: SIERRA BURGESS É UMA LOSER (SIERRA BURGESS IS A LOSER, Estados Unidos da América - 2018)
+
+Diretor(es): Ian Samuels
+
+Distribuidor(es): NETFLIX
+
+Classificação Pretendida: não recomendado para menores de 12 (doze) anos
+
+Gênero: Comédia
+
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
+
+Contém: Drogas , Violência e Linguagem Imprópria
+
+Processo: 08017.001674/2019-72
+
+Filme: WESTERN STARS (Estados Unidos da América - 2019)
+
+Produtor(es): Barbara Carr
+
+Diretor(es): Bruce Springsteen/Thom Zimmy
+
+Distribuidor(es): Warner Bros. (South), Inc.
+
+Classificação Pretendida: livre
+
+Gênero: Musical
+
+Classificação Atribuída: não recomendado para menores de 10 (dez) anos
+
+Contém: Drogas Lícitas
+
+Processo: 08017.001718/2019-64
+
+Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI
+
+Filme: KLAUS (Espanha - 2019)
+
+Diretor(es): Sergio Pablos
+
+Distribuidor(es): NETFLIX
+
+Classificação Pretendida: livre
+
+Gênero: Animação
+
+Classificação Atribuída: não recomendado para menores de 10 (dez) anos
+
+Contém: Violência e Linguagem Imprópria
+
+Processo: 08017.001722/2019-22
+
+Filme: UM PASSADO DE PRESENTE (THE KNIGHT BEFORE CHRISTMAS, Estados Unidos da América - 2019)
+
+Diretor(es): Monika Mitchell
+
+Distribuidor(es): NETFLIX
+
+Classificação Pretendida: não recomendado para menores de 10 (dez) anos
+
+Gênero: Comédia/Romance
+
+Classificação Atribuída: não recomendado para menores de 10 (dez) anos
+
+Contém: Violência
+
+Processo: 08017.001748/2019-71
+
+Trailer: KURSK (Bélgica / França / Luxemburgo - 2019)
+
+Produtor(es): Ariel Zeitoun
+
+Diretor(es): Thomas Vinterberg
+
+Distribuidor(es): SM Distribuidora de Filmes Ltda
+
+Classificação Pretendida: não recomendado para menores de 10 (dez) anos
+
+Gênero: Drama/Ação
+
+Classificação Atribuída: não recomendado para menores de 10 (dez) anos
+
+Contém: Violência
+
+Processo: 08017.001762/2019-74
+
+Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI
+
+Trailer: SOUL (Estados Unidos da América - 2019)
+
+Diretor(es): Pete Docter/Kemp Powers
+
+Distribuidor(es): The Walt Disney Company (Brasil) Ltda.
+
+Classificação Pretendida: livre
+
+Gênero: Animação
+
+Classificação Atribuída: livre
+
+Processo: 08017.001763/2019-19
+
+Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI
+
+Trailer: UM ESPIÃO ANIMAL - TRAILER 3 (SPIES IN DISGUISE, Estados Unidos da América - 2019)
+
+Diretor(es): Nick Bruno/Troy Quane
+
+Distribuidor(es): Fox Film do Brasil Ltda.
+
+Classificação Pretendida: livre
+
+Gênero: Animação
+
+Classificação Atribuída: livre
+
+Contém: Violência Fantasiosa
+
+Processo: 08017.001764/2019-63
+
+Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI
+
+Trailer: KING`S MAN - A ORIGEM - TRAILER 2 (THE KING`S MAN, Estados Unidos da América - 2019)
+
+Diretor(es): Matthew Vaughn
+
+Distribuidor(es): Fox Film do Brasil Ltda.
+
+Classificação Pretendida: não recomendado para menores de 10 (dez) anos
+
+Gênero: Ação
+
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
+
+Contém: Violência
+
+Processo: 08017.001765/2019-16
+
+Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI
+
+Trailer: JOJO RABBIT - TRAILER 2 (JOJO RABBIT, Estados Unidos da América - 2019)
+
+Diretor(es): Taika Waititi
+
+Distribuidor(es): Fox Film do Brasil Ltda.
+
+Classificação Pretendida: não recomendado para menores de 10 (dez) anos
+
+Gênero: Drama/Guerra
+
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
+
+Contém: Violência e Temas Sensíveis
+
+Processo: 08017.001766/2019-52
+
+Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI
+
+Trailer: STAR WARS - A ASCENÇÃO SKYWALKER - TRAILER 2 (STAR WARS - THE RISE OF SKYWALKER, Estados Unidos da América - 2019)
+
+Diretor(es): J.J. Abrams
+
+Distribuidor(es): The Walt Disney Company (Brasil) Ltda.
+
+Classificação Pretendida: não recomendado para menores de 10 (dez) anos
+
+Gênero: Ação/Ficção Científica
+
+Classificação Atribuída: não recomendado para menores de 10 (dez) anos
+
+Contém: Violência
+
+Processo: 08017.001768/2019-41
+
+Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI
+
+Trailer: O CHAMADO DA FLORESTA (THE CALL OF THE WILD, Estados Unidos da América - 2019)
+
+Diretor(es): Chris Sanders
+
+Distribuidor(es): The Walt Disney Company (Brasil) Ltda.
+
+Classificação Pretendida: não recomendado para menores de 10 (dez) anos
+
+Gênero: Aventura
+
+Classificação Atribuída: livre
+
+Processo: 08017.001769/2019-96
+
+Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI
+
+Trailer: O PREÇO DA VERDADE - DARK WATERS (DARK WATERS, Estados Unidos da América - 2019)
+
+Produtor(es): Mark Ruffalo/Christine Vachon/Pamela Koffler
+
+Diretor(es): Todd Haynes
+
+Distribuidor(es): SM Distribuidora de Filmes Ltda
+
+Classificação Pretendida: não recomendado para menores de 10 (dez) anos
+
+Gênero: Drama
+
+Classificação Atribuída: não recomendado para menores de 10 (dez) anos
+
+Contém: Violência e Temas Sensíveis
+
+Processo: 08017.001777/2019-32
+
+Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI
+
+Trailer: A ILHA DA FANTASIA - 2020 (FANTASY ISLAND, Estados Unidos da América - 2019)
+
+Produtor(es): Jason Blum
+
+Diretor(es): Jeff Wadlow
+
+Distribuidor(es): COLUMBIA TRISTAR FILMES DO BRASIL LTDA.
+
+Classificação Pretendida: livre
+
+Gênero: Terror
+
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
+
+Contém: Violência , Medo e Drogas Lícitas
+
+Processo: 08017.001779/2019-21
+
+Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI
+
+PATRÍCIA GRASSI OSÓRIO

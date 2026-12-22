@@ -12,12 +12,255 @@ edicao: "137"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-2.505-de-16-de-julho-de-2020-267506489"
 sha256_html_fonte: 334ed62374a4ac5c0289bb9e2b461359b0eecffc570b7976f7c124b659e8462c
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 2.505, DE 16 DE JULHO DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE Nº 2.505, DE 16 DE JULHO DE 2020</p><p class="dou-paragraph" >O Gerente de Produtos de Higiene, Perfumes, Cosméticos e Saneantes no uso das atribuições que lhe confere o art. 164, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art.1º Cancelar os processos dos produtos de higiene pessoal, perfumes e cosméticos, conforme relação anexa.</p><p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">ITAMAR DE FALCO JÚNIOR</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >NOME DA EMPRESA/ AUTORIZAÇÃO</p><p class="dou-paragraph" >NOME DO PRODUTO E MARCA</p><p class="dou-paragraph" >NUMERO DE PROCESSO</p><p class="dou-paragraph" >____________________________________</p><p class="dou-paragraph" >AODE COSMETICS LTDA ME/4.00954-0</p><p class="dou-paragraph" >GEL ANTISSÉPTICO HIGIENIZADOR DAS MÃOS</p><p class="dou-paragraph" >25351.175749/2020-11</p><p class="dou-paragraph" >-------------------------------</p><p class="dou-paragraph" >AGUSS INDUSTRIA E COMERCIO DE COSMETICOS LTDA -ME / 2.05314-4</p><p class="dou-paragraph" >JACQUES JANINE - GEL ANTISSÉPTICO HIGIENIZADOR DE MAÕS</p><p class="dou-paragraph" >25351.286145/2020-91</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >BORO COMÉRCIO E INDÚSTRIA LTDA/2.00535-6</p><p class="dou-paragraph" >ÁLCOOL EM GEL 70 SONHO DOS PES</p><p class="dou-paragraph" >25351.464022/2020-05</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >CISNE COSMETICS INDUSTRIA LTDA-EPP / 4.00483-2</p><p class="dou-paragraph" >ULTRA LISS 1 L. LUAR COSMETICS</p><p class="dou-paragraph" >25351.400445/2019-55</p><p class="dou-paragraph" >----------------------</p><p class="dou-paragraph" >COLLECTION INDÚSTRIA E COMÉRCIO LTDA / 2012143</p><p class="dou-paragraph" >PROGRESSIVA MASCULINA DON JUAN BARBA FORTE</p><p class="dou-paragraph" >25351.375746/2016-15</p><p class="dou-paragraph" >----------------------------------</p><p class="dou-paragraph" >D FLORENCE INDUSTRIA E COMÉRCIO DE COSMÉTICOS LTDA ME/4.00815-0</p><p class="dou-paragraph" >ACQUADERM LOÇÃO HIDRATANTE CORRELATO PARA HIGIENIZAÇÃO DA PELE C/POLIHEXANIDA 0,3% Q-CURE SOLUÇÕES DERMATOLÓGICAS</p><p class="dou-paragraph" >25351.491575/2019-99</p><p class="dou-paragraph" >----------------------------------</p><p class="dou-paragraph" >ESSENCIALL CARE COSMETICOS LTDA - ME/2.07849-6</p><p class="dou-paragraph" >GEL ANTISSÉPTICO E HIDRATANTE THAT GIRL</p><p class="dou-paragraph" >25351.299160/2020-07</p><p class="dou-paragraph" >-----------------------------------</p><p class="dou-paragraph" >GABRIELA DE OLIVEIRA CORREA COSMÉTICOS - LTDA / 4.00509-3</p><p class="dou-paragraph" >REALINHAMENTO TERMICO GOLD LISS SOUPLELISS PROFESSIONAL</p><p class="dou-paragraph" >25351.212448/2019-33</p><p class="dou-paragraph" >SELANTE TÉRMICO GOLD POWER SOUPLELISS PROFESSIONAL</p><p class="dou-paragraph" >25351.345301/2019-29</p><p class="dou-paragraph" >----------------------------------</p><p class="dou-paragraph" >HAIR VIP BRASIL COSMETICOS LTDA ME/2.09254-2</p><p class="dou-paragraph" >ÁLCOOL GEL ANTISSÉPTICO</p><p class="dou-paragraph" >25351.194529/2020-88</p><p class="dou-paragraph" >----------------------------------</p><p class="dou-paragraph" >HEQUILIBRIUM IND. E COMÉRCIO DE COSMÉTICO / 2.05639-8</p><p class="dou-paragraph" >THERMO KERATIM EXPORT CACAU</p><p class="dou-paragraph" >25351.277624/2018-00</p><p class="dou-paragraph" >TRATAMENTO TÉRMICO EXPORT COFFEE</p><p class="dou-paragraph" >25351.277634/2018-37</p><p class="dou-paragraph" >---------------------------------</p><p class="dou-paragraph" >INDUSTRIA COMERCIO IMPORTACAO E EXPORTACAO DE COSMETICOS BRAZIL BOTHANICO LTDA - ME/2.05467-3</p><p class="dou-paragraph" >GEL ANTISSÉPTICO DOUTOR BOTHÂNICO</p><p class="dou-paragraph" >25351.262691/2020-36</p><p class="dou-paragraph" >----------------------------------</p><p class="dou-paragraph" >INDUSTRIA DE COSMÉTICOS EVIDENCY LTDA ME / 2.02372-5</p><p class="dou-paragraph" >PROLIZER</p><p class="dou-paragraph" >25351.556461/2020-35</p><p class="dou-paragraph" >----------------------------------</p><p class="dou-paragraph" >JCS INDUSTRIA COMERCIO IMPORTACAO E EXPORTACAO DE COSMETICOS EIRELI/2.03808-9</p><p class="dou-paragraph" >VISAT HAIR PERFECTLISS ADVANCE FRIZZ CONTROL CONDICIONADOR</p><p class="dou-paragraph" >25351.344507/2020-75</p><p class="dou-paragraph" >----------------------------------</p><p class="dou-paragraph" >L`AROMATIC INDUSTRIA E COMERCIO LTDA/ 2.07009-4</p><p class="dou-paragraph" >DENTIFRÍCIO CARVVO</p><p class="dou-paragraph" >25351.275272/2017-6025351.333827/2020-08</p><p class="dou-paragraph" >----------------------------------</p><p class="dou-paragraph" >L.B.C. - LABORATORIO BRASIL COSMETICOS LTDA - ME</p><p class="dou-paragraph" >BTX QUIABO - REALINHAMENTO CAPILAR - NATURIAM BRAZILIAN COSMETICS</p><p class="dou-paragraph" >25351.612259/2018-86</p><p class="dou-paragraph" >----------------------------------</p><p class="dou-paragraph" >L &amp; S BRASIL ABSOLUT-INDÚSTRIA E COMÉRCIO DE COSMÉTICOS LTDA/2.04636-1</p><p class="dou-paragraph" >GEL ANTISSÉPTICO CLOREXIDINA + ALCOOL SPA DA PELE</p><p class="dou-paragraph" >25351.235340/2020-52</p><p class="dou-paragraph" >GEL ANTISSÉPTICO COM CLOREXIDINA SPAPHARMA</p><p class="dou-paragraph" >25351.190581/2020-65</p><p class="dou-paragraph" >----------------------------------</p><p class="dou-paragraph" >MARY HILL PERFUMES EIRELI / 2.00971-1</p><p class="dou-paragraph" >EURO HEALTH GEL ANTISSÉPTICO PARA AS MÃOS</p><p class="dou-paragraph" >25351.344456/2020-81</p><p class="dou-paragraph" >----------------------------------</p><p class="dou-paragraph" >NATURAL WATER INDÚSTRIA E COMÉRCIO LTDA - ME / 2.05018-2</p><p class="dou-paragraph" >E X COSMETICS - EXPORT CACAU TRATAMENTO CAPILAR</p><p class="dou-paragraph" >25351.580341/2020-59</p><p class="dou-paragraph" >E X COSMETICS - EXPORT COFFEE TRATAMENTO CAPILAR</p><p class="dou-paragraph" >25351.580381/2020-09</p><p class="dou-paragraph" >--------------------</p><p class="dou-paragraph" >ORIGINAL BEAUTY COSMETICOS EIRELI - EPP/2.05968-4</p><p class="dou-paragraph" >GEL ANTISSÉPTICO HIDRATANTE VEGANO BIORENOV</p><p class="dou-paragraph" >25351.262826/2020-63</p><p class="dou-paragraph" >SEMÉLLE HAIR- GEL ANTISSÉPTICO - HIGIENIZADOR DE MÃOS 70</p><p class="dou-paragraph" >25351.361220/2020-18</p><p class="dou-paragraph" >-------------------</p><p class="dou-paragraph" >PATY INDÚSTRIA E COMÉRCIO LTDA ME / 2.04431-1</p><p class="dou-paragraph" >GEL ANTISSÉPTICO INSTANTÂNEO PARA MÃOS IKER</p><p class="dou-paragraph" >25351.145269/2020-17</p><p class="dou-paragraph" >----------------</p><p class="dou-paragraph" >NS PRODUTOS E SISTEMAS DE HIGIENE LTDA / 2.04597-6</p><p class="dou-paragraph" >NIPPODINE DGC 30 - NIPPON CHEMICAL</p><p class="dou-paragraph" >25351.408148/2020-91</p><p class="dou-paragraph" >-----------------------------</p><p class="dou-paragraph" >SHT INDUSTRIA E COMERCIO DE COSMETICOS LTDA /2.09162-4</p><p class="dou-paragraph" >GEL ANTISSÉPTICO HIGIENIZADOR DE MÃOS- JACQUES JANINE</p><p class="dou-paragraph" >25351.213061/2020-38</p><p class="dou-paragraph" >--------------------------</p><p class="dou-paragraph" >SANTE COSMÉTICA INDÚSTRIA LTDA-ME/2.04401-8</p><p class="dou-paragraph" >CREME DE VARIZES VARI CURE</p><p class="dou-paragraph" >25351.221305/2020-56</p><p class="dou-paragraph" >---------------------</p><p class="dou-paragraph" >W.COSMETICOS PROFISSIONAIS LTDA - ME / 2.09589-1</p><p class="dou-paragraph" >PROGRESSIVA MASCULINA /SILKY HAIR</p><p class="dou-paragraph" >25351.485558/2019-12</p><p class="dou-paragraph" >PROGRESSIVA MASCULINA / TWO BROTHERS</p><p class="dou-paragraph" >25351.280415/2019-16</p><p class="dou-paragraph" >----------------------</p><p class="dou-paragraph" >VEDDANTA NEGÓCIOS - EIRELI - ME/2.09554-9</p><p class="dou-paragraph" >ÀLCOOL EM GEL ANTISSÉPTICO EIZZ</p><p class="dou-paragraph" >25351.333827/2020-08</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >VITA VERT IND. COM. DE COSMÉTICOS LTDA / 2.02088-5</p><p class="dou-paragraph" >GEL ANTISSÉPTICO PARA AS MÃOS - ALCOOL 70% VITA VERT</p><p class="dou-paragraph" >25351.208933/2020-46</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 2.505, DE 16 DE JULHO DE 2020
 
+O Gerente de Produtos de Higiene, Perfumes, Cosméticos e Saneantes no uso das atribuições que lhe confere o art. 164, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art.1º** Cancelar os processos dos produtos de higiene pessoal, perfumes e cosméticos, conforme relação anexa.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+ITAMAR DE FALCO JÚNIOR
+
+## ANEXO
+
+NOME DA EMPRESA/ AUTORIZAÇÃO
+
+NOME DO PRODUTO E MARCA
+
+NUMERO DE PROCESSO
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+AODE COSMETICS LTDA ME/4.00954-0
+
+GEL ANTISSÉPTICO HIGIENIZADOR DAS MÃOS
+
+25351.175749/2020-11
+
+-------------------------------
+
+AGUSS INDUSTRIA E COMERCIO DE COSMETICOS LTDA -ME / 2.05314-4
+
+JACQUES JANINE - GEL ANTISSÉPTICO HIGIENIZADOR DE MAÕS
+
+25351.286145/2020-91
+
+--------------------------------------
+
+BORO COMÉRCIO E INDÚSTRIA LTDA/2.00535-6
+
+ÁLCOOL EM GEL 70 SONHO DOS PES
+
+25351.464022/2020-05
+
+-------------------------------------
+
+CISNE COSMETICS INDUSTRIA LTDA-EPP / 4.00483-2
+
+ULTRA LISS 1 L. LUAR COSMETICS
+
+25351.400445/2019-55
+
+----------------------
+
+COLLECTION INDÚSTRIA E COMÉRCIO LTDA / 2012143
+
+PROGRESSIVA MASCULINA DON JUAN BARBA FORTE
+
+25351.375746/2016-15
+
+----------------------------------
+
+D FLORENCE INDUSTRIA E COMÉRCIO DE COSMÉTICOS LTDA ME/4.00815-0
+
+ACQUADERM LOÇÃO HIDRATANTE CORRELATO PARA HIGIENIZAÇÃO DA PELE C/POLIHEXANIDA 0,3% Q-CURE SOLUÇÕES DERMATOLÓGICAS
+
+25351.491575/2019-99
+
+----------------------------------
+
+ESSENCIALL CARE COSMETICOS LTDA - ME/2.07849-6
+
+GEL ANTISSÉPTICO E HIDRATANTE THAT GIRL
+
+25351.299160/2020-07
+
+-----------------------------------
+
+GABRIELA DE OLIVEIRA CORREA COSMÉTICOS - LTDA / 4.00509-3
+
+REALINHAMENTO TERMICO GOLD LISS SOUPLELISS PROFESSIONAL
+
+25351.212448/2019-33
+
+SELANTE TÉRMICO GOLD POWER SOUPLELISS PROFESSIONAL
+
+25351.345301/2019-29
+
+----------------------------------
+
+HAIR VIP BRASIL COSMETICOS LTDA ME/2.09254-2
+
+ÁLCOOL GEL ANTISSÉPTICO
+
+25351.194529/2020-88
+
+----------------------------------
+
+HEQUILIBRIUM IND. E COMÉRCIO DE COSMÉTICO / 2.05639-8
+
+THERMO KERATIM EXPORT CACAU
+
+25351.277624/2018-00
+
+TRATAMENTO TÉRMICO EXPORT COFFEE
+
+25351.277634/2018-37
+
+---------------------------------
+
+INDUSTRIA COMERCIO IMPORTACAO E EXPORTACAO DE COSMETICOS BRAZIL BOTHANICO LTDA - ME/2.05467-3
+
+GEL ANTISSÉPTICO DOUTOR BOTHÂNICO
+
+25351.262691/2020-36
+
+----------------------------------
+
+INDUSTRIA DE COSMÉTICOS EVIDENCY LTDA ME / 2.02372-5
+
+PROLIZER
+
+25351.556461/2020-35
+
+----------------------------------
+
+JCS INDUSTRIA COMERCIO IMPORTACAO E EXPORTACAO DE COSMETICOS EIRELI/2.03808-9
+
+VISAT HAIR PERFECTLISS ADVANCE FRIZZ CONTROL CONDICIONADOR
+
+25351.344507/2020-75
+
+----------------------------------
+
+L`AROMATIC INDUSTRIA E COMERCIO LTDA/ 2.07009-4
+
+DENTIFRÍCIO CARVVO
+
+25351.275272/2017-6025351.333827/2020-08
+
+----------------------------------
+
+L.B.C. - LABORATORIO BRASIL COSMETICOS LTDA - ME
+
+BTX QUIABO - REALINHAMENTO CAPILAR - NATURIAM BRAZILIAN COSMETICS
+
+25351.612259/2018-86
+
+----------------------------------
+
+L & S BRASIL ABSOLUT-INDÚSTRIA E COMÉRCIO DE COSMÉTICOS LTDA/2.04636-1
+
+GEL ANTISSÉPTICO CLOREXIDINA + ALCOOL SPA DA PELE
+
+25351.235340/2020-52
+
+GEL ANTISSÉPTICO COM CLOREXIDINA SPAPHARMA
+
+25351.190581/2020-65
+
+----------------------------------
+
+MARY HILL PERFUMES EIRELI / 2.00971-1
+
+EURO HEALTH GEL ANTISSÉPTICO PARA AS MÃOS
+
+25351.344456/2020-81
+
+----------------------------------
+
+NATURAL WATER INDÚSTRIA E COMÉRCIO LTDA - ME / 2.05018-2
+
+E X COSMETICS - EXPORT CACAU TRATAMENTO CAPILAR
+
+25351.580341/2020-59
+
+E X COSMETICS - EXPORT COFFEE TRATAMENTO CAPILAR
+
+25351.580381/2020-09
+
+--------------------
+
+ORIGINAL BEAUTY COSMETICOS EIRELI - EPP/2.05968-4
+
+GEL ANTISSÉPTICO HIDRATANTE VEGANO BIORENOV
+
+25351.262826/2020-63
+
+SEMÉLLE HAIR- GEL ANTISSÉPTICO - HIGIENIZADOR DE MÃOS 70
+
+25351.361220/2020-18
+
+-------------------
+
+PATY INDÚSTRIA E COMÉRCIO LTDA ME / 2.04431-1
+
+GEL ANTISSÉPTICO INSTANTÂNEO PARA MÃOS IKER
+
+25351.145269/2020-17
+
+----------------
+
+NS PRODUTOS E SISTEMAS DE HIGIENE LTDA / 2.04597-6
+
+NIPPODINE DGC 30 - NIPPON CHEMICAL
+
+25351.408148/2020-91
+
+-----------------------------
+
+SHT INDUSTRIA E COMERCIO DE COSMETICOS LTDA /2.09162-4
+
+GEL ANTISSÉPTICO HIGIENIZADOR DE MÃOS- JACQUES JANINE
+
+25351.213061/2020-38
+
+--------------------------
+
+SANTE COSMÉTICA INDÚSTRIA LTDA-ME/2.04401-8
+
+CREME DE VARIZES VARI CURE
+
+25351.221305/2020-56
+
+---------------------
+
+W.COSMETICOS PROFISSIONAIS LTDA - ME / 2.09589-1
+
+PROGRESSIVA MASCULINA /SILKY HAIR
+
+25351.485558/2019-12
+
+PROGRESSIVA MASCULINA / TWO BROTHERS
+
+25351.280415/2019-16
+
+----------------------
+
+VEDDANTA NEGÓCIOS - EIRELI - ME/2.09554-9
+
+ÀLCOOL EM GEL ANTISSÉPTICO EIZZ
+
+25351.333827/2020-08
+
+------------------------------------
+
+VITA VERT IND. COM. DE COSMÉTICOS LTDA / 2.02088-5
+
+GEL ANTISSÉPTICO PARA AS MÃOS - ALCOOL 70% VITA VERT
+
+25351.208933/2020-46

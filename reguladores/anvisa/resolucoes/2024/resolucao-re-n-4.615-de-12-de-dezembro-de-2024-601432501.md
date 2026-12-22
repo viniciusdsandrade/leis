@@ -12,535 +12,1043 @@ edicao: "240"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-4.615-de-12-de-dezembro-de-2024-601432501"
 sha256_html_fonte: 1d608211a69619e78239451baed5344b6bbdc9948cf3c7ca14913a1841b77f65
 baixado_em: 2026-10-16
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE nº 4.615, DE 12 DE DEZEMBRO DE 2024
 
-<div class="texto-dou"><html>
- <head></head>
- <body>
-  <p class="identifica">RESOLUÇÃO-RE nº 4.615, DE 12 DE DEZEMBRO DE 2024</p>
-  <p class="dou-paragraph" >O COORDENADOR DE AUTORIZAÇÃO DE FUNCIONAMENTO DE EMPRESAS DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no uso das atribuições que lhe confere o art. 144, aliado ao art. 203, I, §1° do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC n° 585, de 10 de dezembro de 2021, resolve:</p>
-  <p class="dou-paragraph" >Art. 1º Alterar a Autorização de Funcionamento das Empresas constantes no anexo desta Resolução.</p>
-  <p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p>
-  <p class="assina">DANIEL MARCOS PEREIRA DOURADO</p>
-  <p class="anexo">ANEXO</p>
-  <p class="dou-paragraph" >UOC BRASIL IMPORTACAO E COMERCIO LTDA / 51.321.234/0001-71</p>
-  <p class="dou-paragraph" >25351.434569/2024-00 / 8304061</p>
-  <p class="dou-paragraph" >ARMAZENAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISTRIBUIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >EXPEDIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >IMPORTAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1656721244</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >BASY QUÍMICA INDUSTRIA E COMÉRCIO LTDA / 00.141.468/0001-04</p>
-  <p class="dou-paragraph" >25025.022049/2003-00 / 3030112</p>
-  <p class="dou-paragraph" >ARMAZENAR: SANEANTE DOMIS.</p>
-  <p class="dou-paragraph" >DISTRIBUIR: SANEANTE DOMIS.</p>
-  <p class="dou-paragraph" >EMBALAR: SANEANTE DOMIS.</p>
-  <p class="dou-paragraph" >EXPEDIR: SANEANTE DOMIS.</p>
-  <p class="dou-paragraph" >FABRICAR: SANEANTE DOMIS.</p>
-  <p class="dou-paragraph" >FRACIONAR: SANEANTE DOMIS.</p>
-  <p class="dou-paragraph" >REEMBALAR: SANEANTE DOMIS.</p>
-  <p class="dou-paragraph" >716 - AFE - ALTERAÇÃO - SANEANTES DOMISSANITÁRIOS - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1411958241</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >RAIA DROGASIL S/A / 61.585.865/0236-07</p>
-  <p class="dou-paragraph" >25351.655159/2010-06 / 0701730</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1663308241</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FARMACIA E DROGARIA DOSE EXTRA LTDA / 18.413.026/0001-27</p>
-  <p class="dou-paragraph" >25351.649998/2014-08 / 7321008</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1643239244</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA DOMFARMA LTDA / 50.744.527/0001-07</p>
-  <p class="dou-paragraph" >25351.483430/2023-09 / 7566829</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1648891241</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >BELLPHARMA MEDICAMENTOS LTDA - ME / 26.089.337/0001-00</p>
-  <p class="dou-paragraph" >25351.311060/2022-10 / 1279670</p>
-  <p class="dou-paragraph" >ARMAZENAR: MEDICAMENTO</p>
-  <p class="dou-paragraph" >DISTRIBUIR: MEDICAMENTO</p>
-  <p class="dou-paragraph" >EXPEDIR: MEDICAMENTO</p>
-  <p class="dou-paragraph" >70798 - AFE - ALTERAÇÃO - MEDICAMENTOS E/OU INSUMOS FARMACÊUTICOS - ENDEREÇO MATRIZ / 1648637248</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >LIANE WELTER FARMACIA LTDA - ME / 09.360.906/0001-91</p>
-  <p class="dou-paragraph" >25351.308018/2014-10 / 7195460</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE PLANTAS MEDICINAIS: -</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1655939246</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIAS PACHECO S/A / 33.438.250/0131-45</p>
-  <p class="dou-paragraph" >25351.149458/2015-11 / 7371959</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1648922244</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >JD COM. DE MEDICAMENTOS LTDA / 18.360.585/0001-16</p>
-  <p class="dou-paragraph" >25351.238240/2015-11 / 7383882</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1643300245</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ARPE MEDICAL REPRESENTACAO, COMERCIO E ASSISTENCIA TECNICA LTDA / 46.798.106/0001-83</p>
-  <p class="dou-paragraph" >25351.518961/2023-11 / 8275718</p>
-  <p class="dou-paragraph" >ARMAZENAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISTRIBUIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >EMBALAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >EXPEDIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >FABRICAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >IMPORTAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >REEMBALAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1656364247</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >EQUILIBRIO FITNESS SUPLEMENTOS LTDA / 22.889.366/0001-04</p>
-  <p class="dou-paragraph" >25351.084150/2023-11 / 7966905</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >MANIPULAÇÃO DE PRODUTOS MAGISTRAIS: -</p>
-  <p class="dou-paragraph" >MANIPULAÇÃO DE PRODUTOS OFICINAIS: -</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 1656017245</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ORTOPEDIA PARANÁ LTDA - ME / 76.183.128/0001-08</p>
-  <p class="dou-paragraph" >25351.638355/2023-11 / 8279004</p>
-  <p class="dou-paragraph" >ARMAZENAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISTRIBUIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >EXPEDIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 1407214241</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIAS PACHECO S/A / 33.438.250/0131-45</p>
-  <p class="dou-paragraph" >25351.149458/2015-11 / 7371959</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 1648939244</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >M. H. DOS SANTOS FARMÁCIA LTDA / 13.454.088/0001-63</p>
-  <p class="dou-paragraph" >25351.198920/2014-11 / 7149274</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >FRACIONAMENTO: -</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1648709249</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ANA CLAUDIA DE MIRANDA OLIVEIRA LTDA / 37.577.357/0001-47</p>
-  <p class="dou-paragraph" >25351.694599/2021-12 / 3106361</p>
-  <p class="dou-paragraph" >ARMAZENAR: SANEANTE DOMIS.</p>
-  <p class="dou-paragraph" >DISTRIBUIR: SANEANTE DOMIS.</p>
-  <p class="dou-paragraph" >EXPEDIR: SANEANTE DOMIS.</p>
-  <p class="dou-paragraph" >714 - AFE - ALTERAÇÃO - SANEANTES DOMISSANITÁRIOS - ENDEREÇO MATRIZ / 1656151243</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA SAO PAULO S.A / 61.412.110/1100-90</p>
-  <p class="dou-paragraph" >25351.155124/2021-13 / 7791398</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 1649033249</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >SUA FARMACIA POPULAR LTDA / 34.792.279/0001-05</p>
-  <p class="dou-paragraph" >25351.090830/2020-13 / 7709329</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1663388245</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA SÃO PAULO S/A. / 61.412.110/0425-83</p>
-  <p class="dou-paragraph" >25351.526019/2014-15 / 7281819</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1648667244</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MASTER DISTRIBUIDORA E SERVICOS LTDA / 55.076.740/0001-01</p>
-  <p class="dou-paragraph" >25351.293731/2024-15 / 3131791</p>
-  <p class="dou-paragraph" >ARMAZENAR: SANEANTE DOMIS.</p>
-  <p class="dou-paragraph" >DISTRIBUIR: SANEANTE DOMIS.</p>
-  <p class="dou-paragraph" >EXPEDIR: SANEANTE DOMIS.</p>
-  <p class="dou-paragraph" >714 - AFE - ALTERAÇÃO - SANEANTES DOMISSANITÁRIOS - ENDEREÇO MATRIZ / 1657735249</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >Drogarias Bem Brasil LTDA ME / 18.360.599/0004-82</p>
-  <p class="dou-paragraph" >25351.311848/2014-16 / 7198530</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1643529242</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MAXXIMOS PRODUTOS DE LIMPEZA LTDA / 14.455.908/0001-02</p>
-  <p class="dou-paragraph" >25351.392490/2014-21 / 3060477</p>
-  <p class="dou-paragraph" >ARMAZENAR: SANEANTE DOMIS.</p>
-  <p class="dou-paragraph" >DISTRIBUIR: SANEANTE DOMIS.</p>
-  <p class="dou-paragraph" >EMBALAR: SANEANTE DOMIS.</p>
-  <p class="dou-paragraph" >EXPEDIR: SANEANTE DOMIS.</p>
-  <p class="dou-paragraph" >FABRICAR: SANEANTE DOMIS.</p>
-  <p class="dou-paragraph" >FRACIONAR: SANEANTE DOMIS.</p>
-  <p class="dou-paragraph" >714 - AFE - ALTERAÇÃO - SANEANTES DOMISSANITÁRIOS - ENDEREÇO MATRIZ / 1409995241</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >TAILA DA SILVA ROSA DROGARIA / 56.024.633/0001-94</p>
-  <p class="dou-paragraph" >25351.400281/2024-23 / 5122232</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 1648567240</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA CARNEIRO COM. DE MEDICAMENTOS LTDA / 55.531.950/0001-34</p>
-  <p class="dou-paragraph" >25351.415725/2024-25 / 5134013</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE PLANTAS MEDICINAIS: -</p>
-  <p class="dou-paragraph" >FRACIONAMENTO: -</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 1642454249</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >RAIA DROGASIL S/A FILIAL 062 / 61.585.865/0180-18</p>
-  <p class="dou-paragraph" >25351.626663/2010-27 / 0695714</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1663317241</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DFT LOGISTICA E TRANSPORTES LTDA / 28.131.505/0001-04</p>
-  <p class="dou-paragraph" >25351.023690/2022-30 / 8249695</p>
-  <p class="dou-paragraph" >ARMAZENAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >EXPEDIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >70890 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO, POR ATO PÚBLICO / 1661004245</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ELVIS COMERCIO DE MEDICAMENTOS LTDA - ME / 20.294.964/0001-05</p>
-  <p class="dou-paragraph" >25351.531340/2014-32 / 7289692</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >FRACIONAMENTO: -</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1648476244</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >LARA TOMAS COUTO PEREIRA - DROGARIA - ME / 17.829.726/0001-34</p>
-  <p class="dou-paragraph" >25351.444763/2013-32 / 0978143</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1656752247</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ISAQUE SALES LOPES ME / 14.143.269/0001-31</p>
-  <p class="dou-paragraph" >25351.751806/2013-33 / 7074663</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1656388243</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >drogaria sao cristovao / 52.395.151/0001-90</p>
-  <p class="dou-paragraph" >25351.409028/2024-35 / 5125637</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 1662752245</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGACENTRO CONTAGEM LTDA / 44.133.158/0001-05</p>
-  <p class="dou-paragraph" >25351.867914/2021-37 / 7864760</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >FRACIONAMENTO: -</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1642854247</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FARMACIA MENOR PRECO MARTINS &amp; CIA LTDA / 24.235.158/0001-09</p>
-  <p class="dou-paragraph" >25351.404959/2016-37 / 7482302</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >FRACIONAMENTO: -</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1648859241</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >OFS RJ LTDA / 04.779.685/0052-17</p>
-  <p class="dou-paragraph" >25351.128320/2016-40 / 7461461</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE PLANTAS MEDICINAIS: -</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 1663434247</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FARMA VIDA DE PÁDUA LTDA / 38.297.926/0001-63</p>
-  <p class="dou-paragraph" >25351.575004/2020-40 / 7770904</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE PLANTAS MEDICINAIS: -</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1648362249</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >TOP MAIS SAUDE LTDA / 38.559.675/0001-48</p>
-  <p class="dou-paragraph" >25351.148521/2020-40 / 7755501</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 1691065242</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >F MOREIRA DA SILVA INDUSTRIA DE COSMETICOS LTDA / 41.012.855/0001-10</p>
-  <p class="dou-paragraph" >25351.093934/2022-41 / 4043421</p>
-  <p class="dou-paragraph" >ARMAZENAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >DISTRIBUIR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >EMBALAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >EXPEDIR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >FABRICAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >FRACIONAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >REEMBALAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >724 - AFE - ALTERAÇÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - RAZÃO SOCIAL / 1691436241</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >SOELI RAK ROBERTO LTDA / 84.837.772/0001-72</p>
-  <p class="dou-paragraph" >25351.024146/2003-42 / 0327372</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE PLANTAS MEDICINAIS: -</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1643559249</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FARMACIA SÃO SEBASTIÃO LTDA / 29.546.983/0001-48</p>
-  <p class="dou-paragraph" >25351.179073/2002-44 / 0004921</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1643614240</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >COUSANDIER EMPRESARIAL LTDA / 11.769.228/0001-67</p>
-  <p class="dou-paragraph" >25351.425915/2024-51 / 4074928</p>
-  <p class="dou-paragraph" >DISTRIBUIR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >IMPORTAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >7170 - AFE - ALTERAÇÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1643005243</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MASTER DISTRIBUIDORA E SERVICOS LTDA / 55.076.740/0001-01</p>
-  <p class="dou-paragraph" >25351.409200/2024-51 / 1319068</p>
-  <p class="dou-paragraph" >ARMAZENAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISTRIBUIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >EXPEDIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >70798 - AFE - ALTERAÇÃO - MEDICAMENTOS E/OU INSUMOS FARMACÊUTICOS - ENDEREÇO MATRIZ / 1658293240</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >IMI FABI TALCO S.A. / 24.809.672/0001-00</p>
-  <p class="dou-paragraph" >25351.378939/2016-55 / 1158661</p>
-  <p class="dou-paragraph" >ARMAZENAR: INSUMOS FARMACÊUTICOS</p>
-  <p class="dou-paragraph" >DISTRIBUIR: INSUMOS FARMACÊUTICOS</p>
-  <p class="dou-paragraph" >EXPEDIR: INSUMOS FARMACÊUTICOS</p>
-  <p class="dou-paragraph" >EXTRAIR: INSUMOS FARMACÊUTICOS</p>
-  <p class="dou-paragraph" >FABRICAR: INSUMOS FARMACÊUTICOS</p>
-  <p class="dou-paragraph" >PURIFICAR: INSUMOS FARMACÊUTICOS</p>
-  <p class="dou-paragraph" >SINTETIZAR: INSUMOS FARMACÊUTICOS</p>
-  <p class="dou-paragraph" >TRANSFORMAR: INSUMOS FARMACÊUTICOS</p>
-  <p class="dou-paragraph" >70798 - AFE - ALTERAÇÃO - MEDICAMENTOS E/OU INSUMOS FARMACÊUTICOS - ENDEREÇO MATRIZ / 1643288245</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DUVALLE FARMACIA DRUGSTORE RUSSAS LTDA / 63.372.445/0001-12</p>
-  <p class="dou-paragraph" >25351.021458/2014-57 / 7088215</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1643126245</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FARMASIND LTDA - ME / 03.390.207/0001-08</p>
-  <p class="dou-paragraph" >25351.137763/2014-60 / 7133811</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 1655867245</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MARIANA VERONEZ CENTENO ABRAO LTDA / 20.483.136/0001-07</p>
-  <p class="dou-paragraph" >25351.521199/2014-60 / 7291019</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1643372246</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >L F P RODRIGUES E CIA LTDA / 27.520.863/0002-27</p>
-  <p class="dou-paragraph" >25351.283809/2020-60 / 7760055</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 1648760244</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FERREIRA E SOARES LTDA / 21.206.725/0001-00</p>
-  <p class="dou-paragraph" >25351.508863/2015-66 / 7411351</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE PLANTAS MEDICINAIS: -</p>
-  <p class="dou-paragraph" >FRACIONAMENTO: -</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1656304244</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >CSB DROGARIAS S/A / 42.225.938/0045-70</p>
-  <p class="dou-paragraph" >25351.752378/2013-66 / 7075439</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1643476246</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >R C O DOMINGUES DROGARIA LTDA / 26.739.981/0001-87</p>
-  <p class="dou-paragraph" >25351.709397/2019-68 / 7710923</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >FRACIONAMENTO: -</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 1643241249</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DFT LOGISTICA E TRANSPORTES LTDA / 28.131.505/0001-04</p>
-  <p class="dou-paragraph" >25351.023021/2022-68 / 4046185</p>
-  <p class="dou-paragraph" >ARMAZENAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >EXPEDIR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >70889 - AFE - ALTERAÇÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - ENDEREÇO, POR ATO PÚBLICO / 1661003249</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MASTER DISTRIBUIDORA E SERVICOS LTDA / 55.076.740/0001-01</p>
-  <p class="dou-paragraph" >25351.293789/2024-69 / 8292731</p>
-  <p class="dou-paragraph" >ARMAZENAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISTRIBUIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >EXPEDIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 1658292243</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >GLOBAL ORGANIZAÇÃO FARMACEUTICA LTDA / 04.559.470/0002-21</p>
-  <p class="dou-paragraph" >25351.588162/2014-70 / 8112261</p>
-  <p class="dou-paragraph" >ARMAZENAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISTRIBUIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >EXPEDIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 1657686248</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >Flexsiv Indústria, Comércio, Exportação e Importação de Produtos Médicos e Odontológicos Ltda / 10.940.423/0002-26</p>
-  <p class="dou-paragraph" >25351.491723/2022-71 / 8247052</p>
-  <p class="dou-paragraph" >ARMAZENAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISTRIBUIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >EXPEDIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 1656362244</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA CRAICE ITANHAEM II LTDA / 00.349.330/0001-97</p>
-  <p class="dou-paragraph" >25351.000618/2003-71 / 0214251</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >7112 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - REDUÇÃO DE ATIVIDADES / 1647086248</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >COMERCIO DE MEDICAMENTOS SANTA ROSA LTDA / 42.317.921/0001-22</p>
-  <p class="dou-paragraph" >25351.717072/2021-73 / 7822075</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >FRACIONAMENTO: -</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1663336245</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >VENANCIO PRODUTOS FARMACEUTICOS LTDA / 00.285.753/0053-11</p>
-  <p class="dou-paragraph" >25351.111497/2018-79 / 7570641</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1643548247</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >VALES FARMA COMERCIO DE PRODUTOS FARMACEUTICOS LTDA / 09.320.693/0001-74</p>
-  <p class="dou-paragraph" >25351.342934/2009-80 / 0605201</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >FRACIONAMENTO: -</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1655855247</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >BLACK OUT COSMETICOS E SERVIÇOS LTDA / 34.783.852/0001-14</p>
-  <p class="dou-paragraph" >25351.412647/2020-83 / 4020621</p>
-  <p class="dou-paragraph" >ARMAZENAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >DISTRIBUIR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >EMBALAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >EXPEDIR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >EXPORTAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >FABRICAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >FRACIONAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >REEMBALAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >7170 - AFE - ALTERAÇÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1648864244</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FARMACIA LIDER SANTA MARIA LTDA / 07.212.612/0001-97</p>
-  <p class="dou-paragraph" >25351.424361/2015-83 / 7407221</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 1691570249</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >NACIONAL FARMA LTDA / 10.746.409/0001-05</p>
-  <p class="dou-paragraph" >25351.682168/2014-84 / 7328955</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >FRACIONAMENTO: -</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1657066240</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DAVIFARMA PRODUTOS FARMACEUTICOS LTDA / 43.285.990/0001-64</p>
-  <p class="dou-paragraph" >25351.420534/2024-85 / 5131295</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 1642805246</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FARMACIA MONTE REI LTDA / 37.541.699/0001-07</p>
-  <p class="dou-paragraph" >25351.515334/2020-86 / 7768596</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >7112 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - REDUÇÃO DE ATIVIDADES / 1656080249</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FARMACIA E DROGARIA SOBERANA INDUSTRIAL LTDA / 82.514.886/0001-56</p>
-  <p class="dou-paragraph" >25351.669117/2013-86 / 7044357</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >FRACIONAMENTO: -</p>
-  <p class="dou-paragraph" >MANIPULAÇÃO DE PRODUTOS MAGISTRAIS: -</p>
-  <p class="dou-paragraph" >MANIPULAÇÃO DE PRODUTOS OFICINAIS: -</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 1691198242</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >I &amp; M VAREJO FARMACEUTICO LTDA / 22.874.733/0001-98</p>
-  <p class="dou-paragraph" >25351.499690/2015-88 / 7410307</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >FRACIONAMENTO: -</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1643108247</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ADA BERTOLUCCI LOPES / 33.378.869/0001-23</p>
-  <p class="dou-paragraph" >25351.234693/2023-88 / 7983289</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >MANIPULAÇÃO DE PRODUTOS MAGISTRAIS: -</p>
-  <p class="dou-paragraph" >MANIPULAÇÃO DE PRODUTOS OFICINAIS: -</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 1663311242</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >V G NASCIMENTO DROGARIA LTDA / 26.582.937/0007-00</p>
-  <p class="dou-paragraph" >25351.444094/2022-90 / 7940179</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >FRACIONAMENTO: -</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 1656042240</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MAHAIR COSMETICS LTDA / 46.386.746/0001-86</p>
-  <p class="dou-paragraph" >25351.263679/2023-91 / 4056835</p>
-  <p class="dou-paragraph" >ARMAZENAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >DISTRIBUIR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >EMBALAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >EXPEDIR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >FABRICAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >FRACIONAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >REEMBALAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE</p>
-  <p class="dou-paragraph" >7170 - AFE - ALTERAÇÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1643695240</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FARMACIA FLORENCE LTDA / 03.017.039/0001-00</p>
-  <p class="dou-paragraph" >25351.087189/2014-91 / 7117000</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 1648626246</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ESTEVES DE OLIVEIRA MEDICAMENTOS E PERFUMARIA LTDA / 45.043.331/0001-47</p>
-  <p class="dou-paragraph" >25351.057234/2022-93 / 7880939</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1663340242</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >JOEL CARVALHO DROGARIA LTDA / 39.577.836/0001-99</p>
-  <p class="dou-paragraph" >25351.117307/2023-94 / 7970454</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1663695245</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >N MONTEIRO DROGARIAS LTDA / 33.341.866/0001-15</p>
-  <p class="dou-paragraph" >25351.581647/2019-99 / 7684922</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >FRACIONAMENTO: -</p>
-  <p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p>
-  <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 1691793248</p>
- </body>
-</html></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE nº 4.615, DE 12 DE DEZEMBRO DE 2024
 
+O COORDENADOR DE AUTORIZAÇÃO DE FUNCIONAMENTO DE EMPRESAS DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no uso das atribuições que lhe confere o art. 144, aliado ao art. 203, I, §1° do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC n° 585, de 10 de dezembro de 2021, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º** Alterar a Autorização de Funcionamento das Empresas constantes no anexo desta Resolução.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+DANIEL MARCOS PEREIRA DOURADO
+
+## ANEXO
+
+UOC BRASIL IMPORTACAO E COMERCIO LTDA / 51.321.234/0001-71
+
+25351.434569/2024-00 / 8304061
+
+ARMAZENAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISTRIBUIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+EXPEDIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+IMPORTAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1656721244
+
+--------------------------------------
+
+BASY QUÍMICA INDUSTRIA E COMÉRCIO LTDA / 00.141.468/0001-04
+
+25025.022049/2003-00 / 3030112
+
+ARMAZENAR: SANEANTE DOMIS.
+
+DISTRIBUIR: SANEANTE DOMIS.
+
+EMBALAR: SANEANTE DOMIS.
+
+EXPEDIR: SANEANTE DOMIS.
+
+FABRICAR: SANEANTE DOMIS.
+
+FRACIONAR: SANEANTE DOMIS.
+
+REEMBALAR: SANEANTE DOMIS.
+
+716 - AFE - ALTERAÇÃO - SANEANTES DOMISSANITÁRIOS - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1411958241
+
+--------------------------------------
+
+RAIA DROGASIL S/A / 61.585.865/0236-07
+
+25351.655159/2010-06 / 0701730
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1663308241
+
+--------------------------------------
+
+FARMACIA E DROGARIA DOSE EXTRA LTDA / 18.413.026/0001-27
+
+25351.649998/2014-08 / 7321008
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1643239244
+
+--------------------------------------
+
+DROGARIA DOMFARMA LTDA / 50.744.527/0001-07
+
+25351.483430/2023-09 / 7566829
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1648891241
+
+--------------------------------------
+
+BELLPHARMA MEDICAMENTOS LTDA - ME / 26.089.337/0001-00
+
+25351.311060/2022-10 / 1279670
+
+ARMAZENAR: MEDICAMENTO
+
+DISTRIBUIR: MEDICAMENTO
+
+EXPEDIR: MEDICAMENTO
+
+70798 - AFE - ALTERAÇÃO - MEDICAMENTOS E/OU INSUMOS FARMACÊUTICOS - ENDEREÇO MATRIZ / 1648637248
+
+--------------------------------------
+
+LIANE WELTER FARMACIA LTDA - ME / 09.360.906/0001-91
+
+25351.308018/2014-10 / 7195460
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE PLANTAS MEDICINAIS: -
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1655939246
+
+--------------------------------------
+
+DROGARIAS PACHECO S/A / 33.438.250/0131-45
+
+25351.149458/2015-11 / 7371959
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1648922244
+
+--------------------------------------
+
+JD COM. DE MEDICAMENTOS LTDA / 18.360.585/0001-16
+
+25351.238240/2015-11 / 7383882
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1643300245
+
+--------------------------------------
+
+ARPE MEDICAL REPRESENTACAO, COMERCIO E ASSISTENCIA TECNICA LTDA / 46.798.106/0001-83
+
+25351.518961/2023-11 / 8275718
+
+ARMAZENAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISTRIBUIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+EMBALAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+EXPEDIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+FABRICAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+IMPORTAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+REEMBALAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1656364247
+
+--------------------------------------
+
+EQUILIBRIO FITNESS SUPLEMENTOS LTDA / 22.889.366/0001-04
+
+25351.084150/2023-11 / 7966905
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+MANIPULAÇÃO DE PRODUTOS MAGISTRAIS: -
+
+MANIPULAÇÃO DE PRODUTOS OFICINAIS: -
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 1656017245
+
+--------------------------------------
+
+ORTOPEDIA PARANÁ LTDA - ME / 76.183.128/0001-08
+
+25351.638355/2023-11 / 8279004
+
+ARMAZENAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISTRIBUIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+EXPEDIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 1407214241
+
+--------------------------------------
+
+DROGARIAS PACHECO S/A / 33.438.250/0131-45
+
+25351.149458/2015-11 / 7371959
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 1648939244
+
+--------------------------------------
+
+M. H. DOS SANTOS FARMÁCIA LTDA / 13.454.088/0001-63
+
+25351.198920/2014-11 / 7149274
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+FRACIONAMENTO: -
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1648709249
+
+--------------------------------------
+
+ANA CLAUDIA DE MIRANDA OLIVEIRA LTDA / 37.577.357/0001-47
+
+25351.694599/2021-12 / 3106361
+
+ARMAZENAR: SANEANTE DOMIS.
+
+DISTRIBUIR: SANEANTE DOMIS.
+
+EXPEDIR: SANEANTE DOMIS.
+
+714 - AFE - ALTERAÇÃO - SANEANTES DOMISSANITÁRIOS - ENDEREÇO MATRIZ / 1656151243
+
+--------------------------------------
+
+DROGARIA SAO PAULO S.A / 61.412.110/1100-90
+
+25351.155124/2021-13 / 7791398
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 1649033249
+
+--------------------------------------
+
+SUA FARMACIA POPULAR LTDA / 34.792.279/0001-05
+
+25351.090830/2020-13 / 7709329
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1663388245
+
+--------------------------------------
+
+DROGARIA SÃO PAULO S/A. / 61.412.110/0425-83
+
+25351.526019/2014-15 / 7281819
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1648667244
+
+--------------------------------------
+
+MASTER DISTRIBUIDORA E SERVICOS LTDA / 55.076.740/0001-01
+
+25351.293731/2024-15 / 3131791
+
+ARMAZENAR: SANEANTE DOMIS.
+
+DISTRIBUIR: SANEANTE DOMIS.
+
+EXPEDIR: SANEANTE DOMIS.
+
+714 - AFE - ALTERAÇÃO - SANEANTES DOMISSANITÁRIOS - ENDEREÇO MATRIZ / 1657735249
+
+--------------------------------------
+
+Drogarias Bem Brasil LTDA ME / 18.360.599/0004-82
+
+25351.311848/2014-16 / 7198530
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1643529242
+
+--------------------------------------
+
+MAXXIMOS PRODUTOS DE LIMPEZA LTDA / 14.455.908/0001-02
+
+25351.392490/2014-21 / 3060477
+
+ARMAZENAR: SANEANTE DOMIS.
+
+DISTRIBUIR: SANEANTE DOMIS.
+
+EMBALAR: SANEANTE DOMIS.
+
+EXPEDIR: SANEANTE DOMIS.
+
+FABRICAR: SANEANTE DOMIS.
+
+FRACIONAR: SANEANTE DOMIS.
+
+714 - AFE - ALTERAÇÃO - SANEANTES DOMISSANITÁRIOS - ENDEREÇO MATRIZ / 1409995241
+
+--------------------------------------
+
+TAILA DA SILVA ROSA DROGARIA / 56.024.633/0001-94
+
+25351.400281/2024-23 / 5122232
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 1648567240
+
+--------------------------------------
+
+DROGARIA CARNEIRO COM. DE MEDICAMENTOS LTDA / 55.531.950/0001-34
+
+25351.415725/2024-25 / 5134013
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE PLANTAS MEDICINAIS: -
+
+FRACIONAMENTO: -
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 1642454249
+
+--------------------------------------
+
+RAIA DROGASIL S/A FILIAL 062 / 61.585.865/0180-18
+
+25351.626663/2010-27 / 0695714
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1663317241
+
+--------------------------------------
+
+DFT LOGISTICA E TRANSPORTES LTDA / 28.131.505/0001-04
+
+25351.023690/2022-30 / 8249695
+
+ARMAZENAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+EXPEDIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+70890 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO, POR ATO PÚBLICO / 1661004245
+
+--------------------------------------
+
+ELVIS COMERCIO DE MEDICAMENTOS LTDA - ME / 20.294.964/0001-05
+
+25351.531340/2014-32 / 7289692
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+FRACIONAMENTO: -
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1648476244
+
+--------------------------------------
+
+LARA TOMAS COUTO PEREIRA - DROGARIA - ME / 17.829.726/0001-34
+
+25351.444763/2013-32 / 0978143
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1656752247
+
+--------------------------------------
+
+ISAQUE SALES LOPES ME / 14.143.269/0001-31
+
+25351.751806/2013-33 / 7074663
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1656388243
+
+--------------------------------------
+
+drogaria sao cristovao / 52.395.151/0001-90
+
+25351.409028/2024-35 / 5125637
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 1662752245
+
+--------------------------------------
+
+DROGACENTRO CONTAGEM LTDA / 44.133.158/0001-05
+
+25351.867914/2021-37 / 7864760
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+FRACIONAMENTO: -
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1642854247
+
+--------------------------------------
+
+FARMACIA MENOR PRECO MARTINS & CIA LTDA / 24.235.158/0001-09
+
+25351.404959/2016-37 / 7482302
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+FRACIONAMENTO: -
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1648859241
+
+--------------------------------------
+
+OFS RJ LTDA / 04.779.685/0052-17
+
+25351.128320/2016-40 / 7461461
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE PLANTAS MEDICINAIS: -
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 1663434247
+
+--------------------------------------
+
+FARMA VIDA DE PÁDUA LTDA / 38.297.926/0001-63
+
+25351.575004/2020-40 / 7770904
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE PLANTAS MEDICINAIS: -
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1648362249
+
+--------------------------------------
+
+TOP MAIS SAUDE LTDA / 38.559.675/0001-48
+
+25351.148521/2020-40 / 7755501
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 1691065242
+
+--------------------------------------
+
+F MOREIRA DA SILVA INDUSTRIA DE COSMETICOS LTDA / 41.012.855/0001-10
+
+25351.093934/2022-41 / 4043421
+
+ARMAZENAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+DISTRIBUIR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+EMBALAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+EXPEDIR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+FABRICAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+FRACIONAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+REEMBALAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+724 - AFE - ALTERAÇÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - RAZÃO SOCIAL / 1691436241
+
+--------------------------------------
+
+SOELI RAK ROBERTO LTDA / 84.837.772/0001-72
+
+25351.024146/2003-42 / 0327372
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE PLANTAS MEDICINAIS: -
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1643559249
+
+--------------------------------------
+
+FARMACIA SÃO SEBASTIÃO LTDA / 29.546.983/0001-48
+
+25351.179073/2002-44 / 0004921
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1643614240
+
+--------------------------------------
+
+COUSANDIER EMPRESARIAL LTDA / 11.769.228/0001-67
+
+25351.425915/2024-51 / 4074928
+
+DISTRIBUIR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+IMPORTAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+7170 - AFE - ALTERAÇÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1643005243
+
+--------------------------------------
+
+MASTER DISTRIBUIDORA E SERVICOS LTDA / 55.076.740/0001-01
+
+25351.409200/2024-51 / 1319068
+
+ARMAZENAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISTRIBUIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+EXPEDIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+70798 - AFE - ALTERAÇÃO - MEDICAMENTOS E/OU INSUMOS FARMACÊUTICOS - ENDEREÇO MATRIZ / 1658293240
+
+--------------------------------------
+
+IMI FABI TALCO S.A. / 24.809.672/0001-00
+
+25351.378939/2016-55 / 1158661
+
+ARMAZENAR: INSUMOS FARMACÊUTICOS
+
+DISTRIBUIR: INSUMOS FARMACÊUTICOS
+
+EXPEDIR: INSUMOS FARMACÊUTICOS
+
+EXTRAIR: INSUMOS FARMACÊUTICOS
+
+FABRICAR: INSUMOS FARMACÊUTICOS
+
+PURIFICAR: INSUMOS FARMACÊUTICOS
+
+SINTETIZAR: INSUMOS FARMACÊUTICOS
+
+TRANSFORMAR: INSUMOS FARMACÊUTICOS
+
+70798 - AFE - ALTERAÇÃO - MEDICAMENTOS E/OU INSUMOS FARMACÊUTICOS - ENDEREÇO MATRIZ / 1643288245
+
+--------------------------------------
+
+DUVALLE FARMACIA DRUGSTORE RUSSAS LTDA / 63.372.445/0001-12
+
+25351.021458/2014-57 / 7088215
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1643126245
+
+--------------------------------------
+
+FARMASIND LTDA - ME / 03.390.207/0001-08
+
+25351.137763/2014-60 / 7133811
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 1655867245
+
+--------------------------------------
+
+MARIANA VERONEZ CENTENO ABRAO LTDA / 20.483.136/0001-07
+
+25351.521199/2014-60 / 7291019
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1643372246
+
+--------------------------------------
+
+L F P RODRIGUES E CIA LTDA / 27.520.863/0002-27
+
+25351.283809/2020-60 / 7760055
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 1648760244
+
+--------------------------------------
+
+FERREIRA E SOARES LTDA / 21.206.725/0001-00
+
+25351.508863/2015-66 / 7411351
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+DISPENSAÇÃO DE PLANTAS MEDICINAIS: -
+
+FRACIONAMENTO: -
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1656304244
+
+--------------------------------------
+
+CSB DROGARIAS S/A / 42.225.938/0045-70
+
+25351.752378/2013-66 / 7075439
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1643476246
+
+--------------------------------------
+
+R C O DOMINGUES DROGARIA LTDA / 26.739.981/0001-87
+
+25351.709397/2019-68 / 7710923
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+FRACIONAMENTO: -
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 1643241249
+
+--------------------------------------
+
+DFT LOGISTICA E TRANSPORTES LTDA / 28.131.505/0001-04
+
+25351.023021/2022-68 / 4046185
+
+ARMAZENAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+EXPEDIR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+70889 - AFE - ALTERAÇÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - ENDEREÇO, POR ATO PÚBLICO / 1661003249
+
+--------------------------------------
+
+MASTER DISTRIBUIDORA E SERVICOS LTDA / 55.076.740/0001-01
+
+25351.293789/2024-69 / 8292731
+
+ARMAZENAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISTRIBUIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+EXPEDIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 1658292243
+
+--------------------------------------
+
+GLOBAL ORGANIZAÇÃO FARMACEUTICA LTDA / 04.559.470/0002-21
+
+25351.588162/2014-70 / 8112261
+
+ARMAZENAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISTRIBUIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+EXPEDIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 1657686248
+
+--------------------------------------
+
+Flexsiv Indústria, Comércio, Exportação e Importação de Produtos Médicos e Odontológicos Ltda / 10.940.423/0002-26
+
+25351.491723/2022-71 / 8247052
+
+ARMAZENAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISTRIBUIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+EXPEDIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 1656362244
+
+--------------------------------------
+
+DROGARIA CRAICE ITANHAEM II LTDA / 00.349.330/0001-97
+
+25351.000618/2003-71 / 0214251
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+7112 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - REDUÇÃO DE ATIVIDADES / 1647086248
+
+--------------------------------------
+
+COMERCIO DE MEDICAMENTOS SANTA ROSA LTDA / 42.317.921/0001-22
+
+25351.717072/2021-73 / 7822075
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+FRACIONAMENTO: -
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1663336245
+
+--------------------------------------
+
+VENANCIO PRODUTOS FARMACEUTICOS LTDA / 00.285.753/0053-11
+
+25351.111497/2018-79 / 7570641
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1643548247
+
+--------------------------------------
+
+VALES FARMA COMERCIO DE PRODUTOS FARMACEUTICOS LTDA / 09.320.693/0001-74
+
+25351.342934/2009-80 / 0605201
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+FRACIONAMENTO: -
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1655855247
+
+--------------------------------------
+
+BLACK OUT COSMETICOS E SERVIÇOS LTDA / 34.783.852/0001-14
+
+25351.412647/2020-83 / 4020621
+
+ARMAZENAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+DISTRIBUIR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+EMBALAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+EXPEDIR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+EXPORTAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+FABRICAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+FRACIONAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+REEMBALAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+7170 - AFE - ALTERAÇÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1648864244
+
+--------------------------------------
+
+FARMACIA LIDER SANTA MARIA LTDA / 07.212.612/0001-97
+
+25351.424361/2015-83 / 7407221
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 1691570249
+
+--------------------------------------
+
+NACIONAL FARMA LTDA / 10.746.409/0001-05
+
+25351.682168/2014-84 / 7328955
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+FRACIONAMENTO: -
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1657066240
+
+--------------------------------------
+
+DAVIFARMA PRODUTOS FARMACEUTICOS LTDA / 43.285.990/0001-64
+
+25351.420534/2024-85 / 5131295
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 1642805246
+
+--------------------------------------
+
+FARMACIA MONTE REI LTDA / 37.541.699/0001-07
+
+25351.515334/2020-86 / 7768596
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+7112 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - REDUÇÃO DE ATIVIDADES / 1656080249
+
+--------------------------------------
+
+FARMACIA E DROGARIA SOBERANA INDUSTRIAL LTDA / 82.514.886/0001-56
+
+25351.669117/2013-86 / 7044357
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+FRACIONAMENTO: -
+
+MANIPULAÇÃO DE PRODUTOS MAGISTRAIS: -
+
+MANIPULAÇÃO DE PRODUTOS OFICINAIS: -
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 1691198242
+
+--------------------------------------
+
+I & M VAREJO FARMACEUTICO LTDA / 22.874.733/0001-98
+
+25351.499690/2015-88 / 7410307
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+FRACIONAMENTO: -
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1643108247
+
+--------------------------------------
+
+ADA BERTOLUCCI LOPES / 33.378.869/0001-23
+
+25351.234693/2023-88 / 7983289
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+MANIPULAÇÃO DE PRODUTOS MAGISTRAIS: -
+
+MANIPULAÇÃO DE PRODUTOS OFICINAIS: -
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 1663311242
+
+--------------------------------------
+
+V G NASCIMENTO DROGARIA LTDA / 26.582.937/0007-00
+
+25351.444094/2022-90 / 7940179
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+FRACIONAMENTO: -
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 1656042240
+
+--------------------------------------
+
+MAHAIR COSMETICS LTDA / 46.386.746/0001-86
+
+25351.263679/2023-91 / 4056835
+
+ARMAZENAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+DISTRIBUIR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+EMBALAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+EXPEDIR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+FABRICAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+FRACIONAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+REEMBALAR: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE
+
+7170 - AFE - ALTERAÇÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1643695240
+
+--------------------------------------
+
+FARMACIA FLORENCE LTDA / 03.017.039/0001-00
+
+25351.087189/2014-91 / 7117000
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 1648626246
+
+--------------------------------------
+
+ESTEVES DE OLIVEIRA MEDICAMENTOS E PERFUMARIA LTDA / 45.043.331/0001-47
+
+25351.057234/2022-93 / 7880939
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1663340242
+
+--------------------------------------
+
+JOEL CARVALHO DROGARIA LTDA / 39.577.836/0001-99
+
+25351.117307/2023-94 / 7970454
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL
+
+7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1663695245
+
+--------------------------------------
+
+N MONTEIRO DROGARIAS LTDA / 33.341.866/0001-15
+
+25351.581647/2019-99 / 7684922
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+FRACIONAMENTO: -
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 1691793248

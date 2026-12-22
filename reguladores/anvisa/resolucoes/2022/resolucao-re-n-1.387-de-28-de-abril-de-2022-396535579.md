@@ -12,250 +12,473 @@ edicao: "81"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-1.387-de-28-de-abril-de-2022-396535579"
 sha256_html_fonte: 64155a5a44f86d594eba8575cc34145b7b58a4187a77f267d47bee36042c5c73
 baixado_em: 2026-10-20
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO RE Nº 1.387, DE 28 DE Abril DE 2022
 
-<div class="texto-dou"><html>
- <head></head>
- <body>
-  <p class="identifica">RESOLUÇÃO RE Nº 1.387, DE 28 DE Abril DE 2022</p>
-  <p class="dou-paragraph" >A Gerente-Geral de Alimentos, no uso das atribuições que lhe confere o art. 96, aliado ao art. 203, I, §1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada-RDC nº 585, de 10 de dezembro de 2021, resolve:</p>
-  <p class="dou-paragraph" >Art.1º Deferir as petições&nbsp;relacionadas à Gerência-Geral de Alimentos, conforme relação anexa.&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p>
-  <p class="assina">PATRÍCIA FERNANDES NANTES DE CASTILHO</p>
-  <p class="anexo">ANEXO</p>
-  <p class="dou-paragraph" >Relatório de Conferência de Alimentos. Publicação nr.: 653922</p>
-  <p class="dou-paragraph" >NOME DA EMPRESA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;CNPJ</p>
-  <p class="dou-paragraph" >&nbsp;NOME DO PRODUTO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; UF</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;NUMERO DO PROCESSO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;NUMERO DE REGISTRO</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;EMBALAGEM&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VALIDADE PRODUTO</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;CLASS/CAT DESCRIÇÃO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VALIDADE REGISTRO</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;MARCA DO PRODUTO</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ASSUNTO PETIÇÃO</p>
-  <p class="dou-paragraph" >----------------------------------------</p>
-  <p class="dou-paragraph" >ENTERALL INDÚSTRIA E COMÉRCIO DE ALIMENTOS ESPECIAIS LTDA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;14.929.149/0002-45</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA PADRÃO PARA NUTRIÇÃO ENTERAL E ORAL</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.203450/2021-36&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.7557.0005.001-3</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS PARA NUTRIÇÃO ENTERAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;05/2027</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;BASIC 1.5 / ENTERALL / SOY / BLUEBOX / NAVYBOX / GREENBOX / INTAKE / ISONUTRI / TOHEALTH / OPENBOX / WHITEBOX / HEALTHIN</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4057&nbsp;Registro de fórmula padrão para nutrição enteral</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA PADRÃO PARA NUTRIÇÃO ENTERAL E ORAL</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.203940/2021-32&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.7557.0006.001-9</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS PARA NUTRIÇÃO ENTERAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;05/2027</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;FIBER 1.2 / ENTERALL / SOY / BLUEBOX / NAVYBOX / GREENBOX / INTAKE / ISONUTRI / TOHEALTH / OPENBOX / WHITEBOX / HEALTHIN</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4057&nbsp;Registro de fórmula padrão para nutrição enteral</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA PADRÃO PARA NUTRIÇÃO ENTERAL E ORAL</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.204409/2021-87&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.7557.0007.001-4</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS PARA NUTRIÇÃO ENTERAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;05/2027</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;SOY 1.2 / ENTERALL / BLUEBOX / NAVYBOX / GREENBOX / INTAKE / ISONUTRI / TOHEALTH / OPENBOX / WHITEBOX / HEALTHIN</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4057&nbsp;Registro de fórmula padrão para nutrição enteral</p>
-  <p class="dou-paragraph" >----------------------------------------</p>
-  <p class="dou-paragraph" >FRESENIUS KABI BRASIL LTDA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;49.324.221/0001-04</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL - HOLANDA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.411930/2013-51&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.2047.9984.002-3</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS PARA NUTRIÇÃO ENTERAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;09/2024</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4051&nbsp;Inclusão de Unidade Fabril</p>
-  <p class="dou-paragraph" >----------------------------------------</p>
-  <p class="dou-paragraph" >GDS - GROW DIETARY SUPPLEMENT DO BRASIL LTDA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;19.897.687/0001-38</p>
-  <p class="dou-paragraph" >&nbsp;MÓDULO DE L-GLUTAMINA PARA NUTRIÇÃO ENTERAL E ORAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.182041/2016-01&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.7254.0002.001-1</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS PARA NUTRIÇÃO ENTERAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4055&nbsp;Cancelamento de Registro de Alimentos - Anvisa</p>
-  <p class="dou-paragraph" >----------------------------------------</p>
-  <p class="dou-paragraph" >ICOBOM - INDUSTRIA E COMERCIO DE ALIMENTOS LTDA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;82.231.200/0001-10</p>
-  <p class="dou-paragraph" >&nbsp;MÓDULO DE L- GLUTAMINA PARA NUTRIÇÃO ENTERAL E ORAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.832540/2016-37&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.3298.0007.001-6</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS PARA NUTRIÇÃO ENTERAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4055&nbsp;Cancelamento de Registro de Alimentos - Anvisa</p>
-  <p class="dou-paragraph" >----------------------------------------</p>
-  <p class="dou-paragraph" >MONDELEZ BRASIL LTDA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;33.033.028/0042-52</p>
-  <p class="dou-paragraph" >&nbsp;GOMA DE MASCAR SBR ARTIF DE ERVAS CAMPESTRES E MENTOL</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.017585/2012-51&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.7026.0009.001-2</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS C/ALEGAÇOES DE PROPRIEDADES FUNCIONAL E OU DE SAUDE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4055&nbsp;Cancelamento de Registro de Alimentos - Anvisa</p>
-  <p class="dou-paragraph" >&nbsp;GOMA DE MASCAR SBR ARTIF DE ERVAS CAMPESTRES E MENTOL</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.017585/2012-51&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.7026.0009.002-0</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS C/ALEGAÇOES DE PROPRIEDADES FUNCIONAL E OU DE SAUDE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4055&nbsp;Cancelamento de Registro de Alimentos - Anvisa</p>
-  <p class="dou-paragraph" >&nbsp;GOMA DE MASCAR SBR ARTIF DE ERVAS CAMPESTRES E MENTOL</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.017585/2012-51&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.7026.0009.003-9</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS C/ALEGAÇOES DE PROPRIEDADES FUNCIONAL E OU DE SAUDE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4055&nbsp;Cancelamento de Registro de Alimentos - Anvisa</p>
-  <p class="dou-paragraph" >&nbsp;GOMA DE MASCAR SBR ARTIF DE ERVAS CAMPESTRES E MENTOL</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.017585/2012-51&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.7026.0009.004-7</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS C/ALEGAÇOES DE PROPRIEDADES FUNCIONAL E OU DE SAUDE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4055&nbsp;Cancelamento de Registro de Alimentos - Anvisa</p>
-  <p class="dou-paragraph" >&nbsp;GOMA DE MASCAR SBR ARTIF DE ERVAS CAMPESTRES E MENTOL</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.017585/2012-51&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.7026.0009.005-5</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS C/ALEGAÇOES DE PROPRIEDADES FUNCIONAL E OU DE SAUDE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4055&nbsp;Cancelamento de Registro de Alimentos - Anvisa</p>
-  <p class="dou-paragraph" >&nbsp;GOMA DE MASCAR SBR ARTIF DE ERVAS CAMPESTRES E MENTOL</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.017585/2012-51&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.7026.0009.006-3</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS C/ALEGAÇOES DE PROPRIEDADES FUNCIONAL E OU DE SAUDE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4055&nbsp;Cancelamento de Registro de Alimentos - Anvisa</p>
-  <p class="dou-paragraph" >&nbsp;GOMA DE MASCAR SBR ARTIF DE ERVAS CAMPESTRES E MENTOL</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.017585/2012-51&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.7026.0009.007-1</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS C/ALEGAÇOES DE PROPRIEDADES FUNCIONAL E OU DE SAUDE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4055&nbsp;Cancelamento de Registro de Alimentos - Anvisa</p>
-  <p class="dou-paragraph" >&nbsp;GOMA DE MASCAR SBR ARTIF DE ERVAS CAMPESTRES E MENTOL</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.017585/2012-51&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.7026.0009.008-1</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS C/ALEGAÇOES DE PROPRIEDADES FUNCIONAL E OU DE SAUDE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4055&nbsp;Cancelamento de Registro de Alimentos - Anvisa</p>
-  <p class="dou-paragraph" >----------------------------------------</p>
-  <p class="dou-paragraph" >NESTLE BRASIL LTDA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;60.409.075/0001-52</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25004.120120/2008-16&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.5965.0006.001-1</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4055&nbsp;Cancelamento de Registro de Alimentos - Anvisa</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25004.120120/2008-16&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.5965.0006.002-8</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4055&nbsp;Cancelamento de Registro de Alimentos - Anvisa</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25004.120120/2008-16&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.5965.0006.003-6</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4055&nbsp;Cancelamento de Registro de Alimentos - Anvisa</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25004.120120/2008-16&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.5965.0006.004-4</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4055&nbsp;Cancelamento de Registro de Alimentos - Anvisa</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL - ARAÇATUBA/SP</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25004.330015/2011-88&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.0076.1948.001-6</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;CELULOSICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS PARA NUTRIÇÃO ENTERAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;05/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4096&nbsp;Revalidação de registro de fórmulas modificadas para nutrição enteral</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL - SÃO JOSÉ DO RIO PARDO/SP</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25004.330015/2011-88&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.0076.1948.002-4</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;CELULOSICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS PARA NUTRIÇÃO ENTERAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;05/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4096&nbsp;Revalidação de registro de fórmulas modificadas para nutrição enteral</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - ARAÇATUBA/SP</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.256843/2021-42&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.5965.0156.001-6</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;04/2027</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;NAN / COMFOR / NAN 2 / COMFOR 2 / HM-O / HM-O 2 / PRO-COMFOR 2 / PRO-COMFOR / PRO COMFOR 2 / PRO COMFOR / PROCOMFOR 2 / PROCOMFOR / COMFOR-PRO 2 / COMFOR-PRO / COMFORPRO 2 / COMFORPRO / COMFOR PRO 2 / COMFOR PRO / OPTIPRO 2 / PRO 2 / OPTIPRO / PRO / COMFY 2 / COMFY / EXCELLA 2 / EXCELLA GOLD 2 / GOLD 2 / PLUS 2 / ILLUMA 2 / PLATINUM 2 / GERBER 2 / PREMIUM 2 / ORIGINAL 2 / EXCELLA / ILLUMA / PLATINUM / GERBER / ORIGINAL / PREMIUM / EXCELLA GOLD / PLUS / GOLD / TOTAL COMFOR / COMFOR TOTAL / TOTAL COMFOR 2 / COMFOR / TOTAL 2 / OLIGOBIOTICS / OLIGOBIÓTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / OLIGOSSACARÍDEOS / HMO / HM-O / OPTIPRO</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - ALEMANHA</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.256843/2021-42&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.5965.0156.002-4</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;04/2027</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;NAN / COMFOR / NAN 2 / COMFOR 2 / HM-O / HM-O 2 / PRO-COMFOR 2 / PRO-COMFOR / PRO COMFOR 2 / PRO COMFOR / PROCOMFOR 2 / PROCOMFOR / COMFOR-PRO 2 / COMFOR-PRO / COMFORPRO 2 / COMFORPRO / COMFOR PRO 2 / COMFOR PRO / OPTIPRO 2 / PRO 2 / OPTIPRO / PRO / COMFY 2 / COMFY / EXCELLA 2 / EXCELLA GOLD 2 / GOLD 2 / PLUS 2 / ILLUMA 2 / PLATINUM 2 / GERBER 2 / PREMIUM 2 / ORIGINAL 2 / EXCELLA / ILLUMA / PLATINUM / GERBER / ORIGINAL / PREMIUM / EXCELLA GOLD / PLUS / GOLD / TOTAL COMFOR / COMFOR TOTAL / TOTAL COMFOR 2 / COMFOR / TOTAL 2 / OLIGOBIOTICS / OLIGOBIÓTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / OLIGOSSACARÍDEOS / HMO / HM-O / OPTIPRO</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - MÉXICO</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.256843/2021-42&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.5965.0156.003-2</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;04/2027</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;NAN / COMFOR / NAN 2 / COMFOR 2 / HM-O / HM-O 2 / PRO-COMFOR 2 / PRO-COMFOR / PRO COMFOR 2 / PRO COMFOR / PROCOMFOR 2 / PROCOMFOR / COMFOR-PRO 2 / COMFOR-PRO / COMFORPRO 2 / COMFORPRO / COMFOR PRO 2 / COMFOR PRO / OPTIPRO 2 / PRO 2 / OPTIPRO / PRO / COMFY 2 / COMFY / EXCELLA 2 / EXCELLA GOLD 2 / GOLD 2 / PLUS 2 / ILLUMA 2 / PLATINUM 2 / GERBER 2 / PREMIUM 2 / ORIGINAL 2 / EXCELLA / ILLUMA / PLATINUM / GERBER / ORIGINAL / PREMIUM / EXCELLA GOLD / PLUS / GOLD / TOTAL COMFOR / COMFOR TOTAL / TOTAL COMFOR 2 / COMFOR / TOTAL 2 / OLIGOBIOTICS / OLIGOBIÓTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / OLIGOSSACARÍDEOS / HMO / HM-O / OPTIPRO</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - ESTADOS UNIDOS</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.256843/2021-42&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.5965.0156.004-0</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS INFANTIS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;04/2027</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;NAN / COMFOR / NAN 2 / COMFOR 2 / HM-O / HM-O 2 / PRO-COMFOR 2 / PRO-COMFOR / PRO COMFOR 2 / PRO COMFOR / PROCOMFOR 2 / PROCOMFOR / COMFOR-PRO 2 / COMFOR-PRO / COMFORPRO 2 / COMFORPRO / COMFOR PRO 2 / COMFOR PRO / OPTIPRO 2 / PRO 2 / OPTIPRO / PRO / COMFY 2 / COMFY / EXCELLA 2 / EXCELLA GOLD 2 / GOLD 2 / PLUS 2 / ILLUMA 2 / PLATINUM 2 / GERBER 2 / PREMIUM 2 / ORIGINAL 2 / EXCELLA / ILLUMA / PLATINUM / GERBER / ORIGINAL / PREMIUM / EXCELLA GOLD / PLUS / GOLD / TOTAL COMFOR / COMFOR TOTAL / TOTAL COMFOR 2 / COMFOR / TOTAL 2 / OLIGOBIOTICS / OLIGOBIÓTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / OLIGOSSACARÍDEOS / HMO / HM-O / OPTIPRO</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4069&nbsp;Registro de fórmulas infantis</p>
-  <p class="dou-paragraph" >----------------------------------------</p>
-  <p class="dou-paragraph" >NUNESFARMA DISTRIBUIDORA DE PRODUTOS FARMACÊUTICOS LTDA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;75.014.167/0001-00</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.168504/2021-18&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.7475.0002.001-2</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;CELULOSICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS PARA NUTRIÇÃO ENTERAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;05/2027</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;NESH PENTASURE CRH / NESH PENTASURE CRN / NESH PENTASURE / NESH PENTASURE DII / NESH PENTASURE IR / NESH PENTASURE IBD</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4059&nbsp;Registro de fórmula modificada para nutrição enteral</p>
-  <p class="dou-paragraph" >----------------------------------------</p>
-  <p class="dou-paragraph" >NUTRICIUM INDÚSTRIA E COMÉRCIO LTDA - ME&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;04.040.657/0001-33</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.673694/2014-12&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.7229.0013.001-4</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS PARA NUTRIÇÃO ENTERAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4055&nbsp;Cancelamento de Registro de Alimentos - Anvisa</p>
-  <p class="dou-paragraph" >----------------------------------------</p>
-  <p class="dou-paragraph" >NUTRIMED INDUSTRIAL LTDA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;72.563.158/0001-80</p>
-  <p class="dou-paragraph" >&nbsp;MÓDULO DE L-GLUTAMINA PARA NUTRIÇÃO ENTERAL E ORAL - HOLANDA&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25016.837310/01&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.7419.0017.010-6</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ELASTOMERICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS PARA NUTRIÇÃO ENTERAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4098&nbsp;Revalidação de registro de módulos para nutrição enteral</p>
-  <p class="dou-paragraph" >&nbsp;MÓDULO DE L-GLUTAMINA PARA NUTRIÇÃO ENTERAL E ORAL - CHINA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25016.837310/01&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.7419.0017.011-4</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ELASTOMERICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS PARA NUTRIÇÃO ENTERAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4098&nbsp;Revalidação de registro de módulos para nutrição enteral</p>
-  <p class="dou-paragraph" >&nbsp;MÓDULO DE L-GLUTAMINA PARA NUTRIÇÃO ENTERAL E ORAL - SOROCABA/SP&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25016.837310/01&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.7419.0017.012-2</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ELASTOMERICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS PARA NUTRIÇÃO ENTERAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4098&nbsp;Revalidação de registro de módulos para nutrição enteral</p>
-  <p class="dou-paragraph" >&nbsp;MÓDULO DE L-GLUTAMINA PARA NUTRIÇÃO ENTERAL E ORAL - INGLATERRA&nbsp;&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25016.837310/01&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.7419.0017.013-0</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ELASTOMERICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS PARA NUTRIÇÃO ENTERAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4098&nbsp;Revalidação de registro de módulos para nutrição enteral</p>
-  <p class="dou-paragraph" >&nbsp;MÓDULO DE L-GLUTAMINA PARA NUTRIÇÃO ENTERAL E ORAL - ARGENTINA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25016.837310/01&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.7419.0017.014-9</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ELASTOMERICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS PARA NUTRIÇÃO ENTERAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4098&nbsp;Revalidação de registro de módulos para nutrição enteral</p>
-  <p class="dou-paragraph" >&nbsp;MÓDULO DE L-GLUTAMINA PARA NUTRIÇÃO ENTERAL E ORAL - ALEMANHA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25016.837310/01&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.7419.0017.015-7</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ELASTOMERICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS PARA NUTRIÇÃO ENTERAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4098&nbsp;Revalidação de registro de módulos para nutrição enteral</p>
-  <p class="dou-paragraph" >&nbsp;MÓDULO DE L-GLUTAMINA PARA NUTRIÇÃO ENTERAL E ORAL - POÇOS DE CALDAS/MG</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25016.837310/01&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.7419.0017.016-5</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;METALICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ELASTOMERICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;PLASTICA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;24 Meses</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS PARA NUTRIÇÃO ENTERAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12/2026</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4098&nbsp;Revalidação de registro de módulos para nutrição enteral</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.782605/2015-19&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.7419.0052.001-8</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS PARA NUTRIÇÃO ENTERAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4055&nbsp;Cancelamento de Registro de Alimentos - Anvisa</p>
-  <p class="dou-paragraph" >&nbsp;FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.782605/2015-19&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.7419.0052.002-6</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS PARA NUTRIÇÃO ENTERAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4055&nbsp;Cancelamento de Registro de Alimentos - Anvisa</p>
-  <p class="dou-paragraph" >----------------------------------------</p>
-  <p class="dou-paragraph" >ORIENT MIX FITOTERÁPICOS DO BRASIL LTDA.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;73.657.876/0001-89</p>
-  <p class="dou-paragraph" >&nbsp;MODULO DE GLUTAMINA PARA NUTRIÇÃO ENTERAL E ORAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25351.927764/2016-95&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.2384.0039.001-1</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS PARA NUTRIÇÃO ENTERAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4055&nbsp;Cancelamento de Registro de Alimentos - Anvisa</p>
-  <p class="dou-paragraph" >----------------------------------------</p>
-  <p class="dou-paragraph" >WW SPORTS IMPORTADORA, EXPORTADORA E COMERCIAL LTDA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;03.248.412/0004-86</p>
-  <p class="dou-paragraph" >&nbsp;MODULO DE L-GLUTAMINA PARA NUTRICAO ENTERAL OU ORAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;25060.002921/2012-12&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.4016.0034.001-1</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;ALIMENTOS PARA NUTRIÇÃO ENTERAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
-  <p class="dou-paragraph" >&nbsp;&nbsp;&nbsp;4055 Cancelamento de Registro de Alimentos - Anvisa</p>
- </body>
-</html></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO RE Nº 1.387, DE 28 DE Abril DE 2022
 
+A Gerente-Geral de Alimentos, no uso das atribuições que lhe confere o art. 96, aliado ao art. 203, I, §1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada-RDC nº 585, de 10 de dezembro de 2021, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art.1º** Deferir as petições relacionadas à Gerência-Geral de Alimentos, conforme relação anexa.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+PATRÍCIA FERNANDES NANTES DE CASTILHO
+
+## ANEXO
+
+Relatório de Conferência de Alimentos. Publicação nr.: 653922
+
+NOME DA EMPRESA CNPJ
+
+NOME DO PRODUTO UF
+
+NUMERO DO PROCESSO NUMERO DE REGISTRO
+
+EMBALAGEM VALIDADE PRODUTO
+
+CLASS/CAT DESCRIÇÃO VALIDADE REGISTRO
+
+MARCA DO PRODUTO
+
+ASSUNTO PETIÇÃO
+
+----------------------------------------
+
+ENTERALL INDÚSTRIA E COMÉRCIO DE ALIMENTOS ESPECIAIS LTDA 14.929.149/0002-45
+
+FÓRMULA PADRÃO PARA NUTRIÇÃO ENTERAL E ORAL
+
+25351.203450/2021-36 6.7557.0005.001-3
+
+PLASTICA 12 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 05/2027
+
+BASIC 1.5 / ENTERALL / SOY / BLUEBOX / NAVYBOX / GREENBOX / INTAKE / ISONUTRI / TOHEALTH / OPENBOX / WHITEBOX / HEALTHIN
+
+4057 Registro de fórmula padrão para nutrição enteral
+
+FÓRMULA PADRÃO PARA NUTRIÇÃO ENTERAL E ORAL
+
+25351.203940/2021-32 6.7557.0006.001-9
+
+PLASTICA 12 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 05/2027
+
+FIBER 1.2 / ENTERALL / SOY / BLUEBOX / NAVYBOX / GREENBOX / INTAKE / ISONUTRI / TOHEALTH / OPENBOX / WHITEBOX / HEALTHIN
+
+4057 Registro de fórmula padrão para nutrição enteral
+
+FÓRMULA PADRÃO PARA NUTRIÇÃO ENTERAL E ORAL
+
+25351.204409/2021-87 6.7557.0007.001-4
+
+PLASTICA 12 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 05/2027
+
+SOY 1.2 / ENTERALL / BLUEBOX / NAVYBOX / GREENBOX / INTAKE / ISONUTRI / TOHEALTH / OPENBOX / WHITEBOX / HEALTHIN
+
+4057 Registro de fórmula padrão para nutrição enteral
+
+----------------------------------------
+
+FRESENIUS KABI BRASIL LTDA 49.324.221/0001-04
+
+FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL - HOLANDA
+
+25351.411930/2013-51 6.2047.9984.002-3
+
+PLASTICA 12 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 09/2024
+
+4051 Inclusão de Unidade Fabril
+
+----------------------------------------
+
+GDS - GROW DIETARY SUPPLEMENT DO BRASIL LTDA 19.897.687/0001-38
+
+MÓDULO DE L-GLUTAMINA PARA NUTRIÇÃO ENTERAL E ORAL
+
+25351.182041/2016-01 6.7254.0002.001-1
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+----------------------------------------
+
+ICOBOM - INDUSTRIA E COMERCIO DE ALIMENTOS LTDA 82.231.200/0001-10
+
+MÓDULO DE L- GLUTAMINA PARA NUTRIÇÃO ENTERAL E ORAL
+
+25351.832540/2016-37 5.3298.0007.001-6
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+----------------------------------------
+
+MONDELEZ BRASIL LTDA 33.033.028/0042-52
+
+GOMA DE MASCAR SBR ARTIF DE ERVAS CAMPESTRES E MENTOL
+
+25351.017585/2012-51 6.7026.0009.001-2
+
+ALIMENTOS C/ALEGAÇOES DE PROPRIEDADES FUNCIONAL E OU DE SAUDE
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+GOMA DE MASCAR SBR ARTIF DE ERVAS CAMPESTRES E MENTOL
+
+25351.017585/2012-51 6.7026.0009.002-0
+
+ALIMENTOS C/ALEGAÇOES DE PROPRIEDADES FUNCIONAL E OU DE SAUDE
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+GOMA DE MASCAR SBR ARTIF DE ERVAS CAMPESTRES E MENTOL
+
+25351.017585/2012-51 6.7026.0009.003-9
+
+ALIMENTOS C/ALEGAÇOES DE PROPRIEDADES FUNCIONAL E OU DE SAUDE
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+GOMA DE MASCAR SBR ARTIF DE ERVAS CAMPESTRES E MENTOL
+
+25351.017585/2012-51 6.7026.0009.004-7
+
+ALIMENTOS C/ALEGAÇOES DE PROPRIEDADES FUNCIONAL E OU DE SAUDE
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+GOMA DE MASCAR SBR ARTIF DE ERVAS CAMPESTRES E MENTOL
+
+25351.017585/2012-51 6.7026.0009.005-5
+
+ALIMENTOS C/ALEGAÇOES DE PROPRIEDADES FUNCIONAL E OU DE SAUDE
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+GOMA DE MASCAR SBR ARTIF DE ERVAS CAMPESTRES E MENTOL
+
+25351.017585/2012-51 6.7026.0009.006-3
+
+ALIMENTOS C/ALEGAÇOES DE PROPRIEDADES FUNCIONAL E OU DE SAUDE
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+GOMA DE MASCAR SBR ARTIF DE ERVAS CAMPESTRES E MENTOL
+
+25351.017585/2012-51 6.7026.0009.007-1
+
+ALIMENTOS C/ALEGAÇOES DE PROPRIEDADES FUNCIONAL E OU DE SAUDE
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+GOMA DE MASCAR SBR ARTIF DE ERVAS CAMPESTRES E MENTOL
+
+25351.017585/2012-51 6.7026.0009.008-1
+
+ALIMENTOS C/ALEGAÇOES DE PROPRIEDADES FUNCIONAL E OU DE SAUDE
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+----------------------------------------
+
+NESTLE BRASIL LTDA 60.409.075/0001-52
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA
+
+25004.120120/2008-16 6.5965.0006.001-1
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA
+
+25004.120120/2008-16 6.5965.0006.002-8
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA
+
+25004.120120/2008-16 6.5965.0006.003-6
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES E CRIANÇAS DE PRIMEIRA INFÂNCIA
+
+25004.120120/2008-16 6.5965.0006.004-4
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL - ARAÇATUBA/SP
+
+25004.330015/2011-88 4.0076.1948.001-6
+
+CELULOSICA 12 Meses
+
+PLASTICA 12 Meses
+
+METALICA 12 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 05/2026
+
+4096 Revalidação de registro de fórmulas modificadas para nutrição enteral
+
+FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL - SÃO JOSÉ DO RIO PARDO/SP
+
+25004.330015/2011-88 4.0076.1948.002-4
+
+CELULOSICA 12 Meses
+
+METALICA 12 Meses
+
+PLASTICA 12 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 05/2026
+
+4096 Revalidação de registro de fórmulas modificadas para nutrição enteral
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - ARAÇATUBA/SP
+
+25351.256843/2021-42 6.5965.0156.001-6
+
+METALICA 12 Meses
+
+PLASTICA 12 Meses
+
+ALIMENTOS INFANTIS 04/2027
+
+NAN / COMFOR / NAN 2 / COMFOR 2 / HM-O / HM-O 2 / PRO-COMFOR 2 / PRO-COMFOR / PRO COMFOR 2 / PRO COMFOR / PROCOMFOR 2 / PROCOMFOR / COMFOR-PRO 2 / COMFOR-PRO / COMFORPRO 2 / COMFORPRO / COMFOR PRO 2 / COMFOR PRO / OPTIPRO 2 / PRO 2 / OPTIPRO / PRO / COMFY 2 / COMFY / EXCELLA 2 / EXCELLA GOLD 2 / GOLD 2 / PLUS 2 / ILLUMA 2 / PLATINUM 2 / GERBER 2 / PREMIUM 2 / ORIGINAL 2 / EXCELLA / ILLUMA / PLATINUM / GERBER / ORIGINAL / PREMIUM / EXCELLA GOLD / PLUS / GOLD / TOTAL COMFOR / COMFOR TOTAL / TOTAL COMFOR 2 / COMFOR / TOTAL 2 / OLIGOBIOTICS / OLIGOBIÓTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / OLIGOSSACARÍDEOS / HMO / HM-O / OPTIPRO
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - ALEMANHA
+
+25351.256843/2021-42 6.5965.0156.002-4
+
+PLASTICA 12 Meses
+
+METALICA 12 Meses
+
+ALIMENTOS INFANTIS 04/2027
+
+NAN / COMFOR / NAN 2 / COMFOR 2 / HM-O / HM-O 2 / PRO-COMFOR 2 / PRO-COMFOR / PRO COMFOR 2 / PRO COMFOR / PROCOMFOR 2 / PROCOMFOR / COMFOR-PRO 2 / COMFOR-PRO / COMFORPRO 2 / COMFORPRO / COMFOR PRO 2 / COMFOR PRO / OPTIPRO 2 / PRO 2 / OPTIPRO / PRO / COMFY 2 / COMFY / EXCELLA 2 / EXCELLA GOLD 2 / GOLD 2 / PLUS 2 / ILLUMA 2 / PLATINUM 2 / GERBER 2 / PREMIUM 2 / ORIGINAL 2 / EXCELLA / ILLUMA / PLATINUM / GERBER / ORIGINAL / PREMIUM / EXCELLA GOLD / PLUS / GOLD / TOTAL COMFOR / COMFOR TOTAL / TOTAL COMFOR 2 / COMFOR / TOTAL 2 / OLIGOBIOTICS / OLIGOBIÓTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / OLIGOSSACARÍDEOS / HMO / HM-O / OPTIPRO
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - MÉXICO
+
+25351.256843/2021-42 6.5965.0156.003-2
+
+PLASTICA 12 Meses
+
+METALICA 12 Meses
+
+ALIMENTOS INFANTIS 04/2027
+
+NAN / COMFOR / NAN 2 / COMFOR 2 / HM-O / HM-O 2 / PRO-COMFOR 2 / PRO-COMFOR / PRO COMFOR 2 / PRO COMFOR / PROCOMFOR 2 / PROCOMFOR / COMFOR-PRO 2 / COMFOR-PRO / COMFORPRO 2 / COMFORPRO / COMFOR PRO 2 / COMFOR PRO / OPTIPRO 2 / PRO 2 / OPTIPRO / PRO / COMFY 2 / COMFY / EXCELLA 2 / EXCELLA GOLD 2 / GOLD 2 / PLUS 2 / ILLUMA 2 / PLATINUM 2 / GERBER 2 / PREMIUM 2 / ORIGINAL 2 / EXCELLA / ILLUMA / PLATINUM / GERBER / ORIGINAL / PREMIUM / EXCELLA GOLD / PLUS / GOLD / TOTAL COMFOR / COMFOR TOTAL / TOTAL COMFOR 2 / COMFOR / TOTAL 2 / OLIGOBIOTICS / OLIGOBIÓTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / OLIGOSSACARÍDEOS / HMO / HM-O / OPTIPRO
+
+4069 Registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES - ESTADOS UNIDOS
+
+25351.256843/2021-42 6.5965.0156.004-0
+
+PLASTICA 12 Meses
+
+METALICA 12 Meses
+
+ALIMENTOS INFANTIS 04/2027
+
+NAN / COMFOR / NAN 2 / COMFOR 2 / HM-O / HM-O 2 / PRO-COMFOR 2 / PRO-COMFOR / PRO COMFOR 2 / PRO COMFOR / PROCOMFOR 2 / PROCOMFOR / COMFOR-PRO 2 / COMFOR-PRO / COMFORPRO 2 / COMFORPRO / COMFOR PRO 2 / COMFOR PRO / OPTIPRO 2 / PRO 2 / OPTIPRO / PRO / COMFY 2 / COMFY / EXCELLA 2 / EXCELLA GOLD 2 / GOLD 2 / PLUS 2 / ILLUMA 2 / PLATINUM 2 / GERBER 2 / PREMIUM 2 / ORIGINAL 2 / EXCELLA / ILLUMA / PLATINUM / GERBER / ORIGINAL / PREMIUM / EXCELLA GOLD / PLUS / GOLD / TOTAL COMFOR / COMFOR TOTAL / TOTAL COMFOR 2 / COMFOR / TOTAL 2 / OLIGOBIOTICS / OLIGOBIÓTICOS / OLIGO-BIOTICS / OLIGO-BIOTICOS / O-BIOTICS / O-BIOTICOS / OLIGOSSACARÍDEOS / HMO / HM-O / OPTIPRO
+
+4069 Registro de fórmulas infantis
+
+----------------------------------------
+
+NUNESFARMA DISTRIBUIDORA DE PRODUTOS FARMACÊUTICOS LTDA 75.014.167/0001-00
+
+FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL
+
+25351.168504/2021-18 6.7475.0002.001-2
+
+CELULOSICA 24 Meses
+
+METALICA 24 Meses
+
+PLASTICA 24 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 05/2027
+
+NESH PENTASURE CRH / NESH PENTASURE CRN / NESH PENTASURE / NESH PENTASURE DII / NESH PENTASURE IR / NESH PENTASURE IBD
+
+4059 Registro de fórmula modificada para nutrição enteral
+
+----------------------------------------
+
+NUTRICIUM INDÚSTRIA E COMÉRCIO LTDA - ME 04.040.657/0001-33
+
+FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL
+
+25351.673694/2014-12 6.7229.0013.001-4
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+----------------------------------------
+
+NUTRIMED INDUSTRIAL LTDA 72.563.158/0001-80
+
+MÓDULO DE L-GLUTAMINA PARA NUTRIÇÃO ENTERAL E ORAL - HOLANDA
+
+25016.837310/01 5.7419.0017.010-6
+
+PLASTICA 24 Meses
+
+ELASTOMERICA 24 Meses
+
+METALICA 24 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 12/2026
+
+4098 Revalidação de registro de módulos para nutrição enteral
+
+MÓDULO DE L-GLUTAMINA PARA NUTRIÇÃO ENTERAL E ORAL - CHINA
+
+25016.837310/01 5.7419.0017.011-4
+
+METALICA 24 Meses
+
+ELASTOMERICA 24 Meses
+
+PLASTICA 24 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 12/2026
+
+4098 Revalidação de registro de módulos para nutrição enteral
+
+MÓDULO DE L-GLUTAMINA PARA NUTRIÇÃO ENTERAL E ORAL - SOROCABA/SP
+
+25016.837310/01 5.7419.0017.012-2
+
+METALICA 24 Meses
+
+ELASTOMERICA 24 Meses
+
+PLASTICA 24 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 12/2026
+
+4098 Revalidação de registro de módulos para nutrição enteral
+
+MÓDULO DE L-GLUTAMINA PARA NUTRIÇÃO ENTERAL E ORAL - INGLATERRA
+
+25016.837310/01 5.7419.0017.013-0
+
+METALICA 24 Meses
+
+ELASTOMERICA 24 Meses
+
+PLASTICA 24 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 12/2026
+
+4098 Revalidação de registro de módulos para nutrição enteral
+
+MÓDULO DE L-GLUTAMINA PARA NUTRIÇÃO ENTERAL E ORAL - ARGENTINA
+
+25016.837310/01 5.7419.0017.014-9
+
+METALICA 24 Meses
+
+ELASTOMERICA 24 Meses
+
+PLASTICA 24 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 12/2026
+
+4098 Revalidação de registro de módulos para nutrição enteral
+
+MÓDULO DE L-GLUTAMINA PARA NUTRIÇÃO ENTERAL E ORAL - ALEMANHA
+
+25016.837310/01 5.7419.0017.015-7
+
+METALICA 24 Meses
+
+ELASTOMERICA 24 Meses
+
+PLASTICA 24 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 12/2026
+
+4098 Revalidação de registro de módulos para nutrição enteral
+
+MÓDULO DE L-GLUTAMINA PARA NUTRIÇÃO ENTERAL E ORAL - POÇOS DE CALDAS/MG
+
+25016.837310/01 5.7419.0017.016-5
+
+METALICA 24 Meses
+
+ELASTOMERICA 24 Meses
+
+PLASTICA 24 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 12/2026
+
+4098 Revalidação de registro de módulos para nutrição enteral
+
+FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL
+
+25351.782605/2015-19 5.7419.0052.001-8
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL
+
+25351.782605/2015-19 5.7419.0052.002-6
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+----------------------------------------
+
+ORIENT MIX FITOTERÁPICOS DO BRASIL LTDA. 73.657.876/0001-89
+
+MODULO DE GLUTAMINA PARA NUTRIÇÃO ENTERAL E ORAL
+
+25351.927764/2016-95 6.2384.0039.001-1
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+----------------------------------------
+
+WW SPORTS IMPORTADORA, EXPORTADORA E COMERCIAL LTDA 03.248.412/0004-86
+
+MODULO DE L-GLUTAMINA PARA NUTRICAO ENTERAL OU ORAL
+
+25060.002921/2012-12 6.4016.0034.001-1
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4055 Cancelamento de Registro de Alimentos - Anvisa

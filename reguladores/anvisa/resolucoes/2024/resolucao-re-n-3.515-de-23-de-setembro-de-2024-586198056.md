@@ -12,78 +12,129 @@ edicao: "185"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-3.515-de-23-de-setembro-de-2024-586198056"
 sha256_html_fonte: f6f4ea0d898648491a8673deb9fb3424be53e9e10b7c83242fc15ac3065e92c4
 baixado_em: 2026-10-16
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE nº 3.515, DE 23 DE SETEMBRO DE 2024
 
-<div class="texto-dou"><html>
- <head></head>
- <body>
-  <p class="identifica">RESOLUÇÃO-RE nº 3.515, DE 23 DE SETEMBRO DE 2024</p>
-  <p class="dou-paragraph" >O COORDENADOR DE AUTORIZAÇÃO DE FUNCIONAMENTO DE EMPRESAS DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no uso das atribuições que lhe confere o art. 144, aliado ao art. 203, I, §1° do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC n° 585, de 10 de dezembro de 2021, resolve:</p>
-  <p class="dou-paragraph" >Art. 1º Alterar Autorização Especial para Empresas de Medicamentos e de Insumos Farmacêuticos, constantes no anexo desta Resolução, de acordo com a Portaria n°. 344, de 12 de maio de 1998 e suas atualizações, observando-se as proibições e restrições estabelecidas.</p>
-  <p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p>
-  <p class="assina">DANIEL MARCOS PEREIRA DOURADO</p>
-  <p class="anexo">ANEXO</p>
-  <p class="dou-paragraph" >CANEIRA &amp; BRANDIMARTI MANIPULACAO RIO PRETO LTDA / 03.882.956/0001-52</p>
-  <p class="dou-paragraph" >25351.198512/2002-18 / 0077997</p>
-  <p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)</p>
-  <p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL</p>
-  <p class="dou-paragraph" >MANIPULAÇÃO DE PRODUTOS MAGISTRAIS: -</p>
-  <p class="dou-paragraph" >MANIPULAÇÃO DE PRODUTOS OFICINAIS: -</p>
-  <p class="dou-paragraph" >7024 - AE - ALTERAÇÃO - FARMÁCIA DE MANIPULAÇÃO - RAZÃO SOCIAL / 1297126246</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >multi express ltda / 18.963.112/0011-85</p>
-  <p class="dou-paragraph" >25351.397651/2024-38 / 1317421</p>
-  <p class="dou-paragraph" >ARMAZENAR: MEDICAMENTO</p>
-  <p class="dou-paragraph" >EXPEDIR: MEDICAMENTO</p>
-  <p class="dou-paragraph" >TRANSPORTAR: MEDICAMENTO</p>
-  <p class="dou-paragraph" >70808 - AE - ALTERAÇÃO - AMPLIAÇÃO DE ATIVIDADE / 1189138247</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >RECOVER FARMA LTDA / 40.633.417/0001-06</p>
-  <p class="dou-paragraph" >25351.492772/2021-40 / 1256849</p>
-  <p class="dou-paragraph" >MANIPULAR: INSUMOS FARMACÊUTICOS</p>
-  <p class="dou-paragraph" >7027 - AE - ALTERAÇÃO - FARMÁCIA DE MANIPULAÇÃO - ENDEREÇO / 1158950241</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DCB DISTRIBUIDORA CIRURGICA BRASILEIRA LTDA / 20.235.404/0001-71</p>
-  <p class="dou-paragraph" >25351.213694/2014-41 / 1101336</p>
-  <p class="dou-paragraph" >ARMAZENAR: MEDICAMENTO</p>
-  <p class="dou-paragraph" >DISTRIBUIR: MEDICAMENTO</p>
-  <p class="dou-paragraph" >EXPEDIR: MEDICAMENTO</p>
-  <p class="dou-paragraph" >TRANSPORTAR: MEDICAMENTO</p>
-  <p class="dou-paragraph" >70808 - AE - ALTERAÇÃO - AMPLIAÇÃO DE ATIVIDADE / 1195775245</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DAIICHI SANKYO BRASIL FARMACÊUTICA LTDA. / 60.874.187/0003-46</p>
-  <p class="dou-paragraph" >25351.403320/2024-44 / 1317999</p>
-  <p class="dou-paragraph" >ARMAZENAR: INSUMOS FARMACÊUTICOS / MEDICAMENTO</p>
-  <p class="dou-paragraph" >DISTRIBUIR: INSUMOS FARMACÊUTICOS / MEDICAMENTO</p>
-  <p class="dou-paragraph" >EXPEDIR: INSUMOS FARMACÊUTICOS / MEDICAMENTO</p>
-  <p class="dou-paragraph" >IMPORTAR: INSUMOS FARMACÊUTICOS / MEDICAMENTO</p>
-  <p class="dou-paragraph" >70808 - AE - ALTERAÇÃO - AMPLIAÇÃO DE ATIVIDADE / 1255385243</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >COMERCIO DE MEDICAMENTOS NUNES LTDA / 12.628.603/0001-11</p>
-  <p class="dou-paragraph" >25351.250165/2011-46 / 1228976</p>
-  <p class="dou-paragraph" >ARMAZENAR: MEDICAMENTO</p>
-  <p class="dou-paragraph" >DISTRIBUIR: MEDICAMENTO</p>
-  <p class="dou-paragraph" >EXPEDIR: MEDICAMENTO</p>
-  <p class="dou-paragraph" >TRANSPORTAR: MEDICAMENTO</p>
-  <p class="dou-paragraph" >70804 - AE - ALTERAÇÃO - ENDEREÇO / 1154749240</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >D. A. DA C. SILVA &amp; CIA LTDA / 41.450.452/0001-52</p>
-  <p class="dou-paragraph" >25351.355961/2024-85 / 1313736</p>
-  <p class="dou-paragraph" >ARMAZENAR: MEDICAMENTO</p>
-  <p class="dou-paragraph" >DISTRIBUIR: MEDICAMENTO</p>
-  <p class="dou-paragraph" >EXPEDIR: MEDICAMENTO</p>
-  <p class="dou-paragraph" >TRANSPORTAR: MEDICAMENTO</p>
-  <p class="dou-paragraph" >70808 - AE - ALTERAÇÃO - AMPLIAÇÃO DE ATIVIDADE / 1152884247</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >CANEIRA &amp; BRANDIMARTI MANIPULACAO RIO PRETO LTDA / 03.882.956/0001-52</p>
-  <p class="dou-paragraph" >25351.007789/01-15 / 1353151</p>
-  <p class="dou-paragraph" >MANIPULAR: INSUMOS FARMACÊUTICOS</p>
-  <p class="dou-paragraph" >7024 - AE - ALTERAÇÃO - FARMÁCIA DE MANIPULAÇÃO - RAZÃO SOCIAL / 1295793245</p>
- </body>
-</html></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE nº 3.515, DE 23 DE SETEMBRO DE 2024
 
+O COORDENADOR DE AUTORIZAÇÃO DE FUNCIONAMENTO DE EMPRESAS DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no uso das atribuições que lhe confere o art. 144, aliado ao art. 203, I, §1° do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC n° 585, de 10 de dezembro de 2021, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º** Alterar Autorização Especial para Empresas de Medicamentos e de Insumos Farmacêuticos, constantes no anexo desta Resolução, de acordo com a Portaria n°. 344, de 12 de maio de 1998 e suas atualizações, observando-se as proibições e restrições estabelecidas.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+DANIEL MARCOS PEREIRA DOURADO
+
+## ANEXO
+
+CANEIRA & BRANDIMARTI MANIPULACAO RIO PRETO LTDA / 03.882.956/0001-52
+
+25351.198512/2002-18 / 0077997
+
+COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL
+
+MANIPULAÇÃO DE PRODUTOS MAGISTRAIS: -
+
+MANIPULAÇÃO DE PRODUTOS OFICINAIS: -
+
+7024 - AE - ALTERAÇÃO - FARMÁCIA DE MANIPULAÇÃO - RAZÃO SOCIAL / 1297126246
+
+--------------------------------------
+
+multi express ltda / 18.963.112/0011-85
+
+25351.397651/2024-38 / 1317421
+
+ARMAZENAR: MEDICAMENTO
+
+EXPEDIR: MEDICAMENTO
+
+TRANSPORTAR: MEDICAMENTO
+
+70808 - AE - ALTERAÇÃO - AMPLIAÇÃO DE ATIVIDADE / 1189138247
+
+--------------------------------------
+
+RECOVER FARMA LTDA / 40.633.417/0001-06
+
+25351.492772/2021-40 / 1256849
+
+MANIPULAR: INSUMOS FARMACÊUTICOS
+
+7027 - AE - ALTERAÇÃO - FARMÁCIA DE MANIPULAÇÃO - ENDEREÇO / 1158950241
+
+--------------------------------------
+
+DCB DISTRIBUIDORA CIRURGICA BRASILEIRA LTDA / 20.235.404/0001-71
+
+25351.213694/2014-41 / 1101336
+
+ARMAZENAR: MEDICAMENTO
+
+DISTRIBUIR: MEDICAMENTO
+
+EXPEDIR: MEDICAMENTO
+
+TRANSPORTAR: MEDICAMENTO
+
+70808 - AE - ALTERAÇÃO - AMPLIAÇÃO DE ATIVIDADE / 1195775245
+
+--------------------------------------
+
+DAIICHI SANKYO BRASIL FARMACÊUTICA LTDA. / 60.874.187/0003-46
+
+25351.403320/2024-44 / 1317999
+
+ARMAZENAR: INSUMOS FARMACÊUTICOS / MEDICAMENTO
+
+DISTRIBUIR: INSUMOS FARMACÊUTICOS / MEDICAMENTO
+
+EXPEDIR: INSUMOS FARMACÊUTICOS / MEDICAMENTO
+
+IMPORTAR: INSUMOS FARMACÊUTICOS / MEDICAMENTO
+
+70808 - AE - ALTERAÇÃO - AMPLIAÇÃO DE ATIVIDADE / 1255385243
+
+--------------------------------------
+
+COMERCIO DE MEDICAMENTOS NUNES LTDA / 12.628.603/0001-11
+
+25351.250165/2011-46 / 1228976
+
+ARMAZENAR: MEDICAMENTO
+
+DISTRIBUIR: MEDICAMENTO
+
+EXPEDIR: MEDICAMENTO
+
+TRANSPORTAR: MEDICAMENTO
+
+70804 - AE - ALTERAÇÃO - ENDEREÇO / 1154749240
+
+--------------------------------------
+
+D. A. DA C. SILVA & CIA LTDA / 41.450.452/0001-52
+
+25351.355961/2024-85 / 1313736
+
+ARMAZENAR: MEDICAMENTO
+
+DISTRIBUIR: MEDICAMENTO
+
+EXPEDIR: MEDICAMENTO
+
+TRANSPORTAR: MEDICAMENTO
+
+70808 - AE - ALTERAÇÃO - AMPLIAÇÃO DE ATIVIDADE / 1152884247
+
+--------------------------------------
+
+CANEIRA & BRANDIMARTI MANIPULACAO RIO PRETO LTDA / 03.882.956/0001-52
+
+25351.007789/01-15 / 1353151
+
+MANIPULAR: INSUMOS FARMACÊUTICOS
+
+7024 - AE - ALTERAÇÃO - FARMÁCIA DE MANIPULAÇÃO - RAZÃO SOCIAL / 1295793245

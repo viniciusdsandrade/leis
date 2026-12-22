@@ -12,12 +12,307 @@ edicao: "56"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-799-de-19-de-marco-de-2020-249241816"
 sha256_html_fonte: 4d0189f8c7bc3384e84bac83306860bc642dae1510116b2e9ec3fe5f3b4f8613
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE nº 799, de 19 de março de 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE nº 799, de 19 de março de 2020</p><p class="dou-paragraph" >O Gerente-Geral de Medicamentos e Produtos Biológicos, no uso das atribuições que lhe confere o art. 130, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art. 1º Declarar o cancelamento de registro de medicamentos e o cancelamento de registro de determinadas apresentações dos medicamentos específicos e fitoterápicos sob os números de processos/números de registro constantes do anexo desta Resolução.</p><p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">GUSTAVO MENDES LIMA SANTOS</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >RAZÃO SOCIAL</p><p class="dou-paragraph" >NOME DO MEDICAMENTO Nº DE REGISTRO</p><p class="dou-paragraph" >Nº DE PROCESSO EXPEDIENTE DA PETIÇÃO</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A</p><p class="dou-paragraph" >REMOTIV 105730353</p><p class="dou-paragraph" >25351.006369/2005-90 3121472/19-0</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >BAXTER HOSPITALAR LTDA</p><p class="dou-paragraph" >CLINOLEIC 106830117</p><p class="dou-paragraph" >25000.012813/99-69 0453585/20-5</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >BIOLAB SANUS FARMACÊUTICA LTDA</p><p class="dou-paragraph" >VITAMINA D3 109740287</p><p class="dou-paragraph" >25351.246478/2019-43 0512676/20-2</p><p class="dou-paragraph" >UREAC 1097402490043</p><p class="dou-paragraph" >UREAC 1097402490035</p><p class="dou-paragraph" >UREAC 1097402490027</p><p class="dou-paragraph" >UREAC 1097402490019</p><p class="dou-paragraph" >25351.446434/2017-50 0726245/20-1</p><p class="dou-paragraph" >ENVID 1097402220046</p><p class="dou-paragraph" >ENVID 1097402220038</p><p class="dou-paragraph" >ENVID 1097402220021</p><p class="dou-paragraph" >ENVID 1097402220011</p><p class="dou-paragraph" >25351.599838/2011-43 0594647/20-6</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >BOEHRINGER INGELHEIM DO BRASIL QUIMICA E FARMACEUTICA</p><p class="dou-paragraph" >PHARMATON 103670157</p><p class="dou-paragraph" >25351.059773/2003-02 1227615/17-4</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A</p><p class="dou-paragraph" >ANGIOLOT 155840123</p><p class="dou-paragraph" >25351.555306/2011-28 3250539/19-6</p><p class="dou-paragraph" >HIPODERMON 155840345</p><p class="dou-paragraph" >25351.555596/2011-10 3248663/19-4</p><p class="dou-paragraph" >VIRILON GINSENG 155840423</p><p class="dou-paragraph" >25351.139207/2013-56 3122652/19-3</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >COSMED INDUSTRIA DE COSMETICOS E MEDICAMENTOS S.A.</p><p class="dou-paragraph" >FORVITAL 178170828</p><p class="dou-paragraph" >25351.262389/2015-52 3351847/19-5</p><p class="dou-paragraph" >CORISTINA VITAMINA C 178170821</p><p class="dou-paragraph" >25351.261863/2015-06 3118588/19-6</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >EMS S/A</p><p class="dou-paragraph" >ENERGIL C AMINO 102350609</p><p class="dou-paragraph" >25351.196594/2002-66 3473363/19-9</p><p class="dou-paragraph" >ENERGIL C 1023502940047</p><p class="dou-paragraph" >25001.016989/84 3339518/19-7</p><p class="dou-paragraph" >ENERGIL C 1023502940225</p><p class="dou-paragraph" >ENERGIL C 1023502940152</p><p class="dou-paragraph" >ENERGIL C 1023502940144</p><p class="dou-paragraph" >ENERGIL C 1023502940136</p><p class="dou-paragraph" >25001.016989/84 3052315/19-0</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >EUROFARMA LABORATÓRIOS S.A.</p><p class="dou-paragraph" >EUTRAMIX 100431070</p><p class="dou-paragraph" >25351.007236/2012-78 3287266/19-6</p><p class="dou-paragraph" >GLICOSE + CLORETO DE SÓDIO 1004310490012</p><p class="dou-paragraph" >GLICOSE + CLORETO DE SÓDIO 1004310490020</p><p class="dou-paragraph" >GLICOSE + CLORETO DE SÓDIO 1004310490039</p><p class="dou-paragraph" >GLICOSE + CLORETO DE SÓDIO 1004310490047</p><p class="dou-paragraph" >GLICOSE + CLORETO DE SÓDIO 1004310490055</p><p class="dou-paragraph" >GLICOSE + CLORETO DE SÓDIO 1004310490063</p><p class="dou-paragraph" >GLICOSE + CLORETO DE SÓDIO 1004310490081</p><p class="dou-paragraph" >GLICOSE + CLORETO DE SÓDIO 1004310490098</p><p class="dou-paragraph" >GLICOSE + CLORETO DE SÓDIO 1004310490101</p><p class="dou-paragraph" >GLICOSE + CLORETO DE SÓDIO 1004310490111</p><p class="dou-paragraph" >25351.277643/2011-88 3172855/19-3</p><p class="dou-paragraph" >GLICOSE MONOIDRATADA 1004310500255</p><p class="dou-paragraph" >GLICOSE MONOIDRATADA 1004310500247</p><p class="dou-paragraph" >GLICOSE MONOIDRATADA 1004310500239</p><p class="dou-paragraph" >GLICOSE MONOIDRATADA 1004310500220</p><p class="dou-paragraph" >GLICOSE MONOIDRATADA 1004310500212</p><p class="dou-paragraph" >GLICOSE MONOIDRATADA 1004310500204</p><p class="dou-paragraph" >GLICOSE MONOIDRATADA 1004310500190</p><p class="dou-paragraph" >GLICOSE MONOIDRATADA 1004310500166</p><p class="dou-paragraph" >GLICOSE MONOIDRATADA 1004310500158</p><p class="dou-paragraph" >GLICOSE MONOIDRATADA 1004310500141</p><p class="dou-paragraph" >GLICOSE MONOIDRATADA 1004310500093</p><p class="dou-paragraph" >GLICOSE MONOIDRATADA 1004310500085</p><p class="dou-paragraph" >GLICOSE MONOIDRATADA 1004310500077</p><p class="dou-paragraph" >GLICOSE MONOIDRATADA 1004310500069</p><p class="dou-paragraph" >GLICOSE MONOIDRATADA 1004310500050</p><p class="dou-paragraph" >GLICOSE MONOIDRATADA 1004310500042</p><p class="dou-paragraph" >GLICOSE MONOIDRATADA 1004310500034</p><p class="dou-paragraph" >GLICOSE MONOIDRATADA 1004310500026</p><p class="dou-paragraph" >GLICOSE MONOIDRATADA 1004310500018</p><p class="dou-paragraph" >25351.277667/2011-28 2687828/19-3</p><p class="dou-paragraph" >HEMOLENTA COM GLICOSE 100431073</p><p class="dou-paragraph" >25351.007253/2012-24 2520630/19-3</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >HALEX ISTAR INDÚSTRIA FARMACÊUTICA SA</p><p class="dou-paragraph" >MANITOL 20% 1031100710056</p><p class="dou-paragraph" >MANITOL 20% 1031100710064</p><p class="dou-paragraph" >25000.003098/96-11 3582690/19-8</p><p class="dou-paragraph" >RINGER 1031100090465</p><p class="dou-paragraph" >RINGER 1031100090058</p><p class="dou-paragraph" >RINGER 1031100090066</p><p class="dou-paragraph" >RINGER 1031100090521</p><p class="dou-paragraph" >RINGER 1031100090491</p><p class="dou-paragraph" >RINGER 1031100090041</p><p class="dou-paragraph" >25001.008215/78 3582630/19-4</p><p class="dou-paragraph" >RINGER COM LACTATO 1031100890011</p><p class="dou-paragraph" >RINGER COM LACTATO 1031100890240</p><p class="dou-paragraph" >RINGER COM LACTATO 1031100890232</p><p class="dou-paragraph" >RINGER COM LACTATO 1031100890208</p><p class="dou-paragraph" >RINGER COM LACTATO 1031100890194</p><p class="dou-paragraph" >RINGER COM LACTATO 1031100890143</p><p class="dou-paragraph" >RINGER COM LACTATO 1031100890135</p><p class="dou-paragraph" >RINGER COM LACTATO 1031100890054</p><p class="dou-paragraph" >RINGER COM LACTATO 1031100890038</p><p class="dou-paragraph" >25351.166852/2002-80 3583022/19-1</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >LABORATÓRIO CATARINENSE LTDA.</p><p class="dou-paragraph" >GINKGO CATARINENSE 1006633710010</p><p class="dou-paragraph" >GINKGO CATARINENSE 1006633710037</p><p class="dou-paragraph" >25000.021396/98-73 0765903/20-2</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >NATULAB LABORATÓRIO S.A</p><p class="dou-paragraph" >NUTRICRESS 138410067</p><p class="dou-paragraph" >25351.690423/2013-61 2664972/19-1</p><p class="dou-paragraph" >STARFOR C 1384100410060</p><p class="dou-paragraph" >STARFOR C 1384100410052</p><p class="dou-paragraph" >STARFOR C 1384100410044</p><p class="dou-paragraph" >STARFOR C 1384100410036</p><p class="dou-paragraph" >25351.748853/2008-11 3420564/19-1</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >SANOFI-AVENTIS FARMACÊUTICA LTDA.</p><p class="dou-paragraph" >ANTISTAX 113001177</p><p class="dou-paragraph" >25351.352795/2017-15 3358199/19-1</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >SUN FARMACÊUTICA DO BRASIL LTDA</p><p class="dou-paragraph" >FONTICAL 146820004</p><p class="dou-paragraph" >25351.009254/00-90 0542549/20-2</p><p class="dou-paragraph" >FOLANTINE 146820002</p><p class="dou-paragraph" >25351.009255/00-52 0539464/20-3</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A</p><p class="dou-paragraph" >CARVEROL 1049713720024</p><p class="dou-paragraph" >25351.707878/2008-86 3506295/19-9</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >ZAMBON LABORATÓRIOS FARMACÊUTICOS LTDA.</p><p class="dou-paragraph" >FLUIMARE 100849946</p><p class="dou-paragraph" >25351.131438/2006-83 2546578/19-3</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE nº 799, de 19 de março de 2020
 
+O Gerente-Geral de Medicamentos e Produtos Biológicos, no uso das atribuições que lhe confere o art. 130, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º** Declarar o cancelamento de registro de medicamentos e o cancelamento de registro de determinadas apresentações dos medicamentos específicos e fitoterápicos sob os números de processos/números de registro constantes do anexo desta Resolução.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+GUSTAVO MENDES LIMA SANTOS
+
+## ANEXO
+
+RAZÃO SOCIAL
+
+NOME DO MEDICAMENTO Nº DE REGISTRO
+
+Nº DE PROCESSO EXPEDIENTE DA PETIÇÃO
+
+----------------------------
+
+ACHÉ LABORATÓRIOS FARMACÊUTICOS S.A
+
+REMOTIV 105730353
+
+25351.006369/2005-90 3121472/19-0
+
+----------------------------
+
+BAXTER HOSPITALAR LTDA
+
+CLINOLEIC 106830117
+
+25000.012813/99-69 0453585/20-5
+
+----------------------------
+
+BIOLAB SANUS FARMACÊUTICA LTDA
+
+VITAMINA D3 109740287
+
+25351.246478/2019-43 0512676/20-2
+
+UREAC 1097402490043
+
+UREAC 1097402490035
+
+UREAC 1097402490027
+
+UREAC 1097402490019
+
+25351.446434/2017-50 0726245/20-1
+
+ENVID 1097402220046
+
+ENVID 1097402220038
+
+ENVID 1097402220021
+
+ENVID 1097402220011
+
+25351.599838/2011-43 0594647/20-6
+
+----------------------------
+
+BOEHRINGER INGELHEIM DO BRASIL QUIMICA E FARMACEUTICA
+
+PHARMATON 103670157
+
+25351.059773/2003-02 1227615/17-4
+
+----------------------------
+
+BRAINFARMA INDÚSTRIA QUÍMICA E FARMACÊUTICA S.A
+
+ANGIOLOT 155840123
+
+25351.555306/2011-28 3250539/19-6
+
+HIPODERMON 155840345
+
+25351.555596/2011-10 3248663/19-4
+
+VIRILON GINSENG 155840423
+
+25351.139207/2013-56 3122652/19-3
+
+----------------------------
+
+COSMED INDUSTRIA DE COSMETICOS E MEDICAMENTOS S.A.
+
+FORVITAL 178170828
+
+25351.262389/2015-52 3351847/19-5
+
+CORISTINA VITAMINA C 178170821
+
+25351.261863/2015-06 3118588/19-6
+
+----------------------------
+
+EMS S/A
+
+ENERGIL C AMINO 102350609
+
+25351.196594/2002-66 3473363/19-9
+
+ENERGIL C 1023502940047
+
+25001.016989/84 3339518/19-7
+
+ENERGIL C 1023502940225
+
+ENERGIL C 1023502940152
+
+ENERGIL C 1023502940144
+
+ENERGIL C 1023502940136
+
+25001.016989/84 3052315/19-0
+
+----------------------------
+
+EUROFARMA LABORATÓRIOS S.A.
+
+EUTRAMIX 100431070
+
+25351.007236/2012-78 3287266/19-6
+
+GLICOSE + CLORETO DE SÓDIO 1004310490012
+
+GLICOSE + CLORETO DE SÓDIO 1004310490020
+
+GLICOSE + CLORETO DE SÓDIO 1004310490039
+
+GLICOSE + CLORETO DE SÓDIO 1004310490047
+
+GLICOSE + CLORETO DE SÓDIO 1004310490055
+
+GLICOSE + CLORETO DE SÓDIO 1004310490063
+
+GLICOSE + CLORETO DE SÓDIO 1004310490081
+
+GLICOSE + CLORETO DE SÓDIO 1004310490098
+
+GLICOSE + CLORETO DE SÓDIO 1004310490101
+
+GLICOSE + CLORETO DE SÓDIO 1004310490111
+
+25351.277643/2011-88 3172855/19-3
+
+GLICOSE MONOIDRATADA 1004310500255
+
+GLICOSE MONOIDRATADA 1004310500247
+
+GLICOSE MONOIDRATADA 1004310500239
+
+GLICOSE MONOIDRATADA 1004310500220
+
+GLICOSE MONOIDRATADA 1004310500212
+
+GLICOSE MONOIDRATADA 1004310500204
+
+GLICOSE MONOIDRATADA 1004310500190
+
+GLICOSE MONOIDRATADA 1004310500166
+
+GLICOSE MONOIDRATADA 1004310500158
+
+GLICOSE MONOIDRATADA 1004310500141
+
+GLICOSE MONOIDRATADA 1004310500093
+
+GLICOSE MONOIDRATADA 1004310500085
+
+GLICOSE MONOIDRATADA 1004310500077
+
+GLICOSE MONOIDRATADA 1004310500069
+
+GLICOSE MONOIDRATADA 1004310500050
+
+GLICOSE MONOIDRATADA 1004310500042
+
+GLICOSE MONOIDRATADA 1004310500034
+
+GLICOSE MONOIDRATADA 1004310500026
+
+GLICOSE MONOIDRATADA 1004310500018
+
+25351.277667/2011-28 2687828/19-3
+
+HEMOLENTA COM GLICOSE 100431073
+
+25351.007253/2012-24 2520630/19-3
+
+----------------------------
+
+HALEX ISTAR INDÚSTRIA FARMACÊUTICA SA
+
+MANITOL 20% 1031100710056
+
+MANITOL 20% 1031100710064
+
+25000.003098/96-11 3582690/19-8
+
+RINGER 1031100090465
+
+RINGER 1031100090058
+
+RINGER 1031100090066
+
+RINGER 1031100090521
+
+RINGER 1031100090491
+
+RINGER 1031100090041
+
+25001.008215/78 3582630/19-4
+
+RINGER COM LACTATO 1031100890011
+
+RINGER COM LACTATO 1031100890240
+
+RINGER COM LACTATO 1031100890232
+
+RINGER COM LACTATO 1031100890208
+
+RINGER COM LACTATO 1031100890194
+
+RINGER COM LACTATO 1031100890143
+
+RINGER COM LACTATO 1031100890135
+
+RINGER COM LACTATO 1031100890054
+
+RINGER COM LACTATO 1031100890038
+
+25351.166852/2002-80 3583022/19-1
+
+----------------------------
+
+LABORATÓRIO CATARINENSE LTDA.
+
+GINKGO CATARINENSE 1006633710010
+
+GINKGO CATARINENSE 1006633710037
+
+25000.021396/98-73 0765903/20-2
+
+----------------------------
+
+NATULAB LABORATÓRIO S.A
+
+NUTRICRESS 138410067
+
+25351.690423/2013-61 2664972/19-1
+
+STARFOR C 1384100410060
+
+STARFOR C 1384100410052
+
+STARFOR C 1384100410044
+
+STARFOR C 1384100410036
+
+25351.748853/2008-11 3420564/19-1
+
+----------------------------
+
+SANOFI-AVENTIS FARMACÊUTICA LTDA.
+
+ANTISTAX 113001177
+
+25351.352795/2017-15 3358199/19-1
+
+----------------------------
+
+SUN FARMACÊUTICA DO BRASIL LTDA
+
+FONTICAL 146820004
+
+25351.009254/00-90 0542549/20-2
+
+FOLANTINE 146820002
+
+25351.009255/00-52 0539464/20-3
+
+----------------------------
+
+UNIÃO QUÍMICA FARMACÊUTICA NACIONAL S/A
+
+CARVEROL 1049713720024
+
+25351.707878/2008-86 3506295/19-9
+
+----------------------------
+
+ZAMBON LABORATÓRIOS FARMACÊUTICOS LTDA.
+
+FLUIMARE 100849946
+
+25351.131438/2006-83 2546578/19-3

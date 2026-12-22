@@ -12,12 +12,289 @@ edicao: "142"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-2.627-de-23-de-julho-de-2020-268679588"
 sha256_html_fonte: a525488d6f1692e93d3d2b45279b56aa188a32b94330c96249e58e8455e8817b
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 2.627, DE 23 DE JULHO DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE Nº 2.627, DE 23 DE JULHO DE 2020</p><p class="dou-paragraph" >O Gerente-Geral de Medicamentos e Produtos Biológicos, no uso das atribuições que lhe confere o art. 130, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art. 1º Deferir petições relacionadas à Gerência-Geral de Medicamentos, conforme anexo.</p><p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor 90 (noventa) dias a partir da data de sua publicação.</p><p class="assina">GUSTAVO MENDES LIMA SANTOS</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >NOME DA EMPRESA CNPJ</p><p class="dou-paragraph" >PRINCIPIO(S) ATIVO(S)</p><p class="dou-paragraph" >NOME DO MEDICAMENTO NUMERO DO PROCESSO VENCIMENTO DO REGISTRO</p><p class="dou-paragraph" >ASSUNTO DA PETIÇÃO EXPEDIENTE</p><p class="dou-paragraph" >NUMERO DE REGISTRO VALIDADE</p><p class="dou-paragraph" >APRESENTAÇÃO DO PRODUTO</p><p class="dou-paragraph" >PRINCIPIO(S) ATIVO(S)</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >Aché Laboratórios Farmacêuticos S.A 60659463002992</p><p class="dou-paragraph" >CYNARA SCOLYMUS L.</p><p class="dou-paragraph" >ALCAHERB 25351.107071/2020-35 03/2028</p><p class="dou-paragraph" >11199 MEDICAMENTO FITOTERÁPICO - SOLICITAÇÃO DE TRANSFERÊNCIA DE TITULARIDADE DE REGISTRO (OPERAÇÃO COMERCIAL) 0488031/20-5</p><p class="dou-paragraph" >1.0573.0741.001-2 24 Meses</p><p class="dou-paragraph" >1 ML/ML SOL OR CT FR VD AMB GOT X 30 ML</p><p class="dou-paragraph" >1.0573.0741.002-0 24 Meses</p><p class="dou-paragraph" >400 MG CAP GEL DURA CT BL AL PLAS X 50</p><p class="dou-paragraph" >1.0573.0741.003-9 24 Meses</p><p class="dou-paragraph" >400 MG CAP GEL DURA CT BL AL PLAS X 30</p><p class="dou-paragraph" >1.0573.0741.004-7 24 Meses</p><p class="dou-paragraph" >400 MG CAP GEL DURA CT BL AL PLAS X 45</p><p class="dou-paragraph" >1.0573.0741.005-5 24 Meses</p><p class="dou-paragraph" >400 MG CAP GEL DURA CT BL AL PLAS X 60</p><p class="dou-paragraph" >1.0573.0741.006-3 24 Meses</p><p class="dou-paragraph" >400 MG CAP GEL DURA CT BL AL PLAS X 750</p><p class="dou-paragraph" >1.0573.0741.007-1 24 Meses</p><p class="dou-paragraph" >400 MG CAP GEL DURA CT BL AL PLAS X 1500</p><p class="dou-paragraph" >1.0573.0741.008-1 24 Meses</p><p class="dou-paragraph" >400 MG CAP GEL DURA CT BL AL PLAS X 3000</p><p class="dou-paragraph" >1.0573.0741.009-8 24 Meses</p><p class="dou-paragraph" >1 ML/ML SOL OR CX 42 FR VD AMB GOT X 30 ML</p><p class="dou-paragraph" >PASSIFLORA INCARNATA</p><p class="dou-paragraph" >ZEN 25351.107549/2020-27 08/2025</p><p class="dou-paragraph" >11199 MEDICAMENTO FITOTERÁPICO - SOLICITAÇÃO DE TRANSFERÊNCIA DE TITULARIDADE DE REGISTRO (OPERAÇÃO COMERCIAL) 0488746/20-8</p><p class="dou-paragraph" >1.0573.0742.001-8 24 Meses</p><p class="dou-paragraph" >400 MG CAP GEL DURA CT FR PLAS OPC X 50</p><p class="dou-paragraph" >1.0573.0742.002-6 24 Meses</p><p class="dou-paragraph" >400 MG CAP GEL DURA CT FR PLAS OPC X 60</p><p class="dou-paragraph" >1.0573.0742.003-4 24 Meses</p><p class="dou-paragraph" >400 MG CAP GEL DURA CT FR PLAS OPC X 100</p><p class="dou-paragraph" >1.0573.0742.004-2 24 Meses</p><p class="dou-paragraph" >1 ML/ML SOL OR CT FR VD AMB X 100 ML</p><p class="dou-paragraph" >1.0573.0742.005-0 24 Meses</p><p class="dou-paragraph" >400 MG CAP DURA CT BL AL PLAS PVC X 100</p><p class="dou-paragraph" >1.0573.0742.006-9 24 Meses</p><p class="dou-paragraph" >400 MG CAP DURA CT BL AL PLAS PVC X 60</p><p class="dou-paragraph" >1.0573.0742.007-7 24 Meses</p><p class="dou-paragraph" >400 MG CAP DURA CT BL AL PLAS PVC X 50</p><p class="dou-paragraph" >1.0573.0742.008-5 24 Meses</p><p class="dou-paragraph" >400 MG CAP DURA CT BL AL PLAS PVC X 30</p><p class="dou-paragraph" >1.0573.0742.009-3 24 Meses</p><p class="dou-paragraph" >400 MG CAP DURA CT BL AL PLAS PVC X 45</p><p class="dou-paragraph" >ECHINACEA PURPUREA (L.) MOENCH</p><p class="dou-paragraph" >EQUINÁCEA TIARAJU 25351.107553/2020-95 07/2028</p><p class="dou-paragraph" >11199 MEDICAMENTO FITOTERÁPICO - SOLICITAÇÃO DE TRANSFERÊNCIA DE TITULARIDADE DE REGISTRO (OPERAÇÃO COMERCIAL) 0488752/20-2</p><p class="dou-paragraph" >1.0573.0743.001-3 24 Meses</p><p class="dou-paragraph" >250 MG CAP GEL DURA CT BL AL PVC X 50</p><p class="dou-paragraph" >1.0573.0743.002-1 24 Meses</p><p class="dou-paragraph" >250 MG CAP GEL DURA CT BL AL PVC X 30</p><p class="dou-paragraph" >1.0573.0743.003-1 24 Meses</p><p class="dou-paragraph" >250 MG CAP GEL DURA CT BL AL PVC X 45</p><p class="dou-paragraph" >1.0573.0743.004-8 24 Meses</p><p class="dou-paragraph" >250 MG CAP GEL DURA CT BL AL PVC X 60</p><p class="dou-paragraph" >VALERIANA OFFICINALIS L.</p><p class="dou-paragraph" >VALERIANA TIARAJU 25351.107554/2020-30 10/2027</p><p class="dou-paragraph" >11199 MEDICAMENTO FITOTERÁPICO - SOLICITAÇÃO DE TRANSFERÊNCIA DE TITULARIDADE DE REGISTRO (OPERAÇÃO COMERCIAL) 0488755/20-7</p><p class="dou-paragraph" >1.0573.0744.001-9 24 Meses</p><p class="dou-paragraph" >250 MG CAP GEL DURA CT BL AL PVC X 30</p><p class="dou-paragraph" >1.0573.0744.002-7 24 Meses</p><p class="dou-paragraph" >250 MG CAP GEL DURA CT BL AL PVC X 45</p><p class="dou-paragraph" >1.0573.0744.003-5 24 Meses</p><p class="dou-paragraph" >250 MG CAP GEL DURA CT BL AL PVC X 60</p><p class="dou-paragraph" >1.0573.0744.004-3 24 Meses</p><p class="dou-paragraph" >250 MG CAP GEL DURA CT BL AL PVC X 750</p><p class="dou-paragraph" >1.0573.0744.005-1 24 Meses</p><p class="dou-paragraph" >250 MG CAP GEL DURA CT BL AL PVC X 1500</p><p class="dou-paragraph" >1.0573.0744.006-1 24 Meses</p><p class="dou-paragraph" >250 MG CAP GEL DURA CT BL AL PVC X 3000</p><p class="dou-paragraph" >1.0573.0744.007-8 24 Meses</p><p class="dou-paragraph" >250 MG CAP GEL DURA CT FR PLAS OPC X 50</p><p class="dou-paragraph" >1.0573.0744.008-6 24 Meses</p><p class="dou-paragraph" >250 MG CAP GEL DURA CT FR PLAS OPC X 100</p><p class="dou-paragraph" >AESCULUS HIPPOCASTANUM L.</p><p class="dou-paragraph" >VARIHERB 25351.107592/2020-92 03/2028</p><p class="dou-paragraph" >11199 MEDICAMENTO FITOTERÁPICO - SOLICITAÇÃO DE TRANSFERÊNCIA DE TITULARIDADE DE REGISTRO (OPERAÇÃO COMERCIAL) 0488884/20-7</p><p class="dou-paragraph" >1.0573.0740.001-7 24 Meses</p><p class="dou-paragraph" >1 ML/ML SOL OR CT FR VD AMB X 30 ML</p><p class="dou-paragraph" >1.0573.0740.002-5 24 Meses</p><p class="dou-paragraph" >250 MG CAP GEL DURA CT BL AL PLAS X 50</p><p class="dou-paragraph" >1.0573.0740.003-3 24 Meses</p><p class="dou-paragraph" >250 MG CAP GEL DURA CT BL AL PLAS X 30</p><p class="dou-paragraph" >1.0573.0740.004-1 24 Meses</p><p class="dou-paragraph" >250 MG CAP GEL DURA CT BL AL PLAS X 45</p><p class="dou-paragraph" >1.0573.0740.005-1 24 Meses</p><p class="dou-paragraph" >250 MG CAP GEL DURA CT BL AL PLAS X 60</p><p class="dou-paragraph" >SENNA ALEXANDRINA MILL.</p><p class="dou-paragraph" >SENE TIARAJU 25351.107598/2020-60 03/2029</p><p class="dou-paragraph" >11199 MEDICAMENTO FITOTERÁPICO - SOLICITAÇÃO DE TRANSFERÊNCIA DE TITULARIDADE DE REGISTRO (OPERAÇÃO COMERCIAL) 0488897/20-9</p><p class="dou-paragraph" >1.0573.0745.001-4 24 Meses</p><p class="dou-paragraph" >400 MG CAP DURA CT BL AL PLAS X 30</p><p class="dou-paragraph" >RHAMNUS PURSHIANA DC.</p><p class="dou-paragraph" >LAXOHERB 25351.107607/2020-12 09/2027</p><p class="dou-paragraph" >11199 MEDICAMENTO FITOTERÁPICO - SOLICITAÇÃO DE TRANSFERÊNCIA DE TITULARIDADE DE REGISTRO (OPERAÇÃO COMERCIAL) 0488818/20-9</p><p class="dou-paragraph" >1.0573.0746.001-1 24 Meses</p><p class="dou-paragraph" >200 MG CAP GEL DURA CT BL AL PVC X 30</p><p class="dou-paragraph" >1.0573.0746.002-8 24 Meses</p><p class="dou-paragraph" >200 MG CAP GEL DURA CT BL AL PVC X 45</p><p class="dou-paragraph" >1.0573.0746.003-6 24 Meses</p><p class="dou-paragraph" >200 MG CAP GEL DURA CT BL AL PVC X 50</p><p class="dou-paragraph" >1.0573.0746.004-4 24 Meses</p><p class="dou-paragraph" >200 MG CAP GEL DURA CT BL AL PVC X 60</p><p class="dou-paragraph" >1.0573.0746.005-2 24 Meses</p><p class="dou-paragraph" >200 MG CAP GEL DURA CT BL AL PVC X 100</p><p class="dou-paragraph" >1.0573.0746.006-0 24 Meses</p><p class="dou-paragraph" >200 MG CAP GEL DURA CT BL AL PVC X 750</p><p class="dou-paragraph" >1.0573.0746.007-9 24 Meses</p><p class="dou-paragraph" >200 MG CAP GEL DURA CT BL AL PVC X 1500</p><p class="dou-paragraph" >1.0573.0746.008-7 24 Meses</p><p class="dou-paragraph" >200 MG CAP GEL DURA CT BL AL PVC X 3000</p><p class="dou-paragraph" >TRIBULUS TERRESTRIS L.</p><p class="dou-paragraph" >HAKOP 25351.107628/2020-38 01/2025</p><p class="dou-paragraph" >11199 MEDICAMENTO FITOTERÁPICO - SOLICITAÇÃO DE TRANSFERÊNCIA DE TITULARIDADE DE REGISTRO (OPERAÇÃO COMERCIAL) 0488928/20-2</p><p class="dou-paragraph" >1.0573.0747.001-5 24 Meses</p><p class="dou-paragraph" >280 MG CAP GEL DURA CT FR PLAS X 60</p><p class="dou-paragraph" >1.0573.0747.002-3 24 Meses</p><p class="dou-paragraph" >280 MG CAP GEL DURA CT FR PLAS X 120</p><p class="dou-paragraph" >1.0573.0747.003-1 24 Meses</p><p class="dou-paragraph" >280 MG CAP GEL DURA CT FR PLAS X 180</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >BIOLAB SANUS FARMACÊUTICA LTDA 49475833000106</p><p class="dou-paragraph" >EXTRATO DO FRUTO DE VACCINIUM MACROCARPON (VACÍNIO)</p><p class="dou-paragraph" >ELLURA 25351.150500/2020-94 04/2027</p><p class="dou-paragraph" >11202 PRODUTO TRADICIONAL FITOTERÁPICO - SOLICITAÇÃO DE TRANSFERÊNCIA DE TITULARIDADE DE REGISTRO (OPERAÇÃO COMERCIAL) 0668216/20-2</p><p class="dou-paragraph" >1.0974.0295.001-1 24 Meses</p><p class="dou-paragraph" >200 MG CAP DURA OR CT BL AL AL X 15</p><p class="dou-paragraph" >1.0974.0295.002-8 24 Meses</p><p class="dou-paragraph" >200 MG CAP DURA OR CT BL AL AL X 30</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 2.627, DE 23 DE JULHO DE 2020
 
+O Gerente-Geral de Medicamentos e Produtos Biológicos, no uso das atribuições que lhe confere o art. 130, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º** Deferir petições relacionadas à Gerência-Geral de Medicamentos, conforme anexo.
+
+**Art. 2º** Esta Resolução entra em vigor 90 (noventa) dias a partir da data de sua publicação.
+
+GUSTAVO MENDES LIMA SANTOS
+
+## ANEXO
+
+NOME DA EMPRESA CNPJ
+
+PRINCIPIO(S) ATIVO(S)
+
+NOME DO MEDICAMENTO NUMERO DO PROCESSO VENCIMENTO DO REGISTRO
+
+ASSUNTO DA PETIÇÃO EXPEDIENTE
+
+NUMERO DE REGISTRO VALIDADE
+
+APRESENTAÇÃO DO PRODUTO
+
+PRINCIPIO(S) ATIVO(S)
+
+----------------------------
+
+Aché Laboratórios Farmacêuticos S.A 60659463002992
+
+CYNARA SCOLYMUS L.
+
+ALCAHERB 25351.107071/2020-35 03/2028
+
+11199 MEDICAMENTO FITOTERÁPICO - SOLICITAÇÃO DE TRANSFERÊNCIA DE TITULARIDADE DE REGISTRO (OPERAÇÃO COMERCIAL) 0488031/20-5
+
+1.0573.0741.001-2 24 Meses
+
+1 ML/ML SOL OR CT FR VD AMB GOT X 30 ML
+
+1.0573.0741.002-0 24 Meses
+
+400 MG CAP GEL DURA CT BL AL PLAS X 50
+
+1.0573.0741.003-9 24 Meses
+
+400 MG CAP GEL DURA CT BL AL PLAS X 30
+
+1.0573.0741.004-7 24 Meses
+
+400 MG CAP GEL DURA CT BL AL PLAS X 45
+
+1.0573.0741.005-5 24 Meses
+
+400 MG CAP GEL DURA CT BL AL PLAS X 60
+
+1.0573.0741.006-3 24 Meses
+
+400 MG CAP GEL DURA CT BL AL PLAS X 750
+
+1.0573.0741.007-1 24 Meses
+
+400 MG CAP GEL DURA CT BL AL PLAS X 1500
+
+1.0573.0741.008-1 24 Meses
+
+400 MG CAP GEL DURA CT BL AL PLAS X 3000
+
+1.0573.0741.009-8 24 Meses
+
+1 ML/ML SOL OR CX 42 FR VD AMB GOT X 30 ML
+
+PASSIFLORA INCARNATA
+
+ZEN 25351.107549/2020-27 08/2025
+
+11199 MEDICAMENTO FITOTERÁPICO - SOLICITAÇÃO DE TRANSFERÊNCIA DE TITULARIDADE DE REGISTRO (OPERAÇÃO COMERCIAL) 0488746/20-8
+
+1.0573.0742.001-8 24 Meses
+
+400 MG CAP GEL DURA CT FR PLAS OPC X 50
+
+1.0573.0742.002-6 24 Meses
+
+400 MG CAP GEL DURA CT FR PLAS OPC X 60
+
+1.0573.0742.003-4 24 Meses
+
+400 MG CAP GEL DURA CT FR PLAS OPC X 100
+
+1.0573.0742.004-2 24 Meses
+
+1 ML/ML SOL OR CT FR VD AMB X 100 ML
+
+1.0573.0742.005-0 24 Meses
+
+400 MG CAP DURA CT BL AL PLAS PVC X 100
+
+1.0573.0742.006-9 24 Meses
+
+400 MG CAP DURA CT BL AL PLAS PVC X 60
+
+1.0573.0742.007-7 24 Meses
+
+400 MG CAP DURA CT BL AL PLAS PVC X 50
+
+1.0573.0742.008-5 24 Meses
+
+400 MG CAP DURA CT BL AL PLAS PVC X 30
+
+1.0573.0742.009-3 24 Meses
+
+400 MG CAP DURA CT BL AL PLAS PVC X 45
+
+ECHINACEA PURPUREA (L.) MOENCH
+
+EQUINÁCEA TIARAJU 25351.107553/2020-95 07/2028
+
+11199 MEDICAMENTO FITOTERÁPICO - SOLICITAÇÃO DE TRANSFERÊNCIA DE TITULARIDADE DE REGISTRO (OPERAÇÃO COMERCIAL) 0488752/20-2
+
+1.0573.0743.001-3 24 Meses
+
+250 MG CAP GEL DURA CT BL AL PVC X 50
+
+1.0573.0743.002-1 24 Meses
+
+250 MG CAP GEL DURA CT BL AL PVC X 30
+
+1.0573.0743.003-1 24 Meses
+
+250 MG CAP GEL DURA CT BL AL PVC X 45
+
+1.0573.0743.004-8 24 Meses
+
+250 MG CAP GEL DURA CT BL AL PVC X 60
+
+VALERIANA OFFICINALIS L.
+
+VALERIANA TIARAJU 25351.107554/2020-30 10/2027
+
+11199 MEDICAMENTO FITOTERÁPICO - SOLICITAÇÃO DE TRANSFERÊNCIA DE TITULARIDADE DE REGISTRO (OPERAÇÃO COMERCIAL) 0488755/20-7
+
+1.0573.0744.001-9 24 Meses
+
+250 MG CAP GEL DURA CT BL AL PVC X 30
+
+1.0573.0744.002-7 24 Meses
+
+250 MG CAP GEL DURA CT BL AL PVC X 45
+
+1.0573.0744.003-5 24 Meses
+
+250 MG CAP GEL DURA CT BL AL PVC X 60
+
+1.0573.0744.004-3 24 Meses
+
+250 MG CAP GEL DURA CT BL AL PVC X 750
+
+1.0573.0744.005-1 24 Meses
+
+250 MG CAP GEL DURA CT BL AL PVC X 1500
+
+1.0573.0744.006-1 24 Meses
+
+250 MG CAP GEL DURA CT BL AL PVC X 3000
+
+1.0573.0744.007-8 24 Meses
+
+250 MG CAP GEL DURA CT FR PLAS OPC X 50
+
+1.0573.0744.008-6 24 Meses
+
+250 MG CAP GEL DURA CT FR PLAS OPC X 100
+
+AESCULUS HIPPOCASTANUM L.
+
+VARIHERB 25351.107592/2020-92 03/2028
+
+11199 MEDICAMENTO FITOTERÁPICO - SOLICITAÇÃO DE TRANSFERÊNCIA DE TITULARIDADE DE REGISTRO (OPERAÇÃO COMERCIAL) 0488884/20-7
+
+1.0573.0740.001-7 24 Meses
+
+1 ML/ML SOL OR CT FR VD AMB X 30 ML
+
+1.0573.0740.002-5 24 Meses
+
+250 MG CAP GEL DURA CT BL AL PLAS X 50
+
+1.0573.0740.003-3 24 Meses
+
+250 MG CAP GEL DURA CT BL AL PLAS X 30
+
+1.0573.0740.004-1 24 Meses
+
+250 MG CAP GEL DURA CT BL AL PLAS X 45
+
+1.0573.0740.005-1 24 Meses
+
+250 MG CAP GEL DURA CT BL AL PLAS X 60
+
+SENNA ALEXANDRINA MILL.
+
+SENE TIARAJU 25351.107598/2020-60 03/2029
+
+11199 MEDICAMENTO FITOTERÁPICO - SOLICITAÇÃO DE TRANSFERÊNCIA DE TITULARIDADE DE REGISTRO (OPERAÇÃO COMERCIAL) 0488897/20-9
+
+1.0573.0745.001-4 24 Meses
+
+400 MG CAP DURA CT BL AL PLAS X 30
+
+RHAMNUS PURSHIANA DC.
+
+LAXOHERB 25351.107607/2020-12 09/2027
+
+11199 MEDICAMENTO FITOTERÁPICO - SOLICITAÇÃO DE TRANSFERÊNCIA DE TITULARIDADE DE REGISTRO (OPERAÇÃO COMERCIAL) 0488818/20-9
+
+1.0573.0746.001-1 24 Meses
+
+200 MG CAP GEL DURA CT BL AL PVC X 30
+
+1.0573.0746.002-8 24 Meses
+
+200 MG CAP GEL DURA CT BL AL PVC X 45
+
+1.0573.0746.003-6 24 Meses
+
+200 MG CAP GEL DURA CT BL AL PVC X 50
+
+1.0573.0746.004-4 24 Meses
+
+200 MG CAP GEL DURA CT BL AL PVC X 60
+
+1.0573.0746.005-2 24 Meses
+
+200 MG CAP GEL DURA CT BL AL PVC X 100
+
+1.0573.0746.006-0 24 Meses
+
+200 MG CAP GEL DURA CT BL AL PVC X 750
+
+1.0573.0746.007-9 24 Meses
+
+200 MG CAP GEL DURA CT BL AL PVC X 1500
+
+1.0573.0746.008-7 24 Meses
+
+200 MG CAP GEL DURA CT BL AL PVC X 3000
+
+TRIBULUS TERRESTRIS L.
+
+HAKOP 25351.107628/2020-38 01/2025
+
+11199 MEDICAMENTO FITOTERÁPICO - SOLICITAÇÃO DE TRANSFERÊNCIA DE TITULARIDADE DE REGISTRO (OPERAÇÃO COMERCIAL) 0488928/20-2
+
+1.0573.0747.001-5 24 Meses
+
+280 MG CAP GEL DURA CT FR PLAS X 60
+
+1.0573.0747.002-3 24 Meses
+
+280 MG CAP GEL DURA CT FR PLAS X 120
+
+1.0573.0747.003-1 24 Meses
+
+280 MG CAP GEL DURA CT FR PLAS X 180
+
+----------------------------
+
+BIOLAB SANUS FARMACÊUTICA LTDA 49475833000106
+
+EXTRATO DO FRUTO DE VACCINIUM MACROCARPON (VACÍNIO)
+
+ELLURA 25351.150500/2020-94 04/2027
+
+11202 PRODUTO TRADICIONAL FITOTERÁPICO - SOLICITAÇÃO DE TRANSFERÊNCIA DE TITULARIDADE DE REGISTRO (OPERAÇÃO COMERCIAL) 0668216/20-2
+
+1.0974.0295.001-1 24 Meses
+
+200 MG CAP DURA OR CT BL AL AL X 15
+
+1.0974.0295.002-8 24 Meses
+
+200 MG CAP DURA OR CT BL AL AL X 30

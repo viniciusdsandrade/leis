@@ -12,36 +12,45 @@ edicao: "119"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-2.462-de-23-de-junho-de-2021-328288005"
 sha256_html_fonte: 337a06797bd2deb92ea0c3cdc348cff44c5ac1c0c67afc206f109819a5861b1e
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO RE Nº 2.462, DE 23 DE Junho DE 2021
 
-<div class="texto-dou"><html>
- <head></head>
- <body>
-  <p class="identifica">RESOLUÇÃO RE Nº 2.462, DE 23 DE Junho DE 2021</p>
-  <p class="dou-paragraph" >A Gerente-Geral de Inspeção e Fiscalização Sanitária, no uso das atribuições que lhe confere o art. 171, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, considerando o cumprimento dos requisitos dispostos no art. 8º, da Resolução de Diretoria Colegiada - RDC nº 183, de 17 de outubro de 2017, resolve:</p>
-  <p class="dou-paragraph" >Art. 1º Conceder às empresas constantes no anexo a Certificação de Boas Práticas de Fabricação de Produtos para Saúde.&nbsp;</p>
-  <p class="dou-paragraph" >Art. 2º A presente certificação terá validade de 2 (dois) anos a partir de sua publicação.&nbsp;</p>
-  <p class="dou-paragraph" >Art. 3º Esta Resolução entra em vigor na data de sua publicação.</p>
-  <p class="assina">ANA CAROLINA MOREIRA MARINO ARAUJO</p>
-  <p class="anexo">ANEXO</p>
-  <p class="dou-paragraph" >Fabricante: Coulot Decolletage S.A.S.</p>
-  <p class="dou-paragraph" >Endereço: 1, rue Nungesser et Coli - Z.A. des Varennes - Châtellerault, 86100 - França</p>
-  <p class="dou-paragraph" >Solicitante: Mandala Brasil Importação e Distribuição de Produto Médico Hospitalar Ltda.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; CNPJ: 09.117.476/0001-81</p>
-  <p class="dou-paragraph" >Autorização de Funcionamento: 8068636&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Expediente: 4353835/20-3</p>
-  <p class="dou-paragraph" >Certificado de Boas Práticas de Fabricação de Produtos para Saúde.</p>
-  <p class="dou-paragraph" >Materiais de uso médico da classe III.</p>
-  <p class="dou-paragraph" >--------------------------------------------------------------------------------------</p>
-  <p class="dou-paragraph" >Fabricante: Marox Corporation.</p>
-  <p class="dou-paragraph" >Endereço: 373 Whitney Avenue, Holyoke, Massachussetts, 01040 - Estados Unidos da América</p>
-  <p class="dou-paragraph" >Solicitante: LDR Brasil Comércio, Importação e Exportação de Produtos Médicos Ltda&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; CNPJ: 08.954.683/0001-28</p>
-  <p class="dou-paragraph" >Autorização de Funcionamento: 8.04.448-1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Expediente: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3774682/20-8</p>
-  <p class="dou-paragraph" >Certificado de Boas Práticas de Fabricação de Produtos para Saúde.</p>
-  <p class="dou-paragraph" >Materiais de uso médico da classe III.</p>
- </body>
-</html></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO RE Nº 2.462, DE 23 DE Junho DE 2021
 
+A Gerente-Geral de Inspeção e Fiscalização Sanitária, no uso das atribuições que lhe confere o art. 171, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, considerando o cumprimento dos requisitos dispostos no art. 8º, da Resolução de Diretoria Colegiada - RDC nº 183, de 17 de outubro de 2017, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º** Conceder às empresas constantes no anexo a Certificação de Boas Práticas de Fabricação de Produtos para Saúde.
+
+**Art. 2º** A presente certificação terá validade de 2 (dois) anos a partir de sua publicação.
+
+**Art. 3º** Esta Resolução entra em vigor na data de sua publicação.
+
+ANA CAROLINA MOREIRA MARINO ARAUJO
+
+## ANEXO
+
+Fabricante: Coulot Decolletage S.A.S.
+
+Endereço: 1, rue Nungesser et Coli - Z.A. des Varennes - Châtellerault, 86100 - França
+
+Solicitante: Mandala Brasil Importação e Distribuição de Produto Médico Hospitalar Ltda. CNPJ: 09.117.476/0001-81
+
+Autorização de Funcionamento: 8068636 Expediente: 4353835/20-3
+
+Certificado de Boas Práticas de Fabricação de Produtos para Saúde.
+
+Materiais de uso médico da classe III.
+
+--------------------------------------------------------------------------------------
+
+Fabricante: Marox Corporation.
+
+Endereço: 373 Whitney Avenue, Holyoke, Massachussetts, 01040 - Estados Unidos da América
+
+Solicitante: LDR Brasil Comércio, Importação e Exportação de Produtos Médicos Ltda CNPJ: 08.954.683/0001-28
+
+Autorização de Funcionamento: 8.04.448-1 Expediente: 3774682/20-8
+
+Certificado de Boas Práticas de Fabricação de Produtos para Saúde.
+
+Materiais de uso médico da classe III.

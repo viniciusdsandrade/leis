@@ -12,12 +12,187 @@ edicao: "106"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-1.780-de-3-de-junho-de-2020-260080838"
 sha256_html_fonte: 7f80190af7a5ff127b1c7ce0a34a3df7d9f2a7fbef8151d997a40148435f2209
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 1.780, DE 3 DE JUNHO DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE Nº 1.780, DE 3 DE JUNHO DE 2020</p><p class="dou-paragraph" >O Coordenador de Autorização de Funcionamento de Empresas, substituto, no uso das atribuições que lhe confere o Art. 169, aliado ao art. 54, I, §1° do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC n° 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art. 1º. Alterar a Autorização de Funcionamento das Empresas constantes no anexo desta Resolução.</p><p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">DANIEL MARCOS PEREIRA DOURADO</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >CROMOFLORAIS INDUSTRIA E TERCEIRIZACAO DE SUPLEMENTOS LTDA / 020.982.410/0001-92</p><p class="dou-paragraph" >25351.091831/2017-01 / 1166328</p><p class="dou-paragraph" >7151 - AFE - ALTERAÇÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIDORA - RAZÃO SOCIAL / 1553734200</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >MARELI INDUSTRIA E COMERCIO DE COSMETICOS LTDA / 005.653.110/0001-76</p><p class="dou-paragraph" >25351.619399/2017-02 / 2097294</p><p class="dou-paragraph" >724 - AFE - ALTERAÇÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - RAZÃO SOCIAL / 1553706204</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >gemmini gestora de equipamentos, materiais, medicamentos e implantes nacionais e importados ltda / 024.481.773/0001-03</p><p class="dou-paragraph" >25351.438463/2016-08 / 8143451</p><p class="dou-paragraph" >866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 1553700205</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >LUBTOLL PRODUTOS QUIMICOS INDUSTRIAIS EIRELI / 005.251.948/0001-33</p><p class="dou-paragraph" >25351.072632/2013-08 / 3053966</p><p class="dou-paragraph" >732 - AFE - ALTERAÇÃO - SANEANTES DOMISSANITÁRIOS - RAZÃO SOCIAL / 1553426200</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >WF MEDICAL COMERCIAL CIENCIA E TECNOLOGIA LTDA / 004.849.033/0001-61</p><p class="dou-paragraph" >25351.718510/2011-08 / 8081704</p><p class="dou-paragraph" >829 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - RAZÃO SOCIAL / 1641384209</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >ELCY M. DA SILVA CHAMMAS / 018.401.870/0001-38</p><p class="dou-paragraph" >25351.080469/2020-17 / 4017870</p><p class="dou-paragraph" >7170 - AFE - ALTERAÇÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1581254205</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >B&amp;R Distribuidora de Materiais Hospitalares LTDA / 019.849.916/0001-49</p><p class="dou-paragraph" >25351.773005/2014-17 / 8115069</p><p class="dou-paragraph" >867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1581246204</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >MILFARMA COMERCIAL LTDA / 008.241.229/0001-20</p><p class="dou-paragraph" >25351.238842/2016-26 / 1156886</p><p class="dou-paragraph" >7155 - AFE - ALTERAÇÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIDORA - ENDEREÇO MATRIZ / 1580491207</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >BIONORTE PRODUTOS HOSPITALARES LTDA EPP / 008.073.901/0001-15</p><p class="dou-paragraph" >25351.248335/2007-32 / 8039035</p><p class="dou-paragraph" >867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1581256201</p><p class="dou-paragraph" >25351.248335/2007-32 / 8039035</p><p class="dou-paragraph" >866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 1581258208</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >F DA SILVA GOMES / 028.048.743/0001-50</p><p class="dou-paragraph" >25351.153273/2018-34 / 1175562</p><p class="dou-paragraph" >7151 - AFE - ALTERAÇÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIDORA - RAZÃO SOCIAL / 1553695205</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >SABOARIA RONDONIA EIRELI / 027.350.830/0001-03</p><p class="dou-paragraph" >25351.155532/2019-42 / 4006617</p><p class="dou-paragraph" >7170 - AFE - ALTERAÇÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1553195203</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >OSTEOFIX COMERCIO DE PRODUTO MEDICO ODONTOLOGICO LTDA-ME / 008.739.624/0001-37</p><p class="dou-paragraph" >25351.151111/2014-50 / 1064913</p><p class="dou-paragraph" >7260 - AFE - ALTERAÇÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - IMPORTADORA - AMPLIAÇÃO DE ATIVIDADES / 1679483200</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >LC INDÚSTRIA E COMÉRCIO DE COSMÉTICOS LTDA EPP - EPP / 005.824.980/0001-60</p><p class="dou-paragraph" >25351.055943/2018-58 / 8162399</p><p class="dou-paragraph" >866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 1581333209</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >BONELINK COMERCIO, SERVICOS, IMPORTACAO E EXPORTACAO DE PRODUTOS MEDICOS HOSPITALARES LTDA / 034.576.368/0001-14</p><p class="dou-paragraph" >25351.330790/2020-58 / 8198953</p><p class="dou-paragraph" >867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1610661200</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >M. LUCIANA DE ALMEIDA EIRELI / 000.946.244/0001-61</p><p class="dou-paragraph" >25351.566538/2018-61 / 8170329</p><p class="dou-paragraph" >829 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - RAZÃO SOCIAL / 1553260207</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >CHROME TECNOLOGIA COMERCIO IMPORTACAO EXPORTACAO LTDA ME / 022.208.295/0001-29</p><p class="dou-paragraph" >25351.163791/2016-72 / 8138389</p><p class="dou-paragraph" >867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1581252209</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >RONDOLAB COMERCIO E SERVICOS LTDA / 018.964.366/0001-46</p><p class="dou-paragraph" >25351.539700/2015-73 / 8127447</p><p class="dou-paragraph" >829 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - RAZÃO SOCIAL / 1553503207</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >SOCC EQUIPAMENTOS DE PROTEÇÃO LTDA. / 027.253.000/0001-50</p><p class="dou-paragraph" >25351.356527/2018-74 / 8168098</p><p class="dou-paragraph" >867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1652203206</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >CIRURGICA CERON IMPORTADORA E EXPORTADORA DE EQUIPAMENTOS HOSPITALARES E VETERINARIOS LTDA / 018.258.209/0001-15</p><p class="dou-paragraph" >25351.749766/2013-78 / 8101364</p><p class="dou-paragraph" >829 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - RAZÃO SOCIAL / 1522882207</p><p class="dou-paragraph" >25351.749766/2013-78 / 8101364</p><p class="dou-paragraph" >867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1522952201</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >ARES COMERCIO DE PRODUTOS E SERVIÇOS DE ATENÇÃO A SAÚDE LTDA - EPP / 023.046.446/0001-52</p><p class="dou-paragraph" >25351.639179/2017-97 / 8158958</p><p class="dou-paragraph" >867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1553690204</p><p class="dou-paragraph" >_ _ _ _ _ _ _ _ _ _ _</p><p class="dou-paragraph" >Quantidade total: 22</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 1.780, DE 3 DE JUNHO DE 2020
 
+O Coordenador de Autorização de Funcionamento de Empresas, substituto, no uso das atribuições que lhe confere o Art. 169, aliado ao art. 54, I, §1° do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC n° 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º.** Alterar a Autorização de Funcionamento das Empresas constantes no anexo desta Resolução.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+DANIEL MARCOS PEREIRA DOURADO
+
+## ANEXO
+
+CROMOFLORAIS INDUSTRIA E TERCEIRIZACAO DE SUPLEMENTOS LTDA / 020.982.410/0001-92
+
+25351.091831/2017-01 / 1166328
+
+7151 - AFE - ALTERAÇÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIDORA - RAZÃO SOCIAL / 1553734200
+
+--------------------------------------
+
+MARELI INDUSTRIA E COMERCIO DE COSMETICOS LTDA / 005.653.110/0001-76
+
+25351.619399/2017-02 / 2097294
+
+724 - AFE - ALTERAÇÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - RAZÃO SOCIAL / 1553706204
+
+--------------------------------------
+
+gemmini gestora de equipamentos, materiais, medicamentos e implantes nacionais e importados ltda / 024.481.773/0001-03
+
+25351.438463/2016-08 / 8143451
+
+866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 1553700205
+
+--------------------------------------
+
+LUBTOLL PRODUTOS QUIMICOS INDUSTRIAIS EIRELI / 005.251.948/0001-33
+
+25351.072632/2013-08 / 3053966
+
+732 - AFE - ALTERAÇÃO - SANEANTES DOMISSANITÁRIOS - RAZÃO SOCIAL / 1553426200
+
+--------------------------------------
+
+WF MEDICAL COMERCIAL CIENCIA E TECNOLOGIA LTDA / 004.849.033/0001-61
+
+25351.718510/2011-08 / 8081704
+
+829 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - RAZÃO SOCIAL / 1641384209
+
+--------------------------------------
+
+ELCY M. DA SILVA CHAMMAS / 018.401.870/0001-38
+
+25351.080469/2020-17 / 4017870
+
+7170 - AFE - ALTERAÇÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1581254205
+
+--------------------------------------
+
+B&R Distribuidora de Materiais Hospitalares LTDA / 019.849.916/0001-49
+
+25351.773005/2014-17 / 8115069
+
+867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1581246204
+
+--------------------------------------
+
+MILFARMA COMERCIAL LTDA / 008.241.229/0001-20
+
+25351.238842/2016-26 / 1156886
+
+7155 - AFE - ALTERAÇÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIDORA - ENDEREÇO MATRIZ / 1580491207
+
+--------------------------------------
+
+BIONORTE PRODUTOS HOSPITALARES LTDA EPP / 008.073.901/0001-15
+
+25351.248335/2007-32 / 8039035
+
+867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1581256201
+
+25351.248335/2007-32 / 8039035
+
+866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 1581258208
+
+--------------------------------------
+
+F DA SILVA GOMES / 028.048.743/0001-50
+
+25351.153273/2018-34 / 1175562
+
+7151 - AFE - ALTERAÇÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIDORA - RAZÃO SOCIAL / 1553695205
+
+--------------------------------------
+
+SABOARIA RONDONIA EIRELI / 027.350.830/0001-03
+
+25351.155532/2019-42 / 4006617
+
+7170 - AFE - ALTERAÇÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1553195203
+
+--------------------------------------
+
+OSTEOFIX COMERCIO DE PRODUTO MEDICO ODONTOLOGICO LTDA-ME / 008.739.624/0001-37
+
+25351.151111/2014-50 / 1064913
+
+7260 - AFE - ALTERAÇÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - IMPORTADORA - AMPLIAÇÃO DE ATIVIDADES / 1679483200
+
+--------------------------------------
+
+LC INDÚSTRIA E COMÉRCIO DE COSMÉTICOS LTDA EPP - EPP / 005.824.980/0001-60
+
+25351.055943/2018-58 / 8162399
+
+866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 1581333209
+
+--------------------------------------
+
+BONELINK COMERCIO, SERVICOS, IMPORTACAO E EXPORTACAO DE PRODUTOS MEDICOS HOSPITALARES LTDA / 034.576.368/0001-14
+
+25351.330790/2020-58 / 8198953
+
+867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1610661200
+
+--------------------------------------
+
+M. LUCIANA DE ALMEIDA EIRELI / 000.946.244/0001-61
+
+25351.566538/2018-61 / 8170329
+
+829 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - RAZÃO SOCIAL / 1553260207
+
+--------------------------------------
+
+CHROME TECNOLOGIA COMERCIO IMPORTACAO EXPORTACAO LTDA ME / 022.208.295/0001-29
+
+25351.163791/2016-72 / 8138389
+
+867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1581252209
+
+--------------------------------------
+
+RONDOLAB COMERCIO E SERVICOS LTDA / 018.964.366/0001-46
+
+25351.539700/2015-73 / 8127447
+
+829 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - RAZÃO SOCIAL / 1553503207
+
+--------------------------------------
+
+SOCC EQUIPAMENTOS DE PROTEÇÃO LTDA. / 027.253.000/0001-50
+
+25351.356527/2018-74 / 8168098
+
+867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1652203206
+
+--------------------------------------
+
+CIRURGICA CERON IMPORTADORA E EXPORTADORA DE EQUIPAMENTOS HOSPITALARES E VETERINARIOS LTDA / 018.258.209/0001-15
+
+25351.749766/2013-78 / 8101364
+
+829 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - RAZÃO SOCIAL / 1522882207
+
+25351.749766/2013-78 / 8101364
+
+867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1522952201
+
+--------------------------------------
+
+ARES COMERCIO DE PRODUTOS E SERVIÇOS DE ATENÇÃO A SAÚDE LTDA - EPP / 023.046.446/0001-52
+
+25351.639179/2017-97 / 8158958
+
+867 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - AMPLIAÇÃO OU REDUÇÃO DE ATIVIDADES / 1553690204
+
+\_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_
+
+Quantidade total: 22

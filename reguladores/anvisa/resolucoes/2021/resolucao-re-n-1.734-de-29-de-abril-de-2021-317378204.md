@@ -12,65 +12,103 @@ edicao: "81"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-1.734-de-29-de-abril-de-2021-317378204"
 sha256_html_fonte: 3f0e5fb9283a23e5f1efcf0a401b98c24ec6df21cff7d9145c2d8b36123d821a
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO RE Nº 1.734, DE 29 DE Abril DE 2021
 
-<div class="texto-dou"><html>
- <head></head>
- <body>
-  <p class="identifica">RESOLUÇÃO RE Nº 1.734, DE 29 DE Abril DE 2021</p>
-  <p class="dou-paragraph" >A Gerente-Geral de Inspeção e Fiscalização Sanitária, no uso das atribuições que lhe confere o art. 171, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018,</p>
-  <p class="dou-paragraph" >considerando o cumprimento dos requisitos de Boas Práticas de Distribuição e Armazenagem preconizados em legislação vigente, para a área de produtos para a saúde, resolve:</p>
-  <p class="dou-paragraph" >Art. 1º Conceder às empresas constantes no anexo a Certificação de Boas Práticas de Distribuição e/ou Armazenagem de Produtos para Saúde.</p>
-  <p class="dou-paragraph" >Art. 2º A presente certificação terá validade de 2 (dois) anos a partir de sua publicação.&nbsp;</p>
-  <p class="dou-paragraph" >Art. 3º Esta Resolução entra em vigor na data de sua publicação.&nbsp;</p>
-  <p class="assina">ANA CAROLINA MOREIRA MARINO ARAUJO</p>
-  <p class="anexo">ANEXO</p>
-  <p class="dou-paragraph" >Empresa: Accumed Produtos Médico Hospitalares Ltda.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; CNPJ: 06.105.362/0001-23</p>
-  <p class="dou-paragraph" >Endereço: Rodovia Washington Luiz Nº 4370, Galpões G, H, J, K e L, Vila São Sebastião, Duque de Caxias - RJ&nbsp;&nbsp;&nbsp;&nbsp; CEP: 25055-009</p>
-  <p class="dou-paragraph" >Autorização de Funcionamento: 8027531&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Expediente: 1133716/21-1</p>
-  <p class="dou-paragraph" >Certificado de Boas Práticas de Distribuição e Armazenagem:</p>
-  <p class="dou-paragraph" >Produtos para Saúde.</p>
-  <p class="dou-paragraph" >---------------------------------------------------------------------------</p>
-  <p class="dou-paragraph" >Empresa: Endocardio Comércio Prod. Médicos Eireli - ME&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; CNPJ: 28.741.962/0001-10</p>
-  <p class="dou-paragraph" >Endereço: Av. São Sebastião, 3161, Ed. Xingu, Sala 603 - Santa Helena, Cuiabá&nbsp; - MT&nbsp;&nbsp;&nbsp;&nbsp; CEP: 78.045-000</p>
-  <p class="dou-paragraph" >Autorização de Funcionamento: 8.16.298-2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Expediente: 0920113/21-4</p>
-  <p class="dou-paragraph" >Certificado de Boas Práticas de Distribuição e Armazenagem:</p>
-  <p class="dou-paragraph" >Produtos para Saúde.</p>
-  <p class="dou-paragraph" >---------------------------------------------------------------------------</p>
-  <p class="dou-paragraph" >Empresa: Fujitech Equipamentos Médicos Ltda.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; CNPJ: 03.606.427/0001-26&nbsp;</p>
-  <p class="dou-paragraph" >Endereço: R. Domingos Vieira, 587 - 18º Andar, Santa Efigênia, Belo Horizonte - MG&nbsp;&nbsp;&nbsp;&nbsp; CEP: 30150-240</p>
-  <p class="dou-paragraph" >Autorização de Funcionamento: 8066271&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Expediente: 1114397/20-2</p>
-  <p class="dou-paragraph" >Certificado de Boas Práticas de Distribuição e Armazenagem:</p>
-  <p class="dou-paragraph" >Produtos para Saúde.</p>
-  <p class="dou-paragraph" >---------------------------------------------------------------------------</p>
-  <p class="dou-paragraph" >Empresa: H. Medical Importação e Comércio Ltda.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; CNPJ:&nbsp; 03.787.326/0001-07</p>
-  <p class="dou-paragraph" >Endereço: Avenida Brasil, 1491, Savassi, Belo Horizonte - MG&nbsp;&nbsp;&nbsp;&nbsp; CEP:&nbsp; 30140-005</p>
-  <p class="dou-paragraph" >Autorização de Funcionamento: 8004329&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Expediente: 0375245/19-3</p>
-  <p class="dou-paragraph" >Certificado de Boas Práticas de Distribuição e Armazenagem:</p>
-  <p class="dou-paragraph" >Produtos para Saúde.</p>
-  <p class="dou-paragraph" >---------------------------------------------------------------------------</p>
-  <p class="dou-paragraph" >Empresa: Real Produtos Médicos E Hospitalares Ltda CNPJ: 31.957.525/0001-43</p>
-  <p class="dou-paragraph" >Endereço: Av. Das Américas, Nº 500, Bloco 11, Loja 102 - Barra Da Tijuca - Rio De Janeiro - RJ CEP: 22640-904</p>
-  <p class="dou-paragraph" >Autorização de Funcionamento: 8.00.091-0&nbsp;&nbsp;&nbsp; Expediente: 3331261/20-3</p>
-  <p class="dou-paragraph" >Certificado de Boas Práticas de Distribuição e Armazenagem:</p>
-  <p class="dou-paragraph" >Produtos para Saúde.</p>
-  <p class="dou-paragraph" >---------------------------------------------------------------------------</p>
-  <p class="dou-paragraph" >Empresa: TGF Comércio de Produtos e Serviços EIRELI&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; CNPJ: 36.280.688/0001-58</p>
-  <p class="dou-paragraph" >Endereço: Avenida Santa Luzia S/N - Lote 05 B - Santa Luzia , São Gonçalo - RJ&nbsp;&nbsp;&nbsp;&nbsp; CEP: 24722-315</p>
-  <p class="dou-paragraph" >Autorização de Funcionamento: 8213571&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Expediente: 0919814/21-2</p>
-  <p class="dou-paragraph" >Certificado de Boas Práticas de Distribuição e Armazenagem:</p>
-  <p class="dou-paragraph" >Produtos para Saúde.</p>
-  <p class="dou-paragraph" >---------------------------------------------------------------------------</p>
-  <p class="dou-paragraph" >Empresa: Ulttra Medical Comércio, Importação e Exportação Ltda.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; CNPJ: 15032005/0001-73</p>
-  <p class="dou-paragraph" >Endereço: Av. das Américas, 3301 Blc. 01 Lojas 115/116/117/118/119/120 - Barra da Tijuca, Rio de Janeiro - RJ&nbsp;&nbsp;&nbsp;&nbsp; CEP: 22631-003</p>
-  <p class="dou-paragraph" >Autorização de Funcionamento: 8123323&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Expediente: 3653885/20-5</p>
-  <p class="dou-paragraph" >Certificado de Boas Práticas de Distribuição e Armazenagem:</p>
-  <p class="dou-paragraph" >Produtos para Saúde.</p>
- </body>
-</html></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO RE Nº 1.734, DE 29 DE Abril DE 2021
 
+A Gerente-Geral de Inspeção e Fiscalização Sanitária, no uso das atribuições que lhe confere o art. 171, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018,
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+considerando o cumprimento dos requisitos de Boas Práticas de Distribuição e Armazenagem preconizados em legislação vigente, para a área de produtos para a saúde, resolve:
+
+**Art. 1º** Conceder às empresas constantes no anexo a Certificação de Boas Práticas de Distribuição e/ou Armazenagem de Produtos para Saúde.
+
+**Art. 2º** A presente certificação terá validade de 2 (dois) anos a partir de sua publicação.
+
+**Art. 3º** Esta Resolução entra em vigor na data de sua publicação.
+
+ANA CAROLINA MOREIRA MARINO ARAUJO
+
+## ANEXO
+
+Empresa: Accumed Produtos Médico Hospitalares Ltda. CNPJ: 06.105.362/0001-23
+
+Endereço: Rodovia Washington Luiz Nº 4370, Galpões G, H, J, K e L, Vila São Sebastião, Duque de Caxias - RJ CEP: 25055-009
+
+Autorização de Funcionamento: 8027531 Expediente: 1133716/21-1
+
+Certificado de Boas Práticas de Distribuição e Armazenagem:
+
+Produtos para Saúde.
+
+---------------------------------------------------------------------------
+
+Empresa: Endocardio Comércio Prod. Médicos Eireli - ME CNPJ: 28.741.962/0001-10
+
+Endereço: Av. São Sebastião, 3161, Ed. Xingu, Sala 603 - Santa Helena, Cuiabá - MT CEP: 78.045-000
+
+Autorização de Funcionamento: 8.16.298-2 Expediente: 0920113/21-4
+
+Certificado de Boas Práticas de Distribuição e Armazenagem:
+
+Produtos para Saúde.
+
+---------------------------------------------------------------------------
+
+Empresa: Fujitech Equipamentos Médicos Ltda. CNPJ: 03.606.427/0001-26
+
+Endereço: R. Domingos Vieira, 587 - 18º Andar, Santa Efigênia, Belo Horizonte - MG CEP: 30150-240
+
+Autorização de Funcionamento: 8066271 Expediente: 1114397/20-2
+
+Certificado de Boas Práticas de Distribuição e Armazenagem:
+
+Produtos para Saúde.
+
+---------------------------------------------------------------------------
+
+Empresa: H. Medical Importação e Comércio Ltda. CNPJ: 03.787.326/0001-07
+
+Endereço: Avenida Brasil, 1491, Savassi, Belo Horizonte - MG CEP: 30140-005
+
+Autorização de Funcionamento: 8004329 Expediente: 0375245/19-3
+
+Certificado de Boas Práticas de Distribuição e Armazenagem:
+
+Produtos para Saúde.
+
+---------------------------------------------------------------------------
+
+Empresa: Real Produtos Médicos E Hospitalares Ltda CNPJ: 31.957.525/0001-43
+
+Endereço: Av. Das Américas, Nº 500, Bloco 11, Loja 102 - Barra Da Tijuca - Rio De Janeiro - RJ CEP: 22640-904
+
+Autorização de Funcionamento: 8.00.091-0 Expediente: 3331261/20-3
+
+Certificado de Boas Práticas de Distribuição e Armazenagem:
+
+Produtos para Saúde.
+
+---------------------------------------------------------------------------
+
+Empresa: TGF Comércio de Produtos e Serviços EIRELI CNPJ: 36.280.688/0001-58
+
+Endereço: Avenida Santa Luzia S/N - Lote 05 B - Santa Luzia , São Gonçalo - RJ CEP: 24722-315
+
+Autorização de Funcionamento: 8213571 Expediente: 0919814/21-2
+
+Certificado de Boas Práticas de Distribuição e Armazenagem:
+
+Produtos para Saúde.
+
+---------------------------------------------------------------------------
+
+Empresa: Ulttra Medical Comércio, Importação e Exportação Ltda. CNPJ: 15032005/0001-73
+
+Endereço: Av. das Américas, 3301 Blc. 01 Lojas 115/116/117/118/119/120 - Barra da Tijuca, Rio de Janeiro - RJ CEP: 22631-003
+
+Autorização de Funcionamento: 8123323 Expediente: 3653885/20-5
+
+Certificado de Boas Práticas de Distribuição e Armazenagem:
+
+Produtos para Saúde.

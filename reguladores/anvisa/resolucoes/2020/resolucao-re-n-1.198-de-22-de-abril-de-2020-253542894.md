@@ -12,12 +12,99 @@ edicao: "77"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-1.198-de-22-de-abril-de-2020-253542894"
 sha256_html_fonte: 219755a877d922a6f0d2cdad16b71b3f6fbed65ae8ec34f2daa86647100dedba
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 1.198, DE 22 DE ABRIL DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE Nº 1.198, DE 22 DE ABRIL DE 2020</p><p class="dou-paragraph" >O Coordenador de Autorização de Funcionamento de Empresas, Substituto, no uso das atribuições que lhe confere o art. 169, aliado ao art. 54, I, §1° do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC n° 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art. 1º Indeferir o pedido de Autorização de Funcionamento para os estabelecimentos de Farmácias e Drogarias, em conformidade com o anexo desta Resolução.</p><p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">DANIEL MARCOS PEREIRA DOURADO</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >VANFARMA DROGARIA LTDA / 034.899.076/0001-12</p><p class="dou-paragraph" >25351.304293/2020-02 /</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1166441200</p><p class="dou-paragraph" >MOTIVO DO INDEFERIMENTO:</p><p class="dou-paragraph" >Não apresentação da declaração assinada do Anexo I da RDC 275/2019, contrariando o Art. 11 da RDC nº 275/2019 e Art. 3° da RDC n° 25/2011.</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >Farmácia SÃO FRANCISCO LTDA. / 013.351.390/0001-96</p><p class="dou-paragraph" >25351.292567/2020-03 /</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1128481201</p><p class="dou-paragraph" >MOTIVO DO INDEFERIMENTO:</p><p class="dou-paragraph" >Não apresentação da declaração assinada do Anexo I da RDC 275/2019, contrariando o Art. 11 da RDC nº 275/2019 e Art. 3° da RDC n° 25/2011.</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >STEFANNY DA SILVA SOUSA MOURA / 021.840.090/0001-07</p><p class="dou-paragraph" >25351.297771/2020-11 /</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1142332203</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >FARMACIA E DROGARIA RIBEIRO EIRELI ME / 012.442.078/0001-45</p><p class="dou-paragraph" >25351.288168/2020-30 /</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1115295208</p><p class="dou-paragraph" >MOTIVO DO INDEFERIMENTO:</p><p class="dou-paragraph" >A empresa já possui autorização vigente, Nº 7.40671-5, contrariando a RDC 275/2019.</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >L DAPPER / 036.419.284/0001-00</p><p class="dou-paragraph" >25351.292573/2020-52 /</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1128491209</p><p class="dou-paragraph" >MOTIVO DO INDEFERIMENTO:</p><p class="dou-paragraph" >Não apresentação da declaração assinada do Anexo I da RDC 275/2019, contrariando o Art. 11 da RDC nº 275/2019 e Art. 3° da RDC n° 25/2011.</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >M.A BORGES COMERCIO DE MEDICAMENTOS LTDA / 009.085.717/0012-00</p><p class="dou-paragraph" >25351.534536/2019-93 /</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 2182670196</p><p class="dou-paragraph" >MOTIVO DO INDEFERIMENTO:</p><p class="dou-paragraph" >A empresa já possui AFE vigente, Nº 7.56277-1, contrariando o disposto na RDC nº 222/2006, RDC nº 76/2008 e Lei 9782/99. A empresa deve solicitar alteração por ampliação de atividade.</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >edicleia rodrigues do nascimento me / 028.173.820/0001-02</p><p class="dou-paragraph" >25351.288167/2020-95 /</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1115293201</p><p class="dou-paragraph" >MOTIVO DO INDEFERIMENTO:</p><p class="dou-paragraph" >Não apresentação da declaração assinada do Anexo I da RDC 275/2019, contrariando o Art. 11 da RDC nº 275/2019 e Art. 3° da RDC n° 25/2011.</p><p class="dou-paragraph" >_ _ _ _ _ _ _ _ _ _ _</p><p class="dou-paragraph" >Quantidade total: 7</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 1.198, DE 22 DE ABRIL DE 2020
 
+O Coordenador de Autorização de Funcionamento de Empresas, Substituto, no uso das atribuições que lhe confere o art. 169, aliado ao art. 54, I, §1° do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC n° 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º** Indeferir o pedido de Autorização de Funcionamento para os estabelecimentos de Farmácias e Drogarias, em conformidade com o anexo desta Resolução.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+DANIEL MARCOS PEREIRA DOURADO
+
+## ANEXO
+
+VANFARMA DROGARIA LTDA / 034.899.076/0001-12
+
+25351.304293/2020-02 /
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1166441200
+
+MOTIVO DO INDEFERIMENTO:
+
+Não apresentação da declaração assinada do Anexo I da RDC 275/2019, contrariando o Art. 11 da RDC nº 275/2019 e Art. 3° da RDC n° 25/2011.
+
+--------------------------------------
+
+Farmácia SÃO FRANCISCO LTDA. / 013.351.390/0001-96
+
+25351.292567/2020-03 /
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1128481201
+
+MOTIVO DO INDEFERIMENTO:
+
+Não apresentação da declaração assinada do Anexo I da RDC 275/2019, contrariando o Art. 11 da RDC nº 275/2019 e Art. 3° da RDC n° 25/2011.
+
+--------------------------------------
+
+STEFANNY DA SILVA SOUSA MOURA / 021.840.090/0001-07
+
+25351.297771/2020-11 /
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1142332203
+
+--------------------------------------
+
+FARMACIA E DROGARIA RIBEIRO EIRELI ME / 012.442.078/0001-45
+
+25351.288168/2020-30 /
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1115295208
+
+MOTIVO DO INDEFERIMENTO:
+
+A empresa já possui autorização vigente, Nº 7.40671-5, contrariando a RDC 275/2019.
+
+--------------------------------------
+
+L DAPPER / 036.419.284/0001-00
+
+25351.292573/2020-52 /
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1128491209
+
+MOTIVO DO INDEFERIMENTO:
+
+Não apresentação da declaração assinada do Anexo I da RDC 275/2019, contrariando o Art. 11 da RDC nº 275/2019 e Art. 3° da RDC n° 25/2011.
+
+--------------------------------------
+
+M.A BORGES COMERCIO DE MEDICAMENTOS LTDA / 009.085.717/0012-00
+
+25351.534536/2019-93 /
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 2182670196
+
+MOTIVO DO INDEFERIMENTO:
+
+A empresa já possui AFE vigente, Nº 7.56277-1, contrariando o disposto na RDC nº 222/2006, RDC nº 76/2008 e Lei 9782/99. A empresa deve solicitar alteração por ampliação de atividade.
+
+--------------------------------------
+
+edicleia rodrigues do nascimento me / 028.173.820/0001-02
+
+25351.288167/2020-95 /
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1115293201
+
+MOTIVO DO INDEFERIMENTO:
+
+Não apresentação da declaração assinada do Anexo I da RDC 275/2019, contrariando o Art. 11 da RDC nº 275/2019 e Art. 3° da RDC n° 25/2011.
+
+\_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_
+
+Quantidade total: 7

@@ -12,12 +12,169 @@ edicao: "93"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-1.541-de-14-de-maio-de-2020-257196273"
 sha256_html_fonte: 002cd5c7fc3fd297ed1f775ba15f7f673631aba18fafc69715f44f0f2a9c343e
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # Resolução re nº 1.541, de 14 de maio de 2020
 
-<div class="texto-dou"><p class="identifica">Resolução re nº 1.541, de 14 de maio de 2020</p><p class="dou-paragraph" >O Gerente-Geral de Toxicologia no uso das atribuições que lhe confere o art. 149, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art. 1º Aprovar os atos de avaliação toxicológica para fins de pós-registro de produtos agrotóxicos, componentes e afins, identificados no anexo, com o respectivo resultado da análise.</p><p class="dou-paragraph" >Art. 2º A publicação do extrato deste informe de avaliação toxicológica não exime a requerente do cumprimento das demais avaliações procedidas pelos órgãos responsáveis pelas áreas de agricultura e de meio ambiente, conforme legislação vigente no país, aplicável ao objeto do requerimento.</p><p class="dou-paragraph" >Art. 3º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">Carlos Alexandre Oliveira Gomes</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >RAZÃO SOCIAL/CNPJ</p><p class="dou-paragraph" >MARCA COMERCIAL</p><p class="dou-paragraph" >NÚMERO DO PROCESSO</p><p class="dou-paragraph" >PETIÇÃO(ÕES), EXPEDIENTE(S)</p><p class="dou-paragraph" >-----------------------------</p><p class="dou-paragraph" >ADAMA BRASIL S/A / 02.290.510/0001-76</p><p class="dou-paragraph" >BUTIRON</p><p class="dou-paragraph" >25351.122985/2004-14</p><p class="dou-paragraph" >5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 3507973/19-7</p><p class="dou-paragraph" >GALIGAN 240 EC</p><p class="dou-paragraph" >25000.006692/98-81</p><p class="dou-paragraph" >5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 3507976/19-6</p><p class="dou-paragraph" >-----------------------------</p><p class="dou-paragraph" >BIOVALENS LTDA. ME / 19.558.896/0002-38</p><p class="dou-paragraph" >TRICHO-TURBO</p><p class="dou-paragraph" >25351.140033/2018-70</p><p class="dou-paragraph" >5079 - AVALIAÇÃO TOXICOLÓGICA PARA ALTERAÇÃO DE FABRICANTE EM PRODUTO FORMULADO DISPENSADO DE REGISTRO DE PRODUTO TÉCNICO, 1037696/20-8</p><p class="dou-paragraph" >BIO-HULK</p><p class="dou-paragraph" >25351.385120/2018-54</p><p class="dou-paragraph" >5079 - AVALIAÇÃO TOXICOLÓGICA PARA ALTERAÇÃO DE FABRICANTE EM PRODUTO FORMULADO DISPENSADO DE REGISTRO DE PRODUTO TÉCNICO, 1038007/20-8</p><p class="dou-paragraph" >-----------------------------</p><p class="dou-paragraph" >DOW AGROSCIENCES INDUSTRIAL LTDA / 47.180.625/0001-46</p><p class="dou-paragraph" >EXALT</p><p class="dou-paragraph" >25351.492634/2008-93</p><p class="dou-paragraph" >5021 - AVALIAÇÃO TOXICOLÓGICA PARA ALTERAÇÃO DE DOSE PARA MAIOR NA APLICAÇÃO, 3520495/19-8</p><p class="dou-paragraph" >-----------------------------</p><p class="dou-paragraph" >FMC QUÍMICA DO BRASIL LTDA. / 04.136.367/0001-98</p><p class="dou-paragraph" >AURORA 400 EC</p><p class="dou-paragraph" >25351.006515/00-65</p><p class="dou-paragraph" >5047 - AVALIAÇÃO TOXICOLÓGICA PARA ALTERAÇÃO DE MODALIDADE DE APLICAÇÃO, 3505669/19-9</p><p class="dou-paragraph" >-----------------------------</p><p class="dou-paragraph" >FUNGURAN GIULINI LTDA. / 12.362.625/0001-82</p><p class="dou-paragraph" >FUNGURAN AZUL</p><p class="dou-paragraph" >25351.206021/2002-58</p><p class="dou-paragraph" >5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 3546416/19-8</p><p class="dou-paragraph" >-----------------------------</p><p class="dou-paragraph" >ISK BIOSCIENCES DO BRASIL DEFENSIVOS AGRÍCOLAS LTDA / 02.657.037/0001-12</p><p class="dou-paragraph" >ISHIPRON</p><p class="dou-paragraph" >25351.268240/2010-18</p><p class="dou-paragraph" >5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 3482860/19-0</p><p class="dou-paragraph" >5021 - AVALIAÇÃO TOXICOLÓGICA PARA ALTERAÇÃO DE DOSE PARA MAIOR NA APLICAÇÃO, 3482881/19-7</p><p class="dou-paragraph" >-----------------------------</p><p class="dou-paragraph" >Koppert do Brasil Holding Ltda. /11.074.190/0001-08</p><p class="dou-paragraph" >TRICHODERMIL DS</p><p class="dou-paragraph" >25351.708141/2017-71</p><p class="dou-paragraph" >5047 - AVALIAÇÃO TOXICOLÓGICA PARA ALTERAÇÃO DE MODALIDADE DE APLICAÇÃO, 3493457/19-7</p><p class="dou-paragraph" >-----------------------------</p><p class="dou-paragraph" >ouro fino quimica ltda - 09.100.671/0001-07</p><p class="dou-paragraph" >DIFLUBENZUROM TÉCNICO OURO FINO</p><p class="dou-paragraph" >25351.768474/2014-59</p><p class="dou-paragraph" >5049 - Avaliação Toxicológica para Alteração de Fabricante em Produto Técnico, 0576601/18-1</p><p class="dou-paragraph" >-----------------------------</p><p class="dou-paragraph" >OXIQUÍMICA AGROCIÊNCIA LTDA. / 65.011.967/0001-14</p><p class="dou-paragraph" >ZIPPER</p><p class="dou-paragraph" >25351.000362/2017-01</p><p class="dou-paragraph" >5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 0020050/20-8</p><p class="dou-paragraph" >REFERENCE</p><p class="dou-paragraph" >25351.000330/2017-01</p><p class="dou-paragraph" >5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 0020051/20-4</p><p class="dou-paragraph" >SCOOTER</p><p class="dou-paragraph" >25351.000383/2017-01</p><p class="dou-paragraph" >5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 0020052/20-1</p><p class="dou-paragraph" >AUDAZ</p><p class="dou-paragraph" >25351.681689/2017-67</p><p class="dou-paragraph" >5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 0020053/20-7</p><p class="dou-paragraph" >-----------------------------</p><p class="dou-paragraph" >SYNGENTA PROTEÇÃO DE CULTIVOS LTDA / 60.744.463/0001-90</p><p class="dou-paragraph" >SCORE FLEXI</p><p class="dou-paragraph" >25351.214926/2002-00</p><p class="dou-paragraph" >5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 3546483/19-7</p><p class="dou-paragraph" >-----------------------------</p><p class="dou-paragraph" >TRADECORP DO BRASIL COMERCIO DE INSUMOS AGRICOLAS LTDA / 04.997.059/0001-57</p><p class="dou-paragraph" >BLADE</p><p class="dou-paragraph" >25351.602854/2013-69</p><p class="dou-paragraph" >5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 3482859/19-1</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+Resolução re nº 1.541, de 14 de maio de 2020
 
+O Gerente-Geral de Toxicologia no uso das atribuições que lhe confere o art. 149, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º** Aprovar os atos de avaliação toxicológica para fins de pós-registro de produtos agrotóxicos, componentes e afins, identificados no anexo, com o respectivo resultado da análise.
+
+**Art. 2º** A publicação do extrato deste informe de avaliação toxicológica não exime a requerente do cumprimento das demais avaliações procedidas pelos órgãos responsáveis pelas áreas de agricultura e de meio ambiente, conforme legislação vigente no país, aplicável ao objeto do requerimento.
+
+**Art. 3º** Esta Resolução entra em vigor na data de sua publicação.
+
+Carlos Alexandre Oliveira Gomes
+
+## ANEXO
+
+RAZÃO SOCIAL/CNPJ
+
+MARCA COMERCIAL
+
+NÚMERO DO PROCESSO
+
+PETIÇÃO(ÕES), EXPEDIENTE(S)
+
+-----------------------------
+
+ADAMA BRASIL S/A / 02.290.510/0001-76
+
+BUTIRON
+
+25351.122985/2004-14
+
+5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 3507973/19-7
+
+GALIGAN 240 EC
+
+25000.006692/98-81
+
+5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 3507976/19-6
+
+-----------------------------
+
+BIOVALENS LTDA. ME / 19.558.896/0002-38
+
+TRICHO-TURBO
+
+25351.140033/2018-70
+
+5079 - AVALIAÇÃO TOXICOLÓGICA PARA ALTERAÇÃO DE FABRICANTE EM PRODUTO FORMULADO DISPENSADO DE REGISTRO DE PRODUTO TÉCNICO, 1037696/20-8
+
+BIO-HULK
+
+25351.385120/2018-54
+
+5079 - AVALIAÇÃO TOXICOLÓGICA PARA ALTERAÇÃO DE FABRICANTE EM PRODUTO FORMULADO DISPENSADO DE REGISTRO DE PRODUTO TÉCNICO, 1038007/20-8
+
+-----------------------------
+
+DOW AGROSCIENCES INDUSTRIAL LTDA / 47.180.625/0001-46
+
+EXALT
+
+25351.492634/2008-93
+
+5021 - AVALIAÇÃO TOXICOLÓGICA PARA ALTERAÇÃO DE DOSE PARA MAIOR NA APLICAÇÃO, 3520495/19-8
+
+-----------------------------
+
+FMC QUÍMICA DO BRASIL LTDA. / 04.136.367/0001-98
+
+AURORA 400 EC
+
+25351.006515/00-65
+
+5047 - AVALIAÇÃO TOXICOLÓGICA PARA ALTERAÇÃO DE MODALIDADE DE APLICAÇÃO, 3505669/19-9
+
+-----------------------------
+
+FUNGURAN GIULINI LTDA. / 12.362.625/0001-82
+
+FUNGURAN AZUL
+
+25351.206021/2002-58
+
+5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 3546416/19-8
+
+-----------------------------
+
+ISK BIOSCIENCES DO BRASIL DEFENSIVOS AGRÍCOLAS LTDA / 02.657.037/0001-12
+
+ISHIPRON
+
+25351.268240/2010-18
+
+5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 3482860/19-0
+
+5021 - AVALIAÇÃO TOXICOLÓGICA PARA ALTERAÇÃO DE DOSE PARA MAIOR NA APLICAÇÃO, 3482881/19-7
+
+-----------------------------
+
+Koppert do Brasil Holding Ltda. /11.074.190/0001-08
+
+TRICHODERMIL DS
+
+25351.708141/2017-71
+
+5047 - AVALIAÇÃO TOXICOLÓGICA PARA ALTERAÇÃO DE MODALIDADE DE APLICAÇÃO, 3493457/19-7
+
+-----------------------------
+
+ouro fino quimica ltda - 09.100.671/0001-07
+
+DIFLUBENZUROM TÉCNICO OURO FINO
+
+25351.768474/2014-59
+
+5049 - Avaliação Toxicológica para Alteração de Fabricante em Produto Técnico, 0576601/18-1
+
+-----------------------------
+
+OXIQUÍMICA AGROCIÊNCIA LTDA. / 65.011.967/0001-14
+
+ZIPPER
+
+25351.000362/2017-01
+
+5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 0020050/20-8
+
+REFERENCE
+
+25351.000330/2017-01
+
+5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 0020051/20-4
+
+SCOOTER
+
+25351.000383/2017-01
+
+5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 0020052/20-1
+
+AUDAZ
+
+25351.681689/2017-67
+
+5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 0020053/20-7
+
+-----------------------------
+
+SYNGENTA PROTEÇÃO DE CULTIVOS LTDA / 60.744.463/0001-90
+
+SCORE FLEXI
+
+25351.214926/2002-00
+
+5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 3546483/19-7
+
+-----------------------------
+
+TRADECORP DO BRASIL COMERCIO DE INSUMOS AGRICOLAS LTDA / 04.997.059/0001-57
+
+BLADE
+
+25351.602854/2013-69
+
+5000 - AVALIAÇÃO TOXICOLÓGICA PARA INCLUSÃO DE CULTURAS, 3482859/19-1

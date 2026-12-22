@@ -12,427 +12,827 @@ edicao: "133"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-2.547-de-11-de-julho-de-2024-571716533"
 sha256_html_fonte: db1849e6ed55bed4b353cbf863565ab2e6f4d4f512374949cbc80c29dea39ea9
 baixado_em: 2026-10-16
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 2.547, DE 11 DE JULHO DE 2024
 
-<div class="texto-dou"><html>
- <head></head>
- <body>
-  <p class="identifica">RESOLUÇÃO-RE Nº 2.547, DE 11 DE JULHO DE 2024</p>
-  <p class="dou-paragraph" >A COORDENADORA SUBSTITUTA DE AUTORIZAÇÃO DE FUNCIONAMENTO DE EMPRESAS DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no uso das atribuições que lhe confere o art. 144, aliado ao art. 203, I, §1° do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC n° 585, de 10 de dezembro de 2021, resolve:</p>
-  <p class="dou-paragraph" >Art. 1º Cancelar as Autorizações de Funcionamento constantes no anexo desta Resolução.</p>
-  <p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p>
-  <p class="assina">TACIANE PIMENTEL DA SILVA</p>
-  <p class="anexo">ANEXO</p>
-  <p class="dou-paragraph" >GUINEZ INTERNATIONAL COMÉRCIO, REPRESENTAÇÃO E IMPORTAÇÃO LTDA / 03.215.031/0001-58</p>
-  <p class="dou-paragraph" >25351.889895/2021-08 / 4029434</p>
-  <p class="dou-paragraph" >729 - AFE - CANCELAMENTO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE / 0606763244</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >VITROMAIS COMÉRCIO, IMPORTAÇÃO E EXPORTAÇÃO LTDA / 26.495.288/0001-06</p>
-  <p class="dou-paragraph" >25351.030120/2019-09 / 8177236</p>
-  <p class="dou-paragraph" >877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0563262249</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FARMACIA DIARIAMENTE COMERCIO DE MEDICAMENTOS LTDA / 05.240.070/0011-02</p>
-  <p class="dou-paragraph" >25351.441269/2019-10 / 7671214</p>
-  <p class="dou-paragraph" >7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0495986241</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >tatiana dos santos correa / 32.891.972/0002-90</p>
-  <p class="dou-paragraph" >25351.466883/2020-10 / 7766547</p>
-  <p class="dou-paragraph" >7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0620873248</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >HELP FARMA COMERCIO DE MEDICAMENTOS LTDA / 49.367.940/0001-02</p>
-  <p class="dou-paragraph" >25351.093936/2023-11 / 7966174</p>
-  <p class="dou-paragraph" >7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0506278247</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DAVID DE SOUSA DAMASCENO - ME / 23.455.207/0001-56</p>
-  <p class="dou-paragraph" >25351.159726/2014-11 / 7142951</p>
-  <p class="dou-paragraph" >7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0641266243</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >POSTO MEDICAMENTOS GOUVEIA LTDA ME / 22.616.086/0001-14</p>
-  <p class="dou-paragraph" >25351.685512/2018-11 / 7614871</p>
-  <p class="dou-paragraph" >7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0619834242</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >REDE LAZO DROGARIAS LTDA ME / 29.228.583/0001-94</p>
-  <p class="dou-paragraph" >25351.167499/2018-12 / 7575219</p>
-  <p class="dou-paragraph" >7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0647427249</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >BIOTTXX PRODUTOS PARA SAUDE LTDA / 38.194.076/0001-78</p>
-  <p class="dou-paragraph" >25351.068347/2022-14 / 8242592</p>
-  <p class="dou-paragraph" >877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0493261249</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MAIORCA SOLUÇÕES EM SAÚDE SEGURANÇA E PADRONIZAÇÃO LTDA -ME / 24.259.043/0001-54</p>
-  <p class="dou-paragraph" >25351.281984/2016-15 / 3070274</p>
-  <p class="dou-paragraph" >719 - AFE - CANCELAMENTO - SANEANTES DOMISSANITÁRIOS / 0560765240</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >CIRURGICA UNIVERSAL LTDA / 53.011.250/0001-93</p>
-  <p class="dou-paragraph" >25351.698579/2018-15 / 7615923</p>
-  <p class="dou-paragraph" >7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0612232247</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >W. C. LEMOS RIBEIRO / 19.584.442/0002-31</p>
-  <p class="dou-paragraph" >25351.667557/2021-17 / 7819141</p>
-  <p class="dou-paragraph" >7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0556521242</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >PHARMADONTO DISTRIBUIDORA ODONTOLOGICA E PENSO-HOSPITALAR LTDA / 41.912.111/0001-51</p>
-  <p class="dou-paragraph" >25351.606102/2021-17 / 1265438</p>
-  <p class="dou-paragraph" >70802 - AFE - CANCELAMENTO - MEDICAMENTOS E/OU INSUMOS FARMACÊUTICOS / 0649071247</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >OPR LOGISTICA PONTUAL LTDA / 02.017.835/0004-22</p>
-  <p class="dou-paragraph" >25351.491291/2021-17 / 3105135</p>
-  <p class="dou-paragraph" >719 - AFE - CANCELAMENTO - SANEANTES DOMISSANITÁRIOS / 0580445241</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >W. C. LEMOS RIBEIRO / 19.584.442/0002-31</p>
-  <p class="dou-paragraph" >25351.667557/2021-17 / 7819141</p>
-  <p class="dou-paragraph" >7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0556492242</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA SAO PAULO S.A. / 61.412.110/0527-08</p>
-  <p class="dou-paragraph" >25351.394014/2015-18 / 7398461</p>
-  <p class="dou-paragraph" >7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0647952246</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >EAGLE CARGO TRANSPORTES E LOGISTICA LTDA / 08.808.582/0001-49</p>
-  <p class="dou-paragraph" >25351.783609/2010-18 / 8071145</p>
-  <p class="dou-paragraph" >877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0488829241</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >L. N. N. COMERCIO DE PRODUTOS FARMACEUTICOS LTDA / 21.632.371/0001-66</p>
-  <p class="dou-paragraph" >25351.158713/2019-21 / 7642269</p>
-  <p class="dou-paragraph" >7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0616375247</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MAIORCA SOLUÇÕES EM SAÚDE SEGURANÇA E PADRONIZAÇÃO LTDA -ME / 24.259.043/0001-54</p>
-  <p class="dou-paragraph" >25351.281990/2016-21 / 8140836</p>
-  <p class="dou-paragraph" >877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0560822243</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MEDSINTESE IMPORTAÇÃO, EXPORTAÇÃO E COMÉRCIO LTDA / 05.659.367/0001-35</p>
-  <p class="dou-paragraph" >25351.057583/2004-23 / 8019902</p>
-  <p class="dou-paragraph" >877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0611329247</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >VEGAN FARMACIA DE MANIPULACAO LTDA / 38.589.104/0001-56</p>
-  <p class="dou-paragraph" >25351.070422/2021-26 / 7786263</p>
-  <p class="dou-paragraph" >7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0624470245</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >SILVA &amp; GALVÃO LTDA EPP / 07.272.180/0003-71</p>
-  <p class="dou-paragraph" >25351.456132/2015-28 / 7403202</p>
-  <p class="dou-paragraph" >7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0538556242</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >franciane machado sasso epp / 18.908.328/0003-38</p>
-  <p class="dou-paragraph" >25351.543389/2023-29 / 7810571</p>
-  <p class="dou-paragraph" >7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0511046243</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >JARDEL DE ANDRADE SILVA LTDA- ME / 11.801.759/0003-51</p>
-  <p class="dou-paragraph" >25351.271358/2016-31 / 7472081</p>
-  <p class="dou-paragraph" >7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0613286243</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >IMPLACIL DE BORTOLI - MATERIAL ODONTOLOGICO S.A. / 05.741.680/0002-07</p>
-  <p class="dou-paragraph" >25351.516481/2015-31 / 8126701</p>
-  <p class="dou-paragraph" >877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0507452241</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MCJ - INDUSTRIA E COMERCIO DE COSMETICOS LTDA ME / 08.212.420/0001-43</p>
-  <p class="dou-paragraph" >25351.334402/2007-31 / 2045334</p>
-  <p class="dou-paragraph" >729 - AFE - CANCELAMENTO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE / 0530337240</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >HILARIO BEZERRA MONTEIRO &amp; CIA LTDA - ME / 03.884.066/0001-80</p>
-  <p class="dou-paragraph" >25351.386682/2017-34 / 7532221</p>
-  <p class="dou-paragraph" >7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0538929243</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA ALVES GOMES LTDA / 40.313.240/0001-60</p>
-  <p class="dou-paragraph" >25351.045303/2021-35 / 7785206</p>
-  <p class="dou-paragraph" >7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0637976240</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >P.O. COSMETICOS LTDA / 26.609.589/0001-13</p>
-  <p class="dou-paragraph" >25351.363472/2022-35 / 4049622</p>
-  <p class="dou-paragraph" >729 - AFE - CANCELAMENTO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE / 0646217241</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >TNT MERCURIO CARGAS E ENCOMENDAS EXPRESSAS LTDA / 95.591.723/0096-80</p>
-  <p class="dou-paragraph" >25351.080834/2023-36 / 8264915</p>
-  <p class="dou-paragraph" >877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0552998249</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA SAO PAULO S.A. / 61.412.110/0542-47</p>
-  <p class="dou-paragraph" >25351.183146/2014-36 / 7154260</p>
-  <p class="dou-paragraph" >7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0648753247</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MAIORCA SOLUÇÕES EM SAÚDE SEGURANÇA E PADRONIZAÇÃO LTDA -ME / 24.259.043/0001-54</p>
-  <p class="dou-paragraph" >25351.281994/2016-37 / 2088570</p>
-  <p class="dou-paragraph" >729 - AFE - CANCELAMENTO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE / 0560800240</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >PARTNERS TRANSPORTES LTDA / 34.514.846/0001-61</p>
-  <p class="dou-paragraph" >25351.758194/2020-39 / 8215650</p>
-  <p class="dou-paragraph" >877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0476970245</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA COLONIA PAULISTA LTDA EPP / 22.645.090/0001-00</p>
-  <p class="dou-paragraph" >25351.664729/2015-44 / 7421815</p>
-  <p class="dou-paragraph" >7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0541188241</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >GUINEZ INTERNATIONAL COMÉRCIO, REPRESENTAÇÃO E IMPORTAÇÃO LTDA / 03.215.031/0001-58</p>
-  <p class="dou-paragraph" >25351.889896/2021-44 / 3100704</p>
-  <p class="dou-paragraph" >719 - AFE - CANCELAMENTO - SANEANTES DOMISSANITÁRIOS / 0606797246</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA RAMOS DA LAPA LTDA / 54.494.794/0001-16</p>
-  <p class="dou-paragraph" >25351.180467/2002-45 / 0023885</p>
-  <p class="dou-paragraph" >7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0507656245</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >AC COMERCIO DE MEDICAMENTOS LTDA / 51.309.568/0001-20</p>
-  <p class="dou-paragraph" >25351.539917/2023-45 / 7831080</p>
-  <p class="dou-paragraph" >7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0589914243</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >GUINEZ INTERNATIONAL COMÉRCIO, REPRESENTAÇÃO E IMPORTAÇÃO LTDA / 03.215.031/0001-58</p>
-  <p class="dou-paragraph" >25351.190860/2002-47 / 8012160</p>
-  <p class="dou-paragraph" >877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0606592245</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ANGELO ARMAZENAGEM E LOGISTICA LTDA / 45.065.122/0001-02</p>
-  <p class="dou-paragraph" >25351.655130/2022-49 / 1286132</p>
-  <p class="dou-paragraph" >70802 - AFE - CANCELAMENTO - MEDICAMENTOS E/OU INSUMOS FARMACÊUTICOS / 0553920243</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FLEXICOTTON IND. E COMÉRCIO DE PRODUTOS DE HIGIENE PESSOAL S/A / 02.003.095/0001-22</p>
-  <p class="dou-paragraph" >25351.051052/2008-51 / 8044921</p>
-  <p class="dou-paragraph" >877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0458330248</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA RESIDENCIAL COCAIA LTDA / 60.746.617/0001-82</p>
-  <p class="dou-paragraph" >25351.100259/2020-52 / 7708567</p>
-  <p class="dou-paragraph" >7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0540270245</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FEDEX BRASIL LOGÍSTICA E TRANSPORTE S/A / 10.970.887/0069-92</p>
-  <p class="dou-paragraph" >25351.578959/2017-53 / 8157568</p>
-  <p class="dou-paragraph" >877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0553101242</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >PHARMADONTO DISTRIBUIDORA ODONTOLOGICA E PENSO-HOSPITALAR LTDA / 41.912.111/0001-51</p>
-  <p class="dou-paragraph" >25351.604267/2021-54 / 8235709</p>
-  <p class="dou-paragraph" >877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0648948242</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MEDLIFE PRODUTOS MEDICO HOSPITALRES LTDA / 45.772.861/0001-26</p>
-  <p class="dou-paragraph" >25351.104143/2022-54 / 8250627</p>
-  <p class="dou-paragraph" >877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0778498247</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >PHARMIC FARMACIA DE MANIPULAÇÃO LTDA / 31.714.132/0003-70</p>
-  <p class="dou-paragraph" >25351.222260/2002-55 / 0184474</p>
-  <p class="dou-paragraph" >7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0526904241</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MEDIMPEX DO BRASIL PRODUTOS FARMACÊUTICOS E MÉDICO-HOSPITALARES LTDA / 05.519.769/0001-34</p>
-  <p class="dou-paragraph" >25351.505329/2012-57 / 8089404</p>
-  <p class="dou-paragraph" >877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0638872243</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >25351.505316/2012-58 / 1093480</p>
-  <p class="dou-paragraph" >70802 - AFE - CANCELAMENTO - MEDICAMENTOS E/OU INSUMOS FARMACÊUTICOS / 0638921244</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ENDO PLUS COMERCIO E SERVICOS LTDA - ME / 03.580.709/0002-82</p>
-  <p class="dou-paragraph" >25351.236632/2017-59 / 8151383</p>
-  <p class="dou-paragraph" >877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0633417246</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >LEVYREITOR MEDICAL PRODUCTS LTDA / 46.499.803/0001-33</p>
-  <p class="dou-paragraph" >25351.106240/2023-62 / 8265911</p>
-  <p class="dou-paragraph" >877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0576594245</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >CARBOGEL INDÚSTRIA E COMÉRCIO LTDA / 00.969.061/0003-23</p>
-  <p class="dou-paragraph" >25351.310020/2016-62 / 8141481</p>
-  <p class="dou-paragraph" >877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0607319241</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ODONTOMEDICA SETE LAGOAS LTDA EPP / 66.252.719/0001-28</p>
-  <p class="dou-paragraph" >25351.384426/2017-62 / 8155078</p>
-  <p class="dou-paragraph" >877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0527632244</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA SAO PAULO S.A. / 61.412.110/0740-00</p>
-  <p class="dou-paragraph" >25351.063650/2017-63 / 7499831</p>
-  <p class="dou-paragraph" >7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0648888240</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >BIOSURE BRASIL IMPORTACAO E EXPORTACAO LTDA - ME / 19.468.524/0001-30</p>
-  <p class="dou-paragraph" >25351.112699/2015-65 / 8117636</p>
-  <p class="dou-paragraph" >877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0619273241</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ORCIMED INDUSTRIA E COMERCIO - LTDA / 61.186.417/0001-85</p>
-  <p class="dou-paragraph" >25351.613471/2021-66 / 4039630</p>
-  <p class="dou-paragraph" >729 - AFE - CANCELAMENTO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE / 0609446240</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FJ PRODUTOS MÉDICOS HOSPITALARES LTDA / 07.307.577/0001-90</p>
-  <p class="dou-paragraph" >25351.289235/2007-66 / 8040535</p>
-  <p class="dou-paragraph" >877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0440555248</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MEDIMPEX DO BRASIL PRODUTOS FARMACÊUTICOS E MÉDICO-HOSPITALARES LTDA / 05.519.769/0001-34</p>
-  <p class="dou-paragraph" >25351.505300/2012-71 / 2066207</p>
-  <p class="dou-paragraph" >729 - AFE - CANCELAMENTO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE / 0638892244</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >drogaria apolo ltda / 39.622.923/0002-00</p>
-  <p class="dou-paragraph" >25351.532017/2023-77 / 7768807</p>
-  <p class="dou-paragraph" >7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0528280244</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA RESENDE &amp; SANTOS 2020 LTDA / 40.046.106/0001-40</p>
-  <p class="dou-paragraph" >25351.007287/2021-82 / 7783557</p>
-  <p class="dou-paragraph" >7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0536135240</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA SAO PAULO S.A. / 61.412.110/0533-56</p>
-  <p class="dou-paragraph" >25351.291127/2014-82 / 7184727</p>
-  <p class="dou-paragraph" >7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0648653242</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >PGE COMERCIO DE MATETIAL DE ESCRITÓRIO LTDA ME / 42.204.942/0001-31</p>
-  <p class="dou-paragraph" >25351.672919/2021-83 / 8226708</p>
-  <p class="dou-paragraph" >877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0494368241</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >M M J R COMÉRCIO DE MEDICAMENTOS LTDA ME / 14.673.010/0002-83</p>
-  <p class="dou-paragraph" >25351.505900/2015-84 / 7410051</p>
-  <p class="dou-paragraph" >7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0533266246</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ambrosi fontoura &amp; vescovi farmacia ltda / 28.058.801/0001-27</p>
-  <p class="dou-paragraph" >25351.457642/2017-84 / 7537413</p>
-  <p class="dou-paragraph" >7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0527344249</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA DA PRAÇA DE FRIBURGO LTDA EPP / 39.254.149/0001-32</p>
-  <p class="dou-paragraph" >25351.221871/2002-86 / 0240349</p>
-  <p class="dou-paragraph" >7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0638588243</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >medartis importaçao e exportaçao ltda / 07.021.336/0002-60</p>
-  <p class="dou-paragraph" >25351.006926/2021-92 / 8217019</p>
-  <p class="dou-paragraph" >877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0495837245</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA SAO PAULO S.A. / 61.412.110/0648-03</p>
-  <p class="dou-paragraph" >25351.043000/2015-94 / 7360957</p>
-  <p class="dou-paragraph" >7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0648853241</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >GRASSE AROMAS E INGREDIENTES IMPORTAÇÃO E EXPORTAÇÃO LTDA / 01.060.176/0001-00</p>
-  <p class="dou-paragraph" >25351.478862/2006-99 / 1068443</p>
-  <p class="dou-paragraph" >70802 - AFE - CANCELAMENTO - MEDICAMENTOS E/OU INSUMOS FARMACÊUTICOS / 0553767241</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ORCIMED INDUSTRIA E COMERCIO - LTDA / 61.186.417/0001-85</p>
-  <p class="dou-paragraph" >25000.026235/98-11 / 1036929</p>
-  <p class="dou-paragraph" >877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0609419242</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >CIRURGICA UNIVERSAL LTDA / 53.011.250/0001-93</p>
-  <p class="dou-paragraph" >250000564790 / 1018347</p>
-  <p class="dou-paragraph" >877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0612502244</p>
-  <p class="dou-paragraph" >MOTIVO DO CANCELAMENTO:</p>
-  <p class="dou-paragraph" >Cancelamento a pedido da empresa.</p>
- </body>
-</html></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 2.547, DE 11 DE JULHO DE 2024
 
+A COORDENADORA SUBSTITUTA DE AUTORIZAÇÃO DE FUNCIONAMENTO DE EMPRESAS DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no uso das atribuições que lhe confere o art. 144, aliado ao art. 203, I, §1° do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC n° 585, de 10 de dezembro de 2021, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º** Cancelar as Autorizações de Funcionamento constantes no anexo desta Resolução.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+TACIANE PIMENTEL DA SILVA
+
+## ANEXO
+
+GUINEZ INTERNATIONAL COMÉRCIO, REPRESENTAÇÃO E IMPORTAÇÃO LTDA / 03.215.031/0001-58
+
+25351.889895/2021-08 / 4029434
+
+729 - AFE - CANCELAMENTO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE / 0606763244
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+VITROMAIS COMÉRCIO, IMPORTAÇÃO E EXPORTAÇÃO LTDA / 26.495.288/0001-06
+
+25351.030120/2019-09 / 8177236
+
+877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0563262249
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+FARMACIA DIARIAMENTE COMERCIO DE MEDICAMENTOS LTDA / 05.240.070/0011-02
+
+25351.441269/2019-10 / 7671214
+
+7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0495986241
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+tatiana dos santos correa / 32.891.972/0002-90
+
+25351.466883/2020-10 / 7766547
+
+7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0620873248
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+HELP FARMA COMERCIO DE MEDICAMENTOS LTDA / 49.367.940/0001-02
+
+25351.093936/2023-11 / 7966174
+
+7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0506278247
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+DAVID DE SOUSA DAMASCENO - ME / 23.455.207/0001-56
+
+25351.159726/2014-11 / 7142951
+
+7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0641266243
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+POSTO MEDICAMENTOS GOUVEIA LTDA ME / 22.616.086/0001-14
+
+25351.685512/2018-11 / 7614871
+
+7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0619834242
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+REDE LAZO DROGARIAS LTDA ME / 29.228.583/0001-94
+
+25351.167499/2018-12 / 7575219
+
+7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0647427249
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+BIOTTXX PRODUTOS PARA SAUDE LTDA / 38.194.076/0001-78
+
+25351.068347/2022-14 / 8242592
+
+877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0493261249
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+MAIORCA SOLUÇÕES EM SAÚDE SEGURANÇA E PADRONIZAÇÃO LTDA -ME / 24.259.043/0001-54
+
+25351.281984/2016-15 / 3070274
+
+719 - AFE - CANCELAMENTO - SANEANTES DOMISSANITÁRIOS / 0560765240
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+CIRURGICA UNIVERSAL LTDA / 53.011.250/0001-93
+
+25351.698579/2018-15 / 7615923
+
+7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0612232247
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+W. C. LEMOS RIBEIRO / 19.584.442/0002-31
+
+25351.667557/2021-17 / 7819141
+
+7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0556521242
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+PHARMADONTO DISTRIBUIDORA ODONTOLOGICA E PENSO-HOSPITALAR LTDA / 41.912.111/0001-51
+
+25351.606102/2021-17 / 1265438
+
+70802 - AFE - CANCELAMENTO - MEDICAMENTOS E/OU INSUMOS FARMACÊUTICOS / 0649071247
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+OPR LOGISTICA PONTUAL LTDA / 02.017.835/0004-22
+
+25351.491291/2021-17 / 3105135
+
+719 - AFE - CANCELAMENTO - SANEANTES DOMISSANITÁRIOS / 0580445241
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+W. C. LEMOS RIBEIRO / 19.584.442/0002-31
+
+25351.667557/2021-17 / 7819141
+
+7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0556492242
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+DROGARIA SAO PAULO S.A. / 61.412.110/0527-08
+
+25351.394014/2015-18 / 7398461
+
+7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0647952246
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+EAGLE CARGO TRANSPORTES E LOGISTICA LTDA / 08.808.582/0001-49
+
+25351.783609/2010-18 / 8071145
+
+877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0488829241
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+L. N. N. COMERCIO DE PRODUTOS FARMACEUTICOS LTDA / 21.632.371/0001-66
+
+25351.158713/2019-21 / 7642269
+
+7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0616375247
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+MAIORCA SOLUÇÕES EM SAÚDE SEGURANÇA E PADRONIZAÇÃO LTDA -ME / 24.259.043/0001-54
+
+25351.281990/2016-21 / 8140836
+
+877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0560822243
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+MEDSINTESE IMPORTAÇÃO, EXPORTAÇÃO E COMÉRCIO LTDA / 05.659.367/0001-35
+
+25351.057583/2004-23 / 8019902
+
+877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0611329247
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+VEGAN FARMACIA DE MANIPULACAO LTDA / 38.589.104/0001-56
+
+25351.070422/2021-26 / 7786263
+
+7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0624470245
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+SILVA & GALVÃO LTDA EPP / 07.272.180/0003-71
+
+25351.456132/2015-28 / 7403202
+
+7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0538556242
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+franciane machado sasso epp / 18.908.328/0003-38
+
+25351.543389/2023-29 / 7810571
+
+7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0511046243
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+JARDEL DE ANDRADE SILVA LTDA- ME / 11.801.759/0003-51
+
+25351.271358/2016-31 / 7472081
+
+7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0613286243
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+IMPLACIL DE BORTOLI - MATERIAL ODONTOLOGICO S.A. / 05.741.680/0002-07
+
+25351.516481/2015-31 / 8126701
+
+877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0507452241
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+MCJ - INDUSTRIA E COMERCIO DE COSMETICOS LTDA ME / 08.212.420/0001-43
+
+25351.334402/2007-31 / 2045334
+
+729 - AFE - CANCELAMENTO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE / 0530337240
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+HILARIO BEZERRA MONTEIRO & CIA LTDA - ME / 03.884.066/0001-80
+
+25351.386682/2017-34 / 7532221
+
+7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0538929243
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+DROGARIA ALVES GOMES LTDA / 40.313.240/0001-60
+
+25351.045303/2021-35 / 7785206
+
+7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0637976240
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+P.O. COSMETICOS LTDA / 26.609.589/0001-13
+
+25351.363472/2022-35 / 4049622
+
+729 - AFE - CANCELAMENTO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE / 0646217241
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+TNT MERCURIO CARGAS E ENCOMENDAS EXPRESSAS LTDA / 95.591.723/0096-80
+
+25351.080834/2023-36 / 8264915
+
+877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0552998249
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+DROGARIA SAO PAULO S.A. / 61.412.110/0542-47
+
+25351.183146/2014-36 / 7154260
+
+7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0648753247
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+MAIORCA SOLUÇÕES EM SAÚDE SEGURANÇA E PADRONIZAÇÃO LTDA -ME / 24.259.043/0001-54
+
+25351.281994/2016-37 / 2088570
+
+729 - AFE - CANCELAMENTO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE / 0560800240
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+PARTNERS TRANSPORTES LTDA / 34.514.846/0001-61
+
+25351.758194/2020-39 / 8215650
+
+877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0476970245
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+DROGARIA COLONIA PAULISTA LTDA EPP / 22.645.090/0001-00
+
+25351.664729/2015-44 / 7421815
+
+7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0541188241
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+GUINEZ INTERNATIONAL COMÉRCIO, REPRESENTAÇÃO E IMPORTAÇÃO LTDA / 03.215.031/0001-58
+
+25351.889896/2021-44 / 3100704
+
+719 - AFE - CANCELAMENTO - SANEANTES DOMISSANITÁRIOS / 0606797246
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+DROGARIA RAMOS DA LAPA LTDA / 54.494.794/0001-16
+
+25351.180467/2002-45 / 0023885
+
+7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0507656245
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+AC COMERCIO DE MEDICAMENTOS LTDA / 51.309.568/0001-20
+
+25351.539917/2023-45 / 7831080
+
+7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0589914243
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+GUINEZ INTERNATIONAL COMÉRCIO, REPRESENTAÇÃO E IMPORTAÇÃO LTDA / 03.215.031/0001-58
+
+25351.190860/2002-47 / 8012160
+
+877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0606592245
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+ANGELO ARMAZENAGEM E LOGISTICA LTDA / 45.065.122/0001-02
+
+25351.655130/2022-49 / 1286132
+
+70802 - AFE - CANCELAMENTO - MEDICAMENTOS E/OU INSUMOS FARMACÊUTICOS / 0553920243
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+FLEXICOTTON IND. E COMÉRCIO DE PRODUTOS DE HIGIENE PESSOAL S/A / 02.003.095/0001-22
+
+25351.051052/2008-51 / 8044921
+
+877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0458330248
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+DROGARIA RESIDENCIAL COCAIA LTDA / 60.746.617/0001-82
+
+25351.100259/2020-52 / 7708567
+
+7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0540270245
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+FEDEX BRASIL LOGÍSTICA E TRANSPORTE S/A / 10.970.887/0069-92
+
+25351.578959/2017-53 / 8157568
+
+877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0553101242
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+PHARMADONTO DISTRIBUIDORA ODONTOLOGICA E PENSO-HOSPITALAR LTDA / 41.912.111/0001-51
+
+25351.604267/2021-54 / 8235709
+
+877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0648948242
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+MEDLIFE PRODUTOS MEDICO HOSPITALRES LTDA / 45.772.861/0001-26
+
+25351.104143/2022-54 / 8250627
+
+877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0778498247
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+PHARMIC FARMACIA DE MANIPULAÇÃO LTDA / 31.714.132/0003-70
+
+25351.222260/2002-55 / 0184474
+
+7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0526904241
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+MEDIMPEX DO BRASIL PRODUTOS FARMACÊUTICOS E MÉDICO-HOSPITALARES LTDA / 05.519.769/0001-34
+
+25351.505329/2012-57 / 8089404
+
+877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0638872243
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+25351.505316/2012-58 / 1093480
+
+70802 - AFE - CANCELAMENTO - MEDICAMENTOS E/OU INSUMOS FARMACÊUTICOS / 0638921244
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+ENDO PLUS COMERCIO E SERVICOS LTDA - ME / 03.580.709/0002-82
+
+25351.236632/2017-59 / 8151383
+
+877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0633417246
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+LEVYREITOR MEDICAL PRODUCTS LTDA / 46.499.803/0001-33
+
+25351.106240/2023-62 / 8265911
+
+877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0576594245
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+CARBOGEL INDÚSTRIA E COMÉRCIO LTDA / 00.969.061/0003-23
+
+25351.310020/2016-62 / 8141481
+
+877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0607319241
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+ODONTOMEDICA SETE LAGOAS LTDA EPP / 66.252.719/0001-28
+
+25351.384426/2017-62 / 8155078
+
+877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0527632244
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+DROGARIA SAO PAULO S.A. / 61.412.110/0740-00
+
+25351.063650/2017-63 / 7499831
+
+7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0648888240
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+BIOSURE BRASIL IMPORTACAO E EXPORTACAO LTDA - ME / 19.468.524/0001-30
+
+25351.112699/2015-65 / 8117636
+
+877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0619273241
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+ORCIMED INDUSTRIA E COMERCIO - LTDA / 61.186.417/0001-85
+
+25351.613471/2021-66 / 4039630
+
+729 - AFE - CANCELAMENTO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE / 0609446240
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+FJ PRODUTOS MÉDICOS HOSPITALARES LTDA / 07.307.577/0001-90
+
+25351.289235/2007-66 / 8040535
+
+877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0440555248
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+MEDIMPEX DO BRASIL PRODUTOS FARMACÊUTICOS E MÉDICO-HOSPITALARES LTDA / 05.519.769/0001-34
+
+25351.505300/2012-71 / 2066207
+
+729 - AFE - CANCELAMENTO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE / 0638892244
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+drogaria apolo ltda / 39.622.923/0002-00
+
+25351.532017/2023-77 / 7768807
+
+7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0528280244
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+DROGARIA RESENDE & SANTOS 2020 LTDA / 40.046.106/0001-40
+
+25351.007287/2021-82 / 7783557
+
+7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0536135240
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+DROGARIA SAO PAULO S.A. / 61.412.110/0533-56
+
+25351.291127/2014-82 / 7184727
+
+7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0648653242
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+PGE COMERCIO DE MATETIAL DE ESCRITÓRIO LTDA ME / 42.204.942/0001-31
+
+25351.672919/2021-83 / 8226708
+
+877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0494368241
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+M M J R COMÉRCIO DE MEDICAMENTOS LTDA ME / 14.673.010/0002-83
+
+25351.505900/2015-84 / 7410051
+
+7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0533266246
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+ambrosi fontoura & vescovi farmacia ltda / 28.058.801/0001-27
+
+25351.457642/2017-84 / 7537413
+
+7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0527344249
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+DROGARIA DA PRAÇA DE FRIBURGO LTDA EPP / 39.254.149/0001-32
+
+25351.221871/2002-86 / 0240349
+
+7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0638588243
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+medartis importaçao e exportaçao ltda / 07.021.336/0002-60
+
+25351.006926/2021-92 / 8217019
+
+877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0495837245
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+DROGARIA SAO PAULO S.A. / 61.412.110/0648-03
+
+25351.043000/2015-94 / 7360957
+
+7044 - AFE - CANCELAMENTO - FARMÁCIAS E DROGARIAS / 0648853241
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+GRASSE AROMAS E INGREDIENTES IMPORTAÇÃO E EXPORTAÇÃO LTDA / 01.060.176/0001-00
+
+25351.478862/2006-99 / 1068443
+
+70802 - AFE - CANCELAMENTO - MEDICAMENTOS E/OU INSUMOS FARMACÊUTICOS / 0553767241
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+ORCIMED INDUSTRIA E COMERCIO - LTDA / 61.186.417/0001-85
+
+25000.026235/98-11 / 1036929
+
+877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0609419242
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.
+
+--------------------------------------
+
+CIRURGICA UNIVERSAL LTDA / 53.011.250/0001-93
+
+250000564790 / 1018347
+
+877 - AFE - CANCELAMENTO - PRODUTOS PARA SAÚDE / 0612502244
+
+MOTIVO DO CANCELAMENTO:
+
+Cancelamento a pedido da empresa.

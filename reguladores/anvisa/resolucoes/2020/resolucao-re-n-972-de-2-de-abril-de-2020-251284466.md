@@ -12,12 +12,1021 @@ edicao: "66"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-972-de-2-de-abril-de-2020-251284466"
 sha256_html_fonte: 367761998b0fd9f0d127582995d26af1e634f5acdf521ba58166012fb357562d
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 972, DE 2 DE ABRIL DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE Nº 972, DE 2 DE ABRIL DE 2020</p><p class="dou-paragraph" >O Coordenador de Autorização de Funcionamento de Empresas, Substituto, no uso das atribuições que lhe confere o art. 169, aliado ao art. 54, I, §1° do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC n° 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art. 1º. Alterar a Autorização de Funcionamento das Empresas constantes no anexo desta Resolução.</p><p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">DANIEL MARCOS PEREIRA DOURADO</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >EMPRESA: AZUL FARMA DISTRIBUIDORA DE MEDICAMENTOS LTDA</p><p class="dou-paragraph" >ENDEREÇO: ROD BR 324, S/N, KM 529 GALPAO2 FAZENDA MAMAO</p><p class="dou-paragraph" >BAIRRO: HUMILDES CEP: 44135000 - FEIRA DE SANTANA/BA</p><p class="dou-paragraph" >CNPJ: 26.476.117/0001-30</p><p class="dou-paragraph" >PROCESSO: 25351.116082/2017-08 AUTORIZ/MS: 2.09217.5</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: COSMÉTICOS</p><p class="dou-paragraph" >DISTRIBUIR: COSMÉTICOS</p><p class="dou-paragraph" >EXPEDIR: COSMÉTICOS</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: ENSOFILL PRODUTOS ESTETICOS LTDA</p><p class="dou-paragraph" >ENDEREÇO: Rua Tijuco Preto, 393 CJ 36</p><p class="dou-paragraph" >BAIRRO: Tatuapé CEP: 03316000 - SÃO PAULO/SP</p><p class="dou-paragraph" >CNPJ: 31.119.752/0001-08</p><p class="dou-paragraph" >PROCESSO: 25351.240297/2019-11 AUTORIZ/MS: 4.01157.3</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISTRIBUIR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >EXPEDIR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >IMPORTAR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: A R DE ABREU CIA LTDA</p><p class="dou-paragraph" >ENDEREÇO: RUA FIRMINO GONÇALVES PEDREIRA,686</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 65631040 - TIMON/MA</p><p class="dou-paragraph" >CNPJ: 10.464.744/0001-10</p><p class="dou-paragraph" >PROCESSO: 25351.005818/2020-11 AUTORIZ/MS: 4.01703.9</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: COSMÉTICOS</p><p class="dou-paragraph" >DISTRIBUIR: COSMÉTICOS</p><p class="dou-paragraph" >EXPEDIR: COSMÉTICOS</p><p class="dou-paragraph" >TRANSPORTAR: COSMÉTICOS</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: Maxima Distribuidora de medicamentos ltda</p><p class="dou-paragraph" >ENDEREÇO: Av. D, S/N, Qd. 170, Lt. 09</p><p class="dou-paragraph" >BAIRRO: Cidade Jardim CEP: 68515000 - PARAUAPEBAS/PA</p><p class="dou-paragraph" >CNPJ: 17.189.295/0001-99</p><p class="dou-paragraph" >PROCESSO: 25351.097077/2013-33 AUTORIZ/MS: 2.06778.4</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISTRIBUIR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >EXPEDIR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: NORTE PÁPEIS E EMBALAGENS LTDA</p><p class="dou-paragraph" >ENDEREÇO: AVENIDA NOSSA SENHORA DE FATIMA, 321</p><p class="dou-paragraph" >BAIRRO: NOSSA SENHORA DE FÁTIMA CEP: 39550000 - TAIOBEIRAS/MG</p><p class="dou-paragraph" >CNPJ: 13.237.533/0001-33</p><p class="dou-paragraph" >PROCESSO: 25351.295785/2019-58 AUTORIZ/MS: 4.00963.1</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISTRIBUIR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >EMBALAR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >EXPEDIR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >FABRICAR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >FRACIONAR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >REEMBALAR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >TRANSPORTAR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: Altamed distribuidora de medicamentos ltda - me</p><p class="dou-paragraph" >ENDEREÇO: ESTRADA DO CURUÇAMBÁ N° 50</p><p class="dou-paragraph" >BAIRRO: CURUÇAMBÁ CEP: 67146263 - ANANINDEUA/PA</p><p class="dou-paragraph" >CNPJ: 21.581.445/0001-82</p><p class="dou-paragraph" >PROCESSO: 25351.088726/2020-69 AUTORIZ/MS: 4.01801.7</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISTRIBUIR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >EXPEDIR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >TRANSPORTAR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: GALDERMA DISTRIBUIDORA DO BRASIL LTDA.</p><p class="dou-paragraph" >ENDEREÇO: AV DAS NACOES UNIDAS 14261 ANDAR 4 TORRE A ALA A ESCRITORIO 401 A</p><p class="dou-paragraph" >BAIRRO: VARZEA DE BAIXO CEP: 04730090 - SÃO PAULO/SP</p><p class="dou-paragraph" >CNPJ: 07.489.498/0001-47</p><p class="dou-paragraph" >PROCESSO: 25351.656887/2018-73 AUTORIZ/MS: 4.00268.1</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISTRIBUIR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >EXPEDIR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: EUNOYA COMERCIO E SERVICOS DE ESTETICA EIRELI</p><p class="dou-paragraph" >ENDEREÇO: RUA TUIM 954</p><p class="dou-paragraph" >BAIRRO: VILA UBERABINHA CEP: 04514103 - SÃO PAULO/SP</p><p class="dou-paragraph" >CNPJ: 26.237.583/0001-62</p><p class="dou-paragraph" >PROCESSO: 25351.093238/2020-73 AUTORIZ/MS: 4.01797.4</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >EXPEDIR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >IMPORTAR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: EXCOMMERCE ASSESSORIA INTERNACIONAL LTDA EPP</p><p class="dou-paragraph" >ENDEREÇO: AVENIDA PEDRO II, 250</p><p class="dou-paragraph" >BAIRRO: SÃO CRISTÓVÃO CEP: 20941070 - RIO DE JANEIRO/RJ</p><p class="dou-paragraph" >CNPJ: 05.753.265/0001-84</p><p class="dou-paragraph" >PROCESSO: 25351.654288/2014-96 AUTORIZ/MS: 2.07728.8</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: COSMÉTICOS</p><p class="dou-paragraph" >EXPEDIR: COSMÉTICOS</p><p class="dou-paragraph" >TRANSPORTAR: COSMÉTICOS</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: Maxima Distribuidora de medicamentos ltda</p><p class="dou-paragraph" >ENDEREÇO: Av. D, S/N, Qd. 170, Lt. 09</p><p class="dou-paragraph" >BAIRRO: Cidade Jardim CEP: 68515000 - PARAUAPEBAS/PA</p><p class="dou-paragraph" >CNPJ: 17.189.295/0001-99</p><p class="dou-paragraph" >PROCESSO: 25351.096708/2013-01 AUTORIZ/MS: 1.09532.4</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: MEDICAMENTO</p><p class="dou-paragraph" >DISTRIBUIR: MEDICAMENTO</p><p class="dou-paragraph" >EXPEDIR: MEDICAMENTO</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: AZUL FARMA DISTRIBUIDORA DE MEDICAMENTOS LTDA</p><p class="dou-paragraph" >ENDEREÇO: ROD BR 324, S/N, KM 529 GALPAO2 FAZENDA MAMAO</p><p class="dou-paragraph" >BAIRRO: HUMILDES CEP: 44135000 - FEIRA DE SANTANA/BA</p><p class="dou-paragraph" >CNPJ: 26.476.117/0001-30</p><p class="dou-paragraph" >PROCESSO: 25351.116024/2017-04 AUTORIZ/MS: 1.16366.0</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: MEDICAMENTO</p><p class="dou-paragraph" >DISTRIBUIR: MEDICAMENTO</p><p class="dou-paragraph" >EXPEDIR: MEDICAMENTO</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: RF LEITE DISTRIBUIDORA DE MEDICAMENTOS E PRODUTOS PARA SAÚDE EIRELI</p><p class="dou-paragraph" >ENDEREÇO: Rua Ipê, 72, Fundos</p><p class="dou-paragraph" >BAIRRO: Centro CEP: 85935000 - ASSIS CHATEAUBRIAND/PR</p><p class="dou-paragraph" >CNPJ: 35.042.079/0001-06</p><p class="dou-paragraph" >PROCESSO: 25351.726340/2019-23 AUTORIZ/MS: 1.19810.1</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: MEDICAMENTO</p><p class="dou-paragraph" >DISTRIBUIR: MEDICAMENTO</p><p class="dou-paragraph" >EXPEDIR: MEDICAMENTO</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: BCL LOGISTICA E TRANSPORTES LTDA</p><p class="dou-paragraph" >ENDEREÇO: RUA CATIPARA, 292</p><p class="dou-paragraph" >BAIRRO: BROOKLIN NOVO CEP: 04561060 - SÃO PAULO/SP</p><p class="dou-paragraph" >CNPJ: 05.872.459/0001-07</p><p class="dou-paragraph" >PROCESSO: 25351.153088/2015-24 AUTORIZ/MS: 1.13778.4</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >TRANSPORTAR: MEDICAMENTO</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: Nordmarket Comércio de Produtos Hospitalares LTDA</p><p class="dou-paragraph" >ENDEREÇO: Avenida JOAO WALLIG 2640</p><p class="dou-paragraph" >BAIRRO: DISTRITO INDUSTRIAL CEP: 58411170 - CAMPINA GRANDE/PB</p><p class="dou-paragraph" >CNPJ: 19.125.796/0001-37</p><p class="dou-paragraph" >PROCESSO: 25351.314240/2017-82 AUTORIZ/MS: 1.16644.0</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: MEDICAMENTO</p><p class="dou-paragraph" >DISTRIBUIR: MEDICAMENTO</p><p class="dou-paragraph" >EXPEDIR: MEDICAMENTO</p><p class="dou-paragraph" >IMPORTAR: MEDICAMENTO</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: GALDERMA DISTRIBUIDORA DO BRASIL LTDA.</p><p class="dou-paragraph" >ENDEREÇO: AV DAS NACOES UNIDAS 14261 ANDAR 4 TORRE A ALA A ESCRITORIO 401 A</p><p class="dou-paragraph" >BAIRRO: VARZEA DE BAIXO CEP: 04730090 - SÃO PAULO/SP</p><p class="dou-paragraph" >CNPJ: 07.489.498/0001-47</p><p class="dou-paragraph" >PROCESSO: 25351.656869/2018-91 AUTORIZ/MS: 1.18041.9</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: MEDICAMENTO</p><p class="dou-paragraph" >DISTRIBUIR: MEDICAMENTO</p><p class="dou-paragraph" >EXPEDIR: MEDICAMENTO</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: MEDX IMPORTACAO COMERCIO REPRESENTACAO DE PRODUTOS MEDICOS LTDA</p><p class="dou-paragraph" >ENDEREÇO: avenida eduardo elias zahran 1726</p><p class="dou-paragraph" >BAIRRO: CEP: - CAMPO GRANDE/MS</p><p class="dou-paragraph" >CNPJ: 31.908.465/0001-79</p><p class="dou-paragraph" >PROCESSO: 25351.046029/2019-05 AUTORIZ/MS: 50Y18W443MHW (8.17767.9)</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: CORRELATOS</p><p class="dou-paragraph" >DISTRIBUIR: CORRELATOS</p><p class="dou-paragraph" >EXPEDIR: CORRELATOS</p><p class="dou-paragraph" >IMPORTAR: CORRELATOS</p><p class="dou-paragraph" >TRANSPORTAR: CORRELATOS</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: AZUL FARMA DISTRIBUIDORA DE MEDICAMENTOS LTDA</p><p class="dou-paragraph" >ENDEREÇO: ROD BR 324, S/N, KM 529 GALPAO2 FAZENDA MAMAO</p><p class="dou-paragraph" >BAIRRO: HUMILDES CEP: 44135000 - FEIRA DE SANTANA/BA</p><p class="dou-paragraph" >CNPJ: 26.476.117/0001-30</p><p class="dou-paragraph" >PROCESSO: 25351.276384/2019-07 AUTORIZ/MS: 4181L8372LM7 (8.18129.1)</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: CORRELATOS</p><p class="dou-paragraph" >DISTRIBUIR: CORRELATOS</p><p class="dou-paragraph" >EXPEDIR: CORRELATOS</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: Prátika Logistica Ltda - ME</p><p class="dou-paragraph" >ENDEREÇO: Rua Madalena Dileo, 79 GALPÃO 1</p><p class="dou-paragraph" >BAIRRO: Chácara São Luis CEP: 06504008 - SANTANA DE PARNAÍBA/SP</p><p class="dou-paragraph" >CNPJ: 17.438.997/0001-69</p><p class="dou-paragraph" >PROCESSO: 25351.852861/2016-10 AUTORIZ/MS: ULYM83559HMX (8.13336.4)</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: CORRELATOS</p><p class="dou-paragraph" >EMBALAR: CORRELATOS</p><p class="dou-paragraph" >EXPEDIR: CORRELATOS</p><p class="dou-paragraph" >REEMBALAR: CORRELATOS</p><p class="dou-paragraph" >TRANSPORTAR: CORRELATOS</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: Medtrend Comercio, Importação e Exportação de Produtos Hospitalares LTDA</p><p class="dou-paragraph" >ENDEREÇO: Alemeda Caulim 115 Sala 1009</p><p class="dou-paragraph" >BAIRRO: Cerâmica CEP: 09531195 - SÃO CAETANO DO SUL/SP</p><p class="dou-paragraph" >CNPJ: 31.691.278/0001-86</p><p class="dou-paragraph" >PROCESSO: 25351.844198/2018-14 AUTORIZ/MS: 2YL1H53WX302 (8.17673.3)</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: CORRELATOS</p><p class="dou-paragraph" >DISTRIBUIR: CORRELATOS</p><p class="dou-paragraph" >EXPEDIR: CORRELATOS</p><p class="dou-paragraph" >IMPORTAR: CORRELATOS</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: SISNAC - PRODUTOS PARA SAÚDE LTDA</p><p class="dou-paragraph" >ENDEREÇO: RUA JOSÉ RAMON URTIZA, Nº 206, SETOR A</p><p class="dou-paragraph" >BAIRRO: VILA ANDRADE CEP: 05717270 - SÃO PAULO/SP</p><p class="dou-paragraph" >CNPJ: 10.444.624/0001-51</p><p class="dou-paragraph" >PROCESSO: 25351.567196/2009-14 AUTORIZ/MS: PM79X14Y7947 (8.05697.7)</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: CORRELATOS</p><p class="dou-paragraph" >DISTRIBUIR: CORRELATOS</p><p class="dou-paragraph" >IMPORTAR: CORRELATOS</p><p class="dou-paragraph" >TRANSPORTAR: CORRELATOS</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: OZONE &amp; LIFE INDUSTRIA, COMERCIO E SISTEMAS LTDA</p><p class="dou-paragraph" >ENDEREÇO: R WILTON REIS COSTA, 110</p><p class="dou-paragraph" >BAIRRO: ELDORADO CEP: 12238574 - SÃO JOSÉ DOS CAMPOS/SP</p><p class="dou-paragraph" >CNPJ: 08.982.421/0001-77</p><p class="dou-paragraph" >PROCESSO: 25351.249196/2017-15 AUTORIZ/MS: PW2830261MM4 (8.15091.0)</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: CORRELATOS</p><p class="dou-paragraph" >DISTRIBUIR: CORRELATOS</p><p class="dou-paragraph" >EMBALAR: CORRELATOS</p><p class="dou-paragraph" >EXPEDIR: CORRELATOS</p><p class="dou-paragraph" >FABRICAR: CORRELATOS</p><p class="dou-paragraph" >REEMBALAR: CORRELATOS</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: EXCOMMERCE ASSESSORIA INTERNACIONAL LTDA EPP</p><p class="dou-paragraph" >ENDEREÇO: AVENIDA PEDRO II, 250</p><p class="dou-paragraph" >BAIRRO: SÃO CRISTÓVÃO CEP: 20941070 - RIO DE JANEIRO/RJ</p><p class="dou-paragraph" >CNPJ: 05.753.265/0001-84</p><p class="dou-paragraph" >PROCESSO: 25351.440558/2014-16 AUTORIZ/MS: PW3515988MH0 (8.10807.2)</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: CORRELATOS</p><p class="dou-paragraph" >EXPEDIR: CORRELATOS</p><p class="dou-paragraph" >TRANSPORTAR: CORRELATOS</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: CLAUDIA CRISTIANI OLIVEIRA FERREIRA - EPP</p><p class="dou-paragraph" >ENDEREÇO: AV TERESOPOLIS, 3426</p><p class="dou-paragraph" >BAIRRO: TERESOPOLIS CEP: 90870000 - PORTO ALEGRE/RS</p><p class="dou-paragraph" >CNPJ: 15.038.394/0001-44</p><p class="dou-paragraph" >PROCESSO: 25351.623087/2012-19 AUTORIZ/MS: KYXY1266013H (8.08956.1)</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: CORRELATOS</p><p class="dou-paragraph" >DISTRIBUIR: CORRELATOS</p><p class="dou-paragraph" >EXPEDIR: CORRELATOS</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: GLOBUS MEDICAL BRASIL LTDA</p><p class="dou-paragraph" >ENDEREÇO: RUA OTAVIO CARNEIRO Nº 143 SALA 901</p><p class="dou-paragraph" >BAIRRO: ICARAÍ CEP: 24230190 - NITERÓI/RJ</p><p class="dou-paragraph" >CNPJ: 07.131.437/0001-03</p><p class="dou-paragraph" >PROCESSO: 25351.269532/2005-23 AUTORIZ/MS: GL764LX67X5H (8.02630.5)</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: CORRELATO</p><p class="dou-paragraph" >EXPORTAR: CORRELATO</p><p class="dou-paragraph" >IMPORTAR: CORRELATO</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: Ideal Ortopedia Comercio de Materiais Médicos e Cirúrgicos Ltda</p><p class="dou-paragraph" >ENDEREÇO: AV. SANTOS DUMONT, 1343, SL 204 E 205</p><p class="dou-paragraph" >BAIRRO: ALDEOTA CEP: 60150161 - FORTALEZA/CE</p><p class="dou-paragraph" >CNPJ: 26.354.817/0002-32</p><p class="dou-paragraph" >PROCESSO: 25351.031373/2020-25 AUTORIZ/MS: 8M7118538236 (8.19505.6)</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: CORRELATOS</p><p class="dou-paragraph" >DISTRIBUIR: CORRELATOS</p><p class="dou-paragraph" >EXPEDIR: CORRELATOS</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: GALDERMA DISTRIBUIDORA DO BRASIL LTDA.</p><p class="dou-paragraph" >ENDEREÇO: AV DAS NACOES UNIDAS 14261 ANDAR 4 TORRE A ALA A ESCRITORIO 401 A</p><p class="dou-paragraph" >BAIRRO: VARZEA DE BAIXO CEP: 04730090 - SÃO PAULO/SP</p><p class="dou-paragraph" >CNPJ: 07.489.498/0001-47</p><p class="dou-paragraph" >PROCESSO: 25351.139427/2006-41 AUTORIZ/MS: UML6HY8L31W2 (8.03056.0)</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: CORRELATO</p><p class="dou-paragraph" >DISTRIBUIR: CORRELATO</p><p class="dou-paragraph" >EXPEDIR: CORRELATO</p><p class="dou-paragraph" >IMPORTAR: CORRELATO</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: INTEGRIT COMERCIO, DISTRIBUICAO, IMPORTACAO E EXPORTACAO DE PRODUTOS MEDICOS HOSPITALARES LTDA</p><p class="dou-paragraph" >ENDEREÇO: RUA BICUDO DE BRITO, 208</p><p class="dou-paragraph" >BAIRRO: VILA GUARANI CEP: 04316060 - SÃO PAULO/SP</p><p class="dou-paragraph" >CNPJ: 14.400.237/0001-74</p><p class="dou-paragraph" >PROCESSO: 25351.578269/2012-51 AUTORIZ/MS: P81Y201YHH5Y (8.09165.4)</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: CORRELATOS</p><p class="dou-paragraph" >DISTRIBUIR: CORRELATOS</p><p class="dou-paragraph" >EXPEDIR: CORRELATOS</p><p class="dou-paragraph" >IMPORTAR: CORRELATOS</p><p class="dou-paragraph" >TRANSPORTAR: CORRELATOS</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: Nordmarket Comércio de Produtos Hospitalares LTDA</p><p class="dou-paragraph" >ENDEREÇO: Avenida JOAO WALLIG 2640</p><p class="dou-paragraph" >BAIRRO: DISTRITO INDUSTRIAL CEP: 58411170 - CAMPINA GRANDE/PB</p><p class="dou-paragraph" >CNPJ: 19.125.796/0001-37</p><p class="dou-paragraph" >PROCESSO: 25351.751192/2013-51 AUTORIZ/MS: 56116421981Y (8.10126.0)</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: CORRELATOS</p><p class="dou-paragraph" >DISTRIBUIR: CORRELATOS</p><p class="dou-paragraph" >EXPEDIR: CORRELATOS</p><p class="dou-paragraph" >IMPORTAR: CORRELATOS</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: RF LEITE DISTRIBUIDORA DE MEDICAMENTOS E PRODUTOS PARA SAÚDE EIRELI</p><p class="dou-paragraph" >ENDEREÇO: Rua Ipê, 72, Fundos</p><p class="dou-paragraph" >BAIRRO: Centro CEP: 85935000 - ASSIS CHATEAUBRIAND/PR</p><p class="dou-paragraph" >CNPJ: 35.042.079/0001-06</p><p class="dou-paragraph" >PROCESSO: 25351.726338/2019-54 AUTORIZ/MS: HYM1WXHYX26L (8.19386.5)</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: CORRELATOS</p><p class="dou-paragraph" >DISTRIBUIR: CORRELATOS</p><p class="dou-paragraph" >EXPEDIR: CORRELATOS</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: VISAO IMPORTADORA E DISTRIBUIDORA DE MATERIAIS MEDICOS LTDA</p><p class="dou-paragraph" >ENDEREÇO: AVENIDA TENENTE MARQUES, 5416</p><p class="dou-paragraph" >BAIRRO: POLVILHO CEP: 07790845 - CAJAMAR/SP</p><p class="dou-paragraph" >CNPJ: 30.049.016/0001-50</p><p class="dou-paragraph" >PROCESSO: 25351.265705/2018-59 AUTORIZ/MS: 45W1LH4569HX (8.16667.7)</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: CORRELATOS</p><p class="dou-paragraph" >DISTRIBUIR: CORRELATOS</p><p class="dou-paragraph" >EXPEDIR: CORRELATOS</p><p class="dou-paragraph" >IMPORTAR: CORRELATOS</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: CRANIO FIX MATERIAL MEDICO HOSPITALAR E ODONTOLOGICO LTDA</p><p class="dou-paragraph" >ENDEREÇO: AV RONDON PACHECO, N° 1415, SALA 06</p><p class="dou-paragraph" >BAIRRO: TABAJARAS CEP: 38400242 - UBERLÂNDIA/MG</p><p class="dou-paragraph" >CNPJ: 16.885.192/0001-09</p><p class="dou-paragraph" >PROCESSO: 25351.186985/2016-68 AUTORIZ/MS: PW5MMY36Y620 (8.13870.8)</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: CORRELATOS</p><p class="dou-paragraph" >DISTRIBUIR: CORRELATOS</p><p class="dou-paragraph" >EXPEDIR: CORRELATOS</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: STAPSUL PRODUTOS MEDICOS LTDA</p><p class="dou-paragraph" >ENDEREÇO: AV PARANA 265 - CABRAL - CONJ 33 ANDAR 03 COND SELFIE</p><p class="dou-paragraph" >BAIRRO: CABRAL CEP: 80035130 - CURITIBA/PR</p><p class="dou-paragraph" >CNPJ: 35.714.560/0001-92</p><p class="dou-paragraph" >PROCESSO: 25351.212672/2020-69 AUTORIZ/MS: W7029X170L08 (8.19823.4)</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: CORRELATOS</p><p class="dou-paragraph" >DISTRIBUIR: CORRELATOS</p><p class="dou-paragraph" >EXPORTAR: CORRELATOS</p><p class="dou-paragraph" >IMPORTAR: CORRELATOS</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: Maxima Distribuidora de medicamentos ltda</p><p class="dou-paragraph" >ENDEREÇO: Av. D, S/N, Qd. 170, Lt. 09</p><p class="dou-paragraph" >BAIRRO: Cidade Jardim CEP: 68515000 - PARAUAPEBAS/PA</p><p class="dou-paragraph" >CNPJ: 17.189.295/0001-99</p><p class="dou-paragraph" >PROCESSO: 25351.096668/2013-75 AUTORIZ/MS: K2XM2Y1378X8 (8.09298.4)</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: CORRELATOS</p><p class="dou-paragraph" >DISTRIBUIR: CORRELATOS</p><p class="dou-paragraph" >EXPEDIR: CORRELATOS</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: KOMPAZO SAUDE PRODUTOS E SERVICOS HOSPITALARES LTDA - EPP - EPP</p><p class="dou-paragraph" >ENDEREÇO: AV LIMA E SILVA, 1611 - LOJA 12 COND BLUE TOWER CENTER</p><p class="dou-paragraph" >BAIRRO: LAGOA NOVA CEP: 59075710 - NATAL/RN</p><p class="dou-paragraph" >CNPJ: 05.992.055/0001-49</p><p class="dou-paragraph" >PROCESSO: 25351.460847/2007-75 AUTORIZ/MS: P375M42255L4 (8.04129.9)</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: CORRELATOS</p><p class="dou-paragraph" >DISTRIBUIR: CORRELATOS</p><p class="dou-paragraph" >EXPEDIR: CORRELATOS</p><p class="dou-paragraph" >IMPORTAR: CORRELATOS</p><p class="dou-paragraph" >TRANSPORTAR: CORRELATOS</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: BLUMENTHAL DISTRIBUIDORA - IMP., EXP., COM. E DISTRIBUICAO DE MATERIAIS MEDICO-HOSPITALARES E ORTOPEDICOS LTDA</p><p class="dou-paragraph" >ENDEREÇO: AV PROTÁSIO ALVES, 3540</p><p class="dou-paragraph" >BAIRRO: PETROPOLIS CEP: 90410007 - PORTO ALEGRE/RS</p><p class="dou-paragraph" >CNPJ: 07.450.060/0002-36</p><p class="dou-paragraph" >PROCESSO: 25351.393761/2018-82 AUTORIZ/MS: P6L6H2X9LHW0 (8.16900.1)</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: CORRELATOS</p><p class="dou-paragraph" >DISTRIBUIR: CORRELATOS</p><p class="dou-paragraph" >EXPEDIR: CORRELATOS</p><p class="dou-paragraph" >EXPORTAR: CORRELATOS</p><p class="dou-paragraph" >IMPORTAR: CORRELATOS</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: HL COMÉRCIO DE ARTIGOS MÉDICOS E ORTOPÉDICOS LTDA</p><p class="dou-paragraph" >ENDEREÇO: RUA YUCATA, 15</p><p class="dou-paragraph" >BAIRRO: ALVORADA CEP: 69042222 - MANAUS/AM</p><p class="dou-paragraph" >CNPJ: 21.878.578/0001-15</p><p class="dou-paragraph" >PROCESSO: 25351.685929/2018-83 AUTORIZ/MS: 6H31HY003M0W (8.17276.2)</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: CORRELATOS</p><p class="dou-paragraph" >DISTRIBUIR: CORRELATOS</p><p class="dou-paragraph" >EXPEDIR: CORRELATOS</p><p class="dou-paragraph" >IMPORTAR: CORRELATOS</p><p class="dou-paragraph" >TRANSPORTAR: CORRELATOS</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: SYNTESE COMÉRCIO DE MATERIAIS HOSPITALARES LTDA</p><p class="dou-paragraph" >ENDEREÇO: RUA MINAS GERAIS, 1932 - EDIF UNIQUE, ANDAR 9 SALA 904 e 905</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 85812035 - CASCAVEL/PR</p><p class="dou-paragraph" >CNPJ: 21.258.288/0001-79</p><p class="dou-paragraph" >PROCESSO: 25351.875067/2016-83 AUTORIZ/MS: 55314W493WL6 (8.13359.4)</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: CORRELATOS</p><p class="dou-paragraph" >DISTRIBUIR: CORRELATOS</p><p class="dou-paragraph" >EXPEDIR: CORRELATOS</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: ericka mayra de monti-me</p><p class="dou-paragraph" >ENDEREÇO: RUA DR. LUIZ MIGLIANO 1986, SALA 1518 e 2505</p><p class="dou-paragraph" >BAIRRO: JARDIM CABORÉ CEP: 05711001 - SÃO PAULO/SP</p><p class="dou-paragraph" >CNPJ: 12.456.013/0001-59</p><p class="dou-paragraph" >PROCESSO: 25351.157091/2014-93 AUTORIZ/MS: U45WX342MYYH (8.10363.8)</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: CORRELATOS</p><p class="dou-paragraph" >DISTRIBUIR: CORRELATOS</p><p class="dou-paragraph" >EXPEDIR: CORRELATOS</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: STOP STAR - COMÉRCIO DE ARTIGOS DE TOUCADOR LTDA.</p><p class="dou-paragraph" >ENDEREÇO: Avenida Paraná, 2848, loja 10 TR Cond Marsala ED</p><p class="dou-paragraph" >BAIRRO: Bacacheri CEP: 82510000 - CURITIBA/PR</p><p class="dou-paragraph" >CNPJ: 13.377.322/0001-04</p><p class="dou-paragraph" >PROCESSO: 25351.047977/2020-93 AUTORIZ/MS: PX2L686X8HH9 (8.19557.6)</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: CORRELATOS</p><p class="dou-paragraph" >DISTRIBUIR: CORRELATOS</p><p class="dou-paragraph" >EXPEDIR: CORRELATOS</p><p class="dou-paragraph" >IMPORTAR: CORRELATOS</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: A R DE ABREU CIA LTDA</p><p class="dou-paragraph" >ENDEREÇO: RUA FIRMINO GONÇALVES PEDREIRA,686</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 65631040 - TIMON/MA</p><p class="dou-paragraph" >CNPJ: 10.464.744/0001-10</p><p class="dou-paragraph" >PROCESSO: 25351.729437/2019-98 AUTORIZ/MS: P4899538H6X4 (8.19321.0)</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: CORRELATOS</p><p class="dou-paragraph" >DISTRIBUIR: CORRELATOS</p><p class="dou-paragraph" >EXPEDIR: CORRELATOS</p><p class="dou-paragraph" >TRANSPORTAR: CORRELATOS</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: UBUNTU MED IMPORTADORA E DISTRIBUIDORA DE PRODUTOS PARA SAUDE LTDA - ME</p><p class="dou-paragraph" >ENDEREÇO: RUA NELSON CESAR DE OLIVEIRA, 481 SALA 09</p><p class="dou-paragraph" >BAIRRO: JARDIM DAS INDÚSTRIAS CEP: 12240220 - SÃO JOSÉ DOS CAMPOS/SP</p><p class="dou-paragraph" >CNPJ: 27.672.060/0001-07</p><p class="dou-paragraph" >PROCESSO: 25351.387713/2017-99 AUTORIZ/MS: X291H47HW677 (8.15358.3)</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: CORRELATOS</p><p class="dou-paragraph" >DISTRIBUIR: CORRELATOS</p><p class="dou-paragraph" >EXPEDIR: CORRELATOS</p><p class="dou-paragraph" >IMPORTAR: CORRELATOS</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: R. A DIAS ROSSI &amp; CIA LTDA - ME</p><p class="dou-paragraph" >ENDEREÇO: AVENIDA GETÚLIO VARGAS, N° 960</p><p class="dou-paragraph" >BAIRRO: CRUZEIRO CEP: 14240000 - CAJURU/SP</p><p class="dou-paragraph" >CNPJ: 15.279.856/0001-15</p><p class="dou-paragraph" >PROCESSO: 25351.624135/2015-00 AUTORIZ/MS: 3.06618.0</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: SANEANTE DOMIS.</p><p class="dou-paragraph" >DISTRIBUIR: SANEANTE DOMIS.</p><p class="dou-paragraph" >EMBALAR: SANEANTE DOMIS.</p><p class="dou-paragraph" >EXPEDIR: SANEANTE DOMIS.</p><p class="dou-paragraph" >FABRICAR: SANEANTE DOMIS.</p><p class="dou-paragraph" >IMPORTAR: SANEANTE DOMIS.</p><p class="dou-paragraph" >REEMBALAR: SANEANTE DOMIS.</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: AMAZONAS INDÚSTRIA E COMÉRCIO DE PRODUTOS QUÍMICOS LTDA</p><p class="dou-paragraph" >ENDEREÇO: R CONCEICAO MARIA DA ROCHA 87</p><p class="dou-paragraph" >BAIRRO: PARQUE INDUSTRIAL CEP: 87065270 - MARINGÁ/PR</p><p class="dou-paragraph" >CNPJ: 10.334.800/0001-00</p><p class="dou-paragraph" >PROCESSO: 25351.169189/2011-05 AUTORIZ/MS: 3.04795.8</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: SANEANTE DOMIS.</p><p class="dou-paragraph" >DISTRIBUIR: SANEANTE DOMIS.</p><p class="dou-paragraph" >EMBALAR: SANEANTE DOMIS.</p><p class="dou-paragraph" >EXPEDIR: SANEANTE DOMIS.</p><p class="dou-paragraph" >FABRICAR: SANEANTE DOMIS.</p><p class="dou-paragraph" >FRACIONAR: SANEANTE DOMIS.</p><p class="dou-paragraph" >REEMBALAR: SANEANTE DOMIS.</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: Altamed distribuidora de medicamentos ltda - me</p><p class="dou-paragraph" >ENDEREÇO: ESTRADA DO CURUÇAMBÁ N° 50</p><p class="dou-paragraph" >BAIRRO: CURUÇAMBÁ CEP: 67146263 - ANANINDEUA/PA</p><p class="dou-paragraph" >CNPJ: 21.581.445/0001-82</p><p class="dou-paragraph" >PROCESSO: 25351.088725/2020-14 AUTORIZ/MS: 3.09242.9</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: SANEANTE DOMIS.</p><p class="dou-paragraph" >DISTRIBUIR: SANEANTE DOMIS.</p><p class="dou-paragraph" >EXPEDIR: SANEANTE DOMIS.</p><p class="dou-paragraph" >TRANSPORTAR: SANEANTE DOMIS.</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: A R DE ABREU CIA LTDA</p><p class="dou-paragraph" >ENDEREÇO: RUA FIRMINO GONÇALVES PEDREIRA,686</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 65631040 - TIMON/MA</p><p class="dou-paragraph" >CNPJ: 10.464.744/0001-10</p><p class="dou-paragraph" >PROCESSO: 25351.729417/2019-17 AUTORIZ/MS: 3.09140.6</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: SANEANTE DOMIS.</p><p class="dou-paragraph" >DISTRIBUIR: SANEANTE DOMIS.</p><p class="dou-paragraph" >EXPEDIR: SANEANTE DOMIS.</p><p class="dou-paragraph" >TRANSPORTAR: SANEANTE DOMIS.</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: Maxima Distribuidora de medicamentos ltda</p><p class="dou-paragraph" >ENDEREÇO: Av. D, S/N, Qd. 170, Lt. 09</p><p class="dou-paragraph" >BAIRRO: Cidade Jardim CEP: 68515000 - PARAUAPEBAS/PA</p><p class="dou-paragraph" >CNPJ: 17.189.295/0001-99</p><p class="dou-paragraph" >PROCESSO: 25351.096729/2013-67 AUTORIZ/MS: 3.05411.7</p><p class="dou-paragraph" >ATIVIDADE/CLASSE</p><p class="dou-paragraph" >ARMAZENAR: SANEANTE DOMIS.</p><p class="dou-paragraph" >DISTRIBUIR: SANEANTE DOMIS.</p><p class="dou-paragraph" >EXPEDIR: SANEANTE DOMIS.</p><p class="dou-paragraph" >_ _ _ _ _ _ _ _ _ _ _ _</p><p class="dou-paragraph" >Total de Empresas: 46</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 972, DE 2 DE ABRIL DE 2020
 
+O Coordenador de Autorização de Funcionamento de Empresas, Substituto, no uso das atribuições que lhe confere o art. 169, aliado ao art. 54, I, §1° do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC n° 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º.** Alterar a Autorização de Funcionamento das Empresas constantes no anexo desta Resolução.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+DANIEL MARCOS PEREIRA DOURADO
+
+## ANEXO
+
+EMPRESA: AZUL FARMA DISTRIBUIDORA DE MEDICAMENTOS LTDA
+
+ENDEREÇO: ROD BR 324, S/N, KM 529 GALPAO2 FAZENDA MAMAO
+
+BAIRRO: HUMILDES CEP: 44135000 - FEIRA DE SANTANA/BA
+
+CNPJ: 26.476.117/0001-30
+
+PROCESSO: 25351.116082/2017-08 AUTORIZ/MS: 2.09217.5
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: COSMÉTICOS
+
+DISTRIBUIR: COSMÉTICOS
+
+EXPEDIR: COSMÉTICOS
+
+----------------------------------------------------
+
+EMPRESA: ENSOFILL PRODUTOS ESTETICOS LTDA
+
+ENDEREÇO: Rua Tijuco Preto, 393 CJ 36
+
+BAIRRO: Tatuapé CEP: 03316000 - SÃO PAULO/SP
+
+CNPJ: 31.119.752/0001-08
+
+PROCESSO: 25351.240297/2019-11 AUTORIZ/MS: 4.01157.3
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE
+
+DISTRIBUIR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE
+
+EXPEDIR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE
+
+IMPORTAR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE
+
+----------------------------------------------------
+
+EMPRESA: A R DE ABREU CIA LTDA
+
+ENDEREÇO: RUA FIRMINO GONÇALVES PEDREIRA,686
+
+BAIRRO: CENTRO CEP: 65631040 - TIMON/MA
+
+CNPJ: 10.464.744/0001-10
+
+PROCESSO: 25351.005818/2020-11 AUTORIZ/MS: 4.01703.9
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: COSMÉTICOS
+
+DISTRIBUIR: COSMÉTICOS
+
+EXPEDIR: COSMÉTICOS
+
+TRANSPORTAR: COSMÉTICOS
+
+----------------------------------------------------
+
+EMPRESA: Maxima Distribuidora de medicamentos ltda
+
+ENDEREÇO: Av. D, S/N, Qd. 170, Lt. 09
+
+BAIRRO: Cidade Jardim CEP: 68515000 - PARAUAPEBAS/PA
+
+CNPJ: 17.189.295/0001-99
+
+PROCESSO: 25351.097077/2013-33 AUTORIZ/MS: 2.06778.4
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE
+
+DISTRIBUIR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE
+
+EXPEDIR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE
+
+----------------------------------------------------
+
+EMPRESA: NORTE PÁPEIS E EMBALAGENS LTDA
+
+ENDEREÇO: AVENIDA NOSSA SENHORA DE FATIMA, 321
+
+BAIRRO: NOSSA SENHORA DE FÁTIMA CEP: 39550000 - TAIOBEIRAS/MG
+
+CNPJ: 13.237.533/0001-33
+
+PROCESSO: 25351.295785/2019-58 AUTORIZ/MS: 4.00963.1
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE
+
+DISTRIBUIR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE
+
+EMBALAR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE
+
+EXPEDIR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE
+
+FABRICAR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE
+
+FRACIONAR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE
+
+REEMBALAR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE
+
+TRANSPORTAR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE
+
+----------------------------------------------------
+
+EMPRESA: Altamed distribuidora de medicamentos ltda - me
+
+ENDEREÇO: ESTRADA DO CURUÇAMBÁ N° 50
+
+BAIRRO: CURUÇAMBÁ CEP: 67146263 - ANANINDEUA/PA
+
+CNPJ: 21.581.445/0001-82
+
+PROCESSO: 25351.088726/2020-69 AUTORIZ/MS: 4.01801.7
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE
+
+DISTRIBUIR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE
+
+EXPEDIR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE
+
+TRANSPORTAR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE
+
+----------------------------------------------------
+
+EMPRESA: GALDERMA DISTRIBUIDORA DO BRASIL LTDA.
+
+ENDEREÇO: AV DAS NACOES UNIDAS 14261 ANDAR 4 TORRE A ALA A ESCRITORIO 401 A
+
+BAIRRO: VARZEA DE BAIXO CEP: 04730090 - SÃO PAULO/SP
+
+CNPJ: 07.489.498/0001-47
+
+PROCESSO: 25351.656887/2018-73 AUTORIZ/MS: 4.00268.1
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE
+
+DISTRIBUIR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE
+
+EXPEDIR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE
+
+----------------------------------------------------
+
+EMPRESA: EUNOYA COMERCIO E SERVICOS DE ESTETICA EIRELI
+
+ENDEREÇO: RUA TUIM 954
+
+BAIRRO: VILA UBERABINHA CEP: 04514103 - SÃO PAULO/SP
+
+CNPJ: 26.237.583/0001-62
+
+PROCESSO: 25351.093238/2020-73 AUTORIZ/MS: 4.01797.4
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE
+
+EXPEDIR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE
+
+IMPORTAR: COSMÉTICOS/PERFUMES/PRODUTOS DE HIGIENE
+
+----------------------------------------------------
+
+EMPRESA: EXCOMMERCE ASSESSORIA INTERNACIONAL LTDA EPP
+
+ENDEREÇO: AVENIDA PEDRO II, 250
+
+BAIRRO: SÃO CRISTÓVÃO CEP: 20941070 - RIO DE JANEIRO/RJ
+
+CNPJ: 05.753.265/0001-84
+
+PROCESSO: 25351.654288/2014-96 AUTORIZ/MS: 2.07728.8
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: COSMÉTICOS
+
+EXPEDIR: COSMÉTICOS
+
+TRANSPORTAR: COSMÉTICOS
+
+----------------------------------------------------
+
+EMPRESA: Maxima Distribuidora de medicamentos ltda
+
+ENDEREÇO: Av. D, S/N, Qd. 170, Lt. 09
+
+BAIRRO: Cidade Jardim CEP: 68515000 - PARAUAPEBAS/PA
+
+CNPJ: 17.189.295/0001-99
+
+PROCESSO: 25351.096708/2013-01 AUTORIZ/MS: 1.09532.4
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: MEDICAMENTO
+
+DISTRIBUIR: MEDICAMENTO
+
+EXPEDIR: MEDICAMENTO
+
+----------------------------------------------------
+
+EMPRESA: AZUL FARMA DISTRIBUIDORA DE MEDICAMENTOS LTDA
+
+ENDEREÇO: ROD BR 324, S/N, KM 529 GALPAO2 FAZENDA MAMAO
+
+BAIRRO: HUMILDES CEP: 44135000 - FEIRA DE SANTANA/BA
+
+CNPJ: 26.476.117/0001-30
+
+PROCESSO: 25351.116024/2017-04 AUTORIZ/MS: 1.16366.0
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: MEDICAMENTO
+
+DISTRIBUIR: MEDICAMENTO
+
+EXPEDIR: MEDICAMENTO
+
+----------------------------------------------------
+
+EMPRESA: RF LEITE DISTRIBUIDORA DE MEDICAMENTOS E PRODUTOS PARA SAÚDE EIRELI
+
+ENDEREÇO: Rua Ipê, 72, Fundos
+
+BAIRRO: Centro CEP: 85935000 - ASSIS CHATEAUBRIAND/PR
+
+CNPJ: 35.042.079/0001-06
+
+PROCESSO: 25351.726340/2019-23 AUTORIZ/MS: 1.19810.1
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: MEDICAMENTO
+
+DISTRIBUIR: MEDICAMENTO
+
+EXPEDIR: MEDICAMENTO
+
+----------------------------------------------------
+
+EMPRESA: BCL LOGISTICA E TRANSPORTES LTDA
+
+ENDEREÇO: RUA CATIPARA, 292
+
+BAIRRO: BROOKLIN NOVO CEP: 04561060 - SÃO PAULO/SP
+
+CNPJ: 05.872.459/0001-07
+
+PROCESSO: 25351.153088/2015-24 AUTORIZ/MS: 1.13778.4
+
+ATIVIDADE/CLASSE
+
+TRANSPORTAR: MEDICAMENTO
+
+----------------------------------------------------
+
+EMPRESA: Nordmarket Comércio de Produtos Hospitalares LTDA
+
+ENDEREÇO: Avenida JOAO WALLIG 2640
+
+BAIRRO: DISTRITO INDUSTRIAL CEP: 58411170 - CAMPINA GRANDE/PB
+
+CNPJ: 19.125.796/0001-37
+
+PROCESSO: 25351.314240/2017-82 AUTORIZ/MS: 1.16644.0
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: MEDICAMENTO
+
+DISTRIBUIR: MEDICAMENTO
+
+EXPEDIR: MEDICAMENTO
+
+IMPORTAR: MEDICAMENTO
+
+----------------------------------------------------
+
+EMPRESA: GALDERMA DISTRIBUIDORA DO BRASIL LTDA.
+
+ENDEREÇO: AV DAS NACOES UNIDAS 14261 ANDAR 4 TORRE A ALA A ESCRITORIO 401 A
+
+BAIRRO: VARZEA DE BAIXO CEP: 04730090 - SÃO PAULO/SP
+
+CNPJ: 07.489.498/0001-47
+
+PROCESSO: 25351.656869/2018-91 AUTORIZ/MS: 1.18041.9
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: MEDICAMENTO
+
+DISTRIBUIR: MEDICAMENTO
+
+EXPEDIR: MEDICAMENTO
+
+----------------------------------------------------
+
+EMPRESA: MEDX IMPORTACAO COMERCIO REPRESENTACAO DE PRODUTOS MEDICOS LTDA
+
+ENDEREÇO: avenida eduardo elias zahran 1726
+
+BAIRRO: CEP: - CAMPO GRANDE/MS
+
+CNPJ: 31.908.465/0001-79
+
+PROCESSO: 25351.046029/2019-05 AUTORIZ/MS: 50Y18W443MHW (8.17767.9)
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: CORRELATOS
+
+DISTRIBUIR: CORRELATOS
+
+EXPEDIR: CORRELATOS
+
+IMPORTAR: CORRELATOS
+
+TRANSPORTAR: CORRELATOS
+
+----------------------------------------------------
+
+EMPRESA: AZUL FARMA DISTRIBUIDORA DE MEDICAMENTOS LTDA
+
+ENDEREÇO: ROD BR 324, S/N, KM 529 GALPAO2 FAZENDA MAMAO
+
+BAIRRO: HUMILDES CEP: 44135000 - FEIRA DE SANTANA/BA
+
+CNPJ: 26.476.117/0001-30
+
+PROCESSO: 25351.276384/2019-07 AUTORIZ/MS: 4181L8372LM7 (8.18129.1)
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: CORRELATOS
+
+DISTRIBUIR: CORRELATOS
+
+EXPEDIR: CORRELATOS
+
+----------------------------------------------------
+
+EMPRESA: Prátika Logistica Ltda - ME
+
+ENDEREÇO: Rua Madalena Dileo, 79 GALPÃO 1
+
+BAIRRO: Chácara São Luis CEP: 06504008 - SANTANA DE PARNAÍBA/SP
+
+CNPJ: 17.438.997/0001-69
+
+PROCESSO: 25351.852861/2016-10 AUTORIZ/MS: ULYM83559HMX (8.13336.4)
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: CORRELATOS
+
+EMBALAR: CORRELATOS
+
+EXPEDIR: CORRELATOS
+
+REEMBALAR: CORRELATOS
+
+TRANSPORTAR: CORRELATOS
+
+----------------------------------------------------
+
+EMPRESA: Medtrend Comercio, Importação e Exportação de Produtos Hospitalares LTDA
+
+ENDEREÇO: Alemeda Caulim 115 Sala 1009
+
+BAIRRO: Cerâmica CEP: 09531195 - SÃO CAETANO DO SUL/SP
+
+CNPJ: 31.691.278/0001-86
+
+PROCESSO: 25351.844198/2018-14 AUTORIZ/MS: 2YL1H53WX302 (8.17673.3)
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: CORRELATOS
+
+DISTRIBUIR: CORRELATOS
+
+EXPEDIR: CORRELATOS
+
+IMPORTAR: CORRELATOS
+
+----------------------------------------------------
+
+EMPRESA: SISNAC - PRODUTOS PARA SAÚDE LTDA
+
+ENDEREÇO: RUA JOSÉ RAMON URTIZA, Nº 206, SETOR A
+
+BAIRRO: VILA ANDRADE CEP: 05717270 - SÃO PAULO/SP
+
+CNPJ: 10.444.624/0001-51
+
+PROCESSO: 25351.567196/2009-14 AUTORIZ/MS: PM79X14Y7947 (8.05697.7)
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: CORRELATOS
+
+DISTRIBUIR: CORRELATOS
+
+IMPORTAR: CORRELATOS
+
+TRANSPORTAR: CORRELATOS
+
+----------------------------------------------------
+
+EMPRESA: OZONE & LIFE INDUSTRIA, COMERCIO E SISTEMAS LTDA
+
+ENDEREÇO: R WILTON REIS COSTA, 110
+
+BAIRRO: ELDORADO CEP: 12238574 - SÃO JOSÉ DOS CAMPOS/SP
+
+CNPJ: 08.982.421/0001-77
+
+PROCESSO: 25351.249196/2017-15 AUTORIZ/MS: PW2830261MM4 (8.15091.0)
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: CORRELATOS
+
+DISTRIBUIR: CORRELATOS
+
+EMBALAR: CORRELATOS
+
+EXPEDIR: CORRELATOS
+
+FABRICAR: CORRELATOS
+
+REEMBALAR: CORRELATOS
+
+----------------------------------------------------
+
+EMPRESA: EXCOMMERCE ASSESSORIA INTERNACIONAL LTDA EPP
+
+ENDEREÇO: AVENIDA PEDRO II, 250
+
+BAIRRO: SÃO CRISTÓVÃO CEP: 20941070 - RIO DE JANEIRO/RJ
+
+CNPJ: 05.753.265/0001-84
+
+PROCESSO: 25351.440558/2014-16 AUTORIZ/MS: PW3515988MH0 (8.10807.2)
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: CORRELATOS
+
+EXPEDIR: CORRELATOS
+
+TRANSPORTAR: CORRELATOS
+
+----------------------------------------------------
+
+EMPRESA: CLAUDIA CRISTIANI OLIVEIRA FERREIRA - EPP
+
+ENDEREÇO: AV TERESOPOLIS, 3426
+
+BAIRRO: TERESOPOLIS CEP: 90870000 - PORTO ALEGRE/RS
+
+CNPJ: 15.038.394/0001-44
+
+PROCESSO: 25351.623087/2012-19 AUTORIZ/MS: KYXY1266013H (8.08956.1)
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: CORRELATOS
+
+DISTRIBUIR: CORRELATOS
+
+EXPEDIR: CORRELATOS
+
+----------------------------------------------------
+
+EMPRESA: GLOBUS MEDICAL BRASIL LTDA
+
+ENDEREÇO: RUA OTAVIO CARNEIRO Nº 143 SALA 901
+
+BAIRRO: ICARAÍ CEP: 24230190 - NITERÓI/RJ
+
+CNPJ: 07.131.437/0001-03
+
+PROCESSO: 25351.269532/2005-23 AUTORIZ/MS: GL764LX67X5H (8.02630.5)
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: CORRELATO
+
+EXPORTAR: CORRELATO
+
+IMPORTAR: CORRELATO
+
+----------------------------------------------------
+
+EMPRESA: Ideal Ortopedia Comercio de Materiais Médicos e Cirúrgicos Ltda
+
+ENDEREÇO: AV. SANTOS DUMONT, 1343, SL 204 E 205
+
+BAIRRO: ALDEOTA CEP: 60150161 - FORTALEZA/CE
+
+CNPJ: 26.354.817/0002-32
+
+PROCESSO: 25351.031373/2020-25 AUTORIZ/MS: 8M7118538236 (8.19505.6)
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: CORRELATOS
+
+DISTRIBUIR: CORRELATOS
+
+EXPEDIR: CORRELATOS
+
+----------------------------------------------------
+
+EMPRESA: GALDERMA DISTRIBUIDORA DO BRASIL LTDA.
+
+ENDEREÇO: AV DAS NACOES UNIDAS 14261 ANDAR 4 TORRE A ALA A ESCRITORIO 401 A
+
+BAIRRO: VARZEA DE BAIXO CEP: 04730090 - SÃO PAULO/SP
+
+CNPJ: 07.489.498/0001-47
+
+PROCESSO: 25351.139427/2006-41 AUTORIZ/MS: UML6HY8L31W2 (8.03056.0)
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: CORRELATO
+
+DISTRIBUIR: CORRELATO
+
+EXPEDIR: CORRELATO
+
+IMPORTAR: CORRELATO
+
+----------------------------------------------------
+
+EMPRESA: INTEGRIT COMERCIO, DISTRIBUICAO, IMPORTACAO E EXPORTACAO DE PRODUTOS MEDICOS HOSPITALARES LTDA
+
+ENDEREÇO: RUA BICUDO DE BRITO, 208
+
+BAIRRO: VILA GUARANI CEP: 04316060 - SÃO PAULO/SP
+
+CNPJ: 14.400.237/0001-74
+
+PROCESSO: 25351.578269/2012-51 AUTORIZ/MS: P81Y201YHH5Y (8.09165.4)
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: CORRELATOS
+
+DISTRIBUIR: CORRELATOS
+
+EXPEDIR: CORRELATOS
+
+IMPORTAR: CORRELATOS
+
+TRANSPORTAR: CORRELATOS
+
+----------------------------------------------------
+
+EMPRESA: Nordmarket Comércio de Produtos Hospitalares LTDA
+
+ENDEREÇO: Avenida JOAO WALLIG 2640
+
+BAIRRO: DISTRITO INDUSTRIAL CEP: 58411170 - CAMPINA GRANDE/PB
+
+CNPJ: 19.125.796/0001-37
+
+PROCESSO: 25351.751192/2013-51 AUTORIZ/MS: 56116421981Y (8.10126.0)
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: CORRELATOS
+
+DISTRIBUIR: CORRELATOS
+
+EXPEDIR: CORRELATOS
+
+IMPORTAR: CORRELATOS
+
+----------------------------------------------------
+
+EMPRESA: RF LEITE DISTRIBUIDORA DE MEDICAMENTOS E PRODUTOS PARA SAÚDE EIRELI
+
+ENDEREÇO: Rua Ipê, 72, Fundos
+
+BAIRRO: Centro CEP: 85935000 - ASSIS CHATEAUBRIAND/PR
+
+CNPJ: 35.042.079/0001-06
+
+PROCESSO: 25351.726338/2019-54 AUTORIZ/MS: HYM1WXHYX26L (8.19386.5)
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: CORRELATOS
+
+DISTRIBUIR: CORRELATOS
+
+EXPEDIR: CORRELATOS
+
+----------------------------------------------------
+
+EMPRESA: VISAO IMPORTADORA E DISTRIBUIDORA DE MATERIAIS MEDICOS LTDA
+
+ENDEREÇO: AVENIDA TENENTE MARQUES, 5416
+
+BAIRRO: POLVILHO CEP: 07790845 - CAJAMAR/SP
+
+CNPJ: 30.049.016/0001-50
+
+PROCESSO: 25351.265705/2018-59 AUTORIZ/MS: 45W1LH4569HX (8.16667.7)
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: CORRELATOS
+
+DISTRIBUIR: CORRELATOS
+
+EXPEDIR: CORRELATOS
+
+IMPORTAR: CORRELATOS
+
+----------------------------------------------------
+
+EMPRESA: CRANIO FIX MATERIAL MEDICO HOSPITALAR E ODONTOLOGICO LTDA
+
+ENDEREÇO: AV RONDON PACHECO, N° 1415, SALA 06
+
+BAIRRO: TABAJARAS CEP: 38400242 - UBERLÂNDIA/MG
+
+CNPJ: 16.885.192/0001-09
+
+PROCESSO: 25351.186985/2016-68 AUTORIZ/MS: PW5MMY36Y620 (8.13870.8)
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: CORRELATOS
+
+DISTRIBUIR: CORRELATOS
+
+EXPEDIR: CORRELATOS
+
+----------------------------------------------------
+
+EMPRESA: STAPSUL PRODUTOS MEDICOS LTDA
+
+ENDEREÇO: AV PARANA 265 - CABRAL - CONJ 33 ANDAR 03 COND SELFIE
+
+BAIRRO: CABRAL CEP: 80035130 - CURITIBA/PR
+
+CNPJ: 35.714.560/0001-92
+
+PROCESSO: 25351.212672/2020-69 AUTORIZ/MS: W7029X170L08 (8.19823.4)
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: CORRELATOS
+
+DISTRIBUIR: CORRELATOS
+
+EXPORTAR: CORRELATOS
+
+IMPORTAR: CORRELATOS
+
+----------------------------------------------------
+
+EMPRESA: Maxima Distribuidora de medicamentos ltda
+
+ENDEREÇO: Av. D, S/N, Qd. 170, Lt. 09
+
+BAIRRO: Cidade Jardim CEP: 68515000 - PARAUAPEBAS/PA
+
+CNPJ: 17.189.295/0001-99
+
+PROCESSO: 25351.096668/2013-75 AUTORIZ/MS: K2XM2Y1378X8 (8.09298.4)
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: CORRELATOS
+
+DISTRIBUIR: CORRELATOS
+
+EXPEDIR: CORRELATOS
+
+----------------------------------------------------
+
+EMPRESA: KOMPAZO SAUDE PRODUTOS E SERVICOS HOSPITALARES LTDA - EPP - EPP
+
+ENDEREÇO: AV LIMA E SILVA, 1611 - LOJA 12 COND BLUE TOWER CENTER
+
+BAIRRO: LAGOA NOVA CEP: 59075710 - NATAL/RN
+
+CNPJ: 05.992.055/0001-49
+
+PROCESSO: 25351.460847/2007-75 AUTORIZ/MS: P375M42255L4 (8.04129.9)
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: CORRELATOS
+
+DISTRIBUIR: CORRELATOS
+
+EXPEDIR: CORRELATOS
+
+IMPORTAR: CORRELATOS
+
+TRANSPORTAR: CORRELATOS
+
+----------------------------------------------------
+
+EMPRESA: BLUMENTHAL DISTRIBUIDORA - IMP., EXP., COM. E DISTRIBUICAO DE MATERIAIS MEDICO-HOSPITALARES E ORTOPEDICOS LTDA
+
+ENDEREÇO: AV PROTÁSIO ALVES, 3540
+
+BAIRRO: PETROPOLIS CEP: 90410007 - PORTO ALEGRE/RS
+
+CNPJ: 07.450.060/0002-36
+
+PROCESSO: 25351.393761/2018-82 AUTORIZ/MS: P6L6H2X9LHW0 (8.16900.1)
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: CORRELATOS
+
+DISTRIBUIR: CORRELATOS
+
+EXPEDIR: CORRELATOS
+
+EXPORTAR: CORRELATOS
+
+IMPORTAR: CORRELATOS
+
+----------------------------------------------------
+
+EMPRESA: HL COMÉRCIO DE ARTIGOS MÉDICOS E ORTOPÉDICOS LTDA
+
+ENDEREÇO: RUA YUCATA, 15
+
+BAIRRO: ALVORADA CEP: 69042222 - MANAUS/AM
+
+CNPJ: 21.878.578/0001-15
+
+PROCESSO: 25351.685929/2018-83 AUTORIZ/MS: 6H31HY003M0W (8.17276.2)
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: CORRELATOS
+
+DISTRIBUIR: CORRELATOS
+
+EXPEDIR: CORRELATOS
+
+IMPORTAR: CORRELATOS
+
+TRANSPORTAR: CORRELATOS
+
+----------------------------------------------------
+
+EMPRESA: SYNTESE COMÉRCIO DE MATERIAIS HOSPITALARES LTDA
+
+ENDEREÇO: RUA MINAS GERAIS, 1932 - EDIF UNIQUE, ANDAR 9 SALA 904 e 905
+
+BAIRRO: CENTRO CEP: 85812035 - CASCAVEL/PR
+
+CNPJ: 21.258.288/0001-79
+
+PROCESSO: 25351.875067/2016-83 AUTORIZ/MS: 55314W493WL6 (8.13359.4)
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: CORRELATOS
+
+DISTRIBUIR: CORRELATOS
+
+EXPEDIR: CORRELATOS
+
+----------------------------------------------------
+
+EMPRESA: ericka mayra de monti-me
+
+ENDEREÇO: RUA DR. LUIZ MIGLIANO 1986, SALA 1518 e 2505
+
+BAIRRO: JARDIM CABORÉ CEP: 05711001 - SÃO PAULO/SP
+
+CNPJ: 12.456.013/0001-59
+
+PROCESSO: 25351.157091/2014-93 AUTORIZ/MS: U45WX342MYYH (8.10363.8)
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: CORRELATOS
+
+DISTRIBUIR: CORRELATOS
+
+EXPEDIR: CORRELATOS
+
+----------------------------------------------------
+
+EMPRESA: STOP STAR - COMÉRCIO DE ARTIGOS DE TOUCADOR LTDA.
+
+ENDEREÇO: Avenida Paraná, 2848, loja 10 TR Cond Marsala ED
+
+BAIRRO: Bacacheri CEP: 82510000 - CURITIBA/PR
+
+CNPJ: 13.377.322/0001-04
+
+PROCESSO: 25351.047977/2020-93 AUTORIZ/MS: PX2L686X8HH9 (8.19557.6)
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: CORRELATOS
+
+DISTRIBUIR: CORRELATOS
+
+EXPEDIR: CORRELATOS
+
+IMPORTAR: CORRELATOS
+
+----------------------------------------------------
+
+EMPRESA: A R DE ABREU CIA LTDA
+
+ENDEREÇO: RUA FIRMINO GONÇALVES PEDREIRA,686
+
+BAIRRO: CENTRO CEP: 65631040 - TIMON/MA
+
+CNPJ: 10.464.744/0001-10
+
+PROCESSO: 25351.729437/2019-98 AUTORIZ/MS: P4899538H6X4 (8.19321.0)
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: CORRELATOS
+
+DISTRIBUIR: CORRELATOS
+
+EXPEDIR: CORRELATOS
+
+TRANSPORTAR: CORRELATOS
+
+----------------------------------------------------
+
+EMPRESA: UBUNTU MED IMPORTADORA E DISTRIBUIDORA DE PRODUTOS PARA SAUDE LTDA - ME
+
+ENDEREÇO: RUA NELSON CESAR DE OLIVEIRA, 481 SALA 09
+
+BAIRRO: JARDIM DAS INDÚSTRIAS CEP: 12240220 - SÃO JOSÉ DOS CAMPOS/SP
+
+CNPJ: 27.672.060/0001-07
+
+PROCESSO: 25351.387713/2017-99 AUTORIZ/MS: X291H47HW677 (8.15358.3)
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: CORRELATOS
+
+DISTRIBUIR: CORRELATOS
+
+EXPEDIR: CORRELATOS
+
+IMPORTAR: CORRELATOS
+
+----------------------------------------------------
+
+EMPRESA: R. A DIAS ROSSI & CIA LTDA - ME
+
+ENDEREÇO: AVENIDA GETÚLIO VARGAS, N° 960
+
+BAIRRO: CRUZEIRO CEP: 14240000 - CAJURU/SP
+
+CNPJ: 15.279.856/0001-15
+
+PROCESSO: 25351.624135/2015-00 AUTORIZ/MS: 3.06618.0
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: SANEANTE DOMIS.
+
+DISTRIBUIR: SANEANTE DOMIS.
+
+EMBALAR: SANEANTE DOMIS.
+
+EXPEDIR: SANEANTE DOMIS.
+
+FABRICAR: SANEANTE DOMIS.
+
+IMPORTAR: SANEANTE DOMIS.
+
+REEMBALAR: SANEANTE DOMIS.
+
+----------------------------------------------------
+
+EMPRESA: AMAZONAS INDÚSTRIA E COMÉRCIO DE PRODUTOS QUÍMICOS LTDA
+
+ENDEREÇO: R CONCEICAO MARIA DA ROCHA 87
+
+BAIRRO: PARQUE INDUSTRIAL CEP: 87065270 - MARINGÁ/PR
+
+CNPJ: 10.334.800/0001-00
+
+PROCESSO: 25351.169189/2011-05 AUTORIZ/MS: 3.04795.8
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: SANEANTE DOMIS.
+
+DISTRIBUIR: SANEANTE DOMIS.
+
+EMBALAR: SANEANTE DOMIS.
+
+EXPEDIR: SANEANTE DOMIS.
+
+FABRICAR: SANEANTE DOMIS.
+
+FRACIONAR: SANEANTE DOMIS.
+
+REEMBALAR: SANEANTE DOMIS.
+
+----------------------------------------------------
+
+EMPRESA: Altamed distribuidora de medicamentos ltda - me
+
+ENDEREÇO: ESTRADA DO CURUÇAMBÁ N° 50
+
+BAIRRO: CURUÇAMBÁ CEP: 67146263 - ANANINDEUA/PA
+
+CNPJ: 21.581.445/0001-82
+
+PROCESSO: 25351.088725/2020-14 AUTORIZ/MS: 3.09242.9
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: SANEANTE DOMIS.
+
+DISTRIBUIR: SANEANTE DOMIS.
+
+EXPEDIR: SANEANTE DOMIS.
+
+TRANSPORTAR: SANEANTE DOMIS.
+
+----------------------------------------------------
+
+EMPRESA: A R DE ABREU CIA LTDA
+
+ENDEREÇO: RUA FIRMINO GONÇALVES PEDREIRA,686
+
+BAIRRO: CENTRO CEP: 65631040 - TIMON/MA
+
+CNPJ: 10.464.744/0001-10
+
+PROCESSO: 25351.729417/2019-17 AUTORIZ/MS: 3.09140.6
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: SANEANTE DOMIS.
+
+DISTRIBUIR: SANEANTE DOMIS.
+
+EXPEDIR: SANEANTE DOMIS.
+
+TRANSPORTAR: SANEANTE DOMIS.
+
+----------------------------------------------------
+
+EMPRESA: Maxima Distribuidora de medicamentos ltda
+
+ENDEREÇO: Av. D, S/N, Qd. 170, Lt. 09
+
+BAIRRO: Cidade Jardim CEP: 68515000 - PARAUAPEBAS/PA
+
+CNPJ: 17.189.295/0001-99
+
+PROCESSO: 25351.096729/2013-67 AUTORIZ/MS: 3.05411.7
+
+ATIVIDADE/CLASSE
+
+ARMAZENAR: SANEANTE DOMIS.
+
+DISTRIBUIR: SANEANTE DOMIS.
+
+EXPEDIR: SANEANTE DOMIS.
+
+\_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_
+
+Total de Empresas: 46

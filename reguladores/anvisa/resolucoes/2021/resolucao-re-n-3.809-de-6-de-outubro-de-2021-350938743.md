@@ -12,39 +12,51 @@ edicao: "191"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-3.809-de-6-de-outubro-de-2021-350938743"
 sha256_html_fonte: 397366d179347a9b5db8080eb0e04e1ac8838878f10d703af32b7b1573f08973
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO RE Nº 3.809, DE 6 DE Outubro DE 2021
 
-<div class="texto-dou"><html>
- <head></head>
- <body>
-  <p class="identifica">RESOLUÇÃO RE Nº 3.809, DE 6 DE Outubro DE 2021</p>
-  <p class="dou-paragraph" >O Coordenador de Autorização de Funcionamento de Empresas, no uso das atribuições que lhe confere o art. 173-B, aliado ao art. 54, I, §1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:</p>
-  <p class="dou-paragraph" >Art. 1º&nbsp;Indeferir o Pedido de Alteração de Autorização Especial para Empresas de Medicamentos e de Insumos Farmacêuticos, constantes no anexo desta Resolução.</p>
-  <p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p>
-  <p class="assina">DANIEL MARCOS PEREIRA DOURADO</p>
-  <p class="anexo">ANEXO</p>
-  <p class="dou-paragraph" >ARC TRANSPORTE &amp;LOGISTICA DO TRANSPORTE - EIRELI / 21.160.941/0003-24</p>
-  <p class="dou-paragraph" >25351.552532/2021-10 / 1258529</p>
-  <p class="dou-paragraph" >7254 - AE - ALTERAÇÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - TRANSPORTADORA DO PRODUTO SUJEITO A CONTROLE ESPECIAL - AMPLIAÇÃO DE ATIVIDADES / 3430707218</p>
-  <p class="dou-paragraph" >MOTIVO DO INDEFERIMENTO:</p>
-  <p class="dou-paragraph" >O documento apresentado, emitido pela autoridade sanitária local competente não atesta o cumprimento dos requisitos técnicos para as atividades e classes pleiteadas, conforme disposto no artigo 15 e artigo 18 da RDC nº 16/2014.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >PROMIX DISTRIBUIDORA LTDA / 39.147.706/0001-16</p>
-  <p class="dou-paragraph" >25351.584158/2021-11 / 1257506</p>
-  <p class="dou-paragraph" >7105 - AE - ALTERAÇÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIDORA DO PRODUTO SUJEITO A CONTROLE ESPECIAL - AMPLIAÇÃO DE ATIVIDADES / 3430589215</p>
-  <p class="dou-paragraph" >MOTIVO DO INDEFERIMENTO:</p>
-  <p class="dou-paragraph" >Não apresentação de documento vigente com dados atualizados, emitido pela autoridade sanitária local competente, que ateste o cumprimento dos requisitos técnicos para as atividades e classes pleiteadas, conforme disposto no artigo 15 e artigo 18 da RDC nº 16/2014.</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >EMPRESA DE TRANSPORTES PAJUÇARA LTDA / 53.237.962/0001-25</p>
-  <p class="dou-paragraph" >25351.628685/2017-51 / 1171603</p>
-  <p class="dou-paragraph" >7254 - AE - ALTERAÇÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - TRANSPORTADORA DO PRODUTO SUJEITO A CONTROLE ESPECIAL - AMPLIAÇÃO DE ATIVIDADES / 3616758211</p>
-  <p class="dou-paragraph" >MOTIVO DO INDEFERIMENTO:</p>
-  <p class="dou-paragraph" >O documento apresentado pela empresa foi emitido pela autoridade sanitária local competente há mais de 12 (doze) meses, contrariando o artigo 17, da RDC nº 16/2014.</p>
- </body>
-</html></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO RE Nº 3.809, DE 6 DE Outubro DE 2021
 
+O Coordenador de Autorização de Funcionamento de Empresas, no uso das atribuições que lhe confere o art. 173-B, aliado ao art. 54, I, §1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º** Indeferir o Pedido de Alteração de Autorização Especial para Empresas de Medicamentos e de Insumos Farmacêuticos, constantes no anexo desta Resolução.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+DANIEL MARCOS PEREIRA DOURADO
+
+## ANEXO
+
+ARC TRANSPORTE &LOGISTICA DO TRANSPORTE - EIRELI / 21.160.941/0003-24
+
+25351.552532/2021-10 / 1258529
+
+7254 - AE - ALTERAÇÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - TRANSPORTADORA DO PRODUTO SUJEITO A CONTROLE ESPECIAL - AMPLIAÇÃO DE ATIVIDADES / 3430707218
+
+MOTIVO DO INDEFERIMENTO:
+
+O documento apresentado, emitido pela autoridade sanitária local competente não atesta o cumprimento dos requisitos técnicos para as atividades e classes pleiteadas, conforme disposto no artigo 15 e artigo 18 da RDC nº 16/2014.
+
+--------------------------------------
+
+PROMIX DISTRIBUIDORA LTDA / 39.147.706/0001-16
+
+25351.584158/2021-11 / 1257506
+
+7105 - AE - ALTERAÇÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIDORA DO PRODUTO SUJEITO A CONTROLE ESPECIAL - AMPLIAÇÃO DE ATIVIDADES / 3430589215
+
+MOTIVO DO INDEFERIMENTO:
+
+Não apresentação de documento vigente com dados atualizados, emitido pela autoridade sanitária local competente, que ateste o cumprimento dos requisitos técnicos para as atividades e classes pleiteadas, conforme disposto no artigo 15 e artigo 18 da RDC nº 16/2014.
+
+--------------------------------------
+
+EMPRESA DE TRANSPORTES PAJUÇARA LTDA / 53.237.962/0001-25
+
+25351.628685/2017-51 / 1171603
+
+7254 - AE - ALTERAÇÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - TRANSPORTADORA DO PRODUTO SUJEITO A CONTROLE ESPECIAL - AMPLIAÇÃO DE ATIVIDADES / 3616758211
+
+MOTIVO DO INDEFERIMENTO:
+
+O documento apresentado pela empresa foi emitido pela autoridade sanitária local competente há mais de 12 (doze) meses, contrariando o artigo 17, da RDC nº 16/2014.

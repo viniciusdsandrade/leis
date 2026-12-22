@@ -12,12 +12,207 @@ edicao: "93"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-1.547-de-14-de-maio-de-2020-257196393"
 sha256_html_fonte: 2c3b94aba776db478ea745322fafe81979076e71ecfcdef77a3db731340746a4
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE nº 1.547, DE 14 DE MAIO DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE nº 1.547, DE 14 DE MAIO DE 2020</p><p class="dou-paragraph" >O Gerente de Produtos de Higiene, Perfumes, Cosméticos e Saneantes no uso das atribuições que lhe confere o art. 164, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art.1º Cancelar os processos dos produtos de higiene pessoal, perfumes e cosméticos, conforme relação anexa.</p><p class="dou-paragraph" >Art. 3º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">ITAMAR DE FALCO JÚNIOR</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >NOME DA EMPRESA/ AUTORIZAÇÃO</p><p class="dou-paragraph" >NOME DO PRODUTO E MARCA</p><p class="dou-paragraph" >NUMERO DE PROCESSO</p><p class="dou-paragraph" >__________________________________________________________________________</p><p class="dou-paragraph" >G.A.M. COSMETICOS LTDA - ME/ 2.06192-9</p><p class="dou-paragraph" >AEGLA PRO GEL ANTISSEPTICO</p><p class="dou-paragraph" >25351.149377/2020-69</p><p class="dou-paragraph" >BELIZE ALCOOL GEL ANTISSEPTICO PARA AS MÃOS</p><p class="dou-paragraph" >25351.299158/2020-20</p><p class="dou-paragraph" >POWER CLEAR GEL ANTISSEPTICO PARA MÃOS</p><p class="dou-paragraph" >25351.217026/2020-98</p><p class="dou-paragraph" >PSIU! COSMETICS GEL ANTISSEPTICO</p><p class="dou-paragraph" >25351.217056/2020-02</p><p class="dou-paragraph" >SOYANG PROFESSIONAL MAX CLEANER GEL ANTISSEPTICO</p><p class="dou-paragraph" >25351.216952/2020-46</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >LABOTRAT INDUSTRIA DE COSMETICOS EIRELI/ 4.01484-2</p><p class="dou-paragraph" >ÁLCOOL EM GEL 70% MAGIC CLEAN - LABOTRAT</p><p class="dou-paragraph" >25351.060598/2020-99</p><p class="dou-paragraph" >ÁLCOOL EM GEL 70% SWEET PINK - LABOTRAT</p><p class="dou-paragraph" >25351.060481/2020-13</p><p class="dou-paragraph" >Álcool Líquido 70% - Labotrat</p><p class="dou-paragraph" >25351.235406/2020-12</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >MAIRIBEL COSMÉTICOS LTDA/ 2.02864-5</p><p class="dou-paragraph" >Álcool em Gel Antisséptico 70% Mairibel</p><p class="dou-paragraph" >25351.235331/2020-61</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >PARUZIAS INDÚSTRIA E COMÉRCIO DE COSMÉTICOS LTDA - ME/ 2.03827-4</p><p class="dou-paragraph" >ÁLCOOL EM GEL ANTISSÉPTICO PARA MÃOS DI GREZZO</p><p class="dou-paragraph" >25351.217039/2020-67</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >POLY FLORA PRODUTOS NATURAIS LTDA ME/ 2.05107-0</p><p class="dou-paragraph" >ÁLCOOL EM GEL ANTISSÉPTICO PARA MÃOS POLY FLORA</p><p class="dou-paragraph" >25351.201878/2020-63</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >IVANI APARECIDA SOARES DE ANDRADE BATISTA/ 2.03213-2</p><p class="dou-paragraph" >ÁLCOOL EM GEL MANHÃ DE VERÃO - BEAUTY TO GO</p><p class="dou-paragraph" >25351.078372/2015-28</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >O. JOSÉ GUEDES - ME/ 2.04087-4</p><p class="dou-paragraph" >ALCOOL GEL 70% - VENEZA</p><p class="dou-paragraph" >25351.198343/2020-06</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >DZC INDUSTRIA DE COSMETICOS EIRELI/ 2.04169-8</p><p class="dou-paragraph" >ALCOOL GEL ANTISSEPTICO CIA. DA NATUREZA</p><p class="dou-paragraph" >25351.299189/2020-81</p><p class="dou-paragraph" >ALCOOL GEL ANTISSEPTICO SEM PERFUME CIA. DA NATUREZA</p><p class="dou-paragraph" >25351.304111/2020-95</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >LIDER WHITE EIRELI/ 4.01856-8</p><p class="dou-paragraph" >ALCOOL GEL ANTISSEPTICO LIDER</p><p class="dou-paragraph" >25351.309458/2020-24</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >edmilson manoel de lima industria e comercio m-e/ 2.08434-8</p><p class="dou-paragraph" >ÁLCOOL GEL PARA AS MÃOS PREVENTION MARIA GLAMUROSA</p><p class="dou-paragraph" >25351.213152/2020-73</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >MONY INDUSTRIA DE COSMÉTICOS EIRELI - EPP/ 2.09781-2</p><p class="dou-paragraph" >ASSEPTLAR GEL 70 GEL ANTISSEPTICO</p><p class="dou-paragraph" >25351.384859/2020-63</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >Laboratório Affinita Ltda/ 2.03469-8</p><p class="dou-paragraph" >FRESH CLEAN GEL ANTISSEPTICO 70% AFFINITA</p><p class="dou-paragraph" >25351.989435/2016-25</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >MULTCLEAN PRODUTOS DE LIMPEZA LTDA - ME/ 4.01074-6</p><p class="dou-paragraph" >GEL ANTISSEPTICO PARA MÃOS LIMPEBEM</p><p class="dou-paragraph" >25351.526787/2019-02</p><p class="dou-paragraph" >GEL ANTISSEPTICO TALIMPO PARA MÃOS</p><p class="dou-paragraph" >25351.379924/2019-03</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >ALVA COSMÉTICOS LTDA/ 2.03915-8</p><p class="dou-paragraph" >GEL HIGIENIZANTE - HIGIOGEL</p><p class="dou-paragraph" >25351.201888/2020-07</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >TECH- SCIENCE COSMÉTICOS INDÚSTRIA E COMÉRCIO LTDA ME/ 2.03759-0</p><p class="dou-paragraph" >Vive Concept Gel Antisseptico Hidratante &amp; Higienizador de mãos</p><p class="dou-paragraph" >25351.198348/2020-21</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >DAGMAR NOBRE DE OLIVEIRA - ME/ 2.08115-6</p><p class="dou-paragraph" >GEL ANTISSÉPTICO DIXCRET</p><p class="dou-paragraph" >25351.217030/2020-56</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >VERMONTH IMPORTAÇÃO E COMÉRCIO LTDA/ 2.05754-4</p><p class="dou-paragraph" >BB GLOW STARTER KIT - DERMAWHITE AMPOULE - STAYVE</p><p class="dou-paragraph" >25351.703571/2019-69</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >bachellor distribuidora de cosmeticos ltda - ME/ 2.08615-3</p><p class="dou-paragraph" >BATOM LIQUIDO MATTE - VS LIP4SLIM</p><p class="dou-paragraph" >25351.049664/2020-70</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >JCS INDUSTRIA COMERCIO IMPORTACAO E EXPORTACAO DE COSMETICOS EIRELI/ 2.03808-9</p><p class="dou-paragraph" >REI DAS ESCOVAS ORGAN PRO ALINHAMENTO TÉRMICO MÁSCARA</p><p class="dou-paragraph" >25351.157102/2020-07</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE nº 1.547, DE 14 DE MAIO DE 2020
 
+O Gerente de Produtos de Higiene, Perfumes, Cosméticos e Saneantes no uso das atribuições que lhe confere o art. 164, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art.1º** Cancelar os processos dos produtos de higiene pessoal, perfumes e cosméticos, conforme relação anexa.
+
+**Art. 3º** Esta Resolução entra em vigor na data de sua publicação.
+
+ITAMAR DE FALCO JÚNIOR
+
+## ANEXO
+
+NOME DA EMPRESA/ AUTORIZAÇÃO
+
+NOME DO PRODUTO E MARCA
+
+NUMERO DE PROCESSO
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+G.A.M. COSMETICOS LTDA - ME/ 2.06192-9
+
+AEGLA PRO GEL ANTISSEPTICO
+
+25351.149377/2020-69
+
+BELIZE ALCOOL GEL ANTISSEPTICO PARA AS MÃOS
+
+25351.299158/2020-20
+
+POWER CLEAR GEL ANTISSEPTICO PARA MÃOS
+
+25351.217026/2020-98
+
+PSIU! COSMETICS GEL ANTISSEPTICO
+
+25351.217056/2020-02
+
+SOYANG PROFESSIONAL MAX CLEANER GEL ANTISSEPTICO
+
+25351.216952/2020-46
+
+--------------------------------------
+
+LABOTRAT INDUSTRIA DE COSMETICOS EIRELI/ 4.01484-2
+
+ÁLCOOL EM GEL 70% MAGIC CLEAN - LABOTRAT
+
+25351.060598/2020-99
+
+ÁLCOOL EM GEL 70% SWEET PINK - LABOTRAT
+
+25351.060481/2020-13
+
+Álcool Líquido 70% - Labotrat
+
+25351.235406/2020-12
+
+--------------------------------------
+
+MAIRIBEL COSMÉTICOS LTDA/ 2.02864-5
+
+Álcool em Gel Antisséptico 70% Mairibel
+
+25351.235331/2020-61
+
+--------------------------------------
+
+PARUZIAS INDÚSTRIA E COMÉRCIO DE COSMÉTICOS LTDA - ME/ 2.03827-4
+
+ÁLCOOL EM GEL ANTISSÉPTICO PARA MÃOS DI GREZZO
+
+25351.217039/2020-67
+
+--------------------------------------
+
+POLY FLORA PRODUTOS NATURAIS LTDA ME/ 2.05107-0
+
+ÁLCOOL EM GEL ANTISSÉPTICO PARA MÃOS POLY FLORA
+
+25351.201878/2020-63
+
+--------------------------------------
+
+IVANI APARECIDA SOARES DE ANDRADE BATISTA/ 2.03213-2
+
+ÁLCOOL EM GEL MANHÃ DE VERÃO - BEAUTY TO GO
+
+25351.078372/2015-28
+
+--------------------------------------
+
+O. JOSÉ GUEDES - ME/ 2.04087-4
+
+ALCOOL GEL 70% - VENEZA
+
+25351.198343/2020-06
+
+--------------------------------------
+
+DZC INDUSTRIA DE COSMETICOS EIRELI/ 2.04169-8
+
+ALCOOL GEL ANTISSEPTICO CIA. DA NATUREZA
+
+25351.299189/2020-81
+
+ALCOOL GEL ANTISSEPTICO SEM PERFUME CIA. DA NATUREZA
+
+25351.304111/2020-95
+
+--------------------------------------
+
+LIDER WHITE EIRELI/ 4.01856-8
+
+ALCOOL GEL ANTISSEPTICO LIDER
+
+25351.309458/2020-24
+
+--------------------------------------
+
+edmilson manoel de lima industria e comercio m-e/ 2.08434-8
+
+ÁLCOOL GEL PARA AS MÃOS PREVENTION MARIA GLAMUROSA
+
+25351.213152/2020-73
+
+--------------------------------------
+
+MONY INDUSTRIA DE COSMÉTICOS EIRELI - EPP/ 2.09781-2
+
+ASSEPTLAR GEL 70 GEL ANTISSEPTICO
+
+25351.384859/2020-63
+
+--------------------------------------
+
+Laboratório Affinita Ltda/ 2.03469-8
+
+FRESH CLEAN GEL ANTISSEPTICO 70% AFFINITA
+
+25351.989435/2016-25
+
+--------------------------------------
+
+MULTCLEAN PRODUTOS DE LIMPEZA LTDA - ME/ 4.01074-6
+
+GEL ANTISSEPTICO PARA MÃOS LIMPEBEM
+
+25351.526787/2019-02
+
+GEL ANTISSEPTICO TALIMPO PARA MÃOS
+
+25351.379924/2019-03
+
+--------------------------------------
+
+ALVA COSMÉTICOS LTDA/ 2.03915-8
+
+GEL HIGIENIZANTE - HIGIOGEL
+
+25351.201888/2020-07
+
+--------------------------------------
+
+TECH- SCIENCE COSMÉTICOS INDÚSTRIA E COMÉRCIO LTDA ME/ 2.03759-0
+
+Vive Concept Gel Antisseptico Hidratante & Higienizador de mãos
+
+25351.198348/2020-21
+
+--------------------------------------
+
+DAGMAR NOBRE DE OLIVEIRA - ME/ 2.08115-6
+
+GEL ANTISSÉPTICO DIXCRET
+
+25351.217030/2020-56
+
+--------------------------------------
+
+VERMONTH IMPORTAÇÃO E COMÉRCIO LTDA/ 2.05754-4
+
+BB GLOW STARTER KIT - DERMAWHITE AMPOULE - STAYVE
+
+25351.703571/2019-69
+
+--------------------------------------
+
+bachellor distribuidora de cosmeticos ltda - ME/ 2.08615-3
+
+BATOM LIQUIDO MATTE - VS LIP4SLIM
+
+25351.049664/2020-70
+
+--------------------------------------
+
+JCS INDUSTRIA COMERCIO IMPORTACAO E EXPORTACAO DE COSMETICOS EIRELI/ 2.03808-9
+
+REI DAS ESCOVAS ORGAN PRO ALINHAMENTO TÉRMICO MÁSCARA
+
+25351.157102/2020-07

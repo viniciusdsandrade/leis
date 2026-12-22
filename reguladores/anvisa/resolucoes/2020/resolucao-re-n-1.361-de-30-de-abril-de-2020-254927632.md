@@ -12,12 +12,775 @@ edicao: "83"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-1.361-de-30-de-abril-de-2020-254927632"
 sha256_html_fonte: 63fd2249c7db38cd07a210d2ac52c588670767f9732429af2130985a7e5fb947
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 1.361, DE 30 DE ABRIL DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE Nº 1.361, DE 30 DE ABRIL DE 2020</p><p class="dou-paragraph" >O Gerente de Produtos de Higiene, Perfumes, Cosméticos e Saneantes no uso das atribuições que lhe confere o art. 164, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art.1º Cancelar os processos dos produtos de higiene pessoal, perfumes e cosméticos, conforme anexo.</p><p class="dou-paragraph" >Art. 3º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">ITAMAR DE FALCO JÚNIOR</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >NOME DA EMPRESA/ AUTORIZAÇÃO</p><p class="dou-paragraph" >NOME DO PRODUTO E MARCA</p><p class="dou-paragraph" >NUMERO DE PROCESSO</p><p class="dou-paragraph" >_________________________________________________________________________</p><p class="dou-paragraph" >DIJANGA BEL AROME PERFUMES ECOSMETICOS LTDA ME/2.03058-8</p><p class="dou-paragraph" >Álcool Gel 70% Bel Arome</p><p class="dou-paragraph" >25351.194459/2020-68</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >A.J. DA SILVA COSMETICOS ME/ 2.03744-7</p><p class="dou-paragraph" >BONNAHAIR GEL HIGIENIZANTE ANTISSÉPTICO PARA AS MÃOS</p><p class="dou-paragraph" >25351.145466/2020-36</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >LABOTRAT INDUSTRIA DE COSMETICOS EIRELI/4.01484-2</p><p class="dou-paragraph" >ÁLCOOL EM GEL ANTISSÉPTICO 70% - LABOTRAT</p><p class="dou-paragraph" >25351.060432/2020-72</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >ANNE GLOBAL BEAUTY &amp; TREND INDUSTRIA, COMERCIO, IMPORTACAO E EXPORTACAO LTDA /4.00138-1</p><p class="dou-paragraph" >ÁLCOOL EM GEL ANTISSÉPTICO ACQUA CÔCO PROFESSIONAL</p><p class="dou-paragraph" >25351.225407/2020-41</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >depimaxx cosmética ltda - epp /2.06101-4</p><p class="dou-paragraph" >Álcool em Gel Higienizador Para as Mãos - Depimaxx</p><p class="dou-paragraph" >25351.213054/2020-36</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >FRÂNRE DISTRIBUIDORA DE COSMÉTICOS COMÉRCIO E INDÚSTRIA LTDA/2.04647-9</p><p class="dou-paragraph" >ALCOOL EM GEL PRO SAUDE 180G VANGARD</p><p class="dou-paragraph" >25351.190484/2020-72</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >mmi indústria de cosméticos ltda. / 2.05027-3</p><p class="dou-paragraph" >ÁLCOOL GEL 70% VOLER</p><p class="dou-paragraph" >25351.213204/2020-10</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >MATRIX COMERCIAL DE COSMETICOS LTDA/ 4.01088-5</p><p class="dou-paragraph" >ALCOOL GEL ANTISSÉPTICO</p><p class="dou-paragraph" >25351.194442/2020-19</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >f b thomaz cosméticos - me/ 2.09446-6</p><p class="dou-paragraph" >AllClean Gel Higienizante para Mãos Azurre Cosméticos</p><p class="dou-paragraph" >25351.190530/2020-33</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >NANOMED - Nanotecnologia em Saúde e Bem-estar - EIRELi/4.00848-4</p><p class="dou-paragraph" >Bem-me-fiz Higienizador de Mãos</p><p class="dou-paragraph" >25351.201947/2020-39</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >GRESPI INDÚSTRIA DE COSMÉTICOS LTDA ME/2.05523-6</p><p class="dou-paragraph" >Carnival Brazilian Protein Sarah K Professional Hair</p><p class="dou-paragraph" >25351.418707/2019-38</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >SALVATORI INDUSTRIA E COMERCIO DE COSMETICOS LTDA ME/ 2.05218-3</p><p class="dou-paragraph" >COND NATURAL MOLECULAR REALIGNMENT GOLD TANINO ORCHID</p><p class="dou-paragraph" >25351.539973/2016-58</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >MARY HILL PERFUMES EIRELI/2.00971-1</p><p class="dou-paragraph" >CONDICIONADOR CRESCE FIOS G HAIR</p><p class="dou-paragraph" >25351.210943/2017-10</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >JOAO HENRIQUE SILVA BESSA E CIA LTDA EPP - EPP/2.05648-9</p><p class="dou-paragraph" >GEL ANTISSÉPTICO - FASHION</p><p class="dou-paragraph" >25351.186546/2020-41</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >GRAZIETE SOUZA DE MELO NUNES ME/2.08924-1</p><p class="dou-paragraph" >GEL DO VOZÃO / KAPELLI</p><p class="dou-paragraph" >25351.350467/2019-67</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >SALVATORI INDUSTRIA E COMERCIO DE COSMETICOS LTDA ME/ 2.05218-3</p><p class="dou-paragraph" >GEL HIDRATANTE PARA AS MÃOS LAEVIA</p><p class="dou-paragraph" >25351.194483/2020-05</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >NOVA KEFFA DISTRIBUIDORA EIRELI-ME/2.09398-1</p><p class="dou-paragraph" >GEL HIGIENIZADOR HIDRALISE</p><p class="dou-paragraph" >25351.163292/2020-93</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >SKILL-BROTHERS INDUSTRIA E COMERCIO LTDA EPP/2.01942-8</p><p class="dou-paragraph" >GEL HIGIENIZADOR HIDRATANTE ACTUAL</p><p class="dou-paragraph" >25351.213066/2020-61</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >BANDEIRA &amp; CAVALCANTI INDÚSTRIA DE COSMÉTICOS LTDA/2.04077-0</p><p class="dou-paragraph" >GEL HIGIENIZANTE PARA MÃOS - ÁLCOOL GEL</p><p class="dou-paragraph" >25351.186598/2020-18</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >GRAZIETE SOUZA DE MELO NUNES ME/2.08924-1</p><p class="dou-paragraph" >Gel Kapelli, Patricia Lobo, Vozão e Leão</p><p class="dou-paragraph" >25351.208893/2020-32</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >L.B.C. - LABORATORIO BRASIL COSMETICOS LTDA - ME/2.06726-4</p><p class="dou-paragraph" >GEL PARA AS MÃOS - ENVOKE</p><p class="dou-paragraph" >25351.208945/2020-71</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >NATURAX INDUSTRIA E COMERCIO DE COSMETICOS LTDA/2.05105-2</p><p class="dou-paragraph" >GEL POMADA CANELA DE VELHO 220G</p><p class="dou-paragraph" >25351.076090/2019-79</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >HEQUILIBRIUM IND. E COMÉRCIO DE COSMÉTICO/2.05639-8</p><p class="dou-paragraph" >HARINA ÁLCOOL GEL</p><p class="dou-paragraph" >25351.239122/2016-13</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >Gurudeva Artesanatos e Incensos ltda./ 4.00176-2</p><p class="dou-paragraph" >Incensos Bic Brand</p><p class="dou-paragraph" >25351.821862/2018-57</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >KUSH DO BRASIL LIMITADA - EPP/2.03672-8</p><p class="dou-paragraph" >Keratin Recovery - Truss</p><p class="dou-paragraph" >25351.480846/2014-67</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >INSTITUTO BRASIL COSMÉTICOS INDÚSTRIA E COMÉRCIO LTDA - ME/2.03463-6</p><p class="dou-paragraph" >LURELIA - SMART CURE ADVANCED TREATMENTS</p><p class="dou-paragraph" >25351.403342/2019-47</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >CARLOS MAKOTO HAYAMA M.E./ 2.03752-4</p><p class="dou-paragraph" >Mega Fio Alcool em Gel</p><p class="dou-paragraph" >25351.167370/2020-29</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >Francefarma Indústria de Cosméticos ltda/ 2.07830-9</p><p class="dou-paragraph" >MOPH DERME LOÇÃO OLEOSA</p><p class="dou-paragraph" >25351.796963/2016-17</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >IBC INDÚSTRIA BRASILEIRA DE COSMÉTICOS LTDA - EPP/ 2.03889-9</p><p class="dou-paragraph" >No Frizz Máscara Hidro Reconstrutora Hidratação Intensiva Botânica</p><p class="dou-paragraph" >25351.302394/2018-16</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >THAIRYNE DA SILVA TEIXEIRA/2.08661-1</p><p class="dou-paragraph" >PIELLIGEL GEL HIGIENIZADOR DE MÃOS</p><p class="dou-paragraph" >25351.208127/2016-55</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >BION COSMÉTICA LTDA/2.04030-6</p><p class="dou-paragraph" >PLANCTON GEL HIGIENIZANTE PARA AS MÃOS</p><p class="dou-paragraph" >25351.171843/2020-92</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >MARCIA AURORA DE ALMEIDA ROMAN - ME/2.04145-4</p><p class="dou-paragraph" >PREMIUM TANINO PLASTIE CONDICIONADOR REDUTOR DE VOLUME TANINO OMNIA 1LT</p><p class="dou-paragraph" >25351.655384/2018-81</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >DNA COSMETICS INDÚSTRIA E COMÉRCIO LTDA/2.09676-1</p><p class="dou-paragraph" >PRE-WORKOUT SERUN - BCLAR</p><p class="dou-paragraph" >25351.168733/2019-18</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >J K COMÉRCIO E FABRICAÇÃO DE COSMÉTICOS LTDA./ 2.06083-2</p><p class="dou-paragraph" >PRIMER SEM ÁCIDO PIU BELLA</p><p class="dou-paragraph" >25351.045287/2019-66</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >B.E.G. INDUSTRIA E COMERCIO DE COSMETICOS EIRELI/2.08416-6</p><p class="dou-paragraph" >PROTEÇÃO ANTISSÉPTICO SUPREME- JEPA 500ML</p><p class="dou-paragraph" >25351.198273/2020-88</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >RANDOW COMERCIAL EIRELI - EPP/4.00600-6</p><p class="dou-paragraph" >SATIN MAKE-UP BASE</p><p class="dou-paragraph" >25351.379945/2019-11</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >BELLA-QUIMICA COMERCIO E INDUSTRIA LTDA ME/2.05322-1</p><p class="dou-paragraph" >SATIVA - CREME FACIAL</p><p class="dou-paragraph" >25351.519072/2019-95</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >BELLA-QUIMICA COMERCIO E INDUSTRIA LTDA ME/2.05322-1</p><p class="dou-paragraph" >SATIVA - MÁSCARA</p><p class="dou-paragraph" >25351.519043/2019-23</p><p class="dou-paragraph" >SATIVA - SABONETE EM ÓLEO</p><p class="dou-paragraph" >25351.519074/2019-84</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >BRASIL ART &amp; CORES INDUSTRIA COMERCIO IMPORTAÇÃO E EXPORTAÇÃO LTDA - EPP/2.07176-1</p><p class="dou-paragraph" >PHMB SOLUÇÃO 0,2% MASTER MED</p><p class="dou-paragraph" >25351.406233/2019-81</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >VITORIA FACE COMERCIO DE COSMETICOS EIRELI/4.01181-5</p><p class="dou-paragraph" >Varigold</p><p class="dou-paragraph" >25351.006823/2020-41</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >GLEISMI INDÚSTRIA DE COSMÉTICOS LTDA/2.02983-6</p><p class="dou-paragraph" >VARIGOLD CREME BIOFUNCIONAL 90G</p><p class="dou-paragraph" >25351.022812/2018-24</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >REVECOLOR INDUSTRIA COMERCIO E DISTRIBUIDORA DE TINTAS EIRELI/4.01511-5</p><p class="dou-paragraph" >ÁLCOOL GEL HIGIENIZADOR DE MÃOS MAR CLEAN</p><p class="dou-paragraph" >25351.171620/2020-25</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >EXTRATO FLORA INDÚSTRIA E COMÉRCIO DE CORRELATOS, COSMÉTICOS, EPIS E SANEANTES LTDA - ME/2.02690-3</p><p class="dou-paragraph" >EXTRA GEL EXTRATOPHLORA - GEL HIGIENIZADOR E HIDRATANTE</p><p class="dou-paragraph" >25351.227500/2010-75</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >EXAT BEL INDÚSTRIA E COMÉRCIO DE COSMÉTICOS LTDA ME./ 2.03487-0</p><p class="dou-paragraph" >GEL HIGIENIZANTE PARA MÃOS TROIA CARE</p><p class="dou-paragraph" >25351.171790/2020-18</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >CONDOR BRASIL INDÚSTRIA, COMÉRCIO E TRANSPORTES DE COSMÉTICOS EIRELI - EPP/2.03846-0</p><p class="dou-paragraph" >GEL PARA HIGIENE DAS MÃOS NUPILL FIRMNESS INTENSIVE</p><p class="dou-paragraph" >25351.158865/2019-23</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >V M R Vianda LTDA me/4.00390-1</p><p class="dou-paragraph" >Condicionador Cachos Perfeitos Be Like Cosmetics</p><p class="dou-paragraph" >25351.353405/2019-15</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >NOELMA SIMARA RIBEIRO GAMA/2.07440-1</p><p class="dou-paragraph" >ALIZAMENTO ORGÂNICO MATIZANTE SHANTY</p><p class="dou-paragraph" >25351.145235/2020-22</p><p class="dou-paragraph" >ALIZAMENTO ORGÂNICO SHANTY</p><p class="dou-paragraph" >25351.145550/2020-50</p><p class="dou-paragraph" >ESCOVA DEFINITIVA MATIZANTE SHANTY</p><p class="dou-paragraph" >25351.145551/2020-02</p><p class="dou-paragraph" >ESCOVA DEFINITIVA SHANTY</p><p class="dou-paragraph" >25351.145552/2020-49</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >BELLA-QUIMICA COMERCIO E INDUSTRIA LTDA ME/2.05322-1</p><p class="dou-paragraph" >FASHION - SELANTE POTENCIALIZADOR EM CREME - YBERA</p><p class="dou-paragraph" >25351.330071/2019-01</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >RH COSMETICOS LTDA/ 2.03937-4</p><p class="dou-paragraph" >FOREVER LISS - Realinhamento Capilar</p><p class="dou-paragraph" >25351.619685/2019-21</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >FEITO BRASIL INDUSTRIA DE PRODUTOS ARTESANAIS LTDA - ME/2.04287-5</p><p class="dou-paragraph" >Gel Bronzeador Mark Bronze</p><p class="dou-paragraph" >25351.734925/2018-36</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >MAXI HAIR COSMÉTICOS LTDA - ME/2.05035-1</p><p class="dou-paragraph" >GS LISOS MÁSCARA CAPILAR REDUTORA DISCIPLINANTE</p><p class="dou-paragraph" >25351.254143/2019-07</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >MARY HILL PERFUMES EIRELI/2.00971-1</p><p class="dou-paragraph" >INOAR LISO MÁGICO PROGRESSIVO FLUIDO TERMOATIVADO</p><p class="dou-paragraph" >25351.784747/2018-94</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >UBER CIÊNCIA E TECNOLOGIA FARMACÊUTICA LTDA ME/2.08634-9</p><p class="dou-paragraph" >BÁLSAMO CANELA DE VELHO</p><p class="dou-paragraph" >25351.649154/2017-31</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >Herbamed Laboratorio Nutraceutico Ltda ME/2.07518-2</p><p class="dou-paragraph" >Balsamo Supremo - HERBAMED</p><p class="dou-paragraph" >25351.604176/2015-73</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >ATIMOFIX INDUSTRIA E COMERCIO LTDA/2.05567-9</p><p class="dou-paragraph" >GEL HIGIENIZADOR STORK</p><p class="dou-paragraph" >25351.540779/2019-61</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >SAN JULLY INDÚSTRIA E COMÉRCIO DE COSMÉTICOS LTDA/2.04579-4</p><p class="dou-paragraph" >Gel Massageador Canela de Velho com Sebo de Carneiro - San'Jully</p><p class="dou-paragraph" >25351.411200/2018-72</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >BELLA-QUIMICA COMERCIO E INDUSTRIA LTDA ME/ 2.05322-1</p><p class="dou-paragraph" >SATIVA - CONDICIONADOR</p><p class="dou-paragraph" >25351.519073/2019-30</p><p class="dou-paragraph" >SATIVA - CREME CORPORAL</p><p class="dou-paragraph" >25351.519060/2019-61</p><p class="dou-paragraph" >SATIVA - ÓLEO</p><p class="dou-paragraph" >25351.519174/2019-19</p><p class="dou-paragraph" >SATIVA - SHAMPOO</p><p class="dou-paragraph" >25351.519207/2019-12</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >DUDAMAR INDUSTRIA E COMERCIO DE COSMETICOS IMP. E EXP. LTDA - EPP/2.09183-7</p><p class="dou-paragraph" >PROGRESSIVA MASCULINA DON JUAN BARBA FORTE</p><p class="dou-paragraph" >25351.376332/2017-88</p><p class="dou-paragraph" >FELPS XBTX DE OKRA COMPLEXO HIDRATANTE</p><p class="dou-paragraph" >25351.739674/2019-67</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >B &amp; F INDUSTRIA E COMERCIO DE COSMETICOS LTDA - ME/2.06468-3</p><p class="dou-paragraph" >XÔ PIOLHO BLISS</p><p class="dou-paragraph" >25351.306832/2019-04</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >BELA E CHIC INDUSTRIA E COM. DE COSMETICOS ESPECIAIS LTDA/2.06960-1</p><p class="dou-paragraph" >GLOSS MURUMURU ACTIVE LISS 2F</p><p class="dou-paragraph" >25351.356683/2019-16</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >MARY HILL PERFUMES EIRELI/2.00971-1</p><p class="dou-paragraph" >INOAR BRAZILIAN NANO KERATIN</p><p class="dou-paragraph" >25351.685649/2019-56</p><p class="dou-paragraph" >INOAR BRAZILIAN TANINO KERATIN</p><p class="dou-paragraph" >25351.685506/2019-44</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >IVANI APARECIDA SOARES DE ANDRADE BATISTA/2.03213-2</p><p class="dou-paragraph" >MASCARA RECOSNTRUTORA ARKLINE SEMPRE DIVINA</p><p class="dou-paragraph" >25351.605640/2018-99</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >VIDELLI INDÚSTRIA DE PRODUTOS COSMÉTICOS LTDA/2.04642-1</p><p class="dou-paragraph" >GEL DE CONTATO VIDELLI 5L</p><p class="dou-paragraph" >25351.320902/2015-91</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >LABTERAPI - LABORATORIO DE PRODUTOS NATURAIS EIRELI/2.07899-9</p><p class="dou-paragraph" >BRUMA ROSE GOLD BOCA ROSA BEAUTY BY PAYOT</p><p class="dou-paragraph" >25351.623514/2019-05</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >FRIELO DO BRASIL INDUSTRIA E COMERCIO DE COSMETICOS LTDA - ME/2.06637-7</p><p class="dou-paragraph" >LISO PERFEITO NUANCE PROFESSIONAL</p><p class="dou-paragraph" >25351.612566/2017-85</p><p class="dou-paragraph" >VELOX APIOS COSMETICOS</p><p class="dou-paragraph" >25351.200564/2019.18</p><p class="dou-paragraph" >RECONSTRUTOR CAPILAR UNIQUE SOUTHLISS COSMETICS</p><p class="dou-paragraph" >25351.295258/2016-85</p><p class="dou-paragraph" >ECOKERATIN BRAZILIAN MIRACLE SENSES PROFISSIONAL</p><p class="dou-paragraph" >25351.143171/2018-19</p><p class="dou-paragraph" >GO STRAIGHT TREATMENT ANNAZ PROFESSIONAL</p><p class="dou-paragraph" >25351.080995/2017-43</p><p class="dou-paragraph" >LEAVE-IN BIO RESTORE SENSES PROFISSIONAL</p><p class="dou-paragraph" >2535.1280271/2019-06</p><p class="dou-paragraph" >LEAVE-IN BIOPLASTIA CAPILAR INFINITECH PROFISSIONAL</p><p class="dou-paragraph" >25351.572896/2018-11</p><p class="dou-paragraph" >LISO EM CASA CAPELLI PROFESSIONAL</p><p class="dou-paragraph" >25351.168709/2019-71</p><p class="dou-paragraph" >LISO PERFEITO NUANCE PROFESSIONAL</p><p class="dou-paragraph" >25351.612566/2017-85</p><p class="dou-paragraph" >MÁSCARA CAPILAR SEVEN EVOLUTION PROFISSIONAL</p><p class="dou-paragraph" >25351.465433/2015-35</p><p class="dou-paragraph" >MÁSCARA DE TRATAMENTO CAPILAR CRESCE CABELO MAJUHAIR COSMETICS</p><p class="dou-paragraph" >25351.440323/2017- 98</p><p class="dou-paragraph" >MÁSCARA DESMAIA CABELO ECOSIX PROFESSIONAL</p><p class="dou-paragraph" >25351.201653/2017-91</p><p class="dou-paragraph" >MÁSCARA DESMAIA CABELO LET ME BE PROSALON PROFESSIONAL</p><p class="dou-paragraph" >25351.466953/2017-17</p><p class="dou-paragraph" >MÁSCARA HAIR WEAVER DLX PROFESSIONAL</p><p class="dou-paragraph" >25351.148090/2017-87</p><p class="dou-paragraph" >MÁSCARA RECONSTRUTOR OURO BLOND OURO BRASIL COSMÉTICOS</p><p class="dou-paragraph" >25351.225069/2019-11</p><p class="dou-paragraph" >MÁSCARA RECOVERY MASK LET ME BE PROFESSIONAL</p><p class="dou-paragraph" >2535.1090607/2019-32</p><p class="dou-paragraph" >MÁSCARA ULTRA HIDRATANTE DESMAIA CABELO AC COSMÉTICOS</p><p class="dou-paragraph" >25351.296916/2017-99</p><p class="dou-paragraph" >MÁSCARA ULTRA HIDRATANTE DESMAIA CABELO SOUTHLISS COSMETICS</p><p class="dou-paragraph" >25351.488017/2016-30</p><p class="dou-paragraph" >MAXIMUM STRAIGHTENER KERA COFFEE VEGAN BEOX PROFESSIONAL</p><p class="dou-paragraph" >25351.240378/2018-22</p><p class="dou-paragraph" >RECONSTRUTOR ANTI-FRIZZ QUERO LISO PROFISSIONAL</p><p class="dou-paragraph" >25351.481040/2017-70</p><p class="dou-paragraph" >RECONSTRUTOR CAPILAR 24K TANINO PROTEIN FIT COSMETICS PROFISSIONAL</p><p class="dou-paragraph" >25351.392383/2019-09</p><p class="dou-paragraph" >RECONSTRUTOR CAPILAR AMAZON OIL FIT COSMETICS PROFISSIONAL</p><p class="dou-paragraph" >25351.171924/2018-78</p><p class="dou-paragraph" >RECONSTRUTOR CAPILAR BLOND ECOSIX PROFESSIONAL 25351.667603/2017-26</p><p class="dou-paragraph" >RECONSTRUTOR CAPILAR MAGIC SMOOTH HAIR PRINCESS PROFESSIONAL</p><p class="dou-paragraph" >25351.326113/2019-00</p><p class="dou-paragraph" >RECONSTRUTOR CAPILAR ORGANYC SYSTEM UNIQUE SALLES PROFESSIONAL</p><p class="dou-paragraph" >25351.211405/2016-93</p><p class="dou-paragraph" >RECONSTRUTOR CAPILAR ÚNIKA SOYÈ PROFESSIONNEL</p><p class="dou-paragraph" >25351.150223/2018-03</p><p class="dou-paragraph" >RECONSTRUTOR CAPILAR UNIQUE BLONDE NUANCE PROFESSIONAL</p><p class="dou-paragraph" >25351.642476/2018-09</p><p class="dou-paragraph" >RECONSTRUTOR CAPILAR UNIQUE EXTREME AC HAIR PROFESSIONAL</p><p class="dou-paragraph" >25351.175452/2018-22</p><p class="dou-paragraph" >RECONSTRUTOR CAPILAR UNIQUE EXTREME AMAISLISS AMAIS PROFISSIONAL</p><p class="dou-paragraph" >25351.673534/2018-38</p><p class="dou-paragraph" >RECONSTRUTOR CAPILAR UNIQUE EXTREME M-HAIR</p><p class="dou-paragraph" >25351.187325/2019-57</p><p class="dou-paragraph" >RECONSTRUTOR CAPILAR UNIQUE SOUTHLISS COSMETICS</p><p class="dou-paragraph" >25351.295258/2016-85</p><p class="dou-paragraph" >RECONSTRUTOR PRÉ-RELAXAMENTO HIGH TECH PROFISSIONAL</p><p class="dou-paragraph" >25351.481432/2016-44</p><p class="dou-paragraph" >SUPRA BTOX LIFTING CAPILAR SUPRA HAIR PROFESSIONAL</p><p class="dou-paragraph" >25351.200508/2019-75</p><p class="dou-paragraph" >UNIQUE REPAIR SYSTEM LIKE LISS PROFESSIONAL</p><p class="dou-paragraph" >25351.066695/2017-13</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >FIGUEIRA E FELICIANO INDUSTRIA DE COSMETICOS LTDA/2.08371-0</p><p class="dou-paragraph" >SELANTE TÉRMICO ORGÂNICO SOPHIE PROFISSIONAL</p><p class="dou-paragraph" >25351.482553/2019-38</p><p class="dou-paragraph" >LOOK PRIME BOTOX MATIZADOR CLARTÉ BLOND</p><p class="dou-paragraph" >25351.398227/2016-84</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >LEMOS &amp; RAGO LTDA/2.03630-2</p><p class="dou-paragraph" >GEL HIGIENIZANTE - MÃOS LIMPAS</p><p class="dou-paragraph" >25351.069401/2019-43</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >PERFUMARIA ELANS IND COM EXP E IMP LTDA/2002744</p><p class="dou-paragraph" >LET ME BE EMULSÃO CONDICIONADORA</p><p class="dou-paragraph" >25351.750332/2015-58</p><p class="dou-paragraph" >LET ME BE PRO REPAIR ULTRA MASK</p><p class="dou-paragraph" >25351.185225/2018-13</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >ITC COSMÉTICOS LTDA - EPP/2085633</p><p class="dou-paragraph" >MÁSCARA RECONSTRUTORA SELANTE - FOREVER LISS</p><p class="dou-paragraph" >25351.315295/2019-85</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >AM MARQUES COSMÉTICOS/4009888</p><p class="dou-paragraph" >ÁLCOOL GEL 70 ANTI-SÉPTICO GEL</p><p class="dou-paragraph" >25351.153060/2020-27</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >MONY INDUSTRIA DE COSMÉTICOS EIRELI - EPP/2097812</p><p class="dou-paragraph" >ÁLCOOL EM GEL HIGIENIZADOR DE MÃOS ZOEZUP</p><p class="dou-paragraph" >25351.208980/2020-90</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >VITAESSENCIA INDUSTRIA E COMERCIO DE COSMETICOS LTDA/2053266 -</p><p class="dou-paragraph" >BOTOX REDUTOR DE VOLUME - BIO BRASIL</p><p class="dou-paragraph" >25351.344540/2020-03</p><p class="dou-paragraph" >------------------------------------</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 1.361, DE 30 DE ABRIL DE 2020
 
+O Gerente de Produtos de Higiene, Perfumes, Cosméticos e Saneantes no uso das atribuições que lhe confere o art. 164, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art.1º** Cancelar os processos dos produtos de higiene pessoal, perfumes e cosméticos, conforme anexo.
+
+**Art. 3º** Esta Resolução entra em vigor na data de sua publicação.
+
+ITAMAR DE FALCO JÚNIOR
+
+## ANEXO
+
+NOME DA EMPRESA/ AUTORIZAÇÃO
+
+NOME DO PRODUTO E MARCA
+
+NUMERO DE PROCESSO
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+DIJANGA BEL AROME PERFUMES ECOSMETICOS LTDA ME/2.03058-8
+
+Álcool Gel 70% Bel Arome
+
+25351.194459/2020-68
+
+--------------------------------------
+
+A.J. DA SILVA COSMETICOS ME/ 2.03744-7
+
+BONNAHAIR GEL HIGIENIZANTE ANTISSÉPTICO PARA AS MÃOS
+
+25351.145466/2020-36
+
+--------------------------------------
+
+LABOTRAT INDUSTRIA DE COSMETICOS EIRELI/4.01484-2
+
+ÁLCOOL EM GEL ANTISSÉPTICO 70% - LABOTRAT
+
+25351.060432/2020-72
+
+--------------------------------------
+
+ANNE GLOBAL BEAUTY & TREND INDUSTRIA, COMERCIO, IMPORTACAO E EXPORTACAO LTDA /4.00138-1
+
+ÁLCOOL EM GEL ANTISSÉPTICO ACQUA CÔCO PROFESSIONAL
+
+25351.225407/2020-41
+
+--------------------------------------
+
+depimaxx cosmética ltda - epp /2.06101-4
+
+Álcool em Gel Higienizador Para as Mãos - Depimaxx
+
+25351.213054/2020-36
+
+--------------------------------------
+
+FRÂNRE DISTRIBUIDORA DE COSMÉTICOS COMÉRCIO E INDÚSTRIA LTDA/2.04647-9
+
+ALCOOL EM GEL PRO SAUDE 180G VANGARD
+
+25351.190484/2020-72
+
+--------------------------------------
+
+mmi indústria de cosméticos ltda. / 2.05027-3
+
+ÁLCOOL GEL 70% VOLER
+
+25351.213204/2020-10
+
+--------------------------------------
+
+MATRIX COMERCIAL DE COSMETICOS LTDA/ 4.01088-5
+
+ALCOOL GEL ANTISSÉPTICO
+
+25351.194442/2020-19
+
+--------------------------------------
+
+f b thomaz cosméticos - me/ 2.09446-6
+
+AllClean Gel Higienizante para Mãos Azurre Cosméticos
+
+25351.190530/2020-33
+
+--------------------------------------
+
+NANOMED - Nanotecnologia em Saúde e Bem-estar - EIRELi/4.00848-4
+
+Bem-me-fiz Higienizador de Mãos
+
+25351.201947/2020-39
+
+--------------------------------------
+
+GRESPI INDÚSTRIA DE COSMÉTICOS LTDA ME/2.05523-6
+
+Carnival Brazilian Protein Sarah K Professional Hair
+
+25351.418707/2019-38
+
+--------------------------------------
+
+SALVATORI INDUSTRIA E COMERCIO DE COSMETICOS LTDA ME/ 2.05218-3
+
+COND NATURAL MOLECULAR REALIGNMENT GOLD TANINO ORCHID
+
+25351.539973/2016-58
+
+--------------------------------------
+
+MARY HILL PERFUMES EIRELI/2.00971-1
+
+CONDICIONADOR CRESCE FIOS G HAIR
+
+25351.210943/2017-10
+
+-------------------------------------
+
+JOAO HENRIQUE SILVA BESSA E CIA LTDA EPP - EPP/2.05648-9
+
+GEL ANTISSÉPTICO - FASHION
+
+25351.186546/2020-41
+
+-------------------------------------
+
+GRAZIETE SOUZA DE MELO NUNES ME/2.08924-1
+
+GEL DO VOZÃO / KAPELLI
+
+25351.350467/2019-67
+
+-------------------------------------
+
+SALVATORI INDUSTRIA E COMERCIO DE COSMETICOS LTDA ME/ 2.05218-3
+
+GEL HIDRATANTE PARA AS MÃOS LAEVIA
+
+25351.194483/2020-05
+
+-------------------------------------
+
+NOVA KEFFA DISTRIBUIDORA EIRELI-ME/2.09398-1
+
+GEL HIGIENIZADOR HIDRALISE
+
+25351.163292/2020-93
+
+-------------------------------------
+
+SKILL-BROTHERS INDUSTRIA E COMERCIO LTDA EPP/2.01942-8
+
+GEL HIGIENIZADOR HIDRATANTE ACTUAL
+
+25351.213066/2020-61
+
+-------------------------------------
+
+BANDEIRA & CAVALCANTI INDÚSTRIA DE COSMÉTICOS LTDA/2.04077-0
+
+GEL HIGIENIZANTE PARA MÃOS - ÁLCOOL GEL
+
+25351.186598/2020-18
+
+-------------------------------------
+
+GRAZIETE SOUZA DE MELO NUNES ME/2.08924-1
+
+Gel Kapelli, Patricia Lobo, Vozão e Leão
+
+25351.208893/2020-32
+
+-------------------------------------
+
+L.B.C. - LABORATORIO BRASIL COSMETICOS LTDA - ME/2.06726-4
+
+GEL PARA AS MÃOS - ENVOKE
+
+25351.208945/2020-71
+
+-------------------------------------
+
+NATURAX INDUSTRIA E COMERCIO DE COSMETICOS LTDA/2.05105-2
+
+GEL POMADA CANELA DE VELHO 220G
+
+25351.076090/2019-79
+
+-------------------------------------
+
+HEQUILIBRIUM IND. E COMÉRCIO DE COSMÉTICO/2.05639-8
+
+HARINA ÁLCOOL GEL
+
+25351.239122/2016-13
+
+-------------------------------------
+
+Gurudeva Artesanatos e Incensos ltda./ 4.00176-2
+
+Incensos Bic Brand
+
+25351.821862/2018-57
+
+-------------------------------------
+
+KUSH DO BRASIL LIMITADA - EPP/2.03672-8
+
+Keratin Recovery - Truss
+
+25351.480846/2014-67
+
+-------------------------------------
+
+INSTITUTO BRASIL COSMÉTICOS INDÚSTRIA E COMÉRCIO LTDA - ME/2.03463-6
+
+LURELIA - SMART CURE ADVANCED TREATMENTS
+
+25351.403342/2019-47
+
+-------------------------------------
+
+CARLOS MAKOTO HAYAMA M.E./ 2.03752-4
+
+Mega Fio Alcool em Gel
+
+25351.167370/2020-29
+
+-------------------------------------
+
+Francefarma Indústria de Cosméticos ltda/ 2.07830-9
+
+MOPH DERME LOÇÃO OLEOSA
+
+25351.796963/2016-17
+
+-------------------------------------
+
+IBC INDÚSTRIA BRASILEIRA DE COSMÉTICOS LTDA - EPP/ 2.03889-9
+
+No Frizz Máscara Hidro Reconstrutora Hidratação Intensiva Botânica
+
+25351.302394/2018-16
+
+-------------------------------------
+
+THAIRYNE DA SILVA TEIXEIRA/2.08661-1
+
+PIELLIGEL GEL HIGIENIZADOR DE MÃOS
+
+25351.208127/2016-55
+
+-------------------------------------
+
+BION COSMÉTICA LTDA/2.04030-6
+
+PLANCTON GEL HIGIENIZANTE PARA AS MÃOS
+
+25351.171843/2020-92
+
+-------------------------------------
+
+MARCIA AURORA DE ALMEIDA ROMAN - ME/2.04145-4
+
+PREMIUM TANINO PLASTIE CONDICIONADOR REDUTOR DE VOLUME TANINO OMNIA 1LT
+
+25351.655384/2018-81
+
+-------------------------------------
+
+DNA COSMETICS INDÚSTRIA E COMÉRCIO LTDA/2.09676-1
+
+PRE-WORKOUT SERUN - BCLAR
+
+25351.168733/2019-18
+
+-------------------------------------
+
+J K COMÉRCIO E FABRICAÇÃO DE COSMÉTICOS LTDA./ 2.06083-2
+
+PRIMER SEM ÁCIDO PIU BELLA
+
+25351.045287/2019-66
+
+-------------------------------------
+
+B.E.G. INDUSTRIA E COMERCIO DE COSMETICOS EIRELI/2.08416-6
+
+PROTEÇÃO ANTISSÉPTICO SUPREME- JEPA 500ML
+
+25351.198273/2020-88
+
+-------------------------------------
+
+RANDOW COMERCIAL EIRELI - EPP/4.00600-6
+
+SATIN MAKE-UP BASE
+
+25351.379945/2019-11
+
+-------------------------------------
+
+BELLA-QUIMICA COMERCIO E INDUSTRIA LTDA ME/2.05322-1
+
+SATIVA - CREME FACIAL
+
+25351.519072/2019-95
+
+-------------------------------------
+
+BELLA-QUIMICA COMERCIO E INDUSTRIA LTDA ME/2.05322-1
+
+SATIVA - MÁSCARA
+
+25351.519043/2019-23
+
+SATIVA - SABONETE EM ÓLEO
+
+25351.519074/2019-84
+
+-------------------------------------
+
+BRASIL ART & CORES INDUSTRIA COMERCIO IMPORTAÇÃO E EXPORTAÇÃO LTDA - EPP/2.07176-1
+
+PHMB SOLUÇÃO 0,2% MASTER MED
+
+25351.406233/2019-81
+
+-------------------------------------
+
+VITORIA FACE COMERCIO DE COSMETICOS EIRELI/4.01181-5
+
+Varigold
+
+25351.006823/2020-41
+
+-------------------------------------
+
+GLEISMI INDÚSTRIA DE COSMÉTICOS LTDA/2.02983-6
+
+VARIGOLD CREME BIOFUNCIONAL 90G
+
+25351.022812/2018-24
+
+-------------------------------------
+
+REVECOLOR INDUSTRIA COMERCIO E DISTRIBUIDORA DE TINTAS EIRELI/4.01511-5
+
+ÁLCOOL GEL HIGIENIZADOR DE MÃOS MAR CLEAN
+
+25351.171620/2020-25
+
+-------------------------------------
+
+EXTRATO FLORA INDÚSTRIA E COMÉRCIO DE CORRELATOS, COSMÉTICOS, EPIS E SANEANTES LTDA - ME/2.02690-3
+
+EXTRA GEL EXTRATOPHLORA - GEL HIGIENIZADOR E HIDRATANTE
+
+25351.227500/2010-75
+
+-------------------------------------
+
+EXAT BEL INDÚSTRIA E COMÉRCIO DE COSMÉTICOS LTDA ME./ 2.03487-0
+
+GEL HIGIENIZANTE PARA MÃOS TROIA CARE
+
+25351.171790/2020-18
+
+-------------------------------------
+
+CONDOR BRASIL INDÚSTRIA, COMÉRCIO E TRANSPORTES DE COSMÉTICOS EIRELI - EPP/2.03846-0
+
+GEL PARA HIGIENE DAS MÃOS NUPILL FIRMNESS INTENSIVE
+
+25351.158865/2019-23
+
+-------------------------------------
+
+V M R Vianda LTDA me/4.00390-1
+
+Condicionador Cachos Perfeitos Be Like Cosmetics
+
+25351.353405/2019-15
+
+-------------------------------------
+
+NOELMA SIMARA RIBEIRO GAMA/2.07440-1
+
+ALIZAMENTO ORGÂNICO MATIZANTE SHANTY
+
+25351.145235/2020-22
+
+ALIZAMENTO ORGÂNICO SHANTY
+
+25351.145550/2020-50
+
+ESCOVA DEFINITIVA MATIZANTE SHANTY
+
+25351.145551/2020-02
+
+ESCOVA DEFINITIVA SHANTY
+
+25351.145552/2020-49
+
+------------------------------------
+
+BELLA-QUIMICA COMERCIO E INDUSTRIA LTDA ME/2.05322-1
+
+FASHION - SELANTE POTENCIALIZADOR EM CREME - YBERA
+
+25351.330071/2019-01
+
+------------------------------------
+
+RH COSMETICOS LTDA/ 2.03937-4
+
+FOREVER LISS - Realinhamento Capilar
+
+25351.619685/2019-21
+
+------------------------------------
+
+FEITO BRASIL INDUSTRIA DE PRODUTOS ARTESANAIS LTDA - ME/2.04287-5
+
+Gel Bronzeador Mark Bronze
+
+25351.734925/2018-36
+
+------------------------------------
+
+MAXI HAIR COSMÉTICOS LTDA - ME/2.05035-1
+
+GS LISOS MÁSCARA CAPILAR REDUTORA DISCIPLINANTE
+
+25351.254143/2019-07
+
+------------------------------------
+
+MARY HILL PERFUMES EIRELI/2.00971-1
+
+INOAR LISO MÁGICO PROGRESSIVO FLUIDO TERMOATIVADO
+
+25351.784747/2018-94
+
+------------------------------------
+
+UBER CIÊNCIA E TECNOLOGIA FARMACÊUTICA LTDA ME/2.08634-9
+
+BÁLSAMO CANELA DE VELHO
+
+25351.649154/2017-31
+
+------------------------------------
+
+Herbamed Laboratorio Nutraceutico Ltda ME/2.07518-2
+
+Balsamo Supremo - HERBAMED
+
+25351.604176/2015-73
+
+------------------------------------
+
+ATIMOFIX INDUSTRIA E COMERCIO LTDA/2.05567-9
+
+GEL HIGIENIZADOR STORK
+
+25351.540779/2019-61
+
+------------------------------------
+
+SAN JULLY INDÚSTRIA E COMÉRCIO DE COSMÉTICOS LTDA/2.04579-4
+
+Gel Massageador Canela de Velho com Sebo de Carneiro - San'Jully
+
+25351.411200/2018-72
+
+------------------------------------
+
+BELLA-QUIMICA COMERCIO E INDUSTRIA LTDA ME/ 2.05322-1
+
+SATIVA - CONDICIONADOR
+
+25351.519073/2019-30
+
+SATIVA - CREME CORPORAL
+
+25351.519060/2019-61
+
+SATIVA - ÓLEO
+
+25351.519174/2019-19
+
+SATIVA - SHAMPOO
+
+25351.519207/2019-12
+
+------------------------------------
+
+DUDAMAR INDUSTRIA E COMERCIO DE COSMETICOS IMP. E EXP. LTDA - EPP/2.09183-7
+
+PROGRESSIVA MASCULINA DON JUAN BARBA FORTE
+
+25351.376332/2017-88
+
+FELPS XBTX DE OKRA COMPLEXO HIDRATANTE
+
+25351.739674/2019-67
+
+------------------------------------
+
+B & F INDUSTRIA E COMERCIO DE COSMETICOS LTDA - ME/2.06468-3
+
+XÔ PIOLHO BLISS
+
+25351.306832/2019-04
+
+------------------------------------
+
+BELA E CHIC INDUSTRIA E COM. DE COSMETICOS ESPECIAIS LTDA/2.06960-1
+
+GLOSS MURUMURU ACTIVE LISS 2F
+
+25351.356683/2019-16
+
+------------------------------------
+
+MARY HILL PERFUMES EIRELI/2.00971-1
+
+INOAR BRAZILIAN NANO KERATIN
+
+25351.685649/2019-56
+
+INOAR BRAZILIAN TANINO KERATIN
+
+25351.685506/2019-44
+
+------------------------------------
+
+IVANI APARECIDA SOARES DE ANDRADE BATISTA/2.03213-2
+
+MASCARA RECOSNTRUTORA ARKLINE SEMPRE DIVINA
+
+25351.605640/2018-99
+
+------------------------------------
+
+VIDELLI INDÚSTRIA DE PRODUTOS COSMÉTICOS LTDA/2.04642-1
+
+GEL DE CONTATO VIDELLI 5L
+
+25351.320902/2015-91
+
+------------------------------------
+
+LABTERAPI - LABORATORIO DE PRODUTOS NATURAIS EIRELI/2.07899-9
+
+BRUMA ROSE GOLD BOCA ROSA BEAUTY BY PAYOT
+
+25351.623514/2019-05
+
+------------------------------------
+
+FRIELO DO BRASIL INDUSTRIA E COMERCIO DE COSMETICOS LTDA - ME/2.06637-7
+
+LISO PERFEITO NUANCE PROFESSIONAL
+
+25351.612566/2017-85
+
+VELOX APIOS COSMETICOS
+
+25351.200564/2019.18
+
+RECONSTRUTOR CAPILAR UNIQUE SOUTHLISS COSMETICS
+
+25351.295258/2016-85
+
+ECOKERATIN BRAZILIAN MIRACLE SENSES PROFISSIONAL
+
+25351.143171/2018-19
+
+GO STRAIGHT TREATMENT ANNAZ PROFESSIONAL
+
+25351.080995/2017-43
+
+LEAVE-IN BIO RESTORE SENSES PROFISSIONAL
+
+2535.1280271/2019-06
+
+LEAVE-IN BIOPLASTIA CAPILAR INFINITECH PROFISSIONAL
+
+25351.572896/2018-11
+
+LISO EM CASA CAPELLI PROFESSIONAL
+
+25351.168709/2019-71
+
+LISO PERFEITO NUANCE PROFESSIONAL
+
+25351.612566/2017-85
+
+MÁSCARA CAPILAR SEVEN EVOLUTION PROFISSIONAL
+
+25351.465433/2015-35
+
+MÁSCARA DE TRATAMENTO CAPILAR CRESCE CABELO MAJUHAIR COSMETICS
+
+25351.440323/2017- 98
+
+MÁSCARA DESMAIA CABELO ECOSIX PROFESSIONAL
+
+25351.201653/2017-91
+
+MÁSCARA DESMAIA CABELO LET ME BE PROSALON PROFESSIONAL
+
+25351.466953/2017-17
+
+MÁSCARA HAIR WEAVER DLX PROFESSIONAL
+
+25351.148090/2017-87
+
+MÁSCARA RECONSTRUTOR OURO BLOND OURO BRASIL COSMÉTICOS
+
+25351.225069/2019-11
+
+MÁSCARA RECOVERY MASK LET ME BE PROFESSIONAL
+
+2535.1090607/2019-32
+
+MÁSCARA ULTRA HIDRATANTE DESMAIA CABELO AC COSMÉTICOS
+
+25351.296916/2017-99
+
+MÁSCARA ULTRA HIDRATANTE DESMAIA CABELO SOUTHLISS COSMETICS
+
+25351.488017/2016-30
+
+MAXIMUM STRAIGHTENER KERA COFFEE VEGAN BEOX PROFESSIONAL
+
+25351.240378/2018-22
+
+RECONSTRUTOR ANTI-FRIZZ QUERO LISO PROFISSIONAL
+
+25351.481040/2017-70
+
+RECONSTRUTOR CAPILAR 24K TANINO PROTEIN FIT COSMETICS PROFISSIONAL
+
+25351.392383/2019-09
+
+RECONSTRUTOR CAPILAR AMAZON OIL FIT COSMETICS PROFISSIONAL
+
+25351.171924/2018-78
+
+RECONSTRUTOR CAPILAR BLOND ECOSIX PROFESSIONAL 25351.667603/2017-26
+
+RECONSTRUTOR CAPILAR MAGIC SMOOTH HAIR PRINCESS PROFESSIONAL
+
+25351.326113/2019-00
+
+RECONSTRUTOR CAPILAR ORGANYC SYSTEM UNIQUE SALLES PROFESSIONAL
+
+25351.211405/2016-93
+
+RECONSTRUTOR CAPILAR ÚNIKA SOYÈ PROFESSIONNEL
+
+25351.150223/2018-03
+
+RECONSTRUTOR CAPILAR UNIQUE BLONDE NUANCE PROFESSIONAL
+
+25351.642476/2018-09
+
+RECONSTRUTOR CAPILAR UNIQUE EXTREME AC HAIR PROFESSIONAL
+
+25351.175452/2018-22
+
+RECONSTRUTOR CAPILAR UNIQUE EXTREME AMAISLISS AMAIS PROFISSIONAL
+
+25351.673534/2018-38
+
+RECONSTRUTOR CAPILAR UNIQUE EXTREME M-HAIR
+
+25351.187325/2019-57
+
+RECONSTRUTOR CAPILAR UNIQUE SOUTHLISS COSMETICS
+
+25351.295258/2016-85
+
+RECONSTRUTOR PRÉ-RELAXAMENTO HIGH TECH PROFISSIONAL
+
+25351.481432/2016-44
+
+SUPRA BTOX LIFTING CAPILAR SUPRA HAIR PROFESSIONAL
+
+25351.200508/2019-75
+
+UNIQUE REPAIR SYSTEM LIKE LISS PROFESSIONAL
+
+25351.066695/2017-13
+
+------------------------------------
+
+FIGUEIRA E FELICIANO INDUSTRIA DE COSMETICOS LTDA/2.08371-0
+
+SELANTE TÉRMICO ORGÂNICO SOPHIE PROFISSIONAL
+
+25351.482553/2019-38
+
+LOOK PRIME BOTOX MATIZADOR CLARTÉ BLOND
+
+25351.398227/2016-84
+
+------------------------------------
+
+LEMOS & RAGO LTDA/2.03630-2
+
+GEL HIGIENIZANTE - MÃOS LIMPAS
+
+25351.069401/2019-43
+
+------------------------------------
+
+PERFUMARIA ELANS IND COM EXP E IMP LTDA/2002744
+
+LET ME BE EMULSÃO CONDICIONADORA
+
+25351.750332/2015-58
+
+LET ME BE PRO REPAIR ULTRA MASK
+
+25351.185225/2018-13
+
+------------------------------------
+
+ITC COSMÉTICOS LTDA - EPP/2085633
+
+MÁSCARA RECONSTRUTORA SELANTE - FOREVER LISS
+
+25351.315295/2019-85
+
+------------------------------------
+
+AM MARQUES COSMÉTICOS/4009888
+
+ÁLCOOL GEL 70 ANTI-SÉPTICO GEL
+
+25351.153060/2020-27
+
+------------------------------------
+
+MONY INDUSTRIA DE COSMÉTICOS EIRELI - EPP/2097812
+
+ÁLCOOL EM GEL HIGIENIZADOR DE MÃOS ZOEZUP
+
+25351.208980/2020-90
+
+------------------------------------
+
+VITAESSENCIA INDUSTRIA E COMERCIO DE COSMETICOS LTDA/2053266 -
+
+BOTOX REDUTOR DE VOLUME - BIO BRASIL
+
+25351.344540/2020-03
+
+------------------------------------

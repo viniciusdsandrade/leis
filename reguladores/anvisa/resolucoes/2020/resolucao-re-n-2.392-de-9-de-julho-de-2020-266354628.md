@@ -12,12 +12,113 @@ edicao: "132"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-2.392-de-9-de-julho-de-2020-266354628"
 sha256_html_fonte: 612c4a54676198406637ff3ca6cfe8e66cb03e808a07a49f89f45839423a99ee
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 2.392, DE 9 DE JULHO DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE Nº 2.392, DE 9 DE JULHO DE 2020</p><p class="dou-paragraph" >O Gerente-Geral de Medicamentos e Produtos Biológicos, no uso das atribuições que lhe confere o art. 130, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art. 1º Indeferir petições relacionadas à Gerência-Geral de Medicamentos, conforme anexo.</p><p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">GUSTAVO MENDES LIMA SANTOS</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >NOME DA EMPRESA CNPJ</p><p class="dou-paragraph" >PRINCIPIO(S) ATIVO(S)</p><p class="dou-paragraph" >NOME DO MEDICAMENTO NUMERO DO PROCESSO VENCIMENTO DO REGISTRO</p><p class="dou-paragraph" >ASSUNTO DA PETIÇÃO EXPEDIENTE</p><p class="dou-paragraph" >NUMERO DE REGISTRO VALIDADE</p><p class="dou-paragraph" >APRESENTAÇÃO DO PRODUTO</p><p class="dou-paragraph" >PRINCIPIO(S) ATIVO(S)</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >ACCORD FARMACÊUTICA LTDA 64171697000146</p><p class="dou-paragraph" >fulvestranto 25351.188595/2019-85</p><p class="dou-paragraph" >155 GENERICO - REGISTRO DE MEDICAMENTO 0289491/19-2</p><p class="dou-paragraph" >50 MG / ML SOL INJ IM CT SER VD TRANS PREENCH DESCART X 5 ML + AGULHA</p><p class="dou-paragraph" >50 MG/ML SOL INJ IM CT 2 SER VD TRANS PREENCH DESCART X 5 ML + 2 AGULHA</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >AIRELA INDÚSTRIA FARMACÊUTICA LTDA. 01858973000129</p><p class="dou-paragraph" >HARPAGOPHYTUM PROCUMBENS (BURCH.) DC. EX MEISSN.</p><p class="dou-paragraph" >RUBOREN 25351.049170/2003-94 12/2028</p><p class="dou-paragraph" >10690 PRODUTO TRADICIONAL FITOTERÁPICO - RENOVAÇÃO DE REGISTRO DE MEDICAMENTO 0455788/18-3</p><p class="dou-paragraph" >1.4493.0035.001-9 24 Meses</p><p class="dou-paragraph" >350 MG CAP GEL DURA CT BL AL PLAS INC X 45</p><p class="dou-paragraph" >1.4493.0035.002-7 24 Meses</p><p class="dou-paragraph" >350 MG CAP GEL DURA CT BL AL PLAS INC X 60</p><p class="dou-paragraph" >VITEX AGNUS-CASTUS L.</p><p class="dou-paragraph" >NORMACICLO 25351.049190/2003-65 01/2029</p><p class="dou-paragraph" >10690 PRODUTO TRADICIONAL FITOTERÁPICO - RENOVAÇÃO DE REGISTRO DE MEDICAMENTO 0547618/18-6</p><p class="dou-paragraph" >1.4493.0039.001-0 24 Meses</p><p class="dou-paragraph" >40 MG CAP GEL DURA CT BL AL PLAS INC X 30</p><p class="dou-paragraph" >1.4493.0039.002-9 24 Meses</p><p class="dou-paragraph" >40 MG CAP GEL DURA CT BL AL PLAS INC X 45</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >BLAU FARMACÊUTICA S.A. 58430828000160</p><p class="dou-paragraph" >cloridrato de doxorrubicina 25351.324272/2020-03</p><p class="dou-paragraph" >155 GENERICO - REGISTRO DE MEDICAMENTO 1231587/20-7</p><p class="dou-paragraph" >2 MG/ML SOL INJ IV/IVES CT FA VD TRANS X 5 ML</p><p class="dou-paragraph" >2 MG/ML SOL INJ IV/IVES CT FA VD TRANS X 25 ML</p><p class="dou-paragraph" >2 MG/ML SOL INJ IV/IVES CT 10 FA VD TRANS X 25 ML</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >MJM PRODUTOS FARMACEUTICOS E DE RADIOPROTEÇÃO LTDA 04891262000144</p><p class="dou-paragraph" >TIROCTREOTIDA HINIC</p><p class="dou-paragraph" >RPHNET 25351.381395/2015-23</p><p class="dou-paragraph" >10363 RADIOFÁRMACO - REGISTRO DE MEDICAMENTO RADIOFÁRMACO COMPONENTE NÃO RADIOATIVO PARA MARCAÇÃO 0550868/15-1</p><p class="dou-paragraph" >20 μG PO LIOF SOL INJ CT FA VC TRANS + SOL TAMPÃO FA TRANS X 1,55ML</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >ZYDUS NIKKHO FARMACÊUTICA LTDA 05254971000181</p><p class="dou-paragraph" >tadalafila 25351.760967/2014-69</p><p class="dou-paragraph" >155 GENERICO - REGISTRO DE MEDICAMENTO 1119796/14-0</p><p class="dou-paragraph" >20 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 2</p><p class="dou-paragraph" >20 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 8</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 2.392, DE 9 DE JULHO DE 2020
 
+O Gerente-Geral de Medicamentos e Produtos Biológicos, no uso das atribuições que lhe confere o art. 130, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º** Indeferir petições relacionadas à Gerência-Geral de Medicamentos, conforme anexo.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+GUSTAVO MENDES LIMA SANTOS
+
+## ANEXO
+
+NOME DA EMPRESA CNPJ
+
+PRINCIPIO(S) ATIVO(S)
+
+NOME DO MEDICAMENTO NUMERO DO PROCESSO VENCIMENTO DO REGISTRO
+
+ASSUNTO DA PETIÇÃO EXPEDIENTE
+
+NUMERO DE REGISTRO VALIDADE
+
+APRESENTAÇÃO DO PRODUTO
+
+PRINCIPIO(S) ATIVO(S)
+
+----------------------------
+
+ACCORD FARMACÊUTICA LTDA 64171697000146
+
+fulvestranto 25351.188595/2019-85
+
+155 GENERICO - REGISTRO DE MEDICAMENTO 0289491/19-2
+
+50 MG / ML SOL INJ IM CT SER VD TRANS PREENCH DESCART X 5 ML + AGULHA
+
+50 MG/ML SOL INJ IM CT 2 SER VD TRANS PREENCH DESCART X 5 ML + 2 AGULHA
+
+----------------------------
+
+AIRELA INDÚSTRIA FARMACÊUTICA LTDA. 01858973000129
+
+HARPAGOPHYTUM PROCUMBENS (BURCH.) DC. EX MEISSN.
+
+RUBOREN 25351.049170/2003-94 12/2028
+
+10690 PRODUTO TRADICIONAL FITOTERÁPICO - RENOVAÇÃO DE REGISTRO DE MEDICAMENTO 0455788/18-3
+
+1.4493.0035.001-9 24 Meses
+
+350 MG CAP GEL DURA CT BL AL PLAS INC X 45
+
+1.4493.0035.002-7 24 Meses
+
+350 MG CAP GEL DURA CT BL AL PLAS INC X 60
+
+VITEX AGNUS-CASTUS L.
+
+NORMACICLO 25351.049190/2003-65 01/2029
+
+10690 PRODUTO TRADICIONAL FITOTERÁPICO - RENOVAÇÃO DE REGISTRO DE MEDICAMENTO 0547618/18-6
+
+1.4493.0039.001-0 24 Meses
+
+40 MG CAP GEL DURA CT BL AL PLAS INC X 30
+
+1.4493.0039.002-9 24 Meses
+
+40 MG CAP GEL DURA CT BL AL PLAS INC X 45
+
+----------------------------
+
+BLAU FARMACÊUTICA S.A. 58430828000160
+
+cloridrato de doxorrubicina 25351.324272/2020-03
+
+155 GENERICO - REGISTRO DE MEDICAMENTO 1231587/20-7
+
+2 MG/ML SOL INJ IV/IVES CT FA VD TRANS X 5 ML
+
+2 MG/ML SOL INJ IV/IVES CT FA VD TRANS X 25 ML
+
+2 MG/ML SOL INJ IV/IVES CT 10 FA VD TRANS X 25 ML
+
+----------------------------
+
+MJM PRODUTOS FARMACEUTICOS E DE RADIOPROTEÇÃO LTDA 04891262000144
+
+TIROCTREOTIDA HINIC
+
+RPHNET 25351.381395/2015-23
+
+10363 RADIOFÁRMACO - REGISTRO DE MEDICAMENTO RADIOFÁRMACO COMPONENTE NÃO RADIOATIVO PARA MARCAÇÃO 0550868/15-1
+
+20 μG PO LIOF SOL INJ CT FA VC TRANS + SOL TAMPÃO FA TRANS X 1,55ML
+
+----------------------------
+
+ZYDUS NIKKHO FARMACÊUTICA LTDA 05254971000181
+
+tadalafila 25351.760967/2014-69
+
+155 GENERICO - REGISTRO DE MEDICAMENTO 1119796/14-0
+
+20 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 2
+
+20 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 8

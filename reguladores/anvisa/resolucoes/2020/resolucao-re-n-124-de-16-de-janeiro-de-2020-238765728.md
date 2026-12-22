@@ -12,12 +12,183 @@ edicao: "13"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-124-de-16-de-janeiro-de-2020-238765728"
 sha256_html_fonte: d44cfd1e42027cc31b30ddf55980811b67275cc2c032e753a3211eb0bdd8175f
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 124, DE 16 DE JANEIRO DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE Nº 124, DE 16 DE JANEIRO DE 2020</p><p class="dou-paragraph" >O Gerente-Geral de Portos, Aeroportos, Fronteiras e Recintos Alfandegados, Substituto, no uso das atribuições que lhe confere o art. 189, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, e ainda amparado pela Resolução da Diretoria Colegiada - RDC nº 345, de 16 de dezembro de 2002, resolve:</p><p class="dou-paragraph" >Art. 1º Conceder autorização de funcionamento de empresas prestadoras de serviços de interesse da saúde pública, em conformidade com o disposto no anexo.</p><p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p><p class="dou-paragraph" ></p><p class="assina">Mateus Rodrigues Cerqueira</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >EMPRESA: SERVICE LOCAÇÕES E SERVIÇOS EIRELI</p><p class="dou-paragraph" >ENDEREÇO: RUA 2B S/Nº 11, SETOR II, QUADRA 003, LOTE 20A</p><p class="dou-paragraph" >BAIRRO: CIVIT II</p><p class="dou-paragraph" >MUNICÍPIO: SERRA</p><p class="dou-paragraph" >UF: ES</p><p class="dou-paragraph" >CEP: 29168-068</p><p class="dou-paragraph" >CNPJ: 18.160.661/0001-40</p><p class="dou-paragraph" >PROCESSO: 25748.642094/2019-02 (EXP. 3052700/19-7)</p><p class="dou-paragraph" >AUTORIZ/MS: 9.09070-3</p><p class="dou-paragraph" >ÁREA: PAF</p><p class="dou-paragraph" >ATIVIDADE: Prestação de serviço de limpeza e recolhimento de resíduos resultantes do tratamento de águas servidas e dejetos em terminais portuários e aeroportuários, de cargas e viajantes, terminais aduaneiros de uso público, estações e passagens de fronteira.</p><p class="dou-paragraph" ></p><p class="dou-paragraph" >----------------------------------------------------------</p><p class="dou-paragraph" ></p><p class="dou-paragraph" >EMPRESA: BWL SHIPPING E LOGISTICA LTDA.</p><p class="dou-paragraph" >ENDEREÇO: R. PAIS LEME, Nº 215, ANDAR 16, CONJ1618, THERA FARIA LIMA</p><p class="dou-paragraph" >BAIRRO: PINHEIROS</p><p class="dou-paragraph" >MUNICÍPIO: SÃO PAULO</p><p class="dou-paragraph" >UF: SP</p><p class="dou-paragraph" >CEP: 05.424-150</p><p class="dou-paragraph" >CNPJ: 17.165.658/0001-56</p><p class="dou-paragraph" >PROCESSO: 25767.706806/2019-92 (EXP: 3395456/19-9)</p><p class="dou-paragraph" >AUTORIZ/MS: 9.09061-2</p><p class="dou-paragraph" >ÁREA: PAF</p><p class="dou-paragraph" >ATIVIDADE: prestação de serviço de administração ou representação de negócios, em nome do representante legal ou responsável direto por embarcação, tomando as providências necessárias ao seu despacho em portos organizados e terminais aquaviários instalados no território nacional.</p><p class="dou-paragraph" ></p><p class="dou-paragraph" >----------------------------------------------------------</p><p class="dou-paragraph" ></p><p class="dou-paragraph" >EMPRESA: ALEX ALONSO GIL ALUGUEL DE EQUIPAMENTOS E SERVIÇOS DE ENGENHARIA</p><p class="dou-paragraph" >ENDEREÇO: RUA OTRANTO, 109</p><p class="dou-paragraph" >BAIRRO: VIGÁRIO GERAL</p><p class="dou-paragraph" >MUNICÍPIO: RIO DE JANEIRO</p><p class="dou-paragraph" >UF: RIO DE JANEIRO</p><p class="dou-paragraph" >CEP: 21.241-090</p><p class="dou-paragraph" >CNPJ: 31.371.546/0001-82</p><p class="dou-paragraph" >PROCESSO: 25752.602101/2019-66 (EXP: 2519656/19-1)</p><p class="dou-paragraph" >AUTORIZ/MS: 9.09071-7</p><p class="dou-paragraph" >ÁREA: PAF</p><p class="dou-paragraph" >ATIVIDADE: prestação de serviço de limpeza e recolhimento de resíduos resultantes do tratamento de águas servidas e dejetos em terminais aquaviários, portos organizados, aeroportos, postos de fronteiras e recintos alfandegados.</p><p class="dou-paragraph" ></p><p class="dou-paragraph" >----------------------------------------------------------</p><p class="dou-paragraph" ></p><p class="dou-paragraph" >EMPRESA: M.R. ALIMENTAÇÃO INDUSTRIAL LTDA.</p><p class="dou-paragraph" >ENDEREÇO: RUA OSWALDO BARCELOS DE ANDRADE, 153</p><p class="dou-paragraph" >BAIRRO: CODIM</p><p class="dou-paragraph" >MUNICÍPIO: CAMPOS DOS GOYTACAZES</p><p class="dou-paragraph" >UF: RIO DE JANEIRO</p><p class="dou-paragraph" >CEP: 28.090-460</p><p class="dou-paragraph" >CNPJ: 05.911.108/0018-06</p><p class="dou-paragraph" >PROCESSO: 25752.525047/2019-28 (EXP: 2146014/19-1)</p><p class="dou-paragraph" >AUTORIZ/MS: 9.09072-1</p><p class="dou-paragraph" >ÁREA: PAF</p><p class="dou-paragraph" >ATIVIDADE: prestação de serviço de limpeza, desinfecção ou descontaminação de superfícies de veículos terrestres em trânsito por postos de fronteira, aeronaves, embarcações, terminais aquaviários, portos organizados, aeroportos, postos de fronteiras e recintos alfandegados.</p><p class="dou-paragraph" ></p><p class="dou-paragraph" >----------------------------------------------------------</p><p class="dou-paragraph" ></p><p class="dou-paragraph" >EMPRESA: INSETFACIL CONTROLE DE VETORES E PRAGAS LTDA.</p><p class="dou-paragraph" >ENDEREÇO: RUA LARGO BARÃO DE MAUÁ, 2 LOJA</p><p class="dou-paragraph" >BAIRRO: CAMPOS ELÍSEOS</p><p class="dou-paragraph" >MUNICÍPIO: DUQUE DE CAXIAS</p><p class="dou-paragraph" >UF: RIO DE JANEIRO</p><p class="dou-paragraph" >CEP: 25.225-000</p><p class="dou-paragraph" >CNPJ: 04.591.207/0001-39</p><p class="dou-paragraph" >PROCESSO: 25752.693456/2019-56 (EXP: 3323505/19-8)</p><p class="dou-paragraph" >AUTORIZ/MS: 9.09074-8</p><p class="dou-paragraph" >ÁREA: PAF</p><p class="dou-paragraph" >ATIVIDADE: prestação de serviço de limpeza, desinfecção ou descontaminação de superfícies de veículos terrestres em trânsito por postos de fronteira, aeronaves, embarcações, terminais aquaviários, portos organizados, aeroportos, postos de fronteiras e recintos alfandegados.</p><p class="dou-paragraph" ></p><p class="dou-paragraph" >----------------------------------------------------------</p><p class="dou-paragraph" ></p><p class="dou-paragraph" >EMPRESA: MED MAIS SOLUÇÕES EM SERVIÇOS ESPECIAIS EIRELI</p><p class="dou-paragraph" >ENDEREÇO: ROD MG-010, KM 09 - TPS1</p><p class="dou-paragraph" >BAIRRO: AEROPORTO</p><p class="dou-paragraph" >CIDADE: CONFINS</p><p class="dou-paragraph" >UF: MG</p><p class="dou-paragraph" >CEP: 33.500-000</p><p class="dou-paragraph" >CNPJ: 09.557.452/0012-04</p><p class="dou-paragraph" >PROCESSO Nº: 25761.037859/2019-10 (EXP: 0058178/19-0)</p><p class="dou-paragraph" >AUTORIZ/MS: 9.09073-4</p><p class="dou-paragraph" >ÁREA: PAF</p><p class="dou-paragraph" >ATIVIDADE: prestação de Serviço de Prestar Serviço de Serviço de Atendimento Médico em estações e passagens de fronteiras e terminais alfandegados para uso público</p><p class="dou-paragraph" ></p><p class="dou-paragraph" >----------------------------------------------------------</p><p class="dou-paragraph" ></p><p class="dou-paragraph" >EMPRESA: AGROCEAN - FUMIGAÇÕES INSPEÇÕES AGRÍCOLAS LTDA.</p><p class="dou-paragraph" >ENDEREÇO: AV. AFONSO PENA, Nº 808</p><p class="dou-paragraph" >BAIRRO: APARECIDA</p><p class="dou-paragraph" >MUNICÍPIO: SANTOS</p><p class="dou-paragraph" >UF: SP</p><p class="dou-paragraph" >CEP: 11.020-004</p><p class="dou-paragraph" >CNPJ: 03.738.912/0001-53</p><p class="dou-paragraph" >PROCESSO: 25767.522775/2019-19 (EXP: 2138128/19-3)</p><p class="dou-paragraph" >AUTORIZ/MS: 9.09076-5</p><p class="dou-paragraph" >ÁREA: PAF</p><p class="dou-paragraph" >ATIVIDADE: prestação de serviço de limpeza, desinfecção e descontaminação de superfícies de Aeronaves, Veículos Terrestres em trânsito por estações e passagens de fronteira, Embarcações, terminais portuários e aeroportuários de cargas e viajantes, terminais aduaneiros de uso público e estação e passagem de fronteiras.</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 124, DE 16 DE JANEIRO DE 2020
 
+O Gerente-Geral de Portos, Aeroportos, Fronteiras e Recintos Alfandegados, Substituto, no uso das atribuições que lhe confere o art. 189, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, e ainda amparado pela Resolução da Diretoria Colegiada - RDC nº 345, de 16 de dezembro de 2002, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º** Conceder autorização de funcionamento de empresas prestadoras de serviços de interesse da saúde pública, em conformidade com o disposto no anexo.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+Mateus Rodrigues Cerqueira
+
+## ANEXO
+
+EMPRESA: SERVICE LOCAÇÕES E SERVIÇOS EIRELI
+
+ENDEREÇO: RUA 2B S/Nº 11, SETOR II, QUADRA 003, LOTE 20A
+
+BAIRRO: CIVIT II
+
+MUNICÍPIO: SERRA
+
+UF: ES
+
+CEP: 29168-068
+
+CNPJ: 18.160.661/0001-40
+
+PROCESSO: 25748.642094/2019-02 (EXP. 3052700/19-7)
+
+AUTORIZ/MS: 9.09070-3
+
+ÁREA: PAF
+
+ATIVIDADE: Prestação de serviço de limpeza e recolhimento de resíduos resultantes do tratamento de águas servidas e dejetos em terminais portuários e aeroportuários, de cargas e viajantes, terminais aduaneiros de uso público, estações e passagens de fronteira.
+
+----------------------------------------------------------
+
+EMPRESA: BWL SHIPPING E LOGISTICA LTDA.
+
+ENDEREÇO: R. PAIS LEME, Nº 215, ANDAR 16, CONJ1618, THERA FARIA LIMA
+
+BAIRRO: PINHEIROS
+
+MUNICÍPIO: SÃO PAULO
+
+UF: SP
+
+CEP: 05.424-150
+
+CNPJ: 17.165.658/0001-56
+
+PROCESSO: 25767.706806/2019-92 (EXP: 3395456/19-9)
+
+AUTORIZ/MS: 9.09061-2
+
+ÁREA: PAF
+
+ATIVIDADE: prestação de serviço de administração ou representação de negócios, em nome do representante legal ou responsável direto por embarcação, tomando as providências necessárias ao seu despacho em portos organizados e terminais aquaviários instalados no território nacional.
+
+----------------------------------------------------------
+
+EMPRESA: ALEX ALONSO GIL ALUGUEL DE EQUIPAMENTOS E SERVIÇOS DE ENGENHARIA
+
+ENDEREÇO: RUA OTRANTO, 109
+
+BAIRRO: VIGÁRIO GERAL
+
+MUNICÍPIO: RIO DE JANEIRO
+
+UF: RIO DE JANEIRO
+
+CEP: 21.241-090
+
+CNPJ: 31.371.546/0001-82
+
+PROCESSO: 25752.602101/2019-66 (EXP: 2519656/19-1)
+
+AUTORIZ/MS: 9.09071-7
+
+ÁREA: PAF
+
+ATIVIDADE: prestação de serviço de limpeza e recolhimento de resíduos resultantes do tratamento de águas servidas e dejetos em terminais aquaviários, portos organizados, aeroportos, postos de fronteiras e recintos alfandegados.
+
+----------------------------------------------------------
+
+EMPRESA: M.R. ALIMENTAÇÃO INDUSTRIAL LTDA.
+
+ENDEREÇO: RUA OSWALDO BARCELOS DE ANDRADE, 153
+
+BAIRRO: CODIM
+
+MUNICÍPIO: CAMPOS DOS GOYTACAZES
+
+UF: RIO DE JANEIRO
+
+CEP: 28.090-460
+
+CNPJ: 05.911.108/0018-06
+
+PROCESSO: 25752.525047/2019-28 (EXP: 2146014/19-1)
+
+AUTORIZ/MS: 9.09072-1
+
+ÁREA: PAF
+
+ATIVIDADE: prestação de serviço de limpeza, desinfecção ou descontaminação de superfícies de veículos terrestres em trânsito por postos de fronteira, aeronaves, embarcações, terminais aquaviários, portos organizados, aeroportos, postos de fronteiras e recintos alfandegados.
+
+----------------------------------------------------------
+
+EMPRESA: INSETFACIL CONTROLE DE VETORES E PRAGAS LTDA.
+
+ENDEREÇO: RUA LARGO BARÃO DE MAUÁ, 2 LOJA
+
+BAIRRO: CAMPOS ELÍSEOS
+
+MUNICÍPIO: DUQUE DE CAXIAS
+
+UF: RIO DE JANEIRO
+
+CEP: 25.225-000
+
+CNPJ: 04.591.207/0001-39
+
+PROCESSO: 25752.693456/2019-56 (EXP: 3323505/19-8)
+
+AUTORIZ/MS: 9.09074-8
+
+ÁREA: PAF
+
+ATIVIDADE: prestação de serviço de limpeza, desinfecção ou descontaminação de superfícies de veículos terrestres em trânsito por postos de fronteira, aeronaves, embarcações, terminais aquaviários, portos organizados, aeroportos, postos de fronteiras e recintos alfandegados.
+
+----------------------------------------------------------
+
+EMPRESA: MED MAIS SOLUÇÕES EM SERVIÇOS ESPECIAIS EIRELI
+
+ENDEREÇO: ROD MG-010, KM 09 - TPS1
+
+BAIRRO: AEROPORTO
+
+CIDADE: CONFINS
+
+UF: MG
+
+CEP: 33.500-000
+
+CNPJ: 09.557.452/0012-04
+
+PROCESSO Nº: 25761.037859/2019-10 (EXP: 0058178/19-0)
+
+AUTORIZ/MS: 9.09073-4
+
+ÁREA: PAF
+
+ATIVIDADE: prestação de Serviço de Prestar Serviço de Serviço de Atendimento Médico em estações e passagens de fronteiras e terminais alfandegados para uso público
+
+----------------------------------------------------------
+
+EMPRESA: AGROCEAN - FUMIGAÇÕES INSPEÇÕES AGRÍCOLAS LTDA.
+
+ENDEREÇO: AV. AFONSO PENA, Nº 808
+
+BAIRRO: APARECIDA
+
+MUNICÍPIO: SANTOS
+
+UF: SP
+
+CEP: 11.020-004
+
+CNPJ: 03.738.912/0001-53
+
+PROCESSO: 25767.522775/2019-19 (EXP: 2138128/19-3)
+
+AUTORIZ/MS: 9.09076-5
+
+ÁREA: PAF
+
+ATIVIDADE: prestação de serviço de limpeza, desinfecção e descontaminação de superfícies de Aeronaves, Veículos Terrestres em trânsito por estações e passagens de fronteira, Embarcações, terminais portuários e aeroportuários de cargas e viajantes, terminais aduaneiros de uso público e estação e passagem de fronteiras.

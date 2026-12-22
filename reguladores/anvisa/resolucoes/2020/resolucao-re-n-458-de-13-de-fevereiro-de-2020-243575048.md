@@ -12,12 +12,883 @@ edicao: "33"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-458-de-13-de-fevereiro-de-2020-243575048"
 sha256_html_fonte: 67afe343057bcc0aea671e26a06f58956882e1047158844cfd5c4a57dc1c5495
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 458, DE 13 DE FEVEREIRO DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE Nº 458, DE 13 DE FEVEREIRO DE 2020</p><p class="dou-paragraph" >A Gerente-Geral de Alimentos, no uso das atribuições que lhe confere o art. 126, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art.1º Deferir as petições relacionadas à Gerência-Geral de Alimentos conforme anexo.</p><p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">THALITA ANTONY DE SOUZA LIMA</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >Relatório de Conferência de Alimentos. Publicação nr.: 103020</p><p class="dou-paragraph" >NOME DA EMPRESA CNPJ</p><p class="dou-paragraph" >NOME DO PRODUTO UF</p><p class="dou-paragraph" >NUMERO DO PROCESSO NUMERO DE REGISTRO</p><p class="dou-paragraph" >EMBALAGEM VALIDADE PRODUTO</p><p class="dou-paragraph" >CLASS/CAT DESCRIÇÃO VALIDADE REGISTRO</p><p class="dou-paragraph" >MARCA DO PRODUTO</p><p class="dou-paragraph" >ASSUNTO PETIÇÃO</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >ABBOTT LABORATÓRIOS DO BRASIL LTDA 56.998.701/0001-16</p><p class="dou-paragraph" >ALIMENTO PARA SITUAÇÕES METABÓLICAS ESPECIAIS FORMULADO PARA PACIENTES COM TRAUMA</p><p class="dou-paragraph" >25004.004973/92 4.7432.0094.002-3</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4124 Cancelamento de Registro de Apresentação</p><p class="dou-paragraph" >ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL SABOR ARTIFICIAL BAUNILHA</p><p class="dou-paragraph" >25351.240984/2013-63 4.7432.0359.002-3</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4124 Cancelamento de Registro de Apresentação</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >AMCOR EMBALAGENS DA AMAZONIA S/A 84.127.208/0001-66</p><p class="dou-paragraph" >PRÉ-FORMA DE PET PÓS-CONSUMO RECICLADO GRAU ALIMENTÍCIO MONOCAMADA USO ÚNICO</p><p class="dou-paragraph" >25351.633094/2013-37 6.7205.0001.004-1</p><p class="dou-paragraph" >EMBALAGENS NOVAS TECNOLOGIAS (RECICLADAS)</p><p class="dou-paragraph" >4124 Cancelamento de Registro de Apresentação</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >CARGILL AGRICOLA S/A 60.498.706/0078-36</p><p class="dou-paragraph" >EMBALAGEM PET-PCR GRAU ALIMENTÍCIO MONOCAMADA USO ÚNICO PARA ÓLEOS VEGETAIS</p><p class="dou-paragraph" >25351.392743/2013-85 6.3410.0004.001-1</p><p class="dou-paragraph" >EMBALAGENS NOVAS TECNOLOGIAS (RECICLADAS)</p><p class="dou-paragraph" >4124 Cancelamento de Registro de Apresentação</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >CRISTALPET DO BRASIL INDUSTRIA DE EMBALAGENS LTDA 09.428.630/0001-36</p><p class="dou-paragraph" >PRÉ-FORMA DE PET PÓS CONSUMO RECICLADO GRAU ALIMENTÍCIO MONOCAMADA USO ÚNICO - 3RIOS</p><p class="dou-paragraph" >25351.728351/2019-48 6.7128.0002.001-5</p><p class="dou-paragraph" >EMBALAGENS NOVAS TECNOLOGIAS (RECICLADAS) 02/2025</p><p class="dou-paragraph" >4044 Registro de Embalagem Reciclada</p><p class="dou-paragraph" >PRÉ-FORMA DE PET PÓS CONSUMO RECICLADO GRAU ALIMENTÍCIO MONOCAMADA USO ÚNICO - GLOBAL PET</p><p class="dou-paragraph" >25351.728351/2019-48 6.7128.0002.002-3</p><p class="dou-paragraph" >EMBALAGENS NOVAS TECNOLOGIAS (RECICLADAS) 02/2025</p><p class="dou-paragraph" >4044 Registro de Embalagem Reciclada</p><p class="dou-paragraph" >PRÉ-FORMA DE PET PÓS CONSUMO RECICLADO GRAU ALIMENTÍCIO MONOCAMADA USO ÚNICO - VISCOTECH</p><p class="dou-paragraph" >25351.728351/2019-48 6.7128.0002.003-1</p><p class="dou-paragraph" >EMBALAGENS NOVAS TECNOLOGIAS (RECICLADAS) 02/2025</p><p class="dou-paragraph" >4044 Registro de Embalagem Reciclada</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >DANISCO BRASIL LTDA 46.278.016/0001-61</p><p class="dou-paragraph" >LACTOBACILLUS ACIDOPHILLUS E BIFIDOBACTERIUM LACTIS EM SACHÊS SEM ADIÇÃO DE AÇÚCARES</p><p class="dou-paragraph" >25004.260054/2010-44 4.7076.0365.001-9</p><p class="dou-paragraph" >SUBSTANCIAS BIOATIVAS E PROBIOTICOS ISOLADOS COM ALEGAÇÃO DE PROP. FUNC. E/OU DE SAUDE</p><p class="dou-paragraph" >4124 Cancelamento de Registro de Apresentação</p><p class="dou-paragraph" >LACTOBACILLUS ACIDOPHILLUS E BIFIDOBACTERIUM LACTIS EM SACHÊS SEM ADIÇÃO DE AÇÚCARES</p><p class="dou-paragraph" >25004.260054/2010-44 4.7076.0365.003-5</p><p class="dou-paragraph" >SUBSTANCIAS BIOATIVAS E PROBIOTICOS ISOLADOS COM ALEGAÇÃO DE PROP. FUNC. E/OU DE SAUDE</p><p class="dou-paragraph" >4124 Cancelamento de Registro de Apresentação</p><p class="dou-paragraph" >LACTOBACILLUS ACIDOPHILLUS E BIFIDOBACTERIUM LACTIS EM SACHÊS SEM ADIÇÃO DE AÇÚCARES</p><p class="dou-paragraph" >25004.260054/2010-44 4.7076.0365.005-1</p><p class="dou-paragraph" >SUBSTANCIAS BIOATIVAS E PROBIOTICOS ISOLADOS COM ALEGAÇÃO DE PROP. FUNC. E/OU DE SAUDE</p><p class="dou-paragraph" >4124 Cancelamento de Registro de Apresentação</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >DANONE LTDA. 23.643.315/0115-10</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES - HOLANDA</p><p class="dou-paragraph" >25004.110002/2011-33 6.6577.0086.001-5</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 06/2021</p><p class="dou-paragraph" >MARCAS INCLUÍDAS: PROGENTLE / APTAMIL PROGENTLE</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES - ARGENTINA</p><p class="dou-paragraph" >25004.110002/2011-33 6.6577.0086.002-3</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 06/2021</p><p class="dou-paragraph" >MARCAS INCLUÍDAS: PROGENTLE / APTAMIL PROGENTLE</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES - FRANÇA</p><p class="dou-paragraph" >25004.110002/2011-33 6.6577.0086.003-1</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 06/2021</p><p class="dou-paragraph" >MARCAS INCLUÍDAS: PROGENTLE / APTAMIL PROGENTLE</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES - ALEMANHA</p><p class="dou-paragraph" >25004.110002/2011-33 6.6577.0086.004-1</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 06/2021</p><p class="dou-paragraph" >MARCAS INCLUÍDAS: PROGENTLE / APTAMIL PROGENTLE</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES - INDONESIA</p><p class="dou-paragraph" >25004.110002/2011-33 6.6577.0086.005-8</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 06/2021</p><p class="dou-paragraph" >MARCAS INCLUÍDAS: PROGENTLE / APTAMIL PROGENTLE</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES - NOVA ZELANDIA</p><p class="dou-paragraph" >25004.110002/2011-33 6.6577.0086.006-6</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 06/2021</p><p class="dou-paragraph" >MARCAS INCLUÍDAS: PROGENTLE / APTAMIL PROGENTLE</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES - MALASIA</p><p class="dou-paragraph" >25004.110002/2011-33 6.6577.0086.007-4</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 06/2021</p><p class="dou-paragraph" >MARCAS INCLUÍDAS: PROGENTLE / APTAMIL PROGENTLE</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES - IRLANDA (WE)</p><p class="dou-paragraph" >25004.110002/2011-33 6.6577.0086.008-2</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 06/2021</p><p class="dou-paragraph" >MARCAS INCLUÍDAS: PROGENTLE / APTAMIL PROGENTLE</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES - IRLANDA (MA)</p><p class="dou-paragraph" >25004.110002/2011-33 6.6577.0086.009-0</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 06/2021</p><p class="dou-paragraph" >MARCAS INCLUÍDAS: PROGENTLE / APTAMIL PROGENTLE</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES - POLONIA</p><p class="dou-paragraph" >25004.110002/2011-33 6.6577.0086.010-4</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 06/2021</p><p class="dou-paragraph" >MARCAS INCLUÍDAS: PROGENTLE / APTAMIL PROGENTLE</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES - CUIJK/HOLANDA</p><p class="dou-paragraph" >25004.110002/2011-33 6.6577.0086.011-2</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 06/2021</p><p class="dou-paragraph" >MARCAS INCLUÍDAS: PROGENTLE / APTAMIL PROGENTLE</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES</p><p class="dou-paragraph" >25351.525315/2009-01 6.6577.0022.002-4</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4124 Cancelamento de Registro de Apresentação</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES</p><p class="dou-paragraph" >25351.525315/2009-01 6.6577.0022.004-0</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4124 Cancelamento de Registro de Apresentação</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES</p><p class="dou-paragraph" >25351.525524/2009-13 6.6577.0040.002-2</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4124 Cancelamento de Registro de Apresentação</p><p class="dou-paragraph" >CEREAIS PARA ALIMENTAÇÃO INFANTIL- TRIGO, ARROZ, MILHO, AVEIA E CEVADA - FÓRMULA 1</p><p class="dou-paragraph" >25351.786892/2014-58 6.6577.0128.001-2</p><p class="dou-paragraph" >CELULOSICA 12 Meses</p><p class="dou-paragraph" >PLASTICA 12 Meses</p><p class="dou-paragraph" >METALICA 12 Meses</p><p class="dou-paragraph" >VIDRO 12 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 05/2025</p><p class="dou-paragraph" >4091 Revalidação de registro de cereais para alimentação infantil</p><p class="dou-paragraph" >CEREAIS PARA ALIMENTAÇÃO INFANTIL- TRIGO, ARROZ, MILHO, AVEIA E CEVADA - FÓRMULA 2</p><p class="dou-paragraph" >25351.786892/2014-58 6.6577.0128.002-0</p><p class="dou-paragraph" >CELULOSICA 12 Meses</p><p class="dou-paragraph" >METALICA 12 Meses</p><p class="dou-paragraph" >PLASTICA 12 Meses</p><p class="dou-paragraph" >VIDRO 12 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 05/2025</p><p class="dou-paragraph" >4091 Revalidação de registro de cereais para alimentação infantil</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >FRESENIUS KABI BRASIL LTDA 49.324.221/0001-04</p><p class="dou-paragraph" >ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL SBR</p><p class="dou-paragraph" >25004.120110/2006-81 6.2047.9944.002-5</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4124 Cancelamento de Registro de Apresentação</p><p class="dou-paragraph" >ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL SBR</p><p class="dou-paragraph" >25004.120110/2006-81 6.2047.9944.008-4</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4124 Cancelamento de Registro de Apresentação</p><p class="dou-paragraph" >ALIMENTO PARA SUPLEMENTACAO DE NUTRICAO ENTERAL PARA CRIANÇAS DE 4 A 12 ANOS</p><p class="dou-paragraph" >25004.121198/2004-97 6.2047.9943.001-1</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4124 Cancelamento de Registro de Apresentação</p><p class="dou-paragraph" >ALIMENTO PARA SUPLEMENTACAO DE NUTRICAO ENTERAL PARA CRIANÇAS DE 4 A 12 ANOS</p><p class="dou-paragraph" >25004.121198/2004-97 6.2047.9943.002-1</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4124 Cancelamento de Registro de Apresentação</p><p class="dou-paragraph" >ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >25004.180204/2008-37 6.2047.9973.003-1</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4124 Cancelamento de Registro de Apresentação</p><p class="dou-paragraph" >ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >25004.180204/2008-37 6.2047.9973.004-1</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4124 Cancelamento de Registro de Apresentação</p><p class="dou-paragraph" >ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >25004.180204/2008-37 6.2047.9973.006-6</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4124 Cancelamento de Registro de Apresentação</p><p class="dou-paragraph" >FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL</p><p class="dou-paragraph" >25004.260004/2011-24 6.2047.9977.002-5</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4124 Cancelamento de Registro de Apresentação</p><p class="dou-paragraph" >FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL</p><p class="dou-paragraph" >25004.260004/2011-24 6.2047.9977.003-3</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4124 Cancelamento de Registro de Apresentação</p><p class="dou-paragraph" >FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL</p><p class="dou-paragraph" >25004.260004/2011-24 6.2047.9977.004-1</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4124 Cancelamento de Registro de Apresentação</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >LABORATÓRIOS B. BRAUN S/A 31.673.254/0001-02</p><p class="dou-paragraph" >FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >25351.465703/2011-96 4.9660.0139.002-5</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4124 Cancelamento de Registro de Apresentação</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >NATURALIS NUTRIÇÃO E FARMA LTDA 30.863.575/0001-07</p><p class="dou-paragraph" >PROBIÓTICOS LACTOBACILLUS ACIDOPHILUS E BIFIDOBACTERIUM LACTIS EM CÁPSULAS</p><p class="dou-paragraph" >25351.471522/2012-31 6.6122.0004.002-7</p><p class="dou-paragraph" >SUBSTANCIAS BIOATIVAS E PROBIOTICOS ISOLADOS COM ALEGAÇÃO DE PROP. FUNC. E/OU DE SAUDE.</p><p class="dou-paragraph" >4124 Cancelamento de Registro de Apresentação</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >NESTLE BRASIL LTDA 60.409.075/0001-52</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES</p><p class="dou-paragraph" >25004.120123/2008-97 4.0076.1853.003-6</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4124 Cancelamento de Registro de Apresentação</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES</p><p class="dou-paragraph" >25004.120123/2008-97 4.0076.1853.004-4</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4124 Cancelamento de Registro de Apresentação</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES</p><p class="dou-paragraph" >25004.120123/2008-97 4.0076.1853.005-2</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4124 Cancelamento de Registro de Apresentação</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES</p><p class="dou-paragraph" >25004.120123/2008-97 4.0076.1853.006-0</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4124 Cancelamento de Registro de Apresentação</p><p class="dou-paragraph" >ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL</p><p class="dou-paragraph" >25004.270010/2012-98 6.5965.0008.004-5</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4124 Cancelamento de Registro de Apresentação</p><p class="dou-paragraph" >ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL</p><p class="dou-paragraph" >25004.270010/2012-98 6.5965.0008.005-3</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4124 Cancelamento de Registro de Apresentação</p><p class="dou-paragraph" >ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL</p><p class="dou-paragraph" >25004.270010/2012-98 6.5965.0008.006-1</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4124 Cancelamento de Registro de Apresentação</p><p class="dou-paragraph" >ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL</p><p class="dou-paragraph" >25004.270010/2012-98 6.5965.0008.007-1</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4124 Cancelamento de Registro de Apresentação</p><p class="dou-paragraph" >CEREAIS PARA ALIMENTAÇÃO INFANTIL COM BIFIDOBACTERIUM LACTIS - MULTICEREAIS - EMBALAGEM 1</p><p class="dou-paragraph" >25004.330117/2008-37 4.0076.1929.001-2</p><p class="dou-paragraph" >METALICA 09 Meses</p><p class="dou-paragraph" >PLASTICO 09 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 11/2020</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >CEREAIS PARA ALIMENTAÇÃO INFANTIL COM BIFIDOBACTERIUM LACTIS - MULTICEREAIS - EMBALAGEM 2</p><p class="dou-paragraph" >25004.330117/2008-37 4.0076.1929.003-9</p><p class="dou-paragraph" >CELULOSICA 09 Meses</p><p class="dou-paragraph" >ELASTOMERICA 09 Meses</p><p class="dou-paragraph" >VIDRO 09 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 11/2020</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >CEREAIS PARA ALIMENTAÇÃO INFANTIL COM BIFIDOBACTERIUM LACTIS - ARROZ E AVEIA - SÃO JOSÉ DO RIO PARDO/SP</p><p class="dou-paragraph" >25004.330118/2008-66 4.0076.1897.001-1</p><p class="dou-paragraph" >METALICA 09 Meses</p><p class="dou-paragraph" >PLASTICA 09 Meses</p><p class="dou-paragraph" >CELULOSICA 09 Meses</p><p class="dou-paragraph" >VIDRO 09 Meses</p><p class="dou-paragraph" >ELASTOMERICA 09 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 01/2025</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >CEREAIS PARA ALIMENTAÇÃO INFANTIL COM BIFIDOBACTERIUM LACTIS - ARROZ E AVEIA - FEIRA DE SANTANA/BA</p><p class="dou-paragraph" >25004.330118/2008-66 4.0076.1897.002-8</p><p class="dou-paragraph" >METALICA 09 Meses</p><p class="dou-paragraph" >PLASTICA 09 Meses</p><p class="dou-paragraph" >VIDRO 09 Meses</p><p class="dou-paragraph" >ELASTOMERICA 09 Meses</p><p class="dou-paragraph" >CELULOSICA 09 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 01/2025</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >CEREAL PARA ALIMENTAÇÃO INFANTIL COM BIFIDOBACTERIUM LACTIS - MILHO - SÃO JOSÉ DO RIO PARDO/SP</p><p class="dou-paragraph" >25004.330119/2008-95 4.0076.1933.001-4</p><p class="dou-paragraph" >CELULOSICA 09 Meses</p><p class="dou-paragraph" >PLASTICO 09 Meses</p><p class="dou-paragraph" >METALICA 09 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 12/2020</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >CEREAL PARA ALIMENTAÇÃO INFANTIL COM BIFIDOBACTERIUM LACTIS - MILHO - SÃO JOSÉ DO RIO PARDO/SP</p><p class="dou-paragraph" >25004.330119/2008-95 4.0076.1933.002-2</p><p class="dou-paragraph" >ELASTOMERICA 09 Meses</p><p class="dou-paragraph" >VIDRO 09 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 12/2020</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES</p><p class="dou-paragraph" >25004.330119/2011-05 6.5965.0017.002-8</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4124 Cancelamento de Registro de Apresentação</p><p class="dou-paragraph" >PURÊ DE MAÇÃ E AMEIXA</p><p class="dou-paragraph" >25351.034855/2020-37 6.5965.0114.001-7</p><p class="dou-paragraph" >PLASTICA 15 Meses</p><p class="dou-paragraph" >VIDRO 15 Meses</p><p class="dou-paragraph" >METALICA 15 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 02/2025</p><p class="dou-paragraph" >NESTLE / NATURNES / GERBER / PAPINHAS NESTLE / MIX DE FRUTAS / PURÊ DE FRUTAS / PUREZINHO DE FRUTAS / POUCH / PRONTINHO / POUCHINHO / LANCHINHO / FRUTAS / MEU PRIMEIRO LANCHINHO / FRUTINHAS</p><p class="dou-paragraph" >4065 Registro de alimentos de transição para lactentes e crianças de primeira infância</p><p class="dou-paragraph" >PURÊ DE MAÇÃ</p><p class="dou-paragraph" >25351.034856/2020-81 6.5965.0115.001-2</p><p class="dou-paragraph" >PLASTICA 15 Meses</p><p class="dou-paragraph" >VIDRO 15 Meses</p><p class="dou-paragraph" >METALICA 15 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 02/2025</p><p class="dou-paragraph" >NESTLE / NATURNES / GERBER / PAPINHAS NESTLE / MIX DE FRUTAS / PURÊ DE FRUTAS / PUREZINHO DE FRUTAS / POUCH / PRONTINHO / POUCHINHO / LANCHINHO / FRUTAS / MEU PRIMEIRO LANCHINHO / FRUTINHAS</p><p class="dou-paragraph" >4065 Registro de alimentos de transição para lactentes e crianças de primeira infância</p><p class="dou-paragraph" >PURÊ DE BANANA, MAÇÃ E MANGA</p><p class="dou-paragraph" >25351.034858/2020-71 6.5965.0116.001-8</p><p class="dou-paragraph" >PLASTICA 15 Meses</p><p class="dou-paragraph" >VIDRO 15 Meses</p><p class="dou-paragraph" >METALICA 15 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 02/2025</p><p class="dou-paragraph" >NESTLE / NATURNES / GERBER / PAPINHAS NESTLE / MIX DE FRUTAS / PURÊ DE FRUTAS / PUREZINHO DE FRUTAS / POUCH / PRONTINHO / POUCHINHO / LANCHINHO / FRUTAS / MEU PRIMEIRO LANCHINHO / FRUTINHAS</p><p class="dou-paragraph" >4065 Registro de alimentos de transição para lactentes e crianças de primeira infância</p><p class="dou-paragraph" >PURÊ DE PERA E MANGA</p><p class="dou-paragraph" >25351.034861/2020-94 6.5965.0117.001-3</p><p class="dou-paragraph" >PLASTICA 15 Meses</p><p class="dou-paragraph" >VIDRO 15 Meses</p><p class="dou-paragraph" >METALICA 15 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 02/2025</p><p class="dou-paragraph" >NESTLE / NATURNES / GERBER / PAPINHAS NESTLE / MIX DE FRUTAS / PURÊ DE FRUTAS / PUREZINHO DE FRUTAS / POUCH / PRONTINHO / POUCHINHO / LANCHINHO / FRUTAS / MEU PRIMEIRO LANCHINHO / FRUTINHAS</p><p class="dou-paragraph" >4065 Registro de alimentos de transição para lactentes e crianças de primeira infância</p><p class="dou-paragraph" >ALIMENTO NUTRICIONALMENTE COMPLETO PARA NUTRIÇÃO ENTERAL SABOR ART BAUNILHA</p><p class="dou-paragraph" >25351.419130/2009-09 4.0076.1881.001-2</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4124 Cancelamento de Registro de Apresentação</p><p class="dou-paragraph" >ALIMENTO NUTRICIONALMENTE COMPLETO PARA NUTRIÇÃO ENTERAL SABOR ART BAUNILHA</p><p class="dou-paragraph" >25351.419130/2009-09 4.0076.1881.002-0</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4124 Cancelamento de Registro de Apresentação</p><p class="dou-paragraph" >MÓDULO DE PROTEÍNA PARA NUTRIÇÃO ENTERAL E ORAL</p><p class="dou-paragraph" >25351.775203/2010-13 4.0076.1935.005-8</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4124 Cancelamento de Registro de Apresentação</p><p class="dou-paragraph" >MÓDULO DE L-GLUTAMINA PARA NUTRIÇÃO ENTERAL E ORAL</p><p class="dou-paragraph" >25351.775316/2010-27 4.0076.1939.005-1</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4124 Cancelamento de Registro de Apresentação</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >NUTRIMENTAL S.A. INDÚSTRIA E COMÉRCIO DE ALIMENTOS 76.633.890/0026-99</p><p class="dou-paragraph" >CEREAL A BASE DE TRIGO, ARROZ, AVEIA, CEVADA E MILHO PRE-COZIDO PARA ALIMENTACAO INFANTIL - SÃO JOSÉ DOS PINHAIS/PR</p><p class="dou-paragraph" >25023.022725/2008-75 6.2551.0022.001-3</p><p class="dou-paragraph" >PLASTICO 12 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 02/2025</p><p class="dou-paragraph" >4091 Revalidação de registro de cereais para alimentação infantil</p><p class="dou-paragraph" >CEREAL A BASE DE TRIGO, ARROZ, AVEIA, CEVADA E MILHO PRE-COZIDO PARA ALIMENTACAO INFANTIL - ARCEBURGO/MG</p><p class="dou-paragraph" >25023.022725/2008-75 6.2551.0022.002-1</p><p class="dou-paragraph" >PLASTICO 12 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 02/2025</p><p class="dou-paragraph" >4091 Revalidação de registro de cereais para alimentação infantil</p><p class="dou-paragraph" >CEREAL A BASE DE TRIGO, ARROZ, AVEIA, CEVADA E MILHO PRE-COZIDO PARA ALIMENTACAO INFANTIL - SÃO JOSÉ DOS PINHAIS/PR</p><p class="dou-paragraph" >25023.022725/2008-75 6.2551.0022.003-1</p><p class="dou-paragraph" >PLASTICA 14 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 02/2025</p><p class="dou-paragraph" >4091 Revalidação de registro de cereais para alimentação infantil</p><p class="dou-paragraph" >CEREAL A BASE DE TRIGO, ARROZ, AVEIA, CEVADA E MILHO PRE-COZIDO PARA ALIMENTACAO INFANTIL - ARCEBURGO/MG</p><p class="dou-paragraph" >25023.022725/2008-75 6.2551.0022.004-8</p><p class="dou-paragraph" >PLASTICA 14 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 02/2025</p><p class="dou-paragraph" >4091 Revalidação de registro de cereais para alimentação infantil</p><p class="dou-paragraph" >CEREAL A BASE DE TRIGO, ARROZ, AVEIA, CEVADA E MILHO PRE-COZIDO PARA ALIMENTACAO INFANTIL - SÃO JOSÉ DOS PINHAIS/PR</p><p class="dou-paragraph" >25023.022725/2008-75 6.2551.0022.005-6</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 02/2025</p><p class="dou-paragraph" >4091 Revalidação de registro de cereais para alimentação infantil</p><p class="dou-paragraph" >CEREAL A BASE DE TRIGO, ARROZ, AVEIA, CEVADA E MILHO PRE-COZIDO PARA ALIMENTACAO INFANTIL - ARCEBURGO/MG</p><p class="dou-paragraph" >25023.022725/2008-75 6.2551.0022.006-4</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 02/2025</p><p class="dou-paragraph" >4091 Revalidação de registro de cereais para alimentação infantil</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >PROBIÓTICA LABORATÓRIOS LTDA 56.307.911/0001-10</p><p class="dou-paragraph" >MÓDULO DE L-GLUTAMINA PARA NUTRIÇÃO ENTERAL OU ORAL</p><p class="dou-paragraph" >25004.260062/2009-31 4.9377.0087.002-2</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4124 Cancelamento de Registro de Apresentação</p><p class="dou-paragraph" >MÓDULO DE L-GLUTAMINA PARA NUTRIÇÃO ENTERAL OU ORAL</p><p class="dou-paragraph" >25004.260062/2009-31 4.9377.0087.005-7</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4124 Cancelamento de Registro de Apresentação</p><p class="dou-paragraph" >MÓDULO DE L-GLUTAMINA PARA NUTRIÇÃO ENTERAL OU ORAL</p><p class="dou-paragraph" >25004.260062/2009-31 4.9377.0087.006-5</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4124 Cancelamento de Registro de Apresentação</p><p class="dou-paragraph" >------------------------------------</p><p class="dou-paragraph" >SANOFI MEDLEY FARMACÊUTICA LTDA. 10.588.595/0010-92</p><p class="dou-paragraph" >ESPOROS DE BACILLUS CLAUSII EM SUSPENSÃO - ITALIA</p><p class="dou-paragraph" >25351.412001/2019-62 6.7450.0001.001-1</p><p class="dou-paragraph" >PLASTICA 24 Meses</p><p class="dou-paragraph" >VIDRO 24 Meses</p><p class="dou-paragraph" >METALICA 24 Meses</p><p class="dou-paragraph" >SUBSTANCIAS BIOATIVAS E PROBIOTICOS ISOLADOS COM ALEGAÇÃO DE PROP. FUNC. E/OU DE SAUDE. 09/2024</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >ESPOROS DE BACILLUS CLAUSII EM SUSPENSÃO - FRANÇA</p><p class="dou-paragraph" >25351.412001/2019-62 6.7450.0001.002-1</p><p class="dou-paragraph" >PLASTICA 24 Meses</p><p class="dou-paragraph" >VIDRO 24 Meses</p><p class="dou-paragraph" >METALICA 24 Meses</p><p class="dou-paragraph" >SUBSTANCIAS BIOATIVAS E PROBIOTICOS ISOLADOS COM ALEGAÇÃO DE PROP. FUNC. E/OU DE SAUDE. 09/2024</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 458, DE 13 DE FEVEREIRO DE 2020
 
+A Gerente-Geral de Alimentos, no uso das atribuições que lhe confere o art. 126, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art.1º** Deferir as petições relacionadas à Gerência-Geral de Alimentos conforme anexo.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+THALITA ANTONY DE SOUZA LIMA
+
+## ANEXO
+
+Relatório de Conferência de Alimentos. Publicação nr.: 103020
+
+NOME DA EMPRESA CNPJ
+
+NOME DO PRODUTO UF
+
+NUMERO DO PROCESSO NUMERO DE REGISTRO
+
+EMBALAGEM VALIDADE PRODUTO
+
+CLASS/CAT DESCRIÇÃO VALIDADE REGISTRO
+
+MARCA DO PRODUTO
+
+ASSUNTO PETIÇÃO
+
+------------------------------------
+
+ABBOTT LABORATÓRIOS DO BRASIL LTDA 56.998.701/0001-16
+
+ALIMENTO PARA SITUAÇÕES METABÓLICAS ESPECIAIS FORMULADO PARA PACIENTES COM TRAUMA
+
+25004.004973/92 4.7432.0094.002-3
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4124 Cancelamento de Registro de Apresentação
+
+ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL SABOR ARTIFICIAL BAUNILHA
+
+25351.240984/2013-63 4.7432.0359.002-3
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4124 Cancelamento de Registro de Apresentação
+
+------------------------------------
+
+AMCOR EMBALAGENS DA AMAZONIA S/A 84.127.208/0001-66
+
+PRÉ-FORMA DE PET PÓS-CONSUMO RECICLADO GRAU ALIMENTÍCIO MONOCAMADA USO ÚNICO
+
+25351.633094/2013-37 6.7205.0001.004-1
+
+EMBALAGENS NOVAS TECNOLOGIAS (RECICLADAS)
+
+4124 Cancelamento de Registro de Apresentação
+
+------------------------------------
+
+CARGILL AGRICOLA S/A 60.498.706/0078-36
+
+EMBALAGEM PET-PCR GRAU ALIMENTÍCIO MONOCAMADA USO ÚNICO PARA ÓLEOS VEGETAIS
+
+25351.392743/2013-85 6.3410.0004.001-1
+
+EMBALAGENS NOVAS TECNOLOGIAS (RECICLADAS)
+
+4124 Cancelamento de Registro de Apresentação
+
+------------------------------------
+
+CRISTALPET DO BRASIL INDUSTRIA DE EMBALAGENS LTDA 09.428.630/0001-36
+
+PRÉ-FORMA DE PET PÓS CONSUMO RECICLADO GRAU ALIMENTÍCIO MONOCAMADA USO ÚNICO - 3RIOS
+
+25351.728351/2019-48 6.7128.0002.001-5
+
+EMBALAGENS NOVAS TECNOLOGIAS (RECICLADAS) 02/2025
+
+4044 Registro de Embalagem Reciclada
+
+PRÉ-FORMA DE PET PÓS CONSUMO RECICLADO GRAU ALIMENTÍCIO MONOCAMADA USO ÚNICO - GLOBAL PET
+
+25351.728351/2019-48 6.7128.0002.002-3
+
+EMBALAGENS NOVAS TECNOLOGIAS (RECICLADAS) 02/2025
+
+4044 Registro de Embalagem Reciclada
+
+PRÉ-FORMA DE PET PÓS CONSUMO RECICLADO GRAU ALIMENTÍCIO MONOCAMADA USO ÚNICO - VISCOTECH
+
+25351.728351/2019-48 6.7128.0002.003-1
+
+EMBALAGENS NOVAS TECNOLOGIAS (RECICLADAS) 02/2025
+
+4044 Registro de Embalagem Reciclada
+
+------------------------------------
+
+DANISCO BRASIL LTDA 46.278.016/0001-61
+
+LACTOBACILLUS ACIDOPHILLUS E BIFIDOBACTERIUM LACTIS EM SACHÊS SEM ADIÇÃO DE AÇÚCARES
+
+25004.260054/2010-44 4.7076.0365.001-9
+
+SUBSTANCIAS BIOATIVAS E PROBIOTICOS ISOLADOS COM ALEGAÇÃO DE PROP. FUNC. E/OU DE SAUDE
+
+4124 Cancelamento de Registro de Apresentação
+
+LACTOBACILLUS ACIDOPHILLUS E BIFIDOBACTERIUM LACTIS EM SACHÊS SEM ADIÇÃO DE AÇÚCARES
+
+25004.260054/2010-44 4.7076.0365.003-5
+
+SUBSTANCIAS BIOATIVAS E PROBIOTICOS ISOLADOS COM ALEGAÇÃO DE PROP. FUNC. E/OU DE SAUDE
+
+4124 Cancelamento de Registro de Apresentação
+
+LACTOBACILLUS ACIDOPHILLUS E BIFIDOBACTERIUM LACTIS EM SACHÊS SEM ADIÇÃO DE AÇÚCARES
+
+25004.260054/2010-44 4.7076.0365.005-1
+
+SUBSTANCIAS BIOATIVAS E PROBIOTICOS ISOLADOS COM ALEGAÇÃO DE PROP. FUNC. E/OU DE SAUDE
+
+4124 Cancelamento de Registro de Apresentação
+
+------------------------------------
+
+DANONE LTDA. 23.643.315/0115-10
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES - HOLANDA
+
+25004.110002/2011-33 6.6577.0086.001-5
+
+ELASTOMERICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 06/2021
+
+MARCAS INCLUÍDAS: PROGENTLE / APTAMIL PROGENTLE
+
+457 Inclusão de Marca
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES - ARGENTINA
+
+25004.110002/2011-33 6.6577.0086.002-3
+
+ELASTOMERICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 06/2021
+
+MARCAS INCLUÍDAS: PROGENTLE / APTAMIL PROGENTLE
+
+457 Inclusão de Marca
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES - FRANÇA
+
+25004.110002/2011-33 6.6577.0086.003-1
+
+ELASTOMERICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 06/2021
+
+MARCAS INCLUÍDAS: PROGENTLE / APTAMIL PROGENTLE
+
+457 Inclusão de Marca
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES - ALEMANHA
+
+25004.110002/2011-33 6.6577.0086.004-1
+
+ELASTOMERICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 06/2021
+
+MARCAS INCLUÍDAS: PROGENTLE / APTAMIL PROGENTLE
+
+457 Inclusão de Marca
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES - INDONESIA
+
+25004.110002/2011-33 6.6577.0086.005-8
+
+ELASTOMERICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 06/2021
+
+MARCAS INCLUÍDAS: PROGENTLE / APTAMIL PROGENTLE
+
+457 Inclusão de Marca
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES - NOVA ZELANDIA
+
+25004.110002/2011-33 6.6577.0086.006-6
+
+ELASTOMERICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 06/2021
+
+MARCAS INCLUÍDAS: PROGENTLE / APTAMIL PROGENTLE
+
+457 Inclusão de Marca
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES - MALASIA
+
+25004.110002/2011-33 6.6577.0086.007-4
+
+ELASTOMERICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 06/2021
+
+MARCAS INCLUÍDAS: PROGENTLE / APTAMIL PROGENTLE
+
+457 Inclusão de Marca
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES - IRLANDA (WE)
+
+25004.110002/2011-33 6.6577.0086.008-2
+
+ELASTOMERICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 06/2021
+
+MARCAS INCLUÍDAS: PROGENTLE / APTAMIL PROGENTLE
+
+457 Inclusão de Marca
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES - IRLANDA (MA)
+
+25004.110002/2011-33 6.6577.0086.009-0
+
+ELASTOMERICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 06/2021
+
+MARCAS INCLUÍDAS: PROGENTLE / APTAMIL PROGENTLE
+
+457 Inclusão de Marca
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES - POLONIA
+
+25004.110002/2011-33 6.6577.0086.010-4
+
+ELASTOMERICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 06/2021
+
+MARCAS INCLUÍDAS: PROGENTLE / APTAMIL PROGENTLE
+
+457 Inclusão de Marca
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES - CUIJK/HOLANDA
+
+25004.110002/2011-33 6.6577.0086.011-2
+
+CELULOSICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+ALIMENTOS INFANTIS 06/2021
+
+MARCAS INCLUÍDAS: PROGENTLE / APTAMIL PROGENTLE
+
+457 Inclusão de Marca
+
+FÓRMULA INFANTIL PARA LACTENTES
+
+25351.525315/2009-01 6.6577.0022.002-4
+
+ALIMENTOS INFANTIS
+
+4124 Cancelamento de Registro de Apresentação
+
+FÓRMULA INFANTIL PARA LACTENTES
+
+25351.525315/2009-01 6.6577.0022.004-0
+
+ALIMENTOS INFANTIS
+
+4124 Cancelamento de Registro de Apresentação
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES
+
+25351.525524/2009-13 6.6577.0040.002-2
+
+ALIMENTOS INFANTIS
+
+4124 Cancelamento de Registro de Apresentação
+
+CEREAIS PARA ALIMENTAÇÃO INFANTIL- TRIGO, ARROZ, MILHO, AVEIA E CEVADA - FÓRMULA 1
+
+25351.786892/2014-58 6.6577.0128.001-2
+
+CELULOSICA 12 Meses
+
+PLASTICA 12 Meses
+
+METALICA 12 Meses
+
+VIDRO 12 Meses
+
+ALIMENTOS INFANTIS 05/2025
+
+4091 Revalidação de registro de cereais para alimentação infantil
+
+CEREAIS PARA ALIMENTAÇÃO INFANTIL- TRIGO, ARROZ, MILHO, AVEIA E CEVADA - FÓRMULA 2
+
+25351.786892/2014-58 6.6577.0128.002-0
+
+CELULOSICA 12 Meses
+
+METALICA 12 Meses
+
+PLASTICA 12 Meses
+
+VIDRO 12 Meses
+
+ALIMENTOS INFANTIS 05/2025
+
+4091 Revalidação de registro de cereais para alimentação infantil
+
+------------------------------------
+
+FRESENIUS KABI BRASIL LTDA 49.324.221/0001-04
+
+ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL SBR
+
+25004.120110/2006-81 6.2047.9944.002-5
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4124 Cancelamento de Registro de Apresentação
+
+ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL SBR
+
+25004.120110/2006-81 6.2047.9944.008-4
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4124 Cancelamento de Registro de Apresentação
+
+ALIMENTO PARA SUPLEMENTACAO DE NUTRICAO ENTERAL PARA CRIANÇAS DE 4 A 12 ANOS
+
+25004.121198/2004-97 6.2047.9943.001-1
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4124 Cancelamento de Registro de Apresentação
+
+ALIMENTO PARA SUPLEMENTACAO DE NUTRICAO ENTERAL PARA CRIANÇAS DE 4 A 12 ANOS
+
+25004.121198/2004-97 6.2047.9943.002-1
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4124 Cancelamento de Registro de Apresentação
+
+ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL
+
+25004.180204/2008-37 6.2047.9973.003-1
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4124 Cancelamento de Registro de Apresentação
+
+ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL
+
+25004.180204/2008-37 6.2047.9973.004-1
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4124 Cancelamento de Registro de Apresentação
+
+ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL
+
+25004.180204/2008-37 6.2047.9973.006-6
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4124 Cancelamento de Registro de Apresentação
+
+FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL
+
+25004.260004/2011-24 6.2047.9977.002-5
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4124 Cancelamento de Registro de Apresentação
+
+FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL
+
+25004.260004/2011-24 6.2047.9977.003-3
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4124 Cancelamento de Registro de Apresentação
+
+FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL
+
+25004.260004/2011-24 6.2047.9977.004-1
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4124 Cancelamento de Registro de Apresentação
+
+------------------------------------
+
+LABORATÓRIOS B. BRAUN S/A 31.673.254/0001-02
+
+FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL
+
+25351.465703/2011-96 4.9660.0139.002-5
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4124 Cancelamento de Registro de Apresentação
+
+------------------------------------
+
+NATURALIS NUTRIÇÃO E FARMA LTDA 30.863.575/0001-07
+
+PROBIÓTICOS LACTOBACILLUS ACIDOPHILUS E BIFIDOBACTERIUM LACTIS EM CÁPSULAS
+
+25351.471522/2012-31 6.6122.0004.002-7
+
+SUBSTANCIAS BIOATIVAS E PROBIOTICOS ISOLADOS COM ALEGAÇÃO DE PROP. FUNC. E/OU DE SAUDE.
+
+4124 Cancelamento de Registro de Apresentação
+
+------------------------------------
+
+NESTLE BRASIL LTDA 60.409.075/0001-52
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES
+
+25004.120123/2008-97 4.0076.1853.003-6
+
+ALIMENTOS INFANTIS
+
+4124 Cancelamento de Registro de Apresentação
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES
+
+25004.120123/2008-97 4.0076.1853.004-4
+
+ALIMENTOS INFANTIS
+
+4124 Cancelamento de Registro de Apresentação
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES
+
+25004.120123/2008-97 4.0076.1853.005-2
+
+ALIMENTOS INFANTIS
+
+4124 Cancelamento de Registro de Apresentação
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA LACTENTES
+
+25004.120123/2008-97 4.0076.1853.006-0
+
+ALIMENTOS INFANTIS
+
+4124 Cancelamento de Registro de Apresentação
+
+ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL
+
+25004.270010/2012-98 6.5965.0008.004-5
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4124 Cancelamento de Registro de Apresentação
+
+ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL
+
+25004.270010/2012-98 6.5965.0008.005-3
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4124 Cancelamento de Registro de Apresentação
+
+ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL
+
+25004.270010/2012-98 6.5965.0008.006-1
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4124 Cancelamento de Registro de Apresentação
+
+ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL
+
+25004.270010/2012-98 6.5965.0008.007-1
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4124 Cancelamento de Registro de Apresentação
+
+CEREAIS PARA ALIMENTAÇÃO INFANTIL COM BIFIDOBACTERIUM LACTIS - MULTICEREAIS - EMBALAGEM 1
+
+25004.330117/2008-37 4.0076.1929.001-2
+
+METALICA 09 Meses
+
+PLASTICO 09 Meses
+
+ALIMENTOS INFANTIS 11/2020
+
+456 Alteração de Rotulagem
+
+CEREAIS PARA ALIMENTAÇÃO INFANTIL COM BIFIDOBACTERIUM LACTIS - MULTICEREAIS - EMBALAGEM 2
+
+25004.330117/2008-37 4.0076.1929.003-9
+
+CELULOSICA 09 Meses
+
+ELASTOMERICA 09 Meses
+
+VIDRO 09 Meses
+
+ALIMENTOS INFANTIS 11/2020
+
+456 Alteração de Rotulagem
+
+CEREAIS PARA ALIMENTAÇÃO INFANTIL COM BIFIDOBACTERIUM LACTIS - ARROZ E AVEIA - SÃO JOSÉ DO RIO PARDO/SP
+
+25004.330118/2008-66 4.0076.1897.001-1
+
+METALICA 09 Meses
+
+PLASTICA 09 Meses
+
+CELULOSICA 09 Meses
+
+VIDRO 09 Meses
+
+ELASTOMERICA 09 Meses
+
+ALIMENTOS INFANTIS 01/2025
+
+456 Alteração de Rotulagem
+
+CEREAIS PARA ALIMENTAÇÃO INFANTIL COM BIFIDOBACTERIUM LACTIS - ARROZ E AVEIA - FEIRA DE SANTANA/BA
+
+25004.330118/2008-66 4.0076.1897.002-8
+
+METALICA 09 Meses
+
+PLASTICA 09 Meses
+
+VIDRO 09 Meses
+
+ELASTOMERICA 09 Meses
+
+CELULOSICA 09 Meses
+
+ALIMENTOS INFANTIS 01/2025
+
+456 Alteração de Rotulagem
+
+CEREAL PARA ALIMENTAÇÃO INFANTIL COM BIFIDOBACTERIUM LACTIS - MILHO - SÃO JOSÉ DO RIO PARDO/SP
+
+25004.330119/2008-95 4.0076.1933.001-4
+
+CELULOSICA 09 Meses
+
+PLASTICO 09 Meses
+
+METALICA 09 Meses
+
+ALIMENTOS INFANTIS 12/2020
+
+456 Alteração de Rotulagem
+
+CEREAL PARA ALIMENTAÇÃO INFANTIL COM BIFIDOBACTERIUM LACTIS - MILHO - SÃO JOSÉ DO RIO PARDO/SP
+
+25004.330119/2008-95 4.0076.1933.002-2
+
+ELASTOMERICA 09 Meses
+
+VIDRO 09 Meses
+
+ALIMENTOS INFANTIS 12/2020
+
+456 Alteração de Rotulagem
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES
+
+25004.330119/2011-05 6.5965.0017.002-8
+
+ALIMENTOS INFANTIS
+
+4124 Cancelamento de Registro de Apresentação
+
+PURÊ DE MAÇÃ E AMEIXA
+
+25351.034855/2020-37 6.5965.0114.001-7
+
+PLASTICA 15 Meses
+
+VIDRO 15 Meses
+
+METALICA 15 Meses
+
+ALIMENTOS INFANTIS 02/2025
+
+NESTLE / NATURNES / GERBER / PAPINHAS NESTLE / MIX DE FRUTAS / PURÊ DE FRUTAS / PUREZINHO DE FRUTAS / POUCH / PRONTINHO / POUCHINHO / LANCHINHO / FRUTAS / MEU PRIMEIRO LANCHINHO / FRUTINHAS
+
+4065 Registro de alimentos de transição para lactentes e crianças de primeira infância
+
+PURÊ DE MAÇÃ
+
+25351.034856/2020-81 6.5965.0115.001-2
+
+PLASTICA 15 Meses
+
+VIDRO 15 Meses
+
+METALICA 15 Meses
+
+ALIMENTOS INFANTIS 02/2025
+
+NESTLE / NATURNES / GERBER / PAPINHAS NESTLE / MIX DE FRUTAS / PURÊ DE FRUTAS / PUREZINHO DE FRUTAS / POUCH / PRONTINHO / POUCHINHO / LANCHINHO / FRUTAS / MEU PRIMEIRO LANCHINHO / FRUTINHAS
+
+4065 Registro de alimentos de transição para lactentes e crianças de primeira infância
+
+PURÊ DE BANANA, MAÇÃ E MANGA
+
+25351.034858/2020-71 6.5965.0116.001-8
+
+PLASTICA 15 Meses
+
+VIDRO 15 Meses
+
+METALICA 15 Meses
+
+ALIMENTOS INFANTIS 02/2025
+
+NESTLE / NATURNES / GERBER / PAPINHAS NESTLE / MIX DE FRUTAS / PURÊ DE FRUTAS / PUREZINHO DE FRUTAS / POUCH / PRONTINHO / POUCHINHO / LANCHINHO / FRUTAS / MEU PRIMEIRO LANCHINHO / FRUTINHAS
+
+4065 Registro de alimentos de transição para lactentes e crianças de primeira infância
+
+PURÊ DE PERA E MANGA
+
+25351.034861/2020-94 6.5965.0117.001-3
+
+PLASTICA 15 Meses
+
+VIDRO 15 Meses
+
+METALICA 15 Meses
+
+ALIMENTOS INFANTIS 02/2025
+
+NESTLE / NATURNES / GERBER / PAPINHAS NESTLE / MIX DE FRUTAS / PURÊ DE FRUTAS / PUREZINHO DE FRUTAS / POUCH / PRONTINHO / POUCHINHO / LANCHINHO / FRUTAS / MEU PRIMEIRO LANCHINHO / FRUTINHAS
+
+4065 Registro de alimentos de transição para lactentes e crianças de primeira infância
+
+ALIMENTO NUTRICIONALMENTE COMPLETO PARA NUTRIÇÃO ENTERAL SABOR ART BAUNILHA
+
+25351.419130/2009-09 4.0076.1881.001-2
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4124 Cancelamento de Registro de Apresentação
+
+ALIMENTO NUTRICIONALMENTE COMPLETO PARA NUTRIÇÃO ENTERAL SABOR ART BAUNILHA
+
+25351.419130/2009-09 4.0076.1881.002-0
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4124 Cancelamento de Registro de Apresentação
+
+MÓDULO DE PROTEÍNA PARA NUTRIÇÃO ENTERAL E ORAL
+
+25351.775203/2010-13 4.0076.1935.005-8
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4124 Cancelamento de Registro de Apresentação
+
+MÓDULO DE L-GLUTAMINA PARA NUTRIÇÃO ENTERAL E ORAL
+
+25351.775316/2010-27 4.0076.1939.005-1
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4124 Cancelamento de Registro de Apresentação
+
+------------------------------------
+
+NUTRIMENTAL S.A. INDÚSTRIA E COMÉRCIO DE ALIMENTOS 76.633.890/0026-99
+
+CEREAL A BASE DE TRIGO, ARROZ, AVEIA, CEVADA E MILHO PRE-COZIDO PARA ALIMENTACAO INFANTIL - SÃO JOSÉ DOS PINHAIS/PR
+
+25023.022725/2008-75 6.2551.0022.001-3
+
+PLASTICO 12 Meses
+
+ALIMENTOS INFANTIS 02/2025
+
+4091 Revalidação de registro de cereais para alimentação infantil
+
+CEREAL A BASE DE TRIGO, ARROZ, AVEIA, CEVADA E MILHO PRE-COZIDO PARA ALIMENTACAO INFANTIL - ARCEBURGO/MG
+
+25023.022725/2008-75 6.2551.0022.002-1
+
+PLASTICO 12 Meses
+
+ALIMENTOS INFANTIS 02/2025
+
+4091 Revalidação de registro de cereais para alimentação infantil
+
+CEREAL A BASE DE TRIGO, ARROZ, AVEIA, CEVADA E MILHO PRE-COZIDO PARA ALIMENTACAO INFANTIL - SÃO JOSÉ DOS PINHAIS/PR
+
+25023.022725/2008-75 6.2551.0022.003-1
+
+PLASTICA 14 Meses
+
+ALIMENTOS INFANTIS 02/2025
+
+4091 Revalidação de registro de cereais para alimentação infantil
+
+CEREAL A BASE DE TRIGO, ARROZ, AVEIA, CEVADA E MILHO PRE-COZIDO PARA ALIMENTACAO INFANTIL - ARCEBURGO/MG
+
+25023.022725/2008-75 6.2551.0022.004-8
+
+PLASTICA 14 Meses
+
+ALIMENTOS INFANTIS 02/2025
+
+4091 Revalidação de registro de cereais para alimentação infantil
+
+CEREAL A BASE DE TRIGO, ARROZ, AVEIA, CEVADA E MILHO PRE-COZIDO PARA ALIMENTACAO INFANTIL - SÃO JOSÉ DOS PINHAIS/PR
+
+25023.022725/2008-75 6.2551.0022.005-6
+
+PLASTICA 18 Meses
+
+ALIMENTOS INFANTIS 02/2025
+
+4091 Revalidação de registro de cereais para alimentação infantil
+
+CEREAL A BASE DE TRIGO, ARROZ, AVEIA, CEVADA E MILHO PRE-COZIDO PARA ALIMENTACAO INFANTIL - ARCEBURGO/MG
+
+25023.022725/2008-75 6.2551.0022.006-4
+
+PLASTICA 18 Meses
+
+ALIMENTOS INFANTIS 02/2025
+
+4091 Revalidação de registro de cereais para alimentação infantil
+
+------------------------------------
+
+PROBIÓTICA LABORATÓRIOS LTDA 56.307.911/0001-10
+
+MÓDULO DE L-GLUTAMINA PARA NUTRIÇÃO ENTERAL OU ORAL
+
+25004.260062/2009-31 4.9377.0087.002-2
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4124 Cancelamento de Registro de Apresentação
+
+MÓDULO DE L-GLUTAMINA PARA NUTRIÇÃO ENTERAL OU ORAL
+
+25004.260062/2009-31 4.9377.0087.005-7
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4124 Cancelamento de Registro de Apresentação
+
+MÓDULO DE L-GLUTAMINA PARA NUTRIÇÃO ENTERAL OU ORAL
+
+25004.260062/2009-31 4.9377.0087.006-5
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4124 Cancelamento de Registro de Apresentação
+
+------------------------------------
+
+SANOFI MEDLEY FARMACÊUTICA LTDA. 10.588.595/0010-92
+
+ESPOROS DE BACILLUS CLAUSII EM SUSPENSÃO - ITALIA
+
+25351.412001/2019-62 6.7450.0001.001-1
+
+PLASTICA 24 Meses
+
+VIDRO 24 Meses
+
+METALICA 24 Meses
+
+SUBSTANCIAS BIOATIVAS E PROBIOTICOS ISOLADOS COM ALEGAÇÃO DE PROP. FUNC. E/OU DE SAUDE. 09/2024
+
+456 Alteração de Rotulagem
+
+ESPOROS DE BACILLUS CLAUSII EM SUSPENSÃO - FRANÇA
+
+25351.412001/2019-62 6.7450.0001.002-1
+
+PLASTICA 24 Meses
+
+VIDRO 24 Meses
+
+METALICA 24 Meses
+
+SUBSTANCIAS BIOATIVAS E PROBIOTICOS ISOLADOS COM ALEGAÇÃO DE PROP. FUNC. E/OU DE SAUDE. 09/2024
+
+456 Alteração de Rotulagem

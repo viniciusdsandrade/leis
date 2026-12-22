@@ -12,41 +12,55 @@ edicao: "241"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-4.648-de-12-de-dezembro-de-2024-601735221"
 sha256_html_fonte: f08dd1357ce3794c5ef02abfb5ce93ace1115ef2f4986b5ba23d31bfc9a87a7e
 baixado_em: 2026-10-16
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE nº 4.648, DE 12 DE DEZEMBRO DE 2024
 
-<div class="texto-dou"><html>
- <head></head>
- <body>
-  <p class="identifica">RESOLUÇÃO-RE nº 4.648, DE 12 DE DEZEMBRO DE 2024</p>
-  <p class="dou-paragraph" >O GERENTE-GERAL DE COSMÉTICOS E SANEANTES DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no uso das atribuições que lhe confere o art. 129, aliado ao art. 203, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC nº 585, de 10 de dezembro de 2021, resolve:</p>
-  <p class="dou-paragraph" >Art. 1º Deferir as petições de Cancelamento de Notificação de Produto Saneante de Risco 1 (um) por ato de ofício, conforme relação anexa.</p>
-  <p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p>
-  <p class="assina">RODRIGO JOSÉ VIANA OTTONI</p>
-  <p class="anexo">ANEXO</p>
-  <p class="dou-paragraph" >ALIANÇA INDÚSTRIA QUÍMICA LTDA / 06.306.095/0001-52</p>
-  <p class="dou-paragraph" >ALIAN K 2207 - PÓS OBRA</p>
-  <p class="dou-paragraph" >25351.443541/2016-45</p>
-  <p class="dou-paragraph" >3199 - Cancelamento de Notificação de Produto de Risco 1 por ato de ofício. / 1630899/24-9</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MVS QUIMICA LTDA / 23.446.872/0001-83</p>
-  <p class="dou-paragraph" >CLORO GEL LIMPPÔ</p>
-  <p class="dou-paragraph" >25351.368093/2024-01</p>
-  <p class="dou-paragraph" >3199 - Cancelamento de Notificação de Produto de Risco 1 por ato de ofício. / 1556267/24-1</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >QUÍMICA BRASIL INDÚSTRIA E COMÉRCIO DE PRODUTOS DE LIMPEZA LTDA / 17.458.880/0001-47</p>
-  <p class="dou-paragraph" >Klinger K80 Action - Elevador de pH</p>
-  <p class="dou-paragraph" >25351.148732/2023-25</p>
-  <p class="dou-paragraph" >3199 - Cancelamento de Notificação de Produto de Risco 1 por ato de ofício. / 1479221/24-4</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >TECNOLLAR INDUSTRIA E COMERCIO DE PRODUTOS DE LIMPEZA LTDA - ME / 07.625.939/0001-90</p>
-  <p class="dou-paragraph" >LIMPCLOR - HIPOCLORITO 2%</p>
-  <p class="dou-paragraph" >25351.041112/2024-47 /</p>
-  <p class="dou-paragraph" >3199 - Cancelamento de Notificação de Produto de Risco 1 por ato de ofício. / 1585379249</p>
- </body>
-</html></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE nº 4.648, DE 12 DE DEZEMBRO DE 2024
 
+O GERENTE-GERAL DE COSMÉTICOS E SANEANTES DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no uso das atribuições que lhe confere o art. 129, aliado ao art. 203, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC nº 585, de 10 de dezembro de 2021, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º** Deferir as petições de Cancelamento de Notificação de Produto Saneante de Risco 1 (um) por ato de ofício, conforme relação anexa.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+RODRIGO JOSÉ VIANA OTTONI
+
+## ANEXO
+
+ALIANÇA INDÚSTRIA QUÍMICA LTDA / 06.306.095/0001-52
+
+ALIAN K 2207 - PÓS OBRA
+
+25351.443541/2016-45
+
+3199 - Cancelamento de Notificação de Produto de Risco 1 por ato de ofício. / 1630899/24-9
+
+--------------------------------------
+
+MVS QUIMICA LTDA / 23.446.872/0001-83
+
+CLORO GEL LIMPPÔ
+
+25351.368093/2024-01
+
+3199 - Cancelamento de Notificação de Produto de Risco 1 por ato de ofício. / 1556267/24-1
+
+--------------------------------------
+
+QUÍMICA BRASIL INDÚSTRIA E COMÉRCIO DE PRODUTOS DE LIMPEZA LTDA / 17.458.880/0001-47
+
+Klinger K80 Action - Elevador de pH
+
+25351.148732/2023-25
+
+3199 - Cancelamento de Notificação de Produto de Risco 1 por ato de ofício. / 1479221/24-4
+
+--------------------------------------
+
+TECNOLLAR INDUSTRIA E COMERCIO DE PRODUTOS DE LIMPEZA LTDA - ME / 07.625.939/0001-90
+
+LIMPCLOR - HIPOCLORITO 2%
+
+25351.041112/2024-47 /
+
+3199 - Cancelamento de Notificação de Produto de Risco 1 por ato de ofício. / 1585379249

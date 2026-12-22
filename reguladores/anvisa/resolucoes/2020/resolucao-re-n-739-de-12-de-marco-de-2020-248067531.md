@@ -12,12 +12,309 @@ edicao: "51"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-739-de-12-de-marco-de-2020-248067531"
 sha256_html_fonte: a1f483a5d755344fd9a17f47b5bb2a91111c24b939bff2d0a77baa5189996d8e
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE nº 739, DE 12 DE MARÇO DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE nº 739, DE 12 DE MARÇO DE 2020</p><p class="dou-paragraph" >O Coordenador de Autorização de Funcionamento de Empresas, Substituto, no uso das atribuições que lhe confere o art. 169, aliado ao art. 54, I, §1° do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC n° 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art. 1º. Cancelar, a pedido, a atividade/classe da Autorização de Funcionamento dos estabelecimentos Farmácias e Drogarias, constantes do anexo desta Resolução.</p><p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">DANIEL MARCOS PEREIRA DOURADO</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >EMPRESA: DINIZ COMERCIO DE PRODUTOS FARMACEUTICOS E HOSPITALARES EIRELI</p><p class="dou-paragraph" >ENDEREÇO: eptg rua quaresmeira 2a lote 8 bloco Q loja 30A</p><p class="dou-paragraph" >BAIRRO: guara I CEP: 71009000 - GUARÁ/DF</p><p class="dou-paragraph" >CNPJ: 18.269.007/0001-79</p><p class="dou-paragraph" >PROCESSO: 25351.023921/2014-03</p><p class="dou-paragraph" >AUTORIZ/MS: 7.09035-7</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >DISPENSAÇÃO DE PLANTAS MEDICINAIS: -</p><p class="dou-paragraph" >FRACIONAMENTO: -</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: CORDEIRO &amp; BAIONI LTDA</p><p class="dou-paragraph" >ENDEREÇO: AVENIDA EDSON LIMA SOUTO Nº277</p><p class="dou-paragraph" >BAIRRO: ZONA 02 CEP: 87200000 - CIANORTE/PR</p><p class="dou-paragraph" >CNPJ: 02.351.246/0001-33</p><p class="dou-paragraph" >PROCESSO: 25351.183128/2002-11</p><p class="dou-paragraph" >AUTORIZ/MS: 0.04268-3</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: EDUARDO DA SILVA WANDERLEY JUNIOR</p><p class="dou-paragraph" >ENDEREÇO: RUA LAURINDO CORDEIRO DE SOUZA SN</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 85162000 - GOIOXIM/PR</p><p class="dou-paragraph" >CNPJ: 27.233.652/0001-22</p><p class="dou-paragraph" >PROCESSO: 25351.766311/2018-13</p><p class="dou-paragraph" >AUTORIZ/MS: 7.62174-6</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: INOVADERME FARMACIA DE MANIPULACAO EIRELI</p><p class="dou-paragraph" >ENDEREÇO: AV. FERNANDES LIMA, 2551, LOJA F-115/A - SHOPPING FAROL</p><p class="dou-paragraph" >BAIRRO: PINHEIRO CEP: 57057450 - MACEIÓ/AL</p><p class="dou-paragraph" >CNPJ: 10.897.706/0001-51</p><p class="dou-paragraph" >PROCESSO: 25351.099743/2018-15</p><p class="dou-paragraph" >AUTORIZ/MS: 7.56856-1</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >MANIPULAÇÃO DE PRODUTOS MAGISTRAIS: -</p><p class="dou-paragraph" >MANIPULAÇÃO DE PRODUTOS OFICINAIS: -</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: M. R. DE OLIVEIRA DROGARIA EIRELI - EPP</p><p class="dou-paragraph" >ENDEREÇO: AVENIDA ARGENTINA, 817</p><p class="dou-paragraph" >BAIRRO: PARQUE PARAÍSO CEP: 06852490 - ITAPECERICA DA SERRA/SP</p><p class="dou-paragraph" >CNPJ: 17.649.684/0001-50</p><p class="dou-paragraph" >PROCESSO: 25351.250920/2014-21</p><p class="dou-paragraph" >AUTORIZ/MS: 7.16818-1</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: COMÉRCIO DE MEDICAMENTOS BRAIR LTDA</p><p class="dou-paragraph" >ENDEREÇO: RUA JOÃO SARMENTO 491</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 95520000 - OSÓRIO/RS</p><p class="dou-paragraph" >CNPJ: 88.212.113/0625-55</p><p class="dou-paragraph" >PROCESSO: 25351.474170/2017-24</p><p class="dou-paragraph" >AUTORIZ/MS: 7.53866-6</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: ONCO PROD DISTRIBUIDORA DE PRODUTOS HOSPITALARES E ONCOLOGICOS S.A.</p><p class="dou-paragraph" >ENDEREÇO: AV IBIRAPUERA 2120 18º ANDAR CONJS 184,185 E 186</p><p class="dou-paragraph" >BAIRRO: INDIANÓPOLIS CEP: 04028001 - SÃO PAULO/SP</p><p class="dou-paragraph" >CNPJ: 04.307.650/0004-88</p><p class="dou-paragraph" >PROCESSO: 25351.136284/2010-38</p><p class="dou-paragraph" >AUTORIZ/MS: 0.65210-1</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: CIA LATINO AMERICANA DE MEDICAMENTOS</p><p class="dou-paragraph" >ENDEREÇO: R DOMINGOS CORDEIRO, 958</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 83601120 - CAMPO LARGO/PR</p><p class="dou-paragraph" >CNPJ: 84.683.481/0423-33</p><p class="dou-paragraph" >PROCESSO: 25351.151585/2016-41</p><p class="dou-paragraph" >AUTORIZ/MS: 7.46251-2</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >DISPENSAÇÃO DE PLANTAS MEDICINAIS: -</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: DROGARIA QUEIROZ FELIPE LTDA</p><p class="dou-paragraph" >ENDEREÇO: RUA LEILA MARGARIDA TAKEUCHI, 330</p><p class="dou-paragraph" >BAIRRO: VILA FIGUEIRA CEP: 08676120 - SUZANO/SP</p><p class="dou-paragraph" >CNPJ: 33.774.482/0001-96</p><p class="dou-paragraph" >PROCESSO: 25351.344002/2019-77</p><p class="dou-paragraph" >AUTORIZ/MS: 7.67697-5</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >DISPENSAÇÃO DE PLANTAS MEDICINAIS: -</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: S F MOURA FARMACIA</p><p class="dou-paragraph" >ENDEREÇO: RUA BANDEIRAS, 14</p><p class="dou-paragraph" >BAIRRO: JARDIM BANDEIRANTES CEP: 84269100 - TELÊMACO BORBA/PR</p><p class="dou-paragraph" >CNPJ: 32.313.588/0001-20</p><p class="dou-paragraph" >PROCESSO: 25351.039039/2019-86</p><p class="dou-paragraph" >AUTORIZ/MS: 7.63354-4</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE nº 739, DE 12 DE MARÇO DE 2020
 
+O Coordenador de Autorização de Funcionamento de Empresas, Substituto, no uso das atribuições que lhe confere o art. 169, aliado ao art. 54, I, §1° do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC n° 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º.** Cancelar, a pedido, a atividade/classe da Autorização de Funcionamento dos estabelecimentos Farmácias e Drogarias, constantes do anexo desta Resolução.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+DANIEL MARCOS PEREIRA DOURADO
+
+## ANEXO
+
+EMPRESA: DINIZ COMERCIO DE PRODUTOS FARMACEUTICOS E HOSPITALARES EIRELI
+
+ENDEREÇO: eptg rua quaresmeira 2a lote 8 bloco Q loja 30A
+
+BAIRRO: guara I CEP: 71009000 - GUARÁ/DF
+
+CNPJ: 18.269.007/0001-79
+
+PROCESSO: 25351.023921/2014-03
+
+AUTORIZ/MS: 7.09035-7
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+DISPENSAÇÃO DE PLANTAS MEDICINAIS: -
+
+FRACIONAMENTO: -
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+----------------------------------------------------
+
+EMPRESA: CORDEIRO & BAIONI LTDA
+
+ENDEREÇO: AVENIDA EDSON LIMA SOUTO Nº277
+
+BAIRRO: ZONA 02 CEP: 87200000 - CIANORTE/PR
+
+CNPJ: 02.351.246/0001-33
+
+PROCESSO: 25351.183128/2002-11
+
+AUTORIZ/MS: 0.04268-3
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+----------------------------------------------------
+
+EMPRESA: EDUARDO DA SILVA WANDERLEY JUNIOR
+
+ENDEREÇO: RUA LAURINDO CORDEIRO DE SOUZA SN
+
+BAIRRO: CENTRO CEP: 85162000 - GOIOXIM/PR
+
+CNPJ: 27.233.652/0001-22
+
+PROCESSO: 25351.766311/2018-13
+
+AUTORIZ/MS: 7.62174-6
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+----------------------------------------------------
+
+EMPRESA: INOVADERME FARMACIA DE MANIPULACAO EIRELI
+
+ENDEREÇO: AV. FERNANDES LIMA, 2551, LOJA F-115/A - SHOPPING FAROL
+
+BAIRRO: PINHEIRO CEP: 57057450 - MACEIÓ/AL
+
+CNPJ: 10.897.706/0001-51
+
+PROCESSO: 25351.099743/2018-15
+
+AUTORIZ/MS: 7.56856-1
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+MANIPULAÇÃO DE PRODUTOS MAGISTRAIS: -
+
+MANIPULAÇÃO DE PRODUTOS OFICINAIS: -
+
+----------------------------------------------------
+
+EMPRESA: M. R. DE OLIVEIRA DROGARIA EIRELI - EPP
+
+ENDEREÇO: AVENIDA ARGENTINA, 817
+
+BAIRRO: PARQUE PARAÍSO CEP: 06852490 - ITAPECERICA DA SERRA/SP
+
+CNPJ: 17.649.684/0001-50
+
+PROCESSO: 25351.250920/2014-21
+
+AUTORIZ/MS: 7.16818-1
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+----------------------------------------------------
+
+EMPRESA: COMÉRCIO DE MEDICAMENTOS BRAIR LTDA
+
+ENDEREÇO: RUA JOÃO SARMENTO 491
+
+BAIRRO: CENTRO CEP: 95520000 - OSÓRIO/RS
+
+CNPJ: 88.212.113/0625-55
+
+PROCESSO: 25351.474170/2017-24
+
+AUTORIZ/MS: 7.53866-6
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+----------------------------------------------------
+
+EMPRESA: ONCO PROD DISTRIBUIDORA DE PRODUTOS HOSPITALARES E ONCOLOGICOS S.A.
+
+ENDEREÇO: AV IBIRAPUERA 2120 18º ANDAR CONJS 184,185 E 186
+
+BAIRRO: INDIANÓPOLIS CEP: 04028001 - SÃO PAULO/SP
+
+CNPJ: 04.307.650/0004-88
+
+PROCESSO: 25351.136284/2010-38
+
+AUTORIZ/MS: 0.65210-1
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+----------------------------------------------------
+
+EMPRESA: CIA LATINO AMERICANA DE MEDICAMENTOS
+
+ENDEREÇO: R DOMINGOS CORDEIRO, 958
+
+BAIRRO: CENTRO CEP: 83601120 - CAMPO LARGO/PR
+
+CNPJ: 84.683.481/0423-33
+
+PROCESSO: 25351.151585/2016-41
+
+AUTORIZ/MS: 7.46251-2
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+DISPENSAÇÃO DE PLANTAS MEDICINAIS: -
+
+----------------------------------------------------
+
+EMPRESA: DROGARIA QUEIROZ FELIPE LTDA
+
+ENDEREÇO: RUA LEILA MARGARIDA TAKEUCHI, 330
+
+BAIRRO: VILA FIGUEIRA CEP: 08676120 - SUZANO/SP
+
+CNPJ: 33.774.482/0001-96
+
+PROCESSO: 25351.344002/2019-77
+
+AUTORIZ/MS: 7.67697-5
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+DISPENSAÇÃO DE PLANTAS MEDICINAIS: -
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+----------------------------------------------------
+
+EMPRESA: S F MOURA FARMACIA
+
+ENDEREÇO: RUA BANDEIRAS, 14
+
+BAIRRO: JARDIM BANDEIRANTES CEP: 84269100 - TELÊMACO BORBA/PR
+
+CNPJ: 32.313.588/0001-20
+
+PROCESSO: 25351.039039/2019-86
+
+AUTORIZ/MS: 7.63354-4
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:

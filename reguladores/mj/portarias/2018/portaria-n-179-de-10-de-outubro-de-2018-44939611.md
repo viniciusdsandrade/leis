@@ -12,274 +12,267 @@ edicao: "197"
 fonte: "https://www.in.gov.br/web/dou/-/portaria-n-179-de-10-de-outubro-de-2018-44939611"
 sha256_html_fonte: 62460adab34f2b45ba36a036e5ea7acefcf2eceb9250fff0a836559f216a83c5
 baixado_em: 2026-10-27
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # PORTARIA Nº 179, DE 10 DE OUTUBRO DE 2018
 
-<div class="texto-dou"><p class="dou-paragraph">&nbsp;</p>
+PORTARIA Nº 179, DE 10 DE OUTUBRO DE 2018
 
-<p class="identifica">PORTARIA Nº 179, DE 10 DE OUTUBRO DE 2018</p>
+O Diretor, no uso de suas atribuições, e tendo em vista o disposto nos artigos 21, Inciso XVI, e 220, parágrafo 3º, Inciso I, da Constituição Federal e artigo 74 da Lei 8.069, de 13 de julho de 1990, com base na Portaria SNJ nº 08, de 06 de julho de 2006, publicada no DOU de 07 de julho de 2006, aprovando o Manual da Nova Classificação Indicativa e na Portaria nº 1.189 de 03 de agosto de 2018, publicada no DOU de 06 de agosto de 2018, resolve classificar:
 
-<p class="dou-paragraph">O Diretor, no uso de suas atribuições, e tendo em vista o disposto nos artigos 21, Inciso XVI, e 220, parágrafo 3º, Inciso I, da Constituição Federal e artigo 74 da Lei 8.069, de 13 de julho de 1990, com base na Portaria SNJ nº 08, de 06 de julho de 2006, publicada no DOU de 07 de julho de 2006, aprovando o Manual da Nova Classificação Indicativa e na Portaria nº 1.189 de 03 de agosto de 2018, publicada no DOU de 06 de agosto de 2018, resolve classificar:</p>
+Filme: A VINGANÇA DE LEFTY BROWN (THE BALLAD OF LEFTY BROWN, Estados Unidos da América - 2017)
 
-<p class="dou-paragraph">Filme: A VINGANÇA DE LEFTY BROWN (THE BALLAD OF LEFTY BROWN, Estados Unidos da América - 2017)</p>
+Produtor(es): Higher Content
 
-<p class="dou-paragraph">Produtor(es): Higher Content</p>
+Diretor(es): Jared Moshé
 
-<p class="dou-paragraph">Diretor(es): Jared Moshé</p>
+Distribuidor(es): ANTÔNIO FERNANDES FILMES LTDA / CALIFÓRNIA FILMES
 
-<p class="dou-paragraph">Distribuidor(es): ANTÔNIO FERNANDES FILMES LTDA / CALIFÓRNIA FILMES</p>
+Classificação Pretendida: não recomendado para menores de 14 (catorze) anos
 
-<p class="dou-paragraph">Classificação Pretendida: não recomendado para menores de 14 (catorze) anos</p>
+Gênero: Faroeste
 
-<p class="dou-paragraph">Gênero: Faroeste</p>
+Tipo de Material Analisado: Link Internet
 
-<p class="dou-paragraph">Tipo de Material Analisado: Link Internet</p>
+Classificação Atribuída: não recomendado para menores de 14 (catorze) anos
 
-<p class="dou-paragraph">Classificação Atribuída: não recomendado para menores de 14 (catorze) anos</p>
+Contém: Violência , Drogas Lícitas e Conteúdo impactante
 
-<p class="dou-paragraph">Contém: Violência , Drogas Lícitas e Conteúdo impactante</p>
+Processo: 08000.034447/2018-21
 
-<p class="dou-paragraph">Processo: 08000.034447/2018-21</p>
+Requerente: SET - SERVIÇOS EMPRESARIAIS LTDA. EPP
 
-<p class="dou-paragraph">Requerente: SET - SERVIÇOS EMPRESARIAIS LTDA. EPP</p>
+Filme: JOHNNY ENGLISH 3.0 (JOHNNY ENGLISH STRIKES AGAIN, Estados Unidos da América / Reino Unido - 2018)
 
-<p class="dou-paragraph">Filme: JOHNNY ENGLISH 3.0 (JOHNNY ENGLISH STRIKES AGAIN, Estados Unidos da América / Reino Unido - 2018)</p>
+Produtor(es): Universal Pictures/Studiocanal
 
-<p class="dou-paragraph">Produtor(es): Universal Pictures/Studiocanal</p>
+Diretor(es): David Kerr
 
-<p class="dou-paragraph">Diretor(es): David Kerr</p>
+Distribuidor(es): UNIVERSAL PICTURES INTERNATIONAL BRAZIL LTDA.
 
-<p class="dou-paragraph">Distribuidor(es): UNIVERSAL PICTURES INTERNATIONAL BRAZIL LTDA.</p>
+Classificação Pretendida: livre
 
-<p class="dou-paragraph">Classificação Pretendida: livre</p>
+Gênero: Aventura/Ação/Comédia
 
-<p class="dou-paragraph">Gênero: Aventura/Ação/Comédia</p>
+Tipo de Material Analisado: Digital
 
-<p class="dou-paragraph">Tipo de Material Analisado: Digital</p>
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
 
-<p class="dou-paragraph">Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p>
+Contém: Violência e Drogas Lícitas
 
-<p class="dou-paragraph">Contém: Violência e Drogas Lícitas</p>
+Processo: 08000.036579/2018-98
 
-<p class="dou-paragraph">Processo: 08000.036579/2018-98</p>
+Requerente: SET - SERVIÇOS EMPRESARIAIS LTDA. EPP
 
-<p class="dou-paragraph">Requerente: SET - SERVIÇOS EMPRESARIAIS LTDA. EPP</p>
+Trailer: DON`T WORRY, HE WON`T GET FAR ON FOOT (Estados Unidos da América - 2018)
 
-<p class="dou-paragraph">Trailer: DON`T WORRY, HE WON`T GET FAR ON FOOT (Estados Unidos da América - 2018)</p>
+Produtor(es): Steve Golin/Nicolas Lhermitte/Charles-Marie Anthonioz/Mourad Belkeddar
 
-<p class="dou-paragraph">Produtor(es): Steve Golin/Nicolas Lhermitte/Charles-Marie Anthonioz/Mourad Belkeddar</p>
+Diretor(es): Gus Van Sant
 
-<p class="dou-paragraph">Diretor(es): Gus Van Sant</p>
+Distribuidor(es): DIAMOND FILMS DO BRASIL PRODUÇÃO E DISTRIBUIDORA AUDIOVISUAL LTDA
 
-<p class="dou-paragraph">Distribuidor(es): DIAMOND FILMS DO BRASIL PRODUÇÃO E DISTRIBUIDORA AUDIOVISUAL LTDA</p>
+Classificação Pretendida: livre
 
-<p class="dou-paragraph">Classificação Pretendida: livre</p>
+Gênero: Drama
 
-<p class="dou-paragraph">Gênero: Drama</p>
+Tipo de Material Analisado: Link Internet
 
-<p class="dou-paragraph">Tipo de Material Analisado: Link Internet</p>
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
 
-<p class="dou-paragraph">Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p>
+Contém: Drogas Lícitas
 
-<p class="dou-paragraph">Contém: Drogas Lícitas</p>
+Processo: 08000.037771/2018-00
 
-<p class="dou-paragraph">Processo: 08000.037771/2018-00</p>
+Requerente: SET - SERVIÇOS EMPRESARIAIS LTDA. EPP
 
-<p class="dou-paragraph">Requerente: SET - SERVIÇOS EMPRESARIAIS LTDA. EPP</p>
+Trailer: DE REPENTE UMA FAMÍLIA (INSTANT FAMILY, Inglaterra - 2018)
 
-<p class="dou-paragraph">Trailer: DE REPENTE UMA FAMÍLIA (INSTANT FAMILY, Inglaterra - 2018)</p>
+Produtor(es): Sean Anders/John Morris/Mark Wahlberg
 
-<p class="dou-paragraph">Produtor(es): Sean Anders/John Morris/Mark Wahlberg</p>
+Diretor(es): Sean Anders
 
-<p class="dou-paragraph">Diretor(es): Sean Anders</p>
+Distribuidor(es): Paramount Pictures Brasil Distribuidora de Filmes Ltda
 
-<p class="dou-paragraph">Distribuidor(es): Paramount Pictures Brasil Distribuidora de Filmes Ltda</p>
+Classificação Pretendida: livre
 
-<p class="dou-paragraph">Classificação Pretendida: livre</p>
+Gênero: Drama/Comédia
 
-<p class="dou-paragraph">Gênero: Drama/Comédia</p>
+Tipo de Material Analisado: Link Internet
 
-<p class="dou-paragraph">Tipo de Material Analisado: Link Internet</p>
+Classificação Atribuída: livre
 
-<p class="dou-paragraph">Classificação Atribuída: livre</p>
+Processo: 08000.038568/2018-42
 
-<p class="dou-paragraph">Processo: 08000.038568/2018-42</p>
+Requerente: SET - SERVIÇOS EMPRESARIAIS LTDA. EPP
 
-<p class="dou-paragraph">Requerente: SET - SERVIÇOS EMPRESARIAIS LTDA. EPP</p>
+Trailer: LIZZIE (Estados Unidos da América - 2018)
 
-<p class="dou-paragraph">Trailer: LIZZIE (Estados Unidos da América - 2018)</p>
+Produtor(es): Namoi Despres/Liz Destro/Chloe Sevigny
 
-<p class="dou-paragraph">Produtor(es): Namoi Despres/Liz Destro/Chloe Sevigny</p>
+Diretor(es): Craig William Macneill
 
-<p class="dou-paragraph">Diretor(es): Craig William Macneill</p>
+Distribuidor(es): DIAMOND FILMS DO BRASIL PRODUÇÃO E DISTRIBUIDORA AUDIOVISUAL LTDA
 
-<p class="dou-paragraph">Distribuidor(es): DIAMOND FILMS DO BRASIL PRODUÇÃO E DISTRIBUIDORA AUDIOVISUAL LTDA</p>
+Classificação Pretendida: livre
 
-<p class="dou-paragraph">Classificação Pretendida: livre</p>
+Gênero: Drama
 
-<p class="dou-paragraph">Gênero: Drama</p>
+Tipo de Material Analisado: Link Internet
 
-<p class="dou-paragraph">Tipo de Material Analisado: Link Internet</p>
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
 
-<p class="dou-paragraph">Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p>
+Contém: Violência
 
-<p class="dou-paragraph">Contém: Violência</p>
+Processo: 08000.038572/2018-19
 
-<p class="dou-paragraph">Processo: 08000.038572/2018-19</p>
+Requerente: SET - SERVIÇOS EMPRESARIAIS LTDA. EPP
 
-<p class="dou-paragraph">Requerente: SET - SERVIÇOS EMPRESARIAIS LTDA. EPP</p>
+Trailer: AQUAMAN - TRAILER 2 - POWER HALL (AQUAMAN, Estados Unidos da América - 2018)
 
-<p class="dou-paragraph">Trailer: AQUAMAN - TRAILER 2 - POWER HALL (AQUAMAN, Estados Unidos da América - 2018)</p>
+Produtor(es): Warner Bros. International
 
-<p class="dou-paragraph">Produtor(es): Warner Bros. International</p>
+Diretor(es): James Wan
 
-<p class="dou-paragraph">Diretor(es): James Wan</p>
+Distribuidor(es): Warner Bros. (South), Inc.
 
-<p class="dou-paragraph">Distribuidor(es): Warner Bros. (South), Inc.</p>
+Classificação Pretendida: livre
 
-<p class="dou-paragraph">Classificação Pretendida: livre</p>
+Gênero: Aventura/Ação/Ficção
 
-<p class="dou-paragraph">Gênero: Aventura/Ação/Ficção</p>
+Tipo de Material Analisado: Link Internet
 
-<p class="dou-paragraph">Tipo de Material Analisado: Link Internet</p>
+Classificação Atribuída: livre
 
-<p class="dou-paragraph">Classificação Atribuída: livre</p>
+Contém: Violência
 
-<p class="dou-paragraph">Contém: Violência</p>
+Processo: 08000.038573/2018-55
 
-<p class="dou-paragraph">Processo: 08000.038573/2018-55</p>
+Requerente: SET - SERVIÇOS EMPRESARIAIS LTDA. EPP
 
-<p class="dou-paragraph">Requerente: SET - SERVIÇOS EMPRESARIAIS LTDA. EPP</p>
+Trailer: O COLAR DE CORALINA (Brasil - 2017)
 
-<p class="dou-paragraph">Trailer: O COLAR DE CORALINA (Brasil - 2017)</p>
+Diretor(es): Reginaldo Gontijo
 
-<p class="dou-paragraph">Diretor(es): Reginaldo Gontijo</p>
+Distribuidor(es): O2 PRODUÇÕES ARTÍSTICAS E CINEMATOGRÁFICAS LTDA.
 
-<p class="dou-paragraph">Distribuidor(es): O2 PRODUÇÕES ARTÍSTICAS E CINEMATOGRÁFICAS LTDA.</p>
+Classificação Pretendida: livre
 
-<p class="dou-paragraph">Classificação Pretendida: livre</p>
+Gênero: Drama/Musical
 
-<p class="dou-paragraph">Gênero: Drama/Musical</p>
+Tipo de Material Analisado: Link Internet
 
-<p class="dou-paragraph">Tipo de Material Analisado: Link Internet</p>
+Classificação Atribuída: livre
 
-<p class="dou-paragraph">Classificação Atribuída: livre</p>
+Processo: 08000.038577/2018-33
 
-<p class="dou-paragraph">Processo: 08000.038577/2018-33</p>
+Requerente: SET - SERVIÇOS EMPRESARIAIS LTDA. EPP
 
-<p class="dou-paragraph">Requerente: SET - SERVIÇOS EMPRESARIAIS LTDA. EPP</p>
+Filme: MENINA DE BARRO (Brasil - 2017)
 
-<p class="dou-paragraph">Filme: MENINA DE BARRO (Brasil - 2017)</p>
+Produtor(es): Vinícius Machado/Bia Venturini/Fernanda Siciliano
 
-<p class="dou-paragraph">Produtor(es): Vinícius Machado/Bia Venturini/Fernanda Siciliano</p>
+Diretor(es): Vinícius Machado
 
-<p class="dou-paragraph">Diretor(es): Vinícius Machado</p>
+Distribuidor(es): OF PRODUÇÃO CULTURAL
 
-<p class="dou-paragraph">Distribuidor(es): OF PRODUÇÃO CULTURAL</p>
+Classificação Pretendida: não recomendado para menores de 12 (doze) anos
 
-<p class="dou-paragraph">Classificação Pretendida: não recomendado para menores de 12 (doze) anos</p>
+Gênero: Drama
 
-<p class="dou-paragraph">Gênero: Drama</p>
+Tipo de Material Analisado: Link Internet
 
-<p class="dou-paragraph">Tipo de Material Analisado: Link Internet</p>
+Classificação Atribuída: não recomendado para menores de 14 (catorze) anos
 
-<p class="dou-paragraph">Classificação Atribuída: não recomendado para menores de 14 (catorze) anos</p>
+Contém: Violência
 
-<p class="dou-paragraph">Contém: Violência</p>
+Processo: 08017.001265/2018-95
 
-<p class="dou-paragraph">Processo: 08017.001265/2018-95</p>
+Requerente: PAULO VINÍCIUS SOUZA MACHADO
 
-<p class="dou-paragraph">Requerente: PAULO VINÍCIUS SOUZA MACHADO</p>
+Conjunto de Episódios: AS MICROAVENTURAS DE TITO E MUDA - 1ª TEMPORADA (Brasil - 2018)
 
-<p class="dou-paragraph">Conjunto de Episódios: AS MICROAVENTURAS DE TITO E MUDA - 1ª TEMPORADA (Brasil - 2018)</p>
+Episódio(s): 01 A 13
 
-<p class="dou-paragraph">Episódio(s): 01 A 13</p>
+Produtor(es): Neoplastique Entretenimento Ltda./Empresa Brasil de Comunicação - EBC
 
-<p class="dou-paragraph">Produtor(es): Neoplastique Entretenimento Ltda./Empresa Brasil de Comunicação - EBC</p>
+Diretor(es): Victor Hugo Maciel Sansão Borges
 
-<p class="dou-paragraph">Diretor(es): Victor Hugo Maciel Sansão Borges</p>
+Classificação Pretendida: livre
 
-<p class="dou-paragraph">Classificação Pretendida: livre</p>
+Gênero: Infantil/Animação
 
-<p class="dou-paragraph">Gênero: Infantil/Animação</p>
+Tipo de Material Analisado: Link Internet
 
-<p class="dou-paragraph">Tipo de Material Analisado: Link Internet</p>
+Classificação Atribuída: livre
 
-<p class="dou-paragraph">Classificação Atribuída: livre</p>
+Processo: 08017.001344/2018-04
 
-<p class="dou-paragraph">Processo: 08017.001344/2018-04</p>
+Requerente: NEOPLASTIQUE ENTRETENIMENTO LTDA.
 
-<p class="dou-paragraph">Requerente: NEOPLASTIQUE ENTRETENIMENTO LTDA.</p>
+Trailer: INTIMIDADE ENTRE ESTRANHOS (Brasil - 2018)
 
-<p class="dou-paragraph">Trailer: INTIMIDADE ENTRE ESTRANHOS (Brasil - 2018)</p>
+Produtor(es): Iafa Britz
 
-<p class="dou-paragraph">Produtor(es): Iafa Britz</p>
+Diretor(es): José Alvarenga Junior
 
-<p class="dou-paragraph">Diretor(es): José Alvarenga Junior</p>
+Distribuidor(es): GALERIA DISTRIBUIDORA
 
-<p class="dou-paragraph">Distribuidor(es): GALERIA DISTRIBUIDORA</p>
+Classificação Pretendida: livre
 
-<p class="dou-paragraph">Classificação Pretendida: livre</p>
+Gênero: Drama
 
-<p class="dou-paragraph">Gênero: Drama</p>
+Tipo de Material Analisado: Link Internet
 
-<p class="dou-paragraph">Tipo de Material Analisado: Link Internet</p>
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
 
-<p class="dou-paragraph">Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p>
+Contém: Drogas Lícitas
 
-<p class="dou-paragraph">Contém: Drogas Lícitas</p>
+Processo: 08017.001406/2018-70
 
-<p class="dou-paragraph">Processo: 08017.001406/2018-70</p>
+Requerente: VITRINE FILMES
 
-<p class="dou-paragraph">Requerente: VITRINE FILMES</p>
+Programa: PALAVRA AMIGA (Brasil - 2012)
 
-<p class="dou-paragraph">Programa: PALAVRA AMIGA (Brasil - 2012)</p>
+Produtor(es): Rádio e Televisão Record S/A.
 
-<p class="dou-paragraph">Produtor(es): Rádio e Televisão Record S/A.</p>
+Diretor(es): Francisco Albertot Neto
 
-<p class="dou-paragraph">Diretor(es): Francisco Albertot Neto</p>
+Distribuidor(es): Rádio e Televisão Record S/A.
 
-<p class="dou-paragraph">Distribuidor(es): Rádio e Televisão Record S/A.</p>
+Classificação Pretendida: não recomendado para menores de 10 (dez) anos
 
-<p class="dou-paragraph">Classificação Pretendida: não recomendado para menores de 10 (dez) anos</p>
+Gênero: Religioso
 
-<p class="dou-paragraph">Gênero: Religioso</p>
+Tipo de Material Analisado: Monitoramento
 
-<p class="dou-paragraph">Tipo de Material Analisado: Monitoramento</p>
+Classificação Atribuída: não recomendado para menores de 10 (dez) anos
 
-<p class="dou-paragraph">Classificação Atribuída: não recomendado para menores de 10 (dez) anos</p>
+Contém: Conteúdo impactante
 
-<p class="dou-paragraph">Contém: Conteúdo impactante</p>
+Processo: 08017.002463/2012-81
 
-<p class="dou-paragraph">Processo: 08017.002463/2012-81</p>
+Requerente: SET - SERVIÇOS EMPRESARIAIS LTDA. EPP
 
-<p class="dou-paragraph">Requerente: SET - SERVIÇOS EMPRESARIAIS LTDA. EPP</p>
+Trailer: AMANHÃ CHEGOU (Brasil - 2017)
 
-<p class="dou-paragraph">Trailer: AMANHÃ CHEGOU (Brasil - 2017)</p>
+Produtor(es): Atômica Projetos e Produções Artísticas Ltda ME
 
-<p class="dou-paragraph">Produtor(es): Atômica Projetos e Produções Artísticas Ltda ME</p>
+Diretor(es): Renata Simões
 
-<p class="dou-paragraph">Diretor(es): Renata Simões</p>
+Distribuidor(es): ELO COMPANY
 
-<p class="dou-paragraph">Distribuidor(es): ELO COMPANY</p>
+Classificação Pretendida: não recomendado para menores de 10 (dez) anos
 
-<p class="dou-paragraph">Classificação Pretendida: não recomendado para menores de 10 (dez) anos</p>
+Gênero: Documentário
 
-<p class="dou-paragraph">Gênero: Documentário</p>
+Tipo de Material Analisado: Link Internet
 
-<p class="dou-paragraph">Tipo de Material Analisado: Link Internet</p>
+Classificação Atribuída: não recomendado para menores de 10 (dez) anos
 
-<p class="dou-paragraph">Classificação Atribuída: não recomendado para menores de 10 (dez) anos</p>
+Contém: Violência
 
-<p class="dou-paragraph">Contém: Violência</p>
+Processo: 08017.001409/2018-11
 
-<p class="dou-paragraph">Processo: 08017.001409/2018-11</p>
+Requerente: ELO COMPANY
 
-<p class="dou-paragraph">Requerente: ELO COMPANY</p>
-
-<p class="assina">GERALDO LUIZ NUGOLI COSTA</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
-
-
-&#32;&#32;&#32;&#32;&#32;&#32;
+GERALDO LUIZ NUGOLI COSTA

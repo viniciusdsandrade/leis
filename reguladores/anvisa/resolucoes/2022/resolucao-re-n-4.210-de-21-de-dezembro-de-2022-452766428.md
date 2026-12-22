@@ -12,893 +12,1759 @@ edicao: "240"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-4.210-de-21-de-dezembro-de-2022-452766428"
 sha256_html_fonte: fab3e553187e6f5d66bc3ef39ed838a88a6c26485dced77538e5ffd2872a3141
 baixado_em: 2026-10-20
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 4.210, DE 21 DE DEZEMBRO DE 2022
 
-<div class="texto-dou"><html>
- <head></head>
- <body>
-  <p class="identifica">RESOLUÇÃO-RE Nº 4.210, DE 21 DE DEZEMBRO DE 2022</p>
-  <p class="dou-paragraph" >O Coordenador de Autorização de Funcionamento de Empresas, no uso das atribuições que lhe confere o art. 144, aliado ao art. 203, I, §1° do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC n° 585, de 10 de dezembro de 2021, resolve:</p>
-  <p class="dou-paragraph" >Art. 1º. Conceder Autorização de Funcionamento para Empresas constantes no anexo desta Resolução.</p>
-  <p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p>
-  <p class="assina">DANIEL MARCOS PEREIRA DOURADO</p>
-  <p class="anexo">ANEXO</p>
-  <p class="dou-paragraph" >DROGARIA GATTI TRINDADE LTDA / 48.339.601/0001-50</p>
-  <p class="dou-paragraph" >25351.581765/2022-01 / 7947589</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955835228</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >HOREBE DIAGNOSTICA PROTUTOS LABORATORIAIS LTDA / 40.393.432/0001-24</p>
-  <p class="dou-paragraph" >25351.391125/2022-01 / 8259811</p>
-  <p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4720116221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >INOVMED DISTRIBUIDORA DE MEDICAMENTOS E MATERIAIS HOSPITALARES EIRELI / 34.265.189/0001-66</p>
-  <p class="dou-paragraph" >25351.562973/2022-01 / 3118033</p>
-  <p class="dou-paragraph" >740 - AFE - CONCESSÃO - SANEANTES DOMISSANITÁRIOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4927084221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGALIRA FORMULAS COMERCIO DE PRODUTOS FARMACEUTICOS LTDA EPP / 01.031.579/0012-75</p>
-  <p class="dou-paragraph" >25351.584861/2022-01 / 7947471</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961625221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FONTEMED MATERIAIS E SERVIÇOS HOSPITALARES LTDA / 43.939.840/0001-27</p>
-  <p class="dou-paragraph" >25351.568372/2022-01 / 8259920</p>
-  <p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4936847224</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >SILP CATANDUVA COMÉRCIO DE EMBALAGENS LTDA. / 24.533.613/0001-52</p>
-  <p class="dou-paragraph" >25351.574690/2022-01 / 4051579</p>
-  <p class="dou-paragraph" >723 - AFE - CONCESSÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - DISTRIBUIDORA (SOMENTE MATRIZ) / 4946217223</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >COMERCIO DE MEDICAMENTOS BRAIR LTDA / 88.212.113/1163-10</p>
-  <p class="dou-paragraph" >25351.388471/2022-01 / 7946981</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4715135228</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0413-56</p>
-  <p class="dou-paragraph" >25351.581772/2022-02 / 7947652</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955856221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >M T DOS SANTOS LTDA / 47.251.777/0001-92</p>
-  <p class="dou-paragraph" >25351.571386/2022-02 / 1283720</p>
-  <p class="dou-paragraph" >702 - AFE - CONCESSÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4941860225</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >bnc medicamentos ltda / 45.541.925/0001-88</p>
-  <p class="dou-paragraph" >25351.584879/2022-02 / 7947879</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961676225</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FIC FORNECIMENTO DE INSUMOS CLINICOS LTDA / 45.617.920/0001-91</p>
-  <p class="dou-paragraph" >25351.460479/2022-02 / 8259535</p>
-  <p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4844884221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DL LOGISTICA LTDA / 44.223.658/0001-38</p>
-  <p class="dou-paragraph" >25351.567308/2022-03 / 1283811</p>
-  <p class="dou-paragraph" >701 - AFE - CONCESSÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - TRANSPORTADORA (SOMENTE MATRIZ) / 4935486228</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0422-47</p>
-  <p class="dou-paragraph" >25351.584886/2022-04 / 7948002</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961694223</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0402-01</p>
-  <p class="dou-paragraph" >25351.581797/2022-06 / 7947991</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955951226</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA OUTRAFARMA PAULISTANO / 43.699.538/0001-49</p>
-  <p class="dou-paragraph" >25351.584893/2022-06 / 7948078</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961716228</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA E PERFUMARIA RAMOS LTDA / 18.752.831/0001-85</p>
-  <p class="dou-paragraph" >25351.468421/2022-07 / 7947531</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4857793226</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >RAIA DROGASIL S/A / 61.585.865/3110-76</p>
-  <p class="dou-paragraph" >25351.584854/2022-09 / 7947436</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961609229</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DAMIANA BATISTA DA SILVA / 47.728.926/0001-61</p>
-  <p class="dou-paragraph" >25351.576689/2022-11 / 7947268</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4948169220</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >JURANDIR R DE OLIVEIRA FILHO / 40.518.275/0001-36</p>
-  <p class="dou-paragraph" >25351.576706/2022-11 / 7947090</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4948225224</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FARMACIA MARTINS E ANDRADE LTDA / 21.909.642/0002-69</p>
-  <p class="dou-paragraph" >25351.572187/2022-11 / 7947206</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4943018221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >P R BERNARDO OXIGENIO LTDA / 20.323.482/0001-28</p>
-  <p class="dou-paragraph" >25351.562909/2022-11 / 8259688</p>
-  <p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4927017222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ID FARMA LTDA / 46.796.127/0001-60</p>
-  <p class="dou-paragraph" >25351.571865/2022-11 / 4051582</p>
-  <p class="dou-paragraph" >723 - AFE - CONCESSÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - DISTRIBUIDORA (SOMENTE MATRIZ) / 4942376220</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >HORIZONTE DISTRIBUIDORA DE PRODUTOS PARA SAUDE EIRELI / 01.765.178/0001-96</p>
-  <p class="dou-paragraph" >25351.553107/2022-11 / 3118047</p>
-  <p class="dou-paragraph" >740 - AFE - CONCESSÃO - SANEANTES DOMISSANITÁRIOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4909530223</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >guerra med farma ltda / 46.279.635/0001-70</p>
-  <p class="dou-paragraph" >25351.553331/2022-11 / 8259808</p>
-  <p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4909767223</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ECOFITUS INDUSTRIA E COMERCIO LTDA / 07.108.922/0002-47</p>
-  <p class="dou-paragraph" >25351.443659/2022-11 / 8259583</p>
-  <p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4814362226</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DIMED S/A - DISTRIBUIDORA DE MEDICAMENTOS / 92.665.611/0627-92</p>
-  <p class="dou-paragraph" >25351.578109/2022-12 / 7948169</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4950577227</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIAS SUPERAÇÃO LTDA / 47.749.937/0015-23</p>
-  <p class="dou-paragraph" >25351.572178/2022-12 / 7947150</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4942990226</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >CDK DISTRIBUIDORA DE MEDICAMENTOS LTDA / 23.632.124/0001-95</p>
-  <p class="dou-paragraph" >25351.561648/2022-12 / 1283869</p>
-  <p class="dou-paragraph" >702 - AFE - CONCESSÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4925682229</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FEMMED COMERCIAL HOSPITALARES LTDA / 41.609.309/0001-60</p>
-  <p class="dou-paragraph" >25351.568227/2022-12 / 3118095</p>
-  <p class="dou-paragraph" >740 - AFE - CONCESSÃO - SANEANTES DOMISSANITÁRIOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4936666220</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >BRASIL SUL ENCOMENDAS RAPIDAS LTDA / 09.629.689/0001-92</p>
-  <p class="dou-paragraph" >25351.574699/2022-12 / 8259748</p>
-  <p class="dou-paragraph" >862 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - TRANSPORTADORA / 4946266224</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FARMACIA ADRIANA III LTDA / 48.389.412/0001-91</p>
-  <p class="dou-paragraph" >25351.576696/2022-13 / 7947301</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4948191226</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MS DROGARIA LTDA - EPP / 45.555.343/0001-50</p>
-  <p class="dou-paragraph" >25351.576704/2022-13 / 7947072</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4948218221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0415-18</p>
-  <p class="dou-paragraph" >25351.581770/2022-13 / 7947618</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955848220</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >PRIME STORAGE ARMAZEM GERAL E LOGISTICA LTDA / 13.130.164/0008-51</p>
-  <p class="dou-paragraph" >25351.570854/2022-13 / 8259964</p>
-  <p class="dou-paragraph" >855 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - ARMAZENADORA / 4941317220</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >IMPERAFARMA LTDA / 47.406.628/0001-55</p>
-  <p class="dou-paragraph" >25351.584877/2022-13 / 7947817</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961670226</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >VITÓRIA DE FREITAS MUNIZ / 01.108.475/0002-40</p>
-  <p class="dou-paragraph" >25351.568442/2022-13 / 8259933</p>
-  <p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4936936227</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >RAIA DROGASIL S/A / 61.585.865/3084-40</p>
-  <p class="dou-paragraph" >25351.572185/2022-14 / 7947194</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4943012222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ID FARMA LTDA / 46.796.127/0001-60</p>
-  <p class="dou-paragraph" >25351.571176/2022-14 / 8259630</p>
-  <p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4941619226</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >SF1 DROGARIA LTDA / 37.943.914/0005-20</p>
-  <p class="dou-paragraph" >25351.420083/2022-14 / 7947575</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4772109220</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA PRIMORDIAL LTDA / 37.805.368/0001-37</p>
-  <p class="dou-paragraph" >25351.584868/2022-14 / 7947649</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961647221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >CRISTIANE BARACHO DA SILVA / 47.400.591/0001-58</p>
-  <p class="dou-paragraph" >25351.576711/2022-15 / 7947129</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4948239224</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FARMACIA NOVA ESPERANCA DE SALVADOR LTDA / 40.270.971/0001-76</p>
-  <p class="dou-paragraph" >25351.581788/2022-15 / 7947851</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955923221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FARMACIA DOURADO LTDA / 47.536.195/0001-52</p>
-  <p class="dou-paragraph" >25351.578099/2022-15 / 7948155</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4950574222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA FARMALEV AMERICA FARMA LTDA / 46.605.795/0001-62</p>
-  <p class="dou-paragraph" >25351.578132/2022-15 / 7948172</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4950643229</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DISTRIBUIDORA CASA DA LIMPEZAMATERIAIS HOSPITALARES E MEDICAMENTOS EIRELI / 41.598.101/0001-93</p>
-  <p class="dou-paragraph" >25351.571553/2022-15 / 3118016</p>
-  <p class="dou-paragraph" >740 - AFE - CONCESSÃO - SANEANTES DOMISSANITÁRIOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4942039223</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FL INDUSTRIA E COMERCIO DE PRODUTOS DESCARTAVEIS LTDA / 08.945.574/0003-06</p>
-  <p class="dou-paragraph" >25351.553067/2022-15 / 8259734</p>
-  <p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4909488227</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ECOFITUS LABORATÓRIO NUTRACÊUTICO LTDA. / 07.108.922/0001-66</p>
-  <p class="dou-paragraph" >25351.627796/2022-15 / 8259570</p>
-  <p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 5035053229</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA R &amp; R CANTARINO LTDA / 02.615.739/0005-67</p>
-  <p class="dou-paragraph" >25351.576694/2022-16 / 7947285</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4948183225</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0392-97</p>
-  <p class="dou-paragraph" >25351.581779/2022-16 / 7947743</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955877223</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >EMPREENDIMENTOS PAGUE MENOS S/A / 06.626.253/1399-07</p>
-  <p class="dou-paragraph" >25351.578277/2022-16 / 7948215</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4950828228</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FAR PRODUTOS FAMACEUTICOS LTDA / 45.670.079/0002-87</p>
-  <p class="dou-paragraph" >25351.420090/2022-16 / 7946978</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4772131226</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >SAN CAMILO HOSPITALAR EIRELI / 40.813.690/0001-12</p>
-  <p class="dou-paragraph" >25351.559647/2022-16 / 1283841</p>
-  <p class="dou-paragraph" >702 - AFE - CONCESSÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4921358222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >LC FUNARI ME / 09.344.630/0001-58</p>
-  <p class="dou-paragraph" >25351.567909/2022-16 / 8259902</p>
-  <p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4936250228</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >RIO DROGAS COMERCIO DE PRODUTOS FARMACEUTICOS S.A / 02.387.595/0012-68</p>
-  <p class="dou-paragraph" >25351.581795/2022-17 / 7947942</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955942227</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIAS VIZOTO LTDA / 48.015.148/0001-26</p>
-  <p class="dou-paragraph" >25351.581803/2022-17 / 7947359</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955966224</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0425-90</p>
-  <p class="dou-paragraph" >25351.584891/2022-17 / 7948051</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961710229</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGA SUL COMERCIO DE MEDICAMENTOS LTDA / 45.331.297/0001-06</p>
-  <p class="dou-paragraph" >25351.430060/2022-18 / 7947041</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4789906229</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >EMPREENDIMENTOS PAGUE MENOS S/A / 06.626.253/1391-50</p>
-  <p class="dou-paragraph" >25351.584882/2022-18 / 7947956</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961685224</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FARMACIA BRITO E ROCHA LTDA / 44.204.038/0001-51</p>
-  <p class="dou-paragraph" >25351.581810/2022-19 / 7947376</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955985221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >M. F. DA S. FRANCO EIRELI / 08.084.503/0003-66</p>
-  <p class="dou-paragraph" >25351.415282/2022-19 / 8259626</p>
-  <p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4764444224</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >CAMARGO E NEIVA LTDA / 15.241.265/0001-59</p>
-  <p class="dou-paragraph" >25351.552983/2022-20 / 8259691</p>
-  <p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4909400222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MED PORTO COMERCIO DE PRODUTOS MEDICOS HOSPITALARES LTDA / 45.653.770/0001-71</p>
-  <p class="dou-paragraph" >25351.559643/2022-20 / 1283838</p>
-  <p class="dou-paragraph" >702 - AFE - CONCESSÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4921354227</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >JOSE ANTONIO BARBOSA MEDICAMENTOS-ME / 21.278.979/0001-34</p>
-  <p class="dou-paragraph" >25351.465150/2022-20 / 7948277</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4852341221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0426-70</p>
-  <p class="dou-paragraph" >25351.581791/2022-21 / 7947896</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955932220</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FOGACA COMERCIO DE MEDICAMENTOS E PERFUMARIA LTDA / 40.439.335/0002-06</p>
-  <p class="dou-paragraph" >25351.578308/2022-21 / 7948246</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4950837227</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >R BOTELHO REGO / 19.837.359/0001-46</p>
-  <p class="dou-paragraph" >25351.555744/2022-21 / 3118064</p>
-  <p class="dou-paragraph" >740 - AFE - CONCESSÃO - SANEANTES DOMISSANITÁRIOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4915116221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >SUPLEN MEDICAL LTDA / 21.581.995/0003-63</p>
-  <p class="dou-paragraph" >25351.559065/2022-21 / 8259779</p>
-  <p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4920730225</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIAS SUPERAÇÃO LTDA / 47.749.937/0002-09</p>
-  <p class="dou-paragraph" >25351.572176/2022-23 / 7947146</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4942984221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA FARMCG LTDA / 47.401.248/0001-28</p>
-  <p class="dou-paragraph" >25351.584859/2022-23 / 7947467</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961622226</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FEMMED COMERCIAL HOSPITALARES LTDA / 41.609.309/0001-60</p>
-  <p class="dou-paragraph" >25351.568225/2022-23 / 8259856</p>
-  <p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4936663221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >JOÃO CARLOS SENA COSTA LTDA / 45.324.821/0001-11</p>
-  <p class="dou-paragraph" >25351.579213/2022-24 / 7948263</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4952236221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MERCE DO BAIRRO COMERCIO E DISTRIBUICAO DE ALIMENTOS LTDA / 45.651.547/0001-95</p>
-  <p class="dou-paragraph" >25351.555977/2022-24 / 3118081</p>
-  <p class="dou-paragraph" >740 - AFE - CONCESSÃO - SANEANTES DOMISSANITÁRIOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4915362221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >CVPEC PRODUTOS PET E AGROPECUARIOS LTDA / 27.158.493/0001-49</p>
-  <p class="dou-paragraph" >25351.559611/2022-24 / 3118051</p>
-  <p class="dou-paragraph" >740 - AFE - CONCESSÃO - SANEANTES DOMISSANITÁRIOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4921320225</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >REOBOTE FARMA E SAUDE LTDA / 47.060.706/0001-02</p>
-  <p class="dou-paragraph" >25351.584866/2022-25 / 7947527</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961641222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ALMED PRODUTOS PARA SAUDE LTDA - ME / 10.483.213/0001-75</p>
-  <p class="dou-paragraph" >25351.567856/2022-25 / 4051691</p>
-  <p class="dou-paragraph" >723 - AFE - CONCESSÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - DISTRIBUIDORA (SOMENTE MATRIZ) / 4936181226</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >NATHAN FARMA MEDICAMENTOS E PERFUMARIA LTDA / 48.342.340/0001-27</p>
-  <p class="dou-paragraph" >25351.576692/2022-27 / 7947271</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4948177221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >HIPER FARMA LTDA / 29.474.162/0062-65</p>
-  <p class="dou-paragraph" >25351.581777/2022-27 / 7947726</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955871224</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >PROVISION COMERCIO ATACADISTA DE MEDICAMENTOS LTDA / 46.847.751/0001-49</p>
-  <p class="dou-paragraph" >25351.555938/2022-27 / 4051639</p>
-  <p class="dou-paragraph" >722 - AFE - CONCESSÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - IMPORTADORA (SOMENTE MATRIZ) / 4915318222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >M. I. RIBEIRO ARAUJO LTDA / 31.557.340/0001-41</p>
-  <p class="dou-paragraph" >25351.584873/2022-27 / 7947712</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961660229</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >RIO MATERIAIS LTDA / 39.288.518/0001-08</p>
-  <p class="dou-paragraph" >25351.567278/2022-27 / 8259873</p>
-  <p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4935444223</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0400-31</p>
-  <p class="dou-paragraph" >25351.581801/2022-28 / 7947345</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955960225</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ABIV CALIBRACOES LTDA / 18.919.037/0001-83</p>
-  <p class="dou-paragraph" >25351.567493/2022-28 / 8259887</p>
-  <p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4935724226</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >A MAIS BRASILEIRAS LTDA / 35.933.655/0002-88</p>
-  <p class="dou-paragraph" >25351.388483/2022-28 / 7947007</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4715171224</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0403-84</p>
-  <p class="dou-paragraph" >25351.581784/2022-29 / 7947821</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955892227</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >STR MED COMERCIO DE EQUIPAMENTOS MEDICOS LTDA / 39.960.807/0001-01</p>
-  <p class="dou-paragraph" >25351.555783/2022-29 / 4051625</p>
-  <p class="dou-paragraph" >722 - AFE - CONCESSÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - IMPORTADORA (SOMENTE MATRIZ) / 4915156222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DMD PENIEL DROGARIA E PERFUMARIA LTDA / 10.699.661/0001-00</p>
-  <p class="dou-paragraph" >25351.584880/2022-29 / 7947911</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961679220</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0417-80</p>
-  <p class="dou-paragraph" >25351.581782/2022-30 / 7947788</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955886222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FLAVIA RAQUEL LAMADRIL LAMADRIL / 35.180.761/0001-57</p>
-  <p class="dou-paragraph" >25351.584889/2022-30 / 7948033</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961704224</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FEDEX BRASIL LOGISTICA E TRANSPORTE LTDA / 10.970.887/0075-30</p>
-  <p class="dou-paragraph" >25351.570836/2022-31 / 8259951</p>
-  <p class="dou-paragraph" >862 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - TRANSPORTADORA / 4941299221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >LALICA COMERCIO DE COSMETICOS LTDA / 46.862.222/0001-14</p>
-  <p class="dou-paragraph" >25351.559271/2022-31 / 4051608</p>
-  <p class="dou-paragraph" >722 - AFE - CONCESSÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - IMPORTADORA (SOMENTE MATRIZ) / 4920945221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGA VIVA DROGARIA LTDA / 23.040.973/0002-30</p>
-  <p class="dou-paragraph" >25351.576605/2022-31 / 7947241</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4947828221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FARMACIA DO TRABALHADOR SULAMERICANA LTDA / 19.325.969/0050-49</p>
-  <p class="dou-paragraph" >25351.584857/2022-34 / 7947440</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961616221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >CARLOS FRANK PRUDENCIO BEZERRA / 48.386.611/0001-46</p>
-  <p class="dou-paragraph" >25351.574686/2022-35 / 7947237</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4946248222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >TRANSVICON TRANSPORTES VITORIA DA CONQUISTA LTDA / 33.890.542/0001-36</p>
-  <p class="dou-paragraph" >25351.570850/2022-35 / 4051733</p>
-  <p class="dou-paragraph" >728 - AFE - CONCESSÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - TRANSPORTADORA (SOMENTE MATRIZ) / 4941313224</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >HIPER FARMA LTDA / 29.474.162/0063-46</p>
-  <p class="dou-paragraph" >25351.584864/2022-36 / 7947500</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961635228</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA CAMPEA LTDA / 46.756.296/0005-08</p>
-  <p class="dou-paragraph" >25351.578176/2022-37 / 7948186</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4950655222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0410-03</p>
-  <p class="dou-paragraph" >25351.581775/2022-38 / 7947683</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955865220</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA ALAMEDA LTDA / 01.276.256/0068-04</p>
-  <p class="dou-paragraph" >25351.584871/2022-38 / 7947709</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961656221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >VARELA DA ROSA &amp; RODRIGUES COMERCIO DE MEDICAMENTOS LTDA / 30.598.529/0031-35</p>
-  <p class="dou-paragraph" >25351.433371/2022-39 / 7947038</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4795621226</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0421-66</p>
-  <p class="dou-paragraph" >25351.581780/2022-41 / 7947757</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955880223</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >M FREITAS DA SILVA / 30.854.748/0001-12</p>
-  <p class="dou-paragraph" >25351.584887/2022-41 / 7948016</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961698226</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >SUPMED EQUIPAMENTOS E SERVIÇO HOSPITALARES LTDA / 19.832.032/0001-81</p>
-  <p class="dou-paragraph" >25351.570834/2022-42 / 8259947</p>
-  <p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4941277228</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >Imbronizio Raposo Farmacia e Perfumaria Ltda / 46.057.272/0001-29</p>
-  <p class="dou-paragraph" >25351.584894/2022-42 / 7948081</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961719222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >LUX MEDICAL IMPORTAÇÃO, EXPORTAÇÃO E DISTRIBUIÇÃO LTDA / 46.556.092/0001-91</p>
-  <p class="dou-paragraph" >25351.562283/2022-43 / 1283747</p>
-  <p class="dou-paragraph" >702 - AFE - CONCESSÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4926360225</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >SAN CAMILO HOSPITALAR EIRELI / 40.813.690/0001-12</p>
-  <p class="dou-paragraph" >25351.567838/2022-43 / 4051687</p>
-  <p class="dou-paragraph" >722 - AFE - CONCESSÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - IMPORTADORA (SOMENTE MATRIZ) / 4936160229</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >RV ÍMOLA TRANSPORTES E LOGÍSTICA LTDA / 05.366.444/0028-89</p>
-  <p class="dou-paragraph" >25351.563181/2022-45 / 8259782</p>
-  <p class="dou-paragraph" >862 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - TRANSPORTADORA / 4927309223</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FARMA CAMPOS DE OLIVEIRA LTDA / 46.357.264/0001-06</p>
-  <p class="dou-paragraph" >25351.576709/2022-46 / 7947115</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4948232227</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >AGILE ODONTOMEDICA COMERCIO ATACADISTA DE PRODUTOS MEDICOS E ODONTOLOGICOS LTDA / 15.165.486/0001-95</p>
-  <p class="dou-paragraph" >25351.571154/2022-46 / 1283946</p>
-  <p class="dou-paragraph" >702 - AFE - CONCESSÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4941596226</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >R BOTELHO REGO / 19.837.359/0001-46</p>
-  <p class="dou-paragraph" >25351.555927/2022-47 / 1283886</p>
-  <p class="dou-paragraph" >702 - AFE - CONCESSÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4915305228</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >CNJ TRANSPORTES EIRELI ME / 23.590.561/0001-93</p>
-  <p class="dou-paragraph" >25351.559167/2022-47 / 8259796</p>
-  <p class="dou-paragraph" >862 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - TRANSPORTADORA / 4920840225</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >vivare farmacia de manipulação ltda / 48.079.154/0001-47</p>
-  <p class="dou-paragraph" >25351.584862/2022-47 / 7947484</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961629223</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >A. ALVES DOS SANTOS FILHO DROGARIA / 47.825.775/0001-60</p>
-  <p class="dou-paragraph" >25351.576699/2022-49 / 7947055</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4948202225</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0408-99</p>
-  <p class="dou-paragraph" >25351.581773/2022-49 / 7947666</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955859225</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >EMPREENDIMENTOS PAGUE MENOS S/A / 06.626.253/1395-83</p>
-  <p class="dou-paragraph" >25351.578209/2022-49 / 7948190</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4950746220</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FARMACIA JATOBA PRADO LTDA / 47.878.521/0001-00</p>
-  <p class="dou-paragraph" >25351.430058/2022-49 / 7947561</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4789894221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA BRANDES SILVA LTDA / 48.212.224/0001-93</p>
-  <p class="dou-paragraph" >25351.576697/2022-50 / 7947314</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4948194221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0420-85</p>
-  <p class="dou-paragraph" >25351.581771/2022-50 / 7947635</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955851220</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >R.A FARMACIA E PERFUMARIA LTDA / 30.026.669/0001-13</p>
-  <p class="dou-paragraph" >25351.584878/2022-50 / 7947848</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961673221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0405-46</p>
-  <p class="dou-paragraph" >25351.581789/2022-51 / 7947865</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955926225</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >JDM FARMA VILLA LTDA / 48.354.111/0001-22</p>
-  <p class="dou-paragraph" >25351.578341/2022-51 / 7948250</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4950906223</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MJS DROGARIA LTDA / 11.788.292/0001-95</p>
-  <p class="dou-paragraph" >25351.584885/2022-51 / 7947987</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961691229</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DÉBORA MATOS VISGUEIRA / 42.441.727/0001-54</p>
-  <p class="dou-paragraph" >25351.583271/2022-52 / 7947419</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4959416228</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0401-12</p>
-  <p class="dou-paragraph" >25351.581796/2022-53 / 7947960</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955945221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0407-08</p>
-  <p class="dou-paragraph" >25351.584892/2022-53 / 7948064</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961713223</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MULTIFARMA POPULAR LTDA / 48.541.673/0001-85</p>
-  <p class="dou-paragraph" >25351.586385/2022-54 / 7948107</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4964800224</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ALIRIA MEDICAMENTOS ESPECIAIS LTDA / 47.848.127/0001-29</p>
-  <p class="dou-paragraph" >25351.576707/2022-57 / 7947101</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4948228229</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >M T DOS SANTOS LTDA / 47.251.777/0001-92</p>
-  <p class="dou-paragraph" >25351.571829/2022-57 / 3118020</p>
-  <p class="dou-paragraph" >740 - AFE - CONCESSÃO - SANEANTES DOMISSANITÁRIOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4942338221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ANGAÍ DISTRIBUIDORA DE MEDICAMENTOS LTDA / 04.217.590/0001-60</p>
-  <p class="dou-paragraph" >25351.135632/2022-58 / 8259552</p>
-  <p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4325048227</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA ITATIQUARA LTDA / 48.111.954/0001-06</p>
-  <p class="dou-paragraph" >25351.572188/2022-58 / 7947210</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4943021221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >CELIA REGINA ALVES RAMOS FARMACIA LTDA / 44.256.127/0001-41</p>
-  <p class="dou-paragraph" >25351.577228/2022-58 / 7948141</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4949177226</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >G. L. L. M. DE ARAUJO - DROGARIA / 15.685.374/0003-27</p>
-  <p class="dou-paragraph" >25351.576712/2022-60 / 7948111</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4948242224</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >PPL TRANSPORTE LTDA / 44.180.477/0001-71</p>
-  <p class="dou-paragraph" >25351.442511/2022-60 / 4051611</p>
-  <p class="dou-paragraph" >728 - AFE - CONCESSÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - TRANSPORTADORA (SOMENTE MATRIZ) / 4813119221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >NRX MEDICAL SYSTEMS COM. ATAC. E SERV. MANUT.E REPREST. DE EQUIP.APAR. ODONTO MEDICOS HOSPITALARES EIRELI / 05.885.332/0001-14</p>
-  <p class="dou-paragraph" >25351.031453/2021-61 / 8259549</p>
-  <p class="dou-paragraph" >860 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - VAREJISTA / 8469495216</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >AMAZON MIX LTDA / 45.197.821/0001-06</p>
-  <p class="dou-paragraph" >25351.576695/2022-61 / 7947299</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4948186220</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >HIPER FARMA LTDA / 29.474.162/0064-27</p>
-  <p class="dou-paragraph" >25351.584876/2022-61 / 7947791</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961667226</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ap tortelli comercio de produtos medicos hospitalares ltda / 78.451.614/0004-20</p>
-  <p class="dou-paragraph" >25351.555948/2022-62 / 8259842</p>
-  <p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4915327221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0418-60</p>
-  <p class="dou-paragraph" >25351.584883/2022-62 / 7947973</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961688229</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA TFM FARMA LTDA / 45.144.436/0001-92</p>
-  <p class="dou-paragraph" >25351.581811/2022-63 / 7947380</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955988225</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >TRANSPORTES E LOGÍSTICA DIA &amp; NOITE LTDA - ME. / 02.556.936/0001-29</p>
-  <p class="dou-paragraph" >25351.558917/2022-63 / 4051596</p>
-  <p class="dou-paragraph" >728 - AFE - CONCESSÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - TRANSPORTADORA (SOMENTE MATRIZ) / 4920578229</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0396-10</p>
-  <p class="dou-paragraph" >25351.581794/2022-64 / 7947925</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955939227</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DISTRIBUIDORA CASA DA LIMPEZAMATERIAIS HOSPITALARES E MEDICAMENTOS EIRELI / 41.598.101/0001-93</p>
-  <p class="dou-paragraph" >25351.571640/2022-64 / 1283733</p>
-  <p class="dou-paragraph" >702 - AFE - CONCESSÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4942135222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA ATRATIVA DO JACARE 2 LTDA - EPP / 17.265.230/0001-85</p>
-  <p class="dou-paragraph" >25351.584890/2022-64 / 7948047</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961707229</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >agtlog logistica e cargas ltda / 00.853.538/0001-49</p>
-  <p class="dou-paragraph" >25351.458096/2022-66 / 3118002</p>
-  <p class="dou-paragraph" >737 - AFE - CONCESSÃO - SANEANTES DOMISSANITÁRIOS - TRANSPORTADORA (SOMENTE MATRIZ) / 4840139229</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIAS SUPERAÇÃO LTDA / 47.749.937/0004-70</p>
-  <p class="dou-paragraph" >25351.572179/2022-67 / 7947163</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4942993221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA PRADO &amp; PATTY LTDA / 48.277.682/0001-00</p>
-  <p class="dou-paragraph" >25351.576705/2022-68 / 7947086</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4948222220</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA POUPE TRABALHADOR 2 LTDA / 44.017.985/0001-33</p>
-  <p class="dou-paragraph" >25351.461649/2022-68 / 7947544</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4846390226</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >KABRISA COMERCIOS E SERVIÇOS LTDA / 42.972.156/0001-84</p>
-  <p class="dou-paragraph" >25351.583248/2022-68 / 7947393</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4959336226</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MATOS E SANTANA FARMACIA LTDA / 45.186.610/0001-60</p>
-  <p class="dou-paragraph" >25351.576688/2022-69 / 7947254</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4948166225</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIAS SUPERAÇÃO LTDA / 47.749.937/0005-51</p>
-  <p class="dou-paragraph" >25351.572184/2022-70 / 7947181</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4943009222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >S. M. M. MACEDO - DROGARIA / 44.506.984/0001-52</p>
-  <p class="dou-paragraph" >25351.584867/2022-70 / 7947621</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961644227</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >HIPER FARMA LTDA / 29.474.162/0060-01</p>
-  <p class="dou-paragraph" >25351.581778/2022-71 / 7947730</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955874229</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >SWISSMED MEDICAMENTOS HOSPITALARES LTDA / 37.251.627/0001-25</p>
-  <p class="dou-paragraph" >25351.562552/2022-71 / 4051565</p>
-  <p class="dou-paragraph" >723 - AFE - CONCESSÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - DISTRIBUIDORA (SOMENTE MATRIZ) / 4926637227</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >TOYO SEN I DO BRASIL AGRO INDUSTRIAL LTDA / 76.929.660/0001-13</p>
-  <p class="dou-paragraph" >25351.555777/2022-71 / 3118078</p>
-  <p class="dou-paragraph" >740 - AFE - CONCESSÃO - SANEANTES DOMISSANITÁRIOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4915150224</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA COMPRE BEM ITABIRITO EIRELI / 42.862.293/0001-66</p>
-  <p class="dou-paragraph" >25351.492759/2022-71 / 7947558</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4892215223</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA SAO MIGUEL ARCANJO LTDA / 68.526.573/0004-30</p>
-  <p class="dou-paragraph" >25351.584874/2022-71 / 7947774</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961663223</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >GOODDOCTOR EXCELENCIA EM SAUDE LTDA / 44.913.571/0001-92</p>
-  <p class="dou-paragraph" >25351.571092/2022-72 / 8259981</p>
-  <p class="dou-paragraph" >861 - AFE - CONCESSÃO - PRODUTO PARA SAÚDE - FABRICANTE / 4941528221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >EMPREENDIMENTOS PAGUE MENOS S/A / 06.626.253/1380-05</p>
-  <p class="dou-paragraph" >25351.581785/2022-73 / 7947834</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955895221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ID FARMA LTDA / 46.796.127/0001-60</p>
-  <p class="dou-paragraph" >25351.570902/2022-73 / 3118111</p>
-  <p class="dou-paragraph" >740 - AFE - CONCESSÃO - SANEANTES DOMISSANITÁRIOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4941369220</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >curavita materiais medicos e hospitalares ltda / 29.861.256/0001-75</p>
-  <p class="dou-paragraph" >25351.584881/2022-73 / 7947939</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961682220</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FARMACIA DO CECEU LTDA / 44.978.668/0001-83</p>
-  <p class="dou-paragraph" >25351.581792/2022-75 / 7947908</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955935224</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >M T DOS SANTOS LTDA / 47.251.777/0001-92</p>
-  <p class="dou-paragraph" >25351.571215/2022-75 / 8259643</p>
-  <p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4941660226</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >PROVISION COMERCIO ATACADISTA DE MEDICAMENTOS LTDA / 46.847.751/0001-49</p>
-  <p class="dou-paragraph" >25351.555745/2022-76 / 8259825</p>
-  <p class="dou-paragraph" >859 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - IMPORTADORA / 4915117227</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FIXARE PRODUTOS CIRURGICOS LTDA / 42.387.893/0001-10</p>
-  <p class="dou-paragraph" >25351.571060/2022-77 / 8259978</p>
-  <p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4941495225</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >M V R DE SOUZA COMERCIO ATACADISTA LTDA / 24.912.303/0001-49</p>
-  <p class="dou-paragraph" >25351.571818/2022-77 / 8259751</p>
-  <p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4942327229</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DIMED S/A - DISTRIBUIDORA DE MEDICAMENTOS / 92.665.611/0628-73</p>
-  <p class="dou-paragraph" >25351.578299/2022-78 / 7948232</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4950834222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DIAGVIX EQUIPAMENTOS E SERVICOS LTDA EPP / 33.347.844/0001-62</p>
-  <p class="dou-paragraph" >25351.567092/2022-78 / 8259860</p>
-  <p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4935163224</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >PROKASA SISTEMA DE HIGIENIZAÇÃO LTDA / 24.826.132/0001-35</p>
-  <p class="dou-paragraph" >25351.567254/2022-78 / 3118107</p>
-  <p class="dou-paragraph" >740 - AFE - CONCESSÃO - SANEANTES DOMISSANITÁRIOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4935407221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MARIA FLAVIA G M LIMA LTDA / 44.571.086/0001-88</p>
-  <p class="dou-paragraph" >25351.576701/2022-80 / 7947069</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4948209222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >INOVMED DISTRIBUIDORA DE MEDICAMENTOS E MATERIAIS HOSPITALARES EIRELI / 34.265.189/0001-66</p>
-  <p class="dou-paragraph" >25351.561941/2022-80 / 1283778</p>
-  <p class="dou-paragraph" >702 - AFE - CONCESSÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4925995227</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA GUSTAVO &amp; FATIMA LTDA / 43.888.340/0001-03</p>
-  <p class="dou-paragraph" >25351.562670/2022-80 / 8259674</p>
-  <p class="dou-paragraph" >860 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - VAREJISTA / 4926759225</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >A DE B TEIXEIRA PANTALEAO - ME / 39.429.506/0004-07</p>
-  <p class="dou-paragraph" >25351.576719/2022-81 / 7948138</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4948263227</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FARMABY FARMACIA E PERFUMARIA LTDA / 41.050.119/0008-22</p>
-  <p class="dou-paragraph" >25351.581769/2022-81 / 7947604</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955845225</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FARMAUSA LIFE SCIENCE LTDA / 41.913.600/0001-28</p>
-  <p class="dou-paragraph" >25351.449954/2022-81 / 1283890</p>
-  <p class="dou-paragraph" >711 - AFE - CONCESSÃO - INSUMOS FARMACÊUTICOS - INDÚSTRIA (SOMENTE MATRIZ) / 4826532229</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >SMC MANUTENCOES LTDA / 31.818.314/0001-20</p>
-  <p class="dou-paragraph" >25351.562335/2022-81 / 8259661</p>
-  <p class="dou-paragraph" >860 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - VAREJISTA / 4926412225</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >CIBS PRODUTOS FARMACEUTICOS LTDA / 48.434.956/0001-28</p>
-  <p class="dou-paragraph" >25351.584865/2022-81 / 7947513</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961638222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DENTAL MAIS COM DE PRODUTOS MEDICOS E ODONTOLOGICOS LTDA / 46.471.796/0001-61</p>
-  <p class="dou-paragraph" >25351.568150/2022-81 / 8259916</p>
-  <p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4936559229</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >TNT MERCURIO CARGAS E ENCOMENDAS EXPRESSAS LTDA / 95.591.723/0142-50</p>
-  <p class="dou-paragraph" >25351.574694/2022-81 / 8259717</p>
-  <p class="dou-paragraph" >862 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - TRANSPORTADORA / 4946261222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DEIVID DOS SANTOS TEIXEIRA LTDA / 47.659.303/0001-84</p>
-  <p class="dou-paragraph" >25351.581776/2022-82 / 7947697</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955868224</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >Inv Comercio e representação ltda / 48.141.447/0001-07</p>
-  <p class="dou-paragraph" >25351.571622/2022-82 / 8259657</p>
-  <p class="dou-paragraph" >860 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - VAREJISTA / 4942114225</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ADAILSON COSTA FERREIRA / 42.373.989/0002-00</p>
-  <p class="dou-paragraph" >25351.581800/2022-83 / 7947331</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955957225</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >NEURO SPINE SURGICAL COMÉRCIO E REPRESENTAÇÕES LTDA. / 45.260.557/0001-08</p>
-  <p class="dou-paragraph" >25351.404356/2022-83 / 8259597</p>
-  <p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4743922224</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0423-28</p>
-  <p class="dou-paragraph" >25351.581783/2022-84 / 7947803</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955889227</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >A J CAVALCANTE DOS SANTOS / 12.801.367/0001-93</p>
-  <p class="dou-paragraph" >25351.578219/2022-84 / 7948201</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4950749224</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0411-94</p>
-  <p class="dou-paragraph" >25351.581790/2022-86 / 7947882</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955929220</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >Casa Eva Indústria de Cosméticos LTDA / 44.597.407/0001-13</p>
-  <p class="dou-paragraph" >25351.571213/2022-86 / 4051548</p>
-  <p class="dou-paragraph" >721 - AFE - CONCESSÃO - COSMÉTICOS, PERFUMES E PRODUTOS PARA HIGIENE - INDÚSTRIA (SOMENTE MATRIZ) / 4941658221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ALEM DA BELEZA DROGARIA E COSMETICOS DE AGUA QUENTE LTDA / 47.044.157/0001-82</p>
-  <p class="dou-paragraph" >25351.430082/2022-88 / 7946964</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4790008223</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >GALILEO HEALTH LTDA / 41.626.004/0002-48</p>
-  <p class="dou-paragraph" >25351.584858/2022-89 / 7947453</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961619226</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ID FARMA LTDA / 46.796.127/0001-60</p>
-  <p class="dou-paragraph" >25351.567848/2022-89 / 1283901</p>
-  <p class="dou-paragraph" >702 - AFE - CONCESSÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4936172227</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >AUREO VIEIRA DE A. NETO LTDA - ME / 44.971.090/0001-33</p>
-  <p class="dou-paragraph" >25351.572173/2022-90 / 7947132</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4942975222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FTTO COMERCIO DE PRODUTOS FARMACEUTICOS E HOSPITALARES EIRELI ME / 29.492.182/0001-47</p>
-  <p class="dou-paragraph" >25351.195037/2021-91 / 8259566</p>
-  <p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 3414990211</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FARMÁCIAS MAIA LTDA / 43.492.581/0001-39</p>
-  <p class="dou-paragraph" >25351.581767/2022-91 / 7947592</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955841222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FARMACIA SF LTDA / 47.603.198/0001-61</p>
-  <p class="dou-paragraph" >25351.572180/2022-91 / 7947177</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4942996225</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >AGUIAR FARMA LTDA / 43.390.416/0005-08</p>
-  <p class="dou-paragraph" >25351.584863/2022-91 / 7947498</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961632223</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MONTREAL QUIMICA INDUSTRIA E COMERCIO LTDA / 33.507.058/0001-85</p>
-  <p class="dou-paragraph" >25351.568293/2022-92 / 3118124</p>
-  <p class="dou-paragraph" >712 - AFE - CONCESSÃO - SANEANTES - INDÚSTRIA (SOMENTE MATRIZ) / 4936746223</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >farmácia do carlinhos eireli / 03.820.344/0001-35</p>
-  <p class="dou-paragraph" >25351.461650/2022-92 / 7947024</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4846393221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >CIA LATINO AMERICANA DE MEDICAMENTOS / 84.683.481/0730-50</p>
-  <p class="dou-paragraph" >25351.576717/2022-92 / 7948124</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4948257222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >PERSEVERANTES MEDICAMENTOS E CORRELATOS HOSPITALARES LTDA / 18.479.160/0001-20</p>
-  <p class="dou-paragraph" >25351.574692/2022-92 / 8259703</p>
-  <p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4946259228</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >CIRURGICA PRIME LTDA / 46.116.717/0001-02</p>
-  <p class="dou-paragraph" >25351.435498/2022-92 / 8259609</p>
-  <p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4799893220</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >BOA VISTA DISTRIBUIÇÃO E REPRESENTAÇÃO COMERCIAL - EIRELI / 29.243.143/0001-06</p>
-  <p class="dou-paragraph" >25351.472649/2022-93 / 8259612</p>
-  <p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4866515228</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0394-59</p>
-  <p class="dou-paragraph" >25351.581774/2022-93 / 7947670</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955862225</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MORAMED MANUTENCAO E VENDA DE ACESSORIOS MEDICO HOSPITALAR LTDA / 26.603.680/0001-21</p>
-  <p class="dou-paragraph" >25351.558950/2022-93 / 8259765</p>
-  <p class="dou-paragraph" >856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4920612222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >SMART FARMA SOLUÇÕES LTDA / 40.872.278/0001-73</p>
-  <p class="dou-paragraph" >25351.583267/2022-94 / 7947405</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4959411227</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >HIPER FARMA LTDA / 29.474.162/0061-84</p>
-  <p class="dou-paragraph" >25351.581809/2022-94 / 7947362</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955982226</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >A MAIS BRASILEIRAS LTDA / 35.933.655/0016-83</p>
-  <p class="dou-paragraph" >25351.388480/2022-94 / 7947011</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4715162225</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >DROGARIA VITORIA PRODUTOS FARMACEUTICOS LTDA ME / 46.951.938/0001-98</p>
-  <p class="dou-paragraph" >25351.465140/2022-94 / 7946995</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4852311229</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >NUTRIPORT COMERCIAL LTDA / 03.612.312/0002-25</p>
-  <p class="dou-paragraph" >25351.574653/2022-95 / 7947223</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4946130223</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0398-82</p>
-  <p class="dou-paragraph" >25351.581781/2022-95 / 7947761</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955883228</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >NIKIT FARMACIA DE MANIPULACAO LTDA / 46.736.277/0001-88</p>
-  <p class="dou-paragraph" >25351.584888/2022-95 / 7948020</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961701220</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >RODOMINAS ENCOMENDAS LTDA / 01.477.931/0001-48</p>
-  <p class="dou-paragraph" >25351.567902/2022-96 / 8259891</p>
-  <p class="dou-paragraph" >862 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - TRANSPORTADORA / 4936241229</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >SORAIA DE JESUS SILVA / 27.049.051/0001-64</p>
-  <p class="dou-paragraph" >25351.584895/2022-97 / 7948095</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961722222</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >AZZURRA DISTRIBUIDORA LTDA / 45.211.453/0001-03</p>
-  <p class="dou-paragraph" >25351.570835/2022-97 / 4051720</p>
-  <p class="dou-paragraph" >723 - AFE - CONCESSÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - DISTRIBUIDORA (SOMENTE MATRIZ) / 4941298225</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0412-75</p>
-  <p class="dou-paragraph" >25351.581799/2022-97 / 7947328</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955954221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >FEMMED COMERCIAL HOSPITALARES LTDA / 41.609.309/0001-60</p>
-  <p class="dou-paragraph" >25351.566994/2022-97 / 4051660</p>
-  <p class="dou-paragraph" >723 - AFE - CONCESSÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - DISTRIBUIDORA (SOMENTE MATRIZ) / 4935037229</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >SOL CARGAS TRANSPORTES MULTIMODAL LTDA / 12.933.145/0001-24</p>
-  <p class="dou-paragraph" >25351.552998/2022-98 / 8259721</p>
-  <p class="dou-paragraph" >862 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - TRANSPORTADORA / 4909416226</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >imifarma produtos farmacêuticos e cosméticos s/a / 04.899.316/0127-10</p>
-  <p class="dou-paragraph" >25351.578288/2022-98 / 7948229</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4950831228</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ZIOTIMA DROGARIA LTDA / 45.522.747/0001-48</p>
-  <p class="dou-paragraph" >25351.584687/2022-98 / 7947422</p>
-  <p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961160227</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >IMPERIAL FARMA LTDA / 43.712.104/0001-31</p>
-  <p class="dou-paragraph" >25351.120935/2022-76 / 7913773</p>
-  <p class="dou-paragraph" >70152 - AFE/AE - RECURSO ADMINISTRATIVO - FARMÁCIAS E DROGARIAS / 4835099221</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >COUTO FERREIRA FARMACIA COM MANIPULAÇÃO LTDA / 08.454.314/0001-76</p>
-  <p class="dou-paragraph" >25351.072504/2016-48 / 7455787</p>
-  <p class="dou-paragraph" >70152 - AFE/AE - RECURSO ADMINISTRATIVO - FARMÁCIAS E DROGARIAS / 4685337225</p>
- </body>
-</html></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 4.210, DE 21 DE DEZEMBRO DE 2022
 
+O Coordenador de Autorização de Funcionamento de Empresas, no uso das atribuições que lhe confere o art. 144, aliado ao art. 203, I, §1° do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC n° 585, de 10 de dezembro de 2021, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º.** Conceder Autorização de Funcionamento para Empresas constantes no anexo desta Resolução.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+DANIEL MARCOS PEREIRA DOURADO
+
+## ANEXO
+
+DROGARIA GATTI TRINDADE LTDA / 48.339.601/0001-50
+
+25351.581765/2022-01 / 7947589
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955835228
+
+--------------------------------------
+
+HOREBE DIAGNOSTICA PROTUTOS LABORATORIAIS LTDA / 40.393.432/0001-24
+
+25351.391125/2022-01 / 8259811
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4720116221
+
+--------------------------------------
+
+INOVMED DISTRIBUIDORA DE MEDICAMENTOS E MATERIAIS HOSPITALARES EIRELI / 34.265.189/0001-66
+
+25351.562973/2022-01 / 3118033
+
+740 - AFE - CONCESSÃO - SANEANTES DOMISSANITÁRIOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4927084221
+
+--------------------------------------
+
+DROGALIRA FORMULAS COMERCIO DE PRODUTOS FARMACEUTICOS LTDA EPP / 01.031.579/0012-75
+
+25351.584861/2022-01 / 7947471
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961625221
+
+--------------------------------------
+
+FONTEMED MATERIAIS E SERVIÇOS HOSPITALARES LTDA / 43.939.840/0001-27
+
+25351.568372/2022-01 / 8259920
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4936847224
+
+--------------------------------------
+
+SILP CATANDUVA COMÉRCIO DE EMBALAGENS LTDA. / 24.533.613/0001-52
+
+25351.574690/2022-01 / 4051579
+
+723 - AFE - CONCESSÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - DISTRIBUIDORA (SOMENTE MATRIZ) / 4946217223
+
+--------------------------------------
+
+COMERCIO DE MEDICAMENTOS BRAIR LTDA / 88.212.113/1163-10
+
+25351.388471/2022-01 / 7946981
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4715135228
+
+--------------------------------------
+
+MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0413-56
+
+25351.581772/2022-02 / 7947652
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955856221
+
+--------------------------------------
+
+M T DOS SANTOS LTDA / 47.251.777/0001-92
+
+25351.571386/2022-02 / 1283720
+
+702 - AFE - CONCESSÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4941860225
+
+--------------------------------------
+
+bnc medicamentos ltda / 45.541.925/0001-88
+
+25351.584879/2022-02 / 7947879
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961676225
+
+--------------------------------------
+
+FIC FORNECIMENTO DE INSUMOS CLINICOS LTDA / 45.617.920/0001-91
+
+25351.460479/2022-02 / 8259535
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4844884221
+
+--------------------------------------
+
+DL LOGISTICA LTDA / 44.223.658/0001-38
+
+25351.567308/2022-03 / 1283811
+
+701 - AFE - CONCESSÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - TRANSPORTADORA (SOMENTE MATRIZ) / 4935486228
+
+--------------------------------------
+
+MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0422-47
+
+25351.584886/2022-04 / 7948002
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961694223
+
+--------------------------------------
+
+MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0402-01
+
+25351.581797/2022-06 / 7947991
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955951226
+
+--------------------------------------
+
+DROGARIA OUTRAFARMA PAULISTANO / 43.699.538/0001-49
+
+25351.584893/2022-06 / 7948078
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961716228
+
+--------------------------------------
+
+DROGARIA E PERFUMARIA RAMOS LTDA / 18.752.831/0001-85
+
+25351.468421/2022-07 / 7947531
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4857793226
+
+--------------------------------------
+
+RAIA DROGASIL S/A / 61.585.865/3110-76
+
+25351.584854/2022-09 / 7947436
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961609229
+
+--------------------------------------
+
+DAMIANA BATISTA DA SILVA / 47.728.926/0001-61
+
+25351.576689/2022-11 / 7947268
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4948169220
+
+--------------------------------------
+
+JURANDIR R DE OLIVEIRA FILHO / 40.518.275/0001-36
+
+25351.576706/2022-11 / 7947090
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4948225224
+
+--------------------------------------
+
+FARMACIA MARTINS E ANDRADE LTDA / 21.909.642/0002-69
+
+25351.572187/2022-11 / 7947206
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4943018221
+
+--------------------------------------
+
+P R BERNARDO OXIGENIO LTDA / 20.323.482/0001-28
+
+25351.562909/2022-11 / 8259688
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4927017222
+
+--------------------------------------
+
+ID FARMA LTDA / 46.796.127/0001-60
+
+25351.571865/2022-11 / 4051582
+
+723 - AFE - CONCESSÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - DISTRIBUIDORA (SOMENTE MATRIZ) / 4942376220
+
+--------------------------------------
+
+HORIZONTE DISTRIBUIDORA DE PRODUTOS PARA SAUDE EIRELI / 01.765.178/0001-96
+
+25351.553107/2022-11 / 3118047
+
+740 - AFE - CONCESSÃO - SANEANTES DOMISSANITÁRIOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4909530223
+
+--------------------------------------
+
+guerra med farma ltda / 46.279.635/0001-70
+
+25351.553331/2022-11 / 8259808
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4909767223
+
+--------------------------------------
+
+ECOFITUS INDUSTRIA E COMERCIO LTDA / 07.108.922/0002-47
+
+25351.443659/2022-11 / 8259583
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4814362226
+
+--------------------------------------
+
+DIMED S/A - DISTRIBUIDORA DE MEDICAMENTOS / 92.665.611/0627-92
+
+25351.578109/2022-12 / 7948169
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4950577227
+
+--------------------------------------
+
+DROGARIAS SUPERAÇÃO LTDA / 47.749.937/0015-23
+
+25351.572178/2022-12 / 7947150
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4942990226
+
+--------------------------------------
+
+CDK DISTRIBUIDORA DE MEDICAMENTOS LTDA / 23.632.124/0001-95
+
+25351.561648/2022-12 / 1283869
+
+702 - AFE - CONCESSÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4925682229
+
+--------------------------------------
+
+FEMMED COMERCIAL HOSPITALARES LTDA / 41.609.309/0001-60
+
+25351.568227/2022-12 / 3118095
+
+740 - AFE - CONCESSÃO - SANEANTES DOMISSANITÁRIOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4936666220
+
+--------------------------------------
+
+BRASIL SUL ENCOMENDAS RAPIDAS LTDA / 09.629.689/0001-92
+
+25351.574699/2022-12 / 8259748
+
+862 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - TRANSPORTADORA / 4946266224
+
+--------------------------------------
+
+FARMACIA ADRIANA III LTDA / 48.389.412/0001-91
+
+25351.576696/2022-13 / 7947301
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4948191226
+
+--------------------------------------
+
+MS DROGARIA LTDA - EPP / 45.555.343/0001-50
+
+25351.576704/2022-13 / 7947072
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4948218221
+
+--------------------------------------
+
+MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0415-18
+
+25351.581770/2022-13 / 7947618
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955848220
+
+--------------------------------------
+
+PRIME STORAGE ARMAZEM GERAL E LOGISTICA LTDA / 13.130.164/0008-51
+
+25351.570854/2022-13 / 8259964
+
+855 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - ARMAZENADORA / 4941317220
+
+--------------------------------------
+
+IMPERAFARMA LTDA / 47.406.628/0001-55
+
+25351.584877/2022-13 / 7947817
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961670226
+
+--------------------------------------
+
+VITÓRIA DE FREITAS MUNIZ / 01.108.475/0002-40
+
+25351.568442/2022-13 / 8259933
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4936936227
+
+--------------------------------------
+
+RAIA DROGASIL S/A / 61.585.865/3084-40
+
+25351.572185/2022-14 / 7947194
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4943012222
+
+--------------------------------------
+
+ID FARMA LTDA / 46.796.127/0001-60
+
+25351.571176/2022-14 / 8259630
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4941619226
+
+--------------------------------------
+
+SF1 DROGARIA LTDA / 37.943.914/0005-20
+
+25351.420083/2022-14 / 7947575
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4772109220
+
+--------------------------------------
+
+DROGARIA PRIMORDIAL LTDA / 37.805.368/0001-37
+
+25351.584868/2022-14 / 7947649
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961647221
+
+--------------------------------------
+
+CRISTIANE BARACHO DA SILVA / 47.400.591/0001-58
+
+25351.576711/2022-15 / 7947129
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4948239224
+
+--------------------------------------
+
+FARMACIA NOVA ESPERANCA DE SALVADOR LTDA / 40.270.971/0001-76
+
+25351.581788/2022-15 / 7947851
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955923221
+
+--------------------------------------
+
+FARMACIA DOURADO LTDA / 47.536.195/0001-52
+
+25351.578099/2022-15 / 7948155
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4950574222
+
+--------------------------------------
+
+DROGARIA FARMALEV AMERICA FARMA LTDA / 46.605.795/0001-62
+
+25351.578132/2022-15 / 7948172
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4950643229
+
+--------------------------------------
+
+DISTRIBUIDORA CASA DA LIMPEZAMATERIAIS HOSPITALARES E MEDICAMENTOS EIRELI / 41.598.101/0001-93
+
+25351.571553/2022-15 / 3118016
+
+740 - AFE - CONCESSÃO - SANEANTES DOMISSANITÁRIOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4942039223
+
+--------------------------------------
+
+FL INDUSTRIA E COMERCIO DE PRODUTOS DESCARTAVEIS LTDA / 08.945.574/0003-06
+
+25351.553067/2022-15 / 8259734
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4909488227
+
+--------------------------------------
+
+ECOFITUS LABORATÓRIO NUTRACÊUTICO LTDA. / 07.108.922/0001-66
+
+25351.627796/2022-15 / 8259570
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 5035053229
+
+--------------------------------------
+
+DROGARIA R & R CANTARINO LTDA / 02.615.739/0005-67
+
+25351.576694/2022-16 / 7947285
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4948183225
+
+--------------------------------------
+
+MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0392-97
+
+25351.581779/2022-16 / 7947743
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955877223
+
+--------------------------------------
+
+EMPREENDIMENTOS PAGUE MENOS S/A / 06.626.253/1399-07
+
+25351.578277/2022-16 / 7948215
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4950828228
+
+--------------------------------------
+
+FAR PRODUTOS FAMACEUTICOS LTDA / 45.670.079/0002-87
+
+25351.420090/2022-16 / 7946978
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4772131226
+
+--------------------------------------
+
+SAN CAMILO HOSPITALAR EIRELI / 40.813.690/0001-12
+
+25351.559647/2022-16 / 1283841
+
+702 - AFE - CONCESSÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4921358222
+
+--------------------------------------
+
+LC FUNARI ME / 09.344.630/0001-58
+
+25351.567909/2022-16 / 8259902
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4936250228
+
+--------------------------------------
+
+RIO DROGAS COMERCIO DE PRODUTOS FARMACEUTICOS S.A / 02.387.595/0012-68
+
+25351.581795/2022-17 / 7947942
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955942227
+
+--------------------------------------
+
+DROGARIAS VIZOTO LTDA / 48.015.148/0001-26
+
+25351.581803/2022-17 / 7947359
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955966224
+
+--------------------------------------
+
+MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0425-90
+
+25351.584891/2022-17 / 7948051
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961710229
+
+--------------------------------------
+
+DROGA SUL COMERCIO DE MEDICAMENTOS LTDA / 45.331.297/0001-06
+
+25351.430060/2022-18 / 7947041
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4789906229
+
+--------------------------------------
+
+EMPREENDIMENTOS PAGUE MENOS S/A / 06.626.253/1391-50
+
+25351.584882/2022-18 / 7947956
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961685224
+
+--------------------------------------
+
+FARMACIA BRITO E ROCHA LTDA / 44.204.038/0001-51
+
+25351.581810/2022-19 / 7947376
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955985221
+
+--------------------------------------
+
+M. F. DA S. FRANCO EIRELI / 08.084.503/0003-66
+
+25351.415282/2022-19 / 8259626
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4764444224
+
+--------------------------------------
+
+CAMARGO E NEIVA LTDA / 15.241.265/0001-59
+
+25351.552983/2022-20 / 8259691
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4909400222
+
+--------------------------------------
+
+MED PORTO COMERCIO DE PRODUTOS MEDICOS HOSPITALARES LTDA / 45.653.770/0001-71
+
+25351.559643/2022-20 / 1283838
+
+702 - AFE - CONCESSÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4921354227
+
+--------------------------------------
+
+JOSE ANTONIO BARBOSA MEDICAMENTOS-ME / 21.278.979/0001-34
+
+25351.465150/2022-20 / 7948277
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4852341221
+
+--------------------------------------
+
+MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0426-70
+
+25351.581791/2022-21 / 7947896
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955932220
+
+--------------------------------------
+
+FOGACA COMERCIO DE MEDICAMENTOS E PERFUMARIA LTDA / 40.439.335/0002-06
+
+25351.578308/2022-21 / 7948246
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4950837227
+
+--------------------------------------
+
+R BOTELHO REGO / 19.837.359/0001-46
+
+25351.555744/2022-21 / 3118064
+
+740 - AFE - CONCESSÃO - SANEANTES DOMISSANITÁRIOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4915116221
+
+--------------------------------------
+
+SUPLEN MEDICAL LTDA / 21.581.995/0003-63
+
+25351.559065/2022-21 / 8259779
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4920730225
+
+--------------------------------------
+
+DROGARIAS SUPERAÇÃO LTDA / 47.749.937/0002-09
+
+25351.572176/2022-23 / 7947146
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4942984221
+
+--------------------------------------
+
+DROGARIA FARMCG LTDA / 47.401.248/0001-28
+
+25351.584859/2022-23 / 7947467
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961622226
+
+--------------------------------------
+
+FEMMED COMERCIAL HOSPITALARES LTDA / 41.609.309/0001-60
+
+25351.568225/2022-23 / 8259856
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4936663221
+
+--------------------------------------
+
+JOÃO CARLOS SENA COSTA LTDA / 45.324.821/0001-11
+
+25351.579213/2022-24 / 7948263
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4952236221
+
+--------------------------------------
+
+MERCE DO BAIRRO COMERCIO E DISTRIBUICAO DE ALIMENTOS LTDA / 45.651.547/0001-95
+
+25351.555977/2022-24 / 3118081
+
+740 - AFE - CONCESSÃO - SANEANTES DOMISSANITÁRIOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4915362221
+
+--------------------------------------
+
+CVPEC PRODUTOS PET E AGROPECUARIOS LTDA / 27.158.493/0001-49
+
+25351.559611/2022-24 / 3118051
+
+740 - AFE - CONCESSÃO - SANEANTES DOMISSANITÁRIOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4921320225
+
+--------------------------------------
+
+REOBOTE FARMA E SAUDE LTDA / 47.060.706/0001-02
+
+25351.584866/2022-25 / 7947527
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961641222
+
+--------------------------------------
+
+ALMED PRODUTOS PARA SAUDE LTDA - ME / 10.483.213/0001-75
+
+25351.567856/2022-25 / 4051691
+
+723 - AFE - CONCESSÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - DISTRIBUIDORA (SOMENTE MATRIZ) / 4936181226
+
+--------------------------------------
+
+NATHAN FARMA MEDICAMENTOS E PERFUMARIA LTDA / 48.342.340/0001-27
+
+25351.576692/2022-27 / 7947271
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4948177221
+
+--------------------------------------
+
+HIPER FARMA LTDA / 29.474.162/0062-65
+
+25351.581777/2022-27 / 7947726
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955871224
+
+--------------------------------------
+
+PROVISION COMERCIO ATACADISTA DE MEDICAMENTOS LTDA / 46.847.751/0001-49
+
+25351.555938/2022-27 / 4051639
+
+722 - AFE - CONCESSÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - IMPORTADORA (SOMENTE MATRIZ) / 4915318222
+
+--------------------------------------
+
+M. I. RIBEIRO ARAUJO LTDA / 31.557.340/0001-41
+
+25351.584873/2022-27 / 7947712
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961660229
+
+--------------------------------------
+
+RIO MATERIAIS LTDA / 39.288.518/0001-08
+
+25351.567278/2022-27 / 8259873
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4935444223
+
+--------------------------------------
+
+MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0400-31
+
+25351.581801/2022-28 / 7947345
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955960225
+
+--------------------------------------
+
+ABIV CALIBRACOES LTDA / 18.919.037/0001-83
+
+25351.567493/2022-28 / 8259887
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4935724226
+
+--------------------------------------
+
+A MAIS BRASILEIRAS LTDA / 35.933.655/0002-88
+
+25351.388483/2022-28 / 7947007
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4715171224
+
+--------------------------------------
+
+MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0403-84
+
+25351.581784/2022-29 / 7947821
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955892227
+
+--------------------------------------
+
+STR MED COMERCIO DE EQUIPAMENTOS MEDICOS LTDA / 39.960.807/0001-01
+
+25351.555783/2022-29 / 4051625
+
+722 - AFE - CONCESSÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - IMPORTADORA (SOMENTE MATRIZ) / 4915156222
+
+--------------------------------------
+
+DMD PENIEL DROGARIA E PERFUMARIA LTDA / 10.699.661/0001-00
+
+25351.584880/2022-29 / 7947911
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961679220
+
+--------------------------------------
+
+MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0417-80
+
+25351.581782/2022-30 / 7947788
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955886222
+
+--------------------------------------
+
+FLAVIA RAQUEL LAMADRIL LAMADRIL / 35.180.761/0001-57
+
+25351.584889/2022-30 / 7948033
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961704224
+
+--------------------------------------
+
+FEDEX BRASIL LOGISTICA E TRANSPORTE LTDA / 10.970.887/0075-30
+
+25351.570836/2022-31 / 8259951
+
+862 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - TRANSPORTADORA / 4941299221
+
+--------------------------------------
+
+LALICA COMERCIO DE COSMETICOS LTDA / 46.862.222/0001-14
+
+25351.559271/2022-31 / 4051608
+
+722 - AFE - CONCESSÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - IMPORTADORA (SOMENTE MATRIZ) / 4920945221
+
+--------------------------------------
+
+DROGA VIVA DROGARIA LTDA / 23.040.973/0002-30
+
+25351.576605/2022-31 / 7947241
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4947828221
+
+--------------------------------------
+
+FARMACIA DO TRABALHADOR SULAMERICANA LTDA / 19.325.969/0050-49
+
+25351.584857/2022-34 / 7947440
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961616221
+
+--------------------------------------
+
+CARLOS FRANK PRUDENCIO BEZERRA / 48.386.611/0001-46
+
+25351.574686/2022-35 / 7947237
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4946248222
+
+--------------------------------------
+
+TRANSVICON TRANSPORTES VITORIA DA CONQUISTA LTDA / 33.890.542/0001-36
+
+25351.570850/2022-35 / 4051733
+
+728 - AFE - CONCESSÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - TRANSPORTADORA (SOMENTE MATRIZ) / 4941313224
+
+--------------------------------------
+
+HIPER FARMA LTDA / 29.474.162/0063-46
+
+25351.584864/2022-36 / 7947500
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961635228
+
+--------------------------------------
+
+DROGARIA CAMPEA LTDA / 46.756.296/0005-08
+
+25351.578176/2022-37 / 7948186
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4950655222
+
+--------------------------------------
+
+MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0410-03
+
+25351.581775/2022-38 / 7947683
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955865220
+
+--------------------------------------
+
+DROGARIA ALAMEDA LTDA / 01.276.256/0068-04
+
+25351.584871/2022-38 / 7947709
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961656221
+
+--------------------------------------
+
+VARELA DA ROSA & RODRIGUES COMERCIO DE MEDICAMENTOS LTDA / 30.598.529/0031-35
+
+25351.433371/2022-39 / 7947038
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4795621226
+
+--------------------------------------
+
+MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0421-66
+
+25351.581780/2022-41 / 7947757
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955880223
+
+--------------------------------------
+
+M FREITAS DA SILVA / 30.854.748/0001-12
+
+25351.584887/2022-41 / 7948016
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961698226
+
+--------------------------------------
+
+SUPMED EQUIPAMENTOS E SERVIÇO HOSPITALARES LTDA / 19.832.032/0001-81
+
+25351.570834/2022-42 / 8259947
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4941277228
+
+--------------------------------------
+
+Imbronizio Raposo Farmacia e Perfumaria Ltda / 46.057.272/0001-29
+
+25351.584894/2022-42 / 7948081
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961719222
+
+--------------------------------------
+
+LUX MEDICAL IMPORTAÇÃO, EXPORTAÇÃO E DISTRIBUIÇÃO LTDA / 46.556.092/0001-91
+
+25351.562283/2022-43 / 1283747
+
+702 - AFE - CONCESSÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4926360225
+
+--------------------------------------
+
+SAN CAMILO HOSPITALAR EIRELI / 40.813.690/0001-12
+
+25351.567838/2022-43 / 4051687
+
+722 - AFE - CONCESSÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - IMPORTADORA (SOMENTE MATRIZ) / 4936160229
+
+--------------------------------------
+
+RV ÍMOLA TRANSPORTES E LOGÍSTICA LTDA / 05.366.444/0028-89
+
+25351.563181/2022-45 / 8259782
+
+862 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - TRANSPORTADORA / 4927309223
+
+--------------------------------------
+
+FARMA CAMPOS DE OLIVEIRA LTDA / 46.357.264/0001-06
+
+25351.576709/2022-46 / 7947115
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4948232227
+
+--------------------------------------
+
+AGILE ODONTOMEDICA COMERCIO ATACADISTA DE PRODUTOS MEDICOS E ODONTOLOGICOS LTDA / 15.165.486/0001-95
+
+25351.571154/2022-46 / 1283946
+
+702 - AFE - CONCESSÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4941596226
+
+--------------------------------------
+
+R BOTELHO REGO / 19.837.359/0001-46
+
+25351.555927/2022-47 / 1283886
+
+702 - AFE - CONCESSÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4915305228
+
+--------------------------------------
+
+CNJ TRANSPORTES EIRELI ME / 23.590.561/0001-93
+
+25351.559167/2022-47 / 8259796
+
+862 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - TRANSPORTADORA / 4920840225
+
+--------------------------------------
+
+vivare farmacia de manipulação ltda / 48.079.154/0001-47
+
+25351.584862/2022-47 / 7947484
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961629223
+
+--------------------------------------
+
+A. ALVES DOS SANTOS FILHO DROGARIA / 47.825.775/0001-60
+
+25351.576699/2022-49 / 7947055
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4948202225
+
+--------------------------------------
+
+MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0408-99
+
+25351.581773/2022-49 / 7947666
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955859225
+
+--------------------------------------
+
+EMPREENDIMENTOS PAGUE MENOS S/A / 06.626.253/1395-83
+
+25351.578209/2022-49 / 7948190
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4950746220
+
+--------------------------------------
+
+FARMACIA JATOBA PRADO LTDA / 47.878.521/0001-00
+
+25351.430058/2022-49 / 7947561
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4789894221
+
+--------------------------------------
+
+DROGARIA BRANDES SILVA LTDA / 48.212.224/0001-93
+
+25351.576697/2022-50 / 7947314
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4948194221
+
+--------------------------------------
+
+MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0420-85
+
+25351.581771/2022-50 / 7947635
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955851220
+
+--------------------------------------
+
+R.A FARMACIA E PERFUMARIA LTDA / 30.026.669/0001-13
+
+25351.584878/2022-50 / 7947848
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961673221
+
+--------------------------------------
+
+MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0405-46
+
+25351.581789/2022-51 / 7947865
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955926225
+
+--------------------------------------
+
+JDM FARMA VILLA LTDA / 48.354.111/0001-22
+
+25351.578341/2022-51 / 7948250
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4950906223
+
+--------------------------------------
+
+MJS DROGARIA LTDA / 11.788.292/0001-95
+
+25351.584885/2022-51 / 7947987
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961691229
+
+--------------------------------------
+
+DÉBORA MATOS VISGUEIRA / 42.441.727/0001-54
+
+25351.583271/2022-52 / 7947419
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4959416228
+
+--------------------------------------
+
+MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0401-12
+
+25351.581796/2022-53 / 7947960
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955945221
+
+--------------------------------------
+
+MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0407-08
+
+25351.584892/2022-53 / 7948064
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961713223
+
+--------------------------------------
+
+MULTIFARMA POPULAR LTDA / 48.541.673/0001-85
+
+25351.586385/2022-54 / 7948107
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4964800224
+
+--------------------------------------
+
+ALIRIA MEDICAMENTOS ESPECIAIS LTDA / 47.848.127/0001-29
+
+25351.576707/2022-57 / 7947101
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4948228229
+
+--------------------------------------
+
+M T DOS SANTOS LTDA / 47.251.777/0001-92
+
+25351.571829/2022-57 / 3118020
+
+740 - AFE - CONCESSÃO - SANEANTES DOMISSANITÁRIOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4942338221
+
+--------------------------------------
+
+ANGAÍ DISTRIBUIDORA DE MEDICAMENTOS LTDA / 04.217.590/0001-60
+
+25351.135632/2022-58 / 8259552
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4325048227
+
+--------------------------------------
+
+DROGARIA ITATIQUARA LTDA / 48.111.954/0001-06
+
+25351.572188/2022-58 / 7947210
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4943021221
+
+--------------------------------------
+
+CELIA REGINA ALVES RAMOS FARMACIA LTDA / 44.256.127/0001-41
+
+25351.577228/2022-58 / 7948141
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4949177226
+
+--------------------------------------
+
+G. L. L. M. DE ARAUJO - DROGARIA / 15.685.374/0003-27
+
+25351.576712/2022-60 / 7948111
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4948242224
+
+--------------------------------------
+
+PPL TRANSPORTE LTDA / 44.180.477/0001-71
+
+25351.442511/2022-60 / 4051611
+
+728 - AFE - CONCESSÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - TRANSPORTADORA (SOMENTE MATRIZ) / 4813119221
+
+--------------------------------------
+
+NRX MEDICAL SYSTEMS COM. ATAC. E SERV. MANUT.E REPREST. DE EQUIP.APAR. ODONTO MEDICOS HOSPITALARES EIRELI / 05.885.332/0001-14
+
+25351.031453/2021-61 / 8259549
+
+860 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - VAREJISTA / 8469495216
+
+--------------------------------------
+
+AMAZON MIX LTDA / 45.197.821/0001-06
+
+25351.576695/2022-61 / 7947299
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4948186220
+
+--------------------------------------
+
+HIPER FARMA LTDA / 29.474.162/0064-27
+
+25351.584876/2022-61 / 7947791
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961667226
+
+--------------------------------------
+
+ap tortelli comercio de produtos medicos hospitalares ltda / 78.451.614/0004-20
+
+25351.555948/2022-62 / 8259842
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4915327221
+
+--------------------------------------
+
+MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0418-60
+
+25351.584883/2022-62 / 7947973
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961688229
+
+--------------------------------------
+
+DROGARIA TFM FARMA LTDA / 45.144.436/0001-92
+
+25351.581811/2022-63 / 7947380
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955988225
+
+--------------------------------------
+
+TRANSPORTES E LOGÍSTICA DIA & NOITE LTDA - ME. / 02.556.936/0001-29
+
+25351.558917/2022-63 / 4051596
+
+728 - AFE - CONCESSÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - TRANSPORTADORA (SOMENTE MATRIZ) / 4920578229
+
+--------------------------------------
+
+MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0396-10
+
+25351.581794/2022-64 / 7947925
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955939227
+
+--------------------------------------
+
+DISTRIBUIDORA CASA DA LIMPEZAMATERIAIS HOSPITALARES E MEDICAMENTOS EIRELI / 41.598.101/0001-93
+
+25351.571640/2022-64 / 1283733
+
+702 - AFE - CONCESSÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4942135222
+
+--------------------------------------
+
+DROGARIA ATRATIVA DO JACARE 2 LTDA - EPP / 17.265.230/0001-85
+
+25351.584890/2022-64 / 7948047
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961707229
+
+--------------------------------------
+
+agtlog logistica e cargas ltda / 00.853.538/0001-49
+
+25351.458096/2022-66 / 3118002
+
+737 - AFE - CONCESSÃO - SANEANTES DOMISSANITÁRIOS - TRANSPORTADORA (SOMENTE MATRIZ) / 4840139229
+
+--------------------------------------
+
+DROGARIAS SUPERAÇÃO LTDA / 47.749.937/0004-70
+
+25351.572179/2022-67 / 7947163
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4942993221
+
+--------------------------------------
+
+DROGARIA PRADO & PATTY LTDA / 48.277.682/0001-00
+
+25351.576705/2022-68 / 7947086
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4948222220
+
+--------------------------------------
+
+DROGARIA POUPE TRABALHADOR 2 LTDA / 44.017.985/0001-33
+
+25351.461649/2022-68 / 7947544
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4846390226
+
+--------------------------------------
+
+KABRISA COMERCIOS E SERVIÇOS LTDA / 42.972.156/0001-84
+
+25351.583248/2022-68 / 7947393
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4959336226
+
+--------------------------------------
+
+MATOS E SANTANA FARMACIA LTDA / 45.186.610/0001-60
+
+25351.576688/2022-69 / 7947254
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4948166225
+
+--------------------------------------
+
+DROGARIAS SUPERAÇÃO LTDA / 47.749.937/0005-51
+
+25351.572184/2022-70 / 7947181
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4943009222
+
+--------------------------------------
+
+S. M. M. MACEDO - DROGARIA / 44.506.984/0001-52
+
+25351.584867/2022-70 / 7947621
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961644227
+
+--------------------------------------
+
+HIPER FARMA LTDA / 29.474.162/0060-01
+
+25351.581778/2022-71 / 7947730
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955874229
+
+--------------------------------------
+
+SWISSMED MEDICAMENTOS HOSPITALARES LTDA / 37.251.627/0001-25
+
+25351.562552/2022-71 / 4051565
+
+723 - AFE - CONCESSÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - DISTRIBUIDORA (SOMENTE MATRIZ) / 4926637227
+
+--------------------------------------
+
+TOYO SEN I DO BRASIL AGRO INDUSTRIAL LTDA / 76.929.660/0001-13
+
+25351.555777/2022-71 / 3118078
+
+740 - AFE - CONCESSÃO - SANEANTES DOMISSANITÁRIOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4915150224
+
+--------------------------------------
+
+DROGARIA COMPRE BEM ITABIRITO EIRELI / 42.862.293/0001-66
+
+25351.492759/2022-71 / 7947558
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4892215223
+
+--------------------------------------
+
+DROGARIA SAO MIGUEL ARCANJO LTDA / 68.526.573/0004-30
+
+25351.584874/2022-71 / 7947774
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961663223
+
+--------------------------------------
+
+GOODDOCTOR EXCELENCIA EM SAUDE LTDA / 44.913.571/0001-92
+
+25351.571092/2022-72 / 8259981
+
+861 - AFE - CONCESSÃO - PRODUTO PARA SAÚDE - FABRICANTE / 4941528221
+
+--------------------------------------
+
+EMPREENDIMENTOS PAGUE MENOS S/A / 06.626.253/1380-05
+
+25351.581785/2022-73 / 7947834
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955895221
+
+--------------------------------------
+
+ID FARMA LTDA / 46.796.127/0001-60
+
+25351.570902/2022-73 / 3118111
+
+740 - AFE - CONCESSÃO - SANEANTES DOMISSANITÁRIOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4941369220
+
+--------------------------------------
+
+curavita materiais medicos e hospitalares ltda / 29.861.256/0001-75
+
+25351.584881/2022-73 / 7947939
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961682220
+
+--------------------------------------
+
+FARMACIA DO CECEU LTDA / 44.978.668/0001-83
+
+25351.581792/2022-75 / 7947908
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955935224
+
+--------------------------------------
+
+M T DOS SANTOS LTDA / 47.251.777/0001-92
+
+25351.571215/2022-75 / 8259643
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4941660226
+
+--------------------------------------
+
+PROVISION COMERCIO ATACADISTA DE MEDICAMENTOS LTDA / 46.847.751/0001-49
+
+25351.555745/2022-76 / 8259825
+
+859 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - IMPORTADORA / 4915117227
+
+--------------------------------------
+
+FIXARE PRODUTOS CIRURGICOS LTDA / 42.387.893/0001-10
+
+25351.571060/2022-77 / 8259978
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4941495225
+
+--------------------------------------
+
+M V R DE SOUZA COMERCIO ATACADISTA LTDA / 24.912.303/0001-49
+
+25351.571818/2022-77 / 8259751
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4942327229
+
+--------------------------------------
+
+DIMED S/A - DISTRIBUIDORA DE MEDICAMENTOS / 92.665.611/0628-73
+
+25351.578299/2022-78 / 7948232
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4950834222
+
+--------------------------------------
+
+DIAGVIX EQUIPAMENTOS E SERVICOS LTDA EPP / 33.347.844/0001-62
+
+25351.567092/2022-78 / 8259860
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4935163224
+
+--------------------------------------
+
+PROKASA SISTEMA DE HIGIENIZAÇÃO LTDA / 24.826.132/0001-35
+
+25351.567254/2022-78 / 3118107
+
+740 - AFE - CONCESSÃO - SANEANTES DOMISSANITÁRIOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4935407221
+
+--------------------------------------
+
+MARIA FLAVIA G M LIMA LTDA / 44.571.086/0001-88
+
+25351.576701/2022-80 / 7947069
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4948209222
+
+--------------------------------------
+
+INOVMED DISTRIBUIDORA DE MEDICAMENTOS E MATERIAIS HOSPITALARES EIRELI / 34.265.189/0001-66
+
+25351.561941/2022-80 / 1283778
+
+702 - AFE - CONCESSÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4925995227
+
+--------------------------------------
+
+DROGARIA GUSTAVO & FATIMA LTDA / 43.888.340/0001-03
+
+25351.562670/2022-80 / 8259674
+
+860 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - VAREJISTA / 4926759225
+
+--------------------------------------
+
+A DE B TEIXEIRA PANTALEAO - ME / 39.429.506/0004-07
+
+25351.576719/2022-81 / 7948138
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4948263227
+
+--------------------------------------
+
+FARMABY FARMACIA E PERFUMARIA LTDA / 41.050.119/0008-22
+
+25351.581769/2022-81 / 7947604
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955845225
+
+--------------------------------------
+
+FARMAUSA LIFE SCIENCE LTDA / 41.913.600/0001-28
+
+25351.449954/2022-81 / 1283890
+
+711 - AFE - CONCESSÃO - INSUMOS FARMACÊUTICOS - INDÚSTRIA (SOMENTE MATRIZ) / 4826532229
+
+--------------------------------------
+
+SMC MANUTENCOES LTDA / 31.818.314/0001-20
+
+25351.562335/2022-81 / 8259661
+
+860 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - VAREJISTA / 4926412225
+
+--------------------------------------
+
+CIBS PRODUTOS FARMACEUTICOS LTDA / 48.434.956/0001-28
+
+25351.584865/2022-81 / 7947513
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961638222
+
+--------------------------------------
+
+DENTAL MAIS COM DE PRODUTOS MEDICOS E ODONTOLOGICOS LTDA / 46.471.796/0001-61
+
+25351.568150/2022-81 / 8259916
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4936559229
+
+--------------------------------------
+
+TNT MERCURIO CARGAS E ENCOMENDAS EXPRESSAS LTDA / 95.591.723/0142-50
+
+25351.574694/2022-81 / 8259717
+
+862 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - TRANSPORTADORA / 4946261222
+
+--------------------------------------
+
+DEIVID DOS SANTOS TEIXEIRA LTDA / 47.659.303/0001-84
+
+25351.581776/2022-82 / 7947697
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955868224
+
+--------------------------------------
+
+Inv Comercio e representação ltda / 48.141.447/0001-07
+
+25351.571622/2022-82 / 8259657
+
+860 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - VAREJISTA / 4942114225
+
+--------------------------------------
+
+ADAILSON COSTA FERREIRA / 42.373.989/0002-00
+
+25351.581800/2022-83 / 7947331
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955957225
+
+--------------------------------------
+
+NEURO SPINE SURGICAL COMÉRCIO E REPRESENTAÇÕES LTDA. / 45.260.557/0001-08
+
+25351.404356/2022-83 / 8259597
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4743922224
+
+--------------------------------------
+
+MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0423-28
+
+25351.581783/2022-84 / 7947803
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955889227
+
+--------------------------------------
+
+A J CAVALCANTE DOS SANTOS / 12.801.367/0001-93
+
+25351.578219/2022-84 / 7948201
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4950749224
+
+--------------------------------------
+
+MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0411-94
+
+25351.581790/2022-86 / 7947882
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955929220
+
+--------------------------------------
+
+Casa Eva Indústria de Cosméticos LTDA / 44.597.407/0001-13
+
+25351.571213/2022-86 / 4051548
+
+721 - AFE - CONCESSÃO - COSMÉTICOS, PERFUMES E PRODUTOS PARA HIGIENE - INDÚSTRIA (SOMENTE MATRIZ) / 4941658221
+
+--------------------------------------
+
+ALEM DA BELEZA DROGARIA E COSMETICOS DE AGUA QUENTE LTDA / 47.044.157/0001-82
+
+25351.430082/2022-88 / 7946964
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4790008223
+
+--------------------------------------
+
+GALILEO HEALTH LTDA / 41.626.004/0002-48
+
+25351.584858/2022-89 / 7947453
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961619226
+
+--------------------------------------
+
+ID FARMA LTDA / 46.796.127/0001-60
+
+25351.567848/2022-89 / 1283901
+
+702 - AFE - CONCESSÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIDORA (SOMENTE MATRIZ) / 4936172227
+
+--------------------------------------
+
+AUREO VIEIRA DE A. NETO LTDA - ME / 44.971.090/0001-33
+
+25351.572173/2022-90 / 7947132
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4942975222
+
+--------------------------------------
+
+FTTO COMERCIO DE PRODUTOS FARMACEUTICOS E HOSPITALARES EIRELI ME / 29.492.182/0001-47
+
+25351.195037/2021-91 / 8259566
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 3414990211
+
+--------------------------------------
+
+FARMÁCIAS MAIA LTDA / 43.492.581/0001-39
+
+25351.581767/2022-91 / 7947592
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955841222
+
+--------------------------------------
+
+FARMACIA SF LTDA / 47.603.198/0001-61
+
+25351.572180/2022-91 / 7947177
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4942996225
+
+--------------------------------------
+
+AGUIAR FARMA LTDA / 43.390.416/0005-08
+
+25351.584863/2022-91 / 7947498
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961632223
+
+--------------------------------------
+
+MONTREAL QUIMICA INDUSTRIA E COMERCIO LTDA / 33.507.058/0001-85
+
+25351.568293/2022-92 / 3118124
+
+712 - AFE - CONCESSÃO - SANEANTES - INDÚSTRIA (SOMENTE MATRIZ) / 4936746223
+
+--------------------------------------
+
+farmácia do carlinhos eireli / 03.820.344/0001-35
+
+25351.461650/2022-92 / 7947024
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4846393221
+
+--------------------------------------
+
+CIA LATINO AMERICANA DE MEDICAMENTOS / 84.683.481/0730-50
+
+25351.576717/2022-92 / 7948124
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4948257222
+
+--------------------------------------
+
+PERSEVERANTES MEDICAMENTOS E CORRELATOS HOSPITALARES LTDA / 18.479.160/0001-20
+
+25351.574692/2022-92 / 8259703
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4946259228
+
+--------------------------------------
+
+CIRURGICA PRIME LTDA / 46.116.717/0001-02
+
+25351.435498/2022-92 / 8259609
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4799893220
+
+--------------------------------------
+
+BOA VISTA DISTRIBUIÇÃO E REPRESENTAÇÃO COMERCIAL - EIRELI / 29.243.143/0001-06
+
+25351.472649/2022-93 / 8259612
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4866515228
+
+--------------------------------------
+
+MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0394-59
+
+25351.581774/2022-93 / 7947670
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955862225
+
+--------------------------------------
+
+MORAMED MANUTENCAO E VENDA DE ACESSORIOS MEDICO HOSPITALAR LTDA / 26.603.680/0001-21
+
+25351.558950/2022-93 / 8259765
+
+856 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - DISTRIBUIDORA / 4920612222
+
+--------------------------------------
+
+SMART FARMA SOLUÇÕES LTDA / 40.872.278/0001-73
+
+25351.583267/2022-94 / 7947405
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4959411227
+
+--------------------------------------
+
+HIPER FARMA LTDA / 29.474.162/0061-84
+
+25351.581809/2022-94 / 7947362
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955982226
+
+--------------------------------------
+
+A MAIS BRASILEIRAS LTDA / 35.933.655/0016-83
+
+25351.388480/2022-94 / 7947011
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4715162225
+
+--------------------------------------
+
+DROGARIA VITORIA PRODUTOS FARMACEUTICOS LTDA ME / 46.951.938/0001-98
+
+25351.465140/2022-94 / 7946995
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4852311229
+
+--------------------------------------
+
+NUTRIPORT COMERCIAL LTDA / 03.612.312/0002-25
+
+25351.574653/2022-95 / 7947223
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4946130223
+
+--------------------------------------
+
+MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0398-82
+
+25351.581781/2022-95 / 7947761
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955883228
+
+--------------------------------------
+
+NIKIT FARMACIA DE MANIPULACAO LTDA / 46.736.277/0001-88
+
+25351.584888/2022-95 / 7948020
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961701220
+
+--------------------------------------
+
+RODOMINAS ENCOMENDAS LTDA / 01.477.931/0001-48
+
+25351.567902/2022-96 / 8259891
+
+862 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - TRANSPORTADORA / 4936241229
+
+--------------------------------------
+
+SORAIA DE JESUS SILVA / 27.049.051/0001-64
+
+25351.584895/2022-97 / 7948095
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961722222
+
+--------------------------------------
+
+AZZURRA DISTRIBUIDORA LTDA / 45.211.453/0001-03
+
+25351.570835/2022-97 / 4051720
+
+723 - AFE - CONCESSÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - DISTRIBUIDORA (SOMENTE MATRIZ) / 4941298225
+
+--------------------------------------
+
+MASTER FORMULA FARMACIA DE MANIPULACAO LTDA / 71.605.265/0412-75
+
+25351.581799/2022-97 / 7947328
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4955954221
+
+--------------------------------------
+
+FEMMED COMERCIAL HOSPITALARES LTDA / 41.609.309/0001-60
+
+25351.566994/2022-97 / 4051660
+
+723 - AFE - CONCESSÃO - COSMÉTICOS, PERFUMES E PRODUTOS DE HIGIENE - DISTRIBUIDORA (SOMENTE MATRIZ) / 4935037229
+
+--------------------------------------
+
+SOL CARGAS TRANSPORTES MULTIMODAL LTDA / 12.933.145/0001-24
+
+25351.552998/2022-98 / 8259721
+
+862 - AFE - CONCESSÃO - PRODUTOS PARA SAÚDE - TRANSPORTADORA / 4909416226
+
+--------------------------------------
+
+imifarma produtos farmacêuticos e cosméticos s/a / 04.899.316/0127-10
+
+25351.578288/2022-98 / 7948229
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4950831228
+
+--------------------------------------
+
+ZIOTIMA DROGARIA LTDA / 45.522.747/0001-48
+
+25351.584687/2022-98 / 7947422
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 4961160227
+
+--------------------------------------
+
+IMPERIAL FARMA LTDA / 43.712.104/0001-31
+
+25351.120935/2022-76 / 7913773
+
+70152 - AFE/AE - RECURSO ADMINISTRATIVO - FARMÁCIAS E DROGARIAS / 4835099221
+
+--------------------------------------
+
+COUTO FERREIRA FARMACIA COM MANIPULAÇÃO LTDA / 08.454.314/0001-76
+
+25351.072504/2016-48 / 7455787
+
+70152 - AFE/AE - RECURSO ADMINISTRATIVO - FARMÁCIAS E DROGARIAS / 4685337225

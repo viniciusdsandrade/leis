@@ -12,31 +12,35 @@ edicao: "102"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-2.045-de-27-de-maio-de-2024-562385619"
 sha256_html_fonte: a3d0ad45f2d422db2e16dda38065411c3540b36442f0de61253921ad715d3c3e
 baixado_em: 2026-10-16
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 2.045, DE 27 DE MAIO DE 2024
 
-<div class="texto-dou"><html>
- <head></head>
- <body>
-  <p class="identifica">RESOLUÇÃO-RE Nº 2.045, DE 27 DE MAIO DE 2024</p>
-  <p class="anexo">O COORDENADOR DE AUTORIZAÇÃO DE FUNCIONAMENTO DE EMPRESAS DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no uso das atribuições que lhe confere o art. 144, aliado ao art. 203, I, §1° do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC n° 585, de 10 de dezembro de 2021, resolve:</p>
-  <p class="dou-paragraph" >Art. 1º. Conceder Autorização Especial para Empresas de Medicamentos e de Insumos Farmacêuticos, constantes no anexo desta Resolução, de acordo com a Portaria n°. 344, de 12 de maio de 1998 e suas atualizações, observando-se as proibições e restrições estabelecidas.</p>
-  <p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p>
-  <p class="assina">DANIEL MARCOS PEREIRA DOURADO</p>
-  <p class="anexo">ANEXO</p>
-  <p class="dou-paragraph" >OLEGARIO E COSTA FARMACIA DE MANIPULACAO LTDA / 34.242.997/0002-99</p>
-  <p class="dou-paragraph" >25351.264035/2024-00 / 1311536</p>
-  <p class="dou-paragraph" >MANIPULAR: INSUMOS FARMACÊUTICOS</p>
-  <p class="dou-paragraph" >705 - AE - CONCESSÃO - FARMÁCIA DE MANIPULAÇÃO / 0622883241</p>
-  <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >ELEMENTAR FARMACIA MANIPULACAO ITABUNA LTDA / 45.423.763/0001-83</p>
-  <p class="dou-paragraph" >25351.263308/2024-91 / 1311522</p>
-  <p class="dou-paragraph" >MANIPULAR: INSUMOS FARMACÊUTICOS</p>
-  <p class="dou-paragraph" >705 - AE - CONCESSÃO - FARMÁCIA DE MANIPULAÇÃO / 0622035240</p>
- </body>
-</html></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 2.045, DE 27 DE MAIO DE 2024
 
+O COORDENADOR DE AUTORIZAÇÃO DE FUNCIONAMENTO DE EMPRESAS DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no uso das atribuições que lhe confere o art. 144, aliado ao art. 203, I, §1° do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC n° 585, de 10 de dezembro de 2021, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º.** Conceder Autorização Especial para Empresas de Medicamentos e de Insumos Farmacêuticos, constantes no anexo desta Resolução, de acordo com a Portaria n°. 344, de 12 de maio de 1998 e suas atualizações, observando-se as proibições e restrições estabelecidas.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+DANIEL MARCOS PEREIRA DOURADO
+
+## ANEXO
+
+OLEGARIO E COSTA FARMACIA DE MANIPULACAO LTDA / 34.242.997/0002-99
+
+25351.264035/2024-00 / 1311536
+
+MANIPULAR: INSUMOS FARMACÊUTICOS
+
+705 - AE - CONCESSÃO - FARMÁCIA DE MANIPULAÇÃO / 0622883241
+
+--------------------------------------
+
+ELEMENTAR FARMACIA MANIPULACAO ITABUNA LTDA / 45.423.763/0001-83
+
+25351.263308/2024-91 / 1311522
+
+MANIPULAR: INSUMOS FARMACÊUTICOS
+
+705 - AE - CONCESSÃO - FARMÁCIA DE MANIPULAÇÃO / 0622035240

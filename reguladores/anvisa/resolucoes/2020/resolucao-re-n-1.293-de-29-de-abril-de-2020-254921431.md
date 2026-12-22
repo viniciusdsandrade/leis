@@ -12,12 +12,2299 @@ edicao: "83"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-1.293-de-29-de-abril-de-2020-254921431"
 sha256_html_fonte: a79a2003395eaf9d746fe8c024bbfb0843a211390b0dcbc250bc53b58cc40364
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 1.293, DE 29 DE ABRIL DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE Nº 1.293, DE 29 DE ABRIL DE 2020</p><p class="dou-paragraph" >O Gerente-Geral de Medicamentos e Produtos Biológicos, no uso das atribuições que lhe confere o art. 130, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, e tendo em vista o disposto no art. 229-C da Lei n° 9.279, de 14 de maio de 1996, e na Resolução da Diretoria Colegiada - RDC n° 168, de 8 de agosto de 2017, resolve:</p><p class="dou-paragraph" >Art. 1º Conceder prévia anuência aos pedidos de patente de produtos e processos farmacêuticos, conforme anexo.</p><p class="dou-paragraph" >Art. 2ºEsta resolução entra em vigor na data de sua publicação.</p><p class="assina">GUSTAVO MENDES LIMA SANTOS</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >ENQUADRAMENTO: Art. 4º, §1º da Resolução - RDC nº 168, de 2017</p><p class="dou-paragraph" >PROCESSO</p><p class="dou-paragraph" >DEPOSITANTE</p><p class="dou-paragraph" >PROCURADOR</p><p class="dou-paragraph" >PARECER</p><p class="dou-paragraph" >PI 0117124-0</p><p class="dou-paragraph" >LEADIANT BIOSCIENCES AS</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0309631-9</p><p class="dou-paragraph" >THE GOVERNMENT OF THE UNITED STATES OF AMERICA, AS RETRESENTED BY THE SECRETARY, DEPARTMENT OF HEALTH AND HUMAN SERVICES</p><p class="dou-paragraph" >DANIEL ADVOGADOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0314413-5</p><p class="dou-paragraph" >AGENSYS, INC.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0408063-7</p><p class="dou-paragraph" >BOARD OF REGENTS, THE UNIVERSITY OF TEXAS SYSTEM / INTROGEN THERAPEUTICS, INC.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0412803-6</p><p class="dou-paragraph" >ALPHA CANCER TECHNOLOGIES INC.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0506726-0</p><p class="dou-paragraph" >XOMA TECHNOLOGY LTD. / NOVARTIS VACCINES &amp; DIAGNOSTICS, INC.</p><p class="dou-paragraph" >CLARKE, MODET &amp; CO</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0508609-4</p><p class="dou-paragraph" >VERTEX PHARMACEUTICALS INCORPORATED</p><p class="dou-paragraph" >DI BLASI, PARENTE, S. G. &amp; ASSOCIADOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0508703-1</p><p class="dou-paragraph" >ANORMED INC.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0508814-3</p><p class="dou-paragraph" >PTC THERAPEUTICS, INC.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0509150-0</p><p class="dou-paragraph" >JERINI AG</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0513141-3</p><p class="dou-paragraph" >THE POPULATION COUNCIL, INC. / LABORATOIRE HRA PHARMA</p><p class="dou-paragraph" >MOMSEN, LEONARDOS &amp; CIA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0516243-2</p><p class="dou-paragraph" >ENDORECHERCHE, INC.</p><p class="dou-paragraph" >ORLANDO DE SOUZA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0606318-7</p><p class="dou-paragraph" >RIGEL PHARMACEUTICALS, INC.</p><p class="dou-paragraph" >MOMSEN, LEONARDOS &amp; CIA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0606399-3</p><p class="dou-paragraph" >F-STAR BIOTECHNOLOGISCHE FORSCHUNGS-UND ENTWICKLUNGSGES.M.BH</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0606594-5</p><p class="dou-paragraph" >ASTEX THERAPEUTICS LIMITED</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0607002-7</p><p class="dou-paragraph" >ARCHEMIX LLC</p><p class="dou-paragraph" >DANIEL ADVOGADOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0607315-8</p><p class="dou-paragraph" >ROCHE GLYCART AG</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0607529-0</p><p class="dou-paragraph" >SK HOLDINGS CO., LTD</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0608466-4</p><p class="dou-paragraph" >F. HOFFMANN - LA ROCHE AG</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0608927-5</p><p class="dou-paragraph" >GENMAB A/S.</p><p class="dou-paragraph" >MOMSEN, LEONARDOS &amp; CIA (CISÃO EM: LUIZ LEONARDOS &amp; CIA OU KASZNAR LEONARDOS)</p><p class="dou-paragraph" >671/19</p><p class="dou-paragraph" >PI 0609191-1</p><p class="dou-paragraph" >LIGAND PHARMACEUTICALS INCORPORATED</p><p class="dou-paragraph" >MMV AGENTES DA PROPRIEDADE INDUSTRIAL LTDA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0609496-1</p><p class="dou-paragraph" >TOYAMA CHEMICAL CO. LTD.</p><p class="dou-paragraph" >LUIZ LEONARDOS &amp; ADVOGADOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0609515-1</p><p class="dou-paragraph" >IDORSIA PHARMACEUTICALS LTD</p><p class="dou-paragraph" >MONTAURY P. MACHADO &amp; VIERA DE MELLO ADVOGADOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0609625-5</p><p class="dou-paragraph" >ASTELLAS PHARMA INC.</p><p class="dou-paragraph" >NELLIE D SHORES</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0609636-0</p><p class="dou-paragraph" >ABBOTT LABORATORIES</p><p class="dou-paragraph" >NELLIE D SHORES</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0609870-3</p><p class="dou-paragraph" >ASTEX THERAPEUTICS LIMITED</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0610279-4</p><p class="dou-paragraph" >OTSUKA PHARMACEUTICAL CO, LTD</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0610322-7</p><p class="dou-paragraph" >METHYLGENE INC.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0610359-6</p><p class="dou-paragraph" >THE REGENTS OF THE UNIVERSITY OF CALIFORNIA</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >175/20</p><p class="dou-paragraph" >PI 0610876-8</p><p class="dou-paragraph" >RIGEL PHARMACEUTICALS, INC.</p><p class="dou-paragraph" >KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0613499-8</p><p class="dou-paragraph" >NOVARTIS AG</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0611468-7</p><p class="dou-paragraph" >GENENTECH INC.</p><p class="dou-paragraph" >GUSMÃO &amp; LABRUNIE LTDA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0613362-2</p><p class="dou-paragraph" >INSTITUT PASTEUR / CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE</p><p class="dou-paragraph" >GUSMÃO &amp; LABRUNIE LTDA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0617267-9</p><p class="dou-paragraph" >HUMAN GENOME SCIENCES, INC.</p><p class="dou-paragraph" >DANIEL ADVOGADOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0614122-6</p><p class="dou-paragraph" >JANSSEN PHARMACEUTICA N. V.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0614197-8</p><p class="dou-paragraph" >DROSSAPHARM AG</p><p class="dou-paragraph" >MOMSEN, LEONARDOS &amp; CIA.</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0615095-0</p><p class="dou-paragraph" >NOVARTIS AG</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0615334-8</p><p class="dou-paragraph" >INVENTIVA</p><p class="dou-paragraph" >MATOS &amp; ASSOCIADOS - ADVOGADOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0615787-4</p><p class="dou-paragraph" >NERRE THERAPEUTICS LIMITED</p><p class="dou-paragraph" >NELLIE D SHORES</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0616799-3</p><p class="dou-paragraph" >EISAI R&amp;D MANAGEMENT CO., LTC.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0617995-9</p><p class="dou-paragraph" >GLENMARK PHARMACEUTICALSS.A</p><p class="dou-paragraph" >PAULO SÉRGIO SCATAMBURLO</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0618076-0</p><p class="dou-paragraph" >JANSSEN PHARMACEUTICA N. V.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0618354-9</p><p class="dou-paragraph" >MSD K.K.</p><p class="dou-paragraph" >MARIA PIA CARVALHO GUERRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0619011-1</p><p class="dou-paragraph" >JANSSEN SCIENCES IRELAND UC</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0619308-0</p><p class="dou-paragraph" >SUVEN LIFE SCIENCES LIMITED</p><p class="dou-paragraph" >MARTINEZ &amp; MOURA BARRETO S/S LTDA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0619851-1</p><p class="dou-paragraph" >BRISTOL-MYERS SQUIBB COMPANY</p><p class="dou-paragraph" >DANIEL ADVOGADOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0620553-4</p><p class="dou-paragraph" >MEDAREX, L.L.C.</p><p class="dou-paragraph" >PINHEIRO, NUNES, ARNAUD E SCATAMBURLO ADVOGADOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0621181-0</p><p class="dou-paragraph" >YISCHENG BIOPHARMA (SINGAPORE) PTE LTD</p><p class="dou-paragraph" >MIRANDA, LYNCH &amp; KNEBLEWSKI LTDA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0703747-3</p><p class="dou-paragraph" >UNIVERSIDADE DE SÃO PAULO - USP</p><p class="dou-paragraph" >MARIA APARECIDA DE SOUZA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0706988-0</p><p class="dou-paragraph" >AICURIS GMBH &amp; CO. KG</p><p class="dou-paragraph" >GUERRA PROPRIEDADE INDUSTRIAL</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0706892-1</p><p class="dou-paragraph" >MASSACHUSETTS INSTITUTE OF TECHNOLOGY</p><p class="dou-paragraph" >PINHEIRO NETO - ADVOGADOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0707276-7</p><p class="dou-paragraph" >BIOGEN MA INC.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0709880-4</p><p class="dou-paragraph" >F. HOFFMANN - LA ROCHE AG</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0710225-9</p><p class="dou-paragraph" >THE TRUSTEES OF THE UNIVERSITY OF PENNSYLVANIA</p><p class="dou-paragraph" >GUERRA PROPRIEDADE INDUSTRIAL</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0710706-4</p><p class="dou-paragraph" >LABORATOIRE FRANÇAIS DU FRACTIONNEMENT ET DES BIOTECHNOLOGIES</p><p class="dou-paragraph" >GUERRA PROPRIEDADE INDUSTRIAL</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0711646-2</p><p class="dou-paragraph" >GILEAD SCIENCES, INC</p><p class="dou-paragraph" >KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0711741-8</p><p class="dou-paragraph" >MSD ITALIA S.R.L.</p><p class="dou-paragraph" >MARIA PIA CARVALHO GUERRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0711885-6</p><p class="dou-paragraph" >NOVARTIS AG</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0712222-5</p><p class="dou-paragraph" >AVEO PHARMACEUTICALS, INC. / XOMA TECHNOLOGY LTD.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0712224-1</p><p class="dou-paragraph" >REGENERON PHARMACEUTICALS, INC.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0712608-5</p><p class="dou-paragraph" >WYETH</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0713179-8</p><p class="dou-paragraph" >UNIVERSITY OF TENESSEE RESEARCH FOUNDATION</p><p class="dou-paragraph" >PINHEIRO NETO - ADVOGADOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0714495-4</p><p class="dou-paragraph" >CALIFORNIA INSTITUTE OF TECHNOLOGY</p><p class="dou-paragraph" >HUGO SILVA, ROSA &amp; MALDONADO - PROPRIEDADE INDUSTRIAL</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0714713-9</p><p class="dou-paragraph" >AC IMMUNE SA / GENENTECH, INC.</p><p class="dou-paragraph" >MOMSEN, LEONARDOS &amp; CIA.</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0714803-8</p><p class="dou-paragraph" >NOVARTIS AG</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0716145-0</p><p class="dou-paragraph" >BHARAT BIOTECH INTERNATIONAL LIMITED</p><p class="dou-paragraph" >MILTON LUCIDIO LEAO BARCELLOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0716438-6</p><p class="dou-paragraph" >ABBVIE BAHAMAS LTD.</p><p class="dou-paragraph" >DANIEL ADVOGADOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0716455-6</p><p class="dou-paragraph" >THE GOVERNMENT OF THE UNITED STATES OF AMERICA, AS REPRESENTES BY THE SECRETARY, DEPARTMENTOF HEALTH ANDHUMAN SERVICES</p><p class="dou-paragraph" >NELLIE D SHORES</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0716749-0</p><p class="dou-paragraph" >PFIZER PRODUCTS INC.</p><p class="dou-paragraph" >CARLOS CEZAR CORDEIRO PIRES</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0718197-3</p><p class="dou-paragraph" >E.R. SQUIBB &amp; SONS, LLC</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0718986-9</p><p class="dou-paragraph" >ACTELION PHARMACEUTICALS LTD</p><p class="dou-paragraph" >VIEIRA DE MELLO ADVOGADOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0720021-8</p><p class="dou-paragraph" >REGENERON PHARMACEUTICALS, INC.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0720342-0</p><p class="dou-paragraph" >JANSSEN PHARMACEUTICA N.V.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0720551-1</p><p class="dou-paragraph" >ASTRAZENECA AB</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0721746-3</p><p class="dou-paragraph" >DEVELOPMENT CENTER FOR BIOTECNOLOGY</p><p class="dou-paragraph" >DAVID DO NASCIMENTO ADVOGADOS ASSOCIADOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0804885-1</p><p class="dou-paragraph" >PELE NOVA BIOTECNOLOGIA AS</p><p class="dou-paragraph" >JACQUES LABRUNIE</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0806861-5</p><p class="dou-paragraph" >ACCELERON PHARMA INC.</p><p class="dou-paragraph" >DANIEL ADVOGADOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0807506-9</p><p class="dou-paragraph" >ACCELERON PHARMA INC.</p><p class="dou-paragraph" >DANIEL ADVOGADOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0808291-0</p><p class="dou-paragraph" >GENENTECH INC.</p><p class="dou-paragraph" >GUSMÃO &amp; LABRUNIE LTDA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0808421-1</p><p class="dou-paragraph" >ONCOTHERAPY SCIENCE, INC.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0808814-4</p><p class="dou-paragraph" >GANYMED PHARMACEUTICALS AG / JOHANNES GUTENBERG-UNIVERSITÄT MAINZ</p><p class="dou-paragraph" >DI BLASI, PARENTE, VAZ E DIAS &amp; AL</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0809042-4</p><p class="dou-paragraph" >BIOGEN MA INC. / UCB BIOPHARMA SPRL</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0809600-7</p><p class="dou-paragraph" >RESEARCH FOUNDATION OF STATE UNIVERSITY OF NEW YORK</p><p class="dou-paragraph" >GUERRA PROPRIEDADE INDUSTRIAL</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0810305-4</p><p class="dou-paragraph" >TRANSGENE S.A.</p><p class="dou-paragraph" >PRISCILA PENHA DE BARROS THEREZA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0811016-6</p><p class="dou-paragraph" >BEIJING WANTAI BIOLOGIVAL PHARMACY ENTERPRISE CO., LTD. / XIAMEN UNIVERSITY</p><p class="dou-paragraph" >LLC INFO CONNECTION LTDA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0811639-3</p><p class="dou-paragraph" >SEPRACOR INC.</p><p class="dou-paragraph" >ORLANDO DE SOUZA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0811782-9</p><p class="dou-paragraph" >ALDERBIO HOLDINGS LLC / BRISTOL-MYERS SQUIBB COMPANY</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0812248-2</p><p class="dou-paragraph" >GLIKNIK INC</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0815280-2</p><p class="dou-paragraph" >RATIOPHARM GMBH</p><p class="dou-paragraph" >FLAVIA MANSUR MURAD SCHAAL</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0815591-7</p><p class="dou-paragraph" >ASTRAZENECA AB</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0821110-8</p><p class="dou-paragraph" >CHUGAI SEIYAKU KABUSHIKI KAISHA</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0821474-3</p><p class="dou-paragraph" >BAXALTA GMBH / BAXALTA INCORPORATED</p><p class="dou-paragraph" >KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0821962-1</p><p class="dou-paragraph" >UNIVERSITE DE LA MEDITERRANNEE, A-MARSEILLE II</p><p class="dou-paragraph" >ORLANDO DE SOUZA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0822099-9</p><p class="dou-paragraph" >MEDIMMUNE LIMITED</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0902050-0</p><p class="dou-paragraph" >UNIVERSIDADE DE SÃO PAULO - USP / INSTITUTO DE PESQUISAS TECNOLÓGICAS DO ESTADO DE SÃO PAULO S/A - IPT</p><p class="dou-paragraph" >ROSANGELA ZANFORLIN DE ALMEIDA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0905536-3</p><p class="dou-paragraph" >FUNDAÇÃO DE AMPARO À PESQUISA DO ESTADO DE MINAS GERAIS/FAPEMIG / UNIVERSIDADE FEDERAL DO TRIÂNGULO MINEIRO - UFTM</p><p class="dou-paragraph" >CATARINA BARRETO LINHARES</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0905955-5</p><p class="dou-paragraph" >LAY LINE GENOMICS S.P.A.</p><p class="dou-paragraph" >ANTONIO MAURICIO PEDRAS ARNAUD</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0906550-4</p><p class="dou-paragraph" >GENENTECH INC.</p><p class="dou-paragraph" >GUSMÃO &amp; LABRUNIE LTDA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0907898-3</p><p class="dou-paragraph" >MIMETICA PTY LTD</p><p class="dou-paragraph" >VIEIRA DE MELLO ADVOGADOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0908097-0</p><p class="dou-paragraph" >AFFIRIS AG</p><p class="dou-paragraph" >MOMSEN, LEONARDOS &amp; CIA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0908229-8</p><p class="dou-paragraph" >EYEGATE PHARMACEUTICALS, INC.</p><p class="dou-paragraph" >MOMSEN, LEONARDOS &amp; CIA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0909547-0</p><p class="dou-paragraph" >CADILA HEALTHCARE LTD.</p><p class="dou-paragraph" >MARTINEZ &amp; ASSOCIADOS S/S LTDA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0909782-1</p><p class="dou-paragraph" >VERNALIS (R &amp; D) LTD</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0909823-2</p><p class="dou-paragraph" >UNIVERSITÄTSSPITAL BASEL / UNIVERSITÄT BERN</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0911208-1</p><p class="dou-paragraph" >REATA PHARMACEUTICALS, INC.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0911634-6</p><p class="dou-paragraph" >NERVIANO MEDICAL SCIENCES S.R.L.</p><p class="dou-paragraph" >VEIRANO E ADVOGADOS ASSOCIADOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0915536-8</p><p class="dou-paragraph" >CATABASIS PHARMACEUTICALS, INC</p><p class="dou-paragraph" >ORLANDO DE SOUZA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0915720-4</p><p class="dou-paragraph" >JANSSEN PHARMACEUTICA N.V.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0916659-9</p><p class="dou-paragraph" >GALAPAGOS N.V.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0918519-4</p><p class="dou-paragraph" >CELGENE CORPORATION</p><p class="dou-paragraph" >LICKS ADVOGADOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0918868-1</p><p class="dou-paragraph" >NORTHWESTERN UNIVERSITY</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0919020-1</p><p class="dou-paragraph" >CRYOPRAXIS CRIOBIOLOGIA LTDA / UNIVERSITY OF SOUTH FLORIDA / UNIVERSIDADE FEDERAL DE SÃO PAULO-UNIFESP</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0919290-5</p><p class="dou-paragraph" >DART THERAPEUTICS, LLC</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0919841-5</p><p class="dou-paragraph" >AMGEN RESEARCH GMBH</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0920645-0</p><p class="dou-paragraph" >INTERQUIM, S.A.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0920749-0</p><p class="dou-paragraph" >APTEVO RESEARCH AND DEVELOPMENT LLC</p><p class="dou-paragraph" >DANIEL &amp; CIA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0921408-9</p><p class="dou-paragraph" >UCB PHARMA GMBH</p><p class="dou-paragraph" >GUSTAVO STARLING LEONARDOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0922772-5</p><p class="dou-paragraph" >GLAXO GROUP LIMITED</p><p class="dou-paragraph" >NELLIE ANNE DANIE-SHORES</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0922788-1</p><p class="dou-paragraph" >TAKEDA VACCINES, INC.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0922856-0</p><p class="dou-paragraph" >INTERQUIM, S.A.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0923341-5</p><p class="dou-paragraph" >COLEY PHARMACEUTICAL GROUP, INC.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 0923500-0</p><p class="dou-paragraph" >NOVARTIS AG</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 1003744-6</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE VIÇOSA / UNIVERSIDADE FEDERAL DE OURO PRETO / FUNDAÇÃO DE AMPARO A PESQUISA DO ESTADO DE MINAS GERAIS - FAPEMIG</p><p class="dou-paragraph" >PAULO AUGUSTO MALTA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 1006266-1</p><p class="dou-paragraph" >LEK PHARMACEUTICALS D. D.</p><p class="dou-paragraph" >LUCAS MARTINS GAIARSA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 1006825-2</p><p class="dou-paragraph" >BOARD OF REGENTS OF THE UNIVERSITY OF TEXAS SYSTEM</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 1006970-4</p><p class="dou-paragraph" >ORCHID RESEARCH LABORATORIES LIMITED</p><p class="dou-paragraph" >GUERRA PROPRIEDADE INDUSTRIAL</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 1007093-1</p><p class="dou-paragraph" >THE UNIVERSITY COURT OF THE UNIVERSITY OF GLASGOW / KONINKLIJKE PHILIPS N.V.</p><p class="dou-paragraph" >DAVID DO NASCIMENTO ADVOGADOS ASSOCIADOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 1007350-7</p><p class="dou-paragraph" >ISRAEL INSTITUTE FOR BIOLOGICAL RESEARCH</p><p class="dou-paragraph" >DENNEMEYER &amp; ASSOCIATES PROPRIEDADE INTELECTUAL LTDA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 1007620-4</p><p class="dou-paragraph" >THE UNIVERSITY COURT OF THE UNIVERSITY OF GLASGOW / KONINKLIJKE PHILIPS N.V.</p><p class="dou-paragraph" >DAVID DO NASCIMENTO ADVOGADOS ASSOCIADOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 1008061-9</p><p class="dou-paragraph" >AMUNIX OPERATING INC.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 1008532-7</p><p class="dou-paragraph" >JANSSEN BIOTECH, INC.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 1009920-4</p><p class="dou-paragraph" >UAS LABORATORIES, LLC.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 1010481-0</p><p class="dou-paragraph" >UNIVERSIDADE DE SÃO PAULO - USP / FAPESP - FUNDAÇÃO DE AMPARO À PESQUISA DO ESTADO DE SÃO PAULO</p><p class="dou-paragraph" >MARIA APARECIDA DE SOUZA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 1011657-5</p><p class="dou-paragraph" >NOVARTIS AG</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 1011888-8</p><p class="dou-paragraph" >RIGEL PHARMACEUTICALS, INC.</p><p class="dou-paragraph" >KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 1012205-2</p><p class="dou-paragraph" >JANSSEN PHARMACEUTICA NV</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 1012875-1</p><p class="dou-paragraph" >MILLENNIUM PHARMACEUTICALS, INC.</p><p class="dou-paragraph" >FLÁVIA SALIM LOPES ORLANDO DE SOUZA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 1012890-5</p><p class="dou-paragraph" >GLAXOSMITHKLINE BIOLOGICALS S.A.</p><p class="dou-paragraph" >MOMSEN, LEONARDOS &amp; CIA.</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 1012993-6</p><p class="dou-paragraph" >F. HOFFMANN - LA ROCHE AG</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 1015131-1</p><p class="dou-paragraph" >SANOFI</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 1103677-0</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DO RIO GRANDE DO SUL</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DO RIO GRANDE DO SUL</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 1103868-3</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE JUIZ DE FORA</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE JUIZ DE FORA - UFJF</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >PI 1106312-2</p><p class="dou-paragraph" >UNIVERSIDADE ESTADUAL DE SÃO PAULO - USP / UNIVERSIDADE FEDERAL DE SÃO JOÃO DEL-REI / FUNDAÇÃO DE AMPARO A PESQUISA DO ESTADO DE SÃO PAULO - FAPESP</p><p class="dou-paragraph" >MARIA APARECIDA DE SOUZA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 102012018491-5</p><p class="dou-paragraph" >UNIVERSIDADE ESTADUAL DE PONTA GROSSA</p><p class="dou-paragraph" >-</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 102012019095-8</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DO RIO DE JANEIRO - UFRJ / UNIVERSIDADE FEDERAL DE ALAGOAS</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DO RIO DE JANEIRO - UFRJ</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 102012032499-7</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE MINAS GERAIS / FUNDAÇÃO DE AMPARO À PESQUISA DO ESTADO DE MINAS GERAIS</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE MINAS GERAIS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 102012033321-0</p><p class="dou-paragraph" >FUNDAÇÃO EDSON QUEIROZ</p><p class="dou-paragraph" >ANA VLÁDIA CESAR BARREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 102012033561-1</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE MINAS GERAIS</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE MINAS GERAIS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 102013018882-4</p><p class="dou-paragraph" >GRIFOLS, S.A.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 102013020440-4</p><p class="dou-paragraph" >UNIVERSIDADE DE SÃO PAULO - USP</p><p class="dou-paragraph" >MARIA APARECIDA DE SOUZA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 102013030151-5</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE MINAS GERAIS</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE MINAS GERAIS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 102013032146-0</p><p class="dou-paragraph" >UNIVERSIDADE ESTADUAL DE LONDRINA</p><p class="dou-paragraph" >UNIVERSIDADE ESTADUAL DE LONDRINA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 102014000521-8</p><p class="dou-paragraph" >PROTEIMAX BIOTECNOLOGIA LTDA</p><p class="dou-paragraph" >REMER VILLAÇA &amp; NOGUEIRA ASSESSORIA E CONSULTORIA EM PROPRIEDADE INTELECTUAL S/S LTDA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 102014012437-3</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE UBERLÂNDIA / FUNDAÇÃO DE AMPARO À PESQUISA DO ESTADO DE MINAS GERAIS</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE UBERLÂNDIA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 102014019808-3</p><p class="dou-paragraph" >FUNDAÇÃO OSWALDO CRUZ</p><p class="dou-paragraph" >BHERING, ALMEIDA &amp; ASSOCIADOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 102014019929-2</p><p class="dou-paragraph" >FUNDAÇÃO OTORRINOLARINGOLOGIA / RICARDO FERREIRA BENTO / LUCIANA DOS REIS VASQUES / RAQUEL SALOMONE / ANA CARLA BATISSOCO / KARINA LEZIROVITZ MANDELBAUM / JEANNE OITICICA RAMALHO FERRAZ</p><p class="dou-paragraph" >ALEXANDRE FRAGOSO MACHADO</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 102014020348-6</p><p class="dou-paragraph" >EMPRESA BRASILEIRA DE PESQUISA AGROPECUÁRIA / FUNDAÇÃO UNIVERSIDADE DE BRASÍLIA</p><p class="dou-paragraph" >EMPRESA BRASILEIRA DE PESQUISA AGROPECUÁRIA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 102014021761-4</p><p class="dou-paragraph" >UNIVERSIDADE ESTADUAL PAULISTA JULIO DE MESQUITA FILHO</p><p class="dou-paragraph" >FABÍOLA DE MORAES SPIANDORELLO</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 102014024704-1</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL RURAL DE PERNAMBUCO / UNIVERSIDADE FEDERAL DE PERNAMBUCO / CENTRO DE TECNOLOGIAS ESTRATÉGICAS DO NORDESTE - CETENE / INSTITUTO FEDERAL DE PERNAMBUCO DE EDUCAÇÃO</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL RURAL DE PERNAMBUCO</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 102015003903-4</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE UBERLÂNDIA</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE UBERLÂNDIA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 102015012624-7</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE MINAS GERAIS</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE MINAS GERAIS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 102015021006-0</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE SANTA CATARINA</p><p class="dou-paragraph" >ROZANGELA CURI PEDROSA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 102015032496-0</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE MINAS GERAIS / FUNDAÇÃO DE AMPARO À PESQUISA DO ESTADO DE MINAS GERAIS - FAPEMIG</p><p class="dou-paragraph" >UNIVERSIDADE FEDERAL DE MINAS GERAIS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112012001592-3</p><p class="dou-paragraph" >ARDEA BIOSCIENCES, INC.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112012008173-0</p><p class="dou-paragraph" >MEDIMMUNE LIMITED</p><p class="dou-paragraph" >VEIRANO E ADVOGADOS ASSOCIADOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112012008818-1</p><p class="dou-paragraph" >INSTITUT NATIONAL DE LA SANTÉ ET DE LA RECHERCHE MEDICALE (INSERM) / CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE / LES LABORATOIRES SERVIER</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112012008858-0</p><p class="dou-paragraph" >SK BIOPHARMACEUTICALS CO., LTD</p><p class="dou-paragraph" >MOMSEN, LEONARDOS &amp; CIA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112012010759-3</p><p class="dou-paragraph" >AERPIO THERAPEUTICS INC.</p><p class="dou-paragraph" >MATOS &amp; ASSOCIADOS - ADVOGADOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112012010766-6</p><p class="dou-paragraph" >AERPIO THERAPEUTICS INC.</p><p class="dou-paragraph" >MATOS &amp; ASSOCIADOS-ADVOGADOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112012011427-1</p><p class="dou-paragraph" >CELGENE INTERNATIONAL II SÁRL</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112012011985-0</p><p class="dou-paragraph" >HAWAII BIOTECH, INC / UNIVERSITY OF HAWAII</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112012012539-7</p><p class="dou-paragraph" >ARISGEN AS</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112012012887-6</p><p class="dou-paragraph" >IMAGINAB, INC.</p><p class="dou-paragraph" >HUGO SILVA &amp; MALDONADO PROPRIEDADE INTELECTUAL</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112012013035-8</p><p class="dou-paragraph" >TISSUE THERAPIES LIMITED</p><p class="dou-paragraph" >ORLANDO DE SOUZA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112012016330-2</p><p class="dou-paragraph" >POXEL</p><p class="dou-paragraph" >LUIZ LEONARDOS &amp; CIA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112012016676-0</p><p class="dou-paragraph" >KABUSHIKI KAISHA YAKULT HONSA</p><p class="dou-paragraph" >NELLIE D SHORES</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112012017350-2</p><p class="dou-paragraph" >PROTEIN DESIGN LAB, LTD.</p><p class="dou-paragraph" >ORLANDO DE SOUZA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112012018899-2</p><p class="dou-paragraph" >THE CHILDREN'S HOSPITAL OF PHILADELPHIA</p><p class="dou-paragraph" >KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112012022910-9</p><p class="dou-paragraph" >OMEROS CORPORATION</p><p class="dou-paragraph" >DANIEL ADVOGADOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112012027543-7</p><p class="dou-paragraph" >EDISON PHARMACEUTICALS, INC.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112012028468-1</p><p class="dou-paragraph" >GENFIT</p><p class="dou-paragraph" >LUIZ LEONARDOS &amp; CIA - PROPRIEDADE</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112012030821-1</p><p class="dou-paragraph" >QEENSLAND UNIVERSITY OF TECHNOLOGY</p><p class="dou-paragraph" >ORLANDO DE SOUZA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112012031159-0</p><p class="dou-paragraph" >SANOFI</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112012033465-4</p><p class="dou-paragraph" >ACTIVE BIOTECH AB</p><p class="dou-paragraph" >KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112013000244-1</p><p class="dou-paragraph" >NOVARTIS AG</p><p class="dou-paragraph" >ORLANDO DE SOUZA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112013000750-8</p><p class="dou-paragraph" >F. HOFFMANN - LA ROCHE AG</p><p class="dou-paragraph" >VIEIRA DE MELLO ADVOGADOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112013000822-9</p><p class="dou-paragraph" >ANTHROGENESIS CORPORATION</p><p class="dou-paragraph" >ANA CRISTINA MÜLLER WEGMANN</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112013001245-5</p><p class="dou-paragraph" >LEO LABORATORIES LIMITED</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112013003031-3</p><p class="dou-paragraph" >F. HOFFMANN - LA ROCHE AG</p><p class="dou-paragraph" >CAROLINA NAKATA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112013003378-9</p><p class="dou-paragraph" >CUREVAC AG</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112013004917-0</p><p class="dou-paragraph" >COOK GENERAL BIOTECHNOLOGY LLC</p><p class="dou-paragraph" >NELLIE ANNE DANIEL SHORES</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112013007123-0</p><p class="dou-paragraph" >NOVARTIS AG</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112013007817-0</p><p class="dou-paragraph" >DSM IP ASSETS B.V</p><p class="dou-paragraph" >ORLANDO DE SOUZA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112013007818-9</p><p class="dou-paragraph" >DSM IP ASSETS B.V</p><p class="dou-paragraph" >ORLANDO DE SOUZA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112013008615-7</p><p class="dou-paragraph" >TETRALOGIC SHAPE UK LTD</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112013008727-7</p><p class="dou-paragraph" >TELESTA THERAPEUTICS IP INC.</p><p class="dou-paragraph" >SOERENSEN GARCIA ADVOGADOS ASSOCIADOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112013009365-0</p><p class="dou-paragraph" >RAQUALIA PHARMA INC</p><p class="dou-paragraph" >BHERING ADVOGADOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112013010834-7</p><p class="dou-paragraph" >CATALYST BIOSCIENCES, INC.</p><p class="dou-paragraph" >MMV AGENTES DA PROPRIEDADE INDUSTRIAL</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112013011600-5</p><p class="dou-paragraph" >GENENTECH, INC.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR112013015000-9</p><p class="dou-paragraph" >NOVARTIS AG</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >168/20</p><p class="dou-paragraph" >BR 112013015816-6</p><p class="dou-paragraph" >MOLOGEN AG</p><p class="dou-paragraph" >DAVID DO NASCIMENTO ADVOGADOS ASSOCIADOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112013015819-0</p><p class="dou-paragraph" >MOLOGEN AG</p><p class="dou-paragraph" >DAVID DO NASCIMENTO ADVOGADOS ASSOCIADOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112013016179-5</p><p class="dou-paragraph" >ALECTOS THERAPEUTICS, INC. / MERCK SHARP &amp; DOHME CORP.</p><p class="dou-paragraph" >LEONOR MAGALHÃES PERES GALVÃO DE BOTTON</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112013017444-7</p><p class="dou-paragraph" >ZINFANDEL PHARMACEUTICALS, INC.</p><p class="dou-paragraph" >KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112013017685-7</p><p class="dou-paragraph" >TSUNEO KIDO</p><p class="dou-paragraph" >DAVID DO NASCIMENTO ADVOGADOS ASSOCIADOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112013018170-2</p><p class="dou-paragraph" >SANOFI</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112013019124-4</p><p class="dou-paragraph" >BEIJING KONRUNS PHARMACEUTICAL CO., LTD.</p><p class="dou-paragraph" >LEÃO PROPRIEDADE INTELECTUAL</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112013020734-5</p><p class="dou-paragraph" >THE TRUSTEES OF THE UNIVERSITY OF PENNSYLVANIA</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112013021021-4</p><p class="dou-paragraph" >BAYER INTELLECTUAL PROPERTY GMBH</p><p class="dou-paragraph" >ORLANDO DE SOUZA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112013023174-2</p><p class="dou-paragraph" >REATA PHARMACEUTICALS, INC.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112013023185-8</p><p class="dou-paragraph" >UNIVERSITE PIERRE ET MARIE CURIE (PARIS 6) / CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE / INSERM (INSTITUT NATIONAL DE LA SANTÉ ET LA RECHERCHE MÉDICALE) / US DEPARTMENT OF HEALTH &amp; HUMAN SERVICES NATIONAL INSTITUTES OF HEALTH / ASSOCIATION INSTITUT DE MYOLOGIE</p><p class="dou-paragraph" >LUIZ LEONARDOS &amp; ADVOGADOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112013023599-3</p><p class="dou-paragraph" >INSTITUT PASTEUR / CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE</p><p class="dou-paragraph" >KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112013025198-0</p><p class="dou-paragraph" >ALETHIA BIOTHERAPEUTICS INC. / NATIONAL RESEARCH COUNCIL OF CANADA</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112013027187-6</p><p class="dou-paragraph" >REGULUS THERAPEUTICS INC</p><p class="dou-paragraph" >DAVID DO NASCIMENTO ADVOGADOS ASSOCIADOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112013027541-3</p><p class="dou-paragraph" >SELECTA BIOSCIENCES, INC. (US)</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >171/20</p><p class="dou-paragraph" >BR 112013031021-9</p><p class="dou-paragraph" >ARROWHEAD RESEARCH CORPORATION</p><p class="dou-paragraph" >NELLIE D SHORES</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112013032659-0</p><p class="dou-paragraph" >HISTOCELL S.L.</p><p class="dou-paragraph" >DAVID DO NASCIMENTO ADVOGADOS ASSOCIADOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112014000627-0</p><p class="dou-paragraph" >TRANSGENE S.A.</p><p class="dou-paragraph" >CAROLINA NAKATA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112014002084-1</p><p class="dou-paragraph" >KEMPHARM, INC.</p><p class="dou-paragraph" >CLARKE, MODET &amp; CO</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112014004569-0</p><p class="dou-paragraph" >F. HOFFMANN - LA ROCHE AG</p><p class="dou-paragraph" >CAROLINA NAKATA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112014008622-2</p><p class="dou-paragraph" >ARATANA THERAPEUTICS NV</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112014016854-7</p><p class="dou-paragraph" >F HOFFMAN - LA ROCHE AG</p><p class="dou-paragraph" >PRISCILA DE BARROS THEREZA YAMASHITA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112014019478-5</p><p class="dou-paragraph" >DAIICHI SANKYO COMPANY, LIMITED</p><p class="dou-paragraph" >KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112014019627-3</p><p class="dou-paragraph" >CUREVAC, GMBH.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >098/20</p><p class="dou-paragraph" >BR 112014019825-0</p><p class="dou-paragraph" >UNIVERSITY OF MARILAND</p><p class="dou-paragraph" >ASPEBY &amp; SZABAS PROPRIEDADE INDUSTRIAL</p><p class="dou-paragraph" >103/20</p><p class="dou-paragraph" >BR 112014019901-9</p><p class="dou-paragraph" >BIOGEN, INC.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >145/20</p><p class="dou-paragraph" >BR 112014020666-0</p><p class="dou-paragraph" >DAIICHI SANKYO EUROPE GMBH</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112014020697-0</p><p class="dou-paragraph" >ALTEOGEN, INC.</p><p class="dou-paragraph" >CLOVIS SILVEIRA</p><p class="dou-paragraph" >146/20</p><p class="dou-paragraph" >BR 112014021126-4</p><p class="dou-paragraph" >SANOFI, SA</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >147/20</p><p class="dou-paragraph" >BR 112014028600-0</p><p class="dou-paragraph" >GENENTECH</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >148/20</p><p class="dou-paragraph" >BR 112014029057-1</p><p class="dou-paragraph" >DR. AUGUST WOLFF GMBH &amp; CO. KG ARZNEIMITTEL</p><p class="dou-paragraph" >MAGNUS ASPEBY / CLAUDIO SZABAS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112014029219-1</p><p class="dou-paragraph" >ARGEN-X B.V.</p><p class="dou-paragraph" >ORLANDO DE SOUZA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112014029280-9</p><p class="dou-paragraph" >CONVERGENCE PHARMACEUTICALS LIMITED</p><p class="dou-paragraph" >DENIS ALLAN DANIEL</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112014029439-9</p><p class="dou-paragraph" >THE GOVERNING COUNCIL OF THE UNIVERSITY OF TORONTO</p><p class="dou-paragraph" >KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112014029478-0</p><p class="dou-paragraph" >TAISHO PHARMACEUTICAL CO., LTD.</p><p class="dou-paragraph" >KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112014029674-0</p><p class="dou-paragraph" >F. HOFFMANN - LA ROCHE AG</p><p class="dou-paragraph" >ANA PAULA DOS SANTOS CELIDÔNIO</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112014029691-0</p><p class="dou-paragraph" >PRIMA INNOVATIONS LLC / MANDAR V. SHAH</p><p class="dou-paragraph" >KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112014029807-6</p><p class="dou-paragraph" >ETHRIS GMBH</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112014029841-6</p><p class="dou-paragraph" >PHARMAGRA LABS, INC.</p><p class="dou-paragraph" >KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112014029851-3</p><p class="dou-paragraph" >DAIICHI SANKYO COMPANY, LIMITED</p><p class="dou-paragraph" >KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112014029861-0</p><p class="dou-paragraph" >INNAVIRVAX</p><p class="dou-paragraph" >LUIZ LEONARDOS &amp; ADVOGADOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112014029874-2</p><p class="dou-paragraph" >GALDERMA RESEARCH &amp; DEVELOPMENT</p><p class="dou-paragraph" >CAROLINA NAKATA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112014029887-4</p><p class="dou-paragraph" >GENENTECH, INC</p><p class="dou-paragraph" >PRISCILA DE BARROS THEREZA YAMASHITA</p><p class="dou-paragraph" >562/19</p><p class="dou-paragraph" >BR 112015005369-6</p><p class="dou-paragraph" >F. HOFFMAN - LA ROCHE A.G.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >158/20</p><p class="dou-paragraph" >BR 112015005380-7</p><p class="dou-paragraph" >REGENERON PHARMACEUTICALS</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >159/20</p><p class="dou-paragraph" >BR 112015008251-3</p><p class="dou-paragraph" >MEDIMMUNE LIMITED</p><p class="dou-paragraph" >DANIEL &amp; CIA</p><p class="dou-paragraph" >176/20</p><p class="dou-paragraph" >BR 112015008253-0</p><p class="dou-paragraph" >MEDIMMUNE LIMITED</p><p class="dou-paragraph" >DANIEL &amp; CIA</p><p class="dou-paragraph" >177/20</p><p class="dou-paragraph" >BR 112016007870-5</p><p class="dou-paragraph" >ALIOS BIOPHARMA, INC.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112016020315-1</p><p class="dou-paragraph" >CANTARGIA AB</p><p class="dou-paragraph" >DI BLASI, PARENTE &amp; ASSOCIADOS</p><p class="dou-paragraph" >173/20</p><p class="dou-paragraph" >BR 112016020366-6</p><p class="dou-paragraph" >CHEMOMAB LTD.</p><p class="dou-paragraph" >BHERING ADVOGADOS</p><p class="dou-paragraph" >173/20</p><p class="dou-paragraph" >BR 112016020454-9</p><p class="dou-paragraph" >ALEXION PHARMACEUTICALS, INC.</p><p class="dou-paragraph" >DANIEL ADVOGADOS</p><p class="dou-paragraph" >172/20</p><p class="dou-paragraph" >BR 112016020492-1</p><p class="dou-paragraph" >BRISTOL-MYERS SQUIBB COMPANY</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >173/20</p><p class="dou-paragraph" >BR 112016020688-6</p><p class="dou-paragraph" >THE TRUSTEES OF THE UNIVERSITY OF PENNSYLVANIA</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >172/20</p><p class="dou-paragraph" >BR 112016020704-1</p><p class="dou-paragraph" >OBSCHESTVO S OGRANICHENNOI OTVETSTVENNOSTIYU ''PHARMENTERPRISES''</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >173/20</p><p class="dou-paragraph" >BR 112016020752-1</p><p class="dou-paragraph" >REGENERON PHARMACEUTICALS, INC.</p><p class="dou-paragraph" >KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL</p><p class="dou-paragraph" >173/20</p><p class="dou-paragraph" >BR 112016020919-2</p><p class="dou-paragraph" >YEDA RESEARCH AND DEVELOPMENT CO. LTD.</p><p class="dou-paragraph" >LICKS ADVOGADOS</p><p class="dou-paragraph" >173/20</p><p class="dou-paragraph" >BR 112016021000-0</p><p class="dou-paragraph" >MOERAE MATRIX, INC.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >172/20</p><p class="dou-paragraph" >BR 112016021066-2</p><p class="dou-paragraph" >INNATE PHARMA</p><p class="dou-paragraph" >LUIZ LEONARDOS &amp; CIA</p><p class="dou-paragraph" >173/20</p><p class="dou-paragraph" >BR 112016021629-6</p><p class="dou-paragraph" >INFLARX GMBH</p><p class="dou-paragraph" >EDUARDO OTERO</p><p class="dou-paragraph" >173/20</p><p class="dou-paragraph" >BR 112016021644-0</p><p class="dou-paragraph" >THE GOVERNMENT OF THE UNITED STATES OF AMERICA AS REPRESENTED BY THE SECRETARY OF THE ARMY</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >173/20</p><p class="dou-paragraph" >BR 112016021835-3</p><p class="dou-paragraph" >LANTHIOPEP B.V.</p><p class="dou-paragraph" >DAVID DO NASCIMENTO ADVOGADOS ASSOCIADOS</p><p class="dou-paragraph" >172/20</p><p class="dou-paragraph" >BR 112016022055-2</p><p class="dou-paragraph" >CELL MÉDICA SWITZERLAND AG</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >173/20</p><p class="dou-paragraph" >BR 112016022369-1</p><p class="dou-paragraph" >CELLECTIS</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >173/20</p><p class="dou-paragraph" >BR 112016022381-0</p><p class="dou-paragraph" >BIRD ROCK BIO, INC.</p><p class="dou-paragraph" >CLARKE MODET DO BRASIL LTDA. (Flavia Salim Lopes)</p><p class="dou-paragraph" >172/20</p><p class="dou-paragraph" >BR 112016022385-3</p><p class="dou-paragraph" >XENCOR, INC.</p><p class="dou-paragraph" >CLARKE MODET DO BRASIL LTDA. (FLAVIA SALIM LOPES)</p><p class="dou-paragraph" >173/20</p><p class="dou-paragraph" >BR 112016022463-9</p><p class="dou-paragraph" >GLAXOSMITHKLINE BIOLOGICALS S.A.</p><p class="dou-paragraph" >KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL</p><p class="dou-paragraph" >173/20</p><p class="dou-paragraph" >BR 112016022553-8</p><p class="dou-paragraph" >APOSENSE LTD.</p><p class="dou-paragraph" >PINHEIRO NETO ADVOGADOS</p><p class="dou-paragraph" >173/20</p><p class="dou-paragraph" >BR 112016022584-8</p><p class="dou-paragraph" >ENZYMATICA AB</p><p class="dou-paragraph" >LEONOR MAGALHÃES PERES GALVÃO DE BOTTON</p><p class="dou-paragraph" >173/20</p><p class="dou-paragraph" >BR 112016022602-0</p><p class="dou-paragraph" >ADVANTECH BIOSCIENCE FARMACÊUTICA LTDA.</p><p class="dou-paragraph" >LEONOR MAGALHÃES PERES GALVÃO DE BOTTON</p><p class="dou-paragraph" >172/20</p><p class="dou-paragraph" >BR 112016022727-1</p><p class="dou-paragraph" >GANYMED PHARMACEUTICALS AG / BIONTECH CELL &amp; GENE THERAPIES GMBH / TRON -TRANSLATIONALE ONKOLOGIE AN DER UNIVERSITÄTSMEDIZIN DER JOHANNES GUTENBERG-UNIVERSITÄT MAINZ GEMEINNÜTZIGE GMBH</p><p class="dou-paragraph" >DI BLASI, PARENTE &amp; ASSOCIADOS</p><p class="dou-paragraph" >173/20</p><p class="dou-paragraph" >BR 112016022787-5</p><p class="dou-paragraph" >GLAXOSMITHKLINE BIOLOGICALS S.A.</p><p class="dou-paragraph" >KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL</p><p class="dou-paragraph" >173/20</p><p class="dou-paragraph" >BR 112016022814-6</p><p class="dou-paragraph" >RUBIUS THERAPEUTICS, INC.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >173/20</p><p class="dou-paragraph" >BR 112016022819-7</p><p class="dou-paragraph" >F. HOFFMANN-LA ROCHE AG</p><p class="dou-paragraph" >GUSMÃO &amp; LABRUNIE PROPRIEDADE INTELECTUAL (ANA PAULA SANTOS CELIDÔNIO)</p><p class="dou-paragraph" >173/20</p><p class="dou-paragraph" >BR 112016022841-3</p><p class="dou-paragraph" >IGM BIOSCIENCES, INC.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >173/20</p><p class="dou-paragraph" >BR 112016022910-0</p><p class="dou-paragraph" >MEDIMMUNE, LLC</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >173/20</p><p class="dou-paragraph" >BR 112016022912-6</p><p class="dou-paragraph" >CHUGAI SEIYAKU KABUSHIKI KAISHA</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >173/20</p><p class="dou-paragraph" >BR 112017011936-6</p><p class="dou-paragraph" >MEMORIAL SLOAN-KETTERING CANCER CENTER / EUREKA THERAPEUTICS, INC.</p><p class="dou-paragraph" >MARIA PIA CARVALHO GUERRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112017016819-7</p><p class="dou-paragraph" >HARBIN PHARMACEUTICAL GROUP CO., LTD. / GENERAL PHARMACEUTICAL FACTORY</p><p class="dou-paragraph" >MONTAURY PIMENTA, MACHADO &amp; VIEIRA DE MELLO ADVOGADOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112017020149-6</p><p class="dou-paragraph" >REGENERON PHARMACEUTICALS, INC.</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 112018009717-9</p><p class="dou-paragraph" >BAXALTA, INC.</p><p class="dou-paragraph" >KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL</p><p class="dou-paragraph" >075/20</p><p class="dou-paragraph" >BR 112018013653-0</p><p class="dou-paragraph" >INNOVENT BIOLOGICALS CO., LTD. (SUZHOU)</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >076/20</p><p class="dou-paragraph" >BR 122013001996-0</p><p class="dou-paragraph" >ABLYNX N.V.</p><p class="dou-paragraph" >VEIRANO E ADVOGADOS ASSOCIADOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 122016027128-5</p><p class="dou-paragraph" >INFECTIOUS DISEASE RESEARCH INSTITUTE</p><p class="dou-paragraph" >DANIEL ADVOGADOS</p><p class="dou-paragraph" >169/20</p><p class="dou-paragraph" >BR 122017009691-5</p><p class="dou-paragraph" >BIOVERATIV THERAPEUTICS INC</p><p class="dou-paragraph" >DANNEMANN, SIEMSEN, BIGLER &amp; IPANEMA MOREIRA</p><p class="dou-paragraph" >169/20</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 1.293, DE 29 DE ABRIL DE 2020
 
+O Gerente-Geral de Medicamentos e Produtos Biológicos, no uso das atribuições que lhe confere o art. 130, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, e tendo em vista o disposto no art. 229-C da Lei n° 9.279, de 14 de maio de 1996, e na Resolução da Diretoria Colegiada - RDC n° 168, de 8 de agosto de 2017, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º** Conceder prévia anuência aos pedidos de patente de produtos e processos farmacêuticos, conforme anexo.
+
+Art. 2ºEsta resolução entra em vigor na data de sua publicação.
+
+GUSTAVO MENDES LIMA SANTOS
+
+## ANEXO
+
+ENQUADRAMENTO: Art. 4º, §1º da Resolução - RDC nº 168, de 2017
+
+PROCESSO
+
+DEPOSITANTE
+
+PROCURADOR
+
+PARECER
+
+PI 0117124-0
+
+LEADIANT BIOSCIENCES AS
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0309631-9
+
+THE GOVERNMENT OF THE UNITED STATES OF AMERICA, AS RETRESENTED BY THE SECRETARY, DEPARTMENT OF HEALTH AND HUMAN SERVICES
+
+DANIEL ADVOGADOS
+
+169/20
+
+PI 0314413-5
+
+AGENSYS, INC.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0408063-7
+
+BOARD OF REGENTS, THE UNIVERSITY OF TEXAS SYSTEM / INTROGEN THERAPEUTICS, INC.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0412803-6
+
+ALPHA CANCER TECHNOLOGIES INC.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0506726-0
+
+XOMA TECHNOLOGY LTD. / NOVARTIS VACCINES & DIAGNOSTICS, INC.
+
+CLARKE, MODET & CO
+
+169/20
+
+PI 0508609-4
+
+VERTEX PHARMACEUTICALS INCORPORATED
+
+DI BLASI, PARENTE, S. G. & ASSOCIADOS
+
+169/20
+
+PI 0508703-1
+
+ANORMED INC.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0508814-3
+
+PTC THERAPEUTICS, INC.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0509150-0
+
+JERINI AG
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0513141-3
+
+THE POPULATION COUNCIL, INC. / LABORATOIRE HRA PHARMA
+
+MOMSEN, LEONARDOS & CIA
+
+169/20
+
+PI 0516243-2
+
+ENDORECHERCHE, INC.
+
+ORLANDO DE SOUZA
+
+169/20
+
+PI 0606318-7
+
+RIGEL PHARMACEUTICALS, INC.
+
+MOMSEN, LEONARDOS & CIA
+
+169/20
+
+PI 0606399-3
+
+F-STAR BIOTECHNOLOGISCHE FORSCHUNGS-UND ENTWICKLUNGSGES.M.BH
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0606594-5
+
+ASTEX THERAPEUTICS LIMITED
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0607002-7
+
+ARCHEMIX LLC
+
+DANIEL ADVOGADOS
+
+169/20
+
+PI 0607315-8
+
+ROCHE GLYCART AG
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0607529-0
+
+SK HOLDINGS CO., LTD
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0608466-4
+
+F. HOFFMANN - LA ROCHE AG
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0608927-5
+
+GENMAB A/S.
+
+MOMSEN, LEONARDOS & CIA (CISÃO EM: LUIZ LEONARDOS & CIA OU KASZNAR LEONARDOS)
+
+671/19
+
+PI 0609191-1
+
+LIGAND PHARMACEUTICALS INCORPORATED
+
+MMV AGENTES DA PROPRIEDADE INDUSTRIAL LTDA
+
+169/20
+
+PI 0609496-1
+
+TOYAMA CHEMICAL CO. LTD.
+
+LUIZ LEONARDOS & ADVOGADOS
+
+169/20
+
+PI 0609515-1
+
+IDORSIA PHARMACEUTICALS LTD
+
+MONTAURY P. MACHADO & VIERA DE MELLO ADVOGADOS
+
+169/20
+
+PI 0609625-5
+
+ASTELLAS PHARMA INC.
+
+NELLIE D SHORES
+
+169/20
+
+PI 0609636-0
+
+ABBOTT LABORATORIES
+
+NELLIE D SHORES
+
+169/20
+
+PI 0609870-3
+
+ASTEX THERAPEUTICS LIMITED
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0610279-4
+
+OTSUKA PHARMACEUTICAL CO, LTD
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0610322-7
+
+METHYLGENE INC.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0610359-6
+
+THE REGENTS OF THE UNIVERSITY OF CALIFORNIA
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+175/20
+
+PI 0610876-8
+
+RIGEL PHARMACEUTICALS, INC.
+
+KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL
+
+169/20
+
+PI 0613499-8
+
+NOVARTIS AG
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0611468-7
+
+GENENTECH INC.
+
+GUSMÃO & LABRUNIE LTDA
+
+169/20
+
+PI 0613362-2
+
+INSTITUT PASTEUR / CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE
+
+GUSMÃO & LABRUNIE LTDA
+
+169/20
+
+PI 0617267-9
+
+HUMAN GENOME SCIENCES, INC.
+
+DANIEL ADVOGADOS
+
+169/20
+
+PI 0614122-6
+
+JANSSEN PHARMACEUTICA N. V.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0614197-8
+
+DROSSAPHARM AG
+
+MOMSEN, LEONARDOS & CIA.
+
+169/20
+
+PI 0615095-0
+
+NOVARTIS AG
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0615334-8
+
+INVENTIVA
+
+MATOS & ASSOCIADOS - ADVOGADOS
+
+169/20
+
+PI 0615787-4
+
+NERRE THERAPEUTICS LIMITED
+
+NELLIE D SHORES
+
+169/20
+
+PI 0616799-3
+
+EISAI R&D MANAGEMENT CO., LTC.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0617995-9
+
+GLENMARK PHARMACEUTICALSS.A
+
+PAULO SÉRGIO SCATAMBURLO
+
+169/20
+
+PI 0618076-0
+
+JANSSEN PHARMACEUTICA N. V.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0618354-9
+
+MSD K.K.
+
+MARIA PIA CARVALHO GUERRA
+
+169/20
+
+PI 0619011-1
+
+JANSSEN SCIENCES IRELAND UC
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0619308-0
+
+SUVEN LIFE SCIENCES LIMITED
+
+MARTINEZ & MOURA BARRETO S/S LTDA
+
+169/20
+
+PI 0619851-1
+
+BRISTOL-MYERS SQUIBB COMPANY
+
+DANIEL ADVOGADOS
+
+169/20
+
+PI 0620553-4
+
+MEDAREX, L.L.C.
+
+PINHEIRO, NUNES, ARNAUD E SCATAMBURLO ADVOGADOS
+
+169/20
+
+PI 0621181-0
+
+YISCHENG BIOPHARMA (SINGAPORE) PTE LTD
+
+MIRANDA, LYNCH & KNEBLEWSKI LTDA
+
+169/20
+
+PI 0703747-3
+
+UNIVERSIDADE DE SÃO PAULO - USP
+
+MARIA APARECIDA DE SOUZA
+
+169/20
+
+PI 0706988-0
+
+AICURIS GMBH & CO. KG
+
+GUERRA PROPRIEDADE INDUSTRIAL
+
+169/20
+
+PI 0706892-1
+
+MASSACHUSETTS INSTITUTE OF TECHNOLOGY
+
+PINHEIRO NETO - ADVOGADOS
+
+169/20
+
+PI 0707276-7
+
+BIOGEN MA INC.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0709880-4
+
+F. HOFFMANN - LA ROCHE AG
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0710225-9
+
+THE TRUSTEES OF THE UNIVERSITY OF PENNSYLVANIA
+
+GUERRA PROPRIEDADE INDUSTRIAL
+
+169/20
+
+PI 0710706-4
+
+LABORATOIRE FRANÇAIS DU FRACTIONNEMENT ET DES BIOTECHNOLOGIES
+
+GUERRA PROPRIEDADE INDUSTRIAL
+
+169/20
+
+PI 0711646-2
+
+GILEAD SCIENCES, INC
+
+KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL
+
+169/20
+
+PI 0711741-8
+
+MSD ITALIA S.R.L.
+
+MARIA PIA CARVALHO GUERRA
+
+169/20
+
+PI 0711885-6
+
+NOVARTIS AG
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0712222-5
+
+AVEO PHARMACEUTICALS, INC. / XOMA TECHNOLOGY LTD.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0712224-1
+
+REGENERON PHARMACEUTICALS, INC.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0712608-5
+
+WYETH
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0713179-8
+
+UNIVERSITY OF TENESSEE RESEARCH FOUNDATION
+
+PINHEIRO NETO - ADVOGADOS
+
+169/20
+
+PI 0714495-4
+
+CALIFORNIA INSTITUTE OF TECHNOLOGY
+
+HUGO SILVA, ROSA & MALDONADO - PROPRIEDADE INDUSTRIAL
+
+169/20
+
+PI 0714713-9
+
+AC IMMUNE SA / GENENTECH, INC.
+
+MOMSEN, LEONARDOS & CIA.
+
+169/20
+
+PI 0714803-8
+
+NOVARTIS AG
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0716145-0
+
+BHARAT BIOTECH INTERNATIONAL LIMITED
+
+MILTON LUCIDIO LEAO BARCELLOS
+
+169/20
+
+PI 0716438-6
+
+ABBVIE BAHAMAS LTD.
+
+DANIEL ADVOGADOS
+
+169/20
+
+PI 0716455-6
+
+THE GOVERNMENT OF THE UNITED STATES OF AMERICA, AS REPRESENTES BY THE SECRETARY, DEPARTMENTOF HEALTH ANDHUMAN SERVICES
+
+NELLIE D SHORES
+
+169/20
+
+PI 0716749-0
+
+PFIZER PRODUCTS INC.
+
+CARLOS CEZAR CORDEIRO PIRES
+
+169/20
+
+PI 0718197-3
+
+E.R. SQUIBB & SONS, LLC
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0718986-9
+
+ACTELION PHARMACEUTICALS LTD
+
+VIEIRA DE MELLO ADVOGADOS
+
+169/20
+
+PI 0720021-8
+
+REGENERON PHARMACEUTICALS, INC.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0720342-0
+
+JANSSEN PHARMACEUTICA N.V.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0720551-1
+
+ASTRAZENECA AB
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0721746-3
+
+DEVELOPMENT CENTER FOR BIOTECNOLOGY
+
+DAVID DO NASCIMENTO ADVOGADOS ASSOCIADOS
+
+169/20
+
+PI 0804885-1
+
+PELE NOVA BIOTECNOLOGIA AS
+
+JACQUES LABRUNIE
+
+169/20
+
+PI 0806861-5
+
+ACCELERON PHARMA INC.
+
+DANIEL ADVOGADOS
+
+169/20
+
+PI 0807506-9
+
+ACCELERON PHARMA INC.
+
+DANIEL ADVOGADOS
+
+169/20
+
+PI 0808291-0
+
+GENENTECH INC.
+
+GUSMÃO & LABRUNIE LTDA
+
+169/20
+
+PI 0808421-1
+
+ONCOTHERAPY SCIENCE, INC.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0808814-4
+
+GANYMED PHARMACEUTICALS AG / JOHANNES GUTENBERG-UNIVERSITÄT MAINZ
+
+DI BLASI, PARENTE, VAZ E DIAS & AL
+
+169/20
+
+PI 0809042-4
+
+BIOGEN MA INC. / UCB BIOPHARMA SPRL
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0809600-7
+
+RESEARCH FOUNDATION OF STATE UNIVERSITY OF NEW YORK
+
+GUERRA PROPRIEDADE INDUSTRIAL
+
+169/20
+
+PI 0810305-4
+
+TRANSGENE S.A.
+
+PRISCILA PENHA DE BARROS THEREZA
+
+169/20
+
+PI 0811016-6
+
+BEIJING WANTAI BIOLOGIVAL PHARMACY ENTERPRISE CO., LTD. / XIAMEN UNIVERSITY
+
+LLC INFO CONNECTION LTDA
+
+169/20
+
+PI 0811639-3
+
+SEPRACOR INC.
+
+ORLANDO DE SOUZA
+
+169/20
+
+PI 0811782-9
+
+ALDERBIO HOLDINGS LLC / BRISTOL-MYERS SQUIBB COMPANY
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0812248-2
+
+GLIKNIK INC
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0815280-2
+
+RATIOPHARM GMBH
+
+FLAVIA MANSUR MURAD SCHAAL
+
+169/20
+
+PI 0815591-7
+
+ASTRAZENECA AB
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0821110-8
+
+CHUGAI SEIYAKU KABUSHIKI KAISHA
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0821474-3
+
+BAXALTA GMBH / BAXALTA INCORPORATED
+
+KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL
+
+169/20
+
+PI 0821962-1
+
+UNIVERSITE DE LA MEDITERRANNEE, A-MARSEILLE II
+
+ORLANDO DE SOUZA
+
+169/20
+
+PI 0822099-9
+
+MEDIMMUNE LIMITED
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0902050-0
+
+UNIVERSIDADE DE SÃO PAULO - USP / INSTITUTO DE PESQUISAS TECNOLÓGICAS DO ESTADO DE SÃO PAULO S/A - IPT
+
+ROSANGELA ZANFORLIN DE ALMEIDA
+
+169/20
+
+PI 0905536-3
+
+FUNDAÇÃO DE AMPARO À PESQUISA DO ESTADO DE MINAS GERAIS/FAPEMIG / UNIVERSIDADE FEDERAL DO TRIÂNGULO MINEIRO - UFTM
+
+CATARINA BARRETO LINHARES
+
+169/20
+
+PI 0905955-5
+
+LAY LINE GENOMICS S.P.A.
+
+ANTONIO MAURICIO PEDRAS ARNAUD
+
+169/20
+
+PI 0906550-4
+
+GENENTECH INC.
+
+GUSMÃO & LABRUNIE LTDA
+
+169/20
+
+PI 0907898-3
+
+MIMETICA PTY LTD
+
+VIEIRA DE MELLO ADVOGADOS
+
+169/20
+
+PI 0908097-0
+
+AFFIRIS AG
+
+MOMSEN, LEONARDOS & CIA
+
+169/20
+
+PI 0908229-8
+
+EYEGATE PHARMACEUTICALS, INC.
+
+MOMSEN, LEONARDOS & CIA
+
+169/20
+
+PI 0909547-0
+
+CADILA HEALTHCARE LTD.
+
+MARTINEZ & ASSOCIADOS S/S LTDA
+
+169/20
+
+PI 0909782-1
+
+VERNALIS (R & D) LTD
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0909823-2
+
+UNIVERSITÄTSSPITAL BASEL / UNIVERSITÄT BERN
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0911208-1
+
+REATA PHARMACEUTICALS, INC.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0911634-6
+
+NERVIANO MEDICAL SCIENCES S.R.L.
+
+VEIRANO E ADVOGADOS ASSOCIADOS
+
+169/20
+
+PI 0915536-8
+
+CATABASIS PHARMACEUTICALS, INC
+
+ORLANDO DE SOUZA
+
+169/20
+
+PI 0915720-4
+
+JANSSEN PHARMACEUTICA N.V.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0916659-9
+
+GALAPAGOS N.V.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0918519-4
+
+CELGENE CORPORATION
+
+LICKS ADVOGADOS
+
+169/20
+
+PI 0918868-1
+
+NORTHWESTERN UNIVERSITY
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0919020-1
+
+CRYOPRAXIS CRIOBIOLOGIA LTDA / UNIVERSITY OF SOUTH FLORIDA / UNIVERSIDADE FEDERAL DE SÃO PAULO-UNIFESP
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0919290-5
+
+DART THERAPEUTICS, LLC
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0919841-5
+
+AMGEN RESEARCH GMBH
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0920645-0
+
+INTERQUIM, S.A.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0920749-0
+
+APTEVO RESEARCH AND DEVELOPMENT LLC
+
+DANIEL & CIA
+
+169/20
+
+PI 0921408-9
+
+UCB PHARMA GMBH
+
+GUSTAVO STARLING LEONARDOS
+
+169/20
+
+PI 0922772-5
+
+GLAXO GROUP LIMITED
+
+NELLIE ANNE DANIE-SHORES
+
+169/20
+
+PI 0922788-1
+
+TAKEDA VACCINES, INC.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0922856-0
+
+INTERQUIM, S.A.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0923341-5
+
+COLEY PHARMACEUTICAL GROUP, INC.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 0923500-0
+
+NOVARTIS AG
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 1003744-6
+
+UNIVERSIDADE FEDERAL DE VIÇOSA / UNIVERSIDADE FEDERAL DE OURO PRETO / FUNDAÇÃO DE AMPARO A PESQUISA DO ESTADO DE MINAS GERAIS - FAPEMIG
+
+PAULO AUGUSTO MALTA MOREIRA
+
+169/20
+
+PI 1006266-1
+
+LEK PHARMACEUTICALS D. D.
+
+LUCAS MARTINS GAIARSA
+
+169/20
+
+PI 1006825-2
+
+BOARD OF REGENTS OF THE UNIVERSITY OF TEXAS SYSTEM
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 1006970-4
+
+ORCHID RESEARCH LABORATORIES LIMITED
+
+GUERRA PROPRIEDADE INDUSTRIAL
+
+169/20
+
+PI 1007093-1
+
+THE UNIVERSITY COURT OF THE UNIVERSITY OF GLASGOW / KONINKLIJKE PHILIPS N.V.
+
+DAVID DO NASCIMENTO ADVOGADOS ASSOCIADOS
+
+169/20
+
+PI 1007350-7
+
+ISRAEL INSTITUTE FOR BIOLOGICAL RESEARCH
+
+DENNEMEYER & ASSOCIATES PROPRIEDADE INTELECTUAL LTDA
+
+169/20
+
+PI 1007620-4
+
+THE UNIVERSITY COURT OF THE UNIVERSITY OF GLASGOW / KONINKLIJKE PHILIPS N.V.
+
+DAVID DO NASCIMENTO ADVOGADOS ASSOCIADOS
+
+169/20
+
+PI 1008061-9
+
+AMUNIX OPERATING INC.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 1008532-7
+
+JANSSEN BIOTECH, INC.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 1009920-4
+
+UAS LABORATORIES, LLC.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 1010481-0
+
+UNIVERSIDADE DE SÃO PAULO - USP / FAPESP - FUNDAÇÃO DE AMPARO À PESQUISA DO ESTADO DE SÃO PAULO
+
+MARIA APARECIDA DE SOUZA
+
+169/20
+
+PI 1011657-5
+
+NOVARTIS AG
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 1011888-8
+
+RIGEL PHARMACEUTICALS, INC.
+
+KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL
+
+169/20
+
+PI 1012205-2
+
+JANSSEN PHARMACEUTICA NV
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 1012875-1
+
+MILLENNIUM PHARMACEUTICALS, INC.
+
+FLÁVIA SALIM LOPES ORLANDO DE SOUZA
+
+169/20
+
+PI 1012890-5
+
+GLAXOSMITHKLINE BIOLOGICALS S.A.
+
+MOMSEN, LEONARDOS & CIA.
+
+169/20
+
+PI 1012993-6
+
+F. HOFFMANN - LA ROCHE AG
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 1015131-1
+
+SANOFI
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+PI 1103677-0
+
+UNIVERSIDADE FEDERAL DO RIO GRANDE DO SUL
+
+UNIVERSIDADE FEDERAL DO RIO GRANDE DO SUL
+
+169/20
+
+PI 1103868-3
+
+UNIVERSIDADE FEDERAL DE JUIZ DE FORA
+
+UNIVERSIDADE FEDERAL DE JUIZ DE FORA - UFJF
+
+169/20
+
+PI 1106312-2
+
+UNIVERSIDADE ESTADUAL DE SÃO PAULO - USP / UNIVERSIDADE FEDERAL DE SÃO JOÃO DEL-REI / FUNDAÇÃO DE AMPARO A PESQUISA DO ESTADO DE SÃO PAULO - FAPESP
+
+MARIA APARECIDA DE SOUZA
+
+169/20
+
+BR 102012018491-5
+
+UNIVERSIDADE ESTADUAL DE PONTA GROSSA
+
+-
+
+169/20
+
+BR 102012019095-8
+
+UNIVERSIDADE FEDERAL DO RIO DE JANEIRO - UFRJ / UNIVERSIDADE FEDERAL DE ALAGOAS
+
+UNIVERSIDADE FEDERAL DO RIO DE JANEIRO - UFRJ
+
+169/20
+
+BR 102012032499-7
+
+UNIVERSIDADE FEDERAL DE MINAS GERAIS / FUNDAÇÃO DE AMPARO À PESQUISA DO ESTADO DE MINAS GERAIS
+
+UNIVERSIDADE FEDERAL DE MINAS GERAIS
+
+169/20
+
+BR 102012033321-0
+
+FUNDAÇÃO EDSON QUEIROZ
+
+ANA VLÁDIA CESAR BARREIRA
+
+169/20
+
+BR 102012033561-1
+
+UNIVERSIDADE FEDERAL DE MINAS GERAIS
+
+UNIVERSIDADE FEDERAL DE MINAS GERAIS
+
+169/20
+
+BR 102013018882-4
+
+GRIFOLS, S.A.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+BR 102013020440-4
+
+UNIVERSIDADE DE SÃO PAULO - USP
+
+MARIA APARECIDA DE SOUZA
+
+169/20
+
+BR 102013030151-5
+
+UNIVERSIDADE FEDERAL DE MINAS GERAIS
+
+UNIVERSIDADE FEDERAL DE MINAS GERAIS
+
+169/20
+
+BR 102013032146-0
+
+UNIVERSIDADE ESTADUAL DE LONDRINA
+
+UNIVERSIDADE ESTADUAL DE LONDRINA
+
+169/20
+
+BR 102014000521-8
+
+PROTEIMAX BIOTECNOLOGIA LTDA
+
+REMER VILLAÇA & NOGUEIRA ASSESSORIA E CONSULTORIA EM PROPRIEDADE INTELECTUAL S/S LTDA
+
+169/20
+
+BR 102014012437-3
+
+UNIVERSIDADE FEDERAL DE UBERLÂNDIA / FUNDAÇÃO DE AMPARO À PESQUISA DO ESTADO DE MINAS GERAIS
+
+UNIVERSIDADE FEDERAL DE UBERLÂNDIA
+
+169/20
+
+BR 102014019808-3
+
+FUNDAÇÃO OSWALDO CRUZ
+
+BHERING, ALMEIDA & ASSOCIADOS
+
+169/20
+
+BR 102014019929-2
+
+FUNDAÇÃO OTORRINOLARINGOLOGIA / RICARDO FERREIRA BENTO / LUCIANA DOS REIS VASQUES / RAQUEL SALOMONE / ANA CARLA BATISSOCO / KARINA LEZIROVITZ MANDELBAUM / JEANNE OITICICA RAMALHO FERRAZ
+
+ALEXANDRE FRAGOSO MACHADO
+
+169/20
+
+BR 102014020348-6
+
+EMPRESA BRASILEIRA DE PESQUISA AGROPECUÁRIA / FUNDAÇÃO UNIVERSIDADE DE BRASÍLIA
+
+EMPRESA BRASILEIRA DE PESQUISA AGROPECUÁRIA
+
+169/20
+
+BR 102014021761-4
+
+UNIVERSIDADE ESTADUAL PAULISTA JULIO DE MESQUITA FILHO
+
+FABÍOLA DE MORAES SPIANDORELLO
+
+169/20
+
+BR 102014024704-1
+
+UNIVERSIDADE FEDERAL RURAL DE PERNAMBUCO / UNIVERSIDADE FEDERAL DE PERNAMBUCO / CENTRO DE TECNOLOGIAS ESTRATÉGICAS DO NORDESTE - CETENE / INSTITUTO FEDERAL DE PERNAMBUCO DE EDUCAÇÃO
+
+UNIVERSIDADE FEDERAL RURAL DE PERNAMBUCO
+
+169/20
+
+BR 102015003903-4
+
+UNIVERSIDADE FEDERAL DE UBERLÂNDIA
+
+UNIVERSIDADE FEDERAL DE UBERLÂNDIA
+
+169/20
+
+BR 102015012624-7
+
+UNIVERSIDADE FEDERAL DE MINAS GERAIS
+
+UNIVERSIDADE FEDERAL DE MINAS GERAIS
+
+169/20
+
+BR 102015021006-0
+
+UNIVERSIDADE FEDERAL DE SANTA CATARINA
+
+ROZANGELA CURI PEDROSA
+
+169/20
+
+BR 102015032496-0
+
+UNIVERSIDADE FEDERAL DE MINAS GERAIS / FUNDAÇÃO DE AMPARO À PESQUISA DO ESTADO DE MINAS GERAIS - FAPEMIG
+
+UNIVERSIDADE FEDERAL DE MINAS GERAIS
+
+169/20
+
+BR 112012001592-3
+
+ARDEA BIOSCIENCES, INC.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+BR 112012008173-0
+
+MEDIMMUNE LIMITED
+
+VEIRANO E ADVOGADOS ASSOCIADOS
+
+169/20
+
+BR 112012008818-1
+
+INSTITUT NATIONAL DE LA SANTÉ ET DE LA RECHERCHE MEDICALE (INSERM) / CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE / LES LABORATOIRES SERVIER
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+BR 112012008858-0
+
+SK BIOPHARMACEUTICALS CO., LTD
+
+MOMSEN, LEONARDOS & CIA
+
+169/20
+
+BR 112012010759-3
+
+AERPIO THERAPEUTICS INC.
+
+MATOS & ASSOCIADOS - ADVOGADOS
+
+169/20
+
+BR 112012010766-6
+
+AERPIO THERAPEUTICS INC.
+
+MATOS & ASSOCIADOS-ADVOGADOS
+
+169/20
+
+BR 112012011427-1
+
+CELGENE INTERNATIONAL II SÁRL
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+BR 112012011985-0
+
+HAWAII BIOTECH, INC / UNIVERSITY OF HAWAII
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+BR 112012012539-7
+
+ARISGEN AS
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+BR 112012012887-6
+
+IMAGINAB, INC.
+
+HUGO SILVA & MALDONADO PROPRIEDADE INTELECTUAL
+
+169/20
+
+BR 112012013035-8
+
+TISSUE THERAPIES LIMITED
+
+ORLANDO DE SOUZA
+
+169/20
+
+BR 112012016330-2
+
+POXEL
+
+LUIZ LEONARDOS & CIA
+
+169/20
+
+BR 112012016676-0
+
+KABUSHIKI KAISHA YAKULT HONSA
+
+NELLIE D SHORES
+
+169/20
+
+BR 112012017350-2
+
+PROTEIN DESIGN LAB, LTD.
+
+ORLANDO DE SOUZA
+
+169/20
+
+BR 112012018899-2
+
+THE CHILDREN'S HOSPITAL OF PHILADELPHIA
+
+KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL
+
+169/20
+
+BR 112012022910-9
+
+OMEROS CORPORATION
+
+DANIEL ADVOGADOS
+
+169/20
+
+BR 112012027543-7
+
+EDISON PHARMACEUTICALS, INC.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+BR 112012028468-1
+
+GENFIT
+
+LUIZ LEONARDOS & CIA - PROPRIEDADE
+
+169/20
+
+BR 112012030821-1
+
+QEENSLAND UNIVERSITY OF TECHNOLOGY
+
+ORLANDO DE SOUZA
+
+169/20
+
+BR 112012031159-0
+
+SANOFI
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+BR 112012033465-4
+
+ACTIVE BIOTECH AB
+
+KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL
+
+169/20
+
+BR 112013000244-1
+
+NOVARTIS AG
+
+ORLANDO DE SOUZA
+
+169/20
+
+BR 112013000750-8
+
+F. HOFFMANN - LA ROCHE AG
+
+VIEIRA DE MELLO ADVOGADOS
+
+169/20
+
+BR 112013000822-9
+
+ANTHROGENESIS CORPORATION
+
+ANA CRISTINA MÜLLER WEGMANN
+
+169/20
+
+BR 112013001245-5
+
+LEO LABORATORIES LIMITED
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+BR 112013003031-3
+
+F. HOFFMANN - LA ROCHE AG
+
+CAROLINA NAKATA
+
+169/20
+
+BR 112013003378-9
+
+CUREVAC AG
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+BR 112013004917-0
+
+COOK GENERAL BIOTECHNOLOGY LLC
+
+NELLIE ANNE DANIEL SHORES
+
+169/20
+
+BR 112013007123-0
+
+NOVARTIS AG
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+BR 112013007817-0
+
+DSM IP ASSETS B.V
+
+ORLANDO DE SOUZA
+
+169/20
+
+BR 112013007818-9
+
+DSM IP ASSETS B.V
+
+ORLANDO DE SOUZA
+
+169/20
+
+BR 112013008615-7
+
+TETRALOGIC SHAPE UK LTD
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+BR 112013008727-7
+
+TELESTA THERAPEUTICS IP INC.
+
+SOERENSEN GARCIA ADVOGADOS ASSOCIADOS
+
+169/20
+
+BR 112013009365-0
+
+RAQUALIA PHARMA INC
+
+BHERING ADVOGADOS
+
+169/20
+
+BR 112013010834-7
+
+CATALYST BIOSCIENCES, INC.
+
+MMV AGENTES DA PROPRIEDADE INDUSTRIAL
+
+169/20
+
+BR 112013011600-5
+
+GENENTECH, INC.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+BR112013015000-9
+
+NOVARTIS AG
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+168/20
+
+BR 112013015816-6
+
+MOLOGEN AG
+
+DAVID DO NASCIMENTO ADVOGADOS ASSOCIADOS
+
+169/20
+
+BR 112013015819-0
+
+MOLOGEN AG
+
+DAVID DO NASCIMENTO ADVOGADOS ASSOCIADOS
+
+169/20
+
+BR 112013016179-5
+
+ALECTOS THERAPEUTICS, INC. / MERCK SHARP & DOHME CORP.
+
+LEONOR MAGALHÃES PERES GALVÃO DE BOTTON
+
+169/20
+
+BR 112013017444-7
+
+ZINFANDEL PHARMACEUTICALS, INC.
+
+KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL
+
+169/20
+
+BR 112013017685-7
+
+TSUNEO KIDO
+
+DAVID DO NASCIMENTO ADVOGADOS ASSOCIADOS
+
+169/20
+
+BR 112013018170-2
+
+SANOFI
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+BR 112013019124-4
+
+BEIJING KONRUNS PHARMACEUTICAL CO., LTD.
+
+LEÃO PROPRIEDADE INTELECTUAL
+
+169/20
+
+BR 112013020734-5
+
+THE TRUSTEES OF THE UNIVERSITY OF PENNSYLVANIA
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+BR 112013021021-4
+
+BAYER INTELLECTUAL PROPERTY GMBH
+
+ORLANDO DE SOUZA
+
+169/20
+
+BR 112013023174-2
+
+REATA PHARMACEUTICALS, INC.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+BR 112013023185-8
+
+UNIVERSITE PIERRE ET MARIE CURIE (PARIS 6) / CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE / INSERM (INSTITUT NATIONAL DE LA SANTÉ ET LA RECHERCHE MÉDICALE) / US DEPARTMENT OF HEALTH & HUMAN SERVICES NATIONAL INSTITUTES OF HEALTH / ASSOCIATION INSTITUT DE MYOLOGIE
+
+LUIZ LEONARDOS & ADVOGADOS
+
+169/20
+
+BR 112013023599-3
+
+INSTITUT PASTEUR / CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE
+
+KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL
+
+169/20
+
+BR 112013025198-0
+
+ALETHIA BIOTHERAPEUTICS INC. / NATIONAL RESEARCH COUNCIL OF CANADA
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+BR 112013027187-6
+
+REGULUS THERAPEUTICS INC
+
+DAVID DO NASCIMENTO ADVOGADOS ASSOCIADOS
+
+169/20
+
+BR 112013027541-3
+
+SELECTA BIOSCIENCES, INC. (US)
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+171/20
+
+BR 112013031021-9
+
+ARROWHEAD RESEARCH CORPORATION
+
+NELLIE D SHORES
+
+169/20
+
+BR 112013032659-0
+
+HISTOCELL S.L.
+
+DAVID DO NASCIMENTO ADVOGADOS ASSOCIADOS
+
+169/20
+
+BR 112014000627-0
+
+TRANSGENE S.A.
+
+CAROLINA NAKATA
+
+169/20
+
+BR 112014002084-1
+
+KEMPHARM, INC.
+
+CLARKE, MODET & CO
+
+169/20
+
+BR 112014004569-0
+
+F. HOFFMANN - LA ROCHE AG
+
+CAROLINA NAKATA
+
+169/20
+
+BR 112014008622-2
+
+ARATANA THERAPEUTICS NV
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+BR 112014016854-7
+
+F HOFFMAN - LA ROCHE AG
+
+PRISCILA DE BARROS THEREZA YAMASHITA
+
+169/20
+
+BR 112014019478-5
+
+DAIICHI SANKYO COMPANY, LIMITED
+
+KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL
+
+169/20
+
+BR 112014019627-3
+
+CUREVAC, GMBH.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+098/20
+
+BR 112014019825-0
+
+UNIVERSITY OF MARILAND
+
+ASPEBY & SZABAS PROPRIEDADE INDUSTRIAL
+
+103/20
+
+BR 112014019901-9
+
+BIOGEN, INC.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+145/20
+
+BR 112014020666-0
+
+DAIICHI SANKYO EUROPE GMBH
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+BR 112014020697-0
+
+ALTEOGEN, INC.
+
+CLOVIS SILVEIRA
+
+146/20
+
+BR 112014021126-4
+
+SANOFI, SA
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+147/20
+
+BR 112014028600-0
+
+GENENTECH
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+148/20
+
+BR 112014029057-1
+
+DR. AUGUST WOLFF GMBH & CO. KG ARZNEIMITTEL
+
+MAGNUS ASPEBY / CLAUDIO SZABAS
+
+169/20
+
+BR 112014029219-1
+
+ARGEN-X B.V.
+
+ORLANDO DE SOUZA
+
+169/20
+
+BR 112014029280-9
+
+CONVERGENCE PHARMACEUTICALS LIMITED
+
+DENIS ALLAN DANIEL
+
+169/20
+
+BR 112014029439-9
+
+THE GOVERNING COUNCIL OF THE UNIVERSITY OF TORONTO
+
+KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL
+
+169/20
+
+BR 112014029478-0
+
+TAISHO PHARMACEUTICAL CO., LTD.
+
+KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL
+
+169/20
+
+BR 112014029674-0
+
+F. HOFFMANN - LA ROCHE AG
+
+ANA PAULA DOS SANTOS CELIDÔNIO
+
+169/20
+
+BR 112014029691-0
+
+PRIMA INNOVATIONS LLC / MANDAR V. SHAH
+
+KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL
+
+169/20
+
+BR 112014029807-6
+
+ETHRIS GMBH
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+BR 112014029841-6
+
+PHARMAGRA LABS, INC.
+
+KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL
+
+169/20
+
+BR 112014029851-3
+
+DAIICHI SANKYO COMPANY, LIMITED
+
+KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL
+
+169/20
+
+BR 112014029861-0
+
+INNAVIRVAX
+
+LUIZ LEONARDOS & ADVOGADOS
+
+169/20
+
+BR 112014029874-2
+
+GALDERMA RESEARCH & DEVELOPMENT
+
+CAROLINA NAKATA
+
+169/20
+
+BR 112014029887-4
+
+GENENTECH, INC
+
+PRISCILA DE BARROS THEREZA YAMASHITA
+
+562/19
+
+BR 112015005369-6
+
+F. HOFFMAN - LA ROCHE A.G.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+158/20
+
+BR 112015005380-7
+
+REGENERON PHARMACEUTICALS
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+159/20
+
+BR 112015008251-3
+
+MEDIMMUNE LIMITED
+
+DANIEL & CIA
+
+176/20
+
+BR 112015008253-0
+
+MEDIMMUNE LIMITED
+
+DANIEL & CIA
+
+177/20
+
+BR 112016007870-5
+
+ALIOS BIOPHARMA, INC.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+BR 112016020315-1
+
+CANTARGIA AB
+
+DI BLASI, PARENTE & ASSOCIADOS
+
+173/20
+
+BR 112016020366-6
+
+CHEMOMAB LTD.
+
+BHERING ADVOGADOS
+
+173/20
+
+BR 112016020454-9
+
+ALEXION PHARMACEUTICALS, INC.
+
+DANIEL ADVOGADOS
+
+172/20
+
+BR 112016020492-1
+
+BRISTOL-MYERS SQUIBB COMPANY
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+173/20
+
+BR 112016020688-6
+
+THE TRUSTEES OF THE UNIVERSITY OF PENNSYLVANIA
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+172/20
+
+BR 112016020704-1
+
+OBSCHESTVO S OGRANICHENNOI OTVETSTVENNOSTIYU ''PHARMENTERPRISES''
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+173/20
+
+BR 112016020752-1
+
+REGENERON PHARMACEUTICALS, INC.
+
+KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL
+
+173/20
+
+BR 112016020919-2
+
+YEDA RESEARCH AND DEVELOPMENT CO. LTD.
+
+LICKS ADVOGADOS
+
+173/20
+
+BR 112016021000-0
+
+MOERAE MATRIX, INC.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+172/20
+
+BR 112016021066-2
+
+INNATE PHARMA
+
+LUIZ LEONARDOS & CIA
+
+173/20
+
+BR 112016021629-6
+
+INFLARX GMBH
+
+EDUARDO OTERO
+
+173/20
+
+BR 112016021644-0
+
+THE GOVERNMENT OF THE UNITED STATES OF AMERICA AS REPRESENTED BY THE SECRETARY OF THE ARMY
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+173/20
+
+BR 112016021835-3
+
+LANTHIOPEP B.V.
+
+DAVID DO NASCIMENTO ADVOGADOS ASSOCIADOS
+
+172/20
+
+BR 112016022055-2
+
+CELL MÉDICA SWITZERLAND AG
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+173/20
+
+BR 112016022369-1
+
+CELLECTIS
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+173/20
+
+BR 112016022381-0
+
+BIRD ROCK BIO, INC.
+
+CLARKE MODET DO BRASIL LTDA. (Flavia Salim Lopes)
+
+172/20
+
+BR 112016022385-3
+
+XENCOR, INC.
+
+CLARKE MODET DO BRASIL LTDA. (FLAVIA SALIM LOPES)
+
+173/20
+
+BR 112016022463-9
+
+GLAXOSMITHKLINE BIOLOGICALS S.A.
+
+KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL
+
+173/20
+
+BR 112016022553-8
+
+APOSENSE LTD.
+
+PINHEIRO NETO ADVOGADOS
+
+173/20
+
+BR 112016022584-8
+
+ENZYMATICA AB
+
+LEONOR MAGALHÃES PERES GALVÃO DE BOTTON
+
+173/20
+
+BR 112016022602-0
+
+ADVANTECH BIOSCIENCE FARMACÊUTICA LTDA.
+
+LEONOR MAGALHÃES PERES GALVÃO DE BOTTON
+
+172/20
+
+BR 112016022727-1
+
+GANYMED PHARMACEUTICALS AG / BIONTECH CELL & GENE THERAPIES GMBH / TRON -TRANSLATIONALE ONKOLOGIE AN DER UNIVERSITÄTSMEDIZIN DER JOHANNES GUTENBERG-UNIVERSITÄT MAINZ GEMEINNÜTZIGE GMBH
+
+DI BLASI, PARENTE & ASSOCIADOS
+
+173/20
+
+BR 112016022787-5
+
+GLAXOSMITHKLINE BIOLOGICALS S.A.
+
+KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL
+
+173/20
+
+BR 112016022814-6
+
+RUBIUS THERAPEUTICS, INC.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+173/20
+
+BR 112016022819-7
+
+F. HOFFMANN-LA ROCHE AG
+
+GUSMÃO & LABRUNIE PROPRIEDADE INTELECTUAL (ANA PAULA SANTOS CELIDÔNIO)
+
+173/20
+
+BR 112016022841-3
+
+IGM BIOSCIENCES, INC.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+173/20
+
+BR 112016022910-0
+
+MEDIMMUNE, LLC
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+173/20
+
+BR 112016022912-6
+
+CHUGAI SEIYAKU KABUSHIKI KAISHA
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+173/20
+
+BR 112017011936-6
+
+MEMORIAL SLOAN-KETTERING CANCER CENTER / EUREKA THERAPEUTICS, INC.
+
+MARIA PIA CARVALHO GUERRA
+
+169/20
+
+BR 112017016819-7
+
+HARBIN PHARMACEUTICAL GROUP CO., LTD. / GENERAL PHARMACEUTICAL FACTORY
+
+MONTAURY PIMENTA, MACHADO & VIEIRA DE MELLO ADVOGADOS
+
+169/20
+
+BR 112017020149-6
+
+REGENERON PHARMACEUTICALS, INC.
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20
+
+BR 112018009717-9
+
+BAXALTA, INC.
+
+KASZNAR LEONARDOS PROPRIEDADE INTELECTUAL
+
+075/20
+
+BR 112018013653-0
+
+INNOVENT BIOLOGICALS CO., LTD. (SUZHOU)
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+076/20
+
+BR 122013001996-0
+
+ABLYNX N.V.
+
+VEIRANO E ADVOGADOS ASSOCIADOS
+
+169/20
+
+BR 122016027128-5
+
+INFECTIOUS DISEASE RESEARCH INSTITUTE
+
+DANIEL ADVOGADOS
+
+169/20
+
+BR 122017009691-5
+
+BIOVERATIV THERAPEUTICS INC
+
+DANNEMANN, SIEMSEN, BIGLER & IPANEMA MOREIRA
+
+169/20

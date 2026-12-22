@@ -12,12 +12,487 @@ edicao: "112"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-1.918-de-10-de-junho-de-2020-261494461"
 sha256_html_fonte: 5ba456aee9dbfa90d631bf2336ad5faab231a85420aee955b042ed8596fda1d6
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE nº 1.918, DE 10 DE JUNHO DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE nº 1.918, DE 10 DE JUNHO DE 2020</p><p class="dou-paragraph" >O Coordenador de Autorização de Funcionamento de Empresas, Substituto, no uso das atribuições que lhe confere o art. 169, aliado ao art. 54, I, §1° do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC n° 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art. 1º Conceder Autorização de Funcionamento para os estabelecimentos de Farmácias e Drogarias, em conformidade com o anexo desta Resolução.</p><p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">DANIEL MARCOS PEREIRA DOURADO</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >drogaria monte belo ltda me / 009.722.400/0002-66</p><p class="dou-paragraph" >25351.500549/2020-01 / 7726998</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755841207</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >MAURO MACHADO AYRES / 035.339.616/0001-76</p><p class="dou-paragraph" >25351.453443/2020-01 / 7727031</p><p class="dou-paragraph" >70152 - AFE/AE - RECURSO ADMINISTRATIVO - FARMÁCIAS E DROGARIAS / 1829484207</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >ATACADAO FARMA LTDA / 020.920.605/0002-99</p><p class="dou-paragraph" >25351.500556/2020-02 / 7726814</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755855207</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >SOUZA OLIVEIRA MEDICAMENTO E PERFUMARIA LTDA / 032.886.405/0001-65</p><p class="dou-paragraph" >25351.500563/2020-04 / 7726984</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755869207</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >SOBRINHO E ALMEIDA COMERCIO DE MEDICAMENTOS LTDA / 028.140.421/0001-37</p><p class="dou-paragraph" >25351.496145/2020-05 / 7726646</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1742610203</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >FLADIANA MARIA MOREIRA LIMA / 035.915.279/0001-18</p><p class="dou-paragraph" >25351.500570/2020-06 / 7726862</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755884201</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >PHARMACIA SA RIBEIRO LTDA / 036.358.104/0001-10</p><p class="dou-paragraph" >25351.491066/2020-08 / 7726451</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1728364207</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >w m s drogaria ltda / 036.752.663/0001-00</p><p class="dou-paragraph" >25351.496168/2020-10 / 7726741</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1742657200</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >DROGARIA POUPE MAIS EIRELI / 036.981.756/0001-06</p><p class="dou-paragraph" >25351.491071/2020-11 / 7726360</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1728375202</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >adriano bezerra bila - me / 007.114.438/0001-40</p><p class="dou-paragraph" >25351.496159/2020-11 / 7726723</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1742638203</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >C R PEREIRA FARMACIA / 013.137.836/0001-84</p><p class="dou-paragraph" >25351.504703/2020-13 / 7727013</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1768060203</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >GIM COMERCIO DE PRODUTOS FARMACEUTICOS EIRELI / 036.266.241/0001-24</p><p class="dou-paragraph" >25351.500554/2020-13 / 7726893</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755851204</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >FARMACIAS OMEGA I LITDA / 031.499.324/0002-20</p><p class="dou-paragraph" >25351.496136/2020-14 / 7726632</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1742592201</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >ALERRANDRO GUIMARAES SILVA / 036.448.681/0001-00</p><p class="dou-paragraph" >25351.504710/2020-15 / 7727000</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1768074203</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >Rafaela Pereira Araujo / 035.311.564/0001-20</p><p class="dou-paragraph" >25351.500561/2020-15 / 7726971</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755865204</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >COMERCIAL DROGA DANTAS EIRELI - EPP / 033.807.162/0002-76</p><p class="dou-paragraph" >25351.500552/2020-16 / 7726828</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755847206</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >IRMAOS BARBOSA COMERCIO DE MEDICAMENTOS VAREJISTA LTDA / 034.408.884/0001-30</p><p class="dou-paragraph" >25351.496150/2020-18 / 7726650</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1742619207</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >FARMACIA ELSHADAY DE PATY DO ALFERES LTDA / 035.718.884/0001-07</p><p class="dou-paragraph" >25351.381832/2020-19 / 7727075</p><p class="dou-paragraph" >70152 - AFE/AE - RECURSO ADMINISTRATIVO - FARMÁCIAS E DROGARIAS / 1568408203</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >RAFAELA ARAUJO SILVA DA COSTA / 036.044.754/0001-90</p><p class="dou-paragraph" >25351.496157/2020-21 / 7726681</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1742634201</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >FORT COMERCIO DE MEDICAMENTOS LTDA ME / 002.341.678/0001-63</p><p class="dou-paragraph" >25351.491085/2020-26 / 7726387</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1728404200</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >IVONE VIEIRA / 015.789.892/0001-29</p><p class="dou-paragraph" >25351.500550/2020-27 / 7726919</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755843203</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >A. F. B. SOARES / 035.654.262/0001-54</p><p class="dou-paragraph" >25351.500568/2020-29 / 7726768</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755879204</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >0 lustosa da silva &amp; ltda / 005.791.598/0001-06</p><p class="dou-paragraph" >25351.500566/2020-30 / 7726754</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755875201</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >R F PESSANHA DROGARIA E PERFUMARIA ME / 033.627.156/0001-56</p><p class="dou-paragraph" >25351.496162/2020-34 / 7726677</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1742644208</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >N. C Oliveira / 032.443.123/0001-93</p><p class="dou-paragraph" >25351.491083/2020-37 / 7726433</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1728400207</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >AGB Farmácia Ltda / 036.124.341/0001-16</p><p class="dou-paragraph" >25351.500559/2020-38 / 7726785</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755861201</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >A.H.LINS FILHO FARMACIA / 035.334.865/0001-79</p><p class="dou-paragraph" >25351.496139/2020-40 / 7726478</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1742598201</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >TAPAJÓS COMÉRCIO DE MEDICAMENTOS LTDA / 084.521.053/0002-29</p><p class="dou-paragraph" >25351.496146/2020-41 / 7726710</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1742612200</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >DMTOP COMÉRCIO DE MEDICAMENTOS E COSMÉTICOS LTDA / 006.271.093/0139-00</p><p class="dou-paragraph" >25351.504713/2020-41 / 7727027</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1768079204</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >D R DE C SILVA FARMACIA E LABORATORIO / 029.914.616/0002-30</p><p class="dou-paragraph" >25351.500564/2020-41 / 7726831</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755871209</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >RAIA DROGASIL S/A / 061.585.865/2345-78</p><p class="dou-paragraph" >25351.490458/2020-41 / 7726464</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1725950209</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >M J F MOREIRA / 035.609.672/0001-83</p><p class="dou-paragraph" >25351.500571/2020-42 / 7726953</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755886207</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >MELO &amp; MATOS PRODUTOS FARMACÊUTICOS LTDA / 019.541.014/0002-21</p><p class="dou-paragraph" >25351.491067/2020-44 / 7726420</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1728367201</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >FARMACIAS BRAVA LTDA / 009.597.446/0023-25</p><p class="dou-paragraph" >25351.496160/2020-45 / 7726629</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1742640205</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >Farmácias Farmapaulo Ltda. / 000.477.061/0029-45</p><p class="dou-paragraph" >25351.491074/2020-46 / 7726391</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1728381207</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >JONAS MARTINS DA CRUZ / 026.979.065/0001-14</p><p class="dou-paragraph" >25351.500557/2020-49 / 7726936</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755857203</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >F B DA SILVA SANTOS / 034.484.507/0001-80</p><p class="dou-paragraph" >25351.500555/2020-50 / 7726859</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755853201</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >ACT DE OLIVEIRA DROGARIA / 036.269.760/0001-46</p><p class="dou-paragraph" >25351.500562/2020-51 / 7726771</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755867201</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >SL PRODUTOS FARMACEUTICOS LTDA / 036.371.462/0001-62</p><p class="dou-paragraph" >25351.496137/2020-51 / 7726694</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1742594208</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >IGOR C. DE PAULA / 036.714.191/0001-09</p><p class="dou-paragraph" >25351.496151/2020-54 / 7726737</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1742621209</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >JESSICA DA SILVA RIBEIRO ME / 037.052.849/0001-19</p><p class="dou-paragraph" >25351.500553/2020-61 / 7726922</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755849202</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >M S M SILVEIRA EIRELI / 036.697.121/0001-81</p><p class="dou-paragraph" >25351.491070/2020-68 / 7726416</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1728373206</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >LUIZ ELIANDOS BEZERRA DE LIMA / 020.601.602/0001-01</p><p class="dou-paragraph" >25351.488675/2020-71 / 7726402</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1722934201</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >FPUB COMERCIO DE MEDICAMENTOS LTDA / 037.068.950/0001-68</p><p class="dou-paragraph" >25351.500551/2020-71 / 7726876</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755845200</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >E LUCENA DE ARAUJO FARMACIA LTDA / 035.771.465/0001-20</p><p class="dou-paragraph" >25351.491590/2020-71 / 7726373</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1730437207</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >MENZEL COMERCIO DE MEDICAMENTOS LTDA / 036.966.507/0001-41</p><p class="dou-paragraph" >25351.500569/2020-73 / 7726967</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755882204</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >CAMARA &amp; SAMPAIO COMERCIO LTDA / 036.765.936/0001-50</p><p class="dou-paragraph" >25351.496140/2020-74 / 7726495</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1742600206</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >FARMACIA SOUZA E BARCELLOS LTDA / 034.677.018/0001-44</p><p class="dou-paragraph" >25351.496158/2020-76 / 7726615</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1742636207</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >MK MEDICAMENTOS / 035.589.224/0001-65</p><p class="dou-paragraph" >25351.324976/2020-78 / 7727044</p><p class="dou-paragraph" >70152 - AFE/AE - RECURSO ADMINISTRATIVO - FARMÁCIAS E DROGARIAS / 1555343204</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >NOVA FARMA COMERCIO VAREJISTA DE PRODUTOS FARMACEUTICOS SEM MANIPULACAO DE FORMULAS LTDA / 034.639.627/0002-90</p><p class="dou-paragraph" >25351.491079/2020-79 / 7726447</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1728391204</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >DROGARIA MONTE SINAI LTDA / 005.491.729/0002-02</p><p class="dou-paragraph" >25351.488876/2020-79 / 7726356</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1723640201</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >G V Medicamentos ltda / 035.626.120/0001-83</p><p class="dou-paragraph" >25351.500045/2020-82 / 7726880</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1754002200</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >ALDO ELQUISSON VIEIRA DA SILVA / 034.887.065/0001-12</p><p class="dou-paragraph" >25351.500567/2020-84 / 7726801</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755877208</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >Vital &amp; Baraky Drogaria LTDA / 036.668.337/0001-19</p><p class="dou-paragraph" >25351.363424/2020-85 / 7727058</p><p class="dou-paragraph" >70152 - AFE/AE - RECURSO ADMINISTRATIVO - FARMÁCIAS E DROGARIAS / 1555738203</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >ISMR PRODUTOS E SERVICOS FARMACEUTICOS LTDA / 026.634.916/0004-30</p><p class="dou-paragraph" >25351.496163/2020-89 / 7726663</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1742646204</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >T T LOPES ARAUJO / 034.783.980/0001-68</p><p class="dou-paragraph" >25351.496161/2020-90 / 7726706</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1742642201</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >DROGARIA E PERFUMARIAVITORIA UNIAO LTDA / 034.979.143/0001-09</p><p class="dou-paragraph" >25351.500558/2020-93 / 7726845</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755859200</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >IMPERIO FARMA LTDA / 037.245.513/0001-72</p><p class="dou-paragraph" >25351.500565/2020-95 / 7726905</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755873205</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >AZPT MEDICAMENTOS E PERFUMARIA LTDA / 012.509.749/0002-29</p><p class="dou-paragraph" >25351.496154/2020-98 / 7726481</p><p class="dou-paragraph" >733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1742628206</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE nº 1.918, DE 10 DE JUNHO DE 2020
 
+O Coordenador de Autorização de Funcionamento de Empresas, Substituto, no uso das atribuições que lhe confere o art. 169, aliado ao art. 54, I, §1° do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC n° 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º** Conceder Autorização de Funcionamento para os estabelecimentos de Farmácias e Drogarias, em conformidade com o anexo desta Resolução.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+DANIEL MARCOS PEREIRA DOURADO
+
+## ANEXO
+
+drogaria monte belo ltda me / 009.722.400/0002-66
+
+25351.500549/2020-01 / 7726998
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755841207
+
+--------------------------------------
+
+MAURO MACHADO AYRES / 035.339.616/0001-76
+
+25351.453443/2020-01 / 7727031
+
+70152 - AFE/AE - RECURSO ADMINISTRATIVO - FARMÁCIAS E DROGARIAS / 1829484207
+
+--------------------------------------
+
+ATACADAO FARMA LTDA / 020.920.605/0002-99
+
+25351.500556/2020-02 / 7726814
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755855207
+
+--------------------------------------
+
+SOUZA OLIVEIRA MEDICAMENTO E PERFUMARIA LTDA / 032.886.405/0001-65
+
+25351.500563/2020-04 / 7726984
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755869207
+
+--------------------------------------
+
+SOBRINHO E ALMEIDA COMERCIO DE MEDICAMENTOS LTDA / 028.140.421/0001-37
+
+25351.496145/2020-05 / 7726646
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1742610203
+
+--------------------------------------
+
+FLADIANA MARIA MOREIRA LIMA / 035.915.279/0001-18
+
+25351.500570/2020-06 / 7726862
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755884201
+
+--------------------------------------
+
+PHARMACIA SA RIBEIRO LTDA / 036.358.104/0001-10
+
+25351.491066/2020-08 / 7726451
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1728364207
+
+--------------------------------------
+
+w m s drogaria ltda / 036.752.663/0001-00
+
+25351.496168/2020-10 / 7726741
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1742657200
+
+--------------------------------------
+
+DROGARIA POUPE MAIS EIRELI / 036.981.756/0001-06
+
+25351.491071/2020-11 / 7726360
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1728375202
+
+--------------------------------------
+
+adriano bezerra bila - me / 007.114.438/0001-40
+
+25351.496159/2020-11 / 7726723
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1742638203
+
+--------------------------------------
+
+C R PEREIRA FARMACIA / 013.137.836/0001-84
+
+25351.504703/2020-13 / 7727013
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1768060203
+
+--------------------------------------
+
+GIM COMERCIO DE PRODUTOS FARMACEUTICOS EIRELI / 036.266.241/0001-24
+
+25351.500554/2020-13 / 7726893
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755851204
+
+--------------------------------------
+
+FARMACIAS OMEGA I LITDA / 031.499.324/0002-20
+
+25351.496136/2020-14 / 7726632
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1742592201
+
+--------------------------------------
+
+ALERRANDRO GUIMARAES SILVA / 036.448.681/0001-00
+
+25351.504710/2020-15 / 7727000
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1768074203
+
+--------------------------------------
+
+Rafaela Pereira Araujo / 035.311.564/0001-20
+
+25351.500561/2020-15 / 7726971
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755865204
+
+--------------------------------------
+
+COMERCIAL DROGA DANTAS EIRELI - EPP / 033.807.162/0002-76
+
+25351.500552/2020-16 / 7726828
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755847206
+
+--------------------------------------
+
+IRMAOS BARBOSA COMERCIO DE MEDICAMENTOS VAREJISTA LTDA / 034.408.884/0001-30
+
+25351.496150/2020-18 / 7726650
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1742619207
+
+--------------------------------------
+
+FARMACIA ELSHADAY DE PATY DO ALFERES LTDA / 035.718.884/0001-07
+
+25351.381832/2020-19 / 7727075
+
+70152 - AFE/AE - RECURSO ADMINISTRATIVO - FARMÁCIAS E DROGARIAS / 1568408203
+
+--------------------------------------
+
+RAFAELA ARAUJO SILVA DA COSTA / 036.044.754/0001-90
+
+25351.496157/2020-21 / 7726681
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1742634201
+
+--------------------------------------
+
+FORT COMERCIO DE MEDICAMENTOS LTDA ME / 002.341.678/0001-63
+
+25351.491085/2020-26 / 7726387
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1728404200
+
+--------------------------------------
+
+IVONE VIEIRA / 015.789.892/0001-29
+
+25351.500550/2020-27 / 7726919
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755843203
+
+--------------------------------------
+
+A. F. B. SOARES / 035.654.262/0001-54
+
+25351.500568/2020-29 / 7726768
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755879204
+
+--------------------------------------
+
+0 lustosa da silva & ltda / 005.791.598/0001-06
+
+25351.500566/2020-30 / 7726754
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755875201
+
+--------------------------------------
+
+R F PESSANHA DROGARIA E PERFUMARIA ME / 033.627.156/0001-56
+
+25351.496162/2020-34 / 7726677
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1742644208
+
+--------------------------------------
+
+N. C Oliveira / 032.443.123/0001-93
+
+25351.491083/2020-37 / 7726433
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1728400207
+
+--------------------------------------
+
+AGB Farmácia Ltda / 036.124.341/0001-16
+
+25351.500559/2020-38 / 7726785
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755861201
+
+--------------------------------------
+
+A.H.LINS FILHO FARMACIA / 035.334.865/0001-79
+
+25351.496139/2020-40 / 7726478
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1742598201
+
+--------------------------------------
+
+TAPAJÓS COMÉRCIO DE MEDICAMENTOS LTDA / 084.521.053/0002-29
+
+25351.496146/2020-41 / 7726710
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1742612200
+
+--------------------------------------
+
+DMTOP COMÉRCIO DE MEDICAMENTOS E COSMÉTICOS LTDA / 006.271.093/0139-00
+
+25351.504713/2020-41 / 7727027
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1768079204
+
+--------------------------------------
+
+D R DE C SILVA FARMACIA E LABORATORIO / 029.914.616/0002-30
+
+25351.500564/2020-41 / 7726831
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755871209
+
+--------------------------------------
+
+RAIA DROGASIL S/A / 061.585.865/2345-78
+
+25351.490458/2020-41 / 7726464
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1725950209
+
+--------------------------------------
+
+M J F MOREIRA / 035.609.672/0001-83
+
+25351.500571/2020-42 / 7726953
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755886207
+
+--------------------------------------
+
+MELO & MATOS PRODUTOS FARMACÊUTICOS LTDA / 019.541.014/0002-21
+
+25351.491067/2020-44 / 7726420
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1728367201
+
+--------------------------------------
+
+FARMACIAS BRAVA LTDA / 009.597.446/0023-25
+
+25351.496160/2020-45 / 7726629
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1742640205
+
+--------------------------------------
+
+Farmácias Farmapaulo Ltda. / 000.477.061/0029-45
+
+25351.491074/2020-46 / 7726391
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1728381207
+
+--------------------------------------
+
+JONAS MARTINS DA CRUZ / 026.979.065/0001-14
+
+25351.500557/2020-49 / 7726936
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755857203
+
+--------------------------------------
+
+F B DA SILVA SANTOS / 034.484.507/0001-80
+
+25351.500555/2020-50 / 7726859
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755853201
+
+--------------------------------------
+
+ACT DE OLIVEIRA DROGARIA / 036.269.760/0001-46
+
+25351.500562/2020-51 / 7726771
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755867201
+
+--------------------------------------
+
+SL PRODUTOS FARMACEUTICOS LTDA / 036.371.462/0001-62
+
+25351.496137/2020-51 / 7726694
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1742594208
+
+--------------------------------------
+
+IGOR C. DE PAULA / 036.714.191/0001-09
+
+25351.496151/2020-54 / 7726737
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1742621209
+
+--------------------------------------
+
+JESSICA DA SILVA RIBEIRO ME / 037.052.849/0001-19
+
+25351.500553/2020-61 / 7726922
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755849202
+
+--------------------------------------
+
+M S M SILVEIRA EIRELI / 036.697.121/0001-81
+
+25351.491070/2020-68 / 7726416
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1728373206
+
+--------------------------------------
+
+LUIZ ELIANDOS BEZERRA DE LIMA / 020.601.602/0001-01
+
+25351.488675/2020-71 / 7726402
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1722934201
+
+--------------------------------------
+
+FPUB COMERCIO DE MEDICAMENTOS LTDA / 037.068.950/0001-68
+
+25351.500551/2020-71 / 7726876
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755845200
+
+--------------------------------------
+
+E LUCENA DE ARAUJO FARMACIA LTDA / 035.771.465/0001-20
+
+25351.491590/2020-71 / 7726373
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1730437207
+
+--------------------------------------
+
+MENZEL COMERCIO DE MEDICAMENTOS LTDA / 036.966.507/0001-41
+
+25351.500569/2020-73 / 7726967
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755882204
+
+--------------------------------------
+
+CAMARA & SAMPAIO COMERCIO LTDA / 036.765.936/0001-50
+
+25351.496140/2020-74 / 7726495
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1742600206
+
+--------------------------------------
+
+FARMACIA SOUZA E BARCELLOS LTDA / 034.677.018/0001-44
+
+25351.496158/2020-76 / 7726615
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1742636207
+
+--------------------------------------
+
+MK MEDICAMENTOS / 035.589.224/0001-65
+
+25351.324976/2020-78 / 7727044
+
+70152 - AFE/AE - RECURSO ADMINISTRATIVO - FARMÁCIAS E DROGARIAS / 1555343204
+
+--------------------------------------
+
+NOVA FARMA COMERCIO VAREJISTA DE PRODUTOS FARMACEUTICOS SEM MANIPULACAO DE FORMULAS LTDA / 034.639.627/0002-90
+
+25351.491079/2020-79 / 7726447
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1728391204
+
+--------------------------------------
+
+DROGARIA MONTE SINAI LTDA / 005.491.729/0002-02
+
+25351.488876/2020-79 / 7726356
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1723640201
+
+--------------------------------------
+
+G V Medicamentos ltda / 035.626.120/0001-83
+
+25351.500045/2020-82 / 7726880
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1754002200
+
+--------------------------------------
+
+ALDO ELQUISSON VIEIRA DA SILVA / 034.887.065/0001-12
+
+25351.500567/2020-84 / 7726801
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755877208
+
+--------------------------------------
+
+Vital & Baraky Drogaria LTDA / 036.668.337/0001-19
+
+25351.363424/2020-85 / 7727058
+
+70152 - AFE/AE - RECURSO ADMINISTRATIVO - FARMÁCIAS E DROGARIAS / 1555738203
+
+--------------------------------------
+
+ISMR PRODUTOS E SERVICOS FARMACEUTICOS LTDA / 026.634.916/0004-30
+
+25351.496163/2020-89 / 7726663
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1742646204
+
+--------------------------------------
+
+T T LOPES ARAUJO / 034.783.980/0001-68
+
+25351.496161/2020-90 / 7726706
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1742642201
+
+--------------------------------------
+
+DROGARIA E PERFUMARIAVITORIA UNIAO LTDA / 034.979.143/0001-09
+
+25351.500558/2020-93 / 7726845
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755859200
+
+--------------------------------------
+
+IMPERIO FARMA LTDA / 037.245.513/0001-72
+
+25351.500565/2020-95 / 7726905
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1755873205
+
+--------------------------------------
+
+AZPT MEDICAMENTOS E PERFUMARIA LTDA / 012.509.749/0002-29
+
+25351.496154/2020-98 / 7726481
+
+733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1742628206

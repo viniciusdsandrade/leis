@@ -12,26 +12,21 @@ edicao: "157"
 fonte: "https://www.in.gov.br/web/dou/-/portaria-n-184-de-13-de-agosto-de-2019-210736824"
 sha256_html_fonte: 5b94e19ec47f99796ec1d94c46aa38761a68825b7f1b87d8195b2f8103055a5a
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # PORTARIA Nº 184, DE 13 DE AGOSTO DE 2019
 
-<div class="texto-dou"><p class="identifica"><strong class="dou-strong">PORTARIA Nº 184, DE 13 DE AGOSTO DE 2019</strong></p>
+**PORTARIA Nº 184, DE 13 DE AGOSTO DE 2019**
 
-<p class="ementa">Dispõe sobre o encerramento de serviços de assinaturas do Diário Oficial da União, versão eletrônica, em formato&nbsp;<em class="dou-em">pdf</em>, e dá outras providências.</p>
+Dispõe sobre o encerramento de serviços de assinaturas do Diário Oficial da União, versão eletrônica, em formato *pdf*, e dá outras providências.
 
-<p class="dou-paragraph"><strong class="dou-strong">O DIRETOR-GERAL DA IMPRENSA NACIONAL,</strong>no uso das atribuições que lhe confere o art. 5º, inciso II do Regimento Interno, aprovado pela Portaria nº 147, de 9 de março de 2006, da Ministra de Estado Chefe da Casa Civil da Presidência da República, resolve:</p>
+**O DIRETOR-GERAL DA IMPRENSA NACIONAL,**no uso das atribuições que lhe confere o art. 5º, inciso II do Regimento Interno, aprovado pela Portaria nº 147, de 9 de março de 2006, da Ministra de Estado Chefe da Casa Civil da Presidência da República, resolve:
 
-<p class="dou-paragraph">Art. 1º Encerrar o serviço de assinaturas do Diário Oficial da União, versão eletrônica, em formato&nbsp;<em class="dou-em">pdf</em>, a partir de 1º de janeiro de 2020.</p>
+**Art. 1º** Encerrar o serviço de assinaturas do Diário Oficial da União, versão eletrônica, em formato *pdf*, a partir de 1º de janeiro de 2020.
 
-<p class="dou-paragraph">Art. 2º As assinaturas de que trata o art. 1º serão comercializadas exclusivamente com periodicidade mensal até 30 de novembro de 2019.</p>
+**Art. 2º** As assinaturas de que trata o art. 1º serão comercializadas exclusivamente com periodicidade mensal até 30 de novembro de 2019.
 
-<p class="dou-paragraph">Parágrafo único: As assinaturas contratadas durante o último mês de comercialização, independente do dia, terão acesso ao serviço até 31 de dezembro de 2019.</p>
+Parágrafo único: As assinaturas contratadas durante o último mês de comercialização, independente do dia, terão acesso ao serviço até 31 de dezembro de 2019.
 
-<p class="dou-paragraph">Art. 3º Esta Portaria entra em vigor na data de sua publicação, ficando revogada a Portaria nº 333, de 10 de novembro de 2016, publicada no Diário Oficial da União de 11 de novembro de 2016, Seção 1, página 20.</p>
+**Art. 3º** Esta Portaria entra em vigor na data de sua publicação, ficando revogada a Portaria nº 333, de 10 de novembro de 2016, publicada no Diário Oficial da União de 11 de novembro de 2016, Seção 1, página 20.
 
-<p class="assina">PEDRO BERTONE</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
-
-
-&#32;&#32;&#32;&#32;&#32;&#32;
+PEDRO BERTONE

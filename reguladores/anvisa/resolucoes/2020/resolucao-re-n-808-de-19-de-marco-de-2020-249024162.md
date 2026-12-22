@@ -12,12 +12,937 @@ edicao: "55"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-808-de-19-de-marco-de-2020-249024162"
 sha256_html_fonte: f69293ab60dbf9c15642dc9839cc088f36f81bafc05808cc6083cb61fa4e2d50
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 808, DE 19 DE MARÇO DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE Nº 808, DE 19 DE MARÇO DE 2020</p><p class="dou-paragraph" >O Coordenador de Autorização de Funcionamento de Empresas, substituto, no uso das atribuições que lhe confere o art. 169, aliado ao art. 54, I, §1° do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC n° 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art. 1º. Cancelar, a pedido, a atividade/classe da Autorização de Funcionamento dos estabelecimentos Farmácias e Drogarias, constantes do anexo desta Resolução.</p><p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">DANIEL MARCOS PEREIRA DOURADO</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >EMPRESA: DROGARIA E MANIPULACAO MARTINS LTDA - EPP</p><p class="dou-paragraph" >ENDEREÇO: R DR. VALDIR COTRIN, Nº 126 - SALAS 1 e 2</p><p class="dou-paragraph" >BAIRRO: centro CEP: 88880000 - LAURO MULLER/SC</p><p class="dou-paragraph" >CNPJ: 05.476.388/0001-15</p><p class="dou-paragraph" >PROCESSO: 25351.243876/2014-01</p><p class="dou-paragraph" >AUTORIZ/MS: 7.17089-9</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >DISPENSAÇÃO DE PLANTAS MEDICINAIS: -</p><p class="dou-paragraph" >MANIPULAÇÃO DE PRODUTOS MAGISTRAIS: -</p><p class="dou-paragraph" >MANIPULAÇÃO DE PRODUTOS OFICINAIS: -</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: DROGARIA E PERFUMARIA CRISTINA LTDA</p><p class="dou-paragraph" >ENDEREÇO: AV. MANOEL JOAQUIM DE MELO, N. 798</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 39280000 - BURITIZEIRO/MG</p><p class="dou-paragraph" >CNPJ: 20.498.499/0008-92</p><p class="dou-paragraph" >PROCESSO: 25351.016720/2008-01</p><p class="dou-paragraph" >AUTORIZ/MS: 0.52320-5</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL-</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: DROGARIA E PERFUMARIA CRISTINA LTDA</p><p class="dou-paragraph" >ENDEREÇO: AV. RENATO AZEREDO-400</p><p class="dou-paragraph" >BAIRRO: BELA VISTA CEP: 35790000 - CURVELO/MG</p><p class="dou-paragraph" >CNPJ: 20.498.499/0010-07</p><p class="dou-paragraph" >PROCESSO: 25351.523554/2010-10</p><p class="dou-paragraph" >AUTORIZ/MS: 0.68951-1</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL-</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: drogaria e perfumaria cristina ltda</p><p class="dou-paragraph" >ENDEREÇO: av. dom pedro ii -394</p><p class="dou-paragraph" >BAIRRO: centro CEP: 35790000 - CURVELO/MG</p><p class="dou-paragraph" >CNPJ: 20.498.499/0015-11</p><p class="dou-paragraph" >PROCESSO: 25351.717449/2011-12</p><p class="dou-paragraph" >AUTORIZ/MS: 0.81233-1</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL-</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: DROGARIA E PERFUMARIA CRISTINA LTDA</p><p class="dou-paragraph" >ENDEREÇO: RUA SALVADOR ROBERTO Nº 1069</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 39260000 - VÁRZEA DA PALMA/MG</p><p class="dou-paragraph" >CNPJ: 20.498.499/0002-05</p><p class="dou-paragraph" >PROCESSO: 25351.215533/2002-13</p><p class="dou-paragraph" >AUTORIZ/MS: 0.14741-3</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: DROGARIA MOURA BARBOSA LTDA</p><p class="dou-paragraph" >ENDEREÇO: AVENIDA RIO BRANCO 23</p><p class="dou-paragraph" >BAIRRO: BOSQUE CEP: 37650000 - CAMANDUCAIA/MG</p><p class="dou-paragraph" >CNPJ: 09.462.186/0001-75</p><p class="dou-paragraph" >PROCESSO: 25351.742803/2013-17</p><p class="dou-paragraph" >AUTORIZ/MS: 7.07027-7</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >FRACIONAMENTO: -</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: LOPES E COSTA FARMACIA LTDA</p><p class="dou-paragraph" >ENDEREÇO: R ROBERTA MILENE CUNHA, 22, LOJAS 01 E 02</p><p class="dou-paragraph" >BAIRRO: GRANADA CEP: 38410627 - UBERLÂNDIA/MG</p><p class="dou-paragraph" >CNPJ: 34.485.663/0001-65</p><p class="dou-paragraph" >PROCESSO: 25351.537607/2019-18</p><p class="dou-paragraph" >AUTORIZ/MS: 7.67967-8</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: drogaria e perfumaria cristina ltda</p><p class="dou-paragraph" >ENDEREÇO: RUA CAPITÃO ESPERIDIÃO - 619</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 38770000 - JOÃO PINHEIRO/MG</p><p class="dou-paragraph" >CNPJ: 20.498.499/0016-00</p><p class="dou-paragraph" >PROCESSO: 25351.048328/2011-19</p><p class="dou-paragraph" >AUTORIZ/MS: 0.74165-8</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: drogaria E PERFUMARIA CRISTINA LTDA</p><p class="dou-paragraph" >ENDEREÇO: AV. MANOEL JOAQUIM DE MELO-328</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 39280000 - BURITIZEIRO/MG</p><p class="dou-paragraph" >CNPJ: 20.498.499/0007-01</p><p class="dou-paragraph" >PROCESSO: 25351.352084/2014-19</p><p class="dou-paragraph" >AUTORIZ/MS: 7.22155-1</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: FARMAVIP COM DE MEDIC E PERF LTDA</p><p class="dou-paragraph" >ENDEREÇO: AV PRESIDENTE TANCREDO DE ALEMIDA NEVES, 519</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 78300000 - TANGARÁ DA SERRA/MT</p><p class="dou-paragraph" >CNPJ: 07.680.145/0003-91</p><p class="dou-paragraph" >PROCESSO: 25351.790880/2010-22</p><p class="dou-paragraph" >AUTORIZ/MS: 0.73554-5</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: drogaria e perfumaria cristina ltda</p><p class="dou-paragraph" >ENDEREÇO: rua januaria, 548</p><p class="dou-paragraph" >BAIRRO: santo antonio CEP: 39270000 - PIRAPORA/MG</p><p class="dou-paragraph" >CNPJ: 20.498.499/0006-20</p><p class="dou-paragraph" >PROCESSO: 25351.290852/2006-23</p><p class="dou-paragraph" >AUTORIZ/MS: 0.46839-8</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL-</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: DROGARIA E PERFUMARIA CRISTINA LTDA</p><p class="dou-paragraph" >ENDEREÇO: RUA TREZE DE MAIO 568</p><p class="dou-paragraph" >BAIRRO: BOM JESUS CEP: 39270000 - PIRAPORA/MG</p><p class="dou-paragraph" >CNPJ: 20.498.499/0017-83</p><p class="dou-paragraph" >PROCESSO: 25351.819324/2016-31</p><p class="dou-paragraph" >AUTORIZ/MS: 7.43302-0</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL-</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: DROGARIA E PERFUMARIA CRISTINA LTDA</p><p class="dou-paragraph" >ENDEREÇO: AV. OLEGÁRIO MACIEL 127</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 38700122 - PATOS DE MINAS/MG</p><p class="dou-paragraph" >CNPJ: 20.498.499/0021-60</p><p class="dou-paragraph" >PROCESSO: 25351.548457/2015-36</p><p class="dou-paragraph" >AUTORIZ/MS: 7.41479-0</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: drogaria e perfumaria cristina ltda</p><p class="dou-paragraph" >ENDEREÇO: RUA MAJOR GOTE 693</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 38700001 - PATOS DE MINAS/MG</p><p class="dou-paragraph" >CNPJ: 20.498.499/0018-64</p><p class="dou-paragraph" >PROCESSO: 25351.160571/2015-38</p><p class="dou-paragraph" >AUTORIZ/MS: 7.36893-3</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: DROGARIA E PERFUMARIA CRISTINA LTDA</p><p class="dou-paragraph" >ENDEREÇO: RUA DOUTOR ANTÔNIO ALVARENGA Nº 97</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 39200000 - CORINTO/MG</p><p class="dou-paragraph" >CNPJ: 20.498.499/0003-88</p><p class="dou-paragraph" >PROCESSO: 25351.359863/2014-45</p><p class="dou-paragraph" >AUTORIZ/MS: 7.21716-3</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: GISIELI RODRIGUES DOS SANTOS</p><p class="dou-paragraph" >ENDEREÇO: AV TANCREDO NEVES 135 SALA 01</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 97753000 - CAPÃO DO CIPÓ/RS</p><p class="dou-paragraph" >CNPJ: 33.552.481/0001-05</p><p class="dou-paragraph" >PROCESSO: 25351.545562/2019-47</p><p class="dou-paragraph" >AUTORIZ/MS: 7.68141-0</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: DROGARIA E PERFUMARIA CRISTINA LTDA</p><p class="dou-paragraph" >ENDEREÇO: PRAÇA BENEDITO VALADARES Nº 209</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 35790000 - CURVELO/MG</p><p class="dou-paragraph" >CNPJ: 20.498.499/0004-69</p><p class="dou-paragraph" >PROCESSO: 25351.035102/2003-48</p><p class="dou-paragraph" >AUTORIZ/MS: 0.36632-4</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: ELUANE RIBEIRO LEAL - 98425307368</p><p class="dou-paragraph" >ENDEREÇO: RUA ARIMATEIA TITO, 239</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 64150000 - MATIAS OLÍMPIO/PI</p><p class="dou-paragraph" >CNPJ: 31.532.742/0001-91</p><p class="dou-paragraph" >PROCESSO: 25351.133191/2019-54</p><p class="dou-paragraph" >AUTORIZ/MS: 7.64091-1</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: DROGARIA E PERFUMARIA CRISTINA LTDA</p><p class="dou-paragraph" >ENDEREÇO: RUA SERGIPE 2300</p><p class="dou-paragraph" >BAIRRO: CRISTO REDENTOR CEP: 38700246 - PATOS DE MINAS/MG</p><p class="dou-paragraph" >CNPJ: 20.498.499/0019-45</p><p class="dou-paragraph" >PROCESSO: 25351.643823/2015-60</p><p class="dou-paragraph" >AUTORIZ/MS: 7.42040-8</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: CLODOALDO MARTINS MEDICAMENTOS - ME</p><p class="dou-paragraph" >ENDEREÇO: R JOAO DE CARVALHO 643 sala 01</p><p class="dou-paragraph" >BAIRRO: CAMPESTRE CEP: 88780000 - IMBITUBA/SC</p><p class="dou-paragraph" >CNPJ: 18.686.689/0002-04</p><p class="dou-paragraph" >PROCESSO: 25351.575089/2017-61</p><p class="dou-paragraph" >AUTORIZ/MS: 7.54869-3</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >DISPENSAÇÃO DE PLANTAS MEDICINAIS: -</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: A. JAOUHARI &amp; CIA LTDA - ME</p><p class="dou-paragraph" >ENDEREÇO: AVENIDA PORTUGAL Nº 559</p><p class="dou-paragraph" >BAIRRO: NAÇÕES CEP: 83820000 - FAZENDA RIO GRANDE/PR</p><p class="dou-paragraph" >CNPJ: 00.399.465/0001-67</p><p class="dou-paragraph" >PROCESSO: 25351.156234/2014-65</p><p class="dou-paragraph" >AUTORIZ/MS: 7.13425-3</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL-</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: DROGARIA E PERFUMARIA CRISTINA LTDA-FILIAL</p><p class="dou-paragraph" >ENDEREÇO: av. pio xii 572</p><p class="dou-paragraph" >BAIRRO: santos dumont CEP: 39270000 - PIRAPORA/MG</p><p class="dou-paragraph" >CNPJ: 20.498.499/0009-73</p><p class="dou-paragraph" >PROCESSO: 25351.191860/2010-74</p><p class="dou-paragraph" >AUTORIZ/MS: 0.66091-7</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: DROGARIA TRADIÇÃO UNIÃO LTDA ME</p><p class="dou-paragraph" >ENDEREÇO: AVENIDA JEQUITIBAS 1799</p><p class="dou-paragraph" >BAIRRO: JARDIM DAS PALMEIRAS CEP: 78552039 - SINOP/MT</p><p class="dou-paragraph" >CNPJ: 26.668.173/0001-76</p><p class="dou-paragraph" >PROCESSO: 25351.373428/2017-76</p><p class="dou-paragraph" >AUTORIZ/MS: 7.52851-7</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: drogaria e perfumaria cristina ltda</p><p class="dou-paragraph" >ENDEREÇO: av. jefferson gitirana - 630</p><p class="dou-paragraph" >BAIRRO: nova pirapora CEP: 39270000 - PIRAPORA/MG</p><p class="dou-paragraph" >CNPJ: 20.498.499/0013-50</p><p class="dou-paragraph" >PROCESSO: 25351.645167/2013-78</p><p class="dou-paragraph" >AUTORIZ/MS: 7.04059-9</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: IVONES BORSARI ME</p><p class="dou-paragraph" >ENDEREÇO: AVENIDA COLONIZADOR JOSE BIANCHINI, 1042</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 78535000 - MARCELÂNDIA/MT</p><p class="dou-paragraph" >CNPJ: 03.170.214/0002-85</p><p class="dou-paragraph" >PROCESSO: 25351.634732/2012-79</p><p class="dou-paragraph" >AUTORIZ/MS: 0.89172-1</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: drogaria e perfumaria cristina ltda</p><p class="dou-paragraph" >ENDEREÇO: av. olegário maciel - 757</p><p class="dou-paragraph" >BAIRRO: centro CEP: 38600000 - PARACATU/MG</p><p class="dou-paragraph" >CNPJ: 20.498.499/0014-30</p><p class="dou-paragraph" >PROCESSO: 25351.004073/2011-82</p><p class="dou-paragraph" >AUTORIZ/MS: 0.73744-1</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: DROGARIA E PERFUMARIA CRISTINA LTDA</p><p class="dou-paragraph" >ENDEREÇO: AVENIDA JEFFERSON GITIRANA, N. 1054A</p><p class="dou-paragraph" >BAIRRO: NOVA PIRAPORA CEP: 39270000 - PIRAPORA/MG</p><p class="dou-paragraph" >CNPJ: 20.498.499/0005-40</p><p class="dou-paragraph" >PROCESSO: 25351.290837/2006-85</p><p class="dou-paragraph" >AUTORIZ/MS: 0.46840-0</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL-</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: DROGARIA E pERFUMARIA CRISTINA LTDA</p><p class="dou-paragraph" >ENDEREÇO: RUA MAJOR GOTE 1170</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 38700001 - PATOS DE MINAS/MG</p><p class="dou-paragraph" >CNPJ: 20.498.499/0020-89</p><p class="dou-paragraph" >PROCESSO: 25351.548456/2015-91</p><p class="dou-paragraph" >AUTORIZ/MS: 7.41604-1</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: RAFAELA DE SOUZA GOUVEIA EIRELI ME</p><p class="dou-paragraph" >ENDEREÇO: rua josé bonifácio 193</p><p class="dou-paragraph" >BAIRRO: centro CEP: 14580000 - GUARÁ/SP</p><p class="dou-paragraph" >CNPJ: 24.018.284/0001-01</p><p class="dou-paragraph" >PROCESSO: 25351.866071/2016-94</p><p class="dou-paragraph" >AUTORIZ/MS: 7.43733-9</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >DISPENSAÇÃO DE PLANTAS MEDICINAIS: -</p><p class="dou-paragraph" >FRACIONAMENTO: -</p><p class="dou-paragraph" >MANIPULAÇÃO DE PRODUTOS MAGISTRAIS: -</p><p class="dou-paragraph" >MANIPULAÇÃO DE PRODUTOS OFICINAIS: -</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: COMÉRCIO DE MEDICAMENTOS BRAIR LTDA</p><p class="dou-paragraph" >ENDEREÇO: RUA OSVALDO ARANHA, 775</p><p class="dou-paragraph" >BAIRRO: CENTRO CEP: 95800000 - VENÂNCIO AIRES/RS</p><p class="dou-paragraph" >CNPJ: 88.212.113/0644-18</p><p class="dou-paragraph" >PROCESSO: 25351.259983/2017-96</p><p class="dou-paragraph" >AUTORIZ/MS: 7.51805-2</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >COMÉRCIO: ALIMENTOS PERMITIDOS</p><p class="dou-paragraph" >COMÉRCIO: CORRELATOS</p><p class="dou-paragraph" >COMÉRCIO: COSMÉTICOS</p><p class="dou-paragraph" >COMÉRCIO: PERFUMES</p><p class="dou-paragraph" >COMÉRCIO: PRODUTOS DE HIGIENE</p><p class="dou-paragraph" >DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:</p><p class="dou-paragraph" >DISPENSAÇÃO DE PLANTAS MEDICINAIS: -</p><p class="dou-paragraph" >PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: Bracco imaging do brasil importação e distribuição de medicamentos ltda</p><p class="dou-paragraph" >ENDEREÇO: avenida ol 3, 200 - modulo 03 - galpão 01</p><p class="dou-paragraph" >BAIRRO: parque duque CEP: 25085375 - RIO DE JANEIRO/RJ</p><p class="dou-paragraph" >CNPJ: 10.742.412/0005-84</p><p class="dou-paragraph" >PROCESSO: 25351.634087/2018-00</p><p class="dou-paragraph" >AUTORIZ/MS: P5L96X9284YW (8.17198-3)</p><p class="dou-paragraph" >ATIVIDADE/CLASSE:</p><p class="dou-paragraph" >ARMAZENAR: CORRELATOS</p><p class="dou-paragraph" >DISTRIBUIR: CORRELATOS</p><p class="dou-paragraph" >EXPEDIR: CORRELATOS</p><p class="dou-paragraph" >IMPORTAR: CORRELATOS</p><p class="dou-paragraph" >_ _ _ _ _ _ _ _ _ _ _ _</p><p class="dou-paragraph" >Total de Empresas: 31</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 808, DE 19 DE MARÇO DE 2020
 
+O Coordenador de Autorização de Funcionamento de Empresas, substituto, no uso das atribuições que lhe confere o art. 169, aliado ao art. 54, I, §1° do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC n° 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º.** Cancelar, a pedido, a atividade/classe da Autorização de Funcionamento dos estabelecimentos Farmácias e Drogarias, constantes do anexo desta Resolução.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+DANIEL MARCOS PEREIRA DOURADO
+
+## ANEXO
+
+EMPRESA: DROGARIA E MANIPULACAO MARTINS LTDA - EPP
+
+ENDEREÇO: R DR. VALDIR COTRIN, Nº 126 - SALAS 1 e 2
+
+BAIRRO: centro CEP: 88880000 - LAURO MULLER/SC
+
+CNPJ: 05.476.388/0001-15
+
+PROCESSO: 25351.243876/2014-01
+
+AUTORIZ/MS: 7.17089-9
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+DISPENSAÇÃO DE PLANTAS MEDICINAIS: -
+
+MANIPULAÇÃO DE PRODUTOS MAGISTRAIS: -
+
+MANIPULAÇÃO DE PRODUTOS OFICINAIS: -
+
+----------------------------------------------------
+
+EMPRESA: DROGARIA E PERFUMARIA CRISTINA LTDA
+
+ENDEREÇO: AV. MANOEL JOAQUIM DE MELO, N. 798
+
+BAIRRO: CENTRO CEP: 39280000 - BURITIZEIRO/MG
+
+CNPJ: 20.498.499/0008-92
+
+PROCESSO: 25351.016720/2008-01
+
+AUTORIZ/MS: 0.52320-5
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL-
+
+----------------------------------------------------
+
+EMPRESA: DROGARIA E PERFUMARIA CRISTINA LTDA
+
+ENDEREÇO: AV. RENATO AZEREDO-400
+
+BAIRRO: BELA VISTA CEP: 35790000 - CURVELO/MG
+
+CNPJ: 20.498.499/0010-07
+
+PROCESSO: 25351.523554/2010-10
+
+AUTORIZ/MS: 0.68951-1
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL-
+
+----------------------------------------------------
+
+EMPRESA: drogaria e perfumaria cristina ltda
+
+ENDEREÇO: av. dom pedro ii -394
+
+BAIRRO: centro CEP: 35790000 - CURVELO/MG
+
+CNPJ: 20.498.499/0015-11
+
+PROCESSO: 25351.717449/2011-12
+
+AUTORIZ/MS: 0.81233-1
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL-
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+----------------------------------------------------
+
+EMPRESA: DROGARIA E PERFUMARIA CRISTINA LTDA
+
+ENDEREÇO: RUA SALVADOR ROBERTO Nº 1069
+
+BAIRRO: CENTRO CEP: 39260000 - VÁRZEA DA PALMA/MG
+
+CNPJ: 20.498.499/0002-05
+
+PROCESSO: 25351.215533/2002-13
+
+AUTORIZ/MS: 0.14741-3
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+----------------------------------------------------
+
+EMPRESA: DROGARIA MOURA BARBOSA LTDA
+
+ENDEREÇO: AVENIDA RIO BRANCO 23
+
+BAIRRO: BOSQUE CEP: 37650000 - CAMANDUCAIA/MG
+
+CNPJ: 09.462.186/0001-75
+
+PROCESSO: 25351.742803/2013-17
+
+AUTORIZ/MS: 7.07027-7
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+FRACIONAMENTO: -
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+----------------------------------------------------
+
+EMPRESA: LOPES E COSTA FARMACIA LTDA
+
+ENDEREÇO: R ROBERTA MILENE CUNHA, 22, LOJAS 01 E 02
+
+BAIRRO: GRANADA CEP: 38410627 - UBERLÂNDIA/MG
+
+CNPJ: 34.485.663/0001-65
+
+PROCESSO: 25351.537607/2019-18
+
+AUTORIZ/MS: 7.67967-8
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+----------------------------------------------------
+
+EMPRESA: drogaria e perfumaria cristina ltda
+
+ENDEREÇO: RUA CAPITÃO ESPERIDIÃO - 619
+
+BAIRRO: CENTRO CEP: 38770000 - JOÃO PINHEIRO/MG
+
+CNPJ: 20.498.499/0016-00
+
+PROCESSO: 25351.048328/2011-19
+
+AUTORIZ/MS: 0.74165-8
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+----------------------------------------------------
+
+EMPRESA: drogaria E PERFUMARIA CRISTINA LTDA
+
+ENDEREÇO: AV. MANOEL JOAQUIM DE MELO-328
+
+BAIRRO: CENTRO CEP: 39280000 - BURITIZEIRO/MG
+
+CNPJ: 20.498.499/0007-01
+
+PROCESSO: 25351.352084/2014-19
+
+AUTORIZ/MS: 7.22155-1
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+----------------------------------------------------
+
+EMPRESA: FARMAVIP COM DE MEDIC E PERF LTDA
+
+ENDEREÇO: AV PRESIDENTE TANCREDO DE ALEMIDA NEVES, 519
+
+BAIRRO: CENTRO CEP: 78300000 - TANGARÁ DA SERRA/MT
+
+CNPJ: 07.680.145/0003-91
+
+PROCESSO: 25351.790880/2010-22
+
+AUTORIZ/MS: 0.73554-5
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+----------------------------------------------------
+
+EMPRESA: drogaria e perfumaria cristina ltda
+
+ENDEREÇO: rua januaria, 548
+
+BAIRRO: santo antonio CEP: 39270000 - PIRAPORA/MG
+
+CNPJ: 20.498.499/0006-20
+
+PROCESSO: 25351.290852/2006-23
+
+AUTORIZ/MS: 0.46839-8
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL-
+
+----------------------------------------------------
+
+EMPRESA: DROGARIA E PERFUMARIA CRISTINA LTDA
+
+ENDEREÇO: RUA TREZE DE MAIO 568
+
+BAIRRO: BOM JESUS CEP: 39270000 - PIRAPORA/MG
+
+CNPJ: 20.498.499/0017-83
+
+PROCESSO: 25351.819324/2016-31
+
+AUTORIZ/MS: 7.43302-0
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL-
+
+----------------------------------------------------
+
+EMPRESA: DROGARIA E PERFUMARIA CRISTINA LTDA
+
+ENDEREÇO: AV. OLEGÁRIO MACIEL 127
+
+BAIRRO: CENTRO CEP: 38700122 - PATOS DE MINAS/MG
+
+CNPJ: 20.498.499/0021-60
+
+PROCESSO: 25351.548457/2015-36
+
+AUTORIZ/MS: 7.41479-0
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+----------------------------------------------------
+
+EMPRESA: drogaria e perfumaria cristina ltda
+
+ENDEREÇO: RUA MAJOR GOTE 693
+
+BAIRRO: CENTRO CEP: 38700001 - PATOS DE MINAS/MG
+
+CNPJ: 20.498.499/0018-64
+
+PROCESSO: 25351.160571/2015-38
+
+AUTORIZ/MS: 7.36893-3
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+----------------------------------------------------
+
+EMPRESA: DROGARIA E PERFUMARIA CRISTINA LTDA
+
+ENDEREÇO: RUA DOUTOR ANTÔNIO ALVARENGA Nº 97
+
+BAIRRO: CENTRO CEP: 39200000 - CORINTO/MG
+
+CNPJ: 20.498.499/0003-88
+
+PROCESSO: 25351.359863/2014-45
+
+AUTORIZ/MS: 7.21716-3
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+----------------------------------------------------
+
+EMPRESA: GISIELI RODRIGUES DOS SANTOS
+
+ENDEREÇO: AV TANCREDO NEVES 135 SALA 01
+
+BAIRRO: CENTRO CEP: 97753000 - CAPÃO DO CIPÓ/RS
+
+CNPJ: 33.552.481/0001-05
+
+PROCESSO: 25351.545562/2019-47
+
+AUTORIZ/MS: 7.68141-0
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+----------------------------------------------------
+
+EMPRESA: DROGARIA E PERFUMARIA CRISTINA LTDA
+
+ENDEREÇO: PRAÇA BENEDITO VALADARES Nº 209
+
+BAIRRO: CENTRO CEP: 35790000 - CURVELO/MG
+
+CNPJ: 20.498.499/0004-69
+
+PROCESSO: 25351.035102/2003-48
+
+AUTORIZ/MS: 0.36632-4
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+----------------------------------------------------
+
+EMPRESA: ELUANE RIBEIRO LEAL - 98425307368
+
+ENDEREÇO: RUA ARIMATEIA TITO, 239
+
+BAIRRO: CENTRO CEP: 64150000 - MATIAS OLÍMPIO/PI
+
+CNPJ: 31.532.742/0001-91
+
+PROCESSO: 25351.133191/2019-54
+
+AUTORIZ/MS: 7.64091-1
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+----------------------------------------------------
+
+EMPRESA: DROGARIA E PERFUMARIA CRISTINA LTDA
+
+ENDEREÇO: RUA SERGIPE 2300
+
+BAIRRO: CRISTO REDENTOR CEP: 38700246 - PATOS DE MINAS/MG
+
+CNPJ: 20.498.499/0019-45
+
+PROCESSO: 25351.643823/2015-60
+
+AUTORIZ/MS: 7.42040-8
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+----------------------------------------------------
+
+EMPRESA: CLODOALDO MARTINS MEDICAMENTOS - ME
+
+ENDEREÇO: R JOAO DE CARVALHO 643 sala 01
+
+BAIRRO: CAMPESTRE CEP: 88780000 - IMBITUBA/SC
+
+CNPJ: 18.686.689/0002-04
+
+PROCESSO: 25351.575089/2017-61
+
+AUTORIZ/MS: 7.54869-3
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+DISPENSAÇÃO DE PLANTAS MEDICINAIS: -
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+----------------------------------------------------
+
+EMPRESA: A. JAOUHARI & CIA LTDA - ME
+
+ENDEREÇO: AVENIDA PORTUGAL Nº 559
+
+BAIRRO: NAÇÕES CEP: 83820000 - FAZENDA RIO GRANDE/PR
+
+CNPJ: 00.399.465/0001-67
+
+PROCESSO: 25351.156234/2014-65
+
+AUTORIZ/MS: 7.13425-3
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL-
+
+----------------------------------------------------
+
+EMPRESA: DROGARIA E PERFUMARIA CRISTINA LTDA-FILIAL
+
+ENDEREÇO: av. pio xii 572
+
+BAIRRO: santos dumont CEP: 39270000 - PIRAPORA/MG
+
+CNPJ: 20.498.499/0009-73
+
+PROCESSO: 25351.191860/2010-74
+
+AUTORIZ/MS: 0.66091-7
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+----------------------------------------------------
+
+EMPRESA: DROGARIA TRADIÇÃO UNIÃO LTDA ME
+
+ENDEREÇO: AVENIDA JEQUITIBAS 1799
+
+BAIRRO: JARDIM DAS PALMEIRAS CEP: 78552039 - SINOP/MT
+
+CNPJ: 26.668.173/0001-76
+
+PROCESSO: 25351.373428/2017-76
+
+AUTORIZ/MS: 7.52851-7
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+----------------------------------------------------
+
+EMPRESA: drogaria e perfumaria cristina ltda
+
+ENDEREÇO: av. jefferson gitirana - 630
+
+BAIRRO: nova pirapora CEP: 39270000 - PIRAPORA/MG
+
+CNPJ: 20.498.499/0013-50
+
+PROCESSO: 25351.645167/2013-78
+
+AUTORIZ/MS: 7.04059-9
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+----------------------------------------------------
+
+EMPRESA: IVONES BORSARI ME
+
+ENDEREÇO: AVENIDA COLONIZADOR JOSE BIANCHINI, 1042
+
+BAIRRO: CENTRO CEP: 78535000 - MARCELÂNDIA/MT
+
+CNPJ: 03.170.214/0002-85
+
+PROCESSO: 25351.634732/2012-79
+
+AUTORIZ/MS: 0.89172-1
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+----------------------------------------------------
+
+EMPRESA: drogaria e perfumaria cristina ltda
+
+ENDEREÇO: av. olegário maciel - 757
+
+BAIRRO: centro CEP: 38600000 - PARACATU/MG
+
+CNPJ: 20.498.499/0014-30
+
+PROCESSO: 25351.004073/2011-82
+
+AUTORIZ/MS: 0.73744-1
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+----------------------------------------------------
+
+EMPRESA: DROGARIA E PERFUMARIA CRISTINA LTDA
+
+ENDEREÇO: AVENIDA JEFFERSON GITIRANA, N. 1054A
+
+BAIRRO: NOVA PIRAPORA CEP: 39270000 - PIRAPORA/MG
+
+CNPJ: 20.498.499/0005-40
+
+PROCESSO: 25351.290837/2006-85
+
+AUTORIZ/MS: 0.46840-0
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL-
+
+----------------------------------------------------
+
+EMPRESA: DROGARIA E pERFUMARIA CRISTINA LTDA
+
+ENDEREÇO: RUA MAJOR GOTE 1170
+
+BAIRRO: CENTRO CEP: 38700001 - PATOS DE MINAS/MG
+
+CNPJ: 20.498.499/0020-89
+
+PROCESSO: 25351.548456/2015-91
+
+AUTORIZ/MS: 7.41604-1
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+----------------------------------------------------
+
+EMPRESA: RAFAELA DE SOUZA GOUVEIA EIRELI ME
+
+ENDEREÇO: rua josé bonifácio 193
+
+BAIRRO: centro CEP: 14580000 - GUARÁ/SP
+
+CNPJ: 24.018.284/0001-01
+
+PROCESSO: 25351.866071/2016-94
+
+AUTORIZ/MS: 7.43733-9
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+DISPENSAÇÃO DE PLANTAS MEDICINAIS: -
+
+FRACIONAMENTO: -
+
+MANIPULAÇÃO DE PRODUTOS MAGISTRAIS: -
+
+MANIPULAÇÃO DE PRODUTOS OFICINAIS: -
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+----------------------------------------------------
+
+EMPRESA: COMÉRCIO DE MEDICAMENTOS BRAIR LTDA
+
+ENDEREÇO: RUA OSVALDO ARANHA, 775
+
+BAIRRO: CENTRO CEP: 95800000 - VENÂNCIO AIRES/RS
+
+CNPJ: 88.212.113/0644-18
+
+PROCESSO: 25351.259983/2017-96
+
+AUTORIZ/MS: 7.51805-2
+
+ATIVIDADE/CLASSE:
+
+COMÉRCIO: ALIMENTOS PERMITIDOS
+
+COMÉRCIO: CORRELATOS
+
+COMÉRCIO: COSMÉTICOS
+
+COMÉRCIO: PERFUMES
+
+COMÉRCIO: PRODUTOS DE HIGIENE
+
+DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL:
+
+DISPENSAÇÃO DE PLANTAS MEDICINAIS: -
+
+PRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -
+
+----------------------------------------------------
+
+EMPRESA: Bracco imaging do brasil importação e distribuição de medicamentos ltda
+
+ENDEREÇO: avenida ol 3, 200 - modulo 03 - galpão 01
+
+BAIRRO: parque duque CEP: 25085375 - RIO DE JANEIRO/RJ
+
+CNPJ: 10.742.412/0005-84
+
+PROCESSO: 25351.634087/2018-00
+
+AUTORIZ/MS: P5L96X9284YW (8.17198-3)
+
+ATIVIDADE/CLASSE:
+
+ARMAZENAR: CORRELATOS
+
+DISTRIBUIR: CORRELATOS
+
+EXPEDIR: CORRELATOS
+
+IMPORTAR: CORRELATOS
+
+\_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_
+
+Total de Empresas: 31

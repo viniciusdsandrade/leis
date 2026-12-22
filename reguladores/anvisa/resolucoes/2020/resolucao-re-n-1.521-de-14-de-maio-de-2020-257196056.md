@@ -12,12 +12,159 @@ edicao: "93"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-1.521-de-14-de-maio-de-2020-257196056"
 sha256_html_fonte: 3f972108824de67024940dc44b1f488bbbdad1008e43fb53bcd6f3023c5343c8
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE nº 1.521, DE 14 DE MAIO DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE nº 1.521, DE 14 DE MAIO DE 2020</p><p class="dou-paragraph" >O Gerente-Geral de Medicamentos e Produtos Biológicos, no uso das atribuições que lhe confere o art. 130, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art. 1º Cancelar o registro sanitário de medicamentos, produtos biológicos e insumos farmacêuticos, ou de apresentações, conforme anexo;</p><p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor a partir da data de sua publicação.</p><p class="assina">GUSTAVO MENDES LIMA SANTOS</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >NOME DA EMPRESA CNPJ</p><p class="dou-paragraph" >PRINCIPIO(S) ATIVO(S)</p><p class="dou-paragraph" >NOME DO MEDICAMENTO NUMERO DO PROCESSO VENCIMENTO DO REGISTRO</p><p class="dou-paragraph" >ASSUNTO DA PETIÇÃO EXPEDIENTE</p><p class="dou-paragraph" >NUMERO DE REGISTRO VALIDADE</p><p class="dou-paragraph" >APRESENTAÇÃO DO PRODUTO</p><p class="dou-paragraph" >PRINCIPIO(S) ATIVO(S)</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >ELI LILLY DO BRASIL LTDA 43940618000144</p><p class="dou-paragraph" >OLARATUMABE</p><p class="dou-paragraph" >Lartruvo 25351.095920/2017-04 12/2027</p><p class="dou-paragraph" >1652 PRODUTO BIOLÓGICO - CANCELAMENTO DE REGISTRO DO MEDICAMENTO 1250229/20-4</p><p class="dou-paragraph" >1.1260.0197.001-7 24 Meses</p><p class="dou-paragraph" >500 MG SOL INJ CT FA VD INC X 50 ML</p><p class="dou-paragraph" >1.1260.0197.002-5 24 Meses</p><p class="dou-paragraph" >190 MG SOL INJ CT FA VD INC X 19 ML</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >INSTITUTO BIOCHIMICO INDÚSTRIA FARMACÊUTICA LTDA 33258401000103</p><p class="dou-paragraph" >CEMAX 25351.025115/01-85 08/2027</p><p class="dou-paragraph" >10087 SIMILARES - CANCELAMENTO DE REGISTRO DO MEDICAMENTO - ANVISA 1412964/20-7</p><p class="dou-paragraph" >1.0063.0189.001-8 24 Meses</p><p class="dou-paragraph" >500 MG PO LIOF CT FA VD INC + AMP DIL X 1,5 ML</p><p class="dou-paragraph" >CEFEPIMA</p><p class="dou-paragraph" >1.0063.0189.002-6 24 Meses</p><p class="dou-paragraph" >1,0 G PO SOL INJ CT FA VD INC + AMP DIL X 3,0 ML</p><p class="dou-paragraph" >CLORIDRATO DE CEFEPIMA</p><p class="dou-paragraph" >1.0063.0189.003-4 24 Meses</p><p class="dou-paragraph" >2,0 G PO SOL INJ CT FA VD INC</p><p class="dou-paragraph" >CLORIDRATO DE CEFEPIMA</p><p class="dou-paragraph" >1.0063.0189.004-2 24 Meses</p><p class="dou-paragraph" >1,0 G PÓ SOL INJ CX 50 FA VD INC</p><p class="dou-paragraph" >CLORIDRATO DE CEFEPIMA</p><p class="dou-paragraph" >1.0063.0189.005-0 24 Meses</p><p class="dou-paragraph" >2,0 G PÓ SOL INJ CX 50 FA VD INC</p><p class="dou-paragraph" >CLORIDRATO DE CEFEPIMA</p><p class="dou-paragraph" >1.0063.0189.006-9 24 Meses</p><p class="dou-paragraph" >1,0 G PÓ SOL INJ CX 50 FA VD INC + 50 AMP DIL X 3,0 ML</p><p class="dou-paragraph" >CLORIDRATO DE CEFEPIMA</p><p class="dou-paragraph" >1.0063.0189.007-7 24 Meses</p><p class="dou-paragraph" >1,0 G PO SOL INJ CT FA VD INC + 01 BOLSA PLAS FLEX X 100ML (SIST FECH) (EMB HOSP)</p><p class="dou-paragraph" >CLORIDRATO DE CEFEPIMA</p><p class="dou-paragraph" >1.0063.0189.008-5 24 Meses</p><p class="dou-paragraph" >1,0 G PO SOL INJ CX 10 FA VD INC + 10 BOLSAS PLAS FLEX X 100ML (SIST FECH) (EMB HOSP)</p><p class="dou-paragraph" >CLORIDRATO DE CEFEPIMA</p><p class="dou-paragraph" >1.0063.0189.009-3 24 Meses</p><p class="dou-paragraph" >1,0 G PO SOL INJ CX 50 FA VD INC + 50 BOLSAS PLAS FLEX X 100ML (SIST FECH) (EMB HOSP)</p><p class="dou-paragraph" >CLORIDRATO DE CEFEPIMA</p><p class="dou-paragraph" >1.0063.0189.010-7 24 Meses</p><p class="dou-paragraph" >2,0 G PO SOL INJ CT FA VD INC + BOLSA PLAS FLEX X 100ML (SIST FECH) (EMB HOSP)</p><p class="dou-paragraph" >CLORIDRATO DE CEFEPIMA</p><p class="dou-paragraph" >1.0063.0189.011-5 24 Meses</p><p class="dou-paragraph" >2,0 G PO SOL INJ CX 10 FA VD INC + 10 BOLSAS PLAS FLEX X 100ML (SIST FECH) (EMB HOSP)</p><p class="dou-paragraph" >CLORIDRATO DE CEFEPIMA</p><p class="dou-paragraph" >1.0063.0189.012-3 24 Meses</p><p class="dou-paragraph" >2,0 G PO SOL INJ CX 50 FA VD INC + 50 BOLSAS PLAS FLEX X 100ML (SIST FECH) (EMB HOSP)</p><p class="dou-paragraph" >CLORIDRATO DE CEFEPIMA</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >JANSSEN-CILAG FARMACÊUTICA LTDA 51780468000187</p><p class="dou-paragraph" >NIZORAL 25991.004907/80 06/2030</p><p class="dou-paragraph" >10084 MEDICAMENTO NOVO - CANCELAMENTO DE REGISTRO DA APRESENTAÇÃO - ANVISA 1302175/20-3</p><p class="dou-paragraph" >1.1236.0016.001-8 Ano(s)</p><p class="dou-paragraph" >COM CX BL X 10</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >SANOFI MEDLEY FARMACÊUTICA LTDA. 10588595001092</p><p class="dou-paragraph" >Toxóide pertussis + Hemaglutinina Filamentosa + FÍMBRIAS + Pertactina + Toxóide diftérico + Toxóide Tetânico</p><p class="dou-paragraph" >VACINA ADSORVIDA DIFTERIA, TÉTANO E PERTUSIS (ACELULAR) 25351.190156/2019-32 12/2028</p><p class="dou-paragraph" >1613 PRODUTO BIOLÓGICO - CANCELAMENTO DE REGISTRO DA APRESENTAÇÃO DO MEDICAMENTO 0893420/20-7</p><p class="dou-paragraph" >1.8326.0346.003-2 36 Meses</p><p class="dou-paragraph" >1 DOSE IMU SUS INJ CT AMP VD TRANS X 0,5ML</p><p class="dou-paragraph" >1.8326.0346.004-0 36 Meses</p><p class="dou-paragraph" >1 DOSE IMU SUS INJ CT 5 AMP VD TRANS X 0,5ML</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE nº 1.521, DE 14 DE MAIO DE 2020
 
+O Gerente-Geral de Medicamentos e Produtos Biológicos, no uso das atribuições que lhe confere o art. 130, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º** Cancelar o registro sanitário de medicamentos, produtos biológicos e insumos farmacêuticos, ou de apresentações, conforme anexo;
+
+**Art. 2º** Esta Resolução entra em vigor a partir da data de sua publicação.
+
+GUSTAVO MENDES LIMA SANTOS
+
+## ANEXO
+
+NOME DA EMPRESA CNPJ
+
+PRINCIPIO(S) ATIVO(S)
+
+NOME DO MEDICAMENTO NUMERO DO PROCESSO VENCIMENTO DO REGISTRO
+
+ASSUNTO DA PETIÇÃO EXPEDIENTE
+
+NUMERO DE REGISTRO VALIDADE
+
+APRESENTAÇÃO DO PRODUTO
+
+PRINCIPIO(S) ATIVO(S)
+
+----------------------------
+
+ELI LILLY DO BRASIL LTDA 43940618000144
+
+OLARATUMABE
+
+Lartruvo 25351.095920/2017-04 12/2027
+
+1652 PRODUTO BIOLÓGICO - CANCELAMENTO DE REGISTRO DO MEDICAMENTO 1250229/20-4
+
+1.1260.0197.001-7 24 Meses
+
+500 MG SOL INJ CT FA VD INC X 50 ML
+
+1.1260.0197.002-5 24 Meses
+
+190 MG SOL INJ CT FA VD INC X 19 ML
+
+----------------------------
+
+INSTITUTO BIOCHIMICO INDÚSTRIA FARMACÊUTICA LTDA 33258401000103
+
+CEMAX 25351.025115/01-85 08/2027
+
+10087 SIMILARES - CANCELAMENTO DE REGISTRO DO MEDICAMENTO - ANVISA 1412964/20-7
+
+1.0063.0189.001-8 24 Meses
+
+500 MG PO LIOF CT FA VD INC + AMP DIL X 1,5 ML
+
+CEFEPIMA
+
+1.0063.0189.002-6 24 Meses
+
+1,0 G PO SOL INJ CT FA VD INC + AMP DIL X 3,0 ML
+
+CLORIDRATO DE CEFEPIMA
+
+1.0063.0189.003-4 24 Meses
+
+2,0 G PO SOL INJ CT FA VD INC
+
+CLORIDRATO DE CEFEPIMA
+
+1.0063.0189.004-2 24 Meses
+
+1,0 G PÓ SOL INJ CX 50 FA VD INC
+
+CLORIDRATO DE CEFEPIMA
+
+1.0063.0189.005-0 24 Meses
+
+2,0 G PÓ SOL INJ CX 50 FA VD INC
+
+CLORIDRATO DE CEFEPIMA
+
+1.0063.0189.006-9 24 Meses
+
+1,0 G PÓ SOL INJ CX 50 FA VD INC + 50 AMP DIL X 3,0 ML
+
+CLORIDRATO DE CEFEPIMA
+
+1.0063.0189.007-7 24 Meses
+
+1,0 G PO SOL INJ CT FA VD INC + 01 BOLSA PLAS FLEX X 100ML (SIST FECH) (EMB HOSP)
+
+CLORIDRATO DE CEFEPIMA
+
+1.0063.0189.008-5 24 Meses
+
+1,0 G PO SOL INJ CX 10 FA VD INC + 10 BOLSAS PLAS FLEX X 100ML (SIST FECH) (EMB HOSP)
+
+CLORIDRATO DE CEFEPIMA
+
+1.0063.0189.009-3 24 Meses
+
+1,0 G PO SOL INJ CX 50 FA VD INC + 50 BOLSAS PLAS FLEX X 100ML (SIST FECH) (EMB HOSP)
+
+CLORIDRATO DE CEFEPIMA
+
+1.0063.0189.010-7 24 Meses
+
+2,0 G PO SOL INJ CT FA VD INC + BOLSA PLAS FLEX X 100ML (SIST FECH) (EMB HOSP)
+
+CLORIDRATO DE CEFEPIMA
+
+1.0063.0189.011-5 24 Meses
+
+2,0 G PO SOL INJ CX 10 FA VD INC + 10 BOLSAS PLAS FLEX X 100ML (SIST FECH) (EMB HOSP)
+
+CLORIDRATO DE CEFEPIMA
+
+1.0063.0189.012-3 24 Meses
+
+2,0 G PO SOL INJ CX 50 FA VD INC + 50 BOLSAS PLAS FLEX X 100ML (SIST FECH) (EMB HOSP)
+
+CLORIDRATO DE CEFEPIMA
+
+----------------------------
+
+JANSSEN-CILAG FARMACÊUTICA LTDA 51780468000187
+
+NIZORAL 25991.004907/80 06/2030
+
+10084 MEDICAMENTO NOVO - CANCELAMENTO DE REGISTRO DA APRESENTAÇÃO - ANVISA 1302175/20-3
+
+1.1236.0016.001-8 Ano(s)
+
+COM CX BL X 10
+
+----------------------------
+
+SANOFI MEDLEY FARMACÊUTICA LTDA. 10588595001092
+
+Toxóide pertussis + Hemaglutinina Filamentosa + FÍMBRIAS + Pertactina + Toxóide diftérico + Toxóide Tetânico
+
+VACINA ADSORVIDA DIFTERIA, TÉTANO E PERTUSIS (ACELULAR) 25351.190156/2019-32 12/2028
+
+1613 PRODUTO BIOLÓGICO - CANCELAMENTO DE REGISTRO DA APRESENTAÇÃO DO MEDICAMENTO 0893420/20-7
+
+1.8326.0346.003-2 36 Meses
+
+1 DOSE IMU SUS INJ CT AMP VD TRANS X 0,5ML
+
+1.8326.0346.004-0 36 Meses
+
+1 DOSE IMU SUS INJ CT 5 AMP VD TRANS X 0,5ML

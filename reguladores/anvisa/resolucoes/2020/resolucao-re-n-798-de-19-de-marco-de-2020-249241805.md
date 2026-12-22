@@ -12,12 +12,209 @@ edicao: "56"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-798-de-19-de-marco-de-2020-249241805"
 sha256_html_fonte: 5f7e26b05ca9302a99196b1bfe1d76223b1191d3ee224af60419067170df9c33
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE nº 798, de 19 de março de 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE nº 798, de 19 de março de 2020</p><p class="dou-paragraph" >O Gerente-Geral de Medicamentos e Produtos Biológicos, no uso das atribuições que lhe confere o art. 130, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art. 1º Publicar a aprovação condicional das petições secundárias de medicamentos similares, genéricos e novos, sob os números de expedientes constantes no anexo desta Resolução, nos termos do art. 17-A, §§ 3º e 4º, da Lei nº 6.360, de 23 de setembro de 1976, alterada pelos arts. 2º e 4º da Lei n° 13.411, de 28 de dezembro de 2016, e arts. 4º, 7º e 16, da Resolução de Diretoria Colegiada - RDC nº 219, de 27 de fevereiro de 2018.</p><p class="dou-paragraph" >Art. 2º Este ato administrativo decorre do atendimento integral pelas empresas detentoras dos registros, ao disposto no art. 7º e seus incisos, da Resolução de Diretoria Colegiada - RDC nº 219, de 27 de fevereiro de 2018.</p><p class="dou-paragraph" >Art. 3º A aprovação condicional das petições secundárias objeto desta resolução é restrita ao assunto protocolado, não resultando em manifestação diversa da peticionada, e considera estritamente a condição já registrada, não aprovando nenhuma alteração da condição registrada que possa estar informada nos documentos que instruem a petição secundária.</p><p class="dou-paragraph" >Art. 4º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">GUSTAVO MENDES LIMA SANTOS</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >NOME DA EMPRESA</p><p class="dou-paragraph" >NOME DO MEDICAMENTO NÚMERO DO PROCESSO</p><p class="dou-paragraph" >EXPEDIENTE PETIÇÃO 2ª ASSUNTO DA PETIÇÃO 2ª</p><p class="dou-paragraph" >EXPEDIENTE PETIÇÃO CLONE ASSUNTO PETIÇÃO CLONE</p><p class="dou-paragraph" >(ASSUNTO PETIÇÃO MATRIZ - EXPEDIENTE MATRIZ - PROCESSO MATRIZ)</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >CIMED INDÚSTRIA DE MEDICAMENTOS LTDA</p><p class="dou-paragraph" >MALEATO DE DEXCLORFENIRAMINA + BETAMETASONA 25351429210200540</p><p class="dou-paragraph" >1236373191 GENÉRICO - Ampliação dos limites de especificação</p><p class="dou-paragraph" >DEXMINE 25351585155201620</p><p class="dou-paragraph" >1948516196 SIMILAR - Modificação Pós-Registro - CLONE</p><p class="dou-paragraph" >(Ampliação dos limites de especificação - 1236373191 - 25351429210200540)</p><p class="dou-paragraph" >DEXMINE 25351192931200246</p><p class="dou-paragraph" >1913262190 SIMILAR - Ampliação dos limites de especificação</p><p class="dou-paragraph" >MALEATO DE DEXCLORFENIRAMINA + BETAMETASONA 25351238888201759</p><p class="dou-paragraph" >1997868195 GENÉRICO - Modificação Pós-Registro - CLONE</p><p class="dou-paragraph" >(Ampliação dos limites de especificação - 1913262190 - 25351192931200246)</p><p class="dou-paragraph" >MALEATO DE DEXCLORFENIRAMINA 25351006921200892</p><p class="dou-paragraph" >1913156199 RDC 73/2016 - GENÉRICO - Ampliação dos limites de especificação</p><p class="dou-paragraph" >CIMEGRIPE 253510156540052</p><p class="dou-paragraph" >1303299192 SIMILAR - Ampliação dos limites de especificação</p><p class="dou-paragraph" >METFORMED 25351163803200295</p><p class="dou-paragraph" >1828970193 SIMILAR - Exclusão de um teste ou método obsoleto</p><p class="dou-paragraph" >DIPROZIL 25351554818200773</p><p class="dou-paragraph" >1904677194 SIMILAR - Ampliação dos limites de especificação</p><p class="dou-paragraph" >ALIVPRESS 25351823512201068</p><p class="dou-paragraph" >1915370198 SIMILAR - Exclusão de um teste ou método obsoleto</p><p class="dou-paragraph" >CETOCONAZOL 25351095417200697</p><p class="dou-paragraph" >1948629194 GENÉRICO - Ampliação dos limites de especificação</p><p class="dou-paragraph" >CLEARTOP 25351160688200540</p><p class="dou-paragraph" >1948635199 SIMILAR - Ampliação dos limites de especificação</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >1FARMA INDUSTRIA FARMACEUTICA LTDA</p><p class="dou-paragraph" >MALEATO DE DEXCLORFENIRAMINA + BETAMETASONA 25351587942201614</p><p class="dou-paragraph" >1942132190 GENÉRICO - Modificação Pós-Registro - CLONE</p><p class="dou-paragraph" >(Ampliação dos limites de especificação - 1236373191 - 25351429210200540)</p><p class="dou-paragraph" >MALEATO DE DEXCLORFENIRAMINA + BETAMETASONA 25351238887201712</p><p class="dou-paragraph" >2023227196 GENÉRICO - Modificação Pós-Registro - CLONE</p><p class="dou-paragraph" >(Ampliação dos limites de especificação - 1913262190 - 25351192931200246)</p><p class="dou-paragraph" >CLORIDRATO DE METFORMINA 25351699253201481</p><p class="dou-paragraph" >1942136192 GENÉRICO - Modificação Pós-Registro - CLONE</p><p class="dou-paragraph" >(Exclusão de um teste ou método obsoleto - 1828970193 - 25351163803200295)</p><p class="dou-paragraph" >cetoconazol 25351091939201772</p><p class="dou-paragraph" >2098721198 GENÉRICO - Modificação Pós-Registro - CLONE</p><p class="dou-paragraph" >(Ampliação dos limites de especificação - 1948629194 - 25351095417200697)</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >LABORATÓRIO TEUTO BRASILEIRO S/A</p><p class="dou-paragraph" >CLORIDRATO DE CLINDAMICINA 25351144362200575</p><p class="dou-paragraph" >1292173194 GENÉRICO - Inclusão de novo fabricante do IFA</p><p class="dou-paragraph" >1292180197 GENÉRICO - Mudança maior de método analítico</p><p class="dou-paragraph" >CLINDAMIN-C 25351747375201491</p><p class="dou-paragraph" >1966675196 SIMILAR - Modificação Pós-Registro - CLONE</p><p class="dou-paragraph" >(Inclusão de novo fabricante do IFA - 1292173194 - 25351144362200575)</p><p class="dou-paragraph" >1966673190 SIMILAR - Modificação Pós-Registro - CLONE</p><p class="dou-paragraph" >(Mudança maior de método analítico - 1292180197 - 25351144362200575)</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >BOEHRINGER INGELHEIM DO BRASIL QUÍMICA E FARMACÊUTICA LTDA.</p><p class="dou-paragraph" >DUOVENT 2500100363681</p><p class="dou-paragraph" >1829357193 NOVO - Exclusão de um teste ou método obsoleto</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >SANVAL COMÉRCIO E INDÚSTRIA LTDA</p><p class="dou-paragraph" >CLORIDRATO DE METFORMINA 25351138873201872</p><p class="dou-paragraph" >2023225190 GENÉRICO - Modificação Pós-Registro - CLONE</p><p class="dou-paragraph" >(Exclusão de um teste ou método obsoleto - 1828970193 - 25351163803200295)</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >EUROFARMA LABORATÓRIOS S.A.</p><p class="dou-paragraph" >FILINAR G 25351126001201165</p><p class="dou-paragraph" >1917364194 NOVO - Ampliação dos limites de especificação</p><p class="dou-paragraph" >1829243197 NOVO - Mudança maior de método analítico</p><p class="dou-paragraph" >0792140193 NOVO - Inclusão de novo fabricante do IFA</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >MYLAN LABORATORIOS LTDA</p><p class="dou-paragraph" >DISMUCAL 25351633337201703</p><p class="dou-paragraph" >2071739193 SIMILAR - Modificação Pós-Registro - CLONE</p><p class="dou-paragraph" >(Ampliação dos limites de especificação - 1917364194 - 25351126001201165)</p><p class="dou-paragraph" >2039569198 SIMILAR - Modificação Pós-Registro - CLONE</p><p class="dou-paragraph" >(Mudança maior de método analítico - 1829243197 - 25351126001201165)</p><p class="dou-paragraph" >2021410193 SIMILAR - Modificação Pós-Registro - CLONE</p><p class="dou-paragraph" >(Inclusão de novo fabricante do IFA - 0792140193 - 25351126001201165)</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >ANTIBIÓTICOS DO BRASIL LTDA</p><p class="dou-paragraph" >TOBRAMINA 25351042469200580</p><p class="dou-paragraph" >1928976196 NOVO - Substituição de local de fabricação de medicamento estéril</p><p class="dou-paragraph" >1928970197 NOVO - Inclusão de novo fabricante do IFA</p><p class="dou-paragraph" >DOBUTREX 25351065607200418</p><p class="dou-paragraph" >1928963194 NOVO - Alteração maior de produção do IFA</p><p class="dou-paragraph" >cloridrato de dobutamina 25351944617201655</p><p class="dou-paragraph" >1973451194 GENÉRICO - Modificação Pós-Registro - CLONE</p><p class="dou-paragraph" >(Alteração maior de produção do IFA - 1928963194 - 25351065607200418)</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >BEKER PRODUTOS FÁRMACO HOSPITALARES LTDA</p><p class="dou-paragraph" >cloridrato de dobutamina 25351768337201553</p><p class="dou-paragraph" >2022215197 GENÉRICO - Modificação Pós-Registro - CLONE</p><p class="dou-paragraph" >(Alteração maior de produção do IFA - 1928963194 - 25351065607200418)</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE nº 798, de 19 de março de 2020
 
+O Gerente-Geral de Medicamentos e Produtos Biológicos, no uso das atribuições que lhe confere o art. 130, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º** Publicar a aprovação condicional das petições secundárias de medicamentos similares, genéricos e novos, sob os números de expedientes constantes no anexo desta Resolução, nos termos do art. 17-A, §§ 3º e 4º, da Lei nº 6.360, de 23 de setembro de 1976, alterada pelos arts. 2º e 4º da Lei n° 13.411, de 28 de dezembro de 2016, e arts. 4º, 7º e 16, da Resolução de Diretoria Colegiada - RDC nº 219, de 27 de fevereiro de 2018.
+
+**Art. 2º** Este ato administrativo decorre do atendimento integral pelas empresas detentoras dos registros, ao disposto no art. 7º e seus incisos, da Resolução de Diretoria Colegiada - RDC nº 219, de 27 de fevereiro de 2018.
+
+**Art. 3º** A aprovação condicional das petições secundárias objeto desta resolução é restrita ao assunto protocolado, não resultando em manifestação diversa da peticionada, e considera estritamente a condição já registrada, não aprovando nenhuma alteração da condição registrada que possa estar informada nos documentos que instruem a petição secundária.
+
+**Art. 4º** Esta Resolução entra em vigor na data de sua publicação.
+
+GUSTAVO MENDES LIMA SANTOS
+
+## ANEXO
+
+NOME DA EMPRESA
+
+NOME DO MEDICAMENTO NÚMERO DO PROCESSO
+
+EXPEDIENTE PETIÇÃO 2ª ASSUNTO DA PETIÇÃO 2ª
+
+EXPEDIENTE PETIÇÃO CLONE ASSUNTO PETIÇÃO CLONE
+
+(ASSUNTO PETIÇÃO MATRIZ - EXPEDIENTE MATRIZ - PROCESSO MATRIZ)
+
+----------------------------
+
+CIMED INDÚSTRIA DE MEDICAMENTOS LTDA
+
+MALEATO DE DEXCLORFENIRAMINA + BETAMETASONA 25351429210200540
+
+1236373191 GENÉRICO - Ampliação dos limites de especificação
+
+DEXMINE 25351585155201620
+
+1948516196 SIMILAR - Modificação Pós-Registro - CLONE
+
+(Ampliação dos limites de especificação - 1236373191 - 25351429210200540)
+
+DEXMINE 25351192931200246
+
+1913262190 SIMILAR - Ampliação dos limites de especificação
+
+MALEATO DE DEXCLORFENIRAMINA + BETAMETASONA 25351238888201759
+
+1997868195 GENÉRICO - Modificação Pós-Registro - CLONE
+
+(Ampliação dos limites de especificação - 1913262190 - 25351192931200246)
+
+MALEATO DE DEXCLORFENIRAMINA 25351006921200892
+
+1913156199 RDC 73/2016 - GENÉRICO - Ampliação dos limites de especificação
+
+CIMEGRIPE 253510156540052
+
+1303299192 SIMILAR - Ampliação dos limites de especificação
+
+METFORMED 25351163803200295
+
+1828970193 SIMILAR - Exclusão de um teste ou método obsoleto
+
+DIPROZIL 25351554818200773
+
+1904677194 SIMILAR - Ampliação dos limites de especificação
+
+ALIVPRESS 25351823512201068
+
+1915370198 SIMILAR - Exclusão de um teste ou método obsoleto
+
+CETOCONAZOL 25351095417200697
+
+1948629194 GENÉRICO - Ampliação dos limites de especificação
+
+CLEARTOP 25351160688200540
+
+1948635199 SIMILAR - Ampliação dos limites de especificação
+
+----------------------------
+
+1FARMA INDUSTRIA FARMACEUTICA LTDA
+
+MALEATO DE DEXCLORFENIRAMINA + BETAMETASONA 25351587942201614
+
+1942132190 GENÉRICO - Modificação Pós-Registro - CLONE
+
+(Ampliação dos limites de especificação - 1236373191 - 25351429210200540)
+
+MALEATO DE DEXCLORFENIRAMINA + BETAMETASONA 25351238887201712
+
+2023227196 GENÉRICO - Modificação Pós-Registro - CLONE
+
+(Ampliação dos limites de especificação - 1913262190 - 25351192931200246)
+
+CLORIDRATO DE METFORMINA 25351699253201481
+
+1942136192 GENÉRICO - Modificação Pós-Registro - CLONE
+
+(Exclusão de um teste ou método obsoleto - 1828970193 - 25351163803200295)
+
+cetoconazol 25351091939201772
+
+2098721198 GENÉRICO - Modificação Pós-Registro - CLONE
+
+(Ampliação dos limites de especificação - 1948629194 - 25351095417200697)
+
+----------------------------
+
+LABORATÓRIO TEUTO BRASILEIRO S/A
+
+CLORIDRATO DE CLINDAMICINA 25351144362200575
+
+1292173194 GENÉRICO - Inclusão de novo fabricante do IFA
+
+1292180197 GENÉRICO - Mudança maior de método analítico
+
+CLINDAMIN-C 25351747375201491
+
+1966675196 SIMILAR - Modificação Pós-Registro - CLONE
+
+(Inclusão de novo fabricante do IFA - 1292173194 - 25351144362200575)
+
+1966673190 SIMILAR - Modificação Pós-Registro - CLONE
+
+(Mudança maior de método analítico - 1292180197 - 25351144362200575)
+
+----------------------------
+
+BOEHRINGER INGELHEIM DO BRASIL QUÍMICA E FARMACÊUTICA LTDA.
+
+DUOVENT 2500100363681
+
+1829357193 NOVO - Exclusão de um teste ou método obsoleto
+
+----------------------------
+
+SANVAL COMÉRCIO E INDÚSTRIA LTDA
+
+CLORIDRATO DE METFORMINA 25351138873201872
+
+2023225190 GENÉRICO - Modificação Pós-Registro - CLONE
+
+(Exclusão de um teste ou método obsoleto - 1828970193 - 25351163803200295)
+
+----------------------------
+
+EUROFARMA LABORATÓRIOS S.A.
+
+FILINAR G 25351126001201165
+
+1917364194 NOVO - Ampliação dos limites de especificação
+
+1829243197 NOVO - Mudança maior de método analítico
+
+0792140193 NOVO - Inclusão de novo fabricante do IFA
+
+----------------------------
+
+MYLAN LABORATORIOS LTDA
+
+DISMUCAL 25351633337201703
+
+2071739193 SIMILAR - Modificação Pós-Registro - CLONE
+
+(Ampliação dos limites de especificação - 1917364194 - 25351126001201165)
+
+2039569198 SIMILAR - Modificação Pós-Registro - CLONE
+
+(Mudança maior de método analítico - 1829243197 - 25351126001201165)
+
+2021410193 SIMILAR - Modificação Pós-Registro - CLONE
+
+(Inclusão de novo fabricante do IFA - 0792140193 - 25351126001201165)
+
+----------------------------
+
+ANTIBIÓTICOS DO BRASIL LTDA
+
+TOBRAMINA 25351042469200580
+
+1928976196 NOVO - Substituição de local de fabricação de medicamento estéril
+
+1928970197 NOVO - Inclusão de novo fabricante do IFA
+
+DOBUTREX 25351065607200418
+
+1928963194 NOVO - Alteração maior de produção do IFA
+
+cloridrato de dobutamina 25351944617201655
+
+1973451194 GENÉRICO - Modificação Pós-Registro - CLONE
+
+(Alteração maior de produção do IFA - 1928963194 - 25351065607200418)
+
+----------------------------
+
+BEKER PRODUTOS FÁRMACO HOSPITALARES LTDA
+
+cloridrato de dobutamina 25351768337201553
+
+2022215197 GENÉRICO - Modificação Pós-Registro - CLONE
+
+(Alteração maior de produção do IFA - 1928963194 - 25351065607200418)

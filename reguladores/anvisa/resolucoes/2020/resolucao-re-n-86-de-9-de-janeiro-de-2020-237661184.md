@@ -12,12 +12,1295 @@ edicao: "8"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-86-de-9-de-janeiro-de-2020-237661184"
 sha256_html_fonte: d17bb8d4e60f5a950993b393e8dcc9e2243907e2bdf1a3dfb8e07b5d4a9df44d
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE nº 86, DE 9 DE JANEIRO DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE nº 86, DE 9 DE JANEIRO DE 2020</p><p class="dou-paragraph" ></p><p class="dou-paragraph" >A Gerente-Geral de Alimentos Substituta, no uso das atribuições que lhe confere o art. 126, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art.1º Deferir as petições relacionadas à Gerência-Geral de Alimentos conforme anexo.</p><p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">ÂNGELA KARINNE FAGUNDES DE CASTRO</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >Relatório de Conferência de Alimentos. Publicação nr.: 26120</p><p class="dou-paragraph" >NOME DA EMPRESA CNPJ</p><p class="dou-paragraph" >NOME DO PRODUTO UF</p><p class="dou-paragraph" >NUMERO DO PROCESSO NUMERO DE REGISTRO</p><p class="dou-paragraph" >EMBALAGEM VALIDADE PRODUTO</p><p class="dou-paragraph" >CLASS/CAT DESCRIÇÃO VALIDADE REGISTRO</p><p class="dou-paragraph" >MARCA DO PRODUTO</p><p class="dou-paragraph" >ASSUNTO PETIÇÃO</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >ABBOTT LABORATÓRIOS DO BRASIL LTDA 56.998.701/0001-16</p><p class="dou-paragraph" >ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ORAL SABOR DE CHOCOLATE</p><p class="dou-paragraph" >25351.244610/2013-06 4.7432.0360.001-0</p><p class="dou-paragraph" >CELULOSICA 12 Meses</p><p class="dou-paragraph" >METALICA 12 Meses</p><p class="dou-paragraph" >PLASTICA 12 Meses</p><p class="dou-paragraph" >ELASTOMERICA 12 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 04/2024</p><p class="dou-paragraph" >438 Cancelamento de Registro de Produto</p><p class="dou-paragraph" >ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ORAL SABOR DE CHOCOLATE</p><p class="dou-paragraph" >25351.244610/2013-06 4.7432.0360.002-9</p><p class="dou-paragraph" >ELASTOMERICA 15 Meses</p><p class="dou-paragraph" >PLASTICA 15 Meses</p><p class="dou-paragraph" >METALICA 15 Meses</p><p class="dou-paragraph" >CELULOSICA 15 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 04/2024</p><p class="dou-paragraph" >438 Cancelamento de Registro de Produto</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >ANGELICA MACHADO MEY EPP 06.370.281/0001-50</p><p class="dou-paragraph" >MÓDULO DE L-GLUTAMINA PARA NUTRIÇÃO ENTERAL E OU ORAL</p><p class="dou-paragraph" >25351.357144/2008-41 6.4329.0008.001-5</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >MÓDULO DE L-GLUTAMINA PARA NUTRIÇÃO ENTERAL E OU ORAL</p><p class="dou-paragraph" >25351.357156/2008-76 6.4329.0019.001-5</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >DANONE LTDA. 23.643.315/0115-10</p><p class="dou-paragraph" >FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL SABOR ARTIFICIAL DE BAUNILHA - ARGENTINA</p><p class="dou-paragraph" >25004.110044/2011-69 6.6577.0088.001-6</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 11/2021</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL SABOR ARTIFICIAL DE BAUNILHA - ALEMANHA</p><p class="dou-paragraph" >25004.110044/2011-69 6.6577.0088.002-4</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 11/2021</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL SABOR ARTIFICIAL DE BAUNILHA - POÇOS DE CALDAS/MG</p><p class="dou-paragraph" >25004.110044/2011-69 6.6577.0088.003-2</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 11/2021</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL SABOR ARTIFICIAL DE BAUNILHA - CHINA</p><p class="dou-paragraph" >25004.110044/2011-69 6.6577.0088.004-0</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 11/2021</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL SABOR ARTIFICIAL DE BAUNILHA - HOLANDA</p><p class="dou-paragraph" >25004.110044/2011-69 6.6577.0088.005-9</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 11/2021</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL SABOR ARTIFICIAL DE BAUNILHA - INGLATERRA</p><p class="dou-paragraph" >25004.110044/2011-69 6.6577.0088.006-7</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 11/2021</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL SABOR ARTIFICIAL DE BAUNILHA - SOROCABA/SP</p><p class="dou-paragraph" >25004.110044/2011-69 6.6577.0088.007-5</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 11/2021</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL SABOR ARTIFICIAL DE BAUNILHA - ALEMANHA</p><p class="dou-paragraph" >25004.110059/2011-16 6.6577.0090.001-7</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 01/2022</p><p class="dou-paragraph" >MARCAS APROVADAS: NUTRIDRINK PROTEIN PLUS / NUTRIDRINK PROTEIN ADVANCED / NUTRIDRINK PROTEIN MAX / NUTRIDRINK PROTEIN BOOSTER / NUTRIDRINK ACTIVE / NUTRIDRINK PROTEIN / NUTRIDRINK PROTEIN ACTIVE / NUTRIDRINK WHEY</p><p class="dou-paragraph" >MARCAS NÃO APROVADAS: NUTRIDRINK PROTEIN SLIM / NUTRIDRINK DIET CONTROL/ NUTRIDRINK WEIGHT CONTROL / NUTRIDRINK WEIGHT MANAGEMENT / NUTRIDRINK HUNGERY SMART / NUTRIDRINK SMART WEIGHT / NUTRIDRINK FAT CONTROL / NUTRIDRINK W CONTROL / NUTRIDRINK META CONTROL / NUTRIDRINK DIET NOW / NUTRIDRINK SMART REDUCE / NUTRIDRINK WEIGHT SOLUTION / NUTRIDRINK BARI</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL SABOR ARTIFICIAL DE BAUNILHA - ARGENTINA</p><p class="dou-paragraph" >25004.110059/2011-16 6.6577.0090.002-5</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 01/2022</p><p class="dou-paragraph" >MARCAS APROVADAS: NUTRIDRINK PROTEIN PLUS / NUTRIDRINK PROTEIN ADVANCED / NUTRIDRINK PROTEIN MAX / NUTRIDRINK PROTEIN BOOSTER / NUTRIDRINK ACTIVE / NUTRIDRINK PROTEIN / NUTRIDRINK PROTEIN ACTIVE / NUTRIDRINK WHEY</p><p class="dou-paragraph" >MARCAS NÃO APROVADAS: NUTRIDRINK PROTEIN SLIM / NUTRIDRINK DIET CONTROL/ NUTRIDRINK WEIGHT CONTROL / NUTRIDRINK WEIGHT MANAGEMENT / NUTRIDRINK HUNGERY SMART / NUTRIDRINK SMART WEIGHT / NUTRIDRINK FAT CONTROL / NUTRIDRINK W CONTROL / NUTRIDRINK META CONTROL / NUTRIDRINK DIET NOW / NUTRIDRINK SMART REDUCE / NUTRIDRINK WEIGHT SOLUTION / NUTRIDRINK BARI</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL SABOR ARTIFICIAL DE BAUNILHA - CHINA</p><p class="dou-paragraph" >25004.110059/2011-16 6.6577.0090.003-3</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 01/2022</p><p class="dou-paragraph" >MARCAS APROVADAS: NUTRIDRINK PROTEIN PLUS / NUTRIDRINK PROTEIN ADVANCED / NUTRIDRINK PROTEIN MAX / NUTRIDRINK PROTEIN BOOSTER / NUTRIDRINK ACTIVE / NUTRIDRINK PROTEIN / NUTRIDRINK PROTEIN ACTIVE / NUTRIDRINK WHEY</p><p class="dou-paragraph" >MARCAS NÃO APROVADAS: NUTRIDRINK PROTEIN SLIM / NUTRIDRINK DIET CONTROL/ NUTRIDRINK WEIGHT CONTROL / NUTRIDRINK WEIGHT MANAGEMENT / NUTRIDRINK HUNGERY SMART / NUTRIDRINK SMART WEIGHT / NUTRIDRINK FAT CONTROL / NUTRIDRINK W CONTROL / NUTRIDRINK META CONTROL / NUTRIDRINK DIET NOW / NUTRIDRINK SMART REDUCE / NUTRIDRINK WEIGHT SOLUTION / NUTRIDRINK BARI</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL SABOR ARTIFICIAL DE BAUNILHA - POÇOS DE CALDAS/MG</p><p class="dou-paragraph" >25004.110059/2011-16 6.6577.0090.004-1</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 01/2022</p><p class="dou-paragraph" >MARCAS APROVADAS: NUTRIDRINK PROTEIN PLUS / NUTRIDRINK PROTEIN ADVANCED / NUTRIDRINK PROTEIN MAX / NUTRIDRINK PROTEIN BOOSTER / NUTRIDRINK ACTIVE / NUTRIDRINK PROTEIN / NUTRIDRINK PROTEIN ACTIVE / NUTRIDRINK WHEY</p><p class="dou-paragraph" >MARCAS NÃO APROVADAS: NUTRIDRINK PROTEIN SLIM / NUTRIDRINK DIET CONTROL/ NUTRIDRINK WEIGHT CONTROL / NUTRIDRINK WEIGHT MANAGEMENT / NUTRIDRINK HUNGERY SMART / NUTRIDRINK SMART WEIGHT / NUTRIDRINK FAT CONTROL / NUTRIDRINK W CONTROL / NUTRIDRINK META CONTROL / NUTRIDRINK DIET NOW / NUTRIDRINK SMART REDUCE / NUTRIDRINK WEIGHT SOLUTION / NUTRIDRINK BARI</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL SABOR ARTIFICIAL DE BAUNILHA - HOLANDA</p><p class="dou-paragraph" >25004.110059/2011-16 6.6577.0090.005-1</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 01/2022</p><p class="dou-paragraph" >MARCAS APROVADAS: NUTRIDRINK PROTEIN PLUS / NUTRIDRINK PROTEIN ADVANCED / NUTRIDRINK PROTEIN MAX / NUTRIDRINK PROTEIN BOOSTER / NUTRIDRINK ACTIVE / NUTRIDRINK PROTEIN / NUTRIDRINK PROTEIN ACTIVE / NUTRIDRINK WHEY</p><p class="dou-paragraph" >MARCAS NÃO APROVADAS: NUTRIDRINK PROTEIN SLIM / NUTRIDRINK DIET CONTROL/ NUTRIDRINK WEIGHT CONTROL / NUTRIDRINK WEIGHT MANAGEMENT / NUTRIDRINK HUNGERY SMART / NUTRIDRINK SMART WEIGHT / NUTRIDRINK FAT CONTROL / NUTRIDRINK W CONTROL / NUTRIDRINK META CONTROL / NUTRIDRINK DIET NOW / NUTRIDRINK SMART REDUCE / NUTRIDRINK WEIGHT SOLUTION / NUTRIDRINK BARI</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL SABOR ARTIFICIAL DE BAUNILHA - INGLATERRA</p><p class="dou-paragraph" >25004.110059/2011-16 6.6577.0090.006-8</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 01/2022</p><p class="dou-paragraph" >MARCAS APROVADAS: NUTRIDRINK PROTEIN PLUS / NUTRIDRINK PROTEIN ADVANCED / NUTRIDRINK PROTEIN MAX / NUTRIDRINK PROTEIN BOOSTER / NUTRIDRINK ACTIVE / NUTRIDRINK PROTEIN / NUTRIDRINK PROTEIN ACTIVE / NUTRIDRINK WHEY</p><p class="dou-paragraph" >MARCAS NÃO APROVADAS: NUTRIDRINK PROTEIN SLIM / NUTRIDRINK DIET CONTROL/ NUTRIDRINK WEIGHT CONTROL / NUTRIDRINK WEIGHT MANAGEMENT / NUTRIDRINK HUNGERY SMART / NUTRIDRINK SMART WEIGHT / NUTRIDRINK FAT CONTROL / NUTRIDRINK W CONTROL / NUTRIDRINK META CONTROL / NUTRIDRINK DIET NOW / NUTRIDRINK SMART REDUCE / NUTRIDRINK WEIGHT SOLUTION / NUTRIDRINK BARI</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL SABOR ARTIFICIAL DE BAUNILHA - SOROCABA/SP</p><p class="dou-paragraph" >25004.110059/2011-16 6.6577.0090.007-6</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 01/2022</p><p class="dou-paragraph" >MARCAS APROVADAS: NUTRIDRINK PROTEIN PLUS / NUTRIDRINK PROTEIN ADVANCED / NUTRIDRINK PROTEIN MAX / NUTRIDRINK PROTEIN BOOSTER / NUTRIDRINK ACTIVE / NUTRIDRINK PROTEIN / NUTRIDRINK PROTEIN ACTIVE / NUTRIDRINK WHEY</p><p class="dou-paragraph" >MARCAS NÃO APROVADAS: NUTRIDRINK PROTEIN SLIM / NUTRIDRINK DIET CONTROL/ NUTRIDRINK WEIGHT CONTROL / NUTRIDRINK WEIGHT MANAGEMENT / NUTRIDRINK HUNGERY SMART / NUTRIDRINK SMART WEIGHT / NUTRIDRINK FAT CONTROL / NUTRIDRINK W CONTROL / NUTRIDRINK META CONTROL / NUTRIDRINK DIET NOW / NUTRIDRINK SMART REDUCE / NUTRIDRINK WEIGHT SOLUTION / NUTRIDRINK BARI</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL SABOR ARTIFICIAL DE MORANGO - CHINA</p><p class="dou-paragraph" >25004.110060/2011-96 6.6577.0092.001-8</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 02/2022</p><p class="dou-paragraph" >MARCAS APROVADAS: NUTRIDRINK PROTEIN PLUS / NUTRIDRINK PROTEIN ADVANCED / NUTRIDRINK PROTEIN MAX / NUTRIDRINK PROTEIN BOOSTER / NUTRIDRINK ACTIVE / NUTRIDRINK PROTEIN / NUTRIDRINK PROTEIN ACTIVE / NUTRIDRINK WHEY</p><p class="dou-paragraph" >MARCAS NÃO APROVADAS: NUTRIDRINK PROTEIN SLIM / NUTRIDRINK DIET CONTROL / NUTRIDRINK WEIGHT CONTROL / NUTRIDRINK WEIGHT MANAGEMENT / NUTRIDRINK HUNGERY SMART / NUTRIDRINK SMART WEIGHT / NUTRIDRINK FAT CONTROL / NUTRIDRINK W CONTROL / NUTRIDRINK META CONTROL / NUTRIDRINK DIET NOW / NUTRIDRINK BARI / NUTRIDRINK SMART REDUCE / NUTRIDRINK WEIGHT SOLUTION</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL SABOR ARTIFICIAL DE MORANGO - ARGENTINA</p><p class="dou-paragraph" >25004.110060/2011-96 6.6577.0092.002-6</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 02/2022</p><p class="dou-paragraph" >MARCAS APROVADAS: NUTRIDRINK PROTEIN PLUS / NUTRIDRINK PROTEIN ADVANCED / NUTRIDRINK PROTEIN MAX / NUTRIDRINK PROTEIN BOOSTER / NUTRIDRINK ACTIVE / NUTRIDRINK PROTEIN / NUTRIDRINK PROTEIN ACTIVE / NUTRIDRINK WHEY</p><p class="dou-paragraph" >MARCAS NÃO APROVADAS: NUTRIDRINK PROTEIN SLIM / NUTRIDRINK DIET CONTROL / NUTRIDRINK WEIGHT CONTROL / NUTRIDRINK WEIGHT MANAGEMENT / NUTRIDRINK HUNGERY SMART / NUTRIDRINK SMART WEIGHT / NUTRIDRINK FAT CONTROL / NUTRIDRINK W CONTROL / NUTRIDRINK META CONTROL / NUTRIDRINK DIET NOW / NUTRIDRINK BARI / NUTRIDRINK SMART REDUCE / NUTRIDRINK WEIGHT SOLUTION</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL SABOR ARTIFICIAL DE MORANGO - ALEMANHA</p><p class="dou-paragraph" >25004.110060/2011-96 6.6577.0092.003-4</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 02/2022</p><p class="dou-paragraph" >MARCAS APROVADAS: NUTRIDRINK PROTEIN PLUS / NUTRIDRINK PROTEIN ADVANCED / NUTRIDRINK PROTEIN MAX / NUTRIDRINK PROTEIN BOOSTER / NUTRIDRINK ACTIVE / NUTRIDRINK PROTEIN / NUTRIDRINK PROTEIN ACTIVE / NUTRIDRINK WHEY</p><p class="dou-paragraph" >MARCAS NÃO APROVADAS: NUTRIDRINK PROTEIN SLIM / NUTRIDRINK DIET CONTROL / NUTRIDRINK WEIGHT CONTROL / NUTRIDRINK WEIGHT MANAGEMENT / NUTRIDRINK HUNGERY SMART / NUTRIDRINK SMART WEIGHT / NUTRIDRINK FAT CONTROL / NUTRIDRINK W CONTROL / NUTRIDRINK META CONTROL / NUTRIDRINK DIET NOW / NUTRIDRINK BARI / NUTRIDRINK SMART REDUCE / NUTRIDRINK WEIGHT SOLUTION</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL SABOR ARTIFICIAL DE MORANGO - POÇOS DE CALDAS/MG</p><p class="dou-paragraph" >25004.110060/2011-96 6.6577.0092.004-2</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 02/2022</p><p class="dou-paragraph" >MARCAS APROVADAS: NUTRIDRINK PROTEIN PLUS / NUTRIDRINK PROTEIN ADVANCED / NUTRIDRINK PROTEIN MAX / NUTRIDRINK PROTEIN BOOSTER / NUTRIDRINK ACTIVE / NUTRIDRINK PROTEIN / NUTRIDRINK PROTEIN ACTIVE / NUTRIDRINK WHEY</p><p class="dou-paragraph" >MARCAS NÃO APROVADAS: NUTRIDRINK PROTEIN SLIM / NUTRIDRINK DIET CONTROL / NUTRIDRINK WEIGHT CONTROL / NUTRIDRINK WEIGHT MANAGEMENT / NUTRIDRINK HUNGERY SMART / NUTRIDRINK SMART WEIGHT / NUTRIDRINK FAT CONTROL / NUTRIDRINK W CONTROL / NUTRIDRINK META CONTROL / NUTRIDRINK DIET NOW / NUTRIDRINK BARI / NUTRIDRINK SMART REDUCE / NUTRIDRINK WEIGHT SOLUTION</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL SABOR ARTIFICIAL DE MORANGO - HOLANDA</p><p class="dou-paragraph" >25004.110060/2011-96 6.6577.0092.005-0</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 02/2022</p><p class="dou-paragraph" >MARCAS APROVADAS: NUTRIDRINK PROTEIN PLUS / NUTRIDRINK PROTEIN ADVANCED / NUTRIDRINK PROTEIN MAX / NUTRIDRINK PROTEIN BOOSTER / NUTRIDRINK ACTIVE / NUTRIDRINK PROTEIN / NUTRIDRINK PROTEIN ACTIVE / NUTRIDRINK WHEY</p><p class="dou-paragraph" >MARCAS NÃO APROVADAS: NUTRIDRINK PROTEIN SLIM / NUTRIDRINK DIET CONTROL / NUTRIDRINK WEIGHT CONTROL / NUTRIDRINK WEIGHT MANAGEMENT / NUTRIDRINK HUNGERY SMART / NUTRIDRINK SMART WEIGHT / NUTRIDRINK FAT CONTROL / NUTRIDRINK W CONTROL / NUTRIDRINK META CONTROL / NUTRIDRINK DIET NOW / NUTRIDRINK BARI / NUTRIDRINK SMART REDUCE / NUTRIDRINK WEIGHT SOLUTION</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL SABOR ARTIFICIAL DE MORANGO - INGLATERRA</p><p class="dou-paragraph" >25004.110060/2011-96 6.6577.0092.006-9</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 02/2022</p><p class="dou-paragraph" >MARCAS APROVADAS: NUTRIDRINK PROTEIN PLUS / NUTRIDRINK PROTEIN ADVANCED / NUTRIDRINK PROTEIN MAX / NUTRIDRINK PROTEIN BOOSTER / NUTRIDRINK ACTIVE / NUTRIDRINK PROTEIN / NUTRIDRINK PROTEIN ACTIVE / NUTRIDRINK WHEY</p><p class="dou-paragraph" >MARCAS NÃO APROVADAS: NUTRIDRINK PROTEIN SLIM / NUTRIDRINK DIET CONTROL / NUTRIDRINK WEIGHT CONTROL / NUTRIDRINK WEIGHT MANAGEMENT / NUTRIDRINK HUNGERY SMART / NUTRIDRINK SMART WEIGHT / NUTRIDRINK FAT CONTROL / NUTRIDRINK W CONTROL / NUTRIDRINK META CONTROL / NUTRIDRINK DIET NOW / NUTRIDRINK BARI / NUTRIDRINK SMART REDUCE / NUTRIDRINK WEIGHT SOLUTION</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL SABOR ARTIFICIAL DE MORANGO - SOROCABA/SP</p><p class="dou-paragraph" >25004.110060/2011-96 6.6577.0092.007-7</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 02/2022</p><p class="dou-paragraph" >MARCAS APROVADAS: NUTRIDRINK PROTEIN PLUS / NUTRIDRINK PROTEIN ADVANCED / NUTRIDRINK PROTEIN MAX / NUTRIDRINK PROTEIN BOOSTER / NUTRIDRINK ACTIVE / NUTRIDRINK PROTEIN / NUTRIDRINK PROTEIN ACTIVE / NUTRIDRINK WHEY</p><p class="dou-paragraph" >MARCAS NÃO APROVADAS: NUTRIDRINK PROTEIN SLIM / NUTRIDRINK DIET CONTROL / NUTRIDRINK WEIGHT CONTROL / NUTRIDRINK WEIGHT MANAGEMENT / NUTRIDRINK HUNGERY SMART / NUTRIDRINK SMART WEIGHT / NUTRIDRINK FAT CONTROL / NUTRIDRINK W CONTROL / NUTRIDRINK META CONTROL / NUTRIDRINK DIET NOW / NUTRIDRINK BARI / NUTRIDRINK SMART REDUCE / NUTRIDRINK WEIGHT SOLUTION</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - ARGENTINA (BA)</p><p class="dou-paragraph" >25351.435934/2013-46 6.6577.0122.001-1</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 10/2024</p><p class="dou-paragraph" >4080 Alteração de fórmula de fórmulas infantis</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - ALEMANHA</p><p class="dou-paragraph" >25351.435934/2013-46 6.6577.0122.002-8</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 10/2024</p><p class="dou-paragraph" >4080 Alteração de fórmula de fórmulas infantis</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - ARGENTINA (ER)</p><p class="dou-paragraph" >25351.435934/2013-46 6.6577.0122.004-4</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 10/2024</p><p class="dou-paragraph" >4080 Alteração de fórmula de fórmulas infantis</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - FRANÇA</p><p class="dou-paragraph" >25351.435934/2013-46 6.6577.0122.005-2</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 10/2024</p><p class="dou-paragraph" >4080 Alteração de fórmula de fórmulas infantis</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - HOLANDA</p><p class="dou-paragraph" >25351.435934/2013-46 6.6577.0122.006-0</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 10/2024</p><p class="dou-paragraph" >4080 Alteração de fórmula de fórmulas infantis</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - INDONESIA</p><p class="dou-paragraph" >25351.435934/2013-46 6.6577.0122.007-9</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 10/2024</p><p class="dou-paragraph" >4080 Alteração de fórmula de fórmulas infantis</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - IRLANDA (WE)</p><p class="dou-paragraph" >25351.435934/2013-46 6.6577.0122.008-7</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 10/2024</p><p class="dou-paragraph" >4080 Alteração de fórmula de fórmulas infantis</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - IRLANDA (MA)</p><p class="dou-paragraph" >25351.435934/2013-46 6.6577.0122.009-5</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 10/2024</p><p class="dou-paragraph" >4080 Alteração de fórmula de fórmulas infantis</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - MALASIA</p><p class="dou-paragraph" >25351.435934/2013-46 6.6577.0122.010-9</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 10/2024</p><p class="dou-paragraph" >4080 Alteração de fórmula de fórmulas infantis</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - NOVA ZELANDIA</p><p class="dou-paragraph" >25351.435934/2013-46 6.6577.0122.011-7</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 10/2024</p><p class="dou-paragraph" >4080 Alteração de fórmula de fórmulas infantis</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - POLONIA</p><p class="dou-paragraph" >25351.435934/2013-46 6.6577.0122.012-5</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 10/2024</p><p class="dou-paragraph" >4080 Alteração de fórmula de fórmulas infantis</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - POÇOS DE CALDAS/MG</p><p class="dou-paragraph" >25351.435934/2013-46 6.6577.0122.013-3</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 10/2024</p><p class="dou-paragraph" >4080 Alteração de fórmula de fórmulas infantis</p><p class="dou-paragraph" >4093 Revalidação de registro de fórmulas infantis</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - ARGENTINA (BA)</p><p class="dou-paragraph" >25351.468628/2017-14 6.6577.0158.001-6</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 09/2023</p><p class="dou-paragraph" >ESPESSAR</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - ARGENTINA (ER)</p><p class="dou-paragraph" >25351.468628/2017-14 6.6577.0158.002-4</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 09/2023</p><p class="dou-paragraph" >ESPESSAR</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - POÇOS DE CALDAS/MGSÃO PAULO/SP</p><p class="dou-paragraph" >25351.468628/2017-14 6.6577.0158.003-2</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 09/2023</p><p class="dou-paragraph" >ESPESSAR</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - ALEMANHA</p><p class="dou-paragraph" >25351.468628/2017-14 6.6577.0158.004-0</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 09/2023</p><p class="dou-paragraph" >ESPESSAR</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - FRANÇA</p><p class="dou-paragraph" >25351.468628/2017-14 6.6577.0158.005-9</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 09/2023</p><p class="dou-paragraph" >ESPESSAR</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - HOLANDA</p><p class="dou-paragraph" >25351.468628/2017-14 6.6577.0158.006-7</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 09/2023</p><p class="dou-paragraph" >ESPESSAR</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - INDONÉSIA</p><p class="dou-paragraph" >25351.468628/2017-14 6.6577.0158.007-5</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 09/2023</p><p class="dou-paragraph" >ESPESSAR</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - IRLANDA (MA)</p><p class="dou-paragraph" >25351.468628/2017-14 6.6577.0158.008-3</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 09/2023</p><p class="dou-paragraph" >ESPESSAR</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - IRLANDA (WE)</p><p class="dou-paragraph" >25351.468628/2017-14 6.6577.0158.009-1</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 09/2023</p><p class="dou-paragraph" >ESPESSAR</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - MALÁSIA</p><p class="dou-paragraph" >25351.468628/2017-14 6.6577.0158.010-5</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 09/2023</p><p class="dou-paragraph" >ESPESSAR</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - NOVA ZELÂNDIA</p><p class="dou-paragraph" >25351.468628/2017-14 6.6577.0158.011-3</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 09/2023</p><p class="dou-paragraph" >ESPESSAR</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - POLÔNIA</p><p class="dou-paragraph" >25351.468628/2017-14 6.6577.0158.012-1</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 09/2023</p><p class="dou-paragraph" >ESPESSAR</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - HOLANDA 2</p><p class="dou-paragraph" >25351.468628/2017-14 6.6577.0158.013-1</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 09/2023</p><p class="dou-paragraph" >ESPESSAR</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL SABOR ARTIFICIAL DE BAUNILHA - HOLANDA</p><p class="dou-paragraph" >25351.527756/2009-34 6.6577.0003.001-2</p><p class="dou-paragraph" >PLASTICO 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 07/2023</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL SABOR ARTIFICIAL DE BAUNILHA - ARGENTINA</p><p class="dou-paragraph" >25351.527756/2009-34 6.6577.0003.002-0</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICO 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 07/2023</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL SABOR ARTIFICIAL DE BAUNILHA - ALEMANHA</p><p class="dou-paragraph" >25351.527756/2009-34 6.6577.0003.003-9</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICO 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 07/2023</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL SABOR ARTIFICIAL DE BAUNILHA - POÇOS DE CALDAS/MG</p><p class="dou-paragraph" >25351.527756/2009-34 6.6577.0003.004-7</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >PLASTICO 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 07/2023</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL SABOR ARTIFICIAL DE BAUNILHA - INGLATERRA</p><p class="dou-paragraph" >25351.527756/2009-34 6.6577.0003.005-5</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICO 18 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 07/2023</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL SABOR ARTIFICIAL DE BAUNILHA - CHINA</p><p class="dou-paragraph" >25351.527756/2009-34 6.6577.0003.006-3</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICO 18 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 07/2023</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL SABOR ARTIFICIAL DE BAUNILHA - SOROCABA/SP</p><p class="dou-paragraph" >25351.527756/2009-34 6.6577.0003.007-1</p><p class="dou-paragraph" >METALICA 18 Meses</p><p class="dou-paragraph" >CELULOSICA 18 Meses</p><p class="dou-paragraph" >ELASTOMERICA 18 Meses</p><p class="dou-paragraph" >PLASTICO 18 Meses</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL 07/2023</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >EMPÓRIO DA PAPINHA PRODUTOS ALIMENTÍCIOS LTDA. ME 10.156.375/0001-07</p><p class="dou-paragraph" >SOPINHA DE FRANGO COM BATATA E LEGUMES CONGELADA SÃO PAULO/SP</p><p class="dou-paragraph" >25004.110064/2010-34 6.6958.0016.001-8</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >SOPINHA DE LEGUMES E GEMA DE OVO CONGELADA SÃO PAULO/SP</p><p class="dou-paragraph" >25004.110068/2010-41 6.6958.0019.001-4</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >SOPINHA COM PEDACINHOS DE FÍGADO, GRÃO DE BICO E LEGUMES CONGELADO SÃO PAULO/SP</p><p class="dou-paragraph" >25004.110072/2010-04 6.6958.0018.001-9</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >SOPINHA COM PEDACINHOS DE LENTILHA, LEGUMES E OVOS CONGELADA SÃO PAULO/SP</p><p class="dou-paragraph" >25004.110083/2010-49 6.6958.0007.001-9</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >SOPINHA COM PEDACINHOS DE FRANGO, AGRIÃO E LEGUMES CONGELADA SÃO PAULO/SP</p><p class="dou-paragraph" >25004.110100/2010-21 6.6958.0024.001-1</p><p class="dou-paragraph" >ALIMENTOS INFANTIS</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >ENGEPACK EMBALAGENS SÃO PAULO SA 59.791.962/0017-16</p><p class="dou-paragraph" >EMBALAGEM PET PCR GRAU ALIMENTÍCIO MONOCAMADA USO ÚNICO - GLOBAL PET (SÃO CARLOS/SP) - CRISTAL</p><p class="dou-paragraph" >25351.144218/2013-08 6.7170.0001.009-1</p><p class="dou-paragraph" >EMBALAGENS NOVAS TECNOLOGIAS ( RECICLADAS ) 04/2024</p><p class="dou-paragraph" >4106 Extensão para registro único de embalagem PET-PCR</p><p class="dou-paragraph" >EMBALAGEM PET PCR GRAU ALIMENTÍCIO MONOCAMADA USO ÚNICO - GLOBAL PET (SÃO CARLOS/SP) - VERDE 1</p><p class="dou-paragraph" >25351.144218/2013-08 6.7170.0001.010-5</p><p class="dou-paragraph" >EMBALAGENS NOVAS TECNOLOGIAS ( RECICLADAS ) 04/2024</p><p class="dou-paragraph" >4106 Extensão para registro único de embalagem PET-PCR</p><p class="dou-paragraph" >EMBALAGEM PET PCR GRAU ALIMENTÍCIO MONOCAMADA USO ÚNICO - GLOBAL PET (SÃO CARLOS/SP) - VERDE 2</p><p class="dou-paragraph" >25351.144218/2013-08 6.7170.0001.011-3</p><p class="dou-paragraph" >EMBALAGENS NOVAS TECNOLOGIAS ( RECICLADAS ) 04/2024</p><p class="dou-paragraph" >4106 Extensão para registro único de embalagem PET-PCR</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >FARMOQUÍMICA S/A 33.349.473/0001-58</p><p class="dou-paragraph" >SUPLEMENTO ALIMENTAR DE LACTOBACILLUS ACIDOPHILUS NCFM EM COMPRIMIDOS</p><p class="dou-paragraph" >25351.720536/2017-42 6.7239.0016.001-9</p><p class="dou-paragraph" >PLASTICO 24 Meses</p><p class="dou-paragraph" >METALICA 24 Meses</p><p class="dou-paragraph" >Suplementos Alimentares Contendo Probióticos e/ou Enzimas 01/2025</p><p class="dou-paragraph" >MARCAS APROVADAS:EXÍMIA DS / EXÍMIA AC / EXÍMIA PRÓ DS / EXÍMIA PROBIATOPIC / EXÍMIA D.A. / PRONUTRI ACID / PROBIO / PROPOWER / PROREGLÉR / PROBIAC-N / PROBIAC / PROBIACN / PRONUTRI / LACTOPOWER / LACTODAY / LACTOFUL / BIOSPRO / DESQUAM / BIO / IMECAP PRO / IMECAP AC / IMECAP HN / FQM / FQM MELORA / FLORA / SIMBIOLIFE / SIMBIOSER / SIMBIPRO / NITAPRO / CALPRO / SEPRO / SEDAPRO</p><p class="dou-paragraph" >MARCA NÃO APROVADA: EXÍMIA</p><p class="dou-paragraph" >4077 Registro de Suplementos Alimentares Contendo Probióticos e/ou Enzimas</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >FRESENIUS KABI BRASIL LTDA 49.324.221/0001-04</p><p class="dou-paragraph" >ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL SABOR BAUNILHA ALEMANHA</p><p class="dou-paragraph" >25004.260027/2012-10 6.2047.9978.001-2</p><p class="dou-paragraph" >ALIMENTOS PARA NUTRIÇÃO ENTERAL</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >MINIMENU PRODUTOS ALIMENTICIOS EIRELI - ME 26.882.255/0001-19</p><p class="dou-paragraph" >SOPINHA CANJINHA</p><p class="dou-paragraph" >25351.469059/2019-88 6.7447.0006.001-3</p><p class="dou-paragraph" >CELULOSICA 06 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 01/2025</p><p class="dou-paragraph" >MINIMENU</p><p class="dou-paragraph" >4066 Registro único de alimentos de transição para lactentes e crianças de primeira infância</p><p class="dou-paragraph" >SOPINHA AMASSADINHA GUISADINHO DE CARNE, ARROZ, FEIJÃO E JERIMUM</p><p class="dou-paragraph" >25351.473192/2019-39 6.7447.0007.001-9</p><p class="dou-paragraph" >CELULOSICA 06 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 01/2025</p><p class="dou-paragraph" >MINIMENU</p><p class="dou-paragraph" >4066 Registro único de alimentos de transição para lactentes e crianças de primeira infância</p><p class="dou-paragraph" >AMASSADINHO DE CARNE MOÍDA COM BATATA DOCE</p><p class="dou-paragraph" >25351.473193/2019-83 6.7447.0008.001-4</p><p class="dou-paragraph" >CELULOSICA 06 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 01/2025</p><p class="dou-paragraph" >MINIMENU</p><p class="dou-paragraph" >4066 Registro único de alimentos de transição para lactentes e crianças de primeira infância</p><p class="dou-paragraph" >SOPINHA AMASSADINHO DE CARNE, CREME DE ESPINAFRE E ARROZ</p><p class="dou-paragraph" >25351.499772/2019-56 6.7447.0009.001-1</p><p class="dou-paragraph" >CELULOSICA 06 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 01/2025</p><p class="dou-paragraph" >MINIMENU</p><p class="dou-paragraph" >4066 Registro único de alimentos de transição para lactentes e crianças de primeira infância</p><p class="dou-paragraph" >SOPINHA AMASSADINHA DE FRANGO, ARROZ, FEIJÃO E BATATA</p><p class="dou-paragraph" >25351.499776/2019-34 6.7447.0010.001-5</p><p class="dou-paragraph" >CELULOSICA 06 Meses</p><p class="dou-paragraph" >ALIMENTOS INFANTIS 01/2025</p><p class="dou-paragraph" >MINIMENU</p><p class="dou-paragraph" >4066 Registro único de alimentos de transição para lactentes e crianças de primeira infância</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >NUTRACOM INDUSTRIA E COMERCIO LTDA 25.859.018/0001-74</p><p class="dou-paragraph" >SUPLEMENTO ALIMENTAR EM COMPRIMIDOS MASTIGÁVEIS COM LACTASE DE ASPERGILLUS ORYZAE - 5.000 FCC - POUSO ALEGRE/MG</p><p class="dou-paragraph" >25351.634478/2018-16 6.6992.0102.001-7</p><p class="dou-paragraph" >METALICA 24 Meses</p><p class="dou-paragraph" >Suplementos Alimentares Contendo Probióticos e/ou Enzimas 01/2024</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >SUPLEMENTO ALIMENTAR EM COMPRIMIDOS MASTIGÁVEIS COM LACTASE DE ASPERGILLUS ORYZAE - 10.000 FCC - POUSO ALEGRE/MG</p><p class="dou-paragraph" >25351.634478/2018-16 6.6992.0102.002-5</p><p class="dou-paragraph" >METALICA 24 Meses</p><p class="dou-paragraph" >Suplementos Alimentares Contendo Probióticos e/ou Enzimas 01/2024</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >SUPLEMENTO ALIMENTAR EM COMPRIMIDOS MASTIGÁVEIS COM LACTASE DE ASPERGILLUS ORYZAE - DIADEMA 5.000 FCC</p><p class="dou-paragraph" >25351.634478/2018-16 6.6992.0102.003-3</p><p class="dou-paragraph" >METALICA 24 Meses</p><p class="dou-paragraph" >Suplementos Alimentares Contendo Probióticos e/ou Enzimas 01/2024</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >SUPLEMENTO ALIMENTAR EM COMPRIMIDOS MASTIGÁVEIS COM LACTASE DE ASPERGILLUS ORYZAE - DIADEMA 10.000 FCC</p><p class="dou-paragraph" >25351.634478/2018-16 6.6992.0102.004-1</p><p class="dou-paragraph" >METALICA 24 Meses</p><p class="dou-paragraph" >Suplementos Alimentares Contendo Probióticos e/ou Enzimas 01/2024</p><p class="dou-paragraph" >456 Alteração de Rotulagem</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >NUTRENDS EIRELI - ME 06.997.850/0001-92</p><p class="dou-paragraph" >LACTASE EM CÁPSULAS VARGINHA/MG</p><p class="dou-paragraph" >25351.007687/2016-87 6.7153.0045.001-5</p><p class="dou-paragraph" >CELULOSICA 24 Meses</p><p class="dou-paragraph" >METALICA 24 Meses</p><p class="dou-paragraph" >PLASTICA 24 Meses</p><p class="dou-paragraph" >VIDRO 24 Meses</p><p class="dou-paragraph" >ALIMENTOS C/ALEGAÇOES DE PROPRIEDADES FUNCIONAL E OU DE SAUDE 01/2023</p><p class="dou-paragraph" >MARCAS APROVADAS: LACTASE / NATURAL WEATHER / LACTHUS / NATURE WELL / NUTRITION ALL / DR SHAPE / DPOAN</p><p class="dou-paragraph" >MARCA NÃO APROVADA: CELLGENIX</p><p class="dou-paragraph" >457 Inclusão de Marca</p><p class="dou-paragraph" >-------------------------------------</p><p class="dou-paragraph" >SANIBRAS MEDICAMENTOS E NUTRIÇÃO LTDA. 82.268.269/0001-18</p><p class="dou-paragraph" >PÓ PARA PREPARO DE ALIMENTO A BASE DE SOJA COM LUTEÍNA SABOR FRANGO E VEGETAIS</p><p class="dou-paragraph" >25351.593441/2012-04 6.2575.0079.001-8</p><p class="dou-paragraph" >ALIMENTOS C/ALEGAÇOES DE PROPRIEDADES FUNCIONAL E OU DE SAUDE</p><p class="dou-paragraph" >4055 Cancelamento de Registro de Alimentos - Anvisa</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE nº 86, DE 9 DE JANEIRO DE 2020
 
+A Gerente-Geral de Alimentos Substituta, no uso das atribuições que lhe confere o art. 126, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art.1º** Deferir as petições relacionadas à Gerência-Geral de Alimentos conforme anexo.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+ÂNGELA KARINNE FAGUNDES DE CASTRO
+
+## ANEXO
+
+Relatório de Conferência de Alimentos. Publicação nr.: 26120
+
+NOME DA EMPRESA CNPJ
+
+NOME DO PRODUTO UF
+
+NUMERO DO PROCESSO NUMERO DE REGISTRO
+
+EMBALAGEM VALIDADE PRODUTO
+
+CLASS/CAT DESCRIÇÃO VALIDADE REGISTRO
+
+MARCA DO PRODUTO
+
+ASSUNTO PETIÇÃO
+
+-------------------------------------
+
+ABBOTT LABORATÓRIOS DO BRASIL LTDA 56.998.701/0001-16
+
+ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ORAL SABOR DE CHOCOLATE
+
+25351.244610/2013-06 4.7432.0360.001-0
+
+CELULOSICA 12 Meses
+
+METALICA 12 Meses
+
+PLASTICA 12 Meses
+
+ELASTOMERICA 12 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 04/2024
+
+438 Cancelamento de Registro de Produto
+
+ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ORAL SABOR DE CHOCOLATE
+
+25351.244610/2013-06 4.7432.0360.002-9
+
+ELASTOMERICA 15 Meses
+
+PLASTICA 15 Meses
+
+METALICA 15 Meses
+
+CELULOSICA 15 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 04/2024
+
+438 Cancelamento de Registro de Produto
+
+-------------------------------------
+
+ANGELICA MACHADO MEY EPP 06.370.281/0001-50
+
+MÓDULO DE L-GLUTAMINA PARA NUTRIÇÃO ENTERAL E OU ORAL
+
+25351.357144/2008-41 6.4329.0008.001-5
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+MÓDULO DE L-GLUTAMINA PARA NUTRIÇÃO ENTERAL E OU ORAL
+
+25351.357156/2008-76 6.4329.0019.001-5
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+-------------------------------------
+
+DANONE LTDA. 23.643.315/0115-10
+
+FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL SABOR ARTIFICIAL DE BAUNILHA - ARGENTINA
+
+25004.110044/2011-69 6.6577.0088.001-6
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 11/2021
+
+456 Alteração de Rotulagem
+
+FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL SABOR ARTIFICIAL DE BAUNILHA - ALEMANHA
+
+25004.110044/2011-69 6.6577.0088.002-4
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 11/2021
+
+456 Alteração de Rotulagem
+
+FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL SABOR ARTIFICIAL DE BAUNILHA - POÇOS DE CALDAS/MG
+
+25004.110044/2011-69 6.6577.0088.003-2
+
+CELULOSICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 11/2021
+
+456 Alteração de Rotulagem
+
+FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL SABOR ARTIFICIAL DE BAUNILHA - CHINA
+
+25004.110044/2011-69 6.6577.0088.004-0
+
+PLASTICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+CELULOSICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 11/2021
+
+456 Alteração de Rotulagem
+
+FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL SABOR ARTIFICIAL DE BAUNILHA - HOLANDA
+
+25004.110044/2011-69 6.6577.0088.005-9
+
+PLASTICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+CELULOSICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 11/2021
+
+456 Alteração de Rotulagem
+
+FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL SABOR ARTIFICIAL DE BAUNILHA - INGLATERRA
+
+25004.110044/2011-69 6.6577.0088.006-7
+
+PLASTICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+CELULOSICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 11/2021
+
+456 Alteração de Rotulagem
+
+FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL SABOR ARTIFICIAL DE BAUNILHA - SOROCABA/SP
+
+25004.110044/2011-69 6.6577.0088.007-5
+
+PLASTICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+CELULOSICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 11/2021
+
+456 Alteração de Rotulagem
+
+ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL SABOR ARTIFICIAL DE BAUNILHA - ALEMANHA
+
+25004.110059/2011-16 6.6577.0090.001-7
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 01/2022
+
+MARCAS APROVADAS: NUTRIDRINK PROTEIN PLUS / NUTRIDRINK PROTEIN ADVANCED / NUTRIDRINK PROTEIN MAX / NUTRIDRINK PROTEIN BOOSTER / NUTRIDRINK ACTIVE / NUTRIDRINK PROTEIN / NUTRIDRINK PROTEIN ACTIVE / NUTRIDRINK WHEY
+
+MARCAS NÃO APROVADAS: NUTRIDRINK PROTEIN SLIM / NUTRIDRINK DIET CONTROL/ NUTRIDRINK WEIGHT CONTROL / NUTRIDRINK WEIGHT MANAGEMENT / NUTRIDRINK HUNGERY SMART / NUTRIDRINK SMART WEIGHT / NUTRIDRINK FAT CONTROL / NUTRIDRINK W CONTROL / NUTRIDRINK META CONTROL / NUTRIDRINK DIET NOW / NUTRIDRINK SMART REDUCE / NUTRIDRINK WEIGHT SOLUTION / NUTRIDRINK BARI
+
+457 Inclusão de Marca
+
+ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL SABOR ARTIFICIAL DE BAUNILHA - ARGENTINA
+
+25004.110059/2011-16 6.6577.0090.002-5
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 01/2022
+
+MARCAS APROVADAS: NUTRIDRINK PROTEIN PLUS / NUTRIDRINK PROTEIN ADVANCED / NUTRIDRINK PROTEIN MAX / NUTRIDRINK PROTEIN BOOSTER / NUTRIDRINK ACTIVE / NUTRIDRINK PROTEIN / NUTRIDRINK PROTEIN ACTIVE / NUTRIDRINK WHEY
+
+MARCAS NÃO APROVADAS: NUTRIDRINK PROTEIN SLIM / NUTRIDRINK DIET CONTROL/ NUTRIDRINK WEIGHT CONTROL / NUTRIDRINK WEIGHT MANAGEMENT / NUTRIDRINK HUNGERY SMART / NUTRIDRINK SMART WEIGHT / NUTRIDRINK FAT CONTROL / NUTRIDRINK W CONTROL / NUTRIDRINK META CONTROL / NUTRIDRINK DIET NOW / NUTRIDRINK SMART REDUCE / NUTRIDRINK WEIGHT SOLUTION / NUTRIDRINK BARI
+
+457 Inclusão de Marca
+
+ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL SABOR ARTIFICIAL DE BAUNILHA - CHINA
+
+25004.110059/2011-16 6.6577.0090.003-3
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 01/2022
+
+MARCAS APROVADAS: NUTRIDRINK PROTEIN PLUS / NUTRIDRINK PROTEIN ADVANCED / NUTRIDRINK PROTEIN MAX / NUTRIDRINK PROTEIN BOOSTER / NUTRIDRINK ACTIVE / NUTRIDRINK PROTEIN / NUTRIDRINK PROTEIN ACTIVE / NUTRIDRINK WHEY
+
+MARCAS NÃO APROVADAS: NUTRIDRINK PROTEIN SLIM / NUTRIDRINK DIET CONTROL/ NUTRIDRINK WEIGHT CONTROL / NUTRIDRINK WEIGHT MANAGEMENT / NUTRIDRINK HUNGERY SMART / NUTRIDRINK SMART WEIGHT / NUTRIDRINK FAT CONTROL / NUTRIDRINK W CONTROL / NUTRIDRINK META CONTROL / NUTRIDRINK DIET NOW / NUTRIDRINK SMART REDUCE / NUTRIDRINK WEIGHT SOLUTION / NUTRIDRINK BARI
+
+457 Inclusão de Marca
+
+ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL SABOR ARTIFICIAL DE BAUNILHA - POÇOS DE CALDAS/MG
+
+25004.110059/2011-16 6.6577.0090.004-1
+
+CELULOSICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 01/2022
+
+MARCAS APROVADAS: NUTRIDRINK PROTEIN PLUS / NUTRIDRINK PROTEIN ADVANCED / NUTRIDRINK PROTEIN MAX / NUTRIDRINK PROTEIN BOOSTER / NUTRIDRINK ACTIVE / NUTRIDRINK PROTEIN / NUTRIDRINK PROTEIN ACTIVE / NUTRIDRINK WHEY
+
+MARCAS NÃO APROVADAS: NUTRIDRINK PROTEIN SLIM / NUTRIDRINK DIET CONTROL/ NUTRIDRINK WEIGHT CONTROL / NUTRIDRINK WEIGHT MANAGEMENT / NUTRIDRINK HUNGERY SMART / NUTRIDRINK SMART WEIGHT / NUTRIDRINK FAT CONTROL / NUTRIDRINK W CONTROL / NUTRIDRINK META CONTROL / NUTRIDRINK DIET NOW / NUTRIDRINK SMART REDUCE / NUTRIDRINK WEIGHT SOLUTION / NUTRIDRINK BARI
+
+457 Inclusão de Marca
+
+ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL SABOR ARTIFICIAL DE BAUNILHA - HOLANDA
+
+25004.110059/2011-16 6.6577.0090.005-1
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 01/2022
+
+MARCAS APROVADAS: NUTRIDRINK PROTEIN PLUS / NUTRIDRINK PROTEIN ADVANCED / NUTRIDRINK PROTEIN MAX / NUTRIDRINK PROTEIN BOOSTER / NUTRIDRINK ACTIVE / NUTRIDRINK PROTEIN / NUTRIDRINK PROTEIN ACTIVE / NUTRIDRINK WHEY
+
+MARCAS NÃO APROVADAS: NUTRIDRINK PROTEIN SLIM / NUTRIDRINK DIET CONTROL/ NUTRIDRINK WEIGHT CONTROL / NUTRIDRINK WEIGHT MANAGEMENT / NUTRIDRINK HUNGERY SMART / NUTRIDRINK SMART WEIGHT / NUTRIDRINK FAT CONTROL / NUTRIDRINK W CONTROL / NUTRIDRINK META CONTROL / NUTRIDRINK DIET NOW / NUTRIDRINK SMART REDUCE / NUTRIDRINK WEIGHT SOLUTION / NUTRIDRINK BARI
+
+457 Inclusão de Marca
+
+ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL SABOR ARTIFICIAL DE BAUNILHA - INGLATERRA
+
+25004.110059/2011-16 6.6577.0090.006-8
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 01/2022
+
+MARCAS APROVADAS: NUTRIDRINK PROTEIN PLUS / NUTRIDRINK PROTEIN ADVANCED / NUTRIDRINK PROTEIN MAX / NUTRIDRINK PROTEIN BOOSTER / NUTRIDRINK ACTIVE / NUTRIDRINK PROTEIN / NUTRIDRINK PROTEIN ACTIVE / NUTRIDRINK WHEY
+
+MARCAS NÃO APROVADAS: NUTRIDRINK PROTEIN SLIM / NUTRIDRINK DIET CONTROL/ NUTRIDRINK WEIGHT CONTROL / NUTRIDRINK WEIGHT MANAGEMENT / NUTRIDRINK HUNGERY SMART / NUTRIDRINK SMART WEIGHT / NUTRIDRINK FAT CONTROL / NUTRIDRINK W CONTROL / NUTRIDRINK META CONTROL / NUTRIDRINK DIET NOW / NUTRIDRINK SMART REDUCE / NUTRIDRINK WEIGHT SOLUTION / NUTRIDRINK BARI
+
+457 Inclusão de Marca
+
+ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL SABOR ARTIFICIAL DE BAUNILHA - SOROCABA/SP
+
+25004.110059/2011-16 6.6577.0090.007-6
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 01/2022
+
+MARCAS APROVADAS: NUTRIDRINK PROTEIN PLUS / NUTRIDRINK PROTEIN ADVANCED / NUTRIDRINK PROTEIN MAX / NUTRIDRINK PROTEIN BOOSTER / NUTRIDRINK ACTIVE / NUTRIDRINK PROTEIN / NUTRIDRINK PROTEIN ACTIVE / NUTRIDRINK WHEY
+
+MARCAS NÃO APROVADAS: NUTRIDRINK PROTEIN SLIM / NUTRIDRINK DIET CONTROL/ NUTRIDRINK WEIGHT CONTROL / NUTRIDRINK WEIGHT MANAGEMENT / NUTRIDRINK HUNGERY SMART / NUTRIDRINK SMART WEIGHT / NUTRIDRINK FAT CONTROL / NUTRIDRINK W CONTROL / NUTRIDRINK META CONTROL / NUTRIDRINK DIET NOW / NUTRIDRINK SMART REDUCE / NUTRIDRINK WEIGHT SOLUTION / NUTRIDRINK BARI
+
+457 Inclusão de Marca
+
+ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL SABOR ARTIFICIAL DE MORANGO - CHINA
+
+25004.110060/2011-96 6.6577.0092.001-8
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 02/2022
+
+MARCAS APROVADAS: NUTRIDRINK PROTEIN PLUS / NUTRIDRINK PROTEIN ADVANCED / NUTRIDRINK PROTEIN MAX / NUTRIDRINK PROTEIN BOOSTER / NUTRIDRINK ACTIVE / NUTRIDRINK PROTEIN / NUTRIDRINK PROTEIN ACTIVE / NUTRIDRINK WHEY
+
+MARCAS NÃO APROVADAS: NUTRIDRINK PROTEIN SLIM / NUTRIDRINK DIET CONTROL / NUTRIDRINK WEIGHT CONTROL / NUTRIDRINK WEIGHT MANAGEMENT / NUTRIDRINK HUNGERY SMART / NUTRIDRINK SMART WEIGHT / NUTRIDRINK FAT CONTROL / NUTRIDRINK W CONTROL / NUTRIDRINK META CONTROL / NUTRIDRINK DIET NOW / NUTRIDRINK BARI / NUTRIDRINK SMART REDUCE / NUTRIDRINK WEIGHT SOLUTION
+
+457 Inclusão de Marca
+
+ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL SABOR ARTIFICIAL DE MORANGO - ARGENTINA
+
+25004.110060/2011-96 6.6577.0092.002-6
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 02/2022
+
+MARCAS APROVADAS: NUTRIDRINK PROTEIN PLUS / NUTRIDRINK PROTEIN ADVANCED / NUTRIDRINK PROTEIN MAX / NUTRIDRINK PROTEIN BOOSTER / NUTRIDRINK ACTIVE / NUTRIDRINK PROTEIN / NUTRIDRINK PROTEIN ACTIVE / NUTRIDRINK WHEY
+
+MARCAS NÃO APROVADAS: NUTRIDRINK PROTEIN SLIM / NUTRIDRINK DIET CONTROL / NUTRIDRINK WEIGHT CONTROL / NUTRIDRINK WEIGHT MANAGEMENT / NUTRIDRINK HUNGERY SMART / NUTRIDRINK SMART WEIGHT / NUTRIDRINK FAT CONTROL / NUTRIDRINK W CONTROL / NUTRIDRINK META CONTROL / NUTRIDRINK DIET NOW / NUTRIDRINK BARI / NUTRIDRINK SMART REDUCE / NUTRIDRINK WEIGHT SOLUTION
+
+457 Inclusão de Marca
+
+ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL SABOR ARTIFICIAL DE MORANGO - ALEMANHA
+
+25004.110060/2011-96 6.6577.0092.003-4
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 02/2022
+
+MARCAS APROVADAS: NUTRIDRINK PROTEIN PLUS / NUTRIDRINK PROTEIN ADVANCED / NUTRIDRINK PROTEIN MAX / NUTRIDRINK PROTEIN BOOSTER / NUTRIDRINK ACTIVE / NUTRIDRINK PROTEIN / NUTRIDRINK PROTEIN ACTIVE / NUTRIDRINK WHEY
+
+MARCAS NÃO APROVADAS: NUTRIDRINK PROTEIN SLIM / NUTRIDRINK DIET CONTROL / NUTRIDRINK WEIGHT CONTROL / NUTRIDRINK WEIGHT MANAGEMENT / NUTRIDRINK HUNGERY SMART / NUTRIDRINK SMART WEIGHT / NUTRIDRINK FAT CONTROL / NUTRIDRINK W CONTROL / NUTRIDRINK META CONTROL / NUTRIDRINK DIET NOW / NUTRIDRINK BARI / NUTRIDRINK SMART REDUCE / NUTRIDRINK WEIGHT SOLUTION
+
+457 Inclusão de Marca
+
+ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL SABOR ARTIFICIAL DE MORANGO - POÇOS DE CALDAS/MG
+
+25004.110060/2011-96 6.6577.0092.004-2
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 02/2022
+
+MARCAS APROVADAS: NUTRIDRINK PROTEIN PLUS / NUTRIDRINK PROTEIN ADVANCED / NUTRIDRINK PROTEIN MAX / NUTRIDRINK PROTEIN BOOSTER / NUTRIDRINK ACTIVE / NUTRIDRINK PROTEIN / NUTRIDRINK PROTEIN ACTIVE / NUTRIDRINK WHEY
+
+MARCAS NÃO APROVADAS: NUTRIDRINK PROTEIN SLIM / NUTRIDRINK DIET CONTROL / NUTRIDRINK WEIGHT CONTROL / NUTRIDRINK WEIGHT MANAGEMENT / NUTRIDRINK HUNGERY SMART / NUTRIDRINK SMART WEIGHT / NUTRIDRINK FAT CONTROL / NUTRIDRINK W CONTROL / NUTRIDRINK META CONTROL / NUTRIDRINK DIET NOW / NUTRIDRINK BARI / NUTRIDRINK SMART REDUCE / NUTRIDRINK WEIGHT SOLUTION
+
+457 Inclusão de Marca
+
+ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL SABOR ARTIFICIAL DE MORANGO - HOLANDA
+
+25004.110060/2011-96 6.6577.0092.005-0
+
+ELASTOMERICA 18 Meses
+
+CELULOSICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 02/2022
+
+MARCAS APROVADAS: NUTRIDRINK PROTEIN PLUS / NUTRIDRINK PROTEIN ADVANCED / NUTRIDRINK PROTEIN MAX / NUTRIDRINK PROTEIN BOOSTER / NUTRIDRINK ACTIVE / NUTRIDRINK PROTEIN / NUTRIDRINK PROTEIN ACTIVE / NUTRIDRINK WHEY
+
+MARCAS NÃO APROVADAS: NUTRIDRINK PROTEIN SLIM / NUTRIDRINK DIET CONTROL / NUTRIDRINK WEIGHT CONTROL / NUTRIDRINK WEIGHT MANAGEMENT / NUTRIDRINK HUNGERY SMART / NUTRIDRINK SMART WEIGHT / NUTRIDRINK FAT CONTROL / NUTRIDRINK W CONTROL / NUTRIDRINK META CONTROL / NUTRIDRINK DIET NOW / NUTRIDRINK BARI / NUTRIDRINK SMART REDUCE / NUTRIDRINK WEIGHT SOLUTION
+
+457 Inclusão de Marca
+
+ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL SABOR ARTIFICIAL DE MORANGO - INGLATERRA
+
+25004.110060/2011-96 6.6577.0092.006-9
+
+ELASTOMERICA 18 Meses
+
+CELULOSICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 02/2022
+
+MARCAS APROVADAS: NUTRIDRINK PROTEIN PLUS / NUTRIDRINK PROTEIN ADVANCED / NUTRIDRINK PROTEIN MAX / NUTRIDRINK PROTEIN BOOSTER / NUTRIDRINK ACTIVE / NUTRIDRINK PROTEIN / NUTRIDRINK PROTEIN ACTIVE / NUTRIDRINK WHEY
+
+MARCAS NÃO APROVADAS: NUTRIDRINK PROTEIN SLIM / NUTRIDRINK DIET CONTROL / NUTRIDRINK WEIGHT CONTROL / NUTRIDRINK WEIGHT MANAGEMENT / NUTRIDRINK HUNGERY SMART / NUTRIDRINK SMART WEIGHT / NUTRIDRINK FAT CONTROL / NUTRIDRINK W CONTROL / NUTRIDRINK META CONTROL / NUTRIDRINK DIET NOW / NUTRIDRINK BARI / NUTRIDRINK SMART REDUCE / NUTRIDRINK WEIGHT SOLUTION
+
+457 Inclusão de Marca
+
+ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL OU ORAL SABOR ARTIFICIAL DE MORANGO - SOROCABA/SP
+
+25004.110060/2011-96 6.6577.0092.007-7
+
+ELASTOMERICA 18 Meses
+
+CELULOSICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 02/2022
+
+MARCAS APROVADAS: NUTRIDRINK PROTEIN PLUS / NUTRIDRINK PROTEIN ADVANCED / NUTRIDRINK PROTEIN MAX / NUTRIDRINK PROTEIN BOOSTER / NUTRIDRINK ACTIVE / NUTRIDRINK PROTEIN / NUTRIDRINK PROTEIN ACTIVE / NUTRIDRINK WHEY
+
+MARCAS NÃO APROVADAS: NUTRIDRINK PROTEIN SLIM / NUTRIDRINK DIET CONTROL / NUTRIDRINK WEIGHT CONTROL / NUTRIDRINK WEIGHT MANAGEMENT / NUTRIDRINK HUNGERY SMART / NUTRIDRINK SMART WEIGHT / NUTRIDRINK FAT CONTROL / NUTRIDRINK W CONTROL / NUTRIDRINK META CONTROL / NUTRIDRINK DIET NOW / NUTRIDRINK BARI / NUTRIDRINK SMART REDUCE / NUTRIDRINK WEIGHT SOLUTION
+
+457 Inclusão de Marca
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - ARGENTINA (BA)
+
+25351.435934/2013-46 6.6577.0122.001-1
+
+CELULOSICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+ALIMENTOS INFANTIS 10/2024
+
+4080 Alteração de fórmula de fórmulas infantis
+
+4093 Revalidação de registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - ALEMANHA
+
+25351.435934/2013-46 6.6577.0122.002-8
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 10/2024
+
+4080 Alteração de fórmula de fórmulas infantis
+
+4093 Revalidação de registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - ARGENTINA (ER)
+
+25351.435934/2013-46 6.6577.0122.004-4
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 10/2024
+
+4080 Alteração de fórmula de fórmulas infantis
+
+4093 Revalidação de registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - FRANÇA
+
+25351.435934/2013-46 6.6577.0122.005-2
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 10/2024
+
+4080 Alteração de fórmula de fórmulas infantis
+
+4093 Revalidação de registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - HOLANDA
+
+25351.435934/2013-46 6.6577.0122.006-0
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 10/2024
+
+4080 Alteração de fórmula de fórmulas infantis
+
+4093 Revalidação de registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - INDONESIA
+
+25351.435934/2013-46 6.6577.0122.007-9
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 10/2024
+
+4080 Alteração de fórmula de fórmulas infantis
+
+4093 Revalidação de registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - IRLANDA (WE)
+
+25351.435934/2013-46 6.6577.0122.008-7
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 10/2024
+
+4080 Alteração de fórmula de fórmulas infantis
+
+4093 Revalidação de registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - IRLANDA (MA)
+
+25351.435934/2013-46 6.6577.0122.009-5
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 10/2024
+
+4080 Alteração de fórmula de fórmulas infantis
+
+4093 Revalidação de registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - MALASIA
+
+25351.435934/2013-46 6.6577.0122.010-9
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 10/2024
+
+4080 Alteração de fórmula de fórmulas infantis
+
+4093 Revalidação de registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - NOVA ZELANDIA
+
+25351.435934/2013-46 6.6577.0122.011-7
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 10/2024
+
+4080 Alteração de fórmula de fórmulas infantis
+
+4093 Revalidação de registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - POLONIA
+
+25351.435934/2013-46 6.6577.0122.012-5
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 10/2024
+
+4080 Alteração de fórmula de fórmulas infantis
+
+4093 Revalidação de registro de fórmulas infantis
+
+FÓRMULA INFANTIL DE SEGUIMENTO PARA CRIANÇAS DE PRIMEIRA INFÂNCIA - POÇOS DE CALDAS/MG
+
+25351.435934/2013-46 6.6577.0122.013-3
+
+CELULOSICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+ALIMENTOS INFANTIS 10/2024
+
+4080 Alteração de fórmula de fórmulas infantis
+
+4093 Revalidação de registro de fórmulas infantis
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - ARGENTINA (BA)
+
+25351.468628/2017-14 6.6577.0158.001-6
+
+CELULOSICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2023
+
+ESPESSAR
+
+457 Inclusão de Marca
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - ARGENTINA (ER)
+
+25351.468628/2017-14 6.6577.0158.002-4
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2023
+
+ESPESSAR
+
+457 Inclusão de Marca
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - POÇOS DE CALDAS/MGSÃO PAULO/SP
+
+25351.468628/2017-14 6.6577.0158.003-2
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2023
+
+ESPESSAR
+
+457 Inclusão de Marca
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - ALEMANHA
+
+25351.468628/2017-14 6.6577.0158.004-0
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2023
+
+ESPESSAR
+
+457 Inclusão de Marca
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - FRANÇA
+
+25351.468628/2017-14 6.6577.0158.005-9
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2023
+
+ESPESSAR
+
+457 Inclusão de Marca
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - HOLANDA
+
+25351.468628/2017-14 6.6577.0158.006-7
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2023
+
+ESPESSAR
+
+457 Inclusão de Marca
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - INDONÉSIA
+
+25351.468628/2017-14 6.6577.0158.007-5
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2023
+
+ESPESSAR
+
+457 Inclusão de Marca
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - IRLANDA (MA)
+
+25351.468628/2017-14 6.6577.0158.008-3
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2023
+
+ESPESSAR
+
+457 Inclusão de Marca
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - IRLANDA (WE)
+
+25351.468628/2017-14 6.6577.0158.009-1
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2023
+
+ESPESSAR
+
+457 Inclusão de Marca
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - MALÁSIA
+
+25351.468628/2017-14 6.6577.0158.010-5
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2023
+
+ESPESSAR
+
+457 Inclusão de Marca
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - NOVA ZELÂNDIA
+
+25351.468628/2017-14 6.6577.0158.011-3
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2023
+
+ESPESSAR
+
+457 Inclusão de Marca
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - POLÔNIA
+
+25351.468628/2017-14 6.6577.0158.012-1
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2023
+
+ESPESSAR
+
+457 Inclusão de Marca
+
+FÓRMULA INFANTIL PARA LACTENTES E DE SEGUIMENTO PARA LACTENTES DESTINADA A NECESSIDADES DIETOTERÁPICAS ESPECÍFICAS ESPESSADA COM GOMA JATAÍ - HOLANDA 2
+
+25351.468628/2017-14 6.6577.0158.013-1
+
+ELASTOMERICA 18 Meses
+
+PLASTICA 18 Meses
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ALIMENTOS INFANTIS 09/2023
+
+ESPESSAR
+
+457 Inclusão de Marca
+
+FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL SABOR ARTIFICIAL DE BAUNILHA - HOLANDA
+
+25351.527756/2009-34 6.6577.0003.001-2
+
+PLASTICO 18 Meses
+
+ELASTOMERICA 18 Meses
+
+CELULOSICA 18 Meses
+
+METALICA 18 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 07/2023
+
+456 Alteração de Rotulagem
+
+FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL SABOR ARTIFICIAL DE BAUNILHA - ARGENTINA
+
+25351.527756/2009-34 6.6577.0003.002-0
+
+CELULOSICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICO 18 Meses
+
+ELASTOMERICA 18 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 07/2023
+
+456 Alteração de Rotulagem
+
+FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL SABOR ARTIFICIAL DE BAUNILHA - ALEMANHA
+
+25351.527756/2009-34 6.6577.0003.003-9
+
+CELULOSICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICO 18 Meses
+
+ELASTOMERICA 18 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 07/2023
+
+456 Alteração de Rotulagem
+
+FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL SABOR ARTIFICIAL DE BAUNILHA - POÇOS DE CALDAS/MG
+
+25351.527756/2009-34 6.6577.0003.004-7
+
+CELULOSICA 18 Meses
+
+METALICA 18 Meses
+
+PLASTICO 18 Meses
+
+ELASTOMERICA 18 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 07/2023
+
+456 Alteração de Rotulagem
+
+FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL SABOR ARTIFICIAL DE BAUNILHA - INGLATERRA
+
+25351.527756/2009-34 6.6577.0003.005-5
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+PLASTICO 18 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 07/2023
+
+456 Alteração de Rotulagem
+
+FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL SABOR ARTIFICIAL DE BAUNILHA - CHINA
+
+25351.527756/2009-34 6.6577.0003.006-3
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+PLASTICO 18 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 07/2023
+
+456 Alteração de Rotulagem
+
+FÓRMULA MODIFICADA PARA NUTRIÇÃO ENTERAL E ORAL SABOR ARTIFICIAL DE BAUNILHA - SOROCABA/SP
+
+25351.527756/2009-34 6.6577.0003.007-1
+
+METALICA 18 Meses
+
+CELULOSICA 18 Meses
+
+ELASTOMERICA 18 Meses
+
+PLASTICO 18 Meses
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL 07/2023
+
+456 Alteração de Rotulagem
+
+-------------------------------------
+
+EMPÓRIO DA PAPINHA PRODUTOS ALIMENTÍCIOS LTDA. ME 10.156.375/0001-07
+
+SOPINHA DE FRANGO COM BATATA E LEGUMES CONGELADA SÃO PAULO/SP
+
+25004.110064/2010-34 6.6958.0016.001-8
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+SOPINHA DE LEGUMES E GEMA DE OVO CONGELADA SÃO PAULO/SP
+
+25004.110068/2010-41 6.6958.0019.001-4
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+SOPINHA COM PEDACINHOS DE FÍGADO, GRÃO DE BICO E LEGUMES CONGELADO SÃO PAULO/SP
+
+25004.110072/2010-04 6.6958.0018.001-9
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+SOPINHA COM PEDACINHOS DE LENTILHA, LEGUMES E OVOS CONGELADA SÃO PAULO/SP
+
+25004.110083/2010-49 6.6958.0007.001-9
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+SOPINHA COM PEDACINHOS DE FRANGO, AGRIÃO E LEGUMES CONGELADA SÃO PAULO/SP
+
+25004.110100/2010-21 6.6958.0024.001-1
+
+ALIMENTOS INFANTIS
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+-------------------------------------
+
+ENGEPACK EMBALAGENS SÃO PAULO SA 59.791.962/0017-16
+
+EMBALAGEM PET PCR GRAU ALIMENTÍCIO MONOCAMADA USO ÚNICO - GLOBAL PET (SÃO CARLOS/SP) - CRISTAL
+
+25351.144218/2013-08 6.7170.0001.009-1
+
+EMBALAGENS NOVAS TECNOLOGIAS ( RECICLADAS ) 04/2024
+
+4106 Extensão para registro único de embalagem PET-PCR
+
+EMBALAGEM PET PCR GRAU ALIMENTÍCIO MONOCAMADA USO ÚNICO - GLOBAL PET (SÃO CARLOS/SP) - VERDE 1
+
+25351.144218/2013-08 6.7170.0001.010-5
+
+EMBALAGENS NOVAS TECNOLOGIAS ( RECICLADAS ) 04/2024
+
+4106 Extensão para registro único de embalagem PET-PCR
+
+EMBALAGEM PET PCR GRAU ALIMENTÍCIO MONOCAMADA USO ÚNICO - GLOBAL PET (SÃO CARLOS/SP) - VERDE 2
+
+25351.144218/2013-08 6.7170.0001.011-3
+
+EMBALAGENS NOVAS TECNOLOGIAS ( RECICLADAS ) 04/2024
+
+4106 Extensão para registro único de embalagem PET-PCR
+
+-------------------------------------
+
+FARMOQUÍMICA S/A 33.349.473/0001-58
+
+SUPLEMENTO ALIMENTAR DE LACTOBACILLUS ACIDOPHILUS NCFM EM COMPRIMIDOS
+
+25351.720536/2017-42 6.7239.0016.001-9
+
+PLASTICO 24 Meses
+
+METALICA 24 Meses
+
+Suplementos Alimentares Contendo Probióticos e/ou Enzimas 01/2025
+
+MARCAS APROVADAS:EXÍMIA DS / EXÍMIA AC / EXÍMIA PRÓ DS / EXÍMIA PROBIATOPIC / EXÍMIA D.A. / PRONUTRI ACID / PROBIO / PROPOWER / PROREGLÉR / PROBIAC-N / PROBIAC / PROBIACN / PRONUTRI / LACTOPOWER / LACTODAY / LACTOFUL / BIOSPRO / DESQUAM / BIO / IMECAP PRO / IMECAP AC / IMECAP HN / FQM / FQM MELORA / FLORA / SIMBIOLIFE / SIMBIOSER / SIMBIPRO / NITAPRO / CALPRO / SEPRO / SEDAPRO
+
+MARCA NÃO APROVADA: EXÍMIA
+
+4077 Registro de Suplementos Alimentares Contendo Probióticos e/ou Enzimas
+
+-------------------------------------
+
+FRESENIUS KABI BRASIL LTDA 49.324.221/0001-04
+
+ALIMENTO PARA SUPLEMENTAÇÃO DE NUTRIÇÃO ENTERAL SABOR BAUNILHA ALEMANHA
+
+25004.260027/2012-10 6.2047.9978.001-2
+
+ALIMENTOS PARA NUTRIÇÃO ENTERAL
+
+4055 Cancelamento de Registro de Alimentos - Anvisa
+
+-------------------------------------
+
+MINIMENU PRODUTOS ALIMENTICIOS EIRELI - ME 26.882.255/0001-19
+
+SOPINHA CANJINHA
+
+25351.469059/2019-88 6.7447.0006.001-3
+
+CELULOSICA 06 Meses
+
+ALIMENTOS INFANTIS 01/2025
+
+MINIMENU
+
+4066 Registro único de alimentos de transição para lactentes e crianças de primeira infância
+
+SOPINHA AMASSADINHA GUISADINHO DE CARNE, ARROZ, FEIJÃO E JERIMUM
+
+25351.473192/2019-39 6.7447.0007.001-9
+
+CELULOSICA 06 Meses
+
+ALIMENTOS INFANTIS 01/2025
+
+MINIMENU
+
+4066 Registro único de alimentos de transição para lactentes e crianças de primeira infância
+
+AMASSADINHO DE CARNE MOÍDA COM BATATA DOCE
+
+25351.473193/2019-83 6.7447.0008.001-4
+
+CELULOSICA 06 Meses
+
+ALIMENTOS INFANTIS 01/2025
+
+MINIMENU
+
+4066 Registro único de alimentos de transição para lactentes e crianças de primeira infância
+
+SOPINHA AMASSADINHO DE CARNE, CREME DE ESPINAFRE E ARROZ
+
+25351.499772/2019-56 6.7447.0009.001-1
+
+CELULOSICA 06 Meses
+
+ALIMENTOS INFANTIS 01/2025
+
+MINIMENU
+
+4066 Registro único de alimentos de transição para lactentes e crianças de primeira infância
+
+SOPINHA AMASSADINHA DE FRANGO, ARROZ, FEIJÃO E BATATA
+
+25351.499776/2019-34 6.7447.0010.001-5
+
+CELULOSICA 06 Meses
+
+ALIMENTOS INFANTIS 01/2025
+
+MINIMENU
+
+4066 Registro único de alimentos de transição para lactentes e crianças de primeira infância
+
+-------------------------------------
+
+NUTRACOM INDUSTRIA E COMERCIO LTDA 25.859.018/0001-74
+
+SUPLEMENTO ALIMENTAR EM COMPRIMIDOS MASTIGÁVEIS COM LACTASE DE ASPERGILLUS ORYZAE - 5.000 FCC - POUSO ALEGRE/MG
+
+25351.634478/2018-16 6.6992.0102.001-7
+
+METALICA 24 Meses
+
+Suplementos Alimentares Contendo Probióticos e/ou Enzimas 01/2024
+
+456 Alteração de Rotulagem
+
+SUPLEMENTO ALIMENTAR EM COMPRIMIDOS MASTIGÁVEIS COM LACTASE DE ASPERGILLUS ORYZAE - 10.000 FCC - POUSO ALEGRE/MG
+
+25351.634478/2018-16 6.6992.0102.002-5
+
+METALICA 24 Meses
+
+Suplementos Alimentares Contendo Probióticos e/ou Enzimas 01/2024
+
+456 Alteração de Rotulagem
+
+SUPLEMENTO ALIMENTAR EM COMPRIMIDOS MASTIGÁVEIS COM LACTASE DE ASPERGILLUS ORYZAE - DIADEMA 5.000 FCC
+
+25351.634478/2018-16 6.6992.0102.003-3
+
+METALICA 24 Meses
+
+Suplementos Alimentares Contendo Probióticos e/ou Enzimas 01/2024
+
+456 Alteração de Rotulagem
+
+SUPLEMENTO ALIMENTAR EM COMPRIMIDOS MASTIGÁVEIS COM LACTASE DE ASPERGILLUS ORYZAE - DIADEMA 10.000 FCC
+
+25351.634478/2018-16 6.6992.0102.004-1
+
+METALICA 24 Meses
+
+Suplementos Alimentares Contendo Probióticos e/ou Enzimas 01/2024
+
+456 Alteração de Rotulagem
+
+-------------------------------------
+
+NUTRENDS EIRELI - ME 06.997.850/0001-92
+
+LACTASE EM CÁPSULAS VARGINHA/MG
+
+25351.007687/2016-87 6.7153.0045.001-5
+
+CELULOSICA 24 Meses
+
+METALICA 24 Meses
+
+PLASTICA 24 Meses
+
+VIDRO 24 Meses
+
+ALIMENTOS C/ALEGAÇOES DE PROPRIEDADES FUNCIONAL E OU DE SAUDE 01/2023
+
+MARCAS APROVADAS: LACTASE / NATURAL WEATHER / LACTHUS / NATURE WELL / NUTRITION ALL / DR SHAPE / DPOAN
+
+MARCA NÃO APROVADA: CELLGENIX
+
+457 Inclusão de Marca
+
+-------------------------------------
+
+SANIBRAS MEDICAMENTOS E NUTRIÇÃO LTDA. 82.268.269/0001-18
+
+PÓ PARA PREPARO DE ALIMENTO A BASE DE SOJA COM LUTEÍNA SABOR FRANGO E VEGETAIS
+
+25351.593441/2012-04 6.2575.0079.001-8
+
+ALIMENTOS C/ALEGAÇOES DE PROPRIEDADES FUNCIONAL E OU DE SAUDE
+
+4055 Cancelamento de Registro de Alimentos - Anvisa

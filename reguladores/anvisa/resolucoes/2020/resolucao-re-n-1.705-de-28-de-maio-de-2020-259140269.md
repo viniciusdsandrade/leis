@@ -12,12 +12,89 @@ edicao: "102"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-1.705-de-28-de-maio-de-2020-259140269"
 sha256_html_fonte: 825cb73dece66ec6e55527410c4cb6cf4a998d9114bc9da279e2b293356a7e69
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 1.705, DE 28 DE MAIO DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE Nº 1.705, DE 28 DE MAIO DE 2020</p><p class="dou-paragraph" >O Gerente-Geral de Inspeção e Fiscalização Sanitária, no uso das atribuições que lhe confere o art. 171, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC n° 255, de 10 de dezembro de 2018;</p><p class="dou-paragraph" >considerando o cumprimento dos requisitos dispostos no art. 8°, da Resolução de Diretoria Colegiada - RDC nº 183, de 17 de outubro de 2017, resolve:</p><p class="dou-paragraph" >Art. 1º Conceder às empresas constantes no anexo a Certificação de Boas Práticas de Fabricação de Produtos para Saúde.</p><p class="dou-paragraph" >Art. 2º A presente certificação terá validade de 2 (dois) anos a partir de sua publicação.</p><p class="dou-paragraph" >Art. 3º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">RONALDO LUCIO PONCIANO GOMES</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >Fabricante: Beijing Lepu Medical Technology Co., Ltd</p><p class="dou-paragraph" >Endereço: Building 7-1, No.37 Chaoqian Road, Pequim, 102200, China</p><p class="dou-paragraph" >Solicitante: Unik Comercial Importadora e Exportadora Ltda CNPJ: 13.994.860/0002-10</p><p class="dou-paragraph" >Autorização de Funcionamento: 8.19.922-6 Expediente: 1592649/20-3</p><p class="dou-paragraph" >Certificado de Boas Práticas de Fabricação de Produtos para Saúde:</p><p class="dou-paragraph" >Produtos para diagnóstico de uso in vitro da classe III.</p><p class="dou-paragraph" >-------------------------------------------------------------------------------------</p><p class="dou-paragraph" >Fabricante: Genrui Biotech Inc.</p><p class="dou-paragraph" >Endereço: 4-10F, Building 3, Geya Technology Park, Guangming District, 518106, Shenzhen, China</p><p class="dou-paragraph" >Solicitante: Ostheon Comércio Importação e Exportação de Produtos Hospitalares Ltda CNPJ: 10.591.513/0001-78</p><p class="dou-paragraph" >Autorização de Funcionamento: 8.05.747-0 Expediente: 1407410/20-2</p><p class="dou-paragraph" >Certificado de Boas Práticas de Fabricação de Produtos para Saúde:</p><p class="dou-paragraph" >Produtos para Diagnóstico de uso In Vitro da Classe III.</p><p class="dou-paragraph" >-------------------------------------------------------------------------------------</p><p class="dou-paragraph" >Fabricante: Genrui Biotech Inc.</p><p class="dou-paragraph" >Endereço: 4-10F, Building 3, Geya Technology Park, Guangming District, 518106, Shenzhen, China</p><p class="dou-paragraph" >Solicitante: VR Medical Importadora e Distribuidora de Produtos Médicos Ltda CNPJ: 04.718.143/0001-94</p><p class="dou-paragraph" >Autorização de Funcionamento: 8.01.025-1 Expediente: 1378570/20-1</p><p class="dou-paragraph" >Certificado de Boas Práticas de Fabricação de Produtos para Saúde:</p><p class="dou-paragraph" >Produtos para Diagnóstico de uso In Vitro da Classe III.</p><p class="dou-paragraph" >-------------------------------------------------------------------------------------</p><p class="dou-paragraph" >Fabricante: NewScen Coast Bio-Pharmaceutical Co.,Ltd.</p><p class="dou-paragraph" >Endereço: Nº 65, 6th Street Tianjin TEDA, Tianjin, 300457, China</p><p class="dou-paragraph" >Solicitante: Carisma Comercial Ltda. CNPJ: 00.411.210/0001-72</p><p class="dou-paragraph" >Autorização de Funcionamento: 8.15.562-7 Expediente:1407232/20-7</p><p class="dou-paragraph" >Certificado de Boas Práticas de Fabricação de Produtos para Saúde:</p><p class="dou-paragraph" >Produtos para diagnóstico de uso in vitro da classe III.</p><p class="dou-paragraph" >-------------------------------------------------------------------------------------</p><p class="dou-paragraph" >Fabricante: Zybio Inc.</p><p class="dou-paragraph" >Endereço: Floor 1 to Floor 4, Building 30, No.6 of Taikang Road, Block C of Jianqiao Industrial Park, Dadukou District, 400082- Chongqing, China</p><p class="dou-paragraph" >Solicitante: Silimed - Indústria de Implantes Ltda. CNPJ: 29.503.802/0001-04</p><p class="dou-paragraph" >Autorização de Funcionamento: 1.01.021-8 Expediente: 1421423/20-1</p><p class="dou-paragraph" >Certificado de Boas Práticas de Fabricação de Produtos para Saúde:</p><p class="dou-paragraph" >Produtos para diagnóstico de uso in vitro da classe III.</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 1.705, DE 28 DE MAIO DE 2020
 
+O Gerente-Geral de Inspeção e Fiscalização Sanitária, no uso das atribuições que lhe confere o art. 171, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC n° 255, de 10 de dezembro de 2018;
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+considerando o cumprimento dos requisitos dispostos no art. 8°, da Resolução de Diretoria Colegiada - RDC nº 183, de 17 de outubro de 2017, resolve:
+
+**Art. 1º** Conceder às empresas constantes no anexo a Certificação de Boas Práticas de Fabricação de Produtos para Saúde.
+
+**Art. 2º** A presente certificação terá validade de 2 (dois) anos a partir de sua publicação.
+
+**Art. 3º** Esta Resolução entra em vigor na data de sua publicação.
+
+RONALDO LUCIO PONCIANO GOMES
+
+## ANEXO
+
+Fabricante: Beijing Lepu Medical Technology Co., Ltd
+
+Endereço: Building 7-1, No.37 Chaoqian Road, Pequim, 102200, China
+
+Solicitante: Unik Comercial Importadora e Exportadora Ltda CNPJ: 13.994.860/0002-10
+
+Autorização de Funcionamento: 8.19.922-6 Expediente: 1592649/20-3
+
+Certificado de Boas Práticas de Fabricação de Produtos para Saúde:
+
+Produtos para diagnóstico de uso in vitro da classe III.
+
+-------------------------------------------------------------------------------------
+
+Fabricante: Genrui Biotech Inc.
+
+Endereço: 4-10F, Building 3, Geya Technology Park, Guangming District, 518106, Shenzhen, China
+
+Solicitante: Ostheon Comércio Importação e Exportação de Produtos Hospitalares Ltda CNPJ: 10.591.513/0001-78
+
+Autorização de Funcionamento: 8.05.747-0 Expediente: 1407410/20-2
+
+Certificado de Boas Práticas de Fabricação de Produtos para Saúde:
+
+Produtos para Diagnóstico de uso In Vitro da Classe III.
+
+-------------------------------------------------------------------------------------
+
+Fabricante: Genrui Biotech Inc.
+
+Endereço: 4-10F, Building 3, Geya Technology Park, Guangming District, 518106, Shenzhen, China
+
+Solicitante: VR Medical Importadora e Distribuidora de Produtos Médicos Ltda CNPJ: 04.718.143/0001-94
+
+Autorização de Funcionamento: 8.01.025-1 Expediente: 1378570/20-1
+
+Certificado de Boas Práticas de Fabricação de Produtos para Saúde:
+
+Produtos para Diagnóstico de uso In Vitro da Classe III.
+
+-------------------------------------------------------------------------------------
+
+Fabricante: NewScen Coast Bio-Pharmaceutical Co.,Ltd.
+
+Endereço: Nº 65, 6th Street Tianjin TEDA, Tianjin, 300457, China
+
+Solicitante: Carisma Comercial Ltda. CNPJ: 00.411.210/0001-72
+
+Autorização de Funcionamento: 8.15.562-7 Expediente:1407232/20-7
+
+Certificado de Boas Práticas de Fabricação de Produtos para Saúde:
+
+Produtos para diagnóstico de uso in vitro da classe III.
+
+-------------------------------------------------------------------------------------
+
+Fabricante: Zybio Inc.
+
+Endereço: Floor 1 to Floor 4, Building 30, No.6 of Taikang Road, Block C of Jianqiao Industrial Park, Dadukou District, 400082- Chongqing, China
+
+Solicitante: Silimed - Indústria de Implantes Ltda. CNPJ: 29.503.802/0001-04
+
+Autorização de Funcionamento: 1.01.021-8 Expediente: 1421423/20-1
+
+Certificado de Boas Práticas de Fabricação de Produtos para Saúde:
+
+Produtos para diagnóstico de uso in vitro da classe III.

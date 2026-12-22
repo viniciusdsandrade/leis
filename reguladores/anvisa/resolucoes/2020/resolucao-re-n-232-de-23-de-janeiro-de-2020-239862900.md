@@ -12,12 +12,99 @@ edicao: "18"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-232-de-23-de-janeiro-de-2020-239862900"
 sha256_html_fonte: 11d4cb77d7fe304a7f8095f89b2284bdf522dbc10e8d11bca2f37d589aed7aba
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 232, DE 23 DE JANEIRO DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE Nº 232, DE 23 DE JANEIRO DE 2020</p><p class="dou-paragraph" >A Coordenadora de Autorização de Funcionamento de Empresas, no uso das atribuições que lhe confere o art. 169, aliado ao art. 54, I, §1° do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC n° 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art. 1º. Indeferir o pedido de Alteração de Autorização de Funcionamento das Empresas constantes no anexo desta Resolução.</p><p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">PATRICIA AZEVEDO CHAGAS</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >EMPRESA: CIRÚRGICA BONAPARTE LTDA.-ME</p><p class="dou-paragraph" >ENDEREÇO: RUA ULISSES TORNINCASA, Nº 127</p><p class="dou-paragraph" >BAIRRO: VILA SÃO JOSÉ CEP: 09581220 - SÃO CAETANO DO SUL/SP</p><p class="dou-paragraph" >CNPJ: 04.228.124/0001-80</p><p class="dou-paragraph" >PROCESSO: 25351.254084/2008-14</p><p class="dou-paragraph" >MOTIVO DO INDEFERIMENTO:</p><p class="dou-paragraph" >Petição em desacordo com a RDC 76/2008. Não há previsão de ampliação de atividade para AFE de varejista de produtos para saúde. A empresa deve solicitar o cancelamento da autorização vigente juntamente com o pedido de nova autorização para a atividade requerida.</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: RPJ Importadora, Exportadora e Distribuidora de Produtos para Saúde Eireli - EPP</p><p class="dou-paragraph" >ENDEREÇO: Rua Bertioga nº 149, Conjunto 115</p><p class="dou-paragraph" >BAIRRO: Chácara Inglesa CEP: 04141100 - SÃO PAULO/SP</p><p class="dou-paragraph" >CNPJ: 29.079.141/0001-23</p><p class="dou-paragraph" >PROCESSO: 25351.387088/2018-41</p><p class="dou-paragraph" >MOTIVO DO INDEFERIMENTO:</p><p class="dou-paragraph" >Não apresentação de documento vigente, com dados atualizados, emitido pela autoridade sanitária local competente, que ateste o cumprimento dos requisitos técnicos para as atividades e classes pleiteadas, conforme disposto no artigo 15 e artigo 18 da RDC nº 16/2014.</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: FENERGY COMÉRCIO DE PRODUTOS MÉDICO HOSPITALARES LTDA.</p><p class="dou-paragraph" >ENDEREÇO: Rua Damasco, 150</p><p class="dou-paragraph" >BAIRRO: Azenha CEP: 90160010 - PORTO ALEGRE/RS</p><p class="dou-paragraph" >CNPJ: 85.121.986/0003-72</p><p class="dou-paragraph" >PROCESSO: 25351.730388/2018-55</p><p class="dou-paragraph" >MOTIVO DO INDEFERIMENTO:</p><p class="dou-paragraph" >O documento apresentado pela empresa foi emitido pela autoridade sanitária local competente há mais de 12 (doze) meses, contrariando o artigo 17, da RDC n° 16/2014.</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: NEL CIRÚRGICA COMERCIAL HOSPITALAR LTDA</p><p class="dou-paragraph" >ENDEREÇO: TR SIA TRECHO 3 LOTE, 985 SALA 112/113</p><p class="dou-paragraph" >BAIRRO: ZONA INDUSTRIAL (GUARA) CEP: 71200038 - BRASÍLIA/DF</p><p class="dou-paragraph" >CNPJ: 28.899.807/0001-27</p><p class="dou-paragraph" >PROCESSO: 25351.280044/2019-72</p><p class="dou-paragraph" >MOTIVO DO INDEFERIMENTO:</p><p class="dou-paragraph" >Petição em desacordo com a RDC 76/2008. Não há previsão de ampliação de atividade para AFE de varejista de produtos para saúde. A empresa deve solicitar o cancelamento da autorização vigente juntamente com o pedido de nova autorização para a atividade requerida.</p><p class="dou-paragraph" >----------------------------------------------------</p><p class="dou-paragraph" >EMPRESA: GO-UP A TECNOLOGIA COSMÉTICA EIRELI EPP</p><p class="dou-paragraph" >ENDEREÇO: RUA ALCÂNTARA 634</p><p class="dou-paragraph" >BAIRRO: VILA MARIA BAIXA CEP: 02110010 - SÃO PAULO/SP</p><p class="dou-paragraph" >CNPJ: 02.438.052/0001-70</p><p class="dou-paragraph" >PROCESSO: 25000.020622/98-35</p><p class="dou-paragraph" >MOTIVO DO INDEFERIMENTO:</p><p class="dou-paragraph" >Não apresentação de documento vigente com dados atualizados, emitido pela autoridade sanitária local competente, que ateste o cumprimento dos requisitos técnicos para as atividades e classes pleiteadas, conforme disposto no artigo 15 e artigo 18 da RDC nº 16/2014.</p><p class="dou-paragraph" >_ _ _ _ _ _ _ _ _ _ _ _</p><p class="dou-paragraph" >Total de Empresas : 5</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 232, DE 23 DE JANEIRO DE 2020
 
+A Coordenadora de Autorização de Funcionamento de Empresas, no uso das atribuições que lhe confere o art. 169, aliado ao art. 54, I, §1° do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC n° 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º.** Indeferir o pedido de Alteração de Autorização de Funcionamento das Empresas constantes no anexo desta Resolução.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+PATRICIA AZEVEDO CHAGAS
+
+## ANEXO
+
+EMPRESA: CIRÚRGICA BONAPARTE LTDA.-ME
+
+ENDEREÇO: RUA ULISSES TORNINCASA, Nº 127
+
+BAIRRO: VILA SÃO JOSÉ CEP: 09581220 - SÃO CAETANO DO SUL/SP
+
+CNPJ: 04.228.124/0001-80
+
+PROCESSO: 25351.254084/2008-14
+
+MOTIVO DO INDEFERIMENTO:
+
+Petição em desacordo com a RDC 76/2008. Não há previsão de ampliação de atividade para AFE de varejista de produtos para saúde. A empresa deve solicitar o cancelamento da autorização vigente juntamente com o pedido de nova autorização para a atividade requerida.
+
+----------------------------------------------------
+
+EMPRESA: RPJ Importadora, Exportadora e Distribuidora de Produtos para Saúde Eireli - EPP
+
+ENDEREÇO: Rua Bertioga nº 149, Conjunto 115
+
+BAIRRO: Chácara Inglesa CEP: 04141100 - SÃO PAULO/SP
+
+CNPJ: 29.079.141/0001-23
+
+PROCESSO: 25351.387088/2018-41
+
+MOTIVO DO INDEFERIMENTO:
+
+Não apresentação de documento vigente, com dados atualizados, emitido pela autoridade sanitária local competente, que ateste o cumprimento dos requisitos técnicos para as atividades e classes pleiteadas, conforme disposto no artigo 15 e artigo 18 da RDC nº 16/2014.
+
+----------------------------------------------------
+
+EMPRESA: FENERGY COMÉRCIO DE PRODUTOS MÉDICO HOSPITALARES LTDA.
+
+ENDEREÇO: Rua Damasco, 150
+
+BAIRRO: Azenha CEP: 90160010 - PORTO ALEGRE/RS
+
+CNPJ: 85.121.986/0003-72
+
+PROCESSO: 25351.730388/2018-55
+
+MOTIVO DO INDEFERIMENTO:
+
+O documento apresentado pela empresa foi emitido pela autoridade sanitária local competente há mais de 12 (doze) meses, contrariando o artigo 17, da RDC n° 16/2014.
+
+----------------------------------------------------
+
+EMPRESA: NEL CIRÚRGICA COMERCIAL HOSPITALAR LTDA
+
+ENDEREÇO: TR SIA TRECHO 3 LOTE, 985 SALA 112/113
+
+BAIRRO: ZONA INDUSTRIAL (GUARA) CEP: 71200038 - BRASÍLIA/DF
+
+CNPJ: 28.899.807/0001-27
+
+PROCESSO: 25351.280044/2019-72
+
+MOTIVO DO INDEFERIMENTO:
+
+Petição em desacordo com a RDC 76/2008. Não há previsão de ampliação de atividade para AFE de varejista de produtos para saúde. A empresa deve solicitar o cancelamento da autorização vigente juntamente com o pedido de nova autorização para a atividade requerida.
+
+----------------------------------------------------
+
+EMPRESA: GO-UP A TECNOLOGIA COSMÉTICA EIRELI EPP
+
+ENDEREÇO: RUA ALCÂNTARA 634
+
+BAIRRO: VILA MARIA BAIXA CEP: 02110010 - SÃO PAULO/SP
+
+CNPJ: 02.438.052/0001-70
+
+PROCESSO: 25000.020622/98-35
+
+MOTIVO DO INDEFERIMENTO:
+
+Não apresentação de documento vigente com dados atualizados, emitido pela autoridade sanitária local competente, que ateste o cumprimento dos requisitos técnicos para as atividades e classes pleiteadas, conforme disposto no artigo 15 e artigo 18 da RDC nº 16/2014.
+
+\_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_
+
+Total de Empresas : 5

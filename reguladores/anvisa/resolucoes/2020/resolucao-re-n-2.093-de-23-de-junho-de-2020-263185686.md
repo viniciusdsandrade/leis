@@ -12,12 +12,165 @@ edicao: "119"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-2.093-de-23-de-junho-de-2020-263185686"
 sha256_html_fonte: d654f3b270e7dfcf02a081bd16aed8a6609cb250d1eba84abaaf3ec033f9968b
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE nº 2.093, DE 23 DE jUNHO DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE nº 2.093, DE 23 DE jUNHO DE 2020</p><p class="dou-paragraph" >O Gerente de Produtos de Higiene, Perfumes, Cosméticos e Saneantes no uso das atribuições que lhe confere o art. 164, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art.1º Deferir os registros e as petições dos produtos de higiene pessoal, perfumes e cosméticos, conforme anexo.</p><p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">ITAMAR DE FALCO JUNIOR</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >NOME DA EMPRESA / CNPJ</p><p class="dou-paragraph" >NOME DO PRODUTO E MARCA</p><p class="dou-paragraph" >NÚMERO DO PROCESSO / REGISTRO</p><p class="dou-paragraph" >PETIÇÃO(ÕES) / EXPEDIENTE(S)</p><p class="dou-paragraph" >____________________________________</p><p class="dou-paragraph" >AGE DO BRASIL INDUSTRIA E COMERCIO LTDA / 004.845.059/0003-01</p><p class="dou-paragraph" >L'ORÉAL PARIS GEL ANTISSÉPTICO PARA AS MÃOS</p><p class="dou-paragraph" >25351.439633/2020-15 / 234130230</p><p class="dou-paragraph" >287 - REG. COSMÉTICOS - Registro de Produto - Nacional / 1567969/20-8</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >ANCLA´S INDÚSTRIA E COMÉRCIO DE COSMÉTICOS LTDA - EPP / 019.138.182/0001-90</p><p class="dou-paragraph" >COMPANHIA DA FORMULA SUN CARE PROTETOR SOLAR FPS 60</p><p class="dou-paragraph" >25351.978987/2016-82 / 275470034</p><p class="dou-paragraph" >230 - REG. COSMÉTICOS - Modificação de Fórmula de Produto Registrado - Nacional / 0762676/20-5</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >BE FACTORY LABORATORIES, INDUSTRIA, COMERCIO, IMPORTACAO E EXPORTACAO LTDA / 013.406.983/0001-02</p><p class="dou-paragraph" >GEL ANTISSÉPTICO CLEAN SEPT</p><p class="dou-paragraph" >25351.292189/2020-50 / 277760002</p><p class="dou-paragraph" >287 - REG. COSMÉTICOS - Registro de Produto - Nacional / 1127581/20-1</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >BOTHÂNICO HAIR COSMETIC NATURAL LTDA ME / 004.687.938/0001-82</p><p class="dou-paragraph" >ÁLCOOL GEL 70% ANTISSÉPTICO HIGIENIZADOR PARA AS MÃOS FLORIGEN</p><p class="dou-paragraph" >25351.420794/2020-27 / 243570003</p><p class="dou-paragraph" >287 - REG. COSMÉTICOS - Registro de Produto - Nacional / 1509432/20-5</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >Ceras Johnson Ltda / 033.122.466/0007-04</p><p class="dou-paragraph" >Lysoform Álcool Gel Lavanda</p><p class="dou-paragraph" >25351.425572/2020-09 / 201920522</p><p class="dou-paragraph" >287 - REG. COSMÉTICOS - Registro de Produto - Nacional / 1523113/20-1</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >COR BRASIL INDÚSTRIA E COMÉRCIO S.A / 002.546.009/0001-28</p><p class="dou-paragraph" >SUPER RELAXANTE CAPILAR - BELEZA NATURAL - BY ZICA</p><p class="dou-paragraph" >25351.280105/2009-60 / 235640008</p><p class="dou-paragraph" >2102 - REG. COSMÉTICOS - Inclusão de Fabricante Nacional para Produto Registrado / 0721213/20-5</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >Cosmoderma industria e com. ltda-me / 009.601.610/0001-15</p><p class="dou-paragraph" >PRO-SUN FPS 60 COM REPELENTE</p><p class="dou-paragraph" >25351.178146/2020-62 / 251160061</p><p class="dou-paragraph" >287 - REG. COSMÉTICOS - Registro de Produto - Nacional / 0762137/20-0</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >DANY MARQUES DE SOUZA EIRELI / 009.321.224/0001-70</p><p class="dou-paragraph" >ÁLCOOL GEL ANTISSÉPTICO PARA MÃOS - ALCHEMIA</p><p class="dou-paragraph" >25351.261002/2020-76 / 248870001</p><p class="dou-paragraph" >287 - REG. COSMÉTICOS - Registro de Produto - Nacional / 1034663/20-8</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >ELECTRIC INK INDÚSTRIA COMÉRCIO IMPORTAÇÃO E EXPORTAÇÃO LTDA / 008.244.232/0001-05</p><p class="dou-paragraph" >ELECTRIC INK DROP GEL</p><p class="dou-paragraph" >25351.246670/2020-73 / 402620003</p><p class="dou-paragraph" >287 - REG. COSMÉTICOS - Registro de Produto - Nacional / 0991118/20-1</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >ELFEN INDUSTRIA E COMERCIO LTDA - ME / 015.318.065/0001-57</p><p class="dou-paragraph" >HAND GEL</p><p class="dou-paragraph" >25351.750643/2019-67 / 265230010</p><p class="dou-paragraph" >287 - REG. COSMÉTICOS - Registro de Produto - Nacional / 3619125/19-6</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >JCS INDUSTRIA COMERCIO IMPORTACAO E EXPORTACAO DE COSMETICOS EIRELI / 006.210.247/0001-19</p><p class="dou-paragraph" >MAXIMUS GEL HIGIENIZANTE E HIDRATANTE PARA AS MÃOS</p><p class="dou-paragraph" >25351.292311/2020-98 / 238080065</p><p class="dou-paragraph" >287 - REG. COSMÉTICOS - Registro de Produto - Nacional / 1127708/20-1</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >NATURELLE IND E COMERCIO DE PRODUTOS NATURAIS LTDA / 048.561.369/0001-08</p><p class="dou-paragraph" >ADA TINA COMPATIVE MULTI PROTECTION</p><p class="dou-paragraph" >25351.215510/2020-82 / 206640898</p><p class="dou-paragraph" >287 - REG. COSMÉTICOS - Registro de Produto - Nacional / 0894890/20-4</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >PARUZIAS INDÚSTRIA E COMÉRCIO DE COSMÉTICOS LTDA - ME / 005.772.986/0001-31</p><p class="dou-paragraph" >Álcool Gel Antisséptico para as mãos Millim</p><p class="dou-paragraph" >25351.292123/2020-60 / 238270030</p><p class="dou-paragraph" >287 - REG. COSMÉTICOS - Registro de Produto - Nacional / 1127472/20-8</p><p class="dou-paragraph" >--------------------------------------</p><p class="dou-paragraph" >ROCHADEL - COMÉRCIO E INDÚSTRIA DE COSMÉTICOS EIRELI / 090.278.284/0001-75</p><p class="dou-paragraph" >GEL ANTISSÉPTICO D'AGUA NATURAL</p><p class="dou-paragraph" >25351.196750/2020-71 / 213800056</p><p class="dou-paragraph" >287 - REG. COSMÉTICOS - Registro de Produto - Nacional / 0829370/20-0</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE nº 2.093, DE 23 DE jUNHO DE 2020
 
+O Gerente de Produtos de Higiene, Perfumes, Cosméticos e Saneantes no uso das atribuições que lhe confere o art. 164, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art.1º** Deferir os registros e as petições dos produtos de higiene pessoal, perfumes e cosméticos, conforme anexo.
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+ITAMAR DE FALCO JUNIOR
+
+## ANEXO
+
+NOME DA EMPRESA / CNPJ
+
+NOME DO PRODUTO E MARCA
+
+NÚMERO DO PROCESSO / REGISTRO
+
+PETIÇÃO(ÕES) / EXPEDIENTE(S)
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+AGE DO BRASIL INDUSTRIA E COMERCIO LTDA / 004.845.059/0003-01
+
+L'ORÉAL PARIS GEL ANTISSÉPTICO PARA AS MÃOS
+
+25351.439633/2020-15 / 234130230
+
+287 - REG. COSMÉTICOS - Registro de Produto - Nacional / 1567969/20-8
+
+--------------------------------------
+
+ANCLA´S INDÚSTRIA E COMÉRCIO DE COSMÉTICOS LTDA - EPP / 019.138.182/0001-90
+
+COMPANHIA DA FORMULA SUN CARE PROTETOR SOLAR FPS 60
+
+25351.978987/2016-82 / 275470034
+
+230 - REG. COSMÉTICOS - Modificação de Fórmula de Produto Registrado - Nacional / 0762676/20-5
+
+--------------------------------------
+
+BE FACTORY LABORATORIES, INDUSTRIA, COMERCIO, IMPORTACAO E EXPORTACAO LTDA / 013.406.983/0001-02
+
+GEL ANTISSÉPTICO CLEAN SEPT
+
+25351.292189/2020-50 / 277760002
+
+287 - REG. COSMÉTICOS - Registro de Produto - Nacional / 1127581/20-1
+
+--------------------------------------
+
+BOTHÂNICO HAIR COSMETIC NATURAL LTDA ME / 004.687.938/0001-82
+
+ÁLCOOL GEL 70% ANTISSÉPTICO HIGIENIZADOR PARA AS MÃOS FLORIGEN
+
+25351.420794/2020-27 / 243570003
+
+287 - REG. COSMÉTICOS - Registro de Produto - Nacional / 1509432/20-5
+
+--------------------------------------
+
+Ceras Johnson Ltda / 033.122.466/0007-04
+
+Lysoform Álcool Gel Lavanda
+
+25351.425572/2020-09 / 201920522
+
+287 - REG. COSMÉTICOS - Registro de Produto - Nacional / 1523113/20-1
+
+--------------------------------------
+
+COR BRASIL INDÚSTRIA E COMÉRCIO S.A / 002.546.009/0001-28
+
+SUPER RELAXANTE CAPILAR - BELEZA NATURAL - BY ZICA
+
+25351.280105/2009-60 / 235640008
+
+2102 - REG. COSMÉTICOS - Inclusão de Fabricante Nacional para Produto Registrado / 0721213/20-5
+
+--------------------------------------
+
+Cosmoderma industria e com. ltda-me / 009.601.610/0001-15
+
+PRO-SUN FPS 60 COM REPELENTE
+
+25351.178146/2020-62 / 251160061
+
+287 - REG. COSMÉTICOS - Registro de Produto - Nacional / 0762137/20-0
+
+--------------------------------------
+
+DANY MARQUES DE SOUZA EIRELI / 009.321.224/0001-70
+
+ÁLCOOL GEL ANTISSÉPTICO PARA MÃOS - ALCHEMIA
+
+25351.261002/2020-76 / 248870001
+
+287 - REG. COSMÉTICOS - Registro de Produto - Nacional / 1034663/20-8
+
+--------------------------------------
+
+ELECTRIC INK INDÚSTRIA COMÉRCIO IMPORTAÇÃO E EXPORTAÇÃO LTDA / 008.244.232/0001-05
+
+ELECTRIC INK DROP GEL
+
+25351.246670/2020-73 / 402620003
+
+287 - REG. COSMÉTICOS - Registro de Produto - Nacional / 0991118/20-1
+
+--------------------------------------
+
+ELFEN INDUSTRIA E COMERCIO LTDA - ME / 015.318.065/0001-57
+
+HAND GEL
+
+25351.750643/2019-67 / 265230010
+
+287 - REG. COSMÉTICOS - Registro de Produto - Nacional / 3619125/19-6
+
+--------------------------------------
+
+JCS INDUSTRIA COMERCIO IMPORTACAO E EXPORTACAO DE COSMETICOS EIRELI / 006.210.247/0001-19
+
+MAXIMUS GEL HIGIENIZANTE E HIDRATANTE PARA AS MÃOS
+
+25351.292311/2020-98 / 238080065
+
+287 - REG. COSMÉTICOS - Registro de Produto - Nacional / 1127708/20-1
+
+--------------------------------------
+
+NATURELLE IND E COMERCIO DE PRODUTOS NATURAIS LTDA / 048.561.369/0001-08
+
+ADA TINA COMPATIVE MULTI PROTECTION
+
+25351.215510/2020-82 / 206640898
+
+287 - REG. COSMÉTICOS - Registro de Produto - Nacional / 0894890/20-4
+
+--------------------------------------
+
+PARUZIAS INDÚSTRIA E COMÉRCIO DE COSMÉTICOS LTDA - ME / 005.772.986/0001-31
+
+Álcool Gel Antisséptico para as mãos Millim
+
+25351.292123/2020-60 / 238270030
+
+287 - REG. COSMÉTICOS - Registro de Produto - Nacional / 1127472/20-8
+
+--------------------------------------
+
+ROCHADEL - COMÉRCIO E INDÚSTRIA DE COSMÉTICOS EIRELI / 090.278.284/0001-75
+
+GEL ANTISSÉPTICO D'AGUA NATURAL
+
+25351.196750/2020-71 / 213800056
+
+287 - REG. COSMÉTICOS - Registro de Produto - Nacional / 0829370/20-0

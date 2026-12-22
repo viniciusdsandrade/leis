@@ -12,33 +12,39 @@ edicao: "114"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-1.966-de-15-de-junho-de-2022-408553910"
 sha256_html_fonte: 210a848c9363b50daa667d5b200642f8caa0068648cfa3fc6bb0facad0b229e7
 baixado_em: 2026-10-20
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE Nº 1.966, DE 15 DE JUNHO DE 2022
 
-<div class="texto-dou"><html>
- <head></head>
- <body>
-  <p class="identifica">RESOLUÇÃO-RE Nº 1.966, DE 15 DE JUNHO DE 2022</p>
-  <p class="dou-paragraph" >A Gerente-Geral substituta de Medicamentos e Produtos Biológicos no uso das atribuições que lhe confere o art. 100, aliado ao art. 203, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 585, de 10 de dezembro de 2021, resolve:</p>
-  <p class="dou-paragraph" >Art. 1º Prorrogar por até 40 dias do prazo original, no caso de petições prioritárias, e por até 122 dias do prazo original no caso de petições ordinárias, nos termos do § 5º do art. 17-A da Lei nº 6.360, de 23 de setembro de 1976, o(s) prazo(s) para publicação de decisão referente às petições de registro listadas no ANEXO:</p>
-  <p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p>
-  <p class="assina">PATRICIA KOTT TOMAZETT</p>
-  <p class="anexo">ANEXO</p>
-  <p class="dou-paragraph" >NOME DA EMPRESA CNPJ</p>
-  <p class="dou-paragraph" >NUMERO DE EXPEDIENTE DATA DO PROTOCOLO</p>
-  <p class="dou-paragraph" >-----------------------------------------------------------------------------------------------------------------</p>
-  <p class="dou-paragraph" >AMRYT BRASIL COMERCIO E IMPORTACAO DE MEDICAMENTOS LTDA 14555259000103</p>
-  <p class="dou-paragraph" >0959852229 08/03/2022</p>
-  <p class="dou-paragraph" >-----------------------------------------------------------------------------------------------------------------</p>
-  <p class="dou-paragraph" >MERCK SHARP &amp; DOHME FARMACEUTICA LTDA. 03560974000118</p>
-  <p class="dou-paragraph" >1341879223 22/03/2022</p>
-  <p class="dou-paragraph" >-----------------------------------------------------------------------------------------------------------------</p>
-  <p class="dou-paragraph" >ASTRAZENECA DO BRASIL LTDA 60318797000100</p>
-  <p class="dou-paragraph" >1435223221 29/03/2022</p>
- </body>
-</html></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE Nº 1.966, DE 15 DE JUNHO DE 2022
 
+A Gerente-Geral substituta de Medicamentos e Produtos Biológicos no uso das atribuições que lhe confere o art. 100, aliado ao art. 203, I, § 1º do Regimento Interno aprovado pela Resolução de Diretoria Colegiada - RDC nº 585, de 10 de dezembro de 2021, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º** Prorrogar por até 40 dias do prazo original, no caso de petições prioritárias, e por até 122 dias do prazo original no caso de petições ordinárias, nos termos do § 5º do art. 17-A da Lei nº 6.360, de 23 de setembro de 1976, o(s) prazo(s) para publicação de decisão referente às petições de registro listadas no ANEXO:
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+PATRICIA KOTT TOMAZETT
+
+## ANEXO
+
+NOME DA EMPRESA CNPJ
+
+NUMERO DE EXPEDIENTE DATA DO PROTOCOLO
+
+-----------------------------------------------------------------------------------------------------------------
+
+AMRYT BRASIL COMERCIO E IMPORTACAO DE MEDICAMENTOS LTDA 14555259000103
+
+0959852229 08/03/2022
+
+-----------------------------------------------------------------------------------------------------------------
+
+MERCK SHARP & DOHME FARMACEUTICA LTDA. 03560974000118
+
+1341879223 22/03/2022
+
+-----------------------------------------------------------------------------------------------------------------
+
+ASTRAZENECA DO BRASIL LTDA 60318797000100
+
+1435223221 29/03/2022

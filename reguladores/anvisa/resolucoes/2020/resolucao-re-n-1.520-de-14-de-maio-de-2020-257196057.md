@@ -12,12 +12,119 @@ edicao: "93"
 fonte: "https://www.in.gov.br/web/dou/-/resolucao-re-n-1.520-de-14-de-maio-de-2020-257196057"
 sha256_html_fonte: 5499c37c59a49d1cadbc1063305c0aa71d4a6dbe20e614dd3dea984908581dea
 baixado_em: 2026-10-21
-representacao_corpo: "html-nativo-texto-dou-v1"
 ---
 # RESOLUÇÃO-RE nº 1.520, DE 14 DE MAIO DE 2020
 
-<div class="texto-dou"><p class="identifica">RESOLUÇÃO-RE nº 1.520, DE 14 DE MAIO DE 2020</p><p class="dou-paragraph" >O Gerente-Geral de Medicamentos e Produtos Biológicos, no uso das atribuições que lhe confere o art. 130, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:</p><p class="dou-paragraph" >Art. 1º Indeferir petições relacionadas à Gerência-Geral de Medicamentos, conforme anexo;</p><p class="dou-paragraph" >Art. 2º Esta Resolução entra em vigor na data de sua publicação.</p><p class="assina">GUSTAVO MENDES LIMA SANTOS</p><p class="dou-paragraph" >ANEXO</p><p class="dou-paragraph" >NOME DA EMPRESA CNPJ</p><p class="dou-paragraph" >PRINCIPIO(S) ATIVO(S)</p><p class="dou-paragraph" >NOME DO MEDICAMENTO NUMERO DO PROCESSO VENCIMENTO DO REGISTRO</p><p class="dou-paragraph" >ASSUNTO DA PETIÇÃO EXPEDIENTE</p><p class="dou-paragraph" >NUMERO DE REGISTRO VALIDADE</p><p class="dou-paragraph" >APRESENTAÇÃO DO PRODUTO</p><p class="dou-paragraph" >PRINCIPIO(S) ATIVO(S)</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >APSEN FARMACEUTICA S/A 62462015000129</p><p class="dou-paragraph" >VOLUXY 25351.067348/2017-01</p><p class="dou-paragraph" >1577 ESPECÍFICO - REGISTRO DE MEDICAMENTO 0198990/17-3</p><p class="dou-paragraph" >CAP DURA CT BL AL PLAS TRANS X 10</p><p class="dou-paragraph" >QUERATINA + CISTINA + PANTOTENATO CALCICO + NITRATO DE TIAMINA + ÁCIDO PARAMINOBENZÓICO + LEVEDURA</p><p class="dou-paragraph" >CAP DURA CT BL AL PLAS TRANS X 30</p><p class="dou-paragraph" >QUERATINA + CISTINA + PANTOTENATO DE CÁLCIO + NITRATO DE TIAMINA + ÁCIDO PARAMINOBENZÓICO + LEVEDURA</p><p class="dou-paragraph" >CAP DURA CT BL AL PLAS TRANS X 60</p><p class="dou-paragraph" >QUERATINA + CISTINA + PANTOTENATO DE CÁLCIO + NITRATO DE TIAMINA + ÁCIDO PARAMINOBENZÓICO + LEVEDURA</p><p class="dou-paragraph" >CAP DURA CT BL AL PLAS TRANS X 90</p><p class="dou-paragraph" >QUERATINA + CISTINA + PANTOTENATO DE CALCIO + NITRATO DE TIAMINA + ÁCIDO PARAMINOBENZÓICO + LEVEDURA</p><p class="dou-paragraph" >CAP DURA CT BL AL PLAS TRANS X 120</p><p class="dou-paragraph" >QUERATINA + CISTINA + PANTOTENATO DE CALCIO + NITRATO DE TIAMINA + ÁCIDO PARAMINOBENZÓICO + LEVEDURA</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. 44734671000151</p><p class="dou-paragraph" >cloridrato de dextrocetamina</p><p class="dou-paragraph" >KETAMIN 25000.013550/97-25 12/2027</p><p class="dou-paragraph" >11121 RDC 73/2016 - NOVO - INCLUSÃO DE NOVA INDICAÇÃO TERAPÊUTICA 2289923/17-5</p><p class="dou-paragraph" >1.0298.0213.006-6 24 Meses</p><p class="dou-paragraph" >50 MG/ML SOL INJ IM/IV CX 5 FA VD AMB X 10 ML</p><p class="dou-paragraph" >1.0298.0213.007-4 24 Meses</p><p class="dou-paragraph" >50 MG/ML SOL INJ IM/IV CX 25 AMP VD AMB X 2 ML</p><p class="dou-paragraph" >1.0298.0213.008-2 24 Meses</p><p class="dou-paragraph" >50 MG/ML SOL INJ IM/IV CX 50 FA VD AMB X 10 ML</p><p class="dou-paragraph" >1.0298.0213.009-0 24 Meses</p><p class="dou-paragraph" >50 MG/ML SOL INJ IM/IV CX 36 AMP VD AMB X 2 ML</p><p class="dou-paragraph" >1.0298.0213.010-4 24 Meses</p><p class="dou-paragraph" >50 MG/ML SOL INJ IM/IV CX 25 FA VD AMB X 10 ML</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >DR. REDDYS FARMACÊUTICA DO BRASIL LTDA 03978166000175</p><p class="dou-paragraph" >deferasirox</p><p class="dou-paragraph" >JEDOXRED 25351.102847/2019-97</p><p class="dou-paragraph" >150 SIMILAR - REGISTRO DE MEDICAMENTO SIMILAR 0155471/19-9</p><p class="dou-paragraph" >125 MG COM SUS OR CT BL AL PLAS PVC/PE/PVDC TRANS X 28</p><p class="dou-paragraph" >250 MG COM SUS OR CT BL AL PLAS PVC/PE/PVCD TRANS X 28</p><p class="dou-paragraph" >500 MG COM SUS OR CT BL AL PLAS PVC/PE/PVCD TRANS X 28</p><p class="dou-paragraph" >----------------------------</p><p class="dou-paragraph" >LABORATÓRIO QUÍMICO FARMACÊUTICO BERGAMO LTDA 61282661000141</p><p class="dou-paragraph" >CAPECITABINA</p><p class="dou-paragraph" >Kapiv® 25351.094604/2019-78</p><p class="dou-paragraph" >150 SIMILAR - REGISTRO DE MEDICAMENTO SIMILAR 0143040/19-8</p><p class="dou-paragraph" >150 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 60</p><p class="dou-paragraph" >500 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 120</p></div>
-&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
+RESOLUÇÃO-RE nº 1.520, DE 14 DE MAIO DE 2020
 
+O Gerente-Geral de Medicamentos e Produtos Biológicos, no uso das atribuições que lhe confere o art. 130, aliado ao art. 54, I, § 1º do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC nº 255, de 10 de dezembro de 2018, resolve:
 
-&#32;&#32;&#32;&#32;&#32;&#32;
+**Art. 1º** Indeferir petições relacionadas à Gerência-Geral de Medicamentos, conforme anexo;
+
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
+
+GUSTAVO MENDES LIMA SANTOS
+
+## ANEXO
+
+NOME DA EMPRESA CNPJ
+
+PRINCIPIO(S) ATIVO(S)
+
+NOME DO MEDICAMENTO NUMERO DO PROCESSO VENCIMENTO DO REGISTRO
+
+ASSUNTO DA PETIÇÃO EXPEDIENTE
+
+NUMERO DE REGISTRO VALIDADE
+
+APRESENTAÇÃO DO PRODUTO
+
+PRINCIPIO(S) ATIVO(S)
+
+----------------------------
+
+APSEN FARMACEUTICA S/A 62462015000129
+
+VOLUXY 25351.067348/2017-01
+
+1577 ESPECÍFICO - REGISTRO DE MEDICAMENTO 0198990/17-3
+
+CAP DURA CT BL AL PLAS TRANS X 10
+
+QUERATINA + CISTINA + PANTOTENATO CALCICO + NITRATO DE TIAMINA + ÁCIDO PARAMINOBENZÓICO + LEVEDURA
+
+CAP DURA CT BL AL PLAS TRANS X 30
+
+QUERATINA + CISTINA + PANTOTENATO DE CÁLCIO + NITRATO DE TIAMINA + ÁCIDO PARAMINOBENZÓICO + LEVEDURA
+
+CAP DURA CT BL AL PLAS TRANS X 60
+
+QUERATINA + CISTINA + PANTOTENATO DE CÁLCIO + NITRATO DE TIAMINA + ÁCIDO PARAMINOBENZÓICO + LEVEDURA
+
+CAP DURA CT BL AL PLAS TRANS X 90
+
+QUERATINA + CISTINA + PANTOTENATO DE CALCIO + NITRATO DE TIAMINA + ÁCIDO PARAMINOBENZÓICO + LEVEDURA
+
+CAP DURA CT BL AL PLAS TRANS X 120
+
+QUERATINA + CISTINA + PANTOTENATO DE CALCIO + NITRATO DE TIAMINA + ÁCIDO PARAMINOBENZÓICO + LEVEDURA
+
+----------------------------
+
+CRISTÁLIA PRODUTOS QUÍMICOS FARMACÊUTICOS LTDA. 44734671000151
+
+cloridrato de dextrocetamina
+
+KETAMIN 25000.013550/97-25 12/2027
+
+11121 RDC 73/2016 - NOVO - INCLUSÃO DE NOVA INDICAÇÃO TERAPÊUTICA 2289923/17-5
+
+1.0298.0213.006-6 24 Meses
+
+50 MG/ML SOL INJ IM/IV CX 5 FA VD AMB X 10 ML
+
+1.0298.0213.007-4 24 Meses
+
+50 MG/ML SOL INJ IM/IV CX 25 AMP VD AMB X 2 ML
+
+1.0298.0213.008-2 24 Meses
+
+50 MG/ML SOL INJ IM/IV CX 50 FA VD AMB X 10 ML
+
+1.0298.0213.009-0 24 Meses
+
+50 MG/ML SOL INJ IM/IV CX 36 AMP VD AMB X 2 ML
+
+1.0298.0213.010-4 24 Meses
+
+50 MG/ML SOL INJ IM/IV CX 25 FA VD AMB X 10 ML
+
+----------------------------
+
+DR. REDDYS FARMACÊUTICA DO BRASIL LTDA 03978166000175
+
+deferasirox
+
+JEDOXRED 25351.102847/2019-97
+
+150 SIMILAR - REGISTRO DE MEDICAMENTO SIMILAR 0155471/19-9
+
+125 MG COM SUS OR CT BL AL PLAS PVC/PE/PVDC TRANS X 28
+
+250 MG COM SUS OR CT BL AL PLAS PVC/PE/PVCD TRANS X 28
+
+500 MG COM SUS OR CT BL AL PLAS PVC/PE/PVCD TRANS X 28
+
+----------------------------
+
+LABORATÓRIO QUÍMICO FARMACÊUTICO BERGAMO LTDA 61282661000141
+
+CAPECITABINA
+
+Kapiv® 25351.094604/2019-78
+
+150 SIMILAR - REGISTRO DE MEDICAMENTO SIMILAR 0143040/19-8
+
+150 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 60
+
+500 MG COM REV CT BL AL PLAS PVC/PVDC TRANS X 120
