@@ -10,6 +10,8 @@ publicacao: ""
 fonte: "https://sapl.al.am.leg.br/norma/5887"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/1980/5887/5887_texto_integral.pdf"
 baixado_em: 2026-10-13
+situacao: "Revogada pela Lei nº 1.538 (D.Of. nº 25.061, de 28/07/1982)"
+revogada: true
 ---
 # Lei Ordinária nº 1.437, de 29 de dezembro de 1980
 

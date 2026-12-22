@@ -2489,6 +2489,11 @@
    ],
    "observacao_numero": "Número da ficha do SAPL, que cabe na sequência das leis; a epígrafe do anexo traz 10.288, que é de outra lei."
   },
+  "375": {
+   "sha256_fonte": "115acfe07bf2ad8fcfe507a2cc4bd07b2f9c63ae7fba7b38f3e969dd04b94779",
+   "data": "2003-12-15",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 05/12/2003."
+  },
   "428": {
    "sha256_fonte": "8e45c76b27f6c9afa7d54de2ea6276a7f10882dcf5f6baf9821aedd8bbf52eea",
    "data": "2002-10-31",
@@ -2513,6 +2518,13 @@
    "sha256_fonte": "f9880554356f21c23d8e0e65447de53a345214e1911346be19fc3137d40676df",
    "data": "2003-12-30",
    "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 30/12/2005."
+  },
+  "754": {
+   "sha256_fonte": "1b7521add9fe832f4e63a65346404d3c22c8fcee174ac1f685fd61233997d7ee",
+   "epigrafes_conferidas": [
+    "10112"
+   ],
+   "observacao_numero": "A epígrafe da folha traz 10.119, conferido na imagem; o OCR leu 10.112."
   },
   "789": {
    "sha256_fonte": "2fa0d5ebde0c5588157d18e7266c39f818c874e2aec49198eec014a725bd5351",
