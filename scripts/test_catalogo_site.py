@@ -952,6 +952,9 @@ class FiltroDaBusca(unittest.TestCase):
 
     def filtrar(self, endereco):
         return no_site(["filtro da busca"], """
+            function tem(o, k) { return Object.prototype.hasOwnProperty.call(o, k); }
+            var folhas = [['', 0], ['federal/leis-ordinarias/1990', 1], ['estaduais/SP/decretos/2001', 3]].map(function (p) {
+              return { i: p[1], classe: classeDaPasta({ caminho: p[0] }) }; });
             var f = lerFiltro(new URLSearchParams(entrada.endereco));
             var datas = { anos: expandir(entrada.datas.anos, new Uint16Array(5)), semVigor: expandir(entrada.datas.sem_vigor, new Uint8Array(5)) };
             var r = filtrar({ ids: Int32Array.from([0, 1, 2, 3, 4]), pontos: Uint8Array.from([5, 6, 7, 8, 9]) }, f, datas);
@@ -968,6 +971,25 @@ class FiltroDaBusca(unittest.TestCase):
 
     def test_sem_as_que_perderam_o_vigor(self):
         self.assertEqual(self.filtrar("vigor=1"), [[0, 2, 3], [5, 7, 8], 0, "&vigor=1"])
+
+    def test_tipo(self):
+        self.assertEqual(self.filtrar("tipo=constituicao"), [[0], [5], 0, "&tipo=constituicao"])
+        self.assertEqual(self.filtrar("tipo=leis&vigor=1"), [[2], [7], 0, "&vigor=1&tipo=leis"])
+        self.assertEqual(self.filtrar("tipo=decretos&de=2005"), [[4], [9], 0, "&de=2005&tipo=decretos"])
+        self.assertEqual(self.filtrar("tipo=tratados")[0], [])
+        self.assertEqual(self.filtrar("tipo=toString")[3], "")
+
+    def test_classe_da_pasta(self):
+        classes = {"": "constituicao", "federal/emendas-constitucionais": "constituicao", "federal/leis-constitucionais": "constituicao",
+                   "estaduais/BA/constituicao": "constituicao", "municipais/SP/campinas/lei-organica/1990": "constituicao",
+                   "federal/leis-ordinarias/1990": "leis", "federal/decretos-lei/1940": "leis", "estaduais/PE/decretos-lei-complementares": "leis",
+                   "municipais/RJ/rio-de-janeiro/plano-diretor": "leis", "municipais/SP/campinas/codigo-tributario/1969": "leis",
+                   "federal/medidas-provisorias/2020": "leis", "federal/decretos/1990": "decretos", "federal/decretos-nao-numerados/1991": "decretos",
+                   "federal/regulamentos": "decretos", "federal/decretos-legislativos/1990": "atos", "federal/resolucoes-senado": "atos",
+                   "estaduais/DF/portarias/2020": "atos", "reguladores/bcb/resolucoes": "atos", "jurisprudencia/stf/sumulas": "jurisprudencia",
+                   "tratados/bilaterais": "tratados"}
+        self.assertEqual(no_site(["filtro da busca"], "console.log(JSON.stringify(entrada.map(function (c) { return classeDaPasta({ caminho: c }); })));",
+                                 list(classes)), list(classes.values()))
 
 
 @com_o_site
