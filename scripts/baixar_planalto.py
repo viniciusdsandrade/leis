@@ -165,7 +165,7 @@ def extrair_anexos(html, url, rede):
     import urllib.parse
     from html import unescape
     from pathlib import Path
-    from comum import OCR_BIN, AVISO_OCR, texto_pdf_para_md
+    from comum import AVISO_OCR, ocr_vision, texto_pdf_para_md
     links = re.findall(r'<a\b[^>]*href=["\']([^"\']+)["\'][^>]*>\s*Download\s+para\s+(?:o\s+)?anexo\s*</a>', html, re.I)
     if not links:
         raise ValueError("anexo externo sem link reconhecível")
@@ -196,8 +196,9 @@ def extrair_anexos(html, url, rede):
                 if ocr_cache.exists():
                     texto = gzip.decompress(ocr_cache.read_bytes()).decode("utf-8")
                 else:
-                    proc = subprocess.run(["rtk", "proxy", OCR_BIN, str(pdf)], capture_output=True, timeout=1800, check=True)
-                    texto = proc.stdout.decode("utf-8")
+                    texto, erro = ocr_vision(str(pdf), prazo=1800)
+                    if erro:
+                        raise ValueError("o OCR do anexo falhou: " + erro)
                     ocr_cache.write_bytes(gzip.compress(texto.encode()))
                 usou_ocr, aviso = True, AVISO_OCR
             extraidas = [p for p in texto.split("\f") if p.strip()]

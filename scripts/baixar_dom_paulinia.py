@@ -55,7 +55,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import baixar_dom_campinas as dom  # noqa: E402
 import portal_diario_oficial as portal  # noqa: E402
-from comum import CANONICO, OCR_BIN, Rede, documento_para_md, slugify, yaml_str  # noqa: E402
+from comum import CANONICO, OCR_BIN, Rede, documento_para_md, ocr_vision, slugify, yaml_str  # noqa: E402
 from portal_diario_oficial import edicoes_da_pagina, vedados_pelo_robots  # noqa: E402,F401  (também usados pelos testes)
 
 MUNICIPIO, UF, CODIGO_IBGE = "Paulínia", "SP", "3536505"
@@ -174,8 +174,10 @@ def ocr_do_alto_da_capa(pdf, largura, altura):
             png = next(Path(tmp).glob("capa*.png"), None)
             if r.returncode != 0 or not png:
                 return ""
-            comando = [OCR_BIN, str(png)] if vision else ["tesseract", str(png), "stdout", "-l", "por"]
-            r = subprocess.run(comando, capture_output=True, timeout=120)
+            if vision:
+                texto, erro = ocr_vision(str(png), prazo=120)
+                return "" if erro else texto
+            r = subprocess.run(["tesseract", str(png), "stdout", "-l", "por"], capture_output=True, timeout=120)
             return r.stdout.decode("utf-8", "replace") if r.returncode == 0 else ""
     except (OSError, subprocess.TimeoutExpired):
         return ""
