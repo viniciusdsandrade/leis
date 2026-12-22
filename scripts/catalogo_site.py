@@ -681,6 +681,15 @@ def gravar_cache(arquivo, registros):
 
 # --- árvore e saída -----------------------------------------------------------------------------------
 
+def nome_do_municipio(nome):
+    """O nome como se escreve: muitas câmaras cadastram tudo em maiúsculas ("PORTO REAL DO COLÉGIO")."""
+    if nome != nome.upper():
+        return nome
+    palavras = [p if k and p in ("da", "das", "de", "do", "dos", "e") else
+                re.sub(r"(^|[-'’])(\w)", lambda m: m.group(1) + m.group(2).upper(), p) for k, p in enumerate(nome.lower().split())]
+    return re.sub(r"\bD(?=['’])", "d", " ".join(palavras))
+
+
 def rotulo(partes, municipios):
     """Rótulo de uma pasta pelo caminho; None quando o nome basta (anos)."""
     nome = partes[-1]
@@ -689,7 +698,7 @@ def rotulo(partes, municipios):
     if partes[0] in ("estaduais", "municipais") and len(partes) == 2:
         return UF_ROTULO.get(nome)
     if partes[0] == "municipais" and len(partes) == 3:
-        return municipios.get("/".join(partes)) or nome.replace("-", " ").title()
+        return nome_do_municipio(municipios.get("/".join(partes)) or "") or nome.replace("-", " ").title()
     if partes[0] == "reguladores" and len(partes) == 2:
         if nome in ORGAO_ROTULO:
             return ORGAO_ROTULO[nome]

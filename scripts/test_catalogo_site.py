@@ -227,6 +227,13 @@ class Extracao(unittest.TestCase):
         self.assertEqual(catalogo_site.termos_da_norma("reguladores/anvisa/resolucoes/2020/rdc-1-2020.md", reg)["anvisa"], 1)
 
 
+class NomeDoMunicipio(unittest.TestCase):
+    def test_maiusculas_viram_o_nome_como_se_escreve(self):
+        for bruto, nome in (("PORTO REAL DO COLÉGIO", "Porto Real do Colégio"), ("TANQUE D'ARCA", "Tanque d'Arca"),
+                            ("XIQUE-XIQUE", "Xique-Xique"), ("Conquista D'Oeste", "Conquista D'Oeste"), ("", "")):
+            self.assertEqual(catalogo_site.nome_do_municipio(bruto), nome)
+
+
 class Geracao(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

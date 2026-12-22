@@ -316,6 +316,17 @@ select:focus-visible { outline: 2px solid var(--foco); outline-offset: -1px; box
 .subpasta .num { flex: none; font-size: .875rem; color: var(--suave); }
 .subpasta small { display: block; font-size: .8125rem; color: var(--suave); }
 
+.rolagem { overflow-x: auto; border: 1px solid var(--borda); border-radius: 10px; background: var(--superficie); }
+.cobertura { width: 100%; border-collapse: collapse; font-size: .875rem; line-height: 1.4; font-variant-numeric: tabular-nums; }
+.cobertura th, .cobertura td { padding: 8px 14px; border-bottom: 1px solid var(--borda); font-weight: 400; text-align: left; white-space: nowrap; }
+.cobertura tbody tr:last-child > * { border-bottom: 0; }
+.cobertura thead th { color: var(--suave); font-size: .8125rem; font-weight: 600; }
+.cobertura tbody th { min-width: 180px; white-space: normal; }
+.cobertura .num { text-align: right; }
+.cobertura .lacunas { color: var(--texto-2); }
+.cobertura-nota { max-width: 68ch; margin: -4px 0 12px; color: var(--texto-2); }
+.faixa { display: inline-flex; gap: 2px; vertical-align: middle; }
+.faixa i { width: 12px; height: 16px; border: 1px solid var(--borda); border-radius: 2px; }
 .legenda-calor { display: inline-flex; align-items: center; gap: 5px; margin: 0; font-size: .8125rem; color: var(--suave); }
 .legenda-calor i { width: 14px; height: 14px; border: 1px solid var(--borda-forte); border-radius: 3px; }
 .decada { margin: 20px 0 8px; }
@@ -670,7 +681,7 @@ dialog.folha.sem-modal { position: fixed; inset: auto 0 0 0; z-index: 60; margin
   *, *::before, *::after { animation-duration: .001ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }
 }
 @media (forced-colors: active) {
-  .coluna i { background: CanvasText; }
+  .coluna i, .cobertura .faixa i[class] { background: CanvasText; }
   .coluna.ativa i { background: Highlight; }
   .sug.ativa, .sumario a[aria-current], .refinar li a[aria-current], .paginas li a[aria-current] { outline: 2px solid Highlight; outline-offset: -2px; }
   .calor-1, .calor-2, .calor-3, .calor-4, .calor-5 { background: Canvas; }
