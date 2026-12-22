@@ -6,6 +6,7 @@ import tempfile
 import gzip
 import hashlib
 import json
+import os
 from unittest.mock import patch, Mock
 from urllib.error import HTTPError
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -164,6 +165,16 @@ class TextoIntegral(unittest.TestCase):
             self.assertEqual([(x['path'], x['norma']) for x in anotado], [('federal/decretos/2000/dec-1-2000-01-01.md', 'DEC-1-2000-01-01')])
             self.assertEqual(anotado[0]['sha256_html'], hashlib.sha256(raw).hexdigest())
 
+    def test_anotacoes_de_um_lote(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(f, 'RAIZ', str(Path(tmp) / 'federal')):
+            destino = Path(tmp) / 'federal' / f.ANEXO_PENDENTE
+            destino.parent.mkdir()
+            for norma, estado in (('b', '1'), ('a', '1'), ('c', '1'), ('a', '2')):
+                f.anotar_pendente(f.ANEXO_PENDENTE, f'{f.RAIZ}/decretos/{norma}.md', {'estado': estado})
+            f.ordenar_pendentes()
+            self.assertEqual([(r['path'], r['estado']) for r in map(json.loads, destino.read_text(encoding='utf-8').splitlines())],
+                             [('federal/decretos/b.md', '1'), ('federal/decretos/c.md', '1'), ('federal/decretos/a.md', '2')])
+
     def test_imagem_na_pagina_como_pendencia_de_integralidade(self):
         d = {'tipo': 'DEC-n', 'numero': '1', 'dataassinatura': '01/01/2000',
              'normaNome': 'Decreto nº 1 de 01/01/2000', 'norma': 'DEC-1-2000-01-01', 'id': 'fixture'}
@@ -312,6 +323,59 @@ FAZ_PUBLICA_NOTA_AUSENTE = (
     'communicação da Legação dos Estados Unidos da America de 8 do corrente ao Ministerio das Relações Exteriores, cuja '
     'traducção official este acompanha.\n\nCapital Federal, 13 de junho de 1898, 10º da Republica.\n\n'
     'PRUDENTE J. DE MORAES BARROS.\n\nDionisio E. de Castro Cerqueira.')
+
+
+class FontesGuardadas(unittest.TestCase):
+    D = {'tipo': 'DEC-n', 'numero': '25037', 'dataassinatura': '02/06/1948', 'normaNome': 'Decreto nº 25.037 de 02/06/1948', 'norma': 'DEC-25037-1948-06-02',
+         'id': 'fixture', 'ementa': 'AUTORIZA O CIDADÃO JOSE MARTINS MACHADO A PESQUISAR MANGANES.'}
+    PAGINA = ('<p>DECRETO Nº 25.307, DE 2 DE JUNHO DE 1948.</p><p>Autoriza o cidadão José Martins Machado a pesquisar manganês.</p><p>O PRESIDENTE DA REPÚBLICA '
+              'decreta:</p><p>Art. 1º Fica autorizado.</p><p>Rio de Janeiro, 2 de junho de 1948; 127º da Independência e 60º da República.</p><p>EURICO G. DUTRA</p>')
+    DIA = {'1948-06-02': [('DEC-25037-1948-06-02', D['ementa']), ('DEC-25038-1948-06-02', 'SUPRIME CARGO EXTINTO.')]}
+
+    def converter(self, tmp, textos=1, **opcoes):
+        info, fontes = f.montar(self.D), Path(tmp) / 'guardadas'
+        publicacao = {'contentUrl': 'https://normas.leg.br/api/binario/a', 'version': 'Original', 'datePublished': '1948-06-05', 'name': 'Publicação Original'}
+        pasta = fontes / 'metadados-normas' / hashlib.sha256(info['urn'].encode()).hexdigest()
+        pagina = fontes / 'decretos/1948/dec-25037-1948-06-02.html.gz'
+        for arquivo, conteudo in ((pasta / '0.json.gz', json.dumps({'legislationIdentifier': info['urn'], 'legislationLegalForce': 'NotInForce',
+                                                                    'encoding': [publicacao] * textos}).encode()), (pagina, self.PAGINA.encode())):
+            arquivo.parent.mkdir(parents=True, exist_ok=True)
+            arquivo.write_bytes(gzip.compress(conteudo))
+        os.utime(pagina, (1760000000, 1760000000))
+        with patch.object(f, 'http_get', side_effect=AssertionError('pediu à rede')):
+            status, _, motivo = f.processar(self.D, fontes=str(fontes), **opcoes)
+        return status, motivo, info
+
+    def test_converte_sem_rede_o_decreto_que_a_ementa_confirma(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(f, 'RAIZ', str(Path(tmp) / 'federal')):
+            status, motivo, info = self.converter(tmp)
+            self.assertEqual((status, motivo['epigrafe_encontrada']['numero']), ('sem_texto', '25307'))  # sem as ementas do dia, a epígrafe decide
+            status, _, info = self.converter(tmp, ementas_do_dia=self.DIA)
+            self.assertEqual(status, 'ok')
+            texto = Path(info['md']).read_text(encoding='utf-8')
+            self.assertIn('\nobservacao_fonte: "A epígrafe da transcrição traz o nº 25.307, mas a data e a ementa são as do nº 25.037 na base do Senado."\n', texto)
+            self.assertIn('\nbaixado_em: 2025-10-09\n', texto)  # o dia em que a página foi baixada, não o da conversão
+            self.assertNotIn('identidade_pendente_revisao', texto)
+            self.assertFalse(Path(info['fonte']).exists())
+
+    def test_a_lista_de_falhas_so_tem_o_que_falta(self):
+        outra = {**self.D, 'numero': '25038', 'norma': 'DEC-25038-1948-06-02'}
+        with tempfile.TemporaryDirectory() as tmp, patch.object(f, 'RAIZ', str(Path(tmp) / 'federal')), patch.object(f, 'carregar_indice', lambda tipos: [self.D, outra]):
+            md, falhas = Path(f.montar(self.D)['md']), Path(tmp) / 'federal/_falhas.jsonl'
+            md.parent.mkdir(parents=True)
+            md.write_text('texto', encoding='utf-8')
+            linhas = [json.dumps(x) for x in ({'norma': 'DEC-25037-1948-06-02', 'http': 404}, {'norma': 'DEC-25038-1948-06-02', 'http': 404}, {'erro': 'sem a norma'},
+                                              {'norma': 'DEC-25038-1948-06-02', 'motivo': 'anexo'}, {'norma': 'LEI-1-1900-01-01', 'http': 500})]
+            falhas.write_text('\n'.join(linhas) + '\n', encoding='utf-8')
+            self.assertEqual(f.retirar_resolvidas(str(falhas)), 2)
+            self.assertEqual(falhas.read_text(encoding='utf-8').splitlines(), linhas[2:])
+
+    def test_com_mais_de_um_texto_na_base_a_api_decide(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(f, 'RAIZ', str(Path(tmp) / 'federal')):
+            status, motivo, info = self.converter(tmp, textos=2, ementas_do_dia=self.DIA)
+            self.assertEqual((status, motivo['motivo']), ('sem_texto', 'a base tem mais de um texto da norma: peça à API'))
+            self.assertFalse(Path(info['md']).exists())
+            self.assertEqual(f.processar(self.D, fontes=str(Path(tmp) / 'outra'))[2]['motivo'], 'a norma não está nas fontes guardadas')
 
 
 class DecretoDePublicacao(unittest.TestCase):

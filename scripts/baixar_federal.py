@@ -30,6 +30,7 @@ from comum import AVISO_OCR, AVISO_SEM_TEXTO, extrair_texto, ocr_pdf, texto_pdf_
 from html2md import convert  # noqa: E402
 from integridade_html_federal import Visivel
 from integridade_anexos_decreto import anexo_proprio_ausente
+import identidade_decreto_ementa as pela_ementa  # noqa: E402
 from identidade_decreto import MESES, divergencia_epigrafe_decreto, extrair_epigrafe_decreto, numero_normalizado  # noqa: E402
 
 RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "federal")
@@ -382,6 +383,9 @@ def data_da_epigrafe_desmentida_pelo_fecho(divergencia, corpo, data):
     return encontrada["data"] if fechos and fechos[0] == data and encontrada["data"] not in fechos else None
 
 
+ERRATA_AVULSA = "Documento de retificação avulsa; buscar a versão integral da norma"
+
+
 def motivo_texto_parcial_decreto(tipo, corpo, numero=None, data=None):
     """Motivo para reter o texto como parcial, ou None. Sem `numero` e `data` do índice, o decreto sem artigo fica em
     revisão, como antes; com eles, entra o de dispositivo único que `dispositivo_unico_integro` comprova."""
@@ -393,7 +397,7 @@ def motivo_texto_parcial_decreto(tipo, corpo, numero=None, data=None):
     # A errata pode estar anexada depois da norma completa. O problema é o
     # documento que começa como retificação, mesmo quando cita um artigo inteiro.
     if errata and (not artigo or errata.start() < artigo.start()):
-        return "Documento de retificação avulsa; buscar a versão integral da norma"
+        return ERRATA_AVULSA
     if not artigo:
         if numero and data and dispositivo_unico_integro(corpo, numero, data):
             return None
@@ -424,28 +428,90 @@ def anotar_pendente(arquivo, md, registro):
     destino = os.path.join(RAIZ, arquivo)
     registro = {"path": os.path.relpath(md, os.path.dirname(RAIZ)).replace(os.sep, "/"), **registro}
     with _trava_pendentes:
-        linhas = []
+        antes = ""
         if os.path.exists(destino):
             with open(destino, encoding="utf-8") as f:
-                linhas = [l for l in f.read().splitlines() if l.strip() and json.loads(l)["path"] != registro["path"]]
-        linhas.append(json.dumps(registro, ensure_ascii=False, sort_keys=True))
-        with open(destino, "w", encoding="utf-8") as f:
-            f.write("".join(l + "\n" for l in sorted(linhas)))
+                antes = f.read()
+        linha = json.dumps(registro, ensure_ascii=False, sort_keys=True)
+        if json.dumps(registro["path"]) in antes:
+            linhas = [l for l in antes.splitlines() if l.strip() and json.loads(l)["path"] != registro["path"]]
+            with open(destino, "w", encoding="utf-8") as f:
+                f.write("".join(l + "\n" for l in sorted(linhas + [linha])))
+        else:  # num lote de milhares, regravar o arquivo a cada decreto custaria gigabytes; `main` o ordena no fim
+            with open(destino, "a", encoding="utf-8") as f:
+                f.write(linha + "\n")
 
 
-def processar(d, *, revisao_identidade=False, refazer_republicacao=False, visual_pendente=False, anexo_pendente=False):
+def ordenar_pendentes():
+    for arquivo in (ANEXO_PENDENTE, VISUAL_PENDENTE):
+        destino = os.path.join(RAIZ, arquivo)
+        if os.path.exists(destino):
+            with open(destino, encoding="utf-8") as f:
+                linhas = f.read().splitlines()
+            if linhas != sorted(linhas):
+                with open(destino, "w", encoding="utf-8") as f:
+                    f.write("".join(l + "\n" for l in sorted(linhas)))
+
+
+def retirar_resolvidas(falhas_path):
+    """Deixa em `_falhas.jsonl` só o que o acervo ainda não tem, com a última falha de cada norma."""
+    with open(falhas_path, encoding="utf-8") as f:
+        linhas = [l for l in f.read().splitlines() if l.strip()]
+    normas = [json.loads(l).get("norma") for l in linhas]
+    ultima = {n: i for i, n in enumerate(normas) if n}
+    tem = {d["norma"] for d in carregar_indice(set()) if d["norma"] in ultima and os.path.exists(montar(d)["md"])}
+    ficam = [l for i, (l, n) in enumerate(zip(linhas, normas)) if not n or (n not in tem and ultima[n] == i)]
+    if ficam != linhas:
+        with open(falhas_path + ".tmp", "w", encoding="utf-8") as f:
+            f.write("".join(l + "\n" for l in ficam))
+        os.replace(falhas_path + ".tmp", falhas_path)
+    return len(linhas) - len(ficam)
+
+
+def resposta_guardada(info, fontes):
+    """(metadados, texto, dia em que foi baixado) que uma execução anterior deixou em `fontes`, a pasta federal/_fonte. ValueError quando
+    a base tem mais de um texto: o que foi guardado pode não ser o que `escolher_texto` escolheria hoje."""
+    pasta = os.path.join(fontes, "metadados-normas", hashlib.sha256(info["urn"].encode()).hexdigest())
+    texto = os.path.join(fontes, os.path.relpath(info["fonte"], os.path.join(RAIZ, "_fonte")))
+    capturas = [os.path.join(pasta, a) for a in os.listdir(pasta) if a.endswith(".json.gz")] if os.path.isdir(pasta) else []
+    if not capturas or not os.path.exists(texto):
+        raise ValueError("a norma não está nas fontes guardadas")
+    captura = max(capturas, key=os.path.getmtime)
+    with gzip.open(captura, "rb") as f:
+        bruto = f.read()
+    meta = MetadadosFonte(json.loads(bruto))
+    meta.captura = {"path": captura, "sha256": hashlib.sha256(bruto).hexdigest()}
+    if len(como_lista(meta.get("encoding"))) != 1:
+        raise ValueError("a base tem mais de um texto da norma: peça à API")
+    with gzip.open(texto, "rb") as f:
+        return meta, f.read(), dt.date.fromtimestamp(os.path.getmtime(texto))
+
+
+def processar(d, *, revisao_identidade=False, refazer_republicacao=False, visual_pendente=False, anexo_pendente=False, fontes=None,
+              ementas_do_dia=None):
     """Exige epígrafe própria; modo de revisão só prepara material privado.
 
     O modo explícito não invalida datas/números completos divergentes e marca
     epígrafes inconclusivas como pendentes. Publicação continua dependente de
     revisão documental complementar, registrada em manifesto separado.
+
+    `fontes` lê as respostas guardadas em vez de pedir à API. `ementas_do_dia` ({data: [(norma, ementa), ...]}) deixa a ementa confirmar o
+    decreto cuja epígrafe ou cujo fecho têm erro de digitação (identidade_decreto_ementa.py).
     """
     if revisao_identidade and '_fonte/auditorias/' not in os.path.abspath(RAIZ).replace(os.sep, '/'):
         raise ValueError('Revisão de identidade só pode gravar em área de auditoria, nunca na raiz publicável')
     info = montar(d)
     if os.path.exists(info["md"]) and not (refazer_republicacao and _e_so_republicacao(info["md"])):
         return "pulado", info["slug"], None
-    urn, meta = obter_metadados(info["urn"], d["id"])
+    baixado_em = dt.date.today()
+    if fontes:
+        try:
+            meta, guardado, baixado_em = resposta_guardada(info, fontes)
+        except ValueError as e:
+            return "sem_texto", info["slug"], {"id": d["id"], "norma": d["norma"], "urn": info["urn"], "motivo": str(e)}
+        urn = info["urn"]
+    else:
+        urn, meta = obter_metadados(info["urn"], d["id"])
     if urn != info["urn"]:
         return "sem_texto", info["slug"], {"id": d["id"], "norma": d["norma"], "urn": urn,
                                            "urn_esperada": info["urn"], "motivo": "URN oficial divergente; equivalência requer revisão"}
@@ -457,13 +523,14 @@ def processar(d, *, revisao_identidade=False, refazer_republicacao=False, visual
     if SO_UM_TRECHO.match(enc.get("name") or ""):
         return "sem_texto", info["slug"], {"id": d["id"], "norma": d["norma"], "urn": urn, "url": url,
                                            "motivo": f"A fonte só tem um trecho da norma: {nome_da_publicacao(enc)}"}
-    st, html = http_get(url, "text/html")
+    st, html = (200, guardado) if fontes else http_get(url, "text/html")
     if st != 200 or not html:
         return "sem_texto", info["slug"], {"id": d["id"], "norma": d["norma"], "urn": urn, "url": url, "http": st}
 
-    os.makedirs(os.path.dirname(info["fonte"]), exist_ok=True)
-    with gzip.open(info["fonte"], "wb") as f:
-        f.write(html)
+    if not fontes:
+        os.makedirs(os.path.dirname(info["fonte"]), exist_ok=True)
+        with gzip.open(info["fonte"], "wb") as f:
+            f.write(html)
 
     imagens, ausente = [], None
     # Algumas publicações vêm em PDF apesar do encoding anunciado como HTML pela API.
@@ -500,16 +567,20 @@ def processar(d, *, revisao_identidade=False, refazer_republicacao=False, visual
         return "sem_texto", info["slug"], {"id": d["id"], "norma": d["norma"], "urn": urn,
                                            "url": url, "motivo": "corpo vazio ou contém NUL; fonte preservada"}
     parcial = motivo_texto_parcial_decreto(d["tipo"], corpo, numero_oficial(d), info["data"])
-    if parcial:
+    confirmada = None
+    if d["tipo"] == "DEC-n" and ementas_do_dia is not None and parcial != ERRATA_AVULSA:
+        confirmada = pela_ementa.confirmar(corpo, numero_oficial(d), info["data"], d.get("ementa") or "",
+                                           [e for norma, e in ementas_do_dia.get(info["data"], ()) if norma != d["norma"]])
+    if parcial and not confirmada:
         return "sem_texto", info["slug"], {"id": d["id"], "norma": d["norma"], "urn": urn,
                                            "url": url, "motivo": parcial}
     epigrafe_pendente = d["tipo"] == "DEC-n" and not extrair_epigrafe_decreto(corpo)
-    if epigrafe_pendente and not revisao_identidade:
+    if epigrafe_pendente and not revisao_identidade and not confirmada:
         return "sem_texto", info["slug"], {"id": d["id"], "norma": d["norma"], "urn": urn,
             "url": url, "motivo": "Epígrafe própria inconclusiva; identidade exige revisão documental explícita"}
     divergencia = divergencia_epigrafe_decreto(d["tipo"], numero_oficial(d), info["data"], corpo)
     data_na_epigrafe = divergencia and data_da_epigrafe_desmentida_pelo_fecho(divergencia, corpo, info["data"])
-    if divergencia and not data_na_epigrafe:
+    if divergencia and not data_na_epigrafe and not confirmada:
         return "sem_texto", info["slug"], {"id": d["id"], "norma": d["norma"], "urn": urn,
                                            "url": url, **divergencia}
     posteriores = []
@@ -547,16 +618,18 @@ def processar(d, *, revisao_identidade=False, refazer_republicacao=False, visual
         f"versao_texto: {yaml_str(versao.get(enc.get('version'), enc.get('version')))}",
         f"urn: {yaml_str(urn)}",
         f"fonte: {yaml_str('https://normas.leg.br/?urn=' + urn)}",
-        f"baixado_em: {dt.date.today().isoformat()}",
+        f"baixado_em: {baixado_em.isoformat()}",
         "---",
         "",
     ]
     if posteriores:
         cab.insert(-2, "publicacoes_posteriores: " + yaml_str("; ".join(nome for nome, _ in posteriores)))
-    if epigrafe_pendente:
+    if epigrafe_pendente and not confirmada:
         cab.insert(-2, 'identidade_pendente_revisao: true')
     if data_na_epigrafe:  # a redação da fonte fica no corpo; o cabeçalho diz qual data ela traz
         cab.insert(-2, f"data_na_epigrafe_da_fonte: {yaml_str(data_na_epigrafe)}")
+    elif confirmada and confirmada["observacao"]:
+        cab.insert(-2, f"observacao_fonte: {yaml_str(confirmada['observacao'])}")
     if ausente:
         cab.insert(-2, "anexos_nao_transcritos: " + yaml_str("o anexo não está na página da fonte"))
     if imagens:
@@ -649,6 +722,7 @@ def main():
     ap.add_argument("--amostra", default="", help="lista de normas do Senado (ex.: LEI-10406-2002-01-10,...)")
     ap.add_argument("--visual-pendente", action="store_true",
                     help="grava o decreto com imagem na página sem ela e o anota em federal/" + VISUAL_PENDENTE)
+    ap.add_argument("--fontes-guardadas", metavar="DIR", help="lê as respostas de uma execução anterior em DIR (federal/_fonte), sem pedir nada à API")
     ap.add_argument("--anexo-pendente", action="store_true",
                     help="grava também o decreto cuja página não traz o anexo e o anota em federal/" + ANEXO_PENDENTE)
     a = ap.parse_args()
@@ -670,6 +744,9 @@ def main():
     if a.amostra:
         alvo = set(a.amostra.split(","))
         itens = [d for d in itens if d["norma"] in alvo]
+    ementas_do_dia = {}
+    for d in carregar_indice({"DEC-n"}):
+        ementas_do_dia.setdefault(montar(d)["data"], []).append((d["norma"], d.get("ementa") or ""))
     # mais recentes primeiro: são as mais consultadas
     itens.sort(key=lambda d: d["dataassinatura"][6:] + d["dataassinatura"][3:5] + d["dataassinatura"][:2], reverse=True)
     if a.limite:
@@ -680,7 +757,8 @@ def main():
     inicio = time.time()
     with ThreadPoolExecutor(a.workers) as ex, open(falhas_path, "a", encoding="utf-8") as falhas:
         futs = {ex.submit(processar, d, refazer_republicacao=a.refazer_republicacao,
-                          visual_pendente=a.visual_pendente, anexo_pendente=a.anexo_pendente): d for d in itens}
+                          visual_pendente=a.visual_pendente, anexo_pendente=a.anexo_pendente, fontes=a.fontes_guardadas,
+                          ementas_do_dia=ementas_do_dia): d for d in itens}
         for n, fut in enumerate(as_completed(futs), 1):
             d = futs[fut]
             try:
@@ -688,7 +766,7 @@ def main():
             except Exception as e:
                 status, slug, extra = "erro", d["norma"], {"id": d["id"], "norma": d["norma"], "erro": str(e)[:300]}
             cont[status] += 1
-            if extra:
+            if extra and not a.fontes_guardadas:  # a falha do que já foi baixado está anotada desde então
                 extra["status"] = status
                 falhas.write(json.dumps(extra, ensure_ascii=False) + "\n")
                 falhas.flush()
@@ -696,7 +774,8 @@ def main():
                 taxa = n / max(1, time.time() - inicio)
                 resta = (len(itens) - n) / max(taxa, 1e-9)
                 print(f"{n}/{len(itens)} {cont} ~{resta / 60:.0f} min restantes", flush=True)
-    print("FIM", cont, flush=True)
+    ordenar_pendentes()
+    print("FIM", cont, f"; {retirar_resolvidas(falhas_path)} anotações saíram de _falhas.jsonl", flush=True)
 
 
 if __name__ == "__main__":

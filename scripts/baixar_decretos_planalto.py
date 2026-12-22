@@ -285,6 +285,7 @@ def main():
             with open(os.path.join(federal.RAIZ, "_falhas_planalto.jsonl"), "a", encoding="utf-8") as f:
                 f.write(json.dumps({"fonte": endereco(federal.numero_oficial(d), int(info["data"][:4])), "norma": d["norma"], "urn": info["urn"],
                                     "erro": str(e)[:300]}, ensure_ascii=False) + "\n")
+    federal.ordenar_pendentes()
     print("FIM", cont, "de", len(alvos), flush=True)
     return 0
 
