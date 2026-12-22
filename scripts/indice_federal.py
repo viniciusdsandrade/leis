@@ -39,14 +39,20 @@ LISTA = "https://legis.senado.leg.br/dadosabertos/legislacao/lista?tipo={}&ano={
 UA = "Mozilla/5.0 (compatible; constituicao-md/1.0)"
 
 # Tipos do serviço do Senado, com o primeiro ano em que a série existe — pedir anos anteriores é
-# só desperdício de requisição. O ano vem da própria série: a primeira EC é de 1969 na Constituição
-# de 1967 (as de 1988 em diante são a série atual, mas o serviço devolve as duas), a primeira MP é
-# de 1988, as resoluções do Senado começam no Império.
+# só desperdício de requisição. O ano vem da própria série, perguntado ao serviço em 22/12/2026: a
+# primeira emenda é a de 1926 (à Constituição de 1891), as primeiras leis complementares são as do
+# parlamentarismo, em 1962, e os decretos vêm desde a chegada da Corte, em 1808. A primeira MP é de
+# 1988, as resoluções do Senado começam no Império.
 TIPOS = {
-    "LEI": 1808, "LCP": 1967, "LDL": 1962, "LCT": 1937, "DEL": 1937,
-    "EMC": 1969, "EMR": 1994, "DEC": 1889, "DLG": 1891, "DPL": 1889,
+    "LEI": 1808, "LCP": 1962, "LDL": 1962, "LCT": 1937, "DEL": 1937,
+    "EMC": 1926, "EMR": 1994, "DEC": 1808, "DLG": 1891, "DPL": 1822,
     "MPV": 1988, "RSF": 1826, "RCN": 1891, "RRC": 1993, "AILEI": 1889,
+    "AIT": 1964, "ACP": 1965, "ACR": 1964,
+    "ALV": 1808, "CAI": 1808, "CDL": 1808, "CRE": 1808, "MAN": 1808, "PRL": 1808, "PRT": 1808, "RCA": 1808, "REG": 1808,
 }
+# o último ano das séries encerradas: os atos do regime militar e os da Corte e do Império
+ULTIMO_ANO = {"AIT": 1969, "ACP": 1978, "ACR": 1964,
+              **dict.fromkeys(("ALV", "CAI", "CDL", "CRE", "MAN", "PRL", "PRT", "RCA", "REG"), 1889)}
 
 
 def http_json(url, limite, tentativas=4):
@@ -189,7 +195,9 @@ def main():
     limite = Limitador(a.rps)
     os.makedirs(INDICE, exist_ok=True)
     for tipo in tipos:
-        anos = range(max(a.de or TIPOS[tipo], TIPOS[tipo]), a.ate + 1)
+        anos = range(max(a.de or TIPOS[tipo], TIPOS[tipo]), min(a.ate, ULTIMO_ANO.get(tipo, a.ate)) + 1)
+        if not anos:
+            continue
         docs, cache, inicio = [], 0, time.time()
         with ThreadPoolExecutor(a.workers) as ex:
             futs = {ex.submit(buscar_ano, tipo, ano, limite, a.refazer): ano for ano in anos}

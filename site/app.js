@@ -1128,8 +1128,8 @@
 
   // Ordem das pastas de tipo: a hierarquia das normas e, na jurisprudência, a dos tribunais. O que
   // não está aqui (UFs, municípios, órgãos e os demais tipos) vai em ordem alfabética, depois.
-  var TIPOS = ['constituicao', 'constituicoes-historicas', 'emendas-constitucionais', 'leis-constitucionais', 'lei-organica', 'emendas-lei-organica',
-    'leis-complementares', 'leis-ordinarias', 'leis-delegadas', 'leis-promulgadas', 'medidas-provisorias', 'decretos-lei', 'decretos-lei-complementares',
+  var TIPOS = ['constituicao', 'constituicoes-historicas', 'emendas-constitucionais', 'leis-constitucionais', 'atos-institucionais', 'lei-organica', 'emendas-lei-organica',
+    'atos-complementares', 'leis-complementares', 'leis-ordinarias', 'leis-delegadas', 'leis-promulgadas', 'medidas-provisorias', 'decretos-lei', 'decretos-lei-complementares',
     'decretos-legislativos', 'decretos', 'decretos-nao-numerados', 'resolucoes', 'resolucoes-senado', 'resolucoes-camara', 'resolucoes-congresso',
     'codigos', 'codigo-tributario', 'plano-diretor', 'stf', 'stj', 'tst', 'outros-tribunais', 'tnu', 'sumulas-vinculantes', 'sumulas',
     'repercussao-geral', 'relevancia', 'repetitivos', 'irdr', 'assuncao-de-competencia', 'controle-concentrado', 'orientacoes-jurisprudenciais',
@@ -3032,6 +3032,8 @@
     ['leis?\\s+complementar(?:es)?|LC', 'leis-complementares'],
     ['leis?\\s+delegadas?', 'leis-delegadas'],
     ['leis?\\s+constituciona(?:l|is)', 'leis-constitucionais'],
+    ['atos?\\s+instituciona(?:l|is)', 'atos-institucionais'],
+    ['atos?\\s+complementar(?:es)?', 'atos-complementares'],
     ['decretos?\\s*' + TRACO + '?\\s*leis?|DL', 'decretos-lei'],
     ['decretos?\\s+legislativos?', 'decretos-legislativos'],
     ['decretos?', 'decretos'],
@@ -3234,6 +3236,7 @@
     if (c.esfera === 'dis') return ['estaduais/DF'];
     if (c.esfera === 'est') return estado;
     if (c.esfera === 'mun') return municipio;
+    if (/^atos-/.test(c.tipo)) return daUniao;  // os institucionais e os complementares, do regime militar
     if (c.tipo === 'emendas-constitucionais' || c.tipo === 'leis-constitucionais') municipio = [];
     if (c.tipo === 'decretos-lei' && c.quando.every(function (q) { return q > '1971'; })) return daUniao;
     if (c.tipo === 'medidas-provisorias' && ESTADOS_COM_MP.indexOf(p[1]) < 0) return daUniao;
@@ -3837,8 +3840,8 @@
     var p = no.caminho ? no.caminho.split('/') : [], tipo = tipoNoCaminho(p);
     if (!p.length) return 'constituicao';  // a Constituição Federal, na raiz
     if (p[0] === 'jurisprudencia' || p[0] === 'tratados') return p[0];
-    if (/^(?:constituic|emendas-|leis-constitucionais|lei-organica)/.test(tipo)) return 'constituicao';
-    if (/^(?:leis-|decretos-lei|medidas-provisorias|codigo|plano-diretor)/.test(tipo)) return 'leis';
+    if (/^(?:constituic|emendas-|leis-constitucionais|atos-institucionais|lei-organica)/.test(tipo)) return 'constituicao';
+    if (/^(?:leis-|atos-complementares|alvaras-|decretos-lei|medidas-provisorias|codigo|plano-diretor)/.test(tipo)) return 'leis';
     return /^(?:decretos(?!-legislativos)|regulamentos)/.test(tipo) ? 'decretos' : 'atos';
   }
 
@@ -3902,7 +3905,7 @@
   }
 
   // Peso da pasta na ordem por relevância: hierarquia do tipo de norma e, no empate, a esfera.
-  var TIPO_ALTO = /^(constituicao$|lei-organica|leis-|emendas-|decretos-lei|medidas-provisorias|plano-diretor|codigo)/;
+  var TIPO_ALTO = /^(constituicao$|lei-organica|leis-|emendas-|atos-(?:inst|comp)|decretos-lei|medidas-provisorias|plano-diretor|codigo)/;
   var TIPO_MEDIO = /^(decretos$|decretos-legislativos|resolucoes|sumulas|regulamentos)/;
   var ESFERA = { federal: 3, estaduais: 2, municipais: 1 };
 

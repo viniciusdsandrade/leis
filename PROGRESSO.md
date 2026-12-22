@@ -1,10 +1,10 @@
 # Progresso
 
-Gerado em 22/12/2026 15:01:07 (America/Recife). Escopo: `scripts/plano.py`.
+Gerado em 22/12/2026 15:38:24 (America/Recife). Escopo: `scripts/plano.py`.
 
 Percentuais usam somente documentos e metas das séries com universo estimado ou contado. Séries sem meta ficam fora do cálculo. Cada série contribui até sua própria meta. Volume não comprova integralidade das fontes ou qualidade das conversões.
 
-**1.624.207 documentos · 1.469.370 / ~12.898.365 nas séries com meta (11.4%) · 29.040 sem meta**
+**1.624.359 documentos · 1.469.531 / ~12.898.527 nas séries com meta (11.4%) · 29.040 sem meta**
 
 ![progresso](progresso.svg)
 
@@ -14,26 +14,28 @@ Há 70.542 pendências de integralidade registradas em [registro auditável](scr
 
 Planalto, Senado, Câmara e assembleias.
 
-532.378 documentos · 526.414 / ~570.766 nas séries com meta (92.2%) · 0 sem meta
+532.530 documentos · 526.575 / ~570.928 nas séries com meta (92.2%) · 0 sem meta
 
 ### Constituição Federal
 
-184 documentos · 180 / ~180 nas séries com meta (100.0%) · 0 sem meta
+231 / ~232 documentos (99.6%)
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
 | ✅ | Constituição de 1988 (texto compilado; edição no cabeçalho) | 1 | 1 | `constituicao.md` | https://www.planalto.gov.br |
 | ✅ | Constituições históricas (1824, 1891, 1934, 1937, 1946, 1967, 1969) | 7 | 7 | `federal/constituicoes-historicas` | https://www.planalto.gov.br |
-| ✅ | Emendas constitucionais e de revisão | 176 | 172 | `federal/emendas-constitucionais` | https://normas.leg.br |
+| ✅ | Emendas constitucionais e de revisão (desde a de 1926) | 198 | 198 | `federal/emendas-constitucionais` | https://normas.leg.br |
+| 🟦 | Atos institucionais e do Comando Supremo da Revolução (1964–1969) | 25 | 26 | `federal/atos-institucionais` | Senado (legis.senado.leg.br) |
 
 ### Leis federais
 
-29.501 documentos · 29.496 / ~29.534 nas séries com meta (99.9%) · 0 sem meta
+29.606 / ~29.644 documentos (99.9%)
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
 | 🟦 | Leis ordinárias, numeradas e não numeradas (1822–hoje) | 16.847 | 16.883 | `federal/leis-ordinarias` | Senado (índice) + normas.leg.br (texto) |
-| ✅ | Leis complementares | 244 | 239 | `federal/leis-complementares` | normas.leg.br |
+| ✅ | Leis complementares | 244 | 244 | `federal/leis-complementares` | normas.leg.br |
+| ✅ | Atos complementares (1965–1978) | 105 | 105 | `federal/atos-complementares` | Senado (legis.senado.leg.br) |
 | ✅ | Leis delegadas (série encerrada) | 13 | 13 | `federal/leis-delegadas` | normas.leg.br |
 | ✅ | Leis constitucionais da Carta de 1937 (1938–1946) | 21 | 21 | `federal/leis-constitucionais` | https://www.planalto.gov.br/ccivil_03/LEIS/LCT/Quadro_Lct.htm |
 | 🟦 | Decretos-leis (série encerrada em 1988) | 12.376 | 12.378 | `federal/decretos-lei` | normas.leg.br |

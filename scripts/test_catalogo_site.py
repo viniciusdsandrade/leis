@@ -700,6 +700,8 @@ class Citacoes(unittest.TestCase):
         "federal/regulamentos/1999": [["rps", "Regulamento da Previdência", "", "1999-05-06", "3048", 0, 0]],
         "federal/medidas-provisorias/2001": [["mpv-2158-34", "MP nº 2.158-34", "", "2001-07-27", "2158-34", 0, 0],
                                              ["mpv-2158-35", "MP nº 2.158-35", "", "2001-08-24", "2158-35", 0, 0]],
+        "federal/atos-institucionais/1968": [["ait-5", "Ato Institucional nº 5", "", "1968-12-13", "5", 0, 0]],
+        "federal/atos-complementares/1968": [["acp-38", "Ato Complementar nº 38", "", "1968-12-13", "38", 0, 0]],
         "estaduais/SP/leis-ordinarias/1995": [["lei-9001", "Lei nº 9.001", "", "1995-01-02", "9001", 0, 0],
                                               ["lei-9500", "Lei nº 9.500", "", "1995-12-28", "9500", 0, 0]],
         "estaduais/SP/leis-ordinarias/2004": [["lei-13707", "Lei nº 13.707", "", "2004-01-02", "13707", 0, 0]],
@@ -773,6 +775,13 @@ class Citacoes(unittest.TestCase):
             (self.FEDERAL, "Decreto nº 3.048, de 6 de maio de 1999, arts. 35 e 37 da Lei nº 8.036/90",
              [("Decreto nº 3.048, de 6 de maio de 1999", "federal/regulamentos/1999/rps"),
               ("Lei nº 8.036/90", "federal/leis-ordinarias/1990/lei-8036?art=35")]))
+
+    def test_atos_do_regime_militar(self):
+        self.conferir(
+            (self.MUNICIPAL, "o § 1º do art. 2º do Ato Institucional nº 5, de 13 de dezembro de 1968, e o Ato Complementar nº 38, da mesma data",
+             [("Ato Institucional nº 5, de 13 de dezembro de 1968", "federal/atos-institucionais/1968/ait-5?art=2"), ("Ato Complementar nº 38", None)]),
+            (self.FEDERAL, "Ato Complementar nº 38, de 13 de dezembro de 1968; o ato complementar da União",
+             [("Ato Complementar nº 38, de 13 de dezembro de 1968", "federal/atos-complementares/1968/acp-38")]))
 
     def test_medida_provisoria_reeditada(self):
         self.conferir((self.FEDERAL, "MP 2.158/2001 e Medida Provisória nº 2.158-34, de 27 de julho de 2001",
@@ -1003,7 +1012,9 @@ class FiltroDaBusca(unittest.TestCase):
         self.assertEqual(self.filtrar("tipo=toString")[3], "")
 
     def test_classe_da_pasta(self):
-        classes = {"": "constituicao", "federal/emendas-constitucionais": "constituicao", "federal/leis-constitucionais": "constituicao",
+        classes = {"": "constituicao", "federal/atos-institucionais/1968": "constituicao", "federal/atos-complementares/1968": "leis",
+                   "federal/alvaras-e-cartas/1808": "leis", "reguladores/rfb/atos-declaratorios": "atos",
+                   "federal/emendas-constitucionais": "constituicao", "federal/leis-constitucionais": "constituicao",
                    "estaduais/BA/constituicao": "constituicao", "municipais/SP/campinas/lei-organica/1990": "constituicao",
                    "federal/leis-ordinarias/1990": "leis", "federal/decretos-lei/1940": "leis", "estaduais/PE/decretos-lei-complementares": "leis",
                    "municipais/RJ/rio-de-janeiro/plano-diretor": "leis", "municipais/SP/campinas/codigo-tributario/1969": "leis",

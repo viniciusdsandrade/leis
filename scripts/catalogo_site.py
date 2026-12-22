@@ -57,7 +57,7 @@ from xml.sax.saxutils import escape
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.append(os.path.join(RAIZ, "scripts"))  # python3 -I não procura módulos na pasta do script
 AREAS = {  # as pastas do acervo, na ordem em que o site as mostra, e o que há em cada uma
-    "federal": "Leis, decretos, decretos-leis, medidas provisórias e emendas, de 1822 a hoje.",
+    "federal": "Leis, decretos, decretos-leis, medidas provisórias, emendas e atos institucionais, de 1808 a hoje.",
     "estaduais": "Constituições e legislação das 27 unidades da federação.",
     "municipais": "Leis orgânicas, leis, decretos e resoluções municipais.",
     "reguladores": "Atos de agências, conselhos e ministérios: CONTRAN, ANVISA, Receita, Banco Central…",
@@ -106,8 +106,8 @@ UF_ROTULO = {
     "SC": "Santa Catarina", "SE": "Sergipe", "SP": "São Paulo", "TO": "Tocantins",
 }
 PASTA_ROTULO = {
-    "ajustes": "Ajustes", "assuncao-de-competencia": "Assunção de competência (IAC)", "atos-cotepe": "Atos COTEPE", "atos-declaratorios": "Atos declaratórios",
-    "atos-normativos": "Atos normativos", "bitributacao": "Bitributação", "cartas-circulares": "Cartas circulares",
+    "ajustes": "Ajustes", "alvaras-e-cartas": "Alvarás, cartas e proclamações da Corte", "assuncao-de-competencia": "Assunção de competência (IAC)", "atos-complementares": "Atos complementares", "atos-cotepe": "Atos COTEPE", "atos-declaratorios": "Atos declaratórios",
+    "atos-institucionais": "Atos institucionais", "atos-normativos": "Atos normativos", "bitributacao": "Bitributação", "cartas-circulares": "Cartas circulares",
     "circulares": "Circulares", "codigo-tributario": "Código Tributário", "codigos": "Códigos",
     "constituicao": "Constituição", "constituicoes-historicas": "Constituições históricas",
     "controle-concentrado": "Controle concentrado", "convenios": "Convênios", "decretos": "Decretos",
