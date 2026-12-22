@@ -5,9 +5,11 @@ import os
 import sys
 import tempfile
 import unittest
+from unittest import mock
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import atualizar_compiladas as ac  # noqa: E402
+from baixar_decretos_planalto import nota_de_revogacao  # noqa: E402
 
 NORMA = "leis-ordinarias/2021/lei-14133-2021-04-01"
 CABECALHO = ('---\ntitulo: "Lei nº 14.133 de 01/04/2021"\nementa: "Lei de Licitações."\nrevogada: null\nversao_texto: "%s"\nurn: "urn:lex:br:federal:lei:2021-04-01;14133"\n'
@@ -155,6 +157,34 @@ class APagina(unittest.TestCase):
         novo = ac.texto_novo(ORIGINAL, corpo, nota, imagens, erratas, "https://x", "2026-12-22")
         self.assertIn("\nrevogada: true\n", novo)
         self.assertIn('observacao_fonte: "Revogada pela Lei nº 14.770, de 2023. O Planalto risca', novo)
+
+    def test_a_revogada_em_lote_que_a_pagina_nao_riscou(self):
+        # o Decreto 10.179/2019 revogou centenas de decretos, e o Planalto só pôs a nota em cada um
+        with tempfile.TemporaryDirectory() as raiz, mock.patch.object(ac, "RAIZ", raiz):
+            os.makedirs(os.path.join(raiz, "leis-ordinarias", "2023"))
+            def revoga(texto):
+                with open(os.path.join(raiz, "leis-ordinarias", "2023", "lei-14770-2023-12-22.md"), "w", encoding="utf-8") as f:
+                    f.write("---\ntitulo: x\n---\n" + texto)
+                return ac.revogadora_confirma("Revogada pela Lei nº 14.770, de 2023", NORMA)
+            lista = "Art. 1º Fica declarada a revogação das seguintes leis:\n\nI – Lei nº 13.000, de 2 de maio de 2014;\n\nII – "
+            self.assertTrue(revoga(lista + "Lei nº 14.133, de 1º de abril de 2021;"))
+            self.assertTrue(revoga("Art. 9º Ficam revogadas a Lei nº 8.666, de 1993, e a Lei nº 14.133, de 1º de abril de 2021."))
+            for texto in (lista + "o art. 5º da Lei nº 14.133, de 1º de abril de 2021;", lista + "Lei nº 14.133, de 3 de maio de 1999;",
+                          lista + "Lei nº 114.133, de 2021;", "Art. 1º A Lei nº 14.133, de 1º de abril de 2021, passa a vigorar."):
+                with self.subTest(texto):
+                    self.assertFalse(revoga(texto))
+            revoga(lista + "Lei nº 14.133, de 1º de abril de 2021;")
+            corpo, nota, _imagens, _erratas = self.conferir(ARTIGOS[0], f"<strike>{ARTIGOS[1]}</strike>", self.NOVO, ARTIGOS[2], notas=("(Revogada pela Lei nº 14.770, de 2023)",))
+        self.assertEqual(nota, "Revogada pela Lei nº 14.770, de 2023.")
+        self.assertIn("~~" + ARTIGOS[1], corpo)  # o risco aqui é o da redação antiga, e fica
+
+    def test_nota_de_revogacao_fora_da_forma(self):
+        for texto, nota in (("(Revogado polo Decreto nº 8.894, de 2016) (Vigência)", "Revogado pelo Decreto nº 8.894, de 2016"),
+                            ("Revogado pelo Dec. nº 3.224, de 28.10.99 Texto para impressão", "Revogado pelo Decreto nº 3.224, de 28.10.99"),
+                            ("(Revogado pelo Decreto nº 7;392. de 2010)", "Revogado pelo Decreto nº 7.392, de 2010"),
+                            ("Revogado pelo Decreto nº 5.755 Texto para impressão", "Revogado pelo Decreto nº 5.755"), ("Parte revogada pela Lei nº 14.770", None)):
+            with self.subTest(texto):
+                self.assertEqual(nota_de_revogacao(texto)[1], nota)
 
     def test_a_revogacao_de_uma_parte_nao_e_a_da_norma(self):
         corpo, nota, _imagens, _erratas = self.conferir(f"<strike>{ARTIGOS[0]}</strike>", *ARTIGOS[1:], notas=("PARTE PRIMEIRA", "Parte revogada pela Lei nº 14.770, de 2023"))

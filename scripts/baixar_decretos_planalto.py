@@ -57,6 +57,9 @@ NAVEGACAO = re.compile(r"(?:Vig[êe]ncia|Download\s+(?:para|d[eo]s?)\s+anexos?(?
                        r"\b[\W_]*|[\W_]+", re.I)
 # "Revogado pelo Decreto nº 9.670, de 2019", "nº 4.693, de 8.5.2003", "nº 10.473/2020" e, num deles, "pleo"
 REVOGACAO = re.compile(r"(?<!Parte)(?<!Parte )\(?\s*(Revogad[oa]\s+p(?:el[oa]|leo)\s+(?:Decreto,?\s+de\s+\d{1,2}[º°o]?\s+de\s+[^\W\d]+\s+de\s+|[^()]*?(?:,\s*de\s+(?:[^()]*?[\s.])??|/))\d{4})\s*\)?(?=\W|$)", re.I)
+# as que fogem da forma: "Revogado pelo Dec. nº 3.224, de 28.10.99", "polo Decreto nº 8.894, de 2016", "nº 7;392. de 2010", "nº 5.755", sem o ano
+REVOGACAO_TORTA = re.compile(r"(?<!Parte)(?<!Parte )\(?\s*Revogad([oa])\s+p(?:el|ol|le)[oa]\s+(Dec\.|Decreto(?:-Lei)?|Lei(?:\s+Complementar)?)\s+n[\s.º°o]*(\d[\d.;]*\d)"
+                             r"(?:[,.]?\s+de\s+(\d{1,2}\.\d{1,2}\.\d{2}(?:\d{2})?|\d\.?\d{3}))?\s*\)?(?=\W|$)", re.I)
 ALTERACAO = re.compile(r"\((?:Reda[çc][ãa]o\s+dada|Inclu[ií]d[oa]|Revogad[oa]|Acrescid[oa]|Renumerad[oa])\s+pel[oa]\b", re.I)
 SEM_O_RISCO = "O Planalto risca o texto inteiro do decreto revogado; aqui ele está sem o risco."
 
@@ -95,7 +98,7 @@ def preparar(pagina):
 
 def em_markdown(pagina):
     """O Markdown do trecho da página, com o ordinal junto do número e as tabelas sem espaço entre as células."""
-    texto = ORDINAL_SOLTO.sub(lambda m: m[1] or ("º**" if m[0][0] == "*" else "º"), convert(pagina))
+    texto = ORDINAL_SOLTO.sub(lambda m: m[1] or ("º**" if m[0][0] == "*" else "º"), convert(pagina)).replace("\uf0b7", "•")  # o marcador da fonte Symbol
     return [BORDA_DE_CELULA.sub(r"\1", x) if "<table" in x else x for x in texto.strip().split("\n")]
 
 
@@ -111,8 +114,24 @@ def inicio_do_bloco(pagina, ate):
     return max(pagina.rfind(b, 0, ate) for b in ("<p", "<h", "<div", "<P", "<H", "<DIV"))
 
 
-def corpo_da_pagina(pagina, numero, especie="DECRETO"):
-    """(texto em Markdown a partir da epígrafe, nota de revogação, número de imagens nele) da página da norma `numero`."""
+def nota_de_revogacao(texto):
+    """(expressão da nota, "Revogado pelo Decreto nº 9.670, de 2019") achada em `texto`, o que vem entre a epígrafe e o preâmbulo, ou (None, None)."""
+    m = REVOGACAO.search(texto)
+    if m:
+        return REVOGACAO, " ".join(m[1].split()).replace("pleo", "pelo")
+    m = REVOGACAO_TORTA.search(texto)
+    if not m:
+        return None, None
+    genero, especie, numero, quando = m.groups()
+    quando = (quando or "").replace(".", "") if re.fullmatch(r"\d\.?\d{3}", quando or "") else quando
+    return REVOGACAO_TORTA, (f"Revogad{genero} pel{'a' if especie.lower().startswith('lei') else 'o'} {especie.replace('Dec.', 'Decreto')} nº {numero.replace(';', '.')}"
+                             + (f", de {quando}" if quando else ""))
+
+
+def corpo_da_pagina(pagina, numero, especie="DECRETO", manter_risco=False):
+    """(texto em Markdown a partir da epígrafe, nota de revogação, número de imagens nele) da página da norma `numero`.
+
+    Na norma revogada o risco sai, porque o Planalto risca tudo; `manter_risco` é para a página que não riscou o texto inteiro."""
     pagina = preparar(pagina)
     visivel = re.sub(r"<[^>]*>", lambda m: " " * len(m[0]), pagina)  # as mesmas posições, sem as marcas
     algarismos = r"[.\s]*".join(re.sub(r"\D", "", numero))
@@ -127,12 +146,12 @@ def corpo_da_pagina(pagina, numero, especie="DECRETO"):
     corte = corte if corte > epigrafe.end() else preambulo.start()
     # a ementa e as notas ("Revogado pelo...", "Vigência", "Texto para impressão") ficam numa tabela de duas colunas, sem bordas
     abertura, resto = (x.replace(MARCA_DE_IMAGEM, "") for x in (TABELA.sub(" <br> ", pagina[inicio:corte]), pagina[corte:]))
-    nota = REVOGACAO.search(" ".join(html.unescape(re.sub(r"<[^>]+>", " ", abertura)).split()))
-    if nota:  # tudo está riscado porque o decreto foi revogado: o risco não distingue mais nada
+    forma, nota = nota_de_revogacao(" ".join(html.unescape(re.sub(r"<[^>]+>", " ", abertura)).split()))
+    if nota and not manter_risco:  # tudo está riscado porque o decreto foi revogado: o risco não distingue mais nada
         abertura, resto = RISCO.sub("", abertura), RISCO.sub("", resto)
     linhas = []
     for linha in em_markdown(abertura):
-        linha = REVOGACAO.sub("", linha).strip() if nota else linha.strip()
+        linha = forma.sub("", linha).strip() if nota else linha.strip()
         if sem_navegacao(linha):
             linhas.append(re.sub(r"\s{2,}", " ", linha))
     texto = []
@@ -143,7 +162,7 @@ def corpo_da_pagina(pagina, numero, especie="DECRETO"):
             linha = re.sub(r"(?<=[^\W_]|[*”\")º]) +(?=[,;:](?:\*|\s|$))", "", linha)
         texto.append(linha)
     corpo = re.sub(r"\n{3,}", "\n\n", "\n".join(texto)).strip()
-    return "\n\n".join(linhas) + "\n\n" + corpo + "\n", nota and " ".join(nota[1].split()).replace("pleo", "pelo"), pagina.count(MARCA_DE_IMAGEM, inicio)
+    return "\n\n".join(linhas) + "\n\n" + corpo + "\n", nota, pagina.count(MARCA_DE_IMAGEM, inicio)
 
 
 def versao_do_texto(corpo, revogacao):
