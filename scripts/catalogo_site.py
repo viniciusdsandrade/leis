@@ -81,7 +81,7 @@ UF_ROTULO = {
     "SC": "Santa Catarina", "SE": "Sergipe", "SP": "São Paulo", "TO": "Tocantins",
 }
 PASTA_ROTULO = {
-    "ajustes": "Ajustes", "atos-cotepe": "Atos COTEPE", "atos-declaratorios": "Atos declaratórios",
+    "ajustes": "Ajustes", "assuncao-de-competencia": "Assunção de competência (IAC)", "atos-cotepe": "Atos COTEPE", "atos-declaratorios": "Atos declaratórios",
     "atos-normativos": "Atos normativos", "bitributacao": "Bitributação", "cartas-circulares": "Cartas circulares",
     "circulares": "Circulares", "codigo-tributario": "Código Tributário", "codigos": "Códigos",
     "constituicao": "Constituição", "constituicoes-historicas": "Constituições históricas",
@@ -90,22 +90,22 @@ PASTA_ROTULO = {
     "decretos-lei-complementares": "Decretos-leis complementares", "decretos-nao-numerados": "Decretos não numerados",
     "deliberacoes": "Deliberações", "despachos": "Despachos", "direitos-humanos": "Direitos humanos",
     "emendas-constitucionais": "Emendas constitucionais", "emendas-lei-organica": "Emendas à Lei Orgânica",
-    "instrucoes-normativas": "Instruções normativas", "lei-organica": "Lei Orgânica",
+    "instrucoes-normativas": "Instruções normativas", "irdr": "Resolução de demandas repetitivas (IRDR)", "lei-organica": "Lei Orgânica",
     "leis-complementares": "Leis complementares", "leis-constitucionais": "Leis constitucionais",
     "leis-delegadas": "Leis delegadas", "leis-ordinarias": "Leis ordinárias", "leis-promulgadas": "Leis promulgadas",
     "medidas-provisorias": "Medidas provisórias", "oit": "Convenções da OIT",
-    "orientacoes-jurisprudenciais": "Orientações jurisprudenciais", "outros-tribunais": "Outros tribunais",
+    "orientacoes-jurisprudenciais": "Orientações jurisprudenciais", "outros-tribunais": "STM e TCU",
     "pareceres-normativos": "Pareceres normativos", "plano-diretor": "Plano Diretor", "portarias": "Portarias",
     "precedentes-normativos": "Precedentes normativos",
     "protocolos": "Protocolos", "provimentos": "Provimentos", "recomendacoes": "Recomendações",
-    "regimentos": "Regimentos", "regulamentos": "Regulamentos", "repercussao-geral": "Repercussão geral",
+    "regimentos": "Regimentos", "relevancia": "Relevância da questão federal", "regulamentos": "Regulamentos", "repercussao-geral": "Repercussão geral",
     "repetitivos": "Recursos repetitivos", "resolucoes": "Resoluções",
     "resolucoes-camara": "Resoluções da Câmara dos Deputados", "resolucoes-congresso": "Resoluções do Congresso Nacional",
     "resolucoes-senado": "Resoluções do Senado Federal", "sem-ano": "Sem ano",
     "solucoes-de-consulta": "Soluções de consulta", "sumulas": "Súmulas", "sumulas-vinculantes": "Súmulas vinculantes",
     "uniformizacao": "Uniformização de jurisprudência",
     # tribunais
-    "stf": "STF", "stj": "STJ", "stm": "STM", "tcu": "TCU", "tnu": "TNU", "trf4": "TRF4", "tst": "TST",
+    "stm": "STM", "tcu": "TCU",
 }
 ORGAO_ROTULO = {
     "atos-do-poder-executivo": "Atos do Poder Executivo", "bcb": "Banco Central e CMN",
@@ -273,18 +273,15 @@ def assunto_do_julgado(corpo):
         texto = texto_simples(texto)
         if texto and texto.lower().rstrip(".") != "não informado":
             secoes.setdefault(nome, texto)
-    assunto = secoes.get("ENUNCIADO") or secoes.get("questaoSubmetidaAJulgamento") or secoes.get("Questão")
+    assunto = secoes.get("Enunciado") or secoes.get("ENUNCIADO") or secoes.get("questaoSubmetidaAJulgamento") or secoes.get("Questão")
     tese = secoes.get("teseFirmada") or secoes.get("Tese")
-    if assunto:
-        return ROTULO_DO_JULGADO.sub("", assunto) + (" Tese: " + tese if tese else "")
+    if assunto or tese:
+        return " Tese: ".join(filter(None, (ROTULO_DO_JULGADO.sub("", assunto or ""), tese)))
 
     m = VERBETE_TST.search(corpo)
     if m:  # o assunto e o enunciado em vigor, sem a referência da publicação, a tese que o reafirma e o histórico
         enunciado = re.split(r"^(?:## |\*\*IRR-)", corpo[m.end():], maxsplit=1, flags=re.M)[0]
         return texto_simples(PUBLICACAO_TST.split(m.group(1), maxsplit=1)[0].rstrip(" .–-") + ". " + re.sub(r"~~.*?~~", "", enunciado))
-    m = re.search(r"^Enunciado\n(.+?)(?=\n\s*\n|\Z)", corpo, re.S | re.M)  # caderno do STJ
-    if m:
-        return texto_simples(m.group(1))
     partes = []
     for paragrafo in re.split(r"\n\s*\n", re.split(r"^(?:Data de Aprovação|Referência|Precedentes)", corpo, flags=re.M)[0]):
         t = texto_simples(paragrafo)
@@ -551,6 +548,8 @@ def rotulo(partes, municipios):
         return nome.upper() if len(nome) <= 6 and "-" not in nome else nome.replace("-", " ").capitalize()
     if re.fullmatch(r"\d{3,4}", nome):
         return None
+    if partes[0] == "jurisprudencia" and len(partes) == 2 and nome not in PASTA_ROTULO:
+        return nome.upper()
     return PASTA_ROTULO.get(nome) or nome.replace("-", " ").capitalize()
 
 

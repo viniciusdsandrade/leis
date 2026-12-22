@@ -1,18 +1,18 @@
 ---
-titulo: "PUIL nº 232 do TNU"
+titulo: "Tema nº 232 da TNU"
 tribunal: "TNU"
 tipo: "PUIL"
 numero: "232"
 data:
 situacao: "Transitado em julgado"
 id_bnp: "tnu-puil-232"
-atualizacao_fonte: "14/10/2026"
+atualizacao_fonte: "20/12/2026"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=tnu&tipo=PUIL&nr=232"
+baixado_em: 2026-12-21
 ---
 
-# PUIL nº 232 do TNU
+# Tema nº 232 da TNU
 
 ## Questão
 
@@ -26,30 +26,14 @@ O auxílio-doença é inacumulável com o seguro-desemprego, mesmo na hipótese 
 
 Transitado em julgado
 
+## Ementa de mérito
+
+PREVIDENCIÁRIO. AUXÍLIO-DOENÇA. ACUMULAÇÃO DE VALORES RECEBIDOS A TÍTULO DE SEGURO-DESEMPREGO E AUXÍLIO-DOENÇA CONCEDIDO EM RAZÃO DE DECISÃO JUDICIAL. TEMA 232 DA TNU. O AUXÍLIO-DOENÇA É INACUMULÁVEL COM O SEGURO-DESEMPREGO, MESMO NA HIPÓTESE DE RECONHECIMENTO RETROATIVO DA INCAPACIDADE EM MOMENTO POSTERIOR AO GOZO DO BENEFÍCIO DA LEI 7.998/90, HIPÓTESE NA QUAL AS PARCELAS DO SEGURO-DESEMPREGO DEVEM SER ABATIDAS DO VALOR DEVIDO A TÍTULO DE AUXÍLIO-DOENÇA. INCIDENTE CONHECIDO E PROVIDO.
+
 ## Registro original do CNJ
 
 ```json
 {
-  "highlight": {
-    "tese": "O auxílio-doença é inacumulável com o seguro-desemprego, mesmo na hipótese de reconhecimento retroativo da incapacidade em momento posterior ao gozo do benefício da lei 7.998/90, hipótese na qual as parcelas do seguro-desemprego devem ser abatidas do valor devido a título de auxílio-doença.",
-    "tese_snippet": "O auxílio-doença é inacumulável com o seguro-desemprego, mesmo na hipótese de reconhecimento retroativo da incapacidade em momento posterior ao gozo do benefício da lei 7.998/90, hipótese na qual as parcelas do seguro-desemprego devem ser abatidas do valor devido a título de auxílio-doença."
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "tnu-puil-232",
   "nr": 232,
   "orgao": "TNU",
@@ -65,49 +49,6 @@ Transitado em julgado
   "situacao": "Transitado em julgado",
   "tese": "O auxílio-doença é inacumulável com o seguro-desemprego, mesmo na hipótese de reconhecimento retroativo da incapacidade em momento posterior ao gozo do benefício da lei 7.998/90, hipótese na qual as parcelas do seguro-desemprego devem ser abatidas do valor devido a título de auxílio-doença.",
   "tipo": "PUIL",
-  "ultimaAtualizacao": "14/10/2026"
-}
-```
-
-## Outra versão oficial capturada pelo CNJ
-
-```json
-{
-  "highlight": {
-    "tese": "O auxílio-doença é inacumulável com o seguro-desemprego, mesmo na hipótese de reconhecimento retroativo da incapacidade em momento posterior ao gozo do benefício da lei 7.998/90, hipótese na qual as parcelas do seguro-desemprego devem ser abatidas do valor devido a título de auxílio-doença.",
-    "tese_snippet": "O auxílio-doença é inacumulável com o seguro-desemprego, mesmo na hipótese de reconhecimento retroativo da incapacidade em momento posterior ao gozo do benefício da lei 7.998/90, hipótese na qual as parcelas do seguro-desemprego devem ser abatidas do valor devido a título de auxílio-doença."
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
-  "id": "tnu-puil-232",
-  "nr": 232,
-  "orgao": "TNU",
-  "possuiDecisoes": true,
-  "processosParadigma": [
-    {
-      "classe": 457,
-      "link": "https://eproctnu.cjf.jus.br/eproc/externo_controlador.php?acao=processo_seleciona_publica&acao_origem=processo_consulta_publica&acao_retorno=processo_consulta_publica&num_processo=05047517320164058200",
-      "numero": "05047517320164058200"
-    }
-  ],
-  "questao": "Saber se, uma vez cassada a aposentadoria estatutária, pode o respectivo tempo de contribuição ser aproveitado para a obtenção de aposentadoria em outro regime, no caso o RGPS.",
-  "situacao": "Transitado em julgado",
-  "tese": "O auxílio-doença é inacumulável com o seguro-desemprego, mesmo na hipótese de reconhecimento retroativo da incapacidade em momento posterior ao gozo do benefício da lei 7.998/90, hipótese na qual as parcelas do seguro-desemprego devem ser abatidas do valor devido a título de auxílio-doença.",
-  "tipo": "PUIL",
-  "ultimaAtualizacao": "19/10/2026"
+  "ultimaAtualizacao": "20/12/2026"
 }
 ```

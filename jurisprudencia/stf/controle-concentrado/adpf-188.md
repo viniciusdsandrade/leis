@@ -4,12 +4,11 @@ tribunal: "STF"
 tipo: "ADPF"
 numero: "188"
 data:
-situacao: ""
 id_bnp: "stf-adpf-188"
 atualizacao_fonte: "15/06/2022"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=stf&tipo=ADPF&nr=188"
+baixado_em: 2026-12-21
 ---
 
 # ADPF nº 188 do STF
@@ -24,26 +23,6 @@ baixado_em: 2026-10-15
 {
   "cautelar": "NAO",
   "decisao": "MERITO",
-  "highlight": {
-    "tese": "À luz da Emenda Constitucional 53/2006, é incompatível com a ordem constitucional vigente a adoção, para fins de repartição das quotas estaduais e municipais referentes ao salário-educação, do critério legal de unidade federada em que realizada a arrecadação desse tributo, devendo-se observar unicamente o parâmetro quantitativo de alunos matriculados no sistema de educação básica.",
-    "tese_snippet": "À luz da Emenda Constitucional 53/2006, é incompatível com a ordem constitucional vigente a adoção, para fins de repartição das quotas estaduais e municipais referentes ao salário-educação, do critério legal de unidade federada em que realizada a arrecadação desse tributo, devendo-se observar unicamente o parâmetro quantitativo de alunos matriculados no sistema de educação básica."
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "stf-adpf-188",
   "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=763293213",
   "nr": "188",

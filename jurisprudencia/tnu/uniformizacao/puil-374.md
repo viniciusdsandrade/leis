@@ -1,5 +1,5 @@
 ---
-titulo: "PUIL nº 374 do TNU"
+titulo: "Tema nº 374 da TNU"
 tribunal: "TNU"
 tipo: "PUIL"
 numero: "374"
@@ -8,11 +8,11 @@ situacao: "Mérito julgado"
 id_bnp: "tnu-puil-374"
 atualizacao_fonte: "29/05/2026"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=tnu&tipo=PUIL&nr=374"
+baixado_em: 2026-12-21
 ---
 
-# PUIL nº 374 do TNU
+# Tema nº 374 da TNU
 
 ## Questão
 
@@ -30,26 +30,6 @@ Mérito julgado
 
 ```json
 {
-  "highlight": {
-    "tese": "Para fatos geradores anteriores à EC 103/2019, o divisor aplicável ao cálculo da aposentadoria do servidor policial vinculado ao RPPS da União é de 30 anos, se homem, e 25 anos se mulher, independentemente da natureza da aposentadoria (se por invalidez, ou por tempo de contribuição), observados os demais requisitos do art. 1º, inciso II da Lei Complementar nº 51/1985.",
-    "tese_snippet": "Para fatos geradores anteriores à EC 103/2019, o divisor aplicável ao cálculo da aposentadoria do servidor policial vinculado ao RPPS da União é de 30 anos, se homem, e 25 anos se mulher, independentemente da natureza da aposentadoria (se por invalidez, ou por tempo de contribuição), observados os demais requisitos do art. 1º, inciso II da Lei Complementar nº 51/1985."
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "tnu-puil-374",
   "nr": 374,
   "orgao": "TNU",

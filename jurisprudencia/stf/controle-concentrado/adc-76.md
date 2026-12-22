@@ -4,12 +4,11 @@ tribunal: "STF"
 tipo: "ADC"
 numero: "76"
 data:
-situacao: ""
 id_bnp: "stf-adc-76"
-atualizacao_fonte: "18/12/2021"
+atualizacao_fonte: "09/03/2022"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=stf&tipo=ADC&nr=76"
+baixado_em: 2026-12-21
 ---
 
 # ADC nº 76 do STF
@@ -19,23 +18,26 @@ baixado_em: 2026-10-15
 ```json
 {
   "cautelar": "NAO",
+  "decisao": "EMBARGOS_DE_DECLARACAO",
+  "id": "stf-adc-76",
+  "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=759690755",
+  "nr": "76",
+  "orgao": "STF",
+  "possuiDecisoes": true,
+  "textoAtoImpugnado": "LEG-FED LEI-009019 ANO-1995 ART-00007 \"CAPUT\" PAR-00002 LEI ORDINÁRIA LEG-FED PRT-004593 ANO-2019 ART-00001 PORTARIA DO SECRETÁRIO ESPECIAL DE COMÉRCIO EXTERIOR E ASSUNTOS INTERNACIONAIS DO MINISTÉRIO DA ECONOMIA - SECINT",
+  "textoDecisao": "O Tribunal, por unanimidade, conheceu dos embargos de declaração e os rejeitou, nos termos do voto da Relatora. Plenário, Sessão Virtual de 25.2.2022 a 8.3.2022.",
+  "textoEmenta": "EMENTA EMBARGOS DE DECLARAÇÃO EM AÇÃO DECLARATÓRIA DE CONSTITUCIONALIDADE. DIREITO ANTIDUMPING. IMPORTAÇÃO DE ALHO PROVENIENTE DA REPÚBLICA POPULAR DA CHINA. ART. 1º DA PORTARIA SECINT Nº 4.593/2019. ART. 7º, CAPUT e § 2º, DA LEI Nº 9.019/1995. NÃO CONHECIMENTO DA AÇÃO. ALEGAÇÃO DE OMISSÃO NA APRECIAÇÃO DO REQUISITO DA CONTROVÉRSIA CONSTITUCIONAL RELEVANTE. INOCORRÊNCIA. INCONFORMISMO. EMBARGOS DE DECLARAÇÃO REJEITADOS. 1. Não há omissão no acórdão em relação à existência de controvérsia constitucional relevante, requisito que foi devidamente apreciado e considerado não preenchido. 2. O recurso revela inconformismo com a conclusão a que chegou esta a Suprema Corte, pretensão estranha à estreita via da integração decisória. 3. Embargos de declaração conhecidos e rejeitados.",
+  "tipo": "ADC",
+  "ultimaAtualizacao": "09/03/2022"
+}
+```
+
+## Outra decisão, no registro do CNJ
+
+```json
+{
+  "cautelar": "NAO",
   "decisao": "MERITO",
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "stf-adc-76",
   "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=758955391",
   "nr": "76",

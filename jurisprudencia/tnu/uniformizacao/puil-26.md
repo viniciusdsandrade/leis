@@ -1,18 +1,18 @@
 ---
-titulo: "PUIL nº 26 do TNU"
+titulo: "Tema nº 26 da TNU"
 tribunal: "TNU"
 tipo: "PUIL"
 numero: "26"
 data:
 situacao: "Transitado em julgado"
 id_bnp: "tnu-puil-26"
-atualizacao_fonte: "14/10/2026"
+atualizacao_fonte: "20/12/2026"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=tnu&tipo=PUIL&nr=26"
+baixado_em: 2026-12-21
 ---
 
-# PUIL nº 26 do TNU
+# Tema nº 26 da TNU
 
 ## Questão
 
@@ -20,36 +20,20 @@ Saber se é possível regularizar contribuições previdenciárias em atraso, ap
 
 ## Tese
 
-Descabida a pretensão de regularização "post mortem" do recolhimento das contribuições previdenciárias devidas pelo segurado contribuinte individual exercente de atividade informal, salvo quando devam ser arrecadadas por empresa tomadora de serviços. Vide Súmula 52 da TNU.<br>
+Descabida a pretensão de regularização "post mortem" do recolhimento das contribuições previdenciárias devidas pelo segurado contribuinte individual exercente de atividade informal, salvo quando devam ser arrecadadas por empresa tomadora de serviços. Vide Súmula 52 da TNU.
 
 ## Situação
 
 Transitado em julgado
 
+## Ementa de mérito
+
+[Inteiro teor](https://www2.jf.jus.br/phpdoc/virtus/uploads/4ns721EG.pdf)
+
 ## Registro original do CNJ
 
 ```json
 {
-  "highlight": {
-    "tese": "Descabida a pretensão de regularização \"post mortem\" do recolhimento das contribuições previdenciárias devidas pelo segurado contribuinte individual exercente de atividade informal, salvo quando devam ser arrecadadas por empresa tomadora de serviços. Vide Súmula 52 da TNU.<br>",
-    "tese_snippet": "Descabida a pretensão de regularização \"post mortem\" do recolhimento das contribuições previdenciárias devidas pelo segurado contribuinte individual exercente de atividade informal, salvo quando devam ser arrecadadas por empresa tomadora de serviços. Vide Súmula 52 da TNU. "
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "tnu-puil-26",
   "nr": 26,
   "orgao": "TNU",
@@ -58,42 +42,6 @@ Transitado em julgado
   "situacao": "Transitado em julgado",
   "tese": "Descabida a pretensão de regularização \"post mortem\" do recolhimento das contribuições previdenciárias devidas pelo segurado contribuinte individual exercente de atividade informal, salvo quando devam ser arrecadadas por empresa tomadora de serviços. Vide Súmula 52 da TNU.<br>",
   "tipo": "PUIL",
-  "ultimaAtualizacao": "14/10/2026"
-}
-```
-
-## Outra versão oficial capturada pelo CNJ
-
-```json
-{
-  "highlight": {
-    "tese": "Descabida a pretensão de regularização \"post mortem\" do recolhimento das contribuições previdenciárias devidas pelo segurado contribuinte individual exercente de atividade informal, salvo quando devam ser arrecadadas por empresa tomadora de serviços. Vide Súmula 52 da TNU.<br>",
-    "tese_snippet": "Descabida a pretensão de regularização \"post mortem\" do recolhimento das contribuições previdenciárias devidas pelo segurado contribuinte individual exercente de atividade informal, salvo quando devam ser arrecadadas por empresa tomadora de serviços. Vide Súmula 52 da TNU. "
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
-  "id": "tnu-puil-26",
-  "nr": 26,
-  "orgao": "TNU",
-  "possuiDecisoes": true,
-  "questao": "Saber se é possível regularizar contribuições previdenciárias em atraso, após a morte de segurado contribuinte individual exercente de atividade informal.",
-  "situacao": "Transitado em julgado",
-  "tese": "Descabida a pretensão de regularização \"post mortem\" do recolhimento das contribuições previdenciárias devidas pelo segurado contribuinte individual exercente de atividade informal, salvo quando devam ser arrecadadas por empresa tomadora de serviços. Vide Súmula 52 da TNU.<br>",
-  "tipo": "PUIL",
-  "ultimaAtualizacao": "19/10/2026"
+  "ultimaAtualizacao": "20/12/2026"
 }
 ```

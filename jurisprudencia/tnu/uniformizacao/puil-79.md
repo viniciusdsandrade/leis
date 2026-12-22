@@ -1,18 +1,18 @@
 ---
-titulo: "PUIL nº 79 do TNU"
+titulo: "Tema nº 79 da TNU"
 tribunal: "TNU"
 tipo: "PUIL"
 numero: "79"
 data:
 situacao: "Transitado em julgado"
 id_bnp: "tnu-puil-79"
-atualizacao_fonte: "14/10/2026"
+atualizacao_fonte: "20/12/2026"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=tnu&tipo=PUIL&nr=79"
+baixado_em: 2026-12-21
 ---
 
-# PUIL nº 79 do TNU
+# Tema nº 79 da TNU
 
 ## Questão
 
@@ -20,36 +20,20 @@ Saber se incide Imposto de Renda sobre o adicional de transferência.
 
 ## Tese
 
-Incide Imposto de Renda sobre o adicional de transferência, previsto no art. 469, § 3º, da CLT, em face de sua natureza remuneratória.<br>
+Incide Imposto de Renda sobre o adicional de transferência, previsto no art. 469, § 3º, da CLT, em face de sua natureza remuneratória.
 
 ## Situação
 
 Transitado em julgado
 
+## Ementa de mérito
+
+[Inteiro teor](https://www2.jf.jus.br/phpdoc/virtus/uploads/idCyd984.pdf)
+
 ## Registro original do CNJ
 
 ```json
 {
-  "highlight": {
-    "tese": "Incide Imposto de Renda sobre o adicional de transferência, previsto no art. 469, § 3º, da CLT, em face de sua natureza remuneratória.<br>",
-    "tese_snippet": "Incide Imposto de Renda sobre o adicional de transferência, previsto no art. 469, § 3º, da CLT, em face de sua natureza remuneratória. "
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "tnu-puil-79",
   "nr": 79,
   "orgao": "TNU",
@@ -58,42 +42,6 @@ Transitado em julgado
   "situacao": "Transitado em julgado",
   "tese": "Incide Imposto de Renda sobre o adicional de transferência, previsto no art. 469, § 3º, da CLT, em face de sua natureza remuneratória.<br>",
   "tipo": "PUIL",
-  "ultimaAtualizacao": "14/10/2026"
-}
-```
-
-## Outra versão oficial capturada pelo CNJ
-
-```json
-{
-  "highlight": {
-    "tese": "Incide Imposto de Renda sobre o adicional de transferência, previsto no art. 469, § 3º, da CLT, em face de sua natureza remuneratória.<br>",
-    "tese_snippet": "Incide Imposto de Renda sobre o adicional de transferência, previsto no art. 469, § 3º, da CLT, em face de sua natureza remuneratória. "
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
-  "id": "tnu-puil-79",
-  "nr": 79,
-  "orgao": "TNU",
-  "possuiDecisoes": true,
-  "questao": "Saber se incide Imposto de Renda sobre o adicional de transferência.",
-  "situacao": "Transitado em julgado",
-  "tese": "Incide Imposto de Renda sobre o adicional de transferência, previsto no art. 469, § 3º, da CLT, em face de sua natureza remuneratória.<br>",
-  "tipo": "PUIL",
-  "ultimaAtualizacao": "19/10/2026"
+  "ultimaAtualizacao": "20/12/2026"
 }
 ```

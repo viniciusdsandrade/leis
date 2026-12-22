@@ -4,12 +4,11 @@ tribunal: "STF"
 tipo: "ADPF"
 numero: "541"
 data:
-situacao: ""
 id_bnp: "stf-adpf-541"
 atualizacao_fonte: "26/09/2018"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=stf&tipo=ADPF&nr=541"
+baixado_em: 2026-12-21
 ---
 
 # ADPF nº 541 do STF
@@ -24,26 +23,6 @@ baixado_em: 2026-10-15
 {
   "cautelar": "NAO",
   "decisao": "MERITO",
-  "highlight": {
-    "tese": "É válido o cancelamento do título do eleitor que, convocado por edital, não comparecer ao processo de revisão eleitoral, em virtude do que dispõe o art. 14, caput e §1º, da Constituição de 1988.",
-    "tese_snippet": "É válido o cancelamento do título do eleitor que, convocado por edital, não comparecer ao processo de revisão eleitoral, em virtude do que dispõe o art. 14, caput e §1º, da Constituição de 1988."
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "stf-adpf-541",
   "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=749828733",
   "nr": "541",

@@ -4,12 +4,11 @@ tribunal: "STF"
 tipo: "ADPF"
 numero: "873"
 data:
-situacao: ""
 id_bnp: "stf-adpf-873"
 atualizacao_fonte: "22/02/2023"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=stf&tipo=ADPF&nr=873"
+baixado_em: 2026-12-21
 ---
 
 # ADPF nº 873 do STF
@@ -24,26 +23,6 @@ Os recursos públicos vinculados ao orçamento de estatais prestadoras de servi�
 {
   "cautelar": "NAO",
   "decisao": "MERITO",
-  "highlight": {
-    "tese": "Os recursos públicos vinculados ao orçamento de estatais prestadoras de serviço público, em regime não concorrencial e sem intuito lucrativo primário, não podem ser bloqueados ou sequestrados por decisão judicial para pagamento de suas dívidas, em virtude do disposto no art. 100 da CF/1988.",
-    "tese_snippet": "Os recursos públicos vinculados ao orçamento de estatais prestadoras de serviço público, em regime não concorrencial e sem intuito lucrativo primário, não podem ser bloqueados ou sequestrados por decisão judicial para pagamento de suas dívidas, em virtude do disposto no art. 100 da CF/1988."
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "stf-adpf-873",
   "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=765893374",
   "nr": "873",

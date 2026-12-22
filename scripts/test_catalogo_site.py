@@ -189,11 +189,10 @@ class Extracao(unittest.TestCase):
              "Substituição do polo ativo.\n\n### teseFirmada\n\nDispensa o consentimento.\n", "Substituição do polo ativo. Tese: Dispensa o consentimento."),
             ("## Registro SUMULA-LEGADA-5\n\n### NUMERO\n\n1\n\n### ENUNCIADO\n\nSÚMULA TCU 1: Não se compreendem como vencimento.\n",
              "Não se compreendem como vencimento."),
-            # cadernos em PDF: o enunciado, sem o rótulo nem o cabeçalho, ainda que em caixa alta
-            ("Súmula 1\n\nDIREITO CIVIL\n\nEnunciado\nO FORO DO DOMICILIO DO\nALIMENTANDO.\n\nÓrgão Julgador\nSEGUNDA SEÇÃO\n",
-             "O FORO DO DOMICILIO DO ALIMENTANDO."),
-            ("SÚMULA 1\nÉ vedada a expulsão de estrangeiro casado.\n\nData de Aprovação\nSessão Plenária de 13/12/1963\n",
-             "É vedada a expulsão de estrangeiro casado."),
+            # o STJ firmou a tese sem pergunta: é ela o assunto
+            ("## Registro 4782\n\n### numeroPrecedente\n\n1476\n\n### teseFirmada\n\nÉ de direito local a controvérsia.\n", "É de direito local a controvérsia."),
+            # cadernos do STF e do STJ e súmulas do CNJ: o enunciado, ainda que em caixa alta; os outros, sem o cabeçalho do PDF
+            ("## Enunciado\n\nO FORO DO DOMICILIO DO ALIMENTANDO.\n\n## Assunto\n\nDIREITO CIVIL\n", "O FORO DO DOMICILIO DO ALIMENTANDO."),
             ("PODER JUDICIÁRIO\nSUPERIOR TRIBUNAL MILITAR\n\nSÚMULA Nº 18 (DJe Nº 140, de 22.08.2022)\n\n“O art. 28-A do CPP não se aplica”.\n",
              "“O art. 28-A do CPP não se aplica”."),
             # livro do TST: o assunto e o que está em vigor do enunciado, sem publicação, tese que o reafirma nem histórico
@@ -567,6 +566,40 @@ class Julgados(unittest.TestCase):
         self.assertEqual(texto, "## Questão submetida a julgamento\n\nQuestão.\n\n## Tese firmada\n\nTese.\n\n## Dados do registro\n\n"
                                 "- **Situação:** Trânsito em Julgado\n- **Órgão julgador:** Primeira Seção\n- **Julgamento:** 24/11/2010\n"
                                 "- **Repercussão geral no STF:** [Tema 13](../../stf/repercussao-geral/tema-13.md)\n- **campoNovo:** x_y\n")
+
+    def test_tema_ligado_a_dois_do_stf(self):
+        campos = "".join(f"### {k}\n\n{v}\n\n" for k, v in (("numeroRepercussaoGeralSTF", "852"), ("descricaoRepercussaoGeral", "Primeiro."),
+                                                          ("numeroRepercussaoGeralSTF", "1209"), ("descricaoRepercussaoGeral", "Segundo.")))
+        self.assertEqual(self.legivel("## Registro 1\n\n" + campos), "## Dados do registro\n\n"
+                         "- **Repercussão geral no STF:** [Tema 852](../../stf/repercussao-geral/tema-852.md). Primeiro.\n"
+                         "- **Repercussão geral no STF:** [Tema 1209](../../stf/repercussao-geral/tema-1209.md). Segundo.\n")
+
+    def test_verbete_do_caderno_do_stj(self):
+        def secoes(*pares):
+            return "".join(f"## {nome}\n\n{texto}\n\n" for nome, texto in pares)
+
+        self.assertEqual(self.legivel(secoes(
+            ("Enunciado", "Enunciado."), ("Observação", "Alterada."), ("Assunto", "DIREITO CIVIL"), ("Órgão julgador", "SEGUNDA SEÇÃO"),
+            ("Data da decisão", "11/05/2005"), ("Fonte", "DJ DATA:23/05/2005 PG:00371  \nRLTR VOL.:00012 DEZEMBRO/1996 PG:01635"),
+            ("Referências legislativas",
+             "LEG:FED LEI:005869 ANO:1973  \n***** CPC-73 CÓDIGO DE PROCESSO CIVIL DE 1973  \nART:00100 INC:00002\n\n"
+             "LEG:FED CFD:****** ANO:1988  \n***** CF-88 CONSTITUIÇÃO FEDERAL  \nART:00005 INC:00024\n\n"
+             "LEG:FED CFB:****** ANO:1988  \n***** ADCT-88 ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITORIAS  \nART:00008\n\n"
+             "LEG:FED SUM:******  \n***** SUM(STJ) SÚMULA DO SUPERIOR TRIBUNAL DE JUSTIÇA  \nSUM:000024 SUM:000030\n\n"
+             "LEG:FED ACO:******  \n***** GATT ACORDO GERAL"),
+            ("Precedentes", "REsp 676678 RS 2004/0086677-0 Decisão:18/11/2004  \nDJ DATA:06/12/2004 PG:00338  \nRSSTJ VOL.:00026 PG:00364\n\nCC 1 SP"))),
+            "## Enunciado\n\nEnunciado.\n\n## Observação\n\nAlterada.\n\n## Dados do verbete\n\n"
+            "- **Assunto:** DIREITO CIVIL\n- **Órgão julgador:** SEGUNDA SEÇÃO\n- **Decisão:** 11/05/2005\n"
+            "- **Publicação:** DJ de 23/05/2005, p. 371; RLTR, vol. 12, dezembro/1996, p. 1635\n\n## Referências legislativas\n\n"
+            "- Lei federal nº 5.869/1973, art. 100, II (CPC-73 CÓDIGO DE PROCESSO CIVIL DE 1973)\n"
+            "- Constituição Federal de 1988, art. 5º, XXIV\n- Ato das Disposições Constitucionais Transitórias, art. 8º\n"
+            "- Súmulas nº 24, 30 do STJ\n- FED ACO: GATT ACORDO GERAL\n\n"
+            "## Precedentes\n\n- REsp 676678 RS (2004/0086677-0), julgado em 18/11/2004: DJ de 06/12/2004, p. 338; RSSTJ, vol. 26, p. 364\n- CC 1 SP\n")
+
+    def test_verbete_do_caderno_do_stf_mantem_as_linhas_dos_precedentes(self):
+        precedentes = "## Precedentes\n\nHC 1 RE 2  \nPublicação: DJ de 09/07/1964\n"
+        self.assertEqual(self.legivel("## Enunciado\n\nEnunciado.\n\n## Data de aprovação\n\nSessão Plenária de 13/12/1963\n\n" + precedentes),
+                         "## Enunciado\n\nEnunciado.\n\n## Dados do verbete\n\n- **Aprovação:** Sessão Plenária de 13/12/1963\n\n" + precedentes)
 
     def test_texto_corrido_nao_muda(self):
         sumula = "SÚMULA 1\nÉ vedada a expulsão.\n\n## Precedentes\n\n- HC 38969\n"

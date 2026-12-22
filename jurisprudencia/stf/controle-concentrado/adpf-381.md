@@ -4,12 +4,11 @@ tribunal: "STF"
 tipo: "ADPF"
 numero: "381"
 data:
-situacao: ""
 id_bnp: "stf-adpf-381"
 atualizacao_fonte: "01/06/2022"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=stf&tipo=ADPF&nr=381"
+baixado_em: 2026-12-21
 ---
 
 # ADPF nº 381 do STF
@@ -20,22 +19,6 @@ baixado_em: 2026-10-15
 {
   "cautelar": "NAO",
   "decisao": "MERITO",
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "stf-adpf-381",
   "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=767270491",
   "nr": "381",

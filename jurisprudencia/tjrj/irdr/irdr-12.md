@@ -1,0 +1,165 @@
+---
+titulo: "IRDR nº 12 do TJRJ"
+tribunal: "TJRJ"
+tipo: "IRDR"
+numero: "12"
+data:
+situacao: "Acórdão Publicado"
+relator: "DES. CINTIA SANTAREM CARDINALI"
+id_bnp: "tjrj-irdr-12"
+atualizacao_fonte: "05/05/2025"
+versao_texto: "Banco Nacional de Precedentes do CNJ"
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=tjrj&tipo=IRDR&nr=12"
+baixado_em: 2026-12-21
+---
+
+# IRDR nº 12 do TJRJ
+
+## Questão
+
+Definição acerca da existência de conexão ou de prejudicialidade externa entre a ação de busca e apreensão e a ação revisional, fundadas no mesmo contrato de financiamento com pacto adjeto em alienação fiduciária, que justifique a reunião dos processos para julgamento conjunto, ou a suspensão de um dos feitos, com o fim de evitar decisões conflitantes.
+
+## Tese
+
+DEVEM SER REUNIDOS, PARA JULGAMENTO CONJUNTO, NA FORMA DO ART. 55, § 3º, DO CPC, OS PROCESSOS DE REVISÃO DE CONTRATO DE ALIENAÇÃO FIDUCIÁRIA DE BEM MÓVEL E DE BUSCA E APREENSÃO DO MESMO BEM, OBSERVANDO-SE O PROCEDIMENTO COMUM E NELE SE ADOTANDO AS TÉCNICAS ESPECIAIS DO PROCEDIMENTO ESPECIAL DA BUSCA E APREENSÃO, NA FORMA DO ART. 327, § 2º, DO CPC, ESPECIALMENTE: (1) A BUSCA E APREENSÃO LIMINAR; (2) A PURGA DA MORA; (3) O RECONHECIMENTO DA CONSOLIDAÇÃO DA PROPRIEDADE; (4) A AFERIÇÃO DE EVENTUAL APLICAÇÃO, NA SENTENÇA, DO DISPOSTO NO ART. 3º, §§ 6º E 7º DO DECRETO-LEI 911/1969; (5) EM CASOS EXCEPCIONAIS, TENDO SIDO A "AÇÃO DE REVISÃO" REGULARMENTE PROPOSTA, CUMPRIDO O ART. 330, § 2º DO CPC, EFETUADO O DEPÓSITO DAS QUANTIAS INCONTROVERSAS E DEMONSTRADA, DE FORMA CLARA, A PROBABILIDADE DO DIREITO DO MUTUÁRIO, PODERÁ SER INDEFERIDA OU REVOGADA A MEDIDA DE BUSCA E APREENSÃO, CASO AINDA NÃO TENHA SIDO ALIENADO O BEM, NA FORMA DO ART. 2° DO DECRETO-LEI 911/69.
+
+## Situação
+
+Acórdão Publicado
+
+## Ementa de admissão
+
+INCIDENTE DE RESOLUÇÃO DE DEMANDAS REPETITIVAS (IRDR). DIREITO PROCESSUAL CIVIL. AÇÃO DE BUSCA E APREENSÃO E AÇÃO REVISIONAL, FUNDADAS NO MESMO CONTRATO DE FINANCIAMENTO COM PACTO ADJETO DE ALIENAÇÃO FIDUCIÁRIA. DIVERGÊNCIA JURISPRUDENCIAL QUANTO À EXISTÊNCIA DE CONEXÃO E/OU PREJUDICIALIDADE EXTERNA ENTRE ESSAS AÇÕES. PRETENSÃO DE FIXAÇÃO DA TESE JURÍDICA A RESPEITO DA EXISTÊNCIA OU NÃO DE CONEXÃO OU PREJUDICIALIDADE QUE JUSTIFIQUE, AO MENOS NO CASO DA PRIMEIRA HIPÓTESE, A REUNIÃO DOS PROCESSOS PARA JULGAMENTO CONJUNTO. PRESENÇA DOS REQUISITOS PREVISTOS NO ART. 976 I E II DO NCPC. DEMONSTRAÇÃO DA EXISTÊNCIA DE DECISÕES DIVERGENTES SOBRE A MESMA MATÉRIA NO ÂMBITO DESTE TRIBUNAL DE JUSTIÇA, COM RISCO DE OFENSA À ISONOMIA E SEGURANÇA JURÍDICA. NECESSIDADE DE UNIFORMIZAÇÃO. INCIDENTE ADMITIDO.
+
+## Acórdão de admissão
+
+INCIDENTE DE RESOLUÇÃO DE DEMANDAS REPETITIVAS Nº: 0062689-85.2017.8.19.0000
+
+PROCESSO ORIGINÁRIO: CONFLITO DE COMPETÊNCIA Nº 0054324-42.2017.8.19.0000
+
+ARGUENTE: 24ª CÂMARA CÍVEL DO TRIBUNAL DE JUSTIÇA DO ESTADO DO RIO DE JANEIRO
+
+INTERESSADO 1: JUÍZO DE DIREITO DA 2ª VARA CÍVEL REGIONAL DE CAMPO GRANDE
+
+INTERESSADO2: JUÍZO DE DIREITO DA 6ª VARA CÍVEL REGIONAL DE CAMPOS GRANDE
+
+INTERESSADO3: BV FINANCEIRA S.A.
+
+INTERESSADO4: CLEONICE ALVES DE ALMEIDA LIMA
+
+RELATORA: DESEMBARGADORA CINTIA SANTARÉM CARDINALI
+
+INCIDENTE DE RESOLUÇÃO DE DEMANDAS REPETITIVAS (IRDR). DIREITO PROCESSUAL CIVIL. AÇÃO DE BUSCA E APREENSÃO E AÇÃO REVISIONAL, FUNDADAS NO MESMO CONTRATO DE FINANCIAMENTO COM PACTO ADJETO DE ALIENAÇÃO FIDUCIÁRIA. DIVERGÊNCIA JURISPRUDENCIAL QUANTO À EXISTÊNCIA DE CONEXÃO OU PREJUDICIALIDADE EXTERNA ENTRE ESSAS AÇÕES. PRETENSÃO DE FIXAÇÃO DA TESE JURÍDICA A RESPEITO DA EXISTÊNCIA OU NÃO DE CONEXÃO OU PREJUDICIALIDADE QUE JUSTIFIQUE, AO MENOS NO CASO DA PRIMEIRA HIPÓTESE, A REUNIÃO DOS PROCESSOS PARA JULGAMENTO CONJUNTO. PRESENÇA DOS REQUISITOS PREVISTOS NO ART. 976 I E II DO NCPC. DEMONSTRAÇÃO DA EXISTÊNCIA DE DECISÕES DIVERGENTES SOBRE A MESMA MATÉRIA NO ÂMBITO DESTE TRIBUNAL DE JUSTIÇA, COM RISCO DE OFENSA À ISONOMIA E À SEGURANÇA JURÍDICA. NECESSIDADE DE UNIFORMIZAÇÃO. INCIDENTE ADMITIDO.
+
+ACÓRDÃO
+
+Vistos, relatados e discutidos a matéria objeto do presente incidente, ACORDAM os Desembargadores que integram a SEÇÃO CÍVEL DO CONSUMIDOR DO TRIBUNAL DE JUSTIÇA DO ESTADO DO RIO DE JANEIRO, por unanimidade, em ADMITIR o Incidente de Resolução de Demandas Repetitivas, nos termos do voto da Relatora.
+
+RELATÓRIO
+
+Cuida-se de Incidente de Resolução de Demandas Repetitivas arguido pela Egrégia 24ª Câmara Cível, nos autos do Conflito Negativo de Competência nº 0054324-42.2017.8.19.0000, em que foi relatora a eminente Desembargadora Nilza Bittar.
+
+A questão jurídica objeto do IRDR se refere à existência de conexão ou prejudicialidade externa entre a ação de busca e apreensão e a ação revisional, fundadas no mesmo contrato de financiamento com pacto adjeto de alienação fiduciária em garantia, a fim de determinar a reunião dos processos para julgamento conjunto, seja pela conexão ou pelo risco de prolação de decisões conflitantes.
+
+Na origem, entendeu o juízo suscitante do conflito negativo de competência (Juízo de Direito da 2ª Vara Cível Regional de Campo Grande) não haver conexão entre as ações de busca e apreensão e de revisão de contrato.
+
+Conforme se verifica dos argumentos submetidos à análise desta Seção Cível, existem decisões divergentes neste Tribunal de Justiça em processos que versam sobre essa mesma questão de direito. Alguns julgados apontam a existência de conexão ou prejudicialidade externa entre as ações de busca e apreensão e a revisional de contrato, entendendo necessária a reunião dos processos para evitar decisões conflitantes ou, ao menos, que se aguarde a decisão da revisional para somente depois decidir a busca e apreensão; outros, no entanto, entendem inexistir conexão ou prejudicialidade, com fundamento em jurisprudência dominante do STJ acerca do tema.
+
+É o relatório. Passo ao VOTO.
+
+Trata-se, como assinalado, de pleito de instauração de Incidente de Resolução de Demandas Repetitivas ao fundamento de existência de divergência de posicionamento no âmbito deste Tribunal de Justiça acerca do reconhecimento ou não de conexão ou de prejudicialidade entre as ações de busca e apreensão e revisional, fundadas no mesmo contrato de financiamento com pacto adjeto de alienação fiduciária em garantida.
+
+Algumas Câmaras Cíveis (25ª, 26ª, 23ª, 27ª) reconhecem a existência da conexão ou, ao menos, da prejudicialidade externa, justificando, e em ambas as
+
+## Ementa de mérito
+
+INCIDENTE DE RESOLUÇÃO DE DEMANDAS REPETITIVAS. DISCUSSÃO ACERCA DA NECESSIDADE OU NÃO DE REUNIÃO, PARA JULGAMENTO CONJUNTO, DOS PROCESSOS QUE TÊM POR OBJETO A BUSCA E APREENSÃO DE BEM MÓVEL ALIENADO FIDUCIARIAMENTE E A REVISÃO DO CONTRATO DE MÚTUO COM PACTO ADJETO DE ALIENAÇÃO FIDUCIÁRIA. EXISTÊNCIA DE RISCO DE DECISÕES CONFLITANTES OU CONTRADITÓRIAS, A JUSTIFICAR A REUNIÃO DOS PROCESSOS MESMO NÃO HAVENDO CONEXÃO ENTRE ELES, NA FORMA DO ART. 55, § 3º, DO CPC. POSSIBILIDADE DE REUNIÃO DOS PROCESSOS AINDA QUE PAREÇA HAVER INCOMPATIBILIDADE ENTRE OS PROCEDIMENTOS. INCOMPATIBILIDADE QUE É SÓ APARENTE. EMPREGO DO PROCEDIMENTO COMUM, NELE SENDO UTILIZADAS AS TÉCNICAS PROCESSUAIS DIFERENCIADAS ESTABELECIDAS PARA O PROCEDIMENTO ESPECIAL, NA FORMA DO ART. 327, § 2º, DO CPC. A REUNIÃO DOS PROCESSOS É COMPATÍVEL COM O ENUNCIADO 380 DA SÚMULA DE JURISPRUDÊNCIA DOMINANTE DO STJ. FIXAÇÃO, PARA FINS DE PADRONIZAÇÃO DECISÓRIA, DA SEGUINTE TESE:
+
+DEVEM SER REUNIDOS, PARA JULGAMENTO CONJUNTO, NA FORMA DO ART. 55, § 3º, DO CPC, OS PROCESSOS DE REVISÃO DE CONTRATO DE ALIENAÇÃO FIDUCIÁRIA DE BEM MÓVEL E DE BUSCA E APREENSÃO DO MESMO BEM, OBSERVANDO-SE O PROCEDIMENTO COMUM E NELE SE ADOTANDO AS TÉCNICAS ESPECIAIS DO PROCEDIMENTO ESPECIAL DA BUSCA E APREENSÃO, NA FORMA DO ART. 327, § 2º, DO CPC, ESPECIALMENTE:
+
+(1) A BUSCA E APREENSÃO LIMINAR;
+
+(2) A PURGA DA MORA;
+
+(3) O RECONHECIMENTO DA CONSOLIDAÇÃO DA PROPRIEDADE;
+
+(4) A AFERIÇÃO DE EVENTUAL APLICAÇÃO, NA SENTENÇA, DO DISPOSTO NO ART. 3º, §§ 6º E 7º DO DECRETO-LEI 911/1969;
+
+(5) EM CASOS EXCEPCIONAIS, TENDO SIDO A "AÇÃO DE REVISÃO" REGULARMENTE PROPOSTA, CUMPRIDO O ART. 330, § 2º DO CPC, EFETUADO O DEPÓSITO DAS QUANTIAS INCONTROVERSAS E DEMONSTRADA, DE FORMA CLARA, A PROBABILIDADE DO DIREITO DO MUTUÁRIO, PODERÁ SER INDEFERIDA OU REVOGADA A MEDIDA DE BUSCA E APREENSÃO, CASO AINDA NÃO TENHA SIDO ALIENADO O BEM, NA FORMA DO ART. 2° DO DECRETO-LEI 911/69.
+
+JULGAMENTO DO CASO PILOTO: IMPROCEDÊNCIA DO CONFLITO DE COMPETÊNCIA, DECLARADA A COMPETÊNCIA DO JUÍZO SUSCITANTE PARA CONHECER E JULGAR EM CONJUNTO OS DOIS PROCESSOS.
+
+## Acórdão de mérito
+
+INCIDENTE DE RESOLUÇÃO DE DEMANDAS REPETITIVAS Nº 0062689 - 85.2017.8.19.0000
+
+SUSCITANTE: EXMO. SR. DESEMBARGADOR RELATOR DO CONFLITO DE COMPETÊNCIA Nº 0054324 - 42.2017.8.19.0000
+
+CONFLITO DE COMPETÊNCIA Nº 0054324 - 42.2017.8.19.0000
+
+SUSCITANTE: JUÍZO DE DIREITO DA 2ª VARA CÍVEL REGIONAL DE CAMPO GRANDE
+
+SUSCITADO: JUÍZO DE DIREITO DA 6ª VARA CÍVEL REGIONAL DE CAMPO GRANDE
+
+RELATORA: DESEMBARGADORA CINTIA SANTARÉM CARDINALI
+
+REDATOR DESIGNADO PARA O ACÓRDÃO: DESEMBARGADOR ALEXANDRE FREITAS CÂMARA
+
+INCIDENTE DE RESOLUÇÃO DE DEMANDAS REPETITIVAS. DISCUSSÃO ACERCA DA NECESSIDADE OU NÃO DE REUNIÃO, PARA JULGAMENTO CONJUNTO, DOS PROCESSOS QUE TÊM POR OBJETO A BUSCA E APREENSÃO DE BEM MÓVEL ALIENADO FIDUCIARIAMENTE E A REVISÃO DO CONTRATO DE MÚTUO COM PACTO ADJETO DE ALIENAÇÃO FIDUCIÁRIA. EXISTÊNCIA DE RISCO DE DECISÕES CONFLITANTES OU CONTRADITÓRIAS, A JUSTIFICAR A REUNIÃO DOS PROCESSOS MESMO NÃO HAVENDO CONEXÃO ENTRE ELES, NA FORMA DO ART. 55, § 3º, DO CPC. POSSIBILIDADE DE REUNIÃO DOS PROCESSOS AINDA QUE PAREÇA HAVER INCOMPATIBILIDADE ENTRE OS PROCEDIMENTOS. INCOMPATIBILIDADE QUE É SÓ APARENTE. EMPREGO DO PROCEDIMENTO COMUM, NELE SENDO UTILIZADAS AS TÉCNICAS PROCESSUAIS DIFERENCIADAS ESTABELECIDAS PARA O PROCEDIMENTO ESPECIAL, NA FORMA DO ART. 327, § 2º, DO CPC. A REUNIÃO DOS PROCESSOS É COMPATÍVEL COM O ENUNCIADO 380 DA SÚMULA DE JURISPRUDÊNCIA DOMINANTE DO STJ. FIXAÇÃO, PARA FINS DE PADRONIZAÇÃO DECISÓRIA, DA SEGUINTE TESE:
+
+DEVEM SER REUNIDOS, PARA JULGAMENTO CONJUNTO, NA FORMA DO ART. 55, § 3º, DO CPC, OS PROCESSOS DE REVISÃO DE CONTRATO DE ALIENAÇÃO FIDUCIÁRIA DE BEM MÓVEL E DE BUSCA E APREENSÃO DO MESMO BEM, OBSERVANDO-SE O PROCEDIMENTO COMUM E NELE SE ADOTANDO AS TÉCNICAS ESPECIAIS DO PROCEDIMENTO ESPECIAL DA BUSCA E APREENSÃO, NA FORMA DO ART. 327, § 2º, DO CPC, ESPECIALMENTE:
+
+(1) A BUSCA E APREENSÃO LIMINAR;
+
+(2) A PURGA DA MORA;
+
+(3) O RECONHECIMENTO DA CONSOLIDAÇÃO DA PROPRIEDADE;
+
+(4) A AFERIÇÃO DE EVENTUAL APLICAÇÃO, NA SENTENÇA, DO DISPOSTO NO ART. 3º, §§ 6º E 7º DO DECRETO-LEI 911/1969;
+
+(5) EM CASOS EXCEPCIONAIS, TENDO SIDO A "AÇÃO DE REVISÃO" REGULARMENTE PROPOSTA, CUMPRIDO O ART. 330, § 2º DO CPC, EFETUADO O DEPÓSITO DAS QUANTIAS INCONTROVERSAS E DEMONSTRADA, DE FORMA CLARA, A PROBABILIDADE DO DIREITO DO MUTUÁRIO, PODERÁ SER INDEFERIDA OU REVOGADA A MEDIDA DE BUSCA E APREENSÃO, CASO AINDA NÃO TENHA SIDO ALIENADO O BEM, NA FORMA DO ART. 2° DO DECRETO-LEI 911/69.
+
+JULGAMENTO DO CASO PILOTO: IMPROCEDÊNCIA DO CONFLITO DE COMPETÊNCIA, DECLARADA A COMPETÊNCIA DO JUÍZO SUSCITANTE PARA CONHECER E JULGAR EM CONJUNTO OS DOIS PROCESSOS.
+
+VISTOS, relatados e discutidos estes autos dos processos em epígrafe.
+
+ACORDAM, por maioria de votos, os Desembargadores que compõem a Seção Cível do Tribunal de Justiça do Estado do Rio de Janeiro em JULGAR O INCIDENTE DE RESOLUÇÃO DE DEMANDAS REPETITIVAS, FIXANDO A TESE CONSTANTE DA EMENTA E DO DISPOSITIVO, E JULGAR IMPROCEDENTE O CONFLITO DE COMPETÊNCIA.
+
+Des. ALEXANDRE FREITAS CÂMARA
+
+Relator
+
+Trata-se de incidente de resolução de demandas repetitivas instaurado em conflito de competência, com o fim de estabelecer um padrão decisório para a questão atinente a saber se devem ou não ser reunidos para julgamento conjunto processos instaurados por força do ajuizamento de demandas de busca e apreensão (de bem sujeito a alienação fiduciária em garantia) e de revisão do contrato. O incidente foi admitido diante da verificação da existência de divergência no Tribunal de Justiça do Rio de Janeiro acerca da questão, havendo acórdãos a apontar a existência de conexão ou de prejudicialidade externa entre as causas, razão pela qual seria necessária a reunião dos processos ou, ao menos, que um deles seja suspenso para aguardar a resolução do outro, enquanto outras decisões, fundadas em jurisprudência do STJ, consideram não existir nem conexão nem prejudicialidade.
+
+Inicialmente, ressalvo meu entendimento no sentido de que no caso presente não seria admis
+
+## Registro original do CNJ
+
+```json
+{
+  "id": "tjrj-irdr-12",
+  "nr": 12,
+  "orgao": "TJRJ",
+  "possuiDecisoes": true,
+  "processosParadigma": [
+    {
+      "classe": 12085,
+      "link": "https://www3.tjrj.jus.br/ejud/ConsultaProcesso.aspx?N=2017.291.00052",
+      "numero": "00626898520178190000"
+    }
+  ],
+  "questao": "Definição acerca da existência de conexão ou de prejudicialidade externa entre a ação de busca e apreensão e a ação revisional, fundadas no mesmo contrato de financiamento com pacto adjeto em alienação fiduciária, que justifique a reunião dos processos para julgamento conjunto, ou a suspensão de um dos feitos, com o fim de evitar decisões conflitantes.",
+  "situacao": "Acórdão Publicado",
+  "suspensoes": [
+    {
+      "ativa": false,
+      "dataFimSuspensao": "05/02/2020",
+      "dataSuspensao": "12/12/2017",
+      "descricao": "Somente âmbito do tribunal"
+    }
+  ],
+  "tese": "DEVEM SER REUNIDOS, PARA JULGAMENTO CONJUNTO, NA FORMA DO ART. 55, § 3º, DO CPC, OS PROCESSOS DE REVISÃO DE CONTRATO DE ALIENAÇÃO FIDUCIÁRIA DE BEM MÓVEL E DE BUSCA E APREENSÃO DO MESMO BEM, OBSERVANDO-SE O PROCEDIMENTO COMUM E NELE SE ADOTANDO AS TÉCNICAS ESPECIAIS DO PROCEDIMENTO ESPECIAL DA BUSCA E APREENSÃO, NA FORMA DO ART. 327, § 2º, DO CPC, ESPECIALMENTE: (1) A BUSCA E APREENSÃO LIMINAR; (2) A PURGA DA MORA; (3) O RECONHECIMENTO DA CONSOLIDAÇÃO DA PROPRIEDADE; (4) A AFERIÇÃO DE EVENTUAL APLICAÇÃO, NA SENTENÇA, DO DISPOSTO NO ART. 3º, §§ 6º E 7º DO DECRETO-LEI 911/1969; (5) EM CASOS EXCEPCIONAIS, TENDO SIDO A \"AÇÃO DE REVISÃO\" REGULARMENTE PROPOSTA, CUMPRIDO O ART. 330, § 2º DO CPC, EFETUADO O DEPÓSITO DAS QUANTIAS INCONTROVERSAS E DEMONSTRADA, DE FORMA CLARA, A PROBABILIDADE DO DIREITO DO MUTUÁRIO, PODERÁ SER INDEFERIDA OU REVOGADA A MEDIDA DE BUSCA E APREENSÃO, CASO AINDA NÃO TENHA SIDO ALIENADO O BEM, NA FORMA DO ART. 2° DO DECRETO-LEI 911/69.",
+  "tipo": "IRDR",
+  "ultimaAtualizacao": "05/05/2025"
+}
+```

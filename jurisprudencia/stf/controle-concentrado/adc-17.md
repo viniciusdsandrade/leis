@@ -4,12 +4,11 @@ tribunal: "STF"
 tipo: "ADC"
 numero: "17"
 data:
-situacao: ""
 id_bnp: "stf-adc-17"
 atualizacao_fonte: "01/08/2018"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=stf&tipo=ADC&nr=17"
+baixado_em: 2026-12-21
 ---
 
 # ADC nº 17 do STF
@@ -24,26 +23,6 @@ baixado_em: 2026-10-15
 {
   "cautelar": "NAO",
   "decisao": "MERITO",
-  "highlight": {
-    "tese": "É constitucional a exigência de 6 (seis) anos de idade para o ingresso no ensino fundamental, cabendo ao Ministério da Educação a definição do momento em que o aluno deverá preencher o critério etário.",
-    "tese_snippet": "É constitucional a exigência de 6 (seis) anos de idade para o ingresso no ensino fundamental, cabendo ao Ministério da Educação a definição do momento em que o aluno deverá preencher o critério etário."
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "stf-adc-17",
   "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=753348406",
   "nr": "17",

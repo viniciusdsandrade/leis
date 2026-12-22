@@ -8,8 +8,8 @@ situacao: "Trânsito em Julgado"
 sequencial_precedente: "263"
 versao_texto: "dados abertos do tribunal"
 fonte: "https://dadosabertos.web.stj.jus.br/dataset/4238da2f-c07b-4c1a-b345-4402accacdcf/resource/df29da13-7d6b-41ba-ad96-cd1a5bbd191c/download/temas.csv"
-fonte_atualizada_em: "2026-10-09T17:18:11.676536"
-baixado_em: 2026-10-15
+fonte_atualizada_em: "2026-12-21T11:31:02.120915"
+baixado_em: 2026-12-21
 ---
 
 # Tema repetitivo nº 1 do STJ
@@ -54,8 +54,7 @@ A substituição processual, no polo ativo da execução, do exequente originár
 
 ### anotacoesNUGEPNAC
 
-RRC de Origem (art. 543-C, §1º, do CPC/73).
-É possível a sucessão processual do credor (cedente) pelo cessionário, independentemente da anuência do devedor, na hipótese de cessão de crédito oriundo de precatório.
+RRC de Origem (art. 543-C, §1º, do CPC/73).É possível a sucessão processual do credor (cedente) pelo cessionário, independentemente da anuência do devedor, na hipótese de cessão de crédito oriundo de precatório.
 
 ### delimitacaoJulgado
 
@@ -72,11 +71,3 @@ CE
 ### Assuntos
 
 8826- DIREITO PROCESSUAL CIVIL E DO TRABALHO, 8867- Substituição Processual, 9494- Substituição da Parte
-
-### numeroRepercussaoGeralSTF
-
-361
-
-### descricaoRepercussaoGeral
-
-Transmudação da natureza de precatório alimentar em normal em virtude de cessão do direito nele estampado.

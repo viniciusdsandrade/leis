@@ -314,6 +314,7 @@ select:focus-visible { outline: 2px solid var(--foco); outline-offset: -1px; box
 .subpasta { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; min-height: 44px; padding: 10px 8px; border-bottom: 1px solid var(--borda); border-radius: 6px 6px 0 0; color: var(--texto); text-decoration: none; line-height: 1.35; }
 .subpasta:hover { background: var(--realce-fundo); color: var(--realce-forte); }
 .subpasta .num { flex: none; font-size: .875rem; color: var(--suave); }
+.subpasta small { display: block; font-size: .8125rem; color: var(--suave); }
 
 .legenda-calor { display: inline-flex; align-items: center; gap: 5px; margin: 0; font-size: .8125rem; color: var(--suave); }
 .legenda-calor i { width: 14px; height: 14px; border: 1px solid var(--borda-forte); border-radius: 3px; }

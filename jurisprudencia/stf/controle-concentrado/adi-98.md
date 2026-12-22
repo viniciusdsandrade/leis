@@ -4,12 +4,11 @@ tribunal: "STF"
 tipo: "ADI"
 numero: "98"
 data:
-situacao: ""
 id_bnp: "stf-adi-98"
 atualizacao_fonte: "07/08/1997"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=stf&tipo=ADI&nr=98"
+baixado_em: 2026-12-21
 ---
 
 # ADI nº 98 do STF
@@ -20,22 +19,6 @@ baixado_em: 2026-10-15
 {
   "cautelar": "NAO",
   "decisao": "MERITO",
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "stf-adi-98",
   "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=AC&docID=266193",
   "nr": "98",
@@ -49,28 +32,12 @@ baixado_em: 2026-10-15
 }
 ```
 
-## Outra versão oficial capturada pelo CNJ
+## Outra decisão, no registro do CNJ
 
 ```json
 {
   "cautelar": "SIM",
   "decisao": "MEDIDA_CAUTELAR",
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "stf-adi-98",
   "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=AC&docID=346177",
   "nr": "98",

@@ -4,12 +4,11 @@ tribunal: "STF"
 tipo: "ADPF"
 numero: "969"
 data:
-situacao: ""
 id_bnp: "stf-adpf-969"
 atualizacao_fonte: "15/08/2023"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=stf&tipo=ADPF&nr=969"
+baixado_em: 2026-12-21
 ---
 
 # ADPF nº 969 do STF
@@ -24,26 +23,6 @@ Os Estados possuem autonomia relativa na solução normativa do problema da dupl
 {
   "cautelar": "NAO",
   "decisao": "MERITO",
-  "highlight": {
-    "tese": "Os Estados possuem autonomia relativa na solução normativa do problema da dupla vacância da Chefia do Poder Executivo, não estando vinculados ao modelo e ao procedimento federal (art. 81, CF), mas tampouco pode desviar-se dos princípios constitucionais que norteiam a matéria, por força do art. 25 da Constituição Federal, devendo observar: (i) a necessidade de registro e votação dos candidatos a Governador e Vice-Governador por meio de chapa única; (ii) a observância das condições constitucionais de elegibilidade e das hipóteses de inelegibilidade previstas no art. 14 da Constituição Federal e na Lei Complementar a que se refere o § 9º do art. 14; e (iii) que a filiação partidária não pressupõe a escolha em convenção partidária nem o registro da candidatura pelo partido político; (iv) a regra da maioria, enquanto critério de averiguação do candidato vencedor, não se mostra afetada a qualquer preceito constitucional que vincule os Estados e o Distrito Federal.",
-    "tese_snippet": "Os Estados possuem autonomia relativa na solução normativa do problema da dupla vacância da Chefia do Poder Executivo, não estando vinculados ao modelo e ao procedimento federal (art. 81, CF), mas tampouco pode desviar-se dos princípios constitucionais que norteiam a matéria, por força do art. 25 da Constituição Federal, devendo observar: (i) a necessidade de registro e votação dos candidatos a Governador e Vice-Governador por meio de chapa única; (ii) a observância das condições constitucionais de elegibilidade e das hipóteses de inelegibilidade previstas no art. 14 da Constituição Federal e na Lei Complementar a que se refere o § 9º do art. 14; e (iii) que a filiação partidária não pressupõe a escolha em convenção partidária nem o registro da candidatura pelo partido político; (iv) a regra da maioria, enquanto critério de averiguação do candidato vencedor, não se mostra afetada a qualquer preceito constitucional que vincule os Estados e o Distrito Federal."
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "stf-adpf-969",
   "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=770043910",
   "nr": "969",

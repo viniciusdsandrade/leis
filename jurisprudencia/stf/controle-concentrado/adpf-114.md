@@ -4,12 +4,11 @@ tribunal: "STF"
 tipo: "ADPF"
 numero: "114"
 data:
-situacao: ""
 id_bnp: "stf-adpf-114"
 atualizacao_fonte: "23/08/2019"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=stf&tipo=ADPF&nr=114"
+baixado_em: 2026-12-21
 ---
 
 # ADPF nº 114 do STF
@@ -24,26 +23,6 @@ Os recursos públicos vinculados a convênios não podem ser bloqueados ou penho
 {
   "cautelar": "NAO",
   "decisao": "MERITO",
-  "highlight": {
-    "tese": "Os recursos públicos vinculados a convênios não podem ser bloqueados ou penhorados por decisão judicial para pagamento de débitos trabalhistas de sociedade de economia mista, ainda que as verbas tenham sido repassadas à estatal, em virtude do disposto no art. 167, VI e X, da CF/1988 e do princípio da separação de poderes (art. 2º da CF/1988).",
-    "tese_snippet": "Os recursos públicos vinculados a convênios não podem ser bloqueados ou penhorados por decisão judicial para pagamento de débitos trabalhistas de sociedade de economia mista, ainda que as verbas tenham sido repassadas à estatal, em virtude do disposto no art. 167, VI e X, da CF/1988 e do princípio da separação de poderes (art. 2º da CF/1988)."
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "stf-adpf-114",
   "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=750741581",
   "nr": "114",

@@ -4,12 +4,12 @@ tribunal: "STJ"
 tipo: "Tema repetitivo"
 numero: "929"
 data: 2026-09-15
-situacao: "Mérito Julgado"
+situacao: "Acórdão Publicado"
 sequencial_precedente: "1189"
 versao_texto: "dados abertos do tribunal"
 fonte: "https://dadosabertos.web.stj.jus.br/dataset/4238da2f-c07b-4c1a-b345-4402accacdcf/resource/df29da13-7d6b-41ba-ad96-cd1a5bbd191c/download/temas.csv"
-fonte_atualizada_em: "2026-10-09T17:18:11.676536"
-baixado_em: 2026-10-15
+fonte_atualizada_em: "2026-12-21T11:31:02.120915"
+baixado_em: 2026-12-21
 ---
 
 # Tema repetitivo nº 929 do STJ
@@ -36,9 +36,13 @@ Tema
 
 2026-09-15
 
+### dataPublicacaoAcordao
+
+2026-11-03
+
 ### situacao
 
-Mérito Julgado
+Acórdão Publicado
 
 ### informacoesComplementares
 
@@ -50,7 +54,7 @@ Discussão quanto às hipóteses de aplicação da repetição em dobro prevista
 
 ### teseFirmada
 
-*Aguardando a publicação do acórdão do julgamento de mérito.
+(i) A restituição em dobro do indébito (art.42, parágrafo único, do CDC) independe da natureza do elemento volitivo do fornecedor que realizou a cobrança indevida, sendo cabível quando a referida cobrança consubstanciar conduta contrária à boa-fé objetiva.(i. a) A demonstração da omissão ou da recusa do fornecedor- como, por exemplo, em resposta a pedido informal e prévio do consumidor apontando a irregularidade da cobrança - será indício suficiente para embasar a pretensão de repetição em dobro.(i. b) Caberá ao fornecedor, na contestação ou na fase instrutória do processo, demonstrar que não atuou em contrariedade à boa-fé objetiva, isto é, que não agiu deforma desleal ou descuidada.(i. c) Se houver divergência jurisprudencial em relação ao objeto da cobrança indevida ou a cláusula contratual em que se baseie for posteriormente declarada nula, configurar-se-á hipótese de engano justificável, excludente apta a afastar a incidência da sanção civil de repetição em dobro do indébito.
 
 ### anotacoesNUGEPNAC
 
@@ -68,7 +72,7 @@ Parágrafo único. O consumidor cobrado em quantia indevida tem direito à repet
 
 ### audienciaPublica
 
-N
+S
 
 ### orgaoJulgador
 

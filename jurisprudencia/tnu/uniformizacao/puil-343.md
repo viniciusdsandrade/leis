@@ -1,18 +1,18 @@
 ---
-titulo: "PUIL nº 343 do TNU"
+titulo: "Tema nº 343 da TNU"
 tribunal: "TNU"
 tipo: "PUIL"
 numero: "343"
 data:
 situacao: "Transitado em julgado"
 id_bnp: "tnu-puil-343"
-atualizacao_fonte: "14/10/2026"
+atualizacao_fonte: "20/12/2026"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=tnu&tipo=PUIL&nr=343"
+baixado_em: 2026-12-21
 ---
 
-# PUIL nº 343 do TNU
+# Tema nº 343 da TNU
 
 ## Questão
 
@@ -30,26 +30,6 @@ Transitado em julgado
 
 ```json
 {
-  "highlight": {
-    "tese": "A fixação da data de início da incapacidade (DII) na data da perícia constitui medida excepcional, que demanda fundamentação capaz de afastar a presunção lógica de que a incapacidade teve início em momento anterior ao exame pericial.",
-    "tese_snippet": "A fixação da data de início da incapacidade (DII) na data da perícia constitui medida excepcional, que demanda fundamentação capaz de afastar a presunção lógica de que a incapacidade teve início em momento anterior ao exame pericial."
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "tnu-puil-343",
   "nr": 343,
   "orgao": "TNU",
@@ -64,48 +44,6 @@ Transitado em julgado
   "situacao": "Transitado em julgado",
   "tese": "A fixação da data de início da incapacidade (DII) na data da perícia constitui medida excepcional, que demanda fundamentação capaz de afastar a presunção lógica de que a incapacidade teve início em momento anterior ao exame pericial.",
   "tipo": "PUIL",
-  "ultimaAtualizacao": "14/10/2026"
-}
-```
-
-## Outra versão oficial capturada pelo CNJ
-
-```json
-{
-  "highlight": {
-    "tese": "A fixação da data de início da incapacidade (DII) na data da perícia constitui medida excepcional, que demanda fundamentação capaz de afastar a presunção lógica de que a incapacidade teve início em momento anterior ao exame pericial.",
-    "tese_snippet": "A fixação da data de início da incapacidade (DII) na data da perícia constitui medida excepcional, que demanda fundamentação capaz de afastar a presunção lógica de que a incapacidade teve início em momento anterior ao exame pericial."
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
-  "id": "tnu-puil-343",
-  "nr": 343,
-  "orgao": "TNU",
-  "processosParadigma": [
-    {
-      "classe": 457,
-      "link": "https://eproctnu.cjf.jus.br/eproc/externo_controlador.php?acao=processo_seleciona_publica&acao_origem=processo_consulta_publica&acao_retorno=processo_consulta_publica&num_processo=05234479720204058013",
-      "numero": "05234479720204058013"
-    }
-  ],
-  "questao": "Saber qual o termo inicial para fixação da data de início do benefício quando o perito judicial reconhece o estado incapacitante alegado pela parte desde o requerimento administrativo/cessação do benefício na via administrativa/propositura da ação, mas não sabe precisar, efetivamente, a data de início da incapacidade.",
-  "situacao": "Transitado em julgado",
-  "tese": "A fixação da data de início da incapacidade (DII) na data da perícia constitui medida excepcional, que demanda fundamentação capaz de afastar a presunção lógica de que a incapacidade teve início em momento anterior ao exame pericial.",
-  "tipo": "PUIL",
-  "ultimaAtualizacao": "19/10/2026"
+  "ultimaAtualizacao": "20/12/2026"
 }
 ```

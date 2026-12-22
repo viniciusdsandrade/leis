@@ -1,18 +1,18 @@
 ---
-titulo: "PUIL nº 34 do TNU"
+titulo: "Tema nº 34 da TNU"
 tribunal: "TNU"
 tipo: "PUIL"
 numero: "34"
 data:
 situacao: "Transitado em julgado"
 id_bnp: "tnu-puil-34"
-atualizacao_fonte: "14/10/2026"
+atualizacao_fonte: "20/12/2026"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=tnu&tipo=PUIL&nr=34"
+baixado_em: 2026-12-21
 ---
 
-# PUIL nº 34 do TNU
+# Tema nº 34 da TNU
 
 ## Questão
 
@@ -20,36 +20,20 @@ Saber se há necessidade de exame das condições pessoais do requerente, para c
 
 ## Tese
 
-Para a concessão do benefício previsto no art. 203, V, da Constituição Federal, nos casos de incapacidade parcial e temporária, deve-se examinar as condições pessoais do requerente. Vide Súmula 10 da TNU.<br>
+Para a concessão do benefício previsto no art. 203, V, da Constituição Federal, nos casos de incapacidade parcial e temporária, deve-se examinar as condições pessoais do requerente. Vide Súmula 10 da TNU.
 
 ## Situação
 
 Transitado em julgado
 
+## Ementa de mérito
+
+[Inteiro teor](https://www2.jf.jus.br/phpdoc/virtus/uploads/VsrRrjOj.pdf)
+
 ## Registro original do CNJ
 
 ```json
 {
-  "highlight": {
-    "tese": "Para a concessão do benefício previsto no art. 203, V, da Constituição Federal, nos casos de incapacidade parcial e temporária, deve-se examinar as condições pessoais do requerente. Vide Súmula 10 da TNU.<br>",
-    "tese_snippet": "Para a concessão do benefício previsto no art. 203, V, da Constituição Federal, nos casos de incapacidade parcial e temporária, deve-se examinar as condições pessoais do requerente. Vide Súmula 10 da TNU. "
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "tnu-puil-34",
   "nr": 34,
   "orgao": "TNU",
@@ -65,49 +49,6 @@ Transitado em julgado
   "situacao": "Transitado em julgado",
   "tese": "Para a concessão do benefício previsto no art. 203, V, da Constituição Federal, nos casos de incapacidade parcial e temporária, deve-se examinar as condições pessoais do requerente. Vide Súmula 10 da TNU.<br>",
   "tipo": "PUIL",
-  "ultimaAtualizacao": "14/10/2026"
-}
-```
-
-## Outra versão oficial capturada pelo CNJ
-
-```json
-{
-  "highlight": {
-    "tese": "Para a concessão do benefício previsto no art. 203, V, da Constituição Federal, nos casos de incapacidade parcial e temporária, deve-se examinar as condições pessoais do requerente. Vide Súmula 10 da TNU.<br>",
-    "tese_snippet": "Para a concessão do benefício previsto no art. 203, V, da Constituição Federal, nos casos de incapacidade parcial e temporária, deve-se examinar as condições pessoais do requerente. Vide Súmula 10 da TNU. "
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
-  "id": "tnu-puil-34",
-  "nr": 34,
-  "orgao": "TNU",
-  "possuiDecisoes": true,
-  "processosParadigma": [
-    {
-      "classe": 457,
-      "link": "https://eproctnu.cjf.jus.br/eproc/externo_controlador.php?acao=processo_seleciona_publica&acao_origem=processo_consulta_publica&acao_retorno=processo_consulta_publica&num_processo=00138265320084013200",
-      "numero": "00138265320084013200"
-    }
-  ],
-  "questao": "Saber se há necessidade de exame das condições pessoais do requerente, para concessão de benefício assistencial, quando houver incapacidade parcial e temporária.",
-  "situacao": "Transitado em julgado",
-  "tese": "Para a concessão do benefício previsto no art. 203, V, da Constituição Federal, nos casos de incapacidade parcial e temporária, deve-se examinar as condições pessoais do requerente. Vide Súmula 10 da TNU.<br>",
-  "tipo": "PUIL",
-  "ultimaAtualizacao": "19/10/2026"
+  "ultimaAtualizacao": "20/12/2026"
 }
 ```

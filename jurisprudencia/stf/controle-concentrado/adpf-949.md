@@ -4,12 +4,11 @@ tribunal: "STF"
 tipo: "ADPF"
 numero: "949"
 data:
-situacao: ""
 id_bnp: "stf-adpf-949"
-atualizacao_fonte: "04/09/2023"
+atualizacao_fonte: "17/06/2024"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=stf&tipo=ADPF&nr=949"
+baixado_em: 2026-12-21
 ---
 
 # ADPF nº 949 do STF
@@ -19,23 +18,26 @@ baixado_em: 2026-10-15
 ```json
 {
   "cautelar": "NAO",
+  "decisao": "EMBARGOS_DE_DECLARACAO",
+  "id": "stf-adpf-949",
+  "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=779037911",
+  "nr": "949",
+  "orgao": "STF",
+  "possuiDecisoes": true,
+  "textoAtoImpugnado": "LEG-FED CF ANO-1988 ART-00102 PAR-00001 ART-00103 CF-1988 CONSTITUIÇÃO FEDERAL LEG-FED LEI-009868 ANO-1999 ART-00002 INC-00001 LEI ORDINÁRIA LEG-FED LEI-013105 ANO-2015 ART-00138 PAR-00001 CPC-2015 CÓDIGO DE PROCESSO CIVIL",
+  "textoDecisao": "O Tribunal, por unanimidade, não conheceu dos embargos de declaração, nos termos do voto do Relator. Plenário, Sessão Virtual de 7.6.2024 a 14.6.2024.",
+  "textoEmenta": "EMENTA ARGUIÇÃO DE DESCUMPRIMENTO DE PRECEITO FUNDAMENTAL. EMBARGOS DE DECLARAÇÃO. PESSOAS NATURAIS. ILEGITIMIDADE RECURSAL. PRECEDENTES. NÃO CONHECIMENTO. 1. Segundo a jurisprudência do Supremo, a legitimidade recursal nos processos relativos ao controle concentrado de constitucionalidade é paralela à legitimidade processual ativa, por decorrência lógica do rol taxativo estabelecido no art. 103 da Constituição Federal, não se conferindo a pessoa natural – ainda que de forma conjunta – a prerrogativa de recorrer de decisão em arguição de descumprimento de preceito fundamental. Precedentes. 2. Embargos de declaração não conhecidos.",
+  "tipo": "ADPF",
+  "ultimaAtualizacao": "17/06/2024"
+}
+```
+
+## Outra decisão, no registro do CNJ
+
+```json
+{
+  "cautelar": "NAO",
   "decisao": "MERITO",
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "stf-adpf-949",
   "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=771025818",
   "nr": "949",

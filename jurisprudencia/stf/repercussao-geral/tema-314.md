@@ -6,10 +6,10 @@ numero: "314"
 data:
 situacao: "Há repercussão geral. Leading case: transitado em julgado"
 id_bnp: "stf-rg-314"
-atualizacao_fonte: "06/10/2026"
+atualizacao_fonte: "17/12/2026"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=stf&tipo=RG&nr=314"
+baixado_em: 2026-12-21
 ---
 
 # Tema de repercussão geral nº 314 do STF
@@ -30,24 +30,6 @@ Há repercussão geral. Leading case: transitado em julgado
 
 ```json
 {
-  "highlight": {
-    "tese": "É inconstitucional a exigência de depósito prévio como requisito de admissibilidade de recurso administrativo.",
-    "tese_snippet": "É inconstitucional a exigência de depósito prévio como requisito de admissibilidade de recurso administrativo."
-  },
-  "historico": [
-    {
-      "dataCriacao": "2026-10-13T00:00:00.000-03:00",
-      "situacao": "Acórdão Publicado"
-    },
-    {
-      "dataCriacao": "2026-09-14T00:00:00.000-03:00",
-      "situacao": "Mérito Julgado"
-    },
-    {
-      "dataCriacao": "2026-09-10T00:00:00.000-03:00",
-      "situacao": "Afetado"
-    }
-  ],
   "id": "stf-rg-314",
   "nr": 314,
   "orgao": "STF",
@@ -62,46 +44,6 @@ Há repercussão geral. Leading case: transitado em julgado
   "situacao": "Há repercussão geral. Leading case: transitado em julgado",
   "tese": "É inconstitucional a exigência de depósito prévio como requisito de admissibilidade de recurso administrativo.",
   "tipo": "RG",
-  "ultimaAtualizacao": "06/10/2026"
-}
-```
-
-## Outra versão oficial capturada pelo CNJ
-
-```json
-{
-  "highlight": {
-    "tese": "É inconstitucional a exigência de depósito prévio como requisito de admissibilidade de recurso administrativo.",
-    "tese_snippet": "É inconstitucional a exigência de depósito prévio como requisito de admissibilidade de recurso administrativo."
-  },
-  "historico": [
-    {
-      "dataCriacao": "2026-10-13T00:00:00.000-03:00",
-      "situacao": "Acórdão Publicado"
-    },
-    {
-      "dataCriacao": "2026-09-14T00:00:00.000-03:00",
-      "situacao": "Mérito Julgado"
-    },
-    {
-      "dataCriacao": "2026-09-10T00:00:00.000-03:00",
-      "situacao": "Afetado"
-    }
-  ],
-  "id": "stf-rg-314",
-  "nr": 314,
-  "orgao": "STF",
-  "processosParadigma": [
-    {
-      "classe": 1348,
-      "link": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=2688440",
-      "numero": "601235"
-    }
-  ],
-  "questao": "Exigência de depósito prévio como requisito de admissibilidade de recurso administrativo.",
-  "situacao": "Há repercussão geral. Leading case: transitado em julgado",
-  "tese": "É inconstitucional a exigência de depósito prévio como requisito de admissibilidade de recurso administrativo.",
-  "tipo": "RG",
-  "ultimaAtualizacao": "15/10/2026"
+  "ultimaAtualizacao": "17/12/2026"
 }
 ```

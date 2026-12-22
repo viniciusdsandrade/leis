@@ -9,28 +9,33 @@ versao_texto: "caderno consolidado do tribunal"
 fonte: "https://www.stf.jus.br/arquivo/cms/jurisprudenciaSumula/anexo/Enunciados_Sumulas_STF_1_a_736_Completo.pdf"
 baixado_em: 2026-10-15
 ---
+
 # Súmula nº 614 do STF
 
-SÚMULA 614
-Somente o Procurador-Geral da Justiça tem legitimidade para propor ação direta
-interventiva por inconstitucionalidade de Lei Municipal.
+## Enunciado
 
-Data de Aprovação
+Somente o Procurador-Geral da Justiça tem legitimidade para propor ação direta interventiva por inconstitucionalidade de Lei Municipal.
+
+## Data de aprovação
+
 Sessão Plenária de 17/10/1984
 
-Fonte de Publicação
+## Fonte de publicação
+
 DJ de 29/10/1984, p. 18115; DJ de 30/10/1984, p. 18203; DJ de 31/10/1984, p. 18287.
 
-Referência Legislativa
+## Referência legislativa
+
 Emenda Constitucional nº 1/1969, art. 15, § 3º.
 
-Precedentes
-RE 97078 RE 89220
-Publicações: DJ de 18/03/1983 Publicações: DJ de 10/04/1981
+## Precedentes
+
+RE 97078 RE 89220  
+Publicações: DJ de 18/03/1983 Publicações: DJ de 10/04/1981  
 RTJ 105/775 RTJ 97/1170
 
-RE 93241 RE 92071
-Publicação: DJ de 04/09/1981 Publicações: DJ de 12/08/1980
-RTJ 97/389
-RE 93089
+RE 93241 RE 92071  
+Publicação: DJ de 04/09/1981 Publicações: DJ de 12/08/1980  
+RTJ 97/389  
+RE 93089  
 Publicação: DJ de 22/05/1981

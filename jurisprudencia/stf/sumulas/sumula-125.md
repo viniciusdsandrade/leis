@@ -9,31 +9,36 @@ versao_texto: "caderno consolidado do tribunal"
 fonte: "https://www.stf.jus.br/arquivo/cms/jurisprudenciaSumula/anexo/Enunciados_Sumulas_STF_1_a_736_Completo.pdf"
 baixado_em: 2026-10-15
 ---
+
 # Súmula nº 125 do STF
 
-SÚMULA 125
-Não é devido o impôsto de vendas e consignações sôbre a parcela do impôsto de
-consumo que onera a primeira venda realizada pelo produtor.
+## Enunciado
 
-Data de Aprovação
+Não é devido o impôsto de vendas e consignações sôbre a parcela do impôsto de consumo que onera a primeira venda realizada pelo produtor.
+
+## Data de aprovação
+
 Sessão Plenária de 13/12/1963
 
-Fonte de Publicação
-Súmula da Jurisprudência Predominante do Supremo Tribunal Federal - Anexo ao Regimento Interno.
+## Fonte de publicação
+
+Súmula da Jurisprudência Predominante do Supremo Tribunal Federal - Anexo ao Regimento Interno.  
 Edição: Imprensa Nacional, 1964, p. 75.
 
-Referência Legislativa
+## Referência legislativa
+
 Constituição Federal de 1946, art. 19, IV.
 
-Precedentes
-RE 43674 EI RE 45818
+## Precedentes
+
+RE 43674 EI RE 45818  
 Publicação: DJ de 28/09/1961 Publicação: DJ de 18/05/1961
 
-RE 43579 EI RE 45919
+RE 43579 EI RE 45919  
 Publicação: DJ de 08/06/1961 Publicação: DJ de 18/05/1961
 
-RE 45342 RE 45976
+RE 45342 RE 45976  
 Publicação: DJ de 18/05/1961 Publicação: DJ de 18/05/1961
 
-RE 45525
+RE 45525  
 Publicação: DJ de 18/05/1961

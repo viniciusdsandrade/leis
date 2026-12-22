@@ -1,18 +1,18 @@
 ---
-titulo: "PUIL nº 53 do TNU"
+titulo: "Tema nº 53 da TNU"
 tribunal: "TNU"
 tipo: "PUIL"
 numero: "53"
 data:
 situacao: "Transitado em julgado"
 id_bnp: "tnu-puil-53"
-atualizacao_fonte: "14/10/2026"
+atualizacao_fonte: "20/12/2026"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=tnu&tipo=PUIL&nr=53"
+baixado_em: 2026-12-21
 ---
 
-# PUIL nº 53 do TNU
+# Tema nº 53 da TNU
 
 ## Questão
 
@@ -20,36 +20,22 @@ Saber se a manipulação de óleos e graxas pode, em tese, configurar condição
 
 ## Tese
 
-A manipulação de óleos e graxas, desde que devidamente comprovado, configura atividade especial.<br><br>VIDE TEMA 298/TNU.<br>
+A manipulação de óleos e graxas, desde que devidamente comprovado, configura atividade especial.
+
+VIDE TEMA 298/TNU.
 
 ## Situação
 
 Transitado em julgado
 
+## Ementa de mérito
+
+[Inteiro teor](https://www2.jf.jus.br/phpdoc/virtus/uploads/kodiNFfi.pdf)
+
 ## Registro original do CNJ
 
 ```json
 {
-  "highlight": {
-    "tese": "A manipulação de óleos e graxas, desde que devidamente comprovado, configura atividade especial.<br><br>VIDE TEMA 298/TNU.<br>",
-    "tese_snippet": "A manipulação de óleos e graxas, desde que devidamente comprovado, configura atividade especial. VIDE TEMA 298/TNU. "
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "tnu-puil-53",
   "nr": 53,
   "orgao": "TNU",
@@ -58,42 +44,6 @@ Transitado em julgado
   "situacao": "Transitado em julgado",
   "tese": "A manipulação de óleos e graxas, desde que devidamente comprovado, configura atividade especial.<br><br>VIDE TEMA 298/TNU.<br>",
   "tipo": "PUIL",
-  "ultimaAtualizacao": "14/10/2026"
-}
-```
-
-## Outra versão oficial capturada pelo CNJ
-
-```json
-{
-  "highlight": {
-    "tese": "A manipulação de óleos e graxas, desde que devidamente comprovado, configura atividade especial.<br><br>VIDE TEMA 298/TNU.<br>",
-    "tese_snippet": "A manipulação de óleos e graxas, desde que devidamente comprovado, configura atividade especial. VIDE TEMA 298/TNU. "
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
-  "id": "tnu-puil-53",
-  "nr": 53,
-  "orgao": "TNU",
-  "possuiDecisoes": true,
-  "questao": "Saber se a manipulação de óleos e graxas pode, em tese, configurar condição especial de trabalho para fins previdenciários.",
-  "situacao": "Transitado em julgado",
-  "tese": "A manipulação de óleos e graxas, desde que devidamente comprovado, configura atividade especial.<br><br>VIDE TEMA 298/TNU.<br>",
-  "tipo": "PUIL",
-  "ultimaAtualizacao": "19/10/2026"
+  "ultimaAtualizacao": "20/12/2026"
 }
 ```

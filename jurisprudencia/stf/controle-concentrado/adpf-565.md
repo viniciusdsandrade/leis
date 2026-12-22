@@ -4,12 +4,11 @@ tribunal: "STF"
 tipo: "ADPF"
 numero: "565"
 data:
-situacao: ""
 id_bnp: "stf-adpf-565"
-atualizacao_fonte: "17/05/2019"
+atualizacao_fonte: "24/06/2019"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=stf&tipo=ADPF&nr=565"
+baixado_em: 2026-12-21
 ---
 
 # ADPF nº 565 do STF
@@ -19,23 +18,26 @@ baixado_em: 2026-10-15
 ```json
 {
   "cautelar": "NAO",
+  "decisao": "EMBARGOS_DE_DECLARACAO",
+  "id": "stf-adpf-565",
+  "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=750311571",
+  "nr": "565",
+  "orgao": "STF",
+  "possuiDecisoes": true,
+  "textoAtoImpugnado": "LEG-FED DEL-003689 ANO-1941 ART-00619 CPP-1941 CÓDIGO DE PROCESSO PENAL",
+  "textoDecisao": "O Tribunal, por unanimidade, rejeitou os embargos de declaração, nos termos do voto do Relator. Plenário, Sessão Virtual de 14.6.2019 a 21.6.2019.",
+  "textoEmenta": "Ementa: EMBARGOS DE DECLARAÇÃO NO AGRAVO REGIMENTAL NA ARGUIÇÃO DE DESCUMPRIMENTO DE PRECEITO FUNDAMENTAL. CONSTITUCIONAL. ILEGITIMIDADE ATIVA. AUSÊNCIA DE OMISSÃO, OBSCURIDADE OU CONTRADIÇÃO. REDISCUSSÃO DA MATÉRIA. EFEITOS INFRINGENTES. IMPOSSIBILIDADE. EMBARGOS DE DECLARAÇÃO REJEITADOS. I - Ausência dos pressupostos do art. 619, do Código de Processo Civil. II - O embargante busca tão somente a rediscussão da matéria, porém os embargos de declaração não constituem meio processual adequado para a reforma do decisum, não sendo possível atribuir-lhes efeitos infringentes, salvo em situações excepcionais, o que não ocorre no caso em questão. III - Embargos de declaração rejeitados.",
+  "tipo": "ADPF",
+  "ultimaAtualizacao": "24/06/2019"
+}
+```
+
+## Outra decisão, no registro do CNJ
+
+```json
+{
+  "cautelar": "NAO",
   "decisao": "AGRAVO_REGIMENTAL",
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "stf-adpf-565",
   "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=749959465",
   "nr": "565",

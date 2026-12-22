@@ -1,0 +1,66 @@
+---
+titulo: "IRDR nº 26 do TJGO"
+tribunal: "TJGO"
+tipo: "IRDR"
+numero: "26"
+data:
+situacao: "Transitado em julgado"
+relator: "Juiza Rozana Fernandes Camapum"
+id_bnp: "tjgo-irdr-26"
+atualizacao_fonte: "18/06/2024"
+versao_texto: "Banco Nacional de Precedentes do CNJ"
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=tjgo&tipo=IRDR&nr=26"
+baixado_em: 2026-12-21
+---
+
+# IRDR nº 26 do TJGO
+
+## Questão
+
+Firmar tese jurídica referente ausência de necessidade de advogado para ambas as partes em sede de Juizado Especial para fins de autorizar a realização de acordo, com respectiva homologação e com fixação de multa por descumprimento.
+
+## Tese
+
+É legal a homologação de acordo, com redução da multa convencional, quando o caso concreto evidenciar que a transação é proposta à parte desassistida por defesa técnica e tem conteúdo desproporcional, tendo em vista que o direito autorrepresentação nas causas de alçada, previsto no art. 9º da Lei n. 9099/95, não descaracteriza a vulnerabilidade técnica do aderente, especialmente pela hipossuficiência técnica e informacional. Em todos os casos deve preservar a não surpresa prevista no art. 10 do CPC.
+
+## Situação
+
+Transitado em julgado
+
+## Decisão de admissão
+
+VOTO Cuida-se de Incidente de Resolução de Demandas Repetitivas - IRDR ajuizado por Gerson Carlos Resende Me, no qual se discute a necessidade de uniformização de entendimento entre as Turmas Recursais do Estado de Goiás acerca da ausência de necessidade de advogado constituído por ambas as partes para fins de realizar acordo com fixação de multa pelo descumprimento em sede de Juizado Especial. Inicialmente analiso os pressupostos de admissibilidade. Conforme art. 976 do CPC, é cabível a instauração do Incidente de Resolução de Demandas Repetitivas (IRDR) quando houver, simultaneamente a efetiva repetição de processos que contenham controvérsia sobre a mesma questão, unicamente, de direito e risco de ofensa à isonomia e à segurança jurídica. Eis o interior teor do mencionado dispositivo legal: Art. 976. É cabível a instauração do incidente de resolução de demandas repetitivas quando houver, simultaneamente:I - efetiva repetição de processos que contenham controvérsia sobre a mesma questão unicamente de direito;II - risco de ofensa à isonomia e à segurança jurídica. A uniformização da jurisprudência, para além da simples edição de enunciados de súmulas, pressupõe a adequada referência aos fatos dos precedentes que formaram a sua criação. A exigência de estabilidade está ligada ao dever de respeito aos precedentes jurisprudenciais já firmados e a necessidade de fundamentação adequada para a sua distinção e/ou superação. As noções de integridade e coerência, por sua vez, evidenciam que casos semelhantes devem ser decididos sob o prisma da igualdade, com respeito aos princípios que foram aplicados nas decisões anteriores. Em resumo, deve existir um processo interpretativo que leve em conta a força normativa da Constituição Federal e a ideia de unidade do direito, afastando o voluntarismo e ativismo judicial pernicioso e arbitrário. No presente caso, verifico que a insurgência da parte do suscitante se refere à multiplicidade de decisões de primeiro grau e em desconformidade com a Legislação Civil, o que afeta a segurança jurídica e a estabilidade das decisões. No presente incidente como há a indicação de uma multiplicidade de demandas sobre o mesmo teor e muitas outras que possam ser ajuizadas sobre a mesma questão e com negativa de aplicação da lei civil necessário se faz o recebimento do presente incidente para fins de evitar a violação da segurança jurídica, nos termos do Inciso II, do art. 976 do CPC. Cinge-se a controvérsia, neste momento, em promover o exame de admissibilidade deste incidente de resolução de demandas repetitivas (IRDR), cuja valoração, por expressa disposição do art. 981 do CPC exige decisão colegiada do órgão jurisdicional competente. Presente, pois, todos os requisitos para a instauração do incidente. A Lei não exige a prova de um grande quantitativo de demandas, mas que haja controvérsia considerável sobre a questão de direito aventada a colocar em risco simultaneamente (art. 976 a 987) a isonomia e à segurança jurídica e que não haja pendência de recursos, de remessa necessária ou de processo de competência originária do Tribunal em relação à causa principal que originar o incidente. Todos os requisitos exigidos por lei constam da suscitação realizada pelo Recorrente no processo piloto. Ante o exposto, admito o incidente de resolução de demandas repetitivas, por estarem presentes todos os requisitos de admissibilidade insculpidos nas normas dos arts. 976 e 978 do CPC, impondo-se, por consequência a suspensão de todos os processos pendentes de julgamento, individuais ou coletivos, que tramitem no âmbito do Poder Judiciário do Estado de Goiás e nos quais é discutida a mesma matéria da causa-piloto, suspensão esta que deve ser comunicada aos órgãos jurisdicionais competentes. Determino, por conseguinte: 1. A SUSPENSÃO de todos os processos pendentes de julgamento, ind
+
+## Ementa de admissão
+
+DIREITO PROCESSUAL CIVIL. INCIDENTE DE RESOLUÇÃO DE DEMANDAS REPETITIVAS - IRDR. AÇÃO DE COBRANÇA. ACORDO FIRMADO ENTRE AS PARTES. AUSÊNCIA DE ADVOGADO. MULTA FIXADA. VIABILIDADE DA HOMOLOGAÇÃO DO ACORDO. JUÍZO DE ADMISSIBILIDADE. PRESSUPOSTOS DO ART. 976 DO CPC. IRDR ADMITIDO.1. Conforme art. 976, I e II, do CPC, para a admissibilidade do Incidente de Resolução de Demandas Repetitivas (IRDR) é necessário o preenchimento simultâneo de três pressupostos, a saber: controvérsia unicamente de direito, efetiva repetição de processos que contenham a referida controvérsia e risco de ofensa à isonomia e à segurança jurídica.2. No presente caso, restou demonstrada a multiplicidade de ações versando sobre cobrança, em que houve acordo entre as partes, com ausência de advogado constituído por uma delas e fixação de multa, havendo recusa do MM Juiz processante em homologar o acordo com a fixação da multa, por considerar imprescindível a presença de advogado por ficar uma das partes em estado de vulnerabilidade.3. INCIDENTE ADMITIDO.
+
+## Acórdão de admissão
+
+ACORDÃO Vistos, relatados e discutidos os presentes autos, ACORDAM os componentes da Turma Julgadora de Uniformização de Jurisprudência, por maioria de votos, instaurado incidente de resolução de demandas repetitivas, nos termos do voto da Relatora. Votou com a Relatora os Juízes Fernando Ribeiro Montesfusco, Oscar de Oliveira Sá Neto, Fernando César Rodrigues Salgado, Algomiro Carvalho Neto, Élcio Vicente da Silva, Dioran Jacobina Rodrigues, Hamilton Gomes Carneiro, Fabíola Fernanda Feitosa Medeiros Pitangui e Wild Afonso Ogawa. Votaram divergentes os Juízes Mônica Cezar Moreno Senhororelo, José Carlos Duarte, Stefane Fiúza Cançado Machado e Alice Teles Oliveira. Goiânia, assinado eletronicamente nesta data. ROZANA FERNANDES CAMAPUMRelatora
+
+## Ementa de mérito
+
+EMENTA: INCIDENTE DE RESOLUÇÃO DE DEMANDAS REPETITIVAS. IRDR. TEMA 26. AÇÃO DE COBRANÇA. MULTIPLICIDADE DE ACORDOS DENTRO DO MESMO PROCESSO. ACORDO EXTRAJUDICIAL. HOMOLOGAÇÃO PARCIALMENTE PELO MM JUIZ NA ORIGEM. EXCLUSÃO DA MULTA. IMPOSSIBILIDADE. REDUÇÃO DA MULTA PERMITIDA NOS TERMOS DO ART. 413 DO CC QUANDO A PARTE ESTA DESASSISTIDA DE ADVOGADO, EM VULNERABILIDADE TÉCNICA E QUE, NO CASO CONCRETO, OS PERCENTUAIS NÃO SEJAM RAZOÁVEIS E PROPORCIONAIS. DEVENDO INTIMAR AS PARTES PARA FINS DE PREVENIR A SURPRESA. POSSIBILIDADE. INCIDENTE CONHECIDO E PROVIDO.1. Demonstradas a repetição de processos versando sobre a mesma tese jurídica, a plausibilidade do risco de ofensa à isonomia e à segurança jurídica da prestação jurisdicional e de aumento exponencial de causas análogas, o IRDR deve ser instaurado para que a questão de direito seja pacificada quanto a possibilidade do Juiz reduzir/excluir multa/cláusula penal do acordo extrajudicial, quando de sua homologação, diante da vulnerabilidade técnica da parte desassistida por advogado e em percentuais que não representam a razoabilidade e proporcionalidade.2. A par da autonomia para contratar e do disposto no art. 2º da Lei 9.099/95, que autoriza a conciliação e transação, bem como do art. 9º que permite o comparecimento da parte sem assistência de advogado nas causas inferiores a vinte salários mínimos, premente se torna o controle dos acordos celebrados extrajudicialmente, em que há o confronto de uma parte assistido por advogado e a outra parte sem defesa técnica. O ordenamento jurídico brasileiro, quando analisado em sua esfera global, não deixa dúvidas, quando a imprescindibilidade do Juiz Estado de velar pelo equilíbrio das partes. Certo é que é possível celebrar transações sem a presença de advogado, nos termos do art. 9º, mas para fins de coibir excessos a própria lei dos Juizados dispõe em seu art. 6º, que o Juiz deverá quando do julgamento velar para que seja proferida decisão justa e equânime. A multiplicidade de acordos celebrados dentro de um mesmo processo não atende ao equilíbrio entre as partes, bem como a razoabilidade e proporcionalidade. A cláusula penal fixada uma única vez vem cumprir a sua função de resguardar o credor dos prejuízos decorrentes da inadimplência, mas a sua fixação de forma cumulativa, torna ilegal e abusiva a sua fixação, já que para atualização do crédito há a correção monetária e os juros moratórios. Assim, fixada a multa e descumprido o acordo, o correto é a implementação do cumprimento da sentença até os seus últimos termos. Dúvidas não há que as partes podem celebrar vários acordos, como postergar o vencimento das parcelas, aumentar o seu número e várias outras possibilidades, mas sem resvalar para incremento abusivo e escorchante de valores, já que para manter o valor da moeda temos atualizações e juros de mora, mas sem novas multas, o que levaria a aumento da dívida de forma estratosférica, com transmudação em agiotagem. A multiplicidade de multas no mesmo processo, acontece diante da vulnerabilidade técnica da parte, de forma que compete ao MM Juiz velar pela disparidade existente entre uma parte e outra e no sentido de aplicar o ordenamento jurídico e em especial o Inciso III, do art. 1º da Constituição Federal que estabelece o princípio da dignidade da pessoa humana, os arts. 39 e 51 CDC, que veda exigir do consumidor vantagem manifestamente excessiva e autoriza o Juiz a declarar a nulidade de ofício e o art. 413 do Código Civil que anui a redução da multa, quando há excesso comprovado.3. Tese fixada: É legal a homologação de acordo, com redução da multa convencional, quando o caso concreto evidenciar que a transação é proposta à parte desassistida por defesa técnica e tem conteúdo desproporcional, tendo em vista que o direito autorrepresentação nas causas de alçada, previsto no art. 9º da Lei n. 9099/95, não descaracteriza a vulnerabilidade técnica do aderente, especialmente pela hipossuficiência técnica e informacional. Em todos
+
+> O texto termina aqui na fonte, que o corta em 4.000 caracteres.
+
+## Acórdão de mérito
+
+ACÓRDÃO Vistos, relatados e discutidos estes autos de INCIDENTE DE RESOLUÇÃO DE DEMANDAS REPETITIVAS Nº 5358977-07.2021.8.09.0051, RECURSO INOMINADO Nº 5332370.09.2020.8.09.0142, tendo como reclamante/recorrente Gerson Carlos Resende Me. A C O R D A M os componentes da Turma de Uniformização do Tribunal de Justiça do Estado de Goiás, por maioria de votos, conhecer e prover o incidente de resolução de demandas repetitivas, nos termos do voto da relatora. Votaram com a Relatora os Juízes Fernando Ribeiro Montesfusco, Oscar de Oliveira Sá Neto, Fernando César Rodrigues Salgado, José Carlos Duarte, Élcio Vicente da Silva, Dioran Jacobina Rodrigues, Ricardo Teixeira Lemos, Stefane Fiúza Cançado Machado Hamilton Gomes Carneiro e Wild Afonso Ogawa. Votaram divergentes os Juízes Mônica Cezar Moreno Senhororelo e Fabíola Fernanda Feitosa Medeiros Pitangui. O Juiz Ricardo Teixeira Lemos votou pelo não conhecimento da 1ª Tese relativa à ausência de necessidade de advogado para ambas as partes em sede de Juizado Especial para fins de autorizar a realização de acordo por ser matéria de ordem processual.PRESIDIU a sessão o Desembargador Marcus da Costa Ferreira.Goiânia, 21 de Fevereiro de 2022. ROZANA FERANNDES CAMAPUM Relatora
+
+## Registro original do CNJ
+
+```json
+{
+  "id": "tjgo-irdr-26",
+  "nr": 26,
+  "orgao": "TJGO",
+  "possuiDecisoes": true,
+  "questao": "Firmar tese jurídica referente ausência de necessidade de advogado para ambas as partes em sede de Juizado Especial para fins de autorizar a realização de acordo, com respectiva homologação e com fixação de multa por descumprimento.",
+  "situacao": "Transitado em julgado",
+  "tese": "É legal a homologação de acordo, com redução da multa convencional, quando o caso concreto evidenciar que a transação é proposta à parte desassistida por defesa técnica e tem conteúdo desproporcional, tendo em vista que o direito autorrepresentação nas causas de alçada, previsto no art. 9º da Lei n. 9099/95, não descaracteriza a vulnerabilidade técnica do aderente, especialmente pela hipossuficiência técnica e informacional. Em todos os casos deve preservar a não surpresa prevista no art. 10 do CPC.",
+  "tipo": "IRDR",
+  "ultimaAtualizacao": "18/06/2024"
+}
+```

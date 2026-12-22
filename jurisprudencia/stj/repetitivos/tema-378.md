@@ -8,8 +8,8 @@ situacao: "Trânsito em Julgado"
 sequencial_precedente: "635"
 versao_texto: "dados abertos do tribunal"
 fonte: "https://dadosabertos.web.stj.jus.br/dataset/4238da2f-c07b-4c1a-b345-4402accacdcf/resource/df29da13-7d6b-41ba-ad96-cd1a5bbd191c/download/temas.csv"
-fonte_atualizada_em: "2026-10-09T17:18:11.676536"
-baixado_em: 2026-10-15
+fonte_atualizada_em: "2026-12-21T11:31:02.120915"
+baixado_em: 2026-12-21
 ---
 
 # Tema repetitivo nº 378 do STJ
@@ -55,10 +55,6 @@ A fiança bancária não é equiparável ao depósito integral do débito exeque
 ### anotacoesNUGEPNAC
 
 RRC de Origem (art. 543-C, § 1º, do CPC/73).Não é possível substituir o depósito do montante integral por fiança bancária para suspensão da exigibilidade do crédito tributário.Há determinação de suspender o julgamento dos recursos especiais sobre a matéria distribuídos ao relator.
-
-### referenciaLegislativa
-
-
 
 ### referenciaSumular
 

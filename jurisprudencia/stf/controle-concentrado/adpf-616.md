@@ -4,46 +4,40 @@ tribunal: "STF"
 tipo: "ADPF"
 numero: "616"
 data:
-situacao: ""
 id_bnp: "stf-adpf-616"
-atualizacao_fonte: "24/05/2021"
+atualizacao_fonte: "09/05/2022"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=stf&tipo=ADPF&nr=616"
+baixado_em: 2026-12-21
 ---
 
 # ADPF nº 616 do STF
-
-## Tese
-
-Os recursos públicos vinculados ao orçamento de estatais prestadoras de serviço público essencial, em regime não concorrencial e sem intuito lucrativo primário não podem ser bloqueados ou sequestrados por decisão judicial para pagamento de suas dívidas, em virtude do disposto no art. 100 da CF/1988, e dos princípios da legalidade orçamentária (art. 167, VI, da CF), da separação dos poderes (arts. 2°, 60, § 4°, III, da CF) e da eficiência da administração pública (art. 37, caput, da CF).
 
 ## Registro original do CNJ
 
 ```json
 {
   "cautelar": "NAO",
+  "decisao": "EMBARGOS_DE_DECLARACAO",
+  "id": "stf-adpf-616",
+  "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=760739790",
+  "nr": "616",
+  "orgao": "STF",
+  "possuiDecisoes": true,
+  "textoAtoImpugnado": "LEG-FED LEI-013105 ANO-2015 ART-00138 PAR-00001 CPC-2015 CÓDIGO DE PROCESSO CIVIL",
+  "textoDecisao": "(ED-segundos) O Tribunal, por unanimidade, deixou de admitir os embargos de declaração opostos pelo Sindicato da Indústria da Construção do Estado da Bahia, em observância à jurisprudência consolidada desta Corte, nos termos do voto do Relator. Plenário, Sessão Virtual de 29.4.2022 a 6.5.2022.",
+  "textoEmenta": "Ementa: Processo constitucional. Embargos de declaração em arguição de descumprimento de preceito fundamental opostos por amicus curiae. Inadmissibilidade. 1. Embargos de declaração opostos por amicus curiae contra acórdão que determinou a suspensão das decisões judiciais que promoveram constrições judiciais por bloqueio, penhora, arresto ou sequestro, além da sujeição da Empresa Baiana de Águas e Saneamento - EMBASA ao regime constitucional de precatórios. 2. De acordo com a jurisprudência consolidada do Supremo Tribunal Federal, os amici curiae não têm legitimidade para opor embargos de declaração em sede de controle concentrado de constitucionalidade. Precedentes: ADI 3.239-ED segundos, Relª. Minª. Rosa Weber; ADI 5.774-ED, Rel. Min. Alexandre de Moraes; ADI 5.441-ED segundos, Rel. Min. Alexandre de Moraes; ADI 3.785-ED, Relª. Minª. Cármen Lúcia. 3. Embargos não admitidos.",
+  "tipo": "ADPF",
+  "ultimaAtualizacao": "09/05/2022"
+}
+```
+
+## Outra decisão, no registro do CNJ
+
+```json
+{
+  "cautelar": "NAO",
   "decisao": "MERITO",
-  "highlight": {
-    "tese": "Os recursos públicos vinculados ao orçamento de estatais prestadoras de serviço público essencial, em regime não concorrencial e sem intuito lucrativo primário não podem ser bloqueados ou sequestrados por decisão judicial para pagamento de suas dívidas, em virtude do disposto no art. 100 da CF/1988, e dos princípios da legalidade orçamentária (art. 167, VI, da CF), da separação dos poderes (arts. 2°, 60, § 4°, III, da CF) e da eficiência da administração pública (art. 37, caput, da CF).",
-    "tese_snippet": "Os recursos públicos vinculados ao orçamento de estatais prestadoras de serviço público essencial, em regime não concorrencial e sem intuito lucrativo primário não podem ser bloqueados ou sequestrados por decisão judicial para pagamento de suas dívidas, em virtude do disposto no art. 100 da CF/1988, e dos princípios da legalidade orçamentária (art. 167, VI, da CF), da separação dos poderes (arts. 2°, 60, § 4°, III, da CF) e da eficiência da administração pública (art. 37, caput, da CF)."
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "stf-adpf-616",
   "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=756202321",
   "nr": "616",
