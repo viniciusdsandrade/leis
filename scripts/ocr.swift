@@ -1,6 +1,7 @@
 // OCR de PDF e imagens com o framework Vision do macOS (sem dependências externas).
 // Uso: ocr [--linhas] arquivo.pdf ou imagem -> texto em UTF-8 no stdout, páginas separadas por \f
-//      ocr [--linhas] --servidor           -> lê um caminho por linha da entrada padrão e responde a cada um com
+//      ocr --dupla arquivo                 -> uma linha de JSON por página, com as duas leituras e a posição de cada linha
+//      ocr [--linhas | --dupla] --servidor -> lê um caminho por linha da entrada padrão e responde a cada um com
 //                                             "ok <bytes>\n" ou "erro <bytes>\n" e, em seguida, o texto ou o motivo
 //
 // --servidor: cada processo que usa o Vision se liga ao WindowServer e deixa uma porta Mach presa nele até o logout; com
@@ -31,13 +32,20 @@ import ImageIO
 // emendados numa linha só: a linha de tabela emendada se repetiria igual na borda das páginas, e o
 // texto_pdf_para_md a tiraria como cabeçalho. É opção porque só foi conferida nos PDFs de João
 // Pessoa; sem ela, a ordem é a de sempre.
-let opcoes: Set<String> = ["--diagnostico", "--linhas", "--servidor"]
+// --dupla: o VNRecognizeTextRequest às vezes não vê um pedaço da página limpa e não avisa (na Lei 2.069/2026 de João Pessoa,
+// "Art. 4º Será" está impresso e não foi lido). Aqui a página passa também pelo RecognizeDocumentsRequest, do macOS 26, e a tinta
+// que nenhum dos dois leu é procurada na imagem e relida em recorte. As posições são frações da página, com a origem no alto, à
+// esquerda. Quem junta as leituras é o leitura_dupla.py. {"t": linhas do primeiro leitor, "d": do segundo (null sem macOS 26),
+// "s": manchas sem leitura [x, y, largura, altura], "r": releitura delas}; linha = [x, y, largura, altura, quanto a ponta
+// direita desce, altura da letra, texto].
+let opcoes: Set<String> = ["--diagnostico", "--linhas", "--dupla", "--servidor"]
 let argumentos = CommandLine.arguments.filter { !opcoes.contains($0) }
 let diagnostico = CommandLine.arguments.contains("--diagnostico")
 let porLinha = CommandLine.arguments.contains("--linhas")
+let dupla = CommandLine.arguments.contains("--dupla")
 let servidor = CommandLine.arguments.contains("--servidor")
 guard argumentos.count > 1 || servidor else {
-    FileHandle.standardError.write("uso: ocr [--diagnostico] [--linhas] arquivo.pdf ou imagem\n     ocr [--linhas] --servidor\n".data(using: .utf8)!)
+    FileHandle.standardError.write("uso: ocr [--diagnostico | --linhas | --dupla] arquivo.pdf ou imagem\n     ocr [--linhas | --dupla] --servidor\n".data(using: .utf8)!)
     exit(2)
 }
 
@@ -184,17 +192,163 @@ func ler(_ caminho: String) -> String? {
     return saida
 }
 
+// ---- --dupla ----
+
+func arred(_ v: CGFloat) -> NSDecimalNumber { NSDecimalNumber(string: String(format: "%.4f", v)) }
+
+/// As linhas do leitor de documentos do macOS 26, ou nil nos anteriores.
+func linhasDoc(_ cg: CGImage) -> [[Any]]? {
+    guard #available(macOS 26.0, *) else { return nil }
+    let sem = DispatchSemaphore(value: 0)
+    nonisolated(unsafe) var saida: [[Any]] = []
+    Task.detached {
+        defer { sem.signal() }
+        var r = RecognizeDocumentsRequest()
+        r.textRecognitionOptions.recognitionLanguages = [Locale.Language(identifier: "pt-BR")]
+        r.textRecognitionOptions.useLanguageCorrection = true
+        r.textRecognitionOptions.automaticallyDetectLanguage = false
+        guard let obs = try? await r.perform(on: cg) else { return }
+        for o in obs {
+            for ln in o.document.text.lines {
+                let e = ln.topLeft, d = ln.topRight, b = ln.bottomLeft, bb = ln.boundingBox
+                saida.append([arred(bb.origin.x), arred(1 - bb.origin.y - bb.height), arred(bb.width), arred(bb.height),
+                              arred(e.y - d.y), arred(e.y - b.y), ln.transcript])
+            }
+        }
+    }
+    sem.wait()
+    return saida
+}
+
+/// Tinta com jeito de linha de texto fora das caixas lidas: [(caixa em frações, com y de cima)].
+func semLeitura(_ cg: CGImage, _ lidas: [CGRect]) -> [CGRect] {
+    let w = cg.width / 3, h = cg.height / 3
+    guard w > 50, h > 50 else { return [] }
+    var px = [UInt8](repeating: 255, count: w * h)
+    px.withUnsafeMutableBytes { b in
+        if let c = CGContext(data: b.baseAddress, width: w, height: h, bitsPerComponent: 8, bytesPerRow: w, space: CGColorSpaceCreateDeviceGray(), bitmapInfo: CGImageAlphaInfo.none.rawValue) {
+            c.interpolationQuality = .high
+            c.draw(cg, in: CGRect(x: 0, y: 0, width: w, height: h))
+        }
+    }
+    let alturas = lidas.filter { $0.width > $0.height }.map { $0.height * CGFloat(h) }.sorted()
+    let letra = alturas.isEmpty ? CGFloat(h) * 0.0145 : alturas[alturas.count / 2]
+    // o papel é o tom mais comum; a tinta, o tom escuro que há dentro das caixas lidas
+    var hist = [Int](repeating: 0, count: 256), dentro = [Int](repeating: 0, count: 256), lido = [Bool](repeating: false, count: w * h)
+    for v in px { hist[Int(v)] += 1 }
+    let papel = (100...255).max { hist[$0] < hist[$1] }!
+    for c in lidas {
+        let x0 = max(0, Int(c.minX * CGFloat(w) - letra * 0.5)), x1 = min(w - 1, Int(c.maxX * CGFloat(w) + letra * 0.5))
+        let y0 = max(0, Int(c.minY * CGFloat(h) - letra * 0.3)), y1 = min(h - 1, Int(c.maxY * CGFloat(h) + letra * 0.3))
+        guard x0 <= x1, y0 <= y1 else { continue }
+        for y in y0...y1 { for x in x0...x1 where !lido[y * w + x] { lido[y * w + x] = true; dentro[Int(px[y * w + x])] += 1 } }
+    }
+    let total = dentro.reduce(0, +)
+    var soma = 0, escuro = 60
+    if total > 0 { for v in 0...255 { soma += dentro[v]; if soma >= total / 20 { escuro = v; break } } }
+    let limiar = papel - max(30, (papel - escuro) / 2)
+    // malha de 3 px, com a tinta esticada na horizontal por uma letra: a palavra vira um bloco só
+    let cw = w / 3, ch = h / 3, estica = max(1, Int(letra / 3))
+    var malha = [Bool](repeating: false, count: cw * ch), tinta = [Int](repeating: 0, count: cw * ch)
+    for y in 0..<ch * 3 { for x in 0..<cw * 3 where !lido[y * w + x] && Int(px[y * w + x]) < limiar { tinta[y / 3 * cw + x / 3] += 1 } }
+    for y in 0..<ch { for x in 0..<cw where tinta[y * cw + x] > 0 { for k in 0...estica where x + k < cw { malha[y * cw + x + k] = true } } }
+    var visto = [Bool](repeating: false, count: cw * ch), achados: [CGRect] = []
+    for inicio in 0..<cw * ch where malha[inicio] && !visto[inicio] {
+        var pilha = [inicio], x0 = cw, x1 = 0, y0 = ch, y1 = 0, n = 0
+        visto[inicio] = true
+        while let i = pilha.popLast() {
+            let x = i % cw, y = i / cw
+            if tinta[i] > 0 { x0 = min(x0, x); x1 = max(x1, x); y0 = min(y0, y); y1 = max(y1, y); n += tinta[i] }
+            for (a, b) in [(x - 1, y), (x + 1, y), (x, y - 1), (x, y + 1)] where a >= 0 && a < cw && b >= 0 && b < ch && malha[b * cw + a] && !visto[b * cw + a] {
+                visto[b * cw + a] = true; pilha.append(b * cw + a)
+            }
+        }
+        let larg = CGFloat(x1 - x0 + 1) * 3, alt = CGFloat(y1 - y0 + 1) * 3, densidade = CGFloat(n) / (larg * alt)
+        if alt >= letra * 0.45, alt <= letra * 2.2, larg >= letra * 0.9, larg <= CGFloat(w) * 0.95, densidade > 0.08, densidade < 0.75 {
+            achados.append(CGRect(x: CGFloat(x0 * 3) / CGFloat(w), y: CGFloat(y0 * 3) / CGFloat(h), width: larg / CGFloat(w), height: alt / CGFloat(h)))
+        }
+    }
+    return achados
+}
+
+/// Relê um recorte da página: o Vision acha na faixa sozinha o começo de linha que perdeu na página inteira.
+func reler(_ cg: CGImage, _ alvo: CGRect, _ letra: CGFloat) -> [[Any]] {
+    let W = CGFloat(cg.width), H = CGFloat(cg.height)
+    let r = CGRect(x: alvo.minX * W - letra * H * 2, y: alvo.minY * H - letra * H * 0.8, width: alvo.width * W + letra * H * 4, height: alvo.height * H + letra * H * 1.6)
+        .intersection(CGRect(x: 0, y: 0, width: W, height: H)).integral
+    guard r.width > 8, r.height > 8, let corte = cg.cropping(to: r) else { return [] }
+    return linhasTexto(corte).map { c in
+        let v = c.map { ($0 as? NSDecimalNumber).map { CGFloat(truncating: $0) } ?? 0 }
+        return [arred((r.minX + v[0] * r.width) / W), arred((r.minY + v[1] * r.height) / H), arred(v[2] * r.width / W), arred(v[3] * r.height / H),
+                arred(v[4] * r.height / H), arred(v[5] * r.height / H), c[6]]
+    }
+}
+
+func retangulo(_ c: [Any]) -> CGRect {
+    let v = c.prefix(4).map { CGFloat(truncating: $0 as! NSDecimalNumber) }
+    return CGRect(x: v[0], y: v[1], width: v[2], height: v[3])
+}
+
+func linhasTexto(_ cg: CGImage) -> [[Any]] {
+    let p = VNRecognizeTextRequest()
+    p.recognitionLevel = .accurate
+    p.recognitionLanguages = ["pt-BR"]
+    p.usesLanguageCorrection = true
+    try? VNImageRequestHandler(cgImage: cg, options: [:]).perform([p])
+    return (p.results ?? []).compactMap { o in
+        guard let lido = o.topCandidates(1).first else { return nil }
+        let b = o.boundingBox
+        return [arred(b.minX), arred(1 - b.maxY), arred(b.width), arred(b.height), arred(o.topLeft.y - o.topRight.y), arred(o.topLeft.y - o.bottomLeft.y), lido.string]
+    }
+}
+
+func lerDupla(_ caminho: String) -> String? {
+    let url = URL(fileURLWithPath: caminho)
+    let ehPDF = (try? Data(contentsOf: url, options: .mappedIfSafe).starts(with: Data("%PDF".utf8))) ?? false
+    let doc = ehPDF ? PDFDocument(url: url) : nil
+    let fonte = ehPDF ? nil : CGImageSourceCreateWithURL(url as CFURL, nil)
+    guard doc != nil || fonte != nil else { return nil }
+    var saida = ""
+    let escala: CGFloat = 300.0 / 72.0
+    for i in 0..<(doc?.pageCount ?? CGImageSourceGetCount(fonte!)) {
+        autoreleasepool {
+            var imagem: CGImage?
+            if let fonte { imagem = CGImageSourceCreateImageAtIndex(fonte, i, nil) }
+            else if let pagina = doc?.page(at: i) {
+                let caixa = pagina.bounds(for: .mediaBox)
+                let w = Int(caixa.width * escala), h = Int(caixa.height * escala)
+                if let ctx = CGContext(data: nil, width: w, height: h, bitsPerComponent: 8, bytesPerRow: 0, space: CGColorSpaceCreateDeviceRGB(), bitmapInfo: CGImageAlphaInfo.noneSkipLast.rawValue) {
+                    ctx.setFillColor(CGColor(red: 1, green: 1, blue: 1, alpha: 1)); ctx.fill(CGRect(x: 0, y: 0, width: w, height: h))
+                    ctx.scaleBy(x: escala, y: escala); pagina.draw(with: .mediaBox, to: ctx)
+                    imagem = ctx.makeImage()
+                }
+            }
+            guard let imagem else { saida += "{}\n"; return }
+            let t = linhasTexto(imagem), d = linhasDoc(imagem)
+            let lidas = (t + (d ?? [])).map(retangulo)
+            let faltam = semLeitura(imagem, lidas)
+            let alturas = lidas.filter { $0.width > $0.height }.map(\.height).sorted()
+            let letra = alturas.isEmpty ? 0.0145 : alturas[alturas.count / 2]
+            let relidas = faltam.prefix(60).flatMap { reler(imagem, $0, letra) }
+            let pagina: [String: Any] = ["t": t, "d": d ?? NSNull(), "s": faltam.map { [arred($0.minX), arred($0.minY), arred($0.width), arred($0.height)] }, "r": relidas]
+            saida += String(data: try! JSONSerialization.data(withJSONObject: pagina, options: [.withoutEscapingSlashes]), encoding: .utf8)! + "\n"
+        }
+    }
+    return saida
+}
+
+let leitor = dupla ? lerDupla : ler
 if servidor {
     while let caminho = readLine(strippingNewline: true) {
         autoreleasepool {
-            let texto = ler(caminho)
+            let texto = leitor(caminho)
             let corpo = (texto ?? "documento não reconhecido").data(using: .utf8)!
             FileHandle.standardOutput.write("\(texto == nil ? "erro" : "ok") \(corpo.count)\n".data(using: .utf8)! + corpo)
         }
     }
     exit(0)
 }
-guard let texto = ler(argumentos[1]) else {
+guard let texto = leitor(argumentos[1]) else {
     FileHandle.standardError.write("documento não reconhecido\n".data(using: .utf8)!)
     exit(2)
 }

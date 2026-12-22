@@ -31,6 +31,8 @@ import tabelas_word
 import caracteres_invisiveis
 import colunas_pdf
 import hifen_de_linha
+import leiaute_ocr
+import leitura_dupla
 import letras_espacadas
 import tabela_trocada
 import uso_privado
@@ -2094,15 +2096,15 @@ class ServidorOCR:
     def __init__(self):
         self.livres, self.trava, self.sabe = {}, threading.Lock(), True
 
-    def ler(self, caminho, linhas=False, prazo=1800):
-        """(texto, motivo do erro ou None), ou None quando o binário não tem o modo servidor. Passado o prazo, TimeoutExpired."""
+    def ler(self, caminho, opcao="", prazo=1800):
+        """`opcao`: "", "--linhas" ou "--dupla". (texto, motivo do erro ou None), ou None quando o binário não tem o modo servidor. Passado o prazo, TimeoutExpired."""
         if "\n" in caminho or not self.sabe:
             return None
         with self.trava:
-            parados = self.livres.setdefault((OCR_BIN, linhas), [])
+            parados = self.livres.setdefault((OCR_BIN, opcao), [])
             p, usos = parados.pop() if parados else (None, 0)
         if p is None or p.poll() is not None:
-            p, usos = subprocess.Popen([OCR_BIN, *(["--linhas"] if linhas else []), "--servidor"], stdin=subprocess.PIPE,
+            p, usos = subprocess.Popen([OCR_BIN, *([opcao] if opcao else []), "--servidor"], stdin=subprocess.PIPE,
                                        stdout=subprocess.PIPE, stderr=subprocess.DEVNULL), 0
         venceu = threading.Event()
         alarme = threading.Timer(prazo, lambda: (venceu.set(), p.kill()))
@@ -2159,12 +2161,88 @@ atexit.register(_servidor_ocr.fechar)
 
 def ocr_vision(caminho, linhas=False, prazo=600):
     """(texto, motivo do erro ou None) do Vision para um PDF ou uma imagem no disco."""
-    lido = _servidor_ocr.ler(caminho, linhas, prazo)
+    lido = _servidor_ocr.ler(caminho, "--linhas" if linhas else "", prazo)
     if lido is not None:
         return lido
     r = subprocess.run([OCR_BIN, *(["--linhas"] if linhas else []), caminho], capture_output=True, timeout=prazo)
     erro = f"saída {r.returncode}: {r.stderr.decode('utf-8', 'replace').strip()[:200]}" if r.returncode else None
     return r.stdout.decode("utf-8", "replace"), erro
+
+
+def ocr_dupla(bruto):
+    """As páginas do PDF escaneado, cada uma com as duas leituras do Vision e a posição das linhas (ocr.swift --dupla), ou None
+    sem o Vision nesta máquina. A página girada vai como imagem, que o pdftoppm já endireita."""
+    if not os.path.exists(OCR_BIN):
+        return None
+    with _ocr_vagas, tempfile.TemporaryDirectory() as tmp:
+        pdf = os.path.join(tmp, "a.pdf")
+        with open(pdf, "wb") as f:
+            f.write(bruto)
+        arquivos = [pdf]
+        if any(rotacao_das_paginas(pdf)):
+            arquivos = [_pagina_em_imagem(pdf, k, tmp, f"g{k}", "-png", "-r", "300") for k in range(1, numero_de_paginas(pdf) + 1)]
+        paginas = []
+        for arquivo in arquivos:
+            lido = _servidor_ocr.ler(arquivo, "--dupla", 1800) if arquivo else None
+            if lido is None or lido[1] or not lido[0].startswith("{"):
+                raise RuntimeError(f"leitura dupla do PDF: {lido[1] if lido and lido[1] else 'o scripts/bin/ocr não tem a opção --dupla; recompile o ocr.swift'}")
+            paginas += [json.loads(linha) for linha in lido[0].splitlines()]
+    return paginas
+
+
+# a página que a plataforma 1Doc acrescenta no fim, com o código e os nomes de quem assinou
+VERIFICACAO_1DOC = re.compile(r"(?i)c[óo]digo para verifica[çc][ãa]o\b.*assinado digitalmente")
+
+
+def escaneado_para_md(paginas, topo, pe, vocabulario):
+    """(corpo, None) ou (None, motivo) das páginas de ocr_dupla, com os parágrafos e as tabelas pela posição na página. `topo` e
+    `pe`: as frases do timbre e do rodapé do órgão (leiaute_ocr.sem_timbre)."""
+    paginas = [p for p in paginas if not (p and VERIFICACAO_1DOC.search(" ".join(linha[6] for linha in p["t"])))]
+    palavras, acordo = leitura_dupla.acordo(paginas)
+    if palavras > 500 and acordo < 0.8:
+        return None, f"os dois leitores do OCR só concordam em {acordo:.0%} das palavras; conferir na imagem"
+    caixas, relatorios = zip(*(leitura_dupla.fundir(pagina, vocabulario) for pagina in paginas if pagina)) if any(paginas) else ((), ())
+    falta = leitura_dupla.falta_no_corpo(caixas, relatorios)
+    if falta:
+        n, (_, y, *_) = falta[0]
+        return None, f"há texto que o OCR não leu na página {n}, a {y:.0%} da altura; conferir na imagem"
+    texto, tabelas, _ = leiaute_ocr.montar(caixas, topo, pe)
+    if len(re.findall(r"(?m)^\|.*[^|\s].*\| (?:Art\.? ?\d|§ ?\d)", "\n".join(tabelas))) >= 2:
+        return None, "artigos dentro de tabela: página do diário em duas colunas; revisar"
+    texto = leiaute_ocr.rotulos_em_sequencia(leiaute_ocr.separar_artigos(leiaute_ocr.sem_restos_do_timbre(texto)))
+    corpo = leiaute_ocr.com_tabelas(texto_pdf_para_md(texto, manter_numeros=True), tabelas)
+    ausente = leiaute_ocr.artigo_ausente(corpo)
+    if ausente:
+        return None, f"o art. {ausente} não aparece no texto que o OCR leu; conferir na imagem"
+    return corpo, None
+
+
+def camada_de_ocr(bruto):
+    """O texto do PDF é o OCR que o aplicativo do escâner pôs por baixo da imagem ("Ven·ador (;uJ:Uinha Moo,·"): a primeira página
+    tem uma imagem do tamanho dela e nenhuma fonte embutida (o nome da embutida começa por "ABCDEF+")."""
+    if bruto[:4] != b"%PDF":
+        return False
+    with tempfile.NamedTemporaryFile(suffix=".pdf") as f:
+        f.write(bruto)
+        f.flush()
+        fontes, imagens = ([linha.split() for linha in subprocess.run([*comando, "-l", "1", f.name], capture_output=True, text=True, errors="replace",
+                                                                      timeout=120).stdout.splitlines()[2:]] for comando in (["pdffonts"], ["pdfimages", "-list"]))
+    return (bool(fontes) and not any("+" in campos[0] for campos in fontes if campos)
+            and any(len(c) > 4 and c[3].isdigit() and c[4].isdigit() and min(int(c[3]), int(c[4])) >= 1000 and max(int(c[3]), int(c[4])) >= 1400
+                    for c in imagens))
+
+
+def pdf_lido_da_imagem(bruto, leiaute):
+    """(corpo, motivo) do PDF pela imagem das páginas, com `leiaute` = (frases do timbre, frases do rodapé, vocabulário)."""
+    paginas = ocr_dupla(bruto)
+    if paginas is None:
+        return None, "PDF escaneado, e a leitura dupla do Vision só roda no macOS"
+    corpo, motivo = escaneado_para_md(paginas, *leiaute)
+    if motivo or len(re.sub(r"\W", "", corpo)) < 80:
+        return None, motivo or "PDF sem texto legível (nem por OCR)"
+    if CARIMBO_1DOC_OCR.search(corpo):
+        return None, "sobrou parte do carimbo de assinatura 1Doc no OCR; conferir na imagem"
+    return AVISO_OCR + corpo, None
 
 
 def ocr_disponivel():
@@ -2777,7 +2855,7 @@ def ocr_pdf_recortado(bruto, carimbo_1doc=False, timbre=False):
 
 
 def documento_para_md(bruto, url="", content_type="", remover_inicio=(), colunas=False, carimbo_1doc=False,
-                      timbre=False):
+                      timbre=False, leiaute=None):
     """Converte um documento baixado (HTML, PDF, DOC...) em Markdown. Retorna (corpo, None) ou (None, motivo).
 
     `colunas` liga, só no OCR de PDF escaneado, a leitura por coluna das páginas em duas colunas (detectar_colunas).
@@ -2786,7 +2864,8 @@ def documento_para_md(bruto, url="", content_type="", remover_inicio=(), colunas
     não é seguro. `timbre`, no PDF sem camada de texto, lê cada página abaixo do fio que fecha o timbre
     (ocr_pdf_recortado); no PDF com camada de texto, tira o timbre sem fio (sem_timbre_na_camada_de_texto). No texto do
     ocr_pdf_recortado, que já tira o timbre e o rodapé, a linha só de número só sai como número de página, na ponta da
-    página (texto_pdf_para_md com `manter_numeros`)."""
+    página (texto_pdf_para_md com `manter_numeros`). `leiaute`, (frases do timbre, frases do rodapé, vocabulário), lê o PDF
+    escaneado com os dois leitores do Vision e monta os parágrafos pela posição na página (escaneado_para_md)."""
     if b"\0" in bruto[:4096] and not (imagem_bruta(bruto) or bruto.startswith(
             (b"%PDF", b"\xd0\xcf\x11\xe0", b"PK", b"\xff\xfe", b"\xfe\xff"))):
         return None, "formato binário não reconhecido; arquivo oficial possivelmente corrompido"
@@ -2802,6 +2881,8 @@ def documento_para_md(bruto, url="", content_type="", remover_inicio=(), colunas
     if texto is not None:
         recortado = False
         aviso = AVISO_OCR_IMAGEM.replace("imagem;", f"imagem ({motor_imagem});") if motor_imagem else ""
+        if leiaute and not imagem_bruta(bruto) and (pdf_escaneado(texto) or camada_de_ocr(bruto)):
+            return pdf_lido_da_imagem(bruto, leiaute)
         if not imagem_bruta(bruto) and pdf_escaneado(texto):
             texto_ocr, modo = ocr_pdf_detalhado(bruto, colunas)
             if len(re.sub(r"\W", "", texto_ocr)) > len(re.sub(r"\W", "", texto)):
@@ -2818,6 +2899,8 @@ def documento_para_md(bruto, url="", content_type="", remover_inicio=(), colunas
                 pdf = os.path.join(tmp, "a.pdf")
                 open(pdf, "wb").write(bruto)
                 texto, motivo = texto_pdf_sem_carimbo_1doc(pdf)
+            if motivo and leiaute:  # o carimbo cobre o texto na camada de texto; na imagem da página, não
+                return pdf_lido_da_imagem(bruto, leiaute)
             if motivo:
                 return None, motivo
         if timbre and bruto[:4] == b"%PDF" and not aviso:

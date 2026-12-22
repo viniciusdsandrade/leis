@@ -96,6 +96,14 @@ HOSTS_CARIMBO_1DOC = {"sapl.jarinu.sp.leg.br", "sapl.joaopessoa.pb.leg.br"}
 # Também tira o timbre sem fio que vem antes da epígrafe, inclusive da camada de texto do PDF: nas leis até os anos
 # 2000, o da Câmara, "ESTADO DA PARAÍBA / Câmara Municipal de João Pessoa / Casa de Napoleão Laureano".
 HOSTS_TIMBRE_COM_FIO = {"sapl.joaopessoa.pb.leg.br"}
+# SAPLs cujo PDF escaneado é lido pelos dois leitores do Vision e montado pela posição na página (comum.escaneado_para_md), com
+# as frases do timbre e as do rodapé: (timbre, rodapé). Vale antes do recorte do carimbo e do timbre, que segue no PDF com texto.
+HOSTS_LEIAUTE = {"sapl.joaopessoa.pb.leg.br": (
+    ("intrépida ab origine", "prefeitura de", "joão pessoa", "joão", "pessoa", "é joão", "pra viver melhor", "cidade em", "crescimento",
+     "cidade em crescimento", "cidade que cuida", "estado da paraíba", "prefeitura municipal de joão pessoa", "gabinete do prefeito",
+     "câmara municipal de joão pessoa", "casa de napoleão laureano"),
+    ("prefeitura municipal de joão pessoa", "centro administrativo municipal de joão pessoa",
+     "rua diógenes chianca, 1777, água fria - joão pessoa-pb. cep: 58053-900"))}
 # SAPLs em que o anexo tem de abrir com a epígrafe da própria norma: em Jarinu, as fichas importadas do acervo
 # histórico trazem às vezes outro documento anexado (o "Decreto Legislativo 17/2026" anexa o Ofício Legislativo
 # nº 17/2026; outros, a pauta ou a ata da sessão), e o número igual no começo do texto não basta para notar a troca.
@@ -118,18 +126,19 @@ def ficha_importada_com_data_provisoria(norma):
     return importada and (norma.get("data") or "")[5:] == "01-01"
 
 
-def corpo_de_fonte(bruto, url, content_type="", colunas=False, carimbo_1doc=False, timbre=False):
+def corpo_de_fonte(bruto, url, content_type="", colunas=False, carimbo_1doc=False, timbre=False, leiaute=None):
     """Converte o anexo oficial; logotipos em HTML do SIREL não são texto da norma.
 
     `colunas`: OCR por coluna das páginas em duas colunas (livros de leis digitalizados em dupla).
     `carimbo_1doc`: tira o carimbo de assinatura da plataforma 1Doc (HOSTS_CARIMBO_1DOC).
     `timbre`: no PDF sem camada de texto, lê cada página abaixo do fio do timbre (HOSTS_TIMBRE_COM_FIO); com ou sem
-    camada de texto, tira o timbre sem fio que vem antes da epígrafe."""
+    camada de texto, tira o timbre sem fio que vem antes da epígrafe.
+    `leiaute`: (timbre, rodapé, vocabulário), para a leitura dupla do PDF escaneado (HOSTS_LEIAUTE)."""
     cabeca = bruto.lstrip()[:15].lower()
     if url.lower().endswith((".html", ".htm")) or cabeca.startswith(b"<html") or cabeca.startswith(b"<!doctype"):
         html = html_sem_imagens(decodificar(bruto, content_type))
         return documento_para_md(html.encode("utf-8"), url, "text/html; charset=utf-8")
-    return documento_para_md(bruto, url, content_type, colunas=colunas, carimbo_1doc=carimbo_1doc, timbre=timbre)
+    return documento_para_md(bruto, url, content_type, colunas=colunas, carimbo_1doc=carimbo_1doc, timbre=timbre, leiaute=leiaute)
 
 
 def categoria_norma(tipo, norma=None):
@@ -736,6 +745,9 @@ def legibilidade(corpo, lexico):
 
 
 LEGIBILIDADE_MINIMA = 0.85
+# no texto lido duas vezes (HOSTS_LEIAUTE), quem mede a leitura é o acordo dos dois leitores (leitura_dupla.acordo): a lei que dá
+# nome a trinta ruas, com aves e flores que o léxico não tem, fica em 0,6
+LEGIBILIDADE_MINIMA_LEITURA_DUPLA = 0.6
 
 
 def esfera_municipal(descricao):
@@ -894,8 +906,11 @@ def executar(fontes, rps, modo="organicas", max_documentos=0, ano_filtro=None, s
                             b_texto, nota_recorte, recorte = b, None, None
                             if host in HOSTS_TRANSCRICAO_E_DIARIO and b[:4] == b"%PDF":
                                 b_texto, nota_recorte, recorte = transcricao_da_camara.recortar(b)
+                            if host in HOSTS_LEIAUTE and lexico is None:
+                                lexico = lexico_do_municipio(pasta_municipio, cache)
                             corpo, motivo = corpo_de_fonte(b_texto, url, colunas=livro_de_leis, carimbo_1doc=host in HOSTS_CARIMBO_1DOC,
-                                                           timbre=host in HOSTS_TIMBRE_COM_FIO)
+                                                           timbre=host in HOSTS_TIMBRE_COM_FIO,
+                                                           leiaute=(*HOSTS_LEIAUTE[host], lexico) if host in HOSTS_LEIAUTE else None)
                             if motivo:
                                 raise RuntimeError(motivo)
                             notas_texto = [nota_recorte] if nota_recorte else []
@@ -935,7 +950,7 @@ def executar(fontes, rps, modo="organicas", max_documentos=0, ano_filtro=None, s
                                 if lexico is None:
                                     lexico = lexico_do_municipio(pasta_municipio, cache)
                                 leg = legibilidade(corpo, lexico)
-                                if leg is not None and leg < LEGIBILIDADE_MINIMA:
+                                if leg is not None and leg < (LEGIBILIDADE_MINIMA_LEITURA_DUPLA if host in HOSTS_LEIAUTE else LEGIBILIDADE_MINIMA):
                                     raise RuntimeError(f"OCR com baixa legibilidade ({leg:.0%} das palavras conhecidas no acervo do município); revisar")
                             if host in HOSTS_EPIGRAFE_PROPRIA and not abre_com_a_propria_epigrafe(corpo, tipo["descricao"], n["numero"]):
                                 raise RuntimeError("o anexo não abre com a epígrafe da própria norma; conferir a identidade do documento")

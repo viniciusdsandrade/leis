@@ -160,6 +160,7 @@ test_carimbo_1doc.py
 test_transcricao_manaus.py
 test_legibilidade_ocr.py
 test_recorte_ocr.py
+test_leitura_dupla.py
 test_indice_promulgacoes.py
 test_caracteres_invisiveis.py
 test_hifen_de_linha.py
