@@ -29,11 +29,11 @@ Anexo Unico desta Resolução.
 
 **Art. 3º** - O Art. 1º da Resolução 372 de 02 de julho de 1993 passa a ter a seguinte redação: Art. le - Aos titulares dos cargos de provimento em co missão que pertencem à estrutura dos Gabinetes da As - sembléia Legislativa Estadual, de que trata o artigo ' lº da Lei 4.549, de 12 de setembro de 1984, combinado' com a Resolução 368 de 16 de dezembro de 1992, é assegurada Gratificação de Representação em valor obtido ' mediante aplicação do multiplicador 1.0 (um ponto ze - ro), incidente sobre a expressão do vencimento base atribuida ao cargo ocupado.
 
-**Art. 49** - Aos cargos de provimento em comissão de Diretor de Apoio Administrativo, Diretor de Recursos Humanos, Diretor' de Apoio Legislativo e Diretor de Apoio Financeiro, é assegura da gratificação de Representação em valor obtido mediante apli cação do multiplicador 1.0 (um ponto zero), incidente sobre a expressão do vencimento base atribuída ao cargo ocupado.
+**Art. 4º** - Aos cargos de provimento em comissão de Diretor de Apoio Administrativo, Diretor de Recursos Humanos, Diretor' de Apoio Legislativo e Diretor de Apoio Financeiro, é assegura da gratificação de Representação em valor obtido mediante apli cação do multiplicador 1.0 (um ponto zero), incidente sobre a expressão do vencimento base atribuída ao cargo ocupado.
 
-**Art. 59** - Os efeitos desta Resolução são extensivos aos ' servidores inativos.
+**Art. 5º** - Os efeitos desta Resolução são extensivos aos ' servidores inativos.
 
-**Art. 62** - As despesas decorrentes da execução desta Resolução correrão à conta de recursos próprios consignados na Lei Orçamentária.
+**Art. 6º** - As despesas decorrentes da execução desta Resolução correrão à conta de recursos próprios consignados na Lei Orçamentária.
 
 **Art. 7º** - Esta Resolução entrará em vigor na data de sua' publicação, revogando-se as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ' ALAGOAS, em Maceió, 15 de setembro de 1993. лиму BENEDITO DE LIRA Presidente PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ESTA DO DE ALAGOAS, em Maceió, 15 de setembro de 1993. Dr. ENIO BARBOSA LIMA Diretor-Geral
 

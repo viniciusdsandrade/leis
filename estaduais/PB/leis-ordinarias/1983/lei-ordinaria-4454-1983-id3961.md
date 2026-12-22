@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica o Poder Executivo autorizado a instituir a Fundação Social do Trabalho da Paraiba ( PUNSAT ) que terá por finalidade a sistematização, a coordenação, execução, a avaliação e o controle das atividades do trabalho e Promoção Social do Governo do Estado da Paraíba, objetivando a elevação da qualidade de vida das populações de baixa renda.
 
-**Art. 22** - A Fundação, com sede e foro na Cida de de João Pessoa, Capital do Estado da Paraíba, terá patrimô nio próprio, duração indeterminada, cozará de autonomia finan ceira e administrativa e adquirirá personalidade jurídica a partir da inscrição dos seus atos constitutivos no Registro Civil das Pessoas Jurídicas.
+**Art. 2º** - A Fundação, com sede e foro na Cida de de João Pessoa, Capital do Estado da Paraíba, terá patrimô nio próprio, duração indeterminada, cozará de autonomia finan ceira e administrativa e adquirirá personalidade jurídica a partir da inscrição dos seus atos constitutivos no Registro Civil das Pessoas Jurídicas.
 
 Parágrafo Único - Nos atos constitutivos da Fundação, o Estado da Paraíba será representado pelo Secretário de Serviços Sociais.
 
@@ -55,7 +55,7 @@ Art.69- Para os fins previstos nesta Lei, a FUNSAT poderá celebrar acordos, con
 
 F1.03 LET N° 4.454 DE 14 DE MARÇO DE 1983
 
-**Art. 80** - A FUNSAT terá por âmbito físico de suas atividades, o território do Estado da Paraíba.
+**Art. 8º** - A FUNSAT terá por âmbito físico de suas atividades, o território do Estado da Paraíba.
 
 **Art. 99** - A FUNSA! é declarada de utilidade públi ca e seus atos constitutivos e respectivas modificações, bem como seus bens, receitas, serviços, direitos e operações, serão isentos de quaisquer tributos estaduais. Parágrafo Unico - As custas e emolumentos a que estiver sujeita a TUNSAT, em qualquer repartição do Estado, se rão reduzidas de oitenta por cento.
 

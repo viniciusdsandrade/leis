@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 60, de 21 de julho de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 V
 
 GOVERNO DO ESTADO DE RONDÔNIA
@@ -29,12 +31,12 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA , faço saber que a Assembléia Legislativa 
 
 DOS PRINCÍPIOS FUNDAMENTAIS
 
-Art. 1Q - Esta Lei Complementar, em consonância com a Constituição Estadual, fixa os fundamentos,define os objetivos e as competências institucionais, prevê os recursos e estabelece as ações e instrumentos de política agrícola do Estado, relativamente às atividades agropecuárias, florestais, pesqueiras e agroindustriais.
+Art. 1º - Esta Lei Complementar, em consonância com a Constituição Estadual, fixa os fundamentos,define os objetivos e as competências institucionais, prevê os recursos e estabelece as ações e instrumentos de política agrícola do Estado, relativamente às atividades agropecuárias, florestais, pesqueiras e agroindustriais.
 
 **Parágrafo único** - Para efeitos desta
 
 Lei Complementar, entende-se por atividade agrícola a produção, o processamento e a comercialização dos produtos, sub-produtos e deri\_ vados, os serviços e insumos agrícolas, pecuários, pesqueiros e fio restais.
 
-Art. 2Q - A Política Agrícola funda menta-se nos seguintes pressupostos:
+Art. 2º - A Política Agrícola funda menta-se nos seguintes pressupostos:
 
 I - a atividade agrícola compreende processos físicos, químicos e biológicos, onde os recursos naturais envolvidos devem ser utilizados e gerenciados, subordinando-se às i normas e princípios do interesse público, de forma que seja cumpri\_ da a função social, econômica e ecológica da propriedade;

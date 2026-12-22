@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica o Chefe do Poder Executivo autorizado a conceder a HELENA DE NOVAES, filha solteira e única dependente do Desembargador José Ferreira de Novaes, falecido em 20.08.1943, uma pensão mensal no valor estipulado pelo art. 12 da Lei nº 4.191, de 18 de novembro de 1980, publicado no"Diário Oficial" de 21 do mês e ano.
 
-**Art. 29** - Esta Lei entra em vigor a partir de 1º de janeiro de 1983, ficando cancelada, a partir da mesma data a antiga pensão concedida à beneficiária através do Instituto de Previdência do Estado da Paraiba - IPHP, do qual seu genitor era contribuinte até falecer.
+**Art. 2º** - Esta Lei entra em vigor a partir de 1º de janeiro de 1983, ficando cancelada, a partir da mesma data a antiga pensão concedida à beneficiária através do Instituto de Previdência do Estado da Paraiba - IPHP, do qual seu genitor era contribuinte até falecer.
 
 **Art. 3º** - Revogan-se as disposições em contrário, es ta Lei entrara em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João PeS soa, 11 de maio de 1983; 95º da Proclamação da Republica BRAGA WILSON GOVERNADOR PEDRO ADELSON GUEDES DOS SANTOS Secretario das Finanças
 

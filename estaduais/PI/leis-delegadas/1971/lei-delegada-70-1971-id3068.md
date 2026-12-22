@@ -15,16 +15,16 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-**Art. 19** - É fixado em 2 (dois), o número de cargos de Eletricista, nível
+**Art. 1º** - É fixado em 2 (dois), o número de cargos de Eletricista, nível
 
-**Art. 22** - Revogadas as disposições em contrário, a presente Lei-Delegada
+**Art. 2º** - Revogadas as disposições em contrário, a presente Lei-Delegada
 
-**Art. 19** - É fixado em 2 (dois), o número de cargos de Eletricista, nível
+**Art. 1º** - É fixado em 2 (dois), o número de cargos de Eletricista, nível
 
-**Art. 22** - Revogadas as disposições em contrário, a presente Lei-Delegada
+**Art. 2º** - Revogadas as disposições em contrário, a presente Lei-Delegada
 
 ESTADO DO PLAYY
 
-**Art. 19** - É fixado em 2 (dois), o número de cargos de Eletricista, nível
+**Art. 1º** - É fixado em 2 (dois), o número de cargos de Eletricista, nível
 
-**Art. 22** - Revogadas as disposições em contrário, a presente Lei-Delegada
+**Art. 2º** - Revogadas as disposições em contrário, a presente Lei-Delegada

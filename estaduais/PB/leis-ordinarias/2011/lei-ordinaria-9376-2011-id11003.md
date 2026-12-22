@@ -25,7 +25,7 @@ Dispõe sobre a obrigação das Escolas da Rede PúbliclI Estadual de implementa
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguiute Lei:
 
-**Art. 10** Ficam as escolas da rede pública estadual obrigadas a implementar Campanha Educativa contra os Trotes nos Serviços de Atendimento Móvel de Urgência (SAMU/I92), Corpo de Bombeiros (193), Polícia Militar (190), Polícia Civil (197) e Defesa Civil (1<)9).
+**Art. 1º** Ficam as escolas da rede pública estadual obrigadas a implementar Campanha Educativa contra os Trotes nos Serviços de Atendimento Móvel de Urgência (SAMU/I92), Corpo de Bombeiros (193), Polícia Militar (190), Polícia Civil (197) e Defesa Civil (1<)9).
 
 **Art. 2°** Caberá à Secretaria de Estado da Educação efetivar a Campanha Educativa contra Os Trotes em todas as Regionais de Ensino do Estado da Paraíba.
 

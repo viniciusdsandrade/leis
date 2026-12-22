@@ -21,10 +21,10 @@ LEI N.° 4.722 , de 23 de de 1985 Julho Denomina de "FRANCISCA PINTO DE OLIVEI R
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 1Q - Fica denominada de "FRANCISCA PINTO DE OLIVEIRA", a Creche recém construida da cidade de Santa Cruz, nes te Estado.
+Art. 1º - Fica denominada de "FRANCISCA PINTO DE OLIVEIRA", a Creche recém construida da cidade de Santa Cruz, nes te Estado.
 
-**Art. 20** - Esta Lei entrara em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entrara em vigor na data de sua publicação.
 
-**Art. 30** - Revogam-se as disposições em contrãrio. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 23 de julho de 1985; 970 da Proclamação da República. GOVERNADOR, EM EXERCICIO José Lacerda Neto Secretário de Serviços Sociais
+**Art. 3º** - Revogam-se as disposições em contrãrio. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 23 de julho de 1985; 970 da Proclamação da República. GOVERNADOR, EM EXERCICIO José Lacerda Neto Secretário de Serviços Sociais
 
 PUBLIC CO NO D. GFICAL L'TA D TA Em 24 | 07 / :9 85 SECRETARIA SO GUV.RNO

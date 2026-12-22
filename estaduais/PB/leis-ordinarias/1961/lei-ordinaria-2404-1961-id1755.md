@@ -25,6 +25,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - Para fazer face ao que dispõs o artigo anterior, fica o Chefe do Executivo autorizado a abrir o crédito especial de $ ...... 14.000,00 (quatorze mil cruzeiros), no corrente exercício.
 
-**Art. 39** - Esta Lei entrará em vigor data de sua publicação, re vogadas as disposições em contrário. Palício do Govêrno do Estado da Paraíba, em João Poesoa, L de Outubro de 1961, 72º da Proclamação da República. .....
+**Art. 3º** - Esta Lei entrará em vigor data de sua publicação, re vogadas as disposições em contrário. Palício do Govêrno do Estado da Paraíba, em João Poesoa, L de Outubro de 1961, 72º da Proclamação da República. .....
 
 PUBLICADO NO D.O. DESTA DATA Em 1 51 | 0/13/91

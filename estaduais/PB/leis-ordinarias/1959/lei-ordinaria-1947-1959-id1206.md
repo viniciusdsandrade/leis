@@ -19,7 +19,7 @@ GOVERNO DA PARAIBA LEl N. 1.947 de 13 de Janeiro de 19 59 Eleva gratificação d
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 18** - Fica elevada para C$ 700,00 (setecentos cru - zeiros) mensais, a atual gratificação atribuida aos escrivães dis - tritais, pela Lei n° 1.633, de 12 de Dezembro de 1956.
+**Art. 1º** - Fica elevada para C$ 700,00 (setecentos cru - zeiros) mensais, a atual gratificação atribuida aos escrivães dis - tritais, pela Lei n° 1.633, de 12 de Dezembro de 1956.
 
 **Art. 2** - As despesas decorrentes do aumento ora concedido, correrão pela verba própria do Orçamento do Estado.
 

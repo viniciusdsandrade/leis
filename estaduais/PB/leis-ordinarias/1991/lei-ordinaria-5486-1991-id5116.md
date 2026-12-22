@@ -23,11 +23,11 @@ Reconhece de Utilidade Pública a Associação do Centro Proletário Beneficente
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de Utilidade Pública a As sociação do Centro Proletário Beneficente de São José do Pilar (A. C.P.B.S.J.P.), com sede e fôro na cidade de são José de Pilar, neste Estado.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a As sociação do Centro Proletário Beneficente de São José do Pilar (A. C.P.B.S.J.P.), com sede e fôro na cidade de são José de Pilar, neste Estado.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 39** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 15 de outubro mação da República.
 

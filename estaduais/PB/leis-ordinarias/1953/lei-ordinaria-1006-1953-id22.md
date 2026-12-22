@@ -25,7 +25,7 @@ O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - É fixado em 0$ 150,00 (cento e cin - quenta cruzeiros) mensais, o salário-espôsa criado pelo parágrafo único do art. 134, da Lei nº 952, de 5 de novembro de 1953.
 
-**Art. 20** - Não haverá direito à percepção desse salário, quando ambos os cônjuges forem servidores públicos , ou a espôsa exerça função lucrativa.
+**Art. 2º** - Não haverá direito à percepção desse salário, quando ambos os cônjuges forem servidores públicos , ou a espôsa exerça função lucrativa.
 
 **Art. 3º** - Revogam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 30 de dezembro de 1953; 650 da Proclamação da República. Tour temule de lin
 

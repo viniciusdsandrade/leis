@@ -21,7 +21,7 @@ LEI N.° 2.844 , de 5 de de 1962 junho ¡leva pensão e dá outras providências
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica elevada de C$4.000,00, para vinte mil cruzeiros (03$20.000,00), a pensao mensal concedida pela Lei nº 2.354 de 19 de outubro de 1961, a ENTINA DE FARIAS RAMOS, viúva do ex-funcionário Público do Estado Heronides Ramos.
+**Art. 1º** - Fica elevada de C$4.000,00, para vinte mil cruzeiros (03$20.000,00), a pensao mensal concedida pela Lei nº 2.354 de 19 de outubro de 1961, a ENTINA DE FARIAS RAMOS, viúva do ex-funcionário Público do Estado Heronides Ramos.
 
 **Art. 2º** - Fica o Governo do Estado autorizado a abrir pela Secretaria competente crédito necessário para ocorrer as despesas de que trata o artigo anterior.
 

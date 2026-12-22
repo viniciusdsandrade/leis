@@ -21,16 +21,16 @@ LEI COMPLEMENTAR NO Cria cargos de Direção e Assessora mento Superiores e Fun�
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei Complementar:
 
-**Art. 10** - Ficam criados, no âmbito da Fun dação Cultural do Estado de Rondônia-FUNCER, para atender o Es paço Cultural de Artes Plásticas, os cargos de Direção e Asses soramento Superiores e Funções Gratificadas com os quantitati vos, as denominações e a simbologia a seguir relacionados: DENOMINAÇÃO SIMBOLO QUANT ---- CDS-3
+**Art. 1º** - Ficam criados, no âmbito da Fun dação Cultural do Estado de Rondônia-FUNCER, para atender o Es paço Cultural de Artes Plásticas, os cargos de Direção e Asses soramento Superiores e Funções Gratificadas com os quantitati vos, as denominações e a simbologia a seguir relacionados: DENOMINAÇÃO SIMBOLO QUANT ---- CDS-3
 
 Diretor CDS-2 Assessor II
 
 \_Assistente Il
 
-**Art. 29** - As despesas decorrentes da exe cução desta Lei Complementar, correrão à conta da verba própria do Orçamento.
+**Art. 2º** - As despesas decorrentes da exe cução desta Lei Complementar, correrão à conta da verba própria do Orçamento.
 
 **Art. 3°** - Esta Lei Complementar entra em vigor na data de sua publicação.
 
-**Art. 40** - Revogam-se as disposições em con trário. Palácio do Governo do Estado de Rondônia, em 13 de dezembro de 1994, 1060 da República. OSWALDO PIANA FILHO Governador
+**Art. 4º** - Revogam-se as disposições em con trário. Palácio do Governo do Estado de Rondônia, em 13 de dezembro de 1994, 1060 da República. OSWALDO PIANA FILHO Governador
 
 Offcfaf do dia 15, 12 1,94 Diárlo Pub'icado no #3164 62 ou afenden

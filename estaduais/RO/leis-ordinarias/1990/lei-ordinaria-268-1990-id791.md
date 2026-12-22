@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 268, de 02 de abril de 1990
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 T üSTADO DE RONDÔNIA
 
 Assembléia Legislativa
@@ -25,15 +27,15 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTA DO DE RONDÔNIA:
 
 Faço saber que a Assembléia Legislativa do ES tado de Rondônia decretou, o Governador do Estado sancionou, e eu, OSWALDO PIANA, Presidente da Assembléia, nos termos do § 70 do Art. 42 da Constituiçcão Estadual, promulgo a seguinte Lei:
 
-Art. 1Q - 0 artigo 4Q da Lei 223, de 27 de ja neiro de 1989, passa a vigorar com o acréscimo do seguinte in ciso:
+Art. 1º - 0 artigo 4Q da Lei 223, de 27 de ja neiro de 1989, passa a vigorar com o acréscimo do seguinte in ciso:
 
 'Art. 40 -
 
 VI - que destina mercadorias a empresas conces sionárias do serviço público estadual desde que para uso e con sumo próprio ou integralização no ativo fixo".
 
-**Art. 20** - Esta Lei entra em vinor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vinor na data de sua publicação.
 
-**Art. 30** - Revogam-se as disposições em contra rio.
+**Art. 3º** - Revogam-se as disposições em contra rio.
 
 ASSEMBLÉIA LEGISLATIVA, 02 de abril de 1990.
 

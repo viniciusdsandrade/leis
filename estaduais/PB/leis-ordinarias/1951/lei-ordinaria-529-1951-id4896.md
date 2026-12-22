@@ -21,7 +21,7 @@ LEI N. 529 de 8 de fevereiro de 19 51. Dilata ao exercício de 1951 a vigência 
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica dilatada ao exercício de 1951 a vigência do crédito especial de @ 500.000,00 (quinhentos mil cruzeiros) autorizado pela Lei n° 286, de 21 de Dezembro . de 1948, e destinado a criação da Faculdade de Filosofia e Letras da Paraíba.
+**Art. 1º** - Fica dilatada ao exercício de 1951 a vigência do crédito especial de @ 500.000,00 (quinhentos mil cruzeiros) autorizado pela Lei n° 286, de 21 de Dezembro . de 1948, e destinado a criação da Faculdade de Filosofia e Letras da Paraíba.
 
 **Art. 2°** - Revogam-se as disposições em con - trario. Palácio do Govêrno do\_Estado da Paraíba, em João Pessoa, 8 de fevereiro de 1951; 630 da Proclamação da República. oritaico 1 Lias na - k
 

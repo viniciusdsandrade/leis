@@ -21,8 +21,8 @@ LEI N.° 4.562 , de 05 de de 19 83 Dezembro Denomina de JOSE DE PAIVA GADELHA a 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica denominada de JOSE DE PAIVA GADELHA a Rodovia Estadual Souza - Viraúna.
+**Art. 1º** - Fica denominada de JOSE DE PAIVA GADELHA a Rodovia Estadual Souza - Viraúna.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrario. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, João /em Pessoa, 05 de dezembro de 1983; 95Q da Prodlamação da Republica. Governador Luiz Silvio Ramalho Secretário do Interior e Justiça
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrario. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, João /em Pessoa, 05 de dezembro de 1983; 95Q da Prodlamação da Republica. Governador Luiz Silvio Ramalho Secretário do Interior e Justiça
 
 PUOLICADO NO D. OFICIAL DESTA DATA E 071 12 / 1083

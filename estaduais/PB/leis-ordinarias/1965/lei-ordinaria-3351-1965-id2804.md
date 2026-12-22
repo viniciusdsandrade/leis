@@ -31,4 +31,4 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 PUBLICADO NO D. OFICIA! DESTA DATA Em 30/+\_ / 1265 cors. 30. 3.66 .w..
 
-**Art. 30** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 27 de de 1965; 77º da Proclamação da Republ1 ‚julho ca•
+**Art. 3º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 27 de de 1965; 77º da Proclamação da Republ1 ‚julho ca•

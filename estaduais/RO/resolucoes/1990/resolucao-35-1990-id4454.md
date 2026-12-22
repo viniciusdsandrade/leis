@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 35, de 11 de dezembro de 1990
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIV A
 
 RESOLUÇÃO NQ 35
@@ -21,7 +23,7 @@ Altera dispositivos da Resolução 32/90, de 29 de agosto de 1990 e dá outras p
 
 Faço saber que a Assembléia Legis1ativa do Esta do de Rondônia aprovou e eu promulgo a seguinte Resolução: -
 
-Art. 1Q - O "caput" do art. 95, passa a ter a seguinte redação:
+Art. 1º - O "caput" do art. 95, passa a ter a seguinte redação:
 
 "Art. 95 - Lider é o porta-voz de uma represen tação partidária ou do Governo e o intermediário autorizado entre eles e os 6rgãos da Assembléia".
 
@@ -31,7 +33,7 @@ Art. 1Q - O "caput" do art. 95, passa a ter a seguinte redação:
 
 §3Q - Os Lideres serão substituidos nas suas faltas, impedimentos ou ausências do plenário, pelos respecti vos Vice-Lideres. § 4Q - Os Lideres e Vice-Lideres nao poderão in tegrar a Mesa.
 
-Art. 2Q - Ao art. 97 fica acrescido o seguin te inciso: "VII - usar da palavra por tempo não sup~ rior a cinco (5) minutos, 'mprorrogáveis, para fazer comunica • çoes inadiáveis e urgente
+Art. 2º - Ao art. 97 fica acrescido o seguin te inciso: "VII - usar da palavra por tempo não sup~ rior a cinco (5) minutos, 'mprorrogáveis, para fazer comunica • çoes inadiáveis e urgente
 
 Art. entra em vigor na data de sua ;aptóvação.
 

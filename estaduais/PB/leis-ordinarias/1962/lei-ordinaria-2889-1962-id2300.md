@@ -21,7 +21,7 @@ LEI N. 2.889 , de 2 de agosto de 19 62 Autoriza o Govêrno do Estado a construir
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a construir na cidade de Monte Horebe, um prédio destinado ao Pog to Médico.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a construir na cidade de Monte Horebe, um prédio destinado ao Pog to Médico.
 
 **Art. 2º** - O Chefe do Poder Executivo fica autorizado a abrir pela Secretaria da Viação e Obras Públicas, no cor rente exercício, um crédito especial de () 1.000.000,00 (hum mi lhão de cruzeiros), para fazer face às despesas criadas no arti go anterior.
 

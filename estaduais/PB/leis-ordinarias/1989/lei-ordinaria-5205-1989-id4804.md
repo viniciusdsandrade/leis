@@ -23,11 +23,11 @@ Reconhece de Utilidade Pública a Fundaçao Jovino Pereira Nepomuceno e dá outr
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: faço saber que o Poder Legislativo decreta e eu sanciono a se~~uinte l\_ei:
 
-**Art. 19** - Fica reconhecida de Utilidade Pública a Fundação Jovino Pereira Nepomuceno, com sede e fôro na Cidade de Barra de Santa Rosa, neste Estado.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Fundação Jovino Pereira Nepomuceno, com sede e fôro na Cidade de Barra de Santa Rosa, neste Estado.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 39** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 13 de dezembro de 1989; 1019 da Proclamação da República.
 

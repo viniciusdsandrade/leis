@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 6.468, de 09 de julho de 2026
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 RECE-BiD3 XÀ DiTEI,
 
 HnIgn uorondOrlienSe sa
@@ -39,9 +41,9 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA:
 
 Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 32 e § 72 do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 12** Fica assegurado aos pais ou responsáveis o direito de vedar a participação de seus filhos ou dependentes em atividades pedagógicas de gênero realizadas em instituições de ensino públicas e privadas, no âmbito do estado de Rondônia.
+**Art. 1º** Fica assegurado aos pais ou responsáveis o direito de vedar a participação de seus filhos ou dependentes em atividades pedagógicas de gênero realizadas em instituições de ensino públicas e privadas, no âmbito do estado de Rondônia.
 
-**Art. 22** Para os fins desta Lei, consideram-se atividades pedagógicas de gênero aquelas que abordem, entre outros, os seguintes temas:
+**Art. 2º** Para os fins desta Lei, consideram-se atividades pedagógicas de gênero aquelas que abordem, entre outros, os seguintes temas:
 
 I - identidade de gênero;
 
@@ -51,15 +53,15 @@ III - diversidade sexual; e
 
 IV - igualdade de gênero.
 
-**Art. 32** As instituições de ensino deverão informar previamente aos pais ou responsáveis acerca da realização de quaisquer atividades pedagógicas de gênero no ambiente escolar.
+**Art. 3º** As instituições de ensino deverão informar previamente aos pais ou responsáveis acerca da realização de quaisquer atividades pedagógicas de gênero no ambiente escolar.
 
 **Parágrafo único.** O descumprimento do disposto no caput sujeita a instituição de ensino às sanções civis e penais cabíveis, conforme o caso.
 
-**Art. 42** Os pais ou responsáveis deverão manifestar expressamente, por meio de documento escrito e assinado, a concordância ou discordância quanto à participação de seus filhos ou dependentes nas atividades referidas no art. 22.
+**Art. 4º** Os pais ou responsáveis deverão manifestar expressamente, por meio de documento escrito e assinado, a concordância ou discordância quanto à participação de seus filhos ou dependentes nas atividades referidas no art. 22.
 
-**Art. 52** Compete às instituições de ensino garantir o fiel cumprimento da decisão manifestada pelos pais ou responsáveis, assegurando-se o direito de vedar a participação de seus filhos ou dependentes nas referidas atividades.
+**Art. 5º** Compete às instituições de ensino garantir o fiel cumprimento da decisão manifestada pelos pais ou responsáveis, assegurando-se o direito de vedar a participação de seus filhos ou dependentes nas referidas atividades.
 
-**Art. 62** O Poder Executivo regulamentará esta Lei no que couber, inclusive quanto às sanções aplicáveis, no prazo de até 90 (noventa) dias contados da data de sua publicação.
+**Art. 6º** O Poder Executivo regulamentará esta Lei no que couber, inclusive quanto às sanções aplicáveis, no prazo de até 90 (noventa) dias contados da data de sua publicação.
 
 A rirnicn cio rondonterise
 

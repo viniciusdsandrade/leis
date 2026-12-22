@@ -21,11 +21,11 @@ LEI N.° 4.755 , de 29 de de 1985 novembro Autoriza o Poder Executivo a contrata
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executivo autorizado, em nome do Estado da Paraíba, a contratar empréstimo com a FINEP - Financiadora de Estudos e Projetos até o montante de 30.000 ORTN ( trinta mil Obrigações Reajustáveis do Tesouro Nacional ), destinado à elaboração de Estudo de Vi abilidade Técnico-Econômica, Adequação e/ou Elaboração de Projetos de Enge nharia de Rodovias que integram o III Programa de Estradas Vicinais.
+**Art. 1º** - Fica o Poder Executivo autorizado, em nome do Estado da Paraíba, a contratar empréstimo com a FINEP - Financiadora de Estudos e Projetos até o montante de 30.000 ORTN ( trinta mil Obrigações Reajustáveis do Tesouro Nacional ), destinado à elaboração de Estudo de Vi abilidade Técnico-Econômica, Adequação e/ou Elaboração de Projetos de Enge nharia de Rodovias que integram o III Programa de Estradas Vicinais.
 
-**Art. 29** - As condições de financiamento, no que res - peita ao desembolso, prazos de carência, de amortização e do reembolso, se rão negociados entre o Governo do Estado e a FINEP - Financiadora de Estudos e Projetos.
+**Art. 2º** - As condições de financiamento, no que res - peita ao desembolso, prazos de carência, de amortização e do reembolso, se rão negociados entre o Governo do Estado e a FINEP - Financiadora de Estudos e Projetos.
 
-**Art. 39** - Para garantia do empréstimo, fica autorizado o Poder Executivo a vincular as cotas partes do FRN - Fundo Rodoviário Nacional e/ou do FPE - Fundo de Participação dos Estados, obrigando-se a consignar anualmente em seu orçamento, durante a vigência do contrato, recursos suficientes à amortização do principal e encargos resultantes cumprimento desta Lei.
+**Art. 3º** - Para garantia do empréstimo, fica autorizado o Poder Executivo a vincular as cotas partes do FRN - Fundo Rodoviário Nacional e/ou do FPE - Fundo de Participação dos Estados, obrigando-se a consignar anualmente em seu orçamento, durante a vigência do contrato, recursos suficientes à amortização do principal e encargos resultantes cumprimento desta Lei.
 
 **Art. 49** - Esta Lei entrará em vigor na data de sua publicação, ficando revogada a Lei n° 4.751, de 21 de novembro de 1985 e
 

@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a elevar pare cento e vinte mil cruzeiros (c$120.000,00) anuais , pagáveis em mensalidades à base de dez mil cruzeiros ......... (Cr$10.000,00), a subvenção concedida ao Jardim de Infância "Nos sa Senhora Stela Maris", desta Cepital.
 
-**Art. 22** - Para atender, no corrente exercício, ao cumprimento do disposto no artico precedente, fica, igualmen - te, autorizado o Chefe do Executivo a abrir o crédito especial até a importância de oitento mil cruzeiros (G680.000,00).
+**Art. 2º** - Para atender, no corrente exercício, ao cumprimento do disposto no artico precedente, fica, igualmen - te, autorizado o Chefe do Executivo a abrir o crédito especial até a importância de oitento mil cruzeiros (G680.000,00).
 
 **Art. 3º** -Esta Lei entrará em vigor na data de sua publicaçao, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 5 de junho de 1962; 748 da Proclamação da República. coisa, ame
 

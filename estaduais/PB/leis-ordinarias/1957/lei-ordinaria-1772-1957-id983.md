@@ -19,6 +19,6 @@ PELADO NO LA • • 134 = 23/ 11/^57 GOVERNO DA PARAIBA LEl N2 1.772 de 20 de n
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 19** - Fica o Govêrno do Estado autorizado a abrir • credito especial de 0$ 50.000,00 (cinquenta mil cruzeiros) para fa zer face ao desmonte da Cachoeira dos Cabrais, no muntcípio de Boni to de Santa Fé.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir • credito especial de 0$ 50.000,00 (cinquenta mil cruzeiros) para fa zer face ao desmonte da Cachoeira dos Cabrais, no muntcípio de Boni to de Santa Fé.
 
 **Art. 2º** - A presente lei entrara em vigor na data de sua publicação, revogadas as disposições en contrário. Falácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de Novembro de 1957, 692 da Proclamação da República.

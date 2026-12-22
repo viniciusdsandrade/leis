@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 **Art. 1°** - Fica criada no Quadro Permanente do Estado, a carreira de Auxiliares de Enfermagem, privativa do Departamento de Saúde, com a seguinte estrutura: 8 cargos da classe I 12 cargos da classe i 15 cargos da classe G 18 cargos da classe F
 
-**Art. 22** - Para provimento dos cargos de que trata o artigo anterior, será exigido o curso de auxiliares de enfermagem realizado na Escola de Enfermagem da Paraíba.
+**Art. 2º** - Para provimento dos cargos de que trata o artigo anterior, será exigido o curso de auxiliares de enfermagem realizado na Escola de Enfermagem da Paraíba.
 
 **Parágrafo único** - Serão extensivos aos portadores do curso acima mencionado os direitos e vantagens da Lei n° 1.140, de 3 de fevereiro de 1955.
 

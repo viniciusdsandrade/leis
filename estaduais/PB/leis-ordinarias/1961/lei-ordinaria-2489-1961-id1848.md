@@ -23,9 +23,9 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Poder Executivo autorizado a elevar as subvenções concedidas ao Asilo de Mendicidade "Carneiro da Cunha", para Cr 40.000,00 (quarenta mil cruzeiros) mensais; do Hospital Infantil "Guedes Pereira", de (r$ 5.000,00 (cinco mil cruzeiros) pa ra Cr$ 15.000,00 (quinze mil cruzeiros) mensaia; do Orfanato D. Ulrico, para G$ 40.000,00 (quarenta mil cruzeiros) mensais.
 
-**Art. 22** - É sutorizado o Govêrno do Estado a abrir no corrente exercício, o crédito especial correspondente às despesas decorrentes da presente Lei.
+**Art. 2º** - É sutorizado o Govêrno do Estado a abrir no corrente exercício, o crédito especial correspondente às despesas decorrentes da presente Lei.
 
-**Art. 32** - Esta Lei entrará em vigor na data de sua publ; cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de outubro de 1961? 722 da Proclamação de República.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publ; cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de outubro de 1961? 722 da Proclamação de República.
 
 1. 0. 1061
 

@@ -21,7 +21,7 @@ Pilotos de Aviação do Estado do Piau 93.- 29.1łął altera a estrutura do Gab
 
 O Governador do Estado do Piaui Faço saber que o Poder Legislativo decreta e sanciono a seguinte lei:
 
-**Art. 10** - Fica instituída a aposentadoria especi de Piloto de Aviação do Estado, prevista no artigo 259, das Disposiço Constitucionais Geral, da Constituição Estadual.
+**Art. 1º** - Fica instituída a aposentadoria especi de Piloto de Aviação do Estado, prevista no artigo 259, das Disposiço Constitucionais Geral, da Constituição Estadual.
 
 **Art. 20** - O Piloto de Aviação será aposentado.
 

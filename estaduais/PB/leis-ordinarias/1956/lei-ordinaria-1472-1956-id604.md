@@ -21,10 +21,10 @@ LEI N. 10172, de 11 de abr11 de 19 56 Eleva subvenção.
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e sanciono a seguinte Lei:
 
-**Art. 10** - Fica elevada para @$ 36.000,00 (trin ta e seis mil cruzeiros) anuais, a subvenção concedida ao Instituto D. Adauto, desta Capital.
+**Art. 1º** - Fica elevada para @$ 36.000,00 (trin ta e seis mil cruzeiros) anuais, a subvenção concedida ao Instituto D. Adauto, desta Capital.
 
 **Art. 2º** - A despesa prevista no artigo ante - rior figurará nos futuros orçamentos do Estado, a partir do exer cício de 1956.
 
-**Art. 32** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de abril de 1956, 68º da Proclamação da República.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de abril de 1956, 68º da Proclamação da República.
 
 PUBLICADA NO DIARIO OFICIAL DE ABRIL CORRENTE GABINETE CIVIL DO GOVERNADOR, 17-ABRIL-1956, SECRETÁRIO DO GOVERNO

@@ -31,4 +31,4 @@ CRCIAL / 7367
 
 - 2 -
 
-**Art. 49** - Esta Lei entrará em vigor na data de sua publica - ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 15 de dezembro de 1964; ano 76? da Proclamação da República.
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publica - ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 15 de dezembro de 1964; ano 76? da Proclamação da República.

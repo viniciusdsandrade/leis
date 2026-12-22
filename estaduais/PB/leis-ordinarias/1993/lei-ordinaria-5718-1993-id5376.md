@@ -21,7 +21,7 @@ Altera dispositivo da Lei nº 5.645, de 28 de agosto de 1992, e dá outras provi
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - o parágrafo único, do art. 18, da Lei ne 5.645, de 28 de agosto de 1992, passa a vigorar com a seguinte redação.
+**Art. 1º** - o parágrafo único, do art. 18, da Lei ne 5.645, de 28 de agosto de 1992, passa a vigorar com a seguinte redação.
 
 "Art. 1º - omissis...
 

@@ -21,7 +21,7 @@ LEI N.° 3.264 , de 20 de de 19 65 fevereiro Autoriza o Poder Executivo a elevar
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Govêrno do Estado autorizado a elevar na base do atual valor mensal do nível "F-7" (Art. 1°, da Lei n° 3.218, de 24 de novembro de 1964) a pensão concedida à viúva, D. Evany Chagas de Farias Bri to, e aos filhos menores do ex-Agente Fiscal do Estado Serviliano de Farias Brito, pelo Decreto nº 2.422, de 16 de agôsto de 1961, ex-vi do art. 280, da
+**Art. 1º** - Fica o Govêrno do Estado autorizado a elevar na base do atual valor mensal do nível "F-7" (Art. 1°, da Lei n° 3.218, de 24 de novembro de 1964) a pensão concedida à viúva, D. Evany Chagas de Farias Bri to, e aos filhos menores do ex-Agente Fiscal do Estado Serviliano de Farias Brito, pelo Decreto nº 2.422, de 16 de agôsto de 1961, ex-vi do art. 280, da
 
 Lei n° 952, de 5 de novembro de 1953.
 

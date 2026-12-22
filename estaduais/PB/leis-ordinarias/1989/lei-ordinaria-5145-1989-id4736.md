@@ -31,7 +31,7 @@ a rea- Art. lQ - Fica o Chefe do Poder Executivo autorizado confissão e composi
 
 abran-
 
-Art. 2Q - A autorização de Que trata a presente Lei, nQ 4312, 04.12.81, 4373, gera somente os Contratos firmados com escopo nas Leis de 30.04.82 e 4382, de 1 14.05.82.
+Art. 2º - A autorização de Que trata a presente Lei, nQ 4312, 04.12.81, 4373, gera somente os Contratos firmados com escopo nas Leis de 30.04.82 e 4382, de 1 14.05.82.
 
 as de Art. 3Q - O Estado da Paraíba poderá assumir as dívid a u t o r i z a ç a 0 das que trata esta le~, ap6s privia e específica limites de autoridades fedenill. .colllpetentes, respettados em todo o caso, os endividamento previstos na Legislação Federal.
 

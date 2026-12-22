@@ -93,7 +93,7 @@ Art. SQ - Os cargos em comissão de Consultor Judiciário, Símbolo TJ-CCJ-302, 
 
 CAPITULO IV Disposições Transitórias
 
-Art. 9Q - Os servidores que incorporaram vantagens, a qualquer título, com fundamento no art. 154, da Lei Complementar nQ 39/85, e suas ulteriores modificações , cujos car gos ou funções foram extintos ou transformado s, perceberão a gr~ tificação de exercício do cargo ou função criado nesta Lei, que corresponda ao anteriorment e ocupado.
+Art. 9º - Os servidores que incorporaram vantagens, a qualquer título, com fundamento no art. 154, da Lei Complementar nQ 39/85, e suas ulteriores modificações , cujos car gos ou funções foram extintos ou transformado s, perceberão a gr~ tificação de exercício do cargo ou função criado nesta Lei, que corresponda ao anteriorment e ocupado.
 
 **Parágrafo único** - Os servidores que incorporaram gratificaçõe s de exercício ou equivalentes a qualquer título de cargos ou funções extintos nesta Lei, e que nao tenham parãmetro de atribuições com os criados, passarão a perceber essa vantagem na proporção do Grupo de Símbolo TJ-FC-700, nos limites da respectiva titularidade .
 

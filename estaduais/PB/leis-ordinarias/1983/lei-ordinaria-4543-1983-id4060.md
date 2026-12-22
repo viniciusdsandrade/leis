@@ -25,14 +25,14 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - Os recursos do empréstimo mencionado no ar tigo anterior serão destinados à cobertura de despesas da Companhia de Agua e Esgotos da Paraiba - CAGEPA, decorrentes da execução de obras de abastecimento de água do Setor Oeste da Região Metropolita na de João Pessoa (Alto da Boa Vista e Várzea Nova no Município de Bayeux e de Santa Rita), respectivamente e da cidade de Antenor Na varro, devendo ser repassados mediante aumento do capital da Empre sa.
 
-**Art. 38** - As condições do empréstimo no que diz res peito ao desembolso, prazos de carência, amortização e forma de paga mento, serão negociadas entre o Governo do Estado e o Banco do Esta do da Paraiba S/A, de acordo com as normas estabelecidas pelo Banco Nacional de Habitação - BNH.
+**Art. 3º** - As condições do empréstimo no que diz res peito ao desembolso, prazos de carência, amortização e forma de paga mento, serão negociadas entre o Governo do Estado e o Banco do Esta do da Paraiba S/A, de acordo com as normas estabelecidas pelo Banco Nacional de Habitação - BNH.
 
-**Art. 40** - Para a utilização dos recursos de que tra ta esta Lei, o Poder Executivo abrirá créditos adicionais para ocor
+**Art. 4º** - Para a utilização dos recursos de que tra ta esta Lei, o Poder Executivo abrirá créditos adicionais para ocor
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 06/ 12 / 19.23 predes
 
 ESTADO DA PARAÍBA F1.2. rer às despesas previstas no art. 20, desta Lei.
 
-**Art. 59** - Para garantia do empréstimo, objeto da presente Lei, fica autorizado o Poder Executivo a vincular cotas do ICM - Imposto sobre Circulação de Mercadorias, obri gando-se, ainda, a consignar anualmente em seu orçamento, a partir de 1984, recursos suficientes à amortização do princi pal e encargos decorrentes do empréstimo contraido.
+**Art. 5º** - Para garantia do empréstimo, objeto da presente Lei, fica autorizado o Poder Executivo a vincular cotas do ICM - Imposto sobre Circulação de Mercadorias, obri gando-se, ainda, a consignar anualmente em seu orçamento, a partir de 1984, recursos suficientes à amortização do princi pal e encargos decorrentes do empréstimo contraido.
 
-**Art. 69** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de dezembro de 1983; 959 da Proclamação da República. WILSON LEITE BRAGA GOVERNADOR Pedro Adelson Guedes dos Santos Secretário das Finanças Geraldo Medeiros Secretário do Planejamento e Coordenação Geral
+**Art. 6º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de dezembro de 1983; 959 da Proclamação da República. WILSON LEITE BRAGA GOVERNADOR Pedro Adelson Guedes dos Santos Secretário das Finanças Geraldo Medeiros Secretário do Planejamento e Coordenação Geral

@@ -21,8 +21,8 @@ LEI KO 1.707, DE 23 DE ABRIL DE 1957. Autoriza a construção e instalação de 
 
 O Presidente da Assembléia faz saber que o Poder Legis lativo do Estado decreta e promulga a seguinte Leis
 
-**Art. 18** - Fica o Poder Executivo autorizado a construir e instalar um Grupo Escolar no Distrito de Cachoeira, município de Guarabira.
+**Art. 1º** - Fica o Poder Executivo autorizado a construir e instalar um Grupo Escolar no Distrito de Cachoeira, município de Guarabira.
 
-**Art. 28** - Fica, ainda, o Poder Executivo autorizado • abrir o crédito espaula: de ûl 300.000,00 (trezentos m1l cruzeiros), para ocorrer às despesas de construção e equipamento do mesmo Grupo Escolar•
+**Art. 2º** - Fica, ainda, o Poder Executivo autorizado • abrir o crédito espaula: de ûl 300.000,00 (trezentos m1l cruzeiros), para ocorrer às despesas de construção e equipamento do mesmo Grupo Escolar•
 
-**Art. 38** - A presente lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legialativa do Estado de Paraibe, 4 de Abril de 1957. Ankintinens de Prat PRESIDENTE 18 SECRETÁRIO 28 SECRETÁRIO
+**Art. 3º** - A presente lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legialativa do Estado de Paraibe, 4 de Abril de 1957. Ankintinens de Prat PRESIDENTE 18 SECRETÁRIO 28 SECRETÁRIO

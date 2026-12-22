@@ -21,9 +21,9 @@ LEI N° 895, de 11 de de 19 53 março Cria o município de Pedras de Fogo, a com
 
 O Governador do Estado da Paraíba, Faço saber que o Podor Legislativo decreta e e sanciono a presente Lei:
 
-**Art. 10** - Fica criado o município de Pedras de rôgo, com séde na atual vila de igual nome, elevada à categoriade cidade.
+**Art. 1º** - Fica criado o município de Pedras de rôgo, com séde na atual vila de igual nome, elevada à categoriade cidade.
 
-**Art. 20** - C município de Pedras de Fôgo, constituído polos territórios do distrito do mesmo nome e do de Caapo rã, compreendendo o povoado de Cupissura, tem os seguintes lini - tes: 1o Sul: - com o município de També, do estado de Pernambuco; A feste: - com o município de Pilar; ALeste: - confronta-se com os limites atuais dos municípios de Santa Rita e João Pessoa; Ac. Morte: - com o município de Espírito Santo, partindo da Estação de Coitezeiras, segue pela Estrada de Ferro en busca de Pituassú e Gravatá, passando entre os engonhos "Lagoa Pre jeta-se na direção de "Fazenda Corvoadas" (inclusivel, seguindo , depois, rumo ao antigo engenho "'umbaba de bernardino", até encon trar os limites do município de Santa Rita.
+**Art. 2º** - C município de Pedras de Fôgo, constituído polos territórios do distrito do mesmo nome e do de Caapo rã, compreendendo o povoado de Cupissura, tem os seguintes lini - tes: 1o Sul: - com o município de També, do estado de Pernambuco; A feste: - com o município de Pilar; ALeste: - confronta-se com os limites atuais dos municípios de Santa Rita e João Pessoa; Ac. Morte: - com o município de Espírito Santo, partindo da Estação de Coitezeiras, segue pela Estrada de Ferro en busca de Pituassú e Gravatá, passando entre os engonhos "Lagoa Pre jeta-se na direção de "Fazenda Corvoadas" (inclusivel, seguindo , depois, rumo ao antigo engenho "'umbaba de bernardino", até encon trar os limites do município de Santa Rita.
 
 Publioada no DIARIO OFICIAL desta data,
 
@@ -33,13 +33,13 @@ Publioada no DIARIO OFICIAL desta data,
 
 **Art. 5º** - O município de Pedras de Fôgo consti- tuira, tembém, una Corarca de 10 entrância, con todos os cargos in dispensáveis ao funcionamento da justiça, previstos em lel, cuja jurisdicão respeitará os rosros lirites do referido município.
 
-**Art. 68** - Pica criado na Comarca de Pedras de rôgo u: Cartório do Público e Notas e Pscrivão do Civil, do Crimo, procuções Criminais, órfãos e sous anexos, bem como un Cartório de Registro de Imóveis, anexados ao Tebelionato.
+**Art. 6º** - Pica criado na Comarca de Pedras de rôgo u: Cartório do Público e Notas e Pscrivão do Civil, do Crimo, procuções Criminais, órfãos e sous anexos, bem como un Cartório de Registro de Imóveis, anexados ao Tebelionato.
 
-**Art. 70** - Pertencerão à novo Comarca o atual Car torio de Registro Civil de Casamentos, Nascinentos e Óbitos do extinto distrito de Pedras de rôgo, bem assim o de Registro de Títulos e Decunentos, que fica criado pela presente Lei, ambos a serem exercidos por u mesmo titular.
+**Art. 7º** - Pertencerão à novo Comarca o atual Car torio de Registro Civil de Casamentos, Nascinentos e Óbitos do extinto distrito de Pedras de rôgo, bem assim o de Registro de Títulos e Decunentos, que fica criado pela presente Lei, ambos a serem exercidos por u mesmo titular.
 
-**Art. 80** - Fica extinto o Sub-Comissariado de Po lícia da Vila de Pedras de Fôgo e criado o Comissariado de Polícia da Vila de Pedras de Fôgo o criado o Comissariado de Polícia com os respectivos suplentes, na forma da legislação vigente.
+**Art. 8º** - Fica extinto o Sub-Comissariado de Po lícia da Vila de Pedras de Fôgo e criado o Comissariado de Polícia da Vila de Pedras de Fôgo o criado o Comissariado de Polícia com os respectivos suplentes, na forma da legislação vigente.
 
-**Art. 90** - Esta Lei entrará en vigor a partir de 18 de l'aio de 1954, quando terá lugar a instalação do novo municí-
+**Art. 9º** - Esta Lei entrará en vigor a partir de 18 de l'aio de 1954, quando terá lugar a instalação do novo municí-
 
 pio de Pedras de Fôgo, de Comarca, Comissariado e Cartórios.
 

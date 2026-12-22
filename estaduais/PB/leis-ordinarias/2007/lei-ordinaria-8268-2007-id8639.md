@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Altera a alínea "a" do parágrafo único, do artigo 10 da Lei n° 2.659, de 22 de dezembro de 1961, que passa a ter a seguinte redação:
+**Art. 1º** Altera a alínea "a" do parágrafo único, do artigo 10 da Lei n° 2.659, de 22 de dezembro de 1961, que passa a ter a seguinte redação:
 
 "Art. 1°
 

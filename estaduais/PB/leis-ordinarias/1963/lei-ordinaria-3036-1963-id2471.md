@@ -23,7 +23,7 @@ Lei n° 2.954, de 12 de Dezembro de 1962.
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - O artigo 69, da Lei 2.954, de 12 de De - zembro de 1962, passa a ter a seguinte redação: 'Art. 69 - O Conselho Rodoviário é constituido dos seguintes membros:
+**Art. 1º** - O artigo 69, da Lei 2.954, de 12 de De - zembro de 1962, passa a ter a seguinte redação: 'Art. 69 - O Conselho Rodoviário é constituido dos seguintes membros:
 
 a) um Presidente;
 
@@ -47,4 +47,4 @@ h) um representante da Associação Paraibana de Imprensa;
 
 **§ 2º** - O Presidente será engenheiro civil, livremen te escolhido pelo Governador do Estado."
 
-**Art. 29** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 17 de Maio de 1963;75° da Proclamação da República.
+**Art. 2º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 17 de Maio de 1963;75° da Proclamação da República.

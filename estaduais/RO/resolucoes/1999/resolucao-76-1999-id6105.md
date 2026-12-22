@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 76, de 15 de outubro de 1999
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 RESOLUÇÃO N° 76/99.
@@ -31,9 +33,9 @@ I- .
 
 II - havendo necessidade de prazo para a conclusão dos trabalhos, poderá o mesmo ser prorrogado por mais 30 (trinta) dias, mediante solicitação fundamentada da Comissão, após ouvido o Plenário".
 
-**Art. 20** - Esta Resolução entra em vigor na data de sua assinatura.
+**Art. 2º** - Esta Resolução entra em vigor na data de sua assinatura.
 
-**Art. 30** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 Assembléia Legisla' 1 5 de outubro de 1999.
 

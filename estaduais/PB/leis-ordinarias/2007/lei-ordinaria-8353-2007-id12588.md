@@ -29,7 +29,7 @@ Dispõe sobre a adequação dos balcões de atendimento bancário do Estado da P
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** O balcão de atendimento bancário destinado aos idosos maiores de 65 (sessenta e cinco) anos, às gestantes e às pessoas com deficiência das agências bancárias estabelecidas em todo o Estado da Paraíba serão adequados à altura e condizentes com as necessidades das pessoas com deficiência, que utilizam cadeiras de roda, com o objetivo de possibilitar-lhes um melhor contato visual e de comunicação com o bancário, de facilitar e de agilizar o atendimento.
+**Art. 1º** O balcão de atendimento bancário destinado aos idosos maiores de 65 (sessenta e cinco) anos, às gestantes e às pessoas com deficiência das agências bancárias estabelecidas em todo o Estado da Paraíba serão adequados à altura e condizentes com as necessidades das pessoas com deficiência, que utilizam cadeiras de roda, com o objetivo de possibilitar-lhes um melhor contato visual e de comunicação com o bancário, de facilitar e de agilizar o atendimento.
 
 **Art. 2°** A adequação do balcão deverá ser compatível com as normas técnicas regulares e universais das cadeiras de rodas em geral.
 

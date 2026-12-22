@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 556, de 08 de abril de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 T ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 LEI NQ 556, DE 08 DE ABRIL DE 1994.
@@ -21,11 +23,11 @@ Matéria vetada pelo Governador do Estado e mantida pela Assembléia Legislativa
 
 A Assembléia Legislativa do Estado de Rondô nia manteve e eu, Silvernani Santos, Presidente da Assem bléia Legislativa, nos termos do § 1Q, do art. 42 da Cons tituição Estadual, promulgo a seguinte Lei:
 
-Art. 1Q - Fica o Poder Executivo autorizado a criar na estrutura organizacional da Secretaria de Estado da Saúde, o Centro de Terapia Ocupacional para Doentes Mentais, em regime de internato e semi-internato.
+Art. 1º - Fica o Poder Executivo autorizado a criar na estrutura organizacional da Secretaria de Estado da Saúde, o Centro de Terapia Ocupacional para Doentes Mentais, em regime de internato e semi-internato.
 
 **Art. 2°** - O Centro de Terapia Ocupacional para Doentes Mentais terá denominação de Centro de Terapia Ocupacional para Doentes Mentais Padre Paulo Quaring.
 
-Art. 3Q - O Centro de Terapia Ocupacional para Doentes Mentais Padre Paulo Quaring será constituído da seguinte estrutura organizacional:
+Art. 3º - O Centro de Terapia Ocupacional para Doentes Mentais Padre Paulo Quaring será constituído da seguinte estrutura organizacional:
 
 I - Unidade Psiquiátrica;
 
@@ -41,9 +43,9 @@ VI - Unidade Administrativa-Financeira;
 
 VII - Unidade de Assistência Religiosa.
 
-Art. 4Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 4º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 5Q - Revogam-se as disposições em contrário.
+Art. 5º - Revogam-se as disposições em contrário.
 
 ASSEMBLÉIA LEGISlWiVA, 08 de abril de 1994.
 

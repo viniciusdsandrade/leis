@@ -111,7 +111,7 @@ a) Acompanhar o Presisente quando solicitado;
 
 b) Acompanhar as audiências do Presidente.
 
-**Art. 82** - O Assessor Chefe, no concernente à coordenação, supervisão e exe cução das atividades básicas, afetas ao órgão, será auxiliado por uma Seção Administrativa, que terá as seguintes atribuições:
+**Art. 8º** - O Assessor Chefe, no concernente à coordenação, supervisão e exe cução das atividades básicas, afetas ao órgão, será auxiliado por uma Seção Administrativa, que terá as seguintes atribuições:
 
 a) organizar, controlar e manter um cadastro do pessoal que ' serve ao órgão, anotando as alterações e movimentações Thell ocorridas;
 

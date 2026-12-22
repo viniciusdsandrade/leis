@@ -27,13 +27,13 @@ Dispõe sobre a inclusão da Romaria da Penha, do Município de João Pessoa, no
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica incluída, no Calendário de Eventos do Estado da Paraíba, a Romaria da Penha, do Município de João Pessoa, neste Estado.
+**Art. 1º** Fica incluída, no Calendário de Eventos do Estado da Paraíba, a Romaria da Penha, do Município de João Pessoa, neste Estado.
 
-**Art. 20** A Romaria da Penha é realizada no último final de semana do mês de novembro, em um percurso de 14km, saindo da Igreja de Lourdes até o Santuário da Penha.
+**Art. 2º** A Romaria da Penha é realizada no último final de semana do mês de novembro, em um percurso de 14km, saindo da Igreja de Lourdes até o Santuário da Penha.
 
-**Art. 30** Esta Lei entra em vIgo r na data de sua publicação.
+**Art. 3º** Esta Lei entra em vIgo r na data de sua publicação.
 
-**Art. 40** Revogam-se as disposições em contrário.
+**Art. 4º** Revogam-se as disposições em contrário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de jUlho de 2007; 1190 da Proclamação da República.
 

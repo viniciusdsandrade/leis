@@ -29,13 +29,13 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono B seguinte Lei:
 
-**Art. 10** Fica instituído o Dia da Consciência Jovem, a ser celebrado, anualmente, no último domingo do mês de abriL
+**Art. 1º** Fica instituído o Dia da Consciência Jovem, a ser celebrado, anualmente, no último domingo do mês de abriL
 
 **Parágrafo único.** No ensejo da celebração de que trata esta Lei, deverá ser priorizada ampla discussão a respeito da juventude, educação, relacionamento familiar, capacitação e perspectivas futuras,
 
 **Art. 2°** O Poder Executivo regulamentará a presente LeL
 
-**Art. 30** Esta Lei entra em vIgor na data de sua publicação,
+**Art. 3º** Esta Lei entra em vIgor na data de sua publicação,
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAíBA, em João Pessoa, 06 de dezembro, de 2011; 123 0 da
 

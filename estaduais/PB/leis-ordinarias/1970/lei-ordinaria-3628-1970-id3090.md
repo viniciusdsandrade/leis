@@ -25,13 +25,13 @@ O GOVERNADOR 00 ESTADO OA PARAIBA1
 
 Faço saber que o Poder Legislativo decreta e eu ••iiiio a seguinte Lei :
 
-**Art. 19** - Fi ca reoonhecida de utilidade pÚblica a Associação A
+**Art. 1º** - Fi ca reoonhecida de utilidade pÚblica a Associação A
 
 de. Direito , fundada no dia 1 2 de novaubro de 1969 , can sede e o fÔro
 
 ~ de João Pessoa, capital do Estado da Paraíba.
 
-Art. 2Q - Esta lei entrará em vi.c;or na data de sua i.JULlicação,
+Art. 2º - Esta lei entrará em vi.c;or na data de sua i.JULlicação,
 
 ~ as disposi ções em oontrârio.
 

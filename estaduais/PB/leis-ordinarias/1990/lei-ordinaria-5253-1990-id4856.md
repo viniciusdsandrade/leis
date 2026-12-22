@@ -25,9 +25,9 @@ Fica reconhecida de Utilidade Pública a Associação dos Moradores de Caldas Br
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 19** - Fica reconhecida de Utilidade Pública a Associação Comunitária dos Moradores de Caldas Brandão cujo Edital, foi publicado no Diário Oficial de 01 de dezembro de 1989 e registrado no Cartório Toscano de Brito sob número 54806.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Associação Comunitária dos Moradores de Caldas Brandão cujo Edital, foi publicado no Diário Oficial de 01 de dezembro de 1989 e registrado no Cartório Toscano de Brito sob número 54806.
 
-**Art. 29** - Revogam-se as disposições em contrário.
+**Art. 2º** - Revogam-se as disposições em contrário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 11 de abril de 1990; 1029 da Proclamação da República.
 

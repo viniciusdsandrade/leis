@@ -21,9 +21,9 @@ LEI N.° 5.012 dezembro Concede Título de Cidadão Paraibano ao Sr. JOSÉ MARIA
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 10** - Fica concedido o Título de Cidadão Paraibano ao Sr. JOSÉ MARIA DE FRANÇA.
+**Art. 1º** - Fica concedido o Título de Cidadão Paraibano ao Sr. JOSÉ MARIA DE FRANÇA.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publica ção, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa 29 de dezembro de 1987; 990 da Proclamação da República. TARCÍSIO DE MIRANDA BURITY GOVERNADOR Waldyr Lira dos Santos Lima Secretário do Interior e Justiça Carlos Pedrosa Júnior Secretário das Finanças Marcos Lemos Baracuhy Secretário da Agricultura e Abastecimento
+**Art. 2º** - Esta Lei entra em vigor na data de sua publica ção, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa 29 de dezembro de 1987; 990 da Proclamação da República. TARCÍSIO DE MIRANDA BURITY GOVERNADOR Waldyr Lira dos Santos Lima Secretário do Interior e Justiça Carlos Pedrosa Júnior Secretário das Finanças Marcos Lemos Baracuhy Secretário da Agricultura e Abastecimento
 
 TIAL SECRETARIA DO GOVERNO
 

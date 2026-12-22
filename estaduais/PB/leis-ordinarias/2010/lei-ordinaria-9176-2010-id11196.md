@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta c cu sanciono li ~eguillte Lei:
 
-**Art. 10** Fica concedido o Título de Cidadão Paraibano ao Ministro das Relações Institucionais Df. Alexandre Rocha Santos Padi Lha.
+**Art. 1º** Fica concedido o Título de Cidadão Paraibano ao Ministro das Relações Institucionais Df. Alexandre Rocha Santos Padi Lha.
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 

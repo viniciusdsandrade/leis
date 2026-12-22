@@ -21,7 +21,7 @@ LEI N. 2050 de 20 de Abril Dispõe sôbre cargo público e dá outras providen c
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono e seguinte Lei:
 
-**Art. 18** - Fica elevado para o Padrão "J", o car- so isolado de fotógrafo, lotado no Instituto de rolicia Técnica.
+**Art. 1º** - Fica elevado para o Padrão "J", o car- so isolado de fotógrafo, lotado no Instituto de rolicia Técnica.
 
 **Art. 2º** - Para atender às despesas com a modificação estabelecida na presente lei, no corrente exercício, é aberto o crédito especial de ($ 6.000,00 (seis mil cruzeiros).
 

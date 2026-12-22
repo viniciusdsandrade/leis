@@ -21,8 +21,8 @@ LEI N. 1.261, de 15 de abre, peja Secretaria das Fi. • credito especial de •
 
 O Governador do. Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica o Poder Executivo autorizado a abrir pela Secretaria das Finanças o crédito especial de .... @$ 1.315.907,10 (hum milhão, trezentos e quinze mil, novecentos e sg te cruzeiros e dez centavos), destinado a atender as despesas com a aquisição de um auto-bomba, pa a a Companhia de Bombeiros da PO lícia Militar do Estado.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir pela Secretaria das Finanças o crédito especial de .... @$ 1.315.907,10 (hum milhão, trezentos e quinze mil, novecentos e sg te cruzeiros e dez centavos), destinado a atender as despesas com a aquisição de um auto-bomba, pa a a Companhia de Bombeiros da PO lícia Militar do Estado.
 
-**Art. 20** - Revogam-se as disposições em contrá - rio. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 15 de setembro de 1955; 670 da Proclamação da Repúbl1- ca• periferia
+**Art. 2º** - Revogam-se as disposições em contrá - rio. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 15 de setembro de 1955; 670 da Proclamação da Repúbl1- ca• periferia
 
 Publicado no DIÁRIO OFICIAL de 18 do corrente. GABINATE CIVIL DO GAVERNADOR, 19-setembpo-1955

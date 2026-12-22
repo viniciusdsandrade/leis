@@ -25,11 +25,11 @@ O GOVERNADOR DO ESTADO DA FARAIBA: Faço saber que o Poder Legialativo decreta e
 
 **Art. 2º** - Essa quantia poderá ser entregue em prestaçoes menseio de 0$ 8.333,00 (oito mil, trezentos e trinta e três cruzeiros) ao Presidente da Sociedade de Proteção e Assistência a Maternidade e a Infância de Umbuzeiro, mantenedora do referido por to.
 
-**Art. 39** - A verba necessária à despesa criada nesta Lei deverá constar dos Orçamentos, ficardo o Poder Executivo autorizado a abrir o crédito especial se esta providência não se tornar efetiva para o de 1952.
+**Art. 3º** - A verba necessária à despesa criada nesta Lei deverá constar dos Orçamentos, ficardo o Poder Executivo autorizado a abrir o crédito especial se esta providência não se tornar efetiva para o de 1952.
 
 **Parágrafo único** - Para ocorrer às despesas do corrente aro, fica autorizada a abertura do crédito especial de.... C$ 16.666,00 (dezessein mil, seiscentos e sessente e seis cruzeiros).
 
-**Art. 49** - Revogam-se as disposições em con-- trário. PAlácic do Goverro do Estado da Paraíba, em João Pesos, 4 de janeiro de 1952; 642 da Proclamação de República. JOSÉ AMERICO João Jurema
+**Art. 4º** - Revogam-se as disposições em con-- trário. PAlácic do Goverro do Estado da Paraíba, em João Pesos, 4 de janeiro de 1952; 642 da Proclamação de República. JOSÉ AMERICO João Jurema
 
 - 40 - (Publicado no "Diário Oficial" de 12.1.52 ). 11 89 1 91 19 11 11 01 79
 

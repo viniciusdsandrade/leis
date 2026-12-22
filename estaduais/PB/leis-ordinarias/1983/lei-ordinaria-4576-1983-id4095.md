@@ -21,8 +21,8 @@ LEI N.° 4.576 Denomina o Teatro de Cajazeiras de Teatróloga Iracles Brocos Pir
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica denominado de Iracles Brocos Pires Fer reira, o Teatro de Cajazeiras - Pb.
+**Art. 1º** - Fica denominado de Iracles Brocos Pires Fer reira, o Teatro de Cajazeiras - Pb.
 
-**Art. 20** - Esta Lei entrarã em vigor na data de sua publicação, revogando-se as disposições em contrario. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João dezembro de 1983; 95Q da Proclamação da República. Pessoa, 13 de WILSON LEITE BRAGA José Jackson Carneiro de Carvalho SECRETARTO DA EDUCAÇÃO F CUI TURA
+**Art. 2º** - Esta Lei entrarã em vigor na data de sua publicação, revogando-se as disposições em contrario. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João dezembro de 1983; 95Q da Proclamação da República. Pessoa, 13 de WILSON LEITE BRAGA José Jackson Carneiro de Carvalho SECRETARTO DA EDUCAÇÃO F CUI TURA
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em /51/2/1983 suleide

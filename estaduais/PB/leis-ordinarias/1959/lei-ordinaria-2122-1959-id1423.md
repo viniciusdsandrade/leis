@@ -21,9 +21,9 @@ LEI N. 2.122 da 11 de Cria a Coletoria Estadual de Prata, • dá outras provid�
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica criada a Coletoria Estadual de Prata, na séde do município do mesmo nome.
+**Art. 1º** - Fica criada a Coletoria Estadual de Prata, na séde do município do mesmo nome.
 
-**Art. 22** - Para atender às despesas decorrentes desta Lei, fica o Govêrno do Estado autorizado a abrir o crédito especial de G$ 100.000,00 (com mil cruzeiros).
+**Art. 2º** - Para atender às despesas decorrentes desta Lei, fica o Govêrno do Estado autorizado a abrir o crédito especial de G$ 100.000,00 (com mil cruzeiros).
 
 Art. 3e - Esta Lei entrará en vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de Maio de 1959, 718 de Proclamação da Repúbliog aule беол
 

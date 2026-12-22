@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 242, de 01 de novembro de 1989
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N^ 242 DE 01 DE NOVEMBRO DE 1989.
 
 Dispõe sobre o controle de entra da, normas de comercialização e fiscalização do produto denomina do "Cola de Sapateiro", e dá ou trás providências.
@@ -25,11 +27,11 @@ Art. 2- - Entende-se como "Cola de Sapa teiro" todo produto cuja composição qu
 
 **Art. 3°** - Compete à Secretaria de Esta do da Fazenda o controle da documentação fiscal na entrada do produto no Estado de Rondônia.
 
-**Art. 42** - Na entrada do produto "Cola de Sapateiro", em território rondoniense, a Central de Fiscalização da Secretaria de Estado da Fazenda reterá as vias da Nota Fiscal corres pondente, uma das quais será enviada ao setor competente da Secreta ria de Estado da Saúde.
+**Art. 4º** - Na entrada do produto "Cola de Sapateiro", em território rondoniense, a Central de Fiscalização da Secretaria de Estado da Fazenda reterá as vias da Nota Fiscal corres pondente, uma das quais será enviada ao setor competente da Secreta ria de Estado da Saúde.
 
 **Parágrafo único** - Ficam caracterizados como de r resse público, a permuta de informações e os procedime rata este artigo.
 
-**Art. 52** - Fica criado o cadastro dos es tabelecim ercializam o produto "Cola de Sapateiro",sob a
+**Art. 5º** - Fica criado o cadastro dos es tabelecim ercializam o produto "Cola de Sapateiro",sob a
 
 J
 
@@ -41,7 +43,7 @@ responsabilidade da Secretaria de Estado da Saúde.
 
 **Parágrafo único** - No cadastro a que se refere este artigo, a Secretaria de Estado da Saúde manterá o contro le sistemático dos estabelecimentos, atividades e documentos levados a registro em livros e fichários apropriados, permanentemente atualji zados, de modo a possibilitar a pronta identificação e localização dos elementos que interessem á fiscalização.
 
-**Art. 62** - A venda do produto "Cola de Sa pateiro" passa a ser privativa de estabelecimento comercial cadastra do no Departamento de Vigilância Sanitária da Secretaria de Estado da Saúde.
+**Art. 6º** - A venda do produto "Cola de Sa pateiro" passa a ser privativa de estabelecimento comercial cadastra do no Departamento de Vigilância Sanitária da Secretaria de Estado da Saúde.
 
 **Parágrafo único** - Somente será permitida a venda do produto ao representante legal do estabelecimento adquiren te, cadastrado na forma prevista no "caput" deste artigo,mediante apre sentação da respectiva ficha de identificação.
 
@@ -49,7 +51,7 @@ responsabilidade da Secretaria de Estado da Saúde.
 
 gulamentara esta Lei dentro do prazo de 90 (noventa) dias, contados a partir da data de sua publicação, para o que deverá contar com a par ticipação do Conselho Estadual de Entorpecentes.
 
-**Art. 82** - Esta Lei entra em vigor na da. ta de sua publicação
+**Art. 8º** - Esta Lei entra em vigor na da. ta de sua publicação
 
 Art. 92- Revogam-se as disposições em contrario
 

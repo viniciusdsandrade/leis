@@ -25,9 +25,9 @@ Dispõe sobre o acesso aos locais de fiscalização da policia aos integrantes d
 
 o PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3° c/c o § 7° do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-**Art. 10** Institui o livre acesso aos locais sujeitos à fiscalização da Polícia aos integrantes do quadro efetivo dos Agentes de Segurança Penitenciário - Grupo de Apoio Judiciário-GAJ-1700.
+**Art. 1º** Institui o livre acesso aos locais sujeitos à fiscalização da Polícia aos integrantes do quadro efetivo dos Agentes de Segurança Penitenciário - Grupo de Apoio Judiciário-GAJ-1700.
 
-**Art. 20** O livre acesso a locais de fiscalização da polícia, terá validade em todo o Estado e constará na carteira de identidade funcional do servidor, e sujeita seu portador, no que couber, aos deveres funcionais inerentes ao seu cargo.
+**Art. 2º** O livre acesso a locais de fiscalização da polícia, terá validade em todo o Estado e constará na carteira de identidade funcional do servidor, e sujeita seu portador, no que couber, aos deveres funcionais inerentes ao seu cargo.
 
 **Art. 3°** A Secretaria de Estado da Administração Penitenciária, ficará encarregada das confecções, bem como das emissões e entregas das identidades funcionais mediante controle especial em livro próprio.
 

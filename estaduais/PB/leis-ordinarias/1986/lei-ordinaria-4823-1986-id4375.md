@@ -21,8 +21,8 @@ LEI N.° 4.823 , de 04 de de 1986 junho Reconhece de Utilidade Pública a ASSOCI
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - E reconhecida de Utilidade Pública a Associação São Francisco de Assis, localizada no município de Monte Horebe, neste Estado.
+**Art. 1º** - E reconhecida de Utilidade Pública a Associação São Francisco de Assis, localizada no município de Monte Horebe, neste Estado.
 
-**Art. 28** - Esta Lei entra en Vigor na data de sua pú blicação, revogadas as disposições em contrario. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, João em Pessoa, 04 de junho de 19801 989 da Proclamação da República. viranda Governador José Alves de Oliveira Secretário do Interior e Justiça
+**Art. 2º** - Esta Lei entra en Vigor na data de sua pú blicação, revogadas as disposições em contrario. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, João em Pessoa, 04 de junho de 19801 989 da Proclamação da República. viranda Governador José Alves de Oliveira Secretário do Interior e Justiça
 
 UBLICADO NO D. OFICIAL DESTA DATA : т05/ 06 / 1986 SECRETARIA DO GOVERNO Edua

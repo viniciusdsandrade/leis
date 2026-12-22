@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 85, de 20 de dezembro de 1985
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 LEI N? 85 DE 20 DE DEZEMBRO DE 1985
@@ -21,7 +23,7 @@ Estabelece critérios e normas para a exploração dos transportes coletivos int
 
 0 GOVERNADOR DO ESTADO DE RONDÔNIA, faço sa ber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - A outorga de nova linha de tran\_s porte coletivo intermunicipal de passageiros no Estado, serã sem pre precedida de licitação mediante concorrência pública, com pu blicação previa de editais.
+**Art. 1º** - A outorga de nova linha de tran\_s porte coletivo intermunicipal de passageiros no Estado, serã sem pre precedida de licitação mediante concorrência pública, com pu blicação previa de editais.
 
 **Parágrafo único** - VETADO.
 
@@ -29,10 +31,10 @@ Art. 2? - A outorga de exploração dos tran\_s portes coletivos intermunicipais
 
 Art. 3? - A outorga de exploração de qual\_ quer linha intermunicipal serã concedida sempre a mais de uma em presa de transporte coletivo.
 
-**Art. 49** - VETADO.
+**Art. 4º** - VETADO.
 
-**Art. 59** - Esta Lei entra em vigor na data de sua publicação
+**Art. 5º** - Esta Lei entra em vigor na data de sua publicação
 
-**Art. 69** - Revogam-se as disposições em con trario.
+**Art. 6º** - Revogam-se as disposições em con trario.
 
 Ângelo- •angecik Governador

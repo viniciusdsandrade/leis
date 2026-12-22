@@ -29,6 +29,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 PUBLICADO NO D. OFICIAL DESTA DATA Exa\_ 16/ \_09 119.69 Дер. 18 09. 69 се
 
-**Art. 30** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa,
+**Art. 3º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa,
 
 de setembro de 1969; 819 da Proclamação da República.

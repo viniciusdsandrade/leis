@@ -21,8 +21,8 @@ LEI N.° 17 de PEVEREIRO DE 19 59. Eleva pensão.
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica elevada de l; 200,00 (duzento $ cruzeiros) para E 1.500,00 (hum mil e quinhentos cruzeiros) sais a pensão concedida a De Joana Freire de Amcrin Caldas, viů va do ex-Juiz de Direito, José Guilherme de Sousa Caldas,
+**Art. 1º** - Fica elevada de l; 200,00 (duzento $ cruzeiros) para E 1.500,00 (hum mil e quinhentos cruzeiros) sais a pensão concedida a De Joana Freire de Amcrin Caldas, viů va do ex-Juiz de Direito, José Guilherme de Sousa Caldas,
 
-**Art. 20** - Fica aberta à Secretaria das Finan - ças, o crédito especial necessário a ocorrer con as despesas des ta lei, neste exercício.
+**Art. 2º** - Fica aberta à Secretaria das Finan - ças, o crédito especial necessário a ocorrer con as despesas des ta lei, neste exercício.
 
-**Art. 38** - A presente Lei vigorara a partir da data de sua publicação, revogadas as disposições em contrário. Paço de Assembléia Sagialativa do Estado de Pa raíba, 17 de Fevereiro de 1959- Lu touis di trinin PRESIDENTE EM EXERCÍCIO LA SECRETÁRTO Ináciotsédei tr 2S SECRETÁRIO
+**Art. 3º** - A presente Lei vigorara a partir da data de sua publicação, revogadas as disposições em contrário. Paço de Assembléia Sagialativa do Estado de Pa raíba, 17 de Fevereiro de 1959- Lu touis di trinin PRESIDENTE EM EXERCÍCIO LA SECRETÁRTO Ináciotsédei tr 2S SECRETÁRIO

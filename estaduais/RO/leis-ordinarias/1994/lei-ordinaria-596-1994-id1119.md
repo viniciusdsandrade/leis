@@ -23,10 +23,10 @@ LEI N° DE Denomina de Bel. Luiz Glaysman Alves de Oliveira, a Academia de Polí
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei: Luiz
 
-**Art. 19** - Fica denominada de Bel. Glaysman Alves de Oliveira, a Academia de Polícia Civil da Se cretaria de Estado da Segurança Pública de Rondônia.
+**Art. 1º** - Fica denominada de Bel. Glaysman Alves de Oliveira, a Academia de Polícia Civil da Se cretaria de Estado da Segurança Pública de Rondônia.
 
 **Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** - Revogam-se as disposições em con trario. Palácio do Governo do Estado de Rondônia, em 13 de dezembro de 1994, 1060 da República. OSWALDO PIANA FILHO Governador
+**Art. 3º** - Revogam-se as disposições em con trario. Palácio do Governo do Estado de Rondônia, em 13 de dezembro de 1994, 1060 da República. OSWALDO PIANA FILHO Governador
 
 Oficias Diár'o PubIcado no 8: 3/64 do dia /5 1 12194

@@ -19,8 +19,8 @@ GOVERNO DO ESTADO DE RONDONIA GOVERNADORIA
 
 LEI N° 11, DE 5 DE DEZEMBRO DE 1983. Dá nova redação ao artigo 69, do Decreto-lei nº 31, de 30 de novembro de 1982. Faço saber que a ASSEMBLEIA LEGISLATIVA decreta e eu sanciono a seguinte lei:
 
-**Art. 10** O artigo 69, do Decreto-lei n° 31, de 30 de novembro de 1982, passa a vigorar com a seguinte redação : "Art. 69 O Poder Executivo poderá abrir, du rante o exercício, créditos suplementares até o limite de 90% (noventa por cento) do total da despesa fixada, de conformidade com os artigos 79, inciso I, e 47, da Lei Federal n° 4.320, de 17/3/1964."
+**Art. 1º** O artigo 69, do Decreto-lei n° 31, de 30 de novembro de 1982, passa a vigorar com a seguinte redação : "Art. 69 O Poder Executivo poderá abrir, du rante o exercício, créditos suplementares até o limite de 90% (noventa por cento) do total da despesa fixada, de conformidade com os artigos 79, inciso I, e 47, da Lei Federal n° 4.320, de 17/3/1964."
 
-**Art. 29** Esta Lei entrará em vigor na data de sua publicação. 5 de dezembro de 1983.x Palácio do Governo, JORGE TEIXEIRA DE OLÍVEIRA Governador
+**Art. 2º** Esta Lei entrará em vigor na data de sua publicação. 5 de dezembro de 1983.x Palácio do Governo, JORGE TEIXEIRA DE OLÍVEIRA Governador
 
 1:466 do dia7 112183 Pableado no

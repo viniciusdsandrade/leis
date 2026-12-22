@@ -21,9 +21,9 @@ LEI N.° 3.424 , de 9 de de 19 66 maio Tranaforma cargos e dá ou - tras provid�
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Ficam transformados em isolados, de provimento em comissão, os cargos de direção intermediária, atualmente incluidos entre o s 1solados, de provimento efetivo, e vinculados aos símbolos CD e UN, do Quadro Permanente do Estado ou dos quadros especiais de órgãos da Administração centralizada.
+**Art. 1º** - Ficam transformados em isolados, de provimento em comissão, os cargos de direção intermediária, atualmente incluidos entre o s 1solados, de provimento efetivo, e vinculados aos símbolos CD e UN, do Quadro Permanente do Estado ou dos quadros especiais de órgãos da Administração centralizada.
 
-**Art. 22** - Ficam, igualmente, transformados em isolados, de provimento en comissão, os cargos de Inspetor Fiscal, nível F-25, isolados, de provimento efetivo, do Quadro Especial da Secretaria das Finanças.
+**Art. 2º** - Ficam, igualmente, transformados em isolados, de provimento en comissão, os cargos de Inspetor Fiscal, nível F-25, isolados, de provimento efetivo, do Quadro Especial da Secretaria das Finanças.
 
 **Art. 3°** - Os cargos transformados em virtude da presente
 
@@ -39,6 +39,6 @@ lei passam a integrar quadro suplementar e serão extintos quando vagaren,
 
 Art. 5l - É fixado em 0$ 300.000 (trezentos mil cruzei - ros) o vencimento e em igual valor a gratificação de representação dos cargos de Secretário de Estado e Chefe da Casa Civil do Governador, símbolo CD-4.
 
-**Art. 68** - Revogadas as disposições em contrário, esta
+**Art. 6º** - Revogadas as disposições em contrário, esta
 
 lei entrará en vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pesgoa, 9 de Maio de 1966; 782 da Proclamação da República.

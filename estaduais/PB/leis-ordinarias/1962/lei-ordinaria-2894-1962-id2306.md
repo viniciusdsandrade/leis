@@ -21,10 +21,10 @@ LEI N.° 2.894ł , de 2 de agosto de 19 62 Autoriza a concessão de pensão a D.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a con ceder uma pensão mensal de €$ 5.000,00 (cinco mil cruzeiros) a dona Theodomira Barbosa Delgado, viúva do ex-funcionário públi co José Bezerra Cavalcanti.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a con ceder uma pensão mensal de €$ 5.000,00 (cinco mil cruzeiros) a dona Theodomira Barbosa Delgado, viúva do ex-funcionário públi co José Bezerra Cavalcanti.
 
-**Art. 28** - Para cumprimento da presente Lei, no corrente exercício, fica ainda, o Govêrno do Estado autorizado a abrir o crédito especial de 0$ 50.000,00 (cinquenta mil cruzei ros).
+**Art. 2º** - Para cumprimento da presente Lei, no corrente exercício, fica ainda, o Govêrno do Estado autorizado a abrir o crédito especial de 0$ 50.000,00 (cinquenta mil cruzei ros).
 
-**Art. 30** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João 742 da Proclamação de Repúbli- Pessoa, 2 de agosto de 1962; ca.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João 742 da Proclamação de Repúbli- Pessoa, 2 de agosto de 1962; ca.
 
 PUBLICADO NO D. OFICIAL DESTA DATA 1 1262 Em 81 8

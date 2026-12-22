@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 73405/1988 Nor
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/25081"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20201.pdf"
 sha256_fonte: "829fdeac13475f73c915ddc3c48e241046b36e198c9ce3d03e1ca2345172d3fb"
-sha256_texto: "dda81df3593f62b5ab8375d3358cc1ad553fede413ede87802421c5a033bd241"
+sha256_texto: "2da47e9a8d7e726690e94ea21cb85322acb351f70e1e49777fb00944ffa4e851"
 baixado_em: "2026-12-22"
 ---
 
@@ -28,7 +28,7 @@ O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovo
 
 **Art. 1º** - Fica estendido o regime urban1stico do Cor redor de Comércio e Serviços 51, objetivando incrementar a vocaçãõ comercial e de prestação de serviços do trecho cujos limites e con frontações estão graficados na planta que acompanha esta Lei Com plementar: - liA área compreendida pela confluência da Av. Carlos Barbosa, Av. Azenha e Av. Porto Alegre, locali~ada na Unidade Territori aI Residenc ial 45, da Unidade TerritorialSeccional Intensiva35".
 
-**Art. 22** - O regime urbanistico e dos equipamentos ur banos, a partir desta data, na referida área, estendida neste ato~ é o seguinte:
+**Art. 2º** - O regime urbanistico e dos equipamentos ur banos, a partir desta data, na referida área, estendida neste ato~ é o seguinte:
 
 I UTP
 

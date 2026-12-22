@@ -21,13 +21,13 @@ LEI PỌ 3.479, DE 17 DE AGÔSTO DE 1967 Dispõe sôbre a inatividade de servido
 
 O Governador do Estado da Paraíba,: raço saber que, nos têros do art. 54, inciso II, com - binado con o art. 27, $ 19, da Constituição do Estado, promulgo a seguinte Lei:
 
-**Art. 10** - não haverá pronoção do militar do Estado, por ocasião da refoma.
+**Art. 1º** - não haverá pronoção do militar do Estado, por ocasião da refoma.
 
-**Art. 20** - Ao militar da polícia do Estado que, à data da vigência da Constituição federal, preenchia os requisitos legais para a refora vo luntária e promoção ou vantagem prevista em uma ou mais das leis 569, de 10 de outu - bro de 1951, 069, de 22 de novembro de 1953, 3.248, de 2 de janeiro de 1965 e 3.360, de 2 de agosto de 1965, é assegurado o direito ao máximo de duas pronoções ou duas vantagens ou uma promoção e uma vantagen, conforme a graduação ou posto que exerça, desde que pega reforma no prazo de noventa dias, a contar da data da presente lei.
+**Art. 2º** - Ao militar da polícia do Estado que, à data da vigência da Constituição federal, preenchia os requisitos legais para a refora vo luntária e promoção ou vantagem prevista em uma ou mais das leis 569, de 10 de outu - bro de 1951, 069, de 22 de novembro de 1953, 3.248, de 2 de janeiro de 1965 e 3.360, de 2 de agosto de 1965, é assegurado o direito ao máximo de duas pronoções ou duas vantagens ou uma promoção e uma vantagen, conforme a graduação ou posto que exerça, desde que pega reforma no prazo de noventa dias, a contar da data da presente lei.
 
-**Art. 30** - Incorpora-se a etapa de alinentação exclusiva mente aos proventos das praças e não se incorpora a gratificação de função aos proven tos do militar reformado.
+**Art. 3º** - Incorpora-se a etapa de alinentação exclusiva mente aos proventos das praças e não se incorpora a gratificação de função aos proven tos do militar reformado.
 
-**Art. 49** - Revogadas as disposições das leis ns. 569, de 10 de outubro de 1951, 969, de 22 de novembro de 1953, 3.248, de 2 de janeiro
+**Art. 4º** - Revogadas as disposições das leis ns. 569, de 10 de outubro de 1951, 969, de 22 de novembro de 1953, 3.248, de 2 de janeiro
 
 PUBLICADO NO D. OFICIAL DESTA BATA ≤ 1957 перели 26-8-67
 

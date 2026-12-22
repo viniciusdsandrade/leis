@@ -21,7 +21,7 @@ LEI N.° 4.618 , de 02 de agosto Cria cargos para instala ção da Comarca de S�
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Para a instalação e funcionamento da Comar ca de São Bento, criada pelo art. 39, da Lei n° 4.022, de 30 de novembro de 1978, ficam criados os seguintes cargos:
+**Art. 1º** - Para a instalação e funcionamento da Comar ca de São Bento, criada pelo art. 39, da Lei n° 4.022, de 30 de novembro de 1978, ficam criados os seguintes cargos:
 
 a) - um cargo de Juiz de Direito, símbolo PJ-1;
 
@@ -41,7 +41,7 @@ h) - um cargo de Contador e Partidor;
 
 i) - um cargo de Depositário Público Judicial.
 
-**Art. 29** - O atual Cartório do Registro Civil integra rá a nova Comarca, com as atribuições definidas no art. 213, letra "b",
+**Art. 2º** - O atual Cartório do Registro Civil integra rá a nova Comarca, com as atribuições definidas no art. 213, letra "b",
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 031 08 \_/1984 Dellara
 
@@ -49,4 +49,4 @@ E.P. GABINETE DO GOVERNADOR f1.2.
 
 LEI N° 4.618 DE 2 DE agosto DE 1984 do Código de Organização Judiciária do Estado, excluída a compe tência de tabelionato.
 
-**Art. 39** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 02 de agosto de 1984; 969 da Proclamação da República. WILSON LEITE PRAGA GOVERNADOR fauna e плінцвії. Luta Silvio Ramalho Secretário do Interior e Justiça
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 02 de agosto de 1984; 969 da Proclamação da República. WILSON LEITE PRAGA GOVERNADOR fauna e плінцвії. Luta Silvio Ramalho Secretário do Interior e Justiça

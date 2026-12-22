@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 411, de 16 de junho de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ..--—\_—
 
 LEI NQ 411 , DE 16 DE JUNHO DE 1992.
@@ -23,13 +25,13 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA , faço saber que a Assembléia Legislativa 
 
 **Art. 1°** - Ficam criados os cargos em comissão e funções gratificadas com os vencimentos mensais cor respondentes do Instituto de Terras e Colonização de Rondônia-ITERON, de conformidade com os anexos I e II a esta Lei.
 
-**Art. 29** - Fica incorporado ao venci\_ mento, o abono salarial concedido pela Lei nQ 346, de 12 de dezem bro de 1991, no valor de Cr$ 50.000,00 (cinqüenta mil cruzeiros).
+**Art. 2º** - Fica incorporado ao venci\_ mento, o abono salarial concedido pela Lei nQ 346, de 12 de dezem bro de 1991, no valor de Cr$ 50.000,00 (cinqüenta mil cruzeiros).
 
-Art. 3Q - As gratificações e os sa lários mencionados no art. 19, serão reajustados no mesmo período e Índices da Administração Direta do Estado.
+Art. 3º - As gratificações e os sa lários mencionados no art. 19, serão reajustados no mesmo período e Índices da Administração Direta do Estado.
 
-Art. 4Q - As despesas decorrentes da aplicação desta Lei, correrão ã conta da dotação orçamentária própria, suplementada, se ne&egsario.
+Art. 4º - As despesas decorrentes da aplicação desta Lei, correrão ã conta da dotação orçamentária própria, suplementada, se ne&egsario.
 
-**Art. 59** - Esta Lei entra em vigor na
+**Art. 5º** - Esta Lei entra em vigor na
 
 ^v
 
@@ -37,7 +39,7 @@ Art. 4Q - As despesas decorrentes da aplicação desta Lei, correrão ã conta d
 
 data de sua publicação, retroagindo seus efeitos a partir de 19 de fevereiro de 1992.
 
-**Art. 69** - Revogam-se as disposições em contrario
+**Art. 6º** - Revogam-se as disposições em contrario
 
 ilácio do Governo do Estado de Ron
 

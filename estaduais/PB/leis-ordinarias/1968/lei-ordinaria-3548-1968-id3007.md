@@ -35,7 +35,7 @@ PUSLY ND D. OFCIAL DESTA DATA Em. 131
 
 § 2ª - O Chefe do Poder Executivo, hos exercícios de 7969 e 1970, poderá abrir créditos especiais até o montante de Nor$6.000.000,00 (seis milhões de cruzeiros novos) para fins especificados nesta Lei.
 
-**Art. 38** - E o Poder Executivo autorizado a oferecer em garantia do principal e acessórios do empréstimo que vier a ser concedido pelo BNDE ao DER-BB para execução das obras de que trata o artigo 14, as cotas que couberem ao Estado no Fundo Rodoviário Nacional (FRN).
+**Art. 3º** - E o Poder Executivo autorizado a oferecer em garantia do principal e acessórios do empréstimo que vier a ser concedido pelo BNDE ao DER-BB para execução das obras de que trata o artigo 14, as cotas que couberem ao Estado no Fundo Rodoviário Nacional (FRN).
 
 **Parágrafo único** - Em decorrência do disposto neste artigo, fica o Chefe do Poder Executivo autorizado a outor - gar ao BNDE, procuração irrevogável para que receba e aplique,na amortização do principal e acessórios do financiamento, as cotas do Estado no Fundo Rodoviário NAcional.
 
@@ -45,4 +45,4 @@ PUSLY ND D. OFCIAL DESTA DATA Em. 131
 
 - 3-
 
-**Art. 60** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govérno do Estado da Paraíba, em João Pessoa, 11 de outubro de 1968; 800 da Proclamação da República.
+**Art. 6º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govérno do Estado da Paraíba, em João Pessoa, 11 de outubro de 1968; 800 da Proclamação da República.

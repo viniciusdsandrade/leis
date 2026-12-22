@@ -21,7 +21,7 @@ LEI N. 1.052, de 13 de abri1 Autoriza o Governo do Estado a conceder auxilio a S
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a presente Lei:
 
-**Art. 10** - Fica o Govêrno do Estado autorizado a conceder à Sociedade Beneficente "2 de Setembro", desta Capi - tal, o auxílio de ($ 3.600,00 (três mi1 e seiscentos cruzeiros) que poderá ser pago, mensalmente, na razão do duodécimo, ao Presiden te ou ao Tesoureiro da sociedade beneficiada.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder à Sociedade Beneficente "2 de Setembro", desta Capi - tal, o auxílio de ($ 3.600,00 (três mi1 e seiscentos cruzeiros) que poderá ser pago, mensalmente, na razão do duodécimo, ao Presiden te ou ao Tesoureiro da sociedade beneficiada.
 
 **Art. 29** - As despesas decorrentes da presente Le1, correrão à conta da verba 5 - Previdência e Assistência So cial do Orçamento do Estado para o exercício de 1954.
 

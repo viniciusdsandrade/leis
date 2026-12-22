@@ -191,7 +191,7 @@ II - desenvolver complementarmente os trabalhos de pesquisa, ex-
 
 ##### Seção IV Da Coordenação de Pesquisa, Extensão Rural e Cooperativismo
 
-**Art. 62** - A Coordenação de Pesquisa, Extensão Rural e Cooperativismo - compete:
+**Art. 6º** - A Coordenação de Pesquisa, Extensão Rural e Cooperativismo - compete:
 
 I - coordenar as atividades de pesquisa, extensão rural e coope rativismo no Estado;
 
@@ -203,7 +203,7 @@ tensão rural e cooperativismo no Estado;
 
 ##### Seção V Do Serviço de Execução de Programas e Projetos Agropecuários
 
-**Art. 78** - Ao Serviço de Execução de Planos, Programas e Projetos A- gropecuários compete executar os planos, programas e projetos definidos ' pelo planejamento.
+**Art. 7º** - Ao Serviço de Execução de Planos, Programas e Projetos A- gropecuários compete executar os planos, programas e projetos definidos ' pelo planejamento.
 
 ##### Seção VI Do Serviço de Classificação, Fiscalização, Exposições e Registros
 
@@ -225,7 +225,7 @@ VII - prover os centros produtores dos meios necessários para um adequado benef
 
 ##### Seção VII Dos Órgãos Regionais de Agricultura
 
-**Art. 99** - Os Órgãos Regionais de Agricultura reger-se-ão pelo que fôr disposto na legislação específica.
+**Art. 9º** - Os Órgãos Regionais de Agricultura reger-se-ão pelo que fôr disposto na legislação específica.
 
 #### CAPÍTULO IV DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
@@ -445,7 +445,7 @@ O GOVERNADOR DO ESTADO DO PIAUÍ No uso de suas atribuições legais, com fundam
 
 #### CAPÍTULO I FINALIDADE E COMPETENCIA
 
-**Art. 10** - A Secretaria da Agricultura tem por finalidade participar da for aulação e executar a política agrária, e de abastecimento do Estado, competindo-lhe :
+**Art. 1º** - A Secretaria da Agricultura tem por finalidade participar da for aulação e executar a política agrária, e de abastecimento do Estado, competindo-lhe :
 
 I - superintender, orientar, estimular, promover o regular as ativia des agro-pecuárias, compreendendo a produção animal e vegetal e as obras de engenharia rural;
 

@@ -21,7 +21,7 @@ LEI N. 575 de 13 de outubro de 19 51. Autoriza a abertura do crédito especial d
 
 O Governador do Estado da Paraíba, Paço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Govêrno do Estado autoriza do a abrir o crédito especial de l) 6 000 000,00 (seis milhões de crueiros), ou a realizar operação de crédito até a mesma importância, para os seguintes fins:
+**Art. 1º** - Fica o Govêrno do Estado autoriza do a abrir o crédito especial de l) 6 000 000,00 (seis milhões de crueiros), ou a realizar operação de crédito até a mesma importância, para os seguintes fins:
 
 a) cooperação com os municípios para melhoramentos que interessem aos planos gerais do Istado, principalmente em henefícios de ordem rural, aproveitando-se os re cursos distribuidos nela União de acôrdo com o parágrafo 49, item VI, do art. 15, da Constituição Federal - !| 3 700 000,00;
 
@@ -39,4 +39,4 @@ Publieado no DIÁRIO OFICIAL de 14 de corrente. SECRETARIA DO GOVÊRNO, 15-Outub
 
 f) cooperação para outros melhoramentos não especificados - $ 200 000,00.
 
-**Art. 22** - Terá a vigência de três exercíci os o crédito aberto pela presente lei, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em da João Pessoa, 13 de outubro de 1951; 63º da Proclamação Republica.
+**Art. 2º** - Terá a vigência de três exercíci os o crédito aberto pela presente lei, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em da João Pessoa, 13 de outubro de 1951; 63º da Proclamação Republica.

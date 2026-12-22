@@ -21,6 +21,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Govêrno do istado autorizado a conceder uma pensão de 023.000,00(três mil cruzeiros) mensais a Dª severi na Simões de Alverga, viúva do ex-funcionário público estadual , Edmundo Coêlho de Alverga.
 
-**Art. 29** - Fica, ignalmente, o Govêrno do istado autorizado a abrir o crédito especial necessário do atendimento da presente Lei, no exercício em curso.
+**Art. 2º** - Fica, ignalmente, o Govêrno do istado autorizado a abrir o crédito especial necessário do atendimento da presente Lei, no exercício em curso.
 
-**Art. 38** - isla Iei entrará em vigor na data de sua publica são, revogados as disposições em contrário. Paláci: do Govêrno do Estado da Paraíba, em João Pessoa, 23 de setembro de 1961; 722 da Proclamação da República.
+**Art. 3º** - isla Iei entrará em vigor na data de sua publica são, revogados as disposições em contrário. Paláci: do Govêrno do Estado da Paraíba, em João Pessoa, 23 de setembro de 1961; 722 da Proclamação da República.

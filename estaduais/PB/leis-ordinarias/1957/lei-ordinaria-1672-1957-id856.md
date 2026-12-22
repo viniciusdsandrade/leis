@@ -23,8 +23,8 @@ LEI N° 1.672, DE 19 DE MARÇO DE 1957. Considera de utilidade pública e subven
 
 O Presidente da Assembléia fas saber que o Poder legia lativo do Estado decreta e promlga a seguinte lei:
 
-**Art. 18** - É considerado de ut1lidade pública o servigo de Enfermagen Cruz Branca-Amarela, na paróquia de Bodoncongó, de Diocese de Campina Grande.
+**Art. 1º** - É considerado de ut1lidade pública o servigo de Enfermagen Cruz Branca-Amarela, na paróquia de Bodoncongó, de Diocese de Campina Grande.
 
-**Art. 28** - Fica o Poder Executivo autorizado a concedor ao Serviço Crus Branca-Amarela, uma subvenção anual de $ 48.000,00 (quarenta e oito nil cruzeiros), e a abrir o crédito especial neces sário à cobertura da despesa ora criada.
+**Art. 2º** - Fica o Poder Executivo autorizado a concedor ao Serviço Crus Branca-Amarela, uma subvenção anual de $ 48.000,00 (quarenta e oito nil cruzeiros), e a abrir o crédito especial neces sário à cobertura da despesa ora criada.
 
-**Art. 38** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléla Legislativa do Istado da Paraíba, 19 de Março de 1957. Raus tamandy a Punk PRESIDENTE 28 SECRETÁRIO PUBLICADA D.I. DE 22-Março-1957
+**Art. 3º** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléla Legislativa do Istado da Paraíba, 19 de Março de 1957. Raus tamandy a Punk PRESIDENTE 28 SECRETÁRIO PUBLICADA D.I. DE 22-Março-1957

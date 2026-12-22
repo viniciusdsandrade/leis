@@ -29,11 +29,11 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Ficam os shoppings centers e restaurantes estabelecidos no Estado da Paraíba obrigados a reservarem, no mínimo, 5% (cinco por cento) de seus lugares para uso exclusivo de idosos, gestantes e pessoas com necessidades especiais.
+**Art. 1º** Ficam os shoppings centers e restaurantes estabelecidos no Estado da Paraíba obrigados a reservarem, no mínimo, 5% (cinco por cento) de seus lugares para uso exclusivo de idosos, gestantes e pessoas com necessidades especiais.
 
 **Parágrafo único.** Os lugares reservados para o cumprimento ao disposto nesta Lei deverão ser identificados por alguma característica que os diferencie dos assentos destinados ao público em geral.
 
-**Art. 20** Os estabelecimentos alcançados pela presente
+**Art. 2º** Os estabelecimentos alcançados pela presente
 
 Lei deverão, de igual forma, adaptarem-se para o acesso e uso por usuários com necessidades especiais.
 

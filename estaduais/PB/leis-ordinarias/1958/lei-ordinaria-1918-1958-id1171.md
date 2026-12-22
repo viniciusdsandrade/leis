@@ -23,13 +23,13 @@ GOVERNO DA PARAIBA LEl N. 1 918 de 27 de Dezembro de 19 58 Autoriza a instalaç�
 
 **Art. 3°** - ... (VETADO).
 
-**Art. 49** - ... (VETADO).
+**Art. 4º** - ... (VETADO).
 
 **Art. 5º** - Logo permitam as finanças do Estado, as classes de aula previstas nesta Lei, constituirão o Ginásio Estadual "Peregri no de Carvalho".
 
-**Art. 69** - Para ocorrer às despesas com a instalação das clag ses de aula, ficá o Govêrno do Estado autorizado a abrir crédito até a$ 300.000,00 (trezentos mil cruzeiros), ficando elevada a verba "Gra tificação de Magistério", do Colégio Estadual de João Pessoa, de C$.. 200.000,00 (duzentos mil cruzeiros) e a de "Funções Gratificadas", de $ 40.800,00 (quarenta mil e oitocentos cruzeiros).
+**Art. 6º** - Para ocorrer às despesas com a instalação das clag ses de aula, ficá o Govêrno do Estado autorizado a abrir crédito até a$ 300.000,00 (trezentos mil cruzeiros), ficando elevada a verba "Gra tificação de Magistério", do Colégio Estadual de João Pessoa, de C$.. 200.000,00 (duzentos mil cruzeiros) e a de "Funções Gratificadas", de $ 40.800,00 (quarenta mil e oitocentos cruzeiros).
 
-**Art. 79** - Esta Lei entrará em vigor na data de sua publicação, revogadas aé disposições em contrario. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 27 de dezembo de 1958; 70º da Proclamação da República. euTo SPN
+**Art. 7º** - Esta Lei entrará em vigor na data de sua publicação, revogadas aé disposições em contrario. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 27 de dezembo de 1958; 70º da Proclamação da República. euTo SPN
 
 PUBLICADO AO 1.C. LESTA TAIA - / 1958 Em 28/ +2
 

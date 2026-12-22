@@ -23,7 +23,7 @@ O GOYERNADORDO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** As casas de shows, boates, bares, salões de festas e estabelecimentos afms, em todo o território do Estado da Paraíba, ficam obrigadas a exibir, em suas dependências, advertência sobre o perigo da associação de ingestão de bebida alcoólica e direção no trânsito.
+**Art. 1º** As casas de shows, boates, bares, salões de festas e estabelecimentos afms, em todo o território do Estado da Paraíba, ficam obrigadas a exibir, em suas dependências, advertência sobre o perigo da associação de ingestão de bebida alcoólica e direção no trânsito.
 
 **Parágrafo único.** A exibição das advertências de que trata o caput deste artigo deverá ser educacional e exibida através de sistema de áudio, vídeo (quando houver) e/ou cartazes afixados nos locais próximos ao da venda e distribuição de bebidas alcoólicas.
 

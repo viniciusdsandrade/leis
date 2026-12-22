@@ -21,15 +21,15 @@ LEI N.° 4.947 , de 19 de agosto Concede abono provisório a servidores estaduai
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Aos servidores civis, ativos ou inativos, da Administração Direta do Poder Executivo, dos Poderes Legislativo e Judiciário e do Tribunal de Contas do Estado, que percebam vencimento, salário ou provento igual ou inferior à quantia de 2.435,00 (dois mil e quatrocentos e trinta e cinco cruzados) é concedido abono provisório corres pondente a 20% (vinte por cento) do respectivo vencimento, salário ou pro vento.
+**Art. 1º** - Aos servidores civis, ativos ou inativos, da Administração Direta do Poder Executivo, dos Poderes Legislativo e Judiciário e do Tribunal de Contas do Estado, que percebam vencimento, salário ou provento igual ou inferior à quantia de 2.435,00 (dois mil e quatrocentos e trinta e cinco cruzados) é concedido abono provisório corres pondente a 20% (vinte por cento) do respectivo vencimento, salário ou pro vento.
 
 Parágrafo Único - Aos servidores que percebam vencimento, salário ou provento superior à quantia mencionada no "caput" deste artigo é concedida uma complementação, sob a forma de abono provisório, até atin gir o valor de CZ$ 2.922,00 (dois mil e novecentos e vinte e dois cruza - dos) a soma do respectivo vencimento, salário ou provento e do abono de que trata esta Lei.
 
-**Art. 29** - O abono ora concedido não servirá de base para o cálculo de nenhuma outra vantagem percebida pelo servidor e será absorvido quando do reajuste geral dos servidores do Estado.
+**Art. 2º** - O abono ora concedido não servirá de base para o cálculo de nenhuma outra vantagem percebida pelo servidor e será absorvido quando do reajuste geral dos servidores do Estado.
 
-**Art. 39** - Os efeitos financeiros desta Lei serão devidos a partir de 19 de agosto de 1987.
+**Art. 3º** - Os efeitos financeiros desta Lei serão devidos a partir de 19 de agosto de 1987.
 
-**Art. 49** - Revogadas as disposições em contrário, esta Lei entra
+**Art. 4º** - Revogadas as disposições em contrário, esta Lei entra
 
 PUBLICADO NO D. OFICIAL DESTA DATA 786 80 01
 

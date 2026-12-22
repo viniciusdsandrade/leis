@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 503, de 20 de julho de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 «OM-4M.Í
 
 LEI NQ 503 , DE 20 DE JULHO DE 1993.
@@ -21,13 +23,13 @@ Altera as alíquotas da Taxa Florestal, instituídas na Tabela I, da Lei nQ 194,
 
 W 0 GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-Art. 1Q - As alíquotas da Taxa Florejs tal instituídas na Tabela I, Grupos de Espécie I, II, III e IV da
+Art. 1º - As alíquotas da Taxa Florejs tal instituídas na Tabela I, Grupos de Espécie I, II, III e IV da
 
 Lei nQ 194, de 28 de dezembro de 1987 e alteradas através da Lei nQ 451, de 23 de dezembro de 1992, passam a vigorar conforme Anexo Oni co a esta Lei.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 Palácio do Governo do Estado de Rondo nia, em 20 de julho de 1993y\ 105Q da Repi
 

@@ -21,10 +21,10 @@ LEI N. 2.728 de 2 de JANEIRO de 19 62 Autoriza o Govêrno do Estado a conceder u
 
 O Governador do Estado da Paraíba: va. Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado a con ceder uma pensao mensal de 0$5.000,00(cinco mil cruzeiros), a D. Maria do Carmo Porto Paiva, viúva do ex-Juiz de Direito Ma noel Simplício Paiva e a seu filho (incapaz) Egberto Porto Pai va.
+**Art. 1º** - Fica o Poder Executivo autorizado a con ceder uma pensao mensal de 0$5.000,00(cinco mil cruzeiros), a D. Maria do Carmo Porto Paiva, viúva do ex-Juiz de Direito Ma noel Simplício Paiva e a seu filho (incapaz) Egberto Porto Pai va.
 
-**Art. 22** - Para ocorrer às despesas com a execução da presente Lei, no exercício em curso, fica o Govêrno do Estado autorizado a abrir o crédito especial até a importância de C$60.000,00(sessenta mil cruzeiros).
+**Art. 2º** - Para ocorrer às despesas com a execução da presente Lei, no exercício em curso, fica o Govêrno do Estado autorizado a abrir o crédito especial até a importância de C$60.000,00(sessenta mil cruzeiros).
 
-**Art. 32** - Esta Lei entrará em vigor na data sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de janeiro de 1962; 732 da Proclamação da Repúbli ca. Sedia
+**Art. 3º** - Esta Lei entrará em vigor na data sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de janeiro de 1962; 732 da Proclamação da Repúbli ca. Sedia
 
 PEDUCADO NO D.O Im 3/ 1

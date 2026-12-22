@@ -21,7 +21,7 @@ LEI N. 3.342 , de 18 de Junho de 19 65. Cria e transforma cargos na Secretaria d
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Ficam transformados na Secretaria de Estado da Administração Geral, incluídos entre os isolados de provimento 9 fetivo do quadro Permanente do Estado, os seguintes cargos.
+**Art. 1º** - Ficam transformados na Secretaria de Estado da Administração Geral, incluídos entre os isolados de provimento 9 fetivo do quadro Permanente do Estado, os seguintes cargos.
 
 I - O atual cargo de Diretor da Divisão de Pessoal do DSP, que passa a denominar-se, Diretor da Divisão de Normas, Di - reitos e Deveres, símbolo CD-1, lotado no Departamento Central d e Pessoal.
 
@@ -37,9 +37,9 @@ IV - O atual cargo de Diretor do Serviço de Documentação do DSP, que passa de
 
 **Parágrafo único** - O cargo de Diretor do Departamento Central de Documentação, só poderá ser provido por pessoa, portadora de Curso Universitário e Curso Especializado ou conhecimentos de Arquivística, experiência administrativa e competência notória, f1 - cando por estas razões incluído entre os cargos técnicos.
 
-**Art. 20** - Fica transferido na Secretaria de Estado da Administração Geral, o cargo de Diretor da Divisão de Selerão e Aperfeiçoamento, isolado de provimento efetivo, do quadro Permanente do Estado, símbolo CD-1, do extinto DSP para o Departamento Central de Pessoal.
+**Art. 2º** - Fica transferido na Secretaria de Estado da Administração Geral, o cargo de Diretor da Divisão de Selerão e Aperfeiçoamento, isolado de provimento efetivo, do quadro Permanente do Estado, símbolo CD-1, do extinto DSP para o Departamento Central de Pessoal.
 
-**Art. 32** - Ficam criados 2 cargos de Sub-Procurador Jurídico, isolados de provimento efetivo, simbolo PJ-5, lotados na Secretaria de Estado da Administração Geral. Parágrafo Unico - São extensivos ao Sub-Procurador os direitos e vantagens concedidos, por lei aos Procuradores Jurídicos das Secretarias de Estado.
+**Art. 3º** - Ficam criados 2 cargos de Sub-Procurador Jurídico, isolados de provimento efetivo, simbolo PJ-5, lotados na Secretaria de Estado da Administração Geral. Parágrafo Unico - São extensivos ao Sub-Procurador os direitos e vantagens concedidos, por lei aos Procuradores Jurídicos das Secretarias de Estado.
 
 **Art. 49** - Ficam criados no quadro Permanente do Estado, com lotação fixada no Departamento Central de Planejamento Administrativo da Secretaria de Estado da Administracão Geral, os seguintes cargos:
 
@@ -129,7 +129,7 @@ a) 1 cargo de Auxiliar de Escritório, nível... F-2.
 
 b) 2 cargos de Contínuo, nível F-1.
 
-**Art. 82** - Ficam criados no quadro Permanente do Estado, com lotação fixada no Departamento Central de Documentação da Secretaria de Estado de Administração Geral, os seguintes cargos:
+**Art. 8º** - Ficam criados no quadro Permanente do Estado, com lotação fixada no Departamento Central de Documentação da Secretaria de Estado de Administração Geral, os seguintes cargos:
 
 I - Cargos incluídos na tabela dos isolados de provimento efetivo:
 

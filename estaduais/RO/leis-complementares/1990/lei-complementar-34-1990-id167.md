@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 34, de 28 de junho de 1990
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 LEI COMPLEMENTAR N° 34, DE 28 DE JUNHO DE 19 90.
@@ -23,13 +25,13 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 Lei Complementar:
 
-Art. 1Q - Os servidores das categorias funcionais Agente de Rádio-Telecomunicação, Auxiliar de Agente de Rá dio-Telecomunicação e Técnico em Telecomunicações do Grupo Ocupacio nal Outras Atividades de Nível Médio, pertencente ao quadro de servi\_ dores do Estado e lotados até a promulgação da Lei Complementar nQ 23, de 11 de janeiro de 1988, na Secretaria de Estado da Segurança Pu blica, passam a pertencer a categoria funcional de Agente de Telecomu nicações, do Grupo Ocupacional Polícia Civil, na lã Classe.
+Art. 1º - Os servidores das categorias funcionais Agente de Rádio-Telecomunicação, Auxiliar de Agente de Rá dio-Telecomunicação e Técnico em Telecomunicações do Grupo Ocupacio nal Outras Atividades de Nível Médio, pertencente ao quadro de servi\_ dores do Estado e lotados até a promulgação da Lei Complementar nQ 23, de 11 de janeiro de 1988, na Secretaria de Estado da Segurança Pu blica, passam a pertencer a categoria funcional de Agente de Telecomu nicações, do Grupo Ocupacional Polícia Civil, na lã Classe.
 
 **Art. 2°** - O Poder Executivo regulamenta rá a presente Lei Complementar, no prazo de 30 ( trinta ) dias, após a sua publicação.
 
-**Art. 35** - Esta Lei Complementar entra em vigor na data de sua publicação.
+**Art. 3º** - Esta Lei Complementar entra em vigor na data de sua publicação.
 
-Art. 4Q - Revogam-se as disposições em contrário.
+Art. 4º - Revogam-se as disposições em contrário.
 
 Palácio do Governo do Estado de Rondo
 

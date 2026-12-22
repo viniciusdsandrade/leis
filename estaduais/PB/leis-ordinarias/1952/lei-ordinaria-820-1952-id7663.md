@@ -49,7 +49,7 @@ c) - Das diárias a que se refere o art. 3º da Lei nº 289, de 23 de Dezembro d
 
 **Art. 5º** - São fixados: em 1.000,00 o funeral de oficiais; C$ 800,00 de sub-tenentes e sargentos; e, Cr$ 500,00 das praças, quando reformadas. - Com o funeral dos cabos e soldados do ser - viço ativo poderá ser despendida a quantia de 0r$ 500,00.
 
-**Art. 62** - Fica estabelecida a etapa de G$ 12,00 para as praças, podendo o Comando Geral aumentá-la ou diminuí-la no segundo semestre, conforme a alta ou baixa dos gêneros alimentícios , sem, entretanto, aumentar os vencimentos.
+**Art. 6º** - Fica estabelecida a etapa de G$ 12,00 para as praças, podendo o Comando Geral aumentá-la ou diminuí-la no segundo semestre, conforme a alta ou baixa dos gêneros alimentícios , sem, entretanto, aumentar os vencimentos.
 
 **Art. 7º** - Revogam-se as disposiçoes em contrário. Joao Pessoa, 7 de novembro de 1952; 64º da Proclama çao da Re pública. JOSÉ AMÉRICO Osías Nacre Gomes (Publicada no"Diário Oficial" de
 

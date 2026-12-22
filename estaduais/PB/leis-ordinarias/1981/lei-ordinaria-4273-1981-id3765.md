@@ -55,7 +55,7 @@ f1. 3.
 
 II - Em comissão, quando se tratar de cargo isola do ou em virtude de Lei, assim deva ser provido.
 
-**Art. 68** - O provimento para cargos efetivos far- -se-ā através de concurso público para preenchimento de vagas existentes em classes iniciais de categorias funcionais.
+**Art. 6º** - O provimento para cargos efetivos far- -se-ā através de concurso público para preenchimento de vagas existentes em classes iniciais de categorias funcionais.
 
 **§ 1º** - E condição essencial para a nomeação pos - suir o candidato o diploma de Formação Policial ministrado na Academia de Polícia Civil do Estado da Paraíba, ou congenere.
 

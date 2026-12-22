@@ -19,6 +19,6 @@ ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA JOÃO PESSOA, P.B. IEI N8 964, DE 16 DE
 
 O Presidente da Assembléia fas saber que o Poder Legiala- tivo do Estado decreta • promulga a seguinte Leis
 
-**Art. 18** - Fica o Govêro do Estado autorizado e conceder a menor Maria da Penha Diniz, filha do ex-soldado de Policia Mi11 - tar do Estado João Gomos da §11va, a pensão mensal de ($ 500,00 (941 nhentos cruzeiros).
+**Art. 1º** - Fica o Govêro do Estado autorizado e conceder a menor Maria da Penha Diniz, filha do ex-soldado de Policia Mi11 - tar do Estado João Gomos da §11va, a pensão mensal de ($ 500,00 (941 nhentos cruzeiros).
 
-**Art. 28** - Fica ainda o Govêrno de Estado autorizado • a brir o crédito necessário para ocorrer às despesas da presente lei, a qual entrará en vigor na data de sua publieação, revogadas as dia posições en contrário. Paço da Assembléia Legislativa do Batado de Paraiba, 16 de Novembro de 1953• Vititiane leita Cabule PRESIDENTE topolan Madon da Valuga 18 SECRETARIO Lina 20 SECRETÁRIO (Publicado no DIÁRIO DA ASSEMBISTA de 25-novembro-1953)
+**Art. 2º** - Fica ainda o Govêrno de Estado autorizado • a brir o crédito necessário para ocorrer às despesas da presente lei, a qual entrará en vigor na data de sua publieação, revogadas as dia posições en contrário. Paço da Assembléia Legislativa do Batado de Paraiba, 16 de Novembro de 1953• Vititiane leita Cabule PRESIDENTE topolan Madon da Valuga 18 SECRETARIO Lina 20 SECRETÁRIO (Publicado no DIÁRIO DA ASSEMBISTA de 25-novembro-1953)

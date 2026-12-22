@@ -23,11 +23,11 @@ Dá novos valores aos níveis de vencimento das Categorias Funcionais, do Gru po
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - os níveis de vencimento das Categorias Funcionais do Grupo Ocupacional Serviços de Saúde, Código SSA - 1200 pa~ sam a ter os valores constantes do Anexo único, Tabelas 1 a 4, a esta Lei.
+**Art. 1º** - os níveis de vencimento das Categorias Funcionais do Grupo Ocupacional Serviços de Saúde, Código SSA - 1200 pa~ sam a ter os valores constantes do Anexo único, Tabelas 1 a 4, a esta Lei.
 
-**Art. 29** - os ocupantes de Funções Permanentes do Quadro Especial da Lei Complementar n9 25/81, e os contratados pelo regime da Consolidação das Leis do Trabalho (CLT) farão jus a salário básico em valor idêntico ao vencimento inicial das Categorias Funcionais do Grupo Serviços de Saúde com as quais guardem identidade de nomenclatura.
+**Art. 2º** - os ocupantes de Funções Permanentes do Quadro Especial da Lei Complementar n9 25/81, e os contratados pelo regime da Consolidação das Leis do Trabalho (CLT) farão jus a salário básico em valor idêntico ao vencimento inicial das Categorias Funcionais do Grupo Serviços de Saúde com as quais guardem identidade de nomenclatura.
 
-**Art. 39** - Ficam transformados em: I - Auxiliar de Radiologia, Código SSA-1233, os atuais titulares do cargo de Operador de Raios X, da sistemática de classificação de cargos da Lei n9 3625/70;
+**Art. 3º** - Ficam transformados em: I - Auxiliar de Radiologia, Código SSA-1233, os atuais titulares do cargo de Operador de Raios X, da sistemática de classificação de cargos da Lei n9 3625/70;
 
 II - Agente de Saúde, Código SSA-1241, os atuais titulares dos cargos de Atendente; Guarda-Sanitário e de Visitador Sanitário, da sistemática de classificação de cargos da Lei n9 3625/70;
 
@@ -43,13 +43,13 @@ III - Auxiliar de Laboratórios Médicos, Código SSA-1232 os atuais titulares d
 
 IV - Técnico de Laboratórios Médicos, Código SSA-1222, os atuais titulares do cargo de Técnico de Laboratório, da sistemática de classificação de cargos da Lei n9 3625/70.
 
-**Art. 49** - Ficam transpostos para o cargo de Auxiliar de Enfermagem, Código SSA-1231, os atuais titulares do cargo de Auxiliar de Enfermagem, da sistemática de classi ficação de cargos da Lei n9 3625/70.
+**Art. 4º** - Ficam transpostos para o cargo de Auxiliar de Enfermagem, Código SSA-1231, os atuais titulares do cargo de Auxiliar de Enfermagem, da sistemática de classi ficação de cargos da Lei n9 3625/70.
 
-**Art. 59** - Os servidores classificado s por esta Lei deverão apostilar os seus títulos na Secretaria da Administraçã o.
+**Art. 5º** - Os servidores classificado s por esta Lei deverão apostilar os seus títulos na Secretaria da Administraçã o.
 
-**Art. 69** - Esta Lei entra em vigor na data de sua publicação, retroagindo os seus efeitos financeiros a 19 de fevereiro de 1990.
+**Art. 6º** - Esta Lei entra em vigor na data de sua publicação, retroagindo os seus efeitos financeiros a 19 de fevereiro de 1990.
 
-**Art. 79** - Revogam-se as disposições em contrário.
+**Art. 7º** - Revogam-se as disposições em contrário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 26 de março de 1990; 1029 da Proclamação da República.
 

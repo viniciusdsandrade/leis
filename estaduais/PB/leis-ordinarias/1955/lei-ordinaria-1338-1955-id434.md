@@ -19,6 +19,6 @@ ESTADO DA PARAÍBA ASSEMBLEIA LEGISLATIVA João Pessoa, P. B. IBI NO 1.538, DE 1
 
 O Presidente da Assembléia fas saber que o Poder Legislativo do Estado decreta • promulga a seguinte Leis
 
-**Art. 18** - Fica elevada de C$ 60.000,00 (sensata mil cruzeiros) para @$ 120.000,00 (cento • sinte mil cruseires), a rubranção concedida pola La1 n$ 68, de 9/22/47, à Associação- de Proteção e Assistência à Infância, de Campina Grande.
+**Art. 1º** - Fica elevada de C$ 60.000,00 (sensata mil cruzeiros) para @$ 120.000,00 (cento • sinte mil cruseires), a rubranção concedida pola La1 n$ 68, de 9/22/47, à Associação- de Proteção e Assistência à Infância, de Campina Grande.
 
-**Art. 28** - É aberto o crédito espoolal de th auto 20.000,00 (vinte n11 cruzeiros), para ocorrer às despesas desta Le1, no corrente exerefeio. Art, 38 - Revogan-se as disposições em contré - rio. Paço da Assembléia Legislativa do Estado da Pa raíba, 18 de Novembro de 1955. Ramin Fernand dana te PRESIDENTE Selenia gementelone 18 SECRETA TO 28 SECRETÁRIO (Publ1cado no DIÁRIO DO PODER IEGISLATIVO de 22-novembro-1955)
+**Art. 2º** - É aberto o crédito espoolal de th auto 20.000,00 (vinte n11 cruzeiros), para ocorrer às despesas desta Le1, no corrente exerefeio. Art, 38 - Revogan-se as disposições em contré - rio. Paço da Assembléia Legislativa do Estado da Pa raíba, 18 de Novembro de 1955. Ramin Fernand dana te PRESIDENTE Selenia gementelone 18 SECRETA TO 28 SECRETÁRIO (Publ1cado no DIÁRIO DO PODER IEGISLATIVO de 22-novembro-1955)

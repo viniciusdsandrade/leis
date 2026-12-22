@@ -167,7 +167,7 @@ II - Entidade de Administração Indireta: 1 - Instituto de Assistência e Previ
 
 ##### Seção I • Do Gabinete do Diretor
 
-**Art. 82** - Ao Gabinete do Diretor, compete:
+**Art. 8º** - Ao Gabinete do Diretor, compete:
 
 I - prestar assistência ao titular do Departamento em suas ta refas administrativas;
 
@@ -181,7 +181,7 @@ V - coordenar as relações administrativas do Departamento com os Podéres do E
 
 ##### Seção II Do Serviço Médico
 
-**Art. 99** - Ao Serviço Médico compete:
+**Art. 9º** - Ao Serviço Médico compete:
 
 I - realizar inspeções e exames de saúde dos funcionários públicos civís, emitindo atestados, laudos e pareceres relativos as condições - físicas e mentais do servidor, para fins de ingresso no serviço público, l1- cenças e outras finalidades;
 

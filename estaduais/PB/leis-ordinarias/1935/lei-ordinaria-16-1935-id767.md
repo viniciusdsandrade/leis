@@ -33,7 +33,7 @@ Art. 6." — O Departamento de Educação manter se-á com as verbas consignadas
 
 **Art. 8.°** — O Governo subvencionará as escolas particulares elemen" tares e rudimentares, desde que venham funcionando regularmente pelo espaço de um anno, sejam regidas por normalistas diplomados ou por pessoas outras, a juizo do Departamento de Educação, e que ensinem, gratuitamente, 10% dos seus alumnos. § Unico. — Subvencionará tambem escolas protissionaes e ruracs, desde que sejam regidas por technicos diplomados, observadas as demais condições deste artigo. DISPOSIÇÕES GERAES
 
-**Art. 99** — Só poderão ser nomeados professores, os normalistas diplomados e só haverá promoção para a entrancia immediata. § Unico. — Na falta de normalistas o Governo poderá nomear, interinamente, pessôas habilitadas em concurso.
+**Art. 9º** — Só poderão ser nomeados professores, os normalistas diplomados e só haverá promoção para a entrancia immediata. § Unico. — Na falta de normalistas o Governo poderá nomear, interinamente, pessôas habilitadas em concurso.
 
 **Art. 10** — Em cada municipio será transformada uma das escolas existentes em escola rural, que terá como regente uma professora norma lista, com estagio na Escola Rural Modêlo.
 

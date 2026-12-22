@@ -25,11 +25,11 @@ dências correlatas.
 
 O GOVERNADOR DO ESTADO DA PARA1BA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 19** - As prestações vincendas de mutuários do Instituto de Previdência do Estado da Rlraíba - IPEP - cujos valores sao de cobranças antieconômic a,são isentas de pagamento. Parágrafo Onico - O IPEP disciplinará os critérios para determinar a antieconomic idade das prestações.
+**Art. 1º** - As prestações vincendas de mutuários do Instituto de Previdência do Estado da Rlraíba - IPEP - cujos valores sao de cobranças antieconômic a,são isentas de pagamento. Parágrafo Onico - O IPEP disciplinará os critérios para determinar a antieconomic idade das prestações.
 
-**Art. 29** - O IPEP adotará providências para a fiel execução desta Lei, e para a liberação das escrituras dos imóveis alcançados por seus efeitos.
+**Art. 2º** - O IPEP adotará providências para a fiel execução desta Lei, e para a liberação das escrituras dos imóveis alcançados por seus efeitos.
 
-**Art. 39** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 19 de novembro de 1994.
+**Art. 3º** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 19 de novembro de 1994.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 25 de novembro de 1994; 1069 da Proclamação da República.
 

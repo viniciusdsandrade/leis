@@ -65,7 +65,7 @@ c) Terreno devidamente Registrado no Livro 2-AA, do Registro Geral de Imóveis d
 
 **Art. 4°** - É o Poder Executivo autorizado a doar ao Instituto de Previdência do Estado - IPEP as áreas de terras descritas no inciso II, alíneas "a e b" do art. 1°, desta Lei, visando a regulamentação das Unidades Habitacionais ali construídas.
 
-**Art. 50** - Esta Lei entrará em vigor na data de sua publicação.
+**Art. 5º** - Esta Lei entrará em vigor na data de sua publicação.
 
 **Art. 6°** - Revogam-se as disposições em contrário.
 

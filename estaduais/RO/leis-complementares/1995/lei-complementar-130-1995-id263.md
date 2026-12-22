@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 130, de 19 de junho de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 l·
 
 .J... €.~)~~\ ".,.:':.~.':"-J;;' ~ ,....•... !\r ".'~4:.\_~~::;'-:\_. ~~ GOVERNO DO ESTADO DE RONDÔNIA
@@ -25,9 +27,9 @@ Institui a Gratificação de Produ tividade de Regência de Sala de Aula para se
 
 O GOVERNADOR DO ESTADO DE RONDONIA, fa ço saber que a Assembléia Legis1ativa decreta e eu sanciono a se guinte Lei Complementar:
 
-Art. 1Q - Fica instituída a Gratifica çao de Produtividade de Regência de Sala de Aula, devida aos ocu pantes do Grupo Ocupaciona1 - Magistério, no exercício das ativi dades de regência de sala de aula.
+Art. 1º - Fica instituída a Gratifica çao de Produtividade de Regência de Sala de Aula, devida aos ocu pantes do Grupo Ocupaciona1 - Magistério, no exercício das ativi dades de regência de sala de aula.
 
-Art. 2Q - Farão jus, ainda, à gratificaçao instituída no artigo anterior, os ocupantes de cargo efeti vo no Grupo Ocupaciona1 - Magistério que exerçam atividades do car go de Especialista em Administração Escolar, Especialista em Ori entação Escolar, Especialista em Supervisão Escolar, Especialista em Inspeção Escolar e Especialista em Planejamento Educacional.
+Art. 2º - Farão jus, ainda, à gratificaçao instituída no artigo anterior, os ocupantes de cargo efeti vo no Grupo Ocupaciona1 - Magistério que exerçam atividades do car go de Especialista em Administração Escolar, Especialista em Ori entação Escolar, Especialista em Supervisão Escolar, Especialista em Inspeção Escolar e Especialista em Planejamento Educacional.
 
 § lQ - V E T A D O.
 
@@ -35,7 +37,7 @@ Art. 2Q - Farão jus, ainda, à gratificaçao instituída no artigo anterior, os
 
 § 3Q VETADO
 
-Art. 3Q - Os servidores referidos no •••• artigo lQ farão jus a produtividade no grau máximo quando:
+Art. 3º - Os servidores referidos no •••• artigo lQ farão jus a produtividade no grau máximo quando:
 
 I - em gozo de férias;
 
@@ -51,9 +53,9 @@ v - em gozo de licença para tratamento de saúde.
 
 **Parágrafo único** - V E T A D O.
 
-**Art. 40** - Os servidores afastados das atividades específicas do magistério nao perceberão a Gratifica ção de produtividade de Regência de Sala de Aula.
+**Art. 4º** - Os servidores afastados das atividades específicas do magistério nao perceberão a Gratifica ção de produtividade de Regência de Sala de Aula.
 
-**Art. 50** - A Gratificação instituída por esta Lei Complementar corresponderá ao valor dos pontos obtidos no mês, limitados aos quantitativos máximos abaixo discriminados computados à razão de R$ 0,98 (noventa e oito centavos) por ponto:
+**Art. 5º** - A Gratificação instituída por esta Lei Complementar corresponderá ao valor dos pontos obtidos no mês, limitados aos quantitativos máximos abaixo discriminados computados à razão de R$ 0,98 (noventa e oito centavos) por ponto:
 
 r - 540 (quinhentos e quarenta) pontos para os professores de 10 e 20 Graus e para os Especialistas em Educação, referidos .no artigo 20;
 

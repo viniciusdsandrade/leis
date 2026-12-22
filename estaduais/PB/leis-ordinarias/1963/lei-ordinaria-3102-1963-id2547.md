@@ -23,7 +23,7 @@ Cria o município de Nova Palmeira e dá outras pr~ vidências.
 
 o GOVERNAOOR DO ESTADO DA PARAIBA, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica criado o municlpio de Nova Palmeira, des -
+**Art. 1º** - Fica criado o municlpio de Nova Palmeira, des -
 
 membrado do município de Pedra Lavrada.
 
@@ -33,7 +33,7 @@ ido pelo território do distrito de igual nome, com os mesmos limites que a êst
 
 foi estabelecido pela lei que criou o Distrito Judiciário.
 
-**Art. 29** - As eleições para Prefeito, Vice-Prefeito e Vere-
+**Art. 2º** - As eleições para Prefeito, Vice-Prefeito e Vere-
 
 adores, realizar-se-ão em data designada pelo Tribunal Regional Eleitoral, de
 
@@ -43,7 +43,7 @@ acôrdo com a Legislação em vigor.
 
 à câmara Municipal do município ora criado.
 
-**Art. 39** - Fica extinto o Subcomissariado de Polícia do anti
+**Art. 3º** - Fica extinto o Subcomissariado de Polícia do anti
 
 go distrito de Nova Palmeira e criado em seu lugar o Comissariado de PolÍcia
 
@@ -51,7 +51,7 @@ do munic{pio de Nova Palmeira, ora criado, com os respectivos suplentes na
 
 forma da lei vigente.
 
-**Art. 49** - Para ocorrer às despesas com a execução da pr~
+**Art. 4º** - Para ocorrer às despesas com a execução da pr~
 
 ) ~\_ ;\ :\ b J, ;,
 
@@ -63,7 +63,7 @@ sente Lei. fica o Poder Executivo autorizado a abrir um crédito especial até a
 
 importância de Cr$ 300.000,00 (trezentos mil cruzeiros).
 
-**Art. 59** - Esta Lei entrará em vigor na data de sua public~
+**Art. 5º** - Esta Lei entrará em vigor na data de sua public~
 
 çao, devendo a instalação ocorrer com a posse do Prefeito, Vice-Prefeito e V~.
 

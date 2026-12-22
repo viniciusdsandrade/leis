@@ -19,8 +19,8 @@ ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA João Pessoa, Pb. IEI N° 1.584, DE 7 D
 
 O Presidente da Assembléia fas saber que o Poder Legia lativo do Estado decreta e promulga a seguinte Leis
 
-**Art. 10** - É concedida à Associação de Proteção e Assia tência à Maternidade e à Infância "Wenceslau Lopes", de Piancó o auxi 110 de (; 200.000,00 (duzentos m11 cruzeiros), destinado a aJudar construção da sua Maternidade e do seu Posto de Puericultura.
+**Art. 1º** - É concedida à Associação de Proteção e Assia tência à Maternidade e à Infância "Wenceslau Lopes", de Piancó o auxi 110 de (; 200.000,00 (duzentos m11 cruzeiros), destinado a aJudar construção da sua Maternidade e do seu Posto de Puericultura.
 
-**Art. 20** - Fica o Chefe do Poder Executivo Estadual au torizado a atrir o crédito especial necessário para a execução da pre sente Lel, em dois exercícios.
+**Art. 2º** - Fica o Chefe do Poder Executivo Estadual au torizado a atrir o crédito especial necessário para a execução da pre sente Lel, em dois exercícios.
 
-**Art. 30** - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 7 de Novembro de 1956. Remen brante de Dente PRESIDENTE Seus a tratal • SECRETABIO 21 SECRETÁRIO
+**Art. 3º** - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 7 de Novembro de 1956. Remen brante de Dente PRESIDENTE Seus a tratal • SECRETABIO 21 SECRETÁRIO

@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a suspender, nos meses de ... (VETADO) e dezembro do corrente exercício, con exceção dos re lativos ao prêmio de seguro, os descontos em fôlhas de pagamento de vencimen tos dos servidores públicos estaduais, destinados ao Montepio do Estado da Paraíba.
 
-**Art. 29** - No mês de janciro de 1962, os referidos descontos se rão restabelecidos, não podendo o Montepio do Estado da Paraíba cobrar sô - bre os mesmos nenhuma majoração, inclusive proveniente de juros de móra.
+**Art. 2º** - No mês de janciro de 1962, os referidos descontos se rão restabelecidos, não podendo o Montepio do Estado da Paraíba cobrar sô - bre os mesmos nenhuma majoração, inclusive proveniente de juros de móra.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de Cutubro de 1961, 72º da Proclamação da República. LEON оми
 

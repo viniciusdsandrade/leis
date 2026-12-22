@@ -21,13 +21,13 @@ LEI NO OUTUBRO DE DE 1995. Autoriza o Poder Executivo a contra tar empréstimo c
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-**Art. 10** - Fica o Poder Executivo autori zado a contratar empréstimo com Instituições Financeiras Oficiais, no valor de R$ 162.179.000,00 (cento e sessenta e dois milhões, cen to e setenta e nove mil reais).
+**Art. 1º** - Fica o Poder Executivo autori zado a contratar empréstimo com Instituições Financeiras Oficiais, no valor de R$ 162.179.000,00 (cento e sessenta e dois milhões, cen to e setenta e nove mil reais).
 
-**Art. 20** - O empréstimo autorizado por es ta Lei destina-se à cobertura parcial do "deficit" relativo a des pesas do presente exercício financeiro.
+**Art. 2º** - O empréstimo autorizado por es ta Lei destina-se à cobertura parcial do "deficit" relativo a des pesas do presente exercício financeiro.
 
 **Art. 3º** - A garantia do empréstimo será por cessão de direito de quotas ou parcelas de receitas constitucio nalmente asseguradas ao Estado, bem como por quaisquer outras garan tias em direito admitidos.
 
-**Art. 49** - Esta Lei entra em vigor na da ta de sua publicação.
+**Art. 4º** - Esta Lei entra em vigor na da ta de sua publicação.
 
 **Art. 5º** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondô de 1995, 107º da República. nia, em 30 de outubro VALDIR RAUPE DE MATOS Governador
 

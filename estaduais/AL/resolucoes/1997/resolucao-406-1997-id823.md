@@ -21,7 +21,7 @@ de dezembro de 1997. de EXTINGUE O USO DE VEICULOS OFICIAIS E COMBUSTIVEL, PELOS
 
 O Presidente da ASSEMBLEIA LEGISLATIVA faz saber que o Poder Legislativo decreta e promulga a seguinte resolução:
 
-**Art. 19** - Fica extinto o uso de veículos oficiais pertecentes a Assembléia Legislativa do Estado de Alagoas, pelos Senhores Deputados.
+**Art. 1º** - Fica extinto o uso de veículos oficiais pertecentes a Assembléia Legislativa do Estado de Alagoas, pelos Senhores Deputados.
 
 **Art. 2º** - Os veículos existentes neste Poder serão colocados a disposição da Secretaria de Segurança e da Polícia Militar.
 

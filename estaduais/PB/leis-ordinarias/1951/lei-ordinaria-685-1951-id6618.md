@@ -21,8 +21,8 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 Art. 1l - Fica elevada para ($ 800,00 (01- tocentos cruzeiros) a pensão mensal concedida a D. Elvira Fernandes Falcão, víuva de Américo Augusto de Sousa Falcão.
 
-**Art. 22** - O Poder Executivo fica autoriza do a abrir o crédito que se fizer necessario ao cumprimento da presente Lei.
+**Art. 2º** - O Poder Executivo fica autoriza do a abrir o crédito que se fizer necessario ao cumprimento da presente Lei.
 
-**Art. 30** - Esta Lei entrará em vigor a par tir de 19 de Janeiro de 1952, ficando revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 22 de dezembro de 1951; 630 da Proclamação da Re publica. Joi Femenes delina
+**Art. 3º** - Esta Lei entrará em vigor a par tir de 19 de Janeiro de 1952, ficando revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 22 de dezembro de 1951; 630 da Proclamação da Re publica. Joi Femenes delina
 
 Publicada no DIÁRIO OFICIAL de 85 do corrente. SECHETARIA DO GOVERNO, 26-Dezembro-1951 SECRETÁRIO

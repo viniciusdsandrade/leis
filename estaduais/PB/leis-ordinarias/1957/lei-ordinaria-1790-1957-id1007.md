@@ -19,6 +19,6 @@ ESTADO DA PARAÍBA ASSEMBLEIA LEGISLATIVA João Pessoa, Pl IBI N$ 1.790, DE 23 D
 
 O Presidente da Assembléia faz saber que o Poder Legialati vo do Estado decreta e promulga a seguinte Leis
 
-**Art. 18** - Fican dispensados da multa, de qualquer naturesa os proprietários de depósitos ou socorros de drogas, estabelecidos no Estado, que pagarem as respectivas licenças até trinta (30) diardepois da publicação da presente le1.
+**Art. 1º** - Fican dispensados da multa, de qualquer naturesa os proprietários de depósitos ou socorros de drogas, estabelecidos no Estado, que pagarem as respectivas licenças até trinta (30) diardepois da publicação da presente le1.
 
-**Art. 20** - Revogan-se as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraiba, 23 de Dezembro de 1957• PRESIDENTE 18 SECRETÁRIO E duma eun 28 ECHSTÁRIO
+**Art. 2º** - Revogan-se as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraiba, 23 de Dezembro de 1957• PRESIDENTE 18 SECRETÁRIO E duma eun 28 ECHSTÁRIO

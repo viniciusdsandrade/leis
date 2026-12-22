@@ -21,6 +21,6 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decret
 
 **Art. 1º** : Os regimes de tempo integral e de tempo in tegral. com dedicação exclusiva do funcionário do Quadro do Pessoal/ da Secretaria da Assembléia Legislativa que exerça atividades de na tureza técnica, ou seja ocupante de cargo em comissão ou de função/ fratificada, em razão de cujo exercicio esteja obrigado à prestação de 40 (quarenta) horas semanais de trabalho, reger-se-ão, no que ou ber, pelo disposto no art. 45 da Lei nº 3.092, de 19 de julho de/ 1 970, com a nova redação que lhe foi dada pela Lei nº 3225, de 22 de setembro de 1 972.
 
-**Art. 22** : A prestação de serviços nos regimes referi dos no artigo anterior dependerá, em cada caso, de autorização da Mesa Diretora da Assembléia.
+**Art. 2º** : A prestação de serviços nos regimes referi dos no artigo anterior dependerá, em cada caso, de autorização da Mesa Diretora da Assembléia.
 
 **Art. 3º** : Revogam se as disposições em contrário, en trando esta Resolução em vigor na data de sua publicação. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, em Maceió, 03 de novembro de 1 972. I THEOBALDO Presidente Publicada na Secretaria da Assembléia Legislativa Es tadual, em 03 de novembro de 1 972. para inheios. eral em exercicio Dire

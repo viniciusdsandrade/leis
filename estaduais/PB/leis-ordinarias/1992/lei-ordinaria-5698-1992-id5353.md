@@ -27,7 +27,7 @@ Art. lQ- Esta Lei estabelece o tratamento tributário pertinente ao Imposto sobr
 
 CAP!TULO I DO FATO GERADOR
 
-Art. 2Q- o Imposto sobre a Propriedade de Veículos Automotores-IPVA, devido anualmente, tem como fato gerador a propri~ dade de veículo automotor terrestre, aquático e aéreo.
+Art. 2º- o Imposto sobre a Propriedade de Veículos Automotores-IPVA, devido anualmente, tem como fato gerador a propri~ dade de veículo automotor terrestre, aquático e aéreo.
 
 S lQ- Considera-se ocorrido o fato gerador do imposto em lQ de janeiro de cada exercício.
 
@@ -51,13 +51,13 @@ III- no momento da incorporação ao ativo permanente da empresa importadora.
 
 §SQ- Ocorre também o fato gerador no momento da perda da condição que fundamentava a isenção, não incidência ou imuni dade.
 
-Art. 3Q- O imposto será devido no local do domicílio do proprietário do veículo.
+Art. 3º- O imposto será devido no local do domicílio do proprietário do veículo.
 
 #### CAPÍTULO II
 
 DA BASE DE CALCULO
 
-Art. 4Q- A base de cálculo do imposto é:
+Art. 4º- A base de cálculo do imposto é:
 
 I- para veículo novo, o valor venal consta~ te da nota fiscal ou do documento que represente a transmissão da pr~ priedade, não podendo o valor ser inferior ao preço do mercado;
 
@@ -87,7 +87,7 @@ nistro, roubo, furto ou outro motivo que descaract erize sua propriedade, seu do
 
 CAP!TULO III DA AL!QUOTA
 
-**Art. 50** - As alíquotas do imposto são:
+**Art. 5º** - As alíquotas do imposto são:
 
 I - 1,0% (um por cento) para ônibus,mi cro-ônibu s, caminhões e cavalo mecânico;
 
@@ -99,11 +99,11 @@ IV - 2,5% (dois e meio por cento) para automóvei s, caminhone tes e embarcaçõ
 
 **Parágrafo único** - Para os efeitos do inciso I deste artigo, entende-s e por caminhão o veículo rodoviário com capacidade de carga igual ou superior a 3.500 Kg.
 
-Art. 6Q - Contribui nte do imposto é o propr tário do veículo.
+Art. 6º - Contribui nte do imposto é o propr tário do veículo.
 
 Fl.04
 
-**Art. 70** - são responsáveis, solidariamente, pelo pagamento do imposto e acréscimos devidos:
+**Art. 7º** - são responsáveis, solidariamente, pelo pagamento do imposto e acréscimos devidos:
 
 I - o adquirente, em relação ao veículo adquirido sem o pagamento do imposto do exercício ou exercícios anteriores;
 
@@ -115,7 +115,7 @@ III - o servidor que autorizar ou efetuar o registro e licenciamento, inscriçã
 
 CAP!TULO V DAS IMUNIDADES E DAS ISENÇÕES
 
-**Art. 80** - São imunes ao imposto os veículos de propriedade:
+**Art. 8º** - São imunes ao imposto os veículos de propriedade:
 
 I - da União, dos Estados, do Distrito Federal, dos Municípios e das respectivas autarquias e fundações instituídas e mantidas pelo Poder Público;
 
@@ -133,7 +133,7 @@ III - dos templos de qualquer culto.
 
 Parágrafo Onico - A imunidade prevista neste artigo restringe-se aos veículos relacionados com as finalidades da ins tituição ou delas decorrentes.
 
-**Art. 90** - São isentos do pagamento do imposto:
+**Art. 9º** - São isentos do pagamento do imposto:
 
 I - os veículos de Corpo Diplomático acreditando junto ao Governo Brasileiro;
 

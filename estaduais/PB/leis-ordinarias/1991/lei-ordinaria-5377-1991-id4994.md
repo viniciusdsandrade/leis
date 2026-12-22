@@ -23,9 +23,9 @@ Dispõe sobre denominação de estrada e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legi s 1ativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 10** - Fica denominada de "RODOVIA ANIZIO MARINHO" a estrada PB-233, que liga a Cidade de Santa· Luzia, passando por Várzea, até a fronteira do Rio Grande do Norte.
+**Art. 1º** - Fica denominada de "RODOVIA ANIZIO MARINHO" a estrada PB-233, que liga a Cidade de Santa· Luzia, passando por Várzea, até a fronteira do Rio Grande do Norte.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pe~ soa, 24 de janeiro de 1991; 1030 da Proclamação da República.
 

@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica criado o Dia Estadual do Combate à Pedofilia e o Abuso Sexual Infanto-Juvenil no Estado da Parru.oa.
+**Art. 1º** Fica criado o Dia Estadual do Combate à Pedofilia e o Abuso Sexual Infanto-Juvenil no Estado da Parru.oa.
 
 **Art. 2°** O evento, a ser comemorado anualmente no dia 24 de agosto, passa a fazer parte do Calendário Oficial de Eventos.
 

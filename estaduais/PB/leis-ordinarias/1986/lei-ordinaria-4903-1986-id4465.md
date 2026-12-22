@@ -33,7 +33,7 @@ III - três (03) de Coordenador.
 
 **Art. 3º** - Decreto governamental regulamentará esta Lei, no prazo de 60 dias, devendo transferir para a Secretaria que pra se cria os órgãos que devam, pela natureza de suas competências, identificar-se com as tarefas afetas ao controle interno.
 
-**Art. 49** - Para cumprir idênticos objetivos no âmbito do Poder Legislativo, ficam igualmente criadas: a Secretaria de Cor- trole Interno, uma Coordenadoria da Área Financeira e uma Coordenadoria de Anais e os cargos, de provimento em comissão, do Coordenador (02), Símbolo PL-DAS-2 e Secretário (01), Símbolo PL-DE-2.
+**Art. 4º** - Para cumprir idênticos objetivos no âmbito do Poder Legislativo, ficam igualmente criadas: a Secretaria de Cor- trole Interno, uma Coordenadoria da Área Financeira e uma Coordenadoria de Anais e os cargos, de provimento em comissão, do Coordenador (02), Símbolo PL-DAS-2 e Secretário (01), Símbolo PL-DE-2.
 
 Art. 5! - Ficam transferidos para a Secretaria de Con-
 

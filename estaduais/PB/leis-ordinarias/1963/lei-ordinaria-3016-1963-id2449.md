@@ -21,8 +21,8 @@ LEI N.° 3.016 , de 23 de ABRIL de 19 63 Eleva a subvenção concedida à Escola
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 18** - Fica elevada de R 36.000,00 (trinta e seis mil cruzeiros) para ~ 60.000,00 (sessenta mil cruzeiros) anuais, a subvenção concedida à Escola Comercial D. Bosco, de Itabaiana.
+**Art. 1º** - Fica elevada de R 36.000,00 (trinta e seis mil cruzeiros) para ~ 60.000,00 (sessenta mil cruzeiros) anuais, a subvenção concedida à Escola Comercial D. Bosco, de Itabaiana.
 
-**Art. 20** - É o Govêrno do Estado autorizado a abrir o crédito especial necessario ao pagamento da despesa criada com a presente Lei, no corrente ano, devendo nos exercícios posterio res, constar a mesma do orçamento do Estado.
+**Art. 2º** - É o Govêrno do Estado autorizado a abrir o crédito especial necessario ao pagamento da despesa criada com a presente Lei, no corrente ano, devendo nos exercícios posterio res, constar a mesma do orçamento do Estado.
 
-**Art. 30** - Esta Lei entrará em vigor na data de s va publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba em Joao Ped soa, 23 de abril de 1963; 752 da Proclamação da República.
+**Art. 3º** - Esta Lei entrará em vigor na data de s va publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba em Joao Ped soa, 23 de abril de 1963; 752 da Proclamação da República.

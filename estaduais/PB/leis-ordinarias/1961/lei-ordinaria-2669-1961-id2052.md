@@ -21,15 +21,15 @@ LEI N.° Cria o Municipio de Aguiar e dá outras providênci as.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo, decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica criado o município de Aguiar, tendo por séde a atual vila do mesmo nome, elevada à categoria de cida de•
+**Art. 1º** - Fica criado o município de Aguiar, tendo por séde a atual vila do mesmo nome, elevada à categoria de cida de•
 
 **Parágrafo único** - O município de Aguiar compreende o território do distrito do mesmo nome e terá os limites constan tes da Lei n° 318, de 7 de janeiro de 1949.
 
-**Art. 22** - As eleições para Prefeito, Vice-Prefeito e Vereadores do novo município realizar-se-ão em data fixada pe- 1o Tribunal Eleitoral, de acôrdo com o art. 17 da Lei Estadual ne 321, de 8 de janeiro de 1949.
+**Art. 2º** - As eleições para Prefeito, Vice-Prefeito e Vereadores do novo município realizar-se-ão em data fixada pe- 1o Tribunal Eleitoral, de acôrdo com o art. 17 da Lei Estadual ne 321, de 8 de janeiro de 1949.
 
 **Parágrafo único** - Será de sete (7) o número de Vereadores à Câmara Municipal do municipio ora criado.
 
-**Art. 32** - Fica extinto o Sub-Comissariado de Polícia do extinto distrito de Aguiar e criado em seu lugar, o Comis sariado de Polícia do novo município.
+**Art. 3º** - Fica extinto o Sub-Comissariado de Polícia do extinto distrito de Aguiar e criado em seu lugar, o Comis sariado de Polícia do novo município.
 
 **Art. 42** - Fica mantido o Cartório do Registro C1 - vil das Pessoas Naturais do antigo distrito de Aguiar, respeitados os direitos do atual serventuário.
 

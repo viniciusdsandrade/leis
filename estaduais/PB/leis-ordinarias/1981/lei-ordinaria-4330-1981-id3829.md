@@ -21,9 +21,9 @@ LEI N.° 4.330 , de 14 de de 19 81 dezembro "Cria o Distrito da SANTA RITA, no M
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica criado o Distrito Administrativo e Judi ciário de SANTA RITA, com sede no povoado de igual nome, que é elevado à categoria de Vila, no Município de Uirauna.
+**Art. 1º** - Fica criado o Distrito Administrativo e Judi ciário de SANTA RITA, com sede no povoado de igual nome, que é elevado à categoria de Vila, no Município de Uirauna.
 
-**Art. 22** - O Distrito ora criado terá os seguintes limi tes:
+**Art. 2º** - O Distrito ora criado terá os seguintes limi tes:
 
 a) Ao Nascente - Limita-se com o Rio do Peixe, e área do mesmo distrito, a 0l (um) quilômetro de distância.
 
@@ -39,4 +39,4 @@ PUBLICADO NO D. OFICIAL DESTA DATA Em / 81 /2/ 1982 Atredes
 
 E.P. GABINETE CIVIL DO GOVERNADOR 4.330 DE 14 DE dezembro DE 1981 LEI assim uma Sub-Delegacia, com jurisdição no Distrito ora institui do, na forma da Lei.
 
-**Art. 42** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DE ESTADO DA PARAÍBA, em João Pessoa, 14 de dezembro de 1981; 93º da Proclamação da República. S n (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETÁRIO DO INTERIOR E JUSTIÇA
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DE ESTADO DA PARAÍBA, em João Pessoa, 14 de dezembro de 1981; 93º da Proclamação da República. S n (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETÁRIO DO INTERIOR E JUSTIÇA

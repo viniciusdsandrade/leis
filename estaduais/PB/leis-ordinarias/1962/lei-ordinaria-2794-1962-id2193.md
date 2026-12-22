@@ -21,9 +21,9 @@ LEI N. 2.794 , de 9 de de 19 62 feverciro Concede pensão a Dª Fran cisca Bezer
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a con ceder uma pensão mensal de Cr$ 3.000,00 (três mil cruzeiros) a Dª Francisca Bezerra de Sousa, viúva do soldado da Polícia Milit a r do Estado, Antônio Pereira da Silva.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a con ceder uma pensão mensal de Cr$ 3.000,00 (três mil cruzeiros) a Dª Francisca Bezerra de Sousa, viúva do soldado da Polícia Milit a r do Estado, Antônio Pereira da Silva.
 
-**Art. 28** - Para fazer face às despesas do artigo an terior, fica o Govêro do Estado autorizado a abrir o necessário crédito.
+**Art. 2º** - Para fazer face às despesas do artigo an terior, fica o Govêro do Estado autorizado a abrir o necessário crédito.
 
 Art. 3ª - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Peg soa, 9 de fevereiro de 1962; 73ª da Proclamação da República.
 

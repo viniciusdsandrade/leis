@@ -21,8 +21,8 @@ LEI N. 1.607, de 20 de 1956 de novonbro Abre o crédito especial de dl all.500,0
 
 O Governador do Estado da Paraíba: Faço saber que o Podor Terisletivo decreta e eu sereiono a servinte Lei:
 
-**Art. 10** - Fies aberto, pole Socroteria de Idu cação o Cultura, o crédito especial de l) 24.500,00 (vinto e quatro nii e outrhentos cruzetros), destinado a dotor o car ro de Diretor de Divição de Documentação o Cultura, padrão ", criado pela Ie1 n° 726, de 4 de jarciro de 1952.
+**Art. 1º** - Fies aberto, pole Socroteria de Idu cação o Cultura, o crédito especial de l) 24.500,00 (vinto e quatro nii e outrhentos cruzetros), destinado a dotor o car ro de Diretor de Divição de Documentação o Cultura, padrão ", criado pela Ie1 n° 726, de 4 de jarciro de 1952.
 
-**Art. 28** - Rovorem-so as disposições em contrá rio. Palácio de Govêrno do Estodo de Parathe, em Joso Pessoa, 20 de novembro de 1956, 682 de Proclemação da Rerública. Haria
+**Art. 2º** - Rovorem-so as disposições em contrá rio. Palácio de Govêrno do Estodo de Parathe, em Joso Pessoa, 20 de novembro de 1956, 682 de Proclemação da Rerública. Haria
 
 PUBLICADA NO DIARIO OFICIAL DE 27-NOVEMBRO-1956. GABINETE CIVIL, 27-NOVEMBRO-1956. (Joacil de Brito Pereira) SECRET AR IO DO GOVERNO

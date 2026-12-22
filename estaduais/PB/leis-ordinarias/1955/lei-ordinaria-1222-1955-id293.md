@@ -21,12 +21,12 @@ LEI N.1.222, de 12 de julho de 1955 Modifica dispositivo da Le1 n° 250, de 9 de
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica modificado o disposto no § 30 do art. 80 da Lei n° 250, de 12 de dezembro de 1948, na forma do artigo seguinte desta Lei.
+**Art. 1º** - Fica modificado o disposto no § 30 do art. 80 da Lei n° 250, de 12 de dezembro de 1948, na forma do artigo seguinte desta Lei.
 
 **Art. 2°** - Para efeito de classificação e calculo da parte variável das funções gratificadas dos respectivos fun cionários, computam-se como pertencentes à Estação Fiscal de Alhen dra, integrante da Recebedoria de João Pessoa, as rendas arrecada das pelos Postos Fiscais de Caaporã e Cupissura, localizados no município de Cruz do Espírito Santo e compreendidos no âmbito da quela Estação Fiscal.
 
-**Art. 30** - As disposições desta Lei vigorarão a partir do mês em que fôr a mesma publicada.
+**Art. 3º** - As disposições desta Lei vigorarão a partir do mês em que fôr a mesma publicada.
 
-**Art. 48** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 12 de Julho de 1955, 67º da Proclamação da República. tacr
+**Art. 4º** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 12 de Julho de 1955, 67º da Proclamação da República. tacr
 
 Publicado no DIÁRIO OFICIAL desta data. CARINETE TE DO CONEgADOR L-SUT7-29

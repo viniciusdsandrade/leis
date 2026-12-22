@@ -21,7 +21,7 @@ LEI Nº 784 de 16 de setembro de 1952 Altera a redaçao do artigo 28 da
 
 Lei n° 595, de 27 de outubro de 1951.
 
-**Art. 12** - O artigo 28 da Lei n° 595, de 27 de outu - bro de 1951 passará a ter a seguinte redaçao: ạồ O provimento do cargo de Assistente Social poderá ser independente de concurso, se o candidato for portador de diploma expedido por Escola ou Curso de Serviço Social, reconhecido pelo Estado, ou contar mais de cinco (5) anos de exercicio no Serviço Social, na data da promulgação da referida Lei e for portador de um di - ploma de curso secundário expedido por qualquer estabelecimento de ensino oficializadoồạị
+**Art. 1º** - O artigo 28 da Lei n° 595, de 27 de outu - bro de 1951 passará a ter a seguinte redaçao: ạồ O provimento do cargo de Assistente Social poderá ser independente de concurso, se o candidato for portador de diploma expedido por Escola ou Curso de Serviço Social, reconhecido pelo Estado, ou contar mais de cinco (5) anos de exercicio no Serviço Social, na data da promulgação da referida Lei e for portador de um di - ploma de curso secundário expedido por qualquer estabelecimento de ensino oficializadoồạị
 
 **Art. 2º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Peg soa, 16 de setembro de 1952; 642 da Proclamação da República. JOSE AMERICO Osias Nacre Gomes
 

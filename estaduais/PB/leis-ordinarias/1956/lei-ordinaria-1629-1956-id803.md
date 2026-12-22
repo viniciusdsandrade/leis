@@ -21,9 +21,9 @@ LEI N. 1.629, de 11 de dezembro de 19 56 Cris o Ginés o Estgeral de outree prov
 
 O Governador do Estado da Paraíba: Peso sebas que o Porer Ieristativo decreta e eu sarelono n soruinte Lei:
 
-**Art. 18** - Fico criedo, posto Petrdo, o Girá - cio latoanel de Sapé, situado na cidado do nesmo nome.
+**Art. 1º** - Fico criedo, posto Petrdo, o Girá - cio latoanel de Sapé, situado na cidado do nesmo nome.
 
-**Art. 28** - O Govêrno do Estado, através da Secretaria de Bucação e Cultura e de seus órgãos técnicos , providenciará todos os melos necossários, parente a Diretoria do Ensino Socundário, no sentido de sutorização poro o sou funcionam to e de sue instrição, elrde no eno de 1957%
+**Art. 2º** - O Govêrno do Estado, através da Secretaria de Bucação e Cultura e de seus órgãos técnicos , providenciará todos os melos necossários, parente a Diretoria do Ensino Socundário, no sentido de sutorização poro o sou funcionam to e de sue instrição, elrde no eno de 1957%
 
 **Art. 38** - Ficam criados treze (13) cargos de Professor Catedrético, de provimento efetivo, respectivos às ão furdadores, podrão Ii, e corresponden- catedrer e erdeires des diversos séries, devor do o nodor públi- tor a nerocções à nodida que funcionom es mostos. ZUr 6 18 - Pare o ato de nomenção, serão eximidos acates oe requisitos previstos no Lei Orrânica do sino Secundário. 60,00 (sopre 1 em retres).
 

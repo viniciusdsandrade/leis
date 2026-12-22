@@ -23,9 +23,9 @@ Cria o Distrito de Tavares e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica criado o Distrito de Tavares, situado na área do Município de Rio Tinto, com sede no povoado de igual nome, que é elevado à categoria de Vila.
+**Art. 1º** - Fica criado o Distrito de Tavares, situado na área do Município de Rio Tinto, com sede no povoado de igual nome, que é elevado à categoria de Vila.
 
-**Art. 28** - O Distrito ora instituido, passa a ter os seguintes limites:
+**Art. 2º** - O Distrito ora instituido, passa a ter os seguintes limites:
 
 a) Ao Norte, partindo da foz do rio Mero, afluente do Rio Mamanguape, segue o curso desse rio até alcançar a foz do rio Tavares;
 

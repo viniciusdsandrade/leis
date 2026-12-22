@@ -21,7 +21,7 @@ LEI N.° 2,876 , de 24 de julho de 19 62 Confere cidadania parai bana ao General
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica conferido, pela Assembléia Legig lativa do Estado, ao General José de Oliveira Leite, a título de cidadão paraibano, que lhe será entregue em sessão solene.
+**Art. 1º** - Fica conferido, pela Assembléia Legig lativa do Estado, ao General José de Oliveira Leite, a título de cidadão paraibano, que lhe será entregue em sessão solene.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João Pessoa, 24 de julho de 1962; 74º da Proclamação da República. Jean
 

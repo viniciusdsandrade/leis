@@ -21,6 +21,6 @@ LEI MºRAS DE 31 DE BI DE JAZE Dá canonimação e Undoado tocolas do Inçá. o 
 
 **Art. 1°** - Passa o denominas-so Professora Francolina Cas- rada de Farias, e atual Escola Estadual de j° Grau de aldado de Ingê.
 
-**Art. 20** - Esta Lal, entrará e vigor no deto de sua pabl1 cação, revoçadas de diapoolções em contrária. Pago de Assembléla Legialetiva de Estado de Paraiba, em 23 de Janeiro de 1975. ANTONZO NETEMANDO DINIZ ALBUQUERO EDME TAVARES CIO PIRES DE SOUZA 1° Socratiste Mu A tuna
+**Art. 2º** - Esta Lal, entrará e vigor no deto de sua pabl1 cação, revoçadas de diapoolções em contrária. Pago de Assembléla Legialetiva de Estado de Paraiba, em 23 de Janeiro de 1975. ANTONZO NETEMANDO DINIZ ALBUQUERO EDME TAVARES CIO PIRES DE SOUZA 1° Socratiste Mu A tuna
 
 31.01.79 D.A-

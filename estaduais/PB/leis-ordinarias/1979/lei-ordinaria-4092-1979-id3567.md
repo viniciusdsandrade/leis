@@ -21,11 +21,11 @@ LEI N.° 4.092 , de 17 de setembro comple Estabelece normas mentares para a cobr
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - A cobrança da Dívida Ativa do Esta do da Paraíba serã executada de acordo com as normas lega is existentes e o estabelecido na presente Lei.
+**Art. 1º** - A cobrança da Dívida Ativa do Esta do da Paraíba serã executada de acordo com as normas lega is existentes e o estabelecido na presente Lei.
 
-**Art. 20** - São competentes para a proposição da Ação Executiva Fiscal, os Procuradores da Fazenda, os As sistentes Jurídicos designados pelo Procurador Geral do Es tado e, nas faltas destes, os Promotores de Justiça. Parágrafo Unico - Nas Comarcas onde houver Procurador da Fazenda ou Assistente Jurídico designado, es tes funcionarão conjunta ou separadamente, em todos os fei tos em que a Fazenda Estadual for autora, re ou intervenien te, inclusive nos processos de inventário e arrolamento.
+**Art. 2º** - São competentes para a proposição da Ação Executiva Fiscal, os Procuradores da Fazenda, os As sistentes Jurídicos designados pelo Procurador Geral do Es tado e, nas faltas destes, os Promotores de Justiça. Parágrafo Unico - Nas Comarcas onde houver Procurador da Fazenda ou Assistente Jurídico designado, es tes funcionarão conjunta ou separadamente, em todos os fei tos em que a Fazenda Estadual for autora, re ou intervenien te, inclusive nos processos de inventário e arrolamento.
 
-Art. 3Q - Fica o Poder Executivo, através da Secretaria das Finanças, autorizado a conceder parcelamento de débitos ficais em fase de execução. §l0 - 0 valor dos débitos constantes dos pedidos de parcelamento não exclui a verificação de sua exa tidão e cobrança de eventuais diferenças.
+Art. 3º - Fica o Poder Executivo, através da Secretaria das Finanças, autorizado a conceder parcelamento de débitos ficais em fase de execução. §l0 - 0 valor dos débitos constantes dos pedidos de parcelamento não exclui a verificação de sua exa tidão e cobrança de eventuais diferenças.
 
 **§29** - Quando a execução judicial jã es tiver garantida, devera o interessado instruir o pedi do com certidão ou cópia autenticada do auto de pe nhora.
 

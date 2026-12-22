@@ -21,8 +21,8 @@ LEI N° 1.597, DE 16 DE NOVEMBRO DE 1956. Concede 1sepção de impostos nor Nava
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a geguinte Leis
 
-**Art. 18** - Fica concedida, a contar de 18 de Janeiro 1958 a 31 de Dezembro de 1978, isenção de todos os impostos • ta xas estaduais que incidirem sobre fios de algodão, óleos vegetais • seus derivados, fabricados pela Usina de Beneficiamento de Alge lão, pertencente à Cooperativa de Crédito Agrícole de Antenor Ha varro Itda., sediada no município de Antenor Navarro, déste Estado•
+**Art. 1º** - Fica concedida, a contar de 18 de Janeiro 1958 a 31 de Dezembro de 1978, isenção de todos os impostos • ta xas estaduais que incidirem sobre fios de algodão, óleos vegetais • seus derivados, fabricados pela Usina de Beneficiamento de Alge lão, pertencente à Cooperativa de Crédito Agrícole de Antenor Ha varro Itda., sediada no município de Antenor Navarro, déste Estado•
 
-**Art. 28** - Bata lai entrará em vigor na data de sua publi cação, revogadas as disposições em contrário.
+**Art. 2º** - Bata lai entrará em vigor na data de sua publi cação, revogadas as disposições em contrário.
 
 Paço da Assembléia Logislativa do Estado de Paraiba, de Novembro de 1956. e de core Raine taman PRE8IDERIE Referiual) 10 RECITÁRIO 28 SECRETÁRIO

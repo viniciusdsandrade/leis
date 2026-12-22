@@ -21,7 +21,7 @@ LEI N.º 1.954de 17 de Janeiro de 19 59 Cria, no Município de Taperoá, o Distr
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica criado, no Municínio de Taperoá, o Distrito de Assunção, com séde no povoado de igual nome, que é elevado à categoria de Vila, cujos limites são os seguintes: A LESTE, pelo Município de Soledade, com o rio da Barra; A OESTE, pelo Município de Patos com a propriedade Laginha; AO NORTE, pela rodagem central que parte do rio Barra, até Laginha; AO SUL, com a propriedade "Cosmo Pinto"; a seguir pela variante de Capim Assú, até Pôço de Cavalo.
+**Art. 1º** - Fica criado, no Municínio de Taperoá, o Distrito de Assunção, com séde no povoado de igual nome, que é elevado à categoria de Vila, cujos limites são os seguintes: A LESTE, pelo Município de Soledade, com o rio da Barra; A OESTE, pelo Município de Patos com a propriedade Laginha; AO NORTE, pela rodagem central que parte do rio Barra, até Laginha; AO SUL, com a propriedade "Cosmo Pinto"; a seguir pela variante de Capim Assú, até Pôço de Cavalo.
 
 **Art. 2º** - Fica criado, no Distrito de Assunção, um Car tório do Registro Civil de Pessoas Naturais, na forma da Lei.
 

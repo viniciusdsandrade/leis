@@ -21,10 +21,10 @@ LEI N.2.110, de 12 de de 19 61 Cutubro Autoriza o Govêrno do Ba tado a conceder
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a conce der pensão mensal de 0$ 2.000,00 (dois mil cruzeiros) a Dª Maria de Lourdes Serrano, filha do funcionário estadual, Já falecido, Io maz Serrano de Carvalho.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conce der pensão mensal de 0$ 2.000,00 (dois mil cruzeiros) a Dª Maria de Lourdes Serrano, filha do funcionário estadual, Já falecido, Io maz Serrano de Carvalho.
 
 **Art. 2°** - Fica ainda autorizado o Govêrno do Estado a abrir o crédito especial necessário para o pagamento da aludida pensão.
 
-**Art. 30** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- goa, 12 de outubro de 1961.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- goa, 12 de outubro de 1961.
 
 PUBLICADO NO D.O. DESTA DATA Em 15/ 10/19 611

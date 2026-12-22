@@ -21,7 +21,7 @@ Lei malar az de 15 demarco de 1912 ESTADO DO PERAL Altera dispositivos de Lei De
 
 Lei militar de lã demario de 1972 ESTADO DO PIALY Altera dispositivos de Lei Delegada, e dá outras providências. GOVERNADOR DO ESTADO DO PIAUI ‡Х··Х·ă·Х×¿Хр·ХК¿¿⅛⅜И·хХ⅝хх×иХхх×«›хххххххуиникХ»х No uso de suas atribuições legais e com fundamento no Ato Institucional n° 8, de 02.04.69 e Resolução n° 114, de 22.03.72, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada:
 
-**Art. 19** - O item 4 do art. 79, do Capítulo II, da Lei-Delegada nº 73, de 20 de dezembro de 1971, passa a ter a seguinte redação: "Art. 7° ......... 4 - interstício mínimo de permanência em cada posto, nas seguintes condições:
+**Art. 1º** - O item 4 do art. 79, do Capítulo II, da Lei-Delegada nº 73, de 20 de dezembro de 1971, passa a ter a seguinte redação: "Art. 7° ......... 4 - interstício mínimo de permanência em cada posto, nas seguintes condições:
 
 - Aspirante a Oficial - 6 (seis) meses; - 29 Tenente - 1 (hum) ano e 6 (seis) meses; - 19 Tenente - 2 (dois) anos e 6 (seis) meses; - Capitão - 3 (três) anos e 6 (seis) meses; - Major - 2 (dois) anos e 6 (seis) meses; - Tenente-Coronel - 1 (hum) ano e 6 (seis) meses".
 

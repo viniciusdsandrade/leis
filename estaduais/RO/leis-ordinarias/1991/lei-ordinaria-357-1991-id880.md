@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 357, de 30 de dezembro de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 4íx Í> íb ò-% «<5r-j VO i
 
 LEI N° 357 DE 30 DE DEZEMBRO DE 1991.
@@ -33,7 +35,7 @@ III - o Orçamento de Investimento das Em presas.
 
 **Art. 2°** - A Receita é estimada e a Des\_ pesa fixada em valores iguais a Cr$ 246.235.305.000,00(Duzentos e quarenta e seis bilhões, duzentos e trinta e cinco milhões e trezentos e cinco mil cruzeiros).
 
-Art. 3Q - A Receita será arrecadada
+Art. 3º - A Receita será arrecadada
 
 nos termos da legislação vigente e das especificações constan tes dos quadros integrantes deste orçamento, observando oseguin te desdobramento:
 
@@ -65,7 +67,7 @@ TRANSFERÊNCIA DE CAPITAL 45.921.994
 
 TOTAL 246.235.305
 
-Art. 4Q - A Despesa, no mesmo valor da Receita, é fixada em Cr$ 246.235.305.000,00 (Duzentos e Quaren ta e seis bilhões, duzentos e trinta e cinco milhõese trezentos e cinco mil cruzeiros), assim discriminados:
+Art. 4º - A Despesa, no mesmo valor da Receita, é fixada em Cr$ 246.235.305.000,00 (Duzentos e Quaren ta e seis bilhões, duzentos e trinta e cinco milhõese trezentos e cinco mil cruzeiros), assim discriminados:
 
 I - no Orçamento Fiscal, em Cr$ 209.785.767.000,00 (Duzentos e nove bilhões, setecentos e oiten ta e cinco milhões e setecentos e sessenta e sete mil cruzei ros) ;
 
@@ -167,7 +169,7 @@ TOTAL 246.235.305
 
 § 2Q - Integram o Orçamento Fiscal ou o Orçamento da Seguridade Social, conforme o vínculo institucio nal de cada uma das entidades, as dotações ã conta do Tesouro, destinadas a transferências para as fundações, fundos e autar quias.
 
-Art. 6Q - A despesa do orçamento de Investimento das Empresas, observada a programação anexa a esta Lei, é fixada em Cr$ 33.232.071.000,00 (Trinta e três bilhões, duzentos e trinta e dois milhões e setenta e um mil cruzeiros), com o seguinte desdobramento:
+Art. 6º - A despesa do orçamento de Investimento das Empresas, observada a programação anexa a esta Lei, é fixada em Cr$ 33.232.071.000,00 (Trinta e três bilhões, duzentos e trinta e dois milhões e setenta e um mil cruzeiros), com o seguinte desdobramento:
 
 DEMONSTRATIVO DOS INVESTIMENTOS POR ÓRGÃO: EM Cr$ 1.000,00 ESPECIFICAÇÃO
 
@@ -201,7 +203,7 @@ CONVÊNIOS, AJUSTES E ACORDOS COM ÓRGÃOS FEDERAIS 18.108.571
 
 TOTAL 33.232.071
 
-**Art. 89** - É o Poder Executivo autoriza do a abrir durante o exercício, crédito suplementar até o limi te de 20% (vinte por cento) do total da despesa fixada no art. 2° desta Lei, observado o disposto no art. 79, inciso I e o "ca put" do art. 43 da Lei Federal nQ 4320, de 17 de março de 1964.
+**Art. 8º** - É o Poder Executivo autoriza do a abrir durante o exercício, crédito suplementar até o limi te de 20% (vinte por cento) do total da despesa fixada no art. 2° desta Lei, observado o disposto no art. 79, inciso I e o "ca put" do art. 43 da Lei Federal nQ 4320, de 17 de março de 1964.
 
 Art. 9© - O Poder Executivo no interes\_ se da Administração, fica autorizado a proceder a movimentação de dotação da Administração Direta, até o limite de 15% (quinze por cento):
 

@@ -21,8 +21,8 @@ LEI N° 1.599, DE 16 DE NOVEMBRO DE 1956. tado a abrir credito ero da lutoriza, 
 
 O Presidente da Assembléia fas saber que o Poder Id gislativa do Estado decreta e promulga a seguinte Lei:
 
-**Art. 10** - Pica o Govêrno do Estado autorizado a abrir, pela Secretaria competente, o crédito especial da importância de
+**Art. 1º** - Pica o Govêrno do Estado autorizado a abrir, pela Secretaria competente, o crédito especial da importância de
 
 l) 100.000,00 (cem mil cruzeiros), pare ocorrer à despesa con a ra - forna da Cadéla Pública de Caiçara.
 
-**Art. 28** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 16 de Novembro de 1956. Raine PRESIDENTE Ромівупая 10 SECHETÁRIO duartema 20 SECRETARIO
+**Art. 2º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 16 de Novembro de 1956. Raine PRESIDENTE Ромівупая 10 SECHETÁRIO duartema 20 SECRETARIO

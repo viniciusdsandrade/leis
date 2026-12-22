@@ -21,8 +21,8 @@ LEI N. 2402, de 12 de iutubro de 1961 Autoriza o Govêrno do Estado a elevar a g
 
 O Governador do Estado da Paraíba: FAÇO maber que o Poder Legislativo decretar e eu sancio no a seguinte Lei.
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a elevar para 0$1.500,00(hum mil e quinhentos cruzeiros) a atual gratificação mensal conoedida aos escrivães distritais, quando no exercício cumulativo da função de Escrivão, de sub-comiasariado de Polícia, inatituida pela Lei Estadual n° 1.632, de 12 de dezembro de 1956.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a elevar para 0$1.500,00(hum mil e quinhentos cruzeiros) a atual gratificação mensal conoedida aos escrivães distritais, quando no exercício cumulativo da função de Escrivão, de sub-comiasariado de Polícia, inatituida pela Lei Estadual n° 1.632, de 12 de dezembro de 1956.
 
-**Art. 28** - A elevação da gratificação ora concedida,cons tará da Lei Orçamentária do Estado para o exerciolo de 1962, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joño Pessoa 12 de outubro de 1961; 728 da Proclamação da Repfbl1oa. umbt
+**Art. 2º** - A elevação da gratificação ora concedida,cons tará da Lei Orçamentária do Estado para o exerciolo de 1962, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joño Pessoa 12 de outubro de 1961; 728 da Proclamação da Repfbl1oa. umbt
 
 rm 15170.

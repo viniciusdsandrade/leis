@@ -31,7 +31,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Ressalvados os casos previstos em lei. deve a administração pública estadual, nos contratos e aluguel de imó vei s que reali zar, dar preferência aos imóveis tombados pelo patrimônio histórico.
+**Art. 1º** Ressalvados os casos previstos em lei. deve a administração pública estadual, nos contratos e aluguel de imó vei s que reali zar, dar preferência aos imóveis tombados pelo patrimônio histórico.
 
 **Art. 2** 0 Esta Lei entra em vigor na data de sua publicação .
 

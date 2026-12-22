@@ -43,7 +43,7 @@ LEI N° 736, de 4 de janeiro de 1952 Institue a contribuiçao de melho ria para 
 
 **Art. 4º** - A contribuição de melhoris será page de uma só vez ou em vinte prestações serentrair acrescidas dos juros de reis por cento (67) ao ano, segurdo a tabela Price.
 
-**Art. 59** - E lícito ao contribuint: pagar o dé bito previsto resta Lei, em títulos de dívida público estedual, pelo valor nomiral, emitidas erpecialmerte para c firenciamento da obra ou melhoramento, em virtude da qual for lançado.
+**Art. 5º** - E lícito ao contribuint: pagar o dé bito previsto resta Lei, em títulos de dívida público estedual, pelo valor nomiral, emitidas erpecialmerte para c firenciamento da obra ou melhoramento, em virtude da qual for lançado.
 
 **Parágrafo único** - O débito poderá também ser liquidado em outres apólices da dívida públics de Estado.
 

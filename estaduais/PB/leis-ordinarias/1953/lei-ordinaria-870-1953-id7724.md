@@ -19,6 +19,6 @@ ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA JOÃO PESSOA, P.B. LA R9 972, 28 15 DA
 
 O Presidente de Assembldia Pas saber que o Po - der Legislativo do Estado decrete e provalza e seguinto Lei:
 
-**Art. 18** - Floa o Poder Executivo autorisado \* concedes e D. Alexandrina fino da #alva, vibra do serventuário Pedro Itro de 311va, e pensão mensal de $ 300,00 (trezentos crr - 501508).
+**Art. 1º** - Floa o Poder Executivo autorisado \* concedes e D. Alexandrina fino da #alva, vibra do serventuário Pedro Itro de 311va, e pensão mensal de $ 300,00 (trezentos crr - 501508).
 
-**Art. 28** - O Govêrno do Estado abrirá um crédito especial até a importância de $ 3.900,00 (três nil o novecentos crusedros), para atender às despesas decorrentes da presente lei, revogadas as disposições em contrário. Paço da Assembleia Legislativa do Estado da Pa - saltar o 25 do jacairo de 1955. PRREIDENTE × tatian Aleni 24g - 20 EBORETÁRIO вераноменом 2° SECRETÁRIO (Publicada no DIÁRIO DO-PODER LEGISLATTVO de 3-2-1953)
+**Art. 2º** - O Govêrno do Estado abrirá um crédito especial até a importância de $ 3.900,00 (três nil o novecentos crusedros), para atender às despesas decorrentes da presente lei, revogadas as disposições em contrário. Paço da Assembleia Legislativa do Estado da Pa - saltar o 25 do jacairo de 1955. PRREIDENTE × tatian Aleni 24g - 20 EBORETÁRIO вераноменом 2° SECRETÁRIO (Publicada no DIÁRIO DO-PODER LEGISLATTVO de 3-2-1953)

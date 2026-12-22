@@ -21,8 +21,8 @@ LEI N.° 3.522 , de 21 de de 1968 fevereiro Autoriza prorrogação do pra zo est
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 10** - É o Poder Executivo autorizado a prorrogar, por um ano, o prazo estabelecido no art. 20 da lei 2.216, de 12 de fevereiro de 1960, para início da construção do edifício-sede do Instituto Brasileiro de Geogra - fia e Estatística (IBGE), em terreno que lhe foi doado para êsse fim, na Capital do Estado, por escritura pública de 27 de janeiro de 1966.
+**Art. 1º** - É o Poder Executivo autorizado a prorrogar, por um ano, o prazo estabelecido no art. 20 da lei 2.216, de 12 de fevereiro de 1960, para início da construção do edifício-sede do Instituto Brasileiro de Geogra - fia e Estatística (IBGE), em terreno que lhe foi doado para êsse fim, na Capital do Estado, por escritura pública de 27 de janeiro de 1966.
 
-**Art. 20** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 21 de fevereiro de 1968; 800 da Proclamação da República.
+**Art. 2º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 21 de fevereiro de 1968; 800 da Proclamação da República.
 
 PUBL ^^ 68

@@ -21,9 +21,9 @@ O Governador do Estado do Piauí FAÇO saber que o Poder Legislativo decreta ceu
 
 ### TÍTULO I DAS DISPOSIÇÕÈS PRELIMINARES
 
-**Art. 19** - A presente Lei Complementar institui o Esta tuto dos Policiais Civis do Estado do Piauí, dispõe sobre o regime jurídico funcional, regula o provimento e a vacância dos cargos define os direitos e responsabilidades funcionais.
+**Art. 1º** - A presente Lei Complementar institui o Esta tuto dos Policiais Civis do Estado do Piauí, dispõe sobre o regime jurídico funcional, regula o provimento e a vacância dos cargos define os direitos e responsabilidades funcionais.
 
-**Art. 29** - O regime jurídico do pessoal da polícia civil de carreira é o estatutário.
+**Art. 2º** - O regime jurídico do pessoal da polícia civil de carreira é o estatutário.
 
 **Art. 39** - Aplicam-se aos ocupantes dos cargos de polí cia civil as disposições do estatuto dos funcionários públicos civis do Estado do Piauí e demais legislações pertinente.
 
@@ -37,19 +37,19 @@ O Governador do Estado do Piauí FAÇO saber que o Poder Legislativo decreta e e
 
 ### TÍTULO I DAS DISPOSIÇÕES PRELIMINARES
 
-**Art. 19** - A presente Lei Complementar institui o Esta tuto dos Policiais Civis do Estado do Piauí, dispõe sobre o regime jurídico funcional, regula o provimento e a vacância dos cargos e define os direitos e responsabilidades funcionais.
+**Art. 1º** - A presente Lei Complementar institui o Esta tuto dos Policiais Civis do Estado do Piauí, dispõe sobre o regime jurídico funcional, regula o provimento e a vacância dos cargos e define os direitos e responsabilidades funcionais.
 
-**Art. 29** - O regime jurídico do pessoal da polícia civil de carreira é o estatutário.
+**Art. 2º** - O regime jurídico do pessoal da polícia civil de carreira é o estatutário.
 
-**Art. 39** - Aplicam-se aos ocupantes dos cargos de polí cia civil as disposições do estatuto dos funcionários públicos civis do Estado do Piauí e demais legislações pertinente. Parágrafo Unico - Os casos omissos no presente estatu to serão regulados pelo estatuto dos funcionários públicos civis do Estado do Piauí.
+**Art. 3º** - Aplicam-se aos ocupantes dos cargos de polí cia civil as disposições do estatuto dos funcionários públicos civis do Estado do Piauí e demais legislações pertinente. Parágrafo Unico - Os casos omissos no presente estatu to serão regulados pelo estatuto dos funcionários públicos civis do Estado do Piauí.
 
-**Art. 49** - A Polícia Civil do Estado do Piauí, dirigida por delegado de polícia de carreira, é uma instituição permanente do Poder Executivo, estruturada em carreiras, e auxiliarda função jurisdicional do Estado, com atribuições, entre outras fixadas em lei, de exercer, ressalvada a competência da União, as funções de polícia judiciárią e a apuração das infrações penais, exceto as militares.
+**Art. 4º** - A Polícia Civil do Estado do Piauí, dirigida por delegado de polícia de carreira, é uma instituição permanente do Poder Executivo, estruturada em carreiras, e auxiliarda função jurisdicional do Estado, com atribuições, entre outras fixadas em lei, de exercer, ressalvada a competência da União, as funções de polícia judiciárią e a apuração das infrações penais, exceto as militares.
 
 Parágrafo Único - A Polícia Civil tem por chefe o de legado geral, nomeado em comissão pelo Governador, dentre os rela - cionados na lista dos delegados de policia da classe final da car - reira, maior de trinta anos de idade, do serviço ativo da própria instituição, com prerrogativas, representação e vencimentos de Secretário de Estado.
 
-**Art. 59** - São policiais civis de carreira, os investidos em cargos e efetivos de natureza policial civil da Secretaria de Segurança, definidos nesta lei.
+**Art. 5º** - São policiais civis de carreira, os investidos em cargos e efetivos de natureza policial civil da Secretaria de Segurança, definidos nesta lei.
 
-**Art. 69** - A Polícia Civil, pelas suas característi - cas e finalidades, fundamenta-se na hierarquia e na disciplina, e suas atividades básicas são: 1 - apuração e processamento das infrações penais no desempenho de polícia judiciária; cartorá
+**Art. 6º** - A Polícia Civil, pelas suas característi - cas e finalidades, fundamenta-se na hierarquia e na disciplina, e suas atividades básicas são: 1 - apuração e processamento das infrações penais no desempenho de polícia judiciária; cartorá
 
 II - orientação e fiscalização dos serviços rios e estatísticos pertinentes;
 
@@ -57,7 +57,7 @@ III - perícia criminal;
 
 IV - perícia técnica e científica.
 
-**Art. 79** - Constitui-se o pessoal da Policia Civil de ocupantes de cargos, devidamente qualificados, na forma deste estatuto, com atuação nas áreas de polícia administrativa de manutenção. da ordem pública e de polícia judiciária de apuração de infrações pe nais.
+**Art. 7º** - Constitui-se o pessoal da Policia Civil de ocupantes de cargos, devidamente qualificados, na forma deste estatuto, com atuação nas áreas de polícia administrativa de manutenção. da ordem pública e de polícia judiciária de apuração de infrações pe nais.
 
 **Art. 89** - A função policial civil e privativa dos po liciais civis do quadro da Secretaria de Segurança, e seus cargos ' são de provimento efetivo e em comissão.
 

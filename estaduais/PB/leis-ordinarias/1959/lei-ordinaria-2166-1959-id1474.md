@@ -21,9 +21,9 @@ LEI N. 2.100 de 15 de Outubro Autoriza o Poder Execu tivo a subvencionar a "Casa
 
 O Governador do Estado da Paraíba: Faço daber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a subvenci onar com C$ 120.000,00 (cento e vinte mil cruzeiros) e ( 30.000, 00 (oitenta mil cruzeiros) anuais, respectivamente, a "Casa do Menino " e a "Creche Felix Araujo", ambas do município de Campina Grande.
+**Art. 1º** - Fica o Poder Executivo autorizado a subvenci onar com C$ 120.000,00 (cento e vinte mil cruzeiros) e ( 30.000, 00 (oitenta mil cruzeiros) anuais, respectivamente, a "Casa do Menino " e a "Creche Felix Araujo", ambas do município de Campina Grande.
 
-**Art. 22** - É o Poder Executivo igualmente autorizado a abrir o crédito especial até à importância de Cr$ 120.000,00 (cento e vinte mil cruzeiros) e (r$ 80.000,00 (oitenta mil cruzeiros) para a - tender aos encargos, ora criados.
+**Art. 2º** - É o Poder Executivo igualmente autorizado a abrir o crédito especial até à importância de Cr$ 120.000,00 (cento e vinte mil cruzeiros) e (r$ 80.000,00 (oitenta mil cruzeiros) para a - tender aos encargos, ora criados.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João Pesso a 13 de outubro de 1959; 71° da Proelamação da República. edio
 

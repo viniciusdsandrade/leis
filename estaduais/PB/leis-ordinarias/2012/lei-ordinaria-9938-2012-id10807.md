@@ -25,7 +25,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°** Fica o Poder Executivo autorizado a efetivar remane:iamento de dotações orçamentárias, até o valor de R$ 5.051.000,00 (cinco milhões e cinquenta e um mil reais), para atender as programações constantes do Anexo I, desta Lei.
 
-**Art. 20** Os recursos necessários à execução do disposto no artigo anterior decorrerüo da anulação parcial ou total de dotações constantes do orçamento do Tribunal de Justiça, no valor e rubricas indicados no Anexo li desta Lei.
+**Art. 2º** Os recursos necessários à execução do disposto no artigo anterior decorrerüo da anulação parcial ou total de dotações constantes do orçamento do Tribunal de Justiça, no valor e rubricas indicados no Anexo li desta Lei.
 
 **Art. 3°** Esta Lei entra em vigor na data de sua publicação.
 

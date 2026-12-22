@@ -21,7 +21,7 @@ LEI N. 1.241, de 25 de julho de 1955 Autoriza a abertura de crédito para fins q
 
 O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica o Govêrno do Estado autorizado a abrir, pela Secretaria da Agricultura, Viação e Obras Públicas, o crédito especial de ($ 700.000,00 (setecentos mil cruzeiros), des tinado aos seguintes serviços:
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir, pela Secretaria da Agricultura, Viação e Obras Públicas, o crédito especial de ($ 700.000,00 (setecentos mil cruzeiros), des tinado aos seguintes serviços:
 
 a) Posto de Higiene de Monteiro Conclusão do prédio .. €$ 200.000,00
 

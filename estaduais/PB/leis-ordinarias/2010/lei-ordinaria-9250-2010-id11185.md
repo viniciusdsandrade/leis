@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA :
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica reconhecida de Uti lidade Pública o Instituto Mo nte Sin"i de Pesquisas Médicas e Assistência à Saúde, localizado no Mwlicípio de João Pessoa, neste Estado .
+**Art. 1º** Fica reconhecida de Uti lidade Pública o Instituto Mo nte Sin"i de Pesquisas Médicas e Assistência à Saúde, localizado no Mwlicípio de João Pessoa, neste Estado .
 
 **Art. 2°** Esta Lei entra em vígor na data de sua publicação.
 

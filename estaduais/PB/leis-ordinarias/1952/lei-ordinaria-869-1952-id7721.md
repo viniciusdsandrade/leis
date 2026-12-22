@@ -27,7 +27,7 @@ Osías Nacre Gores (Publicada no "Diário Oficial" de 3.1.53). "" 1" 1 1 1 1 19 
 
 **Art. 1º** - Fica o Poder Executivo nutorizado a adquirir, mediante prévia ovaliação, realizada por comissão designada pelo Chefe do Govêrno, o "Grande Hotel" de Brejo das Freiras, juntamente con tôdao as suas benfeitorins, móveis e utensílios.
 
-**Art. 22** - Poderá o Covêrno do Estado, vedados os no- nopólios, arrendar ou ceder o exploração dos bens pertencentes ao pa - trimônio estadual, existentes na Estância Hidro-Mineral de Brejo das Freiras, à pessoa ou pessoas físicas reconhecidamente idôneas, a Insti tuições Socinis ou Entidades Autárquicas de fins assistenciais, de âmbito federal, estaduel ou municipal, celebrando contrato, convênio ou acôrdo.
+**Art. 2º** - Poderá o Covêrno do Estado, vedados os no- nopólios, arrendar ou ceder o exploração dos bens pertencentes ao pa - trimônio estadual, existentes na Estância Hidro-Mineral de Brejo das Freiras, à pessoa ou pessoas físicas reconhecidamente idôneas, a Insti tuições Socinis ou Entidades Autárquicas de fins assistenciais, de âmbito federal, estaduel ou municipal, celebrando contrato, convênio ou acôrdo.
 
 **§ 18** - O arrendanento ou sessão de exploração com - preenderá a utilização das fontes termais de Brejo das Freiras, cuja concessão está outorgada no datado.
 
@@ -35,11 +35,11 @@ Osías Nacre Gores (Publicada no "Diário Oficial" de 3.1.53). "" 1" 1 1 1 1 19 
 
 Art. 3e - O prezo de arrendamento ou cessão de explo reção não excederá de dez (10) anos, renovável por mais dez (10), se assim convier eo interesse publico.
 
-**Art. 49** - A Instituição Social, Entidade Autárquica ou pessoas físicas arrendatárias ou cessionárias da explotação dos bens n que se refere esta lei, se obrigarão a permitir o acesso aos ba nhos e o uso da água ternal das fontes para fins de consumo à popula - ção local, vedadas as preferências a estabilecimentos ou a indivíduos.
+**Art. 4º** - A Instituição Social, Entidade Autárquica ou pessoas físicas arrendatárias ou cessionárias da explotação dos bens n que se refere esta lei, se obrigarão a permitir o acesso aos ba nhos e o uso da água ternal das fontes para fins de consumo à popula - ção local, vedadas as preferências a estabilecimentos ou a indivíduos.
 
 **Parágrafo único** - O Estado fiscalizará o cumprimento do disposto neste artico, devendo p re tal entabelecer no contrato de arrendamento ou cessão previsto nesta lei, as normas que se fizerem ne cessarias.
 
-**Art. 59** - Desde que seja efetuada a compra dos bens
+**Art. 5º** - Desde que seja efetuada a compra dos bens
 
 - 249 - - 3 - a que alude o artigo le desta lei e una vez imitido na posse dos mes mos, o Govêrno do Estado levará a efeito um plano de urganização da referida Estância Hidro-Mineral, podendo facilitar a construção de prédios residencinis e comercinis, observados os requisitos arquitetônicos pré-estabelecidos, mediante o loteanento dos terrenos perten centes ao patrimônio estadual, alí existentes.
 
@@ -49,6 +49,6 @@ Art. 6e - O Govêrno do Estado facilitará, indistinta mente, as iniciativos de 
 
 **Art. 8º** - Aos hóspedes oficiais, assim considerados- pelo Govêrno do istado, será assegurada a redução de cinquenta por cento (50%) nas diárias de nospedagem do "Grande Hotel" de Brejo das Freiras.
 
-**Art. 99** - Ista Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 30 de dezembro de 1952; 64º da Proclamação da República.
+**Art. 9º** - Ista Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 30 de dezembro de 1952; 64º da Proclamação da República.
 
 Joño Jurema (Publicada no "Diário Oficial" de 3.1.33).

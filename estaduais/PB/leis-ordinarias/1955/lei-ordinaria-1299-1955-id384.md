@@ -21,8 +21,8 @@ LEI N. 1.299, de 26 de outubro de 19 55 Reconhece de utilidade pública e Fubven
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legiclativo decreta e eu sanciono a reguinte Lei:
 
-**Art. 18** - Fica reconhecido de utilidade públion o Centro Beneficente de Artistar e Operários", da cidare de Guarabira, dêste Istado.
+**Art. 1º** - Fica reconhecido de utilidade públion o Centro Beneficente de Artistar e Operários", da cidare de Guarabira, dêste Istado.
 
-**Art. 28** - É concedida à mesma sociedade uma suh - vonção anual de " 12.000,00 (doze mil cruzeiros).
+**Art. 2º** - É concedida à mesma sociedade uma suh - vonção anual de " 12.000,00 (doze mil cruzeiros).
 
-**Art. 38** - A presente Lei entrará em vigôr na data de sua publicação, revoza ar as disposições em contrario. Palácio do Govêrno do Istado da Paraíba, em João Pessoa, 26 de outubro de 1955; 678 da Proclamação da República. Via herefons
+**Art. 3º** - A presente Lei entrará em vigôr na data de sua publicação, revoza ar as disposições em contrario. Palácio do Govêrno do Istado da Paraíba, em João Pessoa, 26 de outubro de 1955; 678 da Proclamação da República. Via herefons

@@ -21,11 +21,11 @@ LEI N. 1.543, de 9 de outubro de 19 56 Reconheçe de utilidade públicą o "Grê
 
 O Governador do EstadO da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica reconhecido, como de utilidade pública, o "Grêmio Morenense", sediado na cidade de Solânea, déste Estado.
+**Art. 1º** - Fica reconhecido, como de utilidade pública, o "Grêmio Morenense", sediado na cidade de Solânea, déste Estado.
 
 **Art. 2°** - VETADO.
 
-**Art. 38** - VETADO.
+**Art. 3º** - VETADO.
 
 **Art. 4º** - Esta lei entrará em vigor, na datade sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 9 de outubro de 1956, 680 da Proclamação da República. VETO PARCIAL Veto, parcialmente, em seus artigos 24 e 3º, o Projeto de Lei n° 376/56, por considerá-lo contrário ao inte rêsse público e com fundamento no art. 33, § 18, da Constitui
 

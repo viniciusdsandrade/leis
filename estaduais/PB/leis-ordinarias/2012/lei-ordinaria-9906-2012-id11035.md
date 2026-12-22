@@ -29,11 +29,11 @@ Institni o Programa de Aposentadoria Incentivada - PAI - para os Servidores Efet
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 30 c/c o § 7° do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-**Art. 10** Fica Instituído o Programa de Aposentadoria Incentivada - PAI· visando incentivar a aposentadoria dos Servidores Efetivos da Assembléia Legislativa do Estado da Paraíba.
+**Art. 1º** Fica Instituído o Programa de Aposentadoria Incentivada - PAI· visando incentivar a aposentadoria dos Servidores Efetivos da Assembléia Legislativa do Estado da Paraíba.
 
 **Parágrafo único.** O programa instituído por esta Lei compreende um conjunto de incentivos objetivando, nos prazos e condições aqui fixados, a adesão de servidores ocupantes dos cargos efetivos constantes do Quadro Pennanente.
 
-**Art. 20** O Programa de Aposentadoria Incentivada a que se refere esta Lei destina~se, exclusivamente. aos servidores efetivos integrantes do Quadro Permanente de Pessoal da Assembléia Legislativa do Estado da Paraíba e que já tenbam preenchidos os requisitos para aposentadoria integral - e não tenbam atingido a idade para aposentadoria compulsória - nos termos da Legislação em vigor.
+**Art. 2º** O Programa de Aposentadoria Incentivada a que se refere esta Lei destina~se, exclusivamente. aos servidores efetivos integrantes do Quadro Permanente de Pessoal da Assembléia Legislativa do Estado da Paraíba e que já tenbam preenchidos os requisitos para aposentadoria integral - e não tenbam atingido a idade para aposentadoria compulsória - nos termos da Legislação em vigor.
 
 **§ 10** O prazo para adesão ao Programa será de 30 (trinta) dias, contados da publicação desta Lei. ~
 

@@ -21,7 +21,7 @@ LEI N.° 3.962, DE 16 DE JANEIRO DE 1978. Cria o Distrito de Gravatá no Mu nic�
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica criado o Distrito Administrativo e Judiciário denominado Gravatá, no Município de Antenor Navarro, com sede no povo ado de Roça Grande, que é elevado ao predicamento de Vila, e cujos limites são os seguintes:
+**Art. 1º** - Fica criado o Distrito Administrativo e Judiciário denominado Gravatá, no Município de Antenor Navarro, com sede no povo ado de Roça Grande, que é elevado ao predicamento de Vila, e cujos limites são os seguintes:
 
 a) ao Norte, com a BR-230;
 
@@ -31,6 +31,6 @@ c) a Leste, com o Município de Sousa;
 
 d) a Oeste, com o Município de Cajazeiras.
 
-**Art. 28** - Esta Lei entrará em vigor na data de sua pu - blicação, revogadas as disposições em contrário. Paço da Assembleia Legislativa do Estado da Paraiba, em João Pessoa, 16 de janeiro de 1978. Limando bris Сімо ANTONIO MOMINANDO DINIZ Presidente augurałął ARES DE ALBUQUERQUE 1° Secretário Amano LAÉRCIO PIRES DE SOUZA 2° Secretário
+**Art. 2º** - Esta Lei entrará em vigor na data de sua pu - blicação, revogadas as disposições em contrário. Paço da Assembleia Legislativa do Estado da Paraiba, em João Pessoa, 16 de janeiro de 1978. Limando bris Сімо ANTONIO MOMINANDO DINIZ Presidente augurałął ARES DE ALBUQUERQUE 1° Secretário Amano LAÉRCIO PIRES DE SOUZA 2° Secretário
 
 D. OFICIAL DATA

@@ -25,11 +25,11 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica o Poder Executivo autorizado a doar à Sociedade Anônima de Eletrificação da Paraíba-SAELPA-, e suas controladas, patrocinadas e associadas, para a edificação de suas sedes, uma área de 24.972,50 metros quadrados, localizados na BR-230, Km 24, Cristo Redentor, na capital do Estado.
 
-Art. 2Q - A área de que trata o artigo precedente, limita-se ao norte, leste e oeste com área remanescente do doador; ao sul com a BR-230, Km 25, e com os fundos do terreno do Edifício sede da Sociedade Anônima de Eletrificação da Paraíba - SAELPA.
+Art. 2º - A área de que trata o artigo precedente, limita-se ao norte, leste e oeste com área remanescente do doador; ao sul com a BR-230, Km 25, e com os fundos do terreno do Edifício sede da Sociedade Anônima de Eletrificação da Paraíba - SAELPA.
 
-Art. 3Q - O imóvel de que trata esta lei reverterá ao patrimônio do Estado, caso não seja utilizado para o fim indicado no art. lQ, dentro do prazo de 12 (doze) meses, contados a partir da data da assinatura da escritura de doação.
+Art. 3º - O imóvel de que trata esta lei reverterá ao patrimônio do Estado, caso não seja utilizado para o fim indicado no art. lQ, dentro do prazo de 12 (doze) meses, contados a partir da data da assinatura da escritura de doação.
 
-Art. 4Q - A Procuradoria Geral do Estado, através da Procuradoria do Domínio, promoverá a elaboração dos atos necessários à efetivação da doação autorizada por es a lei.
+Art. 4º - A Procuradoria Geral do Estado, através da Procuradoria do Domínio, promoverá a elaboração dos atos necessários à efetivação da doação autorizada por es a lei.
 
 CAE/nvs
 

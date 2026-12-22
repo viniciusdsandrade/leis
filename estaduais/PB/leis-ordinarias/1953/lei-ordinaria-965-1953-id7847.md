@@ -19,10 +19,10 @@ ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA JOÃO PESSOA, P.B. IBI N° 965, DE 18 D
 
 O Presidente de Assembléia faz saber que o Poder Legia lativo do Estado decreta • promilga a seguinte Lei:
 
-**Art. 18** - Fica acrescido de uma letra o padrão dos car gos de Coletores Efetivos do Quadro Permanente do Estado, sem preja so das demais vantagens constantes do Decreto-Lei n° 31, de 2 de Ja neiro de 1947 e da Lei n8 281, de 2 de Dezembro de 1948.
+**Art. 1º** - Fica acrescido de uma letra o padrão dos car gos de Coletores Efetivos do Quadro Permanente do Estado, sem preja so das demais vantagens constantes do Decreto-Lei n° 31, de 2 de Ja neiro de 1947 e da Lei n8 281, de 2 de Dezembro de 1948.
 
-**Art. 28** - & eleração de padrão de que trata esta Lo1 efetivar-se-á, nediante simples apostilha nos efemios dos funcioná - rios beneficiados, a ser providenciada pela repartição competente, no praso de trinta (30) dias.
+**Art. 2º** - & eleração de padrão de que trata esta Lo1 efetivar-se-á, nediante simples apostilha nos efemios dos funcioná - rios beneficiados, a ser providenciada pela repartição competente, no praso de trinta (30) dias.
 
-**Art. 38** - A despesa ora criada figurará no orçamento do Estado para o proxino exercicio.
+**Art. 3º** - A despesa ora criada figurará no orçamento do Estado para o proxino exercicio.
 
-**Art. 40** - Esta lei entrara eu vigor a partir de 18 de Janeiro de 1954, revogadas as disposições es contrário. Paço de Assembléia Legislativa do Estado da Paraiba, 18 de Novembro de 1953. PRESIDENTE depotes: Nedor se dele paia 10 SECRETÁRIO Juntakinis 28 SECRETARIO (Publicado no SIARTO DA ASSEMBLÉIA de 20-Movembro-1053)
+**Art. 4º** - Esta lei entrara eu vigor a partir de 18 de Janeiro de 1954, revogadas as disposições es contrário. Paço de Assembléia Legislativa do Estado da Paraiba, 18 de Novembro de 1953. PRESIDENTE depotes: Nedor se dele paia 10 SECRETÁRIO Juntakinis 28 SECRETARIO (Publicado no SIARTO DA ASSEMBLÉIA de 20-Movembro-1053)

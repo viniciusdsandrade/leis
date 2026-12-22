@@ -21,6 +21,6 @@ LEI N° 1.496, DE 6 DE JULHO DE 1956. Autoriza o Govêrno do Estado a conceder p
 
 O Presidente da Assembléia fas saber que o Poder Lagia- lativo do Estado decreta e promulga a seguinte leis
 
-**Art. 18** - Fica o Govêrno do Estado autorisado a conce - der a José Raimundo da Silva, Ana Maria da Silva e José Paulo da Silva, filhos menores do ex-funcionário público falecido - Paulo Raimundo da Silva, a pensão mensal de la 900,00 (novecentos crusei- ros).
+**Art. 1º** - Fica o Govêrno do Estado autorisado a conce - der a José Raimundo da Silva, Ana Maria da Silva e José Paulo da Silva, filhos menores do ex-funcionário público falecido - Paulo Raimundo da Silva, a pensão mensal de la 900,00 (novecentos crusei- ros).
 
-**Art. 28** - Esta Lei entrará en vigor a 18 de Janeiro de 1956, revogadas as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 6 de Julho de 1956. Distin teman, de le PRESIDENTE левіВававй 10 OBCRETARIO . \* 2°SECHSTARIO®ł (PUBITCADA NO DIÁRIO DA ASSIMBIETA de 10-JULHO-1956)•
+**Art. 2º** - Esta Lei entrará en vigor a 18 de Janeiro de 1956, revogadas as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 6 de Julho de 1956. Distin teman, de le PRESIDENTE левіВававй 10 OBCRETARIO . \* 2°SECHSTARIO®ł (PUBITCADA NO DIÁRIO DA ASSIMBIETA de 10-JULHO-1956)•

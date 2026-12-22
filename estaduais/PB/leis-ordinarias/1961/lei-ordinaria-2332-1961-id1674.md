@@ -19,12 +19,12 @@ GOVÊRNO DA PARAIBA LIl Nº2.332, de 11 de Agôsto de 1961 Autoriza o Govêmo do
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decrete e eu sanci ono seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a assumir responsabilidade solidária em empréstimo, até o montante de .... C$ 6.000.000,00 (seis milhões de cruzeiros), a ser contraido pela Pre Feitura do Município de Malta, com a Caiza Econômica Federal da raíba.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a assumir responsabilidade solidária em empréstimo, até o montante de .... C$ 6.000.000,00 (seis milhões de cruzeiros), a ser contraido pela Pre Feitura do Município de Malta, com a Caiza Econômica Federal da raíba.
 
-**Art. 28** - O empréstimo de que trata o artigo anterio r terá a aplicação exclusiva na execução do plano de eletrificação da mencionada cidade de Malta, e para o qual, por Leis Municijais nes 96, de 24 de março e 87, de 25 de maio de 1960, publicadas no Diário Oficial do Estado, será oferecido 50% da quota do Imposto de Renda, previsto no § 4º, do art. 15, da Constituição da República.
+**Art. 2º** - O empréstimo de que trata o artigo anterio r terá a aplicação exclusiva na execução do plano de eletrificação da mencionada cidade de Malta, e para o qual, por Leis Municijais nes 96, de 24 de março e 87, de 25 de maio de 1960, publicadas no Diário Oficial do Estado, será oferecido 50% da quota do Imposto de Renda, previsto no § 4º, do art. 15, da Constituição da República.
 
 **Parágrafo único** - O empréstino a que se refere a presen te Lei destina-se exclusivamente, à execução do plano de eletrifica - ção do Município de Malta e será pago pela Caixa Econômica direta e parceladamente ao contratante do serviço, mediante apresentação dos recibos das despesas com os trabalhos já realizados, visados pelo Che fe da Edilidade.
 
-**Art. 38** - Esta Lei entrará em Vicor na data de sua pu - blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de Agosto de 1961; 722\ da Proclamação da República.
+**Art. 3º** - Esta Lei entrará em Vicor na data de sua pu - blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de Agosto de 1961; 722\ da Proclamação da República.
 
 NO D. O rm13: 8 '61

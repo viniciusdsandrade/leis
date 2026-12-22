@@ -21,7 +21,7 @@ LEI N. 2.212 de 27 de Incorpora aos vencimentos e salários dos servidores estad
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica incorporado aos vencimentos e salárí- os dos servidores estaduais o"Abôno Provisório" a que se refere a
+**Art. 1º** - Fica incorporado aos vencimentos e salárí- os dos servidores estaduais o"Abôno Provisório" a que se refere a
 
 Lei n° 1.856, de 15 de Setembro de 1958.
 
@@ -29,6 +29,6 @@ Art. 2ª - Não se compreendem no dispositivo do arti go anterior os funcionári
 
 Art. 3ª - O aumento dos paûrões de vencimentos decor rente da incorporação do abono correrá, no exercício de 1960, por conta da dotação orçamentária prevista para o "Abôno Provisório " e mais do crédito especial da importância até C$ 25.000.000,00 (vin te e cinco milhões de cruzeiros), que o Poder Executivo fica auto rizado a abrir, para cumprimento da vantagem extensiva aos inati- VOS.
 
-**Art. 42** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrério. Palácio do Govêrno do Estado da Paraíba, em João Peg soa, 27de janeiro de 1960; 729 da Proclamação da República.
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrério. Palácio do Govêrno do Estado da Paraíba, em João Peg soa, 27de janeiro de 1960; 729 da Proclamação da República.
 
 • P. O. 28/// 1960

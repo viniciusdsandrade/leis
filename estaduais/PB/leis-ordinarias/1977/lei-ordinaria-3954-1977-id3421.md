@@ -21,10 +21,10 @@ LEI N.° 3.954 , de 14 de de 19 77 dezembro Autoriza a abertura de Crédito Espe
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 18** - Fica o Poder Executivo autorizado a abrir Crédito Especial, no valor de Cr$ 4.000.000,00, ao orçamento da Se cretaria da Segurança Pública, destinado ao repasse dos recursos para o Fundo Especial de SegurançaPública-FESP, criado pela Lei nº 3.928, de 25 de outubro de 1977.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir Crédito Especial, no valor de Cr$ 4.000.000,00, ao orçamento da Se cretaria da Segurança Pública, destinado ao repasse dos recursos para o Fundo Especial de SegurançaPública-FESP, criado pela Lei nº 3.928, de 25 de outubro de 1977.
 
-**Art. 29** - Os recursos orçamentários necessários ao crédito de que trata o artigo anterior serão definidos nos respectivos decretos de abertura, assim como a classificação da despesa.
+**Art. 2º** - Os recursos orçamentários necessários ao crédito de que trata o artigo anterior serão definidos nos respectivos decretos de abertura, assim como a classificação da despesa.
 
-**Art. 39** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 14 de dezembro de 19779, 890 da Proclamação da República. cha IVAN BICHARA SOBREIRA раши Afranio Neves de Mela Luiz Alberto Moreira Coutinho
+**Art. 3º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 14 de dezembro de 19779, 890 da Proclamação da República. cha IVAN BICHARA SOBREIRA раши Afranio Neves de Mela Luiz Alberto Moreira Coutinho
 
 1 19 7 7 t.m

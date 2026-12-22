@@ -21,10 +21,10 @@ LEI N.2.310 de 27 de Junho Autoriza a abertura de crédito especial, com vigenci
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a abrir o crédito especial de c$ 1.000.000,00 (hum milhão de cruzeiros), con vigência em dois (2) exercícios, através da Secretaria de Viaç ao e Obras Públicas, destinado à construção do Colégio Apostólico Es trela do Mar", nesta Capital.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito especial de c$ 1.000.000,00 (hum milhão de cruzeiros), con vigência em dois (2) exercícios, através da Secretaria de Viaç ao e Obras Públicas, destinado à construção do Colégio Apostólico Es trela do Mar", nesta Capital.
 
-**Art. 22** - A importância a que se refere o artigo ante rior poderá ser dividida em cinco (5) prestações em cada exercí - cio.
+**Art. 2º** - A importância a que se refere o artigo ante rior poderá ser dividida em cinco (5) prestações em cada exercí - cio.
 
-**Art. 38** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Possoa 27de Junho de 1961;72° da Proclamação da República. cais 0C
+**Art. 3º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Possoa 27de Junho de 1961;72° da Proclamação da República. cais 0C
 
 AI CADC I. D. O. ¡ESTA . TA A Em 2% € 19€0 Rip 1 - 7-61

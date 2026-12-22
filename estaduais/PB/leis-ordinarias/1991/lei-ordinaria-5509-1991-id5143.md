@@ -49,7 +49,7 @@ CAE/nvs
 
 -2-
 
-Art. 2Q - Ficam extintos do quadro do Ministério Público Estadual, na medida em que forem vagando, os seguintes cargos:
+Art. 2º - Ficam extintos do quadro do Ministério Público Estadual, na medida em que forem vagando, os seguintes cargos:
 
 a) na Comarca de Esperança, 02 (dois) cargos de Promotor de Justiça, Símbolo MP-1;
 
@@ -59,9 +59,9 @@ c) na Comarca de Alhandra, 01 (hum) cargo de Promotor de Justiça, Símbolo MP-1
 
 d) na Comarca de Cruz do Espírito Santo, 01 (hum) cargo de Promotor de Justiça, Símbolo MP-2.
 
-Art. 3Q - Fica criado nas Comarcas de Pombal, Itaporanga e Esperança, respectivamente, 01 (hum) cargo de Promotor de Justiça Curador do Meio Ambiente, do Consumidor, do Patrimônio Público, dos bens e direitos de valor artístico, estético, histórico, turístico e paisagístico, símbolo MP-2.
+Art. 3º - Fica criado nas Comarcas de Pombal, Itaporanga e Esperança, respectivamente, 01 (hum) cargo de Promotor de Justiça Curador do Meio Ambiente, do Consumidor, do Patrimônio Público, dos bens e direitos de valor artístico, estético, histórico, turístico e paisagístico, símbolo MP-2.
 
-Art. 4Q - Ficam criados no quadro do Ministério Público Estadual, para os fins da Lei instituidora dos Juizados Especi ais, os seguin tes cargos :
+Art. 4º - Ficam criados no quadro do Ministério Público Estadual, para os fins da Lei instituidora dos Juizados Especi ais, os seguin tes cargos :
 
 a) na Comarca da Capital, 02 (dois) cargos de Promotor de Justiça, Símbolo MP-3;
 
@@ -75,7 +75,7 @@ Art. SQ - As despesas decorrentes de aplicação desta Lei correrão à conta da
 
 -3-
 
-Art. 6Q - Esta Lei entrará em vigor na data da sua publicação, revogadas as disposições legais em contrário.
+Art. 6º - Esta Lei entrará em vigor na data da sua publicação, revogadas as disposições legais em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 21 de novembro de 1991; 103Q da Proclamação da República.
 

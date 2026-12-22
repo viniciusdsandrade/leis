@@ -21,8 +21,8 @@ LEI N. 2.237 de 11 de Autoriza a abertura do crédi to adicional de Cr$ 3.500.00
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executivo autorizado a abrir o crédito adicional da quantia de Cn) 3.500.000,00 (três milhões e quinhentos mil cruzeiros), referente à contribuição do istado para a Associação Nordestina de Crédito e Assistência Rural (ANCAR)-Pro grama Estadual da Paraíba, do exercício de 1960.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito adicional da quantia de Cn) 3.500.000,00 (três milhões e quinhentos mil cruzeiros), referente à contribuição do istado para a Associação Nordestina de Crédito e Assistência Rural (ANCAR)-Pro grama Estadual da Paraíba, do exercício de 1960.
 
-**Art. 22** - Revogam-se as disposições em contrário. Palácio do Govêro do Estado Da Paraíba, em João Pessoa, 11 de Abril de 1960; 72º da Proclamação da República. Mi demana fina
+**Art. 2º** - Revogam-se as disposições em contrário. Palácio do Govêro do Estado Da Paraíba, em João Pessoa, 11 de Abril de 1960; 72º da Proclamação da República. Mi demana fina
 
 Em /3/ 1360

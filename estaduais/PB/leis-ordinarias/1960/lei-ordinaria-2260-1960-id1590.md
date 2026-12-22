@@ -19,18 +19,18 @@ GOVÊRNO DA PARAIBA LEl N. 2.260 de 28 de Maio de 19 60 Reestrutura a carreira d
 
 O Governador do Estado de Paraíba: Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Lei.
 
-**Art. 19** - A carreira de Inspetor de Trânsito, do Quadro Permanente do Estado terá a seguinte estrutura: 65 cargos da classe "D" 35 cargos da classe "E" 10 cargos da classe "F" 10 cargos da classe "G"
+**Art. 1º** - A carreira de Inspetor de Trânsito, do Quadro Permanente do Estado terá a seguinte estrutura: 65 cargos da classe "D" 35 cargos da classe "E" 10 cargos da classe "F" 10 cargos da classe "G"
 
-**Art. 28** - Fican automàticamente classificados nas clas ses G, F, E, e D, os atuais ocupantes das classes E, D, C, e B,res pectivamente.
+**Art. 2º** - Fican automàticamente classificados nas clas ses G, F, E, e D, os atuais ocupantes das classes E, D, C, e B,res pectivamente.
 
 **Art. 3º** - Ficam asseguradas à classe de Guarda Civil do Estado as mesmas vantagens concedidas aos Inspetores de Trânsito, objeto da presente Lei.
 
-**Art. 42** - Fica elevado para o padrão H o vencimento do cargo de Chefe do Tráfego, lotado na Delegacia Especial de Trân sito.
+**Art. 4º** - Fica elevado para o padrão H o vencimento do cargo de Chefe do Tráfego, lotado na Delegacia Especial de Trân sito.
 
-**Art. 58** - Os funcionários atingidos por esta Lei deve rão apostilar seus títulos no Departamento do Serviço Público, no prazo de trinta dias, a partir da publicação desta Lei.
+**Art. 5º** - Os funcionários atingidos por esta Lei deve rão apostilar seus títulos no Departamento do Serviço Público, no prazo de trinta dias, a partir da publicação desta Lei.
 
 MEDLCALO T DESTA LAR # 11^ 60 Fm 291\_
 
-**Art. 62** - Fica autorizado o Poder Executivo a abrir o crédito especial até a importância de Cr$408.000,00 ( quatrocentos e oito mil cruzeiros), para cobertura da despesa ora criada.
+**Art. 6º** - Fica autorizado o Poder Executivo a abrir o crédito especial até a importância de Cr$408.000,00 ( quatrocentos e oito mil cruzeiros), para cobertura da despesa ora criada.
 
 **Art. 7º** - Esta Lei entrá em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de Maio de 1960, 722 da Proclamação da República.

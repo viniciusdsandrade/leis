@@ -21,7 +21,7 @@ LEI N.° 3.621 , de 05 de agôsto de 19 70 Reconhece de utilidade pública o Cen
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 12** - Fica reconhecida de utilidade pública o Cen tro Beneficente "Cuité de Mamanguape", com séde na Vila de igual no me do Município de Mamanguape, fundado no dia 3 de agôsto de 1968 , com seus estatutos publicados no Jornal "A União" de 08 de março de 1969, e devidamente registrados às fls. 6 do Livro A n° 1, de Pes - soas Jurídicas, 1º Cartório daquela Comarca.
+**Art. 1º** - Fica reconhecida de utilidade pública o Cen tro Beneficente "Cuité de Mamanguape", com séde na Vila de igual no me do Município de Mamanguape, fundado no dia 3 de agôsto de 1968 , com seus estatutos publicados no Jornal "A União" de 08 de março de 1969, e devidamente registrados às fls. 6 do Livro A n° 1, de Pes - soas Jurídicas, 1º Cartório daquela Comarca.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - de agôsto de 1970; 828 da Proclamação da Repíblica. soa, 05
 

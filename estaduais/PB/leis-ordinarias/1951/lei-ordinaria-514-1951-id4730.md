@@ -37,10 +37,10 @@ a) - com o primeiro, ampliar o acordo com o S.E.SIP., incluindo no novo plano os
 
 b) - com os dois outros Ministérios, um convênio visando a criação e o desenvolvimento de um plano de 1- migração e de colonização.
 
-**Art. 30** - Para fazer face às despesas necessarias à realização dêsses acôrdos, é o Govêrno do Estado autorizado, também, a abrir orédito especial até a importância
+**Art. 3º** - Para fazer face às despesas necessarias à realização dêsses acôrdos, é o Govêrno do Estado autorizado, também, a abrir orédito especial até a importância
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GQVERNO, 10-Fevereiro-1951 SECRETÁRIO
 
 de M 10.000.000,00 (dez milhões de cruzeiros).
 
-**Art. 42** - A presente Lei entrara em vigôr na data de sua publicação, prorrogando-se, se necessário, sua vigência até o exercício de 1952. Palácio do Govêrno do Estado da Paraíba, em Jão Pessoa, 8 de fevereiro de 1951; 630 da Proclamação da República.
+**Art. 4º** - A presente Lei entrara em vigôr na data de sua publicação, prorrogando-se, se necessário, sua vigência até o exercício de 1952. Palácio do Govêrno do Estado da Paraíba, em Jão Pessoa, 8 de fevereiro de 1951; 630 da Proclamação da República.

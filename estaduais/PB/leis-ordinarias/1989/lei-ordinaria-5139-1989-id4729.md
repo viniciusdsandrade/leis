@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARA1BA: Faço saber que o Poder Legislativo decreta e
 
 Art. lQ - Fica reconhecida como entidade de Utilidade Pública a Associação dos Moradores do Conjunto Residencial D. Glauce Burity em João Pessoa - Pb.
 
-Art. 2Q - A presente Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+Art. 2º - A presente Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 24 de maio de 1989; 101Q da Proclamação da República •
 

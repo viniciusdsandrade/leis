@@ -23,11 +23,11 @@ Denomina de Prefeito Antônio Silveira Lucas, o Centro de Saúde Estadual de Cam
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica denominado de Prefeito Antônio Silveira Lucas, o Centro de Saúde Estadual da cidade de Camalaú-Pb.
+**Art. 1º** - Fica denominado de Prefeito Antônio Silveira Lucas, o Centro de Saúde Estadual da cidade de Camalaú-Pb.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 39** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 11 de setembro de 1991; 1039 da Proclamação da República.
 

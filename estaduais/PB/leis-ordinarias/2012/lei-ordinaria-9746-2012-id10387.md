@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sauciono a seguinte Lei:
 
-**Art. 10** Fica denominada de Professora Nicéa Claudino F~mandes, a Unidade de Ensino da Escola Técnica Estadual, localizada no Município de Cajazeiras, neste Estado.
+**Art. 1º** Fica denominada de Professora Nicéa Claudino F~mandes, a Unidade de Ensino da Escola Técnica Estadual, localizada no Município de Cajazeiras, neste Estado.
 
-**Art. 20** Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
 PALÁCIO DO GOVERNO DO ESTADO DA
 

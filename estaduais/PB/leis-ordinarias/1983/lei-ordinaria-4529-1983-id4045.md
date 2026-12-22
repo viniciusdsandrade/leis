@@ -21,8 +21,8 @@ LEI N.° 4.529 de 19 83 novembro Reconhece de utilidade pública, a Fundação "
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de utilidade publica, a Fun dação "Nivaldo Gomes de Sã", com sede e foro na cidade de Sousa-Pb.
+**Art. 1º** - Fica reconhecida de utilidade publica, a Fun dação "Nivaldo Gomes de Sã", com sede e foro na cidade de Sousa-Pb.
 
-**Art. 20** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 18 de novembro de 1983; 950 da Proclamação da República. WALSON LEITE BR Governador Luiz Silvio Ramalho Secretário do Interior e Justiça
+**Art. 2º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 18 de novembro de 1983; 950 da Proclamação da República. WALSON LEITE BR Governador Luiz Silvio Ramalho Secretário do Interior e Justiça
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 92111 / 1883 Ăuleide

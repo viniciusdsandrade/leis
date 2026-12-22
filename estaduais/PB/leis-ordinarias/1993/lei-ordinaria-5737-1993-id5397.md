@@ -23,11 +23,11 @@ Reconhece de Utilidade Pública a Cam panha Educacional do Menor com sede e foro
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Pública a Campanha Educacional do Menor com sede e foro nesta Capital.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Campanha Educacional do Menor com sede e foro nesta Capital.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 20 de maio de 1993: 1050 da Proclamação da República.
 

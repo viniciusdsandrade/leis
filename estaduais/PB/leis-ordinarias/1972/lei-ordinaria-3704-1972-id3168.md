@@ -21,9 +21,9 @@ LEI N.° 3.704 , de 11 de de 19 72 dezembro Autoriza a constituição da "A U- N
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado a consti tuir uma sociedade de economia mista, denominada "A UNIÃO" - Companhia Editora, vinculada à Secretaria da Divulgação e Turismo, com sede e fôro na cidade de João Pessoa e jurisdição em todo o territó rio nacional, sendo indeterminado o prazo de sua duração.
+**Art. 1º** - Fica o Poder Executivo autorizado a consti tuir uma sociedade de economia mista, denominada "A UNIÃO" - Companhia Editora, vinculada à Secretaria da Divulgação e Turismo, com sede e fôro na cidade de João Pessoa e jurisdição em todo o territó rio nacional, sendo indeterminado o prazo de sua duração.
 
-**Art. 22** - A "A UNIÃO" - Companhia Editora terd por objetivo:
+**Art. 2º** - A "A UNIÃO" - Companhia Editora terd por objetivo:
 
 I - Impressão, distribuição e venda dos jornais " A UNIÃO", Diário Oficial, Diário da Justiça e Diário da Assembléia;
 

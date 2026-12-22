@@ -27,4 +27,4 @@ CIVI: D O CAS A GOVERNADUR 28: 110 1 10.70 REP. 12-11:70
 
 Granvile Costa, terreno de forma irregular, con una área de 2.680,00 mº, Limi - tando-se ao sul com a granja do Estado, numa extensão de 119,00 m e ainda can a viúva Danilo Rosas com 32,00 m, ao norte com o loteamento Jardim Miranar e Rua Amando de Vasconcelos, numa extensão de 143,00 m, ao nascente com a viúva Danilo Rosas nuna extensão de 43,00 m.
 
-**Art. 30** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições en contrário. Palácio do Govêro do Estado da Paraíba, en João Pessoa, 26 de outubro de 1970; 820 da Proclamação da Repúblic
+**Art. 3º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições en contrário. Palácio do Govêro do Estado da Paraíba, en João Pessoa, 26 de outubro de 1970; 820 da Proclamação da Repúblic

@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 32191/1992 Nor
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/26729"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20282.pdf"
 sha256_fonte: "423701fdb64476cce963ac6d53596ff29e053ea1ee3d5e49af5c3c1d4b3b8c99"
-sha256_texto: "7e0ed5728fead961c7af70cc0a3ad5c6a66e100c441b2d42c8138b5b40ada6da"
+sha256_texto: "d8c60cf989158ab09038fa22791502ccdae4bbfc74e173aa3a228a88a3364fab"
 baixado_em: "2026-12-22"
 ---
 
@@ -92,7 +92,7 @@ I..... 1 , plebiscitária dar-se-á com o mini
 
 **Art. 6º** - As despesas decorrentes da realização do plebiscito e de sua divulgação correrão à conta do Orçamento Geral do Município, cabendo a este definir as dotações orçamentárias cabíveis ou encaminhar pedido de dotação especifica.
 
-**Art. 72** - No caso dos resultados apontados pelo pIe biscito indicarem a necessidade de legislação especifica para a sua aplicação, caberá à Mesa Diretora da Câmara Municipal, na pe~ soa de seu Presidente, apresentar Projeto de Lei que regule a matéria.
+**Art. 7º** - No caso dos resultados apontados pelo pIe biscito indicarem a necessidade de legislação especifica para a sua aplicação, caberá à Mesa Diretora da Câmara Municipal, na pe~ soa de seu Presidente, apresentar Projeto de Lei que regule a matéria.
 
 **Parágrafo único** - O referido Projeto de Lei deverá ser apresentado no prazo máximo de 120 (cento e vinte) dias,a co~ tar da data de declaração final dos resultados do plebiscito.
 

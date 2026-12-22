@@ -19,7 +19,7 @@ ESTADO DE RONDÔNIA ASSEMBLEIA LEGISLATIVA
 
 Lei n° 328 de 24 de setembro de 1991. Matéria vetada pelo Governador do Estado e manti da pela Assembléia Legislativa, do Projeto de Lei que "Institui o financiamento do Material Básico para construção da Casa Própria, para o pequeno agricultor". A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Silvernani Santos, Presidente da Assembléia Legisla tiva, nos termos do S 7º do Art. 42 da Constituição Estadual, pro mulgo a seguinte Lei:
 
-**Art. 19** - Fica criado o Sistema de Financiamento do Material Básico, para construção da Casa Própria, através do Beron Crédito Imobiliário-BCI., destinado ao pequeno produtor ru ral:
+**Art. 1º** - Fica criado o Sistema de Financiamento do Material Básico, para construção da Casa Própria, através do Beron Crédito Imobiliário-BCI., destinado ao pequeno produtor ru ral:
 
 I - Os recursos a serem aplicados no Sistema de serão da reserva própria, ou advindos de Financiamento, organis federais ou estaduais; e programas, mos
 
@@ -27,19 +27,19 @@ II - O sistema de financiamento será feito compatíveis com a política agríco
 
 III - Terão acesso ao financiamento, pequenos agricultores, que tenham lotes devidamente legalizados.
 
-**Art. 29** - O financiamento, de que trata esta Lei, será pago com a produção agrícola.
+**Art. 2º** - O financiamento, de que trata esta Lei, será pago com a produção agrícola.
 
-**Art. 39** - A Companhia de Armazéns Gerais de Ron dônia - CAGERO, de Crédito sera a intermediaria junto Banco ao Imobiliário - BCI., no cadastramento e compra dos produtos dos agricultores financiados.
+**Art. 3º** - A Companhia de Armazéns Gerais de Ron dônia - CAGERO, de Crédito sera a intermediaria junto Banco ao Imobiliário - BCI., no cadastramento e compra dos produtos dos agricultores financiados.
 
 **Parágrafo único** - Será firmado convênio entre a CAGERO e Banco de Crédito Imobiliario-BCI., estabelecendo as nor mas e critérios de repasse dos valores firmados nos contratos de financiamento.
 
-**Art. 49** - A quitação do débito, de que trata artigo 19, obedecerá os seguintes critérios:
+**Art. 4º** - A quitação do débito, de que trata artigo 19, obedecerá os seguintes critérios:
 
 a) um ano de carência, para o pagamento da la parcela;
 
 b) o débito será dividido em 4 (quatro) parcelas, vencíveis sempre no período da safra.
 
-**Art. 59** - Em caso de perda comprovada da safra agrícola, o agricultor terá o seu débito prorrogado.
+**Art. 5º** - Em caso de perda comprovada da safra agrícola, o agricultor terá o seu débito prorrogado.
 
 **Art. 69** - Esta Lei entra em vigor na data de sua publicação.
 

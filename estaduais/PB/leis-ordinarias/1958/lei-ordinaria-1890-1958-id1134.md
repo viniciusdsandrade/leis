@@ -19,7 +19,7 @@ GOVÊRNO DA PARAÍBA LEl N. 1.890, de 6 de Dezembro de 19 58 Considera de utilid
 
 O Governador do Estado da Paraíba: l'aço saber que o fuder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - rica considerado de utilidade publica o Instituto barito Antônio, de Campina Grande.
+**Art. 1º** - rica considerado de utilidade publica o Instituto barito Antônio, de Campina Grande.
 
 **Art. 2º** - Esta Iei entrará em vigor na data de sua publica ção, revogadas as disposições em contrário. Palácio do Govûrno do Estado da Paraíba, em João Pessoa, 6 de dezembro de 1958, 70º da Proclamação da República.
 

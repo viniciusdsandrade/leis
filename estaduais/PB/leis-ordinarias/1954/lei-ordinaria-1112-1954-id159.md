@@ -21,9 +21,9 @@ LEI N. 1.112,de 27 de dezembro de 19 5l Concede abono aos servi dores publicos e
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a soguinte Lei:
 
-**Art. 18** - É concedido aos servidores públicos civis e aos membros da Polícia Militar do Estado, ativos e inati - vos, un abono durante o mês de dezembro do corrente ano, pago sob o seguinte critério: E 500,00 - aos que percebem vencimentos ou sa lários inferiores ou iguais a & 600,00; O 440,00 - aos que percebem vencimentos ou sa lários além de @$ 600,00 até $ 1.000,00, inclusive; & 380,00 - aos que percebem vencimentos ou salários além de 0$ 1.000,00 até @$ 1.500,00, inclusive; ( 340,00 - aos que percebem vencimentos ou sa lários alón de $ 1.500,00 até @ 2.500,00, inclusive; Cã 300,00 - aos servidores públicos 1nativos , ••• (VETADO).
+**Art. 1º** - É concedido aos servidores públicos civis e aos membros da Polícia Militar do Estado, ativos e inati - vos, un abono durante o mês de dezembro do corrente ano, pago sob o seguinte critério: E 500,00 - aos que percebem vencimentos ou sa lários inferiores ou iguais a & 600,00; O 440,00 - aos que percebem vencimentos ou sa lários além de @$ 600,00 até $ 1.000,00, inclusive; & 380,00 - aos que percebem vencimentos ou salários além de 0$ 1.000,00 até @$ 1.500,00, inclusive; ( 340,00 - aos que percebem vencimentos ou sa lários alón de $ 1.500,00 até @ 2.500,00, inclusive; Cã 300,00 - aos servidores públicos 1nativos , ••• (VETADO).
 
-**Art. 20** - Ficam as autarquias estaduais autori zadas a concoder, aos seus funcionários, os benefícios da presente Lei.
+**Art. 2º** - Ficam as autarquias estaduais autori zadas a concoder, aos seus funcionários, os benefícios da presente Lei.
 
 Publicado no DIÁRIO OFICIAL desta data. GABINETE CIVIL DO GOVERNADOR, 29-12-1954 SECRETÁRIO DO GOVÊRNO
 

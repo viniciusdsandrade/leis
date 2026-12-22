@@ -21,7 +21,7 @@ LEI N.° 4.715 , de 20 de junho Reajusta vencimentos, salários, gratificações
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - São reajustados os níveis de retribuição dos servidores do Poder Legislativo - ativo e inativo - de conformida de com os critérios desta lei e valores mensais fixados em seus Anexos, obedecendo ao seguinte detalhamento:
+**Art. 1º** - São reajustados os níveis de retribuição dos servidores do Poder Legislativo - ativo e inativo - de conformida de com os critérios desta lei e valores mensais fixados em seus Anexos, obedecendo ao seguinte detalhamento:
 
 I - vencimentos e representação dos cargos de Dire - ção Especial (DE) e Direção e Assessoramento Superior (DAS) - (Anexo I- Tabelas 1, 2 e 3);
 
@@ -51,11 +51,11 @@ XI - salários dos Servidores regidos pelo Regime de Consolidação das Leis do 
 
 Parágrafo Único - Os proventos dos funcionários inativos são reajustados de acordo com o Anexo XI, respeitados , quando for o caso, os critérios de identidade de categoria e/ou equivalência de funções com os servidores em atividade, estabele cidos no § 19, do Art. 73, da Constituição do Estado da Paraíba.
 
-**Art. 28** - É fixado em Cr$ 6.400 (seis mil e qua trocentos cruzeiros) por dependente, o valor de cada cota de salário-Familia.
+**Art. 2º** - É fixado em Cr$ 6.400 (seis mil e qua trocentos cruzeiros) por dependente, o valor de cada cota de salário-Familia.
 
-**Art. 39** - A progressão funcional dos titulares de cargos de provimento efetivo do Grupo Serviços Auxiliares(Ane xo III) constituída de cinco (5) Níveis, dar-se-á para o Nível imediatamente superior ao ocupado pelo funcionário, à medida em que este for completando, respectivamente, 7, 14, 21 e 28 de serviço público.
+**Art. 3º** - A progressão funcional dos titulares de cargos de provimento efetivo do Grupo Serviços Auxiliares(Ane xo III) constituída de cinco (5) Níveis, dar-se-á para o Nível imediatamente superior ao ocupado pelo funcionário, à medida em que este for completando, respectivamente, 7, 14, 21 e 28 de serviço público.
 
-**Art. 49** - As custas e honorários devidos aos membros do Grupo Serviços Jurídicos PL-SJ-300 são fixados em valor correspondente a 20% (vinte por cento) da respectiva retribuição.
+**Art. 4º** - As custas e honorários devidos aos membros do Grupo Serviços Jurídicos PL-SJ-300 são fixados em valor correspondente a 20% (vinte por cento) da respectiva retribuição.
 
 Parágrafo Único - A vantagem prevista neste Artigo é incorporável ao provento de aposentadoria.
 

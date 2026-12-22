@@ -23,7 +23,7 @@ de 19 77 Cria o Distrito de Barra do Camaratuba e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica criado no Município de Mataraca o Dis trito Judiciário e Administrativo denominado Barra do Camaratuba, com séde no povoado de igual nome que é elevado ao predicamento de Vila e cujos limites são os seguintes:
+**Art. 1º** - Fica criado no Município de Mataraca o Dis trito Judiciário e Administrativo denominado Barra do Camaratuba, com séde no povoado de igual nome que é elevado ao predicamento de Vila e cujos limites são os seguintes:
 
 A) Ao Norte, começando no ponto em que os limites da propriedade Coêlho alcança o rio Guajú, segue rio abaixo até a sua foz no Oceano Atlântico;
 
@@ -33,10 +33,10 @@ C) A Leste, pelo Oceano Atlântico, começando na foz do rio Camaratuba, segue r
 
 D) A Oeste, partindo da estrada no lugar Santana, em demanda da propriedade Coêlho, prossegue pela mesma estrada até atingir os seus limites finais; daí segue em linha reta até alcançar o rio Guajú.
 
-**Art. 29** - Fica o Poder Executivo autorizado a criar uma Sub-Delegacia de Polícia, com os respectivos suplentes na forma da Lei.
+**Art. 2º** - Fica o Poder Executivo autorizado a criar uma Sub-Delegacia de Polícia, com os respectivos suplentes na forma da Lei.
 
 OFICIAL TA DATA / 1977 Sim
 
 - 2 -
 
-**Art. 39** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de de 1977; 898 da Proclamação da República.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de de 1977; 898 da Proclamação da República.

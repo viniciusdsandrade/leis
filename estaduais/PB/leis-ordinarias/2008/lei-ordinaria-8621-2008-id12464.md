@@ -27,7 +27,7 @@ Cria e denomina escolas da rede pública estadual, neste Estado, e dá 011 tras 
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinLe Lei:
 
-**Art. 10** Ficam criadas as seguintes Escolas da rede pública estadual:
+**Art. 1º** Ficam criadas as seguintes Escolas da rede pública estadual:
 
 1 - a Esco la Estadual de Ensino Fundamenta l do Jui7ado de Menores de Cabedelo, no município de Cabedelo, neste Estado;
 

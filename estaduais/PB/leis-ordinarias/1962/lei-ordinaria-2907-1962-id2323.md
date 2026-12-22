@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica o Governo do Estado autorizado a elevar de ( 24.000,00 (vinte e quatro mil cruzeiros) para ($.. 60.000,00 (sessenta mil cruzeiros), a subvenção anual concedida à Escola Conercial Professor Minervino Cavalcanti, da cidade de Taperoá.
 
-**Art. 29** - # igualmente, o Poder Executivo autori zado a abrir o crédito especial necessário ao cumprimento da pre sente Lei.
+**Art. 2º** - # igualmente, o Poder Executivo autori zado a abrir o crédito especial necessário ao cumprimento da pre sente Lei.
 
 **Art. 3º** - Esta Lei entrará em vigor a partir de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Metado da Pargiba, em João Pessoa, 9 de Agosto de 1962; 748 da Proclanação da República.
 

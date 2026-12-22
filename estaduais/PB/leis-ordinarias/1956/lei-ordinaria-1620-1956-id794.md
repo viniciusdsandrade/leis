@@ -21,7 +21,7 @@ LEI N. 1.620 de 3 de dezembro de 19 56. abre crédito especial .
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica aberto o crédito especial de ... cinquenta mil cruzeiros ($ 50.000,00) destinado a ocorrer às deg pesas com a promoção do "Natal dos Pobres", no corrente ano.
+**Art. 1º** - Fica aberto o crédito especial de ... cinquenta mil cruzeiros ($ 50.000,00) destinado a ocorrer às deg pesas com a promoção do "Natal dos Pobres", no corrente ano.
 
 **Art. 2°** - Revogam-se as disposições em contrá - rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 3 de dezembro de 1956; 68º da Proclamação da República.
 

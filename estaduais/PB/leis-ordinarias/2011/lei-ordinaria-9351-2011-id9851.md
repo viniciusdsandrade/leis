@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica o Poder Executivo autorizado a transferir, da Secretaria de Estado do Desenvolvimento e Articulação Municipal para o Escritório de Representação Institucional do Estado da Paraíba, o saldo parcial ou total das dotações orçamentárias das Ações que foram incorporadas ao seu orçamento, nos seguintes termos:
+**Art. 1º** Fica o Poder Executivo autorizado a transferir, da Secretaria de Estado do Desenvolvimento e Articulação Municipal para o Escritório de Representação Institucional do Estado da Paraíba, o saldo parcial ou total das dotações orçamentárias das Ações que foram incorporadas ao seu orçamento, nos seguintes termos:
 
 Código Ação Especificação Saldo Orçamentário a Transferir R$ 4237 Acompanhamento dos Pleitos do Estado da Paraíba Junto aos Órgãos Federais 16.500,00 4194 Conservação, Reforma e Adaptação de Imóveis 18.000,00 4195 Encargos com Agua, Energia e Telefone 44.700,00 4203 Segnros e Taxas de Imóveis 6.000,00 4209 Reparos e Conservação de Veículos 30.000,00 4216 Manutenção de Serviços Administrativos 189.000,00 4217 Encargos com Pessoal Ativo 1.129.200,00 4219 Serviços de Informatização 13.800,00 TOTAL 1.447.200,00
 

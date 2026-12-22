@@ -21,6 +21,6 @@ LEI N.° 3.808 , de 14 de de 1975 novembro Reconhece de utilidade pública e dá
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de utilidade públi ca, a CONFERÊNCIA VICENTINA DE NOSSA SENHORA DAS GRAÇAS, e dá ou-? tras providências.?
+**Art. 1º** - Fica reconhecida de utilidade públi ca, a CONFERÊNCIA VICENTINA DE NOSSA SENHORA DAS GRAÇAS, e dá ou-? tras providências.?
 
 Art. 2ª - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 14 de novembro de 1975; 87º da Proclamação da República.

@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 "Zona Norte", Eunápio Torres, sob nº R. 5-9701, no Livro 2-AG, Fls. 101 em data de 18.12.1980.
 
-**Art. 29** - O imóvel de que trata o artigo precedente, fica doado a outorgada donatária, Fundação "Casa José Américo", com a finalidade e constituição de formar seu próprio patrimônio, com o objetivo de efetivar seu registro junto ao Conselho Nacional de Ser viço Social - MEC, para um melhor aproveitamento e desenvolvimento cul tural do povo Paraibano.
+**Art. 2º** - O imóvel de que trata o artigo precedente, fica doado a outorgada donatária, Fundação "Casa José Américo", com a finalidade e constituição de formar seu próprio patrimônio, com o objetivo de efetivar seu registro junto ao Conselho Nacional de Ser viço Social - MEC, para um melhor aproveitamento e desenvolvimento cul tural do povo Paraibano.
 
 Art. 3! - O imóvel ora doado, com a transferência de finitiva do domínio, efetivar-se-á mediante escritura pública de doa
 

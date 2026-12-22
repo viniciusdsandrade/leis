@@ -21,7 +21,7 @@ LEI N. 86 de 3 de agôsto de 1948 concede ao Círc"o 1o perário de João Pessoa
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte Lei :
 
-**Art. 18** - E concedido ao Círculo Operário de João Pessoa o auxí110 de $ 100.000,00 (cem mil cruzeiros), para construção de seu Centro Social, nesta Capital.
+**Art. 1º** - E concedido ao Círculo Operário de João Pessoa o auxí110 de $ 100.000,00 (cem mil cruzeiros), para construção de seu Centro Social, nesta Capital.
 
 **Art. 2°** - A presente lei entrara em vigor a 1ª de Janeiro de 1949. Palácio do Govêrno do Estado da Paraíba em Jo ão Pessoa, 3 de Agôsto de 1948; 60° da Proclamação da República. PU - CCT -
 

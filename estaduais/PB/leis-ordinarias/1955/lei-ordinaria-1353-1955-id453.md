@@ -37,4 +37,4 @@ Publicado no DIÁRIO OFICIAL desta data. GABINETE CIVIL DO GOVERNADOR, 10-dezemb
 
 **Art. 7º** - As despesas decorrentes da execução da presente lei correrão à conta das verbas orçamentárias atribuidas aos respectivos serviços e por créditos especiais, que o Poder Exe cutivo fica autorizado a abrir por conta de excesso de arrecadação dêste e do próximo exercício.
 
-**Art. 80** - Esta Lel entrará em vigor a partir de 18 de janeiro de 1956, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 29 de novembro de 1955, 67ª da Proclamação da República. Бланово Si
+**Art. 8º** - Esta Lel entrará em vigor a partir de 18 de janeiro de 1956, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 29 de novembro de 1955, 67ª da Proclamação da República. Бланово Si

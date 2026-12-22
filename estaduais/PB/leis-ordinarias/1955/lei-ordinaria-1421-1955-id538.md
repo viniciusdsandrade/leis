@@ -21,8 +21,8 @@ LEI N. 1.421, de 26 de dezembro ‚Concede auxílio à Santa Casa de Misericordi
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - É concedido à Santa Casa de Miser1- córdia um auxílio de ($ 300.000,00 (trezentos mil cruzeiros), des tinado à aquisição do equipamento para enfermaria recentemente instalada no Hospital Santa Isabel, e um outro, de ($ 100.000,00 (cem mil cruzeiros), afim de ajudar à construção da Enfermaria do Hospital Infantil "Guedes Pereira", do Instituto de Proteção e As sistência à Infância da Paraíba.
+**Art. 1º** - É concedido à Santa Casa de Miser1- córdia um auxílio de ($ 300.000,00 (trezentos mil cruzeiros), des tinado à aquisição do equipamento para enfermaria recentemente instalada no Hospital Santa Isabel, e um outro, de ($ 100.000,00 (cem mil cruzeiros), afim de ajudar à construção da Enfermaria do Hospital Infantil "Guedes Pereira", do Instituto de Proteção e As sistência à Infância da Paraíba.
 
-**Art. 20** - Revogam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 26 le dezembro de 1955, 670 da Proclamação da República.
+**Art. 2º** - Revogam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 26 le dezembro de 1955, 670 da Proclamação da República.
 
 Publicado no DIÁRIO OFICIAL desta data.

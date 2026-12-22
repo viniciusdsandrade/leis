@@ -27,11 +27,11 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica reconhecida de Utilidade Pública Estadual a Associação Comunitá ria Rural Jonas Mendes Araújo, localizada no Sítio Lagoa Grande - São José da Lagoa Tapada, neste Estado.
+**Art. 1º** Fica reconhecida de Utilidade Pública Estadual a Associação Comunitá ria Rural Jonas Mendes Araújo, localizada no Sítio Lagoa Grande - São José da Lagoa Tapada, neste Estado.
 
-**Art. 20** Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** Revogam-se as disposições em contrário.
+**Art. 3º** Revogam-se as disposições em contrário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 24 de março de 2008; 120° da Proclamação da República.
 

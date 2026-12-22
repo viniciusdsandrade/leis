@@ -21,10 +21,10 @@ LEI N. 277, de 15 de DEZEMBRO de 1948 Faz doação de terreno à Casa Popular.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte Lei :
 
-**Art. 12** - Fica doado à Fundação da Casa Popular o terreno situado no bairro de Jaguaribe, na cidade de João Pessoa, no arruamento dos sítios "Velho" e "Novo", con preendido nas quadras 16, 20, 21, 25 e 26 da planta organi zada pela Prefeitura Municipal, medindo 29.901.50 m, de pro priedade do Estado, destinado è construção de grupos residenciais populares, como contribuição do Estado, na fórma do art. 98, § único, da Constituição Estadual.
+**Art. 1º** - Fica doado à Fundação da Casa Popular o terreno situado no bairro de Jaguaribe, na cidade de João Pessoa, no arruamento dos sítios "Velho" e "Novo", con preendido nas quadras 16, 20, 21, 25 e 26 da planta organi zada pela Prefeitura Municipal, medindo 29.901.50 m, de pro priedade do Estado, destinado è construção de grupos residenciais populares, como contribuição do Estado, na fórma do art. 98, § único, da Constituição Estadual.
 
-**Art. 22** - O inovel ora doado reverterá ao patrimônio estadual caso lhe seja dado, em qualquer tempo, ou tro destino que não os visado pela donatária.
+**Art. 2º** - O inovel ora doado reverterá ao patrimônio estadual caso lhe seja dado, em qualquer tempo, ou tro destino que não os visado pela donatária.
 
-**Art. 32** - Revogam-se as disposições em con - trário. Palácio do Govêrno do Estado da Paraiba: Republica.
+**Art. 3º** - Revogam-se as disposições em con - trário. Palácio do Govêrno do Estado da Paraiba: Republica.
 
 Publicado no dia 18 de dezembro corrente no D1- ário Oficial • secretaria do Governo, 18 de dezembro. de 19.48 SECRETO ZA

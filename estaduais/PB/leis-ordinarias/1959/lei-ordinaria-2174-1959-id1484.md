@@ -19,9 +19,9 @@ GOVERNO DA PARAIBA LEl N. 2.174 de 14 de Outubro de 19 59 Eleva subvenção.
 
 O Governador do Estado da Paraiba: Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Lei:
 
-**Art. 12** - Fica elevada para C$ 25.000,00 (vinte e cin co mil cruzeiros) mensais, a subvenção concedida ao Orfanato D. Ul- rico, sediado nesta Capital.
+**Art. 1º** - Fica elevada para C$ 25.000,00 (vinte e cin co mil cruzeiros) mensais, a subvenção concedida ao Orfanato D. Ul- rico, sediado nesta Capital.
 
-**Art. 22** - Para ocorrer às despesas decorrentes da pre sente Lei, no corrente exercício, fica aberto à Secretaria das Fi - nanças na rubrica - SUBVENÇÕES - o crédito especial de (r$ 60.000,00 (sessenta mil cruzeiros).
+**Art. 2º** - Para ocorrer às despesas decorrentes da pre sente Lei, no corrente exercício, fica aberto à Secretaria das Fi - nanças na rubrica - SUBVENÇÕES - o crédito especial de (r$ 60.000,00 (sessenta mil cruzeiros).
 
 **Art. 3º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário, Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 14 de outubro de 1959; 712 da Proclamação da República. dedia
 

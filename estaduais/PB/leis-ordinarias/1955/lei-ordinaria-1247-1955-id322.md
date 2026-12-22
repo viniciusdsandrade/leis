@@ -21,8 +21,8 @@ LEI N. 1.247, de 18 de agosto Concede auxílio aos bacharelandos da 1ª turma da
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - À primeira turma de bacharelandos da Faculdade de Direito da Paraíba é concedido um auxílio de ... C 200.000,00 (duzentos m11 cruzeiros), para fazer face às despesas de conclusão do curso da referida turma.
+**Art. 1º** - À primeira turma de bacharelandos da Faculdade de Direito da Paraíba é concedido um auxílio de ... C 200.000,00 (duzentos m11 cruzeiros), para fazer face às despesas de conclusão do curso da referida turma.
 
-**Art. 20** - Fica o Govêrno do Estado autorizado a abrir. o crédito especial de @$ 200.000,00 (duzentos mil cruzeiros), para atender as despesas da presente Lei, que entrará em vigor na data de sua publicação, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 18 de agosto de 1955; 67º da Proclamação da República. Fuse Arein patentenerians
+**Art. 2º** - Fica o Govêrno do Estado autorizado a abrir. o crédito especial de @$ 200.000,00 (duzentos mil cruzeiros), para atender as despesas da presente Lei, que entrará em vigor na data de sua publicação, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 18 de agosto de 1955; 67º da Proclamação da República. Fuse Arein patentenerians
 
 Publicado no DIÁRIO OFICIAL desta data. GABINETE CIVIL DO GOVERNADOR, 20-agosto-195. Soml

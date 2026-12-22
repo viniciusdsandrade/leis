@@ -23,6 +23,6 @@ O Governador do Estado da Paralba: Paço eaber que o Toder Degislativo decreta e
 
 **Art. 1°** - Fico reconhecido de utilidade publica o Artezang to "são José", da citado de Remício, dêste Estudo.
 
-**Art. 29** - É o Governador do Dotado autorizado a conceder um suxilio de C 100.000,00 (cem mil cruzeiros) para a construção do mesmo Arlezinuto.
+**Art. 2º** - É o Governador do Dotado autorizado a conceder um suxilio de C 100.000,00 (cem mil cruzeiros) para a construção do mesmo Arlezinuto.
 
 **Art. 3°** - Ista lei entrara en vigor na data de sua publica ção, revogado es disposições en contrerio. Talício do Covêmo do Estado du Paraíbu, em João Pessoa, 8' de Julio de 1957, 699 da Proclamação d: República. Dario Numa

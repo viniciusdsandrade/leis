@@ -25,7 +25,7 @@ O Governador do Estado da Paraíbai Faço saber que o Poder Lezislativo devreta 
 
 **Art. 2°** - Dentro do prazo de 60 dias o Poder Rimone tivo expedira decreto regulamentando o seu funcionamento e tomando pros vidênoias cabíveis para execução da presente Lei.
 
-**Art. 30** - Para atender neste exercício à despêse de corrente de sua instalação, fica o Chefe do Poder Executivo autorizado a abrir pela Secretaria do Interior e Segurança Pública o crédito empes cial de @ 480.000,00 (quatrocentos e oitenta m11 cruzeiros).
+**Art. 3º** - Para atender neste exercício à despêse de corrente de sua instalação, fica o Chefe do Poder Executivo autorizado a abrir pela Secretaria do Interior e Segurança Pública o crédito empes cial de @ 480.000,00 (quatrocentos e oitenta m11 cruzeiros).
 
 Art. 4ª - Esta Lel entrará em vigor na data de una publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em Joso Pen soa, 10 de outubro de 1956, 680 da Proclamação da República. Fore
 

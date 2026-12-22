@@ -21,7 +21,7 @@ LEI N.° 4.597 junho Denomina de Escola Estadual de 1Q Grau MANOEL AVELINO DE PA
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica denominado de Escola Estadual de Grau "MANOEL AVELINO DE PAIVA", a Escola Estadual de 1Q Grau da Cidade de Caja-Pb.
+**Art. 1º** - Fica denominado de Escola Estadual de Grau "MANOEL AVELINO DE PAIVA", a Escola Estadual de 1Q Grau da Cidade de Caja-Pb.
 
 **Art. 29** - Esta Lei entrará em vigor na data de sua publicação.
 

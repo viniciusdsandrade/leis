@@ -23,7 +23,7 @@ Concede Título de Cidadlio Paraibano ao Doutor Roberto Antônio Busato.
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica concedido o Título de Cidadão Paraibano ao Doutor Roberto Antônio Busato, Presidente do Conselho Federal da Ordem dos Advogados do Brasil (OAB).
+**Art. 1º** Fica concedido o Título de Cidadão Paraibano ao Doutor Roberto Antônio Busato, Presidente do Conselho Federal da Ordem dos Advogados do Brasil (OAB).
 
 Art. 2" Esta Lei entrará em vigor na data de sua publicação.
 

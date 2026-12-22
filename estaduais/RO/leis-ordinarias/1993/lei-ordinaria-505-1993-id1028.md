@@ -25,7 +25,7 @@ Autoriza o Governo do Estado a criar o Quadro de Capelão Evan gélico da Políc
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a seguin te Lei:
 
-**Art. 10** - Fica o Governo do Estado auto rizado a criar o Quadro de Capelão Evangélico da Polícia Militar e do Corpo de Bombeiros do Estado de Rondônia.
+**Art. 1º** - Fica o Governo do Estado auto rizado a criar o Quadro de Capelão Evangélico da Polícia Militar e do Corpo de Bombeiros do Estado de Rondônia.
 
 **Art. 2°** - O ingresso no Quadro acima dar-se-á mediante Concurso Público, no qual o candidato acima de 25 anos habilitar-se-á sendo bacharel em Teologia, com Diploma conferido por Instituição Evangélica devidamente reconhecida.. S lº - O limite de idade de que trata este artigo, não se aplica aos militares na ativa. S 2º - O candidato deverá fazer prova de experiência Pastoral de no minimo 05 (cinco) anos de Ministério pro fícuo, fornecida por Convenção devidamente reconhecida há mais de 10 (dez) anos, a qual esteja filiado.
 

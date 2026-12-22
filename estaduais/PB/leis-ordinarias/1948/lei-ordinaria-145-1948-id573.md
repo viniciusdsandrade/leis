@@ -21,7 +21,7 @@ LEI N. 145 de: 15 de de un auxilio, Concede @ 10.000,00 ao Circulo Operario, da 
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei :
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a conceder um auxilio de dez mil cruzeiros (3 10.000,00) ao Círculo Operário, da cidade de Cajazeiras, para construção de sua séde social.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder um auxilio de dez mil cruzeiros (3 10.000,00) ao Círculo Operário, da cidade de Cajazeiras, para construção de sua séde social.
 
 Art. 2e - O auxílio de que trata o artigo anterior terá a sua vigência para o exercício de 1949, em cu- Jo orçamento deverá figurar a respectiva dotação.
 

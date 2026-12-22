@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 553, de 16 de janeiro de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI NQ 553, DE 16 DE JANEIRO DE 1994.
 
 Cria o^ Instituto Estadual de Previdência Social do Produtor Rural de Rondônia - PREV-RU- RAL, e dá outras providências.
@@ -21,11 +23,11 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO
 
 Faço saber que a Assembléia Legislativa do Estado de Rondônia decretou, o Governador do Estado de Rondonia^sancionou, e eu, Silvernani Santos, Presidente da As sembléia, nos termos do § 1Q do Art. 42 da Constituição Es tadual, promulgo a seguinte Lei:
 
-Art. 1Q - Fica criado o Instituto de Previdên cia Social do Produtor Rural de Rondônia - PREV-RURAL, como uma autarquia estadual de previdência e assistência, com personalidade jurídica de direito público, dotada de autono mia administrativa e financeira, com sede o foro na cidade de Porto Velho.
+Art. 1º - Fica criado o Instituto de Previdên cia Social do Produtor Rural de Rondônia - PREV-RURAL, como uma autarquia estadual de previdência e assistência, com personalidade jurídica de direito público, dotada de autono mia administrativa e financeira, com sede o foro na cidade de Porto Velho.
 
-Art. 2Q - Ao Instituto de Previdência Social do Produtor Rural de Rondônia - PREV-RURAL compete a reali zação do seguro dos produtores rurais radicados no Estado de Rondônia, mediante operação de previdência, assistência e benefícios, diretamente através de redes de atendimento pró prio ou^por contrato com pessoas físicas ou jurídicas de di reito público ou privado.
+Art. 2º - Ao Instituto de Previdência Social do Produtor Rural de Rondônia - PREV-RURAL compete a reali zação do seguro dos produtores rurais radicados no Estado de Rondônia, mediante operação de previdência, assistência e benefícios, diretamente através de redes de atendimento pró prio ou^por contrato com pessoas físicas ou jurídicas de di reito público ou privado.
 
-Art. 3Q - São encargos do Instituto Estadual de Previdência Social do Produtor Rural de Rondônia - PREV- RURAL :
+Art. 3º - São encargos do Instituto Estadual de Previdência Social do Produtor Rural de Rondônia - PREV- RURAL :
 
 I - realizar o seguro social dos produtores rurais do Estado e praticar as operações previdenciarias e assistenciais previstas nesta Lei;
 
@@ -63,9 +65,9 @@ c) - a família de produtores rurais.
 
 **Art. 60** - A perda da qualidade de associado importa na caducidade imediata dos direitos inerentes a essa condição.
 
-Art. 7Q - Deixando o associado de exercer ati vidades sujeitas à inscrição no Instituto Estadual de Previ dência ^Social do Produtor Rural de Rondônia - PREV-RURAL, manterá essa qualidade, desde que manifeste, por escrito, sua intenção, dentro de 60 (sessenta) dias da data de ocor rência e passe a efetuar sem interrupção, o pagamento men sal das suas contribuições.
+Art. 7º - Deixando o associado de exercer ati vidades sujeitas à inscrição no Instituto Estadual de Previ dência ^Social do Produtor Rural de Rondônia - PREV-RURAL, manterá essa qualidade, desde que manifeste, por escrito, sua intenção, dentro de 60 (sessenta) dias da data de ocor rência e passe a efetuar sem interrupção, o pagamento men sal das suas contribuições.
 
-Art. 8Q - Para os efeitos desta Lei, são con siderados dependentes do associado:
+Art. 8º - Para os efeitos desta Lei, são con siderados dependentes do associado:
 
 I - a esposa, o marido inválido, os filhos de qualquer condição, menores de 18 anos ou inválidos e as filhas solteiras, de qualquer condição, menores de 21 anos ou inválidas;
 
@@ -81,7 +83,7 @@ VI - pais ou avós, que não tenham rendas superior^a dois salários mínimos, e
 
 **Parágrafo único** - Para os efeitos de dependên cia, a invalidez só ' será considerada quanto total, defini tiva e permanente, comprovada mediante laudo médico.
 
-**Art. 90** - A perda da qualidade de dependente ocorrerá:
+**Art. 9º** - A perda da qualidade de dependente ocorrerá:
 
 I - para cônjuges, pela cessação da sociedade conjugai e dela haja a renúncia da obrigação da pensão ali mentícia;
 

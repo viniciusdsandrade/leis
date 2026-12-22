@@ -19,6 +19,6 @@ ESTADO DE ALAGOAS ASSEMBLÉIA LEGISLATIVA ESTADUAL A PRESIDENTA DA ASSEMBLÉIA L
 
 LEI Nº 6.116 de 02 de agosto de 1999. CONSIDERA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DOS MOTORISTAS DE TÁXI DE RIO LARGO. E ADOTA OUTRAS PROVIDENCIAS.
 
-**Art. 10** - Fica considerada de utilidade pública, Associação dos Motoristas de Táxi de Rio Largo (ASTRIL), Esta do de Alagoas, Sociedade Civil, sem fins lucrativos, situada na Av. Getúlio Vargas, S/nº, na cidade de Rio Largo, neste Estado.
+**Art. 1º** - Fica considerada de utilidade pública, Associação dos Motoristas de Táxi de Rio Largo (ASTRIL), Esta do de Alagoas, Sociedade Civil, sem fins lucrativos, situada na Av. Getúlio Vargas, S/nº, na cidade de Rio Largo, neste Estado.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTA- DO DE ALAGOAS, em Maceió, 02 de agosto de 1999. DER, ZI COSTA Presidenta PUBLICADO NA SECRETARLA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ALACOS: A telo, 02 de agosto do 1999. JOTE DUARTE Diretor Geral PALÁCIO TAVARES BASTOS Praça D. Pedro II, s/n - Centro - Fone: (082) 221-6600 - CEP: 57.020-908 - Maceió - Alagoas
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTA- DO DE ALAGOAS, em Maceió, 02 de agosto de 1999. DER, ZI COSTA Presidenta PUBLICADO NA SECRETARLA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ALACOS: A telo, 02 de agosto do 1999. JOTE DUARTE Diretor Geral PALÁCIO TAVARES BASTOS Praça D. Pedro II, s/n - Centro - Fone: (082) 221-6600 - CEP: 57.020-908 - Maceió - Alagoas

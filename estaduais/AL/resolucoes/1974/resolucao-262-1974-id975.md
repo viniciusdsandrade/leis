@@ -19,6 +19,6 @@ ESTADO DE ALAGOAS ASSEMBLÉIA LEGISLATIVA ESTADUAL RESOLUÇÃO n. 262 de 10 de a
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga a seguinte resolução:
 
-ART. 19 = É conferida ao Professor Aurélio Buarque de "Medalha do Mérito Tavares Bastos". Hollanda Ferreira a
+ART. 1º = É conferida ao Professor Aurélio Buarque de "Medalha do Mérito Tavares Bastos". Hollanda Ferreira a
 
 ART. 2ª • Esta Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ESTADU AL, em Maceió, 10 de abril de 1974. • билмаду DIVALDO SURUAGY Presidente Publicada na Secretaria da Assembléia Leguslativa Estadual, em Maceió, 10, de abril de 1974. vin herk. EDWALDO DE METRA BARBOSA Diretor Geral DCA/

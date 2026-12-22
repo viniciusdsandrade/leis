@@ -27,9 +27,9 @@ Art. lQ - O art. 9Q da Lei nQ 5.699, de 29 de dezembro de 1992, passa a vigorar 
 
 "Art. 9Q - Em cumprimento ao disposto no art. 24, §§ 3Q e 4Q, da Lei de Diretrizes Orçamentárias - LDO - nQ 5.631, de 17 de julho de 1992, a Lei Orçamentária para o exercício de 1993, será atualiz ada median te a aplicaç ão da Unidad e de Referê ncia Orçament ária - URO, incide nte sobre os recurso s ordiná rios (Fontes 00 e 01), devendo ser utilizada para cobertura de créditos suplementares no limite fixado no art. 7Q, inciso I, desta Lei".
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes soa, 11 de maio de 1993; 105Q da Proclamação da República.
 

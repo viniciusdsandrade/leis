@@ -21,7 +21,7 @@ LEI N.º 3.181 , de 22 de Junho de 19 64 Autoriza a conces - são de uma pensão
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legisiativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Chefe do Poder Executivo autorizado a conceder uma pensão mensal de Cr$ 10. 000, 00 (dez mil cruzeiros), ao ex- -soldado da Polícia Militar do Estado, Francisco Paulino de Santana, que a - cha-se incapacitado de trabalhar por motivo de invalidez.
+**Art. 1º** - Fica o Chefe do Poder Executivo autorizado a conceder uma pensão mensal de Cr$ 10. 000, 00 (dez mil cruzeiros), ao ex- -soldado da Polícia Militar do Estado, Francisco Paulino de Santana, que a - cha-se incapacitado de trabalhar por motivo de invalidez.
 
 **Art. 2°** - Para cumprimento da presente Lei, no pre sente exercício, fica o Govêrno do Estado autorizado a abrir o crédito especi - al necessário.
 

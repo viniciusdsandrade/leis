@@ -27,8 +27,8 @@ O Governador do Estado da Paraíba, Faço saber que, nos têmos do art. 54, inci
 
 b) 10% (dez por cento) para cada filho menor.
 
-**Art. 30** - Fica revogado o art. 69 da lei no 129, d e 23 de setembro de 1948, e denais disposições em contrário.
+**Art. 3º** - Fica revogado o art. 69 da lei no 129, d e 23 de setembro de 1948, e denais disposições em contrário.
 
-**Art. 40** - Esta lei entrara em vigor na data de sua pu blicação. Palácio do Govêro do Estado da Paraíba, em João Pessoa, 21 de fevereiro de 1968; 800 da Proclanação da República.
+**Art. 4º** - Esta lei entrara em vigor na data de sua pu blicação. Palácio do Govêro do Estado da Paraíba, em João Pessoa, 21 de fevereiro de 1968; 800 da Proclanação da República.
 
 N C VICIAL 87.: 1 Em 241

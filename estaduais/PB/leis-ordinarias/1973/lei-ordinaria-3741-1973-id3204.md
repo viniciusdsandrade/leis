@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica aprovado o Convênio firmado em 22 de novembro de 1972, entre o Governo Federal e o Governo do Estado, de acordo com o Termo anexo que faz parte integrante desta lei, com o objetivo de regular a cooperação dos Poderes federal e estadual no atendimento das diretrizes fixadas no Programa Especial de Vias Expressas-PROGRES, instituído pelo Decreto Federal nº 71.273, de 30 de outubro de 1972.
 
-**Art. 22** - Do produto das transferências da cota parte devida ao Estado no rateio da arrecadação da Taxa Rodoviária Unica, nos termos dos Decretos-leis nes.999, de 21 de outubro de 1969, 1.242, de 30 de outubro de 1972 e da Lei n° 5.841, de 6 de novembro de 1972, serão destinados 28,5% (vinte e oito e meio por cento) para o Programa Especial de Vias Expressas-PROGRES, e os restantes 71,5% (setenta e um e meio por cento) serão divididos na proporção de 80% (oitenta por cento) para o Estado e 20% (vinte por cento) para os Municípios.
+**Art. 2º** - Do produto das transferências da cota parte devida ao Estado no rateio da arrecadação da Taxa Rodoviária Unica, nos termos dos Decretos-leis nes.999, de 21 de outubro de 1969, 1.242, de 30 de outubro de 1972 e da Lei n° 5.841, de 6 de novembro de 1972, serão destinados 28,5% (vinte e oito e meio por cento) para o Programa Especial de Vias Expressas-PROGRES, e os restantes 71,5% (setenta e um e meio por cento) serão divididos na proporção de 80% (oitenta por cento) para o Estado e 20% (vinte por cento) para os Municípios.
 
 **Art. 3º** - O Estado e os Municípios aplicarão os recursos da Taxa nodoviária Única de acordo com as normas prescritas na legislação federal pertinente.
 

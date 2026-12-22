@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 Parágrafo Único - O Conselho de Justificação pode tam bém ser aplicado ao oficial da reserva remunerada ou reformado, presumi - velmente incapaz de permanecer na situação de inatividade em que se encon tra.
 
-**Art. 29** - É submetido a Conselho de Justificação, a pedido ou 'ex-officio, o oficial da Polícia Militar do Estado da Paraíba:
+**Art. 2º** - É submetido a Conselho de Justificação, a pedido ou 'ex-officio, o oficial da Polícia Militar do Estado da Paraíba:
 
 I - Acusado oficialmente ou por qualquer meio lícito de comunica ção social de ter:
 

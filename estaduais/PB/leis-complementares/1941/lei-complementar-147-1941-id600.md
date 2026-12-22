@@ -47,13 +47,13 @@ G. P. - DEPARTAMENTO DO SERVIÇO PÚBLICO de setecentos e trinta dias de efetivo
 
 § 2ª - Nos casos de promoção, o interstício será contado da data da publicação do decreto.
 
-**Art. 78** - A promoção por merecimento, ás classes intermediárias de cada carreira, só poderão concorrer os funcionários colocados nos dois primeiros terços de sua classe, por ordem de antiguidade, na data da vaga.
+**Art. 7º** - A promoção por merecimento, ás classes intermediárias de cada carreira, só poderão concorrer os funcionários colocados nos dois primeiros terços de sua classe, por ordem de antiguidade, na data da vaga.
 
 **§ 1°** - Na determinação dos dois primeiros terços, considerar-se-á o número de cargos componentes da classe, computados os excedentes que ainda existirem na data da vaga.
 
 **§ 2º** - Quando se tratar de número de cargos não divisi- vel por três, o quociente, na sua parte inteira, representará o número de cargos do último terço da classe, cujos ocupantes não poderão concorrer á promoção.
 
-**Art. 88** - A antiguidade, o interstício e a condição de estar o funcionário compreendido nos dois primeiros terços da classe serão apurados na data da abertura da vaga.
+**Art. 8º** - A antiguidade, o interstício e a condição de estar o funcionário compreendido nos dois primeiros terços da classe serão apurados na data da abertura da vaga.
 
 § 1ª - Considerar-se-á aberta a vaga :
 
@@ -65,7 +65,7 @@ d) na data da lei que conceder dotação para o preenchimento de cargos vagos:
 
 **§ 2°** - Verificada a a, serão, na mesma data, consideradas abertas todas as que, dentro da respectiva carreira, decorrerem do seu preenchimento.
 
-**Art. 98** - A partir da data da publicação do decreto que o promover, ao funcionário ficarão assegurados todos os direi-
+**Art. 9º** - A partir da data da publicação do decreto que o promover, ao funcionário ficarão assegurados todos os direi-
 
 G. P. - DEPARTAMENTO DO SERVIÇO PÓBLICO direitos e proventos decorrentes da promoção.
 

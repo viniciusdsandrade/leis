@@ -33,6 +33,6 @@ Emenda Constitucional n° 1, de 22 de dezembro de 1965, sanciona e promulga a se
 
 - 2 -
 
-**Art. 40** - A escritura de doação fixará os direitos e obriga ções das partes.
+**Art. 4º** - A escritura de doação fixará os direitos e obriga ções das partes.
 
-**Art. 59** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 26 de 1966; ano 789 da Proclamação da República. de agâsto
+**Art. 5º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 26 de 1966; ano 789 da Proclamação da República. de agâsto

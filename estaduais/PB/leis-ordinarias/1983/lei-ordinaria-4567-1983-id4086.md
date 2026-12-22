@@ -21,8 +21,8 @@ LEI N.° 4.567 , de 06 de Dezembro de 19 83 Reconhece de utilidade pública a As
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Pública a As sociação de Moradores do Conjunto Habitacional Altiplano Cabo Branco, com sede e foro na cidade de João Pessoa, Estado da Paraíba.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a As sociação de Moradores do Conjunto Habitacional Altiplano Cabo Branco, com sede e foro na cidade de João Pessoa, Estado da Paraíba.
 
-**Art. 20** - Esta Lei entrarã em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João PeS soa, 06 de dezembro de 1983; 950 da Proclamação da República. WILSON LEITE/BRAGA GOVERNADOR Luiz Silvio Ramalho Secretario do Interior e Justiça
+**Art. 2º** - Esta Lei entrarã em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João PeS soa, 06 de dezembro de 1983; 950 da Proclamação da República. WILSON LEITE/BRAGA GOVERNADOR Luiz Silvio Ramalho Secretario do Interior e Justiça
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 1/12 / 1983 aneide

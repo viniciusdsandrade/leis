@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 500, de 20 de julho de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 " TZ~~ ^'-K GOVERNO DO ESTADO DE RONDÔNIA J J GOVERNADORIA - CASA CIVIL [COWCMAj
 
 LEI Ne 500 , DE 20 DE JULHO DE 1993.
@@ -29,9 +31,9 @@ do a contrair empréstimo junto ã instituição creditícia interna cional deno
 
 **Art. 20** - Para a garantia do principal e acessórios do empréstimo contraído, fica o Executivo Estadual au torizado a utilizar, cotas futuras, a seu tempo, do Imposto sobre Operações Relativas ã Circulação de Mercadorias e sobre Prestação de Serviços de Transporte Interestadual e Intermunicipal e de Co municação - ICMS.
 
-Art. 3Q-o Chefe do Poder Executivo firma rá instrumentos públicos ou privados necessários a efetivação da operação de crédito e a outorga da garantia, referidas nos arts. 10 e 2Q desta Lei.
+Art. 3º-o Chefe do Poder Executivo firma rá instrumentos públicos ou privados necessários a efetivação da operação de crédito e a outorga da garantia, referidas nos arts. 10 e 2Q desta Lei.
 
-Art. 4Q-0 Poder Executivo publicará na mesma data da publicação desta Lei, o plano de aplicação dos re cursos provenientes deste empréstimo, especificando tipo de ativi dades a serem realizadas, pretensas . localidades a beneficiar,or çamentos e cronogramas de desembolso.
+Art. 4º-0 Poder Executivo publicará na mesma data da publicação desta Lei, o plano de aplicação dos re cursos provenientes deste empréstimo, especificando tipo de ativi dades a serem realizadas, pretensas . localidades a beneficiar,or çamentos e cronogramas de desembolso.
 
 k
 

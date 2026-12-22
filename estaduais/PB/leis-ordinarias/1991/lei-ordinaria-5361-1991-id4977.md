@@ -23,11 +23,11 @@ Autor iza o Poder Execu tivo a ali~ nar os bens móvei s que espec ifica, e adot
 
 O GOVE RNAD OR DO ESTAD O DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanc10no a seguinte Lei:
 
-**Art. 10** - t o Poder Execu tivo autori zado a aliena r, media nte Leilão e com observ ãncia da Lei no 5.000 , de 23 de dezem bro de 1987, os bens móvei s integr antes de seu patrim ônio, consta ntes da relaçã o anexa .
+**Art. 1º** - t o Poder Execu tivo autori zado a aliena r, media nte Leilão e com observ ãncia da Lei no 5.000 , de 23 de dezem bro de 1987, os bens móvei s integr antes de seu patrim ônio, consta ntes da relaçã o anexa .
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicaç ão.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicaç ão.
 
-**Art. 30** - Revog am-se as dispo sições em contr ário.
+**Art. 3º** - Revog am-se as dispo sições em contr ário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 18 de janeir o de 1991; 1030 da Procla mação da Repúb lica.
 

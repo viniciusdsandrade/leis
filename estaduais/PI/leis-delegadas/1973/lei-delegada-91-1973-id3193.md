@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 Delegada ESTADO DO PLAŁY de 2F de ferreiro de 1973 Lei \* 9) n. Dispõe sobre a criação da Procuradoria Geral do Estado, extingue o Departamento Ju' ridico do Estado, e dá outras providências. GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições legais, com fundamento no Ato Institucional nº 8, de 02 de abril de 1969, artigo 21, da Constituição do Estado, Lei nº 2.888, de 22 de julho de 1968 e Resolução n° 114, de 21 de março de 1972, da Assem bléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada: CAPITULO I DA PROCURADORIA GERAL DO ESTADO
 
-**Art. 19** - Fica criada a Procuradoria Geral do Estado, subordinada diretamente ao Governador do Estado, a qual se atribui a função de assis - tência juridica, compreendendo a defesa e representação judicial do Estado, assessoramento e consultoria dos órgãos da administração pública, cadastro' e controle do patrimônio imobiliário do Estado.
+**Art. 1º** - Fica criada a Procuradoria Geral do Estado, subordinada diretamente ao Governador do Estado, a qual se atribui a função de assis - tência juridica, compreendendo a defesa e representação judicial do Estado, assessoramento e consultoria dos órgãos da administração pública, cadastro' e controle do patrimônio imobiliário do Estado.
 
-**Art. 29** - Compete à Procuradoria Geral do Estado:
+**Art. 2º** - Compete à Procuradoria Geral do Estado:
 
 Le¡ Delegada ESTADO DO PŁAŁY de 2F de ferreiro de 1993 9) Dispõe sobre a criação da Procuradoria Geral do Estado, extingue o Departamento Ju" ridico do Estado, e dá outras providências. GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições legais, com fundamento no Ato Institucional n° 8, de 02 de abril de 1969, artigo 21, da Constituição do Estado, Lei n° 2.888, de 22 de julho de 1968 e Resolução nº 114, de 21 de março de 1972, da Assem bléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada: CAPITULO I DA PROCURADORIA GERAL DO ESTADO
 
-**Art. 19** - Fica criada a Procuradoria Geral do Estado, subordinada diretamente ao Governador do Estado, a qual se atribui a função de assis - tência juridica, compreendendo a defesa e representação judicial do Estado, assessoramento e consultoria dos órgãos da administração pública, cadastro' e controle do patrimônio imobiliário do Estado.
+**Art. 1º** - Fica criada a Procuradoria Geral do Estado, subordinada diretamente ao Governador do Estado, a qual se atribui a função de assis - tência juridica, compreendendo a defesa e representação judicial do Estado, assessoramento e consultoria dos órgãos da administração pública, cadastro' e controle do patrimônio imobiliário do Estado.
 
 **Art. 29** - Compete à Procuradoria Geral do Estado:
 

@@ -21,11 +21,11 @@ LEI N. 2,401, de 12 de Outubro de 1961 Isenta do pagamento do imposto sôbre tra
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - A aquisição de glebas rurais até 50 (cinquenta ) hectares, quando realizada através de financiamento da Carteira de Colonização do Banco do Brasil S.A., do Banco do Nordeste do Brasil S/A, da Caixa Econômica Federal ... (VETADO), fica isenta do imposto sobre transmissao de propriedade "inter-vivos".
+**Art. 1º** - A aquisição de glebas rurais até 50 (cinquenta ) hectares, quando realizada através de financiamento da Carteira de Colonização do Banco do Brasil S.A., do Banco do Nordeste do Brasil S/A, da Caixa Econômica Federal ... (VETADO), fica isenta do imposto sobre transmissao de propriedade "inter-vivos".
 
-**Art. 22** - Para cumprimento do disposto no art. 28, livro II, do Código Tributário do Estado, o interessado deverá apresentar à repartição arrecadadora local a prova do financiamento pela COLON, Banco do Nordeste do Brasil S/A, Caixa Econômica Federal ...(VETADO), para a devida averbação.
+**Art. 2º** - Para cumprimento do disposto no art. 28, livro II, do Código Tributário do Estado, o interessado deverá apresentar à repartição arrecadadora local a prova do financiamento pela COLON, Banco do Nordeste do Brasil S/A, Caixa Econômica Federal ...(VETADO), para a devida averbação.
 
-**Art. 38** - Os papeis, inclusive escrituras, certidões e registros relativos às operações celebradas com a Carteira de Colonização do Banco do Brasil e carteiras competentes dos demais estabelecimentos de créditos mencionados no artigo 12, não estarão sujeitos ao imposto do sélo estadual, devendo os emolumentos e custas previstos no Regimento de Custas e leis especiais, ser cobrados com
+**Art. 3º** - Os papeis, inclusive escrituras, certidões e registros relativos às operações celebradas com a Carteira de Colonização do Banco do Brasil e carteiras competentes dos demais estabelecimentos de créditos mencionados no artigo 12, não estarão sujeitos ao imposto do sélo estadual, devendo os emolumentos e custas previstos no Regimento de Custas e leis especiais, ser cobrados com
 
 PODLICADO NO D.O. TESTA LATA im13/ 10/19 6l
 

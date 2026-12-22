@@ -31,9 +31,9 @@ Faço saber que o Governador do Estado da Paraíba adotou a Medida Provisória n
 
 **§ 7°** da Constituição Estadual, com a redação dada pela Emenda Constitucional n° 06/1 994, combinado com o § 2° do art. 6° da Resolução nO 982/2005, PROMULGO, a seguinte Lei:
 
-**Art. 10** Ficam criados e integrados à Secretaria de Estado da Saúde, na Administração Direta do Poder Executivo, os empregos públicos constantes no Anexo I de.'ita Lei.
+**Art. 1º** Ficam criados e integrados à Secretaria de Estado da Saúde, na Administração Direta do Poder Executivo, os empregos públicos constantes no Anexo I de.'ita Lei.
 
-**Art. 20** Fica definida a lotação dos empregos públicos criados na forma do artigo anterior, nas Unidades Hospitalares da rede pública estadual, de acordo com o Anexo II desta Lei.
+**Art. 2º** Fica definida a lotação dos empregos públicos criados na forma do artigo anterior, nas Unidades Hospitalares da rede pública estadual, de acordo com o Anexo II desta Lei.
 
 **Art. 3°** Esta Lei entra em vigor na data de sua publicação
 

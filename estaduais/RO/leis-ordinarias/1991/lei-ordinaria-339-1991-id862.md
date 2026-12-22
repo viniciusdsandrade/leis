@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 339, de 26 de novembro de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 V LU \* \*• -^
 
 GOVERNADORIA
@@ -25,7 +27,7 @@ trair empréstimo junto ã Caixa Econõ mica Federal-CEF, para os fins que menci
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-Art. 1Q - Fica o Poder Executivo auto
+Art. 1º - Fica o Poder Executivo auto
 
 rizado a contrair empréstimo junto ã Caixa Econômica Federal - -CEP, a quantia de Cr$ 3.342.019.919,00 (Três bilhões,trezentos e quarenta e dois milhões, dezenove mil e novecentos e dezenove cruzeiros) correspondente a 1.079.171 UPF's (Unidade Padrão de Financiamento).
 
@@ -43,9 +45,9 @@ Art. 3S - Para garantia do principal e acessórios do empréstimo contraído pel
 
 GOVERNADORIA 02.
 
-Art. 4Q - O Poder Executivo consigna rá nos Orçamentos Anual e Plurianual do Estado, durante os pra zos que vierem a ser estabelecidos para o empréstimo por ele con traído, dotações suficientes à amortização do principal e aces sórios resultantes do cumprimento desta Lei.
+Art. 4º - O Poder Executivo consigna rá nos Orçamentos Anual e Plurianual do Estado, durante os pra zos que vierem a ser estabelecidos para o empréstimo por ele con traído, dotações suficientes à amortização do principal e aces sórios resultantes do cumprimento desta Lei.
 
-Art. 5Q - O Poder Executivo baixará
+Art. 5º - O Poder Executivo baixará
 
 os atos próprios para regulamentação desta Lei.
 

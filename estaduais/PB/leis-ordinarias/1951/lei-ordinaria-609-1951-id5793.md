@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a construir um açude na vila de Gurjão, um na Vila de Cordeiros e outro na Vila de Coxixola, do Hunicipio de São João do Cariri, nêste Estado, para serventia pública das populações daquelas vilas.
 
-**Art. 29** - Para execução dos serviços a que se rifere o artigo le desta Lei, fica aberto à Secretaria da Agricultura, Viação e Obras Píblicas, o crédito especial de 1) 300 000,00 (trezentos mil cruzeiros), com vigência em três exercícios.
+**Art. 2º** - Para execução dos serviços a que se rifere o artigo le desta Lei, fica aberto à Secretaria da Agricultura, Viação e Obras Píblicas, o crédito especial de 1) 300 000,00 (trezentos mil cruzeiros), com vigência em três exercícios.
 
 **Art. 3º** - A presente Lei entrará em vigôr após sua publicação. Art. L9 - Revoram-se as disposições em con trário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 13 de novembro de 1951; 63º da Proclamação da Renública. de kiens é Temana de Kin
 

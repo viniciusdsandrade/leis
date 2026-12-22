@@ -33,7 +33,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
 **Art. 3º** - O Conselho Estadual da Crianças e do Adolescentes fiscalizará a aplicação desta Lei.
 
-**Art. 40** - Esta Lei entrará em vigor na data de sua publicação.
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publicação.
 
 **Art. 5º** - Revogam-se as disposições em contrário. , , PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 18 de abril de 2000; 110º da Proclamação ' lica.
 

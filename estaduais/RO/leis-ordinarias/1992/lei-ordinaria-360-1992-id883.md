@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 360, de 06 de janeiro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNADORIA
 
 LEI NQ 360 , DE 06 DE JANEIRO DE 1992.
@@ -27,11 +29,11 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA , faço saber que a Assembléia Legislativa 
 
 § 2Q - A Federação requisitante deve rá apresentar, todo primeiro dia útil de cada mês, a respectiva fo lha de ponto devidamente assinada, ao órgão do qual o servidor este ja vinculado.
 
-Art. 2Q - Cada Federação poderá re quisitar até três servidores, para compor Comissão Técnica de que trata o art. 1° desta Lei.
+Art. 2º - Cada Federação poderá re quisitar até três servidores, para compor Comissão Técnica de que trata o art. 1° desta Lei.
 
-Art. 3Q - Ao servidor convocado por Federação ou Confederação Especializada, para atuar como árbitro , estender-se-á, o disposto no art. 1Q desta Lei.
+Art. 3º - Ao servidor convocado por Federação ou Confederação Especializada, para atuar como árbitro , estender-se-á, o disposto no art. 1Q desta Lei.
 
-**Art. 49** - O estudante da rede ofi ciai de ensino, quando convocado para servir representação estadual ou nacional, desportiva, fica dispensado da prática 4e Educação FÍ fo
+**Art. 4º** - O estudante da rede ofi ciai de ensino, quando convocado para servir representação estadual ou nacional, desportiva, fica dispensado da prática 4e Educação FÍ fo
 
 \*\* .t>^ ri"1
 

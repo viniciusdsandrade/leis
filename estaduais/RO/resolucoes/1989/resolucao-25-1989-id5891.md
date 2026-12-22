@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 25, de 26 de abril de 1989
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 I & " .. "''{ô Y!l' /
 
 2f" I "'!>
@@ -25,11 +27,11 @@ Reajusta os vencimentos, s~ lários e gratificações dos servidores e funcioná
 
 A Assembléia Legislativa do Estado de Rondô nia, aprovou e eu promulgo a seguinte Resolução:
 
-Art. 1Q - Incorporar ao vencimento base dos servidores e funcionários da Assembléia Legislativa do Estado de Rondônia, o abono concedido pelo Ato nQ 39/89, tomando como base aos servidores e funcionários com vencimentos abaixo do salário mínimo o Piso Nacional de Salário do mês de março de 1989.
+Art. 1º - Incorporar ao vencimento base dos servidores e funcionários da Assembléia Legislativa do Estado de Rondônia, o abono concedido pelo Ato nQ 39/89, tomando como base aos servidores e funcionários com vencimentos abaixo do salário mínimo o Piso Nacional de Salário do mês de março de 1989.
 
-Art. 2Q - Conceder reajuste de 70% (setenta por cento) aos servidores e funcionários da Assembléia Legislati va do Estado de Rondônia, com vencimento base até NCZ$ 65,56(se~ senta e cinco cruzados novos e cinquenta e seis centavos) no mes de março, inclusive ao Grupo de Secretária, Assistência e Chefia Intermediária e 50% (cinquenta por cento) de reajuste aos servi dores e funcionários que percebem acima de NCZ$ 65,56 (sessenta e cinco cruzados novos e cinquenta e seis centavos).
+Art. 2º - Conceder reajuste de 70% (setenta por cento) aos servidores e funcionários da Assembléia Legislati va do Estado de Rondônia, com vencimento base até NCZ$ 65,56(se~ senta e cinco cruzados novos e cinquenta e seis centavos) no mes de março, inclusive ao Grupo de Secretária, Assistência e Chefia Intermediária e 50% (cinquenta por cento) de reajuste aos servi dores e funcionários que percebem acima de NCZ$ 65,56 (sessenta e cinco cruzados novos e cinquenta e seis centavos).
 
-Art. 3Q - Ao Grupo Ocupacional de Direção e Assessoramento Superior-DAS, conceder reajuste de 30%(trinta por cento) .
+Art. 3º - Ao Grupo Ocupacional de Direção e Assessoramento Superior-DAS, conceder reajuste de 30%(trinta por cento) .
 
 **Art. 4º** - Estender aos servidores e funcioná rios do Grupo de Assessoria Parlamentar (Secretário Parlamentar e Assistente Parlamentar) gratificação de representação a base de 40% (quarenta por cento) do vencimento do cargo. \ I
 

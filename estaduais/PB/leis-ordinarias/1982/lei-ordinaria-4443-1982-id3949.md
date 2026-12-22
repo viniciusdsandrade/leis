@@ -21,7 +21,7 @@ LEI N.° 4.443 de 19 82 dezembro Estima a receita e Fixa a Despesa do Estado par
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - O Orçamento Geral do Estado para o exercício financeiro de 1983, discriminado nos Anexos I, II e III, desta Lei, estima a Receita e Fixa a Despesa em Cr$ 150.386.035 (cento e cinquenta bilhões, trezentos e oitenta e seis milhões e trinta e cinco mil cruzeiros).
+**Art. 1º** - O Orçamento Geral do Estado para o exercício financeiro de 1983, discriminado nos Anexos I, II e III, desta Lei, estima a Receita e Fixa a Despesa em Cr$ 150.386.035 (cento e cinquenta bilhões, trezentos e oitenta e seis milhões e trinta e cinco mil cruzeiros).
 
 **Art. 2°** - A RECEITA discriminada no Anexo I sera reali zada mediante a arrecadação dos tributos e outras receitas correntes e de capital, na forma da legislação em vigor, com o seguinte desdobramento: 91.921.415 1. RECEITAS DO TESOURO •... 74.151.851 1.1.- Receitas Correntes 1.1.1.- Receita Tributária ..... 40.327.200 1.1.2.- Receita Patrimonial 565.743 1.1.3.- Transferências Correntes. 32.153.188 1.1.4.- Outras Receitas Correntes 1.105.720 17.769.564 1.2.- Receitas de Capital 2. RECEITAS DOS ÓRGÃOS DA ADMINISTRAÇÃO DIRETA DESCENTRALIZADA E FUNDAÇÕES (Exclusive Transferências do Tesouro) 15.307.568 7.283.099 2.1.- Receitas Correntes 8.024.469 2.2.- Receitas de Capital
 

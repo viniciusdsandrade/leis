@@ -21,8 +21,8 @@ LEI N° 3.952 , de 13 de dezembro de 19 77 Reconhece de utilidade pública a Uni
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de Utilidade Pública a União Espírita "DIOGO DE VASCONCELOS LISBOA".
+**Art. 1º** - Fica reconhecida de Utilidade Pública a União Espírita "DIOGO DE VASCONCELOS LISBOA".
 
-**Art. 28** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 13 de dezembro de 1977; 899 da Proclamação da República. Betane S
+**Art. 2º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 13 de dezembro de 1977; 899 da Proclamação da República. Betane S
 
 SP. OFICIAL A DATA 12 / 1977

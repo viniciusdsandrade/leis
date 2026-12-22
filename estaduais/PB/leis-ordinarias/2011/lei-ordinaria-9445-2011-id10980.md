@@ -31,7 +31,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sllnciono a seguinte Lei:
 
-**Art. 10** Fica denominado de Agenor Mendes Pedrosa (> trecho da Rodovia PB-366, que interliga os Municípios de Coremas e
+**Art. 1º** Fica denominado de Agenor Mendes Pedrosa (> trecho da Rodovia PB-366, que interliga os Municípios de Coremas e
 
 Aguiar.
 

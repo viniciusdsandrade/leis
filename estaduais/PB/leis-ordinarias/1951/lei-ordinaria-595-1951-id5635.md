@@ -21,9 +21,9 @@ LEI N. 595 de 27 de outubro Cria o Departamento de Serviço Social e da outras p
 
 #### CAPÍTULO I DA CRIAÇÃO, PIVALIDADE E ORGANIZAÇÃO
 
-**Art. 12** - Fica criado, com sede na Capital do Istado e subordinado diretamente ao Governador, o Departamen to de Serviço Social.
+**Art. 1º** - Fica criado, com sede na Capital do Istado e subordinado diretamente ao Governador, o Departamen to de Serviço Social.
 
-**Art. 20** - O Departamento de Serviço Social (D.S.8.) tem por finalidade:
+**Art. 2º** - O Departamento de Serviço Social (D.S.8.) tem por finalidade:
 
 a) superintender em todo o Istado o Servigo de Assistência e proteção social;
 

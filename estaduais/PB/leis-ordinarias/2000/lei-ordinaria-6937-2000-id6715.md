@@ -27,7 +27,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
 **Art. 1°** - Fica instituído o dia 02 de agosto, como o Dia Estadual do Agente Comunitário de Saúde".
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 3º** - Revogam-se as disposições em contrário.
 

@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembleia Legislativa d
 
 **Art. 3º** - O Poder Executivo deverá regu lamentar a estrutura organizacional do Hospital do Câncer.
 
-**Art. 40** - Esta Lei entra em vigor na da ta de sua publicação.
+**Art. 4º** - Esta Lei entra em vigor na da ta de sua publicação.
 
 **Art. 5º** - Revogam-se as disposições em contrário. Palácio do Governo Rondô do Estado de nia, em 13 de julho de 1992, 1040 da República OSWALDO PIANA FILHO Governador
 

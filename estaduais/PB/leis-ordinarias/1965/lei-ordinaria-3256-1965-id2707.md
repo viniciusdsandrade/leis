@@ -23,7 +23,7 @@ Lei n° 3. 116, de 28 de novembro de 1963.
 
 O GOVERNADOR DO ESTADO DA PARAIBA Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - As comissões devidas aos despachantes estaduais, pela prestação dos serviços especificados no art. 19, da Lei n° 3. 116, de 28 de novembro de 1963, serão calculadas de acôrdo com as Tabelas seguintes: TABELA "A" POR DESPACHO PARA O EXTERIOR: DESPACHO de valor comercial até
+**Art. 1º** - As comissões devidas aos despachantes estaduais, pela prestação dos serviços especificados no art. 19, da Lei n° 3. 116, de 28 de novembro de 1963, serão calculadas de acôrdo com as Tabelas seguintes: TABELA "A" POR DESPACHO PARA O EXTERIOR: DESPACHO de valor comercial até
 
 500. 000
 

@@ -21,12 +21,12 @@ LEI Nº2.599, de 29 de Novembro de 19 61. Cria o distrito judiciário de Condado
 
 O Governador do Estado da Paraiba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 12** - Fica criado o distrito judiciário de Condado, no município de Malta, dêste Estado.
+**Art. 1º** - Fica criado o distrito judiciário de Condado, no município de Malta, dêste Estado.
 
-**Art. 22** - É criado no distrito judiciário de Condado um Cartório de Registro Civil das Pessoas Naturais, com as atribuiçoes estabelecidas na Lei de Organização Judiciária do Estado.
+**Art. 2º** - É criado no distrito judiciário de Condado um Cartório de Registro Civil das Pessoas Naturais, com as atribuiçoes estabelecidas na Lei de Organização Judiciária do Estado.
 
 **Art. 3º** - Para execuçao da presente Lei, fica o Poder Executivo autorizado a abrir, pela Secretaria competente, o crédito especial até a importância de C$60.000,00(sessenta mil cruzeiros).
 
-**Art. 42** - Esta Lei entrará em vigor a partir de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessos, de novembro de 1961; 722 da Proclamaçao da República.
+**Art. 4º** - Esta Lei entrará em vigor a partir de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessos, de novembro de 1961; 722 da Proclamaçao da República.
 
 PUBLICAI •: 30

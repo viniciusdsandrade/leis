@@ -23,12 +23,12 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço sa ber que a Assembleia Legislativa d
 
 Lei Complementar,
 
-**Art. 10** - Fica acrescido o $ 90 ao art. 36 à Lei Complementar n° 67, de 09 de dezembro de 1992, conforme se gue : "Art. 36
+**Art. 1º** - Fica acrescido o $ 90 ao art. 36 à Lei Complementar n° 67, de 09 de dezembro de 1992, conforme se gue : "Art. 36
 
 **§ 90** - A gratificação instituída no "caput" deste artigo é extensiva aos ocupantes de cargo de Assistente Ju rídico, lotados e em efetivo exercício na Polícia Militar".
 
 **Art. 2°** - Esta Lei Complementar entra em vigor na data de sua publicação, produzindo seus efeitos financei ros a partir de 0l de maio de 1993.
 
-**Art. 30** - Revogam-se as disposições em con trário. Palácio do Governo do Estado de Rondônia, da República. em 20 de julho de 1993, 1050 OSWALDO PIANA FILHO Governador
+**Art. 3º** - Revogam-se as disposições em con trário. Palácio do Governo do Estado de Rondônia, da República. em 20 de julho de 1993, 1050 OSWALDO PIANA FILHO Governador
 
 Publicado no Diario Bielal #° 2823 do dia 22107 193

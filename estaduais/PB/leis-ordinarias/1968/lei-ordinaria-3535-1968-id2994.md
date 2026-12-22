@@ -21,7 +21,7 @@ LEI N.º 3.535 , de 18 de de 19 68. Junho Reconhece de utilidade pública o Inst
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecido de ut1lidade públi ca o Instituto "D. João da Mata", da cidade de Patos, deste Estado.
+**Art. 1º** - Fica reconhecido de ut1lidade públi ca o Instituto "D. João da Mata", da cidade de Patos, deste Estado.
 
 **Art. 2º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 18 de junho de 1968; 80º da Proclamação da Repúbl1- ca•
 

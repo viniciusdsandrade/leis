@@ -23,9 +23,9 @@ Dá denominação a Escola Estadual de 19 e 29 graus de Monteiro-Pb.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanc10no a seguinte Lei:
 
-**Art. 19** - Fica denominada de "JOSt LEITE DE SOUZA" , a Escola Estadual de 19 e 29 graus de Monteiro.
+**Art. 1º** - Fica denominada de "JOSt LEITE DE SOUZA" , a Escola Estadual de 19 e 29 graus de Monteiro.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de janeiro de 1990; 1029 da Proclamação da República.
 

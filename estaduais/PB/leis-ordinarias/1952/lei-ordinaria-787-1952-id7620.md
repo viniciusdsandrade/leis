@@ -33,7 +33,7 @@ Faço saber que o Poder Legislativo decreta e eu san -
 
 **Art. 3º** - Enquanto nao houver professor habilitado em concurso, os cargos de Professor criados por esta Lei, poderão ser providos interinamente.
 
-**Art. 42** - Para os cursos de Trabalhos Manuais, Economia Doméstica e Educação Física, serão admitidos professores contrata dos, mediante o pagamento de salario mensal.
+**Art. 4º** - Para os cursos de Trabalhos Manuais, Economia Doméstica e Educação Física, serão admitidos professores contrata dos, mediante o pagamento de salario mensal.
 
 **Art. 5º** - O Professor é obrigado a ministrar, no máxi mo, doze (12) aulas semanais de cada matéria de que é titular, podendo acumular até duas cadeiras, observadas a correlação de disciplinas e compatibilidade de horário estabelecidas na Lei.
 
@@ -41,7 +41,7 @@ Faço saber que o Poder Legislativo decreta e eu san -
 
 **§ 22** - Para efeito de remuneração, consideram-se uma só disciplina: História Geral e do Brasil; Geografia Geral e do Bra - sil; Trabalhos Manuais e Economia Doméstica.
 
-**Art. 69** - Ficam criados un cargo de Diretor, padrão.. "N", e um cargo de Secretário, padrão "L", incluidos na tabela de iso lados de provimento em comissão, lotados no Colégio Estadual de Campi na Grande.
+**Art. 6º** - Ficam criados un cargo de Diretor, padrão.. "N", e um cargo de Secretário, padrão "L", incluidos na tabela de iso lados de provimento em comissão, lotados no Colégio Estadual de Campi na Grande.
 
 **Art. 7º** - Revogam-se as disposições em contrário. Palácio do Governo do Estado da Paraíba, em Joao Pessoa, 18 de outubro de 1952; 64º da Proclamação da República.
 

@@ -13,13 +13,15 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 358, de 30 de dezembro de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI NQ 358 DE 30 DE DEZEMBRO DE 1991.
 
 Dispõe sobre a remuneração dos ina tivos da Polícia Militar, fixa o soldo de Coronel PM, define o esca lonamento vertical, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a se ti guinte Lei:
 
-Art. 1Q - O quantitativo mensal em di k> nheiro pago aos inativos da Polícia Militar será igual ao percebi do pelos policiais-militares da ativa em idênticos postos ou gra \*« duações, no exercício das seguintes funções policiais-militares , independente de Quadro, proporcionalmente ao tempo de serviço:
+Art. 1º - O quantitativo mensal em di k> nheiro pago aos inativos da Polícia Militar será igual ao percebi do pelos policiais-militares da ativa em idênticos postos ou gra \*« duações, no exercício das seguintes funções policiais-militares , independente de Quadro, proporcionalmente ao tempo de serviço:
 
 I - Subcomandante Geral, para Coronel PM;
 
@@ -71,17 +73,17 @@ Art. 29-0 disposto no artigo anterior não se aplica ao policial-militar que tiv
 
 PM é fixado em 114.422,70 (Cento e quatroze mil, quatrocentos e vinte e dois cruzeiros e setenta centavos).
 
-**Art. 49** - A Tabela de Escalonamento Ver
+**Art. 4º** - A Tabela de Escalonamento Ver
 
 tical prevista no artigo 118 da Lei n9 138, de 05 de dezembro de 1986, que define o valor do soldo para cada posto e graduaçãoé a constante do anexo a esta Lei.
 
-**Art. 59** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos financeiros a
+**Art. 5º** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos financeiros a
 
 03.
 
 partir de 01 de dezembro de 1991.
 
-**Art. 69** - Revogam-se as disposições em contrário, especialmente o inciso X do artigo 94 do Decreto-Lei n9 09-A, de 09 de março de 1982.
+**Art. 6º** - Revogam-se as disposições em contrário, especialmente o inciso X do artigo 94 do Decreto-Lei n9 09-A, de 09 de março de 1982.
 
 Palácio do Governo do Estado de Rondo nia, em 30 de dezembro de 1991, 1039 da República.
 

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 477, de 18 de maio de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 LEI N° 477 , DE 18 DE MAIO DE 1993.
@@ -21,9 +23,9 @@ Fixa o quantitativo do cargo de Agente Fiscal de Trânsito de Mercadorias - Cód
 
 0 GOVERNADOR DO ESTADO DE RONDÔNIA , faço saber que a Assembléia Legislativa decreta e eu sanciono a seguin te Lei:
 
-Art. 1Q - Fixa em 150 (cento e cinqüen ta) o quantitativo do cargo de Agente Fiscal de Trânsito de Merca dorias, Código TAF-402, do Grupo Ocupacional Tributação, Arrecada ção e Fiscalização, TAF-400, constante do Anexo III da Lei Comple mentar n° 67, de 09 de dezembro de 1992.
+Art. 1º - Fixa em 150 (cento e cinqüen ta) o quantitativo do cargo de Agente Fiscal de Trânsito de Merca dorias, Código TAF-402, do Grupo Ocupacional Tributação, Arrecada ção e Fiscalização, TAF-400, constante do Anexo III da Lei Comple mentar n° 67, de 09 de dezembro de 1992.
 
-Art. 2Q - Esta Lei entra em vigor na da ta de sua publicação
+Art. 2º - Esta Lei entra em vigor na da ta de sua publicação
 
 Art. 3s - Revogam-se as disposições em contrário.
 

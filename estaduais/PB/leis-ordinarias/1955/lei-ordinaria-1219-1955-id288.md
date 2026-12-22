@@ -19,12 +19,12 @@ ESTADO DA PARAÍBA ASSEMBLEIA LEGISLATIVA João Pessoa, P. B. TEI AR 1,219, DE 1
 
 O Presidente de desembléia fas saber que o Poder la gislativo do Batado deereta • promulga a seguinte Leis
 
-**Art. 18** - Fica concedida a d. Ba1l1na Lôpo de Arau- Jo o sous f1lhos menoros uma pensão monsa) de l 600,00 (relacentos aruxeiros).
+**Art. 1º** - Fica concedida a d. Ba1l1na Lôpo de Arau- Jo o sous f1lhos menoros uma pensão monsa) de l 600,00 (relacentos aruxeiros).
 
-**Art. 28** - A referida pensão terá vigor enquanto beneficiada não contrair novas nupoias e viver honestamente.
+**Art. 2º** - A referida pensão terá vigor enquanto beneficiada não contrair novas nupoias e viver honestamente.
 
-**Art. 30** - A aludida penséo seré dividida en duas por tos iguala, sendo a parte pertencente ase menorés dividida igual - neste entro todos, e, a proporção que atingir a maloridade, perderá a sua quota eu favor dos demais.
+**Art. 3º** - A aludida penséo seré dividida en duas por tos iguala, sendo a parte pertencente ase menorés dividida igual - neste entro todos, e, a proporção que atingir a maloridade, perderá a sua quota eu favor dos demais.
 
-**Art. 48** - Fioa o Govêrno dutorizado a abrir o cródi to especial necessário para e execução de presente lai.
+**Art. 4º** - Fioa o Govêrno dutorizado a abrir o cródi to especial necessário para e execução de presente lai.
 
-**Art. 58** - Revogan-se as dispouições em contrário. Pago da desembléia Larialativa do Retado de Paraíba, en 21 de & nota de 1959% PRESIDENTE Versues enatavakeni 10 SECRETÁRIO Taduna Alene Sever 28 BOATÉRIO (Publioado no DIARIO REGIBLATIVO de 16-julho-1955
+**Art. 5º** - Revogan-se as dispouições em contrário. Pago da desembléia Larialativa do Retado de Paraíba, en 21 de & nota de 1959% PRESIDENTE Versues enatavakeni 10 SECRETÁRIO Taduna Alene Sever 28 BOATÉRIO (Publioado no DIARIO REGIBLATIVO de 16-julho-1955

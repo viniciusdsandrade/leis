@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1°** - Fica reconhecida como de utilidade pública a Associação dos Serventuários da Justiça da Paraíba.
 
-**Art. 20** - A presente le1 entrará em vigor a partir da data de sua publicação.
+**Art. 2º** - A presente le1 entrará em vigor a partir da data de sua publicação.
 
 **Art. 3º** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de agosto de 1956, 688 da Proclamação da República •
 

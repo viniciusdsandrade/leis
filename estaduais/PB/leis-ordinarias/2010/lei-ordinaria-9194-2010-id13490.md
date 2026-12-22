@@ -31,8 +31,8 @@ Inclui no Calendário Oficial de Eventos do Estado da Paraíba, a Festa da Pedra
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica incluída no Calendário Oficial de Eventos do Estado da Paraíba, a Festa da Pedra de Santo Antônio, realizada anualmente no dia 13 de junho, no município de Fagundes, neste estado.
+**Art. 1º** Fica incluída no Calendário Oficial de Eventos do Estado da Paraíba, a Festa da Pedra de Santo Antônio, realizada anualmente no dia 13 de junho, no município de Fagundes, neste estado.
 
-**Art. 20** Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa,09 de julho de 2010; 1220 da Proclamação da Republica.

@@ -14,6 +14,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 731, de 11 de outubro de 2017
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Autor:~~~::::.\.!.!:!L.L!:~i.!tl.Liv
 
 D. O. nO \_JU
@@ -26,9 +28,9 @@ Susta os efeitos de dispositivos do Decreto Governamental n° 22.303, de 29 de s
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § lOdo artigo 14 do Regimento Interno, promulga o seguinte Decreto Legislativo: •
 
-Art. 10• Ficam sustados, nos termos do artigo 29, inciso XIX da Constituição Estadual, os efeitos do § lOdo artigo 50 do Decreto Governamental n° 22.303, de 29 de setembro de 2017, relacionadas às sanções administrativas aplicadas aos servidores em face do descumprimento do presente Decreto.
+Art. 1º• Ficam sustados, nos termos do artigo 29, inciso XIX da Constituição Estadual, os efeitos do § lOdo artigo 50 do Decreto Governamental n° 22.303, de 29 de setembro de 2017, relacionadas às sanções administrativas aplicadas aos servidores em face do descumprimento do presente Decreto.
 
-Art. 20• Este Decreto Legislativ
+Art. 2º• Este Decreto Legislativ
 
 ASSEMBLEIA LEGISL
 

@@ -21,7 +21,7 @@ LEI Nº 663, de 7 de dezembro de 1951. Autoriza a abertura do crédito especial 
 
 O Governador do Estado da Paraiba, Faço saber que o Poder Legislativo decre ta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Governo do Estado autor1- zado a abrir o crédito especial de E 400 000,00 (quatrocentos mil cruzeiros), destinado a auxiliar a construção da Maternidade de Patos.
+**Art. 1º** - Fica o Governo do Estado autor1- zado a abrir o crédito especial de E 400 000,00 (quatrocentos mil cruzeiros), destinado a auxiliar a construção da Maternidade de Patos.
 
 Art. 2e - Terá a vigência de dois exercíci os o crédito aberto pela presente lei, revogadas am disposições em contrário. Palácio do Govêrno do Estado de Paraíba, en João Pessoa, 7 de dezembro de 1951; 632 da Proclanação da República. Tão Frenends de lima
 

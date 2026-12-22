@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 40, de 05 de setembro de 1990
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Lei Complementar nQ 40 de 05 :de setembro de 1990.
 
 Matéria vetada pelo Governador do Estado e mantida pela Assembléia Legislativa, do Projeto de Lei que "Dispõe sobre a Organização da Administração Pública Estadual, e dá outras providências".
@@ -23,11 +25,11 @@ O Presidente da Assembléia Legislativa do Estado de Rondônia manteve e eu, Osw
 
 #### CAPÍTULO I DOS PRINCÍPIOS FUNDAMENTAIS
 
-**Art. 10** •- A Administração Pública Estadual compreende uma dimensão jurídica expressa no relacionamento harmônico dos Poderes, e uma dimensão funcional, corresponde a necessária integração do Estado com o Governo Federal e os Municípios, obedecendo aos princípios de legalidade, impessoalidade, moralidade e publicidade.
+**Art. 1º** •- A Administração Pública Estadual compreende uma dimensão jurídica expressa no relacionamento harmônico dos Poderes, e uma dimensão funcional, corresponde a necessária integração do Estado com o Governo Federal e os Municípios, obedecendo aos princípios de legalidade, impessoalidade, moralidade e publicidade.
 
 **Parágrafo único** - São nulos os atos administrativos que violarem, ou não se revestirem dos princípios estabelecidos nesta Lei.
 
-Art. 2Q - A Administração Pública Estadual é instrumento da ação do Governo, e suas atividades terão por finalidade, em todos os níveis e modalidades, o bem estar^da coletividade e o atendimento adequado ao cidadão, e visarão:
+Art. 2º - A Administração Pública Estadual é instrumento da ação do Governo, e suas atividades terão por finalidade, em todos os níveis e modalidades, o bem estar^da coletividade e o atendimento adequado ao cidadão, e visarão:
 
 I - criar meios para o pleno exercício da cidadania, de forma universal e irrestrita;
 
@@ -103,7 +105,7 @@ IX - segurança pública;
 
 X - Administração e planejamento.
 
-Art. 8Q - Para o exercício das funções de que trata o artigo anterior, incumbe aos órgãos e entidades da Administração Pública Estadual, o desempenho de atividades relacionadas com:
+Art. 8º - Para o exercício das funções de que trata o artigo anterior, incumbe aos órgãos e entidades da Administração Pública Estadual, o desempenho de atividades relacionadas com:
 
 I - ação política e social;
 
@@ -117,7 +119,7 @@ V - administração e desenvolvimento \_de recursos humanos, material, patrimoni
 
 VII - auditoria.
 
-Art. 9Q - Compete ao Governo do Estado exercer os poderes, direitos e deveres, que lhe são explícita ou implicitamente deferidos pela Constituição e pelas Leis, e, especialmente:
+Art. 9º - Compete ao Governo do Estado exercer os poderes, direitos e deveres, que lhe são explícita ou implicitamente deferidos pela Constituição e pelas Leis, e, especialmente:
 
 I - planejar e controlar a ação governamental;
 

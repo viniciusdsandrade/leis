@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica denominada de Iolanda Tereza Chaves Lima, a Escola Estadual de lQ e 2Q Graus do município de Cubatí.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua publicação.
+Art. 2º - Esta Lei entrará em vigor na data de sua publicação.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa 08 de maio de 1995; 107Q da Proclamação da República.
 

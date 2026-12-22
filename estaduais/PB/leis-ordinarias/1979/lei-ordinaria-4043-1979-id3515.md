@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 #### CAPÍTULO I DO GRUPO TRIBUTAÇÃO ARRECADAÇÃO E FISCALIZAÇÃO
 
-**Art. 19** - O Grupo Tributação, Arrecadação e Fiscali zação, designado pelo código IAF-500, compreende os cargos de pro viemento efetivo, a que são inerentes atividades de tributação, ar recadação e fiscalização de tributos estaduais.
+**Art. 1º** - O Grupo Tributação, Arrecadação e Fiscali zação, designado pelo código IAF-500, compreende os cargos de pro viemento efetivo, a que são inerentes atividades de tributação, ar recadação e fiscalização de tributos estaduais.
 
 **Art. 29** - O Grupo Tributação, Arrecadação e Fiscali zação, será constituído da Categoria Funcional Agente Fiscal da Fazenda Estadual, código TAF - 501, integrada pelas seguintes clas ses: Agente Fiscal da Fazenda Estadual, código TAF - 501.1 Agente Fiscal da Fazenda Estadual, código TAF - 501.2 Agente Fiscal da Fazenda Estadual, código TAF - 501.3 codigo TAF - 501.4 Agente Fiscal da Fazenda Estadual, Agente Fiscal da Fazenda Estadual,. código TAF - 501.5
 

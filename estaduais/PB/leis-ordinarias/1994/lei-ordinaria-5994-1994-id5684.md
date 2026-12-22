@@ -33,7 +33,7 @@ Parágrafo Onico - A Associação de que trata o artigo anterior, fundada em 14 
 
 Art, 2Q - Esta Lei entrará em vigor na data de sua publica-· çao.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 29 de dezembro de 1994; 106Q da Proclamação da República.
 
@@ -53,9 +53,9 @@ sanciono a seguinte Lei:
 
 Art. lQ - Fica reconhecida de Utilidade Pública, a Associação Comunitária dos Moradores da Imaculada Conceição, com sede e foro à rua Francisco Marques da Fonseca, 701 - Bayeux-PB.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 06 de dezembro 1994; 106Q da Proclamação da República.
 

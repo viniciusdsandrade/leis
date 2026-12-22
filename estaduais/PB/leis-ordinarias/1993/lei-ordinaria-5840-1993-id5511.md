@@ -37,25 +37,25 @@ J CAE/nvs
 
 -2-
 
-Art. 2Q - A dívida mobiliária poderá ser refinanciada segundo critérios definidos em legislação específica.
+Art. 2º - A dívida mobiliária poderá ser refinanciada segundo critérios definidos em legislação específica.
 
-Art. 3Q - Os créditos havidos pelo Estado,suas autarquias, fundações públicas e empresas das quais detenha, dire ta ou indiretamente, o controle acionário, junto a órgãos ou enti dades controladas, direta ou indiretamente, pela União, poderão ser compensados, parcial ou totalmente, com os saldos devedores a serem refinanciados, relativos a operações de crédito.
+Art. 3º - Os créditos havidos pelo Estado,suas autarquias, fundações públicas e empresas das quais detenha, dire ta ou indiretamente, o controle acionário, junto a órgãos ou enti dades controladas, direta ou indiretamente, pela União, poderão ser compensados, parcial ou totalmente, com os saldos devedores a serem refinanciados, relativos a operações de crédito.
 
 **Parágrafo único** - Na hipótese de assunção de dívidas de que trata o art. lQ, o Estado se sub-rogará nos direitos correspondentes aos créditos de suas controladas.
 
-Art. 4Q - O Poder Executivo fica autorizado a contratar o refinanciamento pelo prazo de 240 (duzentos e quarenta) meses, com ou sem carência, obrigando-se a observar, com relação ao valor dos compromissos mensais com a operação, os limites de comprometimento de receitas estabelecidos pelo Senado Federal.
+Art. 4º - O Poder Executivo fica autorizado a contratar o refinanciamento pelo prazo de 240 (duzentos e quarenta) meses, com ou sem carência, obrigando-se a observar, com relação ao valor dos compromissos mensais com a operação, os limites de comprometimento de receitas estabelecidos pelo Senado Federal.
 
 § lQ - Os saldos refinanciados serao corrigidos com base na variação do Indice Geral de Preços do Mercado - IGPM, ou outro índice aplicado nas operações passivas, segundo à origem dos recursos, e acrescidos de juros compensatórios equivalentes à taxa média ponderada dos contratos originais.
 
 § 2Q - Caso os valores dos compromissos mensais não se comportem nos limites de comprometimento, os valores excedentes poderão ser pagos em até 120 (cento e vinte) meses, após o término do prazo inicial do contrato de refinanciamento, de acordo com os critérios estabelecidos pela União.
 
-Art. 5Q - Em garantia dos contratos de refinanciamento, poderão ser oferecidas as receitas próprias do Estado e de suas entidades controladas, ou aquelas transferidas pela União na forma da alínea "a", do inciso I e inciso II, do art. 159, da Constituição Federal, bem como outros bens ou direitos le galmente admitidos.
+Art. 5º - Em garantia dos contratos de refinanciamento, poderão ser oferecidas as receitas próprias do Estado e de suas entidades controladas, ou aquelas transferidas pela União na forma da alínea "a", do inciso I e inciso II, do art. 159, da Constituição Federal, bem como outros bens ou direitos le galmente admitidos.
 
 § lQ - As receitas do Estado,próprias ou tran~ feridas pela União, poderão ser vinculadas, em caráter complementar, em garantia de refinanciamentos contratados diretament por entidades controladas.
 
 -3- S 20 - As receitas próprias de entidades controladas poderão constituir, em caráter complementar, garantia dos refinanciamentos a serem contratados pelo Estado.
 
-**Art. 60** - Para cumprimento das obrigações assumidas, o Estado e suas entidades controladas poderão anuir com a inclusão de cláusula contratual, autorizando a União a promover o débito, em contas de depósitos, das importâncias não pagas nos vencimentos, inclusive decorrentes de garantias prestadas nos contratos de refinanciamento.
+**Art. 6º** - Para cumprimento das obrigações assumidas, o Estado e suas entidades controladas poderão anuir com a inclusão de cláusula contratual, autorizando a União a promover o débito, em contas de depósitos, das importâncias não pagas nos vencimentos, inclusive decorrentes de garantias prestadas nos contratos de refinanciamento.
 
 **Art. 70** - Os orçamentos anuais dos órgãos da Administração Direta e Indireta do Estado consignarão a do tacão necessária ao atendimento dos encargos decorrentes da presente Lei.
 

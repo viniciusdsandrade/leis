@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Pago saber que o Poder Incislativo decreta e
 
 **Art. 1º** - Pica o Govêrno do Estado autorizado a elevar para 121.200.000,00 (hum milhão e duzentos mil cruzeiros) anuais, as subvenções concedidas pelo istato aos Hospitais Regionais de Cajazeiras e Dr. Sá Andrade, de Sapé, isoladarente.
 
-**Art. 22** - É o Chefe do Executivo autorizado a abrir, no presente exercício, o crédito especial até a importância de ..... C01.200.000,00(hum milhão e duzentos mil crazeiros) para ocorrer às despesas decorventes da execução da presente Dei.
+**Art. 2º** - É o Chefe do Executivo autorizado a abrir, no presente exercício, o crédito especial até a importância de ..... C01.200.000,00(hum milhão e duzentos mil crazeiros) para ocorrer às despesas decorventes da execução da presente Dei.
 
 **Art. 3º** - Isin lei entrará em vigor na data de sua publicação, revocadas as disposições en contrário. Palácio do Govêrno do istado da Faraíba, em Joao Pessoa, 12 de outubro de 1861; 72º da Proclanação da República. umbt
 

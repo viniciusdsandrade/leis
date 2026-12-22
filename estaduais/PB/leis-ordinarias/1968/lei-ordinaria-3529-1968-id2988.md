@@ -21,7 +21,7 @@ LEI N.° 3.529 , de 8 de Abril de 1968. Autoriza o Poder PARA SA nizar O CONSÓR
 
 O GOVERNADOR DO ESTADO DA PARAIBA, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - É o Poder Executivo autorizado a organizar uma socie dade de economia mista, sob a denominação de CONSÓRCIO RURAL DA PARAÍBA S/A (CONSÓRCIO), subordinada à Secretaria de Viação e Obras Públicas, com as seguin tes finalidades:
+**Art. 1º** - É o Poder Executivo autorizado a organizar uma socie dade de economia mista, sob a denominação de CONSÓRCIO RURAL DA PARAÍBA S/A (CONSÓRCIO), subordinada à Secretaria de Viação e Obras Públicas, com as seguin tes finalidades:
 
 a) estudar, projetar, construir, reconstruir e conservar rodo vias municipais e interunicipais; b) estudar, projetar, construir e reconstruir açudes, poços e aguadas, públicos e particulares;
 

@@ -21,6 +21,6 @@ LEI N° 3.319 , de 07 de de 19 75 Reconhece de utilidade pública a Associação
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de utilidade Públi ca a Associação Cajazeirense dos Violeiros e Poetas Populares.
+**Art. 1º** - Fica reconhecida de utilidade Públi ca a Associação Cajazeirense dos Violeiros e Poetas Populares.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 07de dezembro de 1975; 87º da Proclamação da República. 2 Bh

@@ -21,10 +21,10 @@ LEI N. 495 de 20 de novembro de 19 50. Suspende descontos em folhas de venciment
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Ficam suspensos nos mêses de De zembro de 1950 e Janeiro de 1951, todos e quaisquer descon - tos feitos pelas Repartições Públicas do Estado em folhas de vencimentos dos Servidores Públicos destinados ao Montepio do Estado.
+**Art. 1º** - Ficam suspensos nos mêses de De zembro de 1950 e Janeiro de 1951, todos e quaisquer descon - tos feitos pelas Repartições Públicas do Estado em folhas de vencimentos dos Servidores Públicos destinados ao Montepio do Estado.
 
-**Art. 29** - Os descontos em apreço retoma - rão o seu rítmo comum no mês de Fevereiro de 1951.
+**Art. 2º** - Os descontos em apreço retoma - rão o seu rítmo comum no mês de Fevereiro de 1951.
 
-**Art. 38** - Revogam-se as disposições em contrario. Palácio do Govêrno do Estado da Paraíba , em João Pessoa, 20 de novembro de 1950; 622 da Proclamação da Republica. ¡Jasé Targino погріо віз ролие formado ky Satirano shar os Rastora
+**Art. 3º** - Revogam-se as disposições em contrario. Palácio do Govêrno do Estado da Paraíba , em João Pessoa, 20 de novembro de 1950; 622 da Proclamação da Republica. ¡Jasé Targino погріо віз ролие formado ky Satirano shar os Rastora
 
 Publicado no DIáRIO CFICIAL desta data. SHORDTARIA DO GOVORIO, 21-Movembro-1950 Chollaris ---- SECRETURIO

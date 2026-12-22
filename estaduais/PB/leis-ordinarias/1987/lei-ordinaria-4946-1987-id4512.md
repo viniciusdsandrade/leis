@@ -21,15 +21,15 @@ LEI N. 4.946 Fixa valores dos níveis iniciais de vencimento das categorias func
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Os níveis iniciais de vencimento das Categorias Funcionais GPC-601 a GPC-612, integrantes do Grupo Ocupacional Policia Civil, Código GPC-600, são os constantes das Tabelas 1 a 5 do ANEXO I a esta Lei.
+**Art. 1º** - Os níveis iniciais de vencimento das Categorias Funcionais GPC-601 a GPC-612, integrantes do Grupo Ocupacional Policia Civil, Código GPC-600, são os constantes das Tabelas 1 a 5 do ANEXO I a esta Lei.
 
-**Art. 28** - Os niveis iniciais de vencimento das Categorias Funcionais CIPES-1101 a CIPES-1104, integrantes do Grupo Ocupacional Ciencia, Pesquisa e Tecnologia, Código CIPES-1100, são os constantes da Tabela Única do ANEXO II a esta Lei.
+**Art. 2º** - Os niveis iniciais de vencimento das Categorias Funcionais CIPES-1101 a CIPES-1104, integrantes do Grupo Ocupacional Ciencia, Pesquisa e Tecnologia, Código CIPES-1100, são os constantes da Tabela Única do ANEXO II a esta Lei.
 
 **Parágrafo único** - Decreto do Poder Executivo estabelecerá os critérios de ascensão funcional para os integrantes do Grupo Ocupacio - nal de que trata este artigo.
 
-**Art. 39** - Os niveis iniciais de vencimento da Categoria Funcional SAJ-1402, integrantes do Grupo Ocupacional Serviços de Assistência Judiciária, Código SAJ-1400, são os constantes da Tabela Única, do A- NEXO III a esta Lei.
+**Art. 3º** - Os niveis iniciais de vencimento da Categoria Funcional SAJ-1402, integrantes do Grupo Ocupacional Serviços de Assistência Judiciária, Código SAJ-1400, são os constantes da Tabela Única, do A- NEXO III a esta Lei.
 
-**Art. 48** - Fica criado no Serviço Civil da Administração Di reta do Poder Executivo o Grupo Ocupacional Outros Serviços Técnico-Cientí- ficos designado pelo Código STC-1900, que será composto das seguintes categorias funcionais:
+**Art. 4º** - Fica criado no Serviço Civil da Administração Di reta do Poder Executivo o Grupo Ocupacional Outros Serviços Técnico-Cientí- ficos designado pelo Código STC-1900, que será composto das seguintes categorias funcionais:
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 20 0811937 SECRETARIA DO GOVERNO
 
@@ -43,19 +43,19 @@ III - Engenheiro, Código STC-1903.
 
 **§ 29** - Ao Grupo Ocupacional Outros Serviços Técni co-Científicos, Código STC-1900, é atribuída Gratificação de Ativi dade correspondente a 20% (vinte por cento) do valor do nível de vencimento a que pertencer o funcionário.
 
-**Art. 59** - Passarão a integrar as categorias fun - cionais referidas no artigo anterior, mediante enquadramento, por transposição, transformação ou acesso, os atuais ocupantes de cargos ou funções de Agrônomo, Arquiteto, Engenheiro ...(VETADO) .... pertencentes ao Grupo Outras Atividades de Nivel Superior, Código ANS-900, e ao Quadro Especial, de que tratam a Lei n° 4.021/78, e a Lei Complementar n° 25/81 e, ainda, os servidores contratados pe lo regime da Consolidação das Leis do Trabalho, para as funções re feridas neste artigo.
+**Art. 5º** - Passarão a integrar as categorias fun - cionais referidas no artigo anterior, mediante enquadramento, por transposição, transformação ou acesso, os atuais ocupantes de cargos ou funções de Agrônomo, Arquiteto, Engenheiro ...(VETADO) .... pertencentes ao Grupo Outras Atividades de Nivel Superior, Código ANS-900, e ao Quadro Especial, de que tratam a Lei n° 4.021/78, e a Lei Complementar n° 25/81 e, ainda, os servidores contratados pe lo regime da Consolidação das Leis do Trabalho, para as funções re feridas neste artigo.
 
 Parágrafo Único - O enquadramento no GRUPO STC-1900 será feito mediante requerimento dirigido ao Secretário da Adminis tração, devendo o pedido ser instruído com a documentação comproba tória da situação funcional do servidor ... (VETADO) ...
 
-**Art. 68** - O artigo 39 da Lei n° 4.021, de 30 de novembro de 1978, passará a vigorar com a seguinte redação: "Art. 39 - As categorias funcionais que integram o Grupo Outras Atividades de Nível Superior, Código ANS-900, bem como os respectivos número de cargos e o valor do nível inicial de vencimento são os constantes do ANEXO".
+**Art. 6º** - O artigo 39 da Lei n° 4.021, de 30 de novembro de 1978, passará a vigorar com a seguinte redação: "Art. 39 - As categorias funcionais que integram o Grupo Outras Atividades de Nível Superior, Código ANS-900, bem como os respectivos número de cargos e o valor do nível inicial de vencimento são os constantes do ANEXO".
 
-**Art. 78** - Além dos atuais ocupantes das Categorias funcionais código ANS-901 a 917, passarão, também, a integrar Grupo Ocupacional Outras Atividades de Nível Superior os atuais ti tulares de funções de nível superior pertencentes ao Quadro Especi al de que trata a Lei Complementar n° 25, de 18 de dezembro de 1981, bem como os servidores contratados pelo regime da Consolidação das Leis do Trabalho para funções correspondentes às constantes do ANE
+**Art. 7º** - Além dos atuais ocupantes das Categorias funcionais código ANS-901 a 917, passarão, também, a integrar Grupo Ocupacional Outras Atividades de Nível Superior os atuais ti tulares de funções de nível superior pertencentes ao Quadro Especi al de que trata a Lei Complementar n° 25, de 18 de dezembro de 1981, bem como os servidores contratados pelo regime da Consolidação das Leis do Trabalho para funções correspondentes às constantes do ANE
 
 XO referido no artigo precedente.
 
-**Art. 89** - Fica extinta a Categoria Funcional Enge nheiro, Código ANS-905, criada pela Lei n° 4.021, de 30 de dezem - bro de 1978.
+**Art. 8º** - Fica extinta a Categoria Funcional Enge nheiro, Código ANS-905, criada pela Lei n° 4.021, de 30 de dezem - bro de 1978.
 
-**Art. 99** - Os efeitos financeiros desta Lei serão devidos:
+**Art. 9º** - Os efeitos financeiros desta Lei serão devidos:
 
 I - a partir de 19 de agosto de 1987, relativamen te aos valores fixados no artigo 69 e ANEXOS I a IV;
 

@@ -21,15 +21,15 @@ LEI N.° 2.940 de 19 62 , de 29 de Novembro Cria os Colegios Esta duais de Santa
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber qua o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Ficam criados os Colégios Estaduais de Santa Rita e Patos, com sede nas cidades dos mesmos nomes.
+**Art. 1º** - Ficam criados os Colégios Estaduais de Santa Rita e Patos, com sede nas cidades dos mesmos nomes.
 
 **Parágrafo único** -- Os atuais Ginásios Estaduais de Santa Rita e Patos passam a integrar o primeiro cíclo dos Colégios, respeitados os direitos adquiridos de professores, funcionários e pessoal administrativo.
 
-**Art. 29** - Os Quadros de Professores Catedraticos dos Colégios Estaduais de Santa Rita e Patos constituir-se-ão de vinte e um (21) e vinte e seis (26) cargos, respectivamente.
+**Art. 2º** - Os Quadros de Professores Catedraticos dos Colégios Estaduais de Santa Rita e Patos constituir-se-ão de vinte e um (21) e vinte e seis (26) cargos, respectivamente.
 
 **Art. 3º** - Aos primeiros professores nomeados garantir se-ão os direitos estabelecidos na Lei nº 1.376, de 12 de Dezembro de 1955.
 
-**Art. 49** - Ficam criados:
+**Art. 4º** - Ficam criados:
 
 a) No Quadro de Funcionários do Colégio Estadual de San ta Rita: um (1) cargo de Diretor, Padrão "T"'; um (1) cargo de Vice-Diretor, Pa drão "s" ; dois (2) cargos de Auxiliar de Escritório, Classe "B", dois (2) Ins-
 
@@ -39,17 +39,17 @@ PUBLICAR D OFICIAL DESTA DATA Em 30 / 1L. / 12 62
 
 b) No Quadro de Funcionários do Colégio Estadual de Patos: um (1) cargo de Diretor, Padrão "T"; um (1) cargo de Vice-Diretor, padrão "S"\* quatro (4) cargos de Auxiliar de Escritório, Classe "B"; cinco (5) cargos de Inspetores de Alunos, Padrão "B'; três (3) cargos de Servente, Referência 3 e três (3) cargos de Vigia, Referência 3.
 
-**Art. 59** - Os Diretores dos Colégios Estaduais de Santa Rita e Patos especificarão novas atribuições aos funcionários atuais dos Ginásios , distribuindo-as por ambos os cíclos secundários.
+**Art. 5º** - Os Diretores dos Colégios Estaduais de Santa Rita e Patos especificarão novas atribuições aos funcionários atuais dos Ginásios , distribuindo-as por ambos os cíclos secundários.
 
-**Art. 69** - Para efeito de vencimentos e gratificações por aula extraordinária ou execedente e de contrato especial em regime de "prolabo- rei, respeitar-se-ão as normas contidas na Lei que criou o Ginásio Estadual de Santa Rita.
+**Art. 6º** - Para efeito de vencimentos e gratificações por aula extraordinária ou execedente e de contrato especial em regime de "prolabo- rei, respeitar-se-ão as normas contidas na Lei que criou o Ginásio Estadual de Santa Rita.
 
-**Art. 79** - Ficam criados dois (2) cargos de Orientador E- ducacional, Padrão "S", nos Colégios Estaduais de Santa Rita e Patos, assegu - rando-se-lhes os mesmos direitos e vantagens dos catedráticos.
+**Art. 7º** - Ficam criados dois (2) cargos de Orientador E- ducacional, Padrão "S", nos Colégios Estaduais de Santa Rita e Patos, assegu - rando-se-lhes os mesmos direitos e vantagens dos catedráticos.
 
 **Parágrafo único** - Para a nomeação de Orientador Educacional serão exigidos dos candidatos os requisitos estabelecidos na Lei de Diretrizes e Bases da Educação Nacional.
 
-**Art. 89** - Está o Chefe do Govêrno autorizado a manter nos Colégios Estaduais de Santa Rita e Patos, com regime disciplinar idêntico, o cur so de admissão, permanente, nele aproveitando-se pessoal docente lotado no De partamento de Educação, ou em regime de "pro-labore" professores dos mes mos educadários.
+**Art. 8º** - Está o Chefe do Govêrno autorizado a manter nos Colégios Estaduais de Santa Rita e Patos, com regime disciplinar idêntico, o cur so de admissão, permanente, nele aproveitando-se pessoal docente lotado no De partamento de Educação, ou em regime de "pro-labore" professores dos mes mos educadários.
 
-**Art. 99** - Denominar-se-ão de "Biblioteca Governador Pedro Gondim" e 'Biblioteca Monsenhor Manoel Vieira", respectivamente, as Bibli otecas dos Colégios Estaduais de Santa Rita e Patos.
+**Art. 9º** - Denominar-se-ão de "Biblioteca Governador Pedro Gondim" e 'Biblioteca Monsenhor Manoel Vieira", respectivamente, as Bibli otecas dos Colégios Estaduais de Santa Rita e Patos.
 
 - 3 -
 

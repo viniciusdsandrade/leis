@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 538, de 27 de dezembro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA Gabinete do Governador
 
 LEI NQ 538 DE 27 DE DEZEMBRO DE 1993
@@ -23,7 +25,7 @@ Lei nQ 223, de 27 de janeiro de 1989 e suas alterações.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguin te Lei:
 
-Art. 1Q - Os dispositivos da Lei n° 223, de 27 de janeiro de 1989 e suas alterações passam a vigorar con forme segue: "Art. 152 -
+Art. 1º - Os dispositivos da Lei n° 223, de 27 de janeiro de 1989 e suas alterações passam a vigorar con forme segue: "Art. 152 -
 
 Parágrafo único
 
@@ -33,9 +35,9 @@ b) de 16 (dezesseis) dias até 30 (trinta) dias da data indicada na letra "a", p
 
 **Art. 2°** - Fica revogado o parágrafo único e seus incisos, do artigo 27 da Lei nQ 223, de 27 de janeiro de 1989.
 
-Art. 3Q - Esta Lei entra em vigor na data de sua publicação,
+Art. 3º - Esta Lei entra em vigor na data de sua publicação,
 
-Art. 4Q - Revogam-se as disposições em con trário.
+Art. 4º - Revogam-se as disposições em con trário.
 
 Palácio do Governo do Estado de Rondônia, em 27 de dezembro de 1993, 105° da República
 

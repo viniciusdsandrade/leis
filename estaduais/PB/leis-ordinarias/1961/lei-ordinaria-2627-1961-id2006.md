@@ -29,11 +29,11 @@ o Governaclor rio Estado da PCirafba: Faço saber que o Poder Legislativo decret
 
 **Parágrafo único** - O municipio de Condado te rá os s~g uint Els limites: Ao norte e ao Poente - com o municipio de Pombal; Ao Sul - com o municipio de Catingueira; Ao Leste - com o municipio de Malta, pr;rtindo da Lagôa de Loreto, limitendo-se com O sítio 1!acapá até a propriedade Furna de Jandui Carneiro, seguindo pela propriedade Barro Branco limitando-se com as ter ras de José Emídio Fernandes, e daí segue até a propriedade são Francisco dos Ferreira de Assis, limitando-se - com o sítio Cachoeira dos Lucas de Saturnino Gil, seguindo daí má aos limites com O município de Pombal, limit ando-se pelo sí tio A- oarí até Arruda dos Bezerras,
 
-Art. 2Q - As eleições para Prefeito, Vice-Prefeito e Vereadorss realizar-se-ao em data designada pelo TRIBUNAL REGIONAL ELEITORAL, de acôrdo com a Legisl ação em vigôr.
+Art. 2º - As eleições para Prefeito, Vice-Prefeito e Vereadorss realizar-se-ao em data designada pelo TRIBUNAL REGIONAL ELEITORAL, de acôrdo com a Legisl ação em vigôr.
 
 **Parágrafo único** - Será de sete (7) o número de Vereado - res à Câmara Municipal do município Or a criado .
 
-Art. 3Q - Fica extinto o Sub-Comissariado de Polícia do antigo distrito de Condado e cria do em s eu lugar o Comissariadode Polícia do município de Condado, ora criado, com os respectivos - suplentes na forma da Lei vigente .
+Art. 3º - Fica extinto o Sub-Comissariado de Polícia do antigo distrito de Condado e cria do em s eu lugar o Comissariadode Polícia do município de Condado, ora criado, com os respectivos - suplentes na forma da Lei vigente .
 
 1 :.' :., i ,:,':\
 
@@ -43,9 +43,9 @@ Il\_\_\_.\_\_\_ ~- ---'
 
 **Art. 4** 2 - Para ocorrer às despesas c om a execuçao da presente Lei, fica o Poder Executivo autorizado a abrir um crédito especial até a importância de ~ JOO.OOO,OO (trezentos mil cruzeiros) •
 
-**Art. 52** - En q uanto nao se verificarem as eleições p a ra Prefeito, Vice-Prefeito e Vereadores do município, o Poder Executivo será exercido por um Prefeito nomeado pelo Governa dor do Estado, Q qual, além das atríbuições definidas em Lei, poderá ~ laborar o orçamento e expedir Decretos-Leis "ad-referendum" da Câmara Municipal.
+**Art. 5º** - En q uanto nao se verificarem as eleições p a ra Prefeito, Vice-Prefeito e Vereadores do município, o Poder Executivo será exercido por um Prefeito nomeado pelo Governa dor do Estado, Q qual, além das atríbuições definidas em Lei, poderá ~ laborar o orçamento e expedir Decretos-Leis "ad-referendum" da Câmara Municipal.
 
-**Art. 62** - Esta Lei entrará / - em--vrgôr na dita sua pu - blicação. revogando-se as dis sições em c ')ntrário.
+**Art. 6º** - Esta Lei entrará / - em--vrgôr na dita sua pu - blicação. revogando-se as dis sições em c ')ntrário.
 
 Palácio do Govêrno do Est ado da Paraíba, em oao Pessoa 18 de Dezembro de 1961; 22 da Proclamação da RfrPublica. >"
 

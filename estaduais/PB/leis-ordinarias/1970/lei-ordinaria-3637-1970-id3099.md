@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1°** - Fica reconhecida de utilidade pública o Ginásio Comercial "Herman Lundgren" da cidade de Rio Tinto.
 
-**Art. 28** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de dezembro de 1970; 828 da Proclamação da República. раяз
+**Art. 2º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de dezembro de 1970; 828 da Proclamação da República. раяз
 
 CA BOGVN G NO D. OFICIAL 10 70
 

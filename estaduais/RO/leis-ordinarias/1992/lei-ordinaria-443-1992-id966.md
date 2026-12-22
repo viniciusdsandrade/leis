@@ -13,17 +13,19 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 443, de 16 de dezembro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N9 443 , DE 16 DE DEZEMBRO DE 1992.
 
 Dispõe sobre a criação de Projetos e Elementos de Despesa no Orçamento-Pro grama do Departamento de Estradas de Rodagem - DER para o exercício de 1992, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a seguin te Lei:
 
-Art. 1Q - Fica o Poder Executivo Esta
+Art. 1º - Fica o Poder Executivo Esta
 
 dual autorizado a criar Projetos e Elementos de Despesa, no Orçamen to-Programa do Departamento de Estradas de Rodagem - DER para o exer cício de 1992.
 
-Art. 2Q - Para efeitos de contabiliza
+Art. 2º - Para efeitos de contabiliza
 
 ção, será obedecida a seguinte ordem classificatória, nos termos da
 
@@ -41,13 +43,13 @@ Lei nQ 4320/64:
 
 02.
 
-Art. 3Q - Para cumprimento do que trata o artigo 29, o Poder Executivo utilizará recursos provenientes de re manejamento do Orçamento do Departamento de Estradas de Rodagem-DER, no valor de Cr$ 100.000.000,00 (Cem milhões de cruzeiros).
+Art. 3º - Para cumprimento do que trata o artigo 29, o Poder Executivo utilizará recursos provenientes de re manejamento do Orçamento do Departamento de Estradas de Rodagem-DER, no valor de Cr$ 100.000.000,00 (Cem milhões de cruzeiros).
 
 13.12.16.88.531.1.610 - Ampliação da Malha Viária: 45.90.57 - Obras e Instalações Cr$ 100.000.000,00
 
-Art. 4Q - Esta Lei entra em vigor na da ta de sua publicação.
+Art. 4º - Esta Lei entra em vigor na da ta de sua publicação.
 
-Art. 5Q - Revogam-se as disposições em contrário.
+Art. 5º - Revogam-se as disposições em contrário.
 
 Palácio do Governo do Estado de Rondo nia, em 16 de dezembro de 1992, 104Q da República.
 

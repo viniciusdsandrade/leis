@@ -29,7 +29,7 @@ Institui, no Calendário Oficial do Estado da Paraíba, o "Dia do Poeta" e dá o
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica instituído, no Calendário Oficial do Estado da Paraíba, o "Dia do Poetà", em homenagem ao Poeta Paraibano Augusto de Carvalho Rodrigues dos Anjos - "Augusto dos Anjos", a ser comemorado, sempre, no dia 20 de abril, data do seu nascimento.
+**Art. 1º** Fica instituído, no Calendário Oficial do Estado da Paraíba, o "Dia do Poetà", em homenagem ao Poeta Paraibano Augusto de Carvalho Rodrigues dos Anjos - "Augusto dos Anjos", a ser comemorado, sempre, no dia 20 de abril, data do seu nascimento.
 
 **Art. 2°** VETADO
 

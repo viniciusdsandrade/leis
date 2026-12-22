@@ -21,8 +21,8 @@ LEI N. 920, de 25 de Setembro Autorize o Govêrno do Estedo e conceder isençao 
 
 O Governador do Estado da Paralba; Faco saber que o Poder Lírislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fies o Poder Fcentivo autorizado a concedes, pelo praso de 10 (dez) anos, isenção de todos os im - postos est deis que incida sôbro os produtos o sub-produtos des Indústrias Ali ontfeles l'aguery Ltda., con sede no nuniel - pio de Parras do Pôro.
+**Art. 1º** - Fies o Poder Fcentivo autorizado a concedes, pelo praso de 10 (dez) anos, isenção de todos os im - postos est deis que incida sôbro os produtos o sub-produtos des Indústrias Ali ontfeles l'aguery Ltda., con sede no nuniel - pio de Parras do Pôro.
 
-**Art. 20** - 1 presente lei entrará em vigor na dato de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Persos, 23 de setembro de 1053; 658 de Proclanação da República. Yon tunen le de ling
+**Art. 2º** - 1 presente lei entrará em vigor na dato de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Persos, 23 de setembro de 1053; 658 de Proclanação da República. Yon tunen le de ling
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVERNO, 25-Setembro-1953 SECRETÁRIO

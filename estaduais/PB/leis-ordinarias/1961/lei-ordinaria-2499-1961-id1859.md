@@ -23,8 +23,8 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo do Estad
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a abrir o crédito especial de (r$ 600.000,00 (seiscentos mil cruzeiros), para a construção do prédio destinado à Coletoria Estadual de Ibiara.
 
-**Art. 22** - O presente crédito terá vigência em do i s exercícios financeiros.
+**Art. 2º** - O presente crédito terá vigência em do i s exercícios financeiros.
 
-**Art. 32** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pes- 722 da Proclaração da República. goa, 23 de outubro de 1961; e0/1
+**Art. 3º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pes- 722 da Proclaração da República. goa, 23 de outubro de 1961; e0/1
 
 PUR Im 26/ 10 Ịi6!

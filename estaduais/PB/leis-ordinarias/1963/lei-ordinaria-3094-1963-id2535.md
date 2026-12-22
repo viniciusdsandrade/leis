@@ -27,6 +27,6 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - É o Chefe do Executivo autorizado a abrir crédito especial até a importância de Cr$ 320. 000, 00 (trezentos e vinte mil cruzeiros) , para atender ao cumprimento do disposto no artigo precedente.
 
-**Art. 30** - Esta Lei entrará em vigor na data de sua publica - ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em Joao Pessoa,
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publica - ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em Joao Pessoa,
 
 - 2 - 30 de outubro de 1963; 75º da Proclamação da República. edi ozame

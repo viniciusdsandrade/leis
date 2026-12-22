@@ -19,6 +19,6 @@ ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA João Pessoa, Pb. II N° 1.580, DE 7 DE
 
 O Presidente da Assembléia faz saber que o Poder Ia gislativo do Estado decreta e promulga a seguinte Leis
 
-**Art. 10** - Fica aberto à Secretaria das Finanças, o crédito especial de li 20.000,00 (vinte n1l cruzeiros), destinado a atender ao paganento da subvenção concedida pela lei n$ 1.338, de 22 de lovembro de 195%, à Associação de Proteção e Assistência Infância de Campina Grande, referente ao ano de 1955.
+**Art. 1º** - Fica aberto à Secretaria das Finanças, o crédito especial de li 20.000,00 (vinte n1l cruzeiros), destinado a atender ao paganento da subvenção concedida pela lei n$ 1.338, de 22 de lovembro de 195%, à Associação de Proteção e Assistência Infância de Campina Grande, referente ao ano de 1955.
 
-**Art. 28** - Revogan-se as disposições en contrario. Paço da Assembléia Legislativa do Bstado da Paraíba, 7 de Novembro de 1956• PRESIDENT Celest • SECRETÁRIO Ансовни 28 IRCHITÁAIO
+**Art. 2º** - Revogan-se as disposições en contrario. Paço da Assembléia Legislativa do Bstado da Paraíba, 7 de Novembro de 1956• PRESIDENT Celest • SECRETÁRIO Ансовни 28 IRCHITÁAIO

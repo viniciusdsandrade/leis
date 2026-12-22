@@ -21,8 +21,8 @@ LEI NO 1,705, DE 23 DE ABRIL DE 1957. Autoriza o Govêrgo a cog ceder subvençã
 
 O Presidente da Assembléia faz saber que o Poder Legia- lativo do Estado decreta e promulga a seguinte leis
 
-**Art. 18** - É o Governador do Estado autorizado a conce - der uma subvenção anual de l 48.000,00 (quarenta e olto mil cruzei - ros), ao Ginásio "Coêlho Lisboa", da cidade de Areia.
+**Art. 1º** - É o Governador do Estado autorizado a conce - der uma subvenção anual de l 48.000,00 (quarenta e olto mil cruzei - ros), ao Ginásio "Coêlho Lisboa", da cidade de Areia.
 
-**Art. 28** - A subvenção constante do artigo anterior devi rá figurar no Orçamento do Estado para os exercícios futuros.
+**Art. 2º** - A subvenção constante do artigo anterior devi rá figurar no Orçamento do Estado para os exercícios futuros.
 
-**Art. 38** - Esta Lei entrara em vigor na data de sua pu - blicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraibe, de Abril de 1957• Rain tamente de Porta PRESIDENTE 10 SECRETÁRIO Estimi Younando 20 SECRETÁRIO
+**Art. 3º** - Esta Lei entrara em vigor na data de sua pu - blicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraibe, de Abril de 1957• Rain tamente de Porta PRESIDENTE 10 SECRETÁRIO Estimi Younando 20 SECRETÁRIO

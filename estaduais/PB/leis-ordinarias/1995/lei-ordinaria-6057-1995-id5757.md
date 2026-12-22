@@ -27,14 +27,14 @@ Art. lQ - Os vencimentos e gratificações dos cargos efetivos, comissionados e 
 
 Parágrafo Onico - O reajuste de que trata o caput deste artigo aplica-se aos proventos e pensões.
 
-Art. 2Q- O reajuste de que trata o artigo anterior será compensado quando do próximo reajuste geral dos servidores públicos.
+Art. 2º- O reajuste de que trata o artigo anterior será compensado quando do próximo reajuste geral dos servidores públicos.
 
 Pu bli cad o Diá rio Ofi icia l p~::>TA DA TA C\ \r Em ,\_A \_i; Q'::i I ~ . ~~. Gab lJl.e te Civ il do Gov erna doi
 
 \* GOVERNO DO ESTADO DA PARA[BA Fl 02
 
-Art. 3Q - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos ao dia lQ de abril de 1995.
+Art. 3º - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos ao dia lQ de abril de 1995.
 
-Art. 4Q - Revogam-se as disposições em centrá- rio.
+Art. 4º - Revogam-se as disposições em centrá- rio.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa 16 de maio de 1995; 107 da Proclamação da República.

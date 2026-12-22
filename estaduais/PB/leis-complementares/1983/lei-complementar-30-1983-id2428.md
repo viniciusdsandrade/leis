@@ -23,8 +23,8 @@ Lei Complementar n° 26 de Dezembro de 1981, e dá outras providências.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - O inciso XVI do artigo 35 da Lei ES tadual n° 26 de 4 de Dezembro de 1981, passa a ter a seguinte redação : " Artigo 35 - ... Inciso XVI - Dispor sobre a delimitação do pe rimetro urbano e seu parcelamento, das cidades e vilas, obedecidas as normas da legislação pertinente."
+**Art. 1º** - O inciso XVI do artigo 35 da Lei ES tadual n° 26 de 4 de Dezembro de 1981, passa a ter a seguinte redação : " Artigo 35 - ... Inciso XVI - Dispor sobre a delimitação do pe rimetro urbano e seu parcelamento, das cidades e vilas, obedecidas as normas da legislação pertinente."
 
-**Art. 28** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 21 de dezembro de 1983; 959 da Proclamação da República. MEZSOA VEITE BRAGA Governador Luiz Silvio Ramalho Secretário do Interior e Justiça
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 21 de dezembro de 1983; 959 da Proclamação da República. MEZSOA VEITE BRAGA Governador Luiz Silvio Ramalho Secretário do Interior e Justiça
 
 PUBLICADO NO D. OFICIAL DESTA DATA 24112 11923

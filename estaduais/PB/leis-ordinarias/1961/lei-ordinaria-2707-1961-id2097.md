@@ -43,6 +43,6 @@ da Legislação em vigor. -
 
 da presente Lei, fica o Poder Executivo autorizado a abrir o crédito especial necessário de ~200.000,OO(duzentos mil oru~l ros).
 
-Art. 6Q - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposiçoes em contrário. Palácio do Govêrn o do Estado da Paraíba, em João Pessoa,)'1 de dezembro de 1961; 72 Q da Proclamação da República.
+Art. 6º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposiçoes em contrário. Palácio do Govêrn o do Estado da Paraíba, em João Pessoa,)'1 de dezembro de 1961; 72 Q da Proclamação da República.
 
 PUBU ~ f,CO NO n. O. l ..· ·i ,\ i ."l . :\ m..i!I.2 /..).tL.. "Gl i . . .:. . . . .. . . . ey . ... . . ...: !

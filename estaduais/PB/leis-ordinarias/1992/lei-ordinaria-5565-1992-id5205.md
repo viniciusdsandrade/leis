@@ -41,19 +41,19 @@ Parágrafo Primeiro - Os servidores integrantes regidos pela do Quadro Especial 
 
 Parágrafo segundo - Os servidores do Quadro Esdrados na sipecial e os regidos pela C.L.T., que não estejam enqua mentos reatuação prevista no parágrafo anterior, terão seus venci justados em 90%. Parágrafo Terceiro - Os índices estabelecidos ntados no nesta Lei serão divididos em 03 parcelas,sendo 50% impla entes não mês de março, 25% em abril e 25% no mês de maio, incid , soldo ou cumulativamente sobre o vencimento, salário, referência provento, do mês de janeiro de 1992. Parágrafo Quarto - A parcela referente ao mês de despesa de maio sera antecipada para abril, desde que o total estabelecido. com a folha de pessoal não ultrapasse o limite legal Parágrafo Quinto - Aplicado o reajuste, se o io mínimo vencimento ou soldo do servidor ficar inferior ao salár dido um abono nacional vigente no mês de janeiro de 1992, será conce provisório complementar.
 
-Art. 2Q - Respeitados os critérios de identida- , os proventos de de categoria ou a equivalência de funções, ou ambos s e condições da inatividade são reajustados nos mesmos percentuai conferidos aos servidores em atividade.
+Art. 2º - Respeitados os critérios de identida- , os proventos de de categoria ou a equivalência de funções, ou ambos s e condições da inatividade são reajustados nos mesmos percentuai conferidos aos servidores em atividade.
 
-Art. 3Q - Os valores das pensões pagas à conta são reajusdo Tesouro do Estado e de cada cota do auxílio família, condições estatados em 100% (cem por cento) e nos mesmos prazos e belecidos no art. lQ, desta Lei.
+Art. 3º - Os valores das pensões pagas à conta são reajusdo Tesouro do Estado e de cada cota do auxílio família, condições estatados em 100% (cem por cento) e nos mesmos prazos e belecidos no art. lQ, desta Lei.
 
-Art. 4Q - Os prestadores de serviço em regime es guardem iden "Pro-tempere" ou emergenciados, cujos cargos e funçõ os do quadro tidade de nomenclatura ou correlação de atividades com do art.lQ d permanente, terão seus salários reajustados na forma Lei.
+Art. 4º - Os prestadores de serviço em regime es guardem iden "Pro-tempere" ou emergenciados, cujos cargos e funçõ os do quadro tidade de nomenclatura ou correlação de atividades com do art.lQ d permanente, terão seus salários reajustados na forma Lei.
 
 Fl.03
 
 Art. SQ - O Poder Executivo negociará com as entidades representativas dos servidores de Órgãos de regime especial, autarquias, fundações e empresas púb licas, o reajuste dos seus vencimentos.
 
-**Art. 60** - Para todos os efeitos desta Lei, será observado o disposto no parágrafo lo, do art. 30, da Lei Compleme~ tar no 11, de 11 de setembro de 1991.
+**Art. 6º** - Para todos os efeitos desta Lei, será observado o disposto no parágrafo lo, do art. 30, da Lei Compleme~ tar no 11, de 11 de setembro de 1991.
 
-**Art. 70** - Ficam revogadas a Lei nQ 5.491, de 13 de novembro de 1991, e demais disposições em contrário.
+**Art. 7º** - Ficam revogadas a Lei nQ 5.491, de 13 de novembro de 1991, e demais disposições em contrário.
 
 Art. ao - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos pecu niários ao dia lO de marco de 1992.
 

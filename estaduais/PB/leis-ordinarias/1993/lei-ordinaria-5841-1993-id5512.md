@@ -29,7 +29,7 @@ I. converter em aumento de capital do Banco, ou renunciar parcialmente , o exced
 
 II. aportar recursos adicionais, se necessários, des tinados à capitalizaçã o do Banco, no montante s~ ficiente à complementaç ão dos limites normativos de capital e patrimônio líquido, bem como ao saneamento financeiro da Instituição.
 
-Art. 2Q - Ao Banco a ser reaberto nao será
+Art. 2º - Ao Banco a ser reaberto nao será
 
 ~ do:
 
@@ -43,11 +43,11 @@ I. realizar operações de crédito, a qualquer título, com o Estado, suas Auta
 
 II. conceder garantias, de quaisquer natureza, em operações realizada pelo Estado, suas Autarquias, Fundações, Sociedades de Economia Mista e Empresas Públicas,in clusive para efeito de lançamento de novos títulos da dívida pública estadual.
 
-**Art. 30** - Os orçamentos anuais da Secretaria das Finanças consignarão as dotações necessárias ao atendimen to dos desembolsos previstos nesta Lei.
+**Art. 3º** - Os orçamentos anuais da Secretaria das Finanças consignarão as dotações necessárias ao atendimen to dos desembolsos previstos nesta Lei.
 
-**Art. 40** - Esta Lei entra em vigor na data da sua publicação.
+**Art. 4º** - Esta Lei entra em vigor na data da sua publicação.
 
-**Art. 50** - Revogam-se as disposições em contrário.
+**Art. 5º** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 28 de dezembro de 1993; 105 o da Proclamação da República.
 

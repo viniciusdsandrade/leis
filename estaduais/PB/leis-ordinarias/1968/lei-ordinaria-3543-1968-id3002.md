@@ -21,11 +21,11 @@ LEI N° 3.543 DE 24 DE Julho DE 1968 Cria o Instituto de pesos e Medidas do Esta
 
 O Governador do Estado da Paraíba, Faço saber/ que, nos térmos do art. 54, inciso II, con binado com o art. 27, § 12, da Constituição do Estado, sanciono e pronulgo a seguinte Lois
 
-**Art. 18** - Fica criado o Instituto de Pésos • Medidas do Betado da Paraíba, Órgão Autarquico, con personalidade Jurídica, autonomia aduinistrativa e financoira e vinculado à Seoretaria Extraordinária do Plane- janento e Coordenação Icononica.
+**Art. 1º** - Fica criado o Instituto de Pésos • Medidas do Betado da Paraíba, Órgão Autarquico, con personalidade Jurídica, autonomia aduinistrativa e financoira e vinculado à Seoretaria Extraordinária do Plane- janento e Coordenação Icononica.
 
-**Art. 28** - Ao IPF1-P9 inoumbe exercer as atiridades pertinentes ao sistena netrológico instituido pela Thião Federal, Decreto Lei 240, de 28.02.67 e Decreto 62.292, de 22.02.68, assin como outras atribuições que lhe foren delegadas pelo Instituto Nacional de Pésos e Medidas.
+**Art. 2º** - Ao IPF1-P9 inoumbe exercer as atiridades pertinentes ao sistena netrológico instituido pela Thião Federal, Decreto Lei 240, de 28.02.67 e Decreto 62.292, de 22.02.68, assin como outras atribuições que lhe foren delegadas pelo Instituto Nacional de Pésos e Medidas.
 
-**Art. 38** - O IPHI-PB será dirigido por 1 (un) Diretor Geral indicado polo Secretário Extraordinário do Planejanento • Coordenação Econônica e nomeado polo Governador do Estado.
+**Art. 3º** - O IPHI-PB será dirigido por 1 (un) Diretor Geral indicado polo Secretário Extraordinário do Planejanento • Coordenação Econônica e nomeado polo Governador do Estado.
 
 **Parágrafo único** - A nomeação do candidato a Diretor Geral está sujeita à acoitação prévia do Instituto Nacional de Pósos e Madidas • só poderá recair en pessoa que possua diploma de engenheiro, fínico ou nate- mático.
 

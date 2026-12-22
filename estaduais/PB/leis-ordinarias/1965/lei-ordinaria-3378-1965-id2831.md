@@ -31,9 +31,9 @@ DESTA DATA 18/22 / 65 Rys em: 31. 3 66
 
 GOVERNO DA PARAIBA - 2 -
 
-**Art. 58** - Para efeito desta Lei, os cargos de Auxiliar de Escrita, Auxiliar de Escritório e as Funções de Auxiliar de Serviço, ficam transformados em Escrevente Datilógrafo; os de Auxiliar Técnico em Auxiliar de Adminig tração; o de Contabilista em Técnico de Contabilidade; e o de Auxiliar de Conta - bilista en Auxiliar Técnico de Contabilidade, sendo-lhes atribuida a classifica - ção do Anexo II.
+**Art. 5º** - Para efeito desta Lei, os cargos de Auxiliar de Escrita, Auxiliar de Escritório e as Funções de Auxiliar de Serviço, ficam transformados em Escrevente Datilógrafo; os de Auxiliar Técnico em Auxiliar de Adminig tração; o de Contabilista em Técnico de Contabilidade; e o de Auxiliar de Conta - bilista en Auxiliar Técnico de Contabilidade, sendo-lhes atribuida a classifica - ção do Anexo II.
 
-**Art. 68** - No prazo de trinta (30) dias da data da publicação da presente Lei, o Chefe do Poder Executivo baixará Decreto estabelecendo o enquadramento dos atuais servidores, com relação nominal e respectiva classificação.
+**Art. 6º** - No prazo de trinta (30) dias da data da publicação da presente Lei, o Chefe do Poder Executivo baixará Decreto estabelecendo o enquadramento dos atuais servidores, com relação nominal e respectiva classificação.
 
 **§ 12** - O enquadramento será feito por um grupo de trabalho designado pelo Chefe do Poder Executivo, constituido de dois servidores da Secretaria do Interior e Justiça, sob a presidência de um técnico da Secretaria de Estado da Adninistração Geral, todos servidores estáveis, escolhidos dentre aquéles de reconhecida experiência em assunto de administração no Serviço Público.
 
@@ -41,15 +41,15 @@ GOVERNO DA PARAIBA - 2 -
 
 **§ 32** - Baixado o Decreto de que trata êste artigo, o órgão, competente da Secretaria de Estado da Administração Geral fará a apostila declaratória da classificação nos títulos servidores nominalmente relacionados.
 
-**Art. 79** - Serão também apostilados os títulos dos servidores inativos, para efeito de revisão de proventos assegurada na Lei nº 1 851 , de 10 de Setembro de 1958.
+**Art. 7º** - Serão também apostilados os títulos dos servidores inativos, para efeito de revisão de proventos assegurada na Lei nº 1 851 , de 10 de Setembro de 1958.
 
 **Parágrafo único** - Quando o cargo em que foi aposentado o servidor não tiver correspondente na classificação estabelecida na presente Lei,
 
 GOVÊRNO DA PARAIBA - 3 - a apostila será feita com base em certidão fornecida pela Secretaria do Interior e Justiça de que constem, especificamente as atribuições do servidor ao tem p o da aposentadoria, para efeito de verificação de equivalência do cargo ou função, tendo em vista a similaridade e a analogia dos encargos desempenhados.
 
-**Art. 82** - Fica o Poder Executivo autorizado a abrir o crédito especial necessário para atender às despêsas decorrentes da execução deg ta Lei.
+**Art. 8º** - Fica o Poder Executivo autorizado a abrir o crédito especial necessário para atender às despêsas decorrentes da execução deg ta Lei.
 
-**Art. 98** - Esta Lei entrará en vigôr a partir da data de sua publicação, revogadas as disposições en contrário. Palacio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de dezembro de 1965; 77º da Proclamação da República.
+**Art. 9º** - Esta Lei entrará en vigôr a partir da data de sua publicação, revogadas as disposições en contrário. Palacio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de dezembro de 1965; 77º da Proclamação da República.
 
 PARAIBA GOVERNO DA (Decreto Legislativo nº 117, de 2 de Dezembro de 1965) MENSAIS VENCIMENTOS (G3) Simbolog Valores mensais Razão vertical SI - 1 50.000 55.000 SI - 2 5.000 5.000 SI - 3 60.000 65.000 5.000 SI - 4 5.000 SI - 5 70,000 5.000 SI - 6 75.000 5.000 80.000 S1 - 7 5.000 SI - 8 SI - 9 5.000 5.000 SI - 10 SI - 11 100.000 5.000 5.000 SI - 12 105.000 5.000 110.000 SI - 13 SI - 14 115.000 5.000 120.000 SI - 15 5.000 SI - 16 125.00ął 5.000 5.000 SI - 17 130.000 5.000 135.00łął SI - 18 140.00ął 5.000 SI - 19
 

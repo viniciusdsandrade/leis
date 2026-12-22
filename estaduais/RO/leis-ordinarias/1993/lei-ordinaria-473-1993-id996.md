@@ -43,7 +43,7 @@ VII - treinamento de recursos humanos.
 
 Diário Offc\* Pub.icado no Nº2762 do dia 261041.93
 
-**Art. 49** - A administração Fundação Hematologia e Hemoterapia do Estado de Rondônia - HEMERON Diretor-Geral a ser escolhido pelo Governador sera por um do Estado, entre três nomes (lista tríplice), indicados pela Fundação Hemeron, na forma ser estabelecida pelo Estatuto. Fundação terá um Conselho-Cura-
+**Art. 4º** - A administração Fundação Hematologia e Hemoterapia do Estado de Rondônia - HEMERON Diretor-Geral a ser escolhido pelo Governador sera por um do Estado, entre três nomes (lista tríplice), indicados pela Fundação Hemeron, na forma ser estabelecida pelo Estatuto. Fundação terá um Conselho-Cura-
 
 **Art. 59** dor, que velará pelo patrimônio da Entidade e cumprimento de seus objetivos, 6 (seis) membros, sendo membro composto de nato, o Diretor-Geral da Fundação.
 

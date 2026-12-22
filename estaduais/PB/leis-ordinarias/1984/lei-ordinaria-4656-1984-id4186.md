@@ -21,9 +21,9 @@ LEI N.° 4.656 de 19 84 dezembro Altera parcialmente o percentual de reajuste pr
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica alterado o percentual de reajuste pre visto no artigo 14 da Lei n° 4.588, de 19 de junho de 1984, no que refere aos Anexos I (Tabelas 1, 3 e 5), XVII (Tabelas 1 e 2), XIX (Tabela 1), XXI (Tabela Unica) e XXII (Tabela Unica) da referida Lei, de forma a que os valores e níveis mensais de retribuição passem a obedecer aos indicadores constantes dos textos publicados com esta Lei e relativos às mencionadas tabelas.
+**Art. 1º** - Fica alterado o percentual de reajuste pre visto no artigo 14 da Lei n° 4.588, de 19 de junho de 1984, no que refere aos Anexos I (Tabelas 1, 3 e 5), XVII (Tabelas 1 e 2), XIX (Tabela 1), XXI (Tabela Unica) e XXII (Tabela Unica) da referida Lei, de forma a que os valores e níveis mensais de retribuição passem a obedecer aos indicadores constantes dos textos publicados com esta Lei e relativos às mencionadas tabelas.
 
-**Art. 29** - A representação devida aos membros da Magistratura, da Justiça Militar, do Ministério Público, dos Conselheiros, Auditores, Procuradores e Procurador Geral do Tribunal de Contas, e dos integrantes do Grupo Ocupacional Serviços Jurídicos, a que se referem respectivamente os Anexos II, III, IV, V, VI e VIII (Tabelas Únicas) da
+**Art. 2º** - A representação devida aos membros da Magistratura, da Justiça Militar, do Ministério Público, dos Conselheiros, Auditores, Procuradores e Procurador Geral do Tribunal de Contas, e dos integrantes do Grupo Ocupacional Serviços Jurídicos, a que se referem respectivamente os Anexos II, III, IV, V, VI e VIII (Tabelas Únicas) da
 
 Lei n° 4.588, de 19 de junho de 1984, fica acrescida de quinze pontos percentuais.
 
@@ -31,7 +31,7 @@ Parágrafo Único - O acréscimo previsto neste artigo repercute na remuneraçã
 
 E PUBLICADO NO D. OFICIAL DESTA DATA Em 0 51 12 / 1954
 
-**Art. 39** - Esta Lei entra em vigor a 18 (primei ro) de janeiro de de 1985, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, João Pessoa, 04 de dezembro de 1984; 969 da Proclamação da Repú - blica. w WILSON LEITE BRAGA GOVERNADOR Pedro Adelson Guedes dos Santos SECRETÁRIO DAS FINANÇAS Carlos Alberto Pinto Mangueira SECRETÁRIO DA ADMINISTRAÇÃO
+**Art. 3º** - Esta Lei entra em vigor a 18 (primei ro) de janeiro de de 1985, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, João Pessoa, 04 de dezembro de 1984; 969 da Proclamação da Repú - blica. w WILSON LEITE BRAGA GOVERNADOR Pedro Adelson Guedes dos Santos SECRETÁRIO DAS FINANÇAS Carlos Alberto Pinto Mangueira SECRETÁRIO DA ADMINISTRAÇÃO
 
 VENCIMENTO SERVIÇO CIVIL DA ADMINISTRAÇÃO DIRETA DO PODER EXECUTIVO 167.000, 168.728, 168.588, 167.472, 167.751, 168.030, 167.891, 170.122, 168.170, 168.309, 168.867, 169.007, 169.145, 168.449, 167.612, 169.286, QUADRO PERMANENTE DO ESTADO NÍVEIS
 

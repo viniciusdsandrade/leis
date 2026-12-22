@@ -25,10 +25,10 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - Para a garantia do principal e acessórios, fica o Poder Executivo autorizado a utilizar parcelas do Imposto sobre Circulação de Mercadorias - ICM (ou Fundo de Participação dos Estados) durante o prazo de vigencia do contrato de financiamento autorizado por esta Lei.
 
-**Art. 30** - 0 Poder Executivo consignara nos orçamen - to anual e plurianual do Estado, durante o prazo que vier a ser estabe lecido para o financiamento, dotações suficientes a amortização principal e acessórios resultantes do cumprimento desta Lei.
+**Art. 3º** - 0 Poder Executivo consignara nos orçamen - to anual e plurianual do Estado, durante o prazo que vier a ser estabe lecido para o financiamento, dotações suficientes a amortização principal e acessórios resultantes do cumprimento desta Lei.
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 061 12 11922 Jefuedes
 
 f1.2. ESTADO DA PARAÍBA
 
-**Art. 40** - Esta Lei entrară em vigor a partir da data de sua publicação, revogadas as disposições em contrã- rio. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em de dezembro de 1983; 950 da Proclamação da Re João Pessoa, 05 publica. Pedro Adelson Guedes dos Santos Secretário das Finanças Geraldo Medeiros Secretário do Planejamento e Coordenação Geral
+**Art. 4º** - Esta Lei entrară em vigor a partir da data de sua publicação, revogadas as disposições em contrã- rio. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em de dezembro de 1983; 950 da Proclamação da Re João Pessoa, 05 publica. Pedro Adelson Guedes dos Santos Secretário das Finanças Geraldo Medeiros Secretário do Planejamento e Coordenação Geral

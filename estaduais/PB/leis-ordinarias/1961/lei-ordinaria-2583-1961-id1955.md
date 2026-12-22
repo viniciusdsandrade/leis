@@ -21,10 +21,10 @@ LEI N. 2.583 de 8 de Novembro de 19 61 Concede pensão a De Ma ria Batista da Co
 
 O Governador do Estado da Paraíba: Faço saber que 6 Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a conceder pensão mensal de ($ 3.000,00 (três mil cruzeiros) a Dª Maria Batis ta da Costa, viúra do sargento José Pedro da Costa.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder pensão mensal de ($ 3.000,00 (três mil cruzeiros) a Dª Maria Batis ta da Costa, viúra do sargento José Pedro da Costa.
 
-**Art. 22** - Fica igualmente autorizado a abrir o crédito es pecial da quantia necessária para fazer face às despesas do artigo anterior.
+**Art. 2º** - Fica igualmente autorizado a abrir o crédito es pecial da quantia necessária para fazer face às despesas do artigo anterior.
 
-**Art. 38** - Esta Lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêmo do Estado da Paraíba, em João Pessoa, 8 de novembro de 1961;
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêmo do Estado da Paraíba, em João Pessoa, 8 de novembro de 1961;
 
 WAS

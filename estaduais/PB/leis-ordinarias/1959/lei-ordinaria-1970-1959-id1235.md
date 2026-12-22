@@ -21,8 +21,8 @@ LEI N.°1.970, DE 29 DE JANEIRO DE 1959 Concede subvenção ac Centro Social "Pa
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica concedido ao Contro Bocial "Pa dre Dehon", deste Capital, usa subrenção anual de ($ 24.000,00 ( vinte e quatro mil cruseiros).
+**Art. 1º** - Fica concedido ao Contro Bocial "Pa dre Dehon", deste Capital, usa subrenção anual de ($ 24.000,00 ( vinte e quatro mil cruseiros).
 
-**Art. 28** - Para ocorrer às despesas no corrente exercicio, fica autorizado o Poder Executivo a abrir um crédito especial en igual importância.
+**Art. 2º** - Para ocorrer às despesas no corrente exercicio, fica autorizado o Poder Executivo a abrir um crédito especial en igual importância.
 
-**Art. 30** - A subvenção em apreço será incluida anualmente na Lai Orçamentária do Estado, a partir do exercicio de 1959, revogadas as disposições em contrário. Pago de Assembléia Lagialatira do Batado da Paraíba, 29 de Janeiro de 1959. Rome fanaus anell PRESIDENTE 10 SECRETÁRIO Anta que 28 SÉCHETÁRIO
+**Art. 3º** - A subvenção em apreço será incluida anualmente na Lai Orçamentária do Estado, a partir do exercicio de 1959, revogadas as disposições em contrário. Pago de Assembléia Lagialatira do Batado da Paraíba, 29 de Janeiro de 1959. Rome fanaus anell PRESIDENTE 10 SECRETÁRIO Anta que 28 SÉCHETÁRIO

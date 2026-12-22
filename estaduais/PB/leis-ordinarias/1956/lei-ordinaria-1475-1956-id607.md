@@ -21,9 +21,9 @@ LEI N. 1.475, de 13 de abril de 1956 Reconhece de utilidade pu blica • Colégi
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de ut1lidade públ1 ca o Colégio da Imaculada Conceição de Campina Grande.
+**Art. 1º** - Fica reconhecida de ut1lidade públ1 ca o Colégio da Imaculada Conceição de Campina Grande.
 
-**Art. 28** - VETADO.
+**Art. 2º** - VETADO.
 
 **Art. 3°** - VETADO.
 

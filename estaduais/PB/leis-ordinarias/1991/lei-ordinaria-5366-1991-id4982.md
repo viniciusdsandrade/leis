@@ -23,11 +23,11 @@ Dispõe sobre a criação de cargos de Promotor de Justiça Curador, cria duas C
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Ficam criados 06 (seis) cargos de Promotor de Justiça Curador, Símbolo MP-3, sendo 03 (três) na Comarca da Capital e 03 (três) na de Campina Grande, denominados, respectivame n- te, de Promotor de Justiça Curador do Meio Ambiente, Promotor de Jus tiça Curador e Promotor de Justiça Curador do Património Público, dos bens e direitos de valor artístico, estético, histórico, turístico e paisagístico , na conformidade dos anexos I e II, desta Lei.
+**Art. 1º** - Ficam criados 06 (seis) cargos de Promotor de Justiça Curador, Símbolo MP-3, sendo 03 (três) na Comarca da Capital e 03 (três) na de Campina Grande, denominados, respectivame n- te, de Promotor de Justiça Curador do Meio Ambiente, Promotor de Jus tiça Curador e Promotor de Justiça Curador do Património Público, dos bens e direitos de valor artístico, estético, histórico, turístico e paisagístico , na conformidade dos anexos I e II, desta Lei.
 
-**Art. 20** - Fica criado nas Comarcas de Patos, Cajazeiras, Souza, Piancó, Santa Rita, Guarabira e Bayeux, respectivame nte, 01 (um) cargo de Promotor de Justiça Curador, Símbolo MP-2, com a denominação abrangente dos cargos a que alude o artigo precedente,n a conformidade do Anexo III, desta Lei.
+**Art. 2º** - Fica criado nas Comarcas de Patos, Cajazeiras, Souza, Piancó, Santa Rita, Guarabira e Bayeux, respectivame nte, 01 (um) cargo de Promotor de Justiça Curador, Símbolo MP-2, com a denominação abrangente dos cargos a que alude o artigo precedente,n a conformidade do Anexo III, desta Lei.
 
-**Art. 30** - são criadas 02 (duas) Coordenadori as, denominadas de lª e 2ª Coordenadori as, sendo a primeira sediada na Comarca da Capital e a segunda na de Campina Grande, destinadas a fornecer subsídios técnicos, doutrinários e jurisprudenc iais às diversas Curadorias do Ministério Público.
+**Art. 3º** - são criadas 02 (duas) Coordenadori as, denominadas de lª e 2ª Coordenadori as, sendo a primeira sediada na Comarca da Capital e a segunda na de Campina Grande, destinadas a fornecer subsídios técnicos, doutrinários e jurisprudenc iais às diversas Curadorias do Ministério Público.
 
 /nvs
 
@@ -43,7 +43,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 § SQ - ~ de 20% (vinte) por cento a gratificação mensal devida ao Promotor de Justiça pelo exercício das atribuições de Coordenador, calculada segundo o disposto na Lei Orgânica.
 
-Art. 4Q - são criados 03 (três) cargos de Promotor de Justiça Curador, sendo 02 (dois) na Comarca da Capital e 01 (um) na de Campina Grande, denominados, respectivamente, de 2Q e JQ e 2Q Promotores de Justiça Curadores da Infância e da Juventude e das pessoas portadoras de deficiência, cabendo aos atuais Promotores de Justiça Curadores de Menores das referidas Comarcas a denominação de lQ, conforme anexos I e II desta Lei.
+Art. 4º - são criados 03 (três) cargos de Promotor de Justiça Curador, sendo 02 (dois) na Comarca da Capital e 01 (um) na de Campina Grande, denominados, respectivamente, de 2Q e JQ e 2Q Promotores de Justiça Curadores da Infância e da Juventude e das pessoas portadoras de deficiência, cabendo aos atuais Promotores de Justiça Curadores de Menores das referidas Comarcas a denominação de lQ, conforme anexos I e II desta Lei.
 
 -3- § 19 - Haverá em cada Coordenadoria das Curadorias em tela um serviço de distribuição, cabendo ao servidor encarregado ter, sob sua guarda, livro próprio para esse fim.
 
@@ -53,11 +53,11 @@ Art. 4Q - são criados 03 (três) cargos de Promotor de Justiça Curador, sendo 
 
 §'49 - Em se tratando de ação civil pública de interesse das pessoas portadoras de deficiência, a distribuição deverá efetuar-se pelo servidor a que se reporta o § 19.
 
-**Art. 59** - Para atender à demanda de pessoal técnico especializado que deverá servir nas Coordenadorias, ficam criados no quadro de servidores da Procuradoria Geral de Justiça, os cargos constantes dos Anexos IV e V, desta Lei.
+**Art. 5º** - Para atender à demanda de pessoal técnico especializado que deverá servir nas Coordenadorias, ficam criados no quadro de servidores da Procuradoria Geral de Justiça, os cargos constantes dos Anexos IV e V, desta Lei.
 
-**Art. 69** - Resolução do Egrégio Colégio de Pro curadores de Justiça disporá sobre a competência das Coordenadorias e sobre as atribuições dos Coordenadores e do pessoal técnico que nelas deverão servir.
+**Art. 6º** - Resolução do Egrégio Colégio de Pro curadores de Justiça disporá sobre a competência das Coordenadorias e sobre as atribuições dos Coordenadores e do pessoal técnico que nelas deverão servir.
 
-**Art. 79** - Os servidores públicos que, ao tempo de vigência desta Lei, estiverem à disposição da Procuradoria Geral de Justiça poderão, vencido o período proibitivo da Justiça Eleitoral (Lei n9 6.091/74, Art. 13), optar no prazo de 10 (dez) dias, pelos cargos a que aludem os Anexos IV e V da presente Lei, para os quais se achem devidamente habilitados.
+**Art. 7º** - Os servidores públicos que, ao tempo de vigência desta Lei, estiverem à disposição da Procuradoria Geral de Justiça poderão, vencido o período proibitivo da Justiça Eleitoral (Lei n9 6.091/74, Art. 13), optar no prazo de 10 (dez) dias, pelos cargos a que aludem os Anexos IV e V da presente Lei, para os quais se achem devidamente habilitados.
 
 **Art. 89** - t de trinta (30%) por cento a gratificação mensal devida aos Promotores de Justiça quando em substituição cumulativa, calculada segundo o disposto na Lei Orgânica.
 

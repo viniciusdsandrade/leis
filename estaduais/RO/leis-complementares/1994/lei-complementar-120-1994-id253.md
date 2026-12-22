@@ -21,7 +21,7 @@ LEI COMPLEMENTAR N° 120 Cria funções gratificadas no âm bito da Secretaria d
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
 
-**Art. 19** - Ficam criadas as funções gra Subsecreta tificadas de Secretário Geral, Coordenador Técnico, rio, Gerente, Chefe de Núcleo, Assessor I, Assessor II, Assisten te Técnico, Auxiliar Técnico I, Auxiliar Técnico II, Auxiliar de Serviços Especializados e Auxiliar de Serviços Gerais, no âmbito da Secretaria de Estado do Planejamento e Coordenação Geral-SEPIAN, para atender a Secretaria Geral do Plano Agropecuário e Flores tal de Rondônia-PLANAFLORO, constante do Anexo Único a esta Lei Complementar, o qual passa a integrar a Lei Complementra n° 67, de 09 de dezembro de 1992.
+**Art. 1º** - Ficam criadas as funções gra Subsecreta tificadas de Secretário Geral, Coordenador Técnico, rio, Gerente, Chefe de Núcleo, Assessor I, Assessor II, Assisten te Técnico, Auxiliar Técnico I, Auxiliar Técnico II, Auxiliar de Serviços Especializados e Auxiliar de Serviços Gerais, no âmbito da Secretaria de Estado do Planejamento e Coordenação Geral-SEPIAN, para atender a Secretaria Geral do Plano Agropecuário e Flores tal de Rondônia-PLANAFLORO, constante do Anexo Único a esta Lei Complementar, o qual passa a integrar a Lei Complementra n° 67, de 09 de dezembro de 1992.
 
 **Art. 2º** - As funções gratificadas ora criadas serão reajustadas na mesma data e percentual concedidos aos cargos e funções do Poder Executivo.
 
@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 **Parágrafo único** - É requisito para a percepção de qualquer gratificação ora criada, dentre outros pre vistos em lei, a comprovação de vínculo empregatício com a Admi nistração Pública em geral.
 
-**Art. 40** - Aos servidores que na data da publicação desta Lei Complementar estiverem em exercício de atividades técnicas no Plano Agropecuário e Florestal de Rondô nia-PLANAFLORO sem a percepção da respectiva remuneração, fica Poder Executivo autorizado a efetuar o pagamento retroativo
+**Art. 4º** - Aos servidores que na data da publicação desta Lei Complementar estiverem em exercício de atividades técnicas no Plano Agropecuário e Florestal de Rondô nia-PLANAFLORO sem a percepção da respectiva remuneração, fica Poder Executivo autorizado a efetuar o pagamento retroativo
 
 AO8R0 S1eE 651! #º3147d0 d1a22111194 Pub.Icado no Diário Oficial
 
@@ -37,9 +37,9 @@ AO8R0 S1eE 651! #º3147d0 d1a22111194 Pub.Icado no Diário Oficial
 
 Casa Civil por período de no máximo 90 (noventa) dias, conforme cada caso.
 
-**Art. 59** - A fonte de recursos para cobertura da presente despesa ficará por conta do próprio Progra ma-Planafloro.
+**Art. 5º** - A fonte de recursos para cobertura da presente despesa ficará por conta do próprio Progra ma-Planafloro.
 
-**Art. 69** - Esta Lei Complementar entra em vigor na data de sua publicação. disposições
+**Art. 6º** - Esta Lei Complementar entra em vigor na data de sua publicação. disposições
 
 **Art. 7°** - Revogam-se as em contrario. Palácio do Governo do Estado de Rondô nia, em 18 de novembro de 1994, 1060 da República. OSWALDO PIANA FILHO Governador
 

@@ -35,9 +35,9 @@ CAE/nvs
 
 -2-
 
-Art. 4Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 4º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 5Q - Revogam-se as disposições em contrário.
+Art. 5º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA1BA,em João Pessoa, 17 de dezembro de 1992; 104Q da Proclamação da República.
 

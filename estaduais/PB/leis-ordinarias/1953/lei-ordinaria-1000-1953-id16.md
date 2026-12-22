@@ -23,27 +23,27 @@ O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e
 
 **Art. 1°** - Fica criada a Bolsa Oficial de Valo res da Paraíba, entidade de direito público, semi-autônoma, sob a Jurisdição da Secretaria das Finanças, com séde e fôro na Ca pital do Estado, a qual se regerá, quanto à sua organização, di reitos, prerrogativas, operações, obrigações e responsabilidades, pela legislação federal vigente sôbre a matéria.
 
-**Art. 29** - A Bolsa constitui-se pela reunião de Corretores de Fundos Públicos no pleno exercício de suas funções, representando, pelo menos, um terço de sua classe.
+**Art. 2º** - A Bolsa constitui-se pela reunião de Corretores de Fundos Públicos no pleno exercício de suas funções, representando, pelo menos, um terço de sua classe.
 
-**Art. 32** - Anualmente, no dia 10 de Janeiro, os Corretores reunidos em Assembléia Geral, elegerão a Câmara Sin dical, que se comporá de um Síndico, e dois membros: um vice -presidente, com funções de Secretário e um Tesoureiro.
+**Art. 3º** - Anualmente, no dia 10 de Janeiro, os Corretores reunidos em Assembléia Geral, elegerão a Câmara Sin dical, que se comporá de um Síndico, e dois membros: um vice -presidente, com funções de Secretário e um Tesoureiro.
 
 **Parágrafo único** - Na mesma ocasião serão elei tos três suplentes, que exercerão os cargos na falta dos titulares e por convocação da Câmara Sindical.
 
-**Art. 40** - O cargo de Corretor de Fundos Públ1 cos constitui ofício público, devendo ser o seu número fixado
+**Art. 4º** - O cargo de Corretor de Fundos Públ1 cos constitui ofício público, devendo ser o seu número fixado
 
 Publicada no DIÁRIO OFICIAL de 27 do corrente. SECRETARIA DO GOVERNO, 28-Dezembro-1955 SECRETARIO
 
 - 2 - por Decreto do Poder Executivo,...(VETADO).
 
-**Art. 52** - Os Corretores serão nomeados, exonera dos ou destituidos por decreto do Governador do Estado, expedido pelo Secretário das Finanças e precedido de informações da Câmara Sindical.
+**Art. 5º** - Os Corretores serão nomeados, exonera dos ou destituidos por decreto do Governador do Estado, expedido pelo Secretário das Finanças e precedido de informações da Câmara Sindical.
 
 **Parágrafo único** - O aumento ou diminuição de nú mero de ofícios da Bolsa Oficial de Valores será feito por pro - posta da Câmara Sindical ao Secretário das Finanças.
 
-**Art. 62** - A Bolsa de Valores da Paraíba compe - tem as taxas e emolumentos constantes das Tabelas anexas ao Regi mento que fôr aprovado.
+**Art. 6º** - A Bolsa de Valores da Paraíba compe - tem as taxas e emolumentos constantes das Tabelas anexas ao Regi mento que fôr aprovado.
 
 **Art. 7º** - Em prazo não superier a trinta (30) dias da sua constituição, a Câmara Sindical da Bolsa de Valores submeterá à aprovação do Govêrno do Estado o respectivo Regimento.
 
-**Art. 89** - Revogam-se as disposições em contrá - rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de dezembro de 1953; 65ª da Proclamação da República. João tencends de ling
+**Art. 8º** - Revogam-se as disposições em contrá - rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de dezembro de 1953; 65ª da Proclamação da República. João tencends de ling
 
 VEIO PARCIAL Usando da faculdade que me confere o art. 33,
 

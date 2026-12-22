@@ -23,7 +23,7 @@ Reajusta remuneração de Secretário de Estado e dã outras providências.
 
 A ASSEMBLÉIA LEGISLATIVA DECRETA:
 
-**Art. 10** - A remuneração de Secretário de Estado fi 'a reajustada na seguinte forma:
+**Art. 1º** - A remuneração de Secretário de Estado fi 'a reajustada na seguinte forma:
 
 I - sobre o valor vigente no mês de fevereiro aplji car-se-ã o índice de 28,88% (vinte e oito,oitenta e oito por cento);
 

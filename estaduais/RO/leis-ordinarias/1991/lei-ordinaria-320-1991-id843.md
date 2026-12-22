@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa 
 
 **Art. 3º** - As adesões a grupos de consór cios que ficarão adstritas à vigência dos respectivos créditos, não excederão aos prazos estabelecidos por lei.
 
-**Art. 49** - Os investimentos decorrentes da aquisição dos equipamentos e/ou veículos, deverão ser incluídos no Orçamento ou Plano Plurianual, mediante o cumprimento das dispo sições do art. 167, inciso I da Constituição Federal.
+**Art. 4º** - Os investimentos decorrentes da aquisição dos equipamentos e/ou veículos, deverão ser incluídos no Orçamento ou Plano Plurianual, mediante o cumprimento das dispo sições do art. 167, inciso I da Constituição Federal.
 
 **Art. 5°** - Ficam autorizados os pagamen tos das prestações vincendas, a título de lances-livres, desde que tais pagamentos, aos preços vigentes ao dia, liquidem parcelas finais de cada grupo, com o fim de abreviar a participação do Estado nos consórcios, tudo condicionado à existência de recursos financei ros disponíveis.
 

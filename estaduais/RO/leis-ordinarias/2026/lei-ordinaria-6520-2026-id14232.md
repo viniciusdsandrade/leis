@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 6.520, de 31 de agosto de 2026
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ,,...iutijC) NA i.)Fi el. vm oot ce,20,2 : A4 :
 
 A amiga do rondoniense
@@ -43,9 +45,9 @@ Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, 
 
 **Art. 2°** O Programa é destinado à concessão de material didático para atender às necessidades dos alunos da rede estadual de ensino, conforme lista elaborada e disponibilizada pela Secretaria de Estado da Educação —Seduc.
 
-**Art. 32** Os recursos serão disponibilizados uma vez ao ano e permitirão exclusivamente a aquisição de itens constantes da lista de materiais escolares definida conforme o nível de escolaridade, a qual será divulgada no site da Seduc e nas unidades escolares da rede estadual.
+**Art. 3º** Os recursos serão disponibilizados uma vez ao ano e permitirão exclusivamente a aquisição de itens constantes da lista de materiais escolares definida conforme o nível de escolaridade, a qual será divulgada no site da Seduc e nas unidades escolares da rede estadual.
 
-**Art. 42** A concessão do benefício poderá ocorrer:
+**Art. 4º** A concessão do benefício poderá ocorrer:
 
 I - por meio de auxílio financeiro, destinado à aquisição dos itens pelos pais ou responsáveis legais; e
 
@@ -53,9 +55,9 @@ II - por meio de distribuição direta de materiais escolares adquiridos pela Se
 
 **Parágrafo único.** Caberá à Seduc definir, anualmente, a forma de concessão mais adequada.
 
-**Art. 52** Na modalidade de auxílio financeiro, os valores serão repassados por meio de cartão magnético ou tecnologia similar, com função exclusiva de débito, para aquisição de materiais escolares em papelarias devidamente cadastradas no Programa.
+**Art. 5º** Na modalidade de auxílio financeiro, os valores serão repassados por meio de cartão magnético ou tecnologia similar, com função exclusiva de débito, para aquisição de materiais escolares em papelarias devidamente cadastradas no Programa.
 
-**Art. 62** A compra dos materiais escolares somente poderá ser realizada em papelarias sediadas no estado de Rondônia e previamente credenciadas pela Administração Pública estadual.
+**Art. 6º** A compra dos materiais escolares somente poderá ser realizada em papelarias sediadas no estado de Rondônia e previamente credenciadas pela Administração Pública estadual.
 
 **§ 12** Para fins de credenciamento no Programa, as empresas deverão apresentar obrigatoriamente:
 
@@ -79,11 +81,11 @@ Lei n2 14.133, de 12 de abril de 2021 — Lei de Licitações e Contratos Admini
 
 **§ 22** O valor do benefício somente poderá ser utilizado nas papelarias previamente cadastradas pela Seduc, sendo vedada sua utilização em qualquer outro tipo de estabelecimento.
 
-**Art. 72** O valor disponível no cartão poderá ser utilizado em mais de uma papelaria credenciada, conforme a livre escolha do beneficiário, observado o prazo e as condições estabelecidas.
+**Art. 7º** O valor disponível no cartão poderá ser utilizado em mais de uma papelaria credenciada, conforme a livre escolha do beneficiário, observado o prazo e as condições estabelecidas.
 
-**Art. 82** O valor do auxílio correspondera ao custo médio do varejo dos itens constantes da lista básica de material escolar, vedada a inclusão de itens de uso coletivo.
+**Art. 8º** O valor do auxílio correspondera ao custo médio do varejo dos itens constantes da lista básica de material escolar, vedada a inclusão de itens de uso coletivo.
 
-**Art. 92** As listas de materiais escolares poderão ser revistas e atualizadas anualmente pela Seduc, conforme a proposta pedagógica vigente.
+**Art. 9º** As listas de materiais escolares poderão ser revistas e atualizadas anualmente pela Seduc, conforme a proposta pedagógica vigente.
 
 **Art. 10.** Os responsáveis legais pelos beneficiários, bem como os estabelecimentos comerciais credenciados, que descumprirem as normas de utilização do benefício estarão sujeitos a sanções administrativas, cíveis e criminais.
 

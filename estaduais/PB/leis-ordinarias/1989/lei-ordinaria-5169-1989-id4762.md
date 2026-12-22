@@ -23,9 +23,9 @@ Dispõe sobre denominação de estrada e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica denominada de Conselheiro José Braz do Rêgo, a estrada 148-PB, que liga Queimadas a Boqueirão.
+**Art. 1º** - Fica denominada de Conselheiro José Braz do Rêgo, a estrada 148-PB, que liga Queimadas a Boqueirão.
 
-**Art. 20** - Esta lei entrará em vigor, na data de sua publicação, revogadas as disposições em contrário.
+**Art. 2º** - Esta lei entrará em vigor, na data de sua publicação, revogadas as disposições em contrário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 28 de agosto de 1989; 1010 da Proclamação da República.
 

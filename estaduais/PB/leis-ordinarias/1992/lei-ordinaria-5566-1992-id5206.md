@@ -23,21 +23,21 @@ Extingue e transforma cargos de prQ vimento em comissão no Serviço Civil do Po
 
 O GOVEI~NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 19** - Fica o Chefe do Poder Executivo autorizado a. extinguir, por Decreto, 30% (trinta por cento) dos cargos de provimento em co missão dos órgãos integrantes na Administraçã o Dire ta e Indi reta do Pode r Executivo.
+**Art. 1º** - Fica o Chefe do Poder Executivo autorizado a. extinguir, por Decreto, 30% (trinta por cento) dos cargos de provimento em co missão dos órgãos integrantes na Administraçã o Dire ta e Indi reta do Pode r Executivo.
 
-**Art. 29** - Em substituição aos cargos extintos na for ma do artigo precedente, poderá o Chefe do Poder Executivo, por Decreto, estend er às Secr etar ias de Esta do e órgã os inte grantes da Governadoria, a função de Assessor de Gabinete, prevista no art. 13, da Lei 5.404 de 17.05.91,em número de atê 03(três) por órgão ou secretar ia.
+**Art. 2º** - Em substituição aos cargos extintos na for ma do artigo precedente, poderá o Chefe do Poder Executivo, por Decreto, estend er às Secr etar ias de Esta do e órgã os inte grantes da Governadoria, a função de Assessor de Gabinete, prevista no art. 13, da Lei 5.404 de 17.05.91,em número de atê 03(três) por órgão ou secretar ia.
 
-**Art. 39** - Os valores do vencimento e da grat ificação de exercício dos cargos classificados nos símbolos DAS e DAI ficam reajustados na forma da tabela anexa a esta Lei.
+**Art. 3º** - Os valores do vencimento e da grat ificação de exercício dos cargos classificados nos símbolos DAS e DAI ficam reajustados na forma da tabela anexa a esta Lei.
 
 **Parágrafo único** - A fixação a que se refere o caput deste artigo será extensiva, conforme o caso , aos cargos comissionados corres pendentes da Administração Autárquica e Fund acional do Poder Executivo.
 
-**Art. 49** - os valores dos símbolos SE-3 e SE-4 , serão fixados por Decreto, respeitado o limite máxi mo de até 0,7(sete décimos) da retribuição do símbolo SE-2.
+**Art. 4º** - os valores dos símbolos SE-3 e SE-4 , serão fixados por Decreto, respeitado o limite máxi mo de até 0,7(sete décimos) da retribuição do símbolo SE-2.
 
-**Art. 59** - Esta Lei entra em vigor na data de sua publicação, produzindo seus efeitos financei ros a partir do dia 19 de março de 1992.
+**Art. 5º** - Esta Lei entra em vigor na data de sua publicação, produzindo seus efeitos financei ros a partir do dia 19 de março de 1992.
 
 r---- ------- 1191.JCAUO NO D. OFICIAL DESTA r;;;,TA ..• ..\_ffj\_\_\_ / 19~. ADOR.
 
-**Art. 69** - Revogam-se as disposições em contrário.
+**Art. 6º** - Revogam-se as disposições em contrário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 08 de abril de 1992; 1049 da Proclamação da República.
 

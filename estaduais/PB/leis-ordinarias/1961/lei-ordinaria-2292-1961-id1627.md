@@ -21,7 +21,7 @@ LEI N. 2.292 de 27 de Janeiro de 19 61 Eleva padrao dos cargos Itinerante e dá 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** Ficam classificados no Padrão "T", isolados e de provimento efetivo, os atuais cargos de Auxiliar Itinerante, Padrão "J", do Quadro de Veterinários do Estado, lotados no Departamento da Produçao.
+**Art. 1º** Ficam classificados no Padrão "T", isolados e de provimento efetivo, os atuais cargos de Auxiliar Itinerante, Padrão "J", do Quadro de Veterinários do Estado, lotados no Departamento da Produçao.
 
 **Art. 2º** - Para atender às despesas decorrentes da pre - sente Lei, fica aberto, pela Secretaria da Agricultura, In dústria e Comércio, o crédito especial de ($) 96.000,00 (nova ta e seis mil cruzeiros).
 

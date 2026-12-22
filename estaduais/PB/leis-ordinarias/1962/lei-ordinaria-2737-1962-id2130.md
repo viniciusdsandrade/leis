@@ -21,6 +21,6 @@ LEI N.° 2.737 , de 2 de Janeiro de 19 62 Autoriza a abertura do crédito especi
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo, decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a abrir o crédito especial de quantia de G$298.677,00(duzentos e noventa e oito mil, seiscentos e setenta e sete cruzeiros), para pagamento a José Paulo Neto, do valor do pre dio sito à rua Júlio Neri, na cidade de São Mamede, desa - propriado pelo Decreto n° 1.858, de 25 de Fevereiro de 1960 e destinado à instalação de um Colégio.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito especial de quantia de G$298.677,00(duzentos e noventa e oito mil, seiscentos e setenta e sete cruzeiros), para pagamento a José Paulo Neto, do valor do pre dio sito à rua Júlio Neri, na cidade de São Mamede, desa - propriado pelo Decreto n° 1.858, de 25 de Fevereiro de 1960 e destinado à instalação de um Colégio.
 
-**Art. 22** - Revogam-se as disposiçoes em contrá rio. Palacio do Govêrno do Estado da Paraíba em João Pessoa, 2 de Janeiro de 1962; 73º da Proclamação da República.
+**Art. 2º** - Revogam-se as disposiçoes em contrá rio. Palacio do Govêrno do Estado da Paraíba em João Pessoa, 2 de Janeiro de 1962; 73º da Proclamação da República.

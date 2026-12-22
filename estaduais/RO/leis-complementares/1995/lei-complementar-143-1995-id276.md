@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 143, de 27 de dezembro de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 .£--
 
 -•
@@ -25,7 +27,7 @@ Lei Complementar nQ 67, de 09/12/92.
 
 • " 0 GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei Complementar:
 
-Art. 1Q - Fica estabelecido o quantitativo de Auditores Fiscais de Tributos Estaduais e de Técnicos Tribu
+Art. 1º - Fica estabelecido o quantitativo de Auditores Fiscais de Tributos Estaduais e de Técnicos Tribu
 
 tários da Secretaria de Estado da Fazenda, pertencentes ao Qua dro Permanente de Pessoal Civil do Estado, na forma seguinte:
 
@@ -35,7 +37,7 @@ II - 400 (quatrocentos) cargos de Técnico Tributário.
 
 V Parágrafo único - As categorias funcionais do "caput" deste artigo, serão qualificadas em classese níveis com as respectivas quantificações, através do Plano de Carrei^ ra.
 
-Art. 2Q - O "caput" do artigo 35 e seus in cisos I e II, suprimido o inciso III, da Lei Complementar nQ 67, de 09 de dezembro de 1992, passam a vigorar com a seguinte redação:
+Art. 2º - O "caput" do artigo 35 e seus in cisos I e II, suprimido o inciso III, da Lei Complementar nQ 67, de 09 de dezembro de 1992, passam a vigorar com a seguinte redação:
 
 "Art. 35 - A Gratificação de Produtividade Fiscal é devida aos servidores pertencentes ao Grupo Tributa ção, Arrecadação e Fiscalização e corresponderá ao valor dos pontos obtidos nos meses, limitados aos quantitativos abaixo es pecifiçados, computados ã razão de 0,8 (oito centésimos) da Uni\_ dade Padrão Fiscal do Estado de Rondônia - UPF/RO, por ponto;
 
@@ -49,7 +51,7 @@ duais, 2000 (dois mil) pontos e, 0,40 (quarenta centésimos) da Unidade Padrão 
 
 II - aos Técnicos Tributários e aos Auxili ares de Serviços Fiscais, 800 (oitocentos) pontos, que serão computados na forma disciplinada por Resolução do Secretário de Estado da Fazenda".
 
-Art. 3Q - Esta Lei Complementar entra em vigor na data de sua publicação.
+Art. 3º - Esta Lei Complementar entra em vigor na data de sua publicação.
 
 Art. 4e - Revogam-se as disposições em con trário.
 

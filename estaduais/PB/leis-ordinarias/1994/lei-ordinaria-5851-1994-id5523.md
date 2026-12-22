@@ -27,9 +27,9 @@ Art. lQ - O artigo 11, da Lei nQ 5.757 , de 12 de julho de 1993 passa a vigorar 
 
 "Art. 11 - As despesas com água, energia e telefone dos Orgãos da Administração Direta Descentralizada e Indireta, deverão ser objeto de dotação orçamentária em atividade espec ífica na sua própria programação ".
 
-Art. 2Q - Esta Lei entra em vigor na data de sua public ação.
+Art. 2º - Esta Lei entra em vigor na data de sua public ação.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA1BA, em João Pessoa, 07 de janeiro de 1994; da Proclamação da República.
 

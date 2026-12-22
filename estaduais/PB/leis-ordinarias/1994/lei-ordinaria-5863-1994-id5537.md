@@ -25,7 +25,7 @@ O GOVEHNADOR DO ESTA DO DA PARA ÍBA: Faço saber que o Poder Legislativo decret
 
 Art. lQ - Fica denominada "Artur Freire de Figu eiredo", a rodovia PB-100, que dá acesso ao Distrito de Galante e a cidade de Fagundes.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário .
+Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário .
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 07 de janeiro de 199 4 ; 106Q da Proclamação da República.
 

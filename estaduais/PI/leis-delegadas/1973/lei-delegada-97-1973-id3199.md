@@ -27,7 +27,7 @@ Lei n. 97 Faz alteração na Lei Delegada nº 73,
 
 Lei n. Faz alteração na Lei Delegada n° 73,
 
-**Art. 19** - O art. 16, da Lei Delegada n° 73, de 20.12.71, fica acres
+**Art. 1º** - O art. 16, da Lei Delegada n° 73, de 20.12.71, fica acres
 
 "Art. 16 - Para promoção ao posto de 2° Tenente é necessário que o Aspirante-a-Oficial satisfaça os sequintes requisitos:
 
@@ -39,4 +39,4 @@ Lei n. Faz alteração na Lei Delegada n° 73,
 
 **§ 30** O.Aspirante-a-Oficial que obtiver o 19 lugar na sua turma de formação será promovido ao primeiro posto na data da declaração a Aspirante-a-Oficial.
 
-**Art.29** - Revogadas as disposições em contrário a presente Lei-Delee gada entrará em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DO PIAUI, em Teresina, IL de fUMO dok SECRETARIA DO GOVERNO ¡ Serviço de Administração Geral Prolicado D.O.29)2 de 07de 1913.
+**Art.2º** - Revogadas as disposições em contrário a presente Lei-Delee gada entrará em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DO PIAUI, em Teresina, IL de fUMO dok SECRETARIA DO GOVERNO ¡ Serviço de Administração Geral Prolicado D.O.29)2 de 07de 1913.

@@ -21,11 +21,11 @@ LEI N.° 4.884 , de 11 de novembro de 1986 Dispõe sobre abertura de créditos s
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executivo autorizado a abrir Créditos Suplementares no Orçamento Vigente, até o limite de ......... Cz$ 1.600.000.000,00 (hum bilhão seiscentos milhões de cruzados), para cobertura dos encargos autorizados pelas Leis n° 4.780, de 10 de dezem' bro de 1985, e n° 4.830, de 17 de junho de 1986, juros, amortizações de empréstimos e manutenção da máquina administrativa do Estado.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir Créditos Suplementares no Orçamento Vigente, até o limite de ......... Cz$ 1.600.000.000,00 (hum bilhão seiscentos milhões de cruzados), para cobertura dos encargos autorizados pelas Leis n° 4.780, de 10 de dezem' bro de 1985, e n° 4.830, de 17 de junho de 1986, juros, amortizações de empréstimos e manutenção da máquina administrativa do Estado.
 
-**Art. 29** - Os recursos para cobertura dos créditos de que trata o artigo anterior são os previstos no Art. 43, da Lei Fede - ral n° 4.320/64, combinado com o Artigo 108, da Lei Estadual n° 3.654/71.
+**Art. 2º** - Os recursos para cobertura dos créditos de que trata o artigo anterior são os previstos no Art. 43, da Lei Fede - ral n° 4.320/64, combinado com o Artigo 108, da Lei Estadual n° 3.654/71.
 
-**Art. 39** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- de novembro de 1986; 989 da Proclamação da Repúblig soa, 11 MILTON BEZERRA CABRAL GOVERNADOR Zélice Pereira de Morais Secretário das Finanças Marcelo de Fiqueiredo Lopes Secretário do Planejamento e Coordenação Geral
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- de novembro de 1986; 989 da Proclamação da Repúblig soa, 11 MILTON BEZERRA CABRAL GOVERNADOR Zélice Pereira de Morais Secretário das Finanças Marcelo de Fiqueiredo Lopes Secretário do Planejamento e Coordenação Geral
 
 O D. OFICIAL
 

@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica reconhecida de utilidade pública o "Clube da Mães" de Juarez Távora.
 
-**Art. 28** - ... (VETADO).
+**Art. 2º** - ... (VETADO).
 
-**Art. 32** - ... (VETADO).
+**Art. 3º** - ... (VETADO).
 
 **Art. 4º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de agosto de 1962; 742 da Froclamação da República •
 

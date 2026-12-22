@@ -21,7 +21,7 @@ LEI N° 3.113 , de 27 de de 19 63 novembro Autoriza o Govêrno do Estado a criar
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Govêrno do Estado autorizado a cri ar e construir um prédio para Pôsto Hédico na cidade de São José dos Cordeiros.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a cri ar e construir um prédio para Pôsto Hédico na cidade de São José dos Cordeiros.
 
 **Art. 2º** - Fica igualmente autorizado a abrir crédito especial pela Secretaria competente, até C) 800.000,00 (oitocen tos mil cruzeiros), para o cumprimento desta Lei.
 

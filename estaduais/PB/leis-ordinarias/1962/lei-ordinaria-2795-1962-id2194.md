@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 Art. 2ª - Para ocorrer às despesas com esta Lei, fica o Poder Executivo autorizado a abrir o crédito especial necessário, no corrente exercício.
 
-**Art. 32** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governa do Estado da Paraíba, em Joao Pessoa, 9 de fevereiro de 1962; 73º da Proclamação da Republica.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governa do Estado da Paraíba, em Joao Pessoa, 9 de fevereiro de 1962; 73º da Proclamação da Republica.
 
 PUBLICADO NO D.O ITA PARA 10 62 Im 13 /

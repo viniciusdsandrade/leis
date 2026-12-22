@@ -27,9 +27,9 @@ Art. lQ - t:! fixado em Cr$ 30.142,99 (trinta mil, cento e quarenta e dois cruze
 
 CLASSIFICAÇÃO FUNCIONAL DENOMINAÇÃO 0.014.85 Técnico de Arquivologia 0.030.85 Professor de Arquivologia
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 07 de fevereiro de 1991; 103Q da Proclamação da República.
 

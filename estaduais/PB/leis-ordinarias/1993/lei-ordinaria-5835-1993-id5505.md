@@ -31,9 +31,9 @@ anexo Único a esta lei.
 
 **Parágrafo único** - Uma vez levantadas as hipotecas que oneram os respectivos terrenos, constituídas em favor da Caixa Econômica Federal, os imóveis residenciais de que trata este artigo serão doados aos seus legítimos ocupantes.
 
-Art. 2Q - ~ o Poder Executivo autorizado a adotar as providências legais cabíveis, objetivando a doação, pela Companhia de Habitação Popular - CEHAP, aos atuais ocupantes de lotes de terrenos dos Conjuntos Residenciais Ramadinha I, II e III, localizados na cidade de Campina Grande, neste Estado.
+Art. 2º - ~ o Poder Executivo autorizado a adotar as providências legais cabíveis, objetivando a doação, pela Companhia de Habitação Popular - CEHAP, aos atuais ocupantes de lotes de terrenos dos Conjuntos Residenciais Ramadinha I, II e III, localizados na cidade de Campina Grande, neste Estado.
 
-Art. 3Q - O direito real de uso, concedido a título precário, e as doações autorizadas por esta lei independem de licitação (art. SQ, § 4Q, da Constituição Estadual).
+Art. 3º - O direito real de uso, concedido a título precário, e as doações autorizadas por esta lei independem de licitação (art. SQ, § 4Q, da Constituição Estadual).
 
 CAE/nvs
 
@@ -45,7 +45,7 @@ DEs O N O D. ül•'ICIAL ~D ,... "C\_ \ 'R TOA 1DA TI'-
 
 -2-
 
-Art. 4Q - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+Art. 4º - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 28 de dezembro de 1993; 105Q da Proclamação da República.
 

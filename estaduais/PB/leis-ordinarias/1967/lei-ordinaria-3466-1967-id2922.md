@@ -31,4 +31,4 @@ PUBLICAS NO D. OFICIAL DESTA DATA 1126šŘŚ Em 3 1 ouro em
 
 - 2 - vezes o salário mínimo fiscal do País.
 
-**Art. 49** - Esta Lei entrará em vigor na data d e sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de fevereiro de 1967; ano 799 da Proclamação da República.
+**Art. 4º** - Esta Lei entrará em vigor na data d e sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de fevereiro de 1967; ano 799 da Proclamação da República.

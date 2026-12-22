@@ -21,8 +21,8 @@ LEI N° 185, DE 6 DE NOVEMBRO DE 1948 Autoriza a abertura de eré- dito para a c
 
 o Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado a abrir o crédito de quatrocentos mil cruzeiros ...... ( (3 400.000,00 ) para a construção de uma ponte no r10 Man guape, na estrada que liga a cidade de Alagoa Nova à cida de de Campina Grande.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito de quatrocentos mil cruzeiros ...... ( (3 400.000,00 ) para a construção de uma ponte no r10 Man guape, na estrada que liga a cidade de Alagoa Nova à cida de de Campina Grande.
 
-**Art. 28** - O crédito de que trata o artigo anterior deverá constar do orçamento da despesa de 1949 , revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraiba, em 6 de Novembro de 1948. PRESIDENTE in Satirani
+**Art. 2º** - O crédito de que trata o artigo anterior deverá constar do orçamento da despesa de 1949 , revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraiba, em 6 de Novembro de 1948. PRESIDENTE in Satirani
 
 PUBLIGADA no Diario Oficial de de novembro corrente. SECRETARIA DE ASSEMBIÈIA, de novembro de 1948 1° Secrețario

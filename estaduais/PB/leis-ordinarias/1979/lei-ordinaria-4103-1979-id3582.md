@@ -33,9 +33,9 @@ ponséveis, não percebam, juntos, renda faniliar supe rior a dois (2) salarios 
 
 §3e - Toda e qualquer taxa ou contri - buição destinada à Caixa Escolar será obrigatoris- mente recolhida a estabelecimento oficial de credi to, e os pagamentos serão feitos através de che ques com as essinaturas do Diretor e Tesoureiro - do colégio.
 
-**Art.58** - VETADO
+**Art.5º** - VETADO
 
-**Art.68** - Fica o Poder Executivo sutori zado o baixar decretos destinados so fiel cumprinen to desta Lei.
+**Art.6º** - Fica o Poder Executivo sutori zado o baixar decretos destinados so fiel cumprinen to desta Lei.
 
 **Art.7º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrério. Palácio do Governo do Estado da Paraíba, em João Pessos, em 17 de outubro de 1979, 912 da Proclamação da Republica. ficada frasentinta
 

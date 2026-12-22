@@ -21,8 +21,8 @@ LEI N.° 4.735 , de 17 de de 19 85 setembro Reconhece de Utilidade Pública e d�
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de utilidade Pública a SOCIEDADE BENEFICIENTE DE MARES, com sede e foro na cidade de João Pessoa, neste Estado.
+**Art. 1º** - Fica reconhecida de utilidade Pública a SOCIEDADE BENEFICIENTE DE MARES, com sede e foro na cidade de João Pessoa, neste Estado.
 
-**Art. 28** - Esta Lei entrará em vigor na data da sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de setembro de 1985; 97 da Proclamação da República. WILSON LEITE GOVERNADOR Severino Judivan Cabral de Souza Secretário do Interior e Justiça
+**Art. 2º** - Esta Lei entrará em vigor na data da sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de setembro de 1985; 97 da Proclamação da República. WILSON LEITE GOVERNADOR Severino Judivan Cabral de Souza Secretário do Interior e Justiça
 
 PUBLIC Im /8/ 09 / 1985 SECNETARIA DO GUVERNO

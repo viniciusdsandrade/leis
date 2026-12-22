@@ -21,7 +21,7 @@ LEI COMPLEMENIAR N° 37 , de 21 de de 1985 novembro Altera dispositivo da Lei Co
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - O inciso II, do Art. 86, da Lei Compiemen tar n° 28, de 06 de julho de 1982 (Lei Orgânica do Ministério Públi co), passa a vigorar com a seguinte redação: "Art. 86 - A aposentadoria do membro do Minis tério Público será concedida:
+**Art. 1º** - O inciso II, do Art. 86, da Lei Compiemen tar n° 28, de 06 de julho de 1982 (Lei Orgânica do Ministério Públi co), passa a vigorar com a seguinte redação: "Art. 86 - A aposentadoria do membro do Minis tério Público será concedida:
 
 II - a pedido, após 30 (trinta) anos de serviço público, com vencimentos in tegrais;
 
@@ -29,7 +29,7 @@ III -
 
 § 19
 
-**Art. 28** - Esta Lei entrará em vigor a 18 de janei ro de 1986, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em de novembro de 1985; 979 da Proclamação da Repúbli Pessoa, 21 WILSON LEITE BRAGA GOVERNADOR Severino Judivan Cabral de Souza Secretário do Interior e Justiça
+**Art. 2º** - Esta Lei entrará em vigor a 18 de janei ro de 1986, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em de novembro de 1985; 979 da Proclamação da Repúbli Pessoa, 21 WILSON LEITE BRAGA GOVERNADOR Severino Judivan Cabral de Souza Secretário do Interior e Justiça
 
 NO D. OFICAL ¡A DATA
 

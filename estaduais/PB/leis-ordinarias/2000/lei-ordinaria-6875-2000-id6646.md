@@ -31,7 +31,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Parágrafo único** - O Selo "AMIGO DO IDOSO" terá a validade de 02 (dois) anos, sendo renovado após este prazo.
 
-**Art. 40** - Esta Lei entrará em vigor na data de sua publicação.
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publicação.
 
 Art. s 0 - Revogam-se as disposições em contrário.
 

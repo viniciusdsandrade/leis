@@ -21,9 +21,9 @@ LEI N. 2.630 dz 18 de dezembro de 1961 Modifica dispositivos da Lei n° 2.061, d
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - O art. 12 da Lei n° 2.061, de 24 de abril de 1959, terá a seguinte redação: "O atual coupante de cargo público de car reira, em caráter interino, será efetiva do desde que conte (... VETADO) cinco anos de serviço público prestado ao Esta do, (... VETADO).
+**Art. 1º** - O art. 12 da Lei n° 2.061, de 24 de abril de 1959, terá a seguinte redação: "O atual coupante de cargo público de car reira, em caráter interino, será efetiva do desde que conte (... VETADO) cinco anos de serviço público prestado ao Esta do, (... VETADO).
 
-**Art. 22** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições en contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 18 de dezembro de 19616 72º da Proclamação da República.
+**Art. 2º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições en contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 18 de dezembro de 19616 72º da Proclamação da República.
 
 PEDL! ADO NO D.O. SA LAA :m19 / 12 /1961
 

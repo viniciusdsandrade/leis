@@ -23,6 +23,6 @@ O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e
 
 **Art. 1°** - Fica reconhecida de ut1lidade públ1 ca a Escola de Engenharia da Paraíba.
 
-**Art. 20** - Esta Le1 entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de Julho de 1953; 650 da Proclamação da Repúb11- ca• Frio filmando de hina
+**Art. 2º** - Esta Le1 entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de Julho de 1953; 650 da Proclamação da Repúb11- ca• Frio filmando de hina
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVERNO, 25-Julho-1953• SECRETÁRIO

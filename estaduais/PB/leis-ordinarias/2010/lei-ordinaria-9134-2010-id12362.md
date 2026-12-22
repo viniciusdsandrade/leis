@@ -21,7 +21,7 @@ Institui o Selo Empresa Amiga da Terceira Idade, para pessoas jurídicas e o Tí
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica instituído o Selo de Empresa Amiga da Terceira Idade, para pessoas jurídicas, e o Título de Amigo da Terceira Idade, para pessoas físicas, que contribuem ou contribuíram para a assistência, inserção social e melhoria da qualidade de vida das pessoas idosas, no Estado da Paraíba.
+**Art. 1º** Fica instituído o Selo de Empresa Amiga da Terceira Idade, para pessoas jurídicas, e o Título de Amigo da Terceira Idade, para pessoas físicas, que contribuem ou contribuíram para a assistência, inserção social e melhoria da qualidade de vida das pessoas idosas, no Estado da Paraíba.
 
 **§ 10** O Selo e o Título serão concedidos em forma de diploma, com inscrições esteticamente elaboradas, constando o nome da empresa ou pessoa e citando a presente lei.
 

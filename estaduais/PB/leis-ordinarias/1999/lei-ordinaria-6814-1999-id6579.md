@@ -27,9 +27,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - O teste vocacional de que trata esta Lei deverá ser aplicado nos alunos estaduais, no segundo mês do primeiro semestre da 2ª série do 2º Grau.
 
-**Art. 30** - Esta Lei entrará em vigor na data de sua publicação.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação.
 
-**Art. 40** - Revogam-se as disposições em contrário.
+**Art. 4º** - Revogam-se as disposições em contrário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de dezembro de 1999; 110º da Proclama - da República.
 

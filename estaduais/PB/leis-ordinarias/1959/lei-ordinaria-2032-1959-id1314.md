@@ -25,7 +25,7 @@ Art. 2e - A Sociedade terá por objeto principal as ope rações relativas a cus
 
 **Art. 3º** - O Banco destinará, obrigatbriamente, nunca menos de setenta por cento (70%) dos seus recurgos próprios às opera ções agrícolas, pecufrias e industriais.
 
-**Art. 48** - As operações com Cooperativas sempre terão prioridade e serão realizadas em tôdas as modalidades de crédito pra ticadas pelo Banco, sendo as taxas de juro obrigatdriamente inferio res, de uma unidade no mínimo, às taxas vigentes para outras opera-
+**Art. 4º** - As operações com Cooperativas sempre terão prioridade e serão realizadas em tôdas as modalidades de crédito pra ticadas pelo Banco, sendo as taxas de juro obrigatdriamente inferio res, de uma unidade no mínimo, às taxas vigentes para outras opera-
 
 PUBLICADO NO D.O. TESTA DATA 1 10/ 4 / 1957 REPUBLICADO POR IN- |CORREÇO6S, EM 12/4/195
 
@@ -37,11 +37,11 @@ PUBLICADO NO D.O. TESTA DATA 1 10/ 4 / 1957 REPUBLICADO POR IN- |CORREÇO6S, EM 
 
 **Art. 6º** - O capital inicial do Banco será de C$ .. 20.000.000,00 (vinte milhões de cruzeiros), podendo ser elevado, gradativamente, de acordo com o resultado de suas operações.
 
-**Art. 78** - O Estado deverá possuir, no mínimo, cinquenta e um por cento (51%) do capital do Banco e de suas ações con direito a voto.
+**Art. 7º** - O Estado deverá possuir, no mínimo, cinquenta e um por cento (51%) do capital do Banco e de suas ações con direito a voto.
 
 - 3 -
 
-**Art. 89** - Para integralização das ações subscritas do capital, o Poder Executivo disporá:
+**Art. 8º** - Para integralização das ações subscritas do capital, o Poder Executivo disporá:
 
 a) de trinta por cento (30%) do produto de arrecadação da taxa de Recuperação Econômica;
 

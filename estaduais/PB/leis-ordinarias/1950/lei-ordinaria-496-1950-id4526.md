@@ -21,7 +21,7 @@ LEI N. 496 de 20 de novembro Autoriza abertura de crédito.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-**Art. 12** - Fica o Govêrno do Estado autori zado a abrir o crédito especial de C$ 91.616,00 (noventa e um mil, seiscentos e dezesseis cruzeiros), destinado a compra de terreno, nesta Capital, necessário à localização de vinte e cinco casas residenciais, a serem construidas pelo IAPETC e destinadas aos associados do "Sindicado dos Condutores de Veículos Rodoviários de João Pessoa".
+**Art. 1º** - Fica o Govêrno do Estado autori zado a abrir o crédito especial de C$ 91.616,00 (noventa e um mil, seiscentos e dezesseis cruzeiros), destinado a compra de terreno, nesta Capital, necessário à localização de vinte e cinco casas residenciais, a serem construidas pelo IAPETC e destinadas aos associados do "Sindicado dos Condutores de Veículos Rodoviários de João Pessoa".
 
 **Art. 2°** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de novembro de 1950; 622 da Proclamação da República. Yusi Foram
 

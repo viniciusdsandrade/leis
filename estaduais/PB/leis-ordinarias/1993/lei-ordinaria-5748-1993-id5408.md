@@ -25,13 +25,13 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Os vencimentos básicos dos cargos efetivos do Tribunal de Contas ficam reajustados em 45,05% (quarenta e cinco vg zero cinco por cento).
 
-Art. 2Q - Os vencimentos básicos dos cargos em cernis são da Secretaria do Tribunal de Contas é fixado nos valores constantes do Anexo Onico desta Lei.
+Art. 2º - Os vencimentos básicos dos cargos em cernis são da Secretaria do Tribunal de Contas é fixado nos valores constantes do Anexo Onico desta Lei.
 
-Art. 3Q - O disposto na presente Lei aplica-se aos proventos e pensões.
+Art. 3º - O disposto na presente Lei aplica-se aos proventos e pensões.
 
-Art. 4Q - Fica o Poder Executivo autorizado a abrir um Crédito Suplementar de Cr$ 30.000.000.000,00 (trinta bilhões de cruzeiros) para atender as despesas decorrentes desta Lei, no período de março a dezembro do corrente ano.
+Art. 4º - Fica o Poder Executivo autorizado a abrir um Crédito Suplementar de Cr$ 30.000.000.000,00 (trinta bilhões de cruzeiros) para atender as despesas decorrentes desta Lei, no período de março a dezembro do corrente ano.
 
-Art. 5Q - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos financeiros a lQ de março de 1993, revogadas as disposições em contrário.
+Art. 5º - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos financeiros a lQ de março de 1993, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes soa, 09 de junho de 1993; 105Q da Proclamação da República.
 

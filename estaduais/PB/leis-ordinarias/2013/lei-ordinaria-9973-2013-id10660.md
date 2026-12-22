@@ -23,11 +23,11 @@ Institui O Abono Natalino para beneficiários do Programa Bolsa FamiJia e dá ou
 
 O PRESIDENTE DA ASSEMBLElA LEGISLATIVA DO ESTADO DA PARAíBA; Faço saber que o Governador do Estado da Paraíba adotou a Medida Provisória n° 202, de 27 de dezembro de 2012; que a Assembleia Legislativa aprovou, e eu, Ricardo Marcelo, Presidente da Mesa da Assembleia Legislativa, para os efeitos do disposto na Emenda Constitucional nO32 de 2001 da Constituição Federal e do Art. 63, § 3° da Constituição do Estado da Paraíba c/c o Art. 236, § 2° da Resolução n° 1.57812012 (Regimento Interno) da Assembleia Legislativa, PROM ULGO, a seguinte Lei :
 
-**Art. 10** Fica instituido o abono natalino, no valor de R$ 32,00 (trinta e dois reais), para o beneficiário do Programa Bolsa Família que atenda aos critérios e requisitos do Programa e esteja percebendo regularmente o auxilio no mês de dezembro de cada ano,
+**Art. 1º** Fica instituido o abono natalino, no valor de R$ 32,00 (trinta e dois reais), para o beneficiário do Programa Bolsa Família que atenda aos critérios e requisitos do Programa e esteja percebendo regularmente o auxilio no mês de dezembro de cada ano,
 
 **Parágrafo único.** A Secretaria de Estado do Desenvolvimento Humano poderá editar as instruções necessárias e suficientes à operacionalização do pagamento do abono criado por meio desta Lei.
 
-**Art. 20** Os recursos financeiros para o financiamento das despesas decorrentes desta Lei são originários do FUNDO DE COMBATE E ERRADICAÇÃO DA POBREZA NO ESTADO DA PARAÍBA - FUNCEP, nos termos da legislação estadual.
+**Art. 2º** Os recursos financeiros para o financiamento das despesas decorrentes desta Lei são originários do FUNDO DE COMBATE E ERRADICAÇÃO DA POBREZA NO ESTADO DA PARAÍBA - FUNCEP, nos termos da legislação estadual.
 
 Parágrafo único, Ao Conselho Gestor do FUNCEP em conjunto com a SEDH, sem prejuízos das competências próprias dos órgãos de controle, compete fiscalizar a regular aplicação dos recursos, bem como propor alterações operacionais com vistas à maior transparência e controle.
 

@@ -21,7 +21,7 @@ LEI N.° 3.045 , de 7 de junho de 1963 Autoriza abertura de crédito especial pa
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica autorizado o Governador do Estado a abrir o crédito especial até €r$ 500.000,00 (quinhentos mil cruzeiros) para a construção de uma linha telefônica ligando a cidade de Santa Luzia com a Vila de Junco do Seridó.
+**Art. 1º** - Fica autorizado o Governador do Estado a abrir o crédito especial até €r$ 500.000,00 (quinhentos mil cruzeiros) para a construção de uma linha telefônica ligando a cidade de Santa Luzia com a Vila de Junco do Seridó.
 
 Art. 2? - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 7 de Junho de 1963; 75º da Proclamação da República. соло
 

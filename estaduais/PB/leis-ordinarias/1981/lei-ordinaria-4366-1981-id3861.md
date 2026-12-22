@@ -21,7 +21,7 @@ LEI N. 4.366 , de 18 de dezembro Cria no Lunicipio de São José de Piranhas, o 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica criado no nunicipio de são José de Fi- ranhas, o Distrito do Bom Jesus, cujos limites são os seguintes:
+**Art. 1º** - Fica criado no nunicipio de são José de Fi- ranhas, o Distrito do Bom Jesus, cujos limites são os seguintes:
 
 a) Ao Norte - partindo do açude público "Engenheiro Ávidos", pelo Cume da berra do Brejo da Hariana até a fazenda Amaro no limite do Murícípio de Carrapateira;
 
@@ -41,4 +41,4 @@ E.P. GABINETE CIVIL DO GOVERNADOR F1. 02 de 18 de dezembro de 1981
 
 LEI Nº 4.366
 
-**Art. 49** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 18 de dezembro de 1981; 932 da Proclama - ção da República. (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETÁRIO DO INTERIOR E JUSTIÇA
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 18 de dezembro de 1981; 932 da Proclama - ção da República. (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETÁRIO DO INTERIOR E JUSTIÇA

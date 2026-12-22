@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** O art. I J 8, inciso I, alíneas "d" e "e" da Lei Complementar nO 96, de 03 de dezembro de 2010, passa a viger com a seguinte redação:
+**Art. 1º** O art. I J 8, inciso I, alíneas "d" e "e" da Lei Complementar nO 96, de 03 de dezembro de 2010, passa a viger com a seguinte redação:
 
 "Art. 118 ..... .............................................................. .
 

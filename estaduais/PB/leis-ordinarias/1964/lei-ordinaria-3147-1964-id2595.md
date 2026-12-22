@@ -27,6 +27,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e
 
 **Art. 3º** - Para o atendimento da despesa prevista nesta Lei, fica igualmente o Chefe do Poder Executivo autorizado a abrir o crédito especial necessário.
 
-**Art. 49** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de Março de 1964; 769 da Proclamação da República.
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de Março de 1964; 769 da Proclamação da República.
 
 PUBLIC."

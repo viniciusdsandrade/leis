@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 585, de 26 de julho de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 I
 
 Gabinete do Governador
@@ -29,7 +31,7 @@ Autoriza a contratação de do centes, vigilantes e auxilia res, em caráter exc
 
 i
 
-Art. 1Q - Fica o Poder Executivo auto rizado a contratar docentes por tempo determinado, para atender a necessidade inadiável e temporária de excepcional interesse públi co.
+Art. 1º - Fica o Poder Executivo auto rizado a contratar docentes por tempo determinado, para atender a necessidade inadiável e temporária de excepcional interesse públi co.
 
 **§ 15** - As contratações de que trata es te artigo deverão obedecer a seguinte escala de preferência na con formidade com a escala de habilitação prevista na Lei Federal nQ 5692/71:
 
@@ -67,17 +69,17 @@ IX - Formandos em 1Q Grau.
 
 § 3Q - Constatada a necessidade, serão admitidas as contratações de que trata esta Lei, com efeito finan ceiro retroativo a 31 de maio de 1994.
 
-Art. 2Q - A contaratação deverá ter pu blicidade, constante de, no mínimo, as condições, o local e o pe ríodo de exercício do contratado, que, não excederá o prazo de 31 de dezembro de 1994, proibida sua renovação.
+Art. 2º - A contaratação deverá ter pu blicidade, constante de, no mínimo, as condições, o local e o pe ríodo de exercício do contratado, que, não excederá o prazo de 31 de dezembro de 1994, proibida sua renovação.
 
-Art. 3Q - Os vencimentos do servidor temporário terão por base o valor do nível de referência do cargo correspondente à habilitação mínima exigida para o desempenho das atribuições que lhe forem cometidas.
+Art. 3º - Os vencimentos do servidor temporário terão por base o valor do nível de referência do cargo correspondente à habilitação mínima exigida para o desempenho das atribuições que lhe forem cometidas.
 
 **Parágrafo único** - 0 reajuste do venci mento do servidor temporário, obedecerá aos mesmos índices e cor rerá na mesma data do concedido aos funcionários do Quadro Perma nente do Pessoal Civil do Estado.
 
-Art. 4Q - Aos servidores temporários, aplicar-se-ão as normas concernentes aos deveres, proibições e regime de respor s^bilidade, bem como as penalidades prescritas pa ra o funcionária #fiblico civil do Estado.
+Art. 4º - Aos servidores temporários, aplicar-se-ão as normas concernentes aos deveres, proibições e regime de respor s^bilidade, bem como as penalidades prescritas pa ra o funcionária #fiblico civil do Estado.
 
-Art. 5Q - É vedado o desvio de função do servidor cont^ado, inclusive a sua movimentação.
+Art. 5º - É vedado o desvio de função do servidor cont^ado, inclusive a sua movimentação.
 
-Art. 6Q - 0 Poder Executivo abrirá con curso público de provas ou de provas e títulos, para suprir vagas
+Art. 6º - 0 Poder Executivo abrirá con curso público de provas ou de provas e títulos, para suprir vagas
 
 Gabinete do Governador 03
 
@@ -85,9 +87,9 @@ no sistema educacional do Estado.
 
 **Art. 7°** - As despesas com execução des\_ ta Lei, correrão à conta das dotações orçamentárias próprias.
 
-Art. 8Q - Esta Lei entra em vigor na data de sua publicação
+Art. 8º - Esta Lei entra em vigor na data de sua publicação
 
-Art. 9Q - Revogam-se as disposições em
+Art. 9º - Revogam-se as disposições em
 
 contrário.
 

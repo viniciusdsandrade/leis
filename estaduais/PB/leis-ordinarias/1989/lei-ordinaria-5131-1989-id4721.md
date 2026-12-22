@@ -23,17 +23,17 @@ Reajusta vencimentos, gratificações e proventos dos funcionários da Assemblé
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 10** - Aos valores salariais básicos dos funcionários do Quadro Permanente da Secretaria da Assembléia Legislativa, serão incorporados os abonos concedidos pelas Leis nos 5.073 e 5.098, de 23 de agosto e 24 de novembro de 1988, respectivamente.
+**Art. 1º** - Aos valores salariais básicos dos funcionários do Quadro Permanente da Secretaria da Assembléia Legislativa, serão incorporados os abonos concedidos pelas Leis nos 5.073 e 5.098, de 23 de agosto e 24 de novembro de 1988, respectivamente.
 
-**Art. 20** - Será concedido um reajuste correspondente a hum, ponto cinco (1,5) sobre os novos valores resultantes da incorpo ração a que alude o artigo anterior.
+**Art. 2º** - Será concedido um reajuste correspondente a hum, ponto cinco (1,5) sobre os novos valores resultantes da incorpo ração a que alude o artigo anterior.
 
-**Art. 30** - Os valores do vencimento e da representação dos cargos em comissão, bem como das funções gratificadas, são os cons tantes da Tabela única anexa a esta Lei.
+**Art. 3º** - Os valores do vencimento e da representação dos cargos em comissão, bem como das funções gratificadas, são os cons tantes da Tabela única anexa a esta Lei.
 
-**Art. 40** - Respeitados os critérios de identidade de ca tegorias e equivalência de funções, definidos no art. 73, § lO, da Constituição Estadual, os proventos da aposentadoria são reajustados nas mesmas condições aplicadas aos funcionários em atividades.
+**Art. 4º** - Respeitados os critérios de identidade de ca tegorias e equivalência de funções, definidos no art. 73, § lO, da Constituição Estadual, os proventos da aposentadoria são reajustados nas mesmas condições aplicadas aos funcionários em atividades.
 
 **Parágrafo único** - As cotas de salário-família será apli cado um !ndice de reajuste correspondente a novecentos por cento (900%).
 
-**Art. 50** - A representação de que tratam os arts. 15, da
+**Art. 5º** - A representação de que tratam os arts. 15, da
 
 O D. OFICIAL PUBLICADO N TA DESTA DA
 

@@ -21,8 +21,8 @@ LEI N.° 4.778 de 1985 dezembro Reconhece de utilidade pública a "UNIÃO BENEFI
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica reconhecida de utilidade públicaa"UNIÃO BENEFICENTE DOS JOVENS MORADORES DA ENARO DO VALENTINA FIGUEIREDO".
+**Art. 1º** - Fica reconhecida de utilidade públicaa"UNIÃO BENEFICENTE DOS JOVENS MORADORES DA ENARO DO VALENTINA FIGUEIREDO".
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de dezembro de 1985; 979 da Proclamação da República. JOSE CARLOS DA SILVA JÚNIOR GOVERNADOR EM EXERCICIO Severino Judivan Cabral de Souza Secretário do Interior e Justiça
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de dezembro de 1985; 979 da Proclamação da República. JOSE CARLOS DA SILVA JÚNIOR GOVERNADOR EM EXERCICIO Severino Judivan Cabral de Souza Secretário do Interior e Justiça
 
 O D. OFICIAL P STA CATA 12 / 1985 10 201 NE ACD O. 12/19

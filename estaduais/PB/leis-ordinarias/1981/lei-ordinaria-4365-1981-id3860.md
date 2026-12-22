@@ -39,4 +39,4 @@ E.P. GABINETE CIVIL DO GOVERNADOR
 
 LEI Nº 4.365 DE 18 DE dezembro DE 1981
 
-**Art. 42** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 18 de dezembro de 1981; 932 da Proclamação da República. (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETARIO DO INTERIOR E JUSTIÇA
+**Art. 4º** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 18 de dezembro de 1981; 932 da Proclamação da República. (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETARIO DO INTERIOR E JUSTIÇA

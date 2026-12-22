@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 382, de 23 de março de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DE RONDÔNIA
 
 ASSEMBLÉIA LEGISLATIVA
@@ -27,11 +29,11 @@ Matéria vetada pelo Governador do Estado e man tida pela Assembléia Legislativ
 
 Art. 20-0 pagamento do cheque-consulta será efetuado por qualquer agência do Banco do Estado de Rondônia- BERON, mediante a sua apresentação.
 
-Art. 3Q-0 Poder Executivo, no prazo de 90 (no venta) dias, regulamentará a presente Lei.
+Art. 3º-0 Poder Executivo, no prazo de 90 (no venta) dias, regulamentará a presente Lei.
 
-Art. 4Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 4º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 5Q - Éevogam-se as disposições em contra rio.
+Art. 5º - Éevogam-se as disposições em contra rio.
 
 ASSEMBLÉIA LEGISLATIVA, 23 de março de 1992.
 

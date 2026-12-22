@@ -29,8 +29,8 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAÍBA Faz saber que a Ass
 
 **Art. 3°** O Poder Executivo Estadual regulamentará esta Lei no prazo de 30 (trinta) dias.
 
-**Art. 40** Esta Lei entra em vigor na data de sua publicação.
+**Art. 4º** Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 50** Revogam-se as disposições em contrário.
+**Art. 5º** Revogam-se as disposições em contrário.
 
 Paço da Assembléia Le I lativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pess a !) âe janeiro de 2013.

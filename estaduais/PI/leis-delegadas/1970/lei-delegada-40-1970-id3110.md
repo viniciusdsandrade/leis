@@ -21,9 +21,9 @@ Lei n. 40,. de de 08 de maio de 1970 \* Organiza e fixa o ofetivo de Polí cia M
 
 Ici-Delegada:
 
-**Art. 10** - A Polícia Militar do Piauí, para o exercício de 1970, terá o cfc- tivo constante dos quadros anexos à presente Ici e estruturada e organizada dentro do que preceitua o artigo 59, da Lei no 2350, de 03 de fevereiro de 1969(ES- tatutos da Polícia Militar do Piauí) e Decreto-Lei-Federal n° 667, de 02 de julho de 1969 que reorganiza as Polícias Militares e dá outras providências.
+**Art. 1º** - A Polícia Militar do Piauí, para o exercício de 1970, terá o cfc- tivo constante dos quadros anexos à presente Ici e estruturada e organizada dentro do que preceitua o artigo 59, da Lei no 2350, de 03 de fevereiro de 1969(ES- tatutos da Polícia Militar do Piauí) e Decreto-Lei-Federal n° 667, de 02 de julho de 1969 que reorganiza as Polícias Militares e dá outras providências.
 
-**Art. 28** - Fica criado no Grupamento Misto, mais un (1) Pelotão de Trânsito, com o seguinte efetivo: 1 - 19 Sargento de Trânsito 1 - 28 Sargonto de Trânsito 3 - 30 Sargentos de Trênsito 3 - Cabos de Trânsito 30 - Soldados de Trânsito 2 - Soldados Fletricistas 1 - Soldado Motorista
+**Art. 2º** - Fica criado no Grupamento Misto, mais un (1) Pelotão de Trânsito, com o seguinte efetivo: 1 - 19 Sargento de Trânsito 1 - 28 Sargonto de Trânsito 3 - 30 Sargentos de Trênsito 3 - Cabos de Trânsito 30 - Soldados de Trânsito 2 - Soldados Fletricistas 1 - Soldado Motorista
 
 DETEGADA ESTADO PRAZE
 
@@ -31,17 +31,17 @@ Lei n. 40,. de de 08 de maio de 1970 \* Organiza e fixa o ofetivo de Polí cia M
 
 Ici-Delegada:
 
-**Art. 10** - A Polícia Militar do Piauí, para o exercício de 1970, terá o cfc- tivo constante dos quadros anexos à presente Ici e estruturada e organizada dentro do que preceitua o artigo 59, da Lei no 2350, de 03 de fevereiro de 1969(ES- tatutos da Polícia Militar do Piauí) e Decreto-Lei-Federal n° 667, de 02 de julho de 1969 que reorganiza as Polícias Militares e dá outras providências.
+**Art. 1º** - A Polícia Militar do Piauí, para o exercício de 1970, terá o cfc- tivo constante dos quadros anexos à presente Ici e estruturada e organizada dentro do que preceitua o artigo 59, da Lei no 2350, de 03 de fevereiro de 1969(ES- tatutos da Polícia Militar do Piauí) e Decreto-Lei-Federal n° 667, de 02 de julho de 1969 que reorganiza as Polícias Militares e dá outras providências.
 
-**Art. 28** - Fica criado no Grupamento Misto, mais un (1) Pelotão de Trânsito, com o seguinte efetivo: 1 - 19 Sargento de Trânsito 1 - 28 Sargonto de Trânsito 3 - 30 Sargentos de Trênsito 3 - Cabos de Trânsito 30 - Soldados de Trânsito 2 - Soldados Fletricistas 1 - Soldado Motorista
+**Art. 2º** - Fica criado no Grupamento Misto, mais un (1) Pelotão de Trânsito, com o seguinte efetivo: 1 - 19 Sargento de Trânsito 1 - 28 Sargonto de Trânsito 3 - 30 Sargentos de Trênsito 3 - Cabos de Trânsito 30 - Soldados de Trânsito 2 - Soldados Fletricistas 1 - Soldado Motorista
 
-**Art. 30** - Ficam extintas as funções de 22 Tenente Comandante do Pelotão de Transito, c as de 2e Tenente Comandante da segao de Bombeiros, criadas pela Lel- Delegada nº 13, de 08 de março de 1969.
+**Art. 3º** - Ficam extintas as funções de 22 Tenente Comandante do Pelotão de Transito, c as de 2e Tenente Comandante da segao de Bombeiros, criadas pela Lel- Delegada nº 13, de 08 de março de 1969.
 
-**Art. 48** - Ficam criadas as funções de 18 Tenente Comandante do Pelotão de Trânsito, e as de 1l Tenente Comandante da Secção de Bombeiros.
+**Art. 4º** - Ficam criadas as funções de 18 Tenente Comandante do Pelotão de Trânsito, e as de 1l Tenente Comandante da Secção de Bombeiros.
 
-**Art. 52** - Fica extinta a função de 22 Tenente Enfermeiro, constante da Le1 no 2249, de 26 de dezembro de 1961.
+**Art. 5º** - Fica extinta a função de 22 Tenente Enfermeiro, constante da Le1 no 2249, de 26 de dezembro de 1961.
 
-**Art. 62** - Fica criado o Serviço de Assistência Religiosa e Social (SARS) , chefiado pelo Capitão Capelão, tendo como auxiliares un (1) 38 Sargento e dois (2) Soldados.
+**Art. 6º** - Fica criado o Serviço de Assistência Religiosa e Social (SARS) , chefiado pelo Capitão Capelão, tendo como auxiliares un (1) 38 Sargento e dois (2) Soldados.
 
 **Parágrafo único** - O Serviço ora criado sera regulanentado dentro de sessenta (60) dias após a publicação desta Lei-Delegada.
 

@@ -21,10 +21,10 @@ LEI N. 1.874 e 17 de Novembro de 1958 Reconhece sociedade de utilidade pública 
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e ou sanciono a se - guinte Lei :
 
-**Art. 18** - Fica reconhecida de utilidade publica a UNIÃO DOS INA TIVOS NA PARAÍBA (U.I.P.).
+**Art. 1º** - Fica reconhecida de utilidade publica a UNIÃO DOS INA TIVOS NA PARAÍBA (U.I.P.).
 
-**Art. 29** - Fica concedida à "União dos Inativos na Paraíba a meli venção anual de vinte e quatro mil cruzeiros (08 24,000,00), pagáreia em pres tações mensais, derendo a mesma constar da Lei Orçamentária.
+**Art. 2º** - Fica concedida à "União dos Inativos na Paraíba a meli venção anual de vinte e quatro mil cruzeiros (08 24,000,00), pagáreia em pres tações mensais, derendo a mesma constar da Lei Orçamentária.
 
-**Art. 32** - Esta Lei entrará em vigor a partir de 18 de janeiro de 1958, rerogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pensos, 17 d e Novembro de 1958, 708 da Proclamação da Republica.
+**Art. 3º** - Esta Lei entrará em vigor a partir de 18 de janeiro de 1958, rerogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pensos, 17 d e Novembro de 1958, 708 da Proclamação da Republica.
 
 1DO NO D. U. PUL: REPRO / POR 1.58 NOGRRECO,

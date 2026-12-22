@@ -21,7 +21,7 @@ LEI N° 2.882 , de 30 de de 19 62 julho Dispõe sôbre favores fiscais a Coopera
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - As Cooperativas de produção, consumo e crédito, organizadas, em funcionamento ou as que vierem a ser constitufdas na Parafba, quando devidamente criadas na for ma da legislação federal vigent e e registradas nos órgãos competentes, gozarão, nos termos do art. 103, da Constituição Estadual, da isenção de todos os impostos estaduais, dentro de normas fixadas nesta Lei.
+**Art. 1º** - As Cooperativas de produção, consumo e crédito, organizadas, em funcionamento ou as que vierem a ser constitufdas na Parafba, quando devidamente criadas na for ma da legislação federal vigent e e registradas nos órgãos competentes, gozarão, nos termos do art. 103, da Constituição Estadual, da isenção de todos os impostos estaduais, dentro de normas fixadas nesta Lei.
 
 **Art. 2º** - As vantagens desta Lei se estendem às coopera tivas exclusivamente de natureza civil, classificadas no art. 38, da Lei Fe deral n° 22,239, de 19.12.1932, Art, 3º - A tódas as cooperativas, exceto as consideradas como sociedades mercantis, referidas no art. 38, da Lei citada acima, con cede o Estado, os seguintes favores, a título de fomento ao cooperativis - mo:
 
@@ -51,7 +51,7 @@ c) mantenham sistematicamente e atualizada a escrituração das suas vendas, de 
 
 **§ 2º** - A quota anual "per capita\*, de que trata o parágra - fo anterior será registrada, anualmente, a partir de 1963, por Decreto do Che\_ fe do Executivo e mediante proposta do Departamento de Assistência ao Coope rativismo, tendo em vista a desvalorização da moeda observada no perfodo anterior ao da sua vigência.
 
-**Art. 99** - As cooperativas de produção, ressalvadas as suas atividades de beneficiamento e classificação de produtês para efeito de apre - sentação dos mesmos nos mercados consumidores ou de exportação, ficam sy jeitas ao pagamento dos impostos estaduais sóbre as suas atividades de trang formação industrial, sem prejuizo de sua condição de sociedades civis, para os demais efeitos desta Lel.
+**Art. 9º** - As cooperativas de produção, ressalvadas as suas atividades de beneficiamento e classificação de produtês para efeito de apre - sentação dos mesmos nos mercados consumidores ou de exportação, ficam sy jeitas ao pagamento dos impostos estaduais sóbre as suas atividades de trang formação industrial, sem prejuizo de sua condição de sociedades civis, para os demais efeitos desta Lel.
 
 **Art. 10** - As cooperativas em geral, mesmo quando favoreci das pelas isenções previstas nesta Lei, estão sujeitas em qualquer tempo, à fiscalização da Secretaria das Finanças, a qual, apurando que não estão sen do respeitadas as determinações legais ou que está havendo desvirtuamento de suas finalidades estatutárias, mediante processo regular, ouvido o Departa
 

@@ -21,13 +21,13 @@ LEI N. 636 de 29 de Agtoriza o Governo d, desapro - priar greas de terras e da o
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - É autorizado o Govêrno do Estado e desapropriar áreas cultiváveis en terras próximas aos centros urbanos de consumo, e a letear terras do patrimônio estadual, cedendo-as a agricultores reconhecidamente pobres que as utilizem no plantio de cereais e outras culturas de interõsse de prodularágrafo úntco - A forma e candiçõos da entrega dos lotes serão objeto de regulamentação a cargo dá Poder Executivo.
+**Art. 1º** - É autorizado o Govêrno do Estado e desapropriar áreas cultiváveis en terras próximas aos centros urbanos de consumo, e a letear terras do patrimônio estadual, cedendo-as a agricultores reconhecidamente pobres que as utilizem no plantio de cereais e outras culturas de interõsse de prodularágrafo úntco - A forma e candiçõos da entrega dos lotes serão objeto de regulamentação a cargo dá Poder Executivo.
 
-**Art. 20** - O Govêrno, por intermédio das Sg cretarias da Agricultura, Viação e Obras Públicas e de Educa ção e Saúde, prestará assistência aos agricultores contempla dos na distribuição de que trata o artigo 12.
+**Art. 2º** - O Govêrno, por intermédio das Sg cretarias da Agricultura, Viação e Obras Públicas e de Educa ção e Saúde, prestará assistência aos agricultores contempla dos na distribuição de que trata o artigo 12.
 
-**Art. 32** - Fica autorizado o Govêrno do Estado a abrir o crédito especial de 0$ 3 000 000,00 (três milhoes de cruzeiros), ou a realizar operação de crédito até a mesma importância, se os recursos do Tesouro forem insuficientes, para atender as despesas decorrentes da presente Lei.
+**Art. 3º** - Fica autorizado o Govêrno do Estado a abrir o crédito especial de 0$ 3 000 000,00 (três milhoes de cruzeiros), ou a realizar operação de crédito até a mesma importância, se os recursos do Tesouro forem insuficientes, para atender as despesas decorrentes da presente Lei.
 
-**Art. 42** - O crédito aberto pela Presente
+**Art. 4º** - O crédito aberto pela Presente
 
 Lei terá vigência de três exercícios, revogadas as dispo
 

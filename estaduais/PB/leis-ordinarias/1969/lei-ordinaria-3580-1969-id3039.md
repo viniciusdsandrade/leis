@@ -21,8 +21,8 @@ LEI N.º 3.590 , de 21 de de 1960 rarço Roconhoce de ut111dado pública • Con
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica roconhocido de utilidade pública o Contro de Premoção Industrial da paraíba - CENPAR -com séde • fóre na cidado de João Possoa, déste Estado.
+**Art. 1º** - Fica roconhocido de utilidade pública o Contro de Premoção Industrial da paraíba - CENPAR -com séde • fóre na cidado de João Possoa, déste Estado.
 
-**Art. 28** - Esta Lei entrará en vigor na data do sua pu blicação, revogadas as disposiçõos em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pes - soa, 24 de março de 1969} 818 da Peoclamação da Republica. 1.53 ч.:3f
+**Art. 2º** - Esta Lei entrará en vigor na data do sua pu blicação, revogadas as disposiçõos em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pes - soa, 24 de março de 1969} 818 da Peoclamação da Republica. 1.53 ч.:3f
 
 PUSLICADO NO D. O DESTA DATA Em :: /

@@ -31,9 +31,9 @@ LEI Nº 782, de 12 de setembro de 1952. Institue o Prêmio Epitácio Pessoa.
 
 - 103 - for merecedor, no dia 13 de Fevereiro de cada ano, aniversário do fa- ledimento de Epitácio Pessoa.
 
-**Art. 49** - A despesa prevista nesta Lei, figurará no orçamento de 1953 e nos que lhe forem subsequentes.
+**Art. 4º** - A despesa prevista nesta Lei, figurará no orçamento de 1953 e nos que lhe forem subsequentes.
 
-**Art. 52** - O Poder Executivo regulamentará esta Lei , até o término do presente ano letivo.
+**Art. 5º** - O Poder Executivo regulamentará esta Lei , até o término do presente ano letivo.
 
 **Art. 68** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 12 de setembro de 1952; 648 da Proclamação da República.
 

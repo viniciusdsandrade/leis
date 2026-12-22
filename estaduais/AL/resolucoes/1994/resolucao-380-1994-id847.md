@@ -27,7 +27,7 @@ O Presidente da ASSEMBLEIA LEGISLATIVA faz saber que o Poder Legislativo decreta
 
 **Art. 3º** - Ao cargo de provimento em comissão de Diretor do Departamento de Pessoal da Assembléia Legislativa é assegurada Gra tificação de Representação em valor obtido mediante aplicação do multiplicador 4.0 (quatro ponto zero) incidente sobre a expressão do vencimento-base atribuída ao cargo ocupado.
 
-**Art. 49** - O Disposto nesta Resolução aplica-se aos referidos servidores, quando na inatividade, na forma do Art. 40, §§ 4º e 5º da Constituição Federal.
+**Art. 4º** - O Disposto nesta Resolução aplica-se aos referidos servidores, quando na inatividade, na forma do Art. 40, §§ 4º e 5º da Constituição Federal.
 
 **Art. 5º** - As despesas decorrentes da execução desta Resolução correrão à conta de recursos próprios consignados na lei Orçamentária.
 

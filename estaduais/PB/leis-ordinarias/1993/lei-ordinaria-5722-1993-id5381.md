@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica reconhecida de utilidade pública a Associação Evangélica de Encontro de Casais com Cristo -ASEEC des ta cidade, entidade esta com sede provisória à Av. Prefeito Osvaldo Pessoa, 416, Jaguaribe.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua publicação.
+Art. 2º - Esta Lei entrará em vigor na data de sua publicação.
 
-Art. 3Q - Revogadas as disposições em contrário.
+Art. 3º - Revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pesso a, 22 de abril de 1993; 105Q da Procl amaç ão da Repú blica.
 

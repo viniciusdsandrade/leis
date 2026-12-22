@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 490, de 02 de julho de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA Casa Civil
 
 LEI N° 490 , DE 02 DE JULHO DE 1993
@@ -27,9 +29,9 @@ f Art. 10-0 inciso V do art. 2Q da Lei nQ 355, de 27 de dezembro de 1991, passa 
 
 V - Presidente da Fundação de Amparo ao Menor Carente e Ação Social de Rondônia".
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 Palácio do Governo do Estado de Rondo
 

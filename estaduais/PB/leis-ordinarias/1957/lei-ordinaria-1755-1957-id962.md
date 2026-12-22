@@ -21,10 +21,10 @@ LEI N° 1.755, DE 16 DE OUTUBRO DE 1957. ceiçao.
 
 O Presidente da Assembléia faz saber que o Poder Legisla tivo do Estado decreta e promilga a seguinte Leis
 
-**Art. 18** - Fica concedido à Sociedade Artística Educadora de Conceição, um auxflio de l; 450.000,00 (quatrocentos e cinquenta mil cruzeiros), com vigência en três (3) exercícios, destinado à constry ção de sua séden
+**Art. 1º** - Fica concedido à Sociedade Artística Educadora de Conceição, um auxflio de l; 450.000,00 (quatrocentos e cinquenta mil cruzeiros), com vigência en três (3) exercícios, destinado à constry ção de sua séden
 
-**Art. 28** - Para ocorrer às despesas criadas no artigo terior, fica o Govêrno do Estado autorizado a abrir pela Secretaria de Educação e Cultura, no corrente exercício, o crédito especial œ$ 150.000,00 (cento e cinquenta n1l cruzeiros).
+**Art. 2º** - Para ocorrer às despesas criadas no artigo terior, fica o Govêrno do Estado autorizado a abrir pela Secretaria de Educação e Cultura, no corrente exercício, o crédito especial œ$ 150.000,00 (cento e cinquenta n1l cruzeiros).
 
-**Art. 30** - Os orçamentos futuros consignarão em parcelas a importância restante do auxilio concedido pelo art. 18.
+**Art. 3º** - Os orçamentos futuros consignarão em parcelas a importância restante do auxilio concedido pelo art. 18.
 
-**Art. 40** - Esta lei entrara em vigor na data de sua publi cação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 16 de Outubro de 1957. PRESIDENTE ~ e seim ¿ dumpreen 18 SECRETARIO inopio Quenico de Oucios 20 SECRETÁRIO
+**Art. 4º** - Esta lei entrara em vigor na data de sua publi cação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 16 de Outubro de 1957. PRESIDENTE ~ e seim ¿ dumpreen 18 SECRETARIO inopio Quenico de Oucios 20 SECRETÁRIO

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 517, de 08 de outubro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA
 
 LEI NQ 517 , DE 08 DE OUTUBRO DE 1993
@@ -23,11 +25,11 @@ alienar, mediante doação , bem imóvel do Estado de Ron dônia, situado na zon
 
 0 GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executivo auto
+**Art. 1º** - Fica o Poder Executivo auto
 
 rizado a alienar, mediante doação, bem imóvel do Estado de Rondônia, em fa vor da Associação dos Criadores do Estado de Rondônia.
 
-Art. 2Q - O bem imóvel de que trata o
+Art. 2º - O bem imóvel de que trata o
 
 art. 1Q desta Lei, denominado Parque de Exposição dos Tanques, situado na zona urbana de Porto Velho, sito a Avenida Lauro Sodré, com área de 25.0437 ha (vinte e cinco hectares, quatro ares e trinta e sete centiares) e perímetro de 2.251,45 m (dois mil, duzentos e cinqüenta e um metros e quarenta e cinco centímetros)., tem as seguintes divisas; começa no ponto P 05A localizado na divisa da área do Ministério da Aeronáutica a 44,56 m do cruzamento da Estrada do Belmont com Av. Laudo Sodré, e daí segue com azimute verdadeiro de 178°56,16" (cento e setenta e oito graus, cinqüenta e seis minutos e dezesseis segundos), na distância de 59,34 m (cinqüenta e nove metros e trinta e quatro centímetros), até o ponto P 05; daí segue com azimute verdadeiro de 111°37,0011 (cento e onze graus, trinta e sete mi nutos e zero segundo), na distância de 5,18 m (cinco metros e dezoito cen tímetros) , até o ponto P 04; daí segue com azimute verdadeiro de 187°05'42" (cento e oitenta e sete graus, cinco minutos e quarenta e dois segundos) , na distância de 163,14 m (cento e sessenta e três metros e quatorze centí
 
@@ -49,11 +51,11 @@ ve minutos e quarenta e um segundos), na distância de 78,20 m(setenta e oi to m
 
 GOVERNO DO ESTADO DE RONDÔNIA
 
-Art. 4Q - A Procuradoria Geral do Esta do adotará as medidas necessárias ao cumprimento da presente Lei, no que se refere à transferência do respectivo imóvel perante os Cartórios compe tentes.
+Art. 4º - A Procuradoria Geral do Esta do adotará as medidas necessárias ao cumprimento da presente Lei, no que se refere à transferência do respectivo imóvel perante os Cartórios compe tentes.
 
-Art. 5Q - Esta Lei entra em vigor na data de sua publicação
+Art. 5º - Esta Lei entra em vigor na data de sua publicação
 
-**Art. 69** - Revogam-se as disposições em contrário.
+**Art. 6º** - Revogam-se as disposições em contrário.
 
 Palácio do Governo do Estado de Rondo nia, em 08 de outubro de 1993, 1053 da República.
 

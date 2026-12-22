@@ -21,7 +21,7 @@ LEI N.° 4.223 , de 15 de janeiro Reconhece de Utilidade Pú blica o Centro de E
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecido de utilidade pública o Cen tro de Estudos "Dr. Antônio Pereira de Almeida", nesta Cidade de João Pessoa.
+**Art. 1º** - Fica reconhecido de utilidade pública o Cen tro de Estudos "Dr. Antônio Pereira de Almeida", nesta Cidade de João Pessoa.
 
 **Art. 2** - Esta Le1 entrarã em vigor na data de sua publicação, re- \*' vogadas as disposições em contrãrio. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, de 1981; 93° da Proclamação da República, 15 de janeiro ( Tarcísio de Miranda Burity ) GOVERNADOR ( Ananias Pordeus Gadelha ) SECRETÁRIO DO INTERIOR E JUSTIÇA
 

@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 #### Capítulo I Natureza, Finalidade e Composição
 
-**Art. 10** - A Procuradoria Geral do Estado é órgão de representação dêste em Juizo e de consultoria jurídica do Poder Exe cutivo.
+**Art. 1º** - A Procuradoria Geral do Estado é órgão de representação dêste em Juizo e de consultoria jurídica do Poder Exe cutivo.
 
-**Art. 22** - Compete à Procuradoria Geral do Estado:
+**Art. 2º** - Compete à Procuradoria Geral do Estado:
 
 I - patrocinar, em Juízo, os interêsses do Estado, sem pre que éste figure como autor, réu, assistente, oponente ou inte - ressado;
 
@@ -53,7 +53,7 @@ IV - Procuradoria do Domínio do Estado.
 
 #### Capítulo II Procurador Geral do Estado
 
-**Art. 42** - O Procurador Geral do Estado é o responsável pela Chefia, coordenação e contrôle dos órgãos enumerados no artigo 32, sendo nomeado en comissão pelo Chefe do Poder Executivo, ao qual é subordinado diretamente, e escolhido dentre brasilei ros graduados em direito, de notório mérito profissional, ilibada repu tação e con seis anos, pelo menos, de prática forense.
+**Art. 4º** - O Procurador Geral do Estado é o responsável pela Chefia, coordenação e contrôle dos órgãos enumerados no artigo 32, sendo nomeado en comissão pelo Chefe do Poder Executivo, ao qual é subordinado diretamente, e escolhido dentre brasilei ros graduados em direito, de notório mérito profissional, ilibada repu tação e con seis anos, pelo menos, de prática forense.
 
 **Art. 5°** - Compete ao Procurador Geral do Estado:
 
@@ -87,7 +87,7 @@ XIII - adotar quaisquer outras providências técnicas e edministrativas inerent
 
 #### Capítulo III Procuradoria da Fazenda
 
-**Art. 62** - A Procuradoria da Fazenda é órgão espécí- fico de consultoria e contencioso em matéria relacionada com os in terêsses da Fazenda do Estado, podendo exercer outras atribuições que lhe sejam delegadas pelo Procurador Geral do Estado.
+**Art. 6º** - A Procuradoria da Fazenda é órgão espécí- fico de consultoria e contencioso em matéria relacionada com os in terêsses da Fazenda do Estado, podendo exercer outras atribuições que lhe sejam delegadas pelo Procurador Geral do Estado.
 
 **Art. 7º** - Integram a Procuradoria da Fazenda os Procuradores da Fazenda do Estado, assim distribuídos:
 
@@ -101,9 +101,9 @@ III - 1 (um) em Patos, exercendo atribuições na 51. Região Fiscal;
 
 IV - 1 (um) em Sousa, exercendo atribuições na 61. Região Fiscal.
 
-**Art. 82** - A Procuradoria da Fazenda é dirigida por am Procurador Chefe, designado entre os seus Procuradores, pelo Governador do Estado, mediante proposta do Procurador Geral do Es tado.
+**Art. 8º** - A Procuradoria da Fazenda é dirigida por am Procurador Chefe, designado entre os seus Procuradores, pelo Governador do Estado, mediante proposta do Procurador Geral do Es tado.
 
-**Art. 98** - Compete ao Procurador Chefe exercer, no âmbito da Procuradoria da Fazenda, as funções de chefia, coordena ção e contrôle, de acôrdo com as atribuições que lhe forem delega das pelo Procurador Geral do Estado, cabendo-lhe, também, transfe rí-las aos Promotores de Justiça, para acompanhamento de feitos judiciais nas comarcas do interior.
+**Art. 9º** - Compete ao Procurador Chefe exercer, no âmbito da Procuradoria da Fazenda, as funções de chefia, coordena ção e contrôle, de acôrdo com as atribuições que lhe forem delega das pelo Procurador Geral do Estado, cabendo-lhe, também, transfe rí-las aos Promotores de Justiça, para acompanhamento de feitos judiciais nas comarcas do interior.
 
 **Art. 10** - Compete aos Procuradores/ da Fazenda:
 

@@ -121,7 +121,7 @@ III - auditoria operacional;
 
 IV - auditoria especial. CAPITULO II DOS PRAZOS
 
-**Art. 60** - As prestações e tomadas de con tas dos órgãos da Administração Direta e Indireta do Poder Execu tivo serão encaminhadas à Auditoria-Geral pelos seus respectivos titulares, para exame e pronunciamento, nos seguintes prazos:
+**Art. 6º** - As prestações e tomadas de con tas dos órgãos da Administração Direta e Indireta do Poder Execu tivo serão encaminhadas à Auditoria-Geral pelos seus respectivos titulares, para exame e pronunciamento, nos seguintes prazos:
 
 I - até o dia 15 do mês subseqüente ao en cerramento do exercício social, para as Secretarias de Estado, Au tarquias, Fundações e Fundos Especiais;
 
@@ -149,17 +149,17 @@ VI - substituição ou falecimento de respon sáveis pela guarda do material e d
 
 #### CAPÍTULO III DOS CERTIFICADOS
 
-**Art. 79** - O certificado de Auditoria so bre as contas dos agentes responsáveis pela Administração Direta e Indireta do Poder Executivo sera pleno, restrito ou irregular.
+**Art. 7º** - O certificado de Auditoria so bre as contas dos agentes responsáveis pela Administração Direta e Indireta do Poder Executivo sera pleno, restrito ou irregular.
 
 **§ 1º** - O Certificado de Auditoria será pleno quando for constatada a regular aplicação do erário e do patrimônio público. $ 20 - O Certificado será restrito quan do forem constatadas deficiências, falhas e omissões na gestão da coisa pública.
 
 **§ 30** - O Certificado será irregular quan do forem constatados atos ilícitos que possam causar prejuízo ao tesouro Estadual e quando o gestor for reincidente no descumpri mento das normas que regem as Finanças Públicas.
 
-**Art. 89** - Os Certificados de Auditoria se uditores do quadro da Auditoria-Geral do Po rão elaborados damente designados pelo Auditor-Geral, com ba der Executivo, de se na execução dos programas de auditoria, serão subscritos pelos mesmos e aprovado pelo titular da Pasta.
+**Art. 8º** - Os Certificados de Auditoria se uditores do quadro da Auditoria-Geral do Po rão elaborados damente designados pelo Auditor-Geral, com ba der Executivo, de se na execução dos programas de auditoria, serão subscritos pelos mesmos e aprovado pelo titular da Pasta.
 
 **Parágrafo único** - Até o preenchimento das vagas de que trata o Anexo I a esta Lei Complementar, fica auto rizado o Auditor-Geral a designar, a título provisório, técnicos habilitados da Auditoria-Geral para as funções previstas no "ca put" deste artigo.
 
-**Art. 99** - Os titulares da Administração Direta e Indireta do Poder Executivo comunicarão, de forma expres sa, ao Auditor-Geral, no prazo de que este estabelecer, as provi
+**Art. 9º** - Os titulares da Administração Direta e Indireta do Poder Executivo comunicarão, de forma expres sa, ao Auditor-Geral, no prazo de que este estabelecer, as provi
 
 06. Gabinete do Govemador dências adotadas no sentido de ajustar as irregularidades aponta das, sob pena de responsabilidade.
 

@@ -21,13 +21,13 @@ LEI N. 82.150, de 10 de Setembro Cria o municipio ... (VETADO) de Tavares e dá 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Lei:
 
-**Art. 19** - É criado o município de Tavares, com séde na atual vila do mesmo nome, que fica elevada à categoria de cidade.
+**Art. 1º** - É criado o município de Tavares, com séde na atual vila do mesmo nome, que fica elevada à categoria de cidade.
 
 **Parágrafo único** - O município de Tavares, constituido pelos territórios do distrito de idêntica denominação e do distrito de Jurú, terá os mesmos limites que a êstes foram estabelecidos pela
 
 Lei n° 1.198, de 2 de Abril de 1955, que "Fixa a Divisão Administrativa e Judiciária do Estado".
 
-**Art. 22** - Inquanto não se verificarem as eleições para Prefeito, Vice-Prefeito e Vereadores, o Poder Executivo do novo município será exercido por un Prefeito nomeado pelo Governador do Estado, o qual, além das atribuições previstas em lei, elaborará o Orçamento e expedirá Decretos-Leis "ad-referendum" da Câmara Municipal.
+**Art. 2º** - Inquanto não se verificarem as eleições para Prefeito, Vice-Prefeito e Vereadores, o Poder Executivo do novo município será exercido por un Prefeito nomeado pelo Governador do Estado, o qual, além das atribuições previstas em lei, elaborará o Orçamento e expedirá Decretos-Leis "ad-referendum" da Câmara Municipal.
 
 **Art. 3º** - As eleições para Prefeito, Vice-Prefeito e Vereadores realizar-se-ao em data designada pelo Tribunal Regional I leitoral, de acôrdo com a Legislação em vigor.
 
@@ -37,15 +37,15 @@ PUDICADO NO LO. Em/1 / 9 11959
 
 - 2 -
 
-**Art. 48** - ... (VSTADO).
+**Art. 4º** - ... (VSTADO).
 
-**Art. 58** - ... (VETADO).
+**Art. 5º** - ... (VETADO).
 
-**Art. 62** - ... (VETADO).
+**Art. 6º** - ... (VETADO).
 
 **Art. 7º** - Fica extinto o Sub-Comissariado de Polícia do ex-Distrito de Tavares, com os respectivos suplentes, na forma da lei vigente, permanecendo o Sub-Comissariado do Distrito de Jurú, ora incorporado ao novo Município.
 
-**Art. 89** - Para ocorrer às despesas com a execução da presente Lei, fica o Poder Executivo autorizado a abrir un crédito especial até a importância de C) 300.000,00 (trezentos mil cruzeiros).
+**Art. 8º** - Para ocorrer às despesas com a execução da presente Lei, fica o Poder Executivo autorizado a abrir un crédito especial até a importância de C) 300.000,00 (trezentos mil cruzeiros).
 
 **Art. 9º** - ista Lei entrará em vigor no dia 15 de novembro do corrente ano, quando terá lugar a instalação do mu nicípio, ... (VETADO) do Comissariado ... (VETADO) revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de setembro de 1959; 712 da Proclamação da Repúbli ca• Iné firmamos a fina
 

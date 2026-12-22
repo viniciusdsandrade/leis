@@ -21,9 +21,9 @@ LEI N.° 4.478 junho Dá denominação a trecho de Estrada de Rodagem, e dá out
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica denominado ANTONIO GENTIL DE AMORIM, o trecho Guarabira - Café do Vento, da Rodovia PB - 055.
+**Art. 1º** - Fica denominado ANTONIO GENTIL DE AMORIM, o trecho Guarabira - Café do Vento, da Rodovia PB - 055.
 
-**Art. 22** - Revogam-se às disposições em contrário, esta
+**Art. 2º** - Revogam-se às disposições em contrário, esta
 
 Lei entrara em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, de junho de 1983; 95º da Proclamação da República.
 

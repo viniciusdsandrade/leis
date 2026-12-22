@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica reconhecida de utilidade pública a Associação Beneficente dos Moradores do Vale Gramame, com sede e foro no Sítio Gramame, do Município de João Pessoa, deste Estado, fundada em 10 de novembro de 1992.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua publicação.
+Art. 2º - Esta Lei entrará em vigor na data de sua publicação.
 
 Art. JQ - Ficam revogadas as disposições em centrá- rio.
 

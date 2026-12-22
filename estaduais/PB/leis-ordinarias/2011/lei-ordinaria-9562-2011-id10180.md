@@ -29,9 +29,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica instituído no âmbito do Estado da Paraíba o Dia do Desporto Adaptado, a ser comemorado anualmente, no dia 24 de outubro.
+**Art. 1º** Fica instituído no âmbito do Estado da Paraíba o Dia do Desporto Adaptado, a ser comemorado anualmente, no dia 24 de outubro.
 
-**Art. 20** Esta Lei entra em vigor na data de sua publicação,
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação,
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de dezembro , de 2011; 1230 da Proclamação da República,
 

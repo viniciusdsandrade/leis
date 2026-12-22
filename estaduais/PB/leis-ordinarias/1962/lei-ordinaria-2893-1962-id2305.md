@@ -21,15 +21,15 @@ LEI N.° 2.893 , de 2 de de 19 62 Agosto Cria o Colégio Estadual de Cabedelo e 
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica, neste Estado, criado o Colégio Es tadual de Cabedelo, situado na cidade do mesmo nome.
+**Art. 1º** - Fica, neste Estado, criado o Colégio Es tadual de Cabedelo, situado na cidade do mesmo nome.
 
-**Art. 22** - Fica autorizado o Govêrno a construir o edifício para sua instalação.
+**Art. 2º** - Fica autorizado o Govêrno a construir o edifício para sua instalação.
 
 **Parágrafo único** - Enquanto não dispõe de instalação própria, poderá o Colégio Estadual de Cabedelo, funcionar em imóvel público ou privado, cedido ou alugado.
 
 **Art. 3º** - O Govêrno do Estado providenciará o s meios necessários a que o Educandário entre em pleno funciona - mento, a partir de 1963.
 
-**Art. 48** - Ficam criado vinte (20) cargos de cate dráticos, Padrão "S", ... (VETADO) e correspondentes às diver - sas cadeiras, devendo tais nomeações ser feitas à medida que as mesmas funcionem.
+**Art. 4º** - Ficam criado vinte (20) cargos de cate dráticos, Padrão "S", ... (VETADO) e correspondentes às diver - sas cadeiras, devendo tais nomeações ser feitas à medida que as mesmas funcionem.
 
 **§ 18** - Para o ato de nomeação, serão exigidos dos candidatos os requisitos na Lei Orgância do Ensino Secundário.
 
@@ -41,17 +41,17 @@ PUBLICADO NO D. OFICIAL DESTA DATA 17 62 Em\_
 
 **§ 32** - Pode o Govêrno do Estado, tratando-se de turmas suplementares, contratar professores em regime de " pro-laboreiại
 
-**Art. 58** - O corpo administrativo compor-se - á de um Diretor, cargo em comissão, padrão "I"; de um Secretá rio, padrão "R"; de um Bibliotecário, padrão "M"; de um Ar quivista, padrão "M"; cargos isolados de provimento efetivo.
+**Art. 5º** - O corpo administrativo compor-se - á de um Diretor, cargo em comissão, padrão "I"; de um Secretá rio, padrão "R"; de um Bibliotecário, padrão "M"; de um Ar quivista, padrão "M"; cargos isolados de provimento efetivo.
 
 **§ 10** - As nomeações em caráter efetivo, depen derão das condições específicas dos candidatos.
 
 **§ 2º** - Os demais funcionários imprescindíveis serão aproveitados dos Quadros do Funcionalismo Público Esta dual.
 
-**Art. 68** - O Colégio Estadual de Cabedelo, será inteiramente gratúito, não sendo permitida a cobrança de ta xas .
+**Art. 6º** - O Colégio Estadual de Cabedelo, será inteiramente gratúito, não sendo permitida a cobrança de ta xas .
 
-**Art. 78** - Está o Govêrno do Estado autorizad o a abrir o crédito especial até a importância de Cr 30.000.000,00 (trinta milhões de cruzeiros) necessários às despesas decorrentes da execução da presente Lei e relativa à construção e manuten - ção .
+**Art. 7º** - Está o Govêrno do Estado autorizad o a abrir o crédito especial até a importância de Cr 30.000.000,00 (trinta milhões de cruzeiros) necessários às despesas decorrentes da execução da presente Lei e relativa à construção e manuten - ção .
 
-**Art. 82** - Para melhor alcançar o objetivo con tido na presente Lei, o Govêrno do Estado poderá assinar a côrdos e convênios com as Repartições Públicas Federais e Mu nicipais, com Autarquias, ou com entidades privadas, principalmente, com a Diretoria do Ensino Secundário e com o Insti tuto Nacional de Estudos Pedagógicos.
+**Art. 8º** - Para melhor alcançar o objetivo con tido na presente Lei, o Govêrno do Estado poderá assinar a côrdos e convênios com as Repartições Públicas Federais e Mu nicipais, com Autarquias, ou com entidades privadas, principalmente, com a Diretoria do Ensino Secundário e com o Insti tuto Nacional de Estudos Pedagógicos.
 
 **Art. 9º** - Funcionará anexo ao Colégio Estadual
 

@@ -31,7 +31,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 Pa rágrafo UDlCO. O dia ora instituído passará a constar no calendário oficial de datas e eventos do Estado da Paraíba.
 
-**Art. 26** VETADO
+**Art. 2º** VETADO
 
 **Art. 3°** Esta Lei entra em vigor na data de sua publicação.
 

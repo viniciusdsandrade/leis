@@ -23,10 +23,10 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 Art. 1e - Fica o Poder Executivo autorizado a firmar acor do com o Govêrno da União, através do Ministério da Agrioultura ou de seus órgãos, para a execução de trabalhos destinados à uniformização das fibras de algodão arbóreo e herbáceo.
 
-**Art. 20** - É também autorizado a adquirir Fazendas para serviços experimentais e de multiplicação de sementes nas zonas da caatinga e do sertão.
+**Art. 2º** - É também autorizado a adquirir Fazendas para serviços experimentais e de multiplicação de sementes nas zonas da caatinga e do sertão.
 
-**Art. 30** - Para ocorrer as despesas decorrentes das autori zações concedidas na presente Lei, fica o Govêrno do Estado autorizado a abrir, na Secretaria da Agricultura, Indústria e Comércio, o crédito especial de @ 7.000.000,00 (sete milhões de cruzeiros), con vigência para dois (2) exercícios, sendo @$ 5.000.000,00 (cinco m1 - lhões de cruzeiros) para part1c1pação do acôrdo e 0$ 2.000.000,00(dg 1s milhões de cruzeiros) para aquisição e instalação des Fazendas;
+**Art. 3º** - Para ocorrer as despesas decorrentes das autori zações concedidas na presente Lei, fica o Govêrno do Estado autorizado a abrir, na Secretaria da Agricultura, Indústria e Comércio, o crédito especial de @ 7.000.000,00 (sete milhões de cruzeiros), con vigência para dois (2) exercícios, sendo @$ 5.000.000,00 (cinco m1 - lhões de cruzeiros) para part1c1pação do acôrdo e 0$ 2.000.000,00(dg 1s milhões de cruzeiros) para aquisição e instalação des Fazendas;
 
 Art. 4e - Constituem recursos para atender ao crédito a - berto, economias feitas nas verbas da Secretarla da Agricultura, com a transferência de obrigações para o serviço do acôrdo firmado e rg dução em outras despesas ordinárias.
 
-**Art. 59** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa , 27 de abril de 1957, 690 da Proclamação da República.
+**Art. 5º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa , 27 de abril de 1957, 690 da Proclamação da República.

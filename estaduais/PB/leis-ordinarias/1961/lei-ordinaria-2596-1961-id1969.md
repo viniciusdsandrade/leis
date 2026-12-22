@@ -21,7 +21,7 @@ LEI N. 2.596 da 8 de Novembro de 19 61 Autoriza o Govêrno do Estado a rédito d
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêro do Estado autorizado a abrir crédito especial de ($ 800.000,00 (oitocentos mil cruzeiros) para a construção do prédio destinado à Coletoria Estadual de Itaporanga.
+**Art. 1º** - Fica o Govêro do Estado autorizado a abrir crédito especial de ($ 800.000,00 (oitocentos mil cruzeiros) para a construção do prédio destinado à Coletoria Estadual de Itaporanga.
 
 **Art. 2º** - O presente crédito terá vigência em dois exercí cios financeiros.
 

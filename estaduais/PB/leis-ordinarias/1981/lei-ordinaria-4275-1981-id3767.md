@@ -27,9 +27,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - Os recursos do empréstimo referido no artigo anterior serão destinados à cobertura de despesas da CAGEPA, decorrentes da execução em operação de sistema de abastecimento de água e esgotos sa nitários do Estado da Paraíba, devendo ser repassados através de aumento do capital da Empresa.
 
-**Art. 38** - As condições do empréstimo, no que diz respeito ao desembolso, prazos de carência e amortização e forma de pagamento, serão negociadas entre o Governo do Estado e o Banco do Estado da Paraíba, segundo as normas do Banco Nacional da Habitação.
+**Art. 3º** - As condições do empréstimo, no que diz respeito ao desembolso, prazos de carência e amortização e forma de pagamento, serão negociadas entre o Governo do Estado e o Banco do Estado da Paraíba, segundo as normas do Banco Nacional da Habitação.
 
-**Art. 49** - Para utilização dos recursos nas finalidades previstas nesta Lei, o Poder Executivo fica autorizado a promover a aber tura dos créditos adicionais que se fizerem necessários à execução das despesas.
+**Art. 4º** - Para utilização dos recursos nas finalidades previstas nesta Lei, o Poder Executivo fica autorizado a promover a aber tura dos créditos adicionais que se fizerem necessários à execução das despesas.
 
 F1. 2.
 

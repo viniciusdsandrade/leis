@@ -25,7 +25,7 @@ Reconhece de Utilidade Pública Estadual a Associação de Trabalho em Educaçã
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo dcerct.a e eu sanciono a seguinte Lei:
 
-Art 10 Fica reconhecida de Utilidade Pública Estadual a Associação de Trabalho em Educação, Intervenção e Ações Solidárias - ASTEIAS, localizada no Municíp io de João Pessoa, neste Estado.
+Art 1º Fica reconhecida de Utilidade Pública Estadual a Associação de Trabalho em Educação, Intervenção e Ações Solidárias - ASTEIAS, localizada no Municíp io de João Pessoa, neste Estado.
 
 Art 2" Esta Le i entrará em vigor na data de sua publicação.
 

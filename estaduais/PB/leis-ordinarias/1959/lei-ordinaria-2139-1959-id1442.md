@@ -21,10 +21,10 @@ LEI N. °2.139, DE 5 DE JUNHO DE 1959 . Eleva pensão.
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica elevada para li 2.000,00 (dola mil cruseiros) e pensão de 1l100 Alcêntare Viana, viúva do ex-servidor público Pedro de Alcântara.
+**Art. 1º** - Fica elevada para li 2.000,00 (dola mil cruseiros) e pensão de 1l100 Alcêntare Viana, viúva do ex-servidor público Pedro de Alcântara.
 
-**Art. 28** - P1o2 aberto o crédito de 1$ 10.806,00 (des nil e oitocentos cruseiros) para atender no presente axaz efeio à despesa correspondente.
+**Art. 2º** - P1o2 aberto o crédito de 1$ 10.806,00 (des nil e oitocentos cruseiros) para atender no presente axaz efeio à despesa correspondente.
 
-**Art. 30** - Esta Lei entraré en vigor na datado sua publicação, rorogadas as disposições en contrário. Pago de Assembléla Lagialetiva do Estado da fa raíba, 5 de Junho de 1959. PRESIDENT pri luente SECRETÄRII Інакоргові za 2ª SECRETARIO
+**Art. 3º** - Esta Lei entraré en vigor na datado sua publicação, rorogadas as disposições en contrário. Pago de Assembléla Lagialetiva do Estado da fa raíba, 5 de Junho de 1959. PRESIDENT pri luente SECRETÄRII Інакоргові za 2ª SECRETARIO
 
 PUBLIÇADO NO D.6. SEMBLEAD DATA O Em /16/ 6/1959

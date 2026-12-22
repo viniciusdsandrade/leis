@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 347, de 14 de agosto de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 asFA.oI» JllAfIi ASfDaLEIA LEG/SLAT/VA
 
 DECRETO LEGISLATIVO N° 347 DE 14 DE AGOSTO DE 2012
@@ -23,11 +25,11 @@ o PRESIDENTE DA ASSKMBLEIA LEGISLA TIV A DO EST ADO DO PlAut F~ saber que 0 Pode
 
 DECRETO LEGISLATIVO
 
-**Art. 10** Fica atribuido 0 Titulo de Cidadao Piauiense ao Ministro Marcelo Bezerra Crivella.
+**Art. 1º** Fica atribuido 0 Titulo de Cidadao Piauiense ao Ministro Marcelo Bezerra Crivella.
 
 **Art. 2°** A entrega da bonraria sera feita em Sessao Selene da Assembleia Legislativa do Estado do Piaui.
 
-**Art. 30** Este Decreto Legislative entra em vigor na data de sua publicacao.
+**Art. 3º** Este Decreto Legislative entra em vigor na data de sua publicacao.
 
 PAL4CIOPETRONIOPORTELA, em Teresina (PI), 14 de agosto de 2012.
 

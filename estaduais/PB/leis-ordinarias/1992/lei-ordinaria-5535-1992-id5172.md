@@ -23,7 +23,7 @@ Acrescenta incisos e parágrafos ao art. 50 da Lei no 5.122, de 27 de janeiro de
 
 O GOV ERN ADO R DO ESTA DO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 10** - Ficam acrescentados ao art. 50 da Lei no 5.122, de 27 de janeiro de 1989, os incisos VIII, IX e os parágrafos 10 e 11, com a seguinte redação:
+**Art. 1º** - Ficam acrescentados ao art. 50 da Lei no 5.122, de 27 de janeiro de 1989, os incisos VIII, IX e os parágrafos 10 e 11, com a seguinte redação:
 
 "Art. 50 - ........................................ .. .
 
@@ -47,7 +47,7 @@ II - usuário final, a pessoa física ou jurídica que adquira sob encomenda o i
 
 **§ 11** - as mercadorias referidas no inciso IX deverão retornar ao estabeleciment o de origem no prazo de 180 e oit ent a) dia s, con tad os da (ce nto data das respectivas saídas, gáv el por igu al pra zo, a cri pro rro - tério da Secretaria das Finanç as."
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAfBA, em João Pessoa, 07 de janeiro de 1992; 1040 da Pro clamação da República.
 

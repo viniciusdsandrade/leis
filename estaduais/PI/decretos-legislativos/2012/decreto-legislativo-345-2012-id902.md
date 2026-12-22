@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 345, de 03 de julho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 &TADO /JIONA 1 ASSEMlUEiA. LEG/SLAT/VA
 
 DECRETO LEGISLATIVO N° 345 DE 3 DE JULHO DE 2012
@@ -23,9 +25,9 @@ o PRE IDENTE DA A EMBLEIA LEGI LATIY A DO E~TADO DO PIAUi Faco saber que 0 Poder
 
 DECRETO LEG! LATJVO
 
-**Art. 10** Fica aprovada a indicacao do nome de Maria amana de Carvalho eri para compor 0 Colendo Con elho Estadual de Educacao. na qualidade de uplente.
+**Art. 1º** Fica aprovada a indicacao do nome de Maria amana de Carvalho eri para compor 0 Colendo Con elho Estadual de Educacao. na qualidade de uplente.
 
-**Art. 20** Este Decreto Legislativo entra em vigor na data de sua publicacao,
+**Art. 2º** Este Decreto Legislativo entra em vigor na data de sua publicacao,
 
 PALACIO PETRO '10 PORTELA, em Teresina (PI), 3 dejulho de 2012.
 

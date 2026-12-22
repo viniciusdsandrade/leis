@@ -27,11 +27,11 @@ Art. lQ - Os vencimentos dos cargos efetivos da Secretaria do Tribunal de Justi�
 
 Parágrafo Onico - O reajuste de que trata esse artigo incidirá sobre todas as vantagens percebidas pelo servidor.
 
-Art. 2Q - ~ concedido aos servidores de que trata o artigo anterior, no mês de outubro de 1993, a titulo de adiantamento, um abono da ordem de cem por cento (100%) do respectivo vencimento.
+Art. 2º - ~ concedido aos servidores de que trata o artigo anterior, no mês de outubro de 1993, a titulo de adiantamento, um abono da ordem de cem por cento (100%) do respectivo vencimento.
 
-Art. 3Q - Os vencimentos dos cargos em comissão e funções de confiança são reajustados, a partir de lQ de outubro de 1993, em oitenta e seis virgula treze por cento (86,13%), pagos em duas parcelas iguais, não cumulativas, nos meses de outubro e novembro de 1993.
+Art. 3º - Os vencimentos dos cargos em comissão e funções de confiança são reajustados, a partir de lQ de outubro de 1993, em oitenta e seis virgula treze por cento (86,13%), pagos em duas parcelas iguais, não cumulativas, nos meses de outubro e novembro de 1993.
 
-Art. 4Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 4º - Esta Lei entra em vigor na data de sua publicação.
 
 CAE/nvs
 

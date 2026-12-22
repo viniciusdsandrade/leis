@@ -19,7 +19,7 @@ GOVERNO DA PARAÍBA de 1955 LE N.1.350, de 28 de novembro Concede auxilio a Casa
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte Lei:
 
-**Art. 18** - É concedido o auxílio de cento e cin quenta m11 cruzeiros ($ 150.000,00), à Casa do Calvario para aM pliação de suas instalações, ficando o Poder Executivo autoriza do a abrir o necessário crédito especial.
+**Art. 1º** - É concedido o auxílio de cento e cin quenta m11 cruzeiros ($ 150.000,00), à Casa do Calvario para aM pliação de suas instalações, ficando o Poder Executivo autoriza do a abrir o necessário crédito especial.
 
 **Art. 2°** - Revogam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba, • João Pessoa, 28 de novembro de 1955, 678 da Proclamação da Repu blica. твито на
 

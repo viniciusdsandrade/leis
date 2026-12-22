@@ -21,9 +21,9 @@ LEI N.° 4.551 de 19 83 Dezembro Cria o Fundo Especial do Poder Judiciário e d�
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica criado um fundo de natureza contabil, denominado FUNDO ESPECIAL DO PODER JUDICIARIO (F.E.P.J.), administrado por um Colegiado composto dos seguintes membros do Tribunal de Justiça do Estado: Presidente, Vice-Presidente e Corregedor Geral. Parágrafo Unico - Os administradores do Fundo não per ceberão qualquer remuneração ou vantagens pelos trabalhos prestados.
+**Art. 1º** - Fica criado um fundo de natureza contabil, denominado FUNDO ESPECIAL DO PODER JUDICIARIO (F.E.P.J.), administrado por um Colegiado composto dos seguintes membros do Tribunal de Justiça do Estado: Presidente, Vice-Presidente e Corregedor Geral. Parágrafo Unico - Os administradores do Fundo não per ceberão qualquer remuneração ou vantagens pelos trabalhos prestados.
 
-**Art. 29** - O Fundo é destinado a prover recursos para o atendimento de despesas eventuais e aparelhamento do Poder Judiciário, como reforço das respectivas verbas.
+**Art. 2º** - O Fundo é destinado a prover recursos para o atendimento de despesas eventuais e aparelhamento do Poder Judiciário, como reforço das respectivas verbas.
 
 **Art. 39** - Constituem recursos para o Fundo:
 

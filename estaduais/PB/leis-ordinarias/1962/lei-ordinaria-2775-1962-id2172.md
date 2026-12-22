@@ -21,11 +21,11 @@ LEI N.° 2.775 , de 18 de de 19 62 Janeiro Cria, no Município de Pombal, o Dis 
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinta Lei :
 
-**Art. 12** - Fica criado no Município de Pombal, o Dig trito de Cajazeirinha.
+**Art. 1º** - Fica criado no Município de Pombal, o Dig trito de Cajazeirinha.
 
 **Parágrafo único** - O Distrito ora criado terá os se guintes limites: Ao Norte, a partir da Propriedade S.José do Rio Pi ancó, seguindo para o Barracão de Cícero Piauí, a passar no Tora do de João Vicente, saindo da Rodagem que ven de Corenas, segue na rodagem até a propriedade Caetano de Chesstavan Anaro, frente até o Jatobá dos Peixotos; Ao Nascente, com o Município de Condado; Ao Sul, com o Lunicípio de Catingueira e Piancó; Ao Poente, pelo Rio Piancó até o Município de Core mas .
 
-**Art. 20** - Revogadas as disposições en contrário , esta Lei entrará em vicor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João
+**Art. 2º** - Revogadas as disposições en contrário , esta Lei entrará em vicor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João
 
 3112= .962
 

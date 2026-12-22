@@ -21,25 +21,25 @@ LEI N.° 3.859 Reajusta os valores de Vencimentos do Quadro de Pessoal da Assemb
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Os valores de vencimentos correspondentes aos cargos integrantes do Grupo-Direção e Assessoramento Superiores, do Grupo-Atividades de Apoio Administrativo, e do Grupo-Serviços Au xiliares do Quadro de Pessoal da Secretaria da Assembléia Legislati va ficam reajustados, respectivamente, na conformidade do que dispõem os Anexos I, II e III desta Lei.
+**Art. 1º** - Os valores de vencimentos correspondentes aos cargos integrantes do Grupo-Direção e Assessoramento Superiores, do Grupo-Atividades de Apoio Administrativo, e do Grupo-Serviços Au xiliares do Quadro de Pessoal da Secretaria da Assembléia Legislati va ficam reajustados, respectivamente, na conformidade do que dispõem os Anexos I, II e III desta Lei.
 
-**Art. 29** - As Funções Gratificadas designadas pelos símbolos FG-1, FG-2 e FG-}, criadas na conformidade do que dispõem os Arts. 24, 27 e 28 da Lei n° 3.902, de 16 de setembro de 1975, ficam reajustados de acordo, com o disposto no Anexo IV desta Lei.
+**Art. 2º** - As Funções Gratificadas designadas pelos símbolos FG-1, FG-2 e FG-}, criadas na conformidade do que dispõem os Arts. 24, 27 e 28 da Lei n° 3.902, de 16 de setembro de 1975, ficam reajustados de acordo, com o disposto no Anexo IV desta Lei.
 
-**Art. 39** - O funcionário da Assembléia designado para exercer a Função Gratificada de Assessor de Gabinete, Símbolo FG-1, criada pelo Art. 27 da Lei n° 3.802, de 16 de setembro de 1975, perceberá, cumulativamente com o seu vencimento, o valor financeiro correspondente à gratificação dessa Função.
+**Art. 3º** - O funcionário da Assembléia designado para exercer a Função Gratificada de Assessor de Gabinete, Símbolo FG-1, criada pelo Art. 27 da Lei n° 3.802, de 16 de setembro de 1975, perceberá, cumulativamente com o seu vencimento, o valor financeiro correspondente à gratificação dessa Função.
 
-**Art. 49** - Respeitado o disposto no Art. 21 da Lei no 3.902, de 16 de setembro de 1975, os funcionários inativos da As sembléia Legislativa ficam com seus vencimentos reajustados em 40% (quarenta por cento).
+**Art. 4º** - Respeitado o disposto no Art. 21 da Lei no 3.902, de 16 de setembro de 1975, os funcionários inativos da As sembléia Legislativa ficam com seus vencimentos reajustados em 40% (quarenta por cento).
 
-**Art. 59** - O salário-Família dos servidores do Poder Legislativo terá o seu valor reajustado para Cr$ 30,00 (trinta
+**Art. 5º** - O salário-Família dos servidores do Poder Legislativo terá o seu valor reajustado para Cr$ 30,00 (trinta
 
 - 2 - cruzeiros), observada a legislação pertinente.
 
-**Art. 69** - Os salários dos servidores da Secretaria da Assembléia, contratados pelo regime da Consolidação das Leis do Trabalho (CLT) ficam majorados em 30% (trinta por cento)- Parágrafo Onico - Não fazem jus ao reajustamento previsto neste artigo, os servidores que, à data da vigência desta Lei, contem menos de 01 (hum) ano de serviço nesse regime, exceto os que percebem salário inferior ao mínimo vigente para o Estado.
+**Art. 6º** - Os salários dos servidores da Secretaria da Assembléia, contratados pelo regime da Consolidação das Leis do Trabalho (CLT) ficam majorados em 30% (trinta por cento)- Parágrafo Onico - Não fazem jus ao reajustamento previsto neste artigo, os servidores que, à data da vigência desta Lei, contem menos de 01 (hum) ano de serviço nesse regime, exceto os que percebem salário inferior ao mínimo vigente para o Estado.
 
-**Art. 79** - Ressalvado o disposto no Parágrafo Unico do Art. 12 da Lei n° 3.902, de 16 de setembro de 1975, os atuais ocupantes de cargos "extintos quando vagar", terão os valores dos seus vencimentos reajustados em 30% (trinta por cento).
+**Art. 7º** - Ressalvado o disposto no Parágrafo Unico do Art. 12 da Lei n° 3.902, de 16 de setembro de 1975, os atuais ocupantes de cargos "extintos quando vagar", terão os valores dos seus vencimentos reajustados em 30% (trinta por cento).
 
-**Art. 89** - Para fazer face às despesas decorrentes desta Lei fica o Poder Executivo autorizado a abrir crédito adicional no Orçamento da Assembléia Legislativa até o valor de Cr$ ..... 350.000,00 (trezentos e cinquenta mil cruzeiros).
+**Art. 8º** - Para fazer face às despesas decorrentes desta Lei fica o Poder Executivo autorizado a abrir crédito adicional no Orçamento da Assembléia Legislativa até o valor de Cr$ ..... 350.000,00 (trezentos e cinquenta mil cruzeiros).
 
-**Art. 99** - Esta Lei entrará em vigor a partir de 19 de outubro do corrente ano, revogadas disposições em contrário. Palácio do Governo do Estado da Paraíba, em • João Pessoa, 15 de outubro de 1976; 889 da Proclamação da República. Sofole
+**Art. 9º** - Esta Lei entrará em vigor a partir de 19 de outubro do corrente ano, revogadas disposições em contrário. Palácio do Governo do Estado da Paraíba, em • João Pessoa, 15 de outubro de 1976; 889 da Proclamação da República. Sofole
 
 'VENCIMENTO' REPRESENTAÇÃO 1.806,00 1.806,00 1.806,00 1.806,00 1.806,00 3.640,00 3.640,00 2.108,00 2.108,00 1.806,00 1.806,00 4.600,00 4.200,00 4.200,00 (Cr$) 1.806,00 1.806,00 1.806,00 1.806,00 1.806,00 1.806,00 2.108,00 1.806,00 3.640,00 3.640,00 2.108,00 8.400,00 4.600,00 4.200,00 4.200,00 (Cr$) 'ASSESSORAMENTO SUPERIOR (COD.PL-DAS-102) , Assessor de Planejamento e Coordenação Assessor de Relações Públicas Assessor Técnico Especial .... .... Secretário das Comissões. Assessor Leqislativo... Assessor Parlamentar ... GRUPO: DIREÇÃO E ASSESSORAMENTO SUPERIORES Assessor de Imprensa Assessor Juridico CÓDIGO: PI-DAS-100 CATEGORIAS FUNCIONAIS Auditor
 

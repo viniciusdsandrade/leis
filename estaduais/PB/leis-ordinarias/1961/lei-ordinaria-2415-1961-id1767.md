@@ -21,10 +21,10 @@ LEI N.2.415, de 12 de Autoriza o Govorno do Es tado a conceder pensão a D. Es v
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a conceder uma pensão mensal de 0$ 1.500,00 (hum mil e quinhentos - cruzeiros) a D. Ester Xavier Leite, viúva do ex-soldado músic o reformado de 1ª Classe, da Polícia Militar do Estado, Pedro Ribeiro Leite.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder uma pensão mensal de 0$ 1.500,00 (hum mil e quinhentos - cruzeiros) a D. Ester Xavier Leite, viúva do ex-soldado músic o reformado de 1ª Classe, da Polícia Militar do Estado, Pedro Ribeiro Leite.
 
-**Art. 28** - Fica, igualmente, o Govêrno do Estado auto rizado a abrir, no corrente exercício, o crédito especial de C$ 15.000,00 (quinze mil cruzeiros), para a execução da presente Lei.
+**Art. 2º** - Fica, igualmente, o Govêrno do Estado auto rizado a abrir, no corrente exercício, o crédito especial de C$ 15.000,00 (quinze mil cruzeiros), para a execução da presente Lei.
 
-**Art. 32** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. en João Peg Palácio do Govêrno do Estado da Paraíba, soa, 12 de outubro de 1961; 728 de Proclamação de kopública. Teare
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. en João Peg Palácio do Govêrno do Estado da Paraíba, soa, 12 de outubro de 1961; 728 de Proclamação de kopública. Teare
 
 PUBLICADO NO D.U. DESTA PATA Ern 15, 10F61 e-

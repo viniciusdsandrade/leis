@@ -19,7 +19,7 @@ ESTADO DE ALAGOAS COMPLEMENTAR N° 1O /91 LEI ALTERA DISPOSITIVOS DA LEI COMPLEM
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo decreta e eu promulgo a seguinte LEI COMPLEMENTAR:
 
-**Art. 19** Fica suprimido o § 29; os §§ 39, 59 e 89, do artigo 58 da Lei Complementar n° 06, de 27.07.91, passam a ter a seguinte redação: "Art. 58 .... Os candidatos ao Cargo de Administrador da lista tri
+**Art. 1º** Fica suprimido o § 29; os §§ 39, 59 e 89, do artigo 58 da Lei Complementar n° 06, de 27.07.91, passam a ter a seguinte redação: "Art. 58 .... Os candidatos ao Cargo de Administrador da lista tri
 
 **§ 39** plice de que trata o caput do artigo 59 da presente lei deverão preencher os mesmos requisitos estabelecidos pela Legisla ção Eleitoral para os candidatos a Prefeito nas eleições ge -
 
@@ -27,4 +27,4 @@ O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo decreta e 
 
 **§ 89** Caso seja destituído o Administrador Municipal, o Pre sidente da Assembléia Legislativa, na mesma sessão em que ocor ra a destituição, deverá convocar Sessão Extraordinaria, para 30 (trinta) minutos após o encerramento da anterior para que seja elaborada a Lista Triplice que será enviada ao Governador do Estado, conforme determina o caput deste artigo".
 
-**Art. 29** Esta Lei Complementar entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO MARECHAL FLORIANO, em Maceió, 19 de DEZEMBRO de 1 991, 1039 da República. Carlos Barros Meno / Rca
+**Art. 2º** Esta Lei Complementar entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO MARECHAL FLORIANO, em Maceió, 19 de DEZEMBRO de 1 991, 1039 da República. Carlos Barros Meno / Rca

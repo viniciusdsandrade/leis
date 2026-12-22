@@ -21,7 +21,7 @@ LEI N.° 3.153 , de 31 de de 19 64 março Institui a gratificação de tempo int
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica instituída na conformidade do art. 282, da lel nº 952, de 5 de novembro de 1953, a gratificação de tempo in tegral para servidores ocupantes da carreira de Agrônomo e de cargos isolados de Técnico Agrícola. Parágrafo Unico - ... (VETADO)
+**Art. 1º** - Fica instituída na conformidade do art. 282, da lel nº 952, de 5 de novembro de 1953, a gratificação de tempo in tegral para servidores ocupantes da carreira de Agrônomo e de cargos isolados de Técnico Agrícola. Parágrafo Unico - ... (VETADO)
 
 Art. 2ª - A gratificação será atribuída por Decreto do Chefe do Executivo, mediante proposta justificada do Secretário da Agricultura, Indústria e Comércio, na qual fiquem especificados os requisitos seguintes:
 
@@ -39,19 +39,19 @@ NO D. OFICIAL DESTA BATA
 
 - 2 - quinto.
 
-**Art. 30** - Considera-se tempo integral, para os efeitos da presente Lei, a prestação de serviço além do tempo fixado pelo
+**Art. 3º** - Considera-se tempo integral, para os efeitos da presente Lei, a prestação de serviço além do tempo fixado pelo
 
 Decreto n° 2.449, de 13 de setembro de 1961, ou o fato de estar o ser vidor, en caráter permanente, à disposição de seu chefe imediato.
 
 **Art. 4º** - Para fins de contrôle de frequência dos ser vidores incluídos no regime da presente lei, a Secretaria da Agricultura, Indústria e Comércio baixará normas próprias.
 
-**Art. 50** - Os Agrônomos e Técnicos Agrícolas, incluídos no regime da presente lei assinarão térmo de compromisso de que não exercem, nem exercerão, enquanto no exercício de tarefa que requi ra prestação de serviço em tempo integral, qualquer outra atividade pública ou privada, remunerada ou não. Parágrafo Unico - Não se incluem na incompatibilidade prevista neste artigo as atividades que, sem caráter de emprêgo , se destinam à difusão e aplicação de idéias e conhecimentos, bem como a cooperação prestada a outros órgãos e serviços, visando a aplicação de conhecimentos técnico-científicos, ou de relevante benemerência pú blica, quando solicitados através da Secretaria da Agricultura, Indús tria e Comércio.
+**Art. 5º** - Os Agrônomos e Técnicos Agrícolas, incluídos no regime da presente lei assinarão térmo de compromisso de que não exercem, nem exercerão, enquanto no exercício de tarefa que requi ra prestação de serviço em tempo integral, qualquer outra atividade pública ou privada, remunerada ou não. Parágrafo Unico - Não se incluem na incompatibilidade prevista neste artigo as atividades que, sem caráter de emprêgo , se destinam à difusão e aplicação de idéias e conhecimentos, bem como a cooperação prestada a outros órgãos e serviços, visando a aplicação de conhecimentos técnico-científicos, ou de relevante benemerência pú blica, quando solicitados através da Secretaria da Agricultura, Indús tria e Comércio.
 
-**Art. 68** - A infração ao disposto no artigo anterior será punida com a sustação imediata do pagamento da gratificação d e tempo integral, sem prejuízo de outras penas previstas no Estatuto, ficando o servidor impedido, pelo prazo de três (3) anos,, de ser novamente indicado para o exercício de função que faça jús aos benefícios instituídos pela presente lei.
+**Art. 6º** - A infração ao disposto no artigo anterior será punida com a sustação imediata do pagamento da gratificação d e tempo integral, sem prejuízo de outras penas previstas no Estatuto, ficando o servidor impedido, pelo prazo de três (3) anos,, de ser novamente indicado para o exercício de função que faça jús aos benefícios instituídos pela presente lei.
 
 **Art. 7º** - Fica aberto, pela Secretaria da Agricultura, indústria e Comércio, o crédito especial até o valor de (....... 2.500.000,00 (dois milhões e quinhentos mil cruzeiros) para atender, no corrente exercício, às despesas decorrentes da presente lei.
 
-**Art. 82** - Revogadas as disposições em contrário, es-
+**Art. 8º** - Revogadas as disposições em contrário, es-
 
 - 3 - ta Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 31 de março de 1964; 760 da Proclamação da República.
 

@@ -25,6 +25,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 3º** - Para o exercício de 1962, fica o Govêr no do Estado autorizado a abrir o crédito especial correspon - dente ao pagamento da presente subvenção.
 
-**Art. 49** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições en contrário Palácio do Govêro do Estado da Para Iba, em João Pesson, 4 de Dezembro de 1962; 748 da Proclamação da Repúbly - ca. caro
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições en contrário Palácio do Govêro do Estado da Para Iba, em João Pesson, 4 de Dezembro de 1962; 748 da Proclamação da Repúbly - ca. caro
 
 PUBLIQUE-SE 17.22 cm\_

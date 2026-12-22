@@ -21,6 +21,6 @@ DECRETO LEGISLATIVO Nº 3.055, DE 15 DE OUTUBRO DE 2025. Concede a Medalha do M�
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1º do artigo 14, do Regimento Interno e do Decreto Legislativo n° 591, de 20 de maio de 2015, alterado pelos Decretos Legislativos n° 627, de 30 de março de 2016, n° 647, de 24 de agosto de 2016, n° 1.124, de 23 de outubro de 2019 e n° 1.503, de 23 de novembro de 2021, promulga o seguinte Decreto Legislativo:
 
-**Art. 19** Fica concedida a Medalha do Mérito Legislativo ao 2º SGT BM WILLIAN CÉSAR GOMES, pelos relevantes serviços prestados ao Estado de Rondônia.
+**Art. 1º** Fica concedida a Medalha do Mérito Legislativo ao 2º SGT BM WILLIAN CÉSAR GOMES, pelos relevantes serviços prestados ao Estado de Rondônia.
 
 **Art. 2º** Este Decreto Legislativo entra em vigor na data de sua publicação. ASSEMBLEIA LEGISLATIVA, 15 de outubro de 2025. cilk Deputado ALEX REDANO Presidente - ALE/RO PALÁCIO MARECHAL RONDORO Vene-RO Av. Farquar. 2562 Olaria CEP: 76801-189 VENDIMENTO. (69) 3218-140C INP. 04.794.681/0001-68

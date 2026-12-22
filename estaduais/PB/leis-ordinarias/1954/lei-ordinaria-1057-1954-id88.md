@@ -25,8 +25,8 @@ O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta 
 
 Decreto-Lei n° 816, de 9 de maio de 1946, incluido entre os isolados de provimento efetivo do Quadro Permanente do Estado.
 
-**Art. 22** - É o Govêrno autorizado a abrir o cré dito necessário para ocorrer à despesa com a elevação de pa drão prevista no artigo anterior, com vigência no exercí - cio de 1954.
+**Art. 2º** - É o Govêrno autorizado a abrir o cré dito necessário para ocorrer à despesa com a elevação de pa drão prevista no artigo anterior, com vigência no exercí - cio de 1954.
 
-**Art. 30** - Revogam-se as disposições em contra r10. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de junho de 1954; 660 da Proclamação República. Yoao Finance, de Lines ‹ detonio Pinto s Alineir
+**Art. 3º** - Revogam-se as disposições em contra r10. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de junho de 1954; 660 da Proclamação República. Yoao Finance, de Lines ‹ detonio Pinto s Alineir
 
 Publicado no DIÁRIO OFICIAL desta data. GABINETE CIVIL, em 15 de junho de 1954. SECRETÁRIO DO GOVÊRNO

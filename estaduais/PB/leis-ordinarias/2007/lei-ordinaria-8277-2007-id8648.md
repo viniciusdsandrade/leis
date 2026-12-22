@@ -27,7 +27,7 @@ Reconhece de Utilidade Pública Estadual a Associação para o Desenvolvimento d
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 10** Fica reconhecida de Utilidade Pública Estadual a Associação para o Desenvolvimento da Ciência e Tecnologia - SCffiNTEC, da Unlversidade Federal da Paraíba, neste Estado.
+**Art. 1º** Fica reconhecida de Utilidade Pública Estadual a Associação para o Desenvolvimento da Ciência e Tecnologia - SCffiNTEC, da Unlversidade Federal da Paraíba, neste Estado.
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 

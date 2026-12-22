@@ -21,7 +21,7 @@ LEI N. 92 de 25 de AGOSTO Abre o crédito espe cial de @$ 1.836.650,50, a Se - c
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei;
 
-**Art. 19** - Fica aberto, à Secretaria das Finan ças, o crédito especial de um milhão, oitocentos e trinta e seis mil, seiscentos e cinquenta cruzeiros e cinquen t a centavos (@$ 1.836.650,50), destinado ao pagamento de débitos de exercícios anteriores, resultantes do fornecimento de materiais e prestação de serviços, pelos Departamentos Industriais do Estado, a diversas repartições e serviços es taduais. Paragrafo unico - A despesa referida obedecera a seguinte classificação: 60 - GABINETE DO SECRETARIO
+**Art. 1º** - Fica aberto, à Secretaria das Finan ças, o crédito especial de um milhão, oitocentos e trinta e seis mil, seiscentos e cinquenta cruzeiros e cinquen t a centavos (@$ 1.836.650,50), destinado ao pagamento de débitos de exercícios anteriores, resultantes do fornecimento de materiais e prestação de serviços, pelos Departamentos Industriais do Estado, a diversas repartições e serviços es taduais. Paragrafo unico - A despesa referida obedecera a seguinte classificação: 60 - GABINETE DO SECRETARIO
 
 II - Encargos diversos Verba 8764 - Despesas diversas
 

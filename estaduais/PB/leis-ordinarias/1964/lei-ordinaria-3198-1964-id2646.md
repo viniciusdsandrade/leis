@@ -71,7 +71,7 @@ III - Preparar o expediente do Secretário.
 
 #### CAPÍTULO IV Do Departamento Central de Planeja mento Administrativo
 
-**Art. 59** - O Departamento Central de Planejamento Ad - ministrativo é o órgão de estudo da organização e métodos da administração es tadual, competindo-lhe, especificamente:
+**Art. 5º** - O Departamento Central de Planejamento Ad - ministrativo é o órgão de estudo da organização e métodos da administração es tadual, competindo-lhe, especificamente:
 
 I - Estudar a estrutura dos órgãos do Poder Executivo e pro - pôr medidas com vistas a seu aperfeiçoamento; ór
 
@@ -91,7 +91,7 @@ VIII - Prestar, em matéria de organização administrativa e méto - dos de tra
 
 - 4 - reta.
 
-**Art. 69** - O Departamento Central de Planejamento Ad - ministrativo compõe-se das seguintes divisões:
+**Art. 6º** - O Departamento Central de Planejamento Ad - ministrativo compõe-se das seguintes divisões:
 
 I - Divisão de Organização Administrativa;
 
@@ -145,7 +145,7 @@ XX - Orientar atividades setoriais de treinamento e aperfeiçoa -
 
 - 6 - mento.
 
-**Art. 89** - O Departamento Central de Pessoal compõe - -se das seguintes divisões:
+**Art. 8º** - O Departamento Central de Pessoal compõe - -se das seguintes divisões:
 
 I - Divisão de Normas, Direitos e Deveres;
 
@@ -155,7 +155,7 @@ III - Divisão de Seleção e Aperfeiçoamento.
 
 #### CAPÍTULO VI Do Departamento Central de Material
 
-**Art. 99** - O Departamento Central de Material é órgão de planejamento e execução, ou contrôle, das atividades de padronização, com pra, guarda, distribuição e utilização de materiais e equipamentos, competindo-lhe, especificamente:
+**Art. 9º** - O Departamento Central de Material é órgão de planejamento e execução, ou contrôle, das atividades de padronização, com pra, guarda, distribuição e utilização de materiais e equipamentos, competindo-lhe, especificamente:
 
 I - Promover o aperfeiçoamento dos sistemas e processos d a administração de material e equipamento do Poder Executivo;
 

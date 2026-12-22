@@ -25,9 +25,9 @@ O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e
 
 CAPÍTULO ÚNICO Disposicões preliminares
 
-**Art. 19** - Esta Ici institui o regime jurídico dos funcionários civis do Estado.
+**Art. 1º** - Esta Ici institui o regime jurídico dos funcionários civis do Estado.
 
-**Art. 29** - Para os efcitos dêste Estatuto, fun cionário é a pessoa logalmente investida em corgo público; e cargo público é o criado por Lei, com denominação própria, em numero certo e pago pelos cofres do Estado.
+**Art. 2º** - Para os efcitos dêste Estatuto, fun cionário é a pessoa logalmente investida em corgo público; e cargo público é o criado por Lei, com denominação própria, em numero certo e pago pelos cofres do Estado.
 
 **Art. 3º** - O vencimento dos cargos públicos obedecerá a padrões fixados em Lei.
 

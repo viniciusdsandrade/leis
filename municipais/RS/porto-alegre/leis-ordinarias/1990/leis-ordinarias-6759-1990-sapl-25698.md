@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 31681/1990 Nor
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/25698"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Lei%206759.pdf"
 sha256_fonte: "1863a35e983723973f1ce68e1c77b9c88e46b5264f451dad545f6edacc149d84"
-sha256_texto: "4850784329406104daecb4eaa7aa980db8e6ead5afb3a45a7619f45498eee92d"
+sha256_texto: "f6d40c6612441e69de421182fc23194ac4b56bc3d0d23e4f5313657bc2105f6f"
 baixado_em: "2026-12-22"
 ---
 
@@ -44,7 +44,7 @@ ENCARGOS GERAIS DO MUNICíPIO 2100 - 21202 - 3132.05 - PROCEMPA - Lei nQ 4267/
 
 Pessoal •............... Cr$ 40.000.000,00 3213.03 - DEMHAB - Contr. para p~ gamento juros - Lei nQ 6539/89 ......••.......• Cr$ 3.600.000,00 21207 - 3213.04 - DMLU - Contribuição Lei nº 6533/89 ••.•..••..... Cr$ 398.725.912,00 4312.04 - DMLU - Contribuição para Investimentos Cr$ 1.000.000,00 Total das Suplementaç~es .•........ Cr$ 731.051.273,00
 
-Art. 2Q - Servirão ·de recursos para cobertura dos cr~ ditos abertos pelo artigo anterior, os seguintes:
+Art. 2º - Servirão ·de recursos para cobertura dos cr~ ditos abertos pelo artigo anterior, os seguintes:
 
 I - Redução das dotaç~es orçamentárias, abaixo discriminadas, do orçamento vigente: CÂMARA MUNICIPAL 0100 - 01202 - 4120.03 - salão de Artes Plasticas - Lei nQ 6152/88 ....Cr$ SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO 1201 - 12201 - 3132.19 - Outros Serviços e Enca~ gos - Lanches para Funcionários •••.•..•.••.•. Cr$ SECRETARIA MUNICIPAL DE OBRAS E VIAÇÃO 1402 - 14104 - 4130.07 - EBTU/BIRD V •.••••.•..•. Cr$ SECRETARIA MUNICIPAL DE SAÚDE E SERVIÇO SOCIAL 1803 - 18208 - 3120.07 - Gêneros para Alimentação.Cr$ I I I I
 

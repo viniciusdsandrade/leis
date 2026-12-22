@@ -21,7 +21,7 @@ LEI N. 3.055 , de 10 de de 19 71 fevereiro Dispõe sôbre matéria vinculada à 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 12** - Compete ao Chefe do Poder Executivo, em relação à Organização Judiciária do Estado:
+**Art. 1º** - Compete ao Chefe do Poder Executivo, em relação à Organização Judiciária do Estado:
 
 I - a iniciativa do processo legislativo em matéri a que envolva:
 
@@ -71,7 +71,7 @@ VIII - remover, inclusive na hipótese de permuta, promover, colocar em disponib
 
 **§ 4º** - Constitui requisito essencial para inscrição em concurso público de Juiz de Direito a aprovação em exame ' psicotécnico especialmente procedido com esta finalidade.
 
-**Art. 22** - São da competência do Tribunal de Justi ça do Estado o provimento dos cargos de sua Secretaria e os demais atos relativos à administração dos órgãos e serviços da Justiça ' não indicados no artigo anterior.
+**Art. 2º** - São da competência do Tribunal de Justi ça do Estado o provimento dos cargos de sua Secretaria e os demais atos relativos à administração dos órgãos e serviços da Justiça ' não indicados no artigo anterior.
 
 **Art. 3º** - A estabilidade dos funcionários e ser - ventuários da Justiça e a confirmação dos Juízes de Direito nos cargos, para efeito de vitaliciedade, serão declarados em ato do Presidente do fribunal de Justiça, observado o disposto na Consti tuição do Estado.
 
@@ -93,13 +93,13 @@ VII - hum (1) de 2º Oficial do Registro de Protes- da Comarca de João Pessoa.
 
 - 4 ~
 
-**Art. 50** - Para os mesmos fins do artigo anterior, ficam criados, no Quadro Permanente do Serviço Civil da Administração Direta do Poder Executivo, quatro (4) cargos de Oficial de Justiça de Comarca de 3ª entrância, nível 1l, distribuídos em igual numero pelas Diretorias de Forum das Comarcas de Campina Grande e João Pessoa.
+**Art. 5º** - Para os mesmos fins do artigo anterior, ficam criados, no Quadro Permanente do Serviço Civil da Administração Direta do Poder Executivo, quatro (4) cargos de Oficial de Justiça de Comarca de 3ª entrância, nível 1l, distribuídos em igual numero pelas Diretorias de Forum das Comarcas de Campina Grande e João Pessoa.
 
-**Art. 62** - Os demais serviços novos de Justiça, pre vistos na Resolução nº 3/70, do Tribunal de Justiça, serão atendidos por servidores do Quadro Permanente da Secretaria daquele Tribunal.
+**Art. 6º** - Os demais serviços novos de Justiça, pre vistos na Resolução nº 3/70, do Tribunal de Justiça, serão atendidos por servidores do Quadro Permanente da Secretaria daquele Tribunal.
 
 **Art. 7º** - Ficam extintos, quando vagarem, os cargos de Juiz de Direito de 18 entrância, símbolo PJ-1, e Promotor de Justiça, símbolo MP-1, correspondentes à Comarca de Bayeux.
 
-**Art. 82** - As gratificações devidas pelo exercício e pela participação em funções, serviços e órgãos Superiores da Justiça são as estipuladas a seguir:
+**Art. 8º** - As gratificações devidas pelo exercício e pela participação em funções, serviços e órgãos Superiores da Justiça são as estipuladas a seguir:
 
 I - Presidente do Tribunal de Justiça; Cr$ 600,00 (seiscentos cruzeiros) mensais;
 
@@ -111,7 +111,7 @@ IV - Membro do Conselho Superior da Magistratura: Cr$ 50,00 (cincoenta cruzeiros
 
 V - Diretor de Forum das Comarcas de Campina Grande e João Pessoa: Cr$ 150,00 (cento e cincoenta cruzeiros) mensais.
 
-**Art. 92** - 0 Estado concedera, na forma dêste arti go, para cobertura de despesas com material e diligências, as se guintes ajudas de custo fixas, mensais:
+**Art. 9º** - 0 Estado concedera, na forma dêste arti go, para cobertura de despesas com material e diligências, as se guintes ajudas de custo fixas, mensais:
 
 I - Aos Escrivães do Crime, Juri e Execuções Gri-
 

@@ -21,7 +21,7 @@ LEI N.° 4.786 de 19 85 DEZEMBRO Reconhece de Utilidade Pública Associação de
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecido de Utilidade Pública a As sociação de Pais e Amigos dos Excepcionais de Campina Grande.
+**Art. 1º** - Fica reconhecido de Utilidade Pública a As sociação de Pais e Amigos dos Excepcionais de Campina Grande.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pes soa, 10 de dezembro de 1985; 97º da Proclamação da República. JOSE CARLOS DA SILVA JÚNIOR (GOVERNADOR EM EXERCICIO Severino Judivan Cabral de Souza Secretário do Interior e Justiça
 

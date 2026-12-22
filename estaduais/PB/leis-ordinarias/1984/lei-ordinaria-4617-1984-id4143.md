@@ -21,13 +21,13 @@ LEI N.° 4.617 , de 04 de julho Cria cargos e funções gratificadas no Quadro P
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Ficam criadas, no Quadro Permanente da Secre taria da Assembléia Legislativa, os seguintes cargos e funções:
+**Art. 1º** - Ficam criadas, no Quadro Permanente da Secre taria da Assembléia Legislativa, os seguintes cargos e funções:
 
 I - no Grupo Serviços Técnicos Legislativos duas (02) Funções Gratificadas, simbolo FAG- 1; dois (02) PL-STL-103; três (03) PL-STL-104; dois (02) PL-STA-901; dois (02) PL-STA-902; hum (01) PL-STA- 101; dois (02) PL-STA-1:03; hum (01) PL-STA-104; hum (01) PL-ANS-604.
 
 II- no Quadro de Funções de Assessoramento de Gabinete: 39 (trinta e nove) funções de Secretario Parlamentar , simbolo FAG-2.
 
-**Art. 20** - Fica reclassificado para o nível PL-DAS-3 o cargo de provimento em comissão de Coordenador de Operações Eletrônicas, nivel PL-DAS-4, do Grupo Direção e Assessoramento Superior PL-DAS-100 , do Quadro Permanente da Secretaria da Assembleia Legislativa.
+**Art. 2º** - Fica reclassificado para o nível PL-DAS-3 o cargo de provimento em comissão de Coordenador de Operações Eletrônicas, nivel PL-DAS-4, do Grupo Direção e Assessoramento Superior PL-DAS-100 , do Quadro Permanente da Secretaria da Assembleia Legislativa.
 
 **Art. 39** - As despesas decorrentes da execução desta lei correrão por conta das dotações orçamentarias especificas do Orçamento do Poder Legislativo.
 

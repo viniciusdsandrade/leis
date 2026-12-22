@@ -21,9 +21,9 @@ LEI N. 2.383 de 23 de Setembro de 19 61 Autoriza a concessão de subvenção ao 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Lei:
 
-**Art. 18** - É autorizado o Govêrno do Estado a conceder a subvenção anual de 0$ 12.000,00 (doze m11 cruzeiros) ao Centro de Serviço Social Rural Padre Jovino, de Santa Luzia, abrindo para esse fim no corrente exercício financeiro, na Secretaria de Educação e Cultura, crédito especial relativo àquela quantia.
+**Art. 1º** - É autorizado o Govêrno do Estado a conceder a subvenção anual de 0$ 12.000,00 (doze m11 cruzeiros) ao Centro de Serviço Social Rural Padre Jovino, de Santa Luzia, abrindo para esse fim no corrente exercício financeiro, na Secretaria de Educação e Cultura, crédito especial relativo àquela quantia.
 
-**Art. 29** - O pagamento da mencionada subvenção far-se-á mediante prova do registro da pessoa juridica de direito pri vado, beneficiada nesta lel.
+**Art. 2º** - O pagamento da mencionada subvenção far-se-á mediante prova do registro da pessoa juridica de direito pri vado, beneficiada nesta lel.
 
 **Art. 3º** - Revogam-se as disposições en contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa em 23 de Setembro de 1961; T22 da ProcLamação da Republica. os dem MIL/.
 

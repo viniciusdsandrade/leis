@@ -21,8 +21,8 @@ LEI N. 1.033, de 19 de novembro de 1954 Amplia disposição da Lei de Organizaç
 
 O Governador do Estado da Paraíba,: Paço saber que o Poder Lerislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica extensivo aos cartórios de João Pessoa o disposto no parágrafo único do artigo 153, da Lei nº 991, de Il de dezembro de 1953 (Organização Judiciária do Estado), referente a idênticos ofícios em Campina Grande.
+**Art. 1º** - Fica extensivo aos cartórios de João Pessoa o disposto no parágrafo único do artigo 153, da Lei nº 991, de Il de dezembro de 1953 (Organização Judiciária do Estado), referente a idênticos ofícios em Campina Grande.
 
-**Art. 29** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de novembro de 1954, 662 da Proclamação da República. trin, hort
+**Art. 2º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de novembro de 1954, 662 da Proclamação da República. trin, hort
 
 Publicado no DIÁRIO OFICIAL desta data. GABINETE CIVIL DO GOVERNADOR, 25.11.1954 SECRETÁRIO DO GOVÊRNO

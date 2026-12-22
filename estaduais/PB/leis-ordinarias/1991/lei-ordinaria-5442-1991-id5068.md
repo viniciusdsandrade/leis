@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lO - Fica reconhecida de utilidade pública a Asso ciação dos Moradores da Cidade de Juripiranga, com sede e foro no município de Juripiranga, neste Estado.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publi cação.
+Art. 2º - Esta Lei entra em vigor na data de sua publi cação.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em JoaÕ Pessoa, 20 de agosto de 1991; 1030 da Proclamação da República.
 

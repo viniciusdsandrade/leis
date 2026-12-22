@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 284, de 30 de maio de 1990
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 Lei no 284 de 30'de maio de 1990.
@@ -27,11 +29,11 @@ Faço saber que a Assembléia Legislativa do Es tado de Rondônia manteve e eu O
 
 **Art. 30** - As empresas de transportes coleti vos que operam na zona rural do Estado e dos Municípios, ficam obrigadas a conceder, gratuitamente o passe escolar aos usua rios habilitados, nos.termos desta Lei.
 
-Art. 4Q - Fica o Poder Executivo, através da Se-retaria de Estado da Educação, autorizado a firmar convênios com as empresas de transportes coletivos rurais do Estado e Mu nicipios, a fim de cumprirem" o disposto nesta Lei.
+Art. 4º - Fica o Poder Executivo, através da Se-retaria de Estado da Educação, autorizado a firmar convênios com as empresas de transportes coletivos rurais do Estado e Mu nicipios, a fim de cumprirem" o disposto nesta Lei.
 
-**Art. 50** . Esta Lei entra em vigor na data de sua publicação.
+**Art. 5º** . Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 60** - Revogam-se as disposições em con
+**Art. 6º** - Revogam-se as disposições em con
 
 trário.
 

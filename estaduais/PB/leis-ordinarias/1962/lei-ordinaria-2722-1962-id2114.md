@@ -21,8 +21,8 @@ LEI N.º 2.722 , de 2 de Janeiro de 1962 Autoriza abertura de crédito especial 
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo, decreta e eu sanciono a seguinte Lei :
 
-**Art. 18** - Fica o Chefe do Poder Executivo autori zado, no corrente exercício, prorrogável parao seguinte, a abrir o crédito especial até a importância de G$400.000,00 (quatrocentos mil cruzeiros) destinado a ocorrer às despesas com a cons - trução de um prédio, na vila de Riacho Fundo, município de Caba ceiras, nesta Estado, para a instalação de um Grupo Escolar.
+**Art. 1º** - Fica o Chefe do Poder Executivo autori zado, no corrente exercício, prorrogável parao seguinte, a abrir o crédito especial até a importância de G$400.000,00 (quatrocentos mil cruzeiros) destinado a ocorrer às despesas com a cons - trução de um prédio, na vila de Riacho Fundo, município de Caba ceiras, nesta Estado, para a instalação de um Grupo Escolar.
 
-**Art. 22** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de Janeiro de 1962; 73º da Proclamação da República <
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de Janeiro de 1962; 73º da Proclamação da República <
 
 PUBLIADO NA I

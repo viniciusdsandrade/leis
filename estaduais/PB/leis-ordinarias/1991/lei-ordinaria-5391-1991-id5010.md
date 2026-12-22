@@ -31,7 +31,7 @@ Art. lQ - Os servido res público s civis do Estado fjcam submet idos ao regime 
 
 Parágr afo Onico - O regime de que trata este artigo tem naturez a de direito público e se expres sa pela submis são de todos os ·servid ores ao Estatu to dos Funcio nários Públic os Civis do Estado da Pa raíba, e à legisla ção que o comple menta.
 
-Art. 2Q - são servido res públic os civis, para efeito desta Lei, os atuais funcio nários regido s pelo Estatu to dos Funcio ná- rios Públic os Civis do Estado da Paraíb a, os ocupan tes de Funçõe s Per- manent es do Quadro Especi al da Lei Comple mentar nQ 25/81, os que,adm i- tidos a qualqu er título , gozem de estabil idade no serviço públic o, e os contra tados pelo regime da Consol idação das Leis do Trabalh o (CLT) investi dos em empreg os de naturez a perman ente da Admin istraçã o Direta , das autarq uias, dos órgãos de regime especi al, das fundaç ões públic as, dos serviço s auxilia res da Procur adoria- Geral da Justiç a e dos Podere s
+Art. 2º - são servido res públic os civis, para efeito desta Lei, os atuais funcio nários regido s pelo Estatu to dos Funcio ná- rios Públic os Civis do Estado da Paraíb a, os ocupan tes de Funçõe s Per- manent es do Quadro Especi al da Lei Comple mentar nQ 25/81, os que,adm i- tidos a qualqu er título , gozem de estabil idade no serviço públic o, e os contra tados pelo regime da Consol idação das Leis do Trabalh o (CLT) investi dos em empreg os de naturez a perman ente da Admin istraçã o Direta , das autarq uias, dos órgãos de regime especi al, das fundaç ões públic as, dos serviço s auxilia res da Procur adoria- Geral da Justiç a e dos Podere s
 
 /nvs -b--
 
@@ -39,7 +39,7 @@ L ..ICA D O NO D. OFICIA ICm TA DESTA DA - { 3 / \_ { )~\_\_; 19 q / i.\_ NADORV
 
 -2- Legislativo e Judiciário.
 
-**Art. 30** - Ficam excluídos do regime jurídico desta
+**Art. 3º** - Ficam excluídos do regime jurídico desta
 
 Lei aqueles que prestam serviço em caráter temporário ao Estado da Paraíba, os contratados por prazo determinado, os que estão vinculados a contratos caracterizado s por "Pro Tempere", os emer- genciados e os remunerados à conta da dotação "Serviços de Terceiros e Encargos''e os que não p:issuam estabilidade no serviço público.
 
@@ -55,7 +55,7 @@ II - SUPLEMENTAR, composto pelos servidores que não lograrem integração no Qu
 
 -3- Art. SQ - As funções e empreg os ocupad os pelos servidore s alcança dos pelo Artigo 2Q, ora integra dos ao regime jurídico único institu ído por esta Lei, ficam transfo rmados em cargos, na data do termo inicia l de vigênc ia desta Lei.
 
-Art. 6Q - A integra ção dos servido res ao regime jurídico único nos órgãos da Admin istração Direta do Poder Execut i- vo, dar-se -á em observ ância aos seguin tes critéri os básico s:
+Art. 6º - A integra ção dos servido res ao regime jurídico único nos órgãos da Admin istração Direta do Poder Execut i- vo, dar-se -á em observ ância aos seguin tes critéri os básico s:
 
 I - integra ção, median te transpo sição ou transfo rma- ção - aplicá vel aos servido res remane scentes da sistem ática de classif icação de cargos da Lei nQ 3.625/7 0 e aos detent ores de funções e empreg os que guardem equiva lência ou correla ção de deno- minaçã o com os cargos de provim ento efetivo dos Grupos Ocupac ionais do Plano de Classi ficação de Cargos do Serviço Civil do Poder Execut ivo, observado o dispos to no § lQ;
 
@@ -99,17 +99,17 @@ i) SERVIÇOS DE INFORMÃTICA - SEI-2000.
 
 § 3Q - A integração do servidor ao regime jurídico único estabelecido nesta Lei enseja, automaticamente, a extinção do cargo ou da função por ele ocupado no agrupamento remanescente da Lei nQ 3.625/70 e no Quadro Especial da Lei Complementar nQ 25/81, e também a do contrato individual de trabalho para aqueles submetidos ao regime da CLT, ou vínculo de outra natureza, assegurada a continuidade da contagem do tempo de serviço respectivo.
 
-Art. 7Q - Aplicam-se aos servidores das autarquias, dos órgãos de Regime Especial, dos serviços auxiliares da Procuradoria-Geral da Justiça e das Fundações Públicas, no que couber, o disposto nos Artigos 5Q e 6Q.
+Art. 7º - Aplicam-se aos servidores das autarquias, dos órgãos de Regime Especial, dos serviços auxiliares da Procuradoria-Geral da Justiça e das Fundações Públicas, no que couber, o disposto nos Artigos 5Q e 6Q.
 
 -5-
 
 ##### SEÇÃO II FUNDAÇÕES PÚBLICAS
 
-Art. 8Q - São classificadas como Fundações Públicas as fundações que integram a Administração Estadual, na forma do artigo 9Q, da Lei nQ 5.020, de 07 de abril de 1988, e as instituídas pelo Poder Público Estadual, por Lei, posteriormente.
+Art. 8º - São classificadas como Fundações Públicas as fundações que integram a Administração Estadual, na forma do artigo 9Q, da Lei nQ 5.020, de 07 de abril de 1988, e as instituídas pelo Poder Público Estadual, por Lei, posteriormente.
 
 **Parágrafo único** - São equivalentes, a partir do termo inicial de vigência desta Lei, os termos "fundação" e "fundação pública", utilizados para caracterizar as entidades a que se refere o 'caput' deste artigo.
 
-Art. 9Q - O Título IV e os artigos 12 e 13, da Lei nQ 3.936, de 22 de novembro de 1977, passam a ter a seguinte reda cão:
+Art. 9º - O Título IV e os artigos 12 e 13, da Lei nQ 3.936, de 22 de novembro de 1977, passam a ter a seguinte reda cão:
 
 "TÍTULO IV DA ADMINISTRAÇÃO FUNDACIONAL
 

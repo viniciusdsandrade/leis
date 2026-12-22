@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 288, de 15 de junho de 1990
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N9 288 , DE 15 DE JUNHO DE 1990
 
 Autoriza o Poder ExecutjL vo a conceder abono aos
@@ -23,19 +25,19 @@ res da Administração Dire ta do Estado.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei,
 
-Art. 1Q - Fica o Poder Executivo autori
+Art. 1º - Fica o Poder Executivo autori
 
 zado a conceder abono de 40% ( Quarenta por cento ) dos valores dos vencimentos, pensões, proventos e soldos dos servidores civis e mi li tares da Administração Direta do Estado.
 
-**Art. 29** - Fazem jus ao abono os ocupan tes de cargo em comissão ou de função de confiança do Poder Executivo.
+**Art. 2º** - Fazem jus ao abono os ocupan tes de cargo em comissão ou de função de confiança do Poder Executivo.
 
-**Art. 39** - Os benefícios desta Lei esten dem-se aos servidores do Poder Legislativo, do Poder Judiciário, do Ministério Público e do Tribunal de Contas.
+**Art. 3º** - Os benefícios desta Lei esten dem-se aos servidores do Poder Legislativo, do Poder Judiciário, do Ministério Público e do Tribunal de Contas.
 
 **Art. 4°** - As despesas decorrentes da exe cução desta Lei correrão â ^onta das dotações orçamentárias próprias, suplementadas, se necess.
 
-Art. 5Q- Esta Lei entra em vigor na da ta de sua publicação,\ rei^roagindo os efeitos financeiros a 19 de ju nho de 1990.
+Art. 5º- Esta Lei entra em vigor na da ta de sua publicação,\ rei^roagindo os efeitos financeiros a 19 de ju nho de 1990.
 
-**Art. 69** - Revogam-se as disposições em
+**Art. 6º** - Revogam-se as disposições em
 
 t
 

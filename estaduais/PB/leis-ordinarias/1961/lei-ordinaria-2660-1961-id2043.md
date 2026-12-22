@@ -21,11 +21,11 @@ LEI N. 2.660 dz 28 de dezembro de 1961 Cria o município de Seridó, e dá outra
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica criado o município de Seridó, desmembrado do município de Soledade, com séde na atual vila do mesmo nome, que fica elevada à categoria de cidade.
+**Art. 1º** - Fica criado o município de Seridó, desmembrado do município de Soledade, com séde na atual vila do mesmo nome, que fica elevada à categoria de cidade.
 
 **Parágrafo único** - O município de Seridó, é constituido pelos territórios do distrito de igual denominação e do distrito de São Vicente, também desmembrado do município de Soledade, com os mesmos limites que a êstes foram estabelecidos pela Lei 1.198, de 2 de abril de 1955, que "Fixa a Divisão Administrativa e Judiciária do Estado".
 
-**Art. 29** - Enquanto não se verificarem as eleições para Prefeito, Vice-Prefeito e Vereadores do município de Seridó, o Governador do Estado nomeará um Prefeito, que exercerá o cargo, com todas as atribuições legais que lhe são inerentes.
+**Art. 2º** - Enquanto não se verificarem as eleições para Prefeito, Vice-Prefeito e Vereadores do município de Seridó, o Governador do Estado nomeará um Prefeito, que exercerá o cargo, com todas as atribuições legais que lhe são inerentes.
 
 **Art. 3º** - Fica extinto o Sub-Comissariado de Polícia do distrito de Seridó e criado em seu lugar o Comissariado de Polícia do município ora criado, com os respectivos Suplentes na forma da
 

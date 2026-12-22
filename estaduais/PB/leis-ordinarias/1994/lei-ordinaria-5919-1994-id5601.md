@@ -33,9 +33,9 @@ II - AO NORTE - partindo de tanques, pelo riacho do mesmo nome, até os limites 
 
 III - AO OESTE E SUL - com o Estado de Pernambuco.
 
-Art. 2Q - O Município de Zabelê fica integrado - a Comarca de Monteiro.
+Art. 2º - O Município de Zabelê fica integrado - a Comarca de Monteiro.
 
-Art. 3Q - A instalação do Município dar-se-á
+Art. 3º - A instalação do Município dar-se-á
 
 ~J\ DO ~O D. OFICIAL Df.sr ..\ DATA .. 05...J \_\_ ~"'.:..L-t--I-\_:...;. Clv1L DO
 
@@ -47,9 +47,9 @@ de janeiro, com a posse do Prefeito, Vice-Prefeito e Vereadores, eleitos em plei
 
 do PalS.
 
-**Art. 40** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 50** - Revogam-se as disposições em con- • • trarlO.
+**Art. 5º** - Revogam-se as disposições em con- • • trarlO.
 
 PALÂCIO DO GOVERNO DO ESTADO DA PARAíBA, em João Pessoa, 29 de abr~i de 1994; 1060 da Proclamação da República.
 

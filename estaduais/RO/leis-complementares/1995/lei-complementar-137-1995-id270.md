@@ -27,7 +27,7 @@ CAPÍTULO DAS DISPOSIÇÕES PRELIMINARES
 
 **Art. 3º** - O planejamento, a coordenação e a execução das atividades da Administração Municipal, obedecerá as diretrizes estabelecidas por lei e/ou decreto regulamentador, e sera feito respeitando as necessidades e conveniência da admi nistração, criando os programas, projetos, atividades e os ins trumentos que se fizerem necessários, atualizando-os de confor midade com seus objetivos.
 
-**Art. 49** - A coordenação será exercida em todos os órgãos da administração Municipal através da Secretaria Geral. II
+**Art. 4º** - A coordenação será exercida em todos os órgãos da administração Municipal através da Secretaria Geral. II
 
 CAPÍTULO DA ESTRUTURA ORGANIZACIONAL BÁSICA
 
@@ -59,7 +59,7 @@ IV - Nível de Vinculação ao Prefeito:
 
 a) Assessoria Jurídica.
 
-**Art. 69** - Os órgãos de Departamento ficam assim compostos:
+**Art. 6º** - Os órgãos de Departamento ficam assim compostos:
 
 I - Departamento Municipal de Administração e Finanças, compreende:
 

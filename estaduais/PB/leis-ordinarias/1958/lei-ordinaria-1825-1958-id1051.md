@@ -21,7 +21,7 @@ LEI N. 1.825de 11 de acosto de 1958 Aumenta vencimentos dos cargos da Magistratu
 
 O Governador do Estado da Paraíba: Paço saber que o loder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 19** - Ficam criados os seguintes padrões alfabeti- cos de vencimentos, nas tabelas correspondentes aos cargos da la - gistratura e do Ministerio Publico, integrentes do quaûro Fernanen te do ustado: 2-4......... • € 16.000,00 2-5...... 17.000,00 2 - 6 18-000,00 2-7......••00 27.000,00 Z-8... $ 22.000,00 .....
+**Art. 1º** - Ficam criados os seguintes padrões alfabeti- cos de vencimentos, nas tabelas correspondentes aos cargos da la - gistratura e do Ministerio Publico, integrentes do quaûro Fernanen te do ustado: 2-4......... • € 16.000,00 2-5...... 17.000,00 2 - 6 18-000,00 2-7......••00 27.000,00 Z-8... $ 22.000,00 .....
 
 **Art. 2º** - Vao classificados:
 

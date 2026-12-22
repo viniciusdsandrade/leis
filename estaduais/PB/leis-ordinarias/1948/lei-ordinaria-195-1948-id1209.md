@@ -21,10 +21,10 @@ LEI N° 195, DE 9 DE NOVEMBRO DE 1948 Autoriza o Poder Executivo a construir edi
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado a mandar construir dois grupos escolares, um na vila de Piranha e outro no povoado de Condado, ambos no municipio de Pombal.
+**Art. 1º** - Fica o Poder Executivo autorizado a mandar construir dois grupos escolares, um na vila de Piranha e outro no povoado de Condado, ambos no municipio de Pombal.
 
-**Art. 28** - Para atender às despesas de que trata a presente Lei, fica o Governador do Estado autorizado a abrir o crédito especial de @$ 300.000,00 ( Trezentos mil cruzeiros ).
+**Art. 2º** - Para atender às despesas de que trata a presente Lei, fica o Governador do Estado autorizado a abrir o crédito especial de @$ 300.000,00 ( Trezentos mil cruzeiros ).
 
-**Art. 38** - Revogam-se as disposições em con trário. Paço da Assembléia Legislativa do Estado da Paraíba, em 9 de Novembro de 1948. Harredibirobants PRESIDENTE Ansik Gritherme trant 1° SECRETARIO
+**Art. 3º** - Revogam-se as disposições em con trário. Paço da Assembléia Legislativa do Estado da Paraíba, em 9 de Novembro de 1948. Harredibirobants PRESIDENTE Ansik Gritherme trant 1° SECRETARIO
 
 PAULIORDA nO DIfFiO OPIaLel do dia de no- perdero Jurante. CRETALLA DI ADMITA INOIEIATITAZ DE 10 secretério

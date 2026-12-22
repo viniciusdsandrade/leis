@@ -21,7 +21,7 @@ LEI N. 3.643, , de 28 de dezembro Cria o Depertamento Central de Tele comunicaç
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legialativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - E criado, na Secretaria dos Transportes, Co municações e Obras, o Depertamento Central de Telecomunicações d o Estado da Paraiba (DETELPA), com as seguintes finalidades:
+**Art. 1º** - E criado, na Secretaria dos Transportes, Co municações e Obras, o Depertamento Central de Telecomunicações d o Estado da Paraiba (DETELPA), com as seguintes finalidades:
 
 I - assessorar a Secretaria e o Govêrno do Estado em matéria de telecomunicações;
 

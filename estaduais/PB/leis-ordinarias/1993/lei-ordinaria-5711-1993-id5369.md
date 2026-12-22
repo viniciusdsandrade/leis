@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica reconhecida de Utilidade Pública o Centro Assistencial e Comunitário de Fagundes, com sede e foro no município de Fagundes-Pb.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua publicação.
+Art. 2º - Esta Lei entrará em vigor na data de sua publicação.
 
-Art. 3Q - Revogadas as disposições em contrário.
+Art. 3º - Revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, "08 de janeirode 1993; 105Q da Proclamação da República.
 

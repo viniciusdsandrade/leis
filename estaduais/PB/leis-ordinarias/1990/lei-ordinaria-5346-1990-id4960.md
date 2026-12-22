@@ -25,11 +25,11 @@ O GOVE RNAD OR DO ESTAD O DA PARAÍBA: Faço saber que o Poder Legislativo decre
 
 Artigo lQ - Fica aprova do nos têrmos dos anexos I e II, desta Lei o reman ejamen to de dotaçõ es orçam entári as progra madas no orçam ento para o exerc ício financ eiro de 1990, confor me disci pli- na o artigo 170, inciso I, da Const ituiçã o do Estado .
 
-Artigo 2Q - Fica o Poder Execu tivo autori zado a proceder o Reman ejamen to de Dotaç ões Orçam entári as com a finali dade de ajusta r a despe sa de pesso al dos Õrgão s da Admin istraçã o Direta e regul arizar o pagam ento do impos to sobre operaç ões financ eiras junto ao Banco do Brasi l no presen te exerc ício.
+Artigo 2º - Fica o Poder Execu tivo autori zado a proceder o Reman ejamen to de Dotaç ões Orçam entári as com a finali dade de ajusta r a despe sa de pesso al dos Õrgão s da Admin istraçã o Direta e regul arizar o pagam ento do impos to sobre operaç ões financ eiras junto ao Banco do Brasi l no presen te exerc ício.
 
-Artigo 3Q - Esta Lei entra em vigor na data de sua public ação.
+Artigo 3º - Esta Lei entra em vigor na data de sua public ação.
 
-Artigo 4Q - Revog am-se as dispo sições em contr ário.
+Artigo 4º - Revog am-se as dispo sições em contr ário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 21 de dezem bro de 1990; 102Q da Procla mação da Repúb lica.
 

@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 189, de 17 de dezembro de 2004
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 f.::/l~JDUDU .?L-J uj
 
 DECRETO LEGISLATJVO .°189 DE 17 DE DEZEMBRO DE 2004. Atribuicao de Titulo de Cidadao Honorario Piauiense a ME ANDRO PEDRO LOPES DA LUZ.
@@ -23,9 +25,9 @@ FA r.;O saber que 0 Poder Legislative, nos tennos dos art. 27, V, "s" do Regirne
 
 DECRETO LEGI LATIVO
 
-**Art. 10** - Fica atribuido 0 Titulo de Cidadao Honorario Piauiense a MENANDRD n:DRO LOPES DA L Z, pelos relevantes services prcstados it comunidade piauiense.
+**Art. 1º** - Fica atribuido 0 Titulo de Cidadao Honorario Piauiense a MENANDRD n:DRO LOPES DA L Z, pelos relevantes services prcstados it comunidade piauiense.
 
-**Art. 20** - A entrega da honraria sera feita em sessao solene da Assernbleia Legislativa.
+**Art. 2º** - A entrega da honraria sera feita em sessao solene da Assernbleia Legislativa.
 
 **Art. 3°** - Este Decreto Legislative entra em vigor na data de sua publicacao.
 

@@ -27,6 +27,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 3º** - Fica o Govêrno do Estado ainda autorizado a abrir o crédito necessário ao cumprimento do artigo 1º.
 
-**Art. 49** - Esta Lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Parefba, em João Pessoa, 8 de Novembro de 1961; 72ª da Proclamação da Hepública.
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Parefba, em João Pessoa, 8 de Novembro de 1961; 72ª da Proclamação da Hepública.
 
 PUR rm 12 11 61 Rep. D.O. de 25. 11.61

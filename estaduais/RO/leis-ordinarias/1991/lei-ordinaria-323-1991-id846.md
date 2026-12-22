@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 323, de 17 de julho de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNADORIA
 
 LEI N° 323 DE 17 DE JULHO DE 1991.
@@ -45,7 +47,7 @@ VI - política de aplicação de agências financei. ras oficiais de fomento.
 
 GOVERNADORIA 02.
 
-Art. 2Q - A lei orçamentária anual para o exer cício de 1992 devera ser compatibilizada com as prioridades e metas estabelecidas para os diferentes setores do Plano Pluria nual 1991/1993, aprovado pela Lei n° 304, de 28 de dezembro de 1990, cujos valores serão convertidos a preços de junho de 1991, com base no Índice Geral de Preços.
+Art. 2º - A lei orçamentária anual para o exer cício de 1992 devera ser compatibilizada com as prioridades e metas estabelecidas para os diferentes setores do Plano Pluria nual 1991/1993, aprovado pela Lei n° 304, de 28 de dezembro de 1990, cujos valores serão convertidos a preços de junho de 1991, com base no Índice Geral de Preços.
 
 **Art. 3°** - Não poderão ser fixadas despesas sem que estejam definidas as fontes de recursos. Art. 4Q - Os orçamentos fiscal e de investimen tos das empresas em que o Estado, direta ou indiretamente, dete nha a maioria do capital social com direito a voto, observarão sua função constitucional de reduzir desigualdades inter-regio nais, segundo o critério populacional, de acordo como o dispojB to no artigo 165, § 7° da Constituição Federal.
 
@@ -83,7 +85,7 @@ II - pagamentos de serviços prestados, de forne\_ cimento de bens e de emprést
 
 **Art. 8°** - 0 orçamento anual deverá consignar, na área de pessoal, recursos para atendimento normal das despe sas com vencimentos, encargos sociais, proventos e benefícios de dependentes estabelecidos na legislação específica e despe sas decorrentes de dispositivos constitucionais, observando o limite máximo de 65% (sessenta e cinco por cento) do valor das respectivas receitas correntes.
 
-Art. 9Q - As despesas com juros, encargos e amortizações de dívida, deverão considerar apenas as operações contratadas ou com prioridades e autorizações concedidas até a data do encaminhamento do projeto de lei à Assembléia Legislati. va.
+Art. 9º - As despesas com juros, encargos e amortizações de dívida, deverão considerar apenas as operações contratadas ou com prioridades e autorizações concedidas até a data do encaminhamento do projeto de lei à Assembléia Legislati. va.
 
 **Art. 10** - Serão observadas as disposições dos artigos 18, parágrafo único, e 19, da Lei n° 4320, de 17 de mar vço de 1964, quando da consignação de dotações orçamentárias pa a equalização de encargos financeiros ou de preços, bem como o pagamento de bonificações a produtores e vendedores e para ajuda financeira, a qualquer título, à empresa de fins lucrati vos.
 

@@ -23,23 +23,23 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 ### TÍTULO I DISPOSIÇÕES PRELIMINARES
 
-**Art. 19** - As autarquias vinculadas à Administra ção estadual ficam sujeitas, em tudo que disser respeito às suas atividades, ao controle administrativo estabelecido nesta Lei.
+**Art. 1º** - As autarquias vinculadas à Administra ção estadual ficam sujeitas, em tudo que disser respeito às suas atividades, ao controle administrativo estabelecido nesta Lei.
 
 **Parágrafo único** - Considera-se autarquia a enti dade criada por Lei estadual, oom personalidade juridica de direito público e afetação de patrimônio, ou de recursos, para a prestação de um serviço público ou o exercício de função administrativa.
 
-**Art. 28** - O contrôle a que se refere o artigoan terior compreenderá o exame da legitimidade e do mérito dos atos ad ministrativos das autarquias relacionadas com sua gestão econômico-financeira, ben assin con a função específica que lhes couber desen volver nos termos das leis e regulamentos respectivos.
+**Art. 2º** - O contrôle a que se refere o artigoan terior compreenderá o exame da legitimidade e do mérito dos atos ad ministrativos das autarquias relacionadas com sua gestão econômico-financeira, ben assin con a função específica que lhes couber desen volver nos termos das leis e regulamentos respectivos.
 
-**Art. 38** - As autarquias serão administradas por órgãos de deliberação coletiva e por órgãos executivos, de acôrdo- com o que for estabelecido em lei especial relativa a cada uma de - las.
+**Art. 3º** - As autarquias serão administradas por órgãos de deliberação coletiva e por órgãos executivos, de acôrdo- com o que for estabelecido em lei especial relativa a cada uma de - las.
 
 - 79 - - 2-łął
 
 ### TÍTULO II DA AIMINISTRAÇÃO ECONÓMICO - FINANCEIRA
 
-**Art. 42** - A administração econômico-financeira das autarquias se regerá polos princípios estabelecidos neste títu 10. CAPITULO I Do orçamento
+**Art. 4º** - A administração econômico-financeira das autarquias se regerá polos princípios estabelecidos neste títu 10. CAPITULO I Do orçamento
 
-**Art. 58** - O orçamento obedecerá aos princípios de unidade, universalidade e anualidade.
+**Art. 5º** - O orçamento obedecerá aos princípios de unidade, universalidade e anualidade.
 
-**Art. 62** - Na discriminação da receita observar -se-á, no que couber, atendida a natureza da autarquia, a seguinte classificação:
+**Art. 6º** - Na discriminação da receita observar -se-á, no que couber, atendida a natureza da autarquia, a seguinte classificação:
 
 I - Receita Ordinária compreendendo:
 
@@ -57,9 +57,9 @@ II- Receita Especial
 
 III- Receita Extraordinária
 
-**Art. 78** - A despesa dividir-se-á em duas partes: Uma fixa, outra variável obedecendo a rigorosa especialização.
+**Art. 7º** - A despesa dividir-se-á em duas partes: Uma fixa, outra variável obedecendo a rigorosa especialização.
 
-**Art. 88** - A discriminação ou especialização da despesa far-se-a por unidades administrativas.
+**Art. 8º** - A discriminação ou especialização da despesa far-se-a por unidades administrativas.
 
 **§ 1°** - Entende-se por unidade administrativa, pa ra fins orçamentários, o agrupamento de serviços subordinados imedia tamente à direção geral.
 

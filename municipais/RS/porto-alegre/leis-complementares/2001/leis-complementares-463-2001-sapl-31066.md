@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 100058001/1905
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/31066"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20463.pdf"
 sha256_fonte: "5e26443efbdaab7f4c6ffc386ced7c2997ebfeed200830cc93746163e272f768"
-sha256_texto: "48fcd24fa3be47b306a0cf545e787e7b5b393767b7ad83b0f23aef32e7b42419"
+sha256_texto: "258749e0285fe9a76a51a691a0a7d52f5ff9c6b0d8e4743d2c5cbf3fdd02a523"
 baixado_em: "2026-12-22"
 ---
 
@@ -54,13 +54,13 @@ I - 75% (setenta e cinco por cento) do estoque de índices adensáveis nas UEUs 
 
 **Parágrafo único.** É garantido um estoque de índices adensáveis de, no mínimo, 10.000 m2 (dez mil metros quadrados) por UEU nas zonas adensáveis, conforme Anexo 4 ". (NR)
 
-**Art. 30** Substitui, nos arts. 69 e 70 da Lei Complementar nO434, de 1999, a expressão "estoque construtivo" pela expressão "estoque de índices adensáveis".
+**Art. 3º** Substitui, nos arts. 69 e 70 da Lei Complementar nO434, de 1999, a expressão "estoque construtivo" pela expressão "estoque de índices adensáveis".
 
 **Art. 4°** Acrescenta inciso Ifl ao art. 111 da Lei Complementar na 434, de 1999, com a seguinte redação:
 
 111 - índices de ajuste".
 
-**Art. 50** Altera a redação do § 3° e acrescenta o § 40 I ao art. 111 da Lei Complementar na 434, de 1999, como seguem: I I I L
+**Art. 5º** Altera a redação do § 3° e acrescenta o § 40 I ao art. 111 da Lei Complementar na 434, de 1999, como seguem: I I I L
 
 **§ 3°** fndicas da ajuste correspondem à aplicação de Solo Criado para ajuste de projeto, desde que' não ultrapasse a 10% (dez por cento) do fndica de Aproveitamento do terreno, até o máximo de 100m2 (cem metros quadrados); ou acima destas /imites, a critério do. 8MGP (Sistema Municipal de Gestão do Planejamento), desde que comprovadamente não resulte em densificação. (NR)
 

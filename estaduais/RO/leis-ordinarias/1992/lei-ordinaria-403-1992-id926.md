@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 403, de 08 de junho de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNADORIA
 
 LEI N° 403 08 DE JUNHO DE 1992.
@@ -25,11 +27,11 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA , faço saber que a Assembléia Legislativa 
 
 **Art. 1°** - Ficam criados os cargos efetivos, cargos em comissão e funções gratificadas com os vencimen tos mensais correspondentes da Fundação Cultural do Estado de Rondo nia-FÜNCER, de conformidade com os anexos I, II e III a esta Lei.
 
-Art. 2Q - As gratificações e os sala rios mencionados no art. 12, serão reajustados no mesmo período e Índices da Administração Direta do Estado.
+Art. 2º - As gratificações e os sala rios mencionados no art. 12, serão reajustados no mesmo período e Índices da Administração Direta do Estado.
 
 **Art. 3°** - As despesas decorrentes da aplicação desta Lei, correrão ã conta da dotação orçamentária pró pria, suplementada, se necessário.
 
-Art. 4Q - Esta Lei entra em vigor na data de sua publicação
+Art. 4º - Esta Lei entra em vigor na data de sua publicação
 
 Art. 5S - Revogam-se as disposições em contrario.
 

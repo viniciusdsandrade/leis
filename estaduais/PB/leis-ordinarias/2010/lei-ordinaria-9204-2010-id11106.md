@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica institu ída, no Calendário Oficial do Estado da Paraíba, a Semana da Arborização Voluntária, a ser realizada anualmente na semana que sucede o dia 21 de setembro - Dia da Árvore.
+**Art. 1º** Fica institu ída, no Calendário Oficial do Estado da Paraíba, a Semana da Arborização Voluntária, a ser realizada anualmente na semana que sucede o dia 21 de setembro - Dia da Árvore.
 
 **Art. 2** 0 A Semana da Arborização Volu ntária objetiva fomentar o plantio de árvores, as discussões técnicas e a promoção da conscientização pú blica, sobre a necess idade do plantio de árvores, sobretudo em ambiente urbano, para a minimização dos efeitos provocados pelo aumento da temperatura nas cidades.
 

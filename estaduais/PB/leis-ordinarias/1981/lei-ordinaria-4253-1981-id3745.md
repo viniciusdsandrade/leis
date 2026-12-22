@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1°** - Ficam criados, no Quadro de Pessoal da Se cretaria do Tribunal de Contas do Estado, nos Grupos DIREÇÃO E ASSESSORAMENTO SUPERIORES E DIREÇÃO E ASSISTÊNCIA INTERMEDIÁRIA, estabelecidos pela Lei n° 4.144, de 02 de junho de 1980, os cargos constantes do Anexo presente Lei.
 
-**Art. 28** - As despesas com a execução desta Lei se - rão atendidas com os recursos orçamentários próprios do Tribunal de Contas do Estado.
+**Art. 2º** - As despesas com a execução desta Lei se - rão atendidas com os recursos orçamentários próprios do Tribunal de Contas do Estado.
 
 **Art. 3º** - Revogadas as disposições em contrário, es ta Lei entra em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 25 de junho de 1981; 93º da Proclamação da República. FareinaM ( Tarcísio de Miranda Burity ) GOVERNADOR ( Oswaldo Trigueiro do Valle ) SECRETÁRIO DA ADMINISTRAÇÃO ( Marcos Ubiratan Guedes Pereira ) SECRETÁRIO DAS FINANÇAS
 

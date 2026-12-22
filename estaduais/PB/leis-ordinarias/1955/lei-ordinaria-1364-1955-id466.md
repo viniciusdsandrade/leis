@@ -21,13 +21,13 @@ LEI N. 1.36:4, de 10 de dezembro de 1955 Cria o Serviço Central de orçamento.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica criado, na Secretaria das F1 - nanças, o Serviço Central de Orçamento, encarregado da elaboração da proposta orçamentária do Estado e do estudo e exame de tô das as questões relacionadas com a Lei de Meios.
+**Art. 1º** - Fica criado, na Secretaria das F1 - nanças, o Serviço Central de Orçamento, encarregado da elaboração da proposta orçamentária do Estado e do estudo e exame de tô das as questões relacionadas com a Lei de Meios.
 
 **Parágrafo único** - Esse órgão é diretamente su bordinado ao Secretario das Finanças.
 
 **Art. 2°** - O Serviço Central de Orçamento (CO), que será dirigido por um Diretor... (Vetado), compoe-se de duas secções: da Receita (SPR) e da Despêsa (SCD).
 
-**Art. 30** - Compete à Secção de PlaneJamento da Receita:
+**Art. 3º** - Compete à Secção de PlaneJamento da Receita:
 
 a) proceder aos estudos dos tributos estaduais e apurar os elementos de contrôle da marcha da receita;
 
@@ -41,7 +41,7 @@ Publicado no DIÁRIO OFICIAL de id de corrente. GABINETE CIVIL DO GOVERNADOR, 6-
 
 d) opinar em assuntos que se relacionem com a re ceita orçamentária, que lhe forem submetidos pelo Secretário das finanças.
 
-**Art. 42** - Compete à Secção de Despêsa:
+**Art. 4º** - Compete à Secção de Despêsa:
 
 a) coodenar os elementos • organizar as tabelas da despésa do Estado, providenciando junto às repartições e servi ços os dados necessários ao desempenho de seus trabalhos;
 
@@ -53,7 +53,7 @@ d) propor medidas para a racionalização da execu ção da déspêsa orçamént
 
 e) dar parecer em todo e qualquer assunto relaci onado com a despêsa, que lhe fôr submetido, pelo Secretário das F1 nanças.
 
-**Art. 50** - O Diretor do Serviço apresentará ao Se cretário das Finanças, até o dia 31 de Julho de cada ano, a propog ta orçamentaria, devidamente coordenada e elaborada de acôrdo com as normas financeiras e tecnicas em vigor e os planos de trabalho do Govêrno, com os anexos indispensáveis ao exame do Poder Legisla tivo.
+**Art. 5º** - O Diretor do Serviço apresentará ao Se cretário das Finanças, até o dia 31 de Julho de cada ano, a propog ta orçamentaria, devidamente coordenada e elaborada de acôrdo com as normas financeiras e tecnicas em vigor e os planos de trabalho do Govêrno, com os anexos indispensáveis ao exame do Poder Legisla tivo.
 
 **Art. 69** - Ficam criados um (1) cargo de Diretor Padrão "Si, de provimento efetivo, e duas (2) funções gratifica - das de Chefe de Secção, prefixadas no simbolo FQ-3.
 

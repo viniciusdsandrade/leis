@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica reconhecido de utilidade pública o CENTRO DE ESTUDOS POLÍTICOS "OLGA BENÃRIO PRESTES", com sede em João Pessoa-Pb.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação.
 
 Art. JQ - Ficam revogadas as disposições em contrário.
 

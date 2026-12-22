@@ -23,7 +23,7 @@ PAES.
 
 O Presidente da ASSEMBLEIA LEGISLATIVA faz saber que o Poder
 
-**Art. 19** - Concede a Comenda Tavares Bastos, ao Insigne Ex-
+**Art. 1º** - Concede a Comenda Tavares Bastos, ao Insigne Ex-
 
 **Art. 29** - Esta Resolução entra em vigor na data de sua pu-
 
@@ -41,7 +41,7 @@ PAES .
 
 O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Poder
 
-**Art. 19** - Concede a Comenda Tavares Bastos, ao Insigne Ex-
+**Art. 1º** - Concede a Comenda Tavares Bastos, ao Insigne Ex-
 
 **Art. 2º** - Esta Resolução entra em vigor na data de sua pu-
 

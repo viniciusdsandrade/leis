@@ -21,10 +21,10 @@ LEI N.° 4.773 , de 03 de dezembro de 19 85 Denomina de Dr. Tarcísio Alves Tito
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica denominado de Dr. Tarcísio Alves Tito o conjunto residencial construído pela CEHAP em Gurjão.
+**Art. 1º** - Fica denominado de Dr. Tarcísio Alves Tito o conjunto residencial construído pela CEHAP em Gurjão.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua pu blicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua pu blicação.
 
-**Art. 38** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João de dezembro de 1985; 979 da Proclamação da República. Pessoa, 03 JOSE CARLOS DA SILVA JÚNIOR GOVERNADOR EM EXERCICIO Severino Judivan Cabral de Souza Secretário do Interior e Justiça
+**Art. 3º** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João de dezembro de 1985; 979 da Proclamação da República. Pessoa, 03 JOSE CARLOS DA SILVA JÚNIOR GOVERNADOR EM EXERCICIO Severino Judivan Cabral de Souza Secretário do Interior e Justiça
 
 400 NO D. OFICIAL DESTA DATA 08 / 12 / 1985 GOVERNO

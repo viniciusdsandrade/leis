@@ -21,21 +21,21 @@ LEI N° 3.636, , de 27 de de 1970 novembro Aprova o ORÇAMEN TO GERAL DO ESTADO,
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - O Orçamento Goral do Estado para o exerci cio de 1971, discriminado nos Anexos I e II deste Lei, estima a NE- CEITA e fixa a DESPESA em Crô 200.209.000,00 (duzentos nilhões, duzentos e oitenta e nove mil cruzoiros). 1A, discriminada no Anexo II, será
+**Art. 1º** - O Orçamento Goral do Estado para o exerci cio de 1971, discriminado nos Anexos I e II deste Lei, estima a NE- CEITA e fixa a DESPESA em Crô 200.209.000,00 (duzentos nilhões, duzentos e oitenta e nove mil cruzoiros). 1A, discriminada no Anexo II, será
 
-**Art. 29** - 4 realizada rediante a arrecadag cap tributos, contribuições e ou - tras recoitas correntos e de cantal, na forno de legislação em vi- cor e das especificações constantos do referido Anexo, de acôrdo con o seguinte desdobranento: CRC 100.000.000,00 1. RECEITA DO TESOURO 1.1. RECHTUAS CORRENTES 132.720.000,00 1.1.1. - Tributaria 92.000.000,00 1.1.2. - Patrimonial 2.000.000,00 1.1.3. - Industrial 4.000.000,00 1.1.4. - Transferências Correntes 30.070.000,00 3.050.000,00 1.1.5. - Recoites Diversas
+**Art. 2º** - 4 realizada rediante a arrecadag cap tributos, contribuições e ou - tras recoitas correntos e de cantal, na forno de legislação em vi- cor e das especificações constantos do referido Anexo, de acôrdo con o seguinte desdobranento: CRC 100.000.000,00 1. RECEITA DO TESOURO 1.1. RECHTUAS CORRENTES 132.720.000,00 1.1.1. - Tributaria 92.000.000,00 1.1.2. - Patrimonial 2.000.000,00 1.1.3. - Industrial 4.000.000,00 1.1.4. - Transferências Correntes 30.070.000,00 3.050.000,00 1.1.5. - Recoites Diversas
 
 GOV. " 17 11970
 
 - 2 - CRO 1.2. - RECEITAS DE CAPITAL 47.200.000,00 1.2.1. - Operações de Crédito 10.000.000,00 .... 1.2.2. - Alienação de Bens Lóveis e Imóveis . 10.000,00 1.2.3. - Transferências de Capital 37.270.000,00 2. RECEIRA DAS AUFARQUIAS (exclusi 20.289.000,00 ve traneferência do Tesouro)... 2.1. RECEITAS CORRENTES 10.962.000,00 . • 2.2. RECEITAS DE CAPITAL 9.327.000,00 TOTAL GERAL •• 200.289.000,00
 
-**Art. 39** - A DESPESA, discriminada no Anexo I, será realizada de modo a atender aos encargos do Estado com a nanutençã o dos serviços públicos, transferências e despesas de capital, no s têrmos das especificações constantes dequele Anexo, e de acôrdo com o seguinte desdobramento: CRE 1. DESPESAS A CORTA DE RECURSOS DO TIDO AS FUNÇÕES 120.000.000,00 PISOURO, SER e Administração Gc- 0 - Govêrno 25.406.000,00 1 - Adminis ao Pinanceira.. 37.563.000,00 10.633.000,00 2 - Defesa segurança .. 3 - Recursos Naturais e Agrone- 11.459.000,00 cuária . 4 - Viaçao, Transporte e Comni 17.896.000,00 caçoes .. 5 - Indústria e Comércio 4.675.000,00 6 - Educação e Cultura 24.347.000,00 15.740.000,00 7 - Saúde 31.881-000,00
+**Art. 3º** - A DESPESA, discriminada no Anexo I, será realizada de modo a atender aos encargos do Estado com a nanutençã o dos serviços públicos, transferências e despesas de capital, no s têrmos das especificações constantes dequele Anexo, e de acôrdo com o seguinte desdobramento: CRE 1. DESPESAS A CORTA DE RECURSOS DO TIDO AS FUNÇÕES 120.000.000,00 PISOURO, SER e Administração Gc- 0 - Govêrno 25.406.000,00 1 - Adminis ao Pinanceira.. 37.563.000,00 10.633.000,00 2 - Defesa segurança .. 3 - Recursos Naturais e Agrone- 11.459.000,00 cuária . 4 - Viaçao, Transporte e Comni 17.896.000,00 caçoes .. 5 - Indústria e Comércio 4.675.000,00 6 - Educação e Cultura 24.347.000,00 15.740.000,00 7 - Saúde 31.881-000,00
 
 C - Bem Estar Social 400.000,00 9 - Serviços Urbanos
 
 - 3 - CR$ 2. - DESPESAS A CONTA DE RECURSOS DAS 20.209.000,00 AUPARQULAS 200.289.000,00 TOTAL GEPAL
 
-**Art. 49** - A distribuição das dotações, segundo o objeto da despesa, constará de orçementos analíticos aprovados pelos ór- cãos competentes dos Poderes Judiciário, Legislativo e Executivo, n o prezo de 30 (trinta) dias a conter da publicação desta lei.
+**Art. 4º** - A distribuição das dotações, segundo o objeto da despesa, constará de orçementos analíticos aprovados pelos ór- cãos competentes dos Poderes Judiciário, Legislativo e Executivo, n o prezo de 30 (trinta) dias a conter da publicação desta lei.
 
 § 1e - A enrovação dos orçamentos analíticos de que se trata, en relação aos frãos do Poder Executivo, será feita mediante
 
@@ -55,7 +55,7 @@ Art. 5e - 1 execução da DESPISA será feita levendo-se em conta e evolução d
 
 - 4 ~ fixedas neste Dei.
 
-**Art. 69** - A movinentação das dotações consima - des às unidades orçamentárias subordinadas ao Poder Exccutivo cora discinlinada nelo Governador do Estado, de modo a permitir melhor pro gramação e maior eficiência des respectivas atividades, obedecidas , no que couber, as normas gerais estabelecidas nos perégrafos seguin - tes:
+**Art. 6º** - A movinentação das dotações consima - des às unidades orçamentárias subordinadas ao Poder Exccutivo cora discinlinada nelo Governador do Estado, de modo a permitir melhor pro gramação e maior eficiência des respectivas atividades, obedecidas , no que couber, as normas gerais estabelecidas nos perégrafos seguin - tes:
 
 § 1e - As dotações destinadas à cquisição de inó veio e as consignadas na rubrica "Serviços en Recine de Progranaçã o Especial", poderão ser, a critério do Chefe do Poder Exccutivo, cre - ditadas diretemente no PROPE, para aplicação pela SUPIAR, nos têrmos da Lei n° 3.457, de 31.12.1966.
 

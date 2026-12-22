@@ -31,9 +31,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica denominada de Colégio da Polícia Militar Estudante Rebeca Cristina Alves Simões o prédio onde funciona o Colégio da Policia Militar, localizado no Bairro de Mangabeira, Município de João Pessoa, neste Estado.
+**Art. 1º** Fica denominada de Colégio da Polícia Militar Estudante Rebeca Cristina Alves Simões o prédio onde funciona o Colégio da Policia Militar, localizado no Bairro de Mangabeira, Município de João Pessoa, neste Estado.
 
-**Art. 20** Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de outubro , de 2011; 1230 da Proclamação da República.
 

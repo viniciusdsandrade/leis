@@ -19,6 +19,6 @@ ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb. IEI R$ 1.578, DE Y D
 
 O Presidente da Assembléia far saber que o Poder Legia lativo do Estado deoreta e promulga a seguinte lais
 
-**Art. 10** - Fica o Govêro do Estado autorizado a conceder a de Rosa Lopes Bezerra, viúva do ex-servidor do Estado, Eugênio Pezerra do Nascinento, a pensão mensal de l 600,00 (seiscentos cruzel ros).
+**Art. 1º** - Fica o Govêro do Estado autorizado a conceder a de Rosa Lopes Bezerra, viúva do ex-servidor do Estado, Eugênio Pezerra do Nascinento, a pensão mensal de l 600,00 (seiscentos cruzel ros).
 
-**Art. 28** - A presente lei entrará en vigor na data de sua publicação, revogadas as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraiba , 7 de Novembro de 1956. Palmin frama d Cong 4. PRESIDENTE вмінно витваля 28 SECESTÁRIO
+**Art. 2º** - A presente lei entrará en vigor na data de sua publicação, revogadas as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraiba , 7 de Novembro de 1956. Palmin frama d Cong 4. PRESIDENTE вмінно витваля 28 SECESTÁRIO

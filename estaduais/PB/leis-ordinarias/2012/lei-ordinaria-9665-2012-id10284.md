@@ -33,7 +33,7 @@ Art. 1" As empresas permissionárias eJou concessionárias do sistema de transpo
 
 **Parágrafo único.** A distância de 300 (trezenlos) quilômetros deve ser observada como parâmetro a fim de que se estabeleça uma jornada que não ultrapasse às 8 (oito) horas de trabalho, com descanso a cada 2 (duas)horas; com intervalos entre uma jornada e outra de no mínimo 24 (vinte e quatro) horas.
 
-**Art. 20** Se preferirem, em vez de dois motoristas por viagem, as empresas poderão optar por manter pontos de apoio, ao longo do trajeto de suas viagens, a fim de que o molorista possa descansar, por duas horas, a cada quatro horas consecutivas de trabalho, sendo substituído por outro motorista efetivamente descansado.
+**Art. 2º** Se preferirem, em vez de dois motoristas por viagem, as empresas poderão optar por manter pontos de apoio, ao longo do trajeto de suas viagens, a fim de que o molorista possa descansar, por duas horas, a cada quatro horas consecutivas de trabalho, sendo substituído por outro motorista efetivamente descansado.
 
 **Art. 3°** As empresas deverão manter registros que pennitam a fiscalização, a qualquer tempo, disponibilizando o acesso às informações relativas à jornada de trabalho de seus motoristas, com observância aos itens jã previstos na resolução ANTI - Agência Nacional de Transportes Terrestres - nO 1971/07:
 

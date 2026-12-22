@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 467, de 12 de abril de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 LEI NO 467, DE 12 DE ABRIL DE 1993.
@@ -21,23 +23,23 @@ Matéria vetada pelo Governador do Estado e mantida pela Assembléia Legislativa
 
 A Assembléia Legislativa do Estado de Rondônia manteve e eu, Silvernani Santos, Presidente (da Assembléia Legislativa, nos termos do § 79, do art. 42 dá Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 19** - Fica criado o Instituto de Odontolo gia do Estado de Rondônia, com sede na cidade de Porto Ve lho, e subordinado à Secretaria de Estado- da Saúde.
+**Art. 1º** - Fica criado o Instituto de Odontolo gia do Estado de Rondônia, com sede na cidade de Porto Ve lho, e subordinado à Secretaria de Estado- da Saúde.
 
-Art. 2Q ,-0 Instituto criado pela presente Lei, após licenciado peNlo órgão competente, terá seu funcio namento supervisionado e dirigido por profissional habi litado, cujo termo de responsabilidade deverá ser assinado perante o órgão sanitário competente.
+Art. 2º ,-0 Instituto criado pela presente Lei, após licenciado peNlo órgão competente, terá seu funcio namento supervisionado e dirigido por profissional habi litado, cujo termo de responsabilidade deverá ser assinado perante o órgão sanitário competente.
 
-**Art. 39** - 0 Instituto de Odontologia deverá ser dotado de todas as instalações e aparelhagens adequadas ã moderna tecnologia, cujas condições de segurança deverão ter aprovação do órgão superior competente.
+**Art. 3º** - 0 Instituto de Odontologia deverá ser dotado de todas as instalações e aparelhagens adequadas ã moderna tecnologia, cujas condições de segurança deverão ter aprovação do órgão superior competente.
 
-**Art. 49** - 0 Instituto de Odontologia propi ciará atendimento ã população em regime de gratuidade, com os seguintes serviços:
+**Art. 4º** - 0 Instituto de Odontologia propi ciará atendimento ã população em regime de gratuidade, com os seguintes serviços:
 
 I - extrações e tratamentos dentários;
 
 II - utilização de moderna tecnologia aplicada ao ramo.
 
-Art. 5Q - 0 Poder Executivo, no prazo de 90 (noventa) dias regulamentará a presente Lei.
+Art. 5º - 0 Poder Executivo, no prazo de 90 (noventa) dias regulamentará a presente Lei.
 
-**Art. 69** - Esta Lei entra em vigor na data de sua publicação,
+**Art. 6º** - Esta Lei entra em vigor na data de sua publicação,
 
-**Art. 79** - Revogam-se as disposições em contrário.
+**Art. 7º** - Revogam-se as disposições em contrário.
 
 ASSEMBLÉIA LEGISLATIVA, 12 de abril de 1993
 

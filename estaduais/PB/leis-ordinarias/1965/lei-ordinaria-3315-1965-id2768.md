@@ -55,7 +55,7 @@ II - Nas carreiras abaixo discriminadas, cuja es trutura ora se altera, os segui
 
 Art. 8º- O Diretor do SENAVE distribuirá pelas secções que o compõem o pessoal nele lotado, conforme a natu reza do cargo, tendo em vista as necessidades e exigências do serviço.
 
-**Art. 98** - O art. 58 da Lei n° 2.684, de 26 de de zembro de 1961, alterado pela Lei n° 3.162, de 23 de Abril de 1964, passa a ter a seguinte redação: "Art. 58 - A gratificação a que alude o art.pre cedente será proporcional aos vencimentos e sa lários dos servidores, excluidas as gratificações adicionais, e não será computada nos pro
+**Art. 9º** - O art. 58 da Lei n° 2.684, de 26 de de zembro de 1961, alterado pela Lei n° 3.162, de 23 de Abril de 1964, passa a ter a seguinte redação: "Art. 58 - A gratificação a que alude o art.pre cedente será proporcional aos vencimentos e sa lários dos servidores, excluidas as gratificações adicionais, e não será computada nos pro
 
 - 4 - ventos de aposentadoria, salvo se o servi d o r contar mais de dez (10) anos ininterrúptos na Secretaria das Finanças, ou mais de trinta e cinco (35) anos de serviço público, com pelo menos dois (2) anos de exercício na mesma Se - cretariaồi
 

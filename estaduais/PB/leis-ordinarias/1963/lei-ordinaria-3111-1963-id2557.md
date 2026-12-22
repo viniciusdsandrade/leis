@@ -21,10 +21,10 @@ LEI N.° 3.111 , de 27 de novembro de 1963 Autoriza o Govêrno do Estado a conce
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber qua o Podar Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a con ceder uma pensão mensal de Q 6.000,00 (seis mil cruzeiros) aos f1 lhos menores de Juvino da Costa Honteiro, ex-cabo da Polícia Hili tar do Estado.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a con ceder uma pensão mensal de Q 6.000,00 (seis mil cruzeiros) aos f1 lhos menores de Juvino da Costa Honteiro, ex-cabo da Polícia Hili tar do Estado.
 
-**Art. 28** - Fica ainda, o Govêrno do Estado, autoriza do a abrir um crédito especial necessário, no corrente exercício, para cumprimento da presente Lei.
+**Art. 2º** - Fica ainda, o Govêrno do Estado, autoriza do a abrir um crédito especial necessário, no corrente exercício, para cumprimento da presente Lei.
 
-**Art. 30** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 27 de novembro de 1963, 75º da Proclamação da República. edi
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 27 de novembro de 1963, 75º da Proclamação da República. edi
 
 OD. OH.: E.

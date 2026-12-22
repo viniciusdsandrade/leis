@@ -21,7 +21,7 @@ LEI N. 2.018 de 2 de Abri1 Autoriza a abertura do crédito eg pecial de C$160,00
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executivo autorizado a abrir o crédito especial da quantia de C$160,000,00(cento e sessenta mil cruzeiros), destinado ao financiamento dos estudos referentes à construção da nova rede elétrica da cidade de Cajazeiras, para recebimento da energia produzida na usina geradora do açude Curemas.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito especial da quantia de C$160,000,00(cento e sessenta mil cruzeiros), destinado ao financiamento dos estudos referentes à construção da nova rede elétrica da cidade de Cajazeiras, para recebimento da energia produzida na usina geradora do açude Curemas.
 
 **Art. 2º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa 2 de Abril de 1959; 719 da Proclamação da República.
 

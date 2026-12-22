@@ -21,7 +21,7 @@ Denomina de Paulo Dantas Correia de Góis o Sistema Adutor do Congo, que abastec
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica denominado de Paulo Dantas Correia de Góis o Sislema Adutor do Canga, que abastece vários Mlmicípios na Região do Cariri Paraibano.
+**Art. 1º** Fica denominado de Paulo Dantas Correia de Góis o Sislema Adutor do Canga, que abastece vários Mlmicípios na Região do Cariri Paraibano.
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 

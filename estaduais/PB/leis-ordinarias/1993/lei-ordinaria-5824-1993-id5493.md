@@ -23,13 +23,13 @@ Reajusta vencimentos, proventos e pensões dos servidores da Secretaria do Tribu
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
 
-**Art. 10** - Os vencimentos básicos dos servidores do Tribunal de Contas, vigentes no mês de setembro, ficam reajustados, a partir do mês de novembro, em 100% (cem por cento).
+**Art. 1º** - Os vencimentos básicos dos servidores do Tribunal de Contas, vigentes no mês de setembro, ficam reajustados, a partir do mês de novembro, em 100% (cem por cento).
 
 Parágrafo Onico - No mês de outubro será acrescido, às remunerações dos servidores, o valor correspondente a 100% (cem por cento) do respectivo vencimento básico, como antecipação do reajuste a que se refere o caput deste artigo.
 
-**Art. 20** - As remunerações dos cargos em comissão, vi gentes no mês de setembro, ficam reajustadas em 86,13% (oitenta e seis vírgula treze por cento), sendo a majoração paga em duas parcelas iguais, não cumulativas, nos meses de outubro e novembro.
+**Art. 2º** - As remunerações dos cargos em comissão, vi gentes no mês de setembro, ficam reajustadas em 86,13% (oitenta e seis vírgula treze por cento), sendo a majoração paga em duas parcelas iguais, não cumulativas, nos meses de outubro e novembro.
 
-**Art. 30** - Fica transformada em Gratificação de Atividade Especial, a Gratificação Suplementar no valor de Cr$ 4.000,00 (quatro mil cruzeiros reais), percebida pelo Grupo Ocupacional Controle Externo.
+**Art. 3º** - Fica transformada em Gratificação de Atividade Especial, a Gratificação Suplementar no valor de Cr$ 4.000,00 (quatro mil cruzeiros reais), percebida pelo Grupo Ocupacional Controle Externo.
 
 **Art. 4o** - O disposto nesta Lei, estende-se aos proventos de aposentadoria e pensões, em obediência ao disposto no
 

@@ -21,15 +21,15 @@ LEI N.º 3.552 , de 4 de de 1968 dezembro Aprova o ORÇAMENTO GERAL DO ESTADO, p
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 10** - O Orçamento Geral do Estado para o exercício de 1969, discriminado nos Anexos I a XXVII desta lei, estima a RECEITA e fixa a DESPESA em Ner$ 90.000.000,00 (noventa milhõos de cruzeiros novos), cada uma.
+**Art. 1º** - O Orçamento Geral do Estado para o exercício de 1969, discriminado nos Anexos I a XXVII desta lei, estima a RECEITA e fixa a DESPESA em Ner$ 90.000.000,00 (noventa milhõos de cruzeiros novos), cada uma.
 
-**Art. 20** - A RECEITA, discriminada no Anexo I, será realizada me diante a arrecadação dos tributos e outras contribuições correntes e de capital, na forma da Legislação em vigor e das especificações constantes do referido anexo, de acôrdo com o seguinte desdobramento: NCR$ 1. RECEITAS CORRENTES • 76.400.000,00 1.1. - Receita Tributária . 59.000.000,00 400.000,00 1.2. - Receita Patrimonial 1.3. - Receita Industrial .. 500.000,00 1.4. - Transferências Correntes 13.600.000,00 2.900.000,00 1.5. - Receitas Diversas 2. RECEITAS DE CAPITAL 13.600.000,00 2.1. - Alienação de bens móveis e imóveis 10.000,00 2.2. - Transferências de Capital 13.590.000,00 TOTAL GERAL 90.000.000,00
+**Art. 2º** - A RECEITA, discriminada no Anexo I, será realizada me diante a arrecadação dos tributos e outras contribuições correntes e de capital, na forma da Legislação em vigor e das especificações constantes do referido anexo, de acôrdo com o seguinte desdobramento: NCR$ 1. RECEITAS CORRENTES • 76.400.000,00 1.1. - Receita Tributária . 59.000.000,00 400.000,00 1.2. - Receita Patrimonial 1.3. - Receita Industrial .. 500.000,00 1.4. - Transferências Correntes 13.600.000,00 2.900.000,00 1.5. - Receitas Diversas 2. RECEITAS DE CAPITAL 13.600.000,00 2.1. - Alienação de bens móveis e imóveis 10.000,00 2.2. - Transferências de Capital 13.590.000,00 TOTAL GERAL 90.000.000,00
 
 PUBLICAD MT P. OFICIAL DESTA DATA Em 24/ 12 / 1969
 
 - 2 -
 
-Art. 3Q - A DESPESA, discriminada nos Anexos II e XXVII, serã realizada de modo a atender aos encargos do Estado com a manutenção dos servi - ços públicos, transferências e despesas de capital, nos têrmos das especifica - ções constantes daqueles Anexos e de acôrdo com o seguinte desdobramento por funções: NCR$ 12.521.000,00 O - GOVERNO E ADMINISTRAÇÃO GERAL .. ... 15.017.000,00 1 - ALMINISTRAÇÃO FINANCEIRA • 7.546.000,00 2 - DEFESA E SEGURANÇA ...... 3.564.000,00 3 - RECURSOS NATURAIS E AGROPECUÁRIA .... ... 4 - VIAÇÃO, TRANSPORIES E COMUNICAÇÕES 7.897.000,00 5.750.000,0ą 5 - INDÚSTRIA E COMÉRCIO 11.940.000,00 6 - EDUCAÇÃO E CULTURA 4.246.000,00 7 - SAÚDE ..... 18.249.000,00 8 - BEM ESTAR SOCIAL,. 3.270.000,0ął 9 - SERVIÇOS URBANOS 90.000.000,00 TOTAL GERAL
+Art. 3º - A DESPESA, discriminada nos Anexos II e XXVII, serã realizada de modo a atender aos encargos do Estado com a manutenção dos servi - ços públicos, transferências e despesas de capital, nos têrmos das especifica - ções constantes daqueles Anexos e de acôrdo com o seguinte desdobramento por funções: NCR$ 12.521.000,00 O - GOVERNO E ADMINISTRAÇÃO GERAL .. ... 15.017.000,00 1 - ALMINISTRAÇÃO FINANCEIRA • 7.546.000,00 2 - DEFESA E SEGURANÇA ...... 3.564.000,00 3 - RECURSOS NATURAIS E AGROPECUÁRIA .... ... 4 - VIAÇÃO, TRANSPORIES E COMUNICAÇÕES 7.897.000,00 5.750.000,0ą 5 - INDÚSTRIA E COMÉRCIO 11.940.000,00 6 - EDUCAÇÃO E CULTURA 4.246.000,00 7 - SAÚDE ..... 18.249.000,00 8 - BEM ESTAR SOCIAL,. 3.270.000,0ął 9 - SERVIÇOS URBANOS 90.000.000,00 TOTAL GERAL
 
 **Art. 49** - Para efeite da execução do Orçamento de que trata a presente lei, considerar-se-ao as seguintes unidades orçamentarias:
 
@@ -113,7 +113,7 @@ o) - MINISTÉRIO PÚBLICO, compreendendo Procuradoria Geral do Estado.
 
 - 5 - fundo de reserva de até trinta por cento (308) da Receita Tributária prevista, cuja liberação somente se fará no segundo semestre.
 
-Art. 7Q - A movimentação das dotações consignadas às unidades orçamentárias subordinadas ao PODER EXECUTIVO será disciplinada pelo Govemador do Estado, de modo a permitir melhor programação e maior eficiência das respectivas atividades, obedecidas, ao que couber, as normas gerais constantes dos pa ragrafos seguintes.
+Art. 7º - A movimentação das dotações consignadas às unidades orçamentárias subordinadas ao PODER EXECUTIVO será disciplinada pelo Govemador do Estado, de modo a permitir melhor programação e maior eficiência das respectivas atividades, obedecidas, ao que couber, as normas gerais constantes dos pa ragrafos seguintes.
 
 **§ 19** - As dotações destinadas à execução de obras publicas, in clusive conservação e reparação de bens imóveis, consignadas nas rubricas orçamentárias próprias ou na rubrica "Serviços em Regime de Programação Especial"po derão ser, a critério do Chefe do Poder Executivo, creditadas diretamente a o FEOPE, para aplicação pela SUPIAN, nos têrmos da lei n° 3.457, de 31.12.1966.
 
@@ -125,7 +125,7 @@ Art. 7Q - A movimentação das dotações consignadas às unidades orçamentári
 
 **§ 59** - O Governador do Estado podera estabelecer unidades descentralizadas de execução orçamentária, para os fins dos artigos 65 e 66 da lei Federal n° 4.320, de 17 de março de 1964, bem como mandar empenhar globalmente em favor das unidades orçamentarias subordinadas ao Poder Executivo as quotas que estabelecer para o normal desenvolvimento dos trabalhos de cada unidade, res peitado o limite máximo das respectivas dotações orçamentárias.
 
-**Art. 89** - O excedente da RECEITA eventualmente verificado n a
+**Art. 8º** - O excedente da RECEITA eventualmente verificado n a
 
 - 6 - execução do Orçamento aprovado pela presente Lei constituirá Fundo Especial des tinado, prioritariamente, a atender aos encargos financeiros que se relacionem com o desenvolvimento economico e social do Estado, devendo a distribuição e a aplicação do mencionado Fundo subordinar-se a orçamentos - programa aprovados por Decreto do Poder Executivo.
 

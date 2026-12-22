@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 219, de 30 de dezembro de 1988
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 r GOVERNO DO ESTADO DE RONDÔNIA ^ GOVERNADO RI A
 
 LEI Ne 219, DE 30 DE DEZEMBRO DE 1988.
@@ -47,11 +49,11 @@ v
 
 r m$m GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
-**Art. 42** - Fica o Poder Executivo autorizado a
+**Art. 4º** - Fica o Poder Executivo autorizado a
 
 celebrar convênios, acordo ou protocolo com a União, de forma iso lada ou em conjunto com outras Unidades da Federação, com vistas a arrecadação e a fiscalização do adicional.
 
-**Art. 52** - 0 adicional será recolhido no mesmo prazo fixado pela União para o pagamento do imposto sobre a renda e proventos de qualquer natureza incidente sobre lucros, ganhos e rendimentos de capital.
+**Art. 5º** - 0 adicional será recolhido no mesmo prazo fixado pela União para o pagamento do imposto sobre a renda e proventos de qualquer natureza incidente sobre lucros, ganhos e rendimentos de capital.
 
 **Art. 62** - A falta ou insuficiência de pagamento do imposto á União não impede o Estado de exigir o adicional de sua competência.
 

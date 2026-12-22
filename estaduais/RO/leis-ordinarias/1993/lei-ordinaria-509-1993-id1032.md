@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 509, de 08 de setembro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 -V
 
 LEI NQ 509 , DE 08 DE SETEMBRO DE 1993
@@ -23,11 +25,11 @@ Militar do Estado.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte iei:
 
-Art. 1Q - O efetivo da Polícia Militar
+Art. 1º - O efetivo da Polícia Militar
 
 do Estado de Rondônia é fixado em 8.406 (oito mil quatrocentos e seis) po \*liciais-militares.
 
-Art. 2Q - O efetivo de que trata o arti go anterior será distribuído pelos postos e graduações previstos na Poli cia Militar na forma seguinte:
+Art. 2º - O efetivo de que trata o arti go anterior será distribuído pelos postos e graduações previstos na Poli cia Militar na forma seguinte:
 
 I - Oficiais PM:
 
@@ -123,19 +125,19 @@ v - Primeiro Sargento PM Fem 03 - Segundo Sargento PM Fem 25
 
 Art. 39-0 preenchimento das vagas de corrente desta Lei, por promoção, admissão, concurso ou inclusão, será rea lizado na proporção em que forem implantados os órgãos, Cargos e Funções previstos nos Quadros de Organização, observado, ainda, no caso de promo ção, os interstícios estabelecidos na legislação peculiar.
 
-**Art. 49** - A ativação das Organizações Policiais Militares (OPM) é de Competência do Governador do Estado, median te proposta do Comandante-Geral\*. i.i.
+**Art. 4º** - A ativação das Organizações Policiais Militares (OPM) é de Competência do Governador do Estado, median te proposta do Comandante-Geral\*. i.i.
 
 \*
 
 GOVERNO DO ESTADO DE RONDÔNIA 04
 
-**Art. 59** - A ativação, desativação, a articulação e o desdobramento dos órgãos subordinados âs respectivas Orga nizações Policiais Militares (OPM), são da competência do Comandante-Ge ral, com o conhecimento do Governador do Estado, e ocorrerão quando a si tuação assim os exigir.
+**Art. 5º** - A ativação, desativação, a articulação e o desdobramento dos órgãos subordinados âs respectivas Orga nizações Policiais Militares (OPM), são da competência do Comandante-Ge ral, com o conhecimento do Governador do Estado, e ocorrerão quando a si tuação assim os exigir.
 
-**Art. 69** - As despesas decorrentes des\_ ta Lei correrão ã conta das dotações do Orçamento do Estado.
+**Art. 6º** - As despesas decorrentes des\_ ta Lei correrão ã conta das dotações do Orçamento do Estado.
 
-**Art. 79** - Esta Lei entra em vigor na ^ata de sua publicação , retroagindo seus efeitos a 25 de agosto de 1993.
+**Art. 7º** - Esta Lei entra em vigor na ^ata de sua publicação , retroagindo seus efeitos a 25 de agosto de 1993.
 
-**Art. 89** - Revogam-se as disposições em contrário
+**Art. 8º** - Revogam-se as disposições em contrário
 
 Palácio do Governo do Estado de Rondo nia, em 08 de setembro de 1993, 1059 da República.
 

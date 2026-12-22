@@ -23,7 +23,7 @@ Denomina de João Martins da Nóbrcga (Joca Martins), a Agência dc Crédito do 
 
 o GOVERNADOR DO I~STADO DA PARAÍBA : Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte L ei:
 
-**Art. 10** Fica denominada de João Martins da Nóbrega (Joca Martins), a Agência de Créd ito do Programa Meu Trabalho, localizada na cidade dc Patos, neste Estado.
+**Art. 1º** Fica denominada de João Martins da Nóbrega (Joca Martins), a Agência de Créd ito do Programa Meu Trabalho, localizada na cidade dc Patos, neste Estado.
 
 **Art. 2°** Esta Lei entra em vigor na data da sua publicação.
 

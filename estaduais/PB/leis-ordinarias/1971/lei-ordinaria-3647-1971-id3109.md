@@ -21,7 +21,7 @@ LEI N.° 3.647 , de 08 de de 19 71 fevereiro Fixa limites mínimos para a retrib
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber qua o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Ficam estabelecidos, para o período de ju lho a dezembro de 1970, os seguintes limites mínimos para a retribui ção mensal dos professores primários do Estado, a título de vencimen to, salário, abono provisório e gratifiçação de magistério, para 20 (vinte) horas semanais de trabalho: .. Cr$ 116,50
+**Art. 1º** - Ficam estabelecidos, para o período de ju lho a dezembro de 1970, os seguintes limites mínimos para a retribui ção mensal dos professores primários do Estado, a título de vencimen to, salário, abono provisório e gratifiçação de magistério, para 20 (vinte) horas semanais de trabalho: .. Cr$ 116,50
 
 I - Diplomados .....
 

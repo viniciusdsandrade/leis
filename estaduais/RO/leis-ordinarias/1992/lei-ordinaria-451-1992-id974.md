@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 451, de 23 de dezembro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 LEI NQ 451 , DE 23 DE DEZEMBRO DE 1992.
@@ -21,11 +23,11 @@ Dispõe sobre a alteração das ali quotas da Taxa Florestal, constan tes da Tab
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço sa ber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-Art. 1Q - Ficam alteradas as alíquotas da Taxa Florestal constantes da Tabela I,•da Lei nQ 194, de 28 de de zembro de 1987, que passarão a vigorar conforme Tabela I e Legen das I e II, parte integrante desta Lei.
+Art. 1º - Ficam alteradas as alíquotas da Taxa Florestal constantes da Tabela I,•da Lei nQ 194, de 28 de de zembro de 1987, que passarão a vigorar conforme Tabela I e Legen das I e II, parte integrante desta Lei.
 
-Art. 2Q - Esta Lei entra em vigor a partir de 01 de janeiro de 1993.
+Art. 2º - Esta Lei entra em vigor a partir de 01 de janeiro de 1993.
 
-Art. 3Q - Revogam-se as disposições em con
+Art. 3º - Revogam-se as disposições em con
 
 ~c\*- trário.
 

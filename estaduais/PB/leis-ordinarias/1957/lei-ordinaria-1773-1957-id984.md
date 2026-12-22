@@ -23,4 +23,4 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 Art. 1l - São isentas de impostos de transmis - são de propriedade "inter-vivos" e "causa-mortia" as transações já efetuadas e as que venham a realizar-se para a constituição de patrimônio da Diocese de Patos, até a sua instalação.
 
-**Art. 29** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de novembro de 1957, 692 da Proolamação da Republica. teario hiluna
+**Art. 2º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de novembro de 1957, 692 da Proolamação da Republica. teario hiluna

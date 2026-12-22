@@ -21,10 +21,10 @@ LEI N. 2,104 de 8 de de 19 59 Maio , de C toló do
 
 O Governador do Estado da Paraíba: Pago saber que o Poder Degislativo decreta e ou pau- ciono a seguinte bei:
 
-**Art. 19** - Pica elevada para tá 600.000,00 (ceiscen - tos mil cruzeiros), à subvenção anual encolida à Materidado Pa - dre Ibiapina, de Panoneiras. Parágra o único - Autoriza-se o Poder Suocutivo conceder a subvinção constante da artico primeiro à reternidade - Silva Mariz, de C tole do Rocha.
+**Art. 1º** - Pica elevada para tá 600.000,00 (ceiscen - tos mil cruzeiros), à subvenção anual encolida à Materidado Pa - dre Ibiapina, de Panoneiras. Parágra o único - Autoriza-se o Poder Suocutivo conceder a subvinção constante da artico primeiro à reternidade - Silva Mariz, de C tole do Rocha.
 
 Art. 2% - A desposa ora criad. figurerá nos futuros- orgamentos do Istado, ficando neste excrcício, autorizada o Govêrno a abrir o crédito especial neceseário ao cumprimento da lei.
 
-**Art. 39** - Ista Iei entrará en vigor na data da sua - publicação, revogadas as disposições es contririo. Palúcio do Vovêrno do Detado de Paraíba, em Joro Pos soa, 8 de Maio de 1959; 712 di Proclanação do República Sede por ele
+**Art. 3º** - Ista Iei entrará en vigor na data da sua - publicação, revogadas as disposições es contririo. Palúcio do Vovêrno do Detado de Paraíba, em Joro Pos soa, 8 de Maio de 1959; 712 di Proclanação do República Sede por ele
 
 PUBLIADO NO D.O.

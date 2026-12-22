@@ -14,6 +14,8 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 19, de 19 de novembro de 987
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DE RONDONIA
 
 Assembléia Legislativa ,-~ \ .: '1'11'1 \..~~ . •••.
@@ -24,8 +26,8 @@ Transfere, temporariamente, a sede do Poder Legislativo para o fim que menciona.
 
 A Assembléia Legislativa do Estado aprovou e eu promulgo a seguinte Resolução:
 
-**Art. 19** - Fica transferida, temporariamente, a sede do Poder Legislativo, no periodo de 07 a 18 de novembro do corrente ano, para o interior do Estado, a fim de que a Assem bléia por sua Comissão Interpartidária Pró-Constituinte, realize sessões de implantação dos nficleos para recebimento de sugestões, com vista à reforma da Constituição do Estado.
+**Art. 1º** - Fica transferida, temporariamente, a sede do Poder Legislativo, no periodo de 07 a 18 de novembro do corrente ano, para o interior do Estado, a fim de que a Assem bléia por sua Comissão Interpartidária Pró-Constituinte, realize sessões de implantação dos nficleos para recebimento de sugestões, com vista à reforma da Constituição do Estado.
 
-**Art. 29** - Esta Resolução entra em vigor na data de sua aprovaçao.
+**Art. 2º** - Esta Resolução entra em vigor na data de sua aprovaçao.
 
 Assembléia Legislativa, 5 de novembro de 1987.

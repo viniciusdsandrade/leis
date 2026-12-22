@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 115, de 14 de junho de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 X
 
 GOVERNO DO ESTADO DE RONDÔNIA
@@ -23,7 +25,7 @@ Disciplina a distribuição das parcelas do Imposto sobre Operações Relativas 
 
 0 GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei Complementar:
 
-Art. 1Q - As parcelas de receita perten centes aos municípios, provenientes do produto da arrecadação de impostos de competência do Estado e de transferências por este recebidas, serão distribuídas da seguinte forma:
+Art. 1º - As parcelas de receita perten centes aos municípios, provenientes do produto da arrecadação de impostos de competência do Estado e de transferências por este recebidas, serão distribuídas da seguinte forma:
 
 I - 75% (setenta e cinco por cento), na proporção do valor adicionado nas operações relativas â circula ção de mercadorias e nas prestações de serviços realizados em seu território;
 
@@ -41,11 +43,11 @@ GOVERNO DO ESTADO DE RONDÔNIA 02
 
 d) 19 % (dezenove por cento) em partes iguais
 
-Art. 2Q - Os municípios administrarão a conta aberta em estabelecimento oficial de crédito e de que são titulares, conjuntos, todos os municípios do Estado, de açor do com o que dispõe o Art. 4Q, da Lei Complementar Federal nQ 63, de 11 de janeiro de 1990.
+Art. 2º - Os municípios administrarão a conta aberta em estabelecimento oficial de crédito e de que são titulares, conjuntos, todos os municípios do Estado, de açor do com o que dispõe o Art. 4Q, da Lei Complementar Federal nQ 63, de 11 de janeiro de 1990.
 
 **Art. 3°** - Esta Lei Complementar entra em vigor na data de sua publicação.
 
-Art. 4Q - Revogam-se as disposições em contrário.
+Art. 4º - Revogam-se as disposições em contrário.
 
 Palácio do Governo do Estado de Rondo nia, em 14 de junho de 1994, 106Q da República.
 

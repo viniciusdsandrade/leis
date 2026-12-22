@@ -89,7 +89,7 @@ Art. 5• É. vedado a aplicação dos recursos do que trata esta lei como contr
 
 zação legislativas anteriormente concedidas ao Governo do Estado ' para contratação de operações de crédi'to ou empréstimos de qualque1 natureza, internos ou externos, que até a data da.public ação da presente Lei não tenham sido devidamente formalizadas pelas partes contratan tes.
 
-Art. 7Q Os prazos e forma de amortizaç ão e de carênci.:i, tnxas de juros e out.:.ros encareos r·clal.lvo.s aos crnpr'CE timos previstos no artigo primeiro desta Lei, deverão atender aos limites estabelecidos na legislação federal pertinente.
+Art. 7º Os prazos e forma de amortizaç ão e de carênci.:i, tnxas de juros e out.:.ros encareos r·clal.lvo.s aos crnpr'CE timos previstos no artigo primeiro desta Lei, deverão atender aos limites estabelecidos na legislação federal pertinente.
 
 Art. a• Como garantia a amortizaç ão do princi pal e acessórios dos empréstimos contratados para as finalidades ' de que trata esta Lei, o Poder Executivo Estadual fica autorizad o, na forma da Legislaçã o pertincn te, a o:fereccr· até o l lm1 te dos encargos a serem assumidos cotas-parte do Fundo de ParLlcipação dos Estados- FPE e Imposto sobre C.irculaçã o de Mercadori as e Serviços - ICMS, obrigando-se a consignar anualmente em seu orça mento, durante a vigência dos contratos , recursos necessari os a' cobertura dos compromissos resultantes desta Lei.
 

@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 19** - Os dispositivos da Lei nº 4.856, de 29 de julho de 1986, adiante mencionados, passam a vigorar com a seguinte redação: "Ementa: Cria o Fundo de Apoio ao Desenvolvimen to Industrial da Paraiba - FAIN, e determina outras providências.
 
-**Art. 19** - Fica criado o Fundo de Apoio ao Desenvolvimento Industrial da Paraíba - FAIN, visando a concessão de estímulos financei ros à implantação, à relocalização, à revitalização e à ampliação de em preendimentos industriais que sejam declarados, por seu Conselho Delibe rativo, de relevante interesse para o desenvolvimento do Estado.
+**Art. 1º** - Fica criado o Fundo de Apoio ao Desenvolvimento Industrial da Paraíba - FAIN, visando a concessão de estímulos financei ros à implantação, à relocalização, à revitalização e à ampliação de em preendimentos industriais que sejam declarados, por seu Conselho Delibe rativo, de relevante interesse para o desenvolvimento do Estado.
 
 **Art. 28** - ...
 

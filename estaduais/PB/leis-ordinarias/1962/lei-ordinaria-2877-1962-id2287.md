@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Parágrafo único** - A distribuição do crédito de que trata este artigo, pelas diversas rubricas orçamentárias, ficará a cargo da Con tadoria Geral do Estado.
 
-**Art. 22** - Constitui recurso para a abertura do crédito men cio nado no artigo anterior, o excesso de arrecadação verificado neste exer cício.
+**Art. 2º** - Constitui recurso para a abertura do crédito men cio nado no artigo anterior, o excesso de arrecadação verificado neste exer cício.
 
-**Art. 32** - Revogam-se as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa 24 de julho de 1962; 74º da Proclamação da República, 1s die
+**Art. 3º** - Revogam-se as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa 24 de julho de 1962; 74º da Proclamação da República, 1s die
 
 PUBLICADO NO D. OFICIAL DESTA DATA / 162
 

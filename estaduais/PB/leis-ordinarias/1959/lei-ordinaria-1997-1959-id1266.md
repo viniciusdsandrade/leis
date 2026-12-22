@@ -21,8 +21,8 @@ LEI N.° 1.997, DE 17 DE PRVEREIRO DE 1959. Autoriza o Poder Execu tivo a elevar
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 19** - Fica o Govêro do Estado autorizado a elevar para:: 1.500,00 (hun nil e quinhentos crumeiros) pensão mensal concedida a De Ines de Melo Castro, viúva do ex-servidor aposentado, Joaquia de Melo Castro, concedida pela Le1 n$ 1.212, de 21 de Junho de 1955.
+**Art. 1º** - Fica o Govêro do Estado autorizado a elevar para:: 1.500,00 (hun nil e quinhentos crumeiros) pensão mensal concedida a De Ines de Melo Castro, viúva do ex-servidor aposentado, Joaquia de Melo Castro, concedida pela Le1 n$ 1.212, de 21 de Junho de 1955.
 
-**Art. 28** - Fica ta bén o Govêrno autorizado • abrir o crédito necessário para a execução de presente lei.
+**Art. 2º** - Fica ta bén o Govêrno autorizado • abrir o crédito necessário para a execução de presente lei.
 
-**Art. 30** - Esta lel entraré en viçor na dat a de sua publicação, revogadas as disposições en cintrário. Paço da Assembléla Legislativa do Fatado de Pa raíba, 17 de reveretro de 1959° PRESIDENIE EM EXERCÍCIO L0 ENCHERÁRIO Ináciobesteitin 2E SERTARIO
+**Art. 3º** - Esta lel entraré en viçor na dat a de sua publicação, revogadas as disposições en cintrário. Paço da Assembléla Legislativa do Fatado de Pa raíba, 17 de reveretro de 1959° PRESIDENIE EM EXERCÍCIO L0 ENCHERÁRIO Ináciobesteitin 2E SERTARIO

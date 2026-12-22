@@ -21,10 +21,10 @@ LEI N° 632 , DE 30 DE OUTUBRO DE 1995. Institui o Dia do Técnico Agrícola.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-**Art. 10** - Fica instituído o "Dia do Técni co Agrícola", a ser comemorado no dia 05 (cinco) de novembro de cada ano.
+**Art. 1º** - Fica instituído o "Dia do Técni co Agrícola", a ser comemorado no dia 05 (cinco) de novembro de cada ano.
 
 **Art. 2°** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** - Revogam-se as disposições em con trário. Palácio do Governo do Estado de Rondônia, em 30 de outubro de 1995, 107º da República. VALDER PAPATH MATOS Governador
+**Art. 3º** - Revogam-se as disposições em con trário. Palácio do Governo do Estado de Rondônia, em 30 de outubro de 1995, 107º da República. VALDER PAPATH MATOS Governador
 
 Oficial 1°3380 do dia 31,10 / Diário Pub/icado no

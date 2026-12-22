@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 91, de 03 de novembro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA Gabinete do Governador
 
 LEI COMPLEMENTAR NQ 091 , DE 03 DE NOVEMBRO DE 1993
@@ -21,7 +23,7 @@ Altera, acrescenta, revoga e dá nova redação a dispositivos das Leis Compleme
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei Complementar:
 
-Art. 1Q - As Tabelas Salariais constan
+Art. 1º - As Tabelas Salariais constan
 
 tes do Anexo IV à Lei Complementar nQ 67, de 09 de dezembro de 1992, alterada pela Lei Complementar nQ 90, de 30 de setembro de 1993, que contém os vencimentos básicos, gratificações de representação e funções gratificadas dos servidores públicos estaduais, civis e mi litares da Administração Direta do Poder Executivo, Autarquias e Fundações, ficam reajustadas no percentual de 35% (trinta e cinco por cento), a partir de 1Q de outubro do corrente ano.
 
@@ -29,7 +31,7 @@ tes do Anexo IV à Lei Complementar nQ 67, de 09 de dezembro de 1992, alterada p
 
 CLASSE I REFERÊNCIA I A CR$ 1.145,21 I B 927,63 I C 705,71 I D 479,34 I E 248,45 I F 12,94
 
-Art. 2Q - O reajuste de 35% (trinta e cinco por\ cento) de que trata o artigo anterior, é extensivo aos
+Art. 2º - O reajuste de 35% (trinta e cinco por\ cento) de que trata o artigo anterior, é extensivo aos
 
 ií> Vo y
 
@@ -47,9 +49,9 @@ Lei Complementar nQ 58, de 07 de julho de 1992, passa a vigorar com a seguinte r
 
 Parágrafo único
 
-Art. 4Q - Fica instituída, no Poder Executivo, a gratificação Encargo a Agente Político no percentual de 200% (duzentos por cento) sobre o valor da remuneração dos car gos de Secretários de Estado, Adjunto e dirigentes de Autarquias e Fundações, de provimento em comissão, discriminados no Anexo IV , Tabelas I, II e III, da Lei Complementar nQ 67, de 09 de dezembro de 1992, não podendo ser estendida, vinculada, equiparada, acumula da ou computada a vencimento ou remuneração de qualquer outro gru po ocupacional, categoria funcional e cargos de provimento efetivo ou em comissão, nem servir de base de cálculo para concessão da gra tificação de produtividade e auxílio, previstos nos artigos 35, 36 e 47 da Lei Complementar nQ 67, de 09 de dezembro de 1992, nem em qualquer outra gratificação, auxílio, indenização ou adicional ins tituídos por lei.
+Art. 4º - Fica instituída, no Poder Executivo, a gratificação Encargo a Agente Político no percentual de 200% (duzentos por cento) sobre o valor da remuneração dos car gos de Secretários de Estado, Adjunto e dirigentes de Autarquias e Fundações, de provimento em comissão, discriminados no Anexo IV , Tabelas I, II e III, da Lei Complementar nQ 67, de 09 de dezembro de 1992, não podendo ser estendida, vinculada, equiparada, acumula da ou computada a vencimento ou remuneração de qualquer outro gru po ocupacional, categoria funcional e cargos de provimento efetivo ou em comissão, nem servir de base de cálculo para concessão da gra tificação de produtividade e auxílio, previstos nos artigos 35, 36 e 47 da Lei Complementar nQ 67, de 09 de dezembro de 1992, nem em qualquer outra gratificação, auxílio, indenização ou adicional ins tituídos por lei.
 
-Art. 5Q - Na parte final do "caput" do artigo 35 da Lei Complementar nQ 67, de 09 de dezembro de 1992, on de se lê:
+Art. 5º - Na parte final do "caput" do artigo 35 da Lei Complementar nQ 67, de 09 de dezembro de 1992, on de se lê:
 
 " ã razão de 0,0004 (quatro décimos de milésimos) da remuneração de Secretário de Estado, por ponto:"
 

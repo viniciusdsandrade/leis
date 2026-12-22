@@ -21,6 +21,6 @@ LEI N.° 2.949, DE 4, DE DESBO Reconhece de utilidade pública • autoriza e Go
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fies reconhecido como de ut111dado pública e Clube de Parequediano de Oampina Grande.
+**Art. 1º** - Fies reconhecido como de ut111dado pública e Clube de Parequediano de Oampina Grande.
 
-**Art. 29** - É o Poder Executivo autorizado a conceder ao Clube Je Paraquedismo de Campina Grande ma sub venção mual de 0$ 360.000,00 (trezentos e rescente n11 oru - zoiros) a sar pega em duodécinos. Art, 39 - Flea, Igualnente, o Poder Exoeuti- vo autorizado a abrir o erédito especial ao atendimento da despesa prevista na presente lei. Art, 48 - Bota lei entrará em vigor no dia 18 de janeiro do práxino eno, revogadas se disposições en cog trário. Paço de Ansembléia legialativa, do Setado de Paraíba, em João Possos, 4 de dezembro de 1962. PREBIDETYY 11 SEORTÂNIO Sanfol Ara- 28 SECRETÁRIO
+**Art. 2º** - É o Poder Executivo autorizado a conceder ao Clube Je Paraquedismo de Campina Grande ma sub venção mual de 0$ 360.000,00 (trezentos e rescente n11 oru - zoiros) a sar pega em duodécinos. Art, 39 - Flea, Igualnente, o Poder Exoeuti- vo autorizado a abrir o erédito especial ao atendimento da despesa prevista na presente lei. Art, 48 - Bota lei entrará em vigor no dia 18 de janeiro do práxino eno, revogadas se disposições en cog trário. Paço de Ansembléia legialativa, do Setado de Paraíba, em João Possos, 4 de dezembro de 1962. PREBIDETYY 11 SEORTÂNIO Sanfol Ara- 28 SECRETÁRIO

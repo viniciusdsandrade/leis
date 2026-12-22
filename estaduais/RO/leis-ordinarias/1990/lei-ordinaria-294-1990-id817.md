@@ -21,7 +21,7 @@ Lei n° 294 de 22 de outubro de 1990. Matéria vetada pelo Governador do Estado 
 
 O Presidente da Assembléia Legislativa do Assem de Rondônia manteve e eu, Oswaldo Piana, Presidente da bléia, nos termos do $ 7º, do art. 42 da Constituição do Esta do, promulgo a seguinte Lei:
 
-**Art. 10** - Ficam revogados os artigos 69, 89 e 9°; da Lei n° 259, de 28 de dezembro de 1989.
+**Art. 1º** - Ficam revogados os artigos 69, 89 e 9°; da Lei n° 259, de 28 de dezembro de 1989.
 
 **Art. 29** - Esta Lei entra em vigor na data de sua publicação.
 

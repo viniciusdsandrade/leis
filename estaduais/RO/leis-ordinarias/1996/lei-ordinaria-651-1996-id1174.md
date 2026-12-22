@@ -19,7 +19,7 @@ LEI N° 651 , DE 22 DE FEVEREIRO DE 1996. Dispõe sobre a abertura de crédito s
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguin te Lei:
 
-**Art. 10** - Fica o Poder Executivo autoriza do a:
+**Art. 1º** - Fica o Poder Executivo autoriza do a:
 
 I - abrir créditos suplementares, até o li mite de 50% (cinquenta por cento) do total da despesa constante dos orçamentos que integram a Lei n° 650, de 29 de dezembro de 1995, que "Estima a receita e fixa a despesa do Estado de Rondônia para o exercício financeiro de 1996", utilizando como recursos as formas previstas no inciso III, do parágrafo primeiro do artigo 43 da Lei Federal n° 4320, de 17 de março de 1964;
 
@@ -35,8 +35,8 @@ III - os recursos destinados à cobertura do inciso II, decorrerão da anulaçã
 
 $ 3º - A abertura de crédito suplementar a projeto/atividade depende de constar na Unidade Orçamentária a que se refere, o Grupo de Despesa necessário à sua classificação.
 
-**Art. 20** - Aplicam-se aos orçamentos dos Po deres do Legislativo, Judiciário e do Ministério Público as mes mas prescrições contidas no artigo 1º, inciso I, desta Lei, e po derão ser efetuados por resolução ou ato próprio, devendo ser, pos teriormente, comunicada à Secretaria de Estado de Planejamento e Coordenação Geral, para a devida regularização no Sistema Orçamen tário do Estado - ORCAM.
+**Art. 2º** - Aplicam-se aos orçamentos dos Po deres do Legislativo, Judiciário e do Ministério Público as mes mas prescrições contidas no artigo 1º, inciso I, desta Lei, e po derão ser efetuados por resolução ou ato próprio, devendo ser, pos teriormente, comunicada à Secretaria de Estado de Planejamento e Coordenação Geral, para a devida regularização no Sistema Orçamen tário do Estado - ORCAM.
 
-**Art. 30** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 3º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 40** - Revogam-se as disposições em con trário. Palácio do Governo do Estado de Rondônia, em 22 de fevereiro de 1996, 108º da República. VALDIR RAUPP DE MATOS Governador
+**Art. 4º** - Revogam-se as disposições em con trário. Palácio do Governo do Estado de Rondônia, em 22 de fevereiro de 1996, 108º da República. VALDIR RAUPP DE MATOS Governador

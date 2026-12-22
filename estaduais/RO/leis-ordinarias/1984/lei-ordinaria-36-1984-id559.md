@@ -23,11 +23,11 @@ LEI N° DE DEZEMBRO DE , DE Institui o dia 6 de agosto como o 'Dia do Poder Le g
 
 O GOVERNADOR DO ESTADO DE RONDÓNIA Faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-**Art. 19** Fica instituído o dia 6 de agos to como o 'Dia do Poder Legislativo do Estado".
+**Art. 1º** Fica instituído o dia 6 de agos to como o 'Dia do Poder Legislativo do Estado".
 
 **Art. 2º** A presente Lei entra em vigor na data de sua publicação.
 
-**Art. 30** Revogam-se as disposições em con trário.
+**Art. 3º** Revogam-se as disposições em con trário.
 
 Porto Velho, de dezembro de 1984. ad lues JORGE TEIXEIRA DE OLIVEIRA Governador marlislan WALDEREDO PAIVA DOS SANTOS Secretário do Interior e Justiça
 

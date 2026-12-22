@@ -23,13 +23,13 @@ Institui o Curso de Reciclagem Periódica Obrigatória para Oficiais e Praças d
 
 O GOVERNADOR DO ESTADO DE RONDONIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-**Art. 10** - Fica instituído o Curso de Re ciclagem Periódica Obrigatória para Oficiais e Praças da Poli cia Militar do Estado de Rondônia.
+**Art. 1º** - Fica instituído o Curso de Re ciclagem Periódica Obrigatória para Oficiais e Praças da Poli cia Militar do Estado de Rondônia.
 
 **Parágrafo único** - O curso de que trata este artigo, deverá, obrigatoriamente, constar de noções bási cas sobre a atividade ostensiva e de preservação da ordem pú blica, função constitucional da Polícia Militar.
 
-**Art. 29** - As despesas decorrentes da exe cução desta Lei, correrão à conta de verba própria do orçamen to .
+**Art. 2º** - As despesas decorrentes da exe cução desta Lei, correrão à conta de verba própria do orçamen to .
 
-**Art. 39** - O Poder Executivo, regulamen tará dentre de 90 (noventa) dias, as diretrizes e carga horá ria deste curso.
+**Art. 3º** - O Poder Executivo, regulamen tará dentre de 90 (noventa) dias, as diretrizes e carga horá ria deste curso.
 
 **Art. 49** - Esta Lei entra em vigor na da ta de sua publicação.
 

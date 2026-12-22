@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 361, de 06 de janeiro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA
 
 GOVERNADORIA
@@ -23,15 +25,15 @@ Institui gratificação prêmio de produtividade em favor dos oficiais de justi�
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica instituída a gratifica ção prêmio de produtividade devida aos oficiais de justiça e avaliadores do Poder Judiciário.
+**Art. 1º** - Fica instituída a gratifica ção prêmio de produtividade devida aos oficiais de justiça e avaliadores do Poder Judiciário.
 
-Art. 2Q - A forma de pagamento da gra tificação instituída por esta Lei será regulamentada por Reso lução do Tribunal de Justiça.
+Art. 2º - A forma de pagamento da gra tificação instituída por esta Lei será regulamentada por Reso lução do Tribunal de Justiça.
 
-**Art. 39** - As despesas decorrentes da execução desta Lei, correrão à conta de dotação orçamentária própria.
+**Art. 3º** - As despesas decorrentes da execução desta Lei, correrão à conta de dotação orçamentária própria.
 
-Art. 4Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 4º - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 59** - Revogam-se as disposições em contrário.
+**Art. 5º** - Revogam-se as disposições em contrário.
 
 Palácio do Governo do Estado de Rondo nia, em 06 de janeiro de 1992, 1049 da República.
 

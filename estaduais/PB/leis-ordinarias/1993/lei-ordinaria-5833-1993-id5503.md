@@ -31,7 +31,7 @@ Art. lQ - Fica o Poder Executivo Estadual autorizado a promover a venda ao públ
 
 **Parágrafo único** - O Estado da Paraíba permanecerá co mo acionista controlador da SAELPA.
 
-Art. 2Q - As vendas públicas dos direitos de subscri ção de ações e do(s) lote(s) de ações ordinárias da SAELPA, pertencentes ao Estado, deverão ocorrer por ocasião da abertura do capital social da empresa e do lançamento público de suas ações, observados os prazos estabelecidos na legislação vigente.
+Art. 2º - As vendas públicas dos direitos de subscri ção de ações e do(s) lote(s) de ações ordinárias da SAELPA, pertencentes ao Estado, deverão ocorrer por ocasião da abertura do capital social da empresa e do lançamento público de suas ações, observados os prazos estabelecidos na legislação vigente.
 
 **Parágrafo único** - Os preços de venda dos direitos de subscrição de ações deverão ser aqueles que forem obtidos no regi me de melhor oferta, apregoada em leilão, em Bolsa de Valores e, o preço unitário de venda de ações relativas ao lote de ações do Esta-
 
@@ -45,7 +45,7 @@ CAE/nvs
 
 do nao deverá ser inferior àquele que for aceito pela SAELPA para o lançamento das novas ações a serem colocadas no mercado de capitais.
 
-**Art. 30** - Esta Lei entrará em vigor na data de sua publicaçã o, revogadas as disposiçõ es em contrário .
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicaçã o, revogadas as disposiçõ es em contrário .
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 28 de dezembro de 1993; 1050 da Proclamaç ão da República .
 

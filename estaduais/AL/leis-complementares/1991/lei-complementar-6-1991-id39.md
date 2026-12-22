@@ -21,7 +21,7 @@ LEI COMPLEMENTAR NO 06/91 ALTERA DISPOSITIVOS DA LEI COMPLEMENTAR NO 01, de 27.0
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar
 
-**Art. 19** O inciso IV do artigo 20 da Lei Complementar ng 01, de 27 de março de 1990, passa a viger com a seguinte redação:
+**Art. 1º** O inciso IV do artigo 20 da Lei Complementar ng 01, de 27 de março de 1990, passa a viger com a seguinte redação:
 
 I -
 
@@ -31,9 +31,9 @@ III -
 
 IV - a arrecadação em pelo menos 01 (um) dos 05 (cinco) dos últimos exercícios financeiros em 02 (dois) milésimos da Receita Estadual de impostos.
 
-**Art. 29** Ficam supressos os §§ 20 do artigo 19 e 28 do ar-. tigo 39.
+**Art. 2º** Ficam supressos os §§ 20 do artigo 19 e 28 do ar-. tigo 39.
 
-**Art. 39** O Artigo 59 da Lei Complementar n° 01, de 27.03.
+**Art. 3º** O Artigo 59 da Lei Complementar n° 01, de 27.03.
 
 "Art. 59 A eleição para Prefeito, Vice-Prefeito e Vereado res do novo Município, deverá ocorrer até 180 (cento e oitenta) dias após a promulgação da lei que o criou e de acordo com Resolução a ser expedida pelo Tribunal Regional Eleitoral até 30 (trinta) dias após
 
@@ -67,14 +67,14 @@ III - Por representação popular, assinada por 1/3 (um terço) dos eleitores do
 
 **§ 89** Caso seja destituído o Administrador Municipal, Presidente da Assembléia Legislativa na mesma sessão convocará Sessão Extraordinária para 30 (trinta) minutos após o encerramento da anterior para que seja procedida nova eleição de acordo com o que determina a presente lei."
 
-**Art. 49** O artigo 89 da Lei Complementar n° 01, de 27.03.
+**Art. 4º** O artigo 89 da Lei Complementar n° 01, de 27.03.
 
 "Art. 89 Os encargos, bem como todas as obrigações sociais e trabalhistas, inclusive quaisquer indenizações dos servidores Municipais que prestam seus serviços na área do novo Município, conti nuarão a ser de responsabilidade do novo Município somente a partir da data que o mesmo receber a primeira parcela dos Tributos Estaduais ou Federais, a ele devido.
 
 Parágrafo Único - O Administrador Municipal poderá requisitar perante o Prefeito do Município ou dos Prefeitos dos Municípios de origem, para serviços imediatos no novo Município, quaisquer dos estiverem funcionários do Município ou dos Municípios de origem que prestando serviço na área do novo Município".
 
-**Art. 59** O artigo 99 da Lei Complementar n° 01, de 27.03.
+**Art. 5º** O artigo 99 da Lei Complementar n° 01, de 27.03.
 
 "Art. 99 Os prédios, utensílios e mobiliários de uso público do município ou dos municípios de origem que se situarem no novo município, passarão a pertencer sem ônus ou indenização devida ao novo município, a partir da data da sanção da Lei criando o mesmo".
 
-**Art. 69** Esta lei entrará em vigor na data de sua publica ção, revogadas as disposições em contrário. PALACIO MARECHAL FLORIANO, em Maceió, 18 de de 1991, 1039 da República. навою видя GERALDO BULHOES Ival Peixoto ridião | /acn.
+**Art. 6º** Esta lei entrará em vigor na data de sua publica ção, revogadas as disposições em contrário. PALACIO MARECHAL FLORIANO, em Maceió, 18 de de 1991, 1039 da República. навою видя GERALDO BULHOES Ival Peixoto ridião | /acn.

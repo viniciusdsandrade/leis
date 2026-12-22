@@ -21,8 +21,8 @@ LEI N. 946. de 31 de outubro de 19 53 Concede pensão a g. Francisca Marques de 
 
 O Governador do Estado da Paralba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica concedida a d. Francisca Mar - ques de Carvalho, viúva do ex-Presidente do Estado Álvaro de Carvalho, a pensão mensal de ($ 1.000,00 (hum m11 cruzeiros).
+**Art. 1º** - Fica concedida a d. Francisca Mar - ques de Carvalho, viúva do ex-Presidente do Estado Álvaro de Carvalho, a pensão mensal de ($ 1.000,00 (hum m11 cruzeiros).
 
-**Art. 28** - O Govêrno do Estado abrirá o créd1- to necessário à execução da presente Lei, revogadas as dispo sições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 31 de outubro de 1953½ 650 da Proclamação da República. Ja fian la de tem a
+**Art. 2º** - O Govêrno do Estado abrirá o créd1- to necessário à execução da presente Lei, revogadas as dispo sições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 31 de outubro de 1953½ 650 da Proclamação da República. Ja fian la de tem a
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVÊRNO, 7-Novembro-1953

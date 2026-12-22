@@ -27,7 +27,7 @@ Autoriza o Poder Executivo a instituir a Fundação Senador Ruy Carneil'o e dá 
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica o Poder Executivo autorizado a instituir a Fundação Senador Ruy Carn eiro, que se regerá por lei e por Estatuto aprovado por Decreto do Chefe do Poder Executivo, vinculada à Secretaria de Estado da Educação e Cul tura.
+**Art. 1º** Fica o Poder Executivo autorizado a instituir a Fundação Senador Ruy Carn eiro, que se regerá por lei e por Estatuto aprovado por Decreto do Chefe do Poder Executivo, vinculada à Secretaria de Estado da Educação e Cul tura.
 
 **Parágrafo único.** A estrutura, as competências, as atri buições dos dirigentes e as normas gerais de func ionamento da Fundação constarão no Estatuto aprovado por Decreto do Chefe do Poder Executivo.
 

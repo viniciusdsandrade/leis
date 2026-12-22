@@ -27,13 +27,13 @@ Art. lQ - A representacão dos cargos comissionados classificados nos símbolos 
 
 Parágrafo Onico - As remuneracões dos cargos de dirigentes em Empresas Públicas e Sociedades de Economia Mista, atendido o disposto no art. 173 da Constituicão Federal, serão fixadas por proposta do Governador do Estado, através de seu representante, à respectiva Assembléia Geral ou Conselho, conforme o caso.
 
-Art. 2Q - Os vencimentos dos cargos em comissão re feridos nesta Lei deverão ser ajustados ao limite estabelecido na
+Art. 2º - Os vencimentos dos cargos em comissão re feridos nesta Lei deverão ser ajustados ao limite estabelecido na
 
 Lei Complementar nQ 15/93.
 
-Art. 3Q - A classificacão das entidades por categoria será feita por Decreto do Governador do Estado.
+Art. 3º - A classificacão das entidades por categoria será feita por Decreto do Governador do Estado.
 
-Art. 4Q - Esta Lei entra em vigor na data de sua publicacão, retroagindo seus efeitos pecuniários ao dia 111 de mar co de 1993.
+Art. 4º - Esta Lei entra em vigor na data de sua publicacão, retroagindo seus efeitos pecuniários ao dia 111 de mar co de 1993.
 
 CAE/nvs
 

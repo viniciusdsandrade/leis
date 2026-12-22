@@ -21,12 +21,12 @@ LEI N° 282, DE 20 DE DEZEMBRO DE 1948 Cria o Serviço Estadual de Defesa Sanita
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica criado o Serviço Estadual de De fesa Sanitaria Animal (SEDSA), subordinado à Secretaria da A gricultura e Obras Públicas e destinado à proteção dos rebanhos, em cooperação com o Serviço de Defesa Sanitária Animal, do Ministério da Agricultura.
+**Art. 1º** - Fica criado o Serviço Estadual de De fesa Sanitaria Animal (SEDSA), subordinado à Secretaria da A gricultura e Obras Públicas e destinado à proteção dos rebanhos, em cooperação com o Serviço de Defesa Sanitária Animal, do Ministério da Agricultura.
 
-**Art. 28** - O SEDSA. terá na cidade de Campina Gran de a sua séde, e postos auxiliares nas cidades de Guarabira, la tos, Monteiro, Itaporanga e Cajazeiras.
+**Art. 2º** - O SEDSA. terá na cidade de Campina Gran de a sua séde, e postos auxiliares nas cidades de Guarabira, la tos, Monteiro, Itaporanga e Cajazeiras.
 
-**Art. 38** - Ficam criados, no SEDSA, os seguintes cargos: 1 de Veterinário Chefe - padrão "p"; "N"; de Veterinarios Ajudantes - "H". de Auxiliares Itinerantes -
+**Art. 3º** - Ficam criados, no SEDSA, os seguintes cargos: 1 de Veterinário Chefe - padrão "p"; "N"; de Veterinarios Ajudantes - "H". de Auxiliares Itinerantes -
 
-**Art. 48** - O Govêrno do Estado regulamentará a execução da presente Le1, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Fa- raíba, em 20 de Dezembro de 1948. Adivindanti bareli Y EPM/
+**Art. 4º** - O Govêrno do Estado regulamentará a execução da presente Le1, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Fa- raíba, em 20 de Dezembro de 1948. Adivindanti bareli Y EPM/
 
 PUBLICADA na Secretar, digo, publicada no DIÁHIO OFICIAL do dia 24 de dezembro de 1948. SECHUTARIA DA ASSEMALEIA, 24-Dezeubro-1918 10 SECRETIPIO

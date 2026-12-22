@@ -21,9 +21,9 @@ O Governador do Estado do Piauí FAÇO saber que o Poder Legislativo decreta e e
 
 ### TÍTULO I DA FINALIDADE, COMPETENCIA E ORGANIZAÇÃO CAPITULO I Da Finalidade e Competência
 
-**Art. 19** - A Advocacia Geral do Estado é a instituição destinada a promover a representação judicial e extrajudicial do Estado, bem como executar as atividades de consultoria : e assessoramento jurídicos do Poder Executivo.
+**Art. 1º** - A Advocacia Geral do Estado é a instituição destinada a promover a representação judicial e extrajudicial do Estado, bem como executar as atividades de consultoria : e assessoramento jurídicos do Poder Executivo.
 
-**Art. 29** - Compete à Avocacia Geral do Estado:
+**Art. 2º** - Compete à Avocacia Geral do Estado:
 
 I - representar, judicial e extrajudicialmente, o Es tado, suas entidades da Administração Indireta, incluídas as fundações, e as empresas sob controle estadual;
 
@@ -41,9 +41,9 @@ O Governador do Estado do Piauí FAÇO saber que o Poder Legislativo decreta e e
 
 ### TÍTULO I DA FINALIDADE, COMPETÊNCIA E ORGANIZAÇÃO CAPITULO I Da Finalidade e Competência
 
-**Art. 19** - A Advocacia Geral do Estado é a instituição destinada a promover a representação judicial e extrajudicial do Estado, bem como executar as atividades de consultoria : e assessoramento jurídicos do Poder Executivo.
+**Art. 1º** - A Advocacia Geral do Estado é a instituição destinada a promover a representação judicial e extrajudicial do Estado, bem como executar as atividades de consultoria : e assessoramento jurídicos do Poder Executivo.
 
-**Art. 29** - Compete à Advocacia Geral do Estado:
+**Art. 2º** - Compete à Advocacia Geral do Estado:
 
 I - representar, judicial e extrajudicialmente, o Es tado, suas entidades da Administração Indireta, incluídas as fundações, e as empresas sob controle estadual;
 
@@ -209,13 +209,13 @@ IX - organizar, consoante procedimento estabelecido' no Regimento Interno, lista
 
 **Art. 7º** - Aos órgãos setoriais compete a execução das atividades jurídicas de representação judicial e extrajudi - cial, de consultoria e assessoramento jurídicos dos órgãos e entidades que integrarem.
 
-**Art. 89** - Compete à Procuradoria da Fazenda Estadual, órgão da Secretaria de Fazenda, a representação do Estado na execução de divida ativa de qualquer natureza.
+**Art. 8º** - Compete à Procuradoria da Fazenda Estadual, órgão da Secretaria de Fazenda, a representação do Estado na execução de divida ativa de qualquer natureza.
 
 TITULO II DA PROCURADORIA GERAL DO ESTADO
 
 #### CAPÍTULO I Da finalidade e Competência
 
-**Art. 99** - A Procuradoria Geral do Estado é o órgão central do Sistema de Atividade Jurídica do Poder Executivo e da Administração Publica Estadual, constituindo-se em ins tância máxima das atividades de representação judicial, con sultoria e assessoramento jurídicos do Poder Executivo.
+**Art. 9º** - A Procuradoria Geral do Estado é o órgão central do Sistema de Atividade Jurídica do Poder Executivo e da Administração Publica Estadual, constituindo-se em ins tância máxima das atividades de representação judicial, con sultoria e assessoramento jurídicos do Poder Executivo.
 
 **Art. 10** - A Procuradoria Geral do Estado goza de autonomia administrativa e funcional, nos limites da Constitui ção Estadual, competindo-lhe:
 

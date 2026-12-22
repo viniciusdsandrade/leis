@@ -21,11 +21,11 @@ LEI N. 2.696 de 28 de dezembro de 19 61 Autoriza o Govêrno do Estado a conceder
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 18** - Fica o Govêro autorizado a conceder un auxí 110 de C$ 500.000,00 (quinhentos mil cruzeiros) ao "LAR DA CRI ANÇA", instituição de assistência social, fundada pela Federação Espírita Paraibana, con séde nesta Capital. Parágrafo inico - O auxilio de que trata o presente ar tigo destina-se à construção, Já iniciada, do edifício-séde da beneficiária, à Avenida General Bento da Gama, nesta cidade.
+**Art. 1º** - Fica o Govêro autorizado a conceder un auxí 110 de C$ 500.000,00 (quinhentos mil cruzeiros) ao "LAR DA CRI ANÇA", instituição de assistência social, fundada pela Federação Espírita Paraibana, con séde nesta Capital. Parágrafo inico - O auxilio de que trata o presente ar tigo destina-se à construção, Já iniciada, do edifício-séde da beneficiária, à Avenida General Bento da Gama, nesta cidade.
 
-**Art. 22** - Para o cumprimento desta Lei, fica igualmente autorizado o Poder Executivo a abrir, pela Secretaria de Vi ação e Obras Públicas, o competente crédito especial.
+**Art. 2º** - Para o cumprimento desta Lei, fica igualmente autorizado o Poder Executivo a abrir, pela Secretaria de Vi ação e Obras Públicas, o competente crédito especial.
 
-**Art. 39** - Revogadas as disposições em contrário, esta
+**Art. 3º** - Revogadas as disposições em contrário, esta
 
 Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estade da Paraiba,, em João Pes - soa, 28 de Dezembro de 1961; 72% da Proclamação da Repúblioa
 

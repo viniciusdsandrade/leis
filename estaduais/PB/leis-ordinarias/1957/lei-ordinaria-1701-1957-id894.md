@@ -21,8 +21,8 @@ LEI N. 1.701, de 9 de abril de 19 57 Cria, no Dopertarento de Educação, a fun�
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e cu sanciono a soguinte Lei:
 
-**Art. 18** - Fica criado, no Departamento de Educação, da Socreteria de Educação e Cultura, a função de Assistente de Pes - soal, Referência X, da Tabola Humérica do Monsalista.
+**Art. 1º** - Fica criado, no Departamento de Educação, da Socreteria de Educação e Cultura, a função de Assistente de Pes - soal, Referência X, da Tabola Humérica do Monsalista.
 
-**Art. 20** - Para ocorrer às despesas decorrentes da presen te 1o1, fica aberto o crédito espreial de 6) 30.800,00 (trinta n11. e oitocentos cruzeiros), con vigência en dois exercíeios.
+**Art. 2º** - Para ocorrer às despesas decorrentes da presen te 1o1, fica aberto o crédito espreial de 6) 30.800,00 (trinta n11. e oitocentos cruzeiros), con vigência en dois exercíeios.
 
-**Art. 30** - Revogan-so as disposições en contrário. Palácio do Govêrno do Estado da Paraíba, er Joño Pessoa, 9 de abril de 1957, 690 da Proclanação da Ropública.
+**Art. 3º** - Revogan-so as disposições en contrário. Palácio do Govêrno do Estado da Paraíba, er Joño Pessoa, 9 de abril de 1957, 690 da Proclanação da Ropública.

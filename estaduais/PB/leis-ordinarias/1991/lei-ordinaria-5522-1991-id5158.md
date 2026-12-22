@@ -23,11 +23,11 @@ Reconhece de Utilidade Pública Estadual a Sociedade São Vicente de Paulo, Cuit
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Pública Estadual a Sociedade são Vicente de Paulo, com sede e foro na cidade de Cuité-Pb.
+**Art. 1º** - Fica reconhecida de Utilidade Pública Estadual a Sociedade são Vicente de Paulo, com sede e foro na cidade de Cuité-Pb.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes soa,26 de dezembro de 1991; 1030 da Proclamação da República.
 

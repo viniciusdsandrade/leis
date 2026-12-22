@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 446, de 23 de dezembro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI NQ 446 DE 23 DE DEZEMBRO DE 1992
 
 Autoriza a transferência do
@@ -27,11 +29,11 @@ Elétricas de Rondônia S/A - CERON.
 
 **Art. 1°** - Fica o Poder Executivo au m torizado a transferir todo o acervo patrimonial relativo aos servi w ços de energia elétrica das localidades discriminadas no Anexo I dej3 ta Lei às Centrais Elétricas de Rondônia S/A - CERON.
 
-Art. 2Q - As Centrais Elétricas de Rondônia S/A - CERON, procederá a emissão de ações nominativas em favor do Governo do Estado de Rondônia no montante do acervo patri monial devido, atualizado monetariamente.
+Art. 2º - As Centrais Elétricas de Rondônia S/A - CERON, procederá a emissão de ações nominativas em favor do Governo do Estado de Rondônia no montante do acervo patri monial devido, atualizado monetariamente.
 
-Art. 3Q - Fica autorizado o Poder Executivo e as Centrais Elétricas de Rondônia S/A - CERON em um pra zo de 30 (trinta) dias, após a publicação no Diário Oficial do Esta do, proceder todos os ajustes contábeis e financeiros do referido acervo, no montante de Cr$ 330.886.000,00 ( trezentos e trinta mi lhões, oitocentos e oitenta e seis mil cruzeiros) a preços de ju lho/91, apurados de acordo com tombamento realizado, nos termos da legislação em vigor.
+Art. 3º - Fica autorizado o Poder Executivo e as Centrais Elétricas de Rondônia S/A - CERON em um pra zo de 30 (trinta) dias, após a publicação no Diário Oficial do Esta do, proceder todos os ajustes contábeis e financeiros do referido acervo, no montante de Cr$ 330.886.000,00 ( trezentos e trinta mi lhões, oitocentos e oitenta e seis mil cruzeiros) a preços de ju lho/91, apurados de acordo com tombamento realizado, nos termos da legislação em vigor.
 
-Art. 4Q - Esta Lei entra em vxgor na data de sua publicação.
+Art. 4º - Esta Lei entra em vxgor na data de sua publicação.
 
 Q
 

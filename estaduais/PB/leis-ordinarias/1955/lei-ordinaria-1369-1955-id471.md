@@ -21,8 +21,8 @@ LEI NO 1,369, DE 7 DE DEZEMBRO DE 1955. Concede sensão.
 
 O Presidente da Assembléia fas saber que o Poder LariA Lativo do Estado decreta e promulga a seguinte leis
 
-**Art. 18** - Pica concedida a d, Blina Gomas Barbona, viá va do ex-servidor publico Antônio Gomes Barbosa e aos seus filhos na nores Lauro, Adenar e Haria do Carmo, uma pensão mensal de & •seres 300,00 (oitocentos cruzeiros).
+**Art. 1º** - Pica concedida a d, Blina Gomas Barbona, viá va do ex-servidor publico Antônio Gomes Barbosa e aos seus filhos na nores Lauro, Adenar e Haria do Carmo, uma pensão mensal de & •seres 300,00 (oitocentos cruzeiros).
 
-**Art. 28** - O benefício desta lai será atribuido à rasão de O 500,00 (quinhentos craseiros) para de Ellsa e de f$ 100,00 com cruzeiros), para cada filho, enquanto persistitem a viuves ‹ menoridade, respetivamente.
+**Art. 2º** - O benefício desta lai será atribuido à rasão de O 500,00 (quinhentos craseiros) para de Ellsa e de f$ 100,00 com cruzeiros), para cada filho, enquanto persistitem a viuves ‹ menoridade, respetivamente.
 
-**Art. 38** - Esta sal entrará en vigor na data de maa blicação, revogadas as disponições em contrário, Paço da Assembléia Logialetive do Batado de Paralba, y de Dezembro de 1955. Ram bani de Cant PR38 IDENTE 18 SECRETÁRIO Pelagio Para Publicado no STARTO DO PODER EGISLATIVO, 10-12-1955)
+**Art. 3º** - Esta sal entrará en vigor na data de maa blicação, revogadas as disponições em contrário, Paço da Assembléia Logialetive do Batado de Paralba, y de Dezembro de 1955. Ram bani de Cant PR38 IDENTE 18 SECRETÁRIO Pelagio Para Publicado no STARTO DO PODER EGISLATIVO, 10-12-1955)

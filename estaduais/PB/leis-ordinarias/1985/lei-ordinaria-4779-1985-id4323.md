@@ -47,8 +47,8 @@ Parágrafo Único - No caso previsto neste art.a san ção será imposta em deco
 
 **Art. 6º** - O Posto de Medicamento que deixar de fun cionar, por mais de 30 (trinta) dias, terá sua licença cancelada.
 
-**Art. 78** - Não será permitida a mudança de estabele cimento para local diverso do previsto na licença inicial, salvo se condicionada a prévia aprovação do Departamento de Fiscalização, observando o estatuído na legislação vigente e em normas supletivas que foram baixadas.
+**Art. 7º** - Não será permitida a mudança de estabele cimento para local diverso do previsto na licença inicial, salvo se condicionada a prévia aprovação do Departamento de Fiscalização, observando o estatuído na legislação vigente e em normas supletivas que foram baixadas.
 
-**Art. 89** - A presente Lei entrara em vigor na data de sua publicação.
+**Art. 8º** - A presente Lei entrara em vigor na data de sua publicação.
 
-**Art. 99** - Revogam-se as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de dezembro de 1985; 978 da Proclamação da República. JOSE CARIOS DA SILVA JUNIO GOVERNADOF EM EXERCICIO José Tota Soares de Figueiredo Secretário da Saúde
+**Art. 9º** - Revogam-se as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de dezembro de 1985; 978 da Proclamação da República. JOSE CARIOS DA SILVA JUNIO GOVERNADOF EM EXERCICIO José Tota Soares de Figueiredo Secretário da Saúde

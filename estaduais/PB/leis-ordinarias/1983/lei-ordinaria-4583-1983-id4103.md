@@ -21,9 +21,9 @@ LEI N.° 4.583 de 19 83 Dezembro Dispõe sobre a fiscalização financeira e or�
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - A Assembléia Legislativa, exercerá a fisca lização financeira e orçamentária do Estado, mediante o controle externo, com o auxilio do Tribunal de Contas do Estado, na forma do art. 49 da Cons tituição Estadual.
+**Art. 1º** - A Assembléia Legislativa, exercerá a fisca lização financeira e orçamentária do Estado, mediante o controle externo, com o auxilio do Tribunal de Contas do Estado, na forma do art. 49 da Cons tituição Estadual.
 
-**Art. 29** - O controle externo compreenderá:
+**Art. 2º** - O controle externo compreenderá:
 
 I - a apreciação das contas do Governador do Estado;
 
@@ -33,7 +33,7 @@ III - o julgamento das contas dos administradores e de mais responsáveis por be
 
 Parágrafo Único - No exercício das atribuições pre - vistas neste artigo, o Tribunal de Contas do Estado praticará os atos con signados na Constituição, nesta Lei e nas que dispuserem sobre sua competência e jurisdição.
 
-**Art. 39** - A Assembléia Legislativa, por deliberação do Plenário ou por iniciativa da Comissão de Finanças, Orçamento e Tomada de Contas, poderá requisitar ao Tribunal de Contas do Estado:
+**Art. 3º** - A Assembléia Legislativa, por deliberação do Plenário ou por iniciativa da Comissão de Finanças, Orçamento e Tomada de Contas, poderá requisitar ao Tribunal de Contas do Estado:
 
 I - informações sobre contas de órgãos e entidades da administração estadual (V E T A D O), sujeitas ao seu julgamento;
 
@@ -51,7 +51,7 @@ IV - inspeção em órgãos ou entidades de que trata o item I, quando o relató
 
 **§ 29** - As informações de que trata este artigo deverão ser prestadas dentro de 30 (trinta) dias e a inspeção deverá ser realizada no prazo de 60 (sessenta) dias, salvo prorrogação que deverá ser previamente pedida à Assembléia Legislativa, que solicitará a providências.
 
-**Art. 49** - O pedido de informações, a inspeção, a diligência ou a investigação que envolverem atos ou despesas de natureza secreta, serão formulados e atendidos com observância des ta classificação, sob pena de responsabilidade de quem a violar, a purada na forma da Lei.
+**Art. 4º** - O pedido de informações, a inspeção, a diligência ou a investigação que envolverem atos ou despesas de natureza secreta, serão formulados e atendidos com observância des ta classificação, sob pena de responsabilidade de quem a violar, a purada na forma da Lei.
 
 **Art. 59** - No exercício de suas atribuições, o Tribunal de Contas do Estado, representará à Assembléia Legislativa e ao Poder Executivo sobre irregularidades ou abusos por ele verificados no Estado (VETADO), com indicação dos responsáveis.
 

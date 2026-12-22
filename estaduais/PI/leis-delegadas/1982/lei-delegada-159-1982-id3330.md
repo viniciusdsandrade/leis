@@ -23,11 +23,11 @@ O Governador do Estado do Piauí no exercício da competência que lhe foi deleg
 
 CAPÍTULO UNICO DISPOSIÇÕES PRELIMINARES
 
-**Art. 19** - O Ministério Público, instituição permanente e essencial à função jurisdicional do Estado, é responsável, perante o Judiciário, pela defesa da ordem jurídica e dos interesses indisponí véis da Sociedade, pela fiel observância da Constituição e das Leis.
+**Art. 1º** - O Ministério Público, instituição permanente e essencial à função jurisdicional do Estado, é responsável, perante o Judiciário, pela defesa da ordem jurídica e dos interesses indisponí véis da Sociedade, pela fiel observância da Constituição e das Leis.
 
-**Art. 29** - São princípios institucionais do Ministério Pú blico a unidade, a indivisibilidade e a autonomia funcional.
+**Art. 2º** - São princípios institucionais do Ministério Pú blico a unidade, a indivisibilidade e a autonomia funcional.
 
-**Art. 39** - São funções institucionais do Ministério Públi cO :
+**Art. 3º** - São funções institucionais do Ministério Públi cO :
 
 LEI DELEGADA BB$ N° 159 DE 16 DE junho DE 1982 Adapta a Lei n° 3.723, de 17 de janeiro de 1980, à Lei Complementar n° 40, de 14 de dezembro de 1981, e dá outras providências • PUBLICADO Diário Oficial n° 1/2 Data: A6,06,82 Ass. do responsável Governador do Estado do Piaui КАХ«exxqua Хи× Poder ×kiatixxetaxE××x×сіх«яі\*xka no exercício da competência que lhe foi delegada pela Resolução 143, de 22 de janeiro de 1982, da Assembléia Legislativa do Estado, promulga a seguinte Lei-Delegada: Art. Unico - Revogadas todas as disposições em contrário, a Lei n° 3.723, de 17 de janeiro de 1980, que dispõe sobre a Or ganização do Ministério Público, passa a vigorar, a partir de sua pu blicação, com a seguinte redação:
 
@@ -35,9 +35,9 @@ LEI DELEGADA BB$ N° 159 DE 16 DE junho DE 1982 Adapta a Lei n° 3.723, de 17 de
 
 ### TÍTULO I CAPITULO ÚNICO DISPOSIÇÕES PRELIMINARES
 
-**Art. 19** - O Ministério Público, instituição permanente e essencial a função jurisdicional do Estado, é responsável, perante o Judiciário, pela defesa da ordem jurídica e dos interesses indisponí véis da Sociedade, pela fiel observância da Constituição e das Leis.
+**Art. 1º** - O Ministério Público, instituição permanente e essencial a função jurisdicional do Estado, é responsável, perante o Judiciário, pela defesa da ordem jurídica e dos interesses indisponí véis da Sociedade, pela fiel observância da Constituição e das Leis.
 
-**Art. 29** - São princípios institucionais do Ministério Pú blico a unidade, a indivisibilidade e a autonomia funcional.
+**Art. 2º** - São princípios institucionais do Ministério Pú blico a unidade, a indivisibilidade e a autonomia funcional.
 
 **Art. 39** - são funções institucionais do Ministério Públi cO :
 

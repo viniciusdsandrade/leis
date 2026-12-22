@@ -23,11 +23,11 @@ Reconhece de Utilidade Pública a Associação Comunitária de Caldas Brandão, 
 
 O GOVERNADO R DO ESTADO DA PARA1BA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Pública a Associação Comunitária de Caldas Brandão - ACOCAB, com sede e foro no município de Caldas Brandão, neste Estado.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Associação Comunitária de Caldas Brandão - ACOCAB, com sede e foro no município de Caldas Brandão, neste Estado.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
 
-**Art. 30** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 12 de maio de 1993; 1050 da Proclamação da República.
 

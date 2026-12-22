@@ -23,9 +23,9 @@ Organiza e fixa o efetivo da Polícia Militar do Piauí para o exercício de 196
 
 O GOVERNADOR DO ESTADO DO PIAUÍ: XAÇa saber que Poder Legislativa decreta e ou sanciono a promulgara seguinte. Loi: Usando das atribuições que lhe sao conferidas pela Fesoluçao nº 90, de 02 setembro de 1968, da Assembléia Legislativa do Estado, faz promulgar a seguin\_ Lei-Delogada:
 
-**Art. 18** - A Polícia Militar do Piauí, para o exercício de 1959, será estruturada e organizada dentro do que preceitua o art. 62 da Lei 2850, de 03.02.68 (Estatuto da P.M.Pi) e pela forma que se segue.
+**Art. 1º** - A Polícia Militar do Piauí, para o exercício de 1959, será estruturada e organizada dentro do que preceitua o art. 62 da Lei 2850, de 03.02.68 (Estatuto da P.M.Pi) e pela forma que se segue.
 
-**Art. 29** - O Comando Geral é órgão de direção e será constituído de: - Comandante Geral • Chefia do #,M. hefia da Casa Militar do Governador do Estado Secçao do Pessoal (5/1) Secção de Informaçao (E/2) (E/3) Secçao de Instruçaa • Secçao de Logistica e Operaçoes (#/4) - Serviço de Radio - Secretaria
+**Art. 2º** - O Comando Geral é órgão de direção e será constituído de: - Comandante Geral • Chefia do #,M. hefia da Casa Militar do Governador do Estado Secçao do Pessoal (5/1) Secção de Informaçao (E/2) (E/3) Secçao de Instruçaa • Secçao de Logistica e Operaçoes (#/4) - Serviço de Radio - Secretaria
 
 **Art. 39** - Constituem órgãos de execução: - Batalhão de PIliciamento Ostensivo (BPO) - 19, 22 e 38 B.P.M. (GEC) - Grupamentos Especiais de Corrente e da Barragen de Boa Esperança (GEBE)
 
@@ -39,9 +39,9 @@ Organiza e fixa o efetivo da Polícia Militar do Piauí para o exercício de 196
 
 O GOVERNADOR DO ESTADO DO PIAUÍ: Usando das atribuições que lhe sao conferidas pela Fesoluçao nº 90, de 02 setembro de 1968, da Assembléia Legislativa do Estado, faz promulgar a seguin\_ Lei-Delogada:
 
-**Art. 18** - A Polícia Militar do Piauí, para o exercício de 1959, será es- truturaãa e organizada dentro do que preceitua o art. 62 da Lei 2850, de 03.02.68 (Estatuto da P.M.Pi) e pela foraa que se segue.
+**Art. 1º** - A Polícia Militar do Piauí, para o exercício de 1959, será es- truturaãa e organizada dentro do que preceitua o art. 62 da Lei 2850, de 03.02.68 (Estatuto da P.M.Pi) e pela foraa que se segue.
 
-**Art. 29** - O Comando Geral é órgão de direção e será constituído de: - Comandante Geral - Chefia do E,M. Chefia da Casa Militar do Governador do Estado Secçao do Pessoal (E/1) Secção de Informaçao (6/2) (đ/3) - Secgão de logistica e Operaçõos (B/l) - Serviço de Radio - Secretaria
+**Art. 2º** - O Comando Geral é órgão de direção e será constituído de: - Comandante Geral - Chefia do E,M. Chefia da Casa Militar do Governador do Estado Secçao do Pessoal (E/1) Secção de Informaçao (6/2) (đ/3) - Secgão de logistica e Operaçõos (B/l) - Serviço de Radio - Secretaria
 
 **Art. 3º** - Constituem órgaos de execução: - Batalhão de Plliciamento Ostensivo (BPO) - 19, 22 e 38 B.P.M. - Grupamentos Especiais de Corrente (GEC) (GEBE) e da Barragem de Boa Esperança
 
@@ -71,7 +71,7 @@ Art. 4e - Serão Órgão de apôio: - Companhia de Comando e Serviços (COST) . 
 
 **Parágrafo único** - O centro de Instrução, ora criado, fica subordinado à ' zª Sec. do E.M. e tera o seguinte efetivo: 1 - Capitão Comandante Tenente Subcomandante 2-Tent Juluter 1 - 1° 3 - 2ª Tenente 20A Aprovisionador 2 - 2º Sargentos 3 - 3ª Sargentos o - Cabos 13 - Policial:
 
-**Art. 52** - Fica criado a Funçao Gratificada, de Chefe do E.M. - símbolo 8F.
+**Art. 5º** - Fica criado a Funçao Gratificada, de Chefe do E.M. - símbolo 8F.
 
 **Art. 69** - Fica criado o Contingente do Palacio da Justiça (CPJ) subordinado ao Batalhão de Policiamento Ostensivo para efeito de comando, percepção de far damento e vencimentos, Tera o seguinte efetivo:
 

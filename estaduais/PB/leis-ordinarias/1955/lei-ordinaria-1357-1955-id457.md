@@ -25,6 +25,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - No mês de Janeiro de 1956, os referidos descontos serão restabelecidos, não podendo o MEP cobrar sôbre os mesmos nenhuma majoração, inclusive proveniente de Juros de móra.
 
-**Art. 30** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em Je ao Pessoa, 29 de novembro de 1955, 678 da Proclamação da Repúbli ca.
+**Art. 3º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em Je ao Pessoa, 29 de novembro de 1955, 678 da Proclamação da Repúbli ca.
 
 Publicado no DIÁRIO OFICIAL desta data. GABINETE CIVIL DO GOVERNADOR,18-detembro-1955 ẠỊSEORETARIO DO GOVLANO

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 562, de 08 de abril de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Gabinete do Governador
 
 LEI N° 562 DE 08 DE ABRIL DE 1994
@@ -23,7 +25,7 @@ nal suplementar; a contratar financiamento junto à inicia tiva privada, e dá o
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-Art. 1Q - Fica o Poder Executivo Es\_ tadual autorizado a abrir, no orçamento anual de 1994, crédito adi cional suplementar equivalente a 30.000.000 URV (trinta milhões rffc \*\*" • de Unidades Reais de Valor).
+Art. 1º - Fica o Poder Executivo Es\_ tadual autorizado a abrir, no orçamento anual de 1994, crédito adi cional suplementar equivalente a 30.000.000 URV (trinta milhões rffc \*\*" • de Unidades Reais de Valor).
 
 **§ 19** - Os recursos de que trata o ca
 
@@ -33,15 +35,15 @@ Ações de Desenvolvimento Regional.
 
 **§ 25** - Fica a Secretaria de Estado do Planejamento e Coordenação Geral autorizada a instituir na progra mação referida no parágrafo anterior os elementos de despesa, bem como quaisquer outras medidas necessárias â implementação do Pro jeto, vinculando o F.P.E. como garantia do empréstimo.
 
-Art. 2Q - Fica, também, o Poder Execu tivo Estadual autorizado a contratar financiamento junto à inicia tiva privada, até o montante referido no artigo 1Q desta Lei, des ^^tinado, exclusivamente, à aplicação no setor energético estadual , conforme anexo I.
+Art. 2º - Fica, também, o Poder Execu tivo Estadual autorizado a contratar financiamento junto à inicia tiva privada, até o montante referido no artigo 1Q desta Lei, des ^^tinado, exclusivamente, à aplicação no setor energético estadual , conforme anexo I.
 
 Jtfu V
 
 Gabinete do Governador 02
 
-**Art. 39** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 3º** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 4Q - Revogam-se as disposições e m contrário.
+Art. 4º - Revogam-se as disposições e m contrário.
 
 Palácio do Governo do Estado de Rondo nia, em 08 de abril de 1994, 106Q da República.
 

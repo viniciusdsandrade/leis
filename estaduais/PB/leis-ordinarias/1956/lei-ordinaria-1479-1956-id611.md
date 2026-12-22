@@ -19,13 +19,13 @@ GOVERNO DA PARAÍBA LEl N. 1o479, de 23 de abr11 de 1956ł Aleva subvençao e co
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legialativo decreta • eu sanciono a seguinte Leis
 
-**Art. 10** - Ficam eleradas para &$ 300.000,00 (tra zentos mil cruzeiros) amuais, as subvenções concedidas à Mater nidade "Padre Ibiapina", de Bananeiras,..«(VETADO).
+**Art. 1º** - Ficam eleradas para &$ 300.000,00 (tra zentos mil cruzeiros) amuais, as subvenções concedidas à Mater nidade "Padre Ibiapina", de Bananeiras,..«(VETADO).
 
 Art. 2ª - É concedido um auxílio de ff........ 100.000,00 (cem mil cruzeiros), à Maternidade Ana Paragualat, da cidade de Monteiro.
 
 **Parágrafo único** - Para ocorrer à despesa ora criada, é aberto à Secretaria de Saúde Pública o crédito especial de @$ 100.000,00 (com nil cruzeiros).
 
-**Art. 38** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições en contrário. Palácio do Govêrno do Estado de Paraiba, em João Pessoa, 13 de abril de 1956, 688 da Proclamação da Repú - blica. Hario Mitrisa IEIQ
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições en contrário. Palácio do Govêrno do Estado de Paraiba, em João Pessoa, 13 de abril de 1956, 688 da Proclamação da Repú - blica. Hario Mitrisa IEIQ
 
 PUBLICADA NO DIARIO OFICIAL ABRIL CORRENTE. GABINETE CIVIL DO GOVERNADOR, 19-ABRIL-1956. SECRETABID DO GOVERNO
 

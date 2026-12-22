@@ -21,9 +21,9 @@ LEI N. 1.363, de 1° dezembro de de 1955 institue, nai secret; cia de Bducaçao 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica instituida, na Secretaria de E ducação e Saúde, a Campanha do Ensino Secundário, que tem porf1 nalidade o aperfeiçoamento e expansão das atividades relacionadas com ésse grau de ensino.
+**Art. 1º** - Fica instituida, na Secretaria de E ducação e Saúde, a Campanha do Ensino Secundário, que tem porf1 nalidade o aperfeiçoamento e expansão das atividades relacionadas com ésse grau de ensino.
 
-**Art. 20** - Para integrarem a administração, da Campanha do Ensino Secundário, ficam criados os seguintes car - gos: Superintendente, Diretor de Cursos e Secretário:
+**Art. 2º** - Para integrarem a administração, da Campanha do Ensino Secundário, ficam criados os seguintes car - gos: Superintendente, Diretor de Cursos e Secretário:
 
 **§ 19** - O cargo de Superintendente será exere] do, cumulativamente, com o de Secretário de Educação e Saúde.
 

@@ -21,8 +21,8 @@ LEI N.° 4.707 , de 29 de de 1985 maio Reconhece de Utilidade Pública e dá out
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica reconhecida de UTILIDADE PÚBLICA A SO CIEDADE RELIGIOSA ORFANATO "SÃO JOSÉ", com sede e foro na cidade de Princesa Isabel neste Estado.
+**Art. 1º** - Fica reconhecida de UTILIDADE PÚBLICA A SO CIEDADE RELIGIOSA ORFANATO "SÃO JOSÉ", com sede e foro na cidade de Princesa Isabel neste Estado.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicação, ficando revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 29 de maio de 1985; 979 da Proclamação da República. Severino Judivan Cabral de Souza Secretario do Interior e Justiça
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, ficando revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 29 de maio de 1985; 979 da Proclamação da República. Severino Judivan Cabral de Souza Secretario do Interior e Justiça
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 3 11 05 / 1985 Rego 19/06/85

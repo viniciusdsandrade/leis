@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 14, de 05 de dezembro de 1983
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA
 
 GOVERNADORIA
@@ -29,11 +31,11 @@ taduais .
 
 Faço saber que a ASSEMBLÉIA LEGISLATIVA de creta e eu sanciono a seguinte lei: • , v>>
 
-**Art. 19** Fica o Poder Executivo autorizado a • tm conceder aumento de vencimentos aos servidores do Estado/ no per centual e na forma que o Governo Federal estabelecer para seus servidores no exercício financeiro de 1984. v «4
+**Art. 1º** Fica o Poder Executivo autorizado a • tm conceder aumento de vencimentos aos servidores do Estado/ no per centual e na forma que o Governo Federal estabelecer para seus servidores no exercício financeiro de 1984. v «4
 
 **Parágrafo único** - 0 aumento de que trata o presente artigo entrará em vigor a partir de 19 de janeiro de 1984.
 
-**Art. 29** Esta Lei entrará em vigor na data de sua publicação, ficando revogadas as disposições em contrário ' <!
+**Art. 2º** Esta Lei entrará em vigor na data de sua publicação, ficando revogadas as disposições em contrário ' <!
 
 Palácio do Governo, de dezembro de 1983
 

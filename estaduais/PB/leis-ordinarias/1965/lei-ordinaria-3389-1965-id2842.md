@@ -23,8 +23,8 @@ O GOVERNADOR DO ESTADO OA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a reconhecer de utilidade pública e subvencionar com a importância de $ 480.000 (quatrocentos e oitenta mil cruzeiros) anuais, o Instituto "João XXIII", com sede nesta capital.
 
-**Art. 28** - Fica, igualmente, o Govêrno do Estado autorizado a abrir o crédito necessário para cumprimento desta Lei.
+**Art. 2º** - Fica, igualmente, o Govêrno do Estado autorizado a abrir o crédito necessário para cumprimento desta Lei.
 
-**Art. 38** - Esta Lei entrará em vizor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa,?7 de dezmbrode 1965; 779 da Proclamação da República. 2015 стия
+**Art. 3º** - Esta Lei entrará em vizor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa,?7 de dezmbrode 1965; 779 da Proclamação da República. 2015 стия
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 30/ / 2 / 1965

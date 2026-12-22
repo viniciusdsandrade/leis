@@ -21,8 +21,8 @@ LEI N° 651, de 5 de dezembro de 1951. Autoriza a abertura do crédito especial 
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-**Art. 19** - Fica o Govêrno do Estado autorizado a abrir o crédito especial de @ 30 000,00 (trinta m1l cruzeiros), destinado a ocorrer às despesas resultantes das comemorações do 500 aniversário do escritor paraibano José Lins do Rêgo, a serem promovidas pelo Executivo estadual.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir o crédito especial de @ 30 000,00 (trinta m1l cruzeiros), destinado a ocorrer às despesas resultantes das comemorações do 500 aniversário do escritor paraibano José Lins do Rêgo, a serem promovidas pelo Executivo estadual.
 
-**Art. 22** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 5 de dezembro de 1951; 630 da Proclamação da Repú - blica. Jes pena es de linos
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 5 de dezembro de 1951; 630 da Proclamação da Repú - blica. Jes pena es de linos
 
 Publicada no DIÁRTO OFICIAL desta data. SECRITAR 70 GOVPRIO, 12-Dezembro-1951

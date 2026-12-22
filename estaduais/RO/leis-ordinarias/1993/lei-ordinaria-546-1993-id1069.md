@@ -21,7 +21,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 CAPÍTULO DO QUADRO ADMINISTRATIVO
 
-**Art. 10** - Reorganiza o Quadro Adminsitra tivo dos Servidores do Ministério Público do Estado, com seus Cargos de Provimento Efetivo e Cargos de Direção.
+**Art. 1º** - Reorganiza o Quadro Adminsitra tivo dos Servidores do Ministério Público do Estado, com seus Cargos de Provimento Efetivo e Cargos de Direção.
 
 **Art. 29** - Os Cargos de Provimento Efetivo terão suas vagas preenchidas mediante concurso público, cujo ônus será repassado aos candidatos, através de taxa de inscri ção fixada em regulamento próprio.
 

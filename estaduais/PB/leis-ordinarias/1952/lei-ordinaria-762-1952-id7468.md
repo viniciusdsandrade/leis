@@ -19,9 +19,9 @@ baixado_em: 2026-10-13
 
 **Art. 2º** - O Serviço Médico terá um chefe ocupan te de cargo de carreira de Médico, do Quadro Permanente do Estado , designado para a respectiva função gretificada, e uma Secção de En - fermagem, constituida de seis erfermeiras lotadas no D.S.S., uma das queie designada para a função de Chefe do Secção.
 
-**Art. 39** - Ficam criadas as funções gratificadas de Chefe do Serviço Médico e Chefe da Secção de Enfermagem do Departamento de Serviço Social, com a gratificação mensal de Gr$ 600,00 ( seiscentos cruzeiros) e l$ 100,00 (cem cruzeiros), respectivamente.
+**Art. 3º** - Ficam criadas as funções gratificadas de Chefe do Serviço Médico e Chefe da Secção de Enfermagem do Departamento de Serviço Social, com a gratificação mensal de Gr$ 600,00 ( seiscentos cruzeiros) e l$ 100,00 (cem cruzeiros), respectivamente.
 
-**Art. 49** - Para atender è despesa decorrente da execução desta Lei, é o Governador do Estado autorizado e abrir, no corrente ano, o crédito recessário, até a importârcia de ......... C$ 5.000,00 (cinco mil cruzeiros).
+**Art. 4º** - Para atender è despesa decorrente da execução desta Lei, é o Governador do Estado autorizado e abrir, no corrente ano, o crédito recessário, até a importârcia de ......... C$ 5.000,00 (cinco mil cruzeiros).
 
 **Art. 5º** - Esta Lei entrará en vigor na data de sum publicação, revogadas as disposições em contrário.
 

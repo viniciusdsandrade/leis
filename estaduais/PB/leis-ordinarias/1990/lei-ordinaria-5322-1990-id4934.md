@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica reconhecida de Utilidade Pública a Associação dos moradores do Distrito de Monte Mor com sede na Vila de igual nome do Município de Rio Tinto.
 
-Art. 2Q - Esta lei entrará em vigor na data de sua pu blicação, ficando revogadas as disposições em contrário.
+Art. 2º - Esta lei entrará em vigor na data de sua pu blicação, ficando revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 12 de outubro de 1990; 102Q da Proclamação da República.
 

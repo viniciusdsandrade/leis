@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** É vedada a formalização de contratos e convênios de quaisquer espécies pela Administração Pública Estadual Direta e Indireta a concessão de serviços públicos à pessoa juridica de direito privado que mantêm no seu processo produtivo, ou de seus fornecedores diretos, trabalhadores em condição análoga à de escravo e degradante.
+**Art. 1º** É vedada a formalização de contratos e convênios de quaisquer espécies pela Administração Pública Estadual Direta e Indireta a concessão de serviços públicos à pessoa juridica de direito privado que mantêm no seu processo produtivo, ou de seus fornecedores diretos, trabalhadores em condição análoga à de escravo e degradante.
 
 **§ 10** As pessoas jurídicas de direito privado interessadas em celebrar contrato, convênio ou obter a concessão a que se refere o caput deste artigo devem apresentar, como condição indispensável para sua realização, certidão de regularidade expedida pela Superintendência Regional do Trabalho e Emprego.
 

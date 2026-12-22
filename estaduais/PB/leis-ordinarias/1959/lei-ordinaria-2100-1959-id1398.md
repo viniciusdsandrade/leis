@@ -21,7 +21,7 @@ O Governador do Estado da Paraíba: Pujo saber que o Poder Legisletivo docreta e
 
 **Art. 1º** - As carreiras de Agente Fiscal e Piscal de Rendas, pas arão a ter de seguintes estruturas: AGENTE PISCAL 25 carcos da Classe "I" 40 cargos da Classe "H" 70 cargos da Classe "G" 140 cargos da Classe "F" 280 cargos de Classe 'D" ISCAL DE RONDAS 4 cargos de Classe "J" 5 cargos de Classe "I" 6 cargos da Classe "H" 10 cargos da Classe "G" 25 cargos da classe Pi
 
-**Art. 29** - O cargo existente de fiscal de mendas, classe "=", sora extinto quando vacar.
+**Art. 2º** - O cargo existente de fiscal de mendas, classe "=", sora extinto quando vacar.
 
 **Art. 3º** - Pica o Chefe do Thecutivo autorizado a abrir un crédito de C\* 6.000.000,00 (seis mil bes de cruzeiros), para o - correr às despesas con a presente Lei, neste exercício.
 

@@ -21,7 +21,7 @@ LEI N.° 4.469 , de 22 de junho de 1983 Dá denominação à Colégio Polivalent
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica denominado "Geraldo Alverga Cabral Ju nior", o Colégio Polivalente de Guarabira.
+**Art. 1º** - Fica denominado "Geraldo Alverga Cabral Ju nior", o Colégio Polivalente de Guarabira.
 
 **Art. 2º** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João de 1983; 95º da Proclamação da República. Pessoa, 22 de junho NILSON LEITE BRAGA GOVERNADOR José Jackson Carneiro de Carvalho SECRETÁRIO DA EDICAÇÃO E CULTURA
 

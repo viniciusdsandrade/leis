@@ -19,7 +19,7 @@ GOVERNO DA PARAIBA LEl N. 2.016 de 2 de Abril de 19 59 Autoriza a abertura de um
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a se - gunte Lei:
 
-**Art. 19** - Fica o loder Executivo autorizado a abrir um crédito especial de 0$500.000,00 (quinhentos mil cruzeiros), destinado à construção de um açude no lugar "Barreiras", distrito de Caraúbas, município de São João do Cariri.
+**Art. 1º** - Fica o loder Executivo autorizado a abrir um crédito especial de 0$500.000,00 (quinhentos mil cruzeiros), destinado à construção de um açude no lugar "Barreiras", distrito de Caraúbas, município de São João do Cariri.
 
 **Art. 2º** - A presente Lei entrará em vigor a partir da data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de Abril de 19591 71º da Proclamação da República. sediita
 

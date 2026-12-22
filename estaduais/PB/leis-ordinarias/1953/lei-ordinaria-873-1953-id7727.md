@@ -21,7 +21,7 @@ LEI N. 873 de 22 de Janeiro de 1953 dito, Autoriza abertura de cré
 
 O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguin te Lei:
 
-**Art. 12** - Está o Govêrno do Estado autorizado a abrir, no exercício de 1953, o crédito especial de ($ 6.000,00 (seis mil cruzeiros), destinado ao pagamento da subvenção da Asso ciação dos Lustradores de Calçados, desta Capital, concedida pela Le1 n° 836, de 24 de novembro de 1952.
+**Art. 1º** - Está o Govêrno do Estado autorizado a abrir, no exercício de 1953, o crédito especial de ($ 6.000,00 (seis mil cruzeiros), destinado ao pagamento da subvenção da Asso ciação dos Lustradores de Calçados, desta Capital, concedida pela Le1 n° 836, de 24 de novembro de 1952.
 
 **Art. 2°** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 22 de Janeiro de 1953; 650 da Proclamação da Reph- blica.
 

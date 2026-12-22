@@ -19,7 +19,7 @@ Delegada ESTADO DO PLACA 60 de 26 de fillo de 1971
 
 Lei n. Cria o Escritório de Representação do Govêrno do Estado do Piauí em Brasília -ERGOPI- Br. - e dá outras providências. GOVERNADOR DO ESTADO DO PIAUI AQOsabor que o Poder Legislativo decreta exeixanoiano expromulga ax seguintes Lar No uso de suas atribuições legais e com fundamento no que dispõe a Resolução ne 108, de 22 de junho de 1971, da Assembléia Legislativa do Estado, faz promul - gàr a seguinte Lei-Delegada:
 
-**Art. 19** - Fica criado o Escritório de Representação do Govêrno do Estado do Piauí em Brasília (ERGOPI-Br.), subordinado diretamente ao Governador do Estado.
+**Art. 1º** - Fica criado o Escritório de Representação do Govêrno do Estado do Piauí em Brasília (ERGOPI-Br.), subordinado diretamente ao Governador do Estado.
 
 **Art. 29** - O Escritório de Representação do Govêrno do Estado do Piauí en Bra sília (ERGOPI-Br.) será dirigido por um Diretor, nomeado em comissão pelo Governa dor do Estado, nos têrmos da Lei nº 2.990, de 05.11.69, competindo-lhe:
 
@@ -37,7 +37,7 @@ Delegada ESTADO DO PLACA 60 de 26 de fillo de 1971
 
 Lei n. Cria o Escritório de Representação do Govêrno do Estado do Piauí em Brasília -ERGOPI- Br. - e dá outras providências. GOVERNADOR DO ESTADO DO PIAUI AQOsabor que o Poder Legislativo decreta exeixanoiano expromulga ax seguintes Lar No uso de suas atribuições legais e com fundamento no que dispõe a Resolução ne 108, de 22 de junho de 1971, da Assembléia Legislativa do Estado, faz promul - gàr a seguinte Lei-Delegada:
 
-**Art. 19** - Fica criado o Escritório de Representação do Govêrno do Estado do Piauí em Brasília (ERGOPI-Br.), subordinado diretamente ao Governador do Estado.
+**Art. 1º** - Fica criado o Escritório de Representação do Govêrno do Estado do Piauí em Brasília (ERGOPI-Br.), subordinado diretamente ao Governador do Estado.
 
 **Art. 29** - O Escritório de Representação do Govêrno do Estado do Piauí en Bra sília (ERGOPI-Br.) será dirigido por um Diretor, nomeado em comissão pelo Governa dor do Estado, nos têrmos da Lei nº 2.990, de 05.11.69, competindo-lhe:
 
@@ -55,7 +55,7 @@ De legada ESTADODO FRALD 60 de 26 de filho de 1971
 
 Lei n. Cria o Escritório de Representação do Govêrno do Estado do Piauí em Brasília -ERGOPI- Br. - e dá outras providências. GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições legais e com fundamento no que dispõe a Resolução nº 108, de 22 de junho de 1971, da Assembléia Legislativa do Estado, faz promul - gàr a seguinte Lei-Delegada:
 
-**Art. 19** - Fica criado o Escritório de Representação do Govêrno do Estado do Piauí em Brasília (ERGOPI-Br.), subordinado diretamente ao Governador do Estado.
+**Art. 1º** - Fica criado o Escritório de Representação do Govêrno do Estado do Piauí em Brasília (ERGOPI-Br.), subordinado diretamente ao Governador do Estado.
 
 Art. 2e - O Escritório de Representação do Govêrno do Estado do Piauí en Bra sília (ERGOPI-Br.) será dirigido por um Diretor, nomeado em comissão pelo Governa dor do Estado, nos têrmos da Lei nº 2.990, de 05.11.69, competindo-lhe:
 
@@ -117,7 +117,7 @@ III - empregados contratados sob o regime da Consolidação das Leis do Trabalho
 
 § 20\_ Os funcionários a que se refere o íten I dêste artigo contribuirão, mensalmente, para o órgão de previdência do Estado. Os servidores mencionados no ítem II, para a entidade previdenciária a que estiverem vinculados, e os contratados, para o Instituto Nacional de Previdência Social (INPS).
 
-**Art. 58** - É fixada en Cr$2.000,00 (dois mil cruzeiros) a gratificação de representação mensal do Diretor do Escritório de Representação do Govêrno do Estado do Piauí en Brasília (ERGOPI-Br.).
+**Art. 5º** - É fixada en Cr$2.000,00 (dois mil cruzeiros) a gratificação de representação mensal do Diretor do Escritório de Representação do Govêrno do Estado do Piauí en Brasília (ERGOPI-Br.).
 
 **Art. 60** - Revogadas as disposições em contrário, a presente Lei-Delegada ' entrará em vigor na data de sua publicação, retroagindo os seus efeitos a partir de 12 de junho do corrente ano. PALACIO DO GOVERNO DO ESTADO DO PIAUÍ, en Terosina, J6 do pilo de 1971. Дал
 

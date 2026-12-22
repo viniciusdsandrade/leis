@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Chefe do Executivo autorizado a abrir, no presente exércício, crédito especial até a importância de O$ 1.000.000,00 (hum milhão de cruzeiros) destinado a ocorrer às despesas com a ultimação da construção da Escola Normal "Monte Car melo", da cidade de Princesa Isabel, dêste Estado.
 
-**Art. 22** - O crédito especificado no artigo anterior- terá a sua vigência durante dois (2) exercícios financeiros.
+**Art. 2º** - O crédito especificado no artigo anterior- terá a sua vigência durante dois (2) exercícios financeiros.
 
 Art. 3ª - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Falácio do Govêrno do Estado da Paraíba, em João Peg soa, 5 de Maio de 1959; 718 da Proclamação da Repúblicar Bede
 

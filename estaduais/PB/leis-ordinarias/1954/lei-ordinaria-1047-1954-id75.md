@@ -21,8 +21,8 @@ LEI N° 1.047, DE 10 DE ABRIL DE 1954. Concede pensão.
 
 O Presidente da Assembléla fas saber que o Poder la g1slativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica concedida uma pensão mensal de (3 ... 500,00 (quinhentos cruzeiros) a D. Maria Alice de S1lva, viúva do ex-soldado da PolÍcia Militar do Estado, José Antônio de ilme.
+**Art. 1º** - Fica concedida uma pensão mensal de (3 ... 500,00 (quinhentos cruzeiros) a D. Maria Alice de S1lva, viúva do ex-soldado da PolÍcia Militar do Estado, José Antônio de ilme.
 
-**Art. 28** - Fica o Poder Axaoutivo autorizado a abrir o necessário crédito para ocorrer às despesas com a presente lei.
+**Art. 2º** - Fica o Poder Axaoutivo autorizado a abrir o necessário crédito para ocorrer às despesas com a presente lei.
 
-**Art. 38** - Revogan-se as disposições en contrário. Pago da Assembléla Legislativa do Betado de Paralba, 10 de abr11 de 1904. PRESIDENTS 10 SECHÁÁNIO 20 SECHETÁRIO (Publicado no DIÁRIO DA ASSEMBLÉIA LEGISLATIVA de 33 - Abr11 - 1954)
+**Art. 3º** - Revogan-se as disposições en contrário. Pago da Assembléla Legislativa do Betado de Paralba, 10 de abr11 de 1904. PRESIDENTS 10 SECHÁÁNIO 20 SECHETÁRIO (Publicado no DIÁRIO DA ASSEMBLÉIA LEGISLATIVA de 33 - Abr11 - 1954)

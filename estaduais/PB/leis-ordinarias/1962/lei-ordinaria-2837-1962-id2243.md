@@ -23,8 +23,8 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a conceder um auxilio de 0$500.000,00 (quinhentos mil cruzei - ros) ao Clube Astréa de João Pessoa.
 
-**Art. 28** - Fica igualmente o Govêrno do Estado autorizado a abrir pela Secretaria competente o orédito especial para ocorrer as despesas do artigo anterior.
+**Art. 2º** - Fica igualmente o Govêrno do Estado autorizado a abrir pela Secretaria competente o orédito especial para ocorrer as despesas do artigo anterior.
 
-**Art. 32** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 27 de abril de 1962; 742 da Proolamação da Repú blica. едн
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 27 de abril de 1962; 742 da Proolamação da Repú blica. едн
 
 PUBLICADO NO D OFICIAL BESTA BATA EM 221-4/1362

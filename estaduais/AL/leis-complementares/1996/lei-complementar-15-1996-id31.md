@@ -27,11 +27,11 @@ O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo decreta e 
 
 #### CAPÍTULO I DOS PRINCIPIOS INSTITUCIONAIS
 
-**Art. 10** O ministério Público é instituição permanente, essen cial à função jurisdicional do Estado, incumbindo-lhe a defesa da ordem jurídica, do regime democrático e dos interesses sociais e individuais indisponíveis.
+**Art. 1º** O ministério Público é instituição permanente, essen cial à função jurisdicional do Estado, incumbindo-lhe a defesa da ordem jurídica, do regime democrático e dos interesses sociais e individuais indisponíveis.
 
 Parágrafo Único - São princípios institucionais do Ministério Público: a unidade, a indivisibilidade e a independência funcio - nal.
 
-**Art. 20** Ao Ministério Público é assegurada autonomia funcional, administrativa e financeira, cabendo-lhe, especialmente:
+**Art. 2º** Ao Ministério Público é assegurada autonomia funcional, administrativa e financeira, cabendo-lhe, especialmente:
 
 I - praticar atos próprios de gestão; - praticar atos e decidir sobre a situação funcional e administrativa do pessoal, ativo e inativo, da carreira e dos serviços auxiliares, organizados em quadros
 

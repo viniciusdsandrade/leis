@@ -21,8 +21,8 @@ LEI N.° 4,444 , de 02 de Dezembro de 19 82 Eleva o valor da pensão concedida a
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - A pensão concedida a Dona Maria Amélia Perei ra Coêlho (matricula 51.267-0), viúva do funcionário Leonel Coêlho - que consagrou sua vida às letras paraibanas - fica elevada para o valor equiva lente a dois salários mínimos vigentes na Região.
+**Art. 1º** - A pensão concedida a Dona Maria Amélia Perei ra Coêlho (matricula 51.267-0), viúva do funcionário Leonel Coêlho - que consagrou sua vida às letras paraibanas - fica elevada para o valor equiva lente a dois salários mínimos vigentes na Região.
 
-**Art. 22** - Esta Lei entrará em vigor a partir de 19 de setembro de 1982. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 02 de Dezembro de 1982, 942 da Proclamação da República. Cara CLÓVIS BEZERRA CAVALCANTI GOVERNADOR Milton de Sousa Venâncio Secretário das Finanças
+**Art. 2º** - Esta Lei entrará em vigor a partir de 19 de setembro de 1982. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 02 de Dezembro de 1982, 942 da Proclamação da República. Cara CLÓVIS BEZERRA CAVALCANTI GOVERNADOR Milton de Sousa Venâncio Secretário das Finanças
 
 JSLICADO NO D. OFICIAL DESTA DATA Em 04 | degembro| 19 P2 Suleide

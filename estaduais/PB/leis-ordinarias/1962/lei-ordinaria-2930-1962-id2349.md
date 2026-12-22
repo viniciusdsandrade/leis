@@ -21,8 +21,8 @@ LEI N.°2.930, DE 29 DE AGOSTO DE 19 62. Autgriza o Poder Exooutivo a conog der 
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Poder Exocutivo autorizado a conceder una pensão de 0$ 2.000,00 (dole nil cruzeiros) e DeMa ria kartino de Castro Dias, viúva do exiservidor João Dias Jý nior.
+**Art. 1º** - Fica o Poder Exocutivo autorizado a conceder una pensão de 0$ 2.000,00 (dole nil cruzeiros) e DeMa ria kartino de Castro Dias, viúva do exiservidor João Dias Jý nior.
 
-**Art. 28** - Para cumprimento da presente Lei, • Chefe do Poder Executivo poderá abrir crédito espocial até importância de G$ 24.000,00 (vinte e quatro mil crazeiros).
+**Art. 2º** - Para cumprimento da presente Lei, • Chefe do Poder Executivo poderá abrir crédito espocial até importância de G$ 24.000,00 (vinte e quatro mil crazeiros).
 
-**Art. 38** - Rorogadas as disposigões en contrá- Fio, esta lei entrará en vigor na data de sua publicação. Paço da Assembléia Legialativa do Estado da Paraíba, en João Pescos, 29 de agosto de 1962. PRESIDENTE 18 SECRETARTO 28 SECRETARIO
+**Art. 3º** - Rorogadas as disposigões en contrá- Fio, esta lei entrará en vigor na data de sua publicação. Paço da Assembléia Legialativa do Estado da Paraíba, en João Pescos, 29 de agosto de 1962. PRESIDENTE 18 SECRETARTO 28 SECRETARIO

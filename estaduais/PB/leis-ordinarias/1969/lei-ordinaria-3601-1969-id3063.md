@@ -21,8 +21,8 @@ LEI N.° 3.601 , de 27 de novembro de 1969 Autoriza a compra de inovel para re s
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - É autorizado o Podor Exocutivo a adquirir, por compra, imóvel situado na cidade de João Pessoa, destinado a rosidência oficial do Governador do Estado o a abrir, pela Secretaria de Viação e Obras Públicas , crédito especial até o valor de NCR$ 300.000,00 (tresentos mil cruzoiros novos) para ocorrer a desposo com a aquisição.
+**Art. 1º** - É autorizado o Podor Exocutivo a adquirir, por compra, imóvel situado na cidade de João Pessoa, destinado a rosidência oficial do Governador do Estado o a abrir, pela Secretaria de Viação e Obras Públicas , crédito especial até o valor de NCR$ 300.000,00 (tresentos mil cruzoiros novos) para ocorrer a desposo com a aquisição.
 
-**Art. 28** - Esta Lei entrará en vigor na data de sua publi cação, rovogadas as disposições em contrário. Palácio do Govórno do Estado da Paraíba, en João Possoa, do 1969; 818 da Proclamação de Hopública. 27 de novembro
+**Art. 2º** - Esta Lei entrará en vigor na data de sua publi cação, rovogadas as disposições em contrário. Palácio do Govórno do Estado da Paraíba, en João Possoa, do 1969; 818 da Proclamação de Hopública. 27 de novembro
 
 PISLICADO NO D. OFICIAL DESTA DATA 1 281 11 / 1969 Tereza Almeida

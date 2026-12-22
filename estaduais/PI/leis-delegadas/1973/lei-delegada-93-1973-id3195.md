@@ -29,7 +29,7 @@ IV - Exercer outras competências necessárias ao cumprimento de sua f finalidad
 
 Lei n. Delegada ESTADO DO PLALY 93 de 24 de maio de 1973 Reestrutura a Secretaria de Obras Públicas e dá outras providências. GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições e com fundamento no Ato Institucional n° 8, de 02 de abril de 1969, e Resolução n° 118, de 21.03.73, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada: CAPITULO I DA FINALIDADE E COMPETÊNCIA
 
-**Art. 19** - A Secretaria de Obras Públicas tem por finalidade o Plane jamento, execução e fiscalização do Plano de Obras do Estado, competindo-lhe:
+**Art. 1º** - A Secretaria de Obras Públicas tem por finalidade o Plane jamento, execução e fiscalização do Plano de Obras do Estado, competindo-lhe:
 
 I - Planejar, coordenar, executar, fiscalizar e controlar a execução de obras do Estado;
 

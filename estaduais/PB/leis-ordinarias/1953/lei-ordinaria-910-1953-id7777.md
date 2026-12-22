@@ -21,6 +21,6 @@ O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica reconhecida de utilidade públ1- ca a "Academia de Acordeon Mascarenhas", com sede nesta Capital, à rua 13 de Maio, 210.
 
-**Art. 20** - Esta lei entrará em vigor a partir de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 7 de agosto de 1953; 65º da Proclamação da Repú - blica. Ja Senembi de Finno
+**Art. 2º** - Esta lei entrará em vigor a partir de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 7 de agosto de 1953; 65º da Proclamação da Repú - blica. Ja Senembi de Finno
 
 Publicada no DIÁRIO OFICIAL de 9 do corrente. SECRETARIA DO GOVERNO, 10-Acosto-1983 Maram

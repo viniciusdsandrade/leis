@@ -21,7 +21,7 @@ Reconhece de Utilidade Pública a Associação de Desenvolvimento Comunitário d
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica reconhecida de Utilidade Pública a Associação de Dcscnvolvimento Comunitário de Santo André - ADECOSA, localizada 11 0 Município de Santo André, neste Estado.
+**Art. 1º** Fica reconhecida de Utilidade Pública a Associação de Dcscnvolvimento Comunitário de Santo André - ADECOSA, localizada 11 0 Município de Santo André, neste Estado.
 
 **Art. 2** u Esta Lei entra em vigor da data de sua publicação.
 

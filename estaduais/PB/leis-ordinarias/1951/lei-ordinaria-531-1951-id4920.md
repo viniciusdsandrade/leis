@@ -21,8 +21,8 @@ LEI N. 531, de 19 de fevereiro de 19 51 Autoriza a abertura do credito especial 
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica o Govêrno do Estado aatori- zado a abrir o crédito especial da importância de sessenta e seis mil cruzeiros ( (} 66.000,00 ), destinada a integralizar, no exercício de 1950, a subvenção concedida pela Lei n° 218 , de 19 de novembro de 1948, à Guarda Noturna da cidade de João Pessoa.
+**Art. 1º** - Fica o Govêrno do Estado aatori- zado a abrir o crédito especial da importância de sessenta e seis mil cruzeiros ( (} 66.000,00 ), destinada a integralizar, no exercício de 1950, a subvenção concedida pela Lei n° 218 , de 19 de novembro de 1948, à Guarda Noturna da cidade de João Pessoa.
 
-**Art. 20** - Revogam-se as disposições em con trario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de fevereiro de 1951; 630 da Proclamação da Republica. é A a
+**Art. 2º** - Revogam-se as disposições em con trario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de fevereiro de 1951; 630 da Proclamação da Republica. é A a
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVÊRNO, 21-Fevereiro-1951

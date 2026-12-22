@@ -29,7 +29,7 @@ Art. lQ - Fica acrescentado ao art. 5Q da Lei nQ 5.122/89, o inciso X, com a seg
 
 X - de saída ou fornecimento de programas para computador (software), personalizados ou não, exceto em relação ao valor dos suportes informáticos, "mouse", eprons", placas e materiais similares."
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 09 de novembro de 1992; 104Q da Proclamação da República •
 

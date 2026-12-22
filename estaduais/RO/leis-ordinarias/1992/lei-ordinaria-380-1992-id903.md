@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 380, de 12 de março de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNADORIA
 
 LEI NQ 380 DE 12 DE MARÇO DE 1992.
@@ -21,7 +23,7 @@ Altera e acrescenta dispositi vos â Lei nQ 357, de 30 de de zembro de 1991.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ; ço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei: ' />
 
-Art. 1Q - A Lei nQ 357, de 30 de dezem V bro de 1991, passa a vigorar com a seguinte alteração:
+Art. 1º - A Lei nQ 357, de 30 de dezem V bro de 1991, passa a vigorar com a seguinte alteração:
 
 "Art. 8° - Fica o Poder Executivo auto
 
@@ -53,17 +55,17 @@ GOVERNADORIA 02.
 
 § 3Q - A autorização de que trata este artigo não onerará o limite nele previsto, quando destinado a trans posição, remanejamento ou transferência de recursos de uma categoria de programação para outra ou de um órgão para o outro, que ficam li mitados a 15% (quinze por cento) da despesa fixada no artigo 2Q des^ ta Lei.
 
-Art. 9Q - 0 Poder Executivo, no interes^ se da Administração e na forma do "caput" e parágrafo único do arti go 66 da Lei Federal nQ 4320, de 17 de março de 1964, fica autoriza do a proceder a movimentação até o limite de 20% (vinte por cento ) de dotações da Administração Direta:
+Art. 9º - 0 Poder Executivo, no interes^ se da Administração e na forma do "caput" e parágrafo único do arti go 66 da Lei Federal nQ 4320, de 17 de março de 1964, fica autoriza do a proceder a movimentação até o limite de 20% (vinte por cento ) de dotações da Administração Direta:
 
 **Art. 10** - Os valores atribuídos nesta
 
 Lei e nos quadros de detalhamento que compõe o Orçamento serão cor rígidos, segundo a variação do índice Nacional de Preços ao Consumi dor-INPC, limitados â variação efetiva das Receitas, no período com preendido entre os meses de julho de 1991 a julho de 1992".
 
-Art. 2Q - Os artigos 10 e 11, passam a constituir os artigos 11 e 12.
+Art. 2º - Os artigos 10 e 11, passam a constituir os artigos 11 e 12.
 
-Art. 3Q - Esta Lei entra em vigor na da ta de sua publicação.
+Art. 3º - Esta Lei entra em vigor na da ta de sua publicação.
 
-Art. 4Q - Revogam-se as disposições em contrário.
+Art. 4º - Revogam-se as disposições em contrário.
 
 Pauácio do Governo do Estado de Rondo nia, em 12 de março de 1952, 104Q da Kepubiica.
 

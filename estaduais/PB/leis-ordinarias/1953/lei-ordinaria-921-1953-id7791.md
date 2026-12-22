@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta
 
 **Art. 1º** - Fica concedida ao Moinho Paraibano S/A, sôbre todos os seus produtos e sub-produtos, pelo prazo de dez (10) anos, a isenção de todos os impostos estaduais.
 
-**Art. 20** - 0 prazo de isenção correrá a partir do funcionamento do Moinho Paraibano S/A e esta Lei entrará em vigor na data de sua publicação.
+**Art. 2º** - 0 prazo de isenção correrá a partir do funcionamento do Moinho Paraibano S/A e esta Lei entrará em vigor na data de sua publicação.
 
 **Art. 3º** - Revogam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 9 de setembro de 1953; 65º da Proclamação da República.
 

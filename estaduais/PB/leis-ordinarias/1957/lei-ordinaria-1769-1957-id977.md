@@ -21,8 +21,8 @@ LEI N. 1.769, de 19 de novembro de 19 57 Cria o cargo de Assistente de fdministr
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica criado, na Secretaria da Via - ção e Obras Públicas, com lotação fixada no Gabinete do Se - cretário, o cargo 1solado, de provimento efetivo, de Assis - tente de Administração, Padrão "Q".
+**Art. 1º** - Fica criado, na Secretaria da Via - ção e Obras Públicas, com lotação fixada no Gabinete do Se - cretário, o cargo 1solado, de provimento efetivo, de Assis - tente de Administração, Padrão "Q".
 
-**Art. 20** - Para ocorrer às despesas desta Le1, no presente exercício, fica o Poder Executivo autorizado a A brir o crédito especial necessário.
+**Art. 2º** - Para ocorrer às despesas desta Le1, no presente exercício, fica o Poder Executivo autorizado a A brir o crédito especial necessário.
 
-**Art. 30** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, João Pessoa, 19 de novembro de 1957, 690 da Proclamação da República.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, João Pessoa, 19 de novembro de 1957, 690 da Proclamação da República.

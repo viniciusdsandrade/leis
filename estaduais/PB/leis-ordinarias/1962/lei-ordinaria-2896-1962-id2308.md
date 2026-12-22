@@ -21,7 +21,7 @@ LEI N.° 2.896 , de 2 de agosto Altera dispositivo da Lei n° 2.691, de 27 de de
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber qua o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Aos Sub-Tenentes e Sargentos da Polícia Mi litar do Estado da Paraíba, são extensivas as mesmas vantagens do art. 32 da Lei n° 2.691, de 27 de dezembro de 1961, deferi - das aos Oficiais da aludida Corporação.
+**Art. 1º** - Aos Sub-Tenentes e Sargentos da Polícia Mi litar do Estado da Paraíba, são extensivas as mesmas vantagens do art. 32 da Lei n° 2.691, de 27 de dezembro de 1961, deferi - das aos Oficiais da aludida Corporação.
 
 **§ 1°** - O Comandante da Polícia Militar determinará a época em que, duas vezes por ano, de seis em seis meses,
 

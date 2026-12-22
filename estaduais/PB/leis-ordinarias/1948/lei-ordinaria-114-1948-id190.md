@@ -19,7 +19,7 @@ SECRETARIA DA ASSEMBLÉIA LEGISLATIVA
 
 LEI N° 114, de 4 de setembro de 1948 Autoriza o Poder Executivo a auxiliar a Prefeitura da Capi tal, na ereção de varios bustos neg ta cidade. "O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte lei:"
 
-**Art. 18** - Fica o Poder Executivo autorizado a au- x111ar com a Importância de 7 200.000,00 (Duzentos m11 cru - zeiros), a Prefeitura Municinal de João Pessoa, nos trabalhos necessários para a ereção dos bustos dos eminentes naraitanos, Francisco Camilo de Holanda, Solon Barbosa de Lucena, Antonio Simião dos Santos Leal, Perilo Doliveira e João da Mata Cor - reia Lima, como homenagem à memóría dêsses vultos da nossa ri da passada•
+**Art. 1º** - Fica o Poder Executivo autorizado a au- x111ar com a Importância de 7 200.000,00 (Duzentos m11 cru - zeiros), a Prefeitura Municinal de João Pessoa, nos trabalhos necessários para a ereção dos bustos dos eminentes naraitanos, Francisco Camilo de Holanda, Solon Barbosa de Lucena, Antonio Simião dos Santos Leal, Perilo Doliveira e João da Mata Cor - reia Lima, como homenagem à memóría dêsses vultos da nossa ri da passada•
 
 **Art. 28** - Os bustos aludidos, no artigo anterior , serão colocados nos logradouros desta capital, de acôrdo com o plano de urbanização da cidade. Arta 38 - Para cumprimento do disnosit1v0 do arti- ver mmente, o crédito es- по 18, ¿ Palor pecial correspondente aguela importância,
 

@@ -21,7 +21,7 @@ LEI N.° 4.222 , de 15 de janeiro Reconhece de Utilidade Pública a ASSOCIAÇÃO
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de utilidade pública a ASSOCIAÇÃO DOS COMPANHEIROS DAS AMÉRICAS (PARTNERS OF THE AMERICAS), nesta Capital.
+**Art. 1º** - Fica reconhecida de utilidade pública a ASSOCIAÇÃO DOS COMPANHEIROS DAS AMÉRICAS (PARTNERS OF THE AMERICAS), nesta Capital.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, João Pessoa , de 1981; 93° da Proclamação da República. 15 de janeiro (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETÁRIO DO INTERIOR E JUSTIÇA
 

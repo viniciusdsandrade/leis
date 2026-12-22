@@ -19,17 +19,17 @@ LEI N° 629 , DE 24 DE OUTUBRO DE 1995. Autoriza o Poder Executivo a pro mover a
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa go saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-**Art. 19** - Fica o Poder Executivo autori zado a promover a concessão pública para a exploração dos jogos lotéricos estaduais, mantidos ou criados pela Loteria Estadual de Rondônia-LOTORO.
+**Art. 1º** - Fica o Poder Executivo autori zado a promover a concessão pública para a exploração dos jogos lotéricos estaduais, mantidos ou criados pela Loteria Estadual de Rondônia-LOTORO.
 
-**Art. 29** - A concessão de que trata o ar tigo anterior será precedida de concorrência nacional, individua lizada por município ou região, ou global para todo o Estado, critério do Chefe do Poder Executivo.
+**Art. 2º** - A concessão de que trata o ar tigo anterior será precedida de concorrência nacional, individua lizada por município ou região, ou global para todo o Estado, critério do Chefe do Poder Executivo.
 
 **Art. 3º** - A concessão será feita pelo prazo mínimo de 10 (dez) anos, de modo a garantir às concessioná rias o retorno dos investimentos que fizerem no setor, e sem res sarcimento por parte do Estado.
 
-**Art. 49** - VE TA D O. ficarão
+**Art. 4º** - VE TA D O. ficarão
 
-**Art. 59** - As concessionárias vinculadas diretamente à Loteria Estadual de Rondônia-LOTORO, que fiscalizará continuadamente o processo de exploração dos jogos lotéricos que vierem a ser concedidos. concessioná
+**Art. 5º** - As concessionárias vinculadas diretamente à Loteria Estadual de Rondônia-LOTORO, que fiscalizará continuadamente o processo de exploração dos jogos lotéricos que vierem a ser concedidos. concessioná
 
-**Art. 69** - A negativa das rias em apresentar, mediante intimação escrita, documentos ou da
+**Art. 6º** - A negativa das rias em apresentar, mediante intimação escrita, documentos ou da
 
 Oficial 1º337 6do da25/10 /95 Diário Pulficado no OCATER
 
@@ -39,9 +39,9 @@ Oficial 1º337 6do da25/10 /95 Diário Pulficado no OCATER
 
 **§ 2º** - No caso de cancelamento definiti vo, de imediato será aberto processo licitatório para preenchimen to da vaga, dele não podendo participar as pessoas jurídicas al vo do cancelamento, nem empresas das quais façam parte seus cios ou parentes consanguineos até o terceiro grau, mesmo que em cargos de direção ou gerência.
 
-**Art. 89** - O Chefe do Poder Executivo re gulamentará esta Lei no prazo de 30 (trinta) dias, e em igual prazo deverá iniciar o processo licitatório, autotizado por Decre to próprio.
+**Art. 8º** - O Chefe do Poder Executivo re gulamentará esta Lei no prazo de 30 (trinta) dias, e em igual prazo deverá iniciar o processo licitatório, autotizado por Decre to próprio.
 
-**Art. 99** - Iniciado: o processo licitató rio e não havendo interesse da iniciativa privada, fica o Poder Executivo autorizado a extinguir a Loteria Estadual Rondô de nia-LOTORO.
+**Art. 9º** - Iniciado: o processo licitató rio e não havendo interesse da iniciativa privada, fica o Poder Executivo autorizado a extinguir a Loteria Estadual Rondô de nia-LOTORO.
 
 **Art. 10** - Esta Lei entra em vigor na da ta de sua publicação.
 

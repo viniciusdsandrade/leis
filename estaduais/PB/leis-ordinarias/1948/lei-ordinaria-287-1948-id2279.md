@@ -19,7 +19,7 @@ LEI N° 287, DE 23 DE DEZEMBRO DE 1948 Institue a obrigatoriedade da orga nizaç
 
 O Presidente da Assembléia faz saber que Poder Legislativo do Estado decreta e promulga a seguinte lei
 
-**Art. 10** - Será organizada, por forma sistema tica, atualizada e interpretativa, a. História da Paraiba, a ser publicada em edição oficial, cabendo ao Estado os respec tivos direitos autorais.
+**Art. 1º** - Será organizada, por forma sistema tica, atualizada e interpretativa, a. História da Paraiba, a ser publicada em edição oficial, cabendo ao Estado os respec tivos direitos autorais.
 
 **Art. 2º** - Q Governador do Estado, mediante escolha de uma Comissão, préviamente designada, incumbira pessôa que realize, até o fim de 1951, a obra referida no ar tigo anterior.
 

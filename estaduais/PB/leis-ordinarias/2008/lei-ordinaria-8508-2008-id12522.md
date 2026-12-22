@@ -29,9 +29,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 10** Fica reconhecida de Utilidade Pública Estadual a Associação dos Moradores do Sítio Cascavel e Adjacentes de Alagoa Nova, localizada no município de Alagoa Nova, neste Estado.
+**Art. 1º** Fica reconhecida de Utilidade Pública Estadual a Associação dos Moradores do Sítio Cascavel e Adjacentes de Alagoa Nova, localizada no município de Alagoa Nova, neste Estado.
 
-**Art. 20** Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
 AI'Í. 3° Revogam-se as disposições em contrário.
 

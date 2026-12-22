@@ -21,8 +21,8 @@ LEI N.1. 7, de 7 de de 1955 Yr e efeito empatal dei 1.761.000.00 para 0 0 70 per
 
 O Governador do Estado da Paraíba: Paço saber que o roder Legislative decreta e - e eforo a cervinte Tei:
 
-**Art. 18** - Vice aborto à Secroteste das Financas e crélito empecto] doồi 1.16/1.000,00 (hum mi17o, conto e sonsenta e metro mil crezoiros) para o pegamento, no corrente porcício, de praticienção atribuida aos Ascrivães do Juri e do Crito, e correspordente nos môsos de Dezabro de 1954 a Dezen - ro do corronte ano, criedo pela Iei ne 1.143, de 2 do Fevereiro de 1955.
+**Art. 1º** - Vice aborto à Secroteste das Financas e crélito empecto] doồi 1.16/1.000,00 (hum mi17o, conto e sonsenta e metro mil crezoiros) para o pegamento, no corrente porcício, de praticienção atribuida aos Ascrivães do Juri e do Crito, e correspordente nos môsos de Dezabro de 1954 a Dezen - ro do corronte ano, criedo pela Iei ne 1.143, de 2 do Fevereiro de 1955.
 
-**Art. 29** - Deverá constar dos futuros orçanen- tosa dotação correspondente pana aterder no pagamento duodeci- vel de gretificeção fixada na mencionada Ici.
+**Art. 2º** - Deverá constar dos futuros orçanen- tosa dotação correspondente pana aterder no pagamento duodeci- vel de gretificeção fixada na mencionada Ici.
 
-**Art. 39** - Esta Lei entrará en vigor na data de sua mblicação, revoradas as disposições em contrário. Palácio do Govêrno do Estado da Paralhe, em Jo ão Pessoa, 7 de novembro de 1955, 678 da Procleração da Repú- blice. OLis, hassefon
+**Art. 3º** - Esta Lei entrará en vigor na data de sua mblicação, revoradas as disposições em contrário. Palácio do Govêrno do Estado da Paralhe, em Jo ão Pessoa, 7 de novembro de 1955, 678 da Procleração da Repú- blice. OLis, hassefon

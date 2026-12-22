@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 193, de 28 de dezembro de 1987
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 r '^ GOVERNADOR IA
 
 LEI N^ 193 DE 28 DE DEZEMBRO DE 1987.
@@ -21,7 +23,7 @@ Da nova redação aos artigos 50 e 52 e revoga o inciso VIII do artigo 7e, do De
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei.
 
-**Art. 12** - Os Arts. 50 e 52 do Decreto-Lei n^ 4, de 31.12.81 passam a vigorar com a seguinte redação:
+**Art. 1º** - Os Arts. 50 e 52 do Decreto-Lei n^ 4, de 31.12.81 passam a vigorar com a seguinte redação:
 
 "Art. 50 - As multas, para as quais se adotará o critério referido no inciso II, do Art. 48, deste Decreto-Lei, se rão as seguintes:
 
@@ -143,9 +145,9 @@ v\_ J
 
 r "^ GOVERNADORIA
 
-**Art. 32** - Esta Lei ent ra em vigor na data de sua publicação.
+**Art. 3º** - Esta Lei ent ra em vigor na data de sua publicação.
 
-**Art. 42** - Revogam-se as disposiç ões em contrário
+**Art. 4º** - Revogam-se as disposiç ões em contrário
 
 Palácio do Governo do Estado de Rondônia, em 28 de dezembro de 1987, 99^ da República.
 

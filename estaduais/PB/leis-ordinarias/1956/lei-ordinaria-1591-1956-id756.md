@@ -21,6 +21,6 @@ LEI N. 1.591 de 14 de novembro de 1956. Autoriza o Governo do Estado a abrir cre
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autprizado a abrir o crédito especial até a importância de 0$ 200.000,00 (duzentos mil cruzeiros), para fazer face às despesas com reconstrução do prédio do "Forum", da cidade de Guarabira.
+**Art. 1º** - Fica o Govêrno do Estado autprizado a abrir o crédito especial até a importância de 0$ 200.000,00 (duzentos mil cruzeiros), para fazer face às despesas com reconstrução do prédio do "Forum", da cidade de Guarabira.
 
 **Art. 2°** - Esta Le1 entrará em vigor na data de sua publicação, revogadas as disposições em contrário.

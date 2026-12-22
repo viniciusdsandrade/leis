@@ -85,13 +85,13 @@ uma linha reta até o pico da Serra do Pau Serrado, daí segue pela linha de cum
 
 IV - A Oeste: com os limites dos Municípios de Barra de Santa Rosa e de Remígio;
 
-Art. 2Q - O Município de São José de prin cesa fica integrado a Comarca de Princesa Isabel.
+Art. 2º - O Município de São José de prin cesa fica integrado a Comarca de Princesa Isabel.
 
-Art. 3Q - A instalação do Município dar-se á em lQ de janeiro, com a posse do Prefeito, Vice-Prefeito e Verea- adores,eleitos em pleito direto e simultâneo com os demais municípios do País.
+Art. 3º - A instalação do Município dar-se á em lQ de janeiro, com a posse do Prefeito, Vice-Prefeito e Verea- adores,eleitos em pleito direto e simultâneo com os demais municípios do País.
 
-Art. 4Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 4º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 5Q- Revogam-se as disposições em contrário.
+Art. 5º- Revogam-se as disposições em contrário.
 
 PALÂCIO DO GOVERNO DO ESTADO DA PARAíBA, em João Pessoa, 2'9' de abril de 1994; l06Q da Proclamação da República.
 

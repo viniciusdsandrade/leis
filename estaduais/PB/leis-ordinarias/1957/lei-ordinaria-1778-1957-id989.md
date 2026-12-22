@@ -23,4 +23,4 @@ O Governador do Estado da Parafba: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1°** - Ficam reconhecidas de utilidade pública as Associações de Proteção à l'aternidade e Assistência à Infância, res pectivamente, do município de Pil5es e da vila de Pitimbú, município da Capital.
 
-**Art. 20** - Esta Lei entrara en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 27 de Novembro de 1957, 69º da Proclamação da República.
+**Art. 2º** - Esta Lei entrara en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 27 de Novembro de 1957, 69º da Proclamação da República.

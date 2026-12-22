@@ -25,7 +25,7 @@ Denomina de Engenheiro Gentil Lins Filizola a Rodovia PB-054, entre a BR-230 e a
 
 o GOVERl"liADOR DO ESTADO DA PARAÍBA: Faço saber que o Podcr Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica denominada de "Engenheiro Gentil Lins Filizola" a Rodovia PB-054, entre a BR-230 e a PB-066, no município de Itabaiana, neste Estado.
+**Art. 1º** Fica denominada de "Engenheiro Gentil Lins Filizola" a Rodovia PB-054, entre a BR-230 e a PB-066, no município de Itabaiana, neste Estado.
 
 **Art. 2°** Esta Lei entra em vlgor na data de sua publicação.
 

@@ -35,7 +35,7 @@ Ofictal 3278 do dia 05106/95 Biãrlo Pubicado no Suplemento
 
 02.
 
-**Art. 29** - Na comercialização de miné rio extraído dos garimpos do Estado pelos garimpeiros filiados às coo perativas, inscritas no Cadastro de Contribuintes do Imposto, deverá ser utilizada nota fiscal, segundo o modelo a ser aprovado pelo secre tário de Estado da Fazenda. $ 10 - A nota fiscal de que trata este artigo deverá conter:
+**Art. 2º** - Na comercialização de miné rio extraído dos garimpos do Estado pelos garimpeiros filiados às coo perativas, inscritas no Cadastro de Contribuintes do Imposto, deverá ser utilizada nota fiscal, segundo o modelo a ser aprovado pelo secre tário de Estado da Fazenda. $ 10 - A nota fiscal de que trata este artigo deverá conter:
 
 a) a denominação de "Nota Fiscal Avul sa de Produto Mineral";
 
@@ -63,8 +63,8 @@ II - mapa demonstrativo da quantidade de minérios comercializados no trimestre,
 
 **Parágrafo único** - Até o dia 15 do mês subsequente ao encerramento do trimestre civil, as cooperativas de garimpeiros deverão fornecer os documentos de que trata este artigo.
 
-**Art. 49** - O Poder Executivo, no prazo de 30 (trinta) dias regulamentará a presente Lei.
+**Art. 4º** - O Poder Executivo, no prazo de 30 (trinta) dias regulamentará a presente Lei.
 
-**Art. 59** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 5º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 69** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondô nia, em 05 de junho de 1995, 107º da República. VALDIR FAYEE DE MATOS Governador
+**Art. 6º** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondô nia, em 05 de junho de 1995, 107º da República. VALDIR FAYEE DE MATOS Governador

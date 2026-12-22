@@ -25,8 +25,8 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - Para ocorrer as despesas provenientes da presente Lei, no corrente exercicio, fica, igualmente, o Chefe do Foder Executivo autorizado a abrir o crédito especial necessá - rio.
 
-**Art. 38** - Constará dos futuros orçamentos, dotação pró - pria para o atendimento das despesas previstas no artigo lº.
+**Art. 3º** - Constará dos futuros orçamentos, dotação pró - pria para o atendimento das despesas previstas no artigo lº.
 
-**Art. 49** - Esta Lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de outubro de 1961; 72° da Proclamaçao da República.
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de outubro de 1961; 72° da Proclamaçao da República.
 
 PEDE ACO NO L. ¡ ESTA DATA 1 28/ 10/1951

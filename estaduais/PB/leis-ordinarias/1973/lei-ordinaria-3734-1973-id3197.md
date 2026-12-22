@@ -21,9 +21,9 @@ LEI N.° 3.734 , de 12 de de 19 73 dezembro Concede o Título de Cidadão Parai 
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber qua o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 18** - Fica concedido o Título de Cidadão Paraibano a D. Zacarias Rolim de Noura, atual Bispo Diocesano de Caja - zeiras.
+**Art. 1º** - Fica concedido o Título de Cidadão Paraibano a D. Zacarias Rolim de Noura, atual Bispo Diocesano de Caja - zeiras.
 
-**Art. 22** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 12 de dezembro de 1973; 85º da Proclamação da República.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 12 de dezembro de 1973; 85º da Proclamação da República.
 
 NO 3 'CL
 

@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica denominada de Professor José Farias da Mata, o trecho da Rodovia PB-079 que liga os Municípios ele Areia a Remígio, neste Estado.
+**Art. 1º** Fica denominada de Professor José Farias da Mata, o trecho da Rodovia PB-079 que liga os Municípios ele Areia a Remígio, neste Estado.
 
-**Art. 20** Esta Lei entra em vigor na elata ele sua publicação.
+**Art. 2º** Esta Lei entra em vigor na elata ele sua publicação.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 14 elc maio , de 2013; 125 da
 

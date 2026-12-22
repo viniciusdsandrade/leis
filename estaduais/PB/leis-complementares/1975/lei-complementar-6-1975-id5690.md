@@ -219,7 +219,7 @@ E. P. - CASA CIVIL DO GOVERNADOR 10. não possa prover a própria subsistência 
 
 **Art. 3°** - Para atondimento do disposto nesta Loi, fi can criados 30 (trinta) cargos de Promotores de Justiça Substitutos e 2 (dois) de Promotores de Justiça de terceira entrância, con funçõos especificadas nas comarcas de Capital o de Campina Grande.
 
-**Art. 49** - As despesas com a exocução desta Loi correrão à conta das dotações próprias do orçamento vigente, suplenen tadas, oportunamente, se houver insuficióncia.
+**Art. 4º** - As despesas com a exocução desta Loi correrão à conta das dotações próprias do orçamento vigente, suplenen tadas, oportunamente, se houver insuficióncia.
 
 **Art. 5°** - Esta Loi, que sorá rogulanentada, no que couber, no prazo de 30 dias, entrará em vigor na data de sua publi cação, rorogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João
 

@@ -27,15 +27,15 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 4°** - ... (VETADO)
 
-**Art. 52** - ... (VETADO)
+**Art. 5º** - ... (VETADO)
 
-**Art. 68** - ... (VETADO)
+**Art. 6º** - ... (VETADO)
 
-**Art. 78** - ... (VETADO)
+**Art. 7º** - ... (VETADO)
 
-**Art. 89** - O cargo de Secretário da Junta Comercial do Estado, isolado de provimento efetivo, passa a ser classificado no padrão "Z-2".
+**Art. 8º** - O cargo de Secretário da Junta Comercial do Estado, isolado de provimento efetivo, passa a ser classificado no padrão "Z-2".
 
-**Art. 92** - O cargo de Farnacêutico, padrão "H", tam bém isolado, de provimento efetivo, criado pela Lei n° 324, de 11 de Janeiro de 1949, atualmente vago, com a sua lotação fixada no Departamento de Saúde, passa a denominar-se Prático de Farmácia, classificado no mesmo padrão.
+**Art. 9º** - O cargo de Farnacêutico, padrão "H", tam bém isolado, de provimento efetivo, criado pela Lei n° 324, de 11 de Janeiro de 1949, atualmente vago, com a sua lotação fixada no Departamento de Saúde, passa a denominar-se Prático de Farmácia, classificado no mesmo padrão.
 
 **Parágrafo único** - O cargo, agora transformado de
 

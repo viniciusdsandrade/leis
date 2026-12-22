@@ -21,6 +21,6 @@ LEI N.° 3.748 , de 30 de de 19 74 abril Reconhece de Utilidade Pública a Socie
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica reconhecida de utilidade pública, a SOCIEDADE DOS AMIGOS DO BAIRRO DO CRUZGIRO, da ciaade de Campina Grande.
+**Art. 1º** - Fica reconhecida de utilidade pública, a SOCIEDADE DOS AMIGOS DO BAIRRO DO CRUZGIRO, da ciaade de Campina Grande.
 
 **Art. 2º** - Esta lei entrara eu vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 30 de abril de 1974; 860 da Proclamação da República.

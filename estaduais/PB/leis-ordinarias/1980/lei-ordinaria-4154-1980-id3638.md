@@ -29,12 +29,12 @@ PARÁGRAFO ÚNICO - Os recursos oriundos da operação de crédito, a que se ref
 
 **Art. 2º** - Em garantia do financiamento, o Estado cedera ao Agente Financeiro do BNDE, nas proporções ajustadas, a cota parte do IUEE (Imposto Único Sobre Energia Elétrica) devido à SAELPA, na forma da Legislação Federal.
 
-**Art.30** - A partir da proposta orçamentária, referente ao exercício financeiro de 1981, o orçamento anual consignarã recursos para amortização, pela SAELPA, das prestações do principal e acessórios da dívida, relativas ao empréstimo contraído, na forma dos artigos anteriores, com a supervisão do Gabinete da Sécretaria dos Transportes e Obras.
+**Art.3º** - A partir da proposta orçamentária, referente ao exercício financeiro de 1981, o orçamento anual consignarã recursos para amortização, pela SAELPA, das prestações do principal e acessórios da dívida, relativas ao empréstimo contraído, na forma dos artigos anteriores, com a supervisão do Gabinete da Sécretaria dos Transportes e Obras.
 
 DESTA DATA Em/1 07 1 12.80
 
 DAVID DO GUVERNADUR 241424 fl. 2.
 
-**Art. 40** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 20 de
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 20 de
 
 de 1980;929 da Proclamação da República. ( Tarcísio de Miranda Burity ) GOVERNADOR ( мат о пров бав трижає Jan G redes Pereira )

@@ -31,7 +31,7 @@ O GOVERNADOR DO ESTADO DA PARAíBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-**Art. 10** Fica criado no Estado da Paraíba o Programa de Parceria Universitária que objetiva autorizar a celebração de ações conjuntas nas comunidades carentes e de baixa renda.
+**Art. 1º** Fica criado no Estado da Paraíba o Programa de Parceria Universitária que objetiva autorizar a celebração de ações conjuntas nas comunidades carentes e de baixa renda.
 
 **Art. 2°** As ações universitárias em parceria estadual serão operacionalizadas através de convênios de cooperação técnica, cientifica e tecnológica a serem celebrados pelo Governo do Estado com as Universidades públicas e/ou privadas.
 
@@ -41,7 +41,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
 **Art. 4°** Os estudantes selecionados pelas respectivas universidades para participarem do Programa de Parceria Universitária poderão receber ajuda de custo para atuação junto às comunidades.
 
-**Art. 50** Prioritariamente o Programa de Parceria Universitária deverá ser desenvolvido em comunidades onde se concentram focos de problemas médico-sanitários, habitacionais, educacionais e onde exista necessidade de capacitação profissional visando minimizar os índices de violência urbana.
+**Art. 5º** Prioritariamente o Programa de Parceria Universitária deverá ser desenvolvido em comunidades onde se concentram focos de problemas médico-sanitários, habitacionais, educacionais e onde exista necessidade de capacitação profissional visando minimizar os índices de violência urbana.
 
 **Art. 6** No Programa de Parceria Universitária poderão participar as mais
 

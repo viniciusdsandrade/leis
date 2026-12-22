@@ -21,7 +21,7 @@ LEI N.° 4.364 , de 18 de dezembro Reconhece de Utilidade Pública a ASSOCIAÇÃ
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica reconhecida de Utilidade Pública a ASSOCIAÇÃO UNIVERSITÁRIA de Sapé, Entidade de Caráter Cultural, assis tencial, recreativo e filantrópico.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a ASSOCIAÇÃO UNIVERSITÁRIA de Sapé, Entidade de Caráter Cultural, assis tencial, recreativo e filantrópico.
 
 **Art. 2º** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pes soa, 18 de dezembro de 1981; 93º da Proclamação da República. sh L (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SEORETARIO DO INTERIOR E JUSTIÇA
 

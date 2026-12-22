@@ -21,8 +21,8 @@ LEI N. 1.075, de 12 de novembro de 19 54. Concede autorização.
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Governador do Estado autorizado a alienar, mediante concorrência pública, a faixa de terreno, medindo 1,80 m. de frente por 29 m. de fundo, situado à rua Diogo Velho e pertencente ao Domínio do Estado.
+**Art. 1º** - Fica o Governador do Estado autorizado a alienar, mediante concorrência pública, a faixa de terreno, medindo 1,80 m. de frente por 29 m. de fundo, situado à rua Diogo Velho e pertencente ao Domínio do Estado.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 12 de novembro de 1954$ 662 da Proclamação da República•
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 12 de novembro de 1954$ 662 da Proclamação da República•
 
 Publicado no DIÁRIO OFTCIAL desta data. GABINETE CIVIL DO GOVERNADOR, em 18.11.1964 limite SECRETÁRIO DO GOVÊRNO

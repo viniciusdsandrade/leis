@@ -21,9 +21,9 @@ LEI Nº 291 DE 27 DE DEZEMBRO DE 1948 Autoriza a abertura de crédito pa a insta
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei: mandara
 
-**Art. 18** - O Governador do Estado construir, sob a orientação técnica do Departamento de Obras Públicas, na cidade de Conceição, um prédio destinado à insta lação de um Posto de Higiêne, e um outro destinado a um grupo escolar na vila de Ibiara, daquele municipio, abrindo para tal fim o crédito especial de duzentos e cinquenta mil cruzeiros ( $250.000,00).
+**Art. 1º** - O Governador do Estado construir, sob a orientação técnica do Departamento de Obras Públicas, na cidade de Conceição, um prédio destinado à insta lação de um Posto de Higiêne, e um outro destinado a um grupo escolar na vila de Ibiara, daquele municipio, abrindo para tal fim o crédito especial de duzentos e cinquenta mil cruzeiros ( $250.000,00).
 
-**Art. 20** - O Posto de Higiêne de que trata o artigo anterior devera ser instalado no decorrer do ano de 1949, ficando o Poder Executivo autorizado a contratar, para o funcionamento do mesmo, um médico, um atendente, um guarda sa nitario e um servente, observadas as exigências da legislaça o em vigor.
+**Art. 2º** - O Posto de Higiêne de que trata o artigo anterior devera ser instalado no decorrer do ano de 1949, ficando o Poder Executivo autorizado a contratar, para o funcionamento do mesmo, um médico, um atendente, um guarda sa nitario e um servente, observadas as exigências da legislaça o em vigor.
 
 **Parágrafo único** - O grupo escolar de que tra ta o citado dispositivo devera ser instalado no prazo de seis- meses. Paço da Assembléia Legislativa do Estado da Paraiba, em 27 de Dezembro de 1948. Jack trate lovis Bezerra baralcante MIL•
 

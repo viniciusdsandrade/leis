@@ -41,7 +41,7 @@ IV - o desenvolvimento sustentável é a condição para enfrentar as alteraçõ
 
 V - as ações de âmbito estadual para o enfrentamento das alterações climáticas, atuais, presentes e futuras, devem considerar e integrar as ações promovidas no âmbito federal e municipal por entidades públicas e privadas.
 
-**Art. 30** A Política Estadual de Mudanças Climáticas - PEMC visará:
+**Art. 3º** A Política Estadual de Mudanças Climáticas - PEMC visará:
 
 I à compatibilização do desenvolvimento econômico"social com a proteção do sistema climático; H - à redução das elil1issões antrópicas de gases de efeito estufa em relação às suas diferentes fontes; 1II- ao fortalecimento das remoções antrópicas por sumidouros' de gases de efeito estufa no território estadual;
 

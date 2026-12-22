@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 1°** - Fica criado no Município de Rio Tinto, o Distrito Administrativo e Judiciário denominado Jacare de São Domin gos, com sede no povoado de igual nome, que é elevado à categoria de Vila..
 
-**Art. 29** - O Distrito ora instituído, terá os se guintes limites:
+**Art. 2º** - O Distrito ora instituído, terá os se guintes limites:
 
 a) ao norte, partindo do ponto em que o riacho Jardim atinge o rio Camaratuba, em Agua Fria, daí prossegue pela sua margem direita até atingir a propriedade Itaúna;
 

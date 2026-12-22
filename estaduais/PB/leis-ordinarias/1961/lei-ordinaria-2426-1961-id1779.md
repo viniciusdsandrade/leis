@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Chefe do Executivo autorizado a abrir créditos especiais necessários, até o montante de seiscen tos m1l cruzeiros (G$ 600.000,00), pela Secretaria de Viação e Obras Públicas, para a construção de três prédios destinados à instalação de Postos Médicos, nos Distritos de Lagoa, Paulista e São Domingos, todos do município de Pombal, neste Estado.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en JoaoPeg soa, 1½ de outubro de 1961; 72º da Proclamação da República.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en JoaoPeg soa, 1½ de outubro de 1961; 72º da Proclamação da República.
 
 LO NO D.O.. PUE Im 15. 10 : 61

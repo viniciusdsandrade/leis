@@ -21,11 +21,11 @@ LEI N. 1.937, de 30 de Dezembro Reconhece de utilidade pu blica\_e subvenciona a
 
 O Governador do Estado de Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida como de utilidade pública a "Campanha de Educação de Nenores de Bananeiras".
+**Art. 1º** - Fica reconhecida como de utilidade pública a "Campanha de Educação de Nenores de Bananeiras".
 
-**Art. 20** - ... (VETADO)
+**Art. 2º** - ... (VETADO)
 
-**Art. 30** - ... (VETADO)
+**Art. 3º** - ... (VETADO)
 
 art. 40 - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 30 de Dezembro de 1958, 700 da Froclamação de tejatican rodi Seare OL
 

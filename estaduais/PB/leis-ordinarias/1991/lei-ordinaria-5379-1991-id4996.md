@@ -25,9 +25,9 @@ O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder L e g is 1ativo dec
 
 Art. lQ - Fica o Poder Executivo autorizado a instituir o Núcleo Seccional de Informáti ca da Polícia Militar do Estado da Paraíba, a nível de atuação instrumen tal, subordinad o diretamente ao Comandan te-Geral da corporaçã o.
 
-Art. 2Q - Para execução dos propósito s estabelec idos na Lei nQ 3.863, de 29 de outubro de 1976 e do Decreto nQ 12.752, de 07 de novembro de 1988, o Núcleo Seccional de Informáti ca da Polícia Militar constitui segmento do Sistema Estadual de Informática-SE I.
+Art. 2º - Para execução dos propósito s estabelec idos na Lei nQ 3.863, de 29 de outubro de 1976 e do Decreto nQ 12.752, de 07 de novembro de 1988, o Núcleo Seccional de Informáti ca da Polícia Militar constitui segmento do Sistema Estadual de Informática-SE I.
 
-Art. 3Q - Compete ao Núcleo Seccional de Informáti - ca:
+Art. 3º - Compete ao Núcleo Seccional de Informáti - ca:
 
 I - primar pela segurança das informaçõ es da Polícia Militar, pelas de outros órgãos sob sua responsab ilidade, bem como pelas de que vier a tomar conhecime nto;
 
@@ -45,7 +45,7 @@ IV - gerir os bancos de dados da Policia Militar e integrar-se aos Órgãos do S
 
 V - executar outras atividades na área de processamento eletrônico de dados.
 
-Art. 4Q - O Núcleo Seccional de Informática será coordenado pelo Chefe da 6ª Seção do Estado Maior, que terá as seguintes atribuições:
+Art. 4º - O Núcleo Seccional de Informática será coordenado pelo Chefe da 6ª Seção do Estado Maior, que terá as seguintes atribuições:
 
 I - intermediar as ligações entre o Núcleo Seccional de Informática e o Comando Geral da Corporação;
 
@@ -73,7 +73,7 @@ III - Unidade de Programação;
 
 IV - Unidade de Operação, Controle e Digitação.
 
-Art. 6Q - A Unidade de Análise sera dirigida por um Analista de Sistema, civil ou militar, e será auxiliada, tecnicamente, pelas equipes que compõem as Unidades de Programação, Operação, Controle e Digitação, e terá as seguintes atribuições:
+Art. 6º - A Unidade de Análise sera dirigida por um Analista de Sistema, civil ou militar, e será auxiliada, tecnicamente, pelas equipes que compõem as Unidades de Programação, Operação, Controle e Digitação, e terá as seguintes atribuições:
 
 I - planejar todo trabalho técnico necessário a implantação e manutenção de sistemas, desde a coleta de informações até a implantação dos mesmos;
 

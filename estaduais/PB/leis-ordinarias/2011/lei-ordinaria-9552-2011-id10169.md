@@ -29,9 +29,9 @@ Denomina de Prefeito José Ferreira Paiva, a Rodovia PB - 053, qne liga o Distri
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica denominada de Prefeito José Ferreira Paiva, a Rodovia PB-053, que liga o Distrito de Cajá, Município de Caldas Brandão, ao Município de Mari.
+**Art. 1º** Fica denominada de Prefeito José Ferreira Paiva, a Rodovia PB-053, que liga o Distrito de Cajá, Município de Caldas Brandão, ao Município de Mari.
 
-**Art. 20** Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de dezembro ,de 2011; 1230 da
 

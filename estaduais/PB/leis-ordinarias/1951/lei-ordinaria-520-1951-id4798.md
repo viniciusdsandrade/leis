@@ -19,8 +19,8 @@ GOVÊRNO DA PARAÍBA LEl N. 520 de 8 de fevereiro de 19 51. Concede auxílio à 
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a conceder, no corrente exercicio financeiro, o auxilio de $ 20.000,00 (vinte mil cruzeiros) à Associação dos Servidores Públicos do Estado da Paraíba.
+**Art. 1º** - Fica o Poder Executivo autorizado a conceder, no corrente exercicio financeiro, o auxilio de $ 20.000,00 (vinte mil cruzeiros) à Associação dos Servidores Públicos do Estado da Paraíba.
 
-**Art. 20** - Revogam-se as disposições em con trário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de fevereiro de 1951; 632 da Proclamação da Republica.
+**Art. 2º** - Revogam-se as disposições em con trário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de fevereiro de 1951; 632 da Proclamação da Republica.
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVÊRNO, 10-Fevere1ro-1951 SECRETARTC

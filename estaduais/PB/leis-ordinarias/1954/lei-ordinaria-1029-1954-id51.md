@@ -21,11 +21,11 @@ LEI N. 1.029, de 21 de janciro de 19 54 Estabelece normas para o po comonto de s
 
 O Governador do Estado da Paralba; Faço saber que o Poder Legislativo decreta e eu sanciono a presente Lei:
 
-**Art. 10** - As subvenções e auxílios às Insti - tuições, constentes do Orçamento do Estado, serão empenhadas pe la Secretaria competento, nos quatro primeiro meses do exercicio e remetidos ès repartições pegadoras das seres daquelas en tidades, por intermédio da Secretaria dos Finanças.
+**Art. 1º** - As subvenções e auxílios às Insti - tuições, constentes do Orçamento do Estado, serão empenhadas pe la Secretaria competento, nos quatro primeiro meses do exercicio e remetidos ès repartições pegadoras das seres daquelas en tidades, por intermédio da Secretaria dos Finanças.
 
-**Art. 28** - A Secretoria das Finanças providenciará a escrituracão das subvençõos e auxílios, não pagos den tro de exercício, en restos a pager.
+**Art. 2º** - A Secretoria das Finanças providenciará a escrituracão das subvençõos e auxílios, não pagos den tro de exercício, en restos a pager.
 
-**Art. 38** - VETADO. Art. Ll - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, er João Pessoa, 21 de janciro de 1954; 668 da Proclamação da República. Foi pra de de ling V
+**Art. 3º** - VETADO. Art. Ll - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, er João Pessoa, 21 de janciro de 1954; 668 da Proclamação da República. Foi pra de de ling V
 
 Publicada no DIÁRIO OFICIAL desta data. GABINETE CIVIL, 27-Jane1ro-1954 SECRETARIO DO GOVERNO
 

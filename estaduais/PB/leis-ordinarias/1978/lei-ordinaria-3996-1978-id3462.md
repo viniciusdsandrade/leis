@@ -25,6 +25,6 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - 0 Crédito especial de que trata o artigo 19 desta lei, destinar-se-á à pavimentação das rodovias PB-075-Gua- rabira-Alagoa Grande, PB-228/238-BR-230-Taperoã e PB-148-Queimadas- -Boqueirão.
 
-**Art. 30** - Para cobertura do crédito especial de que trata o artigo 19 desta lei, fica o Poder Executivo autorizado anular recursos do Fundo de Desenvolvimento do Estado, do exercício financeiro vigente.
+**Art. 3º** - Para cobertura do crédito especial de que trata o artigo 19 desta lei, fica o Poder Executivo autorizado anular recursos do Fundo de Desenvolvimento do Estado, do exercício financeiro vigente.
 
-**Art. 49** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. João PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em Pessoa, 28 de junho de 1978; 909 da Proclamação da República. 9 Blue S
+**Art. 4º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. João PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em Pessoa, 28 de junho de 1978; 909 da Proclamação da República. 9 Blue S

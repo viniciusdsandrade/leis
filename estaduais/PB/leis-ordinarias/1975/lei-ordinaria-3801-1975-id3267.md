@@ -37,6 +37,6 @@ GOVERNO DA PARAIBA PROJETO DE LEI Autoriza a abertura de crédito especial para 
 
 DESENVOLVIMENTO AGROPECUÁRIO DA PARAÍBA - CIDAGRO .... ... Cr. 800.000,00
 
-**Art. 28** - Os recursos necessários à execução desta Lei, correrão por conta do auxílio Geral da União, concedido ao Estado da Paraíba, de acordo con o art. 43, da Lei n° 4.320, de 17 de março de 1964, combinado com o art. 107, § 12, da lei nº 3.654, de 10 de fevereiro de 1971.
+**Art. 2º** - Os recursos necessários à execução desta Lei, correrão por conta do auxílio Geral da União, concedido ao Estado da Paraíba, de acordo con o art. 43, da Lei n° 4.320, de 17 de março de 1964, combinado com o art. 107, § 12, da lei nº 3.654, de 10 de fevereiro de 1971.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições en contrário. Tiran Bachara sobreira ) 3 home GOVERNADOR

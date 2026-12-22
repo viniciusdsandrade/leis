@@ -19,10 +19,10 @@ GOVÊRNO DA PARAÍBA L.El N. 956, de 13 de novembro de 1953 Autoriza o Govêrno 
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e em sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Govêrno do Estado autorizado a construir un Posto Médico, no distrito de Lucena, município de Santa Rita e a fazer, para êste fim, as desapropriações que se fizerem necessárias.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a construir un Posto Médico, no distrito de Lucena, município de Santa Rita e a fazer, para êste fim, as desapropriações que se fizerem necessárias.
 
-**Art. 28** - Para ocorrer às despesas decorren - tes desta Lei, o Govêrno poderá abrir crédito especial até o montante de ($ 150.000,00 (cento e cinquenta mil cruzeiros).
+**Art. 2º** - Para ocorrer às despesas decorren - tes desta Lei, o Govêrno poderá abrir crédito especial até o montante de ($ 150.000,00 (cento e cinquenta mil cruzeiros).
 
-**Art. 30** - Revogam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 13 de novembro de 1953, 650 da Proclamação da Republica. lie
+**Art. 3º** - Revogam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 13 de novembro de 1953, 650 da Proclamação da Republica. lie
 
 Publicada no DIÁRIC OFICIAL de 15 do corrente. SECRETARIA DO GOVÉRIO, 16-Novembro-1953

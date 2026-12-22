@@ -31,7 +31,7 @@ Jose Fernandes de Lima José Medeiros (Publicado ro "Diário Oficial" de 21.6.5?
 
 **Art. 1º** - Fica o Poder Executivo autorizado a adquirir um terrero, no boirro de Cruz das Armas, desta Capital, afim de rele ser construido um Grupo Escolar, no mínimo, com quatro ( 4) salas.
 
-**Art. 29** - Fica, igualmente, o Poder Executivo autori zado a abrir o crédito especial de Cr$ 450.000,00 (quatrocentos e cinquenta mil cruzeiros) para ocorrer às despesas com a aquisiçao do terreno e construçao do prédio destinado ao Grupo Escolar.
+**Art. 2º** - Fica, igualmente, o Poder Executivo autori zado a abrir o crédito especial de Cr$ 450.000,00 (quatrocentos e cinquenta mil cruzeiros) para ocorrer às despesas com a aquisiçao do terreno e construçao do prédio destinado ao Grupo Escolar.
 
 **Art. 39** - A Presente Lei entrará em vigor na dete de sua publicação, revogadas as disposições em contrário. P alício do Govêrno do Estado da Paraíba, em João Peg soa, 19 de junho de 1952; 641 de Proclamação da República. JOSE AMERICO Jose Medeiros
 

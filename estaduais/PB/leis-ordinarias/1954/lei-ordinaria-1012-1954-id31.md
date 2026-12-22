@@ -19,9 +19,9 @@ IEI NO 1022, DE 8 DE JANEIRO DE 195k. Concede pensão a Maria Pereira da Silva.
 
 o Presidente de desembléle fas saber que o Poder Laris lativo do Estado decreta e promlgar seguinte inis
 
-**Art. 18** - $ concedida a pensão mensal de l$ 600,00 ( seiscentos cruzelros) a Maria Pereira da Silva, progenitora do fale- eldo soldado de PolÍcia Militar do Estado, José Pereira da Bilva.
+**Art. 1º** - $ concedida a pensão mensal de l$ 600,00 ( seiscentos cruzelros) a Maria Pereira da Silva, progenitora do fale- eldo soldado de PolÍcia Militar do Estado, José Pereira da Bilva.
 
-**Art. 28** - Fios aberto o crédito especial de M ....... 7.200,00 (sete nil e duzentos cruzeiros) para o cumprimento desta
+**Art. 2º** - Fios aberto o crédito especial de M ....... 7.200,00 (sete nil e duzentos cruzeiros) para o cumprimento desta
 
 Lei no corrente exercício.
 

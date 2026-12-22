@@ -19,6 +19,6 @@ ESTADO DE ALAGOAS ASSEMBLÉIA LEGISLATIVA ESTADUAL de 1976 RESOLUÇÃO n. 286 de
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga a seguinte resolução:
 
-**Art. 19** - Fica autorizado o Deputado JORGE QUINTELLA a se ausentar do País.
+**Art. 1º** - Fica autorizado o Deputado JORGE QUINTELLA a se ausentar do País.
 
-**Art. 29** - Este Resolução entrará em vigor quando de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, em 14 de meio de 1 976. Maceió, GUILHERME PALMEIRA Presidente Publicada na Secretaria da Assembléia Legislativa Estadual, em Maceió, 14 de maio de 1 976. DWALDO DE MEIRA BARBOS Diretor Geral "OAJA"
+**Art. 2º** - Este Resolução entrará em vigor quando de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, em 14 de meio de 1 976. Maceió, GUILHERME PALMEIRA Presidente Publicada na Secretaria da Assembléia Legislativa Estadual, em Maceió, 14 de maio de 1 976. DWALDO DE MEIRA BARBOS Diretor Geral "OAJA"

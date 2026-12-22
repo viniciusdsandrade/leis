@@ -21,7 +21,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica reconhecida de utilidade publica o Ginási o Diocesano de Pombal.
 
-**Art. 29** - E o Govêrno do Estado autorizado a conceder ao Ginásio Diocesano de Pombal, bem como à Sociedade de Proteção à Ma - ternidade e à Infância de Catolé do Rocha, mantenedora da Maternidade "Silva Mariz", uma subvenção anual de C$ 120.000,00 (cento e vin te mil cruzeiros).
+**Art. 2º** - E o Govêrno do Estado autorizado a conceder ao Ginásio Diocesano de Pombal, bem como à Sociedade de Proteção à Ma - ternidade e à Infância de Catolé do Rocha, mantenedora da Maternidade "Silva Mariz", uma subvenção anual de C$ 120.000,00 (cento e vin te mil cruzeiros).
 
 **Parágrafo único** - A subvenção a que se refere êste artigo será paga em partes iguais a cada uma das instituições beneficiadas pela presente Lei.
 

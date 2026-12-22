@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA Faço saber que o Poder Legislativo decreta e 
 
 Título GENERALIDADES
 
-**Art. 10** - O presente Estatuto regula a situação, obri gações, deveres, direitos e prerrogativas dos policiais-militares do Estado da Paraíba.
+**Art. 1º** - O presente Estatuto regula a situação, obri gações, deveres, direitos e prerrogativas dos policiais-militares do Estado da Paraíba.
 
 **Art. 29** - A Polícia Militar, subordinada, diretamente, ao Governador do Estado e, operacionalmente, ao Secretário da Seguran ça Pública, é uma instituição destinada à manutenção da ordem pública no Estado, senão considerada força auxiliar do Exército,
 

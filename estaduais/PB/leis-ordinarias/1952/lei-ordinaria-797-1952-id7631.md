@@ -31,7 +31,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA:
 
 - 119 - Faço saber que o Poder Legislativo decreta e eu
 
-**Art. 12** - O Quadro de Despachantes Estaduais, cri ado pela Lei N° 326, de 12 de janeiro de 1949, passa a compor - se de vinte e dois (22) despachantes, na Capital e de treze (13), em Campina Grande, podendo cada um deles requerer a nomeaçao de dois (2) ajudantes.
+**Art. 1º** - O Quadro de Despachantes Estaduais, cri ado pela Lei N° 326, de 12 de janeiro de 1949, passa a compor - se de vinte e dois (22) despachantes, na Capital e de treze (13), em Campina Grande, podendo cada um deles requerer a nomeaçao de dois (2) ajudantes.
 
 **Art. 22** - Revogam-se as disposições em contrário. Palacio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de outubro de 1952; 648 da Proclamação da República. JOSÉ AMÉRICO
 
@@ -41,6 +41,6 @@ LEI Nº 798, de 13 de outubro de 1952. Aumenta a pensão de D. Silvi- na Rodrigu
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 12** - Fica elevada, para G$ 700,00 (setecentos cruzeiros), a pensão mensal concedida a D. Silvina Rodrigues - Sobreira.
+**Art. 1º** - Fica elevada, para G$ 700,00 (setecentos cruzeiros), a pensão mensal concedida a D. Silvina Rodrigues - Sobreira.
 
 Art. 2% - Para atender as despesas decorrentes da presente Lei, o Poder Executivo abrirá o crédito especial necessário.

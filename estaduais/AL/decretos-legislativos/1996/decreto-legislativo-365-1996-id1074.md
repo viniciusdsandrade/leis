@@ -21,6 +21,6 @@ DECRETO LEGISLATIVO N: 365 CRIA UMA COMISSÃO PARLAMENTAR DE INQUERITO.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga o seguinte Decreto Legislativo:
 
-**Art. 19** - Fica criada de acordo com o disposto no Parágrafo III do Artigo 83 da Constituição Estadual, combinado com o disposto nos artigos 126 e 128 do Regimento Interno, conforme Reque rimento Nº 256/96, uma Comissão Parlamentar de Inquérito, compos ta de cinco (05) Senhores Deputados para investigar, analisar apurar a real situação financeira do Estado de Alagoas.
+**Art. 1º** - Fica criada de acordo com o disposto no Parágrafo III do Artigo 83 da Constituição Estadual, combinado com o disposto nos artigos 126 e 128 do Regimento Interno, conforme Reque rimento Nº 256/96, uma Comissão Parlamentar de Inquérito, compos ta de cinco (05) Senhores Deputados para investigar, analisar apurar a real situação financeira do Estado de Alagoas.
 
 **Art. 2º** - Este Decreto Legislativo entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALA GOAS, em Maceió, 29 de fevereiro de 1996. ANTONIO ALPUQUERQUE Presidente PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 29 de fevereiro de 1996. DI. GILBERTO GOMES DE BARROS Diretor-Geral

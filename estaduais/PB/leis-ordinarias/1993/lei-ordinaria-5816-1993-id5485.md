@@ -23,11 +23,11 @@ Reconhece de Utilidade Pública e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de utilidade pública a Associação Comunitária dos Pescadores de Jaraguá - ACPJ, com sede e foro na cidade de Rio Tinto, Estado da Paraíba.
+**Art. 1º** - Fica reconhecida de utilidade pública a Associação Comunitária dos Pescadores de Jaraguá - ACPJ, com sede e foro na cidade de Rio Tinto, Estado da Paraíba.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 04 de novembro de 1993; 1050 da Proclamação da República •
 

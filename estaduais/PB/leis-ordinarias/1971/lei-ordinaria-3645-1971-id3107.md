@@ -21,9 +21,9 @@ LEI N.° 3.645 , de vo de de 19 1 reverelro Dispõe sôbre a estrutura do Quadro
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Esta lei estabelece o Quadro Permanente de Pessoal da Secretaria do Tribunal de Justiça do Estado, disciplina o seu provimento e dispõe sôbre o aproveitamento dos atuais servido res, visando a atender às disposições constitucionais de equipara - ção de vencimentos dos servidores dos três Poderes do Estado.
+**Art. 1º** - Esta lei estabelece o Quadro Permanente de Pessoal da Secretaria do Tribunal de Justiça do Estado, disciplina o seu provimento e dispõe sôbre o aproveitamento dos atuais servido res, visando a atender às disposições constitucionais de equipara - ção de vencimentos dos servidores dos três Poderes do Estado.
 
-**Art. 20** - Os Serviços da Secretaria do Tribunal d e Justiça, a partir desta lei, compreendem os seguintes Quadros:
+**Art. 2º** - Os Serviços da Secretaria do Tribunal d e Justiça, a partir desta lei, compreendem os seguintes Quadros:
 
 I - Permanente, interipão pelos cargos previstos nos.
 
@@ -43,7 +43,7 @@ PUBLICADO NO D. OFICIAL DESTA DATA Em 41 02/ 10/11 Peresa Veracia
 
 **§ 3º** - Os cargos em comissão serão exercidos em re gime de tempo integral, independentemente a qualquer vantagem adi - cional, permitindo-se, porém, aos seus ocupantes o exercício do ma- Fistério, nas condições previstas em lei.
 
-**Art. 49** - O provimento dos cargos efetivos do Quadro Permanente, de classe única ou inicial de séries de classes, se rá feito mediante concurso público de provas ou de provas e titulos, ressalvado o disposto nesta lei.
+**Art. 4º** - O provimento dos cargos efetivos do Quadro Permanente, de classe única ou inicial de séries de classes, se rá feito mediante concurso público de provas ou de provas e titulos, ressalvado o disposto nesta lei.
 
 **Parágrafo único** - Para o provimento dos cargos de que trata Este artigo, é indispensável a qualificação essencial indicada no Anexo I.
 
@@ -51,17 +51,17 @@ PUBLICADO NO D. OFICIAL DESTA DATA Em 41 02/ 10/11 Peresa Veracia
 
 **Parágrafo único** - Os cargos de Secretário e Sub- Secretário do Tribunal, Assessor de Câmara e Tesoureiro, constantes do Anexo II, que passarão a sep providos em comissão, sômente serão preenchidos por essa forma quando vierem a vagar ou nos arastamen - tos legais dos atuais titulares, aos quais ficam assegurados todos os direitos e vantagens deqrrentes desta lei.
 
-**Art. 68** - Para atender aos encargos de chefia, assessoramento e secretariado, são criadas as funções gratificadas ' previstas no Anexo III, cujo exercício será privativo de servidores da Secretaria do Tribunal e não constituirá emprêgo.
+**Art. 6º** - Para atender aos encargos de chefia, assessoramento e secretariado, são criadas as funções gratificadas ' previstas no Anexo III, cujo exercício será privativo de servidores da Secretaria do Tribunal e não constituirá emprêgo.
 
-**Art. 72** - Os atuais servidores da Secretaria d o Tribunal poderão ser enquadrados nas classes do Quadro Permanente , obedecidos os critérios fixados nos artigos 10 a 16, da Lei, n g 3.625, de 31 de agôsto de 1970.
+**Art. 7º** - Os atuais servidores da Secretaria d o Tribunal poderão ser enquadrados nas classes do Quadro Permanente , obedecidos os critérios fixados nos artigos 10 a 16, da Lei, n g 3.625, de 31 de agôsto de 1970.
 
-**Art. 82** - O enquadramento de que trata o artigo an terior deverá ser concluído no prazo de 180 dias, a contar da data
+**Art. 8º** - O enquadramento de que trata o artigo an terior deverá ser concluído no prazo de 180 dias, a contar da data
 
 - 3 - da publicação desta lei e deverá ser requerido de acôrdo e nos pra zos que forem estabelecidos por Portaria da Presidência do Tribu - nal, podendo ser por esta contratado pessoal especializado para as tarefas do enquadramento.
 
 **Parágrafo único** - As vantagens decorrentes do en - quadramento, serão devidas aos servidores enquadrados a partir de 1º de janeiro de 1971.
 
-**Art. 99** - O servidor que for enquadrado em classe cujo vencinento seja inferior ao que atualmente percebe, terá di - reito à diferença, que fica caracterizada como vantagem pessoal , identificável nominalmente, a qual será percebida até que seja totalmente absorvida pelos aumentos do padrão de vencimento ou salário, inclusive quando concedido sob a forma de abono.
+**Art. 9º** - O servidor que for enquadrado em classe cujo vencinento seja inferior ao que atualmente percebe, terá di - reito à diferença, que fica caracterizada como vantagem pessoal , identificável nominalmente, a qual será percebida até que seja totalmente absorvida pelos aumentos do padrão de vencimento ou salário, inclusive quando concedido sob a forma de abono.
 
 **Parágrafo único** - No caso de elevação de vencimento ou salário, em decorrência da aplicação do critério do mérito , a absorção de que trata êste artigo será de, apenas, 50% (cinquenta por cento) do aumento.
 

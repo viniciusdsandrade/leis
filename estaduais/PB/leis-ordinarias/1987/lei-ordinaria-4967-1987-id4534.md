@@ -21,8 +21,8 @@ LEI N.° 4.967 de 1987 outubro Modifica o artigo 38 da Lei n° 3.977 de 13 de ma
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, no exercício do cargo de GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - O art. 39 da Lei n° 3.977 passará a ter a se - guinte redação: "ARTIGO 39 - Fica o Poder Executivo, autorizado a criar no Distrito ora instituído, um Cartório de Registro Civil de Nascimen - tos e Óbitos, e bem assim, uma Sub-Delegacia de Polícia, na forma da Lei".
+**Art. 1º** - O art. 39 da Lei n° 3.977 passará a ter a se - guinte redação: "ARTIGO 39 - Fica o Poder Executivo, autorizado a criar no Distrito ora instituído, um Cartório de Registro Civil de Nascimen - tos e Óbitos, e bem assim, uma Sub-Delegacia de Polícia, na forma da Lei".
 
-**Art. 28** - Esta Lei entrará em vigor na data de sua publi cação revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 01 de outubro de 1987; 999 da Proclamação da Repúalica. урі ванов еліна Presidente da Assémbléia Le gislativa, no exercício do cargo de Governador do Esta do da Paraíba Waldyr Lira dos Santos Lima Secretário do Interior e Justiça
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publi cação revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 01 de outubro de 1987; 999 da Proclamação da Repúalica. урі ванов еліна Presidente da Assémbléia Le gislativa, no exercício do cargo de Governador do Esta do da Paraíba Waldyr Lira dos Santos Lima Secretário do Interior e Justiça
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 021 10 / 19 87 SECRETARIA DO GOVERNO

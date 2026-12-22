@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 34, de 27 de novembro de 1984
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N? 34 DE 27 DE NOVEMBRO DE 1984. b
 
 Altera e da nova re
@@ -89,13 +91,13 @@ c^
 
 \* e\*
 
-**Art. 39** 0 soldo de Coronel PM, a que se refere o artigo 116, do Decreto-lei n9 40, de 3 de janeiro de 1983, atualmente fixado em CR$ 720.990,00 (setecentos e vinte mil, nove centos e noventa cruzeiros) passa a ser CR$ 810.000,00 (oitocentos e dez mil cruzeiros).
+**Art. 3º** 0 soldo de Coronel PM, a que se refere o artigo 116, do Decreto-lei n9 40, de 3 de janeiro de 1983, atualmente fixado em CR$ 720.990,00 (setecentos e vinte mil, nove centos e noventa cruzeiros) passa a ser CR$ 810.000,00 (oitocentos e dez mil cruzeiros).
 
-**Art. 49** As despesas decorrentes da exe cução da presente Lei correrão por conta das dotações orçamenta rias apropriadas.
+**Art. 4º** As despesas decorrentes da exe cução da presente Lei correrão por conta das dotações orçamenta rias apropriadas.
 
-**Art. 59** Esta Lei entra em vigor na data de sua publicação.
+**Art. 5º** Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 69** Revogam-se as disposições em
+**Art. 6º** Revogam-se as disposições em
 
 contrario.
 

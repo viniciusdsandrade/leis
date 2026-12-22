@@ -21,8 +21,8 @@ LEI N.° 4.912 Autoriza a vinculação de quotas do Fundo de Participação dos 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19.** Fica o Governo do Estado autorizado a vincular as quotas do Fundo de Participação dos Estados - FPE, a serem recebidas do Governo Federal, a título de garantia de operações de creditos contratadas com Bancos nacionais e estrangeiros, até o limite de Cz$ 1.380.924.000,00 (Hum bilhão trezentos e oitenta lhões novecentos e vinte e quatro mil cruzados).
+**Art. 1º.** Fica o Governo do Estado autorizado a vincular as quotas do Fundo de Participação dos Estados - FPE, a serem recebidas do Governo Federal, a título de garantia de operações de creditos contratadas com Bancos nacionais e estrangeiros, até o limite de Cz$ 1.380.924.000,00 (Hum bilhão trezentos e oitenta lhões novecentos e vinte e quatro mil cruzados).
 
-**Art. 29.** Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. fri tema & de fica Deputado JOSE FERNANDES DE LIMA no exercício do Governo do Estado Geraldo Medeiros Secretário das Finanças
+**Art. 2º.** Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. fri tema & de fica Deputado JOSE FERNANDES DE LIMA no exercício do Governo do Estado Geraldo Medeiros Secretário das Finanças
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 02/ 04 / 1987 SECRETARIA DO GOVERNO Elllaia

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 583, de 15 de julho de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 Gabinete do Governador
 
 LEI NQ 58 3 , DE 15 DE JULHO DE 1994
@@ -65,7 +67,7 @@ b) de 16 (dezesseis) dias até 60 (sessen ta) dias, para 10% (dez por cento) do 
 
 c) após 60 (sessenta) dias, para 20% (vinte por cento) do valor do imposto pago".
 
-Art. 2Q - Ficam acrescentados ã Lei
+Art. 2º - Ficam acrescentados ã Lei
 
 nQ 223, de 27 de janeiro de 1989, os seguintes dispostivos:
 
@@ -81,15 +83,15 @@ XXVI - entregar, remeter, transportar, receber, estocar ou depositar mercadorias
 
 XXVII - deixar o transportador de apre sentar espontaneamente documento fiscal, relativo â mercadoria transportada, em Postos ou Barreiras Fiscais por onde transitar , sem prejuízo da aplicação da penalidade por descumprimento de obri gação tributária principal - multa de 10 (dez) UPF's por documen to".
 
-Art. 3Q - Fica revogado o § 29 do arti go 61, da Lei nQ 223, de 27 de janeiro de 1989 e o artigo 2Q da
+Art. 3º - Fica revogado o § 29 do arti go 61, da Lei nQ 223, de 27 de janeiro de 1989 e o artigo 2Q da
 
 Lei nQ 538, de 28 de dezembro de 1993.
 
-Art. 4Q - O § 1Q do artigo 61 da Lei nQ 223/89 fica renumerado para parágrafo único.
+Art. 4º - O § 1Q do artigo 61 da Lei nQ 223/89 fica renumerado para parágrafo único.
 
-Art. 5Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 5º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 6Q - Revogam-se as disposições em contrário.
+Art. 6º - Revogam-se as disposições em contrário.
 
 Palácio» do Governo do Estado de Rondo nia, em 15 de julho de 1994,1106° da República.
 

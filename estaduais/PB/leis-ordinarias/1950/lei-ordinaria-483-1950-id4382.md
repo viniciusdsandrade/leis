@@ -27,9 +27,9 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 **Art. 2°** - A despésa decorrente do artigo anterior correrá por conta da receita prevista na Le1 na 399 de 19 de dezembro de 1949.
 
-**Art. 39** - Esta Lei entrará em vigôr a partir de 10 de fevereiro do corrente ano, autorizado o Governa dor do Estado a abrir os créditos necessários à sua aplica - ção.
+**Art. 3º** - Esta Lei entrará em vigôr a partir de 10 de fevereiro do corrente ano, autorizado o Governa dor do Estado a abrir os créditos necessários à sua aplica - ção.
 
-**Art. 42** - Revogam-se as disposições em con trario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 4 de maio de 1950; 620 da Proclamação da República. pesiafar
+**Art. 4º** - Revogam-se as disposições em con trario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 4 de maio de 1950; 620 da Proclamação da República. pesiafar
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DA GOVÊRNO, 5 de ma1o de 1950 SECRETARIC
 

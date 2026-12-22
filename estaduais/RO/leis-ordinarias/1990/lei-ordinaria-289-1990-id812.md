@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 289, de 06 de julho de 1990
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 LEI N° 289 , DE 06 DE JULHO DE 1990.
@@ -23,13 +25,13 @@ a Associação Tiradentes da Polícia Militar-ASTIR, com sede em Porto Velho-RO.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-Art. 1Q - Fica declarada de Utilidade Pu
+Art. 1º - Fica declarada de Utilidade Pu
 
 blica a Associação Tiradentes da Polícia Militar, entidade de cará ter assistencial, sem fins lucrativos, com sede na cidade de Porto Velho.
 
 **Art. 2°** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 Palácio do Governo do Estado de Rondônia, em 06 de julho de 1990, 1029 da República.
 

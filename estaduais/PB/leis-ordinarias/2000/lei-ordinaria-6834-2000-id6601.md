@@ -29,9 +29,9 @@ O Governador do Estado da Paraíba: Faço saber que o Pcx:Jer Legislativo decret
 
 **Art. 3º** - Os municípios de Imaculada e Juru passam a integrar a Comarca de Água Branca.
 
-**Art. 40** - A atual Serventia do Registro Civil de Pessoas Naturais perde a condição de Serventia Distrital e integra a nova Comarca, com as atribuições previstas em lei.
+**Art. 4º** - A atual Serventia do Registro Civil de Pessoas Naturais perde a condição de Serventia Distrital e integra a nova Comarca, com as atribuições previstas em lei.
 
-**Art. 50** - V E T A D O
+**Art. 5º** - V E T A D O
 
 **Art. 6°** - O artigo 15, da Lei n.º 6.791, de OS de outubro de 1999, passa a vigorar com a seguinte redação.
 
@@ -47,7 +47,7 @@ fonna do Parágrafo Único do art. 327 da Lei Complementar n. 0 25/96, ou efetiv
 
 **Art. 8º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 90** - Revogam-se as disposições em contrário.
+**Art. 9º** - Revogam-se as disposições em contrário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, zs de janeiro de 2000; 1100 da Proclamação da República.
 

@@ -19,10 +19,10 @@ ESTADO DA PARAÍBA ASSEMBLEIA LEGISLATIVA João Pessoa, P. B.
 
 LEI N° 1.400, DE 26 DE DEZEMBRO DE 1955. Reconhecde de utilidade pý blica a Sociedade Beneficente Lar de Mariaiạiạ da didade de Can concede-lhe subven Pina Grence pão e da outras providencias. o Procidente da Assembléia fas saber que o Poder La gislativo do Estado decreta e promulga a seguinte Leii
 
-**Art. 18** - Fica reconhecida de utIlidade pública a. Sociedade Beneficente "Lar de Mariar, da oldade de Campina Grande,
+**Art. 1º** - Fica reconhecida de utIlidade pública a. Sociedade Beneficente "Lar de Mariar, da oldade de Campina Grande,
 
-**Art. 28** - A mesna Sociedade é conoedida uma subren- ção anual de 0 36,000,00 (trinta e seia mil cruseiros), com vigência a partir de 18 de Janeiro de 1956.
+**Art. 2º** - A mesna Sociedade é conoedida uma subren- ção anual de 0 36,000,00 (trinta e seia mil cruseiros), com vigência a partir de 18 de Janeiro de 1956.
 
-**Art. 38** - Para atender ao oumprimento denta Lei,11 ca aberto, no próxino exercício, o crédito especial de € 36.000,00 (trinta e seis mil cruzeiros).
+**Art. 3º** - Para atender ao oumprimento denta Lei,11 ca aberto, no próxino exercício, o crédito especial de € 36.000,00 (trinta e seis mil cruzeiros).
 
-**Art. 48** - Revogan-se a e disposiçõos eu contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 26 de Dezembro de 1955. fruano de Carreta PRESIDENTE витавні 28 SECRETÁRIO (Publicada no DIÁRIO DO PODER IEGISLATIVO DE 1-Janeiro-1956)
+**Art. 4º** - Revogan-se a e disposiçõos eu contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 26 de Dezembro de 1955. fruano de Carreta PRESIDENTE витавні 28 SECRETÁRIO (Publicada no DIÁRIO DO PODER IEGISLATIVO DE 1-Janeiro-1956)

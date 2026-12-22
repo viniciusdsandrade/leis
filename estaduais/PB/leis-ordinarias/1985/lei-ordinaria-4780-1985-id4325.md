@@ -21,7 +21,7 @@ LEI N.° 4.780 de 19 85 DEZEMBRO Reajusta vencimentos, salários, gratificaçõe
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Ficam reajustados em 80% (oitenta por cen to) :
+**Art. 1º** - Ficam reajustados em 80% (oitenta por cen to) :
 
 I - o vencimento do nível inicial das classes que compõem as categorias funcionais dos Grupos Ocu pacionais: a - Outras atividades Técnicos-Científicas, código TJ-ATC-300, do Tribunal de Justiça; b - Outras atividades de Nível Médio, código IJ-ANM 400, do Tribunal de Justiça;
 
@@ -77,7 +77,7 @@ parágrafo único, da Lei n° 4.585/84, al terado pela Lei n° 4.647/84;
 
 XVI - o provento dos funcionários civis inati vOS .
 
-**Art. 28** - São fixados:
+**Art. 2º** - São fixados:
 
 I - para os membros da Magistratura, em ter mos de vencimento, os seguintes valores: simbolo simbolo PJ-4, CR$ 4.500.000; PJ-2, PJ-3, CR$ 3.800.000; símbolo CR$ ......• CR$ 3.300.000; símbolo PJ-1 2.900.000
 
@@ -97,11 +97,11 @@ VII - para os integrantes das carreiras de Au ditores e Procuradores do Tribunal
 
 VIII - para o cargo de provimento em de Secretário de Estado, simbolo SE-1, o vencimento de CR$ 1.000.000 e a gratificação de exercício de CR$ 8.000.000.
 
-**Art. 39** - A Progressão Funcional implicará no posicionamento automático do funcionário no nível de vencimento imediatamente superior ao qual pertença dentro de sua classe, sen do fixado, para efeito de hierarquia salarial, um indice constante de 58 (cinco por cento) sobre o nível de vencimento antecedente , até o limite de 7 (sete).
+**Art. 3º** - A Progressão Funcional implicará no posicionamento automático do funcionário no nível de vencimento imediatamente superior ao qual pertença dentro de sua classe, sen do fixado, para efeito de hierarquia salarial, um indice constante de 58 (cinco por cento) sobre o nível de vencimento antecedente , até o limite de 7 (sete).
 
 Fls. 06 ESTADO DA PARAIBA (dois
 
-**Art. 48** - E fixado em CR$ 2.325.270 cruzei milhões, trezentos e vinte e cinco mil e duzentos e setenta ros) o valor do soldo do Coronel - ativo e inativo -, símbolo PM-14, da Polícia Militar.
+**Art. 4º** - E fixado em CR$ 2.325.270 cruzei milhões, trezentos e vinte e cinco mil e duzentos e setenta ros) o valor do soldo do Coronel - ativo e inativo -, símbolo PM-14, da Polícia Militar.
 
 **§ 18** - 0 valor do soldo dos demais ou graduações da Polícia Militar obedecera aos indices de Escalona mento Vertical fixados no Anexo a que se refere o artigo 112, e seu
 
@@ -109,11 +109,11 @@ parágrafo único, da Lei n° 4.410, de 12 de agosto de 1982.
 
 **§ 28** - Cessa, em relação a cada beneficiário, e a partir da vigência desta Lei, o pagamento da Etapa Escalonada concedida aos Policiais-Militares, ficando, em consequência, revoga do o parágrafo único do artigo 28, da Lei n° 4.713, de 19 de junho de 1985.
 
-**Art. 59** - A partir da vigência desta Lei, os valores dos padrões, referências, níveis e símbolos de vencimento , gratificações, auxílios, proventos e pensões especiais dos servidores civis e militares do Estado, serão reajustados semestralmente , nos meses de maio e novembro de cada ano.
+**Art. 5º** - A partir da vigência desta Lei, os valores dos padrões, referências, níveis e símbolos de vencimento , gratificações, auxílios, proventos e pensões especiais dos servidores civis e militares do Estado, serão reajustados semestralmente , nos meses de maio e novembro de cada ano.
 
-**Art. 69** - Fica revogado o artigo 11, da Lei n° 4.713, de 19 de junho de 1985, cessando, consequentemente, o pa gamento de custas e honorários arbitrados em favor dos membros do Ministério Público, integrantes do Grupo Serviços Jurídicos e Advo gados de Ofício do Estado.
+**Art. 6º** - Fica revogado o artigo 11, da Lei n° 4.713, de 19 de junho de 1985, cessando, consequentemente, o pa gamento de custas e honorários arbitrados em favor dos membros do Ministério Público, integrantes do Grupo Serviços Jurídicos e Advo gados de Ofício do Estado.
 
-**Art. 79** - Esta Lei entra em vigor no dia 19 de janeiro de 1986. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, Repú João Pessoa, 10 de dezembro de 1985; 979 da Proclamação da blica. DA SILVA JONIOR JOSE CARLOS /EM EXERCICIO GOVERNADOR
+**Art. 7º** - Esta Lei entra em vigor no dia 19 de janeiro de 1986. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, Repú João Pessoa, 10 de dezembro de 1985; 979 da Proclamação da blica. DA SILVA JONIOR JOSE CARLOS /EM EXERCICIO GOVERNADOR
 
 Fls. 07
 

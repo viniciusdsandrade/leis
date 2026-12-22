@@ -31,7 +31,7 @@ Art. l° O Departamento Estadual de Trânsito (DETRANIPB) fica autorizado a subs
 
 $f
 
-**Art. 50** Esta Lei entra em vigor na data de sua publicação.
+**Art. 5º** Esta Lei entra em vigor na data de sua publicação.
 
 Art. 6" Revogam-se as disposições em cont.rário.
 

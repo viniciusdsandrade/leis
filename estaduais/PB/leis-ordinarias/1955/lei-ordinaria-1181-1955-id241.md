@@ -21,7 +21,7 @@ LEI N. 1.181, de 29 de de 19 55 março Autoriza a abertura do cré dito especial
 
 O Governador do Estado da Paraíba, : Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - É o Executivo autorizado a abrir o credito especial de @$ 60.000,00 (sessenta mil cruzeiros) destinado à aquisição de um terreno que será doado ao Sindicato dos Estivado res de Cabedelo, para construção de casas de residência de seus as sociados.
+**Art. 1º** - É o Executivo autorizado a abrir o credito especial de @$ 60.000,00 (sessenta mil cruzeiros) destinado à aquisição de um terreno que será doado ao Sindicato dos Estivado res de Cabedelo, para construção de casas de residência de seus as sociados.
 
 **Art. 2°** - Revogam-se as disposições em contra- r10. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de março de 1955, 670 da Proclamação da República. atendentes
 

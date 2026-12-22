@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 385, de 10 de dezembro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 &TiUX) /XI PIAU} ASSEMBLEIA LEGISLATIVA
 
 DECRETO LEGISLATIVO N° 385 DE 10 DE DEZEMBRO DE 2013
@@ -23,11 +25,11 @@ o PRESIDENTE DA ASSEMBLEIA LEGISLATIV A DO ESTADO DO PlAID Faco saber que 0 Pode
 
 DECRETO LEGISLA T]VO
 
-**Art. 10** Fica atribuido 0 Titulo de Cidadao Piauiense ao enbor Abrahao da Silva Gama, pelos brilhantes e inegaveis services prestados ao povo de nosso Estado.
+**Art. 1º** Fica atribuido 0 Titulo de Cidadao Piauiense ao enbor Abrahao da Silva Gama, pelos brilhantes e inegaveis services prestados ao povo de nosso Estado.
 
-**Art. 20** A entrega da bonraria sera feita em essao Solene da Assembleia Legislativa.
+**Art. 2º** A entrega da bonraria sera feita em essao Solene da Assembleia Legislativa.
 
-**Art. 30** Este Decreta Legislative entra em vigor na data de sua publicacao.
+**Art. 3º** Este Decreta Legislative entra em vigor na data de sua publicacao.
 
 PALACIO PETRONIO PORTELA, em Teresina (PI), 10 de dezembro de 2013.
 

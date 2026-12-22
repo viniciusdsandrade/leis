@@ -23,11 +23,11 @@ Reconhece de Utilidade Pública a ASSOCIAÇÃO COMUNITÃRIA BENEFICENTE DE MORAD
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Pública a Associação Comunitária Beneficente de Moradores e Amigos de Cravassú, situado no Distrito do mesmo nome, com foro na cidade de Rio Tinto.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Associação Comunitária Beneficente de Moradores e Amigos de Cravassú, situado no Distrito do mesmo nome, com foro na cidade de Rio Tinto.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
 
-**Art. 30** - Revogadas as disposições em contrário.
+**Art. 3º** - Revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 28 de maio de 1992; 1040 da Proclamação da República.
 

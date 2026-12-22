@@ -21,12 +21,12 @@ LEI Nº2.646, de 20 de Dezembro de 1961. Cria, no município de Picuí, o distri
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica criado, no município de Picuí, o distrito Judiciário de Baraúnas, com séde no povoado de igual nome, que é elevado à categoria de distrito.
+**Art. 1º** - Fica criado, no município de Picuí, o distrito Judiciário de Baraúnas, com séde no povoado de igual nome, que é elevado à categoria de distrito.
 
 **Art. 2º** - O distrito de Baraúnas terá os limites estabelecidos pelo Decreto n° 1.775, publicado no Diário Oficial de 22 de dezembro de 1959.
 
 **Art. 3º** - Fica criado igualmente o Cartório de Registro Civil das Pessoas Naturais a instalar-se na cede do distrito de Baraúnas.
 
-**Art. 42** - Esta Lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêrno do Estido da Paraíba, em Joao Pessoa, 20 de dezembro de 1961; 72% da Proclamação da República.
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêrno do Estido da Paraíba, em Joao Pessoa, 20 de dezembro de 1961; 72% da Proclamação da República.
 
 PUBLICADO NO D. O. LESTA DATA & rm22/ 12 /1961

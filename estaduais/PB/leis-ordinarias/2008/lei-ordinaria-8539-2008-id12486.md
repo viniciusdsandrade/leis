@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço. saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica criado, na estrutura administrativa do Poder Judiciário do Estado da Paraíba, no quantitativo e com os vencimentos estabelecidos no Anexo Único desta Lei, o Cargo em Comissão de Assessor de Gabinete de Ju.ízo do Primeiro Grau, Símbolo PJ- SFJ-3 00, com as seguintes atribuições:
+**Art. 1º** Fica criado, na estrutura administrativa do Poder Judiciário do Estado da Paraíba, no quantitativo e com os vencimentos estabelecidos no Anexo Único desta Lei, o Cargo em Comissão de Assessor de Gabinete de Ju.ízo do Primeiro Grau, Símbolo PJ- SFJ-3 00, com as seguintes atribuições:
 
 1- minutar sentenças, decisões e despachos;
 

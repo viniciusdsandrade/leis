@@ -19,11 +19,11 @@ LEI NO 630, DE 27 DE OUTUBRO DE 1995. Considera equipamento de uso obri gatório
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-**Art. 10** - É considerado de uso obrigató rio os Cintos de Segurança instalados nos veículos, para condu tores e passageiros, em circulação no território do Estado de Rondônia.
+**Art. 1º** - É considerado de uso obrigató rio os Cintos de Segurança instalados nos veículos, para condu tores e passageiros, em circulação no território do Estado de Rondônia.
 
 **Parágrafo único** - A obrigatoriedade de que trata o "caput" deste artigo estende-se a automóveis, cami onetas, caminhões, veiculos mistos e os de transportes escola res.
 
-**Art. 20** - Em veículo classificado na es pécie de passageiros (automóvel e misto) o transporte na faixa anos de idade, será permitido somente nos etária até 07 (sete) bancos traseiros.
+**Art. 2º** - Em veículo classificado na es pécie de passageiros (automóvel e misto) o transporte na faixa anos de idade, será permitido somente nos etária até 07 (sete) bancos traseiros.
 
 **Art. 3°** - O Departamento Estadual de Trânsito - DETRAN deverá realizar ampla campanha educativa, vi sando orientar o público quanto ao objeto da presente Lei.
 
@@ -39,4 +39,4 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 **Art. 7º** - Esta Lei entra em vigor na da ta de sua publicação.
 
-**Art. 89** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondô nia, em 30 de outubro de 1995, 1070 da República. VALDIR RAUPE DE MATOS sovernadbr
+**Art. 8º** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondô nia, em 30 de outubro de 1995, 1070 da República. VALDIR RAUPE DE MATOS sovernadbr

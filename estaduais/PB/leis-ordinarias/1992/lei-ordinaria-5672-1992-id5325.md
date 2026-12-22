@@ -27,7 +27,7 @@ O GOVEl~NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta
 
 DISPOSIÇÕES PRELIMINARES
 
-**Art. 10** - As custas pelos atos judiciais e os emolumentos pelos atos notariais e de registro, serão cobrados de acordo com este Regimento e suas tabelas anexas.
+**Art. 1º** - As custas pelos atos judiciais e os emolumentos pelos atos notariais e de registro, serão cobrados de acordo com este Regimento e suas tabelas anexas.
 
 **Art. 20** - Os valores apurados nas tabelas deste Regimento são expressos em múltiplos da Unidade Fiscal de Referência do Estado (UFR-PB), ou outro Índice que vier a substituí-lo, ali especificando-se sempre o seu limite máximo com base na mesma Unidade Fiscal de Referência (UFR-PB).
 
@@ -45,21 +45,21 @@ FU!,LICADO NO D. OFICIAL TJL:--::--l· ,-., 11.:\...i'A
 
 -2-
 
-Art. 5Q - Considera r-se-ão gratuitos os atos assim definidos em lei e os fixados na presente lei.
+Art. 5º - Considera r-se-ão gratuitos os atos assim definidos em lei e os fixados na presente lei.
 
-Art. 6Q - As custas judiciais, distribuídas na forma do item III, alíneas "A" a "F" da Tabela "B", serão recolhidos prévia e diretamente pelo interessado, em conta especial em nome de cada beneficiá rio ali enumerado , nas agências do Banco Oficial, na sede da Comarca ou na Agência mais próxima, cujos com provantes serão anexados .3: ')'.leti9ãà. ,inicial.
+Art. 6º - As custas judiciais, distribuídas na forma do item III, alíneas "A" a "F" da Tabela "B", serão recolhidos prévia e diretamente pelo interessado, em conta especial em nome de cada beneficiá rio ali enumerado , nas agências do Banco Oficial, na sede da Comarca ou na Agência mais próxima, cujos com provantes serão anexados .3: ')'.leti9ãà. ,inicial.
 
 § lQ - Na falta de agência bancária definida nes te artigo, as custas judiciais serão pagas pelo interessad o diretamente ao Escrivão ao seu substituto legal, mediante recibo passado em três vias, cuja segunda via será acostada e certificad a nos autos e a terceira mantida em poder do funcionár io receptor.
 
 §2Q - As custas recebidas na forma do parágrafo anterior serão recolhida s pelo Escrivão, no dia útil seguinte, co mo definido neste artigo.
 
-Art. 7Q - A remessa de recurso à Superior Instá~ eia ficará condicionada ao prévio pagamento, pelo recorrente, das despesas judiciais apuradas nos autos, inclusive as do preparo e as correspon dentes com a extração da carta de sentença, mediante comprovaç ão nos autos.
+Art. 7º - A remessa de recurso à Superior Instá~ eia ficará condicionada ao prévio pagamento, pelo recorrente, das despesas judiciais apuradas nos autos, inclusive as do preparo e as correspon dentes com a extração da carta de sentença, mediante comprovaç ão nos autos.
 
 § lQ - Na hipótese de irresignaç ão formulada pela parte vencedora , mesmo assim, a esta cabe a liquidação de que trata este artigo, ressalvan do-se-lhe o direito do oportuno ressarcimento das mesmas despesas e custas processuais.
 
 §2Q - Ocorrendo simultâne a irresignaç ão, o pagamento de que trata este artigo será feito por cada apelo e por cada recorrent e.
 
-Art. 8Q - Os emolumentos decorrentes de atos notariais e de registro, serão pagos diretamen te à serventia extrajudicial, sem prejuízo do disposto no artigo 4Q, e parágrafo único, desta lei.
+Art. 8º - Os emolumentos decorrentes de atos notariais e de registro, serão pagos diretamen te à serventia extrajudicial, sem prejuízo do disposto no artigo 4Q, e parágrafo único, desta lei.
 
 § lQ - Dois por cento (2%) do valor dos emolumen tos decorrent es de atos notariais de que trata este artigo serão destinados à Caixa de Assistência dos Advogados da Paraíba.
 
@@ -67,7 +67,7 @@ Art. 8Q - Os emolumentos decorrentes de atos notariais e de registro, serão pag
 
 **§ 20** - Os valores correspondentes ao percentual referido no parágrafo anterior, serão recolhidos pelas serventias imediatamente após o recebimento das importâncias em conta especial em nome da Caixa de Assistênc ia dos Advogados da Paraíba nas agências de banco oficial onde houver ou em outro estabeleci mento de crédito devidamen te credenciad o pela entidade beneficiá ria.
 
-**Art. 90** - Nas certidões , alvarás, ofícios, cartas de sentenças e outras peças extraídas dos autos, livros ou do cumentos, em que os emolumentos são estabelecidos por folha ou pá gina, a primeira página deverá conter vinte e cinco linhas e as páginas seguintes trinta e cinco linhas.
+**Art. 9º** - Nas certidões , alvarás, ofícios, cartas de sentenças e outras peças extraídas dos autos, livros ou do cumentos, em que os emolumentos são estabelecidos por folha ou pá gina, a primeira página deverá conter vinte e cinco linhas e as páginas seguintes trinta e cinco linhas.
 
 CAP!TULO I I DA CONTAGEM DAS CUSTAS
 

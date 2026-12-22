@@ -21,7 +21,7 @@ LEI NO 4.019 DE 13 DE novembro DE 1978 Dispõe sobre a criação da Fundação "
 
 O Governador do Estado da Paraíba Faço saber que, de acordo com o art. 31, § 39 da Constituição do Estado, sanciono e promulgo a seguinte Lei: CAPITULO I DA INSTITUIÇÃO
 
-**Art. 19** - Fica o Poder Executivo autorizado a instituir, no prazo de noventa (90) dias, a Fundação"Epitácio Pessoa" órgão vincula do à Secretaria do Interior e Justiça, que se regerá por esta Lei e por Esta tutos aprovados por Decreto do Governador do Estado.
+**Art. 1º** - Fica o Poder Executivo autorizado a instituir, no prazo de noventa (90) dias, a Fundação"Epitácio Pessoa" órgão vincula do à Secretaria do Interior e Justiça, que se regerá por esta Lei e por Esta tutos aprovados por Decreto do Governador do Estado.
 
 **Art. 29** - A Fundação "Epitácio Pessoa"' dotada de autono mia administrativa e financeira, terá sede e foro na cidade de João Pessoa, com jurisdição em todo o território do Estado da Paraíba.
 

@@ -19,8 +19,8 @@ GOVERNO DA PARAÍBA IEI N° 687, de 24 de dezembro de 1951. Autoriza o Govêrno 
 
 O Governador do Estado da Paraiba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei
 
-**Art. 10** - Fica o Governo do Estado autorizado a abrir o crédito de 0 25 000,00 (vinte e cinco m1., cru zeiros), destinado a auxiliar as despesas com a "Semana Rura lista", a realizar-se em Areia, Estado da Paraíba.
+**Art. 1º** - Fica o Governo do Estado autorizado a abrir o crédito de 0 25 000,00 (vinte e cinco m1., cru zeiros), destinado a auxiliar as despesas com a "Semana Rura lista", a realizar-se em Areia, Estado da Paraíba.
 
-**Art. 22** - Revogam-se as disposições em con trario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 24 de dezembro de 1951; 630 da Proclamação da Republica.
+**Art. 2º** - Revogam-se as disposições em con trario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 24 de dezembro de 1951; 630 da Proclamação da Republica.
 
 Publicada no DIÁRIO OFICIAL desta data. SECEETARIA DO GOVERNO, 27-Dezembro-1951

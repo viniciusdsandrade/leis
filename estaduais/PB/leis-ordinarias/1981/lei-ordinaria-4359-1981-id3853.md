@@ -21,7 +21,7 @@ LEI N.° 4.359 , de 18 de dezembro Reconhece de Utilidade Pública a Federação
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** Fica recorhecida de UTILIDADE PÚBLICA a Federa ção Paraibana de Atletismo, com sede e foro na cidade de João Pessoa , Paraíba.
+**Art. 1º** Fica recorhecida de UTILIDADE PÚBLICA a Federa ção Paraibana de Atletismo, com sede e foro na cidade de João Pessoa , Paraíba.
 
 **Art. 2º.** Esta Lei terá vigência a partir da data de sua publicação, ficando revogadas todas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 18 de dezembro de 1981; 93º da Proclamação da República. (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETÁRIO DO INTERIOR E JUSTIÇA
 

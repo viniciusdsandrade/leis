@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA decreta e eu Faço saber que o Poder Legislativo sanci
 
 vigor na data de sua pu-
 
-Art. 2Q - Esta Lei entrará em ições em contrário. blicação, revogadas as dispos
+Art. 2º - Esta Lei entrará em ições em contrário. blicação, revogadas as dispos
 
 DA PARAÍBA, em João Pessoa, PALÂCIO DO GOVERNO DO ESTADO Proclamação da República. 17 de janeiro de 1990: 102Q da
 

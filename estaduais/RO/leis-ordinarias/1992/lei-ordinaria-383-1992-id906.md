@@ -13,17 +13,19 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 383, de 09 de abril de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI NQ 383 DE 09 DE ABRIL DE 1992
 
 Dispõe sobre a extinção, criação e transformação dos Cargos de Direção e Assessoramento Superior do Poder Judiciário, % dá outras providên cias.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguin te Lei:
 
-Art. 1Q - Ficam criados, extintos e trans formados os cargos constantes do anexo I, desta Lei. c
+Art. 1º - Ficam criados, extintos e trans formados os cargos constantes do anexo I, desta Lei. c
 
 **Parágrafo único** - Os vencimentos dos car gos criados são os constantes da tabela, do anexo II, desta Lei.
 
-Art. 2Q - Fica o Poder Judiciário autoriza do a mudar as denominações dos Cargos de Direção e Assessoramento Superior - DAS, constante do anexo I das Leis n° 49, de 31 de ju lho de 1985 e n° 196, de 06 de janeiro de 1987.
+Art. 2º - Fica o Poder Judiciário autoriza do a mudar as denominações dos Cargos de Direção e Assessoramento Superior - DAS, constante do anexo I das Leis n° 49, de 31 de ju lho de 1985 e n° 196, de 06 de janeiro de 1987.
 
 **Art. 3°** - As despesas decorrentes da apli\_ cação desta Lei correrão por conta da dotação orçamentária própria, consignadas no Orçamento-Programa, suplementadas, se necessário, nos termos da legislação vigente.
 

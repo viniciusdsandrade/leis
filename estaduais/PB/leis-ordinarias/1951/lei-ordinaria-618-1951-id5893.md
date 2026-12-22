@@ -21,9 +21,9 @@ LEI N. 61 de ?1 de novembro Fixa o efetivo da Folícia ViLL tar para o exercicio
 
 O Governador do Estado da Paraíba, Paço saber que o roder LegisTativo decreta o eu canciono a cominte Tei:
 
-**Art. 12** - a valicia 'litar do Estado da Fa afia terá, mara o crorcicto de 195%, o efetivo de 65 of1 ciais e 1/07 praças, atri midos do acordo con o quadro re sumo anero. Parágrafo ínico - A Comanhia de Dombeiros, coro morto interrante da polícia Vilitar, subordinada dire- Salonto ao Corando deral Possa Corporação, terá para o nos- no erercíelo o efetivo de l! oficiais e 22 praças, do acôrdo con o quatro anexo.
+**Art. 1º** - a valicia 'litar do Estado da Fa afia terá, mara o crorcicto de 195%, o efetivo de 65 of1 ciais e 1/07 praças, atri midos do acordo con o quadro re sumo anero. Parágrafo ínico - A Comanhia de Dombeiros, coro morto interrante da polícia Vilitar, subordinada dire- Salonto ao Corando deral Possa Corporação, terá para o nos- no erercíelo o efetivo de l! oficiais e 22 praças, do acôrdo con o quatro anexo.
 
-**Art. 22** - Fica mantida a quantia de f' 1,50 a sar para por nilômetro, nos casos previstos polo Decreto
+**Art. 2º** - Fica mantida a quantia de f' 1,50 a sar para por nilômetro, nos casos previstos polo Decreto
 
 lei na 129, de lị de junho de 1943.
 

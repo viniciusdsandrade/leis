@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 regada ESTADODO PLAŁY 125 de Lei 30 demaio de 197L Dispõe sobre o Departamento Estadual de Trânsito (DETRAN e dã outras pro vidências. GOVERNADOR DO ESTADO DO PIAUI Usando das suas atribuições legais e com fundamento no Ato Institucional n° 8, de 02 de abril de 1969 e na Resolução n° 122, de 22 de março de 1974, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada:
 
-**Art. 19** - O Departamento Estadual de Trânsito (DETRAN), autarquia instituída na forma da Lei Delegada nº 80, de 16.05.72, na redação da Lei Dele gada n° 86, de 04.12.72, com as alterações da Lei Delegada n° 105, de
+**Art. 1º** - O Departamento Estadual de Trânsito (DETRAN), autarquia instituída na forma da Lei Delegada nº 80, de 16.05.72, na redação da Lei Dele gada n° 86, de 04.12.72, com as alterações da Lei Delegada n° 105, de
 
 de janeiro de 1974, passa a reger-se pelo disposto nesta Lei Delegada.
 
 #### CAPÍTULO I Da Natureza Fins e Competência
 
-**Art. 29** - O Departamento Estadual de Trânsito (DETRAN), autarquia vin culada à Secretaria da Justiça e Segurança Pública, com sede e foro nesta - Capital e jurisdição sobre o Estado do Piauí, tem por finalidade disciplinar e fiscalizar os serviços de trânsito e tráfego no âmbito de sua jurisdição.
+**Art. 2º** - O Departamento Estadual de Trânsito (DETRAN), autarquia vin culada à Secretaria da Justiça e Segurança Pública, com sede e foro nesta - Capital e jurisdição sobre o Estado do Piauí, tem por finalidade disciplinar e fiscalizar os serviços de trânsito e tráfego no âmbito de sua jurisdição.
 
 **Art. 39** - Compete ao DETRAN:
 

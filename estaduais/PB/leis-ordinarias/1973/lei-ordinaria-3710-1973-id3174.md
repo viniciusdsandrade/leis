@@ -21,7 +21,7 @@ LEI N.° 3.710 , de 26 de Junho Autoriza o Poder Executivo a consti tuir uma soc
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executivo autorizado a constitu 1r, juntamente com a União Federal, através da Companhia Brasileira de Alimen - tos - COBAL, uma sociedade de economia mista, com a finalidade de construir, instalar e explorar Centrais de Abastecimento, em consonância com o programa fe deral de modernização do sistema de abastecimento.
+**Art. 1º** - Fica o Poder Executivo autorizado a constitu 1r, juntamente com a União Federal, através da Companhia Brasileira de Alimen - tos - COBAL, uma sociedade de economia mista, com a finalidade de construir, instalar e explorar Centrais de Abastecimento, em consonância com o programa fe deral de modernização do sistema de abastecimento.
 
 **Parágrafo único** - A Sociedade de que trata esta Lei te rá a denominação de Centrais de Abastecimento da Paraíba S.A. - CEASA/PB, n a forma do parágrafo único do art. 30 do Decreto n° 70.502, de 11 de maio de 1972, e sede na cidade de João Pessoa.
 
@@ -45,9 +45,9 @@ PUBLICADO NO D. OFICIAL DESTA DATA Em 201\_ 6 7 1 1923 Minera
 
 **Art. 70** - A CEASA - Pb observará o regime jurídico da Consolidação das leis do Trabalho e legislação complementar para a composi ção do seu quadro de pessoal.
 
-Art. 8Q - Fica estabelecida, para efeitos técnicos e administrativos, a integração da Unidade da Central de Campina Grande à Cen - trais de Abastecimento da Paraiba S/A. Paragrafo único - A integração de que trata este artigo visa atender às exigências contidas no Decreto n° 70.502, de 11.05.72, que criou o Sistema Nacional de Centrais de Abastecimento.
+Art. 8º - Fica estabelecida, para efeitos técnicos e administrativos, a integração da Unidade da Central de Campina Grande à Cen - trais de Abastecimento da Paraiba S/A. Paragrafo único - A integração de que trata este artigo visa atender às exigências contidas no Decreto n° 70.502, de 11.05.72, que criou o Sistema Nacional de Centrais de Abastecimento.
 
-**Art. 99** - Os casos. omissos serão resolvidos em assem bléia geral dos acionistas da CEASA-PB.
+**Art. 9º** - Os casos. omissos serão resolvidos em assem bléia geral dos acionistas da CEASA-PB.
 
 - 3 -
 

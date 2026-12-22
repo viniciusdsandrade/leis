@@ -27,11 +27,11 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** É obrigatória a expedição de receitas m,;dicas e odontológicas digitadas "m computador, datilografadas ou escritas manualmente em letra de [{;nna ou caixa alta, nos postos de s,1I'de, hospitais, clínicas, consultório" médicos e odontológicos, da rede púi,lica ou privada do Estado da Paraiha.
+**Art. 1º** É obrigatória a expedição de receitas m,;dicas e odontológicas digitadas "m computador, datilografadas ou escritas manualmente em letra de [{;nna ou caixa alta, nos postos de s,1I'de, hospitais, clínicas, consultório" médicos e odontológicos, da rede púi,lica ou privada do Estado da Paraiha.
 
 Parágrafo únic,'. Fica obrigatória, na expedição dw receitas médicas e odontológica' de acordo com o dispositivo no c0l'ut deste artigo, sem utilização de c"digos ou abreviaturas, a orientação ql1 mto ao uso do medicamento, ben', {"'mo de possíveis efeitos colaterais,
 
-**Art. 20** A rede pública e privada de saúde deverá Ü, ~r constar da receita, ao lad, , do medicamento indicado, o co Tcspondcnte genérico,
+**Art. 2º** A rede pública e privada de saúde deverá Ü, ~r constar da receita, ao lad, , do medicamento indicado, o co Tcspondcnte genérico,
 
 **Art. 3°** O Poder Executivo regulamentará a presente Lc, no prazo de 120 (cento e vinte) .:ia5, definindo no Decreto, o órgão fi,,;alizador.
 

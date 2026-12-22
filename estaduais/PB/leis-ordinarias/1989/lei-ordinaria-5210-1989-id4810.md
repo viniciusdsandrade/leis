@@ -23,9 +23,9 @@ Estima a Receita e fixa a despesa do Orçamento Programa do Estado para o exerc�
 
 O GOVEI~NADOR DO ESTADO DA PARA1BA: Fa<;o saber que o Poder Legislativo decreta e cu sanc10no a seguinte Lei:
 
-**Art. 19** - O Orçamento Geral do Estado para o exercício financeiro de 1990, composto pelas Receitas e Despesas do Tesouro Estadual e das Entidades da Administração Direta Descentralizada, Indireta e Fundações instituídas pelo Poder Público estima a Receita e fixa a Despesa em NCz$ 13.569.456.000,00 (Treze bilhões, quinhentos e sessenta e nove milhões, quatrocentos e cinquenta e seis mil cruzados novos).
+**Art. 1º** - O Orçamento Geral do Estado para o exercício financeiro de 1990, composto pelas Receitas e Despesas do Tesouro Estadual e das Entidades da Administração Direta Descentralizada, Indireta e Fundações instituídas pelo Poder Público estima a Receita e fixa a Despesa em NCz$ 13.569.456.000,00 (Treze bilhões, quinhentos e sessenta e nove milhões, quatrocentos e cinquenta e seis mil cruzados novos).
 
-**Art. 29** - A receita decorrerá da arrecadação de tributos e de outras receitas Correntes e de Capital, na forma da legislação vigente, discriminada no Anexo I, com o seguinte desdo- bramente: Em: NCz$ 1.000,00
+**Art. 2º** - A receita decorrerá da arrecadação de tributos e de outras receitas Correntes e de Capital, na forma da legislação vigente, discriminada no Anexo I, com o seguinte desdo- bramente: Em: NCz$ 1.000,00
 
 1 - RECEITAS DO TESOURO 8.860.793 1.1 - RECEITAS CORRENTES 6.015.767 Receita Tributária 2.461.520 Receita de Contribuições 1 . 200 Receita Patrimonial 200.065 Transferências Correntes 3.196.887 Outras Receitas Correntes 156.095
 
@@ -49,7 +49,7 @@ ANEXO III 4.708.663
 
 TOTAL GERAL 13.569.456
 
-**Art. 39** - A despesa fixada à conta de recursos do tesouro, observará a programação constante do Anexo II e apresenta, por Categorias Econômicas, Poder e õrgãos, a seguinte distribuição: Em: NCz$ 1.000,00
+**Art. 3º** - A despesa fixada à conta de recursos do tesouro, observará a programação constante do Anexo II e apresenta, por Categorias Econômicas, Poder e õrgãos, a seguinte distribuição: Em: NCz$ 1.000,00
 
 1 - CATEGORIAS ECONÔMICAS 1.1 - RECURSOS DO TESOURO 8.860.793 DESPESAS CORRENTES 5.127.254 Pessoal e Encargos Sociais 2.707.694 Juros e Encargos da Divida 915.600 Outras Despesas Correntes 1.503.960
 
@@ -103,7 +103,7 @@ Reserva de Contingência 10.953
 
 TOTAL GERAL 13.569.456
 
-**Art. 49** - Durante a execução orçamentária , fica o Poder Executivo autorizado a:
+**Art. 4º** - Durante a execução orçamentária , fica o Poder Executivo autorizado a:
 
 I - Abrir créditos Suplementare s até o limite de 25% (vinte e cinco por cento), da despesa fixada nesta
 
@@ -117,9 +117,9 @@ antecipação de receita até o limite de 25% (vinte e cinco por cento) das Rece
 
 III - Contratar Operações de Crédito até o limite de NCz$ 2.592.623.000,00 (dois bilhões, quinhentos e noventa e dois milhões, seiscentos e vinte e três mil cruzados novos), destinados a financiar a execução de projetos e programas específicos previstos nesta Lei, conforme disciplinado nos arts. 166, § 49, e 170, Inciso IV, da Constituição do Estado.
 
-**Art. 59** - Esta Lei entra em vigor a partir de 19 de janeiro de 1990.
+**Art. 5º** - Esta Lei entra em vigor a partir de 19 de janeiro de 1990.
 
-**Art. 69** - Revogam-se as disposições em contrário.
+**Art. 6º** - Revogam-se as disposições em contrário.
 
 PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de dezembro de 1989; 1019 da Proclamação da República.
 

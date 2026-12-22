@@ -21,7 +21,7 @@ LEI N. 240 de 3 de DEZEMBRO de 1948 Concede subvenção ao Hospi. tal e Maternid
 
 O Governador do Estado da Paralba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 12** - Fica concedida a subvenção de seten ta e oito m11 cruzeiros ($ 78.000,00) ao Hospital e Maternidade "São Vicente de Paulo", de Tabaiana.
+**Art. 1º** - Fica concedida a subvenção de seten ta e oito m11 cruzeiros ($ 78.000,00) ao Hospital e Maternidade "São Vicente de Paulo", de Tabaiana.
 
 **Art. 29** - A subvenção a que se refere o artigo anterior, será incluída no orçamento de 1949, em cujo exercício terá vigência.
 

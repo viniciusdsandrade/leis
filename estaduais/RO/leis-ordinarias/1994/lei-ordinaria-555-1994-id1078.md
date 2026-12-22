@@ -13,19 +13,21 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 555, de 05 de abril de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 s <r\_~£ t-:-':---.
 
 LEI NQ 555, DE 05 DE ABRIL DE 1994.
 
 Matéria vetada pelo Governador do Estado e mantida pela Assembléia Legislativa, do Projeto de Lei que "Dispõe sobre a concessão de incentivos fiscais para realização de Projetos Culturais, e dá outras providências". A Assembléia Legislativa do Estado de Rondô nia manteve e eu, Silvernani Santos, Presidente da Assem bléia Legislativa, nos termos do § 7°, do art. 42 da Cons- tuição Estdual, promulgo a seguinte Lei:
 
-**Art. 15** - Fica concedido incentivo fiscal ã empresa com sede no Estado de Rondônia, que intensifique a produção cultural, através de doação ou patrocínio.
+**Art. 1º** - Fica concedido incentivo fiscal ã empresa com sede no Estado de Rondônia, que intensifique a produção cultural, através de doação ou patrocínio.
 
 § 1Q - O in centivo fiscal de que trata o "caput" deste artigo corre sponde a 2% (dois por cento) de Imposto sobre operações re lativas à circulação de mercadorias e sobre a prestação de serviços de transportes interestadual e intermunicipal e de comunicação - ICMS a recolher em cada período para doaçõe s ou patrocínio de produções culturais de autores e intér pretes nacionais, e 1% (um por cento) para patrocínios de produtos culturais estrangeiros.
 
 § 2Q - O desconto só terá início após o se gundo mês da data da realização do pagamento dos recursos empregados no projeto cultural pela empresa incentivada e findará quando o total dos abatimentos corresponder ao total investido.
 
-Art. 2Q - São abrangidas por esta Lei as se guintes áreas:
+Art. 2º - São abrangidas por esta Lei as se guintes áreas:
 
 I - música e dança;
 
@@ -41,7 +43,7 @@ VI - informação e documentação;
 
 VII - acervo e patrimônio histôrico-cultural; VIII - literatura.
 
-Art. 3Q - O pedido de concessão de crédito presumido será apresentado pela empresa patrocinadora na Se cretaria de Estado da Fazendaj- SEFAZ que regulamentará a presente Lei no prazo de 60 (sjáséenta) dias, da publicação.
+Art. 3º - O pedido de concessão de crédito presumido será apresentado pela empresa patrocinadora na Se cretaria de Estado da Fazendaj- SEFAZ que regulamentará a presente Lei no prazo de 60 (sjáséenta) dias, da publicação.
 
 X
 
@@ -59,10 +61,10 @@ V
 
 § 5Q - Após o deferimento concedido pela Se cretaria de Estado da Fazenda - SEFAZ, será o projeto enca minhado ao órgão competente da Fundação Cultural do Estado de Rondônia - FUNCER, de acordo com a área pertinente, para que se manifeste com relação ã adequação do projeto às áreas de abrangência definidas no artigo 2Q desta Lei e sobre os custos de cada item face aos padrões correspondentes do mer cado.
 
-Art. 5Q - A empresa que se aproveitar indevi damente do benefício de que trata esta Lei, por conluio ou dolo, estará sujeita a multa correspondente a 2 (duas) vezes o valor do crédito presumido.
+Art. 5º - A empresa que se aproveitar indevi damente do benefício de que trata esta Lei, por conluio ou dolo, estará sujeita a multa correspondente a 2 (duas) vezes o valor do crédito presumido.
 
-Art. 6Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 6º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 7Q - Revogam-se as disposições em contrário.
+Art. 7º - Revogam-se as disposições em contrário.
 
 ASSEMBLÉIA LEGISLATIVA, 08 de abril de 1994.

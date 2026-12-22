@@ -23,4 +23,4 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 Art. 1? - Fica denominado de "Alfredo Pessoa de Lima" o atual Colégio Estadual de Solânea.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em de 1976; 890 da Proclamação João Pessoa, 29 de dezembro da República. 20 3lan de
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em de 1976; 890 da Proclamação João Pessoa, 29 de dezembro da República. 20 3lan de

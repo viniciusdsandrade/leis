@@ -21,7 +21,7 @@ O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica criada, no Departamento de Educaçao a Divisão de Ensino Rural, Profissional e Supletivo, (D.E.R.P.S.) órgão destinado à organização e orientação técnico-pedagógica désses setôres do ensino.
 
-**Art. 22** - Ficarão, diretamente subordinadas à D.E.R.P.S., tôdas as unidades oficiais de ensino, enquadradas aos seus objetivos, podendo as particulares, igualmente, ser por ela assistidas.
+**Art. 2º** - Ficarão, diretamente subordinadas à D.E.R.P.S., tôdas as unidades oficiais de ensino, enquadradas aos seus objetivos, podendo as particulares, igualmente, ser por ela assistidas.
 
 **Art. 3º** - A D.E.R.P.S., compreenderá os seguin - tes serviços:
 
@@ -33,7 +33,7 @@ c) Serviço de Ensino Supletivo (S.E.S.)
 
 d) Serviço Social Escolar (S.S.E.).
 
-**Art. 48** - VETADO
+**Art. 4º** - VETADO
 
 **Art. 5º** - Ficam criados e incluidos no Quadro Per manente do Estado um cargo de Diretor de Divisão, Padrão J", isolado, de provimento efetivo e as funções gratificadas de: Chefe do
 
@@ -41,14 +41,14 @@ Publicado no DIÁRIO OFICIAL desta data: GABINETE CIVIL DO GOVERNADOR, 24-dezemb
 
 - 2- Serviço do Ensino Rural; Chefe do Serviço do Ensino Profissional e Supletivo e Chefe do Serviço Social Escolar enquadrados ao símbolo FG-4.
 
-**Art. 68** - O Diretor da D.E.R.P.S. sera subordinado, diretamente, ao Diretor do Departamento de Educação.
+**Art. 6º** - O Diretor da D.E.R.P.S. sera subordinado, diretamente, ao Diretor do Departamento de Educação.
 
 **Parágrafo único** - O cargo de Diretor do D.E.R.P.S. será provido, mediante concurso de títulos, realizado entre profes soras diplomada, que apresentem certificado de curso especializa - do, conferido pelo INEP ou outra instituição técnico-pedagógica,rg conhecida pelo Estado.
 
-**Art. 70** - É aberto, pela Secretaria de Educação e Saude, o crédito especial de 0 37.000,00 (trinta e sete mil cruzel ros) para ocorrer com as despesas decorrentes da execução desta Lei, no exercício corrente.
+**Art. 7º** - É aberto, pela Secretaria de Educação e Saude, o crédito especial de 0 37.000,00 (trinta e sete mil cruzel ros) para ocorrer com as despesas decorrentes da execução desta Lei, no exercício corrente.
 
-**Art. 82** - Dentro de trinta (30) dias o Poder Execu tivo baixara um Decreto regulamentando a presente Lei.
+**Art. 8º** - Dentro de trinta (30) dias o Poder Execu tivo baixara um Decreto regulamentando a presente Lei.
 
-**Art. 90** - Revogam-se as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 21 de dezembro de 1955, 678 da Proclamação da República.
+**Art. 9º** - Revogam-se as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 21 de dezembro de 1955, 678 da Proclamação da República.
 
 PARCIAI VETO Registra o projeto de lei n° 163/55, que "Cria no Departamento de Educação a Divisão do Ensino Primario Rural", uma contradição entre o artigo 40 e parte do que estabelece no artigo Tal inconveniente pode ser corrigido, sem prejuizo execução do decreto, com a eliminação do seu artigo 4º. đa Ante o exposto, com apoio no artigo 33, § 1ª da Constituição do Estado, veto o artigo 48 do decreto legislativo ori ginário do projeto de lei n° 163/55. Encaminhe-se à Assembléia Legislativa para os fins previstos no § 3ª do mencionado artigo. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 21 de dezembro de 1955, 672 da Proclamação da República.

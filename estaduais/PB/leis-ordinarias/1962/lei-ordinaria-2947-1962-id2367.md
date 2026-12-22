@@ -21,7 +21,7 @@ LEI N.2.947, , de 18 de Dezembro de 19 62. Orçamento do Estado para o exercíci
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 18** - O Orçamento Geral do Estado para o exercício financeiro de 1963, discriminado pelos anexom integrantes deata Le1, estima a RECEITA em C$ 4.945.059.600,00 (quatro bilhões, no vecentos e quarenta e cinco milhões, cinquenta e nove mile seis centos cruzeiros) e fixa a DESPESA em G$ 5.661.607.612,00 (cinco bilhões, seiscentos e sessenta e um milhões, seiscentos e se te mil e seiscentos e doze cruzeiros).
+**Art. 1º** - O Orçamento Geral do Estado para o exercício financeiro de 1963, discriminado pelos anexom integrantes deata Le1, estima a RECEITA em C$ 4.945.059.600,00 (quatro bilhões, no vecentos e quarenta e cinco milhões, cinquenta e nove mile seis centos cruzeiros) e fixa a DESPESA em G$ 5.661.607.612,00 (cinco bilhões, seiscentos e sessenta e um milhões, seiscentos e se te mil e seiscentos e doze cruzeiros).
 
 **Art. 2º** - A RECEITA será realizada mediante a arrecadação dos tributos e outras contribuições ordinárias e de capi tal, na forma das legislações em vigor e das especificações cong tantes do respectivo anexo, de acôrdo com o seguinte desdobramen TO:
 

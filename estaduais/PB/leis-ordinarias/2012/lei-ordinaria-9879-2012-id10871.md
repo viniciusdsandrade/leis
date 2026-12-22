@@ -47,7 +47,7 @@ I - destacar o trabalho dos professores que, no exerclcio de suas funções, des
 
 **Art. 5°** A Comissão Julgadora será constituída mediante ato do Secretário de Estado da Educação, sendo indicados profissionais especialistas em educação e/ou personalidades públicas reconhecidas por sua atuação e relevante contribuição na áre d Educação Básica.
 
-**Art. 60** É de inteira responsabilidade das escolas e dos profissionais participantes inscritos e selecionados o ônus relativo aos direitos autorais de textos ou quaisquer outros meios utilizados nos trabalhos.
+**Art. 6º** É de inteira responsabilidade das escolas e dos profissionais participantes inscritos e selecionados o ônus relativo aos direitos autorais de textos ou quaisquer outros meios utilizados nos trabalhos.
 
 **Art. 7** A manipulação de dados e informações com o
 

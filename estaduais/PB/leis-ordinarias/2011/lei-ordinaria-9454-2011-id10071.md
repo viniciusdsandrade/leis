@@ -29,7 +29,7 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA pARAíBA; Faço saber que o
 
 #### CAPÍTULO I DO PROGRAMA GESTÃO PACTUADA
 
-**Art. 10** Fica instituído, no Estado da Paraíba, o Programa Gestão Pactuada, visando a disciplinar a atuação conjunta dos órgãos e entidades públicas, das entidades qualificadas como Organização Social e das entidades privadas, na realização de atividades públicas não exclusivas, mediante o estabelecimento de critérios para sua atuação, qualificação e de mecanismos de coordenação, fiscalização e controle das atividades delegadas, nos termos da Lei Federal nO 9.637, de 15 de maio de 1998, e da
+**Art. 1º** Fica instituído, no Estado da Paraíba, o Programa Gestão Pactuada, visando a disciplinar a atuação conjunta dos órgãos e entidades públicas, das entidades qualificadas como Organização Social e das entidades privadas, na realização de atividades públicas não exclusivas, mediante o estabelecimento de critérios para sua atuação, qualificação e de mecanismos de coordenação, fiscalização e controle das atividades delegadas, nos termos da Lei Federal nO 9.637, de 15 de maio de 1998, e da
 
 Lei Complementar Estadual nO 74, de 16 de março de 2007.
 

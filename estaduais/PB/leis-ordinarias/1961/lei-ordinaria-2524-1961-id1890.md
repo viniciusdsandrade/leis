@@ -21,7 +21,7 @@ LEI Nº 2.524 da 25b de Outubro de 19 61. Concede auxílio e dá outras providê
 
 **Art. 1º** - Fica o Poder Executivo autorizado a conceder um auxílio até a importância de Cr$ 500.000,00 (quinhentos mil cruzeiros), ao Hospital são João Batista, localizado no bairro de Marés, nesta Capital, podendo abrir o crédito especial neces- rário.
 
-**Art. 28** - ... (VETADO)
+**Art. 2º** - ... (VETADO)
 
 **Art. 3º** - O presente auxílio que se destina à constru - ção de enfermarias naquele nosocômio, deverá ser pago parceladamente, ... (VETADO).
 

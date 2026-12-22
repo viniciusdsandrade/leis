@@ -27,6 +27,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 3º** - A subvenção en referência constara anualmen te da Lei Orçamentaria do Estado, a partir de 1959.
 
-**Art. 42** - Esta Lei entrara em vigor na data de sua py blicação, revogadas as disposições em contrario. Palacio do Governo do Estado da Paraíba, em João Pessoa, 29de Dezembro de 1958, 70º da Proclamação da República. INA JEN
+**Art. 4º** - Esta Lei entrara em vigor na data de sua py blicação, revogadas as disposições em contrario. Palacio do Governo do Estado da Paraíba, em João Pessoa, 29de Dezembro de 1958, 70º da Proclamação da República. INA JEN
 
 PUBLICADO NO D.O. DESTA DATA Em B / 1 / 1959

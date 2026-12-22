@@ -35,7 +35,7 @@ DEALEADO NO D. OFICIAL Em 151 onaia / 1882 DESTA DATA Lelkia
 
 2. ESTADO DA PARAIBA
 
-**Art. 49** - Integrarão o Quadro Especial de Divul gação e Promoção os servidores cujo ingresso satisfaça os critérios estabelecidos nesta Lei.
+**Art. 4º** - Integrarão o Quadro Especial de Divul gação e Promoção os servidores cujo ingresso satisfaça os critérios estabelecidos nesta Lei.
 
 **Art. 52** - O Quadro Especial de Divulgação e Fro- noção é constituído das seguintes funções:
 

@@ -19,7 +19,7 @@ GOVÊRNO DA PARAÍBA de 19 59 LEl N. 1.990 de 4 de Fevereiro cria, no municipio 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica criado, no município de Caiçara, o distri to de Lagoa de Dentro, com séde no povoado de igual nome, que é elevado à categoria de vila, cujos limites são os seguintes:
+**Art. 1º** - Fica criado, no município de Caiçara, o distri to de Lagoa de Dentro, com séde no povoado de igual nome, que é elevado à categoria de vila, cujos limites são os seguintes:
 
 a) - ao Norte, pela estrada de "Gravatá", com a propriedade "P6 de Serra";
 

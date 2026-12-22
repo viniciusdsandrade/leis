@@ -21,8 +21,8 @@ LEI N. 1.437 de 29 de fevereiro de 19 56 Anterize a realização execurão dos s
 
 O Governador do Estado da Paraíba: Faço saber que o Podor Irrislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado auterizado a firmar acôrdo com o Conselho Nacional de Estatística, pare a execução dos serviços de estatística a cargo do Departamento de Est-tística.
+**Art. 1º** - Fica o Govêrno do Estado auterizado a firmar acôrdo com o Conselho Nacional de Estatística, pare a execução dos serviços de estatística a cargo do Departamento de Est-tística.
 
-**Art. 20** - Revoram-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de feverciro de 1956, 680 da Proclamação da República. Hario Hitin parigeniaa
+**Art. 2º** - Revoram-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de feverciro de 1956, 680 da Proclamação da República. Hario Hitin parigeniaa
 
 PUBLICADA NO DIARIO OFICIAL DE 4-MARÇO-1956. GABINETE CIVIL DO GOVERNADOR, 5-MARÇO-1956.

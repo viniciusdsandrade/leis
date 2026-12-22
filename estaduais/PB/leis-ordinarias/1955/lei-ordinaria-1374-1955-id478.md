@@ -21,8 +21,8 @@ LEI N. 1.374, de 9 de dezembro de 1955 Fica o Poder Executivo autorizado a conce
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado a abrir o crédito especial de cinquenta mil cruzeiros & ........• 50.000,00), como auxí11o ao Ginásio VN. Senhora da Luzi de Qua- rabira, destinado às obras do mesmo, Já ém andamento.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito especial de cinquenta mil cruzeiros & ........• 50.000,00), como auxí11o ao Ginásio VN. Senhora da Luzi de Qua- rabira, destinado às obras do mesmo, Já ém andamento.
 
-**Art. 22** - Revogam-se as disposições em contra r10. Palácio do Govérno do Bstado da Paraiba, em João Pessoa, 9 de dezembro de 1955, 672 da Proclamação da Repú - blica. Raniss
+**Art. 2º** - Revogam-se as disposições em contra r10. Palácio do Govérno do Bstado da Paraiba, em João Pessoa, 9 de dezembro de 1955, 672 da Proclamação da Repú - blica. Raniss
 
 Publicado no DIÁRIO OFICIAL, desta data. GABINETE CIVIL DO GOVERNADOR, 13-epzembro-1955

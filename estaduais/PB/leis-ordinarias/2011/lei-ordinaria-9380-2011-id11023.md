@@ -31,9 +31,9 @@ Torna obrigat6ria a impressão da frase "Você é inteligente! Não use drogas" 
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3° c/c o § 7° do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-**Art. 10** Passa a ser obrigatória a impressão "Você é inteligente! Não use drogas" nas contracapas dos cadernos escolares distribuídos gratuitamente aos alunos da rede oficial de ensino.
+**Art. 1º** Passa a ser obrigatória a impressão "Você é inteligente! Não use drogas" nas contracapas dos cadernos escolares distribuídos gratuitamente aos alunos da rede oficial de ensino.
 
-**Art. 20** Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 3°** Revogam-se as disposições em contrário.
 

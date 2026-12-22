@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 10, de 30 de novembro de 1984
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DE RO NDONIA Assembléia Legislativa Resoluç!!a
 
 RESOLUÇÃO N9 10/84
@@ -21,11 +23,11 @@ Dá a denominação de Palácio TEOTÔNIO VI LELA, ao prédio do Poder Legislati
 
 A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA RESOLVE:
 
-**Art. 19** - Passa a denominar-se "Palácio Teotônio Vile Ia" o prédio onde funciona o Poder Legislativo.
+**Art. 1º** - Passa a denominar-se "Palácio Teotônio Vile Ia" o prédio onde funciona o Poder Legislativo.
 
-**Art. 29** - Esta Resolução entra em v~gor na data de sua publicação.
+**Art. 2º** - Esta Resolução entra em v~gor na data de sua publicação.
 
-**Art. 39** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 ASSEMBLÉIA LEGISLA novembro de 1984.
 

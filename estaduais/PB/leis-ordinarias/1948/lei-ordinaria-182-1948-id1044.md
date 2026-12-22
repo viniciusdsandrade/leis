@@ -21,8 +21,8 @@ LEI N° 182, DE 6 DE NOVEMBRO DE 1948 Autoriza o Poder Executivo a abrir credito
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:"
 
-**Art. 18** - Fica o Poder Executivo autorizado a abrir o credito de M 120.000,00 ( Cento e vinte m11 cruzeiros ), para a construção de um Grupo Escolar na vila de Camalau, do municipio de Monteiro.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir o credito de M 120.000,00 ( Cento e vinte m11 cruzeiros ), para a construção de um Grupo Escolar na vila de Camalau, do municipio de Monteiro.
 
-**Art. 28** - Revogam-se as disposições em contrário. Paço da Assembleia Legislativa do Estado da Paraiba, em 6 de Novembro de 1948. Haria ditirakant, PRESIDENTE 18 SECRETARIO N 28 SECRETÁRIO
+**Art. 2º** - Revogam-se as disposições em contrário. Paço da Assembleia Legislativa do Estado da Paraiba, em 6 de Novembro de 1948. Haria ditirakant, PRESIDENTE 18 SECRETARIO N 28 SECRETÁRIO
 
 PUBLICADA no Diario Oficial de de novembro corrente. SBCRETARIA DE 4SSEMBIÈIA, de novembro de 1948 Iª Secretario

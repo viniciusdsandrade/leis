@@ -21,8 +21,8 @@ LEI N.° 5.014 Reconhece de Utilidade Pública a Associação de Mo radores do P
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 10** - Fica reconhecida da Utilidade Pública a Associa ção de Moradores do Projeto Cabedelo, antiga Favela do Amém, situada no município de Cabedelo.
+**Art. 1º** - Fica reconhecida da Utilidade Pública a Associa ção de Moradores do Projeto Cabedelo, antiga Favela do Amém, situada no município de Cabedelo.
 
-**Art. 20** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa , 29 de dezembro de 1987; 999 da Proclamação da República. TARCISIO DE MIRANDA BURITY GOVERNADOR Waldyr Lira dos Santos Lima Secretário do Interior e Justiça Luciano Mariz Maia Secretário do Governo
+**Art. 2º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa , 29 de dezembro de 1987; 999 da Proclamação da República. TARCISIO DE MIRANDA BURITY GOVERNADOR Waldyr Lira dos Santos Lima Secretário do Interior e Justiça Luciano Mariz Maia Secretário do Governo
 
 SL

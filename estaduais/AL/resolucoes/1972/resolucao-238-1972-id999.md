@@ -19,8 +19,8 @@ ESTADO DE ALAGOAS ASSEMBLÉIA LEGISLATIVA ESTADUAL RESOLUÇÃO 1238n de 196 dego
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga a seguinte resolução:
 
-**Art. 19** - Ficam concedidos ao Deputado Nelson Costa, 17 (dezessete) dias de licença para tratamento de saúde.
+**Art. 1º** - Ficam concedidos ao Deputado Nelson Costa, 17 (dezessete) dias de licença para tratamento de saúde.
 
-**Art. 29** - Esta Resolução entrará en vigor, na data de sua publicação.
+**Art. 2º** - Esta Resolução entrará en vigor, na data de sua publicação.
 
-**Art. 39** - Ficam revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISIATIVA ES de agosto de 1 972. TADUAL, em 25 THEOBALDO BARBOSA Presidente Publicada na Secretaria da Assembléia Legisla tiva, em 25 de agosto de 1 972. засуга і DIRETOR em exercicio " OAJA®
+**Art. 3º** - Ficam revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISIATIVA ES de agosto de 1 972. TADUAL, em 25 THEOBALDO BARBOSA Presidente Publicada na Secretaria da Assembléia Legisla tiva, em 25 de agosto de 1 972. засуга і DIRETOR em exercicio " OAJA®

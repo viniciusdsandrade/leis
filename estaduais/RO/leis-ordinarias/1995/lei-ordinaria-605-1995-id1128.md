@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 605, de 02 de maio de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI NQ 605 , DE 02 DE MAIO DE 1995.
 
 Prorroga o prazo dos contratos celebrados por força da Lei nQ 585/94, e autoriza a contrata ção de trabalhadores por prazo determinado, para atender ne .--£ cessidades inadiáveis e tempo rárias de excepcional interes^ ♦
@@ -23,13 +25,13 @@ Prorroga o prazo dos contratos celebrados por força da Lei nQ 585/94, e autoriz
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a ti\* seguinte Lei: ;i
 
-Art. 1Q - O Poder Executivo, fica auto V5\* rizado a prorrogar os contratos de trabalho firmados através da Lei nQ 585/94, que compõem o Anexo I desta Lei, até a data limite de 31 de dezembro de 1995.
+Art. 1º - O Poder Executivo, fica auto V5\* rizado a prorrogar os contratos de trabalho firmados através da Lei nQ 585/94, que compõem o Anexo I desta Lei, até a data limite de 31 de dezembro de 1995.
 
 § 1Q - A presente prorrogação, só se estende aos contratos originários da Lei nQ 585/94, proibida a prorrogação de quaisquer contratos que já foram renovados uma primeira vez, além dos contratos autorizados pôr qualquer outra lei.
 
 § 2Q - Dada a permanência dos contrata dos pela Lei nQ 585/94, nos meses de janeiro e fevereiro do ano de 1995, a prorrogação autorizada por esta Lei, tem efe\_i tos financeiros retroativos a início de janeiro de 1995.
 
-Art. 2Q - O Poder Executivo, fica auto rizado também, a contratar docentes e técnicos de nível supe
+Art. 2º - O Poder Executivo, fica auto rizado também, a contratar docentes e técnicos de nível supe
 
 W
 
@@ -45,21 +47,21 @@ rior, num total de 1.297 empregados, assim como pessoal de apoio e técnico, num
 
 § 4Q - A reposição de aula para cumpri\_ mento do Calendário Escolar, ocorrido em horário diferenciado será remunerado à título de hora-aula.
 
-Art. 3Q - As contratações deverão ser publicadas constando das mesmas, as condições, o local e o pe ríodo de exercício dos contratos, com referência a esta Lei.
+Art. 3º - As contratações deverão ser publicadas constando das mesmas, as condições, o local e o pe ríodo de exercício dos contratos, com referência a esta Lei.
 
-Art. 4Q - Os vencimentos dos emprega dos temporários, terão por base o valor do nível de referência do cargo e/ou função correspondente no quadro de servidores públicos.
+Art. 4º - Os vencimentos dos emprega dos temporários, terão por base o valor do nível de referência do cargo e/ou função correspondente no quadro de servidores públicos.
 
 **Parágrafo único** - 0 reajuste do venci mento dos empregados temporários, obedecerá aos mesmos índices e correrá na mesma data do concedido aos funcionários do Qua dro Permanente do Pessoal Civil do Estado.
 
-Art. 5Q - Os empregados temporários , por força de vínculo com a Administração Pública, estão sujei tos às normas concernentes aos deveres, proibições e regime de responsabilidade, bem como às penalidades prescritas para o Funcionário Público Civil do Estado.
+Art. 5º - Os empregados temporários , por força de vínculo com a Administração Pública, estão sujei tos às normas concernentes aos deveres, proibições e regime de responsabilidade, bem como às penalidades prescritas para o Funcionário Público Civil do Estado.
 
-Art. 6Q - É vedado o desvio de função dos contratados, inclusive sua movimentação.
+Art. 6º - É vedado o desvio de função dos contratados, inclusive sua movimentação.
 
-Art. 7Q - O Poder Executivo abrirá Con curso Público de Provas, ou de Provas e Títulos, para suprir as vagas do Sistema Educacional do Estado, no decorrer do ano de 1995.
+Art. 7º - O Poder Executivo abrirá Con curso Público de Provas, ou de Provas e Títulos, para suprir as vagas do Sistema Educacional do Estado, no decorrer do ano de 1995.
 
-Art. 8Q - As despesas com execução des\_ ta Lei, correrão à conta das dotações orçamentárias próprias.
+Art. 8º - As despesas com execução des\_ ta Lei, correrão à conta das dotações orçamentárias próprias.
 
-Art. 9Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 9º - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 10** - Revogam-se as disposições em
 

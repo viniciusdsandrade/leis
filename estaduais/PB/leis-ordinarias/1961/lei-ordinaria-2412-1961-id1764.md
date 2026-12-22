@@ -21,9 +21,9 @@ LEI N. 2.412 de 12 de Cutuliro de 19 61 Autoriza o Govêrno do Esta do a concede
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a conce - der a Dª Josefa Maria de Carvalho, uma pensão mensal de G$ ... 3.000,00 (três mil cruzeiros).
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conce - der a Dª Josefa Maria de Carvalho, uma pensão mensal de G$ ... 3.000,00 (três mil cruzeiros).
 
-**Art. 22** - Para fazer face ao que dispoe o artigo ante - rior, no corrente exercício, fica o Chefe do Executivo Esta - dual autorizado a abrir o crédito especial de ($ 12.000,00 ( doze mil cruzeiros), pela Secretaria das Finanças.
+**Art. 2º** - Para fazer face ao que dispoe o artigo ante - rior, no corrente exercício, fica o Chefe do Executivo Esta - dual autorizado a abrir o crédito especial de ($ 12.000,00 ( doze mil cruzeiros), pela Secretaria das Finanças.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua pu - blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 12 de outubro de 1961; 728 da Proclamação de República
 

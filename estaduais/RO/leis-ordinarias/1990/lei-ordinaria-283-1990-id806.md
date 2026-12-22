@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 283, de 30 de maio de 1990
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 •ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 Lei nQ 283 de 30 de maio de 1990
@@ -21,18 +23,18 @@ Matéria vetada pelo Governador do Estado e manti da pela Assembléia Legislativ
 
 O Presidente da Assembléia Legislativa do Estado de Rondônia: Faço saber que a Assembléia Legislativa do Esta do de Rondônia manteve e eu, Oswaldo Piana, Presidente da Assem bléia, nos termos do §70, db Art. 42 da Constituição do Estado, promulgo a seguinte Lei:
 
-Art 1Q - A comercialização e o uso de substãn cias que comportem riscos'para a saúde e o melo ambiente, no Est| do terão controle e fiscalização por parte da Secretaria de Esta do do Meio Ambiente.
+Art 1º - A comercialização e o uso de substãn cias que comportem riscos'para a saúde e o melo ambiente, no Est| do terão controle e fiscalização por parte da Secretaria de Esta do do Meio Ambiente.
 
 **Parágrafo único** - 0 controle da comercialização
 
 tores.
 
-Art 20 - Fica coibida a prática da queima do mercúrio, nociva â saúde e ao meio ambiente, através de severa fis calizaçãó por parte da Secretaria do Meio Ambiente.
+Art 2º - Fica coibida a prática da queima do mercúrio, nociva â saúde e ao meio ambiente, através de severa fis calizaçãó por parte da Secretaria do Meio Ambiente.
 
-Art 3Q - A Administração Estadual exercerá ri nnrnqQ controle das atividades realizadas junto às bacias hidrogr| 9f?cas do Estado, adotando sanções, através de pertencia multas e suspensão de atividades, atodas as pessoas físicas ou 3undicas que infringirem os presentes dispositivos.
+Art 3º - A Administração Estadual exercerá ri nnrnqQ controle das atividades realizadas junto às bacias hidrogr| 9f?cas do Estado, adotando sanções, através de pertencia multas e suspensão de atividades, atodas as pessoas físicas ou 3undicas que infringirem os presentes dispositivos.
 
-**Art. 40** - Esta Lei entra vigor na data de sua pu blicação. contra
+**Art. 4º** - Esta Lei entra vigor na data de sua pu blicação. contra
 
-**Art. 50** - Revotfam-se as disposições em rio.
+**Art. 5º** - Revotfam-se as disposições em rio.
 
 ASSEMBLÉIA LE 2ISLATI\ \tiÚàm ^«'«tylU-NTj

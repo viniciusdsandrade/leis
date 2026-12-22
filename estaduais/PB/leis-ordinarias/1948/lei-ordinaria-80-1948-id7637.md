@@ -21,8 +21,8 @@ O Presidente da Assembléia faz saber que o Fider Vagistalvo do Estado decreta e
 
 Art. 1f - Fica concedida a Domitila da Costa Fer nandes, viuva do ragistrado Felix Daltro e do professor João Fer nandes a $1lva, a pensão mensal de l. 700,00 (Setecentos Cruze1 ros).
 
-**Art. 28** - 0 presente decreto entrará em vigor a 1 de Jieiro de 1943.
+**Art. 2º** - 0 presente decreto entrará em vigor a 1 de Jieiro de 1943.
 
-**Art. 38** - Revogar- FAÇO DA ASSEMBLÉIA LEGISIATIVA DO LATO DA A - '3A, EM 10 DE JULHO DE 1948. tanta iant
+**Art. 3º** - Revogar- FAÇO DA ASSEMBLÉIA LEGISIATIVA DO LATO DA A - '3A, EM 10 DE JULHO DE 1948. tanta iant
 
 Tublicado n DIARIO OFICIAL de 4 do cor ente. AS SECRETÁRIO

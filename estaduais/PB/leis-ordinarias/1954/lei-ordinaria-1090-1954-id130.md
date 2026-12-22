@@ -19,6 +19,6 @@ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA JOÃO PESSOA - P.B. LAI N° 1.090, DE
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta 9 promulga a seguinte lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a abrir o crédito espécial de (} 15.000,00 (quinze mil cruzeiros), para pagamento, no presente exercício, do aumento da subvenção anual concedida ao Ginásio da Inaculada Conceição, de Itaporanga, em virtude da Le1 n° 929, de 23 de Setembro de 1953.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir o crédito espécial de (} 15.000,00 (quinze mil cruzeiros), para pagamento, no presente exercício, do aumento da subvenção anual concedida ao Ginásio da Inaculada Conceição, de Itaporanga, em virtude da Le1 n° 929, de 23 de Setembro de 1953.
 
-**Art. 28** - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 29 de lovembro de 195l. Vitalia no Con Se data hita PRESIDENTE 1• SECRETÁRIO Amanteve a cont 20 SECRETÁRIO (Publicado no DIÁRIO DO PODER LEGISIATIVO de 1.12.19511)
+**Art. 2º** - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 29 de lovembro de 195l. Vitalia no Con Se data hita PRESIDENTE 1• SECRETÁRIO Amanteve a cont 20 SECRETÁRIO (Publicado no DIÁRIO DO PODER LEGISIATIVO de 1.12.19511)

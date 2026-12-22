@@ -23,4 +23,4 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica reconhecida de utilidade pública a Sociedade de Difusão Cultural de São Bento, nêste Estado.
 
-**Art. 22** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, en João Peg de dezembro de 1971; 838 da Proclamação da República. 308, 20
+**Art. 2º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, en João Peg de dezembro de 1971; 838 da Proclamação da República. 308, 20

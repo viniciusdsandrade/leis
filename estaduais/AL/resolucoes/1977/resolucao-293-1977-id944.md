@@ -19,8 +19,8 @@ ESTADO DE ALAGOAS ASSEMBLÉIA LEGISLATIVA ESTADUAL RESOLUÇÃO n. 293 de 24 de m
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga a seguinte resolução:
 
-**Art. 18** - O Parágrafo Único do Art. 3ª da Resolu ção n° 249, de 13 de dezembro de 1972, passa a vigorar com a seguin te redação: i Parágrafo Único - A Comenda somente' poderá ser concedáda uma vez em cada semestre, por deliberação de dois ter ços dos Deputados, através de Projeto! de Resolução ".
+**Art. 1º** - O Parágrafo Único do Art. 3ª da Resolu ção n° 249, de 13 de dezembro de 1972, passa a vigorar com a seguin te redação: i Parágrafo Único - A Comenda somente' poderá ser concedáda uma vez em cada semestre, por deliberação de dois ter ços dos Deputados, através de Projeto! de Resolução ".
 
-**Art. 22** - Pica revogada a Resolução n° 255, de 13 de junho de 1973.
+**Art. 2º** - Pica revogada a Resolução n° 255, de 13 de junho de 1973.
 
 Art. 3ª - Esta Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA ESTADUAL, em Maceió, 24 de maio de 1977. JOSE BANDEIRA EXERCÍCIO PRESIDENTE Publicada na Secretaria da Assembléia Legislati- de maio de 1977. va Estadual, em Maceió, 24 EDWALDO DE MEIRA BARBOSA Diretor Geral ACFL/

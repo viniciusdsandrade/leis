@@ -19,6 +19,6 @@ LEI N° 4.961/87 DE 16 DE SETEMBRO DE 1987 CONSIDERA CARGOS TÉCNICOS E DA OUTRA
 
 O Presidente da Assembleia Legislativa faz saber que o Poder Legislativo da Estado decreta e promulga a seguinte Lei;
 
-ART. 19 - Ficam considerados de natureza técnico ou cientifico os cargos do Quadro Permanente da Secretaria da Assembléia para cujo provimento seja exigido título de nível superior.
+ART. 1º - Ficam considerados de natureza técnico ou cientifico os cargos do Quadro Permanente da Secretaria da Assembléia para cujo provimento seja exigido título de nível superior.
 
-ART. 29 - Esta lei entrará em vigor na data de suaua publicação revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, em João Pessoa, 16 de setembro de 1987. Ani tom JOSE FERNANDES DE LIMA PRESIDENTE ALOYSIO /PEREIRA LIMA 10 SECRETARTO DE SOUSA PAULINO ANTONIO ROBERI 29 SECRETÁRIO
+ART. 2º - Esta lei entrará em vigor na data de suaua publicação revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, em João Pessoa, 16 de setembro de 1987. Ani tom JOSE FERNANDES DE LIMA PRESIDENTE ALOYSIO /PEREIRA LIMA 10 SECRETARTO DE SOUSA PAULINO ANTONIO ROBERI 29 SECRETÁRIO

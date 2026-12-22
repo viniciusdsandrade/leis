@@ -21,6 +21,6 @@ DECRETO LEGISLATIVO N: 394 novembro APROVA AS CONTAS DA ASSEMBLEIA LEGISLATIVA R
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga o seguinte Decreto Legislativo:
 
-**Art. 10** - Ficam aprovadas as Contas da Assembléia Legislativa do Estado de Alagoas relativas ao exercício financeiro de 1999.
+**Art. 1º** - Ficam aprovadas as Contas da Assembléia Legislativa do Estado de Alagoas relativas ao exercício financeiro de 1999.
 
-**Art. 29** - Este Decreto Legislativo entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA ESTADUAL, em Maceió, 27 de novembro de 2000. Deputada Z ANE COSTA Presidente Luiz Holle Amorim Roch Diretor Geral
+**Art. 2º** - Este Decreto Legislativo entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA ESTADUAL, em Maceió, 27 de novembro de 2000. Deputada Z ANE COSTA Presidente Luiz Holle Amorim Roch Diretor Geral

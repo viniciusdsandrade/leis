@@ -21,10 +21,10 @@ LEI Nº 679, de 20 de dezembro de 1951. perário dedda sebvenção ao Cárculo o
 
 O Governador do Estado da Paraíba, Daço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fira concedida, ao Círculo Operário de Sapé, uma subvenção mensal de € 500,00 (quinhentos cruzeiros), a condar de 19 de janeiro de 195?.
+**Art. 1º** - Fira concedida, ao Círculo Operário de Sapé, uma subvenção mensal de € 500,00 (quinhentos cruzeiros), a condar de 19 de janeiro de 195?.
 
 **Parágrafo único** - A Lei de Meios incluirá no orçamento da despesa a verha necessaria aos fins da presente Lei.
 
-**Art. 20** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em Joao Pessoa, 20 de dezembro de 1951; 63º da Proclamação da República. João Armands dediena
+**Art. 2º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em Joao Pessoa, 20 de dezembro de 1951; 63º da Proclamação da República. João Armands dediena
 
 Publicada no DIARIO OFICIAL desta data. SEBRETARIA DO GOVERNO, 22-Dezembro-1951

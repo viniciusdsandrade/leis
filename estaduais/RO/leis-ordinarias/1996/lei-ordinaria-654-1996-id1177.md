@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 654, de 20 de maio de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 t\* -
 
 GOVERNO DO ESTADO DE RONDÔNIA
@@ -51,21 +53,21 @@ III - no ensino fundamental e no ensino médio 1/160 (hum,cento e sessenta avós
 
 **Parágrafo único** - Os vencimentos referi dos nos incisos I, II e III deste artigo, não poderão ser inferio res ao mínimo constitucional.
 
-**Art. 32** - Os docentes não habilitados perceberão vencimentos sob regime hora/aula à razão de 1/160 (hum, cento e sessenta avós) da remuneração constante do Anexo Único da
+**Art. 3º** - Os docentes não habilitados perceberão vencimentos sob regime hora/aula à razão de 1/160 (hum, cento e sessenta avós) da remuneração constante do Anexo Único da
 
 Lei Complementar n^ 142, de 22 de novembro de 1995, limitado em 60 (sessenta) o número de horas/aula semanais.
 
-**Art. 42** - Os vencimentos dos empregados emergenciais de apoio e técnico, terão por base o valor do nível de referencia do cargo e/ou função correspondente no quadro de servidores públicos.
+**Art. 4º** - Os vencimentos dos empregados emergenciais de apoio e técnico, terão por base o valor do nível de referencia do cargo e/ou função correspondente no quadro de servidores públicos.
 
-**Art. 52** - A contratação deverá ter pu blicidade, constante de, no mínimo, as condições, o local e o pe riodo de exercício do contratado.
+**Art. 5º** - A contratação deverá ter pu blicidade, constante de, no mínimo, as condições, o local e o pe riodo de exercício do contratado.
 
 **Parágrafo único** - A Secretaria de Esta do da Educação promoverá o processo seletivo para avaliação da ca % pacidade técnica e profissional mediante análise de "curriculum vitae."
 
-**Art. 62** - Aos servidores temporários, aplicar-se-ão as normas concernentes aos deveres, proibições e re gime de responsabilidade, bem como as penalidades prescritas para o funcionário público civil do Estado.
+**Art. 6º** - Aos servidores temporários, aplicar-se-ão as normas concernentes aos deveres, proibições e re gime de responsabilidade, bem como as penalidades prescritas para o funcionário público civil do Estado.
 
-**Art. 72** - As despesas decorrentes da execução desta Lei, correrão à conta da verba orçamentária pró pria da Secretaria de Estado da Educação.
+**Art. 7º** - As despesas decorrentes da execução desta Lei, correrão à conta da verba orçamentária pró pria da Secretaria de Estado da Educação.
 
-**Art. 82** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 8º** - Esta Lei entra em vigor na data de sua publicação.
 
 7—
 
@@ -77,7 +79,7 @@ Lei Complementar n^ 142, de 22 de novembro de 1995, limitado em 60 (sessenta) o 
 
 GOVERNO DO ESTADO DE RONDÔNIA 03
 
-**Art. 92** - Revogam-se as disposiçõ es em
+**Art. 9º** - Revogam-se as disposiçõ es em
 
 contrario.
 

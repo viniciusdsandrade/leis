@@ -19,8 +19,8 @@ LEI R$ 1,016, DE 8 DE JANEIRO DE 195L. Autoriza concessão de pensão.
 
 O Presidente da Assembléia fas saber que e Poder Le gislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Pica o Govêrno do Estado autorizado a con coder a d. Ricardina Pigueirédo da S1lva o nos meneres Liana e hí- fia Maria de Figueirêdo, respectivamente, genitora e filhas do ex- -servidor público Fago Figueirôdo da 31lva, uma pensão mensal de d 400,00 (quatrocentos cruzeiros).
+**Art. 1º** - Pica o Govêrno do Estado autorizado a con coder a d. Ricardina Pigueirédo da S1lva o nos meneres Liana e hí- fia Maria de Figueirêdo, respectivamente, genitora e filhas do ex- -servidor público Fago Figueirôdo da 31lva, uma pensão mensal de d 400,00 (quatrocentos cruzeiros).
 
-**Art. 28** - A importância correspondente ao benefício desta Lei, será dividida em partos iguais, entre a genitora • es filhos menores do ex-servidor Hugo Figueiredo de 81lva.
+**Art. 2º** - A importância correspondente ao benefício desta Lei, será dividida em partos iguais, entre a genitora • es filhos menores do ex-servidor Hugo Figueiredo de 81lva.
 
 Art. 3e - Revogan-so as disposições em contrário. Paço da Assembléia Logislativa do Estado da Paraí - ba, em 8 de Janeiro de 1954. Vapoleão ledor (Publicado no DIÁRIO DA ASSEMBIÉIA LEGISIATIVA do dia 13 - 1 - 1954)

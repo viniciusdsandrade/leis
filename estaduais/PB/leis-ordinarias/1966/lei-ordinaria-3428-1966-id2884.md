@@ -25,7 +25,7 @@ baixado_em: 2026-10-13
 
 **Art. 3º** - O Governador do Estado, no prazo improrrogável de 30 (trinta) dias contados da publicação desta Lei, nomeará uma Comissão composta de representantes da Secretaria das Finanças, Secretaria da Agricultura, Indústria e Comércio e do Departamento de Assistência ao Cooperativismo, para pro ceder à liquidação da Caixa de Crédito Mobiliário da Paraíba.
 
-**Art. 40** - Esta lei entrará em vigor, na data de sua publica
+**Art. 4º** - Esta lei entrará em vigor, na data de sua publica
 
 I PALICADO NO D. OFICIAL DESTA DATA …/ 166
 

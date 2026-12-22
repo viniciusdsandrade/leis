@@ -21,11 +21,11 @@ LEI N.° 2.986 , de 12 de de 1963 Março Cria a Secretaria de Estado dos Negocio
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - É criada a Secretaria de Estado dos Negó - cios da Administração, com as finalidades estabelecidas na presente
+**Art. 1º** - É criada a Secretaria de Estado dos Negó - cios da Administração, com as finalidades estabelecidas na presente
 
 Lei e considerada órgão auxiliar da Chefia do Poder Executivo.
 
-**Art. 20** - A Secretaria de Estado dos Negócios da Admi nistração sera dirigida por um Secretário de Estado com as responsa bilidades e prerrogativas estabelecidas pela Secção IV, do Capítulo III, da Constituição do Estado da Paraíba.
+**Art. 2º** - A Secretaria de Estado dos Negócios da Admi nistração sera dirigida por um Secretário de Estado com as responsa bilidades e prerrogativas estabelecidas pela Secção IV, do Capítulo III, da Constituição do Estado da Paraíba.
 
 **Parágrafo único** - Fica criado, no Quadro Permanen t e do Estado, mais um cargo de Secretário de Estado, Padrão "2-7", 1s0. lado, de provimento em Comissão.
 
@@ -55,10 +55,10 @@ h) Colaborar com a Secretaria de Planejamento, Coordena ção e Contrôle e com 
 
 Art. 4e - Ficam subordinados à Secretaria de Estad o dos Negócios da Administração o Departamento do Serviço Público e o Montepio do Estado da Paraíba.
 
-**Art. 58** - A Secretaria de Estado dos Negócios da Administração gozará de autonomia para contratar, dentro de suas disponibilidades financeiras, técnicos em administração, para presta - rem serviços especializados, em regime de tempo integral ou parcial, os quais ficarão sujeitos às noras da legislação trabalhista.
+**Art. 5º** - A Secretaria de Estado dos Negócios da Administração gozará de autonomia para contratar, dentro de suas disponibilidades financeiras, técnicos em administração, para presta - rem serviços especializados, em regime de tempo integral ou parcial, os quais ficarão sujeitos às noras da legislação trabalhista.
 
-**Art. 68** - O Poder Executivo fica autorizado a abrir créditos adicionais até à importância de 3 5.000.000,00 (cinco ml - Ihões de cruzeiros), com vigência em dois exercícios, para atender às despesas com a implantação do novo órgão e seu funcionamento no corrente ano•
+**Art. 6º** - O Poder Executivo fica autorizado a abrir créditos adicionais até à importância de 3 5.000.000,00 (cinco ml - Ihões de cruzeiros), com vigência em dois exercícios, para atender às despesas com a implantação do novo órgão e seu funcionamento no corrente ano•
 
-**Art. 72** - Dentro de sessenta (60) dias, a partir da publicação da presente Lei, o Poder Executivo baixará decreto regulamentando os seus dispositivos.
+**Art. 7º** - Dentro de sessenta (60) dias, a partir da publicação da presente Lei, o Poder Executivo baixará decreto regulamentando os seus dispositivos.
 
-**Art. 80** - Esta Lei vigo rará a partir de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 12 de Março de 1963; 750 da Proclamação da República. confordine
+**Art. 8º** - Esta Lei vigo rará a partir de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 12 de Março de 1963; 750 da Proclamação da República. confordine

@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Poder Executivo autorizado a elevar para C$1.000,00(hum mil cruzeiros) a pensão mensal concedida pela Lei nº 1.816, de 7 de Janeiro de 1958, a D. Clotilde Alves da Silva, viúva do ex-servidor José Alves da Silva.
 
-**Art. 22** - Para cumprimento da presente lei, no corrente exercício, fica igualmente o Govêrno do Estado autorizado a abrir pela Secretaria das Finanças, o crédito especial de ($2.000,00( dois mil cruzeiros).
+**Art. 2º** - Para cumprimento da presente lei, no corrente exercício, fica igualmente o Govêrno do Estado autorizado a abrir pela Secretaria das Finanças, o crédito especial de ($2.000,00( dois mil cruzeiros).
 
 **Art. 3º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em Joao Pesso, 24 de outubro de 1961; 72ª da Proclamação da República.
 

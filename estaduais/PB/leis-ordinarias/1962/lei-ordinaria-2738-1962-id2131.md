@@ -21,8 +21,8 @@ LEI N. 2.738 , de 2 de Janeiro de 1962 Cria o Grupo Escolar de Pir- piri, no mun
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo, decreta e eu sanciono a seguinte Lei :
 
-**Art. 18** - Fica criado o Grupo Escolar de Pirpiri, distrito de Guarabira.
+**Art. 1º** - Fica criado o Grupo Escolar de Pirpiri, distrito de Guarabira.
 
-**Art. 22** - Para a construção do referido Grupo Escolar fica aberto pela Secretaria de Educaçao e Cultura o cré dito especial de G$300.000,00.
+**Art. 2º** - Para a construção do referido Grupo Escolar fica aberto pela Secretaria de Educaçao e Cultura o cré dito especial de G$300.000,00.
 
 **Art. 3º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Eatado da Paraíba, em Joao Pessoa, 2 de Janeiro de 1962; 73º da Proclamaçao da Repúbli ca. Leand

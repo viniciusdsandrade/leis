@@ -21,7 +21,7 @@ LEI COMPLEMENTAR N° 2 , DE 24 DE DEZEMBRO DE Reorganiza o Plano de Classificaç
 
 O GOVERNADOR DO ESTADODE RONDÔNIA Faço saber que a Assembleia Legislativa decreta e eu sanciono a se guinte Lei: TITULO I Do Plano de Classificação de Cargos e Empregos CAPITULO I Disposições Preliminares
 
-**Art. 10** E reorganizado, nos termos das disposições que seguem, o Plano de Classificação de Cargos e Empre gos instituído pelo Decreto-lei 23, de 25 de agosto de 1982. O Plano de Classificação de Cargos
+**Art. 1º** E reorganizado, nos termos das disposições que seguem, o Plano de Classificação de Cargos e Empre gos instituído pelo Decreto-lei 23, de 25 de agosto de 1982. O Plano de Classificação de Cargos
 
 Art. 2°
 
@@ -85,7 +85,7 @@ XIX - Tabela - é o conjunto de empregos de qualquer tipo sob regime da Legisla�
 
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA fls.4 Os Funcionários Públicos Civis do
 
-**Art. 49** Poder Executivo reger-se-ão por disposições estatutárias.
+**Art. 4º** Poder Executivo reger-se-ão por disposições estatutárias.
 
 **Art. 5º** A primeira investidura em cargo do Quadro Permanente do Serviço Público Civil do Poder Executivo far-se-á sempre na referência inicial das classes iniciais das res pectivas categorias funcionais.
 

@@ -19,12 +19,12 @@ GOVERNO DA PARAIBA de 19 59 LEl N. 2.172 de 14 de Outubro Fica o Govêrno do Dot
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Tei:
 
-**Art. 19** - Fica elevada de C) 200.000,00 (duzentos mil cruzeiros) para ta 300.000,00 (trezentos mil cruzeiros), a subvenção anual concedida A Escola do Serviço Social da Paraíba.
+**Art. 1º** - Fica elevada de C) 200.000,00 (duzentos mil cruzeiros) para ta 300.000,00 (trezentos mil cruzeiros), a subvenção anual concedida A Escola do Serviço Social da Paraíba.
 
 **Art. 2º** - Fica o Poder Executivo autorizado a abrir o crédito especial na importância de 0$ 100.000,00 (cem mil cruzeiros), para ocorrer ao pagamento correspondente ao exercício de 1959.
 
-**Art. 38** - A referida subvenção deverá constar dos fu turos orgamentos.
+**Art. 3º** - A referida subvenção deverá constar dos fu turos orgamentos.
 
-**Art. 42** - Ista Lei entrará em vigor na data de sua rublicação, revogadas as disposições em contrário. em João Fes Palácio do Governo do Vetado da Paraiba de outubro de 1959; 712 da Proclamação da República. soa, 14 edio
+**Art. 4º** - Ista Lei entrará em vigor na data de sua rublicação, revogadas as disposições em contrário. em João Fes Palácio do Governo do Vetado da Paraiba de outubro de 1959; 712 da Proclamação da República. soa, 14 edio
 
 D. O. ADO PUBI Fm 16/ 10 1959

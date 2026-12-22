@@ -19,12 +19,12 @@ GOVÊRNO DA PARAÍBA 1.E1 N. 1.022, de 14 de de 19 54 janeiro Fixa, auxilio para
 
 O Governador do Estado da Paralba; Faço saber que o Poder Legislativo decreta e eu sanciono a presente Lei:
 
-**Art. 18** - O Govêrno do Estado auxiliará men - salmente com a quantia de ) 600,00 (seiscentos cruzeiros) o ex precinha José Antônio de Silva, enquanto perdurar o seu internamento no Hospital "Clementino Praga", desta Capital.
+**Art. 1º** - O Govêrno do Estado auxiliará men - salmente com a quantia de ) 600,00 (seiscentos cruzeiros) o ex precinha José Antônio de Silva, enquanto perdurar o seu internamento no Hospital "Clementino Praga", desta Capital.
 
-**Art. 22** - Pare ocorrer, no corrente ano, às despesas oriundas deste Lei, fica aberto ao Departamento do Ser viço Social, o crédito especial de ?) 2.400,0O (dois mil e quatrocentos cruzeiros) à verba 5 - Códico 8294 - Previdência e Assistência Social: 51 - Contribuições e Auxílios.
+**Art. 2º** - Pare ocorrer, no corrente ano, às despesas oriundas deste Lei, fica aberto ao Departamento do Ser viço Social, o crédito especial de ?) 2.400,0O (dois mil e quatrocentos cruzeiros) à verba 5 - Códico 8294 - Previdência e Assistência Social: 51 - Contribuições e Auxílios.
 
-**Art. 32** - O auxilio será entregue mensalmente diretamente ao honeficiado ou a percoa por êle devidamente cre denciada
+**Art. 3º** - O auxilio será entregue mensalmente diretamente ao honeficiado ou a percoa por êle devidamente cre denciada
 
-**Art. 48** - Esta Lei entrará em vigor no dia 18 de setembro de 1953, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Persoa, 1! de janeiro de 1954; 668 da Proclamação da República. Jono Temade de ling
+**Art. 4º** - Esta Lei entrará em vigor no dia 18 de setembro de 1953, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Persoa, 1! de janeiro de 1954; 668 da Proclamação da República. Jono Temade de ling
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVERTO, 16-Janeiro-1954

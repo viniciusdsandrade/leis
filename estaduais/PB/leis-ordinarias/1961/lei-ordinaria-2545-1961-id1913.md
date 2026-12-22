@@ -21,11 +21,11 @@ LEI N. 2.545 de 8 de Novembro Reconhece de utilidade pú blica, subrenciona e d�
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica reconhecida de utilidade pública a Sociedade de Assistência Dentária à Materidade e à Infância, de Ante - nor Navarro.
+**Art. 1º** - Fica reconhecida de utilidade pública a Sociedade de Assistência Dentária à Materidade e à Infância, de Ante - nor Navarro.
 
-**Art. 28** - O Chefe do Executivo fica autorizado a conce - der uma subvenção anual de 0$ 48.000,00 (quarenta e oito mil cru - zeiros) à referida sociedade, obrigando-se esta a fazer relatório e prestações de contas da aplicação recebida do Estado, condição in dispensável para o pagamento dos exercícios subsequentes.
+**Art. 2º** - O Chefe do Executivo fica autorizado a conce - der uma subvenção anual de 0$ 48.000,00 (quarenta e oito mil cru - zeiros) à referida sociedade, obrigando-se esta a fazer relatório e prestações de contas da aplicação recebida do Estado, condição in dispensável para o pagamento dos exercícios subsequentes.
 
-**Art. 38** - A quantia expressa no artigo anterior deverá ser debitada na verba especificada da dotação orçamentária própria da Secretaria de Saúde, e referente ao próximo exercício.
+**Art. 3º** - A quantia expressa no artigo anterior deverá ser debitada na verba especificada da dotação orçamentária própria da Secretaria de Saúde, e referente ao próximo exercício.
 
 Art. 4ª - Esta Lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de novembro de 1961; 728 da Proclamação da Regública
 

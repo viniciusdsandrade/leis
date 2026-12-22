@@ -21,7 +21,7 @@ O Presidente da ASSEMBLEIA LEGISLATIVA faz saber que o Doder Legislativo decreta
 
 **Art. 1°** - Fica instituída Comissão Especial Pró Constituinte com a finalidade de elaborar sugestões para envio à futura : Assembléia Nacional Constituinte.
 
-**Art. 29** - A Comissão será composta por 5 (cinco) membros, terá a duração de 90 (noventa) dias, podendo ser prorrogada, poden - do se raunir dentro ou Pora das dependências desta Casa, com pode - res para:
+**Art. 2º** - A Comissão será composta por 5 (cinco) membros, terá a duração de 90 (noventa) dias, podendo ser prorrogada, poden - do se raunir dentro ou Pora das dependências desta Casa, com pode - res para:
 
 I-convidar especialistas para conferências e/ou seminários II¿convidar associações, organizações populares, esco las, sindicatos
 

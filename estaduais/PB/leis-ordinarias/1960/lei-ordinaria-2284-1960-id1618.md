@@ -21,11 +21,11 @@ LEI N. 2.284 de 5 de Autoriza o Poder Executivo a conceder auxílio aos Sindicat
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Lei:
 
-**Art. 12** - Fica o Poder Ixecutivo autorizado a conce - der um auxílio de a 1.000.000,00 (hum milhão de cruzeiros) aos Sindicatos Reunidos dos Trabalhadores de Campina Grande.
+**Art. 1º** - Fica o Poder Ixecutivo autorizado a conce - der um auxílio de a 1.000.000,00 (hum milhão de cruzeiros) aos Sindicatos Reunidos dos Trabalhadores de Campina Grande.
 
 Art. 2ª - Para ocorrer ao disposto no artigo 12 fica o Poder Ixecutivo autorizado a abrir o crédito especial necessário.
 
-**Art. 39** - Revogadas as disposições em contrário, esta
+**Art. 3º** - Revogadas as disposições em contrário, esta
 
 Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pes- de Dezembro de 1960, 72º da Proclamação da República. soa, 5 Pai temos f de fama
 

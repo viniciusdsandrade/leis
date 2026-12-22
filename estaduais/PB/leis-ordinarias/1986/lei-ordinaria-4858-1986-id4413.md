@@ -47,7 +47,7 @@ Decretos de n° 10.602, de 27 de fevereiro de 1985; de n° 11.074, de 21 de nove
 
 **§ 49** - Não serão admitidas retificações contra tuais que impliquem em cometer ao servidor atribuições diversas das que esteja exercendo de fato ou para cujo desempenho não possua a escolaridade exigida por lei.
 
-**Art. 49** - Os termos desta Lei são extensivos situa aos servidores que se encontrem, atualmente, nas seguintes ções;
+**Art. 4º** - Os termos desta Lei são extensivos situa aos servidores que se encontrem, atualmente, nas seguintes ções;
 
 I - sob contrato de emergência;
 
@@ -65,16 +65,16 @@ VI - as disposições previstas nesta Lei, aplicam-se, no que couber, aos servid
 
 Parágrafo Único - Em qualquer caso, a regularização das situações previstas nesta Lei será feita mediante prévia e rigo rosa avaliação de desempenho de servidor, a cargo da Secretaria Administração, através das Comissões Especiais de Enquadramento.
 
-**Art. 59** - Os servidores amparados por esta Lei, uma ou vez manifestada a opção ou deferido o pedido de enquadramento transposição, não poderão volver à situação funcional anterior.
+**Art. 5º** - Os servidores amparados por esta Lei, uma ou vez manifestada a opção ou deferido o pedido de enquadramento transposição, não poderão volver à situação funcional anterior.
 
-**Art. 69** - Ficam prorrogados até 31 de dezembro 1986, os prazos a que se referem o artigo 19, da Lei n° 4.716, de 25
+**Art. 6º** - Ficam prorrogados até 31 de dezembro 1986, os prazos a que se referem o artigo 19, da Lei n° 4.716, de 25
 
 de junho de 1985 e o artigo 19 da Lei n° 4.585, de 14 de março 1984.
 
-**Art. 78** - Regulamento do Executivo disporá sobre a situação dos servidores remanescentes não integrados ao Plano de Car gos e Funções, aos quais poder-se-ão aplicar as disposições cabíveis da Seção V, do Capítulo IV, da Lei Complementar n° 25, de 19 de de zembro de 1981.
+**Art. 7º** - Regulamento do Executivo disporá sobre a situação dos servidores remanescentes não integrados ao Plano de Car gos e Funções, aos quais poder-se-ão aplicar as disposições cabíveis da Seção V, do Capítulo IV, da Lei Complementar n° 25, de 19 de de zembro de 1981.
 
-**Art. 89** - Esta Lei entra em vigor na data de sua pu jurídi blicação e abrange os atos que tenham produzido os efeitos cos nela previsto.
+**Art. 8º** - Esta Lei entra em vigor na data de sua pu jurídi blicação e abrange os atos que tenham produzido os efeitos cos nela previsto.
 
 Fls. 04
 
-**Art. 99** - Revogam-se as disposições em contrário. João PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em de outubro de 1986; 989 da Proclamação da República. Pessoa, 09 ure MILTON BEZERRA CABRAL GOVERNADOR Carlos Alberto Pinto Mangueira Secretário da Administração
+**Art. 9º** - Revogam-se as disposições em contrário. João PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em de outubro de 1986; 989 da Proclamação da República. Pessoa, 09 ure MILTON BEZERRA CABRAL GOVERNADOR Carlos Alberto Pinto Mangueira Secretário da Administração

@@ -23,11 +23,11 @@ Reconhece de Utilidade Pública a Associação Comunitár ia dos Moradores da Im
 
 O GOVERNADOR DO ESTADO DA PARA1BA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 19** - Fica reconhecid a de Utilidade Pública a Associaçã o Comunitár ia dos Moradores da Imaculada Conceição A.C.M.I.C ., com sede e foro na cidade de Bayeux - Paraíba.
+**Art. 1º** - Fica reconhecid a de Utilidade Pública a Associaçã o Comunitár ia dos Moradores da Imaculada Conceição A.C.M.I.C ., com sede e foro na cidade de Bayeux - Paraíba.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publicaçã o.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicaçã o.
 
-**Art. 39** - Revogam-s e as disposiçõ es em contrário .
+**Art. 3º** - Revogam-s e as disposiçõ es em contrário .
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 22 de abril de 1994; 1069 da Proclamaç ão da República .
 

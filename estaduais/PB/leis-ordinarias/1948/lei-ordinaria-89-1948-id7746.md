@@ -27,7 +27,7 @@ I - de @ 12.000,00, destinadas à "Escola de Música Antenor Navarro", à "Socie
 
 II - de @$ 6.000,00, destinadas ao "Colégio I- maculada Conceição" e à "Escola Normal Regional Padre D1 - niz", na cidade de Itaporanga e à Assistência Social dos Trabalhadores Sindicalizados", na cidade de João Pessoa.
 
-**Art. 29** - Ficam elevadas as atuais subvenções conferidas ao "Orfanato S. José", da cidade de Princeza I- sabel; "Ginásio da Escola Normal Regional Nossa Senhora do Rosário", da cidade de Alagoa Frande; "Escola Normal Ru - ral S. José", da cidade de Sousa; "'Instituto S. Jose" e
+**Art. 2º** - Ficam elevadas as atuais subvenções conferidas ao "Orfanato S. José", da cidade de Princeza I- sabel; "Ginásio da Escola Normal Regional Nossa Senhora do Rosário", da cidade de Alagoa Frande; "Escola Normal Ru - ral S. José", da cidade de Sousa; "'Instituto S. Jose" e
 
 Publicado no dia 11 de agosto de 1948, no DIÁRIO OFICIAL DO ESTADO secretaria de coreno, p ASOStO 0819 40 SECKETARIO
 

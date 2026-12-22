@@ -21,21 +21,21 @@ LEI N.º 3.375 , de 10 de Dezembro de 19 65 Institui o Quadro Especial do Colég
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 18** - Fica criado o Quadro Especial do Colégio Estadual de João Pessoa, constituido de cargos isolados, de provimento efetivo, classifica dos na forma do anexo II, observados, quanto ao nível de retribuição, a escala especial de símbolos e valores mensais, constante do anexo I.
+**Art. 1º** - Fica criado o Quadro Especial do Colégio Estadual de João Pessoa, constituido de cargos isolados, de provimento efetivo, classifica dos na forma do anexo II, observados, quanto ao nível de retribuição, a escala especial de símbolos e valores mensais, constante do anexo I.
 
 **Parágrafo único** - la Anexos I e II, a que alude este artigo , ficam fazendo parte integrante da presente Lei.
 
 **Art. 2º** - Os cargos de Diretor e Vice-Diretor permanecem con - forme determina a Lei n° 3.218, de 24 de novembro de 1964.
 
-**Art. 38** - Os cargos de Professor Catedrático e as funções de Professor contratado, permanecem conforme determinam as leis n°s. 3.347 , de 21.6.1965 e 3.353, de 30.7.1965.
+**Art. 3º** - Os cargos de Professor Catedrático e as funções de Professor contratado, permanecem conforme determinam as leis n°s. 3.347 , de 21.6.1965 e 3.353, de 30.7.1965.
 
-**Art. 49** - Passa a denominar-se "Professor do Ensino Médio" os atuais "Professores Catedráticos", ... (VETADO)
+**Art. 4º** - Passa a denominar-se "Professor do Ensino Médio" os atuais "Professores Catedráticos", ... (VETADO)
 
 **Art. 5°** - ... (VETADO)
 
-**Art. 68** - ... (VETADO)
+**Art. 6º** - ... (VETADO)
 
-**Art. 79** - Os atuais cargos e funções lotados no Colégio Esta-
+**Art. 7º** - Os atuais cargos e funções lotados no Colégio Esta-
 
 12 12 Rep. em: 31.3.66
 
@@ -47,9 +47,9 @@ GOVÊRNO DA PARAIBA - 2- dual de João Pessoa, bem como os atuais servidores de 
 
 **§ 4º** - Una vez publicado o Decreto de enquadramento, o órgão competente da Secretaria de Estado da Administração Geral fará a apostila decla ratória da classificação nos títulos dos servidores nominalmente relacionados , dentro do prazo de trinta (30) dias.
 
-**Art. 82** - O servidor aposentado terá apostilado o seu título ou portaria, considerando o cargo ou a função constante de um e de outro.
+**Art. 8º** - O servidor aposentado terá apostilado o seu título ou portaria, considerando o cargo ou a função constante de um e de outro.
 
-**Art. 98** - O pessoal admitido em regine de "pro-labore" ser á aproveitado como contratado com salário de @$ 60.000 (sessenta mil cruzeiros), de acôrdo com o anexo III, a partir de 31 de janeiro de 1966, obedecidas as disposições da Emenda Constitucional nº 15.
+**Art. 9º** - O pessoal admitido em regine de "pro-labore" ser á aproveitado como contratado com salário de @$ 60.000 (sessenta mil cruzeiros), de acôrdo com o anexo III, a partir de 31 de janeiro de 1966, obedecidas as disposições da Emenda Constitucional nº 15.
 
 **Art. 10** - Ficam extintas as funções gratificadas de Porteiro e Sub-Secretário.
 

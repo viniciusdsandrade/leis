@@ -21,9 +21,9 @@ LEI N.º 3.658 , de 24 de maio de 19 71 Concede pensão a viúva do ex-intervent
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - E o Poder Executivo autorizado a conceder a Judith Caruso Gomes da Silva, viúva do Dr. José Gomes da Silva, ex-interventor federal da Paraíba, pensão mensal de Cr$ 400,00 (qua trocentos cruzeiros).
+**Art. 1º** - E o Poder Executivo autorizado a conceder a Judith Caruso Gomes da Silva, viúva do Dr. José Gomes da Silva, ex-interventor federal da Paraíba, pensão mensal de Cr$ 400,00 (qua trocentos cruzeiros).
 
-**Art. 22** - A despesa decorrente desta lei correrá à conta das dotações orçamentárias normais.
+**Art. 2º** - A despesa decorrente desta lei correrá à conta das dotações orçamentárias normais.
 
 **Art. 3º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Falácio do Govêrno do Estado da Paraíba, en João de maio Pessoa, 24 de 1971; 83º da Proclanação da República.
 

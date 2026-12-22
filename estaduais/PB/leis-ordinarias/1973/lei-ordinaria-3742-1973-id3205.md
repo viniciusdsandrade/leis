@@ -21,11 +21,11 @@ LEI N.° 3.742 , de 26 de de 1973 dezembro Substitud as Tabelas anexas à Lei n�
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 12** - As Taxas de Fiscalização e de Utilização de Serviços Públicos instituídas pela lei n° 3.515, de 28 de dezem bro de 1967, passam a ser cobradas de conformidade com as Tabelas "A" e "B'#' anexas a esta Lei.
+**Art. 1º** - As Taxas de Fiscalização e de Utilização de Serviços Públicos instituídas pela lei n° 3.515, de 28 de dezem bro de 1967, passam a ser cobradas de conformidade com as Tabelas "A" e "B'#' anexas a esta Lei.
 
-**Art. 22** - A Taxa de Utilização de Serviços sobre Prevenção e Extinção de Incêndios poderá, mediante convênio, ser arrecadada pelas Prefeituras Municipais.
+**Art. 2º** - A Taxa de Utilização de Serviços sobre Prevenção e Extinção de Incêndios poderá, mediante convênio, ser arrecadada pelas Prefeituras Municipais.
 
-**Art. 38** - Revogadas as disposições em contrário, es ta lei entrará em vigor a partir de 12 de janeiro de 1974. Palácio do Governo do Estado da Paraíba, em João Pessoa, 26 de dezembro de 1973; 85º da Proclamação da República.
+**Art. 3º** - Revogadas as disposições em contrário, es ta lei entrará em vigor a partir de 12 de janeiro de 1974. Palácio do Governo do Estado da Paraíba, em João Pessoa, 26 de dezembro de 1973; 85º da Proclamação da República.
 
 INO D. OFICIAL DESTA DATA :281 12 11273 Regin
 

@@ -33,7 +33,7 @@ IX - Diretoria do Serviço de Classificação de Algodão 8513 - Material de Con
 
 2 - Combustivel e lubrificantes .. 32:660$000
 
-**Art. 22** - E' aberto o crédito suplementar de 32:660$000, assim distribuido:
+**Art. 2º** - E' aberto o crédito suplementar de 32:660$000, assim distribuido:
 
 E OBRAS PÚBLICAS
 
@@ -41,4 +41,4 @@ II - Diretoria de Viação e Obras Públicas 8801 - Pessoal Variavel 1 - Pessoal
 
 obras .. 32:660$00łął
 
-**Art. 32** - Revogam-se as disposições em contrário. JOÃO PESSOA, 29 de dezembro de 1941, 530 da Proclamação da Republica. вирваніт PUBLICADO NO ÓRGÃO OFICIAL DESTA DATA. SECRETARIA DA INTUZVENTORIA PORRAL, /30-Dezembro-1941
+**Art. 3º** - Revogam-se as disposições em contrário. JOÃO PESSOA, 29 de dezembro de 1941, 530 da Proclamação da Republica. вирваніт PUBLICADO NO ÓRGÃO OFICIAL DESTA DATA. SECRETARIA DA INTUZVENTORIA PORRAL, /30-Dezembro-1941

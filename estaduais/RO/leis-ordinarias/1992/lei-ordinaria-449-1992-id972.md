@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 449, de 23 de dezembro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA
 
 LEI NQ 449 f DE 23 DE DEZEMBRO DE 1992
@@ -21,7 +23,7 @@ Autoriza o Poder Executivo a alienar, mediante doação, bem imóvel do Estado d
 
 0 GOVERNADOR DO ESTADO DE RONDÔNIA , faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-Art. 1Q - Fica o Poder Executivo au torizado a alienar, mediante doação, bem imóvel do Estado de Rondo nia, em favor do Serviço de Apoio às Micro e Pequenas Empresas de Rondônia-SEBRAE/RO.
+Art. 1º - Fica o Poder Executivo au torizado a alienar, mediante doação, bem imóvel do Estado de Rondo nia, em favor do Serviço de Apoio às Micro e Pequenas Empresas de Rondônia-SEBRAE/RO.
 
 4 Art. 2Q - 0 bem imóvel de que o art. 19 desta Lei, situado na zona urbana de Porto Velho, no trata Se tor 01, Quadra 68, Lote 326, com área de 6.294,48m2 e perímetro de 326,65m, tem os seguintes limites e confrontações:
 
@@ -33,7 +35,7 @@ III - leste: Rua Campos Sales;
 
 IV - oeste: Rua Júlio de Castilho.
 
-**Art. 39** - A doação será efetuada sob a condição de ser o referido bem, utilizado exclusivamente para a tender a necessidade e o interesse público, ficando revertido ao patrimônio do Estado, em caso de desvio da finalidade de sua utili
+**Art. 3º** - A doação será efetuada sob a condição de ser o referido bem, utilizado exclusivamente para a tender a necessidade e o interesse público, ficando revertido ao patrimônio do Estado, em caso de desvio da finalidade de sua utili
 
 #! •v-
 
@@ -45,11 +47,11 @@ GOVERNO DO ESTADO DE RONDÔNIA 02
 
 zaçao.
 
-**Art. 49** - a Procuradoria Geral do Es tado adotará as medidas necessárias ao cumprimento da presente Lei, no que se refere â transferência do respectivo imóvel perante os Cartórios competentes.
+**Art. 4º** - a Procuradoria Geral do Es tado adotará as medidas necessárias ao cumprimento da presente Lei, no que se refere â transferência do respectivo imóvel perante os Cartórios competentes.
 
-Art. 5Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 5º - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 69** - Revogam-se as disposições em contrário.
+**Art. 6º** - Revogam-se as disposições em contrário.
 
 Palácio do Governo do Estado de Ron dônia, em 23 de dezembro de 1992, 1049 da República.
 

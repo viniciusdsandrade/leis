@@ -31,7 +31,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 3º** - A Secretaria de Segurança Pública encaminhará, ao C.onselho Estadual dos Direitos da Mulher, rélatórios mensais sobre a violência contra a mulher.
 
-**Art. 40** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 5º** - Revogam-se as disposiçõeS em contrário.
 

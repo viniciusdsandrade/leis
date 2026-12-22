@@ -27,6 +27,6 @@ O Governador do Estado de Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 3º** - Fica o Chefe do Executivo autorizado a abrir o crédito necessario ao cumprimento da presente Lei.
 
-**Art. 42** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - soa, 29 de Dezembro de 1958, 70º da Proclamação da República. EI
+**Art. 4º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - soa, 29 de Dezembro de 1958, 70º da Proclamação da República. EI
 
 PUBLICADO NO L.U. DESTA DATA Em 3 / 1 / 1959.

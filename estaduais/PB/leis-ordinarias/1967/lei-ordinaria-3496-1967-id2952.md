@@ -21,7 +21,7 @@ LEI N° 3,400, , de 21 de de 1967 outubro Autoriza o Poder Executivo a garantir 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado a garantir, solida riamente, as obrigaçõos a sorem contraídas pela sociedade de economia mista SANEAMENTO DA CAPITAL S/¡ (SANECAP), por fórça do contrato de abertura de crédito a ser fimado com o BANCO DO NORDESTE DO BRASIL S/A (BNB), para execução do pro jeto de ampliação dos serviços de abastecimento dágua da cidade de João Possoa, Capital do Estado.
+**Art. 1º** - Fica o Poder Executivo autorizado a garantir, solida riamente, as obrigaçõos a sorem contraídas pela sociedade de economia mista SANEAMENTO DA CAPITAL S/¡ (SANECAP), por fórça do contrato de abertura de crédito a ser fimado com o BANCO DO NORDESTE DO BRASIL S/A (BNB), para execução do pro jeto de ampliação dos serviços de abastecimento dágua da cidade de João Possoa, Capital do Estado.
 
 **§ 18** - O empréstimo de que trata éste artigo compreende a par- cola de NCR$ 1.338.700,00 (hun milhão, oitocentos e trinta e oito mi1 e setecon tos cruzeiros novos), oriunda de rocursos próprios do BNB, e a parcola de US$ . 2.225.000,00 (dois milhões, duzentos e vinte e cinco mil dólares), oriunda de reempróstimo, pelo BNB, de rocursos que obtevo junto ao BANCO INTERMERICANO DE DESEIVOLVIMENTO (BID).
 

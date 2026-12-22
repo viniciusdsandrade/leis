@@ -25,4 +25,4 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - Fica aberto o crédito especial de Cr$... 3.000,00 (três mil cruzeiros) para cumprimento do disposto na presente Lei, no exercício corrente.
 
-**Art. 30** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João de 1978; 909 da Proclamação da Repú - Pessoa, 05 de dezembro blica. Pereio Seto GOVERNADOR ( Luiz Alberto Moreira Coutinho )
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João de 1978; 909 da Proclamação da Repú - Pessoa, 05 de dezembro blica. Pereio Seto GOVERNADOR ( Luiz Alberto Moreira Coutinho )

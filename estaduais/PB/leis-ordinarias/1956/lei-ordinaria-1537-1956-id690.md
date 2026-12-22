@@ -19,6 +19,6 @@ ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb. SEI X° 1,557, DE 25
 
 O Presidente da Assembléia faz saber que o Poder Lo- gislativo do Estado decreta e promulga a seguinte Leis
 
-**Art. 18** - Fica o Governo do Betado autorizado a abrir pela Secretaria de Saúde e Assistência Social, o crédito especial de 6 200,000,00 (duzentos mil cruzeiros), para a construção do Póg to de Saúde da cidade de Bonito de Santa Fé.
+**Art. 1º** - Fica o Governo do Betado autorizado a abrir pela Secretaria de Saúde e Assistência Social, o crédito especial de 6 200,000,00 (duzentos mil cruzeiros), para a construção do Póg to de Saúde da cidade de Bonito de Santa Fé.
 
 **Art. 2°** - Esta lei entrará en vigor na data de sua pu blicação, revogadas as disposições en contrário. Paço da Assembléia Legislativa do Betado da Paraiba , en 25 de setembro de 1956. PRESIDENTE Seliz. 19 SECRETÁRIO Eduas enei 20 SECRETÁRIO MME.

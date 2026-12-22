@@ -23,6 +23,6 @@ Autoriza o Go vêrno do Estado a abrir crédito especial para o fim que menciona
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 19** - Fica o Poder Executivo autorizado a abrir, pela Secretaria da Agricultura, Indústria e Comércio, crédito especial até a impor tância de Cr$ 13.000.000,00 (treze milhões de cruzeiros), para os serviços de instalação, na cidade de Campina Grande, de um Parque de Exposição de Ani - mais, sendo que Cr$ 3.000.000, 00 (três milhões de cruzeiros) se destinarão à compra do terreno respectivo.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir, pela Secretaria da Agricultura, Indústria e Comércio, crédito especial até a impor tância de Cr$ 13.000.000,00 (treze milhões de cruzeiros), para os serviços de instalação, na cidade de Campina Grande, de um Parque de Exposição de Ani - mais, sendo que Cr$ 3.000.000, 00 (três milhões de cruzeiros) se destinarão à compra do terreno respectivo.
 
 **Art. 2°** - Esta Lei entrará em vigor na data de sua publi - cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 27 de Junho de 1963; 75° da Proclamação da República. 17cR

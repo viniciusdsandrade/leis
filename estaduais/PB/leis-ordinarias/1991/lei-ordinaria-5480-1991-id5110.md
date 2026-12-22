@@ -21,7 +21,7 @@ Dá nova redação aos incisos I e II, e ao parágrafo Único do art. 90 da Lei 
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 18** - Os incisos I e II e o parágrafo único do Art. 90 da Lei n° 5.122/89, passam a vigorar com a seguinte redação:
+**Art. 1º** - Os incisos I e II e o parágrafo único do Art. 90 da Lei n° 5.122/89, passam a vigorar com a seguinte redação:
 
 "Art. 90 - -••.
 

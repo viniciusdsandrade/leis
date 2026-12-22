@@ -23,7 +23,7 @@ Autoriza o Poder Executivo a garantir o lançamento de Letras Financeiras do Tes
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executivo autorizado a emitir Letras Financeiras do Tesouro do Estado da Paraíba - LFTPB, destinadas ao atendimento das operações de crédito por antecipação da receita orçamentária, ao giro da dívida estadual e ao financiamento de planos, programas, projetos e obras prioritárias, necessários ao desenvolvimento econômico e social do Estado.
+**Art. 1º** - Fica o Poder Executivo autorizado a emitir Letras Financeiras do Tesouro do Estado da Paraíba - LFTPB, destinadas ao atendimento das operações de crédito por antecipação da receita orçamentária, ao giro da dívida estadual e ao financiamento de planos, programas, projetos e obras prioritárias, necessários ao desenvolvimento econômico e social do Estado.
 
 **Parágrafo único** - As letras a que se refere este artigo terão as seguintes características:
 
@@ -35,7 +35,7 @@ III - modalidade: nominativa-transferível; IV rendimento: idêntico ao da Letra
 
 V - resgate: pelo valor nominal, acrescido do respectivo rendimento.
 
-**Art. 29** - As condições de emissão, colocação e resgate,
+**Art. 2º** - As condições de emissão, colocação e resgate,
 
 .PUBUCADO NO D. OFICIAL D:'.''iTA D:\ TA Em\_!!\_3i (\_A.e{\_ \_\_ / 19 \_\_\_~ GABINETE Cl•J;.V~~
 
@@ -43,11 +43,11 @@ V - resgate: pelo valor nominal, acrescido do respectivo rendimento.
 
 das Letras referidas no artigo anterior serão fixadas pelo Poder Executivo, observada a legislação federal pertinente.
 
-**Art. 39** - O Poder Executivo fará incluir nas propostas orçamentária s anuais, dotações suficientes à cobertura das obri gações decorrentes da emissão dos titulos criados por esta Lei.
+**Art. 3º** - O Poder Executivo fará incluir nas propostas orçamentária s anuais, dotações suficientes à cobertura das obri gações decorrentes da emissão dos titulos criados por esta Lei.
 
-**Art. 49** - Esta Lei entra em vigor na data de sua pu- i:ilicação.
+**Art. 4º** - Esta Lei entra em vigor na data de sua pu- i:ilicação.
 
-**Art. 59** - Revogam-se as disposições em contrário.
+**Art. 5º** - Revogam-se as disposições em contrário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de janeiro de 1989; 1019 da Proclamação da República.
 

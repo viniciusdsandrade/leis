@@ -21,8 +21,8 @@ LEI N. 2.783 , de 7 de fevereiro de 19 62 Autoriza o Govêrno do Estado a abrir 
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a abrir pela Secretaria competente, o crédito especial da importân cia de Cr# 200.000,00 (duzentos mil cruzeiros) para ocorrer às des pesas com a reforma da Cadeia Pública da Cidade de Caiçara.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir pela Secretaria competente, o crédito especial da importân cia de Cr# 200.000,00 (duzentos mil cruzeiros) para ocorrer às des pesas com a reforma da Cadeia Pública da Cidade de Caiçara.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João Pessoa, 7 de fevereiro de 1962; 73ª da Proclamação da República. eai
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João Pessoa, 7 de fevereiro de 1962; 73ª da Proclamação da República. eai
 
 ' 62 8/ 2 SAI

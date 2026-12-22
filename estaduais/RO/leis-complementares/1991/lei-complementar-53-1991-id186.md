@@ -21,12 +21,12 @@ LEI COMPLEMENTAR N° 53 1991. Dispõe sobre a Gratificação de Representação 
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
 
-**Art. 10** - Fica instituída Gratificação de Representação, de 222% (duzentos e vinte e dois por cento), sobre o vencimento básico, aos ocupantes de cargos de Secretá rio de Estado e equivalentes, Secretário de Estado Adjunto e equivalentes.
+**Art. 1º** - Fica instituída Gratificação de Representação, de 222% (duzentos e vinte e dois por cento), sobre o vencimento básico, aos ocupantes de cargos de Secretá rio de Estado e equivalentes, Secretário de Estado Adjunto e equivalentes.
 
 **Art. 2º** - As despesas decorrentes da aplicação desta Lei Complementar correrão à conta de dotação orçamentária vigente.
 
 **Art. 3º** - Esta Lei Complementar entra rá em vigor a partir de lº de janeiro de 1992.
 
-**Art. 40** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondô de 1991, 103° da República nia, em 20 de dezembro OSWALDO PIANA FILHO Governador
+**Art. 4º** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondô de 1991, 103° da República nia, em 20 de dezembro OSWALDO PIANA FILHO Governador
 
 rº242/0do dia 231 124 9/ Oficiai Diário Pubicado

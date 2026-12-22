@@ -29,9 +29,9 @@ açõ es , Rea just a venc ime ntos , salá rios , grat ific pol ítl sold os, p
 
 rênc ias e g~ Art. lQ - Os níve is de venc ime ntos , refe s são reaj usta dos para os valo tific açõ es dos serv idor es púb lico s civi Lei. res con stan tes dos ANEXOS I a XIX , a esta do Esta do, có
 
-Art. 2Q - O venc imen to dos Proc urad ores Jurí dico s; dos Adv ogad os de digo SEJ- 301 a SEJ -303 , do Grup o Serv iços Def enso res Púb lico s, cód i Ofíc io, códi go SAJ -140 1.1 a 140 1.3; e dos idor es de Ass istê ncia Jud i gos SAJ -140 2.1 a SAJ -140 2.3, do Grup o Serv Tab ela únic a; e XXI , Tab ela§ ciár ia, são os con stan tes dos ANEXOS XX, 1 e 2, resp ecti vam ente . em 2.0 (doi s i~ Pará graf o únic o - Perm anec e inal tera da repr esen taçã o men sal dev ida teir os) sobr e o resp ecti vo venc imen to a os de Ofíc io. aos Proc urad ores do Esta do e aos Adv ogad dos serv ido
+Art. 2º - O venc imen to dos Proc urad ores Jurí dico s; dos Adv ogad os de digo SEJ- 301 a SEJ -303 , do Grup o Serv iços Def enso res Púb lico s, cód i Ofíc io, códi go SAJ -140 1.1 a 140 1.3; e dos idor es de Ass istê ncia Jud i gos SAJ -140 2.1 a SAJ -140 2.3, do Grup o Serv Tab ela únic a; e XXI , Tab ela§ ciár ia, são os con stan tes dos ANEXOS XX, 1 e 2, resp ecti vam ente . em 2.0 (doi s i~ Pará graf o únic o - Perm anec e inal tera da repr esen taçã o men sal dev ida teir os) sobr e o resp ecti vo venc imen to a os de Ofíc io. aos Proc urad ores do Esta do e aos Adv ogad dos serv ido
 
-Art. 3Q - Os valo res dos salá rios bási cos das Leis do Trab alho e dos res esta dua is regi dos pela Con soli daçã o serã o reaj usta dos de acor do vinc ulad os à Lei Com plem enta r no 25/8 1 com os segu inte s crit ério s:
+Art. 3º - Os valo res dos salá rios bási cos das Leis do Trab alho e dos res esta dua is regi dos pela Con soli daçã o serã o reaj usta dos de acor do vinc ulad os à Lei Com plem enta r no 25/8 1 com os segu inte s crit ério s:
 
 IUILICA Dó NO D. OFICIAL 1'' '',T I\ DA TA 1a \_Q \_9 ·1 . / / \_ \_ \_J 19 fl Clt.llNETE ' l vil
 
@@ -49,17 +49,17 @@ b) a parcela que exceder a NCz$ 64,00, com um acréscimo de 241,64% (duzentos e 
 
 **Parágrafo único** - Os Engenheiros, Arquitetos ' Agrônomos, Veterinários e Geólogos contratados pela CLT e os vin culados à Lei Complementar nQ 25/81 terão os salários básicos fixados em NCz$ 1.750,00 (hum mil, setecentos e cinquenta cruzados novos), nao se lhes aplicando, em consequência, os Índices estabe lecidos nos incisos I e II, deste artigo.
 
-Art. 4Q - t fixado em NCz$ 1.170,00 (hum mil cento e setenta cruzados novos) o valor do soldo do Coronel, sim bolo PM-14 - ativo ou inativo -, da Polícia Militar, obedecidos para os demais postos ou graduações os índices da Tabela de esca lonamento vertical da Lei nQ 4.975, de 17 de outubro de 1987, bem como o disposto no Parágrafo Único do Artigo 112, da Lei nQ 4.410, de 12 de agosto de 1982.
+Art. 4º - t fixado em NCz$ 1.170,00 (hum mil cento e setenta cruzados novos) o valor do soldo do Coronel, sim bolo PM-14 - ativo ou inativo -, da Polícia Militar, obedecidos para os demais postos ou graduações os índices da Tabela de esca lonamento vertical da Lei nQ 4.975, de 17 de outubro de 1987, bem como o disposto no Parágrafo Único do Artigo 112, da Lei nQ 4.410, de 12 de agosto de 1982.
 
-Art. 5Q - são reajustados em 160,19% (cento e sessenta inteiros e dezenove centêsimos por cento) :
+Art. 5º - são reajustados em 160,19% (cento e sessenta inteiros e dezenove centêsimos por cento) :
 
 I - O valor de cada cota percebida pelos servi dores da Secretaria das Finanças em razão da Lei nQ 3364/65;
 
 II - os valores das pensões pagas à conta do Te souro do Estado.
 
-Art. 6Q - t fixado em NCz$ 38,17 (trinta e oi to cruzados novos e dezessete centavos) o valor de cada cota do Auxílio-Família.
+Art. 6º - t fixado em NCz$ 38,17 (trinta e oi to cruzados novos e dezessete centavos) o valor de cada cota do Auxílio-Família.
 
-Art. 7Q - Respeitados os critérios de identida de de categoria ou a equivalência de funções, ou ambos, estabele cidos no Artigo 34 da Constituição do Estado, os proventos de ina tividade são reajustados nos mesmos percentuais conferidos aos
+Art. 7º - Respeitados os critérios de identida de de categoria ou a equivalência de funções, ou ambos, estabele cidos no Artigo 34 da Constituição do Estado, os proventos de ina tividade são reajustados nos mesmos percentuais conferidos aos
 
 Fls. 03 GOVER NO DO ESTADO DA PARAfB A
 
@@ -67,9 +67,9 @@ LEI NQ 5.189, de 07 de novem bro de 1989
 
 servid ores ativos .
 
-**Art. 80** - A gratif icaçã o de produ tivida de ins Compl e tituíd a pela Lei no 3.600 ;69, e art. 197, inciso V, da Lei Trib~ menta r nQ 39/85, devida aos integr antP.s do Grupo Ocupa cional se tacão, Arreca dação e Fisca lizaçã o - TAF-5 00 -, contin ua a reger- peE pelo art. 5Q, da Lei nQ 5.129, de 28 de marco de 1989, cujos e cin centu ais passam a vigor ar à razão de 0,225 (duzen tos e vinte orias co milési mos) e 0 1 3 (três décim os), da UFR-PB , para as categ o funcio nais AFMT-502 e TAF-5 01, respec tivam ente, aplica ndo-s e-lhe dispo sto no art. 10, desta Lei.
+**Art. 8º** - A gratif icaçã o de produ tivida de ins Compl e tituíd a pela Lei no 3.600 ;69, e art. 197, inciso V, da Lei Trib~ menta r nQ 39/85, devida aos integr antP.s do Grupo Ocupa cional se tacão, Arreca dação e Fisca lizaçã o - TAF-5 00 -, contin ua a reger- peE pelo art. 5Q, da Lei nQ 5.129, de 28 de marco de 1989, cujos e cin centu ais passam a vigor ar à razão de 0,225 (duzen tos e vinte orias co milési mos) e 0 1 3 (três décim os), da UFR-PB , para as categ o funcio nais AFMT-502 e TAF-5 01, respec tivam ente, aplica ndo-s e-lhe dispo sto no art. 10, desta Lei.
 
-Art. 9Q - Fica instit uído, a partir de lQ de ven janeir o de 1990, o reajus tamen to trime stral para os níveis de cime.n to, salári os, gratif icaçõ es, soldos e prove ntos dos servid o Direta res públic os - civis e milita res - da Admin istraçã o Direta , corres Desco ncentr ada e da Direta Desce ntrali zada, em perce ntual !ndicé ponde nte a 70% (seten ta por cento) da variaç ão acumu lada do Bra de Preço ao Consu midor (IPC), apurad o pela Funda ção Instit uto venha sileir o de Geogr afia e Estat ística (IBGE) - ou outro que lhe ante a subst ituir, verificada nos três (03) meses imedia tamen te riores , deduz idas as anteci paçõe s referi das no artigo 10. § lQ - Os reajus tamen tos trime strais obede ce
+Art. 9º - Fica instit uído, a partir de lQ de ven janeir o de 1990, o reajus tamen to trime stral para os níveis de cime.n to, salári os, gratif icaçõ es, soldos e prove ntos dos servid o Direta res públic os - civis e milita res - da Admin istraçã o Direta , corres Desco ncentr ada e da Direta Desce ntrali zada, em perce ntual !ndicé ponde nte a 70% (seten ta por cento) da variaç ão acumu lada do Bra de Preço ao Consu midor (IPC), apurad o pela Funda ção Instit uto venha sileir o de Geogr afia e Estat ística (IBGE) - ou outro que lhe ante a subst ituir, verificada nos três (03) meses imedia tamen te riores , deduz idas as anteci paçõe s referi das no artigo 10. § lQ - Os reajus tamen tos trime strais obede ce
 
 rão ainda , os limite s previs tos no art. 10. § 2Q - VETADO
 

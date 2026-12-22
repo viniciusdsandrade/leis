@@ -83,7 +83,7 @@ CAP!TULO II
 
 DOS QUADROS INTEGRANTES DO PC/TC
 
-Art. 3Q - O PC/TC é integrado pelos Quadros de Pessoal a seguir discriminados e referidos nas demais desta lei pelas respectivas siglas:
+Art. 3º - O PC/TC é integrado pelos Quadros de Pessoal a seguir discriminados e referidos nas demais desta lei pelas respectivas siglas:
 
 -4-
 
@@ -93,7 +93,7 @@ II - Quadro Suplementar de Pessoal (QS);
 
 III - Quadro de Servidores em Comissão (QC).
 
-Art. 4Q - As transformações e transposições de cargos relativas ao QS e ao QP são as discriminadas no Anexo IV a esta lei.
+Art. 4º - As transformações e transposições de cargos relativas ao QS e ao QP são as discriminadas no Anexo IV a esta lei.
 
 CAP!TULO III
 
@@ -107,17 +107,17 @@ II - os cargos de Sub-Procurador Geral e Procurador, da carreira de Ministério 
 
 III - os demais cargos discriminados, segundo grupos ocupacionais, classes, carreiras e atribuições na tabela e respectivas notas explicativas que constituem o Anexo I desta lei.
 
-Art. 6Q - O ingresso no cargo de Auditor, Procurador e nos cargos mencionados no inciso III do artigo anterior, dar se-á por nomeação, antecedida de aprovação em concurso público de provas ou de provas e títulos,na classe única de cargo isolado ou na classe inicial da carreira a que o cargo pertencer.
+Art. 6º - O ingresso no cargo de Auditor, Procurador e nos cargos mencionados no inciso III do artigo anterior, dar se-á por nomeação, antecedida de aprovação em concurso público de provas ou de provas e títulos,na classe única de cargo isolado ou na classe inicial da carreira a que o cargo pertencer.
 
-Art. 7Q - A carreira "Ministério Público junto ao Tribunal" é constituída pelos cargos de Procurador e Sub-Procurador, aquele inicial e este final, diferenciados entre si, em termos de vencimento básico, por não mais de 10% (dez por cento).
+Art. 7º - A carreira "Ministério Público junto ao Tribunal" é constituída pelos cargos de Procurador e Sub-Procurador, aquele inicial e este final, diferenciados entre si, em termos de vencimento básico, por não mais de 10% (dez por cento).
 
 **Parágrafo único** - Observar-se-á o percentual de que trata este artigo para diferenciar, também, os cargos de Sub-Procu rador, do QP, e Procurador Geral, do QC.
 
-Art. 8Q - As vagas do QP serao distribuídas pelas carreiras através de Resolução do TC-Pb., ponderadas as vas necessidades de recursos humanos.
+Art. 8º - As vagas do QP serao distribuídas pelas carreiras através de Resolução do TC-Pb., ponderadas as vas necessidades de recursos humanos.
 
 -5-
 
-Art. 9Q - O funcionário poderá retornar ao QP por via de reintegração, reversão, aproveitamento ou recondução, observados os conceitos do artigo 2Q desta Lei.
+Art. 9º - O funcionário poderá retornar ao QP por via de reintegração, reversão, aproveitamento ou recondução, observados os conceitos do artigo 2Q desta Lei.
 
 Parágrafo Onico - Só se admitirá reversão quando caracterizado vício no preenchimento dos requisitos para aposentadoria ou insubsistência dos motivos de saúde que, por invalidez, a tenham justificado.
 

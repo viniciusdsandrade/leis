@@ -23,11 +23,11 @@ Reconh ece de Utilida de Públic a a As- sociaçã o Santo Antôni o de Pádua, 
 
 O GOVER NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanc10110 a seguinte Lei:
 
-**Art. 10** - Fica reconh ecida de Utilida de públic a a As sociaçã o Santo Antôni o de Pádua, com sede e foro na cidade de Mulungu, neste Estado .
+**Art. 1º** - Fica reconh ecida de Utilida de públic a a As sociaçã o Santo Antôni o de Pádua, com sede e foro na cidade de Mulungu, neste Estado .
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicaçã o.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicaçã o.
 
-**Art. 30** - Revoga m-se as dispos ições em contrá rio.
+**Art. 3º** - Revoga m-se as dispos ições em contrá rio.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa,14 de janeiro de 1992; 1040 da Proclam ação da Repúbl ica.
 

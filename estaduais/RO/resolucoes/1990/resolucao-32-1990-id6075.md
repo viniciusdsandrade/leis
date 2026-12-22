@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 32, de 21 de agosto de 1990
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ASSEMBLÉIA LEGISLATIVA
 
 RESOLUÇÃO NQ 32
@@ -23,11 +25,11 @@ A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, considerando a necessidade de 
 
 RESOLVE:
 
-Art. 1Q - O Regimento Interno da Assembléia Le gis1ativa passa a vigorar na conformidade do texto anexo.
+Art. 1º - O Regimento Interno da Assembléia Le gis1ativa passa a vigorar na conformidade do texto anexo.
 
-Art. 2Q - Esta Resolução entra em vigor na da ta de sua aprovaçao.
+Art. 2º - Esta Resolução entra em vigor na da ta de sua aprovaçao.
 
-Art. 3Q - Rev gam-se a Resolução 07/84, de 29 de junho de 1984, suas alt ações e d mais disposições em con trário.
+Art. 3º - Rev gam-se a Resolução 07/84, de 29 de junho de 1984, suas alt ações e d mais disposições em con trário.
 
 ASSEMBLÉIA 21 de agosto de 1.990.
 
@@ -279,7 +281,7 @@ REGIMENTO INTERNO DA ASSEMBLÉIA LEGISLATIVA
 
 #### Capítulo I DA SEDE
 
-Art. 1Q - A Assembléia Legislativa, com sede na Capital do Estado, funciona no Palácio Teotõnio vile1a.
+Art. 1º - A Assembléia Legislativa, com sede na Capital do Estado, funciona no Palácio Teotõnio vile1a.
 
 § 1Q - Havendo motivo relevante, ou de força maior, a Assembléia poderá, por deliberação da Mesa, ad refe rendum da maioria absoluta dos Deputados, reunir-se em outro edifício ou em ponto diverso do território estadual.
 
@@ -287,7 +289,7 @@ Art. 1Q - A Assembléia Legislativa, com sede na Capital do Estado, funciona no 
 
 Capítulo 11 DAS SESSÕES LEGISLATIVAS
 
-Art. 2Q - A Assembléia reunir-se-á durante as sessoes legislativas.
+Art. 2º - A Assembléia reunir-se-á durante as sessoes legislativas.
 
 I - ordinárias, de 15 de fevereiro a 30 de junho e de 1Q de agosto a 15 de dezembro; 11 - extraordinárias, quando, com este ca ráter, for convocada.
 
@@ -305,7 +307,7 @@ Capítulo 111 DAS SESSÕES PREPARATÓRIAS
 
 ##### Seção I Da Posse dos Deputados
 
-Art. 3Q - No primeiro ano de cada legislatura, os candidatos diplomados Deputados Estaduais reunir-se-ão em sessão preparatória, no dia lQ de fevereiro, às 14:00 horas, no edifício sede da Assembléia. § lQ - Assumirá a direção dos trabalhos o últi mo Presidente, se reeleito Deputado e, na sua falta, sucessi vamente, o que haja exercido mais recentemente e em caráter efetivo, a Presidência, a Vice-presidência ou as Secretarias. Na falta de todos estes, a Presidência será exercida pelo De putado com maior número de Legislaturas, persistindo, o mais idoso.
+Art. 3º - No primeiro ano de cada legislatura, os candidatos diplomados Deputados Estaduais reunir-se-ão em sessão preparatória, no dia lQ de fevereiro, às 14:00 horas, no edifício sede da Assembléia. § lQ - Assumirá a direção dos trabalhos o últi mo Presidente, se reeleito Deputado e, na sua falta, sucessi vamente, o que haja exercido mais recentemente e em caráter efetivo, a Presidência, a Vice-presidência ou as Secretarias. Na falta de todos estes, a Presidência será exercida pelo De putado com maior número de Legislaturas, persistindo, o mais idoso.
 
 § 2Q - Aberta a sessao, o Presidente convidará dois Deputados, de partidos diferentes, dentre as maiores ban cadas, para servirem de Secretários, determinando a estes que procedam ao recolhimento dos diplomas e das declarações de bens e de nome parlamentar dos Deputados diplomados, findo o que, será suspensa a sessão pelo tempo necessário à organi zação da lista nominal, em ordem alfabética e por legenda. -
 

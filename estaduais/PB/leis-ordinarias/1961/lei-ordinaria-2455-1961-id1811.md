@@ -21,8 +21,8 @@ LEI N. 2.455 de 12 de Outubro de 19 61 Autoriza o Govêrno do Estado a abrir cr�
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san ciono a seguinte Lei:
 
-**Art. 12** - Fica o Chefe do Executivo Estadual autori zado a abrir o crédito especial de 0$ 50.000,00 (cinquenta mil cruzeiros), no corrente exercício,, destinado ao pagamento de deg pesas com pessoal • medicamentos na Maternidade "Violante Leite", em Plancó.
+**Art. 1º** - Fica o Chefe do Executivo Estadual autori zado a abrir o crédito especial de 0$ 50.000,00 (cinquenta mil cruzeiros), no corrente exercício,, destinado ao pagamento de deg pesas com pessoal • medicamentos na Maternidade "Violante Leite", em Plancó.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pos goa, 12 de outubro de 1961; 722 da Proelamação da República.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pos goa, 12 de outubro de 1961; 722 da Proelamação da República.
 
 PEDLEADO NO 1.A DESTA TAI Fm 17/A0 / 196/

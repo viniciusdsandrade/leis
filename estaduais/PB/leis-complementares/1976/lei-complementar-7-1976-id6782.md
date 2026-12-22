@@ -21,6 +21,6 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 1°** - O Parágrafo Único do Artigo 15, da Lei Complementar n° 1, de 17 de fevereiro de 1971, modificado peio artigo 1° da Lei Complementar n° 5, de 22 de fevereiro de 1973, passa a vigorar com a seguinte redação: "Parágrafo Único - Fica revigorado o con curso publico de Promotor de Justiça, homologadone lo Conselho Superior do Ministério Público, em de fevereiro de 1972, até a nomeação do últino con didato aprovado".
 
-**Art. 28** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrario. Palácio do Governo do Estado da Paraíba, em João Pessoa, 23 de abril de 1070; 68º da Proclamação da República.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrario. Palácio do Governo do Estado da Paraíba, em João Pessoa, 23 de abril de 1070; 68º da Proclamação da República.
 
 \* 76 : 28ł SMaia

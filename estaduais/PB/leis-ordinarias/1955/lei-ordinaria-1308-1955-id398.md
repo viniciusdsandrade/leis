@@ -21,8 +21,8 @@ LEI N. 1.308, de 5 de de 1955 novembro Secretaria de Educa Abre nela ção e Sa�
 
 O Governador do Estado da Paralba: Faco sobor que o Foder Iogislativo decreta e er sarciono e seminte Joi:
 
-**Art. 18** - Fica aborto, pola Sccretaris de Edu cação o Saíde, o crédito esper1a1 deồi1.500.000,00 (hum milhão e quinhentos mil cruzeiros) destinado a atender despesas con a ampli ação e rePrrra do Teatro Sente Posa.
+**Art. 1º** - Fica aborto, pola Sccretaris de Edu cação o Saíde, o crédito esper1a1 deồi1.500.000,00 (hum milhão e quinhentos mil cruzeiros) destinado a atender despesas con a ampli ação e rePrrra do Teatro Sente Posa.
 
-**Art. 29** - Revogam-se as disposições en contra rio. Palácio do Govêrno do Estaño da Paralha, em João Fossoa, 5 de noventro de 1055, 678 da Proclemação da Repúb11- ca. Mores
+**Art. 2º** - Revogam-se as disposições en contra rio. Palácio do Govêrno do Estaño da Paralha, em João Fossoa, 5 de noventro de 1055, 678 da Proclemação da Repúb11- ca. Mores
 
 .....

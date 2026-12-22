@@ -21,11 +21,11 @@ LEI N.° 5.010 Reconhece de Utilidade Pública a Associação Comuni tária de D
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Pública a Associa ção Comunitária de Diamente, com sede em Diamante.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Associa ção Comunitária de Diamente, com sede em Diamante.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publica ção.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publica ção.
 
-**Art. 30** - Revogam-se as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa de dezembro de 1987; 999 da Proclamação da República.
+**Art. 3º** - Revogam-se as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa de dezembro de 1987; 999 da Proclamação da República.
 
 TARCÍSIO DE MIRANDA BURITY GOVERNADOR Waldyr Lira dos Santos Lima Secretário do Interior e Justiça Luciano Mariz Maia Secretário do Governo
 

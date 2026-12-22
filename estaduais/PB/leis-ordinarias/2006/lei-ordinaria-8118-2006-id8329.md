@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica reconbecida de Utilidade Pública a Associação de Moradores do Conjunto Habitacional Álvaro Gaudêncio.
+**Art. 1º** Fica reconbecida de Utilidade Pública a Associação de Moradores do Conjunto Habitacional Álvaro Gaudêncio.
 
-**Art. 20** Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 3°** Revogam-se as disposições em contrário.
 

@@ -23,7 +23,7 @@ Lei n° 4.134, de 10 de Janeiro de 1980, que cria a Caixa de Previdência Parlam
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Os arts. 30, 49 e 12 da Lei n° 4.134, de 10 de Janeiro de 1980, publicados no D.Ode 27.01.1980, dispondo sobre a criação da Caixa de Previdência Parlamentar do Estado da Paraíba - CAPEP, passam a vigorar com a seguinte redação: "Art. 30 - Os Ex-Deputados que contem, no mínimo, 8 (oito) anos de de mandatos de Deputado Estadual, poderão associar-se à CAPEP, desde que requeiram no prazo maximo improrro gável de 90 (noventa) dias, a partir da Regulamentação desta Lei, e efetuem o recolhimento em espécie do valor correspondente a sua Reserva Matemática, acrescido dos juros fixados na Nota Técnica, bem como da Correção Monetária, calculada sobre o Salario Contribuição em vigor na data da solicitação". "Art. 48 - ....."
+**Art. 1º** - Os arts. 30, 49 e 12 da Lei n° 4.134, de 10 de Janeiro de 1980, publicados no D.Ode 27.01.1980, dispondo sobre a criação da Caixa de Previdência Parlamentar do Estado da Paraíba - CAPEP, passam a vigorar com a seguinte redação: "Art. 30 - Os Ex-Deputados que contem, no mínimo, 8 (oito) anos de de mandatos de Deputado Estadual, poderão associar-se à CAPEP, desde que requeiram no prazo maximo improrro gável de 90 (noventa) dias, a partir da Regulamentação desta Lei, e efetuem o recolhimento em espécie do valor correspondente a sua Reserva Matemática, acrescido dos juros fixados na Nota Técnica, bem como da Correção Monetária, calculada sobre o Salario Contribuição em vigor na data da solicitação". "Art. 48 - ....."
 
 Parágrafo Único - A idade máxima para o associado entrar no gozo do benefício por incapacidade total para o desempenho de qualquer atividade sera de 54 anos, se ocorrer incapacidade apos o limite estabelecido o associado forma do artigo 80ại sera aposentado pa, "Art. 12 -
 
@@ -43,10 +43,10 @@ d) ... e)
 
 f) contribuição mensal do aposentado, na razão de 10% (dez por cento) do valor do benefício.
 
-**Art. 29** - 0 percentual de 10% (dez por cento) fixado no artigo 16, da Lei nº 4.134, de 10.01.80, passa a ser de 5% (cinco por cento).
+**Art. 2º** - 0 percentual de 10% (dez por cento) fixado no artigo 16, da Lei nº 4.134, de 10.01.80, passa a ser de 5% (cinco por cento).
 
-**Art. 39** - O artigo 18 da Lei n° 4.134, de 10.01.80, passa a vigorar com a seguinte redação: " Art. 18 - Em caso de extinção da CAPEP, será devolvido aos associados remanescentes o valor refe - rente à sua Reserva Matematicai
+**Art. 3º** - O artigo 18 da Lei n° 4.134, de 10.01.80, passa a vigorar com a seguinte redação: " Art. 18 - Em caso de extinção da CAPEP, será devolvido aos associados remanescentes o valor refe - rente à sua Reserva Matematicai
 
-**Art. 49** - 0 Art. 20 da Lei n° 4.134, de 10.01.1980, pas sa a vigorar, com a seguinte redação: "Art. 20 - Fica o Poder Executivo autorizado a abrir cré dito suplementar ao Orçamento de 1980, no va lor de CR$ 21.000.000,00 (vinte e um milhões de cruzeiros), ou doar um imovel pertencente ao Estado da Paraíba, no mesmo valor para fa zer face às despesas com a execução da pre - sente LeiồẠồ.
+**Art. 4º** - 0 Art. 20 da Lei n° 4.134, de 10.01.1980, pas sa a vigorar, com a seguinte redação: "Art. 20 - Fica o Poder Executivo autorizado a abrir cré dito suplementar ao Orçamento de 1980, no va lor de CR$ 21.000.000,00 (vinte e um milhões de cruzeiros), ou doar um imovel pertencente ao Estado da Paraíba, no mesmo valor para fa zer face às despesas com a execução da pre - sente LeiồẠồ.
 
-**Art. 59** - Esta Lei entrara em vigor na data de sua publi cação, revogadas as disposições em contrário e especialmente o Parágrafo Único do art. 79, da Lei n° 4.134, de 10.01.1980. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 20 de junho de 1980; 920 da Proclamação da República. Parecidad TARCISIO DE MIRANDA BURI! GUEDES PEREIRA MARCOS UBIRA SUC OSVALDO ERICUEIRO DO VALE
+**Art. 5º** - Esta Lei entrara em vigor na data de sua publi cação, revogadas as disposições em contrário e especialmente o Parágrafo Único do art. 79, da Lei n° 4.134, de 10.01.1980. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 20 de junho de 1980; 920 da Proclamação da República. Parecidad TARCISIO DE MIRANDA BURI! GUEDES PEREIRA MARCOS UBIRA SUC OSVALDO ERICUEIRO DO VALE

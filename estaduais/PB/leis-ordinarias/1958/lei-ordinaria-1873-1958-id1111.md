@@ -21,13 +21,13 @@ LEI N. 1.873, de 17 de Novombro de 19 58 Considera de utilidade pública e conce
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica considerado de ut1lidade pública, o Sindios to dos Trabalhadores na Indústria de Fiação e Tecelagem de Santa Rite deste Estado.
+**Art. 1º** - Fica considerado de ut1lidade pública, o Sindios to dos Trabalhadores na Indústria de Fiação e Tecelagem de Santa Rite deste Estado.
 
-**Art. 22** - VETADO.
+**Art. 2º** - VETADO.
 
-**Art. 38** - VETADO.
+**Art. 3º** - VETADO.
 
-**Art. 49** - Esta Lei entrara em vigor na data de sua publias ção, revogadas as disposições em contrario. Palácio do Governo do Estado da Paraiba, em João Pessos, AE de Novembro de 1958, 70° da Proclamação da Republica. Jeans
+**Art. 4º** - Esta Lei entrara em vigor na data de sua publias ção, revogadas as disposições em contrario. Palácio do Governo do Estado da Paraiba, em João Pessos, AE de Novembro de 1958, 70° da Proclamação da Republica. Jeans
 
 PUBLICADO NO DO. ......
 

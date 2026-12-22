@@ -25,10 +25,10 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - As despesas a que se refere esta lei poderão ser atendidas pelo regine de adiantamentos sujeitos à prestação de contas na forma da legislação en vigor.
 
-**Art. 30** - Os recursos necessários à execução desta lei, decorrerão da anulação parcial de dotação consimada no vigente Orçamento Administrativo dos Órgãos da Administração Direta do Poder Executivo (anexo VIII), a saber : 4.5 - SECRETARIA DA EDUCAÇÃO E CULTURA 3.2.7.0 - Diversas Transferências Correntes 3.2.7.9 - Diversos
+**Art. 3º** - Os recursos necessários à execução desta lei, decorrerão da anulação parcial de dotação consimada no vigente Orçamento Administrativo dos Órgãos da Administração Direta do Poder Executivo (anexo VIII), a saber : 4.5 - SECRETARIA DA EDUCAÇÃO E CULTURA 3.2.7.0 - Diversas Transferências Correntes 3.2.7.9 - Diversos
 
 . ORCIAI 1 1573.
 
 - 2łą 0.2 - Fundação da Universidade Regional do Nordeste .... đ 50.000,00 ......
 
-**Art. 49** - Esta lei entrará en vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govorno do Estudo da Paraíba, en João Pessoa, 22 de novembro de 1973; 352 da Proclamação da República.
+**Art. 4º** - Esta lei entrará en vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govorno do Estudo da Paraíba, en João Pessoa, 22 de novembro de 1973; 352 da Proclamação da República.

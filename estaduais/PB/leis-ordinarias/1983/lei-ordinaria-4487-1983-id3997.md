@@ -21,6 +21,6 @@ LEI N.° 4.487 de 19 83 julho Denomina Escola de 19 Grau
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - A atual Escola Estadual de 10 Grau Engenho Pintura, Hunicípio de Pilões, passa a ser denoninada de Escola Estadu al de 1e Grau "Francisco José Lins Bonifácio".
+**Art. 1º** - A atual Escola Estadual de 10 Grau Engenho Pintura, Hunicípio de Pilões, passa a ser denoninada de Escola Estadu al de 1e Grau "Francisco José Lins Bonifácio".
 
-**Art. 22** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERHO DO ESTADO DA PARAÍBA, em João PeS de Julho de 1983; 95º da Proclamação da República. soa, 20 GOVERNADOR JOSÉ JACESON CARREIRO DE CARVATIO SACRETÁRIO DA EDUCAÇÃO E CULTURA
+**Art. 2º** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERHO DO ESTADO DA PARAÍBA, em João PeS de Julho de 1983; 95º da Proclamação da República. soa, 20 GOVERNADOR JOSÉ JACESON CARREIRO DE CARVATIO SACRETÁRIO DA EDUCAÇÃO E CULTURA

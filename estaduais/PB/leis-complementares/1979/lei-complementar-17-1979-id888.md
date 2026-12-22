@@ -21,7 +21,7 @@ LEI COMPLEMENTAR N° 17 , DE 25 DE JULHO DE 1979. Acresce artigo às disposiçõ
 
 O Presidente da Assembléia Legislativa faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei Complementar:
 
-**Art. 19** - A Lei Complementar n° 02, de 17 de fevereiro de 1971 (dispõe sobre a Organização dos Municípios) é acrescida do artigo seguinte: "Art, 109 - Cessada a investidura no cargo de Prefeito, quem o tiver exercido, em carater permanente, fará jus, a título de representa - çao, a um subsídio mensal e vitalício igual a parte fixa dos subsídios do Prefeito do Município".
+**Art. 1º** - A Lei Complementar n° 02, de 17 de fevereiro de 1971 (dispõe sobre a Organização dos Municípios) é acrescida do artigo seguinte: "Art, 109 - Cessada a investidura no cargo de Prefeito, quem o tiver exercido, em carater permanente, fará jus, a título de representa - çao, a um subsídio mensal e vitalício igual a parte fixa dos subsídios do Prefeito do Município".
 
 Parágrafo Único - A representação de que trata este artigo cor responderá ao exercício de apenas um mandato eletivo de Prefeito em um u letivo cujo lco Municipio, a ela nao fazendo jus, o detentor de mandato de subsídio sejaigual ou superior ao do cargo de Prefeito Municipaliồ
 

@@ -21,10 +21,10 @@ LEI N.° 2,003, DE 16 DE MARÇO DE 1959• Autoriza g aquisiçat e doaçao de im
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Obefe do Executivo autorixa do a adquirir um terreno na cidade de Cabedêlo, e fazer doação do mesmo ao Sindicato dos Estivadores de Cabedêlo, para constru ção de residências destinadas a seus associados.
+**Art. 1º** - Fica o Obefe do Executivo autorixa do a adquirir um terreno na cidade de Cabedêlo, e fazer doação do mesmo ao Sindicato dos Estivadores de Cabedêlo, para constru ção de residências destinadas a seus associados.
 
 **Parágrafo único** - A doação de que trata êste artigo, será considerada automaticamente, sem efeito, caso não seja dada ao terreno doado a finalidade estabelecida nesta Lai.
 
-**Art. 28** - Para ocorrer às despesas decorren - tes da aquisição, fica o Poder Executivo autorizado a abrir um crédito especial até (] 200.000,00 (duzentos mil cruseiros).
+**Art. 2º** - Para ocorrer às despesas decorren - tes da aquisição, fica o Poder Executivo autorizado a abrir um crédito especial até (] 200.000,00 (duzentos mil cruseiros).
 
-**Art. 30** - A presente lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléla Legislativa do Ratado Paraiba, 16 de Março de 1959• sè temanas de lis PRESIDENT fui Marantes 10 SECRETÁRIO Iniciaiski tra 20 SECRETÁRIO
+**Art. 3º** - A presente lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléla Legislativa do Ratado Paraiba, 16 de Março de 1959• sè temanas de lis PRESIDENT fui Marantes 10 SECRETÁRIO Iniciaiski tra 20 SECRETÁRIO

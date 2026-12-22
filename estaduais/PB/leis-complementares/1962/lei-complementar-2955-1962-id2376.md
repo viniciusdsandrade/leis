@@ -21,9 +21,9 @@ LEI N.° 2.955 , de 13 de de 19 62 dezembro Autoriza o Govêrno do Estado a elev
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 10** - Fica o Govêrno do Estado autorizado a ele var de d 72.000,00 (setenta e dois mil cruzeiros) para C .... 240.000,00 (duzentos e quarenta mil cruzeiros) a subvenção anual do Instituto dos Cegos da Paraíba "Adalgisa Cunha", da cidade de João Pessoa.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a ele var de d 72.000,00 (setenta e dois mil cruzeiros) para C .... 240.000,00 (duzentos e quarenta mil cruzeiros) a subvenção anual do Instituto dos Cegos da Paraíba "Adalgisa Cunha", da cidade de João Pessoa.
 
-**Art. 29** - Fica o Govêrno do Estado, igualmente, au torizado a abrir o crédito especial necessário ao cumprimento da presente Lei.
+**Art. 2º** - Fica o Govêrno do Estado, igualmente, au torizado a abrir o crédito especial necessário ao cumprimento da presente Lei.
 
 **Art. 3º** - O aumento ora concedido ficará constando dos Orçamentos futuros.
 

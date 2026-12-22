@@ -23,7 +23,7 @@ GABINETE DO GOVERNADOR LEIN° 6.064 DE 19 DE NOU embrO DE 1998 "CRIA SELO DE QUA
 
 **Art. 3º** - Os programas de Monitoração e Controle da incidência de SALMONELOSE devem prever, principalmente, os aspectos referentes à desinfecção, distribuição e refrigeração dos produtos avico- las.
 
-**Art. 40** - No aspecto referente à desinfecção devem ser con templados os seguintes ítens:
+**Art. 4º** - No aspecto referente à desinfecção devem ser con templados os seguintes ítens:
 
 a) As instalações, nas granjas e indústrias, devem observar, rigorosamente, as condições de higiene apropriadas; estando sujeitas à fiscalização e autuação, segundo a legislação em vigor;
 
@@ -43,7 +43,7 @@ f) A secagem, ovoscopia e aspersão de óleo são recomendáveis, no que diz res
 
 g) O acondicionamento de ovos deve ser feito de forma adequada a evitar a contaminação, sempre utilizando em balagens novas.
 
-**Art. 59** - No aspecto distribuição devem ser contemplados os seguintes itens:
+**Art. 5º** - No aspecto distribuição devem ser contemplados os seguintes itens:
 
 a) São obrigatórias a limpeza e desinfecção de equipamentos e veiculos de transporte; bem como, dos ambientes que receberão os produtos avícolas.
 
@@ -51,13 +51,13 @@ b) O transporte deve ser feito por caminhão fri gorífico, ou com algum tipo de
 
 c) A descarga dos produtos, nos locais de venda, deve ser feita rapidamente; em condições e tempo que evitem expor o produto a diferenças de temperatura prejudiciais à sua sanidade.
 
-**Art. 69** - No aspecto refrigeração devem ser con templados os seguintes itens:
+**Art. 6º** - No aspecto refrigeração devem ser con templados os seguintes itens:
 
 a) As carnes e ovos devem ser mantidos sempre sob refrigeração, em todas as fases, desde a produção na gran ja, estocagem, transporte, distribuição e comercialização;
 
 b) Nos pontos de venda, as carnes e ovos devem ser mantidos em balcões frigoríficos, a temperaturas recomen dadas tecnicamente.
 
-**Art. 79** - Os produtos de origem avícola devem, obrigatoriamente, trazer expresso, em suas embalagens, o res pectivo prazo de validade-inclusive os ovos.
+**Art. 7º** - Os produtos de origem avícola devem, obrigatoriamente, trazer expresso, em suas embalagens, o res pectivo prazo de validade-inclusive os ovos.
 
 **Art. 89** - É obrigatório constar, nas embalagens de produtos avícolas ou em folhetos anexos, as principais in formações que o consumidor deve saber, ao adquirir o produto, para manter a qualidade do mesmo até o consumo humano.
 

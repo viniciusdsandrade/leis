@@ -21,8 +21,8 @@ LEI Nº 699, de 28 de dezembro de Autoriza a abertura do crédito depecial de a 
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica o Poder Exequtivo autorizado a abrir o crédito especial de 0) 900 000,00 (novecentos mil cru zeiros), destinado a ocorrer às despesas, no exercício de 1952, com o professorado e pessoal administrativo da Escola de Agrono - mia do Nordeste, enquanto não se tornar efetiva a sua federalização.
+**Art. 1º** - Fica o Poder Exequtivo autorizado a abrir o crédito especial de 0) 900 000,00 (novecentos mil cru zeiros), destinado a ocorrer às despesas, no exercício de 1952, com o professorado e pessoal administrativo da Escola de Agrono - mia do Nordeste, enquanto não se tornar efetiva a sua federalização.
 
-**Art. 22** - Revogam-se as disposições em con trario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de dezembro de 1951; 632 da Proclamação da República.
+**Art. 2º** - Revogam-se as disposições em con trario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de dezembro de 1951; 632 da Proclamação da República.
 
 Publicada no DIÁRIO OFICIAL desta data. SECHETARIA DO GOVERNO, 3-Jane1ro-1952

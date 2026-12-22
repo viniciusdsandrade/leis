@@ -19,19 +19,19 @@ LEI COMPLEMENTAR NO 5, DE 31 DE JULHO DE 1985. Altera tabelas de vencimen tos e 
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a ASSEMBLÉIA LEGISLATIVA decreta e eu sanciono a se guinte Lei:
 
-**Art. 10** - As tabelas de vencimen tos ou salários e respectivas referências a que se refere o Anexo IV da Lei Complementar n° 2, de 24 de dezembro de 1984, alteradas pelo Anexo I da Lei Complementar n? 3, de 30 de maio de 1985, pas constantes do Anexo I desta Lei Complementar. sam a ter os valores
+**Art. 1º** - As tabelas de vencimen tos ou salários e respectivas referências a que se refere o Anexo IV da Lei Complementar n° 2, de 24 de dezembro de 1984, alteradas pelo Anexo I da Lei Complementar n? 3, de 30 de maio de 1985, pas constantes do Anexo I desta Lei Complementar. sam a ter os valores
 
-**Art. 29** - Os valores dos venci mentos ou salários constantes do Anexo I desta Lei Complementar ' vigoram a partir de 19 de junho de 1985.
+**Art. 2º** - Os valores dos venci mentos ou salários constantes do Anexo I desta Lei Complementar ' vigoram a partir de 19 de junho de 1985.
 
 **Art. 3°** - Ficam alteradas as truturas das carreiras das categorias funcionais de Engenheiro A grimensor, Engenheiro de Operações, Tecnólogo e Odontólogo, do Grupo Ocupacional - Outras Atividades de Nível Superior, Codigo: NS-400, na forma constante do Anexo II desta Lei Complementar.
 
-**Art. 40** - Os ocupantes de cargos integrantes da categoria funcional de Odontólogo, Código: NS-429 , ficam sujeitos à jornada de trabalho de 6 (seis) horas diárias, não se lhes aplicando disposições de leis especiais referentes ao regi me de trabalho.
+**Art. 4º** - Os ocupantes de cargos integrantes da categoria funcional de Odontólogo, Código: NS-429 , ficam sujeitos à jornada de trabalho de 6 (seis) horas diárias, não se lhes aplicando disposições de leis especiais referentes ao regi me de trabalho.
 
 Pablicado no Diário Offetel •° 873 do dia 02 1081 85 SEPtEMEnTO
 
-**Art. 50** - A Gratificação de Pro dutividade constante do Anexo VIII, da Lei Complementar n? 2, de 24 de dezembro de 1984, é acumulável com a Gratificação de Nível Superior constante do mesmo Anexo.
+**Art. 5º** - A Gratificação de Pro dutividade constante do Anexo VIII, da Lei Complementar n? 2, de 24 de dezembro de 1984, é acumulável com a Gratificação de Nível Superior constante do mesmo Anexo.
 
-**Art. 69** - 0 artigo 41 da Lei Complementar n° 2, de 24 de dezembro de 1984, passa a ter a se guinte redação: "Art. 41 - A fixação da classe e referência para enquadramento obedecerá rigorosamente aos seguin tes critérios:
+**Art. 6º** - 0 artigo 41 da Lei Complementar n° 2, de 24 de dezembro de 1984, passa a ter a se guinte redação: "Art. 41 - A fixação da classe e referência para enquadramento obedecerá rigorosamente aos seguin tes critérios:
 
 I - Nas categorias funcionais com 5 (cinco) classes, o enquadramento poderá ocorrer da quarta refe rência da classe B para baixo;
 

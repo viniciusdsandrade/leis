@@ -19,9 +19,9 @@ baixado_em: 2026-10-13
 
 LEI hº 864, de 30 de dezembro de 1952. Organiza o corpo docente da Escola de Professores, do Instituto de Educaçao, altera a derominaçao do Colégio Estadual da Paraíba, dispoe sobre a remuneraçaodos professores dos Colegios Estaduais e rees\_ trutura a Carreira de Professor. O GOVER ADOR DO ESTADO DA PARAIBA: Faço saber que o Poder legislativo decreta e eu san cioro a seguinte Lei:
 
-**Art. 18** - A Escola de Professores, crioda pela Lei nº 16, de 13 de dezembro de 1535, como porte integrante do Instituto de Educaçao, destina-se a preparer professores e aûministradores de ensiro primário e a ministrar curgos de especialização e aperfeiços - mento pedagógico.
+**Art. 1º** - A Escola de Professores, crioda pela Lei nº 16, de 13 de dezembro de 1535, como porte integrante do Instituto de Educaçao, destina-se a preparer professores e aûministradores de ensiro primário e a ministrar curgos de especialização e aperfeiços - mento pedagógico.
 
-**Art. 29** - O curso de preparação do magintério, ra Escola de Professores, terá a duração de três (3) anos, com a seguinte seriaçao de disciplinas: 1) Português e Literaturas Portuguêsa e Bragileira; 2) Notemática; 3) Física e Química; 4) Biologin Geral e Educacional; 5) Abatomia e Fisiologia Humenas; 6) Higiêne, Educaçao Sanitária e Puericultura; 7) Psicologia Geral e Educacional; 8) História e Filosoria de Educação; 9) Metodologia do Ensino Primaric; 10) Prática de Ensipo; 11) Sociologia Geral e Educacional;
+**Art. 2º** - O curso de preparação do magintério, ra Escola de Professores, terá a duração de três (3) anos, com a seguinte seriaçao de disciplinas: 1) Português e Literaturas Portuguêsa e Bragileira; 2) Notemática; 3) Física e Química; 4) Biologin Geral e Educacional; 5) Abatomia e Fisiologia Humenas; 6) Higiêne, Educaçao Sanitária e Puericultura; 7) Psicologia Geral e Educacional; 8) História e Filosoria de Educação; 9) Metodologia do Ensino Primaric; 10) Prática de Ensipo; 11) Sociologia Geral e Educacional;
 
 - 2 - - 241 - 12) Geografia e História da América; 13) Geografia e Hintória da América; 14) Desenho e Artes Aplicadas; 15) Múnico e Conto Orfeônico; 16) Educaçao Física, Recreação e Jogos.
 
@@ -43,9 +43,9 @@ f) certificado de conclusão de curso ginasial, do 12 ciclo do ensino normal ou 
 
 g) certificado de aprovação en exame de admissão ou vestibular, nos termos de legislação em vigor.
 
-**Art. 59** - 0 regime escolar e didático abedecerá à le gislação do insino Normal, adotada no dstado de Paráíba, e ao Regimento do Instituto de Cducaçno.
+**Art. 5º** - 0 regime escolar e didático abedecerá à le gislação do insino Normal, adotada no dstado de Paráíba, e ao Regimento do Instituto de Cducaçno.
 
-**Art. 69** - Pora regência catedrática das disciplina s indicados no art. 2º, ficam criades no Quadre Permanente dezesseis ... (16) cargos de Frofessor Unterrítico, Padião K, de provimento efetivo.
+**Art. 6º** - Pora regência catedrática das disciplina s indicados no art. 2º, ficam criades no Quadre Permanente dezesseis ... (16) cargos de Frofessor Unterrítico, Padião K, de provimento efetivo.
 
 **§ 1º** - 0 provimento nos cargos de Professor Catedrá-
 
@@ -57,7 +57,7 @@ g) certificado de aprovação en exame de admissão ou vestibular, nos termos de
 
 **Art. 8º** - O Colégio Estadual da Parníba passa a deno minar-se Colégio ustadual de Joro Pessoa.
 
-**Art. 99** - Os professores dos Colégios Estaduais de João Pessoa e Campina Grande, são obrigados a ministrar, no máximo, do ze (12) nulas semanais de cada matéria de que é titular, podendo acumu lar até duas (2) cadeiras, observadas as disposições legais em vigor.
+**Art. 9º** - Os professores dos Colégios Estaduais de João Pessoa e Campina Grande, são obrigados a ministrar, no máximo, do ze (12) nulas semanais de cada matéria de que é titular, podendo acumu lar até duas (2) cadeiras, observadas as disposições legais em vigor.
 
 **§ 18** - Par efeito da remuneração, consideram-se 2œ3 turnos escolares: o diurno e o noturno.
 

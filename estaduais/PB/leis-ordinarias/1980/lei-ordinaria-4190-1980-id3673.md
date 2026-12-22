@@ -43,7 +43,7 @@ e) pela arrecadação de fundos especiais que proporcionem recursos para cumprim
 
 f) por todos os recursos orçamentãrios destinados ao desenvolvimento do Artesanato do Estado, provenientes do setor público, centralizados na SETRASS, nos termos do Decre to n° 8.316, de 04 de dezembro de 1979, que institui o Programa Integrado de Desenvolvimento da Paraíba - PIDARP, no que se refere à comercialização. Parágrafo Unico - Os bens, rendas e serviços da Fundação são isentos de tributos estaduais.
 
-**Art.49** - A Fundação do Artesanato Paraibano (FUNDARP) terá como finalidade básica a execução da política de apoio técnico e financeiro ao associativismo artesanal, promovendo, nas diversas formas, a valorização do artesão paraibano com a preservação e valorização de suas raízes culturais.
+**Art.4º** - A Fundação do Artesanato Paraibano (FUNDARP) terá como finalidade básica a execução da política de apoio técnico e financeiro ao associativismo artesanal, promovendo, nas diversas formas, a valorização do artesão paraibano com a preservação e valorização de suas raízes culturais.
 
 **Art. 5°** - Compete à Fundação do Artesanato Pa raibano:
 

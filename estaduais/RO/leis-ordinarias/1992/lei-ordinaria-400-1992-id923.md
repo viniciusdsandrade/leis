@@ -21,7 +21,7 @@ LEI N° MAIO DE 1992. DE Altera os vencimentos dos servi dores do Ministério P�
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA , faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-**Art. 19** - Os vecimentos dos cargos de Direção e Assessoramento Superiores, previstos no Anexo V - Tabela de Remuneração, Parte I, da Lei nº 76, de 03 de dezembro de 1985 , são os constantes da tabela anexa a esta Lei.
+**Art. 1º** - Os vecimentos dos cargos de Direção e Assessoramento Superiores, previstos no Anexo V - Tabela de Remuneração, Parte I, da Lei nº 76, de 03 de dezembro de 1985 , são os constantes da tabela anexa a esta Lei.
 
 **Art. 29** - Fica incorporado ao venci mento dos servidores integrantes do Quadro Administrativo do Minis tério Público o abono salarial de Cr$ 50.000,00 (cinquenta mil cru zeiros) .
 

@@ -21,10 +21,10 @@ LEI N.° 5.080 de 1988 Reconhece de Utilidade Pública o Clube de Mães de Bayeu
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de utilidade pública o Clube de Mães de Bayeux "Severina Rita do Rosário" com sede na cidade de Bayeux-Pb.
+**Art. 1º** - Fica reconhecida de utilidade pública o Clube de Mães de Bayeux "Severina Rita do Rosário" com sede na cidade de Bayeux-Pb.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publica ção.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publica ção.
 
-**Art. 30** - Revogam-se as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 01 de setembro de 1988; 100° da Proclamação da República. та TARCÍSIO DE MIRANDA BURITY GOVERNADOR Waldyr Lira dos Santos Lima Secretário da Justiça Solon Henriques de Sa Benevides Civil < Secretário Chefe do Gabinete
+**Art. 3º** - Revogam-se as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 01 de setembro de 1988; 100° da Proclamação da República. та TARCÍSIO DE MIRANDA BURITY GOVERNADOR Waldyr Lira dos Santos Lima Secretário da Justiça Solon Henriques de Sa Benevides Civil < Secretário Chefe do Gabinete
 
 PUBLICADO NO D. OFICIAL PESTA DATA Fm 041 09/1988 GABIN. IV L DO GOVERNADOR

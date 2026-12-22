@@ -19,6 +19,6 @@ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb. ISI N° 1.678, DE 2
 
 O Presidente da Assembléia faz saber que o Poder - Legislativo do Estado decreta e promulga a seguinte Leis
 
-**Art. 18** - Fica aberto à secretaria de Educação cultura, o credito especial de $ 24.000,00 (vinte e quatro mil -- cruzeiros), destinado ao pagamento da subvenção concedida ao Giná a10 4 de Julho", de Ararme, pela lei ne 1.245, de 27 de Julho - de 1955, referente ao passado e presente exercícios.
+**Art. 1º** - Fica aberto à secretaria de Educação cultura, o credito especial de $ 24.000,00 (vinte e quatro mil -- cruzeiros), destinado ao pagamento da subvenção concedida ao Giná a10 4 de Julho", de Ararme, pela lei ne 1.245, de 27 de Julho - de 1955, referente ao passado e presente exercícios.
 
-**Art. 20** - Bsta lei entrará en vigôr na data de sua publicação, revogadas as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 25 de Março de 1957. Arame inaute de Pany?. PRESIDENTE leberia 10 SECRETÁRIO Opreenci 2ª SECRETÁRIO PUBLICADA NO DIÁRIO DO PODER LEGI LATIVO DE 27-março-1957
+**Art. 2º** - Bsta lei entrará en vigôr na data de sua publicação, revogadas as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 25 de Março de 1957. Arame inaute de Pany?. PRESIDENTE leberia 10 SECRETÁRIO Opreenci 2ª SECRETÁRIO PUBLICADA NO DIÁRIO DO PODER LEGI LATIVO DE 27-março-1957

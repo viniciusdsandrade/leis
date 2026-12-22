@@ -21,6 +21,6 @@ ASSEMBLEIA LEGISLATIVA João Pessoa, Pb IEI NO 1.744, DE 17 DE JULHO DE 1957. As
 
 O Presidente da Assembléia faz saber que o Poder Lagislativo do Estado decreta e promilga a seguinte lei:
 
-**Art. 18** - Aos professores beneficiados pela lei n8 1a436, de 27 de Fevereiro de 1956, é concedida contagem dos dez (10) anos de serviço noturno prestado anteriormente à refe rida lei, mediante a devida comprovação perante a repartição con petente.
+**Art. 1º** - Aos professores beneficiados pela lei n8 1a436, de 27 de Fevereiro de 1956, é concedida contagem dos dez (10) anos de serviço noturno prestado anteriormente à refe rida lei, mediante a devida comprovação perante a repartição con petente.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publicação. Paço da Assembléla Legislativa do Estado da Paraíba, 17 de Julho de 1957. Sabin Formand Para h PRESIDENTE Седанцвзио 10 SECREDÁRIO duma Seman 21 SECRETÁRIO
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação. Paço da Assembléla Legislativa do Estado da Paraíba, 17 de Julho de 1957. Sabin Formand Para h PRESIDENTE Седанцвзио 10 SECREDÁRIO duma Seman 21 SECRETÁRIO

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.saolourencodooeste.sc.leg.br/norma/1215"
 fonte_texto: "https://sapl.saolourencodooeste.sc.leg.br/media/sapl/public/normajuridica/1992/1215/emenda_n._03-1992.pdf"
 sha256_fonte: "0ae5051587e1f3d7fbef34eebb9977da5f82e3826e64d8c8acdd734e0c893570"
-sha256_texto: "35f7076ea0015a7fbc17aaa8a8093f130a03273041787c12639064e339c24c64"
+sha256_texto: "a784fcda2b50a841b848d409bde557158afb5d09d4f0c95c5413b4ed96490866"
 baixado_em: "2026-10-15"
 ---
 
@@ -25,7 +25,7 @@ EMENDA A LEI ORGÂNICA DO MUNICÍPIO N° 03/92
 
 A MESA DA CÂMARA MUNICIPAL DE SÃO LOURENÇO D'OESTE-SC; PAZ SABER a todos os habitantes do Município, que a Câmara de Vereadores, aprovou e ela sancionou e promulgou a seguinte EMEN- A LEI ORGÂNICA DO MUNICÍPIO: Município.
 
-**Art. 19** - O Parágrafo 1ª do Artigo 57 da Lei Orgânica do passa a vigorar com a seguinte redação: "Art. 57i- \*Parágrafo 1ª;- Ao Prefeito é vedado desempenhar função, a qualquer título, em empresa privada."
+**Art. 1º** - O Parágrafo 1ª do Artigo 57 da Lei Orgânica do passa a vigorar com a seguinte redação: "Art. 57i- \*Parágrafo 1ª;- Ao Prefeito é vedado desempenhar função, a qualquer título, em empresa privada."
 
 Art. 2ª - Esta EMENDA entra em vigor na data de sua publicação.
 

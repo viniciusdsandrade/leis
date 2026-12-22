@@ -21,12 +21,12 @@ LEI N.º2.649, da 20 de Dezembro de 19 61. Cria, no municipio de cuite, o distri
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a Seguinte Lei:
 
-**Art. 18** - Fica criado, no município de Cuité, o distri to Judiciário de Sossêgo, com sede no povoado de igual nome, que é elevado a categoria de distrito.
+**Art. 1º** - Fica criado, no município de Cuité, o distri to Judiciário de Sossêgo, com sede no povoado de igual nome, que é elevado a categoria de distrito.
 
-**Art. 22** - O distrito de Sosségo terá os limites estabe lecidos pelo Decreto nº 2.356, publicado no Diório Oficial de 4/5/61.
+**Art. 2º** - O distrito de Sosségo terá os limites estabe lecidos pelo Decreto nº 2.356, publicado no Diório Oficial de 4/5/61.
 
-**Art. 32** - Fica criado iguelmente o Cartório de Regis - tro Civil das Pessoas Neturais, a instalar-se na sede do distrito de Sossêgo.
+**Art. 3º** - Fica criado iguelmente o Cartório de Regis - tro Civil das Pessoas Neturais, a instalar-se na sede do distrito de Sossêgo.
 
-**Art. 49** - Esta Lei entrará em vigor na date de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estido da Pareíba. em João Pes - soa,20 de dezembro de 1961; 728 de froclemação da República. яями ea1
+**Art. 4º** - Esta Lei entrará em vigor na date de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estido da Pareíba. em João Pes - soa,20 de dezembro de 1961; 728 de froclemação da República. яями ea1
 
 PUBLICADO NO D.O. LESTA DATA 1m 22/ /2/1961

@@ -21,9 +21,9 @@ LEI N.° 2.914 , de 9 de agosto de 1962 Autoriza o Govêrno do deiros".
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Chefe do Poder Executivo autori zado a conceder à Fundação "Coriolano de Medeiros", entidade edu cacional de direito privado, reconhecida de utilidade pública pe la Lei n° 2.694, de 28 de Dezembro de 1961, uma subvenção anual de C 600.000,00 (seiscentos mil cruzeiros), pagáveis em presta çoes mensais.
+**Art. 1º** - Fica o Chefe do Poder Executivo autori zado a conceder à Fundação "Coriolano de Medeiros", entidade edu cacional de direito privado, reconhecida de utilidade pública pe la Lei n° 2.694, de 28 de Dezembro de 1961, uma subvenção anual de C 600.000,00 (seiscentos mil cruzeiros), pagáveis em presta çoes mensais.
 
-**Art. 22** - A Fundação "Coriolano de Medeiros" apresentará à Secretaria da ¡ducação e Cultura, seu plano de tra balho para o exercício seguinte, incluindo a aplicação específica da presente subvençao.
+**Art. 2º** - A Fundação "Coriolano de Medeiros" apresentará à Secretaria da ¡ducação e Cultura, seu plano de tra balho para o exercício seguinte, incluindo a aplicação específica da presente subvençao.
 
 **Art. 3º** - As despesas criadas no art. 12 serão in cluidas nos Orçamentos do Estado na dotação da Serretaria da E- ducação e Cultura.
 

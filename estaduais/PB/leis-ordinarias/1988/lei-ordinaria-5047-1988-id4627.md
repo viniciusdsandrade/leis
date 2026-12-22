@@ -21,9 +21,9 @@ LEI N.° 5.047 , de 21 de junho de 1988 Dispõe sobre o provimento ini con cial 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - O provimento inicial dos cargos de Analis ta de Controle Externo do Tribunal de Contas do Estado far-se-á me diante concurso público de provas ou de provas e titulos, exigin do-se dos candidatos a conclusão de curso superior ou habilitação legal equivalente.
+**Art. 1º** - O provimento inicial dos cargos de Analis ta de Controle Externo do Tribunal de Contas do Estado far-se-á me diante concurso público de provas ou de provas e titulos, exigin do-se dos candidatos a conclusão de curso superior ou habilitação legal equivalente.
 
-**Art. 20** - Fica revogado o art. 29, da Lei nº 3.729, de 10 de dezembro de 1973.
+**Art. 2º** - Fica revogado o art. 29, da Lei nº 3.729, de 10 de dezembro de 1973.
 
 **Art. 3º** - Esta Lei entra em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 21 de junho de 1988; 100º da Proclamação da Repu blica. →/Bi TARCISIO DE MIRANDA BURIE GOVERNADOR Antonio Carlos Escorel de Almeida gecretário da Administração Solon Henrique? de sa e Benevides Secretário Chefe do Gabinete Civil
 

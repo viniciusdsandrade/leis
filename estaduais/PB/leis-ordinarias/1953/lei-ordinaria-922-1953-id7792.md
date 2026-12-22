@@ -29,8 +29,8 @@ Publicoda no DIÁRIO CPICIAL deste dete. SECRETA
 
 - 2-
 
-**Art. 30** - A emissão, que terá também a responsabilidade do Estado, será ajustada às condições do con - trato de empréstimo nos têrmos da lei municipal de que trata o assunto.
+**Art. 3º** - A emissão, que terá também a responsabilidade do Estado, será ajustada às condições do con - trato de empréstimo nos têrmos da lei municipal de que trata o assunto.
 
-**Art. 42** - No caso de falta de pagamento de qualquer semestralidade, juros e amortização, o emprestador poderá vender as opólices necessárias para cobrir o montante de dívida vencida e despesas correlatas previstas no contrato.
+**Art. 4º** - No caso de falta de pagamento de qualquer semestralidade, juros e amortização, o emprestador poderá vender as opólices necessárias para cobrir o montante de dívida vencida e despesas correlatas previstas no contrato.
 
-**Art. 50** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 9 de setembro do 1953; 658 da Proclamação da Republica. Ja temenes de himo
+**Art. 5º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 9 de setembro do 1953; 658 da Proclamação da Republica. Ja temenes de himo

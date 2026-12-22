@@ -21,17 +21,17 @@ LEI N. 307 de 31 de DEZEMBRO Autoriza o Poder Executivo doar ao Instituto de Apo
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 12** - Fica o Poder Executivo autorizado a doar, na cidade de Campina Grande, ao Instituto de Apo sentadoria e Pensões dos Empregados em Transporte e Cargas, um terreno destinado à construção de um grupo de casas popy lares, a serem vendidas ou alugadas aos seus associados, na quela localidade.
+**Art. 1º** - Fica o Poder Executivo autorizado a doar, na cidade de Campina Grande, ao Instituto de Apo sentadoria e Pensões dos Empregados em Transporte e Cargas, um terreno destinado à construção de um grupo de casas popy lares, a serem vendidas ou alugadas aos seus associados, na quela localidade.
 
-**Art. 20** - Para aquisição do terreno de que fala o artigo acima, fica também o Poder Executivo autoriza do a abrir o crédito especial até cento e vinte mil cruzeiros (a 120.000,00), no caso do Estado não dispor atualmente na referida cidade de um imóvel que satisfaça as exigências do Instituto.
+**Art. 2º** - Para aquisição do terreno de que fala o artigo acima, fica também o Poder Executivo autoriza do a abrir o crédito especial até cento e vinte mil cruzeiros (a 120.000,00), no caso do Estado não dispor atualmente na referida cidade de um imóvel que satisfaça as exigências do Instituto.
 
-**Art. 30** - A doação constante desta lei con dicionará o mencionado Instituto a adotar um critério de venda pelo qual seja excluido o valor correspondente aos respectivos terrenos em benefício dos adquirentes dos pré - dios.
+**Art. 3º** - A doação constante desta lei con dicionará o mencionado Instituto a adotar um critério de venda pelo qual seja excluido o valor correspondente aos respectivos terrenos em benefício dos adquirentes dos pré - dios.
 
 Publicado no DIÁRIO OFICIAL do dia 4 de janeiro corrente. SECRETARIA DO GOVERÃO, 4-Janeiro-1949
 
 - 2 - contraido o Govêrno do Estado poderá emitir títulos ou obri gações necessários à cobertura da operação.
 
-**Art. 49** - Fica o Poder Executivo autorizado a regulamentar a presente lei.
+**Art. 4º** - Fica o Poder Executivo autorizado a regulamentar a presente lei.
 
 **Art. 5º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 31 de dezembro de 1948; 60º da Proclamação da República.
 

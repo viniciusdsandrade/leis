@@ -23,11 +23,11 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - O Quadro Médico de Serviço de Sa úde da Polícia Mil1tar terá o efetivo de seis (6 ) Oficiais Médicos, distribuidos os seus componentes de acôrdo com a rg lação anexa.
 
-**Art. 22** - As despesas decorrentes da pre - sente Lei correrão pela Verba 1 - Pessoal, 33 - Sub-consig- nação 06, do Orçamento vigente.
+**Art. 2º** - As despesas decorrentes da pre - sente Lei correrão pela Verba 1 - Pessoal, 33 - Sub-consig- nação 06, do Orçamento vigente.
 
-**Art. 32** - A presente Lei entrara em vigôr na data de sua publicação.
+**Art. 3º** - A presente Lei entrara em vigôr na data de sua publicação.
 
-**Art. 42** - Revogam-se as disposições em con trario. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 6 de setembro de 1 951; 63ª da Proclamação da República. \_a.
+**Art. 4º** - Revogam-se as disposições em con trario. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 6 de setembro de 1 951; 63ª da Proclamação da República. \_a.
 
 Publicada no DIÁRIO OFICIAL de 9 do corrente. SECRETARIA DO GOVÊRNO, 10-Setembro-1951
 

@@ -29,11 +29,11 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Os acometidos pela Síndrome de Recklinghausen- neurofibromatose - serão reconhecidos como portadores de necessidades especiais e beneficiados pelas políticas públicas para a pessoa com deficiência do Estado da Paraíba.
+**Art. 1º** Os acometidos pela Síndrome de Recklinghausen- neurofibromatose - serão reconhecidos como portadores de necessidades especiais e beneficiados pelas políticas públicas para a pessoa com deficiência do Estado da Paraíba.
 
 **Art. 2°** Todos os beneficios sociais oferecidos aos portadores de outras deficiências serão usufruídos pelas pessoas acometidas pela Síndrome de Recklinghausen - neurofibromatose.
 
-**Art. 30** O Poder Executivo promoverá estudos, através da Secretaria de Estado da Saúde e da Secretaria de Estado de Desenvolvimento Humano, visando cadastrar os portadores de Síndrome de Recklinghausen-neurofibromatose, objetivando conhecer a atual situação, bem como o possível acompanhamento clínico, social e laborativo dessas pessoas.
+**Art. 3º** O Poder Executivo promoverá estudos, através da Secretaria de Estado da Saúde e da Secretaria de Estado de Desenvolvimento Humano, visando cadastrar os portadores de Síndrome de Recklinghausen-neurofibromatose, objetivando conhecer a atual situação, bem como o possível acompanhamento clínico, social e laborativo dessas pessoas.
 
 ESTADO DA PARAiBA
 

@@ -23,11 +23,11 @@ O Governador do Estado da Paraíba: Faço saber que • Poder Legislativo decret
 
 **Art. 2º** - As circunscrições das Recebedorias e Coletorias Estaduais constituirão, cada uma, uma Zona Fiscal integrante da respectiva Regiae Fiscal.
 
-**Art. 32** - Cada Região ficará a cargo de um Inspeter Fiscal, nomeade pele Gevernador de Estado e suberdinado diretamente ao Secretário das Finanças.
+**Art. 3º** - Cada Região ficará a cargo de um Inspeter Fiscal, nomeade pele Gevernador de Estado e suberdinado diretamente ao Secretário das Finanças.
 
-**Art. 49** - As instruções ass Inspeteres Fiscais sôbre fiscalização das rendas e inspeção das Coletorias serão baixadas pele Secretário das Finanças.
+**Art. 4º** - As instruções ass Inspeteres Fiscais sôbre fiscalização das rendas e inspeção das Coletorias serão baixadas pele Secretário das Finanças.
 
-**Art. 58** - Fican criades, no Quadro Permanente, seis (6) cargos de Inspetor Fiscal, Padrão I-1, isolados de provimento efe tivo, letados na Secretaria das Finanças.
+**Art. 5º** - Fican criades, no Quadro Permanente, seis (6) cargos de Inspetor Fiscal, Padrão I-1, isolados de provimento efe tivo, letados na Secretaria das Finanças.
 
 **Parágrafo único** - Os Inspetores Fiscais perceberas pelo
 
@@ -37,8 +37,8 @@ Im 16/ . INCORREÇÕES REP. POR 17-5-61 EM
 
 sistema de remuneraças, constituido de dois terços (2/3) de venci mento do cargo e mais as cotas de percentagem atribuídas ao pa - drão.
 
-**Art. 62** - São extintas no Quadro Permanente três (3) fun ções gratificadas de Inspetor Fiscal.
+**Art. 6º** - São extintas no Quadro Permanente três (3) fun ções gratificadas de Inspetor Fiscal.
 
-**Art. 78** - Fica o Peder ixecutivo autorizado a abrir • crédite adicional até a importância correspondente à dotação des cargos era criados, a partir da data da vigência desta lei.
+**Art. 7º** - Fica o Peder ixecutivo autorizado a abrir • crédite adicional até a importância correspondente à dotação des cargos era criados, a partir da data da vigência desta lei.
 
-**Art. 82** - Esta Lei entrará em viger na data da sua pu - blicação, revogadas as dispesições em contrário. Palácio de Govêrno do Estado da Paraíba, em Feão Pessea, 1 5 de Maio de 1961; 72° da Proclamação da República. Jeano
+**Art. 8º** - Esta Lei entrará em viger na data da sua pu - blicação, revogadas as dispesições em contrário. Palácio de Govêrno do Estado da Paraíba, em Feão Pessea, 1 5 de Maio de 1961; 72° da Proclamação da República. Jeano

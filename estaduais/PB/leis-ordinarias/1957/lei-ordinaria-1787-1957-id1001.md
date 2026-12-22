@@ -21,12 +21,12 @@ baixado_em: 2026-10-13
 
 O Presidente da Assembléia faz saber que o Poder legislativo do Estado decreta e promulga a seguinte leis
 
-**Art. 18** - Os funcionários que tenham desempenhado, correte mente, as funções do cargo de Guarda Fiscal ou de Agente Fiscal • que se acham prejudicados em seus vencimentos em virtude de jantar; perdi do o direito à percepção de cotas ou percentagens de arrecadação por estarem exercendo outros cargos do Quadro Permanente do Estado, pasas rão a fazer jús às referidas cotas nas nesnas condições e vantages des demala servidores do fisco, se na data da publicação desta lei estiva rem servindo na pasta arrecadadora, ou seja na Secretaria das Finanças,
+**Art. 1º** - Os funcionários que tenham desempenhado, correte mente, as funções do cargo de Guarda Fiscal ou de Agente Fiscal • que se acham prejudicados em seus vencimentos em virtude de jantar; perdi do o direito à percepção de cotas ou percentagens de arrecadação por estarem exercendo outros cargos do Quadro Permanente do Estado, pasas rão a fazer jús às referidas cotas nas nesnas condições e vantages des demala servidores do fisco, se na data da publicação desta lei estiva rem servindo na pasta arrecadadora, ou seja na Secretaria das Finanças,
 
-**Art. 28** - 6ó gozarão os benefícios do artigo anterior funcionários que, estando enquadrados nêsse artigo, contaren naia de vinte (20) anos de serviços prestados ao Estado na data da publicação da presente Lei.
+**Art. 2º** - 6ó gozarão os benefícios do artigo anterior funcionários que, estando enquadrados nêsse artigo, contaren naia de vinte (20) anos de serviços prestados ao Estado na data da publicação da presente Lei.
 
-**Art. 30** - Os funcionários beneficiados por esta lei tên o prazo de vinte de vinte (20) dias para apostilar o seu titulo no we- partamento do Serviço Público.
+**Art. 3º** - Os funcionários beneficiados por esta lei tên o prazo de vinte de vinte (20) dias para apostilar o seu titulo no we- partamento do Serviço Público.
 
-**Art. 48** - Esta lei entrara en vigor na data de sua publica ção, revogadas as disposições en contrário.
+**Art. 4º** - Esta lei entrara en vigor na data de sua publica ção, revogadas as disposições en contrário.
 
 Paço da Assembléia Legislativa do Estado da Paraiba, de Desembro de 1957. Ramin tomanos de borat PRESIDLAZA Dera eu 20 SECRETARIO

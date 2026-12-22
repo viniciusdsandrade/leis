@@ -29,14 +29,14 @@ Decreto-Lei n. 151 de 13 de FEVEREIRO de 19 41. Dispõe sôbre pessoal para obra
 
 - 11 - G. P. - GABINETE DO INTERVENTOR va do Secretário de Estado.
 
-**Art. 30** - 0 pessoal para obras não tem direito a nenhume vantagem va regalia, aiem do respetivo salário, pago na base de dia de trabalho efetivamente realizado.
+**Art. 3º** - 0 pessoal para obras não tem direito a nenhume vantagem va regalia, aiem do respetivo salário, pago na base de dia de trabalho efetivamente realizado.
 
 **Art. 4°** \* O pessoal para obras estará automaticamente dispensado com a conclusão dos trabalhos para os quais tenha sido admitido, não lhe sendo contado, para nenhum efeito, o tempo em que neles tenha servido, embora seja posteriormente admi tido para serviço de natureza permanente.
 
 **Art. 5º** - O pessoal para obras não poderá, em hipotese alguma, ser aproveitado, mesmo em carater transitório, em funções de natureza permanente.
 
-**Art. 68** - A partir de 18 de Janeiro de 1942, nenhum pagamento poderá ser feito a pessoal para obras por conta de verba que não seja a própria.
+**Art. 6º** - A partir de 18 de Janeiro de 1942, nenhum pagamento poderá ser feito a pessoal para obras por conta de verba que não seja a própria.
 
-**Art. 79** - Revogam-se as disposições em contrário. João Pessoa, 13 de Fevereiro de 1941, 53º da Proclamação da República. José Sumano Orga monett alcavalare PU-
+**Art. 7º** - Revogam-se as disposições em contrário. João Pessoa, 13 de Fevereiro de 1941, 53º da Proclamação da República. José Sumano Orga monett alcavalare PU-
 
 PUBLICADO NO ÓRGÃO OFICIAL DE 14 DO CORRENTE. SECRETARIA DA INTERVENHORIA, 15-FEVREIRO-1941

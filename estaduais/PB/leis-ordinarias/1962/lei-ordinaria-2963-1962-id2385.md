@@ -21,8 +21,8 @@ LEI N. 2.963 , de 13 de de 19 62 dezembro Concede auxílio à Federação Carnav
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Chefe do Executivo autorizado a cog ceder um auxílio anual de 0$ 1.000.000,00 (hum milhão de cruzeiros), à Federação Carnavalesca de João Pessoa, para ajudar nas despe s a s com os clubes carnavalescos que tomarem parte no Carnaval de cada & no •
+**Art. 1º** - Fica o Chefe do Executivo autorizado a cog ceder um auxílio anual de 0$ 1.000.000,00 (hum milhão de cruzeiros), à Federação Carnavalesca de João Pessoa, para ajudar nas despe s a s com os clubes carnavalescos que tomarem parte no Carnaval de cada & no •
 
-**Art. 28** - As despesas concernente ao artigo anterior deverão constar no Orçamento de 1963.
+**Art. 2º** - As despesas concernente ao artigo anterior deverão constar no Orçamento de 1963.
 
-**Art. 38** - Esta Lei entrará en rigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pos soa, 13 de Dezembro de 1962; 74é da Proclamação da República > de
+**Art. 3º** - Esta Lei entrará en rigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pos soa, 13 de Dezembro de 1962; 74é da Proclamação da República > de

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 107, de 30 de maio de 1986
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA
 
 GOVERNADORIA
@@ -31,9 +33,9 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA , faço saber que a Assembléia Legislativa 
 
 torizado a conceder pensão especial, no valor de 2 (dois) sala rios-mínimos, aos ex-combatentes residentes no Estado â data ante rior a 22 de junho de 1983".
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publicação
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação
 
-**Art. 39** - Revogam-se as disposi çoes em contrario.
+**Art. 3º** - Revogam-se as disposi çoes em contrario.
 
 tcit ANGULO ANGELIN
 

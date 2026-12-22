@@ -21,7 +21,7 @@ LEI N. 3.419 , de 18 de Fevereiro de 19 66. Fixa normas e critérios gerais sobr
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Para os efeitos do art. 13, da Lei n° 3.347, de 21 de junho de 1965, cargos técnico-profissionais são aqueles que man - tem correlação com a categoria dos técnico-científicos e para cujo provimento e exercício seja fundamental e predominante a aplicação de conhecimento s técnicos e especializados de nível médio de ensino além dos indispensáveis re quisitos de formação profissional.
+**Art. 1º** - Para os efeitos do art. 13, da Lei n° 3.347, de 21 de junho de 1965, cargos técnico-profissionais são aqueles que man - tem correlação com a categoria dos técnico-científicos e para cujo provimento e exercício seja fundamental e predominante a aplicação de conhecimento s técnicos e especializados de nível médio de ensino além dos indispensáveis re quisitos de formação profissional.
 
 **§ 19** - Tal correlação não haverá de ser apenas presumida, acidental e secundária, mas necessária, essencial e recíproca, entre os respectivos conhecimentos específicos.
 
@@ -35,15 +35,15 @@ GOVÊRNO DA PARAÍBA
 
 **§ 49** - A denominação pura e simples de Assistente Téc nico, Assessor Técnico ou Auxiliar Técnico, sem vinculação expressa ao ramo de conhecimentos ou à natureza especializada do cargo, não autoriza a sua classificação como técnico-profissional, nos termos da conceituação ora esta - belecida .
 
-**Art. 29** - (VETADO)
+**Art. 2º** - (VETADO)
 
-**Art. 38** - (VETADO)
+**Art. 3º** - (VETADO)
 
-**Art. 49** - (VETADO)
+**Art. 4º** - (VETADO)
 
 **Parágrafo único** - (VETADO)
 
-**Art. 59** - (VETADO)
+**Art. 5º** - (VETADO)
 
 a) - (VETADO)
 
@@ -67,15 +67,15 @@ j) - (VETADO) 1) - (VETADO)
 
 m) - (VETADO)
 
-**Art. 69** - (VETADO)
+**Art. 6º** - (VETADO)
 
-**Art. 79** - (VETADO)
+**Art. 7º** - (VETADO)
 
-**Art. 89** - O órgão competente da Secretaria de Estado da Administração Geral apostilará os Títulos dos servidores alcançados pelos benefícios desta Lei.
+**Art. 8º** - O órgão competente da Secretaria de Estado da Administração Geral apostilará os Títulos dos servidores alcançados pelos benefícios desta Lei.
 
 - GOVÊRNO DA PARAÍBA
 
-**Art. 99** - A despesa decorrente do cumprimento deste ato, correrá à conta do crédito especial de que trata o art. 15, da Lei 3. 347, de junho de 1965.
+**Art. 9º** - A despesa decorrente do cumprimento deste ato, correrá à conta do crédito especial de que trata o art. 15, da Lei 3. 347, de junho de 1965.
 
 **Art. 10** - Revogadas as disposições em contrário, esta Lei entr a em vigor a partir de 19 de janeiro de 1966. Palácio do Governo do Estado da Paraíba, em João Pessoa 18 de fevereiro de 1966: 789 da Proclamação da República.
 

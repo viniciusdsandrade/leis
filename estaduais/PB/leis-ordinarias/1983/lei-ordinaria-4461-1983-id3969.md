@@ -21,7 +21,7 @@ LEI N.° 4.461 de 19 83 Reconhece de Utilidade Pú blica a ASSOCIAÇÃO FOICIÓR
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de Utilidade Pública a AS SOCIAÇÃO FOICIÓRICA PARAIBANA - ASS.F.P.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a AS SOCIAÇÃO FOICIÓRICA PARAIBANA - ASS.F.P.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 20 de junho de 1983; 95º da Proclamação da República. MILSON LEITE BR GOVERNADOR Luiz Silvio Ramalho SECRETÁRIO DO INTERIOR E JUSTIÇA
 

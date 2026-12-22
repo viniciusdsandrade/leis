@@ -23,7 +23,7 @@ Autoriza o Poder Executivo Estadual a contratar, junto à União, operação de 
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanc10no a seguinte Lei:
 
-**Art. 10** - Fica o Poder Executivo autorizado a:
+**Art. 1º** - Fica o Poder Executivo autorizado a:
 
 I - Contratar, junto à União, operação de crédito até o montante de Cr$ 200.000.000.000,00 (duzentos bilhões de cr~ zeiros), destinados ao saneamento financeiro do PARAIBAN - Banco do Estado da Paraíba S.A., sob a forma de aumento de capital;
 
@@ -31,7 +31,7 @@ II - Vincular, em garantia da operação de crédito e nos limites dos recursos 
 
 III - Abrir crédito especial, no orçamento da Secretaria das Finanças, no montante necessário à execução da presente Lei.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 28 de agosto de 1992; 1040 da República.
 

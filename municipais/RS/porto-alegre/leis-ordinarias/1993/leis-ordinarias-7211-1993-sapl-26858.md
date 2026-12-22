@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 2542125421/199
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/26858"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Lei%207211.pdf"
 sha256_fonte: "7c1db4911e83e6cdbe59685da1e0b7cd625bcb5facda51a4347f202ad4ac858c"
-sha256_texto: "c5caf3dabd1a9e21839549333c6f276e220cbfb7bc1b5be000f33901d62545b1"
+sha256_texto: "37973f073fab79d5f7f0aed905b6fbc2849571f070b519e827c4339a75e84c84"
 baixado_em: "2026-12-22"
 ---
 
@@ -42,15 +42,15 @@ Art .32- Ficam criadas as seguintes Funções Grati ficadas, que passam a integr
 
 05 Diretor de Escola de 12 Grau Completo 1.1.1.6 05 Vice-Diretor de Escola de 1º Grau Completo 1.1.1.5
 
-**Art. 42** - Ficam criados os Cargos em Comissão e as Funções Gratificadas arroladas no quadro abaixo e que passam a integrar a letra "c" - Quadro dos Cargos em Comissão e Funções Gratificadas - do Anexo I da Lei nº 6309, de 28 de dezembro de 1988:
+**Art. 4º** - Ficam criados os Cargos em Comissão e as Funções Gratificadas arroladas no quadro abaixo e que passam a integrar a letra "c" - Quadro dos Cargos em Comissão e Funções Gratificadas - do Anexo I da Lei nº 6309, de 28 de dezembro de 1988:
 
 QUANT. DENOMINAÇÃO CÓDIGO
 
 01 Coordenador 1.1.2.7 /~, 02 Assistente 2.1.2.5 05 Secretário de Escola I 2.1.1.4
 
-**Art. 52** - Os Cargos em Comissão e as Funções Gra tificadas criados por esta Lei serão lotados por Decreto.
+**Art. 5º** - Os Cargos em Comissão e as Funções Gra tificadas criados por esta Lei serão lotados por Decreto.
 
-**Art. 62** - Altera a redação dos artigos 62 e 82 da Lei nº 6978/91, que passam a vigorar com a seguinte redaçao: "Art. 62 - As unidades de educação infartil ccrnponentes do PMEI, citadas nos incisos I a 111 do artigo anterior, passam a denominar-se Escolas Municipais Infantis."
+**Art. 6º** - Altera a redação dos artigos 62 e 82 da Lei nº 6978/91, que passam a vigorar com a seguinte redaçao: "Art. 62 - As unidades de educação infartil ccrnponentes do PMEI, citadas nos incisos I a 111 do artigo anterior, passam a denominar-se Escolas Municipais Infantis."
 
 "Art.8º - Os órgãos componentes do PHEI, ora cri~ dos, passam a integrar a estrutura da Secretaria Municipal da Educação, conforme Anexo I desta Lei."
 
@@ -62,7 +62,7 @@ L .... ~ ~
 
 01 Diretor de Divisão 1.1.2.7 03 Assessor Especialista 2.1.2.6 01 Assistente Técnico 2.1.1.6 03 Assistente 2.1.2.5 02 Chefe de Núcleo 1.1.1.3"
 
-**Art. 82** - A estrutura estabelecida pela Lei nº 6978/91, poderá ser alterada por Decreto do Prefeito.
+**Art. 8º** - A estrutura estabelecida pela Lei nº 6978/91, poderá ser alterada por Decreto do Prefeito.
 
 **Art. 9º** - As despesas decorrentes da presente Lei correrão à conta das dotações orçamentárias próprias.
 

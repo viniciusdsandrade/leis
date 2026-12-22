@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 462, de 12 de janeiro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 LEI NQ 462 , DE 12 DE JANEIRO DE 1993
@@ -23,15 +25,15 @@ alienar por doação ã Univer sidade Federal de Rondônia o imóvel que mencion
 
 0 GOVERNADOR DO ESTADO DE RONDÔNIA , fa ço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autori\_ zado a alienar por doação, â Universidade Federal de Rondônia o prédio denominado "Palácio dos Parecis", edifiçado sobre o lote nQ 1, da quadra n° 1, setor 10, da planta da área urbana da cida de de Vilhena.
+**Art. 1º** - Fica o Poder Executivo autori\_ zado a alienar por doação, â Universidade Federal de Rondônia o prédio denominado "Palácio dos Parecis", edifiçado sobre o lote nQ 1, da quadra n° 1, setor 10, da planta da área urbana da cida de de Vilhena.
 
 **Parágrafo único** - O imóvel, objeto deste artigo, destina-se ao funcionamento do "Campus" da referida Uni\_ versidade.
 
-Art. 2Q - Na hipótese de extinção do "Cam pus", o imóvel reverterá ao patrimônio do Estado.
+Art. 2º - Na hipótese de extinção do "Cam pus", o imóvel reverterá ao patrimônio do Estado.
 
-Art. 3Q - Esta Lei entra em vigor na da ta de sua publicação.
+Art. 3º - Esta Lei entra em vigor na da ta de sua publicação.
 
-Art. 4Q - Revogam-se as disposições em contrario.
+Art. 4º - Revogam-se as disposições em contrario.
 
 Palácio do Governo do Estado de Rondo
 

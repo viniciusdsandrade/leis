@@ -21,7 +21,7 @@ LEI N° 4.016 DE 25 DE OUTUBRO DE 1978. Reajusta os valores dos níveis de venci
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Os valores dos níveis de vencimentos , os símbolos po e as denominações dos cargos do Quadro de Pessoal da Secretaria do der Legislativo passam a vigorar de acordo com os ANEXOS I, II, III, IV, V, VIII e IX, desta Lei.
+**Art. 1º** - Os valores dos níveis de vencimentos , os símbolos po e as denominações dos cargos do Quadro de Pessoal da Secretaria do der Legislativo passam a vigorar de acordo com os ANEXOS I, II, III, IV, V, VIII e IX, desta Lei.
 
 **Art. 2°** - As Funções Gratificadas, designadas pelos simbolos FG-1, FG-2 e FG-3, ficam reajustadas em 42% ( quarenta e dois por cento) de acordo com o ANEXO VII.
 
@@ -43,7 +43,7 @@ c) para a classe GSA-105-A, os que contarem mais de 25 (vinte e cinco) anos de s
 
 **§ 2°** - No caso do Parágrafo anterior, a majoração será auto maticamente atribuída à proporção que o servidor venha a completar 01 (um) ano de admissão ou renovação de contrato.
 
-**Art. 68** - Fica criado, no Quadro de Pessoal da Secretariada Assembléia, o GRUPO-ATIVIDADES DE NÍVEL SUPERIOR, designado pelo Código PL-ANS-100, abrangendo os cargos já existentes de Agente de Documentaris ta, Agente de Biblioteconomia, Agente Médico, Agente Econômico e Agente- de Contadoria.
+**Art. 6º** - Fica criado, no Quadro de Pessoal da Secretariada Assembléia, o GRUPO-ATIVIDADES DE NÍVEL SUPERIOR, designado pelo Código PL-ANS-100, abrangendo os cargos já existentes de Agente de Documentaris ta, Agente de Biblioteconomia, Agente Médico, Agente Econômico e Agente- de Contadoria.
 
 Parágrafo Único - A progressão funcional dos ocupantes dos cargos do GRUPO-ATIVIDADES DE NÍVEL SUPERIOR far-se-á para o nível imedi atamente superior ao ocupado pelo funcionário, observado o seguinte cri tério:
 
@@ -59,7 +59,7 @@ d) para o nivel 5, os que contarem mais de 28 (vin te e oito) anos de efetivo ex
 
 **Art. 7°** - Fica igualmente criado, no Quadro de Pessoal da Semetaria da Assembléia, o GRUPO-SERVIÇOS TÉCNICOS LEGISLATIVOS , ciesignado pelo Código PL-STL-100, abrangendo os cargos já existentes' de Agente Redator de Atas e Agente Redator de Anais, privativos de gra duados da área de Ciências Humanas e Sociais, e Letras.
 
-**Art. 88** - Ficam classificados no Símbolo DAS-4, os cargos de Assessor Legislativo e Coordenador de Operação Eletrotécnica.
+**Art. 8º** - Ficam classificados no Símbolo DAS-4, os cargos de Assessor Legislativo e Coordenador de Operação Eletrotécnica.
 
 **Art. 9°** - Os atuais cargos de ASSESSOR JURÍDICO, a que alude a Lei n° 3.653/71, em número de 04 (quatro), passam a denominar-se PROCURADOR JURÍDICO, constituindo o Grupo "Serviços Jurídicos", de conformidade com o ANEXO VIII.
 

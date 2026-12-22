@@ -29,7 +29,7 @@ O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e
 
 **Art. 4°** - A taxa de aposentadoria, instituida pelo Decreto-Lei n° 789, de 28 de Janeiro de 1946, será cobrada à razão de dez por cento (10%) sôbre o total das custas, previstas no respectivo Regimento, contadas e recebidas pelo serventuario. Paragrafo unico - Os oficiais de Justiça e Por teiros dos Auditorios pagarão a taxa à razão de cinco por cento (5%).
 
-**Art. 58** - Nenhum serventuário de Justiça neste Estado, no exercício do cargo, gosará de isenção do pagamento da taxa de aposentadoria.
+**Art. 5º** - Nenhum serventuário de Justiça neste Estado, no exercício do cargo, gosará de isenção do pagamento da taxa de aposentadoria.
 
 **§ 19** - Mesmo no caso de não querer o serventu ário receber da parte interessada as custas previstas no Regimento, será paga a taxa de aposentadoria.
 
@@ -63,7 +63,7 @@ mento do pagamento das custas da ação, incidentes e recursos, quando aos atos 
 
 VIII - Os demais serventuários colarão e inut1l1- zarão os sêlos nos atos praticados, nos livros existentes e também nas certidões que fornecerem as partes e nos autos de processos, co mo consta do ítem anterior.
 
-**Art. 82** - Para efeito de fiscalização da taxa de aposentadoria, de que trata esta Lei, os Juizes são obrigados, sob pena de responsabilidade, a visar na primeira e última folha, os 11 vros de notas e outros dos Tabeliaes e Escrivaes distritais e dos demais Escrivães e Oficiais do Registro das pessoas Jurídicas de todos os ofícios, bem como os canhotos dos livros talões dos 0- ficiais do Registro de Imóveis e dos de nascimentos, casamentos e óbitos, interdição, emanicipação e ausências, os quais lhes serão apresentados, para êsse fim, bem assim, ao Promotor respectivo, den tro do prazo de quinze dias, após o encerramento dêsses livros dos canhotos dos talões.
+**Art. 8º** - Para efeito de fiscalização da taxa de aposentadoria, de que trata esta Lei, os Juizes são obrigados, sob pena de responsabilidade, a visar na primeira e última folha, os 11 vros de notas e outros dos Tabeliaes e Escrivaes distritais e dos demais Escrivães e Oficiais do Registro das pessoas Jurídicas de todos os ofícios, bem como os canhotos dos livros talões dos 0- ficiais do Registro de Imóveis e dos de nascimentos, casamentos e óbitos, interdição, emanicipação e ausências, os quais lhes serão apresentados, para êsse fim, bem assim, ao Promotor respectivo, den tro do prazo de quinze dias, após o encerramento dêsses livros dos canhotos dos talões.
 
 **§ 19** - Cumpre ainda aos Juizes e aos Promotores de tôdas as Varas fiscalizar os sêlos da taxa de aposentadoria apos tos em autos e outros papeis e documentos, bem assim, impedir que tenham andamento quaisquer dêsses documentos que não estejam sela- dos de acôrdo com as disposições previstas nesta Lei, com a declaração da "Taxa de aposentadoria", escrita ou carimbada especialmen te.
 
@@ -85,7 +85,7 @@ VIII - Os demais serventuários colarão e inut1l1- zarão os sêlos nos atos pr
 
 em sêlos do Estado, correspondente à quantia das custas que deixou de distribuir aos interessados, se verificada a sua negligência,mes mo não havendo reclamação nêsse sentido, providenciando logo o Juiz para que, pelos meios possíveis, sejam elas distribuidas.
 
-**Art. 92** - Incorre em pena de suspensão, por dez a trinta dias, sem prejuizo da revalidação de acôrdo com o regulamen to do sêlo estadual, o serventuário que deixar de inutilizar o sêlo, bem como, de pagar a taxa de aposentadoria, nos atos a isso su jeitos, de apresentar os talões, livros e processos nos prazos estabelecidos, ou de cumprir qualquer das obrigações previstas nesta lei.
+**Art. 9º** - Incorre em pena de suspensão, por dez a trinta dias, sem prejuizo da revalidação de acôrdo com o regulamen to do sêlo estadual, o serventuário que deixar de inutilizar o sêlo, bem como, de pagar a taxa de aposentadoria, nos atos a isso su jeitos, de apresentar os talões, livros e processos nos prazos estabelecidos, ou de cumprir qualquer das obrigações previstas nesta lei.
 
 **§ 1°** - A imposição da pena de suspensão dependerá de processo administrativo, iniciado ex-ofício, a requerimento do Representante do Ministério Público ou do Representante da Fazenda Estadual, que são obrigados a fiscalizar e cumprir as prescrições da presente Lei, e dar ciência à autoridade judicial competente, das infrações de que, por qualquer meio, tenham conhecimento.
 

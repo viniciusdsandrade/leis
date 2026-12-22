@@ -21,8 +21,8 @@ LEI N.° 3.574 , de 3 de de 19 69 março Reconhece de utilidade púb11 ca o Curs
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica reconhecido de utilidade públi ca o Curso de Datilografia "Santa Terezinha", com sede nesta capital.
+**Art. 1º** - Fica reconhecido de utilidade públi ca o Curso de Datilografia "Santa Terezinha", com sede nesta capital.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 3 de março de 19691 81ª da Proclamação da República. 1R031
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 3 de março de 19691 81ª da Proclamação da República. 1R031
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em i /\_ Atacte

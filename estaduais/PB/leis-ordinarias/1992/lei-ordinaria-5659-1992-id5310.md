@@ -23,11 +23,11 @@ Reconhece de Utilidade Pública o Clube Ferreomedeli sta da Paraíba e dá ou tr
 
 O GOVERNADOR DO ESTADO DA PARA1BA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de utilidade pública o Clube Ferreomedeli sta da Paraíba, com sede e foro no município de João Pessoa, neste Estado.
+**Art. 1º** - Fica reconhecida de utilidade pública o Clube Ferreomedeli sta da Paraíba, com sede e foro no município de João Pessoa, neste Estado.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 27 de outubro de 1992; 1040 da Proclamação da República.
 

@@ -21,6 +21,6 @@ LEI N.° 3.669 , de 19 de de 19 71 outubro Rec nhece de utilidade públi ca a As
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - E reconhecida de utilidade pública a Associação Interamericana de Direito Romano, desta Capital.
+**Art. 1º** - E reconhecida de utilidade pública a Associação Interamericana de Direito Romano, desta Capital.
 
-**Art. 20** - Revogan-se as disposições em contrário, esta Lei entrará en vigor na data de sua publicação. Palácio do Govêro do distado da Paraíba, em João Pessoa, 19 de outubro de 1971; 638 da Prochamação da Repú blica.
+**Art. 2º** - Revogan-se as disposições em contrário, esta Lei entrará en vigor na data de sua publicação. Palácio do Govêro do distado da Paraíba, em João Pessoa, 19 de outubro de 1971; 638 da Prochamação da Repú blica.

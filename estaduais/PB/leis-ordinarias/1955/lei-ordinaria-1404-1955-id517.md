@@ -21,8 +21,8 @@ LEI N° 1.404, DE 26 DE DEZEMBRO DE 1955. Autoriza a concessão de pensão.
 
 O Presidente da Assembléia fas saber que o Poder Legiale tivo do Estado decreta e promulga a seguinte Le1:
 
-**Art. 18** - Fica autorizado o Governador do Estado a conea der a pensão mensal de ($ 600,00 (seiscentos cruseiros) a de Anitados rim Maul, viúva do ex-servidor Jaht Maul.
+**Art. 1º** - Fica autorizado o Governador do Estado a conea der a pensão mensal de ($ 600,00 (seiscentos cruseiros) a de Anitados rim Maul, viúva do ex-servidor Jaht Maul.
 
-**Art. 28** - Para o cumprinento desta lei 11oa autorizado o Chefe do Executivo a abrir o crédito especial até 01.200,00 (mil • dusentos cruzeiros), no corrente exercielo e até (l 7.200,00 (metent] • duzentos cruzeiros) no exercício de 1956.
+**Art. 2º** - Para o cumprinento desta lei 11oa autorizado o Chefe do Executivo a abrir o crédito especial até 01.200,00 (mil • dusentos cruzeiros), no corrente exercielo e até (l 7.200,00 (metent] • duzentos cruzeiros) no exercício de 1956.
 
-**Art. 38** - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 26 de Dezembro de 1955. 1 de anat PRESIDENTE 18 SECRETÁRIO Publicado no DIÁRIO DO PODER IBGISLATIVO de 30-dezembro-1955)
+**Art. 3º** - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 26 de Dezembro de 1955. 1 de anat PRESIDENTE 18 SECRETÁRIO Publicado no DIÁRIO DO PODER IBGISLATIVO de 30-dezembro-1955)

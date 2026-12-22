@@ -23,17 +23,17 @@ O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo, decreta 
 
 **Art. 1º** - Na tranaferência de propriedade de vei- oulos automotores usados, incidirá apenas, a Taxa de Serviços de Trânsito, isento do Impôsto sôbre Vendas e Consignações.
 
-**Art. 22** - A taxa passará a ser cobrada nas seguin tea bases:
+**Art. 2º** - A taxa passará a ser cobrada nas seguin tea bases:
 
 a) automóvel de passeio, caminhão, camionete e semelhantes........ G$2.000,00
 
 b) motocicleta e semelhantes ..... G$1.500,00
 
-**Art. 38** - Considera-se usado, para ofeito desta Lei, o veículo que se achar emplacado no nome do próprio trang ferente na Delegacia de Tránsito da residência do mesmo.
+**Art. 3º** - Considera-se usado, para ofeito desta Lei, o veículo que se achar emplacado no nome do próprio trang ferente na Delegacia de Tránsito da residência do mesmo.
 
-**Art. 42** - A taxa será arrecadada pelas repartiçoes Fiscais do Estado, mediante guia de recolhimento expedida pela autoridade competente da Delegacia de Tránsito.
+**Art. 4º** - A taxa será arrecadada pelas repartiçoes Fiscais do Estado, mediante guia de recolhimento expedida pela autoridade competente da Delegacia de Tránsito.
 
-**Art. 52** - Ficam revogadas as normas atuais relati vas ao assunto e quaisquer disposiçoes em contrário. Palácio do Govêrno do Estado da Paraíba, en Jono Pessoa, 30 de dezembro de 1961; 722 da Proclamação da Repúbli ca. сай озаи
+**Art. 5º** - Ficam revogadas as normas atuais relati vas ao assunto e quaisquer disposiçoes em contrário. Palácio do Govêrno do Estado da Paraíba, en Jono Pessoa, 30 de dezembro de 1961; 722 da Proclamação da Repúbli ca. сай озаи
 
 PUBLICADO NO I Fm 3 / 1°
 

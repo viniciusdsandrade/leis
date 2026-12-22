@@ -27,15 +27,15 @@ Art. lQ - Os õrgãos Públicos da Administração Dire ta e Indireta da Paraíb
 
 Parágrafo Onico - Após a compensação definida neste artigo, eventuais direitos remanescentes serão convertidos em aumento de capital ou renunciados, como forma de preservar o equi líbrio financeiro da Instituição.
 
-Art. 2Q - Os créditos existentes que, por força de convênio ou norma legal, não possam ser compensados ou renuncia- dos, como previsto no artigo anterior, serão pagos pelo Tesouro Estadual, o qual se sub-rogará nos direitos creditórios, promoveg do a aplicação dos recursos segundo estabelecido nesta Lei.
+Art. 2º - Os créditos existentes que, por força de convênio ou norma legal, não possam ser compensados ou renuncia- dos, como previsto no artigo anterior, serão pagos pelo Tesouro Estadual, o qual se sub-rogará nos direitos creditórios, promoveg do a aplicação dos recursos segundo estabelecido nesta Lei.
 
-Art. 3Q - Os orçamentos anuais da Secretaria das Finanças consignarão as dotações para o atendimento de eventuais desembolsos necessários ao cumprimento desta Lei.
+Art. 3º - Os orçamentos anuais da Secretaria das Finanças consignarão as dotações para o atendimento de eventuais desembolsos necessários ao cumprimento desta Lei.
 
 CAE/nvs
 
 -2-
 
-Art. 4Q - Esta Lei entra em vigor na data de sua publica ção.
+Art. 4º - Esta Lei entra em vigor na data de sua publica ção.
 
 Art. SQ - Revoga m-se as dispos ições em centrá - rio.
 

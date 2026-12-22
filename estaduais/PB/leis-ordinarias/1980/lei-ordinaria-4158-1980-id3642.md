@@ -21,12 +21,12 @@ LEI N.° 4.158 , de 2) de de 19 80 junho Autoriza doação de terreno do patrim�
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Chefe do Poder Executivo autori zado a doar à Prefeitura Municipal de Sapé, um terreno localiza do no Distrito de Sobrado, daquele Munícipio, com a área total de dez mi1 metros quadrados (10.000 m2), limitado em suas extre midades com terras pertencentes aos herdeiros do Dr. Flávio Ri Federal, beiro Coutinho, onde está construída a Escola Rural incorporada ao patrimônio do Estado, para construção de estabelecimento de ensino primeiro grau.
+**Art. 1º** - Fica o Chefe do Poder Executivo autori zado a doar à Prefeitura Municipal de Sapé, um terreno localiza do no Distrito de Sobrado, daquele Munícipio, com a área total de dez mi1 metros quadrados (10.000 m2), limitado em suas extre midades com terras pertencentes aos herdeiros do Dr. Flávio Ri Federal, beiro Coutinho, onde está construída a Escola Rural incorporada ao patrimônio do Estado, para construção de estabelecimento de ensino primeiro grau.
 
 **Art. 2°** - O imóvel, uma vez doado, reverterá ao patrimônio do Estado, no prazo de dois (2) anos, contado da da ta da lavratura da escritura de doação, caso não seja utilizado em conformidade com o disposto no artigo anterior.
 
-**Art. 39** - A Secretaria da Administração, por seu setor competente, adotará as providências necessárias à efetiva ção da transferência do imovel objeto da presente Lei.
+**Art. 3º** - A Secretaria da Administração, por seu setor competente, adotará as providências necessárias à efetiva ção da transferência do imovel objeto da presente Lei.
 
 E.P. GABINETE DO GOVERNADOR
 
-**Art. 49** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de 1980, 92? da Proclamação da de junho Republica. ML (TARCÍSIO DE MIRANDA BURITY) @sua der (Osvaldo Trigueiro do Vale)
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de 1980, 92? da Proclamação da de junho Republica. ML (TARCÍSIO DE MIRANDA BURITY) @sua der (Osvaldo Trigueiro do Vale)

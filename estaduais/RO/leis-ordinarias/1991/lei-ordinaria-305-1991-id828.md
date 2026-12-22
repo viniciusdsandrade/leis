@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 305, de 07 de janeiro de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 -r»-
 
 LEI N° 305 DE 07 DE JANEIRO DE 1991.
@@ -21,7 +23,7 @@ Altera, dá nova redação e revo ga dispositivos do Decreto-Lei no 09-A, de 09 
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguin te Lei:
 
-Art. 1Q - o Decreto-Lei nQ 09-A, de 09 de março de 1982, ESTATUTO DOS POLICIAIS MILITARES, passa a vigo rar com as seguintes alterações:
+Art. 1º - o Decreto-Lei nQ 09-A, de 09 de março de 1982, ESTATUTO DOS POLICIAIS MILITARES, passa a vigo rar com as seguintes alterações:
 
 "Art. 2Q - A Polícia Militar, força auxi liar, reserva do Exército e instituição permanente, baseada na hierarquia e na disciplina, subordinada diretamente ao Governador do Estado, cabe a polícia ostensiva, a preservação da ordem pú blica e execução de atividade de defesa civil, através dos seguin tes tipos de policiamento:
 
@@ -311,15 +313,15 @@ VI - 1/3 (um terço) para cada perío do, consecutivo ou não, de 02 (dois) anos
 
 **Art. 3°** - Reenumera os arts. 138 e 139, respectivamente, para 139 e 140.
 
-Art. 4Q - Ficam acrescentados os §§ 1Q, grafo único passa a § 39 do mesmo artigo, 13 do art. 15, os incisos V e VI ao . 72 e o parágrafo único passa a § lQ,os 125.
+Art. 4º - Ficam acrescentados os §§ 1Q, grafo único passa a § 39 do mesmo artigo, 13 do art. 15, os incisos V e VI ao . 72 e o parágrafo único passa a § lQ,os 125.
 
-Art. 5Q - O § 1Q do art. 69 passa a para grafo único.
+Art. 5º - O § 1Q do art. 69 passa a para grafo único.
 
 13.
 
-Art. 6Q - Revogam-se os incisos I do § IQ do art. 44; § 3Q do art. 48; § 39 do art. 49; parágrafo únjL co do art. 52; § 2o do art. 69; incisos I e II do art. 107; art. 108; inciso I do § 2Q do art. 112; §§ 19, 29, 39 do art. 130 e o art. 131, do Decreto-Lei n9 09-A, de 09 de março de 1982 e demais disposições em contrário.
+Art. 6º - Revogam-se os incisos I do § IQ do art. 44; § 3Q do art. 48; § 39 do art. 49; parágrafo únjL co do art. 52; § 2o do art. 69; incisos I e II do art. 107; art. 108; inciso I do § 2Q do art. 112; §§ 19, 29, 39 do art. 130 e o art. 131, do Decreto-Lei n9 09-A, de 09 de março de 1982 e demais disposições em contrário.
 
-**Art. 79** - Esta Lei entra em vigor na da ta de sua publicação.
+**Art. 7º** - Esta Lei entra em vigor na da ta de sua publicação.
 
 Palácio do Governo do Estado de Rondo nia, em 07 de janeiro de 199 , 1039 da República.
 

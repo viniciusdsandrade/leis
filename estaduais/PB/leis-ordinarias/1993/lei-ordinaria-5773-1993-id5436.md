@@ -25,9 +25,9 @@ O GOVEH.NADOR DO ESTADO DA PARA1BA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica reconhecida de utilidade pública a Associação Comunitária e Beneficente de Mogeiro-PB., e dá outras providências.
 
-Art. 2Q - Esta Lei entrará em vigor a partir da data de sua publicação.
+Art. 2º - Esta Lei entrará em vigor a partir da data de sua publicação.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 12 de julho de 1993; 105º da Proclamação da República.
 

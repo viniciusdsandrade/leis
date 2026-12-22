@@ -23,9 +23,9 @@ Autoriza a criar urna Escola Estadual de 20 Grau, e dá outras providências .
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 10** - Fica o Poder Executivo autorizado a criar urna Escola de 20 grau, no Bairro Popular, Município de Santa Rita.
+**Art. 1º** - Fica o Poder Executivo autorizado a criar urna Escola de 20 grau, no Bairro Popular, Município de Santa Rita.
 
-**Art. 20** - Essa Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Art. 2º** - Essa Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 28 de agosto de 1989; 1010 da Proclamação da República.
 

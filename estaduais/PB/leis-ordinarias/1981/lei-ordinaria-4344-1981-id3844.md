@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARA BA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1°** - Fica reconhecida de Utilidade Pública a AUGUS TA E RESPEITÁVEL 'LOJA SIMBÓLICA CARNEIRO DA CUNHA', com sede e foro na Cidade de João Pessoa.
 
-**Art. 29** - Esta Lei terá vigência na data de sua publica ção, ficando revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de dezembro de 1981; 93º da Proclamação da República. ( Tarcísio de Miranda Burity ) GOVERNADOR ( Ananias Pordeus Gadelha ) SECRETÁRIO DO INTERIOR E JUSTIÇA
+**Art. 2º** - Esta Lei terá vigência na data de sua publica ção, ficando revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de dezembro de 1981; 93º da Proclamação da República. ( Tarcísio de Miranda Burity ) GOVERNADOR ( Ananias Pordeus Gadelha ) SECRETÁRIO DO INTERIOR E JUSTIÇA
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 29112/ 108L

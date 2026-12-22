@@ -27,7 +27,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - A "Tabela D - Taxa de Utilização de Serviços Públicos", a que se refere o art. 2° da Lei nº 5.127, de 27 de janeiro de 1989, passa a vigorar com nova redação, conforme publicação anexa.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 3°** - Revogam-se as disposições em contrário.
 

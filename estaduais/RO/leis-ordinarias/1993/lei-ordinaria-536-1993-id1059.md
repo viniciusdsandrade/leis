@@ -23,10 +23,10 @@ DEZEMBRO Declara de utilidade pública a Associação de Assistência Téc nica 
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-**Art. 19** - Fica declarada de Utilidade Pública a Associação de Assistência Técnica e Extensão Rural do Es tado de Rondônia-EMATER; com sede na cidade de Porto Velho.
+**Art. 1º** - Fica declarada de Utilidade Pública a Associação de Assistência Técnica e Extensão Rural do Es tado de Rondônia-EMATER; com sede na cidade de Porto Velho.
 
 **Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 39** - Revogam-se as disposições em contrário. Governo do Estado de Rondô Palacio do nia, em 27 de dezembro de 1993, 105º da República. OSWALDO PIANA FILHO Governador
+**Art. 3º** - Revogam-se as disposições em contrário. Governo do Estado de Rondô Palacio do nia, em 27 de dezembro de 1993, 105º da República. OSWALDO PIANA FILHO Governador
 
 Diário Oficial 11 28112193 Pubicado no n°2929

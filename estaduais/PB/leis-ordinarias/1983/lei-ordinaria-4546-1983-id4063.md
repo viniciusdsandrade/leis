@@ -21,9 +21,9 @@ LEI N.° 4.546 DEZEMBRO Autoriza o Poder Executivo a contratar empréstimo com a
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica o Poder Executivo autorizado a contra tar empréstimo com a Caixa Econômica Federal, através do Fundo de Apoio ao Desenvolvimento Social - FAS, no montante de 146.518 (cento e quaren ta e seis mil quinhentas e dezoito) Obrigações Reajustaveis do Tesouro Nacional - ORTN, destinado ao Programa de Melhoria dos Serviços de Saúde - Ampliação da Rede de Atendimento, cujo valor contratado em ORTN serã ajustado ao cruzeiro na época das liberações dos recursos financia dos .
+**Art. 1º** - Fica o Poder Executivo autorizado a contra tar empréstimo com a Caixa Econômica Federal, através do Fundo de Apoio ao Desenvolvimento Social - FAS, no montante de 146.518 (cento e quaren ta e seis mil quinhentas e dezoito) Obrigações Reajustaveis do Tesouro Nacional - ORTN, destinado ao Programa de Melhoria dos Serviços de Saúde - Ampliação da Rede de Atendimento, cujo valor contratado em ORTN serã ajustado ao cruzeiro na época das liberações dos recursos financia dos .
 
-**Art. 29** - As condições de financiamento, no que consiste ao desembolso, prazos de contrato para financiamento, de carência e de amortização, taxas de juros e reembloso, serão negociadas entre o Governo do Estado e a Caixa Econômica Federal, respeitadas as normas so bre a matéria.
+**Art. 2º** - As condições de financiamento, no que consiste ao desembolso, prazos de contrato para financiamento, de carência e de amortização, taxas de juros e reembloso, serão negociadas entre o Governo do Estado e a Caixa Econômica Federal, respeitadas as normas so bre a matéria.
 
 **Art. 39** - Para garantia do principal e acessórios, fica o Poder Executivo autorizado a vincular cotas-partes do Imposto So bre Circulação de Mercadorias e/ou, do Fundo de Participação dos Estados - FPE, obrigando-se a consignar anualmente em seu orçamento, durante a vigência do contrato, parcelas das referidas cotas-partes suficien
 

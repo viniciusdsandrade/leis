@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 4011140111/198
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/25202"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20218.pdf"
 sha256_fonte: "442749a290d707045375e99c7296a8181c36de58234ac273c3b1fe4b6b116886"
-sha256_texto: "50c5c5553c1a99a7aa10e796ea02460e18c756924c85d8beb520791a03805b9e"
+sha256_texto: "47f6ddc221deaa0206153fbe5cda5c7e370d42dba954e1fa6cf252ded96948a0"
 baixado_em: "2026-12-22"
 ---
 
@@ -30,7 +30,7 @@ Dispõe sobre a alienação e conces são de direito real de uso de pr~ prios mu
 
 O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Cimara Municipal aprovou e eu sanciono a seguinte Lei Complementar: DAS DISPOSIÇÕES PRELIMINARES
 
-**Art. 12** - A alienação e concessão de direito real de uso de próprios municipais no Porto Seco, assim compr(;endl.daa área a que se refere o artigo 1º da Lei Complementar nº 82, de 17 de janeiro de 1983, observará o disposto na presente Lei Complementar.
+**Art. 1º** - A alienação e concessão de direito real de uso de próprios municipais no Porto Seco, assim compr(;endl.daa área a que se refere o artigo 1º da Lei Complementar nº 82, de 17 de janeiro de 1983, observará o disposto na presente Lei Complementar.
 
 **Parágrafo único** - Os próprios municipais, a serem alienados ou concedidos, constituem-se de áreas territoriais localizadas nos diferentes setores em que ~e acha dividida a área do Porto Seco, para fins de regime urbanistico, conforme planta que acompanha esta Lei Complementar, sob a forma de Anexo Único.
 
@@ -50,7 +50,7 @@ O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Cimara Municipal aprovou
 
 **§ 22** - A venda das áreas territoriais será ~ vista ou a prazo, observada neste ~ltimo cáso a correção monetária estabelecida em Edital.
 
-**Art. 52** - A área máxima a ser adjudicada em cada
+**Art. 5º** - A área máxima a ser adjudicada em cada
 
 I - 250m2 (duzentos e cinqüenta metros quadrados) por empregado de transportadora ou de consórcio de transportadoras, no Setor de Terminais Privados; 11 - 30.000m2 (trinta mil metros quadrados) nos de mais setores do Porto Seco, exclu1do o Setor de Terminais Priva=- dos.
 
@@ -58,7 +58,7 @@ I - 250m2 (duzentos e cinqüenta metros quadrados) por empregado de transportado
 
 **§ 22** - Em qualquer hipótese, a área objeto de com pra e venda não poderá ser inferior a 2.000m2 (dois mil metros quadrados).
 
-**Art. 62** - Os instrumentos de compra e venda de áreas territoriais firmados com base na presente Lei Complementar, atendidas as demais formalidades essenciais à validade do nee0- cio jur1dico, deverão conter, obrigatoriamente, as seguintes Clrul sulas e condições:
+**Art. 6º** - Os instrumentos de compra e venda de áreas territoriais firmados com base na presente Lei Complementar, atendidas as demais formalidades essenciais à validade do nee0- cio jur1dico, deverão conter, obrigatoriamente, as seguintes Clrul sulas e condições:
 
 I - efetiva utilização das áreas adquiridas em conformidade com sua destinação institucional, nos termos da Lei Complementar nº 82, de 17 de janeiro de 1983; 11 - a edificação de, no m1nimo, 12,5% (doze e meio) da área territorial adquirida, no prazo máximo de 18 (dezoito)m~ ses, a contar da assinatura do contrato; lI! - a multa de 2% (dois por cento) do valor total do contrato por mês de atraso, na edificação de que trata o inc! so 11 deste artigo; "
 
@@ -74,9 +74,9 @@ VI - o direito de ressarcimento do Município, na hi pótese de que venha custea
 
 VII - pacto comissório expresso,'na hipótese de venda a prazo e a faculdade~do Municipio rescindir o contrato no caso de atraso de pagamento das prestações devidas por periodo sup~ rior a 90 (noventa) dias.
 
-**Art. 72** - O Município poderá promover, além da al~ enação, a concessão de direito real de uso das áreas terr1tor1a1s localizadas no setor de Abastecimento e Oficinas e no Setor de A- poio do Porto Seco.
+**Art. 7º** - O Município poderá promover, além da al~ enação, a concessão de direito real de uso das áreas terr1tor1a1s localizadas no setor de Abastecimento e Oficinas e no Setor de A- poio do Porto Seco.
 
-**Art. 82** - Fica o Executivo Municipal autorizado a celebrar contratos de concessão de direito real de uso das áreas a que se refere o artigo 72 desta Lei Complementar, mediante prévia licitação, sob a modalidade de concorrincia, observadas as se guintes condições básicas:
+**Art. 8º** - Fica o Executivo Municipal autorizado a celebrar contratos de concessão de direito real de uso das áreas a que se refere o artigo 72 desta Lei Complementar, mediante prévia licitação, sob a modalidade de concorrincia, observadas as se guintes condições básicas:
 
 I - pagamento pelo concessionário de importância mensal equivalente, no mínimo, a 0,5% do valor a que se refere o artigo 42 e seu parágrafo primeiro desta Lei Complementar, por me tro quadrado de terreno concedido; 11 - a área, objeto de concessão, não excederá, em cada caso, de 30.000m2 (trinta mil metros quadrados); 111 - efetiva instalação pelo concessionário de atividade prevista no Anexo 2 da Lei Complementar nº 82, de 17 de j~ neiro de 1983, de acordo com setor de localização da área conce- '. ' dida, observados os prazos de inicio ' e termino . da obra estabelec~ dos no Edital, como condição resolutória do ajuste, nos termos do artigo 72, § 32 do Dec!:,eto-Lei n2 271, de 27 de fevereiro de 1967;
 
@@ -92,7 +92,7 @@ VI - incorporaçio das benfeitorias realizadas no pa trimônio público municipa
 
 VII - prévia e expressa anuêncià do Munic!pio ~ trans ferência pelo concessionirio a terceiros do direito real concedi= do, inclusive para fins de prestaçio de garantia, tendo em vista a obtençio de empréstimos para sua instalaçio na irea do Porto Se co.
 
-**Art. 92** - A construçio e exploraçio de terminaisde carga no setor de Terminal Público e da Central de Fretes no Parque de Estacionamento do Porto Seco, poderi ser objeto de conces sio, mediante prévia licitaçio, na forma de concorrência. DISPOSIÇÕES GERAIS E FINAIS
+**Art. 9º** - A construçio e exploraçio de terminaisde carga no setor de Terminal Público e da Central de Fretes no Parque de Estacionamento do Porto Seco, poderi ser objeto de conces sio, mediante prévia licitaçio, na forma de concorrência. DISPOSIÇÕES GERAIS E FINAIS
 
 **Art. 10** - Som~nte ap6s a alienaçio da totalidade das ireas disponlveis no Setor dos Terminais Privados, será admitida a instalaçio de empresas transportadoras de cargas fracionadas ou parceladas em outras Unidades Territoriais de Planejamento do Municlpio, observado o zoneamento de uso vigorante.
 

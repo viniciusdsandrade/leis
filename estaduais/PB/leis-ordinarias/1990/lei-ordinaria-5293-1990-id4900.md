@@ -23,11 +23,11 @@ Reconh ece de Utilida de Públic a a Associação Rural Comun itária da Comuni 
 
 O GOVER NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 10** - Fica reconh ecida de utilida de públic a a As- sociaçã o Comun itária da Comuni dade de Laje da Onça de Tavare s-Pb. (ARCLON).
+**Art. 1º** - Fica reconh ecida de utilida de públic a a As- sociaçã o Comun itária da Comuni dade de Laje da Onça de Tavare s-Pb. (ARCLON).
 
-**Art. 20** - Revoga m-se as dispos ições em contrá rio.
+**Art. 2º** - Revoga m-se as dispos ições em contrá rio.
 
-**Art. 30** - Esta Lei entrar á em vigor na data da sua publica ção.
+**Art. 3º** - Esta Lei entrar á em vigor na data da sua publica ção.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de julho de 1990; 1020 da Proclam ação da Repúbl ica.
 

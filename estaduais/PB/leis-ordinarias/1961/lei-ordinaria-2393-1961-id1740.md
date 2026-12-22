@@ -21,13 +21,13 @@ LEI N. 2.393 de 11 de Outubro de 19 61 Autoriza o Govêrno do Estado a conceder 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a conce der uma pensão mensal de ($2.000,00(dois mil cruzeiros) a Valde te, Hilberto e Maria das Lágrimas, filhos do ex-Sargento da Po- 11cia Militar, Humberto Pereira dos Santos.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conce der uma pensão mensal de ($2.000,00(dois mil cruzeiros) a Valde te, Hilberto e Maria das Lágrimas, filhos do ex-Sargento da Po- 11cia Militar, Humberto Pereira dos Santos.
 
-**Art. 28** - A pensão de que trata o artigo anterior será paga aos beneficiários Hilberto, enquanto menor e Valdete • Maria das Lágrimas, enquanto não contrairem núpoias.
+**Art. 2º** - A pensão de que trata o artigo anterior será paga aos beneficiários Hilberto, enquanto menor e Valdete • Maria das Lágrimas, enquanto não contrairem núpoias.
 
-**Art. 38** - Fica, igualmente, autorizado o Govêrno do Estado a abrir no presente exercício, o crédito especial necessário ao atendimento desta Lei.
+**Art. 3º** - Fica, igualmente, autorizado o Govêrno do Estado a abrir no presente exercício, o crédito especial necessário ao atendimento desta Lei.
 
-**Art. 48** - ...(VETADO)
+**Art. 4º** - ...(VETADO)
 
 Art. 5ª - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de outubro de 1961; 72ª da Proclamação da República. teco
 

@@ -27,4 +27,4 @@ O Presidente da Assembléia faz saber que o Poder - Legislativo do Estado decret
 
 Art. 2ª - Fica o Governo do Eatado autorizado a abri no presente exercíco, o crédito necessário ao atendimento da respeg tiva despêsa.
 
-**Art. 38** - Esta lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 10 de Abril de 1957. Tatain terian de PRESIDENTE мава Te SECRBE&RIO Tilinas лити 28 SECRETAÑIO
+**Art. 3º** - Esta lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 10 de Abril de 1957. Tatain terian de PRESIDENTE мава Te SECRBE&RIO Tilinas лити 28 SECRETAÑIO

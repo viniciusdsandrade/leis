@@ -21,9 +21,9 @@ LEI N.° 3.561 , de 23 de de 19 69 janeiro Confere cidadania paraibana ao Ge ner
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica conferido ao General Afonso Augusto de Albuquerque Lima, Ministro do Interior, o Título de CIDADÃO PARAIBANO, que lhe sera entregue em sessão solene.
+**Art. 1º** - Fica conferido ao General Afonso Augusto de Albuquerque Lima, Ministro do Interior, o Título de CIDADÃO PARAIBANO, que lhe sera entregue em sessão solene.
 
-**Art. 20** - Esta lei entrará em vigor na data de sua pu - blicação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João Pessoa, 23 de janeiro de 1969; 810 da Proclamaçao da Republica
+**Art. 2º** - Esta lei entrará em vigor na data de sua pu - blicação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João Pessoa, 23 de janeiro de 1969; 810 da Proclamaçao da Republica
 
 PUBLICADO! → 62 0 1
 

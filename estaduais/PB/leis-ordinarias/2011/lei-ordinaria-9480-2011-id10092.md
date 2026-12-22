@@ -27,9 +27,9 @@ Declara de relevante interesse social os Conselhos Tutelares do Estado da Paraí
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciouo a seguinte Lei:
 
-**Art. 10** Declara de relevante interesse social os Omselhos Tutelares do Estado da Paraíba.
+**Art. 1º** Declara de relevante interesse social os Omselhos Tutelares do Estado da Paraíba.
 
-**Art. 20** Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de outubro , de 2011; 123 0 da Proclamação da &\j'blica.
 

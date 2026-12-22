@@ -21,19 +21,19 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 Art. 1e - É concedido aumento de vencimentos, salários e proventos aos funcionários civís, aos m1l1ta res, aos extranumerários, aos inativos e ao pessoal em dispo nibilidade do Estado.
 
-**Art. 22** - Os padrões alfabéticos de venc1- mentos dos cargos do Quadro Único do Estado passam a ter os seguintes valores mensais: 680,00ł 780,00 880,00 980,00ł 1.160,00 1.360,00 1.560,00 1.760,00 1.960,00 Vetado Vetado Vetado
+**Art. 2º** - Os padrões alfabéticos de venc1- mentos dos cargos do Quadro Único do Estado passam a ter os seguintes valores mensais: 680,00ł 780,00 880,00 980,00ł 1.160,00 1.360,00 1.560,00 1.760,00 1.960,00 Vetado Vetado Vetado
 
 Publícada no DIáRiO OFICIAL de 29 de janeiro corrente. SECRETARIa DO GUTEINO, 30 Faneito - 1950
 
 2. THOR DA O Vetado Vetado Vetado Vetado Vetado Vetado Vetado
 
-**Art. 30** - As referências de salários dos extranumerarios mensalistas passam a vigorar com os seguin - tes valores mensais: I • 510,00 II 550,00 III 600,00 IV 650,00ł 680,00ł VI 700,00 VII 750,00 VIII 800,00ł IX .. 850,00ł x .. 900,00 XI 950,00 XII 1.000,00 XIII 1.100,00 XIV 1.200,00 XV 1.300,00 1.400,00 XVI • • XVII 1.500,00 XVIII Vetado Vetado XIX Vetado XX
+**Art. 3º** - As referências de salários dos extranumerarios mensalistas passam a vigorar com os seguin - tes valores mensais: I • 510,00 II 550,00 III 600,00 IV 650,00ł 680,00ł VI 700,00 VII 750,00 VIII 800,00ł IX .. 850,00ł x .. 900,00 XI 950,00 XII 1.000,00 XIII 1.100,00 XIV 1.200,00 XV 1.300,00 1.400,00 XVI • • XVII 1.500,00 XVIII Vetado Vetado XIX Vetado XX
 
 **Parágrafo único** - As Regentes de Classe, mensalistas, a que se refere o art. 64, da Lei n° 320, de 8 de Janeiro de 1949, ficam classificadas na referência II, deg ta Tabela.
 
 3.
 
-**Art. 49** - Aos extranumerários contratados, 1n clusive os que gosam as regalias da Lei n° 127, de 28 de dezembro de 1936, e que percebam vencimentos até ($ 500,00, f1- ca concedido o aumento de $ 150,00 mensais. Parágrafo 19 - Aos extranumerários contrata - dos, inclusive os que gosam as regalias da Lei n° 127, de 28 de dezembro de 1936, e que percebam vencimentos superiores a \* 500,00 fica concedido o aumento de @$ 100,00 mensais. - Ve tado en relação aos vencimentos acima de @$ 1.000,00. Parágrafo 2e - Os diaristas passam a perceber o seu salário na forma da seguinte Tabela: Até @$ 10,00 7,00 . 7,10 a 9,00 12,00 De 14,00 De 9,10 a 11,00 11,10 a 13,00 16,00 De 13,10 a 15,00 18,00 De 20,00 15,10 a 17,00 De 17,10 a 19,00 22,00 De 24,00 21,00 19,10 a De 26,00 23,00 21,10 a De 28,00 De 23,10 a 25,00 De 27,00 25,10 30,00 32,00 27,10 a 29,00. De 34,00 29,10 a 31,00 De 36,00 31,10 a 35,00 De 38,00 33,10 a 35,00 De 35,10 a 37,00 Vetado De Vetado De 31,10 a 39,00 39,10 a 41,00 Vetado De 41,10 a 44,00 Vetado De 44,10 a 47,00 Vetado De Vetado 47,10 a 50,00 De Paragrafo 3º - Os funcionarios inativos e disponibilidade passam a perceber na forma da seguinte Tabela: Até mais ($ 300,00 200,00 301,00 130,00 399,00 De a 140,00 499,00ł 400,00ł De 150,00 500,00 599,00 De
+**Art. 4º** - Aos extranumerários contratados, 1n clusive os que gosam as regalias da Lei n° 127, de 28 de dezembro de 1936, e que percebam vencimentos até ($ 500,00, f1- ca concedido o aumento de $ 150,00 mensais. Parágrafo 19 - Aos extranumerários contrata - dos, inclusive os que gosam as regalias da Lei n° 127, de 28 de dezembro de 1936, e que percebam vencimentos superiores a \* 500,00 fica concedido o aumento de @$ 100,00 mensais. - Ve tado en relação aos vencimentos acima de @$ 1.000,00. Parágrafo 2e - Os diaristas passam a perceber o seu salário na forma da seguinte Tabela: Até @$ 10,00 7,00 . 7,10 a 9,00 12,00 De 14,00 De 9,10 a 11,00 11,10 a 13,00 16,00 De 13,10 a 15,00 18,00 De 20,00 15,10 a 17,00 De 17,10 a 19,00 22,00 De 24,00 21,00 19,10 a De 26,00 23,00 21,10 a De 28,00 De 23,10 a 25,00 De 27,00 25,10 30,00 32,00 27,10 a 29,00. De 34,00 29,10 a 31,00 De 36,00 31,10 a 35,00 De 38,00 33,10 a 35,00 De 35,10 a 37,00 Vetado De Vetado De 31,10 a 39,00 39,10 a 41,00 Vetado De 41,10 a 44,00 Vetado De 44,10 a 47,00 Vetado De Vetado 47,10 a 50,00 De Paragrafo 3º - Os funcionarios inativos e disponibilidade passam a perceber na forma da seguinte Tabela: Até mais ($ 300,00 200,00 301,00 130,00 399,00 De a 140,00 499,00ł 400,00ł De 150,00 500,00 599,00 De
 
 4• 600,00 a €$ 160,00 699,00 mais De 700,00 a 799,00 170,00 800,00 a De 180,00 899,00 .... 900,00 a 999,00 De 190,00 1.000,00 De 1.199,00 Vetado .... 1.200,00 a 1.399,00ł De Vetado ..... 1.400,00 a 1.599,00 Vetado De .... 1.600,00 a 1.799,00 De Vetado 1,800,00 ₴ 1.899,00 De Vetado 2.000,00 a mais De Vetado
 
@@ -41,7 +41,7 @@ Publícada no DIáRiO OFICIAL de 29 de janeiro corrente. SECRETARIa DO GUTEINO, 
 
 5.
 
-**Art. 68** - Vetado.
+**Art. 6º** - Vetado.
 
 **Art. 79** - Fica o Governador do Estado auto rizado a abrir o crédito necessário à execução da presente lei.
 

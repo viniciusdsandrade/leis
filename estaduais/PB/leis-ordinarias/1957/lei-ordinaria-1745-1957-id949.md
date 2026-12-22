@@ -19,8 +19,8 @@ baixado_em: 2026-10-13
 
 O Presidente da Assembléia fas saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei;
 
-**Art. 10** - Fica o Poder Executivo autorizado a aumentar para (l 1.000,00 (hum mil cruzeiros), a pensão concedida a d. Ma ria Gertrudes de Andrade Sá, pela Lei n$ 1.015, de 8 de Janeiro de 1954.
+**Art. 1º** - Fica o Poder Executivo autorizado a aumentar para (l 1.000,00 (hum mil cruzeiros), a pensão concedida a d. Ma ria Gertrudes de Andrade Sá, pela Lei n$ 1.015, de 8 de Janeiro de 1954.
 
-**Art. 28** - Para ocorrer às despesas com o pagamento do aumento de que trata o artigo anterior, fica o Chefe do Executivo a torizado a abrir o crédito especial, até a importância de @ ....... 3.200,00 (três mil e duzentos cruzeiros), no presente exercielo.
+**Art. 2º** - Para ocorrer às despesas com o pagamento do aumento de que trata o artigo anterior, fica o Chefe do Executivo a torizado a abrir o crédito especial, até a importância de @ ....... 3.200,00 (três mil e duzentos cruzeiros), no presente exercielo.
 
-**Art. 38** - Esta Le1 entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 17 de Julho de 1957. Kaka Semante de DoaR PRESIDENTE 10 SECRETARIO 20 SECRETÁRIO
+**Art. 3º** - Esta Le1 entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 17 de Julho de 1957. Kaka Semante de DoaR PRESIDENTE 10 SECRETARIO 20 SECRETÁRIO

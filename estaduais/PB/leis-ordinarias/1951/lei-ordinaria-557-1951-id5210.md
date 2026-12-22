@@ -21,9 +21,9 @@ LEI N. 557 de 22 de setembro de 19 51. Cria cargos no Quadro, da Secretaría do 
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica o Quadro da Secretaria do Tribunal de Justiça acrescido de oito cargos de Oficial Administrativo com os padrões alfabéticos de vencimentos assim distribuidos: 2 - H, 2 - I, 2 - J e 2 - K.
+**Art. 1º** - Fica o Quadro da Secretaria do Tribunal de Justiça acrescido de oito cargos de Oficial Administrativo com os padrões alfabéticos de vencimentos assim distribuidos: 2 - H, 2 - I, 2 - J e 2 - K.
 
-**Art. 20** - Para o provimento dos cargos de acesso criados pela presente Lei não será exigido o interstício de 730 dias no exercício da classe anterior, quando não haja funcionários que o tenham completado em número suficiente para o preenchimento das vagas.
+**Art. 2º** - Para o provimento dos cargos de acesso criados pela presente Lei não será exigido o interstício de 730 dias no exercício da classe anterior, quando não haja funcionários que o tenham completado em número suficiente para o preenchimento das vagas.
 
 **Parágrafo único** - Serão automàticamente pre enchidos os cargos vagos nas classes superiores.
 

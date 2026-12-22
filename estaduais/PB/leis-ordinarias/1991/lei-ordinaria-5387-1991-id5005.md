@@ -25,13 +25,13 @@ art. 20, da Lei no 5.127, de 27 de janeiro de 1989, e dá outras providências .
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - A TABELA "A" a que se refere o art. 20 da
+**Art. 1º** - A TABELA "A" a que se refere o art. 20 da
 
 Lei no 5.127, de 27 de janeiro de 1989, pertinente às taxas de Fiscalização e de Utilização de Serviços Públicos, passa a vigorar em conformidade com a Tabela anexa à presente Lei.
 
-**Art. 20** - Revogam-se as disposições em contrário.
+**Art. 2º** - Revogam-se as disposições em contrário.
 
-**Art. 30** - Esta Lei entra em vigor na data de sua publicação, produzindo seus efeitos a partir de 10 de janeiro de 1991.
+**Art. 3º** - Esta Lei entra em vigor na data de sua publicação, produzindo seus efeitos a partir de 10 de janeiro de 1991.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de fevereiro de 1991; 1030 da Proclamação da República.
 

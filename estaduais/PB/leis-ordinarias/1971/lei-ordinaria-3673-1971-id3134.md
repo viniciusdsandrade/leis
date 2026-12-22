@@ -27,6 +27,6 @@ Art. 1ª - Fica o Poder Executivo autorizado a doar à União Federal os terreno
 
 - 2 — precedente se destinam à construção do edifício séde da Diretoria Estadual do Ministério da Agricultura.
 
-**Art. 22** - Os imóveis de que trata esta Lei reverterão ao Patrimônio do Estado, caso não sejam utilizados, para fim indicado no parágrafo único, do art. lº, da presente Lei, den tro do prazo de 1 (um) ano, contado a partir da assinatura da escritura de doação.
+**Art. 2º** - Os imóveis de que trata esta Lei reverterão ao Patrimônio do Estado, caso não sejam utilizados, para fim indicado no parágrafo único, do art. lº, da presente Lei, den tro do prazo de 1 (um) ano, contado a partir da assinatura da escritura de doação.
 
 **Art. 3º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 11 de dezembro de 1971; 83º da Proclamação da República.

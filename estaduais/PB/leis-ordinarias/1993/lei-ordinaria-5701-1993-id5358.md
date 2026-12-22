@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 ### TÍTULO I Das Disposições Preliminares
 
-**Art. 10** - Esta Lei regula a remuneração dos integrantes da Polícia Militar do Estado da Paraíba, da Ativa e na I- natividade Remunerada, observadas as disposições dos parágrafos 10 e 11 do artigo 42 da Constituição Federal, os parágrafos 12 e 13 do artigo 41 da Constituição Estadual, e as disposições da Lei Complementar no 11, de 11 de setembro de 1991.
+**Art. 1º** - Esta Lei regula a remuneração dos integrantes da Polícia Militar do Estado da Paraíba, da Ativa e na I- natividade Remunerada, observadas as disposições dos parágrafos 10 e 11 do artigo 42 da Constituição Federal, os parágrafos 12 e 13 do artigo 41 da Constituição Estadual, e as disposições da Lei Complementar no 11, de 11 de setembro de 1991.
 
-**Art. 20** - A estrutura remuneratória dos servidores militares estaduais tem a seguinte constituição:
+**Art. 2º** - A estrutura remuneratória dos servidores militares estaduais tem a seguinte constituição:
 
 I - Soldo;
 
@@ -87,17 +87,17 @@ d) Assistência à Saúde;
 
 e) Conversão em Pecúnia.
 
-**Art. 32** - Remuneração é o somatório das PªE celas devidas, mensal e regularmente, ao servidor militar estadual, pelo efetivo exercício da atividade policial militar, ou, em decorrência deste, quando na Inatividade.
+**Art. 3º** - Remuneração é o somatório das PªE celas devidas, mensal e regularmente, ao servidor militar estadual, pelo efetivo exercício da atividade policial militar, ou, em decorrência deste, quando na Inatividade.
 
 **Parágrafo único** - A remuneração do servidor militar estadual nao está sujeita a penhora, sequestro ou arresto, exceto nos casos especificamente previstos em Lei.
 
-**Art. 42** - Soldo é a parte básica da remuneração, inerente ao posto ou à graduação do servidor militar estadual, e é irredutível.
+**Art. 4º** - Soldo é a parte básica da remuneração, inerente ao posto ou à graduação do servidor militar estadual, e é irredutível.
 
-**Art. 52** - Adicionais são acréscimos ao soldo do servidor militar estadual em razão do tempo de serviço ou da natureza e especificidade do posto ou da graduação.
+**Art. 5º** - Adicionais são acréscimos ao soldo do servidor militar estadual em razão do tempo de serviço ou da natureza e especificidade do posto ou da graduação.
 
 **Parágrafo único** - O adicional de férias não se incorpora à remuneração do servidor militar estadual, quando de sua passagem a Inatividade.
 
-**Art. 62** - Indenizações são parcelas remuneratórias eventuais, devidas ao servidor militar estad al, para com
+**Art. 6º** - Indenizações são parcelas remuneratórias eventuais, devidas ao servidor militar estad al, para com
 
 -3-
 
@@ -105,13 +105,13 @@ pensar despesas realizadas em decorrência do exercício de suas fun çÕes ou d
 
 **Parágrafo único** - As indenizações não se incorporam à remuneração do servidor militar estadual, quando de sua passagem à Inatividade.
 
-Art. 7Q - Auxílios são importâncias em pecúnia concedidos ao servidor militar estadual e sua familia para atender situações especiais ou fatos que tenham repercussão financeira no orçamento familiar.
+Art. 7º - Auxílios são importâncias em pecúnia concedidos ao servidor militar estadual e sua familia para atender situações especiais ou fatos que tenham repercussão financeira no orçamento familiar.
 
-Art. 8Q - Gratificações são parcelas remuneratórias devidas ao servidor militar estadual pelo exercício, ou por condições reunidas ou adquiridas em virtude do exercício de atividades policiais militares.
+Art. 8º - Gratificações são parcelas remuneratórias devidas ao servidor militar estadual pelo exercício, ou por condições reunidas ou adquiridas em virtude do exercício de atividades policiais militares.
 
 **Parágrafo único** - As Gratificações de Compensação Orgânica e de Habilitação Policial Militar são incorporáveis à remuneração do servidor militar estadual, quando da passagem para a Inatividade.
 
-Art. 9Q - O direito de servidor militar estadual à remuneração tem início na data da sua inclusão, nomeação, matricula ou contratação tomando-se como base as datas declaradas nos respectivos atos.
+Art. 9º - O direito de servidor militar estadual à remuneração tem início na data da sua inclusão, nomeação, matricula ou contratação tomando-se como base as datas declaradas nos respectivos atos.
 
 **Art. 10** - o direito do servidor militar estadual à remuneração cessa em virtude de anulação de inclusão, licenciamento, demissão, exclusão a bem da disciplina, perda do posto e patente, e falecimento.
 

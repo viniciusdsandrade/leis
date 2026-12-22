@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 301, de 21 de dezembro de 1990
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 -7 v gS\* GOVERNO DO ESTADO DE RONDÔNIA ^jM GOVERNADORIA
 
 LEI NO 301~ DE 21 DE DEZEMBRO DE 1990.
@@ -25,7 +27,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 DAS DISPOSIÇÕES PRELIMINARES
 
-Art. 1Q - As custas, os emolumentos, a despesa forense e demais despesas cartorárias, que tem por fato gera dor, a prestação de serviços públicos de natureza forense, re gistros públicos e notariais, serão cobrados de acordo com a presente Lei e Tabelas anexas, que da mesma fazem parte inte grante.
+Art. 1º - As custas, os emolumentos, a despesa forense e demais despesas cartorárias, que tem por fato gera dor, a prestação de serviços públicos de natureza forense, re gistros públicos e notariais, serão cobrados de acordo com a presente Lei e Tabelas anexas, que da mesma fazem parte inte grante.
 
 § lo - Os valores tabelados serão fixados e atualizados trimestralmente, tendo por base o valor nominal do Bônus do Tesouro Nacional-BTN, do primeiro mês de cada tr.i mestre (janeiro, abril, julho e outubro), cujo instrumento de política monetária ou similar que o substitua fica adotado co mo padrão de referência ã obtenção da equivalência em cruzei ros.
 
@@ -59,11 +61,11 @@ III - as custas sobre os atos praticados pe los serventuários dos cartórios n�
 
 **§ 20** - Considerar-se-ão gratuitos os atos assim previstos em lei ou decorrentes dos estilos do foro judicial ou extra-judicial ou quando não constante das tabelas.
 
-**Art. 30** - A União, o Estado, o Município e as respectivas Autarquias não estão sujeitos ao pagamento de ães pesa forense, custas e emolumentos em quaisquer atos pratica dos nas serventias.
+**Art. 3º** - A União, o Estado, o Município e as respectivas Autarquias não estão sujeitos ao pagamento de ães pesa forense, custas e emolumentos em quaisquer atos pratica dos nas serventias.
 
 **Parágrafo único** - 0 disposto neste artigo não dispensa o reembolso das custas, emolumentos e despesa foren se ã parte vencedora.
 
-Art. 4Q - São isentos do pagamento de despesa forense, custas e emolumentos:
+Art. 4º - São isentos do pagamento de despesa forense, custas e emolumentos:
 
 I - o beneficiário da Justiça Gratuita;
 
@@ -157,7 +159,7 @@ III - as ações de alimentos em que o valor da prestação mensal não seja sup
 
 **Parágrafo único** - A despesa forense não se apli\_ ca às ações criminais ou penais.
 
-Art. 9Q - Alterado para mais o valor da causa, a diferença da despesa forense será recolhida em até 30 (trin ta) dias.
+Art. 9º - Alterado para mais o valor da causa, a diferença da despesa forense será recolhida em até 30 (trin ta) dias.
 
 #### Capítulo III
 

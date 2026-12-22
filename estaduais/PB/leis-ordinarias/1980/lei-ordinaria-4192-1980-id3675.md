@@ -21,7 +21,7 @@ LEI N.° 4.192 , de 26 de de 1980 novembro Altera a redação dos Artigos 2°, 3
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Ficam alterados os artigos 2º, 3º, 4º, 6° e 7º, da Lei n° 3.995, de 06 de junho de 1978, que dispõe sobre o Grupo de Serviços Jurídicos, os quais passarão a ter a seguinte redação: "Art, 2° - Constituem o Grupo-Serviços Jurídicos, as Categorias Funcionais abaixo discriminadas: Código SJ-301 - Procurador do Estado Código SJ-302 - Advogado de Ofício de 3a. Entrância Código SJ-303 - Advogado de Ofício de 2a. Entrância Código SJ-304 - Procurador Substituto Código SJ-305 - Advogado de OfÍcio Substituto Código SJ-306 - Assistente Jurídico". "Art. 3º - Passarão a integrar as categorias funcionais do Grupo Serviços Jurídicos, mediante transposição, os atuais cargos com atividades correlatas, indicados no Art. 1º desta Lei e Art.174,
+**Art. 1º** - Ficam alterados os artigos 2º, 3º, 4º, 6° e 7º, da Lei n° 3.995, de 06 de junho de 1978, que dispõe sobre o Grupo de Serviços Jurídicos, os quais passarão a ter a seguinte redação: "Art, 2° - Constituem o Grupo-Serviços Jurídicos, as Categorias Funcionais abaixo discriminadas: Código SJ-301 - Procurador do Estado Código SJ-302 - Advogado de Ofício de 3a. Entrância Código SJ-303 - Advogado de Ofício de 2a. Entrância Código SJ-304 - Procurador Substituto Código SJ-305 - Advogado de OfÍcio Substituto Código SJ-306 - Assistente Jurídico". "Art. 3º - Passarão a integrar as categorias funcionais do Grupo Serviços Jurídicos, mediante transposição, os atuais cargos com atividades correlatas, indicados no Art. 1º desta Lei e Art.174,
 
 **§ 2º** da Constituição do Estado, observados os seguintes critérios:
 

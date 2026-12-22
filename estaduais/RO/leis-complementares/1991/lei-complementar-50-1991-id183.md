@@ -21,7 +21,7 @@ LEI COMPLEMENTAR N° 50 DE 19 DE NOVEMBRO DE 1991. Acrescenta parágrafo ao arti
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
 
-**Art. 10** - O artigo 45 da Lei Comple mentar n° 39, de 31 de julho de 1990, que "Dispõe sobre o Regi me Jurídico dos Funcionários Civis do Estado, das Autarquias e Fundações Estaduais", passa a vigorar com o acréscimo do seguin te parágrafo: "Art. 45 -
+**Art. 1º** - O artigo 45 da Lei Comple mentar n° 39, de 31 de julho de 1990, que "Dispõe sobre o Regi me Jurídico dos Funcionários Civis do Estado, das Autarquias e Fundações Estaduais", passa a vigorar com o acréscimo do seguin te parágrafo: "Art. 45 -
 
 **Parágrafo único** - As provas de quita ção com a Fazenda Pública, bem como as declarações de bens e va lores que constituem seu patrimônio, na conformidade do "caput" do presente artigo, devem ser renovadas ano a ano, nos casos de chefias de setores, departamentos, Secretarias de Estado, Autar quias, Diretorias, Fundações e demais cargos de confiança".
 

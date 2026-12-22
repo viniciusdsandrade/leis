@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 32, de 31 de outubro de 1984
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 -•
 
 GOVERNO DO ESTADO DE RONDÔNIA
@@ -33,7 +35,7 @@ DO DE RONDÔNIA
 
 •3 ri Faço saber que a Assembléia Legislativa decreta e eu sanciono a se r guinte Lei:
 
-**Art. 19** Fica o Poder Executivo auto rizado a criar uma Companhia Estadual de Armazéns Gerais, a qual en globará uma rede única de Armazéns necessários às safras vegetais de acordo com as características dos vários grupos de produtos.
+**Art. 1º** Fica o Poder Executivo auto rizado a criar uma Companhia Estadual de Armazéns Gerais, a qual en globará uma rede única de Armazéns necessários às safras vegetais de acordo com as características dos vários grupos de produtos.
 
 Art. 2? 0 Capital Social da Compa nhia Estadual de Armazéns Gerais será dividido em ações, sendo que 51% (cincoenta e um por cento), no mínimo, serão subscritas pelo Es tado de Rondônia.
 
@@ -65,19 +67,19 @@ d) que, em vista da mercadoria depo sitada, os Armazéns emitirão a favor do de
 
 Art. 5? Os armazéns obedecerão a le gislação da Companhia Brasileira de Armazenamento-CIBRAZEM, no que não colidir com as disposições presentes.
 
-**Art. 69** Inclui-se entre as obriga ções da Companhia o de estar aparelhada para, a pedido e por conta dos depositantes, promoverem a venda da mercadoria armazenada, nas condições e datas que foram especificadas.
+**Art. 6º** Inclui-se entre as obriga ções da Companhia o de estar aparelhada para, a pedido e por conta dos depositantes, promoverem a venda da mercadoria armazenada, nas condições e datas que foram especificadas.
 
-**Art. 79** 0 Capital Social excedente ao subscrito pelo Estado será oferecido preferencialmente aos esta belecimentos Bancários que operam no Estado, às Cooperativas e As sociados das Associações Rurais e aos lavradores.
+**Art. 7º** 0 Capital Social excedente ao subscrito pelo Estado será oferecido preferencialmente aos esta belecimentos Bancários que operam no Estado, às Cooperativas e As sociados das Associações Rurais e aos lavradores.
 
 \*
 
 \* GOVERNO DO ESTADO DE RONDÔNIA
 
-**Art. 89** A Companhia instalará suas unidades de armazenamento com capacidade de 1.000.000 (um milhão)de toneladas, obedecendo a seguinte ordem de prioridade: JI-PARANÃ,OU RO PRETO D'OESTE, JARU, ARIQUEMES, PIMENTA BUENO, VILHENA, COLORADO D\*OESTE, COSTA MARQUES e GUAJARÁ-MIRIM, bem como PORTO VELHO e seus respectivos distritos com grande aumento populacional e econômico.
+**Art. 8º** A Companhia instalará suas unidades de armazenamento com capacidade de 1.000.000 (um milhão)de toneladas, obedecendo a seguinte ordem de prioridade: JI-PARANÃ,OU RO PRETO D'OESTE, JARU, ARIQUEMES, PIMENTA BUENO, VILHENA, COLORADO D\*OESTE, COSTA MARQUES e GUAJARÁ-MIRIM, bem como PORTO VELHO e seus respectivos distritos com grande aumento populacional e econômico.
 
 **Parágrafo único** A Companhia poderá construir, também unidade de maior tonelagem, funcionando como en trepostos centrais, em localidades a serem oportunamente determina das.
 
-**Art. 99** Esta Lei entrará em vigor na data de sua publicação.
+**Art. 9º** Esta Lei entrará em vigor na data de sua publicação.
 
 **Art. 10** Revogam-se as disposições em contrario.
 

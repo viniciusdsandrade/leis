@@ -21,10 +21,10 @@ LEI N. 506, de 16 de dezembro Autoriza a abertura do crédito especial de $ 15.0
 
 O Governador do Estado da Paraiba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 10** - Fica o Governo do Estado autori zado a abrir o crédito especial da quantia de quinze milhões de cruzeiros ( ($ 15.000.000,00 ), destinados ao pros seguimento e conclusão das obras de abastecimento d'água e de restauração dos serviços elétricos da Capital.
+**Art. 1º** - Fica o Governo do Estado autori zado a abrir o crédito especial da quantia de quinze milhões de cruzeiros ( ($ 15.000.000,00 ), destinados ao pros seguimento e conclusão das obras de abastecimento d'água e de restauração dos serviços elétricos da Capital.
 
-**Art. 28** - O crédito autorizado por esta
+**Art. 2º** - O crédito autorizado por esta
 
 lei terá vigência nos exercícios de 1950, 1951 e 1952.
 
-**Art. 30** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 16 de dezembro de 1950; 62e da Proclama - ção da República. Mase Farofia
+**Art. 3º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 16 de dezembro de 1950; 62e da Proclama - ção da República. Mase Farofia

@@ -19,8 +19,8 @@ GOVÊRNO DA PARAÍBA LEl N. 1.196, da 2 de abr11 de 1955 Autoriza o Poder Execy 
 
 O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado a abrir o crédito especial de @$ 50.000,00 (cinquenta mil cruzeiros) pa ra atender às despesas de instalação da Auditoria Militar do Estado.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito especial de @$ 50.000,00 (cinquenta mil cruzeiros) pa ra atender às despesas de instalação da Auditoria Militar do Estado.
 
-**Art. 20** - A presente Lei entrara em vigor na data de sua publicação, revogando-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de abril de 1955, 670 da Proclamação da República.
+**Art. 2º** - A presente Lei entrara em vigor na data de sua publicação, revogando-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de abril de 1955, 670 da Proclamação da República.
 
 Publicado no DIARIO OFICIAL de 10 do corrente. GABINETE CIVIL DO GOVERNADOR, 12-AbF11-1955 Torne SECRETÁRIO DO GOVÂNIC

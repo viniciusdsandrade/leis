@@ -21,7 +21,7 @@ LEI N. 567 de 5 de de 19 51. outubro Divide o Estado em três zonas fiscais e cr
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Para efeito de fiscalização das rendas tributárias, será, por decreto do Govêrno, dividido o território do Estado em três zonas fiscais, compreendendo ca da uma o número de regiões fiscais a que se refere o art. 15, parágrafo unico, do decreto-lei nº 443, de 18 de junho de 1943, aconselhado pela conveniência do serviço.
+**Art. 1º** - Para efeito de fiscalização das rendas tributárias, será, por decreto do Govêrno, dividido o território do Estado em três zonas fiscais, compreendendo ca da uma o número de regiões fiscais a que se refere o art. 15, parágrafo unico, do decreto-lei nº 443, de 18 de junho de 1943, aconselhado pela conveniência do serviço.
 
 **Art. 20** - Cada zona fiscal constituira uma Inspetoria Regional de Rendas, que sera provida de um Inspetor, fixado na respectiva séde e escolhido dentre os ocupantes das carreiras de Fiscal de Rendas e Agente Fiscal, de comprovada eficiência e superioridade de conhecimentos técni cos especializados.
 
@@ -31,11 +31,11 @@ Publieada no DIÁRIO OFICIAL de 7 do corrente.
 
 lização e Inspeção, do Departamento da Fazenda.
 
-**Art. 40** - O Inspetor Regional de Rendas su pervisionará dentro da respectíva zona as atividades dos fis cais das regiões e dos chefes das circunscrições fiscais no que se referir a fiscalização e arrecadação das rendas tribu tarias.
+**Art. 4º** - O Inspetor Regional de Rendas su pervisionará dentro da respectíva zona as atividades dos fis cais das regiões e dos chefes das circunscrições fiscais no que se referir a fiscalização e arrecadação das rendas tribu tarias.
 
-**Art. 52** - Ficam criadas e incluidas na Tabela D - Funções gratificadas, do Quadro Único do Estado, 3 ( três ) funções de Inspetor Regional de Rendas, com a grati ficação mensal de () 800,00 (oitocentos cruzeiros) cada uma.
+**Art. 5º** - Ficam criadas e incluidas na Tabela D - Funções gratificadas, do Quadro Único do Estado, 3 ( três ) funções de Inspetor Regional de Rendas, com a grati ficação mensal de () 800,00 (oitocentos cruzeiros) cada uma.
 
-**Art. 68** - É aberto, pela Secretaria das Fi nanças, o crédito especial de f) 15 000,00 (quinze mil cruzei ros), para ocorrer à despesa decorrente da execução desta Lei, no corrente exercício.
+**Art. 6º** - É aberto, pela Secretaria das Fi nanças, o crédito especial de f) 15 000,00 (quinze mil cruzei ros), para ocorrer à despesa decorrente da execução desta Lei, no corrente exercício.
 
 **Art. 7º** - Esta Lei entrará em vigôr na data da sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 5 de outubro de 1951; 632 da Proclamação da Re publica.
 

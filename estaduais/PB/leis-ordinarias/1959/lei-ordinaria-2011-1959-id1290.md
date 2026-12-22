@@ -21,11 +21,11 @@ LEI N. de 1959 Abril Autoriza o Poder Executivo a construir um prédio para a Ca
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a construir um prédio destinado à Cadeia Pública e à Delegacia de Polícia da cidade de Princesa Isabel.
+**Art. 1º** - Fica o Poder Executivo autorizado a construir um prédio destinado à Cadeia Pública e à Delegacia de Polícia da cidade de Princesa Isabel.
 
-**Art. 22** - Para atender às despesas decorrentes da presente Lei, fica o Govêrno do Estado autorizado a abrir o crédito especial de G$ 600.000,00 (seiscentos mil cruzei - ros), pela Secretaria competente.
+**Art. 2º** - Para atender às despesas decorrentes da presente Lei, fica o Govêrno do Estado autorizado a abrir o crédito especial de G$ 600.000,00 (seiscentos mil cruzei - ros), pela Secretaria competente.
 
-**Art. 32** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de abril de 1959, 71½ da Proclamação da Republica. seae pede
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de abril de 1959, 71½ da Proclamação da Republica. seae pede
 
 PUDITADO NO D.O. 1959 Em
 

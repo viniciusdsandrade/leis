@@ -31,9 +31,9 @@ Art. 4º, incisos e seu parágrafo único - VETA DOS.
 
 Art. 58, incisos, alíneas e seu parágrafo úni CO - VETADOS.
 
-**Art. 60** - Fica o Governador do Estado autorizado a abrir o crédito especial, até a importância de $ 10000Q,00 (cem mil cruzeiros), para instalação da Loteria do Estado da Paraíba e regulamentar esta Lei, que entrará em vigor na data de sua publicação.
+**Art. 6º** - Fica o Governador do Estado autorizado a abrir o crédito especial, até a importância de $ 10000Q,00 (cem mil cruzeiros), para instalação da Loteria do Estado da Paraíba e regulamentar esta Lei, que entrará em vigor na data de sua publicação.
 
-**Art. 78** - Revogam-se as disposições em contra r10. Palácio do Govêrno do Estado da Paraíba, João Pessoa, 2 de abril de 1955, 670 da Proclamação da República. Оптомоваачом VE-
+**Art. 7º** - Revogam-se as disposições em contra r10. Palácio do Govêrno do Estado da Paraíba, João Pessoa, 2 de abril de 1955, 670 da Proclamação da República. Оптомоваачом VE-
 
 Publicado no DIÁRTO OFICIAL de 1 do corrente. GABINETE CIVIL DO GOVERNADOR, 12-AbrA1-1955 SECRETÁRIO DO COVÊANO
 

@@ -21,7 +21,7 @@ LEI N. 2.313 de 27 de Autoriza o Govêrno do Estado a conceder uma pensao de Cr.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Lei:
 
-**Art. 12** - Fica instituida uma pensão mensal de C$.... 3.000,00 (três mil cruzeiros) em favor de D$ Inácia Maria Pereira, da Costa, viuva de Pedro Pereira da Costa, ex-gervidor público eg tadual.
+**Art. 1º** - Fica instituida uma pensão mensal de C$.... 3.000,00 (três mil cruzeiros) em favor de D$ Inácia Maria Pereira, da Costa, viuva de Pedro Pereira da Costa, ex-gervidor público eg tadual.
 
 **Art. 22** - E aberto pela Secretaria das Finanças, o cre dito especial de até C$ 36.000,00 (trinta e seis mil cruzeiros) pa ra fazer face à despesa con a execução da presente Lei.
 
@@ -35,7 +35,7 @@ LEI N. 2.314, de 30 de Junho de 19 '1 l econhece de utilidade pública , autoriz
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a dente Lei:
 
-**Art. 12** - Fica reconhecida de utilIdade pública o Cir - culo Operário de Souza, sediado na mesi a cidade.
+**Art. 1º** - Fica reconhecida de utilIdade pública o Cir - culo Operário de Souza, sediado na mesi a cidade.
 
 Art. 2e - E o Chefe do Poder Execi tivo autorizado a sub vencionar com C$ 50.000,00 (cinquenta 111 cruzeiros) anuais, a referida entidade, ... (VETADO).
 

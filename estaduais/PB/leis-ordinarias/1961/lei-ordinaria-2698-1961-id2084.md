@@ -21,8 +21,8 @@ LEI N. 2.698 de 28 de dezembro de 19 61 Autoriza abertura de crédito para fim q
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Chefe do Executivo autorizado, no cor - rente exercício, prorrogável para o seguinte, a abrir o crédito es pecial até a importância de ($ 400.000,00 quatrocentos mil cruzei ros) destinado a ocorrer às despesas com a construção de um prédio no distrito de Alcantil, no município de Boqueirão, neste Estado , para a instalação de um Grupo Escolar.
+**Art. 1º** - Fica o Chefe do Executivo autorizado, no cor - rente exercício, prorrogável para o seguinte, a abrir o crédito es pecial até a importância de ($ 400.000,00 quatrocentos mil cruzei ros) destinado a ocorrer às despesas com a construção de um prédio no distrito de Alcantil, no município de Boqueirão, neste Estado , para a instalação de um Grupo Escolar.
 
-**Art. 22** - Esta Lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêrno, do Estado da Paraíba, em João Pessoa, 28 de Dezembro de 1961; 722 da Proclamação da República
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêrno, do Estado da Paraíba, em João Pessoa, 28 de Dezembro de 1961; 722 da Proclamação da República
 
 PUBLICADO NO L.C. CESTA LA A Fm 29/12/116/

@@ -23,13 +23,13 @@ Cria a autarquia Rádio Tabajara - Sup~ rintendência de Rádiodifusão, e dá o
 
 O GOV ERN ADO R DO ESTA DO DA PARA ÍBA: Faço saber que o Poder Legislativo decre ta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Vinculada ao Gabinete Civil do Governador fica cria da a auta rqui a Rádi o Taba jara - Supe rintendência de Rádio-difusão, com sede e foro nesta Capital, dota da de personalidade juri dica de Direito Público Interno, autonomia administrativa e patrimônio próp rio.
+**Art. 1º** - Vinculada ao Gabinete Civil do Governador fica cria da a auta rqui a Rádi o Taba jara - Supe rintendência de Rádio-difusão, com sede e foro nesta Capital, dota da de personalidade juri dica de Direito Público Interno, autonomia administrativa e patrimônio próp rio.
 
 Parágrafo Onico - A autarquia ora instituída rege rse-á por esta Lei e pelo Regimento Interno que será baix ado por Decreto do Poder Executivo.
 
-**Art. 20** - A autarquia tem por objetivo a exec uçao dos serviços de rádiodifusão e transmissão de imagem, com ênfase à divul gação de programas e eventos de interesse da Administração Pública Estadual.
+**Art. 2º** - A autarquia tem por objetivo a exec uçao dos serviços de rádiodifusão e transmissão de imagem, com ênfase à divul gação de programas e eventos de interesse da Administração Pública Estadual.
 
-**Art. 30** - Constituem receitas da Rádio Taba jara Supe - rintendência de Rádiodifusão:
+**Art. 3º** - Constituem receitas da Rádio Taba jara Supe - rintendência de Rádiodifusão:
 
 I O resultado da exploração dos seus serviços ;
 
@@ -47,13 +47,13 @@ IV - Doações, auxílios, contribuições, subvenções e outras receitas event
 
 Parágrafo Onico - As aquisições de bens, rendas e serviços da Rádio Tabajara - Superintendência de Rádiodifusão, bem como as alienações que fizer, gozam dos benefícios legais atribuídos aos órgãos autárqu icos.
 
-**Art. 40** - A autarquia será dirigida por um Superintendente , um Diretor Adminis trativo e Finance iro e um Diretor de Programação, auxiliados por um Conselho Técnico-Consultivo e uma Assessoria Técnica, cuja composição, competência e atribuições serão definidas no Regimento Interno, a ser baixado por Decreto do Poder Executiv o.
+**Art. 4º** - A autarquia será dirigida por um Superintendente , um Diretor Adminis trativo e Finance iro e um Diretor de Programação, auxiliados por um Conselho Técnico-Consultivo e uma Assessoria Técnica, cuja composição, competência e atribuições serão definidas no Regimento Interno, a ser baixado por Decreto do Poder Executiv o.
 
 Parágraf o Onico - O regime de pessoal será o estatutário. Decreto do Poder Executiv o disporá sobre o Quadro de Pessoal, nos quantitativos necessários ao funcionamento da autarquia e sobre a realização de concurso público para o provimento dos car gos respecti vos.
 
-**Art. 50** - O Regimen to Interno, a ser baixado no pr~ zo de sessenta (60) dias, disporá sobre a estrutur a interna da autarquia e sobre as atribuições e competência de seus Órgãos e serviços.
+**Art. 5º** - O Regimen to Interno, a ser baixado no pr~ zo de sessenta (60) dias, disporá sobre a estrutur a interna da autarquia e sobre as atribuições e competência de seus Órgãos e serviços.
 
-**Art. 60** - Fica o Poder Executiv o, através de seu re presenta nte legal junto à Empresa Rádio Tabajara da Paraíba S.A., autorizado a adotar as providências legais cabíveis, visando à con vocação extraordinária da Assembléia Geral para propor:
+**Art. 6º** - Fica o Poder Executiv o, através de seu re presenta nte legal junto à Empresa Rádio Tabajara da Paraíba S.A., autorizado a adotar as providências legais cabíveis, visando à con vocação extraordinária da Assembléia Geral para propor:
 
 I - A dissolução, liquidação e extinção da Empresa;
 
@@ -61,13 +61,13 @@ II - A transferência do seu acervo patrimonial para a autarquia instituída por
 
 III - Demais providências legais relacionadas com a administração da empresa, na fase de liquidação.
 
-**Art. 70** - Fica o POder Executiv o autoriza do adotar as providên cias necessá rias à transfer ência de recurs orçamentários para a Autarquia ora criada.
+**Art. 7º** - Fica o POder Executiv o autoriza do adotar as providên cias necessá rias à transfer ência de recurs orçamentários para a Autarquia ora criada.
 
 -3-
 
-Art. 8Q - V E T A D O.
+Art. 8º - V E T A D O.
 
-Art. 9Q - V E T A D O.
+Art. 9º - V E T A D O.
 
 **Art. 10** - Esta Lei entra em vigor na data de sua publicação, revogada a Lei nQ 3.770, de 10 de dezembro de 1974 e demais disposições em contrário.
 

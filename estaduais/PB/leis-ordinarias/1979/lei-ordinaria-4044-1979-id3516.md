@@ -21,8 +21,8 @@ LEI 191, 04128 29 19 Jamelo DE 1979 Tranafora a sedo do Município do Caldas Bra
 
 O Presidente da hemeni léia Paz es er que o Poder La: falat! vo do Estado decreta e promulia a seguinte Leis
 
-**Art. 18** - Fica tranaferida a sede do Município de Caldas' Prandão para o atual dietrito de Cajá, no mesmo território, traneferindo-se, por 1 rual todos os orçãos de aduinistração púllica.
+**Art. 1º** - Fica tranaferida a sede do Município de Caldas' Prandão para o atual dietrito de Cajá, no mesmo território, traneferindo-se, por 1 rual todos os orçãos de aduinistração púllica.
 
-**Art. 29** - A atual Vila de Cajá fice elevada a cateioria ' de cidade.
+**Art. 2º** - A atual Vila de Cajá fice elevada a cateioria ' de cidade.
 
-**Art. 39** - Esta lei entrará en ricor na data de sua pul 11 cação no o adas sa disposições en contrário. Paço da Assoa leia Larialetiva do Estado da Paraita em 18 de janeiro de 17??. Antonio PRESTOENTE Edue Tavar Le SECRETÁRIO Hin higo Laorajo Pires de Souz: 20 SECRETÁRTO
+**Art. 3º** - Esta lei entrará en ricor na data de sua pul 11 cação no o adas sa disposições en contrário. Paço da Assoa leia Larialetiva do Estado da Paraita em 18 de janeiro de 17??. Antonio PRESTOENTE Edue Tavar Le SECRETÁRIO Hin higo Laorajo Pires de Souz: 20 SECRETÁRTO

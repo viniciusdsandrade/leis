@@ -21,7 +21,7 @@ LEI N. 2.163 de 24 de Setembro Cria o municipio de Agua Branca e da outras provi
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Leis
 
-**Art. 19** - É criado o município de Água branca, com sede na atual vi la do mesmo nome, que fica clevada a categoria de cidade.
+**Art. 1º** - É criado o município de Água branca, com sede na atual vi la do mesmo nome, que fica clevada a categoria de cidade.
 
 **Parágrafo único** - O município de Água Branca constituido pelo terri tório do distrito de idêntica denominação, terá os mesmos limites que a êste foram estabelecidos pela Lei n° 1.198, de 2 de Abril de 1955, que fixa a Divi são Administrativa e Judiciária do Estado.
 
@@ -35,7 +35,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 5º** - Para ocorrer às despesas com a execução da presente Lei, fica o Poder Executivo autorizado a abrir un crédito até a importância de 0$250.000,00 (duzentos e cinquenta mi1 cruzeiros).
 
-**Art. 69** - Esta Lei entrará en vigor na data de sua publicação e a
+**Art. 6º** - Esta Lei entrará en vigor na data de sua publicação e a
 
 27.81.57
 

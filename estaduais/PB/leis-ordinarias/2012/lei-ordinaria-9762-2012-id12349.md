@@ -29,7 +29,7 @@ Art. 1" A Secretaria de Estado da Saúde promoverá, anualmente, na segunda sema
 
 Art. 2" A Conferência discutirá políticas públicas para a promoção e incentivo do aleitamento matemo a serem desenvolvidas no Estado da Paraiba.
 
-**Art. 30** O Poder Executivo regulamentará a presente
+**Art. 3º** O Poder Executivo regulamentará a presente
 
 Lei no prazo de 60 (sessenta) dias, a contar da data de sua publicação. { (
 

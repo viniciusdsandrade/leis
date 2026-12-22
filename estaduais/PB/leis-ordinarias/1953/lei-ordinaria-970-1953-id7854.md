@@ -21,11 +21,11 @@ LEI N. 970 de 27 de Hovembro Concede subvenção ao Instituto "Harry brianlt" e 
 
 O Governador do Estado da Paraíba; Paço saber que o Poder Legislativo decreta e eu sanciono a se - guinte Lei:
 
-**Art. 18** - Pica considerado de utilidade publi ca o Instituto "'¡arry Briault"', na cidade de Catolé do Rocha, nes te Estado.
+**Art. 1º** - Pica considerado de utilidade publi ca o Instituto "'¡arry Briault"', na cidade de Catolé do Rocha, nes te Estado.
 
-**Art. 28** - VELADO.
+**Art. 2º** - VELADO.
 
-**Art. 38** - VOTADO. Art. le - Esta Lei entrará em vigor na data de sua publicação, revogadas as dinosições en contrário. Palácio do Govêrno do Estado da Paraíba, em Joso Pessos, 27 de novenhro de 1953; 658 da Proclamação da República. fase turnel de hime. VITC
+**Art. 3º** - VOTADO. Art. le - Esta Lei entrará em vigor na data de sua publicação, revogadas as dinosições en contrário. Palácio do Govêrno do Estado da Paraíba, em Joso Pessos, 27 de novenhro de 1953; 658 da Proclamação da República. fase turnel de hime. VITC
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVERNO, 19-Dezembro-1953 SECRBTARIO
 

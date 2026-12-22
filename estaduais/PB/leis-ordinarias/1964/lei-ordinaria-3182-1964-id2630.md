@@ -39,4 +39,4 @@ PUBLICADO NO D. ORCAI DESTA DATA 2⅔„\_
 
 Art. 6? - Para ocorrer às despesas com a execução da presente Lei, fica o Poder Executivo Estadual autorizado a abrir o crédito especi al na importância de Cr$ 300. 000, 00 (trezentos mil cruzeiros).
 
-**Art. 79** - Esta Lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - de 1964; ano 76º da Proclamação da República. soa, 22 de Junho
+**Art. 7º** - Esta Lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - de 1964; ano 76º da Proclamação da República. soa, 22 de Junho

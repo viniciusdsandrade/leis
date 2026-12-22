@@ -19,6 +19,6 @@ ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA João Pessoa, Pb. II NO 1.504, DE 1L DE
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - É reconhecido de ut1l1dade publica o estabelecimento de ensino pré-primário e primário, denominado "Educandá rio tanta Perezinha", com séde na cidade de Cajazeiras,
+**Art. 1º** - É reconhecido de ut1l1dade publica o estabelecimento de ensino pré-primário e primário, denominado "Educandá rio tanta Perezinha", com séde na cidade de Cajazeiras,
 
-**Art. 28** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições en contrário. Paço da Assembiéia Legislativa do Estado da Paraíba. L4 de Agosto de 1956. PRESIDENTE Celisesseforatant 18 SEGRETÁRIO duas tenen 20 SECRETÁRIO PUBLICADA NO DIÁRIO DA ASSEMBIEIA LEGISLATIVA DE 17-AGOSTO-1956
+**Art. 2º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições en contrário. Paço da Assembiéia Legislativa do Estado da Paraíba. L4 de Agosto de 1956. PRESIDENTE Celisesseforatant 18 SEGRETÁRIO duas tenen 20 SECRETÁRIO PUBLICADA NO DIÁRIO DA ASSEMBIEIA LEGISLATIVA DE 17-AGOSTO-1956

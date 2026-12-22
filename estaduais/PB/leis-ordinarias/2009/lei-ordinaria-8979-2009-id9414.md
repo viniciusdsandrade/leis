@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica autorizadO o remanejamento e a cOllsequcntc anulação total ou parcial de dotações orçamentárias constantes nos Orçamentos Fiscal c da Seguridade Social até o valor de R$ 500.000.000,00 (quinhentos milhões de reais), para suplementar, exclusivamente, dotações orçamentárias alocadas nos Grupos de Natureza de Despesas: 31 - Pessoal e Encargos Sociais; 32 -- Juros e Encargos da Dívida e 46 - Amortização da Dívida, nos termos abaixo discliminado:
+**Art. 1º** Fica autorizadO o remanejamento e a cOllsequcntc anulação total ou parcial de dotações orçamentárias constantes nos Orçamentos Fiscal c da Seguridade Social até o valor de R$ 500.000.000,00 (quinhentos milhões de reais), para suplementar, exclusivamente, dotações orçamentárias alocadas nos Grupos de Natureza de Despesas: 31 - Pessoal e Encargos Sociais; 32 -- Juros e Encargos da Dívida e 46 - Amortização da Dívida, nos termos abaixo discliminado:
 
 ÓRGÃO VALOR
 

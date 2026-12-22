@@ -23,6 +23,6 @@ O Governador do Estado da Paralba: Faço saber que o Poder Legislative decreta e
 
 **Art. 1°** - Fica aberto, pela Secretaria de Educação e Cultura, o crédito especial de $ 500.000,00 (quinhentos mi] cruzeiros), destinado a atender às obrigações do Estado para com o Ministério de Educação e Cultura, decorrente de convênio cele brado por intermédio da Campanha Nacional de Merenda Escolar. Parágrafo unico - O crédito referido neste arti- E, destina-se às obrigações dos exercfcios de 1956 e 1957, respectivamente, @$ 200.000,00 (duzentos mil cruzeiros) e ($300.000,00 (tresentos mil cruzeiros).
 
-**Art. 28** - A 'Taxa para Fins Agsistenciais" prevista no parágrafo único, do art. 5°, da Lei n° 354, de 7 de outubro de 1949, passa a denominar-se "Taxa para Merenda Escolar".
+**Art. 2º** - A 'Taxa para Fins Agsistenciais" prevista no parágrafo único, do art. 5°, da Lei n° 354, de 7 de outubro de 1949, passa a denominar-se "Taxa para Merenda Escolar".
 
 **Art. 3°** - A taxa a que alude o artigo anterior fica elevada de um (1) para ($ 2,00 (dois cruzeiros). Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 17 de Maio de 1957, 699 da Proclamação da República.

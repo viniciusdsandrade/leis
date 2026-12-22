@@ -21,8 +21,8 @@ LEI N. 1.681 de 29 de de 19 57 março abre crédito especial para fins que espec
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica aberto a Secretaria de Educação e Cultura o crédito especial de hum milhão de cruzeiros ....... ( œ$ 1.000.000,00), destinado à conclusão das obras e às novas instalações e mobiliário do Teatro Santa Rosa.
+**Art. 1º** - Fica aberto a Secretaria de Educação e Cultura o crédito especial de hum milhão de cruzeiros ....... ( œ$ 1.000.000,00), destinado à conclusão das obras e às novas instalações e mobiliário do Teatro Santa Rosa.
 
-**Art. 20** - Regogam-se as disposições em contrári O • Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de março de 1957, 69º da Proclamação da República.
+**Art. 2º** - Regogam-se as disposições em contrári O • Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de março de 1957, 69º da Proclamação da República.
 
 PURLICADA DO DIÁRIO OFICIAL DESTA DATA. GABINETE CIVIL, 2-ABRIL-1957 SECRETÁRIO DO GOVERNO

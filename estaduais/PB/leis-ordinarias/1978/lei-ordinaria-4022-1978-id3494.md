@@ -127,7 +127,7 @@ LEI NQ 4.022 de 30 de Novembro de 1978. Cria Comarcas, Varas, Ofícios e Cargos,
 
 O Governador do Estado da Paraíba Faço saber que, de acordo com o art. 31,$ 38 da Constituição do Estado, sanciono e promulgo a seguinte Lei:
 
-**Art. 19** - Para atender às modificações estabeleci das pelo Código de Organização Judiciária do Estado (Resolução nº 01/75, do Tribunal de Justiça da Paraíba), com as alterações constantes da Resolução OfI- n? 01/78, do mesmo Tribunal, ficam criadas as Comarcas, as Varas, os cics e os cargos, seguintes:
+**Art. 1º** - Para atender às modificações estabeleci das pelo Código de Organização Judiciária do Estado (Resolução nº 01/75, do Tribunal de Justiça da Paraíba), com as alterações constantes da Resolução OfI- n? 01/78, do mesmo Tribunal, ficam criadas as Comarcas, as Varas, os cics e os cargos, seguintes:
 
 I - Na Comarca de João Pessoa:
 
@@ -183,7 +183,7 @@ b) Um (1) Cartório do 49 Ofício;
 
 c) Quatro (4) Cargos de Oficial de Justiça,ní vel-10. criação das Varas mencionadas no Art. 19, ficam criado pato
 
-**Art. 29** - Para atendimento ao estabelecido com
+**Art. 2º** - Para atendimento ao estabelecido com
 
 3.
 
@@ -193,10 +193,10 @@ b) Quatro (4) Cargos de Juiz de Direito, sím bolo PJ-2;
 
 c) Dois (2) Cargos de Juiz Substituto de 3a. Entrância, símbolo PJ-2.
 
-**Art. 39** - Ficam criadas as Comarcas de Arara, Ima culada, incluído o Município de Mãe d'Água, Remígio, Santana dos Garrotes, incluído o Município de Nova Olinda, São Bento, São Mamede e São José de Lagôa Tapada, incluído o Município de Nazarezi nho, todas de la. Entrância.
+**Art. 3º** - Ficam criadas as Comarcas de Arara, Ima culada, incluído o Município de Mãe d'Água, Remígio, Santana dos Garrotes, incluído o Município de Nova Olinda, São Bento, São Mamede e São José de Lagôa Tapada, incluído o Município de Nazarezi nho, todas de la. Entrância.
 
 **§ 19** - A instalação das Comarcas criadas neste ar tigo dar-se-a quando comprovados os requisitos estabelecidos no artigo 89, da vigente Organização Judiciária do Estado (Resolução nº 03/70). 01/75
 
 **§ 29** - A criação dos cargos necessários ao funcio namento dos serviços judiciarios das comarcas referidas neste artigo, dependera de Mensagem de iniciativa do Chefe do Poder Executivo ao Legislativo Estadual, assim que o Tribunal de Justiça da Paraiba comprove a possibilidade da instalação.
 
-**Art. 49** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de novembro de 1978; 900 da Proclamação da República. GOVERNADOR ( Adailton Coelho Costa )
+**Art. 4º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de novembro de 1978; 900 da Proclamação da República. GOVERNADOR ( Adailton Coelho Costa )

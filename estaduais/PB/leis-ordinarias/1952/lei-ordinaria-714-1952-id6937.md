@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA, Faço saber que o Poder Legislativo decreta e
 
 **Art. 3º** - O3 recursos obtidos na forma do dispos to ro artigo anterior serao depositados em conta especial sob a denominação de "Fundo de Pavimentação de Estradas da Paraíba".
 
-**Art. 49** - I o Govêrro do Estado autorizado a esta belecer convênio e cooperar financeiramente com o Departamento Na cioral de Estradas de Rodagem para a pavimentação da Estrada Cen
+**Art. 4º** - I o Govêrro do Estado autorizado a esta belecer convênio e cooperar financeiramente com o Departamento Na cioral de Estradas de Rodagem para a pavimentação da Estrada Cen
 
 - 12 - tral da Paraiba BR 53, podendo para esse fim abrir crédito especial ou contrair empréstimo até a importância de 0$150 000.000;00 (certo e cinquenta milhões de cruzeiros), com vigência em quatro exercícios.
 
@@ -35,7 +35,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA, Faço saber que o Poder Legislativo decreta e
 
 **Art. 6º** - O convênio incluirá todo o percurso da Estrada BR 53, poderá a cooperação esterder-se a outras rodovias do Estado sob a admiristração do D.N.E.R. que, a critério técnico e em relação às recessidades de traraporte da produção, estejam mais carecendo desse melhoramento.
 
-**Art. 82** - O Govêrno do Estado providenciará, dentro do menor prezo possível, por interrédio do D.E.R., o levanta mento das necessidades de pavimentação de estradas no território paraibano e a elaboraçao do plano para o seu aterdimento.
+**Art. 8º** - O Govêrno do Estado providenciará, dentro do menor prezo possível, por interrédio do D.E.R., o levanta mento das necessidades de pavimentação de estradas no território paraibano e a elaboraçao do plano para o seu aterdimento.
 
 **Parágrafo único** - Feito o levantamento e havendo disponibilidades, inicierá o Govêrno a pavimentação de estradas estadusia de maia relevarte sienificado ecorômico.
 

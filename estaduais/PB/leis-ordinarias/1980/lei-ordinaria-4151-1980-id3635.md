@@ -35,4 +35,4 @@ E.P. GABINETE DO GOVERNADOR fl. 2. da escritura de doação, caso não seja util
 
 **Art. 3º** - A Secretaria da Administração, por seu setor competente, adotará as providências necessárias à efetivação da transferência do imóvel, objetoda presente Lei.
 
-**Art. 40** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 20 de junho de 1980; 929 da Proclamação da República. ( Tarcísio de Miranda Burity ) ERADOR нащи Osva Trigueiro do Vale ) ( Osvaldo
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 20 de junho de 1980; 929 da Proclamação da República. ( Tarcísio de Miranda Burity ) ERADOR нащи Osva Trigueiro do Vale ) ( Osvaldo

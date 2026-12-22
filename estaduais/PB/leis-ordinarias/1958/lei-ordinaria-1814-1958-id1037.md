@@ -21,6 +21,6 @@ LEI N° 1.814, DE 3. DE JANEIRO DE 1958. Autoriza o Governo do Esta do a doar un
 
 O Presidente da Assembléia faz saber que o Poder Lagia lativo do Estado decreta o promulga a seguinte Lei:
 
-**Art. 18** - Fica o Govêro do Estedo autorizado a adquirir, no contro de cidade de João Pessoa, un terreno medindo, no minico, vints (70) por quarenta (40) detros, o qual será doado ao Instituto Brasileiro de Geografia e Estatística, para cona - trução do edifício que servirá de séde aos seus serviços neste estado.
+**Art. 1º** - Fica o Govêro do Estedo autorizado a adquirir, no contro de cidade de João Pessoa, un terreno medindo, no minico, vints (70) por quarenta (40) detros, o qual será doado ao Instituto Brasileiro de Geografia e Estatística, para cona - trução do edifício que servirá de séde aos seus serviços neste estado.
 
-**Art. 28** - O Poder I'xecutivo abrirá um crédito especial até a inportância de () 2.000.000,00 (dois milhões de cruzeiros), pora ocorrer às despesas decerrentes desta lei que entrará vieni na data de sua publicação, revogadas as disposições contrário. Paço de Assembléia Legislativa do Estado da Paraíba,: 3 do Janeiro de 1958. FRESIDENTE feliz Edunes nan 20 SECRETÁRIO
+**Art. 2º** - O Poder I'xecutivo abrirá um crédito especial até a inportância de () 2.000.000,00 (dois milhões de cruzeiros), pora ocorrer às despesas decerrentes desta lei que entrará vieni na data de sua publicação, revogadas as disposições contrário. Paço de Assembléia Legislativa do Estado da Paraíba,: 3 do Janeiro de 1958. FRESIDENTE feliz Edunes nan 20 SECRETÁRIO

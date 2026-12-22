@@ -23,11 +23,11 @@ Estende o reajuste concedido aos Deputados Estaduais ãs remunerações que espe
 
 A ASSEMBLÉIA LEGISLATIVA DECRETA
 
-Art. 1Q - As remunerações de que trata o Art.7Q da
+Art. 1º - As remunerações de que trata o Art.7Q da
 
 Lei Complementar NQ 15 de 26 de fevereiro de 1993, ficam reajustadas nos mesmos índices estabelecidos para os deputados estaduais.
 
-Art. 2Q - Este Decreto Legislativo entra em vigor na data de sua publicação, retroagindo os seus efeitos a 1° (de Julho.
+Art. 2º - Este Decreto Legislativo entra em vigor na data de sua publicação, retroagindo os seus efeitos a 1° (de Julho.
 
 3Q - Revogam-se as disposições em contrário,
 

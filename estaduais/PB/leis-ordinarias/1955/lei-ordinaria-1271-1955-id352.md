@@ -21,8 +21,8 @@ LEI N. 1.271, de 15 de setembro de 19 55. Reconheçe de utilidade pública a Uni
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu san ciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de ut1lidade publica a União Universitária Campinense.
+**Art. 1º** - Fica reconhecida de ut1lidade publica a União Universitária Campinense.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíha, em João Pes soa, 15 de setembro de 1955; 67º da Proclamação da República.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíha, em João Pes soa, 15 de setembro de 1955; 67º da Proclamação da República.
 
 Publicado no DIARIO OFICIAL de 18 do corrento CARINATE CITE DO GOMANDOR, 19 setembro-1055

@@ -537,7 +537,7 @@ VII - exercer outras competências necessárias ao cumprimen to de suas finalida
 
 #### CAPÍTULO II ESTRUTURA BÁSICA
 
-**Art. 20** - O Serviço Social do Estado, órgão diretamente subordinado a.o Governador, tem a seguinte estrutura básica:
+**Art. 2º** - O Serviço Social do Estado, órgão diretamente subordinado a.o Governador, tem a seguinte estrutura básica:
 
 I - Órgãos de Administração Direta: 1 - Gabinete da Presidência; 2 - Serviço de Administração Geral (SAG); 3 - Diretoria Técnica.
 
@@ -549,7 +549,7 @@ II - Órgãos Colegiado? 1 - Conselho Consultivo.
 
 ##### SEÇÃO I DO GABINETE DA PRESIDENCIA
 
-**Art. 30** - Ao Gabinete da Presidência compete:
+**Art. 3º** - Ao Gabinete da Presidência compete:
 
 I - prestar assistência ao Presidente do SERSE em suas tarefas técnicas e administrativas;
 
@@ -563,17 +563,17 @@ V - coordenar as relações administrativas com os Poderes do Estado.
 
 ##### SEÇÃO II DO SERVIÇO DE ADMINISTRAÇÃO GERAL (SAG)
 
-**Art. 40** - Ao Serviço de Administração Geral, compete exercer as ativida des de administração geral nas áreas de pessoal, material, patrimônio e serviços auxiliares na área do SERSE, atendidascas disposições legais específicas.
+**Art. 4º** - Ao Serviço de Administração Geral, compete exercer as ativida des de administração geral nas áreas de pessoal, material, patrimônio e serviços auxiliares na área do SERSE, atendidascas disposições legais específicas.
 
 ##### SEÇÃO III DA DIRETORIA TÉCNICA
 
-**Art. 50** - A Diretoria Técnica tem por competência geral o planejament a execução e a coordenação das atividades específicas do SERSE, com a estrutur a seguir enunciada:
+**Art. 5º** - A Diretoria Técnica tem por competência geral o planejament a execução e a coordenação das atividades específicas do SERSE, com a estrutur a seguir enunciada:
 
 I - Assessoria Técnica;
 
 II - Coordenação Executiva.
 
-**Art. 60** - À Assessoria Técnica compete:
+**Art. 6º** - À Assessoria Técnica compete:
 
 I - realizar ou promover a realização de estudos e 1 vantamentos das necessidades e disponibilidades do Estado nos setores de assis cia social, integração social, artesanato e mão-de-obra;
 
@@ -585,13 +585,13 @@ IV - promover a especialização e treinamento de pess técnico necessário às 
 
 V - expedir normas e instruções sôbre as materias de sua competência.
 
-**Art. 70** - À Coordenação Executiva compete:
+**Art. 7º** - À Coordenação Executiva compete:
 
 I - coordenar e supervisionar as atividades atribuída aos órgãos executivos do SERSE;
 
 **Parágrafo único** - Os órgãos executores integrantes da estrutura da Coo denação serão definidos em Decreto do Poder Executivo que lhes atribuirá as com petências definidas no art. 80 relacionadas segundo a sua área de atuação.
 
-**Art. 80** - Aos órgãos executivos do SERSE compete:
+**Art. 8º** - Aos órgãos executivos do SERSE compete:
 
 I - Integração social:
 
@@ -621,7 +621,7 @@ c) promover a colocação de candidatos à emprêgo.
 
 ##### SEÇÃO I DO CONSELHO CONSULTIVO, DA CONSTITUIÇÃO E DA COMPETÊNCIA
 
-**Art. 90** - O Conselho Consultivo, com a competência geral de definir a política do SERSE e fiscalizar e supervisionar a sua execução, será constituí - đo:
+**Art. 9º** - O Conselho Consultivo, com a competência geral de definir a política do SERSE e fiscalizar e supervisionar a sua execução, será constituí - đo:
 
 I - Presidente do SERSE;
 

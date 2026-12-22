@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber qne o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Institui a política de tratamento de Doenças Raras no Estado Paraíba.
+**Art. 1º** Institui a política de tratamento de Doenças Raras no Estado Paraíba.
 
 **Art. 2°** Entende-se por Doença Rara, a doença que afeta um número limitado de pessoas, dentre a população total, definido como menos de uma em cada 2000 e que compromete a qualidade de vida das pessoas e pode causar deficiências.
 

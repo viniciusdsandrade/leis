@@ -31,4 +31,4 @@ III -
 
 IV - Arrecadação em pelo menos 01 (um) dos 05 (cinco) últimos exercícios financeiros postosạẠạilésimo da Receita Estadal de Im- 01 (um)
 
-**Art. 29** Esta Lei Complemantar entrará em vigor na data de sua publicação, revogadas as disposições em contrário. de 1 992, 1040 da República. GERALDO BULHÕES / ло- Carlos Barros Mero / Rca
+**Art. 2º** Esta Lei Complemantar entrará em vigor na data de sua publicação, revogadas as disposições em contrário. de 1 992, 1040 da República. GERALDO BULHÕES / ло- Carlos Barros Mero / Rca

@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** O Departamento de Trânsito do Estado da Paraíba - DETRANIPB, divulgará trimestralmente, no Diário Oficial do Estado e na sua página da Internet, os valores arrecadados com multas de trânsito no âmbito da sua competência, bem como a destinação desses recursos.
+**Art. 1º** O Departamento de Trânsito do Estado da Paraíba - DETRANIPB, divulgará trimestralmente, no Diário Oficial do Estado e na sua página da Internet, os valores arrecadados com multas de trânsito no âmbito da sua competência, bem como a destinação desses recursos.
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 

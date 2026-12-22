@@ -27,7 +27,7 @@ Art. lQ - Fica reconhecida de utilidade pública a Associação Comunitária dos
 
 **Art. 20** - Revogam-se as disposições em contrário.
 
-Art. 3Q - Esta Lei entrará em vigor na data de sua publicação.
+Art. 3º - Esta Lei entrará em vigor na data de sua publicação.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 17 de julho de 1990; 1020 da Proclamação da República.
 

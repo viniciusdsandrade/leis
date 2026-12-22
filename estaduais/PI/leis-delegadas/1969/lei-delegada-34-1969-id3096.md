@@ -33,7 +33,7 @@ Desmembra da Escola Normal Monse nhor Lindolfo Uchoa", o Colégio Estadual de Fl
 
 Art. 1e - Fica desmembrado da Escola Normal "'Monsenhor Lindolfo Uchoa" , de Floriano, o Colégio Estadual daquela cidade, criado nos térmos do art. 22 da Lei nº 2.123, de 17 de agösto de 1961.
 
-**Art. 29** - O volégio referido no artigo anterior passa a denominar-se Colégio Estadual de Floriano, mantida a organização curricular prevista no parágrafo único do art. 22 da Lei nº 2.123, de 17.08.1961, com as alterações ' posteriores resultantes de Resoluções do conselho Estadual de Educação.
+**Art. 2º** - O volégio referido no artigo anterior passa a denominar-se Colégio Estadual de Floriano, mantida a organização curricular prevista no parágrafo único do art. 22 da Lei nº 2.123, de 17.08.1961, com as alterações ' posteriores resultantes de Resoluções do conselho Estadual de Educação.
 
 **Art. 3º** - Em consequência do desmembramento estabelecido por esta Lei-De legada, a Escola Normal Monsenhor Lindolfo Uchoa" e o Colégio Estadual de Flo riano passarão a funcionar em prédios próprios, com adninistração separada e quadro de pessoal docente e administrativo independente.
 

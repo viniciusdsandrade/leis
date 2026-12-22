@@ -21,7 +21,7 @@ LEI N.° 4.746 , de 08 de de 1985 novembro Concede ABONO PROVISÓRIO aos Ser vid
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica concedido a todos os servidores esta - duais da Administração Direta e da Direta Descentralizada do Poder Exe - cutivo e aos Poderes Legislativo e Judiciário, nos meses de novembro e dezembro do ano em curso, um abono provisório correspondente a 30% (trin ta por cento) do vencimento de cada beneficiário.
+**Art. 1º** - Fica concedido a todos os servidores esta - duais da Administração Direta e da Direta Descentralizada do Poder Exe - cutivo e aos Poderes Legislativo e Judiciário, nos meses de novembro e dezembro do ano em curso, um abono provisório correspondente a 30% (trin ta por cento) do vencimento de cada beneficiário.
 
 **§ 19** - A base-de-cálculo do abono de que trata este artigo será:
 
@@ -35,10 +35,10 @@ IV - o triplo do soldo, no caso de militar ativo e ina tivo.
 
 **§ 29** - A base de cálculo estabelecida no parágrafo an terior não será acrescida de nenhum elemento, qualquer que seja o pretex to que o vincule ao significado de vencimento, salário, provento ou soldo .
 
-**Art. 28** - Após procedidos os cálculos do abono concedido por esta Lei, proceder-se-á à complementação prevista nos parágra - fos primeiro e segundo do artigo 19 da Lei n° 4.698, de 17 de maio de 1985.
+**Art. 2º** - Após procedidos os cálculos do abono concedido por esta Lei, proceder-se-á à complementação prevista nos parágra - fos primeiro e segundo do artigo 19 da Lei n° 4.698, de 17 de maio de 1985.
 
 PUBLIC i: NO D. OFICIAL 1 \_TA DATA Em 09 11 / 1985 SECRET RIO DO GOVERNO
 
-**Art. 39** - Os benefícios previstos nesta Lei su jeitam-se ao desconto previdenciário e não poderão servir de base-de-cálculo a nenhuma vantagem, nem se incorporam ao vencimento, salário, provento ou soldo.
+**Art. 3º** - Os benefícios previstos nesta Lei su jeitam-se ao desconto previdenciário e não poderão servir de base-de-cálculo a nenhuma vantagem, nem se incorporam ao vencimento, salário, provento ou soldo.
 
-**Art. 49** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 08 de novembro de 1985; 979 da Proclamação da República. NELSON LEITE BRA GOVERNADOR Pedro Adelson Guedes dos Santos Secretário das Finanças Carlos Alberto Pinto Mangueira Secretário da Administração Marcelo de Figueiredo Lopes Secretário do Planejamento e Coordenação Geral
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 08 de novembro de 1985; 979 da Proclamação da República. NELSON LEITE BRA GOVERNADOR Pedro Adelson Guedes dos Santos Secretário das Finanças Carlos Alberto Pinto Mangueira Secretário da Administração Marcelo de Figueiredo Lopes Secretário do Planejamento e Coordenação Geral

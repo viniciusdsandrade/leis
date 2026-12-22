@@ -23,6 +23,6 @@ O Governador do Estado da Paralba; Faço, saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Ficam considerados como de utilidade pública o Ginásio "Sant'Ana", da cidade de Piancó, a Escola de Comércio "'Euclides da Cunha", da cidade de Itaporanga e a Escola de Comércio "Professor Batista Leite", da cidade de Con ceição.
 
-**Art. 20** - A presente Lei. entrará em vigor a partir de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de novembro de 1953; 652 da Proclamação da Repú blica.
+**Art. 2º** - A presente Lei. entrará em vigor a partir de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de novembro de 1953; 652 da Proclamação da Repú blica.
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIO Lz2

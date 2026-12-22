@@ -19,7 +19,7 @@ GOVÊRNO DA PARAÍBA LEl Nº1.953 de 17 de Jeneiro de 1959• Cria, no Municípi
 
 O Governador do Estado da Paraíba: Faço saber que o Foder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica criado no Município de Soledade, o Distrito de Bom Sucesso, com séde no povoado de igual nome, que é elevado à categoria de vila, cujos limites são os seguintes:
+**Art. 1º** - Fica criado no Município de Soledade, o Distrito de Bom Sucesso, com séde no povoado de igual nome, que é elevado à categoria de vila, cujos limites são os seguintes:
 
 a) AO NORTE, com o Município de Joazeirinho, por uma linha que parte da porteira da Fazenda Pendência em direção ao Pôço do Mulungú; daí, por uma linha reta até a Fazenda José Nunes e continuando por uma linha reta até encontrar a Fazenda Arruda, do Sr. Francisco Manoel de Araújo, prosseguindo outra linha, até en - contrar a Fazenda Malhada, do Sr. Manoel Joaquim de Araújo;
 

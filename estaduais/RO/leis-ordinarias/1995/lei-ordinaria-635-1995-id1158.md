@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa 
 
 **Art. 2º** - A conscientização popular far-se-á através de informes publicitários com o objetivo de escla recer toda a população do Estado de Rondônia sobre a doação de gãos, tecidos e partes do corpo humano, enfatizando aspectos técni cos, terapêuticos, sociais e humanitários.
 
-**Art. 39** - À Secretaria de Estado da Saú de compete: sistematizada,
+**Art. 3º** - À Secretaria de Estado da Saú de compete: sistematizada,
 
 I - cadastrar, de forma doadores potenciais de órgãos, tecidos e partes do organismo huma no ;
 
@@ -41,21 +41,21 @@ Diárle Oficial #339/d0 da20/11/95 Pub'Icade ВОЛЕВИО ДО FRIVE 888012280
 
 IV - designar como órgãos executores do cadastramento, triagem e encaminhamento de doadores e receptores de órgãos humanos, os hospitais públicos ou conveniados com o Estado.
 
-**Art. 49** - Será considerado doador pes soa maior e capaz, que se dispõe a doar gratuitamente órgãos, te cidos e partes do próprio corpo a receptores, para fins terapeuti cos e humanitários, em conformidade com a Lei Federal nº 8.489, de 18 de novembro de 1992.
+**Art. 4º** - Será considerado doador pes soa maior e capaz, que se dispõe a doar gratuitamente órgãos, te cidos e partes do próprio corpo a receptores, para fins terapeuti cos e humanitários, em conformidade com a Lei Federal nº 8.489, de 18 de novembro de 1992.
 
 **Parágrafo único** - A doação realizada com o doador em vida, somente será permitida quando tratar-se de órgãos duplos, partes de órgãos, tecidos, vísceras ou partes do cor po que não implique em mutilação grave para o disponente e corres ponda à uma necessidade terapêutica comprovadamente indispensável à pessoa receptora.
 
-**Art. 59** - Será considerado receptor pes soa que comprovadamente necessite de transplante de órgãos, tecidos e de parte do corpo humano.
+**Art. 5º** - Será considerado receptor pes soa que comprovadamente necessite de transplante de órgãos, tecidos e de parte do corpo humano.
 
-**Art. 69** - O processo de autorização pa ra doação constará de toda qualificação civil do disponente, histó rico físico e biológico e sua devida autorização, especificando o tecido, órgãos ou parte do corpo humano , objeto de doação.
+**Art. 6º** - O processo de autorização pa ra doação constará de toda qualificação civil do disponente, histó rico físico e biológico e sua devida autorização, especificando o tecido, órgãos ou parte do corpo humano , objeto de doação.
 
 **Parágrafo único** - O Poder Executivo pO derá conceder assistência jurídica para fins de obtenção da autori zação judicial, quando necessário.
 
 **Art. 7º** - Fica criada no Estado de Ron dônia a Semana do Doador de Órgãos Humanos, realizada sempre na terceira semana do mês de setembro de cada ano.
 
-**Art. 89** - Fica o Poder Executivo autori zado a manter convênios com entidades públicas e particulares , visando o aprimoramento, ampliação e divulgação deste tratamento terapêutico.
+**Art. 8º** - Fica o Poder Executivo autori zado a manter convênios com entidades públicas e particulares , visando o aprimoramento, ampliação e divulgação deste tratamento terapêutico.
 
-**Art. 99** - O Poder Executivo regulamenta rá a presente Lei, 60 (sessenta) dias após a sua publicação.
+**Art. 9º** - O Poder Executivo regulamenta rá a presente Lei, 60 (sessenta) dias após a sua publicação.
 
 03.
 

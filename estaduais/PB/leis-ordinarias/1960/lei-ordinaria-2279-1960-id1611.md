@@ -21,9 +21,9 @@ LEI N. 2.270 de 2 de DE00.130 - Cria cargo no Quadro Permanente do Estado.
 
 O Governador do Estado da Paralba: Pago saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica criado, no Quadro Portenente de Estado e incluido entre os isolados de provinento efetivo, un cargo de Coordenador - dos Serviços el Convêndo con a União, Padrãs E-31, 1stado na Secretaria - do Govêrno.
+**Art. 1º** - Fica criado, no Quadro Portenente de Estado e incluido entre os isolados de provinento efetivo, un cargo de Coordenador - dos Serviços el Convêndo con a União, Padrãs E-31, 1stado na Secretaria - do Govêrno.
 
-**Art. 25** - As atribuiçães do cargo de Coordenador dos Servicos en Convênio con a ião constarão de Reginento da Secretaria respectiva •
+**Art. 2º** - As atribuiçães do cargo de Coordenador dos Servicos en Convênio con a ião constarão de Reginento da Secretaria respectiva •
 
 Art. 3ª - Para atender à des esa decorrente desta Lei ..... VITADO .... fica o Poder Executivo autorizado a abrir o crédito adicional- de "€ 100.000,00 (cento e oitenta nil cruzeiros) ¡rt. 4º - VETADO VETADO...., revegadas as disposições em - contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 2 de Desenbro de 1090, 72º da Proclamação da República. ≤AIC
 

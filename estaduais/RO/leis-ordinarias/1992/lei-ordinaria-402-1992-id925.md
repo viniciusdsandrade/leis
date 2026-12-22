@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 402, de 02 de junho de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA
 
 GOVERNADORIA
@@ -23,9 +25,9 @@ Revoga o inciso IX e o § 5Q, do art. 94, do Decreto-Lei nQ 09-A, de 09 de març
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-Art. 1Q - Ficam revogados o inciso IX e o § 5° , do art. 94, do Decreto-Lei nQ 09-A, de 09 de março de 1982, alte rado pela Lei nQ 149, de 06 de março de 1987.
+Art. 1º - Ficam revogados o inciso IX e o § 5° , do art. 94, do Decreto-Lei nQ 09-A, de 09 de março de 1982, alte rado pela Lei nQ 149, de 06 de março de 1987.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 3°** - : evogam-se as disposições em contrário.
 

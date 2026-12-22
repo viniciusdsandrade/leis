@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI NO 394 DE 09 DE ABRIL DE 1992. Matéria vetada pelo Governador do Estado e mantida pela Assembléia Legislativa, do Projeto de Lei que "Institui Plano de Seguro de Vida em Grupo e Acidentes Pes soais Coletivo para os Policiais Militares". A Assembléia Legislativa do Estado de Rondô nia manteve, e eu, Silvernani Santos, Presidente da Assem bléia Legislativa, nos termos do $ 79 do Art.42 da Consti tuição Estadual, promulgo a seguinte Lei:
 
-**Art. 19** - Fica instituído o Plano de Seguro de vida em Grupo e Acidentes Pessoais para todos os Poli ciais Militares do Estado de Rondônia. $ 10 - Para a plena vigência do que dispõe este artigo, são exigidos os seguintes requisitos:
+**Art. 1º** - Fica instituído o Plano de Seguro de vida em Grupo e Acidentes Pessoais para todos os Poli ciais Militares do Estado de Rondônia. $ 10 - Para a plena vigência do que dispõe este artigo, são exigidos os seguintes requisitos:
 
 a) estar em plena atividade funcional;
 
@@ -29,7 +29,7 @@ c) ter no maximo 60 anos completos, de idade.
 
 **§ 30** - As indenizações para benefícios bem como as normas para regularização deste plano, serão insti tuídos na regulamentação desta Lei, com a apresentação concorrência das propostas.
 
-**Art. 29** - Fica definido o Banco do Estado de Rondônia - BERON, como o agente financeiro responsável pe la administração e execução do plano de seguro em questão.
+**Art. 2º** - Fica definido o Banco do Estado de Rondônia - BERON, como o agente financeiro responsável pe la administração e execução do plano de seguro em questão.
 
 **Art. 3°** - Nenhum ônus ou desembolso será atribuído aos integrantes da Polícia Militar, ficando es tas despesas à cargo do Governo do Estado com recursos do orçamento vigente.
 

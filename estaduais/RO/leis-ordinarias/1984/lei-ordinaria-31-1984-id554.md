@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 31, de 18 de outubro de 1984
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 r
 
 LEI N9 J| DE Ift DE ql/T DE 1984.
@@ -25,17 +27,17 @@ D E RONDÔNIA
 
 Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** Fica concedido um aumento de
+**Art. 1º** Fica concedido um aumento de
 
 cinqüenta por cento sobre os vencimentos e salários dos cargos em comissão e funções de confiança constantes dos Anexos I, II, III e IV do Decreto-lei n? 16, de 29 de março de 1982, extensivo, no que couber aos Poderes Judiciário e Legislativo.
 
-**Art. 29** Os novos valores corresponden tes aos vencimentos e salários básicos dos cargos em comissão do Grupo de Direção e Assistência Intermediária, membros do Poder Ju diciário, Tribunal de Contas e Ministério Publico, são os constan tes dos anexos III, IV, V, VI e VII desta Lei.
+**Art. 2º** Os novos valores corresponden tes aos vencimentos e salários básicos dos cargos em comissão do Grupo de Direção e Assistência Intermediária, membros do Poder Ju diciário, Tribunal de Contas e Ministério Publico, são os constan tes dos anexos III, IV, V, VI e VII desta Lei.
 
-**Art. 39** Vetado.
+**Art. 3º** Vetado.
 
 -«o.
 
-**Art. 49** Revogam-se as disposições em contrário
+**Art. 4º** Revogam-se as disposições em contrário
 
 Porto Velho, de outubro de 1984. ^C
 

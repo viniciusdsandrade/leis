@@ -23,15 +23,15 @@ Cria cargos efetivos no Quadro Permanente da Fundação de Saúde do Estado da P
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: faço saber que o Poder Legislativo decreta e eu sanciono a segtlinte l ei:
 
-**Art. 19** - Ficam criados no Quadro Permanente da Fundação de Saúde do Estado da Paraíba - FUSEP, 34 (trinta e quatro)ca~
+**Art. 1º** - Ficam criados no Quadro Permanente da Fundação de Saúde do Estado da Paraíba - FUSEP, 34 (trinta e quatro)ca~
 
 gos de Técnico de Laboratório e 29 (vinte e nove) cargos de Auxiliar de Enfermagem, todos de provimento efetivo, cujo preenchimento dar-se-á através de seleção entre os servidores da referida Fundação.
 
 Parágrafo Onico - Não havendo preenchimento de todas as vaqas existentes, far-se-á concurso público para as vagas remanescentes.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 39** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 18 de abril de 1990; 1029 da Proclamação da República.
 

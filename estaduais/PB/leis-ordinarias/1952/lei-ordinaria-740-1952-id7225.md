@@ -21,7 +21,7 @@ LEI Nº 740, de 7 de jareiro de 1952. Autoriza o Govêrro do Estado a cons truir
 
 **Art. 1º** - Fica o Poder Executivo autorizado a construir grupos escolares nas vilas de São José da Lagoa Tapada, Na zarezirho, Santa Cruz e ra povoação de São Francisco, no municípiode Sousa •
 
-**Art. 29** - Para atender às despesas decorrentes da presente Lei fico o Governador do Estado autorizado a abrir o crédito de 0$ 1.200.000,00 (um milhão e duzentos mil cruzeiros).
+**Art. 2º** - Para atender às despesas decorrentes da presente Lei fico o Governador do Estado autorizado a abrir o crédito de 0$ 1.200.000,00 (um milhão e duzentos mil cruzeiros).
 
 **Art. 3º** - Revogam-se as disposições em con - trário. Palácio do Governo do Estado da Paraíba, em Joao Pessoa, 7 de janeiro de 1952; 64º da Proclamação da República. JOSÉ AMÉRICO José Fernandes de Lima Joao Jurema (Publicada no "Diário Oficial" de 12.1.52).
 

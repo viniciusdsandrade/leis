@@ -25,4 +25,4 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 2°** - Fica e Chefe do Executivo autorizad • a abrir à Secretaria de Viação e Obras Públicas o crédito espe elal de $ 100.000,00 (cen n11 cruzeiros), no corrente exerci- cle, para atender ao pagamento de auxílio constante do artige anterior.
 
-**Art. 39** - Esta Lei entrará em rigor na data de sua publicação, revogadas as disposições em contrário. Palácio de Govêrno do Estado da Paraíba, en João Pessoa, 17 de Maio de 1957, 698 da Proclamação da República.
+**Art. 3º** - Esta Lei entrará em rigor na data de sua publicação, revogadas as disposições em contrário. Palácio de Govêrno do Estado da Paraíba, en João Pessoa, 17 de Maio de 1957, 698 da Proclamação da República.

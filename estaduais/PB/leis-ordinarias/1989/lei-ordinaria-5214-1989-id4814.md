@@ -23,15 +23,15 @@ Dá novos valores aos níveis de vencimento de categorias funcionais do GRUPO PO
 
 O GOVERNADO R DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu f;anc10no a seguinte Lei;
 
-**Art. 19** - Os valores dos níveis de vencimento dos cargos de Delegado de Polícia Civil, código GPC-601, e de Perito Criminal, código GPC-602, integrantes da Categoria Funcional Nível Superior - Grupamento Especial, do Grupo Polícia Civil, passam a ser os constantes do Anexo único, a esta lei.
+**Art. 1º** - Os valores dos níveis de vencimento dos cargos de Delegado de Polícia Civil, código GPC-601, e de Perito Criminal, código GPC-602, integrantes da Categoria Funcional Nível Superior - Grupamento Especial, do Grupo Polícia Civil, passam a ser os constantes do Anexo único, a esta lei.
 
-**Art. 29** - Os encargos decorrentes da aplicação desta
+**Art. 2º** - Os encargos decorrentes da aplicação desta
 
 lei serão cobertos pelas dotações específicas consignadas ao Poder Executivo no Orçamento Geral do Estado.
 
-**Art. 39** - Esta lei entra em vigor na data de sua publicação, produzindo efeitos financeiros a partir de 19 de janeiro de 1990.
+**Art. 3º** - Esta lei entra em vigor na data de sua publicação, produzindo efeitos financeiros a partir de 19 de janeiro de 1990.
 
-**Art. 49** - Revogam-se as disposições em contrário.
+**Art. 4º** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de dezembro de 1989; 1019 da Proclamação da República.
 

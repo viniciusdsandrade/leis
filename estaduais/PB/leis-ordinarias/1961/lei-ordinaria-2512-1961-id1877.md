@@ -21,15 +21,15 @@ LEI Nº2.512, de 24 de Outubro Cria o Colégio Estadual de Ca jazeiras, dispõe 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 18** - Fica criado, neste Estado, o Colégio Estadual de Cajazeiras, situado na cidade do mesmo nome.
+**Art. 1º** - Fica criado, neste Estado, o Colégio Estadual de Cajazeiras, situado na cidade do mesmo nome.
 
-**Art. 28** - O Govêrno do Estado fica autorizado a construir o edifício para a sua instalação.
+**Art. 2º** - O Govêrno do Estado fica autorizado a construir o edifício para a sua instalação.
 
 **Parágrafo único** - Enquanto não dispuser de instalaç ã o própria, poderá o Colégio Estadual de Cajazeiras funcionar em imóvel público ou privado, cedido ou alugado.
 
-**Art. 32** - O Govêrno do Estado tomará as providências ne cessárias para que o educandário entre em pleno funcionamento partir de 1962.
+**Art. 3º** - O Govêrno do Estado tomará as providências ne cessárias para que o educandário entre em pleno funcionamento partir de 1962.
 
-**Art. 48** - Fican criados vinte cargos de Catedrático, pa drão "O", nomeados sob o regime da Lei nº 1.376, de 12 de dezembro de 1955, correspondentes às diversas cadeiras, devendo tais nomeações serem feitas à medida que as mesmas venham a funcionar.
+**Art. 4º** - Fican criados vinte cargos de Catedrático, pa drão "O", nomeados sob o regime da Lei nº 1.376, de 12 de dezembro de 1955, correspondentes às diversas cadeiras, devendo tais nomeações serem feitas à medida que as mesmas venham a funcionar.
 
 **§ 18** - Para o ato de nomeação, serão exigidos dos candi datos os requisitos de que trata a Lei Orgânica do Ensino Secundário.
 
@@ -53,7 +53,7 @@ GOVERNO DA PARAÍBA
 
 **Art. 8º** - Para melhor alcançar o objetivo contido na presente lei, o Govêrno do Estado poderá assinar acordos e convênios, com repartiçoes públicas federais e municipais, com autar - quias ou com entidades privadas, e, principalmente, com a Diretoria do Ensino Secundário e com o Instituto Nacional de Estudos Pe dagogicos.
 
-**Art. 92** - Funcionará anexo ao Colégio Estadual de Caja zeiras o Curso de Admissao, permanente, para o qual podem ser apro veitados professores diplomados, ou docentes em regime de "pro-la boreiẠạịi
+**Art. 9º** - Funcionará anexo ao Colégio Estadual de Caja zeiras o Curso de Admissao, permanente, para o qual podem ser apro veitados professores diplomados, ou docentes em regime de "pro-la boreiẠạịi
 
 **Art. 10** - Esta lei entrará em vigor na data de sua pu-
 

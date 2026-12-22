@@ -27,7 +27,7 @@ Parágrafo Único - O funcionamento dos estabelecimentos que trata este artigo, 
 
 **Art. 2º** - O pedido de licença para funcionamento do Posto de Medicamento deverá ser instruido de acordo com as normas sa nitarias em vigor, e com a declaração de Firma Individual do Responsá vel pelo estabelecimento.
 
-**Art. 38** - Somente será concedido o licenciamento do Posto de Medicamento se for comprovado: a - Que a localidade é de difícil acesso pela distân cia, para o estabelecimento farmacêutico mais próximo; b - Que o local destinado ao Posto de Medicamentos te nha condições de assegurar as propriedades dos medicamentos;
+**Art. 3º** - Somente será concedido o licenciamento do Posto de Medicamento se for comprovado: a - Que a localidade é de difícil acesso pela distân cia, para o estabelecimento farmacêutico mais próximo; b - Que o local destinado ao Posto de Medicamentos te nha condições de assegurar as propriedades dos medicamentos;
 
 98 ￾ / 90 10: Fulist
 
@@ -35,14 +35,14 @@ Fls. 02
 
 c - Que o responsável pelo estabelecimento tenha capacidade mínima necessária para promover a dispensação dos produ tos; d - Que os medicamentos comercializados sejam unicamente os relacionados pelo Serviço Nacional de Vigilância Sani tária e constem da relação publicada no Diário Oficial da União.; e - Que sejam fiscalizados pelo Conselho Regio nal de Farmácia para assegurar a execução desta lei.
 
-**Art. 49** - As licenças poderão ser suspensas, cas sadas ou conceladas, no interesse da Saúde Pública, e a qualquer tem po, por Auto de Autoridade Sanitária.
+**Art. 4º** - As licenças poderão ser suspensas, cas sadas ou conceladas, no interesse da Saúde Pública, e a qualquer tem po, por Auto de Autoridade Sanitária.
 
-**Art. 59** - O Posto de Medicamento que deixar de funcionar por mais de 30 (trinta) dias, terá sua licença cancelada.
+**Art. 5º** - O Posto de Medicamento que deixar de funcionar por mais de 30 (trinta) dias, terá sua licença cancelada.
 
-**Art. 69** - Não será permitido a mudança do estabe lecimento para local diverso do previsto na licença inicial, salvo se condicionada à prévia aprovação da Coordenação de Vigilância Sa nitária (Departamento de Fiscalização).
+**Art. 6º** - Não será permitido a mudança do estabe lecimento para local diverso do previsto na licença inicial, salvo se condicionada à prévia aprovação da Coordenação de Vigilância Sa nitária (Departamento de Fiscalização).
 
-**Art. 79** - É proibida a transformação de Farmácia ou Drogaria em Posto de Medicamentos.
+**Art. 7º** - É proibida a transformação de Farmácia ou Drogaria em Posto de Medicamentos.
 
-**Art. 88** - Fica revogada a Lei n° 4.779/85, de 05 de dezembro de 1985.
+**Art. 8º** - Fica revogada a Lei n° 4.779/85, de 05 de dezembro de 1985.
 
-**Art. 99** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 09 de junho de 1986; 989 da Proclapação da República. anders wandal era RIVANDO BEZERRA CAVALCANTI GOVERNADOR José Tota Soares de Figueiredo Secretário da Saúde
+**Art. 9º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 09 de junho de 1986; 989 da Proclapação da República. anders wandal era RIVANDO BEZERRA CAVALCANTI GOVERNADOR José Tota Soares de Figueiredo Secretário da Saúde

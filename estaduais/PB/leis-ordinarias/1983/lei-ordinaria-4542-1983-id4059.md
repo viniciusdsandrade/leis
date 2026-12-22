@@ -21,15 +21,15 @@ LEI N.° 4.542 de 19 83 novembro Dispõe sobre os proventos dos serven ventuári
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Os senventuários da Justiça que passarem à inatividade, a partir da vigência desta lei, perceberão proventos de acordo com o Anexo Único, Tabela 1 a 4. Parágrafo Unico - Obedecida a respectiva classificação funcional, os serventuários aposentados terão seus proventos reajustados para os tetos fixados neste artigo.
+**Art. 1º** - Os senventuários da Justiça que passarem à inatividade, a partir da vigência desta lei, perceberão proventos de acordo com o Anexo Único, Tabela 1 a 4. Parágrafo Unico - Obedecida a respectiva classificação funcional, os serventuários aposentados terão seus proventos reajustados para os tetos fixados neste artigo.
 
-**Art. 29** - As Secretarias de Estado do Interior e Justiça e da Ad ministração tomarão, no âmbito de suas esferas de competência, as medidas adminis - trativas necessárias ao cumprimento desta lei.
+**Art. 2º** - As Secretarias de Estado do Interior e Justiça e da Ad ministração tomarão, no âmbito de suas esferas de competência, as medidas adminis - trativas necessárias ao cumprimento desta lei.
 
-**Art. 38** - Além das dotações orçamentárias próprias, fica o Poder Executivo autorizado a abrir, no corrente exercício financeiro, crédito suplementar no valor de Cr$ 800.000.000,00 (oitocentos milhões de cruzeiros) para a cobertura das despesas desta lei.
+**Art. 3º** - Além das dotações orçamentárias próprias, fica o Poder Executivo autorizado a abrir, no corrente exercício financeiro, crédito suplementar no valor de Cr$ 800.000.000,00 (oitocentos milhões de cruzeiros) para a cobertura das despesas desta lei.
 
-**Art. 48** - Permanecem em vigor as disposições da Lei n° 3.983, de 29 de maio de 1978 que não colidam com a presente lei.
+**Art. 4º** - Permanecem em vigor as disposições da Lei n° 3.983, de 29 de maio de 1978 que não colidam com a presente lei.
 
-**Art. 58** - Revogada a lei n° 4.402, de 22 de junho de 1982, esta
+**Art. 5º** - Revogada a lei n° 4.402, de 22 de junho de 1982, esta
 
 lei entra em vigor na data de sua publicação.
 

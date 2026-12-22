@@ -21,7 +21,7 @@ LEI N.° 5.079 Reconhece de Utilidade Pública a Sociedade Beneficente da Cidade
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legisiativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 10** - Fica reconhecida de Utilidade Publica, A SOCIEDA DE BENEFICENTE da Cidade de Bayeux, localizada na Rua Marechal C. e Silva nº 118, Bairro do Sesi, na Cidade de Bayeux-Pb.
+**Art. 1º** - Fica reconhecida de Utilidade Publica, A SOCIEDA DE BENEFICENTE da Cidade de Bayeux, localizada na Rua Marechal C. e Silva nº 118, Bairro do Sesi, na Cidade de Bayeux-Pb.
 
 **Art. 29** - Esta Lei entra em vigor na data de sua publicação.
 

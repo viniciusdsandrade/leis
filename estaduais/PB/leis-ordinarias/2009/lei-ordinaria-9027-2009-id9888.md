@@ -33,9 +33,9 @@ I • participaçao de bandas ou artistas ligados ao forró autêntico. em espec
 
 **Parágrafo único** - As açOes de que trata esta lei devem ser pautadas no planejamento com sustentabilidade cultural e turlstica, considerando o contexto social e econômico do Estado da Paralba.
 
-**Art. 20** O descumprimento ao disposto nesta lei acarretará a imediata rescisão do patroclnio, com conseqüente devolução dos recursos públicos repassados sob quaisquer das formas admitidas em lei.
+**Art. 2º** O descumprimento ao disposto nesta lei acarretará a imediata rescisão do patroclnio, com conseqüente devolução dos recursos públicos repassados sob quaisquer das formas admitidas em lei.
 
-**Art. 30** Esta Lei será regulamentada no prazo de até 30 (trinta) dias contados a partir de sua publicação.
+**Art. 3º** Esta Lei será regulamentada no prazo de até 30 (trinta) dias contados a partir de sua publicação.
 
 **Art. 4** 0 Esta Lei entra em vigor na data de sua publicação\_
 

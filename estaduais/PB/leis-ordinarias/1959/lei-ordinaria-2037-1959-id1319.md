@@ -59,7 +59,7 @@ m) - as operações realizadas pelas Associa - ções Rurais.
 
 **Art. 3º** - A taxa de que trata esta Lei será - exigida no momento da operação ou mensalmente, quando se tratar de comerciante estabelecido.
 
-**Art. 49** - Fica o Govêrno do Estado autorizado a realizar operações de crédito até o limite da receita orça-
+**Art. 4º** - Fica o Govêrno do Estado autorizado a realizar operações de crédito até o limite da receita orça-
 
 - 3 - mentária prevista para a Taxa de Recuperação Econômica, dando em garantia o respectivo produto.
 

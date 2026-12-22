@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica o Poder Executivo autorizado a doar à ASSOCIAÇÃO COMUNITÃRIA DA FAVELA DO RIACHO (no Conj. Jardim 13 de Maio, em João Pessoa), um terreno pertencente ao domínio estadual, medindo 70m X 20m, com área de 1.400 (Hum mil e quatrocentos) metros quadrados, situado na Favela do Riacho, com os seguintes limites e confrontações: Ao Nascente - com o Rio da Bomba; Ao Poente - com a Rua Maurício de Oliveira (13 de Maio); Ao Sul - com a quadra 87 da Favela do Riacho; Ao Norte - com a quadra 83 da Favela do Riacho.
 
-Art. 2Q - O terreno descrito no artigo precedente des tina-se a construção, pela donatária·, de um Posto de Polícia, uma creche, um ambulatório médico e um centro comunitário.
+Art. 2º - O terreno descrito no artigo precedente des tina-se a construção, pela donatária·, de um Posto de Polícia, uma creche, um ambulatório médico e um centro comunitário.
 
 Parágrafo Onico - Caso não seja dado ao terreno objeto da doação a finalidade prevista neste artigo, no prazo máximo de 02 (dois) anos, o mesmo reverterá ao patrimônio do Estado.
 
@@ -35,9 +35,9 @@ CAE/nvs
 
 -2-
 
-Art. 3Q - Fica a Procuradoria Ger al do Estado,atraves da Procuradoria do Domínio, autorizada a adotar as providências judiciais e extra-judiciais necessárias a efetivação da doa ção . -
+Art. 3º - Fica a Procuradoria Ger al do Estado,atraves da Procuradoria do Domínio, autorizada a adotar as providências judiciais e extra-judiciais necessárias a efetivação da doa ção . -
 
-Art. 4Q - Esta Lei entrará em vig or na dat a de sua publicação, revogadas as disposiçõ es em contrário.
+Art. 4º - Esta Lei entrará em vig or na dat a de sua publicação, revogadas as disposiçõ es em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em Joã o Pes soa , 05 de jun ho de 199 2; 104Q da Pro clam açã o da República.
 

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 549, de 11 de janeiro de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA Gabinete do Governador
 
 LEI NQ 549 , DE 11 DE JANEIRO DE 1994
@@ -21,11 +23,11 @@ Dá nova denominação ao Município de Cacaieiros.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-Art. 1Q - 0 Município de Cacaieiros cria do pela Lei n° 365, de 13 de fevereiro de 1992, passa a denomi nar-se Novo Horizonte do Oeste.
+Art. 1º - 0 Município de Cacaieiros cria do pela Lei n° 365, de 13 de fevereiro de 1992, passa a denomi nar-se Novo Horizonte do Oeste.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revogam-se as disposições em con trário.
+Art. 3º - Revogam-se as disposições em con trário.
 
 Palácio do Governo do Estado de Rondônia, em 11 de janeiro de 1994, 106° da República.
 

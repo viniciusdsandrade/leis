@@ -27,9 +27,9 @@ Art. lQ - Os vencimentos dos servidores Militares e dos ocupantes de cargos pert
 
 Parágrafo Onico - O reajuste de que trata o caput deste artigo será pago em duas parcelas iguais não cumulativas nos meses de maio e junho.
 
-Art. 2Q - O disposto nesta Lei aplica-se aos proven tos e pensões relativos aos servidores referidos no art. lQ,na for ma dos §§ 3Q e 4Q do art. 34 da Constituição do Estado.
+Art. 2º - O disposto nesta Lei aplica-se aos proven tos e pensões relativos aos servidores referidos no art. lQ,na for ma dos §§ 3Q e 4Q do art. 34 da Constituição do Estado.
 
-Art. 3Q - Esta Lei entra em vigor na data de sua p~ blicação, revogadas as disposições em contrário.
+Art. 3º - Esta Lei entra em vigor na data de sua p~ blicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa,09 de junho de 1993; 105Q da Proclamação da República •
 

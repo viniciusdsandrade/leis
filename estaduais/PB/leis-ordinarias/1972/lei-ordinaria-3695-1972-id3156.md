@@ -47,12 +47,12 @@ Assistência e Previdência 29.346 9.843 12.86łł 6.636 Agricultura e Abastecim
 
 Indústria e Comércio 413.062 157.065 139.116 116.88ł TOTAL
 
-**Art. 42** - Os valores referentes ao Exercício de 1972 correspondem aos constantes da Lei n° 3.674, de 14 de dezembro d e 1971, que estima a Receita e fixa a Despesa do Estado da Paraíba pa ra o exercício financeiro.
+**Art. 4º** - Os valores referentes ao Exercício de 1972 correspondem aos constantes da Lei n° 3.674, de 14 de dezembro d e 1971, que estima a Receita e fixa a Despesa do Estado da Paraíba pa ra o exercício financeiro.
 
-**Art. 52** - Os valores referentes aos Exercícios d e 1973 e 1974, estimados a preços de 1972, serão convenientemente ajustados por ocasião da elaboração das respectivas Propostas Orça - mentárias.
+**Art. 5º** - Os valores referentes aos Exercícios d e 1973 e 1974, estimados a preços de 1972, serão convenientemente ajustados por ocasião da elaboração das respectivas Propostas Orça - mentárias.
 
-**Art. 69** - No transcurso de cada exercício, as impor - tâncias consignadas aos projetos constantes dos Anexos, poderão ser alteradas em decorrência de créditos adicionais abertos em conformi dade com leis autorizativas.
+**Art. 6º** - No transcurso de cada exercício, as impor - tâncias consignadas aos projetos constantes dos Anexos, poderão ser alteradas em decorrência de créditos adicionais abertos em conformi dade com leis autorizativas.
 
-**Art. 72** - Revogadas as disposições em contrário, esta
+**Art. 7º** - Revogadas as disposições em contrário, esta
 
 Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 15 de julho de 1972; 848 da Proclamação da República.

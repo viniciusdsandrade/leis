@@ -23,4 +23,4 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Passa a denominar-se ạDesembargador José de Fariasiại o atual Forum da Comarca de Alagoa Grande.
 
-**Art. 20** - Esta Lei entrard em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 18 de dezembro de 1974; 862 da Proclamação da Repú - blica.
+**Art. 2º** - Esta Lei entrard em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 18 de dezembro de 1974; 862 da Proclamação da Repú - blica.

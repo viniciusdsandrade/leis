@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a abrir pela Secretaria competente, o crédito especial de C$ 400.000,00(quatrocentos mil cruzeiros), para construção de um Grupo Escolar no distrito de Riacho de Santo Antônio, no município de Boqueirão.
 
-**Art. 22** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposiçoes em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 5 de janeiro de 1962; 739 da Proclamação da República.
+**Art. 2º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposiçoes em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 5 de janeiro de 1962; 739 da Proclamação da República.
 
 79.

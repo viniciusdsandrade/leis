@@ -19,10 +19,10 @@ ESTADO DA PARAÍBA ASSEMBIÉIA LEGISIATIVA JOÃO PESSOA - P.B. IFI N$ 1.088, DE 
 
 O Presidente da Assembléia faz saber que o Poder Legig lativo do istado decreta e promulga a seguinte Lei:
 
-**Art. 19** - Fica o Govêrno do Estado autorizado a conceder ao interdieto José Cavalcanti de Lucerda, ex-servidor público estadual, a pensão mena). de (: 600,00 (seiscentos cruzeiros).
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder ao interdieto José Cavalcanti de Lucerda, ex-servidor público estadual, a pensão mena). de (: 600,00 (seiscentos cruzeiros).
 
-**Art. 28** - A pensão de que trata o artigo anterior será paga mensalmente ao curador do mencionado beneficiário, enquanto durar a interdicção dêste.
+**Art. 2º** - A pensão de que trata o artigo anterior será paga mensalmente ao curador do mencionado beneficiário, enquanto durar a interdicção dêste.
 
-**Art. 38** - A presento Lei entrara em vigor na data de sua publicação, ficando o Chefe do Poder Executivo autorizado a abrir o crédito especial que se fizer necessário ao seu cumprimento.
+**Art. 3º** - A presento Lei entrara em vigor na data de sua publicação, ficando o Chefe do Poder Executivo autorizado a abrir o crédito especial que se fizer necessário ao seu cumprimento.
 
-**Art. 48** - Revogan-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraiba, 29 de Novembro de 1954. Julianon e Costerite PRESIDENTE 10 SECRETÁRIO (Publicsão no DIÁRIO DO PODER LEGISLATIVO de 1.12.1954
+**Art. 4º** - Revogan-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraiba, 29 de Novembro de 1954. Julianon e Costerite PRESIDENTE 10 SECRETÁRIO (Publicsão no DIÁRIO DO PODER LEGISLATIVO de 1.12.1954

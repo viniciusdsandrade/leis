@@ -19,13 +19,13 @@ baixado_em: 2026-10-13
 
 O Governador do Estado da Paraiba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica criado o adicional de três décimos por cento (0,3%), com feição recuperável, que incidirá sô bre o movimento comercial ou industrial sujeito ao impôsto de ven das e consignações. Paragrafo unico - A receita do adicional será classificada mos orçamentos como operação de crédito.
+**Art. 1º** - Fica criado o adicional de três décimos por cento (0,3%), com feição recuperável, que incidirá sô bre o movimento comercial ou industrial sujeito ao impôsto de ven das e consignações. Paragrafo unico - A receita do adicional será classificada mos orçamentos como operação de crédito.
 
-**Art. 22** - O adicional será cobrado em sê - los especiais, permutáveis por apólices rodoviárias do Estado, do valor nominal de $ 500,00 (quinhentos cruzeiros), vencendo juros de 5% ao ano, quando o respectivo portador perfizer importância correspondente.
+**Art. 2º** - O adicional será cobrado em sê - los especiais, permutáveis por apólices rodoviárias do Estado, do valor nominal de $ 500,00 (quinhentos cruzeiros), vencendo juros de 5% ao ano, quando o respectivo portador perfizer importância correspondente.
 
 **Art. 3°** - O serviço de Juros das apólices rodoviárias será coberto pela parcela qué se destinar a êsse fim na quota estadual do Fundo Rodoviário Nacional..
 
-**Art. 40** - As apólices rodoviárias serão res gatáveis mediante sorteios semestrais a partir do décimo ano de su a emissão, utilizando-se de preferência para esse fim os recursos
+**Art. 4º** - As apólices rodoviárias serão res gatáveis mediante sorteios semestrais a partir do décimo ano de su a emissão, utilizando-se de preferência para esse fim os recursos
 
 Publicada no DIÁRIO OFICIAL desta data. GOVERNO, 3-Jeneiro-1952
 
@@ -33,13 +33,13 @@ Publicada no DIÁRIO OFICIAL desta data. GOVERNO, 3-Jeneiro-1952
 
 **Art. 5º** - Destina-se a receita do adicio - nal exclusivamente a pavimentação, com revestimento de t1po superior, de rodovias estaduais, segundo o plano previamente traçado pelo D.E.R. e aprovado pelo Chefe do Govêrno.
 
-**Art. 62** - O produto da arrecadação será de positado até o dia 5 de cada mês em estabelecimento de crédito, à escolha do Govêrno, do qual serão retiradas, mediante autorização do titular da Secretaria das Finanças, as somas requisitadas pelo D.E.R. para execuçao das obras.
+**Art. 6º** - O produto da arrecadação será de positado até o dia 5 de cada mês em estabelecimento de crédito, à escolha do Govêrno, do qual serão retiradas, mediante autorização do titular da Secretaria das Finanças, as somas requisitadas pelo D.E.R. para execuçao das obras.
 
 **Parágrafo único** - Êstes lentamentos estão sujeitos à pres'ação de contas na forma ordinaria.
 
 **Art. 7º** - Tôdas as despesas relativas à 1m pressão dos sêlos especiais, emissão das apólices rodoviárias e quaisquer outras não especificadas, ocorridas em virtude da execu ção desta Lei, correrão pelos recursos provenientes do adicional.
 
-**Art. 82** - Cessará a cobrança do adicional quando alcançado o fim previsto no artigo quinto.
+**Art. 8º** - Cessará a cobrança do adicional quando alcançado o fim previsto no artigo quinto.
 
 **Parágrafo único** - A gradual redução da per centagem do adicional será decretada antes, se a taxa de pedágio e a contribuição de melhoria suprirem a carência de recursos.
 

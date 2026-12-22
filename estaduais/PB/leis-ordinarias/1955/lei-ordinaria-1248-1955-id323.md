@@ -21,12 +21,12 @@ LEI N° 1.248, DE 19 DE AGOSTO DE 1955. Concede pensão a d. Cecilia Pimentel de
 
 O Presidente da Assembléia faz saber que o Poder Legislati vo do Estado decreta e promulga a seguinte Leis
 
-**Art. 18** - Fica concedida a de Cecilia Pimentel de Castro , a pensão mensal de ($ 600,00 (seiscentos cruzeiros).
+**Art. 1º** - Fica concedida a de Cecilia Pimentel de Castro , a pensão mensal de ($ 600,00 (seiscentos cruzeiros).
 
-**Art. 28** - A aludida pensão vigorará enquanto a beneficiária se mantiver em estado de viuves e viver honestamente.
+**Art. 2º** - A aludida pensão vigorará enquanto a beneficiária se mantiver em estado de viuves e viver honestamente.
 
-**Art. 38** - Para exsoução da presente Lei no corrente exerci cio, fica aberto à Secretaria das Finanças o crédito especial de 0l .... 3.600,00 (três m11 e seiscentos cruzeiros).
+**Art. 3º** - Para exsoução da presente Lei no corrente exerci cio, fica aberto à Secretaria das Finanças o crédito especial de 0l .... 3.600,00 (três m11 e seiscentos cruzeiros).
 
-**Art. 48** - Revogam-se as disposições em contrário.
+**Art. 4º** - Revogam-se as disposições em contrário.
 
 Paço da Assembléia Legislativa do Estado da Paraíba, de Agosto de 1955• bishin ter PRESIDENLE de deia Antoni hanisas 28 ESCRETÁRIO (Publicado no DIÁRIO DA ASSEMBLÉIA de 21-¿-1955)

@@ -25,6 +25,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 2°** - Para atender às despesas com a exe cução da presente Lei, no corrente exercício, poderá o Govêr no do Estado, abrir um crédito espesial de 0$ 40.000,00 (quarenta mil cruzeiros).
 
-**Art. 38** - A presente subvenção constará dos Orçamentos do Estado a partir do ano de 1957.
+**Art. 3º** - A presente subvenção constará dos Orçamentos do Estado a partir do ano de 1957.
 
-**Art. 48** - Esta Lei entrará en v1gor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 31 de outubro de 1956, 688 da Proclamação República. tari Подин
+**Art. 4º** - Esta Lei entrará en v1gor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 31 de outubro de 1956, 688 da Proclamação República. tari Подин

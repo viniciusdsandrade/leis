@@ -21,9 +21,9 @@ LEI N° 654, de 5 de dezembro de 1951. Autoriza o Poder Executivo cias perito sa
 
 O Governador do Estado da Paraiba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autoriza do a construir um Grupo Escolar na cidade de Espírito Santo, no municipio do mesmo nome, no mínimo, com quatro (4) salas.
+**Art. 1º** - Fica o Poder Executivo autoriza do a construir um Grupo Escolar na cidade de Espírito Santo, no municipio do mesmo nome, no mínimo, com quatro (4) salas.
 
-**Art. 20** - Para ocorrer às despesas com a aquisição do terreno, onde será localizado o Grupo Escolar, e a construção dêste, fica, ainda, o Poder Executivo autorizado a abrir o crédito especial de $ 400 000,00 (quatrocentos m11 cruzeiros).
+**Art. 2º** - Para ocorrer às despesas com a aquisição do terreno, onde será localizado o Grupo Escolar, e a construção dêste, fica, ainda, o Poder Executivo autorizado a abrir o crédito especial de $ 400 000,00 (quatrocentos m11 cruzeiros).
 
 **Art. 3º** - A presente Lei entrará em vigor a partir da sua publicação, revogadas as disnosições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 5 de dezembro de 1951; 630 da Proclamação da Republica.
 

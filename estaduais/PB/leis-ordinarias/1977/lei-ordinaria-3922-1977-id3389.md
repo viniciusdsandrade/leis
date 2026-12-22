@@ -23,4 +23,4 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 1°** - Fica denominado de "CENTRO PREVIDENCIÁRIO TANCREDO DE CARVALHOại o atual Centro Previdênciário do Estado da Para íba, construído recentemente pelo Instituto de Previdência do Estado
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraiba, em João Pessoa, 10 de outubro de 1977; 89° da Proclamação da República.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraiba, em João Pessoa, 10 de outubro de 1977; 89° da Proclamação da República.

@@ -21,11 +21,11 @@ LEI N. 0 s. 950 , de 23 de junho de 19 94 Reconhece de Utilidade Pública a Casa
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc1ono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de utilidade pública a CASA DE CARIDADE PADRE IBIAPINA, situada à Rua Sargento Edson Sales, n9 627, bairro de José Pinheiro, com sede e foro na cidade de Campina Grande, neste Estado.
+**Art. 1º** - Fica reconhecida de utilidade pública a CASA DE CARIDADE PADRE IBIAPINA, situada à Rua Sargento Edson Sales, n9 627, bairro de José Pinheiro, com sede e foro na cidade de Campina Grande, neste Estado.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua p~ blicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua p~ blicação.
 
-**Art. 39** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João
 

@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - A partir de lQ de novembro de 1992, os vencimentos básicos e as gratificações dos cargos integrantes do Plano de Cargos e Carreiras do Tribunal de Contas do Estado, apr~ vado pela Lei nQ 5.607, de 28-de junho de 1992, inclusive dos car gos em comissão e funções gratificadas referidas em seu artigo 30, serão os discriminados nos Anexos I, II e III desta Lei.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 18 de dezembro de 1992; 104Q da Proclamação da República.
 

@@ -25,7 +25,7 @@ Lej Delegada de 20 de fevereiro de 1973
 
 n. Reorganiza os Quadros de Cargos em Comissão e Funções Gratificadas do De - partamento de Estradas de Rodagem do Pi auí - DER-Pi - e dá outras providências. GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições e com fundamento no Ato Institucional nº 8, de 02.04.69, e na Resolução n° 114, de 21.03.1972, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei Delegada:
 
-**Art. 19** - Os cargos em comissão e as funções gratificadas do Departamen to de Estradas de Rodagem do Piauí (DER-Pi) são os constantes dos Anexos I e II a esta Lei Delegada.
+**Art. 1º** - Os cargos em comissão e as funções gratificadas do Departamen to de Estradas de Rodagem do Piauí (DER-Pi) são os constantes dos Anexos I e II a esta Lei Delegada.
 
 **Art. 29** - Revogadas as disposições em contrário, a presente Lei Delega da entrará em vigor a partir de 01 de março do corrente ano. PALACIO DO GOVERNO DO ESTADO DO PIAUI, em Teresina, 20 de fereirO de 1973. SECRETARIA DO GOVNINO Serviço de Administração Geral Publicado D.O. n°3 de 2.02de 19131
 

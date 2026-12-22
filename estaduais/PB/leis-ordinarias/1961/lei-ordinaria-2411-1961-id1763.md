@@ -21,10 +21,10 @@ LEI N.3.411, de 12 de de 1961 Cutubro Autoriza\_o Poder Executivo a conceder pen
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san - ciono a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a conce - der uma pensao mensal de G$ 2.500,00 (dois mil e quinhentos cru zeiros), a DA Maria da Paz Santos, viúva do ex-soldado da Polí cia Militar do Estado, Manoel Leonardo dos Santos.
+**Art. 1º** - Fica o Poder Executivo autorizado a conce - der uma pensao mensal de G$ 2.500,00 (dois mil e quinhentos cru zeiros), a DA Maria da Paz Santos, viúva do ex-soldado da Polí cia Militar do Estado, Manoel Leonardo dos Santos.
 
-**Art. 28** - É, igualmente, o Govêrno do Estado autoriza do a abrir o crédito especial até 0$ 30.000,00 (trinta mil cru zeiros), para a execução da presente Lei, no corrente exercí - cio.
+**Art. 2º** - É, igualmente, o Govêrno do Estado autoriza do a abrir o crédito especial até 0$ 30.000,00 (trinta mil cru zeiros), para a execução da presente Lei, no corrente exercí - cio.
 
-**Art. 32** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições en contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 12 de outubro de 1961.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições en contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 12 de outubro de 1961.
 
 PUBLICADO NO D.O. FESTA DATA Fm 15/ 10/1:61

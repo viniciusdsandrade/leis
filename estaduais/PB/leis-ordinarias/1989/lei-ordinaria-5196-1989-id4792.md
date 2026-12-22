@@ -27,7 +27,7 @@ Art. ~~ - Os níveis de vencim entos, referê ncias , gratif icaçõ es e repres
 
 Art. 2~ - É fixado em NCz$ 38,17 (trint a e oito cruzad os novos e dezes sete centav os) o valor de cada cota do AuxÍl io-Fa mÍlia.
 
-**Art. 32** - Respe itados os critér ios de identi dade de categ orias e/ou a equiv alênci a de funçõe s, estabe lecido s no art. 34, Parág rafo Único , da Const ituiçã o do Estado , os prove ntos da inativ idade são reajus tados nos mesmo s perce ntuais confe ridos aos servid ores ativos .
+**Art. 3º** - Respe itados os critér ios de identi dade de categ orias e/ou a equiv alênci a de funçõe s, estabe lecido s no art. 34, Parág rafo Único , da Const ituiçã o do Estado , os prove ntos da inativ idade são reajus tados nos mesmo s perce ntuais confe ridos aos servid ores ativos .
 
 // i lé'1l\i ..... ,·,·:RNADüg
 

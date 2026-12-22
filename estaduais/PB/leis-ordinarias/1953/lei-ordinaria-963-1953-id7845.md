@@ -19,8 +19,8 @@ ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA JOÃO PESSOA, P.B. ISI N° 963, DE 16 D
 
 O Presidente da Assembléla faz saber que o Poder Legiala- tivo do Estado decreta e promulga a seguinte Lei;
 
-**Art. 18** - Fica o Governo do Estado autorizado a construir um Hospital Pronto Socorro na cidade de Santa Rita e a fases, parada te fin, as desapropriações que se fizeren necessárias.
+**Art. 1º** - Fica o Governo do Estado autorizado a construir um Hospital Pronto Socorro na cidade de Santa Rita e a fases, parada te fin, as desapropriações que se fizeren necessárias.
 
-**Art. 28** - Para ocorrer às despesas decorrentes desta I41, o Govêrno poderá abrir crédito especial até o montante de A ........ 600.000,00 (seiscentos mil cruzeiros).
+**Art. 2º** - Para ocorrer às despesas decorrentes desta I41, o Govêrno poderá abrir crédito especial até o montante de A ........ 600.000,00 (seiscentos mil cruzeiros).
 
-**Art. 38** - Revogan-se as disposições en contrério. Paço de Assembléia Logislativa do Estado de Paraíba, 16 de Novembro de 1953. Ventin Coni a Fortalida PRESIDENTE topolies Alen e Ne 10 SECRETÁRIO 29 SECESIÁRIO (Publicado no DIÁRIC DA ASSE BLÉIA de 25-novembro-1057)
+**Art. 3º** - Revogan-se as disposições en contrério. Paço de Assembléia Logislativa do Estado de Paraíba, 16 de Novembro de 1953. Ventin Coni a Fortalida PRESIDENTE topolies Alen e Ne 10 SECRETÁRIO 29 SECESIÁRIO (Publicado no DIÁRIC DA ASSE BLÉIA de 25-novembro-1057)

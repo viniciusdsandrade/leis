@@ -21,8 +21,8 @@ LEI N. 957, de 13 de novembro de 19 53 Eleva o padrão de corpo público.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica elevado para o padrão "J" o ven cimento do cargo do Auxiliar Itinerante, Padrão "'IM, criado pe la Lei nº 2°2, de 20 de desembro de 1948.
+**Art. 1º** - Fica elevado para o padrão "J" o ven cimento do cargo do Auxiliar Itinerante, Padrão "'IM, criado pe la Lei nº 2°2, de 20 de desembro de 1948.
 
-**Art. 20** - Revogem-se as dienosições er contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 13 de novembro de 1953; 658 da Proclamação da Re pública. Yoai tennn de de line
+**Art. 2º** - Revogem-se as dienosições er contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 13 de novembro de 1953; 658 da Proclamação da Re pública. Yoai tennn de de line
 
 Publicada no DIÁRIO OFICIAL de 15 do corrente. SECRETARIA DO GOVARNO, 16-NOVEMBRO-1955

@@ -21,8 +21,8 @@ LEI N.º 2.913, dede 9 de de 19 62 agosto Reconhece entidade de utilidade públi
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de utilidade pública a Urdem dos Professores Licenciados por Fac ldades de Filoso - fia da Paraíba.
+**Art. 1º** - Fica reconhecida de utilidade pública a Urdem dos Professores Licenciados por Fac ldades de Filoso - fia da Paraíba.
 
-**Art. 22** - Esta Lei entrará em vigor na data de sua publicação e revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João pessoa, 9 de Asosto de 1962; / 74º da Proclamação da Repúbiica. FAL
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação e revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João pessoa, 9 de Asosto de 1962; / 74º da Proclamação da Repúbiica. FAL
 
 PUBUCADO NO D. OFICI DESTA DATA Em 1A, 8/ 1262

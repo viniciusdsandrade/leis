@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - t criada a Universidade Estadual da Paraíba (UEPB), entidade autárquica, vinculada à Secretaria da Educação, com sede na cidade de Campina Grande, Estado da Paraíba.
 
-Art. 2Q - A UEPB tem por objetivo desenvolver a ti vida des de Ensino, Pesquisa e Extensão, a nível de 3Q grau, no ãmbito do Sistema Estadual de Ensino.
+Art. 2º - A UEPB tem por objetivo desenvolver a ti vida des de Ensino, Pesquisa e Extensão, a nível de 3Q grau, no ãmbito do Sistema Estadual de Ensino.
 
 Parágrafo Onico - Para realização de seu objetivo, a UEPB pode:
 
@@ -33,7 +33,7 @@ I - criar, instalar e incorporar outras unidades de En sino Superiori
 
 II - receber todo o patrimônio, direito, competência , atribuições e responsabilidades da Universidade Regional do Nordeste e do Colégio Agrícola "Assis Chateaubriand" e de outras entidades que venham a ser incorporadas a UEPB.
 
-Art. 3Q - A UEPB gozará, em toda plenitude, dos privi légios e imunidades conferidos pelo Estado, no que se refere aos res pectivos bens, serviços e ações.
+Art. 3º - A UEPB gozará, em toda plenitude, dos privi légios e imunidades conferidos pelo Estado, no que se refere aos res pectivos bens, serviços e ações.
 
 ~'----
 
@@ -41,19 +41,19 @@ Art. 3Q - A UEPB gozará, em toda plenitude, dos privi légios e imunidades conf
 
 Fls. 02
 
-Art. 4Q - O patrimônio da UEPB é constituído pelos bens móveis, imóveis e rendas recebidos da Fundação Universidade Re gional do Nordeste, e por recursos que lhe forem destinados pelo Po der Executivo Estadual.
+Art. 4º - O patrimônio da UEPB é constituído pelos bens móveis, imóveis e rendas recebidos da Fundação Universidade Re gional do Nordeste, e por recursos que lhe forem destinados pelo Po der Executivo Estadual.
 
-Art. 5Q - A UEPB absorverá o pessoal docente e técnico-administrativo da Fundação Universidade Regional do Nordes te, respeitados os respectivos regimes jurídicos.
+Art. 5º - A UEPB absorverá o pessoal docente e técnico-administrativo da Fundação Universidade Regional do Nordes te, respeitados os respectivos regimes jurídicos.
 
 Parágrafo Onico - Ressalvado o disposto ao art.5Q, a admissão no quadro docente e técnico-administrativo da UEPB, será através de concurso público de provas e títulos.
 
-Art. 6Q - Fica autorizada a abertura de Crédito Es pecial, no montante de Cz$ 76.000.000,00 (setenta e seis milhões de cruzados), no vigente Orçamento, para fazer face às despesas decor rentes da aplicação desta Lei.
+Art. 6º - Fica autorizada a abertura de Crédito Es pecial, no montante de Cz$ 76.000.000,00 (setenta e seis milhões de cruzados), no vigente Orçamento, para fazer face às despesas decor rentes da aplicação desta Lei.
 
-Art. 7Q - O Poder Executivo regulamentará esta Lei no prazo de 90 (noventa) dias.
+Art. 7º - O Poder Executivo regulamentará esta Lei no prazo de 90 (noventa) dias.
 
 Art. SQ - A presente Lei entra em vigor na data de sua publicação.
 
-Art. 9Q - Revogam-se as disposições em contrário.
+Art. 9º - Revogam-se as disposições em contrário.
 
 Campina Grande, 11 de outubro de 1987; 99Q da Pro clamação da República.
 

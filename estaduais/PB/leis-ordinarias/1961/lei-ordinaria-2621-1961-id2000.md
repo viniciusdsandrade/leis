@@ -21,7 +21,7 @@ LEI N. 2.621 de 13 de dezembro de 1961 Autoriza o Govêrno do Estado a conceder 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a conceder uma pensão mensal de (r$4.000,00 (quatro mil cruzeiros) a D. Maria Mayer da Silveira, viúva do ex-promotor público e ex-deputado Es tadual Dr. Aureliano da Silveira.
+**Art. 1º** - Fica o Poder Executivo autorizado a conceder uma pensão mensal de (r$4.000,00 (quatro mil cruzeiros) a D. Maria Mayer da Silveira, viúva do ex-promotor público e ex-deputado Es tadual Dr. Aureliano da Silveira.
 
 **Art. 2º** - A presente Lei entrará em vigor na data da sua publicaçao, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pes - soa, 13 de dezembro de 1961; 72ª da ProcIamaçao da República.
 

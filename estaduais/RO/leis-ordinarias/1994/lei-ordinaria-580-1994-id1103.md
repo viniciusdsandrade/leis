@@ -31,7 +31,7 @@ O GOVERNADOR DO ESTADO DE RONDONIA, faço sa ber que a Assembléia Legislativa d
 
 **Art. 3º** - Aos servidores temporários, apli car-se-ão as normas concernentes aos deveres, proibições e regi me de responsabilidade, bem como as penalidades prescritas para o funcionário público civil do Estado.
 
-**Art. 40** - É vedado o desvio de função do ser vidor contratado, inclusive a sua movimentação.
+**Art. 4º** - É vedado o desvio de função do ser vidor contratado, inclusive a sua movimentação.
 
 **Art. 5º** - As despesas decorrentes da execução da presente Lei, correrão à conta de dotações próprias do vigen te orçamento.
 

@@ -21,7 +21,7 @@ LEI N.° 3.357 , de 30 de julho de 19 65 Concede auxílio a Dioce se de Cajazeir
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a conceder um auxílio de um milhão de cruzeiros (Cr$ 1.000.000) pa ra ajudar às comemorações do cincoentenário da Diocese da cidade de Cajazeiras, no dia 5 de agosto do corrente ano.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder um auxílio de um milhão de cruzeiros (Cr$ 1.000.000) pa ra ajudar às comemorações do cincoentenário da Diocese da cidade de Cajazeiras, no dia 5 de agosto do corrente ano.
 
 Art. 2% - O Poder Executivo fica igualmente, autorizado a abrir crédito especial da importância constante do arti go anterior, para dar comprimento a esta Lei.
 

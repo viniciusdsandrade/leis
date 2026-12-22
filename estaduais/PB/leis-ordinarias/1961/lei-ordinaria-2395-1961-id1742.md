@@ -23,11 +23,11 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a conceder uma pensão mensal de C$3.000,00 a D. Maria Almeida Santos , viúva do cabo reformado da Polícia Militar do Estado, João de Almeida Santos.
 
-**Art. 28** - • • • (VETADO).
+**Art. 2º** - • • • (VETADO).
 
 Art. 3ª - • • • (VETADO).
 
-**Art. 42** - Revogadas as disposições em contrário a presen te Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, • de outubro de 1961; 72ª da Proclamação da República. es ......
+**Art. 4º** - Revogadas as disposições em contrário a presen te Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, • de outubro de 1961; 72ª da Proclamação da República. es ......
 
 PUBLICADO NO L.O. DESTA DATA \ Em 13/10 / 1961 REP.IM.
 

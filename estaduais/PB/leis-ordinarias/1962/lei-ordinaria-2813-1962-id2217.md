@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e
 
 Art. 2ª - É o Govêrno do Estado autorizado a abrir o crédito especial necessário ao pagamento da despesa criada com a presente Lei, no corrente exercício, devendo nos posteriores - constar a mesma no Orçamento do Estado.
 
-**Art. 30** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. em Joao Palácio do Govêrno de Estado da Paraíba, Pessoa, 15 de fevereiro de 1962; 73º da Proclamação Republica. WLU
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. em Joao Palácio do Govêrno de Estado da Paraíba, Pessoa, 15 de fevereiro de 1962; 73º da Proclamação Republica. WLU
 
 PUBLICADO NO D.O. ¡ TA 134 Em 16/ 2 : 062 REPe 20.2.1962

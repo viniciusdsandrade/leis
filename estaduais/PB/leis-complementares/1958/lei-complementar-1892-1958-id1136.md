@@ -21,7 +21,7 @@ LEI N. 1.892, de 6 de Dezembro de 1958 Autoriza o Governo do Estaão a conceder 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Ficá o Govêrno do Estado autorizado a conceder à Escola Técnica de Conércio "Santo Antônio", de Guarabira, o auxílio de E 50.000,00 (cinquenta mil cruzeiros), destinado à aquisição de material escolar, sobretudo carteiras.
+**Art. 1º** - Ficá o Govêrno do Estado autorizado a conceder à Escola Técnica de Conércio "Santo Antônio", de Guarabira, o auxílio de E 50.000,00 (cinquenta mil cruzeiros), destinado à aquisição de material escolar, sobretudo carteiras.
 
 **Art. 2º** - Para atender o encargo a que se refere o artigo anterior, fica o Poder Executivo autorizado a abrir o credito especial correspondente.
 

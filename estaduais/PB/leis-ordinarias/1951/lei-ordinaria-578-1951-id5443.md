@@ -21,10 +21,10 @@ LEI N. 578 de 15 de
 
 O Governador do Estado da Paraiba, Faço saber que o Poder Legislativo decreta e ou sancinho a seguinte Lei:
 
-**Art. 12** - É aumentada para /" 8 000,00 (01- to mil cruzeiros) a subvenção concedida à Casa do Estudante da Paraíba.
+**Art. 1º** - É aumentada para /" 8 000,00 (01- to mil cruzeiros) a subvenção concedida à Casa do Estudante da Paraíba.
 
-**Art. 22** - Fica o Govêrno antorizado a abrir o necessário crédito para ocorrer à despesa decorrente desta Lei, no corrente exercício.
+**Art. 2º** - Fica o Govêrno antorizado a abrir o necessário crédito para ocorrer à despesa decorrente desta Lei, no corrente exercício.
 
-**Art. 30** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 15 de outubro de 1951; 639 da Proclamação da Re pública.
+**Art. 3º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 15 de outubro de 1951; 639 da Proclamação da Re pública.
 
 Publicada no DIARIO OFICIAL desta data. SECRETARIA DO GOVERNO, 16-Outubro-1951 fÜ SECHETARIO

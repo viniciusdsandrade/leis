@@ -45,7 +45,7 @@ Diärle Offelat PubIcado no 1: 2579 de dia 221 071 92 Su ple meanto
 
 **Art. 3º** - Para efeito de enquadramen to, desenquadramento ou mudança de faixa será considerada a receita bruta do exercício anterior, observado os limites das faixas previs tas no artigo 10.
 
-**Art. 49** - O contribuinte poderá re querer seu enquadramento no regime desta Lei dentro do mesmo exercí cio em que iniciar suas atividades, desde que o titular ou todos os sócios declarem que a receita prevista para o ano em curso não ex cederá o limite da faixa correspondente, definido no artigo 10, ob servada a proporcionalidade estabelecida no S 1º do artigo 1º.
+**Art. 4º** - O contribuinte poderá re querer seu enquadramento no regime desta Lei dentro do mesmo exercí cio em que iniciar suas atividades, desde que o titular ou todos os sócios declarem que a receita prevista para o ano em curso não ex cederá o limite da faixa correspondente, definido no artigo 10, ob servada a proporcionalidade estabelecida no S 1º do artigo 1º.
 
 **Parágrafo único** - O , enquadramento
 

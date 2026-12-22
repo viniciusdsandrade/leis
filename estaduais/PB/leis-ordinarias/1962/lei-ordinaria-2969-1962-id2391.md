@@ -21,9 +21,9 @@ LEI N. 2.969 Cria o Ginásio Estadual de Mamanguape • dá outras providênci a
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - E criado neste Estado, o Ginásio Estadu al de Mamanguape com sede na Cidade de igual nome.
+**Art. 1º** - E criado neste Estado, o Ginásio Estadu al de Mamanguape com sede na Cidade de igual nome.
 
-**Art. 22** - O Poder Executivo, através dos órgãos técnicos da Secretaria de Educação e Cultura tomará as provi - dências que se façam necessárias, perante a Diretoria do Ensino Secundário, no sentido de autorizar o funcionamento e instala - ção do referido Ginásio no próximo ano de 1962.
+**Art. 2º** - O Poder Executivo, através dos órgãos técnicos da Secretaria de Educação e Cultura tomará as provi - dências que se façam necessárias, perante a Diretoria do Ensino Secundário, no sentido de autorizar o funcionamento e instala - ção do referido Ginásio no próximo ano de 1962.
 
 Art. 3ª - Ficam criados (13) treze cargos de Professôres Catedráticos, interinos respectivos às cátedras de que são fundadores, Padrão "N" e correspondentes às cadeiras das di versas séries, devendo o Poder Executivo fazer as nomeações à medida que funcionem as mesmas . Parágrafo 12 - Para o ato de nomeação, serão ex1- gidos dos candidatos os requieitos indispensáveis estabelecidos na Lei Orgânica do Ensino Secundário. Parágrafo 22 - Os Catedráticos serão obrigados a
 
@@ -37,6 +37,6 @@ OFICIAL / 12 : 2
 
 Art. 5ª - O Ginásio Estadual de Mamanguape insta - lar-seá no Grupo "Prof. Umbelina Garcez" da mencionada cidade, ou em outro estabelecimento a critério do Govêrno do Estado.
 
-**Art. 62** - Fica o Poder Executivo autorizado a abrir o crédito especial até hum milhão de cruzeiros ........... (C$ 1.000.000,00), com vigência em dois exercícios, para cobertura das despesas previstas na execução da presente lei.
+**Art. 6º** - Fica o Poder Executivo autorizado a abrir o crédito especial até hum milhão de cruzeiros ........... (C$ 1.000.000,00), com vigência em dois exercícios, para cobertura das despesas previstas na execução da presente lei.
 
 **Art. 7º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19de dezembro de 1962; 74º da Proclamação da República. коли

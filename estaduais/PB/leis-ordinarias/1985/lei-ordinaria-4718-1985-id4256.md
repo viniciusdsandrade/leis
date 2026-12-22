@@ -31,9 +31,9 @@ II - Servidores estaduais autorizados a lecionar median te Complementação Sala
 
 III - Regentes de ensino do QUADRO SUPLEMENTAR DO MAGISTÉRIO e que possuam habilitação específica para magistério.
 
-**Art. 38** - A inclusão dos referidos servidores no Grupo Magistério proceder-se-á gradativamente na forma que dispuser a regulamenta ção desta Lei.
+**Art. 3º** - A inclusão dos referidos servidores no Grupo Magistério proceder-se-á gradativamente na forma que dispuser a regulamenta ção desta Lei.
 
-**Art. 49** - Os servidores estaduais abrangidos por esta Lei, que possuam habilitação específica para ingresso no QUADRO PERMANENTE DO GRUPO MAGISTÉRIO serão incluídos nas correspondentes categorias e clas -
+**Art. 4º** - Os servidores estaduais abrangidos por esta Lei, que possuam habilitação específica para ingresso no QUADRO PERMANENTE DO GRUPO MAGISTÉRIO serão incluídos nas correspondentes categorias e clas -
 
 PO NO D. OFICIAL REPUBLICADO NO D. OFICIAL DA DATA CEDIA DATA E 20: 06 / 1983 / 19 TARIA DO CO SECRI
 
@@ -43,12 +43,12 @@ I - Os portadores de habilitação específica em Curso Profissionalizante do 28
 
 II - Os portadores de Curso de Graduação obtido em Curso Específico de Licenciatura, em a- té 180 (cento e oitenta) dias.
 
-**Art. 59** - Os servidores ocupantes de funções docentes que não satisfaçam as condições exigidas para ingresso QUADRO PERMANENTE DO MAGISTÉRIO serão agrupados no QUADRO SUPLEMEN - TAR DO MAGISTERIO.
+**Art. 5º** - Os servidores ocupantes de funções docentes que não satisfaçam as condições exigidas para ingresso QUADRO PERMANENTE DO MAGISTÉRIO serão agrupados no QUADRO SUPLEMEN - TAR DO MAGISTERIO.
 
-**Art. 69** - Aos ocupantes do QUADRO SUPLEMENTAR DO MAGISTÉRIO fica assegurado o ingresso no QUADRO PERMANENTE DO GRU PO MAGISTÉRIO na medida em que adquiram, na forma da legislação em vigor, a habilitação específica.
+**Art. 6º** - Aos ocupantes do QUADRO SUPLEMENTAR DO MAGISTÉRIO fica assegurado o ingresso no QUADRO PERMANENTE DO GRU PO MAGISTÉRIO na medida em que adquiram, na forma da legislação em vigor, a habilitação específica.
 
-**Art. 79** - O Poder Executivo baixará os atos re gulamentares necessários à execução desta Lei.
+**Art. 7º** - O Poder Executivo baixará os atos re gulamentares necessários à execução desta Lei.
 
-**Art. 89** - A Secretaria da Administração incumbirá a coordenação do processo de enquadramento, a ser implementado por Comissão Especial.
+**Art. 8º** - A Secretaria da Administração incumbirá a coordenação do processo de enquadramento, a ser implementado por Comissão Especial.
 
-**Art. 99** - Esta Lei entrará em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 25 de junho de 1985; 979 da Proclamação da República. WILSON LEITE BRAGA GOVERNADOR José Loureiro Lopes Secretário da Educação Carlos Alberto Pinto Mangueira Secretário da Administração
+**Art. 9º** - Esta Lei entrará em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 25 de junho de 1985; 979 da Proclamação da República. WILSON LEITE BRAGA GOVERNADOR José Loureiro Lopes Secretário da Educação Carlos Alberto Pinto Mangueira Secretário da Administração

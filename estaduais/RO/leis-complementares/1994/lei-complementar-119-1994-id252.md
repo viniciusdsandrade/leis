@@ -19,7 +19,7 @@ LEI COMPLEMENTAR N° 119 , DE 07 DE 1994. DE NOVEMBRO Altera e insere os S$ 1º 
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembleia Legislativa decreta e eu sanciono seguinte Lei Complementar:
 
-**Art. 19** - O artigo 43 da Lei Complemen tar no 58, de 07 de julho de 1992, passa a vigorar com a seguin te redação: "Art. 43 - Os fundos para aquisição de gêneros alimentícios serão constituídos com recursos provenien tes do repasse realizado através de saque em folha de pagamento, de cada instituição policial, equivalente a 8% (oito por cento) do vencimento básico do soldado ou agente, de la classe, por dia, para cada policial. § l° - O Policial Militar que prestar serviço em Organização Policial Militar não dotada de rancho pró prio, e que não possa ser arranchado por outra OPM nas proximida des, vencerá mensalmente 20 (vinte) etapas completas.
+**Art. 1º** - O artigo 43 da Lei Complemen tar no 58, de 07 de julho de 1992, passa a vigorar com a seguin te redação: "Art. 43 - Os fundos para aquisição de gêneros alimentícios serão constituídos com recursos provenien tes do repasse realizado através de saque em folha de pagamento, de cada instituição policial, equivalente a 8% (oito por cento) do vencimento básico do soldado ou agente, de la classe, por dia, para cada policial. § l° - O Policial Militar que prestar serviço em Organização Policial Militar não dotada de rancho pró prio, e que não possa ser arranchado por outra OPM nas proximida des, vencerá mensalmente 20 (vinte) etapas completas.
 
 **§ 2º** - O Policial Militar que servir em OPM dotada de rancho próprio, ou que possa ser arranchado em outra OPM nas proximidades, vencerá mensalmente 10 (dez) etapas completas".
 

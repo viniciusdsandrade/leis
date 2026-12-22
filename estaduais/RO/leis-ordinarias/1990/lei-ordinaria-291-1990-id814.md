@@ -25,7 +25,7 @@ DE Autoriza o Poder Executivo a con tratar empréstimo junto ao Banco do Brasil 
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte ¡Lei:
 
-**Art. 19** - Fica o Poder Executivo autorizado a contratar empréstimo, no prazo de 20 ( vinte ) anos, destinado ao refi • nanciamento da dívida constante do contrato n° 87/00130-6, junto ao Banco do Brasil S/A, mediante operações a serem realizadas com base na Lei n° 7.976, de 27.12.89, regulamentada pelo Decreto nº 99.167, de 13.03.90 e nos Programas de Apoio Financeiro estabelecidos pelos Vo tos nos 340/87 e 548/87, do Conselho Monetário Nacional.
+**Art. 1º** - Fica o Poder Executivo autorizado a contratar empréstimo, no prazo de 20 ( vinte ) anos, destinado ao refi • nanciamento da dívida constante do contrato n° 87/00130-6, junto ao Banco do Brasil S/A, mediante operações a serem realizadas com base na Lei n° 7.976, de 27.12.89, regulamentada pelo Decreto nº 99.167, de 13.03.90 e nos Programas de Apoio Financeiro estabelecidos pelos Vo tos nos 340/87 e 548/87, do Conselho Monetário Nacional.
 
 **Art. 2º** - As operações de empréstimo de que trata esta Lei serão garantidas mediante a cessão de direito ao crédito relativo às cotas ou parcelas do Fundo de Participação dos Es tados .
 

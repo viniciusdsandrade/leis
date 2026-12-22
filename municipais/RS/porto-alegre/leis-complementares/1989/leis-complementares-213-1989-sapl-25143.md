@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 39505/1989 Nor
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/25143"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/lc%20213.pdf"
 sha256_fonte: "5e2b293045f123278520cc926a41c6fb361ff6d9a67ba89b1a5a8f938345d510"
-sha256_texto: "768487431d6300f2f1b767b8767114bbbc710652bec217a9914437a61b5167d8"
+sha256_texto: "3da7ed8b94a17988ced1b46f243b60074cba77e2b47b9533bf3679a51ae37d04"
 baixado_em: "2026-12-07"
 ---
 
@@ -31,7 +31,7 @@ de Fiscalizado de na a a Institui e disciplina O PREFEITO MUNICIPAL DE PORTO ALE
 
 **§ 3°** - A incidência da IFA independe do cumpri regulamentares ou adminis- mento de quaisquer exigencias legais, trativas relativas a veículo, sem prejuízo das cominações cabíveis.
 
-**Art. 39** - Contribuinte da TFA é a pessoa física ou juridica proprietaria do veiculo de divulgaçao.
+**Art. 3º** - Contribuinte da TFA é a pessoa física ou juridica proprietaria do veiculo de divulgaçao.
 
 **Art. 4º** - São solidariamente responsáveis pelo pagamento da Taxa aqueles que, direta ou indiretamente, sejam be- anuncio. neficiados pelo Art. 5º - A Taxa não incide quanto:
 

@@ -27,7 +27,7 @@ art. 58, do Ato Institucional n° 2, de 27 de outubro de 1965 e com o art. 32,
 
 **Art. 1º** - Fica o Poder Executivo autorizado a constituir, por escritura público, na forna da lei, una sociedade de econonia mista, por ações, vinculada à Secretaria da Apicultura, Indústria e Conércio, denominada COMPANHIA CINERGIA TZADORA DE PRODUTOS AGRÍCOLAS DA PARAÍBA (COPAP) com sede e fôro em João Pessoa e jurisdição en todo o Estado.
 
-**Art. 28** \* A COPAP ten por objetivo promover a racionaliza ção e modernização das operações comerciais de produtos agrícolas em todo o território estadual, competindo-lhe:
+**Art. 2º** \* A COPAP ten por objetivo promover a racionaliza ção e modernização das operações comerciais de produtos agrícolas em todo o território estadual, competindo-lhe:
 
 a) atuar na regularização do mercado de produtos arríco - las, en coordenação ou não, con outras entidades de direito público ou privado;
 
@@ -53,13 +53,13 @@ h) promover a instalação e o funcionanento de nercados expe didores rurais.
 
 **Parágrafo único** - A COPAP subneterá ao Secretário da Arri - cultura, Indústria e Comércio a progranação de suas atividmes, que deverá inte - grar-se nos objetivos traçudos pelo covêrno, no campo específico do desenvolvinen to arícola.
 
-**Art. 32** - A COPAP terá o capital inicial de duzentos ni - Ihões de cruzeiros ( 200.000.000), dividido en cento e quarenta mil ações ordiná rias o sessenta nil preferenciais, no valor de hun mil cruzeiros (C'1.000) cada.
+**Art. 3º** - A COPAP terá o capital inicial de duzentos ni - Ihões de cruzeiros ( 200.000.000), dividido en cento e quarenta mil ações ordiná rias o sessenta nil preferenciais, no valor de hun mil cruzeiros (C'1.000) cada.
 
 **§ 18** - Assegurada a posição Majoritária do Estado no capi - tal votante, poderá participar do capital social, através de ações ordinárias ou preferencinis, pessoas físicos, entidades privadas, e entidades públicas federais, estaduais e municionis.
 
 **§ 2º** - O Govêrno do Estado assezurará o dividendo nínimo de 69 (seis por conto) as pessoas físicas ou jurídicas de dircito privado possuido - ras de ações da COPAP, beu como nos subscritores do cabital inicial da Conha - nhia.
 
-**Art. 49** - Os dividendos pue couberem no Estado serão aplica dos:
+**Art. 4º** - Os dividendos pue couberem no Estado serão aplica dos:
 
 - 3 -
 
@@ -71,7 +71,7 @@ c) no reembôlso ao Tesouro da importância destinada ao para mento do dividendo
 
 **Art. 5º** - Para integralização de suas ações na COPAP o Esta do utilizará recursos provenientes do percentual destinado pela lei instituidora do PAGRIN.
 
-**Art. 68** - Fica o Poder Executivo autorizado:
+**Art. 6º** - Fica o Poder Executivo autorizado:
 
 a) a designar, por decreto, o representante do Estado nos a tos constitutivos da emprêsa, ben como nas assembléias gerais de acionis- trs;
 

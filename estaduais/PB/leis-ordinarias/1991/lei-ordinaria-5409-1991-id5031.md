@@ -23,11 +23,11 @@ Reconhece de utilidade pública a Fundação Antonio Ananias do Nascimento.
 
 O GOVERNADOR DO ESTADO DA PARAISA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de utilidade pública a Fun dação Antonio Ananias do Nascimento, com sede na cidade de Itabaiana, nes te Estado.
+**Art. 1º** - Fica reconhecida de utilidade pública a Fun dação Antonio Ananias do Nascimento, com sede na cidade de Itabaiana, nes te Estado.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua pu - blicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua pu - blicação.
 
-**Art. 39** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 29 de maio de 1991; 1039 da Proclamação da . ,.,..,, R ·blica .
 

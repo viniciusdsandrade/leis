@@ -21,13 +21,13 @@ ASSEMBLEIA LEGISLATIVA ESTADUAL DE 1999• NOVEMBRO 30 DE DE RESOLUÇÃO N.° 41
 
 O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Poder Legislativo decreta e promulga a seguinte resolução:
 
-**Art. 19** - Fica instituido na Assembléia Legislativa Estadual de Alagoas, o Sistema de Divulgação das Resenhas dos Atos do Poder Legislativo Estadual.
+**Art. 1º** - Fica instituido na Assembléia Legislativa Estadual de Alagoas, o Sistema de Divulgação das Resenhas dos Atos do Poder Legislativo Estadual.
 
-**Art. 29** - Os atos de que trata o "CAPUT" da presente resolução serão divulgadas no Diário Oficial do Estado (DOE) e pelos veí culos de comunicação oficial do Estado, em horário previamente es tabelecidos pela Mesa da Assembléia, consoante ao art. 304, parágra fo 39 da Resolução 369 de janeiro de 1993.
+**Art. 2º** - Os atos de que trata o "CAPUT" da presente resolução serão divulgadas no Diário Oficial do Estado (DOE) e pelos veí culos de comunicação oficial do Estado, em horário previamente es tabelecidos pela Mesa da Assembléia, consoante ao art. 304, parágra fo 39 da Resolução 369 de janeiro de 1993.
 
 **Art. 3º** - Compete à Mesa da Assembléia Legislativa, após en tendimento com a Direção das referidas emissoras, estabelecer parã metros com referência aos dias, horários e o tempo de duração ¿ RESENHA.
 
-**Art. 49** - Esta Resolução entra em vigor na data de sua pu blicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE AL GOAS, em Maceió, 30 de novembro de 1999. GOSTA LIA Presidente PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ESTAD
+**Art. 4º** - Esta Resolução entra em vigor na data de sua pu blicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE AL GOAS, em Maceió, 30 de novembro de 1999. GOSTA LIA Presidente PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ESTAD
 
 - (02) -
 

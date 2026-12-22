@@ -19,11 +19,11 @@ ESTADO DE RONDÔNIA
 
 RESOLUÇÃO N° 23 Altera dispositivos do Regimento Inter no • A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, aprovou e eu promulgo a seguinte Resolução:
 
-**Art. 19** - O § 70 do Art. 2º do Regimento Interno, pas sa a ter a seguinte redação: "Art. 29 - ..
+**Art. 1º** - O § 70 do Art. 2º do Regimento Interno, pas sa a ter a seguinte redação: "Art. 29 - ..
 
 **§ 7º** - O prazo para o compromisso de investidura no mandato será de 30 (trinta) dias".
 
-**Art. 29** - O "Caput" do Art. 49 passa a ter a seguinte redação: "Art. 40 - Sera declarado eleito o que tiver obtido a maioría absoluta dos sufrágios. Em caso negativo, proceder-se-á a segun do escrutínio, com os dois nomes mais votados no anterior, cujo resul tado será por maioria simples de votos. Em caso de empate, declarar-se- á eleito o com maior número de Legislatura, persistindo, o mais idoso".
+**Art. 2º** - O "Caput" do Art. 49 passa a ter a seguinte redação: "Art. 40 - Sera declarado eleito o que tiver obtido a maioría absoluta dos sufrágios. Em caso negativo, proceder-se-á a segun do escrutínio, com os dois nomes mais votados no anterior, cujo resul tado será por maioria simples de votos. Em caso de empate, declarar-se- á eleito o com maior número de Legislatura, persistindo, o mais idoso".
 
 **Art. 39** - O Art. 69 passa a ter a seguinte redação: "Art. 69 - Na terceira sessão legislativa de cada gislatura, a primeira sessão preparatória, sob a direção da Mesa Direto ra da sessão legislativa anterior, será realizada no primeiro dia do mês de fevereiro e nela se dará posse ao Presidente e aos demais mem bros da Mesa Diretora eleitos na primeira sessão ordinária do ultimo mês da sessão legislativa ordinária anterior, observados os dispositi vos deste Capítuloại.
 

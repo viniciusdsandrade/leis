@@ -23,7 +23,7 @@ O Governador do Estado da Paraba: Pago saber que o Foder Legislativo decreta e e
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a cons truir um Pôsto Médico na cidade de Caatingueira.
 
-**Art. 28** - Para fazer face as despesas decorrentes da presente Lei, fica o Chefe do Executivo autcrizado a abrir pela Secretaria da Viação e Obras fúblicas, o crédito especial de Cr$ 150.000,00 (cento e cinquenta mil cruzeiros), com vigência em dois exercícics.
+**Art. 2º** - Para fazer face as despesas decorrentes da presente Lei, fica o Chefe do Executivo autcrizado a abrir pela Secretaria da Viação e Obras fúblicas, o crédito especial de Cr$ 150.000,00 (cento e cinquenta mil cruzeiros), com vigência em dois exercícics.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Peg 72º da Proclamação da República. soa, 23 de outubro de 1961; &
 

@@ -49,13 +49,13 @@ d) - com o Estado do Rio Grande do Norte, município de São João do Sabugí, a
 
 **Art. 3º** - Enquanto não se verificarem as elei çoes para Prefeito, Vice-Prefeito e Vereadores do município de São liamede, o Poder Executivo dêste será exercido por um Prefeito nomeado pelo Governador do Estaño, o qual, além das atrinuições definidas em lei, poderá elaborar o orçamento e expedir decretos-leis "'ad-referendum" da Câmara Municipal.
 
-**Art. 49** - As eleições para prefeito, Vice-Pre feito e Vereadores do novo município, realizar-se-ão em data pre viamente designada pelo Tribunal Regional Eleitoral na forma da legislação em vigor.
+**Art. 4º** - As eleições para prefeito, Vice-Pre feito e Vereadores do novo município, realizar-se-ão em data pre viamente designada pelo Tribunal Regional Eleitoral na forma da legislação em vigor.
 
 **Parágrafo único** - Será de sete (7) o número de vereadores do município.
 
-**Art. 58** - O município de São Mamede fica pertencendo a Comarca de Santa Luzia.
+**Art. 5º** - O município de São Mamede fica pertencendo a Comarca de Santa Luzia.
 
-**Art. 60** - Fica pertencendo ao município ora criado, o Cartório do Registro Civil das Pessoas Naturais do ex tinto distrito de São Mamede, respeitados os direitos do atual serventuário.
+**Art. 6º** - Fica pertencendo ao município ora criado, o Cartório do Registro Civil das Pessoas Naturais do ex tinto distrito de São Mamede, respeitados os direitos do atual serventuário.
 
 **Art. 7°** - Fica extinto o Sub-Comissariado de Polícia do antigo distrito e criado o Comissariado de polícia do município de São Mamede, com os respectivos suplentes, de acôrdo com a legislação em vigor.
 

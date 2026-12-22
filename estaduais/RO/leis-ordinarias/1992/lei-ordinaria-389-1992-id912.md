@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 389, de 09 de abril de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \* ! • •\*• -
 
 T ESTADO HE RONDÔNIA
@@ -21,17 +23,17 @@ LEI NQ389 DE 09 DE ABRIL DE 1992.
 
 Matéria vetada pelo Governador do Estado e mantida pela Assembléia Legislativa, do Projeto de Lei que "Institui o Programa de Planejamento Familiar no Estado de Rondônia, e dá outras providências". A Assembléia Legislativa do Estado de Rondo nia manteve, e eu, Silvernani Santos, Presidente da Assem bléia Legislativa, nos termos do § 7Q do Art. 42 da Consti tuição Estadual, promulgo a seguinte Lei:
 
-Art. 1Q - Fica instituído o Programa de Pia nejamento Familiar no âmbito do Estado de Rondônia.
+Art. 1º - Fica instituído o Programa de Pia nejamento Familiar no âmbito do Estado de Rondônia.
 
-Art. 2Q - O Programa de Planejamento Fami liar deverá proporcionar aos interessados, esclarecimentos amplo e completo, através de cursos, palestras e outros recursos pedagógicos, desenvolvidos por profissionais espe cializados, enfatizando-se a paternidade responsável e a divulgação dos métodos anticonceptivos existentes, suas vantagens e desvantagens.
+Art. 2º - O Programa de Planejamento Fami liar deverá proporcionar aos interessados, esclarecimentos amplo e completo, através de cursos, palestras e outros recursos pedagógicos, desenvolvidos por profissionais espe cializados, enfatizando-se a paternidade responsável e a divulgação dos métodos anticonceptivos existentes, suas vantagens e desvantagens.
 
-Art. 3Q - Aos casais e indivíduos, econômica mente carentes, que optarem pelo Planejamento Familiar, ga rantir-se-á gratuidade de acesso ao meio contraceptivo es colhido.
+Art. 3º - Aos casais e indivíduos, econômica mente carentes, que optarem pelo Planejamento Familiar, ga rantir-se-á gratuidade de acesso ao meio contraceptivo es colhido.
 
 **Parágrafo único** - O patrocínio da contracep ção cirúrgica, ocorrerá nos casos necessários e por indica ção expressa de profissional competente, respeitadas as de terminações legais.
 
-Art. 4Q - a implantação deste programa será precedida de amplo levantamento dos interessados, com os respectivos endereços, número de filhos, situação econômi ca e demais exigências cabíveis.
+Art. 4º - a implantação deste programa será precedida de amplo levantamento dos interessados, com os respectivos endereços, número de filhos, situação econômi ca e demais exigências cabíveis.
 
-Art. 5Q - Compete à Secretaria de Estado da Saúde, a implementação do programa previsto nesta Lei.
+Art. 5º - Compete à Secretaria de Estado da Saúde, a implementação do programa previsto nesta Lei.
 
 .-/ • • •
 
@@ -41,9 +43,9 @@ to %\* t\*
 
 ESTADO DE RONDÔNIA
 
-Art. 6Q - o Poder Executivo regulamentará a presente Lei em 60 (sessenta) dias, a contar da sua publi cação.
+Art. 6º - o Poder Executivo regulamentará a presente Lei em 60 (sessenta) dias, a contar da sua publi cação.
 
-Art. 1Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 1º - Esta Lei entra em vigor na data de sua publicação.
 
 Art. 8© - Revogam-se as disposições em con trãrio.
 

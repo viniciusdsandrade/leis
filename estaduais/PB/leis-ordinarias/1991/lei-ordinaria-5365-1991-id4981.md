@@ -25,11 +25,11 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica o Governo do Estado autorizado a perm utar, com a Prefeitura Municipal de Várzea, imóvel de sua propriedade, por outro, de propriedade desta, para o fim de integração, em unida de única de ensino, da primeira e segunda fase do Primeiro Grau.
 
-Art. 2Q - Os imóveis a que se refere o artigo anterior são os atualmente ocupados pela Escola de Primeiro Grau Professor Odilon Figueiredo e Escola Municipal Cinecista Deolinda Araú jo, localizados naquele muni cípio.
+Art. 2º - Os imóveis a que se refere o artigo anterior são os atualmente ocupados pela Escola de Primeiro Grau Professor Odilon Figueiredo e Escola Municipal Cinecista Deolinda Araú jo, localizados naquele muni cípio.
 
-Art. 3Q - Caso não seja utilizado, para a finalidade indicada no art. lQ dentro do prazo de seis (06) meses. contados da data de assinatura da escritura da permuta, o imóvel reverterá ao patrimônio do Estado.
+Art. 3º - Caso não seja utilizado, para a finalidade indicada no art. lQ dentro do prazo de seis (06) meses. contados da data de assinatura da escritura da permuta, o imóvel reverterá ao patrimônio do Estado.
 
-Art. 4Q - A Procuradoria Geral do Estado, através da Proc~ radoria do Domínio, promoverá a elaboração dos atos necessários à efetivação da permuta ora autorizada.
+Art. 4º - A Procuradoria Geral do Estado, através da Proc~ radoria do Domínio, promoverá a elaboração dos atos necessários à efetivação da permuta ora autorizada.
 
 I "';r - --'(....'' .
 

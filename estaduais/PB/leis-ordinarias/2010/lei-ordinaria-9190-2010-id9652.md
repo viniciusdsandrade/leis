@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA P ARAÍl3A:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono fi seguinte Lei:
 
-**Art. 10** Fica instituído o Dia do Agente de Combate às Endemias, a ser comemorado, anualmeute 110 dia 04 ele outubro.
+**Art. 1º** Fica instituído o Dia do Agente de Combate às Endemias, a ser comemorado, anualmeute 110 dia 04 ele outubro.
 
 Art. 2" Esta Lei entra em vigor na data de sua publicação .
 

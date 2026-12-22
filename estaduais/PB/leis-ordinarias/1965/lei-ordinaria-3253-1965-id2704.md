@@ -23,7 +23,7 @@ Cria o Município de Imaculada e dá outras prOVidências.
 
 o GOVERNA.DOR DO ESTADO DA PARAIBA I Faço saber que o P od9 r Legislativo dec'sta s eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica criado o município de Imaculada, tendo por
+**Art. 1º** - Fica criado o município de Imaculada, tendo por
 
 sede a atual vila do mesmo nome, elevada à categoria de cidade .
 
@@ -33,7 +33,7 @@ território do distrito de Imaculada, confo rm e limites constantes, da Lei n 9
 
 318, de 7 de janeiro de 1959.
 
-**Art. 29** - As eleições para Prefeito, Vice-Prefeito e Ve
+**Art. 2º** - As eleições para Prefeito, Vice-Prefeito e Ve
 
 readores realizar-se cão em data designada pelo Tribunal Eleitoral, observado
 

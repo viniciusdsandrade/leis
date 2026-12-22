@@ -21,7 +21,7 @@ LEI N.1.021, de 13 de Janeiro Autoriza o Governo dg Esta do a doar terrenos a Le
 
 O Governador do Estado da Paralba; Faço saber que o Poder Legislativo decreta e eu sanciono a presente Lei:
 
-**Art. 12** - Fica o Governo do Estado autorizado a doar à Legião Brasileira de Assistência os terrenos onde es - tão edificados os prédios da Maternidade "Cândida Vargas" e do Hospital Infantil " Arlinda Marques dos Reis", ambos desta Capital.
+**Art. 1º** - Fica o Governo do Estado autorizado a doar à Legião Brasileira de Assistência os terrenos onde es - tão edificados os prédios da Maternidade "Cândida Vargas" e do Hospital Infantil " Arlinda Marques dos Reis", ambos desta Capital.
 
 **Art. 20** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba em Toão Pessoa, 13 de Janeiro de 1954; 662 da Proclamação da Repú- Yout Elemen ls de ling
 

@@ -41,8 +41,8 @@ IV - aspectos histórico-sócio-culturais da AIDS;
 
 V - legislação e recursos assisten ciais, governamentais ou não-governamentais no combate à AIDS.
 
-**Art. 49** - O Poder Executivo nomeará, no prazo de 30 (trinta) dias, à contar da publicação desta Lei, uma comissão especial de trabalho, multidisciplinar, com a atribuição es pecífica de elaborar material, coordenar e fiscalizar a aplicação dos programas referidos nesta Lei.
+**Art. 4º** - O Poder Executivo nomeará, no prazo de 30 (trinta) dias, à contar da publicação desta Lei, uma comissão especial de trabalho, multidisciplinar, com a atribuição es pecífica de elaborar material, coordenar e fiscalizar a aplicação dos programas referidos nesta Lei.
 
-**Art. 59** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 5º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 69** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondô de 1994, 106º da República. 12 de setembro nia, em OSWALDO PIANA FILHO Governador
+**Art. 6º** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondô de 1994, 106º da República. 12 de setembro nia, em OSWALDO PIANA FILHO Governador

@@ -21,14 +21,14 @@ LEI N. 1.908, de 17 de Dezembro de 19 58 Cria o Cyrso de Engenharia de Minas na 
 
 O Governador do Estado da Paraíba: Paço saber que o Poder Logielativo decreta e ou sanciono a seguinte Lei:
 
-**Art. 12** - Fica criado o Curso de Engenharia de Minas na Bg cola Politécnica da Universidade da Paraíba.
+**Art. 1º** - Fica criado o Curso de Engenharia de Minas na Bg cola Politécnica da Universidade da Paraíba.
 
-**Art. 28** - Depois de autorizado o funcionamento do curso de Engenharia de Minas, de que trata o artigo anterior, polo Govêrno Pe deral, serão criados os cargos do professores en numero necesdario a atender as exigências do ensino.
+**Art. 2º** - Depois de autorizado o funcionamento do curso de Engenharia de Minas, de que trata o artigo anterior, polo Govêrno Pe deral, serão criados os cargos do professores en numero necesdario a atender as exigências do ensino.
 
-**Art. 32** - Fica o Govêrno do Batado autorizado a oriar se Quadro Permanente da Universidade da Paraíba, os cargos de profernee ros de que trata o artigo anterior.
+**Art. 3º** - Fica o Govêrno do Batado autorizado a oriar se Quadro Permanente da Universidade da Paraíba, os cargos de profernee ros de que trata o artigo anterior.
 
-**Art. 49** - Para ocorrer às desposas de instalação e mann - tenção do curso, inclusive as de pessoal, fica o Govêrno do satado autorizado a abrir o credito especial de @$ 500.000,00 (quinhento: mil cruzeiros), con vigência en três exercícios.
+**Art. 4º** - Para ocorrer às desposas de instalação e mann - tenção do curso, inclusive as de pessoal, fica o Govêrno do satado autorizado a abrir o credito especial de @$ 500.000,00 (quinhento: mil cruzeiros), con vigência en três exercícios.
 
-**Art. 58** - Revogan-se as disposições en contrário. Palácio do Govêrno do Batado de Faraiba, en João Pondon. 17 de Mozembro de 1958, 708 da Proolanação de República, END JPN
+**Art. 5º** - Revogan-se as disposições en contrário. Palácio do Govêrno do Batado de Faraiba, en João Pondon. 17 de Mozembro de 1958, 708 da Proolanação de República, END JPN
 
 PUBLICADO NO D.O. DESTA LATA e Em 20/ 12 / 1958

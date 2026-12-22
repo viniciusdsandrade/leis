@@ -21,12 +21,12 @@ LEI N.° 2.897 , de 3 de de 1962 agosto Reconhece de utilida de pública e subve
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 19** - I reconhecido de utilidade pública o "Al bergue Pedro Semião Leal", da cidade de Areia.
+**Art. 1º** - I reconhecido de utilidade pública o "Al bergue Pedro Semião Leal", da cidade de Areia.
 
-**Art. 22** - Fica o Chefe do Poder Executivo autoriza do a conceder uma subvenção anual de Cr$) 60.000,00 (sessenta mil cruzeiros) à referida instituição.
+**Art. 2º** - Fica o Chefe do Poder Executivo autoriza do a conceder uma subvenção anual de Cr$) 60.000,00 (sessenta mil cruzeiros) à referida instituição.
 
-**Art. 39** - É igualmente o Governador do Estado auto rizado a abrir o crédito especial para o cumprimento da presen t e Lei, no corrente exercício, passando a mesma a constar dos orça - nentos futuros.
+**Art. 3º** - É igualmente o Governador do Estado auto rizado a abrir o crédito especial para o cumprimento da presen t e Lei, no corrente exercício, passando a mesma a constar dos orça - nentos futuros.
 
-**Art. 49** - usta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado de Paraíba, em Jo ao 74º da Prochanação da República. Pessoa, 3 de Agosto de 1962; олии
+**Art. 4º** - usta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado de Paraíba, em Jo ao 74º da Prochanação da República. Pessoa, 3 de Agosto de 1962; олии
 
 PUBLICADO NO D. OFICIAL DESTA DATA → 1262 Em 81 \_ 8

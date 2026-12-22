@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 263, de 17 de janeiro de 1990
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNADORIA
 
 LEI N2 263 DE 17 DE JANEIRO DE 1990.
@@ -23,11 +25,11 @@ tos do Pessoal da Administração Direta, dos Cargos em Comissão e Funções de
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA , faço J saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - As Tabelas de Vencimentos do Pes
+**Art. 1º** - As Tabelas de Vencimentos do Pes
 
 Jsoai da Administração Direta, dos Cargos em Comissão e Funções de Con fiança do Poder Executivo são as constantes dos Anexos I, II, III,IV , \ V, VI, VII, VIII e IX.
 
-**Art. 22** - Fica estipulado para NZc$ 81,00 oitenta e um cruzados novos) o valor do salário-família inerente ao •funcionário estatutário. ^ Art. 3- - 0 disposto nesta Lei aplica-se, 9 no que couber, aos Poderes Legislativo e Judiciário, Tribunal de Con tas e Ministério Público.
+**Art. 2º** - Fica estipulado para NZc$ 81,00 oitenta e um cruzados novos) o valor do salário-família inerente ao •funcionário estatutário. ^ Art. 3- - 0 disposto nesta Lei aplica-se, 9 no que couber, aos Poderes Legislativo e Judiciário, Tribunal de Con tas e Ministério Público.
 
 i Art. 4- - As despesas decorrentes da apli. cação desta Lei, correrão por conta do orçamento vigente.
 

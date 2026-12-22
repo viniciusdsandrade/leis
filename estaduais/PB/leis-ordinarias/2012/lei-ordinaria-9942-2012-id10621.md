@@ -29,7 +29,7 @@ Parágrafo Único. A participação das pessoas jurídica s no Programa dar-se-�
 
 **Art. 2°** As pessoas jurídicas cooperantes poderão divulgar, com fins promocionais e publicitários, as ações praticadas em benefício da escola adotada.
 
-**Art. 30** O Pode, Público não terá ônus de nenhuma natureza e não concederá quaisquer prelTOgativas aos cooperados além das pre vistas do Alt. 2° desta Lei.
+**Art. 3º** O Pode, Público não terá ônus de nenhuma natureza e não concederá quaisquer prelTOgativas aos cooperados além das pre vistas do Alt. 2° desta Lei.
 
 **Art. 4°** Esta Lei entra em vigor na data de sua publicação.
 

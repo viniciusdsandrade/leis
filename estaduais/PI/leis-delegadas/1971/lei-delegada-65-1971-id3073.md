@@ -21,7 +21,7 @@ Lei n. Dispõe sobre o quadro de cargos em comissão de funções gratificadas,d
 
 O GOVERNADOR DO ESTADO DO PIAUÍ: No uso de suas atribuições, com fundamento no Ato Institucional nº 08, de 02.04.69, Art. 21, da Constituição do Piaui e Resolução n° 108, de 22.06.71, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada:
 
-**Art. 19** - Ficam adaptados às normas gerais do Poder Executivo, os quadros de cargos em comissão e funções gratificadas do Instituto de Assistência e Previ dência do Estado do Piauí, na forma do Anexo a esta Lei-Delegada.
+**Art. 1º** - Ficam adaptados às normas gerais do Poder Executivo, os quadros de cargos em comissão e funções gratificadas do Instituto de Assistência e Previ dência do Estado do Piauí, na forma do Anexo a esta Lei-Delegada.
 
 **Art. 2º** - Revogadas as disposições em contrário, a presente Lei-Delegada entrará em vigor na data de sua publicação. PALACIO DO GOVÊRNO DO ESTADO DO PIAUI, em Teresina 2 de dilubro de Лок 1971.
 
@@ -31,7 +31,7 @@ Lei n. Dispõe sobre o quadro de cargos em comissão de funções gratificadas,d
 
 O GOVERNADOR DO ESTADO DO PIAUÍ: No uso de suas atribuições, com fundamento no Ato Institucional nº 08, de 02.04.69, Art. 21, da Constituição do Piaui e Resolução n° 108, de 22.06.71, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada:
 
-**Art. 19** - Ficam adaptados às normas gerais do Poder Executivo, os quadros de cargos em comissão e funções gratificadas do Instituto de Assistência e Previ dência do Estado do Piauí, na forma do Anexo a esta Lei-Delegada.
+**Art. 1º** - Ficam adaptados às normas gerais do Poder Executivo, os quadros de cargos em comissão e funções gratificadas do Instituto de Assistência e Previ dência do Estado do Piauí, na forma do Anexo a esta Lei-Delegada.
 
 **Art. 2º** - Revogadas as disposições em contrário, a presente Lei-Delegada entrará em vigor na data de sua publicação. PALACIO DO GOVÊRNO DO ESTADO DO PIAUI, em Teresina 2 de dilubro de Лок 1971.
 
@@ -41,7 +41,7 @@ Lei n Dispõe sôbre o quadro de cargos em comissão de funções gratificadas d
 
 O GOVERNADOR DO ESTADO DO PIAUÍ: No uso de suas atribuições, com fundamento no Ato Institucional nº 08, de 02.04.69, Art. 21, da Constituição do Piauí e Resolução n° 108, de 22.06.71, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada:
 
-**Art. 19** - Ficam adaptados às normas gerais do Poder Executivo, os quadros de cargos em comissão e funções gratificadas do Instituto de Assistência e Previ dência do Estado do Piauí, na forma do Anexo a esta Lei-Delegada.
+**Art. 1º** - Ficam adaptados às normas gerais do Poder Executivo, os quadros de cargos em comissão e funções gratificadas do Instituto de Assistência e Previ dência do Estado do Piauí, na forma do Anexo a esta Lei-Delegada.
 
 **Art. 2º** - Revogadas as disposições em contrário, a presente Lei-Delegada entrará em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DO PIAUI, en Teresina 2 de autubro con 1971.
 

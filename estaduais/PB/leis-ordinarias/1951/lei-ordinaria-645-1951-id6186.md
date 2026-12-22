@@ -21,7 +21,7 @@ LEI N. 645 de 3 de dezembro de 19 51. Restaura, sob a\_denominação de Divisao 
 
 O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica restaurada, sob a denominação de Bivisão de Organização e Coordenação, a Divisão Departamento do Serviço Público extinta pela Lei n° 54, de 3 de dezembro de 1947, a qual terá as seguintes atribuições:
+**Art. 1º** - Fica restaurada, sob a denominação de Bivisão de Organização e Coordenação, a Divisão Departamento do Serviço Público extinta pela Lei n° 54, de 3 de dezembro de 1947, a qual terá as seguintes atribuições:
 
 a) estudar pormenorizadamente a organiza - ção dos serviços públicos e propor medidas tendentes a sua racionalização;
 
@@ -35,7 +35,7 @@ e) estudar e rever os regulamentos relativos a administração pública e os reg
 
 f) estudar as condições e processos de tra balho, afim de serem fixados métodos e normas para eficiência de sua execução.
 
-**Art. 22** - O Arquivo Bstadual, atualmente su bordinado à Secretaria do Interior e Segurança Pública, passa a denominar-se Serviço de Documentação e constituir-se-a orgão integrante do Departamento do Serviço Público, tendo por finalidade:
+**Art. 2º** - O Arquivo Bstadual, atualmente su bordinado à Secretaria do Interior e Segurança Pública, passa a denominar-se Serviço de Documentação e constituir-se-a orgão integrante do Departamento do Serviço Público, tendo por finalidade:
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVERNO, 6-Dezembro-195-
 
@@ -47,8 +47,8 @@ c) fornecer certidões para instrução de processos;
 
 d) prestar informações aos demais orgãos do D.S.P. e às repartições públicas, quando solicitadas.
 
-**Art. 30** - O atual cargo de Diretor do Ar - quivo Estadual passa a denominar-se Diretor do Serviço de Documentação, incluido na Tabela B de Cargos Isolados de Provimento Efetivo e lotado no Departamento do Serviço Pú - blico.
+**Art. 3º** - O atual cargo de Diretor do Ar - quivo Estadual passa a denominar-se Diretor do Serviço de Documentação, incluido na Tabela B de Cargos Isolados de Provimento Efetivo e lotado no Departamento do Serviço Pú - blico.
 
-**Art. 49** - É criado na Tabela B de Cargos Isolados de Provimento Efetivo, do Quadro Único do Estado, mais um cargo de Diretor de Divisão, padrão N, lotado no De partamento do Serviço Público.
+**Art. 4º** - É criado na Tabela B de Cargos Isolados de Provimento Efetivo, do Quadro Único do Estado, mais um cargo de Diretor de Divisão, padrão N, lotado no De partamento do Serviço Público.
 
-**Art. 59** - Esta Lei entrará em vigor da data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 3 de dezembro de 1951; 632 da Proclamação da República. fio pouca le de lina
+**Art. 5º** - Esta Lei entrará em vigor da data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 3 de dezembro de 1951; 632 da Proclamação da República. fio pouca le de lina

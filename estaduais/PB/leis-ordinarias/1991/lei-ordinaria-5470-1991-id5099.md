@@ -23,23 +23,23 @@ Dispõe sobre concessão de remissão de Crédito Tributário e de Anistia de Mu
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
 
-**Art. 19** - Fica concedida às empresas concessionárias de energia elétrica, estabelecidas no Estado da Paraíba,remissão to tal do crédito tributário, constituído até esta data, decorrente do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS.
+**Art. 1º** - Fica concedida às empresas concessionárias de energia elétrica, estabelecidas no Estado da Paraíba,remissão to tal do crédito tributário, constituído até esta data, decorrente do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS.
 
-**Art. 29** - Aos débitos resultantes do ICMS, das empr~ sas de que trata o artigo anterior, que não foram objeto de lançamento oficial até esta data, fica concedida anistia de multa e demais acréscimos legais.
+**Art. 2º** - Aos débitos resultantes do ICMS, das empr~ sas de que trata o artigo anterior, que não foram objeto de lançamento oficial até esta data, fica concedida anistia de multa e demais acréscimos legais.
 
-**Art. 39** - Para os efeitos do art. 19, considera-se crédito tributário o somatório dos valores atualizados do imposto e da multa, bem como dos demais acréscimos legais.
+**Art. 3º** - Para os efeitos do art. 19, considera-se crédito tributário o somatório dos valores atualizados do imposto e da multa, bem como dos demais acréscimos legais.
 
-**Art. 49** - Os benefícios concedidos por esta Lei nao conferem às empresas beneficiadas qualquer direito à restituição ou compensaçao de importâncias recolhidas até a data de sua vigência e independe de requerimento do interessado.
+**Art. 4º** - Os benefícios concedidos por esta Lei nao conferem às empresas beneficiadas qualquer direito à restituição ou compensaçao de importâncias recolhidas até a data de sua vigência e independe de requerimento do interessado.
 
-**Art. 59** - Fica o Chefe do Poder Executivo autorizado a baixar os atos regulamentares que se fizerem necessários xecução desta Lei.
+**Art. 5º** - Fica o Chefe do Poder Executivo autorizado a baixar os atos regulamentares que se fizerem necessários xecução desta Lei.
 
 CAE/nvs
 
 -2-
 
-**Art. 69** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 6º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 79** - Revogam-se as disposições em contrário .
+**Art. 7º** - Revogam-se as disposições em contrário .
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes soa,04 de outubro de 1991; 1039 da Proclamação da República.
 

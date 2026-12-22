@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1°** - É computado para efeito de aposentadoria vo luntária, compulsória ou por invalidez, o tempo de serviço prestado em atividade vinculada ao regime da Lei Federal n° 3.807, de 26.08.1970, pe los funcionários públicos civis e militares da Administração Direta Autárquica que venham a completar 05 (cinco) anos de efetivo exercício. Parágrafo Unico - A contagem de tempo de serviço de que trata este artigo não sera superior ao efetivamente prestado pelo funcionário à Administração Direta e Autarquica Estadual.
 
-**Art. 29** - Para os efeitos da presente Lei, serão obser vadas as seguintes normas:
+**Art. 2º** - Para os efeitos da presente Lei, serão obser vadas as seguintes normas:
 
 I - Sera permitida a contagem de tempo de serviço dos trabalhadores autônomos e dos que lhes são equiparados na forma dos §§ 1° e 2° do art. 1º, da Lei Federal n° 6.696, de 8 de outubro de 1979,dos segurados empregadores, facultativos, empregados domésticos, desde que tenham havido comprovado recolhimento, nas épocas próprias, da contri - buição previdenciária correspondente ao período de atividade;
 

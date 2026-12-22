@@ -21,7 +21,7 @@ LEI N.° 2.888 , de 2 de de 19 62 agosto Autoriza o Poder Execu tivo a abrir pel
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Chefe do Executivo autorizado , no corrente exercício, a abrir o crédito especial, pela Secretaria da Viação e Obras Públicas, até à importância de ($ .... 1.000.000,00 (hum milhão de cruzeiros), destinado a ocorrer às despesas de planejamento e construção de um prédio para a Ca deia Pública na cidade de Santa Helena.
+**Art. 1º** - Fica o Chefe do Executivo autorizado , no corrente exercício, a abrir o crédito especial, pela Secretaria da Viação e Obras Públicas, até à importância de ($ .... 1.000.000,00 (hum milhão de cruzeiros), destinado a ocorrer às despesas de planejamento e construção de um prédio para a Ca deia Pública na cidade de Santa Helena.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, 'em João Pessoa, 2 de agosto de 1962; 742 da Proclamação da República. ecia
 

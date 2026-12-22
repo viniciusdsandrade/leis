@@ -21,11 +21,11 @@ LEI N.1.456, de 21 de março Autoriza o Poder Executivo a adquirir terre no para
 
 O Governador do EstadO da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica o Poder Executivo autorizado a adquirir e doar à Universidade da Paraíba, um terreno, nesta Ca pital, com a área que se fizer necessária, destinada à constru - ção da cidade Universitária, após os estudos técnicos e financei ros, inidspensáveis à execução do plano urbanístico da referida cidade, nediante planta levantada por profissional edôneo, poden do dispender, para tal fim, a importância de três milhões de cru zeiros ($ 3.000.000,00).
+**Art. 1º** - Fica o Poder Executivo autorizado a adquirir e doar à Universidade da Paraíba, um terreno, nesta Ca pital, com a área que se fizer necessária, destinada à constru - ção da cidade Universitária, após os estudos técnicos e financei ros, inidspensáveis à execução do plano urbanístico da referida cidade, nediante planta levantada por profissional edôneo, poden do dispender, para tal fim, a importância de três milhões de cru zeiros ($ 3.000.000,00).
 
 **Parágrafo único** - A área do terreno a adqui - rir, deverá ser escolhida nas proximidades do bairro hospitalar, desta cidade.
 
-**Art. 20** - A escolha do local destinado à 1ns- talação da cidade Universitária será feita por uma comissão cons tituida de:
+**Art. 2º** - A escolha do local destinado à 1ns- talação da cidade Universitária será feita por uma comissão cons tituida de:
 
 PUBLICADA NO DIARIO OFICIAL DE MARÇO CORRENTE. GADINDIS CIVIL DO GOVERNADOR, 27-ZARÇO-1956. 6 SEGRATANIO DO GOVERNO
 
@@ -45,6 +45,6 @@ f) um representante da Prefeitura de João Pes soa •
 
 **Parágrafo único** - O Governador do Estado nomea rá, dentro de 60 dias da vigência desta le1 os componentes da referida Comissão, que apresentará o seu relatório conclusivo den - tro do prazo improrrogavel de 120 días (cento e vinte dias).
 
-**Art. 30** - É aberto à Secretaria de Educação e Saúde Pública, para os fins a que alude esta le1, o crédito especial de @ 3.000.000,00 (três m1lhões de cruzeiros) com a vigência subordinada a dois exercícios consecutivos.
+**Art. 3º** - É aberto à Secretaria de Educação e Saúde Pública, para os fins a que alude esta le1, o crédito especial de @ 3.000.000,00 (três m1lhões de cruzeiros) com a vigência subordinada a dois exercícios consecutivos.
 
 Art. 4e - A presente lei entrara em vigor na data de sua publicação, revogadas as disposições em contrarto. Palácio do Govêrno do Estado da Paraica, em João Pessoa, 21 de março de 1956, 688 da Proclamação da República. Hario dibries Mas Targier

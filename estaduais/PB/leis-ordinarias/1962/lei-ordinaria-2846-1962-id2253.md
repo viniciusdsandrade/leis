@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Parágrafo único** - Os atuais ocupantes das fun ções, de Técnico Agrícola, na categoria de extranumerário-con tratado, desde que portadores de diploma dessa natureza, expe dido por escolas oficiais, passarão a ocupar os cargos ora criados.
 
-**Art. 22** - Para o cumprimento do disposto no artigo precedente, fica o Chefe do Executivo autorizado abrir o crédito especial até a importância de ($ 960.000,00 (novecentos e sessenta mil cruzeiros), pela Secretaria compe tente.
+**Art. 2º** - Para o cumprimento do disposto no artigo precedente, fica o Chefe do Executivo autorizado abrir o crédito especial até a importância de ($ 960.000,00 (novecentos e sessenta mil cruzeiros), pela Secretaria compe tente.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrério.
 

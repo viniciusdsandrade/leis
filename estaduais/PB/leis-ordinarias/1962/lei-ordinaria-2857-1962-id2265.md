@@ -21,7 +21,7 @@ LEI N.° de 1962 JUNHO 2.857 , de 25 de Reconhece de utilidade pú blica e autor
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de utilidade pública a Ma temidade "Nossa Senhora de Fátima", da cidade de Araruna.
+**Art. 1º** - Fica reconhecida de utilidade pública a Ma temidade "Nossa Senhora de Fátima", da cidade de Araruna.
 
 **Art. 2º** - O Govêrno do Estado está autorizado a sub vencionar com 0$ 360.000,00 (trezentos e sessenta mil cruzeiros ) anuais, a entidade hospitalar de que trata o artigo 12, e bem as sim, a abrir o necessário crédito para cumprimento do disposto nes te artigo, no corrente exercício.
 

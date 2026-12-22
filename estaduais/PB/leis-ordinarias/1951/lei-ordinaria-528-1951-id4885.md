@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica concedido ao Hospital São Vicente de Paulo, da cidade de Princeza Isabel, o auxílio de O$ 150,000,00 (cento e cinquenta m11 cruzeiros), destinado às obras de sua construção.
 
-**Art. 20** - Esta Lei entrara em vigôr na data de sua publicação, revogadas as disposições en contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de fevereiro de 1951; 63º da Proclamação da República.
+**Art. 2º** - Esta Lei entrara em vigôr na data de sua publicação, revogadas as disposições en contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de fevereiro de 1951; 63º da Proclamação da República.
 
 Publicada no DIARIO OFICIAL desta data. SECRETARIA DO GOVERNO, 10-Fevereiro-1851

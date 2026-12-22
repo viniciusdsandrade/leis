@@ -21,11 +21,11 @@ LEI N. 2,071 de 29 de Abril de 1959 Autoriza a concessão de pensão à menor Ma
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Lei:
 
-**Art. 19** - Fica o Govêrno do Istado autorizado a conce der uma pensão mensal de C$ 500,00 (quinhentos cruzeiros) à menor har lene das Neves Lira, filha de Antonio Francisco Lira, residente nesta cidade.
+**Art. 1º** - Fica o Govêrno do Istado autorizado a conce der uma pensão mensal de C$ 500,00 (quinhentos cruzeiros) à menor har lene das Neves Lira, filha de Antonio Francisco Lira, residente nesta cidade.
 
 **Art. 2º** - Para execução da presente Lei fica aberto à Secretaria das Finanças o crédito especial de três mil cruzeiros (C. 3.000,00).
 
-**Art. 38** - A presente pensão vigorará enquanto fôr sol teira a beneficiária, e entrará em vigor após sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba em JoãoPessoa 29 de Abril de 1959; 712 da Proclamação da República. 10r cant
+**Art. 3º** - A presente pensão vigorará enquanto fôr sol teira a beneficiária, e entrará em vigor após sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba em JoãoPessoa 29 de Abril de 1959; 712 da Proclamação da República. 10r cant
 
 PUBLICADO NO D.O.
 

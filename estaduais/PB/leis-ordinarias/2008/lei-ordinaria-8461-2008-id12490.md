@@ -29,10 +29,10 @@ Concede o Titulo de Cidadão Paraibano a João Alberto Barone Reis e Silva, bate
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e sanciono a seguinte Lei:
 
-**Art. 10** Fica concedido o Título de Cidadão Paraibano a João Alberto Barone Reis e Silva, baterista do Grupo Paralamas do Sucesso.
+**Art. 1º** Fica concedido o Título de Cidadão Paraibano a João Alberto Barone Reis e Silva, baterista do Grupo Paralamas do Sucesso.
 
-**Art. 20** Esta Lei entra em vigor na data de publicação.
+**Art. 2º** Esta Lei entra em vigor na data de publicação.
 
-**Art. 30** Revogadas as disposições em contrário.
+**Art. 3º** Revogadas as disposições em contrário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 08 de janeiro de 2008; 1200 da Proclamação da República.

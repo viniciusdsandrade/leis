@@ -47,8 +47,8 @@ Art . 32 - Fica extinto o Subcomissariado de Polícia do antigo distrito de Oliv
 
 Art . 42 - Para ocorrer às despesas com a execuçao da presente Lei, f i ca o Poder Executivo autori zado a abrir um cr! dito especial até a importância de Cr$ 300 .000, 00 (trezentos mil cruzeiros) .
 
-Art. 5Q - Enquanto naO se verificarem as eleições de Prefeito, Vice-Prefeito e Vereadores, o Poder Executivo será exercido lJOr um Prefei to nomeado pelo Governador do Estado, com.ê: tribuições definidas em lei .
+Art. 5º - Enquanto naO se verificarem as eleições de Prefeito, Vice-Prefeito e Vereadores, o Poder Executivo será exercido lJOr um Prefei to nomeado pelo Governador do Estado, com.ê: tribuições definidas em lei .
 
-**Art. 62** - Esta Lei entrará em vigor em 20 de ja - neiro de 1962, quando será instalado o município , revogadas as disposições em contrário .
+**Art. 6º** - Esta Lei entrará em vigor em 20 de ja - neiro de 1962, quando será instalado o município , revogadas as disposições em contrário .
 
 Palácio do Go"êrno do BS-6'd~-~'a Paraíb , em João Pessoa , 28 de Dezembro de 1961 722 da ca .

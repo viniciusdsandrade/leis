@@ -21,11 +21,11 @@ LEI N. 414 de 18 de janeiro Cria a Taxa de Extinção de Incêndio.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica instituida a Taxa de Extinção de Incêndio, destinada ao equipamento e instalação
+**Art. 1º** - Fica instituida a Taxa de Extinção de Incêndio, destinada ao equipamento e instalação
 
 Secção de Bombeiros de Campina Grande, criada pela Lei n° 31 de 10 de novembro de 19417, e à renovação do material da Companhia de Bombeiros de João Pessoa, bem como ao custelo e ma nutenção dêsses mesmos serviços.
 
-**Art. 22** - A taxa ora criada é anval e inc1 dirá sôbre os estabelecimentos comerciais e industriais, con sultórios e escritórios de qualquer natureza, situados no pe rimetro urbano da Capital e da Cidade de Campina Grande, será cobrada de acôrdo com o valor locativo do prédio em que funcionem, na seguinte forma:
+**Art. 2º** - A taxa ora criada é anval e inc1 dirá sôbre os estabelecimentos comerciais e industriais, con sultórios e escritórios de qualquer natureza, situados no pe rimetro urbano da Capital e da Cidade de Campina Grande, será cobrada de acôrdo com o valor locativo do prédio em que funcionem, na seguinte forma:
 
 a) do valor locativo anual até 10,00 6.000,00..
 
@@ -49,8 +49,8 @@ Publicade no DIARIO OFICIAL de 20 de janeiro
 
 **Art. 4º** - O Govêrno do Estado regulamentará a presente lei, determinando o modo de lançamento e arrecadação da taxa e aplicação do fundo especial.
 
-**Art. 59** - Esta lei entrará em vigor em 1 e de janeiro de 1951.
+**Art. 5º** - Esta lei entrará em vigor em 1 e de janeiro de 1951.
 
-**Art. 69** - Revogam-se as disposições em con trário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 18 de janeiro de 1950; 622 da Proclamação
+**Art. 6º** - Revogam-se as disposições em con trário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 18 de janeiro de 1950; 622 da Proclamação
 
 Republica. Donald trigueiro deslung Telle

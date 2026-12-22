@@ -29,7 +29,7 @@ Art. lQ - O Quadro de Pessoal do Foro Judicial do Estado da Paraíba, que compre
 
 CAP!TULO II Dos Cargos e Funções
 
-Art. 2Q - O Quadro de Pessoal do Foro Judicial compreeg de:
+Art. 2º - O Quadro de Pessoal do Foro Judicial compreeg de:
 
 I - Cargos Efetivos, de provimento amplo mediante concurso de provas e títulos, respeitado o preenchim ento para efeito de carreira~
 
@@ -93,7 +93,7 @@ II - Para a Classe c, os que pertencentes a Classe B, possuam o título de Bacha
 
 CAP!TULO III Das Funções de Confiança
 
-Art. 4Q - Ficam criadas as seguintes funções de Confiança:
+Art. 4º - Ficam criadas as seguintes funções de Confiança:
 
 I - Depos itário Públic o, Símbol o PJ-FC- 1, pri vativo de detentores de curso de 2Q grau, a quem compete receber, guardar, conservar e administrar os bens que lhe forem judicialmente confiados e entregá-los a quem de direito mediante determinação do Juiz; arrecadar os frutos ou rendimentos dos bens sob sua guarda; comunicar ao Juiz, sob pena de responsabilidade, da necessidade de venda em praça ou leilão dos bens depositados sujeitos a deterioração ou de excessivo custo de manutenção; escriturar os produtos das vendas e de todas as despesas realizadas com a conservação e administração dos bens, em livro especial, aberto, nume rado e rubricado pelo Juiz do Foro; levantar o balancete mensal da escrituração e submetê-lo, acompanhados dos documentos respectivos, ao exame e aprovação do Diretor do Foro; recolher aos estabelecime ntos de crédito públic os e, na falta destes , a qualqu er outro designado pelo Juiz, as importâncias em dinheiro cujo levantamento ou utilização dependam de autorização judicial; além de outras pertinentes que lhe sejam cometidas pela autoridade superior.
 
@@ -109,9 +109,9 @@ II - Coordenador de Serventia entre as Comarcas de 2g e 3g Entrâncias, onde os 
 
 CAPITULO IV Disposições Gerais e Transitórias
 
-**Art. 50** - A quantidade de cargos e de funções e seus respectivos níveis de vencimento, serão as estab elecidas no Anexo Onico desta Lei, distribuídas pelas Comarcas, por decisão do Tribunal de Justiça.
+**Art. 5º** - A quantidade de cargos e de funções e seus respectivos níveis de vencimento, serão as estab elecidas no Anexo Onico desta Lei, distribuídas pelas Comarcas, por decisão do Tribunal de Justiça.
 
-**Art. 60** - Os encargos e atribuições dos cargos definidos nesta Lei serão exercidas sem prejuízo daquelas previstas na Lei de Organização Judiciária.
+**Art. 6º** - Os encargos e atribuições dos cargos definidos nesta Lei serão exercidas sem prejuízo daquelas previstas na Lei de Organização Judiciária.
 
 **Art. 70** - Os atuais cargos serão transformados da seguinte forma:
 
@@ -197,7 +197,7 @@ II - Para a Classe B , os que contem CCJITI: ai curso de aperfeiçoamento em eci
 
 b) escolaridade de nível superior nio do compreendida na exigfncia para o provimento inicial c;..1rgo; ou. e: ) possu i rr:. ~m mais de dois anos conse cutivo s, ou tres altern ados, em cargo comis sionad o ou funçio de confiança. III Para a Classe C, os que pe1-t(~ncentes ?.. Classe B, possuam o titulo de Bacharel em salvo Escri vio, que dever~ possui \- cul-so de I1ireito, ::1pe\- f e j,c oa1nen to relati vo as atribu icoes precip uas.
 
-Art. 7Q - Os atuais cargos serao transformados da seguinte fonna:
+Art. 7º - Os atuais cargos serao transformados da seguinte fonna:
 
 I - De Escrivio Titulado, Símbolo PJSTJ-101 e Escrivio Nio ·Titulado, Símbolo PJ-STJ-102, para Escrivio, Símbolo PJ-SFJ-101, no nivel C.
 

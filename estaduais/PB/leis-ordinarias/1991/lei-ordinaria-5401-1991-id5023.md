@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica reconhecida de Utilidade Pública a Associação de Moradores de Salgado de são Félix, com sede e foro na cidade de Salgado de são Félix no Estado da Paraíba.
 
-Art. 2Q - Esta Lei entra em vigor na data da sua pu blicação.
+Art. 2º - Esta Lei entra em vigor na data da sua pu blicação.
 
 Art. JQ - Revogam-se as disposições em contrário.
 

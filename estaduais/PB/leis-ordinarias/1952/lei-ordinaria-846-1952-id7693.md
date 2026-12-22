@@ -21,7 +21,7 @@ O Presidente da Assembléia faz saber que o Poder
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a conceder a Ana da Costa Lins, viúva do funcionário público falecido, Júlio Lins Pessoa de Mélo, uma pensão mensal de Cr$ 242,50 (duzentos e quarenta e dois cruzeiros e cinquenta centavos).
 
-**Art. 22** - Para atender às despesas decorrentes de presente lei, o Govêrno do Estado abrirá un crédito especial até a importância de Cr$ 3.000,00 (três mil cruzeiros).
+**Art. 2º** - Para atender às despesas decorrentes de presente lei, o Govêrno do Estado abrirá un crédito especial até a importância de Cr$ 3.000,00 (três mil cruzeiros).
 
 **Art. 32** - Revogam-se as disposições em contrário.
 

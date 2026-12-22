@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 89, de 15 de setembro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 v^iv,
 
 GOVERNO DO ESTADO DE RONDÔNIA Gabinete do Governador
@@ -23,15 +25,15 @@ Reajusta Tabelas Salariais da Lei Complementar nõ 67, de 09 de de zembro de 199
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
 
-Art. 1Q - Ficam reajustadas, no percen tual de 25% (vinte e cinco por cento), a partir de 1Q de agosto de 1993, as Tabelas Salariais constantes do Anexo IV à Lei Complementar nQ 67, de 09 de dezembro de 1992, conforme o Anexo Único a esta Lei Complementar.
+Art. 1º - Ficam reajustadas, no percen tual de 25% (vinte e cinco por cento), a partir de 1Q de agosto de 1993, as Tabelas Salariais constantes do Anexo IV à Lei Complementar nQ 67, de 09 de dezembro de 1992, conforme o Anexo Único a esta Lei Complementar.
 
 **§ 19** - Ficam reajustados, na forma des\_ te artigo, os proventos de aposentadoria e pensões dos servidores do Poder Executivo.
 
 §2õ - V E T A D O :
 
-Art. 2Q - O reajuste previsto no arti^ go anterior e seus parágrafos, é extensivo aos servidores públicos civis ativos, inativos e pensionistas do Poder Legislativo, do Poder Judiciário, do Ministério Público e do Tribunal de Contas.
+Art. 2º - O reajuste previsto no arti^ go anterior e seus parágrafos, é extensivo aos servidores públicos civis ativos, inativos e pensionistas do Poder Legislativo, do Poder Judiciário, do Ministério Público e do Tribunal de Contas.
 
-Art. 3Q - Ficam criados e incorporados no Anexo II da Lei Complementar nQ 42, de 19 de março de 1991 - Secretaria de Estado da Administração, os cargos de provimentos em comissão, a seguir relacionados:
+Art. 3º - Ficam criados e incorporados no Anexo II da Lei Complementar nQ 42, de 19 de março de 1991 - Secretaria de Estado da Administração, os cargos de provimentos em comissão, a seguir relacionados:
 
 QUANTITATIVO ÓRGÃO E DENOMINAÇÃO DO CARGO SIMÇ.VENCIMENTO
 
@@ -55,13 +57,13 @@ a) Cargos de Direção e Assessoramento Superiores
 
 **Parágrafo único** - A gratificação pre vista no artigo 36, da Lei Complementar nQ 67, de 09 de setembro de 1992, poderá ser extensiva aos ocupantes dos cargos criados nesta Lei Complemen tar.
 
-Art. 4Q - Fica acrescido ao § 2Q do
+Art. 4º - Fica acrescido ao § 2Q do
 
 art. 52 da Lei Complementar nQ 67, de 09 de dezembro de 1992, alterada pe Ia Lei Complementar nQ 78, de 25 de maio de 1993, os ocupantes da Carreira Policial Civil de Perito Criminal, Médico Legista e Odontõlogo Legal.
 
-Art. 5Q - Esta Lei Complementar entra em vigor na data de sua publicação, produzindo seus efeitos financeiros a partir de 1Q de agosto de 1993.
+Art. 5º - Esta Lei Complementar entra em vigor na data de sua publicação, produzindo seus efeitos financeiros a partir de 1Q de agosto de 1993.
 
-Art. 6Q - Revogam-se as disposições em contrário.
+Art. 6º - Revogam-se as disposições em contrário.
 
 Palácio do Governo do Estado de Rondo
 

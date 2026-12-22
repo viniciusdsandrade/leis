@@ -21,16 +21,16 @@ LEI N. 608 de 13 de novembro Regstrutura a carreira de Inspetor Tecnico, do Quad
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - A carreira de Inspetor Técnico, do Ensino Público Primário, integrante da Tabela C do Quadro Único do Estado, passa a ter a seguinte estrutura: cargos da classe K - 3 vagos 4 cargos da classe J - 1 vago 6 cargos da classe I - 12 cargos da classe H - 12 vagos
+**Art. 1º** - A carreira de Inspetor Técnico, do Ensino Público Primário, integrante da Tabela C do Quadro Único do Estado, passa a ter a seguinte estrutura: cargos da classe K - 3 vagos 4 cargos da classe J - 1 vago 6 cargos da classe I - 12 cargos da classe H - 12 vagos
 
-**Art. 20** - Os ocupantes das atuais classes A e G da carreira de Inspetor Técnico passam automàticamente a ocupar as classes J e I da nova estrutura, respectivamente.
+**Art. 2º** - Os ocupantes das atuais classes A e G da carreira de Inspetor Técnico passam automàticamente a ocupar as classes J e I da nova estrutura, respectivamente.
 
 **Art. 3º** - O provimento dos cargos da classe inicial da carreira ora recstruturada será feito en caráter efetivo, devendo a nomeação recair em ocupahtes da carrei ra de Professor, de preferência antigos diretores de prupos escolares, com serviços prestados à fiscalização do ensino.
 
-**Art. 42** - Para ocorrer à despesa decorrente da ezecução desta lei, no corrente exercício, fica o Po - der Executivo autorizado a abrir crédito ospecial até ... Q
+**Art. 4º** - Para ocorrer à despesa decorrente da ezecução desta lei, no corrente exercício, fica o Po - der Executivo autorizado a abrir crédito ospecial até ... Q
 
 Publioada no DIÁRIO OFICIAL de 15 do corrente. SECRETARIA DO COVERNO, 18-Novempro-1951 foi prio A
 
 C? 40 000,00 (quarenta mil cruzeiros).
 
-**Art. 59** - Esta Lei entrará em vigor na data de sua publicação, rovogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em João Possoa, 13 de novembro de 1951; 632 da Proclamação Republica. en finando de dina
+**Art. 5º** - Esta Lei entrará em vigor na data de sua publicação, rovogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em João Possoa, 13 de novembro de 1951; 632 da Proclamação Republica. en finando de dina

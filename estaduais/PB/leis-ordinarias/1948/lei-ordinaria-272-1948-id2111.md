@@ -21,10 +21,10 @@ LEI N° 272, DE 15 DE DEZEMBRO DE 1948 Autoriza o Poder Executivo a construir um
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado a cons truir, na cidade de Batalhão, até o fim do exercício de 1949 , um Posto de Higiene, com uma secção anexa de Puericultura.
+**Art. 1º** - Fica o Poder Executivo autorizado a cons truir, na cidade de Batalhão, até o fim do exercício de 1949 , um Posto de Higiene, com uma secção anexa de Puericultura.
 
-**Art. 28** - Para atender à despesa decorrente desta Lei, o Poder Executivo abrirá o crédito necessário, no exer cício corrente, con vigência até o de 1949.
+**Art. 2º** - Para atender à despesa decorrente desta Lei, o Poder Executivo abrirá o crédito necessário, no exer cício corrente, con vigência até o de 1949.
 
-**Art. 38** - Revogam-se as disposições em contrário. Paço da Assembleia Legislativa do Estado da Paraí ba, em 15 de Dezembro de 1948. Claninezuarta YEPM/
+**Art. 3º** - Revogam-se as disposições em contrário. Paço da Assembleia Legislativa do Estado da Paraí ba, em 15 de Dezembro de 1948. Claninezuarta YEPM/
 
 Pobitendo no DIARTO OlICIAL de 17 de desembre corrente. SECRETARIA DA ASSAMBLÉIA; 17-DeZembro-1948 1° Serretário

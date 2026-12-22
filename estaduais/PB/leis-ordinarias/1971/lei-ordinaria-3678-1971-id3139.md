@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica reconhecida de utilidade pública a Associação de Proteção e Assistência à Maternidade e à Infância de Conde, que tem como sede o município de Conde, dêste Estado.
 
-**Art. 22** - A presente Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de dezembro de 1971; 83º da Proclamação da República.
+**Art. 2º** - A presente Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de dezembro de 1971; 83º da Proclamação da República.
 
 :, 231

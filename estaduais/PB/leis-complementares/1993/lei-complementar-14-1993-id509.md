@@ -23,7 +23,7 @@ Lei Orgânica do Ministério Público (Lei Complementar n° 28 de 06.07. 1982), 
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Os dispositivos adiante indicados Lei Complementar n° 28 de 06 de julho de 1982 (Lei Orgânica do Ministério Público) passam a vigorar com a seguinte redação: "Art. 17 - O Corregedor-Geral do Ministério Público, designado pelo Procurador Geral de Justiça para um mandato de dois anos, permitida em recondução, será escolhido dentre uma lista triplice, integrada por Procuradores de Justiça e elaborada, mediante votação secreta, pelo colégio de Procuradores, na primeira quinzena de dezembro dos anos pares.
+**Art. 1º** - Os dispositivos adiante indicados Lei Complementar n° 28 de 06 de julho de 1982 (Lei Orgânica do Ministério Público) passam a vigorar com a seguinte redação: "Art. 17 - O Corregedor-Geral do Ministério Público, designado pelo Procurador Geral de Justiça para um mandato de dois anos, permitida em recondução, será escolhido dentre uma lista triplice, integrada por Procuradores de Justiça e elaborada, mediante votação secreta, pelo colégio de Procuradores, na primeira quinzena de dezembro dos anos pares.
 
 **§ 19** - S 28 - ............ "Art. 46 - 5 10 - ............
 
@@ -77,6 +77,6 @@ g) Código de Organização Judiciária. "Art. 50 - A Comissão examinadora deve
 
 **§ 30** - Considerar-se-á aprovado o candidato que obtiver em cada prova e na média global notas não inferiores a cinco (05), não sendo eliminatória a prova de título.
 
-**Art. 22** - Revogam-se as disposições em contrário.
+**Art. 2º** - Revogam-se as disposições em contrário.
 
-**Art. 39** - Esta Lei entra em vigor na data de publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 08 de de 1993; 105° da Proclamacão da República. Rand GOVERNADOR
+**Art. 3º** - Esta Lei entra em vigor na data de publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 08 de de 1993; 105° da Proclamacão da República. Rand GOVERNADOR

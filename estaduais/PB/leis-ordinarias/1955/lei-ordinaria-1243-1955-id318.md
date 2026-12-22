@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba,; Faço saber que o Poder Legislativo decreta
 
 Art. 1ª - Fica o Poder Executivo autorizado a conceder, ao Aéro Clube de Campina Grande, o auxílio de $ ....... 100.000,00 (cem mil cruzeiros), e a abrir o crédito especial correspondente.
 
-**Art. 20** - A presente Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 25 de Julho de 1955, 672 da Proclamação da República.
+**Art. 2º** - A presente Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 25 de Julho de 1955, 672 da Proclamação da República.
 
 Publicado no DIÁRIO OFICIAL desta data. GABINETE CIVIL, DO GOVERNADOR, 79-Julho-1958 SECRET

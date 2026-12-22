@@ -15,9 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-**Art. 18** - É fixado em 3 (três) o número de Técnicos Auxiliares - Grupo 2 -
+**Art. 1º** - É fixado em 3 (três) o número de Técnicos Auxiliares - Grupo 2 -
 
-**Art. 28** - Revogadas as disposições em contrário, a presente Lei-Delegada en
+**Art. 2º** - Revogadas as disposições em contrário, a presente Lei-Delegada en
 
 de 31 de dezembro de 19 70
 
@@ -25,10 +25,10 @@ Dispõe sôbre a fixação do Quadro de
 
 02.09.68, revigorada pela de nº 245/70, da Assembléia Legislativa do Estado, faz
 
-**Art. 18** - É fixado em 3 (três) o número de Técnicos Auxiliares - Grupo 2 - Nível 17, e em 8 (o1to) o de Farmacêuticos Grupo 1 - Nível 20, do Quadro de Pesso
+**Art. 1º** - É fixado em 3 (três) o número de Técnicos Auxiliares - Grupo 2 - Nível 17, e em 8 (o1to) o de Farmacêuticos Grupo 1 - Nível 20, do Quadro de Pesso
 
-**Art. 20** - Revogadas as disposições em contrário, a presente Lei-Delegada en Posma 3120 Jeriạ20 3970
+**Art. 2º** - Revogadas as disposições em contrário, a presente Lei-Delegada en Posma 3120 Jeriạ20 3970
 
-**Art. 18** - É fixado em 3 (três) o número de Técnicos Auxiliares - Grupo 2 -
+**Art. 1º** - É fixado em 3 (três) o número de Técnicos Auxiliares - Grupo 2 -
 
-**Art. 28** - Revogadas as disposições em contrário, a presente Lei-Delegada en
+**Art. 2º** - Revogadas as disposições em contrário, a presente Lei-Delegada en

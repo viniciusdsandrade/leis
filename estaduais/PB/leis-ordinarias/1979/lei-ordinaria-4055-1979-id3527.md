@@ -23,4 +23,4 @@ O Presidente de Messabléla Legialativa faz saber que o Podei glalativo do Estad
 
 **Art. 1°** - Fica denominado Escola Entedual de 1° Greu Leite", a atual Escola Estadual de 1° Grau de Bortorena.
 
-**Art. 29** - Este Las entrará en viger no dota de sua pabllonção , revogadas de d'eposições en contrária. João a paraiba, • Pago da Assemblésa Leglelativo : • Estado d Pessoa, 28 de março de 1872. IVALD GOÇALVES DE QUEIROZ •idente - XW LOIO SELVA 1' Secret ESO INCERA SATDO/ 78 socraterio
+**Art. 2º** - Este Las entrará en viger no dota de sua pabllonção , revogadas de d'eposições en contrária. João a paraiba, • Pago da Assemblésa Leglelativo : • Estado d Pessoa, 28 de março de 1872. IVALD GOÇALVES DE QUEIROZ •idente - XW LOIO SELVA 1' Secret ESO INCERA SATDO/ 78 socraterio

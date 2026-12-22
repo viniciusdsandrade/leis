@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 1294412944/199
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/27632"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Lei%207459.pdf"
 sha256_fonte: "dddc156fb2005855104c9235f419b747f979494c4d917afa0708b85291c3694b"
-sha256_texto: "d283caf1ab66115ca452831edbb210d29bdaa7ef96c6a642ee5acefdeceef048"
+sha256_texto: "4a6b807164bdc5137789073b052b1ed056298b7d315c3d45f624425c1aaa01a3"
 baixado_em: "2026-12-22"
 ---
 
@@ -38,9 +38,9 @@ QUANTIDADE DE FUNÇÕES
 
 **Art. 4º** - Fica o Executivo Municipal autorizado "C I . I a abrlr créditos suplementares necessários para a cobertura das I despesas decorrentes desta Lei. I ...... 1c-~ L
 
-Art. 5Q - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 3 de junho de 1983.
+Art. 5º - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 3 de junho de 1983.
 
-Art. 6Q - Revogam-se as disposições em contrário. PREFEITURA MUNICIPAL DE PORTO ALEGRE, 11 de julho
+Art. 6º - Revogam-se as disposições em contrário. PREFEITURA MUNICIPAL DE PORTO ALEGRE, 11 de julho
 
 Tarso Genro, Prefei to.
 

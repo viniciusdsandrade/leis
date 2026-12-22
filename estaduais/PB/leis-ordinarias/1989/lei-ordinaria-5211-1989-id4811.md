@@ -23,15 +23,15 @@ Dá novo valor ao vencimento e a representação de Categoria Funcional do Grupo
 
 O GOVEI<NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanc10no a seguinte Lei:
 
-**Art. 19** - O vencimento e a representação do cargo de Procurador, código IPEP-SEJ-301, do Grupo Serviços Jurídicos, do Quadro Permanente de Pessoal do Instituto de Previdência do Estado da Paraíba - IPEP, autarquia vinculada à Secretaria da Administração, a que se refere o Anexo III, Tabela 1, da Lei n9 5.196, de 23 de novembro de 1989, passam a ter os valores constantes do ANEXO a esta lei.
+**Art. 1º** - O vencimento e a representação do cargo de Procurador, código IPEP-SEJ-301, do Grupo Serviços Jurídicos, do Quadro Permanente de Pessoal do Instituto de Previdência do Estado da Paraíba - IPEP, autarquia vinculada à Secretaria da Administração, a que se refere o Anexo III, Tabela 1, da Lei n9 5.196, de 23 de novembro de 1989, passam a ter os valores constantes do ANEXO a esta lei.
 
-**Art. 29** - As despesas decorrentes da aplicação desta
+**Art. 2º** - As despesas decorrentes da aplicação desta
 
 lei correrao a conta das dotações orçamentárias específicas do orçamento do Instituto de Previdência do Estado da Paraíba - IPEP.
 
-**Art. 39** - Esta lei entra em vigor na data de sua publicação, produzindo efeitos financeiros a partir de 19 de outubro de 1989.
+**Art. 3º** - Esta lei entra em vigor na data de sua publicação, produzindo efeitos financeiros a partir de 19 de outubro de 1989.
 
-**Art. 49** - Revogam-se as disposições em contrário.
+**Art. 4º** - Revogam-se as disposições em contrário.
 
 PALÂCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de dezembro de 1989; 1019 da Proclamação da República.
 

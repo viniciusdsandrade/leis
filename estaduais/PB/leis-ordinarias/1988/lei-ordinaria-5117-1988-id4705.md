@@ -23,17 +23,17 @@ Dispõ e sobre os venci mento s dos Memb ros da Magi stratu ra, e dá outra s pr
 
 O GOVE RNAD OR DO ESTA DO DA PARA ÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - o valor do venci mento dos memb ros da Magis trat~ ra passa a ser o const ante do Anexo a esta Lei, obser vado o dispo sto no
+**Art. 1º** - o valor do venci mento dos memb ros da Magis trat~ ra passa a ser o const ante do Anexo a esta Lei, obser vado o dispo sto no
 
 art. 93, inc. V, da Cons tituiç ão Fede ral.
 
 Parág rafo único - A repre senta ção mensa l a que fazem jús os memb ros da Magi stratu ra equiv alerá a 2,0 (dois intei ros) do valor do respe ctivo venci mento .
 
-**Art. 29** - O adici onal por tempo de servi ço devid o aos Ma- gistr atos será calcu lado à razão de 1% (um por cento ), por ano de servi - ço, até o máxim o de 35% (trin ta e cinco por cento ), toman do-se por base o valor do venci mento e da repre senta ção, não se aplic ando os crité rios estab eleci dos no art. 19, do Decre to Lei n9 2.019 , de 28 de março de 1983. Parág rafo único - A vanta gem previ sta neste artig o somen - te será devid a a parti r do segun do ano de exerc icio.
+**Art. 2º** - O adici onal por tempo de servi ço devid o aos Ma- gistr atos será calcu lado à razão de 1% (um por cento ), por ano de servi - ço, até o máxim o de 35% (trin ta e cinco por cento ), toman do-se por base o valor do venci mento e da repre senta ção, não se aplic ando os crité rios estab eleci dos no art. 19, do Decre to Lei n9 2.019 , de 28 de março de 1983. Parág rafo único - A vanta gem previ sta neste artig o somen - te será devid a a parti r do segun do ano de exerc icio.
 
-**Art. 39** - Não se aplic a aos memb ros da Magi stratu ra o dis posto no art. 89, da Lei n9 5.072 , de 23 de agost o de 1988.
+**Art. 3º** - Não se aplic a aos memb ros da Magi stratu ra o dis posto no art. 89, da Lei n9 5.072 , de 23 de agost o de 1988.
 
-**Art. 49** - A parti r de fever eiro de 1989 o valor do venc
+**Art. 4º** - A parti r de fever eiro de 1989 o valor do venc
 
 i- mento dos magi strad os será corri gido, mens almen te, de acord o com o índice da OTN do mês anter ior, caben do ao Presi dente do Tribu nal deter mina r a impla ntaçã o do valor corri gido.
 
@@ -41,11 +41,11 @@ D. OFICIAL PUBLICADO N O A T A l'· ic ST t, D --1 191Z. E m \_ Q ] / ... \_/..L
 
 • GOVERNO DO ESTADO DA PARAÍBA
 
-**Art. 59** - As despesas decorre ntes da aplicaçã o des ta Lei correrão à conta das dotações orçamen tárias própria s, consignadas no orçamen to do Estado, ao Poder Judiciá rio.
+**Art. 5º** - As despesas decorre ntes da aplicaçã o des ta Lei correrão à conta das dotações orçamen tárias própria s, consignadas no orçamen to do Estado, ao Poder Judiciá rio.
 
-**Art. 69** - Esta Lei entra em vigor na data de sua publicaç ão, produzin do seus efeitos finance iros a partir do dia 19 de janeiro de 1989.
+**Art. 6º** - Esta Lei entra em vigor na data de sua publicaç ão, produzin do seus efeitos finance iros a partir do dia 19 de janeiro de 1989.
 
-**Art. 79** - Revogam -se as disposiç ões em contrár io.
+**Art. 7º** - Revogam -se as disposiç ões em contrár io.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA em João Pessoa, 07 de dezembro de 1988; 1009 da Proclam ação da Repúbl! ca.
 

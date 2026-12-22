@@ -21,9 +21,9 @@ LEI N. 1.367 de 30 de Setembro Autcriza o Poder Executivo a conceder uma subven�
 
 O Governador do Estado da Paraíba: Faço saber - que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autcrizado a conceder uma subvenção mensal de C 5.000,00 (cinco m11 cruzeiros), à Sociedade Mé dica de Campina Grande, reconhecida de utilidade pública pela Lei ne 942, de 26 de Outubro de 1953.
+**Art. 1º** - Fica o Poder Executivo autcrizado a conceder uma subvenção mensal de C 5.000,00 (cinco m11 cruzeiros), à Sociedade Mé dica de Campina Grande, reconhecida de utilidade pública pela Lei ne 942, de 26 de Outubro de 1953.
 
-**Art. 20** - Fica ainda o Poder Executivo autorizado a abrir, no presente exercício, o crédito necessário para ocorrer às despesas da presente Lei, a qual entrará em vigor na data de sua publicação , revogadas as disposições em contrário. Palácio do Governo do Estado da Paraiba, em João Pessoa, 30 de Setembro de 1958, 702 da Proclamação da Repúbl1ca.
+**Art. 2º** - Fica ainda o Poder Executivo autorizado a abrir, no presente exercício, o crédito necessário para ocorrer às despesas da presente Lei, a qual entrará em vigor na data de sua publicação , revogadas as disposições em contrário. Palácio do Governo do Estado da Paraiba, em João Pessoa, 30 de Setembro de 1958, 702 da Proclamação da Repúbl1ca.
 
 PUBLICADO NO D. O 1958
 

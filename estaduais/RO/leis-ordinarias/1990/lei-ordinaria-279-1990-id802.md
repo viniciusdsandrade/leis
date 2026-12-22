@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 279, de 30 de abril de 1990
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 LEI N° 279 , DE 30 DE ABRIL DE 1990.
@@ -23,13 +25,13 @@ prestar Assistência Médico- Odontológica em todos os Estabelecimentos de Ensi
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-Art. 1Q-0 Poder Executivo assumirá o ônus de prestar a Assistência Médico - Odontológica em todos os estabeleci^ mentos de ensino estaduais de Rondônia, responsabilizando-se nos ter mos do Art.208, inciso VII, da Constituição Federal, pelo tratamento e atendimento dos educandos.
+Art. 1º-0 Poder Executivo assumirá o ônus de prestar a Assistência Médico - Odontológica em todos os estabeleci^ mentos de ensino estaduais de Rondônia, responsabilizando-se nos ter mos do Art.208, inciso VII, da Constituição Federal, pelo tratamento e atendimento dos educandos.
 
-Art. 2Q - Esta Lei entra em vigor par
+Art. 2º - Esta Lei entra em vigor par
 
 tir da data de sua publicação.
 
-Art. 3Q - Revogam-se as disposições em contrario.
+Art. 3º - Revogam-se as disposições em contrario.
 
 Palácio do Governo do Estado de Rondônia, em 30 de abril de 1990, 102° da República.
 

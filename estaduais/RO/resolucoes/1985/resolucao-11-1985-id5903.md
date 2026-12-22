@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 11, de 02 de maio de 1985
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ~l ~~. r EST ADO UE RONDOi~IA
 
 Assembléia Legislatiya
@@ -23,11 +25,11 @@ Suspende temporariamente as Sessões Plenárias da Assembléia Legislativa.
 
 A ASSEMBLtIA LEGISLATIVA DO ESTADO DE RONDONIA HJ::SOLVE:
 
-**Art. 19** Ficam suspensas, ad referendum, as Ses soes Plenárias da Assembléia Legislativa, dos dias 23, 24, 25 e 26 de abril do corrente ano, para que os senhores ParIa mentares possam comparecer aos funerais do Excelentissimo Se nhor Tancredo de Almeida Ne ve s , '-"residente e lei to da Re pu b Li
+**Art. 1º** Ficam suspensas, ad referendum, as Ses soes Plenárias da Assembléia Legislativa, dos dias 23, 24, 25 e 26 de abril do corrente ano, para que os senhores ParIa mentares possam comparecer aos funerais do Excelentissimo Se nhor Tancredo de Almeida Ne ve s , '-"residente e lei to da Re pu b Li
 
 ca.
 
-**Art. 29** Esta Resolução entra em vigor na data de sua aprovaçao.
+**Art. 2º** Esta Resolução entra em vigor na data de sua aprovaçao.
 
 ASSEt1BLtIA LEGISLATIVA 1 em Porto Velho, 02 de maio de 1985.
 

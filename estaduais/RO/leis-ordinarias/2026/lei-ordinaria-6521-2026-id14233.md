@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 6.521, de 31 de agosto de 2026
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 IJftEL 0 9\_,/s2c226\_ z...a.s A • /I
 
 o \_
@@ -41,7 +43,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA:
 
 Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos do § 79 do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 12** Fica estabelecido que os motoristas de ambulâncias e veículos similares, públicos ou privados, no território do Estado de Rondônia, deverão alternar a condução ou realizar pausas de descanso nas seguintes condições:
+**Art. 1º** Fica estabelecido que os motoristas de ambulâncias e veículos similares, públicos ou privados, no território do Estado de Rondônia, deverão alternar a condução ou realizar pausas de descanso nas seguintes condições:
 
 I - Após percorrer 500 (quinhentos) quilômetros ininterruptos;
 
@@ -71,8 +73,8 @@ A amiga cio roildomense
 
 **§ 2°** As sanções previstas aplicam-se tanto às pessoas físicas quanto jurídicas responsáveis pela condução ou organização dos serviços de transporte de pacientes.
 
-**Art. 32** Os órgãos estaduais competentes poderão promover campanhas educativas permanentes sobre a importância do repouso adequado para condutores de veículos de emergência.
+**Art. 3º** Os órgãos estaduais competentes poderão promover campanhas educativas permanentes sobre a importância do repouso adequado para condutores de veículos de emergência.
 
-**Art. 49** Esta Lei entra em vigor na data de sua publicação.
+**Art. 4º** Esta Lei entra em vigor na data de sua publicação.
 
 Deputado REDANO Presidente\— ALE/RO

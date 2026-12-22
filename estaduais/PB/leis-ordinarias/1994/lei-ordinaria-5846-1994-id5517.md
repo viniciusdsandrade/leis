@@ -23,11 +23,11 @@ Reajusta as remunerações dos cargos em Comissão do Tribunal de Contas.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - As remunerações dos cargos de provimento em comissão do Tribunal de Contas ficam reajustadas em quarenta e um vírgula dezoito por cento (41,18%), percentual estabelecido para os cargos correspondentes ao símbolo SE-2.
+**Art. 1º** - As remunerações dos cargos de provimento em comissão do Tribunal de Contas ficam reajustadas em quarenta e um vírgula dezoito por cento (41,18%), percentual estabelecido para os cargos correspondentes ao símbolo SE-2.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicação, produzindo seus efeitos financeiros a partir de lo de novembro do corrente ano.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação, produzindo seus efeitos financeiros a partir de lo de novembro do corrente ano.
 
-**Art. 30** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de janeiro de 1994; 1060 da Proclamação da República.
 

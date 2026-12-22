@@ -29,9 +29,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica denominada de Maria da Guia Dantas Lustosa, a PB-306, no trecho que liga Imaculada à Princesa Isabel.
+**Art. 1º** Fica denominada de Maria da Guia Dantas Lustosa, a PB-306, no trecho que liga Imaculada à Princesa Isabel.
 
-**Art. 20** Esta Lei entra em vigor na data de sua publicação\_
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação\_
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 08 de junho , de 2012; 1240 da
 

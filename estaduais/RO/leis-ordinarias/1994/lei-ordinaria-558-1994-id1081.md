@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI N° 558, DE 08 DE ABRIL DE 1994. Matéria vetada pelo Governador do Estado Assembléia Legislativa, do Projeto de Lei que mantida pela "Cria incentivos destinados ao acolhimento, sob forma de criança ou guarda, de adolescentes orfão, ou abandonado, e dá outras providências". A Assembléia Legislativa do Estado de Rondônia manteve e eu, Silvernani Santos, Presidente da Assembléia Legislativa, do $ 7º, do art. 42 da Cons- nos termos tuição Estdual, promulgo a seguinte Lei:
 
-**Art. 10** - O acolhimento de criança ou adolescente, órfão ou abandonado, sob forma de guarda, será estimulada através dos seguintes incentivos oferecidos pelo Estado de Rondônia:
+**Art. 1º** - O acolhimento de criança ou adolescente, órfão ou abandonado, sob forma de guarda, será estimulada através dos seguintes incentivos oferecidos pelo Estado de Rondônia:
 
 I - assistência jurídica gratuita;
 
@@ -25,20 +25,20 @@ II - incentivos fiscais; e
 
 III - subsídios.
 
-**Art. 20** - Os mecanismos de que trata o artigo coordenados e executados através de programa anterior serão administrativo, pela Secretaria de Estado da Justiça e da ausência, por outro órgão Cidadania ou, na sua Defesa da congênere. assistência jurídica gratuita
+**Art. 2º** - Os mecanismos de que trata o artigo coordenados e executados através de programa anterior serão administrativo, pela Secretaria de Estado da Justiça e da ausência, por outro órgão Cidadania ou, na sua Defesa da congênere. assistência jurídica gratuita
 
 **Art. 3°** - A será oferecida àquelas pessoas que se habilitarem ao acolhi- a forma de guarda, de criança ou adolescente ór- mento, sob abandonado, no decorrer do processo de guarda e du- fão ou rante todo o tempo da sua existência. assistência jurídica gratuita será $ 1° oferecida pela Defensoria Pública do Estado e os processos na forma desta Lei, terão prioridade absoluta em de guarda, relação aos demais.
 
 **§ 2°** - A assistência jurídica gratuita isenta de pagamento de quaisquer ta- os responsaveis pela guarda, xas, honorários ou custas judiciais.
 
-**Art. 40** - Os incentivos fiscais serão regulamentados pela Secretaria de Estado da Fazenda, com o objetivo de estimularem o acolhimento, sob a forma de guarda, de criança ou adolescente órfão ou abandonado. - Os subsíáios, serão regulamentados
+**Art. 4º** - Os incentivos fiscais serão regulamentados pela Secretaria de Estado da Fazenda, com o objetivo de estimularem o acolhimento, sob a forma de guarda, de criança ou adolescente órfão ou abandonado. - Os subsíáios, serão regulamentados
 
 Art. 5g Executivo, sendo disciplinados do Poder do Chefe por ato quando o interessado também os seu oferecimento casos do pela guarda for funcionario publico estadual.
 
 D'ário Oficial 1º 3000 do dia 15/04/94 Pubicado no
 
-**Art. 69** - Os atos necessarios a regulamenta- 60 (sessenta) ção desta Lei serao publicados no prazo de dias, incorrendo em crime de responsabilidade a autoridade
+**Art. 6º** - Os atos necessarios a regulamenta- 60 (sessenta) ção desta Lei serao publicados no prazo de dias, incorrendo em crime de responsabilidade a autoridade
 
 **Art. 7º** - Esta Lei entra em vigor, na data de sua publicação.
 
-**Art. 80** - Revogam-se as disposições em contrário. ASSEMBLEIA LEGISTATIVA, 08 de abril de 1994.
+**Art. 8º** - Revogam-se as disposições em contrário. ASSEMBLEIA LEGISTATIVA, 08 de abril de 1994.

@@ -21,7 +21,7 @@ LEI Nº 826, de 18 de novembro de 1952. nicípio de Suse. distrito de Amparo, no
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 18** - Fica criado o distrito de Amparo, no município de Sumé, com os seguintes limites e confrontações: ao norte pelos limites certos entre os Estados de Perrambuco e Paraíba e o município de São João do Carirí; a leste, uma linha reta partindo daquela divi- çar% ' "Pôço do Bo '#e "Serrote Agudo" até encontrar os limites do mu nicípio de Monteiro; a oeste e sul com o divisor entre Monteiro e Sumé .
+**Art. 1º** - Fica criado o distrito de Amparo, no município de Sumé, com os seguintes limites e confrontações: ao norte pelos limites certos entre os Estados de Perrambuco e Paraíba e o município de São João do Carirí; a leste, uma linha reta partindo daquela divi- çar% ' "Pôço do Bo '#e "Serrote Agudo" até encontrar os limites do mu nicípio de Monteiro; a oeste e sul com o divisor entre Monteiro e Sumé .
 
 **Art. 2º** - Fica também criado o Cartório de Registro de Nascimento e Óbitos.
 

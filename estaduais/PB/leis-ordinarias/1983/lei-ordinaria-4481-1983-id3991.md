@@ -21,16 +21,16 @@ LEI N.° 4481 de 19 83 julho Autoriza o Poder Executivo a garantir emprés timo 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado a garantir financiamento entre o PARAIBAN - Banco do Estado da Paraíba S/A e A UNIÃO Companhia Editora, até o montante de 11.835 ORIN'S, equivalentes nesta data (junho de 1983), a Cr$ 50.000.000,00 (Cinquenta milhões de cruzei - ros), destinados à aquisição de máquinas e equipamentos gráficos, necessá rios a ampliação da empresa.
+**Art. 1º** - Fica o Poder Executivo autorizado a garantir financiamento entre o PARAIBAN - Banco do Estado da Paraíba S/A e A UNIÃO Companhia Editora, até o montante de 11.835 ORIN'S, equivalentes nesta data (junho de 1983), a Cr$ 50.000.000,00 (Cinquenta milhões de cruzei - ros), destinados à aquisição de máquinas e equipamentos gráficos, necessá rios a ampliação da empresa.
 
-**Art. 28** - As condições de financiamento, no que respei ta ao desembolso, prazos de carência, de amortização e do reembolso, serão negociadas oportunamente entre o órgão envolvido e o PARAIBAN - Banco do Estado da Paraíba S/A, respeitadas as normas do Banco Central.
+**Art. 2º** - As condições de financiamento, no que respei ta ao desembolso, prazos de carência, de amortização e do reembolso, serão negociadas oportunamente entre o órgão envolvido e o PARAIBAN - Banco do Estado da Paraíba S/A, respeitadas as normas do Banco Central.
 
-**Art. 39** - Para garantia do financiamento de que trata a presente lei, fica autorizado o Poder Executivo a vincular as cotas - partes do ICM - Imposto Sobre a Circulação de Mercadorias, e/ou FPE- Fundo de Participação do Estado, obrigando-se a consignar anualmente em seu orçamento, durante a vigência do contrato, recursos necessários amortização do principal e encargos.
+**Art. 3º** - Para garantia do financiamento de que trata a presente lei, fica autorizado o Poder Executivo a vincular as cotas - partes do ICM - Imposto Sobre a Circulação de Mercadorias, e/ou FPE- Fundo de Participação do Estado, obrigando-se a consignar anualmente em seu orçamento, durante a vigência do contrato, recursos necessários amortização do principal e encargos.
 
 PUBLICADO NO D. OFICIAL DESTA DATA \_| 1983 Em 021\_07 ...łą
 
 ESTADO DA PARAIBA GABINETE DO GOVERNADOR
 
-**Art. 49** - Para utilização dos recursos nas finalidades previstas por esta lei, o Poder Executivo fica autorizado a promover a abertura dos créditos adcionais que se fizerem necessários.
+**Art. 4º** - Para utilização dos recursos nas finalidades previstas por esta lei, o Poder Executivo fica autorizado a promover a abertura dos créditos adcionais que se fizerem necessários.
 
-**Art. 59** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em JoãO de julho de 1983, 959 da Proclamação da Repú - Pessoa, 01 blica. Goverador
+**Art. 5º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em JoãO de julho de 1983, 959 da Proclamação da Repú - Pessoa, 01 blica. Goverador

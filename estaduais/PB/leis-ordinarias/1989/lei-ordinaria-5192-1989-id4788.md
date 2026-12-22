@@ -23,13 +23,13 @@ Reajusta vencime ntos dos cargos e funções dos Quadros Permane ntes das Secret
 
 O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** Os valores dos níveis iniciais de vencime ntos dos cargos e funções dos Quadros Permane ntes das Secreta rias do Tribuna l de Justiça e Correge doria da Justiça passam a ser os constan tes dos Anexos a esta Lei, da qual fazem parte integran te, sendo que a represe nta- çao mensal do de n9 VIII correspo nde a 2,0 (dois inteiros ) do respecti vo vencime nto.
+**Art. 1º** Os valores dos níveis iniciais de vencime ntos dos cargos e funções dos Quadros Permane ntes das Secreta rias do Tribuna l de Justiça e Correge doria da Justiça passam a ser os constan tes dos Anexos a esta Lei, da qual fazem parte integran te, sendo que a represe nta- çao mensal do de n9 VIII correspo nde a 2,0 (dois inteiros ) do respecti vo vencime nto.
 
-**Art. 29** - t fixado em trinta e oito cruzados novos e vinte centavos (NCz$ 38,20) o valor de cada cota de salário-familia .
+**Art. 2º** - t fixado em trinta e oito cruzados novos e vinte centavos (NCz$ 38,20) o valor de cada cota de salário-familia .
 
-**Art. 39** - Os provento s da inativid ade são reajusta dos nos mesmos percentu ais concedid os aos servidor es em atividad e respeita das as disposiç ões do art. 34, § 39, da Constitu ição do Estado.
+**Art. 3º** - Os provento s da inativid ade são reajusta dos nos mesmos percentu ais concedid os aos servidor es em atividad e respeita das as disposiç ões do art. 34, § 39, da Constitu ição do Estado.
 
-**Art. 49** - Fica instituí do, a partir de 19 de janeiro de 1990, o reajuste trimest ral para os níveis de retribui ção dos servido - res, ativos e inativos , dos Quadros Permane ntes das Secreta rias do Tribu nal de Justiça e Correge doria da Justiça, em percent ual correspo ndente a setenta por cento (70%) da variação acumulad a do índice de Preço ao Consumidor (IPC), apurado pela Fundação IBGE, ou outro que lhe venha substi tuir, verifica da nos três (03) meses imediata mente anterio res, deduzida s as antecipa ções acumula das nos termos do art. 69, que estabele cerá, ainda, os limites desses reajusta mentos.
+**Art. 4º** - Fica instituí do, a partir de 19 de janeiro de 1990, o reajuste trimest ral para os níveis de retribui ção dos servido - res, ativos e inativos , dos Quadros Permane ntes das Secreta rias do Tribu nal de Justiça e Correge doria da Justiça, em percent ual correspo ndente a setenta por cento (70%) da variação acumulad a do índice de Preço ao Consumidor (IPC), apurado pela Fundação IBGE, ou outro que lhe venha substi tuir, verifica da nos três (03) meses imediata mente anterio res, deduzida s as antecipa ções acumula das nos termos do art. 69, que estabele cerá, ainda, os limites desses reajusta mentos.
 
 /nvs
 
@@ -39,17 +39,17 @@ O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta
 
 **Parágrafo único** - Os resjustamentos operar-se- ao nos meses de janeiro, abril, julho e outubro de cada ano, ocorrendo o primeiro no mês de janeiro de 1990.
 
-**Art. 59** - Será concedida, mensalmente, antecipação dos reajustes trimestrais, em índice correspondente a s~ tenta por cento (70%) do IPC do mês imediatamente anterior, observado, como limite, a variação percentual fixada pelo Poder Executivo.
+**Art. 5º** - Será concedida, mensalmente, antecipação dos reajustes trimestrais, em índice correspondente a s~ tenta por cento (70%) do IPC do mês imediatamente anterior, observado, como limite, a variação percentual fixada pelo Poder Executivo.
 
-**Art. 69** - A sistemática de aplicação dos mecanismos de correção salarial instituídos nos arts. 49 e 59 desta Lei, aplicam-se, no que couber em relação aos servidores dos Quadros Permanentes das Secretarias do Tribunal de Justiça e Corregedoria da Justiça, as disposições normativas estabelecidas pelo Poder Executivo para a remuneração dos seus servidores.
+**Art. 6º** - A sistemática de aplicação dos mecanismos de correção salarial instituídos nos arts. 49 e 59 desta Lei, aplicam-se, no que couber em relação aos servidores dos Quadros Permanentes das Secretarias do Tribunal de Justiça e Corregedoria da Justiça, as disposições normativas estabelecidas pelo Poder Executivo para a remuneração dos seus servidores.
 
-**Art. 79** - A Assessoria de Imprensa do Tribunal de Justiça será integrada por três (03) cargos de Assessor de Imprensa e um (01) cargo de Assistente para Assuntos de Divulgação, todos em comissão, nos Códigos DSAE-1 e DSAE-2,respect~ vamente.
+**Art. 7º** - A Assessoria de Imprensa do Tribunal de Justiça será integrada por três (03) cargos de Assessor de Imprensa e um (01) cargo de Assistente para Assuntos de Divulgação, todos em comissão, nos Códigos DSAE-1 e DSAE-2,respect~ vamente.
 
 **Parágrafo único** - Os cargos criados pelo caput deste artigo, serão providos, obrigatoriamente, por jornalistas profissionais, devidamente registrados.
 
-**Art. 89** - A Secretaria Geral do Tribunal de Jus tiça contará com um (01) Assessor Especial para Assuntos de Administração, incluído entre os cargos em comissão, classificados como DSAE-1.
+**Art. 8º** - A Secretaria Geral do Tribunal de Jus tiça contará com um (01) Assessor Especial para Assuntos de Administração, incluído entre os cargos em comissão, classificados como DSAE-1.
 
-**Art. 99** - Fica assegurado aos integrantes das categorias funcionais STCJ-300, STAE-400 e SAS-600, do Quadro de Pessoal da Secretaria do Tribunal de Justiça, em cumprimento a norma de extensão automática prevista no art. 59, da Lei n9 5.092, de 03.10.88, o recebimento da diferença de vencimentos dos valores atribuídos aos Grupos Ocupacionais PL-·GST, PL-GSTAE e PL-GSS, pela Lei n9 5.157, de 11 de julho de 1989, a partir de sua vigência, atê a data de entrada em vigor da presente Lei.
+**Art. 9º** - Fica assegurado aos integrantes das categorias funcionais STCJ-300, STAE-400 e SAS-600, do Quadro de Pessoal da Secretaria do Tribunal de Justiça, em cumprimento a norma de extensão automática prevista no art. 59, da Lei n9 5.092, de 03.10.88, o recebimento da diferença de vencimentos dos valores atribuídos aos Grupos Ocupacionais PL-·GST, PL-GSTAE e PL-GSS, pela Lei n9 5.157, de 11 de julho de 1989, a partir de sua vigência, atê a data de entrada em vigor da presente Lei.
 
 - GOVERNO 00 '8TAOO OA PARAIBA -J-
 

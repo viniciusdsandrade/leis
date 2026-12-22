@@ -73,7 +73,7 @@ IV - os ovos e seus derivados;
 
 V - o mel de abelhas, a cera e seus derivados.
 
-Art. 9Q - Os laboratórios da rede oficial, quando solicitados, darão apoio técnico para a feitura de análises referentes aos produtos de origem animal.
+Art. 9º - Os laboratórios da rede oficial, quando solicitados, darão apoio técnico para a feitura de análises referentes aos produtos de origem animal.
 
 **Art. 10** - Os produtos referidos nos incisos IV e V do art. 7Q, destinados ao comércio no Estado da Paraíba, que não puderem ser fiscalizados nos cent ros de produção e nos pontos de embarque, serão posteriormente inspecionados nos entrepostos e em outros estabelecimentos loca lizados nos cent ros cons umid ores, na rma que for estab elec idas no regu lamento da presente Lei.
 

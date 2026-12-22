@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 341, de 23 de novembro de 2010
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 é T ESTADO DE RONDÔNIA Auto~. D. o: n tJ..su:xJ.L 010 de 61- I J~ ft:1010
 
 ASSEMBLÉIA LEGISLATIVA
@@ -27,9 +29,9 @@ O PRESIDENTE " RONDONIA: DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE
 
 Faço saber que a Assembleia Legislativa deliberou com fulcro no Decreto Legislativo n" 155, de 27 de setembro de 2001 e suas alterações, e eu, Neodi Carlos Francisco de Oliveira, Presidente, promulgo o seguinte Decreto Legislativo:
 
-Art. 10• Fica concedida a Medalha do Mérito Legislativo ao Senhor Cabo PM ANTÔNIO HENRIQUE BARBOSA DA SILVA, pelos relevantes serviços prestados ao Estado de Rondônia.
+Art. 1º• Fica concedida a Medalha do Mérito Legislativo ao Senhor Cabo PM ANTÔNIO HENRIQUE BARBOSA DA SILVA, pelos relevantes serviços prestados ao Estado de Rondônia.
 
-Art. 20• Este Decreto Legislativo entra em vigor na data de sua publicação.
+Art. 2º• Este Decreto Legislativo entra em vigor na data de sua publicação.
 
 ASSEMBLEIA LEGISLATIVA, de novembro de 2010.
 

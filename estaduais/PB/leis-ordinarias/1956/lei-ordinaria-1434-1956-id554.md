@@ -19,8 +19,8 @@ ESTADO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA João Pessoa, P.B. IEI N
 
 O Presidente da Assembléia faz saber que o Poder le - gislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 10** - Fica o Chefe do Executivo autorizado a cones der pensão mensal de ( 500,00 (quinhentos cruzeiros) a d. Inácia Nu nes de Barros, viúva do soldado João F1lgueiras Barros, morto defêsa da ordem pública.
+**Art. 1º** - Fica o Chefe do Executivo autorizado a cones der pensão mensal de ( 500,00 (quinhentos cruzeiros) a d. Inácia Nu nes de Barros, viúva do soldado João F1lgueiras Barros, morto defêsa da ordem pública.
 
-**Art. 28** - Poderá o Governador do Estado, no corrente 2 xercício, abrir o crédito especial até () 1.000,00 e no exercício de 1956 até li 6.000,00, para execução deste Le1.
+**Art. 2º** - Poderá o Governador do Estado, no corrente 2 xercício, abrir o crédito especial até () 1.000,00 e no exercício de 1956 até li 6.000,00, para execução deste Le1.
 
-**Art. 38** - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 22 de Fevereiro de 1956. pau PRESIDENTE 12 SECRETÁRIO tate anima de veis" 28 SECRETÁRIO PUBLICADA NO DIARIO DO PODER LEGISLATIVO, DE 28-FEVEREIRO-1956. GABINETE CIVIL DO GOVERNADOR, 28-FEVEREIRO-1956. (Joacil de Brito Pereira) SECRETÁRIO DO GOVÊRNO
+**Art. 3º** - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 22 de Fevereiro de 1956. pau PRESIDENTE 12 SECRETÁRIO tate anima de veis" 28 SECRETÁRIO PUBLICADA NO DIARIO DO PODER LEGISLATIVO, DE 28-FEVEREIRO-1956. GABINETE CIVIL DO GOVERNADOR, 28-FEVEREIRO-1956. (Joacil de Brito Pereira) SECRETÁRIO DO GOVÊRNO

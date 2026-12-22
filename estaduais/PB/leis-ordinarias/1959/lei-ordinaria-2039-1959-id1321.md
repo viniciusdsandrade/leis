@@ -21,7 +21,7 @@ LEI N. 2039 de 11 de Abril de 19 59 Abre um crédito especi al de C$ 300.000,00 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica aberto pela Secretaria de Viação e Obras Públicas um crédito especial de Cr$ 300.000,00 (trezen tos mil cruzeiros), destinado a auxiliar a construção do prédio do Seminário Arquidiocesano da Paraíba.
+**Art. 1º** - Fica aberto pela Secretaria de Viação e Obras Públicas um crédito especial de Cr$ 300.000,00 (trezen tos mil cruzeiros), destinado a auxiliar a construção do prédio do Seminário Arquidiocesano da Paraíba.
 
 **Art. 2º** - A presente Lei entrará em vigor na da ta de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de Abril de 1959; 712 da Proclamação da República. redi
 

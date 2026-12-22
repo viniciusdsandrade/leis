@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 416, de 30 de junho de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI NQ 416 DE 30 DE JUNHO DE 1992.
 
 Altera Tabelas de Vencimentos do
@@ -21,13 +23,13 @@ DER, JUCER, FUNSEPRO, FUNCER , DETRAN e ITERON, e dá outras pro vidências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA , faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-Art. 1Q - As Tabelas de Vencimentos do Pessoal do Departamento de Estradas de Rodagem-DER, da Junta Comer ciai do Estado de Rondônia-JUCER,da Fundação Escola de Serviço Públi co de Rondônia-FUNSEPRO, do Departamento Estadual de Trânsito-DETRAN e do Instituto de Terras e Colonização de Rondônia-ITERON, são as constantes dos anexos I, II, III, IV, V, VI, VII, VIII, IX, X, XI , XII, XIII, XIV, XV, XVI e XVII.
+Art. 1º - As Tabelas de Vencimentos do Pessoal do Departamento de Estradas de Rodagem-DER, da Junta Comer ciai do Estado de Rondônia-JUCER,da Fundação Escola de Serviço Públi co de Rondônia-FUNSEPRO, do Departamento Estadual de Trânsito-DETRAN e do Instituto de Terras e Colonização de Rondônia-ITERON, são as constantes dos anexos I, II, III, IV, V, VI, VII, VIII, IX, X, XI , XII, XIII, XIV, XV, XVI e XVII.
 
 **Art. 2°** - As despesas decorrentes da aplicação desta Lei, correrão por conta do orçamento vigente.
 
-Art. 3Q - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos financeiros a 1Q de junho de 1992.
+Art. 3º - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos financeiros a 1Q de junho de 1992.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 ?&\Lácio do Governo do Estado de Ron dônia, em 30 de junho ;ei\L992,c ^p£Q da República.
 

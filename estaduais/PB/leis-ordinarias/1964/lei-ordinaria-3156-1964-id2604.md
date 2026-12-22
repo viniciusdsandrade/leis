@@ -23,7 +23,7 @@ Cria o Município de são José do Bonfim.
 
 o GOVERNAOOR CO ESTACO CA PARAISA, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica criado o Munic{pio de São José do Bonfim ,
+**Art. 1º** - Fica criado o Munic{pio de São José do Bonfim ,
 
 desmembrado do Munic{pio de Patos.
 
@@ -31,7 +31,7 @@ desmembrado do Munic{pio de Patos.
 
 os mesmos limites que tem o atual distrito de igual nome.
 
-**Art. 29** - Enquanto não se verificarem as eleições para
+**Art. 2º** - Enquanto não se verificarem as eleições para
 
 Prefeito, Vice-Prefeito e Vereadores, o Poder Executivo do nOTe município se
 
@@ -41,7 +41,7 @@ lém das atribuiçoes previstas em lei, poderá elaborar o Orçam.anto e expedir
 
 decretos-leis "ad-referendum" da Câmara Municipal.
 
-**Art. 39** - As eleições para Prefeito, Vice-Prefeito e Ve -
+**Art. 3º** - As eleições para Prefeito, Vice-Prefeito e Ve -
 
 readores realizar-se-ão em data designada pelo Tribunal Repcmal Eleitoral te
 
@@ -53,19 +53,19 @@ res à Câmara Municipal do Município ora criado.
 
 - 2 -
 
-**Art. 49** - Fica extinto o Subcomissariado de PolÍcia do an-
+**Art. 4º** - Fica extinto o Subcomissariado de PolÍcia do an-
 
 tigo distrito e criado o Comissariado de PolÍcia cD Município de São José àlBon
 
 fim, com os respectivo. suplentes, na forma da Legislação em vigor.
 
-**Art. 59** - Par. ocorrer às despesas com a execução d a
+**Art. 5º** - Par. ocorrer às despesas com a execução d a
 
 presente Lei fica o Chefe do Poder Executivo autorizado a abrir o crédito espe-
 
 cial até a importância de Cr$ 500.000,00 (quinhentos mil cruzeiros).
 
-**Art. 69** - Esta Lei entrará em vigor na data de sua public~
+**Art. 6º** - Esta Lei entrará em vigor na data de sua public~
 
 çao, devendo a instalação do MunicípiO realizar-se até trinta (30) dias depois
 

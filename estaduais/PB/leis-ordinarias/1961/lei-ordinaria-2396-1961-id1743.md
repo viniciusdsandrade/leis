@@ -21,8 +21,8 @@ LEI N. 2.396 de 11 de Outubro de 1961 Concede aumento de subvenção
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 18** - Fioa elevada para 0$90.000,00 (noventa m11 cruzeiros) a subvençao conferida à Escola Normal "Nossa Senhora de LourdesồẠạ da cidade de Monteiro, a exemplo do que foi concedi do à Escola Normal "Sto. Antônio", da cidade de Piancó.
+**Art. 1º** - Fioa elevada para 0$90.000,00 (noventa m11 cruzeiros) a subvençao conferida à Escola Normal "Nossa Senhora de LourdesồẠạ da cidade de Monteiro, a exemplo do que foi concedi do à Escola Normal "Sto. Antônio", da cidade de Piancó.
 
-**Art. 22** - Esta Lei entrará em vigor na dara de sua publicação, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Peg soa, 11 de outubro de 1961; 728 da Prociemação da República.
+**Art. 2º** - Esta Lei entrará em vigor na dara de sua publicação, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Peg soa, 11 de outubro de 1961; 728 da Prociemação da República.
 
 PUBLICADO NO D.C. DESTA DATA & Em /7/1C

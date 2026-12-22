@@ -279,9 +279,9 @@ Parágrafo Único - Quando houver incorporação de área total do Município, o
 
 **Art. 7º** - A Assembléia Legislativa determinará a realização do plebiscito para consulta à população das áreas diretamente interessadas, observado o disposto no inciso III, do Art. 30, da Constituição Estadual.
 
-**Art. 89** - Caberá ao Tribunal Regional Eleitoral regulamentar a realização da consulta plebiscitária e fixar-lhe a data. Parágrafo Unico - Para a realização do plebiscito, o Tribunal Regional Eleitoral fará levantamento dos custos e solicitará os recursos ao Poder Executivo Estadual, que atenderá dentro de trinta dias.
+**Art. 8º** - Caberá ao Tribunal Regional Eleitoral regulamentar a realização da consulta plebiscitária e fixar-lhe a data. Parágrafo Unico - Para a realização do plebiscito, o Tribunal Regional Eleitoral fará levantamento dos custos e solicitará os recursos ao Poder Executivo Estadual, que atenderá dentro de trinta dias.
 
-**Art. 99** - Poderão votar no plebiscito todos eleito res da área pretendida à emancipação, inscritos há mais de um ano da realização da consulta.
+**Art. 9º** - Poderão votar no plebiscito todos eleito res da área pretendida à emancipação, inscritos há mais de um ano da realização da consulta.
 
 Parágrafo Único - A cédula oficial conterá as pala vras "SIM' e "NÃO", indicando, respectivamente, a aprovação ou a rejeição.
 

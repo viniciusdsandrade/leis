@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 275, de 17 de abril de 1990
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 Lei no 275 de 17 de abril de 1990
@@ -25,7 +27,7 @@ O Presidente da Assembléia Legislativa do Estado de Rondônia:
 
 Faço saber que a Assembléia Legislativa do Estado de Rondônia manteve, e eu, Oswaldo Piana, Presj. dente da Assembléia, nos termos do § 70, do Art. 42 da Constituição do Estado, promulgo a seguinte Lei:
 
-Art. 1Q - 0 parágrafo único do Art. 1Q da
+Art. 1º - 0 parágrafo único do Art. 1Q da
 
 Lei no 163 de 22 de setembro de 1987, passa a ter a se guinte redação:
 
@@ -33,7 +35,7 @@ Lei no 163 de 22 de setembro de 1987, passa a ter a se guinte redação:
 
 **Parágrafo único** - Entende-se por Serviço de Monitoria de Ensino, aquele a ser desenvolvido nos estabelecimentos de ensino por alunos concluintes dos cursos de Magistério dos Institutos Estaduais de Educa çao .
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação. IRevogam Art. 3Q Kse as disposições em con trãrio •V / /
+Art. 2º - Esta Lei entra em vigor na data de sua publicação. IRevogam Art. 3Q Kse as disposições em con trãrio •V / /
 
 / ASSEMBLÉIA I EGISLA' A> 17 de abril cfò—1990.
 

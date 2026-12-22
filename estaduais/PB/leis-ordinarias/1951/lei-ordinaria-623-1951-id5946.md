@@ -23,10 +23,10 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 **Art. 1°** - Fica concedida a D. Severina de Sousa Santiago, viuva do Soldado do Regimento Policial, Antonio Soares Santiago, e a sua filha menor Ana de Fabima San tiago, euquanto menor, a pensão mensal de 0$ 400,00 (quatrocentos cruzeiros).
 
-**Art. 20** - Da pensão acima referida cabera: metade à viúva e a outra metade à filha menor, perdendo qual quer delas o direito ao benefício, a viúva se contrair novas nupcias ou tiver conduta desonesta e a filha, se contrair ca samento.
+**Art. 2º** - Da pensão acima referida cabera: metade à viúva e a outra metade à filha menor, perdendo qual quer delas o direito ao benefício, a viúva se contrair novas nupcias ou tiver conduta desonesta e a filha, se contrair ca samento.
 
-**Art. 38** - A presente pensão coneçará a vigorar no ano de 1952.
+**Art. 3º** - A presente pensão coneçará a vigorar no ano de 1952.
 
-**Art. 49** - Revogam-se as disposições em con trario. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 27 de novembro de 1951; 630 da Proclamação da República. You Atunds de Lino
+**Art. 4º** - Revogam-se as disposições em con trario. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 27 de novembro de 1951; 630 da Proclamação da República. You Atunds de Lino
 
 Publiecda no DIÁRIO CFICIAL, desta data. SECRLTARIA DO GOVERNO,30-Norembro-1951

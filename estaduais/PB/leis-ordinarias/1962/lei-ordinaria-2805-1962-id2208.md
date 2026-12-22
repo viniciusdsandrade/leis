@@ -21,7 +21,7 @@ LEI N.° 2,805 Cabaceiras.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 19** - Fica o Govêrno do Estado autorizado a abrir no corrente exercício o crédito especial de Cr$ 20.000,00 (vinte mil cruzeiros) destinado a fazer face às despesas com as instalações necessárias do GINÁSIO FELIX ARAUJO, em Cabaceiras.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir no corrente exercício o crédito especial de Cr$ 20.000,00 (vinte mil cruzeiros) destinado a fazer face às despesas com as instalações necessárias do GINÁSIO FELIX ARAUJO, em Cabaceiras.
 
 **Art. 2º** - Revogam-se as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João Pessoa, 14 de feverciro de 1962; 73º da Proclamação da República. ar due Jeans
 

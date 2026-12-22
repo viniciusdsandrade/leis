@@ -21,9 +21,9 @@ LEI N,1.166, de 26 de de 1955 março Dispõe sôbre tempo de servi ço da Polici
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-**Art. 19** - Serão contados, para percepção de a dicionais, o tempo dobrado de serviço em campanha ... (VETADO)... dos militares da Polícia M1l1tar do Estado ... (VETADO).
+**Art. 1º** - Serão contados, para percepção de a dicionais, o tempo dobrado de serviço em campanha ... (VETADO)... dos militares da Polícia M1l1tar do Estado ... (VETADO).
 
-**Art. 28** - Esta le1 entrará em vigor na data de sua públicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 26 de março de 1955. bret ena
+**Art. 2º** - Esta le1 entrará em vigor na data de sua públicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 26 de março de 1955. bret ena
 
 PuBLICADA NO DIÁRIO OFICIAL desta data. GABINETE CIVIL DO GOVERNADOR, 30-MArçO-1955 - SECRETARIO DO GOVERNO
 

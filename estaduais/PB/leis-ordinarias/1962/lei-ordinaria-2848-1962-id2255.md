@@ -21,9 +21,9 @@ LEI N.° 2.848 Junho Autoriza o Govêrno do Estado a elevar pensao Dª Maria da 
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 12** - Fica o Chefe do Poder Executivo au torizado a elevar para ($ 5.000,00 (cinco mil cruzeiros) a pen são mensal concedida pela Lei nº 1.704, de 23 de abril de 1957, a Dª Maria da Glória Ramalho e Silma, viúva do ex-servidor públi co Anésio Joaquim da Silva.
+**Art. 1º** - Fica o Chefe do Poder Executivo au torizado a elevar para ($ 5.000,00 (cinco mil cruzeiros) a pen são mensal concedida pela Lei nº 1.704, de 23 de abril de 1957, a Dª Maria da Glória Ramalho e Silma, viúva do ex-servidor públi co Anésio Joaquim da Silva.
 
-**Art. 22** - Fica igualmente o Chefe do Executi vo autorizado a abrir no corrente exercício, o crédito especial de ($ 45.000,00 (quarenta e cinco mil cruzeiros), para ocorrer às despesas criadas pela presente lei.
+**Art. 2º** - Fica igualmente o Chefe do Executi vo autorizado a abrir no corrente exercício, o crédito especial de ($ 45.000,00 (quarenta e cinco mil cruzeiros), para ocorrer às despesas criadas pela presente lei.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições en contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 6 de junho de 1962; 74º da Proclamagão da Repú - blica. egocia
 

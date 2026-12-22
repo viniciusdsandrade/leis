@@ -21,7 +21,7 @@ LEI N. 2,334, de 23 de Setembro Cria cargo no Quaûro Perma nente do Estado.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 19** - Fica criado, no quadro Permenente do istado, e incluído entre os isolados, de provimento efetivo, un cargo de Teso reiro Paûrao "O", com a lotação de seu ocupante fixada no Serviço Central de Administração da Secretaria do Interior e Segerange Pública.
+**Art. 1º** - Fica criado, no quadro Permenente do istado, e incluído entre os isolados, de provimento efetivo, un cargo de Teso reiro Paûrao "O", com a lotação de seu ocupante fixada no Serviço Central de Administração da Secretaria do Interior e Segerange Pública.
 
 **Art. 2º** - É o Poder Executivo autorizado a abrir, crédito especial da importancia de 2$60.000,00 (sessenta mil cru zeiros) necessária à execução da presente Iei. Art. je - Revogan-se as disposigões em contrário. Palácio do Govêrno do Estado da Faraíba, em João Pessoa, 23 de setembro de 1961; 729 da Proclanação da República. сле
 

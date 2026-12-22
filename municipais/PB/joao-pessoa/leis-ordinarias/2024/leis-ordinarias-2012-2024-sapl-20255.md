@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.joaopessoa.pb.leg.br/norma/20255"
 fonte_texto: "https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/2024/20255/lei_promulgada_2012.pdf"
 sha256_fonte: "09d2a49b3437d0adf32533ccd57c50701e15d391e382080c6d3bd650effece7d"
-sha256_texto: "4c409e366dbbfe35647c7f21e0174c46927cadb5056f058af8d6590165167437"
+sha256_texto: "08a13748ac2559a366009042381fddf3c3edc3ad7bed19f701ad13d002abc54d"
 baixado_em: "2026-12-22"
 ---
 
@@ -56,7 +56,7 @@ V - contribuir para o desenvolvimento das potencialidades das pessoas com TEA.
 
 **Art. 8º** No setor reservado pelos estádios e pelas arenas esportivas às pessoas com TEA, deverão ser disponibilizados fones abafadores compatíveis com a sensibilidade auditiva dessas pessoas.
 
-**Art. 99** Os acessos dos beneficiários desta Lei deverão ser diferenciados daqueles destinados ao público em geral e devidamente sinalizados.
+**Art. 9º** Os acessos dos beneficiários desta Lei deverão ser diferenciados daqueles destinados ao público em geral e devidamente sinalizados.
 
 **Art. 10** As pessoas com Transtorno do Espectro Autista (TEA), para terem acesso aos estádios e às arenas esportivas, deverão receber ingressos diferenciados daqueles disponibilizados ao público em geral.
 

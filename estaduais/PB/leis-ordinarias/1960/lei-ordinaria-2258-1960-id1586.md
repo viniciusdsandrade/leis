@@ -21,7 +21,7 @@ LEI N. 2.258 de ?7 Autoriza o Govêrno do Estado a ad- querir biblioteca.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei.
 
-**Art. 19** - Fica autorizado o Govêrno do Estado a abrir crédito especial até a quantia de 0$120.000,00 com o objetivo de adquirir a biblioteca que pertenceu ao falecido professor José Gomes Coêlho, para destiná-la à Biblio teca Pública.
+**Art. 1º** - Fica autorizado o Govêrno do Estado a abrir crédito especial até a quantia de 0$120.000,00 com o objetivo de adquirir a biblioteca que pertenceu ao falecido professor José Gomes Coêlho, para destiná-la à Biblio teca Pública.
 
 **Art. 2º** - O Secretario da Educação e Cultura designara uma comissão de funcionários públicos, para proceder avaliação da mencionada bibliote ca, no prazo de vinte dias.
 

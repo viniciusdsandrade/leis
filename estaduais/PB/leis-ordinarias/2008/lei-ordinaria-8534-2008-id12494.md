@@ -23,7 +23,7 @@ Cria o Dia do Mototaxista no Estado da Paraíba e inclui no Calendário Oficial 
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica criado o Dia do Motofaxista do Estado da Paríba e incluída a data comemorativa no Calendário Oficial de Eventos Estaduais, no dia 26 de novembro.
+**Art. 1º** Fica criado o Dia do Motofaxista do Estado da Paríba e incluída a data comemorativa no Calendário Oficial de Eventos Estaduais, no dia 26 de novembro.
 
 **Art. 2°** O Poder Executivo regulamentará esta Lei no prazo de 90 (noventa) dias.
 

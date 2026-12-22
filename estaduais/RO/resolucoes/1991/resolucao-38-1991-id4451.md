@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 38, de 25 de setembro de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DE RONDÔNIA
 
 RESOLUçAo Nº 38
@@ -47,15 +49,15 @@ ESTADO DE RONDÓNIA
 
 te fornecidas.
 
-Art. 4Q - O nao cumprimento da determinação instituída no arte 2º âesta Resolução, implicará no bloqueio imediato de sua remuneração e demais penas disciplinares.
+Art. 4º - O nao cumprimento da determinação instituída no arte 2º âesta Resolução, implicará no bloqueio imediato de sua remuneração e demais penas disciplinares.
 
-Art. 5Q - Fica vedado o recadastramento por procuraçao.
+Art. 5º - Fica vedado o recadastramento por procuraçao.
 
-Art. 6Q - Os casos de afastamento legais dispostos na Lei Complementar nº 39 de 31.07.90, serão apreciados nos termos de procedimentos administrativos pela Procuradoria Geral deste Poder.
+Art. 6º - Os casos de afastamento legais dispostos na Lei Complementar nº 39 de 31.07.90, serão apreciados nos termos de procedimentos administrativos pela Procuradoria Geral deste Poder.
 
-Art. 7Q - Esta Resolução entra em vigor na data de sua publicação.
+Art. 7º - Esta Resolução entra em vigor na data de sua publicação.
 
-Art. 8Q - Revogam-se as disposições em contrário.
+Art. 8º - Revogam-se as disposições em contrário.
 
 ASSEMBLÉIA LEGISLATIVA, 25 de setembro de 1991.
 

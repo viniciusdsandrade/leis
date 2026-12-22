@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 465, de 03 de março de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA
 
 LEI NQ 465 , DE 03 DE MARÇO DE 1993
@@ -31,7 +33,7 @@ II - 30% (trinta por cento), a partir de 1° de março de 1993;
 
 III - 30% (trinta por cento), a partir de 1° de abril de 1993.
 
-Art. 2Q - V E T A D O .
+Art. 2º - V E T A D O .
 
 **Parágrafo único** -VETADO .
 
@@ -39,7 +41,7 @@ Art. 2Q - V E T A D O .
 
 GOVERNO DO ESTADO DE RONDÔNIA 02,
 
-Art. 3Q - Esta Lei entra em vigor na data de sua publicação, com efeitos financeiros a partir de IQ de fevereiro de 1993.
+Art. 3º - Esta Lei entra em vigor na data de sua publicação, com efeitos financeiros a partir de IQ de fevereiro de 1993.
 
 **Art. 4°** - Revogam-se as disposições em contrario.
 

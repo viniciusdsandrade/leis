@@ -23,7 +23,7 @@ Altera dispositivos da Lei n° 8.186, de 17 de março de 2007, redefinindo estru
 
 o PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA; Faço saber que o Governador do Estado da Paraíba adotou a Medida Provisória n° 160 de 01 de janeiro de 2011; que a Assembléia Legislativa aprovou, e eu, Ricardo Marcelo, Presidente da Mesa da Assembléia Legislativa, para os efeitos do disposto na Emenda Constitucional n° 32 de 2001 da Constituição Federal e do Art. 63, § 30 da Constituição do Estado da Paraíba c/c a Resolução n° 982/2005 da Assembléia Legislativa, PROMULGO, a seguinte Lei:
 
-**Art. 10** Fica transformada a atual Secretaria de Estado do Acompanhamento da Ação Governamental na Secretaria de Estado da Cultura.
+**Art. 1º** Fica transformada a atual Secretaria de Estado do Acompanhamento da Ação Governamental na Secretaria de Estado da Cultura.
 
 **Parágrafo único.** Ficam vinculados à Secretaria de Estado da Cultura os seguintes Órgãos:
 

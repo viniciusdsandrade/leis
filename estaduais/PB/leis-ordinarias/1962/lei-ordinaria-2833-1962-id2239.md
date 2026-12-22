@@ -21,7 +21,7 @@ LEI N. 2.833 , de 24 de abril de 1962 Dispõe sôbre padrões de vencimentos de 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Ficam classificados no Padrão "S" os car gos de Professor e Secretário do Colégio Estadual de João Peg soa, do Colégio Estadual de Campina Grande e da Escola de Forma ção de Professores do Instituto de Educação, os de Professor da Escola Normal de Campina Grande e dos Ginásios Estaduais de San ta Rita, Guarabira, Sapé e Patos.
+**Art. 1º** - Ficam classificados no Padrão "S" os car gos de Professor e Secretário do Colégio Estadual de João Peg soa, do Colégio Estadual de Campina Grande e da Escola de Forma ção de Professores do Instituto de Educação, os de Professor da Escola Normal de Campina Grande e dos Ginásios Estaduais de San ta Rita, Guarabira, Sapé e Patos.
 
 Art. 2ª - Os atuais professores, admitidos como ex tranumerários-contratados, para o Colégio Estadual de João Peg soa (em número de 21), para o Colégio Estadual de Campina Grande (em número de 23) e para a Escola de Formação de Professores do Instituto de Educação (em número de 12), passarão a ter seus salários mensais fixados em G$ 18.000,00 (dezoito mil cru zeiros).
 
@@ -33,11 +33,11 @@ PUBLICADO NO D. OFICIAL DESTA DATA \_/ 1>G= Em 221 4
 
 **Parágrafo único** - Serão aproveitados nas funções de que trata este artigo os atuais professores que, nos aludi do s estabelecimentos, Já lecionam em regime "pro-labore".
 
-**Art. 42** - O Professor do ensino médio que reger, re gular e cumulativamente, duas cadeiras, uma no curso diurno e outra no noturno, poderá ter os vencimentos de ambas incorporados para efeito de aposentadoria, guardando o disposto em lei, a respeito da contagem de tempo de serviço, para cargos diversos.
+**Art. 4º** - O Professor do ensino médio que reger, re gular e cumulativamente, duas cadeiras, uma no curso diurno e outra no noturno, poderá ter os vencimentos de ambas incorporados para efeito de aposentadoria, guardando o disposto em lei, a respeito da contagem de tempo de serviço, para cargos diversos.
 
 **Parágrafo único** - A restrição constante dâste arti go, no que se refere à contagem de tempo de serviço para cargos diversos, não se aplica aos atuais professores fundadores de cursos noturnos, considerando-se como tal o corpo docente nomea do quando da instalação do referido curso.
 
-**Art. 58** - Fica o Chefe do Poder Executivo autorizado a abrir o crédito especial até a importância de $ ......... 22.000.000,00 (vinte e dois milhões de cruzeiros), destinado a atender, no corrente exercício, às despesas decorrentes desta Lei.
+**Art. 5º** - Fica o Chefe do Poder Executivo autorizado a abrir o crédito especial até a importância de $ ......... 22.000.000,00 (vinte e dois milhões de cruzeiros), destinado a atender, no corrente exercício, às despesas decorrentes desta Lei.
 
 **Art. 6º** - Os servidores atingidos pelos benefício s desta Lei deverão apostilar os seus títulos, ou assinar os respectivos contratos, no Departamento do Serviço Público, dentro do prazo de trinta (30) dias, a contar da data da vigência dêg te ato •
 

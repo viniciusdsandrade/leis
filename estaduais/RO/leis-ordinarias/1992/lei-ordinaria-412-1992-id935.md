@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 412, de 16 de junho de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI NQ 412 DE 16 DE JUNHO DE 1992.
 
 Institui normas para a cobrança de Taxas de Serviços prestados pelo Departamento de Estradas ' de Rodagem - DER, e dá outras providências.
@@ -21,19 +23,19 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 **Art. 1°** - Ficam instituídas taxas relati\_ vas a prestação de serviços executados pelo Departamento de Es\_ tradas de Rodagem - DER a outras entidades e a terceiros.
 
-Art. 2Q - Os serviços prestados serão co brados, tomando-se por base a Unidade Padrão Fiscal - UPF, vigen te à época do recolhimento.
+Art. 2º - Os serviços prestados serão co brados, tomando-se por base a Unidade Padrão Fiscal - UPF, vigen te à época do recolhimento.
 
-Art. 3Q - Os serviços, objeto da presente Lei, classificam-se em duas categorias:
+Art. 3º - Os serviços, objeto da presente Lei, classificam-se em duas categorias:
 
 I - serviços administrativos, constantes da Tabela A;
 
 II - fretes, ensaios de laboratórios de so Io e outros, constantes da Tabela B.
 
-Art. 4Q - 0 Departamento de Estradas de Rodagem - DER poderá executar por subcontratação, os serviços topográficos contratados às empresas prestadoras de serviços.
+Art. 4º - 0 Departamento de Estradas de Rodagem - DER poderá executar por subcontratação, os serviços topográficos contratados às empresas prestadoras de serviços.
 
 **Parágrafo único** - Os serviços de que tra ta este artigo serão remunerados segundo a composição de custos, elaborada pelo Departamento de Estradas de Rodagem - DER, para a obra.
 
-Art. 5Q - A prestação dos serviços vincu lar^se\-á à disponibilidade de pessoal e equipamentos do Departa mento. de Estradas de Rodagem - DER. \\V Art. 6Q - Os serviços constantes das Tabe
+Art. 5º - A prestação dos serviços vincu lar^se\-á à disponibilidade de pessoal e equipamentos do Departa mento. de Estradas de Rodagem - DER. \\V Art. 6Q - Os serviços constantes das Tabe
 
 ,\« \0 \* <$
 

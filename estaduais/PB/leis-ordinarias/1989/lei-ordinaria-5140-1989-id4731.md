@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica reconhecida de Utilidade Pública a Associação dos Ex- Alunos Franciscanos, com sede e foro nesta cidade de João Pessoa, Estado da Paraíba, entidade sem fins lucrativos, com abrangência Estadual, devidamente registrada em Cartório.
 
-Art. 2Q - Esta Lei entra em vigor após sua publicação, revogadas as disposições em contrário.
+Art. 2º - Esta Lei entra em vigor após sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 24 de maio de 1989; lOlQ da Proclamação da República •
 

@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - fica ratificado, em todos os seus têrmos, o Decreto nº 2.510, de 10 de novembro de 1961, que desa propriou por utilidade publica, os estoques de torta, ferelo e caroço de algodão, produzidos pelas fábricas de óleos vegetais sediadas no Istado, nos têrmos do art. 5º, letra g, da Lei nº 3.364, de 21 de junho de 1941.
 
-**Art. 22** - A presente Lei terá vigência a par tir da data de sua publicação, revogadas as disposições em con trário. Palácio do Gorêrno do Estado da Paraíba, em João Pessoa, 6 de junho de 1962; T4º da Proclamação da Repúbl1 ca. teat dule
+**Art. 2º** - A presente Lei terá vigência a par tir da data de sua publicação, revogadas as disposições em con trário. Palácio do Gorêrno do Estado da Paraíba, em João Pessoa, 6 de junho de 1962; T4º da Proclamação da Repúbl1 ca. teat dule
 
 PUBLICADO NO D. OFICIAL DESTA DATA \_/ 1762 Em 8\_/

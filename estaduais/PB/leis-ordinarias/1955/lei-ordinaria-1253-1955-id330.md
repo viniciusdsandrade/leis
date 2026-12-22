@@ -21,8 +21,8 @@ LEI N° 1.255, DE 29 DE AGOSTO DE 1955. cio Barbosa.
 
 O Presidente da Assembléia fas saber que o Poder la - gislativo do Estado decreta e promulga a seguinte Lais
 
-**Art. 18** - Fica o Govêrno do Estado autorisado a aumen tar, de @$ 200,00 (dumentos cruxeiros) para l¡ 600,00 (solacentos erg seiros), a pensão mensal anteriormente concedida por lai a d. Maria Mâncio Barbosa, filha do falecido servidor público José Mâneio Barbe
+**Art. 1º** - Fica o Govêrno do Estado autorisado a aumen tar, de @$ 200,00 (dumentos cruxeiros) para l¡ 600,00 (solacentos erg seiros), a pensão mensal anteriormente concedida por lai a d. Maria Mâncio Barbosa, filha do falecido servidor público José Mâneio Barbe
 
-**Art. 28** - Fica o Govêrno do Batado autorizado, ainda, a abrir o crédito de ($ 2.000,00 (dois nil cruseiros) para fases face àa despesas decorrentes da presente lei neste exercicio.
+**Art. 2º** - Fica o Govêrno do Batado autorizado, ainda, a abrir o crédito de ($ 2.000,00 (dois nil cruseiros) para fases face àa despesas decorrentes da presente lei neste exercicio.
 
-**Art. 38** - Beta Lai entrará en vigor a partir de 18 de Agosto do fluente ano, revogadas as diaposições em contrário. Paço de Assembléia Logislativa do Entado da Paraíba, 29 de Agosto de 1955. Kamin terman de ana /h. PRESIDENTS SECRETARIO Dando stenn Furai 20 SECRETÄNTO (Publicada no DIÁRIO DA ASSEMBLÉIA de 10-9-1955)
+**Art. 3º** - Beta Lai entrará en vigor a partir de 18 de Agosto do fluente ano, revogadas as diaposições em contrário. Paço de Assembléia Logislativa do Entado da Paraíba, 29 de Agosto de 1955. Kamin terman de ana /h. PRESIDENTS SECRETARIO Dando stenn Furai 20 SECRETÄNTO (Publicada no DIÁRIO DA ASSEMBLÉIA de 10-9-1955)

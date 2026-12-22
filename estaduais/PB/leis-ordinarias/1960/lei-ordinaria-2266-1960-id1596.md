@@ -35,7 +35,7 @@ O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta 
 
 Art. 4e - O plano quinquenal seré remetido Assembléia Legislativa dentro de novente (90) dias depoie de se do Governador e o plano anual será apresentado simultâneamente con a proposta orgamentária.
 
-**Art. 58** - O atual Chefe do Poder Executivo A caminhará è Assembléia Legislativa o planejamento relativo ao reg tante do seu mandato.
+**Art. 5º** - O atual Chefe do Poder Executivo A caminhará è Assembléia Legislativa o planejamento relativo ao reg tante do seu mandato.
 
 POSLALO LO D.A T ETA LATA pyf 3, o / 19 60
 
@@ -43,4 +43,4 @@ POSLALO LO D.A T ETA LATA pyf 3, o / 19 60
 
 ASSEMBLEIA LEGISLATIVA
 
-**Art. 68** - Esta Le1 entrara en vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, PRESIDENTE 10 SECRETÁRIO Vises Ro 20 SECRETÁRIO
+**Art. 6º** - Esta Le1 entrara en vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, PRESIDENTE 10 SECRETÁRIO Vises Ro 20 SECRETÁRIO

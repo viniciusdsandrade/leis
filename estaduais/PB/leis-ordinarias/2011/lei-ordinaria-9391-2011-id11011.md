@@ -31,7 +31,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Ficam declarados como Patrimônios Culturais e Imateriais do Estado da Paraíba o Poeta Repentista e o Repente.
+**Art. 1º** Ficam declarados como Patrimônios Culturais e Imateriais do Estado da Paraíba o Poeta Repentista e o Repente.
 
 **Art. 2** 0 Esta Lei entra em vigor na data de sua publicação.
 

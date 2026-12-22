@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 432, de 22 de julho de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI NQ 432 DE 22 DE JULHO DE 1992
 
 Altera e acrescenta dispositivos ã
@@ -31,9 +33,9 @@ Arti 2Q - O Instituto de Pesos e Medi
 
 das do Estado de Rondônia - IPEM/RO, é dirigido por um Diretor- -Superintendente, ocupante de Cargo em Comissão, nomeado pelo Governador.
 
-Art. 3Q - Compete ao Instituto de Pesos e Medidas do Estado de Rondônia - IPEM/RO, implementar a execu ção das atividades metrológicas no Território Estadual, nos ter mos da Lei Federal nQ 5.966, de 11 de dezembro de 1973 e legis lação superveniente, e de delegação oficial que lhe for outor gada.
+Art. 3º - Compete ao Instituto de Pesos e Medidas do Estado de Rondônia - IPEM/RO, implementar a execu ção das atividades metrológicas no Território Estadual, nos ter mos da Lei Federal nQ 5.966, de 11 de dezembro de 1973 e legis lação superveniente, e de delegação oficial que lhe for outor gada.
 
-Art. 4Q -
+Art. 4º -
 
 I - exame inicial e aferições periodi cas e eventuais, bem como a fiscalização dos instrumentos de me dir e medidas materializadas;
 
@@ -55,11 +57,11 @@ cinas que executem consertos ou manutenção de medidas matéria lizadas e instr
 
 V - firmar convênios, contratos, ajus tes e acordos que se fizerem necessários a consecução da poli tica metrológica.
 
-Art. 5Q -
+Art. 5º -
 
 V - rendas eventuais, inclusive as re sultantes dos depósitos de aplicação de capitais.
 
-Art. 6Q - O Instituto de Pesos e Medi
+Art. 6º - O Instituto de Pesos e Medi
 
 das do Estado de Rondônia - IPEM/RO, terá a seguinte estrutura básica:
 
@@ -71,7 +73,7 @@ b) Diretor Executivo;
 
 c) Diretores de Departamento.
 
-Art. 7Q - Ficam criados os cargos efe
+Art. 7º - Ficam criados os cargos efe
 
 tivos, cárgeíí em comissão e funções gratificadas com os venci mentos mensais correspondentes do Instituto de Pesos e Medidas do Estado de Rondônia - IPEM/RO, de conformidade com os Anexos I, II e III a esta Lei.
 
@@ -89,19 +91,19 @@ ou colocados ã disposição do Instituto, poderão optar pelo qua dro efetivo, 
 
 **§50** - V E T A D O .
 
-Art. 8Q - As despesas decorrentes da aplicação do art. 7Q, correrão ã conta da dotação orçamentária própria, suplementada, se necessário.
+Art. 8º - As despesas decorrentes da aplicação do art. 7Q, correrão ã conta da dotação orçamentária própria, suplementada, se necessário.
 
-Art. 9Q - O Governo do Estado firmará convênio com o Instituto Nacional de Metrologia, Normatização e Qualidade Industrial - INMETRO, para o funcionamento do Ins tituto de Pesos e Medidas do Estado de Rondônia - IPEM/RO.
+Art. 9º - O Governo do Estado firmará convênio com o Instituto Nacional de Metrologia, Normatização e Qualidade Industrial - INMETRO, para o funcionamento do Ins tituto de Pesos e Medidas do Estado de Rondônia - IPEM/RO.
 
 **Art. 10** - O orçamento do Instituto de Pesos e Medidas do Estado de Rondônia - IPEM/RO, será consti tuído pelos recursos estaduais e federais que lhe forem consiçj nados.
 
 Art. 11-0 Poder Executivo regulamen tara a presente Lei no prazo de noventa (90) dias da publica ção".
 
-Art. 2Q - Ficam revogados os artigos 70, 80, 90, 10 e 11 da Lei nQ 132, de 13 de outubro de 1986.
+Art. 2º - Ficam revogados os artigos 70, 80, 90, 10 e 11 da Lei nQ 132, de 13 de outubro de 1986.
 
 **Art. 30** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 4Q - Revogam-se as disposições em contrário,
+Art. 4º - Revogam-se as disposições em contrário,
 
 Palácio dp Governo do Estado de Rondo nia, em 22 de julho de 1992, 104^ da República. i
 

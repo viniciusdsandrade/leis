@@ -21,7 +21,7 @@ LEI N. 993, de 17 de dezembro de 19 53 Concede 1senção de impostos e taxas.
 
 O Governador do Estado da Paralba; Faço saber que o Poder Legislativo decreta e eu sanciono a presente Lei:
 
-**Art. 10** - Fica concedido è EMPRÊSA TEONE MOI- NHOS DO BRASIL S/A, COMERCIAL INDUSTRIAL AGRÍCOLA, pelo prazo de 10 (dez) anos, 1senção de todos os impostos e taxas estaduais , que incidirem sôbre os seus produtos e sub-produtos, relativos à moagem de trigo e outras atividades ligadas à indústria alimen - tar.
+**Art. 1º** - Fica concedido è EMPRÊSA TEONE MOI- NHOS DO BRASIL S/A, COMERCIAL INDUSTRIAL AGRÍCOLA, pelo prazo de 10 (dez) anos, 1senção de todos os impostos e taxas estaduais , que incidirem sôbre os seus produtos e sub-produtos, relativos à moagem de trigo e outras atividades ligadas à indústria alimen - tar.
 
 **Art. 2°** - A isenção concedida pela presente le1 terá vigência desde o onício das atividades industriais refe ridas no artigo anterior.
 

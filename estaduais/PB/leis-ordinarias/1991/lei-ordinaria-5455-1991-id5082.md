@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica reconhecida de Utilidade Pública o Grupo de Teatro Amador Alfredo Barbosa - GTAAB, situado a rua João Vita- liano, nQ 100, Centro - com sede e foro na cidade de Cabedelo-Pb.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publi cação.
+Art. 2º - Esta Lei entra em vigor na data de sua publi cação.
 
 Art. JQ - Revogam-se as disposições em contrário.
 

@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DO PIAUÍ No uso de suas atribuições legais, com fundam
 
 #### CAPÍTULO I DISPOSIÇÕES GERAIS
 
-**Art. 10** - A Administração do Material e do Patrimônio Móvel atenderá ao dis posto na Lei Delegada nº 5, de 02.01.69, que disciplina o Sistema de Administração Geral, e na presente Lei.
+**Art. 1º** - A Administração do Material e do Patrimônio Móvel atenderá ao dis posto na Lei Delegada nº 5, de 02.01.69, que disciplina o Sistema de Administração Geral, e na presente Lei.
 
-**Art. 20** - Consideram-se incluídos nos conceitos de material e patrimônio mó vel para fins desta lei, os bens classificáveis nos elementos, "Material Permanen te" e Equipamentos e Instalações", bem como aquêles de natureza correspondente, ad quiridos pelo elemento "Serviços em Regime de Programação Especial" ou recebidos • por doação ou convênio.
+**Art. 2º** - Consideram-se incluídos nos conceitos de material e patrimônio mó vel para fins desta lei, os bens classificáveis nos elementos, "Material Permanen te" e Equipamentos e Instalações", bem como aquêles de natureza correspondente, ad quiridos pelo elemento "Serviços em Regime de Programação Especial" ou recebidos • por doação ou convênio.
 
 **Parágrafo único** - No conceito de material, incluem-se além dos elementos pre vistoe neste artigo os bens classificáveis no elemento "Material de Consumo", mui to embora não considerado patrimônio móvel.
 
@@ -37,13 +37,13 @@ O GOVERNADOR DO ESTADO DO PIAUÍ No uso de suas atribuições legais, com fundam
 
 #### CAPÍTULO I DISPOSIÇÕES GERAIS
 
-**Art. 10** - A Administração do Material e do Patrimônio Móvel atenderá ao dis posto na Lei Delegada n° 5, de 02.01.69, que disciplina o Sistema de Administração Geral, e na presente Lei.
+**Art. 1º** - A Administração do Material e do Patrimônio Móvel atenderá ao dis posto na Lei Delegada n° 5, de 02.01.69, que disciplina o Sistema de Administração Geral, e na presente Lei.
 
-**Art. 20** - Consideram-se incluídos nos conceitos de material e patrimônio mó vel para fins desta lei, os bens classificáveis nos elementos, "Material Permanen te" e Equipamentos e Instalações", bem como aquêles de natureza correspondente, ad quiridos pelo elemento "Serviços em Regime de Programação Especial" ou recebidos por doação ou convênio.
+**Art. 2º** - Consideram-se incluídos nos conceitos de material e patrimônio mó vel para fins desta lei, os bens classificáveis nos elementos, "Material Permanen te" e Equipamentos e Instalações", bem como aquêles de natureza correspondente, ad quiridos pelo elemento "Serviços em Regime de Programação Especial" ou recebidos por doação ou convênio.
 
 **Parágrafo único** - No conceito de material, incluem-se além dos elementos pre vistos neste artigo os bens classificáveis no elemento "Material de Consumo", mui to embora não considerado patrimônio móvel.
 
-**Art. 30** - O Cadastro de Fornecedores de Material é elaborado, mantido e controlado pelo Departamento de Aâministração Geral para intensificação e habilita - ção de fornecedores perante a Administração Estadual, registro das ocorrências re lativas aos processos de aquisição de material e averiguação da idoneidade dos que;
+**Art. 3º** - O Cadastro de Fornecedores de Material é elaborado, mantido e controlado pelo Departamento de Aâministração Geral para intensificação e habilita - ção de fornecedores perante a Administração Estadual, registro das ocorrências re lativas aos processos de aquisição de material e averiguação da idoneidade dos que;
 
 **Art. 42** - Os materiais adequados as necessidades do Serviço Público Estadual, deverão constar, do Catálogo de Material, organizado e mantido pelo DAG, com as especificações que se fizerem necessarias.
 
@@ -93,13 +93,13 @@ Art. 4e - Os materiais adequados às necessidades do Serviço Público Estadual,
 
 **§ 40** - O Catálogo de Material definirá quais os materiais de uso comum e de uso específico.
 
-**Art. 50** - A organização do Catálogo de Material, atenderá, dentre outros critérios, a classificação orçamentária da despesa.
+**Art. 5º** - A organização do Catálogo de Material, atenderá, dentre outros critérios, a classificação orçamentária da despesa.
 
 #### CAPÍTULO III AQUISIÇÃO DE MATERIAIS
 
-**Art. 60** - Os materiais utilizados nos órgãos de Administração Direta serão adquiridos pelo órgão Central de Administração Geral.
+**Art. 6º** - Os materiais utilizados nos órgãos de Administração Direta serão adquiridos pelo órgão Central de Administração Geral.
 
-**Art. 70** - Poderá o dirigente do Órgão Central de Administração Geral, em coordenação com as Secretarias ou órgãos diretamente subordinados ao Governador, propor nedidas relativas à centralização ou descentralização, delegação. ou avocação de encargos ou atribuições na área de administração de material.
+**Art. 7º** - Poderá o dirigente do Órgão Central de Administração Geral, em coordenação com as Secretarias ou órgãos diretamente subordinados ao Governador, propor nedidas relativas à centralização ou descentralização, delegação. ou avocação de encargos ou atribuições na área de administração de material.
 
 **Art. 80** - As aquisições de material obedecerão ao disposto na Lei Delega da n° 11, de 01.03.69, no que tange a licitação(lei de licitação do Estado).
 

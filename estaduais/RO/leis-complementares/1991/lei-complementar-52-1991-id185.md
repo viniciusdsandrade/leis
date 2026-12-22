@@ -19,7 +19,7 @@ LEI COMPLEMENTAR N° 52 DE 20 DE DEZEMBRO 1991. DE Dispõe sobre Zoneamento Sóc
 
 O GOVERNADOR DO ESTADO DE RONDONIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
 
-**Art. 19** - Fica instituido, nos termos do § 2º do art. 6º, da Constituição Estadual, o Zoneamento Só cio-Econômico-Ecológico de Rondônia, como instrumento básico de planejamento e orientação de política e diretrizes governa mentais, necessárias ao desenvolvimento harmônico e integra do do Estado, nas áreas social, econômica e ecológica. $ 10 - Para representação geográfica e expressão da primeira aproximação do zoneamento de que trata este artigo, fica adotado, como documento cartográficobásico, o mapa produzido na escala de 1:1000.000 (hum para um milhão), em anexo.
+**Art. 1º** - Fica instituido, nos termos do § 2º do art. 6º, da Constituição Estadual, o Zoneamento Só cio-Econômico-Ecológico de Rondônia, como instrumento básico de planejamento e orientação de política e diretrizes governa mentais, necessárias ao desenvolvimento harmônico e integra do do Estado, nas áreas social, econômica e ecológica. $ 10 - Para representação geográfica e expressão da primeira aproximação do zoneamento de que trata este artigo, fica adotado, como documento cartográficobásico, o mapa produzido na escala de 1:1000.000 (hum para um milhão), em anexo.
 
 **§ 2°** - Aproximações sucessivas, visan do a adequação e o aprimoramento do Zoneamento, serão desen volvidas com maiores graus de detalhamentos cartográficos, com patibilizando conhecimentos de potencialidade de meio físico, à dinâmica do uso e ocupação de terra no Estado, visando sub sidiar o desenvolvimento regional.
 

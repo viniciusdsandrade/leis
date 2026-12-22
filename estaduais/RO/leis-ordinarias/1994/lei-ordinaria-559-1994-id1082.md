@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI N° 559, DE 08 DE ABRIL DE 1994. pelo Governador do Estado e Matéria vetada mantida pela Assembléia Legislativa, do Projeto de Lei que e dá outras providên- Fundo Estadual de Desportos "Cria o cias". A Assembléia Legislativa do Estado de Rondônia manteve e eu, Silvernani Santos, Presidente da Assem- nos termos do $ 7º, do art. 42 da Cons- bléia Legislativa, tuição Estdual, promulgo a seguinte Lei: - Fica criado o Fundo Estadual de
 
-**Art. 19** Desporto, do Estado de Rondônia. Fundo de que trata Paragrafo unico artigo, sera administrado pela Superintendên- "caput" deste cia de Desportos de Rondônia - SUDER, que prestará contas da destinação dos recursos.
+**Art. 1º** Desporto, do Estado de Rondônia. Fundo de que trata Paragrafo unico artigo, sera administrado pela Superintendên- "caput" deste cia de Desportos de Rondônia - SUDER, que prestará contas da destinação dos recursos.
 
 **Art. 29** - O Fundo Estadual de Desportos destina-se a:
 
@@ -49,8 +49,8 @@ com a apresentação de feitas a sua conta, em forma contabil, comprovantes e in
 
 **Art. 7°** - Ao Presidente do Conselho Diretor cabe encaminhar, anualmente, até 30 de março, ao Presidente da Superintendência de Desportos e Lazer - SUDER, o respectivo Balanço Geral, juntamente com Relatório das Atividades realizadas, justificando o bom e regular emprego dos recursos do Fundo de Desportos, em consonância com a programação previamente aprovada. - O Poder Executivo regulamentará a
 
-**Art. 89** presente Lei dentro de 90 (noventa) dias.
+**Art. 8º** presente Lei dentro de 90 (noventa) dias.
 
-**Art. 99** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 9º** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 10** - Revogam-se as disposições em contrario. ASSEMBLEIA LEGISLATIVA, 08 de abrilde 1994.

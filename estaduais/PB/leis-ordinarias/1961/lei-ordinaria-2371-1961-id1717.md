@@ -21,7 +21,7 @@ LEI Nº2 371, de 23 de Setembro de 1961. Autoriza a abertura de crédito especia
 
 O Governador do Estado da Paraba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado a abrir, pela Secretaria das Finanças, o crédito especial de G$100.000,00 (cem mil cruzeiros), destinado a atender às despesas com o 22 Congresso Sindical dos Trabalhadores da Paraíba, a realizar-se na cidade de Campina Grande, no periodo de 27 a 29 do corrente nês •
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir, pela Secretaria das Finanças, o crédito especial de G$100.000,00 (cem mil cruzeiros), destinado a atender às despesas com o 22 Congresso Sindical dos Trabalhadores da Paraíba, a realizar-se na cidade de Campina Grande, no periodo de 27 a 29 do corrente nês •
 
 **Art. 2º** - Revogadas as disposições em contrário esta
 

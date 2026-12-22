@@ -35,7 +35,7 @@ LEI N° 779 de 5 de setembro de 1952 Autoriza a concessao de auxilio.
 
 **Art. 1º** - Fica o Poder Executivo autorizado a con ceder à representação paraibana aos II Jogos Universitários Brasileiros, a realizarem-se na cidade de Belo Horizonte, no período de 30 de agôsto a 7 de Setembro do corrente ano, um auxilio até 0$ 50.000,00 (cinquenta mil cruzeiros).
 
-**Art. 28** - Para atender ao pagamento do auxilio de que trata o artigo anterior, o Poder Executivo poderá abrir un crédito especial até aquela importância.
+**Art. 2º** - Para atender ao pagamento do auxilio de que trata o artigo anterior, o Poder Executivo poderá abrir un crédito especial até aquela importância.
 
 **Art. 32** - Esta Lei entrará en vigor na data de sua publicaçao. Palácio do Govêrno do Betado da Paraíba, em João Pessoa, 5 de setembro de 1952; 642 da Proclanação da República.
 

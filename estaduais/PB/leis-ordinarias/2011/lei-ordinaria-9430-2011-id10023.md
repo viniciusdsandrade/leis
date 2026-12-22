@@ -31,7 +31,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Ficam as empresas vencedoras de licitações públicas, no âmbito do Estado da Paraíba, obrigadas a reservarem até 5% (cinco por cento) do total das vagas existentes, para sentenciados, na contratação de obras e de serviços públicos,
+**Art. 1º** Ficam as empresas vencedoras de licitações públicas, no âmbito do Estado da Paraíba, obrigadas a reservarem até 5% (cinco por cento) do total das vagas existentes, para sentenciados, na contratação de obras e de serviços públicos,
 
 **Parágrafo único.** A referida obrigatoriedade deverá constar expressamente no edital do processo licitatório sob pena de invalidação do certame.
 

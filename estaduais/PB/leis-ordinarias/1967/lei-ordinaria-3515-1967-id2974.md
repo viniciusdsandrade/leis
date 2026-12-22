@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA, Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - São instituídas as Taxas de Fiscalização e de Utili zação do serviços Públicos, devidas em razão do exercício regular, pelo Estado, do Poder de Polícia ou pela utilização de serviços públicos, específicos e divisí - veis, prestados ao contribuinte, ou postos a sua disposição, na conformidade das Tabolas anexas a esta lei•
 
-**Art. 28** - is taxas serão calculudas aplicando-se as alíquotas indicadas nos Tabelas desta loi sobre o salário mínimo vigente no Estado en 31 de dezembro do ano anterior ao da cobrança.
+**Art. 2º** - is taxas serão calculudas aplicando-se as alíquotas indicadas nos Tabelas desta loi sobre o salário mínimo vigente no Estado en 31 de dezembro do ano anterior ao da cobrança.
 
-**Art. 39** - O tributo será pago antes da prestação do serviço , ou da ocorrencia do respoctivo fato gerador, mediante guia de modólo oficial:
+**Art. 3º** - O tributo será pago antes da prestação do serviço , ou da ocorrencia do respoctivo fato gerador, mediante guia de modólo oficial:
 
 I - por quem solicitar a prostação do serviço ou o exercício do Poder do Polícia;
 
@@ -73,17 +73,17 @@ a) pertencentes à União, Estado, Hunicípios e Lutar - quias e, bem assim, a c
 
 b) expedidos em virtude de rescisão de compra o vonda con a cláusula de reserva de domínio, desde que veículo retorno à posse do proprietáfio.
 
-**Art. 58** - A taxa não recolhida no devido tempo será paga com aumento de 10% no primeiro mes, 20% no segundo e 50% a partir do terceiro, quando o recolhimento fór espontânco, e com multa igual ao dóbro de seu valor, quando o pagamento decorrer de processo fiscal.
+**Art. 5º** - A taxa não recolhida no devido tempo será paga com aumento de 10% no primeiro mes, 20% no segundo e 50% a partir do terceiro, quando o recolhimento fór espontânco, e com multa igual ao dóbro de seu valor, quando o pagamento decorrer de processo fiscal.
 
-**Art. 62** - Podora ser fechado o estabolecimento, ou cassada a atividado, quando não houver sido previamento expodido o alvará exigido, ou reali zada a vistoria.
+**Art. 6º** - Podora ser fechado o estabolecimento, ou cassada a atividado, quando não houver sido previamento expodido o alvará exigido, ou reali zada a vistoria.
 
 **Parágrafo único** - Na hipótose previsto nesto artigo, a reabor tura do estabelecimento, ou o reinício da atividado, dopenderá da roalização de vistoria e do pagamento da taxa, acrescida de multa correspondente ao dôbro de seu valor.
 
-**Art. 78** - A adulteração ou falsificação da guia de recolhimen to, sujeita o infrator ao pagamento da multa de dez vézes o valor da taxa devida, sem projuízo da ação penal cabívol.
+**Art. 7º** - A adulteração ou falsificação da guia de recolhimen to, sujeita o infrator ao pagamento da multa de dez vézes o valor da taxa devida, sem projuízo da ação penal cabívol.
 
-**Art. 88** - A fiscalização da cobrança das taxas compete, ospe- cialmento, aos funcionários fiscais, às autoridades judiciárias e aos serventuá - rios da Justiça e, em geral, aos sorvidoros públicos do Estado, inclusive das A tar qui as.
+**Art. 8º** - A fiscalização da cobrança das taxas compete, ospe- cialmento, aos funcionários fiscais, às autoridades judiciárias e aos serventuá - rios da Justiça e, em geral, aos sorvidoros públicos do Estado, inclusive das A tar qui as.
 
-**Art. 98** - São obrigados a exibir à fiscalização os documentos, papeis e litros relacionados com a cobrança do tributo e a prostar-lho as informa
+**Art. 9º** - São obrigados a exibir à fiscalização os documentos, papeis e litros relacionados com a cobrança do tributo e a prostar-lho as informa
 
 - 4 - gões solicitadas, sob pena de multa igual ao salário mínimo vigente no Estado:
 

@@ -21,8 +21,8 @@ LEI N° 1.595, DE 16 DE NOVEMBRO DE 1956. Autorisa a elevação de pensão a d. 
 
 O Presidente da Assembléia faz saber que o Poder Ia gislativo do Estado decreta e promulga a seguinte Leis
 
-**Art. 18** - Fica o Poder Executivo autorizado a elevar de li 600,00 (seiscentos cruzeiros) para @ 1.000,00 (hum mil cr seiros), a pensão concedida a D. Alair da Silva Berenguer, viúvado ex-investigador da Policia, Meneleu Alves Berenguer, morto em defe sa do cumprimento da Lei.
+**Art. 1º** - Fica o Poder Executivo autorizado a elevar de li 600,00 (seiscentos cruzeiros) para @ 1.000,00 (hum mil cr seiros), a pensão concedida a D. Alair da Silva Berenguer, viúvado ex-investigador da Policia, Meneleu Alves Berenguer, morto em defe sa do cumprimento da Lei.
 
-**Art. 28** - Fica o Poder Executivo autorizado a abrir o crédito especial necessário à cobertura da despesa ora criada.
+**Art. 2º** - Fica o Poder Executivo autorizado a abrir o crédito especial necessário à cobertura da despesa ora criada.
 
-**Art. 38** - Esta lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 16 de Novembro de 1956. PRESIDENTE 19 SECRETARIO - пишні 28 SECRETARIO
+**Art. 3º** - Esta lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 16 de Novembro de 1956. PRESIDENTE 19 SECRETARIO - пишні 28 SECRETARIO

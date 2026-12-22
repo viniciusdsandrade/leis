@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 26224/1994 Nor
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/27831"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Lei%207524.pdf"
 sha256_fonte: "c143c5e3f694eb12370127ec884322742308ae134c9d94614787cb1c1f2cdb20"
-sha256_texto: "a87af4110739f4d093f14ae62a9782c496e1add2c5e5188123ad3142a81bf563"
+sha256_texto: "955f0c19ddbd4334a5616313113bc8454d458a735a9d9891d73c4a51e33921b8"
 baixado_em: "2026-12-22"
 ---
 
@@ -58,9 +58,9 @@ por m (metro quadrado), não podendo o preço ofertado ser inferior ao preço mi
 
 ,, I , r
 
-**Art. 72** - Esta Lei será regulamentada pelo Execu tivo Municipal no prazo de 30 dias.
+**Art. 7º** - Esta Lei será regulamentada pelo Execu tivo Municipal no prazo de 30 dias.
 
-**Art. 82** - Esta Lei entra em vigor na data de sua
+**Art. 8º** - Esta Lei entra em vigor na data de sua
 
 Raul Pont, Prefeito em exerc1cio.
 

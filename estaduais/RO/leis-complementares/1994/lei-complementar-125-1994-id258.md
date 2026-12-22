@@ -21,7 +21,7 @@ LEI COMPLEMENTAR N° 125, DE 15 DE DEZEMBRO DE 1994. Implementa isonomia a que s
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei Complementar:
 
-**Art. 19** - A implementação da isonomia de vencimentos dos servidores civis da administração direta, das autarquias e fundações públicas do Poder Executivo com as atri buições iguais, ou assemelhadas, ou com os demais Poderes Instituições do Estado, na forma do artigo 39, S 19 da Consti tuição Federal far-se-á de forma gradativa e nos limites das possibilidades financeiras e orçamentarias do Estado, ficando • Executivo autorizado a conceder Adicional de Isonomia de até 100% (cem por cento), incidente sobre o vencimento-básico das tabelas salariais a seguir discriminadas e constantes do Anexo IV, da Lei Complementar nº 67, de 09 de dezembro de 1992:
+**Art. 1º** - A implementação da isonomia de vencimentos dos servidores civis da administração direta, das autarquias e fundações públicas do Poder Executivo com as atri buições iguais, ou assemelhadas, ou com os demais Poderes Instituições do Estado, na forma do artigo 39, S 19 da Consti tuição Federal far-se-á de forma gradativa e nos limites das possibilidades financeiras e orçamentarias do Estado, ficando • Executivo autorizado a conceder Adicional de Isonomia de até 100% (cem por cento), incidente sobre o vencimento-básico das tabelas salariais a seguir discriminadas e constantes do Anexo IV, da Lei Complementar nº 67, de 09 de dezembro de 1992:
 
 a) TABELA I - Cargos de Secretários de Estado e demais Cargos equivalentes;
 

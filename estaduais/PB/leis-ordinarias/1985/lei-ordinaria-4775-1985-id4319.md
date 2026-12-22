@@ -21,8 +21,8 @@ LEI N.° 4.775 , de 05 de de 19 85 dezembro Denomina de "CLÓVIS ROLIM" o Termin
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica denominado de "CLÓVIS ROLIM", o Terminal Rodoviário da cidade de Cajazeiras.
+**Art. 1º** - Fica denominado de "CLÓVIS ROLIM", o Terminal Rodoviário da cidade de Cajazeiras.
 
-**Art. 28** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de dezembro de 1985; 970 da Proclamação da República. JOSE CARLOS DA SILVA JÚNIOR GOVERNADOR EM EXERCÍCIO Severino Judivan Cabral de Souza Secretário do Interior e Justiça
+**Art. 2º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de dezembro de 1985; 970 da Proclamação da República. JOSE CARLOS DA SILVA JÚNIOR GOVERNADOR EM EXERCÍCIO Severino Judivan Cabral de Souza Secretário do Interior e Justiça
 
 PUBLICO NO D. OFICIAL I::TA DATA 10/01 12/ 085- ALAIA DO GOVERNO SM.

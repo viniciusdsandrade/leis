@@ -21,8 +21,8 @@ LEI N. 1.469, de 11 de de 19 56 abril Considera de utilidade pú blica as "Obras
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - É considerada de utilidade pública. a instituição denominada "Obras Sociais São Francisco" (0.5.S. F.), órgão dependente da Fraternidade da Ordem Terceira de São Francisco, com sede na cidade de João Pessoa, compreendendo a Sociedade Civil beneficente "Dispensário São Francisco", funda da em setembro de 1946 e ampliada com a "Casa São Francisco" -, em agosto de 1952, e registrada sob a nova denominação no Cartório de Títulos e Documentos desta cidade.
+**Art. 1º** - É considerada de utilidade pública. a instituição denominada "Obras Sociais São Francisco" (0.5.S. F.), órgão dependente da Fraternidade da Ordem Terceira de São Francisco, com sede na cidade de João Pessoa, compreendendo a Sociedade Civil beneficente "Dispensário São Francisco", funda da em setembro de 1946 e ampliada com a "Casa São Francisco" -, em agosto de 1952, e registrada sob a nova denominação no Cartório de Títulos e Documentos desta cidade.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de abri1 de 1956, 680 da Proclamação.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de abri1 de 1956, 680 da Proclamação.
 
 PUBLICADA NO DIARIO OFICIAL DE ABRIL CORRENTE GABINETE CIVIL DO GOVERNADOR, 17-ABRIL-1956, SECRETARTO DO GOVERNO

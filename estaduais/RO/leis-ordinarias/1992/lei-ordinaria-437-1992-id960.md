@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 **§ 10** - O disposto neste artigo, não contempla os alunos que ficarem reprovados, pelo critério de faltas. $ 29 - Fica assegurado o disposto neste artigo aos alunos de 5a a 6a séries do 1º Grau, regularmente matriculados no período noturno.
 
-**Art. 30** - O Regime de Matrícula com Dependência assegura aos alunos que ficarem dependentes em uma ou duas disciplinas, área de estudo ou atividades, a matrícula na série seguinte, com dependência.
+**Art. 3º** - O Regime de Matrícula com Dependência assegura aos alunos que ficarem dependentes em uma ou duas disciplinas, área de estudo ou atividades, a matrícula na série seguinte, com dependência.
 
 **Parágrafo único** - Poderá o aluno be neficiado com o Regime de Matrícula com Dependência, a matricular-se no ano letivo seguinte, somente na disciplina na qual se encontra de pendente.
 
@@ -37,12 +37,12 @@ Offetal 2635 do dia 13,10192 AHO Diário Pubicado
 
 02.
 
-**Art. 49** - As disciplinas com depen dência serão administradas em período regular de aulas, cumprindo ri gorosamente carga-horária, rendimento e avaliação do aluno.
+**Art. 4º** - As disciplinas com depen dência serão administradas em período regular de aulas, cumprindo ri gorosamente carga-horária, rendimento e avaliação do aluno.
 
 **§ 1º** - A instituição do Regime de Matrícula com Dependência não implicará na elaboração de um novo ca lendário escolar. $ 29 - O aluno contemplado com o Re gime de Matrícula com Dependência, que não obtiver aprovação ao tér mino do ano letivo, na disciplina em que se encontra dependente, es tá impedido de matricular-se na série imediatamente posterior.
 
-**Art. 59** - A Secretaria de Estado da Educação deverá constituir Grupo Especial de Trabalho, com a finali dade de coordenar, supervisionar, orientar e avaliar a aplicação da presente Lei, o qual deverá ser constituído por especialistas de no tório saber na área de educação.
+**Art. 5º** - A Secretaria de Estado da Educação deverá constituir Grupo Especial de Trabalho, com a finali dade de coordenar, supervisionar, orientar e avaliar a aplicação da presente Lei, o qual deverá ser constituído por especialistas de no tório saber na área de educação.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 70** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Ron dônia, em 07 de outubro de 1992, 1049 da República. ASSIS CANUTO Governador em exercicio
+**Art. 7º** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Ron dônia, em 07 de outubro de 1992, 1049 da República. ASSIS CANUTO Governador em exercicio

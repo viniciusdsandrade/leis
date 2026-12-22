@@ -21,8 +21,8 @@ LEI N.° 3.619 , de 23 de julho de 19 70 Recorhece de utilidade pública a Socie
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica reconhecida de utilidade publica, a "União dos Amigos" do Bairro da Palmeira, da cidade de Campina Grande.
+**Art. 1º** - Fica reconhecida de utilidade publica, a "União dos Amigos" do Bairro da Palmeira, da cidade de Campina Grande.
 
-**Art. 20** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de Julho de 1970; 820 da Proclamação da Repúbl1- ca.
+**Art. 2º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de Julho de 1970; 820 da Proclamação da Repúbl1- ca.
 
 PUBLICADO NO D. OFICIAL DESTA DATA \_/ 19\_ Em /

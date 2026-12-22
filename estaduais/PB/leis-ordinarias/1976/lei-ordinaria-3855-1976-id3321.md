@@ -21,7 +21,7 @@ LEI N. 3.855 julho de 1976 Reconhece de utilidade pú blica a Fundação Cultura
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de utilidade públi ca a Fundação Cultural do Estado da Paraíba - FUNCEP, instituída a 21 de Novembro de 1973, sob os auspícios da Diretoria do Banco do Estado da Paraíba S.A., destinada a promover manifestações de sentido artístico, celebrações de convênios com o Conselho Federal de Cultura e outras atividades de cunho eminentemente cultu - ral e artístico.
+**Art. 1º** - Fica reconhecida de utilidade públi ca a Fundação Cultural do Estado da Paraíba - FUNCEP, instituída a 21 de Novembro de 1973, sob os auspícios da Diretoria do Banco do Estado da Paraíba S.A., destinada a promover manifestações de sentido artístico, celebrações de convênios com o Conselho Federal de Cultura e outras atividades de cunho eminentemente cultu - ral e artístico.
 
 **Art. 29** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário.
 

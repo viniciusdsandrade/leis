@@ -21,10 +21,10 @@ LEI N. 20454 de 12 de Outubro Concede auxílio à Prefeitura Municipal de S. Seb
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 18** - Fica concedido pelo Poder Público Estadual à Prefeitura Municipal de S. Sebastião do Umbuzeiro um auxílio de Cr$ 150.000,00 (cento e cinquenta m11 cruzeiros) como ajuda para instalação de um Telefone Público entre aquela cidade e a de Mon teiro.
+**Art. 1º** - Fica concedido pelo Poder Público Estadual à Prefeitura Municipal de S. Sebastião do Umbuzeiro um auxílio de Cr$ 150.000,00 (cento e cinquenta m11 cruzeiros) como ajuda para instalação de um Telefone Público entre aquela cidade e a de Mon teiro.
 
-**Art. 22** - O Chefe do Poder Executivo Estadual fica igual mente autorizado a abrir pela Secretaria de Viação e Obras Públi cas o crédito necessário para coorrer às despesas constantes do artigo anterior.
+**Art. 2º** - O Chefe do Poder Executivo Estadual fica igual mente autorizado a abrir pela Secretaria de Viação e Obras Públi cas o crédito necessário para coorrer às despesas constantes do artigo anterior.
 
-**Art. 32** - Revogam-se as dispoiações em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessos, 12 de outubro de 1961; 729 de Proclamação de Repúblios. томи
+**Art. 3º** - Revogam-se as dispoiações em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessos, 12 de outubro de 1961; 729 de Proclamação de Repúblios. томи
 
 PUBLADO DESTA L.. Em 17 10 / 164

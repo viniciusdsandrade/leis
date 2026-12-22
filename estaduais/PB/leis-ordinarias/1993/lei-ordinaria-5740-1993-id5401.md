@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica denominada de "ESCOLA ESTADUAL DE lQ GRAU PROFil DIONE DINIZ OLIVEIRA DIAS" a E.E.P.G. do Núcleo Habitacional II, no município de Sousa - PB.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua publicação.
+Art. 2º - Esta Lei entrará em vigor na data de sua publicação.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 2.6 de maio de 1993; 105Q da Proclamação da República.
 

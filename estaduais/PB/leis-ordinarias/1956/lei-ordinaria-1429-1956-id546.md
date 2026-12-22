@@ -21,12 +21,12 @@ LEI N. 14129 de 10 de Concede auxílio e subvenção ao Posto de Puericultura de
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Ao Posto de Puericultura, da cidade de Conceição, fica concedido um auxílio de €$ 30.000,00 (trinta mil cruzeiros), para sua instalação, bem assim, uma subven ção anual de $ 36.000,00 (trinta e seis m1I cruzeiros), pagável em prestações mensais.
+**Art. 1º** - Ao Posto de Puericultura, da cidade de Conceição, fica concedido um auxílio de €$ 30.000,00 (trinta mil cruzeiros), para sua instalação, bem assim, uma subven ção anual de $ 36.000,00 (trinta e seis m1I cruzeiros), pagável em prestações mensais.
 
-**Art. 22** - A subvenção ora concedida constara do orçamento estadual.
+**Art. 2º** - A subvenção ora concedida constara do orçamento estadual.
 
-**Art. 39** - Para ocorrer às despesas desta La1, fica o Govêrno do Estado autorizado a abrir, neste e no próximo exercício, créditos especiais, nas importâncias de ($ ... 30.000,00 (trinta mil cruzeiros) e 1$36.000,00 (trinta e seis mil cruzeiros), respectivamente.
+**Art. 3º** - Para ocorrer às despesas desta La1, fica o Govêrno do Estado autorizado a abrir, neste e no próximo exercício, créditos especiais, nas importâncias de ($ ... 30.000,00 (trinta mil cruzeiros) e 1$36.000,00 (trinta e seis mil cruzeiros), respectivamente.
 
-**Art. 48** - A presente Lei terá vigência a partir de sua p ublicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraiba, em João Pessoa, 10 de Janeiro de 1956, 688 Proclamação da Repú - blica. 0 2.€
+**Art. 4º** - A presente Lei terá vigência a partir de sua p ublicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraiba, em João Pessoa, 10 de Janeiro de 1956, 688 Proclamação da Repú - blica. 0 2.€
 
 PUBLICADA NO DIÁRIO OFICIAL DE 13-FEVEREIRO-1956. GABINETE CIVIL DO GOVERNADOR, 15-FEVEREIRO-1956. . .. SECRETÁRIO DO GOVÊRNO

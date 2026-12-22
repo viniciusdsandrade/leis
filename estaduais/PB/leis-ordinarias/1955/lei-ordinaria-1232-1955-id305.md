@@ -23,10 +23,10 @@ O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta 
 
 Art. 1ª - Fica concedida ao Ginasio Santo Antônio, da cidade de Guarabira, a subvenção mensal de (........ 0$ 2.000,00 (dois mil cruzeiros).
 
-**Art. 20** - A subvenção em aprêço constará anual mente, da Lei Orçamentaria, a partir de 1956.
+**Art. 2º** - A subvenção em aprêço constará anual mente, da Lei Orçamentaria, a partir de 1956.
 
-**Art. 30** - Para o exercício de 1955, fica o Go vêrno do Estado autorizado a abrir o crédito especial de @ .... $ 24.000,00 (vinte e quatro mi1 cruzeiros).
+**Art. 3º** - Para o exercício de 1955, fica o Go vêrno do Estado autorizado a abrir o crédito especial de @ .... $ 24.000,00 (vinte e quatro mi1 cruzeiros).
 
-**Art. 40** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 21 de Julho de 1955, 679 da Proclamação da Repúbli ca•
+**Art. 4º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 21 de Julho de 1955, 679 da Proclamação da Repúbli ca•
 
 Publicado no DIÁRIO OFICIAL desta data. FOVERNO

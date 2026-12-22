@@ -35,7 +35,7 @@ III - ......... .... ....... ... ............. ........ .. .....................
 
 Parágrafo único.
 
-**Art. 19.** A indenização de transporte é devida aos integrantes dos Servidores Fiscais Tributários no valor de R$ 476,00 (quatrocentos e setenta e seis reais), obedecidas ainda as disposições seguintes.
+**Art. 1º.** A indenização de transporte é devida aos integrantes dos Servidores Fiscais Tributários no valor de R$ 476,00 (quatrocentos e setenta e seis reais), obedecidas ainda as disposições seguintes.
 
 **§ 1°** Considerando a distância geográfica da capital do Estado, a indenização de transporte será acrescidos dos valores R$ 272,00 (duzentos e setenta e dois reais), R$ 544,00 (~hentos ;~enta e quatro
 

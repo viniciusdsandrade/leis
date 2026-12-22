@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica reconhecida de utilidade pública a entidade MOVIMENTO DE PROMOÇÃO DA MULHER - MPM, sociedade civil e sem fins lucrativos, objetivando promover a ação social e evangelização junto às vítimas da prostituição e suas famílias, com sede e foro nesta Capital, à rua Jesus de Nazaré, 150 - Jaguaribe.
 
-Art. 2Q - A presente lei entrará em vigor na data se sua publicação, revogadas as disposições em contrário.
+Art. 2º - A presente lei entrará em vigor na data se sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa 10 de maio de 1995; 107Q da Proclamação da República.
 

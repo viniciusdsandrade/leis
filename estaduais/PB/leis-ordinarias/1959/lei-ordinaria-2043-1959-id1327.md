@@ -21,7 +21,7 @@ LEI N. 2043 de 17 de Abril de 1959 Autoriza o Govêrno do Estado a contratar com
 
 O Governador do Estado da Paraíba: Paço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a contratar con empresa especializada, a prestação de serviçostéc nicos à administração financeira estadual nos seguintes setores:
+**Art. 1º** - Fica o Govêrno do Estado autorizado a contratar con empresa especializada, a prestação de serviçostéc nicos à administração financeira estadual nos seguintes setores:
 
 I) IEVANTAMENTO DO CADASTRO FISCAL DO IMPOSTO DE VENDAS E CONSIGNAÇÕES; II) PLANIFICAÇÃO E IMPIANTAÇÃO DOS SERVIÇOS CENTRAIS DE CONTROLE TECNICO CADASTRAL E ADMINISTRATIVO, NOS SITO- RES DA ADMINISTRAÇÃO ADJETIVA DO I.V.C.; III) ESTUDO DA LEGISLAÇÃO TRIBUTARIA IN VIGOR, VISANDO SIMPLIFICAR O SISTIMA ARRECA DADOR; IV) PROJETO DOS ATOS NORMATIVOS PRÓPRIOS DO LEGISLATIVO E DO EXECUTIVO PARA A OBTENÇÃO DE MAIOR CONTROLE, AUTOMATICIDA- DE NA COBRANÇA, REDUÇÃO DA EVASÃO E FACILITAR A ARRECADAÇÃO DO CONTRIBUINTE; e V) PLANO DE REORGANIZAÇÃO DAS ROTINAS EXECUTI - VAS DO PAGAMENTO A PESSOAL E CADASTRAMENTO.
 

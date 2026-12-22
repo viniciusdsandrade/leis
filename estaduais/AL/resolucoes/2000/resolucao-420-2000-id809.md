@@ -21,7 +21,7 @@ agosto CONCEDE A COMENDA TAVARES BASTOS E DA OUTRAS PROVIDÊNCIAS.
 
 O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Poder Legislativo decreta e promulga a seguinte resolução:
 
-**Art. 19** - Fica concedido a Comenda Tavares Bastos a Dra. Lúci. Maria Santa Rita.
+**Art. 1º** - Fica concedido a Comenda Tavares Bastos a Dra. Lúci. Maria Santa Rita.
 
 **Art. 29** - Esta Lei entrará em vigor na data de sua publicação.
 

@@ -21,7 +21,7 @@ LEI N. 543 de 12 de setembro de 19 51 Concede Insão a Clementino Pereira de Alm
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica concedida a Clementino Pe - reira de Almeida, pai do falecido soldado da Polícia M1l1tar, Sebastião Pereira de Almeida, uma pensão mensal de ($ 200,00 (duzentos cruzeiros), enquanto o mesmo viver, pagável na for ma da legislação em vigôr.
+**Art. 1º** - Fica concedida a Clementino Pe - reira de Almeida, pai do falecido soldado da Polícia M1l1tar, Sebastião Pereira de Almeida, uma pensão mensal de ($ 200,00 (duzentos cruzeiros), enquanto o mesmo viver, pagável na for ma da legislação em vigôr.
 
 **Art. 2°** - A presente lei entrará em vigôr no dia le de outubro do corrente ano, devendo o Poder Executivo abrir o crédito especial de 0$ 600,00 (seiscentos cruzei ros), para pagamento das mensalidades vencidas neste exercí- C10.
 

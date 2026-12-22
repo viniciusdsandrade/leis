@@ -27,9 +27,9 @@ FACO SABER quw a A••••blála Lwalelatlva dwcrwta • wu, com ba- •• 
 
 Art. lQ - Fica criada a Hunlclpla dwnamlnada de Monte Mor, com ••d• na atual vila d• laual nom• quw 4 •lavada ao predlcamento d• cldadw. cuJoe llmlt•• ela o• ••11ulntee1 ao Norte - camacando na Rio Veraelha limita-•• com o Munl- clPla de Haman11uaP• •m Rio Tinto, aeaue ruma leete atá a• limite• com o Dlatrlto de Jacará em Blo Daalnaa•t ao Bul - Partindo da tacai ande a Ria Vermelho atinge o Ria Haman11uaPe, dai praaaeau• pato refwrlda rio atá alcancar a local Idade Oamelelra• • ao Lwete - partindo da antiao Parta de Oaruelelra eegue pelas limites naturais doa Distritos de Harcaclo • Jacará de Bio do- n1lnaos1 ao Oeste - comwcando na naecente da R lo Vern1wlho .t11ue o curso do masmo ria atá sua desembocadura na Ria Haman11uapw.
 
-Art. 2Q - Fica a Poder EHwcutlva autorizada a criar uma Dele11acla d• Policia na forma da le11lslacla em vl11ar.
+Art. 2º - Fica a Poder EHwcutlva autorizada a criar uma Dele11acla d• Policia na forma da le11lslacla em vl11ar.
 
-Art. 3Q - Ob•d•cldas as noimas da ConstltYl~io do Estado e 1 Lei Compl•m•ntar nQ 9l/9l, d• 24 de Jan•lro d• l990, esta Lei en- ·ar' •m vigor na data d• sua publlcacio, r•vogadas as dlsposl~aem 1 contr'r lo.
+Art. 3º - Ob•d•cldas as noimas da ConstltYl~io do Estado e 1 Lei Compl•m•ntar nQ 9l/9l, d• 24 de Jan•lro d• l990, esta Lei en- ·ar' •m vigor na data d• sua publlcacio, r•vogadas as dlsposl~aem 1 contr'r lo.
 
 PACO DA A88EHBLiflA LEOIBLATIVA DO ESTADO DA -RAiBA. • • JaKa P•••aa. 13 de •ala d• 1991.
 

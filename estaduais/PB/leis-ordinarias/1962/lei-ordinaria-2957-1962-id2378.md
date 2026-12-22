@@ -21,7 +21,7 @@ LEI N.° 2.957 de 19 62 , de 13 de dezembro Autoriza abertura de crédito para c
 
 O GOVERNADOR DO ESTADO DA PARAIBA, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 19** - Fica o Govêrno do Estado autorizado a abrir o crédito especial até a importância de Cr$ 2.000.000, 00 (dois milhões de cruzeiros) para construção de um edifício des tinado ao Pôsto Médico da cidade de Salgado de São Felix.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir o crédito especial até a importância de Cr$ 2.000.000, 00 (dois milhões de cruzeiros) para construção de um edifício des tinado ao Pôsto Médico da cidade de Salgado de São Felix.
 
 **Art. 2º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 13 de Dezembro de 1962; 74º da Proclamação-da Repúbli ca.
 

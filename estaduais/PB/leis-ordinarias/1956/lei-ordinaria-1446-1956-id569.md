@@ -21,6 +21,6 @@ LEI N° 1,446, DE 14 DE MARÇO DE 1956.
 
 O Presidente da Assembléia fas saber que o Poder la gislativo do Batado decreta e promulga a seguinte lei;
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a ogg ceder a de leopoldina Maria da Conceição, viúva do ex-moldado Polícia Militar do Estado, Laurentino Rodrigues dos Santos, uma pea são mensal de ($ 600,00 (seiscentos cruzeiros).
+**Art. 1º** - Fica o Govêrno do Estado autorizado a ogg ceder a de leopoldina Maria da Conceição, viúva do ex-moldado Polícia Militar do Estado, Laurentino Rodrigues dos Santos, uma pea são mensal de ($ 600,00 (seiscentos cruzeiros).
 
-**Art. 28** - Para ocorrer às desposas desta lei, fies o Govêrno do Estado autorizado a abrir o crédito especial necessá- r10, revogadas as disponições en contrário. Pago da Assembléia Legislativa do Estado da Paraiba, 1 de Março de 1956. PRESIDENTE Dem epio Dormiro de Ofensid (PUBLICADA NO DIÁRIO DO PODER LEGISLATIVO DE 16-MARÇO-1956).
+**Art. 2º** - Para ocorrer às desposas desta lei, fies o Govêrno do Estado autorizado a abrir o crédito especial necessá- r10, revogadas as disponições en contrário. Pago da Assembléia Legislativa do Estado da Paraiba, 1 de Março de 1956. PRESIDENTE Dem epio Dormiro de Ofensid (PUBLICADA NO DIÁRIO DO PODER LEGISLATIVO DE 16-MARÇO-1956).

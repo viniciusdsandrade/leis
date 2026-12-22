@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 3.852, de 05 de julho de 2016
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 j
 
 Assembleia Legislativa do Estado de Rondônia
@@ -25,9 +27,9 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO,
 
 Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 30 e 70 do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-Art. 10• Fica declarada de utilidade pública a Federação das Entidades de Tratamento da Dependência Química de Rondônia - FETRAQUIMI, com sede no Município de Porto Velho.
+Art. 1º• Fica declarada de utilidade pública a Federação das Entidades de Tratamento da Dependência Química de Rondônia - FETRAQUIMI, com sede no Município de Porto Velho.
 
-Art. 20• Esta Lei entra em vigor na data de sua publicação.
+Art. 2º• Esta Lei entra em vigor na data de sua publicação.
 
 ASSEMBLEIA LEGISLATIV A, 5 de julho de 2016.
 

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 381, de 12 de março de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 LEI N9 381 DE 12 DE MARÇO DE 1992.
@@ -23,17 +25,17 @@ Pessoal da Administração Direta do Poder Executivo, fixa o Soldo do Coronel PM
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-Art. 1Q - As Tabelas de Vencimentos do
+Art. 1º - As Tabelas de Vencimentos do
 
 Pessoal da Administração Direta do Poder Executivo, são as constan tes dos Anexos I, II, III, IV, V, VI, VII, VIII, IX, X, XI, XII e XIII, a esta Lei, estendendo os mesmos percentuais, verificados nas mencionadas tabelas, no que couber, aos servidores da EMATER-RO.
 
 **Art. 2°** - 0 Soldo do Coronel PM, passa a ser de Cr$ 209.694,00 (duzentos e nove mil, seiscentos e noventa e quatro cruzeiros).
 
-**Art. 39** - Fica incorporado ao vencimen to, o abono salarial concedido pela Lei n9 346, de 12 de dezembro de 1991, no valor de Cr$ 50.000,00 (cinqüenta mil cruzeiros).
+**Art. 3º** - Fica incorporado ao vencimen to, o abono salarial concedido pela Lei n9 346, de 12 de dezembro de 1991, no valor de Cr$ 50.000,00 (cinqüenta mil cruzeiros).
 
-**Art. 49** - Fica estipulado em Cr$ 469,00 (quatrocentos e sessenta e nove cruzeiros) o valor do sala rio-famllia inerente ao funcionário estatutário.
+**Art. 4º** - Fica estipulado em Cr$ 469,00 (quatrocentos e sessenta e nove cruzeiros) o valor do sala rio-famllia inerente ao funcionário estatutário.
 
-**Art. 59** - As despesas decorrentes da
+**Art. 5º** - As despesas decorrentes da
 
 aplic desta Lei, correrão por conta do orçamento vigente.
 
@@ -47,9 +49,9 @@ aplic desta Lei, correrão por conta do orçamento vigente.
 
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA 02.
 
-**Art. 69** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos financeiros a 19 de fevereiro de 1992.
+**Art. 6º** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos financeiros a 19 de fevereiro de 1992.
 
-**Art. 79** - Revogam-se as disposições em contrário.
+**Art. 7º** - Revogam-se as disposições em contrário.
 
 PavLácio do Governo do Estado de Rondo nia, em 12 de março de 19$, 1049 da República. t
 

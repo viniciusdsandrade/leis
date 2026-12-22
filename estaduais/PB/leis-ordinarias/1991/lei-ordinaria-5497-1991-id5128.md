@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica reconhecida de utilidade pública a Associação Comunitária dos Filhos e Amigos de Serraria de Cima, com sede e foro no município de Boqueirão-Pb.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua publicação.
+Art. 2º - Esta Lei entrará em vigor na data de sua publicação.
 
 Art. JQ - Revogam-se as disposições em contrário.
 

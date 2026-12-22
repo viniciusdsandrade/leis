@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo, decreta 
 
 **Art. 2º** - 0 Distrito de Vazante terá os mesmos limites do atual Distrito Policial.
 
-**Art. 38** - Fica criado igualmente, o Cartório do Registro Civil das Pessoas Naturais a instalar-se na séde do Distrito de Vazante.
+**Art. 3º** - Fica criado igualmente, o Cartório do Registro Civil das Pessoas Naturais a instalar-se na séde do Distrito de Vazante.
 
 **Art. 4º** - Esta lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba , 1962 73 da Proclamação da Re- em João Pessoa, 18 de janeiro de pública. 20n
 

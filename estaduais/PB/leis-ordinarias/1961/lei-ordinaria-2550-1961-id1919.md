@@ -21,8 +21,8 @@ LEI N. 2.550 da 8 de Novembro de 19 61 Autoriza o Govêrno do Estado a abrir um 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a abrir pe la Secretaria de Viação e Obras Públicas, um crédito especial de C$ 50.000,00 (cinquenta mil cruzeiros), destinado a auxil1ar a construção do prédio do Ginásio de Monteiro, na cidade de Montei ro, dêste Estado.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir pe la Secretaria de Viação e Obras Públicas, um crédito especial de C$ 50.000,00 (cinquenta mil cruzeiros), destinado a auxil1ar a construção do prédio do Ginásio de Monteiro, na cidade de Montei ro, dêste Estado.
 
-**Art. 22** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de forembro de 1961; 728 da Proclgumpção da República.
+**Art. 2º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de forembro de 1961; 728 da Proclgumpção da República.
 
 12 M

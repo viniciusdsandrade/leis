@@ -21,11 +21,11 @@ DE DE N° SETEMBRO 1990. DE Altera os Grupos III, IV, VI e VII dos Anexos I e II
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguin te Lei:
 
-**Art. 10** - Ficam alterados os Grupos III, IV, V, VI e VII dos Anexos I e II da Lei n° 049, de 31 de julho de 1985 e as Tabelas de Vencimentos do Anexo II da Lei nº 196, de 06 de janeiro de 1988, que passam a vigorar de acordo com estabelecido nos anexos I e II desta Lei, conforme abaixo discri minado: A - GRUPO III - Grupo Ocupacional de Ni vel Superior; B - GRUPO IV - Grupo Ocupacional de Ni vel Intermediário;
+**Art. 1º** - Ficam alterados os Grupos III, IV, V, VI e VII dos Anexos I e II da Lei n° 049, de 31 de julho de 1985 e as Tabelas de Vencimentos do Anexo II da Lei nº 196, de 06 de janeiro de 1988, que passam a vigorar de acordo com estabelecido nos anexos I e II desta Lei, conforme abaixo discri minado: A - GRUPO III - Grupo Ocupacional de Ni vel Superior; B - GRUPO IV - Grupo Ocupacional de Ni vel Intermediário;
 
 C - GRUPO V - Grupo Ocupacional de Ní vel Auxiliar.
 
-**Art. 20** - Os vencimentos dos grupos ocu III, IV e V tomam como parâmetro o vencimento básico pacionais do menor nível do Grupo de Direção e Assessoramento Superiores acrescido de 50% (cinquenta por cento) da gratificação (DAS-1) ,
+**Art. 2º** - Os vencimentos dos grupos ocu III, IV e V tomam como parâmetro o vencimento básico pacionais do menor nível do Grupo de Direção e Assessoramento Superiores acrescido de 50% (cinquenta por cento) da gratificação (DAS-1) ,
 
 ©fletal Fº 21320 2/ 24/0P/90 Pub/leado
 
@@ -37,11 +37,11 @@ GOVERNO DO ESTADO DE RONDONIA -2- GOVERNADORIA de representação, tendo como í
 
 **§ 29** - Os servidores mencionados no "ca put" deste artigo farão jus às progressões e ascensões funcionais previstas em lei, em consonância com o disposto no $ lo do art. 39 da Constituição Federal, observado seu regime jurídico.
 
-**Art. 49** - É devido aos integrantes dos Grupos Ocupacionais - Nível Superior - Código PJ-NS-302, Nível Médio Código PJ-NI-404, bem como aos servidores lotados e em exercício na Coordenadoria de Informatica, gratificação de 2/3 (dois terços) do vencimento, pela dedicação exclusiva.
+**Art. 4º** - É devido aos integrantes dos Grupos Ocupacionais - Nível Superior - Código PJ-NS-302, Nível Médio Código PJ-NI-404, bem como aos servidores lotados e em exercício na Coordenadoria de Informatica, gratificação de 2/3 (dois terços) do vencimento, pela dedicação exclusiva.
 
 **Art. 5º** - As Tabelas de Vencimentos constantes do Anexo II serão automaticamente atualizadas nas mes mas datas e nos mesmos percentuais adotados para os servidores do Poder Executivo do Estado. atuais
 
-**Art. 69** - O enquadramento dos servidores nas diversas categorias funcionais far-se-a na forma do Anexo I, dos Grupos III, IV e V desta Lei.
+**Art. 6º** - O enquadramento dos servidores nas diversas categorias funcionais far-se-a na forma do Anexo I, dos Grupos III, IV e V desta Lei.
 
 **Parágrafo único** - O de enquadramento que trata o presente artigo dar-se-á mediante ato normativo do /do Tribunal de Justiça do Estado de Rondônia, que Presidente re os critérios. gulamentara
 
@@ -49,9 +49,9 @@ GOVERNO DO ESTADO DE RONDÔNIA -3- GOVERNADORIA
 
 **Art. 7º** - As despesas decorrentes da aplicação desta Lei correrão por conta de dotação orçamentária própria, consignadas no Orçamento-Programa, suplementadas, se ne cessário, nos termos da legislação em vigor.
 
-**Art. 89** - Esta Lei entra em vigor na da ta de sua publicação, retroagindo seus efeitos financeiros a par tir de 10 de junho de 1990.
+**Art. 8º** - Esta Lei entra em vigor na da ta de sua publicação, retroagindo seus efeitos financeiros a par tir de 10 de junho de 1990.
 
-**Art. 99** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondô nia, em 20 de setembro de 1990, 1020 da República. JERÔNIMO GARCIA DE SANTANA Governador
+**Art. 9º** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondô nia, em 20 de setembro de 1990, 1020 da República. JERÔNIMO GARCIA DE SANTANA Governador
 
 ANEXO QUADRO DE PESSOAL DO PODER JUDICIÁRIO NIVEL SUPERIOR
 

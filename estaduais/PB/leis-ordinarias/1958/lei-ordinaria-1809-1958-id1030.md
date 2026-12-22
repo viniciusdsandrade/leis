@@ -19,8 +19,8 @@ ESTADO DA PARAÍBA ASSEMBLEIA LEGISLATI João Pessoa, Pl IFI N° 1.809, DE 3 DE 
 
 O Presidente da Assenbléia faz saber que o Poder Legislativo do Estado decreta e pronulga a seguinte Lei:
 
-**Art. 18** - Fica conccûida a d. Joaquina Freire de Sales, viúva do ex-Capitão da Polícia lillitar do Estado, João de Oliveir a Sales, a pensão de (; 800,00 (oitocentos cruzeiros) nonsais.
+**Art. 1º** - Fica conccûida a d. Joaquina Freire de Sales, viúva do ex-Capitão da Polícia lillitar do Estado, João de Oliveir a Sales, a pensão de (; 800,00 (oitocentos cruzeiros) nonsais.
 
-**Art. 28** - 4 despesa ora criada correrá por conta da de tação própria consignada no Orçamento do Ratado.
+**Art. 2º** - 4 despesa ora criada correrá por conta da de tação própria consignada no Orçamento do Ratado.
 
-**Art. 30** - A presente Le1 entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraiba, 3 de . Janeiro de 1958. PRESIDENTE lelovisana 18 SECRETÁRIO 28 SECRETARIO
+**Art. 3º** - A presente Le1 entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraiba, 3 de . Janeiro de 1958. PRESIDENTE lelovisana 18 SECRETÁRIO 28 SECRETARIO

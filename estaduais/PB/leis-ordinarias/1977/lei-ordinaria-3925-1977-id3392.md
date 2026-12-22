@@ -33,10 +33,10 @@ c) função gratificada;
 
 d) adicionais.
 
-**Art. 30** - As futuras revisões de proventos terão por base o valor global destes, sendo vedado tomar, separadamente, qualquer dos seus elementos integrantes, para efeito de cálculo.
+**Art. 3º** - As futuras revisões de proventos terão por base o valor global destes, sendo vedado tomar, separadamente, qualquer dos seus elementos integrantes, para efeito de cálculo.
 
-**Art. 40** - Para o atendimento das despesas decorren tes da aplicação da presente lei, fica o Poder Executivo autoriza atē do a abrir, no corrente exercício, crédito suplementar de Cr$ 3.400.000,00 (três milhoes e quatrocentos mil cruzeiros). sip conte
+**Art. 4º** - Para o atendimento das despesas decorren tes da aplicação da presente lei, fica o Poder Executivo autoriza atē do a abrir, no corrente exercício, crédito suplementar de Cr$ 3.400.000,00 (três milhoes e quatrocentos mil cruzeiros). sip conte
 
 2.
 
-**Art. 50** - Esta Lei entrará em vigor a partir de 19 de outubro de 1977, revogadas as disposições em contrário. João Palácio do Governo do Estado da Paraíba, em Pessoa, 14 de outubro de 1977; 899 da Proclamação da República. 2 3ch зашко інер
+**Art. 5º** - Esta Lei entrará em vigor a partir de 19 de outubro de 1977, revogadas as disposições em contrário. João Palácio do Governo do Estado da Paraíba, em Pessoa, 14 de outubro de 1977; 899 da Proclamação da República. 2 3ch зашко інер

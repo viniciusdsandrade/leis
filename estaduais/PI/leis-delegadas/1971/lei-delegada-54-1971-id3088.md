@@ -19,7 +19,7 @@ de 5 de Marco de 1979
 
 Usapão das atribuições que lhe são conferidas pela Resolução n° 90, de 02 de setembro de 1968, revigorada pela de ne 245/70, da Assembléia Legis-
 
-**Art. 12** - É fixado en mais 1 (hun) o número de cargos de Técnico Auxi- llar, Grupo 2 - Nivel 17, do uadro de Pessoal do Serviço Social do Estado - SERSE®
+**Art. 1º** - É fixado en mais 1 (hun) o número de cargos de Técnico Auxi- llar, Grupo 2 - Nivel 17, do uadro de Pessoal do Serviço Social do Estado - SERSE®
 
 **Art. 28** - Revogadas as disposições em contrário, a presente Lei-Delega
 

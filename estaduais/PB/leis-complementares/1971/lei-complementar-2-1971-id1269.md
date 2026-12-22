@@ -123,7 +123,7 @@ Art. 6e - O Govêrno Lunicipal é excrcido, em regine
 
 lei pelo período de quatro anos.
 
-**Art. 88** - As Câmaras Municipais serão constituidas de, no mínimo, 7 (sete) e, no máximo, 15 (quinze) vereadores, na proporcão de eleitorado do Município, observada a tabela abaixo: NÚMERO DE ELEITORES NUMERO CORRESPONDENTE DO MUNICÍPI DE VERIADORES Até 7.000
+**Art. 8º** - As Câmaras Municipais serão constituidas de, no mínimo, 7 (sete) e, no máximo, 15 (quinze) vereadores, na proporcão de eleitorado do Município, observada a tabela abaixo: NÚMERO DE ELEITORES NUMERO CORRESPONDENTE DO MUNICÍPI DE VERIADORES Até 7.000
 
 Até 10.00ął
 

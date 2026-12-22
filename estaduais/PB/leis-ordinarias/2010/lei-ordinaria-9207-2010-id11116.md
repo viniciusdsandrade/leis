@@ -27,7 +27,7 @@ Autoriza o Poder Executivo a estadualizar a rodovia que liga Alhalldra à PB-008
 
 o GOVERNADOR DO ESTADO DA PARAÍBA : Faço saber que o Poder Legislativo decreta c cu sanciono li seguinte Lei:
 
-**Art. 10** Fica o Poder Executivo autorizado a estadualizar a rodovia que liga Alhandra à PB-OOS, cruzand o os assentamentos da Fazenda Abiaí, com 10 Km de extensão.
+**Art. 1º** Fica o Poder Executivo autorizado a estadualizar a rodovia que liga Alhandra à PB-OOS, cruzand o os assentamentos da Fazenda Abiaí, com 10 Km de extensão.
 
 **Parágrafo único** - A manutenção, conservação e segurança da rodovia mencionada no caput des te artigo ficarão sob a responsabilidade do Departamento de Estradas de Rod agem do Estado da P araíba - DER- PB .
 

@@ -23,7 +23,7 @@ JULHO DE Ficam criados no Orçamento Geral do Estado de Rondônia, os Elemen tos
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA , faço saber que a Assembleia Legislativa decreta e eu sanciono a se guinte Lei:
 
-**Art. 19** - Ficam criados na Atividade 16.01.08.07.021.2.080 - Pagamento de Pessoal e Encargos Sociais do Estado, o Elemento de Despesa 3440.41 - Contribuições, no valor de Cr$ 3.730.148.923,00 (trêz bilhões, setecentos e trinta milhões, cen to e quarenta e oito mil e novecentos e vinte e três cruzeiros); na Atividade 16.01.08.07.021.2.016 - Manutenção dos Serviços Administra tivos da SEDUC, o Elemento de Despesa 3490.45 - Equalização de Pre ços, no valor de Cr$ 165.000.000,00 (cento e sessenta e cinco mi lhões de cruzeiros) e no Projeto 16.01.08.42.188.1.005 - Construção e Equipamentos de Unidades Escolares para o Ensino Fundamental, o Elemento de Despesa 4690.61 - Aquisição de Imóveis, no valor de Cr$ 20.000.000,00 (vinte milhões de cruzeiros); a serem aplicados inte gralmente nos municípios criados em 1992.
+**Art. 1º** - Ficam criados na Atividade 16.01.08.07.021.2.080 - Pagamento de Pessoal e Encargos Sociais do Estado, o Elemento de Despesa 3440.41 - Contribuições, no valor de Cr$ 3.730.148.923,00 (trêz bilhões, setecentos e trinta milhões, cen to e quarenta e oito mil e novecentos e vinte e três cruzeiros); na Atividade 16.01.08.07.021.2.016 - Manutenção dos Serviços Administra tivos da SEDUC, o Elemento de Despesa 3490.45 - Equalização de Pre ços, no valor de Cr$ 165.000.000,00 (cento e sessenta e cinco mi lhões de cruzeiros) e no Projeto 16.01.08.42.188.1.005 - Construção e Equipamentos de Unidades Escolares para o Ensino Fundamental, o Elemento de Despesa 4690.61 - Aquisição de Imóveis, no valor de Cr$ 20.000.000,00 (vinte milhões de cruzeiros); a serem aplicados inte gralmente nos municípios criados em 1992.
 
 **Art. 2º** - Para cumprimento do que trata o artigo 10, o Poder Executivo utilizará recursos provenien tes de remanejamento do Orçamento da Secretaria de Estado da Educa ção, das seguintes programações: Da Atividade 16.01.08.07.021.2 .080 - Pagamento de Pessoal e Encargos Sociais do Estado e do Elemento de Despesa 3190.11 - Vencimentos e Vantagens Fixas - Pessoal Civil, no valor de Cr$ 3,730.148.923,00 (três bilhões, setecentos e trinta
 
@@ -35,4 +35,4 @@ milhões, cento e quarenta e oito mil e novecentos e vinte e três cruzeiros); D
 
 **Art. 3º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 49** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Ron de 1992, 1049 da República. donia, em julho 08 de OSWALDO PIANA FILHO Governador
+**Art. 4º** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Ron de 1992, 1049 da República. donia, em julho 08 de OSWALDO PIANA FILHO Governador

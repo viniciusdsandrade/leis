@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 18428/1994 Nor
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/27742"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Lei%207479.pdf"
 sha256_fonte: "a162882e1ee66e008e3ecf5d8ae705d21784d6cad9adc6893f96fff80fa2b28b"
-sha256_texto: "a668ca6c304083f95ac9c1b72cea61d4de63b9cd093acbd9200694acec91f30d"
+sha256_texto: "c53cc4f7e5f61c696bee2c9513bda604e862400bc40ed472ff4756d3f5d3f015"
 baixado_em: "2026-12-22"
 ---
 
@@ -28,7 +28,7 @@ O PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovo
 
 **Art. 1 º** O Executivo Munic ipal encaminhará ao Legislati vo, até 30 de setembro do corrente ano, projetos de leis dos orçamentos anuais previstos no artigo 117 da Lei Orgânica do Municlpio de Porto Alegre, observando o disposto no arti go 118, do mesmo dip~oma legal.
 
-**Art. 22** - Os projetos de leis dos orçamentos deverão ser votados pela Câmara Municipal até 30 de novembro de 1994 e encaminhados para sanção até 10 de dezembro do corrente
+**Art. 2º** - Os projetos de leis dos orçamentos deverão ser votados pela Câmara Municipal até 30 de novembro de 1994 e encaminhados para sanção até 10 de dezembro do corrente
 
 prazo para a deliberação prevista no "caput", o projeto sera colocado na Ordem do Dia da Sessão imediata, sobrestadas as demais proposições, até sua votação final.
 

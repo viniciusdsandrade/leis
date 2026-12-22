@@ -21,7 +21,7 @@ LEI N. 250 de 9 de DEZEMBRO de 1948 Classifica as Coletorias Es taduais, cria fu
 
 O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 10** - As Coletorias Estaduais são de 1ª,2ª, 3ª e 4a classes, de acôrdo com as cifras orçamentárias da arrecadação, apuradas durante dois exercícios consecutivos, pela forma seguinte :
+**Art. 1º** - As Coletorias Estaduais são de 1ª,2ª, 3ª e 4a classes, de acôrdo com as cifras orçamentárias da arrecadação, apuradas durante dois exercícios consecutivos, pela forma seguinte :
 
 a) la classe - arrecadação anual superior a ₩$ 1.500.000,00;
 
@@ -31,7 +31,7 @@ c) 3ª classe - arrecadação anual de mais de $ 500.000,00 até $ 1.000.000,00;
 
 d) 4a classe - arrecadação anual até .....f 500.000,00.
 
-**Art. 22** - Bienalmente, dentro dos dois primeiros meses do exercício, será fixada, por decreto do Govêrno, a nova classificação das Coletorias Estaduais, tendo em vig ta a arrēcadação efetuada nos dois exercícios anteriores .
+**Art. 2º** - Bienalmente, dentro dos dois primeiros meses do exercício, será fixada, por decreto do Govêrno, a nova classificação das Coletorias Estaduais, tendo em vig ta a arrēcadação efetuada nos dois exercícios anteriores .
 
 **Parágrafo único** - A primeira classificação das
 
@@ -39,7 +39,7 @@ Publicado no dia 12 de dezembro corrente no DI- ÁRIO OFICIAL. Secretaria de Gov
 
 - 2 - Coletorlas Estaduais, feita na forma desta lei, terá sua g portunidade nos meses de janeiro a fevereiro de 1949 e vigorará até o exercício de 1950, inclusive.
 
-**Art. 30** - Haverá unidade de tesouraria nos órgãos da administração estadual.
+**Art. 3º** - Haverá unidade de tesouraria nos órgãos da administração estadual.
 
 **§ 12** - As rendas de qualquer natureza pertencentes ao Estado, serão, em cada município, recolhidas Recebedoria ou Coletoria Estadual respectiva.
 
@@ -47,19 +47,19 @@ Publicado no dia 12 de dezembro corrente no DI- ÁRIO OFICIAL. Secretaria de Gov
 
 **§ 30** - As rendas dos serviços industriais serão arrecadadas pelas respectivas tesourarias e recolhidas, nos prasos regulamentares, até o máximo de trinta dias, à Tesouraria da Recebedoria de Joao Pessoa.
 
-**Art. 49** - E' criada a Estação Fiscal de Alhan dra, órgão integrante da Recebedoria de João Pessoa, com - preendendo a circunscrição da Coletoria Estadual de Pitim- bú, ora extinta. Parágrafo unico - A Estação Fiscal de Alhan - ara terá um chefe e un escrivão e funcionará como repartição arrecadadora, com a mesma finalidade e competência a- tribuidas às Coletorias Estaduais, ficando, porém, diretamente subordinada à Recebedoria de João Pessoa, para efeito de recolhimento das rendas arrecadadas.
+**Art. 4º** - E' criada a Estação Fiscal de Alhan dra, órgão integrante da Recebedoria de João Pessoa, com - preendendo a circunscrição da Coletoria Estadual de Pitim- bú, ora extinta. Parágrafo unico - A Estação Fiscal de Alhan - ara terá um chefe e un escrivão e funcionará como repartição arrecadadora, com a mesma finalidade e competência a- tribuidas às Coletorias Estaduais, ficando, porém, diretamente subordinada à Recebedoria de João Pessoa, para efeito de recolhimento das rendas arrecadadas.
 
 **Art. 5º** - Os saldos mensais das Recebedori as e Coletorias Estaduais serão, na forma regimental, recolhi das à Tesouraria Geral do Departamento da Fazenda.
 
 - 3 -
 
-**Art. 69** - As Coletorias Estaduais de 1ª e 2ª classes terão uma tesouraria, provida por funcionário designado para a respectiva função gratificada.
+**Art. 6º** - As Coletorias Estaduais de 1ª e 2ª classes terão uma tesouraria, provida por funcionário designado para a respectiva função gratificada.
 
-**Art. 72** - São criadas as funções gratifica - das de Coletor e de Escrivão de Coletorias Estaduais de 1ª, 2ª, 3ª e 4ª classes; a de Tesoureiro de Coletorias de la e 2ª classes e a de Chefe e Escrivão de Estação Fiscal, em número correspondente ao das respectivas Coletorias Es taduais, segundo a classificação feita na forma do artigo 28.
+**Art. 7º** - São criadas as funções gratifica - das de Coletor e de Escrivão de Coletorias Estaduais de 1ª, 2ª, 3ª e 4ª classes; a de Tesoureiro de Coletorias de la e 2ª classes e a de Chefe e Escrivão de Estação Fiscal, em número correspondente ao das respectivas Coletorias Es taduais, segundo a classificação feita na forma do artigo 28.
 
 **Parágrafo único** - Com a elevação ou rebaixamento de classe das Coletorias Estaduais, ficam automaticamente modificadas, e ajustadas à nova classificação, as funções gratificadas dos respectivos Coletores e Escri - vaes, e criadas, modificadas ou extintas as de Tespureiro.
 
-**Art. 82** - As funções gratificadas de Coletor e de Escrivão de 1ª, 2ª, 3ª e 4a classes e as de Tespurei ro de Coletorias de lª e 2ª classes terão a seguinte clas sificação :
+**Art. 8º** - As funções gratificadas de Coletor e de Escrivão de 1ª, 2ª, 3ª e 4a classes e as de Tespurei ro de Coletorias de lª e 2ª classes terão a seguinte clas sificação :
 
 I - PARTE FIXA 4ª classe- 3ª classe 2ª classe Função 1ª classe 100,00 130,00 160,00 200,00 Coletor..... 60,00 90,00 120,00 160,00 Escrivão ... 200,00 250,00 Tesoureiro • PARTE VARIAVEL
 

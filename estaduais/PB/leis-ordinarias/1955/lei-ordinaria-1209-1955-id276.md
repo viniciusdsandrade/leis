@@ -19,6 +19,6 @@ ESTADO DA PARAÍBA ASSEMBLEIA LEGISLATIVA João Pessoa, P. B. MEI K1 L209, RE 23
 
 O Presidente da Assembléia fas saber que o Poder Legialativo do Estado decreta e promulga a seguinte Lais
 
-**Art. 18** - Fica concedida uma subranção anual de (8 36.000,00 (trinta o seis n11 crusolros) à dociedado de Modied na • Cirurgia de Paraiba.
+**Art. 1º** - Fica concedida uma subranção anual de (8 36.000,00 (trinta o seis n11 crusolros) à dociedado de Modied na • Cirurgia de Paraiba.
 
-**Art. 20** - Para ocorrer às despesas com a presente Jei, fica o Poder Executivo autorizado a abrir o necessário crédito, rovogadas as disposições en contrário. Paço de Assembléia Legislativa do Estado da Paraiba, em 13 de Abril de 1955. PRESIDENTS Eduard Merenci 28 0 (Publicado no DIÁRIO BA ASSEMBLÉIA de 15/ABRIL/1955)
+**Art. 2º** - Para ocorrer às despesas com a presente Jei, fica o Poder Executivo autorizado a abrir o necessário crédito, rovogadas as disposições en contrário. Paço de Assembléia Legislativa do Estado da Paraiba, em 13 de Abril de 1955. PRESIDENTS Eduard Merenci 28 0 (Publicado no DIÁRIO BA ASSEMBLÉIA de 15/ABRIL/1955)

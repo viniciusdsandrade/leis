@@ -19,7 +19,7 @@ GOVÊRNO DA PARAÍBA LEl N.2.451 de 12 de Outubro de 19 61 Concede auxílio ao S
 
 O Governador do Estado da Paraíba: raço saber que o Poder Legislativo decreta e eu sanciono a seguinto Lei:
 
-**Art. 19** - Fica concedido ao Serviço de Enfermagem Cruz Branco Amare la, de Campina Grande, o auxilio de trezentos e sessenta mil cruzeiros (C$ ..... 360.000,00), destinado a atender a cinquenta por cento da despesa com a aquisi - ção de uma viatura para os serviços de assistência médica, naquele município, a cargo do mesmo serviço.
+**Art. 1º** - Fica concedido ao Serviço de Enfermagem Cruz Branco Amare la, de Campina Grande, o auxilio de trezentos e sessenta mil cruzeiros (C$ ..... 360.000,00), destinado a atender a cinquenta por cento da despesa com a aquisi - ção de uma viatura para os serviços de assistência médica, naquele município, a cargo do mesmo serviço.
 
 **Art. 2º** - Fica autorizado o Poder Executivo a abrir à Secretaria de Saúde e Assistência Social, o crédito especial de trezentos e sessenta mil cru - zeiros (Q$ 360.000,00), para cumprimento do disposto no artigo precedente.
 

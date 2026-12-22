@@ -23,7 +23,7 @@ LEI N° 445 DEZEMBRO DE 1992. Estima a Receita e fixa a Despesa do Estado de Ron
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembleia Legislativa decreta e eu sanciono a se guinte Lei:
 
-**Art. 19** - Esta Lei estima a Receita e fixa a Despesa do Estado de Rondônia para o Exercício de 1993,com preendendo:
+**Art. 1º** - Esta Lei estima a Receita e fixa a Despesa do Estado de Rondônia para o Exercício de 1993,com preendendo:
 
 I - O Orçamento Fiscal;
 
@@ -31,7 +31,7 @@ II - O Orçamento da Seguridade Social;
 
 III - O Orçamento de Investimento das Empresas.
 
-**Art. 29** - Nos Orçamentos Fiscal e da Seguridade Social a Receita Total é estimada e a Despesa Total fixa da em valores iguais a Cr$ 2.091.337.599.000,00 (dois trilhões, no venta e um bilhões, trezentos e trinta e sete milhões e quinhentos e noventa e nove mil cruzeiros).
+**Art. 2º** - Nos Orçamentos Fiscal e da Seguridade Social a Receita Total é estimada e a Despesa Total fixa da em valores iguais a Cr$ 2.091.337.599.000,00 (dois trilhões, no venta e um bilhões, trezentos e trinta e sete milhões e quinhentos e noventa e nove mil cruzeiros).
 
 **Art. 3º** - A Receita será arrecadada nos termos da legislação vigente e das especificações constantes dos quadros integrantes deste orçamento, observado o seguinte desdobra mento: Em Cr$ 1.000,00 1.936.623.392
 
@@ -45,7 +45,7 @@ RECEITA TRIBUTÁRIA 767.567.664 RECEITA PATRIMONIAL 21.013.000 RECEITA AGROPECU�
 
 II - RECEITA DOS ÓRGÃOS DA ADMINISTRAÇÃO INDIRETA 154.714.207 (RECEITAS PROPRIAS) RECEITA TOTAL 2.091.337.599
 
-**Art. 49** - A Despesa Total, no mesmo valor da Receita Total, é fixada em Cr$ 2.091.337.599.000,00 (dois trilhões, noventa e um bilhões, trezentos e trinta e sete milhões e quinhentos e noventa e nove mil cruzeiros), assim desdobrada:
+**Art. 4º** - A Despesa Total, no mesmo valor da Receita Total, é fixada em Cr$ 2.091.337.599.000,00 (dois trilhões, noventa e um bilhões, trezentos e trinta e sete milhões e quinhentos e noventa e nove mil cruzeiros), assim desdobrada:
 
 I - no Orçamento Fiscal, em Cr$..... 1.815.421.994.000,00 (hum trilhão, oitocentos e quinze bilhões, qua trocentos e vinte e um milhões, novecentos e noventa e quatro mil cruzeiros) ;
 

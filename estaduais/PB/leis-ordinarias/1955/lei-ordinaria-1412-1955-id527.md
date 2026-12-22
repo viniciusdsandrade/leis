@@ -21,7 +21,7 @@ LEI N. 1.4112, de 26 de de 1955 dezembro Modifica a Lei 320, de 8 de Janeiro de 
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - O art. 86, da Le1 n° 320, de 8 de Janeiro de 1949, passa a ter a seguinte redação: "Art. 86 - Conselho de Educação, cuja organização dos trabalhos será maté - ria do seu Regimento Interno e do Regulamento da Instrução é um órgão consultivo do Govêrno, em matéria de educação, e tem por fim esclarecer a administração, julgar processos administrativos, classificar professores para efeito de nomeação e promoção, dar pareceres sôbre livros didáticos, programas etc., propondo, quan do consultado ou espontâneamente, todas as medidas que julgar ne cessárias no ponto de vista administrativo, como no ponto de vis ta técnico, e compor-se-á:
+**Art. 1º** - O art. 86, da Le1 n° 320, de 8 de Janeiro de 1949, passa a ter a seguinte redação: "Art. 86 - Conselho de Educação, cuja organização dos trabalhos será maté - ria do seu Regimento Interno e do Regulamento da Instrução é um órgão consultivo do Govêrno, em matéria de educação, e tem por fim esclarecer a administração, julgar processos administrativos, classificar professores para efeito de nomeação e promoção, dar pareceres sôbre livros didáticos, programas etc., propondo, quan do consultado ou espontâneamente, todas as medidas que julgar ne cessárias no ponto de vista administrativo, como no ponto de vis ta técnico, e compor-se-á:
 
 a) Do Secretário de Educação que será o seu Presidente;
 

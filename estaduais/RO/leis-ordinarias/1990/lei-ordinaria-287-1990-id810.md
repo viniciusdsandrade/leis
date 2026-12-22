@@ -13,13 +13,15 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 287, de 15 de junho de 1990
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI NQ 287 , DE 15 DE JUNHO DE 1990.
 
 Proibe fumar em recintos pú blicos fechados que menciona e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço sa ber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei,
 
-Art. 1Q - Fica proibido fumar em recintos pú blicos fechados do Estado de Rondônia, onde haja, obrigatoriamente, o trânsito, ou permanência de pessoas, assim consideradas, entre outras, os seguintes:
+Art. 1º - Fica proibido fumar em recintos pú blicos fechados do Estado de Rondônia, onde haja, obrigatoriamente, o trânsito, ou permanência de pessoas, assim consideradas, entre outras, os seguintes:
 
 a) - os auditórios, salas de conferências e de convenções;
 
@@ -33,9 +35,9 @@ e) - os ônibus em geral, táxis e ambulâncias;
 
 f) - os elevadores de prédios públicos, resi\_ denciais, comerciais e industriais.
 
-Art. 2Q - Em locais vulneráveis a incêndios, especialmente, depósito de inflamáveis, postos de combustíveis, ga ragens, estacionamentos de veículos, depósitos de materiais de fã cil combustão, o ato (Je-^fumar é terminantemente proibido em qual^ quer parte do re^i]
+Art. 2º - Em locais vulneráveis a incêndios, especialmente, depósito de inflamáveis, postos de combustíveis, ga ragens, estacionamentos de veículos, depósitos de materiais de fã cil combustão, o ato (Je-^fumar é terminantemente proibido em qual^ quer parte do re^i]
 
-Art. 3Q - Em todos os locais abrangidos pela presente Lei, e/pbrigatória a afixação de aviso proibitivo do ato
+Art. 3º - Em todos os locais abrangidos pela presente Lei, e/pbrigatória a afixação de aviso proibitivo do ato
 
 o
 
@@ -43,9 +45,9 @@ o
 
 de fumar.
 
-**Art. 49** - Nos recintos públicos, de que trata o art. 1°, serão reservados espaços próprios, desde que abertos e ventilados, destinados aos fumantes.
+**Art. 4º** - Nos recintos públicos, de que trata o art. 1°, serão reservados espaços próprios, desde que abertos e ventilados, destinados aos fumantes.
 
-**Art. 59** - Os infratores, ao disposto nesta
+**Art. 5º** - Os infratores, ao disposto nesta
 
 Lei, ficam sujeitos às seguintes penalidades:
 

@@ -23,11 +23,11 @@ Reconhece de Utilidade Pública o Sindicato dos Corretores de Imóveis do Estado
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de Utilidade Pública o Sindi cato dos Corretores de Imóveis do Estado da Paraíba, com sede nesta Capital.
+**Art. 1º** - Fica reconhecida de Utilidade Pública o Sindi cato dos Corretores de Imóveis do Estado da Paraíba, com sede nesta Capital.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
 
-**Art. 39** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 PALÂCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de janeiro de 1990; 1029 da Proclamação da República.
 

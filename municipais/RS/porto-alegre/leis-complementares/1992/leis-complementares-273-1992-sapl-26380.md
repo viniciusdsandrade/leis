@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 101/1992 Norma
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/26380"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/lc%20273.pdf"
 sha256_fonte: "ef8df45ead95d916f868e2c37ecbc06a580422a1d099745beb59891e221795be"
-sha256_texto: "756e9ee57e302bc003331f5f1188bb4564bd8a9d554be7411b1d12aa9b7b3c67"
+sha256_texto: "486abc09b569bebad14462e08437c4ec4f1b71a2410c5194ef330f348d577d77"
 baixado_em: "2026-12-07"
 ---
 
@@ -49,7 +49,7 @@ PLCL Nº 18/91 -2-
 
 **Art. 3º.** Compete ao Executivo Municipal identificar as atividades consideradas serviços de curto prazo, promovendo a devida regulamentação do äreas de atuação, em prazo não superior a cento e programa, especificadas as vinte dias.
 
-**Art. 49.** Fica o Executivo Municipal autorizado a abrir, no orçamento vigente, os créditos especiais correspondentes para atender às despesas decorrentes da presente Lei Complementar. O orçamento do Município, a partir do próximo exercício,
+**Art. 4º.** Fica o Executivo Municipal autorizado a abrir, no orçamento vigente, os créditos especiais correspondentes para atender às despesas decorrentes da presente Lei Complementar. O orçamento do Município, a partir do próximo exercício,
 
 **Art. 5°.** a dotação orçamentária própria ao atendimento da presente Lei deverá conter ...• Hammy
 

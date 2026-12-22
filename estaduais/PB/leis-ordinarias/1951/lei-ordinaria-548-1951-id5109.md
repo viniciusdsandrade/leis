@@ -21,8 +21,8 @@ LEI N. 548 de 14 de setembro de 19 51 Abre, pela Secretaria do Inte- r1or e Segu
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica aberto à Secretaria do Inte rior e Segurança Pública, o crédito especial de quarenta • seis mil, quinhentos e sessenta e oito cruzeiros e vinte cen tavos (@$ 46.568,20 ), para pagamento de salários aos peni - tenciários que trabalham na Colônia Penal de Mangabeira, durante o corrente exercieio.
+**Art. 1º** - Fica aberto à Secretaria do Inte rior e Segurança Pública, o crédito especial de quarenta • seis mil, quinhentos e sessenta e oito cruzeiros e vinte cen tavos (@$ 46.568,20 ), para pagamento de salários aos peni - tenciários que trabalham na Colônia Penal de Mangabeira, durante o corrente exercieio.
 
-**Art. 29** - Revogam-se as disposições em con trário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 1l de setembro de 1 951; 630 da Proclamação da Republica.
+**Art. 2º** - Revogam-se as disposições em con trário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 1l de setembro de 1 951; 630 da Proclamação da Republica.
 
 Publicada no DIARIO OFICIAL de 16 do corrente. SECROTARIA DO GOVERNO, 17-Setembro-1951

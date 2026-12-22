@@ -21,6 +21,6 @@ LEI N.° 2.956 , de 13 de dezembro de 1962 Autoriza o Govêrno do Estado a conce
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a a brir o crédito especial de C$ 500.000,00 (quinhentos mil cruzei - ros), com o objetivo de conceder auxílio à Escola Comercial "João Ursulo", de Pedras de Fôgo, para conclusão de sua séde própria.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a a brir o crédito especial de C$ 500.000,00 (quinhentos mil cruzei - ros), com o objetivo de conceder auxílio à Escola Comercial "João Ursulo", de Pedras de Fôgo, para conclusão de sua séde própria.
 
 Art. 2e - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo de #stado da Paraiba, em João Pessoa, 13 de Dezembro de 1962; 74º da Proclamaçao da República.

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA de LE N. 1.836 de 23 de 1958 agosto Reconhece de utilidade pú blica o Clube dos Telegrafistas do Brasil, Secçao da Paraíba, e • credito autoriza a abertura de especial. • Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica reconhecido de utilidade publica o Clube dos Telegrafistas do Brasil, Secção da Paraíba, sediado nesta Capital.
+**Art. 1º** - Fica reconhecido de utilidade publica o Clube dos Telegrafistas do Brasil, Secção da Paraíba, sediado nesta Capital.
 
 **Art. 2º** - É o Govêrno do Estado autorizado a abrir, com vigência em dois exercícios, um crédito especial, até a importância de (} 200.000,00 (duzentos mil cruzeiros), destinado a auxiliar o Clube dos Telegrafistas do Brasil, Secção da Paraíba, na construção de sua séde social.
 

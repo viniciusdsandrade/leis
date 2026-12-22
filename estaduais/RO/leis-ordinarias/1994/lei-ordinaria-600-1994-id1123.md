@@ -13,13 +13,15 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 600, de 21 de dezembro de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 600 , DE 21 DE DEZEMBRO DE 1994.
 
 Estima a Receita e fixa a Despesa do Estado de Rondônia para o exer cício de 1995.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço sa ber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-Art. 1Q - Esta Lei estima a Receita e fixa a
+Art. 1º - Esta Lei estima a Receita e fixa a
 
 •-"Despesa do Estado de Rondônia para o exercício financeiro de 1995, com \*mrJl "preendendo:
 
@@ -83,9 +85,9 @@ DA ADMINISTRAÇÃO INDIRETA QUE NÃO RECEBEM TRANSFERÊNCIAS DO \ 20.200.000 TES
 
 TOTAL GERAL DA RECEITA 464.600.000
 
-Art. 4Q - A Despesa Geral do Estado de Ron dônia para o exercício econômico-financeiro de 1995 é fixada, a preços correntes de junho de 1994, em R$ 464.600.000,00 (quatrocentos e sessen ta e quatro milhões e seiscentos mil reais), observado o disposto no ar tigo 8° da Lei de Diretrizes Orçamentárias-LDO (Lei nQ 581, de 06 de ju lho de 1994) e será executada de conformidade com as tabelas anexas (Programa de Trabalho e Natureza da Despesa), que integram esta Lei.
+Art. 4º - A Despesa Geral do Estado de Ron dônia para o exercício econômico-financeiro de 1995 é fixada, a preços correntes de junho de 1994, em R$ 464.600.000,00 (quatrocentos e sessen ta e quatro milhões e seiscentos mil reais), observado o disposto no ar tigo 8° da Lei de Diretrizes Orçamentárias-LDO (Lei nQ 581, de 06 de ju lho de 1994) e será executada de conformidade com as tabelas anexas (Programa de Trabalho e Natureza da Despesa), que integram esta Lei.
 
-Art. 5Q - Em observância ao artigo 1Q des\_ ta Lei, a Despesa ai do Estado está desdobrada nos Orçamentos:
+Art. 5º - Em observância ao artigo 1Q des\_ ta Lei, a Despesa ai do Estado está desdobrada nos Orçamentos:
 
 I - Fiscal, com R$ 373.628.443,00 (trezen
 
@@ -95,7 +97,7 @@ II - da Seguridade Social, com R$ 51.376.5 57,00 (cinqüenta e um milhões, trez
 
 III - de Investimentos das Empresas Públicas e das Sociedades de Economia Mista, com R$ 39.595.000,00 (trinta e nove milhões, quinhentos e noventa e cinco mil reais).
 
-**Art. 69** - A despesa do conjunto que compõe os orçamentos obervados no Artigo 59 desta Lei, apresenta o seguinte des\_ dobramento:
+**Art. 6º** - A despesa do conjunto que compõe os orçamentos obervados no Artigo 59 desta Lei, apresenta o seguinte des\_ dobramento:
 
 (EM R$ 1,00)
 
@@ -115,7 +117,7 @@ DAS EMPRESAS (recursos próprios) 70.672.000
 
 nomia Mista 39.595.000
 
-**Art. 79** - A Despesa, no montante de R$ 464.600.000,00 (quatrocentos e sessenta e quatro milhões e seiscentos mil reais), será reaii dada segundo as discriminações constantes dos de monstrativos que intdVi-W esta Lei e do anexo que a acompanha, apresen tando detalhamento porvfunções, programas, subprogramas, órgãos, unida des, projetos, atividades e categorias econômicas, compostos por poderes e órgãos da seguinte fornta^: (EM R$ 1,00)
+**Art. 7º** - A Despesa, no montante de R$ 464.600.000,00 (quatrocentos e sessenta e quatro milhões e seiscentos mil reais), será reaii dada segundo as discriminações constantes dos de monstrativos que intdVi-W esta Lei e do anexo que a acompanha, apresen tando detalhamento porvfunções, programas, subprogramas, órgãos, unida des, projetos, atividades e categorias econômicas, compostos por poderes e órgãos da seguinte fornta^: (EM R$ 1,00)
 
 04.
 
@@ -263,7 +265,7 @@ TO?AL\_ \_\_GERAL \T 464.600.000 393.928.000 70.672.000
 
 Executivo corrigirá os valores constantes desta Lei, após sua sanção, através da incorporação da inflação ocorrida no período de julho a dezem bro de 1994.
 
-Art. 9Q - Em cumprimento ao parágrafo único do Artigo 10 da Lei de Diretrizes Orçamentárias (Lei nQ 581, de 06 de ju lho de 1994), durante o exercício econômico-financeiro de 1995, o saldo do Orçamento-Programa Anual será corrigido no início de cada trimestre pela espectativa da inflação medida pelo índice Geral de Preços - Disponi\_ bilidade Interna ou por outro que venha substituí-lo.
+Art. 9º - Em cumprimento ao parágrafo único do Artigo 10 da Lei de Diretrizes Orçamentárias (Lei nQ 581, de 06 de ju lho de 1994), durante o exercício econômico-financeiro de 1995, o saldo do Orçamento-Programa Anual será corrigido no início de cada trimestre pela espectativa da inflação medida pelo índice Geral de Preços - Disponi\_ bilidade Interna ou por outro que venha substituí-lo.
 
 .^ Art. 10 - No curso da execução orçamentária, e com fulcro no parágrafo 10 do Artigo 32 da Lei de Diretrizes Orçamenta rias (Lei nQ 581, de 06 de julho de 1994), o Poder Executivo fica autori zado a realizar operações de crédito internas por antecipação de receita, até o limite de 10% (dez por cento) do Orçamento do Tesouro Estadual.
 

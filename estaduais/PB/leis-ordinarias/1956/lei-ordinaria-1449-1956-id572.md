@@ -19,8 +19,8 @@ LEI N° 1.449, DE 19 DE MARÇO DE 1956 Concede auxílio ao Hos "Maria ital e Mas
 
 O Presidente da Assembléia fas saber que o Poder Legia lativo do Estado deereta • promulga a seguinte Lair
 
-**Art. 18** - É concedido ao Hospital e Maternidade ạMaria Júlia Maranhãoi, de cidade de Ararima, o auxilio de $ 450.000,00 (quatrocentos e oinquenta mil cruseiros), para e construção do sou edifí - 610.
+**Art. 1º** - É concedido ao Hospital e Maternidade ạMaria Júlia Maranhãoi, de cidade de Ararima, o auxilio de $ 450.000,00 (quatrocentos e oinquenta mil cruseiros), para e construção do sou edifí - 610.
 
-**Art. 28** - É o Chefe do Executivo autorisado a abrir o crédito especial necessário ao cumprimento de presente lei, con vigência en três (3) exercioios.
+**Art. 2º** - É o Chefe do Executivo autorisado a abrir o crédito especial necessário ao cumprimento de presente lei, con vigência en três (3) exercioios.
 
-**Art. 39** - Esta Lel entrará en vigor na date de sua I blicação, revogadas as disposições en contrário. Pago da Assembléla Legislativa do Batado da Paralba, en João Pessoa, 19 de março de 1956. Ramin Ferman ba PRESIDENIE • ACeRETÁRI veia Aderia de Dereido (PUBLICADA NO DIARIO DO PODER LEGISLATIVO DE 21-MARÇO-1956).
+**Art. 3º** - Esta Lel entrará en vigor na date de sua I blicação, revogadas as disposições en contrário. Pago da Assembléla Legislativa do Batado da Paralba, en João Pessoa, 19 de março de 1956. Ramin Ferman ba PRESIDENIE • ACeRETÁRI veia Aderia de Dereido (PUBLICADA NO DIARIO DO PODER LEGISLATIVO DE 21-MARÇO-1956).

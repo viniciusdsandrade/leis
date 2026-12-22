@@ -25,7 +25,7 @@ b) TROPA; O COMMANDO GERAL é constituido: Estado-Maior, Companhia Extra-numerar
 
 **§ 30** — O Esquadrão de Cavallaria é constituido de um pelotão.
 
-**Art. 20°** - O pessoal excedente deverá ser aproveitado no preenchimento das vagas que se derem no quadro geral, podendo constituir um quadro de delegados e sub-delegados.
+**Art. 2º** - O pessoal excedente deverá ser aproveitado no preenchimento das vagas que se derem no quadro geral, podendo constituir um quadro de delegados e sub-delegados.
 
 **Art. 3.º** - Fica fixada em 35000 a elapa das praças.
 

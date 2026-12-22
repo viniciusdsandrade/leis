@@ -19,6 +19,6 @@ ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA João Pessoa, Pb. IEI N$ 1.582, DE 7 DE
 
 O Presidente da Assembléia faz saber que o Poder legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a conce der a d. Teresa da Costa Serpa, viúva do ex-sargento reformado da Pe lícia !!1l1tar do katado, José Salustiano Serpa, a pensão mensal de C: 600,00 (seiscentos cruzeiros).
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conce der a d. Teresa da Costa Serpa, viúva do ex-sargento reformado da Pe lícia !!1l1tar do katado, José Salustiano Serpa, a pensão mensal de C: 600,00 (seiscentos cruzeiros).
 
-**Art. 28** - A presente Lei entrará en vigor a partir da sua publicação, revogadas as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraiba , 7 de Novembro de 1956. A his frenaus de Dota PRESIDENTE SECRETÁRIO Eduardencia 28 SECRETÁRIO
+**Art. 2º** - A presente Lei entrará en vigor a partir da sua publicação, revogadas as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraiba , 7 de Novembro de 1956. A his frenaus de Dota PRESIDENTE SECRETÁRIO Eduardencia 28 SECRETÁRIO

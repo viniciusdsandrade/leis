@@ -21,7 +21,7 @@ LEI N. 1.076, de 12 de novembro Abre, Secretaria das Finan o credito especial de
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica aberto, pela Secretaria das F1 nanças, o crédito especial de 0$ 96.000,00 (noventa e seis mil cru zeiros), destinado a cobrir o total da despesa com o fornecimento de gêneros alimentícios à "Casa do Estudante da Paraíba", pela fir ma M. Franco & Cia. Itda., desta praça.
+**Art. 1º** - Fica aberto, pela Secretaria das F1 nanças, o crédito especial de 0$ 96.000,00 (noventa e seis mil cru zeiros), destinado a cobrir o total da despesa com o fornecimento de gêneros alimentícios à "Casa do Estudante da Paraíba", pela fir ma M. Franco & Cia. Itda., desta praça.
 
 Art. 2ª - O crédito aberto pela presente Lei terá a vigência de dois (2) exercícios, revogadas as disposições em contrário. Palacio do Govêrno do Estado da Paraíha em João Pessoa, 12 de novembro de 1954; 662 da Proclamação da República.
 

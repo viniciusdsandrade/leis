@@ -19,6 +19,6 @@ GOVÊRNO DA PARAIBA LIl N. 2.379 de 23 de Setembro de 19 61 Autoriza concessão 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Lei:
 
-**Art. 12** - Fica autorizado o Govêrno do Estado a conce der a subvenção anual de 0$ 12.000,00 (doze mil cruzeiros) ao Sabugi Clube, de São Mamede, abrindo para êsse fim, no corrente exercicio financeiro, na Secretaria da Educação e Cultura, crédito especial relativo àquela importância.
+**Art. 1º** - Fica autorizado o Govêrno do Estado a conce der a subvenção anual de 0$ 12.000,00 (doze mil cruzeiros) ao Sabugi Clube, de São Mamede, abrindo para êsse fim, no corrente exercicio financeiro, na Secretaria da Educação e Cultura, crédito especial relativo àquela importância.
 
-**Art. 28** - O pagamento da mencionada quantia, far-se-a mediante prova do registro de pessoa jurídica de direito pi vado beneficiado nesta lei, revogadas as disposições contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de Setembro de 19611 721 da Proclamação da Repú - blica. MILL/•
+**Art. 2º** - O pagamento da mencionada quantia, far-se-a mediante prova do registro de pessoa jurídica de direito pi vado beneficiado nesta lei, revogadas as disposições contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de Setembro de 19611 721 da Proclamação da Repú - blica. MILL/•

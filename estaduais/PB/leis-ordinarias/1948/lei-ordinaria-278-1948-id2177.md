@@ -21,7 +21,7 @@ LEI N. 278, de 15 de DEZEMBRO de 194 8 Abre o crédito especial de $ 1.000.000,0
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 18** - Fica o Governo do Estado autorizado a abrir, no corrente exercício, o crédito especial de um mi lhão de cruzeiros ($ 1.000.000,00), destinado às despesas iniciais com o serviço de abastecimento dagua da cidade de Guarabira.
+**Art. 1º** - Fica o Governo do Estado autorizado a abrir, no corrente exercício, o crédito especial de um mi lhão de cruzeiros ($ 1.000.000,00), destinado às despesas iniciais com o serviço de abastecimento dagua da cidade de Guarabira.
 
 Art. 2ª - O crédito acima referido terá sua vigência prorrogada, se necessário, até o exercício de 1949, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, Joao Pessoa, 15 de dezembro de 1948; 60º da Proclamação da República.
 

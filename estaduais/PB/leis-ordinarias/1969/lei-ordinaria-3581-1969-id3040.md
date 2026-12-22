@@ -21,8 +21,8 @@ LEI N. 3.581 de 19 69 de , de 24 março Peconhoco de utilidade pública o Contro
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - mica reconhecico de utilidade publica o centro Paro- mial de fanta Cruz, nêste listado.
+**Art. 1º** - mica reconhecico de utilidade publica o centro Paro- mial de fanta Cruz, nêste listado.
 
-**Art. 20** - Esta Toi entrará en vigor na data de sua publicação, revogadas as disposiçõos en contrário. Palácio do Covêrno do Estado da Paraíba, en João Pessoa, 24 de rarço de 1969; 519 da proclamação da kepúrlica.
+**Art. 2º** - Esta Toi entrará en vigor na data de sua publicação, revogadas as disposiçõos en contrário. Palácio do Covêrno do Estado da Paraíba, en João Pessoa, 24 de rarço de 1969; 519 da proclamação da kepúrlica.
 
 PUDI Em.

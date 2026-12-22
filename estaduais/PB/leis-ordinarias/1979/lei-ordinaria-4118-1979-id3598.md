@@ -21,8 +21,8 @@ LEI N.° 4.118 , de 04 de de 19 79 dezembro Reconhece de utilidade pú blica a A
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de utilidade pública para • Estado da Paraíba, a ASSOCIAÇÃO DOS PROFISSIONAIS LIBERAIS UNIVER- SITÁRIOS DO BRASIL - APLUB.
+**Art. 1º** - Fica reconhecida de utilidade pública para • Estado da Paraíba, a ASSOCIAÇÃO DOS PROFISSIONAIS LIBERAIS UNIVER- SITÁRIOS DO BRASIL - APLUB.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 04 de dezembro de 1979; 910 da Proclamação da República. TARCÍSIO DE MIRANDA BURITY Ananias Pordeus Gadelha
+**Art. 2º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 04 de dezembro de 1979; 910 da Proclamação da República. TARCÍSIO DE MIRANDA BURITY Ananias Pordeus Gadelha
 
 Em 1

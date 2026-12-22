@@ -31,6 +31,6 @@ PLIBL CADO NO D, QUCIAL DESTA DATA -131
 
 - 2 -
 
-**Art. 49** - Pela presente Lei, são outorgados poderes ao Go - vêrno do Estado para transformar o Departamento de Águas e Esgotos da Capital, criado pela Lei n° 2.705, de 28 de dezembro de 1961, em Sociedade de Economi a Mista.
+**Art. 4º** - Pela presente Lei, são outorgados poderes ao Go - vêrno do Estado para transformar o Departamento de Águas e Esgotos da Capital, criado pela Lei n° 2.705, de 28 de dezembro de 1961, em Sociedade de Economi a Mista.
 
 **Art. 5º** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de Março de 1963; 759 da Proclamação da República.

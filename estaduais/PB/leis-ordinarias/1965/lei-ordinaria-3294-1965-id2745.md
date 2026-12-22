@@ -21,8 +21,8 @@ LEI N.° 3.294 , de 13 de de 1965 abril Autoriza a construção de pré dio na c
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 19** - Fica o Govêrno do Estado autorizado a cons truir um Pôsto Médico na cidade de Santa Cruz.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a cons truir um Pôsto Médico na cidade de Santa Cruz.
 
-**Art. 28** - Fica, ainda, o Poder Executivo autorizado a abrir um crédito especial de G) 2.000.000 (dois milhões de cruzei ros), para cumprimento do artigo anterior.
+**Art. 2º** - Fica, ainda, o Poder Executivo autorizado a abrir um crédito especial de G) 2.000.000 (dois milhões de cruzei ros), para cumprimento do artigo anterior.
 
-**Art. 32** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 13 de Abril de 1965; 77º da Proclamação da República. 20,5 roe
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 13 de Abril de 1965; 77º da Proclamação da República. 20,5 roe

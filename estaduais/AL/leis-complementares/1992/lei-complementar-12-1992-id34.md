@@ -21,7 +21,7 @@ LEI COMPLEMENTAR NO / 2 DE 20 DE DE 1992. DISCIPLINA A DISPONIBILIDADE REMUNERAD
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo decreta e eu promulgo a seguinte Lei Complementar
 
-**Art. 10** A disponibilidade remunerada e o consequente aproveita mento obrigatório de servidores públicos civis estaduais, inclusive autarquicos e fundacionais públicos, proceder-se-ão com observância à disciplina estabelecida nesta lei complementar.
+**Art. 1º** A disponibilidade remunerada e o consequente aproveita mento obrigatório de servidores públicos civis estaduais, inclusive autarquicos e fundacionais públicos, proceder-se-ão com observância à disciplina estabelecida nesta lei complementar.
 
 **Art. 20** Será o servidor público civil estadual posto em dis ponibilidade remunerada:
 

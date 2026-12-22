@@ -29,6 +29,6 @@ f1 2. DE junho DE 1983 DE 20 1SI Nº 4.462
 
 **Art. 3º** - Para garantia do financiamento desti nado aos órgãos estaduais, fica autorizado o Poder Executivo a vincular as contas-partes do FRN - Fundo Rodoviário Nacional, e ou/ICM - Imposto sobre Circulação de Mercadorias, FPE- - Pundo de Participação do Estado, obrigando-se a consignar a nualmente em seu orçamento durante a vigência do contrato, re cursos suficentes à amortização do principal e encargos.
 
-**Art. 49** - Fica autorizado o Poder Executivo a promover a abertura dos créditos adicionais que se fizerem ne cessários à utilização, pelos órgãos estaduais, dos recursos nas finalidades previstas nesta Lei.
+**Art. 4º** - Fica autorizado o Poder Executivo a promover a abertura dos créditos adicionais que se fizerem ne cessários à utilização, pelos órgãos estaduais, dos recursos nas finalidades previstas nesta Lei.
 
 **Art. 5º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍRA, João Pessoa, 20 de junho de 1983; 95º da Proclamação da República. LEI GOVERNADOR Fedro Adelson Guedes dos Santos SECRETÁRIO DAS FINANÇAS Hermano Augusto de Almeida SECRETARIO DOS TRANSPORTES E OBRAS Elzir Nogueira Matos SECRETÁRIO DA AGRICULTURA E ABASTECIMENTO

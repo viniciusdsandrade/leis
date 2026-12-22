@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - A Receita será realizada mediante arrecadação dos tributos e outras contribuições ordinárias e extraordinárias, na forma das Legislações em vigor e das especificações constantes do respectivo Anexo, de acôrdo com o seguinte desdobramento: 1 - RECEITA ORDINÁRIA Renda Tributária ... C$ 1.028.650.000,00 Renda Patrimonial .. 2.144.000,00 Renda Industrial ... 15.850.000,00 Rendas Diversas .... 4.000.000,00 1.050.644000,00 2 - RECEITA EXTRAORDINÁRIA 12.539600,00 Total da Receita.. 1.063.183600,00
 
-**Art. 32** - A Despesa será realizada com a satisfação dos cargos do Estado, o custeio e manutenção dos serviços públicos, bem como as transferências e despesas de capital, de acôrdo com os reg pectivos anexos, e sub-anexos, conforme o seguinte desdobramento: 1 - Poder Legislativo ... Cr$ 34.364.926,00 2 - Poder Judiciário .... 51.405.456,00 3 - Poder Executivo: 30 - Universidade da Pa raíba............. 23.051.506,00 31 - Govêrno do Estado. 25.368.200,00
+**Art. 3º** - A Despesa será realizada com a satisfação dos cargos do Estado, o custeio e manutenção dos serviços públicos, bem como as transferências e despesas de capital, de acôrdo com os reg pectivos anexos, e sub-anexos, conforme o seguinte desdobramento: 1 - Poder Legislativo ... Cr$ 34.364.926,00 2 - Poder Judiciário .... 51.405.456,00 3 - Poder Executivo: 30 - Universidade da Pa raíba............. 23.051.506,00 31 - Govêrno do Estado. 25.368.200,00
 
 DO NO D: B: 1 DATA CA Iu: /5: 12/ 1952
 
@@ -31,6 +31,6 @@ DO NO D: B: 1 DATA CA Iu: /5: 12/ 1952
 
 **Art. 4°** - Fica o Goverador do Estado autorizado a abrir, no segundo semestre do exercício de 1960, créditos suplementares às do tações orçamentárias da Despesa, até o máximo de Cr$ 60.000.000, 00 (sessenta milhões de cruzeiros), assim como realizar operações de crédito por antecipação da receita até a quantia de r$ 30000.000,00 (trinta milhões de cruzeiros).
 
-**Art. 52** - A execução da Despesa Variável ficará na dependen cia do comportamento efetivo da Receita Pública.
+**Art. 5º** - A execução da Despesa Variável ficará na dependen cia do comportamento efetivo da Receita Pública.
 
-**Art. 62** - Revogam-se as disposições em contrúrio. Palácio do Govero do Estado da Paraiba, em João Pegsoa, en 7 de Dezembro de 1959; 712 da Proclamação da República. or оми
+**Art. 6º** - Revogam-se as disposições em contrúrio. Palácio do Govero do Estado da Paraiba, em João Pegsoa, en 7 de Dezembro de 1959; 712 da Proclamação da República. or оми

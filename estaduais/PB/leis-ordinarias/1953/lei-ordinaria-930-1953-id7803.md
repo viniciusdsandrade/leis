@@ -21,8 +21,8 @@ LEI N. 930, de 23 de setembro Recorbece de utilidade blica a Escola de Servico S
 
 O Governador do Estado da Paralba; Faco saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fice reconhecida de utilidade públi ca a Escola de Serviço Social, anexa à Casa do Calvário, nesta Canital.
+**Art. 1º** - Fice reconhecida de utilidade públi ca a Escola de Serviço Social, anexa à Casa do Calvário, nesta Canital.
 
-**Art. 20** - Rovogar-se as disposições em contrá rio. Palácio do Govêrno do Estado de Parelho, en João Possos, 23 de sotombro de 1953; 658 de Proclamação de República. No Enem es de ling Dia acopa
+**Art. 2º** - Rovogar-se as disposições em contrá rio. Palácio do Govêrno do Estado de Parelho, en João Possos, 23 de sotombro de 1953; 658 de Proclamação de República. No Enem es de ling Dia acopa
 
 Publicada no DIÁRIO OFICIAL desta data. SECRFTARIA DO GOVERNO, 35-Setembro 1953

@@ -21,10 +21,10 @@ LEI N.° 4.770 , de 03 de dezembro de 19 85 Reconhece de Utilidade Pú blica à 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica reconhecida de Utilidade Pública à AS SOCIAÇÃO DOS SERVIDORES DA SECRETARIA DA EDUCAÇÃO (ASSED), com sede na cidade de João Pessoa deste Estado.
+**Art. 1º** - Fica reconhecida de Utilidade Pública à AS SOCIAÇÃO DOS SERVIDORES DA SECRETARIA DA EDUCAÇÃO (ASSED), com sede na cidade de João Pessoa deste Estado.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
 
-**Art. 39** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 03 de dezembro de 1985; 979 da Proclamação da República. JOSE CARLOS DA SILVA JONIOR GOVERNADOR EM EXERCÍCIO Severino Judivan Cabral de Souza Secretário do Interior e Justiça
+**Art. 3º** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 03 de dezembro de 1985; 979 da Proclamação da República. JOSE CARLOS DA SILVA JONIOR GOVERNADOR EM EXERCÍCIO Severino Judivan Cabral de Souza Secretário do Interior e Justiça
 
 PUBLICADO NO D. OFICIAL DESTA DATA 1105! /2 / 19 85 SELETARIA DO GOVERNO

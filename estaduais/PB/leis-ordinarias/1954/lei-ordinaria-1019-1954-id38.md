@@ -21,8 +21,8 @@ LEI N. 1.019, de 8 de janeiro Reconhece de utilidade pública o Ambulatório "De
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a presente Lei:
 
-**Art. 10** - Fica reconhecido de utilidade públi ca o Ambulatório "Desembargador Novais", localizado junto à Santa Casa de Misericórdia, nesta cidade.
+**Art. 1º** - Fica reconhecido de utilidade públi ca o Ambulatório "Desembargador Novais", localizado junto à Santa Casa de Misericórdia, nesta cidade.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de janeiro de 1954; 662 da Proclamação da Repú blica. João timm ls de ling Dzias kaere for→
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de janeiro de 1954; 662 da Proclamação da Repú blica. João timm ls de ling Dzias kaere for→
 
 Publicado no DIÁRIO OFICIAL desta data SECRETARIA DO GOVÊRNO, 1j de janeiro de 1954

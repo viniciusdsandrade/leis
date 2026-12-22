@@ -21,8 +21,8 @@ LEI N.° 4.925 , de 16 de de 19 87 junho Denomina Posto de Saúde de Gurjão e d
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica denominado de "PREFEITO MANOELDE FARIAS GURJÃO", o Posto de Saúde do Município de Gurjão, deste Estado.
+**Art. 1º** - Fica denominado de "PREFEITO MANOELDE FARIAS GURJÃO", o Posto de Saúde do Município de Gurjão, deste Estado.
 
-**Art. 28** - Esta Lei entrará em vigor na data da sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 16 de junho de 1987; 999 da Proclamação da República. TARCISIO DE MIRANDA BURITY GOVERNADOR
+**Art. 2º** - Esta Lei entrará em vigor na data da sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 16 de junho de 1987; 999 da Proclamação da República. TARCISIO DE MIRANDA BURITY GOVERNADOR
 
 PUBLIC DO NO D. OFICIAL DESTA DATA Im 171 06 / 1982 SEORELARIA DO GOVERNO

@@ -25,13 +25,13 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - O valor dos venciment os dos Membros da Magistratura passa a ser o constante do Anexo a esta Lei, observado o disposto no art. 93, inciso V, da Constituiç ão Federal.
 
-Art. 2Q - Continuam em plena eficácia o parágrafo único do art. lo, o art. 20 e seu parágrafo único, e o art. 30, todos da Lei no 5.117, de 07 de Dezembro de 1988.
+Art. 2º - Continuam em plena eficácia o parágrafo único do art. lo, o art. 20 e seu parágrafo único, e o art. 30, todos da Lei no 5.117, de 07 de Dezembro de 1988.
 
-**Art. 30** - As despesas decorrent es da aplicação desta
+**Art. 3º** - As despesas decorrent es da aplicação desta
 
 Lei correrão à conta das dotações orçamentá rias próprias,c onsignada s no Orçamento do Estado, ao Poder Judiciário .
 
-**Art. 40** - Esta lei entra em vigor na data de sua publicação, produzind o seus efeitos financeiro s a partir do dia 12 de março de 1989.
+**Art. 4º** - Esta lei entra em vigor na data de sua publicação, produzind o seus efeitos financeiro s a partir do dia 12 de março de 1989.
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em\_..d\_/ 01' / 19/V.<:>I GABINE TE ,- !V!L DO GOVER NADOR
 

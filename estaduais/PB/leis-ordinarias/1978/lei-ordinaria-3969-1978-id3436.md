@@ -21,7 +21,7 @@ LEI N.° 3,969, DE 16 DE JANEIRO DE 19 78. Cria o Distrino de Café do Vento e d
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica criado o Distrito Administrativo e Judi ciário denominado rafé de Vento, parte integrante do Município de Passagem.
+**Art. 1º** - Fica criado o Distrito Administrativo e Judi ciário denominado rafé de Vento, parte integrante do Município de Passagem.
 
 **Art. 2°** - O Distrito de Café do Vento ora criado terá por séde o povoado de igual nome que é elevado a cetegoría de Vila, e cujos' limites são os seguintes:
 
@@ -39,4 +39,4 @@ d) ao Deste, com o Riacho Nazaré, seguindo todo o seu ' curso até o quilômetr
 
 **Art. 3°** - Fica o Poder Executivo autorizado a criar uma Sub-Delegacia de Polícia com os respectivos suplentes, na forma da Lei.
 
-**Art. 48** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, em João Pessoa, 16 de janeiro de 1978. ANTONIO NOMINANDO DINIZ Presidente Emas de Albuquerg 1° Secretário LAERCIO PIRES DE SOUZA 2° Secretário
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, em João Pessoa, 16 de janeiro de 1978. ANTONIO NOMINANDO DINIZ Presidente Emas de Albuquerg 1° Secretário LAERCIO PIRES DE SOUZA 2° Secretário

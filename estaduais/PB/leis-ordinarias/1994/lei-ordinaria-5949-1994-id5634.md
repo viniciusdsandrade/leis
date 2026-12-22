@@ -25,9 +25,9 @@ O GOVEHNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica reconhecida de utilidade pública a Fundação Hospitalar " JANDUI SUASSUNA SALDANHA", com sede á Rua Francisco Barbosa de Almeida, 50 na cidade de Riacho dos Cavalos, e foro em Catolé do Rocha, ambas neste Estado.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revogam-se as disposiçõe1 em con1:rário.
+Art. 3º - Revogam-se as disposiçõe1 em con1:rário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa,23 de junho de 1994; 106Q da Proclamação da República •
 

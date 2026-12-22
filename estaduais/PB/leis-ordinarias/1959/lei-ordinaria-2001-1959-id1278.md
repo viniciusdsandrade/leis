@@ -21,8 +21,8 @@ LEI N.° 2.001, DE 16 DE MARÇO DE 1959. Eleva subvenções.
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Ficam elevadas para $ 600.000,00 ( seiscentos mil cruzeiros), as subvenções anuais concedidas sos Hospitais Regionais de Cajazeiras, Patos, Guarabira e aos Hospi tala "DI. Sá Andrade", de Sapé e "São Vicente de Paulo", Princesa Isabel.
+**Art. 1º** - Ficam elevadas para $ 600.000,00 ( seiscentos mil cruzeiros), as subvenções anuais concedidas sos Hospitais Regionais de Cajazeiras, Patos, Guarabira e aos Hospi tala "DI. Sá Andrade", de Sapé e "São Vicente de Paulo", Princesa Isabel.
 
-**Art. 28** - É o Poder Executivo autorizado abrir o credito necessário ao cumprimento da presente lai,
+**Art. 2º** - É o Poder Executivo autorizado abrir o credito necessário ao cumprimento da presente lai,
 
-**Art. 30** - Esta la1 entraré en vigor a partir de 18 de Janeiro de 1959, revogadas as disponições en contrário. Paço da Assembléia Legislativa do Estado Paraíba, 16 de Março de 1959. e demanatina PRESIDENTI foi Maranha 18 SECRETÁRIO 2• SECRETÁRIO
+**Art. 3º** - Esta la1 entraré en vigor a partir de 18 de Janeiro de 1959, revogadas as disponições en contrário. Paço da Assembléia Legislativa do Estado Paraíba, 16 de Março de 1959. e demanatina PRESIDENTI foi Maranha 18 SECRETÁRIO 2• SECRETÁRIO

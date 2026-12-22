@@ -23,19 +23,19 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 #### CAPÍTULO I DA FINALIDADE E CONSTITUIÇÃO
 
-**Art. 19** - O Conselho Estadual de Educação, órgão norma tivo e de deliberação coletiva, criado pela Lei n° 2847, de 06 de ju nho de 1962, é responsável pela política educacional do Estado desen volvendo suas atividades em estreita articulação com os demais órgãos de educação federais, estaduais e municipais, assegurada, em qualquer hipótese, sua inteira autonomia, inclusive orçamentária.
+**Art. 1º** - O Conselho Estadual de Educação, órgão norma tivo e de deliberação coletiva, criado pela Lei n° 2847, de 06 de ju nho de 1962, é responsável pela política educacional do Estado desen volvendo suas atividades em estreita articulação com os demais órgãos de educação federais, estaduais e municipais, assegurada, em qualquer hipótese, sua inteira autonomia, inclusive orçamentária.
 
-**Art. 29** - O Conselho Estadual de Educação - CEE é cons tituído de dezenove (19) conselheiros, nomeados pelo Governador do Es tado, com mandato de seis (06) anos, dentre pessoas de notório saber e experiência em matéria de educação, incluindo representantes dos diver sos graus de ensino e do magistério oficial e particular. Parágrafo Unico - Os Conselheiros poderão ser recondu zidos uma só vez para mandato consecutivo. No caso de vaga, antes de findo o mandato, a nomeação do substituto será feita para completar o mandato do Conselheiro substituido.
+**Art. 2º** - O Conselho Estadual de Educação - CEE é cons tituído de dezenove (19) conselheiros, nomeados pelo Governador do Es tado, com mandato de seis (06) anos, dentre pessoas de notório saber e experiência em matéria de educação, incluindo representantes dos diver sos graus de ensino e do magistério oficial e particular. Parágrafo Unico - Os Conselheiros poderão ser recondu zidos uma só vez para mandato consecutivo. No caso de vaga, antes de findo o mandato, a nomeação do substituto será feita para completar o mandato do Conselheiro substituido.
 
 PUBLICADO NO D. OFICIAL DESTA DATA 1т) 4 / на / 19.86 SECRETARIA DO GOVERNO rodua
 
 Fls. 02
 
-**Art. 38** - As funções de Conselheiro de Educação são consideradas de relevante interesse público e o seu exercício tem prioridade sobre as de quaisquer cargos ou funções de que os mes mos sejam titulares ou ocupantes. • Educação
+**Art. 3º** - As funções de Conselheiro de Educação são consideradas de relevante interesse público e o seu exercício tem prioridade sobre as de quaisquer cargos ou funções de que os mes mos sejam titulares ou ocupantes. • Educação
 
 Parágrafo Único - O Conselheiro de exercerá sua função não só comparecendo às sessões plenárias e Câma ras, como ainda executando outras tarefas que lhe forem cometidas. CAPITULO II DA COMPETENCIA
 
-**Art. 49** - Além das atribuições que lhe confere a legislação em vigor, o Conselho Estadual de Educação é competência para:
+**Art. 4º** - Além das atribuições que lhe confere a legislação em vigor, o Conselho Estadual de Educação é competência para:
 
 I - Legislar sobre educação em nível estadual;
 
@@ -113,7 +113,7 @@ Fls. 05
 
 d) - quaisquer outros assuntos de educação que se incluam no âmbito de sua competência;
 
-**Art. 59** - Depende de homologação do Secretário da Educação as deliberações do Conselho de conteúdo normativo, res salvadas as pertinentes à sua economia interna.
+**Art. 5º** - Depende de homologação do Secretário da Educação as deliberações do Conselho de conteúdo normativo, res salvadas as pertinentes à sua economia interna.
 
 **§ 19** - A homologação no todo ou em parte será feita no prazo de dez (10) dias, contado a partir da data do conhe cimento oficial.
 
@@ -123,13 +123,13 @@ d) - quaisquer outros assuntos de educação que se incluam no âmbito de sua co
 
 **§ 49** - Esgotado o prazo, o silêncio do Conse lho importara em acolhimento do veto.
 
-**Art. 69** - Para os fins do disposto no artigo 59 e seus parágrafos, não serão contados os dias compreendidos nos períodos de recesso do Conselho, bem como aqueles em que o proces so estiver em diligência.
+**Art. 6º** - Para os fins do disposto no artigo 59 e seus parágrafos, não serão contados os dias compreendidos nos períodos de recesso do Conselho, bem como aqueles em que o proces so estiver em diligência.
 
-**Art. 78** - No período de recesso do C.E.E. e na impossibilidade de realização de reunião extraordinária, o Presi dente do Conselho decidirá "ad referendum" do Conselho, desde que o procedimento seja justificado pela urgência da matéria.
+**Art. 7º** - No período de recesso do C.E.E. e na impossibilidade de realização de reunião extraordinária, o Presi dente do Conselho decidirá "ad referendum" do Conselho, desde que o procedimento seja justificado pela urgência da matéria.
 
 #### CAPÍTULO III ESTRUTURA E FUNCIONAMENTO
 
-**Art. 89** - O Conselho Estadual de Educação com põe-se dos seguintes órgãos:
+**Art. 8º** - O Conselho Estadual de Educação com põe-se dos seguintes órgãos:
 
 I - Plenário
 
@@ -141,7 +141,7 @@ IV - Serviços Administrativos.
 
 Fls.06
 
-**Art. 99** - O Conselho reunir-se-á, ordinariamen te, em sessão plenária, uma vez por semana e extraordinariamente , quando convocado pelo Presidente, pelo Secretário da Educação ou pela maioria dos seus membros, na forma regimental.
+**Art. 9º** - O Conselho reunir-se-á, ordinariamen te, em sessão plenária, uma vez por semana e extraordinariamente , quando convocado pelo Presidente, pelo Secretário da Educação ou pela maioria dos seus membros, na forma regimental.
 
 **Art. 10** - O Presidente e o Vice-Presidente do Conselho serão eleitos, em votação secreta, por maioria absoluta dos seus membros, na primeira reunião ordinária do mês de março pa ra um mandato de dois (02) anos, permitida a reeleição apenas por mais um período.
 

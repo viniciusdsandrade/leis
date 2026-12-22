@@ -37,9 +37,9 @@ LEI COMPLEVENTAR N° 16, de 03 de de 1979 janeiro Acrescenta o § 59 ao artigo 5
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Ao Artigo 51, da Lei Complementar n° 2,de 17 de fevereiro de 1971, fica acrescido o § 59. "Os subsídios fixados neste artigo serão atuali zados, automaticamente, para a mesma legislatura, quando ocorrer fixação ou majoração de subsídios dos Deputados Esta duaisại.
+**Art. 1º** - Ao Artigo 51, da Lei Complementar n° 2,de 17 de fevereiro de 1971, fica acrescido o § 59. "Os subsídios fixados neste artigo serão atuali zados, automaticamente, para a mesma legislatura, quando ocorrer fixação ou majoração de subsídios dos Deputados Esta duaisại.
 
-**Art. 29** - A presente Lei entrara em vigor na data de sua publicação, ficando revogadas as disposições em contrário.
+**Art. 2º** - A presente Lei entrara em vigor na data de sua publicação, ficando revogadas as disposições em contrário.
 
 João Pessoa, 03 de janeiro de 1979; 919 da Proclamação da República.
 

@@ -25,7 +25,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta
 
 **Art. 1º** - A remuneração atribuida ao Secretário de Estado é constituída de vencimento-base e gratificação de representação.
 
-**Art. 22** - E fixado na forma deste artigo o vencimento-base' do Secretário em Cr$ 80.283,55.
+**Art. 2º** - E fixado na forma deste artigo o vencimento-base' do Secretário em Cr$ 80.283,55.
 
 **Art. 3º** - O valor da gratificação de representação é o obti do pela aplicação do multiplicador 7.274; sobre a expressão do ' vencimento-base de que trata o artigo precedente.
 
@@ -33,7 +33,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta
 
 **Art. 5º** - Os efeitos deste Decreto Legislativo são extensivos aos servidores inativos.
 
-**Art. 62** - As despesas decorrentes da execução deste Decreto Legislativo, correrão a conta de dotações próprias no orçamento' estadual.
+**Art. 6º** - As despesas decorrentes da execução deste Decreto Legislativo, correrão a conta de dotações próprias no orçamento' estadual.
 
 **Art. 7º** - Este Decreto entrará em vigor na data de sua pu - blicação e seus efeitos financeiros a partir de le de dezembro ' de 1993, revogando-se as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALA
 

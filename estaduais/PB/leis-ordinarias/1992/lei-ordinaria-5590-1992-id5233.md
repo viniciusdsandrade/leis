@@ -23,11 +23,11 @@ Denomina de JOSt FERREIRA VERAS o Grupo Escolar Estadual do di~ trito de Ipueira
 
 O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica denominad o de JOSt FERREIRA VERAS o Grupo Escolar Estadual de Ipueiras, no Município de Cabaceira s.
+**Art. 1º** - Fica denominad o de JOSt FERREIRA VERAS o Grupo Escolar Estadual de Ipueiras, no Município de Cabaceira s.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publicaçã o.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicaçã o.
 
-**Art. 39** - Revogam-s e as disposiçõ es em contrário .
+**Art. 3º** - Revogam-s e as disposiçõ es em contrário .
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 28 de maio de 1992; 1049 da Proclamaç ão da República .
 

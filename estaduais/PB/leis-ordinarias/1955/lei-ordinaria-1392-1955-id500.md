@@ -41,8 +41,8 @@ f) Portaria (.)
 
 Publicado no DIÁRIO OFICIAL desta data.
 
-**Art. 30** - Fica criado, no quadro Permanente do Estado, incluído na Tabela "B" - Cargos Isolados de Provimento Efetivo - o cargo de Diretor de Divisão, padrão Q, com a lota - ção fixada no Departamento de Saúde.
+**Art. 3º** - Fica criado, no quadro Permanente do Estado, incluído na Tabela "B" - Cargos Isolados de Provimento Efetivo - o cargo de Diretor de Divisão, padrão Q, com a lota - ção fixada no Departamento de Saúde.
 
 **Art. 4º** - Para atender às despesas decorrentes desta Lei, fica aberto à Secretaria de Educação e Saúde, o crédito especial de @ 66.000,00 (sessenta e seis mil cruzeiros).
 
-**Art. 50** - Esta Lei entrará em vigor a partir de 10 de janeiro de 1956, revogadas as disposições em contra - r10. Palácio do Govêrno do Estado da Paraíba, em da João Pessoa, 23 de dezembro de 1955, 670 da Proclamação República
+**Art. 5º** - Esta Lei entrará em vigor a partir de 10 de janeiro de 1956, revogadas as disposições em contra - r10. Palácio do Govêrno do Estado da Paraíba, em da João Pessoa, 23 de dezembro de 1955, 670 da Proclamação República

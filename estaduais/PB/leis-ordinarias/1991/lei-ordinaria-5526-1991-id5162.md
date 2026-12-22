@@ -25,11 +25,11 @@ Reconhece de Utilidade Pública o Sindicato dos Cabeleireiros, Barbeiros, Manicu
 
 O GOVE RNAD OR DO ESTA DO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei :
 
-**Art. 10** - Fica reconhecida de Utilidade Pública o tiéistas e Ma Sindicato dos Cabeleireiros, Barbeiros, Manicures, Este foro na cidade quiadores do Estado da Paraíba - ECABAMEM, com sede e de João Pessoa-Pb.
+**Art. 1º** - Fica reconhecida de Utilidade Pública o tiéistas e Ma Sindicato dos Cabeleireiros, Barbeiros, Manicures, Este foro na cidade quiadores do Estado da Paraíba - ECABAMEM, com sede e de João Pessoa-Pb.
 
-**Art. 20** - Revogam-se as disposições em contrário.
+**Art. 2º** - Revogam-se as disposições em contrário.
 
-**Art. 30** - Esta Lei entrará em vigor na data de sua
+**Art. 3º** - Esta Lei entrará em vigor na data de sua
 
 publicação.
 

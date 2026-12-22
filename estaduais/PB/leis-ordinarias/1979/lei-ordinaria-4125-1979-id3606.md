@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 LIVRO PRIMEIRO PARTE GERAL TITULO I Sistema Tributário Estadual CAPITULO UNICO Da Competência Tributária
 
-**Art. 18** - O sistema Tributário do Estado da Paraíba compõe-se dos tributos pertencentes à sua competência impositiva e é regido pelo disposto nesta Lei, no Código Tribu tário Nacional e demais leis complementares federais pertinentes, em resoluções do Senado e nas Constituições do Estado e da República.
+**Art. 1º** - O sistema Tributário do Estado da Paraíba compõe-se dos tributos pertencentes à sua competência impositiva e é regido pelo disposto nesta Lei, no Código Tribu tário Nacional e demais leis complementares federais pertinentes, em resoluções do Senado e nas Constituições do Estado e da República.
 
-**Art. 29** - Pertencem à competência do Estado:
+**Art. 2º** - Pertencem à competência do Estado:
 
 I - Impostos:
 

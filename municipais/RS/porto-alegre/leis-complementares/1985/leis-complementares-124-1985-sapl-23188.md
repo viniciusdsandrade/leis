@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 3590535905/198
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/23188"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20124.pdf"
 sha256_fonte: "4ee8aa2d00ce201f591df085b1f1f9feabd85c1a34c7907b738e03c9326ed919"
-sha256_texto: "18a172f2da1a67f2093af02b7e12807237db33998024734dc7b8be9afcb34a45"
+sha256_texto: "015317796fbb034fe5894469cbfa35c1165e5bba2595949cc7d2c7245e3d05c9"
 baixado_em: "2026-12-22"
 ---
 
@@ -44,9 +44,9 @@ X
 
 te Lei Complementar, no prazo de 60 (sessenta) dias.
 
-**Art. 42** - Esta Lei Complementar entra em vigor na data de sua publicação.
+**Art. 4º** - Esta Lei Complementar entra em vigor na data de sua publicação.
 
-**Art. 52** - Revogam-se as disposições em contrário, especialmente o art. 12, da Lei n!! 2758, de 04 de dezembro de 1964 e seu parágrafo único, acrescentado pela Lei nQ 4403, de 05 de j~ neiro de 1978. PREFEITURA MUNICIPAL DE PORTO ÀLEGRE,c2~ de outu-
+**Art. 5º** - Revogam-se as disposições em contrário, especialmente o art. 12, da Lei n!! 2758, de 04 de dezembro de 1964 e seu parágrafo único, acrescentado pela Lei nQ 4403, de 05 de j~ neiro de 1978. PREFEITURA MUNICIPAL DE PORTO ÀLEGRE,c2~ de outu-
 
 .?/ ~, ~ntonio Dib,
 

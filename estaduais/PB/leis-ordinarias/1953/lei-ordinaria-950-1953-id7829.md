@@ -21,8 +21,8 @@ LEI N. 950, de 4 de novembro de 19 53 Reconhece de utilidade publica a Conferenc
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - É reconhecida de utilidade pública a Conferência de São Vicente de Paulo, de Soledade.
+**Art. 1º** - É reconhecida de utilidade pública a Conferência de São Vicente de Paulo, de Soledade.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 4 de novembro de 1953; 650 da Proclamação da Repú blica. Tem remets de fan
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 4 de novembro de 1953; 650 da Proclamação da Repú blica. Tem remets de fan
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVERNO, 7-Novembro 1953

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 90, de 30 de setembro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA Gabinete do Governador
 
 LEI COMPLEMENTAR NQ 90 , DE 30 DE SETEMBRO DE 19 93
@@ -39,13 +41,13 @@ r - s
 
 GOVERNO DO ESTADO DE RONDÔNIA 02 Gabinete do Governador
 
-Art. 2Q - Ficam reajustados, na forma do artigo anterior, os proventos de aposentadoria e pensões dos servi dores do Poder Executivo.
+Art. 2º - Ficam reajustados, na forma do artigo anterior, os proventos de aposentadoria e pensões dos servi dores do Poder Executivo.
 
-**Art. 39** - O reajuste previsto no arti^ go 1Q, é extensivo aos servidores públicos civis ativos, inativos e pensionistas do Poder Legislativo, do Poder Judiciário, do Ministé rio Público, do Tribunal de Contas, das Autarquias e das Fundações do Poder Executivo.
+**Art. 3º** - O reajuste previsto no arti^ go 1Q, é extensivo aos servidores públicos civis ativos, inativos e pensionistas do Poder Legislativo, do Poder Judiciário, do Ministé rio Público, do Tribunal de Contas, das Autarquias e das Fundações do Poder Executivo.
 
-**Art. 49** - Esta Lei Complementar entra em vigor na data de sua publicação, produzindo seus efeitos finance£ ros a partir de 19 de setembro de 1993.
+**Art. 4º** - Esta Lei Complementar entra em vigor na data de sua publicação, produzindo seus efeitos finance£ ros a partir de 19 de setembro de 1993.
 
-**Art. 59** - Revogam-se as disposições em contrario.
+**Art. 5º** - Revogam-se as disposições em contrario.
 
 Palácio do Governo do Estado de Rondo nia, em 30 de setembro de 1993, 1059 da República.
 

@@ -37,7 +37,7 @@ f) aquisição de imóveis e do material necessá rio para o funcionamento dêss
 
 Publicada no DIARIO OFICIAL desta data.
 
-**Art. 20** - O crédito autorizado pela presente Lei vigora rá em três exercícios e terá caráter rotativo, correndo à conta do sal do orçamentário ou operações de crédito.
+**Art. 2º** - O crédito autorizado pela presente Lei vigora rá em três exercícios e terá caráter rotativo, correndo à conta do sal do orçamentário ou operações de crédito.
 
 **Art. 3º** - Fica criada uma comissao de compras constitui da do Secretário da Agricultura, Viação e Obras Públicas, como Presidente, e de um representante da Secretaria das Finanças e de outro da Associação dos Servidores Públicos, para tomada de prêços e efetuação das compras superiores a Q 10.000,00 (dez mil cruzeiros).
 

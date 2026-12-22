@@ -23,11 +23,11 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 ##### SEÇÃO I PRINCÍPIOS BÁSICOS
 
-**Art. 10** - Esta Lei institui o estatuto jurídico das li citações e contratos administrativos pertinentes a obras, serviços compras, alienações, concessões e locações, no âmbito da Administra ção Estadual Direta e Direta Descentralizada.
+**Art. 1º** - Esta Lei institui o estatuto jurídico das li citações e contratos administrativos pertinentes a obras, serviços compras, alienações, concessões e locações, no âmbito da Administra ção Estadual Direta e Direta Descentralizada.
 
-**Art. 20** - As obras, serviços, compras e alienações da Administração, quando contratadas com terceiros, serão necessariamente precedidas de licitação, ressalvadas as hipóteses previstas nesta Lei.
+**Art. 2º** - As obras, serviços, compras e alienações da Administração, quando contratadas com terceiros, serão necessariamente precedidas de licitação, ressalvadas as hipóteses previstas nesta Lei.
 
-**Art. 30** - A licitação destina-se a selecionar a propos ta mais vantajosa para a Administração e será processada e julgada em estreita conformidade com os princípios básicos da igualdade, da pu cidade, da probidade administrativa, da vinculação ao instrumento
+**Art. 3º** - A licitação destina-se a selecionar a propos ta mais vantajosa para a Administração e será processada e julgada em estreita conformidade com os princípios básicos da igualdade, da pu cidade, da probidade administrativa, da vinculação ao instrumento
 
 PUBLICADO NO D. OFICIAL DESTA DATA tm 25/ 12 / 198₴ SECRETARIA DO GOVERNO REPUBLICADO NO D. OFICIAL C: A DATA Em 30/01 / 1988 JECRETARIA DO GOVERNO
 
@@ -41,11 +41,11 @@ II - estabeleçam preferências ou distinções em razão da naturalidade) da se
 
 **§ 30** - A licitação não será sigilosa, sendo públicos e acessíveis ao público, os atos de seu procedimento, sal vo quanto ao conteúdo das propostas, até a respectiva abertura.
 
-**Art. 40** - Todos quantos participem de licita ção instaurada e procedida por órgãos ou ente da Administração Esta dual, têm direito público subjetivo à fiel observância do pertinen te procedimento, nos termos desta Lei.
+**Art. 4º** - Todos quantos participem de licita ção instaurada e procedida por órgãos ou ente da Administração Esta dual, têm direito público subjetivo à fiel observância do pertinen te procedimento, nos termos desta Lei.
 
 ##### SEÇÃO II DEFINIÇÕES conside
 
-**Art. 50** - Para os fins desta Lei, ra-se:
+**Art. 5º** - Para os fins desta Lei, ra-se:
 
 I - OBRA - toda construção, reforma ou amplia ção, realizada por execução direta ou in direta;
 
@@ -75,7 +75,7 @@ VIII - CONTRATO - a pessoa física ou jurídica signatária de contrato com o Es
 
 ##### SEÇÃO III OBRAS E SERVIÇOS
 
-**Art. 60** - As obras e os serviços só podem ser
+**Art. 6º** - As obras e os serviços só podem ser
 
 Fls. 04 licitados, quando houver projeto básico aprovado pela autoridade com petente, e contratados somente quando existir previsão de recursos orçamentarios.
 
@@ -83,7 +83,7 @@ Fls. 04 licitados, quando houver projeto básico aprovado pela autoridade com pe
 
 **§ 20** - A infrigência do disposto neste artigo implica nulidade dos atos ou contratos realizados e a responsabilida de de quem lhes tenha dado causa.
 
-**Art. 79** - A execução das obras e dos serviços deve programar-se, sempre, em sua totalidade, previstos seus custos atual e final e considerados os prazos de sua execução. premente da nea so
+**Art. 7º** - A execução das obras e dos serviços deve programar-se, sempre, em sua totalidade, previstos seus custos atual e final e considerados os prazos de sua execução. premente da nea so
 
 **§ 19** - É proibido o parcelamento da de obra ou de serviço, se existente previsão orçamentária para sua execução total, salvo insuficiência de recursos ou comprovado motivo de ordem técnica.
 

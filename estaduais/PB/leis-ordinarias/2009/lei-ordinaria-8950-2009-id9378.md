@@ -29,8 +29,8 @@ Dispõe sobre a criação da 14" Região Geo-Administrativa no Município de Mam
 
 O PRESIDENTE EM EXERCÍCIO DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA, Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3° c/c o 7°, do art, 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-**Art. 10** Cria a l4a Região Geo-Administrativa no Município de Mamanguape, neste Estado.
+**Art. 1º** Cria a l4a Região Geo-Administrativa no Município de Mamanguape, neste Estado.
 
-**Art. 20** Esta Lei entra em vigor na data de sua publicação
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação
 
 Paço da Assembléia Legislativa do Estado da Paraíba, "Casa de Epitácio Pessoa", João Pess 04 de novembro de 2009.

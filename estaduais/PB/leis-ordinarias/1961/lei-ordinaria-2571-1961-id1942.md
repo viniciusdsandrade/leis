@@ -25,4 +25,4 @@ Art. 1ª - Fica aberto, pela Secretaria da Viação e Obras Públicas, o crédit
 
 **Parágrafo único** - O crédito a que se refere êste artigo destinar-se-á, também, à construção de três chafarizes na referida Vila de Fagundes.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrárto. Palácio do Goramo do Estado da Paraíba, em João Pessoa, 8 de novembro de 1961; 2s da Proclamação da Répública. éo de del -els
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrárto. Palácio do Goramo do Estado da Paraíba, em João Pessoa, 8 de novembro de 1961; 2s da Proclamação da Répública. éo de del -els

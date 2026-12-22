@@ -23,9 +23,9 @@ Cria a Diretoria de Saúde da Polícia Mi litar do Estado da Paraíba e altera d
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10nn a seguinte Lei:
 
-**Art. 10** - Fica criada, na Polícia Militar da Paraíba, a Diretoria de Saúde, como õrgão de Direção Setorial do Sistema de Saúde, com competência para planejar, coordenar, fiscalizar, con trolar e executar todas as atividades de saúde e veterinária, além do trato das questões referentes ao estado sanitário do pessoal da Corporação e seus dependentes.
+**Art. 1º** - Fica criada, na Polícia Militar da Paraíba, a Diretoria de Saúde, como õrgão de Direção Setorial do Sistema de Saúde, com competência para planejar, coordenar, fiscalizar, con trolar e executar todas as atividades de saúde e veterinária, além do trato das questões referentes ao estado sanitário do pessoal da Corporação e seus dependentes.
 
-**Art. 20** - A Diretoria de Saúde compreende:
+**Art. 2º** - A Diretoria de Saúde compreende:
 
 I - Diretor;
 
@@ -69,17 +69,17 @@ d) de Ensino;
 
 e) de Saúde.
 
-Art. 4Q - A alínea "c", do artigo 20, da Lei 3.907, de 14 de julho de 1977, passa a ter a seguinte redação:
+Art. 4º - A alínea "c", do artigo 20, da Lei 3.907, de 14 de julho de 1977, passa a ter a seguinte redação:
 
 "Art. 20 -
 
 c) Õrgão de Apoio de Saúde - Centro de Saúde."
 
-Art. 5Q - O artigo 27 da Lei nQ 3.907, de 14 de julho de 1977, passa a ter a seguinte redação:
+Art. 5º - O artigo 27 da Lei nQ 3.907, de 14 de julho de 1977, passa a ter a seguinte redação:
 
 "Art. 27 - O Centro de Saúde, subordinado à Diretoria de Saúde, é o órgão incumbido das atividades de assistência médica, odontológica, farmacêutica, laboratorial, de enfermagem, social, psicológica, nutricional e sanitária do pessoal da Corporação e seus dependentes. Incumbe-se ainda das atividades veterinárias da Polícia Militar."
 
-Art. 6Q - Ficam criados nos diferentes Quadros e Qualificações da Polícia Militar os seguintes cargos policiais mi li tares:
+Art. 6º - Ficam criados nos diferentes Quadros e Qualificações da Polícia Militar os seguintes cargos policiais mi li tares:
 
 I - Tenente-Coronel QOSPM ....••••.•••• 02 (dois);
 
@@ -137,11 +137,11 @@ SOMA . . . . . . . . . . . . . . .... . . . ... .. . . . . .. . . . 994
 
 c) ESPECIALISTAS FEM 20 Sargento PM Fem 10 3 o Sargento PM Fem • . . . • • • • • • . • • • • • • • • • • • • • • • • 2O Cabo PM Fern • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • 3O Soldado PM Fem . .. . . . . . . . . . . . . . . . . . . . . . . . . . . . . 80 SOMA 140~
 
-**Art. 70** - Para efetivar a Diretoria de Saúde e o Centro de Saúde, o Comandante Geral da Corporação elaborará os Quadros de Organização (QO), respeitada a Lei de Fixação de Efetivos e o disposto nesta Lei, os quais serão aprovados pelo Chefe do Poder Executivo Estadual, mediante Decreto.
+**Art. 7º** - Para efetivar a Diretoria de Saúde e o Centro de Saúde, o Comandante Geral da Corporação elaborará os Quadros de Organização (QO), respeitada a Lei de Fixação de Efetivos e o disposto nesta Lei, os quais serão aprovados pelo Chefe do Poder Executivo Estadual, mediante Decreto.
 
-**Art. 80** - A Diretoria de Saúde e o Centro de Saúde, previstos nesta Lei, funcionarão nas instalações do Hospital General Edson Ramalho, que terá o seu acervo transferido para a Polícia Militar.
+**Art. 8º** - A Diretoria de Saúde e o Centro de Saúde, previstos nesta Lei, funcionarão nas instalações do Hospital General Edson Ramalho, que terá o seu acervo transferido para a Polícia Militar.
 
-**Art. 90** - Fica criado o Posto de 20 Tenente PM do Quadro de Oficiais de Saúde da Polícia Militar (QOSPM).
+**Art. 9º** - Fica criado o Posto de 20 Tenente PM do Quadro de Oficiais de Saúde da Polícia Militar (QOSPM).
 
 **Parágrafo único** - A Constituição e as condições de ingresso no QOSPM, mediante concurso público de provas e títulos, no P08to a que se refere este artigo, observado o limite máximo de idade de 35 anos, além de Curso de Especialização ou Residências Médicas, reconhecidos pelo Conselho Federal de Medicina, serão regulados através de Decreto do Chefe do Poder Executivo, mediante proposta do C ndante-Geral.
 

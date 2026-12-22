@@ -19,6 +19,6 @@ PEDERADO NO LA. ¡ETA TAMA ESTADO DA PARAIBA ASSEMBLRIA LEGISLATIVA João Pessoa
 
 O Presidente da Assembléia faz saber que o Poder Legia lativo do Estado decreta e promulga a seguinte leis
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a abrir pela Socretaria de Educação e Cultura o crédito especial de é •...... 156.000,00 (cento e cinquenta e seis mil cruzeiros), para fazer face ao pagamento da dívida da Casa do Estudante da Paraíba no comércio 1e cal•
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir pela Socretaria de Educação e Cultura o crédito especial de é •...... 156.000,00 (cento e cinquenta e seis mil cruzeiros), para fazer face ao pagamento da dívida da Casa do Estudante da Paraíba no comércio 1e cal•
 
-**Art. 20** - Esta lei entrará en vigor na data de sua Pu blicação, revogadas as disposições en contrário. Pago da Assembléia Legislativa do Estado da Paraiba , 27 de Dezembro de 1957• Pais temendo de Rol PRESIDENTE 18 SECRETÁRIO 28 SECRETÁRIO
+**Art. 2º** - Esta lei entrará en vigor na data de sua Pu blicação, revogadas as disposições en contrário. Pago da Assembléia Legislativa do Estado da Paraiba , 27 de Dezembro de 1957• Pais temendo de Rol PRESIDENTE 18 SECRETÁRIO 28 SECRETÁRIO

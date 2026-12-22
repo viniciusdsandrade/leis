@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.igarapava.sp.leg.br/norma/1490"
 fonte_texto: "https://sapl.igarapava.sp.leg.br/media/sapl/public/normajuridica/2008/1490/emenda_a_lei_organica_002.2008.pdf"
 sha256_fonte: "c6f37914dbdb2da2dda41f55a781396ec400264b568a5f0f73e01ee20c5487c9"
-sha256_texto: "400fc5eb8b90ff1593695a901abdc18a4b47cbb261e2a1cb0313084f3675cce4"
+sha256_texto: "e907b849f4ca4ff8c8a453e6986ac9a10515ce727c06a05d55103b6ace13b88e"
 baixado_em: "2026-10-15"
 ---
 
@@ -26,13 +26,13 @@ EMENDAS A LEI ORGÂNICA N°. 002 DE 25 DE NOVEMBRO DE 2.008. A Câmara Municipal
 
 **Art. 1°.** O Município de Igarapava, Estado de São Paulo, Unidade da Federação Brasileira, pessoa jurídica de direito público interno, no pleno uso de sua autonomia politica, administrativa e financeira, reger-se-á por esta Lei Orgânica, atendidos os princípios estabelecidos na Constituição Federal e na Constituição deste Estado".
 
-**Art. 29.** O artigo 2° e o parágrafo único renumerado para parágrafo 1° passam a vigorar com a seguinte redação, incluído o parágrafo 2°: "Art. 2°. O Poder Municipal emana do povo local, que o exerce por meio de seus representantes eleitos diretamente nos termos da Constituição Federal e desta Lei Orgânica".
+**Art. 2º.** O artigo 2° e o parágrafo único renumerado para parágrafo 1° passam a vigorar com a seguinte redação, incluído o parágrafo 2°: "Art. 2°. O Poder Municipal emana do povo local, que o exerce por meio de seus representantes eleitos diretamente nos termos da Constituição Federal e desta Lei Orgânica".
 
 § 1°, São poderes do Município, independentes e harmônicos entre si o Legislativo e o Executivo.
 
 **§ 2°.** O Município, através de seus órgãos de Poder, garantirá o bem estar e condições digna de existência de sua população e será administrada com obediência aos principios da legalidade, impessoalidade, moralidade, publicidade, descentralização administrativa e a participação popular nas decisõesỊạẠồ
 
-**Art. 39.** Fica incluído o artigo 2° A, o parágrafo único de g ¡iab 4o e o artigo 4° A e seus incisos. Contate : / of Tapaval Cápia autântica. Câmara Musicipal 1 Igaranz -
+**Art. 3º.** Fica incluído o artigo 2° A, o parágrafo único de g ¡iab 4o e o artigo 4° A e seus incisos. Contate : / of Tapaval Cápia autântica. Câmara Musicipal 1 Igaranz -
 
 ạiArt. 2° A. A soberania popular será exercida pelo sufrágio universal e pelo voto direto e secreto, com valor igual para todos e mediante plebiscito, referendo, veto, pela iniciativa popular no processo legislativo, pela participação popular nas decisões e pela fiscalização sobre os atos e contas da administração municipalằ\_\_
 

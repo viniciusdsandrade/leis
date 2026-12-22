@@ -21,7 +21,7 @@ LEI N.° 4.338 , de 17 de dezembro de 1981 Reconhece de Utilidade Publica CENTRO
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecido de Utilidade Pública o CENTRO SOCIAL EBENEZER, com sede e foro no Alto da Bôa Vista, Bayeux-Pb, vinculado administrativamente à Igreja Batista Independente daquela cidade.
+**Art. 1º** - Fica reconhecido de Utilidade Pública o CENTRO SOCIAL EBENEZER, com sede e foro no Alto da Bôa Vista, Bayeux-Pb, vinculado administrativamente à Igreja Batista Independente daquela cidade.
 
 **Art. 2º** - Esta Lei tem vigência na data de sua publica ção, revogadas todas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 17 de dezembro de 1981; 932 da Proclanação da República. (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETÁRIO DO INTERIOR E JUSTIÇA
 

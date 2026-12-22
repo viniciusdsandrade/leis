@@ -19,10 +19,10 @@ ESTADO DA PARAÍBA ASSEMBLEIA LEGISLATIVA João Pessoa, P. B.
 
 LEI N° 1.230, DE 2O DE JUIHO DE 1955. oncede subvençgo i ociedade dos Amigos da Musi O Prosidente da Assembléia fas saber que e Poder Le giglativo do Estado decreta e promulga a seguinte leis
 
-**Art. 18** - Fica concedida à Sociedade dos Amigos Música, sediada nesta Capital, uma subvenção mensal de @$ 3.000,00 três mil cruzeiros).
+**Art. 1º** - Fica concedida à Sociedade dos Amigos Música, sediada nesta Capital, uma subvenção mensal de @$ 3.000,00 três mil cruzeiros).
 
-**Art. 28** - Para ocorrer à despesa con a execugão deg ta Lei, fica aberto à Secretaria de Educação e Saude, o crédito se - cessário.
+**Art. 2º** - Para ocorrer à despesa con a execugão deg ta Lei, fica aberto à Secretaria de Educação e Saude, o crédito se - cessário.
 
-**Art. 38** - A presente Lei entrará en vigor na data de sua publicação.
+**Art. 3º** - A presente Lei entrará en vigor na data de sua publicação.
 
-**Art. 48** - Revogan-se as disposições en contrério. 20 de Julho de 1º55o da Assemblóla Legialativa do Batado de Paraíba, Remiatem PRESIDENTE Dando Aleneu Orreir 28 SECRETÁRIO (Publicado no DIÁRIO LEGISLATIVO, de 22-Julho-1955)
+**Art. 4º** - Revogan-se as disposições en contrério. 20 de Julho de 1º55o da Assemblóla Legialativa do Batado de Paraíba, Remiatem PRESIDENTE Dando Aleneu Orreir 28 SECRETÁRIO (Publicado no DIÁRIO LEGISLATIVO, de 22-Julho-1955)

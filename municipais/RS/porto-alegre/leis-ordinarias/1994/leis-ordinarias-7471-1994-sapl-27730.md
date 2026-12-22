@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 26478/1994 Rep
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/27730"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Lei%207471.pdf"
 sha256_fonte: "506caacf2b147dfca8958a0e9bf8c69a07c4a9dcf444d95724144b07f5354b1e"
-sha256_texto: "31421facacc92605624126a71de9d075b344613905203d571387086a56632694"
+sha256_texto: "f3c6b43a922f352c3a4298abce01f7035efe41ef6d5ea226490b940ef0367ce8"
 baixado_em: "2026-12-22"
 ---
 
@@ -42,7 +42,7 @@ r 2002-13603282-20205-Administração e Conservação de Parques, Praças e Jard
 
 **Art. 3** Q - Ficam, ainda, os Departamentos Munic ipais de Habitação e de Limpeza Urbana autorizados a abrir créditos decorrentes desta Lei.
 
-Art. 5Q - Revogam-se as disposições em contrário. PREFEITURA MUNICIPAL DE PORTO ALEGRE, 24 de agosto
+Art. 5º - Revogam-se as disposições em contrário. PREFEITURA MUNICIPAL DE PORTO ALEGRE, 24 de agosto
 
 Tarso Genro, Prefeito.
 

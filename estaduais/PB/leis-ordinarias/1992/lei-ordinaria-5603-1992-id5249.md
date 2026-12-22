@@ -25,11 +25,11 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica o Poder Executivo autorizado a realizar operação de empréstimo, no valor de até Cr$ 17.000.000.000,00 (dezessete bilhões de cruzeiros), destinados ao pagamento de indenizações e demais vantagens trabalhistas aos funcionários do PARAIBAN Banco do Estado da Paraíba S/A e PARAIBAN - Crédito Imobiliário S/A, que tiverem seus contratos de trabalho rescindidos.
 
-Art. 2Q - Fica ainda o Governo do Estado autorizado a adquirir, junto ao Banco Central do Brasil, créditos e direitos trabalhistas dos empregados das empresas do Sistema Financeiro PA RAIBAN, no montante e para os fins previstos no art. lQ desta Lei.
+Art. 2º - Fica ainda o Governo do Estado autorizado a adquirir, junto ao Banco Central do Brasil, créditos e direitos trabalhistas dos empregados das empresas do Sistema Financeiro PA RAIBAN, no montante e para os fins previstos no art. lQ desta Lei.
 
-Art. 3Q - Como garantia das operações previstas nesta Lei, o Poder Executivo poderá vincular quotas-partes do Fundo de Participação dos Estados - FPE ou outros recursos do Tesouro do Estado.
+Art. 3º - Como garantia das operações previstas nesta Lei, o Poder Executivo poderá vincular quotas-partes do Fundo de Participação dos Estados - FPE ou outros recursos do Tesouro do Estado.
 
-Art. 4Q - Esta Lei entra em vigor na data de sua blicação, revogadas as disposições em contrário.
+Art. 4º - Esta Lei entra em vigor na data de sua blicação, revogadas as disposições em contrário.
 
 CAE/nvs
 

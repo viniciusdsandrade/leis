@@ -23,8 +23,8 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 Art. 1e - Fica concedida à Faculdade de Me dicina da Paraíba a subvenção anual de $ 240.000,00 (duzentos e quarenta mil cruzeiros).
 
-**Art. 20** - A subvenção referida no artigo anterior será paga em duodécimos.
+**Art. 2º** - A subvenção referida no artigo anterior será paga em duodécimos.
 
-**Art. 30** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 22 de Janeiro de 1951; 630 da Proclamação da República. Mase Targins
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 22 de Janeiro de 1951; 630 da Proclamação da República. Mase Targins
 
 PUBLICADO NO DIÁRIO OFICIAL DESTA DATA. SECRETARIA DO GOVÊRNO, 23-Jane1ro-1951

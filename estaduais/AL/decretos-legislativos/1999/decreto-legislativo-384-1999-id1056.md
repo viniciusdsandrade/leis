@@ -21,6 +21,6 @@ DECRETO LEGISLATIVO N° 384 de 05 de de 1999. julho APROVA AS CONTAS DO TRIBUNAL
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga o seguinte Decreto Legislativo:
 
-**Art. 19** - Ficam aprovadas as Contas do Tribunal de Contas do Estado de Alagoas relativas ao exercício de 1997.
+**Art. 1º** - Ficam aprovadas as Contas do Tribunal de Contas do Estado de Alagoas relativas ao exercício de 1997.
 
-**Art. 29** - Este Decreto Legislativo entrará em vigor na da ta de sua publicação, revogadas as disposições em contrário. GABINETE DA PRESIDENTE DA ASSEMBLEIA LEGISLATIVA ESTADUAL DE ALAGOAS, em Maceió, 05 de julho de 1999. Deputada ZIANE COSTA Presidente PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ESTA DO DE ALAGOAS, em Maceió, 05 de julho de 1999. JOTA DUARTE Diretor Geral
+**Art. 2º** - Este Decreto Legislativo entrará em vigor na da ta de sua publicação, revogadas as disposições em contrário. GABINETE DA PRESIDENTE DA ASSEMBLEIA LEGISLATIVA ESTADUAL DE ALAGOAS, em Maceió, 05 de julho de 1999. Deputada ZIANE COSTA Presidente PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ESTA DO DE ALAGOAS, em Maceió, 05 de julho de 1999. JOTA DUARTE Diretor Geral

@@ -21,6 +21,6 @@ LEI N° 982, DE 9 DE DEZEMBRO DE 1953. gutoriza a concesaño de pensao.
 
 O Presidente da Asseabléia fas saber que o Poder Legialativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Governo do Estado autorisado a conceder a Vercelêncio Galvão de Parias, ex-cabo de Policia M111 - tar do Estado, a pensão sensal de &$ 500,00 (quinhentos cruxeiros).
+**Art. 1º** - Fica o Governo do Estado autorisado a conceder a Vercelêncio Galvão de Parias, ex-cabo de Policia M111 - tar do Estado, a pensão sensal de &$ 500,00 (quinhentos cruxeiros).
 
-**Art. 28** - Fica, 1fualmente, o Governo do Betado autorizado a abrir o crédito especial necessário ao cumprisento des ta ial, que entrará en vigor se data de sua pablicação, revogadas as disposições na contrário. Paço de desembléia Lorialativa do Retado de Pa- relba, 9 de Dezembro de 1955- PRESIDENIE 18 SECHERÁRIO Asas tra Z8 SECRETÁRIO (Publicada no DIÁRIO DA ASEMBLÉIA LEGISLATIVA do dia 5-Janeiro‚1954)
+**Art. 2º** - Fica, 1fualmente, o Governo do Betado autorizado a abrir o crédito especial necessário ao cumprisento des ta ial, que entrará en vigor se data de sua pablicação, revogadas as disposições na contrário. Paço de desembléia Lorialativa do Retado de Pa- relba, 9 de Dezembro de 1955- PRESIDENIE 18 SECHERÁRIO Asas tra Z8 SECRETÁRIO (Publicada no DIÁRIO DA ASEMBLÉIA LEGISLATIVA do dia 5-Janeiro‚1954)

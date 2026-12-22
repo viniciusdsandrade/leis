@@ -21,10 +21,10 @@ LEI Nº 681, de 21 de dezembro de 1951. Concede auxílio è "Escola Normal Padre
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica concedido à "Escola Normal Padre Diniz" do Municipio de Misericordia, néste Estado, o auxí11o de ($ 100 000,00 (cem mil cruzeiros), para terminar os serviços de construção do prédio.
+**Art. 1º** - Fica concedido à "Escola Normal Padre Diniz" do Municipio de Misericordia, néste Estado, o auxí11o de ($ 100 000,00 (cem mil cruzeiros), para terminar os serviços de construção do prédio.
 
-**Art. 22** - O referido auxílio podera ser feito em prestações mensais de @$ 10 000,00 (dez m11 cruzeiros).
+**Art. 2º** - O referido auxílio podera ser feito em prestações mensais de @$ 10 000,00 (dez m11 cruzeiros).
 
-**Art. 32** - Revogam-se as disposições em con trário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 21 de dezembro de 1951; 630 da Proclamação da Repú - blica. as Fernante retines
+**Art. 3º** - Revogam-se as disposições em con trário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 21 de dezembro de 1951; 630 da Proclamação da Repú - blica. as Fernante retines
 
 Publicada no DIÁRIO OFICIAL de 83 do corrente. SECRETARIA DO GOVERNO, 24-Dezembro-1951 — >

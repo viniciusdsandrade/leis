@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 472, de 12 de abril de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 LEI NO 472, DE 12 DE ABRIL DE 1993.
@@ -21,15 +23,15 @@ Matéria vetada pelo Governador do Estado e mantida pela Assembléia Legislativa
 
 A Assembléia Legislativa do Estado de Rondônia manteve e eu, Silvernani Santos, Presidente da Assembléia Legislativa, nos termos do § 79, do art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-Art. 1Q - Ficam as escolas públicas e parti culares a nível de 19 e 29 graus no Estado .de Rondônia, obrigadas a^incluir nos currículos escolares a disciplina de Ciência Política.
+Art. 1º - Ficam as escolas públicas e parti culares a nível de 19 e 29 graus no Estado .de Rondônia, obrigadas a^incluir nos currículos escolares a disciplina de Ciência Política.
 
-Art. 2Q - Compete ã Secretaria de Estado da Educação, analisar e selecionar os assuntos a serem aborda dos, concernentes ã disciplina.
+Art. 2º - Compete ã Secretaria de Estado da Educação, analisar e selecionar os assuntos a serem aborda dos, concernentes ã disciplina.
 
 **Art. 3°** - 0 Poder Executivo regulamentará a presente\_Lei no prazo de 90 (noventa) dias, a contar da sua publicação.
 
-**Art. 49** Esta Lei entra em vigor na data de sua publicação.
+**Art. 4º** Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 59** - Revogam-afe ãs disposições em contrário,
+**Art. 5º** - Revogam-afe ãs disposições em contrário,
 
 ASSEMBLÉIA LEGISLAI M/A, 12 de abril de 19 93.
 

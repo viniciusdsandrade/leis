@@ -21,8 +21,8 @@ LEI N. 1.455,de 21 de março Considero do utilidade pú blica a Acederia de Acor
 
 O Governador do Estado da Paralba: Faço seber que o Poder Jogislativo decreta e eu sanciono a soguinte Ici:
 
-**Art. 18** - Fica reconhecido como de utilidade piblica a Academia de Acordeon Alezandro, desta Capital.
+**Art. 1º** - Fica reconhecido como de utilidade piblica a Academia de Acordeon Alezandro, desta Capital.
 
-**Art. 29** - Esta lei entrará em vigor na datad sua publicação. Palácio do Govôrno do Estado da Paraíba, em João Possos, 21 de março de 1956, 680 da Proclamação da Repúbli Hasia Nitrica
+**Art. 2º** - Esta lei entrará em vigor na datad sua publicação. Palácio do Govôrno do Estado da Paraíba, em João Possos, 21 de março de 1956, 680 da Proclamação da Repúbli Hasia Nitrica
 
 PUBLICADA NO DIARIO OFICIAL DE MANÇO CURAS TE GASINSIE CIVIL DO GOVEREADOR, 27-MAAÇO-1952

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 636, de 22 de novembro de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA
 
 LEI NQ 63 6 , DE 22 DE NOVEMBRO DE 1995
@@ -21,11 +23,11 @@ Autoriza o Poder Executivo a contrair empréstimo junto ao mercado financeiro in
 
 0 GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-Art. 1Q - Fica o Poder Executivo autori zado a contrair empréstimo junto ao mercado financeiro interno e externo até o montante de R$ 150.000,000,00 (cento e cinqüenta mi lhões de reais).
+Art. 1º - Fica o Poder Executivo autori zado a contrair empréstimo junto ao mercado financeiro interno e externo até o montante de R$ 150.000,000,00 (cento e cinqüenta mi lhões de reais).
 
 **Parágrafo único** -VETADO.
 
-Art. 2Q - O empréstimo de que trata o artigo anterior destina-se à seguinte aplicação:
+Art. 2º - O empréstimo de que trata o artigo anterior destina-se à seguinte aplicação:
 
 I - no custeio de despesas com projetos de investimentos nos setores agropecuários, comercial, industrial, social e de infraestrutura básica;
 
@@ -33,7 +35,7 @@ II - na cobertura do "déficit" relacio nado às despesas com ações governamen
 
 III - serão nulos todos os pagamentos rea lizados com inobservância do disposto nesta Lei, respondendo civil e criminalmente a autoridade que autorizar o pagamento.
 
-Art. 3Q - A contratação do empréstimo submeter-se-á aos seguintes parâmetros:
+Art. 3º - A contratação do empréstimo submeter-se-á aos seguintes parâmetros:
 
 .\* g\*^\* <$> l\\*\\0 \*\*-
 
@@ -45,9 +47,9 @@ I - amortização ao final de 03 (três) anos, com carência de 12 (doze) meses;
 
 II - taxa de juros praticada no mercado internacional, no limite máximo de 14% (quatorze por cento) ao ano.
 
-Art. 4Q - a garantia do empréstimo será por cessão de direito de quotas ou parcelas de receitas constitu cionalmente asseguradas ao Estado.
+Art. 4º - a garantia do empréstimo será por cessão de direito de quotas ou parcelas de receitas constitu cionalmente asseguradas ao Estado.
 
-Art. 5Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 5º - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 6°** - Revogam-se as disposições em contrário.
 

@@ -21,17 +21,17 @@ LEI N. Fixa o efetivo da Polícia Mil1 tar do Estado para o exercício de 1951.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - A Polícia Militar do Estado da Paraíba terá, para o exercício de 1951, o efetivo de 51 0f1- cíais e 1 311 praças, distribuidos de acôrdo com o quadro-re sumo anexo, reduzindo-se o efetivo naquelas proporçoes, assim como as dotaçoes correspondentes, na parte da despesa or çamentária .
+**Art. 1º** - A Polícia Militar do Estado da Paraíba terá, para o exercício de 1951, o efetivo de 51 0f1- cíais e 1 311 praças, distribuidos de acôrdo com o quadro-re sumo anexo, reduzindo-se o efetivo naquelas proporçoes, assim como as dotaçoes correspondentes, na parte da despesa or çamentária .
 
 **Parágrafo único** - A Companhia de Bombeiros, como parte integrante da Polícia M1litar, subordinada direta mente ao Comando Geral dessa Corporação, terá, para o mesmo exercício, o efetivo de 4 oficiais e 81 praças, de acôrdo con o quadro anexo.
 
-**Art. 20** - Vetado.
+**Art. 2º** - Vetado.
 
 **Art. 3º** - Fica elevada de (] 1,00 para ..C! 1,50 a quantia a ser paga por quilômetro, nos casos previs - tos pelo Decreto-Lei n° 428, de 4 de junho de 1943.
 
-**Art. 48** - Enquanto as sédes do 2º B.I. da Companhia de Bombeiros forem isolados, os seus comandantes terão direito à percepção mensal da importância de ) 300,00 (trezentos cruzeiros), cada um, a título de representação.
+**Art. 4º** - Enquanto as sédes do 2º B.I. da Companhia de Bombeiros forem isolados, os seus comandantes terão direito à percepção mensal da importância de ) 300,00 (trezentos cruzeiros), cada um, a título de representação.
 
-**Art. 58** - São mantidas as diárias a que se refere o artigo 30 da Lei n° 289, de 23 de dezembro de 1948, bem como, as gratificações a que se refere o artigo 80 da
+**Art. 5º** - São mantidas as diárias a que se refere o artigo 30 da Lei n° 289, de 23 de dezembro de 1948, bem como, as gratificações a que se refere o artigo 80 da
 
 Lei n° 150, de 10 de dezembro de 1947, com exceção da repre-
 
@@ -39,7 +39,7 @@ Publicado no DIÁRIO OFICIAL de 10 do corrente. SECRETARIA DO GOVÊRNO, 11-Dezem
 
 sentação do Comando Geral, que será arbitrada pelo Chefe do Executivo, conforme prescreve o parágrafo único do artigo 26 do Decreto-Lei nº 706, de 4 de agosto de 1945.
 
-**Art. 60** - Para garantia do fardamento rece bido pelas praças, será descontado dos vencimentos de cada un, no primeiro ano de alistamento, a quantia de 0) 20,00 men sais, sendo recolhida à Tesouraria Geral da Polícia Militar e escriturada como depósito especial.
+**Art. 6º** - Para garantia do fardamento rece bido pelas praças, será descontado dos vencimentos de cada un, no primeiro ano de alistamento, a quantia de 0) 20,00 men sais, sendo recolhida à Tesouraria Geral da Polícia Militar e escriturada como depósito especial.
 
 **§1°** - As quantias descontadas serão restituidas quando as praças obtiveren baixa, ou forem promovidas a 38 sargento, ou elevadas a artífice de terceira classe, de duzindo-se, porém, a importância das dívidas para com a Fa - Igual restituição se fará àquelas qua atin zenda Estadual. girem dez (10) anos de serviço ininterrupto.
 
@@ -51,7 +51,7 @@ Art. 7e - Ao oficial de dia à Polícia M111 tar será abonada uma etapa arranch
 
 Art. 8e - É fixada em () 800,00 o funeral para o oficial, 0) 500,00 para sub-tenente, ($ 350,00 para sar gento e () 250,00 para as praças, quando reformados.
 
-**Art. 98** - É fixada em () 10,00 a etapa das praças, podendo o Corando Geral aumentá-la ou diminuí-la, no segundo semestre, considerando a alta ou baixa dos gêneros a limentícios, sem entretanto aumentar os vencimentos.
+**Art. 9º** - É fixada em () 10,00 a etapa das praças, podendo o Corando Geral aumentá-la ou diminuí-la, no segundo semestre, considerando a alta ou baixa dos gêneros a limentícios, sem entretanto aumentar os vencimentos.
 
 **Art. 10** - Nenhum oficial intendente poderá permanecer, por mais de un ano, nas funções de Tesoureiro, al moxarife ou aprovisionador, devendo o Comandante proceder ao necessário rodízio entre os que se encontram no serviço da Corporação.
 

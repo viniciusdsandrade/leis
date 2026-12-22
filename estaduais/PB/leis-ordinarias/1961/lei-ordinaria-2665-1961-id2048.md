@@ -21,11 +21,11 @@ LEI N. 2.665 de 22 de dezembro de 1961 Cria, no município de São Bento, o Cart
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica criado no nunicípio de São Bento, o Cartório de Registro Civil de Pessoas Naturaia, ...(VE TADO).
+**Art. 1º** - Fica criado no nunicípio de São Bento, o Cartório de Registro Civil de Pessoas Naturaia, ...(VE TADO).
 
-**Art. 28** - ... (VETADO).
+**Art. 2º** - ... (VETADO).
 
-**Art. 32** - Revogadas as disposições em contrá - rio, esta Lei entrará en vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraiba, João Pessoa, 22 de dezembro de 1961; 72ª da Proclamação da República.
+**Art. 3º** - Revogadas as disposições em contrá - rio, esta Lei entrará en vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraiba, João Pessoa, 22 de dezembro de 1961; 72ª da Proclamação da República.
 
 PUBLICADO NO D.O. 8m22/ 12 / 1061
 

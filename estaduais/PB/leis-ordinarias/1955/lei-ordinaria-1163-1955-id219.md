@@ -21,13 +21,13 @@ LEI N. 1.163, de 17 de março Aumenta vencimentos de funcioná- dos oficiais e p
 
 O Governador do Estado da Paraíba, : Faço saber que o Poder Legislativo decreta eu sanciono a seguinte Lei:
 
-**Art. 10** - Os padrões alfabéticos de vencimen - tos, acrescidos das letras X e Z, passam a ter os seguintes valo - res mensais: ..... @ 1.100,00 A ....... 1.200,00 B ...... 1.300,0ął C .......... . ... . 1.400,00 D ........ 1.600,0zął 1,800,00 2.000,00 2.200,00 2.400,0ął 2.600,00 2.800,00 3.000,00 3.200,0oł 3.500,00 4.000,0oął
+**Art. 1º** - Os padrões alfabéticos de vencimen - tos, acrescidos das letras X e Z, passam a ter os seguintes valo - res mensais: ..... @ 1.100,00 A ....... 1.200,00 B ...... 1.300,0ął C .......... . ... . 1.400,00 D ........ 1.600,0zął 1,800,00 2.000,00 2.200,00 2.400,0ął 2.600,00 2.800,00 3.000,00 3.200,0oł 3.500,00 4.000,0oął
 
 Publicado no DIÁRIO OFICIAL desta data. GABINETE CIVIL DO GOVERNADOR, 19-março-1955 SECRETÁRIO DO GOVÊRNO
 
 • 2 - 4.500,00 5.000,0ął 5.500,00 6.000,00 • • 7.000,00 8.000,00 9.000,00 10.000,00 \* ............ 11.000,00
 
-**Art. 20** - São classificados:
+**Art. 2º** - São classificados:
 
 a) no padrão X, os cargos de Secretários do In terior e Segurança Pública, Secretário de Educação e Saúde, Secretário da Agricultura, Viação e Obras Públicas e Secretário das F1- nanças;
 
@@ -57,23 +57,23 @@ n) no padrão F, o cargo de B1bl1otecário do Co légio Estadual de João Pessoa
 
 o) no padrão E, o cargo de Ajudante de Almoxarife da Assistência a Psicopatas.
 
-**Art. 30** - Ficam criados: 2 cargos de Merceolg gista, padrão M, lotados, 1 na Colônia Getúlio Vargas e outro no Departamento de Saúde; 1 cargo de Secretário do Colégio Estadual de João Pessoa, padrão N$ 1 cargo de Datiloscopista, padrão F, 10 tado no Instituto de Polícia Técnica; 1 cargo de Fiscal de Patrimônio do Estado, padrão I} 1 cargo de Diretor de Divisão de Seleção e Aperfeiçoamento, padrão Q, lotado no D.S.P.} 1 cargo de Técnico de Mecanização, padrão N, lotado na Secretaria das Finanças , todos isolados de provimento efetivo integrantes do Quadro Perma - nente do Estado; 1 função gratificada de Chefe de Secção de Seleção e Aperfeiçoamento, FG-3, no D.5.P.; 1 função gratificada de Chefe do Serviço de Administração, FC-4, no Instituto de Polícia Técnica.
+**Art. 3º** - Ficam criados: 2 cargos de Merceolg gista, padrão M, lotados, 1 na Colônia Getúlio Vargas e outro no Departamento de Saúde; 1 cargo de Secretário do Colégio Estadual de João Pessoa, padrão N$ 1 cargo de Datiloscopista, padrão F, 10 tado no Instituto de Polícia Técnica; 1 cargo de Fiscal de Patrimônio do Estado, padrão I} 1 cargo de Diretor de Divisão de Seleção e Aperfeiçoamento, padrão Q, lotado no D.S.P.} 1 cargo de Técnico de Mecanização, padrão N, lotado na Secretaria das Finanças , todos isolados de provimento efetivo integrantes do Quadro Perma - nente do Estado; 1 função gratificada de Chefe de Secção de Seleção e Aperfeiçoamento, FG-3, no D.5.P.; 1 função gratificada de Chefe do Serviço de Administração, FC-4, no Instituto de Polícia Técnica.
 
-**Art. 42** - Fica desdobrada a atual Divisão do Pessoal, Seleção e Aperfeiçoamento em duas: Divisão do Pessoal e Divisão de Seleção e Aperfeiçoamento.
+**Art. 4º** - Fica desdobrada a atual Divisão do Pessoal, Seleção e Aperfeiçoamento em duas: Divisão do Pessoal e Divisão de Seleção e Aperfeiçoamento.
 
 **Parágrafo único** - À Divisão de Seleção e Aperfeiçoamento caberá selecionar e aperfeiçoar o pessoal destinado ao serviço do Estado, bem assim, presidir ao processamento das prono- ções •
 
-**Art. 58** - A carreira de Agrônono passa a ter a seguinte estrutura: 3 cargos da classe & 2 cargos da classe R
+**Art. 5º** - A carreira de Agrônono passa a ter a seguinte estrutura: 3 cargos da classe & 2 cargos da classe R
 
 - 5- 2 cargos da classe Q 6 cargos da classe P 6 cargos da classe O
 
-**Art. 69** - Os atuais titulares das classe Q, P, 0, N e M da carreira reestruturada no artigo anterior passarão a ocupar, automatica e respectivamente as classes 8, R, Q, P e 0.
+**Art. 6º** - Os atuais titulares das classe Q, P, 0, N e M da carreira reestruturada no artigo anterior passarão a ocupar, automatica e respectivamente as classes 8, R, Q, P e 0.
 
-**Art. 72** - São criados mais 2 cargos de Engenhed ro Civil, padrão Q, 1solados e de provimento efetivo, integrantes do Quadro Permanente do Estado, passando a ter igual padrão o único ora existente.
+**Art. 7º** - São criados mais 2 cargos de Engenhed ro Civil, padrão Q, 1solados e de provimento efetivo, integrantes do Quadro Permanente do Estado, passando a ter igual padrão o único ora existente.
 
-**Art. 80** - Bleva-se também para 0, o padrão dos cargos de químico, do Quadro Permanente do Estado.
+**Art. 8º** - Bleva-se também para 0, o padrão dos cargos de químico, do Quadro Permanente do Estado.
 
-**Art. 98** - Cria-se o Quadro do Pessoal dos Gabi netes Civil e Militar do Governador, que passa a ser constituido dos seguintes cargos isolados, de provimento efetivo e respectivos padrões de vencimentos:
+**Art. 9º** - Cria-se o Quadro do Pessoal dos Gabi netes Civil e Militar do Governador, que passa a ser constituido dos seguintes cargos isolados, de provimento efetivo e respectivos padrões de vencimentos:
 
 I - GABINETE CIVIL 1 Diretor de Expediente • Contabilidade, pa - drao P 1 Assistente Técnico de Bstatística, padrão P 1 B1bl1otecário, padrão J 1 Arquivista, padrão J 2 Amanuenses, padrão J 1 Mordomo, padrão J 1 Ajudante de Mordomo, padrão H 2 Porteiros, padrão H 4 Contínuos, padrão G 3 Zeladores, padrão E 1 Jardineiro, padrão F
 

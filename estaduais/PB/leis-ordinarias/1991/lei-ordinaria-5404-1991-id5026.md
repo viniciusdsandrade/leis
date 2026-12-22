@@ -215,7 +215,7 @@ e) Companhia de Desenvolvimento de Recursos Minerais;
 
 f) Fundação Centro de Tecnologia Industrial da Paraíba.
 
-Art. 9Q - Ficam extintos na estrutura organizacional básica do Poder Executivo os seguintes órgãos e respectivos cargos de provimento em comissão e funções gratificadas que os integram:
+Art. 9º - Ficam extintos na estrutura organizacional básica do Poder Executivo os seguintes órgãos e respectivos cargos de provimento em comissão e funções gratificadas que os integram:
 
 I - Secretaria de Desenvolvimento Urbano e Regional;
 

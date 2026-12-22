@@ -21,10 +21,10 @@ LEI N. 1.764, de 5 de de 19 57 noventro Antrales e Germo de Estado e prodidr e e
 
 O Governador do Estado da Paraíba: Peco so Mt Te e Poder Inciartivo decroto e Mirto Lei: C11
 
-**Art. 18** - O Govêrno do Estado, por solicita - ção de COAP, proibirá e arído de torte ou farelo de algedãora Os Est muno a produção não fôr sufistente do bovino dêsto Istado. or fr fgrafo único - Bre decirão governarental Por serí. cumpeida, tetras do In tado, pelos sopvidores do Fisco, que protificação por services extraordivé- Pion, no forra da legialação en vicer.
+**Art. 1º** - O Govêrno do Estado, por solicita - ção de COAP, proibirá e arído de torte ou farelo de algedãora Os Est muno a produção não fôr sufistente do bovino dêsto Istado. or fr fgrafo único - Bre decirão governarental Por serí. cumpeida, tetras do In tado, pelos sopvidores do Fisco, que protificação por services extraordivé- Pion, no forra da legialação en vicer.
 
-**Art. 22** - de fimre prouteras de torte ou fa rolo enviarão, quiseratrento, à COMP ou à repartição que The suceder, no provisão de sua produção, paro o devido contrô1 e andk le órEc" a farafo ínico - Par o marificação do tec do proteine, óleo, etc. os produtores enviarão, por quinzena, ao Laboratório Bromatológico de Betado, amostras para o exame do reforido reterial.
+**Art. 2º** - de fimre prouteras de torte ou fa rolo enviarão, quiseratrento, à COMP ou à repartição que The suceder, no provisão de sua produção, paro o devido contrô1 e andk le órEc" a farafo ínico - Par o marificação do tec do proteine, óleo, etc. os produtores enviarão, por quinzena, ao Laboratório Bromatológico de Betado, amostras para o exame do reforido reterial.
 
-**Art. 38** - O Govo poré, à Maresição de COAB, funcionários de Secretaria de Aprionire, pere ficcalizar a procução diária de terte os de Errelo de serento de alemãons fabricas de Estado.
+**Art. 3º** - O Govo poré, à Maresição de COAB, funcionários de Secretaria de Aprionire, pere ficcalizar a procução diária de terte os de Errelo de serento de alemãons fabricas de Estado.
 
 GOVÊRNO DA PARAÍBA 0 - de e torta ou o frrole produzidos eX torno, polarão ser 11mpedos comodelos, coderon da COAF. Pt. 50 -Ạota Iei entrerá en visor ne deta de Monção, revegal: se dispostões or con pário. Ácio de Cov rno de Patado de Parelha, Pal : en • 70ão Dar, E do maripo do 1957, 699 de Frontaração de Topu teoria ditira

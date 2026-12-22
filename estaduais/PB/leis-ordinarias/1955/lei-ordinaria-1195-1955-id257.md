@@ -21,10 +21,10 @@ LEI N.1.195, de 2 de abr11 de 1955 Concede isenção de impostos e taxas.
 
 O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica concedida à firma Vilarim & Cia., estabelecida na cidade de Campina Grande, dêste Estado, pe- 10 prazo de cinco (5) anos, isenção de todos os impostos e taxas estaduais que incidirem sôbre a sua fábrica de chumbo de caça.
+**Art. 1º** - Fica concedida à firma Vilarim & Cia., estabelecida na cidade de Campina Grande, dêste Estado, pe- 10 prazo de cinco (5) anos, isenção de todos os impostos e taxas estaduais que incidirem sôbre a sua fábrica de chumbo de caça.
 
 **Art. 2°** - A isenção ora concedida terá vi - gência a partir da data da publicação da presente Lei.
 
-**Art. 30** - Revogam-se as disposições em contrá riO. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de abril de 1955, 670 da Proclamação da República.
+**Art. 3º** - Revogam-se as disposições em contrá riO. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de abril de 1955, 670 da Proclamação da República.
 
 Publicado no DIÁRIO OFICIAL de 10 do corrente. GABINETE CIVEL DO GOVERNADOR, 12-Aк911-2955 SECRETÁRIO DO GOVERNO

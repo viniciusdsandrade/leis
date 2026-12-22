@@ -21,10 +21,10 @@ LEI N.° 3.237 , de 11 de dezembro de 19 64 Autoriza o Govêrno do Estado a conc
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Govêrno do Estado autorizado a conceder uma pensão mensal de Cr$ 10. 000, 00 (dez mil cruzeiros) a dona Maria Finizo- la Coutinho, viúva do ex-Professor da Cadeira de Ciências e Vice-Diretor do Colégio Estadual, Dr. Manoel de Medeiros Coutinho.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder uma pensão mensal de Cr$ 10. 000, 00 (dez mil cruzeiros) a dona Maria Finizo- la Coutinho, viúva do ex-Professor da Cadeira de Ciências e Vice-Diretor do Colégio Estadual, Dr. Manoel de Medeiros Coutinho.
 
 **Art. 2º** - Fica igualmente o Govêrno do Estado autorizado a abrir o crédito especial necessário para o cumprimento da presente Lei.
 
-**Art. 39** - Esta Lei entrará em vigor na data de sua publi - cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de Dezembro de 1964; ano 76° da Proclamação da República.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publi - cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de Dezembro de 1964; ano 76° da Proclamação da República.
 
 TA DA 6.4

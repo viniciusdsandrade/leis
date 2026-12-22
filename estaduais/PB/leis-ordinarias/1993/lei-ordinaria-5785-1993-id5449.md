@@ -39,7 +39,7 @@ CAE/nvs ~
 
 -02-
 
-Art. 4Q - Esta Lei entra de sua publicação, retro ag ind o seu s ef eit os ao em vig or na da ta de 19 93 . dia lQ de ag os to
+Art. 4º - Esta Lei entra de sua publicação, retro ag ind o seu s ef eit os ao em vig or na da ta de 19 93 . dia lQ de ag os to
 
 Art. SQ - Revogam-se as disposições em contrário.
 

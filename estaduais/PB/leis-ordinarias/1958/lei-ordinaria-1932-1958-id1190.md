@@ -19,10 +19,10 @@ GOVERNO DA PARAIBA LEl Nº1.932 de 29 de Dezembro de 19 58 Concede pensão a Don
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 12** - Fica autorizado o Governo do Estado a conceder a pensão mensal de ($ 800,00 (oitocentos cruzeiros) a Dona Heloisa Gomes de Albuquerque e seus filhos menores, Clovis e Maria da Penha, dividida em três parcelas, una de ( 400,00 (quatrocentos cruzeiros) e duas de ( 200,00 (duzentos cruzeiros), respectivamente.
+**Art. 1º** - Fica autorizado o Governo do Estado a conceder a pensão mensal de ($ 800,00 (oitocentos cruzeiros) a Dona Heloisa Gomes de Albuquerque e seus filhos menores, Clovis e Maria da Penha, dividida em três parcelas, una de ( 400,00 (quatrocentos cruzeiros) e duas de ( 200,00 (duzentos cruzeiros), respectivamente.
 
 **Art. 2º** - Fica autorizado, ainda, o Governador do Esta do a abrir no exercício de 1958, o credito necessario ao cumprimento da presente Lei.
 
-**Art. 32** - Revogam-se as disposições em contrario. Palácio do Governo do Estado da Paraíba, en João Pes - soa, 29 de Dezembro de 1958, 702 da Proclamação da República. aus EN Q:
+**Art. 3º** - Revogam-se as disposições em contrario. Palácio do Governo do Estado da Paraíba, en João Pes - soa, 29 de Dezembro de 1958, 702 da Proclamação da República. aus EN Q:
 
 PUBLICADO NO D.O. DESTA DATA e Fm 3 / 1 / 1959

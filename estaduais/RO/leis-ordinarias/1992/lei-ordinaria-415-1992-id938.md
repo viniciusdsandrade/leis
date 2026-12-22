@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 415, de 30 de junho de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 U—- • /.
 
 GOVERNADORIA i
@@ -33,13 +35,13 @@ do Pessoal da Administração Direta do Poder Executivo, são as cons
 
 tantes dos Anexos I, II, III, IV, V, VI, VII, VIII, IX, X, XI, XII >l •v •N e XIII a esta Lei.
 
-Art. 2Q - Fica estipulado em Cr$.... 1.500,00 (Um mil e quinhentos cruzeiros) o valor do salário família inerente ao servidor estatutário.
+Art. 2º - Fica estipulado em Cr$.... 1.500,00 (Um mil e quinhentos cruzeiros) o valor do salário família inerente ao servidor estatutário.
 
-Art. 3Q - As despesas decorrentes da aplicação desta Lei, correrão por conta do orçamento vigente. A\*
+Art. 3º - As despesas decorrentes da aplicação desta Lei, correrão por conta do orçamento vigente. A\*
 
-**Art. 49** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos financeiros a 1Q de junho de 1992.
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos financeiros a 1Q de junho de 1992.
 
-Art. 5Q - Revogam-se as disposições •. em contrário.
+Art. 5º - Revogam-se as disposições •. em contrário.
 
 Palácio do Governo do Estado de Ron dônia, em 30 de junho de 1992, 104Q da República.
 

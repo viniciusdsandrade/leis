@@ -29,6 +29,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 4º** - Para ocorrer à despesa decorrente da execução desta Lei, no corrente exercício, fica o Poder Executivo autorizado a abrir o crédito especial da importância até 06 150.000,00 (cento e cinquenta mil cruzei ros).
 
-**Art. 59** - Esta Lei entrará em vigor no data de sua publicação, revogadas as disposições en contrário. Palácio do Govêrno do Estado da Paraíba, en essoa, de Cutubro de 1959; 712 da Procianação da República. ния
+**Art. 5º** - Esta Lei entrará em vigor no data de sua publicação, revogadas as disposições en contrário. Palácio do Govêrno do Estado da Paraíba, en essoa, de Cutubro de 1959; 712 da Procianação da República. ния
 
 PUBLICADO NO L.O. LESTA LAIA Of Em 25/10 / 1059 REPUB. POR INCORRECOES EM 5-11-59 2 6-11-59 EM

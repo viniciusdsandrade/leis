@@ -21,7 +21,7 @@ LEI N° 3.455, de 31 de dezembro de 1966. Dispõe sôbre o impôsto de transmis 
 
 O GOVERNADOR DO ESTADO DA PARAÍBA, usando das atribuições que lhe confere o art. 52, inciso I, da Constituição do Estado, combinado com o art. 59, do Ato Institucional n° 2, de 27 de outubro de 1965 e com o art. 32, § 39, da Emenda Constitucional n° 1, de 22 de dezembro de 1965, sanciona e promulga a seguinte Lei:
 
-**Art. 19** - O impôsto sôbre a transmissão de bens imóveis e de direitos a êles relativos incide sôbre:
+**Art. 1º** - O impôsto sôbre a transmissão de bens imóveis e de direitos a êles relativos incide sôbre:
 
 I - a transmissão da propriedade de bens imóveis, em consequência de:
 
@@ -53,13 +53,13 @@ IV - a cessão de direitos relativos às transmissões previstas nos incisos I e
 
 V - a permuta de bens e direitos a que se refere éstear tigo; Paragrafo único - Nas tranamissões decorrentes de suceg são legítima ou testamentaria, ocorrem tantos fatos geradores distintos quantos se jan os herdeiros ou legatários.
 
-**Art. 29** - Consideram-se bens imóveis, para efeitos d e imposto:
+**Art. 2º** - Consideram-se bens imóveis, para efeitos d e imposto:
 
 I - O solo, com a sua superfície, os seus acessórios e adjacências naturais, compreendendo as árvores e os frutos pendentes, o espaço aéreo e o subsolo;
 
 II - Tudo quanto o homem incorporar permanentemente a o solo, como a semente lançada à terra, os edifícios e as construções, de nodo que não possa retirar sem destruição, modificação, fratura ou dano.
 
-**Art. 38** - O impôsto é devido quando os bens trangmiti - dos ou sóbre os quais versarem os direitos cedidos, se situarem no território d o
+**Art. 3º** - O impôsto é devido quando os bens trangmiti - dos ou sóbre os quais versarem os direitos cedidos, se situarem no território d o
 
 GOVÊRNO DA PARAÍBA - 3 - Estado, ainda que a mutação patrimonial decorra de contrato celebrado ou de suces - são aberta fora do respectivo território.
 
@@ -105,7 +105,7 @@ c) manteren escrituração de suas receitas e despesas, en livros revestidos das
 
 **§ 4º** - O disposto nêste artigo não se aplica ¿ trans - missão de bens ou direitos, quando realizada em conjunto com a da totalidade d o patrimônio da pessoa jurídica alienante.
 
-**Art. 62** - A base de cálculo do impôsto é, em geral, o valor venal dos bens ou direitos, no momento da transmissão ou da cessão, segundo a estimativa fiscal aceita pelo contribuinte.
+**Art. 6º** - A base de cálculo do impôsto é, em geral, o valor venal dos bens ou direitos, no momento da transmissão ou da cessão, segundo a estimativa fiscal aceita pelo contribuinte.
 
 **§ 10** - Não havendo acôrdo entre a Fazenda e o contribu
 
@@ -113,7 +113,7 @@ c) manteren escrituração de suas receitas e despesas, en livros revestidos das
 
 **§ 29** - 0 valor estabelecido na forma déste artigo preva lece pelo prazo de 90 (noventa) dias, findo o qual sen o paganento do impôsto, far -ge-á nova avaliação.
 
-**Art. 78** - Nos casos abaixo especificados, a base é:
+**Art. 7º** - Nos casos abaixo especificados, a base é:
 
 I - na transnisgão por sucessão legítima ou testanentá- ria, o valor venal dos bens ou direitos, no momento daavaliação do inventário ou do arrolanento;
 
@@ -129,7 +129,7 @@ Art. 8e - A alíquota do impôsto é a que o Senado Pede - ral fixar, na forma d
 
 **§ 10** - Na transnissão por sucessão legitina ou testamen tária, a alíquota aplicável. é a vigorante no momento da liquidação do impôsto. § ?e - O nú-proprietário e o fideicomissário pagam o im pôsto de acôrdo con a alíquota vigorante no momento da extinção do usufruto ou da substituição do fideicomisso.
 
-**Art. 98** - Contribuinte do impôsto é:
+**Art. 9º** - Contribuinte do impôsto é:
 
 I - em geral, o adquirente dos bens ou direitos transmi tidos;
 

@@ -53,4 +53,4 @@ a) Um Cargo de Juiz de Direito de 2? en trância, símbolo PJ-2
 
 b) Um Cargo de Promotor de Justiça, sim bolo MP-2.
 
-**Art.30** - Esta Lei entra em vigor na da ta de sua publicação, revogadas as disposições em con trário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pesssoa, 17 de setembro de 1919; 9l° da Pro clamação da República. TARCISIO DE MIRANDA BURIT Ananias
+**Art.3º** - Esta Lei entra em vigor na da ta de sua publicação, revogadas as disposições em con trário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pesssoa, 17 de setembro de 1919; 9l° da Pro clamação da República. TARCISIO DE MIRANDA BURIT Ananias

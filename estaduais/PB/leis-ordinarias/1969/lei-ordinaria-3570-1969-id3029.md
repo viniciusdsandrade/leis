@@ -21,7 +21,7 @@ LEI N.° 3.570. , de 03 de de 1969 fevereiro Reconhece de utilidade pu blica o "
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de utlidade públi ca pública o "Instituto de Recreação Infantil", sociedade of Vil sem fins lucrativos, con séde e fôro na cidade de João Pessoa, capital déste Estado.
+**Art. 1º** - Fica reconhecida de utlidade públi ca pública o "Instituto de Recreação Infantil", sociedade of Vil sem fins lucrativos, con séde e fôro na cidade de João Pessoa, capital déste Estado.
 
 **Art. 2°** - Revogadas as disposições em contrá rio, esta Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, João Pessoa, 03 de fevereiro de 1969; 81º da Proclamação da República.
 

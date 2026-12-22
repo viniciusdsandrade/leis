@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica aprovado nos termos dos anexos I e II, desta Lei o remanejamento de dotações orçamentárias programadas no orçamento para o exercício financeiro de 1990, conforme disciplina o artigo 170, inciso I, da Constituição Estadual.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 18 de dezembro de 1990; 102Q da Proclamação da República.
 

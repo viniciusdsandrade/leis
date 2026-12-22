@@ -29,17 +29,17 @@ O GOVERNADOR DO ESTADO DA PARAlsA:
 
 ... aço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-**Art. 10** O verso das faturas da CAGEPA devera ser reservado para a divulgação de informações sobre menores desaparecidos.
+**Art. 1º** O verso das faturas da CAGEPA devera ser reservado para a divulgação de informações sobre menores desaparecidos.
 
 **Art. 2°** Os dados divulgados deverão ser fornecidos pela Secretaria de Estado da Segurança e da Defesa Social, mediante pedido formal do responsável pelo menor desaparecido, e supervisionados pelo Conselho Tutelar de cada município.
 
-**Art. 30** Nêo havendo informações disponfveis sobre menores desaparecidos, o verso da Fatura da CAGEPA deverá ser utilizado para a divulgação do Estatuto da Criança e do Adolescente, a critério do Conselho Tutelar.
+**Art. 3º** Nêo havendo informações disponfveis sobre menores desaparecidos, o verso da Fatura da CAGEPA deverá ser utilizado para a divulgação do Estatuto da Criança e do Adolescente, a critério do Conselho Tutelar.
 
-**Art. 40** As informações divulgadas deverão conter imagem nítída da criança, seu nome, idade. local de nascimento, telefones para denuncias e outros dados relevantes para sua identificação.
+**Art. 4º** As informações divulgadas deverão conter imagem nítída da criança, seu nome, idade. local de nascimento, telefones para denuncias e outros dados relevantes para sua identificação.
 
 **Art. 5°** Quando houver requerimento para a diVUlgação de mais de um menor desaparecido, todos constarao no verso da Fatura da CAGEPA, sem preJuizo da qualidade da identificação.
 
-**Art. 60** Esta lei poderá ser regulamentada para garantir a sua execução.
+**Art. 6º** Esta lei poderá ser regulamentada para garantir a sua execução.
 
 **Art. 7°** Esta lei entra em vigor na data de sua publicação
 

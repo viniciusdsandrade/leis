@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica estadualizada, em toda a sua extensão, a estrada que liga 'li Rodovia Estadual PB-420 à BR-116, passando pelas localidades do Sítio Riacho do Meio, no Município de Cajazeiras, Distritos de Marimbas, Tambor c Sítio Tabocas, localizados no Município de Cachoeiras dos Índios, terminando no Distrito de Balanças, também no Município de Cachoeiras dos índios .
+**Art. 1º** Fica estadualizada, em toda a sua extensão, a estrada que liga 'li Rodovia Estadual PB-420 à BR-116, passando pelas localidades do Sítio Riacho do Meio, no Município de Cajazeiras, Distritos de Marimbas, Tambor c Sítio Tabocas, localizados no Município de Cachoeiras dos Índios, terminando no Distrito de Balanças, também no Município de Cachoeiras dos índios .
 
-**Art. 20** A pavimentação, manutenção, conservação e segurança da rodovia ficarão à cargo do Departamento de Estradas de Rodagem do Estado da Paraíha - DEH/ PB.
+**Art. 2º** A pavimentação, manutenção, conservação e segurança da rodovia ficarão à cargo do Departamento de Estradas de Rodagem do Estado da Paraíha - DEH/ PB.
 
 **Art. 3°** Esta Lei entra em vigor na data de sua publicação.
 

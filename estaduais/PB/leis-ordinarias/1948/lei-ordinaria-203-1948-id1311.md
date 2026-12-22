@@ -21,10 +21,10 @@ LEI N° 203, DE 9 DE NOVEMBRO DE 1948 Concede subvenção às Sociedades Benefic
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica concedida uma subvenção anual de seis m11 cruzeiros ( @$ 6.000,00 ) a cada uma das Sociedades Be neficentes "São Vicente de Paula" localizadas nas cidades de São João do Cariri e Serra Branca.
+**Art. 1º** - Fica concedida uma subvenção anual de seis m11 cruzeiros ( @$ 6.000,00 ) a cada uma das Sociedades Be neficentes "São Vicente de Paula" localizadas nas cidades de São João do Cariri e Serra Branca.
 
-**Art. 28** - As subvenções de que trata esta lei serão pagas aos representantes legais das referidas Instituições, que na hipótese serão os seus respectivos Presidentes, a partir do més de Janeiro de 1949, para o que fica o Govêrno do Estado autorizado a abrir os créditos necessários.
+**Art. 2º** - As subvenções de que trata esta lei serão pagas aos representantes legais das referidas Instituições, que na hipótese serão os seus respectivos Presidentes, a partir do més de Janeiro de 1949, para o que fica o Govêrno do Estado autorizado a abrir os créditos necessários.
 
-**Art. 38** - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Pa raíba, en 9 de Novembro de 1948. Haria Pidinhas PRESIDENTE 18 SECRETÁRIO - 20 SECRETARI
+**Art. 3º** - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Pa raíba, en 9 de Novembro de 1948. Haria Pidinhas PRESIDENTE 18 SECRETÁRIO - 20 SECRETARI
 
 de novelabro Corrente. de novembro de 1918. 5 SetA-10

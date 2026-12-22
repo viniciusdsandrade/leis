@@ -21,6 +21,6 @@ LEI N° 1.482, DE 17 DE ABRIL DE 1956 Concede anmento de pensão a d. Júlia Siq
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Leis
 
-**Art. 18** - Pica o "ovêrno do Estado autorizado a aumentar para 1 800,00 ( oltocentos cruzeiros ) a pensão sensal de 0$ 500,00 ( quinhentos cruzeiros )concedida a d. Julia Siqueira Pon tes de Miranda, pela Lei n° 175, de 5 de novembro de 1948.
+**Art. 1º** - Pica o "ovêrno do Estado autorizado a aumentar para 1 800,00 ( oltocentos cruzeiros ) a pensão sensal de 0$ 500,00 ( quinhentos cruzeiros )concedida a d. Julia Siqueira Pon tes de Miranda, pela Lei n° 175, de 5 de novembro de 1948.
 
 Art. 2ª - É o Chefe do Govérno autorizado a abrir, no exereício financeiro de 1956, o crédito especial até ($ 3.600,00 ( trés mil e seiscentos cruzeiros ), para atender ao enmprimen- to da presente lei, que entrará em vigor na data de sua publicação, revogadas as disposições en contrario. Paço da Assembléia Legislativa do Estado da Paraíba, em João Possoa, 17 de abril de 1956. Ramos temano de ethe 2ª SECRETÁRIO PUBLICADA NO DIARIO OFICIAL DO PODER LEGISLATIVO DE 21-abr11-1956

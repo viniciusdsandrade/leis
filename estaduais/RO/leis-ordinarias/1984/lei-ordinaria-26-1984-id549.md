@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 26, de 14 de junho de 1984
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 y
 
 GOVERNO DO ESTADO D E RONDÔNIA.
@@ -29,13 +31,13 @@ vo a abrir créditos suple - mentares no Orçamento vigen te.
 
 I% Faço saber que a Assembléia Legislativa decreta e eu sanciono a se ; fcLj > - guinte Lei:
 
-**Art. 19** - Fica o Poder Executivo autorizado a abrir
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir
 
 créditos suplementares até o limite de cinqüenta por cento da recei ta orçada através da Lei n9 15, de 27 de dezembro de 1983 (Orçamento r Programa Anual de 1984).
 
 **Parágrafo único** - A autorização acima ê dada na for ma do disposto no art. 60, I, da Constituição da República, combina do com os arts. 79, I e 43, da Lei de Orçamento (Lei Federal n9 4.320, de 17 de março de 1964).
 
-**Art. 29** - Ficam incorporados automaticamente ao Or çamento referido no artigo 19 os créditos suplementares concedidos pela União, a titulo de pagamento de pessoal, durante o exercício de 1984, respeitados os valores e a destinação programática.
+**Art. 2º** - Ficam incorporados automaticamente ao Or çamento referido no artigo 19 os créditos suplementares concedidos pela União, a titulo de pagamento de pessoal, durante o exercício de 1984, respeitados os valores e a destinação programática.
 
 & I \ --•:
 
@@ -45,7 +47,7 @@ m \*• ^
 
 GOVERNO DO ESTADO D E R O N D Ô N I A
 
-**Art. 39** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Porto Velho-RO, /fy de junho de 1984 /
 

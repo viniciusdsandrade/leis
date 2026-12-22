@@ -23,8 +23,8 @@ LEI N$ 1.734, DE 12 DE JUNHO DE 1937. Abrigo De Sou do de Concede jazeiras.
 
 O Presidente da Assembléia faz saber que o Poder Legis lativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica concedido o aux1110 de 0$ 30.000,00 (tria ta mil cruzeiros) ao Abrigo D. Bosco, de Cajazeiras, neste Estado.
+**Art. 1º** - Fica concedido o aux1110 de 0$ 30.000,00 (tria ta mil cruzeiros) ao Abrigo D. Bosco, de Cajazeiras, neste Estado.
 
-**Art. 28** - É aberto o crédito de 1gual importância, para atender à despesa do auxílio ora concedido.
+**Art. 2º** - É aberto o crédito de 1gual importância, para atender à despesa do auxílio ora concedido.
 
-**Art. 30** - Revogam-se as disposições em contrario. Paço da Assembléia Legislativa do Estado da Paraiba, 22 de Jumho de 1957• чнайия Я л PRESIDENTE Celeres 18 SECRETÁRIO 20 SECRETÁRIO
+**Art. 3º** - Revogam-se as disposições em contrario. Paço da Assembléia Legislativa do Estado da Paraiba, 22 de Jumho de 1957• чнайия Я л PRESIDENTE Celeres 18 SECRETÁRIO 20 SECRETÁRIO

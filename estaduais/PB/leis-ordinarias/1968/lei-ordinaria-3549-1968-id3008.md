@@ -21,7 +21,7 @@ LEI N. 3.549, , de 15 de outubro de 19 68 Cria o Instituto de Previdência dos D
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - É criado o Instituto de Previdência dos Deputa dos Estaduais da Paraíba (IPDEPB), Autarquia Estadual com autonomia adninistra- tiva e financeira, personalidade juridica propria e jurisdição na Capital d o Estado, Vinculado ao Poder Legislativo.
+**Art. 1º** - É criado o Instituto de Previdência dos Deputa dos Estaduais da Paraíba (IPDEPB), Autarquia Estadual com autonomia adninistra- tiva e financeira, personalidade juridica propria e jurisdição na Capital d o Estado, Vinculado ao Poder Legislativo.
 
 **Art. 29** - São associados natos do IPDEPB os atuais deputados estaduais e os que, no futuro, forem eleitos, independentemente de idade e de exame de saude.
 

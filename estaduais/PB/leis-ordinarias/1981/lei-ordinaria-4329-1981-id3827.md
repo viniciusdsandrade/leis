@@ -37,4 +37,4 @@ IAL PUBLICADO NO: DESTA DATA Em / 81/2/1981 Ipudes
 
 E.P. GABINETE CIVIL DO GOVERNADOR LEI N° 4.329 DE 14 DE dezembro DE 1981 bem assim uma Sub-Delegacia de Polícia, com jurisdição no Distri to ora instituido, na forma da Lei.
 
-**Art. 42** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 14 de dezembro de 1981; 93º da Proclamação da Republica. (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETÁRIO DO INTERIOR E JUSTIÇA
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 14 de dezembro de 1981; 93º da Proclamação da Republica. (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETÁRIO DO INTERIOR E JUSTIÇA

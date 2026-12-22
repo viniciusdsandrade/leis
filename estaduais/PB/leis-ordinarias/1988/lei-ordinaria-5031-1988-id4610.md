@@ -21,13 +21,13 @@ LEI N.° de 19 88 5.031 maio Autoriza a doação de um terreno do Domínio do Es
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica o Poder Executivo autorizado a doar à Fun dação Legião Brasileira de Assistência, para a construção de novas ins talações na sua Divisão de Assistência ao Excepcional e Idoso, um terre no pertencente ao Estado, situado à rua Jesus de Nazaré, nesta Capital.
+**Art. 1º** - Fica o Poder Executivo autorizado a doar à Fun dação Legião Brasileira de Assistência, para a construção de novas ins talações na sua Divisão de Assistência ao Excepcional e Idoso, um terre no pertencente ao Estado, situado à rua Jesus de Nazaré, nesta Capital.
 
-**Art. 20** - O terreno de que trata o artigo precedente, com uma área de 4.818,50 m2, tem as seguintes características e confronta ções: ao norte com o prédio onde funciona o Lar do Menor "Jesus de Naza ré"; ao sul com a rua Cecília Miranda; ao leste com o Orfanato "D. Ulri co"; e a oeste com a rua Jesus de Nazaré.
+**Art. 2º** - O terreno de que trata o artigo precedente, com uma área de 4.818,50 m2, tem as seguintes características e confronta ções: ao norte com o prédio onde funciona o Lar do Menor "Jesus de Naza ré"; ao sul com a rua Cecília Miranda; ao leste com o Orfanato "D. Ulri co"; e a oeste com a rua Jesus de Nazaré.
 
-**Art. 30** - O imóvel de que trata esta Lei reverterá ao pa trimônio do Estado, caso não seja utilizado para o fim indicado no art. 10, dentro do prazo de 2 (dois) anos, contados a partir da data da assi natura da escritura de doação.
+**Art. 3º** - O imóvel de que trata esta Lei reverterá ao pa trimônio do Estado, caso não seja utilizado para o fim indicado no art. 10, dentro do prazo de 2 (dois) anos, contados a partir da data da assi natura da escritura de doação.
 
-**Art. 40** - A Procuradoria Geral do Estado, através da Pro curadoria do Domínio, promoverá a elaboração dos atos necessários à efe tivação da doação autorizada por esta Lei.
+**Art. 4º** - A Procuradoria Geral do Estado, através da Pro curadoria do Domínio, promoverá a elaboração dos atos necessários à efe tivação da doação autorizada por esta Lei.
 
 JUBUCADO NO D. OFUIAL DESTA DATA 1989 1 24: 05 CANETE CIVIL DO GOVERNADOR
 

@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica o Poder Executivo autorizado a criar, diretamente subordinada à Secretaria de Saúde e Assistência So - cial, a Escola Regional de Auxiliar de Enfermagem de Campina Quan de (E.R.A.E.C.G.), tendo por objetivo a formação profissional e o adestramento de pessoal capaz de auxiliar os serviços de enfer magem.
 
-**Art. 22** - Além do Curso de Auxiliar de Enfermagem po derao ser organizados outros de natureza especializada ou de atu alização técnica, mediante proposta do Diretor da Escola, aprova da pelo Secretário da Saúde e na forma da Legislação atinente à especie.
+**Art. 2º** - Além do Curso de Auxiliar de Enfermagem po derao ser organizados outros de natureza especializada ou de atu alização técnica, mediante proposta do Diretor da Escola, aprova da pelo Secretário da Saúde e na forma da Legislação atinente à especie.
 
 **Art. 3º** - No curso de Auxiliar de Enfermagem serão ministradas as seguintes disciplinas:
 
@@ -49,7 +49,7 @@ Art. 42- Além do comparecimento regular às aulas teo ricas dessas disciplinas,
 
 **§ 2º** - Os professores do Curso acompanharao os alu - nos nos estágios, obrigatoriamente.
 
-**Art. 58** - O Curso é desenvolvido em dezoito mêses in clusive trinta dias de férias asseguradas a cada aluno, com pré - vio escalonamento, a critério do Diretor:
+**Art. 5º** - O Curso é desenvolvido em dezoito mêses in clusive trinta dias de férias asseguradas a cada aluno, com pré - vio escalonamento, a critério do Diretor:
 
 Art. 6% - Os alunos são obrigados a uma frequência mínima de setenta e duas horas de atividade escolar por semana,in cluindo-se os estágios.
 
@@ -71,9 +71,9 @@ V - Certificado de conclusão do curso primário em estabelecimento oficial ou d
 
 **Parágrafo único** - ... (VETADO).
 
-**Art. 82** - O aluno obterá o Certificado de Conclu sao do Curso de Auxiliar de Enfermagem da E.R.A.I.C.G. na for na prevista pelo Regulamento a que se refere o Decreto nº .. 27426 de 14 de dezembro de 1949.
+**Art. 8º** - O aluno obterá o Certificado de Conclu sao do Curso de Auxiliar de Enfermagem da E.R.A.I.C.G. na for na prevista pelo Regulamento a que se refere o Decreto nº .. 27426 de 14 de dezembro de 1949.
 
-**Art. 99** - Os portadores de Diploma de Auxiliar de Enfermagem ficam dispensados das exigências dos ítens "a" e "p" do § 18 do Art. 58, da Lei nº 721, de janeiro de 1952.
+**Art. 9º** - Os portadores de Diploma de Auxiliar de Enfermagem ficam dispensados das exigências dos ítens "a" e "p" do § 18 do Art. 58, da Lei nº 721, de janeiro de 1952.
 
 **Art. 10** - Para funcionamento do Curso de Auxili ar de Enfermagem ficam criados, no Quadro Permanente do Estado, os seguintes cargos: 1 Diretor, padrão "p' 1 Secretário, padrão "o" 6 Professores, padrão "s" 2 Auxiliares de Escritório, classe "B"
 

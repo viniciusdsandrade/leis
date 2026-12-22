@@ -21,10 +21,10 @@ LEI N.° 1,996, DE 17 DE FEVEREIRO DE 1959• Militar
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado a conceder una pensão mensal de (: 800,00 (oitocentos cruzeiros) a Darci Maria da Costa, filha menor do ex-soldado da Polícia M1- litar do Estado, José João da Costa.
+**Art. 1º** - Fica o Poder Executivo autorizado a conceder una pensão mensal de (: 800,00 (oitocentos cruzeiros) a Darci Maria da Costa, filha menor do ex-soldado da Polícia M1- litar do Estado, José João da Costa.
 
-**Art. 28** - O benefício de que trata a present • Le1, só será paga enquanto a beneficiada não contrair núpeias ou en casos determinados pela lei.
+**Art. 2º** - O benefício de que trata a present • Le1, só será paga enquanto a beneficiada não contrair núpeias ou en casos determinados pela lei.
 
-**Art. 38** - Fica o Poder Executivo autorizado abrir o crédito especial necessário para faser face às despesas decorrentes da presente lei.
+**Art. 3º** - Fica o Poder Executivo autorizado abrir o crédito especial necessário para faser face às despesas decorrentes da presente lei.
 
-**Art. 40** - Esta lei entrará en vigor na data de sua publicação, revogadas as diaposições em contrário. Paço da Assembléia Sagialativa do Estado da Pa raíba, 17 de Fevereiro de 1959% BERNNES EN XXERCÍCIO PA SECRETARI 20 SECRETÁRIO
+**Art. 4º** - Esta lei entrará en vigor na data de sua publicação, revogadas as diaposições em contrário. Paço da Assembléia Sagialativa do Estado da Pa raíba, 17 de Fevereiro de 1959% BERNNES EN XXERCÍCIO PA SECRETARI 20 SECRETÁRIO

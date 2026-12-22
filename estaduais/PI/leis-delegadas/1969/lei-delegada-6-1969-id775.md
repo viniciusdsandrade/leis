@@ -123,7 +123,7 @@ IV - exercer as atividades de administração geral relativas ao pessoal do Depa
 
 **§ 29** - Para atender aos seus serviços a Secretaria contara com o pessoal ' discriminado no Quadro Anexo.
 
-**Art. 50** - A Procuradoria será integrada pelos Procuradores do Estado, competindo-lhes as atividades de natureza técnico-jurídica derivadas das competênci as enumeradas no art. 10 desta Lei.
+**Art. 5º** - A Procuradoria será integrada pelos Procuradores do Estado, competindo-lhes as atividades de natureza técnico-jurídica derivadas das competênci as enumeradas no art. 10 desta Lei.
 
 **§ 10** - Quando necessário, poderá o Advogado Geral do Estado instituir, Junto a qualquer Secretaria de Estado ou órgão outro da administração pública dire\* ta, uma representação do Departamento, a cargo de Procurador do Estado para ésse fim designado.
 

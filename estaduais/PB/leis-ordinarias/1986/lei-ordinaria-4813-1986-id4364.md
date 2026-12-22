@@ -93,8 +93,8 @@ f) dois (2) cargos de Oficial de Justiça de 18 entrância, Código PCJ-614, do 
 
 **Art. 2º** - O art. 59, da Lei 3.793, de 15 de agos to de 1975, passa a vigorar com a seguinte redação: "O Presidente e o Vice-Presidente do Tribunal de Justiça, os Presidentes de Câmaras e os Direto res do Forum, farão jus a uma representação cal culada sobre os respectivos vencimentos, na for ma abaixo discriminada".
 
-**Art. 38** - Para atender ao disposto no art. 64, da
+**Art. 3º** - Para atender ao disposto no art. 64, da
 
 Lei 4.807, de 26.12.1985, ficam criados 31 cargos de Oficial de Jus tiça de 3ª entrância, Código PCJ-616, do Grupo Polícia Civil e Jus tiça, do Serviço Civil da Administração Direta do Poder Executivo , de 18 cargos de Oficial de Justiça, Código PCJ-615, do Grupo Polí cia Civil e Justiça, do Serviço Civil da Administração Direta do Po der Executivo.
 
-**Art. 48** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, ll de abril de 1986; 989 da Proclamação da República. WILSON DEITE BRAGA GOVERNADOR Severino Judivan Cabral de Souza Secretário do Interior e Justiça
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, ll de abril de 1986; 989 da Proclamação da República. WILSON DEITE BRAGA GOVERNADOR Severino Judivan Cabral de Souza Secretário do Interior e Justiça

@@ -21,8 +21,8 @@ LEI N° 1.401, DE 26 DE DEZEMBRO DE 1955. Concede pensão.
 
 O Presidente da Assembléia faz saber que o Poder ig fislativo do Estado decreta e promulga a seguinte Leit
 
-**Art. 18** - É concedida a d. Áurea Sobreira da Franea • ao nenor Elisio Sobreira da Franca, viúva e filho do ex-servidordo Estado, Luciano Monteiro da Franca, a pensão nensal de 1$ 1.000,00 ( hum mil cruzeiros), en partes iguais,
+**Art. 1º** - É concedida a d. Áurea Sobreira da Franea • ao nenor Elisio Sobreira da Franca, viúva e filho do ex-servidordo Estado, Luciano Monteiro da Franca, a pensão nensal de 1$ 1.000,00 ( hum mil cruzeiros), en partes iguais,
 
-**Art. 28** - Fica o Poder Executivo autorizado a abrir • necessário crédito, para ocorrer à despesa desta lei.
+**Art. 2º** - Fica o Poder Executivo autorizado a abrir • necessário crédito, para ocorrer à despesa desta lei.
 
-**Art. 38** - Revogan-se as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraibe, 26 de Dezembro de 1955. a de! arro PRESIDENTE Sernei 19 SECRETARTO desggio Amerio Le Dfusit 28 SECRETÁRIO ( Publicada no DIÁRIO DO PODER LEGISLATIVO DE F1-Dezembro-1955)
+**Art. 3º** - Revogan-se as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraibe, 26 de Dezembro de 1955. a de! arro PRESIDENTE Sernei 19 SECRETARTO desggio Amerio Le Dfusit 28 SECRETÁRIO ( Publicada no DIÁRIO DO PODER LEGISLATIVO DE F1-Dezembro-1955)

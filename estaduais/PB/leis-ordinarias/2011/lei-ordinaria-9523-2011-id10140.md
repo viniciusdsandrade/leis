@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Os prédios, edifícios de apartamentos, COmerCiaiS, condomínios horizontais e verticais, clubes, parques, associações e outras entidades congêneres, particulares ou públicos, dotados de piscinas, ficam obrigados a fixar nas proximidades das piscinas, placas de advertência aos usuários contendo informações de profundidade das mesmas, bem corno de advertências de proibição ou permissão de mergulho.
+**Art. 1º** Os prédios, edifícios de apartamentos, COmerCiaiS, condomínios horizontais e verticais, clubes, parques, associações e outras entidades congêneres, particulares ou públicos, dotados de piscinas, ficam obrigados a fixar nas proximidades das piscinas, placas de advertência aos usuários contendo informações de profundidade das mesmas, bem corno de advertências de proibição ou permissão de mergulho.
 
 **Art. 2°** As placas descritas no artigo anterior deverão ser afixadas horizontalmente ou verticalmente, sempre às bordas das piscinas, contendo dizeres de fácil compreensão e, ainda, com as profundidades e instruções aos usuários nas seguintes características:
 

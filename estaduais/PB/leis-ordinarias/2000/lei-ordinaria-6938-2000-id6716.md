@@ -31,7 +31,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
 **Art. 2°** - O selo deverá ter 20 centímetros de comprimento e 6 centímetros de altura, que identifique o veículo guiado por portadores de necessidades especiais.
 
-**Art. 30** - Caberá ao DETRAN da Paraíba determinar ao setor competente do órgão a criação do lay-out do adesivo a ser afixado nos veículos, nos pára-brisas dianteiro e traseiro.
+**Art. 3º** - Caberá ao DETRAN da Paraíba determinar ao setor competente do órgão a criação do lay-out do adesivo a ser afixado nos veículos, nos pára-brisas dianteiro e traseiro.
 
 **Art. 4º** - Esta Lei entra em vigor na data de sua publicação.
 

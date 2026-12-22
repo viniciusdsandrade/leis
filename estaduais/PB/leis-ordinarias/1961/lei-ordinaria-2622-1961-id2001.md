@@ -29,7 +29,7 @@ o Governador do Estado da Parafba: Faço saber que o Poder Legislativo decreta e
 
 Lei n 2 1.198, de 2 de abril de 1955.
 
-**Art. 22** - FicR também criada a comarca de Queimadas, de 11 entrÂncia, com todos os cargos necessários ao funcionamento
+**Art. 2º** - FicR também criada a comarca de Queimadas, de 11 entrÂncia, com todos os cargos necessários ao funcionamento
 
 da justiça, na conformidade da LegislaQào Estadual em Vigor e com jurisdição dentro dos limites do novo município, tendo na séde dêste a sua séde.
 
@@ -53,13 +53,13 @@ do antigo distrito e criado, em seu lugar, o Comissariado de P~
 
 11cia do município de Queimada s, com os respectivos suplen t ss , na fo rma da legislaçao em vig cr.
 
-Art. 6Q - Enquanto nào se verificarem as eleições p~ ra Prefeito, Vice-Prefeito e Vereadores no município, o Poder Exec'u ti vo será exercido por um Prefeito de Livre nomeaçao do G~ vernador do Estado, o qual, além das atribuições qefinidas em Lei, poderá elaborar o orçamento e expedir Decretos-Leis "ad-re ferendum" da futura Câmara Municipal.
+Art. 6º - Enquanto nào se verificarem as eleições p~ ra Prefeito, Vice-Prefeito e Vereadores no município, o Poder Exec'u ti vo será exercido por um Prefeito de Livre nomeaçao do G~ vernador do Estado, o qual, além das atribuições qefinidas em Lei, poderá elaborar o orçamento e expedir Decretos-Leis "ad-re ferendum" da futura Câmara Municipal.
 
 **Art. 7** Q - As e1âçoes para Prefeito, Vice-Pref eito e
 
 Vereadores, realizar- s e- ã o em da ta designada pelo Tribunal Regi onal Eleitoral, na f orma da lei.
 
-Art. 8Q - Fica o Poder Executivo autorizado a abrir
+Art. 8º - Fica o Poder Executivo autorizado a abrir
 
 um cr édito especial de até ~500.00 0 ,OO (quinhentos mil cru z eiros) para imediata insta laça o e manutençao, no exercício financeiro de 1962, de uma Un i dade Sani tária, integrada de Gabinetas Médic o e Dentário e de um Lactário, no município de Queimadas • ..
 

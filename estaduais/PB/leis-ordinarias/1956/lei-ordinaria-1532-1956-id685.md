@@ -23,7 +23,7 @@ Lei n° 250 de 9 de dezem bro de 19l8.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Os itens a, b, c e d, do art. 10 da Le1 n° 250, de 9 de dezembro de 1948, passarão a ter a seguinte redação:
+**Art. 1º** - Os itens a, b, c e d, do art. 10 da Le1 n° 250, de 9 de dezembro de 1948, passarão a ter a seguinte redação:
 
 a) 1• classe - Média da arrecadação efetua da nos dois últimos exercícios, superior a @$ 4.000.000,00}
 
@@ -33,7 +33,7 @@ c) 3ª classe - Média da arrecadação efetuadanos dois últimos exercícios, d
 
 d) 4ª classe - Média da arrecadação efetuada nos dois últimos exercícios até @$ 1.500.000,00.
 
-**Art. 20** - A presente lei entrará em vigor na da ta de sua publicação.
+**Art. 2º** - A presente lei entrará em vigor na da ta de sua publicação.
 
 **Art. 3º** - Revogam-se as disposições em contra - rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 15 de setembro de 1956, 680 da Proclamação da Repú
 

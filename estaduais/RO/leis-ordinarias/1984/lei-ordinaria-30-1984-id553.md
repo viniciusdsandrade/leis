@@ -13,15 +13,17 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 30, de 10 de setembro de 1984
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N9 £0 , DE 40 DE SETEMBRO DE 1984,
 
 Institui o Programa de Fl orestamento ao longo das rodo^ vias.
 
 ro Faço saber que a ASSEMBLÉIA LEGISLATIVA de creta e eu sanciono a seguinte Lei:
 
-**Art. 19** E instituído o Programa de Flores^ tamento ao longo das rodovias, a cargo do Departamento de Estradas de Rodagem-DER/RO.
+**Art. 1º** E instituído o Programa de Flores^ tamento ao longo das rodovias, a cargo do Departamento de Estradas de Rodagem-DER/RO.
 
-**Art. 29** 0 programa consistira no plantio de árvores as margens das rodovias estaduais. ! ! i
+**Art. 2º** 0 programa consistira no plantio de árvores as margens das rodovias estaduais. ! ! i
 
 **§ 19** Preferencialmente deverão ser uti 1j\_ zadas espécies frutíferas da região, como também outras que se adaptarem ao ecossistema regional e julgadas tecnicamente preferT vei s .
 
@@ -29,7 +31,7 @@ ro Faço saber que a ASSEMBLÉIA LEGISLATIVA de creta e eu sanciono a seguinte L
 
 • -
 
-**Art. 39** Poderá o programa em tela este£ der-se as rodovias federais, mediante a celebração de convênios com o Departamento Nacional de Estradas de Rodagem-DNER, a quem ca berã a fixação das normas a respeito.
+**Art. 3º** Poderá o programa em tela este£ der-se as rodovias federais, mediante a celebração de convênios com o Departamento Nacional de Estradas de Rodagem-DNER, a quem ca berã a fixação das normas a respeito.
 
 **Parágrafo único.** Poderá igualmente o pro grama ser realizado em estradas municipais, após serem firmados convênios com os respectivos Municípios.
 
@@ -39,9 +41,9 @@ ro Faço saber que a ASSEMBLÉIA LEGISLATIVA de creta e eu sanciono a seguinte L
 
 \*v
 
-**Art. 49** 0 Poder Executivo regulamentará a presente Lei no prazo de 60 (sessenta) dias.
+**Art. 4º** 0 Poder Executivo regulamentará a presente Lei no prazo de 60 (sessenta) dias.
 
-**Art. 59** Esta Lei entra em vigor na data de sua publicação.
+**Art. 5º** Esta Lei entra em vigor na data de sua publicação.
 
 Porto Velho, de setembro de 1984. J
 

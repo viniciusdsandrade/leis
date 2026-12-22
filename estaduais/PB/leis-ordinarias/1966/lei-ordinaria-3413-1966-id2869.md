@@ -25,6 +25,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - Para atender ao cumprimento do disposto no arti go precedente, fica o Poder Executivo autorizado a abrir o crédito especial res pectivo.
 
-**Art. 30** - Esta Lei entra em vigor na data de sua publica - çao, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa , 28 de janeiro de 1966; ano 78? da Proclamação da República. оак
+**Art. 3º** - Esta Lei entra em vigor na data de sua publica - çao, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa , 28 de janeiro de 1966; ano 78? da Proclamação da República. оак
 
 PUBLICADO NO DO DESTA D En 291 1 ÷6 -Ötllana

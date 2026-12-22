@@ -19,7 +19,7 @@ TEI LA 2,206, DE 13 DE ABRIL DE 2955. Cria bolsas de estudo na Escola de Agronom
 
 o Presidente da Assembléia fas saber que o Poder Ingislativo do Estado decreta e promulga a meguinte Leis
 
-**Art. 18** - dão criadas, na Macola de Agrononte do Hordente, 40 (quarenta ) boleas de estudo, anuaia, no ralor de li el 6.000,00 (sola mil cruseiros feada uma, destinadas a estudan - tes paraibanos que desajem seguir e carreira agronómios.
+**Art. 1º** - dão criadas, na Macola de Agrononte do Hordente, 40 (quarenta ) boleas de estudo, anuaia, no ralor de li el 6.000,00 (sola mil cruseiros feada uma, destinadas a estudan - tes paraibanos que desajem seguir e carreira agronómios.
 
 **Parágrafo único** - do bolsas de que trata o pri to artigo, serão dietribuidas da seguinte formas
 

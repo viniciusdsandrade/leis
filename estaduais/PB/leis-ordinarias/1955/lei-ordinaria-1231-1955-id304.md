@@ -21,8 +21,8 @@ LEI NO 1.231, DE 20 DE JULHO DE 1955.
 
 O Presidente da Assembléia fas saber que o Poder Legislativo do Estado decreta e promlga a seguinte Leis
 
-**Art. 18** - Fica o Governo do Estado autorizado conceder a d. Angelita de Sousa Camelo e suas filhas Teresinha, 4] cy e Maria do Socorro, una pensão pensal de 0) 500,00 (quinhentes cruzeiros).
+**Art. 1º** - Fica o Governo do Estado autorizado conceder a d. Angelita de Sousa Camelo e suas filhas Teresinha, 4] cy e Maria do Socorro, una pensão pensal de 0) 500,00 (quinhentes cruzeiros).
 
-**Art. 28** - A metade dêsse benefício será atribuido a Terezinha, Lucy e Maria do Socorro, enquanto durar a sua menori dade.
+**Art. 2º** - A metade dêsse benefício será atribuido a Terezinha, Lucy e Maria do Socorro, enquanto durar a sua menori dade.
 
-**Art. 38** - Para ocorrer ao pagamento de pensão, no corrente exercício, o Poder Executivo poderá abrir, pôle degrata- ria das Finanças, o crédito especial que se fiser necessário, rg vogadas as disposições en contrário. ba, 20 de Julho de 1g serembléia Logielativa do Betado de Parad Semi- jamanel ang/10 PRETOR • RECEITARI 28 SECRETÁRIO (Publicado no DIÁRIO LEGISLATIVO, 22 - Julho - 1955)
+**Art. 3º** - Para ocorrer ao pagamento de pensão, no corrente exercício, o Poder Executivo poderá abrir, pôle degrata- ria das Finanças, o crédito especial que se fiser necessário, rg vogadas as disposições en contrário. ba, 20 de Julho de 1g serembléia Logielativa do Betado de Parad Semi- jamanel ang/10 PRETOR • RECEITARI 28 SECRETÁRIO (Publicado no DIÁRIO LEGISLATIVO, 22 - Julho - 1955)

@@ -21,8 +21,8 @@ LEI N.° 4.552 , de 05 de de 19 83 Dezembro Dispõe sobre atualização de valor
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Os valores em ORTN de que trata o artigo 19 das Leis nos 4.374, de 30.04.82; 4.383, de 14.05.82, e 4.464, de 20.06.83 serão ajustáveis ao cruzeiro na data de liberação dos recurscs dos financiamentos contratados pelo Poder Executivo.
+**Art. 1º** - Os valores em ORTN de que trata o artigo 19 das Leis nos 4.374, de 30.04.82; 4.383, de 14.05.82, e 4.464, de 20.06.83 serão ajustáveis ao cruzeiro na data de liberação dos recurscs dos financiamentos contratados pelo Poder Executivo.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua pu - blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de dezembro de 1983; 959 da Proclamação da República. BRAGA WILSON LEITE GOVERNADOR Pedro Adelson Guedes dos Santos Secretário das Finanças Geraldo Medeiros Secretário do Planejamento e Coordenação Geral
+**Art. 2º** - Esta Lei entra em vigor na data de sua pu - blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de dezembro de 1983; 959 da Proclamação da República. BRAGA WILSON LEITE GOVERNADOR Pedro Adelson Guedes dos Santos Secretário das Finanças Geraldo Medeiros Secretário do Planejamento e Coordenação Geral
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 06/12 / 10.89 puedes

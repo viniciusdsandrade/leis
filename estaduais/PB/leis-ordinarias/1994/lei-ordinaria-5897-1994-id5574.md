@@ -23,7 +23,7 @@ CRIA O MUNICtPIO DE s~o JOS~ DE PILAR E DA OUTRAS PROVIDeNCIAS
 
 o GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica criado o Município de são José de Pilar, desmembrado do Município de Pilar, tendo por sede o povoado de igual nome , ele vado à categoria de cidade.
+**Art. 1º** - Fica criado o Município de são José de Pilar, desmembrado do Município de Pilar, tendo por sede o povoado de igual nome , ele vado à categoria de cidade.
 
 Parágr afo únic o - Os limites do Município de são José de Pilar são o s seguintes:
 
@@ -41,13 +41,13 @@ na foz do desaguadoro do Açude Arara ou Manoel virgilio, segue por este desagua
 
 IV - Ao Oeste com o Município de Mogei ro, começa no marco 4 na barragem do Açude Mendonça, estrada Mendonça/UruçU, segue por esta estrada até a confrontação com a Serra da Viola, segue pela cumeada desta Serra até a nascente do Riacho Riachão.
 
-**Art. 20** - O Município de são José de Pilar fica integrado à Comarca de Pilar.
+**Art. 2º** - O Município de são José de Pilar fica integrado à Comarca de Pilar.
 
-**Art. 30** - A instalação do Município dar-se-á em 10 de janeiro, com a posse do Prefeito, Vice-Prefei to e Vereadores, eleitos em pleito direto e simultãneo com os demais municípios do País.
+**Art. 3º** - A instalação do Município dar-se-á em 10 de janeiro, com a posse do Prefeito, Vice-Prefei to e Vereadores, eleitos em pleito direto e simultãneo com os demais municípios do País.
 
-**Art. 40** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 50** - Revogam-se as disposições em contrário.
+**Art. 5º** - Revogam-se as disposições em contrário.
 
 PALAcIO DO GOVERNO DO ESTADO DA PARA1BA, em João Pessoa, 29 de abril de 1994; 106Q da Proclamação da República. REPUBLICADO POR INCORREÇAO DIARIO OFICIAL DE 05/05 / 94 r2--~ CíCERO DE LUCEN GOVERNADO
 

@@ -23,7 +23,7 @@ O Governador do Estado do Piaui, FAÇO saber que o Poder Legislativo decreta e s
 
 **Art. 1º** - A presente Lei Complementar obedece ac disposto no artigo 178, parágrafo 10, ítem I, da Constituição Estadual.
 
-**Art. 20** - O exercício financeiro, a vigência, prazos, a elaboração e a organização do Plano Plurianual, da Lei de Dire trizes Orçamentárias e da Lei de Orçamento Anual para o Estado do Piauí, são os fixados nesta Lei.
+**Art. 2º** - O exercício financeiro, a vigência, prazos, a elaboração e a organização do Plano Plurianual, da Lei de Dire trizes Orçamentárias e da Lei de Orçamento Anual para o Estado do Piauí, são os fixados nesta Lei.
 
 ### TÍTULO II - DO PLANO PLURIANUAL
 
@@ -55,13 +55,13 @@ III - os objetos e metas a alcançar;
 
 IV - o financiamento do Plano. Parágrafo 19 - O Plano Plurianual do Estado devera compati bilizar-se com os Planos e Programas Nacionais e Regionais previstos na Constituição Federal.
 
-**Art. 49** - O Plano Plurianual usará categorias e estruturas de classificações compatíveis com as da Lei Orçamentária Anual e indi cará os mecanismos de acompanhamento, gerência e avaliação.
+**Art. 4º** - O Plano Plurianual usará categorias e estruturas de classificações compatíveis com as da Lei Orçamentária Anual e indi cará os mecanismos de acompanhamento, gerência e avaliação.
 
-**Art. 59** - O Plano Plurianual terá a vigência até o final do primeiro exercício financeiro do mandato subsequente, devendo o Pro jeto de Lei correspondente ser encaminhado ao Poder Legislativo até 31 de outubro do primeiro exercício financeiro de cada mandato gover namental.
+**Art. 5º** - O Plano Plurianual terá a vigência até o final do primeiro exercício financeiro do mandato subsequente, devendo o Pro jeto de Lei correspondente ser encaminhado ao Poder Legislativo até 31 de outubro do primeiro exercício financeiro de cada mandato gover namental.
 
 #### CAPÍTULO II DA ELABORAÇÃO DO PLANO PLURIANUAL
 
-**Art. 69** - Até 31 de março do primeiro ano do mandato, o Exe cutivo estabelecerá as normas e orientações globais, regionais e seto riais para a elaboração do Plano Plurianual de Governo. Parágrafo 19 - As propostas regionais e setoriais serão encaminhadas ao Órgão de Planejamento, ou correspondente, pelos órgãos setoriais e regionais até o dia 30 de agosto do primeiro ano de manda to. Parágrafo 29 - O Órgão Central de Planejamento, ou corres pondente, coordenará a compatibilização das propostas regionais e se toriais do Plano Plurianual com os objetivos globais e formas as de financiamento.
+**Art. 6º** - Até 31 de março do primeiro ano do mandato, o Exe cutivo estabelecerá as normas e orientações globais, regionais e seto riais para a elaboração do Plano Plurianual de Governo. Parágrafo 19 - As propostas regionais e setoriais serão encaminhadas ao Órgão de Planejamento, ou correspondente, pelos órgãos setoriais e regionais até o dia 30 de agosto do primeiro ano de manda to. Parágrafo 29 - O Órgão Central de Planejamento, ou corres pondente, coordenará a compatibilização das propostas regionais e se toriais do Plano Plurianual com os objetivos globais e formas as de financiamento.
 
 #### CAPÍTULO III DO PROJETO DE LEI DO PLANO PLURIANUAL DE GOVERNO
 

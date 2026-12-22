@@ -21,8 +21,8 @@ LEI N.° 4.573 de 19 83 dezembro Reconhece de utilida de pública e dã outras p
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de utilidade pública a As sociação de Municípios do Serido e da Borborema - AMSEB - com sede em Soledade - PB.
+**Art. 1º** - Fica reconhecida de utilidade pública a As sociação de Municípios do Serido e da Borborema - AMSEB - com sede em Soledade - PB.
 
-**Art. 20** - Revogadas as disposições em contrario, esta Lei entra em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 13 de dezembro de 1983; 959 da Proclamação da República. WILSON LEITE BRAGA Governador Luiz Silvio Ramalho Secretário do Interior e Justiça
+**Art. 2º** - Revogadas as disposições em contrario, esta Lei entra em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 13 de dezembro de 1983; 959 da Proclamação da República. WILSON LEITE BRAGA Governador Luiz Silvio Ramalho Secretário do Interior e Justiça
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em /5112/1083 Suleide

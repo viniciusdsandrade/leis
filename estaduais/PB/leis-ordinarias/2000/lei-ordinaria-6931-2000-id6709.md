@@ -31,7 +31,7 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAIBA, faz saber que a As
 
 **Art. 1°** Ficam os estabelecimentos comerciais e profissionais liberais proibidos de realizarem tatuagens em crianças e adolescentes, exceto nos casos que esta Lei especifica.
 
-**Art. 20** As tatuagens em crianças e adolescentes somente poderão ser realizadas caso haja autorização expressa dos pais, com suas assinaturas reconhecidas em Cartório.
+**Art. 2º** As tatuagens em crianças e adolescentes somente poderão ser realizadas caso haja autorização expressa dos pais, com suas assinaturas reconhecidas em Cartório.
 
 **Art. 3°** O Ministério Público fiscalizará o cumprimento desta Lei, e responsabilizará criminalmente os que a descumprirem.
 

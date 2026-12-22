@@ -21,7 +21,7 @@ LEI N. 1.558, de 19 de outubro de 19 56. Altera 01spositivo de lei.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - O artigo 52, de Lei n° 321, de 8 de janeiro de 1949, passa a vigorar com a seguinte redação iAs leis, decretos, posturas e resoluções ‚entrarão municipais, so em vigor, depois publicados no Orgao Oficial do Estado, ou no do Municipio que o mantiver".
+**Art. 1º** - O artigo 52, de Lei n° 321, de 8 de janeiro de 1949, passa a vigorar com a seguinte redação iAs leis, decretos, posturas e resoluções ‚entrarão municipais, so em vigor, depois publicados no Orgao Oficial do Estado, ou no do Municipio que o mantiver".
 
 **Art. 2°** - Revogam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de outubro de 1956, 68º da Proclamação da Repú blica.
 

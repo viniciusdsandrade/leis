@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 135, de 11 de julho de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ·.';" .. Aulor \_\_. . G-.v-. ~- - ~l9O . 0.0. n°.2.j~de.1..2.1..0.1) 19..~5 .... c'~p. t~~', ~t. m~}..-!l . VeTO -.DO h~ 331-6 .J5.10.QS .# . : 1.ír'\ 'YM(Y"\VL~t\J)O - A L6 ' ·t- ';..~ "'~.~. ,.~ '·'t.· ·.•.. !ti. 'fQ~) i • I' "1' .• ~ ';t&~.
 
 T GOVERNO DO ESTADO DE RONDÔNIA
@@ -43,23 +45,23 @@ IV - aos ocupantes dos cargos de Auxi liar de Enfermagem - ASD 903 e Auxiliar de
 
 .Art. 2Q - Os servidores ocupantes dos cargos indicados neste artigo, quando detentores de cargo comissio nado nas unidades de saúde ou em chefias de direçãode laboratórios e enfermarias, perceberão a produtividade pela pontuação máxima.
 
-Art. 3Q - Os servidores referidos no artigo lQ, quando afastados de suas atividades, não perceberão a Gratificação de produtividade de Atuação em Estabelecimento de Saú de.
+Art. 3º - Os servidores referidos no artigo lQ, quando afastados de suas atividades, não perceberão a Gratificação de produtividade de Atuação em Estabelecimento de Saú de.
 
-Art. 4Q - Para fazer jus a Gr~iificação, ora instituída, os servidores serão obrigados a obter, mensalmen te, no mínimo 50% (cinqllenta por cento) mais 1 (um) da pontuação.
+Art. 4º - Para fazer jus a Gr~iificação, ora instituída, os servidores serão obrigados a obter, mensalmen te, no mínimo 50% (cinqllenta por cento) mais 1 (um) da pontuação.
 
-Art. 5Q - A Gratificação instituída por esta Lei Complementar, será regulamentada por Decreto do Chefe do Poder Executivo. .• . . '
+Art. 5º - A Gratificação instituída por esta Lei Complementar, será regulamentada por Decreto do Chefe do Poder Executivo. .• . . '
 
-Art. 6Q - A Gratificação de produtivida , ...: de de Atuação em Estabelecimento de Saúde, calculada pela média dos 6 (seis) últimos meses, sera devida aos servidores relaciona dos no artigo lQ, quando de sua inatividade.
+Art. 6º - A Gratificação de produtivida , ...: de de Atuação em Estabelecimento de Saúde, calculada pela média dos 6 (seis) últimos meses, sera devida aos servidores relaciona dos no artigo lQ, quando de sua inatividade.
 
 · . ...•
 
 03.
 
-Art. 7Q - V E T A D O.
+Art. 7º - V E T A D O.
 
-Art. 8Q - V E T A D O.
+Art. 8º - V E T A D O.
 
-Art. 9Q - As despesas decorrentes da execuçao da presente Lei Complementar correrão por conta das dota ções orçamentárias próprias do Estado.
+Art. 9º - As despesas decorrentes da execuçao da presente Lei Complementar correrão por conta das dota ções orçamentárias próprias do Estado.
 
 **Parágrafo único** - V E T A D O.
 

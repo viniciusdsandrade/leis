@@ -23,19 +23,19 @@ Dá novos valores aos níveis de vencimento das Categorias Funcionais do Grupo S
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu sancic1no a seg111nte l.ei:
 
-**Art. 19** - os valores dos níveis de vencimento dos Advo gados-de-Oficio, Código SAJ-1401.1 a SAJ-1401.3, que passam a ser o constante do Anexo I, a esta Lei.
+**Art. 1º** - os valores dos níveis de vencimento dos Advo gados-de-Oficio, Código SAJ-1401.1 a SAJ-1401.3, que passam a ser o constante do Anexo I, a esta Lei.
 
 Os níveis de vencimento dos Defensores Públi-
 
-**Art. 29** cos, Código SAJ-1402.1 a SA.T-1402.3, passam a ser o constante do Anexo II, a esta Lei.
+**Art. 2º** cos, Código SAJ-1402.1 a SA.T-1402.3, passam a ser o constante do Anexo II, a esta Lei.
 
-**Art. 39** - As despesas decorrentes da aplicação desta
+**Art. 3º** - As despesas decorrentes da aplicação desta
 
 Lei correrao a conta das dotações próprias consignadas no Orçamento Ge ral do Estado para o Poder Executivo.
 
-**Art. 49** - Esta Lei entra em vigor na data de sua publicaçao, produzindo efeitos financeiros a partir de 19 de outubro de 198 9 •
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicaçao, produzindo efeitos financeiros a partir de 19 de outubro de 198 9 •
 
-**Art. 59** - Revogam-se as disposições em contrário.
+**Art. 5º** - Revogam-se as disposições em contrário.
 
 /nvs
 

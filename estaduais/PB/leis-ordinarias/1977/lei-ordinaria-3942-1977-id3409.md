@@ -21,8 +21,8 @@ LEI N. 3.942 , de 30 de de 19 77 novembro Da denominação ao Colégio Estadual 
 
 O GOVERNADOR DO ESTADO DA PARÁIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica denominado "Senador Ruy Carneiro", o atual Colégio Estadual de Mamanguape.
+**Art. 1º** - Fica denominado "Senador Ruy Carneiro", o atual Colégio Estadual de Mamanguape.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de novembro de 1977; 899 da Proclamação da República. Farivia Bum 1
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de novembro de 1977; 899 da Proclamação da República. Farivia Bum 1
 
 ¡A DATA / 19.

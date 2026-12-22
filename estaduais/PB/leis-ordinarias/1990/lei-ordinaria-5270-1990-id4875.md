@@ -23,11 +23,11 @@ Reconhece de Utilidade Pública a Federação Paraibana de Teatro Amador.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanctono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Pública a Federação Paraibana de Teatro Amador.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Federação Paraibana de Teatro Amador.
 
-**Art. 20** - Revogam-se as disposições em contrário.
+**Art. 2º** - Revogam-se as disposições em contrário.
 
-**Art. 30** - Esta Lei entrará em vigor na data de sua publicação.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 14 de maio de 1990; 1020 da Proclamação da RepÚblica.
 

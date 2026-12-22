@@ -35,7 +35,7 @@ Decreto do Poder Executivo, que definirá critérios e procedimentos administrat
 
 Parágrafo Onico - Fica assegurado ao Sindicato dos trabalhadores em Educação do Estado da Paraíba (SINTEP) a participação em qualquer comissão que venha a ser formada, no âmbito do Poder Executivo, para tratar de assuntos definidos ou previstos na presente Lei, ou dela decorrente. Através de um representante.
 
-Art. 4Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 4º - Esta Lei entra em vigor na data de sua publicação.
 
 PALÃCIO DO GOVERNO DO.ESTADO DA PARA!BA, em João Pessoa, 15 de maio de 1992; 1040 da Proclamação da República.
 

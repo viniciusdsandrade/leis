@@ -39,6 +39,6 @@ PUBLICADO NOS DESTA DATA • 13\_64 Em 17
 
 art. 29, cuja relação será remetida aos educandários no tempo devido.
 
-**Art. 59** - Ficam extintas as subvenções ordinárias anteriores a esta Lei, concedidas aos estabelecimentos de ensino médio da Secção da Campa - nha Nacional de Educandários Gratuitos e da Fundação "Padre Ibiapina".
+**Art. 5º** - Ficam extintas as subvenções ordinárias anteriores a esta Lei, concedidas aos estabelecimentos de ensino médio da Secção da Campa - nha Nacional de Educandários Gratuitos e da Fundação "Padre Ibiapina".
 
-**Art. 69** - Esta Lei entrará em vigor na data de sua publicação revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 16 de Junho de 1964; 76º da Proclamação da República.
+**Art. 6º** - Esta Lei entrará em vigor na data de sua publicação revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 16 de Junho de 1964; 76º da Proclamação da República.

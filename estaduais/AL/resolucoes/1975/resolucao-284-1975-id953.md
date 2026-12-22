@@ -19,6 +19,6 @@ ESTADO DE ALAGOAS ASSEMBLÉIA LEGISLATIVA ESTADUAL RESOLUÇÃO n. 284 de 1° de 
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga a seguinte resolução:
 
-**Art. 19** - Fica concedida ao Deputado MENDONÇA NETO, licença para ausentar - se do País, no período compreendido de 10 de dezembro de 1975, a 14 de março de 1976.
+**Art. 1º** - Fica concedida ao Deputado MENDONÇA NETO, licença para ausentar - se do País, no período compreendido de 10 de dezembro de 1975, a 14 de março de 1976.
 
 **Art. 2º** - Esta resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA ESTADUAL, em Maceió, 1 de dezembro de 1975. GUILHERME PALMEIRA Presidente Publicada na Secretaria da Assembléia Legislativa Estadual, em laceió, " de dezembro de 1975. EDWALDO DE MEIRA BARBOSA Diretor Geral.

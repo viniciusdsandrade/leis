@@ -21,10 +21,10 @@ LEI N. 1.557, de 19 de de 19 56 outubro Eleva gratificações conce aldas aos ra
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-**Art. 10** - Ficam elevadas de C 5,00 para 215 00, as gratificações concedidas aos radiotelegrafistas da Polícia Mi litar do Estado pela Lei n° 770, de 22 de agosto de 1952.
+**Art. 1º** - Ficam elevadas de C 5,00 para 215 00, as gratificações concedidas aos radiotelegrafistas da Polícia Mi litar do Estado pela Lei n° 770, de 22 de agosto de 1952.
 
-**Art. 20** - Para ocorrer às despesas criadas no artigo anterior, fica o Govêrno do Estado autorizado a abrir pela Secretaria do Interior e Segurança Pública, o crédito especial de C$ 39.600,00 (trinta e nove mil e seiscentos cruzeiros).
+**Art. 2º** - Para ocorrer às despesas criadas no artigo anterior, fica o Govêrno do Estado autorizado a abrir pela Secretaria do Interior e Segurança Pública, o crédito especial de C$ 39.600,00 (trinta e nove mil e seiscentos cruzeiros).
 
-**Art. 30** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em 5 de outubro de 1956, 688 da Proclamação da República. El casio Matar 1144
+**Art. 3º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em 5 de outubro de 1956, 688 da Proclamação da República. El casio Matar 1144
 
 PUBLICADA NO DIARIO OFICIAL DE 23-10-1956. GABINETE CIVIL, 25-DUTUBRO-1956. — (Joacii de Brito Pereira) SECRETARIO DO GOVÊRNO

@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - A Insígnia de que trata o artigo anterior, baseia-se na Bandeira da Paraíba e divide-se em dois campos iguais, um negro e outro vermelho, com a legenda NEGO, circundados por uma orla branca e encimados por dois bastões simples, cruzados, com uma estrela na parte superior e central do cruzamento, tudo em cor branca.
 
-**Art. 30** - A Insígnia do Governador tem as seguintes dimensões: 1. Tamanho normal:
+**Art. 3º** - A Insígnia do Governador tem as seguintes dimensões: 1. Tamanho normal:
 
 a) Dimensão total: 0,90 x 1,25 m;
 
@@ -65,8 +65,8 @@ g) Diâmetro da parte inferior do bastão: 0,008 m;
 
 h) Diâmetro da estrela: 0,055 m.
 
-**Art. 49** - A Insígnia do Governador, em tamanho normal, estara içada sempre que o Governador do Estado estiver presente ao Palácio, e a Insígnia em tamanho reduzido será colocada na frente e à esquerda da viatura que conduz o Chefe do Poder Executivo.
+**Art. 4º** - A Insígnia do Governador, em tamanho normal, estara içada sempre que o Governador do Estado estiver presente ao Palácio, e a Insígnia em tamanho reduzido será colocada na frente e à esquerda da viatura que conduz o Chefe do Poder Executivo.
 
-**Art. 59** - O Chefe do Poder Executivo baixará Decreto regulamentando a presente Lei, dentro do prazo de 30 dias, a contar do início de sua vigência.
+**Art. 5º** - O Chefe do Poder Executivo baixará Decreto regulamentando a presente Lei, dentro do prazo de 30 dias, a contar do início de sua vigência.
 
-**Art. 69** - Esta Lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário. Palácio do Governo do Estado da Paraíba, João Pessoa, de 1976; 889 da Proclamação da República. 19 de junho
+**Art. 6º** - Esta Lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário. Palácio do Governo do Estado da Paraíba, João Pessoa, de 1976; 889 da Proclamação da República. 19 de junho

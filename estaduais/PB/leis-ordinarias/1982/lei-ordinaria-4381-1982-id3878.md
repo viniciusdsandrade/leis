@@ -21,9 +21,9 @@ LEI N.° 4.381 maio Dispõe sobre regine de tra balho de cargos do Grupo Ocupaci
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Os atuais ocupantes do Grupo Ocupacional do Nacistério de que trata o art. 114, incisos I,II, III, IV e V da Lei nº 4.218, de 15.01.31, con efetivo exercicio em sala de aula, passar a funcionar em regime de trabalho na forta do anexo I a esta Lei.
+**Art. 1º** - Os atuais ocupantes do Grupo Ocupacional do Nacistério de que trata o art. 114, incisos I,II, III, IV e V da Lei nº 4.218, de 15.01.31, con efetivo exercicio em sala de aula, passar a funcionar em regime de trabalho na forta do anexo I a esta Lei.
 
-**Art. 20** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, en JoãO Pessoa, 14 de maio de 1932; 94e da Proclamação da República. ( Parcisio de Miranda Burity ) GOVERNADOR ( Giselda Navarro Dutra ) SEORETARIA DA EDUCAÇÃO E CUITURA
+**Art. 2º** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, en JoãO Pessoa, 14 de maio de 1932; 94e da Proclamação da República. ( Parcisio de Miranda Burity ) GOVERNADOR ( Giselda Navarro Dutra ) SEORETARIA DA EDUCAÇÃO E CUITURA
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 10 / concia / 1902 Gollleias
 

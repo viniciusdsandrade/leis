@@ -27,8 +27,8 @@ O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e
 
 art1go, será pago: @$ 150.000,00 (cento e cinquenta m11 cruzeiros) no corrente exercício e @$ 150.000,00 (cento e cinquenta m11 cru - zeiros) no exercício de 1956.
 
-**Art. 28** - É aberto o crédito especial para ocor rer à despesas desta Lei, no exercício vigente.
+**Art. 2º** - É aberto o crédito especial para ocor rer à despesas desta Lei, no exercício vigente.
 
-**Art. 30** - Revogam-se as disposições em contrá - rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 15 de setembro de 1955; 678 da Proclamação da República. fritei
+**Art. 3º** - Revogam-se as disposições em contrá - rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 15 de setembro de 1955; 678 da Proclamação da República. fritei
 
 Publicado no DIÁRIO OFICIAL de 18 do corrente. CARIVATE CIVIL DO GAVARIADOR, 19-setghrbrO 1955. - SECRETARTE Del GOVERNO

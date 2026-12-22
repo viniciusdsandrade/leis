@@ -21,10 +21,10 @@ LEI N. 1.909, da 17 de Dezembro de 19 58 Autoriza o Governo do Estado a conceder
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Iei:
 
-**Art. 12** - Fica autorizado o Governo do Estado a conceder um auxílio de $ 500.000,00 (quinhentos n11 cruzeiros) à construção da "Casa Padre Zé Coutinho", nesta Capital.
+**Art. 1º** - Fica autorizado o Governo do Estado a conceder um auxílio de $ 500.000,00 (quinhentos n11 cruzeiros) à construção da "Casa Padre Zé Coutinho", nesta Capital.
 
-**Art. 29** - Fica, igualmente, autorizado o Governo do Esta do a abrir em dois (2) exercícios, o credito necessário à execução da presente Lei.
+**Art. 2º** - Fica, igualmente, autorizado o Governo do Esta do a abrir em dois (2) exercícios, o credito necessário à execução da presente Lei.
 
-**Art. 32** - Esta Lei entrara em vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 17 de Dezembro de 1958, 702 da Proclamação da República. ENM
+**Art. 3º** - Esta Lei entrara em vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 17 de Dezembro de 1958, 702 da Proclamação da República. ENM
 
 PUBLICADO NO D.O. DESTA DATA Y Em 20 / 12 / 1958

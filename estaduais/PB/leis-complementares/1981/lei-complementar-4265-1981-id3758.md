@@ -21,7 +21,7 @@ LEI N.° 4.265 , de 15 de Cria o Distrito de Riachão, no Município de Araruna,
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica criado o Distrito Administrativo e Judi ciário de Riachão, parte integrante do Município de Araruna.
+**Art. 1º** - Fica criado o Distrito Administrativo e Judi ciário de Riachão, parte integrante do Município de Araruna.
 
 **Art. 2°** - O Distrito ora criado terá por sede o povoado de igual nome, cujos limites são os seguintes:
 

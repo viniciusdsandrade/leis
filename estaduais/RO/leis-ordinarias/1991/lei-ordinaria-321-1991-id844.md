@@ -21,7 +21,7 @@ LEI N° 321 DE 17 DE JULHO 1991. DE Altera a redação dos artigos lº e 2° da 
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Os artigos 1º e 2º da Lei nº 296, de 18 de dezembro de 1990, passam a vigorar com a seguin te redação: "Art. 19 - VE TA D O .
+**Art. 1º** - Os artigos 1º e 2º da Lei nº 296, de 18 de dezembro de 1990, passam a vigorar com a seguin te redação: "Art. 19 - VE TA D O .
 
 **Art. 2º** - A presente gratificação corresponderá a 50% (cinquenta por cento) para os médicos e para médicos de nível superior; 62% (sessenta e dois por cento) para os paramédicos de nível médio e 30% (trinta por cento) para as demais categorias de qualquer nível, incidente sobre o vencimen to básico do servidor".
 

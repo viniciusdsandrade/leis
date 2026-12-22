@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 641, de 27 de dezembro de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 g
 
 LEI NQ 641 , DE 27 DE DEZEMBRO DE 1995
@@ -53,7 +55,7 @@ calizados na Área de Livre Comércio de Guajará-Mirim prazo de pagamento do Im
 
 Art. 3? - Ficam cancelados os créditos trjL butários do Imposto sobre Operações Relativas â Circulação de Mercadorias e sobre Prestação de Serviços de Transporte Inte restadual e Intermunicipal e de Comunicação - ICMS e os crédjl tos não tributários, lançados até 31 de dezembro de 1994, ins critos em dívida ativa ou não, cujo valor individual atualiza do monetariamente, seja igual ou inferior a 23 (vinte e três) Unidades Padrão Fiscal de Rondônia - UPF/RO.
 
-**Art. 49** - Os créditos tributários do Impos\_ to sobre Operações Relativas ã Circulação de Mercadorias e so bre Prestação de Serviços de Transporte Interestadual e Inter municipal e de Comunicação - ICMS, vencidos ate 30 de novembro de 1995, inscritos em dívida ativa ou não, poderão ser pagos com redução dos juros de mora e da multa nos seguintes prazos e percentuais:
+**Art. 4º** - Os créditos tributários do Impos\_ to sobre Operações Relativas ã Circulação de Mercadorias e so bre Prestação de Serviços de Transporte Interestadual e Inter municipal e de Comunicação - ICMS, vencidos ate 30 de novembro de 1995, inscritos em dívida ativa ou não, poderão ser pagos com redução dos juros de mora e da multa nos seguintes prazos e percentuais:
 
 I - pagamento integral do crédito tributa rio:
 
@@ -85,17 +87,17 @@ e) de 25 (vinte e cinco) a 36 (trinta e seis) parcelas, 50% (cinqüenta por cent
 
 **§ 49** - O Secretário de Estado da Fazenda baixará as normas que se fizerem necessárias ã aplicação do be nefício previsto neste artigo.
 
-**Art. 59** - Fica o Poder Executivo autoriza
+**Art. 5º** - Fica o Poder Executivo autoriza
 
 do a promover campanha de estímulo à emissão de documentos fis cais, nas operações tributáveis relativas ao Imposto sobre Ope rações Relativas a Circulação de Mercadorias e sobre a Presta ção de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS, mediante a distribuição de prêmios.
 
-**Art. 69** - Fica revogada a alínea "e" do in ciso I do artigo 24, da Lei n9 223, de 27 de jneiro de 1989.
+**Art. 6º** - Fica revogada a alínea "e" do in ciso I do artigo 24, da Lei n9 223, de 27 de jneiro de 1989.
 
-**Art. 79** - Esta Lei entra em vigor na data de sua publicação, produzindo efeitos, quanto às alterações do artigo 24 da Lei 223, de 27 de janeiro de 1989, a partir de 19 de fevereiro de 1996.
+**Art. 7º** - Esta Lei entra em vigor na data de sua publicação, produzindo efeitos, quanto às alterações do artigo 24 da Lei 223, de 27 de janeiro de 1989, a partir de 19 de fevereiro de 1996.
 
 ! \*
 
-**Art. 89** - Revogam-se as disposições em con trário.
+**Art. 8º** - Revogam-se as disposições em con trário.
 
 Palácio do Governo do Estado de Rondônia, em 27 de dezembro de 1995, 1079 da República.
 

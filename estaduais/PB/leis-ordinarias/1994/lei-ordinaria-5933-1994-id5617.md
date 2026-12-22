@@ -45,13 +45,13 @@ IV - A Oeste, pelas propriedades "Favela", "Ria cho da Rocha", "Sítio Caamano" 
 
 Fl.02
 
-Art. 2Q - O Município de São Bento de Pombal fica integrado a Comarca de Pombal.
+Art. 2º - O Município de São Bento de Pombal fica integrado a Comarca de Pombal.
 
 Art. )Q - A instalação do Município dar-se-á em lQ de janeiro, com a posse do Prefeito, Vice-Prefeit o e Vereado res, eleitos em pleito direto e simultâneo com os demais municípios do País.
 
-Art. 4Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 4º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 5Q - Revogam-se as disposições em contrá rio.
+Art. 5º - Revogam-se as disposições em contrá rio.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de abril de 1994; 106Q da Proclamação da República.
 

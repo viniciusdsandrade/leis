@@ -21,8 +21,8 @@ LEI N° 217, DE 19 DE NOVEMBRO DE 1948 Autoriza o Govêrno do Estado a mandar co
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autoriza d o a mandar construir na cidade do Ingá um prédio destinado à Cadeia rública daquele Município, como outrossim, a abrir o crédito especial de S 100.000,00 ( Cem mil cruzeiros ) para fa zer face as despesas decorrentes da mencionada construção.
+**Art. 1º** - Fica o Govêrno do Estado autoriza d o a mandar construir na cidade do Ingá um prédio destinado à Cadeia rública daquele Município, como outrossim, a abrir o crédito especial de S 100.000,00 ( Cem mil cruzeiros ) para fa zer face as despesas decorrentes da mencionada construção.
 
-**Art. 28** - Revogam-se as disposições em contrário• Paço da assembléia Legislativa do Estado da Pa raíba, em 19 de Novembro de 1948. Periodilsnobart FRESIDENTE L8 SECRETARI 20 SECRETARIO
+**Art. 2º** - Revogam-se as disposições em contrário• Paço da assembléia Legislativa do Estado da Pa raíba, em 19 de Novembro de 1948. Periodilsnobart FRESIDENTE L8 SECRETARI 20 SECRETARIO
 
 Publicado NO DIÁRIO OFICIAL de 23 de novembro corrente. SECRETARIA DA ASSEMBLÉIA, 23-Noveubro-1948 '19 Secretário

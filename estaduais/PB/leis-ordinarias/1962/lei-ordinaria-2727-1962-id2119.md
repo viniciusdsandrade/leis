@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a abrir o crédito especial necessário ao atendimento da Lein! 2.291, de 12 de Janeiro de 1961, que concede pensão a D. Ma ria Amabília de Araújo e filhos menores do ex-Agente Fiscal João Barbosa de Sousa.
 
-**Art. 22** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de janeiro de 1962; 732 da Proclamação da República. .....
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de janeiro de 1962; 732 da Proclamação da República. .....
 
 PUBLICADO FESTA ! 3 !

@@ -21,8 +21,8 @@ LEI N. 2.307 da 27 de Junho Muda nome de dis - trito.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - O Distrito de Boi Velho, do município de Prata, passará a ter a denominação de Ouro Velho.
+**Art. 1º** - O Distrito de Boi Velho, do município de Prata, passará a ter a denominação de Ouro Velho.
 
-**Art. 22** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa 27 de Junho de 1961; 722 da Proclamação da República. Ded ade
+**Art. 2º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa 27 de Junho de 1961; 722 da Proclamação da República. Ded ade
 
 DESTA Em 29 / 11361 REP. POR INCORREÇÕES EM 1-7-61 e

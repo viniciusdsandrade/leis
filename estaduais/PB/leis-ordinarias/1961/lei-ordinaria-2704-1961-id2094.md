@@ -23,8 +23,8 @@ O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo, decreta 
 
 **Art. 1º** - Ficam classificados, no padrão Q, o cargo de Tesoureiro padrão "J", isolado de provimento efeti - vo, com a lotação do seu ocupante ora fixada no Departamento de Obras Públicas (D.O.P.), e o de Merceologista do Departamento . de Saúde Pública.
 
-**Art. 22** - Para atender a despesa de que tra ta o artigo anterior, fica o Chefe do Govêrno autorizado a abrir, pela Secretaria de Viação e Obras Públicas, o crédito especial até a importância de Cr$ 60.000,00 (sessenta mil cruzeiros) •
+**Art. 2º** - Para atender a despesa de que tra ta o artigo anterior, fica o Chefe do Govêrno autorizado a abrir, pela Secretaria de Viação e Obras Públicas, o crédito especial até a importância de Cr$ 60.000,00 (sessenta mil cruzeiros) •
 
-**Art. 30** - Esta Lei entrará em Vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de dezembro de 1961; 722 da Proclamação da República.
+**Art. 3º** - Esta Lei entrará em Vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de dezembro de 1961; 722 da Proclamação da República.
 
 PUBLK CADO NO L.O rim291 12

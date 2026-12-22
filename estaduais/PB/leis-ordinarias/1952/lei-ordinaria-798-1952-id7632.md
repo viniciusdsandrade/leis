@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 - 119 -
 
-**Art. 12** - O Quadro de Despachantes Estaduais, cri ado pela Lei Nº 326, de 12 de janeiro de 1949, passa a compor - se de vinte e dois (22) despachantes, na Capital e de treze (13), em Campina Grande, podendo cada um deles requerer a nomeaçao de dois (2) ajudantes.
+**Art. 1º** - O Quadro de Despachantes Estaduais, cri ado pela Lei Nº 326, de 12 de janeiro de 1949, passa a compor - se de vinte e dois (22) despachantes, na Capital e de treze (13), em Campina Grande, podendo cada um deles requerer a nomeaçao de dois (2) ajudantes.
 
 **Art. 20** - Revogam-se as disposições em contrário. Palacio do Govêrno do Estado da Paraíba, en João Pessoa, 10 de outubro de 1952; 642 da Proclamação da República. JOSÉ AMÉRICO João Jurema (Publicada no " Diário Oficial" de 12.10.52).
 
@@ -37,6 +37,6 @@ LEI Nº 799, de 14 de outubro de 1952. Autoriza abertura de credito especial.
 
 O GOVERNADOR DO ESTADO DA PARAIBA:
 
-**Art. 12** - Fica o Govêrnp do Estado autorizado a abrir o crédito de G$ 200.000,00 (duzentos mil cruzeiros), para in denizaçao de um terreno de propriedade do "13 Futebol Clube" de Campina Grande, ocupado pelo Estado, com a construçao de um Hospital Regional, naquela cidade.
+**Art. 1º** - Fica o Govêrnp do Estado autorizado a abrir o crédito de G$ 200.000,00 (duzentos mil cruzeiros), para in denizaçao de um terreno de propriedade do "13 Futebol Clube" de Campina Grande, ocupado pelo Estado, com a construçao de um Hospital Regional, naquela cidade.
 
-**Art. 28** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 14 de outubro de 1952; 642 da Proclamaçao da República. JOSE AMÉRICO João Jurem
+**Art. 2º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 14 de outubro de 1952; 642 da Proclamaçao da República. JOSE AMÉRICO João Jurem

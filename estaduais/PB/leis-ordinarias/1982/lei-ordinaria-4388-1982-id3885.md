@@ -21,7 +21,7 @@ LEI N.° 4.388 , de 14 de de 19 82 maio Dispõe sobre a criação da Fundação 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - É o Poder Frecutivo autorizado a instituir, no prazo rárino de cento e vinte (120) dies, a Pundação Casa do Istudante do Istado da Paraíba (TUNICAP), vinculado à Secretaria da Educação e Cultura.
+**Art. 1º** - É o Poder Frecutivo autorizado a instituir, no prazo rárino de cento e vinte (120) dies, a Pundação Casa do Istudante do Istado da Paraíba (TUNICAP), vinculado à Secretaria da Educação e Cultura.
 
 Parágrafo Único - O Estatuto da FUNECAP, a ser elaborado pela Secretaria da Iducação e Cultura, será aprovado por Decreto do Chefe do Poder Ixecutivo, ro prazo previsto no art. 32 desta Iei.
 
@@ -59,9 +59,9 @@ Parágrafo Único - O Estatuto da Fundação, ela borado de acordo com o parágr
 
 ESTADO DA PARAÍBA .03.
 
-**Art. 82** - Os valores, bens e serviços da Fundação são isentos de quaisquer tributos estaduais.
+**Art. 8º** - Os valores, bens e serviços da Fundação são isentos de quaisquer tributos estaduais.
 
-**Art. 92** - A Fundação do Estudante do Estado da Paraíba terá as seguintes categorias de sócios:
+**Art. 9º** - A Fundação do Estudante do Estado da Paraíba terá as seguintes categorias de sócios:
 
 I - efetivos;
 

@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica detenninado que o Departamento Estadual de Trânsito - DETRAN -, baixará instruções a serem seguidas em todo o território do Estado da Paraíba, estabelecendo prioridade no atendimento para a obtenção de Carteira Nacional de Habilitação, bem como sua renovação, aos motoristas profissionais, com preferência aos que dependem daquele documento para regular o exercício da profissão de motorista.
+**Art. 1º** Fica detenninado que o Departamento Estadual de Trânsito - DETRAN -, baixará instruções a serem seguidas em todo o território do Estado da Paraíba, estabelecendo prioridade no atendimento para a obtenção de Carteira Nacional de Habilitação, bem como sua renovação, aos motoristas profissionais, com preferência aos que dependem daquele documento para regular o exercício da profissão de motorista.
 
 **§ 10** As instruções de que trata o presente artigo, serão baixadas no praw de 90 (noventa) dias, a contar da data da publicação desta Lei.
 
@@ -39,7 +39,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 . .. P'" ji'"~1 -:.,:.'- '·~.....I"· ESTADO DA PARAÍBA
 
-**Art. 30** Revogam-se as disposições em contrário.
+**Art. 3º** Revogam-se as disposições em contrário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de outubro ,de 2011; 1230 da Proclamação da República.
 

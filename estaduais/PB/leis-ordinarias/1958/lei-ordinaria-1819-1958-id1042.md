@@ -21,8 +21,8 @@ LEI N. 1.819, de 9 de de 19 58 janeiro Autoriza o Govôrno do Estado a subvencio
 
 O Governador do Estado da Paraíbai Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a subvenc1o nar a Associacão de Proteção e Assistência a Maternidade e à Infância "Presidente João Pessoa", do município de Sumé, na importância mensal de f$ 3.000,00 (três m11 cruzeiros), ficando 1gualmente autorizado a abrir o crédito necessário à execução da presente Lei.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a subvenc1o nar a Associacão de Proteção e Assistência a Maternidade e à Infância "Presidente João Pessoa", do município de Sumé, na importância mensal de f$ 3.000,00 (três m11 cruzeiros), ficando 1gualmente autorizado a abrir o crédito necessário à execução da presente Lei.
 
-**Art. 20** - A presente Ini entrará e muce no dade sua publicação, revogadas as disposições em contrário. Palácio do Govôrno da Paraíba, em João Pessoa, 9 de janeiro de 1958, 70° da Proclamação da República. port 4½ ge
+**Art. 2º** - A presente Ini entrará e muce no dade sua publicação, revogadas as disposições em contrário. Palácio do Govôrno da Paraíba, em João Pessoa, 9 de janeiro de 1958, 70° da Proclamação da República. port 4½ ge
 
 PURLICADA NO DIÁRIO OFICIAL de 10-jenoiro-1958

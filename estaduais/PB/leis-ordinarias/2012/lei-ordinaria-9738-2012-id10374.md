@@ -33,11 +33,11 @@ I - Recursos do orçamento público estadual;
 
 II - Recursos oriundos de outras origens, através da Lei de Incentivo a Cultura.
 
-**Art. 20** O percentual a que se refere o art. I ° desta Lei poderá contemplar apenas um artista, bem como ser dividido entre vários artistas.
+**Art. 2º** O percentual a que se refere o art. I ° desta Lei poderá contemplar apenas um artista, bem como ser dividido entre vários artistas.
 
 **Parágrafo único.** Fica obrigada a contratação de pelo menos um artista paraibano em qualquer evento patrocinado com recursos públicos,
 
-**Art. 30** Serão garantidas aos artistas paraibanos as mesmas condições oferecidas aos ~~" convidados, garantindo dessa, forma o bom desempenho de ambos ~
+**Art. 3º** Serão garantidas aos artistas paraibanos as mesmas condições oferecidas aos ~~" convidados, garantindo dessa, forma o bom desempenho de ambos ~
 
 **Art. 4°** Esta Lei entra em vigor na data de sua publicação.
 

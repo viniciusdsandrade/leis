@@ -33,12 +33,12 @@ II - promover as medidas necessárias pa ra ajustar os dispêndios ao efetivo co
 
 III - atualizar os dispêndios com pessoal e encargos sociais.
 
-**Art. 49** - Fica revogada a Lei no 277, de 26 de abril de 1990.
+**Art. 4º** - Fica revogada a Lei no 277, de 26 de abril de 1990.
 
 3 00 OVREVO0 Oficial 1,80 005 80 n° 2195 do d/a 28/12 Diário Pubilcado 2100 0 80 001080860en 088525A1 Tense sos 8o15 sorte 101 085800 1000105 1205 A
 
 02.
 
-**Art. 59** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 5º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 69** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondô 26 de dezembro de 1990, 103º da República. nia, em SERENINO CARECIA DE SANTA Governador
+**Art. 6º** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondô 26 de dezembro de 1990, 103º da República. nia, em SERENINO CARECIA DE SANTA Governador

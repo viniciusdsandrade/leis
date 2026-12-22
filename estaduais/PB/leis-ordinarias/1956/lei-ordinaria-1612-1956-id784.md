@@ -19,10 +19,10 @@ ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA João Pessoa, Pb. IEI N° 1.612, DE 29 
 
 O Presidente da Assembléia faz saber que o Poder Ia - gislativo do Estado decreta e promulga a seguinte Leis
 
-**Art. 18** - Fica o Governo do Estado autorizado a conca der uma pensão mensal de 0$ 1.500,00 (hum mil e quinhentos cruzei - ros) a D. Maria das Dôres da Nóbrega, viúva do ex-Prefeito de Santa Luzia e Agente Fiscal do Fstado, Buclides da Nóbrega, que lhe será paga enquanto durar o se: estado de viuvez.
+**Art. 1º** - Fica o Governo do Estado autorizado a conca der uma pensão mensal de 0$ 1.500,00 (hum mil e quinhentos cruzei - ros) a D. Maria das Dôres da Nóbrega, viúva do ex-Prefeito de Santa Luzia e Agente Fiscal do Fstado, Buclides da Nóbrega, que lhe será paga enquanto durar o se: estado de viuvez.
 
-**Art. 28** - É o Chefe do Exec tivo autorizado a abrir , ainda, no corrente exercicio, o crédito especial até a importância de ($ 4.500,00 (quatro m11 e quinhentos cruzeiros) para o pagamento do benefício, nos últimos mêses do ano em curso.
+**Art. 2º** - É o Chefe do Exec tivo autorizado a abrir , ainda, no corrente exercicio, o crédito especial até a importância de ($ 4.500,00 (quatro m11 e quinhentos cruzeiros) para o pagamento do benefício, nos últimos mêses do ano em curso.
 
-**Art. 38** - Será incluida nos orçamentos subsequentes a dotarão correspondente ao pagamento da pensão instituita nesta lel que entrará em vigor na data de sua publicação, revogadas as diape s1ções em contrario. Paço da Assembléia Legislativa do Estado da Paraibe, 29 de Hovembro de 1956. Amistos de buth PRESIDENTE 1O SECRETARTO 1 = тиріша ! rouunando se 29 SECRETARIO PUBLICADA NO DIARIO DO PODER LEGISLATIVO DE 2-DEZEMBRO-1956.
+**Art. 3º** - Será incluida nos orçamentos subsequentes a dotarão correspondente ao pagamento da pensão instituita nesta lel que entrará em vigor na data de sua publicação, revogadas as diape s1ções em contrario. Paço da Assembléia Legislativa do Estado da Paraibe, 29 de Hovembro de 1956. Amistos de buth PRESIDENTE 1O SECRETARTO 1 = тиріша ! rouunando se 29 SECRETARIO PUBLICADA NO DIARIO DO PODER LEGISLATIVO DE 2-DEZEMBRO-1956.
 
 PUBLICADA NO DIARIO OFICIAL DE 2-DEZEMBRO-1956. GABINETE CIVIL, 3-DEZEMBRO-1956. (Jeacil de Brite Pereira) SECRETÁRIO DO GOVERNO

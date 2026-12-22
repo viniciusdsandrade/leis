@@ -53,11 +53,11 @@ e) na incorporação, sôbre o capital incorporado.
 
 **Art. 3º** - O sêlo pago fora do prazo estabelecido no artigo anterior fica sujeito à revalidação, de acôrdo com o disposto no Regulamento do Sêlo Estadual.
 
-**Art. 42** - As taxas de análises procedidas pelo Laboratório Central, do Departamento de Saúde do Estado, seo as constantes da tabela anexa à preserte Lei.
+**Art. 4º** - As taxas de análises procedidas pelo Laboratório Central, do Departamento de Saúde do Estado, seo as constantes da tabela anexa à preserte Lei.
 
 Art. 5l - As taxas a que se refere o artigo anterior serão cobradas em sêlo adesivo do Estado.
 
-**Art. 68** - As análises prévias de produtos alimentíci os realizadas pelo Laboratório Central do Departamento de Saúde ,
+**Art. 6º** - As análises prévias de produtos alimentíci os realizadas pelo Laboratório Central do Departamento de Saúde ,
 
 - 135 - deverão ser revalidadas de dez em dez anos, podendo, no entanto, con servar o mesmo número, se assim o desejar o interessado.
 
@@ -67,7 +67,7 @@ Art. 5l - As taxas a que se refere o artigo anterior serão cobradas em sêlo ad
 
 **§ 3º** - As análises que, na data da publicação desta Lei, contarem mais de dez anos, deverão ser revalidadas dentro do prazo de noventa dias.
 
-**Art. 72** - Ficam modificados os ítens 3, 15, 29 e 35, da Tabela do Imposto do Sêlo apensa à Lei nº 49, de 1º de Dezembrode 1947, pela forma seguinte. 3 - Arquivamento, na Junta Comercial, de atos de constituição de sociedade comercial, inclusive sociedade por açoes , bem assim de distrato, prorrogação, alteração, transformação, fusão, incorporação, declaração de firma individual e suas alterações:
+**Art. 7º** - Ficam modificados os ítens 3, 15, 29 e 35, da Tabela do Imposto do Sêlo apensa à Lei nº 49, de 1º de Dezembrode 1947, pela forma seguinte. 3 - Arquivamento, na Junta Comercial, de atos de constituição de sociedade comercial, inclusive sociedade por açoes , bem assim de distrato, prorrogação, alteração, transformação, fusão, incorporação, declaração de firma individual e suas alterações:
 
 I - Por mil cruzeiros ou fração de mil cruzeiros:
 
@@ -95,9 +95,9 @@ a) diploma universitário 100,00
 
 b) certificado de enfermeiro prático, pro tético e optometrista 50,00 35 - Abertura e encerramento de livros de registro de entorpecentes e receituá rio das farmácias ... 50,00
 
-**Art. 82** - Esta Lei entrará em vigor na data de sua publicação.
+**Art. 8º** - Esta Lei entrará em vigor na data de sua publicação.
 
-**Art. 92** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pes soa, 29 de outubro de 1952; 642 da Proclamaçao da República. JOSÉ AMÉRICO Osías Nacre Gomes José Medeiros João Jurema (Publicada no "Diário Oficial" de 1.11.52).
+**Art. 9º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pes soa, 29 de outubro de 1952; 642 da Proclamaçao da República. JOSÉ AMÉRICO Osías Nacre Gomes José Medeiros João Jurema (Publicada no "Diário Oficial" de 1.11.52).
 
 - 137 - TABELA DE TAXA PARA ANÁLISES NO LABORATÓRIO CENTRAL DO DEPARTAMENTO DE SAÚDE Açucar 300,00 Agua potável 1.000,00 Aguardente, licores amargos, aperitivos e semelhantes 600,00 Aromas Artificiais 500,00 Balas, confeitos, bombons, pastilnas e produtos similares 600,00 Banhas, gorduras bovinas e ovinas. compostos gordurosos, compostos hidrogenados, gorduras hidrogena - das e oleos hidrogenados 800,0ął Cereais e outros vegetais, farinhas e produtos si - milares 500,00 Cópia de laudo de exame . 100,00 Compotas 300,00 Cacáu e chocolate . 300,00 Café 300,0ął Chá, Mate e Guaraná. 300,00 creme 300,00 Coalho 300,00 Condimentos 500,0z Conservas vegetais 800,00 Carnes e conservas de carne 800,0ął Corantes derivados de hulha 400,00 Cervejas 800,00 Doces em pasta, massa, calda e Geléia 400,00 Essências naturais 400,00 Fermentos químicos 600,00 Fermentos biológicos 400,00 Glicose e Xarope de Glicose 500,00
 

@@ -27,11 +27,11 @@ O GOVERNADOR DO ESTADO DA PARAmA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica concedido o Título de Cidadã Paraibana à Editora e Empresária Regina Bilac Pinto, pelos relevantes serviços prestados ao nosso Estado.
+**Art. 1º** Fica concedido o Título de Cidadã Paraibana à Editora e Empresária Regina Bilac Pinto, pelos relevantes serviços prestados ao nosso Estado.
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** Revogam-se as disposições em contrário.
+**Art. 3º** Revogam-se as disposições em contrário.
 
 , PALÁCIO DO GOVERNO DO ESTADO DA PARAm A, em João Pessoa, 05 de j ul ho de 2006;
 

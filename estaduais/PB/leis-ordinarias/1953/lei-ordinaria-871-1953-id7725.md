@@ -19,7 +19,7 @@ ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA JOÃO PESSOA, P.B. MAX R9 S11, DE 25 D
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta • promulga a seguinte Lei:
 
-**Art. 18** - Fios concedida a pensão mensal de ($ 600, 00 (selscentos cruzeiros) e Maria José de Silva, viúva do ex-cabo da Polícia Militar do Estado, José Severino da S1lva.
+**Art. 1º** - Fios concedida a pensão mensal de ($ 600, 00 (selscentos cruzeiros) e Maria José de Silva, viúva do ex-cabo da Polícia Militar do Estado, José Severino da S1lva.
 
 **Art. 20** - A pensão concedida pêla presente lei, será revogada se a beneficiária contrair novas núpcias ou apresentar conduta deshonesta. Art, 38 - Esta Lei entrará en vigôr na data de sua pu blicação, abrindo-se o erédito necessério para ocorrer às despa sas com a sua execução.
 

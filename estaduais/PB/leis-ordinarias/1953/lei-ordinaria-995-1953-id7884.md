@@ -23,6 +23,6 @@ O Governador do Estado da Paralbai Faço saber que o Poder Legislativo decreta e
 
 **Art. 1°** - Fica reconhecido como de utilidade pública o "Curso Datilográfico N.S. de Fátima", fundado a 9 de março de 1950 e com séde à Av. Carneiro da Cunha, 77, nesta Capi tal.
 
-**Art. 20** - Esta Lei entiara em vigor a partir da sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 17 de dezembro de 1953; 659 da Proclamação da Republica. yoon femunds do ling Opias Macrofoms
+**Art. 2º** - Esta Lei entiara em vigor a partir da sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 17 de dezembro de 1953; 659 da Proclamação da Republica. yoon femunds do ling Opias Macrofoms
 
 Publica lo no DIARIA OVISTAL de 20- do cogrente cuecara ta mo covêno, al-dezenbro 2053. RAIO DO CORTO

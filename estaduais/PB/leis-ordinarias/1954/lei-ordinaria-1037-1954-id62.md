@@ -21,7 +21,7 @@ LEI N. 1.037, de 2 de abril Autoriza o Poder Executivo a instituir um Serviço E
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a presente Lei:
 
-**Art. 10** - Fica o Poder Executivo autorizado a instituir um Serviço Especial de Assistência Social aos Médicos, tendo por finalidade:
+**Art. 1º** - Fica o Poder Executivo autorizado a instituir um Serviço Especial de Assistência Social aos Médicos, tendo por finalidade:
 
 I - Prestar auxílio aos médicos que, exer - cendo a profissão no Estado, por prazo não inferior a cinco (5) anos, se encontrarem inválidos, enfermos ou em penúria;
 
@@ -29,7 +29,7 @@ II - Conceder auxílio às famílias dos médi - cos falecidos sem recursos;
 
 III - Construir um fundo especial destinado à construção da "Casa do Médico".
 
-**Art. 20** - Para atender ao previsto no artigo anterior, fica instituida uma taxa de "Assistência aos Médicos", cobrada em sêlo adesivo no valor de 0$ 2,00 (dois cruzeiros), que deverá ser colocado, obrigatòriamente, nos atestados de saúde , passados no Estado.
+**Art. 2º** - Para atender ao previsto no artigo anterior, fica instituida uma taxa de "Assistência aos Médicos", cobrada em sêlo adesivo no valor de 0$ 2,00 (dois cruzeiros), que deverá ser colocado, obrigatòriamente, nos atestados de saúde , passados no Estado.
 
 **§ 10** - Para o efeito da presente Lei, fíca de finido como "Atestado de saude" todo atestado ou certificado sô bre matéria médica, assinado por médico, excluindo-se os atesta
 
@@ -49,7 +49,7 @@ d) - os expedidos para hanseanos, suas fami lias e respectivas Caixas Beneficent
 
 **§ 3º** - Os atestados expedidos com os objeti - vos do paragrafo anterior, deverão trazer expressamente declara da a sua finalidade.
 
-**Art. 30** - A aposição do sêlo adesivo a que se refere o artigo 29, será feita 1ogo após a dos selos federais , e sua inutilização seguirá as normas estabelecidas para as de mais estampilhas estaduais.
+**Art. 3º** - A aposição do sêlo adesivo a que se refere o artigo 29, será feita 1ogo após a dos selos federais , e sua inutilização seguirá as normas estabelecidas para as de mais estampilhas estaduais.
 
 Art. 4e - As distribuições, vendas, revalidações, multas, fiscalização geral e casos omissos serão regulados, no que fôr aplicável pelo Código Tributario do Estado.
 

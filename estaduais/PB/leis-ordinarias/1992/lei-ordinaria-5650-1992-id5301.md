@@ -23,7 +23,7 @@ Modifica os artigos 20 e 30 da Lei no 5.584, de 19 de maio de 1992 e dá outras 
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Os artigos 20 e 30 da Lei no 5.584, de 19 de maio de 1992, passam a vigorar com a seguinte redação:
+**Art. 1º** - Os artigos 20 e 30 da Lei no 5.584, de 19 de maio de 1992, passam a vigorar com a seguinte redação:
 
 "Art. 20 - A Secretaria de Controle da Despesa Pública tem a seguinte Estrutura Organizacional Básica:
 
@@ -49,11 +49,11 @@ V - NIVEL DE ATUAÇÃO INSTRUMENTAL - Departamento de Administração - Departam
 
 Decretos do Chefe do Poder Executivo".
 
-Art. 2Q - O Cargo de Analista de Controle Interno, do Grupo Ocupacional "ACI - AUDITORIA E CONTR OLE INTERNO", passa a denominar-se Auditor de Contas Públicas.
+Art. 2º - O Cargo de Analista de Controle Interno, do Grupo Ocupacional "ACI - AUDITORIA E CONTR OLE INTERNO", passa a denominar-se Auditor de Contas Públicas.
 
-Art. 3Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 3º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 4Q - Revogam-se as disposições em contrário.
+Art. 4º - Revogam-se as disposições em contrário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 18 de setembro de 1992; 104Q da Proclamação da República.
 

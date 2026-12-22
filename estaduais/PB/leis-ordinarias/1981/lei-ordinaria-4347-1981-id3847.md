@@ -21,8 +21,8 @@ LEI N.° 4.347 , de 17 de de 1981 Denomina de Frofessor CÍCERO RABELO NOGUEIRA,
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica denominado de PROFESSOR CÍCERO RABELO NOGUEIRA, a Escola Estadual de 12 Grau, da Cidade de Manaíra, neste Estado.
+**Art. 1º** - Fica denominado de PROFESSOR CÍCERO RABELO NOGUEIRA, a Escola Estadual de 12 Grau, da Cidade de Manaíra, neste Estado.
 
-**Art. 22** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. FALACIO DO GOVERIO DO ESTADO DA PARAIBA, em João Pes soa, 17 de dezembro de 1981; 93º da Proclamação da Republica. (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETÁRIO DO INTERIOR E JUSTIÇA (Giselda Navarro Dutra) SECRETÁRIA DA EDUCAÇÃO E CULTURA
+**Art. 2º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. FALACIO DO GOVERIO DO ESTADO DA PARAIBA, em João Pes soa, 17 de dezembro de 1981; 93º da Proclamação da Republica. (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETÁRIO DO INTERIOR E JUSTIÇA (Giselda Navarro Dutra) SECRETÁRIA DA EDUCAÇÃO E CULTURA
 
 PUBLICADO NO D. OFICIAL DESTA DATA En 291 12/ 1981 Atmedis

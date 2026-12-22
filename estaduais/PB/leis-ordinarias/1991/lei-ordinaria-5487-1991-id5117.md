@@ -23,9 +23,9 @@ Reconhece de Utilidade Pública a Associação Atlética Recreativa Espi- nhares
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de Utilidade Pública a As sociação Atlética Recreativa Espinhares de Patos, com sede e forum na Cidade de Patos-PB.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a As sociação Atlética Recreativa Espinhares de Patos, com sede e forum na Cidade de Patos-PB.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 15 de outubro de 1991; 1039 da Proclamação da República.
 

@@ -29,8 +29,8 @@ PUBLIC D. ORCIAL 2..25 12 → 62 Rep
 
 - 2 - nos cnsados con maior número de filhos, a critério do Conselho De liberativo da entidade.
 
-**Art. 29** - O produto da venda a que se refere o ortico anterior será recolhido no Conselho Administrativo do 29 Batolhão que o aplicará na aquisição de mobiliários e utensílios necessários à instalação e funcionamento do quartel daquela unida de ora em construção em Campina Grande.
+**Art. 2º** - O produto da venda a que se refere o ortico anterior será recolhido no Conselho Administrativo do 29 Batolhão que o aplicará na aquisição de mobiliários e utensílios necessários à instalação e funcionamento do quartel daquela unida de ora em construção em Campina Grande.
 
-**Art. 39** - Os beneficiados com a doação dos terrenos a que se refere esta Lei terão o prazo de dois (2) anos para fazer as edificações, prorrogável por igual período, voltan- do os mesnos a pertencer à Caixa Beneficente, cono se encontrem , caso na construções não estejan concluidas nesse prozo, sem indenização da parte interessada.
+**Art. 3º** - Os beneficiados com a doação dos terrenos a que se refere esta Lei terão o prazo de dois (2) anos para fazer as edificações, prorrogável por igual período, voltan- do os mesnos a pertencer à Caixa Beneficente, cono se encontrem , caso na construções não estejan concluidas nesse prozo, sem indenização da parte interessada.
 
 **Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em d Ão Pessoa, 22 de dezembro de 1962; 740 de Proclamação de República.

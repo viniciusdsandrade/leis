@@ -29,7 +29,7 @@ c) Teatro Santa Rosa
 
 d) Museu do Estado.
 
-**Art. 20** - Ficam ainda sob a supervisão da mesma Secretaria, respeitada a sua autononia administrativa e sob aquiescência das suas diretorias, as seruintes institui ções, às quais o Istado prestará a assistência necessária ao seu desenvolvimento:
+**Art. 2º** - Ficam ainda sob a supervisão da mesma Secretaria, respeitada a sua autononia administrativa e sob aquiescência das suas diretorias, as seruintes institui ções, às quais o Istado prestará a assistência necessária ao seu desenvolvimento:
 
 a) Conservatório Paraíbano de Música
 
@@ -47,4 +47,4 @@ I) Sociedade dos Amigos da Música
 
 g) Sociedale de Cultura Musical.
 
-**Art. 39** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paralha, em Jo ão Pessoa, ?6 de outubro de 1951; 632 da Proclamação da Re pública.
+**Art. 3º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paralha, em Jo ão Pessoa, ?6 de outubro de 1951; 632 da Proclamação da Re pública.

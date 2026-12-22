@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** O Corpo de Bombeiros Militar da Paraíba é instituição permanente, força auxiliar e reserva do Exército Brasileiro, organizado com base na hierarquia e na disciplina, sendo a ele reservada a execução das atividades de defesa civil e das missões específicas de bombeiros militares, além de, quando necessário, efetivação de ações de defesa ambiental.
+**Art. 1º** O Corpo de Bombeiros Militar da Paraíba é instituição permanente, força auxiliar e reserva do Exército Brasileiro, organizado com base na hierarquia e na disciplina, sendo a ele reservada a execução das atividades de defesa civil e das missões específicas de bombeiros militares, além de, quando necessário, efetivação de ações de defesa ambiental.
 
 Art. 2" São atribuições institucionais do Corpo de Bombeiros Militar:
 

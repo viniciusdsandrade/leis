@@ -23,15 +23,15 @@ Lei no 4.384, de 14 de maio de 1982, que institui, para us integrantes do Grupo 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - O artigo 20 da Lei no 4.384, de 14 de maio de 1982, passa a vigorar com a seguinte redação: "Art. 20 - Não farã jus ao incentivo previsto no artigo anterior, o professor:
+**Art. 1º** - O artigo 20 da Lei no 4.384, de 14 de maio de 1982, passa a vigorar com a seguinte redação: "Art. 20 - Não farã jus ao incentivo previsto no artigo anterior, o professor:
 
 a) em coordenação de área, orientação de Centro: Civico ou Artístico e bibliotecas escolares;
 
 b) afastado em suas atividades específicas, no exercicio de cargo em comissão, realizando cursos de aperfeiçoamento ou em gozo de licença".
 
-**Art. 20** - São consideradas de docência as aulas de - senvolvidas em Laboratórios, no Ensino Supletivo, Oficinas Profissio nalizantes e Centro de Formação, bem como as de treinamento em Educa ção Física.
+**Art. 2º** - São consideradas de docência as aulas de - senvolvidas em Laboratórios, no Ensino Supletivo, Oficinas Profissio nalizantes e Centro de Formação, bem como as de treinamento em Educa ção Física.
 
-**Art. 39** - Revogadas as disposições em contrário, esta
+**Art. 3º** - Revogadas as disposições em contrário, esta
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 07/12 / 1989 stancoles
 

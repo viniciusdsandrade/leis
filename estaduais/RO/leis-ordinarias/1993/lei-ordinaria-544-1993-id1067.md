@@ -27,8 +27,8 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa 
 
 C-72A, até o travessão B: O; segue o travessão B: O; até a li nha C-85; segue pela linha C-85 até o Igarapé Santa Cruz; des ce o Igarapé Santa Cruz até o rio Candeias; desce o rio Can deias até a foz do Igarapé Ambição, daí por uma reta até a en trada da Mineração Cachoeirinha na BR-364, por onde vai até a linha C-77A, ponto de partida."
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondô dezembro de nia, em 28 de 1993, 105° da República. OSWALDO PIANA FILHO Governador
+**Art. 3º** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondô dezembro de nia, em 28 de 1993, 105° da República. OSWALDO PIANA FILHO Governador
 
 1º2930 00 ла 29 112 4.93 Pubilcado ro

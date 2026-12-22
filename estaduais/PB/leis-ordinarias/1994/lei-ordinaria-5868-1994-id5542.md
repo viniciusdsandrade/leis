@@ -39,23 +39,23 @@ Fl.02
 
 a terceira parcela a que se refere o § lQ, deste artigo.
 
-Art. 2Q - Aplica-se o disposto nesta Lei às pensões pagas à conta do tesouro, bem como à quota do Auxílio Família.
+Art. 2º - Aplica-se o disposto nesta Lei às pensões pagas à conta do tesouro, bem como à quota do Auxílio Família.
 
-Art. 3Q - Aos servidores do Grupo Ocupacional Apoio Penitenciário será devida, a partir do mês de fevereiro de 1994, uma Gratificação de Atividades Penitenciárias, correspondente a cem por cento (100%) do vencimento básico de cada servidor.
+Art. 3º - Aos servidores do Grupo Ocupacional Apoio Penitenciário será devida, a partir do mês de fevereiro de 1994, uma Gratificação de Atividades Penitenciárias, correspondente a cem por cento (100%) do vencimento básico de cada servidor.
 
-**Art. 49** - A Gratificação de Risco de Vida devida aos servidores do Grupo Ocupacional Polícia Civil corresponderá, a partir de fevereiro, a cem por cento (100%) do valor do vencimento básico, para todas as categorias.
+**Art. 4º** - A Gratificação de Risco de Vida devida aos servidores do Grupo Ocupacional Polícia Civil corresponderá, a partir de fevereiro, a cem por cento (100%) do valor do vencimento básico, para todas as categorias.
 
 Parágrafo Onico - A Gratificação de Insalubridade devida aos servidores referidos no caput, a partir de fevereiro, é incorporada ao valor da gratificação de risco de vida, e considerada extinta.
 
-**Art. 59** - Aplica-se o disposto no art.lQ aos servidores do Grupo Auditoria e Controle Interno, considera~ do a incorporação ao vencimento inicial da categoria do valor de Cr$ 8.000,00 (oito mil cruzeiros reais), mantida a progressão existente e a diferença entre classes.
+**Art. 5º** - Aplica-se o disposto no art.lQ aos servidores do Grupo Auditoria e Controle Interno, considera~ do a incorporação ao vencimento inicial da categoria do valor de Cr$ 8.000,00 (oito mil cruzeiros reais), mantida a progressão existente e a diferença entre classes.
 
-Art. 6Q - A Gratificação de Isonomia devida as categoria funcionais de nível superior do Grupo Magistério corresponderá ao mesmo valor devido aos demais servidores ocupa~ tes de cargos em níveis de escolaridade correspondente.
+Art. 6º - A Gratificação de Isonomia devida as categoria funcionais de nível superior do Grupo Magistério corresponderá ao mesmo valor devido aos demais servidores ocupa~ tes de cargos em níveis de escolaridade correspondente.
 
-**Art. 79** - Para cumprimento do que determina o art. 39, § 29, c/c o art. 79, inciso IV, da Constituição Federal é o Governo do Estado autorizado ao pagamento do salário mínimo, considerando a disponibilidade financeira e disposto no
+**Art. 7º** - Para cumprimento do que determina o art. 39, § 29, c/c o art. 79, inciso IV, da Constituição Federal é o Governo do Estado autorizado ao pagamento do salário mínimo, considerando a disponibilidade financeira e disposto no
 
 art. 38, do Ato das Disposições Constitucionais Transitórias.
 
-**Art. 89** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 19 de janeiro de 1994.
+**Art. 8º** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 19 de janeiro de 1994.
 
 Fl. 03
 

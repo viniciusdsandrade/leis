@@ -21,7 +21,7 @@ LEI N. 3.273 , de p0 de dezembro Cria o Departamento de Con trole Interno, e aã
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica criado, na estrutura da Secretaria das Finanças, o Departamento de Controle Interno, incumbido de, no âmbito da Administração Direta e Indireta dos três Poderes do Estado, exercer as funções de controle previstas nos artigos 180 a 105, da Lei rstalual no 3.454, de 10 de fevereiro de 1971, sobre as pessoas, serviços, órqãos e entidades neles enunciados.
+**Art. 1º** - Fica criado, na estrutura da Secretaria das Finanças, o Departamento de Controle Interno, incumbido de, no âmbito da Administração Direta e Indireta dos três Poderes do Estado, exercer as funções de controle previstas nos artigos 180 a 105, da Lei rstalual no 3.454, de 10 de fevereiro de 1971, sobre as pessoas, serviços, órqãos e entidades neles enunciados.
 
 **Art. 29** - o controle de que trata o artigo anteri or abrangerá, também, as empresas privadas sob controle direto e indireto do Estado, mediante participação no capital ou por via de contratos ou comissões e as sociedades civis que, por delegação legal ou atravês de convênios, excrçam atividades de interes se da administração pública estadual.
 
@@ -39,7 +39,7 @@ D. OFICIAL DATA COSTA / 19
 
 **Art. 00** - Fica extinta a Divisão de Auditoria da Contadoria Geral lo Estado, con o respectivo cargo de provimento em comissão, símbolo c-4, bem como as funções gratificadas das se ções de Auditagem Geral e de Fiscalização e romadas de Contas, que lhe são subordinadas.
 
-**Art. 10** - O Poder Executivo regulanontara esta Lei, no prazo de 20 (noventa) dias.
+**Art. 1º** - O Poder Executivo regulanontara esta Lei, no prazo de 20 (noventa) dias.
 
 - 3 - Art. ll - Esta Lei entra em vigor na data da sua pu blicação revogadas as disposições em contrário. em João Palácio do Governo do Estado da Paraíba, de 1976; 890 da Proclamação da Renú ressoa, 20 de dezembro plica.
 

@@ -23,7 +23,7 @@ Identifica mercadorias e bens considerados supérfluos para efeito do disposto n
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 10** - Para efeito do disposto no inciso III,do art. 11, da Lei no 5.122, de 27 de janeiro de 1989, consideram-se mercadorias ou bens supérfluos:
+**Art. 1º** - Para efeito do disposto no inciso III,do art. 11, da Lei no 5.122, de 27 de janeiro de 1989, consideram-se mercadorias ou bens supérfluos:
 
 I - fumo, cigarro e demais artigos de tabacaria;
 
@@ -47,13 +47,13 @@ VII - automóveis importados do exterior;
 
 VIII - armas e munições.
 
-**Art. 20** - Revogam-se as disposições em con~
+**Art. 2º** - Revogam-se as disposições em con~
 
 /nvs
 
 fWLICADÓ NO D. OPICIAL DESTA DATA .... ;JJ; li / 19!!\_\_ ~TE e v!L DO GOVERNADOR
 
-**Art. 30** - Esta Lei entra em vigor na data de sua publicação, produzindo seus efeitos a partir de 10 de janeiro de 1991.
+**Art. 3º** - Esta Lei entra em vigor na data de sua publicação, produzindo seus efeitos a partir de 10 de janeiro de 1991.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 2 7 de novembro de 1990: 1020 da Proclamação da República.
 

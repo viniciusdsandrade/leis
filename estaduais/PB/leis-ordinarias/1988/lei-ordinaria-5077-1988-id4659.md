@@ -21,7 +21,7 @@ LEI N.° 5.077 de 1988 01 de setembro Reconhece de Utilidade Pública a Associa�
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Pública a Associa ção dos Moradores e Amigos do Bairro do São Bento, localizada na Rua An tônio Venâncio n° 220, na Cidade de Bayeux-Pb.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Associa ção dos Moradores e Amigos do Bairro do São Bento, localizada na Rua An tônio Venâncio n° 220, na Cidade de Bayeux-Pb.
 
 **Art. 29** - Esta Lei entra em vigor na data de sua pulbica- ção.
 

@@ -21,9 +21,9 @@ LEI N. 503 de 30 de novembro de 19 50. Orçamento do Estado para o exercício de
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - O orçamento do Estado para o exercício financeiro de 1951 é o constante dos anexos 1 e 2, integrantes desta Lei, em que a Receita é estimada em 137.820.000,00 (cento e trinta e sete milhões e oitocentos e vinte mil cruzeiros) e a Despêsa fixada em ........... (? 151.293.520,00 (cento e cinquenta e um milhões, duzentos e oitenta e três mil, quinhentos e vinte cruzeiros).
+**Art. 1º** - O orçamento do Estado para o exercício financeiro de 1951 é o constante dos anexos 1 e 2, integrantes desta Lei, em que a Receita é estimada em 137.820.000,00 (cento e trinta e sete milhões e oitocentos e vinte mil cruzeiros) e a Despêsa fixada em ........... (? 151.293.520,00 (cento e cinquenta e um milhões, duzentos e oitenta e três mil, quinhentos e vinte cruzeiros).
 
-**Art. 20** - A Receita será realizada mediante a arrecadação dos tributos, rendas e outras contribuições ordinárias e extraordinárias, na forma da legislação em vigôr e das espeçificações constantes do Anexo 1, sob os se - guintes grupos: 1. RECEITA ORDINÁRIA
+**Art. 2º** - A Receita será realizada mediante a arrecadação dos tributos, rendas e outras contribuições ordinárias e extraordinárias, na forma da legislação em vigôr e das espeçificações constantes do Anexo 1, sob os se - guintes grupos: 1. RECEITA ORDINÁRIA
 
 I - Receita Tributaria ..... 117.410.000,00
 
@@ -35,7 +35,7 @@ Publicado no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVÊRNO, 14-Desembro-195
 
 2.
 
-**Art. 39** - A Despêsa será realizada com satisfação dos encargos do Estado e o custeio e manutenção dos serviços públicos, na forma do Anexo nº 2, sob os seguin tes títulos: 3.945.4.00,00 1. Poder Legislativo 3.685.062,00 2. Govêrno do Estado . 3. Secretaria do Interior e Segurança Pu 29.199.657,00 blica ........ 4. Secretaria de Educação e Saúde 115.021.972,00 5. Secretaria da Agricultura, Viação e O 35.300.864,00 bras Publicas 23.255.465,0ęŚ 6, Secretaria das Finanças 5.876.100,00 7. Poder Judiciario 151.283.520,00 TOTAL DA DESPÊSA
+**Art. 3º** - A Despêsa será realizada com satisfação dos encargos do Estado e o custeio e manutenção dos serviços públicos, na forma do Anexo nº 2, sob os seguin tes títulos: 3.945.4.00,00 1. Poder Legislativo 3.685.062,00 2. Govêrno do Estado . 3. Secretaria do Interior e Segurança Pu 29.199.657,00 blica ........ 4. Secretaria de Educação e Saúde 115.021.972,00 5. Secretaria da Agricultura, Viação e O 35.300.864,00 bras Publicas 23.255.465,0ęŚ 6, Secretaria das Finanças 5.876.100,00 7. Poder Judiciario 151.283.520,00 TOTAL DA DESPÊSA
 
 Art. 4e - O Governador do Estado fica auto rizado a abrir, no sefundo semestre do exercicio de 1951, creditos suplementares as dotaçoes orçamentarias da Despesa. até o máximo de "' 10.000.000,00 (dez milhões de cruzeiros), assim como realizar operações de crédito por antecipação da receita até a quantia de € 10.000.000,00 (dez milhões de cru zeiros).
 

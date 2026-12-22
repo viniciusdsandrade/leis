@@ -21,8 +21,8 @@ LEI N.° 4.940 julho Denomina Escola Estadual de 19 Grau e dá outras providênc
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica denominada de "JOAQUIM ALVES CALUTE" a Escola Estadual de 18 Grau do Distrito de Parai, Município de São José dos Cordeiros, deste Estado.
+**Art. 1º** - Fica denominada de "JOAQUIM ALVES CALUTE" a Escola Estadual de 18 Grau do Distrito de Parai, Município de São José dos Cordeiros, deste Estado.
 
-**Art. 29** - Esta Lei entrará em vigor na data da sua pu blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João pes soa, 14 de julho de 1987; 999 da Proclamação da República. TARCÍSIO DE MIRANDA BURITY GOVERNADOR Ramifenedante Secretário da Educação
+**Art. 2º** - Esta Lei entrará em vigor na data da sua pu blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João pes soa, 14 de julho de 1987; 999 da Proclamação da República. TARCÍSIO DE MIRANDA BURITY GOVERNADOR Ramifenedante Secretário da Educação
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 31107/19.87 SECRETARIA DO GOVERNO

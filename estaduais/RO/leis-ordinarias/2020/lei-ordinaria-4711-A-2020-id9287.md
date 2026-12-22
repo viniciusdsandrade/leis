@@ -37,7 +37,7 @@ LEI N° 4.711, DE 19 DE FEVEREIRO DE 2020. Altera o artigo 1° da Lei n° 3.910,
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
 
-**Art. 19.** O artigo 1º da Lei n° 3.910, de 14 de outubro de 2016, que " Autoriza o Poder Executivo a conceder Auxílio-Alimentação no âmbito da Secretaria de Estado da Saúde - SESAU", passa a vigorar com a seguinte redação: "Art. 1º. Fica o Poder Executivo autorizado a conceder Auxílio- Alimentação aos servidores pertencentes ao Quadro de Pessoal da Secretaria de Estado da Saúde - SESAU, lotados e em efetivo exercício na sede administrativa e nas unidades de saúde estaduais, no valor mensal de R$ 258,00 (duzentos e cinquenta e oito reais), com caráter indenizatório.
+**Art. 1º.** O artigo 1º da Lei n° 3.910, de 14 de outubro de 2016, que " Autoriza o Poder Executivo a conceder Auxílio-Alimentação no âmbito da Secretaria de Estado da Saúde - SESAU", passa a vigorar com a seguinte redação: "Art. 1º. Fica o Poder Executivo autorizado a conceder Auxílio- Alimentação aos servidores pertencentes ao Quadro de Pessoal da Secretaria de Estado da Saúde - SESAU, lotados e em efetivo exercício na sede administrativa e nas unidades de saúde estaduais, no valor mensal de R$ 258,00 (duzentos e cinquenta e oito reais), com caráter indenizatório.
 
 **Art. 2º.** Esta Lei entra em vigor na data de sua publicação, com efeitos a contar de 1° de fevereiro de 2020. Palácio do Governo do Estado de Rondônia, em 19 de fevereiro de
 

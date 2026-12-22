@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 345, de 11 de dezembro de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ^
 
 GOVERNADORIA
@@ -23,7 +25,7 @@ Dispõe sobre o Plano Plurianual de Investimentos do Estado de Rondo nia - 1992/
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-Art. 1Q - Esta Lei dispõe sobre o Plano Plurianual de Investimentos para o quadriênio 1992/1995, que , de conformidade com o disposto no art. 165, § 1Q, da Constitui ção Federal, estabelece, para o período, de forma regionaliza da, as diretrizes, objetivos e metas da Administração Pública, para as despesas de capital e outras delas decorrentes, e para as relativas aos programas de duração continuada.
+Art. 1º - Esta Lei dispõe sobre o Plano Plurianual de Investimentos para o quadriênio 1992/1995, que , de conformidade com o disposto no art. 165, § 1Q, da Constitui ção Federal, estabelece, para o período, de forma regionaliza da, as diretrizes, objetivos e metas da Administração Pública, para as despesas de capital e outras delas decorrentes, e para as relativas aos programas de duração continuada.
 
 §ie- Para o cumprimento das disposições constitucionais que disciplinam o Plano Plurianual,consideram- -se:
 
@@ -43,9 +45,9 @@ GOVERNADORIA 02.
 
 5 - diretrizes, objetivos e metas seto riais,
 
-Art. 2Q - Os valores financeiros necessá rios â consecução das ações previstas neste Plano, deverão ser discriminados nos orçamentos anuais do Estado, obedecendo sem pre a disponibilidade de recursos para investimentos no setor público.
+Art. 2º - Os valores financeiros necessá rios â consecução das ações previstas neste Plano, deverão ser discriminados nos orçamentos anuais do Estado, obedecendo sem pre a disponibilidade de recursos para investimentos no setor público.
 
-Art. 3Q - 0 Plano Plurianual será ajusta do anualmente, conforme determina a Emenda Constitucional nQ 01, de 24 de agosto de 1990, observando âs circunstâncias emer gentes no contexto social, econômico e financeiro.
+Art. 3º - 0 Plano Plurianual será ajusta do anualmente, conforme determina a Emenda Constitucional nQ 01, de 24 de agosto de 1990, observando âs circunstâncias emer gentes no contexto social, econômico e financeiro.
 
 **Parágrafo único** - O Governador do Estado poderá propor modificações nos projetos, em consonância o que determina o artigo 135, § 2Q, da Constituição Estadual.
 
@@ -65,7 +67,7 @@ em 19 de janeiro de 1992.
 
 GOVERNADORIA 03,
 
-Art. 8Q - Revogam-se as disposições em contrario,
+Art. 8º - Revogam-se as disposições em contrario,
 
 Palácio do Governo do Estado de Rondônia,
 

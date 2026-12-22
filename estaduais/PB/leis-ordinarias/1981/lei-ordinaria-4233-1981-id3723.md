@@ -21,7 +21,7 @@ LEI N.° 4.233 , de 19 de de 19$1 maio Concede o Título do Cidadão Paraibano c
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - É concedido o Título de Cidadão Paraibano ao ST. ACOSTINHO VELLOSO DA SILVEIRA.
+**Art. 1º** - É concedido o Título de Cidadão Paraibano ao ST. ACOSTINHO VELLOSO DA SILVEIRA.
 
 **Art. 2º** - Revogadas as disposições em contrário, esta Loi cntrará em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de maio de 1981; 93° da Proclamação da República. tan ( Tarcísio de Miranda Burity ) Манік вови вилки, SECRETÁRIO DO INTERIOR E SUSTIÇA (arcos Lemos Baracuhy ) SECRETÁRIO DA AGRICULTURA E ABASTECIMENTO - Oswaldo Trigueiro do Valle SECRETÁRIO DA ADMINISTRAÇÃO ( Geraldo Amorim Navarro ) SECRETÁRIO DA SECURANÇA POBLICA ( Giselda Navarro Dutra ) SECRETARIA DA EDUCAÇÃO E CULTURA
 

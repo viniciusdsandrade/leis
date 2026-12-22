@@ -21,6 +21,6 @@ LEI N° 1.654, DE 15 DE JANEIRO DE 1957. Dispõe sobre o imposto imorrinsmissão
 
 O Presidente da Assembléia faz saber que o Poder Ia gislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Ficam isentos do imposto de transmissão , os imóveis adquiridos pela Caixa Beneficente da Polícia Militar da Paraíba, para o seu patrimônio, ben cono as transmissões de imóveis entre a mesma Caixa e os seus associados.
+**Art. 1º** - Ficam isentos do imposto de transmissão , os imóveis adquiridos pela Caixa Beneficente da Polícia Militar da Paraíba, para o seu patrimônio, ben cono as transmissões de imóveis entre a mesma Caixa e os seus associados.
 
-**Art. 29** - Revogan-se as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 15 de Janeiro de 1957• PRESIDENTE Litria in чаналоо. LA SECRETÁRIO Duase mei 2ª SECRETÁRIO
+**Art. 2º** - Revogan-se as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 15 de Janeiro de 1957• PRESIDENTE Litria in чаналоо. LA SECRETÁRIO Duase mei 2ª SECRETÁRIO

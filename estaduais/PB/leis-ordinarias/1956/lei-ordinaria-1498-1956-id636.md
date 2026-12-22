@@ -21,8 +21,8 @@ LEI N° 1498, DE 21 DE JULHO DE 1956. inesto de Concede • pensão a Maria Augu
 
 O Presidente da Assembléia fas saber que o Poder Logia lativo do Estado decreta e promulga a seguinte leis
 
-**Art. 18** - Fica o Poder Executivo autorizado a majorar de l; 300,00 (trezentos cruzeiros) para d 600,00 (seiscentos cruzei ros) mensais, a pensão a que faz Jús Maria Augusta Costa.
+**Art. 1º** - Fica o Poder Executivo autorizado a majorar de l; 300,00 (trezentos cruzeiros) para d 600,00 (seiscentos cruzei ros) mensais, a pensão a que faz Jús Maria Augusta Costa.
 
-**Art. 28** - Para atender à éxecução desta lo1, na parte concernente à majoração concedida, fica o Poder Executivo autorisa do a abrir, no corrente exercício, o crédito especial necessário , até a importância de ($ 2.700,00 (dois mil e setecentos cruseiros).
+**Art. 2º** - Para atender à éxecução desta lo1, na parte concernente à majoração concedida, fica o Poder Executivo autorisa do a abrir, no corrente exercício, o crédito especial necessário , até a importância de ($ 2.700,00 (dois mil e setecentos cruseiros).
 
-**Art. 38** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Bstado da Paraíba,21 de Julho de 1956. Kakin. antes de cort PRESIDENTE Reze 10 SECRETARIO Dolorio Querico de Djustes 28 SECRETÁRIO PUBLICADA NO DIÁRIO DA ASSEMBLÉIA LEGISLATIVA de 24-7-1956.
+**Art. 3º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Bstado da Paraíba,21 de Julho de 1956. Kakin. antes de cort PRESIDENTE Reze 10 SECRETARIO Dolorio Querico de Djustes 28 SECRETÁRIO PUBLICADA NO DIÁRIO DA ASSEMBLÉIA LEGISLATIVA de 24-7-1956.

@@ -23,7 +23,7 @@ LEI N: 2.298 de 12 de MATO de 1961 Autoriza a transferência para o Domínio da 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e su sancio no a seguinte Lei:
 
-**Art. 19** - Fica autorizada a transferência para o Domínio da União de todos os bens pertencentes à Universidade da Parai ba, bem como dos bens das Faculdades e Escolas que a integram, cong tantes do art. 2º, combinado com o art. 5º, da lei n° 3.835, de 13 de Dezembro de 1960.
+**Art. 1º** - Fica autorizada a transferência para o Domínio da União de todos os bens pertencentes à Universidade da Parai ba, bem como dos bens das Faculdades e Escolas que a integram, cong tantes do art. 2º, combinado com o art. 5º, da lei n° 3.835, de 13 de Dezembro de 1960.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publi cação, ficando revogadas as disposições em contrário. Palácio do Govêrno de Estado da Paraíba, em João Pessoa, 12 de Maio de 1961, 73º da Proclamação da Repúblíca. ми
 

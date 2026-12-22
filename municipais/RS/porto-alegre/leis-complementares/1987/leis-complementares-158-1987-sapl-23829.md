@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 5380953809/198
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/23829"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20158.pdf"
 sha256_fonte: "91942540e99c74f09e22abc08f63627843f478c156fe618ff93a83999dcb7c20"
-sha256_texto: "8eed233fb64a5c8042ca6b71e948140d9ce3ac0d6c86b28e1e90333b0ed5556b"
+sha256_texto: "e03371138ccaa2ab854dd06b3135384f513493acf27878d956ba51ef92238f62"
 baixado_em: "2026-12-07"
 ---
 
@@ -413,9 +413,9 @@ I - as Unidades Territoriais de Planejamento, indi cadas nos Quadros I e 11 anex
 
 **Art. 5º** - Fica estabelecido o prazo de 60 (sessenta) dias para o Executivo Municipal, através da Secretaria do PIa nejamento Municipal, atualizar os Mapas da Planta de Porto Alegre, em razão das alterações do Plano de Desenvolvimento Urbano de Po~ to Alegre, sem prejuízo da vigência plena das alterações estabele cidas na presente Lei.
 
-**Art. 62** - Esta Lei Complementar entra em vigor data de sua publicação.
+**Art. 6º** - Esta Lei Complementar entra em vigor data de sua publicação.
 
-**Art. 72** - Revogam-se os artigos 134, 135, 164, 366, 367 e 368 e os Parágrafos Únicos dos Artigos 116 e 347 da Lei Com plementar n2 43, de 21 de julho de 1979 e as disppsições em contrário.
+**Art. 7º** - Revogam-se os artigos 134, 135, 164, 366, 367 e 368 e os Parágrafos Únicos dos Artigos 116 e 347 da Lei Com plementar n2 43, de 21 de julho de 1979 e as disppsições em contrário.
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE,.2Z de julho
 

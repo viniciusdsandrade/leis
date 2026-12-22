@@ -21,9 +21,9 @@ LEI N.° 4.848 , de 11 de de 19 86 julho Denomina de PETRONILO RIBEI RO DE SOUZA
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica denominada de "PETRONILO RIBEIRO DE SOUZA" a Escola Estadual de 19 Grau localizada no sítio Poço da Onça, do município de Brejo do Cruz, deste Estado.
+**Art. 1º** - Fica denominada de "PETRONILO RIBEIRO DE SOUZA" a Escola Estadual de 19 Grau localizada no sítio Poço da Onça, do município de Brejo do Cruz, deste Estado.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publica, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa,
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publica, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa,
 
 de julho de 1986; 989 Proclamação da República. cate MILTON BEZERRA CABRAL GOVERNADOR José Loureiro Lopes Secretário da Educação
 

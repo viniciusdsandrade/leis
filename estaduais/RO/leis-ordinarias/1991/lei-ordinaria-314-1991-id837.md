@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 314, de 25 de junho de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 >
 
 LEI N° 314 DE 25 DE JUNHO DE 1991.
@@ -25,15 +27,15 @@ tração Direta do Poder Exe cutivo, e dá outras provi dências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA,faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-Art. 1Q - As Tabelas de Vencimentos do Pessoal dos Grupos: Polícia Civil, Procurador de Estado, Grupo Ocupacional Saúde, Secretário de Estado e cargos equivalentes, Secretário de Estado Adjunto e cargos equivalentes e Cargos de de Direção e Assessoramento Superiores-CDS, são as constantes dos Anexos I, II, III, IV, V e VI, estendendo estes benefícios no que couber aos servidores do Poder Legislativo.
+Art. 1º - As Tabelas de Vencimentos do Pessoal dos Grupos: Polícia Civil, Procurador de Estado, Grupo Ocupacional Saúde, Secretário de Estado e cargos equivalentes, Secretário de Estado Adjunto e cargos equivalentes e Cargos de de Direção e Assessoramento Superiores-CDS, são as constantes dos Anexos I, II, III, IV, V e VI, estendendo estes benefícios no que couber aos servidores do Poder Legislativo.
 
-**Art. 29** - As despesas decorrentes da aplicação desta Lei, correrão por conta do orçamento vigente.
+**Art. 2º** - As despesas decorrentes da aplicação desta Lei, correrão por conta do orçamento vigente.
 
 **Art. 3°** - 0 Poder Executivo regulamenta rá a presente Lei, no que for necessário, para a sua execução.
 
-**Art. 49** - Esta Lei entra em vigor na da ta de sua publicação, retroagindo seus efeitos a partir de 1° de junho de 1991.
+**Art. 4º** - Esta Lei entra em vigor na da ta de sua publicação, retroagindo seus efeitos a partir de 1° de junho de 1991.
 
-**Art. 59** - Revogam-se as disposições em
+**Art. 5º** - Revogam-se as disposições em
 
 contrário
 

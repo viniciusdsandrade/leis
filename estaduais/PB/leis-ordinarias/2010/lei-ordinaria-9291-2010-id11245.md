@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber Que o Poder Legislativo decreta e eu sancíono a seguinte Lei:
 
-**Art. 10** Fica reconhecido de Utilidade Pública o Centro Sportivo Mangabeira - eSM, localizado no Município de João Pessoa, neste Estado.
+**Art. 1º** Fica reconhecido de Utilidade Pública o Centro Sportivo Mangabeira - eSM, localizado no Município de João Pessoa, neste Estado.
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 

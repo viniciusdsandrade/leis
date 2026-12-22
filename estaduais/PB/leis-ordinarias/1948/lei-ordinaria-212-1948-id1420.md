@@ -21,8 +21,8 @@ LEI N° 212, DE 13 DE NOVEMBRO DE 1948 Concede pensão a viúva e filhos menores
 
 Art. 1f - Fica concedida a pensão mensal de .. A 200,00 ( Duzentos cruzeiros ) a Balbina Marta de Almelda e a seus Pilhos monopos Irone, Ivone, Tracena, Ivonete, Iêda, Nesta e Evandro de Alneida, viúva e filhos de Francisco Ma - tias do Almeida, extranunerário do Estado.
 
-**Art. 28** - À viúva, enquanto não contrair novas núpcias, será atrihuida metade da pensão referida, e o res - tante, dividido en partos iguais, caberá aos mencres, durante a vigêncio da menoridade.
+**Art. 2º** - À viúva, enquanto não contrair novas núpcias, será atrihuida metade da pensão referida, e o res - tante, dividido en partos iguais, caberá aos mencres, durante a vigêncio da menoridade.
 
-**Art. 38** - A presente Lei entrará en vigor a par bir de sua publicação, revogadas as disposições en contrário. Jaço da Assembléia Legislativa do Estado de Ta- rafta, en 18 de Novorbro de 1949. плети Грав? TAS SECR! Classe ya Cauli
+**Art. 3º** - A presente Lei entrará en vigor a par bir de sua publicação, revogadas as disposições en contrário. Jaço da Assembléia Legislativa do Estado de Ta- rafta, en 18 de Novorbro de 1949. плети Грав? TAS SECR! Classe ya Cauli
 
 Publisada no DiáriL UrIULAL de 23 de novembro corrente. SECATANIA DA ASSEMBLÉIA, 23-NOVenbrO-1948 - 1° secretario

@@ -61,7 +61,7 @@ IV - que estiver acumulado dois ou mais cargos ou função pública.
 
 **§ 2º** - E vedado, pelo prazo de 2 (dois) anos, no âmbito do Poder Legislativo, o provimento de cargos em comissão com servidores exonerados em decorrência do Programa instituído por esta Resolução.
 
-**Art. 82** - E assegurado aos dependentes do servidor, que ade rir ao programa de incentivo à exoneração voluntária, desde que inscritos no IPASEAL, o direito de continuidade de prestação de assistência médico-odontológica, como institui, pelo prazo de 12 (doze) me ses, contados a partir da data da exoneração.
+**Art. 8º** - E assegurado aos dependentes do servidor, que ade rir ao programa de incentivo à exoneração voluntária, desde que inscritos no IPASEAL, o direito de continuidade de prestação de assistência médico-odontológica, como institui, pelo prazo de 12 (doze) me ses, contados a partir da data da exoneração.
 
 **Art. 9º** - Ficam automaticamente extintos os cargos vagos em decorrência do programa de que trata esta Resolução, cabendo ao Secretário publicar a relação e o quantitativo.
 

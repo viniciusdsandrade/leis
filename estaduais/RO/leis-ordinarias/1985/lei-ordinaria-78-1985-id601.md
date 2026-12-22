@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 78, de 13 de dezembro de 1985
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 tô> GOVERNO DO ESTADO DE RONDÔNIA r GOVERNADORIA ^ • la.->-r-"i-«J
 
 LEI N? DE 13 DE DEZEMBRO DE 1985.
@@ -53,13 +55,13 @@ fixados nos Arts. 22 e 32 desta Lei, poderá ser reprogramada pelo Executivo, ma
 
 para cada exercício.
 
-**Art. 52** - Fica o Poder Executivo autorizado a in
+**Art. 5º** - Fica o Poder Executivo autorizado a in
 
 cluir no orçamento plurianual de investimentos, para o triênio 1986 a 1988, os recursos provenientes de créditos adicionais que forem abertos nos termos dos Arts. 72 e 43 da Lei Federal n2 4.320, de 17 de março de 1964.
 
-**Art. 62** - Esta Lei entrara em vigor em 12 de janeiro de 1986
+**Art. 6º** - Esta Lei entrara em vigor em 12 de janeiro de 1986
 
-**Art. 72** - Revogam-se as disposições em contrário,
+**Art. 7º** - Revogam-se as disposições em contrário,
 
 Porto Velho, 13 de dezembro de 1985
 

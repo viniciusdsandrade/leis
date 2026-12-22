@@ -25,7 +25,7 @@ O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta
 
 Art. lQ - A Procurado ria Geral de Justiça é o órgão executivo da administra ção superior do Ministéri o Público, tendo por objetivos o planejame nto, o controle e a orientaçã o das atividade s de interesse do Ministério Público.
 
-Art. 2Q - Integram a estrutura organizac ional básica da Procurado ria Geral de Justiça os seguintes órgãos:
+Art. 2º - Integram a estrutura organizac ional básica da Procurado ria Geral de Justiça os seguintes órgãos:
 
 I - Institucio nais:
 
@@ -59,9 +59,9 @@ c) Nível de atuação Instrumental:
 
 ti OOVERNO 00 ESTACO OA PARAIBA -J-
 
-**Art. 30** - Resolução do Egrégio Colégio de Procuradores de ,Tustica disporá sobre os limites de atuação dos órqãos administrativos referidos no inciso II do artigo anterior.
+**Art. 3º** - Resolução do Egrégio Colégio de Procuradores de ,Tustica disporá sobre os limites de atuação dos órqãos administrativos referidos no inciso II do artigo anterior.
 
-**Art. 40** - Esta Lei entra em vigor a partir de lo de ianeiro de 1990.
+**Art. 4º** - Esta Lei entra em vigor a partir de lo de ianeiro de 1990.
 
 Art. SQ - Revogam-se as disposições em contrário.
 

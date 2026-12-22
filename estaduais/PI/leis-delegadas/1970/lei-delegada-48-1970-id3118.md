@@ -15,17 +15,17 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-**Art. 10** - Fica restabelecido na Recebedoria de Rendas de Teresina, o car
+**Art. 1º** - Fica restabelecido na Recebedoria de Rendas de Teresina, o car
 
 **Art. 20** - Revogadas as disposições em contrário, esta Lei Delegada entra
 
-**Art. 10** - Fica restabelecido na Recebedoria de Rendas de Teresina, o car
+**Art. 1º** - Fica restabelecido na Recebedoria de Rendas de Teresina, o car
 
 **Art. 20** - Revogadas as disposições em contrário, esta Lei Delegada entra
 
 ESTADO00 PLALY
 
-**Art. 10** - Fica restabelecido na Recebedoria de Rendas de Teresina, o car
+**Art. 1º** - Fica restabelecido na Recebedoria de Rendas de Teresina, o car
 
 aposentadoria do Titular, por fôrça do art. 12 da Lei n° 3.013, de 11 de de-
 
@@ -33,6 +33,6 @@ aposentadoria do Titular, por fôrça do art. 12 da Lei n° 3.013, de 11 de de-
 
 PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, en Teresina, A de Mio de 1970.
 
-**Art. 10** - Fica restabelecido na Recebedoria de Rendas de Teresina, o car
+**Art. 1º** - Fica restabelecido na Recebedoria de Rendas de Teresina, o car
 
 **Art. 20** - Revogadas as disposições em contrário, esta Lei Delegada entra

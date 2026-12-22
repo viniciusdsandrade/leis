@@ -21,9 +21,9 @@ LEI N.° 4.837 , de 08 de julho de 19 86 Concede Título de Cidadão Paraibano a
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica concedido o Título de Cidadão Paraibano ao Sr. João Claudino Fernandes.
+**Art. 1º** - Fica concedido o Título de Cidadão Paraibano ao Sr. João Claudino Fernandes.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, de 1986; 989 da Proclamação da República. 08 de julho MILTON BEZERRA CABRAL GOVERNADOR Inácio Bento de Morais Secretário do Interior e Justiça Zélice Pereira de Morais Secretário das Financas Elzir Nogueira Matos Secretário da Agricultura e Abastecimento Bedro Belmont Filho Secretário da Segurança Pública
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, de 1986; 989 da Proclamação da República. 08 de julho MILTON BEZERRA CABRAL GOVERNADOR Inácio Bento de Morais Secretário do Interior e Justiça Zélice Pereira de Morais Secretário das Financas Elzir Nogueira Matos Secretário da Agricultura e Abastecimento Bedro Belmont Filho Secretário da Segurança Pública
 
 rol do no D. Ock. 2 17 22 1436
 

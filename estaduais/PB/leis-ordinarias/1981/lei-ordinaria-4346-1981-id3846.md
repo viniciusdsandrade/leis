@@ -21,7 +21,7 @@ LEI N.° 4.346, , de 17 de dezembro Reconhece de Utilidade Pública a ASSOCIAÇ�
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida como de utilidade pública a ASSOCIAÇÃO BENEFICENTE DE ASSISTÊNCIA A MATERUIDADE E A INFÂNCIA , com sede na cidade de Brejo dos Santos, deste Estado.
+**Art. 1º** - Fica reconhecida como de utilidade pública a ASSOCIAÇÃO BENEFICENTE DE ASSISTÊNCIA A MATERUIDADE E A INFÂNCIA , com sede na cidade de Brejo dos Santos, deste Estado.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes dezembro de 1981; 932 da Proclamação da República. soa, 17 de Smk - < (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETÁRIO DO INTERIOR E JUSTIÇA
 

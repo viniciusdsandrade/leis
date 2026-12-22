@@ -21,10 +21,10 @@ LEI N° 1.448, DE 14 DE MARÇO DE 1956. Autoriza a concessae de pensão a d. Mar
 
 O Presidente da Assembléia fas saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lais
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a con ceder a d. Maria Alvos Diniz, viúva do ex-najor reformado da Polf cia M111tar do Estado - Antônio Pereira Dinis - e aos seus f1lhos menores Iolanda, Antônio, Inácio, Maria e Lindberg, a pensão men sal de (¡ 2,000,00 (dois n11 cruzeiros).
+**Art. 1º** - Fica o Govêrno do Estado autorizado a con ceder a d. Maria Alvos Diniz, viúva do ex-najor reformado da Polf cia M111tar do Estado - Antônio Pereira Dinis - e aos seus f1lhos menores Iolanda, Antônio, Inácio, Maria e Lindberg, a pensão men sal de (¡ 2,000,00 (dois n11 cruzeiros).
 
-**Art. 28** - A presente pensão será dividida em duas partes iguais, atribuindo-se uma à riúva e outra aos seus filhos menores.
+**Art. 2º** - A presente pensão será dividida em duas partes iguais, atribuindo-se uma à riúva e outra aos seus filhos menores.
 
-**Art. 38** - Fica autorizado o Govêrno do Estado a a brir o crédito até @ 24.000,00 (vinte • quatro m11 cruseiros), no corrente exercício, para efetivação desta lei.
+**Art. 3º** - Fica autorizado o Govêrno do Estado a a brir o crédito até @ 24.000,00 (vinte • quatro m11 cruseiros), no corrente exercício, para efetivação desta lei.
 
-**Art. 48** - Pavogam-se as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraiba, I¡ de Março de 1956. Kaka tement de Garotha PRESIDENTE beberiamena bovakanl 10 SECRETARIO 28 SECRETÁRIO (PUBLICADA NO DIÁRIO DO PODRR LEGISLATIVO DE 16 MARÇO 1956).
+**Art. 4º** - Pavogam-se as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraiba, I¡ de Março de 1956. Kaka tement de Garotha PRESIDENTE beberiamena bovakanl 10 SECRETARIO 28 SECRETÁRIO (PUBLICADA NO DIÁRIO DO PODRR LEGISLATIVO DE 16 MARÇO 1956).

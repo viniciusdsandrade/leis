@@ -21,7 +21,7 @@ LEI N.° 3.319 , de 31 de maio de 1965 Cria o distrito de Pitan ga da Istrada e 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Podar Legislativo decreta e eu promulgo sanciona a seguinte Lei:
 
-**Art. 18** - Fica criado o distrito judiciário e adm1 - nistrativo denominado Pitanga da Estrada, no município de Mamanguape, com sede no povoado de 1gual nome, que é elevado à categoria de Vila, e cujos limites são os seguintes:
+**Art. 1º** - Fica criado o distrito judiciário e adm1 - nistrativo denominado Pitanga da Estrada, no município de Mamanguape, com sede no povoado de 1gual nome, que é elevado à categoria de Vila, e cujos limites são os seguintes:
 
 a) AO NORTE - começando na ponte sôbre o rio Guaju, estrada de Mamanguape-Natal, segue o talvegue do rio referido rumo oeste até alcançar o lugar Pôço da Nascença, limites com Jacarau;
 
@@ -35,8 +35,8 @@ NO D. ORCA DESTA DATA 1 1365
 
 Lagoa Sêca, que fica para Jacarau; daí prossegue em 11nha reta até atingir o lugar Poço da Nascença, limites com o Rio Grande do Norte
 
-**Art. 20** - É criado na sede do distrito ora instituido, um Cartório de Registro Civil de Pessoas Naturais, de acôrdo com a Lei em vigor.
+**Art. 2º** - É criado na sede do distrito ora instituido, um Cartório de Registro Civil de Pessoas Naturais, de acôrdo com a Lei em vigor.
 
-**Art. 30** - É criado o Subcomissariado de Polícia de Pitanga da Estrada, com os respectivos suplentes, conforme Lei e m vigor.
+**Art. 3º** - É criado o Subcomissariado de Polícia de Pitanga da Estrada, com os respectivos suplentes, conforme Lei e m vigor.
 
 **Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Peg soa, 31 de maio de 1965; ano 77º da Proclamação da República

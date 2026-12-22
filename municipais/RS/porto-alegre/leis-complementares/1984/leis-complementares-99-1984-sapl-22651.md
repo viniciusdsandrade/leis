@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 7404974049/198
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/22651"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%2099.pdf"
 sha256_fonte: "500ac0d789b7f82c3a257870ac8f97e93636c9a779d8c26d15bf0674841f9b86"
-sha256_texto: "2646c758e12522390b55599b9e6f1bacc0e361308763205257d06ab6b7c1e5aa"
+sha256_texto: "251d73451819b946c5e76a4a64cec85c23c02f628d092eedfee9bc0c92b74ad7"
 baixado_em: "2026-12-07"
 ---
 
@@ -31,7 +31,7 @@ LEI COMPLEMENTAR No 99 Introduz alterações em áreas terri- no e dá outras pr
 
 **§ 39** - Fica extinta a Unidade Territorial Industrial 29, da Unidade Territorial Seccional Intensiva 19.
 
-**Art. 29** - O regime urbanístico e dos equipamentos urbanos da Unidade Territorial Residencial 29, da Unidade Territo rial Seccional Intensiva 19, fica estabelecido pela inclusão, nas plantas do Anexo 1, a teor do art. 81 da Lei Complementar n° 43, de 21 de julho de 1979, do seguinte código numérico:
+**Art. 2º** - O regime urbanístico e dos equipamentos urbanos da Unidade Territorial Residencial 29, da Unidade Territo rial Seccional Intensiva 19, fica estabelecido pela inclusão, nas plantas do Anexo 1, a teor do art. 81 da Lei Complementar n° 43, de 21 de julho de 1979, do seguinte código numérico:
 
 ... 74049/83 X
 

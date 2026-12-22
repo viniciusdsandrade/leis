@@ -21,10 +21,10 @@ LEI N.° 2.717 , de 2 de de 19 62 Janeiro Elevando subven- São a Cidad Pes Car1
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Podar Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica elevada para C$ 240.000,00 (duzentos • quarenta mil cruzeiros) anuais, paga mensalmente na razão do duo décimo, a subvenção anual concedida pela Lei ne 408, de 3 de Janei ro de 1950, à Associação das Damas de Caridade.
+**Art. 1º** - Fica elevada para C$ 240.000,00 (duzentos • quarenta mil cruzeiros) anuais, paga mensalmente na razão do duo décimo, a subvenção anual concedida pela Lei ne 408, de 3 de Janei ro de 1950, à Associação das Damas de Caridade.
 
-**Art. 22** - A despesa com a presente Lei ocorrerá por conta da verba competente da Secretaria de Saúde e Assistência 80 cial, e será incluída no próximo orçamento do Estado.
+**Art. 2º** - A despesa com a presente Lei ocorrerá por conta da verba competente da Secretaria de Saúde e Assistência 80 cial, e será incluída no próximo orçamento do Estado.
 
-**Art. 38** - Revogam-se as disposições em contrário. em João Pes Palácio do Governo do Estado da Paraiba, soa, 2 de Janeiro de 1962 ; 73º da Proclamação da República.
+**Art. 3º** - Revogam-se as disposições em contrário. em João Pes Palácio do Governo do Estado da Paraiba, soa, 2 de Janeiro de 1962 ; 73º da Proclamação da República.
 
 3 /° '62 9 REP 17-148

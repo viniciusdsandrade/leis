@@ -31,7 +31,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço sa ber que a Assembléia Legislativa 
 
 **Art. 5º** - As despesas decorrentes da aplica conta da dotação orçamentária própria, ção desta Lei, correrão à suplementada, se necessário.
 
-**Art. 60** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a partir de 01 de fe vereiro de 1992.
+**Art. 6º** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a partir de 01 de fe vereiro de 1992.
 
 • Oficia: B.256 2569 do dịa 081.071.92 Diário Pubilcado no
 
@@ -39,7 +39,7 @@ GOVERNO DO ESTADO DE RONDÔNIA
 
 02.
 
-**Art. 70** - Revogam-se as disposições em con trario. Palácio do Governo do Estado de Rondônia, em 07 de julho de 1992, 1040 da República. Njan OSWALDO PIANA FILHO Governador
+**Art. 7º** - Revogam-se as disposições em con trario. Palácio do Governo do Estado de Rondônia, em 07 de julho de 1992, 1040 da República. Njan OSWALDO PIANA FILHO Governador
 
 RONDÔNIA GOVERNO DO ESTADO DE
 

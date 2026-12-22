@@ -21,13 +21,13 @@ LEI N.° 4.990 Concede abono provisório aos funcionários da Se cretaria do Tri
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Aos funcionários, ativos e inativos da Secreta ria do Tribunal de Justiça, fica concedido um abono provisório, devido durante o mês de dezembro de 1987, no s percentuais e valores contantes dos anexos I a X, desta Lei.
+**Art. 1º** - Aos funcionários, ativos e inativos da Secreta ria do Tribunal de Justiça, fica concedido um abono provisório, devido durante o mês de dezembro de 1987, no s percentuais e valores contantes dos anexos I a X, desta Lei.
 
-**Art. 29** - O abono ora concedido não servirá de base de calculo para nenhuma outra vantagem percebida pelo funcionário e serã absorvido quando do reajuste geral do funcionalismo.
+**Art. 2º** - O abono ora concedido não servirá de base de calculo para nenhuma outra vantagem percebida pelo funcionário e serã absorvido quando do reajuste geral do funcionalismo.
 
-**Art. 39** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
-**Art. 49** - Esta Lei entra em vigor na data de sua publi cação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, de dezembro de 1987; 990 da Proclamação da República.
+**Art. 4º** - Esta Lei entra em vigor na data de sua publi cação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, de dezembro de 1987; 990 da Proclamação da República.
 
 TARCISIO DE MIRANDA BURITY GOVERNADOR Waldyr Lira dos Santos Lima Secretario do Interior e Justiça Manoel Sales Sobrinho Secretário da Administração Secretário do Governo
 

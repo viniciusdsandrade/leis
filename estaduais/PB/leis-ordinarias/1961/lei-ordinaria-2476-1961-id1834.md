@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Chefe do Executivo Estadual autorizado a construir um Pontilhao sôbre o riacho "Pedra Comprida", nas ime diações de seu encontro com o rio "Sucuriu", ligando a cidade de Sumé à sua zona sub-urbana denominada "Carro Quebrado", ao mu nicípio de Prata, às povoações de Amparo e de Ouro Velho e aos municipios pernambucanos S. José do Egito, Tabira e Afogados.
 
-**Art. 22** - ... (VETADO).
+**Art. 2º** - ... (VETADO).
 
 Art. 3ª - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de outubro de 1961; 722 da Proclamação da República.
 

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 139, de 12 de dezembro de 1986
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNADORIA r
 
 LEI N2 139 DE 12 DE DEZEMBRO DE 1986.
@@ -61,12 +63,12 @@ Art. 6- - Acrescentam-se ao Art.99, os pa rágrafos 52, 62, 72 e 82, com a segui
 
 "§ 82 - Poderá a licença especial ser con vertida em pecúnia, total ou parcialmente, a critério do Presidente do Tribunal, no caso de imperiosa necessidade de serviço, no valor correspondente à respectiva remuneração."
 
-**Art. 72** - As despesas decorrentes da exe cução da presente Lei correrão à conta da dotação orçamentária do Poder Judiciário.
+**Art. 7º** - As despesas decorrentes da exe cução da presente Lei correrão à conta da dotação orçamentária do Poder Judiciário.
 
 \*
 
 GOVERNADORIA
 
-**Art. 82** - Esta Lei entrará em vigor em 12 de janeiro de 1987.
+**Art. 8º** - Esta Lei entrará em vigor em 12 de janeiro de 1987.
 
-**Art. 92** - Ficam revogadas as disposiç o e s em contrario. Y /f ycA ÂNGEIÍO Governador
+**Art. 9º** - Ficam revogadas as disposiç o e s em contrario. Y /f ycA ÂNGEIÍO Governador

@@ -89,7 +89,7 @@ Ai1.'0 Ao Pl'Ogrart11l Acelera Paratba, se!lo destinados recursos no valor máxi
 
 Parágrafo UDICO. Nos exercicios fmanceiros seguintes, o Poder Executivo, mediante Decreto, destinará recursos que não poderão ultrapassar o valor estabelecido no caput deste artigo, acrescido da variação do índice utilizado para correção de débitos com a Fazenda Estadual.
 
-**Art. 80** Decreto do Poder Executivo regulamentará, no que couber, esta Lei.
+**Art. 8º** Decreto do Poder Executivo regulamentará, no que couber, esta Lei.
 
 Art. 9" Esta Lei entra em vigor na data de sua publicação.
 

@@ -21,8 +21,8 @@ LEI N. 1.948, de 13 de Janeiro de 1959 Dispõe sôbre a pensão concedida à vi�
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 19** - A pensão concedida pela Lei nº 945, de 31 de Outubro de 1953, aos menores Antônio e José Mariz, filhos do ex-De putado José Marques da Silva Mariz, será convertida em favor da viúva do mesmo, Dona Neemi de Holanda Mariz, quando os referido s menores atingirem a maiorîdade.
+**Art. 1º** - A pensão concedida pela Lei nº 945, de 31 de Outubro de 1953, aos menores Antônio e José Mariz, filhos do ex-De putado José Marques da Silva Mariz, será convertida em favor da viúva do mesmo, Dona Neemi de Holanda Mariz, quando os referido s menores atingirem a maiorîdade.
 
-**Art. 22** - Esta Lei entrará em vigor na data de sua pu- plicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba em João Pessoa 13 de Janeiro de 1959; 712 da Proclamação da República,
+**Art. 2º** - Esta Lei entrará em vigor na data de sua pu- plicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba em João Pessoa 13 de Janeiro de 1959; 712 da Proclamação da República,
 
 ¡PUBLICADO LA L.C. • 1059 REPUBLILADU POR INCOR RECUES EM24/ 1/1959

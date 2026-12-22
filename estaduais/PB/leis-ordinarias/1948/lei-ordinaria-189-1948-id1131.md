@@ -21,8 +21,8 @@ LEI N° 189, DE 9 DE NOVEMBRO DE 1948 AutorIza o Govêrno do Estado a abrir um c
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a abrir o credito especial de @ 200.000,00 ( Duzentos m11 cruzeiros ), para construção de um prédio, destinado ao Posto de Higiene na cidade de Monteiro, em terreno a ser doado pêla Pre feitura do mesmo Município.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir o credito especial de @ 200.000,00 ( Duzentos m11 cruzeiros ), para construção de um prédio, destinado ao Posto de Higiene na cidade de Monteiro, em terreno a ser doado pêla Pre feitura do mesmo Município.
 
-**Art. 28** - Revogam-se as disposições em contrá - rio• Paço da Assembléia Legislativa do Estado da Paraiba, em 9 de Novembro de 1948. Huie de isolant, Jero Gritana Frang
+**Art. 2º** - Revogam-se as disposições em contrá - rio• Paço da Assembléia Legislativa do Estado da Paraiba, em 9 de Novembro de 1948. Huie de isolant, Jero Gritana Frang
 
 PUBLICADA No Diário DESeStI de de MP9aitro se 1948. Dra do 2243- T SecretaFie

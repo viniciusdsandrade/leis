@@ -19,6 +19,6 @@ ESTADO DA PARAÍBA : 11 27/ 12 ASSEMBLÉIA LEGISLATIVA João Pessoa, Ph IEI N° 
 
 O Presidente da Assembléia faz saber que o Poder Legiala- tivo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a doar Prefeitura de Bananeiras, logo após a inauguração do novo Grupo Bao lar-do INEP, na cidade de Bananeiras, o atual prédio do Grupo Baco- lar "Xavier Junior", para a instalação • funcionamento de um Ginásio ou Escola de Comércio.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a doar Prefeitura de Bananeiras, logo após a inauguração do novo Grupo Bao lar-do INEP, na cidade de Bananeiras, o atual prédio do Grupo Baco- lar "Xavier Junior", para a instalação • funcionamento de um Ginásio ou Escola de Comércio.
 
-**Art. 28** - Esta Lei entrara en vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraiba, 23 de Dezembro de 1951• PRESIDENTE 18 SECRETÁRIO Edunani 28 SECRETÁRIO
+**Art. 2º** - Esta Lei entrara en vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraiba, 23 de Dezembro de 1951• PRESIDENTE 18 SECRETÁRIO Edunani 28 SECRETÁRIO

@@ -23,7 +23,7 @@ LEI COMPLEMENTAR NO DE NOVEMBRO DE 1993. Cria cargo em comissão, cargos de Dire
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei Complementar:
 
-**Art. 19** - Fica criado na estrutura or ganizacional da Superintendência de Desenvolvimento Regional-SUDERON , criada pela Lei Complementar n° 42, de 19 de março de 1991 e trans formada em autarquia através da Lei Complementar n° 46, de 12 de julho de 1991, o cargo em comissão de Superintendente Adjunto.
+**Art. 1º** - Fica criado na estrutura or ganizacional da Superintendência de Desenvolvimento Regional-SUDERON , criada pela Lei Complementar n° 42, de 19 de março de 1991 e trans formada em autarquia através da Lei Complementar n° 46, de 12 de julho de 1991, o cargo em comissão de Superintendente Adjunto.
 
 **Art. 2°** - O Superintendente Adjunto tem como atribuições o gerenciamento das atividades da Superintendên cia e, em especial:
 
@@ -43,7 +43,7 @@ I - 03 (três) Assessor Especial - sím bolo CDS-5;
 
 II - 10 (dez) Assessor - símbolo CDS-1.
 
-**Art. 49** - Ficam acrescidas ao Anexo de que trata o artigo anterior, as seguintes funções gratificadas:
+**Art. 4º** - Ficam acrescidas ao Anexo de que trata o artigo anterior, as seguintes funções gratificadas:
 
 I - 03 (tres) Secretária de Gabinete I, símbolo F.G.-5;
 

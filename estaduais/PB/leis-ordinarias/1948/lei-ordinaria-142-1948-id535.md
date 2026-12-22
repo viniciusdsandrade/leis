@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Poder Executivo autorizado a garantir um empréstimo ao município de Patos do valor até um milhão e duzentos mil cruzeiros ( 1.200.000,00) cujo produto scrá destinado à construção do Mercado Público da cidade do mesmo nome.
 
-**Art. 20** - C empréstimo de que trata o artig o enterior poderá ser contraido no panco do Brasil, na Caixa Econômica Federal ou em qualquer Instituto, autarquia ou estabelecimento de crédito do país, pelo prazo máximo de oito anos, a juros módicos e resgatável em prestações anuais.
+**Art. 2º** - C empréstimo de que trata o artig o enterior poderá ser contraido no panco do Brasil, na Caixa Econômica Federal ou em qualquer Instituto, autarquia ou estabelecimento de crédito do país, pelo prazo máximo de oito anos, a juros módicos e resgatável em prestações anuais.
 
 **Art. 3º** - Para assegurar o cumprimento das obrigações decorrentos da operação prevista nesta lei, município mutuário reservará, mediante recolhimento aos co fres do Estado, anualmente, da arrecadação do imposto de indústria e profissão, a quentia necessária ao pagamento da
 

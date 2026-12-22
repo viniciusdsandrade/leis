@@ -33,9 +33,9 @@ Concede o Título de Cidadão Paraibano ao Senhor Márcio Luiz Simões Utsch e d
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica concedido o Título de Cidadão Paraibano ao Senhor Márcio Luiz Simões Utsch.
+**Art. 1º** Fica concedido o Título de Cidadão Paraibano ao Senhor Márcio Luiz Simões Utsch.
 
-**Art. 20** Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 3°** Revogam-se as disposições em contrário.
 

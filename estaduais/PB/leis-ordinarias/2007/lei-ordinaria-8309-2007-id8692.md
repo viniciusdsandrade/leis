@@ -29,7 +29,7 @@ Altel"d O § 1° do art. 15 da Lei na 8.186, de 16 de março de 2007, e dá outr
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 10** O § l° do Art. 15 da Lei nO8.186, de 16 de março de 2007, incluldo pela Lei nO 8.237, de 31 de maio de 2007, passa a viger com a seguinte redação:
+**Art. 1º** O § l° do Art. 15 da Lei nO8.186, de 16 de março de 2007, incluldo pela Lei nO 8.237, de 31 de maio de 2007, passa a viger com a seguinte redação:
 
 "Art. 15.
 
@@ -37,6 +37,6 @@ o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **§ 2°** ....................................................... .................... ".
 
-**Art. 20** Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 22 de agosfo d/e 2007; ll~ da l Proclamação da República. -.-J \ \ CÁssit, cú~~ Governador

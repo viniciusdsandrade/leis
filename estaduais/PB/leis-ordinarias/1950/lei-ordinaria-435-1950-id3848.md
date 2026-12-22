@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica reconhecida de utilidade pública, para todos os efeitos legais, a Sociedade Beneficen te Padre Rolim, da Cidade de Cajazeiras.
 
-**Art. 22** - Esta lei entrará em vigôr na da ta de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 14 de fevereiro de 1950; 622 da Proclana - ção da República. Facio ariada
+**Art. 2º** - Esta lei entrará em vigôr na da ta de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 14 de fevereiro de 1950; 622 da Proclana - ção da República. Facio ariada
 
 publicado no DIÁRIO OFICIAL de 16 do corrente. SECRETARIA DO GOVÊRNO, 17-Fevere1ro-1950 SECRETARIO

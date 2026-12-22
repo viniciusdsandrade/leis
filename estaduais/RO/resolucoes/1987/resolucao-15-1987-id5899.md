@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 15, de 12 de março de 1987
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 O" ~O ":'O,~ ~,,;u: f1.! ~:F' EST ADO DE RONDONIA
 
 Assembléia Legislativa
@@ -31,7 +33,7 @@ A ASSEMBLÉIA LEGISLATIVA DO ESTADO aprovou e eu promulgo
 
 a seguinte Resolução:
 
-**Art. 19** - Fica transferida, eventualmente, a Sede da As
+**Art. 1º** - Fica transferida, eventualmente, a Sede da As
 
 sembl~ia Legislativa para as depend~ncias do Ginisio cliudio Coutinho,
 
@@ -41,7 +43,7 @@ cias, Governador e Vice-Governador do Estado, prevista para o dia 15 de
 
 março corrente.
 
-Art. 2Q - Esta Resolução entra em vigor na data de sua
+Art. 2º - Esta Resolução entra em vigor na data de sua
 
 publicação.
 

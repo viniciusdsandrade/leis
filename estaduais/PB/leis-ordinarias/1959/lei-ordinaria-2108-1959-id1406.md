@@ -33,7 +33,7 @@ O Governador do Estado da Paralba: Pago caber que o Poder Legiolativo decreta e 
 
 **Art. 5º** - ... (VICADO).
 
-**Art. 69** - ... (VEZADO).
+**Art. 6º** - ... (VEZADO).
 
 PCBLICADO NO D.O. ПЕТА ГАД /y mi
 

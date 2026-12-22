@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica instituído o Dia Estadual de Combate aos Maus-tratos contra pessoa idosa, a ser celebrado, anualmente, no dia 15 dejunbo.
+**Art. 1º** Fica instituído o Dia Estadual de Combate aos Maus-tratos contra pessoa idosa, a ser celebrado, anualmente, no dia 15 dejunbo.
 
 **Parágrafo único.** A data instituída no caput fica incluída no Calendário Oficial do Estado.
 

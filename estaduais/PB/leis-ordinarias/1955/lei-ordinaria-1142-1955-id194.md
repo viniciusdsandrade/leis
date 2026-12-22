@@ -19,9 +19,9 @@ GOVÊRNO DA PARAÍBA fevereiro de 1955 Altera a Lei n° 1,000, de ?3 de deses de
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Lericlativo decreta e eu sanciono a seruinte Lei:
 
-**Art. 18** - Fica revorado o art. 22 da Lei nº 1.000, de 23 de dezembro de 1953, que criou a Bolsa de Valoresda Paraíba.
+**Art. 1º** - Fica revorado o art. 22 da Lei nº 1.000, de 23 de dezembro de 1953, que criou a Bolsa de Valoresda Paraíba.
 
-**Art. 20** - 0 art. 32 da referida Lei pasca a ter a seguinte redação: "Bienalmente, no dia 10 de janeiro, os corretores, constituintes da Bolsa instituida nesta Lei, reuni - dos em assembleia ceral, elegerão a Câmara Sindical, que se comporá do Síndico e mais dois membros - um vice-presidente com fun ção de Secretário e um Tesoureiro - e a Comissão de Contabilidade, que se compora de dois membros.
+**Art. 2º** - 0 art. 32 da referida Lei pasca a ter a seguinte redação: "Bienalmente, no dia 10 de janeiro, os corretores, constituintes da Bolsa instituida nesta Lei, reuni - dos em assembleia ceral, elegerão a Câmara Sindical, que se comporá do Síndico e mais dois membros - um vice-presidente com fun ção de Secretário e um Tesoureiro - e a Comissão de Contabilidade, que se compora de dois membros.
 
 **Art. 38** - São acrescentados à Lei alterada, como arts. 8e, 99, 10 e 11, os seruintes dispositivos, ficando co mo undécimo art. o remanescente art. 82: "Art. 80 - Anualmente, a 10 de janeiro, os cor tores reunir-se-ão em Assembléia Geral, para a tomada de contas da Câmara Sindical, fixação do prcamento de recel ta e despêsa e dos fundos de Garantia e de Previdência.
 

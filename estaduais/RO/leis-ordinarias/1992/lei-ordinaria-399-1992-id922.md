@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DE RONDONIA , faço saber que a Assembléia Legislativa d
 
 **Parágrafo único** - O serviço de dívi da refinanciada nas condições deste artigo, que exceder os limites estabelecidos pelo Senado Federal, será refinanciado em até 40 (quarenta) prestações trimestrais consecutivas, vencendo-se a pri meira 3 (três) meses após o término previsto nos contratos de refinanciamento, observadas, no que couber, as condições estabelecidas nesta Lei.
 
-**Art. 29** - As dívidas da (s) empresa (s) concessionária (s) de energia elétrica serão refinanciadas em separa do, podendo o mesmo critério ser estendido à empresa de saneamento.
+**Art. 2º** - As dívidas da (s) empresa (s) concessionária (s) de energia elétrica serão refinanciadas em separa do, podendo o mesmo critério ser estendido à empresa de saneamento.
 
 **Art. 3º** - As operações de refinancia
 
@@ -41,7 +41,7 @@ art. 159, inciso I, alínea "a", e II da Constituição Federal, bem como por qu
 
 **Art. 4º** - Ficam as empresas estaduais de saneamento e concessionárias(s) de energia elétrica autorizadas a oferecer suas receitas próprias em garantia dos respectivos con tratos de refinanciamento.
 
-**Art. 50** - Os títulos especiais a se rem emitidos pelo Estado para efeito do disposto no artigo 3º desta Lei, denominar-se-ão Nota Especial do Tesouro do Estado-NETE e Le tra Especial Financeira do Tesouro do Estado-LEFE.
+**Art. 5º** - Os títulos especiais a se rem emitidos pelo Estado para efeito do disposto no artigo 3º desta Lei, denominar-se-ão Nota Especial do Tesouro do Estado-NETE e Le tra Especial Financeira do Tesouro do Estado-LEFE.
 
 **§ 1º** - A Nota Especial do Tesouro do Estado-NETE será emitida com as características abaixo:
 
@@ -75,7 +75,7 @@ VI - resgate: trimestralmente, sempre no 1º (primeiro) dia útil de cada trimes
 
 **§ 49** - Os títulos públicos estaduais especiais a que se refere esta Lei têm poder liberatório nas datas dos seus vencimentos sobre as receitas próprias do Estado, nos res pectivos montantes da dívida refinanciada a serem depositados junto ao Tesouro Nacional.
 
-**Art. 69** - A emissão dos titulos públi cos especiais a que se refere o artigo 5º desta Lei, processar-se-á sob a forma escritural, mediante registro dos respectivos direitos creditórios, bem como das cessões desses direitos, no Sistema ES pecial de Liquidação e de Custédio-SELIC por intermédio do qual se rão também creditados os juros e os resgates do principal.
+**Art. 6º** - A emissão dos titulos públi cos especiais a que se refere o artigo 5º desta Lei, processar-se-á sob a forma escritural, mediante registro dos respectivos direitos creditórios, bem como das cessões desses direitos, no Sistema ES pecial de Liquidação e de Custédio-SELIC por intermédio do qual se rão também creditados os juros e os resgates do principal.
 
 **Art. 7º** - Ficam estabelecidos os li mites máximos de 60% da receita corrente líquida para as Despesas
 
@@ -83,6 +83,6 @@ VI - resgate: trimestralmente, sempre no 1º (primeiro) dia útil de cada trimes
 
 **Parágrafo único** - Para os fins do dis posto no "caput" deste artigo, entende-se como receita corrente li quida aquela definida na Lei Federal nº 4.320, de 1964, deduzidos os valores das transferências por participações constitucionais e le gais dos Municípios na arrecadação de tributos de competência do Es tado.
 
-**Art. 89** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 8º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 99** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Ron dônia, em 30 de abril de 1992, 1040 da República. OSWALDO PIANA FILHO Governador
+**Art. 9º** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Ron dônia, em 30 de abril de 1992, 1040 da República. OSWALDO PIANA FILHO Governador

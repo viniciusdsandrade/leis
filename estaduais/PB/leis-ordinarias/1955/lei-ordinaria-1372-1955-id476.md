@@ -21,7 +21,7 @@ LEI N. 1.372, de 7 de dezembro Autoriza o Poder Executivo a conceder auxilio ao 
 
 O Governador do EstadO da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado a abrir o crédito especial de duzentos mil cruzeiros ( •......••. 200.000,00), como auxí11o ao "Centro Social Santa Júlia", desta Capital, destinado à construção do prédio para séde do referido centro.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito especial de duzentos mil cruzeiros ( •......••. 200.000,00), como auxí11o ao "Centro Social Santa Júlia", desta Capital, destinado à construção do prédio para séde do referido centro.
 
 **Art. 29** - O crédito deverá ser aberto com v1- gência em dois (2) exercícios.
 

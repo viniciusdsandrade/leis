@@ -21,9 +21,9 @@ LEI N. 492 de 12 de Julho Autoriza o Govêrno do Estado a fazer revisão no cont
 
 O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-**Art. 12** - Fica autorizado o Govêrno do Estado a fazer revisão no contrato firmado pelo Estado da Paraí ba e a Emprêsa Sul Americana de Telefones S/A, concessionária do serviço telefônico do Estado.
+**Art. 1º** - Fica autorizado o Govêrno do Estado a fazer revisão no contrato firmado pelo Estado da Paraí ba e a Emprêsa Sul Americana de Telefones S/A, concessionária do serviço telefônico do Estado.
 
-**Art. 29** - Na revisão não poderão ser exce- didas as seguintes tarifas: €$ 50,00
+**Art. 2º** - Na revisão não poderão ser exce- didas as seguintes tarifas: €$ 50,00
 
 a) taxa residencial .... €$ 70,00
 
@@ -35,4 +35,4 @@ Publicado no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVÊRNO, 14-JUlho-1950 S
 
 2•
 
-**Art. 42** - E presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em con - trário. Palácio do Govêrno do Estado da Paraíba , em João Pessoa, 12 de julho de 1950; 620 da Proclamação da República.
+**Art. 4º** - E presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em con - trário. Palácio do Govêrno do Estado da Paraíba , em João Pessoa, 12 de julho de 1950; 620 da Proclamação da República.

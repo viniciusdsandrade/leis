@@ -21,8 +21,8 @@ LEI N. 1.605, de 20 de novembro de 19 56 Altera a r coeso de dispo sitivo de Ioi
 
 O Governador do Estado da Paraíba: Paço seber que o Poder Incislativo decreta e pte Lei: Cu SA
 
-**Art. 18** - O ert. 28, letro J, de Iei n° 1.516, de 1956, pessa e vivor:r substituindo-se a ex - de Detenção", por "Administro dor da Ca se "Diretor de Case pree co". sa de
+**Art. 1º** - O ert. 28, letro J, de Iei n° 1.516, de 1956, pessa e vivor:r substituindo-se a ex - de Detenção", por "Administro dor da Ca se "Diretor de Case pree co". sa de
 
-**Art. 28** - A letre L, do ort. 28, de Lei a que ior nessa e vicerer mordo-se a expres se reforo o erti. ¡e do Istedo", pero "Diretor do Departa são "Dir tor do Sever mento de Senpanento do Estado".
+**Art. 2º** - A letre L, do ort. 28, de Lei a que ior nessa e vicerer mordo-se a expres se reforo o erti. ¡e do Istedo", pero "Diretor do Departa são "Dir tor do Sever mento de Senpanento do Estado".
 
-**Art. 30** - Novoran-so es disposicões er contra rio. Palácio do Govêrno do Estado de Pareiba, om João Possos, 20 do novorbro de 1055, 688 de Freclaração da Repú blica. Daria ditin
+**Art. 3º** - Novoran-so es disposicões er contra rio. Palácio do Govêrno do Estado de Pareiba, om João Possos, 20 do novorbro de 1055, 688 de Freclaração da Repú blica. Daria ditin

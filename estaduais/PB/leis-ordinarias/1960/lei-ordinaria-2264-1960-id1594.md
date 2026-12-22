@@ -21,7 +21,7 @@ LEI N. 2.264 do 9 de Julho Autoriza o Govêrno do Estado a assumir respon sabili
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Govêrno do Estado autorizado a assumir respon sabilidade solidária de empréstimo, até o montante de 0$ 8.000.000,00 (oito milhões de cruzeiros), a ser contraido pela Prefeitura do Município de Itapo ranga, com o Banco Nacional de Desenvolvimento Econômico, Caixa Econômica Fe deral ou com qualquer outro estabelecimento de crédito.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a assumir respon sabilidade solidária de empréstimo, até o montante de 0$ 8.000.000,00 (oito milhões de cruzeiros), a ser contraido pela Prefeitura do Município de Itapo ranga, com o Banco Nacional de Desenvolvimento Econômico, Caixa Econômica Fe deral ou com qualquer outro estabelecimento de crédito.
 
 **Art. 2º** - O empréstimo de que trata o artigo anterior terá a - plicação exclusiva na execução do plano de eletrificação do município de Ita poranga, e para o qual, por lei municipal, será oferecido em garantia una par cela a ser ajustada, da quota prevista no § 4º, do artigo 15, da Constitui - ção da República.
 

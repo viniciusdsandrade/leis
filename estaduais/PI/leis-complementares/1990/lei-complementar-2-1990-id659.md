@@ -21,9 +21,9 @@ O Governador do Estado do Piauí FAÇO saber que o Poder Legislativo decreta e e
 
 #### CAPÍTULO I DAS DISPOSIÇÕES GERAIS
 
-**Art. 19** - O Ministério Público é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe a defesa da ordem juridica, do regime democrático e dos interesses sociais e individuais indisponíveis. Parágrafo Unico - São princípios institucionais do Ministério Público a unidade, a indivisibilidade e a independên cia funcional.
+**Art. 1º** - O Ministério Público é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe a defesa da ordem juridica, do regime democrático e dos interesses sociais e individuais indisponíveis. Parágrafo Unico - São princípios institucionais do Ministério Público a unidade, a indivisibilidade e a independên cia funcional.
 
-**Art. 29** - Ao Ministério Público é assegurada autonomia administrativa, financeira e funcional, cabendo-lhe:
+**Art. 2º** - Ao Ministério Público é assegurada autonomia administrativa, financeira e funcional, cabendo-lhe:
 
 I - praticar atos próprios de gestão;
 
@@ -41,9 +41,9 @@ O Governador do Estado do Piauí FAÇO saber que o Poder Legislativo decreta e e
 
 #### CAPÍTULO I DAS DISPOSIÇÕES GERAIS
 
-**Art. 19** - O Ministério Público é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe a defesa da ordem jurídica, do regime democrático e dos interesses sociais e individuais indisponíveis. do Parágrafo Unico - São princípios institucionais Ministério Público a unidade, a indivisibilidade e a independên cia funcional.
+**Art. 1º** - O Ministério Público é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe a defesa da ordem jurídica, do regime democrático e dos interesses sociais e individuais indisponíveis. do Parágrafo Unico - São princípios institucionais Ministério Público a unidade, a indivisibilidade e a independên cia funcional.
 
-**Art. 29** - Ao Ministério Público é assegurada autonomia administrativa, financeira e funcional, cabendo-lhe:
+**Art. 2º** - Ao Ministério Público é assegurada autonomia administrativa, financeira e funcional, cabendo-lhe:
 
 I - praticar atos próprios de gestão;
 
@@ -119,9 +119,9 @@ XXII - sugerir ao poder competente a edição de normas e alteração da legisla
 
 XXIII - requisitar da administração pública os serviços temporários de servidores civis ou policiais militares,, bem como os meios materiais necessários à realização de atividades especificas.
 
-**Art. 39** - As decisões do Ministério Público, fundadas em sua autonomia funcional, administrativa e financeira, obedecidas as formalidades legais, têm eficácia plena e executorie dade imediata, ressalvada a competência constitucional do Poder Judiciário e do Tribunal de Contas.
+**Art. 3º** - As decisões do Ministério Público, fundadas em sua autonomia funcional, administrativa e financeira, obedecidas as formalidades legais, têm eficácia plena e executorie dade imediata, ressalvada a competência constitucional do Poder Judiciário e do Tribunal de Contas.
 
-**Art. 49** - O Ministério Público, sem prejuízo de outras dependências, instalará as Promotorias de Justiça em prédios sob sua administração, integrantes do conjunto arquitetôni co dos fóruns.
+**Art. 4º** - O Ministério Público, sem prejuízo de outras dependências, instalará as Promotorias de Justiça em prédios sob sua administração, integrantes do conjunto arquitetôni co dos fóruns.
 
 **Art. 59** - O Ministério Público elaborará sua proposta orçamentária dentro dos limites da lei de diretrizes orça mentárias, submetendo-a ao Poder Legislativo.
 

@@ -21,4 +21,4 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta
 
 Art. 1e - $ conferida ao Dr. Osman Loureiro Farias • Medalha do Mérito Tavares Bastos i
 
-**Art. 29** - Esta Resolução entrará em vigor na data publicação, revogadas as disposições en contrário, de sua SALA DAS SESSÕES DA ASSENELEIA LEGISLATOVA ESTADU Al, em Maceió, 23 de agosto de 1974 DIVALDO SURUAGY Presidente da Secretaria da Assembléia Legislativa Publicada agosto de 1974. Estadual, em Maceió, 23 de cante a Mein Donk f. COVALDO DE MEIRA BARBOSA Diretor Geral
+**Art. 2º** - Esta Resolução entrará em vigor na data publicação, revogadas as disposições en contrário, de sua SALA DAS SESSÕES DA ASSENELEIA LEGISLATOVA ESTADU Al, em Maceió, 23 de agosto de 1974 DIVALDO SURUAGY Presidente da Secretaria da Assembléia Legislativa Publicada agosto de 1974. Estadual, em Maceió, 23 de cante a Mein Donk f. COVALDO DE MEIRA BARBOSA Diretor Geral

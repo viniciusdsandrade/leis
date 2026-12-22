@@ -25,7 +25,7 @@ II - Contadoria Geral do Estado 8070 - Pessoal Fixo 7 - Um escriturário classe 
 
 IX - Patrimônio do Estado 8090 - Pessoal Fixo 2 - Um engenheiro, padrão "S"
 
-**Art. 29** - E' aberto o crédito suplementar às seguintes dotações orçamentárias:
+**Art. 2º** - E' aberto o crédito suplementar às seguintes dotações orçamentárias:
 
 4 - SECRETARIA DA AGRICULTURA, VIAÇÃO E OBRAS PÚBLICAS
 

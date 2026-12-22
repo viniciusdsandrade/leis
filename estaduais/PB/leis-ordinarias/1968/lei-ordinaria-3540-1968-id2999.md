@@ -21,10 +21,10 @@ LEI N.º 3.540,, de 20 de junho de 19 68 Dá denominação a Grupo Escolar, sedi
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lej:
 
-**Art. 10** - Fica denominado Grupo Escolar "Francisco de Sã Caval cante", o estabelecinento de ensino primário localizado na cidade de paulista, nes te Estado.
+**Art. 1º** - Fica denominado Grupo Escolar "Francisco de Sã Caval cante", o estabelecinento de ensino primário localizado na cidade de paulista, nes te Estado.
 
 **Parágrafo único** - Fica a carço da Secretaria de Educação e Cul tura, a fixação do none de que trata êste artigo no frontispício do referido Gru - po.
 
-**Art. 20** - Revogadas as disposições em contrário, esta Lei en - trará em vigor na data de sua publicação. Palácio do Govâro do Estado da Paraíba, em João Pessoa, 20 de junho de 1968; 300 da Proclamação da República.
+**Art. 2º** - Revogadas as disposições em contrário, esta Lei en - trará em vigor na data de sua publicação. Palácio do Govâro do Estado da Paraíba, em João Pessoa, 20 de junho de 1968; 300 da Proclamação da República.
 
 PUBLICA DEIA D P67 Em2G / Ole

@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Podar Legislativo decreta e
 
 **Art. 2º** - Se o preço do imóvel for inferior à importân - cia fixada no art, 18 desta Lei, a diferença será entregue ao Conselho da Ordem dos Advogados da Paraíba, a título de auxflio especial, a ser utili zado exclusivamente na construção e instalação da "Casa do Advogado da Parafba.
 
-**Art. 32** - Para ocorrer às despesas previetas nesta Lel,
+**Art. 3º** - Para ocorrer às despesas previetas nesta Lel,
 
 PUBLICADO NO D. OFICIAL DESTA DATA \_/ 1762 Em21 / 7
 

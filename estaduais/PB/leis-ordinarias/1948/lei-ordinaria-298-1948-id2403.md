@@ -23,8 +23,8 @@ O Presidente da Assembléia faz saber que Poder Legislativo do Estado decreta e 
 
 Lei :
 
-**Art. 12** - Fica o Poder Executivo autorizado a abrir o crédito especial de 7200.000,00 (duzentos mil cruzel ros) para construção de dois (2) Grupos Escolares nas sédes dos Distritos de Imaculada e de Desterro, respectivamente, do municipio de Teixeira.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito especial de 7200.000,00 (duzentos mil cruzel ros) para construção de dois (2) Grupos Escolares nas sédes dos Distritos de Imaculada e de Desterro, respectivamente, do municipio de Teixeira.
 
-**Art. 20** - O crédito referido no artigo 1e te rá sua vigência prorrogada até o exercicio de 1949, revoga - das as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraiba, em 27 de Dezembro de 1948. Inviolabirabanti MLI•
+**Art. 2º** - O crédito referido no artigo 1e te rá sua vigência prorrogada até o exercicio de 1949, revoga - das as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraiba, em 27 de Dezembro de 1948. Inviolabirabanti MLI•
 
 Pablienda no DIÁRIO OFICIL do die 29 de desembro soFronte. SCRITANIA DI ASSINELÉIA LEGISLATIVA, 2O-DOZON 0p0-1948. In searetário

@@ -19,8 +19,8 @@ ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA João Pessoa, Pb. IEI NA 1.546, DE 12 N
 
 o Presidente da Assembléla fas saber que o Poder La gislativo do Estado decreta e promulga a soguinte Leis
 
-**Art. 18** - Pice o Govêrno do Estado autorizado a con coder a de Maria da 81lva Pereira, viúva do ex-inturrante da Polí ela Militar do Batado, José luis Pereira da Conta, uma pensão magi sal de oltocentos cruzeiros fi 800,00).
+**Art. 1º** - Pice o Govêrno do Estado autorizado a con coder a de Maria da 81lva Pereira, viúva do ex-inturrante da Polí ela Militar do Batado, José luis Pereira da Conta, uma pensão magi sal de oltocentos cruzeiros fi 800,00).
 
-**Art. 28** - O Poder Executivo abrirá, no corrente exez eício, o crédito espooial de quatro all cruseiros (08 4.000,00) 2a ra atender à despêsa ora criada.
+**Art. 2º** - O Poder Executivo abrirá, no corrente exez eício, o crédito espooial de quatro all cruseiros (08 4.000,00) 2a ra atender à despêsa ora criada.
 
-**Art. 30** - Ente lei entrará en vigor, na data de sua publicação, revogadas as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraíba, •\* 12 de outubro de 1956. Camin Fernanos de Porra PHE& IDE KIS felizzenalsatanti 10 SECRETÁRIO Биткані 28 SECRETARIO PUBLICADA NO DIARIO DA ASSEMBLEIA LEGISLATIVA DE 14-10-1956
+**Art. 3º** - Ente lei entrará en vigor, na data de sua publicação, revogadas as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraíba, •\* 12 de outubro de 1956. Camin Fernanos de Porra PHE& IDE KIS felizzenalsatanti 10 SECRETÁRIO Биткані 28 SECRETARIO PUBLICADA NO DIARIO DA ASSEMBLEIA LEGISLATIVA DE 14-10-1956

@@ -25,9 +25,9 @@ Aprova as contas do Tribu nal de Contas do Estado e dã outras providências.
 
 A ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA aprovou e promulga o seguinte:
 
-**Art. 19** Ficam aprovadas as oontas do Tribunal de Contas do Estado da Paraíba referentes ao exercício Financeiro de 1982, nos termos da Emenda Constitucional n9 14, de 27 de novembro de 1979.
+**Art. 1º** Ficam aprovadas as oontas do Tribunal de Contas do Estado da Paraíba referentes ao exercício Financeiro de 1982, nos termos da Emenda Constitucional n9 14, de 27 de novembro de 1979.
 
-**Art. 29** - Este decreto entrara em vigor na da ta de sua publicação revogadas as disposições em contrario.
+**Art. 2º** - Este decreto entrara em vigor na da ta de sua publicação revogadas as disposições em contrario.
 
 Paço da Assembléia Legislativa jlo Estado J da Paraíba, em João Pessoa, 01 de dezembro de 1983.
 

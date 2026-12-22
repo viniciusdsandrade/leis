@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 661, de 25 de junho de 1996
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 T GOVERNO DO ESTADO DE RONDÔNIA
 
 LEI N2 661 , DE 25 DE JUNHO DE 1996
@@ -25,12 +27,12 @@ sos, Famílias e Crianças Caren tes do Bairro Tancredo Neves.
 
 0 GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica declarada de Utilidade
+**Art. 1º** - Fica declarada de Utilidade
 
 Pública a Sociedade dos Idosos, Famílias e Crianças Carentes do Bairro Tancredo Neves, em Porto Velho.
 
-**Art. 22** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 32** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 Palácio do Governo do Estado de Rondo nia, em 25 de junho de 1996, 1082 da República.

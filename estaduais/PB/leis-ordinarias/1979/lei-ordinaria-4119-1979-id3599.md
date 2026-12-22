@@ -21,8 +21,8 @@ LEI N. 4.119 , de 04 de de 19 79 dezembro Denomina Rodovia Esta dual e dã outra
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica denominada de Rodovia José Lins Sobrinho, o trecho rodoviário em construção, que se inicia na cidade de Areia, pas sando pela Usina Santa Maria, Pilões, Borborema até o entroncamento com o Anel do Brejo, no trecho Rua Nova-Bananeiras.
+**Art. 1º** - Fica denominada de Rodovia José Lins Sobrinho, o trecho rodoviário em construção, que se inicia na cidade de Areia, pas sando pela Usina Santa Maria, Pilões, Borborema até o entroncamento com o Anel do Brejo, no trecho Rua Nova-Bananeiras.
 
-**Art. 29** - Esta Lei entrarã em vigor na data de sua publi cação, revogadas as disposições em contrário. PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 04 de dezembro de 1979; 918 da Proclamação da República. TARCÍSIO DE MIRANDA BURITY Hermano Augusto de Almeida
+**Art. 2º** - Esta Lei entrarã em vigor na data de sua publi cação, revogadas as disposições em contrário. PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 04 de dezembro de 1979; 918 da Proclamação da República. TARCÍSIO DE MIRANDA BURITY Hermano Augusto de Almeida
 
 PUBLICADO NO DOTE 621/12 / 1/79 DESTA DATA

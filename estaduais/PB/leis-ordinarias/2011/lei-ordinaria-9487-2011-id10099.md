@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber qne o Poder Legislativo decreta e en sanciono a segninte Lei:
 
-**Art. 10** Os órgãos públicos estaduais da Administração Direta e Indireta ficam obrigados a inserir placas de informações em Braille em suas entradas contendo: horários de funcionamento, atribuições legais, pagamentos de taxas e localização de escadas, rampas e elevadores, acesso às instalações sanitárias dentre outras, que garantam a acessibilidade de pessoas portadoras de deficiência visual.
+**Art. 1º** Os órgãos públicos estaduais da Administração Direta e Indireta ficam obrigados a inserir placas de informações em Braille em suas entradas contendo: horários de funcionamento, atribuições legais, pagamentos de taxas e localização de escadas, rampas e elevadores, acesso às instalações sanitárias dentre outras, que garantam a acessibilidade de pessoas portadoras de deficiência visual.
 
 **Art. 2** 0 Esta Lei entrar em vigor na data de sua publicação.
 

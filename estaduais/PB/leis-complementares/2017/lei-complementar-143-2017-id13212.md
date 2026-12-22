@@ -27,7 +27,7 @@ O GOVERNADOR DO E ST AnO DA PARAÍBA:
 
 Faço saber quP. J Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** A alínea "in do inciso IV do artigo 5° da Lei Complementar nO 9712010 (Lei Orgânica do Ministério Público), publicada no DOE, em sua edição suplementar nO14.526, de 23 .12.2010, passa a vigorar com a redação seguinte:
+**Art. 1º** A alínea "in do inciso IV do artigo 5° da Lei Complementar nO 9712010 (Lei Orgânica do Ministério Público), publicada no DOE, em sua edição suplementar nO14.526, de 23 .12.2010, passa a vigorar com a redação seguinte:
 
 "Art. 5° omissis
 

@@ -21,11 +21,11 @@ LEI N.2.222 d 7 de Reestrutura a carreira de Médico do Quadro Permanente do es-
 
 O Governador do Estado da Paralba: Paço saber que o Poder Legislativo decreta e ou sancio no a seguinte Lei:
 
-**Art. 12** - A carreiro de hédico, do Quadro Permanente do datado, passará a ter a seguinte estrutura: 8 cargos da classe "Z-3" 10 car os da chasse "2-2" 12 cargos d: classe "2-1" 20 cargos da classe " 1 " 35 cargos de classe " ¾ "
+**Art. 1º** - A carreiro de hédico, do Quadro Permanente do datado, passará a ter a seguinte estrutura: 8 cargos da classe "Z-3" 10 car os da chasse "2-2" 12 cargos d: classe "2-1" 20 cargos da classe " 1 " 35 cargos de classe " ¾ "
 
 **Parágrafo único** - Os cargos integrantes das atuais clas se "Q" até "U" e respectivos padrões de vencimentos são reclassi ficados, dentro da nova estrutura da Carreira, a partir da classe "X' até a classe "2-3", segundo a ordem correspondente.
 
-**Art. 22** - Os médicos extranumerários contratados perce berão salário igual aos vencimentos da classe inicial da carreira, na forma do artigo anterior.
+**Art. 2º** - Os médicos extranumerários contratados perce berão salário igual aos vencimentos da classe inicial da carreira, na forma do artigo anterior.
 
 **Art. 3º** - Os ocumentes dos cargos e funções objeto da presente lei não terão direito à percepção do abono provisório instituido pela Lei nº 1.856, de 15 de setembro de 1958.
 
@@ -45,4 +45,4 @@ importância equivalente ao salário de tempo integral, que será fixado anualme
 
 **Art. 5º** - Para execução da presente Lei, no exercício de 1960, é autorizada a abertura de crédito especial até (...... 6.000.000, 00(seis milhões de cruzeiros).
 
-**Art. 62** - Esta Lei vigorará a partir de sua publicação, revogodas as disposiçoes en contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa 7 de Março de 1960; 722 da Proclamação da República. еа оній
+**Art. 6º** - Esta Lei vigorará a partir de sua publicação, revogodas as disposiçoes en contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa 7 de Março de 1960; 722 da Proclamação da República. еа оній

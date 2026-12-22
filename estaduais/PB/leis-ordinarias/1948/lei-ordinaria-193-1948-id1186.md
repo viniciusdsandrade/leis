@@ -21,10 +21,10 @@ LEI N° 193, DE 9 DE NOVEMBRO, DE 1948 Concede subvenção.
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - É concedida a subvenção anual de 0$ 12.000,00 ( Doze n11 cruzeiros ) ao Colégio Leão XIII , situado na cidade de Catolé do Rocha.
+**Art. 1º** - É concedida a subvenção anual de 0$ 12.000,00 ( Doze n11 cruzeiros ) ao Colégio Leão XIII , situado na cidade de Catolé do Rocha.
 
-**Art. 28** - Fica o Govêrno do Estado autoriza do a abrir o crédito respectivo, que será consignado no or çamento para o exercício de 1949.
+**Art. 2º** - Fica o Govêrno do Estado autoriza do a abrir o crédito respectivo, que será consignado no or çamento para o exercício de 1949.
 
-**Art. 38** - Revogam-se as disposições em contrario. Paço da Assembléia Legislativa do Estado da Paraíba, em 9 de Novembro de 1948. PRESIDENTE Dark Grilene Frantz ECRETARIO ix valeail. ° SECRETARI
+**Art. 3º** - Revogam-se as disposições em contrario. Paço da Assembléia Legislativa do Estado da Paraíba, em 9 de Novembro de 1948. PRESIDENTE Dark Grilene Frantz ECRETARIO ix valeail. ° SECRETARI
 
 Publicada no DIARIO OFICIAL de de novembro corrente. SECRETARIA DA ASSEMBLÉIA, de novembro de 1948. 1° Secretario

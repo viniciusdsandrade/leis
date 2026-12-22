@@ -21,4 +21,4 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decret
 
 **Art. 1º** - Fica concedida ao Deputado Nelson Costa, uma licença de vinte (20) dias para tratamento de saúde, a partir de 26 de maio de 1975.
 
-**Art. 28** - Esta Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA ESTADUAL, em Maceió, 05 de junho de 1975. ELE E PALETRA PRESIDENTE Publicada na Secretaria da Assembléia Legislativa Estadual, em Maceió, (5 de junho de 1975. EDWALDO DE MEIRA BARBOS DIRETOR GERAL \*MR\*
+**Art. 2º** - Esta Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA ESTADUAL, em Maceió, 05 de junho de 1975. ELE E PALETRA PRESIDENTE Publicada na Secretaria da Assembléia Legislativa Estadual, em Maceió, (5 de junho de 1975. EDWALDO DE MEIRA BARBOS DIRETOR GERAL \*MR\*

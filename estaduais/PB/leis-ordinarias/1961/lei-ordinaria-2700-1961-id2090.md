@@ -51,9 +51,9 @@ h) o Diretor da própria autarquia, ou quem suas vezes fizer, na qualidade de me
 
 **§ 48** - Con permissão, ou a convite do Presidente, poderão participar das reuniões, sem direito a voto, pessoas julgadas capazes de contribuir para a elucidação de questões da competência do Conselho.
 
-**Art. 22** - Com exceção do Conselho Rodoviário do D.E.R., que conservará a mesma denominação, os demais passarão a denominar-se "Conselho-Diretor".
+**Art. 2º** - Com exceção do Conselho Rodoviário do D.E.R., que conservará a mesma denominação, os demais passarão a denominar-se "Conselho-Diretor".
 
-**Art. 39** - Ficam revogados os artigos 42 , do De - creto-Lei nº 832, de 26 de junho de 1946; 42, da Lei n° 53, de 3 de dezembro de 1947; 4º, da Lei n° 625, de 28 de novembro de 1951 e 11, do Decreto n° 1.268, de 10 de fevereiro de 1958.
+**Art. 3º** - Ficam revogados os artigos 42 , do De - creto-Lei nº 832, de 26 de junho de 1946; 42, da Lei n° 53, de 3 de dezembro de 1947; 4º, da Lei n° 625, de 28 de novembro de 1951 e 11, do Decreto n° 1.268, de 10 de fevereiro de 1958.
 
 **Art. 4º** - A presente Lei entrará em vigor na data de sua Publicação.
 

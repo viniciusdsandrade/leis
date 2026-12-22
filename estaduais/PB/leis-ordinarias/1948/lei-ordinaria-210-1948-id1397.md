@@ -21,7 +21,7 @@ LEI N. 210, de 12 de NOVEMBRO de 1948 Cria cargos no Quadro Uni co do Estado •
 
 O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 12** - Ficam criados, no Quadro Unico do Es tado, os seguintes cargos de provimento efetivo : um Sub- Contador, padrão M, e dois Mecanógrafos, padrão E, com a lotação dos seus ocupantes fixada na Contadoria Geral, da Secretaria das Finanças.
+**Art. 1º** - Ficam criados, no Quadro Unico do Es tado, os seguintes cargos de provimento efetivo : um Sub- Contador, padrão M, e dois Mecanógrafos, padrão E, com a lotação dos seus ocupantes fixada na Contadoria Geral, da Secretaria das Finanças.
 
 **Art. 2º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 12 de novembro de 1948; 602 da Proclamação da República. Fui tantas & diff
 

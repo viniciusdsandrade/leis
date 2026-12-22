@@ -21,8 +21,8 @@ LEI N.° 4.822 , de 04 de de 1986 junho Reconhece de Utilidade Pública o "Grupo
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de utilidade pública o Grupo Teatral Esperança da cidade de Cajazeiras e dá outras providên cias.
+**Art. 1º** - Fica reconhecida de utilidade pública o Grupo Teatral Esperança da cidade de Cajazeiras e dá outras providên cias.
 
-**Art. 28** - Esta Lei entrará em vigos a partit da data de sua publicação, revogadas as disposições em contrário PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 04 de junho de 1986; 98 da Proclamação da República. sua avalat RIVANDO BEZERRA CAVALCANTI Governador José Alves de Oliveira Secretário do Interior e Justiça
+**Art. 2º** - Esta Lei entrará em vigos a partit da data de sua publicação, revogadas as disposições em contrário PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 04 de junho de 1986; 98 da Proclamação da República. sua avalat RIVANDO BEZERRA CAVALCANTI Governador José Alves de Oliveira Secretário do Interior e Justiça
 
 PUBLICADO NO D. OFICIAL DESTA DATA 1m 05/ 06/1986 SECRETARIA DO GOVERNO 6 dua

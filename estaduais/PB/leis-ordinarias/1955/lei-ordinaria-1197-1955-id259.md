@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta 
 
 **Art. 1°** - Fica o Poder Executivo autorizado a construir na vila de Rio Tinto, do município de Mamanguape, um pré dio destinado ao Pôsto Fiscal Estadual, com acomodações para resi dência do encarregado.
 
-**Art. 28** - Para o cumprimento do que dispõe o
+**Art. 2º** - Para o cumprimento do que dispõe o
 
 art. 19, fica igualmente, o Poder Executivo autorizado a abrir o crédito especial de ($ 150.000,00 (cento e cinquenta mil cruzeiros)
 

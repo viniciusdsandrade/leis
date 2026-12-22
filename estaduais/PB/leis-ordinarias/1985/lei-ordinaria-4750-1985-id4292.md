@@ -25,6 +25,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - Os recursos necessários à cobertura do Crédito Especial de que trata o artigo anterior serão indicados nos respectivos decretos de abertura.
 
-**Art. 38** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de novembro de 1985; 979 da Proclamação da República. WILSON LEITE BRAG GOVERNADOR Pedro Adelson Guedes dos Santos Secretário das Finanças Maecelo de Figueiredo Lopes Secretário do Planejamento e Coordenação Geral
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de novembro de 1985; 979 da Proclamação da República. WILSON LEITE BRAG GOVERNADOR Pedro Adelson Guedes dos Santos Secretário das Finanças Maecelo de Figueiredo Lopes Secretário do Planejamento e Coordenação Geral
 
 PUBLICADO NO D. OFICIAL DESTA DATA 11 / 1985 Im 201 SECPETARIA DO GOVERNO

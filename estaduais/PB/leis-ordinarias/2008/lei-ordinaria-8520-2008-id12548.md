@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica criado, no âmbito da Estrutura Organizacional da Polícia Militar do Estado da Paraíba, o cargo de provimento em comissão de Capelão Militar, Símbolo CAD-6, com a remuneração a que se refere a Lei n° 8.186, de 16 de março de 2007.
+**Art. 1º** Fica criado, no âmbito da Estrutura Organizacional da Polícia Militar do Estado da Paraíba, o cargo de provimento em comissão de Capelão Militar, Símbolo CAD-6, com a remuneração a que se refere a Lei n° 8.186, de 16 de março de 2007.
 
 **Parágrafo único.** O cargo criado nos termos do caput deste artigo deverá ser ocupado por um sacerdote, para desenvolver serviços religiosos junto à Polícia Militar do Estado da Paraíba.
 

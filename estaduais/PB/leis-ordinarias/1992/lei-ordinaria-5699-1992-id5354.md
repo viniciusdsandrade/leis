@@ -215,7 +215,7 @@ b) transposição , remanejamento ou transferência s de recursos no próprio Or
 
 Seçlo V Da Autorização para Contratação de Operação de Crédito
 
-**Art. 82** - Fica o Poder Executivo autorizado a:
+**Art. 8º** - Fica o Poder Executivo autorizado a:
 
 1 - Rea 11 zar Operações de Créd 1 to por antec 1 pação da Receita até o limite de 25,. <vinte e cinco por cento>, da
 
@@ -237,7 +237,7 @@ Seçlo VI
 
 Da atua 11 zação e da Execução da Le 1 orçamentár 1a
 
-Art. 9Q - Em cumprimento ao disposto no Art. 6Q da Lei de Diretrizes orçamentárias - LOO - nQ 5.631, de 17 de Julho de 1992, a Lei Orçamentária para o exercício de 1993, será atua 11 zada med 1ante a apl 1cação da un 1d ade de Referenc 1a Orçamentária URO, devendo ser utll lzada para cobertura de créditos suplementares no 1 Imite fixado no Art. 7Q, Inciso 1, desta Le 1.
+Art. 9º - Em cumprimento ao disposto no Art. 6Q da Lei de Diretrizes orçamentárias - LOO - nQ 5.631, de 17 de Julho de 1992, a Lei Orçamentária para o exercício de 1993, será atua 11 zada med 1ante a apl 1cação da un 1d ade de Referenc 1a Orçamentária URO, devendo ser utll lzada para cobertura de créditos suplementares no 1 Imite fixado no Art. 7Q, Inciso 1, desta Le 1.
 
 Parágrafo Primeiro - o Poder Executivo fica autorizado a Incorporar à Reserva de Contingência a Unidade de Referência Orçamentária - URO. Parágrafo Segundo - os créditos suplementares autorizados na forma do disposto no "caput" deste artigo, serão dlstrlbuldos entre os Poderes Tribunal de contas e o Ministério Pdbl 1co na proporc 1ona11 d ade estabe 1ec1 da no 1tem li, do Art. 5Q, desta Le 1.
 
@@ -345,7 +345,7 @@ T O T A L 20.093.403.6 44
 
 II - Da fixa~âo da Despesa
 
-Art. 4Q - A Despesa total no r1esr10 valor da Receita total, fixada eM CrS 20.093.403.64 4.000 (vinte
+Art. 4º - A Despesa total no r1esr10 valor da Receita total, fixada eM CrS 20.093.403.64 4.000 (vinte
 
 l - No OrçaMento Fiscal, eM CrS 16.336.539.01 6.000
 

@@ -21,11 +21,11 @@ LEI N.° 4.830 , de 14 de de 19 86 junho Faz adequação da legislação de pess
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Os níveis de vencimento, referências, salários, soldos, proventos, pensões, vantagens e demais formas de retri buição dos servidores estaduais serão expressos em cruzados (Cz$), de acordo com os valores fixados nos Anexos I a XX a esta Lei, em obe diência ao que dispõe o Decreto-Lei n° 2.284, de 10 de março de 1986, neles incluído o abono supletivo de que trata o parágrafo único, do artigo 19, desse diploma legal.
+**Art. 1º** - Os níveis de vencimento, referências, salários, soldos, proventos, pensões, vantagens e demais formas de retri buição dos servidores estaduais serão expressos em cruzados (Cz$), de acordo com os valores fixados nos Anexos I a XX a esta Lei, em obe diência ao que dispõe o Decreto-Lei n° 2.284, de 10 de março de 1986, neles incluído o abono supletivo de que trata o parágrafo único, do artigo 19, desse diploma legal.
 
-**Art. 29** - É fixado em Cz$ 804,00 (oitocentos e quatro cruzados) o piso salarial mínimo dos servidores estaduais, com vigên cia a partir de 18 de março de 1986, nele incluído o abono supletivo a que se refere o Decreto-Lei n° 2.284/86.
+**Art. 2º** - É fixado em Cz$ 804,00 (oitocentos e quatro cruzados) o piso salarial mínimo dos servidores estaduais, com vigên cia a partir de 18 de março de 1986, nele incluído o abono supletivo a que se refere o Decreto-Lei n° 2.284/86.
 
-**Art. 38** - É fixado em Cz$ 2.340,00 (dois mil, trezen tos e quarenta cruzados) o valor do soldo do Coronel - ativo e inati vo - símbolo PM-14, da Polícia Militar.
+**Art. 3º** - É fixado em Cz$ 2.340,00 (dois mil, trezen tos e quarenta cruzados) o valor do soldo do Coronel - ativo e inati vo - símbolo PM-14, da Polícia Militar.
 
 **§ 19** - O valor do soldo dos demais postos ou gradua ções da Polícia Militar obedecerá aos índices de Escalonamento Verti cal fixados no Anexo a que se refere o artigo 112, e seu paragrafo único, da Lei n° 4.410, de 12 de agosto de 1982.
 
@@ -35,7 +35,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 E. P. - Secretaria do Governo Fls. 02
 
-**Art. 49** - A conversão em cruzados na forma estabele cida no Decreto-Lei n° 2.284/86, inclusive a concessão do abono su pletivo autorizado pelo parágrafo único, do artigo 19 desse diploma legal, resulta, para os itens de retribuição indicados a seguir, adição de 30% (trinta por cento) aos respectivos valores:
+**Art. 4º** - A conversão em cruzados na forma estabele cida no Decreto-Lei n° 2.284/86, inclusive a concessão do abono su pletivo autorizado pelo parágrafo único, do artigo 19 desse diploma legal, resulta, para os itens de retribuição indicados a seguir, adição de 30% (trinta por cento) aos respectivos valores:
 
 I - os salários dos servidores da Administração Di reta do Poder Executivo, das Secretarias do Tri do bunal de Justiça e do Tribunal de Contas e Quadro de Pessoal Civil da Polícia Militar, gidos pelo Direito do Trabalho, observado o pi so salarial mínimo estabelecido no artigo (Anexo XXI) ;
 
@@ -59,11 +59,11 @@ VIII - o valor da parcela correspondente à vantagem pessoal de que trata o arti
 
 **§ 20** - Em face da aplicação uniforme dos dispositi vos do Decreto-Lei n° 2.284/86, os proventos dos servidores civis inativos serão expressos em cruzados, observando-se os mesmos indi ces de conversão aplicados aos servidores em atividade e respeita dos, quando for o caso, os critérios de identidade de categoria e/ou a equivalência de funções estabelecidas no § 18, do artigo 73, da Constituição do Estado da Paraíba.
 
-**Art. 59** - Os serventuários da justiça que passarem à inatividade a partir da vigência desta Lei, perceberão proventos expressos em cruzados de acordo com o Anexo XXIV, Tabela 1 a 4. Parágrafo Unico - Obedecida a respectiva classificação funcional, os serventuários da justiça aposentados terão seus proventos reajustados para os valores fixados no "caput" deste arti 90.
+**Art. 5º** - Os serventuários da justiça que passarem à inatividade a partir da vigência desta Lei, perceberão proventos expressos em cruzados de acordo com o Anexo XXIV, Tabela 1 a 4. Parágrafo Unico - Obedecida a respectiva classificação funcional, os serventuários da justiça aposentados terão seus proventos reajustados para os valores fixados no "caput" deste arti 90.
 
-**Art. 69** - Fica estabelecida a anualidade para os reajustamentos dos vencimentos, salários, soldos, proventos, vanta gens, pensões e outras formas básicas de retribuição dos servidores estaduais, ressalvados os reajustamentos extraordinários institui dos no artigo 70 e mantida a atual data-base para os reajustamentos automáticos no mês de maio de cada ano, a partir do mês de maio de 1987. Parágrafo Unico - Nos termos do Decreto-Lei 2.284/86, o reajustamento geral para os servidores estaduais na da ta-base fixada no "caput" deste artigo obedecerá à variação acumu lada integral, se positiva, do Indice de Preços ao Consumidor (IPC) estabelecido pelo Governo Federal, ou outro que lhe venha substi tuir, desde que resulte igual ou inferior ao índice de variação da receita corrente do Estado no período a que se referir.
+**Art. 6º** - Fica estabelecida a anualidade para os reajustamentos dos vencimentos, salários, soldos, proventos, vanta gens, pensões e outras formas básicas de retribuição dos servidores estaduais, ressalvados os reajustamentos extraordinários institui dos no artigo 70 e mantida a atual data-base para os reajustamentos automáticos no mês de maio de cada ano, a partir do mês de maio de 1987. Parágrafo Unico - Nos termos do Decreto-Lei 2.284/86, o reajustamento geral para os servidores estaduais na da ta-base fixada no "caput" deste artigo obedecerá à variação acumu lada integral, se positiva, do Indice de Preços ao Consumidor (IPC) estabelecido pelo Governo Federal, ou outro que lhe venha substi tuir, desde que resulte igual ou inferior ao índice de variação da receita corrente do Estado no período a que se referir.
 
-**Art. 78** - Extraordinariamente, e a partir de 19 de maio, os vencimentos, salários, soldos, proventos, vantagens, pen sões e outras formas básicas de retribuição serão reajustados auto
+**Art. 7º** - Extraordinariamente, e a partir de 19 de maio, os vencimentos, salários, soldos, proventos, vantagens, pen sões e outras formas básicas de retribuição serão reajustados auto
 
 E. P. - Secretaria do Governo Fls. 04 maticamente pela variação acumulada do IPC, toda vez que tal acumula ção atingir ou ultrapassar 20% (vinte por cento), observada a parte final do artigo 68.
 
@@ -71,9 +71,9 @@ E. P. - Secretaria do Governo Fls. 04 maticamente pela variação acumulada do I
 
 **§ 28** - Para efeito de implantação do reajustamento tratado neste artigo, fica o Chefe do Poder Executivo autorizado a expedir, por Decreto, as tabelas explicativas referentes aos índices de reajustamento.
 
-**Art. 89** - É extinto o ciclo semestral para o reajus tamento geral dos servidores estaduais, instituídos pelo artigo 59, da Lei n° 4.780, de 10 de dezembro de 1985.
+**Art. 8º** - É extinto o ciclo semestral para o reajus tamento geral dos servidores estaduais, instituídos pelo artigo 59, da Lei n° 4.780, de 10 de dezembro de 1985.
 
-**Art. 99** - Nas autarquias estaduais a adequação ao novo sistema monetário e aplicação dos índices de reajustamento ins tituídos nos artigos 69 e 79, serão procedidas através de Decreto do Chefe do Poder Executivo, obedecidos os critérios gerais perti nentes estabelecidos nesta Lei.
+**Art. 9º** - Nas autarquias estaduais a adequação ao novo sistema monetário e aplicação dos índices de reajustamento ins tituídos nos artigos 69 e 79, serão procedidas através de Decreto do Chefe do Poder Executivo, obedecidos os critérios gerais perti nentes estabelecidos nesta Lei.
 
 **Art. 10** - O enquadramento de servidores estaduais em quadros, grupos ocupacionais ou regime jurídico diversos aos que pertencerem fica suspenso temporariamente, e somente poderá ser de ferido se não acarretar aumento de despesas para o erário estadual nem, em qualquer hipótese, constituir decesso salarial para o servi dor . situa
 

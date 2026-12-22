@@ -21,8 +21,8 @@ LEI N. 1.274, de 15 de setembro de 1955 Reconhece de ntilidade publica o o Ca- "
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu san ciono a seguinte Lei:
 
-**Art. 18** - É reconhecido de utilidade pública oạẠạTe- atro de Amadores de CajazeirasẠồỊ
+**Art. 1º** - É reconhecido de utilidade pública oạẠạTe- atro de Amadores de CajazeirasẠồỊ
 
-**Art. 20** - Esta Lei entrará en vigor na data de sua publicação. Palácio do Govêrno do Istado da Paraiba, em Joao Pes soa, 15 de retembro de 1955; 67° da Proclamaçao da Republica. Joet
+**Art. 2º** - Esta Lei entrará en vigor na data de sua publicação. Palácio do Govêrno do Istado da Paraiba, em Joao Pes soa, 15 de retembro de 1955; 67° da Proclamaçao da Republica. Joet
 
 Publicado no DIÁRIO OFICIAL de 18 do corrente CARINOTE CIVIL DO COMPRANCH, 20-setompo-1955 →ısu SECRETARIO DO GO

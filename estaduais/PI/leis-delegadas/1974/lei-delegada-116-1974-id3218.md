@@ -19,13 +19,13 @@ Lej-Delegada de 02 deatil de 1974 n. 9/6 Reorganiza a Estrutura Administrati va 
 
 O GOVERNADOR DO ESTADO DO PIAUÍ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX\*ИХ No uso de suas atribuições e com fundamento no Ato Institucional n° 8, de 02 de abril de 1969 e Pesolução n° 122, de 22 de março de 1974, da Assembléia Legisla tiva do Estado, faz promulgar a seguinte Lei Delegada:
 
-**Art. 19** - Os quadro de pessoal de cargo do Departamento de Estradas de Rodagem do Estado do Piauí - DER-PI, são os constantes dos anexos I e II.
+**Art. 1º** - Os quadro de pessoal de cargo do Departamento de Estradas de Rodagem do Estado do Piauí - DER-PI, são os constantes dos anexos I e II.
 
-**Art. 29** - Os cargos do atual quadro de pessoal passam a ter denominação do Anexo II.
+**Art. 2º** - Os cargos do atual quadro de pessoal passam a ter denominação do Anexo II.
 
-**Art. 39** - Com o enquadramento dos funcionários nos cargos do Anexo II, ficam extintos os cargos do atual quadro de pessoal estatutário do Departamento de Estradas de Rodagem do Estado do Piauí - DER-PI.
+**Art. 3º** - Com o enquadramento dos funcionários nos cargos do Anexo II, ficam extintos os cargos do atual quadro de pessoal estatutário do Departamento de Estradas de Rodagem do Estado do Piauí - DER-PI.
 
-**Art. 49** - Os cargos serão providos na forma estabelecida, pela lei nº 2.854, de 09.03.68. Parâgrafo Único - Os funcionários enquadrados provisoriamente ficam su jeitos ao primeiro concurso promovido pelo Departamento de Estradas de Rodagem do Estado do Piauí - DER-PI, respeitada a Legislação vigente.
+**Art. 4º** - Os cargos serão providos na forma estabelecida, pela lei nº 2.854, de 09.03.68. Parâgrafo Único - Os funcionários enquadrados provisoriamente ficam su jeitos ao primeiro concurso promovido pelo Departamento de Estradas de Rodagem do Estado do Piauí - DER-PI, respeitada a Legislação vigente.
 
 **Art. 59** - Independem de apostila a modificação de cargos e funções de correntes desta Lei . \ Art. 69 - Os padrões de vencimento constantes do Anexo I, serão sempre ajustados na proporção dos aumentos verificados para os funcionários públicos ' estaduais.
 
@@ -37,13 +37,13 @@ Lej Delgada de 02 deakil de 1974 Reorganiza a Estrutura Administrati va do Depar
 
 O GOVERNADOR DO ESTADO DO PIAUÍ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX No uso de suas atribuições e com fundamento no Ato Institucional n° 8, de 02 de abril de 1969 e Pesolução n° 122, de 22 de março de 1974, da Assembléia Legisla tiva do Estado, faz promulgar a seguinte Lei Delegada:
 
-**Art. 19** - Os quadro de pessoal de cargo do Departamento de Estradas Rodagem do Estado do Piauí - DER-PI, são os constantes dos anexos I e II.
+**Art. 1º** - Os quadro de pessoal de cargo do Departamento de Estradas Rodagem do Estado do Piauí - DER-PI, são os constantes dos anexos I e II.
 
-**Art. 29** - Os cargos do atual quadro de pessoal passam a ter denominação do Anexo II.
+**Art. 2º** - Os cargos do atual quadro de pessoal passam a ter denominação do Anexo II.
 
-**Art. 39** - Com o enquadramento dos funcionários nos cargos do Anexo II, ficam extintos os cargos do atual quadro de pessoal estatutário do Departamento de Estradas de Rodagem do Estado do Piauí - DER-PI.
+**Art. 3º** - Com o enquadramento dos funcionários nos cargos do Anexo II, ficam extintos os cargos do atual quadro de pessoal estatutário do Departamento de Estradas de Rodagem do Estado do Piauí - DER-PI.
 
-**Art. 48** - Os cargos serão providos na forma estabelecida, pela lei n° 2.854, de 09.03.68. Parâgrafo Unico - Os funcionários enquadrados provisoriamente ficam su jeitos ao primeiro concurso promovido pelo Departamento de Estradas de Rodagem do Estado do Piauí - DER-PI, respeitada a Legislação vigente.
+**Art. 4º** - Os cargos serão providos na forma estabelecida, pela lei n° 2.854, de 09.03.68. Parâgrafo Unico - Os funcionários enquadrados provisoriamente ficam su jeitos ao primeiro concurso promovido pelo Departamento de Estradas de Rodagem do Estado do Piauí - DER-PI, respeitada a Legislação vigente.
 
 **Art. 59** - Independem de apostila a modificação de cargos e funções de correntes desta Lei . \ Art. 69 - Os padrões de vencimento constantes do Anexo I, serão sempre ajustados na proporção dos aumentos verificados para os funcionários públicos ' estaduais.
 
@@ -55,13 +55,13 @@ Lej-Delegada de 02 deatil de 1974 n. 9/6 Reorganiza a Estrutura Administrati va 
 
 O GOVERNADOR DO ESTADO DO PIAUÍ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX\*ИХ No uso de suas atribuições e com fundamento no Ato Institucional n° 8, de 02 de abril de 1969 e Pesolução n° 122, de 22 de março de 1974, da Assembléia Legisla tiva do Estado, faz promulgar a seguinte Lei Delegada:
 
-**Art. 19** - Os quadro de pessoal de cargo do Departamento de Estradas de Rodagem do Estado do Piauí - DER-PI, são os constantes dos anexos I e II.
+**Art. 1º** - Os quadro de pessoal de cargo do Departamento de Estradas de Rodagem do Estado do Piauí - DER-PI, são os constantes dos anexos I e II.
 
-**Art. 29** - Os cargos do atual quadro de pessoal passam a ter denominação do Anexo II.
+**Art. 2º** - Os cargos do atual quadro de pessoal passam a ter denominação do Anexo II.
 
-**Art. 39** - Com o enquadramento dos funcionários nos cargos do Anexo II, ficam extintos os cargos do atual quadro de pessoal estatutário do Departamento de Estradas de Rodagem do Estado do Piauí - DER-PI.
+**Art. 3º** - Com o enquadramento dos funcionários nos cargos do Anexo II, ficam extintos os cargos do atual quadro de pessoal estatutário do Departamento de Estradas de Rodagem do Estado do Piauí - DER-PI.
 
-**Art. 49** - Os cargos serão providos na forma estabelecida, pela lei nº 2.854, de 09.03.68. Parâgrafo Único - Os funcionários enquadrados provisoriamente ficam su jeitos ao primeiro concurso promovido pelo Departamento de Estradas de Rodagem do Estado do Piauí - DER-PI, respeitada a Legislação vigente.
+**Art. 4º** - Os cargos serão providos na forma estabelecida, pela lei nº 2.854, de 09.03.68. Parâgrafo Único - Os funcionários enquadrados provisoriamente ficam su jeitos ao primeiro concurso promovido pelo Departamento de Estradas de Rodagem do Estado do Piauí - DER-PI, respeitada a Legislação vigente.
 
 **Art. 59** - Independem de apostila a modificação de cargos e funções de correntes desta Lei . \ Art. 69 - Os padrões de vencimento constantes do Anexo I, serão sempre ajustados na proporção dos aumentos verificados para os funcionários públicos ' estaduais.
 

@@ -21,6 +21,6 @@ LEI N.° 4.206 , de 15 de dezembro de 19 80 Reconhece de Utilidade Publica a FED
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de utilidade pública a FE DERAÇÃO PARAIBANA DE DESPORTOS ACADEMICOS, fundada em 18 de abril de 1952, com sede e foro na cidade de João Pessoa, Capital do Estado da Paraiba.
+**Art. 1º** - Fica reconhecida de utilidade pública a FE DERAÇÃO PARAIBANA DE DESPORTOS ACADEMICOS, fundada em 18 de abril de 1952, com sede e foro na cidade de João Pessoa, Capital do Estado da Paraiba.
 
 **Art. 2°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 15 de dezembro de 1980; 92° da Proclamação da República. ( Clóvis Bezerra Cavalcanti ) GOVERNADOR EM EXERÇICIO Amania Perdeus acele, SECRETÁRIO DO INTERIOR E JUSTIÇA

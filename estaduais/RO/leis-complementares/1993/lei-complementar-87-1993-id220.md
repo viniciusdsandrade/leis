@@ -19,7 +19,7 @@ LEI COMPLEMENTAR N° 1993. 087 , DE 02 DE AGOSTO DE Altera o anexo II da Lei Com
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a seguin te Lei Complementar,
 
-**Art. 10** - O Anexo II da Lei Complemen tar nº 42, de 19 de março de 1991, que trata da Estrutura Organiza cional da Secretaria de Estado da Justiça e Defesa da Cidadania-SEJUCI, passa a vigorar substituido pelo Anexo único desta Lei Complementar.
+**Art. 1º** - O Anexo II da Lei Complemen tar nº 42, de 19 de março de 1991, que trata da Estrutura Organiza cional da Secretaria de Estado da Justiça e Defesa da Cidadania-SEJUCI, passa a vigorar substituido pelo Anexo único desta Lei Complementar.
 
 **Art. 29** - Esta Lei Complementar entra em vigor na data de sua publicação.
 

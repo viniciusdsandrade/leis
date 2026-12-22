@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica reconhecido de Utilidade Pública o Instituto da Restauração - IR, localizado no Município de Mamangllape, neste Estado.
+**Art. 1º** Fica reconhecido de Utilidade Pública o Instituto da Restauração - IR, localizado no Município de Mamangllape, neste Estado.
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 

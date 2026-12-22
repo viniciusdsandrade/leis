@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 353, de 04 de dezembro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 £S7ADODO NAuI ASSDllU£U LEG/SLAT/VA
 
 Dispiie sabre a atribuiciio de Titulo de Cidadao Piauiense ao • enhor Andre Luiz Eigenheer da Costa.
@@ -21,11 +23,11 @@ o PRESIDE TE DA AS EMBLEIA LEGISLA TTVA DO E T ADO 00 PIA i Face saber que 0 Pod
 
 DECRETO LEGI LATIVO
 
-**Art. 10** Fica atribuido 0 Titulo de Cidadao Piauiense ao enhor Andre uiz Eigenheer da Costa.
+**Art. 1º** Fica atribuido 0 Titulo de Cidadao Piauiense ao enhor Andre uiz Eigenheer da Costa.
 
-**Art. 20** A entrega da honraria era feita em essao Solene da A sembleia Legislativa.
+**Art. 2º** A entrega da honraria era feita em essao Solene da A sembleia Legislativa.
 
-**Art. 30** Este Decreto Legislati 0 entra em vigor na data de sua publicacao.
+**Art. 3º** Este Decreto Legislati 0 entra em vigor na data de sua publicacao.
 
 PALACIO PETRO 10 PORTELA. em Tcresina (PI), 04 de dezembro de 2012.
 

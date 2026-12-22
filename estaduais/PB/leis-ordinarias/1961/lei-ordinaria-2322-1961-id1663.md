@@ -21,9 +21,9 @@ LEI N. 2.322 da 15 de JULHO Autoriza o Govêrno do Estado a construir um Posto M
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica o Govêrno do Estado autorizado a constru ir um Posto Médico na cidade de S. João do Carirí.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a constru ir um Posto Médico na cidade de S. João do Carirí.
 
-**Art. 22** - Para fazer face às despesas do artigo anterior, fica o Govêrno do Estado autorizado a abrir un crédito especi al de Cr$ 500.000,00 (quinhentos mil' cruzeiros), pela Secreta ri a competente.
+**Art. 2º** - Para fazer face às despesas do artigo anterior, fica o Govêrno do Estado autorizado a abrir un crédito especi al de Cr$ 500.000,00 (quinhentos mil' cruzeiros), pela Secreta ri a competente.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua pu - blicação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João Pessoa 15 de Julho de 1961; 72º da Proclamação da República. санію ми
 

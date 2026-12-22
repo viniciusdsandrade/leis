@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 75, de 03 de dezembro de 1985
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 r
 
 LEI N9 75 DE 03 DE DEZEMBRO DE 1985.
@@ -51,25 +53,25 @@ c) pelas subscrições de órgãos da administração indireta, bem como de part
 
 **§ 4** 9 - 0 orçamento do Estado consignara, anualmente, recursos destinados ao aumento do capital da Energizaçao Rural e Pequenas Centrais Hidroelétricas de Rondônia S.A. - ERON.
 
-**Art. 39** - A sociedade serã administrada por uma Diretoria, cuja composição e atribuições os Estatutos definirão.
+**Art. 3º** - A sociedade serã administrada por uma Diretoria, cuja composição e atribuições os Estatutos definirão.
 
-**Art. 49** - Fica o Poder Executivo autoriza do a prestar garantia, de qualquer natureza, por intermédio da Se cretaria de Estado da Fazenda, nas operações de crédito realizadas pela Sociedade, bem como a participar de convênios que vierem a ser assinados com órgãos da administração publica federal, estadual ou municipal e particular.
+**Art. 4º** - Fica o Poder Executivo autoriza do a prestar garantia, de qualquer natureza, por intermédio da Se cretaria de Estado da Fazenda, nas operações de crédito realizadas pela Sociedade, bem como a participar de convênios que vierem a ser assinados com órgãos da administração publica federal, estadual ou municipal e particular.
 
-**Art. 59** - Os servidores da Energizaçao Ru ral e Pequenas Centrais Hidroelétricas de Rondônia S.A. - ERON s< rão regidos pela legislação trabalhista. \*\*
+**Art. 5º** - Os servidores da Energizaçao Ru ral e Pequenas Centrais Hidroelétricas de Rondônia S.A. - ERON s< rão regidos pela legislação trabalhista. \*\*
 
 \_j
 
 r~
 
-**Art. 69** - A ERON fica, outrossim, autorjl zada a promover amigável ou judicialmente a desapropriação de imo\_ veis necessários aos seus serviços, depois de declarados de utilida de pública pelo Governo do Estado.
+**Art. 6º** - A ERON fica, outrossim, autorjl zada a promover amigável ou judicialmente a desapropriação de imo\_ veis necessários aos seus serviços, depois de declarados de utilida de pública pelo Governo do Estado.
 
-**Art. 79** - Com as cautelas devidas, poderão ser transferidos â Sociedade os direitos de que for titular c Esta do, por força de convênios, contratos ou ajustes celebrados com ór gãos do Poder Público, cooperativas e pessoas naturais ou jurídicas, desde que tenham por objetivo a energizaçao rural e a construção de pequenas centrais hidroelétricas.
+**Art. 7º** - Com as cautelas devidas, poderão ser transferidos â Sociedade os direitos de que for titular c Esta do, por força de convênios, contratos ou ajustes celebrados com ór gãos do Poder Público, cooperativas e pessoas naturais ou jurídicas, desde que tenham por objetivo a energizaçao rural e a construção de pequenas centrais hidroelétricas.
 
-**Art. 89** - 0 tombamento dos bens e direi^ tos a que se refere o art. 29, para fins de conferência e incorpora ção à Sociedade, serã feito por comissão designada pelo Secretario de Estado da Fazenda.
+**Art. 8º** - 0 tombamento dos bens e direi^ tos a que se refere o art. 29, para fins de conferência e incorpora ção à Sociedade, serã feito por comissão designada pelo Secretario de Estado da Fazenda.
 
 **Parágrafo único** . Os débitos porventura não saldados dos órgãos, relativos ao objeto da incorporação, serão li quidados pela Secretaria de Estado da Fazenda, â conta das dotações próprias do orçamento.
 
-**Art. 99** - A promoção dos atos necessários ã constituição da sociedade incumbe a uma comissão especial, para tal fim designada pelo Governador do Estado.
+**Art. 9º** - A promoção dos atos necessários ã constituição da sociedade incumbe a uma comissão especial, para tal fim designada pelo Governador do Estado.
 
 **Art. 10.** - As despesas decorrentes desta
 

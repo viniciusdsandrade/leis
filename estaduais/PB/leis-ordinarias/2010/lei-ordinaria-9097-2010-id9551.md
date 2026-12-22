@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica o Governo do Estado, através da Secretaria de Estado da Comunicação Institucional, autorizado a elaborar campanha de orientação para a prevenção e a detecção precoce do câncer de intestino.
+**Art. 1º** Fica o Governo do Estado, através da Secretaria de Estado da Comunicação Institucional, autorizado a elaborar campanha de orientação para a prevenção e a detecção precoce do câncer de intestino.
 
 Art. 2" A campanha, disposta no artigo anterior, será veiculada de fonna pennanente, ao menos duas vezes a cada ano, nos meios de comunicação, de modo a garantir a maior acessibilidade possível às infonnações nela contidas.
 

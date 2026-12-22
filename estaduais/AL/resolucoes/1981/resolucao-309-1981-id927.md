@@ -19,6 +19,6 @@ D.O • 11- 08- 81 ESTADO DE ALAGOAS ASSEMBLÉIA LEGISLATIVA ESTADUAL de 1981 de
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA FAZ SABER QUE O PODER \* LEGISLATIVO decreta e promulga a seguinte resolução:
 
-**Art. 19** - Fica concedido ao Deputado AGRIPINO ALEXANDRE , 120 (cento e vinte) dias de licença, para tratamento de saúde, partir de 7 de agosto de 1981.
+**Art. 1º** - Fica concedido ao Deputado AGRIPINO ALEXANDRE , 120 (cento e vinte) dias de licença, para tratamento de saúde, partir de 7 de agosto de 1981.
 
-**Art. 22** - Esta resolução entrará em vigor na data de sua : publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA ESTADUAL, em Maceió, 10 de agosto de 1981. OSWALDO GOMES DE BARROS PRESIDENTE Publicado na Secretaria da Assembléia Legislativa Esta - dual, em 10 de agosto de 1981. Diretor Geral em exercício • mes•
+**Art. 2º** - Esta resolução entrará em vigor na data de sua : publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA ESTADUAL, em Maceió, 10 de agosto de 1981. OSWALDO GOMES DE BARROS PRESIDENTE Publicado na Secretaria da Assembléia Legislativa Esta - dual, em 10 de agosto de 1981. Diretor Geral em exercício • mes•

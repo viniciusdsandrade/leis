@@ -25,7 +25,7 @@ Denomina de Antônio Augusto Silva o novo Prédio do DETRAN, em Campina Grande.
 
 o GOVERNADOR 00 EST ADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica denominado de Antônio Augusto Silva o novo Prédio do DETRAN, em Campina Grande, neste Estado.
+**Art. 1º** Fica denominado de Antônio Augusto Silva o novo Prédio do DETRAN, em Campina Grande, neste Estado.
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 

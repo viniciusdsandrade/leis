@@ -19,8 +19,8 @@ GOVERNO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOÃO PESSOA, P.S.
 
 LEI N$ 116, de 4 de setembro de 1948 Concede pensão è¿Ạạura de onerário da Imprensa Of1- cial. "O Presidente da Assembléla faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte lei:"
 
-**Art. 18** - Fica concedida a D. Maria das Neves Car doso, viuva do onerário da Imprensa Oficial, João Dias Carde so, a pensão mensal de \* 200,00 (Duzentos cruzeiros).
+**Art. 1º** - Fica concedida a D. Maria das Neves Car doso, viuva do onerário da Imprensa Oficial, João Dias Carde so, a pensão mensal de \* 200,00 (Duzentos cruzeiros).
 
-**Art. 28** - Revogam-se as disposições em contrário. PAÇO DA ASSEMBIETA LEGISLATIVA DO ESTADO DA PARAÍ BA, EM 4 DE SETEMBRO DE 10/8. Jest filtone integ blaniszerra bauli
+**Art. 2º** - Revogam-se as disposições em contrário. PAÇO DA ASSEMBIETA LEGISLATIVA DO ESTADO DA PARAÍ BA, EM 4 DE SETEMBRO DE 10/8. Jest filtone integ blaniszerra bauli
 
 Pabllenda no DIÁRIO OFICIAL de 9 de setembro de 1948. SECRETARIA DA ASSEMBLÉIA, 9 de setembro de 2948. - 1ª Secratario

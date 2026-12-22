@@ -21,11 +21,11 @@ LEI N. Autoriza a abertura do crédito especial de $ 500 000,00, para fins que e
 
 O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Governo do Estado autorizado a abrir o crédito especial de 0 500 000,00 (quinhentos mil cruzeiros), destinado ao amparo e cooperação com as instituições privadas de assistência e de preparo profissional, desde que se trate de obra comprovadamente de interêsse cole tivo e se enquadre nos planos gerais da administração.
+**Art. 1º** - Fica o Governo do Estado autorizado a abrir o crédito especial de 0 500 000,00 (quinhentos mil cruzeiros), destinado ao amparo e cooperação com as instituições privadas de assistência e de preparo profissional, desde que se trate de obra comprovadamente de interêsse cole tivo e se enquadre nos planos gerais da administração.
 
-**Art. 28** - O crédito terá a seguinte aplica ção: Ordem do Calvario e Noelistas 100 000,00 Círculo Pperário Católico 50 000,00 50 000,00 Instituto D. Adauto .. Maternidade Cândida Vargas 100 000,0ął Instituto dos Cégos 25 000,00 Escola Profissional "Padre Dehon" 70 000,00 Outras instituições 105 000,00 .$ 500 000,00 TOTAL ...
+**Art. 2º** - O crédito terá a seguinte aplica ção: Ordem do Calvario e Noelistas 100 000,00 Círculo Pperário Católico 50 000,00 50 000,00 Instituto D. Adauto .. Maternidade Cândida Vargas 100 000,0ął Instituto dos Cégos 25 000,00 Escola Profissional "Padre Dehon" 70 000,00 Outras instituições 105 000,00 .$ 500 000,00 TOTAL ...
 
-**Art. 32** - Vigorara por três exercícios o
+**Art. 3º** - Vigorara por três exercícios o
 
 Publicada no DIáRIO OFICIAL desta data. SABIARIA DE GOODO, 2-vatabro-151 - Fosé di SECREPARIO \_
 

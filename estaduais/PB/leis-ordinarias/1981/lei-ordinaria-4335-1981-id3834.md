@@ -21,7 +21,7 @@ LEI N.° 4.335 dezembro Dispõe sobre a prevenção e controle da poluição amb
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - A atividade preventiva, fiscalizadora e re pressiva no Estado, na defesa dos recursos ambientais, será exercida pelo Conselho de Proteção Ambiental, pela Superintendência de Administração do Meio Ambiente e dos Recursos Hídricos da Paraíba - SUDEMA-PB. CAPITULO I Da Poluição
+**Art. 1º** - A atividade preventiva, fiscalizadora e re pressiva no Estado, na defesa dos recursos ambientais, será exercida pelo Conselho de Proteção Ambiental, pela Superintendência de Administração do Meio Ambiente e dos Recursos Hídricos da Paraíba - SUDEMA-PB. CAPITULO I Da Poluição
 
 **Art. 2°** - Para os fins previstos nesta lei, entende- -se por:
 

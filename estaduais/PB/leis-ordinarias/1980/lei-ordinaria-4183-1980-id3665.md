@@ -55,7 +55,7 @@ f1. 2.
 
 **Art. 5°** - A fim de atender às necessidades da Secretaria de Energia e Recursos Minerals, ficam criados os car gos constantes do Anexo Unico. Parágrafo Unico - Os titulares dos cargos cria dos pelo anexo único a que se refere este artigo requisitarão da administração direta, direta descentralizadas e indireta, o pessoal indispensável ao exercício das atividades das respectivas áreas.
 
-**Art. 68** - Ficam extintos, na Secretaria dos Transportes e Obras, os cargos de Diretor Superintendente da SUDEMA, nível DAS-2, e de Diretor Técnico da SUDEMA, nível DAS-3.
+**Art. 6º** - Ficam extintos, na Secretaria dos Transportes e Obras, os cargos de Diretor Superintendente da SUDEMA, nível DAS-2, e de Diretor Técnico da SUDEMA, nível DAS-3.
 
 **Art. 7º** - O Chefe do Poder Executivo baixarã
 

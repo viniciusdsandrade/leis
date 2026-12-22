@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 343, de 03 de julho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 &tTADO DO Ntfui ASSEMIILEIA. LEGlSLtTWA
 
 DECRETO LEGISLATIVO 0343 DE 3 DE JULHO DE 2012
@@ -23,9 +25,9 @@ o PRE IDE 'TE DA A EMBLEIA LEGr LATrVA DO E TADO 00 PIA i Faco saber que 0 Podcr
 
 DE RETO LEGI LATIVO
 
-**Art. 10** Fica aprovada a indicacao do nome de Marta Lucia de Mendonca Freitas para compor 0 Colendo Con elho Estadual de Educacao. na qualidade de uplente.
+**Art. 1º** Fica aprovada a indicacao do nome de Marta Lucia de Mendonca Freitas para compor 0 Colendo Con elho Estadual de Educacao. na qualidade de uplente.
 
-**Art. 20** Este Decreto Legislati 0 entra em vigor na data de sua publicacao.
+**Art. 2º** Este Decreto Legislati 0 entra em vigor na data de sua publicacao.
 
 PALACIO PETR6 10 PORTELA, em Teresina (PI). 3 de julho de 20) 2.
 

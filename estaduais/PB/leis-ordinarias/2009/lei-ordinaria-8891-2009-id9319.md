@@ -27,7 +27,7 @@ Institui, no âmbito do Estado da Paraíba, a Semana de Combate à Violência.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO • ESTADO DA PARAlliA Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3° c/c o § 7° do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-**Art. 10** Fica instituída, no âmbito do Estado da Paraíba, a Semana de Combate à Violência, a ser comemorada, anualmente, no mês de junho, sempre na semana em que o dia 14 estiver inserido.
+**Art. 1º** Fica instituída, no âmbito do Estado da Paraíba, a Semana de Combate à Violência, a ser comemorada, anualmente, no mês de junho, sempre na semana em que o dia 14 estiver inserido.
 
 **Art. 2** 0 A Secretaria de Estado da Educação, por ocasião das comemorações a serem efetivadas durante a Semana de Combate à Violência, promoverá o envolvimento de todos os alunos da rede pública estadual.
 

@@ -23,15 +23,15 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Parágrafo único** - O município de Mogeiro compreende território do distrito do mesmo nome, conforme limites constantes da Lei nº 1.198, de 2 de abril de 1955.
 
-**Art. 22** - Fica extinto o Sub-Comissariado de Polícia do antigo distrito de Mogeiro e criado no seu lugar o Comissariado de Polícia do município de igual denominação, com os respecti - vos suplentes, na forma estabelecida pela Lei Estadual em vigor.
+**Art. 2º** - Fica extinto o Sub-Comissariado de Polícia do antigo distrito de Mogeiro e criado no seu lugar o Comissariado de Polícia do município de igual denominação, com os respecti - vos suplentes, na forma estabelecida pela Lei Estadual em vigor.
 
-**Art. 32** - Para fazer face às despesas decorrentes da exe cução da presente Lei, fica, desde logo, o Poder Executivò auto rizado a abrir um crédito especial da importância de cem mil cruzeiros(G$100.000,00).
+**Art. 3º** - Para fazer face às despesas decorrentes da exe cução da presente Lei, fica, desde logo, o Poder Executivò auto rizado a abrir um crédito especial da importância de cem mil cruzeiros(G$100.000,00).
 
-**Art. 42** - As eleições para Prefeito, Vice-Prefeito e Vereadores realizar-ge-ão em data designada pelo Tribunal Regio - nal Eleitoral.
+**Art. 4º** - As eleições para Prefeito, Vice-Prefeito e Vereadores realizar-ge-ão em data designada pelo Tribunal Regio - nal Eleitoral.
 
-**Art. 58** - ... (VETADO)
+**Art. 5º** - ... (VETADO)
 
-**Art. 68** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 12 de dezembro de 1961; 728 da Proolamação da República. 2a10
+**Art. 6º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 12 de dezembro de 1961; 728 da Proolamação da República. 2a10
 
 PUDITADO L) D.C. Im/3//2
 

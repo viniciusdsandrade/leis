@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Os limites do Município de Mogeiro passam a ser os seguintes:
+**Art. 1º** Os limites do Município de Mogeiro passam a ser os seguintes:
 
 I - Ao Norte, limita-se com os Municípios de Juarez Távora e Gurinhem: O perímetro é definido por um polígono irregular, partindo-se do ponto OI de coordenadas UTM E = 219.699,98m e N= 9.203.816,36m, localizado na foz do Riacho Caldeirão no Rio Gurinhém; deste, segue confrontando com o Município de Juarez Távora, pelo Rio Gurinhém numa distância de 6.351,38m, chega-se aO ponto 02 de coordenadas E=224.661,57m e N==9.203.955,7Im, limite entre os Municípios de Juarez Távora e Gurinhém; deste, segue pelo Rio Gurinhém, confrontando com o Município de Gurinhém, numa distância de 5.623,23m, chega-se ao ponto 03;
 

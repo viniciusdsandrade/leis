@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 640, de 27 de dezembro de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 , - - •» -
 
 GOVERNO DO ESTADO DE RONDÔNIA
@@ -25,7 +27,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço Ir\*\*-- g jk saber que a Assembléia
 
 guinte Lei:
 
-Art. 1Q - Os dispositivos da Lei nQ 215 , de 30 de dezembro de 1988, abaixo enumerados, passam a vigorar com a seguinte redação: "Art. 2Q -
+Art. 1º - Os dispositivos da Lei nQ 215 , de 30 de dezembro de 1988, abaixo enumerados, passam a vigorar com a seguinte redação: "Art. 2Q -
 
 § 3Q - Na hipótese do inciso IV do § 1Q, fica dispensado o pagamento do imposto se o recolhimento tiver sido efetuado no Estado de origem. "Art. 3° -
 
@@ -33,9 +35,9 @@ Art. 1Q - Os dispositivos da Lei nQ 215 , de 30 de dezembro de 1988, abaixo enum
 
 § 2Q - Nos casos dos incisos II, III e IV deste artigo, a não incidência, declarada pela autoridade compe tente, valerá para os exercícios seguintes enquanto o veículo permanecer na propriedade da entidade, desde que o beneficiário cumpra os requisitos legais.
 
-Art. 3Q - Esta Lei entra em vigor na data de sua publicação, surtindo efeitos a partir do dia 1° de janei. ro de 1996.
+Art. 3º - Esta Lei entra em vigor na data de sua publicação, surtindo efeitos a partir do dia 1° de janei. ro de 1996.
 
-Art. 4Q - Revogam-se as disposições em con trário.
+Art. 4º - Revogam-se as disposições em con trário.
 
 Palácio do Governo do Estado de Rondônia, em 27 de dezembro de 1995, 1079 da República.
 

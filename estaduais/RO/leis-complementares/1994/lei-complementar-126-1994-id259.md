@@ -25,7 +25,7 @@ Lei Complementar n° 58, de 07 de ju lho de 1992, modificada pelas Leis Compleme
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei Complementar:
 
-**Art. 19** - A gratificação de Risco de Vi da prevista no artigo 16, da Lei Complementar n° 58, de 07 de julho de 1992, modificada pela Lei Complementar n° 91, de 03 de novembro de 1993, fica alterada para 325% (trezentos e vinte e cinco por cento) incidente sobre o vencimento básico.
+**Art. 1º** - A gratificação de Risco de Vi da prevista no artigo 16, da Lei Complementar n° 58, de 07 de julho de 1992, modificada pela Lei Complementar n° 91, de 03 de novembro de 1993, fica alterada para 325% (trezentos e vinte e cinco por cento) incidente sobre o vencimento básico.
 
 **Art. 2°** - O Art. 75, da Lei Complementar nº 58, de 07 de julho de 1992, alterada pela Lei Complementar nº 118, de 07 de novembro de 1994, fica acrescido dos parágra fos 49 e 5º, passando a vigorar com a seguinte redação: "Art. 75 - Ao policial civil ou militar, em cargo em comissão ou função de confiança, é fa investido cultada a opção pela remuneração do seu cargo efetivo, sem pre juízo das gratificações daquele cargo ou função.
 

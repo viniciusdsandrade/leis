@@ -21,11 +21,11 @@ LEI N$ 4.917, de 22 de maio de 1987 Texto do Projeto de Lei n° 63/86, mantido p
 
 O Governador do Estado da Paraíba Faço saber que a Assembléia Legislativa manteve e eu promulgo, nos termos do art. 35, § 48, da Constituição do Estado, a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executivo autorizado a conceder isenção de contribuição do IPEP - Instituto de Previdência do tado da Paraíba, aos servidores públicos aposentados.
+**Art. 1º** - Fica o Poder Executivo autorizado a conceder isenção de contribuição do IPEP - Instituto de Previdência do tado da Paraíba, aos servidores públicos aposentados.
 
-**Art. 28** - A isenção poderá ser total ou parcial ou por etapas, de modo a evitar um brusco decesso na receita do Instituto.
+**Art. 2º** - A isenção poderá ser total ou parcial ou por etapas, de modo a evitar um brusco decesso na receita do Instituto.
 
-**Art. 39** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 22 de maio de 1987; 999 da Proclamação da República. Jar TARCÍSIO DE MIRANDA BURITY GOVERNADOR • MANOEI SALES SOBRINHO Sedretário da Administração COD. 11.0000.019
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 22 de maio de 1987; 999 da Proclamação da República. Jar TARCÍSIO DE MIRANDA BURITY GOVERNADOR • MANOEI SALES SOBRINHO Sedretário da Administração COD. 11.0000.019
 
 ID. OFICIAL / 1997
 

@@ -21,10 +21,10 @@ LEI N. 876, de 30 de janeiro Dispõe sôbre a contagem do tempo, para efeito de 
 
 O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu, sanciono a seguinte Lei:
 
-**Art. 10** - Na contagen do tempo, para efeito de aposentadoria, dos agentes fiscais, coletores efetivos e fiscais de renda do Estado, atingidos dez (10) anos, serão acrescidos de um (1), repetindo-se esta operação, cada vez que se completarem mais cinco (5) anos de serviço.
+**Art. 1º** - Na contagen do tempo, para efeito de aposentadoria, dos agentes fiscais, coletores efetivos e fiscais de renda do Estado, atingidos dez (10) anos, serão acrescidos de um (1), repetindo-se esta operação, cada vez que se completarem mais cinco (5) anos de serviço.
 
-**Art. 20** - No cálculo dos adicionais, ora esta belecidos, não será cumputado o tempo de serviço prestado pe los funcionários beneficiados por esta Lei, em repartições estranhas à Fazenda Estadual.
+**Art. 2º** - No cálculo dos adicionais, ora esta belecidos, não será cumputado o tempo de serviço prestado pe los funcionários beneficiados por esta Lei, em repartições estranhas à Fazenda Estadual.
 
-**Art. 38** - Revogam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 30 de Janeiro de 1953; 650 da Proclamação da Re pública.
+**Art. 3º** - Revogam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 30 de Janeiro de 1953; 650 da Proclamação da Re pública.
 
 Publicada no DIÁRIO OFICIAL desta data.

@@ -21,6 +21,6 @@ LEI N$ 1.059, DE 18 DE JUNHO DE 1954. Concede isenção de impostos.
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica concedida à firma Comércio Indústria de Massas Alimentícias Itda., com séde na cidade de Campina Grande, neste Estado, isenção de impostos estaduais pelo pra zo de dez (10) anos, que incidam ou venham a incidir sôbre seus produtos, sub-produtos e demais derivados.
+**Art. 1º** - Fica concedida à firma Comércio Indústria de Massas Alimentícias Itda., com séde na cidade de Campina Grande, neste Estado, isenção de impostos estaduais pelo pra zo de dez (10) anos, que incidam ou venham a incidir sôbre seus produtos, sub-produtos e demais derivados.
 
-**Art. 20** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembleia Legislativa do Estado da Para Iba, 16 de Junho de 1954. PRESIDENTE вірд 10 SECRETARIO Marin Besent 20 SECRETÁRIO Publicado no DIÁRIO DA ASSEMBIÉIA do dia 19-6-1954)
+**Art. 2º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembleia Legislativa do Estado da Para Iba, 16 de Junho de 1954. PRESIDENTE вірд 10 SECRETARIO Marin Besent 20 SECRETÁRIO Publicado no DIÁRIO DA ASSEMBIÉIA do dia 19-6-1954)

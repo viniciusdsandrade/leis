@@ -15,30 +15,30 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-**Art. 19** - Fica criado o cargo de Tesoureiro de Recebedoria de Ren
+**Art. 1º** - Fica criado o cargo de Tesoureiro de Recebedoria de Ren
 
-**Art. 29** - Fica incluido no Quadro Suplementar do Estado, Anexo nº7,
+**Art. 2º** - Fica incluido no Quadro Suplementar do Estado, Anexo nº7,
 
-**Art. 39** - É fixado em 10 (dez) o número de cargos de Técnico Auxili
+**Art. 3º** - É fixado em 10 (dez) o número de cargos de Técnico Auxili
 
-**Art. 49** - Revogadas as disposições em contrário, a presente Lei en
+**Art. 4º** - Revogadas as disposições em contrário, a presente Lei en
 
 ESTADO DO PRALD Lein. 1 23 de 10 de Maio de 1974
 
 No uso de suas atribuições legais, com fundamento no Ato Institucional n° 8, de 02.04.69, e Resolução n° 122, de 22.03.74, da Assembléia Legislativa do
 
-**Art. 19** - Fica criado o cargo de Tesoureiro de Recebedoria de Ren das, Padrão IX, no Quadro de Pessoal da Recebedoria de Rendas de Teresina
+**Art. 1º** - Fica criado o cargo de Tesoureiro de Recebedoria de Ren das, Padrão IX, no Quadro de Pessoal da Recebedoria de Rendas de Teresina
 
-**Art. 29** - Fica incluido no Quadro Suplementar do Estado, Anexo nº3, da Lei n° 2990, de 05.11.69, o cargo de Encarregado do Museu e Arquivo da Ca
+**Art. 2º** - Fica incluido no Quadro Suplementar do Estado, Anexo nº3, da Lei n° 2990, de 05.11.69, o cargo de Encarregado do Museu e Arquivo da Ca
 
-**Art. 39** - É fixado em 10 (dez) o número de cargos de Técnico Auxili
+**Art. 3º** - É fixado em 10 (dez) o número de cargos de Técnico Auxili
 
-**Art. 49** - Revogadas as disposições em contrário, a presente Lei en trâra em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DO PIAUI, em Teresina, 10 de MaiO
+**Art. 4º** - Revogadas as disposições em contrário, a presente Lei en trâra em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DO PIAUI, em Teresina, 10 de MaiO
 
-**Art. 19** - Fica criado o cargo de Tesoureiro de Recebedoria de Ren
+**Art. 1º** - Fica criado o cargo de Tesoureiro de Recebedoria de Ren
 
-**Art. 29** - Fica incluido no Quadro Suplementar do Estado, Anexo nº7,
+**Art. 2º** - Fica incluido no Quadro Suplementar do Estado, Anexo nº7,
 
-**Art. 39** - É fixado em 10 (dez) o número de cargos de Técnico Auxili
+**Art. 3º** - É fixado em 10 (dez) o número de cargos de Técnico Auxili
 
-**Art. 49** - Revogadas as disposições em contrário, a presente Lei en
+**Art. 4º** - Revogadas as disposições em contrário, a presente Lei en

@@ -21,8 +21,8 @@ LEI N.º 3.684 , de 20 de de 19 71 dezembro Reconhece de utilidade pública a Ca
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica reconhecida de utilidade pública a Ca sa do Estudante de Catolé do Rocha, dêste Estado.
+**Art. 1º** - Fica reconhecida de utilidade pública a Ca sa do Estudante de Catolé do Rocha, dêste Estado.
 
-**Art. 22** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Peg soa, 20 de dezembro de 1971; 83º da Proclamação da República.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Peg soa, 20 de dezembro de 1971; 83º da Proclamação da República.
 
 23//2

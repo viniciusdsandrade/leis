@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 456, de 29 de dezembro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 LEI NQ 456 , DE 29 DE DEZEMBRO DE 1992
@@ -21,11 +23,11 @@ Declara de Utilida.de Pública a Associação Beneficiente Casa de Saúde Santa 
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-Art. 1Q - Fica declarada de Utilidade Pública a Associação Beneficiente Casa de Saúde Santa Marceli^ na Obras Sociais, com sede na cidade de Porto Velho.
+Art. 1º - Fica declarada de Utilidade Pública a Associação Beneficiente Casa de Saúde Santa Marceli^ na Obras Sociais, com sede na cidade de Porto Velho.
 
 **Art. 2°** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revoga-se as disposições em contrário.
+Art. 3º - Revoga-se as disposições em contrário.
 
 Palácio do Governo do Estado de Rondo nia, em 29 de dezembro de 1992, 1049 da República.
 

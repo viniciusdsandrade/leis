@@ -21,8 +21,8 @@ LEI N.° 4.640ą de 19 84 outubro Que Institue o Dia ll de Setembro como o dia E
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica instituído o dia 11 de Setembro como o dia Estadual do Leonismo, como uma homenagem ao Lions Paraibano, que relevantes serviços tem prestado a educação e a filantropia em nosso Estado.
+**Art. 1º** - Fica instituído o dia 11 de Setembro como o dia Estadual do Leonismo, como uma homenagem ao Lions Paraibano, que relevantes serviços tem prestado a educação e a filantropia em nosso Estado.
 
-**Art. 28** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 23 de outubro de 1984; 968 da Proclamação da República. WILSON LEITE BRAGA GOVERNADOR Severino Judivan Cabral de Souza Secretário do Interior e Justiça
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 23 de outubro de 1984; 968 da Proclamação da República. WILSON LEITE BRAGA GOVERNADOR Severino Judivan Cabral de Souza Secretário do Interior e Justiça
 
 PUBLICADO NO D. OFICIAL ~ DESTA DATA Em S21/ \_\_/ 19\_|=

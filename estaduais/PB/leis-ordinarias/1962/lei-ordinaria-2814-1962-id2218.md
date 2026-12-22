@@ -19,11 +19,11 @@ GOVÊRNO DA PARAIBA LEl N.° 2,814 , de 15 de fevereiro de 19 62 Autoriza o Gov�
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Govêrno do Estado autorizado a abrir o crédito especial de Cr$ 400.000,00 (quatrocentos mil cruzeiros) para construção de um Grupo Escolar, na povoação de Ser - taozinho, Município de Serra da Raiz.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir o crédito especial de Cr$ 400.000,00 (quatrocentos mil cruzeiros) para construção de um Grupo Escolar, na povoação de Ser - taozinho, Município de Serra da Raiz.
 
-**Art. 22** - Fica, igualmente, o Govêrno do Estado au torizado a abrir o crédito especial necessário, para ocorrer às despesas decorrentes desta Lei.
+**Art. 2º** - Fica, igualmente, o Govêrno do Estado au torizado a abrir o crédito especial necessário, para ocorrer às despesas decorrentes desta Lei.
 
-**Art. 39** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João Pessoa, 15 de fevereiro de 19621 732 da Proelapação da República.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João Pessoa, 15 de fevereiro de 19621 732 da Proelapação da República.
 
 PUBLICADO NO D.O. Em 16/ 2
 

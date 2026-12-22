@@ -123,7 +123,7 @@ w
 
 '"
 
-**Art. 30** Esta Lei entra em vigor na data de sua publicação, produzindo efeitos a panir de 10 de janeiro de 2013.
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação, produzindo efeitos a panir de 10 de janeiro de 2013.
 
 ri PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em J-o Pessoa, 19 de Proclamação da ep lica. '. setembro d 012; 1240 da
 

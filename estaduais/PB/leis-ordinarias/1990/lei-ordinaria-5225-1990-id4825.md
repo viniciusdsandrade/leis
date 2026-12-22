@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica reconhecida de Utilidade Pública, a FUNDAÇÃO JOTA CAVALCANTI DO TRABALHO E ASSIST~NCIA SOCIAL, no Município de São José de Piranhas, e dá outras providências.
 
-Art. 2Q - Esta Lei entra em vigor na data da sua publicação, revogadas as disposições em contrário.
+Art. 2º - Esta Lei entra em vigor na data da sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 17 de janeiro de 1990; l02Q da Proclamação da República.
 

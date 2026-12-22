@@ -21,6 +21,6 @@ LEI N.° 3.874 , de 28 de dezembro Reçonhece de utilidade públi ca e dá outra
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber qua o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de utilidade pública , a "Associação Universitária de Viraúna".
+**Art. 1º** - Fica reconhecida de utilidade pública , a "Associação Universitária de Viraúna".
 
 **Art. 2º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 28 de dezembro de 1976, 889 da Proclamação da República• 23 chan S

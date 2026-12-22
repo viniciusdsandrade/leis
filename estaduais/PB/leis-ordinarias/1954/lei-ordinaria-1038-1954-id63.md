@@ -21,8 +21,8 @@ LEI N. 1.038 de 2 de abr11 de 1954. Autoriza o Governo do Estado a doar terreno.
 
 O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a presente Lei?
 
-**Art. 18** - Fica o Governo do Estado autorizado a doar ao Banco de Leite Humano de Cruz das Armas um terreno com 15 metros de frente por 60 metros de fundo, anexo ao Centro de Puericultura de Cruz das Armas, onde foi construído o Pavilhão do referido Banco.
+**Art. 1º** - Fica o Governo do Estado autorizado a doar ao Banco de Leite Humano de Cruz das Armas um terreno com 15 metros de frente por 60 metros de fundo, anexo ao Centro de Puericultura de Cruz das Armas, onde foi construído o Pavilhão do referido Banco.
 
-**Art. 22** - Esta Lei entrara em vigor na dada da sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, João Pessoa, em 2 de abril de 1954; 65º da Proclamação da Republica. Sutano tinha ol.
+**Art. 2º** - Esta Lei entrara em vigor na dada da sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, João Pessoa, em 2 de abril de 1954; 65º da Proclamação da Republica. Sutano tinha ol.
 
 Publicada no DIÁRIO OFICIAL desta data. GABINETF CIVIL, 6 de abr11 de 1954 E SECAMARIO DE GOVERNO

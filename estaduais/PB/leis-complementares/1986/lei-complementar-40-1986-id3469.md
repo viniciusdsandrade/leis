@@ -21,7 +21,7 @@ LEI COMPLEMENTAR N° 40, DE 11 DE JULHO DE 1986. Altera a tabela do cálculo da 
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO DO ESTADO DECRETA E PROMULGA A SEGUINTE LEI COMPLEMENTAR:
 
-**Art. 19** - A tabela de cálculo da remuneração do Prefei to e Vice-Prefeito de que trata o Art. 61 e 62 e seus parágrafos da Lei Complementar 26 de 4.12.81 (Lei Organica dos Municípios ) modificada pela Lei Complementar no 32 de 27.06.84 passa a vigo rar com a seguinte redação:
+**Art. 1º** - A tabela de cálculo da remuneração do Prefei to e Vice-Prefeito de que trata o Art. 61 e 62 e seus parágrafos da Lei Complementar 26 de 4.12.81 (Lei Organica dos Municípios ) modificada pela Lei Complementar no 32 de 27.06.84 passa a vigo rar com a seguinte redação:
 
 I - Nos Municípios de população inferior a cinco mil habitantes, 25% (vinte e cinco por cento).
 

@@ -25,8 +25,8 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - A Aldeia S.0.S. da Paraíba - fundada em 11 de março de 1982, com Estatutos publicados no "Diário Oficial" de 16 de março de 1982, e reconhecida de utilidade pública através da Lei nº 3.617, de 17.04.1982, da Câmara Municipal de João Pessoa - propõe -se a adotar crianças abandonadas, para uma vida mais humana, em ambi ente familiar.
 
-**Art. 32** - A Superintendência de Obras de Planejamento do Estado tomará as medidas necessárias à concretização deste ato.
+**Art. 3º** - A Superintendência de Obras de Planejamento do Estado tomará as medidas necessárias à concretização deste ato.
 
-**Art. 42** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 1l de julho de 1982; 942 da Proclamação da República. : Clóvis Bezerra Cavalcanti ) GOVERRADOR FOR E JUSTIÇA DO INTE
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 1l de julho de 1982; 942 da Proclamação da República. : Clóvis Bezerra Cavalcanti ) GOVERRADOR FOR E JUSTIÇA DO INTE
 
 PUBLICADO NO D. OFICIAL DESTA DATA - 71 julha / 1283 suleid

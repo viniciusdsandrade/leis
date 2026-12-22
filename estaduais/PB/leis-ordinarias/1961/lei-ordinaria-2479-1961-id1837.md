@@ -21,10 +21,10 @@ LEI N. 2.479 da 23 de outubro de 19 61 Autoriza o Govêrno do Estado a abrir cr�
 
 O Governador do Estado da Paraíba: Faço saber que o Poder legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a abrir o crédito especial de Crê 800.000,00 (oitocentos mil cruzeiros), destinado a auxiliar a construção do prédio onde funcionará o Forum do município de Piancó.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir o crédito especial de Crê 800.000,00 (oitocentos mil cruzeiros), destinado a auxiliar a construção do prédio onde funcionará o Forum do município de Piancó.
 
-**Art. 22** - O crédito a que se refere o artigo anterior terá a vigência en dois (2) exercícios.
+**Art. 2º** - O crédito a que se refere o artigo anterior terá a vigência en dois (2) exercícios.
 
-**Art. 39** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições en contrário. Palácio do Govêrno do Estado da Paraíbo, em João Peg- soa, 23 de outubro de 1961; 72º da Proclamação da República.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições en contrário. Palácio do Govêrno do Estado da Paraíbo, em João Peg- soa, 23 de outubro de 1961; 72º da Proclamação da República.
 
 PCOL Im 98 10 01

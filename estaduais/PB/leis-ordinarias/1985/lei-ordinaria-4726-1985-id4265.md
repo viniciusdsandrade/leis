@@ -23,11 +23,11 @@ Lei n° 4.624, de 31.08.84, e da outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - O artigo 38, da Lei n° 4.624, de 31 de agos to de 1984, passa a ter a seguinte redação: "Art. 39 - Para garantia de financiamento, de que tra ta esta Lei, fica autorizado o Poder Executivo a vincular as cotas-partes do FRN - Fundo Rodoviário Nacional, e/ou do ICM - Imposto Sobre Circulação de Mercadorias, e/ou do FPE - Fundo de Participação dos Estados, obri gando-se a consignar em seu orçamento, durante a vigência do contrato, re cursos necessários à amortização do principal e encargos".
+**Art. 1º** - O artigo 38, da Lei n° 4.624, de 31 de agos to de 1984, passa a ter a seguinte redação: "Art. 39 - Para garantia de financiamento, de que tra ta esta Lei, fica autorizado o Poder Executivo a vincular as cotas-partes do FRN - Fundo Rodoviário Nacional, e/ou do ICM - Imposto Sobre Circulação de Mercadorias, e/ou do FPE - Fundo de Participação dos Estados, obri gando-se a consignar em seu orçamento, durante a vigência do contrato, re cursos necessários à amortização do principal e encargos".
 
-**Art. 29** - Fica mantida a redação dos demais artigos da Lei n° 4.624.
+**Art. 2º** - Fica mantida a redação dos demais artigos da Lei n° 4.624.
 
-**Art. 39** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA Em João Pessoa, de setembro de 1985; 979 da Proclamação da República. WILSON LEITE BRAGA Governador Pedro Adelson Guedes dos Santos Secretário das Finanças
+**Art. 3º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA Em João Pessoa, de setembro de 1985; 979 da Proclamação da República. WILSON LEITE BRAGA Governador Pedro Adelson Guedes dos Santos Secretário das Finanças
 
 PUBLICADO NO D. OFICIAL DESTA DATA Im oối 09 / 1985 SECRETARIA DO GOVERNO Frikeite
 

@@ -21,9 +21,9 @@ LEI N.° 3.566 , de 29 de de 1969 janeiro Concede gratificação de nível unive
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - É concedida a partir de 19 de janeiro de 1969 grati ficação de nivel universitario correspondente a 25% sôbre os respectivos ní - veis de vencinentos aos Advogados de Ofício.
+**Art. 1º** - É concedida a partir de 19 de janeiro de 1969 grati ficação de nivel universitario correspondente a 25% sôbre os respectivos ní - veis de vencinentos aos Advogados de Ofício.
 
-**Art. 29** - Os servidores beneficiados por esta lei fican ex - cluidos da percepção do abono e vantagens concedidas pela iei no 3.555, de 09 de dezembro de 1968.
+**Art. 2º** - Os servidores beneficiados por esta lei fican ex - cluidos da percepção do abono e vantagens concedidas pela iei no 3.555, de 09 de dezembro de 1968.
 
 **Art. 39** - As despesas decorrentes desta lei correrão por conta das dotações orçamentárias próprias.
 

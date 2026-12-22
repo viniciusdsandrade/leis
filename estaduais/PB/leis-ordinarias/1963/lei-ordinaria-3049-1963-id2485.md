@@ -33,7 +33,7 @@ Lei, elaborará o Orçamento e expedirá Deoretoe-L.ia wa4-re ferea dUlll, da cA
 
 **Art. 3** 1 - As e1.ei9õel! para Prefeito, Vioe-Pre- feito e Vereadoras real1zar-oe-ão em data des1gnada palo Tribunal Regional Eleitoral, de ao~rdo com a LegiBlaoã o em Tigor. Pa~grQfo rtnioo - Seri de aete (7) o n4maro de Vereadores ~ CAmBra Munioipal do novo ~oípio.
 
-**Art. 40** \_ 1100 extinto o 8~~Com1el!ariado de Po1ícia do extinto Distrito de Bom Su oaaa o • oriado em aeu lu \_ gar, o Oomillsariado dll Políoia do munioípio ora oriado.
+**Art. 4º** \_ 1100 extinto o 8~~Com1el!ariado de Po1ícia do extinto Distrito de Bom Su oaaa o • oriado em aeu lu \_ gar, o Oomillsariado dll Políoia do munioípio ora oriado.
 
 Art. 5' - 110a criado o Oart6r1o do Registro OiT1l das PlloRoas ~atura i B di Bom Suc aes o, reopeitadoe oa direl ton do atual eerventudr10.
 

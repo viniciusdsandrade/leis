@@ -23,9 +23,9 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Poder Executivo autorizado a conceder um auxílio de 0$ 500.000,00 (quinhentos mil cruzeiros) ao Clu be Médico Campestre de Campina Grande para construção de sua sé de social.
 
-**Art. 22** - Fica, igualmente, o Govêrno do Estado auto rizado a abrir, pela Secretaria de Viação e Obras Públicas, o cré dito especial necessário ao cumprimento desta Lei.
+**Art. 2º** - Fica, igualmente, o Govêrno do Estado auto rizado a abrir, pela Secretaria de Viação e Obras Públicas, o cré dito especial necessário ao cumprimento desta Lei.
 
-**Art. 30** - Revogadas as disposições em contrário, esta
+**Art. 3º** - Revogadas as disposições em contrário, esta
 
 Lei entrará em vigor na data de sua publicação Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 5 de Dezembro de 1960, 72ª da Proclamação da República. Pe temai a funa
 

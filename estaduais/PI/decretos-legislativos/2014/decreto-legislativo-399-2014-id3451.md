@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 399, de 17 de dezembro de 2014
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 PU d ESTM)() SSEMBLEU LEG/SLAT/VA
 
 Dispoe sobre a atribuiciio de Titulo de Cidadiio Piauiense ao Pastor Antonio Rodrigue de Samana.
@@ -21,11 +23,11 @@ o )'RE tDE TE DA A E lBLElA LEG. LATrVA DO ESTADO DO PIA i Faco saber que 0 Pode
 
 DECRETO LEGI LA TIVO
 
-**Art. 10** Fica atribuido 0 Titulo de Cidadao Piauiense a Antonio Rodrigues de antana.
+**Art. 1º** Fica atribuido 0 Titulo de Cidadao Piauiense a Antonio Rodrigues de antana.
 
-**Art. 20** A entrega da honraria sera feita em essao olene da Assembleia Legislati a do Estado do Piaui.
+**Art. 2º** A entrega da honraria sera feita em essao olene da Assembleia Legislati a do Estado do Piaui.
 
-**Art. 30** Este Decreto Legislati 0 entra em vigor na data de sua publicacao.
+**Art. 3º** Este Decreto Legislati 0 entra em vigor na data de sua publicacao.
 
 PALACIO PETRONIO PORTELA, em Teresina (PI), ) 7 de dezembro de 2014.
 

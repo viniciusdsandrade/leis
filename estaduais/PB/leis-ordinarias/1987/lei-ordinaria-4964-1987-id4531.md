@@ -21,8 +21,8 @@ LEI N.º° 4.964 , de 01 de outubro Modifica o art. 20 da Lei Estadual nº 3.891
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO , no exercício do cargo de GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - 0 artigo 20 da Lei nº 3.891 de 29 de de zembro de 1976, que criou o Distrito Administrativo e Judiciário de Conceição de João Pereira, do município de Mamanguape, passará a ter a seguinte redação: "Art. 20 - É o Poder Executivo, autorizado a criar no Distrito ora instituído, um Cartório de Registro Civil de Nasci mentos e Óbitos, e bem assim, uma Sub-Delegacia de Polícia com os respectivos suplentes, na forma da Lei".
+**Art. 1º** - 0 artigo 20 da Lei nº 3.891 de 29 de de zembro de 1976, que criou o Distrito Administrativo e Judiciário de Conceição de João Pereira, do município de Mamanguape, passará a ter a seguinte redação: "Art. 20 - É o Poder Executivo, autorizado a criar no Distrito ora instituído, um Cartório de Registro Civil de Nasci mentos e Óbitos, e bem assim, uma Sub-Delegacia de Polícia com os respectivos suplentes, na forma da Lei".
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publicação, ficando revogadas as disposições em contrario. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 01 de outubro de 1987; 990 da Proclamação da República. JOSE FERNANDES DE LIM Presidente da Assembléia Le gislativa no exercício da Chefia do Poder Executivo Waldyr Lira dos Santos Lima Secretario do Interior e Justiça
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, ficando revogadas as disposições em contrario. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 01 de outubro de 1987; 990 da Proclamação da República. JOSE FERNANDES DE LIM Presidente da Assembléia Le gislativa no exercício da Chefia do Poder Executivo Waldyr Lira dos Santos Lima Secretario do Interior e Justiça
 
 PUBLICADO NO D. OFIAL DESTA DATA Em 021 10 / 19.87 SECRETARIA DO GOVERNO

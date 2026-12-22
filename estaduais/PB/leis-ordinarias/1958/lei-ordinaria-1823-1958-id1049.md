@@ -95,7 +95,7 @@ e) No nível "10" os titulares da classe "M".
 
 § 2e - Os cargos vagos do nível "7", criados por eg ta Lei, e os demais decorrentes do acesso que se verificar e m virtude das modificações sofridas pela presente serão preenchidos por concursopublico, organizado pelo Iribunal de Justiça.
 
-**Art. 62** - A atual carreira de Continuo passa a ser assim estruturada: 1 cargo de nível "5" 2 cargos de nivel "4".
+**Art. 6º** - A atual carreira de Continuo passa a ser assim estruturada: 1 cargo de nível "5" 2 cargos de nivel "4".
 
 **Parágrafo único** - Os titulares das classes "H"e "G" da atual carreira de Contínuo passam a integrar os níveis "5" e "", respectivamento.
 
@@ -105,9 +105,9 @@ DA PARAÍBA GOVÊRNO Sorvonte com a seguinte constituição: 1 cargo do nível "
 
 **Parágrafo único** - Os cargos da presente carreira se rão preenchidos mediante provas praticas realizadas por determi nação do Tribunal de Justiça.
 
-**Art. 80** - Ficam extintas as atuais funções gratificadas, símbolos FG-3 referentes às Chefias das Secções Administrativa e Judiciária, e criadas as seguintes funçõos gratificadas: Chefe da Secção Administrativa, simbolo FG-8 Chofo da Socção Judiciária, símbolo FG-8 chofe do Serviço Pessoal, simbolo FG-4 Choro do Serviço de Protocolo, símbolo FG-4 Chofe do Serviço de Orçamento e Material, símbolo FG-4 Chefe do Serviço de Distribuição, simbolo FG-4 Chefe do Serviço de Publicidade, símbolo FG-4 Chefe do Serviço de Registro de Acórdãos, símbolo - FG-4 Escreventes do 12, 28 e 32 Expedientes, símbolo FG- 5.
+**Art. 8º** - Ficam extintas as atuais funções gratificadas, símbolos FG-3 referentes às Chefias das Secções Administrativa e Judiciária, e criadas as seguintes funçõos gratificadas: Chefe da Secção Administrativa, simbolo FG-8 Chofo da Socção Judiciária, símbolo FG-8 chofe do Serviço Pessoal, simbolo FG-4 Choro do Serviço de Protocolo, símbolo FG-4 Chofe do Serviço de Orçamento e Material, símbolo FG-4 Chefe do Serviço de Distribuição, simbolo FG-4 Chefe do Serviço de Publicidade, símbolo FG-4 Chefe do Serviço de Registro de Acórdãos, símbolo - FG-4 Escreventes do 12, 28 e 32 Expedientes, símbolo FG- 5.
 
-**Art. 92** - As despêsas decorrentes da presente Le1, correrão à conta da VERBA PESSOAL consignada no Capítulo pró - prio da Secretaria do Tribunal de Justiça do Estado, no Orçamen to do Estado para o exercício de 1958.
+**Art. 9º** - As despêsas decorrentes da presente Le1, correrão à conta da VERBA PESSOAL consignada no Capítulo pró - prio da Secretaria do Tribunal de Justiça do Estado, no Orçamen to do Estado para o exercício de 1958.
 
 **Art. 10º** - Para ocorrer com as despésas decorrentes da presente Le1 no corrente exercício, fica o Govêrno do Estado autorizado a abrir crédito suplementar necessário.
 

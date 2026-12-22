@@ -21,8 +21,8 @@ LEI N.° 3.606 , de 3 dezembro de 19 69 de Reconhece de utilidade pública a As 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Reconhece de utilidade pública a "Associação dos Cronistas Esportivos da Paraiba - A.C.E.P.
+**Art. 1º** - Reconhece de utilidade pública a "Associação dos Cronistas Esportivos da Paraiba - A.C.E.P.
 
-**Art. 29** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 3 de de 1969; 810 da Proclamação da República. dezembro
+**Art. 2º** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 3 de de 1969; 810 da Proclamação da República. dezembro
 
 PUBLICADO NO D. OFICIAL DESTA DATA :1 6 / \_ 120 / 1969 Teresa Almeide

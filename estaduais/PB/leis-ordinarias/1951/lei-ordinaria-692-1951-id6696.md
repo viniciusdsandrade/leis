@@ -21,8 +21,8 @@ LEI Nº 692, de 211 ẠAbre credito para pagamento de pen sao.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica aberto, pela Secretaria das Finanças do Estado, o crédito especial de () 7 200,00 ( sete mil e duzentos cruzeiros) para pagamento de pensão a MARIA JOSE MONTEIRO e filhos menores, concedida pela Lei n° 580, de 16 de outubro de 1951.
+**Art. 1º** - Fica aberto, pela Secretaria das Finanças do Estado, o crédito especial de () 7 200,00 ( sete mil e duzentos cruzeiros) para pagamento de pensão a MARIA JOSE MONTEIRO e filhos menores, concedida pela Lei n° 580, de 16 de outubro de 1951.
 
-**Art. 22** - A presente Lei entrará em vigôr a partir de 19 de janeiro vindouro, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 24 de dezembro de 1951; 630 da Proclamação da República. as Fermes setimo
+**Art. 2º** - A presente Lei entrará em vigôr a partir de 19 de janeiro vindouro, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 24 de dezembro de 1951; 630 da Proclamação da República. as Fermes setimo
 
 Publicada no DIÁRIO OFICIAL desta data. SECHETARIA DO GOVERNO, 27-Dezembro-1951 SECIETANIO

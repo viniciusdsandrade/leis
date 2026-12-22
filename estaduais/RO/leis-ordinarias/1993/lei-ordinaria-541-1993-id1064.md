@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa 
 
 **Parágrafo único** - O reajuste do venci mento do servidor temporário, obedecerá aos mesmos índices e ocor rerá na mesma data do concedido aos funcionários do Quadro Perma nente do Pessoal Civil do Estado.
 
-**Art. 40** - Aos servidores temporários, aplicar-se-ão as normas concernentes aos deveres, proibições e re gime de responsabilidade, bem como as penalidades pescritas para
+**Art. 4º** - Aos servidores temporários, aplicar-se-ão as normas concernentes aos deveres, proibições e re gime de responsabilidade, bem como as penalidades pescritas para
 
 Pubicado no Diário Oficla! 1: 273220 Bia 03101 1194 ab elen 1000n
 
@@ -37,10 +37,10 @@ GOVERNO DO ESTADO DE RONDÔNIA 02. Gabinete do Governdor o funcionário público
 
 **Art. 5º** - É vedado o desvio de função do servidor contratado, inclusive a sua movimentação.
 
-**Art. 69** - As despesas com a execução desta Lei, correrão à conta das dotações orçamentárias próprias.
+**Art. 6º** - As despesas com a execução desta Lei, correrão à conta das dotações orçamentárias próprias.
 
 **Art. 7º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 80** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondo de 1993, 105º da República. 28 de nia, em dezembro OSWALDO PIANA FILHO Governador
+**Art. 8º** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondo de 1993, 105º da República. 28 de nia, em dezembro OSWALDO PIANA FILHO Governador
 
 Pub'icado no Offclar Diário do dia

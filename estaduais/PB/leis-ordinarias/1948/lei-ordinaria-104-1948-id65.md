@@ -21,7 +21,7 @@ LEI N. Autoriza a abertura de crédito especial de ---- 0$ 80.000,00.
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 18** - O Poder Executivo é autorizado a abrir o crédito de oitenta m11 cruzeiros (C$ 80.000,00), em caráter especial, como auxílio à Escola Profissional "Irineu Joffily", da cidade de Campina Grande, para conclusa o do prédio onde está instalada e aquisição do seu mobiliári 0 -
+**Art. 1º** - O Poder Executivo é autorizado a abrir o crédito de oitenta m11 cruzeiros (C$ 80.000,00), em caráter especial, como auxílio à Escola Profissional "Irineu Joffily", da cidade de Campina Grande, para conclusa o do prédio onde está instalada e aquisição do seu mobiliári 0 -
 
 **Art. 2°** - Revogam-se as disposições em contra rio. Palacio do Govêrno do Estado da Paraíba em João Pessoa, 3 de setembro de 1948; 60° da Proclamação da República. partitura lafs -CCI- PU-
 

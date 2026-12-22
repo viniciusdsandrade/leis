@@ -21,10 +21,10 @@ LEI N. 2.574 dz 8 de Novembro de 19 61 Autoriza • Govêrno do Estado a fazer d
 
 O Governador do Estado da Paraíba: F,90 saber que • Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica • Govêrne de Estado autorizade a doar à #OCIEDADE FEMININA DE INSTRUÇÃO E CARIDADE, um terreno lecalizado Na av. Castro Alves, nesta Capital, destinado à construção do edi fício-sede da Escola de Serviço Social da Paraíba.
+**Art. 1º** - Fica • Govêrne de Estado autorizade a doar à #OCIEDADE FEMININA DE INSTRUÇÃO E CARIDADE, um terreno lecalizado Na av. Castro Alves, nesta Capital, destinado à construção do edi fício-sede da Escola de Serviço Social da Paraíba.
 
-**Art. 22** - O terreno de que trata o artigo anterior, ane •a do terreno onde está edificado o Grupo Escolar "Isabel Maria aus Neves", mede 97 metros pela rua Newton Lacerda; 98 metres pela rua Castre Alves, 48 metros no lado que se limita con e mencie Inda Grupo Escolar e 98 metros de fundos, no limite com terreno ¿ • tropriedade da viúva e herdeiros de José Justino.
+**Art. 2º** - O terreno de que trata o artigo anterior, ane •a do terreno onde está edificado o Grupo Escolar "Isabel Maria aus Neves", mede 97 metros pela rua Newton Lacerda; 98 metres pela rua Castre Alves, 48 metros no lado que se limita con e mencie Inda Grupo Escolar e 98 metros de fundos, no limite com terreno ¿ • tropriedade da viúva e herdeiros de José Justino.
 
-**Art. 32** - O Estado da Paraíba poderá revegar a deaça• móvel de que trata a presente Lei, caso a construção do edifí mede da Escola de Serviço Social da Paraíba não venha a ser 1 Mada no prazo de um ano a contar da vigência desta Lei. em João Pessoa, Palácie do Gevêrno do Estado da Paraíba, de 1961; 72º da Proclamagão da Repúblida. • Novembro Xean
+**Art. 3º** - O Estado da Paraíba poderá revegar a deaça• móvel de que trata a presente Lei, caso a construção do edifí mede da Escola de Serviço Social da Paraíba não venha a ser 1 Mada no prazo de um ano a contar da vigência desta Lei. em João Pessoa, Palácie do Gevêrno do Estado da Paraíba, de 1961; 72º da Proclamagão da Repúblida. • Novembro Xean
 
 15 11

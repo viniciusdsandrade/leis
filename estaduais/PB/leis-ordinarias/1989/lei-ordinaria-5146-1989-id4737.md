@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica acrescida à Receita Estimada e a Despesa Fixada através da Lei nQ 5.119, de 14 de dezembro de 1988, a quantia de NCZ$ 552,764.900,00 (QUINHENTOS E CINQUENTA E DOIS MILHÕES, SETECENTOS E SESSENTA E QUATRO MIL E NOVECENTOS CRUZADOS NOVOS), proveniente do Excesso de Arrecadação dos recursos do Tesouro previsto para este exercício.
 
-Art. 2Q - A Receita Reestimada perfaz um total de NCZ$ 937.076.900,00 (NOVECENTOS E TRINTA E SETE MILHÕES, SETENTA E SEIS MIL E NOVECENTOS CRUZADOS NOVOS), e a Despesa em igual importância, apresentam os seguintes desdobra- mentas:
+Art. 2º - A Receita Reestimada perfaz um total de NCZ$ 937.076.900,00 (NOVECENTOS E TRINTA E SETE MILHÕES, SETENTA E SEIS MIL E NOVECENTOS CRUZADOS NOVOS), e a Despesa em igual importância, apresentam os seguintes desdobra- mentas:
 
 JllB LIC AD O NO D. OF ICIA L Lí: '.- , 0\T A. Em 0% / Ç/Q\_ \_\_ / 19\_?~ GAl lIN. ' ') COV ERN ADO R
 
@@ -77,13 +77,13 @@ Art. 4g - Ficam incorporados à presente Lei, os Créditos autorizados por Exces
 
 li GOVERNO 00 ESTAOO OA PARAISA
 
-Art. 6Q - Fica o Poder Executivo autorizado a abrir Créditos Suplementares no valor de NCZ$ 535.838.233,00 (QUINHENTOS E TRINTA E CINCO MILHÕES, OITOCENTOS E TRINTA E OITO MIL e DUZENTOS E TRINTA E TR~S CRUZADOS NOVOS), correspondente ao acrescimo considerado no Artigo3Q, desta Lei.
+Art. 6º - Fica o Poder Executivo autorizado a abrir Créditos Suplementares no valor de NCZ$ 535.838.233,00 (QUINHENTOS E TRINTA E CINCO MILHÕES, OITOCENTOS E TRINTA E OITO MIL e DUZENTOS E TRINTA E TR~S CRUZADOS NOVOS), correspondente ao acrescimo considerado no Artigo3Q, desta Lei.
 
-Art. 7Q - As demais condições e autorizações aprov~ das pela Lei nQ 5.119, de 14 de dezembro de 1988, permanecem inalteradas, levando em conta os acrescimos aprovados nesta Lei.
+Art. 7º - As demais condições e autorizações aprov~ das pela Lei nQ 5.119, de 14 de dezembro de 1988, permanecem inalteradas, levando em conta os acrescimos aprovados nesta Lei.
 
-Art. 8Q - Permanecem inalterados os valores relativos a Operações de Crédito e a Receita Própria (Recursos Diretamente Arrecadados), da Administração Direta Descentralizada e Indireta.
+Art. 8º - Permanecem inalterados os valores relativos a Operações de Crédito e a Receita Própria (Recursos Diretamente Arrecadados), da Administração Direta Descentralizada e Indireta.
 
-Art. 9Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 9º - Esta Lei entra em vigor na data de sua publicação.
 
 Palácio do Governo do Estado da Paraíba, em João Pessoa, 01 de junho de 1989; 101Q da Proclamação da República •
 

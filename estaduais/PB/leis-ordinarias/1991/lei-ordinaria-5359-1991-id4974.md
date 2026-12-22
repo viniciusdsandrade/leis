@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lO - O Conselho Estadual de Defesa dos Direitos da Criança e do Adolescente - CEDCA, se con stitui, nos termos do art. 248 da cons titui ção do Esta do da Para íba, no órgão normativo, deliberativo, controlador e fiscalizador das ações e políticas de atendimento à infância e à adolescência.
 
-Art. 2Q - O Conselho deverá assegurar o cumprimento dos dispositivos do Estatuto da Criança e do Adolescente.
+Art. 2º - O Conselho deverá assegurar o cumprimento dos dispositivos do Estatuto da Criança e do Adolescente.
 
-**Art. 30** - Ao Conselho Estadual de Defesa dos Direitos da Criança e do Adolescente compete:
+**Art. 3º** - Ao Conselho Estadual de Defesa dos Direitos da Criança e do Adolescente compete:
 
 I - formular a política estadual de atendime nto, promoção e defesa dos direitos da criança e do adolescente, de conformidade com os preceitos estabelecidos na Con stituição Federal, na Carta Estadual e no Estatuto da Criança e do Adolescente;
 
@@ -77,13 +77,13 @@ XI - apoiar, no campo de sua atuação, o dese aspectos sóciovolvimento de pesq
 
 -3-
 
-Art. 4Q - Fica assegurado o livre acesso a órgãos govern amenta is e não govern amenta is, dos membro s do Conselh o ou de qualqu er pessoa por ele devidam ente creden - ciada, com o fim de inspecionar delegacias, presídios, entidades de interação, entidades de abrigo e demais estabelecimentos onde possam encontrar-se crianças e adolescentes.
+Art. 4º - Fica assegurado o livre acesso a órgãos govern amenta is e não govern amenta is, dos membro s do Conselh o ou de qualqu er pessoa por ele devidam ente creden - ciada, com o fim de inspecionar delegacias, presídios, entidades de interação, entidades de abrigo e demais estabelecimentos onde possam encontrar-se crianças e adolescentes.
 
 Art. SQ - Serão colocados à disposição do Co~ selho os servidores públicos necessários ao seu funcionamento.
 
-Art. 6Q - As resoluções do Conselho só terão validade quando aprovadas pela maioria absoluta de seus membros e publicadas no D.iário Oficial do Estado.
+Art. 6º - As resoluções do Conselho só terão validade quando aprovadas pela maioria absoluta de seus membros e publicadas no D.iário Oficial do Estado.
 
-Art. 7Q - O Consel ho será compos to por 14 (quatorze) membros com mandato bienal, admitindo-se a recondução por igual período e será presidido por um membro eleito entre os conselheiros.
+Art. 7º - O Consel ho será compos to por 14 (quatorze) membros com mandato bienal, admitindo-se a recondução por igual período e será presidido por um membro eleito entre os conselheiros.
 
 § lQ - A composição de Conselho, guardada a paridade entre os representantes governamentais e nao governamentais, deverá obedecer:
 
@@ -107,11 +107,11 @@ SQ - No caso de renúncia, destituição § ou morte de qualquer Conselheiro das
 
 § 6Q - Por decisão do colegiado, a destituição de qualquer Conselheiro poderá ocorrer por infringênci a de dispositivos legais e/ou regimentais, bem como, por solicitação expressa de mais de 50% (cinquenta por cento) das entidades cadastradas na forma da presente Lei.
 
-Art. 8Q - O Conselho deverá exercer rigorosa fiscalização sobre a aplicação dos recursos de que trata o
+Art. 8º - O Conselho deverá exercer rigorosa fiscalização sobre a aplicação dos recursos de que trata o
 
 art. 248 da Constituição Estadual, bem como, sobre todos os outros que lhe forem destinados a zelar pela efetiva obser - vância das diretrizes estabelecidas no sobredito dispositivo constitucional.
 
-Art. 9Q - Os recursos financeiros destinados pelos poderes públicos, pelos contribuintes do imposto de renda ou, quaisquer outros meios legalmente permitidos, cons tituirão o Fundo para Infância e Adolescência (FIA), que sera administrado pelo Conselho nos termos da Lei nQ 8.069, de 13 de julho de 1990, que dispõe sobre o estatuto da Criança
+Art. 9º - Os recursos financeiros destinados pelos poderes públicos, pelos contribuintes do imposto de renda ou, quaisquer outros meios legalmente permitidos, cons tituirão o Fundo para Infância e Adolescência (FIA), que sera administrado pelo Conselho nos termos da Lei nQ 8.069, de 13 de julho de 1990, que dispõe sobre o estatuto da Criança
 
 ~ e do Adolescente.
 

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 322, de 17 de julho de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA
 
 GOVERNADORIA
@@ -23,9 +25,9 @@ Dispõe sobre a construção de embriões, e/ou, pré-moldados habitacionais, pa
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço sa ber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-Art. 1Q - Fica o Poder Executivo Estadual autorizado a construir embriões, e/ou, pré-moldados habitacionais, destinados a atender a população comprovadamente carente do Esta do.
+Art. 1º - Fica o Poder Executivo Estadual autorizado a construir embriões, e/ou, pré-moldados habitacionais, destinados a atender a população comprovadamente carente do Esta do.
 
-Art. 2Q - A captação de recursos, para exe cução desta Lei, ficará a critério do Poder Executivo Estadual.
+Art. 2º - A captação de recursos, para exe cução desta Lei, ficará a critério do Poder Executivo Estadual.
 
 **Parágrafo único** - À Companhia de Habitação Popular de Rondônia - COHAB, cumpre a execução do disposto nesta Lei.
 

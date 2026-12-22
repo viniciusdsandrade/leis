@@ -21,9 +21,9 @@ LEI N. 2.301,de 12 de 19 61 de Junho Autoriza o Govêrno do Estido a conceder pe
 
 O Governador do Estado da Paraíba: Faço saber que o Poder negislativo decreta e eu sucio no a seguinte Lei.
 
-**Art. 18** - Fica o Govêrno do Istado autorizado a conceder a Amanda Carvalho de Tolêdo e Abgail Carvalho de Tolêdo, fi- luas do ex-Desembargador Joaquim Mloy Vacco de Tolêdo, una pensão mensal de 0 5.000,00 (cinco mil cruzeiros) a cada un..
+**Art. 1º** - Fica o Govêrno do Istado autorizado a conceder a Amanda Carvalho de Tolêdo e Abgail Carvalho de Tolêdo, fi- luas do ex-Desembargador Joaquim Mloy Vacco de Tolêdo, una pensão mensal de 0 5.000,00 (cinco mil cruzeiros) a cada un..
 
-**Art. 28** - Fica, igualmente, o Govêrno do Estado autori zado a abrir o crédito especial necessário ao cumprinento desta sei, no presente exercício.
+**Art. 2º** - Fica, igualmente, o Govêrno do Estado autori zado a abrir o crédito especial necessário ao cumprinento desta sei, no presente exercício.
 
 **Art. 3º** - Ista Lei entrará em vigor na dita de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Istudo da Paraíba, en João Pessoa 12 de Junho de 1961; 728 da froclamação da Recública. x201
 

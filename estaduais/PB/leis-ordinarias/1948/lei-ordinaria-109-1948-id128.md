@@ -21,7 +21,7 @@ LEI N. 109 de 3 de SETEMBRO de 194 8 Autoriza a abertura de crédito especial.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 12** - Fica o Governo do Estado autorizado a abrir o crédito especial até a importância de tresent os m11 cruzeiros ($ 300.000,00), destinado à aquisição de veí culos automotores para os serviços estaduais.
+**Art. 1º** - Fica o Governo do Estado autorizado a abrir o crédito especial até a importância de tresent os m11 cruzeiros ($ 300.000,00), destinado à aquisição de veí culos automotores para os serviços estaduais.
 
 **Art. 2°** - Revogam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 3 de setembrò de 1948; 60° da Proclamação da República. 20ки Pacito Guionanna justare Thi tendim e As - CCT -
 

@@ -23,14 +23,14 @@ parágrafo único da Seção III, Capítulo II, Título III do Livro II da Lei C
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Os artigos da Seção III, Capítulo II, Título III do Livro II da Lei Complementar nº 28, de 06 de julho de 1982 pas sam a ter a seguinte redação: "Art. 103 - Ao Procurador Geral de Justiça, ao Corregedor Geral do Ministério Público, aos Corregedores Auxiliares, ao se cretário da Procuradoria Geral de Justiça e aos Promotores de Justiça no desempenho das funções de Assessor do Gabinete do Procurador Geral será atribuída, por lei, gratificação de representação, sem prejuízo das vantagens auferidas em igualdade com os demais membros do Ministério PúblicoồẠỊi "Art. 104 - A Lei fixará o percentual da gratificação referida no artigo anterior na seguinte ordem decrescente: Procurador Geral de Justiça, Corregedor Geral do Ministério Público e Secretário da Procuradoria Geral de Justiça, Corregedores Auxiliares e Promotores de Justiça Assessores do Gabinete do Procurador Geral".
+**Art. 1º** - Os artigos da Seção III, Capítulo II, Título III do Livro II da Lei Complementar nº 28, de 06 de julho de 1982 pas sam a ter a seguinte redação: "Art. 103 - Ao Procurador Geral de Justiça, ao Corregedor Geral do Ministério Público, aos Corregedores Auxiliares, ao se cretário da Procuradoria Geral de Justiça e aos Promotores de Justiça no desempenho das funções de Assessor do Gabinete do Procurador Geral será atribuída, por lei, gratificação de representação, sem prejuízo das vantagens auferidas em igualdade com os demais membros do Ministério PúblicoồẠỊi "Art. 104 - A Lei fixará o percentual da gratificação referida no artigo anterior na seguinte ordem decrescente: Procurador Geral de Justiça, Corregedor Geral do Ministério Público e Secretário da Procuradoria Geral de Justiça, Corregedores Auxiliares e Promotores de Justiça Assessores do Gabinete do Procurador Geral".
 
-**Art. 20** - Fica suprimido da Seção III, Capítulo II, Tí tulo III do Livro II da Lei Complementar nº 28, de 06 de julho de 1982, o parágrafo único do Art. 103. /nvs
+**Art. 2º** - Fica suprimido da Seção III, Capítulo II, Tí tulo III do Livro II da Lei Complementar nº 28, de 06 de julho de 1982, o parágrafo único do Art. 103. /nvs
 
 MUBLICADO NO D. OFICIAL DESTA DATA 301 0/ / 19.90 Em GABINETE CIVIL DO GOVERNADOR
 
 GOVERNO DO ESTADO DA PARAÍBA -2-
 
-**Art. 30** - Esta Lei entrará em vigor a partir de 10 de janeiro de 1990.
+**Art. 3º** - Esta Lei entrará em vigor a partir de 10 de janeiro de 1990.
 
-**Art. 49** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em de 1990; 1020 da Proclamação João Pessoa, 24 de janeiro da República. \_iLL TARCÍSIO DE MIRANDA BURITY GOVERNADOR José Morais de Souto Secretário da Justiça Levy Leite Secretário da Administração
+**Art. 4º** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em de 1990; 1020 da Proclamação João Pessoa, 24 de janeiro da República. \_iLL TARCÍSIO DE MIRANDA BURITY GOVERNADOR José Morais de Souto Secretário da Justiça Levy Leite Secretário da Administração

@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 CAPITULO I DAS DIRETRIZES GERAIS
 
-**Artigo 19** - Ficam estabelecidas, nos termos desta Lei, as diretrizes gerais para a elaboração dos orçamentos do Estado relativos ao exercício financeiro de 1991.
+**Artigo 1º** - Ficam estabelecidas, nos termos desta Lei, as diretrizes gerais para a elaboração dos orçamentos do Estado relativos ao exercício financeiro de 1991.
 
 **Artigo 29** - No projeto de Lei Orçamentária, as receitas e as despesas serão orçadas segundo os preços, e os índices relacionados com as variáveis respectivas, vigentes em junho de 1990.
 

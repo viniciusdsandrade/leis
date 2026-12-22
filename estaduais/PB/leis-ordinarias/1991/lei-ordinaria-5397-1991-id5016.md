@@ -23,13 +23,13 @@ Restaura a estrutur a do Gabinete jo Vice-Go vernador . e adota outras providên
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu Slnc10110 a se1?,u1nte Le1:
 
-**Art. 19** - O Gabinete do Vice-Go vernador , criado pela
+**Art. 1º** - O Gabinete do Vice-Go vernador , criado pela
 
 Lei nç 3.7q1, de 02 de iulho de 1975. com a finalida de de assesso rar e: assistir o Vice-Gov ernado:r do Estado no desempen ho de s11Bs atri-
 
 buições, fica organiza do na forma Oesta Lei.
 
-**Art. 29** - o Gabinete do Vice-Go vernador tem a se-
+**Art. 2º** - o Gabinete do Vice-Go vernador tem a se-
 
 guinte estrutu ra oraaniza ciona1:
 

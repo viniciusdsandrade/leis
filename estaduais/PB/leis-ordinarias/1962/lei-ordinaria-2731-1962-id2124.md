@@ -21,7 +21,7 @@ LEI N. 2.731 , de 2 de de 19 62 JANEIRO Autoriza o Govêrno do Estado a conceder
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo, decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a conceder uma pensão mensal de (r$3.000,00(três mil cruzeiros) a D. Maria do Carmo Oliveira, viúva do ex-carcereiro de Ita baiana, Germano Cordeiro de Araújo.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder uma pensão mensal de (r$3.000,00(três mil cruzeiros) a D. Maria do Carmo Oliveira, viúva do ex-carcereiro de Ita baiana, Germano Cordeiro de Araújo.
 
 **Art. 2º** - Fica ainda o Governo do Estado autori zado a abrir o crédito especial necessário para as despesas decorrentes da presente Lei.
 

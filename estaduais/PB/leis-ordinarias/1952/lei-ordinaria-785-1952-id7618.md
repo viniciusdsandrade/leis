@@ -21,7 +21,7 @@ LEI Nº 785 de 22 de setembro de 1952 Altera a Organização Judiciária do Esta
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica elevado de nove (9) para onze (11) o número de desembargadores do Tribunal de Justiça, em virtude de proposta dessa corte judiciária.
+**Art. 1º** - Fica elevado de nove (9) para onze (11) o número de desembargadores do Tribunal de Justiça, em virtude de proposta dessa corte judiciária.
 
 **Art. 2º** - O Tribunal funcionará como Tribunal Pleno, ou dividido em três Câmaras, designadas por ordem rumérica.
 

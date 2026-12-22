@@ -57,7 +57,7 @@ g) Centro de Artes Plásticas;
 
 h) Comissao Paraibars de Folclore.
 
-**Art. 49** - Para dirigir os serviços afétos à Divisão de Documentação e Cultura, fica criado, no Quadro Único do Esta do, o cargo de Diretor, padrão "N", de provimento em comissao, lotado na Sedretaria de Educação e Saúde.
+**Art. 4º** - Para dirigir os serviços afétos à Divisão de Documentação e Cultura, fica criado, no Quadro Único do Esta do, o cargo de Diretor, padrão "N", de provimento em comissao, lotado na Sedretaria de Educação e Saúde.
 
 **Art. 5º** - 0 pessoal necessario aos trabalhos da Divisão ora criada será conatituido de funcionários e extranumerários da Secretaria de Educaçao e Saúde, ou de outras Secretarias e servi - ços. postos à sua disposição.
 

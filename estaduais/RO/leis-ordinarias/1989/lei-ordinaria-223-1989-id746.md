@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 223, de 27 de janeiro de 1989
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÕN\A
 
 LEI N2 223, DE 27 DE JANEIRO DE 1989
@@ -237,7 +239,7 @@ r GOVERNO DO ESTADO DE RONDÔNIA "^
 
 DA BASE DE CÁLCULO
 
-Art. 8Q - A base de calculo do imposto é:
+Art. 8º - A base de calculo do imposto é:
 
 I - na hipótese do inciso I do artigo 32,
 
@@ -277,7 +279,7 @@ fl.8
 
 r GOVERNO DO ESTADO DE RONDÔNIA \
 
-**Art. 92** - Nas hipóteses dos incisos II e III do artigo 39 , a base de calculo do imposto é o valor da operação ou pres tação sobre o qual foi cobrado o imposto no Estado de origem e o im posto a recolher será o valor correspondente à diferença entre a aliquota interna e a interestadual.
+**Art. 9º** - Nas hipóteses dos incisos II e III do artigo 39 , a base de calculo do imposto é o valor da operação ou pres tação sobre o qual foi cobrado o imposto no Estado de origem e o im posto a recolher será o valor correspondente à diferença entre a aliquota interna e a interestadual.
 
 **Parágrafo único** - Quando a mercadoria entrar no
 

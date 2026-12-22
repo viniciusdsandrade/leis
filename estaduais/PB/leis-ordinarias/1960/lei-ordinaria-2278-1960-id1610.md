@@ -21,7 +21,7 @@ LEI N. 2.278 de 2 de Dezembro de 1960 Autoriza o Govêrno do Estado a suspender 
 
 **Art. 1º** - Fica o Govêrno do Estado autorizaão a sus pender, nos meses de (...VETADO) Dezembro do corrente exercício, com exceção dos relativos no prêmio de seguro, os descontos em fôlhas de pagamento de vencimentos dos servidores públicos esta duais, destinados ao Montepio do Estado da Paraíba.
 
-**Art. 29** - No mês de Janeiro de 1961, os referidos des contos serão restabelecidos, não podendo o Montepio do Estado da Paraíba cobrar sôbre os mesmos nenhuma majoração, inclusive pro veniente de juros de mora.
+**Art. 2º** - No mês de Janeiro de 1961, os referidos des contos serão restabelecidos, não podendo o Montepio do Estado da Paraíba cobrar sôbre os mesmos nenhuma majoração, inclusive pro veniente de juros de mora.
 
 **Art. 3º** - Esta Iei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Peg soa, 2 de Dezembro de 1960, 72º da Prociamação da República. Lima o miz
 

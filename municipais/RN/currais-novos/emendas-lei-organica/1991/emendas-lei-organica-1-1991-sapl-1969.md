@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.curraisnovos.rn.leg.br/norma/1969"
 fonte_texto: "https://sapl.curraisnovos.rn.leg.br/media/sapl/public/normajuridica/1991/1969/elo_001.1991.pdf"
 sha256_fonte: "39ec7d8988c7507cf05083f362b4c640034685eb89148000ca37e9875107da4d"
-sha256_texto: "942e85843079d15e433a14fe1ab78266298e918d8e79f20bfede3a574df44d2d"
+sha256_texto: "df2cbd07167ea97affb6fb8aec1d74550a9432baf439501be0bf2493c13069da"
 baixado_em: "2026-10-15"
 ---
 
@@ -27,7 +27,7 @@ O Presidente da Câmara Municipal de Currais Novos, Estado do Rio Gran de do Nor
 
 Emenda:
 
-**Art. 19** - O Conselho Municipal dos Direitos da Criança e do Adolescen te, a ser instituido na forma da Lei, objetiva a formulação e o controle da exe cução da política municipal de promoção, proteção e defesa dos direitos daCrian- ça e do Adolescente e será composto por 10 (dez) membros, sendo:
+**Art. 1º** - O Conselho Municipal dos Direitos da Criança e do Adolescen te, a ser instituido na forma da Lei, objetiva a formulação e o controle da exe cução da política municipal de promoção, proteção e defesa dos direitos daCrian- ça e do Adolescente e será composto por 10 (dez) membros, sendo:
 
 I - Cinco membros representando o municipio, indicados pelo Poder Exe cutivo: a. Gabinete do Prefeito; b. Secretaria Municipal de Saúde e Ação Comunitária; c. Secretaria Municipal de Educaçao e Cultura; d. Ol representante das instituiçoes que atuam junto a Criança e o A dolescente; e. Secretaria Municipal de Finanças.
 

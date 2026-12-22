@@ -21,8 +21,8 @@ LEI N.° 4.724 de 19 85 julho Reconhece de UTILIDADE PUBLICA e da ou tras provid
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de UTILIDADE PUBLICA a Associação de Proteção ã Maternidade e Assistência à Infância de São Sebastião de Lagoa de Roça.
+**Art. 1º** - Fica reconhecida de UTILIDADE PUBLICA a Associação de Proteção ã Maternidade e Assistência à Infância de São Sebastião de Lagoa de Roça.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publicação revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 23 de julho de 1985; 979 da Proclamação da Republica. мыс JOSE CARŁOS DA SILVA JONIOR GOVERNADOR, EM EXERCÍCIO Severino Judivan Cabral de Souza Secretārio do Interior e Justiça
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 23 de julho de 1985; 979 da Proclamação da Republica. мыс JOSE CARŁOS DA SILVA JONIOR GOVERNADOR, EM EXERCÍCIO Severino Judivan Cabral de Souza Secretārio do Interior e Justiça
 
 PUBIK CO NO D. OFIAL ¡':TA DATA 1m24/ 07 / 19 85 SECRETARIA DO GOVERNO

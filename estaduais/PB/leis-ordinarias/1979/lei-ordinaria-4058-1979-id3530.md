@@ -23,7 +23,7 @@ O Presidente de Assembléia Legislativa Paz sebas que o Poder Legialativo deste 
 
 **Art. 1°** - Fica ariada a Escola de 1° Gréu Estadual na cidado da São Vloente do Serido, neste Estado.
 
-**Art. 20** - A Secretaria de Educação de Estado adatará de no - cessárias providências, vicando ao cumprimento desta Lei.
+**Art. 2º** - A Secretaria de Educação de Estado adatará de no - cessárias providências, vicando ao cumprimento desta Lei.
 
 **Art. 3°** - Revogadas as disposiçãos em contrário, osta Lei en traré on vigor no data de sua publicaçõe. Pago de Assemblaia Logialatino do Estado de Paraiba, em João de 1878. Posa, 26 de nargo DE QUED LES
 

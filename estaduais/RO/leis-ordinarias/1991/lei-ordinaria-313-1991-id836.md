@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 313, de 25 de junho de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNADORIA
 
 LEI NQ 313 DE 25 DE JUNHO DE 1991.
@@ -47,9 +49,9 @@ r GOVERNADORIA 02
 
 troativo a 1Q de maio de 1991, os regentes de classe que se en contram efetivamente atuando em sala de aula pelo antigo regi me "hora-aula", respeitado o limite de acúmulo legal de carga horária".
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação, e será regulamentada pelo Poder Exe cutivo no prazo de 15 (quinze) dias.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação, e será regulamentada pelo Poder Exe cutivo no prazo de 15 (quinze) dias.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 Palácio do Governo do Estado de Ron dônia, em 25 de junho de 1991, 103Q da/República.
 

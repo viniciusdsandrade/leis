@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a segninte Lei:
 
-**Art. 10** Fica denominada de Joaquim Bento de Sousa (. Trecho da Rodovia PB-364, que interliga os Municípios de Igaracy e i\guiar à BR 361.
+**Art. 1º** Fica denominada de Joaquim Bento de Sousa (. Trecho da Rodovia PB-364, que interliga os Municípios de Igaracy e i\guiar à BR 361.
 
 **Art. 2** 0 Esta Lei entra em vIgor na data de sua rublicação.
 

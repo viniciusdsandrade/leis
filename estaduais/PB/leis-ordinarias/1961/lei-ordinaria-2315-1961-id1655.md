@@ -25,9 +25,9 @@ O Governador do Esfado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - E o Chefe do Executivo autorizado a subvencionar com C$ 50.000,00 (cinquenta mil cruzeiros) anuais a referi da entidade, ...(VETADO).
 
-**Art. 38** - ... (VETADO).
+**Art. 3º** - ... (VETADO).
 
-**Art. 40** - Revogadas as disposições em contrário, esta
+**Art. 4º** - Revogadas as disposições em contrário, esta
 
 Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 30 de junho de 1961; 72ºda Proclamação da República. інші ea /SPP EDR
 

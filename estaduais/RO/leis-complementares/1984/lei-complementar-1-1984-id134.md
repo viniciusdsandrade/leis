@@ -17,9 +17,9 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR N° 1, DE 14 DE NOVEMBRO DE 1984. Dispõe sobre o Estatuto dos Funcionários Públicos Civis do Estado de Rondônia. RONDÔNIA A ASSEMBLEIA LEGISLATIVA DO ESTADO DE decreta e sanciono a seguinte lei: TITULO I DISPOSIÇÕES PRELIMINARES
 
-**Art. 19** A presente Lei Complementar estabelece o regime jurídico dos Funcionários Civis do Estado de Rondônia.
+**Art. 1º** A presente Lei Complementar estabelece o regime jurídico dos Funcionários Civis do Estado de Rondônia.
 
-**Art. 29** Para os efeitos deste Estatuto, define-se como funcionário público a pessoa legalmente investida em cargo público criado por lei, que percebe dos cofres estaduais ven cimentos ou remuneração pelos serviços prestados.
+**Art. 2º** Para os efeitos deste Estatuto, define-se como funcionário público a pessoa legalmente investida em cargo público criado por lei, que percebe dos cofres estaduais ven cimentos ou remuneração pelos serviços prestados.
 
 ### TÍTULO II CARGOS E DA FUNÇÃO GRATIFICADA DOS
 
@@ -33,11 +33,11 @@ LEI COMPLEMENTAR N° 1, DE 14 DE NOVEMBRO DE 1984. Dispõe sobre o Estatuto dos 
 
 Art. 5ọ É vedado a atribuição, ao funcionário, de encargos ou serviços diferentes das tarefas próprias do seu car go, como tal definidas em lei ou regulamento, ressalvado a hipótese de readaptação por redução da capacidade física e deficiência de saude.
 
-**Art. 69** VE TA D O
+**Art. 6º** VE TA D O
 
 ##### Seção II Dos Cargos de Provimento Efetivo
 
-**Art. 79** Os cargos de provimento efetivo se dis
+**Art. 7º** Os cargos de provimento efetivo se dis
 
 suplemento 08 828 do 11328 | 5 185 Pubitedo Diário Cretal
 
@@ -45,11 +45,11 @@ põem em classes singulares ou séries de classes.
 
 **Parágrafo único** As classes e as séries de clas ses integram grupos ocupacionais, que se compõem em serviços.
 
-**Art. 89** A nomeação em caráter efetivo para car go público exige habilitação prévia em concurso público de provas ou de provas e títulos.
+**Art. 8º** A nomeação em caráter efetivo para car go público exige habilitação prévia em concurso público de provas ou de provas e títulos.
 
 ##### Seção III Dos Cargos de Provimento em Comissão
 
-**Art. 99** Os cargos de provimento em comissão se destinam a atender encargos de direção, de chefia, de consulta ou de assessoramento.
+**Art. 9º** Os cargos de provimento em comissão se destinam a atender encargos de direção, de chefia, de consulta ou de assessoramento.
 
 **§ 19** Os cargos em comissão são providos através de livre escolha do Chefe do Poder Executivo, pelo critério de con fiança pessoal, por pessoas que reúnam as condições necessárias investidura no serviço público e competência profissional.
 

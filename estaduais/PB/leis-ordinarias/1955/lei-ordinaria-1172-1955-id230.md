@@ -23,13 +23,13 @@ O Governador do Estado da Paraíba! Faço saber que o Poder Legislativo decreta 
 
 **Art. 1°** - Ficam criados no Quadro Permanente do Estado, incluidos na tabela de isolados de provimento efetivo, cinquenta e cinco (55) cargos de Orientador Educacional, com os vencimentos do padrão "G" e a lotação de seus ocupantes fixada na Secretaria de Educação e Saúde.
 
-**Art. 29** - Os cargos ora criados serão providos por professores diplomados, portadores de curso de especializa - ção ministrado por instituição técnico-pedagógica reconhecida pg l0 Estado.
+**Art. 2º** - Os cargos ora criados serão providos por professores diplomados, portadores de curso de especializa - ção ministrado por instituição técnico-pedagógica reconhecida pg l0 Estado.
 
 Art. 3ª - Ficam atribuidas ao Orientador Educacional, mensalmente, dez (10) diárias, na base estipulada pela
 
 Lei em vigor.
 
-**Art. 40** - As atribuições dos ocupantes dos car gos de Orientador Educacional serão definidos em regulamento, cons tante de Decreto do Chefe do Executivo.
+**Art. 4º** - As atribuições dos ocupantes dos car gos de Orientador Educacional serão definidos em regulamento, cons tante de Decreto do Chefe do Executivo.
 
 **Art. 5º** - Para atender às despesas necessárias à execução da presente Lei, fica aberto, no corrente exercício, o
 

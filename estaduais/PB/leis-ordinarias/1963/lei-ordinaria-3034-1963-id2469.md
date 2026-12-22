@@ -21,10 +21,10 @@ LEI N° 3.034 , de 7 de de 19 63 MAIO Autoriza o Govêrno do Estado a alienar im
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a alienar o terreno, situado na rua Aderbal Piragibe, nesta cidade, medindo 787,50 mº, sondo quinze metros e setenta e cinco centimetros (15,75m) por cinquenta metros (50m) de fundos, pertencente ao pa - trimônio do Estado, ora sob a guarda da Secretaria de Educação e Cultura, na área onde se acha localizado o Grupo Escolar D. Pedro II.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a alienar o terreno, situado na rua Aderbal Piragibe, nesta cidade, medindo 787,50 mº, sondo quinze metros e setenta e cinco centimetros (15,75m) por cinquenta metros (50m) de fundos, pertencente ao pa - trimônio do Estado, ora sob a guarda da Secretaria de Educação e Cultura, na área onde se acha localizado o Grupo Escolar D. Pedro II.
 
 **Parágrafo único** - A alienação a que se refere êste artigo far-se-á, nos têrmos dos arts. 217, alínea a e 218, do De - creto-Lei nº 445, de 18 de Junho de 1943, mediante concorrência pú blica, através da Procuradoria do Domínio do Estado.
 
-**Art. 20** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 7 de Maio de 1963; 7/2 da Proclamação da República.
+**Art. 2º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 7 de Maio de 1963; 7/2 da Proclamação da República.
 
 PUBLICADO NO D. OFICIAL DESTA DATA

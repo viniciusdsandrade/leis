@@ -21,9 +21,9 @@ LEI N.° 3,604 , de 28 de de 19 69 novembro Autoriza a instituição da FUNDAÇ�
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - É o Poder Executivo autorizado a instituir a PUNDA - (SO HOSPITALAR GENERAL, EDSON RAMALHO (FUNGER), con o patrimórdo, finalidado • organização provistas nosta Lei • nos respectivos Estatutos, a soron aprovados por Decreto do Governador do Estado.
+**Art. 1º** - É o Poder Executivo autorizado a instituir a PUNDA - (SO HOSPITALAR GENERAL, EDSON RAMALHO (FUNGER), con o patrimórdo, finalidado • organização provistas nosta Lei • nos respectivos Estatutos, a soron aprovados por Decreto do Governador do Estado.
 
-**Art. 28** - A FUNGER terá sódo e fôro na cidado de João Pessoa , Capital do Estado da Paraíba, gozará do autononia financeira • administrativa , adquirirá personalidado jurídica a partir de inscrição dos seus atos constituti vos no registro civil das pessoas jurfticas e terá duração indeterminada, extin guindo-se apenas nos casos previatos em lei. Parágrafo ímico - O Estado sorá representado nos atos de insti tuição da FUNGER polo Secretário do Interior o Justiça.
+**Art. 2º** - A FUNGER terá sódo e fôro na cidado de João Pessoa , Capital do Estado da Paraíba, gozará do autononia financeira • administrativa , adquirirá personalidado jurídica a partir de inscrição dos seus atos constituti vos no registro civil das pessoas jurfticas e terá duração indeterminada, extin guindo-se apenas nos casos previatos em lei. Parágrafo ímico - O Estado sorá representado nos atos de insti tuição da FUNGER polo Secretário do Interior o Justiça.
 
 **Art. 3°** - A FUNGER tem cono objetivo essencial a prestação de assistência médico-hospitalar aos sorvidores civis o militares do Estado, con - tribuintes do Montepio do Estado da Paraíba (MEP) e seus dependentes, podendo , sem prejuízo daquele objetivo e con a finalidade de obter rondas para ampliar sous serviços, prestar assistência nédico-hospitalar en goral, inclusive a f1l1 ados aos organismos do previdéncia social.
 
@@ -35,7 +35,7 @@ TA DATA 1÷70 Z.D
 
 **§ 29** - A FUNGER podorá estendor seus serviços a todo o território do Estado da Paraíba, instalando e operando dependéncias hospitala - res complementares, nediante proposta do seu Conselho Deliborativo, aprovada pelo Governador do Estado.
 
-**Art. 48** - O patrimônio da FUNGER será constituído des
+**Art. 4º** - O patrimônio da FUNGER será constituído des
 
 I - bens nóveis o imóveis integrantes do Hospital da Polícia Militar do Estado, adquiridos pelo proprio Batado ou qualquer de suas an tarquias;
 
@@ -47,21 +47,21 @@ IV - bens noveis o inóveis, livres de ônus, transferidos eu caráter definitiv
 
 V - rendas líquidas derivadas dos serviços prestados • d a aplicação dos seus recursos.
 
-**Art. 58** - A FUNGER podera indiante autorização do seu Conag Lho Deliberativo e aprovação do Governador de /fetado, contrair emprestimos no país, o no exterior, respoitadas as formalidades logais.
+**Art. 5º** - A FUNGER podera indiante autorização do seu Conag Lho Deliberativo e aprovação do Governador de /fetado, contrair emprestimos no país, o no exterior, respoitadas as formalidades logais.
 
-**Art. 68** - Vedada a manutenção en Caixa de importáncia superior a 10 (des) salários níninos vigentos no Estado, os recursos financeiros da FUNGAR serão obrigatóriamente desentiada na Banco do Estado da Paraíba S/A (BEP) e movinentados modianto cheques nominativos, assinados pelo respec tiro Diretor Exocutivo e pelo encarregado dos seus serviços financeiros.
+**Art. 6º** - Vedada a manutenção en Caixa de importáncia superior a 10 (des) salários níninos vigentos no Estado, os recursos financeiros da FUNGAR serão obrigatóriamente desentiada na Banco do Estado da Paraíba S/A (BEP) e movinentados modianto cheques nominativos, assinados pelo respec tiro Diretor Exocutivo e pelo encarregado dos seus serviços financeiros.
 
 - 3-
 
 **Parágrafo único** - No caso de extinção da PUNGER, seu patri- nónio líquido reverterá ao Estado.
 
-**Art. 78** - O Governador do Batado designará comiasão para eg pecificar o avaliar os bens nóveis e inóveis que se transferem ao patrimônio da FUNGER, devendo o relatório da mencionada Comissão ser aprovado por Decre to • publicado no Diário Of1cial do Estado.
+**Art. 7º** - O Governador do Batado designará comiasão para eg pecificar o avaliar os bens nóveis e inóveis que se transferem ao patrimônio da FUNGER, devendo o relatório da mencionada Comissão ser aprovado por Decre to • publicado no Diário Of1cial do Estado.
 
-**Art. 88** - 1 FUNGER é declarada de utilidade pública e sous atos constitutivos o respectivas modificações, assim como seus bens, recei - tas, sorviços, direitos e operaçõos sorão isentas de quaisquer tributos esta dunis.
+**Art. 8º** - 1 FUNGER é declarada de utilidade pública e sous atos constitutivos o respectivas modificações, assim como seus bens, recei - tas, sorviços, direitos e operaçõos sorão isentas de quaisquer tributos esta dunis.
 
 **Parágrafo único** - As custas • emolumentos a que estivor su- joita a FUNGER en qualquer repartição do Istado, inclusive as subordinadas ao Foder Judiciário, serão redusidas de 80% (oitenta por cento).
 
-**Art. 98** - A FUNGER terá a seguinto estruture administretiva superior:
+**Art. 9º** - A FUNGER terá a seguinto estruture administretiva superior:
 
 I - Conselho Deliberativo;
 

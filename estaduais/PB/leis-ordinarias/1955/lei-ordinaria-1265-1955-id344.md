@@ -21,7 +21,7 @@ LEI N. 1.265, de 15 de setembro de 1955 Autoriza a abertura do crédito es pecia
 
 O Governador do Estado da Paraíba, Faço saber que o Poder legislativo decreta e eu san ciono a seruinte Lei:
 
-**Art. 10** - Fica o Poder Executivo autorizado a abrir, pela Secretaria que fôr própria, créditos especiais até .... 2.170.000,00 (dois milhões, cento e setenta m1]. cruzeiros), destina dos aos seguintes serviços:
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir, pela Secretaria que fôr própria, créditos especiais até .... 2.170.000,00 (dois milhões, cento e setenta m1]. cruzeiros), destina dos aos seguintes serviços:
 
 a) - Escola de Enfermagem da Paraiba ... @$ 1.000.000,00 Conclusao do edificic
 

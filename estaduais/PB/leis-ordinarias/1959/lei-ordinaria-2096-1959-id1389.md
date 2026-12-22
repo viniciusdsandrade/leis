@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Pago caber que o Poder Legislativo decreta e
 
 Art. 1e - Fica o Govêrno do Metade autorizado a subven cionar com a importância de 0$ 36.000,00 (trinta e seis mil cruzeivos) , o Artezanato "D. Adauto", de cidude de Areia.
 
-**Art. 29** - Pico, igualmente, outorizado o Chefe do Po - der Ixecutivo a abrir o crédito especial de igual importância.
+**Art. 2º** - Pico, igualmente, outorizado o Chefe do Po - der Ixecutivo a abrir o crédito especial de igual importância.
 
 Art. 3e - Ista Lei entrará em vigor na data de sua publicação, revogadas as disposições en contrário. lulúcio do Govôrno do Tetado de Peraíba, ca João Pes - soa, 8 de Taio de 1959; 719 da Proclamação de República. Se pau
 

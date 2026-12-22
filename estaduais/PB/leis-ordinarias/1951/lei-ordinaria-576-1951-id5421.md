@@ -21,10 +21,10 @@ LEI N.. de 19 51 Autoriza o Govêrno do Estado a fazer doaçao de terreno a Fund
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Govêrno do Estado autorizado a doar a "Fundação Napoleão Laureano" um terreno medindo 30 000 metros quadrados destinado à construção de um Hospital para Cancerosos.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a doar a "Fundação Napoleão Laureano" um terreno medindo 30 000 metros quadrados destinado à construção de um Hospital para Cancerosos.
 
-**Art. 22** - Para ocorrer as despesas necessá rias à efetivação da doação, é igualmente autorizado o Govêr no a abrir o crédito especial de () 450 000,00 {quatrocentos e cinquenta mil cruzeiros).
+**Art. 2º** - Para ocorrer as despesas necessá rias à efetivação da doação, é igualmente autorizado o Govêr no a abrir o crédito especial de () 450 000,00 {quatrocentos e cinquenta mil cruzeiros).
 
-**Art. 38** - O crédito autorizado pela presen te lei terá a vigência de dois exercícios, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 13 de outubro de 1951; 638 da Proclamação da República.
+**Art. 3º** - O crédito autorizado pela presen te lei terá a vigência de dois exercícios, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 13 de outubro de 1951; 638 da Proclamação da República.
 
 Publieado no DIÁRIO OFICIAL de 14 de corrente. SECRETARIA DO GOVÊRNO, 15-Outubre-1951

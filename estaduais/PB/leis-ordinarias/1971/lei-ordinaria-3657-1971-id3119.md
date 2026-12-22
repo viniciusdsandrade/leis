@@ -21,7 +21,7 @@ LEI N. 3.657 , de 24 de de 19 71 maio Autoriza o Poder Executivo a doar terreno 
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 18** - E o Poder Executivo autorizado a doar ter reno à União Federal. Parágrafo Unico - O terreno mencionado neste artigo está situado à Praça Venâncio Neiva, nesta Capital, medindo uma área total de 678,00 mº (seiscentos e setenta e oito metros quadrados), e se destina à construção do Edifício Séde das Repartições Fazendárias, sediadas neste Estado.
+**Art. 1º** - E o Poder Executivo autorizado a doar ter reno à União Federal. Parágrafo Unico - O terreno mencionado neste artigo está situado à Praça Venâncio Neiva, nesta Capital, medindo uma área total de 678,00 mº (seiscentos e setenta e oito metros quadrados), e se destina à construção do Edifício Séde das Repartições Fazendárias, sediadas neste Estado.
 
 **Art. 2º** - O imóvel de que trata esta Lei reverterá ao Patrimônio do Estado, caso não seja utilizado, para o fim indicado no § único do art. 18, da presente lei, dentro do prazo de 2 (dois) anos, contado a partir da ansinatura de escritura de doação.
 

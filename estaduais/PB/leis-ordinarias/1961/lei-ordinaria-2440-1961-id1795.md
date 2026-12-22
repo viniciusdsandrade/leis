@@ -21,10 +21,10 @@ LEI N. 7.440 de 12 de tutubro de 19 61 Autoriza o Govêrno do Estado a construir
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san ciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a cons truir un Pôsto Médico, na cidade de Ibiara.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a cons truir un Pôsto Médico, na cidade de Ibiara.
 
-**Art. 28** - Para fazer face as despesas decorrentes - da presente Lei, fica o Chefe do Executivo autorizado a abrir pela Secretaria de Viação e Obras Públicas, o crédito especial de ($ 150.000,00 (cento e cinquenta mi1 cruzeiros), com vigência em dois exercícios.
+**Art. 2º** - Para fazer face as despesas decorrentes - da presente Lei, fica o Chefe do Executivo autorizado a abrir pela Secretaria de Viação e Obras Públicas, o crédito especial de ($ 150.000,00 (cento e cinquenta mi1 cruzeiros), com vigência em dois exercícios.
 
-**Art. 32** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 12 de outubro de 1961; 729 da Proclamação de República. para
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 12 de outubro de 1961; 729 da Proclamação de República. para
 
 UBLICADO NO D.U Im.151 10

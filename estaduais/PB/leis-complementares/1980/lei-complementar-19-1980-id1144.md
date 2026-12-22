@@ -35,6 +35,6 @@ E.P. GABINETE DO GOVERNADOR de saúde, o Vereador fará jús ao recebimento inte
 
 trinta dias, para o término da sessão legislativa",
 
-**Art. 28** - Esta Lei Complementar entrarã em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa
+**Art. 2º** - Esta Lei Complementar entrarã em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa
 
 de junho de 1980, 928 da Proclamação da República. TARCÍSIO DE MIRANDA BURITY Ananias Pordeus Gadelha

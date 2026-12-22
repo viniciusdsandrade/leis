@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 39, de 25 de setembro de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 RESOLUçAo Nº 39
 
 Institui o estímulo a exoneração e rescisão voluntária de pessoal do Poder Legislativo do Estado de Rondônia, e dá outras providências.
@@ -63,9 +65,9 @@ as providências que se fizerem necessárias.
 
 Art~ 7Q - O servidor que se submeter as disposiçoes desta Resolução, não será readmitido neste Poder Legislativo, no prazo de 04(quatro) anos, contados da data do efetivo desligamento, ressalvadas as hipóteses da aprovaçao em • concurso público.
 
-Art. 8Q - Fica vedado o pedido de exoneraçao ou demissão voluntária, por procuração.
+Art. 8º - Fica vedado o pedido de exoneraçao ou demissão voluntária, por procuração.
 
-Art. 9Q - As disposições contidas nesta Resolução, terão a validade de 60 (sessenta) dias.
+Art. 9º - As disposições contidas nesta Resolução, terão a validade de 60 (sessenta) dias.
 
 **Art. 10** - As despesas decorrentes desta Resolução correrao por conta de dotação orçamentária própria.
 

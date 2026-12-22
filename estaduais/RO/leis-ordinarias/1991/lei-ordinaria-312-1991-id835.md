@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 312, de 20 de maio de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 <v .ü
 
 GOVERNADORIA
@@ -23,7 +25,7 @@ Autoriza a contratação de docen tes, em caráter excepcional, e dá outras pro
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-**Art. 10** - A contração de docentes, por tempo determinado, para atender a necessidade inadiável e têmpora ria de excepcional interesse público, será permitida na área da educação para professores de 1Q e 2Q Graus.
+**Art. 1º** - A contração de docentes, por tempo determinado, para atender a necessidade inadiável e têmpora ria de excepcional interesse público, será permitida na área da educação para professores de 1Q e 2Q Graus.
 
 **Parágrafo único** - Serão contratados pro fessores devidamente licenciados em suas respectivas áreas de atua ção, ficando proibida a contratação de professores leigos.
 
@@ -31,7 +33,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa 
 
 **Art. 3°** - A contratação deverá ter pu blicidade, constante de, no mínimo, as condições, o local e o pe ríodo de exercício do contratado, que, não excederá a prazo de 01 (um) ano, proibida sua renovação.
 
-Art. 4Q - Os vencimentos do servidor
+Art. 4º - Os vencimentos do servidor
 
 temporário terão por base o valor do nível de referência do cargo .correspondente à habilitação mínima exigida para o desempenho das atribuições que lhe forem cometidas.
 
@@ -47,15 +49,15 @@ Jr' • \*
 
 mento do servidor temporário, obedecerá aos mesmos índices e ocor rerá na mesma data do concedido aos funcionários do Quadro Perma nente do Pessoal Civil do Estado.
 
-**Art. 59** - Aos servidores temporários, aplicar-se-ão as normas concernentes aos deveres, proibições e re gime de responsabilidade, bem como, as penalidades prescritas pa ra o funcionário público civil do Estado.
+**Art. 5º** - Aos servidores temporários, aplicar-se-ão as normas concernentes aos deveres, proibições e re gime de responsabilidade, bem como, as penalidades prescritas pa ra o funcionário público civil do Estado.
 
-Art. 6Q - É vedado o desvio de função do servidor contratado, inclusive a sua movimentação.
+Art. 6º - É vedado o desvio de função do servidor contratado, inclusive a sua movimentação.
 
-**Art. 79** - O Poder Executivo abrirá con curso público de provas ou de provas e títulos, para suprir vagas no sistema educacional do Estado.
+**Art. 7º** - O Poder Executivo abrirá con curso público de provas ou de provas e títulos, para suprir vagas no sistema educacional do Estado.
 
 **Parágrafo único** - Os professores con tratados em caráter excepcional, serão inscritos "ex-officio".
 
-**Art. 89** - As despesas com execução des\_ ta Lei, correrão à conta das dotações orçamentárias próprias.
+**Art. 8º** - As despesas com execução des\_ ta Lei, correrão à conta das dotações orçamentárias próprias.
 
 **Art. 9°** - Esta Lei entra em vigor na data de sua publicação,
 

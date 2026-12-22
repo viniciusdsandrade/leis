@@ -21,6 +21,6 @@ LEI N.° 4.368 , de 18 de dezembro Reconhece de Utilidade Pública e dá outras 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de Utilidade Publica a ASSO CIAÇÃO DOS FUNCIONÁRIOS DA UNIVERSIDADE FEDERAL DA PARAIBA - ASUF-PO ; com séde no Centro de Vivência do Campus Universitário desta Capital.
+**Art. 1º** - Fica reconhecida de Utilidade Publica a ASSO CIAÇÃO DOS FUNCIONÁRIOS DA UNIVERSIDADE FEDERAL DA PARAIBA - ASUF-PO ; com séde no Centro de Vivência do Campus Universitário desta Capital.
 
-**Art. 22** - A presente Lei entrara en vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERIO DO ESTADO DA PARAIBA, em João Pes - de 1981; 93º da Proclamação da República. soa, 18 de dezembro (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETARIO DO INTERIOR E JUSTIÇA
+**Art. 2º** - A presente Lei entrara en vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERIO DO ESTADO DA PARAIBA, em João Pes - de 1981; 93º da Proclamação da República. soa, 18 de dezembro (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETARIO DO INTERIOR E JUSTIÇA

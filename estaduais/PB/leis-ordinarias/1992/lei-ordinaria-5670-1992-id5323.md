@@ -23,13 +23,13 @@ Autoriza o Poder Executivo a contratar financiamentos com a União para liquida�
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executivo do Estado da Paraíba autoriza do a contrata r financia mentos com a União, destina - dos à liquidação de compromissos originados de empréstimos obtidos, junto a credores estrangeiros, de responsabilidade da administração direta.
+**Art. 1º** - Fica o Poder Executivo do Estado da Paraíba autoriza do a contrata r financia mentos com a União, destina - dos à liquidação de compromissos originados de empréstimos obtidos, junto a credores estrangeiros, de responsabilidade da administração direta.
 
 **Parágrafo único** - Nos financiamentos de que trata este artigo - limitados aos valores da dívida externa vencida e vincenda - serão observadas as mesmas condições obtidas nos acordos de renegociação, firmados pela União com os credores estrangeiros.
 
-**Art. 29** - As operações de financiamento autorizadas por esta Lei serão garantidas pela cessão de créditos relativos às quotas próprias do Estado, a que se refere o art. 159, incisos I, alínea "a", e II, da Constituição Federal. Também poderão ser vinculadas aos financiamentos outras garantias de praxe.
+**Art. 2º** - As operações de financiamento autorizadas por esta Lei serão garantidas pela cessão de créditos relativos às quotas próprias do Estado, a que se refere o art. 159, incisos I, alínea "a", e II, da Constituição Federal. Também poderão ser vinculadas aos financiamentos outras garantias de praxe.
 
-**Art. 39** - O Poder Executivo do Estado fica também autoriza do a oferece r as garantia s referida s no artigo anterio r, aos financiamentos concedidos pela União, para liquidação das dividas vencidas e vincendas de responsabilidade de órgãos e entidades da administração indireta estadual, decorrentes de empréstimes obtidos junto a bancos estrangeiros.
+**Art. 3º** - O Poder Executivo do Estado fica também autoriza do a oferece r as garantia s referida s no artigo anterio r, aos financiamentos concedidos pela União, para liquidação das dividas vencidas e vincendas de responsabilidade de órgãos e entidades da administração indireta estadual, decorrentes de empréstimes obtidos junto a bancos estrangeiros.
 
 CAE/nvs
 
@@ -37,7 +37,7 @@ CAE/nvs
 
 -2-
 
-Art. 4Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 4º - Esta Lei entra em vigor na data de sua publicação.
 
 Art. SQ - Revogam-se as disposições em contrário.
 

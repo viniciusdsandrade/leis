@@ -21,7 +21,7 @@ LEI N.° 2.974 de 1962 dezembro , de 20 de Dispõe sôbre as comig sões devidas
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - As comissões devidas aos Despachantes Eg taduais, pela prestação dos serviços especificados no art. 1º, da Lei n° 326, de 12 de Janeiro de 1949, serão calculadas de a cordo com as tabelas seguintes: TABELA A Por despacho para o Exterior: 1) Despacho de valor comercial até a$ 500.000,00 0$ 500,00
+**Art. 1º** - As comissões devidas aos Despachantes Eg taduais, pela prestação dos serviços especificados no art. 1º, da Lei n° 326, de 12 de Janeiro de 1949, serão calculadas de a cordo com as tabelas seguintes: TABELA A Por despacho para o Exterior: 1) Despacho de valor comercial até a$ 500.000,00 0$ 500,00
 
 2) De valor de ($ 500.000,00 até 2.000.000,00 2.000,00 2.000.000,00 3) Despacho de valor superior a TABELA E cabotagem: Por despacho por 200,00 1) Despacho de valor comercial até C$ 100.000,00
 

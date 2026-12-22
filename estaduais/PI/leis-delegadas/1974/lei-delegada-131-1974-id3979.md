@@ -25,9 +25,9 @@ GOVERNADOR DO ESTADO DO PIAUI
 
 RAS QRO K ADIA K AE tatkoDe EE Etas 500 EX SS LICOGTS HCO0 EC 0 XOTE IXÍo e aa os e ra bao Eneias No uso de suas atribuições legais com fundamento no Ato Institucional nºe8, de 2 de abril de 1969 e Resolução nº 122, de 22.03.74, da Assembléia Legis lativa do Estado, faz promulgar a seguinte Lei Delegada:
 
-**Art. 19** - Fica alterado o Anexo nº IV da Lei Delegada nº 87, de 14.12.72, na forma constante do anexo a esta Lei Delegada.
+**Art. 1º** - Fica alterado o Anexo nº IV da Lei Delegada nº 87, de 14.12.72, na forma constante do anexo a esta Lei Delegada.
 
-**Art. 29** - Revogadas as disposições em contrário, a presente Lei De legada entrará em vigor na data de sua publicação.
+**Art. 2º** - Revogadas as disposições em contrário, a presente Lei De legada entrará em vigor na data de sua publicação.
 
 PALÁCIO DO GOVERNO DO ESTADO DO PIAUÍ, em Teresina, À de de 1974.
 
@@ -43,9 +43,9 @@ RX QXHLIOI AHLCKOANIAIE KODECISTAD TE ODE OX BIC SLICOTDO COLE O KONtIh a xa san
 
 No uso de suas atribuições legais com fundamento no Ato Institucional nºeg, de 2 de abril de 1969 e Resolução nº 122, de 22.03.74, da Assembléia Legis lativa do Estado, faz promulgar a seguinte Lei Delegada:
 
-**Art. 19** - Fica alterado o Anexo nº IV da Lei Delegada nº 87, de 14.12.72, na forma constante do anexo a esta Lei Delegada.
+**Art. 1º** - Fica alterado o Anexo nº IV da Lei Delegada nº 87, de 14.12.72, na forma constante do anexo a esta Lei Delegada.
 
-**Art. 29** - Revogadas as disposições em contrário, a presente Lei De legada entrará em vigor na data de sua publicação.
+**Art. 2º** - Revogadas as disposições em contrário, a presente Lei De legada entrará em vigor na data de sua publicação.
 
 PALÁCIO DO GOVERNO DO ESTADO DO PIAUÍ, em Teresina, AS de
 

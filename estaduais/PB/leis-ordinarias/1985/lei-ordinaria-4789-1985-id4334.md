@@ -21,7 +21,7 @@ LEI N.° 4.789 , de 10 de de 19 85 DEZEMBRO Denomina de Construtor João Ber nar
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica denominado de Construtor João Bernar do de Oliveira "João Caetano", a Ponte sobre o Riacho Salgado, no mu nicípio de Salgado de São Félix.
+**Art. 1º** - Fica denominado de Construtor João Bernar do de Oliveira "João Caetano", a Ponte sobre o Riacho Salgado, no mu nicípio de Salgado de São Félix.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pes soa, 10 de dezembro de 1985; 97º da Proclamação da República. JOSE CARLOS DA SILVA JUNIOR GOVERNADOR EM EXERCICIO Hermano Augusto de Almeida SECRETÁRIO DOS TRANSPORTES E OBRAS
 

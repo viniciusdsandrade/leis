@@ -19,10 +19,10 @@ GOVERNO DA PARAIBA LEl N.ª.422 de 12 de Outubro de 19 6] Autoriza o Govêrno do
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a conceder a D. Vitória Nina de Oliveira Torres, viúva de João Luiz Tor es, uma pensão mensal de (r$ 1.000,00 (hum mil cruzeiros).
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder a D. Vitória Nina de Oliveira Torres, viúva de João Luiz Tor es, uma pensão mensal de (r$ 1.000,00 (hum mil cruzeiros).
 
-**Art. 22** - E o Governador do Estado autorizado a abrir pela Secretaria das Finanças um crédito especial até c$ ....... 12.000,00 (doze mil cruzeiros), para atender à despesa desta Lei, no presente exercício.
+**Art. 2º** - E o Governador do Estado autorizado a abrir pela Secretaria das Finanças um crédito especial até c$ ....... 12.000,00 (doze mil cruzeiros), para atender à despesa desta Lei, no presente exercício.
 
-**Art. 39** - Esta Lei entrará em vigor, na data de sua publicação, revogadas as disposições em cintrário. Palácio do Govêrno do Estado da Paraíba, en Jbão Pes soa,12 de outubro de 1961; 72g da Proclamação da República. наше
+**Art. 3º** - Esta Lei entrará em vigor, na data de sua publicação, revogadas as disposições em cintrário. Palácio do Govêrno do Estado da Paraíba, en Jbão Pes soa,12 de outubro de 1961; 72g da Proclamação da República. наше
 
 PUBLICADO NO D.O. LESTA DATA Em 151 10 61 es

@@ -21,29 +21,29 @@ LEI N. 4.729 , de 16 de de 19 85 Autoriza a Instituição do Instituto Hospitala
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executivo autorizado a ins tituir uma entidade de direito civil, sem fins lucrativos, com se de e foro na cidade de João Pessoa, vinculada à Fundação de Saúde do Estado da Paraíba (FUSEP), com patrimônio próprio e personali dade jurídica de direito privado, nos termos da lei civil, denomi nada INSTITUTO HOSPITALAR GENERAL EDSON RAMALHO (IEDSON), cuja finalidade e organização são definidas nesta Lei.
+**Art. 1º** - Fica o Poder Executivo autorizado a ins tituir uma entidade de direito civil, sem fins lucrativos, com se de e foro na cidade de João Pessoa, vinculada à Fundação de Saúde do Estado da Paraíba (FUSEP), com patrimônio próprio e personali dade jurídica de direito privado, nos termos da lei civil, denomi nada INSTITUTO HOSPITALAR GENERAL EDSON RAMALHO (IEDSON), cuja finalidade e organização são definidas nesta Lei.
 
 Parágrafo Único - Para a constituição do patrimó nio da IEDSON os bens imóveis, e os móveis de toda natureza, inte grantes do Hospital General Edson Ramalho, ficam desvinculados do acervo patrimonial da Fundação de Saúde do Estado da Paraíba (FUSEP), revogado o inciso I do artigo 49 da Lei 3.663, de 24 de agosto de 1971.
 
-**Art. 29** - O IEDSON terá como finalidade essencial a prestação de assistência médico-hospitalar aos servidores ci vis e militares do Estado, e aos seus dependentes.
+**Art. 2º** - O IEDSON terá como finalidade essencial a prestação de assistência médico-hospitalar aos servidores ci vis e militares do Estado, e aos seus dependentes.
 
-**Art. 39** - O IEDION poderá celebrar acordos, convê nios e contratos com entidades públicas e privadas, com vistas a atingir os fins a que se destina.
+**Art. 3º** - O IEDION poderá celebrar acordos, convê nios e contratos com entidades públicas e privadas, com vistas a atingir os fins a que se destina.
 
 PUBLICADO NO D. OFICIAL DESTA DATA Im/t1 09/1985 SECRETAR): :( G V PNO
 
 2.
 
-**Art. 49** - O IEDSON gozara de autonomia financeira e administrativa, adquirira personalidade juridica a partir da ins crição dos seus atos constitutivos no Registro Civil das Pessoas Jurídicas (Lei n° 6.015/73, arts. 121 e 122), com os quais será apresentado o seu Estatuto e o Decreto que o houver aprovado e te rá duração indeterminada, podendo ser extinto, nos casos previstos em Lei (art. 21 do Código Civil).
+**Art. 4º** - O IEDSON gozara de autonomia financeira e administrativa, adquirira personalidade juridica a partir da ins crição dos seus atos constitutivos no Registro Civil das Pessoas Jurídicas (Lei n° 6.015/73, arts. 121 e 122), com os quais será apresentado o seu Estatuto e o Decreto que o houver aprovado e te rá duração indeterminada, podendo ser extinto, nos casos previstos em Lei (art. 21 do Código Civil).
 
 Parágrafo Único - Em caso de extinção os bens betado do IEDSON reverterão ao patrimônio da Fundação de Saúde do Estado da Paraiba (FUSEP)
 
-**Art. 59** - O Estado será representado, nos atos de instituição do IEDSON, pelo Secretário da Administração.
+**Art. 5º** - O Estado será representado, nos atos de instituição do IEDSON, pelo Secretário da Administração.
 
-**Art. 69** - A estrutura e o funcionamento do Institu to Hospitalar General Edson Ramalho reger-se-ão pelos seus Estatu tos, aprovados pelo Conselho Diretor, homologados pelo Governador do Estado e registrados conforme a lei civil.
+**Art. 6º** - A estrutura e o funcionamento do Institu to Hospitalar General Edson Ramalho reger-se-ão pelos seus Estatu tos, aprovados pelo Conselho Diretor, homologados pelo Governador do Estado e registrados conforme a lei civil.
 
-**Art. 79** - O Instituto Hospitalar General Edson Rama lho é declarado de utilidade pública, para os fins previstos lei, e seus atos constitutivos e respectivas modificações, bem co mo seus bens, receitas, serviços, operações e aquisições de quais quer direitos, serão isentos de tributos estaduais. Parágrafo Unico - Os emolumentos e as custas a que se sujeitar o IEDSON, para sua constituição e outros atos, serão reduzidos de oitenta por cento (80%).
+**Art. 7º** - O Instituto Hospitalar General Edson Rama lho é declarado de utilidade pública, para os fins previstos lei, e seus atos constitutivos e respectivas modificações, bem co mo seus bens, receitas, serviços, operações e aquisições de quais quer direitos, serão isentos de tributos estaduais. Parágrafo Unico - Os emolumentos e as custas a que se sujeitar o IEDSON, para sua constituição e outros atos, serão reduzidos de oitenta por cento (80%).
 
-**Art. 89** - Constituirão o patrimônio do IEDSON:
+**Art. 8º** - Constituirão o patrimônio do IEDSON:
 
 I - os bens imóveis e os móveis de qualquer na tureza que integram o patrimônio do atual Hospital General Edson Ramalho, em confor midade com o disposto no parágrafo único do artigo 10 desta Lei;
 
@@ -61,7 +61,7 @@ VI - outros recursos eventuais, não previstos acima.
 
 Parágrafo Único - O Governador do Estado designará comissão para especificar os bens referidos pelo inciso I deste ar tigo, os quais se transferem ao patrimônio do IEDSON, mediante re gistro procedido na forma da lei civil.
 
-**Art. 98** - As despesas iniciais, se necessárias à im plantação da entidade instituída por esta lei, correrão a conta de recursos do Hospital General Edson Ramalho.
+**Art. 9º** - As despesas iniciais, se necessárias à im plantação da entidade instituída por esta lei, correrão a conta de recursos do Hospital General Edson Ramalho.
 
 **Art. 10** - Os Estatutos do IEDSON, quando se fizer necessário, poderão ser alterados, além dos casos previstos nos ar tigos 28 do Código Civil Brasileiro.
 

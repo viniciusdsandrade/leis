@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 Art. 1e - Fica autorizado o Poder Executivo a doar ao Ministério da Guerra, destinada à construção do edifício-sódeda 23ª Circunscrição de Recrutamento (23ª C. R.), nesta Capital, a área de 1.282,50 metros quadrados, com as dimensões de 47,50mx27,00m, localizada no quarteirão a leste da Estação Ferroviária da R.FẠ., e ao sul da praça "Dr. Napoleão Laureano", pertencente ao Patrimônio do Estado, tendo como único vizinho, ao norte, o terreno d o próprio Ministério da Guerra, recentemente doado pelo Patrimônio da União, para o mesmo fim, tudo conforme planta anexada ao Processo CCG-0781/65.
 
-**Art. 29** - A presente Lei entrará em vigor na da ta de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 25 de Março de 1965; 77º da Proclamação da República.
+**Art. 2º** - A presente Lei entrará em vigor na da ta de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 25 de Março de 1965; 77º da Proclamação da República.
 
 PUBLICADO NO D. OFICIAL DESTA DATA
 

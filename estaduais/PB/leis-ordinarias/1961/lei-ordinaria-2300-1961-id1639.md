@@ -21,12 +21,12 @@ LEI N. 2.300, de 7 de Junho de 1961 Dispõe sôbra e prâneo, , de ver- cimentos
 
 O Governador do Estado da Paraíba: Pago seber que o Fodor Legialativo decreta e eu pronulgo a soguinte Lei:
 
-**Art. 19** - Fica elevado para ( Fadrao "Z-)" o atual cargo de Farmocéntico, Paûrão "Q", incluído na tabela de isolado de provimento efetivo, do Quadro Perenente do Istado, com a lotação do seu ocupante fixada no Deporturento de Saude.
+**Art. 1º** - Fica elevado para ( Fadrao "Z-)" o atual cargo de Farmocéntico, Paûrão "Q", incluído na tabela de isolado de provimento efetivo, do Quadro Perenente do Istado, com a lotação do seu ocupante fixada no Deporturento de Saude.
 
-**Art. 22** - O ocupante do cargo ora reestru- turedo não terá direito aos benefícios instituídos pelas Leis nº3. 1 856, de 13.9.1958 e 2 212, de 28.1.1960.
+**Art. 2º** - O ocupante do cargo ora reestru- turedo não terá direito aos benefícios instituídos pelas Leis nº3. 1 856, de 13.9.1958 e 2 212, de 28.1.1960.
 
-**Art. 39** - Para ocorrer à despesa con a exe cuçao da presente Lei, fico aberto, pela Secretaria de Saúde e Assistência Social, um crédito especial na importância de Cr$ 108.000,00 (cento e oito mil cruzeiros).
+**Art. 3º** - Para ocorrer à despesa con a exe cuçao da presente Lei, fico aberto, pela Secretaria de Saúde e Assistência Social, um crédito especial na importância de Cr$ 108.000,00 (cento e oito mil cruzeiros).
 
-**Art. 42** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições en contrário. Palacio do Governo do Betado de /Paraiba, em João Pessoa, 7 de 1961; 72º da Proclamaçao da de Junho República. Jeans яки
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições en contrário. Palacio do Governo do Betado de /Paraiba, em João Pessoa, 7 de 1961; 72º da Proclamaçao da de Junho República. Jeans яки
 
 PEN! 11 11/ 6

@@ -21,7 +21,7 @@ LEI N.° 4.508 , de 27 de setembro de 19 83 Autoriza criação de uma Escola Pro
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica o Poder Executivo autcrizado a criar uma Escola Profissionalizante, a nivel de 20 Grau, para atendimento do grande número de candidatos a cursos de profissionalização carentes de oportunidades nessa area do ensino público.
+**Art. 1º** - Fica o Poder Executivo autcrizado a criar uma Escola Profissionalizante, a nivel de 20 Grau, para atendimento do grande número de candidatos a cursos de profissionalização carentes de oportunidades nessa area do ensino público.
 
 **Art. 29** - 0 estabelecimento autorizado no art. acima devera funcionar no Município de Bayeux. considerando-se ser o mesmo ponto e polo de referência entre as zonas norte e sul da Grande João Pessoa.
 

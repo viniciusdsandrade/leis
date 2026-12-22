@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 9, de 30 de outubro de 1985
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 r GOVERNADORIA
 
 LEI COMPLEMENTAI hlQ 09,VE30vE OUTUBRO VE 19S5.
@@ -25,11 +27,11 @@ Cria o Grupo Ocupaclonal Tributação, Arrecadação e Plscall zação, código:
 
 ##### Seção I Vas Vlsposlçóes Prellmlnan.es
 
-Art. 1Q - Pica criado o Grupo Ocupaclo\_ nal Tributação, Arrecadação e fiscalização, código: TAP-100, no Pia no de Classificação de Cargos e Empregos, Instituído pela Lei Com plementar n°. 1, de 14 de dezembro de 1984.
+Art. 1º - Pica criado o Grupo Ocupaclo\_ nal Tributação, Arrecadação e fiscalização, código: TAP-100, no Pia no de Classificação de Cargos e Empregos, Instituído pela Lei Com plementar n°. 1, de 14 de dezembro de 1984.
 
 Art. 2.Q - 0 Grupo Ocupaclonal Tributação, Arrecadação e fiscalização, código: TAV-100, compreende categorias funcionais Integradas de classes constituídas de cargos de provlmen to efetivo a que são Inerentes as atividades de lançamento, arreca dação e fiscalização de tributos de competência do Estado.
 
-Art. 3Q - 0 Grupo Ocupaclonal Tributação, Arrecadação e fiscalização, código: TAP-100, e constituído pelas ca tegorlas funcionais:
+Art. 3º - 0 Grupo Ocupaclonal Tributação, Arrecadação e fiscalização, código: TAP-100, e constituído pelas ca tegorlas funcionais:
 
 - Agente de Arrecadação/; código :TAP-101-, ^. j W—
 
@@ -53,11 +55,11 @@ Lei Complementar.
 
 ##### Seção II Vo Ingresso
 
-**Art. 49** - 0 Ingresso nas categorias fiun clonals do Grupo Ocupaclonal Tributação, Arrecadação e Plscallza ção, código: TAP-100, dar-se-ã através de concurso público de pro vas ou de provas e títulos, na fiorma que dispuser o regulamento.
+**Art. 4º** - 0 Ingresso nas categorias fiun clonals do Grupo Ocupaclonal Tributação, Arrecadação e Plscallza ção, código: TAP-100, dar-se-ã através de concurso público de pro vas ou de provas e títulos, na fiorma que dispuser o regulamento.
 
 Art. 5<? - Ato do Chefie do Poder Executl vo disciplinará o Grupo Ocupaclonal Tributação, Arrecadação e Pisca llzação, código: TAP-100, dando as especificações das categorias funcionais.
 
-Art. 6Q - Lei Complementar defilnlrã o Es tatuto próprio do Grupo Ocupaclonal Tributação, Arrecadação e Pisca llzação, código: TAP-100.
+Art. 6º - Lei Complementar defilnlrã o Es tatuto próprio do Grupo Ocupaclonal Tributação, Arrecadação e Pisca llzação, código: TAP-100.
 
 #### CAPÍTULO II VO ENOUAVRAMENTO
 

@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica criada a Semaoa da Criaoça Desaparecida no Estado da Paraíba nos dias 25 a 31 de Março, que será realizada, aoualmente, de 25 a 31 de Março.
+**Art. 1º** Fica criada a Semaoa da Criaoça Desaparecida no Estado da Paraíba nos dias 25 a 31 de Março, que será realizada, aoualmente, de 25 a 31 de Março.
 
 **Art. 2°** Constarão na programação da Semaoa da Criança Desaparecida, audiências públicas, seminários, bem como a divulgação em todos os meios de comunicação de fotos recentes e locais onde as criaoças desapareceram.
 

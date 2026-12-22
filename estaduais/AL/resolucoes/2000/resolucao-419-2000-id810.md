@@ -21,6 +21,6 @@ DE agosto CONCEDE A DOUTORA NISE DA SILVEIRA A COMENDA TA- VARES BASTOS.
 
 O Presidente da ASSEMBLEIA LEGISLATIVA faz saber que o Poder Legislativo decreta e promulga a seguinte resolução:
 
-**Art. 19** - Fica concedida a Dra. Nise da Silveira a Comenda Tavares Bastos.
+**Art. 1º** - Fica concedida a Dra. Nise da Silveira a Comenda Tavares Bastos.
 
-**Art. 29** - Esta Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 16 de agosto de 2000. COSTA Presidente PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ES- TADO DE ALAGOAS, em Maceió, 16 de agosto de 2000. снил • Лишили LUIS HENRIQUE AMORIM ROCHA Diretor Geral.
+**Art. 2º** - Esta Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 16 de agosto de 2000. COSTA Presidente PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ES- TADO DE ALAGOAS, em Maceió, 16 de agosto de 2000. снил • Лишили LUIS HENRIQUE AMORIM ROCHA Diretor Geral.

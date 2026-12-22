@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 40, de 25 de setembro de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 fI'.\_~-'
 
 RESOLUÇÃO Nº 40
@@ -43,9 +45,9 @@ deste Poder Legislativo.
 
 Paráçrafo único - Fica vedada, a remoçao e lotação de qualquer servidor que sirva aos setores descritos neste artigo, antes da regulamentação do ato de lotação definitiva a ser deliberada pela Mesa Diretora, conforme o "caput" do artigo.
 
-Art. 4Q - Fica vedado o preenchimento dos cargos efetivos instituídos pela Lei nº 101, de 14 de maio de 1986 e suas regulamentaç5es, ã medida que vagarem, obse~vado o disposto no Art. 3º desta Resolução.
+Art. 4º - Fica vedado o preenchimento dos cargos efetivos instituídos pela Lei nº 101, de 14 de maio de 1986 e suas regulamentaç5es, ã medida que vagarem, obse~vado o disposto no Art. 3º desta Resolução.
 
-Art. 5Q - Esta Resolução entra em vigor na data de sua publicação, revogadas as disposiç5es em contrário.
+Art. 5º - Esta Resolução entra em vigor na data de sua publicação, revogadas as disposiç5es em contrário.
 
 ASSEMBLÉIA LEGISLATIVA, 25 de Setembro de 1991.
 

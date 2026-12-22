@@ -21,10 +21,10 @@ LEI N. 2.952, DE 4 DE D56 MBROŚ DE 1962. de ut1l1dade piblica e Reconhece autor
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica reconheeida como de utilidade pu blica a Sociedade Benefioente dos Artistas de Cempina Grande.
+**Art. 1º** - Fica reconheeida como de utilidade pu blica a Sociedade Benefioente dos Artistas de Cempina Grande.
 
-**Art. 29** - I o Poder Executivo autorizado a conceder à Socladade Benefioente dos Artistas de Campina Grande, uma subvenção anual de 0$ 240.000,00 (dusentos e quarenta m11 erusa) ros) e ser paga em duodéainos.
+**Art. 2º** - I o Poder Executivo autorizado a conceder à Socladade Benefioente dos Artistas de Campina Grande, uma subvenção anual de 0$ 240.000,00 (dusentos e quarenta m11 erusa) ros) e ser paga em duodéainos.
 
-**Art. 39** - 7102, 1gualnente, o Poder Exeoutito , autorizado a abrir o crédito especial necessário ao atendinento| da despesa prevista na presente lei.
+**Art. 3º** - 7102, 1gualnente, o Poder Exeoutito , autorizado a abrir o crédito especial necessário ao atendinento| da despesa prevista na presente lei.
 
-**Art. 49** - Beta lei entrará em vigor no dia 18 de Janeiro do próximo ano, revogadas se disposições en contrário. Paço da Assembléia Legialativa do Estado da Pe- raiba, em 4 de dezembro de 1962. Inaciohiveitora PRESIDENTI 1 AFECRET AHIO 2° SECRETÁRIO
+**Art. 4º** - Beta lei entrará em vigor no dia 18 de Janeiro do próximo ano, revogadas se disposições en contrário. Paço da Assembléia Legialativa do Estado da Pe- raiba, em 4 de dezembro de 1962. Inaciohiveitora PRESIDENTI 1 AFECRET AHIO 2° SECRETÁRIO

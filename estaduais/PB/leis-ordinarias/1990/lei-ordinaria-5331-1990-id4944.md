@@ -21,7 +21,7 @@ Modifica dispositivo da Lei ne 4.816, de 03 de junho de 1986, e dá outras provi
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - O art. 1º da Lei n° 4.816, de 03 de junho de 1986, com a redação dada pela Lei n° 5.278, de 29 de junho de 1990, passa a vigorar com a seguinte redação:
+**Art. 1º** - O art. 1º da Lei n° 4.816, de 03 de junho de 1986, com a redação dada pela Lei n° 5.278, de 29 de junho de 1990, passa a vigorar com a seguinte redação:
 
 "Art. 1º - O Policial-Militar que conte mais de (trinta) anos de serviço, exceto se ocupante do último posto da hierarquia da corporação, poderá ser promovido ao posto ou graduação superior, independentemente de vagas".
 

@@ -19,7 +19,7 @@ GOVÊRNO DA PARAIBA de 19 61. LEl Nº2.642, de 20 de Dezembro Cria no municipio 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 18** - Fica criado, no município de Serra da Raiz, o distrito de Sertaozinho, com séde no povoado de igual nome, que é elevado a categoria de vila, com os limites seguintes:
+**Art. 1º** - Fica criado, no município de Serra da Raiz, o distrito de Sertaozinho, com séde no povoado de igual nome, que é elevado a categoria de vila, com os limites seguintes:
 
 a) ao norte, com o distrito de Duas Estradas, a partir do quilômetro 271, da R.F.N., em Camaratuba, seguindo pela estra da de Sertaozinho até Antônio de Sena, daí pela antiga estradade Serra da Raiz a Lagôa de Baixo, seguindo ate Guabiraba, propriedade de Julio Nogueira, que fica pertencendo a Sertaozinho, se - que ainda até encontrar a estrada de rodagem que vem de Istaca - da, onde limita-se com o município de Araçagi;
 
@@ -29,13 +29,13 @@ c) ao Sul, com o município de Belém, até a propriedade de Boa Ventura dos Lir
 
 d) ao poente, com o distrito sede, partindo do quilôme tro 271, seguíndo pela estrada ferrovíária até Canafístula, daí segue até a propriedade Boa Ventura, onde limita-se com o municí pio de Belen.
 
-**Art. 28** - Fica criado, no dis'rito ora instituído, um
+**Art. 2º** - Fica criado, no dis'rito ora instituído, um
 
 NESTA DATA G Г: 221 /2/1961
 
 GOVÊRNO DA PA Cartorio de Registro Civil de Pessoas Na hei em vigor.
 
-**Art. 38** - 1 ainda criado no dist: ado de Iolícia, com os respectivos suplent dos na forma da legislaçao em vigor.
+**Art. 3º** - 1 ainda criado no dist: ado de Iolícia, com os respectivos suplent dos na forma da legislaçao em vigor.
 
 **Art. 48** - Esta Lei entrará em vig blicação, revogadas as disposições em contrál Palácio do Govêrno do Estado da Paraiba, soa, 20 de dezembro de 1961; 722 da Proclamação da
 

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 584, de 20 de julho de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ----
 
 LEI NQ 584 , DE 20 DE JULHO DE 1994
@@ -29,7 +31,7 @@ J£ Art. 1Q - Os hospitais públicos e con veniados com o Sistema Único de Saú
 
 **§ 2°** - Os hospitais públicos e con veniados que se recusarem a esse atendimento responderão, civil e penalmente, na forma da legislação em vigor.
 
-Art. 2Q - 0 órgão estadual competente fica autorizado a instituir programa de formação e capacitação dos profissionais na área de saúde que atendam pacientes porta dores do virus HIV.
+Art. 2º - 0 órgão estadual competente fica autorizado a instituir programa de formação e capacitação dos profissionais na área de saúde que atendam pacientes porta dores do virus HIV.
 
 ><.^/l s^ •tf
 
@@ -37,7 +39,7 @@ t»
 
 V
 
-Art. 3Q - Esta Lei entr a em vigor na data de sua publicação.
+Art. 3º - Esta Lei entr a em vigor na data de sua publicação.
 
 **Art. 4°** - Revogam-se as disposições em contrário.
 

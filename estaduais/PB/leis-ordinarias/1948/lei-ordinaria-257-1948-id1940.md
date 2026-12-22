@@ -21,8 +21,8 @@ LEI N° 257, DE 10 DE DEZEMBRO DE 1948 Abre crédito para a construçao de um Gr
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta • promulga a seguinte Lei:
 
-**Art. 18** - Fica o Govérno do Estado autorizado a abrir um crédito na 1mportância de @$ 150.000,00 (Cento • cinquenta m11 cruzeiros ) para a construção de um Grupo Escolar na vila de Camarazal, do município de Guarabira.
+**Art. 1º** - Fica o Govérno do Estado autorizado a abrir um crédito na 1mportância de @$ 150.000,00 (Cento • cinquenta m11 cruzeiros ) para a construção de um Grupo Escolar na vila de Camarazal, do município de Guarabira.
 
-**Art. 28** - Revogam-se as disposições em contra r10. Paço da Assembléia Legislativa do Estado da Pa raíba, en 10 de Dezembro de 1948. Desidia basto YEPM/
+**Art. 2º** - Revogam-se as disposições em contra r10. Paço da Assembléia Legislativa do Estado da Pa raíba, en 10 de Dezembro de 1948. Desidia basto YEPM/
 
 Publicado no DIÁRIO OFICIAL de 15 de dezembro corrente. SECRETARIA DA ASSEMBIÈIA LEGISLATIVA, 15-Dezem bro-1948. 1ª Secretário

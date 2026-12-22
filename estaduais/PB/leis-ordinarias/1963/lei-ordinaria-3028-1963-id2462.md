@@ -21,10 +21,10 @@ LEI N. 3.028 , de 23 de Abril de 1963 Abre crédito para fim que específica.
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Govêrno do Estado autorizado, a abrir o crédito especial de Cr$ 200. 000, 00 (duzentos mil cruzeiros), para construção do muro do Grupo Escolar, na cidade de Belém e reparos noutras dependênci as.
+**Art. 1º** - Fica o Govêrno do Estado autorizado, a abrir o crédito especial de Cr$ 200. 000, 00 (duzentos mil cruzeiros), para construção do muro do Grupo Escolar, na cidade de Belém e reparos noutras dependênci as.
 
 **Art. 2º** - O crédito de que trata o artigo anterior será a - plicado diretamente pelo Departamento de Obras Publicas.
 
-**Art. 39** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação. Palácio do Govêro do Estado da Paraíba, em João Pessoa, 23 de Abril de 1963;759 da Proclamação da República. ur€ есн
+**Art. 3º** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação. Palácio do Govêro do Estado da Paraíba, em João Pessoa, 23 de Abril de 1963;759 da Proclamação da República. ur€ есн
 
 {9 2%

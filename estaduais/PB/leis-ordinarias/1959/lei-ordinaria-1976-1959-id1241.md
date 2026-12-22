@@ -23,8 +23,8 @@ O Governador do Estado da Paraíba: Paço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Governo do Estado autorizado a conceder un suxilio ate € 200.000,00 (duzentos mil cruzeiros) ao Centro Social "São Judas Tadeu", desta Tapital, para construção do seu predio próprio.
 
-**Art. 29** - Fica, de igual modo, autorizado o Go - vêrno do Estado a abrir o crédito especial para fazer face às des pesas decorrentes do auxílio pedido.
+**Art. 2º** - Fica, de igual modo, autorizado o Go - vêrno do Estado a abrir o crédito especial para fazer face às des pesas decorrentes do auxílio pedido.
 
-**Art. 39** - 4 presente Lei entrará en vigor na data de sua publicação, revocudas es disposições em contrário. Palácio do Covêrno do Estado da Paraiba, em João Pessoa, 31 de Joneiro de 1959, 719 de Froclamação da República. 2 caro 1or tue
+**Art. 3º** - 4 presente Lei entrará en vigor na data de sua publicação, revocudas es disposições em contrário. Palácio do Covêrno do Estado da Paraiba, em João Pessoa, 31 de Joneiro de 1959, 719 de Froclamação da República. 2 caro 1or tue
 
 PUBLICADO NO D.O. TESTA LAIA Em 4/ 2/10 5-9

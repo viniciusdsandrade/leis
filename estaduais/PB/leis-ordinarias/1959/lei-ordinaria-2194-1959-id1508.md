@@ -21,7 +21,7 @@ LEI N. 2.194 dz 9 de Novembro de 19 59 Cria o Grupo Escolar "Enéas Leite" do Po
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 19** - Fica criado na Secretaria de Educação e Cultura, o Grupo Escolar de 3ª categoria, denominado "Eneas Leite", do Povoado do Capim, no Município de Conceição.
+**Art. 1º** - Fica criado na Secretaria de Educação e Cultura, o Grupo Escolar de 3ª categoria, denominado "Eneas Leite", do Povoado do Capim, no Município de Conceição.
 
 **Art. 22** - Fica o Govêro do Estado, autorizado a abrir pela Secretaria da Viação e Obras Públioas, um crédito especial de ($ 1.000.000,00 (hum milhão de cruzeiros), com vigência em doie (2) exercícios, destinado è construção do prédio do Grupo Escolar criado no artigo anterior.
 

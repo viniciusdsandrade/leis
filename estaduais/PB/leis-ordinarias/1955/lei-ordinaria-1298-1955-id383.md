@@ -21,8 +21,8 @@ LEI N. 1.298, de 26 de outubro de 19 55 Reconhece de utilidale pública a Associ
 
 O Governador do EstadO da Paraíba: Taço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica reconhecida de utilidade pública a Assietência de Proteção aos Menoros Abandonados, Amparo à Criança, e Assistência à Maternidade Nossa Senhora de Fátira da Cidade de Conceição.
+**Art. 1º** - Fica reconhecida de utilidade pública a Assietência de Proteção aos Menoros Abandonados, Amparo à Criança, e Assistência à Maternidade Nossa Senhora de Fátira da Cidade de Conceição.
 
-**Art. 20** - Esta Lei entrara em vigôr na data de sua publicação, revogadar as disposições em contrário. Palácio do Govêrno do Estalo da Paraíha, em João Pessoa, ?6 de outubro de 1955; 678 da Proclanação da Republica.
+**Art. 2º** - Esta Lei entrara em vigôr na data de sua publicação, revogadar as disposições em contrário. Palácio do Govêrno do Estalo da Paraíha, em João Pessoa, ?6 de outubro de 1955; 678 da Proclanação da Republica.
 
 e40 op d op Sord gno Eer to es seo vo

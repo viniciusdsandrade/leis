@@ -23,9 +23,9 @@ Autoriza o Poder Executivo a abrir crédito Especial no valor de CZ$ ....•. 29
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executivo autorizado a abrir o crédito especial no valor de CZ$ 29.224.986,22 (vint e e nove milhõ es, du zentos e vinte e quatro mil, novecentos e oitenta e seis cruzados e vinte e dois centavos), destinado ao Fundo de Apoio ao Desen volvimento Fazendário-FADEF, criado pela Lei n9 4.980, de 30 de novembro de 1987, para ate~ der às despesas com a continuidade das obras de const rução de Coletarias e Postos Fiscais do Estado, bem como a aquisição de mobiliário para diver sas repartições fiscais.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito especial no valor de CZ$ 29.224.986,22 (vint e e nove milhõ es, du zentos e vinte e quatro mil, novecentos e oitenta e seis cruzados e vinte e dois centavos), destinado ao Fundo de Apoio ao Desen volvimento Fazendário-FADEF, criado pela Lei n9 4.980, de 30 de novembro de 1987, para ate~ der às despesas com a continuidade das obras de const rução de Coletarias e Postos Fiscais do Estado, bem como a aquisição de mobiliário para diver sas repartições fiscais.
 
-**Art. 29** - Esta Lei entra em vigor na data da sua public~ çao.
+**Art. 2º** - Esta Lei entra em vigor na data da sua public~ çao.
 
 Art- 39 - Revogam-se as disposições em contrário.
 

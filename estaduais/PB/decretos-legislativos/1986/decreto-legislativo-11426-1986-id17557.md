@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA, usando das atribuições que lhe são confer
 
 D E C R E T A :
 
-**Art. 12** - Fica criado o "CENTRO PROFISSIONALIZANTE VALENTINA FIGUEIREDO", órgão subordinado à Secretaria da Educação, tendo por finalidades:
+**Art. 1º** - Fica criado o "CENTRO PROFISSIONALIZANTE VALENTINA FIGUEIREDO", órgão subordinado à Secretaria da Educação, tendo por finalidades:
 
 a) ministrar cursos regulares e/ou profissionalizantes de 19 e 29 Grau s;
 
@@ -75,7 +75,7 @@ e) Um representante da Comunidade
 
 **§ 35** - A organização e a competência das unidades que in tegram a estrutura administrativa do "CENTRO PROFISSIONALIZANTE VA LENTINA FIGUEIREDO", bem como as atribuições dos respectivos dirigentes, serão definidos por ato do Secretário da Educação.
 
-**Art. 45** - Constituem receitas do "CENTRO PROFISSICNNALI- ZANTE" .
+**Art. 4º** - Constituem receitas do "CENTRO PROFISSICNNALI- ZANTE" .
 
 I - dotações consignadas no Orçamento do Estado;
 
@@ -85,7 +85,7 @@ III - rendas eventuais, inclusive oriundas de prestações de serviços ;
 
 **Art. 5** 5 - 0 Secretário da Educação baixará os atos necessários ao prefeito cumprimento deste Decreto.
 
-**Art. 65** - Revogadas as disposições em contrário, este D e - creto entrará em vigor na data de sua publicação.
+**Art. 6º** - Revogadas as disposições em contrário, este D e - creto entrará em vigor na data de sua publicação.
 
 PALÁCIO DA REDENÇÃO, João Pessoa, Capital do Estado da Pa, raíba em 02 de julljio de 1986; 985 da Proclamação àflíRepúb 1 ica.
 

@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica incluído no Calendário Olicial de Eventos do Estado da Paraíba o Sítio São João, montagem, cenografia, em tamanho natural, de um vilarejo rural dos séculos XIX e XX composto de todos os imóveis e atrações tradicionais presentes nas festividades juninas, a ser aberto para visitação de 1° a 30 de junho.
+**Art. 1º** Fica incluído no Calendário Olicial de Eventos do Estado da Paraíba o Sítio São João, montagem, cenografia, em tamanho natural, de um vilarejo rural dos séculos XIX e XX composto de todos os imóveis e atrações tradicionais presentes nas festividades juninas, a ser aberto para visitação de 1° a 30 de junho.
 
 **Parágrafo único.** A montagem do Sítio São João é feita no município de Campina Grande, em local próprio, e de · responsabilidade de seu idealizador, o teatrólogo e membro da Academia Brasileira de Literatura de Cordel, João Dantas.
 

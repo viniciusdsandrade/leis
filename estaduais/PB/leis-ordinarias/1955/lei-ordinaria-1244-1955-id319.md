@@ -21,8 +21,8 @@ LEI N. 1.244, de 25 de julho Reconhece de ut1l1dade públ1 ca o Centro Assistenc
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica reconhecido de ut1lidade publi ca o Centro Assistencial de Saúde "Pio X", da cidade de São Mame- de, dêste Estado.
+**Art. 1º** - Fica reconhecido de ut1lidade publi ca o Centro Assistencial de Saúde "Pio X", da cidade de São Mame- de, dêste Estado.
 
-**Art. 22** - A presente Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, , em João Pessoa, 25 de Julho de 1955, 67º da Proclamação da República. Pratini pes e brandes
+**Art. 2º** - A presente Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, , em João Pessoa, 25 de Julho de 1955, 67º da Proclamação da República. Pratini pes e brandes
 
 Publicado no DIÁRIO OFICIAL desta data. GABINETE CIVIL DO GOVERNADOR, 29-JUJh0-195-

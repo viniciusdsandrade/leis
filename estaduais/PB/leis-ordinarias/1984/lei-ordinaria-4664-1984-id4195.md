@@ -21,8 +21,8 @@ LEI N.° 4.664 de 19 84 dezembro Reconhece de utilidade pública a Associação 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica reconhecida de utilidade publica a AS SOCIAÇÃO DAS ANTIGAS ALUNAS DOROTÉIAS DE CAJAZEIRAS-PB.
+**Art. 1º** - Fica reconhecida de utilidade publica a AS SOCIAÇÃO DAS ANTIGAS ALUNAS DOROTÉIAS DE CAJAZEIRAS-PB.
 
-**Art. 29** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João de dezembro de 1984; 968 da Proclamação de República. Pessoa, 18 WILSON LEITE BRAÇA GOVERNADOR Severino Judivan Cabral de Souza SECRETÁRIO DO INTERIOR DE JUSTIÇA
+**Art. 2º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João de dezembro de 1984; 968 da Proclamação de República. Pessoa, 18 WILSON LEITE BRAÇA GOVERNADOR Severino Judivan Cabral de Souza SECRETÁRIO DO INTERIOR DE JUSTIÇA
 
 PUSLICADO NO D. OFICIAL DESTA DATA Em 23/22 / 1924 Ameida

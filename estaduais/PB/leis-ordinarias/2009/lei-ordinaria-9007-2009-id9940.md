@@ -53,7 +53,7 @@ IV - a apreensãO e proibição do uso ou do comércio de produtos com suspeitas
 
 **Parágrafo único.** Em se tratando especificamente de agrotóxicos, os pro1issionais habilitados para exercer a responsabilidade técnica deverão ser Engenheiros Agrônomos ou Engenheiros Florestais, dentro de suas respectivas áreas de competência.
 
-**Art. 60** Somente poderão ser produzidos. comercializados. transportados. armazenados e utilizados. no Estado da Paraíba. agrotóxicos. seus componentes e afins, que sejam devidamente registrados no órgào federal competente e cadastrados na Gerência Operacional de Defesa Vegetal - GODV da Secretaria.de Estado do Desenvolvimento da Agropecuária e da Pesca - SEDAP. observando o disposto nesta Lei.
+**Art. 6º** Somente poderão ser produzidos. comercializados. transportados. armazenados e utilizados. no Estado da Paraíba. agrotóxicos. seus componentes e afins, que sejam devidamente registrados no órgào federal competente e cadastrados na Gerência Operacional de Defesa Vegetal - GODV da Secretaria.de Estado do Desenvolvimento da Agropecuária e da Pesca - SEDAP. observando o disposto nesta Lei.
 
 **Art. 7°** São os seguintes serviços executados:
 

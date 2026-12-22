@@ -21,6 +21,6 @@ LEI N.° 4.488 de 19 83 , de 20 de julho Reconhece de utilidade pública a Socie
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica reconhecida de utilidade pública a Sociedade de Infectologia da Paraíba, sediada nesta Capital.
+**Art. 1º** - Fica reconhecida de utilidade pública a Sociedade de Infectologia da Paraíba, sediada nesta Capital.
 
-**Art. 29** - A presente Lei entrará em vigor a partir da data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 20 de Julho de 1983; 952 da Proclamação da Republica. GOVERIADOR JOSÉ TOTA SOARES DE FIGUEIREDO SECRETÁRIO DA SAÚDE
+**Art. 2º** - A presente Lei entrará em vigor a partir da data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 20 de Julho de 1983; 952 da Proclamação da Republica. GOVERIADOR JOSÉ TOTA SOARES DE FIGUEIREDO SECRETÁRIO DA SAÚDE

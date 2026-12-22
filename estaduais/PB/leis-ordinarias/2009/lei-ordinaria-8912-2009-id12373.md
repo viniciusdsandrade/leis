@@ -57,7 +57,7 @@ II - em zonas habitacionais declaradas por Lei como de interesse social.
 
 **Art. 4°** A ação do Estado para o atendimento do disposto nesta Lei deverá ser planejada e implementada de forma coordenada e sistêmica com as políticas habitacionais da União e dos municípios, a tim de evitar sobreposições e otimizar resultados.
 
-**Art. 50** Os scrviços de assistência técnica previstos nesta
+**Art. 5º** Os scrviços de assistência técnica previstos nesta
 
 Lei deverão ser prestados por profissionais das áreas de arquitetura, urbanismo c engenharia que atuem como:
 

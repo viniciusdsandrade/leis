@@ -23,16 +23,16 @@ Lei Complementar n? 2, de 24 de dezembro de 1984 às cate gorias funcionais que 
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguin te Lei:
 
-**Art. 10** - Fica estendida a Gratificação de 2/3, prevista no Anexo VIII, da Lei Complementar n° 2, de 24 de dezembro de 1984 aos integrantes dos cargos e empregos das ca tegorias funcionais do Grupo Ocupacional Serviços Auxiliares, có digo: SA-700 e da categoria funcional de Técnico em Contabilidade, código: TNM-504, do Grupo Ocupacional Técnico de Nível Médio, có digo: TNM 500, nas condições previstas no artigo 2º desta Lei Com plementar.
+**Art. 1º** - Fica estendida a Gratificação de 2/3, prevista no Anexo VIII, da Lei Complementar n° 2, de 24 de dezembro de 1984 aos integrantes dos cargos e empregos das ca tegorias funcionais do Grupo Ocupacional Serviços Auxiliares, có digo: SA-700 e da categoria funcional de Técnico em Contabilidade, código: TNM-504, do Grupo Ocupacional Técnico de Nível Médio, có digo: TNM 500, nas condições previstas no artigo 2º desta Lei Com plementar.
 
-**Art. 20** - Somente farão jus ao recebi mento da Gratificação de 2/3 os servidores ocupantes de cargos e empregos citados no artigo 10 desta Lei Complementar quando lota dos nas Divisões Administrativas das diversas Secretarias de Esta do, atuando nas Unidades de Pessoal, desenvolvendo as atribuições e tarefas inerentes à elaboração, conferência e análise das folhas de pagamento, como estímulo à dedicação exclusiva, com observância do disposto nos arts. 3º ao 50 do Decreto n° 2769, de 31 de outu bro de 1985.
+**Art. 2º** - Somente farão jus ao recebi mento da Gratificação de 2/3 os servidores ocupantes de cargos e empregos citados no artigo 10 desta Lei Complementar quando lota dos nas Divisões Administrativas das diversas Secretarias de Esta do, atuando nas Unidades de Pessoal, desenvolvendo as atribuições e tarefas inerentes à elaboração, conferência e análise das folhas de pagamento, como estímulo à dedicação exclusiva, com observância do disposto nos arts. 3º ao 50 do Decreto n° 2769, de 31 de outu bro de 1985.
 
 т80 98 170 160 гр GOza
 
 • 2
 
-**Art. 30** - A despesa decorrente da apli cação desta Lei Complementar correrá à conta do Orçamento Geral do Estado.
+**Art. 3º** - A despesa decorrente da apli cação desta Lei Complementar correrá à conta do Orçamento Geral do Estado.
 
-**Art. 40** - Esta Lei Complementar entra em vigor na data de sua publicação.
+**Art. 4º** - Esta Lei Complementar entra em vigor na data de sua publicação.
 
 **Art. 5°** - Revogam-se as disposições em contrário. Porto Velho, 07 de janeiro de 1986. M119. le. ANGELO ANGELIN Governador

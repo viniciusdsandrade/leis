@@ -23,7 +23,7 @@ INSTITUI O FUNDO ESTADUAL DE SAÚDE, E DÃ OUTRAS PROVID~NCIAS.
 
 O GOVEHNADOR DO ESTADO DA PARA1BA: Faço saber que o Poder Legislativo decreta e eu sanc10no a srguintc Lei:
 
-**Art. 10** Fica instituido o Fundo Estadual de Saúde que tem por objetivo criar condições financeiras e de gerência dos recursos destinados ao desenvolvimento das ações de saúde ou coordenadas pela Secretaria Estadual de Saúde, que compreendem:
+**Art. 1º** Fica instituido o Fundo Estadual de Saúde que tem por objetivo criar condições financeiras e de gerência dos recursos destinados ao desenvolvimento das ações de saúde ou coordenadas pela Secretaria Estadual de Saúde, que compreendem:
 
 I- o atendimento à saúde universalizado,integral, regionalizado e hierarquizado;
 
@@ -33,9 +33,9 @@ III- vigilância epidemiológica e ações de saúde de interesse individual e c
 
 IV- o controle e a fiscalização das agressões ao meio ambiente, nele compreendido o ambiente do trabalho, em comum acordo com as organizações da esfera federal.
 
-**Art. 20** - O Fundo Estadual de Saúde será gerido pelo Secretário Estadual de Saúde.
+**Art. 2º** - O Fundo Estadual de Saúde será gerido pelo Secretário Estadual de Saúde.
 
-**Art. 30** - São receitas do Fundo:
+**Art. 3º** - São receitas do Fundo:
 
 CAE/vls
 
@@ -63,19 +63,19 @@ I- da existência de disponibilidade em função do cumprimento da programaçao;
 
 II- de prévia aprovação do Secretário Estadual de Saúde.
 
-Art. 4Q - O Fundo Estadual de Saúde será administrado por um Coordenador diretamente subordinado ao Secretário de Saúde e por este designado, com mandato anual, renovável.
+Art. 4º - O Fundo Estadual de Saúde será administrado por um Coordenador diretamente subordinado ao Secretário de Saúde e por este designado, com mandato anual, renovável.
 
-Art. 5Q - O Regulamento, a ser baixado,
+Art. 5º - O Regulamento, a ser baixado,
 
 Fl.03
 
 prazo de 60 (sessen ta) dias, por decreto do Chefe do Poder Executivo, dispor á sobre a compet ência e atribui ções do gestor e do Coorde nador do Fundo, bem como sobre sua operac ionaliz ação e normas financ eiras.
 
-**Art. 60** - Fica o Poder Execut ivo autori - zado a abrir Crédito Especi al no valor de Cr$ 500.00 0,00 ( quinhentos mil cruzei ros reais) , para cobrir as despes as de implem en tação do Fundo de que trata a presen te Lei.
+**Art. 6º** - Fica o Poder Execut ivo autori - zado a abrir Crédito Especi al no valor de Cr$ 500.00 0,00 ( quinhentos mil cruzei ros reais) , para cobrir as despes as de implem en tação do Fundo de que trata a presen te Lei.
 
 Parágr afo único - As despes as a serem atendid as pelo presen te crédito correrã o a conta do código de des pesas 4 130, Investi mentos em Regime de Execuç ão Especi al, as quais serão compen sadas com os recurso s oriund os do art. 43, §§ e inciso s da Lei Federa l no 4.320/6 4.
 
-**Art. 70** - Esta Lei entrar á em vigor na data de sua publica ção, revoga das as dispos ições em contrá rio.
+**Art. 7º** - Esta Lei entrar á em vigor na data de sua publica ção, revoga das as dispos ições em contrá rio.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa , 06 de maio de 1994; 1060 da Proclam ação da República.
 

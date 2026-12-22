@@ -23,11 +23,11 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 #### CAPÍTULO I Do caráter e da competência
 
-**Art. 19** - A Administração do Pôrto de Cabedêlo é uma Autarquia estadual, com personalidade Jurídica de Direito Público Interno, autonomia administrativa e financeira, sob a tutela administrativa da Secretaria de Viação e Obras Públicas, e reger-se-á pela presente Lei.
+**Art. 1º** - A Administração do Pôrto de Cabedêlo é uma Autarquia estadual, com personalidade Jurídica de Direito Público Interno, autonomia administrativa e financeira, sob a tutela administrativa da Secretaria de Viação e Obras Públicas, e reger-se-á pela presente Lei.
 
 **Parágrafo único** - A autarquia poderá ser designada pelas iniciais "APC".
 
-**Art. 29** - O Govêrno do Estado da Paraíba delega à APC o exercício da concessão outorgada pelo Decreto-lei nº 20.183, de 7 (sete) de julho de 1931, renovada pelo Decreto-lei nº 3.197, de 14 (quatorze) de março de 1941.
+**Art. 2º** - O Govêrno do Estado da Paraíba delega à APC o exercício da concessão outorgada pelo Decreto-lei nº 20.183, de 7 (sete) de julho de 1931, renovada pelo Decreto-lei nº 3.197, de 14 (quatorze) de março de 1941.
 
 **Parágrafo único** - A área de jurisdição da APC, para o desempenho das obrigações decorrentes da delegação, inclui:
 
@@ -35,17 +35,17 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 - 2 - instalações portuárias de Cabedêlo; a) instalações portuárias de João Pessoa; b) outras instalações portuárias ao longo do Rio Pa- c) raíba;
 
-**Art. 38** - Subsistirão as responsabilidades do Governo do Estado da Paraíba para com o Govêrno Federal e terceiros, no caso de inadimplemento, por parte da APC, das obrigações previstas no contrato de concessão ou no caso de extinção da mesma.
+**Art. 3º** - Subsistirão as responsabilidades do Governo do Estado da Paraíba para com o Govêrno Federal e terceiros, no caso de inadimplemento, por parte da APC, das obrigações previstas no contrato de concessão ou no caso de extinção da mesma.
 
 Art. 4e - As atividades da APC estão sujeitas à fisca l1zação legal, técnica e contábil do Govêrno Federal, nos têrmos do contrato de concessão, da renovação dêstes, e da legislação federal.
 
-**Art. 52** - Compete à APC: explorar, comercial e industrialmente, o Pôrto de a) Cabedêlo e o de João Pessoa, e outros que venham a ser organizados ao longo do rio Paraíba; conservar e melhorar as obras internas e externas, b) o aparelhamento e as instalações dos Portos a que se refere a alínea anterior; estudar, projetar e executar, ou fazer executar, c) as obras necessárias ao aparelhamento de novos por tos ou à ampliação dos já existentes; encaminhar à apreciação do Departamento Nacional d) de Portos e Vias Navegáveis os projetos e orçamen tos das obras a serem realizadas ou das instala - ções a serem feitas; propôr modificações nas tarifas portuárias; e) propôr modificações na legislação portuária; f) coligir, coordenar e interpretar dados estatísticos de interêsse para a administração portuária; prestar, permanentemente, informações ao público h) sôbre as condições de operação dos portos sob sua jurisdição, respectivas, tarifas e horários d e
+**Art. 5º** - Compete à APC: explorar, comercial e industrialmente, o Pôrto de a) Cabedêlo e o de João Pessoa, e outros que venham a ser organizados ao longo do rio Paraíba; conservar e melhorar as obras internas e externas, b) o aparelhamento e as instalações dos Portos a que se refere a alínea anterior; estudar, projetar e executar, ou fazer executar, c) as obras necessárias ao aparelhamento de novos por tos ou à ampliação dos já existentes; encaminhar à apreciação do Departamento Nacional d) de Portos e Vias Navegáveis os projetos e orçamen tos das obras a serem realizadas ou das instala - ções a serem feitas; propôr modificações nas tarifas portuárias; e) propôr modificações na legislação portuária; f) coligir, coordenar e interpretar dados estatísticos de interêsse para a administração portuária; prestar, permanentemente, informações ao público h) sôbre as condições de operação dos portos sob sua jurisdição, respectivas, tarifas e horários d e
 
 - 3 - chegada e partida de embarcações; representar o Governo do Estado em congressos i) reuniões sôbre administração e engenharia portuária; zelar pelo cumprimento da legislação portuária; j) manter entendimentos e colaborar com o Departamen 1) to Nacional de Portos e Vias Navegáveis e outros órgãos congêneres.
 
 #### CAPÍTULO II Da organização básica
 
-**Art. 69** - A APC tem a seguinte organização básica:
+**Art. 6º** - A APC tem a seguinte organização básica:
 
 I - Órgãos deliberativos:
 

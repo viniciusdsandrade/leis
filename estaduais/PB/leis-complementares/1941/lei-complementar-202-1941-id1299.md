@@ -19,7 +19,7 @@ ESTADO DA PARAIBA
 
 Decreto hei 802 de 28 de Outubro de 19 41 ESTATUTO DOS FUNCIONARIOS CIVIS DO ESTADO DA PARAÍBA. O Interventor Federal: no Estado da Paraíba, usando da atribuição que lhe confere o artigo 181 da Constituição da República, e nos termos do Decreto-lei n. 3 070, de 20 de fevereiro do corrente ano, DECK TA o seguinte ESTATURO DOS FUMOICHÁRIOS POBLICOS CIVIS DO ESTADO DA PARAIBA: Disposições preliminares
 
-**Art. 18** - Este Estatuto regula o provinento e a vacância dos cargos públicos estaduais, os direitos e as vantagens e os deveres e as responsabilidades dos funciona - rios civís do Estado.
+**Art. 1º** - Este Estatuto regula o provinento e a vacância dos cargos públicos estaduais, os direitos e as vantagens e os deveres e as responsabilidades dos funciona - rios civís do Estado.
 
 **Parágrafo único** - As suas disposições aplicam-se ao ministério Publico, ao Lagistério e, no que não colidi rem com os preceitos constitucionais, à hagistratura, e aos funcionários de Justiça e de Secretaria da Assembléia Legislativa.
 
@@ -27,11 +27,11 @@ Art. 2e - Funcionário público é a pessoa legalmente investida en cargo públi
 
 Art. 3e - Cargo público, para os efeitos déste Estatuto, é o creado por lei, em numero certo, con denonina- ção própria e pago pelos cofres do istado. Parágrafo Unico - Os vencirentos dos cargos pú blicos obedecerao a padrões préviamente fixados en lei.
 
-**Art. 48** - Os cargos são de carreira ou isola- ãos • Parágrafo Unico - São de carreira os que se in tegram en classes e correspondem a uma profissão; isolados, os que não se podem integrar en classes e correspondem a cer ta e determinada função.
+**Art. 4º** - Os cargos são de carreira ou isola- ãos • Parágrafo Unico - São de carreira os que se in tegram en classes e correspondem a uma profissão; isolados, os que não se podem integrar en classes e correspondem a cer ta e determinada função.
 
-**Art. 58** - Classe é un agrupamento de cargos da mesma profissão e de igual padrão de vencimento.
+**Art. 5º** - Classe é un agrupamento de cargos da mesma profissão e de igual padrão de vencimento.
 
-**Art. 68** - Carreira é u conjunto de classes da resna profissão, escalonadan segundo os padrões de vencimento.
+**Art. 6º** - Carreira é u conjunto de classes da resna profissão, escalonadan segundo os padrões de vencimento.
 
 **Art. 78** - as atribuições de cada carceira serão definidas em regulamento. Parágraro Unico - Respeitada essa regulanenta- ção, as atribuiçoes ine entes a una carteira podem ser cone- tidas, indistintarente, aos funcionários de suas diferentes classes art. Bº - quadro é us conjunto de carreiras, de cargos isolados e do funções gratificadas.
 

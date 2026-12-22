@@ -21,4 +21,4 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço sober que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica reconhedda de utilidade pública a Associação Beneficente dos Funcionários do Trânsito e Guarda Civil, fundada a 21 de Junho de 1931, nesta Capital.
 
-**Art. 29** - Esta Lei entrará em vigor na deta de sua pu blicação, revogados as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes son, 30 de de embro de 1952; 648 de Proclamação da República. JOSE AMÉRICO Osías Nacre Gomes (Publicada no "Diário Oficial" de 3.1.53). 1 0 09 19 91 "" " " " " " ""
+**Art. 2º** - Esta Lei entrará em vigor na deta de sua pu blicação, revogados as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes son, 30 de de embro de 1952; 648 de Proclamação da República. JOSE AMÉRICO Osías Nacre Gomes (Publicada no "Diário Oficial" de 3.1.53). 1 0 09 19 91 "" " " " " " ""

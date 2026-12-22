@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica denominado de Pedro Lins de Oliveira a Casa da Cidadania localizada no Bairro de Manaíra - interior do Shopping Manaíra, situada no Município de João Pessoa, neste Estado.
+**Art. 1º** Fica denominado de Pedro Lins de Oliveira a Casa da Cidadania localizada no Bairro de Manaíra - interior do Shopping Manaíra, situada no Município de João Pessoa, neste Estado.
 
 Art. 2" Esta Lei entra em vigor na data de sua publicação.
 

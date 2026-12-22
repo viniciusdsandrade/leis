@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1°** - Fica reconhecido de Utilidade Pública o SINDICATO DOS EMPREGADOS EM EMPRESAS DE ENERGIA HIDRELÉTRICA DO ESTADO DA PARAIBA.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 15 de dezembro de 1980; 92° da Proclamação da República. (Clóvis Bezerra Cavalcanti) GOVERNADOR EM EXERCICIO SECRETÁRIO DO INTERIOR E JUSTIÇA
+**Art. 2º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 15 de dezembro de 1980; 92° da Proclamação da República. (Clóvis Bezerra Cavalcanti) GOVERNADOR EM EXERCICIO SECRETÁRIO DO INTERIOR E JUSTIÇA
 
 NO D. OFICIAL ESTA DATA

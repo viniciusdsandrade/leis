@@ -21,8 +21,8 @@ LEI N. 519 de 8 de fevereiro de 1951. Autoriza o Govêrno do Estado a conceder s
 
 O Governador do Estado da Paralba, Faço saber que o Boder Legislativo decreta e eu sanciono a Seguinte Lei:
 
-**Art. 18** - Fica o Governo do Estado autor1- zado a conceder a subvenção anual de 0) 6.000,00 (seis mil cru zeiros) à Escola Nossa Senhora de Fátima, de Cajazeiras, anexa ao Ginásio Nossa Senhora de Lourdes, daquela Cidade.
+**Art. 1º** - Fica o Governo do Estado autor1- zado a conceder a subvenção anual de 0) 6.000,00 (seis mil cru zeiros) à Escola Nossa Senhora de Fátima, de Cajazeiras, anexa ao Ginásio Nossa Senhora de Lourdes, daquela Cidade.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições en contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de fevereiro de 1951; 638 da Proclamação da República. Mozi Ата
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições en contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de fevereiro de 1951; 638 da Proclamação da República. Mozi Ата
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVERNO, 10-Fevere1ro-1951 — V SECRETARIO

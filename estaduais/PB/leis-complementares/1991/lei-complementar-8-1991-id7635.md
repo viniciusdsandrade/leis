@@ -21,7 +21,7 @@ LEI COMPLEMENIAR N° 08, de 21 de JANEIRO de 19 91 Dá nova redação aos dispos
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - O Art. 60 da Lei Complementar n° 28, de 06. 07.82 (Lei Orgânica do Ministério Público) com nova redação dada pela Lei Complementar nº 03, de 07.05.90, fica acrescido dos seguintes dispositivos: "'Art. 62 - ......
+**Art. 1º** - O Art. 60 da Lei Complementar n° 28, de 06. 07.82 (Lei Orgânica do Ministério Público) com nova redação dada pela Lei Complementar nº 03, de 07.05.90, fica acrescido dos seguintes dispositivos: "'Art. 62 - ......
 
 **§ 10** - Elaborada a lista tríplice, esta, no último dia do mandato em curso, será encaminhada ao Governador do Estado.
 
@@ -35,9 +35,9 @@ CARI INADOR
 
 **§ 50** - Ocorrendo vacância antes de escolhido o mandato, será no prazo de até 05 (cinco) dias, elaborada a lista tríplice, cabendo ao Procurador de Justiça escolhido o cumprimento de mandato integral".
 
-**Art. 20** - O atual artigo 22 da Lei Complementar n° 28, de 06.07.82 (Lei Orgânica do Ministério Público) passa a ser o artigo 23.
+**Art. 2º** - O atual artigo 22 da Lei Complementar n° 28, de 06.07.82 (Lei Orgânica do Ministério Público) passa a ser o artigo 23.
 
-**Art. 30** - O atual artigo 23 da Lei Complementar nº 28, de 06.07.82 (Lei Orgânica do Ministério Público) passa a ser o Artigo 24, acrescido dos seguintes parágrafos: " § 30 - O estagiário servirá, preferentemente, na Comarca correspondente à sede da escola que frequentar.
+**Art. 3º** - O atual artigo 23 da Lei Complementar nº 28, de 06.07.82 (Lei Orgânica do Ministério Público) passa a ser o Artigo 24, acrescido dos seguintes parágrafos: " § 30 - O estagiário servirá, preferentemente, na Comarca correspondente à sede da escola que frequentar.
 
 **§ 40** - A orientação do serviço do estagiário, bem como a fiscalização de sua frequência, que é obrigatória, competirá ao membro do Ministério Público junto ao qual servir. $ 50 - O estagiário poderá ser removido da Promotoria, a pedido ou por proposta fundamentada do Membro do Ministério Público perante o qual servir, dirigida ao Pro curador Geral de Justiça. afastar-se $ 60 - E permitido ao estagiário do serviço nos dias de seus exames, mediante prévia comunicação ao Membro do Ministério Público junto ao qual servir".
 

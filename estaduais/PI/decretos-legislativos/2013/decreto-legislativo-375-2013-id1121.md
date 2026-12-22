@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 375, de 01 de outubro de 2013
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 I f..ADO DO PM rJ ASSEMBLEIA LEGISLATIVA
 
 DECRETO LEGISLATIVO N° 375 DE 01 DE OUTUBRO DE 2013
@@ -23,11 +25,11 @@ o PRESIDE TE DA A EMBLElA LEGISLA TIV A DO E TADO DO PIA i Faco saber que 0 Pode
 
 DECRETO LEGISLATIVO
 
-**Art. 10** Fica atribuido 0 Titulo de Cidadao Piauiense ao enhor Murilo Celso de Campos Pinheiro. pelo relevanres service prestados em territorio bra ileiro e. em especial, no Estado do Piaui.
+**Art. 1º** Fica atribuido 0 Titulo de Cidadao Piauiense ao enhor Murilo Celso de Campos Pinheiro. pelo relevanres service prestados em territorio bra ileiro e. em especial, no Estado do Piaui.
 
-**Art. 20** A entrega da honraria era feita em essao olene da Assembleia Legislati a.
+**Art. 2º** A entrega da honraria era feita em essao olene da Assembleia Legislati a.
 
-**Art. 30** Este Decreto Legislative entra em vigor na data de sua publicacao.
+**Art. 3º** Este Decreto Legislative entra em vigor na data de sua publicacao.
 
 PALACIO PETR6 10 PORTELA, em Tcresina (PI), 01 de outubro de 2013.
 

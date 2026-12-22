@@ -21,7 +21,7 @@ LEI N.º 3.502, , de 25 de de 1967 noverbro Reconhece de utilidade pública a So
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de utilidade pública a Socie dade denominada "Congregação das Irmãs de Caridade de Mãe de Misericór - dia", com sede na cidade de Campina Grande, neste Estado.
+**Art. 1º** - Fica reconhecida de utilidade pública a Socie dade denominada "Congregação das Irmãs de Caridade de Mãe de Misericór - dia", com sede na cidade de Campina Grande, neste Estado.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua pu- plicação, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 25 de novembro de 1967; 790 da Proclamação da República.
 

@@ -21,7 +21,7 @@ LEI N° 289, DE 23 DE DEZEMBRO DE 1948 Fixa o efetivo da Policia Militar para o 
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 12** - A Poligia Militar do Estado da Paraiba terá para o exercicio de 1949 o efetivo de 53 oficiais e 1.313 praças, distribuidos por um Estado-Maior, uma Companhia Extranumerária, serviço de Intendência, Serviç o de Saúde, Serviço de Transmissões e dpis Batalhões de In - fantaria. § unico - A Companhia de Bombeiros, subor dinada diretamente ao Comando Geral, terá, para o mesmo ex ercício, o seu efetivo de 4 oficiais e 8l praças, tudo conformidade com os quadros anexos.
+**Art. 1º** - A Poligia Militar do Estado da Paraiba terá para o exercicio de 1949 o efetivo de 53 oficiais e 1.313 praças, distribuidos por um Estado-Maior, uma Companhia Extranumerária, serviço de Intendência, Serviç o de Saúde, Serviço de Transmissões e dpis Batalhões de In - fantaria. § unico - A Companhia de Bombeiros, subor dinada diretamente ao Comando Geral, terá, para o mesmo ex ercício, o seu efetivo de 4 oficiais e 8l praças, tudo conformidade com os quadros anexos.
 
 **Art. 29** - No orcamento do Estado será con signada verba para ocorrer ao pagamento dos vencimentos de ialmente existentes, 16 oficiais e 27 praças excedentesj: a preencher os ciaros de quadro efeti os quais vo, na medida das vagas que se verificarem naquele quadro.
 
@@ -35,7 +35,7 @@ Art. 5e - Ao oficial 'de dia à Policia M1 11tar, será abonada uma etapa arranc
 
 Art. 6e - Fica fixada em 49,00 (nove cru zeiros) a etapa das praças.
 
-**Art. 72** - R vogam-se as disposições em contrário. Paço da 4ssembléia Legislativa do Estado da Paraiba, em 23 de Dezembro de 1948. Jocel fatiane Fronti alavidezerra bastofanti MIL;
+**Art. 7º** - R vogam-se as disposições em contrário. Paço da 4ssembléia Legislativa do Estado da Paraiba, em 23 de Dezembro de 1948. Jocel fatiane Fronti alavidezerra bastofanti MIL;
 
 Publicada no DIÁRIO OFICIAL de 25 de dezembro corrente. SECBETARIA DA ASSEMBLEIA, 27-Dezembro-1948 - 1° Secratarlo
 

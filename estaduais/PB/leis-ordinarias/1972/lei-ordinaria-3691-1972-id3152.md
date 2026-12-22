@@ -21,23 +21,23 @@ LEI N.° 3.691 , de 7 de julho de 19 72 Reajusta os vencimentos dos oficiais e p
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - É concedido aos servidores militares, ativos e reformados, reajustamento em seus vencimentos, de acordo ' com os valores constantes do Anexo Unico desta Lei.
+**Art. 1º** - É concedido aos servidores militares, ativos e reformados, reajustamento em seus vencimentos, de acordo ' com os valores constantes do Anexo Unico desta Lei.
 
 **Art. 2º** - E fixado em 15% (quinze por cento) o valor da gratificação de fardamento, atribuída aos oficiais e praças da ativa, enquanto que a gratificação de aquartelamento deferida ' aos oficiais da ativa fica estabelecida em 15% (quinze por cento ) e a etapa de alimentação dos praças em 50% (cincoenta por cento) , tudo calculado sobre os níveis de vencimentos resultantes desta lei.
 
-**Art. 30** - E atribuída uma gratificação de represen tação ao oficial que exercer a função de comandante nos batalhões' da Polícia Militar e Corpo de Bombeiro, correspondente a 20% (vinte por cento) do valor do vencimento base fixado para o posto de coronel.
+**Art. 3º** - E atribuída uma gratificação de represen tação ao oficial que exercer a função de comandante nos batalhões' da Polícia Militar e Corpo de Bombeiro, correspondente a 20% (vinte por cento) do valor do vencimento base fixado para o posto de coronel.
 
 - 9 07 72 OIlmeida
 
 - 2 -
 
-**Art. 42** - O reajustamento de que trata esta Lei será pago a partir de 18 de julho deste ano.
+**Art. 4º** - O reajustamento de que trata esta Lei será pago a partir de 18 de julho deste ano.
 
-**Art. 52** - Nos cálculos decorrentes da aplicação' desta Lei serão desprezadas as frações de cruzeiro, inclusive em relação às gratificações, vantagens e adicionais calculados com base no vencimento ou salário.
+**Art. 5º** - Nos cálculos decorrentes da aplicação' desta Lei serão desprezadas as frações de cruzeiro, inclusive em relação às gratificações, vantagens e adicionais calculados com base no vencimento ou salário.
 
-**Art. 62** - Para atender à despesa decorrente desta Lei o Poder Executivo fica autorizado a abrir crédito suple - mentar até a importância de € 2.400.000,00 (dois milhões e qua - trocentos mil cruzeiros) para reforço das dotações próprias do orçamento vigente. Parágrafo Unico - Os recursos necessários para a suplementação de que trata este artigo serão indicados nos res - pectivos Decretos.
+**Art. 6º** - Para atender à despesa decorrente desta Lei o Poder Executivo fica autorizado a abrir crédito suple - mentar até a importância de € 2.400.000,00 (dois milhões e qua - trocentos mil cruzeiros) para reforço das dotações próprias do orçamento vigente. Parágrafo Unico - Os recursos necessários para a suplementação de que trata este artigo serão indicados nos res - pectivos Decretos.
 
-**Art. 79** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 7 de julho de 1972, 842 da Proclamação da República.
+**Art. 7º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 7 de julho de 1972, 842 da Proclamação da República.
 
 E.P. — CASA CIVIE DO GOVERNADOR Capitão Major Coronel 12 Tenente Tenente Coronel Sub-Tenente Aspirante 2ª Sargento 2° Tenente l° Sargento Cabo Especialista PM-3 dado Esp. e Bom - Bombeiro 2ª Classe PM-l 3ª Sargento Cabo Fileira, so\_ Soldado Fileira e beiro lª Classe POSTO GRADUAÇÃO OU PM-2 PM-10 PM-14 PM-13 PM-12 PM-8 PM-11 PM-9 PM-6 PM-+ PM-5 PM-7 BO™- SIM
 

@@ -43,11 +43,11 @@ N° 15. 12 94
 
 rota: gusane
 
-**Art. 19** - Ficam estendidos aos policiais milita-
+**Art. 1º** - Ficam estendidos aos policiais milita-
 
 sive o consignado no § 6º do referido diploma legal.
 
-**Art. 29** - Revogadas as disposições em contrário,
+**Art. 2º** - Revogadas as disposições em contrário,
 
 PALACIO PIRAJA, em Teresina (PI), 14 de dESEMbrO
 

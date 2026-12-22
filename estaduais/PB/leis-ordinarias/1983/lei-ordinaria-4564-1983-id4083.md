@@ -21,8 +21,8 @@ LEI N.° 4.564 de 19 83 Dezembro Reconhece de utilidade pû blica o Núcleo de I
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecido de utilidade pública Núcleo de Integração Rural (NIR) do Distrito de "Poço de José de Mou ra", do municipio de Antenor Navarro.
+**Art. 1º** - Fica reconhecido de utilidade pública Núcleo de Integração Rural (NIR) do Distrito de "Poço de José de Mou ra", do municipio de Antenor Navarro.
 
-**Art. 20** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍNA, em João Pessoa, 05 de Dezembro de 1983; 959 da Proclamação da República. Luiz Silvio Ramalho Secretário do Interior e Justiça
+**Art. 2º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍNA, em João Pessoa, 05 de Dezembro de 1983; 959 da Proclamação da República. Luiz Silvio Ramalho Secretário do Interior e Justiça
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 27/ 12 / 1989 Signedes

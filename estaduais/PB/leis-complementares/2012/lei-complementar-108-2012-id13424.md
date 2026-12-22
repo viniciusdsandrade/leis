@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber qne o Poder Legislativo decreta e en sanciono a seguinte Lei:
 
-**Art. 10** O caput do art. 15 do Livro III da Lei Complementar nO 96, de 3 de dezembro de 2010, passa a viger com a seguinte redação:
+**Art. 1º** O caput do art. 15 do Livro III da Lei Complementar nO 96, de 3 de dezembro de 2010, passa a viger com a seguinte redação:
 
 "Art. 15. O cargos de Oficial de Justiça, símbolo PJ- SFJ-002, de que trata o art. 333 desta Lei, vagos e que vierem a vagar, ficam transformados em cargos de Olicial de Justiça, símbolo PJ-SFJ - 004, com vencimento fixado no Anexo Xl desta Lei."
 

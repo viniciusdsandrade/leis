@@ -77,15 +77,15 @@ REfu.C.::.: '/,"'.''.: ' ' ""1-;r!\_?Cr\DO NO D. OFICIAL " -, -,· t D 'TA rr~i.
 
 III - ao pagame nto de passivo fiscal que venha a ser negocia do ou julgado devido pelo juízo compet ente, relativ o a infraçõ es cometi das até a data da reaber tura do Banco, no import e de até 3.000.0 00 UFIR, corresp ondent es a CR$ 357.60 0.000,0 0 (trezentos e cinque nta e sete milhõe s e seiscen tos mil cruzei ros reais) , na data de 17.11.9 3.
 
-Art. 2Q - O aporte dos recurso s autoriz ados no artigo preced ente será efetuad o, alterna tivame nte, a fundo perdid o, mediante depósi to para aument o de capita l e/ou compen sação de débitos do Estado para com o PARAIBAN, inclus ive os decorr entes de ga rantias honrad as, e será efetiva do no moment o em que os recurso s se tornare m exigív eis.
+Art. 2º - O aporte dos recurso s autoriz ados no artigo preced ente será efetuad o, alterna tivame nte, a fundo perdid o, mediante depósi to para aument o de capita l e/ou compen sação de débitos do Estado para com o PARAIBAN, inclus ive os decorr entes de ga rantias honrad as, e será efetiva do no moment o em que os recurso s se tornare m exigív eis.
 
 Parágr afo único - Na hipóte se de aporte a fundo perdido, este limita r-se-á ao valor dos passivo s configu rados nos itens I e II do artigo primei ro desta Lei.
 
-Art. 3Q - Os orçame ntos anuais da Secret aria das Finanças consig narão as dotaçõ es necess árias ao atendim ento dos de- sembol sos previs tos nesta Lei, assim como dos encarg os deles decorren tes.
+Art. 3º - Os orçame ntos anuais da Secret aria das Finanças consig narão as dotaçõ es necess árias ao atendim ento dos de- sembol sos previs tos nesta Lei, assim como dos encarg os deles decorren tes.
 
-Art. 4Q - Esta Lei entra em vigor na data da sua publicaçã o.
+Art. 4º - Esta Lei entra em vigor na data da sua publicaçã o.
 
-Art. 5Q - Revoga m-se as dispos ições em contrá rio.
+Art. 5º - Revoga m-se as dispos ições em contrá rio.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 28 de dezemb ro de 1993; 105Q da Proclam ação da Repúbl ica.
 

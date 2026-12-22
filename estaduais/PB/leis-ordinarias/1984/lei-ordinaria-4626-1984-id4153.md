@@ -21,8 +21,8 @@ LEI N.° 4.626 de 19 84 agosto Reconhece de utilidade públi ca e dá outras pro
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - É reconhecida de Utilidade Pública a Socie dade Beneficiente Antônio Guimarães Machado - SAGMA, com sede em João Pessoa, Capital do Estado.
+**Art. 1º** - É reconhecida de Utilidade Pública a Socie dade Beneficiente Antônio Guimarães Machado - SAGMA, com sede em João Pessoa, Capital do Estado.
 
-**Art. 29** - A presente Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 31 de agosto de 1984;969 da Proclamação da República. DOS CRES SEVA JONTOR. GOVÉRNADOR EM EXERCICIO Luiz Silvio Ramalho Secretário do Interior e Justiça
+**Art. 2º** - A presente Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 31 de agosto de 1984;969 da Proclamação da República. DOS CRES SEVA JONTOR. GOVÉRNADOR EM EXERCICIO Luiz Silvio Ramalho Secretário do Interior e Justiça
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 01/ setembro 1984 Kuterde

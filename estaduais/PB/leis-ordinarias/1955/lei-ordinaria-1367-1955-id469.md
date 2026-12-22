@@ -21,11 +21,11 @@ LEI N. 1.367, de 5 Cria o plano de construção de pequenos açudes.
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - O Govêrno do Estado, quando sol1c1- tado, mandará construir, anualmente, durante cinco (5) anos consecutivos, no mínimo cinco (5) açudes, até 0$ 100.000,00 (cem m11 cruzeiros), por unidade, nos municípios localizados no sertão, ca riri e curimataú.
+**Art. 1º** - O Govêrno do Estado, quando sol1c1- tado, mandará construir, anualmente, durante cinco (5) anos consecutivos, no mínimo cinco (5) açudes, até 0$ 100.000,00 (cem m11 cruzeiros), por unidade, nos municípios localizados no sertão, ca riri e curimataú.
 
-**Art. 22** - O proprietário interessado na construção de um açude, formulara o seu pedido por meio de requerimen to dirigido à Secretaria da Agricultura, Viação e Obras Públicas, acompanhado de uma certidão fornecida pelo Cartório do Registrode Imóveis do município onde se ache situado o imóvel, comprovando que é seu legitimo proprietário e que o mesmo não se acha onera- do•
+**Art. 2º** - O proprietário interessado na construção de um açude, formulara o seu pedido por meio de requerimen to dirigido à Secretaria da Agricultura, Viação e Obras Públicas, acompanhado de uma certidão fornecida pelo Cartório do Registrode Imóveis do município onde se ache situado o imóvel, comprovando que é seu legitimo proprietário e que o mesmo não se acha onera- do•
 
-**Art. 30** - Os pedidos, regularmente formulados, serão atendidos, na ordem de recebimento, e, imediatamente publ1- cados no Órgão Oficial do Estado.
+**Art. 3º** - Os pedidos, regularmente formulados, serão atendidos, na ordem de recebimento, e, imediatamente publ1- cados no Órgão Oficial do Estado.
 
 **§ 18** - Nos periodos de estiagem, o Govêrno do Estado deverá atender preferencialmente, aos municipios em que se constatarem efeitos mais danosos da sêca.
 

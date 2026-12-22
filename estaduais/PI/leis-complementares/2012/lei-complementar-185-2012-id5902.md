@@ -31,7 +31,7 @@ O GOVERNADOR DO ESTADO DO PIAUÍ, Faço saber que o Poder I egislativo decreta e
 
 anexo I deste Decreto. Poder Judiciário, será prestada na forma de suxilio financeiro, derominado auxílio-saúde. Arl 2° Os recursos necessários para a execução do disposto no art. 1° decorrerão das
 
-**Art. 25** O auxilio-saúdo teni natureza indenizatéris e não se incorpora no anulações parciais de dotações orçamentárias indicadas no anexo Il deste Decreto subsidio, vencimento, remuneração, provento ou pensão e não está sujeito à tributução de imnosto de renda e contrituição previdenciória, tenco o seu valor fizado por zio do Presidente do Tribiral, a quem também cabe a sou correção, anualmente.
+**Art. 2º** O auxilio-saúdo teni natureza indenizatéris e não se incorpora no anulações parciais de dotações orçamentárias indicadas no anexo Il deste Decreto subsidio, vencimento, remuneração, provento ou pensão e não está sujeito à tributução de imnosto de renda e contrituição previdenciória, tenco o seu valor fizado por zio do Presidente do Tribiral, a quem também cabe a sou correção, anualmente.
 
 **Art.3°** As alterações pronovidas no Orçamento Goral do Estado ficam incorporadas no Paragado único. Os valores de ansilio poden ser diferenciados por faixa Plano Plurianual 2012 - 2015, Lei n°. 6:154, de 05/01/2012 Ant. 3° As despesas decorrentes de excoução desta Lei correrão à conta das Art.4° Este Decreto entra em vigor na data da sua publicação. dotações orçamentárias prójiras do Poder Judiciario e sua implantação fica condicionado ao atendimento dos revistos previstos na Lei Complementar n° 101, de 04 de maio de 200% - Le de Responsabitidade Fiscal PALÁCIO DE KARNAK, em Teresina PI 30 de MATO de 2012
 

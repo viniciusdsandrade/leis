@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 303, de 10 de dezembro de 2009
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 DECRETO LEGISLATIVO N° 303, DE 10 DE DEZEMBRO DE 2009.
@@ -23,9 +25,9 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIV A DO ESTADO DE RdNDÔNIA:
 
 Faço saber que a Assembleia Legislativa decretou, nos termos do artigo 166 e do artigo 167 do Regimento Interno, e eu, Neodi Carlos Francisco de Oliveira, Presidente, promulgo o seguinte Decreto Legislativo:
 
-Art. 10• Fica concedido o Título Honorífico de Honra ao Mérito ao Senhor MORIO IKEGA WA, pelos relevantes serviços prestados ao Estado, contribuindo efetivamente para o fortalecimento da segurança pública de Rondônia.
+Art. 1º• Fica concedido o Título Honorífico de Honra ao Mérito ao Senhor MORIO IKEGA WA, pelos relevantes serviços prestados ao Estado, contribuindo efetivamente para o fortalecimento da segurança pública de Rondônia.
 
-Art. 20• Este Decreto Legislativo entra em vigor na data de sua publicação.
+Art. 2º• Este Decreto Legislativo entra em vigor na data de sua publicação.
 
 ASSEMBLEIA LEGISLATIVA, 10 d dezembro de 2009.
 

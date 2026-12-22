@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica criado na estrutura da Secretaria das Finanças, o cargo de Diretor Geral, Símbolo DAS-1.
 
-**Art. 20** - As atribuições do cargo de que trata o artigo anterior são as mesmas definidas no art.47, da Lei n° 3.936, de 22 de novembro de 1977.
+**Art. 2º** - As atribuições do cargo de que trata o artigo anterior são as mesmas definidas no art.47, da Lei n° 3.936, de 22 de novembro de 1977.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em Joao Pessoa, 20 de junho de 1983; 95 da Froclamação da República. WILSON LEITE BRA GOVERNADOR Adailton Coelho Costa SECRETÁRIO DA ADMINISTRAÇÃO Pedro Adelson Guedes dos Santos SECRETÁRIO DAS FINANÇAS
 

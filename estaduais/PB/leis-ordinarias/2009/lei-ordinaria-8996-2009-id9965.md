@@ -23,7 +23,7 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faz saber que a As
 
 Art. 1" A servidora pública que tenha filbo(a) portador(a) de deficiência, que esteja sobre sua guarda, e cuja deficiência o tome incapaz, terá sua carga horária de trabalho reduzida em 50% (cinquenta por cento).
 
-**Art. 20** A redução da carga horária de trabalho se dará mediante requerimento, acompanhado de laudo médico aprovado pela perícia médica do Estado e certidão de nascimento do filbo(a) portador(a) de deficiência.
+**Art. 2º** A redução da carga horária de trabalho se dará mediante requerimento, acompanhado de laudo médico aprovado pela perícia médica do Estado e certidão de nascimento do filbo(a) portador(a) de deficiência.
 
 **Art. 3** 0 A autorização do beneficio, deverá ser renovada anualmente observando-se o disposto no artigo 2°.
 

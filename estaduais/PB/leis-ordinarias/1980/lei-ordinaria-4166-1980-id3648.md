@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba, no uso das atribuições que lhe conferem os
 
 **Art. 1°** - Ficam criados três (03) cargos de Secretário Extraordinário, com a finalidade de coordenar as atividades de Comu nicação, Saneamento, Habitação, Esporte e Turismo no Estado.
 
-**Art. 29** - O Chefe do Poder Executivo fica au torizado a, mediante decreto, dispor sobre as atribuições dos titulares dos car gos de que trata a presente lei, os respectivos instrumentos de ação, bem como sobre o remanejamento de órgãos da Administração Direta, Direta Descentralizada, e Indireta, de que tratam os arts. 73 e 74 da lei n° 3.936, de 22 de novembro de 1977.
+**Art. 2º** - O Chefe do Poder Executivo fica au torizado a, mediante decreto, dispor sobre as atribuições dos titulares dos car gos de que trata a presente lei, os respectivos instrumentos de ação, bem como sobre o remanejamento de órgãos da Administração Direta, Direta Descentralizada, e Indireta, de que tratam os arts. 73 e 74 da lei n° 3.936, de 22 de novembro de 1977.
 
 **Art. 3º** - Os Secretários Extraordinários per ceberão vencimento e representação de Secretário de Estado, gozando dos mesmos direitos e prerrogativas, sujeitos, ainda, às incompatibilidades, deveres e con dições de investidura previstos em lei.
 

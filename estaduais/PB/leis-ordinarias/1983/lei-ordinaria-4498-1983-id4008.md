@@ -21,8 +21,8 @@ LEI N.° 4.498 agosto Reconhece de utilidade publica e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de utilidade publica a Sociedade Arlindo Ramalho de Apoio a Educação e ã Saúde - SOCIAR - Casa de Arlindo Ramalho.
+**Art. 1º** - Fica reconhecida de utilidade publica a Sociedade Arlindo Ramalho de Apoio a Educação e ã Saúde - SOCIAR - Casa de Arlindo Ramalho.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publica çao, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 11 de agosto de 1983; 950 da Proclamação da República. WILSON LEITE BRADA Governador LUIZ SILVIO RAMALHO Secretario do Interior e Justiça
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publica çao, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 11 de agosto de 1983; 950 da Proclamação da República. WILSON LEITE BRADA Governador LUIZ SILVIO RAMALHO Secretario do Interior e Justiça
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em/e/ 08 / 1083

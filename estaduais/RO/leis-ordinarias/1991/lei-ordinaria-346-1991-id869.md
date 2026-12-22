@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 346, de 12 de dezembro de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 \*-^
 
 GOVERNO DO ESTADO DE RONDÔNIA
@@ -33,15 +35,15 @@ zado a conceder um abono, em caráter emergencial, no valor de Cr$ 50.000,00 (Ci
 
 **Art. 2°** - Farão jús ao abono os ocupan tes de cargos em comissão.
 
-Art. 3Q - 0 benefício desta Lei não se
+Art. 3º - 0 benefício desta Lei não se
 
 aplicará aos servidores do Poder Legislativo, do Poder Judi\_ ciãrio, do Ministério Público e do Tribunal de Contas.
 
-Art. 4Q - Não incidirão sobre o abono
+Art. 4º - Não incidirão sobre o abono
 
 de que trata o artigo le, as vantagens e adicionais percebidas pelos servidores beneficiados por esta Lei.
 
-Art. 5Q - As despesas decorrentes da execução desta Lei, correrão â conta de dotações orçamentárias próprias.
+Art. 5º - As despesas decorrentes da execução desta Lei, correrão â conta de dotações orçamentárias próprias.
 
 rt. 68 - Esta Lei entrará em vigor em lõ de janeiro de 1992
 
@@ -57,7 +59,7 @@ t» \(à}ü lltfP
 
 02.
 
-Art. 7Q - Revogam-se as disposições em contrario.
+Art. 7º - Revogam-se as disposições em contrario.
 
 Palácio do Governo do Estado de Rondo nia, em 12 de dezembro de 1991, 103Q da República.
 

@@ -109,13 +109,13 @@ j) exercer outras atividades necessarias ao cumprimento de suas finalidades.
 
 **Parágrafo único** - O contrôle a que se refere a alínea "e" dêste Artigo abtange também os gastos da adninistração indireta, financiados con recursos liberados através da Secretaria da Fazenda.
 
-**Art. 69** - A Secretaria do Planejanento é o órgão ao qual compete cumprimento do que dispõe o Art. 79 e Parágrafo Único da Lei Federal nº 4.320, de 17 de narço de 1964.
+**Art. 6º** - A Secretaria do Planejanento é o órgão ao qual compete cumprimento do que dispõe o Art. 79 e Parágrafo Único da Lei Federal nº 4.320, de 17 de narço de 1964.
 
 **Parágrafo único** - A competencia de que trata éste artigo restringe-se às Despesas de Capital.
 
 #### CAPÍTULO III Estrutura Básica da Secrctaria do Planejamento
 
-**Art. 72** - A Secretaria do Planejamento ten a seguinte estrutura basica:
+**Art. 7º** - A Secretaria do Planejamento ten a seguinte estrutura basica:
 
 a) - Gabinete do Secretário (GS)
 
@@ -155,13 +155,13 @@ j) exercer outras atividades necessarias ao cumprimento de suas finalidades.
 
 **Parágrafo único** - O contrôle a que se refere a alínea "e" dêste Artigo abtange também os gastos da adninistração indireta, financiados con recursos liberados através da Secretaria da Fazenda.
 
-**Art. 69** - A Secretaria do Planejanento é o órgão ao qual compete cumprimento do que dispõe o Art. 79 e Parágrafo Único da Lei Federal nº 4.320, de 17 de narço de 1964.
+**Art. 6º** - A Secretaria do Planejanento é o órgão ao qual compete cumprimento do que dispõe o Art. 79 e Parágrafo Único da Lei Federal nº 4.320, de 17 de narço de 1964.
 
 **Parágrafo único** - A competencia de que trata éste artigo restringe-se às Despesas de Capital.
 
 #### CAPÍTULO III Estrutura Básica da Secrctaria do Planejamento
 
-**Art. 72** - A Secretaria do Planejamento ten a seguinte estrutura basica:
+**Art. 7º** - A Secretaria do Planejamento ten a seguinte estrutura basica:
 
 a) - Gabinete do Secretário (GS)
 
@@ -201,13 +201,13 @@ j) exercer outras atividades necessárias ao cumprimento de suas finalidades.
 
 **Parágrafo único** - O contrôle a que se refere a alínea "e" dêste Artigo abtange também os gastos da adninistração indireta, financiados com recursos liberados através da Secretaria da Fazenda.
 
-**Art. 69** - A Secretaria do Planejanento é o órgão ao qual compete cumprimento do que dispõe o Art. 79 e Parágrafo Único da Lei Federal ne 4.320, de 17 de narço de 1964.
+**Art. 6º** - A Secretaria do Planejanento é o órgão ao qual compete cumprimento do que dispõe o Art. 79 e Parágrafo Único da Lei Federal ne 4.320, de 17 de narço de 1964.
 
 **Parágrafo único** - A competencia de que trata êste artigo restringe-se s Despesas de Capital.
 
 #### CAPÍTULO III Estrutura Básica da Secrotaria do Planejamento
 
-**Art. 72** - A Secretaria do Flanejanento ten a seguinte estrutura básica:
+**Art. 7º** - A Secretaria do Flanejanento ten a seguinte estrutura básica:
 
 a) - Gabinete do Secretário (GS)
 
@@ -241,7 +241,7 @@ g) nanter biblioteca especializada;
 
 h) divulgar a documentação existente e de interêsse da promoção do desenvolvimento; 1) exercer outras tarefas necessárias ao cumprimento de suas - finalidades.
 
-**Art. 98** - À Divisão de Assessoria Geral, compete:
+**Art. 9º** - À Divisão de Assessoria Geral, compete:
 
 a) assessorar o Secretário nos assuntos de planejamento ecôno- , mico e social do Estado;
 

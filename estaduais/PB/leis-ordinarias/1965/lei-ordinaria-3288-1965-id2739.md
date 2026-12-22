@@ -21,8 +21,8 @@ LEI N.° 3.288 de 1965 abril , de 12 de Dispõe sôbre aposentadoria de servidor
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Os servidores do Quadro Especial da Secre taria das Finanças que façam prova de terem integrado as Fôrças Ar madas durante o último conflito mundial, em operação de guerra ou em atividades de comboio e patrulhamento e que contem ou venham con tar mais de trinta (30) anos de serviço prestado ao Estado, n a forma dos arts. 93 e 133 da Lei nº 952, de 5 de novembro de 1953, ao se aposentarem terão incorporados aos seus proventos, a gratificação percentual instituida pelo art. 4º da Lei nº 2.634, de 23 de dezembro de 1961, e de acôrdo com o dispôsto no Decreto nº 3.377., de 8 de outubro de 1962.
+**Art. 1º** - Os servidores do Quadro Especial da Secre taria das Finanças que façam prova de terem integrado as Fôrças Ar madas durante o último conflito mundial, em operação de guerra ou em atividades de comboio e patrulhamento e que contem ou venham con tar mais de trinta (30) anos de serviço prestado ao Estado, n a forma dos arts. 93 e 133 da Lei nº 952, de 5 de novembro de 1953, ao se aposentarem terão incorporados aos seus proventos, a gratificação percentual instituida pelo art. 4º da Lei nº 2.634, de 23 de dezembro de 1961, e de acôrdo com o dispôsto no Decreto nº 3.377., de 8 de outubro de 1962.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 12 de Abril de 1965; 77º da Proclamagão da República.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 12 de Abril de 1965; 77º da Proclamagão da República.
 
 PUBLICADO NOD. OF DESTA DATA 4 1965 Rep en 30. .3.65

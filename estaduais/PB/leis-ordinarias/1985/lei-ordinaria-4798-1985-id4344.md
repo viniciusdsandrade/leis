@@ -21,13 +21,13 @@ LEI N.° 4.7.98 de 19 85 DEZEMBRO Autoriza o Poder Executivo a conceder garantia
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executivo autorizado a pres tar garantia em favor da Companhia Integrada de Desenvolvimento Agrope cuário da Paraíba - CIDAGRO, nos termos desta Lei.
+**Art. 1º** - Fica o Poder Executivo autorizado a pres tar garantia em favor da Companhia Integrada de Desenvolvimento Agrope cuário da Paraíba - CIDAGRO, nos termos desta Lei.
 
-**Art. 28** - A garantia ora autorizada será prestada mediante fiança do Tesouro do Estado e/ou contratação de fiança bancá ria, com vinculação contratual de créditos feitos à conta de depósitos do Tesouro Estadual, junto ao Banco do Estado da Paraiba, provenientes de quotas do Imposto Sobre Circulação de Mercadorias - ICM, das quotas do Fundo de Participação dos Estados - FPE e outras receitas.
+**Art. 2º** - A garantia ora autorizada será prestada mediante fiança do Tesouro do Estado e/ou contratação de fiança bancá ria, com vinculação contratual de créditos feitos à conta de depósitos do Tesouro Estadual, junto ao Banco do Estado da Paraiba, provenientes de quotas do Imposto Sobre Circulação de Mercadorias - ICM, das quotas do Fundo de Participação dos Estados - FPE e outras receitas.
 
 Parágrafo Único - A vinculação contratual dos crédi crédi tos de que trata este artigo far-se-á sob a forma de caução de tos, nos valores que forem exigíveis.
 
-**Art. 30** - 0 objeto das obrigações garantidas por au torização desta Lei é a utilização, através de contrato de locação, de armazens a serem construídos, objetivando fomentar a agricultura do Es tado da Paraíba.
+**Art. 3º** - 0 objeto das obrigações garantidas por au torização desta Lei é a utilização, através de contrato de locação, de armazens a serem construídos, objetivando fomentar a agricultura do Es tado da Paraíba.
 
 Parágrafo Único - As obrigações garantidas em decor rência desta Lei, têm as seguintes características básicas:
 
@@ -39,8 +39,8 @@ I - Valor do contrato: CR$ 56.700.000.000 (cin quenta e seis bilhões e setecent
 
 II - Vigência - 08 (oito) anos, propagando-se automaticamente até a final quitação de todas as obrigações contra tuais, seus encargos e acessórios.
 
-**Art. 48** - A garantia de vinculação de quotas do Imposto Sobre Circulação de Mercadorias - ICM, do Fundo de Parti pação dos Estados - FPE e outras receitas, será cumprida perante a Instituição Financeira que se obrigar como fiadora da Companhia In tegrada de Desenvolvimento Agropecuário da Paraíba - CIDAGRO.
+**Art. 4º** - A garantia de vinculação de quotas do Imposto Sobre Circulação de Mercadorias - ICM, do Fundo de Parti pação dos Estados - FPE e outras receitas, será cumprida perante a Instituição Financeira que se obrigar como fiadora da Companhia In tegrada de Desenvolvimento Agropecuário da Paraíba - CIDAGRO.
 
-**Art. 59** - O Poder Executivo, durante toda a vi gência da obrigação garantida, fará incluir, em sua proposta orça mentária anual, dotação suficiente de recursos para, em cada exerci cio, fazer face à obrigação principal garantida, seus encargos e acessórios.
+**Art. 5º** - O Poder Executivo, durante toda a vi gência da obrigação garantida, fará incluir, em sua proposta orça mentária anual, dotação suficiente de recursos para, em cada exerci cio, fazer face à obrigação principal garantida, seus encargos e acessórios.
 
-**Art. 69** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, João Pessoa, 13 de dezembro de 1985; 978 da Proclamação da Repú blica. JOSE CARLOS DA SILVA JUNIOR GOVERNADOR EM EXERCÍCIO Pedro Adelson Guedes dos Santos Secretário das Finanças Francisco de Assis Benevides Gadelha Secretário da Agricultura e Abastecimento
+**Art. 6º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, João Pessoa, 13 de dezembro de 1985; 978 da Proclamação da Repú blica. JOSE CARLOS DA SILVA JUNIOR GOVERNADOR EM EXERCÍCIO Pedro Adelson Guedes dos Santos Secretário das Finanças Francisco de Assis Benevides Gadelha Secretário da Agricultura e Abastecimento

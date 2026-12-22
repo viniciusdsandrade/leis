@@ -25,4 +25,4 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - A preferência assegurada por esta lei, deverá constar em ítem próprio, em todos os editais a serem publicados por qualquer Repartição do Governo Estadual.
 
-**Art. 30** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 22 de dezembro de 1978; 909 da Proclamação da República. Derivas Acusa Neto GOVERNADOR ( Luiz Alberto Moreira Coutinho ) ( Homero Leai
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 22 de dezembro de 1978; 909 da Proclamação da República. Derivas Acusa Neto GOVERNADOR ( Luiz Alberto Moreira Coutinho ) ( Homero Leai

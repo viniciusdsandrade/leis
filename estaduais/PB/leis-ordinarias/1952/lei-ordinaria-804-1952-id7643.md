@@ -19,7 +19,7 @@ baixado_em: 2026-10-13
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica criado o Distrito de Boi Velho, com séde na vila do mesmo nome, no Município de Monteiro, com os seguin tes limites: ao sul, o riacho de Boa Vista e suas águas, começam do da nascente do referido riacho, até onde faz barra com o riacho de Sao Paulo; ao nascente, o riacho de São Paulo, até a Fazenda de Joa quim Duarte Dantas, seguindo daí em diante pela divisão de Joaquim Duarte Dantas com os herdeiros de Sérgio Dantas, até o limite de Sumé; ao poente, a dependência das águas do Pajeú; e ao norte, as águas de Pernambuco.
+**Art. 1º** - Fica criado o Distrito de Boi Velho, com séde na vila do mesmo nome, no Município de Monteiro, com os seguin tes limites: ao sul, o riacho de Boa Vista e suas águas, começam do da nascente do referido riacho, até onde faz barra com o riacho de Sao Paulo; ao nascente, o riacho de São Paulo, até a Fazenda de Joa quim Duarte Dantas, seguindo daí em diante pela divisão de Joaquim Duarte Dantas com os herdeiros de Sérgio Dantas, até o limite de Sumé; ao poente, a dependência das águas do Pajeú; e ao norte, as águas de Pernambuco.
 
 **Art. 2º** - Fica, igualmente, criado um Cartório do Registro Civil, de Nascimentos e Óbitos.
 
@@ -35,7 +35,7 @@ O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta 
 
 **Art. 2º** - Para atender às despesas com a execuçao da presente Lei, fica aberto o crédito especial de G$ 4.800,00 (qua tro mil e oitocentos cruzeiros), a partir do exercício de 1952.
 
-**Art. 32** - A presente Lei entrará em vigor a 19 de janeiro de 1952, revogadas as disposiçoes em contrario. Paço da Assembléia Legislativa do Estado da Parai ba, 16 de outubro de 1952. Ivan Bichara Sobreira PRESIDENTE Tertuliano Corrêa da Costa Brito 18 SECRETÁRIO Fernando Paulo Carrilho Milanês 2° SECRETÁRIO (Publicada no "Diário Oficial" de 23.10.52).
+**Art. 3º** - A presente Lei entrará em vigor a 19 de janeiro de 1952, revogadas as disposiçoes em contrario. Paço da Assembléia Legislativa do Estado da Parai ba, 16 de outubro de 1952. Ivan Bichara Sobreira PRESIDENTE Tertuliano Corrêa da Costa Brito 18 SECRETÁRIO Fernando Paulo Carrilho Milanês 2° SECRETÁRIO (Publicada no "Diário Oficial" de 23.10.52).
 
 LEI Nº 805, de 16 de outubro de 1952. Concede pensão.
 

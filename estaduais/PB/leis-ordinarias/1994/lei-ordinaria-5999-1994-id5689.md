@@ -29,7 +29,7 @@ Art. lQ -
 
 VI - Manter intercâmbio com entidades nacionais es pecializadas, públicas ou privadas, estas Últimas reconhecidamente idôneas e recomendadas pelo Juiz da Infância e da Juventude em que tiverem sede;
 
-Art. 5Q - A CEJA que terá (10) membros efetivos e igual número de suplentes, será composta:
+Art. 5º - A CEJA que terá (10) membros efetivos e igual número de suplentes, será composta:
 
 ... ... ...... ............................ .. .. .. .... ... . . . . ... .. ... ................... .... . .... . .. .... § 3Q - O Cargo de membro da CEJA, não remunerado e considerado serviço público relevante, é de designação do Presidente do Tribunal de Justiça, exceto no que pertine aos incisos I I I e te ar tigo.
 

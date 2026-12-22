@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu ~allciollU a seguinte Lei:
 
-**Art. 10** Fica concedido o Título de Cidadã Paraibana à Senhora Maria Valéria Vasconcelos Rezende .
+**Art. 1º** Fica concedido o Título de Cidadã Paraibana à Senhora Maria Valéria Vasconcelos Rezende .
 
 **Art. 2** 0 Esta Lei entra em vigor na data de sua publicação.
 

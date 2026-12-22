@@ -21,10 +21,10 @@ LEI N. 958, de 13 de de 1953 novembro Autoriza o Govêrno do Esta do a auxiliar 
 
 O Governador do Estado da Paralba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a abrir o crédito especial de ($ 100.000,00 (cem mil cruzeiros) destinado a auxilior e construção do Ginásio Santo Antônio, da cidade de Guarabira.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir o crédito especial de ($ 100.000,00 (cem mil cruzeiros) destinado a auxilior e construção do Ginásio Santo Antônio, da cidade de Guarabira.
 
-**Art. 20** - A abertura do crédito referido noar tigo anterior denenderá do saldo vorificedo na execução orça - mentária, ficendo a vigência do mesmo crédito porrogada até o exercício de 1954.
+**Art. 2º** - A abertura do crédito referido noar tigo anterior denenderá do saldo vorificedo na execução orça - mentária, ficendo a vigência do mesmo crédito porrogada até o exercício de 1954.
 
-**Art. 30** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições en contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 13 de novembro de 1953; 650 da Proclamação da Re publica. João Femen de do se Homonisa
+**Art. 3º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições en contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 13 de novembro de 1953; 650 da Proclamação da Re publica. João Femen de do se Homonisa
 
 Publicada no DIÁRIO OFICIAL de 15 do corrente. SIOREIARIA DO GOVARIO, 16-Movembro-1953. ilantzuy

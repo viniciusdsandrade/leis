@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 3º** - 0 Estado da Paraíba vinculará recursos de Imposto sobre Circulação de Mercadorias - ICH como garantia às opera ções referidas no Art. 19 desta Lei, em montante suficiente a assegu rar o pagamento dos serviços e obras realizadas nos termos deste diploma legal.
 
-**Art. 49** - O Poder Executivo fara incluir nos orçamen tos dos exercícios financeiros, a partir de 1983, dotações orçamentá pias suficientes pera a cobertura das responsabilidades contraídas
+**Art. 4º** - O Poder Executivo fara incluir nos orçamen tos dos exercícios financeiros, a partir de 1983, dotações orçamentá pias suficientes pera a cobertura das responsabilidades contraídas
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 0 / sonaro/ 10 82 ameide
 

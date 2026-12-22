@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica reconhecida de Utilidade Pública a ASSOCIAÇÃO DE DESENVOLVIMENTO COMUNITÃRIO DE EMAS, com sede e foro na cidade de Emas, neste Estado.
 
-Art. 2Q - Esta Lei entra em vigor na data da sua publicação.
+Art. 2º - Esta Lei entra em vigor na data da sua publicação.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 25 de setembro de 1992; 104Q da Proclamação da República.
 

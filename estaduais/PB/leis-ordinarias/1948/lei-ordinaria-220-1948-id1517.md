@@ -21,8 +21,8 @@ LEI N° 220, DE 19 DE NOVEMBRO DE 1948.
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - A partir de 18 de janeiro de 1949, • distrito e vila de Imorotí, no município de Princesa Isabel , voltarão à antiga denominação de Água Branca.
+**Art. 1º** - A partir de 18 de janeiro de 1949, • distrito e vila de Imorotí, no município de Princesa Isabel , voltarão à antiga denominação de Água Branca.
 
-**Art. 28** - Revogam-se as disposições em contra rio. Paço da Assembleia Legislativa do Estado da Paraíba, em 19 de Novembro de 1948. Hari didino bents PRESIDENTE Joao Filhe Fantz 18 SECRETÁRIO 28 SECRETÁRIO.
+**Art. 2º** - Revogam-se as disposições em contra rio. Paço da Assembleia Legislativa do Estado da Paraíba, em 19 de Novembro de 1948. Hari didino bents PRESIDENTE Joao Filhe Fantz 18 SECRETÁRIO 28 SECRETÁRIO.
 
 Publieado NU DIÁRIO OFICIAL de 23 de novembro corrente. SECRETARIA DA ASSEMBLÉIA, ¿3¿NOVembrO-19/18 IT Secretario

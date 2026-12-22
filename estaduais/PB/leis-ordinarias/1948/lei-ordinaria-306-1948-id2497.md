@@ -21,7 +21,7 @@ LEI N. 306 de 31 de DEZEMBRO de 1948 Autoriza o Poder Executivo adgado da Paraib
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte Lei :
 
-**Art. 19** - Fica,o Poder Executivo autorizado , depois de procedido rigoroso exame da situação econômica financeira do Banco do Estadò da Paraíba S.A., e se as con clusões dêsse exame não aconselharem o contrário, a supa crever e adquirir ações do citado Banco em valor que repre, sente a maloria, afim de obter o controle do seu capital • transformá-lo em estabelecimento de crédito oficial.
+**Art. 1º** - Fica,o Poder Executivo autorizado , depois de procedido rigoroso exame da situação econômica financeira do Banco do Estadò da Paraíba S.A., e se as con clusões dêsse exame não aconselharem o contrário, a supa crever e adquirir ações do citado Banco em valor que repre, sente a maloria, afim de obter o controle do seu capital • transformá-lo em estabelecimento de crédito oficial.
 
 **Parágrafo único** - o exame mencionado nêste aI tigo será levado a efeito por comissão nomeada pelo Poder Executivo e se comporá de pessoas idôneas, estranhas mesmo Banco.
 
@@ -29,6 +29,6 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 dez milhões de cruzeiros, prazos e juros a convencionar.
 
-**Art. 30** - Como garantia do empréstimo a ser
+**Art. 3º** - Como garantia do empréstimo a ser
 
 Publicado no dia 4 de janeiro corrente no DI- ARIO OFICIAL. secretaria de Governo, de janeiro de 1949

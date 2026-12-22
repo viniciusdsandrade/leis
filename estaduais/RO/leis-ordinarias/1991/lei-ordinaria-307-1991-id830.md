@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 307, de 15 de abril de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNADORIA
 
 LEI N9 307 , DE 15 DE ABRIL DE 1991.
@@ -21,9 +23,9 @@ Cria Biblioteca Pública de Rondônia, e dá outras pro vidências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA , faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-Art. 1Q - Fica criada a Biblioteca Pública de Rondônia, órgão autônomo, com sede e foro em Porto Ve lho, com autonomia administrativa, financeira e patrimonial, subor dinada diretamente ao Governador do Estado.
+Art. 1º - Fica criada a Biblioteca Pública de Rondônia, órgão autônomo, com sede e foro em Porto Ve lho, com autonomia administrativa, financeira e patrimonial, subor dinada diretamente ao Governador do Estado.
 
-**Art. 29** - A Biblioteca Pública de Rondônia, destina-se a promover, pelos meios ao seu alcance, a di fusão da cultura geral, competindo-lhe:
+**Art. 2º** - A Biblioteca Pública de Rondônia, destina-se a promover, pelos meios ao seu alcance, a di fusão da cultura geral, competindo-lhe:
 
 I - oferecer a estudantes e pesquisa dores a documentação necessária aos seus trabalhos;
 
@@ -31,21 +33,21 @@ II - manter serviços de extensão bi\_ bliotecária e cultural, franqueados ao 
 
 III - cooperar na criação e manutenção de bibliotecas e salas de leituras públicas no interior do Esta do.
 
-**Art. 39** - Fica o Poder Executivo au torizado a destinar, para constituir o acervo inicial da Bibliote ca, ora criada, as coleções das bibliotecas das repartições públi cas estaduais, reservadas, porém a cada uma delas as obras espe cializadas indispensáveis ãs suas atividades normais.
+**Art. 3º** - Fica o Poder Executivo au torizado a destinar, para constituir o acervo inicial da Bibliote ca, ora criada, as coleções das bibliotecas das repartições públi cas estaduais, reservadas, porém a cada uma delas as obras espe cializadas indispensáveis ãs suas atividades normais.
 
 r~ GOVERNADORIA 02.
 
-**Art. 49** - Fica criado o cargo em comis são de Diretor da Biblioteca Pública de Rondônia.
+**Art. 4º** - Fica criado o cargo em comis são de Diretor da Biblioteca Pública de Rondônia.
 
 **Parágrafo único** - A remuneração do car go em comissão a que se refere este artigo terá valor igual ao CDS-2.
 
-**Art. 59** - Aos titulares do cargo de Bibliotecário será exigido o diploma ou certificado de conclusão de Curso de Biblioteconomia passado por escolas oficialmente re conhecidas e com experiência de, pelo menos, 02 ( dois ) anos na área.
+**Art. 5º** - Aos titulares do cargo de Bibliotecário será exigido o diploma ou certificado de conclusão de Curso de Biblioteconomia passado por escolas oficialmente re conhecidas e com experiência de, pelo menos, 02 ( dois ) anos na área.
 
-**Art. 69** - A Biblioteca Pública de Ron
+**Art. 6º** - A Biblioteca Pública de Ron
 
 dônia será instalada em prédio convenientemente adaptado, cumprin do ao Governo providenciar a construção de sua sede definitiva , para o que incluirá verba própria nos orçamentos.
 
-**Art. 79** - A Biblioteca Pública de Ron
+**Art. 7º** - A Biblioteca Pública de Ron
 
 dônia, de livre acesso, deverá oferecer serviços gratuitamente e terá o seu funcionamento diário das 8:00 horas às 22:00 horas , ininterruptamente, com exceção aos domingos:
 

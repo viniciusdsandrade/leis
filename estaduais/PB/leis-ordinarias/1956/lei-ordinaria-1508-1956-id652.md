@@ -23,10 +23,10 @@ O Governador do Estado da Paraíba: Paço saber que o Poder Legislativo decreta 
 
 Art. 1l - A gratificação "pro-labore" dos com ponentes do Conselho de Contribuintes é fixada em 0$ 200,00 (duzen tos cruzeiros) por sessão, no máximo de três (3) por mês, sendo a bonada ao Secretário do referido órgão coletivo a gratificação de $ 160,00 (cento e sessenta cruzeiros) por sessão.
 
-**Art. 20** - Os Membros do Tribunal da Fazenda , perceberão a gratificação de ($ 400,00 (quatrocentos cruzeiros) por sessão a que comparecerem, no máximo de quatro (4) por mês, caben do ao respectivo Secretário a gratificação de 0$ 300,00 (trezentos cruzeiros) por sessão.
+**Art. 2º** - Os Membros do Tribunal da Fazenda , perceberão a gratificação de ($ 400,00 (quatrocentos cruzeiros) por sessão a que comparecerem, no máximo de quatro (4) por mês, caben do ao respectivo Secretário a gratificação de 0$ 300,00 (trezentos cruzeiros) por sessão.
 
-**Art. 30** - A gratificação do Conselho de Con - tribuintes será paga a partir do mes de janeiro do corrente ano.
+**Art. 3º** - A gratificação do Conselho de Con - tribuintes será paga a partir do mes de janeiro do corrente ano.
 
 Art. 4e - As sessões que excederem ao número fixado nesta Lei, convocadas por interêsse da Fazenda, não serão remuneradas.
 
-**Art. 50** Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em 16 de agosto de 1956, 682 da Proclamação da Republica.
+**Art. 5º** Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em 16 de agosto de 1956, 682 da Proclamação da Republica.

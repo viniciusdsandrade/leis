@@ -21,6 +21,6 @@ LEI N° 2.030 DE 7 DE DE 19 59• Autoriza elevação de pensão.
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 19** - Fica autorizado o Governador do Estado a elevar de 9$ 700,00 (setecentos cruzeiros) para ( 1.500,00 (hum mil e quinhentos cruzeiros) a pensão concedida à viúva Zul mira Lima das Mercês:
+**Art. 1º** - Fica autorizado o Governador do Estado a elevar de 9$ 700,00 (setecentos cruzeiros) para ( 1.500,00 (hum mil e quinhentos cruzeiros) a pensão concedida à viúva Zul mira Lima das Mercês:
 
 **Art. 2°** - Revogan-se as disposições em contra rio• Paço da Assembléia Legislativa do Estado da Pa raíba, 7 de Abril de 1959• Ai Semana fins PRESIDENTS sei rumando SECRETÁRIO 1ª Frase SECRETÁRIO 2ª

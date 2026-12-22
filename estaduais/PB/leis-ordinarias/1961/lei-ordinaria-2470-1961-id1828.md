@@ -21,7 +21,7 @@ LEI N. 2.470, de 14 de OUTUBRO de 19 61 Majora o imposto sôbre Ven outras bre t
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica elevada para 4,44% a alíquota do Imposto sôbre Vendas e Consignações.
+**Art. 1º** - Fica elevada para 4,44% a alíquota do Imposto sôbre Vendas e Consignações.
 
 **Art. 2º** - As Taxas Rodoviárias e de Serviços de Trânsito passam a ser cobradas de conformidade com as tabelas anexas à presente Lei.
 
@@ -39,7 +39,7 @@ d) Serviços de Assiatência Social;
 
 e) Instituições de Ensino.
 
-**Art. 58** - Fica criada a Taxa de hxpediente à base d e C$ 2,00 (dois cruzeiros) sôbre cada despacho de exportação e de
+**Art. 5º** - Fica criada a Taxa de hxpediente à base d e C$ 2,00 (dois cruzeiros) sôbre cada despacho de exportação e de
 
 PUBLICADO NO I LESTA LA A / 1061. [m15/ 10
 
@@ -51,11 +51,11 @@ Art. 6ª - A renda proveniente de emolumentos dos serviços policiais passará a
 
 **Parágrafo único** - Enquanto não fôr posto en circula - ção o sêlo policial, será utilizado o sêlo adesivo estadual.
 
-**Art. 78** - Fica o Chefe do Poder Executivo autorizado a elevar para até 1% (um por cento) a percentagem do produto da arrecadação do imposto de vendas e consignações, destinada, nos têrmos do artigo 28, da Lei n° 1.507, de 14 de agosto de 1956, às despesas com pesquisas, estudos e planejamento rela tivos ao desenvolvimento econômico do Estado, a cargo do Con selho Estadual do Desenvolvimento ou órgão que o suceder.
+**Art. 7º** - Fica o Chefe do Poder Executivo autorizado a elevar para até 1% (um por cento) a percentagem do produto da arrecadação do imposto de vendas e consignações, destinada, nos têrmos do artigo 28, da Lei n° 1.507, de 14 de agosto de 1956, às despesas com pesquisas, estudos e planejamento rela tivos ao desenvolvimento econômico do Estado, a cargo do Con selho Estadual do Desenvolvimento ou órgão que o suceder.
 
-**Art. 82** - Esta Lei entrará em vigor na data de sua pu blicação, exceto quanto à Taxa de Expediente, que será arreca dada a partir de 1º de janeiro de 1962.
+**Art. 8º** - Esta Lei entrará em vigor na data de sua pu blicação, exceto quanto à Taxa de Expediente, que será arreca dada a partir de 1º de janeiro de 1962.
 
-**Art. 92** - Revogan-se as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 14 de outubro de 1951; 722 da Proclamação da República. здоло м.
+**Art. 9º** - Revogan-se as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 14 de outubro de 1951; 722 da Proclamação da República. здоло м.
 
 TABELAS ANEXAS A LEI Nº 2,470, DE 14 DE OUTUBRO DE 1961 TAXA RODOVIARIA
 

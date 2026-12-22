@@ -21,7 +21,7 @@ LEI N.1.747 de 25 de julho de 1957 Cria o município e comarca de Jo aseirinho e
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - É criado o município e comarca de Joaseirinho, com sede na atual vila do mesmo nome, que fica elevada à categoria de cidade.
+**Art. 1º** - É criado o município e comarca de Joaseirinho, com sede na atual vila do mesmo nome, que fica elevada à categoria de cidade.
 
 **Parágrafo único** - O município de Joaseirinho, constitui do na sua quase totalidade pelo território do distrito, tem os se - guintes limites:
 
@@ -43,7 +43,7 @@ Prefeito, Vice-Prefeito e Vereadores do município, o Poder Execu tivo será exe
 
 **Art. 5º** - É criado na comarca de Joaseirinho um cartório de Tabelião Público e Notas, Oficial do Registro de Imóveis Registros Facultativos de Títulos e Documentos, de Protestos de Letras e Esorivão do Civel, Órgãos e seus anexos, do Crime e Exe cuções Criminais.
 
-**Art. 69** - Fica pertencendo à comarca o Cartório do Registro Civil das Pessas naturais do extinto distrito de Joasei- tinho, respeitados os direitos do atual serventuário.
+**Art. 6º** - Fica pertencendo à comarca o Cartório do Registro Civil das Pessas naturais do extinto distrito de Joasei- tinho, respeitados os direitos do atual serventuário.
 
 **Art. 7º** - Fica extinto o Sub-Comissariado de Polícia do antigo distrito e criado o Comissariado de Polícia do municípi o de Joaseirinho, com os respectivos suplentes, na forma da Lei em vigor.
 
@@ -51,4 +51,4 @@ Prefeito, Vice-Prefeito e Vereadores do município, o Poder Execu tivo será exe
 
 especial ate a importância de cento e cinquenta mil cruzeiros ... ( @ 150.000,00)•
 
-**Art. 99** - A instalação do municipio ora criado dar-se á noventa (90) dias após a publicação desta Lei, e a comarca será instalada no dia lº de Janeiro de 1959, revogadas as disposi - ções em contrario. Palácio do Governo do Estado da Paraíba, en João Pessoa , 25 de Julho de 1957, 692 da Prochamação da Republica. Paris lihsica
+**Art. 9º** - A instalação do municipio ora criado dar-se á noventa (90) dias após a publicação desta Lei, e a comarca será instalada no dia lº de Janeiro de 1959, revogadas as disposi - ções em contrario. Palácio do Governo do Estado da Paraíba, en João Pessoa , 25 de Julho de 1957, 692 da Prochamação da Republica. Paris lihsica

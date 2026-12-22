@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 15778/1992 Nor
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/26526"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Lei%207084.pdf"
 sha256_fonte: "afbde112dbf65be209852a8a1473b8057caf4c2041efa6465cf60779dff12ce6"
-sha256_texto: "a4dbf9736efc9b69248d36c4b16308786078f00601465f55a8e3367a90da0a52"
+sha256_texto: "eb0ee47d3c25d0dff596e8562e7851b635d484a121f79273411e7aa9b66c06c9"
 baixado_em: "2026-12-22"
 ---
 
@@ -26,13 +26,13 @@ Condiciona a contratação de obras, projetos, serviç~s e fornecimentos ao Muni
 
 Faço saber, no uso das atribuições que me obrigam os parágrafos 512 e 72, do arte 77, da Lei Orgânica, que a Câmara Municipal aprovou e eu promulgo a seguinte Lei:
 
-Art. 12• A contratação da execução de obras, elaboração de projetos, prestação de serviços e fornecimentos em geral ao Municipio de Porto A 1egre, em qualquer de seus órgãos, fundações ou empresas, será condicionada à apresentação, por parte das empresas se1ecionadas para tanto, dos seguintes documentos:
+Art. 1º• A contratação da execução de obras, elaboração de projetos, prestação de serviços e fornecimentos em geral ao Municipio de Porto A 1egre, em qualquer de seus órgãos, fundações ou empresas, será condicionada à apresentação, por parte das empresas se1ecionadas para tanto, dos seguintes documentos:
 
 I - Certidão Negativa de Tributos Municipais, expedida pela Secretaria Municipal da Fazenda; 11 - Certificado de Regularização do Fundo de Garantia do Tempo de Serviço, fornecido pela Caixa Econômica Federal; e 111 - Certidão de Regularidade de Situação, expedida pelo Instituto Nacional de Seguridade Social.
 
 **Parágrafo único.** A apresentação da documentação constante dos incisos acima habilitará a empresa por 12 (doze) meses.
 
-Art. 22• Os documentos acimareferidosdever~ ser apresentados jun-
+Art. 2º• Os documentos acimareferidosdever~ ser apresentados jun-
 
 ColMARA MUNICIPAL DE PORTO ALEGRE inl) AV. LOUREIRO DA SILV ••••2&& - FONE \*28-C5055 PROC. N2~~'i~'/91 RIO GRANDE DO SUL PLL Nº 121191
 

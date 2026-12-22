@@ -21,10 +21,10 @@ LEI Nº 659, de 5 de dezembro de 1951. Abre crédito especial para auxi- ljar o 
 
 O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica aberto o crédito especial de $ 20 000,00 (vinte mil cruzeiros), destinado a auxiliar o Conselho Regional de Desportos dêste Estado.
+**Art. 1º** - Fica aberto o crédito especial de $ 20 000,00 (vinte mil cruzeiros), destinado a auxiliar o Conselho Regional de Desportos dêste Estado.
 
-**Art. 22** - A importância do presente crédi to especial ficará à disposição do Presidente do Conselho Re- glonal de Desportos, para pagamento das despesas da entidade.
+**Art. 2º** - A importância do presente crédi to especial ficará à disposição do Presidente do Conselho Re- glonal de Desportos, para pagamento das despesas da entidade.
 
-**Art. 38** - Revogam-se as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 5 de dezembro de 1951; 63º da Proclamação da República. Jano Feneceuls de lima
+**Art. 3º** - Revogam-se as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 5 de dezembro de 1951; 63º da Proclamação da República. Jano Feneceuls de lima
 
 Publicada no DIARIC OFCIAL de & do corrente.

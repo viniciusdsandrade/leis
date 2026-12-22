@@ -23,9 +23,9 @@ O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta 
 
 #### CAPÍTULO I Ra Universidade e seus fins
 
-**Art. 10** - É criada a Universidade da Paraiba, com sede na cidade de João Pessoa, capital do Estado, instituição de ensino superior e de alta pesquisa, com personalidade jurídica, dotada de autonomia administrativa, financeira, didática e disciplinar, nos têrmos da legislação federal e dos Estatutos que a re gulamentarão.
+**Art. 1º** - É criada a Universidade da Paraiba, com sede na cidade de João Pessoa, capital do Estado, instituição de ensino superior e de alta pesquisa, com personalidade jurídica, dotada de autonomia administrativa, financeira, didática e disciplinar, nos têrmos da legislação federal e dos Estatutos que a re gulamentarão.
 
-**Art. 29** - A Universidade da Paraíba tem por finalidades:
+**Art. 2º** - A Universidade da Paraíba tem por finalidades:
 
 a) ministrar, manter, desenvolver e aperfei - çoar o ensino superior nos institutos que a compõem, bem como ou tras modalidades de ensino necessárias à realização de seus objetivos;
 
@@ -43,7 +43,7 @@ e) facilitar a educação física dos estudantes e aperfeiçoar-lhes a formaçã
 
 f) contribuir para o desenvolvimento da solidariedade hu mana, especialmente no campo social e cultural, em defesa da civil1- zação.
 
-**Art. 32** - A Universidade da Paraiba rege-se pela Legisla ção federal do ensino, pelas disposições desta Lei e dos seus Estaty tos, dos Regulamentos e Regimentos que forem aprovados.
+**Art. 3º** - A Universidade da Paraiba rege-se pela Legisla ção federal do ensino, pelas disposições desta Lei e dos seus Estaty tos, dos Regulamentos e Regimentos que forem aprovados.
 
 #### CAPÍTULO II Da Constituição da Universidade
 
@@ -59,9 +59,9 @@ Art. 5e - Por deliberação do Conselho Universitário, e na forma da legislaç�
 
 **Parágrafo único** - Poderá fazer parte da Universidade da Paraíba a Escola Superior de Agronomia do Nordeste, localizada no muni cípio de Areia, dependendo a incorporação de autorização do Govêrno Fg deral.
 
-**Art. 60** - Será disciplinado em Regulamento o funcionamento dos cursos de caráter propedêutico, técnico ou de aplicação de gráu médio, anexo a estabelecimentos integrantes da Universidade e aos mesmos subordinados didatica e administrativamente.
+**Art. 6º** - Será disciplinado em Regulamento o funcionamento dos cursos de caráter propedêutico, técnico ou de aplicação de gráu médio, anexo a estabelecimentos integrantes da Universidade e aos mesmos subordinados didatica e administrativamente.
 
-**Art. 78** - O estabelecimento de ensino superior para incor poração à Universidade deverá provar:
+**Art. 7º** - O estabelecimento de ensino superior para incor poração à Universidade deverá provar:
 
 a) que tem por fim ministrar ensino que se enquadra nos objetivos da Universidade;
 
@@ -77,7 +77,7 @@ c) - que está devidamente reconhecido pelo Govêrno Fede - ral.
 
 #### CAPÍTULO III Dos órgãos de Administração Universitária
 
-**Art. 80** - A Universidade tem por órgãos de sua administra ção:
+**Art. 8º** - A Universidade tem por órgãos de sua administra ção:
 
 a) Assembléia Universitária
 
@@ -85,7 +85,7 @@ b) Conselho Universitário
 
 c) Reitoria.
 
-**Art. 92** - A Assembléia Universitária constituida pelo con junto de todos os professores das escolas congregadas e por um repre - sentante do pessoal administrativo e do corpo discente de cada uma des sas escolas, se reunirá ordinariamente, duas vêzes por ano, nas épocas fixadas no seu Estatuto, e extraordinariamente, quando convocada pelo Reitor, para tratar de assunto de alta relevância, que a vida conjunta dos institutos universitarios exigir.
+**Art. 9º** - A Assembléia Universitária constituida pelo con junto de todos os professores das escolas congregadas e por um repre - sentante do pessoal administrativo e do corpo discente de cada uma des sas escolas, se reunirá ordinariamente, duas vêzes por ano, nas épocas fixadas no seu Estatuto, e extraordinariamente, quando convocada pelo Reitor, para tratar de assunto de alta relevância, que a vida conjunta dos institutos universitarios exigir.
 
 **Art. 10** - Compete à Assembléia Universitária:
 

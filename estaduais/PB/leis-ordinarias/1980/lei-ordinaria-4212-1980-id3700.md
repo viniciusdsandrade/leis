@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1°** - Fica criado no Município de Salgado de São Félix o Distrito de FEIRA NOVA, com sede no povoado de igual nome.
 
-**Art. 29** - O Distrito ora instituído terá os seguintes limites:
+**Art. 2º** - O Distrito ora instituído terá os seguintes limites:
 
 a) - Ao Norte, com as Serras do Serrote Vermelho, Serra do Baixio e Serra do Bode no Município Sede;
 

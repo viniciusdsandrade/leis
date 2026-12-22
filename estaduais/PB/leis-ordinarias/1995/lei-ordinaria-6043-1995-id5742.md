@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica denominado de Escola Estadual de lQ grau MARÇAL LIMA NETO, a Escola Estadual do Povoado de Várzea no Município de Princesa Isabel-Pb.
 
-Art. 2Q - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+Art. 2º - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa 08 de maio de 1995; 107Q da Proclamação da República.
 

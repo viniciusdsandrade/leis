@@ -49,9 +49,9 @@ Em 25: 12 / 496 Cana - =→ Edua
 
 **Art. 7º** - Ressalvados os direitos adquiridos, é vedado, na respectiva Comarca, aos integrantes do Grupo Serviço de Assistência Judiciária, a prática da advocacia que não se revis ta do caráter de assistência judiciária gratúita, sob pena de perda do cargo.
 
-**Art. 88** - ... (VETADO).
+**Art. 8º** - ... (VETADO).
 
-**Art. 90** - Revogadas as disposições em contrá rio, esta Lei entra em vigor na data da sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 23 de dezembro de 1986; 989 da Proclamação da República. MILTON BEZERRA CABRAL GOVERNADOR Sindulfo Guedes Santiago Secretário do Interior e Justiça
+**Art. 9º** - Revogadas as disposições em contrá rio, esta Lei entra em vigor na data da sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 23 de dezembro de 1986; 989 da Proclamação da República. MILTON BEZERRA CABRAL GOVERNADOR Sindulfo Guedes Santiago Secretário do Interior e Justiça
 
 VETO PARCIAL O artigo 35, combinado com o inciso IV, do artigo 60, da Constituição do Estado me concede a faculdade de vetar, total ou parcialmente, os projetos de lei submetidos ao Chefe do Executivo estual pela Assembléia Legislativa. É no uso desse prerrogativa que resolvo vetar parcialmente o projeto de lei m 113/86, que acresce dispositivos à
 

@@ -19,15 +19,15 @@ Delegada ESTADO DO PIAŁY Lein. 124 de 93 de maio de 1974 Reestrutura o Departam
 
 #### CAPÍTULO I DA FINALIDADE E COMPETÊNCIA
 
-**Art. 19** - O Departamento Estadual de Estatística - D.E.E. , órgão di retamente subordinado ao Governador do Estado e tecnicamente vinculado à Se cretaria de Planejamento, tem por finalidade prover a base estatística neces sária à formulação racional de decisões na daministração pública e nas ati vidades de setor privado, em articulação com o sistema nacional de estatísti ca, competindo-lhe planejar, coordenar, orientar, controlar, executar e di vulgar, em todo o Estado, as atividades concernentes à sub-função Estatística.
+**Art. 1º** - O Departamento Estadual de Estatística - D.E.E. , órgão di retamente subordinado ao Governador do Estado e tecnicamente vinculado à Se cretaria de Planejamento, tem por finalidade prover a base estatística neces sária à formulação racional de decisões na daministração pública e nas ati vidades de setor privado, em articulação com o sistema nacional de estatísti ca, competindo-lhe planejar, coordenar, orientar, controlar, executar e di vulgar, em todo o Estado, as atividades concernentes à sub-função Estatística.
 
 CAPITULO II DA ORGANIZAÇÃO ADMINISTRATIVA
 
 ##### Seção I DA ESTRUTURA BÁSICA
 
-**Art. 29** - O Departamento Estadual de Estatística - D.E.E., tem a se guinte estrutura basica: 1. Gabinete do Diretor Geral 1.1 Secretaria Executiva 1.2 Assessoria de Programação e Orçamento 2. Divisão de Coleta 3. Divisão de Apuração e Análises 4. Divisão de Documentação e Divulgação
+**Art. 2º** - O Departamento Estadual de Estatística - D.E.E., tem a se guinte estrutura basica: 1. Gabinete do Diretor Geral 1.1 Secretaria Executiva 1.2 Assessoria de Programação e Orçamento 2. Divisão de Coleta 3. Divisão de Apuração e Análises 4. Divisão de Documentação e Divulgação
 
-**Art. 39** - O Departamento Estadual de Estatística será dirigido por um Diretor Geral, nomeado em comissão, de livre escolha do Governador do Estado.
+**Art. 3º** - O Departamento Estadual de Estatística será dirigido por um Diretor Geral, nomeado em comissão, de livre escolha do Governador do Estado.
 
 ##### Seção II DA ESTRUTURA DOS ÓRGÃOS
 

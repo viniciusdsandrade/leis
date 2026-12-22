@@ -25,9 +25,9 @@ O GOVEH.NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta
 
 Art. lQ - Fica reconhecida de Utilidade Pública a Loja Maçônica 5 de Agosto "Oriente de João Pessoa-PB", com sede na cidade de João Pessoa, Capital do Estado da Paraíba.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua publicação.
+Art. 2º - Esta Lei entrará em vigor na data de sua publicação.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, .U.8 de janeiro de 1993 i l05Q da Proclamação da República.
 

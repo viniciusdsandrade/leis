@@ -19,9 +19,9 @@ GOVÊRNO DA PARAÍBA 598 de 31 de outubro de 1951.
 
 LEI N. Cria o Serviço Estadual de Trans portes Aereos (STIA) e concede - lhe natureza autarquica. o Vica- Governador do Estado da Paralba, Paço saber que o Poder Legislativo decreta e eu ranciono:
 
-**Art. 19** - Fica criado o Serviço Estadual de Transportes Aéreos (SEIA), instituido en órgão de natureza autárquica, con personalidade jurídica própria, séde e fôro na capital do Estado, e que tem por fim explorar comercial e industrialmente os transportes aéreos no Estado da Parafha e Tordoste do brasil.
+**Art. 1º** - Fica criado o Serviço Estadual de Transportes Aéreos (SEIA), instituido en órgão de natureza autárquica, con personalidade jurídica própria, séde e fôro na capital do Estado, e que tem por fim explorar comercial e industrialmente os transportes aéreos no Estado da Parafha e Tordoste do brasil.
 
-**Art. 22** - Compete ao Serviço Istadual de Trans portes Mereos:
+**Art. 2º** - Compete ao Serviço Istadual de Trans portes Mereos:
 
 a) conservar e melhorar os campos de pouso, pis tas, hangares e oficinas do Estado da Paraíha, trabalhando em conjunto com o 'Inistério da leronáutica;
 
@@ -39,7 +39,7 @@ e) realizar concorrência, após a publicação no Diário oficial, para obras e
 
 f) admitir e dispensar o pessoal correspondente às tabelas numoricas aprovadas.
 
-**Art. 32** - O SETA, que será diricido por um ad- mintstrador nomeado, en comissão, nelo Govêrno do Istado, te rá a seguinte orranização:
+**Art. 3º** - O SETA, que será diricido por um ad- mintstrador nomeado, en comissão, nelo Govêrno do Istado, te rá a seguinte orranização:
 
 a) Diretoria;
 

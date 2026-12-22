@@ -21,8 +21,8 @@ LEI N. 615 de 21 de novombro Chia a Colotoria Istadu al de Ire.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decro- ta e ou sanciono a reguinte Lei :
 
-**Art. 18** - Fica criada a Coletoria de Ren- A to tantafato do nosno das estaTunis no cidade de Outo, s nome.
+**Art. 1º** - Fica criada a Coletoria de Ren- A to tantafato do nosno das estaTunis no cidade de Outo, s nome.
 
-**Art. 22** - Revogan-re ar disposições em con trário. Palácio do Gomirno do Estao da Pamíba , em João Pessoa, 21 de novenbro de 1 951; 632 da Proclamação da Topublica. João Ter a es de lima
+**Art. 2º** - Revogan-re ar disposições em con trário. Palácio do Gomirno do Estao da Pamíba , em João Pessoa, 21 de novenbro de 1 951; 632 da Proclamação da Topublica. João Ter a es de lima
 
 Publicada no DIÁRIO OFICIAL desta data. SECREIARIA DO GOVERNO, 23-Novembro-1951

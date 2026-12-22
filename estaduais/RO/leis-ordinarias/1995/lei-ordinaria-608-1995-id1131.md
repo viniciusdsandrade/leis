@@ -21,11 +21,11 @@ LEI N° DE Autoriza o Poder Executivo a parcelar a dívida do Fundo de Garantia 
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica o Poder Executivo auto rizado a parcelar, junto a Caixa Econômica Federal, a dívida do Fundo de Garantia por Tempo de Serviço - FGTS, da Administra ção Direta, na forma prevista na legislação vigente. auto
+**Art. 1º** - Fica o Poder Executivo auto rizado a parcelar, junto a Caixa Econômica Federal, a dívida do Fundo de Garantia por Tempo de Serviço - FGTS, da Administra ção Direta, na forma prevista na legislação vigente. auto
 
 **Art. 2°** - O Poder Executivo fica rizado a utilizar o Fundo de Participação do Estado - FPE, pa ra garantir o pagamento do principal e acessórios, durante a vi gência do parcelamento de que trata esta Lei.
 
-**Art. 30** - Fica o Poder Executivo, auto rizado a abrir crédito adicional especial no valor de R$ 520.000,00 (quinhentos e vinte mil reais), destinado a custear, no presente exercício, as necessidades orçamentárias que advi rem da execução da presente Lei.
+**Art. 3º** - Fica o Poder Executivo, auto rizado a abrir crédito adicional especial no valor de R$ 520.000,00 (quinhentos e vinte mil reais), destinado a custear, no presente exercício, as necessidades orçamentárias que advi rem da execução da presente Lei.
 
 **§ 10** - Para sua execução, fica criado o P/A denominado "Pagamento do Parcelamento do FGTS - Poder Exe cutivo", inserindo ao mesmo, o Elemento de Despesa 3190.13.00- Obrigações Patronais, ao qual deverá ser consignado o valor aci ma .
 

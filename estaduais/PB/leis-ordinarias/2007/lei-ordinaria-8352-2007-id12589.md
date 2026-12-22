@@ -35,7 +35,7 @@ o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. ZO O Governo do Estado da Paraíba promoverá estudos necessários para a ampliação do uso de papel reciclado na expedição de documentos internos e externos, devendo incentivar os programas de reciclagem de âmbito estadual.
 
-**Art. 30** Esta Lei entra em vlgor na data de sua publicação.
+**Art. 3º** Esta Lei entra em vlgor na data de sua publicação.
 
 **Art. 4** 0 Revogam-se as disposições em contrário.
 

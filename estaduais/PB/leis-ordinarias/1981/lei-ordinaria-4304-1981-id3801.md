@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1°** - Fica reconhecida de Utilidade Pública, a Casa da Amizade das Senhoras dos Rotarianos da cidade de Guarabira, e dá outras providências.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de novembro de 1981; 93º da Proclamação da República. Celiz zeros ( Clóvis Bezerra Cavalcanti ) GOVERNADOR ( Ananias Pordeus Gadelha ) SECRETÁRIO DO INTERIOR E JUSTIÇA
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de novembro de 1981; 93º da Proclamação da República. Celiz zeros ( Clóvis Bezerra Cavalcanti ) GOVERNADOR ( Ananias Pordeus Gadelha ) SECRETÁRIO DO INTERIOR E JUSTIÇA
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em ///// 10S1

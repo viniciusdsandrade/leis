@@ -43,4 +43,4 @@ DE DE 1981
 
 **Art. 3º** - Fica o Poder Executivo autorizado a criar, un Cartório de Pessoas Naturais e de Registros de Nas cimentos e Óbitos, bem assim uma Sub-Delegacia de Policia, com Jurisdição no Distrito ora instituído, na forma da Lei.
 
-**Art. 49** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 18 de dezembro de 1981; 93º da Proclama - ção da República. (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETÁRIO DO INTERIOR E JUSTIÇA
+**Art. 4º** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 18 de dezembro de 1981; 93º da Proclama - ção da República. (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETÁRIO DO INTERIOR E JUSTIÇA

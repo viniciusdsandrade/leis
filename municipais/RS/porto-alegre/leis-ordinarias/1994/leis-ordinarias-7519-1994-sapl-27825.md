@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 33413341/1993 
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/27825"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Lei%207519.pdf"
 sha256_fonte: "aa8ceda60c8477be9f9bb0ca41a13a9307c2df9cd311c6e03c265da470e33aac"
-sha256_texto: "3b1266c79744a28136219ee128451ce168bfe84ca7264b6ce580237324bed36b"
+sha256_texto: "7721894fb46a4a4adc992d811c62f9db7c8864000e6b61c67aeba81b7e45aa3d"
 baixado_em: "2026-12-22"
 ---
 
@@ -30,7 +30,7 @@ DENOMINAÇAO DA IDENTIFICAÇAO QUANTIDADE CLASSE CÓDIGOS REFERÊNCIAS DE CARGOS
 
 GUARDA MUNICIPAL FV.1.03.04 A, B, C, D 02
 
-**Art. 22** - Fica acrescentado ao Anexo I da Lei nº 7112, de 08 de julho 0e 1992, o seguinte cargo:
+**Art. 2º** - Fica acrescentado ao Anexo I da Lei nº 7112, de 08 de julho 0e 1992, o seguinte cargo:
 
 ANEXO I QUADRO DE APROVEITAMENTO POR TRANSPOSIÇÃO DE FUNçÃO PARA CARGO:
 
@@ -42,7 +42,7 @@ Lei correrão à conta das dotações orçamentárias próprias.
 
 **Art. 4º** - Fica o Executivo Municipal autorizado a abrir créditos suplementares necessários decorrentes desta Lei.
 
-**Art. 52** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 27 de março de 1992.
+**Art. 5º** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 27 de março de 1992.
 
 **Art. 6º** - Revogam-se as disposições em contrário.
 

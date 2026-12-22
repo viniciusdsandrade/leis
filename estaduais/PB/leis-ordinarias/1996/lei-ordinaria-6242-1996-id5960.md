@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 12** - Fica reconhecida de Utilidade Pública a Associação Comunitária do Malhada de Aroeiras "ACOMA'', com sede e foro na Cidade de Pedra Lavrada - PB.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Associação Comunitária do Malhada de Aroeiras "ACOMA'', com sede e foro na Cidade de Pedra Lavrada - PB.
 
-**Art. 22** - Esta Lei entrar em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entrar em vigor na data de sua publicação.
 
 Art. 3" - Revogam-se as disposições em contrário.
 

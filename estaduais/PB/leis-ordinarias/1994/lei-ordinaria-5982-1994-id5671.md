@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica o Poder Executivo autorizado a conceder pensão especial à conta dos recursos do Tesouro, a TERESA ADELMAR VIEIRA GOMES PIMENTEL, em valor corresponden te a duas (02) vezes o vencimento de nível 01 do Quadro Permanente do Poder Executivo (Lei nQ 3.625/70).
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação.
 
 Art. JQ - Revogam-se as disposições em contrário.
 

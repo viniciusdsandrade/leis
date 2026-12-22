@@ -21,10 +21,10 @@ LEI N.°3.361 , de 6 de Setembro de 19 65 Cria o Distrito Judiciário de Sante T
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fico criado no muicípio do Campine Crende, o Dintrito Judiciário de Sante Porosinha, tondo por sodo o Povondo do mosmo none, quo possará è cateroria de Vila. Parágrofo único - O Distrito Judiciério de Santa Teresi nha, obedocero os linites do Distrito Policial.
+**Art. 1º** - Fico criado no muicípio do Campine Crende, o Dintrito Judiciário de Sante Porosinha, tondo por sodo o Povondo do mosmo none, quo possará è cateroria de Vila. Parágrofo único - O Distrito Judiciério de Santa Teresi nha, obedocero os linites do Distrito Policial.
 
-**Art. 20** - Fico criado no Distrito de Santa Terosinha, um Certorio do Registro Civil dos Pessoas Intureis, o cun]. será resido pola Lei de (aponização Judicioria e donais locislações en vicor.
+**Art. 2º** - Fico criado no Distrito de Santa Terosinha, um Certorio do Registro Civil dos Pessoas Intureis, o cun]. será resido pola Lei de (aponização Judicioria e donais locislações en vicor.
 
-**Art. 38** - Esta Lei entraré en vigor na data de sua bliceção, revogados os dieposições en contrário. Palácio do Govêrno do Estado da Paraíba, em Joño POR de 1965; ano 778 de froclamação de Menública. do Setembro 508, 6 ed 1013 dile,
+**Art. 3º** - Esta Lei entraré en vigor na data de sua bliceção, revogados os dieposições en contrário. Palácio do Govêrno do Estado da Paraíba, em Joño POR de 1965; ano 778 de froclamação de Menública. do Setembro 508, 6 ed 1013 dile,
 
 HO OON OOMENS DESTA DAT 59%: : En1L11

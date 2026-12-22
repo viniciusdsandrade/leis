@@ -21,8 +21,8 @@ LEI N. 635 de 29 de de 19 51. novembro Considera de ut1l1dade pública a "Socied
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-**Art. 12** - Fica considerada de ut1l1aade pú blica a "Sociedade Beneficente 2 de Setembro", desta Capital.
+**Art. 1º** - Fica considerada de ut1l1aade pú blica a "Sociedade Beneficente 2 de Setembro", desta Capital.
 
-**Art. 28** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de novembro de 1951; 638 da Proclamação da República. Jair pum de de lino
+**Art. 2º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de novembro de 1951; 638 da Proclamação da República. Jair pum de de lino
 
 Publicada no DIÁRIO OFICIAL de 1° do corrente. SECRETARIA DO GOVERNO, 1°-Dezembro-192-

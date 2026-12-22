@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 346, de 14 de agosto de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 aFAJaO\_lfAui A~m'ElA LEG/SLAT/VA
 
 DECRETO Lt:GISLATIVO N° 346 DE 14 DE AGOSTO DE 2012
@@ -23,11 +25,11 @@ o PRESIDENTE DA ASSEMBLElA LEGISLATIVA DO ESTADO 00 PlAll F~ saber que 0 Poder L
 
 DECRETO LEGISLATIVO
 
-**Art. 10** Fica atribuido 0 Titulo de Cidadl Piauiense a Senhora Zelia Saraiva LUna.
+**Art. 1º** Fica atribuido 0 Titulo de Cidadl Piauiense a Senhora Zelia Saraiva LUna.
 
-**Art. 20** A entrega da honraria sera feita em Sessao Solene da Assembieia Legislativa,
+**Art. 2º** A entrega da honraria sera feita em Sessao Solene da Assembieia Legislativa,
 
-**Art. 30** Este Decreto Legislative entra em vigor na data de sua publicacao.
+**Art. 3º** Este Decreto Legislative entra em vigor na data de sua publicacao.
 
 pALAcIo PETRONIOPORTELA, em Teresina (PO, 14 de agosto de 2012.
 

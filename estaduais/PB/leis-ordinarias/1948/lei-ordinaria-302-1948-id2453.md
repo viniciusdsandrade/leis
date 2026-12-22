@@ -23,6 +23,6 @@ o Presidente da Assembléia faz saber que o Po der Legislativo do Estado decreta
 
 Art. 1e - Fica concedida à firma COMERCIO, IN DISTRIA ARAUJO S/A, deJessoa, pelo prazo de cinco (5) anos, a contar de 1º de Janeiro de 1949, isenção de 1mpostos estaduais, exclusive o de exportação, para os produtos da fá brica de sabões, sabonetes e perfumes e para os produtos e sub-produtos da fábrica de óleo.
 
-**Art. 20** - A presente lei entrará em vigor na data de sua publicação, revogadas as disposições em contrá rio. Paço da Assembléia Legislativa do Estado da Paraiba, em 30 de Dezembro de 1943. Hario hihinchaut, blovisegerra baralcanti MLL•
+**Art. 2º** - A presente lei entrará em vigor na data de sua publicação, revogadas as disposições em contrá rio. Paço da Assembléia Legislativa do Estado da Paraiba, em 30 de Dezembro de 1943. Hario hihinchaut, blovisegerra baralcanti MLL•
 
 PUBLICADA no DIARIO OFICIAI do dia 31 de dezembro corrente. SECRETARIA DA ASSEMBLEIA, 31-Dezembro-1948 \*SECRETÁRIO

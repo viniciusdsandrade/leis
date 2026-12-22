@@ -29,7 +29,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
 **Art. 2°** - Considera-se como visitante todo aquele que acorrer ao estabelecimento prisional e ingressar em seu interior, para fins de manter contato, direto ou indireto, com pessoas lá detidas, ou prestar qualquer tipo de serviço de administração ou manutenção.
 
-**Art. 30** - V E T A D O
+**Art. 3º** - V E T A D O
 
 **Art. 40** - V E TA D O.
 

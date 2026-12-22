@@ -15,11 +15,11 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-**Art. 10** - É fixado en cinco (5) o número de cargos de Perito Criminal, ní-
+**Art. 1º** - É fixado en cinco (5) o número de cargos de Perito Criminal, ní-
 
-**Art. 29** - Revogadas as disposições en contrário, a presente Lei-Delegada '
+**Art. 2º** - Revogadas as disposições en contrário, a presente Lei-Delegada '
 
-**Art. 10** - É fixado en cinco (5) o número de cargos de Perito Criminal, ní-
+**Art. 1º** - É fixado en cinco (5) o número de cargos de Perito Criminal, ní-
 
 **Art. 29** - Revogadas as disposições en contrário, a presente Lei-Delegada '
 

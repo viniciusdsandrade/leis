@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAíBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Ficam as instituições financeiras e demais estabelecimentos que operam com financiamento, crediário, empréstimos c/ou outras operações congêneres, obrigadas a afixar no interior de seus estabelecimentos, placa ou cartaz informativo sobre o direito do consumidor que antecipar o seu débito, de ter redução proporcional dos juros e demais acréscimos,
+**Art. 1º** Ficam as instituições financeiras e demais estabelecimentos que operam com financiamento, crediário, empréstimos c/ou outras operações congêneres, obrigadas a afixar no interior de seus estabelecimentos, placa ou cartaz informativo sobre o direito do consumidor que antecipar o seu débito, de ter redução proporcional dos juros e demais acréscimos,
 
 **Parágrafo único.** A placa ou cartaz deverá conter os seguintes dizeres: "Nos termos do art. 52, § 2° da Lei Federal nO 8.078, de 11 de setembro de 1990, o Código de Defesa do Consumidor, fica assegurado ao consumidor a liquidação antecipada do débito, total ali parcialmente, mediante redução proporcional dos juros e demais acréscimos".
 

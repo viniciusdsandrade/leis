@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 511, de 04 de outubro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 pctlX
 
 T ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
@@ -23,7 +25,7 @@ Matéria vetada pelo Governador do Estado e mantida pela Assembléia Legislativa
 
 A Assembléia Legislativa do Estado de Rondô nia "manteve, e eu, Silvernani Santos, Presidente da Assem bléia Legislativa, nos termos do § 7Q do Art. 42 da Consti tuição Estadual, promulgo a seguinte Lei:
 
-**Art. 10** - Ao artigo 59 da Lei 135, de 23 de outubro de 1986, fica acrescido do inciso VI, com a seguinte redação:
+**Art. 1º** - Ao artigo 59 da Lei 135, de 23 de outubro de 1986, fica acrescido do inciso VI, com a seguinte redação:
 
 "Art. 5Q -
 
@@ -31,9 +33,9 @@ V -
 
 VI - Os pais, que forem aposentados e pen sionistas do Instituto Nacional de Seguridade Social - INSS e outras, cujas rendas não ultrapassem o valor de dois salá rios mínimos".
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revogam-se as disposições em contrário
+Art. 3º - Revogam-se as disposições em contrário
 
 ASSEMBLÉIA LEGISLATIVA, 09 de outubro de 1993.
 

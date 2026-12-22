@@ -21,7 +21,7 @@ LEI N.° 3.005 . de 10 de de 19 63 Abril Autoriza a abertura de crédito especia
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Govêrno do Estado autorizado a abrir o cré dito especial de Cr$ 800. 000, 00 (oitocentos mil cruzeiros), destinado à cons - truçao da Cadeia Pública da cidade de Ouro Velho.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir o cré dito especial de Cr$ 800. 000, 00 (oitocentos mil cruzeiros), destinado à cons - truçao da Cadeia Pública da cidade de Ouro Velho.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publica - ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de Abril de 1963; 759 da Proclamação da República.
 

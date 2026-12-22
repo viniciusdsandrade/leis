@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legisiativo decreta e
 
 **Art. 1º** - Fica o Chefe do Executivo autorizado no corrente exercício, a abrir o crédito especial, pela Secretaria da Viação e Obras Públicas, até a importância de Cd$ 1.000.000,00 de (hum milhão de cruzeiros), destinado a ocorrer às despesas planejamento e construção de um prédio para a Cadeia Pública na cidade de Triunfo.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João 74º da Proclamação da República. Pessoa, 9 de Agosto de 1962; 001)
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João 74º da Proclamação da República. Pessoa, 9 de Agosto de 1962; 001)
 
 MUUCADO NO D. OFICIAL DESTA DATA Em 12/ 8 / 12:60

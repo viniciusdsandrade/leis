@@ -19,11 +19,11 @@ LEI N.º 3.351 , de 31 de de 1965 Dezembro Estende aos professores e funcio nár
 
 O GOVERNADOR DO ESTADO DA PARAIBA, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Ficam extensivos aos professôres e funcionários do Gi násio Estadual de Guarabira, os benefícios da Lei nº 3.083, de 8 de outubro de 1963.
+**Art. 1º** - Ficam extensivos aos professôres e funcionários do Gi násio Estadual de Guarabira, os benefícios da Lei nº 3.083, de 8 de outubro de 1963.
 
 **Parágrafo único** - ... (VETADO).
 
-**Art. 28** - ... (VETADO).
+**Art. 2º** - ... (VETADO).
 
 Art. 3ª - Fica o Chefe do Poder Executivo autorizado a abrir o crédito especial necessário ao cumprimento desta Lei, no corrente exercício.
 

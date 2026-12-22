@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica denominada de Prefeito Manoel de Araújo Souto a Rodovia PB-157, que liga o Município de Olivedos à BR- 230.
+**Art. 1º** Fica denominada de Prefeito Manoel de Araújo Souto a Rodovia PB-157, que liga o Município de Olivedos à BR- 230.
 
 **Art. 2°** Esta Lei entra em VIgor na data de sua publicação.
 

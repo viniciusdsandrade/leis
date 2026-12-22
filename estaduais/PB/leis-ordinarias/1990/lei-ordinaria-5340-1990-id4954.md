@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica reconhecida de utilidade pública a AS SOCIAÇÃO DOS SURDOS DA PARA!BA - ASPB - João Pessoa - PB.
 
-Art. 2Q - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+Art. 2º - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes soa, 3 O de novembro de 19901 102Q da Proclamação da República.
 

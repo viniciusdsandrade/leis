@@ -23,7 +23,7 @@ CRIA o MUNICíPIO DE RIACHAO DO BACAMARTE E DETERMINA OUTRAS PROVIDENCIAS.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: f aço sa ber que o Poder Legislativo decreta c eu sa ncion o íl seguinte Lri:
 
-**Art. 10** - Fica criado o Município de Riachão do Bacamarte, desmembrado do Município de Ingá, tendo por sede o povoado de igual nome, elevado à categoria de cidade.
+**Art. 1º** - Fica criado o Município de Riachão do Bacamarte, desmembrado do Município de Ingá, tendo por sede o povoado de igual nome, elevado à categoria de cidade.
 
 **Parágrafo único** - Os limites do Município de Riachão do Bacamarte são os seguintes:
 
@@ -37,13 +37,13 @@ rv - A Oeste, com O Município de Massaranduba , começando na nascente do Riach
 
 co da Pedra da Torre, daí por urna linha vai até o marco do Imperador, ponto de partida.
 
-**Art. 20** - O Município de Riachão do Bacamar tA fica integrado à Comarca de Ingá.
+**Art. 2º** - O Município de Riachão do Bacamar tA fica integrado à Comarca de Ingá.
 
-**Art. 30** - A instalação do Município dar-se-á em lo de janeiro, com a posse do Prefeito, Vice-Prefeito e Vereadores, eleitos em pleito direto e simultâneo com os deamis municípios do País.
+**Art. 3º** - A instalação do Município dar-se-á em lo de janeiro, com a posse do Prefeito, Vice-Prefeito e Vereadores, eleitos em pleito direto e simultâneo com os deamis municípios do País.
 
-**Art. 40** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 50** - Revogam-se as disposições em contrá rio.
+**Art. 5º** - Revogam-se as disposições em contrá rio.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 29 de abril de 1994; 1060 da Proclamação da República.
 

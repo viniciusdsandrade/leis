@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 537, de 27 de dezembro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 —-
 
 GOVERNO DO ESTADO DE RONDÔNIA Gabinete do Governador
@@ -23,7 +25,7 @@ Altera dispositivos da Lei nQ 452, de 23 de dezembro de 1992, que instituiu a co
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguin te Lei:
 
-Art. 1Q - A Lei nQ 452, de 23 de dezembro de 1992, passa a vigorar com nova redação, quanto aos seguintes dispositivos:
+Art. 1º - A Lei nQ 452, de 23 de dezembro de 1992, passa a vigorar com nova redação, quanto aos seguintes dispositivos:
 
 "Art. 4° -
 
@@ -33,7 +35,7 @@ VI - o veiculo terrestre, nacional ou es trangeiro, com mais de 15 (quinze) anos
 
 II - 2% (dois por cento), para veículos de procedência estrangeira;
 
-Art. 9Q -
+Art. 9º -
 
 §15-0 valor do imposto será convertido em Unidade Padrão Fiscal do Estado de Rondônia-UPF/RO e reconver tido em moeda corrente pelo valor da UPF/RO vigente na data do efetivo pagamento.
 
@@ -77,7 +79,7 @@ GOVERNO DO ESTADO DE RONDÔNIA 03. Gabinete do Governador
 
 **Art. 39** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 4Q - Revogam-se as disposições em con trário.
+Art. 4º - Revogam-se as disposições em con trário.
 
 Palácio do Governo do Estado de Rondônia, em 27 de dezembro de 1993, 1059 da IRepublica.
 

@@ -21,13 +21,13 @@ LEI N.° 3.099 , de 8 de Novembro de 1963 Dá nova denomina ção ao Conservató
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Passará a denominar-se 'INSTITUTO SUPERIOR DE EDUCAÇÃO MUSICAL" o atual "Conservatório de Canto Orfeônico da Paraí - ba, órgão criado pela Lei nº 838, de 28 de novembro de 1952, e subordinado à Divisão de Educação Artística da Secretaria de Educação e Cultura.
+**Art. 1º** - Passará a denominar-se 'INSTITUTO SUPERIOR DE EDUCAÇÃO MUSICAL" o atual "Conservatório de Canto Orfeônico da Paraí - ba, órgão criado pela Lei nº 838, de 28 de novembro de 1952, e subordinado à Divisão de Educação Artística da Secretaria de Educação e Cultura.
 
-**Art. 29** - O "Instituto Superior de Educação Musical" terá por finalidade a formação do professor de música e canto orfeônico ou coral, pos sibilitando, o respectivo diploma, a obtenção do registro indispensável ao exercí cio do magistério em qualquer grau de ensino.
+**Art. 2º** - O "Instituto Superior de Educação Musical" terá por finalidade a formação do professor de música e canto orfeônico ou coral, pos sibilitando, o respectivo diploma, a obtenção do registro indispensável ao exercí cio do magistério em qualquer grau de ensino.
 
-**Art. 39** - Sòmente ao portador do certificado de registro, cuja expedição é da competência do Ministério da Educação e Cultura, será per - mitido lecionar as disciplinas citadas no artigo anterior, quer com essas ou ou tras denominações correlatas.
+**Art. 3º** - Sòmente ao portador do certificado de registro, cuja expedição é da competência do Ministério da Educação e Cultura, será per - mitido lecionar as disciplinas citadas no artigo anterior, quer com essas ou ou tras denominações correlatas.
 
-**Art. 49** - O curso superior a ser ministrado no Instituto compreenderá o estudo, durante três ou quatro anos, de todos os assuntos que in teressem à formação do professor na especialidade, seja nos aspectos de ordem
+**Art. 4º** - O curso superior a ser ministrado no Instituto compreenderá o estudo, durante três ou quatro anos, de todos os assuntos que in teressem à formação do professor na especialidade, seja nos aspectos de ordem
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 9/ 11 / 1263 Eur 20.11. 63
 
@@ -35,13 +35,13 @@ PUBLICADO NO D. OFICIAL DESTA DATA Em 9/ 11 / 1263 Eur 20.11. 63
 
 **Parágrafo único** - No último ano de estudos deverá empres tar-se especíal cuidado à preparação didática do futuro professor, sem que tal atividade interrompa a continuidade do trabalho técnico e cultural.
 
-**Art. 59** - Poderão ingressar no primeiro ano do citado cur so, mediante exame de habilitação, todos os candidatos portadores de certificado ou diploma de curso médio completo.
+**Art. 5º** - Poderão ingressar no primeiro ano do citado cur so, mediante exame de habilitação, todos os candidatos portadores de certificado ou diploma de curso médio completo.
 
-**Art. 69** - A "Escola de Música Antenor Navarro"', conser - vada sua denominação, passará a integrar o "Instituto Superior de Educação Mu sicalại como um dos seus departamentos e à sua direção subordinada.
+**Art. 6º** - A "Escola de Música Antenor Navarro"', conser - vada sua denominação, passará a integrar o "Instituto Superior de Educação Mu sicalại como um dos seus departamentos e à sua direção subordinada.
 
 **Parágrafo único** - Esse departamento deverá reajustar - s e à organização normal dos conservatórios de música, abrangendo todos os graus do ensino especializado, teórico ou instrumental.
 
-**Art. 78** - O "I.S.E.M.", além do fim previsto no artigo 29, estabelecerá outros cursos especiais ou de emergência, desde que as neces sidades presentes o aconselhem e suas possibilidades, o permitam.
+**Art. 7º** - O "I.S.E.M.", além do fim previsto no artigo 29, estabelecerá outros cursos especiais ou de emergência, desde que as neces sidades presentes o aconselhem e suas possibilidades, o permitam.
 
 **§ 19** - Dentro dêsse novo aspecto de suas finalidades, pode rá organizar, entre outros:
 
@@ -59,7 +59,7 @@ d) curso de nível colegial (29 cíclo médio), distribuído em três séries, q
 
 **§ 39** - O curso citado na alínea d será, para todos os efeti - vos, equivalentes aos cursos colegiais de qualquer gênero.
 
-**Art. 89** - Todos os cursos referidos na presente Lei, bem como outros que venham a ser criados, quanto à duração, currículos, seriação, programas, etc., e ainda o regimento interno do I.S. E.M. e regimentos com - plementares de seus diversos departamentos, serão organizados pelo Conselho Estadual de Educação e aprovados por decreto do Senhor Governador do Estado.
+**Art. 8º** - Todos os cursos referidos na presente Lei, bem como outros que venham a ser criados, quanto à duração, currículos, seriação, programas, etc., e ainda o regimento interno do I.S. E.M. e regimentos com - plementares de seus diversos departamentos, serão organizados pelo Conselho Estadual de Educação e aprovados por decreto do Senhor Governador do Estado.
 
 **Art. 99** - A fim de atender ao funcionamento do I.S. E.M. , ficam criados os seguintes cargos: 10 Professores Catedraticos .. Nível F-20 1 Secretario "F-19 1 Supervisor (Escola de Música).. "' F-21
 

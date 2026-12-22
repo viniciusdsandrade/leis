@@ -23,13 +23,13 @@ DE 1990. DE 06 DE NOVEMBRO Altera os vencimentos dos servi dores ocupantes de Ca
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguin te Lei:
 
-**Art. 10** - Os vencimentos atribuidos aos servidores ocupantes de Cargo em Comissão ou Função de Confiança dos Grupos de Direçao e Assessoramento Superiores e de Direção e Assistência Intermediárias do Poder Judiciário, são os constantes da Tabela anexa a esta Lei.
+**Art. 1º** - Os vencimentos atribuidos aos servidores ocupantes de Cargo em Comissão ou Função de Confiança dos Grupos de Direçao e Assessoramento Superiores e de Direção e Assistência Intermediárias do Poder Judiciário, são os constantes da Tabela anexa a esta Lei.
 
-**Art. 20** - As despesas decorrentes da apli cação da presente Lei correrão à conta do orçamento vigente.
+**Art. 2º** - As despesas decorrentes da apli cação da presente Lei correrão à conta do orçamento vigente.
 
 **Art. 3º** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos financeiros a lº de ju nho de 1990.
 
-**Art. 40** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondônia, em 06 de novembro de 1990, 1020 da República. JERÔNIMO GARCIA DE SANTANA Governador
+**Art. 4º** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondônia, em 06 de novembro de 1990, 1020 da República. JERÔNIMO GARCIA DE SANTANA Governador
 
 Offclat n° 2.161 do dia07 1dd 190 Diârlo PubIcado
 

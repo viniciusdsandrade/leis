@@ -35,7 +35,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica denominada de Luismar Melo a Rodovia PB-027, que interliga a BR-010 a PB-025.
+**Art. 1º** Fica denominada de Luismar Melo a Rodovia PB-027, que interliga a BR-010 a PB-025.
 
 Art. 2" Esta Lei entra em vIgor na data da sua publicação.
 

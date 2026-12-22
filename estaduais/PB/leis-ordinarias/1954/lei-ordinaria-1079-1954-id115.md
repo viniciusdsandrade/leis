@@ -19,8 +19,8 @@ GOVÊRNO DA PARAÍBA de 1954 LEl N. 1.079, de 19 de novembro Abre crédito espec
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica aberto à Secretaria do Interior e Segurança Pública o crédito especial de setenta mil cruzeiros (\* 70.000,00) destinado ao pagamento de Ajuda de Custo a magistra dos promovidos nos exercícios de 195? a 1954.
+**Art. 1º** - Fica aberto à Secretaria do Interior e Segurança Pública o crédito especial de setenta mil cruzeiros (\* 70.000,00) destinado ao pagamento de Ajuda de Custo a magistra dos promovidos nos exercícios de 195? a 1954.
 
-**Art. 20** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em Jo ão Pescoa, 19 de novembro de 19541, 668 da Proclamação da República. Голі. Deteria a seras
+**Art. 2º** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em Jo ão Pescoa, 19 de novembro de 19541, 668 da Proclamação da República. Голі. Deteria a seras
 
 Publicado no DIÁRIO OFICIAL desta data GABINETE CIVIL DO GOVERNADOR, 25.11.1954 SECRETÁRIO DO GOVÊRNO

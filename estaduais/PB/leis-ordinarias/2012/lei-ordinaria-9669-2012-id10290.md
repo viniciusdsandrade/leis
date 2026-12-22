@@ -27,9 +27,9 @@ Dispõe sobre a regulamentação da cobrança da meia entrada em estabelecimento
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3° c/c o § 7° do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-**Art. 10** Esta Lei regulamenta a meia entrada e a condição de estudante para fins da aquisição do beneficio no Estado da Paraíba.
+**Art. 1º** Esta Lei regulamenta a meia entrada e a condição de estudante para fins da aquisição do beneficio no Estado da Paraíba.
 
-**Art. 20** Meia entrada é o direito que tem o estudante a pagar apenas a metade do preço apresentado, em quaisquer das modalidades praticadas, para a aquisição de entrada, ingresso, convite, ticket ou similar, nas casas de espetáculos em geral, shows, cinemas, teatros, circos, rodeios, vaquejadas, exposições, museus, festas folclóricas, parques, zoológicos, estabelecimentos comerciais que realizem eventos festivos de quaisquer natureza, campos de futebol e congêneres que realizem eventos esportivos, de diversão, de lazer e culturais. ~~
+**Art. 2º** Meia entrada é o direito que tem o estudante a pagar apenas a metade do preço apresentado, em quaisquer das modalidades praticadas, para a aquisição de entrada, ingresso, convite, ticket ou similar, nas casas de espetáculos em geral, shows, cinemas, teatros, circos, rodeios, vaquejadas, exposições, museus, festas folclóricas, parques, zoológicos, estabelecimentos comerciais que realizem eventos festivos de quaisquer natureza, campos de futebol e congêneres que realizem eventos esportivos, de diversão, de lazer e culturais. ~~
 
 **§ 1°** Consideram-se estabelecimentos comerCIaiS que realizem eventos festivos de quaisquer natureza, para efeito desta Lei, aqueles que, em qualquer local, proporcionem entretenimento e lazer.
 

@@ -23,7 +23,7 @@ CRIA O MUNIC!PIO DE CACIMBAS E DÃ OUTRAS PROVID~NCIAS.
 
 O GOVERNADO R DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 19** - Fica criado o Município de Cacimbas, desmembradó do Município de Desterro, tendo por sede o povoado de igual nome, elevado a categoria de cidade.
+**Art. 1º** - Fica criado o Município de Cacimbas, desmembradó do Município de Desterro, tendo por sede o povoado de igual nome, elevado a categoria de cidade.
 
 Parágrafo Onico - Os limites do Município de Cacimbas sao os seguintes:
 
@@ -43,7 +43,7 @@ Art, 3Q - A instalaç ão do Municíp io dar-se-á em lQ de j~
 
 neiro, com a posse do Prefeito , Vice-Pr efeito e Vereado res, eleitos em ple\_! to direto e simultân eo com os demais municíp ios do País.
 
-Art. 4Q - Esta Lei entra em vigor na data de sua public~
+Art. 4º - Esta Lei entra em vigor na data de sua public~
 
 çao.
 

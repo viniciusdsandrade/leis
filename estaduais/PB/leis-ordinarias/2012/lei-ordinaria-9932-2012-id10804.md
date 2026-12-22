@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica instituído o Programa de Estímulo à Cidadania Fiscal do Estado da Paraíba, denominado "Programa Paraíba Legal - Receita Cidadã" , com a finalidade de fortalecer o exercício da cidadania, por meio de ações integradas da Administração Pública e da sociedade, visando à participação pró-ativa do cidadão paraibano na arrecadação do ICMS .
+**Art. 1º** Fica instituído o Programa de Estímulo à Cidadania Fiscal do Estado da Paraíba, denominado "Programa Paraíba Legal - Receita Cidadã" , com a finalidade de fortalecer o exercício da cidadania, por meio de ações integradas da Administração Pública e da sociedade, visando à participação pró-ativa do cidadão paraibano na arrecadação do ICMS .
 
 § 1" Os recursos do Programa a que se refere o capttl serão oriundos do Fundo de Apoio ao Desenvolvimento da Administração Tributária-FADAT, instituído pela Lei n° 8.445, de 28 de dezembro de 2007, e terão funções programáticas destinadas à execução de programa especial de trabalho da Administração Pública Estadual tendo como beneficiários, os destinatários de projetos e ações vinculadas ao " Programa Paraíba Legal-Receita Cidadã", incluindo os contemplados em sorteios públicos de prêmios destinados a incentivar a exigência de documentos fiscais.
 

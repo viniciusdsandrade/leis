@@ -23,8 +23,8 @@ O GOVERNADOR DO ESTADO DE RONDONIA, fa ço saber que a ASSEMBLEIA LEGISLATIVA de
 
 **Art. 1º** - Fica denominada 'Rodovia credo Neves" a estrada que liga o Município de Presidente Médici ao Município de Costa Marques, neste Estado.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 39** - Revogam-se as disposições em contrário. ANGELIN ANGELO Governador
+**Art. 3º** - Revogam-se as disposições em contrário. ANGELIN ANGELO Governador
 
 112 d0 492317 886 Diárie

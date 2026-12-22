@@ -21,7 +21,7 @@ LEI N. 437, de 23 de fevereiro de 1950 Altera dispositivos da Lei nº 250, de 9 
 
 O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - A tabela integrante do art. 13, da Lei n° 250, de 9 de dezembro de 1948, passa a vigorar do seguinte modo: Arrecadação mensal Percentagem
+**Art. 1º** - A tabela integrante do art. 13, da Lei n° 250, de 9 de dezembro de 1948, passa a vigorar do seguinte modo: Arrecadação mensal Percentagem
 
 a) Até ($ 10.000.000,00 ... 0,001 % 0,0005%
 
@@ -29,6 +29,6 @@ b) do que exceder de ($ 10.000.000,00 mais Percentagem = valor de uma cóta.
 
 **Art. 2º** Esta lei entrará em vigor a eon- tar de 19 de janeiro de 1950.
 
-**Art. 39** - Revogan-se as disposições em contrario. Palácio do Govêrno do Estado da Paraiba , in Jopo Pessoa, 23 de fevereiro de 1950; 62a da Proclamação
+**Art. 3º** - Revogan-se as disposições em contrario. Palácio do Govêrno do Estado da Paraiba , in Jopo Pessoa, 23 de fevereiro de 1950; 62a da Proclamação
 
 Publicada no DIÁRIO OFICIAL desta data.

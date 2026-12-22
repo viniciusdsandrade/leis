@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica o Poder Executivo autorizado a efetivar remanejamento de dotação orçamentária, até o valor de R$ 400.000,00 (quatrocentos mil reais), para atender à programação constante do Anexo I desta Lei.
+**Art. 1º** Fica o Poder Executivo autorizado a efetivar remanejamento de dotação orçamentária, até o valor de R$ 400.000,00 (quatrocentos mil reais), para atender à programação constante do Anexo I desta Lei.
 
 **Art. 2°** Os recursos necessários à execução do disposto no artigo anterior decorrerão da anulação parcial ou total de dotação constante do orçamento do Tribunal de Contas do Estado, no valor e rubrica indicados no Anexo II desta Lei.
 

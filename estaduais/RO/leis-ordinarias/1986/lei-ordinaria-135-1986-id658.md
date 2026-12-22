@@ -47,9 +47,9 @@ c - os servidores públicos do Ministério Públi co do Estado, ativos e inativo
 
 **§ 3º** - Ambas as categorias terão os mesmos di reitos e obrigações previstos nesta Lei.
 
-**Art. 40** - A perda da qualidade de servidor pú blico importa na caducidade imediata dos direitos inerentes ao regi me de previdência estadual contemplados nesta Lei, sem direito a qualquer restituição das contribuições pagas.
+**Art. 4º** - A perda da qualidade de servidor pú blico importa na caducidade imediata dos direitos inerentes ao regi me de previdência estadual contemplados nesta Lei, sem direito a qualquer restituição das contribuições pagas.
 
-**Art. 50** - Para os efeitos desta Lei são conside rados dependentes do associado:
+**Art. 5º** - Para os efeitos desta Lei são conside rados dependentes do associado:
 
 I - o cônjuge, os filhos menores de 18 anos, en quanto solteiros; e os filhos inválidos ou incapazes para o traba lho, com qualquer idade;
 

@@ -23,7 +23,7 @@ Institui o Projeto de Incentivo à Utilização de Sacola Retornável, e dá out
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3° c/c o § 7° do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-**Art. 10** Fica instituído, no Estado, Projeto de Incentivo à Utilização de Sacola Retornável, para a condução de produtos adquiridos no comércio da Paraíba.
+**Art. 1º** Fica instituído, no Estado, Projeto de Incentivo à Utilização de Sacola Retornável, para a condução de produtos adquiridos no comércio da Paraíba.
 
 **Parágrafo único.** O Projeto de Incentivo à Utilização de Sacola Retornável compreenderá as seguintes atividades:
 

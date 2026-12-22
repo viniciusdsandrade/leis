@@ -25,7 +25,7 @@ O GOVERNADO R DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta
 
 Art. lQ - Fica reconhecida de Utilidade Pública a Fundação Educacional e Cultural de Pitimbú, com sede e foro na cidade de Pitimbú, neste Estado.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação.
 
 Art. JQ - Revogam-se as disposições em contrário.
 

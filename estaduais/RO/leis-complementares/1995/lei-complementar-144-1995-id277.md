@@ -21,7 +21,7 @@ LEI COMPLEMENTAR N° Dá nova redação ao item 1, da alínea "h", do inciso I, 
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei Complementar:
 
-**Art. 19** - O item 1, da alínea "h" do inciso I, do art. 20, da Lei Complementar n° 133, de 22 de junho de 1995, passa a vigorar conforme segue: "Art. 20 - Governadoria:
+**Art. 1º** - O item 1, da alínea "h" do inciso I, do art. 20, da Lei Complementar n° 133, de 22 de junho de 1995, passa a vigorar conforme segue: "Art. 20 - Governadoria:
 
 I - h - Controladoria Geral do Estado. 1 - Exercício do controle contábil, finan ceiro, orçamentário, operacional e patrimonial dos órgãos e das entidades da administração estadual, quanto à legalidade, legi timidade, economicidade, razoabilidade e regularidade da execu ção da receita e da despesa.
 

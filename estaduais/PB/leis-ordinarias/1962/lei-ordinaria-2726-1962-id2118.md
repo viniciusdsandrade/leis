@@ -19,9 +19,9 @@ GOVÊRNO DA PARAIBA LI.I N. 2.726 de 2 de JANEIRO de 19 62 Autoriza o Govêrno d
 
 O Governador dá ESfado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san - ciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a ele - var para ($36.000,00(trinta e seis mil cruzeiros) a subvenção concedida anteriormente ao "Circulo Operário Cajazeirense", da cidade de Cajazeiras.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a ele - var para ($36.000,00(trinta e seis mil cruzeiros) a subvenção concedida anteriormente ao "Circulo Operário Cajazeirense", da cidade de Cajazeiras.
 
-**Art. 22** - As despesas decorrentes da presente Lei, cons tarãodo Orçamento do Estado, para o exercício de 1962.
+**Art. 2º** - As despesas decorrentes da presente Lei, cons tarãodo Orçamento do Estado, para o exercício de 1962.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua pu blicaçao, revogadas as disposiçoes em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 2 de janeiro de 1962; 732 da Proclamação da República. ....
 

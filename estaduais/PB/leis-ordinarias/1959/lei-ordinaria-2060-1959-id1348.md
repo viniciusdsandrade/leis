@@ -29,19 +29,19 @@ PUBLICADO NO D.O. I TA DATA e Em 25, / 19.59. REPRODUZIDO POR INCOR. REGÕES EM 
 
 - 2 -
 
-**Art. 39** - Enquanto nac se verificarem as elei. gões para Frefeito, Vice-Prefeito e Verendores municipais, o - Poder Executivo sera exercido por um Frefeito, nomeado pelo do vernador do Istado, o qual, além das atribuições definidas en Lei, poderá elaborar o orgamento e expedir decretos-leis "ad - referendum" da Câmara Inicipal.
+**Art. 3º** - Enquanto nac se verificarem as elei. gões para Frefeito, Vice-Prefeito e Verendores municipais, o - Poder Executivo sera exercido por um Frefeito, nomeado pelo do vernador do Istado, o qual, além das atribuições definidas en Lei, poderá elaborar o orgamento e expedir decretos-leis "ad - referendum" da Câmara Inicipal.
 
-**Art. 49** - As eleições para Frefeito, Vice-Fre - feito e Vereadores realizer-se-ão em data designada pelo Tribu nal Regional fleitoral, de acôrdo com a lecislação en vicor. Paregrafo único - Será de sete (7) o número de Vereadores do município.
+**Art. 4º** - As eleições para Frefeito, Vice-Fre - feito e Vereadores realizer-se-ão em data designada pelo Tribu nal Regional fleitoral, de acôrdo com a lecislação en vicor. Paregrafo único - Será de sete (7) o número de Vereadores do município.
 
-**Art. 58** - O município de Serra Branca constitui rá comarca de le entrância, com todos os carcos indispensáveis ao funcionamento da Justiça, previstos em Lei. Fardarafo único - Im vigor esta Lei, ve feitos pendentes, quer civéis, quer criminais, dos distritos que passa rão a constituir a nova comarca, serão remetidos ao cartórioda comarca de Serra Branca, para serem processados e julgados de acôrdo com a Lei.
+**Art. 5º** - O município de Serra Branca constitui rá comarca de le entrância, com todos os carcos indispensáveis ao funcionamento da Justiça, previstos em Lei. Fardarafo único - Im vigor esta Lei, ve feitos pendentes, quer civéis, quer criminais, dos distritos que passa rão a constituir a nova comarca, serão remetidos ao cartórioda comarca de Serra Branca, para serem processados e julgados de acôrdo com a Lei.
 
-**Art. 69** - É criado na comarca de Serra Branca , um cartório de Tabelião Público e Notas, Oficial do Resistro - de Imóveis, Registro Facultativo de Títulos, Documentos e Le - tras e Escrivão do Cívél, Oríãos e seus Anexos, do Crime e Exe cuçoes Criminais.
+**Art. 6º** - É criado na comarca de Serra Branca , um cartório de Tabelião Público e Notas, Oficial do Resistro - de Imóveis, Registro Facultativo de Títulos, Documentos e Le - tras e Escrivão do Cívél, Oríãos e seus Anexos, do Crime e Exe cuçoes Criminais.
 
 **Art. 7º** - Fica criado o cartório do Registro Ci vil das Fe soas Naturais da comarca de Serra Branca.
 
-**Art. 89** - Cria o Comissariado de Polícia do Município de Serra Branca, com os respectivos Suplentes, na forma de legislação em vigor.
+**Art. 8º** - Cria o Comissariado de Polícia do Município de Serra Branca, com os respectivos Suplentes, na forma de legislação em vigor.
 
-**Art. 99** - Para ocorrer às despesas com a execução desta Lei, fica o Poder Executivo autorizado a abrir crédi to especial até a importância de Cr$ 300.000,00 (trezentos mil cruzeiros).
+**Art. 9º** - Para ocorrer às despesas com a execução desta Lei, fica o Poder Executivo autorizado a abrir crédi to especial até a importância de Cr$ 300.000,00 (trezentos mil cruzeiros).
 
 Art. 10% - 0 município e comarca de Serra Branca, ora criado, será instalado trinta (30) dias após a publica çao deste Lei.
 

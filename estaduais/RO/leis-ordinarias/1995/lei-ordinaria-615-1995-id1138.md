@@ -13,13 +13,15 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 615, de 04 de agosto de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N° 615 , DE Q4 de AGOSTO DE 1995
 
 Cria o Programa de Desenvolvimento do Estado de Rondônia - PRODERON, o Fun do Especial de Desenvolvimento, e dá outras providências.
 
 0 GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-Art. 1Q - Fica criado o Programa de De senvolvimento do Estado de Rondônia - PRODERON, que desenvolve rá projetos e reunirá recursos direcionando-os para investimen tos na infra-estrutura básica do Estado e fomento ã iniciativa
+Art. 1º - Fica criado o Programa de De senvolvimento do Estado de Rondônia - PRODERON, que desenvolve rá projetos e reunirá recursos direcionando-os para investimen tos na infra-estrutura básica do Estado e fomento ã iniciativa
 
 privada.
 
@@ -59,25 +61,25 @@ III - as rendas provenientes da aplicação de recursos no mercado de capitais n
 
 IV - outras receitas de fontes aqui não explicitadas.
 
-**Art. 39** - O Fundo Especial de Desenvol vimento terá um Comitê de 06 (seis) membros, sendo 03 (três) de les designados pelo Governo do Estado de Rondônia e os outros 03 (três) pela entidade financiadora dos recursos externos, sem pre presidido pelo Chefe do Poder Executivo, com direito ao vo to de qualidade.
+**Art. 3º** - O Fundo Especial de Desenvol vimento terá um Comitê de 06 (seis) membros, sendo 03 (três) de les designados pelo Governo do Estado de Rondônia e os outros 03 (três) pela entidade financiadora dos recursos externos, sem pre presidido pelo Chefe do Poder Executivo, com direito ao vo to de qualidade.
 
 **Parágrafo único** - Compete ao Comitê apro var os planos de aplicação e apresentar relatório anual dos pro jetos e dos recursos alocados pelo Fundo Especial de Desenvolvi\_ mento.
 
 **Art. 4°** - A gerência e movimentação do Fundo Especial de Desenvolvimento será de competência de uma Diretoria de Administração, a ser criada através de Lei Comple mentar,
 
-Art. 5Q - O Estado de Rondônia indicará, com a concordância e conhecimento da Entidade Financiadora dos recursos externos, uma instituição bancária oficial como operado ra do Fundo Especial de Desenvolvimento.
+Art. 5º - O Estado de Rondônia indicará, com a concordância e conhecimento da Entidade Financiadora dos recursos externos, uma instituição bancária oficial como operado ra do Fundo Especial de Desenvolvimento.
 
 Art. 69-0 Programa de Desenvolvimento do Estado de Rondônia - PRODERON, deverá aplicar em projetos eco lógicos e de proteção ao meio ambiente, 2% (dois por cento) do,s recursos totais captados pelo Fundo Especial de Desenvolvimento.
 
-**Art. 79** - Fica a Secretaria de Estado do
+**Art. 7º** - Fica a Secretaria de Estado do
 
 Planejamento e Coordenação Geral - SEPLAN, autorizada a remane jar dotação orçamentária, no valor de R$ 100.000,00 ( Cem mil reais), no exercício de 1995, necessária ã implementação do Pro grama de Desenvolvimento do Estado de Rondônia - PRODERON.
 
-**Art. 89** - Fica o Estado de Rondônia au
+**Art. 8º** - Fica o Estado de Rondônia au
 
 torizado a realizar operações de créditos, através de emprésti mos externos e internos e a dar garantias até o montante de US$ 750.000.000,00 (Setecentos e cinqüenta milhões de dólares ameri canos), nos termos do que dispõem a Constituição Federal, a Reso lução n9 11/94, do Senado Federal e demais legislações vigentes, para suprir o Fundo Especial de Desenvolvimento.
 
-**Art. 99** -VETADO .
+**Art. 9º** -VETADO .
 
 **Art. 10** -VETADO .
 

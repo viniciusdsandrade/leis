@@ -21,13 +21,13 @@ LEI N. 1.516, de 30 de agosto de 1956 Aumenta vencimentos dos Mem tras providenc
 
 O Governador do Estado da Paraba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Os padrões alfabéticos de vencimentos passam a ter os seguintes valores mensais: A ....... - 05 1.800,00 1.900,0ął C .......... 2.000,0ął D ......... 2.100,0łął E ........• 2.300,00 2.500,0oął 2.700,0ął 2.900,00 3.100,0ąłŁ 3.300,00 3.500,00 3.700,0o 3.900,00 4.200,00 5.000,0ął 5.500,00
+**Art. 1º** - Os padrões alfabéticos de vencimentos passam a ter os seguintes valores mensais: A ....... - 05 1.800,00 1.900,0ął C .......... 2.000,0ął D ......... 2.100,0łął E ........• 2.300,00 2.500,0oął 2.700,0ął 2.900,00 3.100,0ąłŁ 3.300,00 3.500,00 3.700,0o 3.900,00 4.200,00 5.000,0ął 5.500,00
 
 PUBLICADA NO DIARIO FICTAL DISTA BALA. GABINETE CIVIL. 7-setembro-1956. (Joacil de Brito Pereira) SECRETARIO DO GOVERNO
 
 GOVERNO DA PARAÍBA -2- Q . 6.000,00 6.500,00 R 7.000,00 8.000,0o 9.000,00 10.000,00 ... 11.000,00 • . 12.000,00 2 ......00 2] .............•0 13.000,00 14.000,00 2-2 ..... ..... 15.000,00 2-3.00000 ...
 
-**Art. 20** - Ficam classificados:
+**Art. 2º** - Ficam classificados:
 
 a) - No padrão 2-3, os cargos de Desembergador do Tribunal de Justiça e Procurador Geral do Estado!
 
@@ -57,17 +57,17 @@ m) - No padrão N, os cargos de Mecanógrafos da Contadoria Geral do Estado e os
 
 n) - No pedrão I, os cargos de Tescureiros¿Auxi l1ares das Recebedorias de João Pessoa e Campina Grande,
 
-**Art. 39** - A carreira de dentista passa a ter a seguinte estruturai 3 cargos da classe 8 5 cargos da classe R 12 cargos da classe Q 15 cargos da classe P 33 cargos da classe 0
+**Art. 3º** - A carreira de dentista passa a ter a seguinte estruturai 3 cargos da classe 8 5 cargos da classe R 12 cargos da classe Q 15 cargos da classe P 33 cargos da classe 0
 
 **Parágrafo único** - Os atuais titulares das classes l, de l, I o H, da carreira ora roe:truturada, passarão a ocupar, automaticamente e respectivamente, as classes &, A, 2 2 e 2.
 
 **Art. 4°** - As atuais funções gratificadas de D1- retor do Serviço Central de Administração das Secretarias de Estodo passam a denominar-so de Chefe do Serviço Central de Administração, correspondente ac simbolo PC-10.
 
-**Art. 58** - A escala de salarios das sérios fun - elonais da tabela numérica de mensalistas fica modificada para os seguintes valores mensaisi
+**Art. 5º** - A escala de salarios das sérios fun - elonais da tabela numérica de mensalistas fica modificada para os seguintes valores mensaisi
 
 GOVERNO DA PARAIBA- - 5-ął REFERÊNCIAS TALORKE MONSAIS 03 1.550,00 I ...... 1.400,0ął II 0•000 1.500,0ął III a•...o• 1.600,0ł IV 0000000 · ...... 1.700,0ąłĆ 1.800,00 VI .... 1.900,00 VII • 2.000,0ął VIII •. . • 2.100,00 2.200,0łął I ancarão 2.300,00 XI .
 
-**Art. 68** - VETADO.
+**Art. 6º** - VETADO.
 
 **Art. 7°** - A escala de salários dos extrammerá- rios diaristas passa a ter a sepuinte estrutura: SALARIO DIANTI REFERÊNCIAS 8$ 42,0ął
 
@@ -91,9 +91,9 @@ GOVERNO DA PARAIBA- - 5-ął REFERÊNCIAS TALORKE MONSAIS 03 1.550,00 I ...... 1
 
 GOVERNO DA PARAÍBA - 6 - 63 73,00 1700..0000 ......... 75,00 18 ...0....0...0..0..
 
-**Art. 80** - Os extranumerários contratados terão os seus salários acrescidos da seguinte formas Agréscine De 8$ 700,00 até 79 3.500,00 (inclusivo) e 500,00 Do mais de 0 3.500,00 ..... ..... 1,000,00
+**Art. 8º** - Os extranumerários contratados terão os seus salários acrescidos da seguinte formas Agréscine De 8$ 700,00 até 79 3.500,00 (inclusivo) e 500,00 Do mais de 0 3.500,00 ..... ..... 1,000,00
 
-**Art. 98** - Os proventos dos servidores aposentados, bem como dos militares reformados terão o acréseimo esta belecido nos arts. 209, alínes & da lei n° 952, de 5 de no - vembro de 1953, restabelecido pela Le1 n° 1.065, de 14 de Ja lho de 1954, e art. 19, da Le1 n° 1.285, de 20 de dezembro de 1955.
+**Art. 9º** - Os proventos dos servidores aposentados, bem como dos militares reformados terão o acréseimo esta belecido nos arts. 209, alínes & da lei n° 952, de 5 de no - vembro de 1953, restabelecido pela Le1 n° 1.065, de 14 de Ja lho de 1954, e art. 19, da Le1 n° 1.285, de 20 de dezembro de 1955.
 
 **Art. 10** - Os funcionarios atingidos pelos artigos 2° e 3°, desta lei, terão trinta (30) dias para apostilar seus títulos ou portarias, no Departamento do Serviço Publico.
 

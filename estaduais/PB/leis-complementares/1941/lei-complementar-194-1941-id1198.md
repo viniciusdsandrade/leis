@@ -23,7 +23,7 @@ Decreto-Lein. 194 de 15 de setembro de 1941. Cria o Departamento das Municipalid
 
 decreto-lei estadual n° 99, de 25 de setembro de 1940, passará a denominar-se Departamento das Municipalidades, diretamente subor dinado à Secretaria do Interior e Segurança Pública.
 
-**Art. 28** - Compete ao Departamento das Municipalidades:
+**Art. 2º** - Compete ao Departamento das Municipalidades:
 
 a) Estudar a situação econômica e financeira dos municípios, bem como as modificações a serem introduzidas para seu melhor desenvolvimento;
 
@@ -43,7 +43,7 @@ g) Elaborar projetos e estudar orçamentos de obras municipais; rever os submeti
 
 h) Elaborar, ou examinar, os contratos firmados pe los prefeitos; 1) Estudar e rever os quadros dos funcionários municipais e estabelecer normas para sua nomeação, exoneração e demissão, bem assim, admissão e dispensa de extranumerários, tendo em vista o disposto no decreto-lei federal 3.070, de 22 de fevereiro de 1941.
 
-**Art. 32** - O Departamento das Municipalidades será constituido das seguintes Divisões:
+**Art. 3º** - O Departamento das Municipalidades será constituido das seguintes Divisões:
 
 I - Divisão Legal;
 
@@ -65,7 +65,7 @@ GABINÉTE DO INTERVENTOR G. P funcionários requisitados pelo Secretário do Int
 
 **Art. 8º** - A despesa resultante da criação do Departamento das Municipalidades correrá por conta da contribuição de 2%, dos municípios, conforme preceitúa o decreto-lei 1.246, de 31 de dezembro de 1938.
 
-**Art. 92** - Deverá ser incluida no orçamento para 1942, da Secretaria do Interior, dotação própria para ocorrer às despesas referidas no artigo anterior.
+**Art. 9º** - Deverá ser incluida no orçamento para 1942, da Secretaria do Interior, dotação própria para ocorrer às despesas referidas no artigo anterior.
 
 **Art. 10** - Oportunamente serão baixados os regulamentos ne cessários à execução do presente decreto-lei.
 

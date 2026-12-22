@@ -25,7 +25,7 @@ Estabelece normas para comprovaçlio de residência no limbito do Estado da Para
 
 O PRESIDENTE DA ASSEMBLtIA LEGISLATIVA DO ESTADO DA PARAÍBA Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3' c/c o § 7' do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-**Art. 10** A declaração de próprio punho da pessoa interessada suprirá a exigência do comprovante de residência para todos os fins, no âmbito do Estado da Pamlba.
+**Art. 1º** A declaração de próprio punho da pessoa interessada suprirá a exigência do comprovante de residência para todos os fins, no âmbito do Estado da Pamlba.
 
 **Parágrafo único.** Pam fazer a prova a que se refere o caput deste artigo, será incluída na declaração manuscrita, fi ciência do autor de que a falsidade de informação o sujeitará às penas de legislação pertinente.
 

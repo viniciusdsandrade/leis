@@ -21,9 +21,9 @@ LEI N.° 4.463 , de 20 de de 19 83 junho Denomina Conjunto residencial recém-co
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica denominado de ANTONIO BADU DE SOUZA, O conjunto residencial recém-construído pela CEHAP na cidade de Ibiara, neste Estado.
+**Art. 1º** - Fica denominado de ANTONIO BADU DE SOUZA, O conjunto residencial recém-construído pela CEHAP na cidade de Ibiara, neste Estado.
 
-**Art. 22** - Revogam-se as disposições em contrário, esta
+**Art. 2º** - Revogam-se as disposições em contrário, esta
 
 Lei entrará em vigor da data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAFRA, em JOão PeSsoa, 20 de junho de 1983; 95º da Proclamação da República. BRAGA ) VILSON LEITH GOVERNADOR ( ENIVALDO RIBEIRO ) SECRETÁRIO DE SANFAMENTO E HABITAÇÃO
 

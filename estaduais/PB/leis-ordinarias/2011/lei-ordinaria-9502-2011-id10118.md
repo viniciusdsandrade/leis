@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica denominada de Antônio Pereira de Sousa, a Escola Estadual de Ensino Fundamental, localizada no Sítio Riacho do Meio, Município de Cajazeiras, neste Estado.
+**Art. 1º** Fica denominada de Antônio Pereira de Sousa, a Escola Estadual de Ensino Fundamental, localizada no Sítio Riacho do Meio, Município de Cajazeiras, neste Estado.
 
 Art. 2" Esta Lei entra em vigor na data de sua, publicação.
 

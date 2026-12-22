@@ -21,7 +21,7 @@ LEI N. 2.355 de 23 de Autoriza o Govêrno do Eg tado a elevar pensao.
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a elevar pensão mensal concedida à viúva do Tabelião Público de S.João do Cariri, Dª Ernestina Bulcão da Silva, pela Iei 602, de 7 de No vembro de 1951, de c 700,00 (setecentos cruzeiros) para c$ ..... 2.000,00 (dois mil cruzeiros).
+**Art. 1º** - Fica o Govêrno do Estado autorizado a elevar pensão mensal concedida à viúva do Tabelião Público de S.João do Cariri, Dª Ernestina Bulcão da Silva, pela Iei 602, de 7 de No vembro de 1951, de c 700,00 (setecentos cruzeiros) para c$ ..... 2.000,00 (dois mil cruzeiros).
 
 **Art. 2º** - Fica, ainda, o Govêrno do Estado autorizado a abrir o necessário crédito para fazer face às despesas de que trata o artigo anterior.
 

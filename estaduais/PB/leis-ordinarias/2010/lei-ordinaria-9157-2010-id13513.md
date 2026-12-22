@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica denominado de Pedro Vieira Moreira, o novo Aeroporto de Cajazeiras, neste Estado, situado às margens da BR 230, Km 05.
+**Art. 1º** Fica denominado de Pedro Vieira Moreira, o novo Aeroporto de Cajazeiras, neste Estado, situado às margens da BR 230, Km 05.
 
 **Art. 2** 0 Esta Lei entra em vigor na data de sua publicação.
 

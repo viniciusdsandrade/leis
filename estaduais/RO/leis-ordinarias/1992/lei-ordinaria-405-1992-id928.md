@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 405, de 15 de junho de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 LEI NQ 405 , DE 15 DE JUNHO DE 1992.
@@ -21,13 +23,13 @@ Dá nova redação ao artigo 39 da Lei nQ 323, de 17 de ju lho de 1991.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA , faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-Art. 1Q - O art. 39 da Lei nQ 323 , de 17 de julho de 1991, passa a vigorar com a seguinte redação:
+Art. 1º - O art. 39 da Lei nQ 323 , de 17 de julho de 1991, passa a vigorar com a seguinte redação:
 
 "Art. 39 - Os recursos internos e
 
 externos serão geridos orçamentária e financeiramente pela Secreta ria de Estado do Planejamento e Coordenação Geral e Secretaria de Estado da Fazenda, excetuados aqueles do Programa Integrado de De senvolvimento da Região Noroeste do Brasil-POLONOROESTE e Plano Agro pecuário e Florestal do Estado de Rondônia-PLANAFLORO".
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 3°** - Revogam-se as disposições em contrario.
 

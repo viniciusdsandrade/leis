@@ -21,9 +21,9 @@ LEI N.º 3.158 , de 6 de de 19 64 abril Autoriza o Govêrno do Estado a conceder
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a conceder uma pensão mensal de C$ 10.000,00 (dez mil cruzeiros) a dona Maria Brito Soares, viúva de José Sebastião Soares aos seus filhos menores.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder uma pensão mensal de C$ 10.000,00 (dez mil cruzeiros) a dona Maria Brito Soares, viúva de José Sebastião Soares aos seus filhos menores.
 
-**Art. 22** - Fica, ainda, o Govêrno do Estado autorizado a abrir o crédito especial necessário, para cumprimento de presente lei, no presente exercício.
+**Art. 2º** - Fica, ainda, o Govêrno do Estado autorizado a abrir o crédito especial necessário, para cumprimento de presente lei, no presente exercício.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogades as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 6 de abril de 1964; 762 da Proclamação de República.
 

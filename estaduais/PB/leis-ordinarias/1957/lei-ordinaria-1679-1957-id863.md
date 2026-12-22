@@ -21,8 +21,8 @@ O Presidente da Assembléia fas saber que o Poder - Legislativo do Estado decret
 
 Art. 1ª - Fica reconhecida de ut1lidade públice a Conferência de 8. Vicente de Paulo, da vila de 8, Sebastião do - Umbuzeiro, município de Monteiro.
 
-**Art. 29** - Fica o Govêrno do Estado autorisado a - conceder à Conferência de & Vicente de Paulo da vila de 5. Sebes tião do Umbuzeiro, uma subvenção anual de 0) 12.000,00 (dose m11- cruzeiros).
+**Art. 2º** - Fica o Govêrno do Estado autorisado a - conceder à Conferência de & Vicente de Paulo da vila de 5. Sebes tião do Umbuzeiro, uma subvenção anual de 0) 12.000,00 (dose m11- cruzeiros).
 
-**Art. 38** - Para ocorrer à despesa decorrente desta Le1, no corrente exercício, é aberto o crédito especial de (... 6.000,00 (seis mil cruzeiros).
+**Art. 3º** - Para ocorrer à despesa decorrente desta Le1, no corrente exercício, é aberto o crédito especial de (... 6.000,00 (seis mil cruzeiros).
 
-**Art. 49** - Esta lei entrará en vigôr na data de -- sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraí ba, 25 de Março de 1957• Domin tronou in de Para PRESIDENTE 10 SECEETARIO Zonass слай 2ª SECRETARIO PUBLICADA NO DIÁRIO DO PODER LEGISLATIVO DE 27-março-1957
+**Art. 4º** - Esta lei entrará en vigôr na data de -- sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraí ba, 25 de Março de 1957• Domin tronou in de Para PRESIDENTE 10 SECEETARIO Zonass слай 2ª SECRETARIO PUBLICADA NO DIÁRIO DO PODER LEGISLATIVO DE 27-março-1957

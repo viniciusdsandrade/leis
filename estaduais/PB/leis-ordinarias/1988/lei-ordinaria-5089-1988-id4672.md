@@ -27,11 +27,11 @@ Reconhece de Utilidade Pública a Associação Beneficente Dr.Bezerra de Menezes
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sancionQ a seguinte Lei;
 
-**Art. 10** - Fica reconhecida de Utilidade Pública a ASSOCIAÇÃO BENEFICENTE DR. BEZERRA DE MENEZES -João Pessoa-PB.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a ASSOCIAÇÃO BENEFICENTE DR. BEZERRA DE MENEZES -João Pessoa-PB.
 
-**Art. 20** - Revogam-se as disposições em contrário.
+**Art. 2º** - Revogam-se as disposições em contrário.
 
-**Art. 30** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 3º** - Esta Lei entra em vigor na data de sua publicação.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 28 de setembro de 1988; 1000 da Proclamação da República.
 

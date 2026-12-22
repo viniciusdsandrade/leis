@@ -21,7 +21,7 @@ LEI N. 1.910, de 17 de Dezembro de 19 58 autoriza a abertura do credito espocial
 
 O Governador do Estado da Paralba: raço sabor que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o roder axecutivo autorizado a abrir à Se - cretaria da rinanças, du créuito especial de € 2.500.000,00 (dois mi- lito o quimentos mil cruzeiros), destinado à construção, instalação e aparelhamento de repartições subordinaños a Secretaria das Finanças, com vigência e dois (2) exercícios.
+**Art. 1º** - Fica o roder axecutivo autorizado a abrir à Se - cretaria da rinanças, du créuito especial de € 2.500.000,00 (dois mi- lito o quimentos mil cruzeiros), destinado à construção, instalação e aparelhamento de repartições subordinaños a Secretaria das Finanças, com vigência e dois (2) exercícios.
 
 **Art. 2º** - dela lei entrará em vigor na data de sua publica- são, revogadas as disposições en contrário. Palácio do Voverno do notado da Paraíba, en João Ressoa, 17 de Dezembro de 1950, 70% da Froclamação da Republica. secti
 

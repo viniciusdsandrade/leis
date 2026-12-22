@@ -21,12 +21,12 @@ LEI N. 1.517, de 20 de de 1956 agosto Cria cargos ng quadro Perma nente do Estad
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte Lei:
 
-**Art. 18** - Ficam criados no Quadro Permanente do Estado e incluídos na Tabela de Isolados, de provimento efg tivo, seis (6) cargos de professor Padrão G,conlotação dosseus ocupantes fixada na Divisão de Orientação e Pesquisas Educa - cionais, da Secretaria de Educação • Saúde.
+**Art. 1º** - Ficam criados no Quadro Permanente do Estado e incluídos na Tabela de Isolados, de provimento efg tivo, seis (6) cargos de professor Padrão G,conlotação dosseus ocupantes fixada na Divisão de Orientação e Pesquisas Educa - cionais, da Secretaria de Educação • Saúde.
 
 **Art. 2°** - As atuais funções gratificadas da Divisão de Orientação e Pesquisas Educacionais criadas pelo
 
 art. 2° da Le1 1.095, de 29/11/1954, ficam elevadas do símbolo FG-3 ao FG-6.
 
-**Art. 30** - Para atender às despesas com a execy ção da presente Le1, no corrente exerofolo, fica o Chefe do PQ der Executivo autorizado a abrir o crédito especial de f...... 55.200,00 (cinquenta e cinco mil e duzentos oruzeiros). Palácio do Govêrno do Estado da Paraíba, João Pessoa, 20 de agosto de 1956, 680 da Proclamação da República. aas
+**Art. 3º** - Para atender às despesas com a execy ção da presente Le1, no corrente exerofolo, fica o Chefe do PQ der Executivo autorizado a abrir o crédito especial de f...... 55.200,00 (cinquenta e cinco mil e duzentos oruzeiros). Palácio do Govêrno do Estado da Paraíba, João Pessoa, 20 de agosto de 1956, 680 da Proclamação da República. aas
 
 PUBLICADA NO DIARIO OFICIAL DISTA DATA. GABINETE CIVIL, 22-agosto-1956. (Joacil de Brito Pereira) SECRETARIO DO GOVÊRNO

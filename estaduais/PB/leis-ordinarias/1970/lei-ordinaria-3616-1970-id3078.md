@@ -41,12 +41,12 @@ TELICADO NO B. ORCIAL DESTA DATA n 261 CS 1970 Rep: 28 cs : 70
 
 art. 29 desta lei, as inscrições decorrentes de pedidos de transferências.
 
-**Art. 40** - Os Govêrnos Municipais, poderão, mediante prévia autorização das Câmaras de Verediores, ressarcir as despesas, com fotografias, realizadas por eleitores inscritos dentro do prazo estabelecido n o
+**Art. 4º** - Os Govêrnos Municipais, poderão, mediante prévia autorização das Câmaras de Verediores, ressarcir as despesas, com fotografias, realizadas por eleitores inscritos dentro do prazo estabelecido n o
 
 art. 19 desta lei, através de dotações orçamentárías próprias ou créditos adicionais.
 
-**Art. 50** - Fica o Poder Executivo autorizado a abrir, pela Secretaria das Finanças, crédito especial no valor de até Cr$ 500.000,00 (quinhentos mil cruzeiros), para atender às despesas decorrentes desta lei.
+**Art. 5º** - Fica o Poder Executivo autorizado a abrir, pela Secretaria das Finanças, crédito especial no valor de até Cr$ 500.000,00 (quinhentos mil cruzeiros), para atender às despesas decorrentes desta lei.
 
-**Art. 69** - Esta lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes-
+**Art. 6º** - Esta lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes-
 
 de 1970; 820 da Proclamação da República. soa, 25 de maio

@@ -21,14 +21,14 @@ LEI N. 2.959 , de 13 de dezembro de 19 62 Reconhece de uti lidade pública e aut
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 18** - Fica reconhecido como de utilidade pública o "Independente Atlético Clube", desta Capital.
+**Art. 1º** - Fica reconhecido como de utilidade pública o "Independente Atlético Clube", desta Capital.
 
-**Art. 22** - Fica o Poder Executivo autorizado a conce der à Associação constante do artigo anterior, una subvenção anual de (r$ 60.000,00 (sessenta mil cruzeiros), paga em prestações semeg traia de 0$ 30.000,00 (trinta mil cruzeiros).
+**Art. 2º** - Fica o Poder Executivo autorizado a conce der à Associação constante do artigo anterior, una subvenção anual de (r$ 60.000,00 (sessenta mil cruzeiros), paga em prestações semeg traia de 0$ 30.000,00 (trinta mil cruzeiros).
 
 **Art. 3º** - Para o atendimento da despesa prevista no artigo 28, fica, igualmente, o Poder Executivo autorizado a abrir o crédito especial necessário, no corrente exercício.
 
-**Art. 42** - Constará dos futuros orçamentos do Estado, dotação própria para o atendimento da presente Lei.
+**Art. 4º** - Constará dos futuros orçamentos do Estado, dotação própria para o atendimento da presente Lei.
 
-**Art. 58** - Esta Lei entrafá em vigor na data de sua publicação, revogadas as disposições en contrário.
+**Art. 5º** - Esta Lei entrafá em vigor na data de sua publicação, revogadas as disposições en contrário.
 
 - 2 - Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 13 de Dezembro de 1962; 74° da Proclamação da República.

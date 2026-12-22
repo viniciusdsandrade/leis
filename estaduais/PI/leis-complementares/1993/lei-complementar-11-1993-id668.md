@@ -21,7 +21,7 @@ O Governador do Estado do Piaui, FAÇO saber que o Poder Legislativo decreta e e
 
 Lei Complementar:
 
-**Art. 19** - O $ 29, II do art. 23 da Lei Complemen tar Nº 03, de 13 de dezembro de 1990, passa a vigorar com a seguinte redação: "Art. 23 S 20 ...
+**Art. 1º** - O $ 29, II do art. 23 da Lei Complemen tar Nº 03, de 13 de dezembro de 1990, passa a vigorar com a seguinte redação: "Art. 23 S 20 ...
 
 I- . . .
 

@@ -19,6 +19,6 @@ ESTADO DE ALAGOAS ASSEMBLÉIA LEGISLATIVA ESTADUAL RESOLUÇÃO N.241 de 22 de se
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga a seguinte resolução:
 
-**Art. 19** - Ficam concedidos quinze (15) dias de licença para tratamento de saúde ao Deputado Higino Vital.
+**Art. 1º** - Ficam concedidos quinze (15) dias de licença para tratamento de saúde ao Deputado Higino Vital.
 
-**Art. 29** - Esta Resolução entrará em vigor na • data de sua publicação, revoçadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, 22 de setembro de 1972. Alentes de senh Presidente Publicado na Secretaria da Assembléia Legislativa Estadual, em Maceió, 22 de setembro de 1972. NHETRO Diretor m exercício MC .
+**Art. 2º** - Esta Resolução entrará em vigor na • data de sua publicação, revoçadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, 22 de setembro de 1972. Alentes de senh Presidente Publicado na Secretaria da Assembléia Legislativa Estadual, em Maceió, 22 de setembro de 1972. NHETRO Diretor m exercício MC .

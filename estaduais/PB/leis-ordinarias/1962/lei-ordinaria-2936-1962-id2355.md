@@ -37,16 +37,16 @@ TIAL • PUBL' 19762 Em. 24; 1: -12 - 62
 
 **§ 3°** - Os cargos de Professores Catedráticos, só poderão ser providos efetivamente mediante concurso realizado na forma da Lei.
 
-**Art. 49** - Sempre que tiver de dirigir instruções para o fun cionamento regualr da Escola Normal Estadual de Santa Rita, a Divisão do Ensino Normal se valerá, nos casos omissos, da experiência do Instituto de Educação do Estado.
+**Art. 4º** - Sempre que tiver de dirigir instruções para o fun cionamento regualr da Escola Normal Estadual de Santa Rita, a Divisão do Ensino Normal se valerá, nos casos omissos, da experiência do Instituto de Educação do Estado.
 
-**Art. 59** - Até que tenha prédio próprio, a Escola Normal Estadual de Santa Rita, funcionará em qualquer prédio público ou particular que se adapte ao seu funcionamento.
+**Art. 5º** - Até que tenha prédio próprio, a Escola Normal Estadual de Santa Rita, funcionará em qualquer prédio público ou particular que se adapte ao seu funcionamento.
 
-**Art. 69** - Fica autorizado o Govêrno do Estado a construir o prédio para instalação da Escola Normal Estadual de Santa Rita, podendo fa zer acôrdos com o Govêrno Federal, através do INEP, com a Prefeitura Muni cipal de Santa Rita e ainda com as Instituições Públicas e Particulares do Mu nicípio, para construção do prédio, instalação e funcionamento da Escola refe rida.
+**Art. 6º** - Fica autorizado o Govêrno do Estado a construir o prédio para instalação da Escola Normal Estadual de Santa Rita, podendo fa zer acôrdos com o Govêrno Federal, através do INEP, com a Prefeitura Muni cipal de Santa Rita e ainda com as Instituições Públicas e Particulares do Mu nicípio, para construção do prédio, instalação e funcionamento da Escola refe rida.
 
-**Art. 79** - Fica igualmente autorizado o Govêrno do Estado, a abrir o crédito especial até a importância de Cr$ 20. 000. 000, 00 (vinte mi - lhões de cruzeiros), para construção do prédio da Escola Normal Estadual de Santa Rita.
+**Art. 7º** - Fica igualmente autorizado o Govêrno do Estado, a abrir o crédito especial até a importância de Cr$ 20. 000. 000, 00 (vinte mi - lhões de cruzeiros), para construção do prédio da Escola Normal Estadual de Santa Rita.
 
-**Art. 89** - A seriação das disciplinas ministradas no curso pedagógico na Escola Normal Estadual de Santa Rita, será a adotada no Institu
+**Art. 8º** - A seriação das disciplinas ministradas no curso pedagógico na Escola Normal Estadual de Santa Rita, será a adotada no Institu
 
 - 3 - to de Educação do Estado.
 
-**Art. 99** - Esta Lei entrará em vigor na data de sua publica ção, revogadas as disposições em contrário. Palacio do Govêrno do Estado da Paraíba, em Joao Pessoa, 22 de novembro de 1962; 74? da Proclamação da República.
+**Art. 9º** - Esta Lei entrará em vigor na data de sua publica ção, revogadas as disposições em contrário. Palacio do Govêrno do Estado da Paraíba, em Joao Pessoa, 22 de novembro de 1962; 74? da Proclamação da República.

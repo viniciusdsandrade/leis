@@ -29,7 +29,7 @@ Parágrafo Único - Para os efeitos desta lei, consideram-se como casas de diver
 
 **Art. 4º** - Os estabelecimentos que não proporciona- rem os benefícios assegurados nesta Lei aos maiores de 65 anos, ficarão sujeitos a multa de 300 (trezentas) UPFAL e, em caso de reincidência, além da multa prevista neste artigo, sofrerão sanção ad ministrativa de suspensão do Alvará de funcionamento do Estabelecimento.
 
-**Art. 50** - Esta Lei entrará em vigor na data de sua PALÁCIO TAVARES BASTOS Praca D. Pedro II, s/n - Centro - Fone: (082) 221-6600 - CEP: 57.020-908 - Maceió - Alagoas
+**Art. 5º** - Esta Lei entrará em vigor na data de sua PALÁCIO TAVARES BASTOS Praca D. Pedro II, s/n - Centro - Fone: (082) 221-6600 - CEP: 57.020-908 - Maceió - Alagoas
 
 - (02) -
 

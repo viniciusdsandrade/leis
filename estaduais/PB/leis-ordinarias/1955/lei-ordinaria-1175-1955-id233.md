@@ -21,9 +21,9 @@ LEI N. 1.175,de 28 de de 19 55 março Autoriza o Govêrno a contratar professora
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Será admitida, por contrato, pro - fessora substituta, toda vez que, em escola isolada, ocorrer o afastamento temporario da titular.
+**Art. 1º** - Será admitida, por contrato, pro - fessora substituta, toda vez que, em escola isolada, ocorrer o afastamento temporario da titular.
 
-**Art. 22** - A remuneração da professora substi tuta correspondera a um terço (1/3) da que percebe a titular, quan do esta se afastar do cargo com vencimentos integrais, por moti vo de licença para tratamento de saúde, 11cença prêmio, ou co - missão em outro serviço, no interêsse da administração.
+**Art. 2º** - A remuneração da professora substi tuta correspondera a um terço (1/3) da que percebe a titular, quan do esta se afastar do cargo com vencimentos integrais, por moti vo de licença para tratamento de saúde, 11cença prêmio, ou co - missão em outro serviço, no interêsse da administração.
 
 **§ 1°** - Será integral o pagamento à professora substituta, sempre que a titular se afastar do cargo sem ven cimentos.
 

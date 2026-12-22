@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 759, de 02 de janeiro de 2014
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ,.
 
 IÃutor °mif! ~:Ji,ra D. O. n°:( 3 r1 defl2j éH- 12()/t.( , I ., ..' .• ) Vil " " ~ . ué"".'!-l\]áÁJ fW\' c;;p Ç>/lA{)~~ . u \_\_ • ~\_ • J
@@ -33,7 +35,7 @@ Art.l°. A Subseção IV, da Seção Il, do Capitulo IV, da Lei Complementar n. 
 
 "SUBSEÇÃO IV OS ÓRGÃOS DE ADMINISTRAÇÃO SISTÊMICA DE EXECUÇÃO PROGRAMÁTICA
 
-**Art. 12** .
+**Art. 1º** .
 
 **Art. 12-A.** As multas aplicadas pelo lDARON, em decorrência de inobservância da legislação de defesa agropecuária, inscritas ou não em dívida ativa, integram sua receita própria, incumbindo-lhe zelar pela efetiva recuperação de tais créditos.
 
@@ -65,7 +67,7 @@ II - VETADO; e
 
 **Art. 2°.** Fica revogado o artigo 19 da Lei Complementar n. 215, de 1999.
 
-**Art. 30.** Esta Lei Complementar será regulamentada no prazo de até 180 (cento e oitenta) dias a partir da publicação.
+**Art. 3º.** Esta Lei Complementar será regulamentada no prazo de até 180 (cento e oitenta) dias a partir da publicação.
 
 Ali. 4°. Esta Lei Complementar entra em vigor na data de sua publicação.
 

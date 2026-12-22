@@ -19,6 +19,6 @@ PUDLICADO NO D.A. TESTA PARA \_ / 19 ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA 
 
 O Presidente da Assembléia faz saber que o Poder Legis lativo do Estado decreta e promulga a seguinte lei:
 
-**Art. 18** - Fica aberto, pela Secretaria de Viação Obras Públicas, o crédito especial de () 5.000.000,00 (cinco m1- lhões de cruzeiros) para custeio de serviços de expansão da réde dágua de Tambaú.
+**Art. 1º** - Fica aberto, pela Secretaria de Viação Obras Públicas, o crédito especial de () 5.000.000,00 (cinco m1- lhões de cruzeiros) para custeio de serviços de expansão da réde dágua de Tambaú.
 
-**Art. 28** - Esta Ie1 entrará en vigor na data de sua py blicação, revogadas as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 30 de Dezembro de 1957• Ra Fraude de Dag PRESIDENTE ensalas telanis 18 SEORETÁRIO Eduas eram 20 SECRETÁRIO
+**Art. 2º** - Esta Ie1 entrará en vigor na data de sua py blicação, revogadas as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 30 de Dezembro de 1957• Ra Fraude de Dag PRESIDENTE ensalas telanis 18 SEORETÁRIO Eduas eram 20 SECRETÁRIO

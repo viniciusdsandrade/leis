@@ -21,8 +21,8 @@ LEI N. 1.063 de 10 de de 19 54 Autoriza o Govêrno do Egta lo a alienar, para a 
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Governo do Estado autoriza - do a alienar, pelo prêço da avaliação procedida pela Procurado - ria do Domínio do Estado, o domínio direto dos imóveis que forem necessarios à construção da Estação Rodoviária de João Pessoa.
+**Art. 1º** - Fica o Governo do Estado autoriza - do a alienar, pelo prêço da avaliação procedida pela Procurado - ria do Domínio do Estado, o domínio direto dos imóveis que forem necessarios à construção da Estação Rodoviária de João Pessoa.
 
-**Art. 20** - Revogam-se as disposições em contrá r10. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de Julho de 1954; 662 da Proclamação da Repúbl1 ca. Patentarines
+**Art. 2º** - Revogam-se as disposições em contrá r10. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de Julho de 1954; 662 da Proclamação da Repúbl1 ca. Patentarines
 
 Publicado no DIÁRIO OFICIAL desta data GABINTE CIVIL, em 15-Julho-1954 T SECRETÁRIO DO GOVERNO

@@ -25,6 +25,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - O crédito especial aludido no artigo prece - dente se destina a ocorrer às despesas de desapropriação dos imóveis de que tra tam os decretos nos 4.979, de 27.02.70, 4.981, de 04.03.70 e 5.002, de 27.04.70, respectivamente.
 
-**Art. 30** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - julho de 1970; 829 da Proclamação da República. soa, 16 de
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - julho de 1970; 829 da Proclamação da República. soa, 16 de
 
 PUBLICADO NO DO CESTA DATA Em

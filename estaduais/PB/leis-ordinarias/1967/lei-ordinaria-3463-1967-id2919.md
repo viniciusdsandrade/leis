@@ -17,8 +17,8 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA LET Nº 3.463 DE 12 DE janeiro DE 1967 Autpriza a abertura de crédito especial a Casa Civil do Governador. O GOVERIADOR DO ESTADO DA PARAÍBA, usando das A tribuiçõca que lhe conferen os arts. 52, inciso I, e 32, § 32, da Constituição do Estado, combinado com o art. 58, do Ato Institucional. nº 2, de 27 do outubro de 1965, sanciona e pronulga a seguinte lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado a abrir, pola Cara Civil do Governador, o crédito especial de E 25.000.000 (vinte e cinco milhões de cruzeiros) para custeio de despesas con a instala ção de un centro telefônico no Palácio do Govêrno.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir, pola Cara Civil do Governador, o crédito especial de E 25.000.000 (vinte e cinco milhões de cruzeiros) para custeio de despesas con a instala ção de un centro telefônico no Palácio do Govêrno.
 
-**Art. 20** - Esta Lei entrará eu vicor na data de sua publicação, revorados os disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João de 1967; 798 da Proclanação da República. Pessoa, 12 de janeiro
+**Art. 2º** - Esta Lei entrará eu vicor na data de sua publicação, revorados os disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João de 1967; 798 da Proclanação da República. Pessoa, 12 de janeiro
 
 J967 La 17 Allam

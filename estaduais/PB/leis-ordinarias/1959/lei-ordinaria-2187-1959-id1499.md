@@ -19,8 +19,8 @@ GOVERNO DA PARAIBA
 
 LEI N. 2.107 de 6 de Novembro de 19 59 Autoriza a abertura do crédito especial de Cr........ 364.900,00, para o fim que espe cifica. Ó Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a abrir o crédito especial da quantia de $ 364.900,00 (trezentos e sessent a e quatro mil e novecentos cruzeiros), destinado a ocorrer à despesa con a desapropriação de uma área de terreno situada na propriedade da Escola Normal Regional "São José", no municígio de Sousa, medindo 5340,00m2, avaliada em tê 364.900,00 (trezentos e sessenta e quatro mil e novecentos cruzeiros) e pertencente a Vir ilio Pinto de Aragão e destinada à construção do abastecimento de água daquela cidade.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito especial da quantia de $ 364.900,00 (trezentos e sessent a e quatro mil e novecentos cruzeiros), destinado a ocorrer à despesa con a desapropriação de uma área de terreno situada na propriedade da Escola Normal Regional "São José", no municígio de Sousa, medindo 5340,00m2, avaliada em tê 364.900,00 (trezentos e sessenta e quatro mil e novecentos cruzeiros) e pertencente a Vir ilio Pinto de Aragão e destinada à construção do abastecimento de água daquela cidade.
 
-**Art. 29** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 6 de novembro de 1959; 718 da Proclamação da República. seas
+**Art. 2º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 6 de novembro de 1959; 718 da Proclamação da República. seas
 
 AUBLICADO NO LC. DESTA L'ATA A :m10 / 11 / 1959

@@ -127,7 +127,7 @@ XIV - elaborar e apresentar, anualmente, ao públ! co e aos chefes dos Poderes E
 
 XV - solicitar às autoridades competentes a designação dos servidores públicos para o exercício de atividades específicas.
 
-Art. 6Q - Compete ao conselho ou a qualquer um de seus membros:
+Art. 6º - Compete ao conselho ou a qualquer um de seus membros:
 
 I - solicitar dos órgãos públicos estaduais ceE tidões, atestados, informações, cópias de documentos e de expedientes ou processos administrativos;
 
@@ -143,13 +143,13 @@ Parágrafo Onico - Os pedidos de informações ou providências por membros do C
 
 rão ser respondidos pelas autoridades estaduais no prazo de trinta dias.
 
-Art. 7Q - O Regimento do Conselho definirá, nos termos da presente Lei, a competência do Plenário, da Diretoria e de seus membros e dos grupos de trabalho e comissões que vierem a ser formados.
+Art. 7º - O Regimento do Conselho definirá, nos termos da presente Lei, a competência do Plenário, da Diretoria e de seus membros e dos grupos de trabalho e comissões que vierem a ser formados.
 
 Art. SQ - O CEDDHC nao poderá ter mais de vinte e um e menos de quinze membros titulares. Estes limites deverá~ ser respeitados quando o Plenário decidir sobre o ingr•••o ou ~ exclusão de órgãos ou entidades.
 
 -6-
 
-**Art. 90** - Os órgãos e entidades mencionados na presente Lei indicarã o seus represe ntantes, titulare s e suplentes, até trinta dias após a publicação da mesma.
+**Art. 9º** - Os órgãos e entidades mencionados na presente Lei indicarã o seus represe ntantes, titulare s e suplentes, até trinta dias após a publicação da mesma.
 
 **Art. 10** - O Poder Executivo Estadual assegurará as condições de funcionamento do Conselho 1 garantindo dotação orçamentária, e proporcionará as garantias necessárias para o pleno exercício de suas funções.
 

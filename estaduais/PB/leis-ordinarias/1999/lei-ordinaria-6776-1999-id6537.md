@@ -353,7 +353,7 @@ J
 
 **Parágrafo único** - O Poder Executivo deverá prever, na Lei Orçamentária Anual para o ano de 2000, abertura de crédito específico para viabilizar divulgação do Orçamento, previsto e realizado, na internet.
 
-Art. 3Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 3º - Esta Lei entra em vigor na data de sua publicação.
 
 Art. 3lS - Revogam-se as disposições em contrário.
 

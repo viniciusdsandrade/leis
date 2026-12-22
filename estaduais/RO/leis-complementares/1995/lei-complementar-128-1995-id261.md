@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 128, de 04 de maio de 1995
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA
 
 LEI COMPLEMENTAR NQ 128 , DE 04 DE MAIO DE 1995
@@ -21,7 +23,7 @@ Altera dispositivos da Lei Complementar nQ 079, de 22 de junho de 1993.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei Complementar:
 
-Art. 1Q - Os incisos I e II do art. 1Q da Lei Complementar nQ 079, de 22 de junho de 1993, passam a vigo rar com a seguinte redação:
+Art. 1º - Os incisos I e II do art. 1Q da Lei Complementar nQ 079, de 22 de junho de 1993, passam a vigo rar com a seguinte redação:
 
 "Art. 1Q -
 
@@ -29,9 +31,9 @@ I - professor do pré-escolar, do en sino fundamental de 1§ a 4^ série e equiv
 
 II - professor de 5§ a 8^ série do ensino fundamental, do ensino médio e equivalentes:
 
-Art. 2Q - Esta Lei Complementar entra em vigor na data de sua publicação.
+Art. 2º - Esta Lei Complementar entra em vigor na data de sua publicação.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 Palácio do Governo do Estado de Rondo nia, em 04 de maio de 1995, 107Q da República.
 

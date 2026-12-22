@@ -21,10 +21,10 @@ LEI N. 2.249 de 20 de MAIO Antoriza abertura de cré dito especial, par: fim que
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 12** - É o Govêro do Estado autorizado abrir, pela Secretaria dus Finanças, o crédito especial até C$500.000,00( quinhentos mil cruzeiros) para a construção e instalação da Co letoria Estadual do município de São Banto.
+**Art. 1º** - É o Govêro do Estado autorizado abrir, pela Secretaria dus Finanças, o crédito especial até C$500.000,00( quinhentos mil cruzeiros) para a construção e instalação da Co letoria Estadual do município de São Banto.
 
-**Art. 29** - O crédito de que fala o art. anterior terá vi Encia nes e e no próximo exercício, revogadas as disposições em contrário.
+**Art. 2º** - O crédito de que fala o art. anterior terá vi Encia nes e e no próximo exercício, revogadas as disposições em contrário.
 
-**Art. 39** - Esta lei entrará en vigor na data de sua pu b1:cação• Palácio do Govêro do Estado da Paraíba, em João Pes - soa, 20 de Maio de 1960, 72º da Proclamação da República. foi temenpantica
+**Art. 3º** - Esta lei entrará en vigor na data de sua pu b1:cação• Palácio do Govêro do Estado da Paraíba, em João Pes - soa, 20 de Maio de 1960, 72º da Proclamação da República. foi temenpantica
 
 POT. Em 22/ 5 POR INCORREÇÕES 26.5.60 EM

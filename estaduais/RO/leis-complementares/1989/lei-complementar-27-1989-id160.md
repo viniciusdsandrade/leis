@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 27, de 04 de agosto de 1989
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 s
 
 J
@@ -25,7 +27,7 @@ Dispõe sobre a reestruturação e remuneração dos cargos da Categoria Funcion
 
 0 GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei: Complementar:
 
-**Art. 12** - os cargos da Categoria Funcional de Delegados de Polícia são organizados em carreira com a seguinte es. trutura:
+**Art. 1º** - os cargos da Categoria Funcional de Delegados de Polícia são organizados em carreira com a seguinte es. trutura:
 
 I - Delegado de Polícia - 1§ classe;
 
@@ -39,7 +41,7 @@ IV - Delegado de Polícia - Classe Especial.
 
 **§ 22** - VETADO.
 
-**Art. 22** - Os vencimentos de Delegados de Poli. cia são os constantes no anexo único desta Lei Complementar, obede. cidos os preceitos dos artigos 241 e 135 combinados com o inciso XII, do Art. 37 e § 12 do Art. 39 da Constituição Federal.
+**Art. 2º** - Os vencimentos de Delegados de Poli. cia são os constantes no anexo único desta Lei Complementar, obede. cidos os preceitos dos artigos 241 e 135 combinados com o inciso XII, do Art. 37 e § 12 do Art. 39 da Constituição Federal.
 
 **Art. 32** - Aos ocupantes dos cargos de Delegado de Polícia são atribuídas as seguintes gratificações: 1 - gratificação de representação, na base de 122% ( cento>e vinte dois por cento ) sobre o vencimento básico a que se referém/os a/tigos 97, V e 99 da Lei Complementar n2 15, de 14.10.86;/y / /// / II - gratificação por risco de vida, na base de 100% (/icÁm par cento ) sobre o vencimento básico a que se referem os
 
@@ -61,7 +63,7 @@ III - adicional por tempo de serviço, na base de 5% ( cinco por cento ) por qü
 
 Art. 6S - Os proventos dos inativos serão rea. justados nas mesmas bases e condições dos correspondentes •cargos dos servidores em atividade.
 
-**Art. 72** - Os vencimentos estabelecidos nesta
+**Art. 7º** - Os vencimentos estabelecidos nesta
 
 Lei Complementar serão reajustados de acordo com os índices gerais e na mesma época concedidos aos servidores do Estado.
 

@@ -53,7 +53,7 @@ VI- Construção de Central de Aulas no Campus 111, em Guarabira;
 
 VII- Construção de Central de Aulas no Campus 11, em Lagoa Se~a; VII1 - Aquisição de móveis e equipamentos para todos os campi.
 
-**Art. 40** Esta Lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário
+**Art. 4º** Esta Lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 30 de dezembro de 2009, 121 0 da Proclamação da República.
 

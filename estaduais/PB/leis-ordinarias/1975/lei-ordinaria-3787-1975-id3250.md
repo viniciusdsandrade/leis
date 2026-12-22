@@ -23,13 +23,13 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 1°** - Fica criado o Conselho de Desenvolvirento Econôuico da Paraila, diretanente subordinado ao Governador do Estado, cou a finalidade de pronover e orientar a politica de desenvolvimento estadual.
 
-**Art. 28** - E criado no QUARRO PERUANENTE DO SERVIÇO CIVIL DA ADMINISTRAÇÃO DIRETA DO PODER AMECUTIVO, O cargo de SOCre tário do Conselho de Desenvolvirento Hconônico da Paraíba, de pro- vinento e conissão, símbolo C-0.
+**Art. 2º** - E criado no QUARRO PERUANENTE DO SERVIÇO CIVIL DA ADMINISTRAÇÃO DIRETA DO PODER AMECUTIVO, O cargo de SOCre tário do Conselho de Desenvolvirento Hconônico da Paraíba, de pro- vinento e conissão, símbolo C-0.
 
 **Art. 3º** - 1 composição, atribuições e competência do Conselho de Desenvolvinento Econômico da Paraíba serão definidas eu Decreto do Chefe do Poder Executivo.
 
 Parágrafo Único - ...VETADO
 
-**Art. 49** - Para atender às despesas decorrentes da a plicação desta Lei, fica o Poder Executivo autorizado a abrir, no corrente exercício, crédito especial até Cr$ 200.000,00 (duzentos mil cruzeiros).
+**Art. 4º** - Para atender às despesas decorrentes da a plicação desta Lei, fica o Poder Executivo autorizado a abrir, no corrente exercício, crédito especial até Cr$ 200.000,00 (duzentos mil cruzeiros).
 
 **Art. 5°** - Revogadas as disposições en contrário, es
 

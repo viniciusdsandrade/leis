@@ -19,9 +19,9 @@ baixado_em: 2026-10-15
 
 O Presidente da ASSEMBLEIA LEGISLATIVA faz saber que o Doder Legislativo decreta e promulga a seguinte resolução:
 
-**Art. 19** - Os Senhores Deputados, funcionários e servidores da Assembleia Legislativa quando designados pelas autoridades ! competentes para viajar em objeto de serviço, farão jús à percepção' de diárias de acordo com o disposto nesta Resolução.
+**Art. 1º** - Os Senhores Deputados, funcionários e servidores da Assembleia Legislativa quando designados pelas autoridades ! competentes para viajar em objeto de serviço, farão jús à percepção' de diárias de acordo com o disposto nesta Resolução.
 
-**Art. 29** - As diárias de que trata esta Resolução desti - nam-se a indenizar o designado, específicamente, das despesas com ! alimentação e pousada, e serão concedidas por dia de afastamento da séde do serviço, na conformidade do Quadro e Tabela constantes do Ane xo Único.
+**Art. 2º** - As diárias de que trata esta Resolução desti - nam-se a indenizar o designado, específicamente, das despesas com ! alimentação e pousada, e serão concedidas por dia de afastamento da séde do serviço, na conformidade do Quadro e Tabela constantes do Ane xo Único.
 
 Parágrafo Único - Quando o afastamento for inferior a vin te e quatro (24) horas, não exigir pernoite fora da séde e/ou se for' concedido alojamento gratuito, o designado sómente fará jús a meia ! diária, correspondente às despesas com alimentação.
 

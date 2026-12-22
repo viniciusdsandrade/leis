@@ -21,13 +21,13 @@ Lei n.
 
 Dispõe sôbre a apuração do resultado financeiro dos órgãos da Administração Direte e dá outras providências. GOVERNADOR DO ESTADO DO PIAUI No uso das suas atribuiçoes legais, com fundamento no que dispoem o Ato Ins titucional n° 8, de 02.04.69 e Resolução n° 90, de 02.09.68, da Assembléia Legis lativa do Estado, e considerando o Decreto-lei n° 836, de 08.09.69, faz promul gar a seguinte Lei-Delegada:
 
-**Art. 10** - Tôdas as despesas relativas ao exercício financeiro deverao 'ser computadas na apuração do resultado do mesmo exercício. § l0 - Fica a Contadoria Geral do Estado autorizada a dar baixa contabil no registro de despesas realizadas em exercícios anteriores não computadas na formi dêste artigo.
+**Art. 1º** - Tôdas as despesas relativas ao exercício financeiro deverao 'ser computadas na apuração do resultado do mesmo exercício. § l0 - Fica a Contadoria Geral do Estado autorizada a dar baixa contabil no registro de despesas realizadas em exercícios anteriores não computadas na formi dêste artigo.
 
 § 2ª - A baixa de que trata o parágrafo anterior independerá de abertura de crédito especial e constituirá variação patrimonial do exercício corrente.
 
 **§ 30** - O disposto neste artigo não isenta das sanções legais os responsávei por emprego indevido dos dinheiros públicos:
 
-**Art. 20** - Os atos relativos à execução do Orcamento Anual limitar-se-ão ac exercício financeiro correspondente.
+**Art. 2º** - Os atos relativos à execução do Orcamento Anual limitar-se-ão ac exercício financeiro correspondente.
 
 DELEGADA de 29 de dezembro de 1969
 
@@ -35,13 +35,13 @@ Lei n.
 
 Dispõe sôbre a apuração do resultado financeiro dos órgãos da Administração Direte e dá outras providências. GOVERNADOR DO ESTADO DO PIAUI No uso das suas atribuiçoes legais, com fundamento no que dispoem o Ato Ins titucional n° 8, de 02.04.69 e Resolução n° 90, de 02.09.68, da Assembléia Legis lativa do Estado, e considerando o Decreto-lei n° 836, de 08.09.69, faz promul gar a seguinte Lei-Delegada:
 
-**Art. 10** - Tôdas as despesas relativas ao exercício financeiro deverao 'ser computadas na apuração do resultado do mesmo exercício. § l0 - Fica a Contadoria Geral do Estado autorizada a dar baixa contabil no registro de despesas realizadas em exercícios anteriores não computadas na formi dêste artigo.
+**Art. 1º** - Tôdas as despesas relativas ao exercício financeiro deverao 'ser computadas na apuração do resultado do mesmo exercício. § l0 - Fica a Contadoria Geral do Estado autorizada a dar baixa contabil no registro de despesas realizadas em exercícios anteriores não computadas na formi dêste artigo.
 
 § 2ª - A baixa de que trata o parágrafo anterior independerá de abertura de crédito especial e constituirá variação patrimonial do exercício corrente.
 
 **§ 30** - O disposto neste artigo não isenta das sanções legais os responsávei por emprego indevido dos dinheiros públicos:
 
-**Art. 20** - Os atos relativos à execução do Orcamento Anual limitar-se-ão ac exercício financeiro correspondente.
+**Art. 2º** - Os atos relativos à execução do Orcamento Anual limitar-se-ão ac exercício financeiro correspondente.
 
 Art. 3ª - Constituem-se "Restos a Pagar":
 

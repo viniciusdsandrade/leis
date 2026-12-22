@@ -21,8 +21,8 @@ LEI N.° 3,121 , de 12 de dezembro de 19 63 Autoriza o Govêrno do Estado a abri
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a a brir, pela Secretaria de Viação e Obras Públicas, crédito especi al até a quantia de vinte milhões de cruzeiros (m 20.000.000,00), destinado ao custeio das despesas com os serviços iniciais de 1m plantação, na Capital do Estado, do sistema de transportes de ônibus elétricos.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a a brir, pela Secretaria de Viação e Obras Públicas, crédito especi al até a quantia de vinte milhões de cruzeiros (m 20.000.000,00), destinado ao custeio das despesas com os serviços iniciais de 1m plantação, na Capital do Estado, do sistema de transportes de ônibus elétricos.
 
-**Art. 28** - Revogadas as disposições em contrário , esta Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em Jo Pessoa,12 de Dezembro de 1963; 75º da Proclamação da Rapública.
+**Art. 2º** - Revogadas as disposições em contrário , esta Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em Jo Pessoa,12 de Dezembro de 1963; 75º da Proclamação da Rapública.
 
 1.62

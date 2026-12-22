@@ -27,7 +27,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 #### CAPÍTULO I DISPOSIÇÕES PRELIMINARES
 
-**Art. 10** Esta Lei disciplina o acomparulamento fisico- financeiro do Plano Plurianual e dos orçamentos anuais do Estado da Paraíba, e institui o Sistema Integrado de Acompanhamento e Avaliação da Gestão Pública - SIAG.
+**Art. 1º** Esta Lei disciplina o acomparulamento fisico- financeiro do Plano Plurianual e dos orçamentos anuais do Estado da Paraíba, e institui o Sistema Integrado de Acompanhamento e Avaliação da Gestão Pública - SIAG.
 
 **Art. 2°** O Sistema Integrado de Acompanhamento e Avaliação da Gestão Pública - S[AG tem a finalidade de permitir o acompanhamento da execução tisico-financeira do Plano Plurianual e dos Orçamentos Anuais por parte dos dirigentes públicos, agentes políticos, membros de todos os Poderes, do Ministério Público e do Tribunal de Contas, bem como tomar dispolúvel à sociedade informações sobre a gestão pública do Estado da Paraíba.
 

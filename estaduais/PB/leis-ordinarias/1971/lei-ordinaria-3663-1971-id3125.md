@@ -21,11 +21,11 @@ LEI N.° 3.663 de 19 71 ,de 24 de agôsto Autoriza o Poder Executivo a ins titui
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 19** - # o Poder Erecutivo autorizado a institu- iP O PUTAÇÃO DE SAUD DO ESTADO DA PARATA (FURIP), Oreão vinculado à Secreteria da Saude, con potrimônio, finalidade e orgeniza ção previstos nesta lei e nos respectivos estatutos, a seren anro vedos por Tecreto do Governador do Istado.
+**Art. 1º** - # o Poder Erecutivo autorizado a institu- iP O PUTAÇÃO DE SAUD DO ESTADO DA PARATA (FURIP), Oreão vinculado à Secreteria da Saude, con potrimônio, finalidade e orgeniza ção previstos nesta lei e nos respectivos estatutos, a seren anro vedos por Tecreto do Governador do Istado.
 
-**Art. 28** - A PUSEP terá sede e fôro na cidade de João Pessoa, Capital do Estado da Paraiva, cozará de autononia finan - ceira e adninistrativa, aûquirirá personalidade juríůica a partir da inscrição dos seus atos constitutivos no Registro Civil das Ps soas Jurídicas e terá duração indeterminada, extinguindo-se ape - nas nos casos previstos em Lei. Parágrafo Unico - Hos atos de instituição da FUSEP, o Istado será representado pelo Secretario do Interior e Justiça.
+**Art. 2º** - A PUSEP terá sede e fôro na cidade de João Pessoa, Capital do Estado da Paraiva, cozará de autononia finan - ceira e adninistrativa, aûquirirá personalidade juríůica a partir da inscrição dos seus atos constitutivos no Registro Civil das Ps soas Jurídicas e terá duração indeterminada, extinguindo-se ape - nas nos casos previstos em Lei. Parágrafo Unico - Hos atos de instituição da FUSEP, o Istado será representado pelo Secretario do Interior e Justiça.
 
-**Art. 32** - Respeitado o disposto no ítem IV, do Pard crefo Unico do art. 28 da Constituição do Estado, a FUSEP tem co- no finalidade: avaliar e executar o Plano Estadual de Saude, de - senvolvendo atividades integrais de prevenção, promoção e recupera ção da saúde, diricida a tóda a população do Estado.
+**Art. 3º** - Respeitado o disposto no ítem IV, do Pard crefo Unico do art. 28 da Constituição do Estado, a FUSEP tem co- no finalidade: avaliar e executar o Plano Estadual de Saude, de - senvolvendo atividades integrais de prevenção, promoção e recupera ção da saúde, diricida a tóda a população do Estado.
 
 Rep 2.9.71
 
@@ -37,7 +37,7 @@ Rep 2.9.71
 
 **§ 3º** - A FUSEP poderá estender seus serviços a todo o território paraibano, mantendo as atuais dependências hospitala res, ou instalando as que julgar necessárias, mediante proposta do seu Conselho Deliberativo, aprovada pelo Governador do Estado.
 
-**Art. 42** - O patrimônio da FUSEP será constituído de:
+**Art. 4º** - O patrimônio da FUSEP será constituído de:
 
 I - Bens móveis e imóveis integrantes do patrimônio da FUNDAÇÃO HOSPITALAR EDSON RAMALHO (FUNGER), que ficará extinta.
 
@@ -53,15 +53,15 @@ VI - Rendas líquidas derivadas de serviços prestados e da aplicação de seus 
 
 Parágrafo Único - As obrigações contraídas pela Secretaria de Saúde, em decorrência de Convênios, Contratos ou acôr dos, para cumprimento do disposto no Art. 3º e seus parágrafos des ta Lei, são transferidos à responsabilidade da FUSEP.
 
-**Art. 59** - A PUSEP poderá, mediante autorização d o
+**Art. 5º** - A PUSEP poderá, mediante autorização d o
 
 - 3 - Conselho Deliberativo e aprovação do Governador do Estado, contra ir empréstimo no País, ou no exterior, respeitadas as formalida - des legais.
 
-**Art. 62** - O Governador do Estado designará Comissão para especificar e avaliar os bens móveis e imóveis que se transferem ao Patrimônio da FUSEP, devendo o Relatório da mencionada co nissão ser aprovado por Decreto do Chefe do Executivo Estadual e publicado no Diário Oficial do Estado.
+**Art. 6º** - O Governador do Estado designará Comissão para especificar e avaliar os bens móveis e imóveis que se transferem ao Patrimônio da FUSEP, devendo o Relatório da mencionada co nissão ser aprovado por Decreto do Chefe do Executivo Estadual e publicado no Diário Oficial do Estado.
 
 **Art. 7º** - A FUSEP é declarada de utilidade pública e seus atos constitutivos e respectivas modificações, assim como seus bens, receitas, serviços, direitos, e operações serão isen - tos de quaisquer tributos estaduais. Parágrafo Unico - As custas e enolumentos a que estiver sujeita a FUSEP em qualquer repartição do Estado, inclusive as subordinadas ao Poder Judiciário, serão reduzidas de 80% (oi - tenta por cento).
 
-**Art. 80** - A rUSEP terá a seguinte estrutura adminis trativa superior:
+**Art. 8º** - A rUSEP terá a seguinte estrutura adminis trativa superior:
 
 I - Conselho Deliberativo;
 
@@ -69,7 +69,7 @@ II - Diretoria Executiva;
 
 III - Conselho Fiscal. Farégrafo Unico - Os estatutos definirão os demais órgãos alministrativos da PUSEP, especificando-lhes as respecti - vas funções:
 
-**Art. 99** - O Conselho Deliberativo terá a seguinte composição:
+**Art. 9º** - O Conselho Deliberativo terá a seguinte composição:
 
 I - Secretário de Saúde:
 

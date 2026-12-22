@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 47607/1989 Nor
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/25086"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Lei%206516.pdf"
 sha256_fonte: "5e436170bc7deed74c27ba1f1072ff6012ad81fc11afa197b6559f1c5d4da6ee"
-sha256_texto: "52d98cbe243ba2c05db128b9285f3b2cc437bc01cace4a76b015bc27f442ceb9"
+sha256_texto: "71d9d733dca0d9e24154d52c693668e89cdfb8e8772526ace5d74904dedd3c71"
 baixado_em: "2026-12-22"
 ---
 
@@ -70,7 +70,7 @@ I
 
 3113.02.02 - lAPAS - Lei Calmon .•NCz$ 76.000,00 3113.03 - FGTS NCz$ 414.000,00 3251.01 - Inativos .........••.••• NCz$ 26.224.000,00 3251.02 - Inativos - Lei Calmon ••NCz$ 3.295.000,00 3252.01 - Pensionistas •.••.•••••• NCz$ 1.083.000,00 Total das Suplementações •••••.•. NCz$ 126.561.960,00
 
-**Art. 22** - Fica, igualmente, o Executivo Municipal a~ torizado a abrir crédito especial, no valor de NCz$ 20.637.000,00 (vinte milhões, seiscentos e trinta e sete mil cruzados novos), na Secretaria Municipal de Obras e Viação, destinados a conclusão das obras de restauração e reciclagem da Usina do GasBmetro, sob a seguinte classificaç~o orçamentária: SECRETARIA MUNICIPAL DE OBRAS E VIAÇÃO 1404 - 4130.21 -Investimentos em Regime de Execução Especial - Usina do GasBmetro NCz$ 20.637.000,00 14106 - Restauração e Reciclagem da Usina do GasBmetro. 1404.10070251.14106
+**Art. 2º** - Fica, igualmente, o Executivo Municipal a~ torizado a abrir crédito especial, no valor de NCz$ 20.637.000,00 (vinte milhões, seiscentos e trinta e sete mil cruzados novos), na Secretaria Municipal de Obras e Viação, destinados a conclusão das obras de restauração e reciclagem da Usina do GasBmetro, sob a seguinte classificaç~o orçamentária: SECRETARIA MUNICIPAL DE OBRAS E VIAÇÃO 1404 - 4130.21 -Investimentos em Regime de Execução Especial - Usina do GasBmetro NCz$ 20.637.000,00 14106 - Restauração e Reciclagem da Usina do GasBmetro. 1404.10070251.14106
 
 **Art. 3º** - servirão de recursos para cobertura dos cré di tos autorizados pelos artigos anteriores, os seguintes:
 

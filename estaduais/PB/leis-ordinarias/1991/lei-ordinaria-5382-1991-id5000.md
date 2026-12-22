@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder L e g is 1ativo decr
 
 Art. lQ - Fica Reconhecida de Utilidade Pública o CENTRO DE DESENVOLVIMENTO COMUNITÃRIO DO CONJUNTO TANCREDO NEVES, com sede na rua Edvaldo Silveira Andrade, nQ 243 - Conjunto Tancredo Neves, no município de João Pessoa - Pb.
 
-Art. 2Q - Revogam-se as disposições em contrário.
+Art. 2º - Revogam-se as disposições em contrário.
 
-Art. 3Q - Esta Lei entrará em vigor na data de sua publ~ cação.
+Art. 3º - Esta Lei entrará em vigor na data de sua publ~ cação.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 30 de janeiro de 1991; 103Q da Proclamação da República.
 

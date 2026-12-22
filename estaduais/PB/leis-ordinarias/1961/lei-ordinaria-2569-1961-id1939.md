@@ -21,12 +21,12 @@ LEI N. : 569 dá 8 de de 19 61 Novembro Reconhece de utilidade pu blica e autori
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 18** - Fica reconhecida de utilidade pública a "Associação das Senhoras de Caridade", com séde na cidade de Campina Grande.
+**Art. 1º** - Fica reconhecida de utilidade pública a "Associação das Senhoras de Caridade", com séde na cidade de Campina Grande.
 
-**Art. 22** - Fica o Govêro do Estado autorizado a conceder à Instituição constante do artigo anterior, uma subvenção de Cr$ 360.000,00 (trezentos e sessenta mil cruzeiros) anuais.
+**Art. 2º** - Fica o Govêro do Estado autorizado a conceder à Instituição constante do artigo anterior, uma subvenção de Cr$ 360.000,00 (trezentos e sessenta mil cruzeiros) anuais.
 
 Art. 3ª - Fica, igualmente, o Chefe do Poder Executivo autorizado a abrir o crédito especial de ($ 180.000,00 (cento e oitenta mil cruzeiros) para o atendimento da subvenção prevista na presente Lei, no corrente exercício.
 
-**Art. 42** - A subvenção de que trata o art. 22 será in - corporada ao orçamento do próximo exercício financeiro, revoga - das as disposições em contrário. Palácio do Govêrno d6 Estado da Paraíba, em João Pessoa, 8 de novembro de 1961; 724 da Proclamação da Repúblic
+**Art. 4º** - A subvenção de que trata o art. 22 será in - corporada ao orçamento do próximo exercício financeiro, revoga - das as disposições em contrário. Palácio do Govêrno d6 Estado da Paraíba, em João Pessoa, 8 de novembro de 1961; 724 da Proclamação da Repúblic
 
 ef 15 11 6л

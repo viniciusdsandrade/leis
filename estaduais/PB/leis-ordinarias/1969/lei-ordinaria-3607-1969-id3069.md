@@ -21,8 +21,8 @@ LEI N.º 3.607 , de 4 de dezembro de 19 69 Reconhece de utilidade pública a Soc
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de utilidade pública a Sociedade União Beneficente dos Operários e Trabalhadores do Estado da Paraíba, com séde na Capital do Estado.
+**Art. 1º** - Fica reconhecida de utilidade pública a Sociedade União Beneficente dos Operários e Trabalhadores do Estado da Paraíba, com séde na Capital do Estado.
 
-**Art. 20** - Esta lei entrara en vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João Pessoa, 4 de dezembro de 1969; 819 da Proclamação da República/
+**Art. 2º** - Esta lei entrara en vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João Pessoa, 4 de dezembro de 1969; 819 da Proclamação da República/
 
 PIBLICADO NO D. OFICIAL DESTA DATA Em 6/\_12 / 1969 Sera Almeida

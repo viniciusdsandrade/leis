@@ -21,7 +21,7 @@ LEI N. 912, de 13 de agosto de 1953. Abre, ‚pela Secretaria de Edu caçao e Sa
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - É aberto, pela Secretaria de Educação e Saúde, o crédito especial de 7 50.000,00 (cinquenta m11 cruzeiros), destinado a ocorrer às despesas com o I CONGRESSO NORDESTINO DE GINFCOLOGIA E OBSTETRÍCIA, a realizar-se em setem bro próximo na cidade de Campina Grande.
+**Art. 1º** - É aberto, pela Secretaria de Educação e Saúde, o crédito especial de 7 50.000,00 (cinquenta m11 cruzeiros), destinado a ocorrer às despesas com o I CONGRESSO NORDESTINO DE GINFCOLOGIA E OBSTETRÍCIA, a realizar-se em setem bro próximo na cidade de Campina Grande.
 
 **Art. 2º** - Revogam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 13 de agosto de 1953; 650 da Proclamação da República. a gene Vient
 

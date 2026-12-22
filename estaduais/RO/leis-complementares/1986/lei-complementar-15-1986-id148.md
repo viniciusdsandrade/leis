@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 15, de 14 de outubro de 1986
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DE RONDÔNIA Assembléia Legislativa
 
 MENSAGEM N9 069/86.
@@ -83,11 +85,11 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTA DO DE RONDÔNIA: -
 
 Faço saber que a Assembléia Legislativa do Esta do decreta^e eu promulgo nos termos do § 42 do Art. 48 da r Constituição Estadual, o Art. 92 da Lei Complementar n2 15,de 14 de outubro de 1986.
 
-**Art. 12** - Fica promulgado o artigo 92 da Lei Complementar n2 15, de 14 de outubro de 1986, com a seguinte redação:
+**Art. 1º** - Fica promulgado o artigo 92 da Lei Complementar n2 15, de 14 de outubro de 1986, com a seguinte redação:
 
 "Art. 92 - Nenhum servidor policial civil pode. rá perceber vencimento básico inferior a quatro salários-míni mo vigente no Estado de Rondônia".
 
-**Art. 22** - Este artigo da Lei Complementar n2 15, de 14 de outubro de 1986, entra em vigor na data de sua publicação.
+**Art. 2º** - Este artigo da Lei Complementar n2 15, de 14 de outubro de 1986, entra em vigor na data de sua publicação.
 
 ASSEMBLÉIA LEGISLATIVA, 01 de dezembro-de-i9-J
 
@@ -115,9 +117,9 @@ Lei Complementar os brasileiros investidos em cargos de serviço de polícia civ
 
 **Parágrafo único** - Para os efeitos deste Esta tuto, é considerado funcionário policial o ocupante de cargo em co missão ou função gratificada com atribuições e responsabilidades de natureza policial.
 
-**Art. 32** - o exercício de cargos de ••• tureza policial é privativo dos funcionários abrangidos por esta Lei Comple mentar.
+**Art. 3º** - o exercício de cargos de ••• tureza policial é privativo dos funcionários abrangidos por esta Lei Comple mentar.
 
-**Art. 42** - A função policial, fundada em hie rarquia e na disciplina, é incompatível com qualquer outra ativida de, exceto as previstas em lei.
+**Art. 4º** - A função policial, fundada em hie rarquia e na disciplina, é incompatível com qualquer outra ativida de, exceto as previstas em lei.
 
 ,
 
@@ -131,7 +133,7 @@ p.
 
 CCAPÍTULO I DO PROVIMENTO
 
-**Art. 52** - Os cargos do Grupo de Pes. soai da Polícia Civil, previsto no artigo 22 desta Lei Complementar, são providos por:
+**Art. 5º** - Os cargos do Grupo de Pes. soai da Polícia Civil, previsto no artigo 22 desta Lei Complementar, são providos por:
 
 I - nomeação ;
 

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 42, de 19 de março de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 r
 
 LEI COMPLEMENTAR NQ 42 DE 19 DE MARÇO DE 1991.
@@ -25,7 +27,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 !•DOS PRINCÍPIOS BÁSICOS DA AÇÃO ADMINISTRATIVA DO PODER EXECUTIVO -i
 
-Art. 1Q - são princípios básicos da ação Iadministrativa do Poder Executivo:
+Art. 1º - são princípios básicos da ação Iadministrativa do Poder Executivo:
 
 «? I - transparência na administração; : II - democratização da ação administrativa;
 
@@ -43,7 +45,7 @@ CAPITULO I
 
 DA TRANSPARÊNCIA DA ADMINISTRAÇ
 
-Art. 2Q - A transparxênc,ia\> da administra ção far-se-á em todos os níveis, por meio da ^divulgação, na forma legal ou regulamentar, dos atos administrativos\que externem toma das de decisão do Governo.
+Art. 2º - A transparxênc,ia\> da administra ção far-se-á em todos os níveis, por meio da ^divulgação, na forma legal ou regulamentar, dos atos administrativos\que externem toma das de decisão do Governo.
 
 \
 
@@ -57,7 +59,7 @@ Art. 2Q - A transparxênc,ia\> da administra ção far-se-á em todos os níveis
 
 DA DEMOCRATIZAÇÃO DA AÇÃO ADMINISTRATIVA
 
-Art. 3Q - A democratização da ação admi nistrativa, em todos os níveis do Governo, consiste, no exercício do Poder, em decisões que contemplem aspirações e posições dos diversos segmentos sociais, permitindo-lhes a avaliação e rendjL mento das prioridades estabelecidas e proporcionando, internamen te, o auscultamento dos funcionários e do respeito aos seus di reitos.
+Art. 3º - A democratização da ação admi nistrativa, em todos os níveis do Governo, consiste, no exercício do Poder, em decisões que contemplem aspirações e posições dos diversos segmentos sociais, permitindo-lhes a avaliação e rendjL mento das prioridades estabelecidas e proporcionando, internamen te, o auscultamento dos funcionários e do respeito aos seus di reitos.
 
 #### CAPÍTULO III
 
@@ -71,13 +73,13 @@ DOS PADRÕES DE DESEMPENHO
 
 DA VALORIZAÇÃO DO FUNCIONÁRIO PÚBLICÍ
 
-Art. 5Q - A valorização do funcionário pú blico será efetuada por atos administrativos que ensejem condições para o seu desenvolvimento profissional, em medidas que estabele çam política salarial, plano de cargos e salários compatíveis com a realidade local, benefícios diretos e indiretos e outras proce dimentos que gerem maior grau de satisfação aos funcionários.
+Art. 5º - A valorização do funcionário pú blico será efetuada por atos administrativos que ensejem condições para o seu desenvolvimento profissional, em medidas que estabele çam política salarial, plano de cargos e salários compatíveis com a realidade local, benefícios diretos e indiretos e outras proce dimentos que gerem maior grau de satisfação aos funcionários.
 
 #### CAPÍTULO V
 
 DA REGIONALIZAÇÃO E DESCENTRALIZAÇÃO
 
-**Art. 69** - A administração e regionalizada com a descentralização da tomada de decisões através dos órgãos governamentais localizados na Capital e no interior do Estado, vi sando superar os problemas de natureza comunitária e social.
+**Art. 6º** - A administração e regionalizada com a descentralização da tomada de decisões através dos órgãos governamentais localizados na Capital e no interior do Estado, vi sando superar os problemas de natureza comunitária e social.
 
 #### CAPÍTULO VI
 
@@ -89,9 +91,9 @@ DO FORTALECIMENTO DA ADMINISTRAÇÃO DIRETA
 
 DAS LICITAÇÕES
 
-Art. 8Q - Todas as contratações de obras ou de serviços, compras e alienações da administração direta e in direta do Estado serão realizadas observando-se os princípios da licitação, obedecendo-se a legislação federal aplicável à adminis\_ tração estadual e às normas operacionais que forem fixadas pelo Poder Executivo.
+Art. 8º - Todas as contratações de obras ou de serviços, compras e alienações da administração direta e in direta do Estado serão realizadas observando-se os princípios da licitação, obedecendo-se a legislação federal aplicável à adminis\_ tração estadual e às normas operacionais que forem fixadas pelo Poder Executivo.
 
-Art. 9Q - O re bem como a fi
+Art. 9º - O re bem como a fi
 
 xação de critérios e de normas para a subordinação ou vinculação das Comissões de Licitação, plinadas pelo Poder Executivo, obedecendo a legislaç que regula a matéria.
 

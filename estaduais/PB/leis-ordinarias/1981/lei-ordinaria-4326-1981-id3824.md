@@ -33,13 +33,13 @@ PUBLICADO NO D. OFICIAL DESTA DATA Em / 81/2 / 1981 Øredes
 
 F1.02
 
-**Art. 39** - O Quadro Especial sera integrado pe los servidores admitidos na forma desta Lei.
+**Art. 3º** - O Quadro Especial sera integrado pe los servidores admitidos na forma desta Lei.
 
-**Art. 49** - Compreende-se por função de natureza permanente a que se destina a atender necessidade inadia vel até o provimento do cargo correspondente.
+**Art. 4º** - Compreende-se por função de natureza permanente a que se destina a atender necessidade inadia vel até o provimento do cargo correspondente.
 
-**Art. 59** - Por função de natureza transitória' entende-se aquela que visa atender a execução de determinada obra, ou de determinado serviço, no âmbito da Secretaria Administrativa ou da Secretaria Legislativa.
+**Art. 5º** - Por função de natureza transitória' entende-se aquela que visa atender a execução de determinada obra, ou de determinado serviço, no âmbito da Secretaria Administrativa ou da Secretaria Legislativa.
 
-**Art. 69** - Função especializada e a que corres ponde ao desempenho de atividade de assessoramento superior.
+**Art. 6º** - Função especializada e a que corres ponde ao desempenho de atividade de assessoramento superior.
 
 CAPÍTULO I1 Do Quadro Permanente
 

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 53, de 06 de setembro de 1985
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA
 
 GOVERNADORIA
@@ -25,11 +27,11 @@ Lei n? 35, de 03 de dezembro de 1984, e dá outras provi^ dências.
 
 0 GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a ASSEMBLÉIA LEGISLATIVA decreta e eu sanciono a se guinte Lei:
 
-**Art. 19** - Fica revogado o Artigo 29 da Lei n9 35, de 03 de dezembro de 1984
+**Art. 1º** - Fica revogado o Artigo 29 da Lei n9 35, de 03 de dezembro de 1984
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publicação
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação
 
-**Art. 39** - Revogam-se as disposições em contrario
+**Art. 3º** - Revogam-se as disposições em contrario
 
 Porto Velho, et de txbT de 1985
 

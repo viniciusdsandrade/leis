@@ -21,7 +21,7 @@ Altera dispositivo da Lei 5.565, de 08 de abril de 1992, e dá outras providênc
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Artigo 18** - O artigo 58, da Lei 5.565, de 08 de abril de 1992, passa a vigorar com a seguinte redação:
+**Artigo 1º** - O artigo 58, da Lei 5.565, de 08 de abril de 1992, passa a vigorar com a seguinte redação:
 
 "Artigo 5º - 0 Chefe do Poder Executivo estenderá, por Decreto, os benefícios desta lei aos servidores dos órgãos de regime especial, autarquias, fundações e empresas públicas."
 

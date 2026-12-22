@@ -65,11 +65,11 @@ Lei n. Dispõe sôbre o Estatuto dos Policiais-Militares da Polícia Militar do 
 
 ##### Seção II
 
-**Art. 40** - São policiais-militares os brasileiros incorporados à PMPi, con a situação definida neste Estatuto.
+**Art. 4º** - São policiais-militares os brasileiros incorporados à PMPi, con a situação definida neste Estatuto.
 
 **Parágrafo único** - Policial-Militar da ativa é o que pertence aos Quadros , Corpos ou Organizações Militares da ativa da PMPi.
 
-**Art. 50** - Policial-Militar da reserva é o que, tendo prestado serviço na ativa, passa à situação de inatividade remunerada ou não.
+**Art. 5º** - Policial-Militar da reserva é o que, tendo prestado serviço na ativa, passa à situação de inatividade remunerada ou não.
 
 **Parágrafo único** - Policial-Militar em inatividade remunerada é o que se en contra em uma das duas situações:
 
@@ -77,7 +77,7 @@ I - Reserva Remunerada - quando em inatividade, porém sujeito, ainda, a convoca
 
 II - Reformado - quando dispensado definitivamente de prestação de serviço na ativa.
 
-**Art. 62** - Sao equivalentes as expressões "Em Serviço Ativo", "Em Serviço " ou "Em Atividade", conferidas ao Policial-Militar no desempenho de cargo, função; encargo, comissão, serviço ou atividade policial-militar ou considerada de natureza pólicial-militar nas Organizações da PMPi, bem como no Palácio do Govêrno e nos seus Órgãos de Assessoramento e nos demais Órgãos previstos em leis
+**Art. 6º** - Sao equivalentes as expressões "Em Serviço Ativo", "Em Serviço " ou "Em Atividade", conferidas ao Policial-Militar no desempenho de cargo, função; encargo, comissão, serviço ou atividade policial-militar ou considerada de natureza pólicial-militar nas Organizações da PMPi, bem como no Palácio do Govêrno e nos seus Órgãos de Assessoramento e nos demais Órgãos previstos em leis
 
 -2-
 
@@ -147,7 +147,7 @@ Art. 8e - Carreira Policial-Militar é a profissão caracterizada por a tividade
 
 ##### Seção IV Do Ingresso na PMPI
 
-**Art. 90** - O ingresso na PMP1 é acessível a todos os brasileiros, sen distinção de raça ou de crença religiosa, mediante incorporação, inclusão , matrícula ou nomeação e observadas as condições prescritas em lei e nos regulamentos da PMP1.
+**Art. 9º** - O ingresso na PMP1 é acessível a todos os brasileiros, sen distinção de raça ou de crença religiosa, mediante incorporação, inclusão , matrícula ou nomeação e observadas as condições prescritas em lei e nos regulamentos da PMP1.
 
 **§ 10** - quando houver conveniência para o serviço da PuPi, o brasileiro possuidor de reconhecida competência técnico-profissional ou de notória cultura, poderá, mediante sua aquiescência, ser incluído nos quadros da PiPi, quer seja en caráter provisório ou definitivo.
 

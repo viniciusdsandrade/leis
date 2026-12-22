@@ -19,8 +19,8 @@ GOVÊRNO DA PARAIBA LEl N.° 2.796 , de 9 de fevereiro de 19 62 Revosa Lei e dá
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica revogada a Lei nº 2.562, de 8 de no vembro de 1961, que autoriza o Govêrno do Estado a conceder una pensão mensal a D. Maria Ferreira de Medeiros, viúva do ex-ofici- al da Polícia Militar do Estado, José Domingos Ferreira.
+**Art. 1º** - Fica revogada a Lei nº 2.562, de 8 de no vembro de 1961, que autoriza o Govêrno do Estado a conceder una pensão mensal a D. Maria Ferreira de Medeiros, viúva do ex-ofici- al da Polícia Militar do Estado, José Domingos Ferreira.
 
-**Art. 22** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João de fevereiro de 1962; 73º da Proclamaçao da Repúbli- Pessoa, 9 ca• forduse:
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João de fevereiro de 1962; 73º da Proclamaçao da Repúbli- Pessoa, 9 ca• forduse:
 
 PUBLICADO NO D.C. DESTA PATA Em 13/ 2 \_ / 1962

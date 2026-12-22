@@ -21,7 +21,7 @@ LEI N.° 4.159, , de 02 de Autoriza doação ao Clube dos Sub tenentes e Sargent
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executivo autorizado a doar ao Clube dos Subtenentes e Sargentos da Polícia Militar, para construção de sua sede social, um ter reno pertencente ao Estado, a ser desmembrado da propriedade "Fazenda Mangabeira", situada no Município de Joao Pessoa.
+**Art. 1º** - Fica o Poder Executivo autorizado a doar ao Clube dos Subtenentes e Sargentos da Polícia Militar, para construção de sua sede social, um ter reno pertencente ao Estado, a ser desmembrado da propriedade "Fazenda Mangabeira", situada no Município de Joao Pessoa.
 
 **Art. 29** - O terreno de que trata o art. 19 desta Lei, com uma área de 21.252 m2, tem as seguintes características e confrontações: a leste, numa ex tensão de 138 m, com terras da "Fazenda Mangabeira"; a Oeste, numa extensão de 126 m, com terras da "Fazenda Mangabeira"; ao Sul, numa extensão de 150 m, com terreno do Estado na mesma "Fazenda Mangabeira" e doada à Associação Paraibana de Imprensa; ao Nor te, numa extensão de 154 m, com o eixo da rodovía que liga a BR-230 à Praia da Penha.
 
@@ -73,7 +73,7 @@ LEI COMPLEMENTAR N° 20 DE DE Dá nova redação aos artigos 71, 90 93 e 94, da 
 
 O Governador do Estado da Paraíba Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Os artigos 71, 90, 93 e 94 da Lei Complementar n° 01, de 17 de fevereiro de 1971, passarão a vigorar com as seguintes alterações: "Art. 71 - O Conselho Superior do Ministério Público compõe -se do Procurador Geral da Justiça, seu Presidente nato, dos três (03) mais antigos Procuradores da Justiça, do Procurador Geral do Estado, seu Vice-Presidente, do Corregedor do Minis tério Público e do Presidente da Ordem dos Advogados do Brasil Secção da Paraíba". "Ar. 90 - O membro do Ministério Publico que prestar concur so na forma desta lei, adquirira estabilidade após dois (2) anos de efetivo exercício do car go inicial da carreira.
+**Art. 1º** - Os artigos 71, 90, 93 e 94 da Lei Complementar n° 01, de 17 de fevereiro de 1971, passarão a vigorar com as seguintes alterações: "Art. 71 - O Conselho Superior do Ministério Público compõe -se do Procurador Geral da Justiça, seu Presidente nato, dos três (03) mais antigos Procuradores da Justiça, do Procurador Geral do Estado, seu Vice-Presidente, do Corregedor do Minis tério Público e do Presidente da Ordem dos Advogados do Brasil Secção da Paraíba". "Ar. 90 - O membro do Ministério Publico que prestar concur so na forma desta lei, adquirira estabilidade após dois (2) anos de efetivo exercício do car go inicial da carreira.
 
 Parágrafo Único - No período do estágio probatório a que se se refere este artigo, o membro do Ministério Público não poderá se afastar do exercício da função ministerial, sob pena de perda do cargo, exceto quando para o desempenho de mandato eletivo." "Art. 93 - Os membros do Ministério Público têm direito sessenta (60) dias consecutivos de férias individuais, em cada ano. "§ 19 - Nas Comarcas da Capital e de Campina Grande e na segunda instância, os membros do Ministério Público gozarão férias coletivamente, nos períodos de dois (02) a trinta e um (31) de janeiro e de dois (02) a trinta e um (31) de julho de cada ano. "§ 29 - Durante as férias coletivas a que se refere o paragrafo anterior, o Procurador Geral da Justiça designara Promotores de Justiça para exercerem atribuições nas Comarcas de João Pessoa e de Campina Grande, em caráter de substituição tem- porariaiỊ
 
@@ -83,4 +83,4 @@ Em\_
 
 GOY LRNADOR f1. 2. "Art. 94 - As férias dos membros do Ministério Público serão marcadas na primeira quinzena do mês de dezembro do ano anterior ao pe ríodo em que vão ser gozadas, pelo Procurador Geral da Justiça, mediante escala que atenda à conveniência do serviço e do interesse público".
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua pu blicação revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 25 de junho de 1980; 920 da Proclamação da República. TARCÍSIO DE MIRANDA BURITY manias Verdur Padiller Ananias Pordeus Gadelne
+**Art. 2º** - Esta Lei entrará em vigor na data de sua pu blicação revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 25 de junho de 1980; 920 da Proclamação da República. TARCÍSIO DE MIRANDA BURITY manias Verdur Padiller Ananias Pordeus Gadelne

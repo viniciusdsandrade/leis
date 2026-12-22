@@ -293,7 +293,7 @@ II - Divisão de Organização Escolar;
 
 III - Divisão de Habilitação do Adolescente e do Adulto.
 
-**Art. 99** - À Divisão de Assistência Técnica-Pedagógica, compete:
+**Art. 9º** - À Divisão de Assistência Técnica-Pedagógica, compete:
 
 I - promover, organizar e acompanhar a seleção, treinamento e aperfei goamento do magistério, inclusive das escolas municipais e particulares recebem assistôncia ou auxílio do Estado sob qualquer forma; que
 

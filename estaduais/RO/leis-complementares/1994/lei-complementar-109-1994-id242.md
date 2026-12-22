@@ -13,23 +13,25 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 109, de 08 de abril de 1994
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI COMPLEMENTAR N9 109, DE 08 DE ABRIL DE 1994
 
 Matéria vetada pelo Governador do Estado e mantida pela Assembléia Legislativa, do Projeto de Lei que "Dá nova redação aos dispositivos que menciona a Lei Complementar nQ 68, de 09 de dezembro de 1992, e dá outras providências".
 
 A Assembléia Legislativa do Estado de Rondô nia manteve e eu, Silvernani Santos, Presidente da Assem bléia Legislativa, nos termos do § 79, do art. 42 da Cons- tuição Estdual, promulgo a seguinte Lei:
 
-Art. 1Q - Os artigos 2Q, 49 e 59, da Lei Com plementar nQ 68, de 09 de dezembro de 1992, passam a ter a seguinte redação:
+Art. 1º - Os artigos 2Q, 49 e 59, da Lei Com plementar nQ 68, de 09 de dezembro de 1992, passam a ter a seguinte redação:
 
 "Art» 29 - Todos os servidores da Administra ção Direta, Autárquica e Fundacional estão sujeitos aos dis positivos do Regime Jurídico Onico, instituído por esta Lei Complementar.
 
-Art. 4Q - Cargo público é o conjunto de atri buições e responsabilidades de natureza permanente cometida ou cometível a servidor público, com denominação própria, quantidade certa, prevista em Lei e pagamento pelos cofres públicos, para provimento efetivo, temporário ou em comis são.
+Art. 4º - Cargo público é o conjunto de atri buições e responsabilidades de natureza permanente cometida ou cometível a servidor público, com denominação própria, quantidade certa, prevista em Lei e pagamento pelos cofres públicos, para provimento efetivo, temporário ou em comis são.
 
 **Art. 59** - Os cargos públicos, acessíveis a todos os brasileiros, são criados por Lei, com denominação própria e vencimento pago pelos cofres públicos com provi mento em caráter efetivo, temporário ou em comissão".
 
 **Art. 2°** - Todos os servidores contratados por concurso público ou não, que estejam em pleno exercício de suas atividades até a data da instituição do Regime Jurídico Onico, integram os cargos de provimento efetivo a partir desta data.
 
-**Art. 39** - Os servidores contratados sem con curso até a data da instituição do Regime Jurídico Onico, serão enquadrados nos planos de carreiras em quadro isolado e em extinção, os quais serão extintos a medida que vagarem.
+**Art. 3º** - Os servidores contratados sem con curso até a data da instituição do Regime Jurídico Onico, serão enquadrados nos planos de carreiras em quadro isolado e em extinção, os quais serão extintos a medida que vagarem.
 
 **§ 19** •- Os servidores de que trata este artigo não poderão ser prejudicados na sua remuneração que percebem, fazendo jus ainda a todas as vantagens inerentes
 

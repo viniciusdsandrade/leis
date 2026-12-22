@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Os quantitativos, simbolos, e valores de vencimentos dos cargos efetivos e em comissão da Secretaria do Tribunal de Con tas do Estado referenciados ios Anexos I a VIII, da Lei n° 5.074, de 23 de agosto de 1988, passam a ser os constantes dos Anexos I a VIII, a esta Lei.
 
-**Art. 28** - Aos integrantes dos grupos ocupacionais previstos nos Anexos VI, VII e VIII, fica atribuída a vantagem concedida pelo Art. 15, da Lei n° 4.988, de 11 de dezembro de 1987, com a modificação in troduzida pelo art. 39, da Lei no 5.073, de 23 de agosto de 1988.
+**Art. 2º** - Aos integrantes dos grupos ocupacionais previstos nos Anexos VI, VII e VIII, fica atribuída a vantagem concedida pelo Art. 15, da Lei n° 4.988, de 11 de dezembro de 1987, com a modificação in troduzida pelo art. 39, da Lei no 5.073, de 23 de agosto de 1988.
 
 **Art. 3º** - Os valores de que trata a Tabela 3, do Anexo V, da Lei n° 5.072, de 23 de agosto de 1988, passam a ser os constantes do Anexo IX, desta Lei.
 

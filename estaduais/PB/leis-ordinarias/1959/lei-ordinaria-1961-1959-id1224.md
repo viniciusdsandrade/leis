@@ -21,7 +21,7 @@ LEI N. Q. 961, de 20 de Janeiro de 19 59 Abre crédito especial.
 
 O Governador do Estado de Parafba: Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Lei:
 
-**Art. 19** - Fica aberto, pela Secretaria do Interior e Segurança Pública, o crédito especial de G 140.000,00 (cento e quarenta mil cruzeiros) para atender ao aumento das subvenções às Guar das Noturnas de João Fessoa e Campina Grande.
+**Art. 1º** - Fica aberto, pela Secretaria do Interior e Segurança Pública, o crédito especial de G 140.000,00 (cento e quarenta mil cruzeiros) para atender ao aumento das subvenções às Guar das Noturnas de João Fessoa e Campina Grande.
 
 **Art. 2º** - Revogam-se as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de Janeiro de 1959, 71º da Proclamação da República.
 

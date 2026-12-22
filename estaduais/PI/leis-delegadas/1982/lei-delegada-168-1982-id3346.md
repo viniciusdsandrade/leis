@@ -29,33 +29,33 @@ O Governador do Estado do Piauí \*А@0xxxxxxx×Radex хорівикіхи xdexx
 
 Estado,
 
-**Art. 19** - A Secretaria Geral da Junta Comercial do constituída dos Serviços de Administração, Controle e Execução do Regis tro do Comércio, é o órgão administrativo da Junta Comercial, tendo por objetivo orientar, supervisionar e controlar as atividades de administração geral e específica da Junta Comercial do Estado.
+**Art. 1º** - A Secretaria Geral da Junta Comercial do constituída dos Serviços de Administração, Controle e Execução do Regis tro do Comércio, é o órgão administrativo da Junta Comercial, tendo por objetivo orientar, supervisionar e controlar as atividades de administração geral e específica da Junta Comercial do Estado.
 
-**Art. 29** - A Secretaria Geral da Junta Comercial compete a exe cução de todos os atos e determinações da Junta relacionados com o Registro do Comércio e com a administração interna de Pessoal, Material, Patrimônio, Orçamento, Finanças, Serviços de Expediente, Portaria, Zeladoria, Vigilância, Informação e Fiscalização de processos, além de outros que se evidenciam necessários ao regular funcionamento da Junta. CAPITULO II Da Estrutura Basica
+**Art. 2º** - A Secretaria Geral da Junta Comercial compete a exe cução de todos os atos e determinações da Junta relacionados com o Registro do Comércio e com a administração interna de Pessoal, Material, Patrimônio, Orçamento, Finanças, Serviços de Expediente, Portaria, Zeladoria, Vigilância, Informação e Fiscalização de processos, além de outros que se evidenciam necessários ao regular funcionamento da Junta. CAPITULO II Da Estrutura Basica
 
-**Art. 39** - A Secretaria da Junta Comercial do Estado tem a se guinte estrutura básica:
-
-Estado,
-
-**Art. 19** - A Secretaria Geral da Junta Comercial do constituída dos Serviços de Administração, Controle e Execução do Regis tro do Comércio, é o órgão administrativo da Junta Comercial, tendo por objetivo orientar, supervisionar e controlar as atividades de administração geral e específica da Junta Comercial do Estado.
-
-**Art. 29** - A Secretaria Geral da Junta Comercial compete a exe cução de todos os atos e determinações da Junta relacionados com o Registro do Comércio e com a administração interna de Pessoal, Material, Patrimônio, Orçamento, Finanças, Serviços de Expediente, Portaria, Zeladoria, Vigilância, Informação e Fiscalização de processos, além de outros que se evidenciam necessários ao regular funcionamento da Junta. CAPITULO II Da Estrutura Básica
-
-**Art. 39** - A Secretaria da Junta Comercial do Estado tem a se guinte estrutura básica:
+**Art. 3º** - A Secretaria da Junta Comercial do Estado tem a se guinte estrutura básica:
 
 Estado,
 
-**Art. 19** - A Secretaria Geral da Junta Comercial do constituída dos Serviços de Administração, Controle e Execução do Regis tro do Comércio, é o órgão administrativo da Junta Comercial, tendo por objetivo orientar, supervisionar e controlar as atividades de administração geral e específica da Junta Comercial do Estado.
+**Art. 1º** - A Secretaria Geral da Junta Comercial do constituída dos Serviços de Administração, Controle e Execução do Regis tro do Comércio, é o órgão administrativo da Junta Comercial, tendo por objetivo orientar, supervisionar e controlar as atividades de administração geral e específica da Junta Comercial do Estado.
 
-**Art. 29** - A Secretaria Geral da Junta Comercial compete a exe cução de todos os atos e determinações da Junta relacionados com o Registro do Comércio e com a administração interna de Pessoal, Material, Patrimônio, Orçamento, Finanças, Serviços de Expediente, Portaria, Zeladoria, Vigilância, Informação e Fiscalização de processos, além de outros que se evidenciam necessários ao regular funcionamento da Junta. CAPITULO II Da Estrutura Básica
+**Art. 2º** - A Secretaria Geral da Junta Comercial compete a exe cução de todos os atos e determinações da Junta relacionados com o Registro do Comércio e com a administração interna de Pessoal, Material, Patrimônio, Orçamento, Finanças, Serviços de Expediente, Portaria, Zeladoria, Vigilância, Informação e Fiscalização de processos, além de outros que se evidenciam necessários ao regular funcionamento da Junta. CAPITULO II Da Estrutura Básica
 
-**Art. 39** - A Secretaria da Junta Comercial do Estado tem a se guinte estrutura básica:
+**Art. 3º** - A Secretaria da Junta Comercial do Estado tem a se guinte estrutura básica:
+
+Estado,
+
+**Art. 1º** - A Secretaria Geral da Junta Comercial do constituída dos Serviços de Administração, Controle e Execução do Regis tro do Comércio, é o órgão administrativo da Junta Comercial, tendo por objetivo orientar, supervisionar e controlar as atividades de administração geral e específica da Junta Comercial do Estado.
+
+**Art. 2º** - A Secretaria Geral da Junta Comercial compete a exe cução de todos os atos e determinações da Junta relacionados com o Registro do Comércio e com a administração interna de Pessoal, Material, Patrimônio, Orçamento, Finanças, Serviços de Expediente, Portaria, Zeladoria, Vigilância, Informação e Fiscalização de processos, além de outros que se evidenciam necessários ao regular funcionamento da Junta. CAPITULO II Da Estrutura Básica
+
+**Art. 3º** - A Secretaria da Junta Comercial do Estado tem a se guinte estrutura básica:
 
 1. Órgão Técnico de Execução 1.1. Departamento do Registro de Comércio 1.1.1. Serviço de Exame de Documento 1.1.2. Serviço de Autorização e Cadastro 1.1.3. Serviço do Registro e Arquivamento 2. Órgãos da Administração 2.1. Departamento de Administração e Finanças 2.1.1. Serviço de Pessoal 2.1.2. Serviço de Material, Patrimônio e Atividades Gerais 2.1.3. Serviço de Orçamento e Finanças CAPITULO III Do Pessoal Técnico Administrativo
 
-**Art. 49** - Os Quadros de Pessoal, de cargos em Comissão e de Funções Gratificadas da Secretaria Geral da Junta Comercial do Estado são os constantes dos Anexos I, II e III, com as respectivas denominações, níveis salariais e símbolos. CAPITULO IV Das Disposições Gerais e Transitórias
+**Art. 4º** - Os Quadros de Pessoal, de cargos em Comissão e de Funções Gratificadas da Secretaria Geral da Junta Comercial do Estado são os constantes dos Anexos I, II e III, com as respectivas denominações, níveis salariais e símbolos. CAPITULO IV Das Disposições Gerais e Transitórias
 
-**Art. 59** - Os atuais servidores da Secretaria Geral da Junta Comercial do Estado, observado o nível de escolaridade exigido para o exercício dos cargos constantes do Anexo III serão enquadrados nos respectivos níveis sala riais, do Anexo IV adotado como critério único de enquadramento, o tempo de serviço público prestado à Administração Estadual, na forma a seguir: Até 1 ano de serviço prestado à Adm. Estadual - Nível - A Mais de 1 e até 2 anos
+**Art. 5º** - Os atuais servidores da Secretaria Geral da Junta Comercial do Estado, observado o nível de escolaridade exigido para o exercício dos cargos constantes do Anexo III serão enquadrados nos respectivos níveis sala riais, do Anexo IV adotado como critério único de enquadramento, o tempo de serviço público prestado à Administração Estadual, na forma a seguir: Até 1 ano de serviço prestado à Adm. Estadual - Nível - A Mais de 1 e até 2 anos
 
 Mais de 2 e até 3 anos
 
@@ -67,9 +67,9 @@ anos Mais de 5 e até 6
 
 ano s Acima de 8 anos
 
-**Art. 69** - O Poder Executivo, promoverá o enquadramento direto de to do o pessoal com lotação na Secretaria Geral da Junta Comercial do Estado.
+**Art. 6º** - O Poder Executivo, promoverá o enquadramento direto de to do o pessoal com lotação na Secretaria Geral da Junta Comercial do Estado.
 
-**Art. 79** - Fica assegurado aos servidores de que trata a presente Lei -Delegada a contagem de tempo de serviço no cargo ou emprego atual, para todos os efeitos legais.
+**Art. 7º** - Fica assegurado aos servidores de que trata a presente Lei -Delegada a contagem de tempo de serviço no cargo ou emprego atual, para todos os efeitos legais.
 
 **Art. 89** - Fica assegurado aos servidores à disposição da Junta Comercial o direito de exercer opção pela lotação definitiva na Junta, na forma do disposto no § 19 do art. 39 do Decreto n° 2.054, de 04.06.75.
 

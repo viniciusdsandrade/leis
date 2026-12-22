@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAíBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica reconhecida de Utilidade Pública a Associação de Jovens da Arte e Cultura - AJAC, localizada no Município de Bananeiras, neste Estado.
+**Art. 1º** Fica reconhecida de Utilidade Pública a Associação de Jovens da Arte e Cultura - AJAC, localizada no Município de Bananeiras, neste Estado.
 
-**Art. 20** Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 08 de junho , de 2012; 1240 da
 

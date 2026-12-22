@@ -203,7 +203,7 @@ d) - Serviço de Rádio-Comicações
 
 e) - Serviço de Transport
 
-**Art. 58** - A Secretaria Particu será integrada pelo Secretário Particular e pelos funcionários gnados para nela - prestarem serviços. overnador será e-
+**Art. 5º** - A Secretaria Particu será integrada pelo Secretário Particular e pelos funcionários gnados para nela - prestarem serviços. overnador será e-
 
 **Art. 62** - A Chefia do Gabinete xercido pelo Chefe da Casa Civil. DA CASA CIVIL
 

@@ -41,15 +41,15 @@ CAE/nvs
 
 • GOVERNO DO ESTADO DA PAR AÍBA -2-
 
-Art. 2Q - A atual Serventi a do Registro Ci vil de Pessoas Naturais int egrará a nova Comarca, na tig o 187 , let ra "b" , do Có for ma do ardigo de Organização Judiciár do, com as atr ibu içõ es pró ia do Es taprias e as previstas nos art do mes mo dip lom a leg al. igo s 215
+Art. 2º - A atual Serventi a do Registro Ci vil de Pessoas Naturais int egrará a nova Comarca, na tig o 187 , let ra "b" , do Có for ma do ardigo de Organização Judiciár do, com as atr ibu içõ es pró ia do Es taprias e as previstas nos art do mes mo dip lom a leg al. igo s 215
 
-Art. 3Q - Oficial do Regis tro Ci vil de Pes soas Naturais exercerá cum ulativamente, e sem prejuízo atr ibu içõ es esp ec ífi ca s, as das sua s funções de Registrador, até car go sej a leg alm ent e pro vid que est e o.
+Art. 3º - Oficial do Regis tro Ci vil de Pes soas Naturais exercerá cum ulativamente, e sem prejuízo atr ibu içõ es esp ec ífi ca s, as das sua s funções de Registrador, até car go sej a leg alm ent e pro vid que est e o.
 
-Art. 4Q - As despesas neces sárias ao cumprimento desta Lei, no pre sente exercício, ocorrem po r con ta dos recursos orçamentários pró prios do Poder Judiciário do Estado.
+Art. 4º - As despesas neces sárias ao cumprimento desta Lei, no pre sente exercício, ocorrem po r con ta dos recursos orçamentários pró prios do Poder Judiciário do Estado.
 
 Art. SQ - Esta Lei entrará em vigor na data de sua publicação.
 
-Art. 6Q - Revogam-se as dis posições em con trário.
+Art. 6º - Revogam-se as dis posições em con trário.
 
 PALÃCIO DO GOVERNO DO ESTADO Joã o Pe sso a, DA PARA1BA,em 06 de dez em bro de 199 4; 106 Q da Pro cla ma ção da República.
 

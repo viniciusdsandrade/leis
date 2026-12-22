@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 1451814518/199
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/27604"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20323.pdf"
 sha256_fonte: "3b039fc93e811f91325069c6ebdbfd392708d68843454961b166eacbe118f9e2"
-sha256_texto: "c40eb97b87308d3c12882f80895cf4af9c3944c821957b85936b952412f1f7d7"
+sha256_texto: "099bd43003594ac2f15f4ac0b68029e7bce71a339960ea6f6d1eba7fe82a4745"
 baixado_em: "2026-12-22"
 ---
 
@@ -26,7 +26,7 @@ o PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovo
 
 **Art. 1º** - O art. 32 da Lei Complementar nº 282, de 16 de outubro de 1992, passa a ter a seguinte redação: "Art. 3º - Caberá à câmara Municipal organizar a consulta plebiscitária, através de sua Mesa Diretora. ,,§12 - A coordenação dos trabalhos preparatórios ao plebiscito será feita por uma Comissão composta por: "a) três Vereadores, indicados pela Mesa Diretora da Câmara Municipal; "b) três representantes do Executivo Municipal, indicados pelo Prefeito; "c) um representante do Ministério Público, indicado pela respectiva associação; "d) um representante do Tribunal Regional Eleitoral, indicado por seu Presidente. "§22 - O processo de plebiscito, em todas as suas fases operacionais, será realizado por funcionários da Câmara Municipal, especialmente convocados para a tarefa, pelo Presidente da Casa. "§3º - A consul ta plebisci tária dar-se-á com o máximo de 5 (cinco) perguntas objetivas, com as possibilidades de resposta SIM ou NÃO. "§4º - A consulta plebiscitária e a pauta dos assuntos a serem consultados serão definidos em Lei Ordinária."
 
-**Art. 22** - O art. 42 da Lei Complementar n2 282, de 16 de outubro de 1992, passa a ter a seguinte redação:
+**Art. 2º** - O art. 42 da Lei Complementar n2 282, de 16 de outubro de 1992, passa a ter a seguinte redação:
 
 L .J
 
@@ -34,9 +34,9 @@ O~7 r "Art. 4º - A câmara Municipal poderá convidar membros da sociedade civi
 
 **Art. 3º** - O arte 62 da Lei Complementar nº 282, de 16 de outubro de 1992, passa a ter a seguinte redação: "Art. 62 - A iniciativa de realização do plebisci to poderá ser tanto do Executivo quanto do Legislati vo, bem como de iniciativa popular, nos termos do arte 99 da Lei Orgânica do Município, correndo as despesas'por conta das verbas orçamentárias do Executivo e/ou do Legislativo."
 
-**Art. 42** - Esta Lei Complement~r entra em vigor na data de sua publicação.
+**Art. 4º** - Esta Lei Complement~r entra em vigor na data de sua publicação.
 
-**Art. 52** - Revogam-se as disposições em contrário. PREFEITURA MUN IPAL DE PORTO ALEGRE, 25 de maio
+**Art. 5º** - Revogam-se as disposições em contrário. PREFEITURA MUN IPAL DE PORTO ALEGRE, 25 de maio
 
 Luiz Alberto Secretário M publique-se.
 

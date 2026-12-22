@@ -27,11 +27,11 @@ s:inc10no :i seguinte Lei:
 
 valo res de Art. lQ- O núme ro de carg os e resp ecti vos Saúd e, códi go SSA- 1200 , venc imen to do Grup o Ocu paci onal Serv iços de Tabe las 1 a 3,a esta Lei. pass am a ser os cons tant es do Anex o únic o, io.
 
-Art. 2Q- Revo gam- se as disp osiç ões em con trár
+Art. 2º- Revo gam- se as disp osiç ões em con trár
 
 sua pub li-
 
-Art. 3Q- Esta Lei entr a em vigo r na data de de març o de 1989 . caçã o, retro agin do seus efei tos ao dia lQ João Pess oa, PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em 03 de julh o de 1989 ; 1019 da Proc lama ção da Rep úbli ca.
+Art. 3º- Esta Lei entr a em vigo r na data de de març o de 1989 . caçã o, retro agin do seus efei tos ao dia lQ João Pess oa, PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em 03 de julh o de 1989 ; 1019 da Proc lama ção da Rep úbli ca.
 
 Ti~~ ~IR}\~I~ GOVER.W.OOB.\_\_
 

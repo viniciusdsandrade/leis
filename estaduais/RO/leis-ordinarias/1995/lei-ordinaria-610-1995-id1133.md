@@ -29,8 +29,8 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa 
 
 **Art. 3º** - Para dar cobertura ao crédito autorizado no artigo anterior, será utilizada a anulação parcial de dotações da Reserva de Contingência de conformidade com o $ 1º, inci so III, do art. 43, da Lei Federal n° 4.320/64.
 
-**Art. 40** - Esta Lei entra em vigor na da ta de sua publicação.
+**Art. 4º** - Esta Lei entra em vigor na da ta de sua publicação.
 
-**Art. 50** - Revogam-se as disposições em contrário. Palacio do Governo do Estado de Rondô julho yda República. nia, em 12 de de 1995, 107 VALDIR AVEY DE MATOS Governador
+**Art. 5º** - Revogam-se as disposições em contrário. Palacio do Governo do Estado de Rondô julho yda República. nia, em 12 de de 1995, 107 VALDIR AVEY DE MATOS Governador
 
 Diário Offclal Pubicado no n° 3306is dia 14107195

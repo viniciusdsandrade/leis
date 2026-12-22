@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Ficam excluídos da relação a que se refere o artigo lQ da Lei nQ 5.332, de 27 de novembro de 1990, os produtos: motores de popa, jóias, perfumes, cosméticos e bebidas alcóolicas.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa,22 de junho de 1994; l06Q da Proclamação da República.
 

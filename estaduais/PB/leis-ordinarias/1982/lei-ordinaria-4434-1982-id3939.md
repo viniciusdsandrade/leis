@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 3º** - A SUDEMA, com sede e foro na cidade de Joao Pessoa e jurisdiçao em todo o Estado da Paraiba, terá patrimônio próprio, duraçao indeterminada, gozara de autonomia financeira e admi nistrativa, e adquirira personalidade juridica de direito privado a partir da inscrição dos seus atos constitutivos no Registro Civil das Pessoas Jurídicas. Parágrafo Unico - Nos atos constitutivos da SUDEMA, o Estado da Paraíba será representado pelo Secretário de Energia e Re cursos Minerais.
 
-**Art. 49** - A estrutura e o funcionamento DA SUDEMA re ger-se-ao por estatuto aprovado pelo Governador do Estado e normas complementares.
+**Art. 4º** - A estrutura e o funcionamento DA SUDEMA re ger-se-ao por estatuto aprovado pelo Governador do Estado e normas complementares.
 
 2.
 
@@ -47,7 +47,7 @@ V - Por outros bens não expressamente referi dos, vinculados ao exercício de s
 
 Parágrafo Único - A incorporação de que trata o ítem I deste artigo implica na transferência dos bens utilizados para seu funcionamento e dos bens móveis, imóveis, acervos e instalações necessárias ao funcionamento da SUDEMA.
 
-**Art. 69** - Constituirão recursos da SUDEMA:
+**Art. 6º** - Constituirão recursos da SUDEMA:
 
 I - Dotações consignadas no Orçamento do Esta do ou créditos especiais;
 

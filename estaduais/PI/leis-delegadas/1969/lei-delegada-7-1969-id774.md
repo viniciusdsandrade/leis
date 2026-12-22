@@ -19,9 +19,9 @@ LEI-DELEGADA ESTADO DO PALAÙ de 4 de 2 de 19 69 sek n.
 
 Dispõe sóbre a extinção da Funda ção Educacional Faculdade de Odontologia do Piauí e dá outras providências. GOVERNADOR DO ESTADO DO PIAUI No uso das atribuições que lhe são conferidas pela Resolução n° 90, de 2 de setembro de 1968, da Augusta Assenbléia Legislativa do Estado, e Considerando a Exposição de Motivos do Presidente da Fundação Educacional Fa culdade de Odontologia do Piauí, faz promulgar a seguinte Lei-Delegada:
 
-**Art. 10** - Fica extinta a Fundação Educacional Faculdade de Odontologia do Pi auí, criada pola Lei ne 2.669, de 20 de agôsto de 1 965.
+**Art. 1º** - Fica extinta a Fundação Educacional Faculdade de Odontologia do Pi auí, criada pola Lei ne 2.669, de 20 de agôsto de 1 965.
 
-**Art. 20** - A Faculdade de Odontologia do Piauí incorporar-se-á à Fundação Ensino Superior do Piauí, nos têrnos do § 20, do art. 12 da Lei ne 2.745, de 10 de agôsto de 1966.
+**Art. 2º** - A Faculdade de Odontologia do Piauí incorporar-se-á à Fundação Ensino Superior do Piauí, nos têrnos do § 20, do art. 12 da Lei ne 2.745, de 10 de agôsto de 1966.
 
 **§ 10** - No prazo de 30 dias, a contar da publicação desta Lei-Delegada, será procedido ao inventário dos bens constitutivos do patrimônio da Fundação ora ex - tinta, para o fim de transferência, na forma da lei, de todo o acervo à entidade incorporada.
 
@@ -29,7 +29,7 @@ LEI-DELEGADA ESTADO DO PALAÙ de 4 de 2 de 19 69 sek n.
 
 Dispõe sóbre a extinção da Funda ção Educacional Faculdade de Odontologia do Piauí e dá outras providências. GOVERNADOR DO ESTADO DO PIAUI No uso das atribuições que lhe são conferidas pela Resolução n° 90, de 2 de setembro de 1968, da Augusta Assenbléia Legislativa do Estado, e Considerando a Exposição de Motivos do Presidente da Fundação Educacional Fa culdade de Odontologia do Piauí, faz promulgar a seguinte Lei-Delegada:
 
-**Art. 10** - Fica extinta a Fundação Educacional Faculdade de Odontologia do Pi auí, criada pola Lei ne 2.669, de 20 de agôsto de 1 965.
+**Art. 1º** - Fica extinta a Fundação Educacional Faculdade de Odontologia do Pi auí, criada pola Lei ne 2.669, de 20 de agôsto de 1 965.
 
 **Art. 20** - A Faculdade de Odontologia do Piauí incorporar-se-á à Fundação Ensino Superior do Piauí, nos têrnos do § 20, do art. 12 da Lei ne 2.745, de 10 de agôsto de 1966.
 

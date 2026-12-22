@@ -21,7 +21,7 @@ LEI N.º° 3.715 , de 26 de Junho de 19 73 Autoriza o Poder Executivo a fa zer d
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado a doar ao Departamento Nacional de Obras de Saneamento (DNOS), un terreno situado na Avenida Epitácio Pessoa, desta Capital, medindo mil quinhentos metros quadrados (1.500 mº), com limites certos e deter minados, já na posse desse órgão do Ministério do Interior e onde está edificada a sede de seus serviços.
+**Art. 1º** - Fica o Poder Executivo autorizado a doar ao Departamento Nacional de Obras de Saneamento (DNOS), un terreno situado na Avenida Epitácio Pessoa, desta Capital, medindo mil quinhentos metros quadrados (1.500 mº), com limites certos e deter minados, já na posse desse órgão do Ministério do Interior e onde está edificada a sede de seus serviços.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Peg soa, 26 de junho de 1973; 858 da Proclamação da República.
 

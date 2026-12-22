@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica reconhecida de Utilidade Pública o Centro de Estudos e Pesquisas Sociais - CEPS, com sede e foro no Município de João Pessoa, neste Estado.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicacão.
+Art. 2º - Esta Lei entra em vigor na data de sua publicacão.
 
 Art. JQ - Revogam-se as disposições em contrário.
 

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 431, de 22 de julho de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI NQ 431 DE 22 DE JULHO DE 1992.
 
 Dispõe sobre as Diretrizes Orça mentárias para o ano de 1993, e dá outras providências.
@@ -25,7 +27,7 @@ DAS DIRETRIZES GERAIS PARA O ORÇAMENTO DO ESTADO
 
 Art. lê - Em conformidade com o artigo 65, XIII, da Constituição Estadual, bem como o artigo 165, da Constituição Federal, esta Lei fixa as diretrizes orçamentárias para o exercício de 1993.
 
-Art. 2Q - 0 Projeto de lei orçamentária anual do Estado para 1993 será elaborado em observância às d^L retrizes fixadas nesta Lei, ao artigo 134 da Constituição Esta dual, â Resolução nQ 001/91 do órgão central de planejamento e orçamento, bem como da Legislação Federal em vigor.
+Art. 2º - 0 Projeto de lei orçamentária anual do Estado para 1993 será elaborado em observância às d^L retrizes fixadas nesta Lei, ao artigo 134 da Constituição Esta dual, â Resolução nQ 001/91 do órgão central de planejamento e orçamento, bem como da Legislação Federal em vigor.
 
 **Parágrafo único** - A lei orçamentária anual compreenderá:
 
@@ -51,9 +53,9 @@ II - os programas de duração continuada, inclusive de investimentos, voltados 
 
 III - ações de manutenção dos órgãos da administração pública estadual, resultante de análise do compor tamento da execução orçamentária nos exercícios anteriores â sua formulação.
 
-**Art. 50** - As propostas orçamentárias pa ra 1993 do Poder Legislativo, do Poder Judiciário e do Ministé rio Público serão encaminhadas ao Poder Executivo, até o final do mês de julho de 1993, para em conjunto com as propostas se toriais dos demais órgãos, entidades e instituições da Adminis tração comporem o programa de trabalho do Estado que,devidamen te compatibilizado com a receita orçada, possibilitará a elabo ração do projeto de lei orçamentária anual.
+**Art. 5º** - As propostas orçamentárias pa ra 1993 do Poder Legislativo, do Poder Judiciário e do Ministé rio Público serão encaminhadas ao Poder Executivo, até o final do mês de julho de 1993, para em conjunto com as propostas se toriais dos demais órgãos, entidades e instituições da Adminis tração comporem o programa de trabalho do Estado que,devidamen te compatibilizado com a receita orçada, possibilitará a elabo ração do projeto de lei orçamentária anual.
 
-**Art. 69** - Para efeito do disposto nos ar tigos 75, § 1Q e 99 da Constituição Estadual, ficam estipulados os seguintes limites para elaboração das propostas orçamenta rias dos Poderes Judiciário e Legislativo, bem como do Ministé rio Público, baseados na receita líquida do Tesouro e no Fundo de Participação dos Estados:
+**Art. 6º** - Para efeito do disposto nos ar tigos 75, § 1Q e 99 da Constituição Estadual, ficam estipulados os seguintes limites para elaboração das propostas orçamenta rias dos Poderes Judiciário e Legislativo, bem como do Ministé rio Público, baseados na receita líquida do Tesouro e no Fundo de Participação dos Estados:
 
 Poder Judiciário 5%;
 
@@ -75,11 +77,11 @@ tegrarem serão expressos a preços de julho de 1992.
 
 **Parágrafo único** - A lei orçamentária anual especificará as hipóteses de variação de preços mensais, adotadas para o período de agosto a dezembro de 1992.
 
-Art. 8Q - As receitas próprias das autar quias, fundações e empresas, em que o Estado, direta ou indire tamente, detenha a maioria do capital social com direito a vo to, somente serão programadas para atendimento de despesas de investimentos e inversões financeiras, após a cobertura do eus teio da sua manutenção, inclusive pessoal e encargos sociais, bem como serviços da dívida.
+Art. 8º - As receitas próprias das autar quias, fundações e empresas, em que o Estado, direta ou indire tamente, detenha a maioria do capital social com direito a vo to, somente serão programadas para atendimento de despesas de investimentos e inversões financeiras, após a cobertura do eus teio da sua manutenção, inclusive pessoal e encargos sociais, bem como serviços da dívida.
 
 **Parágrafo único** - A lei orçamentária in cluirá, na previsão da receita e sua aplicação, todos os recur sos de transferências, inclusive os créditos oriundos de convê nios.
 
-**Art. 99** - O orçamento fiscal, o orçamen to de seguridade social e o orçamento de investimentos das empre sas, em que o Estado, direta ou indiretamente, detenha a maio ria do capital social com direito a voto, terão entre suas fun ções a de reduzir desigualdades inter-regionais.
+**Art. 9º** - O orçamento fiscal, o orçamen to de seguridade social e o orçamento de investimentos das empre sas, em que o Estado, direta ou indiretamente, detenha a maio ria do capital social com direito a voto, terão entre suas fun ções a de reduzir desigualdades inter-regionais.
 
 CAPITULO II
 

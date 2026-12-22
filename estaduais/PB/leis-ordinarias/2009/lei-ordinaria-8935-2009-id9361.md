@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanCIOno a seguinte Lei:
 
-**Art. 10** Fica denominada de Antônio Edvaldo Gomes a Rodovia Estadual PB-150, que liga os Municípios de Santa Cecília e Alcantil, neste Estado.
+**Art. 1º** Fica denominada de Antônio Edvaldo Gomes a Rodovia Estadual PB-150, que liga os Municípios de Santa Cecília e Alcantil, neste Estado.
 
 **Art. 2°** Esta Lei entra em vigor na data da sua publicação
 

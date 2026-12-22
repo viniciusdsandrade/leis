@@ -19,7 +19,7 @@ GOVÊRNO DA PARAÍBA LEl N.2.463 de 12 de Outubro de 19 61 Reconhece de utilidad
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida como de utilidade pública a Campanha Educacional de Esperança.
+**Art. 1º** - Fica reconhecida como de utilidade pública a Campanha Educacional de Esperança.
 
 **Art. 2º** - Pica o Govêrno do Estado autorizado a conceder à Instituição constante do artigo anterior, uma subvenção anual de 00240.000,00(duzentos e quarenta il cruzeiros).
 

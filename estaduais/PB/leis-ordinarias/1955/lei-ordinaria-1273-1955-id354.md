@@ -21,8 +21,8 @@ LEI N. 1.273, de 15 de setembro Reconhece de ut1l1 ade pública o "Ginásio 10 d
 
 O Governador do Estado da Paraba, Faço saber que o Poder Legislativo decreta e eu san ciono a seguinte Lei:
 
-**Art. 18** - É reconhecido de utilidade publica o "Gina sio 10 de Julhoồại, da cidade de Sousa.
+**Art. 1º** - É reconhecido de utilidade publica o "Gina sio 10 de Julhoồại, da cidade de Sousa.
 
-**Art. 29** - Esta Lei entrara em vigor na data de sua publicação, Palácio do Govêro do Estado da Paraíha, em João Pos soa, 15 de setembro de 1955; 67º da Proclamação da República.
+**Art. 2º** - Esta Lei entrara em vigor na data de sua publicação, Palácio do Govêro do Estado da Paraíha, em João Pos soa, 15 de setembro de 1955; 67º da Proclamação da República.
 
 Publicado no DIARIO OFICIAL de 1o do corrente. GABINETE CIVI DO GOVERVADOR, 10-setembro-19g5

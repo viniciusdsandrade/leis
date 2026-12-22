@@ -21,7 +21,7 @@ LEI N.° 4.785 de 1985 DEZEMBRO Reconhece de Utilidade Públi ca O CENTRO COMUNI
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecido de Utilidade Pública CENTRO COMUNITÁRIO PADRE LUIS GONZAGA DE OLIVEIRA, da cidade de Ser ra da Raiz, neste Estado, com a finalidade de prestar serviços de ca ráter social a comunidade daquele município.
+**Art. 1º** - Fica reconhecido de Utilidade Pública CENTRO COMUNITÁRIO PADRE LUIS GONZAGA DE OLIVEIRA, da cidade de Ser ra da Raiz, neste Estado, com a finalidade de prestar serviços de ca ráter social a comunidade daquele município.
 
 **Art. 2º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pes soa, 10 de dezembro de 1985; 97º da Proclamação da República. bar, ÁRLOS DA SILVA JÚNIOI GOVERNADOR EM EXERCÍCIO Severino Judivan Cabral de Souza Secretário do Interior e Justiça
 

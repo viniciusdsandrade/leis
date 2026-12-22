@@ -21,6 +21,6 @@ LEI N.° 3.026 , de 23 de Abril de 19 63 Autoriza o Chefe do Poder Executivo a a
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Chefe do Poder Executivo autorizado a abrir, pela Secretaria da Viação e Obras Públicas, um crédito especial de Cr$6.300.000,00 (seis milhões e trezentos mil cruzeiros), para construção e conclusão das obras abaixo enumeradas: Construção do Pôsto de Saúde de Ibiara .......... Cr$ 1.600.000,00 Construção da Cadeia Pública de Bonito de Santa Fé 1.500.000,00 Construção da Cadeia Pública de Joazeirinho . 1. 600, 000, 00 Conclusão dos Postos de Saúde de Bonito de Santa Fé e Joazeirinho ...... 1.600.000,00 Cr$ 6.300.000,00
+**Art. 1º** - Fica o Chefe do Poder Executivo autorizado a abrir, pela Secretaria da Viação e Obras Públicas, um crédito especial de Cr$6.300.000,00 (seis milhões e trezentos mil cruzeiros), para construção e conclusão das obras abaixo enumeradas: Construção do Pôsto de Saúde de Ibiara .......... Cr$ 1.600.000,00 Construção da Cadeia Pública de Bonito de Santa Fé 1.500.000,00 Construção da Cadeia Pública de Joazeirinho . 1. 600, 000, 00 Conclusão dos Postos de Saúde de Bonito de Santa Fé e Joazeirinho ...... 1.600.000,00 Cr$ 6.300.000,00
 
 **Art. 2°** - Esta Lei entrará em vigor na data de sua publícação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao P asoa, 23 de Abril de 1963; 759da Proclamação da República.

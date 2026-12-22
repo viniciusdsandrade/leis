@@ -21,10 +21,10 @@ LEI N. 1.030, de 23 de janeiro de 1954 Concede subvenção à Sociedade São Vic
 
 O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a presente Lei:
 
-**Art. 18** - Fica concedida à Sociedade "São Vi- conte de Paulo", da cidade de Piancó, a subvenção anual de f...... 6.000,00 (seis mil cruzeiros).
+**Art. 1º** - Fica concedida à Sociedade "São Vi- conte de Paulo", da cidade de Piancó, a subvenção anual de f...... 6.000,00 (seis mil cruzeiros).
 
-**Art. 28** - # o Govêrno do Estado autorizado a abrir o crédito necessário ao cumprimento da presente Lei, na importância de l) 3.000,00 (três m11. cruzeiros), no corsente exorci- cio•
+**Art. 2º** - # o Govêrno do Estado autorizado a abrir o crédito necessário ao cumprimento da presente Lei, na importância de l) 3.000,00 (três m11. cruzeiros), no corsente exorci- cio•
 
-**Art. 38** - A presente Lei entrará en vicor na dete de sua publicação, revogados as disposicões en contrário. Palácic do Govêrno do Estado da Paraíba, em João Pessoa, 23 de janoiro de 1954; 668 da Proclamação de Repú - blica. Jou Emada delies
+**Art. 3º** - A presente Lei entrará en vicor na dete de sua publicação, revogados as disposicões en contrário. Palácic do Govêrno do Estado da Paraíba, em João Pessoa, 23 de janoiro de 1954; 668 da Proclamação de Repú - blica. Jou Emada delies
 
 Publicada no DIÁRIO OFICIAL desta data. GABINETE CIVIL, 27-Jane1ro-1954

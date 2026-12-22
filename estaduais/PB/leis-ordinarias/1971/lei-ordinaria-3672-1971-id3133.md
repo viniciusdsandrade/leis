@@ -23,4 +23,4 @@ O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e
 
 Art. 1e - Fica concedido o Título de "Cidadão Parai bano" ao Dr. Camilo Calazans de Magalhães.
 
-**Art. 22** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Peg soa, 1l de novembro de 1971; 83º da Proclamação da República.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Peg soa, 1l de novembro de 1971; 83º da Proclamação da República.

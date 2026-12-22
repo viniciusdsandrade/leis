@@ -19,8 +19,8 @@ N LA ESTADO DA PARAÍBA ASSEMBLEIA LEGISLATIVA João Pessoa, Pb IEI R° 1.808, D
 
 O Presidente da Assembleia far saber que o Poder Legia- lativo do Estado decreta e promulga a seguinte Iais
 
-**Art. 18** - Fica concedida a d. Maria Enflia de Oliveira, viúva de Luciano Freire, ex-cabo da Polícia Militar do Estado é aos filhos Lenores do mesuo, Harilene Freire de Oliveira, Marluce Frai- ro de Oliveira e José Freire de Oliveira, a pensão mensal de (ê....• 1.000,00, (hum n11 cruzeiros).
+**Art. 1º** - Fica concedida a d. Maria Enflia de Oliveira, viúva de Luciano Freire, ex-cabo da Polícia Militar do Estado é aos filhos Lenores do mesuo, Harilene Freire de Oliveira, Marluce Frai- ro de Oliveira e José Freire de Oliveira, a pensão mensal de (ê....• 1.000,00, (hum n11 cruzeiros).
 
 **Parágrafo único** - A pensão de que trata a presente • sas compreenderá duas partes: cinquenta por cento (50%) para a viúva e cinquente por cento (50%) para os filhos menores, divididos igual mente.
 
-**Art. 28** - Fica o Poder Executivo autorizado a abrir crédito especial nocessário para ocorrer às despesas de presente lei. Paço da Assembléia Legislativa do Estado da Paraíba, 30 de Dezembro de 1957• PRE81DENI6 18 SECRETÁRIO Edum nien 29 SECRETÁRIO
+**Art. 2º** - Fica o Poder Executivo autorizado a abrir crédito especial nocessário para ocorrer às despesas de presente lei. Paço da Assembléia Legislativa do Estado da Paraíba, 30 de Dezembro de 1957• PRE81DENI6 18 SECRETÁRIO Edum nien 29 SECRETÁRIO

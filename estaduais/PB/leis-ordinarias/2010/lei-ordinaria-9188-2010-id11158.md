@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber quc o Podcr Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica incluído no Ro leiro Turístico Reli gioso do Estado da Paraíba, o Sítio Acais, localizado no MlUlicípio Alhandra.
+**Art. 1º** Fica incluído no Ro leiro Turístico Reli gioso do Estado da Paraíba, o Sítio Acais, localizado no MlUlicípio Alhandra.
 
 **Parágrafo único** • O Sítio Acais é o berço do Culto da Ju,rema Sagrada, sincretismo da tradição indígena e afro-brasileira.
 

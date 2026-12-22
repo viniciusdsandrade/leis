@@ -21,13 +21,13 @@ LEI Nº 792, de 6 de outubro de 1952. Cria a Escola Politécnica da Paraíba, co
 
 Faço saber que o Poder Legislativo decreta e eu san - ciono a seguinte Lei:
 
-**Art. 12** - Fica criada a Escola Politécnica da Paraí - ba, com séde ra cidade de Campina Grande e com a finalidade de promover a formação de técnicos profissionais que a legislaçao federal do ensino superior lhe faculta.
+**Art. 1º** - Fica criada a Escola Politécnica da Paraí - ba, com séde ra cidade de Campina Grande e com a finalidade de promover a formação de técnicos profissionais que a legislaçao federal do ensino superior lhe faculta.
 
-**Art. 29** - Os cursos a gerem ministrados pela Escola, assim como as disciplinas no mesmo lecionadas, serao estabelecidos em Regimento, após a sua aprovaçao pelo Ministério da Educaçao e Saúde.
+**Art. 2º** - Os cursos a gerem ministrados pela Escola, assim como as disciplinas no mesmo lecionadas, serao estabelecidos em Regimento, após a sua aprovaçao pelo Ministério da Educaçao e Saúde.
 
-**Art. 32** - Cada cadeira lecionada na Escola ficará a cargo de um professor catedrático que poderá dispor, conforme as ne - cessidades do ensino, de um ou mais assistentes.
+**Art. 3º** - Cada cadeira lecionada na Escola ficará a cargo de um professor catedrático que poderá dispor, conforme as ne - cessidades do ensino, de um ou mais assistentes.
 
-**Art. 49** - A administraçao da Escola será exercida pelo Diretor, pelo Conselho Técnico-Administrativo e pela Congregaçao.
+**Art. 4º** - A administraçao da Escola será exercida pelo Diretor, pelo Conselho Técnico-Administrativo e pela Congregaçao.
 
 **§ 18** - O Diretor, órgão executivo da direçao técnica
 
@@ -37,7 +37,7 @@ Faço saber que o Poder Legislativo decreta e eu san - ciono a seguinte Lei:
 
 **§ 38** - A Congregação da Escola, órgao superior da sua direção didática, será constituida pelos professores catedráticos, pe los professores contratados no exercício de cadeiras, pelos docentes livres substituindo catedráticos, e por um representante dos docentes livres eleitos pelos seus pares, anualmente, em eleição presidida pelo Diretor.
 
-**Art. 58** - Até que venha a funcionar regularmente a Congregação, quando deverá ser observado o disposto no § 1l do art... 42, desta lei, o Diretor será nomeado pelo Governador do Estado, para o que fica criado, em caráter provisório, o respectivo cargo, classificado no padrão O.
+**Art. 5º** - Até que venha a funcionar regularmente a Congregação, quando deverá ser observado o disposto no § 1l do art... 42, desta lei, o Diretor será nomeado pelo Governador do Estado, para o que fica criado, em caráter provisório, o respectivo cargo, classificado no padrão O.
 
 **Art. 6°** - O Diretor da Escola Politécnica da Paraíba, designado na forma do art. 4º, perceberá além dos vencimentos do car- g0 de professor, a gratificação de representação de Cr$ 800,00 (oito - centos cruzeiros) mensais.
 
@@ -45,7 +45,7 @@ Faço saber que o Poder Legislativo decreta e eu san - ciono a seguinte Lei:
 
 **Parágrafo único** - Enquanto rao forem criados os car - gos de que trata êste artigo, o came vá miniatrado por professô - res contratados ou desigrados pelo Governador do Estado.
 
-**Art. 82** - Os serviços adninistrativos da Escola ficarão a cargo da Secretaria, sob a orientação do Diretor.
+**Art. 8º** - Os serviços adninistrativos da Escola ficarão a cargo da Secretaria, sob a orientação do Diretor.
 
 **Art. 98** - Fica criada a função gratificada de Secretá
 

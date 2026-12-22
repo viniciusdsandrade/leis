@@ -23,7 +23,7 @@ Declara de Utilidade Pública a Associação de Proteção e Assistência à Mat
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Perler Legislanvo de0reta e. eu sanciono a seguinte Lei:
 
-**Art. 10** Fica reconhecida de Utilidade Pública a Associação de Proteção e Assistência à Maternidade e à Infância de Uiraúna - APAMIU, neste Estado.
+**Art. 1º** Fica reconhecida de Utilidade Pública a Associação de Proteção e Assistência à Maternidade e à Infância de Uiraúna - APAMIU, neste Estado.
 
 **Art. 2°** Esta Lei entra em vIgor na data de sua publicação.
 

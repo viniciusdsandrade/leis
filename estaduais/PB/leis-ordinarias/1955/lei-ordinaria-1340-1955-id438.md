@@ -21,10 +21,10 @@ LEI N° 1.340, DE 18 DE NOVEMBRO DE 1955. Concede subrenção.
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte leis
 
-**Art. 18** - Fica concedida à Sociedade Beneficente #2 de Setembroi, sediada no bairro do RogEes, à rua Juis Gana Melo, nesta Capital, uma subvenção mensal de d$ 500,00 (quinhentos cruzeiros).
+**Art. 1º** - Fica concedida à Sociedade Beneficente #2 de Setembroi, sediada no bairro do RogEes, à rua Juis Gana Melo, nesta Capital, uma subvenção mensal de d$ 500,00 (quinhentos cruzeiros).
 
-**Art. 28** - Para ocorrer à despesa da presente Lei, fica aberto à Secretaria das Finanças o crédito especial de @ ... 2.000,00 (do18 mil cruzeiros), no corrente exercicio.
+**Art. 2º** - Para ocorrer à despesa da presente Lei, fica aberto à Secretaria das Finanças o crédito especial de @ ... 2.000,00 (do18 mil cruzeiros), no corrente exercicio.
 
-**Art. 38** - A presente Lel entrará en vigor na de ta de sua publicação.
+**Art. 3º** - A presente Lel entrará en vigor na de ta de sua publicação.
 
-**Art. 48** - Revogam-se as disposições en contrário. Paço da Assembléia Legislativa do Estado da Pa - raiba, 18 de Novembro de 1955. Ramin Pero PRESIDENTE 29 SECRETÁRIO (Publicado no DIÁRIO DO PODER IEGISLATIVO de 22¿novembro-1955)
+**Art. 4º** - Revogam-se as disposições en contrário. Paço da Assembléia Legislativa do Estado da Pa - raiba, 18 de Novembro de 1955. Ramin Pero PRESIDENTE 29 SECRETÁRIO (Publicado no DIÁRIO DO PODER IEGISLATIVO de 22¿novembro-1955)

@@ -21,7 +21,7 @@ LEI N. 2,871, da 9 de julho de 19 62 Faz doaçao de terreno à empre sa "DIARIOS
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica doado à empresa "DIARIOS E RÁDIOS ASSOCIADOS", sediada no Rio de Janeiro (GB), para os fins especí ficos de instalação de um transmissor de rádio, o terreno perten cente ao patrimônio do Estado medindo 11.000 (onze mil) metros quadrados (110m x 100m), situado nas imediações da Colônia "Ju liano Moreira", nesta Capital, desmembrado que fo1, da área da antiga propriedade "Jaguaribicumbe", esta adquirida em 1907, pe lo Govêrno do Estado.
+**Art. 1º** - Fica doado à empresa "DIARIOS E RÁDIOS ASSOCIADOS", sediada no Rio de Janeiro (GB), para os fins especí ficos de instalação de um transmissor de rádio, o terreno perten cente ao patrimônio do Estado medindo 11.000 (onze mil) metros quadrados (110m x 100m), situado nas imediações da Colônia "Ju liano Moreira", nesta Capital, desmembrado que fo1, da área da antiga propriedade "Jaguaribicumbe", esta adquirida em 1907, pe lo Govêrno do Estado.
 
 Art. 2ª - A doação de que trata o artigo preceden te fica condicionada à instalação da estação de rádio no prazo máximo de dois (2) anos, bem como à gratuidade para difusão, em borário especial e em condições a serem ulteriormente acertadas, dos atos dos Poderes Executivo, Legislativo e Judiciário, além daqueles que sejam feitos nos noticiários regulares da emissora.
 

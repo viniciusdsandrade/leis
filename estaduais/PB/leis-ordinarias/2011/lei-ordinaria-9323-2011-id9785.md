@@ -23,7 +23,7 @@ Fica proibido o corte de energia elétrica e/ou água por falta de pagamento sem
 
 o PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3° c/c o § 7" do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-**Art. 10** Fica proibida a suspensão do fornecimento de água e/ou energia elétrica por falta de pagamento das tarifas respectivas sem a prévia comunicação pela empresa concessionária do serviço ao usuário, obedecendo às condições a seguir:
+**Art. 1º** Fica proibida a suspensão do fornecimento de água e/ou energia elétrica por falta de pagamento das tarifas respectivas sem a prévia comunicação pela empresa concessionária do serviço ao usuário, obedecendo às condições a seguir:
 
 I - atraso de 60 (sessenta) dias no pagamento de uma fatura, desde que existam duas faturas vencidas;
 

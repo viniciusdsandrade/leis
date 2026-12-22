@@ -21,8 +21,8 @@ LEI N. 2.439 de 12 de Cutubro de 19 61 Reconhece de utilidade pública, a Casa d
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica reconhecida como de utilidade pública a Casa de Saúde e Maternidade "Francisca Ismael", de Caiçara , neste Estado.
+**Art. 1º** - Fica reconhecida como de utilidade pública a Casa de Saúde e Maternidade "Francisca Ismael", de Caiçara , neste Estado.
 
-**Art. 22** - Esta Lei entrará em vigor na data de sua publicação revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 1 2 de outubro de 1961; 728 de Proclamação da República. сии
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 1 2 de outubro de 1961; 728 de Proclamação da República. сии
 
 PUBLICADO NO D.O. DESTA DATA im 151-10 es

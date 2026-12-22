@@ -21,7 +21,7 @@ LEI NO 42 DE 18 DEZEMBRO DE 1984. Permite a transformação de en 'de Gabinete e
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTA DO DE RONDÔNIA: Faço saber que a Assembléia Legislativa do Esta - do decreta e eu promulgo, nos termos do $ 29 do Artigo 48, da Constituição Estadual, a seguinte Lei:
 
-**Art. 10** - A Assembléia Legislativa na, implanta ção de sua estrutura organizacional ou quando se fizer sário, poderá transformar em cargos de provimento em comissas ou em funções de confiança, encargos de Gabinete a que sejam superiores inerentes atribuições de direção e assessoramento ou, secretaria, assistência e chefia intermediária.
+**Art. 1º** - A Assembléia Legislativa na, implanta ção de sua estrutura organizacional ou quando se fizer sário, poderá transformar em cargos de provimento em comissas ou em funções de confiança, encargos de Gabinete a que sejam superiores inerentes atribuições de direção e assessoramento ou, secretaria, assistência e chefia intermediária.
 
 **Art. 29** - A fim de ajustar a respectiva ração aos níveis fixados para seu próprio pessoal, Assembléia Legislativa conceder, em caráter temporário, grati fis federal ta estado lementa do alaial, observida a legislação específica. Art: 39 - Os Anexos I, III, IV, VI, VII, VIII, [X, X e XI, da Lei n° 07, de 23 de novembro de 1983 passan a ser os Anexos I, II, III, IV, V, VI, VII, VIII, IX desta Lei. vigor na data
 

@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica denominado de Engenheiro Ernany Moura o Núcleo de Piscicultura do Estado da Paraíba, instalado no Município de Riachão, neste Estado.
+**Art. 1º** Fica denominado de Engenheiro Ernany Moura o Núcleo de Piscicultura do Estado da Paraíba, instalado no Município de Riachão, neste Estado.
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação
 

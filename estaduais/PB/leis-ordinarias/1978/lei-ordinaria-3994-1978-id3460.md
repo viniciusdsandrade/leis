@@ -21,13 +21,13 @@ LEI N.º 3.994 JUNHO de 19 78 Cria, no Município de LAGOA DE DENTRO, o Distrito
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica criado, no Municipio de Lagoa de Den tro, o Distrito Judiciário e Administrativo denominado PITOMBAS, com sede no povoado do mesmo nome, que é elevado à categoria de Vi 1a.
+**Art. 1º** - Fica criado, no Municipio de Lagoa de Den tro, o Distrito Judiciário e Administrativo denominado PITOMBAS, com sede no povoado do mesmo nome, que é elevado à categoria de Vi 1a.
 
-**Art. 29** - O Distrito ora criado terá os seguintes limites: AO NORTE: - Partindo do Riacho Piabas, nos limites da localidade Jurema com Piabas, seguindo pelo Riacho Piabas até o Rio Camaratuba, limite com Mamanguape. AO SUL: Partindo da estrada de Areia Branca, seguin do pela estrada que limita Duas Estradas e Lagoa de Dentro, até o Povoado de Estacada, limite de Mamanguepe. AO LESTE: Partindo do Povoado Estacada, seguindo pe lo limite de Mamanguape até a foz do Riacho Piabas com o Rio Camaratuba. AO OESTE: Partindo do limite de Duas Estradas, da estrada de Areia Branca, em linha até o Riacho de Piabas, nos limi tes da localidade Jurema com Piabas.
+**Art. 2º** - O Distrito ora criado terá os seguintes limites: AO NORTE: - Partindo do Riacho Piabas, nos limites da localidade Jurema com Piabas, seguindo pelo Riacho Piabas até o Rio Camaratuba, limite com Mamanguape. AO SUL: Partindo da estrada de Areia Branca, seguin do pela estrada que limita Duas Estradas e Lagoa de Dentro, até o Povoado de Estacada, limite de Mamanguepe. AO LESTE: Partindo do Povoado Estacada, seguindo pe lo limite de Mamanguape até a foz do Riacho Piabas com o Rio Camaratuba. AO OESTE: Partindo do limite de Duas Estradas, da estrada de Areia Branca, em linha até o Riacho de Piabas, nos limi tes da localidade Jurema com Piabas.
 
-**Art. 38** - ... VETADO
+**Art. 3º** - ... VETADO
 
-**Art. 49** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de JUNHO de 1978; 909 da Proclamação da República. 2 Blue
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de JUNHO de 1978; 909 da Proclamação da República. 2 Blue
 
 VETO PARCIAL No uso das prerrogativas que me foram conferidas pela Constituição do Estado, em seu art. 35, e dentro do prazo re gulamentar, veto parcialmente o precitado Projeto de Lei de 03/78, em virtude de o mesmo infringir norma constitucional preco nizada pelo art. 39, inciso II da Carta Magna estadual. Com efeito, rezam os referidos dispositivos: "Art. 30 - É da competência exclusiva do Go vernador a iniciativa das leis que:
 

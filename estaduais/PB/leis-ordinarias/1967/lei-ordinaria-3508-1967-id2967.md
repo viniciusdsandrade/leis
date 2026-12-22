@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e
 
 **Art. 1°** - O Orçamento Geral do Estado para o exercí - do de 1968, discrimina do nos Anexos I a IXV desta Lei, entina a RECBITA e fixa a DESPESA en NCR$ 81.500.000,00 (oitenta e un milhões e quinhentos n11 cru- seiros novos), cada uma.
 
-**Art. 28** - A RECEITA, discriminada no sexo I, será re alizada mediante a arrecadação dos tributos e outras contribuipõos correntes e de capital, na forma da legialação em vigor e das especificações constantes do referido Anexo, de acórdo con o seguinte desdobranentos NCR$ 1. RECEITAS CORRENTES .... 60.920.000.00 .... . 1.1. - Receita Tributária ..... 48.740.000,00 1.2. - Receita Patrimonial .... 45.000,00 1.3. - Recoita Industrial ...... 585.000,00 1.4. - Transferências Correntes 10.550.000,00 1050 - Diversas ••.•••.•....... 1.000.000,0oł 2. RECEITAS DE CAPITAL 20.580.000,00 ....
+**Art. 2º** - A RECEITA, discriminada no sexo I, será re alizada mediante a arrecadação dos tributos e outras contribuipõos correntes e de capital, na forma da legialação em vigor e das especificações constantes do referido Anexo, de acórdo con o seguinte desdobranentos NCR$ 1. RECEITAS CORRENTES .... 60.920.000.00 .... . 1.1. - Receita Tributária ..... 48.740.000,00 1.2. - Receita Patrimonial .... 45.000,00 1.3. - Recoita Industrial ...... 585.000,00 1.4. - Transferências Correntes 10.550.000,00 1050 - Diversas ••.•••.•....... 1.000.000,0oł 2. RECEITAS DE CAPITAL 20.580.000,00 ....
 
 PUBLICADO NO D. OFICIAL DESTA DATA
 
@@ -31,7 +31,7 @@ PUBLICADO NO D. OFICIAL DESTA DATA
 
 **Art. 3°** - A DESPESA, discriminada nos Anexos II a IXV, será realizada de modo a atender aos encargos do Estado com a mautenção dos serviços públicos, transferênclas e despesas de capital, nos térmos das especificações constantes daqueles Anexos e de acordo com o seguinte desdobramento por funções: NOR$ 0. - GOVERNO E ADMINISTRAÇÃO GERAL %815.000,0îî 1. - ADMINISTRAÇÃO FINANCEIRA.. 11.232.000,00 2. - DEFESA E SUGURANÇA .. 7.231.000,00 3. - RECURSOS NATURAIS E AGROPECU MIA 0000•• 5.634.000,00 ....... 40 - VIACIO, TNMNSPORTES & COMUNI CAÇUES ... 10.853.000,00 5. - INDÚSTHIA E COMÉRCIO ....... 2.500.000,0oł 12.183.000,00 6. - EDUCAÇÃO E CULTURA .. 7. - SAUDE ..... 7.116.000,00ł 1.536.000,00Ś 8. - BEM ESTAR SOCIAL • • 9. - SERVIÇOS URBANOS ........... 500.000,00 TOTAL GERAL ...... 81. 500.000,0ął
 
-**Art. 48** - rara afeito da execução do Organento de que trata a presente Lei, considerar-se-ão as seguintes unidades orgamentárias:
+**Art. 4º** - rara afeito da execução do Organento de que trata a presente Lei, considerar-se-ão as seguintes unidades orgamentárias:
 
 I - DO PODER LEGIS ALTVO
 
@@ -75,7 +75,7 @@ m) SERETARIA DA AGRICULTURA, INDÚSTRIA E COMERCIO, coli preendendo Gabinete do 
 
 o) MINISTÉRIO PÍBLICO, compreendendo Procuradoria Geral do Estado.
 
-**Art. 58** - A distribuição das dotações, segundo o objeto da despesa, constara de orçamentos analíticos aprovados pelos órgãos competentes do Tribunal de Justiça, da Assembléia Legislativa e do Poder Executivo, no prazo de (30) trinta dias a contar da publicação desta Lei.
+**Art. 5º** - A distribuição das dotações, segundo o objeto da despesa, constara de orçamentos analíticos aprovados pelos órgãos competentes do Tribunal de Justiça, da Assembléia Legislativa e do Poder Executivo, no prazo de (30) trinta dias a contar da publicação desta Lei.
 
 § 1ª - A aprovação dos orgamentos analíticos de que se trata será feita, en relação ao Poder Executivo, pelos dirigentes das unidades orça mentarias indicadas no artigo anterior, mediante portaria. $ 29 - As unidados orçamentárias integrantes do Poder Execi tivo poderão distribuir, pelos respectivos órgãos componentes, mediante portaria
 
@@ -83,11 +83,11 @@ o) MINISTÉRIO PÍBLICO, compreendendo Procuradoria Geral do Estado.
 
 **§ 4°** - Os balanços gerais do Estado apresentarão as despe - sas orçamentarias na forma dosta Lcd, devendo, para tal fin, a Secretaria das Finanças, expedir as instruções que se fizeren necessárias.
 
-**Art. 69** - A execução da DESPESA será feita levando-se en con ta a egolução da HECEITA o as exigências físicas dos serviços, programas, projo- tos e obras a cargo de cada unidade orçamentária.
+**Art. 6º** - A execução da DESPESA será feita levando-se en con ta a egolução da HECEITA o as exigências físicas dos serviços, programas, projo- tos e obras a cargo de cada unidade orçamentária.
 
 **Parágrafo único** - O PODER EXECUTIVO é autorizado a estabele cer fundo de reserva de até trinta por cento (30%) da Receita Tributária previo- ta, cuja liberação somente se fará no sogundo sonestre.
 
-**Art. 78** - A novinentação das dotações consignadas as unidades orçamentárias subordinadas ao PODEM EXECUTIVO sorá disciplinada pelo Governa dor do Estado, de modo a permitir melhor progranação e maior eficiência das respectivas atividades, obedecidas, no que couber, as normas gerais constantes dos parágrafos soguintes.
+**Art. 7º** - A novinentação das dotações consignadas as unidades orçamentárias subordinadas ao PODEM EXECUTIVO sorá disciplinada pelo Governa dor do Estado, de modo a permitir melhor progranação e maior eficiência das respectivas atividades, obedecidas, no que couber, as normas gerais constantes dos parágrafos soguintes.
 
 **§ 18** - As dotações destinadas a execução de obras públicas, inclusive conservação e reparação de bens móveis, consignadas nos rubricas orça- montárias próprias ou na rubrica "Serviços en Negine de Progranação Sepecial" pQ derão sor, a critério do chafe do Poder Executivo, creditadas diretamente FEOPE, para aplicação pola SUPLAN, nos térmos da Lei n° 3•457, de 31.12.1966.
 
@@ -103,11 +103,11 @@ o) MINISTÉRIO PÍBLICO, compreendendo Procuradoria Geral do Estado.
 
 Lei Federal nimero 4.320, de 17 de narço de 1964, ben como mandar empenhar glo - balmente em favor das unidades orçamentárias subordinadas ao Poder Bxecutivo as quotas que estabelecer para o normal desenvolvimento dos trabalhos de cada unida de, respeitado o limite máximo das respectivas dotaçõos orçamentáriad
 
-**Art. 88** - O excedente de RECEITA eventualmente verificado ma execugão do Orçamento aprovado pela presente Led constituirá Fundo Especial dos- tinado, prioritariamente, a atendor aos encargos financeiros que se relacion en con o desenvolvimento economico e social do Estado, devendo a distribuição e a aplicação do mencionado Fundo subordinar-se a orgmentos-programa aprovados por
+**Art. 8º** - O excedente de RECEITA eventualmente verificado ma execugão do Orçamento aprovado pela presente Led constituirá Fundo Especial dos- tinado, prioritariamente, a atendor aos encargos financeiros que se relacion en con o desenvolvimento economico e social do Estado, devendo a distribuição e a aplicação do mencionado Fundo subordinar-se a orgmentos-programa aprovados por
 
 decreto do Poder Executivo.
 
-**Art. 98** - Para execução do Orgamento de que se trata, fica o
+**Art. 9º** - Para execução do Orgamento de que se trata, fica o
 
 - 7 - Poder Executivo autorizado a:
 

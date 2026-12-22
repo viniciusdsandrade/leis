@@ -25,6 +25,6 @@ Art. 1ª - Fica o Govêrno do Estado autorizado a abrir um crédito especial de 
 
 **Art. 2°** - Através da Secretaria de Viação e Obras Públicas, fica aberto o crédito necessário para atender as despesas pre vistas na presente Lei, efetuando-se o pagamento em dois exercí - cios.
 
-**Art. 39** - Esta Lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de Novembro de 1961; 728 da Proelamação da República. Xeo\* 0700
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de Novembro de 1961; 728 da Proelamação da República. Xeo\* 0700
 
 93 /ł

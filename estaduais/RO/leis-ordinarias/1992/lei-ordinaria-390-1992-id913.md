@@ -89,9 +89,9 @@ j) um (01) Prefeito, indicado, pela Associação dos Prefeitos do Estado de Rond
 
 **Parágrafo único** - O Presidente do Conselho se rá eleito por maioria absoluta de seus membros, para um man dato de (2) dois anos.
 
-**Art. 40** - Compete ao Conselho elaborar o Regi mento Interno até trinta (30) dias após a posse.
+**Art. 4º** - Compete ao Conselho elaborar o Regi mento Interno até trinta (30) dias após a posse.
 
-**Art. 59** - O desempenho do mandato do membro do Conselho é gratuito, proibida a percepção de gratificação ou outra forma de remuneração, e reconhecido como serviço de re levante valor social.
+**Art. 5º** - O desempenho do mandato do membro do Conselho é gratuito, proibida a percepção de gratificação ou outra forma de remuneração, e reconhecido como serviço de re levante valor social.
 
 **Art. 69** - Fica criado na Estrutura da Secreta ria Especial de Ação Comunitária, uma Divisão que trate dos interesses dos Deficientes, devendo esta, seguir normas e di retrizes emanadas do CEAPD.
 

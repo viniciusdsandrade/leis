@@ -19,11 +19,11 @@ GOVERNO DA PARAÍBA LEl N. 1.878 de 1 de Dezembro de 19 58 Suspende descontos do
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono seguinte Lei:
 
-**Art. 19** - Ficam suspensos, nos meses de ... (VETADO) dezen bro do corrente ano, com exceção do prêmio de seguro, os descontos em fôlhas de pagamento de vencimentos dos servidores publicos feitos par las Repartições Estaduais e destinadas ao Montepio do Estado da Parale ba.
+**Art. 1º** - Ficam suspensos, nos meses de ... (VETADO) dezen bro do corrente ano, com exceção do prêmio de seguro, os descontos em fôlhas de pagamento de vencimentos dos servidores publicos feitos par las Repartições Estaduais e destinadas ao Montepio do Estado da Parale ba.
 
 **Art. 2º** - No mês de janeiro de 1959, os lescontos serão ram tabelecidos, não podendo o MEP cobrar sóbre os mesmos nenhuma majora ção, inclusive juros de mora ou outro qualquer.
 
-**Art. 38** - Revogam-se as disposições em contrario. Palácio do Governo do Estado da Paraíba, em João Pessoa, 1 de Dezembro de 1958, 70º da Proclamação da República. Rein traman de
+**Art. 3º** - Revogam-se as disposições em contrario. Palácio do Governo do Estado da Paraíba, em João Pessoa, 1 de Dezembro de 1958, 70º da Proclamação da República. Rein traman de
 
 PUBLICADO NO D.O. TESTA LATA oL Im 5 / 12 / 1958 Temalia Forges.
 

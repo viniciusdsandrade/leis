@@ -21,6 +21,6 @@ O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e
 
 Art. 1ª - Fica autorizado o Govêrno do Estado a abrir um crédito especial de @$ 30.000,00 (trinta m11 cruzeiros), destinado a auxiliar à 3ª Semana de Estudos da Juventude Independente Católica Feminina (JICF), a realizar-se nesta Capital, de 4 a 8 de fevereiro de 1956.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de dezembro de 1955, 678 da Proclamação da República.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de dezembro de 1955, 678 da Proclamação da República.
 
 Publicado no DIÁRIO OFICIAL adsta data.

@@ -21,7 +21,7 @@ LEI N.° 4.380 , de 14 de de 19 82 maio Dá nova redação a dispositivos da lei
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - O artigo 9e e o parágrafo único do artigo 12 da Lei nº 4.043, de 12 de janeiro de 1979, passan a ter a seguinte redação: "Art. 99 - A Frogressão Funcional dos ocupantes de cargos do Grupo IAP-500 far-se-á, automaticamente, para os niveis II, III, IV e V, à nedida en que o funcionário for completando 0? (sete), 14 (quatorze), 21 (vinte e ur) e 28 (vinte e oito) anos de serviço pú blico, respectivamente." ạArt. 12 - ....... ........
+**Art. 1º** - O artigo 9e e o parágrafo único do artigo 12 da Lei nº 4.043, de 12 de janeiro de 1979, passan a ter a seguinte redação: "Art. 99 - A Frogressão Funcional dos ocupantes de cargos do Grupo IAP-500 far-se-á, automaticamente, para os niveis II, III, IV e V, à nedida en que o funcionário for completando 0? (sete), 14 (quatorze), 21 (vinte e ur) e 28 (vinte e oito) anos de serviço pú blico, respectivamente." ạArt. 12 - ....... ........
 
 **Parágrafo único** - A Ascenção Funcional dar-se-i tam bém para as classes TAF-501.2, TAT-501-3, TAF-501-4 e TAF-501-5, à me dida em que o funcionário for completando 07 (sete) 14 (quatorze), 21 (vinte e um) e 28 (vinte e oito) anos de serviço público, respectivamente."
 

@@ -25,9 +25,9 @@ O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta
 
 Art. lQ - Fica o Poder Executiv o autoriza do a criar uma Escola Estadua l de lQ Grau na Vila Retiro do Municíp io de Jacaraú .
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicaçao.
+Art. 2º - Esta Lei entra em vigor na data de sua publicaçao.
 
-Art. 3Q - Revogam -se as disposiç ões em contrár io.
+Art. 3º - Revogam -se as disposiç ões em contrár io.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA , em João Pessoa, 27 de julho de 1989; lOlQ da Proclama ção da Repúbli ca.
 

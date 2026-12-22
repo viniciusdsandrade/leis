@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 72, de 22 de novembro de 1985
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 r~
 
 LEI N9 72 DE 22 DE NOVEMBRO DE 1.98 5
@@ -27,9 +29,9 @@ Art. I9 - Atendendo ao que dispõem os Arts. 99, Inciso VI e 221 da Constituiç�
 
 **Art. 2°** - 0 Poder Executivo, por inicia tiva da Secretaria de Estado da Cultura, Esportes e Turismo, em con junto com o Conselho de Ecologia, da Secretaria de Estado da Indüs tria, Comércio, Ciência e Tecnologia, fixara por decreto,os padrões a que se refere o Art. I9 desta Lei.
 
-**Art. 39** - As ilhas existentes nos rios e lagoas deste Estado são consideradas de interesse turístico e eco lógico estadual.
+**Art. 3º** - As ilhas existentes nos rios e lagoas deste Estado são consideradas de interesse turístico e eco lógico estadual.
 
-**Art. 49** - 0 Governo do Estado, através de seus organismos, deve manter constante fiscalização e vigilância para o fiel cumprimento desta Lei.
+**Art. 4º** - 0 Governo do Estado, através de seus organismos, deve manter constante fiscalização e vigilância para o fiel cumprimento desta Lei.
 
 ^.. .J
 

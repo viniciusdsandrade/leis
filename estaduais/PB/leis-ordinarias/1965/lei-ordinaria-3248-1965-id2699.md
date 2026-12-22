@@ -37,6 +37,6 @@ PUBLICADO NO D. OFICIAL DESTA DATA / 1765
 
 **Art. 5º** - São excluídos dos benefícios da presente Lei, os militares que, em qualquer dos períodos de campanha que se refere o artigo 19, tenham interrompido o seu tempo de serviço por motivo de exclusão a bem da disciplina, por deserção ou a pedido e que, posteriormente hajam reingres - sado na Corporação e ainda os que tenham sido reformados a pedido ou ex-off cio a bem do serviço ou da disciplina.
 
-**Art. 69** - Esta Lei entrará em vigor na data de sua publica ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa , de 1965; ano 779 da Proclamação da República.
+**Art. 6º** - Esta Lei entrará em vigor na data de sua publica ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa , de 1965; ano 779 da Proclamação da República.
 
 tram odi

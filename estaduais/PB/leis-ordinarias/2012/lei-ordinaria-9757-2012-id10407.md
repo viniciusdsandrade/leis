@@ -39,9 +39,9 @@ III - portadores de tuberculose ativa, esclerose' múltipla, neoplasia maligna, 
 
 autoridade administrativa a que se encontra vinculado o processo, através de preenchimento de formulário próprio.
 
-**Art. 30** A prova da condição de atendimento prioritário poderá ser feita por qualquer documento hábil, como; Identidade Civil, Carteira Nacional de Habitação, Certidão de Nascimento, Certidão de Casamento, Carteira de Passe Livre do Idoso e outros correlatos.
+**Art. 3º** A prova da condição de atendimento prioritário poderá ser feita por qualquer documento hábil, como; Identidade Civil, Carteira Nacional de Habitação, Certidão de Nascimento, Certidão de Casamento, Carteira de Passe Livre do Idoso e outros correlatos.
 
-**Art. 40** Deverão ser destinados 10% (dez por cento) dos assentos disponíveis, nos locais de espera de atendimento ao público, para as pessoas mencionadas no art. 10 •
+**Art. 4º** Deverão ser destinados 10% (dez por cento) dos assentos disponíveis, nos locais de espera de atendimento ao público, para as pessoas mencionadas no art. 10 •
 
 **§ 10** Os assentos de que trata este artigo serão diferenciados dos demais através da cor verde.
 
@@ -53,7 +53,7 @@ autoridade administrativa a que se encontra vinculado o processo, através de pr
 
 **Art. 6** 0 A presente será fixada em local visível do público no interior do estabelecimento.
 
-**Art. 70** A administração pública deverá criar setor exclusivo de tramitação de processos para aqueles inseridos nos incisos I, n e III do art. 10 desta Lei.
+**Art. 7º** A administração pública deverá criar setor exclusivo de tramitação de processos para aqueles inseridos nos incisos I, n e III do art. 10 desta Lei.
 
 **Art. 8°** Revogam-se as disposições em contrário, inclusive a Lei nO 9.279 de 17 de dezembro de 2010.
 

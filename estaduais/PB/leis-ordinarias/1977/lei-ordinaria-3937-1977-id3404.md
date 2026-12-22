@@ -21,9 +21,9 @@ LEI N.° 3.937 , de 22 de de 19 77 novembro Cria à Fundo de Desenvol vimento Ag
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Podar Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica criado o Fundo de Desenvolvimento Agro pecuário do Estado da Paraíba - FUNDAGRO.
+**Art. 1º** - Fica criado o Fundo de Desenvolvimento Agro pecuário do Estado da Paraíba - FUNDAGRO.
 
-**Art. 29** - O FUNDAGRO tem como objetivo:
+**Art. 2º** - O FUNDAGRO tem como objetivo:
 
 I - Custear a realização de pesquisas, estudos e pro jetos componentes da política de ação do sistema de desenvolvimento agropecuário do Estado;
 
@@ -35,7 +35,7 @@ IV - Desenvolver e apoiar atividades de Organização Rural;
 
 V - Promover a formação e o treinamento de recursos humanos necessários ao desenvolvimento do setor agropecuário.
 
-**Art. 38** - Constituem recursos do FUNDAGRO:
+**Art. 3º** - Constituem recursos do FUNDAGRO:
 
 I - Crédito consignado no Orçamento Geral do Estado e em leis específicas;
 
@@ -57,17 +57,17 @@ VI - Juros e comissões de operações realizadas com seus recursos;
 
 VII - Outros recursos a ele destinados.
 
-**Art. 49** - A SECRETARIA DA AGRICULTURA E ABASTECIMENTO- -SAA será o Órgão gestor e controlador dos recursos do FUNDAGRO. Parágrafo Unico - Os recursos mencionados neste artigo serão depositados no Banco do Estado da Paraiba S/A (BEP), e consti tuirão uma subconta do Fundo de Desenvolvimento do Estado.
+**Art. 4º** - A SECRETARIA DA AGRICULTURA E ABASTECIMENTO- -SAA será o Órgão gestor e controlador dos recursos do FUNDAGRO. Parágrafo Unico - Os recursos mencionados neste artigo serão depositados no Banco do Estado da Paraiba S/A (BEP), e consti tuirão uma subconta do Fundo de Desenvolvimento do Estado.
 
-**Art. 58** - Quando os recursos do FUNDAGRO se destinarem a realização de financiamentos, reembolsáveis pelo mutuário, terão como agente financeiro o Banco do Estado da Paraíba S/A.
+**Art. 5º** - Quando os recursos do FUNDAGRO se destinarem a realização de financiamentos, reembolsáveis pelo mutuário, terão como agente financeiro o Banco do Estado da Paraíba S/A.
 
-**Art. 69** - Correrão por conta do FUNDAGRO, as despesas com a sua administração e operação, inclusive para pagamento de ser viços de terceiros, juros, comissões, amortizações e outras despe - sas decorrentes de trabalhos ou créditos para a consecução de seus objetivos.
+**Art. 6º** - Correrão por conta do FUNDAGRO, as despesas com a sua administração e operação, inclusive para pagamento de ser viços de terceiros, juros, comissões, amortizações e outras despe - sas decorrentes de trabalhos ou créditos para a consecução de seus objetivos.
 
-**Art. 78** - As operações de financiamento com recursos do FUNDAGRO terão taxas de juros propostas pela SAA, respeitados os limites determinados pelos órgãos financeiros competentes.
+**Art. 7º** - As operações de financiamento com recursos do FUNDAGRO terão taxas de juros propostas pela SAA, respeitados os limites determinados pelos órgãos financeiros competentes.
 
-**Art. 89** - Qualquer alteração quanto às normas de opera ção e funcionamento do FUNDAGRO, serão tomadas após ouvir o CDE respeito do assunto.
+**Art. 8º** - Qualquer alteração quanto às normas de opera ção e funcionamento do FUNDAGRO, serão tomadas após ouvir o CDE respeito do assunto.
 
-**Art. 99** - A liberação de recursos vinculados ao FUNDAGRO, dependerá da aprovação de planos de aplicação pelo CDE, que deverão ser apresentados antes do início do exercício financeiros a que se refiram.
+**Art. 9º** - A liberação de recursos vinculados ao FUNDAGRO, dependerá da aprovação de planos de aplicação pelo CDE, que deverão ser apresentados antes do início do exercício financeiros a que se refiram.
 
 **Art. 10** - o balanço, o relatório financeiro e o parecer da Unidade de Controle Interno do FUNDAGRO, serão remetidos ao Tribu
 

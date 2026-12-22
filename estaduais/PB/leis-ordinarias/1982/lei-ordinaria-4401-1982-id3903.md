@@ -21,8 +21,8 @@ LEI N.° 4,401 , de 02 de Junho de 19 82 Denomina de Prefeito Agenor Rique Ferre
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica denominado de Prefeito Agenor Rique Ferreira, o Conjunto Habitacional récem-construido pela CEHAP na cidade de São Mamede.
+**Art. 1º** - Fica denominado de Prefeito Agenor Rique Ferreira, o Conjunto Habitacional récem-construido pela CEHAP na cidade de São Mamede.
 
-**Art. 22** - Esta Lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 02 de junho de 1982; 942 da Proclamação da República. ( Clóvis Bezerra Cavalcanti ) GOVERNADOR avarro ) ( Geraldo Amorim SECRETARIO DE HABERAÇÃO E SANÇAMENTO
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 02 de junho de 1982; 942 da Proclamação da República. ( Clóvis Bezerra Cavalcanti ) GOVERNADOR avarro ) ( Geraldo Amorim SECRETARIO DE HABERAÇÃO E SANÇAMENTO
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em fO 1 funho / 1982 sillais

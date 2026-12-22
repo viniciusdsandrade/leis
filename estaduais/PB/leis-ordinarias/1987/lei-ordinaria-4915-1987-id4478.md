@@ -21,7 +21,7 @@ LEI N.° 4.915 , de 18 de de 1987 maio Reajusta vencimentos, salários, gratific
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - São reajustados os níveis de retribuição dos servidores do Poder Legislativo - Ativos e inativos, de conior midade com os critérios desta Lei (valores mensais fixados em seus
+**Art. 1º** - São reajustados os níveis de retribuição dos servidores do Poder Legislativo - Ativos e inativos, de conior midade com os critérios desta Lei (valores mensais fixados em seus
 
 Anexos), obedecendo a seguinte especificação:
 
@@ -49,9 +49,9 @@ IX - vencimento do Grupo Serviços Auxiliares Especiais (SAE) - (Anexo IX);
 
 X - vencimento dos Integrantes Quadro Especial (QE) - (Anexo X). Parágrafo Unico - Os proventos dos funcioná rios inativos, ficam reajustados em 72,8% (setenta e dois, oito) por cento.
 
-**Art. 29** - É fixado em Cz$ 28,00 (vinte e oito cruzados), o valor de cada "quota" do Auxílio-Família.
+**Art. 2º** - É fixado em Cz$ 28,00 (vinte e oito cruzados), o valor de cada "quota" do Auxílio-Família.
 
-**Art. 39** - Os cargos constantes na Lei nº4.836, de 10.07.86 (Anexos III e IX), do Grupo Atividades de Nível Médio , Símbolo PL-NM-200 e Grupo Serviços Auxiliares, Símbolo PL-GSA-104 , passam a integrar o Grupo Serviços Técnicos Auxiliares, Simbolo PL-STA-900, com os valores constantes do Anexo V.
+**Art. 3º** - Os cargos constantes na Lei nº4.836, de 10.07.86 (Anexos III e IX), do Grupo Atividades de Nível Médio , Símbolo PL-NM-200 e Grupo Serviços Auxiliares, Símbolo PL-GSA-104 , passam a integrar o Grupo Serviços Técnicos Auxiliares, Simbolo PL-STA-900, com os valores constantes do Anexo V.
 
 **Art. 49** - É fixado em Cz$ 1.642,00 (hum mil seiscentos e quarenta e dois cruzados) o piso salarial minimo dos servidores da Assembléia Legislativa.
 

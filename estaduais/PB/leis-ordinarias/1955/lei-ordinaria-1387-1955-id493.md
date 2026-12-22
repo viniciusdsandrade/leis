@@ -21,7 +21,7 @@ LEI N. 1.387, de 19 de de 1955 dezembro Cria e extingue cargo no Quadro do Pesso
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica extinto o cargo de Diretor de Expediente e Contabilidade, Padrão "P", do Quadro do Pessoal do Gabinete Civil do Governador e criado o de Diretor de Secreta - ria, Padrão "", isolado de provimento efetivo, lotado no mesmo quadro.
+**Art. 1º** - Fica extinto o cargo de Diretor de Expediente e Contabilidade, Padrão "P", do Quadro do Pessoal do Gabinete Civil do Governador e criado o de Diretor de Secreta - ria, Padrão "", isolado de provimento efetivo, lotado no mesmo quadro.
 
 **Parágrafo único** - O atual titular do cargo 9 ra extinto passará automàticamente a ocupar o cargo criado neste artigo, devendo ser feita a apostila de seu título, dentro do prazo de trinta (30) dias, no Departamento do Serviço Público.
 

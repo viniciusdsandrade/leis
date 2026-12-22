@@ -27,11 +27,11 @@ Cria o Sistema Estadual de Segurança PÚ blica, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica criado o Sistema Estadual de Segurança PÚ - blica, competindo-lhe planejar, coordenar, supervisionar e executar a política de Segurança do Estado da Paralba.
+**Art. 1º** - Fica criado o Sistema Estadual de Segurança PÚ - blica, competindo-lhe planejar, coordenar, supervisionar e executar a política de Segurança do Estado da Paralba.
 
-**Art. 29** - o Sistema de que trata o artigo anterior, respo!!\_ sável pela execução harmônica da Política de Segurança, é subordinado a autoridade suprema do Governador do Estado e dirigido pelo Secretário da Segurança Pública.
+**Art. 2º** - o Sistema de que trata o artigo anterior, respo!!\_ sável pela execução harmônica da Política de Segurança, é subordinado a autoridade suprema do Governador do Estado e dirigido pelo Secretário da Segurança Pública.
 
-**Art. 39** - Integram o Sistema Estadual de Segurança Pública:
+**Art. 3º** - Integram o Sistema Estadual de Segurança Pública:
 
 I - Policia Militar;
 
@@ -39,11 +39,11 @@ II - Polícia Civil;
 
 III - Departamento Estadual de Trânsito.
 
-**Art. 49** - A Polícia Militar fica vinculada operacionalmente à Secretaria da Segurança Pública, com o objetivo de atender à orienta ção, ao planejamento e a execução da manutenção da ordem pública.
+**Art. 4º** - A Polícia Militar fica vinculada operacionalmente à Secretaria da Segurança Pública, com o objetivo de atender à orienta ção, ao planejamento e a execução da manutenção da ordem pública.
 
-**Art. 59** - Fica criada na estrutura da Secretaria da Segu - rança Pública, a Superintendência Geral da Polícia Civil para a execução das funções de policia judiciária e a apuração das infrações penais, exce to as militares.
+**Art. 5º** - Fica criada na estrutura da Secretaria da Segu - rança Pública, a Superintendência Geral da Polícia Civil para a execução das funções de policia judiciária e a apuração das infrações penais, exce to as militares.
 
-**Art. 69** - ~ criado no Serviço Civil da Administração Direta do Poder Executivo o cargo de Superintendente Geral da Polícia Civil, Símbolo SE-2, o qual será exercido, privativamente, por Delegado de Polícia fi
+**Art. 6º** - ~ criado no Serviço Civil da Administração Direta do Poder Executivo o cargo de Superintendente Geral da Polícia Civil, Símbolo SE-2, o qual será exercido, privativamente, por Delegado de Polícia fi
 
 -- -- -· ·- -· -- -- PUBLICADO NO D. OFICIAL D~.STA DA TA
 

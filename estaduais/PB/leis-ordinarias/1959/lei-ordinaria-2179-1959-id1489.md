@@ -21,7 +21,7 @@ LEI N.° 2.179 DE 22 DE OUTUBRO Autoriza o Governo de catado a elevar a penaso d
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Governo do Estado autorizado a elevar para d 1.000,00 (hum mil cruzeiros) nensais, a pensão concedida a De Ceoilla Pimentel de Castro, viúva do ex-fumoioni rio Inácio Firaino de Castro.
+**Art. 1º** - Fica o Governo do Estado autorizado a elevar para d 1.000,00 (hum mil cruzeiros) nensais, a pensão concedida a De Ceoilla Pimentel de Castro, viúva do ex-fumoioni rio Inácio Firaino de Castro.
 
 **Art. 29** - Pica, igualmente, o Govôrno do Bete do autorizado a abrir o crédito especial de ($ 5.400,00 (olnos nil e quatrocentos cruzeiros) para correr às despesas desta lal, no corrente exarefcio.
 

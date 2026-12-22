@@ -29,7 +29,7 @@ Obriga a instalação de saídas de emergência em casas de festas e similares n
 
 o PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos tennos do § 30 c/c o § 70 do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-**Art. 10** Ficam todos os estabelecimentos destinados à realização de festas, bailes, shows e eventos de qualquer porte em recinto fechado, inclusive os destinados ao público infantil, obrigados a implantarem saídas de emergência em suas instalações para garantir a devida segurança do público presente.
+**Art. 1º** Ficam todos os estabelecimentos destinados à realização de festas, bailes, shows e eventos de qualquer porte em recinto fechado, inclusive os destinados ao público infantil, obrigados a implantarem saídas de emergência em suas instalações para garantir a devida segurança do público presente.
 
 Parágrafo único, A presente obrigação também se aplica a qualquer salão ou local semelhante destinado à concentração de pessoas em eventos, ainda que a título gratuito e sem caráter comercial, inclusive aos salões de condomínios particulares ou pertencentes a clubes ou outras associações que reúna grande público.
 

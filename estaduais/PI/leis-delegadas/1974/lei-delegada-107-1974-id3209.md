@@ -21,21 +21,21 @@ Lei n. 107 de 99 de ferreiade 1974 Fixa vencimentos de Secretarios de
 
 \*xxxxxxxxxix xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.
 
-**Art. 19** - É fixado em Cr$ 2.000,00 (dois mil cruzeiros) o vencimento mensal dos Secretârios de Estado, ficando-lhes assegurada, mensalmente, grati
+**Art. 1º** - É fixado em Cr$ 2.000,00 (dois mil cruzeiros) o vencimento mensal dos Secretârios de Estado, ficando-lhes assegurada, mensalmente, grati
 
-**Art. 29** - É vedado acumular a gratificação de representação de
+**Art. 2º** - É vedado acumular a gratificação de representação de
 
-**Art. 39** - Em nenhum caso o servidor público estadual em atividade, in
+**Art. 3º** - Em nenhum caso o servidor público estadual em atividade, in
 
 Loi jes de 19 de finando 1924 Fixa vencimentos de Secretários de
 
 EXxxxxxxxXxxxxxxxxxxxxxx xxxxxxxxxxxxxxxxxxxx
 
-**Art. 19** - É fixado em Cr$ 2.000,00 (dois mil cruzeiros) o vencimento mensal dos Secretários de Estado, ficando-lhes assegurada, mensalmente, grati
+**Art. 1º** - É fixado em Cr$ 2.000,00 (dois mil cruzeiros) o vencimento mensal dos Secretários de Estado, ficando-lhes assegurada, mensalmente, grati
 
-**Art. 29** - É vedado acumular a gratificação de representação de
+**Art. 2º** - É vedado acumular a gratificação de representação de
 
-**Art. 39** - Em nenhum caso o servidor público estadual em atividade, in
+**Art. 3º** - Em nenhum caso o servidor público estadual em atividade, in
 
 Delegacen
 
@@ -43,23 +43,23 @@ Lei n. 107 de 99 de ferreiade 1974 Fixa vencimentos de Secretarios de
 
 \*xxxxxxxxxix xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.
 
-**Art. 19** - É fixado em Cr$ 2.000,00 (dois mil cruzeiros) o vencimento mensal dos Secretârios de Estado, ficando-lhes assegurada, mensalmente, grati
+**Art. 1º** - É fixado em Cr$ 2.000,00 (dois mil cruzeiros) o vencimento mensal dos Secretârios de Estado, ficando-lhes assegurada, mensalmente, grati
 
-**Art. 29** - É vedado acumular a gratificação de representação de
+**Art. 2º** - É vedado acumular a gratificação de representação de
 
-**Art. 39** - Em nenhum caso o servidor público estadual em atividade, in
+**Art. 3º** - Em nenhum caso o servidor público estadual em atividade, in
 
-**Art. 49** - O vencimento mensal dos dirigentes de órgãos diretamente - subordinados ao Governador, será de Cr$ 1.000,00 (hum mil cruzeiros), cabendo lhes, mensalmente, gratificação de representação de Cr$ 3.000,00 (três mil cruzeiros).
+**Art. 4º** - O vencimento mensal dos dirigentes de órgãos diretamente - subordinados ao Governador, será de Cr$ 1.000,00 (hum mil cruzeiros), cabendo lhes, mensalmente, gratificação de representação de Cr$ 3.000,00 (três mil cruzeiros).
 
-**Art. 59** - É fixado em Cr$ 1.000,00 (hum mil cruzeiros) o vencimento' mensal de Diretor do Escritório de Representação do Governo do Estado do Pi auí em Brasilia-DF, cabendo-lhe gratificação de representação mensal de Cr$ 3.000,00 (três mil cruzeiros).
+**Art. 5º** - É fixado em Cr$ 1.000,00 (hum mil cruzeiros) o vencimento' mensal de Diretor do Escritório de Representação do Governo do Estado do Pi auí em Brasilia-DF, cabendo-lhe gratificação de representação mensal de Cr$ 3.000,00 (três mil cruzeiros).
 
-**Art. 69** - O Diretor do Escritôrio de Representação do Governo do Es tado do Piauí na Guanabara terá vencimento mensal de Cr$ 1.000,00 (hum mil cru zeiros) e gratificação de representação de Cr$ 3.000,00 (três mil cruzeiros).
+**Art. 6º** - O Diretor do Escritôrio de Representação do Governo do Es tado do Piauí na Guanabara terá vencimento mensal de Cr$ 1.000,00 (hum mil cru zeiros) e gratificação de representação de Cr$ 3.000,00 (três mil cruzeiros).
 
-**Art. 79** - O Diretor-Substituto do ERGOPI-GB terá vencimento mensal - de Cr$ 800,00 (oitocentos cruzeiros) e gratificação de representação de Cr$ 2.500,00 (dois mil e quinhentos cruzeiros).
+**Art. 7º** - O Diretor-Substituto do ERGOPI-GB terá vencimento mensal - de Cr$ 800,00 (oitocentos cruzeiros) e gratificação de representação de Cr$ 2.500,00 (dois mil e quinhentos cruzeiros).
 
-**Art. 89** - O Diretor do Escritôrio de Representação do Governo do Es tado do Piaui em Recife-Pe terã vencimento mensal de Cr$ 800,00 (oitocentos cruzeiros) e gratificação de representação de Cr$ 2.000,00 (dois mil cruzeiros).
+**Art. 8º** - O Diretor do Escritôrio de Representação do Governo do Es tado do Piaui em Recife-Pe terã vencimento mensal de Cr$ 800,00 (oitocentos cruzeiros) e gratificação de representação de Cr$ 2.000,00 (dois mil cruzeiros).
 
-**Art. 99** - O Diretor Substituto do Ergopi-Recife terá vencimento men
+**Art. 9º** - O Diretor Substituto do Ergopi-Recife terá vencimento men
 
 sal de Cr$ 800,00 (oitocentos cruzeiros) e gratificação de Cr$ 1.500,00 (hum mil e quinhentos cruzeiros).
 

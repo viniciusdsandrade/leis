@@ -51,7 +51,7 @@ b) cadeia publica, que ofereça satisfatórias condi ções de higiene e seguran
 
 - 3 - TIFULO II CAPIZULO • ONICO Dos óriños do Poder Judiciário
 
-**Art. 62** - São órgãos do Poder Judicifrio:
+**Art. 6º** - São órgãos do Poder Judicifrio:
 
 a) Tribunal de Justiça;
 

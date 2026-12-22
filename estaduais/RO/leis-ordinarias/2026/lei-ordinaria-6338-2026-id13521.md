@@ -19,7 +19,7 @@ Smael crispin, Jean men Autor donça, Alex Redano, clardia de le DO ALEN° 45 de
 
 LEI N° 6.338, DE 10 DE MARÇO DE 2026. Proíbe, no estado de Rondônia, a reconstituição do leite em pó e outros derivados quando de origem importada e dá outras providências. O PRESISDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos do § 7º do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 19** Fica proibida, no estado de Rondônia, quando de origem importada e quando o produto resultante for destinado ao consumo alimentar, a reconstituição por indústrias, laticínios e qualquer pessoa jurídica, dos seguintes produtos: 1 - leite em pó;
+**Art. 1º** Fica proibida, no estado de Rondônia, quando de origem importada e quando o produto resultante for destinado ao consumo alimentar, a reconstituição por indústrias, laticínios e qualquer pessoa jurídica, dos seguintes produtos: 1 - leite em pó;
 
 II - composto lácteo em pó;
 

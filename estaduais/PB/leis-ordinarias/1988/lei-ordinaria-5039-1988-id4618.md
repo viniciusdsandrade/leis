@@ -21,11 +21,11 @@ LEI N.° , de 21 de 19 88 5.039 de JUNHO Reconhece de Utilidade Pública o Clube
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 19** - Fica reconhecida de Utilidade Pública o Clube das Mães "INÁCIA BULCÃO AIRES, com sede e fôro na cidade de São João do Cariri, Estado da Paraíba.
+**Art. 1º** - Fica reconhecida de Utilidade Pública o Clube das Mães "INÁCIA BULCÃO AIRES, com sede e fôro na cidade de São João do Cariri, Estado da Paraíba.
 
-**Art. 28** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 39** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa,
+**Art. 3º** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa,
 
 de 1988; 100° da Proclamação da República. de Junho Ja TARCISIO DE MIRANDA BURITY GOVERNADOR Waldyr Lira dos Santos Lima Secretário da Justic Solon Henriques de Sã' e Benevides secretario Chefe do Cabinete Civil
 

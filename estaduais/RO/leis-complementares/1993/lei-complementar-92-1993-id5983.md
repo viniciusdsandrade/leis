@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 92, de 03 de novembro de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA Gabinete do Governador
 
 LEI COMPLEMENTAR NQ 92 DE 03 DE NOVEMBRO DE 1993.
@@ -21,11 +23,11 @@ Dispõe sobre o Plano de Carreiras, Cargos e Salários dos Servidores do Poder J
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei Complementar: CAPITULO I Das Disposições Preliminares
 
-Art. 1Q - Fica instituído, nos termos da presente Lei Complementar, o Plano de Carreiras, Cargos e Sala rios dos Servidores do Quadro de Pessoal do Poder Judiciário do Estado de Rondônia, que observará os princípios constitucionais pertinentes, os do Regime Jurídico Único, bem como a qualifica ção profissional e o desempenho funcional.
+Art. 1º - Fica instituído, nos termos da presente Lei Complementar, o Plano de Carreiras, Cargos e Sala rios dos Servidores do Quadro de Pessoal do Poder Judiciário do Estado de Rondônia, que observará os princípios constitucionais pertinentes, os do Regime Jurídico Único, bem como a qualifica ção profissional e o desempenho funcional.
 
 **Parágrafo único** - Os servidores incluí\_ dos no Plano de Carreiras, Cargos e Salários ficarão sujeitos ao Regime Jurídico dos Servidores Públicos Civis do Estado de Rondônia, a que se refere a Lei Complementar n° 68, de 09 de dezembro de 1992.
 
-Art. 2Q - O presente Plano visa prover os Órgãos do Poder Judiciário de uma estrutura organizacional,con siderando os seguintes princípios:
+Art. 2º - O presente Plano visa prover os Órgãos do Poder Judiciário de uma estrutura organizacional,con siderando os seguintes princípios:
 
 I - desempenho das respectivas funções pelos servidores de forma ampla e abrangente;
 

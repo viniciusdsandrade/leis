@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 33033303/1992 
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/26353"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20270.pdf"
 sha256_fonte: "4cc140ba439679776bb24dd347a62c57a67a5242409d80c636d3e3fe7985a25b"
-sha256_texto: "369bdee4038bafae1f48f4c3af907574504b0461d1a636c59bde2afa309a4336"
+sha256_texto: "8ad96c6442c57dfa1e9b8c52ca6df4856a6eb322760d1601c559b49264a62e9b"
 baixado_em: "2026-12-22"
 ---
 
@@ -42,9 +42,9 @@ CAMARA MUNICIPAL DE PORTO ALEGRE AV. LOUREIRO DA SILVA, 255 - FONE ·28·6055 RI
 
 o boxe de estacionamento em edificio residencial vinculado economia que ja paga esta taxa.
 
-**Art. 49** - Esta Lei Complementar entra em na data de sua publicação.
+**Art. 4º** - Esta Lei Complementar entra em na data de sua publicação.
 
-**Art. 52** - Revogam-se as disposições em contrário, ressalvando-se a plena vigência dos direitos assegurados aos contribuintes pela Lei Complementar n2 260, de 11 de dezembro de 1991.
+**Art. 5º** - Revogam-se as disposições em contrário, ressalvando-se a plena vigência dos direitos assegurados aos contribuintes pela Lei Complementar n2 260, de 11 de dezembro de 1991.
 
 Gabinete da Presidência da Câmara Municipal de Porto Alegre, 20 de fevereiro de 1992.
 

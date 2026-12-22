@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica o Govêrno do Ustado autorizado a abrir o crédito especial até Cf) 500.000,00 (quinhentos mil cru zeiros), destinado à construção de um prédio para o Posto Médi co, no município de Antenor Navarro.
 
-**Art. 22** - O crédito a que se refere o artigo an terior, terá vigência em dois exercícios financeiros.
+**Art. 2º** - O crédito a que se refere o artigo an terior, terá vigência em dois exercícios financeiros.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno de Estado da Paraíba, em João Pessoa, 25 de Agosto de 1962; 748 da Proclamação da República.
 

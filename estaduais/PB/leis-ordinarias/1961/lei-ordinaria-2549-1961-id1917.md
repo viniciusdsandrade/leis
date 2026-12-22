@@ -23,4 +23,4 @@ O Governador do Estado da Paraíba: faço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - Fica autorizado o Govêrno do Estado a abrir o crédito necessário ao cumprimento desta Lei.
 
-**Art. 38** - Esta Lei entrará en vigor na data de sua publica ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2º da Proclamação da República. 8 de Novembro de 1961;
+**Art. 3º** - Esta Lei entrará en vigor na data de sua publica ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2º da Proclamação da República. 8 de Novembro de 1961;

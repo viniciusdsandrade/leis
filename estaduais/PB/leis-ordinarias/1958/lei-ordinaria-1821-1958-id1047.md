@@ -21,7 +21,7 @@ LEI N. 1.821, de 25 de fevereiro de 1958 Autoriza o Poder Executi vo a contrair 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executivò autorizado a contrairem préstimo, com qualquer estabelecimento de crédito, até o montante de @$ 6.200.000,00 (seis milhões e duzentos mil cruzeiros), destinado à ampliação do serviço de abastecimento dágua da Capital.
+**Art. 1º** - Fica o Poder Executivò autorizado a contrairem préstimo, com qualquer estabelecimento de crédito, até o montante de @$ 6.200.000,00 (seis milhões e duzentos mil cruzeiros), destinado à ampliação do serviço de abastecimento dágua da Capital.
 
 **Art. 2°** - A presente lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 25 de fevereiro de 1958, 709 da Proclamação da República. antune le
 

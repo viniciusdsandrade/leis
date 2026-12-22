@@ -19,13 +19,13 @@ DO ESTADO DE RONDÔNIA GOVERNADORIA ON INT DE 1992. 86E OE ABRIL Autoriza o Pode
 
 O GOVERNADOR DO ESTADO DE RONDONIA , faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 
-**Art. 19** - Fica o Poder Executivo au torizado a, em nome do Estado, firmar acordo de parcelamento de dí vida para com o Instituto Nacional de Seguro Social-INSS, na forma do art. 58 da Lei nº 8.212, de 24 de julho de 1991.
+**Art. 1º** - Fica o Poder Executivo au torizado a, em nome do Estado, firmar acordo de parcelamento de dí vida para com o Instituto Nacional de Seguro Social-INSS, na forma do art. 58 da Lei nº 8.212, de 24 de julho de 1991.
 
 **Art. 2º** - Para o pagamento de presta ções do principal e de seus acessórios, e de contribuições normais, fica o Poder Executivo autorizado a utilizar, vincular e permitir a retenção de parcelas do Fundo de Participação dos Estados-FPE.
 
-**Art. 39** - O Poder Executivo consigna rá nos orçamentos anual e plurianual do Estado, dotações específicas para o pagamento de contribuições normais e para a amortização do principal e acessórios resultantes do cumprimento desta Lei.
+**Art. 3º** - O Poder Executivo consigna rá nos orçamentos anual e plurianual do Estado, dotações específicas para o pagamento de contribuições normais e para a amortização do principal e acessórios resultantes do cumprimento desta Lei.
 
-**Art. 49** - Esta Lei entra em vigor na data de sua publicação. ft. 50 - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Ron de 1992, 1040 da República. donia, em 30 de abril OSWALDO PIANA FILHO Governador
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação. ft. 50 - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Ron de 1992, 1040 da República. donia, em 30 de abril OSWALDO PIANA FILHO Governador
 
 1º2522 do dia 301.041.92 Oficial Diário
 

@@ -19,6 +19,6 @@ baixado_em: 2026-10-15
 
 O Presidente da ASSEMBLEIA LEGISLATIVA faz saber que o Dod Legislativo decreta e promulga a seguinte resolução:
 
-**Art. 19** - Pica aprovada a Prestação de Contas da Nesa [páretora de Acsembiola Legislativa, referente se exercicia financeiro de 1983.
+**Art. 1º** - Pica aprovada a Prestação de Contas da Nesa [páretora de Acsembiola Legislativa, referente se exercicia financeiro de 1983.
 
 Art. 2t - Esta Resolação entreré en vigor a pertir de data de sus pablicação, revogados as disposições en contrérto. SALA DAS SRESÕES DA ASSPMRLSTA LOBISLATIVA ESTADUAL • en recetó, (7 de mato do 1981. SENEDETO DE LYRA Presidente Publicada no Secretoria de Assembiéla Legislativa Esta dual, en Haceló, (7 de neio de 1984, Ulavieta Sarmento vinto MARIETA SARMENTO PINTO Diretor Geral en exerciclo \*mes\*

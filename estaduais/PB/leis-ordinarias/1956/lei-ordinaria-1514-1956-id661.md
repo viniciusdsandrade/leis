@@ -27,12 +27,12 @@ O Governador do Estado da Paraíbar Faço saber que o Poder Legialativo decreta 
 
 **Art. 2º** - Nanham direito de restituigão asaia te aos que pagaran, antes desta lol, os impostos nela referidos.
 
-**Art. 30** - Ha isenção compreendida no art. 69 letra C, do lavro IV, do Códiro Fribatário do Batado, fican compreendidos os sítios de éres não excedente de vinte (20)hog taros, embora trabalhados pelo proprietário ou sua famfila, e a ajuda de três (3) assalariados no máximo, desde que o. tario não possua outro inóvol rural.
+**Art. 3º** - Ha isenção compreendida no art. 69 letra C, do lavro IV, do Códiro Fribatário do Batado, fican compreendidos os sítios de éres não excedente de vinte (20)hog taros, embora trabalhados pelo proprietário ou sua famfila, e a ajuda de três (3) assalariados no máximo, desde que o. tario não possua outro inóvol rural.
 
-**Art. 48** - As dívidas provenientes do imposto territorial inferiores a cem cruzeiros (@$ 100,00), só serão juizadas depois de um preso de tolerância de sessenta (60
+**Art. 4º** - As dívidas provenientes do imposto territorial inferiores a cem cruzeiros (@$ 100,00), só serão juizadas depois de um preso de tolerância de sessenta (60
 
 Publicada no DIÁRIO OFICIAL desta data. GABINETE CIVIL, 26-AGOSTO-1956. — SBCRETARIO DO GOVERNO
 
 - 2- durante o qual a repartição fiscal convocará o devedor para 11qui dação amigável, desdobrando o pagamento, inclusive multa de mora, em duas (2) prestações iguais.
 
-**Art. 59** - Revogam-se as disposições em contrário. Palácio do Govêrno do Bstado da Paraíba, em João Pessoa, 23 de agosto de 1956, 680 da Proclamação da República. Minis than
+**Art. 5º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Bstado da Paraíba, em João Pessoa, 23 de agosto de 1956, 680 da Proclamação da República. Minis than

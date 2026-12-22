@@ -21,13 +21,13 @@ LEI N. 1.818, de 7 de janeiro de 19 58 Reconhece de ut1l1dade pi blica o "'Exter
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de ut1lidade pública o "Exter nato Epitácio Pessoa", situado nesta Capital, à Av. Epitácio Pessoa, n° 504.
+**Art. 1º** - Fica reconhecida de ut1lidade pública o "Exter nato Epitácio Pessoa", situado nesta Capital, à Av. Epitácio Pessoa, n° 504.
 
 **Art. 2°** - VETADO.
 
 **Art. 3°** - VETADO.
 
-**Art. 42** - Esta Lei entrara em vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 7 de Janeiro de 1958, 700 da Proclamação da República. VETO PARCIAL
+**Art. 4º** - Esta Lei entrara em vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 7 de Janeiro de 1958, 700 da Proclamação da República. VETO PARCIAL
 
 PUBLICADA NO DIÁRIO OFICIAL DE 8-janeiro-1958.
 

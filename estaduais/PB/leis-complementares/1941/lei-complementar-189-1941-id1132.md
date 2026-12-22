@@ -35,11 +35,11 @@ rão de 7 ás 19 horas. ARI. 38 - Os encarregados de bombas, póstos, ou quaisqu
 
 ART. 4º - Nenhum automóvel particular poderá receber mais de 150 litros por mês, a menos que apresente ao pôsto, bomba, ou estabelecimento fornecedor, uma permissão assinada pelo agente de fiscalização local. § Unico - Estão isentos dessa limitação os automóveis de propriedade de médicos no exercício de sua profissão.
 
-ART. 50 - Será fornecido, pelo pôsto de fiscalização local, devidamente autenticado, un cartão de racionamento mensal, a cada proprietário de automóvel particular.
+ART. 5º - Será fornecido, pelo pôsto de fiscalização local, devidamente autenticado, un cartão de racionamento mensal, a cada proprietário de automóvel particular.
 
-ART. 60 - Qualquer fornecimento a automóveis particulares só poderá ser feito mediante apresentação do cartão de racionamento, onde será anotada a data de fornecimento, a assinatura da fir ma fornecedora e a quantidade fornecida.
+ART. 6º - Qualquer fornecimento a automóveis particulares só poderá ser feito mediante apresentação do cartão de racionamento, onde será anotada a data de fornecimento, a assinatura da fir ma fornecedora e a quantidade fornecida.
 
-ART. 78 - O presente decreto não implica em qualquer
+ART. 7º - O presente decreto não implica em qualquer
 
 Decreto-Lei n.
 
@@ -49,7 +49,7 @@ de 19
 
 \*estrição a consumo de alcool ou qualquer outro carburante nacional.
 
-ART. 82 - Tôdas as bombas e póstos de combustível, insta lados no Istado, receberão as presentes instruções, que deverão ser afixadas em lugar bem visível ao público.
+ART. 8º - Tôdas as bombas e póstos de combustível, insta lados no Istado, receberão as presentes instruções, que deverão ser afixadas em lugar bem visível ao público.
 
 ART. 92 - A não observância dessas instruções será passí vel de multa de duzentos mil réis (200$000), aplicável, pelo dôbro, no caso de reincidência. 1Rl. 10° - 4 fiscalização do disposto nêste Jecreto-lei ficará a cargo da Inspetoria do Tráfego e Prefeituras, respectivamente, na Capital e no Interior.
 

@@ -19,10 +19,10 @@ GOVERNO DA PARAIBA de 19 53. IF1 N. 955, de 12 de novembro Concede pensão a Eul
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 19** - Fica concedida a Fulina de Farias Ramos , viúva do servidor Heronides da Silva Ramos, uma pensão de valor 1- gual a diferença entre a importância da pensão deixada pelo extinto no l'ontepio, e a média dos vencimentos que percebia no último exercício.
+**Art. 1º** - Fica concedida a Fulina de Farias Ramos , viúva do servidor Heronides da Silva Ramos, uma pensão de valor 1- gual a diferença entre a importância da pensão deixada pelo extinto no l'ontepio, e a média dos vencimentos que percebia no último exercício.
 
 **Parágrafo único** - A referida pensão entrará em vi - gor a partir da data do faleci: ento do extinto.
 
-**Art. 22** - O Governador do Estado fica autorizado a abrir o crédito necessário à despesa da presente Lei. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 12 de novembro de 1953; 650 da Proclamação da República.
+**Art. 2º** - O Governador do Estado fica autorizado a abrir o crédito necessário à despesa da presente Lei. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 12 de novembro de 1953; 650 da Proclamação da República.
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVERNO, 14-Novembro-1953

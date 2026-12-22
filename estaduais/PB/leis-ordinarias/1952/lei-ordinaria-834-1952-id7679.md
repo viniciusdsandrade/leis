@@ -21,7 +21,7 @@ baixado_em: 2026-10-13
 
 **Art. 3º** - O empréstimo, referido no artigo 1º, será pago com o produto da arrecadação do Imposto de Indústria e Profis - são parte variável, recolhido, mensalmente, à Tesouraria da Prefei - tura que dará plenos poderes, mediante procuração bastante, à Caix a Económica Federal para recebê-lo.
 
-**Art. 49** - A importância adquirida com a negociação da operação de crédito, objeto da presente Lei, será aplicada, exclusivamente, na construção e aquisição de próprics públicos que possam constituir patrimônio municipal.
+**Art. 4º** - A importância adquirida com a negociação da operação de crédito, objeto da presente Lei, será aplicada, exclusivamente, na construção e aquisição de próprics públicos que possam constituir patrimônio municipal.
 
 **Art. 5º** - Esta Lei entrará em vigor a partir da sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes-
 

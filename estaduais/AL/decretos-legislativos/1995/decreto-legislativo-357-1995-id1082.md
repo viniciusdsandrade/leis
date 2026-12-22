@@ -21,6 +21,6 @@ DECRETO LEGISLATIVO N: 357 . de 19 95 de 12 de maio FICAM APROVADAS AS CONTAS DO
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga o seguinte Decreto Legislativo:
 
-**Art. 19** - Ficam aprovadas as Contas do Poder Executivo do Esta dó de Alagoas relativas ao Exércio de 1993.
+**Art. 1º** - Ficam aprovadas as Contas do Poder Executivo do Esta dó de Alagoas relativas ao Exércio de 1993.
 
-**Art. 29** - Este Decreto Legislativa entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSOES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALA- GOAS, em Maceió, 12 de maio de 1995. CESAR MALTA Presidente em Exercício PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 12 de maio de 1995, 166810 DE BARROS ILBERTO "GOMES" Dr . Diretor-Geral
+**Art. 2º** - Este Decreto Legislativa entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSOES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALA- GOAS, em Maceió, 12 de maio de 1995. CESAR MALTA Presidente em Exercício PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 12 de maio de 1995, 166810 DE BARROS ILBERTO "GOMES" Dr . Diretor-Geral

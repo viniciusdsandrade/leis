@@ -23,11 +23,11 @@ Reconhece de Utilidade Pública Estadual o CLUBE DO MENOR TRABALHADOR e dá outr
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica reconhecido de Utilidade Pública Estadual o CLUBE DO MENOR TRABALHADOR, com sede e foro na cidade de Pombal.
+**Art. 1º** - Fica reconhecido de Utilidade Pública Estadual o CLUBE DO MENOR TRABALHADOR, com sede e foro na cidade de Pombal.
 
-**Art. 22** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 32** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 29 de dezembro de 1994; 1062 da Proclamação da República.
 

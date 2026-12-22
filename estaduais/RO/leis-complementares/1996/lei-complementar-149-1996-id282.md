@@ -19,7 +19,7 @@ LEI COMPLEMENTAR N° 149 • DE 20 DE MAIO DE 1996. Institui, no âmbito do Sist
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei Complementar:
 
-**Art. 19** - Ficam instituidas, no âmbito do Sistema Público Estadual de Ensino, as Gratificações de Geren ciamento Escolar e de Secretaria Escolar.
+**Art. 1º** - Ficam instituidas, no âmbito do Sistema Público Estadual de Ensino, as Gratificações de Geren ciamento Escolar e de Secretaria Escolar.
 
 **Art. 2º** - A Gratificação de Gerenciamen to Escolar é devida ao Professor e ao Especialista em Educação de signado para função de Diretor ou Vice-Diretor Escolar.
 

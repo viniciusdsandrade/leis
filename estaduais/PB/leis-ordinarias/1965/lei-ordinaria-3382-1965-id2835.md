@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica o Poder Executivo autorizado a abrir créditos até ao máximo de @$ 600.000.000 (seiscentos milhões de cruzeiros), suplementares as dotações constantes da Lei n° 3.230, de 3 de dezembro de 1964, que orça a receita e fixa a despesa do Estado, para o corrente exercício financeiro.
 
-**Art. 28** - A presente Lei entra em vigor na data de sua publice ção, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 22 de dezembro de 1965.
+**Art. 2º** - A presente Lei entra em vigor na data de sua publice ção, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 22 de dezembro de 1965.
 
 PUBLICADO NO D. DESTA DATA Em24/ 12 / 1365

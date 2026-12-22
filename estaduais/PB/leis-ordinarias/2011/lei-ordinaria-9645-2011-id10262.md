@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica criado o Comitê Estadual da Reserva da Biosfera da Caatinga na Paraíba - CERBCAAT-PB, que tem por objetivo apoiar e coordenar a implantação da Reserva da Biosfera da Caatinga - RBCAAT neste Estado, priorizando a conservação da biodiversidade, o desenvolvimento sustentável e o conhecimento científico.
+**Art. 1º** Fica criado o Comitê Estadual da Reserva da Biosfera da Caatinga na Paraíba - CERBCAAT-PB, que tem por objetivo apoiar e coordenar a implantação da Reserva da Biosfera da Caatinga - RBCAAT neste Estado, priorizando a conservação da biodiversidade, o desenvolvimento sustentável e o conhecimento científico.
 
 **Parágrafo único** - O CERBCAAT - PB funcionará como órgão colegiado, vinculado ao Conselho Nacional da Reserva da Biosfera da Caatinga· CNRBCAAT.
 

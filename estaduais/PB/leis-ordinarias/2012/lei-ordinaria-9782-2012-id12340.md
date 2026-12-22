@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Ficam as instituições bancarias obrigadas a inserir mensagem educativa sobre os maleficios das drogas, nas telas dos caixas eletrônicos, no âmbito do Estado da Paraíba.
+**Art. 1º** Ficam as instituições bancarias obrigadas a inserir mensagem educativa sobre os maleficios das drogas, nas telas dos caixas eletrônicos, no âmbito do Estado da Paraíba.
 
 **Parágrafo único.** A mensagem educativa deverá ser mostrada no início da operação a ser realizada pelo cliente.
 
@@ -41,13 +41,13 @@ comprovante emitido pelos bancos lenha durabilidade exigida neste dispositivo.
 
 **Art. 3°** A fiscalização do cumprimento desta Lei e a aplicação das penalidades referidas no artigo anterior ficarão a cargo do órgão estadual de defesa do consumidor.
 
-**Art. 40** As agências bancarias referidas no art. 10 terão o prazo de 180 (cento e oitenta) dias para se adaptar às novas determinações, a contar da promulgação desta Lei.
+**Art. 4º** As agências bancarias referidas no art. 10 terão o prazo de 180 (cento e oitenta) dias para se adaptar às novas determinações, a contar da promulgação desta Lei.
 
-**Art. 50** As despesas decorrentes da execução desta
+**Art. 5º** As despesas decorrentes da execução desta
 
 Lei correrão à conta de dotações orçamentárias próprias.
 
-**Art. 60** Esta Lei entra em vigor na data de sua publicação.
+**Art. 6º** Esta Lei entra em vigor na data de sua publicação.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 08 de junho , de 2012; 1240 da Proclamação da Ryp~blica. "
 

@@ -21,9 +21,9 @@ LEI N. 2.818 fevereiro Autoriza o Govêrno do Estado a elevar para 0$3.000,00 me
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Govêrno do Estado autorizado a elevar de G$339,60 (trezentos e trinta e nove cruzeiros e ses venta centavos) para ($3.000,00(três mil cruzeiros) mensais a pensao de D. Maria Alves Diniz, viúva do ex-sargento Agrega do da Polícia Militar do Estado, José de Arruda Paiva.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a elevar de G$339,60 (trezentos e trinta e nove cruzeiros e ses venta centavos) para ($3.000,00(três mil cruzeiros) mensais a pensao de D. Maria Alves Diniz, viúva do ex-sargento Agrega do da Polícia Militar do Estado, José de Arruda Paiva.
 
-**Art. 22** - Para ocorrer às despesas decorrentes do artigo anterior, fica igualmente, o Poder Executivo autori zado a abrir o crédito especial de G$6.000,00(seis mil cruzei ros) para o corrente exercício e de 0$36.000,00 (trinta e seis mil cruzeiros) para o exercício do próximo ano.
+**Art. 2º** - Para ocorrer às despesas decorrentes do artigo anterior, fica igualmente, o Poder Executivo autori zado a abrir o crédito especial de G$6.000,00(seis mil cruzei ros) para o corrente exercício e de 0$36.000,00 (trinta e seis mil cruzeiros) para o exercício do próximo ano.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicaçao, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 17 de fevereiro de 1962; 73ª de Proclamaçao da Repú blica. nr due
 

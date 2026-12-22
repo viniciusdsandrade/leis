@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica o Poder Executivo autorizado a abrir pela Secretaria da Agricultura, Indústria e Comércio, o crédito eg pecial de 0$ 900.000,00 (novecentos mil cruzeiros) destinado a com plementar os recursos orçamentários constantes da Verba 2, Consigna ção 8554, Sub-consignação 2.1.03, alínea "b" - Quota para o Servi go de Economia Rural - 0$ 100.000,00 (cem mil cruzeiros), tendo em vista os têrmos da Cláusula XII, do acôrdo celebrado, em raio do corrente ano, entre o Govêrno do Estado e a União, para delegação de atribuições referentes à execução da legislação e articulação dos estímulos ao movimento cooperativista, neste Estado.
 
-**Art. 28** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrpo do Estado da Paraíba, em Joao Pessoa, 25 de Agosto de 1962; 74º da Proclámação da Repúblíca.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrpo do Estado da Paraíba, em Joao Pessoa, 25 de Agosto de 1962; 74º da Proclámação da Repúblíca.
 
 PUBLICADO NO D. OFICIAL DESTA DATA

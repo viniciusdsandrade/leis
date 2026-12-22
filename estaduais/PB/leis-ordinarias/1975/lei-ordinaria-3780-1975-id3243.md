@@ -21,7 +21,7 @@ LEI N.° 3.780 junho , de 13 de de 19 75 Heconhece de utilidade pública e dá o
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - fica reconhecida de utilidade pública a #SCOLA FAONIAL diGieno COAjÃO, entidade mantida pela Paróquia de sao Francisco, da cidade de Campina Grande.
+**Art. 1º** - fica reconhecida de utilidade pública a #SCOLA FAONIAL diGieno COAjÃO, entidade mantida pela Paróquia de sao Francisco, da cidade de Campina Grande.
 
 **Art. 2°** - Hevogaaas as disposições em contrário, es ta lei entrara en vigor na data de sua publicação. Palácio do Govorno do estado da Parafba, em João ressoa, 13 de de 1972; 878 da Froclamação da nepúbli- junho ca• Dan Beb
 

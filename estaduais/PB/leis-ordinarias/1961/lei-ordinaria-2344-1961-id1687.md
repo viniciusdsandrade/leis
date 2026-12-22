@@ -19,7 +19,7 @@ LEI N. 2.344 de 23 de Setembro de 19 61 Autoriza doação de prédio à Sociedad
 
 O Governador do Estado da Paraíba: Paço saber que o Poder Legislativo decrata e eu sencio no a seguinte Iei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a doar à Sociedade Artística Educadora de Conceição, o prédio da antiga Cadeia Pública daquela cidade, sita o rus Solon de Lucena n° 2, para instalação e funcionamento dos seus cursos práticos-pro fissionais.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a doar à Sociedade Artística Educadora de Conceição, o prédio da antiga Cadeia Pública daquela cidade, sita o rus Solon de Lucena n° 2, para instalação e funcionamento dos seus cursos práticos-pro fissionais.
 
 **Art. 2º** - Fica igualnente o Govêrno do Estado autoriza do a conceder um auxílio de 0$200.000,00 (âuzentos mil cruzeiros) à referida Sociedade Artística Educadora, pasável em dois (2) exercícios, destinado aos trabalhos de ampliação, restauração e ada tação do prédio citado no artigo anterior.
 
@@ -27,7 +27,7 @@ O Governador do Estado da Paraíba: Paço saber que o Poder Legislativo decrata 
 
 **Art. 4º** - O Govêrno do Estado, por intermédio da Secre taria de Educação e Cultura, abrirá o crédito necessário ao cum primento do art. 29, da presente Lei e exercerá completa fiscalização na aplicação do auxílio concedido.
 
-**Art. 58** - A presente Iei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Art. 5º** - A presente Iei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PUBLICADO NO L.C. DESTA DATA A Em 281/ 9/1961 NEP. em 1° - 10-61
 

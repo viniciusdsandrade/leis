@@ -23,8 +23,8 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo, decreta 
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a elevar para G$2.000,00(dois mil cruzeiros) mensais, a pensão concedida pela Lei n° 2.179, de 22 de outubro de 1959, a D. Cecilia Pimentel de Castro, viúva do ex-funcionário Inácio Fr mino de Castro.
 
-**Art. 28** - Fica, igualmente, autorizado o Chefe do Poder Executivo a abrir o crédito especial necessário ao atendimento da presente Lei.
+**Art. 2º** - Fica, igualmente, autorizado o Chefe do Poder Executivo a abrir o crédito especial necessário ao atendimento da presente Lei.
 
-**Art. 38** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 2 de i Janeiro de 1962; 73ª da Proolamação da República.
+**Art. 3º** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 2 de i Janeiro de 1962; 73ª da Proolamação da República.
 
 PUBLICADO NO D.O. PESTA PATA 13 //

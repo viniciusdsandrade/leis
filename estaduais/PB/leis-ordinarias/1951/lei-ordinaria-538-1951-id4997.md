@@ -21,8 +21,8 @@ LEI N. 538 de 5 de setembro de 19 51 Abre o crédito especial de ( 180.000,00, p
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 18** - Fica aberto, pela Secretaria das Finanças, o crédito especial de 0$ 180.000,00 (cento e oiten ta mil cruzeiros), para atender ao pagamento, referente ao exercício de 1950, do aumento de subvenção concedido ao Hos pital "Santa Isabel", desta Capital, pela Lei n° 380, de 8 de novembro de 1949.
+**Art. 1º** - Fica aberto, pela Secretaria das Finanças, o crédito especial de 0$ 180.000,00 (cento e oiten ta mil cruzeiros), para atender ao pagamento, referente ao exercício de 1950, do aumento de subvenção concedido ao Hos pital "Santa Isabel", desta Capital, pela Lei n° 380, de 8 de novembro de 1949.
 
-**Art. 22** - Revogam-se as disposições em con trario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 5 de setembro de 1 951; 630 da Proclamação da Republica.
+**Art. 2º** - Revogam-se as disposições em con trario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 5 de setembro de 1 951; 630 da Proclamação da Republica.
 
 Porcionda no DIÁRIO OFICIAL de 7 do corrente

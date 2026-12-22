@@ -19,10 +19,10 @@ GOVÊRNO DA PARAIBA El N.º2.509, de 24 de Outubro de 19 61• Autoriza o Govêr
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a guinte Iei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a conceder m auxílio de ($200.000,00(duzentos mil cruzeiros), à Vila Vi - atina Júlia Freire da Sociedade de São Vicente de Paulo, des- tai Vapital, para a aquisição de um carro fúnebre.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder m auxílio de ($200.000,00(duzentos mil cruzeiros), à Vila Vi - atina Júlia Freire da Sociedade de São Vicente de Paulo, des- tai Vapital, para a aquisição de um carro fúnebre.
 
-**Art. 22** - Para cumprimento ao que dispõe o artigo anteri I, é o Chefe do Executivo autorizado a abrir o crédito especial le igual importância.
+**Art. 2º** - Para cumprimento ao que dispõe o artigo anteri I, é o Chefe do Executivo autorizado a abrir o crédito especial le igual importância.
 
-**Art. 30** - Esta lei entrará em vigor na data de sua publi ção, revoga das as disposições em contrário. Palácì' o do Govêrno do Estado da Paraíba, em João Pessoa?4 , outubro de ' 1961; 72ª da Froclanação da República,
+**Art. 3º** - Esta lei entrará em vigor na data de sua publi ção, revoga das as disposições em contrário. Palácì' o do Govêrno do Estado da Paraíba, em João Pessoa?4 , outubro de ' 1961; 72ª da Froclanação da República,
 
 28. 10/1061

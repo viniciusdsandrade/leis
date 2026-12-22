@@ -27,7 +27,7 @@ Art. 2º- O bem imóvel de que trata o art.. 1° desta Lei, acha-se inscrito no 
 
 **Art. 3°** - A doação será efetuada sob a condição de ser o referido bem, utilizado exclusivamente para atender a necessidade eo interesse público, ficando revertido ao patrimônio do Estado, em caso de desvio da finalidade de sua utiliza çao .
 
-**Art. 49** - A Procuradoria Geral do Estado adotará as medidas necessárias ao cumprimento da presente Lei, no que se refere à transferência do respectivo imóvel perante os Cartórios competentes.
+**Art. 4º** - A Procuradoria Geral do Estado adotará as medidas necessárias ao cumprimento da presente Lei, no que se refere à transferência do respectivo imóvel perante os Cartórios competentes.
 
 **Art. 5°** - Esta Lei entra em vigor na data de sua publicação.
 

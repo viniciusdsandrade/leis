@@ -37,6 +37,6 @@ Publicada no DIÁRTO OFICIAL de 18 do corrente. GABINTE: CIVIL, 2-junho-1956 SEC
 
 **Art. 4º** - Os vencimentos estabelecidos nesta Lei serão pagos a partir da vigência da lei n° 1.430, de 10 de Fe vereiro de 1956, cujos dispositivos ficam revogados por esta lei.
 
-**Art. 50** - Fica o Poder Executivo autorizado, para atender às despesas decorrentes da execução desta lei, a g brir os créditos que se fizerem necessários, até o limite de 3 356.000,00 (trezentos e cinquenta e seis mil cruzeiros).
+**Art. 5º** - Fica o Poder Executivo autorizado, para atender às despesas decorrentes da execução desta lei, a g brir os créditos que se fizerem necessários, até o limite de 3 356.000,00 (trezentos e cinquenta e seis mil cruzeiros).
 
-**Art. 60** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraiha, em João Pessoa, 28 de junho de 1956, 688 da Proclamação da República. Haris Aibrius
+**Art. 6º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraiha, em João Pessoa, 28 de junho de 1956, 688 da Proclamação da República. Haris Aibrius

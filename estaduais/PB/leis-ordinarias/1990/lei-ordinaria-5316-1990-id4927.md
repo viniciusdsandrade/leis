@@ -23,21 +23,21 @@ Dispõe sobre a absorção , pela A3 ministração Direta do Poder Executivo, do
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a segltiqte Lei:
 
-**Art. 19** - Fica o Poder Executiv o autoriza do a promove r a absorção no Quadro Especial da Administração Direta ou nas Sociedades de Economia Mista do Estado,havendo demissão, dos atuais servidores do Sistema Financeiro PARAIBAN, respeitados os valores dos níveis de remuneração vigente s.
+**Art. 1º** - Fica o Poder Executiv o autoriza do a promove r a absorção no Quadro Especial da Administração Direta ou nas Sociedades de Economia Mista do Estado,havendo demissão, dos atuais servidores do Sistema Financeiro PARAIBAN, respeitados os valores dos níveis de remuneração vigente s.
 
-**Art. 29** - Fica o Poder Executiv o igualme nte autoriza do a conceder ajuda financeira mensal aos servidores do Sistema Financeiro PA RAIBAN, em função de necessidades imperiosas decorrentes do seu processo de liquidaç ão.
+**Art. 2º** - Fica o Poder Executiv o igualme nte autoriza do a conceder ajuda financeira mensal aos servidores do Sistema Financeiro PA RAIBAN, em função de necessidades imperiosas decorrentes do seu processo de liquidaç ão.
 
 **Parágrafo único** - O valor da ajuda financeira mensal prevista neste artigo não poderá ultrapassar o montante da remuneração peE cebida pelo servido r.
 
-**Art. 39** - Para atender despesas decorre ntes desta Lei e outras emergenciaisque venham a ser realizadas em função do processo de liquidação do Sistema Financeiro PARAIBAN, fica o Poder Executivo autoriza do a abrir, no corrente exercício, crédito Especial até o limite de Cr$ .. soo.000.000,00 (quinhentos milhões de cruzeiros), utilizando, para tanto,
+**Art. 3º** - Para atender despesas decorre ntes desta Lei e outras emergenciaisque venham a ser realizadas em função do processo de liquidação do Sistema Financeiro PARAIBAN, fica o Poder Executivo autoriza do a abrir, no corrente exercício, crédito Especial até o limite de Cr$ .. soo.000.000,00 (quinhentos milhões de cruzeiros), utilizando, para tanto,
 
 . OFICIAL JUILICADO NO D DFSTA DATA .,\_\_Q.~/-.!o j 19j(?\_ GOVERNADOR. G.\JINETE CIVIL DO
 
 remanejamento de dotações orçamentárias existentes.
 
-**Art. 49** - O chefe do Poder Executivo expedirá os atos necessários à objetivação das medidas previstas nesta Lei.
+**Art. 4º** - O chefe do Poder Executivo expedirá os atos necessários à objetivação das medidas previstas nesta Lei.
 
-**Art. 59** - Revogadas as disposições em contrá - rio, esta Lei entra em vigor na data de sua publicação.
+**Art. 5º** - Revogadas as disposições em contrá - rio, esta Lei entra em vigor na data de sua publicação.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 02 de outubro de 1990; 1029 da Proclamação da Re pública.
 

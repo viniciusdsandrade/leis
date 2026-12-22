@@ -15,9 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-**Art. 19** - São fixados em 549 (quinhentos e quarenta e nove)
+**Art. 1º** - São fixados em 549 (quinhentos e quarenta e nove)
 
-**Art. 22** ÷ Revogadas as disposições em contrário, a presente Lei -
+**Art. 2º** ÷ Revogadas as disposições em contrário, a presente Lei -
 
 ESTADO DO PLALY
 
@@ -25,14 +25,14 @@ ESTADO DO PLALY
 
 Lei na 2.990, de 05.11.69 e Resolução n° 114, de 21 de março de 1972, da
 
-**Art. 19** - São fixados em 549 (quinhentos e quarenta e nove)
+**Art. 1º** - São fixados em 549 (quinhentos e quarenta e nove)
 
 da, de acordo com os padrões estabelecidos na Lei n° 3.013, de 1l de dezem
 
-**Art. 29** ÷ Revogadas as disposições em contrário, a presente lei -
+**Art. 2º** ÷ Revogadas as disposições em contrário, a presente lei -
 
 PALÁCIO DO GOVERNO DO ESTADO DO PIAUÍ, em Teresina, 1¡ de Agosto de 1972. tof
 
-**Art. 19** - São fixados em 549 (quinhentos e quarenta e nove)
+**Art. 1º** - São fixados em 549 (quinhentos e quarenta e nove)
 
-**Art. 22** ÷ Revogadas as disposições em contrário, a presente Lei -
+**Art. 2º** ÷ Revogadas as disposições em contrário, a presente Lei -

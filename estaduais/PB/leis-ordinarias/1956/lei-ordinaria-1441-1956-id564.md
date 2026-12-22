@@ -19,12 +19,12 @@ ESTADO DA PARAÍBA ASSEMBLEIA LEGISLATIVA João Pessoa, P. B. ISI N° 141I, DE 2
 
 O Presidente da Assembléia fas saber que o Poder La- gislativo do Estado decreta • promulga a seguinte Leii
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a coneg der ao Instituto Educacional e Obras Sociais Banto Antônio", sedia do na cidade de João Pessoa, capital do Estado da Paraíba, uma subvenção mensal de @ 2.000,00 (doia mil cruzeiros).
+**Art. 1º** - Fica o Govêrno do Estado autorizado a coneg der ao Instituto Educacional e Obras Sociais Banto Antônio", sedia do na cidade de João Pessoa, capital do Estado da Paraíba, uma subvenção mensal de @ 2.000,00 (doia mil cruzeiros).
 
-**Art. 28** - A referida subvenção será paga ao Presidente do Instituto ou à pessoa legalmente autorizada.
+**Art. 2º** - A referida subvenção será paga ao Presidente do Instituto ou à pessoa legalmente autorizada.
 
-**Art. 38** - Para ocorrer às despesas decorrentes denta Lei, no corrente exercício, fica aberto à Tesouraria da Secretaria das Finanças, o crédito especial de & 8.000,00 (oito mil craseiron)
+**Art. 3º** - Para ocorrer às despesas decorrentes denta Lei, no corrente exercício, fica aberto à Tesouraria da Secretaria das Finanças, o crédito especial de & 8.000,00 (oito mil craseiron)
 
-**Art. 48** - A presente lei entrará em vigor após a sua publicação.
+**Art. 4º** - A presente lei entrará em vigor após a sua publicação.
 
-**Art. 58** - Revogan-se as disposições em contrário. Pago da Assembléia Legislativa do Estado da Paraíba , 29 de Fevereiro de 1956. Fernande, ( 4795/i PRESIDEALS blus Busa bovalanet 18 SECHETÁRIO detino hominando ori 28 SECRETÁRIO (PORIECADA NO DIÁRIO DO PODER LEGISLATIVO DE 3-MARÇO 1956).
+**Art. 5º** - Revogan-se as disposições em contrário. Pago da Assembléia Legislativa do Estado da Paraíba , 29 de Fevereiro de 1956. Fernande, ( 4795/i PRESIDEALS blus Busa bovalanet 18 SECHETÁRIO detino hominando ori 28 SECRETÁRIO (PORIECADA NO DIÁRIO DO PODER LEGISLATIVO DE 3-MARÇO 1956).

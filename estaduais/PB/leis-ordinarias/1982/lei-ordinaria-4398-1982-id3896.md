@@ -21,8 +21,8 @@ LEI N.° 4.398 , de 02 de de 19 82 junho Denomina Escola de 19 Grau recém-criad
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica denominada de Escola de lº Grau Napoleão Abdon da Nóbrega, a Escola recém-criada pelo Estado na cidade de São Mamede.
+**Art. 1º** - Fica denominada de Escola de lº Grau Napoleão Abdon da Nóbrega, a Escola recém-criada pelo Estado na cidade de São Mamede.
 
-**Art. 22** - Revogadas as disposições em contrário, es ta Lei entrará em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 02 de junho de 1982; 942 da Proclamação da República. ( Clóvis Bezerra Cavalcanti ) GOVERNADOR ( Giselda Navarro Dutra ) SECRETÁRIA DA EDUCAÇÃO E CULTURA
+**Art. 2º** - Revogadas as disposições em contrário, es ta Lei entrará em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 02 de junho de 1982; 942 da Proclamação da República. ( Clóvis Bezerra Cavalcanti ) GOVERNADOR ( Giselda Navarro Dutra ) SECRETÁRIA DA EDUCAÇÃO E CULTURA
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 291 jinska/ 1.82 Llara

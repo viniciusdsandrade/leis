@@ -37,7 +37,7 @@ II - 45 (quarenta e cinco) minutos nas vésperas de feriados e nos dias imediata
 
 **Parágrafo único** - Para os efeitos desta Lei, considera-se usuário qualquer cidadão que se utiliza dos serviços dos planos de saúde de qualquer' natureza, ou mesmo aqueles que arquem com as despesas hospitalares ou laboratoriais sob qualquer forma de pagamento válida.
 
-**Art. 20** Os prazos a que se refere o art. 10 serão computados desde a entrada do usuário no estabelecimento de saúde até o início do efetivo atendimento pelo profissional médico ou o responsável pelo exame necessário.
+**Art. 2º** Os prazos a que se refere o art. 10 serão computados desde a entrada do usuário no estabelecimento de saúde até o início do efetivo atendimento pelo profissional médico ou o responsável pelo exame necessário.
 
 **Parágrafo único** - Para aferição dos prazos previstos no art. 10, será fornecida a cada usuário, no momento de sua entrada nos estabelecimentos descritos no art. 10, senha de atendimento na qual deverão constar o respectivo número de ordem de chegada, a data e a hora exata da sua emissão.
 

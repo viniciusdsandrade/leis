@@ -21,15 +21,15 @@ LEI N.° 4.975 de outubro de 19 87 Fixa valores dos soldos dos Policiais Militar
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Os Soldos dos Policiais Militares, ativos e ina tivos, do Estado da Paraíba, passam a ser os constantes do Anexo I, a es ta Lei.
+**Art. 1º** - Os Soldos dos Policiais Militares, ativos e ina tivos, do Estado da Paraíba, passam a ser os constantes do Anexo I, a es ta Lei.
 
-**Art. 20** - O escalonamento vertical de que trata a Lei 4.410, de 12 de agosto de 1982, passa a ser o estabelecido por esta Lei.
+**Art. 2º** - O escalonamento vertical de que trata a Lei 4.410, de 12 de agosto de 1982, passa a ser o estabelecido por esta Lei.
 
 **Art. 3º** - Os efeitos financeiros desta Lei serão devidos a partir de 10 de setembro de 1987.
 
-**Art. 49** - Revogam-se as disposições em contrário.
+**Art. 4º** - Revogam-se as disposições em contrário.
 
-**Art. 59** - Esta Lei entra em vigor na data de sua publica ção. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa , 07 de outubro de 1987; 999 da Proclamação da República. TARCÍSIO DE MIRANDA BU NADOR GOVE Marden Alves da Costa Comandante Geral da Polícia Militar
+**Art. 5º** - Esta Lei entra em vigor na data de sua publica ção. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa , 07 de outubro de 1987; 999 da Proclamação da República. TARCÍSIO DE MIRANDA BU NADOR GOVE Marden Alves da Costa Comandante Geral da Polícia Militar
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 09/ 10 / 19.84 SECRETARIA DO GOVERNO
 

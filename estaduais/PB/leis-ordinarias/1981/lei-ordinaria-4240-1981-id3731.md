@@ -21,7 +21,7 @@ LEI N.° 4.240 junho de 19 81 Denomina de JOÃO DURE o Núcleo de Prevenção à
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica denominado de JOÃO DURE o Núcleo de Pre venção à Marginalização do Menor de Itabaiana.
+**Art. 1º** - Fica denominado de JOÃO DURE o Núcleo de Pre venção à Marginalização do Menor de Itabaiana.
 
 **Art. 2°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, de junho
 

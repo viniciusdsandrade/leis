@@ -21,10 +21,10 @@ LEI N. 280, de 15 de DEZEMBRO de 1948 Abre o crédfto de $ 100,000,00, destinado
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a abrir, pela Secretaria competente, o crédito de cem mil cruzeiros ($ 100.000,00), para aux111ar a construção de un prédio, na cidade de Souza, destinado à instalação de um Colégio.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir, pela Secretaria competente, o crédito de cem mil cruzeiros ($ 100.000,00), para aux111ar a construção de un prédio, na cidade de Souza, destinado à instalação de um Colégio.
 
-**Art. 20** - 0 auxílio de que trata esta lei se rá pôsto à disposição da Diretoria do referido educandário e sua aplicação será fiscalizada pelo Govêrno do Estado.
+**Art. 2º** - 0 auxílio de que trata esta lei se rá pôsto à disposição da Diretoria do referido educandário e sua aplicação será fiscalizada pelo Govêrno do Estado.
 
-**Art. 30** - A presente lei entrará em vigor na data de sua publicação, revogadas as disposições em con - trário. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 15 de dezembro de 1948; 602 da Proclamação da República. Uned Tijuan reto Breele IPT/
+**Art. 3º** - A presente lei entrará em vigor na data de sua publicação, revogadas as disposições em con - trário. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 15 de dezembro de 1948; 602 da Proclamação da República. Uned Tijuan reto Breele IPT/
 
 Publicado no dia 18 de dezembro corrente no DI- ÁRIO OFICIAL• Secretaria de Govêrno. 28 de dezembro de 1948.

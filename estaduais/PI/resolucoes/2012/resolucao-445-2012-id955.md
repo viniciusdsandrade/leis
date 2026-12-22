@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 445, de 04 de setembro de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 .&STADO »0 IfAW ASSBAfal.1iU UGlSUTlVA
 
 RESOLU9AO N° 445 DE 04 DE SETEMBRO DE 2012
@@ -39,9 +41,9 @@ RE OLuCAo
 
 ~UAU6ISLATWA
 
-**Art. 30** As despesas decorrentes da execucso desta Resolucao correrao por conta da dotacoe orcamentariasproprias, suplementadas e necessario.
+**Art. 3º** As despesas decorrentes da execucso desta Resolucao correrao por conta da dotacoe orcamentariasproprias, suplementadas e necessario.
 
-**Art. 40** Esta Resolucao entra em vigor na data de sua publicacao,
+**Art. 4º** Esta Resolucao entra em vigor na data de sua publicacao,
 
 pALAcIo PETRONIOPOBTELA, em Teresirrs etembro de 2012.
 

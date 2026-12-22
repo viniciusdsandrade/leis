@@ -55,6 +55,6 @@ j) en coordenação de área.
 
 **Art. 3º** - A vantagem prevista nesta Dei sera de vida a partir de le de julho do corrente ano.
 
-**Art. 40** - É o Poder Executivo autorizado a abrir, no corrente exercício, o crédito suplementar de, CRl 400.000.000,00 (quatrocentos milhões de cruzeiros), para fa zer face às despesas decorrentes da execução desta Lei.
+**Art. 4º** - É o Poder Executivo autorizado a abrir, no corrente exercício, o crédito suplementar de, CRl 400.000.000,00 (quatrocentos milhões de cruzeiros), para fa zer face às despesas decorrentes da execução desta Lei.
 
-**Art. 59** - A presente Lei entra em vigor na data de sua publicação, revogadas as disposições en contrário. PALACIO DO GOVERNO DO ESTADO DA PARALIA, João Pessoa, 14 de maio de 1982; 42 da Proclanação da República. ( Tarcísio de Miranda Burity ) GOVERKADOR Secretário da Educação e Cultura Secretário das Finanças
+**Art. 5º** - A presente Lei entra em vigor na data de sua publicação, revogadas as disposições en contrário. PALACIO DO GOVERNO DO ESTADO DA PARALIA, João Pessoa, 14 de maio de 1982; 42 da Proclanação da República. ( Tarcísio de Miranda Burity ) GOVERKADOR Secretário da Educação e Cultura Secretário das Finanças

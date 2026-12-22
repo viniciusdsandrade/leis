@@ -21,9 +21,9 @@ LEI N.° 2.984 , de 9 de março Cria a Secretaria de Se gurança Publica, dispo 
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legisiativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - E criada a Secretaria de Estado da Segurança Pública, desmembrada da atual Secretaria de Estado do Interior e Segurança Pública, a qual passará a denominar-se Secretaria de Estado do Interior e Justiça.
+**Art. 1º** - E criada a Secretaria de Estado da Segurança Pública, desmembrada da atual Secretaria de Estado do Interior e Segurança Pública, a qual passará a denominar-se Secretaria de Estado do Interior e Justiça.
 
-**Art. 20** - Ficam subordinados à Secretaria de Segurança Pública, os seguintes órgãos:
+**Art. 2º** - Ficam subordinados à Secretaria de Segurança Pública, os seguintes órgãos:
 
 a) Delegacia de Ordem Política, Social e Econômica;
 
@@ -51,7 +51,7 @@ k) Casa de Detenção de Campina Grande; 1) Cadeias Públicas de todo o Estado
 
 **Parágrafo único** - Os Departamentos e demais entidades não mencionados neste artigo e atualmente licados à Secretaria de Es tado do Interior e Segurança pública, permanecerão hierarquicamente dependente da Secretaria de Estado do Interior e Justiça, bem assim o Departamento de Assistência Técnica aos Municípios (SEIMA), o De - partamento de Publicidade (Jornal "A União") ... (VETADO).
 
-**Art. 30** - É extinto o atual Departamento da PolíciaCi vi 1.
+**Art. 3º** - É extinto o atual Departamento da PolíciaCi vi 1.
 
 Art. 4e - Competirá à Secretaria de Estado da Seguran ça Pública:
 
@@ -71,9 +71,9 @@ VII - Deter os indivíduos processados, custodiados, presos preventivamente, pro
 
 \* 503 - 3- lei.
 
-**Art. 52** - A Secretaria de Estado do Interior e Justiça permanecerão afetas as demais funções da atual Secretaria de Esta do do Interior e segurança Pública, não mencionadas no artigo anteri OI •
+**Art. 5º** - A Secretaria de Estado do Interior e Justiça permanecerão afetas as demais funções da atual Secretaria de Esta do do Interior e segurança Pública, não mencionadas no artigo anteri OI •
 
-**Art. 62** - Os Departamentos, Divisões, Serviços e demais órgãos transferidos para as demais pastas, permanecerão disei - plinados pela respectiva legislação orgânica já em vigor, salvo os casos em que se verificar conflito com as modificações da presente lei.
+**Art. 6º** - Os Departamentos, Divisões, Serviços e demais órgãos transferidos para as demais pastas, permanecerão disei - plinados pela respectiva legislação orgânica já em vigor, salvo os casos em que se verificar conflito com as modificações da presente lei.
 
 **Art. 72** - Fica criado o cargo de Secretário de Estado da Segurança pública, Nível F-31, isolado, de provimento em comissão, passando a denominar-se Secretário de Estado do Interior e Justiça, o atual cargo de Secretário de Estado do Interior e Segurança Pública. 1rt. 8e - São criados, na Secretaria de Estado da Segurança Pública, o Gabinete do Secretário e o Serviço Central de Administração a ser exercido por funcionários do quadro Permanente do Istado, mediante função gratificada.
 

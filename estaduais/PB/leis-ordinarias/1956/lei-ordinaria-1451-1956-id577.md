@@ -21,18 +21,18 @@ LEI N. 1.451, de 21 de março Cria a carreira de Economis ta e da outras provide
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica criada, no Quadro Permanente do Estado, a carreira de Economista, que terá a seguinte estrutura: 2 cargos da classe 0 - vagos 4 cargos da classe N - " 6 cargos da classe M - "
+**Art. 1º** - Fica criada, no Quadro Permanente do Estado, a carreira de Economista, que terá a seguinte estrutura: 2 cargos da classe 0 - vagos 4 cargos da classe N - " 6 cargos da classe M - "
 
-**Art. 20** - São atribuições dessa carrelra o es tudo e cálculo concernentes à tributação, ao acréscimo ou dim1 - nuição de Patrimônio do Estado, ben assim, tudo o que se referir Economia Pública.
+**Art. 2º** - São atribuições dessa carrelra o es tudo e cálculo concernentes à tributação, ao acréscimo ou dim1 - nuição de Patrimônio do Estado, ben assim, tudo o que se referir Economia Pública.
 
-**Art. 30** - A lotação inicial da carreira ficará assim distribuída: 2 cargos na Secretaria das Finanças; l car g0 na Secretaria da Agricultura, Indústria e Comércio; 1 cargo na Secretaria da Viação e Obras Públicas; 1 cargo na Secretaria de Educação e Saúde e 1 cargo no Departamento do Serviço Público.
+**Art. 3º** - A lotação inicial da carreira ficará assim distribuída: 2 cargos na Secretaria das Finanças; l car g0 na Secretaria da Agricultura, Indústria e Comércio; 1 cargo na Secretaria da Viação e Obras Públicas; 1 cargo na Secretaria de Educação e Saúde e 1 cargo no Departamento do Serviço Público.
 
-**Art. 40** - Os cargos criados na presente le1, só poterão ser providos por portadores de título de economistas, pre ferindo-se os que forem servidores públicos estaduais.
+**Art. 4º** - Os cargos criados na presente le1, só poterão ser providos por portadores de título de economistas, pre ferindo-se os que forem servidores públicos estaduais.
 
 PUBLICADA DO DIANTO OFICIAL DE MARÇO CORRENTE. GABINETE CIVIL DO GOVERTADOR, 27-PARÇO-1956. SECRETARIO DO COTESTO
 
 - 2 -
 
-**Art. 50** - Fica aberto o crédito especial de C... Povo, no (duzentos e quarenta e nove mil e seiscentos cruzeiros) a vigorar por dois exercícios.
+**Art. 5º** - Fica aberto o crédito especial de C... Povo, no (duzentos e quarenta e nove mil e seiscentos cruzeiros) a vigorar por dois exercícios.
 
-**Art. 60** - Esta Le1 entrara em vigor a partir de 12 de fevereiro de 1956, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 21 de março de 1956, 680 da Proclamação da República.
+**Art. 6º** - Esta Le1 entrara em vigor a partir de 12 de fevereiro de 1956, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 21 de março de 1956, 680 da Proclamação da República.

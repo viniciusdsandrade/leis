@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba, Faço saber que Poder Legislativo decreta e 
 
 ART. 1l - Fica o Poder Executivo autorizado a abrir, pela Secretaria da Agricultura, Viação e Obras Públicas, o crédito es pecial de $ 350.000,00 (trezentos e cinquenta mil cruzeiros) - destina do a atender às obrigações do Estado decorrentes do aditivo ao acôrdo firmado com o Ministério da Agricultura para fomento da produção agrí cola.
 
-ART. 20 - A presente Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paráíba, em João Pessoa, 23 de agosto de 1955; 67º da Proclamação da República. vetore Macia De dizeni
+ART. 2º - A presente Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paráíba, em João Pessoa, 23 de agosto de 1955; 67º da Proclamação da República. vetore Macia De dizeni
 
 Publicado no DIÁRIC OFICIAL desta data. GABINÊTE CIVIL DO GOTERNADOR, 27 de agosto de 1p55. Sımul za SECEYARTO DO GOrIO

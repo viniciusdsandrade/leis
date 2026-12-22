@@ -21,21 +21,21 @@ LEI N. 2.398 de 12 de Outubro de 1961 Ficam subordinadas à Secretaria de Saúde
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - As Estações Hidro-Minerais, pertencentes ao Es tado, ficarão subordinadas à Secretaria de Saúde e Assistência So cial.
+**Art. 1º** - As Estações Hidro-Minerais, pertencentes ao Es tado, ficarão subordinadas à Secretaria de Saúde e Assistência So cial.
 
-**Art. 28** - Fica o Govêrno do Estado autorizado a construir em cada estação, além do prédio do Hotel, estabelecimentos para Colônias de Férias, consultório médico, auditório para conferên - cias, balneários para estações de cura, apartamentos populares.
+**Art. 2º** - Fica o Govêrno do Estado autorizado a construir em cada estação, além do prédio do Hotel, estabelecimentos para Colônias de Férias, consultório médico, auditório para conferên - cias, balneários para estações de cura, apartamentos populares.
 
-**Art. 39** - Os lucros decorrentes da exploração da fon + • hidro-mineral reverterão em benefício do seu equipamento, inclusive a parte desportiva, social e científica.
+**Art. 3º** - Os lucros decorrentes da exploração da fon + • hidro-mineral reverterão em benefício do seu equipamento, inclusive a parte desportiva, social e científica.
 
-**Art. 48** - .... (VETADO)
+**Art. 4º** - .... (VETADO)
 
-**Art. 58** - Para a construção dos prédios constantes do artigo 22, fica o Govêrno do Estado autorizado a abrir un crédi to até $ 30.000.000,00 (trinta milhões de cruzeiros), do qual serão aplicados anualmente, nunca menos de C$ 3.000.000,00 (três milhões de cruzeiros).
+**Art. 5º** - Para a construção dos prédios constantes do artigo 22, fica o Govêrno do Estado autorizado a abrir un crédi to até $ 30.000.000,00 (trinta milhões de cruzeiros), do qual serão aplicados anualmente, nunca menos de C$ 3.000.000,00 (três milhões de cruzeiros).
 
 PUBLICADO NO D.O. LESTA DATA 1m 13//0/1961
 
 - 2 -
 
-**Art. 62** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Peg soa, 12 de outubro de 1961; 72ª da Proclamação da República. -CPF •EAR
+**Art. 6º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Peg soa, 12 de outubro de 1961; 72ª da Proclamação da República. -CPF •EAR
 
 VETO PARCIAL Con apóio nas atribuições que ne confere e
 

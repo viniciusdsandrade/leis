@@ -23,12 +23,12 @@ Autoriza o Tribunal Regional Eleitoral a realizar consulta plebisci \* taria nas
 
 A ASSEMBLÉIA LEGISLATIVA DECRETA:
 
-**Art. 15** — Fica o Tribunal Regional Eleitoral autorizado a realizar consulta plebiscitaria nas comunidades de Pitombeira de Dentro e Gamelei a
+**Art. 1º** — Fica o Tribunal Regional Eleitoral autorizado a realizar consulta plebiscitaria nas comunidades de Pitombeira de Dentro e Gamelei a
 
 ra, municipios de Santana dos Garrotes e Mogeiro, respectivamente.
 
-**Art. 25** — Este Decreto Legislativo entra em vigor na data de sua publicação.
+**Art. 2º** — Este Decreto Legislativo entra em vigor na data de sua publicação.
 
-**Art. 35** - Revogam-se as disposições em contrario.
+**Art. 3º** - Revogam-se as disposições em contrario.
 
 Paço da Assembléia Legislativa do Estado da Paraiba em, Joao Pessoa, 06 de junho de 1995.

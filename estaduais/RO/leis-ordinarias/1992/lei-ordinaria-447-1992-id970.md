@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 447, de 23 de dezembro de 1992
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 GOVERNO DO ESTADO DE RONDÔNIA
 
 LEI NQ 447 , DE 23 DE DEZEMBRO DE 1992
@@ -27,7 +29,7 @@ Autoriza o Poder Executivo a contratar financiamentos jun to à União para liqu
 
 § 2Q - Nos financiamentos de que tra ta o "caput" deste artigo serão observadas as mesmas condições obt^L das nos acordos de renegociação firmados pela União com os credores esntangeiros.
 
-Art. 2Q - As operações de financi; mento autorizadas por esta Lei serão garantidas pela cessão de cr<
+Art. 2º - As operações de financi; mento autorizadas por esta Lei serão garantidas pela cessão de cr<
 
 •w
 
@@ -43,9 +45,9 @@ ditos relativos às quotas próprias do Estado, a que se refere o ar tigo 159, i
 
 **Parágrafo único** - Poderão ainda, ser vinculadas aos financiamentos, outras garantias em Direito admiti das.
 
-Art. 3Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 3º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 4Q - Revogam-se as disposições em contrário.
+Art. 4º - Revogam-se as disposições em contrário.
 
 Palácio do Governo do Estado de Ron dônia, em 23 de dezembro de 1992, 104Q da República.
 

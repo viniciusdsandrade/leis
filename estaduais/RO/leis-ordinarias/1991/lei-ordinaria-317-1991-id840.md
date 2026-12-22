@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 317, de 03 de julho de 1991
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 í .v'
 
 GOVERNADORIA
@@ -55,7 +57,7 @@ Geral do Estado.
 
 § 2Q - O mandato dos membros do Conse lho de Administração, à exceção dos membros natos, será de 02 (dois) anos permitida uma única recondução".
 
-Art. 2Q - São recursos da Fundação Es\_ cola de Serviço Público de Rondônia:
+Art. 2º - São recursos da Fundação Es\_ cola de Serviço Público de Rondônia:
 
 I - valores oriundos das taxas de ins crição e expedientes de curso e concurso público ou em cursos de aperfeiçoamento;
 
@@ -69,11 +71,11 @@ IV - transferências de recursos destina dos a treinamento, reciclagem e aperfei
 
 V - outras receitas vinculadas a ativjl dades de formação de pessoal, que lhe sejam destinadas.
 
-Art. 3Q - Os concursos públicos da ad ministração direta e indireta ficam sob a responsabilidade da Fun dação Escola de Serviço Público de Rondônia.
+Art. 3º - Os concursos públicos da ad ministração direta e indireta ficam sob a responsabilidade da Fun dação Escola de Serviço Público de Rondônia.
 
-Art. 4Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 4º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 5Q - Revogam-se as disposições em contrário.
+Art. 5º - Revogam-se as disposições em contrário.
 
 Palácio do Governo do Estado de Rondo nia, em 03 de julho de 1991, 103Q /fia Repúblifca.
 

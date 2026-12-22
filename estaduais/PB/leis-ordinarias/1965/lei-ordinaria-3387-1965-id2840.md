@@ -21,10 +21,10 @@ LEI N.° 3.387 , de 27 de dezembro de 19 65 Concede auxílio a turma de concluin
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica o Govêrno do Estado autorizado a conceder um auxílio de 0$ 500.000 (quinhentos mil cruzeiros) a turma de concluintes de 1965, do Colégio Diocesano "PADRE ROLIM", da cidade de Cajazeiras.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder um auxílio de 0$ 500.000 (quinhentos mil cruzeiros) a turma de concluintes de 1965, do Colégio Diocesano "PADRE ROLIM", da cidade de Cajazeiras.
 
 **Art. 2°** - O Poder Executivo, fica igualmente autorizado a abrir crédito especial, no corrente exercício, pela Secretaria das Finanças para dar cumprimento a presente Lei.
 
-**Art. 38** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 27 de dezembro de 1965; 778 da Proclamação da República. edie
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 27 de dezembro de 1965; 778 da Proclamação da República. edie
 
 DO NO D. CICIA IA DATA 12/12.65 im 301

@@ -19,8 +19,8 @@ GOVÊRNO DA PARAÍBA \_El N. 1.268, de 15 de setembro de 19 55. Autoriza a abert
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu san - ciono a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a abrir o crédito especial de ($ 95.000,00 (noventa e cinco m11 cruzeiros), destinado à aquisição de equipamento para o Colégio Estadual de Campina Grande.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito especial de ($ 95.000,00 (noventa e cinco m11 cruzeiros), destinado à aquisição de equipamento para o Colégio Estadual de Campina Grande.
 
-**Art. 29** - Entrará em vigor esta Lei na data de sua pu blicação, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 15 de setembro de 1955; 670 da Proclamação da República. Diferias
+**Art. 2º** - Entrará em vigor esta Lei na data de sua pu blicação, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 15 de setembro de 1955; 670 da Proclamação da República. Diferias
 
 Publicado no DIARIO OFICIAL de 118 do corrente. CARINETE CENIDO COVEROR p9-SOtribrO 1955

@@ -55,7 +55,7 @@ GOVERNO DO ESTADO DE RONDONIA
 
 **Art. 5º** - VE TA DO .
 
-**Art. 69** - VE TA D O .
+**Art. 6º** - VE TA D O .
 
 **Art. 7º** - A gratificação Hora-Atividade , Atividade Técnica-Pedagógica, de Apoio Operacional e Serviços Diversos, Apoio Técnico-Administrativo e de Gerenciamento Es colar, será extensiva:
 
@@ -63,6 +63,6 @@ I - VETADO;
 
 II - aos servidores estaduais à disposição dos municípios criados e instalados a partir de fevereiro de 1992.
 
-**Art. 89** - Esta Lei Complementar entra em vigor na data de sua publicação.
+**Art. 8º** - Esta Lei Complementar entra em vigor na data de sua publicação.
 
-**Art. 99** - Revogam-se as disposições em con trário. Palácio do Governo do Estado de Rondônia, de 1993, 105° da República. em 22 de junho OSWALDO PIANA FILHO Governador
+**Art. 9º** - Revogam-se as disposições em con trário. Palácio do Governo do Estado de Rondônia, de 1993, 105° da República. em 22 de junho OSWALDO PIANA FILHO Governador

@@ -35,11 +35,11 @@ FLS. 02
 
 **Parágrafo único** - As tabelas referentes ao fun cionalismo do Poder Legislativo serão elaboradas por Ato da Mesa da Assembléia, respeitados os índices concedidos aos demais Pode res.
 
-**Art. 50** - Os princípios e critérios estabele cidos nesta Lei são extensivos às entidades autárquicas que com põem a Administração Direta Descentralizada do Governo Estadual.
+**Art. 5º** - Os princípios e critérios estabele cidos nesta Lei são extensivos às entidades autárquicas que com põem a Administração Direta Descentralizada do Governo Estadual.
 
-**Art. 69** - Fica o Poder Executivo autorizado a abrir, ao Orçamento Geral do Estado, para o corrente exercício financeiro, Crédito Suplementar até o limite de CZ$ 262.000.000,00 (duzentos e sessenta e dois milhões de cruzados), destinado a brir os encargos financeiros decorrentes da aplicação desta Lei.
+**Art. 6º** - Fica o Poder Executivo autorizado a abrir, ao Orçamento Geral do Estado, para o corrente exercício financeiro, Crédito Suplementar até o limite de CZ$ 262.000.000,00 (duzentos e sessenta e dois milhões de cruzados), destinado a brir os encargos financeiros decorrentes da aplicação desta Lei.
 
-**Art. 79** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em de novembro de 1986; 989 da Proclamação da Repú João Pessoa, 07 blica. MILTON BEZERRA CABRAL GOVERNADOR Sindulfo Guedes Santiagos Secretário do Interior e Justiça Zélice Pereira de Morais Secretário das Finanças Elzir Nogueira Matos Secretário da Agricultura e Abastecimento Pedro Belmont Filho secretario da Seguraça Publica José Loureiro Lopes Secretário da Educação
+**Art. 7º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em de novembro de 1986; 989 da Proclamação da Repú João Pessoa, 07 blica. MILTON BEZERRA CABRAL GOVERNADOR Sindulfo Guedes Santiagos Secretário do Interior e Justiça Zélice Pereira de Morais Secretário das Finanças Elzir Nogueira Matos Secretário da Agricultura e Abastecimento Pedro Belmont Filho secretario da Seguraça Publica José Loureiro Lopes Secretário da Educação
 
 FLS. 03 Inácio Bento de Morais Secretário dos Transportes e Obras José Tota Soares de Figueiredo Sectetário da Saúde Carlos Alberto Pinto Manqueira secretario da Administração Marcelo de Figueiredo Lopes Secretário do Planejamento e Coordenação Geral Maria Ildenize Palitot Gomes Lacerda Secretário de Serviços Sociais Álvaro Gaudêncio Neto Secretário da Indústria e do Comércio Patrício Leal de Melo Filho Secretário das Minas, Energia e Meio Ambiente João Ribeiro Secretário de Saneamento e Habitação José Silvino Sobrinho Secretário de Recursos Hídricos Damásio Barbosa da Franca Secretário Chefe da Casa Civil do Governador Benedito de Lima Júnior Secretário Chefe da Casa Militar Luis silei fama y Luiz Sílvio Ramalho Secretário do Governo
 

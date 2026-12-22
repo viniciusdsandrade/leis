@@ -31,7 +31,7 @@ LEI Nº 738, de 4 de janeiro de 1952. Cria da Taxa de Pedágio. O GOVERIADOR DO 
 
 **Art. 3º** - Quando o veículo trafegar várias vezes ao dia no mesmo trajéto, em obediência a horários pré-estabe lecidos, será concedido abatimento proporcional na tabela, a ser fixado no Regulamento da presente Lei.
 
-**Art. 49** - Cessará a cobrança do pedágio em determinados trechos quando integralmente ressarcido o custo da pa vimentação correspondentes, acrescido das despesas incorridas qualquer título inclusive as de financiemento.
+**Art. 4º** - Cessará a cobrança do pedágio em determinados trechos quando integralmente ressarcido o custo da pa vimentação correspondentes, acrescido das despesas incorridas qualquer título inclusive as de financiemento.
 
 **Art. 5º** - 0 Poder Executivo regulamentará a presente Lei, ficando autorizado a cobrar a taxe de pedágio nas eg tradas já pavimentadas.
 

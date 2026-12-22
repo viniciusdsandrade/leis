@@ -25,7 +25,7 @@ Autoriza a inclusão da rapadura na Merenda Escolar, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 10** - Fica o Poder Executivo autorizado, a incluir a Rapadura Artesanal - 100% natural, na merenda escolar, fornecida aos estudantes da Rede Pública no Estado da Paraíba, durante o ano letivo.
+**Art. 1º** - Fica o Poder Executivo autorizado, a incluir a Rapadura Artesanal - 100% natural, na merenda escolar, fornecida aos estudantes da Rede Pública no Estado da Paraíba, durante o ano letivo.
 
 Parágrafo Único - A inclusão do produto não deverá ser inferior a 5°/o (cinco por cento) da qualidade do gênero alimentício fornecido na merenda escolar.
 

@@ -21,7 +21,7 @@ LEI N.° 3.963 , DE DE 1978. 16 DE JANEIRO Cria o Distrito de BANDARRA no Munic�
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica criado o Distrito Administrativo e Judici ário denominado BANDARRA, no Município de Antenor Navarro, com sede no povoado de igual nome, que é elevado ao predicamento de Vila, e cujos limites são os seguintes:
+**Art. 1º** - Fica criado o Distrito Administrativo e Judici ário denominado BANDARRA, no Município de Antenor Navarro, com sede no povoado de igual nome, que é elevado ao predicamento de Vila, e cujos limites são os seguintes:
 
 a) ao Norte, com o Município de Uirauna;
 

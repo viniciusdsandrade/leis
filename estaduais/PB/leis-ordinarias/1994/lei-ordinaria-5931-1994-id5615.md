@@ -21,7 +21,7 @@ CRIA O MUNICÍPIO DE POÇO DANTAS E DE TERMINA OUTRAS PROVID~NCIAS.
 
 ü GOVERNADOR DO ESTADO DA PAl~AlBA: l· aço saber que o Poder Legislativo decreta e eu Sílncionn ;1 seguinte Lc•i:
 
-**Art. 19** - Fica criado o Município de Poço Dantas , de~
+**Art. 1º** - Fica criado o Município de Poço Dantas , de~
 
 membrado do Município de Uiraúna, tendo por sede o povoado de igual nome , elevado à categori a de cidade.
 
@@ -39,9 +39,9 @@ mento tirado do Serrote do Bronzeado com a Serra do Cabeço e a tri junção dos
 
 . ·-·- ·--· ~ ....
 
-**Art. 29** - O Município de Poço Dantas fica integr ado a Comarca de Uiraúna.
+**Art. 2º** - O Município de Poço Dantas fica integr ado a Comarca de Uiraúna.
 
-**Art. 39** - A instalação do Município dar- se- á em 19 de janeiro , com a posse do Prefeito, Vice- Prefeito e Vereadores, eleitos em pleito direto e simultâneo com os demais munici pios do Pais.
+**Art. 3º** - A instalação do Município dar- se- á em 19 de janeiro , com a posse do Prefeito, Vice- Prefeito e Vereadores, eleitos em pleito direto e simultâneo com os demais munici pios do Pais.
 
 Art . 49 - Esta Lei entra em v i gor na data de sua publicação.
 

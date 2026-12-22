@@ -35,4 +35,4 @@ Art. 2ª - No prazo de dez (10) dias deverão ser apostilhados os títulos de no
 
 Art. 3ª - Fica o Chefe do Poder Executivo au torizado a abrir o necessário crédito para atender às despesas decorrentes da execução da presente lei.
 
-**Art. 40** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de abr1l de 1956, 680 da Proclamação da Repú - blica• Hario discisa анфолова
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de abr1l de 1956, 680 da Proclamação da Repú - blica• Hario discisa анфолова

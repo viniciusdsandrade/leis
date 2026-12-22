@@ -19,11 +19,11 @@ GOVÊRNO DA PARAIBA LEl Nº2.505, de 24 de Outubro de 19 61. conceder subvençã
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decfeta e eu sanciono seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a conceder \* subvenção de ($5.000, 00(cinco mil cruzeiros) mensais, à Soole lade Odontológica de Campina Grande.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder \* subvenção de ($5.000, 00(cinco mil cruzeiros) mensais, à Soole lade Odontológica de Campina Grande.
 
-**Art. 22** - Para ocorrer às despesas desta lei, no corren- e exercício, fica aberto o crédito de ($25.000,00(vinte e cin- ›o mil cruzeiros).
+**Art. 2º** - Para ocorrer às despesas desta lei, no corren- e exercício, fica aberto o crédito de ($25.000,00(vinte e cin- ›o mil cruzeiros).
 
-**Art. 39** - Revogam-ge as disposições em contrário. Palácio do Govêrno do Estado da Paraíba,\_ em João Peseos, !4 de outubro de 1961; 72e da Proclamação da República. -....
+**Art. 3º** - Revogam-ge as disposições em contrário. Palácio do Govêrno do Estado da Paraíba,\_ em João Peseos, !4 de outubro de 1961; 72e da Proclamação da República. -....
 
 PUDITADO NO D.O 119.601 + 28 /
 

@@ -39,7 +39,7 @@ PUBUC.1\'. .
 
 •
 
-**Art. 30** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 3º** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 4°** - Revogam-se as disposições em contrário.
 

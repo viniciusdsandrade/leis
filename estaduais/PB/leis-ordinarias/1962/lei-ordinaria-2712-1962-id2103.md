@@ -21,9 +21,9 @@ LEI N.° 2.712 , de 2 de de 19 62 janeiro Autoriza o Poder Executivo a adquirir 
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo, decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado a pro mover todos os atos necessários à transformaçao da COMPANHIA DE ARMAZENS E SILOS DO ESTADO DA PARAÍBA (CASEP), cujo capital 80 cial é de 0$10.000.000,00(dez milhoes de cruzeiros), em sociedade de economia mista, com a participação do Estado da Paraíba como acionista majoritário.
+**Art. 1º** - Fica o Poder Executivo autorizado a pro mover todos os atos necessários à transformaçao da COMPANHIA DE ARMAZENS E SILOS DO ESTADO DA PARAÍBA (CASEP), cujo capital 80 cial é de 0$10.000.000,00(dez milhoes de cruzeiros), em sociedade de economia mista, com a participação do Estado da Paraíba como acionista majoritário.
 
-**Art. 22** - Para os efeitos do art. 18, o Estado ad quirirá 5.500 (cinco mil e quinhentas) ações no valor nominal de 2$1.000,00(hum mil cruzeiros) cada uma, do referido capital social da COMPANHIA DE ARMAZÊNS E SILOS DO ESTADO DA PARAÍBA ( CASEP), equivalentes a 55% do total das ações nominativas ou comuns.
+**Art. 2º** - Para os efeitos do art. 18, o Estado ad quirirá 5.500 (cinco mil e quinhentas) ações no valor nominal de 2$1.000,00(hum mil cruzeiros) cada uma, do referido capital social da COMPANHIA DE ARMAZÊNS E SILOS DO ESTADO DA PARAÍBA ( CASEP), equivalentes a 55% do total das ações nominativas ou comuns.
 
 **Parágrafo único** - Nenhum aumento de capital podera ser realizado de nodo a que venha o Estado reduzir sua participação na sociedade a menda de cinquenta e cinco por cento do capital social.
 
@@ -51,14 +51,14 @@ VIII - Que participem, também, com representantes na forma do item IV, os parti
 
 IX - Que nenhum dispositivo poderá conter os estatutos estabelecendo condições para sua reforma sem que se respeite o disposto no presente artigo além do previsto na Lei das Sociedades Anônimas.
 
-**Art. 42** - O Estado não poderá negociar as suas ações sem expressa autorização da Assembléia Legislativa.
+**Art. 4º** - O Estado não poderá negociar as suas ações sem expressa autorização da Assembléia Legislativa.
 
-**Art. 58** - A COMPANHIA DE ARMAZÉNS E SILOS DO ESTADO DA PARAIBA (CASEP), trensformada em Sociedade de Econo mia Mista, executará serviços considerados de utilidade públi ca pelos estabelecimentos e agências que inatalar em qualquer ponto do Estado.
+**Art. 5º** - A COMPANHIA DE ARMAZÉNS E SILOS DO ESTADO DA PARAIBA (CASEP), trensformada em Sociedade de Econo mia Mista, executará serviços considerados de utilidade públi ca pelos estabelecimentos e agências que inatalar em qualquer ponto do Estado.
 
-**Art. 68** - A COMPANHIA DE ARMAZÉNS E SILOS DO ESTADO DA PARAIBA (CASEP) poderá negociar, estabelecer contra tos ou convênios com órgãos da administração federal visando a aquisição, arrendamento, cessao ou gerência de armazens ou s1 los de propriedade do Govêrno da União em território do Estado •
+**Art. 6º** - A COMPANHIA DE ARMAZÉNS E SILOS DO ESTADO DA PARAIBA (CASEP) poderá negociar, estabelecer contra tos ou convênios com órgãos da administração federal visando a aquisição, arrendamento, cessao ou gerência de armazens ou s1 los de propriedade do Govêrno da União em território do Estado •
 
-**Art. 78** - Para ocorrer às despesas com aquisição e integralização das ações que adquirir, fica o Poder
+**Art. 7º** - Para ocorrer às despesas com aquisição e integralização das ações que adquirir, fica o Poder
 
 GOVÊRNO DA PARAÍBA - 4 - Executivo autorizado a abrir, com vigência em dois exercícios, através da Secretaria das Finanças, para aplicação pelo FAGRIN, de créditos especiais até dez milhões de cruzeiros (Q$........ 10.000.000,00).
 
-**Art. 82** - A presente Lei entrará em vigor na data de sua publicação revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de janeiro de 1962; 73º da Proclamação da República. странні
+**Art. 8º** - A presente Lei entrará em vigor na data de sua publicação revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de janeiro de 1962; 73º da Proclamação da República. странні

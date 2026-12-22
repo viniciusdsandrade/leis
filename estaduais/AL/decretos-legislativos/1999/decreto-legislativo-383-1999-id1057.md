@@ -23,10 +23,10 @@ junho CRIA COMISSÃO PARLAMENTAR DE INQUÉRITO
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga o seguinte Decreto Legislativo:
 
-**Art. 19** - Fica criada na forma do disposto no $ 39, do
+**Art. 1º** - Fica criada na forma do disposto no $ 39, do
 
 art. 83, da Constituição do Estado de Alagoas, combinado com o
 
 art. 128 e seus parágrafos do Regimento Interno deste Poder Legislativo, uma Comissão Parlamentar de Inquérito, composta dos ' senhores Deputados Cícero Amélio, Fernando Duarte, Cicero Ferro, Francisco Carvalho e Francisco Tenório para, no prazo de 120 (cen to e vinte) dias, apurar os fatos relacionados com a denúncia de superfaturamento nas aquisições de leite e óleo, bem como os fun damentos utilizados para a dispensa do processo licitatório, realizados pela SECRETARIA DE ESTADO DA SAÚDE DE ALAGOAS.
 
-**Art. 29** - Este Decreto Legislativo entrará em vigor na data de sua publicação. GABINETE DA PRESIDENTA DA ASSEMBLEIA LEGISLATIVA ESTADUAL DE ALAGOAS, em Maceió, 02 de junho de 1999. Dep. ane Costa PRESIDENTA PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 02 de junho de 1999. JOSÉ JOTACOUARTE MARQUES DIRETOR GERAL
+**Art. 2º** - Este Decreto Legislativo entrará em vigor na data de sua publicação. GABINETE DA PRESIDENTA DA ASSEMBLEIA LEGISLATIVA ESTADUAL DE ALAGOAS, em Maceió, 02 de junho de 1999. Dep. ane Costa PRESIDENTA PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 02 de junho de 1999. JOSÉ JOTACOUARTE MARQUES DIRETOR GERAL

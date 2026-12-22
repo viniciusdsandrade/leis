@@ -23,11 +23,11 @@ Denomina de Orris Nóbrega de Queiroz, o Posto Fiscal da cidade de São João do
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu .sanciono D seguinte Lei:
 
-**Art. 19** - Fica denominado de Orris Nóbrega de Queiroz o Posto Fiscal da cidade de São João do Cariri, localizado na BR-412, limite dos municípios de campina Grande e São João do Cariri,ne~ te Estado.
+**Art. 1º** - Fica denominado de Orris Nóbrega de Queiroz o Posto Fiscal da cidade de São João do Cariri, localizado na BR-412, limite dos municípios de campina Grande e São João do Cariri,ne~ te Estado.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publ! caçao.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publ! caçao.
 
-**Art. 39** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa 06 de cezembro de 1994; 1069 da Proclamação da República.
 

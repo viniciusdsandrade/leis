@@ -77,7 +77,7 @@ VI - Disciplina, aferida pelo número e grau das penalidades sofridas.
 
 **§ 3º** - Aplicados os critérios de classificação estabelecidos neste artigo e havendo empate, a classificação será feita através de prova.
 
-**Art. 98** - (... VETADO) depende de prestação de prova o enquadramento nas seguintes classes:
+**Art. 9º** - (... VETADO) depende de prestação de prova o enquadramento nas seguintes classes:
 
 I - Assistente de Administração
 

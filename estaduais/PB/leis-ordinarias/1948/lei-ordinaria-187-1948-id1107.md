@@ -21,7 +21,7 @@ LEI N. 187, de 8 de NOVEMBRO de 1948 Autoriza a abertura de crédi to especial d
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a abrir à Secretaria de Educação e Saúde, o crédito especi al de vinte mi1 cruzeiros ($ 20.000,00), para aux1l1ar a construção do Colégio "Santo Antônio", no município de P1- anco.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir à Secretaria de Educação e Saúde, o crédito especi al de vinte mi1 cruzeiros ($ 20.000,00), para aux1l1ar a construção do Colégio "Santo Antônio", no município de P1- anco.
 
 **Art. 2º** - Revogam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba, e m João Pessoa, 8 de novembro de 1948; 60º da Proclamação da República. Onald Tigres dethung dello Decilo Guia lascans Ine Faustin CCT
 

@@ -23,11 +23,11 @@ Anula parcialmente o Orçamento da
 
 No uso das atribuições que lhe são conferidas pelo Ato Institucional nº 8 , de 02 de abril de 1968 e da Resolução nº 90, de 02 de setembro de 1968, da Assem-
 
-**Art. 12** - O Orgamento da Unidade Orçamentária 4.11 - COMISSÃO DE DESENVOLVI MENTO ECONÔMICO fica parcialmente anulado no elemento 4.1.2.00 - SERVIÇOS EM REGI
+**Art. 1º** - O Orgamento da Unidade Orçamentária 4.11 - COMISSÃO DE DESENVOLVI MENTO ECONÔMICO fica parcialmente anulado no elemento 4.1.2.00 - SERVIÇOS EM REGI
 
 **Parágrafo único** - Os recursos anulados são no valor de N) 200.000,00 (duzen
 
-**Art. 28** - Abre o crédito especial na Unidade Orçanentária 4.13 - DEPARTAMEN TO DE ADMINISTRAÇÃO GERAL, no elemento 4.1.2.00 - SERVIÇOS EM PEGIME DE PROGRAMA- ÇÃO ESPECIAL, no valor de N° 200.000,00 (duzentos mil cruzeiros novos), para fa - zer face as despesas com a Reforma Administrativa do Estado.
+**Art. 2º** - Abre o crédito especial na Unidade Orçanentária 4.13 - DEPARTAMEN TO DE ADMINISTRAÇÃO GERAL, no elemento 4.1.2.00 - SERVIÇOS EM PEGIME DE PROGRAMA- ÇÃO ESPECIAL, no valor de N° 200.000,00 (duzentos mil cruzeiros novos), para fa - zer face as despesas com a Reforma Administrativa do Estado.
 
 **Art. 39** - O crédito especial de que trata o artigo anterior correrá por con ta dos recursos anulados na Unidado Orçamentária 4.11 - COMISSÃO DE DESENVOLVIMEN
 
@@ -71,13 +71,13 @@ Anula parcialmente o Orçamento da
 
 No uso das atribuições que lhe são conferidas pelo Ato Institucional nº 8 , de 02 de abril de 1968 e da Resolução nº 90, de 02 de setembro de 1968, da Assem-
 
-**Art. 12** - O Orgamento da Unidade Orçamentária 4.11 - COMISSÃO DE DESENVOLVI MENTO ECONÔMICO fica parcialmente anulado no elemento 4.1.2.00 - SERVIÇOS EM REGI
+**Art. 1º** - O Orgamento da Unidade Orçamentária 4.11 - COMISSÃO DE DESENVOLVI MENTO ECONÔMICO fica parcialmente anulado no elemento 4.1.2.00 - SERVIÇOS EM REGI
 
 **Parágrafo único** - Os recursos anulados são no valor de N) 200.000,00 (duzen
 
-**Art. 28** - Abre o crédito especial na Unidade Orçanentária 4.13 - DEPARTAMEN TO DE ADMINISTRAÇÃO GERAL, no elemento 4.1.2.00 - SERVIÇOS EM PEGIME DE PROGRAMA- ÇÃO ESPECIAL, no valor de N° 200.000,00 (duzentos mil cruzeiros novos), para fa - zer face as despesas com a Reforma Administrativa do Estado.
+**Art. 2º** - Abre o crédito especial na Unidade Orçanentária 4.13 - DEPARTAMEN TO DE ADMINISTRAÇÃO GERAL, no elemento 4.1.2.00 - SERVIÇOS EM PEGIME DE PROGRAMA- ÇÃO ESPECIAL, no valor de N° 200.000,00 (duzentos mil cruzeiros novos), para fa - zer face as despesas com a Reforma Administrativa do Estado.
 
-**Art. 39** - O crédito especial de que trata o artigo anterior correrá por con ta dos recursos anulados na Unidado Orçamentária 4.11 - COMISSÃO DE DESENVOLVIMEN
+**Art. 3º** - O crédito especial de que trata o artigo anterior correrá por con ta dos recursos anulados na Unidado Orçamentária 4.11 - COMISSÃO DE DESENVOLVIMEN
 
 **Art. 4º** - Revogadas as disposições en contrário, a presente lei entrará vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DO PIAUÍ, em Teresina, 16 de abul de 1969 quem Bog SekonFian Luca do Mineiro de temo Selada, numerada, sancionada e promulgada a presente Lei, na Secretaria de Estado do Govêrno, aos dezesseis dias do mês de abril ano de mil novecentos e sessenta e nove. ница Aurino HiI do Govern Secre terio de Estado
 

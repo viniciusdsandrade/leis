@@ -21,8 +21,8 @@ LEI N.° 3.707, , de 19 de de 19/2 Concede título de "Cidadão Paraibano" ao Ir
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica concedido o título de Cidadão Paraibe no ao Irmão Pedro Augusto Porto Caminha.
+**Art. 1º** - Fica concedido o título de Cidadão Paraibe no ao Irmão Pedro Augusto Porto Caminha.
 
-**Art. 22** - Esta Lei entrard em vigor na data de 8 0a publicação, retogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 18 de dezembro de 1972; 84° de Proclamação da República. Синие А
+**Art. 2º** - Esta Lei entrard em vigor na data de 8 0a publicação, retogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 18 de dezembro de 1972; 84° de Proclamação da República. Синие А
 
 • 0 C F. O0R GOY L. IL PƯẼ: ! / 19.72 Em 2

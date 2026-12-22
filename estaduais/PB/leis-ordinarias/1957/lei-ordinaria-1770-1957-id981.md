@@ -25,6 +25,6 @@ LEI N. 1.770 de 20 de Abre credito especial para fins que especifica.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica aberto, pela Secretaria do Interior e Segurança Publica, o credito especial de setanta e um mil e govecentos cruzeiros ( ($ 71.900,00) para atender às despesas con a traneferência e aparelhamento da sede da Junta Comercial.
+**Art. 1º** - Fica aberto, pela Secretaria do Interior e Segurança Publica, o credito especial de setanta e um mil e govecentos cruzeiros ( ($ 71.900,00) para atender às despesas con a traneferência e aparelhamento da sede da Junta Comercial.
 
 **Art. 2º** - Esta Lei entrara em vigor na data de suapublicação, revogadas as disposições em contrário. Paláoio do Govêrno, no Estado da Paraíba, em João Pessoa, 20 de novembro de 1957, 69º da Proclamação da Republica.

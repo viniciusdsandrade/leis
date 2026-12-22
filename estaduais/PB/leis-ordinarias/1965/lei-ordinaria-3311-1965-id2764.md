@@ -21,12 +21,12 @@ LEI N.° 3.311 , de 14 de de 19 65 maio Reconhece de utilidade pública e subven
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica reconhecida de utilidade pública a Sociedade de S. Vicente de Paulo, da Paróquia de Monteiro.
+**Art. 1º** - Fica reconhecida de utilidade pública a Sociedade de S. Vicente de Paulo, da Paróquia de Monteiro.
 
-**Art. 29** - Fica o Poder Executivo autorizado a conceder u - ma subvenção de Cr$ 600. 000 (seiscentos mil cruzeiros) à Sociedade de S. Vi - cente de Paulo, da Paróquia de Monteiro (subvenção anual).
+**Art. 2º** - Fica o Poder Executivo autorizado a conceder u - ma subvenção de Cr$ 600. 000 (seiscentos mil cruzeiros) à Sociedade de S. Vi - cente de Paulo, da Paróquia de Monteiro (subvenção anual).
 
-**Art. 39** - Fica, igualmente, autorizado o Chefe do Poder Executivo a abrir no corrente exercício, o crédito necessário e que o mesmo conste nos Orçamentos do Estado dos exercícios posteriores.
+**Art. 3º** - Fica, igualmente, autorizado o Chefe do Poder Executivo a abrir no corrente exercício, o crédito necessário e que o mesmo conste nos Orçamentos do Estado dos exercícios posteriores.
 
-**Art. 49** - Esta Lei entrará em vigor na data de sua publica ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 14 de maio de 1965; ano 779 da Proclamação da República. etio forame
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publica ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 14 de maio de 1965; ano 779 da Proclamação da República. etio forame
 
 URL

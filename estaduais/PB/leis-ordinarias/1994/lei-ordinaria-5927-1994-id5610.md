@@ -39,13 +39,13 @@ Fl.02
 
 cruzamento do Riacho Curimataú com a estrada Pilar/Mata da Bandeira, daí segue por uma linha reta ao cruzamento do Riacho AntA com a rodovia BR-230, daí segue uma linha reta à foz do Riacho T~mbaúba no Riacho Gurinhém, segue pelo Riacho Gurinhém a montante até a foz do Riacho Ribeiro, segue por este a montante até a foz do Riacho da Lagoa Cercada.
 
-Art. 2Q - O Município de Sobrado fica integr~ do à Comarca de Sapé.
+Art. 2º - O Município de Sobrado fica integr~ do à Comarca de Sapé.
 
-Art. 3Q - A instalação do Município dar-se-á em lQ de janeiro com a posse do Prefeito, Vice-Prefeito e Vereadores eleitos em pleito direto e simultâneo com os demais municípios do País.
+Art. 3º - A instalação do Município dar-se-á em lQ de janeiro com a posse do Prefeito, Vice-Prefeito e Vereadores eleitos em pleito direto e simultâneo com os demais municípios do País.
 
-Art. 4Q - Esta Lei entra em vigor na data de sua publicação •
+Art. 4º - Esta Lei entra em vigor na data de sua publicação •
 
-Art. 5Q - Revogam-se as disposições em contrá rio.
+Art. 5º - Revogam-se as disposições em contrá rio.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 29 de abril de 1994; l06Q da Proclamação da República.
 

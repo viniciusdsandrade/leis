@@ -21,10 +21,10 @@ LEI Nº2.643, de 20 de Dezembro de 19 61. Cria o distrito de S. Domingos
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica criado no município de Cabaceiras o dis - trito de S. Domingos, com séde no povoado de igual nome, que é elevado à categoria de distrito e cujos limites sao os seguintes Com 1 distrito da séde: Partindo pelo Riacho Algodoais, desde o limite do município de Cabaceiras com o município de Sao João do Cariri até a Fazenda Cacimbas, seguindo pela estrada car roçável que vai da Fazenda Cacimbas ao Sítio Cruz, na margem do açude Boqueirao; Com o distrito de Potira: Partindo da foz do Riacho do Bolão, seguindo por seu cruso até a Fazenda Cachoeiras e daí por uma linha reta em direção ao poente, até encontrar os limites do município de Sao Joao do Cariri, ficando a Fazenda Pedra Dagua, para Potira e Quixaba, para São Domingos.
+**Art. 1º** - Fica criado no município de Cabaceiras o dis - trito de S. Domingos, com séde no povoado de igual nome, que é elevado à categoria de distrito e cujos limites sao os seguintes Com 1 distrito da séde: Partindo pelo Riacho Algodoais, desde o limite do município de Cabaceiras com o município de Sao João do Cariri até a Fazenda Cacimbas, seguindo pela estrada car roçável que vai da Fazenda Cacimbas ao Sítio Cruz, na margem do açude Boqueirao; Com o distrito de Potira: Partindo da foz do Riacho do Bolão, seguindo por seu cruso até a Fazenda Cachoeiras e daí por uma linha reta em direção ao poente, até encontrar os limites do município de Sao Joao do Cariri, ficando a Fazenda Pedra Dagua, para Potira e Quixaba, para São Domingos.
 
-**Art. 22** - Fica criado no distrito de Sao Domingos um Cartório do Registro Civil de Pessoas Naturais, na forma da Lei em vigor.
+**Art. 2º** - Fica criado no distrito de Sao Domingos um Cartório do Registro Civil de Pessoas Naturais, na forma da Lei em vigor.
 
-**Art. 32** - Esta Lei entrará em vigor na data de sua publi caçao, revogadas as disposições em contrário. em Joao Pessoa, Palacio do Governo do Estado, da Paraiba, 20 de desembro de 1961; 72% da Preclamação da República. Jeans
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publi caçao, revogadas as disposições em contrário. em Joao Pessoa, Palacio do Governo do Estado, da Paraiba, 20 de desembro de 1961; 72% da Preclamação da República. Jeans
 
 PODEICADO NO DIO. TESTA LATA @ Em 22 / 12 -/ 19.61

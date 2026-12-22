@@ -19,13 +19,13 @@ GOVÊRNO DA PARAIBA outubro de 1961 LE1 N. 2.400, de 12 de Concede pensão a vi�
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legialativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 18** - Fica o Chefe do Executivo autorizado a conce der a Dona Maria das Neves Almeida do Nascimento, viúva do Oficial de Justiça Antônio Ananias do Nascimento, uma pensão mensal de C$3.000,00.
+**Art. 1º** - Fica o Chefe do Executivo autorizado a conce der a Dona Maria das Neves Almeida do Nascimento, viúva do Oficial de Justiça Antônio Ananias do Nascimento, uma pensão mensal de C$3.000,00.
 
 Art. 2e - Esta pensão valerá enquanto a beneficiária permanecer sem contrair novo matrimônio.
 
 Art. 3ª - Os benefícios desta pensão serão extensivos aos filhos menores do casal.
 
-**Art. 42** - Para atender à presente despesa, no exerci - cio vigente, fica, igualmente, autorizada a abertura de un crédito especial de C$36.000,00, para ocorrer ao pagamento da citada pen - sãO .
+**Art. 4º** - Para atender à presente despesa, no exerci - cio vigente, fica, igualmente, autorizada a abertura de un crédito especial de C$36.000,00, para ocorrer ao pagamento da citada pen - sãO .
 
 Art. 5ª - Esta lei entrará en vigor na data de sua pu- blioação, sendo revogadas as disposições en contrário. Palácio do Govêrno do Batado da Paraíba, em João Pessoa 12 de outubro de 1961; 72ª da Proclámação da Repúblioa. edia umbt
 

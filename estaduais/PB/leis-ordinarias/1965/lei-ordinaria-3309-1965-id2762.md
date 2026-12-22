@@ -21,9 +21,9 @@ LEI N.° 3.309 , de 8 de MATO de 19 65. Altera dispositivos da Lei nº 1.517, de
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - O Parágrafo único do art. 38, da Lei n9 1.517, de 3 de setembro de 1956, passará a ter a seguinte redação: "Se a resposta afirmativa obtiver pelo menos doia terços (2/3), dos deputados da Assembléia, o Presidente fará nova consulta ao Plenário sôbre o tempo não excedente de cinco (5) anos, durante o qua, o condenado deverá ficar inabilitado para o exercício de qualquer função públicaồ.
+**Art. 1º** - O Parágrafo único do art. 38, da Lei n9 1.517, de 3 de setembro de 1956, passará a ter a seguinte redação: "Se a resposta afirmativa obtiver pelo menos doia terços (2/3), dos deputados da Assembléia, o Presidente fará nova consulta ao Plenário sôbre o tempo não excedente de cinco (5) anos, durante o qua, o condenado deverá ficar inabilitado para o exercício de qualquer função públicaồ.
 
-**Art. 29** - O art. 47, da Lei nº 1.517, de 3 de setembro de 1956, passa a ter a seguinte redação: "Art. 47 - Ao receber a denúncia, o Presidente d a Comissão Especial providenciará para que a mesma seja publicada no Diá rio do Poder Legislativo, depois do que designará dia, local e hora para o interrogatório do acusado, o que se fará dentro de quinze (15) dias, contar do despacho do recebimento."
+**Art. 2º** - O art. 47, da Lei nº 1.517, de 3 de setembro de 1956, passa a ter a seguinte redação: "Art. 47 - Ao receber a denúncia, o Presidente d a Comissão Especial providenciará para que a mesma seja publicada no Diá rio do Poder Legislativo, depois do que designará dia, local e hora para o interrogatório do acusado, o que se fará dentro de quinze (15) dias, contar do despacho do recebimento."
 
 **§ 19** - Quarenta e oito (48) horas após a publicação o ficial da denúncia e após a entrega, dentro dêsse prazo, de exemplares do Diário do Poder Legislativo a todos os deputados, serã a matéria in -
 
@@ -37,21 +37,21 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **§ 49** - Encerrada a discussão e submetida a de - núncia a votação secreta, será ela, com a representação e os docu - mentos que a instruam, arquivada se não fôr considerada objeto de de liberação por dois terços (2/3) dos deputados que integram a Assem - bléia.ẠỗỌẠạ
 
-**Art. 39** - O art. 53 passará a ter a seguinte redação: "Art. 53 - Decorridos os prazos de que fala o ar tigo anterior, com o libelo e com a contrariedade ou sem êles serão os autos remetidos ao Presidente da Comissão Especial, que marca - rá día para julgamento, dando imediata ciência do seu despacho ao Pre sidente da Assembléia, que convocará sessão especial para êsse fim. "
+**Art. 3º** - O art. 53 passará a ter a seguinte redação: "Art. 53 - Decorridos os prazos de que fala o ar tigo anterior, com o libelo e com a contrariedade ou sem êles serão os autos remetidos ao Presidente da Comissão Especial, que marca - rá día para julgamento, dando imediata ciência do seu despacho ao Pre sidente da Assembléia, que convocará sessão especial para êsse fim. "
 
-**Art. 49** - O art. 55 passará a ter a seguinte redação: • "Art. 55 - No dia e hora marcados para o julga - mento, a Assembléia se reunirá e, verificada a presença de, pelo menos, metada mais um dos seus membros, dará a chamada das partes, acusador e acusado.
+**Art. 4º** - O art. 55 passará a ter a seguinte redação: • "Art. 55 - No dia e hora marcados para o julga - mento, a Assembléia se reunirá e, verificada a presença de, pelo menos, metada mais um dos seus membros, dará a chamada das partes, acusador e acusado.
 
-**Art. 59** - O Art. 50 passará a ter a seguinte rédação; ẠArt. 59 - Ultimados os debates, serão as par - tes retiradas do recinto e o Presidente fará um relatório sucinto dos
+**Art. 5º** - O Art. 50 passará a ter a seguinte rédação; ẠArt. 59 - Ultimados os debates, serão as par - tes retiradas do recinto e o Presidente fará um relatório sucinto dos
 
 fundamentos da acusação e da defesa, bem como das provas, subme - tendo, a seguir, o caso a julgamento.
 
-**Art. 69** - O art. 60, passará a ter a seguinte redação: "Art. 60 - O julgamento obedecerá ao mesmo rl to estabelecido nos artigos 38 e 39, desta Lei.
+**Art. 6º** - O art. 60, passará a ter a seguinte redação: "Art. 60 - O julgamento obedecerá ao mesmo rl to estabelecido nos artigos 38 e 39, desta Lei.
 
-**Art. 79** - O Art. 64, passará a ter a seguinte redação: "Art. 64 - Desde o momento em que a denúncia fôr considerada objeto de deliberação, ficará o Prefeito afastado de suas funções, até final julgamento do processo, quando será decretada a perda do cargo ou a volta ao exercício do mesmo, de acôrdo con as determinações desta Lei (arta. 38 e 47, $ 49)."
+**Art. 7º** - O Art. 64, passará a ter a seguinte redação: "Art. 64 - Desde o momento em que a denúncia fôr considerada objeto de deliberação, ficará o Prefeito afastado de suas funções, até final julgamento do processo, quando será decretada a perda do cargo ou a volta ao exercício do mesmo, de acôrdo con as determinações desta Lei (arta. 38 e 47, $ 49)."
 
-**Art. 89** - Ficam revogados os artigos 65, 66, 67, 68 , 69, 70, 71, 72, 73, 74, 75, 80 e 83, da Lei n° 1.517, de 3 de setembro de 1956.
+**Art. 8º** - Ficam revogados os artigos 65, 66, 67, 68 , 69, 70, 71, 72, 73, 74, 75, 80 e 83, da Lei n° 1.517, de 3 de setembro de 1956.
 
-**Art. 99** - O art. 78, passará a ter a seguinte redação; "Art. 78 - Fica criada uma Comissão Especial Legislativa, órgão temporário, que funcionará para cada caso, com - pôsto de cinco (5) deputados, eleitos pelo Plenário da Assembléia, em votação secreta, entre os membros dos diversos partidos, obedecendo o critério da representação proporcional."
+**Art. 9º** - O art. 78, passará a ter a seguinte redação; "Art. 78 - Fica criada uma Comissão Especial Legislativa, órgão temporário, que funcionará para cada caso, com - pôsto de cinco (5) deputados, eleitos pelo Plenário da Assembléia, em votação secreta, entre os membros dos diversos partidos, obedecendo o critério da representação proporcional."
 
 **Art. 10** - O art. 79, passará a ter a seguinte redação: "Art. 79 - A Comissão Especial será o órgão pre parador de inquérito nos processos instaurados contra o Governador, os Secretários de Estado e os Prefeitos Municipais, por crimes e de responsabilidade.
 

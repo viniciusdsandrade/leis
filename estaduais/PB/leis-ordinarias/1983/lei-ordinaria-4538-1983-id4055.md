@@ -21,8 +21,8 @@ LEI N.° 4.538 de 19 83 novembro Reconhece de Utilidade Pública a CASA DO CAMIN
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica reconhecida de Utilidade Pública a CA SA DO CAMINHO, com sede e fôro na cidade de Sousa neste Estado.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a CA SA DO CAMINHO, com sede e fôro na cidade de Sousa neste Estado.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João PeS soa, 18 de novembro de 1983; 950 da Proclamação da República. микро WILSON LENTE BRAGA VGOVERNADOR Luiz Silvio Ramalho Secretário do Interior e Justiça
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João PeS soa, 18 de novembro de 1983; 950 da Proclamação da República. микро WILSON LENTE BRAGA VGOVERNADOR Luiz Silvio Ramalho Secretário do Interior e Justiça
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 22111 / 1983 zuleite

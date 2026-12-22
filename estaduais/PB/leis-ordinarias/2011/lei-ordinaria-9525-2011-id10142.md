@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica instituída a Campanha Pennanente de Esclarecimento e Prevenção do Contágio de Hepatite dos Tipos B e C, voltada a profissionais de salão de beleza e estabelecimentos congêneres, em especial:
+**Art. 1º** Fica instituída a Campanha Pennanente de Esclarecimento e Prevenção do Contágio de Hepatite dos Tipos B e C, voltada a profissionais de salão de beleza e estabelecimentos congêneres, em especial:
 
 I - cabeleireiros;
 
@@ -41,7 +41,7 @@ V - manicures;
 
 VI - outros profissionais na área de estética, inclusive depilação.
 
-**Art. 20** A campanha terá por finalidade prestar infonnações no sentido de orientar os profissionais indicados no art.! o quanto à prevenção da Hepatite dos Tipos B e C em seu ambiente de trabalho, inclusive:
+**Art. 2º** A campanha terá por finalidade prestar infonnações no sentido de orientar os profissionais indicados no art.! o quanto à prevenção da Hepatite dos Tipos B e C em seu ambiente de trabalho, inclusive:
 
 I - riscos de contágio;
 

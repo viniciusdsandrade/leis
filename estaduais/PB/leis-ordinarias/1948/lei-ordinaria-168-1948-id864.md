@@ -19,10 +19,10 @@ ESTADO DA PARAIBA SECRETARIA DA ASSEMBLETA LEGISLATIVA
 
 LEI N° 168, DE 5 DE NOVEMBRO DE 1948 Restaura as antigas denominações das vilas de Ibura Andresa, do município de Pianco. "O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:"
 
-**Art. 18** - As vilas de Ibura e Andresa, do my nicípio de Plancó, voltarão a ter as suas denominações de Olho Dágua e Nova Olinda.
+**Art. 1º** - As vilas de Ibura e Andresa, do my nicípio de Plancó, voltarão a ter as suas denominações de Olho Dágua e Nova Olinda.
 
-**Art. 28** - A presente Lei entrará em vigor no dia 18 de Janeiro de 1949•
+**Art. 2º** - A presente Lei entrará em vigor no dia 18 de Janeiro de 1949•
 
-**Art. 38** - Revogam-se as disposições em con - trario. Paço da Assembléia Legislativa do Estado da Paraiba, em 5 de Novembro de 1948. Havia didii sirakant PRESIDENTE tarsk krilherme trantz / 10 SECRETARI 20 SECRETARI
+**Art. 3º** - Revogam-se as disposições em con - trario. Paço da Assembléia Legislativa do Estado da Paraiba, em 5 de Novembro de 1948. Havia didii sirakant PRESIDENTE tarsk krilherme trantz / 10 SECRETARI 20 SECRETARI
 
 PALICADA no Diário Oficial de de novembro corrente. SE RECARIA DO ASSEMOLIA, de novembro de 1949. lª Secretacio

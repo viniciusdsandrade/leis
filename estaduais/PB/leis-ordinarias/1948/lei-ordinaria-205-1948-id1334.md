@@ -21,8 +21,8 @@ LEI N° 205, DE 11 DE NOVEMBRO DE 1948 Concede pensao ao proresso Jose Vicente B
 
 o Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Ficam elevados para 0$ 500,00 (Qui nhentos cruzeiros) os proventos da jubilação concedida, pe 1o Estado, ao Professor José Vicente Bezerra do Vale.
+**Art. 1º** - Ficam elevados para 0$ 500,00 (Qui nhentos cruzeiros) os proventos da jubilação concedida, pe 1o Estado, ao Professor José Vicente Bezerra do Vale.
 
-**Art. 28** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, em 11 de Novembro de 1948. PRESIDENTE Jenk Trante 10 SECRETÁRIO 2O SECRETÁRIO
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, em 11 de Novembro de 1948. PRESIDENTE Jenk Trante 10 SECRETÁRIO 2O SECRETÁRIO
 
 Publieada no DIÍRIO OFICIAL de 15 de novembro do corrente ano. ABCRUTAHIA DA ABSBMBLÉIA, 13-Novembro-1948 lª Secretário

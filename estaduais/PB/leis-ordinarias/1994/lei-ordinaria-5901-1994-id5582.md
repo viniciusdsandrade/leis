@@ -59,7 +59,7 @@ IV - A Oeste: com os Municipios de Pedra Lavrada e Picui.
 
 integrado a Comarca de Cuite.
 
-Art. 3Q - A instalaçao do Municipio
+Art. 3º - A instalaçao do Municipio
 
 dar-se-a
 

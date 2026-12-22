@@ -23,8 +23,8 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a abrir o crédito especial de (r$ 500.000,00 (quinhentos mil cruzei ros) para construção da Casa "Padre Zé Coutinho".
 
-**Art. 22** - O crédito a que se refere o artigo anteri or deverá ser pago em dois (2) exercícios.
+**Art. 2º** - O crédito a que se refere o artigo anteri or deverá ser pago em dois (2) exercícios.
 
-**Art. 32** - Esta Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, en João Peg soa, 17 de Dezembro de 1960; 72ª da Proclamação da República.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, en João Peg soa, 17 de Dezembro de 1960; 72ª da Proclamação da República.
 
 PUP: ADO NO D.O. D FATA ąłąÙ "18! 12 060 Rupiem : 21 - 12-60 2 22• 12 - 60.

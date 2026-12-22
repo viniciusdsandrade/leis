@@ -21,8 +21,8 @@ LEI N.° 4.595 , de 27 de junho "Denomina de Dr .AUGUS TO DE ALMEIDA a estrada P
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica denominada de "Dr. AUGUSTO DE ALMEIDA" a estrada PB-057 que liga os municípios de Guarabira a Mamanguape.
+**Art. 1º** - Fica denominada de "Dr. AUGUSTO DE ALMEIDA" a estrada PB-057 que liga os municípios de Guarabira a Mamanguape.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua pu blicação revogadas as disposições em contrário. PALACIO DO COVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de junho de 1984;968 da Proclamação da República. JOSE CARLOS DA SILVA JUNIOR GOVERNADOR EM EXERCICIO Bez meso Augusto de Ameida. Hermano Augusto de Almeida Secretário dos Transportes e Obras
+**Art. 2º** - Esta Lei entrará em vigor na data de sua pu blicação revogadas as disposições em contrário. PALACIO DO COVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de junho de 1984;968 da Proclamação da República. JOSE CARLOS DA SILVA JUNIOR GOVERNADOR EM EXERCICIO Bez meso Augusto de Ameida. Hermano Augusto de Almeida Secretário dos Transportes e Obras
 
 POBLICADO NO D. OFICIAL DESTA DATA 5m229: 06 \_/ 84

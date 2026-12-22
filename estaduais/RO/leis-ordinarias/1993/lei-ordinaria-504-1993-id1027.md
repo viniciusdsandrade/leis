@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 504, de 27 de julho de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ##f t GOVERNO DO ESTADO DE RONDÔNIA f; ; GOVERNADORIA -CASA CIVIL
 
 LEI NQ 504 , DE 27 DE JULHO DE 1993.
@@ -23,17 +25,17 @@ trás providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguin te Lei,
 
-Art. 1Q - As oficinas e empresas de suca tas ficam obrigados a manter, em livro próprio, o registro dos car ros destinados ao desmanche para venda de peças e acessórios. i
+Art. 1º - As oficinas e empresas de suca tas ficam obrigados a manter, em livro próprio, o registro dos car ros destinados ao desmanche para venda de peças e acessórios. i
 
-Art. 2Q - Constarão no livro de registro a identificação do último proprietário, C.P.F, endereço, marca e tipo de veículo, cor original, número do chassi, ano de fabrica ção, número da placa e data de entrada na oficina.
+Art. 2º - Constarão no livro de registro a identificação do último proprietário, C.P.F, endereço, marca e tipo de veículo, cor original, número do chassi, ano de fabrica ção, número da placa e data de entrada na oficina.
 
-Art. 3Q - Os responsáveis pelas oficinas e empresas de sucatas terão o prazo de 30 dias a partir da vigên cia desta Lei para regularizarem a situação de suas empresas jun to ao Departamento Estadual de Trânsito-DETRANe Delegacia Especia lizada de Furtos e Roubos de Veículos Automotores, da Polícia C^L vil.
+Art. 3º - Os responsáveis pelas oficinas e empresas de sucatas terão o prazo de 30 dias a partir da vigên cia desta Lei para regularizarem a situação de suas empresas jun to ao Departamento Estadual de Trânsito-DETRANe Delegacia Especia lizada de Furtos e Roubos de Veículos Automotores, da Polícia C^L vil.
 
-Art. 4Q - As oficinas desmontadoras e em
+Art. 4º - As oficinas desmontadoras e em
 
 presas de sucatas, ficam obrigadas a partir da publicação desta Lei, a proceder também, ao registro dos motores, acessórios e chás sis já existentes em seus estabelecimentos.
 
-Art. 5Q - A fiscalização e a autorização para o desmanche ficam a cargo do Departamento Estadual de Trâns\_i to-DETRAN e respectivas Ciretran's.
+Art. 5º - A fiscalização e a autorização para o desmanche ficam a cargo do Departamento Estadual de Trâns\_i to-DETRAN e respectivas Ciretran's.
 
 '^ .\*?>\*
 

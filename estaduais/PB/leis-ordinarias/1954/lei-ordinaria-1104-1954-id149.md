@@ -23,15 +23,15 @@ O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta 
 
 **Art. 1°** - Ficam criadas no Quadro Permanente do Estado, sessenta e nove (69) carros de Professor Catelático, Padrão "N", com a lotação dos seus ocupantes fixada nos Colégios Istaduais de João Pessoa e Campina Grande, em número de quarenta (40) e vinte e nove (29), respectivamente.
 
-**Art. 20** - Ficam extintos sessenta e cinco (65) carros de Professor Catedrático, padrão "J", sendo trinta e sete (37) lotados no Colégio Estadual de João Pessoa e vinte e oito (28) no de Camrina Grande.
+**Art. 2º** - Ficam extintos sessenta e cinco (65) carros de Professor Catedrático, padrão "J", sendo trinta e sete (37) lotados no Colégio Estadual de João Pessoa e vinte e oito (28) no de Camrina Grande.
 
-**Art. 39** - Os atuais ocupantes dos cargos óra extintos passarao a integrar os criados no artigo le da presente Lei, con as obrigações definidas na Lei n° 864, de 30 de dezem - bro de 1952, em seus artigos 92 e 102 e parágrafos respectivos.
+**Art. 3º** - Os atuais ocupantes dos cargos óra extintos passarao a integrar os criados no artigo le da presente Lei, con as obrigações definidas na Lei n° 864, de 30 de dezem - bro de 1952, em seus artigos 92 e 102 e parágrafos respectivos.
 
 **Art. 4º** - Fica o Poder Executivo autorizado a abrir o crédito especial para a execução desta Lei.
 
-**Art. 58** - A presente Lei entrará em vigor em 1º de março de 1955.
+**Art. 5º** - A presente Lei entrará em vigor em 1º de março de 1955.
 
-**Art. 69** - Revogam-se as disposições em con - trário.
+**Art. 6º** - Revogam-se as disposições em con - trário.
 
 Publicado no DIÁRIO OFICIAL desta data. GABINETE CTVIL DO COTE ADOR, 15/Dezembro/1954 SECRETÁRIO DO GOVÊRNO
 

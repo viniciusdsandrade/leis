@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Ficam os hospitais públicos ou privados obrigados a comunicarem, formalmente, as Delegacias de Polícia mais próximas, quando do atendimento de mulheres, crianças e adolescentes vítimas de agressão física em seus pronto-socorros no Estado da Paraíba.
+**Art. 1º** Ficam os hospitais públicos ou privados obrigados a comunicarem, formalmente, as Delegacias de Polícia mais próximas, quando do atendimento de mulheres, crianças e adolescentes vítimas de agressão física em seus pronto-socorros no Estado da Paraíba.
 
 Art. 2" Os dados de preenchimento na comunicação formal descrita no art. 10 desta Lei deverão contemplar:
 

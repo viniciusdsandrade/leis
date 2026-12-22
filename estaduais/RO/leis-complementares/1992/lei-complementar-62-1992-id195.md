@@ -51,7 +51,7 @@ IV - recursos decorrentes da amortização de financiamentos efetuados pelo Fund
 
 **Art. 4º** - O Fundo de Apoio à Recuperação de Áreas Degradas e Encapoeiradas - FUNDERCAP será gerenciado pelo Conselho Estadual de Política Agrícola que aprovará o seu programa anual de trabalho e a respectiva prestação de contas movimentados através do Banco do Estado de e os seus recursos Rondônia S/A.
 
-**Art. 50** - O Poder Executivo regulamenta rá a presente Lei Complementar, no prazo de 60 (sessenta) dias, após sua publicação.
+**Art. 5º** - O Poder Executivo regulamenta rá a presente Lei Complementar, no prazo de 60 (sessenta) dias, após sua publicação.
 
 **Art. 69** - Esta Lei Complementar entra em vigor na data de sua publicação.
 

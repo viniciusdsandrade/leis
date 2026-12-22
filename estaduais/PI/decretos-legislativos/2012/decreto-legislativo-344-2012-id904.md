@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 344, de 03 de julho de 2012
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 BS7:ADO DO nA.vJ ASSEJIlUlUA LBGISLATlVA
 
 DECRETO LEGISLATIVO N° 344 DE 3 DE JULHO DE 2012
@@ -23,9 +25,9 @@ o PRESIDE TE DA A SEMBLEIA LEGI LATIV A DO ESTADO DO PlAUt Fa90 saber que 0 Pode
 
 DECRETO LEGISLATIVO
 
-**Art. 10** Fica aprovada a indicacao do nome de Barbara Olimpia Ramos de Melo para compor 0 Colendo Conselho Estadual de Educacso, na qualidade de Suplente.
+**Art. 1º** Fica aprovada a indicacao do nome de Barbara Olimpia Ramos de Melo para compor 0 Colendo Conselho Estadual de Educacso, na qualidade de Suplente.
 
-**Art. 20** Este Decreto Legislative entra em vigor na data de sua publicacao.
+**Art. 2º** Este Decreto Legislative entra em vigor na data de sua publicacao.
 
 Q
 

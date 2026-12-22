@@ -21,10 +21,10 @@ LEI N.° 5.049 , de 21 de de 19 88 junho Revoga a Lei n° 4.883, de 11 de novemb
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica revogada a Lei nº 4.883, de 11 de novembro de 1986.
+**Art. 1º** - Fica revogada a Lei nº 4.883, de 11 de novembro de 1986.
 
-**Art. 28** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 21 de junho de 1988; 1009 da Proclamação da República. mis em Yar TARCISIO DE MIRANDA BURITY GOVERNADOR Jose Virgolino de Alencar Secretário das Finanças Luiz Carlos Buriti Pereira Secretário Chefe do Gabinete do Planejamento e Ação Governamental
+**Art. 3º** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 21 de junho de 1988; 1009 da Proclamação da República. mis em Yar TARCISIO DE MIRANDA BURITY GOVERNADOR Jose Virgolino de Alencar Secretário das Finanças Luiz Carlos Buriti Pereira Secretário Chefe do Gabinete do Planejamento e Ação Governamental
 
 PUBLICA O NO D. OFICIAL • DATA 06 / 19.39 JO GQYERNADOR GABINE

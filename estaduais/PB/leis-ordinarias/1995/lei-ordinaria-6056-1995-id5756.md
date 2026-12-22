@@ -27,7 +27,7 @@ Art. lQ - Fica concedida aos servidores do Tribunal de Contas do Estado da Para�
 
 Parágrafo Onico - Os efeitos desta lei estendem-se às pensões e aos proventos de aposentadoria e reforma.
 
-Art. 2Q - A antecipação de que trata o artigo anterior será deduzida quando da concessão de reajuste geral aos servidores estaduais.
+Art. 2º - A antecipação de que trata o artigo anterior será deduzida quando da concessão de reajuste geral aos servidores estaduais.
 
 Publicado Diá rio Ofiicial DESTA DATA \, \_À\_j\_ \_\_Q 5 ·. q~t ~~ Em, \_
 
@@ -35,10 +35,10 @@ Fl 02 • GOVERNO DO ESTADO DA PARAIBA
 
 de sua
 
-ART. 3Q - Esta lei entr a em vigo r na data pub lica ção .
+ART. 3º - Esta lei entr a em vigo r na data pub lica ção .
 
 con trár io.
 
-ART. 4Q - Revo gam -se as disp osiç ões em
+ART. 4º - Revo gam -se as disp osiç ões em
 
 , em João PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA úbli ca. Pess oa 16 de maio de 1995 ; 107 da Proc lama ção da Rep

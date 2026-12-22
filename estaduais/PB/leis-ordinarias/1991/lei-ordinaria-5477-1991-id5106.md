@@ -23,11 +23,11 @@ Reconhece de Utilidade Pública a Associação Comunitária Padre Anacleto do Di
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanctono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de Utilidade Pública a Associação Comunitária Padre Anacleto do Distrito de Fazenda Nova, no Município de Uiraúna, neste Estado.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Associação Comunitária Padre Anacleto do Distrito de Fazenda Nova, no Município de Uiraúna, neste Estado.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 39** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa,07 de outubro de 1991; 1039 da Proclamação da República.
 

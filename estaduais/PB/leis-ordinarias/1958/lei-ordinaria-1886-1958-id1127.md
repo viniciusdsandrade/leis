@@ -19,7 +19,7 @@ GOVÊRNO DA PARAÍBA LEl N. 1886 de 4 de dezembro de 19 58 Abre credito especial
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Iei:
 
-**Art. 19** - Fica aberto pela Secretaria da Educação e Cultura o crcdito especial de €° 10.000,00 (dez mil cruzeiros) para atender, no corrente exercício, as obrigações decorrentes da Lei n° 944, de 26 de ouiubro de 1953, que instituiu o "Premio Napoleão Tay reanoại.
+**Art. 1º** - Fica aberto pela Secretaria da Educação e Cultura o crcdito especial de €° 10.000,00 (dez mil cruzeiros) para atender, no corrente exercício, as obrigações decorrentes da Lei n° 944, de 26 de ouiubro de 1953, que instituiu o "Premio Napoleão Tay reanoại.
 
 **Art. 2º** - A presente lei entrará en vigor na data de sua publicação, revogadas as disposições em contrario. Palácio do Govêrro do Estado da Paraíba, em João Pessoa, 4 de dezembro de 19b5, ¡ve da Proclamação da República.
 

@@ -21,6 +21,6 @@ LEI N.° 3.620 Reconhece de utilidade pública Instituto Dr. João Tavares, da "
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Podar Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica reconhecido de utilidade pública o Ins tituto Dr. João Tavares, da "Loja Maçônica Augusto Simões n° 12".
+**Art. 1º** - Fica reconhecido de utilidade pública o Ins tituto Dr. João Tavares, da "Loja Maçônica Augusto Simões n° 12".
 
-**Art. 22** - Esta lei entrará em vigor na data da sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- dão da República. de agôsto de 1970; 82º da Proclama soa, 4
+**Art. 2º** - Esta lei entrará em vigor na data da sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- dão da República. de agôsto de 1970; 82º da Proclama soa, 4

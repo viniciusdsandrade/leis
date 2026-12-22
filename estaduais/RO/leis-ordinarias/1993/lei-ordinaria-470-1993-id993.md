@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 470, de 12 de abril de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DE RONDÔNIA
 
 ASSEMBLÉIA LEGISLATIVA
@@ -23,7 +25,7 @@ Matéria vetada pelo Governador do Estado e mantida pela Assembléia Legislativa
 
 A Assembléia Legislativa do Estado de Rondônia manteve e eu, Silvernani Santos, Presidente da Assembléia Legislativa, nos termos do § 7Q do art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-Art. 1Q - Fica instituído, nas Escolas Esta duais de 1Q e 2Q graus, na primeira semana de Outubro, o Debate Escolar, anual, sobre o Estatuto da Criança e do Ado lescente.
+Art. 1º - Fica instituído, nas Escolas Esta duais de 1Q e 2Q graus, na primeira semana de Outubro, o Debate Escolar, anual, sobre o Estatuto da Criança e do Ado lescente.
 
 **§ 1°** - Os dois primeiros dias da semana, ficam reservados para estudo, debates e planejamento de ativi dades, envolvendo professores, diretores, coordenadores pe dagógicos e psicólogos, lotados na Escola.
 
@@ -31,7 +33,7 @@ Art. 1Q - Fica instituído, nas Escolas Esta duais de 1Q e 2Q graus, na primeira
 
 **§ 3°** - O último dia da semana, na sede de cada Município, haverá um debate público, envolvendo representan tes de alunos de 1° e 2Q Graus, do Ministério Público, dos magistrados, das APPs e outras, sob a coordenação da Secre taria de Estado da Educação - SEDUC, tendo como tema, o re ferido Estatuto, quando serão estabelecidas prioridades de ordem prática para a aplicação da referida Lei.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 2º - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 39** - Revogam-se as disposições em contrá rio,
 

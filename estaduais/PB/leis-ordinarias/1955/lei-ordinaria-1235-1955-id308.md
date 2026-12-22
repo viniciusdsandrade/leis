@@ -21,8 +21,8 @@ LEI N° 1.235, DE 22 DE JUIHO DE 1955. concede pensao a d. Joal fa de Cavalcanti
 
 O Presidente da Assembléia faz saber que o Poder Legia- lativo do Batado decreta • promulga a seguinte lei:
 
-**Art. 10** - Fica concedida a d. Josefa de Cavalcanti Araú Jo, viúva do ex-servidor público José Cavalcanti de Albuquerque, a pensão mensal de (¿ 550,00 (quinhentos e cinquenta cruseiros).
+**Art. 1º** - Fica concedida a d. Josefa de Cavalcanti Araú Jo, viúva do ex-servidor público José Cavalcanti de Albuquerque, a pensão mensal de (¿ 550,00 (quinhentos e cinquenta cruseiros).
 
-**Art. 28** - Fica o Poder Executivo autorizado • abrir, no corrente exercício, o crédito especial até a importância de @$ .... 3.300,00 (três mil e trezentos cruzeiros) para cumprimento da pra sente lei.
+**Art. 2º** - Fica o Poder Executivo autorizado • abrir, no corrente exercício, o crédito especial até a importância de @$ .... 3.300,00 (três mil e trezentos cruzeiros) para cumprimento da pra sente lei.
 
-**Art. 38** - Revogam¿se as disposições en contrário. Paço da Assembléia Legislativa do Batado da Paraíba, 22 de Julho de 1955• PRESIDENTE Selansensatantan 10 SECRETARIO Eduardo Mencairenui 28 SECRETÁRIO (Publicado no DIÁRIO LEGIELATIVO de 2L-julho-1955)
+**Art. 3º** - Revogam¿se as disposições en contrário. Paço da Assembléia Legislativa do Batado da Paraíba, 22 de Julho de 1955• PRESIDENTE Selansensatantan 10 SECRETARIO Eduardo Mencairenui 28 SECRETÁRIO (Publicado no DIÁRIO LEGIELATIVO de 2L-julho-1955)

@@ -33,7 +33,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa 
 
 **Art. 3º** - As despesas decorrentes da aplicação desta Lei correrão por conta da dotação orçamentária própria, consignados no Orçamento-Programa, suplementadas, se necessário, nos termos da legislação vigente.
 
-**Art. 49** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos financeiros a partir de 31 de julho de 1991. Palácio do Governo do Estado de Rondô de 1991, 1039 da República. nia, em 04 de outubro OSWALDO PIANA FILHO Governador
+**Art. 4º** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos financeiros a partir de 31 de julho de 1991. Palácio do Governo do Estado de Rondô de 1991, 1039 da República. nia, em 04 de outubro OSWALDO PIANA FILHO Governador
 
 Offelat
 

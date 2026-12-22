@@ -43,7 +43,7 @@ ESTADO DA PARAíBA
 
 UI - número de inquéritos policiais encaminhados ao Ministério Público e ao Poder Judiciário.
 
-**Art. 30** O Poder Executivo se encarregará da regulamentação da presente Lei no prazo de 120 (cento e vinte) dias, contados a partir da publicação.
+**Art. 3º** O Poder Executivo se encarregará da regulamentação da presente Lei no prazo de 120 (cento e vinte) dias, contados a partir da publicação.
 
 **Art. 4°** Esta Lei entra em vigor na data de sua publicação.
 

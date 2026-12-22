@@ -25,6 +25,6 @@ O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta 
 
 **Art. 2°** - A despesa decorrente da majoração re ferida correrá por conta do Título 4 - 40 Gabinete do Se - cretario - Verba 8484 - 4 - Despesas Diversas - Consigna - ção 42 - Auxílios em geral - Instituições hospitalares .
 
-**Art. 38** - Esta lei entrará em vigor a par t 1r de sua publicação, revogadas as disposições em contrário . Palácio do Governo do Estado da Paraíba em João Pessoa, 25 de Agôsto de 1948; 60° da Proclamação da República. facilio Guianarals -CCT-
+**Art. 3º** - Esta lei entrará em vigor a par t 1r de sua publicação, revogadas as disposições em contrário . Palácio do Governo do Estado da Paraíba em João Pessoa, 25 de Agôsto de 1948; 60° da Proclamação da República. facilio Guianarals -CCT-
 
 Publicado no dia 28 de agosto de 1948 no DIARIO OFICIAL do Estado. Secretaria do Govêrno, 28 de agosto... de 19.48. SECRETARIO

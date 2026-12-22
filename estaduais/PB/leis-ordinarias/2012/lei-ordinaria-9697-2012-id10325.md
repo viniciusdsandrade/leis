@@ -27,11 +27,11 @@ Institui o Cadastro de Fornecedores impedidos de Licitar e Contratar com a Admin
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3° c/c o § 7° do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-**Art. 10** Fica instituído, no âmbito da Administração Pública Estadual, o Cadastro de Fornecedores Impedidos de Licitar e Contratar com a Administração Pública Estadual.
+**Art. 1º** Fica instituído, no âmbito da Administração Pública Estadual, o Cadastro de Fornecedores Impedidos de Licitar e Contratar com a Administração Pública Estadual.
 
 **Parágrafo único.** Para os efeitos desta Lei, consideram-se; fornecedores todas as pessoas fisicas ou jurídicas que prestem serviços, realizem obras ou forneçam bens à Administração Pública Estadual.
 
-**Art. 20** Serão incluídas no Cadastro instituído por esta Lei as pessoas fisicas e jurídicas que:
+**Art. 2º** Serão incluídas no Cadastro instituído por esta Lei as pessoas fisicas e jurídicas que:
 
 I .. não cumprirem ou cumprirem parcialmente obrigações decorrentes de contratos firmados com os órgãos e entidades da Administração Pública Estadual; U - tenbam praticado atos ilícitos, visando frustrar objetivos de licitação no âmbito da Administração Pública Estadual; lU - tenbam sofrido condenação defmitiva por praticarem, por meios dolosos, fraude fiscal no recolhima{ quaisquer tributos.
 

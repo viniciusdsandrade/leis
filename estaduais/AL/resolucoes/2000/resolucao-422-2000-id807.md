@@ -19,7 +19,7 @@ baixado_em: 2026-10-15
 
 O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Poder Legislativo decreta e promulga a seguinte resolução:
 
-**Art. 19** - Fica concedida a MEDALHA DE MÉRITO "TAVARES BAS- TOS" ao DR. ORLANDO CAVALCANTI MANSO, Presidente do Tribunal de Justiça do Estado de Alagoas.
+**Art. 1º** - Fica concedida a MEDALHA DE MÉRITO "TAVARES BAS- TOS" ao DR. ORLANDO CAVALCANTI MANSO, Presidente do Tribunal de Justiça do Estado de Alagoas.
 
 **Art. 29** - Esta Resolução entrará em vigor na data de sua publicação.
 

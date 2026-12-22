@@ -21,7 +21,7 @@ LEI N. 1.533, de 19 de setembro de 1956 Fixa o efetivo da Polícia M111 ar do Es
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - A Polícia Militar do Estado terá pa ra o exercício de 1957, o efetivo de 63 oficiais e 1.625 praças, distribuídos de acôrdo com o quadro anexo. Paragrafo único - O efetivo da Companhia de Bombeiros será de 5 oficiais e 116 praças, de conformidade com o referido quadro.
+**Art. 1º** - A Polícia Militar do Estado terá pa ra o exercício de 1957, o efetivo de 63 oficiais e 1.625 praças, distribuídos de acôrdo com o quadro anexo. Paragrafo único - O efetivo da Companhia de Bombeiros será de 5 oficiais e 116 praças, de conformidade com o referido quadro.
 
 **Art. 2º** - Fica mantido o valor das retribui - ções militares infra discriminadas:
 
@@ -29,7 +29,7 @@ a) - de ($ 2,00 por quilômetro, nos casos previstos pelo Decreto-Lei n° 428, d
 
 b) - de ($ 1.000,00 a representação do Sub-Co- mandante Geral e de ($ 500,00 as dos Comandantes dos I e II Bata lhões, Chefia do S/I e S/S, comandantes da Companhia de Bombeiros desta Capital e da Secção de Campina Grande.
 
-**Art. 30** - A título de amortização de fardamen to recebido será descontada dos vencimentos das praças, no primeiro ano de alistamento, a quantia mensal de $ 20,00 e recolhi da à Tesouraria Geral, onde se escriturará em depósito especial.
+**Art. 3º** - A título de amortização de fardamen to recebido será descontada dos vencimentos das praças, no primeiro ano de alistamento, a quantia mensal de $ 20,00 e recolhi da à Tesouraria Geral, onde se escriturará em depósito especial.
 
 List 00 2, 2 setembro 956. 3174.
 
@@ -43,17 +43,17 @@ GOVERNO DA PARAIBA -2-
 
 **Art. 4º** - Ao Oficial de Dia è Polícia Mil1tar será abonada a etapa de ($ 20,00 (vinte cruzeiros), bem como duas à razão de ($ 18,00 (dezoito cruzeiros) cada uma aos Sargentos de de serviço no quartel, por conta da sub-consignação "Etapa paraa limentação", do Orçamento vigente.
 
-**Art. 58** - São fixados em 0$ 2.500,00 (dois m1l e quinhentos cruzeiros), os funerais de Oficial; em ($ 2.000,00 (ds mil cruzeiros) os funerais de Sub-Tenentes e Sargentos; em @$ 1.000,00 (hum mil cruzeiros), os funeraisde Praças.
+**Art. 5º** - São fixados em 0$ 2.500,00 (dois m1l e quinhentos cruzeiros), os funerais de Oficial; em ($ 2.000,00 (ds mil cruzeiros) os funerais de Sub-Tenentes e Sargentos; em @$ 1.000,00 (hum mil cruzeiros), os funeraisde Praças.
 
-**Art. 60** - Fica estabelecida a etapa de ($ 18,00 (dezoito cruzeiros) para as Praças, que somente por Le1 poderá ser alterada no correr do exercício.
+**Art. 6º** - Fica estabelecida a etapa de ($ 18,00 (dezoito cruzeiros) para as Praças, que somente por Le1 poderá ser alterada no correr do exercício.
 
 **Art. 7º** - As diárias a que se refere o art. 30 da Lei n° 289, de 23 de dezembro de 1948, passarão a ter os seguin tes valores: 120,00 Oficial superior 105,00 Capitão .. 90,00 Oficial subalterno 75,00 Sub-Tenente 60,00 Sargentos • • 45,00 Cabos e soldados
 
 GOVERNO DA PARAIBA - 3 -
 
-**Art. 80** - Somente se permitem descontos nos ven cimentos dos Oficiais e Praças que tenham sido previsto em Lei,ou pelos mesmos expressamente autorizados.
+**Art. 8º** - Somente se permitem descontos nos ven cimentos dos Oficiais e Praças que tenham sido previsto em Lei,ou pelos mesmos expressamente autorizados.
 
-**Art. 99** - Revogam-se as disposições em contrá - rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de setembro de 1956, 680 da Proclamação da República. tavis diving papildetida
+**Art. 9º** - Revogam-se as disposições em contrá - rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de setembro de 1956, 680 da Proclamação da República. tavis diving papildetida
 
 ener (3) + Fracionada em duas esquadras com 1 Cabo e 7 Soldados cada uma.
 

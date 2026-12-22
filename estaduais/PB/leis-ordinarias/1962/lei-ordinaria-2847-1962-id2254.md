@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica instituido o Conselho Estadual de Educação (C.E.F.), previsto no art. 10 da Lei Federal nº .... 4.024, de 20 de dezembro de 1961 - Diretrizes e Bases da Educa - ção Nacional.
 
-**Art. 28** - O Conselho Estadual de Educação com ror-se-á de doze (12) membros, de livre escolha do Governador do Estado, de entre pessoas de notório saber e experiência em maté ria de Educação, representando: O magistério oficial; O magistério particular; O Ensino Primário; o Ensino Normal; O Ensino Profissional; O Ensino Secundário; O Ensino Superior; as diversas regiões do Estado.
+**Art. 2º** - O Conselho Estadual de Educação com ror-se-á de doze (12) membros, de livre escolha do Governador do Estado, de entre pessoas de notório saber e experiência em maté ria de Educação, representando: O magistério oficial; O magistério particular; O Ensino Primário; o Ensino Normal; O Ensino Profissional; O Ensino Secundário; O Ensino Superior; as diversas regiões do Estado.
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 81 6 \_/ 1262
 
@@ -87,7 +87,7 @@ z) Estabelecer os planos de aplicaçao dos recursos, a que se refere o art. 169,
 
 - 5 - 3 - O desenvolvimento do ensino Técnico-Cientí fico; 4 - O desenvolvimento das ciências, letras e artes.
 
-**Art. 42** - Compete, ainda, ao Conselho Estadual de Educação dentro do sistema estadual de ensino:
+**Art. 4º** - Compete, ainda, ao Conselho Estadual de Educação dentro do sistema estadual de ensino:
 
 a) Organizar a distribuição das disciplinas o brigatórias, fixadas para cada curso, dando especial relêvo ao eg tudo de Português;
 

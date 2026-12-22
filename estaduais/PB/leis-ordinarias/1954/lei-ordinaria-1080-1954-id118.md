@@ -21,8 +21,8 @@ LEI N. 1.080, de 19 de novembro de 19 54 Concede isenção de impostos a Editora
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Pela impressão e venda de livros e publicações outras, de natureza didática, literária ou científica, confeccionadas em ruas próprias oficinas, fica concedida, pe lo prazo de cinco (5) anos, à Editora Teone Itda., com séde nesta Capital, isenção de impostos de venda e consignações.
+**Art. 1º** - Pela impressão e venda de livros e publicações outras, de natureza didática, literária ou científica, confeccionadas em ruas próprias oficinas, fica concedida, pe lo prazo de cinco (5) anos, à Editora Teone Itda., com séde nesta Capital, isenção de impostos de venda e consignações.
 
-**Art. 20** - A presente Lei entrará em vigor na data de sua publicação, revoradas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 19 de novembro de 195l, 662 da Proclamação da República. en Autoria ras
+**Art. 2º** - A presente Lei entrará em vigor na data de sua publicação, revoradas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 19 de novembro de 195l, 662 da Proclamação da República. en Autoria ras
 
 Publicado no DIÁRIO OFICIAL desta data GABINETE CIVIL DO GOVERNADOR, 25.11.1954 -Alma SECRETÁRIO DO GOVÊRNO

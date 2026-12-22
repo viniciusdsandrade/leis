@@ -25,7 +25,7 @@ O GOVERNADO R DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta
 
 Art. lQ - Fica reconhecida de utilidade pública, a Associação de Pediatria de Campina Grande candido de Melo Leitão, Estado da Paraíba.
 
-Art. 2Q Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+Art. 2º Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 06 de dezembro de 1994; 106Q da Proclamação da República.
 

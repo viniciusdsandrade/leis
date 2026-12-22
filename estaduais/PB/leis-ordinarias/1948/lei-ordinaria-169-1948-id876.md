@@ -19,10 +19,10 @@ ESTADO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOÃO PESEDA, P.B.
 
 LEI N° 169, DE 5 DE NOVEMBRO DE 1948 Restaura a antiga denominação de Nossa Senhora do Livra - mento ao distrito de Gargau, do my nicipio de Santa Rita. "O Presidente da Assembleia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:"
 
-**Art. 18** - O distrito de Gargau voltará a ter a sua antiga denominação "N.S. do Livramento".
+**Art. 1º** - O distrito de Gargau voltará a ter a sua antiga denominação "N.S. do Livramento".
 
-**Art. 28** - A presente Lei entrara em vigor en 18 de Janeiro de 1949•
+**Art. 2º** - A presente Lei entrara em vigor en 18 de Janeiro de 1949•
 
-**Art. 38** - Revogam-se as disposições em contrario. Paço da Assembléia Legislativa do Estado da Paraíba, em 5 de Novembro de 1948. PRESIDENTE /18 SECRETARIO SECRETARI
+**Art. 3º** - Revogam-se as disposições em contrario. Paço da Assembléia Legislativa do Estado da Paraíba, em 5 de Novembro de 1948. PRESIDENTE /18 SECRETARIO SECRETARI
 
 PUBLICADA no Diário Ofieial de de novembro corrente. SECRETARIA DE ASSPMBIÈIA, de novembro de 1948. -j° Secretario

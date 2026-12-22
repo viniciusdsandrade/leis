@@ -19,7 +19,7 @@ DE OS DE Agosto DE 1592 ESTADO DE ALAGOAS ASSEMBLÉIA LEGISLATIVA ESTADUAL RESOL
 
 O Presidente da ASSEMBLEIA LEGISLATIVA faz saber que o Poder Legislativo decreta e promulga a seguinte resolução:
 
-**Art. 10** - Fica aprovado pela Assembléia Legislativa do Estado de Alagoas o Protocolo de Acordo celebrado entre o Governo Federal e o Poder Executivo do Estado de Alagoas.
+**Art. 1º** - Fica aprovado pela Assembléia Legislativa do Estado de Alagoas o Protocolo de Acordo celebrado entre o Governo Federal e o Poder Executivo do Estado de Alagoas.
 
 **Art. 29** - No Protocolo de Acordo de que trata o artigo anterior, com data de 24 de julho de 1997, o Governo Federal é representado pelos Ministros de Estado da Justiça, da Fazenda e do Planejamento e Orçamento, pelo Presidente do Banco Nacional de Desenvolvi mento Econômico e Social - BNDES e pelo Presidente das Centrais Elétricas Brasileiras S/A - ELETROBRÁS e o Poder Executivo do Estado de Alagoas representado por seu Governador em exercício.
 

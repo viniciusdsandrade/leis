@@ -29,9 +29,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ- Fica o Governo do Estado autorizado a conceder pensão especial, no valor de Cr$ 16.000,00(de zesseis mil cruzeiros) a MARIA JÚLIA DE ARAÚJO, esposa de PEDRO INÃCIO DE ARAÚJO (Pedro Fazendei rol •
 
-Art. 2Q- O benefício será reajustado por ocasião da revi são geral de retribuição do funcionalismo estadual.
+Art. 2º- O benefício será reajustado por ocasião da revi são geral de retribuição do funcionalismo estadual.
 
-Art. 3Q- Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+Art. 3º- Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa , 14 de setembro de 1990;102Q da Proclamação da República. ~ j) \_;: ,),--- ! IA • TARC!SIO DE MIRANDA BURITY GOVERNADOR
 

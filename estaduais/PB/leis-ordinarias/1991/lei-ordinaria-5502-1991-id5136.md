@@ -27,9 +27,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica reconhecida de utilidade pública a Associação Comunitária Beneficente de Moradores e Amigos de Duas Estradas, situado à Rua do Sol, nQ 19, Centro, com sede na cidade de Duas Estradas e foro na Comarca de Caiçara.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua pu blicação.
+Art. 2º - Esta Lei entrará em vigor na data de sua pu blicação.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 18 de novembro de 1991; 103Q da Proclamação da República.
 

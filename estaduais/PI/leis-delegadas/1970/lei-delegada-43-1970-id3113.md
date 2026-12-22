@@ -19,7 +19,7 @@ ESTADODo PIAŁY
 
 Lei DELICADA is de 15 de nato de 1910 Dispõe sôbre a classificação de cargos em grupos e níveis. GOVERNADOR DO ESTADO DO PIAUI: dżx No uso de suas atribuições, com fundamento no que dispõem o Ato Institucional n° 8, de 020468, a Resolução n° 90, de 220968; da Assembléia Legislativa do Estado, e o disposto nos artigos 2° e 3ª da Lei n° 2990, de 051169, faz promulgar a seguinte Lei Delegada.
 
-**Art. 18** - Os cargos de Arquiteto, Engenheiro Mecânico, Engenhei ro Eletricista, Nutricionista, Eletrotécnico e Auxiliar de Enferma gem são classificados nos grupos e níveis de acôrdo com o Anexo a esta Lei.
+**Art. 1º** - Os cargos de Arquiteto, Engenheiro Mecânico, Engenhei ro Eletricista, Nutricionista, Eletrotécnico e Auxiliar de Enferma gem são classificados nos grupos e níveis de acôrdo com o Anexo a esta Lei.
 
 Art. 2l - Revogadas as disposições em contrário, esta Lei Delegada entrárá em vigor na data de sua publicação. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, em Teresina, 13 de mais de 1970. ні алісо tiñone.
 

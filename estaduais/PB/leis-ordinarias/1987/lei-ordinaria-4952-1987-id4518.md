@@ -21,8 +21,8 @@ LEI N.° 4.952 agosto Denomina Hospital na cidade de Aguiar-Pb e dá outras prov
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica denominado HOSPITAL FRANCISCO BENTO CABRAL, o Hospital recém-construído na cidade de Aguiar-Pb.
+**Art. 1º** - Fica denominado HOSPITAL FRANCISCO BENTO CABRAL, o Hospital recém-construído na cidade de Aguiar-Pb.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de agosto de 1987; 998 da Proclamação da República. TARCISIO DE MIRANDA BURITY GOVERNADOR
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de agosto de 1987; 998 da Proclamação da República. TARCISIO DE MIRANDA BURITY GOVERNADOR
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 1201 08/1987 SECRETARIA DO GOVERNO

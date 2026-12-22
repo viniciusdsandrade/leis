@@ -19,8 +19,8 @@ PUBLICADO NO D.O. TESTA LATA / 12 Г m. GOVERNO DA PARAÍBA LEl Nº1.658 de 22 d
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica o Govêrno do Estado autorizado a construir um Grupo Escolar na vila do Boqueirão, distrito de Cabaceiras, dêste Estado.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a construir um Grupo Escolar na vila do Boqueirão, distrito de Cabaceiras, dêste Estado.
 
-**Art. 20** - Para dar execução ao artigo anterior, fica o Poder Executivo autorizado a abrir o crédito espe- clal de $ 1.000.000,00 (hum milhão de cruzeiros).
+**Art. 2º** - Para dar execução ao artigo anterior, fica o Poder Executivo autorizado a abrir o crédito espe- clal de $ 1.000.000,00 (hum milhão de cruzeiros).
 
-**Art. 30** - Esta Lei entrará em vigor na data de sua publicação e terá a vigência de quatro (4) anos. Palácio do Govêrno do Estado da Paraíba, João Pessoa, 22 de fevereiro de 1957, 680 da Proclamação da Republica. Teria ditira
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação e terá a vigência de quatro (4) anos. Palácio do Govêrno do Estado da Paraíba, João Pessoa, 22 de fevereiro de 1957, 680 da Proclamação da Republica. Teria ditira

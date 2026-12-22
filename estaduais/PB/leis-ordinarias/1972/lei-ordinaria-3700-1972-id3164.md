@@ -21,9 +21,9 @@ LEI N.º 3.700 , de 07 de de 19 72 novembro Cria no Corpo de Bombeiros da Políc
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber qua o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 18** - E criado, no Corpo de Bombeiros da Poli cia Militar do Estado, o Serviço Técnico de Engenharia (SERTEN) subordinado diretamente ao Comando da Unidade, enquanto não for criada, nessa mesma Corporação, a Secção de Operações.
+**Art. 1º** - E criado, no Corpo de Bombeiros da Poli cia Militar do Estado, o Serviço Técnico de Engenharia (SERTEN) subordinado diretamente ao Comando da Unidade, enquanto não for criada, nessa mesma Corporação, a Secção de Operações.
 
-**Art. 28** - Ao SIHTEN compete, basicamente:
+**Art. 2º** - Ao SIHTEN compete, basicamente:
 
 I - Elaborar, mediante aprovação por Decreto do Governador do Estado, normas de prevenção de combate a incêndio;
 
@@ -39,9 +39,9 @@ IV - Solicitar, independentemente de qualquer outro procedimento, a interdição
 
 Parágrafo Único - As multas aplicáveis pelo não cumprimento das normas de prevenção e combate a incêndios, se - rão cobradas proporcionalmente à área construida, no caso de edificação concluída, ou à indicada no projeto, nos demais casos, não podendo ultrapassar o valor de cinquenta (50) salários míni mos da região.
 
-**Art. 30** - O SERTEN será chefiado por engenheiro civil ou militar, devidamente inscrito em Conselho Regional de Engenharia, Arquitetura e Agronomia e com noções dos métodos de prevenção e combate a incêndios.
+**Art. 3º** - O SERTEN será chefiado por engenheiro civil ou militar, devidamente inscrito em Conselho Regional de Engenharia, Arquitetura e Agronomia e com noções dos métodos de prevenção e combate a incêndios.
 
-**Art. 48** - O quadro de pessoal necessário ao fun - cionamento do SERTEN deverá ser estabelecido em lei, quando na fixação de efetivo da Polícia Militar do Estado. Parágrafo Unico - Enquanto não for criado o qua - dro de pessoal referido neste artigo, os serviços a cargo SERTEN serão executados por pessoal integrante do quadro da Polícia Militar do Estado, salvo o de Chefe, que poderá, a critério do Governador do Estado, ser exercido por servidor esta - dual, ou por terceiros, admitido mediante contrato regido pela Consolidação das Leis do Trabalho.
+**Art. 4º** - O quadro de pessoal necessário ao fun - cionamento do SERTEN deverá ser estabelecido em lei, quando na fixação de efetivo da Polícia Militar do Estado. Parágrafo Unico - Enquanto não for criado o qua - dro de pessoal referido neste artigo, os serviços a cargo SERTEN serão executados por pessoal integrante do quadro da Polícia Militar do Estado, salvo o de Chefe, que poderá, a critério do Governador do Estado, ser exercido por servidor esta - dual, ou por terceiros, admitido mediante contrato regido pela Consolidação das Leis do Trabalho.
 
 **Art. 5º** - O Poder Executivo, no prazo de sessenta (60) dias, baixará decreto regulamentando os serviços do SERTEN e estabelecendo as nornas de prevenção e combate a incêndios. § lº - O cumprimento das normas de prevenção combate a incêndios será exigido integralmente em todo o território estadual, no caso de edificações destinadas a indústria, estabelecimentos comerciais, escolares, hospitalares, casas de diversões e outras especificadas em decreto.
 
@@ -49,7 +49,7 @@ Parágrafo Único - As multas aplicáveis pelo não cumprimento das normas de pr
 
 3• a que se destinam as edificações.
 
-**Art. 62** - Os Códigos de Obras dos Municípios, obrigatoriamente, disporão sobre instalações e aparelhamento con tra incêndios e, também, sobre o cumprimento das normas esta - duais de prevenção e combate a incêndios.
+**Art. 6º** - Os Códigos de Obras dos Municípios, obrigatoriamente, disporão sobre instalações e aparelhamento con tra incêndios e, também, sobre o cumprimento das normas esta - duais de prevenção e combate a incêndios.
 
 **Art. 72** - Fica o Poder Executivo autorizado a abrir crédito especial de até Cr$ 5.000,00 (cinco mil cruzeiros) para ocorrer às despesas de qualquer natureza com a execução - desta lei.
 

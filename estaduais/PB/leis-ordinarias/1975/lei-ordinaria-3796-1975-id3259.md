@@ -21,6 +21,6 @@ LEI N°3.796 de 19 75 , de 21 de agosto Reconhece de utilidade públi ca e dá o
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de utilidade públi ca, o "LAR DOS CEGOS MAIORAS", fundado no dia 15 de novembro de 1973, com sede nesta Capital.
+**Art. 1º** - Fica reconhecida de utilidade públi ca, o "LAR DOS CEGOS MAIORAS", fundado no dia 15 de novembro de 1973, com sede nesta Capital.
 
 **Art. 2º** - Esta Lei entrará em vigor a partir da data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 21 de agosto de 1975; 872 da Proclamação da Repú blica. 2- Balane Ser

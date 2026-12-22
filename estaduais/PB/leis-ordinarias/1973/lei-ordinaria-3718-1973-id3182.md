@@ -25,7 +25,7 @@ Art. 2ª - Os vencimentos dos membros da Lagis- tratura e dos Conselheiros do Tr
 
 Art. 3e - Os símbolos do soldo dos militares a tivos e reformados são majorados de acordo com o Anexo III, desta Lei.
 
-**Art. 48** - A remuneração mensal dos cargos do Serviço Educação do Anexo I, da Lei nº 3.625, de 31 de agosto d e 1970, e de Frofessor, Professor Auxiliar e Supervisor do Ensino, fica majorada de conformidade com as Tabelas 1 a 6, do Anexo IV, des
+**Art. 4º** - A remuneração mensal dos cargos do Serviço Educação do Anexo I, da Lei nº 3.625, de 31 de agosto d e 1970, e de Frofessor, Professor Auxiliar e Supervisor do Ensino, fica majorada de conformidade com as Tabelas 1 a 6, do Anexo IV, des
 
 NO D. OFICIAL PUBLICADO DESTA DATA En 23/
 
@@ -53,11 +53,11 @@ Parágrafo Único - A majoração a que se refere este artigo se estende ao reaj
 
 Lei nº 3.690, de 7 de julho de 1972.
 
-**Art. 62** - A diferença entre a remuneração fixada no artigo 4º e os valores dos vencimentos majorados na forma artigo anterior será paga a título de complementação salarial. Parágrafo Unico - A complementação salarial de que trata este artigo somente sera paga aos professores e superviso res que estejam no efetivo exercício do magistério, da supervisão, participando de curso com a devida autorização governamental, ou ocupando cargo técnico ou de direção, no desempenho de atividades li gadas à educação.
+**Art. 6º** - A diferença entre a remuneração fixada no artigo 4º e os valores dos vencimentos majorados na forma artigo anterior será paga a título de complementação salarial. Parágrafo Unico - A complementação salarial de que trata este artigo somente sera paga aos professores e superviso res que estejam no efetivo exercício do magistério, da supervisão, participando de curso com a devida autorização governamental, ou ocupando cargo técnico ou de direção, no desempenho de atividades li gadas à educação.
 
 **Art. 7º** - Ficam majorados em 15% (quinze por cento) os valores das gratificações pela representação de gabinete.
 
-**Art. 82** - O salário família será pago na importância de Cr$ 12,00 (doze cruzeiros) por dependente, observada a le gislação pertinente.
+**Art. 8º** - O salário família será pago na importância de Cr$ 12,00 (doze cruzeiros) por dependente, observada a le gislação pertinente.
 
 **Art. 9º** - Os salários dos servidores contrata - dos para a Administração Direta do Poder Executivo, sob o regime da Consolidação das Leis do Trabalho, poderão ser reajustados até o li mite de 15% (quinze por cento), mediante autorização expressa do Go vernador do Estado.
 

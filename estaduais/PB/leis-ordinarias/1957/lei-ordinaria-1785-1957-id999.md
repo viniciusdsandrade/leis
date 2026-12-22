@@ -21,7 +21,7 @@ ASSEMBLEIA LEGISLATIVA João Pessoa, Pb IEI N$ 1.785, DE 23 DE DEZEMBRO DE 1957.
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte lei¿
 
-**Art. 18** - O iten II, do art. 203, da lei no 952, de 5 de Novembro de 1953, passa a ter a seguinte redação: "II - a pedido, quando contar trinta (30) anos de serviço%
+**Art. 1º** - O iten II, do art. 203, da lei no 952, de 5 de Novembro de 1953, passa a ter a seguinte redação: "II - a pedido, quando contar trinta (30) anos de serviço%
 
 **Art. 29** - Fica acrescentado ao referido artigo 205, um R$ rágraio com a seguinte redação: "§ 38 - estendem-se aos funcionários das autarquias •sta- duais, os dispositivos do presente artigoại
 

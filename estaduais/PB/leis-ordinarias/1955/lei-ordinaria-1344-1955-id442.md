@@ -19,8 +19,8 @@ ESTADO DA PARAÍBA ASSEMBLEIA LEGISLATIVA João Pessoa, P. B. IBI N° 16364, DE 
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte le1:
 
-**Art. 18** - Fica concedida a d. Peironila Gomes Com pos, viúva de Manoel Ferreira Campos, uma pensão mensal de Q .... 600,00 (seiscentos cruzeiros).
+**Art. 1º** - Fica concedida a d. Peironila Gomes Com pos, viúva de Manoel Ferreira Campos, uma pensão mensal de Q .... 600,00 (seiscentos cruzeiros).
 
-**Art. 28** - Para ocorrer às despesas com a execução da presente lei, fica aberto ao Govêrno do Estado o crédito emas cial de () 3.000,00 (três m11 cruzeiros).
+**Art. 2º** - Para ocorrer às despesas com a execução da presente lei, fica aberto ao Govêrno do Estado o crédito emas cial de () 3.000,00 (três m11 cruzeiros).
 
-**Art. 30** - A presente lei entrará em vigor a par- publicação, revogadas as disposições en contrário. tixA Paço da Assembléia Legislativa do Estado da Paral ba, 18 de Novembro de 1955. de arte/L, 0155 inverna PRESIDENTE T§ SECRETÁRIO Edmundo Alenem men 28 SECHEYÂNIO (Publicado no DIÁRIO DO PODER LEGISIATIVO de 22-novembro-1955)
+**Art. 3º** - A presente lei entrará em vigor a par- publicação, revogadas as disposições en contrário. tixA Paço da Assembléia Legislativa do Estado da Paral ba, 18 de Novembro de 1955. de arte/L, 0155 inverna PRESIDENTE T§ SECRETÁRIO Edmundo Alenem men 28 SECHEYÂNIO (Publicado no DIÁRIO DO PODER LEGISIATIVO de 22-novembro-1955)

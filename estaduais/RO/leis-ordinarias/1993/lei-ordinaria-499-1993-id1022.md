@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 499, de 20 de julho de 1993
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 •
 
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
@@ -23,17 +25,17 @@ Autoriza a Centrais Elétricas de Rondônia S/A-CERON, a contratar operação de
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguin te Lei,
 
-Art. 1Q - Fica a Centrais Elétricas de Ron
+Art. 1º - Fica a Centrais Elétricas de Ron
 
 dônia S/A-CERON, autorizada a contratar operação de crédito exter S no, junto a instituições financeiras da Finlândia, até o montante de Cr$ 1.086.120.000.000,00 (Hum trilhão, oitenta e seis bilhões, cento e vinte milhões de cruzeiros), equivalentes a 35.041.532,21 (Trinta e cinco milhões, quarenta e um mil quinhentos e trinta e duas e vinte e um centésimos) de Unidade Fiscal de Referência-UFIR- correspondendo a US$ 21.000.000,00 (Vinte e um milhões de dólares americanos), valores de conversão que tem como referência o dia 25 de junho de 1993. \* - .
 
-Art. 2Q - A CERON poderá oferecer e ceie brar garantias que envolvam o equipamento a ser adquirido com o fi < . nanciamento, bem como contas preferenciais de usuários dos seus serviços.
+Art. 2º - A CERON poderá oferecer e ceie brar garantias que envolvam o equipamento a ser adquirido com o fi < . nanciamento, bem como contas preferenciais de usuários dos seus serviços.
 
 **Art. 3°** - O Poder Executivo publicará na mesma data da publicação desta Lei, o plano de aplicação dos re cursos provenientes deste empréstimo, especificando tipo de ativi\_ dades a serem realizadas, pretenças localidades a beneficiar, or çamentos e cronogramas de desembolso.
 
-Art. 4Q - Esta Lei entra em vigor na data de sua publicação.
+Art. 4º - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 5Q - Revogam-se as disposições em con trário.
+Art. 5º - Revogam-se as disposições em con trário.
 
 Palácio do\lGoverno do Estado de Rondônia, em 20 de julho de 1993, 105Q da Re\públi<
 

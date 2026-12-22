@@ -31,7 +31,7 @@ Art,1" Os terminais rodoviários de passageiros, cinemas, teatros, casa de shows
 
 **Art. 2°** Fica concedido um prazo de 120 (cento e vinte) dias, a contar da data da publicação desta Lei, para que os responsáveis pelos empreendimentos em plena atividade promovam as adaptações necessárias ao fiel cumprimento desta Lei.
 
-**Art. 30** O descumprimento do disposto nesta Lei sujeitará os responsáveis ao pagamento de multa, correspondente a 500
+**Art. 3º** O descumprimento do disposto nesta Lei sujeitará os responsáveis ao pagamento de multa, correspondente a 500
 
 ré (quinhentas) UFIR - PB, sem prejuízo do cumprimento da determinação prevista no Art. 10.
 

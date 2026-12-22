@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Podcr Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica alterado o § 80 , Inci so VI, do artigo 25 ,
+**Art. 1º** Fica alterado o § 80 , Inci so VI, do artigo 25 ,
 
 #### capítulo X, da Lei n° 9625, de 27 de. dezembro de 2011, que passa a ter a segu inte redação:
 
@@ -51,11 +51,11 @@ FUNESBOM, em conta específica à ordem do Corpo de Bombeiros Militar do Estado 
 
 Lei 6.987/2001, que especifica a destinação dos recursos oriundos do FUNESBOM."
 
-**Art. 30** Fica acrescido o artigo 50-A à Lei 9.625, de 27 de dezembro de 2011, com a seguinte redação:
+**Art. 3º** Fica acrescido o artigo 50-A à Lei 9.625, de 27 de dezembro de 2011, com a seguinte redação:
 
 "Art. 50-A. O Corpo de Bombeiros Militar da Paraíba - CBMPB, infonnará anualmente a Controladoria Geral do Estado sobre o montante arrecadado em multas e taxas de serviços, ressalvada a competência do Tribunal de Contas do Estado da Paraíba."
 
-**Art. 40** Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Art. 4º** Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 d, ,l PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de setemhro de 2012; 1240 da
 

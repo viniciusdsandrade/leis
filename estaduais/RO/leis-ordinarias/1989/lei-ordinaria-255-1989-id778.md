@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 255, de 15 de dezembro de 1989
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 -
 
 V
@@ -29,17 +31,17 @@ Faço saber que a Assembléia Legislativa do E\_s tado de Rondônia decretou, o 
 
 **Art. 1°** - 0 valor de referência do cargo do Pro curador-Geral de Justiça, previsto na Lei Complementar nQ 24, de 26 de julho de 1989 é fixado, a partir de 1Q de novembro de 1989, em NCz$ 12.217,66 (doze mil, duzentos e dezessete cruzados novos e sessenta e seis centavos).
 
-Art. 2Q - 0 valor fixado no artigo anterior se rá reajustado quadrimestralmente em percentual igual ã variação acumulada do Índice de Preços ao Consumidor-IPC, verificado nos 04 (quatro) meses anteriores, deduzidas as antecipações a que se refere o Art. 3Q, desta Lei.
+Art. 2º - 0 valor fixado no artigo anterior se rá reajustado quadrimestralmente em percentual igual ã variação acumulada do Índice de Preços ao Consumidor-IPC, verificado nos 04 (quatro) meses anteriores, deduzidas as antecipações a que se refere o Art. 3Q, desta Lei.
 
 **Parágrafo único** - A data base para o primejl ro reajuste quadrimestral dar-se-á no mês de março de 1990. •—'
 
-Art. 3Q - Sempre que a variação do IPC, verificada no mês anterior, for superior a 7% (sete por cento), o va lor de referência de que trata o Art. 1Q, desta Lei, será rea justado, a cada mês, a título de antecipação, pelo percentual correspondente a este excedente.
+Art. 3º - Sempre que a variação do IPC, verificada no mês anterior, for superior a 7% (sete por cento), o va lor de referência de que trata o Art. 1Q, desta Lei, será rea justado, a cada mês, a título de antecipação, pelo percentual correspondente a este excedente.
 
 Art. AQ - As despesas resultantes da execução desta Lei correrão ã conta das dotações orçamentárias destinadas ao Ministério Público, suplementadas se necessário for.
 
-Art. 5Q - Esta Lei entra em vicfor na data de sua publicação retroagindo seus efeitos financeiros a partir de 1Q de novembro de 19 89.
+Art. 5º - Esta Lei entra em vicfor na data de sua publicação retroagindo seus efeitos financeiros a partir de 1Q de novembro de 19 89.
 
-Art. 6Q - Revc^am-se as /íjlisposições em contra rio.
+Art. 6º - Revc^am-se as /íjlisposições em contra rio.
 
 ASSEMBLÉIA LEGISLAT Al 15 de de/eWôró de 1989
 

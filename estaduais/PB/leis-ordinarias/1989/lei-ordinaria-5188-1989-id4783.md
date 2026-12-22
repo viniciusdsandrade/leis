@@ -23,9 +23,9 @@ Concede abono provisório e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanc10no a seguinte Lei:
 
-**Art. 10** - t concedido aos servidores do Poder Judiciário um abono no valor de NCz$ 129,00 (cento e vinte e nove cruzados novos), para o mês de setembro do ano em curso.
+**Art. 1º** - t concedido aos servidores do Poder Judiciário um abono no valor de NCz$ 129,00 (cento e vinte e nove cruzados novos), para o mês de setembro do ano em curso.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 10 de outubro de 1989; 1010 da Proclamação da República.
 

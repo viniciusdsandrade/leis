@@ -13,6 +13,8 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 90, de 04 de dezembro de 2002
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 RESOLUÇÃO N° 090/02
@@ -21,9 +23,9 @@ Transfere, eventualmente, a sede do Poder Legislativo para o fim que menciona.
 
 \.J A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA aprovou, e eu promulgo a seguinte Resolução:
 
-**Art. 10** Fica transferida, eventualmente, a sede da Assembléia Legislativa para as dependências do Ginásio Mário Amato, do SESI, localizado no bairro d a, nesta Capital, a fim de realizar a Sessão Solene de posse de Suas Excelências, Governador e Vic -Govern or do Estado, prevista para o dia 10 de janeiro de 2003, às 17:00 horas.
+**Art. 1º** Fica transferida, eventualmente, a sede da Assembléia Legislativa para as dependências do Ginásio Mário Amato, do SESI, localizado no bairro d a, nesta Capital, a fim de realizar a Sessão Solene de posse de Suas Excelências, Governador e Vic -Govern or do Estado, prevista para o dia 10 de janeiro de 2003, às 17:00 horas.
 
-**Art. 20** Esta Resolução entra em vigor na data de sua a
+**Art. 2º** Esta Resolução entra em vigor na data de sua a
 
 ASSEMBLÉIA LEGISLATIV A, 04 de deze bro de 2002.
 

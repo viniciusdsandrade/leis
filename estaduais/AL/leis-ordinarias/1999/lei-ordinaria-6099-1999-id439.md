@@ -21,11 +21,11 @@ LEI N.° 6 099 DE 19 99 JANEIRO INSTITUI A MEDALHA DE MERITO GASTONE BELTRÃO E 
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei
 
-**Art. 10** - Fica instituida a MEDALHA DE MÉRITO "GASTONE BELTRÃO" a qual será conferida à personalidade ou entidade que te nha, por qualquer meio ou iniciativa, prestado relevantes serviços em defesa dos direitos humanos do Estado de Alagoas.
+**Art. 1º** - Fica instituida a MEDALHA DE MÉRITO "GASTONE BELTRÃO" a qual será conferida à personalidade ou entidade que te nha, por qualquer meio ou iniciativa, prestado relevantes serviços em defesa dos direitos humanos do Estado de Alagoas.
 
 Parágrafo Único - A "Medalha Gastone Beltrão será outorgada 1 (uma) vez por ano e entrague à personalidade ou entidade agracida, no dia 10 de dezembro do mesmo ano, em sessão solene nes ta Casa Legislativa ou em local a ser determinado pela Mesa Direto ra.
 
-**Art. 29** - A indicação dos candidatos à Medalha Gastone Beltrão será feita, em forma de Requerimento, pelos Senhores Deputados, acompanhada do "curriculum vitae" do indicado, e a escolha do agraciado será feita através de votação realizada em sessão ordinária, sendo escolhido o candidato que obtiver o maior número de votos.
+**Art. 2º** - A indicação dos candidatos à Medalha Gastone Beltrão será feita, em forma de Requerimento, pelos Senhores Deputados, acompanhada do "curriculum vitae" do indicado, e a escolha do agraciado será feita através de votação realizada em sessão ordinária, sendo escolhido o candidato que obtiver o maior número de votos.
 
 I - A indicação dos candidatos a que se refere o "caput" deste artigo deverão ser feitas até o dia3l de julho de cada ano e a votação deverá ocorrer até o último dia do mês de setembro sub sequente.
 

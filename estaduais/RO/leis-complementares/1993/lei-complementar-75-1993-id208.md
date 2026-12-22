@@ -73,7 +73,7 @@ II - o restante do débito será pago em quatro (4) anos subsequentes, vencívei
 
 **Parágrafo único** - Em perda total da caso de safra agrícola em decorrência de desequilí- comprovada ser brio climático, os débitos serão prorrogados por um (1) ano.
 
-**Art. 89** - A Companhia de Armazens Gerais de Rondônia - CAGERO, será o agente intermediário, junto a Se- Estado da cretaria de Agricultura, Abastecimento e Reforma Agrária - SEAGRI, Rondônia S/A - BERON, no cadastramento e produtos agrícolas do s compra recebidos agricultores, para pagarem os valores financiados.
+**Art. 8º** - A Companhia de Armazens Gerais de Rondônia - CAGERO, será o agente intermediário, junto a Se- Estado da cretaria de Agricultura, Abastecimento e Reforma Agrária - SEAGRI, Rondônia S/A - BERON, no cadastramento e produtos agrícolas do s compra recebidos agricultores, para pagarem os valores financiados.
 
 ASSEMBLEIA LEGISLATIVA
 
@@ -81,7 +81,7 @@ ASSEMBLEIA LEGISLATIVA
 
 **§ 20** - O sistema de financiamento será feito com base nos juros compativeis com a política agrícola do Estado. - Após firmado o contrato, o mesmo será $ 30 registrado em cartório e averbado junto ao título definitivo de Colonização e Reforma do Instituto Agrária - INCRA ou Escritura Pública da terra, até a sua liquidação.
 
-**Art. 99** - Os projetos, maquinários e obras de financiados, construção civil, pela Lei presente poderão ser adquiridos de Indústrias, Complementar, só Comércio e Profissionais Liberais, estabelecidos com sede e domicilio fiscal no Estado de Rondonia.
+**Art. 9º** - Os projetos, maquinários e obras de financiados, construção civil, pela Lei presente poderão ser adquiridos de Indústrias, Complementar, só Comércio e Profissionais Liberais, estabelecidos com sede e domicilio fiscal no Estado de Rondonia.
 
 **Art. 10** - Fica o Poder Executivo, autorizado a valor de Cr$ 100.000.000,00 (cem abrir crédito especial no milhões de cruzeiros), destinados a custear as despesa iniciais com a implantação e financiamento dos primeiros projetos de eletrificação rural.
 

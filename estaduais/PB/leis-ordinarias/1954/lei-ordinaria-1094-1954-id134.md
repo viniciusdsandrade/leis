@@ -21,8 +21,8 @@ LEI N.1.094, de 29 de novembro de 1954 Autoriza a çonstruçao de Postos Medicos
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Para a construção e instalação de Postos Médicos nas sédes dos municípios de Pedras de Fôgo e Uirau na, fica o Poder Executivo autorizado a abrir um crédito especial até a importância de quatrocentos mil cruzeiros ($ 400.000,00) , com vigência em dois exercícios.
+**Art. 1º** - Para a construção e instalação de Postos Médicos nas sédes dos municípios de Pedras de Fôgo e Uirau na, fica o Poder Executivo autorizado a abrir um crédito especial até a importância de quatrocentos mil cruzeiros ($ 400.000,00) , com vigência em dois exercícios.
 
-**Art. 22** - Revogam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de novembro de 1954, 662 da Proclamação da Repú - blica. Dele sintoneras
+**Art. 2º** - Revogam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de novembro de 1954, 662 da Proclamação da Repú - blica. Dele sintoneras
 
 Publicado no DIÁRIO OFICIAL desta data. GABINETE CIVIL DO GOVERNADOR, 3.12.195L SECRETARIO DO GOVÊRNO

@@ -21,7 +21,7 @@ ABRIL DE DE 1994. Altera o Anexo II, item I, nº 6, letra "a" da Lei Complemen t
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembleia Legislativa decreta e eu sanciono a guinte Lei Complementar:
 
-**Art. 19** - O Anexo II, item I, n° 6, le tra "a" da Lei Complementar nº 42, de 19 de março de 1991, passa a vigorar com a seguinte redação: "QUANT. ÓRGÃO E DENOMINAÇÃO DO CARGO SIMB. VENCIMENTO
+**Art. 1º** - O Anexo II, item I, n° 6, le tra "a" da Lei Complementar nº 42, de 19 de março de 1991, passa a vigorar com a seguinte redação: "QUANT. ÓRGÃO E DENOMINAÇÃO DO CARGO SIMB. VENCIMENTO
 
 I - GOVERNADORIA 6 - Procuradoria Geral do Estado
 
@@ -43,4 +43,4 @@ n2999 d0 dia 141 041. 94 Offclat Diário 930 00A1E3 O0 OMIVOD Pubilcado no o ob 
 
 **Art. 3º** - Esta Lei Complementar entra em vigor na data de sua publicação.
 
-**Art. 49** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondô de 1994, 106º da República. 12 de abril nia, em OSWALDO PIANA FILHO Governador
+**Art. 4º** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondô de 1994, 106º da República. 12 de abril nia, em OSWALDO PIANA FILHO Governador

@@ -29,7 +29,7 @@ Art. lQ - Os vencimentos básicos dos servidores dos quadros Permanente e Suplem
 
 § 2Q - A partir do mês de marco os vencimentos básicos dos cargos pertencentes ao Grupo Ocupacional Controle Externo, são os constantes do Anexo I desta Lei, não se lhes aplicando a terceira parcela a que se refere o § lQ deste artigo.
 
-Art. 2Q - Pa ra os fins desta Lei, incorpora-se aos vencimentos básicos iniciais vigentes em dezembro de 1993, de cada cargo do Grupo Ocupacional Controle Externo, a gratificação de ati vidade especial criada pelo artigo 3Q, da Lei 5.824/93, mantida progressão existente e a diferença entre as classes.
+Art. 2º - Pa ra os fins desta Lei, incorpora-se aos vencimentos básicos iniciais vigentes em dezembro de 1993, de cada cargo do Grupo Ocupacional Controle Externo, a gratificação de ati vidade especial criada pelo artigo 3Q, da Lei 5.824/93, mantida progressão existente e a diferença entre as classes.
 
 Fl. 02
 
@@ -75,11 +75,11 @@ tivos da Diretoria Executiva Geral do Tribunal de Contas, serão convertidos em 
 
 § lQ - Os valores nominais vigentes nos meses de novembro e dezembro de 1993 e janeiro e fevereiro de 1994, serão divididos pelos valores em cruzeiros reais correspondentes em URV no Último dia daqueles meses, independente da data do pagamento, sendo á média aritmética do quadrimestre aqui referido, a expressão de valor de qualquer componente da remuneração.
 
-Art. 2Q - Os vencimentos dos cargos pertencentes ao Grupo Ocupacional Controle Externo, serão convertidos pelo valor da URV vigente no dia 31 de março de 1994, na forma do anexo II.
+Art. 2º - Os vencimentos dos cargos pertencentes ao Grupo Ocupacional Controle Externo, serão convertidos pelo valor da URV vigente no dia 31 de março de 1994, na forma do anexo II.
 
-Art. 3Q - Os valores dos vencimentos dos cargos comissionados, em cruzeiros reais, para o mês de março são os fixados no anexo III, Tabela 1, e serão convertidos pelo valor da URV vigente no dia 31 de marco de 1994, na forma do anexo III, 2.
+Art. 3º - Os valores dos vencimentos dos cargos comissionados, em cruzeiros reais, para o mês de março são os fixados no anexo III, Tabela 1, e serão convertidos pelo valor da URV vigente no dia 31 de marco de 1994, na forma do anexo III, 2.
 
-Art. 4Q - O disposto nesta lei aplica-se aos prov
+Art. 4º - O disposto nesta lei aplica-se aos prov
 
 ~.
 
@@ -89,7 +89,7 @@ tos de inatividade e às pensões.
 
 Art. SQ - Esta lei entra em viqor na data de sua publicação, retroagindo seus efei tos a lQ de abril de 1994.
 
-Art. 6Q - Revogam-se as disposições em contrário.
+Art. 6º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA em João Pessoa, 15 de junho de 1994; 106Q da Proclamação da República.
 

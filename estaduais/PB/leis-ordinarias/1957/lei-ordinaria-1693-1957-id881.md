@@ -21,8 +21,8 @@ LEI N. 1.693 dz 3 de de 1957 abril Concede aumento de gra tificação às Direte
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - As gratificações atribuidas às Dire toras de Grupos Escolares de 1ª, 2ª e 3ª categoria, no valor de @) 600,00, & 500,00 e î$ 400,00, respectivamente, fican majoradas para @$ 1.200,00, 9) 1.000,00 e ($ 800,00, respectiva - nente.
+**Art. 1º** - As gratificações atribuidas às Dire toras de Grupos Escolares de 1ª, 2ª e 3ª categoria, no valor de @) 600,00, & 500,00 e î$ 400,00, respectivamente, fican majoradas para @$ 1.200,00, 9) 1.000,00 e ($ 800,00, respectiva - nente.
 
 Art. 2ª - As Diretorias de Escolas Reunidas ficam equiparadas, para todos os efeitos, às Diretorias de 3ª categoria.
 
-**Art. 38** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en Joao Pessoa, 3 de abril de 1957. Hanokibin
+**Art. 3º** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en Joao Pessoa, 3 de abril de 1957. Hanokibin

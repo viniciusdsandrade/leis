@@ -25,19 +25,19 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - O § 18, do artigo 193, da Lei n° 3.654, de 10 de fevereiro de 1971, com a redação dada pela Lei n° 4.877, de 28 de outubro de 1986, passa a vigorar com a seguinte redação: "As inspeções serão realizadas, normalmente, por funcionários dos órgãos de auditoria financeira e orça - mentária do Tribunal de Contas".
 
-**Art. 38** - Ficam revogados os §§ 3ª, 48, 59 e 69,acrescidos pela Lei n° 4.878, de 28 de outubro de 1986, ao art. 23 da Lei 3.627, de 31 de agosto de 1970.
+**Art. 3º** - Ficam revogados os §§ 3ª, 48, 59 e 69,acrescidos pela Lei n° 4.878, de 28 de outubro de 1986, ao art. 23 da Lei 3.627, de 31 de agosto de 1970.
 
-**Art. 49** - O art. 14, da Lei n° 3.627, de 31 de agosto de 1970, com a redação dada pela Lei n° 4.878, de 28 de outubro de 1986, pas sa a vigorar da seguinte maneira: " A Procuradoria, como órgão do Ministério Público junto ao Tribunal, cabe promover a defesa da Adminis - tração e da Fazenda Pública".
+**Art. 4º** - O art. 14, da Lei n° 3.627, de 31 de agosto de 1970, com a redação dada pela Lei n° 4.878, de 28 de outubro de 1986, pas sa a vigorar da seguinte maneira: " A Procuradoria, como órgão do Ministério Público junto ao Tribunal, cabe promover a defesa da Adminis - tração e da Fazenda Pública".
 
-**Art. 59** - No texto da Lei n° 4.877, de 28 de outubro
+**Art. 5º** - No texto da Lei n° 4.877, de 28 de outubro
 
 In D. Oflcie de r data Imz2: fi 1136ął Bodust
 
 Fls. 02 de 1986, fica revogado o inciso VI, do artigo 190, e restaurado o teor de idêntico dispositivo da Lei 3.654, de 10 de fevereiro de 1971.
 
-**Art. 68** - No texto da Lei n° 4.878, de 28 de outubro de 1986, ficam revogados o inciso VI, do artigo 23, o arti go 37 e seu parágrafo único, o artigo 38, e restaurado o teor de idênticos dispositivos da Lei n° 3.627, de 31 de agosto de 1970.
+**Art. 6º** - No texto da Lei n° 4.878, de 28 de outubro de 1986, ficam revogados o inciso VI, do artigo 23, o arti go 37 e seu parágrafo único, o artigo 38, e restaurado o teor de idênticos dispositivos da Lei n° 3.627, de 31 de agosto de 1970.
 
-**Art. 79** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 22 de dezembro de 1986; 989 da Proclamação da Repúbli ca • MILTON BEZERRA CABRAL GOVERNADOR Sindulfo Guedes Santiago Secretário do Interior e Justiça Zélice Pereira de Morais Secretário das Finanças Elzir Nogueira Matos Secretário da Agricultura e Abastecimento Pedro Belmont Filho Secretário da Segurança Pública José Loureiro Lopes Secretário da Educação
+**Art. 7º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 22 de dezembro de 1986; 989 da Proclamação da Repúbli ca • MILTON BEZERRA CABRAL GOVERNADOR Sindulfo Guedes Santiago Secretário do Interior e Justiça Zélice Pereira de Morais Secretário das Finanças Elzir Nogueira Matos Secretário da Agricultura e Abastecimento Pedro Belmont Filho Secretário da Segurança Pública José Loureiro Lopes Secretário da Educação
 
 Fls. 03 Inácio Bento de Morais Secretário dos Transportes e Obras José Tota Soares de Figueiredo Secretário da Saúde Carlos Alberto Pinto Mangueira Secretário da Administração Marcelo de Figueiredo Lopes Secretário do Planejamento e Coordenação Geral Maria Ildenize Palitot Gomes Lacerda Secretário de Serviços Sociais Álvaro Gaudência Neto Secretário da Indústria e do Comércio Ednaldo Tavares de Albuquerque Secretário das Minas, Energia e Meio Ambiente João Ribeiro Secretário de Saneamento e Habitação José Silvino Sobrinho Secretário de Recursos Hídricos Jose Alves de Oliveir: Secretário Chefe da Casa Civil do Governador (Resp. p/Expediente)
 

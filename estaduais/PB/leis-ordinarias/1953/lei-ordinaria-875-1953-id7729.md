@@ -21,9 +21,9 @@ LEI N. 875, de 211 de janeiro Cria a Escola de Auxiliares de Enfermagem da Parai
 
 O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguin te Iei:
 
-**Art. 18** - Fica criada, no Departamento de Saúde, diretamente subordinada ao Diretor Geral, a Escola de Auxilia res de Enfermagem da Paraína (E.A.E.P.), tendo por f1m a formação profissional e o adestramento de pessoal auxiliar dos serviços de enfermagem.
+**Art. 1º** - Fica criada, no Departamento de Saúde, diretamente subordinada ao Diretor Geral, a Escola de Auxilia res de Enfermagem da Paraína (E.A.E.P.), tendo por f1m a formação profissional e o adestramento de pessoal auxiliar dos serviços de enfermagem.
 
-**Art. 22** - Além do Curso de Auxiliares de Enfer magem poderão ser organizados outros de natureza especializada ou de atualização técnica, mediante proposta do Diretor da Iscola, aprovada pelo Diretor Ceral do Departamento de Saúde.
+**Art. 2º** - Além do Curso de Auxiliares de Enfer magem poderão ser organizados outros de natureza especializada ou de atualização técnica, mediante proposta do Diretor da Iscola, aprovada pelo Diretor Ceral do Departamento de Saúde.
 
 **Art. 32** - Os portadores de certificados de con clusão do Curso de Auxiliares de Enfermagem da E.A.E.P. ficam d1s pensados das exigências dos ítens "¿" e "f" do § 1e do art. 50 da
 

@@ -19,7 +19,7 @@ ESTADO DA PARAÍBA ASSEMBIEIA LEGICIATIVA JOÃO PESSOA - P.B. LAI 18 1.087, DE 2
 
 O Presidente da Assembléia faz saber que o Poder Legia lativo do Estado decreta e promulga a seguinte Leis
 
-**Art. 10** - Fica o Poder Executivo autorizado a subven - cionar com (: 12.000,00 (doze mil cruzeiros) anuais, cada um dos guintes estabelecimentos de ensino:
+**Art. 1º** - Fica o Poder Executivo autorizado a subven - cionar com (: 12.000,00 (doze mil cruzeiros) anuais, cada um dos guintes estabelecimentos de ensino:
 
 I - Giuásio Sant'Ana, de Piancó;
 
@@ -27,6 +27,6 @@ II - Escola de Comércio "Euclides da Cunha", de Itapo - ranga;
 
 III - Escola de Conércio "Batista Leite\*, de Conceição.
 
-**Art. 28** - Revogadas as disposições en contrário, osta
+**Art. 2º** - Revogadas as disposições en contrário, osta
 
 Lei entrará em vigor a partir de 18 de Janeiro de 1954. Paço da Assembléia Legislativa do Estado da Paraíba , 29 de Novembro de 1954. PRESIDENTE depoles de de &lg 10 SECRETÁRIO приті о 28 SEGRETARIO (Publicado no 7151) DO PT ITATIVO de 1,22.1950)

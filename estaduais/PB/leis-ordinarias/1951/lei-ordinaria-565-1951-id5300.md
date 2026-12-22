@@ -21,10 +21,10 @@ LEI N. 565 de 5 de outubro abre credito especial para auxiliar a construçao do 
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica aberto o credito especial de C 500 000,00 (quinhentos mil cruzeiros), destinado a auxiliar a construção do Hospital Municipal de Antenor Navarro.
+**Art. 1º** - Fica aberto o credito especial de C 500 000,00 (quinhentos mil cruzeiros), destinado a auxiliar a construção do Hospital Municipal de Antenor Navarro.
 
-**Art. 22** - A importância do presente crédito especial será posta à disposição da Prefeitura do Munici- "10 de Antenor Navarro, por intermédio da Coletoria Estadual daquela localidade, e paga mediante a apresentação dos compro vantes visados pelo Prefeito, de despesas realizadas com a construção do mencionado Hospital.
+**Art. 2º** - A importância do presente crédito especial será posta à disposição da Prefeitura do Munici- "10 de Antenor Navarro, por intermédio da Coletoria Estadual daquela localidade, e paga mediante a apresentação dos compro vantes visados pelo Prefeito, de despesas realizadas com a construção do mencionado Hospital.
 
-**Art. 38** - 0 credito especial desta Lei te- vigência até o exercício financeiro de 1952, ficando re ra vogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 5 de outubro de 1951; 630 da Proclamação da República.
+**Art. 3º** - 0 credito especial desta Lei te- vigência até o exercício financeiro de 1952, ficando re ra vogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 5 de outubro de 1951; 630 da Proclamação da República.
 
 Publieada no DIÁRIO OFICIAL de 7 de corrente. SECRETARIA DO GOVERNO, 8-Outubre‚195-

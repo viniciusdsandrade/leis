@@ -21,7 +21,7 @@ LEI N.2.414, de 12 de de 1961 Outubro Autoriza o Govêrno do Es tado a conceder 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado a conceder uma pensão mensal de ($ 500,00 (quinhentos cruzeiros), a D# Severi na Henriques da Silva, genitora do soldado da Polícia Militar do Estado, Waldemar Ferreira da Silva, morto no cumprimento do dever.
+**Art. 1º** - Fica o Poder Executivo autorizado a conceder uma pensão mensal de ($ 500,00 (quinhentos cruzeiros), a D# Severi na Henriques da Silva, genitora do soldado da Polícia Militar do Estado, Waldemar Ferreira da Silva, morto no cumprimento do dever.
 
 **Art. 2º** - Fica o Chefe do Executivo autorizado a abrir o crédito necessário para fazer face àm despesas da presente Leino corrente exercício, constando a pensão referida, na proposta orçamentária dos exercícios vindouros.
 

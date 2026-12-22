@@ -21,13 +21,13 @@ LEI Nº2.633, de 20 de Dezembro de 19 61. Cria cargos no Quadro Permanente do Es
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Ficam criados no Quadro Permanente do Estado, incluídos entre os isolados de provimento efetivo, quatro (4) car gos de Porteiro Geral, todos classificados no Padrão "0", com 10- taçao fixada no Serviço Central de Administração das Secretarias do Interior e Segurança Pública; Agricultura, Indústria e Comér - cio; Educação e Cultura, Saúde e Assistência Social.
+**Art. 1º** - Ficam criados no Quadro Permanente do Estado, incluídos entre os isolados de provimento efetivo, quatro (4) car gos de Porteiro Geral, todos classificados no Padrão "0", com 10- taçao fixada no Serviço Central de Administração das Secretarias do Interior e Segurança Pública; Agricultura, Indústria e Comér - cio; Educação e Cultura, Saúde e Assistência Social.
 
 **Art. 2º** - Ficam elevados para o padrão "O" os atuais cargos de Porteiro Geral, da Secretaria de Viação e Obras Públi - cas e da Secretaria das Finanças, ora fixados no Padrão "I".
 
-**Art. 32** - São extintos quatro (4) funções gratifica das de Porteiro Geral, das Secretarias referidas no art. 1º, da pre - sente Lei.
+**Art. 3º** - São extintos quatro (4) funções gratifica das de Porteiro Geral, das Secretarias referidas no art. 1º, da pre - sente Lei.
 
-**Art. 48** - Para o cumprimento das obrigações criadas por Lei, fica o Chefe do Executivo autorizado a abrir crédito especial até a importância de Cr$ 600.000,00 (seiscentos mil cruzeiros).
+**Art. 4º** - Para o cumprimento das obrigações criadas por Lei, fica o Chefe do Executivo autorizado a abrir crédito especial até a importância de Cr$ 600.000,00 (seiscentos mil cruzeiros).
 
 **Art. 5º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa,
 

@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - fica denominado de Escola Estadual de lQ Grau Antonio Balduino de Souza a Escola Estadual de lQ Grau Sítio Intans de Ibiara-Pb.
 
-Art. 2Q - Esta lei entra em vigor na data de sua publicação.
+Art. 2º - Esta lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revogam-se as disposições em contrário.
+Art. 3º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa 08 de maio de 1995; 107Q da Proclamação da República.
 

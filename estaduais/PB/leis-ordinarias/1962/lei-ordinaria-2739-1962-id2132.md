@@ -21,9 +21,9 @@ LEI N. 2.739 , de 2 de de 1962 Janeiro Autoriza a abertura de cré dito especial
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo, decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Chefe do Executivo autorizado a abrir o crédito especial de G$606.000,00(seiscentos e seis ml cruzeiros), para fazer face às despesas decorrentes de pagame to de subvenções e auxílios a Escolas Técnicas de Comércio, e Escolas Comerciais, conforme Lei n° 1.423, de 9 de Janeiro de 1955.
+**Art. 1º** - Fica o Chefe do Executivo autorizado a abrir o crédito especial de G$606.000,00(seiscentos e seis ml cruzeiros), para fazer face às despesas decorrentes de pagame to de subvenções e auxílios a Escolas Técnicas de Comércio, e Escolas Comerciais, conforme Lei n° 1.423, de 9 de Janeiro de 1955.
 
-**Art. 22** - Os educandários beneficiados pela Lei n° 1.423, de 9 de janeiro de 1955, são os seguintes:
+**Art. 2º** - Os educandários beneficiados pela Lei n° 1.423, de 9 de janeiro de 1955, são os seguintes:
 
 AUXİLIO
 

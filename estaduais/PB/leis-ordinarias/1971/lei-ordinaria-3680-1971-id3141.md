@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 1** - Fica reconhecido de utilidade pública o Edu candário Josías Nóbrega, sito a Rua Cel. Antonio Pessoa, na cidade de Patos.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de dezembro de 1971; 830 da Proclamação da República.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de dezembro de 1971; 830 da Proclamação da República.
 
 In 23

@@ -21,7 +21,7 @@ LEI N.° 3.654 , de 10 de de 19 71 fevereiro Estabelece normas e princípios de 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: TITULO I Introdução
 
-**Art. 18** - Esta lei estabelece normas e princípios para ordenar, metodizar, disciplinar e fiscalizar a Administração Financei ra do Estado da paraiba, em todos os seus aspectos.
+**Art. 1º** - Esta lei estabelece normas e princípios para ordenar, metodizar, disciplinar e fiscalizar a Administração Financei ra do Estado da paraiba, em todos os seus aspectos.
 
 **§ 10** - São consideradas normas complementares a esta Lei:
 
@@ -41,17 +41,17 @@ d) as Circulares e outras Normas expedidas pela Contadoria Geral do Estado e pel
 
 **§ 39** - Quando da alteração ou revogação de qualquer dispositivo constante desta lei ou de suas normas complementares , será feita a republicação integral do Título modificado.
 
-**Art. 28** - Na execução desta lei objetivar-ge-ão, sempre, a padronização e a uniformidade dos critérios administrati vos, técnicos e jurídicos pertinentes à Administração Financeira do Estado.
+**Art. 2º** - Na execução desta lei objetivar-ge-ão, sempre, a padronização e a uniformidade dos critérios administrati vos, técnicos e jurídicos pertinentes à Administração Financeira do Estado.
 
 **Art. 3º** - As normas e princípios desta lei, para os efeitos da Administração Financeira, consubstanciam não só as normas gerais de Direito Financeiro, estabelecidas pela União, como as especiais, supletivas e complementares, referentes ao Estado da Paraíba.
 
-**Art. 49** - O Estado da Paraíba, para efeito de unir esforços e recursos, técnicos e humanos, poderá celebrar acordos, convênios ou contratos com a União, o Distrito Federal, os Estados e os Municípios, objetivando sempre a solução de problemas adminis trativos, técnicos, financeiros e jurídicos.
+**Art. 4º** - O Estado da Paraíba, para efeito de unir esforços e recursos, técnicos e humanos, poderá celebrar acordos, convênios ou contratos com a União, o Distrito Federal, os Estados e os Municípios, objetivando sempre a solução de problemas adminis trativos, técnicos, financeiros e jurídicos.
 
 parágrafo único - Os acordos, convênios ou contra - tos internacionais obedecerão à legislação federal e estadual per tinentes.
 
-**Art. 58** - Mediante acôrão con a União o Estado da Paraíba poderá cometer a funcionários federais a execução de leis e serviços estaduais, ou de atos e decisões das suas autoridades, pertinentes à Administração Financeira, e, reciprocamente, admitir que sejam cometidos pela União, em matéria de sua competência, a funciondrios estaduais encargos análogos, provendo as necessárias despesas•
+**Art. 5º** - Mediante acôrão con a União o Estado da Paraíba poderá cometer a funcionários federais a execução de leis e serviços estaduais, ou de atos e decisões das suas autoridades, pertinentes à Administração Financeira, e, reciprocamente, admitir que sejam cometidos pela União, em matéria de sua competência, a funciondrios estaduais encargos análogos, provendo as necessárias despesas•
 
-**Art. 60** - Dos instrumentos convencionais firmados pelo Estado da Paraíba para solução de problemas relativos a Administração Financeira, deverão constar obrigatdriamente:
+**Art. 6º** - Dos instrumentos convencionais firmados pelo Estado da Paraíba para solução de problemas relativos a Administração Financeira, deverão constar obrigatdriamente:
 
 I - as finalidades do acôrdo, convênio ou contrato;
 
@@ -65,11 +65,11 @@ IV - o seu alcance obrigacional;
 
 V - as garantias de sua execução, inclusive quan to à fiscalização e ao contrôle do cumprimento de seus têrmos, cláu sulas e condições.
 
-**Art. 78** - Os acordos, convênios ou contratos poderão conter cláusula que permita expressamente a adesão de outras pessoas de Direito Público Interno, não participantes dire - tos dos atos jurídicos celebrados.
+**Art. 7º** - Os acordos, convênios ou contratos poderão conter cláusula que permita expressamente a adesão de outras pessoas de Direito Público Interno, não participantes dire - tos dos atos jurídicos celebrados.
 
 **Parágrafo único** - A adesão efetivar-se-á com o ato que notificar oficialmente as partes contratantes.
 
-**Art. 82** - Estão sujeitos a normas especiais, na forma estabelecida nesta lei, quanto à Adminietração Financeira, em todos os seus aspectos:
+**Art. 8º** - Estão sujeitos a normas especiais, na forma estabelecida nesta lei, quanto à Adminietração Financeira, em todos os seus aspectos:
 
 I - as Autarquias;
 
@@ -83,7 +83,7 @@ V - as Fundações.
 
 ### TÍTULO II Do Exercício Financeiro
 
-**Art. 98** - O exercício financeiro coincidirá com o ano civil.
+**Art. 9º** - O exercício financeiro coincidirá com o ano civil.
 
 **Art. 10** - Pertencem ao exercício financeiro:
 

@@ -23,7 +23,7 @@ O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta 
 
 **Art. 1°** - Fica criado o Distrito Administrativo e Judi - ciário de Bananeiras, parte integrante do Município de Passagem.
 
-**Art. 28** - O Distrito de Bananeiras ora criado terá por sede o povoado do mesmo nome que é elevado a categoria de Vila, e cujos limites são os seguintes:
+**Art. 2º** - O Distrito de Bananeiras ora criado terá por sede o povoado do mesmo nome que é elevado a categoria de Vila, e cujos limites são os seguintes:
 
 a) ao Norte, com o Município de Santa Luzia, até o local denominado de "Fazenda Brito", seguindo daí ate a localidade de Roça, as margens da antiga estrada São Ma mede-Santa Luzia, no PM 4 do quilômetro dois (KM2);
 

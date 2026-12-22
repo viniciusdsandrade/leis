@@ -23,10 +23,10 @@ art. 49 da Lei n° 3.454, de 31 de dezembro de 1966, que insti- tuíu o Imposto 
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - O art. 40 da Lei n° 3.454, de 31 de dezem bro de 1966, que instituíu o Imposto de Circulação de Mercadorias e disciplina sua cobrança, fica acrescido de uma alinea com a seguinte redação: "Art. 49 - São isentos do imposto:
+**Art. 1º** - O art. 40 da Lei n° 3.454, de 31 de dezem bro de 1966, que instituíu o Imposto de Circulação de Mercadorias e disciplina sua cobrança, fica acrescido de uma alinea com a seguinte redação: "Art. 49 - São isentos do imposto:
 
 IX - os bens de capital importados do exterior, para uso próprio do importador."
 
-**Art. 29** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. João Palácio do Governo do Estado da Paraíba, em Pessoa, 18 de maio de 1976; 878 da Proclamação da República. Tanto
+**Art. 2º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. João Palácio do Governo do Estado da Paraíba, em Pessoa, 18 de maio de 1976; 878 da Proclamação da República. Tanto
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 2// 05/ 1976 NEslios sep

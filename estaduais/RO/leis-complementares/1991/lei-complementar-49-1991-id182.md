@@ -59,9 +59,9 @@ X - estabelecer convênios com entida des devidamente legalizadas, que promovam 
 
 03.
 
-**Art. 49** - A Fundação de Amparo ao Me nor Carente e Ação Social de Rondônia terá como patrimônio, os bens e direitos que lhe forem incorporados na forma da Legislação espe cifica em vigor, bem como, legados e doações que lhe forem destina dos.
+**Art. 4º** - A Fundação de Amparo ao Me nor Carente e Ação Social de Rondônia terá como patrimônio, os bens e direitos que lhe forem incorporados na forma da Legislação espe cifica em vigor, bem como, legados e doações que lhe forem destina dos.
 
-**Art. 59** - Constituem receita da Fun dação:
+**Art. 5º** - Constituem receita da Fun dação:
 
 I - recursos orçamentários que lhe forem consignados;
 

@@ -25,13 +25,13 @@ O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta
 
 **Art. 19** - Fica acrescenta do ao Parágrafo único, do
 
-**Art. 19** da Lei n9 5.602, de 17 de junho de 1992, um item que vig~ rará com a seguinte redação: "Art. 19 - omissis
+**Art. 1º** da Lei n9 5.602, de 17 de junho de 1992, um item que vig~ rará com a seguinte redação: "Art. 19 - omissis
 
 **Parágrafo único** - omissis 7 - O pagamento diferencia do à mulher, quando executa tarefas iguais ou assemelha das às pr~ ticadas por homens".
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 39** - Revogam-s e as disposiçõ es em contrário . PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 29 de abril de 1994; 1069 da Proclamaç ão da República .
+**Art. 3º** - Revogam-s e as disposiçõ es em contrário . PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 29 de abril de 1994; 1069 da Proclamaç ão da República .
 
 .í!,.\_--"-- C! CERO DE Governad
 

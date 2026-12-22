@@ -23,7 +23,7 @@ Altera dispositivos da Lei no 5.633, de 30 de julho de 1992, e dá outras provid
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10nn a seguinte Lei:
 
-**Art. 10** - O inciso II, do parágrafo lo e o inciso II do parágrafo 20, do artigo 40, da Lei no 5.633, de 30 de julho de 1992, passam a vigorar com a seguinte redação:
+**Art. 1º** - O inciso II, do parágrafo lo e o inciso II do parágrafo 20, do artigo 40, da Lei no 5.633, de 30 de julho de 1992, passam a vigorar com a seguinte redação:
 
 "Artigo 40 - omissis § lQ - omissis I - omissis II - prazo: até 30 anos; § 20 - omissis
 
@@ -31,7 +31,7 @@ I - omissis
 
 II - prazo: até 30 anos;"
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 28 de agosto de 1992; 1040 d roclamação da República.
 

@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a conce der o auxílio de r$ 500.000,00 (quinhentos mil cruzeiros) à Dioce se de Campina Grande, para construção do "Lar do Garoto Campinen se" (ou "Abrigo de Menores Deliquentes de Campina Grande"), ora em execução naquela cidade, no distrito de Lagoa Sêca, en coopera ção com a "Congregação dos Sacerdotes do Coração de Jesus".
 
-**Art. 29** - Fica, ainda, o Govêrno autorizado a abrir, neste exercício, o crédito especial necessário ao cumprimento des ta lei.
+**Art. 2º** - Fica, ainda, o Govêrno autorizado a abrir, neste exercício, o crédito especial necessário ao cumprimento des ta lei.
 
-**Art. 32** - Revogadas as disposições em contrário, esta Iei entrará em vicor na data da sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 5 de Dezembro de 1960; 722 da Proclamação da República.
+**Art. 3º** - Revogadas as disposições em contrário, esta Iei entrará em vicor na data da sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 5 de Dezembro de 1960; 722 da Proclamação da República.

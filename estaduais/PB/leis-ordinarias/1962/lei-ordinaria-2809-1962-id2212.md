@@ -21,10 +21,10 @@ LEI N. 2,809 de 15 de fevereiro de 19 02 Cria cargo no Qua dro Permanente do Est
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica criado, no Quadro Permanente do Estado, o cargo de Tesoureiro, Padrão "O", lotado na Rádio Tabajara da Paraíba.
+**Art. 1º** - Fica criado, no Quadro Permanente do Estado, o cargo de Tesoureiro, Padrão "O", lotado na Rádio Tabajara da Paraíba.
 
-**Art. 22** - Para ocorrer às despesas resultante da presen te Lei, fica o Poder Executico autorizado a abrir o crédito espe cial necessário.
+**Art. 2º** - Para ocorrer às despesas resultante da presen te Lei, fica o Poder Executico autorizado a abrir o crédito espe cial necessário.
 
-**Art. 39** - Esta Lei entrará em vigor na data de sua pu - blicação, revogadas as disposições em contrário. em João Pessoa Palácio do Vovêro do Estado da Paraíba, 15 de fevereiro de 1962; 732 da Proclamação da República тогами
+**Art. 3º** - Esta Lei entrará em vigor na data de sua pu - blicação, revogadas as disposições em contrário. em João Pessoa Palácio do Vovêro do Estado da Paraíba, 15 de fevereiro de 1962; 732 da Proclamação da República тогами
 
 PUBLICADO NO 1.C Fm 16/

@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica iostituído o Dia do Terço dos Homens no Estado da Paraíba, a ser celebrado, anualmente, no dia 7 de outubro. , Parágrafo Unico - As comemorações alusivas ao Dia dos Terço dos Homens, de que trata esta Lei, passam a iotegrar o Calendário Oficial do Estado.
+**Art. 1º** Fica iostituído o Dia do Terço dos Homens no Estado da Paraíba, a ser celebrado, anualmente, no dia 7 de outubro. , Parágrafo Unico - As comemorações alusivas ao Dia dos Terço dos Homens, de que trata esta Lei, passam a iotegrar o Calendário Oficial do Estado.
 
 Art. 2" Esta Lei entra em vigor na data de sua publicação.
 

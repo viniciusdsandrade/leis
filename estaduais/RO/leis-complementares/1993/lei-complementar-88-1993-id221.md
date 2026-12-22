@@ -21,11 +21,11 @@ Lei Complementar n° 67, de 09 de dezembro de 1992.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDONIA, Faço saber que a Assembléia Legislativa do Rondônia decretou, o Governador do Estado de Ron- Estado de da As- dônia sancionou, e eu, Silvernani Santos, Presidente sembléia, nos termosdos $$30 e 70 do Art. 42 da Constituição Estadual, promulgo a seguinte Lei Complementar: TITULO I DAS DISPOSIÇÕES PRELIMINARES
 
-**Art. 10** - Fica instituído, nos termos da presente Lei Complementar, o Plano de Carreiras, Cargos e Salários dos Servidores do Departamento Estadual de Trânsito a assegurar a eficiência da ação - DETRAN destinado administrativa e qualidade do serviço público prestado pela autarquia.
+**Art. 1º** - Fica instituído, nos termos da presente Lei Complementar, o Plano de Carreiras, Cargos e Salários dos Servidores do Departamento Estadual de Trânsito a assegurar a eficiência da ação - DETRAN destinado administrativa e qualidade do serviço público prestado pela autarquia.
 
 ### TÍTULO II DO PLANO DE CARREIRA, CARGOS E SALÁRIOS CAPITULO I DAS DISPOSIÇÕES GERAIS
 
-**Art. 29** - Para efeito desta Lei Complementar considera-se:
+**Art. 2º** - Para efeito desta Lei Complementar considera-se:
 
 I - GRUPO OCUPACIONAL - conjunto de cargos de natureza permanente reunidos segundo a correlação ou afinidade existentes entre os mesmos, quanto a natureza do trabalho ou grau de conhecimento, de conformidade com o Anexo I, desta Lei Complementar;
 

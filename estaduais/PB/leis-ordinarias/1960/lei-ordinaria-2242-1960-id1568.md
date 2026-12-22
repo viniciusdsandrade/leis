@@ -19,7 +19,7 @@ GOVÊRNO DA PARAIBA Ll Nº2.242, de 28 de Abril de 19 60 Autoriza a abertura de 
 
 O Governador do Estado da Paraíba: Paço saber cue o Poder Legislativo decreta e eu sanciono a neguinte Lei:
 
-**Art. 19** - Fico o Govêrno do Istodo autoriado a abrir, pela Secretaria do Interior e Segurança Pública, un crédito espcial de 20672.000,00 (seise ntos e setenta e dois mil cruzciros), destinado a ocorrer ao pa mento, neste exercício, do mumento da gratificação dos Escrivães do Crime e do Juri, de que trata a Lei nº 1.900, de 31 de janciro dêste ano.
+**Art. 1º** - Fico o Govêrno do Istodo autoriado a abrir, pela Secretaria do Interior e Segurança Pública, un crédito espcial de 20672.000,00 (seise ntos e setenta e dois mil cruzciros), destinado a ocorrer ao pa mento, neste exercício, do mumento da gratificação dos Escrivães do Crime e do Juri, de que trata a Lei nº 1.900, de 31 de janciro dêste ano.
 
 Art. 2e - A presente Lei entrará en vigor no dota de sua publicação, revocadas os disposições en contrário. Palácio do Govêrno do Estado de Paraíba, en João Pessoa, 28 de Abril de 1960; 729 de Proclamação de Repelico. Lui temante tona
 

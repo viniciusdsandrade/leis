@@ -25,11 +25,11 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - O valor dos vencimentos dos Conselheiros, Procuradores e Auditores do Tribunal de Contas passa a ser o cons tante dos Anexos a esta Lei.
 
-Art. 2Q - Permanece inalterada em 2,0 (dois inteiros) sobre o respectivo vencimento a representação mensal devida aos Con selheiros, Procuradores e Auditores do Tribunal de Contas.
+Art. 2º - Permanece inalterada em 2,0 (dois inteiros) sobre o respectivo vencimento a representação mensal devida aos Con selheiros, Procuradores e Auditores do Tribunal de Contas.
 
 Art. JQ - A gratificação adicional por tempo de servi ço, devida aos beneficiários desta Lei, será calculada na base de 1% (hum por cento) por ano de serviço, até 35 (trinta e cinco) anos.
 
-Art. 4Q - As vantagens a que se refere esta Lei sao extensivas aos inativos e pensionistas das categorias nela menciona das.
+Art. 4º - As vantagens a que se refere esta Lei sao extensivas aos inativos e pensionistas das categorias nela menciona das.
 
 Art. SQ - Os vencimentos dos Conselheiros, Procurado res e Auditores do Tribunal de Contas serão automaticamente reaju~
 
@@ -43,13 +43,13 @@ GOVERNO DO ESTADO DA PARAfBA Fls. 02
 
 LEI NQ 5.194 , de 08 de novembro de 1989
 
-Art. 6Q - Fica classificado no Símbolo DETC-1 o cargo em Comissão de Procurad or Geral do Tribuna l.
+Art. 6º - Fica classificado no Símbolo DETC-1 o cargo em Comissão de Procurad or Geral do Tribuna l.
 
 **Art. 79** - As despesas decorre ntes da aplicaçã o desta Lei correrao à conta da dotação própria consigna da no Orç~
 
 menta do Estado ao Tribuna l de Contas, ficando o Poder Executiv o a~ torizado a abrir, no corrente exercíc io, os créditos supleme ntares que se fizerem necessá rios. Art. SQ - Esta Lei entrará em vigor na data de '· lQ sua publicaç ão, produzin do seus efeitos financei ros a partir de de outubro do corrente ano.
 
-Art. 9Q - Revogam -se as disposiç ões em centrá rio. PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 08 de novembro de 1989; lOlQ da Proclam ação da Rep§\_ blica.
+Art. 9º - Revogam -se as disposiç ões em centrá rio. PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 08 de novembro de 1989; lOlQ da Proclam ação da Rep§\_ blica.
 
 ~r~,L-1~ TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 

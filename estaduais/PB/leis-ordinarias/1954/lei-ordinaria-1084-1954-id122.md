@@ -21,7 +21,7 @@ LEI N. 1.084, de 19 de novembro de 19 54 Dispõe sôbre a concessão de estabili
 
 O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - (VETADO)... os extranumerarios que exerçam função de caráter permanente há mais de cinco anos serão equiparados aos funcionários, para efeito de estabilidade, aposen tadoria, licença, disponibilidade, férias e quaisquer outros direitos concedidos aos servidores publicos.
+**Art. 1º** - (VETADO)... os extranumerarios que exerçam função de caráter permanente há mais de cinco anos serão equiparados aos funcionários, para efeito de estabilidade, aposen tadoria, licença, disponibilidade, férias e quaisquer outros direitos concedidos aos servidores publicos.
 
 **Art. 28** - Esta Lei entrará em vigor na data de sua publicação, revogadas as dispisções em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de novembro de 1954, 668 da Proclamação da República. Ois Macafa, Dataria daneste
 

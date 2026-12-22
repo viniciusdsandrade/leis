@@ -21,10 +21,10 @@ LEI N. 3.388 , de 27 de dezembro de 19 65 Autoriza o Govêrno do Estado a conced
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a conceder uma pensão mensal de ($ 10.000 (dez mil cruzeiros) a Dª Maria Creusa Pinto, viúva do ex-militar Cleudo Pinto Soares, da Polícia Militar do Estado.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder uma pensão mensal de ($ 10.000 (dez mil cruzeiros) a Dª Maria Creusa Pinto, viúva do ex-militar Cleudo Pinto Soares, da Polícia Militar do Estado.
 
-**Art. 22** - Para ocorrer às despesas decorrentes da presente Lei, fica o Govêrno do Estado autorizado a abrir o crédito especial necessário.
+**Art. 2º** - Para ocorrer às despesas decorrentes da presente Lei, fica o Govêrno do Estado autorizado a abrir o crédito especial necessário.
 
-**Art. 39** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 27 de dezembro de 1965; 77% da Proclamação da República.
+**Art. 3º** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 27 de dezembro de 1965; 77% da Proclamação da República.
 
 Em 30, 196 S

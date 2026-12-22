@@ -33,9 +33,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica reconhecida de Utilidade Pública a Associação dos Moradores e Amigos do Bairro João Paulo lI, localizada no Município de João Pessoa, neste Estado.
+**Art. 1º** Fica reconhecida de Utilidade Pública a Associação dos Moradores e Amigos do Bairro João Paulo lI, localizada no Município de João Pessoa, neste Estado.
 
-**Art. 20** Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
 , PALÁCIO DO GOVERNO DO ESTADO DA P ARAlBA, em João Pessoa, 03 de Outubro , de 2011; 1230 da Proclamação da ReI' . ica.
 

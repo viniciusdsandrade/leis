@@ -27,7 +27,7 @@ Art. lO - Fica reconhecida de utilidade pública o Ce~ tro Comunitário e Benefi
 
 **Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revogada as disposições em contrário.
+Art. 3º - Revogada as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 22 de setembro de 1993; lOSQ da Proclamação da República.
 

@@ -21,8 +21,8 @@ LEI N. 1.262, de 15 de setembro de 19 55 Autoriza a abertura do crédito es- par
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu san ciono a seguinte Lei:
 
-**Art. 10** - Fica o Poder Ixecutivo autorizado a abrir, pela Secretaria do Interior e Segurança Pública, o crédito especial de ( 700.000,00 (setecentos mil cruzeiros), destinado ao paga - mento de despesas com o reequipamento do Jornal "A União" e do "D1 ario OficialỊạ aquisição de papel para fornecimento de impressos às repartições públicas e pagamento de díviñas da administração pas sada e de exercícios anteriores.
+**Art. 1º** - Fica o Poder Ixecutivo autorizado a abrir, pela Secretaria do Interior e Segurança Pública, o crédito especial de ( 700.000,00 (setecentos mil cruzeiros), destinado ao paga - mento de despesas com o reequipamento do Jornal "A União" e do "D1 ario OficialỊạ aquisição de papel para fornecimento de impressos às repartições públicas e pagamento de díviñas da administração pas sada e de exercícios anteriores.
 
-**Art. 29** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Istado da Paraiba, em Joao Pes soa, 15 de setembro de 1955; 672 da proclamaçao da Republica. mithar Driesheto
+**Art. 2º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Istado da Paraiba, em Joao Pes soa, 15 de setembro de 1955; 672 da proclamaçao da Republica. mithar Driesheto
 
 Públicado no DIARIO OFICIAL de 18 do correntes CATE EU DO CONTADOR, Astero Astengo-)$55 поши SECRITARIO DO COVA

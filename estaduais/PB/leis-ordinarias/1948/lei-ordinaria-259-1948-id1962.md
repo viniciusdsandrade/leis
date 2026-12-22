@@ -21,10 +21,10 @@ LEI N° 259, DE 10 DE DEZEMBRO DE 1948 Concede subvenção ao Círcul• Operár
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguin te Lei:
 
-**Art. 18** - É concedida ao Círculo Operário de Catolé do Rocha, a subvenção anual de seis mil cruzeiros (@$ 6.000,00).
+**Art. 1º** - É concedida ao Círculo Operário de Catolé do Rocha, a subvenção anual de seis mil cruzeiros (@$ 6.000,00).
 
-**Art. 28** - Fica o Poder Executivo autorizado a abrir o respectivo crédito que será consignado no orçamento para 1949.
+**Art. 2º** - Fica o Poder Executivo autorizado a abrir o respectivo crédito que será consignado no orçamento para 1949.
 
-**Art. 38** - Revogam-se as disposições em con trario. Paço da Assembléia Legislativa do Estado da Paraíba, em 10 de Dezembro de 1948. Haria didiro bunt, Jeat richeme Frate klauinzealanh YEPM/
+**Art. 3º** - Revogam-se as disposições em con trario. Paço da Assembléia Legislativa do Estado da Paraíba, em 10 de Dezembro de 1948. Haria didiro bunt, Jeat richeme Frate klauinzealanh YEPM/
 
 Publicada no DIÁRIO OFICIAL de 15 de dezembro corrente SECRETARIA DA ASSEMBLÉIA, 15-Dezembro-1948. - 1° Secretario

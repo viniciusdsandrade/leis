@@ -29,7 +29,7 @@ Art. lQ - Fica criado o ~nicipio de Ouro Velho com .6- de no atual distrito de i
 
 **Parágrafo único** - ( ... VETADO)
 
-Art. 2Q - Enquanto não se verificarem as eleições para
+Art. 2º - Enquanto não se verificarem as eleições para
 
 Prefeito, Vice-Prefeito e Vereadores, o Poder Executivo do noTO ~icipio eerá exercido por um Prefeito nomeado pelo Governador - do Estado, o qual, além das atribuições previstas em Lei, poder! elaborar o Orçamento e expedir decreto lei "ad-referendum" da oá- mara Municipal.
 

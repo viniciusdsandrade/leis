@@ -21,7 +21,7 @@ LEI N. 625 de 28 de novembro Reorganiza a Repartição dos Ser viços Eletricos 
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - A Repartição dos Serviços Elétri cos da Paraíba, incorporada ao patrimônio do Estado pelo Decreto n° 373, de 27 de março de 1933 e reorganizada pelos Dg cretos ns. 885, de 21 de dezembro de 1937 e 953, de 4 de fevereiro de 1938, fica instituida em órgão de natureza autárquica, sob a denominação de Departamento dos Serviços Elétri cos da Capital, com personalidade Jurídica própria, séde e fôro na capital do Estado, e tem por fim o fornecimento de g nergia elétrica para a iluminação pública e particular e em- prégo industrial e a exploração do transporte coletivo mediante tração elétrica.
+**Art. 1º** - A Repartição dos Serviços Elétri cos da Paraíba, incorporada ao patrimônio do Estado pelo Decreto n° 373, de 27 de março de 1933 e reorganizada pelos Dg cretos ns. 885, de 21 de dezembro de 1937 e 953, de 4 de fevereiro de 1938, fica instituida em órgão de natureza autárquica, sob a denominação de Departamento dos Serviços Elétri cos da Capital, com personalidade Jurídica própria, séde e fôro na capital do Estado, e tem por fim o fornecimento de g nergia elétrica para a iluminação pública e particular e em- prégo industrial e a exploração do transporte coletivo mediante tração elétrica.
 
 **Art. 2°** - Compete ao Departamento dos Serviços Elétricos da Capital (D.S.E.C.):
 

@@ -25,9 +25,9 @@ O GOV ERNA DOR DO ESTA DO DA PARA ÍBA: Faço saber que o Poder Legislativo decr
 
 Art. lQ - Fica concedido o Título de Cidadão Paraibano ao DR. EVANDRO CAVALCANTI LINS E SILVA.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua publicação.
+Art. 2º - Esta Lei entrará em vigor na data de sua publicação.
 
-Art. 3Q - Revogam-se as disposições em contrário .
+Art. 3º - Revogam-se as disposições em contrário .
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 23 de abril de 1993; 105Q da Proclamação da República.
 

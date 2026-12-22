@@ -21,10 +21,10 @@ LEI N. 1.573 de 5 de novembro de 19 56. Cria o quadro de funcioná- r1os da Casa
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica criado o Quadro de Funcionári os da Casa de Detenção de Campina Grande, que será constitui do dos cargos e funções seguintes: 1 Adninistrador em comissão Pad 1 Enfermeiro P-J 1 Guarda-Chefe 4 Guardas Presídi• P-D R-I 1 Auxiliar de Escrita
+**Art. 1º** - Fica criado o Quadro de Funcionári os da Casa de Detenção de Campina Grande, que será constitui do dos cargos e funções seguintes: 1 Adninistrador em comissão Pad 1 Enfermeiro P-J 1 Guarda-Chefe 4 Guardas Presídi• P-D R-I 1 Auxiliar de Escrita
 
 **Art. 2°** - Para atender às despesas decorrentes desta Le1, fica aberto, à Secretaria do Interior e Segurança - Pública, o crédito especial de d$ 322.080,00 (trezentos e vinte e dois mil e oitenta cruzeiros), com vigência de dois exercíol 08-
 
-**Art. 30** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, en Jl ao Pessoa, 5 de novembro de 1956, 688 da Proclamação da Repu - blica.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, en Jl ao Pessoa, 5 de novembro de 1956, 688 da Proclamação da Repu - blica.
 
 PUBLICADA NO DIARIO OFICIAL DE 10-11-1956. GABINETE CIVIL, 10-OUEUBRO-1956.

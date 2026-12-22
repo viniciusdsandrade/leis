@@ -21,10 +21,10 @@ LEI N.° 4.930 Revoga a Lei n° 4.801, de 14 de dezembro de 1985, e da outras pr
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica revogada a Lei n° 4.801, de 14 dezembro de 1985.
+**Art. 1º** - Fica revogada a Lei n° 4.801, de 14 dezembro de 1985.
 
-**Art. 29** - Fica restaurada a redação original do inciso I, do do § 18, do artigo 28, da Lei n° 4.€74, dé 09 de janeiro de 1985.
+**Art. 2º** - Fica restaurada a redação original do inciso I, do do § 18, do artigo 28, da Lei n° 4.€74, dé 09 de janeiro de 1985.
 
-**Art. 39** - Esta Lei entra em vigor na data ce sua publi cação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pes soa, 30 de Junho de 1987; 999 da Proclamação da República. TARCISIO DE MIRANDA BURITY GOVERNADOR guaiarshanthais Luciano Mariz secretario do Goverho Marden Alves da Costa Comandante Geral da Policia Militar
+**Art. 3º** - Esta Lei entra em vigor na data ce sua publi cação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pes soa, 30 de Junho de 1987; 999 da Proclamação da República. TARCISIO DE MIRANDA BURITY GOVERNADOR guaiarshanthais Luciano Mariz secretario do Goverho Marden Alves da Costa Comandante Geral da Policia Militar
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 01/07 / 1987 SECRETARIA DO GOVERNO REPUBLICADO NO D. OFICIAL DESTA DATA Em 08107 / 198+ SECREFARIA DO GOVERNO

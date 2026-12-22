@@ -31,9 +31,9 @@ O GOVERNADOR DO ESTADO DA PARAíBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica incluida, no Calendário Turístico do Estado, a Festa de São Sebastião na Comunidade do Gurugi, que se realiza, anualmente, no período de 15 a 20 do mês de janeiro, na Comunidade do Gurugi, no Município do Conde, neste Estado.
+**Art. 1º** Fica incluida, no Calendário Turístico do Estado, a Festa de São Sebastião na Comunidade do Gurugi, que se realiza, anualmente, no período de 15 a 20 do mês de janeiro, na Comunidade do Gurugi, no Município do Conde, neste Estado.
 
-**Art. 20** Esta Lei entro em vIgor na data de sua publicação.
+**Art. 2º** Esta Lei entro em vIgor na data de sua publicação.
 
 PALÁCIO DO GOVERNO DO ESTADO DA
 

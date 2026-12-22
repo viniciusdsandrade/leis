@@ -31,9 +31,9 @@ Em \_ \_/ 1272 Nep. 16.07. 7.2
 
 **Art. 3º** - Aos Supervisores e aos professores de Ar - tes Industriaia do Ensino Primdrio será paga uma remuneração mensal, de conformidade com a qualificação profissional e valo - res estabelecidos nas Tabelas de números 5 e 6 respectivamente, do Anexo Unico desta Lei. Parágrafo Unico - O efetivo exercício da função de Supervisor do Ensino Primdrio dará direito a uma gratificação de 100% (cem por cento) sobre os vencimentos fixados neste artigo e exigirá uma prestação de serviços, em regime de tempo inte - gral.
 
-**Art. 48** - A diferença entre a retribuição fixada neg ta Lei e os valores dos vencimentos até então vigentes será paga, a título de complementação salarial, depois da apostila fei ta pela Secretaria da Administração nos títulos dos servidores, como resultado da verificação da qualificação intelectual e habilitação legal do professor. Parágrafo Unico - A complementação salarial de que trata este artigo somente será paga aos professores que estejam no efetivo exercício do magistério ou de cargos de direção e su pervisão no Ensino.
+**Art. 4º** - A diferença entre a retribuição fixada neg ta Lei e os valores dos vencimentos até então vigentes será paga, a título de complementação salarial, depois da apostila fei ta pela Secretaria da Administração nos títulos dos servidores, como resultado da verificação da qualificação intelectual e habilitação legal do professor. Parágrafo Unico - A complementação salarial de que trata este artigo somente será paga aos professores que estejam no efetivo exercício do magistério ou de cargos de direção e su pervisão no Ensino.
 
-**Art. 58** - E fixado em 10% (dez por cento) o limite mínimo para o reajustamento salarial do professor,na hipótese em que a qualificação profissional não lhe permita enquadrar-se aos níveis de vencimentos estabelecidos no Anexo Unico desta Lei. Paragrafo Unico - O reajustamento de que trata este artigo serd page como vantagen pessoal, identificável nominal
+**Art. 5º** - E fixado em 10% (dez por cento) o limite mínimo para o reajustamento salarial do professor,na hipótese em que a qualificação profissional não lhe permita enquadrar-se aos níveis de vencimentos estabelecidos no Anexo Unico desta Lei. Paragrafo Unico - O reajustamento de que trata este artigo serd page como vantagen pessoal, identificável nominal
 
 - 3 - mente, e será percebido até a absorção total por aumento ou enqua dramente posteriores.
 
@@ -41,9 +41,9 @@ Art. 6e - Nos cálculos decorrentes da aplicação deg ta Lei serão desprezadas
 
 **Art. 7º** - Para atender as despesas decorrentes desta Lei o Poder Executivo fica autorizado a abrir crédito suplementar até a importância de 0$ 2.400.000,00 (dois milhões e quatrocen tos mil cruzeiros) para reforço das dotações próprias do orçamente vigente. Pardgrafo Unico - Os recurses necessdrios para a su plementação de que trata este artigo serão indioados nos respectivos Decretos.
 
-**Art. 82** - As vantagens resultantes desta Lei serão pagas a partir de le de julho do corrente ano.
+**Art. 8º** - As vantagens resultantes desta Lei serão pagas a partir de le de julho do corrente ano.
 
-**Art. 98** - Revogadas as disposições em contrário, eg ta Lei entrard em vigor na data de sua publicação. Palácio do Governo do Estado da Paraíba, em João Pessoa, 07 de julhe de 1972; 842 da Proclamação da República.
+**Art. 9º** - Revogadas as disposições em contrário, eg ta Lei entrard em vigor na data de sua publicação. Palácio do Governo do Estado da Paraíba, em João Pessoa, 07 de julhe de 1972; 842 da Proclamação da República.
 
 ANEXO UNICO A QUE SE REFERE A LEI Nº 3.690, DE 1 DE JULHO DE 1972 TABELA DE VENCIMENTOS NUMERO 1 PROFESSORES DO ENSINO PRIMARIO SOINENI ONSA QUALIFICAÇÃO PROFISSIONAL a. Curso Normal de 2% ciclo ou equivalente nos termos do Parecer 447/67 do Conselho 216,00 Federal de Educação . .. 175,00 b. Curso Normal de 1º ciclo .. . .. c. Curso Ginasial mais Curso de Treinamento 160,00 Especifico . .... d. Curso Ginasial sem Curso de Treinamento 150,00 Especifico • .... e. Curso Primdrio mais Curso de Treinamento 130,00 Especifico .. .... 110,00 f. Curso Primário sem Curso de Treinamento. NUNERO TABELA DE VENCIMENTOS PROPESSORES DO ENSINO MEDIO VALOR HORA/AULA QUALIFICAÇÃO PROFISSIONAL CTS REAJUSTADO 6,35 a. Curso de Licenciatura Plena..... ..... b. Curso de Licenciatura de curta duração . 5,90 5,47 o. Curso de Suficiência mais Curso Superior d. Curso Pedagógico de 4 (quatro) anos Pedagógico de 3 (três) anos mais estudos 5,04 .... adicionais .... e. Curso de Suficiência mais Curso de 2° ci 4,60 ..... clo completo .....
 

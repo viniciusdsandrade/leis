@@ -21,7 +21,7 @@ LEI N° 112 , DE 24 DE DE 1986. JUNHO Denomina "Deputado Jô Yutaka Sato" a rodo
 
 O GOVERNADOR DO ESTADO DE RONDONIA, faço sa ber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica denominada "Deputado Jo Yutaka Sato" a rodovia que liga os municípios de Vilhena, Colorado do Oeste e Cerejeiras.
+**Art. 1º** - Fica denominada "Deputado Jo Yutaka Sato" a rodovia que liga os municípios de Vilhena, Colorado do Oeste e Cerejeiras.
 
 **Art. 2º** - Esta Lei entra em vigor na data de sua publicação. ANGELO ANGELIN Governador
 

@@ -25,11 +25,11 @@ O GOVERN ADOR DO ESTADO DA PARAÍBA : Faço saber que o Poder L e g is 1ativo de
 
 Art. lQ - Fica aprovado nos termos dos anexos a esta Lei, o Plano Plurianu al para o período de 1991 a 1995.
 
-Art. 2Q - O Plano Plurianu al será revisto a cada ano, quando serão reformu lados objetivo s, metas, program as e sub- program as, atualiza dos os seus valores monetár ios e fontes de fi- nanciam ento, em conform idade com o andamen to da execução do Orçamento-Pr ograma anual.
+Art. 2º - O Plano Plurianu al será revisto a cada ano, quando serão reformu lados objetivo s, metas, program as e sub- program as, atualiza dos os seus valores monetár ios e fontes de fi- nanciam ento, em conform idade com o andamen to da execução do Orçamento-Pr ograma anual.
 
 Art. JQ - Esta Lei entra em vigor na data de sua publicação .
 
-Art. 4Q - Revogam -se as disposiç ões em contrár io.
+Art. 4º - Revogam -se as disposiç ões em contrár io.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes soa, 22 de fevereir o de 1991; 103Q da Proclama ção da Repúbli ca.
 

@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta
 
 **Art. 1º** - Fica elevada para trinta e seis mil cruzeiros ($ 36.000,00) a subvenção concedida ao "Instituto de Proteção e Assistência à Infância", da Paraíba.
 
-**Art. 28** - Fica o Govêrno do Estado autoriza do a abrir o respectivo crédito, por intermédio da Secretar 1a de Educação e Saúde.
+**Art. 2º** - Fica o Govêrno do Estado autoriza do a abrir o respectivo crédito, por intermédio da Secretar 1a de Educação e Saúde.
 
 **Art. 3º** - A presente lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário• Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 25 de outubro de 1948; 60% da Proclamação da República. Cruel Ligueiro uttramp shaha Haci/jo Guimaraes pur pe CCT-
 

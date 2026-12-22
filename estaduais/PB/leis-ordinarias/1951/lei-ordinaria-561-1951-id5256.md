@@ -21,8 +21,8 @@ LEI N. 561 de 2 de de 1951. Concede pensao ao antigo servi dor Jose Norberto da 
 
 O Governador do Estado da Paraiba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica concedida, antigo servi - dor José Norberto da Silva, atualmente inválido, a pensão men sal de ($ 300,00 (trezentos cruzeiros).
+**Art. 1º** - Fica concedida, antigo servi - dor José Norberto da Silva, atualmente inválido, a pensão men sal de ($ 300,00 (trezentos cruzeiros).
 
-**Art. 29** - Esta lei entrará em vigor na da ta de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de outubro de 1951; 630 da Proclamação da República. site
+**Art. 2º** - Esta lei entrará em vigor na da ta de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de outubro de 1951; 630 da Proclamação da República. site
 
 Publácada no DIÁRIO OFICIAL de 7 de corrente.

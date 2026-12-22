@@ -21,7 +21,7 @@ LEI N. 1.624 de 6 de de zembro de 19 56 Cria o Cargo de Procurador da Junta Çom
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica criado o cargo isolado de pro vimento efetivo, de Procurador, padrão iri, no Quadro Perma nente do Estado, com a lotação do seu ocupante fixada na Jun ta Comercial.
+**Art. 1º** - Fica criado o cargo isolado de pro vimento efetivo, de Procurador, padrão iri, no Quadro Perma nente do Estado, com a lotação do seu ocupante fixada na Jun ta Comercial.
 
 **Art. 2º** - O cargo a que se refere o art. 1° gera exercido por Bacharel em Direito, de reconhecida idoneidade e experiência profissional, de livre escolha do Governador do Estado.
 

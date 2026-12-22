@@ -25,10 +25,10 @@ Publicado no DIARIO OFICIAL desta data. GABINETE CIVIL DO GOVERNADOR, 31-32-1954
 
 - ? - 2 Contínuos, Classe "E".
 
-**Art. 22** - Os atuais ocupantes dos cargos de Q ficial Administrativo Classes L,K,J,I e H, e de Escriturários Clas ses G, F e E, passam a ocupar, respectivamente, os cargos de Of1- cial Judiciário, Classeso, N, M, L e K, e Auxiliar Judiciário, Clas ses J, I e H.
+**Art. 2º** - Os atuais ocupantes dos cargos de Q ficial Administrativo Classes L,K,J,I e H, e de Escriturários Clas ses G, F e E, passam a ocupar, respectivamente, os cargos de Of1- cial Judiciário, Classeso, N, M, L e K, e Auxiliar Judiciário, Clas ses J, I e H.
 
 **Parágrafo único** - Os demais ocupantes de car - gos cuja denominação não foi alterada por esta Lei, passarão a per ceber os vencimentos correspondentes à nova estruturação.
 
 **Art. 3º** - Fica extinto um (1) cargo de Escritu rario Classe "F" e criado um cargo de Bibliotecário-Arquivista Padrão "K", extinto um (1) cargo de Contínuo Classe "E"' e criado um (1) de Porteiro, Padrão "G".
 
-**Art. 40** - Esta Lei entrará em vigor no dia 10 de janeiro de 1955, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de dezembro de 1954, 660 da Proclamação da Repúbl1 ca• Eis hafor
+**Art. 4º** - Esta Lei entrará em vigor no dia 10 de janeiro de 1955, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de dezembro de 1954, 660 da Proclamação da Repúbl1 ca• Eis hafor

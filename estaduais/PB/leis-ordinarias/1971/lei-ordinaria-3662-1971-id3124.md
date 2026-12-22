@@ -21,7 +21,7 @@ LEI N.° 3.662, , de 24 de de 19 71 agôuto Altora a redação dos orts. 51, 52,
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Os dispositivos de Lei Complementor n° 1, de 17 de feverciro de 1971, que dispõe sôbre e orgenização do linistério Público do Estedo, odiente indicados, possom a vigorar com a soguinte redação: MArt. 51 - Compete nos Promotores de Justiça, como Curdores de Menores o interditos:
+**Art. 1º** - Os dispositivos de Lei Complementor n° 1, de 17 de feverciro de 1971, que dispõe sôbre e orgenização do linistério Público do Estedo, odiente indicados, possom a vigorar com a soguinte redação: MArt. 51 - Compete nos Promotores de Justiça, como Curdores de Menores o interditos:
 
 I - funcionr, n form de loi processul civil, em todos os feitos edministrativos ou contenciosos, o que sajom interessados incapazes"; ẠArt. 52 - Compete nos Promotores de Justiço como Curdores de Ausentes":
 
@@ -37,4 +37,4 @@ III - Ao 38 Pronotor, funcioner como Curador de Menores e nos demia ntos o foito
 
 IV - Aos 49, 58 a 68 Promotores, funcionr nos atos o feitos de competencio des 5ª, 68 o 7ª Vams, respectivamento. Perígrafo Único - Nos inventarios, arrolementos o portilhos, onde hojo interesse de incapozes, compete funcionor o Promotor de Justiga con atribuiçõos junto i rospectiva Varr.
 
-**Art. 29** - Revogedas es disposiçõos en contrario, este Lo1 entr In en vigor un arte do sus publiençño. Palício do Govêrno do Estado de Pareíbr, en Joño Pesson, 24 de apôeto de 1971; 838 de ProcIonnção de República. Pinganistado оряя
+**Art. 2º** - Revogedas es disposiçõos en contrario, este Lo1 entr In en vigor un arte do sus publiençño. Palício do Govêrno do Estado de Pareíbr, en Joño Pesson, 24 de apôeto de 1971; 838 de ProcIonnção de República. Pinganistado оряя

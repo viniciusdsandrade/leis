@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 825825/1990 No
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/25626"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Lei%206685.pdf"
 sha256_fonte: "5010ad162e61088a5d4337651c724ce67878ef6a589b0cdf12cff57d6b1146d6"
-sha256_texto: "e0c15455dacf528427222b061fe39870ec6537f93560087bf48ecfd698ebe8f3"
+sha256_texto: "e4a0e42ab54ec6c0c9b8a454d88e0163312324f22c90d106fd08e4000391eada"
 baixado_em: "2026-12-22"
 ---
 
@@ -28,7 +28,7 @@ Faço saber, no uso das atribuições que me obriga o §7(), do art. 77, da Lei 
 
 "Art. 3Q• As pessoas fisicas e juridicas que promoverem as mes mas obras e reparos deverão obter a orientação e as mudas de árvores nos termos do artigo 4Q desta Lei.
 
-Art. 4Q - Os projetos de arborização ficam a cargo da SMAM,que também se encarregará da orientação técnica, bem como fornecerá das árvores."
+Art. 4º - Os projetos de arborização ficam a cargo da SMAM,que também se encarregará da orientação técnica, bem como fornecerá das árvores."
 
 Gabinete da Presidência da Câmara Municipal ./ de Porto Alegre,21
 
@@ -44,7 +44,7 @@ o PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovo
 
 **Art. 1º** - Toda a empresa empreiteira da Prefeitura Municipal de Porto Alegre, inclusive de órgãos da administraçro di reta e indireta, que executar obras de ca~çamento ou pavimentação e reparos em vias públicas do Municipio, deverá entregá-las devidamente arborizadas.
 
-**Art. 22** - As obras de loteamento e/ou de edificações a cargo do DEMHAB também estarão sujeitas à presente Lei.
+**Art. 2º** - As obras de loteamento e/ou de edificações a cargo do DEMHAB também estarão sujeitas à presente Lei.
 
 **Art. 3º** - VETADO.
 
@@ -52,7 +52,7 @@ o PREFEITO MUNICIPAL DE PORTO ALEGRE. Faço saber que a Câmara Municipal aprovo
 
 **Art. 5º** - O Poder Executivo regulamentará esta Lei em 90 (noventa) dias.
 
-**Art. 62** - Esta Lei entra em vigor na data de sua
+**Art. 6º** - Esta Lei entra em vigor na data de sua
 
 **Art. 7º** - Revogam-se as disposições em contrário. PREFEITURA MUNICIPAL DE PORTO ALEGRE, 05 de outu-
 

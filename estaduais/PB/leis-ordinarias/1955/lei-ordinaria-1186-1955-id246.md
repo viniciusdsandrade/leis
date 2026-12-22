@@ -21,10 +21,10 @@ LEI NA 1.186, de 10 DE ABRIL DE 1955 Bstende aos Guardas Civis. Investie neiro d
 
 O Presidente da Assembléia faz saber què o Poder Legislativo do Estado decreta • promulga a seguinte lei:
 
-**Art. 18** - Sao extenalvos aos Guardas-Civis, Timpo- toros de Trânsito, Investigadores de Policia, Carcereiros, Quar - das-Presídio e ben assin aos funcionários de qualquer estogoria que, na Colôrla Getúlio Vargas, hajam prentado ou prestem serviço junto aos leprosos, os adicionais concedidos pela lai q$1876, 30 de Janeiro de 1953, a funcionários do Pisco Betaduál, para feito de aposentadoria. Parégrafo único - Ho aéleulo dêssas adieionaia, prI valecerão, inclualvo, em cada caso, as linitaçada previatas pale. artigo 20 daquela Ie1.
+**Art. 1º** - Sao extenalvos aos Guardas-Civis, Timpo- toros de Trânsito, Investigadores de Policia, Carcereiros, Quar - das-Presídio e ben assin aos funcionários de qualquer estogoria que, na Colôrla Getúlio Vargas, hajam prentado ou prestem serviço junto aos leprosos, os adicionais concedidos pela lai q$1876, 30 de Janeiro de 1953, a funcionários do Pisco Betaduál, para feito de aposentadoria. Parégrafo único - Ho aéleulo dêssas adieionaia, prI valecerão, inclualvo, em cada caso, as linitaçada previatas pale. artigo 20 daquela Ie1.
 
-**Art. 28** - Os servidores ora benefielados, terão, no caro de aposentadoria facultativa por tempo de serviço, as vanta- gena do artigo 210, do novo Estatuto dos Funcionários Públicos B1 via do Estado. as disposições em contrário.
+**Art. 2º** - Os servidores ora benefielados, terão, no caro de aposentadoria facultativa por tempo de serviço, as vanta- gena do artigo 210, do novo Estatuto dos Funcionários Públicos B1 via do Estado. as disposições em contrário.
 
-**Art. 38** - ROYOgaM-80 / Paço da Assembléia Iogielativa do Estado da Paraíba, em 18 de Abril de 1955. PRESIDENTA baracoui novent 28 SECESIÁRIO PÚBLI.-
+**Art. 3º** - ROYOgaM-80 / Paço da Assembléia Iogielativa do Estado da Paraíba, em 18 de Abril de 1955. PRESIDENTA baracoui novent 28 SECESIÁRIO PÚBLI.-
 
 (Publicado no DIÁRIO DO PODER LEGISLATIVO, em 6-Abr11-1955)

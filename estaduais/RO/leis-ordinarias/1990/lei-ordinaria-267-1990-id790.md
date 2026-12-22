@@ -19,11 +19,11 @@ baixado_em: 2026-10-13
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDONIA: Faço saber que a Assembleia Legislativa Estado de Rondônia decretou, o Governador do Estado nou, e eu, Oswaldo Piana, Presidente da Assembléia, nos mos do § 7Q do Art. 42 da Constituição Estadual, promulgo seguinte Lei:
 
-**Art. 10** - Fica o Poder Executivo autorizado a criar o Conselho Estadual do Idoso Carente de Rondônia.
+**Art. 1º** - Fica o Poder Executivo autorizado a criar o Conselho Estadual do Idoso Carente de Rondônia.
 
 **Parágrafo único** - O Conselho a ser criado pe la presente Lei, será vinculado à Secretaria de Estado do Tra balho e Promoção Social-SETRAPS.
 
-**Art. 22** - O Conselho Estadual do Idoso estadual rente terá por finalidade a formulação da política de assistência ao idoso carente, objetivando:
+**Art. 2º** - O Conselho Estadual do Idoso estadual rente terá por finalidade a formulação da política de assistência ao idoso carente, objetivando:
 
 a) promover estudos e pesquisas sobre a rea sócio-econo lidade dos problemas do idoso carente no aspecto mico-assistencial;
 

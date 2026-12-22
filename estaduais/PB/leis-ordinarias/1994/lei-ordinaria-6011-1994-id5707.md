@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - ~ concedida pensão especial, à conta do tesouro, a Sra. JÚLIA PEREIRA DA SILVA, viúva do Sr. JOS~ AMARO RAMOS, ex-servidor do Estado da Paraíba, no valor corresponden te a duas vezes o salário da referência I do Estado.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publicação •
+Art. 2º - Esta Lei entra em vigor na data de sua publicação •
 
 Art. JQ - Revogam-se as disposições em contrário.
 

@@ -29,7 +29,7 @@ DECRETO LEGISLATIVO
 
 **Art. 1** 2 - Fica aprovada a indicaçao do Sr. ARLINDO BONIFÁCIO, pelo Senhor Governador do Estado, para Diretor Administrativo do Banco do Estado da Paraíba S/A- PARAIBAN.
 
-**Art. 22** - Este Decreto Legislativo entra em vigor na data de publicação.
+**Art. 2º** - Este Decreto Legislativo entra em vigor na data de publicação.
 
 **Art. 3** 2 \_ Revogam-se as disposições em contrario.
 

@@ -23,7 +23,7 @@ Denomina de João Madruga da Silva, Rodovia 061-PB que liga o Município de Mata
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica denominada de João Madruga da Silva, a Rodovia 061-PB, que liga o Município de Mataraca ao Distrito de Ban·a de Camaratuba no mesmo Município .
+**Art. 1º** Fica denominada de João Madruga da Silva, a Rodovia 061-PB, que liga o Município de Mataraca ao Distrito de Ban·a de Camaratuba no mesmo Município .
 
 Art. 2" Esta Lei entra em vIgor na data de sua publicação.
 

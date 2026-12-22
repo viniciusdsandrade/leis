@@ -21,6 +21,6 @@ LEI N. 59? de 25 de Concede pensão. o VICE-Governador do Estado da Paralba, Fa�
 
 **Art. 1º** - Fica concedida a D. Varia das Neves Toscano de Brito, viúva do funcionário público Ulisses Toscano de Brito, a pensão mensal de l) 300,00 (trezentos cru - zeiros).
 
-**Art. 28** - A presente Lei entrará en vigôr a partir de 12 de Janeiro de 1952, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em Jo ao Bessoa, 25 de outubro de 1951; 638 da proclamação da República. Konstituands de Lin C
+**Art. 2º** - A presente Lei entrará en vigôr a partir de 12 de Janeiro de 1952, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em Jo ao Bessoa, 25 de outubro de 1951; 638 da proclamação da República. Konstituands de Lin C
 
 Publicada no DIÁRIO OFICIAL de 28 do corrente. SECRETARIA DO GOVERNO, 29-Outubro-195-

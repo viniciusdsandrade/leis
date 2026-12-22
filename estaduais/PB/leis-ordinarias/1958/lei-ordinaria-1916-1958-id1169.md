@@ -21,7 +21,7 @@ LEI N. 1.916, de 17 de Dezembro de 19 58 Reconhece de utilidade pú - blica e co
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica reconhecido de utilidade publica o Centro Social "D. Vital", do Curato de Bayeux, do Município de Santa Rita.
+**Art. 1º** - Fica reconhecido de utilidade publica o Centro Social "D. Vital", do Curato de Bayeux, do Município de Santa Rita.
 
 **Art. 22** - Fica o Governo autorizado a conceder à Sociedade referida no artigo anterior, a subvenção anual, até @$ 200.000,00 (duzentos mil cruzeiros) e um auxílio de igual importância.
 

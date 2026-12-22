@@ -25,15 +25,15 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Parágrafo único** - Os anexos I e II, a que alude êste artigo , ficam fazendo parte integrante da presente Lei.
 
-**Art. 20** - O cargo de Diretor permanece conforne determina a
+**Art. 2º** - O cargo de Diretor permanece conforne determina a
 
 Lei nº 3.218, de 24 de novembro de 1964.
 
-**Art. 38** - Os cargos de Professor Catedrático e as funções de Professor contratado, permanecen conforme deterninam as Leis n°s 3.347, d e 21.6.1965 e 3.353, de 30.7.1965.
+**Art. 3º** - Os cargos de Professor Catedrático e as funções de Professor contratado, permanecen conforme deterninam as Leis n°s 3.347, d e 21.6.1965 e 3.353, de 30.7.1965.
 
-**Art. 40** - O vencimento do cargo de Secretário, isolado, d e provinento efetivo, fica equiparado ao do símbolo UN-1.
+**Art. 4º** - O vencimento do cargo de Secretário, isolado, d e provinento efetivo, fica equiparado ao do símbolo UN-1.
 
-**Art. 58** - Os atuais cargos e funções lotados na Escola de For nação de Professores do Instituto de Educação, bem como os atuais servidores de outras repartições que se encontram à disposição do mesmo estabelecinento de en
+**Art. 5º** - Os atuais cargos e funções lotados na Escola de For nação de Professores do Instituto de Educação, bem como os atuais servidores de outras repartições que se encontram à disposição do mesmo estabelecinento de en
 
 OFICIAL DATA 113.66
 
@@ -47,15 +47,15 @@ OFICIAL DATA 113.66
 
 **§ 4º** - Uma vez publicado o Decreto de enquadramento, órgão con- petente da Secretaria de Estado da Adninistração Geral fará a apostila declaratória da clagsificação nos títulos dos servidores nominalmente relacionados, dentro do prazo de trinta (30) dias.
 
-**Art. 69** - O servidor aposentado tera apostilado o seu título ou portaria, considerando o cargo ou função constante de uma e de outra.
+**Art. 6º** - O servidor aposentado tera apostilado o seu título ou portaria, considerando o cargo ou função constante de uma e de outra.
 
 **Art. 7º** - O pessoal adnitido en regime "pro-labore" será apro - veitado como contratado con salário de fº 60.000 (sessenta mil cruzeiros), de acôr do con o anexo III, a partir de 31 de janeiro de 1966, obedecidas as disposições da Emenda Constitucional n° 15.
 
-**Art. 82** - Ficam extintas as funções gratificadas de Porteiro e Subsecretário.
+**Art. 8º** - Ficam extintas as funções gratificadas de Porteiro e Subsecretário.
 
 **Parágrafo único** - A função gratificada de Chefe de Disciplin a mantém a classificação estabelecida na Lei n° 3.218, de 24 de novembro de 1964.
 
-**Art. 92** - Fica o Poder Executivo autorizado a abrir o crédito especial necessario para atender às despesas decorrentes da execução da presente Lei.
+**Art. 9º** - Fica o Poder Executivo autorizado a abrir o crédito especial necessario para atender às despesas decorrentes da execução da presente Lei.
 
 - 3 -
 

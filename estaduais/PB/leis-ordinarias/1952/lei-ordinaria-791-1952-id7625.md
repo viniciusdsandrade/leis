@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 - 111 - Faço saber que o Poder Legislativo decreta e eu san-
 
-**Art. 12** - Ficam criados no Quadro Permanente: um car go de Diretor, Padrão "Qr, de provimento em comissao, lotado no De - partamento de Aguas Rurais; um cargo de Diretor, Padrão "Q", de provimento em comissão. lotado na Rádio Tabajara da Paraíba; dois car - gos Químico, Padrão "N", de provimento efetivo , lotados, respectiva mente, no Saneamento de Joao Pessoa e no Saneamento de Campina Grande e restaurado o cargo de Bibliotecário, no Padrão "Hr, de provimen to efetivo, lotado na Secretaria do Govêrno.
+**Art. 1º** - Ficam criados no Quadro Permanente: um car go de Diretor, Padrão "Qr, de provimento em comissao, lotado no De - partamento de Aguas Rurais; um cargo de Diretor, Padrão "Q", de provimento em comissão. lotado na Rádio Tabajara da Paraíba; dois car - gos Químico, Padrão "N", de provimento efetivo , lotados, respectiva mente, no Saneamento de Joao Pessoa e no Saneamento de Campina Grande e restaurado o cargo de Bibliotecário, no Padrão "Hr, de provimen to efetivo, lotado na Secretaria do Govêrno.
 
 **Art. 2º** - Revogam-se as disposiçoes em contrário. Palácio do Govêrno do Estado da Paraiba, em Joao Pes soa, 3 de outubro de 1952; 64º da Proclamaçao da República.
 
@@ -27,7 +27,7 @@ LEI Nº 791 de 6 de outubro de 1952. Proibe as usinas de açucar e empresas indu
 
 - 112 -
 
-**Art. 12** - É proibido às usinas de açucar e empresas in dustriais, despejarem caldas, quaisquer resíduos ou detritos tóxicos nas águas de uso comum ou particulares aproveitáveis, conspurcando- as de modo a prejudicar a saúde das populaçoes ribeirinhas e a vida das espécies animais úteis.
+**Art. 1º** - É proibido às usinas de açucar e empresas in dustriais, despejarem caldas, quaisquer resíduos ou detritos tóxicos nas águas de uso comum ou particulares aproveitáveis, conspurcando- as de modo a prejudicar a saúde das populaçoes ribeirinhas e a vida das espécies animais úteis.
 
 **Art. 2º** - O Govêrno do Estado deverá providenciar para que as usinas e empresas industriais realizem obras e serviços ou adotem medidas sanitárias que protejam a salubridade das águas de uso comum ou particulares aproveitáveis afim de que se evitem prejuízos à sa ude das populaçoes marginais.
 

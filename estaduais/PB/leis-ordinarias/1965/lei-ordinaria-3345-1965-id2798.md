@@ -21,13 +21,13 @@ LEI N.° 3.345 , de 21 de Junho de 1965 Cria cargos no Quadro Permanente do Esta
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Ficam criados no quadro Permanente do Es tado, incluídos entre os isolados de provimento efetivo, os seguintes cargos com a lotação de seus ocupantes fixada no Departa mento de Assistência Técnica aos Municípios (DATM): 1 Procurador Jurídico Símbolo PJ - 5 2 Assessor Jurídico Nível F - 27
+**Art. 1º** - Ficam criados no quadro Permanente do Es tado, incluídos entre os isolados de provimento efetivo, os seguintes cargos com a lotação de seus ocupantes fixada no Departa mento de Assistência Técnica aos Municípios (DATM): 1 Procurador Jurídico Símbolo PJ - 5 2 Assessor Jurídico Nível F - 27
 
 Engenheiro F - 27 1 Arquiteto ... F - 27 4 Técnico de Contabilidade. F - 24 4 Técnico de Orçamento .... F - 241 4 Assistente de Administra- gão ......
 
 F - 23 7 Auxiliar Técnico de Engenharia ..... F - 20 3 Topógrafo ... F - 20 1 Mecanógrafo ....... F - 13 2 Auxiliar de Topografo ... F - 12
 
-**Art. 20** - São, ainda, criados os seguintes cargos vincul dos aos respectivos níveis iniciais nas carreiras abaixo discriminadas, cuja estrutura ora se altera: 3 Economista .. Nível F - 25 1 Bihiotecário Arquivista. F - 10
+**Art. 2º** - São, ainda, criados os seguintes cargos vincul dos aos respectivos níveis iniciais nas carreiras abaixo discriminadas, cuja estrutura ora se altera: 3 Economista .. Nível F - 25 1 Bihiotecário Arquivista. F - 10
 
 PUBLICADO N DESTA DA os Em 221 6 Reso. em: 22-8-65
 
@@ -35,10 +35,10 @@ PUBLICADO N DESTA DA os Em 221 6 Reso. em: 22-8-65
 
 **Art. 3º** - Os cargos a que aludem os artigos anteriores serão preenchidos pelo pessoal já em exercício nas res pectivas funções.
 
-**Art. 49** - Para o preenchimento dos cargos de po vinento efetivo é necessário a exibição de título que compro ve habilitação funcional • de ato administrativo que ateste a função que o servidor von exercendo no Departamento. Parágrafo Unico - Será dispensado da exigência dêste artigo o servidor que, a juizo da Diretoria, venha desempenhando eficientemente a sua função.
+**Art. 4º** - Para o preenchimento dos cargos de po vinento efetivo é necessário a exibição de título que compro ve habilitação funcional • de ato administrativo que ateste a função que o servidor von exercendo no Departamento. Parágrafo Unico - Será dispensado da exigência dêste artigo o servidor que, a juizo da Diretoria, venha desempenhando eficientemente a sua função.
 
 **Art. 5º** - Tendo em vista as peculiaridades dos serviços afetos ao DAIM, fica instituido o regime de tempo inte gral, a ser regulamentado por decreto do Executivo, dentro 90 (noventa) dias após a publicação desta Iei.
 
-**Art. 62** - Para atender aos encargos decorrentes da presente Lei, é autorizado o Poder Executivo a abrir crédito empecial até a quantia de C$ 53.000.000 (cinquenta e três mi - lhões de cruzeiros).
+**Art. 6º** - Para atender aos encargos decorrentes da presente Lei, é autorizado o Poder Executivo a abrir crédito empecial até a quantia de C$ 53.000.000 (cinquenta e três mi - lhões de cruzeiros).
 
 **Art. 7º** - Esta Lei entrará em vigor na data de sua publicação, revosudas es disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 21 de junho de 1965; 77 de Proclamação da Popública. edis, onde

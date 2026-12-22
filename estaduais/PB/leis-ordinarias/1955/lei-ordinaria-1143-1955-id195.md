@@ -21,8 +21,8 @@ LEI N. 1.15,de € de fevereiro de 19 55 acoptvion de Típi o do 91 re.
 
 O Governador do Estado da Paraíba; ente Tof:
 
-**Art. 15** - 4 ce. 1.000,00) € 0190 tas 2 6 500,00, de ernes CrAt 7, do Tr1 nf 221, lo 1ị do dosbre de 1553•
+**Art. 1º** - 4 ce. 1.000,00) € 0190 tas 2 6 500,00, de ernes CrAt 7, do Tr1 nf 221, lo 1ị do dosbre de 1553•
 
-**Art. 28** - t Tel entre a ver tir de 34 de dorer bro de 1954, abrindo-se crólito cmrocial poro sou di verições er contrírio. O, POVO Palácio de Govêras do Estado da Emplo, en João Forte, A do povereiro de 1955, 678 de Froclaração d Jora- hlic2. sintam
+**Art. 2º** - t Tel entre a ver tir de 34 de dorer bro de 1954, abrindo-se crólito cmrocial poro sou di verições er contrírio. O, POVO Palácio de Govêras do Estado da Emplo, en João Forte, A do povereiro de 1955, 678 de Froclaração d Jora- hlic2. sintam
 
 Publicado no DIá 223 • GART TRE • 0-1255

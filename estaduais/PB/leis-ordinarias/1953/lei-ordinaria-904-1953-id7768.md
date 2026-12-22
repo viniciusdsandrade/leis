@@ -21,8 +21,8 @@ LEI N. 904, de 24 de julho de 1953. Assegura ao funcionário pú blico direito d
 
 O Governador do Estado da Parabe, Faço saber que o Poder Legislativo decreta e eu promulgo a seguinte Lei:
 
-**Art. 18** - Ao funcionário público que contar mais de dez (10) anos de serviço no Estado, fica assegurado direito de adicionar ao seu tempo de serviço, para efeito de aposentadoria e disponibilidade, o tempo que, por designação do Govêrno ou em virtude de lei, regulamento ou regimento, hou ver servido, acumulativamente ou não, como membro de Órgão de Deliberação coletiva de função não remunerada.
+**Art. 1º** - Ao funcionário público que contar mais de dez (10) anos de serviço no Estado, fica assegurado direito de adicionar ao seu tempo de serviço, para efeito de aposentadoria e disponibilidade, o tempo que, por designação do Govêrno ou em virtude de lei, regulamento ou regimento, hou ver servido, acumulativamente ou não, como membro de Órgão de Deliberação coletiva de função não remunerada.
 
-**Art. 20** - Revogam-se as disposições em contra r10. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 24 de julho de 1953; 650 da Proclamação da Repú blica. João frats de lina Quias Nacrepros
+**Art. 2º** - Revogam-se as disposições em contra r10. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 24 de julho de 1953; 650 da Proclamação da Repú blica. João frats de lina Quias Nacrepros
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVÊRNO, 28-Julho-1953• SECRETÁRIO

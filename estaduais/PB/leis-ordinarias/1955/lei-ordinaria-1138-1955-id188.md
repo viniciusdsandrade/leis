@@ -21,8 +21,8 @@ LEI N. 1.108,de 3 de fevereiro de 1955 tonte bec 22 pros de survi ce prblico.
 
 O Governador do Estado da Paraíba, : Per 0? 2 e erre onu a regulate Ici:
 
-**Art. 10** - < reu! 'stes de ? †=60 e acertadoro pre 25 (viado e efte) arco De0, er Pran de
+**Art. 1º** - < reu! 'stes de ? †=60 e acertadoro pre 25 (viado e efte) arco De0, er Pran de
 
-**Art. 29** - 22te 102 Bota do contrário. Paléolo do Govậrno de Satado da Popelba, en Tor Papert, 2 de fovoretro de 1052, 679 de Proclam ão de Repú - José Amani Francho DumeralTiguaro Mendes
+**Art. 2º** - 22te 102 Bota do contrário. Paléolo do Govậrno de Satado da Popelba, en Tor Papert, 2 de fovoretro de 1052, 679 de Proclam ão de Repú - José Amani Francho DumeralTiguaro Mendes
 
 Publicado no DIÁNTO OFICIAL desta tata• Gate do do no en e de fevereiro de a55

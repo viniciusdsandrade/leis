@@ -23,9 +23,9 @@ Concede o T ítulo de Cidadão Paraibano ao E ngenheiro Eurípedes Balsanufo de 
 
 o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica conced ido o Título de Cidadão Paraibano ao Engenheiro Eurípedes Balsanufo de Sousa Melo.
+**Art. 1º** Fica conced ido o Título de Cidadão Paraibano ao Engenheiro Eurípedes Balsanufo de Sousa Melo.
 
-**Art. 20** Esta Lei entra em vigor na data da sua publicação.
+**Art. 2º** Esta Lei entra em vigor na data da sua publicação.
 
 3° Revogam-se as disposições em contrário.
 

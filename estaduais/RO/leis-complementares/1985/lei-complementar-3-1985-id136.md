@@ -55,7 +55,7 @@ gida a comprovação de escolaridade de 3º grau, a nível de Licencia tura Plen
 
 **Art. 6º** O ingresso na carreira Grupo Ocupacional Magistério, Código: M-700 far-se-á mediante con curso público de provas e títulos.
 
-**Art. 70** A inclusão dos atuais ocupan tes dos empregos de Professor de 1º e 20 graus do Grupo Ocupacio nal Magistério, no Plano de Classificação de Cargos e Empregos, far-se-á na forma do Capítulo I, Título II da Lei Complementar n° 2, de 24.12.84, obedecendo-se os critérios para ingresso, quanto a escolaridade exigida.
+**Art. 7º** A inclusão dos atuais ocupan tes dos empregos de Professor de 1º e 20 graus do Grupo Ocupacio nal Magistério, no Plano de Classificação de Cargos e Empregos, far-se-á na forma do Capítulo I, Título II da Lei Complementar n° 2, de 24.12.84, obedecendo-se os critérios para ingresso, quanto a escolaridade exigida.
 
 **Art. 89** Serão incluídos nas catego rias funcionais de Professor de Ensino de 10 e 20 graus do Grupo Ocupacional Magistério, Código: M-700, somente os atuais ocupantes de emprego de Professor de Ensino de 1º e 20 graus que efetivamen te atuarem em sala de aula.
 

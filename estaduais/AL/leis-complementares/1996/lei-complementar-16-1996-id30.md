@@ -45,12 +45,12 @@ Parágrafo Único - O aproveitamento não poderá determinar, em qualquer hipót
 
 **Art. 6º** reito de provimento de cargos apenas se processara após o aproveitamento dos servidores disponíveis ou da comprovação de suc impossibilidade, respeitadas as regras desta Lei Complementar.
 
-**Art. 70** O Poder Executivo, dentro do prazo impror rogável de noventa (90) dias, contando da data da publicação desta Lei Complementar, adotará medidas visando à racionalização dos seus serviços, promovendo a lotação genérica dos diferentes órgãos da sva estrutura e das entidades de sua administração tárquica e fundacional pública e fixando as lotações nominais dos servidores que neles haverão de ter exercício.
+**Art. 7º** O Poder Executivo, dentro do prazo impror rogável de noventa (90) dias, contando da data da publicação desta Lei Complementar, adotará medidas visando à racionalização dos seus serviços, promovendo a lotação genérica dos diferentes órgãos da sva estrutura e das entidades de sua administração tárquica e fundacional pública e fixando as lotações nominais dos servidores que neles haverão de ter exercício.
 
 § 1º.V V E TA D O.
 
 **§ 29.** Procedidas as providências de que trata este artigo, os servidores não nominalmente lotados serão considerados excedentes, e, dentro do mesmo prazo de que trata o caput deste artigo, transferidos à disponibilidade remunerada.
 
-**Art. 89.** São convalidados todos os atos de transfe rência à disponibilidade remunerada de servidores da ADMINISTRA ÇÃO CENTRALIZADA, AUTÁRQUICA E FUNDACIONAL PÚBLICA, que, em viI tude de excedência às lotações genéricas das unidades onde serviam, tenham sido expedidos a partir de lº de outubro de 1 995.
+**Art. 8º.** São convalidados todos os atos de transfe rência à disponibilidade remunerada de servidores da ADMINISTRA ÇÃO CENTRALIZADA, AUTÁRQUICA E FUNDACIONAL PÚBLICA, que, em viI tude de excedência às lotações genéricas das unidades onde serviam, tenham sido expedidos a partir de lº de outubro de 1 995.
 
-**Art. 99.** Esta lei Complementar entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO MARECHAL FLORIANO, em Maceió, 98 de No - Vembro de 1 996, 1089 da República. DIVALDO SURUAGY Sampaio José Clayton de Albuquerque FMCM/ Rca
+**Art. 9º.** Esta lei Complementar entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO MARECHAL FLORIANO, em Maceió, 98 de No - Vembro de 1 996, 1089 da República. DIVALDO SURUAGY Sampaio José Clayton de Albuquerque FMCM/ Rca

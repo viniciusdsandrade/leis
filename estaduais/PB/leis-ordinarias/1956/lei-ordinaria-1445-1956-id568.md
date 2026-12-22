@@ -21,6 +21,6 @@ LEI N° 1,445, DE 14 DE MARÇO DE 1956. dore pela coeretaria
 
 O Presidente da Assembléia fas saber que o Poder la - gislativo do Estado decreta • promulga a seguinte lais
 
-**Art. 18** - Fica aberto à Secretaria de Educação e Saúde o crédito especial de (¡ 300.000,00 (tresentos mil cruzeiros), destinado à conclusão do prédio do "Ginásio §. José", de Alagoa Grande.
+**Art. 1º** - Fica aberto à Secretaria de Educação e Saúde o crédito especial de (¡ 300.000,00 (tresentos mil cruzeiros), destinado à conclusão do prédio do "Ginásio §. José", de Alagoa Grande.
 
-**Art. 28** - Revogan-se as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paralba • I de Março de 1956. 1 Vimin tornando de errada PRESIDENTE |° • 28 SECRETRI (PUBLICADA NO DIÁRIO DO PODER LAGISLATIVO DE 16-IARÇO-1956).
+**Art. 2º** - Revogan-se as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paralba • I de Março de 1956. 1 Vimin tornando de errada PRESIDENTE |° • 28 SECRETRI (PUBLICADA NO DIÁRIO DO PODER LAGISLATIVO DE 16-IARÇO-1956).

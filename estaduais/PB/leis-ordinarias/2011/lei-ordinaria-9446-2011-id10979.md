@@ -33,9 +33,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art 10 Fica denomina de Prefeito Francisco .Joaquim de Sousa a Rodovia PB-372, que liga o Município de São José de Caiana ao Município de Itaporanga, neste Estado.
+Art 1º Fica denomina de Prefeito Francisco .Joaquim de Sousa a Rodovia PB-372, que liga o Município de São José de Caiana ao Município de Itaporanga, neste Estado.
 
-**Art. 20** Esta Lei entra em vigor na data de sua publicação.
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
 PALÁCIO DO GOVERNO DO ESTADO DA
 

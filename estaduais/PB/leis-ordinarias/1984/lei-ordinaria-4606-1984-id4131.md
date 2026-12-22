@@ -21,10 +21,10 @@ LEI N.° 4.606 junho de 1984 Denomina de Escola Estadual de 19 Grau "Arlindo Ben
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica denominada de Escola Estadual de 10 Grau, " ARLINDO BENTO DE MORAIS", à Escola Estadual de 19 Grau do Bairro São José em Santa Luzia.
+**Art. 1º** - Fica denominada de Escola Estadual de 10 Grau, " ARLINDO BENTO DE MORAIS", à Escola Estadual de 19 Grau do Bairro São José em Santa Luzia.
 
-**Art. 20** - Esta Lei entrarã em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entrarã em vigor na data de sua publicação.
 
-**Art. 30** - Revogam-se as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARABA, em João Pes soa, 27 de junho de 1984: 969 da Proclamação da República da Silva Umior var OS Jose Governador em Exercício JOSÉ: JACKSON CARNEIRO DE CARVALHO Secretário da Educação e Cultura
+**Art. 3º** - Revogam-se as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARABA, em João Pes soa, 27 de junho de 1984: 969 da Proclamação da República da Silva Umior var OS Jose Governador em Exercício JOSÉ: JACKSON CARNEIRO DE CARVALHO Secretário da Educação e Cultura
 
 PUBLICADO NO D. OFICIAL DESTA DATA EM 301 06 1 18P{ Sellaia

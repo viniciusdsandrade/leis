@@ -21,6 +21,6 @@ LEI N.° 3.979 , de 15 de de 19 78 março Revoga a Lei n° 3.657, de 24 de maio 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica revogada a Lei nº 3.657, de 24 de maio de 1971, que autorizou o Chefe do Poder Executivo a fazer doa ção, à União Federal, de um terreno situado na Praça Venâncio Nei va, nesta cidade.
+**Art. 1º** - Fica revogada a Lei nº 3.657, de 24 de maio de 1971, que autorizou o Chefe do Poder Executivo a fazer doa ção, à União Federal, de um terreno situado na Praça Venâncio Nei va, nesta cidade.
 
-**Art. 20** - A presente Lei entrará em vigor na data de sua publicação. Palácio do Governo do Estado da Paraíba, em João Pessoa, 15 de março de 1978; 909 da Proclamação da República. 2 3h - S a penfende Лашно Дяд
+**Art. 2º** - A presente Lei entrará em vigor na data de sua publicação. Palácio do Governo do Estado da Paraíba, em João Pessoa, 15 de março de 1978; 909 da Proclamação da República. 2 3h - S a penfende Лашно Дяд

@@ -79,7 +79,7 @@ II - Instritores de Insino Médio.
 
 **Art. 7º** - Os cargos do Ensino Médio serão proviños segundo o rogime jurídico estatutário ou contratual, ou de provimento em comissão.
 
-**Art. 80** - Os cargos de provimento em comissão compreendem os cargos de direção superior e intermediários. Parégrafo único - ' forma de provimento e as atribuições dos cargos em comissão estão definidas no Capítulo I do Fítulo V, dêste Estatuto.
+**Art. 8º** - Os cargos de provimento em comissão compreendem os cargos de direção superior e intermediários. Parégrafo único - ' forma de provimento e as atribuições dos cargos em comissão estão definidas no Capítulo I do Fítulo V, dêste Estatuto.
 
 **Art. 90** - O Quadro do Fessoal do Insino Médio compreende:
 
@@ -113,7 +113,7 @@ II - Instrutores de Ensino Médio.
 
 **Art. 7º** - Os cargos do Ensino Médio serão providos segundo o regime jurídico estatutário ou contratual, ou de provimento em comissão.
 
-**Art. 82** - Os cargos de provimento em comissão compreendem os cargos de direção superior e intermediários. Parégrafo único - ! forma de provimento e as atribuições dos cargos em comissão estão definidas no Capítulo I do Iítulo V, dêste Estatuto.
+**Art. 8º** - Os cargos de provimento em comissão compreendem os cargos de direção superior e intermediários. Parégrafo único - ! forma de provimento e as atribuições dos cargos em comissão estão definidas no Capítulo I do Iítulo V, dêste Estatuto.
 
 **Art. 99** - O Quadro do Pessoal do Insino Médio compreende:
 
@@ -147,7 +147,7 @@ II - Instrutores de Ensino Médio.
 
 **Art. 7º** - Os cargos do Ensino Médio serão providos segundo o regime jurídico estatutário ou contratual, ou de provimento em comissão.
 
-**Art. 82** - Os cargos de provimento em comissão compreendem os cargos de direção superior e intermediários. Parégrafo único - ! forma de provimento e as atribuições dos cargos em comissão estão definidas no Capítulo I do Iítulo V, dêste Estatuto.
+**Art. 8º** - Os cargos de provimento em comissão compreendem os cargos de direção superior e intermediários. Parégrafo único - ! forma de provimento e as atribuições dos cargos em comissão estão definidas no Capítulo I do Iítulo V, dêste Estatuto.
 
 **Art. 99** - O Quadro do Pessoal do Insino Médio compreende:
 

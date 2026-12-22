@@ -33,16 +33,16 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 - 2 -
 
-**Art. 49** - O corpo administrativo compor-se-á de um Diretor, cargo em comissão, Nível F-15, de um Secretário, cargo de provimento efetivo, Nível F-12 e de um Bibliotecário-Arquivista e de um Tesoureiro, car - gos de provimento em comissão, Nível F-11, os demais funcionários serão a - proveitados dos quadros do magistério primário e secundário oficial.
+**Art. 4º** - O corpo administrativo compor-se-á de um Diretor, cargo em comissão, Nível F-15, de um Secretário, cargo de provimento efetivo, Nível F-12 e de um Bibliotecário-Arquivista e de um Tesoureiro, car - gos de provimento em comissão, Nível F-11, os demais funcionários serão a - proveitados dos quadros do magistério primário e secundário oficial.
 
 **Parágrafo único** - Os cargos de Secretário e Bibliotecário- -Arquivista serão preenchidos por funcionários que possuam certificado de cur sos especializados.
 
 **Art. 5º** - O Ginásio Estadual de Piancó instalar-se-á n o prédio do atual Ginásio Municipal.
 
-**Art. 69** - É vedado ao Ginásio Estadual de Piancó, a co - brança de taxas escolares, sob qualquer título ou denominação.
+**Art. 6º** - É vedado ao Ginásio Estadual de Piancó, a co - brança de taxas escolares, sob qualquer título ou denominação.
 
-**Art. 79** - Fica o Govêrno do Estado autorizado a abrir cré dito especial para cobertura das despesas previstas na presente Lei.
+**Art. 7º** - Fica o Govêrno do Estado autorizado a abrir cré dito especial para cobertura das despesas previstas na presente Lei.
 
-**Art. 89** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 15 de Dezembro de 1964; ano 76º da Proclamação da República. edit
+**Art. 8º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 15 de Dezembro de 1964; ano 76º da Proclamação da República. edit
 
 VETO PARCIAL Usando da prerrogativa que me confere o art. 52, ítem II , da Constituição do Estado, VETO PARCIALMENTE o Decreto Legislativo n° 112, de 2 de dezembro fluente, originário do Projeto de Lei n° 14/63, que cria o Ginásio Estadual de Piancó e dá outras providências. Nego, apenas, a minha chancela, no § 29, in fine, do art. 3º à expressão: ... sendo para a aula excedente à razão de Cr$60,00 (sessenta cruzeirosỊị uma vez que a matéria já se acha disciplinada em Lei, tornando-se, assim, su pérflua a sua inclusão no diploma de que se trata. Isto pôsto, devolva-se o ato em análise, acompanhado des tas razoes, ao Colendo Poder Legislativo, nos têrmos da Carta Política Esta - dual, e para os efeitos nela previstos. Palácio do Govêrno do Estado da Paraíba, em João Pessoa , 15 de Dezembro de 1964; ano 76? da Proclamação da República. (Pedro Gondim) GOVERNADOR

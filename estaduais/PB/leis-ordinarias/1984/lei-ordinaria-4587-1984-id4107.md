@@ -21,8 +21,8 @@ LEI N.° 4.587 maio Denomina o Colégio Estadual de Guarabira e dá outras provi
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica denominado de Professor JOSÉ SOARES DE CARVALHO, o Colégio Estadual da Cidade de Guarabira neste Estado.
+**Art. 1º** - Fica denominado de Professor JOSÉ SOARES DE CARVALHO, o Colégio Estadual da Cidade de Guarabira neste Estado.
 
-**Art. 28** - Esta Lei entrará em vigor na data de sua publicação, sendo revogadas todas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 14 de maio de 1984; 969 da Proclamação da República. Governador José Jackson Carneiro de Carvalho Secretário da Educação e Cultura
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, sendo revogadas todas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 14 de maio de 1984; 969 da Proclamação da República. Governador José Jackson Carneiro de Carvalho Secretário da Educação e Cultura
 
 PUBLICADO NO D. OFICIAL

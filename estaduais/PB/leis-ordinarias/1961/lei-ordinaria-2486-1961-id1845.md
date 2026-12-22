@@ -21,7 +21,7 @@ LEI N. 2.485 de 23 de outubro de 19 01 Autoriza o Govêrno do Estado a abrir cr�
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sancio no a meguinte Lei:
 
-**Art. 12** - Fica autorizado o Govêrno do Estadó a abrir, no corrente exercício, prorrogável para o exercício vindouro, crédito especial até a importância de 0$1.000.000,00 (hum milhão d cruzeiros), para estudo, planejamento e construção, na cidade de Cuité, de um edifício destinado ao Forum, Cartórios e Comissaria - dos de Polícia.
+**Art. 1º** - Fica autorizado o Govêrno do Estadó a abrir, no corrente exercício, prorrogável para o exercício vindouro, crédito especial até a importância de 0$1.000.000,00 (hum milhão d cruzeiros), para estudo, planejamento e construção, na cidade de Cuité, de um edifício destinado ao Forum, Cartórios e Comissaria - dos de Polícia.
 
 Art. 2ª - A presente Lei entrará em vigor na data de sua pu licaçao, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pes - soa, 23 de butubro de 1961; 728 da Proclamação da República.
 

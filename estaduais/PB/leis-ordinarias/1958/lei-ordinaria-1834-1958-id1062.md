@@ -21,7 +21,7 @@ LEI N. 1.334 de 22 de Agôsto de 19 53 Reestrutura as carreiras de In vestigador
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e cu sanciono a se- Cuinte Lei:
 
-**Art. 19** - A carreira de Investigador, do Quadro Permanente do Detado, paesa a ser assim estruturada: 10 cargos da claase G 10 cargos da classe F 15 cargos da classe E 55 cargos da classe D
+**Art. 1º** - A carreira de Investigador, do Quadro Permanente do Detado, paesa a ser assim estruturada: 10 cargos da claase G 10 cargos da classe F 15 cargos da classe E 55 cargos da classe D
 
 Art. 2ª - Pican automaticamente clussificados nas classes D, n, F e G, os atuais ocupantes das classes 3, C, D c E.
 

@@ -21,7 +21,7 @@ Diminui, em 50% (cinqüenta por cento), o prcço das passagens intermunicipais p
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIV A DO ESTADO DA PARAÍBA Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3° c/c o § 7° do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-**Art. 10** Os. professores de escolas de ensino fundamental e médio ou instituições de ensino superior, da rede pública do Estado da Paraíba, portando Carteira de Identi.ficação Funcional, poderão adquirir, no guichê da empresa ou em trânsitp, passagens nas linhas de transportes de passageiros, com abatimento de 50%' (cinqüenta por cento), em relação ao preço da tabela.
+**Art. 1º** Os. professores de escolas de ensino fundamental e médio ou instituições de ensino superior, da rede pública do Estado da Paraíba, portando Carteira de Identi.ficação Funcional, poderão adquirir, no guichê da empresa ou em trânsitp, passagens nas linhas de transportes de passageiros, com abatimento de 50%' (cinqüenta por cento), em relação ao preço da tabela.
 
 **§ 10** - Considera-se Carteira de Identificação Funcional o documento por entidade representativa dos professores devidanlente credenciada para esse fim, por ato do Chefe do Poder Executivo Estadual.
 

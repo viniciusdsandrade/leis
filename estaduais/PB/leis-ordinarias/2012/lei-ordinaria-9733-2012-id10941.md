@@ -27,7 +27,7 @@ Dispõe sobre a criação do Espaço Família nos locais que especifica, e dá o
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLA TIVA DO ESTADO DA PARAÍBA Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3° c/c o § 7° do art, 65, da Constituição Estadual, Promulgo a seguinte Lei:
 
-**Art. 10** Os centros comerciais, shopping centers, cinemas, teatros, casas de espetáculos, estádios de futebol, ginásios esportivos e clubes sociais deverão disponibilizar, em suas dependências, o Espaço Família, a ser utilizado pelos respectivos usuários e consumidores.
+**Art. 1º** Os centros comerciais, shopping centers, cinemas, teatros, casas de espetáculos, estádios de futebol, ginásios esportivos e clubes sociais deverão disponibilizar, em suas dependências, o Espaço Família, a ser utilizado pelos respectivos usuários e consumidores.
 
 **Parágrafo único.** O Espaço Família deverá conter:
 

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 74, de 03 de dezembro de 1985
 
+> Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
+
 LEI N9 74 DE 03 DE DEZEMBRO DE 198 5.
 
 Transforma a Junta
@@ -53,7 +55,7 @@ fe
 
 fc CAPÍTULO II DA ORGANIZAÇÃO E DO FUNCIONAMENTO
 
-**Art. 39** - A Junta Comercial do Estado de
+**Art. 3º** - A Junta Comercial do Estado de
 
 Rondônia - JUCER será constituída pelos seguintes órgãos:
 
@@ -79,19 +81,19 @@ VII - Delegacias, como órgãos representai^ vos locais da Junta nas zonas em qu
 
 Lei Federal n9 4.726, de 13 de julho de 1965, sem prejuízo das atri buições que lhes forem determinadas por outras normas legais, regu lamentares ou regimentais.
 
-**Art. 49** - 0 Presidente e o Vice-Presídente
+**Art. 4º** - 0 Presidente e o Vice-Presídente
 
 da Junta serão nomeados pelo Governador do Estado e escolhidos den tre os vogais com mandatos coincidentes, admitida a recondução.
 
-**Art. 59** - 0 Plenário, õrgão deliberativo superior, ê constituído de oito vogais e oito suplentes, nomeados pelo Governador do Estado, na forma prevista na legislação pertinen te, com mandato de quatro anos, admitida a recondução os termos do permissivo legal.
+**Art. 5º** - 0 Plenário, õrgão deliberativo superior, ê constituído de oito vogais e oito suplentes, nomeados pelo Governador do Estado, na forma prevista na legislação pertinen te, com mandato de quatro anos, admitida a recondução os termos do permissivo legal.
 
 Art. 6? - Em cada sessão inaugural do pie nãrio da Junta Comercial serão distribuídos os vogais por turmas de três membros, cada uma, com exclusão do Presidente e do Vice-Presi\_ dente.
 
-**Art. 79** - As sessões ordinárias do plena rio serão realizadas dentro da periodicidade determinada pelo Regi\_ me Interno da Junta e, as extraordinárias, mediante convocação do Presidente ou Vice-Presidente quando no exercício da Presidência, ou, ainda, a pedido de um terço dos vogais, sempre justificadamente.
+**Art. 7º** - As sessões ordinárias do plena rio serão realizadas dentro da periodicidade determinada pelo Regi\_ me Interno da Junta e, as extraordinárias, mediante convocação do Presidente ou Vice-Presidente quando no exercício da Presidência, ou, ainda, a pedido de um terço dos vogais, sempre justificadamente.
 
-**Art. 89** - 0 Presidente, o Vice-Presidente e os vogais da Junta Comercial que faltarem a três sessões ordiná rias consecutivas, sem motivo justificado, perderão o cargo e a re muneração correspondente aos dias em que houverem faltado.
+**Art. 8º** - 0 Presidente, o Vice-Presidente e os vogais da Junta Comercial que faltarem a três sessões ordiná rias consecutivas, sem motivo justificado, perderão o cargo e a re muneração correspondente aos dias em que houverem faltado.
 
-**Art. 99** - 0 Secretãrio-Geral da Junta Co mercial será nomeado pelo Governador do Estado, dentre brasileiros de notória idoneidade moral, especializados em direito comercial e que satisfaçam ãs seguintes exigências:
+**Art. 9º** - 0 Secretãrio-Geral da Junta Co mercial será nomeado pelo Governador do Estado, dentre brasileiros de notória idoneidade moral, especializados em direito comercial e que satisfaçam ãs seguintes exigências:
 
 a) tenham a idade mínima de vinte e seis anos; íf
 

@@ -21,8 +21,8 @@ LEI N.°1.995, DE 17 DE FEVEREIRO DE 159• Autoriza o Poder Executivo a concede
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado conceder una pensão mensal de ($ 800,00 (oitocentos cruseiros) a De Maria Augusta Pinho Velôso, viúva do ex-servidor do Batado, Ha liodoro Veloso da Silveira Lopes.
+**Art. 1º** - Fica o Poder Executivo autorizado conceder una pensão mensal de ($ 800,00 (oitocentos cruseiros) a De Maria Augusta Pinho Velôso, viúva do ex-servidor do Batado, Ha liodoro Veloso da Silveira Lopes.
 
-**Art. 28** - Para ccorrer às despesas con a execução da presente Lei fica o Govêrno do Estado autorizado a abrir o crédito especial necessário, no corrente exercicio.
+**Art. 2º** - Para ccorrer às despesas con a execução da presente Lei fica o Govêrno do Estado autorizado a abrir o crédito especial necessário, no corrente exercicio.
 
-**Art. 38** - Esta lei entrará en vigor na data de sua publicação, revogadas as disposições en contrário. Paço da Assenbléia Legislativa do Estado da Pa raíba, 17 de Fevereiro de 1959% Lutouio d' pila lu PEESIDENTE EM EXERCÍCIO тиратіне очак 8 SECRETART виніти
+**Art. 3º** - Esta lei entrará en vigor na data de sua publicação, revogadas as disposições en contrário. Paço da Assenbléia Legislativa do Estado da Pa raíba, 17 de Fevereiro de 1959% Lutouio d' pila lu PEESIDENTE EM EXERCÍCIO тиратіне очак 8 SECRETART виніти

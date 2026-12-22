@@ -41,6 +41,6 @@ aulas efetivamente ministradas, junto às Unidades de Ensino.
 
 **Art. 83** - O integrante do Grupo magistério ao atingir metade do tempo de serviço necessário para aposentadoria volunta ria somente poderá ser removido, de um município para outro, a pedido".
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publ! cação.
+Art. 2º - Esta Lei entra em vigor na data de sua publ! cação.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 15 de maio de 1992; 104Q da ProclamaçÃO DA República.

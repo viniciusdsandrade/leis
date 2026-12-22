@@ -21,7 +21,7 @@ LEI N° 8.798 ,DE 06 DE MAIO DE 2009
 
 o GOVERNADOR DO ESTADO DA PARAíBA: Faço saber que o Poder Legislativo decreta e eu sanciono a segu inte Lei:
 
-**Art. 10** As concessionárias c empresas prestadoras de serviços públicos cmitirão, ao final de cada ano, recibo de quitação dos serviços prestados naquele ano para os consumidores.
+**Art. 1º** As concessionárias c empresas prestadoras de serviços públicos cmitirão, ao final de cada ano, recibo de quitação dos serviços prestados naquele ano para os consumidores.
 
 Parágrafo Único - A qu itação deverá vir expressa no primeiro boleto de cobrança do ano seguinte.
 

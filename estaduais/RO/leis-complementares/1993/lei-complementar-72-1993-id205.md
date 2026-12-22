@@ -27,7 +27,7 @@ Lei Complementar n° 66, de 07 de dezembro de 1992, e dá ou tras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei Complementar:
 
-**Art. 19** - O Art. 7º da Lei Complementar no 66, de 07 de dezembro de 1992 passa a vigorar com a seguin te redação: "Art. 7° - A Tabela de Vencimentos pre vistos no Anexo IX-B, será reajustada pelos mesmos índices con cedidos aos servidores estaduais, a partir do mês de maio de 1993.
+**Art. 1º** - O Art. 7º da Lei Complementar no 66, de 07 de dezembro de 1992 passa a vigorar com a seguin te redação: "Art. 7° - A Tabela de Vencimentos pre vistos no Anexo IX-B, será reajustada pelos mesmos índices con cedidos aos servidores estaduais, a partir do mês de maio de 1993.
 
 **Parágrafo único** - A Gratificação Prêmio de Produtividade, devida ao Grupo Ocupacional Atividades Audi toria, Inspeção e Controle - TC/AIC-300, será automaticamente corrigida pelos indices aplicados na correção da Tabela de Ven cimentos do Tribunal de Contas".
 
@@ -39,4 +39,4 @@ GOVERNO DO ESTADO DE RONDÔNIA 02.
 
 **Art. 3º** - Esta Lei Complementar entra em vigor na data de sua publicação. disposições em
 
-**Art. 49** - Revogam-se as contrário. Palácio do Governo do Estado de Rondônia, em 10 de março de 1993, 105° da República. ASSIS CANUTO O -, Goverpador em exexcício
+**Art. 4º** - Revogam-se as contrário. Palácio do Governo do Estado de Rondônia, em 10 de março de 1993, 105° da República. ASSIS CANUTO O -, Goverpador em exexcício

@@ -37,13 +37,13 @@ Art. so - Os estabelecimentos comerciais que contrariem o disposto nesta Lei pag
 
 **Parágrafo único** - Em caso de reincidência, a multa será dobrada.
 
-Art. 6Q - Fica sob a responsabilidade da Secretaria de Segurança Pública do Estado da Paraíba e do Conselho Estadual de Entorpecentes a divulgação do disposto nesta Lei,além de Fiscalizar seu cumprimento.
+Art. 6º - Fica sob a responsabilidade da Secretaria de Segurança Pública do Estado da Paraíba e do Conselho Estadual de Entorpecentes a divulgação do disposto nesta Lei,além de Fiscalizar seu cumprimento.
 
-Art. 7Q - A Secretaria de Segurança Pública do Estado da Paraíba terá um prazo de noventa dias, após a publicação desta Lei, para cadastrar todos os estabelecimentos comerciais que vendem os produtos com base de Tolueno.
+Art. 7º - A Secretaria de Segurança Pública do Estado da Paraíba terá um prazo de noventa dias, após a publicação desta Lei, para cadastrar todos os estabelecimentos comerciais que vendem os produtos com base de Tolueno.
 
-Art. 8Q - Esta Lei entrará em vigor na data de sua publicação.
+Art. 8º - Esta Lei entrará em vigor na data de sua publicação.
 
-Art. 9Q - Revogam-se todas as disposições em contrário.
+Art. 9º - Revogam-se todas as disposições em contrário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 28 de novembro de 1991; 103Q da Proclamação da República.
 

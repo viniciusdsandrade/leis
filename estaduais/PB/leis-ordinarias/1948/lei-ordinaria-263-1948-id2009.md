@@ -21,8 +21,8 @@ LEI N. 263 de 13 de DEZEMBRO de 1948 Equipara padões de vencimentos.
 
 O Governador do Estado da Paralba; Faço saber que o Poder Legislatívo decreta e eu sanciono a seguinte Lei :
 
-**Art. 18** - Os ocupantes do cargo isolado de Químico, lotados no Laboratório Bromatológico, do Departa - mento de Saúde, terão vencimentos 1guais aos da 1n1clal da carreira de Médico, do Quadro Único do Estado.
+**Art. 1º** - Os ocupantes do cargo isolado de Químico, lotados no Laboratório Bromatológico, do Departa - mento de Saúde, terão vencimentos 1guais aos da 1n1clal da carreira de Médico, do Quadro Único do Estado.
 
-**Art. 20** - Esta lei entrará em vigor a partir de 18 de janeiro de 1949, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 13 de dezembro de 1948; 60º da Proclamação da Republica. • Фолі нітанай ро. Jantestuna Sepp LPT/
+**Art. 2º** - Esta lei entrará em vigor a partir de 18 de janeiro de 1949, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 13 de dezembro de 1948; 60º da Proclamação da Republica. • Фолі нітанай ро. Jantestuna Sepp LPT/
 
 Publicado no dia 16 de dezembro corrente no DI- ÁRIO OFICIAL \_ Secretaria de Govêrno, 9 de dezembro. de 1948... SECRETÁRIO

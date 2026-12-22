@@ -29,9 +29,9 @@ lQ - O benefício de que trata o Art. SQ da Lei § nQ 5.700, de 07 de janeiro de
 
 2Q - Fica mantido o valor pecuniário § acrescentando aos vencimentos dos servidores de que trata o caput deste artigo.
 
-Art. 2Q - Os vencimentos básicos dos cargos de pr~ vimento em comissão ficam reajustados em oitenta e cinco por cento (85%) de seus valores atuais, aplicados em duas parcelas nos meses de julho e agosto do corrente ano.
+Art. 2º - Os vencimentos básicos dos cargos de pr~ vimento em comissão ficam reajustados em oitenta e cinco por cento (85%) de seus valores atuais, aplicados em duas parcelas nos meses de julho e agosto do corrente ano.
 
-Art. 3Q - O disposto nesta Lei estende-se aos proventos e pensões na forma dos §§ 3Q e 4Q do Art. 34 da Constituição do Estado.
+Art. 3º - O disposto nesta Lei estende-se aos proventos e pensões na forma dos §§ 3Q e 4Q do Art. 34 da Constituição do Estado.
 
 CAE/nvs
 
@@ -41,11 +41,11 @@ i0 CJ:S .··;- '/.l.~01. :\_,.-.\_\_;. .-:.·\:
 
 -02-
 
-Art. 4Q - As despesas resultantes da pr~ sente Lei correrão à conta de recursos próprios consignados no orçamento em favor do Ministério Público, suplementado , se necessário, nos termos da legislação em vigor.
+Art. 4º - As despesas resultantes da pr~ sente Lei correrão à conta de recursos próprios consignados no orçamento em favor do Ministério Público, suplementado , se necessário, nos termos da legislação em vigor.
 
-Art. 5Q - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a lQ de julho de 1993.
+Art. 5º - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a lQ de julho de 1993.
 
-Art. 6Q - Revogam-se as disposições em contrário.
+Art. 6º - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 13 de agosto de 1993; 105Q da Proclamação da República.
 

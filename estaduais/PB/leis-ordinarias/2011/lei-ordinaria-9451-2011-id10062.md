@@ -29,7 +29,7 @@ Concede remissão dos créditos tributários relacionados a Imposto e Taxas Esta
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA pARAíBA; Faço saber que o Governador do Estado da Paraíba adotou a Medida Provisória na 179, de 14 de julho de 2011; que a Assembléia Legislativa aprovou, e eu, Ricardo Marcelo, Presidente da Mesa da Assembléia Legislativa, para os efeitos do disposto na Emenda Constitucional na 32 de 2001 da Constituição Federal e do Art. 63, § 30 da Constituição do Estado da Paraíba c/c a Resolução na 982/2005 da Assembléia Legislativa, PROMULGO, a seguinte Lei:
 
-**Art. 10** Ficam remitidos os créditos tributários, constituídos ou não, inscritos ou não em dívida ativa, inclusive ajuizados, vencidos até 31 de dezembro de 2010, dos proprietários de motocicletas e de motonetas nacionais, com até 150 (cento e cinquenta) cilindradas, cadastrados no Registro Nacional de Veículos Automotores - Paraíba, relacionados:
+**Art. 1º** Ficam remitidos os créditos tributários, constituídos ou não, inscritos ou não em dívida ativa, inclusive ajuizados, vencidos até 31 de dezembro de 2010, dos proprietários de motocicletas e de motonetas nacionais, com até 150 (cento e cinquenta) cilindradas, cadastrados no Registro Nacional de Veículos Automotores - Paraíba, relacionados:
 
 I - ao Imposto sobre a Propriedade de Veículos Automotores - IPVA-,
 

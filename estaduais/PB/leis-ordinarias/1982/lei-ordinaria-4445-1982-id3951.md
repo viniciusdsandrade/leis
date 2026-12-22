@@ -95,11 +95,11 @@ IV - Contribuição de entidades de direito pú blico ou privado, nacionais ou e
 
 V - Outras rendas eventuais e extraordiná rias admitidas em Lei.
 
-**Art. 82** - O Governador do Estado designará uma Comissão para, no prazo de 90 ( noventa ) dias, elaborar os Es tatutos da Fundação CEPA/PB e promover os atos necessários à sua constituição e registro, cabendo ao Secretário da Agricultura e A bastecimento, representar o Estado da Paraíba nos atos constituti VoS.
+**Art. 8º** - O Governador do Estado designará uma Comissão para, no prazo de 90 ( noventa ) dias, elaborar os Es tatutos da Fundação CEPA/PB e promover os atos necessários à sua constituição e registro, cabendo ao Secretário da Agricultura e A bastecimento, representar o Estado da Paraíba nos atos constituti VoS.
 
 Parágrafo Único - Dos Estatutos de que trata este artigo constarão além dos objetivos, do capital e dos recur sos financeiros, na forma do disposto nesta Lei, a forma de colabo ração de outras entidades públicas e privadas na Fundação CEPA/PB, a composição da administração e do órgão de fiscalização, as res pectivas atribuições, as competências dos dirigentes e demais con dições legais pertinentes.
 
-**Art. 99** - O pessoal da Fundação CEPA/PB será admitido sob o regime da Consolidação das Leis do Trabalho.
+**Art. 9º** - O pessoal da Fundação CEPA/PB será admitido sob o regime da Consolidação das Leis do Trabalho.
 
 **Art. 10** - A Fundação CEPA/PB poderá sólici tar aos órgãos da administração direta ou indireta do Estado e da União que lhe sejam colocados à disposição ou a título de colabora ção, servidores com ônus ou sem ônus, assegurados aos mesmos os di reitos que lhes forem inerentes no órgão de origem.
 

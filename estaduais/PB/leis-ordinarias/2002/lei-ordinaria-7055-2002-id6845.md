@@ -25,8 +25,8 @@ O GOVERNADOR DO ESTADO DA PARAÍBA Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica reconhecida de Utilidade Pública a "Associação Espírita Amor e Sabedoria - ASAS", com sede e foro no Município de Campina Grande, neste Estado.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publicação.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
 
-**Art. 30** - Revogam-se as disposições em contrário.
+**Art. 3º** - Revogam-se as disposições em contrário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de Janeiro de 2002; 113!º da Proclamação pública.
