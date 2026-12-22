@@ -1,9 +1,9 @@
 ---
-titulo: "Lei Ordinária nº 2826, de 25 de junho de 1999"
+titulo: "Lei Ordinária nº 2826, de 30 de junho de 1999"
 tipo: "Lei Ordinária"
 tipo_na_fonte: "Lei"
 numero: "2826"
-data: "1999-06-25"
+data: "1999-06-30"
 municipio: "Rio de Janeiro"
 uf: "RJ"
 codigo_ibge: "3304557"
@@ -18,7 +18,7 @@ baixado_em: "2026-10-29"
 revogada: true
 ---
 
-# Lei Ordinária nº 2826, de 25 de junho de 1999
+# Lei Ordinária nº 2826, de 30 de junho de 1999
 
 LEI N.º 2.826 DE 30 DE JUNHO DE 1999 LEI REVOGADA**
 

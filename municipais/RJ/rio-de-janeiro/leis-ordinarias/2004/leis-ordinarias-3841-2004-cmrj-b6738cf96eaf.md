@@ -1,9 +1,9 @@
 ---
-titulo: "Lei Ordinária nº 3841, de 9 de novembro de 2004"
+titulo: "Lei Ordinária nº 3841, de 8 de novembro de 2004"
 tipo: "Lei Ordinária"
 tipo_na_fonte: "Lei"
 numero: "3841"
-data: "2004-11-09"
+data: "2004-11-08"
 municipio: "Rio de Janeiro"
 uf: "RJ"
 codigo_ibge: "3304557"
@@ -18,7 +18,7 @@ baixado_em: "2026-10-29"
 revogada: null
 ---
 
-# Lei Ordinária nº 3841, de 9 de novembro de 2004
+# Lei Ordinária nº 3841, de 8 de novembro de 2004
 
 LEI N.º 3.841 DE 8 DE NOVEMBRO DE 2004**
 

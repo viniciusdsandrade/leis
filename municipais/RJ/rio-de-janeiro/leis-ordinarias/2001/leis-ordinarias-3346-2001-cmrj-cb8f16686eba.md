@@ -1,9 +1,9 @@
 ---
-titulo: "Lei Ordinária nº 3346, de 28 de dezembro de 2001"
+titulo: "Lei Ordinária nº 3346, de 28 de janeiro de 2001"
 tipo: "Lei Ordinária"
 tipo_na_fonte: "Lei"
 numero: "3346"
-data: "2001-12-28"
+data: "2001-01-28"
 municipio: "Rio de Janeiro"
 uf: "RJ"
 codigo_ibge: "3304557"
@@ -18,7 +18,7 @@ baixado_em: "2026-10-29"
 revogada: null
 ---
 
-# Lei Ordinária nº 3346, de 28 de dezembro de 2001
+# Lei Ordinária nº 3346, de 28 de janeiro de 2001
 
 LEI N.º 3.346 DE 28 DE JANEIRO DE 2001 *Dispõe acerca do descarte de lâmpadas fluorescentes, no âmbito do Município do Rio de Janeiro, e dá outras providências***. Autora: Vereadora Liliam Sá  
 **O PREFEITO DA CIDADE DO RIO DE JANEIRO**,  

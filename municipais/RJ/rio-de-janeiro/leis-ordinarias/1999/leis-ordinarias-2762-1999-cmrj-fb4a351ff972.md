@@ -1,9 +1,9 @@
 ---
-titulo: "Lei Ordinária nº 2762, de 7 de abril de 1999"
+titulo: "Lei Ordinária nº 2762, de 14 de abril de 1999"
 tipo: "Lei Ordinária"
 tipo_na_fonte: "Lei"
 numero: "2762"
-data: "1999-04-07"
+data: "1999-04-14"
 municipio: "Rio de Janeiro"
 uf: "RJ"
 codigo_ibge: "3304557"
@@ -18,7 +18,7 @@ baixado_em: "2026-10-29"
 revogada: null
 ---
 
-# Lei Ordinária nº 2762, de 7 de abril de 1999
+# Lei Ordinária nº 2762, de 14 de abril de 1999
 
 LEI N.º 2.762 DE 14 DE ABRIL DE 1999 *Proíbe a utilização de telhas de fibro-cimento.***  
 Autor: Vereador Chico Aguiar  

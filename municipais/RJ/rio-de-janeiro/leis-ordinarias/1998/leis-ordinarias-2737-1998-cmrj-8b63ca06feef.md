@@ -1,9 +1,9 @@
 ---
-titulo: "Lei Ordinária nº 2737, de 24 de dezembro de 1998"
+titulo: "Lei Ordinária nº 2737, de 29 de dezembro de 1998"
 tipo: "Lei Ordinária"
 tipo_na_fonte: "Lei"
 numero: "2737"
-data: "1998-12-24"
+data: "1998-12-29"
 municipio: "Rio de Janeiro"
 uf: "RJ"
 codigo_ibge: "3304557"
@@ -18,7 +18,7 @@ baixado_em: "2026-10-29"
 revogada: null
 ---
 
-# Lei Ordinária nº 2737, de 24 de dezembro de 1998
+# Lei Ordinária nº 2737, de 29 de dezembro de 1998
 
 LEI N. º 2.737 DE 29 DE DEZEMBRO DE 1998 *Estima a receita e fixa a despesa do Município do Rio de Janeiro para o exercício financeiro de 1999.***  
 Autor: Poder Executivo  

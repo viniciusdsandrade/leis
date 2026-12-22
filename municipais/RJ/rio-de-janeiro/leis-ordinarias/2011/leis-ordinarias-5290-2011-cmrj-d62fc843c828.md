@@ -1,9 +1,9 @@
 ---
-titulo: "Lei Ordinária nº 5290, de 1 de fevereiro de 2011"
+titulo: "Lei Ordinária nº 5290, de 8 de julho de 2011"
 tipo: "Lei Ordinária"
 tipo_na_fonte: "Lei"
 numero: "5290"
-data: "2011-02-01"
+data: "2011-07-08"
 municipio: "Rio de Janeiro"
 uf: "RJ"
 codigo_ibge: "3304557"
@@ -18,7 +18,7 @@ baixado_em: "2026-10-29"
 revogada: null
 ---
 
-# Lei Ordinária nº 5290, de 1 de fevereiro de 2011
+# Lei Ordinária nº 5290, de 8 de julho de 2011
 
 LEI Nº 5.290 DE 8 DE JULHO 2011. Autoriza o Poder Executivo Municipal a celebrar convênio de cooperação com o Governo do Estado do Rio de Janeiro em matéria de serviços de esgotamento sanitário da Área de Planejamento 5 – AP-5 do Município do Rio de Janeiro. Autor: Poder Executivo O PREFEITO DA CIDADE DO RIO DE JANEIRO**, faço saber que a Câmara Municipal decreta e eu sanciono a seguinte Lei:
 

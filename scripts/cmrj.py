@@ -5,6 +5,7 @@ Texto: documento ?OpenDocument (HTML integral da seção "Texto da …").
 """
 import argparse
 import datetime as dt
+import difflib
 import gzip
 import hashlib
 import json
@@ -28,9 +29,6 @@ MESES = {m: i for i, m in enumerate(
 MESES["março"] = 3
 ATO_EPIGRAFE = r"(?:lei\s+complementar|emenda\s+[àa]\s+lei\s+org[âa]nica|lei)"
 NUM_EPIGRAFE = r"\d+(?:\.\d{3})*"
-EPIGRAFE_DATA = re.compile(
-    rf"{ATO_EPIGRAFE}\s+n[º°o]\.?\s*{NUM_EPIGRAFE}(?:\\?\*)?,\s*de\s+"
-    r"(\d{1,2})(?:[º°o.])?\s+de\s+(\w+)\s+de\s+(\d{4})", re.I)
 HEADER_DATA = re.compile(
     r"Data da (?:Lei|promulga[cç][aã]o)\s+(\d{1,2})/(\d{1,2})/(\d{4})", re.I)
 FORMA_VIGENCIA = re.compile(
@@ -196,20 +194,29 @@ def grafia_numero(numero):
 
 
 def epigrafe_data(numero=None):
+    """A epígrafe com a data, nas grafias da base: "LEI N.º 2.656 DE 23 JUNHO DE 1998", "Lei Nº 3.239 de 12 de Junhode 2001".
+    Sem o número, só a que tem vírgula, porque a citação costuma vir sem ela."""
     n = grafia_numero(numero) if numero else NUM_EPIGRAFE
     return re.compile(
-        rf"{ATO_EPIGRAFE}\s+n[º°o]\.?\s*{n}(?:\\?\*)?,?\s*de\s+"
-        r"(\d{1,2})(?:[º°o.])?\s+de\s+(\w+)\s+de\s+(\d{4})", re.I)
+        rf"\b(?:{ATO_EPIGRAFE}|lei\s+complentar)\s+(?:n\s*[.º°ªo\s]*)?{n}(?!\d)[\s\\*]*(?:/\d{{2,4}}\s*)?{'[.,]?' if numero else ','}\s*{'(?:de)?' if numero else 'de'}\s*"
+        r"(\d{1,2})\s*[º°ªo.]?\s*(?:de\s*)?([a-zç]{4,12}?)\s*(?:de\s*)*,?\s*(\d\.?\d{3})(?!\d)", re.I)
+
+
+def mes_da_epigrafe(nome):
+    """O número do mês, também com a letra trocada ("DEZENBRO", "SETEMRO")."""
+    nome = normalizar_chave(nome)
+    perto = [nome] if nome in MESES else difflib.get_close_matches(nome, MESES, 1, 0.8)
+    return MESES[perto[0]] if perto else None
 
 
 def data_do_documento(html, corpo="", numero=""):
-    """Data legal: epígrafe do próprio número; senão campo Lotus (MM/DD/AAAA)."""
-    for pat in (epigrafe_data(numero) if numero else None, EPIGRAFE_DATA):
-        if pat is None:
-            continue
-        m = pat.search(corpo or "")
-        if m and normalizar_chave(m.group(2)) in MESES:
-            return f"{m.group(3)}-{MESES[normalizar_chave(m.group(2))]:02d}-{int(m.group(1)):02d}"
+    """Data legal: a da epígrafe com o número da norma, no alto do texto; senão, o campo do Lotus (MM/DD/AAAA). Com o número informado, a
+    data de outra lei citada no texto nunca serve: a Lei 2.658, de 1998, já saiu com a data da Lei 120, de 1979."""
+    alto = re.sub(r"[*_~\\]+", "", corpo or "")
+    for m in epigrafe_data(numero).finditer(alto[:4000] if numero else alto):
+        mes = mes_da_epigrafe(m.group(2))
+        if mes:
+            return f"{m.group(3).replace('.', '')}-{mes:02d}-{int(m.group(1)):02d}"
     plano = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html or ""))
     m = HEADER_DATA.search(plano)
     if not m:

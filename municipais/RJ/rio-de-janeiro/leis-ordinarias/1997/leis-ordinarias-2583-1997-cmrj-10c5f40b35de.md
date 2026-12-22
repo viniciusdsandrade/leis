@@ -1,9 +1,9 @@
 ---
-titulo: "Lei Ordinária nº 2583, de 16 de maio de 1997"
+titulo: "Lei Ordinária nº 2583, de 30 de outubro de 1997"
 tipo: "Lei Ordinária"
 tipo_na_fonte: "Lei"
 numero: "2583"
-data: "1997-05-16"
+data: "1997-10-30"
 municipio: "Rio de Janeiro"
 uf: "RJ"
 codigo_ibge: "3304557"
@@ -18,7 +18,7 @@ baixado_em: "2026-10-29"
 revogada: true
 ---
 
-# Lei Ordinária nº 2583, de 16 de maio de 1997
+# Lei Ordinária nº 2583, de 30 de outubro de 1997
 
 REVOGADA POR CONSOLIDAÇÃO LEI N.º 2.583 DE 30 DE OUTUBRO DE 1997 *Prorroga até o dia 14 de novembro de 1997 o prazo a que se refere o § 1º do art. 2º da Lei nº 2.549, de 16 de maio de 1997.***  
 *Autor: Poder Executivo*  

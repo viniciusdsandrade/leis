@@ -1,9 +1,9 @@
 ---
-titulo: "Lei Complementar nº 115, de 1 de fevereiro de 2011"
+titulo: "Lei Complementar nº 115, de 29 de dezembro de 2011"
 tipo: "Lei Complementar"
 tipo_na_fonte: "Lei Complementar"
 numero: "115"
-data: "2011-02-01"
+data: "2011-12-29"
 municipio: "Rio de Janeiro"
 uf: "RJ"
 codigo_ibge: "3304557"
@@ -18,7 +18,7 @@ baixado_em: "2026-10-28"
 revogada: null
 ---
 
-# Lei Complementar nº 115, de 1 de fevereiro de 2011
+# Lei Complementar nº 115, de 29 de dezembro de 2011
 
 LEI COMPLEMENTAR Nº 115 , DE 29 DE DEZEMBRO DE 2011. Cria e delimita a Área de Especial Interesse Funcional da Ilha do Bom Jesus, no Bairro da Cidade Universitária, e dá outras providências.** Autores: **Comissões de Justiça e Redação; Administração e Assuntos Ligados ao Servidor Público; Assuntos Urbanos; Ciência, Tecnologia, Comunicação e Informática; Abastecimento, Indústria, Comércio e Agricultura e de Educação e Cultura. O PREFEITO DA CIDADE DO RIO DE JANEIRO**, faço saber que a Câmara Municipal decreta e eu sanciono a seguinte Lei Complementar:
 

@@ -1,9 +1,9 @@
 ---
-titulo: "Lei Ordinária nº 5067, de 19 de maio de 2009"
+titulo: "Lei Ordinária nº 5067, de 22 de julho de 2009"
 tipo: "Lei Ordinária"
 tipo_na_fonte: "Lei"
 numero: "5067"
-data: "2009-05-19"
+data: "2009-07-22"
 municipio: "Rio de Janeiro"
 uf: "RJ"
 codigo_ibge: "3304557"
@@ -18,7 +18,7 @@ baixado_em: "2026-10-29"
 revogada: null
 ---
 
-# Lei Ordinária nº 5067, de 19 de maio de 2009
+# Lei Ordinária nº 5067, de 22 de julho de 2009
 
 LEI N.º 5.067 de 22 de JULHO de 2009 *Dispõe sobre as Diretrizes Orçamentárias para o Exercício Financeiro de 2010 e dá outras providências.***  
 *Autor: Poder Executivo*  

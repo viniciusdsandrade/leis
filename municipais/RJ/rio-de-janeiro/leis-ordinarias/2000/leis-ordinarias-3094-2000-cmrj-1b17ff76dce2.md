@@ -1,9 +1,9 @@
 ---
-titulo: "Lei Ordinária nº 3094, de 27 de dezembro de 2000"
+titulo: "Lei Ordinária nº 3094, de 5 de setembro de 2000"
 tipo: "Lei Ordinária"
 tipo_na_fonte: "Lei"
 numero: "3094"
-data: "2000-12-27"
+data: "2000-09-05"
 municipio: "Rio de Janeiro"
 uf: "RJ"
 codigo_ibge: "3304557"
@@ -18,7 +18,7 @@ baixado_em: "2026-10-29"
 revogada: null
 ---
 
-# Lei Ordinária nº 3094, de 27 de dezembro de 2000
+# Lei Ordinária nº 3094, de 5 de setembro de 2000
 
 LEI N.º 3.094 DE 5 DE SETEMBRO DE 2000. *Declara de utilidade pública para fins de desapropriação os imóveis que menciona.***  
   
