@@ -23,7 +23,7 @@ atualização deste repositório.
 
 ## O acervo
 
-Em 21/12/2026 eram **1.595.463 documentos**. As contagens por série, com meta, fonte e pasta,
+Em 22/12/2026 eram **1.595.463 documentos**. As contagens por série, com meta, fonte e pasta,
 são regeneradas a cada commit em **[PROGRESSO.md](PROGRESSO.md)**, a partir do escopo definido em
 [`scripts/plano.py`](scripts/plano.py).
 
@@ -117,6 +117,7 @@ Contribuições de outras pessoas, revisadas, ajustadas ao padrão do acervo e i
 ```
 constituicao.md                      Constituição Federal de 1988 (texto compilado do Planalto)
 federal/<tipo>/AAAA/*.md             legislação federal, de 1822 a hoje
+federal/_relacoes/<tipo>/AAAA.jsonl  quem mudou, revogou ou regulamentou quem, por década, segundo a base do Senado
 estaduais/UF/<tipo>/AAAA/*.md        legislação estadual e distrital
 estaduais/PR/cadastros-repetidos.json  números do Paraná com mais de um registro na fonte (só os agrupa)
 reguladores/<orgao>/<tipo>/          atos infralegais federais (CONTRAN, ANVISA, RFB, CMN...)
@@ -205,6 +206,11 @@ oficial serve um documento vazio para eles. A Constituição é reproduzida por
 do snapshot oficial em `fonte/constituicao-compilado.htm`. O conversor dela omite só redações
 tachadas; os demais documentos mantêm as versões históricas e os tachados.
 
+Numa norma federal, `versao_texto` diz se o corpo é o da publicação ("original") ou o que vale hoje ("compilada"). O texto compilado
+que veio do Planalto traz a redação antiga entre `~~`, antes da nova; o site a esconde até que se peça. O campo `texto_conferido_em`
+aparece no texto original que a base do Senado liga a uma norma mais nova, sem dizer o dispositivo, e cuja página no Planalto, naquele
+dia, não mostrava mudança nenhuma.
+
 ---
 
 ## Fontes
@@ -212,7 +218,7 @@ tachadas; os demais documentos mantêm as versões históricas e os tachados.
 | Esfera ou UF | Fonte | Texto |
 | --- | --- | --- |
 | Constituição | Planalto | texto compilado; edição e data no cabeçalho |
-| Federal | Dados abertos do Senado (índice) e normas.leg.br (texto) | compilado vigente quando existe; senão, a publicação original |
+| Federal | Dados abertos do Senado (índice), normas.leg.br (texto e relações entre as normas) e Planalto (decretos até 2000 e texto compilado das normas mudadas depois da publicação) | compilado vigente quando existe; senão, a publicação original |
 | AC, AL, AM, PB, PI, RO, RR, TO | SAPL das Assembleias (API REST); no AC, também o Legis (`legis.ac.gov.br`), única fonte de 2010 em diante; no TO, até 2019, o portal da Assembleia (`www.al.to.leg.br`) | PDF anexado, com OCR quando escaneado |
 | AP | e-Legis da Assembleia | HTML do texto integral (em 1.118 atos, o do projeto ou da redação final, único que a fonte traz, como diz `versao_texto`); Constituição consolidada em PDF |
 | BA | Portal de Legislação (Casa Civil) | HTML |
@@ -381,6 +387,9 @@ em `scripts/bin/tessdata/por.traineddata`, com SHA-256
 ```sh
 # coletar: todos os coletores são retomáveis e pulam o que já existe
 python3 -I scripts/baixar_federal.py
+python3 -I scripts/coletar_relacoes_federais.py --saida /tmp/relacoes   # quem mudou quem, na base do Senado (~240 mil pedidos)
+python3 -I scripts/relacoes_federais.py --brutos /tmp/relacoes          # grava federal/_relacoes
+python3 -I scripts/atualizar_compiladas.py                              # troca pelo compilado o texto das normas mudadas depois dele
 python3 -I scripts/estados/sp.py                  # um estado por script
 python3 -I scripts/estados/sapl.py baixar PB      # estados com SAPL
 python3 -I scripts/baixar_organicas_sapl.py --modo legislacao --host sapl.campinas.sp.leg.br --siglas LEI --ano 1995 --rps 1

@@ -1,0 +1,184 @@
+#!/usr/bin/env python3
+"""Testes de atualizar_compiladas.py: que norma precisa do texto compilado, e quando a página do Planalto serve."""
+import json
+import os
+import sys
+import tempfile
+import unittest
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import atualizar_compiladas as ac  # noqa: E402
+
+NORMA = "leis-ordinarias/2021/lei-14133-2021-04-01"
+CABECALHO = ('---\ntitulo: "Lei nº 14.133 de 01/04/2021"\nementa: "Lei de Licitações."\nrevogada: null\nversao_texto: "%s"\nurn: "urn:lex:br:federal:lei:2021-04-01;14133"\n'
+             'fonte: "https://normas.leg.br/x"\nbaixado_em: 2026-10-27\n---\n# Lei nº 14.133 de 01/04/2021\n\n')
+ARTIGOS = ["Art. 1º Esta Lei estabelece normas gerais de licitação e contratação para as administrações públicas diretas, autárquicas e fundacionais.",
+           "Art. 2º Esta Lei aplica-se a alienação e concessão de direito real de uso de bens, a compra e a locação.",
+           "Art. 3º Não se subordinam ao regime desta Lei os contratos que tenham por objeto operação de crédito, interno ou externo."]
+ORIGINAL = CABECALHO % "original" + "LEI Nº 14.133, DE 1 DE ABRIL DE 2021\n\nLei de Licitações.\n\nO PRESIDENTE DA REPÚBLICA Faço saber:\n\n" + "\n\n".join(ARTIGOS) + "\n"
+LEI_NOVA, OUTRA = "leis-ordinarias/2023/lei-14770-2023-12-22", "leis-ordinarias/2024/lei-14981-2024-09-20"
+
+
+def pagina(*artigos, epigrafe="LEI Nº 14.133, DE 1º DE ABRIL DE 2021", notas=("Lei de Licitações.",)):
+    miolo = "".join(f"<p>{x}</p>" for x in ("<b>%s</b>" % epigrafe,) + tuple(notas) + ("<b>O PRESIDENTE DA REPÚBLICA</b> Faço saber que o Congresso decreta:",) + artigos)
+    return f"<html><body>{miolo}</body></html>"
+
+
+class QuemPrecisa(unittest.TestCase):
+    def test_a_lista(self):
+        with tempfile.TemporaryDirectory() as raiz:
+            def gravar(caminho, texto):
+                os.makedirs(os.path.dirname(os.path.join(raiz, caminho)), exist_ok=True)
+                with open(os.path.join(raiz, caminho), "w", encoding="utf-8") as f:
+                    f.write(texto)
+            compilada, revogada, conferida = (NORMA.replace("14133", n) for n in ("14134", "14135", "14136"))
+            gravar(NORMA + ".md", ORIGINAL)
+            gravar(compilada + ".md", CABECALHO % "compilada (texto vigente)")
+            gravar(revogada + ".md", ORIGINAL.replace("revogada: null", "revogada: true"))
+            gravar(conferida + ".md", ORIGINAL.replace("urn:", "texto_conferido_em: 2024-01-01\nurn:", 1))
+            alvos = [NORMA, compilada, revogada, conferida, "medidas-provisorias/2021/mpv-1-2021-01-01"]
+            linhas = [{"norma": LEI_NOVA, "altera": {a: ["art. 1º"] for a in alvos}}, {"norma": OUTRA, "revoga": {NORMA: [""]}, "menciona": {compilada: [""]}},
+                      {"norma": "leis-ordinarias/2026/lei-15555-2026-11-26", "acrescenta": {compilada: [""]}}]
+            gravar("_relacoes/leis-ordinarias/2020.jsonl", "".join(json.dumps(x) + "\n" for x in linhas))
+            lista = {norma: novas for norma, _texto, novas in ac.alvos(raiz, os.path.join(raiz, "_relacoes"))}
+        # revogar a norma inteira não lhe muda o texto; a compilada só entra pela mudança de depois da cópia, e a conferida, de depois da conferência
+        self.assertEqual(lista, {NORMA: {LEI_NOVA: True}, compilada: {"leis-ordinarias/2026/lei-15555-2026-11-26": False}})
+
+    def test_enderecos(self):
+        for norma, esperado in ((NORMA, "_ato2019-2022/2021/lei/l14133.htm"), ("leis-ordinarias/2002/lei-10406-2002-01-10", "leis/2002/l10406.htm"),
+                                ("leis-ordinarias/1990/lei-8078-1990-09-11", "leis/l8078.htm"), ("leis-complementares/2000/lcp-101-2000-05-04", "leis/lcp/lcp101.htm"),
+                                ("decretos-lei/1940/del-2848-1940-12-07", "decreto-lei/1937-1946/del2848.htm"), ("decretos-lei/1967/del-200-1967-02-25", "decreto-lei/1965-1988/del0200.htm"),
+                                ("decretos/1972/dec-70235-1972-03-06", "decreto/d70235.htm"), ("leis-ordinarias/1850/lei-556-1850-06-25", "leis/lim/lim556.htm")):
+            with self.subTest(norma):
+                self.assertEqual(ac.enderecos(norma)[0], esperado)
+        self.assertIn("_ato2004-2006/2004/lei/l10.861.htm", ac.enderecos("leis-ordinarias/2004/lei-10861-2004-04-14"))
+        self.assertIn("leis/l8745cons.htm", ac.enderecos("leis-ordinarias/1993/lei-8745-1993-12-09"))
+
+    def test_epigrafe(self):
+        for epigrafe, especie, numero, data, confere in (
+                ("LEI Nº 14.133, DE 1º DE ABRIL DE 2021", "LEI", "14133", "2021-04-01", True), ("LEI COMPLEMENTAR Nº 192, 11 DE MARÇO DE 2022", "LEI COMPLEMENTAR", "192", "2022-03-11", True),
+                ("LEI N o 4.902, DE 16 DE DEZEMBRO DE 1965.", "LEI", "4902", "1965-12-16", True), ("LEI Nº 3.327-A, DE 3 DE DEZEMBRO DE 1957", "LEI", "3327-a", "1957-12-03", True),
+                ("LEI Nº 3.327, DE 3 DE DEZEMBRO DE 1957", "LEI", "3327-a", "1957-12-03", False), ("LEI Nº 14.133, DE 1º DE ABRIL DE 2021", "LEI", "14", None, False),
+                ("LEI Nº 200.500", "LEI", "200", None, False), ("LEI Nº 94, DE 10 DE SETEMBRO DE 1935", "LEI", "94", "1947-09-16", False)):
+            with self.subTest(epigrafe, numero=numero):
+                self.assertEqual(ac.epigrafe_confere("**%s**\n\nEmenta." % epigrafe, especie, numero, data), confere)
+
+
+class OndeEsta(unittest.TestCase):
+    class Rede:
+        def __init__(self, paginas):
+            self.paginas, self.pedidos = paginas, []
+
+        def get(self, url, timeout=60):
+            self.pedidos.append(url[len(ac.BASE):])
+            texto = self.paginas.get(self.pedidos[-1])
+            return (200, texto.encode(), "text/html; charset=utf-8") if texto else (404, b"", "")
+
+    def test_a_primeira_pagina_que_serve_e_nada_pedido_duas_vezes(self):
+        # há duas séries de leis com o mesmo número, a de 1935 e a de 1946 em diante: a página pode ser a da outra
+        norma, ano = "leis-ordinarias/1947/lei-94-1947-09-16", "LEI Nº 94, DE 16 DE SETEMBRO DE 1947"
+        atual = ORIGINAL.replace("LEI Nº 14.133, DE 1 DE ABRIL DE 2021", ano)
+        outra = pagina("Art. 1º Fica prorrogado o prazo do decreto.", epigrafe="LEI Nº 94, DE 10 DE SETEMBRO DE 1935")
+        certa = pagina(ARTIGOS[0], f"<strike>{ARTIGOS[1]}</strike>", APagina.NOVO, ARTIGOS[2], epigrafe=ano)
+        with tempfile.TemporaryDirectory() as pasta:
+            rede = self.Rede({"leis/1930-1949/l0094.htm": outra, "leis/1930-1949/l94.htm": certa})
+            url, (corpo, _nota, _imagens, _erratas) = ac.procurar(rede, norma, atual, {LEI_NOVA: True}, pasta)
+            self.assertTrue(url.endswith("/leis/1930-1949/l94.htm"))
+            self.assertIn("14.770", corpo)
+            self.assertEqual(rede.pedidos, ["leis/1930-1949/l0094.htm", "leis/l0094.htm", "leis/1930-1949/l94.htm"])
+            rede.pedidos = []
+            ac.procurar(rede, norma, atual, {LEI_NOVA: True}, pasta)
+            self.assertEqual(rede.pedidos, [])
+            with self.assertRaisesRegex(ValueError, "só traz") as erro:
+                ac.procurar(self.Rede({}), norma, atual.replace(ARTIGOS[0], "Art. 1º " + "outro texto qualquer " * 60), {LEI_NOVA: True}, pasta)
+            self.assertTrue(erro.exception.args[1].endswith("/l0094.htm"))
+
+
+class Pendentes(unittest.TestCase):
+    def test_execucao_parcial_nao_apaga_as_outras(self):
+        with tempfile.TemporaryDirectory() as pasta:
+            arq = os.path.join(pasta, "p.jsonl")
+
+            def normas(pendentes, vistas):
+                ac.gravar_pendentes(arq, [{"norma": n, "motivo": "x"} for n in pendentes], vistas)
+                with open(arq, encoding="utf-8") as f:
+                    return [json.loads(l)["norma"] for l in f]
+            self.assertEqual(normas(["c", "a", "b"], None), ["a", "b", "c"])
+            self.assertEqual(normas(["d"], {"b", "d"}), ["a", "c", "d"])  # b foi resolvida, d é nova, a e c não foram vistas
+            self.assertEqual(normas(["d"], None), ["d"])
+
+
+class APagina(unittest.TestCase):
+    NOVO = "Art. 2º Esta Lei aplica-se a tudo. (Redação dada pela Lei nº 14.770, de 2023)"
+
+    def conferir(self, *artigos, atual=ORIGINAL, novas=None, **outros):
+        return ac.conferir(NORMA, atual, novas or {LEI_NOVA: True}, pagina(*artigos, **outros))
+
+    def test_o_texto_compilado_toma_o_lugar(self):
+        corpo, nota, imagens, erratas = self.conferir(ARTIGOS[0], f"<strike>{ARTIGOS[1]}</strike>", self.NOVO, ARTIGOS[2])
+        self.assertIn("~~" + ARTIGOS[1] + "~~", corpo)
+        self.assertEqual((nota, imagens, erratas), (None, 0, []))
+        antigo = ORIGINAL.replace("urn:", "imagens_nao_transcritas: \"1 imagem\"\nurn:", 1) + "\n## Retificação (DOU de 02/04/2021)\n\nX\n"
+        novo = ac.texto_novo(antigo, corpo, nota, imagens, erratas, "https://www.planalto.gov.br/y", "2026-12-22")
+        self.assertNotIn("imagens_nao_transcritas", novo)
+        self.assertIn('versao_texto: "compilada (texto vigente)"\n', novo)
+        self.assertIn('fonte: "https://www.planalto.gov.br/y"\nbaixado_em: 2026-12-22\n---\n# Lei nº 14.133 de 01/04/2021\n\n', novo)
+        self.assertTrue(novo.endswith("externo.\n\n## Retificação (DOU de 02/04/2021)\n\nX\n"))
+
+    def test_o_que_impede_a_troca(self):
+        riscado = f"<strike>{ARTIGOS[1]}</strike>"
+        for motivo, artigos, outros in (
+                ("epígrafe", (ARTIGOS[0], riscado, self.NOVO, ARTIGOS[2]), {"epigrafe": "LEI Nº 1.413, DE 1º DE ABRIL DE 2021"}),
+                ("só traz", (ARTIGOS[0], self.NOVO), {}), ("não tem o art. 3", (ARTIGOS[0], riscado, self.NOVO, ARTIGOS[2].replace("Art. 3º", "Art. 4º")), {}),
+                ("não cita lei-14981", (ARTIGOS[0], riscado, self.NOVO, ARTIGOS[2]), {"novas": {LEI_NOVA: True, OUTRA: True}}),
+                ("sem mostrar a mudança: lei-14770", ARTIGOS, {"notas": ("(Vide Lei nº 14.770, de 2023)",)}),
+                ("risca todos os artigos", [f"<strike>{x} (Lei nº 14.770)</strike>" for x in ARTIGOS], {}),
+                ("deixa artigos sem risco", ARTIGOS, {"notas": ("(Revogada pela Lei nº 14.770, de 2023)",)})):
+            with self.subTest(motivo), self.assertRaisesRegex(ValueError, motivo):
+                self.conferir(*artigos, **outros)
+
+    def test_trecho_que_a_pagina_nao_traz(self):
+        longo = "Parágrafo único. " + " ".join(f"palavra{i}" for i in range(40)) + "."
+        base = " ".join(f"termo{i} comum{i} repetido{i}" for i in range(400))
+        self.assertIn("paragrafo unico palavra0 palavra1", ac.trecho_ausente(base + " " + longo, base))
+        self.assertEqual(ac.trecho_ausente(base + " " + longo, base + " " + longo.replace("palavra7 ", "palavrra7 ")), "")  # um erro de digitação não conta
+
+    def test_sem_mudanca_no_texto_o_original_fica(self):
+        # a base diz que a lei mudou esta, mas não o dispositivo, e a página não mostra nada
+        self.assertEqual(self.conferir(*ARTIGOS, novas={LEI_NOVA: False}), (None, None, 0, []))
+        novo = ac.texto_novo(ORIGINAL, None, None, 0, [], "https://x", "2026-12-22")
+        self.assertEqual(novo, ORIGINAL.replace("urn:", "texto_conferido_em: 2026-12-22\nurn:", 1))
+
+    def test_a_norma_revogada_fica_sem_o_risco(self):
+        corpo, nota, imagens, erratas = self.conferir(*(f"<strike>{x}</strike>" for x in ARTIGOS), notas=("(Revogada pela Lei nº 14.770, de 2023)", "Lei de Licitações."))
+        self.assertNotIn("~~", corpo)
+        novo = ac.texto_novo(ORIGINAL, corpo, nota, imagens, erratas, "https://x", "2026-12-22")
+        self.assertIn("\nrevogada: true\n", novo)
+        self.assertIn('observacao_fonte: "Revogada pela Lei nº 14.770, de 2023. O Planalto risca', novo)
+
+    def test_a_revogacao_de_uma_parte_nao_e_a_da_norma(self):
+        corpo, nota, _imagens, _erratas = self.conferir(f"<strike>{ARTIGOS[0]}</strike>", *ARTIGOS[1:], notas=("PARTE PRIMEIRA", "Parte revogada pela Lei nº 14.770, de 2023"))
+        self.assertIsNone(nota)
+        self.assertIn("~~" + ARTIGOS[0], corpo)
+
+    def test_versoes_e_erratas_no_mesmo_arquivo(self):
+        epigrafe = "LEI Nº 14.133, DE 1 DE ABRIL DE 2021"
+        texto = "\n\n".join([epigrafe] + ARTIGOS + [epigrafe, "Lei de Licitações.", "RETIFICAÇÃO", "No art. 1º, onde se lê: A, leia-se: B."])
+        versoes, erratas = ac.separar(texto, "14133")
+        self.assertEqual((len(versoes), "\n".join(erratas).count("leia-se")), (1, 1))
+        self.assertTrue(versoes[0].endswith(ARTIGOS[2]))
+        self.assertEqual(ac.separar("Retificação\n\nOnde se lê: A\n\nLeia-se: B", "14133")[0], [])
+        # o arquivo que só tem a errata recebe o texto que faltava, e a errata vai para o fim
+        so_errata = CABECALHO % "republicação/retificação" + "RETIFICAÇÃO\n\nNo art. 1º, onde se lê: A, leia-se: B.\n"
+        corpo, nota, imagens, erratas = self.conferir(*ARTIGOS, atual=so_errata, novas={LEI_NOVA: False})
+        self.assertTrue(ac.texto_novo(so_errata, corpo, nota, imagens, erratas, "https://x", "2026-12-22").endswith("externo.\n\n## Retificação\n\nRETIFICAÇÃO\n\nNo art. 1º, onde se lê: A, leia-se: B.\n"))
+
+    def test_ementa_trocada(self):
+        corpo = "**LEI Nº 1**\n\n~~Institui o Dia do Autismo.~~\n\nInstitui o Dia do Autismo e o do Orgulho. (Redação dada pela Lei nº 14.770, de 2023)\n\nO PRESIDENTE\n\nArt. 1º A"
+        self.assertEqual(ac.ementa_nova(corpo, "Institui o Dia do Autismo."), "Institui o Dia do Autismo e o do Orgulho.")
+        self.assertEqual(ac.ementa_nova(corpo, "Outra ementa."), "")
+        self.assertEqual(ac.ementa_nova("**LEI**\n\nA.\n\nO PRESIDENTE\n\n~~Art. 1º A~~\n\nArt. 1º B", "A."), "")
+
+
+if __name__ == "__main__":
+    unittest.main()
