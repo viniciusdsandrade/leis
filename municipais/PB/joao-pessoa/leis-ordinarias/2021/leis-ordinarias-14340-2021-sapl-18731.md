@@ -1,0 +1,149 @@
+---
+titulo: "Lei nº 14.340, de 16 de dezembro de 2021"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei"
+numero: "14340"
+data: "2021-12-16"
+ementa: "AUTORIZA A REALOCAÇÃO DE DOTAÇÕES ORÇAMENTÁRIAS ATRAVÉS DOS INSTRUMENTOS DA TRANSPOSIÇÃO E DO REMANEJAMENTO DE RECURSOS EM VÁRIAS SECRETARIAS NO VIGENTE ORÇAMENTO, EM OBSERVÂNCIA AO INCISO VI, DO ARTIGO 167, DA CONSTITUIÇÃO FEDERAL, E DÁ OUTRAS PROVIDÊNCIAS. (10 MI)"
+municipio: "João Pessoa"
+uf: "PB"
+codigo_ibge: "2507507"
+versao_texto: "texto integral anexado no SAPL municipal; "
+fonte: "https://sapl.joaopessoa.pb.leg.br/norma/18731"
+fonte_texto: "https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/2021/18731/lei_no_14.340_de_16-12-2021.pdf"
+sha256_fonte: "43c4ea504dfe8c2dd6b201736aa2e981ed30f19966975a5ac221d47b84af94eb"
+sha256_texto: "3a90ee04dc838222efda5bbc04beef4ca82ffb8bbb5bb3e362a52e4b9105416b"
+baixado_em: "2026-12-22"
+---
+
+# Lei nº 14.340, de 16 de dezembro de 2021
+
+> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+
+LEI ORDINÁRIA N° 14.340, DE 16 DE DEZEMBRO DE 2021.
+
+AUTORIZA A REALOCAÇÃO DE DOTAÇÕES ORÇAMENTÁRIAS ATRAVÉS DOS INSTRUMENTOS DA TRANSPOSIÇÃO E DO REMANEJAMENTO DE RECURSOS EM VÁRIAS SECRETARIAS NO VIGENTE ORÇAMENTO, EM OBSERVÂNCIA AO DO ARTIGO 167, DA
+
+CONSTITUIÇÃO FEDERAL, E DÁ OUTRAS PROVIDÊNCIAS.
+
+O PREFEITO DO MUNICÍPIO DE JOÃO PESSOA, ESTADO DA PARAÍBA, FAÇO SABER QUE A CÂMARA MUNICIPAL APROVOU E EU SANCIONO A SEGUINTE LEI:
+
+**Art. 1º** Fica o Poder Executivo Municipal autorizado a Realocar Dotações Orçamentárias em várias Secretarias por Transposição e por Remanejamento de Recursos, no valor de R$ 10.070.000,00 (dez milhões e setenta mil reais), exclusivamente para atender às insuficiências registradas nas dotações orçamentárias relativas aos Grupos de Natureza da Despesa:
+
+1 - PESSOAL E ENCARGOS SOCIAIS;
+
+3 - OUTRAS DESPESAS CORRENTES.
+
+**Parágrafo único.** Os Órgãos do Poder Executivo que serão objeto das Realocações de Dotações Orçamentárias de que trata o caput, estão especificados nos Anexos 1 - para os Acréscimos e o Anexo II - para as Reduções de que trata esta Lei.
+
+**Art. 2°** As Realocações de Dotações Orçamentárias ocorrerão nas Classificações Funcionais e Programas integrantes de várias Secretarias na estrita obediência aos limites e às condições fixadas no artigo 1° desta Lei.
+
+**Art. 3°** Os Decretos de Realocação de Dotações Orçamentárias Autorizados por esta Lei, explicitarão as Classificações Institucionais e Funcionais, bem como as Dotações
+
+os valores daquelas dotações.
+
+**Art. 4°** Esta Lei entra em vigor na data de sua publicação.
+
+**Art. 5°** Revogam-se as disposições em contrário.
+
+PAÇO DO GABINETE DA PREFEITURA MUNICIPAL DE JOÃO PESSOA-PB, em 16 de dezembro de 2016.
+
+e--
+
+Autoria: Executivo Municipal PUBLICADO NOSCMANARN OFICIAL N.° ED. ESPECiAL de - 16 de 12. de 2021 Maria de Otiveira Lins Orleid Chefe da Unidade de Atos Ofciais - SEGGOVIJP VY2613052
+
+| PREFEITURA MUNICIPAL DE JOÃO PESSOA |  | Relatório Ato Normativo - Projeto de Lei |
+|---|---|---|
+|  | Anexo l |  |
+|  | Acréscimo | Ano Base: 2021 |
+| Órgão / UO | DESCRIÇÃO | VALOR (R$1,00) |
+| Classificação Funcional |  |  |
+| 04000 | SECRETARIA DE GESTÃO GOVERNAMENTAL E ART POLITICA |  |
+| 04102 | 04102-DEPARTAMENTO DE ADMINISTRAÇÃO E FINANÇAS |  |
+| 04.122.5001.042678 | PAGAMENTO A PESSOAL | 193.000,00 |
+| 05000 | PROCURADORIA GERAL DO MUNICIPIO |  |
+| 05102 | 05102-DIVISÃO DE ADMINISTRAÇÃO E FINANÇAS |  |
+| 04.122.5001.052663 | REMUNERAÇÃO DOS SERVIDORES ATIVOS DA PROGEM | 668.000,00 |
+| 06000 | SECRETARIA DA ADMINISTRACAO |  |
+| 06107 | 06107-DIRETORIA DE RECURSOS HUMANOS |  |
+| 04.122.5001.062606 | REMUNERAÇÃO DE PESSOAL ATIVO | 220.000,00 |
+| 07000 | SECRETARIA DAS FINANCAS |  |
+| 07101 | 07101-GABINETE DO SECRETÁRIO |  |
+| 04.122.5001.072612 | REMUNERAÇÃO DO PESSOAL ATIVO | 13.000,00 |
+| 08000 | SECRETARIA DE PLANEJAMENTO |  |
+| 08102 | 08102-DIRETORIA DE ADMINISTRAÇÃO E FINANÇAS |  |
+| 04.122.5001.082710 | REMUNERAÇÃO DO PESSOAL ATIVO | 508.000,00 |
+| 09000 | SEC. MUNIC. DO DESENVOLVIMENTO URBANO |  |
+| 09101 | 09101 -GABINETE DO SECRETÁRIO |  |
+| 15.122.5001.092619 | REMUNERAÇÃO DE PESSOAL ATIVO DA SEDURB | 1.084,000,00 |
+| 11000 | SECRETARIA DE INFRAESTRUTURA |  |
+| 11101 | 11101-GABINETE DO SECRETÁRIO |  |
+| 04.122.5001.112587 | MANUTENÇÃO DOS SERVIÇOS DE PESSOAL | 575.000,00 |
+| 12000 | SECRETARIA MUNICIPAL DO MEIO-AMBIENTE |  |
+| 12102 | 12102-DIRETORIA ADMINISTRATIVA E FINANCEIRA |  |
+| 18.122.5001.122606 | REMUNERAÇÃO DE PESSOAL ATIVO | 218.000,00 |
+| 14000 | SECRETARIA DE DESENVOLVIMENTO SOCIAL |  |
+| 14104 | 14104-DIRETORIA DE ADMINISTRAÇÃO E FINANÇAS |  |
+| 04.122.5001.142606 | REMUNERAÇÃO DE PESSOAL ATIVO | 1.235.000,00 |
+| 15000 | SECRETARIA DE TURISMO |  |
+| 15102 | 15102-DIRETORIA DE ADMINISTRAÇÃO E FINANÇAS |  |
+| 04.695.5001.154066 | REMUNERAÇÃO DO PESSOAL ATIVO DA SETUR | 15.000,00 |
+| 16000 | ENCARGOS GERAIS DO MUNÍCIPIO |  |
+| 16101 | 16101-RECURSOS SOB A SUPERVISÃO DA SECRETARIA DA |  |
+|  | ADMINISTRAÇÃO |  |
+| 04.122.5001.512174 | MANUTENÇÃO DO CENTRO ADMINISTRATIVO MUNICIPAL E | 200.000,00 |
+|  | CONSERVAÇÃO DOS BENS MÓVEIS E IMÓVEIS - EG |  |
+| 04.126.5001.512300 | ENCARGOS COM SERVIÇOS DE PROCESSAMENTO DE | 50.000,00 |
+|  | DADOS, INTERNET, INTRANET E LOCAÇÃO DE MÁQUINA C |  |
+| 28.271.5280.512397 | ENCARGOS COM A PREVIDENCIA SOCIAL - INSS - EGM/SEAD | 1,500,000,00 |
+| 21000 | SECRETARIA DO TRABALHO, PRODUÇÃO E RENDA |  |
+| 21102 | 21102-DIRETORIA DE ADMINISTRAÇÃO E FINANÇAS |  |
+| 04.122.5001.212606 | REMUNERAÇÃO DE PESSOAL ATIVO | 198.000,00 |
+| 22000 | GABINETE DE COMUNICACAO SOCIAL |  |
+| 22102 | 22102-DIRETORIA DE ADMINISTRAÇÃO E FINANÇAS |  |
+| 04.122.5111.222669 | REMUNERAÇÃO DOS SERVIDORES ATIVOS DO GABINETE DE | 381.000,00 |
+|  | COMUNICAÇÃO SOCIAL |  |
+| 24000 | SECRETARIA MUNICIPAL DE HABITAÇÃO SOCIAL |  |
+| 24102 | 24102-DIRETORIA DE ADMINISTRAÇÃO E FINANÇAS |  |
+| 04.122.5001.242710 | REMUNERAÇÃO DO PESSOAL ATIVO | 244.000,00 |
+| 26000 | SECRETARIA DA RECEITA MUNICIPAL |  |
+| 26102 | 26102-DIRETORIA DE ADMINISTRAÇÃO E FINANÇAS |  |
+| 04.129.5001.262614 | REMUNERAÇÃO DO PESSOAL ATIVO DA SECRETARIA DA | 1.480.000,00 |
+|  | RECEITA MUNICIPAL |  |
+| 29000 | SECRETARIA MUNICIPAL DE SEGURANÇA URBANA E CIDADANIA |  |
+| 29101 | 29101-GABINETE DO SECRETÁRIO |  |
+
+Página: 1 de 3
+
+| PREFEITURA MUNICIPAL DE JOÃO PESSOA |  | Relatório Ato Normativo - Projeto de Lei |
+|---|---|---|
+|  | Anexo l |  |
+|  | Acréscimo | Ano Base: 2021 |
+| Órgão / UO | DESCRIÇÃO | VALOR (R$1,00) |
+| Classificação Funcional |  |  |
+| 06.122.5001.294314 | REMUNERAÇÃO DOS SERVIDORES DA SECRETARIA | 1.228.000,00 |
+|  | MUNICIPAL DE SEGURANÇA URBANA E CIDADANIA |  |
+| 31000 | SECRETARIA MUNICIPAL DE PROTEÇÃO E DEFESA DO |  |
+|  | CONSUMIDOR |  |
+| 31102 | 31102-DIVISÃO DE ADMINISTRAÇÃO E FINANÇAS |  |
+| 04.122.5001.312606 | REMUNERAÇÃO DE PESSOAL ATIVO | 60.000,00 |
+| TOTAL GERAL |  | 10.070.000,00 |
+
+Página: 2 de 3
+
+| PREFEITURA MUNICIPAL DE JOÃO PESSOA |  | Relatório Ato Normativo - Projeto de Lei |
+|---|---|---|
+|  | Anexo l |  |
+|  | Redução | Ano Base: 2021 |
+| Órgão / UO | DESCRIÇÃO | VALOR (R$1,00) |
+| Classificação Funcional |  |  |
+| 06000 | SECRETARIA DA ADMINISTRACAO |  |
+| 06201 | 06201-INSTITUTO DE PREVIDÊNCIA DO MUNICIPIO - IPM |  |
+| 09.272.5001.392461 | ENCARGOS COM INATIVOS - IPM | 4.700.000,00 |
+| 09.272.5001.392462 | ENCARGOS COM PENSIONISTAS - IPM | 3.620.000,00 |
+| 09.122.5001.392678 | PAGAMENTO A PESSOAL E ENCARGOS - IPM | 1.750.000,00 |
+
+TOTAL GERAL
+
+Página: 3 de 3
+

@@ -234,5 +234,10 @@ class NoConversor(unittest.TestCase):
                              (None, "PDF escaneado, e a leitura dupla do Vision só roda no macOS"))
 
 
+class ControlesDoWindows(unittest.TestCase):
+    def test_o_travessao_do_cp1252(self):
+        self.assertEqual("ICMS \x96 L.C. RESÍDUOS\x8d".translate(comum.CONTROLES_DO_WINDOWS), "ICMS – L.C. RESÍDUOS")
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar"
 numero: "21"
 data: "2000-12-29"
+ementa: "DISPÕE SOBRE A COMPENSAÇÃO DE CRÉDITOS TRIBUTÁRIOS VENCIDOS OU VINCENDOS, COM CRÉDITOS LÍQUIDOS E CERTOS DO CONTRIBUINTE CONTRA A FAZENDA PÚBLICA MUNICIPAL, ORIUNDOS DO PROGRAMA “IPTU” CIDADÃO”, REVOGA AS LEIS COMPLEMENTARES NºS: 19/1999 E 20/2000"
 municipio: "João Pessoa"
 uf: "PB"
 codigo_ibge: "2507507"
@@ -11,8 +12,8 @@ versao_texto: "texto integral anexado no SAPL municipal; Autor Executivo Municip
 fonte: "https://sapl.joaopessoa.pb.leg.br/norma/10808"
 fonte_texto: "https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/2000/10808/10808_texto_integral.pdf"
 sha256_fonte: "3a6426509b09d8233b4c1b5f1e82421e565a503e16dafea4b66af50642766d57"
-sha256_texto: "0656f9d61a39f2d81a865a60df78dde28fc37f3464543bb23f084d32778e721c"
-baixado_em: "2026-12-07"
+sha256_texto: "046d58a15d4723eb755a71f9f11ac21783945495705b8ff620e8adccec19a776"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar nº 21, de 29 de dezembro de 2000
@@ -25,7 +26,7 @@ O PREFEITO DO MUNICÍPIO DE JOÃO PESSOA, ESTADO DA PARAÍBA, FAÇO SABER QUE O 
 
 **Art. 1º** - Fica o Poder Executivo autorizado a compensar créditos tributários relativos ao Imposto Sobre a Propriedade Predial e Territorial Urbana – IPTU, e à Taxa de Coleta de Resíduos – TCR, vencidos ou vincendos, com créditos líquidos e certos contra a Fazenda Pública Municipal, adquiridos por proprietários de imóveis urbanos, residenciais ou não.
 
-Parágrafo Único – Consideram-se créditos líquidos e certos contra a Fazenda Pública Municipal o valor das despesas realizadas por proprietários de imóveis, no custeio de projetos de infra-estrutura de seu interesse e no da comunidade executados nas áreas de localização dos respectivos imóveis e integrantes do programa de governo denominado “IPTU CIDADÃO“, e, para os efeitos desta Lei Complementar, simplesmente, “ PROGRAMA “.
+Parágrafo Único – Consideram-se créditos líquidos e certos contra a Fazenda Pública Municipal o valor das despesas realizadas por proprietários de imóveis, no custeio de projetos de infraestrutura de seu interesse e no da comunidade executados nas áreas de localização dos respectivos imóveis e integrantes do programa de governo denominado “IPTU CIDADÃO“, e, para os efeitos desta Lei Complementar, simplesmente, “ PROGRAMA “.
 
 02.
 

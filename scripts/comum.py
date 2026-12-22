@@ -2867,6 +2867,10 @@ def ocr_pdf_recortado(bruto, carimbo_1doc=False, timbre=False):
     return texto, None
 
 
+# o PDF feito no Windows às vezes traz o travessão e as aspas pelo código do cp1252, que no Unicode é de controle; o que o cp1252 não define sai
+CONTROLES_DO_WINDOWS = {b: "" if b in (0x81, 0x8D, 0x8F, 0x90, 0x9D) else bytes([b]).decode("cp1252") for b in range(0x80, 0xA0)}
+
+
 def documento_para_md(bruto, url="", content_type="", remover_inicio=(), colunas=False, carimbo_1doc=False,
                       timbre=False, leiaute=None):
     """Converte um documento baixado (HTML, PDF, DOC...) em Markdown. Retorna (corpo, None) ou (None, motivo).
@@ -2892,6 +2896,7 @@ def documento_para_md(bruto, url="", content_type="", remover_inicio=(), colunas
         except DocWordRetido as e:
             return None, str(e)
     if texto is not None:
+        texto = texto.translate(CONTROLES_DO_WINDOWS)
         recortado = False
         aviso = AVISO_OCR_IMAGEM.replace("imagem;", f"imagem ({motor_imagem});") if motor_imagem else ""
         if leiaute and not imagem_bruta(bruto) and (pdf_escaneado(texto) or camada_de_ocr(bruto)):

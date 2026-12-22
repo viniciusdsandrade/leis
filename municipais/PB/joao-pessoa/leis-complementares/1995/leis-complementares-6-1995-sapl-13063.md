@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar"
 numero: "6"
 data: "1995-08-17"
+ementa: "CÓDIGO TRIBUTÁRIO - ALTERA OS ARTIGOS 19, 22 E 39; REVOGA DISPOSITIVOS E INSTITUI A SUBSTITUIÇÃO TRIBUTÁRIA PARA ALGUMAS ATIVIDADES ECONÔMICAS"
 municipio: "João Pessoa"
 uf: "PB"
 codigo_ibge: "2507507"
@@ -11,8 +12,8 @@ versao_texto: "texto integral anexado no SAPL municipal; Autor Executivo Municip
 fonte: "https://sapl.joaopessoa.pb.leg.br/norma/13063"
 fonte_texto: "https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/1995/13063/13063_texto_integral.pdf"
 sha256_fonte: "42dc3b6128078322de2973d6bbc59bbf61a22232cfb7fdd62e5ae52ee7fcd597"
-sha256_texto: "f2edc2c9970f25b726709657c5761c77c74540ed64224f5644102922058ef3a6"
-baixado_em: "2026-12-07"
+sha256_texto: "9aafeb4266ca9bfac4b8b11a5a83df4d6119d2518a934e50f505d0d5ddf1f3ac"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar nº 6, de 17 de agosto de 1995
@@ -71,7 +72,7 @@ VIII- as instituições financeiras, em relação ao pagamento dos serviços de 
 
 IX- as empresas seguradoras, em relação às comissões pagas pelas corretagens de seguro e sobre os pagamentos de serviços de consertos de bens sinistrados;
 
-X- as empresas, inclusive cooperativas, que explorarem serviços de planos de saúde ou de assistência médica, hospitalar e congêneres, ou de seguros, através de planos de medicina de grupo e convênios, em relação aos serviços de agência de corretagem dos referidos planos de seguro, remoção de doentes, serviços hospitalares, clínicas, sanatórios, ambulatórios, prontos-socorros, manicômios, casas de saúde, de repouso e de recuperação, clínicas de fisioterapia, eletricidade médica, ultra-sonografia, radiologia, topografia e congêneres;
+X- as empresas, inclusive cooperativas, que explorarem serviços de planos de saúde ou de assistência médica, hospitalar e congêneres, ou de seguros, através de planos de medicina de grupo e convênios, em relação aos serviços de agência de corretagem dos referidos planos de seguro, remoção de doentes, serviços hospitalares, clínicas, sanatórios, ambulatórios, prontos-socorros, manicômios, casas de saúde, de repouso e de recuperação, clínicas de fisioterapia, eletricidade médica, ultrasonografia, radiologia, topografia e congêneres;
 
 XI- as operadoras de cartões de crédito, em relação aos serviços prestados por empresas locadoras de bens móveis estabelecidas no Município;
 
@@ -93,7 +94,7 @@ XIX- as operadoras turísticas, pelo imposto devido sobre as comissões pagas a 
 
 XX- as agências de propaganda, pelo imposto devido pelos prestadores de serviços classificados como produção externa;
 
-XXI- as empresas proprietárias de aparelhos, máquinas e equipamentos instalados em estabelecimentos de terceiros sob controle de co- exploração, pelo imposto devido sobre a parcela da receita bruta auferida pelo co-explorador;
+XXI- as empresas proprietárias de aparelhos, máquinas e equipamentos instalados em estabelecimentos de terceiros sob controle de coexploração, pelo imposto devido sobre a parcela da receita bruta auferida pelo co-explorador;
 
 XXII- os hospitais e clínicas, pelo imposto devido sobre os serviços a eles prestados;
 

@@ -29,6 +29,18 @@ class SituacaoDaNota(unittest.TestCase):
         for nota, frase in casos.items():
             self.assertEqual(self.situacao(nota), frase)
 
+    def test_a_nota_no_fim_da_ementa(self):
+        casos = {"ALTERA A LEI COMPLEMENTAR Nº 2, DE 17 DE DEZEMBRO DE 1991 - (LEI REVOGADA ATRAVÉS DA LEI COMPLEMENTAR Nº 053/2008)":
+                     "Revogada através da Lei Complementar nº 053/2008",
+                 "DENOMINA A RUA. (REVOGADA)": "Revogada", "(REVOGADA PELA LEI Nº 2783/2003)": "Revogada pela Lei nº 2783/2003",
+                 "MULTA. (DECLARADA INCONSTITUCIONAL PELA ADIN Nº 999, DE 03/06/2016)": "Declarada inconstitucional pela ADIN nº 999, de 03/06/2016",
+                 "ÁGUA NO MUNICÍPIO. - DECLARADA INCONSTITUCIONAL - ADIN 0802007": "Declarada inconstitucional - ADIN 0802007"}
+        for ementa, frase in casos.items():
+            self.assertEqual(s.situacao_da_ementa(ementa), frase)
+        for ementa in ("Altera a Lei nº 5/1990 (revogada pela Lei nº 6/1991)", "REVOGA A LEI Nº 5", "TRANSPORTE. (SUSPENSA - ADINS Nº 1)",
+                       "BOLSAS. (AÇÃO DIRETA DE INCONSTITUCIONALIDADE - ADIN Nº 9)"):
+            self.assertIsNone(s.situacao_da_ementa(ementa), ementa)
+
     def test_ressalva_e_parcial(self):
         self.assertEqual(self.situacao("Revogada pelo art. 270 da Lei 6.677 de 23 de setembro de 1994, exceto o artigo 182."),
                          "Parcialmente revogada pelo art. 270 da Lei 6.677 de 23 de setembro de 1994, exceto o artigo 182")

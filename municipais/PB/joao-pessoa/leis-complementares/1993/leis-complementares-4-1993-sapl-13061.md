@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar"
 numero: "4"
 data: "1993-04-30"
+ementa: "PLANO DIRETOR DA CIDADE DE JOÃO PESSOA - DÁ NOVA REDAÇÃO AO INCISO IV DO ART. 45, ACRESCENTA AO ART. 45 O §3º E REVOGA O ART. 110."
 municipio: "João Pessoa"
 uf: "PB"
 codigo_ibge: "2507507"
@@ -12,7 +13,7 @@ fonte: "https://sapl.joaopessoa.pb.leg.br/norma/13061"
 fonte_texto: "https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/1993/13061/13061_texto_integral.pdf"
 sha256_fonte: "b93a4388e4e2c4438193181d5fe28142c51306a34370fdcbc88fe85e8d07571d"
 sha256_texto: "484b5ddd5df58afd7ad36b930e0e9cc3d6b05f403e64c544dbb2f62b24b4e60e"
-baixado_em: "2026-12-07"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar nº 4, de 30 de abril de 1993

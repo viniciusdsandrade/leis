@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar"
 numero: "26"
 data: "2001-07-30"
+ementa: "REGULAMENTA O INCISO XXIX DO ARTIGO 5º DA LEI ORGÂNICA DO MUNICÍPIO DE JOÃO PESSOA"
 municipio: "João Pessoa"
 uf: "PB"
 codigo_ibge: "2507507"
@@ -12,7 +13,7 @@ fonte: "https://sapl.joaopessoa.pb.leg.br/norma/10803"
 fonte_texto: "https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/2001/10803/10803_texto_integral.pdf"
 sha256_fonte: "8c990142671b3d4159e9c178d723263e951698c6361f2848e6a680e9777dd413"
 sha256_texto: "cac0ea8135e361896106d5134c7b28193f8e8ccf50c1147c4a9efdce18a80e43"
-baixado_em: "2026-12-07"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar nº 26, de 30 de julho de 2001

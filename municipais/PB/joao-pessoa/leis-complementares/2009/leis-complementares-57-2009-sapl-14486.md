@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar"
 numero: "57"
 data: "2009-12-07"
+ementa: "ALTERA A LEI Nº 1.347/1971 (CÓDIGO DE OBRAS DO MUNICÍPIO DE JOÃO PESSOA), PARA TORNAR OBRIGATÓRIO O USO DE GERADORES DE ENERGIA ELÉTRICA NOS PRÉDIOS, COM MAIS DE 4 (QUATRO) PAVIMENTOS, A SEREM CONSTRUÍDOS NO MUNICÍPIO DE JOÃO PESSOA E REVOGA A LEI Nº 1.572, DE 18/07/1997."
 municipio: "João Pessoa"
 uf: "PB"
 codigo_ibge: "2507507"
@@ -12,7 +13,7 @@ fonte: "https://sapl.joaopessoa.pb.leg.br/norma/14486"
 fonte_texto: "https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/2009/14486/14486_texto_integral.pdf"
 sha256_fonte: "ff272ce832bd26c138566bead1e7895adeca808bfe6063bd78152289051722c9"
 sha256_texto: "c4d3afb7572d0ec380d0cff482886a1b04744f11c0aee24fb631ecb58a862e16"
-baixado_em: "2026-12-07"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar nº 57, de 07 de dezembro de 2009

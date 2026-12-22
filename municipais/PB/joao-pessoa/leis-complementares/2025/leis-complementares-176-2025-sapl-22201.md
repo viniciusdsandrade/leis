@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar"
 numero: "176"
 data: "2025-05-28"
+ementa: "INSTITUI INCENTIVO FISCAL TEMPORÁRIO, NO ÂMBITO DO IMPOSTO SOBRE A TRANSMISSÃO INTER VIVOS, A QUALQUER TÍTULO, POR ATO ONEROSO, DE BENS IMÓVEIS, POR NATUREZA OU ACESSÃO FÍSICA, E DIREITOS REAIS SOBRE IMÓVEIS, EXCETO OS DE GARANTIA, BEM COMO CESSÃO DE DIREITOS À SUA AQUISIÇÃO – ITBI, E DÁ OUTRAS PROVIDÊNCIA."
 municipio: "João Pessoa"
 uf: "PB"
 codigo_ibge: "2507507"
@@ -12,7 +13,7 @@ fonte: "https://sapl.joaopessoa.pb.leg.br/norma/22201"
 fonte_texto: "https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/2025/22201/176_-_28.05.25_-_incentivo_fiscal_temporario_itbi_polo_turistico.pdf"
 sha256_fonte: "cb073e7976da33db4ea80e4ef6caf8d84ddbdbe021e0110bdb01924a7fa4e564"
 sha256_texto: "92fe3a5487aeaf0545a9e922561ba8d09fa59cfcede41a3a3cb7b5de9a0d495f"
-baixado_em: "2026-12-07"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar nº 176, de 28 de maio de 2025

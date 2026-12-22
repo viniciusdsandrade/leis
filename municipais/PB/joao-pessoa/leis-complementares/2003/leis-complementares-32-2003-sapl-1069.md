@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar"
 numero: "32"
 data: "2003-12-30"
+ementa: "ALTERA E REVOGA DISPOSITIVOS DA LEI COMPLEMENTAR Nº 02, DE 17 DE DEZEMBRO DE 1991 (CÓDIGO TRIBUTÁRIO MUNICIPAL)"
 municipio: "João Pessoa"
 uf: "PB"
 codigo_ibge: "2507507"
@@ -12,7 +13,7 @@ fonte: "https://sapl.joaopessoa.pb.leg.br/norma/1069"
 fonte_texto: "https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/2003/1069/1069_texto_integral.pdf"
 sha256_fonte: "23af2c5e313c962b92efebd68b7713c15774aeffab018a43e2f78b69c71a5220"
 sha256_texto: "cca980a38768449e6a2277f9abcd5d362a8b2a4d419a806852781b3f396c634e"
-baixado_em: "2026-12-07"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar nº 32, de 30 de dezembro de 2003

@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar"
 numero: "146"
 data: "2022-05-13"
+ementa: "CRIA O INSTITUTO DO PATRIMÔNIO HISTÓRICO, ARTÍSTICO E CULTURAL DE JOÃO PESSOA – IPHAC JP E DÁ OUTRAS PROVIDÊNCIAS."
 municipio: "João Pessoa"
 uf: "PB"
 codigo_ibge: "2507507"
@@ -12,7 +13,7 @@ fonte: "https://sapl.joaopessoa.pb.leg.br/norma/21026"
 fonte_texto: "https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/2022/21026/146_-_13.05.22_-_cria_instituto_do_patrimonio_historico_artistico_e_cultural_-_iphac_jp.pdf"
 sha256_fonte: "4cc0bb13a8e784d0615a7ff7a970167cbd64df6741757e1267136c9089882231"
 sha256_texto: "1ad3b02dcff88b1d6bf6657978da720dafce66999fd4b60089b2c8aecc043b3a"
-baixado_em: "2026-12-07"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar nº 146, de 13 de maio de 2022

@@ -1,0 +1,120 @@
+---
+titulo: "Lei nº 12.578, de 05 de julho de 2013"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei"
+numero: "12578"
+data: "2013-07-05"
+ementa: "FICA O PODER EXECUTIVO MUNICIPAL AUTORIZADO A ABRIR CRÉDITO ESPECIAL PARA INCLUSÃO DE NOVAS DOTAÇÕES ORÇAMENTÁRIAS NA ESTRUTURA ORÇAMENTÁRIA DA SECRETARIA DE DESENVOLVIMENTO SOCIAL, EM UMA AÇÃO DE GOVERNO JÁ EXISTENTE, NO VALOR DE R$ 1.352.000,00 (HUM MILHÃO E TREZENTOS E CINQUENTA E DOIS MIL REAIS)"
+municipio: "João Pessoa"
+uf: "PB"
+codigo_ibge: "2507507"
+versao_texto: "texto integral anexado no SAPL municipal; Autor Executivo Municipal"
+fonte: "https://sapl.joaopessoa.pb.leg.br/norma/15849"
+fonte_texto: "https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/2013/15849/15849_texto_integral.pdf"
+sha256_fonte: "1ddc4938dfc3d4daa3a50ca883b06bcf392552821beda6e76ab483c1978d4e9d"
+sha256_texto: "8cf8bd41397790811a5c3fa050259fd6c8251c810a329659ea8a9be99d17662f"
+baixado_em: "2026-12-22"
+---
+
+# Lei nº 12.578, de 05 de julho de 2013
+
+> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+
+LEI ORDINÁRIA N° 12.578, DE 05 DE JULHO DE 2013.
+
+AUTORIZA ABERTURA DE CRÉDITO ESPECIAL NA SECRETARIA DE DESENVOLVIMENTO SOCIAL, PARA FINS QUE ESPECIFICA E DÁ OUTRAS PROVIDÊNCIAS.
+
+O PREFEITO DO MUNICÍPIO DE JOÃO PESSOA, ESTADO DA PARAÍBA, FAÇO SABER QUE O PODER LEGISLATIVO APROVA E EU SANCIONO A SEGUINTE LEI:
+
+**Art. 1°** Fica o Poder Executivo Municipal autorizado a abrir Crédito Especial para inclusão de novas dotações orçamentárias na Estrutura Orçamentária da Secretaria de Desenvolvimento Social, em uma Ação de Governo já existente, no valor de R$ 1.352.000,00 (hum milhão e trezentos e cinquenta e dois mil reais), na forma abaixo discriminada:
+
+14.000 - SECRETARIA DE DESENVOLVIMENTO SOCIAL 14.105 - DIRETORIA DE ASSISTÊNCIA SOCIAL R$
+
+08.244.5170 - 2229 - PROGRAMA DE PROTEÇÃO SOCIAL INTEGRAL
+
+A FAMILIA, CRIANÇA E ADOLESCENTE, AO JOVEM E A PESSOA IDOSA
+
+| 4.4.90.51 - 00 - OBRAS E INSTALAÇÕES | 1.342.000,00 |
+|---|---|
+| 4.4.90.51 - 05 - OBRAS E INSTALAÇÕES ...... | 10.000,00 |
+| TOTAL | 1.352.000,00 |
+
+**Art. 2°** Os recursos necessários à abertura do Crédito Especial de que trata o artigo anterior, correrão por conta de anulação de dotações orçamentárias, conforme discriminação a seguir:
+
+14.000 - SECRETARIA DE DESENVOLVIMENTO SOCIAL 14.101 - GABINETE DO SECRETÁRIO R$
+
+08.422.5313 - 2812 - MANUTENÇÃO DO CONSELHO DA IGUALDADE
+
+RACIAL E DA DIVERSIDADE HUMANA
+
+| 3.3.90.30 - 00 - MATERIAL DE CONSUMO | 150.000,00 |
+|---|---|
+| 14.422.5314 - 2579 - ATENDIMENTO SOCIOASSISTENCIAL, EDUCATIVO |  |
+| E PRODUTIVO A JUVENTUDE |  |
+| 3.3.90.39 - 00 - OUTROS SERVIÇOS DE TERCEIROS- |  |
+| PESSOA JURÍDICA ...... | 80.000,00 |
+| 14.104 - DIRETORIA DE ADMINISTRAÇÃO E FINANÇAS |  |
+| 10.122.5001 - 2603 - MANTER E IMPLEMENTAR OS SERVIÇOS |  |
+| ADMINISTRATIVOS GERAIS |  |
+| 3.3.90.37 - 00 - LOCAÇÃO DE MÃO DE OBRA | 100 000.00 |
+
+| 3.3.90.92 - 00 - DESPESAS DE EXERCÍCIOS ANTERIORES | 20.000,00 |
+|---|---|
+| 4.4.90.51 - 00 - OBRAS E INSTALAÇÕES | 70.000,00 |
+| 14.105 - DIRETORIA DE ASSISTÊNCIA SOCIAL |  |
+| 08.241.5168 - 2223 - ATENDIMENTO SOCIOASSISTENCIAL À PESSOA IDOSA |  |
+| 3.3.90.30 - 00 - MATERIAL DE CONSUMO | 75.000,00 |
+| 08.242.5317 - 2593 - ATENDIMENTO SOCIOASSISTENCIAL À PESSOA |  |
+| COM DEFICIÊNCIA |  |
+| 3.3.90.30 - 00 - MATERIAL DE CONSUMO | 30.000,00 |
+| 08.243.5171 - 2254 - PROGRAMA DE ENFRENTAMENTO AO ABUSO |  |
+| EÀ EXPLORAÇÃO SEXUAL |  |
+| 3.3.90.36 - 00 - OUTROS SERVIÇOS DE TERCEIROS - |  |
+| PESSOA FISICA .... | 7.000,00 |
+| 08.243.5171 - 2259 - ATENÇÃO À CRIANÇA E AO ADOLESCENTE |  |
+| USUARIOS DE DROGAS |  |
+| 3.3.90.30 - 00 - MATERIAL DE CONSUMO | 91.000,00 |
+| 08.243.5171 - 2285 - PLANO MUNICIPAL DE COMBATE AO ABUSO |  |
+| E À VILOÊNCIA SEXUAL |  |
+| 3.3.90.32 - 00 - MATERIAL DE DISTRIBUIÇÃO GRATUITA | 90.000,00 |
+| 3.3.90.39 - 00 - OUTROS SERVIÇOS DE TERCEIROS - |  |
+| PESSOA JURIDICA ...... | 91.000,00 |
+| 4.4.90.52 - 00 - EQUIPAMENTOS E MATERIAL PERMANENTE | 70.000,00 |
+| 08.243.5171 - 2592 - CONSELHOS TUTELARES |  |
+| 3.3.90.32 - 00 - MATERIAL DE DISTRIBUIÇÃO GRATUITA | 95.000,00 |
+| 3.3.90.39 - 00 - OUTROS SERVIÇOS DE TERCEIROS - |  |
+| PESSOA JURIDICA …..... | 50.000,00 |
+| 4.4.90.52 - 00 - EQUIPAMENTOS E MATERIAL PERMANENTE | 100.000,00 |
+| 08.244.5170 - 2236 - ESTRUTURAÇÃO DOS NÚCLEOS DE ATENDIMENTO |  |
+| AOS PROGRAMAS DE TRANSFERÊNCIA DE RENDA |  |
+| 3.3.90.36 - 00 - OUTROS SERVIÇOS DE TERCEIROS - |  |
+| PESSOA FÍSICA...... | 146.000,00 |
+| .244.5186 - 2267 - PROGRAMA DE ATENDIMENTO SOCIOASSISTENCIAL |  |
+| A PESSOA EM SITUAÇÃO DE VULNERABILIDADE |  |
+| SOCIAL |  |
+| 3.3.90.08 - 00 - OUTROS BENEFÍCIOS ASSISTENCIAIS .. | 52.000,00 |
+| 8.243.5171 - 4093 - IMPLANTAÇÃO, ESTRUTURAÇÃO E MANUTENÇÃO |  |
+| DO CENTRO DE REFERÊNCIA ESPECIAL | DA |
+| ASSISTÊNCIA SOCIAL - CREAS |  |
+| 3.3.90.30 - 05 - MATERIAL DE CONSUMO | 10.000,00 |
+
+14.106 - DIRETORIA DE TRABALHO, RENDA E ECONOMIA
+
+SOLIDARIA 11.333.5137 - 2877 - IMPLANTAÇÃO E MANUTENÇÃO DE COZINHAS
+
+COMUNITÁRIAS 4.4.90.52 - 00 - EQUIPAMENTOS E MATERIAL PERMANENTE 25.000,00 TOTAL. 1.352.000,00
+
+**Art. 3º** As novas dotações orçamentárias, referenciadas no artigo 1°, serão alocadas na programação constante do Plano Plurianual e da Lei Orçamentária Anual, relativa ao exercício financeiro de 2013.
+
+**Art. 4°** Esta Lei entra em vigor na data de sua publicação.
+
+**Art. 5°** Revogam-se as disposições em contrário. PAÇO DO GABINETE DA PREFEITURA MUNICIPAL DE JOÃO PESSOA-PB, em 05 de julho de 2013.
+
+TAXO PIRES DE SA
+
+PREFEITO
+
+RUDLICADO NO SEMANANIS
+
+30de 0 ade de D de 2013 caceto Orleide MaO. Lene
+

@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar"
 numero: "10"
 data: "1996-12-27"
+ementa: "ALTERA DISPOSITIVO DA LEI COMPLEMENTAR Nº02, DE 17 DE DEZEMBRO DE 1991"
 municipio: "João Pessoa"
 uf: "PB"
 codigo_ibge: "2507507"
@@ -12,7 +13,7 @@ fonte: "https://sapl.joaopessoa.pb.leg.br/norma/10822"
 fonte_texto: "https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/1996/10822/10822_texto_integral.pdf"
 sha256_fonte: "419971d85e023e079db31645c95f1d253285c885818df2e7acaa802ad1d7c54b"
 sha256_texto: "ef8f55afe45e859658190cd130bb0b96d0c0218c882b7251f304bba90dcdbbcb"
-baixado_em: "2026-12-07"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar nº 10, de 27 de dezembro de 1996
