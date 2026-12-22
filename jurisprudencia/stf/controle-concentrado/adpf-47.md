@@ -4,12 +4,11 @@ tribunal: "STF"
 tipo: "ADPF"
 numero: "47"
 data:
-situacao: ""
 id_bnp: "stf-adpf-47"
-atualizacao_fonte: "07/12/2005"
+atualizacao_fonte: "12/12/2007"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=stf&tipo=ADPF&nr=47"
+baixado_em: 2026-12-21
 ---
 
 # ADPF nº 47 do STF
@@ -18,24 +17,27 @@ baixado_em: 2026-10-15
 
 ```json
 {
+  "cautelar": "NAO",
+  "decisao": "MERITO",
+  "id": "stf-adpf-47",
+  "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=AC&docID=521631",
+  "nr": "47",
+  "orgao": "STF",
+  "possuiDecisoes": true,
+  "textoAtoImpugnado": "LEG-FED CF ANO-1988 ART-00007 INC-00004 CF-1988 CONSTITUIÇÃO FEDERAL LEG-EST DEC-004726 ANO-1987 ART-00002 DECRETO, PA",
+  "textoDecisao": "O Tribunal, à unanimidade, nos termos do voto do Relator, julgou procedente a argüição de descumprimento de preceito fundamental, entendendo não-recebida pela Constituição de 1988 o artigo 2º do Decreto nº 4.726, de 17 de fevereiro de 1987, do Estado do Pará. Votou a Presidente, Ministra Ellen Gracie. Ausentes, justificadamente, o Senhor Ministro Joaquim Barbosa e, neste julgamento, o Senhor Ministro Menezes Direito. Falou pelo argüente o Dr. José Aloysio Campos, Procurador do Estado. Plenário, 12.12.2007.",
+  "textoEmenta": "EMENTA: ARGÜIÇÃO DE DESCUMPRIMENTO DE PRECEITO FUNDAMENTAL. ARTIGO 2º DO DECRETO N. 4.726/87 DO ESTADO DO PARÁ. ATO REGULAMENTAR. AUTARQUIA ESTADUAL. DEPARTAMENTO DE ESTRADAS DE RODAGEM. REMUNERAÇÃO DOS SERVIDORES. VINCULAÇÃO AO SALÁRIO MÍNIMO. NÃO-RECEBIMENTO DO ATO IMPUGNADO PELA CONSTITUIÇÃO DO BRASIL. AFRONTA AO DISPOSTO NO ARTIGO 7º, INCISO IV, DA CONSTITUIÇÃO DO BRASIL. 1. A controvérsia posta nestes autos foi anteriormente examinada por esta Corte quando do julgamento da ADPF n. 33. 2. Decreto estadual que vinculava os vencimentos dos servidores da autarquia estadual ao salário mínimo. 3. Utilização do salário mínimo como fator de reajuste automático de remuneração dos servidores da autarquia estadual. Vedação expressa veiculada pela Constituição do Brasil. Afronta ao disposto no artigo 7º, inciso IV, da CB/88. 4. Liminar deferida por esta Corte em 7 de setembro de 2.005. 5. Argüição de descumprimento de preceito fundamental julgada procedente para declarar o não-recebimento, pela Constituição do Brasil, do artigo 2º do decreto n. 4.726/87 do Estado do Pará.",
+  "tipo": "ADPF",
+  "ultimaAtualizacao": "12/12/2007"
+}
+```
+
+## Outra decisão, no registro do CNJ
+
+```json
+{
   "cautelar": "SIM",
   "decisao": "MEDIDA_CAUTELAR",
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "stf-adpf-47",
   "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=AC&docID=388702",
   "nr": "47",

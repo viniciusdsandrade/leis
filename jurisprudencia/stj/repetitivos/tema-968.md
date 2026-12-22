@@ -8,8 +8,8 @@ situacao: "Trânsito em Julgado"
 sequencial_precedente: "1563"
 versao_texto: "dados abertos do tribunal"
 fonte: "https://dadosabertos.web.stj.jus.br/dataset/4238da2f-c07b-4c1a-b345-4402accacdcf/resource/df29da13-7d6b-41ba-ad96-cd1a5bbd191c/download/temas.csv"
-fonte_atualizada_em: "2026-10-09T17:18:11.676536"
-baixado_em: 2026-10-15
+fonte_atualizada_em: "2026-12-21T11:31:02.120915"
+baixado_em: 2026-12-21
 ---
 
 # Tema repetitivo nº 968 do STJ
@@ -74,4 +74,4 @@ S2
 
 ### Assuntos
 
-899- DIREITO CIVIL, 7681- Obrigações, 9580- Espécies de Contratos, 7699- Juros de Mora - Legais / Contratuais, 9603- Mútuo
+899- DIREITO CIVIL, 7681- Obrigações, 9580- Espécies de Contratos, 9603- Mútuo, 7699- Juros de Mora - Legais / Contratuais

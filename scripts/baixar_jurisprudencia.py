@@ -4,11 +4,14 @@ Súmula não é lei, mas vincula: a súmula vinculante obriga a administração 
 103-A da Constituição), e as demais orientam de tal modo que ignorá-las é perder a causa. Por isso
 entram no acervo.
 
-Os temas repetitivos do STJ e as súmulas do TCU vêm dos dados abertos oficiais. As súmulas
-do STM vêm dos PDFs individuais de sua biblioteca digital. As súmulas, as orientações
-jurisprudenciais e os precedentes normativos do TST vêm do livro dele em RTF. Para os demais enunciados,
-a fonte é o **caderno oficial de cada tribunal** — o PDF consolidado que o próprio tribunal
-publica e mantém. É a melhor fonte disponível: traz, além do enunciado, a data de aprovação, o
+Os temas, os incidentes de assunção de competência e os pedidos de uniformização do STJ e as súmulas do
+TCU vêm dos dados abertos oficiais. As súmulas do STM vêm dos PDFs individuais de sua biblioteca digital.
+As súmulas, as orientações jurisprudenciais e os precedentes normativos do TST vêm do livro dele em RTF.
+As súmulas vinculantes, a repercussão geral e o controle concentrado do STF, os temas da TNU e os
+precedentes dos tribunais regionais e estaduais vêm do Banco Nacional de Precedentes, do CNJ. Para as
+súmulas do STF e do STJ, a fonte é o **caderno oficial de cada tribunal** — o PDF consolidado que o próprio
+tribunal publica — e, para o que mudou depois dele, o banco do CNJ. O caderno
+é a melhor fonte disponível: traz, além do enunciado, a data de aprovação, o
 órgão julgador, a fonte de publicação, a referência legislativa e os precedentes. Os portais de
 busca dos tribunais seriam melhores por serem estruturados, mas o do STF carrega por JavaScript e
 o do STJ (`scon.stj.jus.br`) devolve 403 a acesso automatizado — que este repositório não contorna.
@@ -23,6 +26,7 @@ Requer `pdftotext` (poppler), o mesmo que o resto do acervo já usa.
 """
 import argparse
 import csv
+import functools
 import html
 import hashlib
 import datetime as dt
@@ -32,12 +36,17 @@ import re
 import subprocess
 import sys
 import tempfile
+import time
+import unicodedata
 import urllib.request
 import urllib.parse
 from html.parser import HTMLParser
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import caracteres_invisiveis  # noqa: E402
+import windows1252  # noqa: E402
 from comum import Limitador, comando_textutil, yaml_str  # noqa: E402
+from hifen_de_linha import unir  # noqa: E402
 
 RAIZ = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "jurisprudencia"))
 UA = "Mozilla/5.0 (compatible; constituicao-md/1.0)"
@@ -104,19 +113,121 @@ CADERNOS = [
      stj_sumulas, "Súmula", "Súmula nº {} do STJ"),
 ]
 
-# As súmulas vinculantes do STF ainda não têm caderno localizado: o portal responde 200 com a
-# página genérica para qualquer caminho de PDF, então não há como descobrir a URL por tentativa, e
-# a lista em HTML é montada por JavaScript. Ver PROGRESSO.md.
-
 DATA_APROVACAO = re.compile(r"(?:Data de Aprovação|Data da Decisão)\s*\n\s*(?:Sessão Plenária de\s*)?"
                             r"(\d{2})/(\d{2})/(\d{4})", re.I)
 
-def cancelada_no_caderno(corpo, tribunal, numero):
-    """Somente marcações do próprio verbete, sem propagar cancelamento de precedentes citados."""
-    if tribunal == "stf":
-        return bool(re.search(r"\(\s*Cancelada\s*\)", corpo.split("Data de Aprovação", 1)[0], re.I))
-    enunciado = corpo.split("Órgão Julgador", 1)[0]
-    return bool(re.search(r"CANCELAMENTO\s+da\s+Súmula\s+n[.ºo°\s]*" + re.escape(numero) + r"\b", enunciado, re.I))
+# a linha que abre a seção no caderno → o título dela no documento e como são as linhas: texto corrido, um item terminado
+# em ponto que pode ocupar mais de uma, ou um dado cada
+SECOES_DO_CADERNO = {
+    "stf": {"Data de Aprovação": ("Data de aprovação", "texto"), "Fonte de Publicação": ("Fonte de publicação", "itens"),
+            "Referência Legislativa": ("Referência legislativa", "itens"), "Precedentes": ("Precedentes", "linhas"),
+            "Observação": ("Observação", "texto")},
+    "stj": {"Enunciado": ("Enunciado", "texto"), "Órgão Julgador": ("Órgão julgador", "texto"),
+            "Data da Decisão": ("Data da decisão", "texto"), "Fonte": ("Fonte", "linhas"),
+            "Referências Legislativas": ("Referências legislativas", "linhas"),
+            "Excerto dos Precedentes Originários": ("Excerto dos precedentes originários", "texto"), "Precedentes": ("Precedentes", "linhas")},
+}
+RODAPE_DO_CADERNO = re.compile(r"\n\s*(?:Página \d+ de \d+|embranco)[ \t]*(?=\n|\Z)")
+FIM_DE_FRASE = re.compile(r"[.:;!?)\]\"”][ \t]*\Z")
+
+
+def corrido(texto):
+    """Os parágrafos do texto, cada um numa linha só, com inteiro o que a virada de página partiu no meio."""
+    saida = []
+    for bloco in re.split(r"\n\s*\n", re.sub(r"(REDAÇÃO ANTERIOR[^:]*(?:PG: ?\d+)?[^:]*:)\n", r"\n\n\1\n\n", texto).strip()):
+        linhas = [" ".join(l.split()) for l in bloco.split("\n") if l.strip()]
+        # as aspas abrem o trecho do precedente seguinte, mesmo que o anterior tenha ficado sem o ponto ou o parêntese
+        if saida and linhas and linhas[0][0] not in '"“' and (not FIM_DE_FRASE.search(saida[-1]) or linhas[0][0].islower() or
+                                                              saida[-1][-1] == '"' and linhas[0][0] == "(" or saida[-1].rfind("(") > saida[-1].rfind(")")):
+            linhas.insert(0, saida.pop())
+        if linhas:
+            saida.append(functools.reduce(unir, linhas))
+    return "\n\n".join(saida)
+
+
+def em_linhas(texto, itens=False):
+    """Os blocos com a quebra de linha da fonte; com `itens`, o que não termina em ponto continua na linha seguinte."""
+    blocos = []
+    for bloco in re.split(r"\n\s*\n", texto.strip()):
+        linhas = []
+        for linha in (" ".join(l.split()) for l in bloco.split("\n")):
+            if itens and linhas and not re.search(r"(?<!\bart)\.\Z", linhas[-1]):
+                linhas[-1] += " " + linha
+            elif linha:
+                linhas.append(linha)
+        blocos.append("  \n".join(linhas))
+    return "\n\n".join(blocos)
+
+
+def so_letras(texto):
+    return re.sub(r"[\W_]+", "", unicodedata.normalize("NFD", texto.lower()))
+
+
+def secoes_do_caderno(tribunal, corpo, enunciado=""):
+    """{título: texto} do verbete no caderno do STF ou do STJ, com `enunciado`, o do CNJ, no lugar do que é igual a ele.
+
+    O caderno do STJ, de 2021, tem 207 súmulas em maiúsculas e sem parte dos acentos.
+    """
+    corpo = RODAPE_DO_CADERNO.sub("\n", corpo)
+    # a página acaba no meio de um precedente ou de uma lei indexada
+    corpo = re.sub(r"\n\s*\n(?=(?:DJE? DATA|[A-Z]+ VOL\.|ART:|\*{5} ))", "\n", corpo)
+    secoes = SECOES_DO_CADERNO[tribunal]
+    # em seis súmulas do STF o primeiro precedente está na linha do rótulo
+    corpo = re.sub(r"(?m)^Precedentes (?=[A-Z][A-Za-z]+ \d)", "Precedentes\n", corpo)
+    antes, *partes = re.split("(?m)^(%s)$" % "|".join(secoes), corpo)
+    antes = re.sub(r"(?i)\A\s*súmula \d+[ \t]*(?:\n|\Z)", "", antes).strip()
+    lidas = {}
+    for rotulo, texto in zip(partes[::2], partes[1::2]):
+        titulo, forma = secoes[rotulo]
+        if titulo in lidas:
+            raise RuntimeError(f"seção repetida no caderno: {rotulo}")
+        lidas[titulo] = corrido(texto) if forma == "texto" else em_linhas(texto, forma == "itens")
+    saida, observacao = {}, []
+    if tribunal == "stj":  # antes do enunciado vem o assunto, e depois, no mesmo bloco, a alteração ou o cancelamento
+        saida["Enunciado"], *observacao = lidas.pop("Enunciado").split("\n\n")
+        if enunciado and so_letras(saida["Enunciado"]).startswith(so_letras(enunciado)):
+            resto = saida["Enunciado"]
+            while so_letras(enunciado) and len(so_letras(saida["Enunciado"])) - len(so_letras(resto)) < len(so_letras(enunciado)):
+                resto = resto[1:]
+            saida["Enunciado"] = enunciado
+            if so_letras(resto):
+                observacao.insert(0, re.sub(r"\A[\W_]+", "", resto))
+        if observacao:
+            saida["Observação"] = "\n\n".join(observacao)
+        if antes:
+            saida["Assunto"] = corrido(antes)
+    else:
+        saida["Enunciado"] = corrido(antes)
+    saida.update(lidas)
+    return saida
+
+
+def situacao_no_caderno(secoes, numero):
+    """O que o caderno diz do próprio verbete, sem propagar o cancelamento de um precedente citado."""
+    m = re.search(r"\((Cancelada|Revogada|Superada|Alterada)\)\Z", secoes["Enunciado"])
+    if m:
+        return m[1]
+    m = re.search(r"(CANCELAMENTO|REVOGAÇÃO|ALTERAÇÃO|MODIFICAÇÃO)\s+d[aeo]\s+(?:enunciado\s+da\s+)?súmula\s+(?:n[.ºo°]*\s*)?%s\b" % numero,
+                  secoes.get("Observação", ""), re.I)
+    return {"CANCELAMENTO": "Cancelada", "REVOGAÇÃO": "Revogada", None: ""}.get(m and m[1].upper(), "Alterada")
+
+
+def documento_do_caderno(tribunal, numero, tipo, titulo, url, corpo, registro=None, baixado_em=None):
+    """O verbete em seções. Do `registro` do CNJ, mais novo que o caderno, saem o enunciado do STJ e o cancelamento posterior."""
+    secoes = secoes_do_caderno(tribunal, corpo, paragrafos_bnp(registro["tese"]) if registro and tribunal == "stj" else "")
+    situacao = situacao_no_caderno(secoes, numero)
+    if registro and not FORA_DE_VIGOR.match(situacao) and FORA_DE_VIGOR.match(registro["situacao"]):
+        situacao = re.sub("o\\Z", "a", registro["situacao"]) + ", segundo o Banco Nacional de Precedentes do CNJ"
+    cab = ["---", f"titulo: {yaml_str(titulo)}", f"tribunal: {yaml_str(tribunal.upper())}", f"tipo: {yaml_str(tipo)}",
+           f"numero: {yaml_str(numero)}", f"data: {data_do_enunciado(corpo)}"]
+    if situacao:
+        cab.append(f"situacao: {yaml_str(situacao)}")
+    cab += [f"revogada: {'true' if FORA_DE_VIGOR.match(situacao) else 'false'}", 'versao_texto: "caderno consolidado do tribunal"',
+            f"fonte: {yaml_str(url)}", f"baixado_em: {baixado_em or dt.date.today().isoformat()}", "---", "", f"# {titulo}", ""]
+    for nome, texto in secoes.items():
+        if texto:
+            cab += [f"## {nome}", "", texto, ""]
+    return "\n".join(cab)
 
 
 def data_do_enunciado(corpo):
@@ -345,123 +456,245 @@ def tst_livro(limite, refazer=False):
     return cont
 
 
-def bnp_stf(limite, refazer=False, tribunal="STF", atualizar_indice=False):
-    tribunal = tribunal.upper()
-    """Precedentes STF do Banco Nacional de Precedentes do CNJ, com paginação e JSON original."""
-    url = "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-    grupos = [("sumulas-vinculantes", ["SV"]), ("repercussao-geral", ["RG"]),
-              ("controle-concentrado", ["ADI", "ADPF", "ADC", "ADO"])]
-    if tribunal != "STF":
-        grupos = [("uniformizacao", ["PUIL"])] if tribunal == "TNU" else [("sumulas", ["SUM"])]
-    tipos = {"SV": "Súmula vinculante", "RG": "Tema de repercussão geral", "ADI": "ADI",
-             "ADPF": "ADPF", "ADC": "ADC", "ADO": "ADO", "SUM": "Súmula", "PUIL": "PUIL"}
+# ------------------------------------------------------- Banco Nacional de Precedentes, do CNJ
+#
+# Reúne os precedentes qualificados dos tribunais superiores e dos regionais e estaduais que os cadastram. A listagem
+# devolve um registro por precedente; o relator, as ementas e os acórdãos dos temas e incidentes saem de outro endereço,
+# um pedido por precedente. O número do processo, a suspensão e o resto do registro ficam no JSON do fim do documento.
+
+BNP = "https://pangeabnp.pdpj.jus.br/api/v1/"
+PAGINA_BNP = "https://pangeabnp.pdpj.jus.br/pesquisa?orgao={}&tipo={}&nr={}"  # o link que o botão de copiar do portal dá
+
+# espécie no CNJ → pasta, prefixo do arquivo, tipo e molde do título. Ficam de fora a controvérsia e a nota técnica, que
+# não firmam tese, e a suspensão nacional em IRDR, que é andamento.
+ESPECIES_BNP = {
+    "SV": ("sumulas-vinculantes", "sumula-vinculante", "Súmula vinculante", "Súmula vinculante nº {}"),
+    "RG": ("repercussao-geral", "tema", "Tema de repercussão geral", "Tema de repercussão geral nº {}"),
+    "ADI": ("controle-concentrado", "adi", "ADI", "ADI nº {}"),
+    "ADPF": ("controle-concentrado", "adpf", "ADPF", "ADPF nº {}"),
+    "ADC": ("controle-concentrado", "adc", "ADC", "ADC nº {}"),
+    "ADO": ("controle-concentrado", "ado", "ADO", "ADO nº {}"),
+    "PUIL": ("uniformizacao", "puil", "PUIL", "Tema nº {}"),
+    "IRR": ("repetitivos", "tema", "Tema repetitivo", "Tema repetitivo nº {}"),
+    "IRDR": ("irdr", "irdr", "IRDR", "IRDR nº {}"),
+    "IAC": ("assuncao-de-competencia", "iac", "IAC", "IAC nº {}"),
+    "SUM": ("sumulas", "sumula", "Súmula", "Súmula nº {}"),
+    "OJ": ("orientacoes-jurisprudenciais", "oj", "Orientação jurisprudencial", "Orientação jurisprudencial nº {}"),
+}
+ENUNCIADOS_BNP = "SV", "SUM", "OJ"  # um enunciado só, sem questão submetida nem tese firmada
+ACOES_BNP = "ADI", "ADPF", "ADC", "ADO"
+COM_ACORDAO_BNP = "IRR", "IRDR", "IAC"
+TEXTOS_BNP = "questao", "tese", "textoEmenta", "textoDecisao", "textoAtoImpugnado"
+LIMITE_DO_ACORDAO_BNP = 4000  # caracteres: o CNJ corta aí as ementas e os acórdãos
+SITUACOES_BNP = {"APROVADO": "Aprovado", "ALTERADO": "Alterado", "PUBLICACAO_SUSPENSA": "Publicação suspensa",
+                 "ADMITIDO_POSSIVEL_REVISAO_TESE": "Admitido - possível revisão de tese"}
+FORA_DE_VIGOR = re.compile("Cancelad|Revogad|Superad")
+ASPAS_DO_TJPR = str.maketrans("\u035a\u035b\u035e\u035f", "“”“”")  # as que o PDF das súmulas dele troca por acentos
+QUEBRA_HTML = re.compile(r"(?i)<br\s*/?>|</?(?:p|div|li|ul|ol|tr|table|h\d)\b[^<>]*>")
+ITEM_DE_LISTA = re.compile(r"(?:\d{1,2}|[a-z]|[ivx]{1,5}|[IVX]{1,5})\s?[).–-]")
+CONTROLE_C1 = re.compile("[\x7f-\x9f]")  # aspas e travessão do Windows-1252: no registro cru, escritos como o JSON os escapa
+SEM_TEXTO = re.compile(r"\.?|[-_*–—= ]+")  # a linha vazia, a de traços e o "." com que o TJMG preenche o campo sem texto
+FRASE_ABERTA = re.compile(r"(?i)(?:,|\b(?:[aeo]|as|os|à|ao|às|aos|ou|d[aeo]s?|em|n[ao]s?|por|para|com|que|se|sem|sob|sobre|arts?|nº|lei))\Z")
+ENDERECO = re.compile(r"(https?://[^\s<>()\"'“”]+[^\s<>()\"'“”.,;:])")
+
+
+def pedir_bnp(caminho, limite, filtro=None):
+    """A resposta do CNJ, que de vez em quando é um 502 e na tentativa seguinte vem."""
+    for tentativa in range(4):
+        limite.esperar()
+        req = urllib.request.Request(BNP + caminho, data=filtro and json.dumps({"filtro": filtro}).encode(),
+                                     headers={"Content-Type": "application/json", "Accept": "application/json"})
+        try:
+            with urllib.request.urlopen(req, timeout=90) as r:
+                return r.read()
+        except OSError as e:
+            if tentativa == 3 or getattr(e, "code", 500) < 500:
+                raise
+            time.sleep(10 * (tentativa + 1))
+
+
+def cache_bnp(nome, atualizar, pedir):
+    """O arquivo do cache ou, na falta dele e com `atualizar`, a resposta nova; a que sai fica nas capturas."""
+    caminho = os.path.join(RAIZ, "_fonte", "bnp", nome)
+    if atualizar or not os.path.exists(caminho):
+        bruto = pedir()
+        os.makedirs(os.path.dirname(caminho), exist_ok=True)
+        if os.path.exists(caminho):
+            with open(caminho, "rb") as f:
+                captura = os.path.join(RAIZ, "_fonte", "bnp-capturas", hashlib.sha256(f.read()).hexdigest() + ".json")
+            os.makedirs(os.path.dirname(captura), exist_ok=True)
+            os.replace(caminho, captura)
+        with open(caminho + ".tmp", "wb") as f:
+            f.write(bruto)
+        os.replace(caminho + ".tmp", caminho)
+    with open(caminho, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def tribunais_bnp(limite, atualizar=False):
+    """{sigla: espécies} dos tribunais que cadastram precedente que o acervo guarda; os eleitorais e militares, nenhum."""
+    dados = cache_bnp("parametros.json", atualizar, lambda: pedir_bnp("parametros", limite))
+    grupos = {g["id"]: [e for e in ESPECIES_BNP if e in g["especies"]] for g in dados["gruposEspecies"]}
+    return {o["sigla"]: grupos[o["grupoEspecies"]] for o in dados["orgaos"] if grupos[o["grupoEspecies"]]}
+
+
+def registros_bnp(limite, orgao, especies, atualizar=False):
+    """Os registros dessas espécies num tribunal."""
+    registros, pagina = {}, 1
+    while True:
+        filtro = {"buscaGeral": "", "todasPalavras": "", "quaisquerPalavras": "", "semPalavras": "", "trechoExato": "",
+                  "atualizacaoDesde": "", "atualizacaoAte": "", "cancelados": True, "ordenacao": "Text", "nr": "",
+                  "pagina": pagina, "tamanhoPagina": 50, "orgaos": [orgao], "tipos": list(especies)}
+        dados = cache_bnp(f"{orgao}-{'-'.join(especies)}/pagina-{pagina}.json".lower(), atualizar,
+                          lambda: pedir_bnp("precedentes", limite, filtro))
+        if not isinstance(dados.get("resultados"), list) or "total" not in dados:
+            raise RuntimeError("BNP sem esquema de resultados esperado")
+        for r in dados["resultados"]:
+            if r["orgao"] != orgao or r["tipo"] not in especies:
+                raise RuntimeError("BNP retornou registro fora do filtro")
+            if r["id"] in registros:
+                raise RuntimeError("BNP repetiu registro entre páginas")
+            if not str(r["nr"]).isdigit():
+                raise RuntimeError(f"BNP sem número válido em {r['id']}")
+            registros[r["id"]] = r
+        if len(registros) >= int(dados["total"]):
+            return list(registros.values())
+        if not dados["resultados"]:
+            raise RuntimeError("BNP encerrou paginação antes do total informado")
+        pagina += 1
+
+
+def decisoes_bnp(limite, registro):
+    """{"relator", "textos": [{"tipo", "texto"}]} do precedente; o cache vale enquanto o registro tem a mesma data."""
+    data = "-".join(reversed((registro.get("ultimaAtualizacao") or "sem/data").split("/")))
+    resposta = cache_bnp(f"decisoes/{registro['id']}-{data}.json", False,
+                         lambda: pedir_bnp(f"precedentes/{registro['id']}/decisoes", limite))
+    if not isinstance(resposta.get("textos"), list):
+        raise RuntimeError(f"BNP sem as decisões de {registro['id']}")
+    return resposta
+
+
+def escapar_md(texto):
+    texto = re.sub(r"[\\`*<>\[\]]", r"\\\g<0>", texto)
+    return re.sub(r"\A(\d+)([.)])(?=\s|\Z)", r"\1\\\2", re.sub(r"\A#", r"\\#", texto))
+
+
+def paragrafos_bnp(valor):
+    """O campo de texto em parágrafos Markdown, com a frase inteira onde o tribunal quebrou a linha no meio dela."""
+    texto = re.sub(r"</?[a-zA-Z][^<>]*>", "", QUEBRA_HTML.sub("\n", (valor or "").replace("\\r\\n", "\n")))
+    texto = windows1252.ler(html.unescape(texto).translate(ASPAS_DO_TJPR))
+    linhas = []
+    for linha in caracteres_invisiveis.limpar(texto).split("\n"):
+        linha = " ".join(linha.split())
+        if SEM_TEXTO.fullmatch(linha):
+            continue
+        if linhas and not ITEM_DE_LISTA.match(linha) and (linha[0].islower() or FRASE_ABERTA.search(linhas[-1])):
+            linhas[-1] = unir(linhas[-1], linha)
+        else:
+            linhas.append(linha)
+    if len(linhas) == 1 and re.fullmatch(r"(?i)n[ãa]o informad[oa]\.?", linhas[0]):
+        return ""
+    if len(linhas) == 1 and ENDERECO.fullmatch(linhas[0]):
+        return f"[Inteiro teor]({linhas[0]})"
+    return "\n\n".join("".join(f"<{p}>" if k % 2 else escapar_md(p) for k, p in enumerate(ENDERECO.split(l))) for l in linhas)
+
+
+def data_bnp(registro):
+    """"14/02/1996" como 19960214, para ordenar."""
+    m = re.match(r"(\d\d)/(\d\d)/(\d{4})", registro.get("ultimaAtualizacao") or "")
+    return int(m[3] + m[2] + m[1]) if m else 0
+
+
+def versoes_bnp(registro, documento=""):
+    """O registro de hoje e os que o documento já tem com outro texto, do mais novo para o mais velho.
+
+    A listagem só dá uma decisão de cada ação do STF, com a data dela, e um dia é a cautelar, no outro o mérito ou os
+    embargos: o documento junta todas. O `highlight` só destaca os termos da busca. O `historico` fica de fora porque
+    já veio trocado, o mesmo em todos os registros, e em parte dos tribunais repete a mesma situação dia após dia.
+    """
+    versoes, textos = [], []
+    for r in [registro, *map(json.loads, re.findall(r"```json\n(.*?)\n```", documento, re.S))]:
+        texto = [" ".join((r.get(c) or "").split()) for c in TEXTOS_BNP]
+        if texto not in textos:
+            textos.append(texto)
+            versoes.append({k: v for k, v in r.items() if k not in ("highlight", "historico")})
+    return sorted(versoes, key=data_bnp, reverse=True)
+
+
+def documento_bnp(especie, tribunal, versoes, decisoes):
+    registro, numero = versoes[0], str(versoes[0]["nr"])
+    _pasta, _prefixo, tipo, molde = ESPECIES_BNP[especie]
+    titulo = f"{molde.format(numero)} {'da' if tribunal == 'TNU' else 'do'} {tribunal}"
+    situacao = SITUACOES_BNP.get(registro.get("situacao"), registro.get("situacao") or "")
+    cab = ["---", f"titulo: {yaml_str(titulo)}", f"tribunal: {yaml_str(tribunal)}", f"tipo: {yaml_str(tipo)}",
+           f"numero: {yaml_str(numero)}", "data:"]
+    if situacao:
+        cab.append(f"situacao: {yaml_str(situacao)}")
+    if especie in ENUNCIADOS_BNP:
+        cab.append(f"revogada: {'true' if FORA_DE_VIGOR.match(situacao) else 'false'}")
+    if decisoes.get("relator"):
+        cab.append(f"relator: {yaml_str(' '.join(decisoes['relator'].split()))}")
+    cab += [f"id_bnp: {yaml_str(registro['id'])}", f"atualizacao_fonte: {yaml_str(registro.get('ultimaAtualizacao') or '')}",
+            'versao_texto: "Banco Nacional de Precedentes do CNJ"',
+            f"fonte: {yaml_str(PAGINA_BNP.format(registro['orgao'].lower(), registro['tipo'], numero))}",
+            f"baixado_em: {dt.date.today().isoformat()}", "---", "", f"# {titulo}", ""]
+    questao, tese = paragrafos_bnp(registro.get("questao")), paragrafos_bnp(registro.get("tese"))
+    if especie in ENUNCIADOS_BNP:  # o STF põe o dele no campo da questão, e os outros tribunais, no da tese
+        secoes = [("Enunciado", questao or tese)]
+    else:
+        secoes = [("Questão", questao), ("Tese", tese), ("Situação", situacao)]
+    for t in decisoes.get("textos") or []:
+        bruto = t.get("texto") or ""
+        texto = paragrafos_bnp(bruto)
+        if any(texto == outro for _nome, outro in secoes):  # a decisão, a ementa e o acórdão com o mesmo link
+            continue
+        if len(bruto) >= LIMITE_DO_ACORDAO_BNP - 10:
+            texto += "\n\n> O texto termina aqui na fonte, que o corta em 4.000 caracteres."
+        secoes.append((t["tipo"].capitalize(), texto))
+    for nome, texto in secoes:
+        if texto:
+            cab += [f"## {nome}", "", texto, ""]
+    for k, versao in enumerate(versoes):
+        nome = "Registro original do CNJ" if not k else (
+            "Outra decisão, no registro do CNJ" if especie in ACOES_BNP else "Registro anterior do CNJ")
+        registro_cru = CONTROLE_C1.sub(lambda c: f"\\u{ord(c[0]):04x}", json.dumps(versao, ensure_ascii=False, indent=2))
+        cab += [f"## {nome}", "", "```json", registro_cru, "```", ""]
+    return "\n".join(cab)
+
+
+def bnp(limite, orgao, especies, atualizar=False):
+    """Um arquivo por precedente do tribunal; o que o acervo já tem da página do próprio tribunal fica como está."""
+    tribunal = "TJDFT" if orgao == "TJDF" else re.sub(r"0(?=\d)", "", orgao)
     cont = {"ok": 0, "pulado": 0}
-    for pasta, especies in grupos:
-        pagina = 1
-        vistos = set()
-        while True:
-            filtro = {"buscaGeral": "", "todasPalavras": "", "quaisquerPalavras": "", "semPalavras": "",
-                      "trechoExato": "", "atualizacaoDesde": "", "atualizacaoAte": "", "cancelados": True,
-                      "ordenacao": "Text", "nr": "", "pagina": pagina, "tamanhoPagina": 50,
-                      "orgaos": [tribunal], "tipos": especies}
-            cache = os.path.join(RAIZ, "_fonte", "bnp", (pasta if tribunal == "STF" else tribunal.lower() + "-" + pasta) + "-todos", f"pagina-{pagina}.json")
+    for registro in registros_bnp(limite, orgao, especies, atualizar):
+        especie = registro["tipo"]
+        if especie == "SV" and orgao != "STF":  # o TRT18 cadastrou como vinculantes duas súmulas dele
+            especie = "SUM"
+        pasta, prefixo = ESPECIES_BNP[especie][:2]
+        pasta = os.path.join("outros-tribunais", "stm") if orgao == "STM" else os.path.join(tribunal.lower(), pasta)
+        destino = os.path.join(RAIZ, pasta, f"{prefixo}-{registro['nr']}.md")
+        anterior = ""
+        if os.path.exists(destino):
+            with open(destino, encoding="utf-8") as f:
+                anterior = f.read()
+        decisoes = {}
+        if especie in COM_ACORDAO_BNP or especie == "PUIL" and registro.get("possuiDecisoes"):
             try:
-                if os.path.exists(cache) and not refazer and not atualizar_indice:
-                    with open(cache, encoding="utf-8") as f:
-                        dados = json.load(f)
-                else:
-                    limite.esperar()
-                    req = urllib.request.Request(url, data=json.dumps({"filtro": filtro}).encode(),
-                                                 headers={"Content-Type": "application/json", "Accept": "application/json"})
-                    with urllib.request.urlopen(req, timeout=90) as r:
-                        bruto_resposta = r.read()
-                    dados = json.loads(bruto_resposta)
-                    if not isinstance(dados.get("resultados"), list) or "total" not in dados:
-                        raise RuntimeError("BNP sem esquema de resultados esperado")
-                    os.makedirs(os.path.dirname(cache), exist_ok=True)
-                    # O índice atualizado não pode apagar a evidência das versões
-                    # anteriores nem alterar o corpo de enunciados idênticos.
-                    capturas = os.path.join(RAIZ, "_fonte", "bnp-capturas")
-                    os.makedirs(capturas, exist_ok=True)
-                    brutos = [bruto_resposta]
-                    if os.path.exists(cache):
-                        with open(cache, "rb") as f:
-                            brutos.append(f.read())
-                    for bruto in brutos:
-                        digest = hashlib.sha256(bruto).hexdigest()
-                        captura = os.path.join(capturas, digest + ".json")
-                        if not os.path.exists(captura):
-                            with open(captura, "xb") as f:
-                                f.write(bruto)
-                    with open(os.path.join(capturas, "consultas.jsonl"), "a", encoding="utf-8") as f:
-                        f.write(json.dumps({"fonte": url, "filtro": filtro, "consultado_em": dt.datetime.now().isoformat(),
-                                           "sha256_resposta": hashlib.sha256(bruto_resposta).hexdigest(),
-                                           "total_informado": dados["total"]}, ensure_ascii=False) + "\n")
-                    with open(cache + ".tmp", "w", encoding="utf-8") as f:
-                        json.dump(dados, f, ensure_ascii=False)
-                    os.replace(cache + ".tmp", cache)
-                if not dados["resultados"]:
-                    if len(vistos) < dados["total"]:
-                        raise RuntimeError("BNP encerrou paginação antes do total informado")
-                    break
-                for registro in dados["resultados"]:
-                    if registro["orgao"] != tribunal or registro["tipo"] not in especies:
-                        raise RuntimeError("BNP retornou registro fora do filtro")
-                    if registro["id"] in vistos:
-                        raise RuntimeError("BNP repetiu registro entre páginas")
-                    vistos.add(registro["id"])
-                    numero, tipo = str(registro["nr"]), registro["tipo"]
-                    if not numero.isdigit():
-                        raise RuntimeError("BNP sem número válido")
-                    prefixo = "sumula-vinculante" if tipo == "SV" else ("tema" if tipo == "RG" else ("sumula" if tipo == "SUM" else tipo.lower()))
-                    destino = os.path.join(RAIZ, "stf", pasta, f"{prefixo}-{numero}.md") if tribunal == "STF" else (
-                        os.path.join(RAIZ, "tnu", pasta, f"{prefixo}-{numero}.md") if tribunal == "TNU" else
-                        os.path.join(RAIZ, "outros-tribunais", tribunal.lower(), f"{prefixo}-{numero}.md"))
-                    versoes_anteriores = []
-                    if os.path.exists(destino):
-                        with open(destino, encoding="utf-8") as f:
-                            anterior = f.read()
-                        versoes_anteriores = [json.loads(t) for t in re.findall(r"```json\n(.*?)\n```", anterior, re.S)]
-                        if not refazer:
-                            if registro in versoes_anteriores:
-                                cont["pulado"] += 1
-                            else:
-                                adicional = "\n## Outra versão oficial capturada pelo CNJ\n\n```json\n" + json.dumps(
-                                    registro, ensure_ascii=False, indent=2) + "\n```\n"
-                                with open(destino + ".tmp", "w", encoding="utf-8") as f:
-                                    f.write(anterior + adicional)
-                                os.replace(destino + ".tmp", destino)
-                                cont["ok"] += 1
-                            continue
-                    titulo = f"{tipos[tipo]} nº {numero} do {tribunal}"
-                    cab = ["---", f"titulo: {yaml_str(titulo)}", f"tribunal: {yaml_str(tribunal)}",
-                           f"tipo: {yaml_str(tipos[tipo])}", f"numero: {yaml_str(numero)}", "data:",
-                           f"situacao: {yaml_str(registro.get('situacao', ''))}",
-                           f"id_bnp: {yaml_str(registro['id'])}",
-                           f"atualizacao_fonte: {yaml_str(registro.get('ultimaAtualizacao', ''))}",
-                           'versao_texto: "Banco Nacional de Precedentes do CNJ"', f"fonte: {yaml_str(url)}",
-                           f"baixado_em: {dt.date.today().isoformat()}", "---", "", f"# {titulo}", ""]
-                    for campo, titulo_campo in [("questao", "Questão"), ("tese", "Tese"), ("situacao", "Situação")]:
-                        if registro.get(campo):
-                            cab.extend([f"## {titulo_campo}", "", registro[campo], ""])
-                    cab.extend(["## Registro original do CNJ", "", "```json",
-                                json.dumps(registro, ensure_ascii=False, indent=2), "```", ""])
-                    for anterior in versoes_anteriores:
-                        if anterior != registro:
-                            cab.extend(["## Outra versão oficial capturada pelo CNJ", "", "```json",
-                                        json.dumps(anterior, ensure_ascii=False, indent=2), "```", ""])
-                    os.makedirs(os.path.dirname(destino), exist_ok=True)
-                    with open(destino + ".tmp", "w", encoding="utf-8") as f:
-                        f.write("\n".join(cab))
-                    os.replace(destino + ".tmp", destino)
-                    cont["ok"] += 1
-                print(f"bnp/{tribunal.lower()}/{pasta}: {len(vistos)}/{dados['total']} registros", flush=True)
-                if len(vistos) >= dados["total"]:
-                    break
-                pagina += 1
-            except Exception as e:
-                registrar_falha(f"bnp/{tribunal.lower()}/{pasta}/pagina-{pagina}", e, url)
-                break
+                decisoes = decisoes_bnp(limite, registro)
+            except Exception as e:  # fica para a próxima rodada, sem perder o acórdão que o documento já tem
+                registrar_falha(f"bnp/{registro['id']}", e, f"{BNP}precedentes/{registro['id']}/decisoes")
+                continue
+        novo = documento_bnp(especie, tribunal, versoes_bnp(registro, anterior), decisoes)
+        coleta = re.compile("(?m)^baixado_em: .*$")
+        if anterior and ("\nid_bnp: " not in anterior or coleta.sub("", novo) == coleta.sub("", anterior)):
+            cont["pulado"] += 1
+            continue
+        os.makedirs(os.path.dirname(destino), exist_ok=True)
+        with open(destino + ".tmp", "w", encoding="utf-8") as f:
+            f.write(novo)
+        os.replace(destino + ".tmp", destino)
+        cont["ok"] += 1
+    print(f"bnp/{tribunal}:", cont, flush=True)
     return cont
 
 
@@ -698,8 +931,28 @@ def tcu_sumulas(limite, refazer=False):
     return cont
 
 
-def stj_repetitivos(limite, refazer=False):
-    """Temas do conjunto oficial CKAN; inclui a situação para distinguir teses e afetações."""
+# tipo no conjunto de dados → pasta, prefixo do arquivo, tipo e molde do título. A controvérsia ainda não é precedente, e a
+# suspensão nacional em IRDR (SIRDR) é andamento.
+PRECEDENTES_STJ = {
+    "Tema": ("repetitivos", "tema", "Tema repetitivo", "Tema repetitivo nº {} do STJ"),
+    "Relevância": ("relevancia", "tema", "Tema de relevância", "Tema de relevância nº {} do STJ"),
+    "IAC": ("assuncao-de-competencia", "iac", "IAC", "IAC nº {} do STJ"),
+    "PUIL": ("uniformizacao", "puil", "PUIL", "PUIL nº {} do STJ"),
+}
+SEM_TESE_STJ = "Controvérsia", "SIRDR"
+PRIMEIRO_TEMA_DE_RELEVANCIA = 1475
+
+
+def tipo_do_precedente_stj(linha):
+    """O tipo do registro. O regime da relevância da questão federal (Lei 15.484/2026), que segue a numeração dos temas
+    repetitivos a partir do 1475, veio sem tipo na fonte, e com ele dois temas repetitivos julgados na mesma época."""
+    if linha["tipoPrecedente"]:
+        return linha["tipoPrecedente"]
+    return "Relevância" if int(linha["numeroPrecedente"]) >= PRIMEIRO_TEMA_DE_RELEVANCIA else "Tema"
+
+
+def stj_precedentes(limite, refazer=False):
+    """Temas, IACs e PUILs do conjunto oficial CKAN; inclui a situação para distinguir teses e afetações."""
     catalogo = "https://dadosabertos.web.stj.jus.br/api/3/action/package_show?id=precedentes-qualificados"
     cache = os.path.join(RAIZ, "_fonte", "stj", "Temas.csv")
     meta = cache + ".json"
@@ -707,7 +960,8 @@ def stj_repetitivos(limite, refazer=False):
         limite.esperar()
         with urllib.request.urlopen(catalogo, timeout=90) as r:
             pacote = json.load(r)
-        recurso = next(r for r in pacote["result"]["resources"] if r["name"].lower() == "temas.csv")
+        # o conjunto guarda versões antigas com o mesmo nome
+        recurso = max((r for r in pacote["result"]["resources"] if r["name"].lower() == "temas.csv"), key=lambda r: r["last_modified"] or "")
         limite.esperar()
         with urllib.request.urlopen(recurso["url"], timeout=120) as r:
             dados = r.read()
@@ -726,60 +980,99 @@ def stj_repetitivos(limite, refazer=False):
     cont = {"ok": 0, "pulado": 0}
     grupos = {}
     for linha in linhas:
-        if linha["tipoPrecedente"] == "Tema":
-            grupos.setdefault(linha["numeroPrecedente"], []).append(linha)
-    for numero, historico in grupos.items():
-        historico.sort(key=lambda r: (r["dataJulgamento"], int(r["sequencialPrecedente"])), reverse=True)
-        linha = historico[0]
-        numero = linha["numeroPrecedente"]
-        if not numero.isdigit():
-            raise RuntimeError("Tema sem número válido")
-        destino = os.path.join(RAIZ, "stj", "repetitivos", f"tema-{numero}.md")
-        if os.path.exists(destino) and not refazer:
-            cont["pulado"] += 1
+        tipo = tipo_do_precedente_stj(linha)
+        if tipo in SEM_TESE_STJ:
             continue
-        titulo = f"Tema repetitivo nº {numero} do STJ"
-        cab = ["---", f"titulo: {yaml_str(titulo)}", 'tribunal: "STJ"',
-               'tipo: "Tema repetitivo"', f"numero: {yaml_str(numero)}",
+        if tipo not in PRECEDENTES_STJ or not linha["numeroPrecedente"].isdigit():
+            raise RuntimeError(f"precedente do STJ de tipo novo ou sem número: {tipo} {linha['numeroPrecedente']}")
+        grupos.setdefault((tipo, linha["numeroPrecedente"]), []).append(linha)
+    for (especie, numero), registros in grupos.items():
+        pasta, prefixo, tipo, molde = PRECEDENTES_STJ[especie]
+        destino = os.path.join(RAIZ, "stj", pasta, f"{prefixo}-{numero}.md")
+        linha, titulo = registros[0], molde.format(numero)
+        cab = ["---", f"titulo: {yaml_str(titulo)}", 'tribunal: "STJ"', f"tipo: {yaml_str(tipo)}", f"numero: {yaml_str(numero)}",
                f"data: {linha['dataJulgamento']}", f"situacao: {yaml_str(linha['situacao'])}",
                f"sequencial_precedente: {yaml_str(linha['sequencialPrecedente'])}",
                'versao_texto: "dados abertos do tribunal"', f"fonte: {yaml_str(recurso['url'])}",
                f"fonte_atualizada_em: {yaml_str(recurso['last_modified'])}",
                f"baixado_em: {dt.date.today().isoformat()}", "---", "", f"# {titulo}", ""]
-        # Todos os campos não vazios são preservados; nenhuma data de afetação vira julgamento.
-        for registro in historico:
-            cab.extend(["## Registro " + registro["sequencialPrecedente"], ""])
+        # Todos os campos não vazios são preservados; nenhuma data de afetação vira julgamento. O precedente ligado a mais
+        # de um tema do STF vem numa linha para cada, e delas só entra o que muda.
+        cab.extend(["## Registro " + linha["sequencialPrecedente"], ""])
+        escritos = set()
+        for registro in registros:
+            if registro["sequencialPrecedente"] != linha["sequencialPrecedente"]:
+                raise RuntimeError(f"dois registros do STJ com o mesmo número: {titulo}")
             for campo, valor in registro.items():
-                if valor:
-                    cab.extend([f"### {campo}", "", valor.strip(), ""])
+                valor = valor.replace("\r\n", "\n").strip()
+                if valor and (campo, valor) not in escritos:
+                    escritos.add((campo, valor))
+                    cab.extend([f"### {campo}", "", valor, ""])
+        novo = "\n".join(cab)
+        coleta = re.compile("(?m)^(?:baixado_em|fonte|fonte_atualizada_em): .*$")
+        if os.path.exists(destino):
+            with open(destino, encoding="utf-8") as f:
+                if coleta.sub("", f.read()) == coleta.sub("", novo):
+                    cont["pulado"] += 1
+                    continue
         os.makedirs(os.path.dirname(destino), exist_ok=True)
         with open(destino + ".tmp", "w", encoding="utf-8") as f:
-            f.write("\n".join(cab))
+            f.write(novo)
         os.replace(destino + ".tmp", destino)
         cont["ok"] += 1
-    print("stj/repetitivos:", cont, flush=True)
+    print("stj/precedentes:", cont, flush=True)
+    return cont
+
+
+def sumulas_do_caderno(limite, tribunal, pasta, prefixo, url, analisar, tipo, molde, refazer=False, atualizar=False):
+    pdf = os.path.join(RAIZ, "_fonte", tribunal, os.path.basename(url.split("?")[0]))
+    baixar_pdf(url, pdf, limite)
+    # o mesmo número aparece mais de uma vez no caderno — no sumário por assunto e no corpo.
+    # Fica o bloco mais longo, que é sempre o do enunciado de verdade; os outros são remissões.
+    melhor = {}
+    for numero, bloco in analisar(texto_do_pdf(pdf)):
+        if len(bloco) > len(melhor.get(numero, "")):
+            melhor[numero] = bloco
+    # o banco do CNJ é mais novo que o caderno: tem as súmulas aprovadas e as canceladas depois dele
+    cnj = {str(r["nr"]): r for r in registros_bnp(limite, tribunal.upper(), ("SUM",), atualizar)}
+    cont = {"ok": 0, "pulado": 0}
+    for numero in sorted({*melhor, *cnj}, key=int):
+        md = os.path.join(RAIZ, tribunal, pasta, f"{prefixo}-{numero}.md")
+        if os.path.exists(md) and not refazer:
+            cont["pulado"] += 1
+            continue
+        if numero in melhor:
+            documento = documento_do_caderno(tribunal, numero, tipo, molde.format(numero), url, limpar(melhor[numero]), cnj.get(numero))
+        else:
+            documento = documento_bnp("SUM", tribunal.upper(), versoes_bnp(cnj[numero]), {})
+        os.makedirs(os.path.dirname(md), exist_ok=True)
+        with open(md + ".tmp", "w", encoding="utf-8") as f:
+            f.write(documento)
+        os.replace(md + ".tmp", md)
+        cont["ok"] += 1
+    print(f"{tribunal}/{pasta}:", cont, flush=True)
     return cont
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--refazer", action="store_true")
-    ap.add_argument("--atualizar-indice", action="store_true", help="atualiza páginas BNP, preserva capturas e acrescenta somente registros/versões novos")
+    ap.add_argument("--atualizar-indice", action="store_true", help="pede de novo ao CNJ as listagens do BNP e grava só o que mudou")
     ap.add_argument("--rps", type=float, default=1)
-    ap.add_argument("--somente", choices=["cadernos", "stj-repetitivos", "tcu-sumulas", "stm-sumulas", "tnu-sumulas", "regimentos", "tst-livro", "bnp-stf", "bnp-outros"], help="limita a coleta à fonte indicada")
+    ap.add_argument("--somente", choices=["cadernos", "stj-precedentes", "tcu-sumulas", "stm-sumulas", "tnu-sumulas", "regimentos", "tst-livro", "bnp-stf", "bnp-outros"], help="limita a coleta à fonte indicada")
     a = ap.parse_args()
     if not 0 < a.rps <= 4:
         ap.error("--rps deve ser maior que zero e no máximo 4")
-    limite = Limitador(a.rps)
+    limite, atualizar = Limitador(a.rps), a.refazer or a.atualizar_indice
     cont = {"ok": 0, "pulado": 0}
 
-    if a.somente in (None, "stj-repetitivos"):
+    if a.somente in (None, "stj-precedentes"):
         try:
-            resultado = stj_repetitivos(limite, a.refazer)
+            resultado = stj_precedentes(limite, a.refazer)
             for chave in cont:
                 cont[chave] += resultado[chave]
         except Exception as e:
-            registrar_falha("stj/repetitivos", e)
+            registrar_falha("stj/precedentes", e)
     if a.somente in (None, "tcu-sumulas"):
         try:
             resultado = tcu_sumulas(limite, a.refazer)
@@ -815,54 +1108,29 @@ def main():
         resultado = regimentos(limite, a.refazer)
         for chave in cont:
             cont[chave] += resultado[chave]
-    if a.somente in (None, "bnp-stf"):
-        resultado = bnp_stf(limite, a.refazer, atualizar_indice=a.atualizar_indice)
-        for chave in cont:
-            cont[chave] += resultado[chave]
-    if a.somente in (None, "bnp-outros"):
-        for tribunal in ("TNU", "TSE", "STM"):
-            resultado = bnp_stf(limite, a.refazer, tribunal, atualizar_indice=a.atualizar_indice)
+    if a.somente in (None, "bnp-stf", "bnp-outros"):
+        try:
+            tribunais = tribunais_bnp(limite, atualizar)
+        except Exception as e:
+            registrar_falha("bnp", e, BNP)
+            tribunais = {}
+        for orgao, especies in tribunais.items():
+            # as súmulas do STF e do STJ saem dos cadernos deles, e os temas e incidentes do STJ, dos dados abertos
+            if orgao == "STJ" or a.somente == ("bnp-outros" if orgao == "STF" else "bnp-stf"):
+                continue
+            try:
+                resultado = bnp(limite, orgao, [e for e in especies if (orgao, e) != ("STF", "SUM")], atualizar)
+                for chave in cont:
+                    cont[chave] += resultado[chave]
+            except Exception as e:
+                registrar_falha(f"bnp/{orgao}", e, BNP)
+    for caderno in CADERNOS if a.somente in (None, "cadernos") else []:
+        try:
+            resultado = sumulas_do_caderno(limite, *caderno, a.refazer, atualizar)
             for chave in cont:
                 cont[chave] += resultado[chave]
-    for tribunal, pasta, prefixo, url, analisar, tipo, molde in CADERNOS if a.somente in (None, "cadernos") else []:
-        pdf = os.path.join(RAIZ, "_fonte", tribunal, os.path.basename(url.split("?")[0]))
-        try:
-            baixar_pdf(url, pdf, limite)
         except Exception as e:
-            registrar_falha(f"{tribunal}/{pasta}", e, url)
-            continue
-        texto = texto_do_pdf(pdf)
-
-        # o mesmo número aparece mais de uma vez no caderno — no sumário por assunto e no corpo.
-        # Fica o bloco mais longo, que é sempre o do enunciado de verdade; os outros são remissões.
-        melhor = {}
-        for numero, bloco in analisar(texto):
-            if len(bloco) > len(melhor.get(numero, "")):
-                melhor[numero] = bloco
-
-        n_ok = n_pulado = 0
-        for numero, bloco in sorted(melhor.items(), key=lambda x: (len(x[0]), x[0])):
-            slug = f"{prefixo}-{numero.lower()}"
-            md = os.path.join(RAIZ, tribunal, pasta, slug + ".md")
-            if os.path.exists(md) and not a.refazer:
-                n_pulado += 1
-                continue
-            corpo = limpar(bloco)
-            titulo = molde.format(numero)
-            data = data_do_enunciado(corpo)
-            cab = ["---", f"titulo: {yaml_str(titulo)}", f"tribunal: {yaml_str(tribunal.upper())}",
-                   f"tipo: {yaml_str(tipo)}", f"numero: {yaml_str(numero)}", f"data: {data}",
-                   f"revogada: {'true' if cancelada_no_caderno(corpo, tribunal, numero) else 'false'}", 'versao_texto: "caderno consolidado do tribunal"',
-                   f"fonte: {yaml_str(url)}", f"baixado_em: {dt.date.today().isoformat()}", "---", ""]
-            os.makedirs(os.path.dirname(md), exist_ok=True)
-            tmp = md + ".tmp"
-            with open(tmp, "w", encoding="utf-8") as f:
-                f.write("\n".join(cab) + f"# {titulo}\n\n" + corpo + "\n")
-            os.replace(tmp, md)
-            n_ok += 1
-        cont["ok"] += n_ok
-        cont["pulado"] += n_pulado
-        print(f"{tribunal}/{pasta}: {n_ok} gravados, {n_pulado} já existiam", flush=True)
+            registrar_falha(f"{caderno[0]}/{caderno[1]}", e, caderno[3])
     cont["erro"] = FALHAS
     print("FIM PARCIAL" if FALHAS else "FIM", cont, flush=True)
     return 1 if FALHAS else 0

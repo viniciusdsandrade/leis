@@ -1,18 +1,18 @@
 ---
-titulo: "PUIL nº 63 do TNU"
+titulo: "Tema nº 63 da TNU"
 tribunal: "TNU"
 tipo: "PUIL"
 numero: "63"
 data:
 situacao: "Transitado em julgado"
 id_bnp: "tnu-puil-63"
-atualizacao_fonte: "14/10/2026"
+atualizacao_fonte: "20/12/2026"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=tnu&tipo=PUIL&nr=63"
+baixado_em: 2026-12-21
 ---
 
-# PUIL nº 63 do TNU
+# Tema nº 63 da TNU
 
 ## Questão
 
@@ -20,36 +20,20 @@ Saber se é necessário recolhimento de contribuições previdenciárias para o 
 
 ## Tese
 
-O tempo de serviço rural posterior à Lei n. 8.213/91, para efeitos de carência, demanda o recolhimento de contribuições previdenciárias.<br>
+O tempo de serviço rural posterior à Lei n. 8.213/91, para efeitos de carência, demanda o recolhimento de contribuições previdenciárias.
 
 ## Situação
 
 Transitado em julgado
 
+## Ementa de mérito
+
+[Inteiro teor](https://www2.jf.jus.br/phpdoc/virtus/uploads/X1BUiryn.pdf)
+
 ## Registro original do CNJ
 
 ```json
 {
-  "highlight": {
-    "tese": "O tempo de serviço rural posterior à Lei n. 8.213/91, para efeitos de carência, demanda o recolhimento de contribuições previdenciárias.<br>",
-    "tese_snippet": "O tempo de serviço rural posterior à Lei n. 8.213/91, para efeitos de carência, demanda o recolhimento de contribuições previdenciárias. "
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "tnu-puil-63",
   "nr": 63,
   "orgao": "TNU",
@@ -58,42 +42,6 @@ Transitado em julgado
   "situacao": "Transitado em julgado",
   "tese": "O tempo de serviço rural posterior à Lei n. 8.213/91, para efeitos de carência, demanda o recolhimento de contribuições previdenciárias.<br>",
   "tipo": "PUIL",
-  "ultimaAtualizacao": "14/10/2026"
-}
-```
-
-## Outra versão oficial capturada pelo CNJ
-
-```json
-{
-  "highlight": {
-    "tese": "O tempo de serviço rural posterior à Lei n. 8.213/91, para efeitos de carência, demanda o recolhimento de contribuições previdenciárias.<br>",
-    "tese_snippet": "O tempo de serviço rural posterior à Lei n. 8.213/91, para efeitos de carência, demanda o recolhimento de contribuições previdenciárias. "
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
-  "id": "tnu-puil-63",
-  "nr": 63,
-  "orgao": "TNU",
-  "possuiDecisoes": true,
-  "questao": "Saber se é necessário recolhimento de contribuições previdenciárias para o tempo rural posterior à Lei n. 8.213/91.",
-  "situacao": "Transitado em julgado",
-  "tese": "O tempo de serviço rural posterior à Lei n. 8.213/91, para efeitos de carência, demanda o recolhimento de contribuições previdenciárias.<br>",
-  "tipo": "PUIL",
-  "ultimaAtualizacao": "19/10/2026"
+  "ultimaAtualizacao": "20/12/2026"
 }
 ```

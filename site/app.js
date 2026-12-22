@@ -496,7 +496,10 @@
   }
 
   // "Leis ordinárias de 1990", e não só "1990"
-  function tituloDaPasta(no) { return ehAno(no) && no.pai && no.pai.pai ? rotulo(no.pai) + ' de ' + no.n : rotulo(no); }
+  function tituloDaPasta(no) {
+    if (no.pai && no.pai.caminho === 'jurisprudencia' && nomeDoTribunal(rotulo(no))) return nomeDoTribunal(rotulo(no)) + ' (' + rotulo(no) + ')';
+    return ehAno(no) && no.pai && no.pai.pai ? rotulo(no.pai) + ' de ' + no.n : rotulo(no);
+  }
 
   // ---------------------------------------------------------------- histórico, rolagem e foco
   //
@@ -870,7 +873,7 @@
     estaduais: 'Constituições e legislação das 27 unidades da federação.',
     municipais: 'Leis orgânicas, leis, decretos e resoluções municipais.',
     reguladores: 'Atos de agências, conselhos e ministérios: CONTRAN, ANVISA, Receita, Banco Central…',
-    jurisprudencia: 'Súmulas, repercussão geral, recursos repetitivos e controle concentrado.',
+    jurisprudencia: 'Súmulas, repercussão geral, recursos repetitivos, incidentes de demandas repetitivas e controle concentrado, dos tribunais superiores, regionais e estaduais.',
     tratados: 'Tratados internacionais internalizados.'
   };
   var AREAS = ['federal', 'estaduais', 'municipais', 'reguladores', 'jurisprudencia', 'tratados'];
@@ -1066,8 +1069,11 @@
   var TIPOS = ['constituicao', 'constituicoes-historicas', 'emendas-constitucionais', 'leis-constitucionais', 'lei-organica', 'emendas-lei-organica',
     'leis-complementares', 'leis-ordinarias', 'leis-delegadas', 'leis-promulgadas', 'medidas-provisorias', 'decretos-lei', 'decretos-lei-complementares',
     'decretos-legislativos', 'decretos', 'decretos-nao-numerados', 'resolucoes', 'resolucoes-senado', 'resolucoes-camara', 'resolucoes-congresso',
-    'codigos', 'codigo-tributario', 'plano-diretor', 'stf', 'stj', 'tst', 'tnu', 'trf4', 'outros-tribunais', 'sumulas-vinculantes', 'sumulas',
-    'repercussao-geral', 'repetitivos', 'controle-concentrado', 'orientacoes-jurisprudenciais', 'uniformizacao', 'regulamentos', 'regimentos'];
+    'codigos', 'codigo-tributario', 'plano-diretor', 'stf', 'stj', 'tst', 'outros-tribunais', 'tnu', 'sumulas-vinculantes', 'sumulas',
+    'repercussao-geral', 'relevancia', 'repetitivos', 'irdr', 'assuncao-de-competencia', 'controle-concentrado', 'orientacoes-jurisprudenciais',
+    'uniformizacao', 'regulamentos', 'regimentos'];
+  // na jurisprudência, os tribunais de cada ramo; o que não está em nenhum fica no primeiro grupo
+  var RAMOS = [['Tribunais superiores', null], ['Justiça Federal', /^(?:tnu|trf\d+)$/], ['Justiça dos estados e do Distrito Federal', /^tj/], ['Justiça do Trabalho', /^trt\d+$/]];
 
   function ordemDasPastas(a, b) {
     var x = TIPOS.indexOf(a.n), y = TIPOS.indexOf(b.n);
@@ -1117,20 +1123,31 @@
     });
   }
 
+  function ramoDoTribunal(no) {
+    for (var k = 1; k < RAMOS.length; k++) if (RAMOS[k][1].test(no.n)) return k;
+    return 0;
+  }
+
   function blocoSubpastas(no) {
-    var anos = [], outras = [], blocos = [];
+    var anos = [], outras = [], blocos = [], tribunais = no.caminho === 'jurisprudencia';
     no.s.forEach(function (f) { (ehAno(f) ? anos : outras).push(f); });
     if (outras.length) {
       outras.sort(ordemDasPastas);
       var titulo = tituloDasSubpastas(no);
       var itens = outras.map(function (f) {
+        var nome = tribunais && nomeDoTribunal(f.n.toUpperCase());
         return el('li', null, el('a', { class: 'subpasta', href: '#/p/' + codificar(f.caminho) },
-          el('span', null, rotulo(f)), el('span', { class: 'num' }, numeroBR(f.t), el('span', { class: 'visualmente-oculto' }, f.t === 1 ? ' norma' : ' normas'))));
+          el('span', null, rotulo(f), nome ? el('small', null, nome.replace(/^Tribunal Regional .* da /, '') + jurisdicaoDaRegiao(f.n.toUpperCase())) : null),
+          el('span', { class: 'num' }, numeroBR(f.t), el('span', { class: 'visualmente-oculto' }, f.t === 1 ? ' norma' : ' normas'))));
       });
+      var grupos = (tribunais ? RAMOS : [['']]).map(function (r, k) {
+        var ul = el('ul', { class: 'subpastas' + (tribunais ? ' tribunais' : '') }, itens.filter(function (li, i) { return !tribunais || ramoDoTribunal(outras[i]) === k; }));
+        return el('div', null, r[0] ? el('h3', { class: 'decada' }, r[0]) : null, ul);
+      }).filter(function (g) { return g.lastChild.firstChild; });
       var cabeca = el('div', { class: 'bloco-cabeca' }, el('h2', null, titulo));
       var nenhuma = el('p', { class: 'vazio', hidden: true }, 'Nenhuma pasta com esse nome.');
       if (outras.length > 15) {
-        var chaves = outras.map(function (f) { return semPontuacao(rotulo(f) + ' ' + f.n); });
+        var chaves = outras.map(function (f, k) { return semPontuacao(f.n + ' ' + itens[k].querySelector('span').textContent); });
         var campo = el('input', { id: 'filtro-pastas', type: 'search', placeholder: 'Filtrar por nome', autocomplete: 'off', spellcheck: 'false' });
         var tempo = 0;
         campo.addEventListener('input', function () {
@@ -1140,6 +1157,7 @@
             li.hidden = !passa;
             if (passa) visiveis++;
           });
+          grupos.forEach(function (g) { g.hidden = !g.querySelector('li:not([hidden])'); });
           nenhuma.hidden = visiveis > 0;
           clearTimeout(tempo);
           tempo = setTimeout(function () { anunciar(plural(visiveis, 'pasta', 'pastas') + (palavras.length ? ' de ' + outras.length : '')); }, 500);
@@ -1148,7 +1166,7 @@
         cabeca.appendChild(el('div', { class: 'campo' }, icone('lupa'),
           el('label', { class: 'visualmente-oculto', for: 'filtro-pastas' }, 'Filtrar ' + titulo.toLowerCase() + ' por nome'), campo));
       }
-      blocos.push(el('section', { class: 'bloco' }, cabeca, el('ul', { class: 'subpastas' }, itens), nenhuma));
+      blocos.push(el('section', { class: 'bloco' }, cabeca, grupos, nenhuma));
     }
     if (anos.length) {
       anos.sort(function (a, b) { return Number(b.n) - Number(a.n); });
@@ -1184,6 +1202,26 @@
   ];
 
   function numeroDe(doc) { var m = /\d[\d.]*/.exec(doc[4] || doc[1] || ''); return m ? Number(m[0].replace(/\./g, '')) : Infinity; }
+
+  // A norma anterior e a seguinte da pasta, pelo número: a ordem do catálogo é a do nome do arquivo (1, 10, 100, 2).
+  // A norma sem número próprio fica depois das numeradas, na ordem do arquivo, que é a da data. A pasta de um tribunal
+  // junta classes diferentes (ADI, ADC, ADPF), cada uma com a sua numeração: a vizinha é a da mesma classe.
+  function vizinhasPeloNumero(docs, indice, porClasse) {
+    function classe(doc) { return /^\D*/.exec(doc[0])[0]; }
+    function numero(doc) {
+      var m = /\d[\d.]*/.exec(doc[4] || '');
+      return m ? Number(m[0].replace(/\./g, '')) : Infinity;
+    }
+    var minha = numero(docs[indice]), anterior = -1, seguinte = -1, na = 0, ns = 0;
+    docs.forEach(function (doc, k) {
+      if (k === indice || (porClasse && classe(doc) !== classe(docs[indice]))) return;
+      var n = numero(doc);
+      if (n < minha || (n === minha && k < indice)) {
+        if (anterior < 0 || n >= na) { anterior = k; na = n; }
+      } else if (seguinte < 0 || n < ns) { seguinte = k; ns = n; }
+    });
+    return [docs[anterior] || null, docs[seguinte] || null];
+  }
 
   function comparador(ordem) {
     if (ordem === 'titulo') return function (a, b) { return colacao.compare(a.doc[1], b.doc[1]); };
@@ -1378,8 +1416,25 @@
   };
   var TRIBUNAIS = {
     STF: 'Supremo Tribunal Federal', STJ: 'Superior Tribunal de Justiça', TST: 'Tribunal Superior do Trabalho', STM: 'Superior Tribunal Militar',
-    TNU: 'Turma Nacional de Uniformização', TRF4: 'Tribunal Regional Federal da 4ª Região', TCU: 'Tribunal de Contas da União'
+    TNU: 'Turma Nacional de Uniformização', TCU: 'Tribunal de Contas da União', TJDFT: 'Tribunal de Justiça do Distrito Federal e dos Territórios'
   };
+  // os estados de cada tribunal regional, na ordem do número dele
+  var REGIOES = {
+    TRF: ['AC, AM, AP, BA, DF, GO, MA, MT, PA, PI, RO, RR e TO', 'ES e RJ', 'MS e SP', 'PR, RS e SC', 'AL, CE, PB, PE, RN e SE', 'MG'],
+    TRT: ['RJ', 'SP, capital e litoral', 'MG', 'RS', 'BA', 'PE', 'CE', 'AP e PA', 'PR', 'DF e TO', 'AM e RR', 'SC', 'PB', 'AC e RO', 'SP, interior', 'MA', 'ES',
+      'GO', 'AL', 'SE', 'RN', 'PI', 'MT', 'MS']
+  };
+
+  function nomeDoTribunal(sigla) {
+    var regiao = /^(TRF|TRT)(\d+)$/.exec(sigla), uf = /^TJ([A-Z]{2})$/.exec(sigla);
+    if (regiao) return 'Tribunal Regional ' + (regiao[1] === 'TRF' ? 'Federal' : 'do Trabalho') + ' da ' + regiao[2] + 'ª Região';
+    return uf && DO_ESTADO[uf[1]] ? 'Tribunal de Justiça ' + doEstado(uf[1]) : TRIBUNAIS[sigla] || '';
+  }
+
+  function jurisdicaoDaRegiao(sigla) {
+    var m = /^(TRF|TRT)(\d+)$/.exec(sigla), estados = m && REGIOES[m[1]][m[2] - 1];
+    return estados ? ' (' + estados + ')' : '';
+  }
 
   function valorYaml(bruto) {
     var v = bruto.trim();
@@ -1486,7 +1541,7 @@
     else if (p[0] === 'estaduais' && UFS[p[1]]) autor = UFS[p[1]].toUpperCase() + (p[1] === 'SP' || p[1] === 'RJ' ? ' (Estado)' : '');
     else if (p[0] === 'municipais' && c.municipio) autor = String(c.municipio).toUpperCase() + ' (' + (c.uf || p[1]) + ')';
     else if (p[0] === 'reguladores') autor = 'BRASIL' + (c.orgao ? '. ' + String(c.orgao).split('/').map(function (x) { return x.trim(); }).join('. ') : '');
-    else if (p[0] === 'jurisprudencia') autor = 'BRASIL' + (c.tribunal ? '. ' + (TRIBUNAIS[String(c.tribunal).toUpperCase()] || c.tribunal) : '');
+    else if (p[0] === 'jurisprudencia') autor = 'BRASIL' + (c.tribunal ? '. ' + (nomeDoTribunal(String(c.tribunal).toUpperCase()) || c.tribunal) : '');
     var epigrafe = titulo.replace(/,?\s+de\s+(\d{1,2})\/(\d{1,2})\/(\d{4})\s*$/i, function (tudo, d, m, a) {
       var mes = MESES_POR_EXTENSO[Number(m) - 1];
       return mes ? ', de ' + (Number(d) === 1 ? '1º' : Number(d)) + ' de ' + mes + ' de ' + a : tudo;
@@ -1508,9 +1563,15 @@
 
   // "5", "5º", "art. 5º-A", "5a" ou "1.040" -> "5", "5", "5-a", "5-a", "1040"
   function idDoArtigo(valor) {
-    var v = String(valor || '').toLowerCase().replace(/^\s*art(?:igo)?\.?\s*/, '').trim();
+    var v = String(valor || '').toLowerCase(), ato = /\badct\b/.test(v) ? 'adct-' : '';  // "97 do ADCT", "ADCT 97"
+    v = v.replace(/[\s,-]*(?:d[oe]\s+)?\badct\b[\s,-]*/, '').replace(/^\s*art(?:igo)?\.?\s*/, '').trim();
     var m = /^(\d{1,3}(?:\.\d{3})+|\d+)\s*(?:[º°]|o\b)?\.?\s*(?:[-–]?\s*([a-z]))?$/.exec(v);
-    return m ? String(Number(m[1].replace(/\./g, ''))) + (m[2] ? '-' + m[2] : '') : null;
+    return m ? ato + Number(m[1].replace(/\./g, '')) + (m[2] ? '-' + m[2] : '') : null;
+  }
+
+  // "adct-107-a" -> "107-A do ADCT"
+  function nomeDoArtigo(id) {
+    return String(id).replace(/^adct-/i, '').toUpperCase() + (/^adct-/i.test(id) ? ' do ADCT' : '');
   }
 
   function montarDocumento(ctx, texto, dados) {
@@ -1579,7 +1640,7 @@
     var grade = el('div', { class: 'doc-grade sem-lateral' }, textoEl);
     var vizinhas = null;
     if (dados && indice >= 0) {
-      var ant = dados.docs[indice - 1], prox = dados.docs[indice + 1];
+      var aoLado = vizinhasPeloNumero(dados.docs, indice, /^jurisprudencia\//.test(ctx.pasta)), ant = aoLado[0], prox = aoLado[1];
       if (ant || prox) {
         vizinhas = el('nav', { class: 'vizinhas', 'aria-label': 'Outras normas desta pasta' },
           ant ? el('a', { class: 'vizinha', rel: 'prev', href: '#/d/' + codificar(caminhoDe(ctx.pasta, ant[0] + '.md')) },
@@ -1605,7 +1666,7 @@
       textoEl.querySelectorAll('.alvo').forEach(function (e) { e.classList.remove('alvo'); });
       if (art) {
         alvo = acharArtigo(idDoArtigo(art) || String(art).toLowerCase().replace(/[^0-9a-z]+/g, '-').replace(/^-+|-+$/g, ''));
-        if (!alvo) { recado('Este texto não tem o art. ' + art + '.', true); return; }
+        if (!alvo) { recado('Este texto não tem o art. ' + nomeDoArtigo(art) + '.', true); return; }
         alvo.classList.add('alvo');
       } else if (sec) {
         alvo = document.getElementById(sec);
@@ -1905,13 +1966,19 @@
     return { artigos: artigos, notas: notas, secoes: secoes(raiz) };
   }
 
-  // id "art-N" (ou "art-N-a") em cada artigo e, no rótulo "Art. N", o link direto para ele
+  // id "art-N" (ou "art-N-a") em cada artigo e, no rótulo "Art. N", o link direto para ele. Os artigos do
+  // ato das disposições transitórias de uma constituição recomeçam do 1: o id deles é "art-adct-N".
+  var TITULO_DO_ADCT = /^\s*ato das disposi[çc][õo]es (?:constitucionais )?(?:gerais e )?transit[óo]rias\s*$/i;
+
   function ancorarArtigos(raiz, caminho) {
-    var usados = new Set();
+    var usados = new Set(), ato = '';
     raiz.querySelectorAll('p, li, td, h1, h2, h3, h4, h5, h6').forEach(function (e) {
-      var m = ARTIGO.exec(e.textContent.slice(0, 40));
-      if (!m) return;
-      var id = 'art-' + Number(m[1].replace(/\./g, '')) + (m[2] ? '-' + m[2].toLowerCase() : '');
+      var inicio = e.textContent.slice(0, 80), m = ARTIGO.exec(inicio.slice(0, 40));
+      if (!m) {
+        if (usados.has('art-1') && TITULO_DO_ADCT.test(inicio)) ato = 'adct-';
+        return;
+      }
+      var id = 'art-' + ato + Number(m[1].replace(/\./g, '')) + (m[2] ? '-' + m[2].toLowerCase() : '');
       if (usados.has(id)) return;
       usados.add(id);
       e.id = id;
@@ -2276,13 +2343,13 @@
   // e os que são um dado só, que ficam juntos numa lista
   var DADOS_DO_REGISTRO = {
     situacao: 'Situação', orgaoJulgador: 'Órgão julgador', dataPrimeiraAfetacao: 'Primeira afetação', dataJulgamento: 'Julgamento',
-    dataPublicacaoAcordao: 'Publicação do acórdão', dataAudienciaPublica: 'Audiência pública', numeroRepercussaoGeralSTF: 'Repercussão geral no STF',
+    dataPublicacaoAcordao: 'Publicação do acórdão', dataAudienciaPublica: 'Audiência pública',
     sumulaOriginada: 'Súmula originada', referenciaSumular: 'Súmula relacionada', Assuntos: 'Assuntos',
     AREA: 'Área', TEMA: 'Tema', SUBTEMA: 'Subtema', COLEGIADO: 'Colegiado', DATASESSAOFORMATADA: 'Sessão', NUMAPROVACAO: 'Aprovação',
     AUTORTESE: 'Autor da tese', TIPOPROCESSO: 'Tipo de processo', VIGENTE: 'Vigente', PUBLICACAO: 'Publicação', REFERENCIALEGAL: 'Referência legal', INDEXACAO: 'Indexação'
   };
   // repetem o título, a lista ou o número interno do banco de dados
-  var CAMPOS_REPETIDOS = ['sequencialPrecedente', 'tipoPrecedente', 'numeroPrecedente', 'audienciaPublica', 'descricaoRepercussaoGeral', 'KEY', 'NUMERO',
+  var CAMPOS_REPETIDOS = ['sequencialPrecedente', 'tipoPrecedente', 'numeroPrecedente', 'audienciaPublica', 'temasDoSTF', 'KEY', 'NUMERO',
     'APROVACAO', 'ANOAPROVACAO', 'FUNCAOAUTORTESE', 'INDEXADORESCONSOLIDADOS'];
   var ORGAOS_DO_STJ = { CE: 'Corte Especial', S1: 'Primeira Seção', S2: 'Segunda Seção', S3: 'Terceira Seção' };
 
@@ -2301,6 +2368,7 @@
     if (!secoes[0].texto.trim()) secoes.shift();
     if (secoes.some(function (s) { return s.registro; })) return registroDoCNJ(secoes);
     if (secoes.some(function (s) { return /^Registro\s/.test(s.titulo); })) return registroDeCampos(secoes);
+    if (secoes.some(function (s) { return s.titulo === 'Data da decisão' || s.titulo === 'Data de aprovação'; })) return verbeteDoCaderno(secoes);
     return corpo;
   }
 
@@ -2373,8 +2441,13 @@
     var saida = [], registros = [];
     secoes.forEach(function (s) {
       if (/^Registro\s/.test(s.titulo)) registros.push({ titulo: s.titulo, campos: {} });
-      else if (registros.length && s.nivel > 2) registros[registros.length - 1].campos[s.titulo] = s.texto.trim();
-      else saida.push(escreverSecao(s));
+      else if (registros.length && s.nivel > 2) {
+        var campos = registros[registros.length - 1].campos, temas = campos.temasDoSTF = campos.temasDoSTF || [], texto = s.texto.trim();
+        // o precedente do STJ ligado a mais de um tema do STF repete o número e a descrição
+        if (s.titulo === 'numeroRepercussaoGeralSTF') temas.push([texto, '']);
+        else if (s.titulo === 'descricaoRepercussaoGeral' && temas.length) temas[temas.length - 1][1] = texto;
+        else campos[s.titulo] = texto;
+      } else saida.push(escreverSecao(s));
     });
     registros.forEach(function (r) {
       var c = r.campos, nivel = registros.length > 1 ? '### ' : '## ', dados = [];
@@ -2383,12 +2456,51 @@
         if (c[k]) saida.push(nivel + TEXTOS_DO_REGISTRO[k], k === 'EXCERTO' ? emLista(c[k]) : k === 'ENUNCIADO' ? c[k].replace(/^S[ÚU]MULA\s+TCU\s+\d+\s*:\s*/i, '') : c[k]);
       });
       Object.keys(DADOS_DO_REGISTRO).forEach(function (k) { if (c[k]) dados.push('- **' + DADOS_DO_REGISTRO[k] + ':** ' + valorDoDado(k, c)); });
+      (c.temasDoSTF || []).forEach(function (x) {
+        dados.push('- **Repercussão geral no STF:** [Tema ' + x[0] + '](../../stf/repercussao-geral/tema-' + x[0] + '.md)' + (x[1] ? '. ' + x[1] : ''));
+      });
       Object.keys(c).forEach(function (k) {  // campo novo na fonte: aparece com o nome que tem lá
         if (c[k] && !TEXTOS_DO_REGISTRO[k] && !DADOS_DO_REGISTRO[k] && CAMPOS_REPETIDOS.indexOf(k) < 0) dados.push('- **' + escaparMarkdown(k) + ':** ' + c[k]);
       });
       if (dados.length) saida.push(nivel + 'Dados do registro', dados.join('\n'));
     });
     return saida.join('\n\n') + '\n';
+  }
+
+  // As súmulas dos cadernos do STF e do STJ: o enunciado e a observação antes, os dados curtos numa lista, e o que o STJ
+  // escreve em código ("DJ DATA:04/10/2006 PG:00281") por extenso.
+  function verbeteDoCaderno(secoes) {
+    var por = {}, dados = [], saida;
+    secoes.forEach(function (s) { por[s.titulo] = s; });
+    [['Assunto'], ['Órgão julgador'], ['Data da decisão', 'Decisão'], ['Data de aprovação', 'Aprovação'], ['Fonte de publicação', 'Publicação'], ['Fonte', 'Publicação']].forEach(function (d) {
+      var s = por[d[0]], linhas = s ? s.texto.trim().split(/\s*\n\s*/) : [];
+      if (s) dados.push('- **' + (d[1] || d[0]) + ':** ' + linhas.map(publicacaoDoSTJ).join('; ').replace(/\.;/g, ';'));
+    });
+    saida = [por.Enunciado, por['Observação']].filter(Boolean).map(escreverSecao);
+    if (dados.length) saida.push('## Dados do verbete', dados.join('\n'));
+    ['Referência legislativa', 'Referências legislativas', 'Excerto dos precedentes originários', 'Precedentes'].forEach(function (nome) {
+      var s = por[nome];
+      if (!s) return;
+      if (nome === 'Referências legislativas') saida.push('## ' + nome, legislacaoDoSTJ(s.texto).map(function (l) { return '- ' + escaparMarkdown(l); }).join('\n'));
+      else if (nome === 'Precedentes' && por['Data da decisão']) saida.push('## ' + nome, s.texto.trim().split(/\n\s*\n/).map(function (b) { return '- ' + precedenteDoSTJ(b); }).join('\n'));
+      else saida.push(escreverSecao(s));
+    });
+    return saida.join('\n\n') + '\n';
+  }
+
+  // "DJ DATA:04/10/2006 PG:00281" -> "DJ de 04/10/2006, p. 281"; "RSSTJ VOL.:00008 PG:00059" -> "RSSTJ, vol. 8, p. 59"
+  function publicacaoDoSTJ(linha) {
+    var m = /^([A-Za-z0-9]+) (?:DATA:(\d\d\/\d\d\/\d{4})|VOL\.:0*(\d[\d/]*)(?: ([A-ZÇ]+\/\d{4}))?)(?: PG:0*(\d+))?$/.exec(linha.trim());
+    if (!m) return linha.trim();
+    return m[1] + (m[2] ? ' de ' + m[2] : ', vol. ' + m[3] + (m[4] ? ', ' + m[4].toLowerCase() : '')) + (m[5] ? ', p. ' + m[5] : '');
+  }
+
+  // "REsp 676678 RS 2004/0086677-0 Decisão:18/11/2004", e nas linhas seguintes onde o acórdão saiu
+  function precedenteDoSTJ(bloco) {
+    var linhas = bloco.trim().split(/\s*\n\s*/), k = linhas.findIndex(function (l) { return / (?:DATA|VOL\.):/.test(l); });
+    if (k < 0) k = linhas.length;
+    var caso = linhas.slice(0, k).join(' ').replace(/ (\d{4}\/\d{7}-\d)(?= |$)/, ' ($1)').replace(/ Decisão:(\d\d\/\d\d\/\d{4})$/, ', julgado em $1');
+    return caso + (k < linhas.length ? (k ? ': ' : '') + linhas.slice(k).map(publicacaoDoSTJ).join('; ') : '');
   }
 
   // "Fundamento legal- Lei nº 1.711, art. 184.- Súmula do STF nº 347.Precedentes- Proc. nº…"
@@ -2403,18 +2515,23 @@
     if (campo === 'orgaoJulgador') return ORGAOS_DO_STJ[v] || v;
     if (campo === 'VIGENTE') return v === 'true' ? 'sim' : v === 'false' ? 'não' : v;
     if (campo === 'NUMAPROVACAO') return ((c.APROVACAO || '') + ' nº ' + v + (c.ANOAPROVACAO ? ', de ' + c.ANOAPROVACAO : '')).trim();
-    if (campo === 'numeroRepercussaoGeralSTF') return '[Tema ' + v + '](../../stf/repercussao-geral/tema-' + v + '.md)' + (c.descricaoRepercussaoGeral ? '. ' + c.descricaoRepercussaoGeral : '');
     if (campo === 'sumulaOriginada' || campo === 'referenciaSumular') return '[Súmula nº ' + v + '](../sumulas/sumula-' + v + '.md)';
     return v.replace(/^\[([\s\S]*)\]$/, '$1');  // as listas do TCU vêm entre colchetes
   }
 
+  var DO_ESTADO = { AC: 'o', AL: 'e', AM: 'o', AP: 'o', BA: 'a', CE: 'o', ES: 'o', GO: 'e', MA: 'o', MG: 'e', MS: 'e', MT: 'e', PA: 'o', PB: 'a', PE: 'e',
+    PI: 'o', PR: 'o', RJ: 'o', RN: 'o', RO: 'e', RR: 'e', RS: 'o', SC: 'e', SE: 'e', SP: 'e', TO: 'o' };
+
+  function doEstado(uf) { return uf === 'DF' ? 'do Distrito Federal' : 'do Estado d' + DO_ESTADO[uf] + ' ' + UFS[uf]; }
+
   // ---- a legislação que o STF indexa em código: "LEG-FED LEI-008112 ANO-1990 ART-00005 PAR-00002 LEI ORDINÁRIA"
 
-  var NORMAS_INDEXADAS = {  // [nome, nome com a esfera]
+  var NORMAS_INDEXADAS = {
     LEI: 'Lei', LCP: 'Lei Complementar', LDL: 'Lei Delegada', DEC: 'Decreto', DEL: 'Decreto-Lei', MPR: 'Medida Provisória', DLG: 'Decreto Legislativo',
     EMC: 'Emenda Constitucional', EMCR: 'Emenda Constitucional de Revisão', RES: 'Resolução', PRT: 'Portaria', INT: 'Instrução Normativa', PRV: 'Provimento',
     PJL: 'Projeto de Lei', PJLCP: 'Projeto de Lei Complementar', PEC: 'Proposta de Emenda à Constituição', SUMSTF: 'Súmula', SUMSTJ: 'Súmula', SUMTST: 'Súmula',
-    SUMTSE: 'Súmula', SUV: 'Súmula Vinculante', CVC: 'Convenção', CNV: 'Convênio', PCT: 'Pacto', ATO: 'Ato', EDT: 'Edital'
+    SUMTSE: 'Súmula', SUV: 'Súmula Vinculante', CVC: 'Convenção', CNV: 'Convênio', PCT: 'Pacto', ATO: 'Ato', EDT: 'Edital', CIR: 'Circular',
+    DLB: 'Deliberação', RSN: 'Resolução Normativa'
   };
   var DISPOSITIVO_INDEXADO = /^(?:(ART|PAR|INC|LET|ITEM)-(\S+)|("?CAPUT"?))$/;
 
@@ -2425,6 +2542,27 @@
       if (nome && saida.indexOf(nome) < 0) saida.push(nome);
     }
     return saida;
+  }
+
+  // O caderno do STJ usa o mesmo código com outra pontuação, e põe entre a norma e os artigos o apelido dela:
+  // "LEG:FED LEI:005869 ANO:1973", "***** CPC-73 CÓDIGO DE PROCESSO CIVIL DE 1973", "ART:00100 INC:00002".
+  function legislacaoDoSTJ(texto) {
+    return texto.split(/\bLEG:/).slice(1).map(function (bloco) {
+      var linhas = bloco.trim().split(/\s*\n\s*/), codigo = [], fora = [];
+      linhas.forEach(function (l, k) {
+        if (!k || /^(?:ART|PAR|INC|LET|ITEM|NUM|SUM):/.test(l)) codigo.push(l);
+        else fora.push(l.replace(/^\*{5} /, ''));
+      });
+      var apelido = fora.join(' '), t = codigo.join(' ').replace(/\b(CFD|CFB):\S+/, /^ADCT-/.test(apelido) ? 'ADCT' : 'CF').replace(/:(?:\*+|0+)(?=\s|$)/g, '')
+        .replace(/ EDIÇÃO:(\d+)/, '').replace(/\b([A-Z]+):/g, '$1-');
+      var tribunal = /\b(STJ|STF|TFR|SUPREMO TRIBUNAL FEDERAL)\b/.exec(apelido), sumulas = t.match(/\bSUM-\d+/g);
+      if (sumulas && tribunal) {
+        return 'Súmula' + (sumulas.length > 1 ? 's' : '') + ' nº ' + sumulas.map(function (s) { return Number(s.slice(4)); }).join(', ') + ' do ' + (tribunal[1].length > 3 ? 'STF' : tribunal[1]);
+      }
+      var m = /^([A-Z]+) (.*)$/.exec(t), nome = m && normaIndexada(m[1], m[2]);
+      if (!nome) return bloco.replace(/\*{5,}/g, '').trim().replace(/\s+/g, ' ');
+      return nome + (apelido && !/^(?:CF|ADCT|RISTJ)-/.test(apelido) ? ' ' + apelido.replace(/^[^(].*$/, '($&)') : '');
+    });
   }
 
   function normaIndexada(esfera, t) {
@@ -2440,7 +2578,7 @@
     var resto = fora.join(' '), numero = m[2] ? (/^\d+$/.test(m[2]) ? numeroBR(Number(m[2])) : m[2]) + (ano ? '/' + ano[1] : '') : '';
     var uf = esfera === 'EST' || esfera === 'MUN' ? (/\(([A-Z]{2})\)/.exec(resto) || /(?:^|[\s,(-])([A-Z]{2})[).]*$/.exec(resto) || /^([A-Z]{2})\b/.exec(resto) || [])[1] : null;
     if (!UFS[uf]) uf = null;
-    if (esfera === 'EST') dono = uf ? (uf === 'DF' ? ' do Distrito Federal' : ' do Estado d' + ({ AC: 'o', AL: 'e', AM: 'o', AP: 'o', BA: 'a', CE: 'o', ES: 'o', GO: 'e', MA: 'o', MG: 'e', MS: 'e', MT: 'e', PA: 'o', PB: 'a', PE: 'e', PI: 'o', PR: 'o', RJ: 'o', RN: 'o', RO: 'e', RR: 'e', RS: 'o', SC: 'e', SE: 'e', SP: 'e', TO: 'o' }[uf]) + ' ' + UFS[uf]) : ' (estadual)';
+    if (esfera === 'EST') dono = uf ? ' ' + doEstado(uf) : ' (estadual)';
     else if (esfera === 'DIS') dono = ' do Distrito Federal';
     else if (esfera === 'MUN') dono = ' (municipal' + (uf ? ', ' + uf : '') + ')';
     if (m[1] === 'CF') nome = 'Constituição Federal' + (ano ? ' de ' + ano[1] : '');
@@ -2817,11 +2955,49 @@
       if (ano === '1967' && (quando[3] || /^.{0,60}?(?:\bemenda|\bEC)\b/i.test(texto.slice(fim, fim + 80)))) ano = '1969';
       var de = m[6] ? (/\sd(?:istrito|f)/i.test(m[7] || '') ? 'distrito' : m[7] ? 'municipio' : '') : m[4] || m[5] ? 'estado' : m[3] || sigla || /^carta/i.test(m[2]) ? 'uniao' : '';
       if (!de && !ano && !ACABOU_O_NOME.test(texto.slice(fim, fim + 20))) continue;
-      var artigo = artigoCitado(sigla ? antes.replace(/,\s*$/, ' da ') : antes) || artigoDepois(texto, fim);
+      var artigo = artigoCitado(sigla ? antes.replace(/,\s*$/, ' da ') : antes), ato = ADCT_ANTES.exec(antes);
+      if (ato && (artigo = artigoDoADCT(antes.slice(0, antes.length - ato[1].length)))) { artigo = 'adct-' + artigo; ini -= ato[1].length; }
+      if (!artigo && !ato) artigo = artigoDepois(texto, fim);
       // sem artigo, só quando o trecho é o nome e nada mais: um item de lista
       if (artigo || texto.trim() === texto.slice(ini, fim)) saida.push({ ini: ini, fim: fim, artigo: artigo, tipo: m[2] ? 'constituicao' : 'lei-organica', de: de, uf: m[5] ? ufDoNome(m[5]) : null, ano: ano });
     }
     return saida;
+  }
+
+  // O "art. 97 do ADCT" é da constituição federal que valia na data de quem cita, se ela tem esse ato: a de 1946 e a de
+  // 1988. Nas normas do estado e do município, que também têm o deles, só com o ano, ou com "da Constituição Federal"
+  // (lerConstituicoes).
+  var NOME_DO_ADCT = '(?:ADCT|atos?\\s+das\\s+disposi[çc][õo]es\\s+(?:constitucionais\\s+)?transit[óo]rias(?:\\s*[-–(,]\\s*ADCT\\)?)?)';
+  var ADCT = new RegExp('(^|[^\\wÀ-ÿ])' + NOME_DO_ADCT + '(?![\\wÀ-ÿ])', 'gi');
+  var ADCT_ANTES = new RegExp('(?:^|[^\\wÀ-ÿ])(' + NOME_DO_ADCT + '\\s*,?\\s+(?:d[ao]|[àa])\\s+)$', 'i');
+
+  function lerADCT(texto, quem) {
+    var saida = [], m, local = /^(?:estaduais|municipais)$/.test(quem.partes[0]);
+    var vigente = CONSTITUICOES.filter(function (x) { return quem.data >= x[1] && quem.data <= x[2]; })[0];
+    ADCT.lastIndex = 0;
+    while ((m = ADCT.exec(texto))) {
+      var ini = m.index + m[1].length, fim = ADCT.lastIndex, quando = lerNo(ANO_DA_CONSTITUICAO, texto, fim), ano = null;
+      if (quando) { fim = ANO_DA_CONSTITUICAO.lastIndex; ano = (quando[1] || quando[2]).replace(/^\d\d$/, '19$&'); }
+      else if (/^\s*(?:\/\s*\d|,?\s+(?:d[ao]|[àa])\s+(?:constitui|CR?F|carta|lei|emenda))/i.test(texto.slice(fim, fim + 30))) continue;
+      else if (!local && vigente) ano = vigente[0];
+      var artigo = artigoDoADCT(texto.slice(Math.max(0, ini - 200), ini)) || artigoDepois(texto, fim);
+      if (artigo && (ano === '1946' || ano === '1988')) saida.push({ ini: ini, fim: fim, artigo: 'adct-' + artigo, tipo: 'constituicao', de: 'uniao', uf: null, ano: ano });
+    }
+    return saida;
+  }
+
+  // o último artigo da lista: em "arts. 5º, XXIV, e 216, § 1º, da Constituição, e 68 do ADCT", só o 68 é do ADCT
+  function artigoDoADCT(antes) {
+    // a preposição pode faltar: "Vide art. 96 - ADCT"
+    var p = antes.replace(/(\bart(?:igos?|s)?\.?)(?=\d)/gi, '$1 ').replace(/[\s,(–-]+(?:d(?:o|este)\s+)?$/i, '').split(/[\s,“”"'‘’]+/).filter(Boolean), k = p.length;
+    while (--k > 0 && DENTRO_DO_ARTIGO.test(p[k])) {
+      var m = /^(\d+)(?:[º°ª]|o)?(?:[-\u2010-\u2015]([a-z]))?$/i.exec(p[k]), j = k - 1;
+      if (!m) continue;
+      while (j > 0 && /^(?:e|ou|a|\d+[º°ªo]?)$/i.test(p[j])) j--;
+      if (/^(?:§{1,2}|par[áa]grafos?|itens|item)$/i.test(p[j])) continue;  // "§§ 1º e 2º"
+      return (/^art/i.test(p[k - 1]) || DENTRO_DO_ARTIGO.test(p[k - 1])) && /(?:^|[\s(])art/i.test(antes) ? m[1] + (m[2] ? '-' + m[2].toLowerCase() : '') : null;
+    }
+    return null;
   }
 
   // De que constituição se fala: {pasta, stem}, sem stem quando ela está sozinha na pasta. Sem dizer o
@@ -2850,6 +3026,157 @@
     return anos.length ? { pasta: antigas + '/' + anos[anos.length - 1] } : null;
   }
 
+  // ---- súmulas, temas, incidentes e ações dos tribunais
+  //
+  // O tribunal tem de estar dito ("Súmula 7/STJ", "Tema 69 da repercussão geral"), menos onde não há dúvida: a súmula
+  // vinculante e, nas normas e nos julgados da União, a ação direta são do STF; e os livros do TST e do STF citam as
+  // próprias súmulas sem dizer de quem são.
+
+  var TRIBUNAIS_CITADOS = [  // [como se escreve, pasta]; o número da região ou a sigla do estado completa a pasta
+    ['STF|S\\.\\s?T\\.\\s?F\\.|supremo(?:\\s+tribunal\\s+federal)?|suprema\\s+corte', 'stf'],
+    ['STJ|S\\.\\s?T\\.\\s?J\\.|superior\\s+tribunal\\s+de\\s+justi[çc]a', 'stj'],
+    ['TST|tribunal\\s+superior\\s+do\\s+trabalho', 'tst'],
+    ['TCU|tribunal\\s+de\\s+contas\\s+da\\s+uni[ãa]o', 'outros-tribunais/tcu'],
+    ['STM|superior\\s+tribunal\\s+militar', 'outros-tribunais/stm'],
+    ['TNU|turma\\s+nacional\\s+de\\s+uniformiza[çc][ãa]o', 'tnu'],
+    ['(?:TRF|tribunal\\s+regional\\s+federal)(?:\\s*-?\\s*|\\s+da\\s+)\\d(?:ª\\s+regi[ãa]o)?', 'trf'],
+    ['(?:TRT|tribunal\\s+regional\\s+do\\s+trabalho)(?:\\s*-?\\s*|\\s+da\\s+)\\d{1,2}(?:ª\\s+regi[ãa]o)?', 'trt'],
+    ['TJ(?:DFT|[A-Z]{2})', 'tj']
+  ].map(function (x) { return { escrita: x[0], inteira: new RegExp('^(?:' + x[0] + ')$', 'i'), pasta: x[1] }; });
+
+  function pastaDoTribunal(nome) {
+    var t = TRIBUNAIS_CITADOS.filter(function (x) { return x.inteira.test(nome); })[0];
+    var parte = t.pasta === 'tj' ? nome.slice(2).toLowerCase() : /^tr[ft]$/.test(t.pasta) ? /\d+/.exec(nome)[0] : '';
+    return parte === 'df' ? 'tjdft' : t.pasta + parte;
+  }
+
+  var ESPECIES_CITADAS = [  // [como se escreve, espécie], e a mais longa antes da que ela contém
+    ['s[úu]mulas?|SV|enunciados?(?:\\s+sumular(?:es)?)?|verbetes?', 'sumula'], ['temas?', 'tema'], ['IRDR', 'irdr'], ['IAC', 'iac'],
+    ['O[Jj]s?|orienta[çc](?:[ãa]o|[õo]es)\\s+jurisprudencia(?:l|is)', 'oj'],
+    ['ADOs?|a[çc](?:[ãa]o|[õo]es)\\s+diretas?\\s+de\\s+inconstitucionalidade\\s+por\\s+omiss[ãa]o', 'ado'],
+    ['ADPFs?|arg[uü]i[çc](?:[ãa]o|[õo]es)\\s+de\\s+descumprimento\\s+de\\s+preceito\\s+fundamental', 'adpf'],
+    ['ADCs?|ADECON|a[çc](?:[ãa]o|[õo]es)\\s+declarat[óo]rias?\\s+de\\s+constitucionalidade', 'adc'],
+    ['ADI[Nn]?s?|a[çc](?:[ãa]o|[õo]es)\\s+diretas?\\s+de\\s+inconstitucionalidade', 'adi']
+  ].map(function (x) { return { escrita: x[0], inteira: new RegExp('^(?:' + x[0] + ')$', 'i'), especie: x[1] }; });
+
+  function escritas(lista) { return lista.map(function (x) { return x.escrita; }).join('|'); }
+
+  var TRIBUNAL_CITADO = '(' + escritas(TRIBUNAIS_CITADOS) + ')(?![\\wÀ-ÿ])';
+  var NUMERO_CITADO = ABRE_NUMERO + '(\\d{1,3}(?:\\.\\d{3})+|\\d{1,4})';
+  // "Súmula Vinculante nº 10", "Tema RG 69", "ação direta de inconstitucionalidade (ADI) nº 4.357", "Súmula TCU 222"
+  var PRECEDENTE = new RegExp('(^|[^\\wÀ-ÿ])(' + escritas(ESPECIES_CITADAS) + ')(?:\\s+(vinculantes?|repetitivos?|d[ae]\\s+repercuss[ãa]o\\s+geral|RG|transit[óo]rias?))?' +
+    '(?:\\s*\\((?:ADI[Nn]?|ADPF|ADC|ADO)\\))?(?:\\s+' + TRIBUNAL_CITADO + ')?\\s+' + NUMERO_CITADO + '(?![\\dA-Za-zÀ-ÿ]|\\.\\d|\\s\\d)', 'gi');
+  var OUTRO_NUMERO = new RegExp('(?:\\s*,\\s*(?:e\\s+)?|\\s+e\\s+)' + NUMERO_CITADO + '(?![\\dA-Za-zÀ-ÿºª°]|\\.\\d|\\/\\d|\\s+de\\s)', 'iy');
+  // o que vem colado no número: numa ação, o dígito verificador, o estado ou o ano; nos outros, o tribunal
+  var RESTO_DA_ACAO = /(?:-\d)?\s?[\/-]\s?(?:(?:[A-Z]{2}|STF)(?![A-Za-z])|\d{4}(?!\d)|\d\d(?!\d))|-\d(?!\d)/y;
+  var TRIBUNAL_COLADO = new RegExp('\\s?[\\/-]\\s?' + TRIBUNAL_CITADO, 'iy');
+  // e o que vem depois: "Súmula 331, IV, do TST", "Enunciado 282 da Súmula da Jurisprudência Predominante do STF"
+  var ITEM_DO_VERBETE = /\s*,\s*(?:(?:item|itens|inciso|incisos|al[íi]nea)\s+)?(?:[IVX]+|["“']?[a-z]["”']?)(?:\s*(?:,|e)\s*[IVX]+)*(?=\s*,?\s*d[ao]\s)/iy;
+  var DA_SUMULA = '(?:d[ao]\\s+s[úu]mula\\s+(?:(?:(?:d[ae]\\s+)?(?:sua\\s+)?jurisprud[êe]ncia|(?:pre)?dominante)\\s+)*|da\\s+jurisprud[êe]ncia\\s+(?:(?:pre)?dominante\\s+)?)?';
+  var TRATAMENTO = '(?:(?:col|egr|exc|eg|superior|c|e)[a-zé]*\\.?\\s+)?';
+  var DO_TRIBUNAL = new RegExp('\\s*,?\\s*(?:\\(\\s*|' + DA_SUMULA + '(?:d[aeo]|dest[ae]|pel[ao])\\s+' + TRATAMENTO + ')' + TRIBUNAL_CITADO, 'iy');
+  var DESTA_CORTE = new RegExp('\\s*,?\\s*' + DA_SUMULA + 'dest[ae]\\s+' + TRATAMENTO + '(?:corte|tribunal|turma\\s+nacional)(?![\\wÀ-ÿ])', 'iy');
+  var DA_SECAO = /\s*(?:,?\s*d[ao]s?\s+|\/)(?:(?:SBDI|SDI|SBD)\s*-?\s*(1|I|2|II)(?![\wÀ-ÿ])(\s*-?\s*transit[óo]ria)?|(SDC)(?![\wÀ-ÿ]))/iy;
+  // "Tema 1.046 da Tabela de Temas de Repercussão Geral", "Tema 905 dos recursos especiais repetitivos"
+  var DA_REPERCUSSAO_GERAL = /\s*(?:[\/-]\s?RG(?![A-Za-z])|,?\s*\(?\s*(?:d[aeo]s?\s+(?:[a-zà-ÿ]+\s+){0,4}?)?repercuss[ãa]o\s+geral(?:\s*[-–,(]?\s*(?:d[ao]\s+)?(?:STF|supremo\s+tribunal\s+federal)\)?)?)/iy;
+  var DOS_REPETITIVOS = /\s*,?\s*\(?\s*d[aeo]s?\s+(?:[a-zà-ÿ]+\s+){0,3}?repetitivos?/iy;
+  // "RE 574.706/PR (Tema 69)", "Tema 905 (REsp 1.495.146)": o recurso diz de que tribunal é o tema
+  var RECURSO_ANTES = new RegExp('(?:(repercuss[ãa]o\\s+geral)|(?:^|[^\\wÀ-ÿ])(?:REsp|EREsp|AREsp|recursos?\\s+especia(?:l|is)(?:\\s+repetitivos?)?|(ARE|RE|AI|recursos?\\s+extraordin[áa]rios?(?:\\s+com\\s+agravo)?))' +
+    '(?:\\s*-?\\s*(?:RG|\\((?:RE|ARE|REsp)\\)))?\\s*(?:n\\S{0,3}\\s*)?\\d[\\d.]+(?:\\s?[\\/-]?\\s?(?:RG|[A-Z]{2})(?![A-Za-z]))*)\\s*[,(–-]?\\s*$', 'i');
+  var RECURSO_DEPOIS = /\s*[,(–-]\s*(?:(REsp|EREsp|AREsp)|ARE|RE|AI)\s*(?:n\S{0,3}\s*)?\d/y;
+
+  // [{ini, fim, tipo: "precedente", pasta, stem}]
+  function lerPrecedentes(texto, quem) {
+    var saida = [], m;
+    PRECEDENTE.lastIndex = 0;
+    while ((m = PRECEDENTE.exec(texto))) {
+      var ini = m.index + m[1].length, nome = m[2], prox, colado;
+      var especie = ESPECIES_CITADAS.filter(function (x) { return x.inteira.test(nome); })[0].especie, acao = /^ad/.test(especie);
+      if (/^\w{2,7}$/.test(nome) && nome === nome.toLowerCase() && !/^(?:s[úu]m|tem|ver)/.test(nome)) continue;  // sigla é em maiúsculas
+      var itens = [{ ini: ini, numero: m[5], tribunal: '' }], fim = PRECEDENTE.lastIndex, daFrente = m[4] ? pastaDoTribunal(m[4]) : '';
+      for (;;) {
+        var ultimo = itens[itens.length - 1];
+        if (acao && lerNo(RESTO_DA_ACAO, texto, fim)) fim = RESTO_DA_ACAO.lastIndex;
+        if (!acao && (colado = lerNo(TRIBUNAL_COLADO, texto, fim))) { fim = TRIBUNAL_COLADO.lastIndex; ultimo.tribunal = pastaDoTribunal(colado[1]); }
+        ultimo.fim = fim;
+        if (!(prox = lerNo(OUTRO_NUMERO, texto, fim))) break;
+        fim = OUTRO_NUMERO.lastIndex;
+        itens.push({ ini: fim - prox[1].length, numero: prox[1], tribunal: '' });
+      }
+      PRECEDENTE.lastIndex = fim;
+      var c = { especie: especie, nome: nome, qual: (nome === 'SV' ? 'vinculante' : m[3] || '').toLowerCase(), ini: ini, fim: fim,
+        antes: texto.slice(Math.max(0, ini - 90), ini), tribunal: '', secao: null };
+      // o tribunal, em geral, vem depois do último: "Súmulas 346 e 473 do STF", "Súmulas 282 e 356-STF e 98-STJ"
+      var dito = !!(daFrente || ultimo.tribunal) || lerTribunal(c, texto, quem);
+      if (!ultimo.tribunal) { ultimo.tribunal = daFrente || c.tribunal; ultimo.fim = c.fim; }
+      // em "Súmula 7, 3 de maio", o segundo número não é de súmula: sem o tribunal depois de todos, só com "súmulas"
+      if (!dito && !/s(?:\s|$)|^SV$/i.test(nome)) itens = itens.filter(function (i, k) { return !k || (acao && numeroLimpo(i.numero) > 31); });
+      for (var k = itens.length - 1; k >= 0; k--) {
+        itens[k].tribunal = itens[k].tribunal || (k + 1 < itens.length ? itens[k + 1].tribunal : c.tribunal);
+        var onde = itens[k].tribunal ? pastaDoPrecedente(c, itens[k].tribunal, Number(numeroLimpo(itens[k].numero))) : null;
+        if (onde) saida.push({ ini: itens[k].ini, fim: itens[k].fim, tipo: 'precedente', pasta: 'jurisprudencia/' + onde[0], stem: onde[1] });
+      }
+    }
+    return saida.sort(function (a, b) { return a.ini - b.ini; });
+  }
+
+  // Preenche o tribunal de uma citação ('' se não se sabe) e estica o fim dela até o nome dele. Devolve
+  // true quando o texto diz o tribunal depois do número.
+  function lerTribunal(c, texto, quem) {
+    var p = quem.partes, doTST = p[1] === 'tst', segue = texto.slice(c.fim, c.fim + 40), m;
+    function ate(re, tribunal) { c.fim = re.lastIndex; c.tribunal = tribunal; return true; }
+    if (/^ad/.test(c.especie)) {
+      // nas normas do estado e do município e nos julgados de lá, a ação direta pode ser a do Tribunal de Justiça
+      var soDoSTF = p[2] === 'constituicao' || (!/^(?:estaduais|municipais)$/.test(p[0]) && !/^t(?:j|rf|rt)/.test(p[1] || ''));
+      if ((soDoSTF && !/^\s*[,(]?\s*(?:d[eo]\s+)?(?:TJ|tribunal\s+de\s+justi)/i.test(segue)) || /\bSTF\b|\bsupremo\b/i.test(texto)) c.tribunal = 'stf';
+      if (c.especie === 'adc' && !quem.julgado && !/[nº\/]/i.test(texto.slice(c.ini + 3, c.fim))) c.tribunal = '';  // "ADC 12 bits", o conversor
+      return false;
+    }
+    var pos = lerNo(ITEM_DO_VERBETE, texto, c.fim) ? ITEM_DO_VERBETE.lastIndex : c.fim;
+    if (c.especie === 'oj') return (c.secao = lerNo(DA_SECAO, texto, pos)) ? ate(DA_SECAO, 'tst') : false;
+    if (c.especie === 'tema') {
+      if (lerNo(DA_REPERCUSSAO_GERAL, texto, c.fim)) return ate(DA_REPERCUSSAO_GERAL, 'stf');
+      if (lerNo(DOS_REPETITIVOS, texto, pos)) { ate(DOS_REPETITIVOS, doTST ? 'tst' : 'stj'); pos = c.fim; }
+    }
+    if ((m = lerNo(DO_TRIBUNAL, texto, pos))) return ate(DO_TRIBUNAL, pastaDoTribunal(m[1]));
+    if (quem.julgado && lerNo(DESTA_CORTE, texto, pos)) return ate(DESTA_CORTE, p.slice(1, p[1] === 'outros-tribunais' ? 3 : 2).join('/'));
+    if (c.tribunal) return false;
+    if (/^(?:vinculante|d|rg)/.test(c.qual)) { c.tribunal = 'stf'; return false; }
+    if (c.especie === 'tema' && !c.qual) {
+      if ((m = RECURSO_ANTES.exec(c.antes))) { c.tribunal = m[1] || m[2] ? 'stf' : 'stj'; return false; }
+      if ((m = lerNo(RECURSO_DEPOIS, texto, c.fim))) { c.tribunal = m[1] ? 'stj' : 'stf'; return false; }
+    }
+    // "Súmula 7 da Turma", "Tema 3 (TJSP)": é de outro, que não se entendeu; no livro do TST, "(Res. 129/2005)" não é
+    if (/^\s*,?\s*(?:d[aeo]s?\s|[\/–-]\s*[A-Z]|\()/.test(segue) && !(doTST && /^\s*[(–-]\s*(?:Res|DJ|DEJT|RA)\b/.test(segue))) return false;
+    if (/^repetitivo/.test(c.qual)) c.tribunal = doTST ? 'tst' : 'stj';
+    else if (c.especie === 'sumula') c.tribunal = doTST ? 'tst' : p[1] === 'stf' && p[2] === 'sumulas' && /^s/i.test(c.nome) ? 'stf' : '';
+    else if (c.especie === 'tema' && p[1] === 'tnu') c.tribunal = /\bvide\s+$/i.test(c.antes) ? 'tnu' : '';
+    else if (c.especie === 'tema' && p[1] === 'stf') c.tribunal = /REsp|STJ/.test(c.antes.slice(-60) + segue) ? '' : 'stf';
+    return false;
+  }
+
+  function pastaDoPrecedente(c, tribunal, n) {
+    // o tema de um tribunal regional ou estadual é o de um incidente: "IRDR 0023203-35.2016.8.26.0000 (Tema 4/TJSP)"
+    var regional = /^t(?:j|rf|rt)/.test(tribunal), incidente = c.especie === 'tema' && regional && /^[\s\S]*\b(IRDR|IAC)\b[^();]*\(?\s*$/.exec(c.antes);
+    var especie = incidente ? incidente[1].toLowerCase() : c.especie;
+    if (/^ad/.test(c.especie)) return ['stf/controle-concentrado', c.especie + '-' + n];
+    if (c.especie === 'sumula') {
+      if (/^vinculante/.test(c.qual)) return tribunal === 'stf' ? ['stf/sumulas-vinculantes', 'sumula-vinculante-' + n] : null;
+      if (/^enunciado/i.test(c.nome) && tribunal === 'stj' && n < 8) return null;  // o STJ tem sete "enunciados administrativos"
+      return [tribunal + (/^outros/.test(tribunal) ? '' : '/sumulas'), 'sumula-' + n];
+    }
+    if (c.especie === 'oj') {
+      var secao = c.secao[3] ? 'sdc' : (/^(?:1|I)$/i.test(c.secao[1]) ? 'sdi1' : 'sdi2') + (c.secao[2] || /^transit/.test(c.qual) ? 't' : '');
+      return ['tst/orientacoes-jurisprudenciais', 'oj-' + secao + '-' + n];
+    }
+    if (especie === 'irdr') return [tribunal + '/irdr', 'irdr-' + n];
+    if (especie === 'iac') return [tribunal + '/assuncao-de-competencia', 'iac-' + n];
+    // daqui em diante, temas
+    if (tribunal === 'stf') return ['stf/repercussao-geral', 'tema-' + n];
+    if (tribunal === 'stj') return [n >= 1475 ? 'stj/relevancia' : 'stj/repetitivos', 'tema-' + n];  // o regime novo seguiu a numeração
+    return tribunal === 'tst' ? ['tst/repetitivos', 'tema-' + n] : tribunal === 'tnu' ? ['tnu/uniformizacao', 'puil-' + n] : null;
+  }
+
   // ---- na página
 
   // Liga as citações à medida que a leitura chega perto delas: cada uma pede o catálogo da pasta em que a
@@ -2861,7 +3188,7 @@
       trechosDeTexto(raiz).forEach(function (t) {
         t.citacoes = lerCitacoes(t.texto);
         t.citacoes.forEach(function (c) { comNumero.push(c); });
-        t.citacoes = t.citacoes.concat(lerConstituicoes(t.texto)).sort(function (a, b) { return a.ini - b.ini; });
+        t.citacoes = t.citacoes.concat(lerConstituicoes(t.texto), lerADCT(t.texto, quem), lerPrecedentes(t.texto, quem)).sort(function (a, b) { return a.ini - b.ini; });
         if (t.citacoes.length) trechos.set(t.bloco, t);
       });
     });
@@ -2921,7 +3248,15 @@
   // Promise de {caminho, titulo, resumo, marcas} da norma citada, ou de null
   function acharCitada(c, quem) {
     function achada(pasta, doc) {
-      return { caminho: caminhoDe(pasta, doc[0] + '.md'), titulo: semMarcas(doc[1]), resumo: doc[6] & INICIO_DO_TEXTO ? '' : semMarcas(doc[2]), marcas: doc[6] };
+      // o começo do texto não apresenta uma norma, mas num julgado é o enunciado ou a tese
+      var resumo = doc[6] & INICIO_DO_TEXTO && c.tipo !== 'precedente' ? '' : semMarcas(doc[2]);
+      return { caminho: caminhoDe(pasta, doc[0] + '.md'), titulo: semMarcas(doc[1]), resumo: resumo, marcas: doc[6] };
+    }
+    if (c.tipo === 'precedente') {
+      return docsDaPasta(c.pasta).then(function (docs) {
+        var doc = docs.filter(function (d) { return d[0] === c.stem; })[0];
+        return doc ? achada(c.pasta, doc) : null;
+      });
     }
     if (c.tipo === 'constituicao' || c.tipo === 'lei-organica') {
       var onde = constituicaoCitada(c, quem, anosDaPasta);
@@ -2954,7 +3289,7 @@
     faixa.setEnd(fim.no, fim.pos);
     if (faixa.cloneContents().querySelector('a')) return;  // link dentro de link não existe em HTML
     var link = el('a', { class: 'citada', href: '#/d/' + codificar(achada.caminho) + (c.artigo ? '?art=' + c.artigo : ''),
-      title: (c.artigo ? 'Art. ' + c.artigo.toUpperCase() + ' · ' : '') + achada.titulo + (achada.resumo ? '. ' + achada.resumo : '') +
+      title: (c.artigo ? 'Art. ' + nomeDoArtigo(c.artigo) + ' · ' : '') + achada.titulo + (achada.resumo ? '. ' + achada.resumo : '') +
         (achada.marcas & SEM_VIGOR ? ' (sem vigor, segundo a fonte)' : '') });
     link.appendChild(faixa.extractContents());
     faixa.insertNode(link);

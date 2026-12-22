@@ -72,7 +72,8 @@ test_indice_materializacao_ta_v5.py
 test_integralidade_pdf_sapl.py
 test_integrar_anexos_sapl.py
 test_integridade_anexos_decreto.py
-test_jurisprudencia_atualizar_indice.py
+test_jurisprudencia_bnp.py
+test_jurisprudencia_cadernos.py
 test_jurisprudencia_regimentos.py
 test_jurisprudencia_tst.py
 test_liberar_decorativos_sapl.py

@@ -9,23 +9,28 @@ versao_texto: "caderno consolidado do tribunal"
 fonte: "https://www.stf.jus.br/arquivo/cms/jurisprudenciaSumula/anexo/Enunciados_Sumulas_STF_1_a_736_Completo.pdf"
 baixado_em: 2026-10-15
 ---
+
 # Súmula nº 70 do STF
 
-SÚMULA 70
-É inadmissível a interdição de estabelecimento como meio coercitivo para cobrança de
-tributo.
+## Enunciado
 
-Data de Aprovação
+É inadmissível a interdição de estabelecimento como meio coercitivo para cobrança de tributo.
+
+## Data de aprovação
+
 Sessão Plenária de 13/12/1963
 
-Fonte de Publicação
-Súmula da Jurisprudência Predominante do Supremo Tribunal Federal - Anexo ao Regimento Interno.
+## Fonte de publicação
+
+Súmula da Jurisprudência Predominante do Supremo Tribunal Federal - Anexo ao Regimento Interno.  
 Edição: Imprensa Nacional, 1964, p. 56.
 
-Referência Legislativa
+## Referência legislativa
+
 Decreto-Lei nº 960/1938, art. 1º; e art. 6º.
 
-Precedentes
-RMS 9698 RE 39933
-Publicações: DJ de 05/11/1962 Publicações: DJ de 11/12/1958
+## Precedentes
+
+RMS 9698 RE 39933  
+Publicações: DJ de 05/11/1962 Publicações: DJ de 11/12/1958  
 RTJ 24/21 RTJ 17/172

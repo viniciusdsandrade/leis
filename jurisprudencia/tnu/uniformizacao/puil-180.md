@@ -1,18 +1,18 @@
 ---
-titulo: "PUIL nº 180 do TNU"
+titulo: "Tema nº 180 da TNU"
 tribunal: "TNU"
 tipo: "PUIL"
 numero: "180"
 data:
 situacao: "Transitado em julgado"
 id_bnp: "tnu-puil-180"
-atualizacao_fonte: "14/10/2026"
+atualizacao_fonte: "20/12/2026"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=tnu&tipo=PUIL&nr=180"
+baixado_em: 2026-12-21
 ---
 
-# PUIL nº 180 do TNU
+# Tema nº 180 da TNU
 
 ## Questão
 
@@ -26,30 +26,22 @@ O TERMO INICIAL DOS EFEITOS FINANCEIROS DECORRENTES DO REAJUSTE CONCEDIDO AOS CA
 
 Transitado em julgado
 
+## Ementa de mérito
+
+PEDIDO DE UNIFORMIZAÇÃO DE INTERPRETAÇÃO DE LEI FEDERAL. REPRESENTATIVO DE CONTROVÉRSIA. DIREITO ADMINISTRATIVO. DIREITO FINANCEIRO. REAJUSTE AOS SERVIDORES DAS CARREIRAS DO PODER JUDICIÁRIO DA UNIÃO. NECESSIDADE DE CONFORMAÇÃO ÀS NORMAS AUTORIZADORAS CONTIDAS NA LEI DE DIRETRIZES ORÇAMENTÁRIAS. INCIDENTE CONHECIDO E PROVIDO.
+
+1\. O ART. 169, §1º, DA CONSTITUIÇÃO DA REPÚBLICA DE 1988, DISPÕE QUE A CONCESSÃO DE REAJUSTES AO PESSOAL DA ADMINISTRAÇÃO PÚBLICA, DIRETA OU INDIRETA, ESTÁ CONDICIONADA À EXISTÊNCIA DE PRÉVIA DOTAÇÃO ORÇAMENTÁRIA SUFICIENTE PARA ATENDER ÀS PROJEÇÕES DE DESPESA (INCISO I) E DE AUTORIZAÇÃO ESPECÍFICA NA LEI DE DIRETRIZES ORÇAMENTÁRIAS, RESSALVADAS AS EMPRESAS PÚBLICAS E SOCIEDADES DE ECONOMIA MISTA (INCISO II). A CONSTITUIÇÃO DA REPÚBLICA EXIGE QUE A CONCESSÃO DE REAJUSTE TENHA SUPORTE ORÇAMENTÁRIO SUFICIENTE E ENCONTRE AMPARO NO PROGRAMA DE GASTOS PREVISTOS NA LEI DE DIRETRIZES ORÇAMENTÁRIAS, SOB PENA DE AUSÊNCIA DE EFICÁCIA DA DETERMINAÇÃO ATÉ QUE ESSES REQUISITOS SEJAM OBSERVADOS (STF, AO MC 568/RS, PLENO, REL. MIN. ILMAR GALVÃO, DJ 27/04/2001).
+
+2\. A INCIDÊNCIA RETROATIVA DO REAJUSTE, A FIM DE QUE FOSSE OBSERVADA A DATA DE 1º DE ABRIL DE 2016, INFRINGE A REGRA DO ART. 98, §2º, DA LEI N. 13.242/2015, APROVADA COMO LEI DE DIRETRIZES ORÇAMENTÁRIAS PARA A LEI ORÇAMENTÁRIA DE 2016, ANO DE APLICAÇÃO DO REAJUSTE PREVISTO PELA LEI N. 13.317. ALÉM DA EVENTUAL ANTINOMIA COM A LEI DE DIRETRIZES ORÇAMENTÁRIAS, A INTERPRETAÇÃO PERSEGUIDA PELA PARTE AUTORA TAMBÉM ESTARIA EM OPOSIÇÃO AO DISPOSTO PELO ART. 169, §1º, II, DA CONSTITUIÇÃO DA REPÚBLICA DE 1988.
+
+3\. TESE FIXADA: O TERMO INICIAL DOS EFEITOS FINANCEIROS DECORRENTES DO REAJUSTE CONCEDIDO AOS CARGOS EM COMISSÃO - CJS DOS SERVIDORES DO PODER JUDICIÁRIO DA UNIÃO É 21 DE JULHO DE 2016 (ART. 4º, ANEXO III, DA LEI Nº 13.317/2016; ART. 98, § 2º DA LEI Nº 13.242/2015; E, PORTARIA CONJUNTA STF N. 01/2016).
+
+4\. PEDIDO DE UNIFORMIZAÇÃO CONHECIDO E PROVIDO.
+
 ## Registro original do CNJ
 
 ```json
 {
-  "highlight": {
-    "tese": "O TERMO INICIAL DOS EFEITOS FINANCEIROS DECORRENTES DO REAJUSTE CONCEDIDO AOS CARGOS EM COMISSÃO - CJS DOS SERVIDORES DO PODER JUDICIÁRIO DA UNIÃO É 21 DE JULHO DE 2016 (ART. 4º, ANEXO III, DA LEI Nº 13.317/2016; ART. 98, § 2º DA LEI Nº 13.242/2015; E, PORTARIA CONJUNTA STF N. 01/2016).",
-    "tese_snippet": "O TERMO INICIAL DOS EFEITOS FINANCEIROS DECORRENTES DO REAJUSTE CONCEDIDO AOS CARGOS EM COMISSÃO - CJS DOS SERVIDORES DO PODER JUDICIÁRIO DA UNIÃO É 21 DE JULHO DE 2016 (ART. 4º, ANEXO III, DA LEI Nº 13.317/2016; ART. 98, § 2º DA LEI Nº 13.242/2015; E, PORTARIA CONJUNTA STF N. 01/2016)."
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "tnu-puil-180",
   "nr": 180,
   "orgao": "TNU",
@@ -65,49 +57,6 @@ Transitado em julgado
   "situacao": "Transitado em julgado",
   "tese": "O TERMO INICIAL DOS EFEITOS FINANCEIROS DECORRENTES DO REAJUSTE CONCEDIDO AOS CARGOS EM COMISSÃO - CJS DOS SERVIDORES DO PODER JUDICIÁRIO DA UNIÃO É 21 DE JULHO DE 2016 (ART. 4º, ANEXO III, DA LEI Nº 13.317/2016; ART. 98, § 2º DA LEI Nº 13.242/2015; E, PORTARIA CONJUNTA STF N. 01/2016).",
   "tipo": "PUIL",
-  "ultimaAtualizacao": "14/10/2026"
-}
-```
-
-## Outra versão oficial capturada pelo CNJ
-
-```json
-{
-  "highlight": {
-    "tese": "O TERMO INICIAL DOS EFEITOS FINANCEIROS DECORRENTES DO REAJUSTE CONCEDIDO AOS CARGOS EM COMISSÃO - CJS DOS SERVIDORES DO PODER JUDICIÁRIO DA UNIÃO É 21 DE JULHO DE 2016 (ART. 4º, ANEXO III, DA LEI Nº 13.317/2016; ART. 98, § 2º DA LEI Nº 13.242/2015; E, PORTARIA CONJUNTA STF N. 01/2016).",
-    "tese_snippet": "O TERMO INICIAL DOS EFEITOS FINANCEIROS DECORRENTES DO REAJUSTE CONCEDIDO AOS CARGOS EM COMISSÃO - CJS DOS SERVIDORES DO PODER JUDICIÁRIO DA UNIÃO É 21 DE JULHO DE 2016 (ART. 4º, ANEXO III, DA LEI Nº 13.317/2016; ART. 98, § 2º DA LEI Nº 13.242/2015; E, PORTARIA CONJUNTA STF N. 01/2016)."
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
-  "id": "tnu-puil-180",
-  "nr": 180,
-  "orgao": "TNU",
-  "possuiDecisoes": true,
-  "processosParadigma": [
-    {
-      "classe": 457,
-      "link": "https://eproctnu.cjf.jus.br/eproc/externo_controlador.php?acao=processo_seleciona_publica&acao_origem=processo_consulta_publica&acao_retorno=processo_consulta_publica&num_processo=05135378120174058100",
-      "numero": "05135378120174058100"
-    }
-  ],
-  "questao": "Saber qual é o termo inicial dos efeitos financeiros decorrentes do reajuste concedido aos cargos em comissão - CJs dos servidores do Poder Judiciário da União (art. 4º, Anexo III, da Lei nº 13.317/2016; art. 98, § 2º da Lei nº 13.242/2015; e, Portaria Conjunta n. 01, de 21 de julho de 2016).",
-  "situacao": "Transitado em julgado",
-  "tese": "O TERMO INICIAL DOS EFEITOS FINANCEIROS DECORRENTES DO REAJUSTE CONCEDIDO AOS CARGOS EM COMISSÃO - CJS DOS SERVIDORES DO PODER JUDICIÁRIO DA UNIÃO É 21 DE JULHO DE 2016 (ART. 4º, ANEXO III, DA LEI Nº 13.317/2016; ART. 98, § 2º DA LEI Nº 13.242/2015; E, PORTARIA CONJUNTA STF N. 01/2016).",
-  "tipo": "PUIL",
-  "ultimaAtualizacao": "19/10/2026"
+  "ultimaAtualizacao": "20/12/2026"
 }
 ```

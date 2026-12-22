@@ -1,18 +1,18 @@
 ---
-titulo: "PUIL nº 195 do TNU"
+titulo: "Tema nº 195 da TNU"
 tribunal: "TNU"
 tipo: "PUIL"
 numero: "195"
 data:
 situacao: "Transitado em julgado"
 id_bnp: "tnu-puil-195"
-atualizacao_fonte: "14/10/2026"
+atualizacao_fonte: "20/12/2026"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=tnu&tipo=PUIL&nr=195"
+baixado_em: 2026-12-21
 ---
 
-# PUIL nº 195 do TNU
+# Tema nº 195 da TNU
 
 ## Questão
 
@@ -26,30 +26,20 @@ No cálculo das parcelas atrasadas do benefício concedido judicialmente, devem 
 
 Transitado em julgado
 
+## Ementa de mérito
+
+DIREITO PREVIDENCIÁRIO. INCIDENTE DE UNIFORMIZAÇÃO DE INTERPRETAÇÃO DE LEI FEDERAL. FORMA DE COMPENSAÇÃO DE VALORES RECEBIDOS ADMINISTRATIVAMENTE A TÍTULO DE AUXÍLIO-DOENÇA COM AQUELES DEVIDOS A TÍTULO DA APOSENTADORIA POR TEMPO DE CONTRIBUIÇÃO OBTIDA NA VIA JUDICIAL.
+
+1\. COMPENSAÇÃO QUE NÃO SE CONFUNDE COM O ENTENDIMENTO ACERCA DA (DES)NECESSIDADE DEVOLUÇÃO DOS VALORES RECEBIDOS DE BOA-FÉ PELO SEGURADO, TRATANDO-SE APENAS DE PROCEDIMENTO DE ENCONTRO DE CONTAS REALIZADO EM SEDE DE LIQUIDAÇÃO DO JULGADO, NO INTUITO DE EVITAR O RECEBIMENTO DE VALORES INDEVIDOS PELA PARTE.
+
+2\. FIXAÇÃO DE TESE. TEMA 195: "NO CÁLCULO DAS PARCELAS ATRASADAS DO BENEFÍCIO CONCEDIDO JUDICIALMENTE, DEVEM SER COMPENSADOS TODOS OS VALORES RECEBIDOS EM PERÍODO CONCOMITANTE EM RAZÃO DE BENEFÍCIO INACUMULÁVEL, SENDO QUE A COMPENSAÇÃO DEVE SE DAR PELO TOTAL DOS VALORES RECEBIDOS, NÃO SE PODENDO GERAR SALDO NEGATIVO PARA O SEGURADO".
+
+3\. INCIDENTE AO QUAL SE NEGA PROVIMENTO.
+
 ## Registro original do CNJ
 
 ```json
 {
-  "highlight": {
-    "tese": "No cálculo das parcelas atrasadas do benefício concedido judicialmente, devem ser compensados todos os valores recebidos em período concomitante em razão de benefício inacumulável, sendo que a compensação deve se dar pelo total dos valores recebidos, não se podendo gerar saldo negativo para o segurado.",
-    "tese_snippet": "No cálculo das parcelas atrasadas do benefício concedido judicialmente, devem ser compensados todos os valores recebidos em período concomitante em razão de benefício inacumulável, sendo que a compensação deve se dar pelo total dos valores recebidos, não se podendo gerar saldo negativo para o segurado."
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "tnu-puil-195",
   "nr": 195,
   "orgao": "TNU",
@@ -70,54 +60,6 @@ Transitado em julgado
   "situacao": "Transitado em julgado",
   "tese": "No cálculo das parcelas atrasadas do benefício concedido judicialmente, devem ser compensados todos os valores recebidos em período concomitante em razão de benefício inacumulável, sendo que a compensação deve se dar pelo total dos valores recebidos, não se podendo gerar saldo negativo para o segurado.",
   "tipo": "PUIL",
-  "ultimaAtualizacao": "14/10/2026"
-}
-```
-
-## Outra versão oficial capturada pelo CNJ
-
-```json
-{
-  "highlight": {
-    "tese": "No cálculo das parcelas atrasadas do benefício concedido judicialmente, devem ser compensados todos os valores recebidos em período concomitante em razão de benefício inacumulável, sendo que a compensação deve se dar pelo total dos valores recebidos, não se podendo gerar saldo negativo para o segurado.",
-    "tese_snippet": "No cálculo das parcelas atrasadas do benefício concedido judicialmente, devem ser compensados todos os valores recebidos em período concomitante em razão de benefício inacumulável, sendo que a compensação deve se dar pelo total dos valores recebidos, não se podendo gerar saldo negativo para o segurado."
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
-  "id": "tnu-puil-195",
-  "nr": 195,
-  "orgao": "TNU",
-  "possuiDecisoes": true,
-  "processosParadigma": [
-    {
-      "classe": 457,
-      "link": "https://eproctnu.cjf.jus.br/eproc/externo_controlador.php?acao=processo_seleciona_publica&acao_origem=processo_consulta_publica&acao_retorno=processo_consulta_publica&num_processo=50425530920164047100",
-      "numero": "50425530920164047100"
-    },
-    {
-      "classe": 457,
-      "link": "https://eproctnu.cjf.jus.br/eproc/externo_controlador.php?acao=processo_seleciona_publica&acao_origem=processo_consulta_publica&acao_retorno=processo_consulta_publica&num_processo=50680104320164047100",
-      "numero": "50680104320164047100"
-    }
-  ],
-  "questao": "\"Saber qual o critério para fixação do regime de compensação entre valores de benefícios inacumuláveis, ambos regularmente concedidos.\"",
-  "situacao": "Transitado em julgado",
-  "tese": "No cálculo das parcelas atrasadas do benefício concedido judicialmente, devem ser compensados todos os valores recebidos em período concomitante em razão de benefício inacumulável, sendo que a compensação deve se dar pelo total dos valores recebidos, não se podendo gerar saldo negativo para o segurado.",
-  "tipo": "PUIL",
-  "ultimaAtualizacao": "19/10/2026"
+  "ultimaAtualizacao": "20/12/2026"
 }
 ```

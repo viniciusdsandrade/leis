@@ -4,12 +4,11 @@ tribunal: "STF"
 tipo: "ADPF"
 numero: "671"
 data:
-situacao: ""
 id_bnp: "stf-adpf-671"
 atualizacao_fonte: "16/06/2020"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=stf&tipo=ADPF&nr=671"
+baixado_em: 2026-12-21
 ---
 
 # ADPF nº 671 do STF
@@ -20,22 +19,6 @@ baixado_em: 2026-10-15
 {
   "cautelar": "NAO",
   "decisao": "AGRAVO_REGIMENTAL",
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "stf-adpf-671",
   "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=753175112",
   "nr": "671",

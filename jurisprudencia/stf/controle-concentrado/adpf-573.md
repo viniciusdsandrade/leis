@@ -4,46 +4,40 @@ tribunal: "STF"
 tipo: "ADPF"
 numero: "573"
 data:
-situacao: ""
 id_bnp: "stf-adpf-573"
-atualizacao_fonte: "06/03/2023"
+atualizacao_fonte: "13/04/2023"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=stf&tipo=ADPF&nr=573"
+baixado_em: 2026-12-21
 ---
 
 # ADPF nº 573 do STF
-
-## Tese
-
-1. É incompatível com a regra do concurso público (art. 37, II, CF) a transformação de servidores celetistas não concursados em estatutários, com exceção daqueles detentores da estabilidade excepcional (art. 19 do ADCT); 2. São admitidos no regime próprio de previdência social exclusivamente os servidores públicos civis detentores de cargo efetivo (art. 40, CF, na redação dada pela EC nº 20/98), o que exclui os estáveis na forma do art. 19 do ADCT e demais servidores admitidos sem concurso público.
 
 ## Registro original do CNJ
 
 ```json
 {
   "cautelar": "NAO",
+  "decisao": "EMBARGOS_DE_DECLARACAO",
+  "id": "stf-adpf-573",
+  "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=767168056",
+  "nr": "573",
+  "orgao": "STF",
+  "possuiDecisoes": true,
+  "textoAtoImpugnado": "LEG-FED ADCT ANO-1988 ART-00019 ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS LEG-FED LEI-013105 ANO-2015 ART-00138 PAR-00001 CPC-2015 CÓDIGO DE PROCESSO CIVIL LEG-EST LEI-004546 ANO-1992 LEI ORDINÁRIA, PI",
+  "textoDecisao": "(ED) O Tribunal, por unanimidade: (i) não conheceu dos embargos de declaração opostos pelo Sindicato dos Servidores da Assembleia Legislativa do Estado do Piauí – ASALPI e pelo Sindicato dos Servidores Fazendários do Estado do Piauí - SINDIFAZ; (ii) conheceu e rejeitou os embargos de declaração opostos pelo Governador do Estado do Piauí; e (iii) conheceu e acolheu parcialmente os embargos de declaração opostos pela Assembleia Legislativa do Estado do Piauí, para conferir efeitos prospectivos ao acórdão embargado, a fim de que ele produza efeitos após 12 (doze) meses, contados da data da publicação da ata de julgamento dos presentes embargos, sendo alcançados pela modulação os servidores que já estejam aposentados e aqueles que, até o final do prazo ora concedido, tenham preenchido os requisitos para a aposentadoria, tudo nos termos do voto do Relator. Plenário, Sessão Virtual de 31.3.2023 a 12.4.2023.",
+  "textoEmenta": "Ementa: Direito constitucional e administrativo. Embargos de declaração em arguição de descumprimento de preceito fundamental. Modificação do regime jurídico de pessoal do Estado do Piauí. Concessão de efeitos prospectivos ao acórdão embargado. 1. Embargos de declaração opostos contra acórdão que, alisando a constitucionalidade da Lei nº 4.546/1992, do Estado do Piauí, julgou parcialmente procedente o pedido, para (i) restringir a transposição do regime celetista para o estatutário aos servidores admitidos por concurso público e para os estáveis na forma do art. 19 do ADCT; e (ii) excluir do regime próprio de previdência social os servidores não detentores de cargo efetivo, inclusive aqueles abrangidos pelo art. 19 do ADCT. Foram modulados os efeitos da decisão, para excluir os servidores já aposentados e aqueles que tenham implementado os requisitos para aposentadoria até a data da publicação da ata de julgamento. 2. De acordo com a jurisprudência consolidada do Supremo Tribunal Federal, os amici curiae e os terceiros prejudicados não têm legitimidade para opor embargos de declaração em sede de controle concentrado de constitucionalidade. Precedentes. 3. O controle concentrado de constitucionalidade não é a via adequada ao exame de relações jurídicas concretas e individuais, cuja análise deverá ocorrer no âmbito do controle difuso. Inexistência de omissão e obscuridade. 4. O alcance subjetivo da modulação foi suficientemente discutido no acórdão embargado e observa a orientação adotada por esta Corte em casos semelhantes. Precedentes: ADI 5.111, Rel. Min. Dias Toffoli; ADI 1.476 ED, Rel. Min. Nunes Marques; ADI 3.636, Rel. Min. Dias Toffoli. 5. Presentes razões de segurança pública e de excepcional interesse público a justificar a atribuição de eficácia prospectiva ao acórdão embargado. Concessão do prazo de 12 (doze) meses para adoção das providências necessárias ao cumprimento da decisão. São alcançados pela modulação os servidores que, até o final do prazo ora concedido, tenham preenchido os requisitos para a aposentadoria. 6. Embargos de declaração opostos pelo Sindicato dos Servidores da Assembleia Legislativa do Estado do Piauí – ASALPI e pelo Sindicato dos Servidores Fazendários do Estado do Piauí - SINDIFAZ não conhecidos. Embargos de declaração do Governador do Estado do Piauí rejeitados. Embargos de declaração da Assembleia Legislativa parcialmente acolhidos.",
+  "tipo": "ADPF",
+  "ultimaAtualizacao": "13/04/2023"
+}
+```
+
+## Outra decisão, no registro do CNJ
+
+```json
+{
+  "cautelar": "NAO",
   "decisao": "MERITO",
-  "highlight": {
-    "tese": "1. É incompatível com a regra do concurso público (art. 37, II, CF) a transformação de servidores celetistas não concursados em estatutários, com exceção daqueles detentores da estabilidade excepcional (art. 19 do ADCT); 2. São admitidos no regime próprio de previdência social exclusivamente os servidores públicos civis detentores de cargo efetivo (art. 40, CF, na redação dada pela EC nº 20/98), o que exclui os estáveis na forma do art. 19 do ADCT e demais servidores admitidos sem concurso público.",
-    "tese_snippet": "1. É incompatível com a regra do concurso público (art. 37, II, CF) a transformação de servidores celetistas não concursados em estatutários, com exceção daqueles detentores da estabilidade excepcional (art. 19 do ADCT); 2. São admitidos no regime próprio de previdência social exclusivamente os servidores públicos civis detentores de cargo efetivo (art. 40, CF, na redação dada pela EC nº 20/98), o que exclui os estáveis na forma do art. 19 do ADCT e demais servidores admitidos sem concurso público."
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "stf-adpf-573",
   "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=766081761",
   "nr": "573",

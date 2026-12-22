@@ -4,12 +4,11 @@ tribunal: "STF"
 tipo: "ADPF"
 numero: "743"
 data:
-situacao: ""
 id_bnp: "stf-adpf-743"
-atualizacao_fonte: "24/08/2026"
+atualizacao_fonte: "21/09/2026"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=stf&tipo=ADPF&nr=743"
+baixado_em: 2026-12-21
 ---
 
 # ADPF nº 743 do STF
@@ -20,22 +19,24 @@ baixado_em: 2026-10-15
 {
   "cautelar": "NAO",
   "decisao": "AGRAVO_REGIMENTAL",
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
+  "id": "stf-adpf-743",
+  "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=801307882",
+  "nr": "743",
+  "orgao": "STF",
+  "possuiDecisoes": true,
+  "textoDecisao": "O Tribunal, por unanimidade, negou provimento ao agravo, nos termos do voto do Relator, Ministro Flávio Dino. Plenário, Sessão Virtual de 11.9.2026 a 18.9.2026.",
+  "textoEmenta": "Ementa: Direito ambiental. Terceiro agravo regimental na arguição de descumprimento de preceito fundamental. FASE DE EXECUÇÃO. CADASTRO AMBIENTAL RURAL (CAR). NOTIFICAÇÃO E SUSPENSÃO DE REGISTROS COM PENDÊNCIAS. AGRAVO REGIMENTAL INTERPOSTO PELO ESTADO DE RORAIMA. ALEGAÇÃO DE DÉFICIT DE PESSOAL E NECESSIDADE DE ANÁLISE TÉCNICA INDIVIDUALIZADA. INOPONIBILIDADE. PEDIDO DE PROTEÇÃO A PEQUENAS PROPRIEDADES. MODULAÇÃO JÁ ASSEGURADA PELO CRITÉRIO DE PRIORIZAÇÃO. AGRAVO REGIMENTAL A QUE SE NEGA PROVIMENTO. I. Caso em exame 1. Trata-se de agravo regimental interposto pelo Estado de Roraima contra decisão monocrática proferida na fase de execução da ADPF 743. O recurso impugna especificamente o item \"i\" da decisão, que determinou aos Estados a notificação dos proprietários cujos Cadastros Ambientais Rurais (CAR) estejam pendentes de informações e a imediata suspensão dos registros não respondidos. O ente estadual requer que a suspensão ocorra exclusivamente após análise técnica completa e individualizada, alegando déficit de pessoal (equipe de apenas cinco técnicos) e ausência de previsão legal para a adoção de filtros automatizados. Subsidiariamente, pede que a suspensão não se aplique a imóveis com até 4 (quatro) módulos fiscais, a fim de evitar o bloqueio de acesso ao crédito rural (PRONAF) e proteger a agricultura familiar. II. Questão em discussão 2. Há três questões em discussão: (i) saber se a suspensão de registros no CAR, em face da inércia do declarante após notificação, configura sanção automática ilegal ou etapa estrutural válida para a construção da política pública; (ii) saber se o Estado pode eximir-se de realizar o saneamento massivo da base de dados (suspensão via filtros ou em bloco) sob a justificativa de insuficiência de recursos humanos para realizar análises técnicas individualizadas prévias; e (iii) saber se há necessidade de reforma da decisão para afastar os efeitos da suspensão sobre os imóveis de até 4 (quatro) módulos fiscais. III. Razões de decidir 3. A determinação judicial de notificação e suspensão (medida reversível) do CAR diante da inércia do declarante não ostenta natureza de sanção punitiva isolada, mas consubstancia providência estrutural indispensável para garantir a efetividade e o saneamento do sistema. A adoção da suspensão atua como preceito secundário necessário para reverter a inércia privada e materializar a proteção ambiental. 4. O dever estatal de proteção ao meio ambiente ecologicamente equilibrado não pode ser paralisado em virtude de deficiências estruturais internas da Administração. A alegação de déficit de pessoal no órgão ambiental não é oponível como salvo-conduto para obstar a análise de dezenas de milhares de cadastros, incumbindo ao ente federativo o dever autônomo de aparelhar adequadamente o seu quadro de recursos humanos e orçamentários. 5. O pleito subsidiário de proteção à agricultura familiar e aos pequenos produtores já se encontra resguardado pelas diretrizes de execução escalonada fixadas em decisões supervenientes no âmbito do próprio processo estrutural. A estratégia estadual deve obrigatoriamente direcionar os esforços imediatos de notificação e suspensão aos imóveis com área superior a quatro módulos fiscais, bem como conferir prioridade máxima àqueles com desmatamento recente (pós-2008) ou alertas ativos, mitigando os impactos sobre as pequenas propriedades. IV. Dispositivo e tese 6. Agravo regimental a que se nega provimento.",
+  "tipo": "ADPF",
+  "ultimaAtualizacao": "21/09/2026"
+}
+```
+
+## Outra decisão, no registro do CNJ
+
+```json
+{
+  "cautelar": "NAO",
+  "decisao": "AGRAVO_REGIMENTAL",
   "id": "stf-adpf-743",
   "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=800557255",
   "nr": "743",
@@ -49,28 +50,12 @@ baixado_em: 2026-10-15
 }
 ```
 
-## Outra versão oficial capturada pelo CNJ
+## Outra decisão, no registro do CNJ
 
 ```json
 {
   "cautelar": "NAO",
   "decisao": "REFERENDO",
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "stf-adpf-743",
   "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=783641965",
   "nr": "743",

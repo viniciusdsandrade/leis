@@ -4,12 +4,11 @@ tribunal: "STF"
 tipo: "ADPF"
 numero: "893"
 data:
-situacao: ""
 id_bnp: "stf-adpf-893"
 atualizacao_fonte: "21/06/2022"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=stf&tipo=ADPF&nr=893"
+baixado_em: 2026-12-21
 ---
 
 # ADPF nº 893 do STF
@@ -24,26 +23,6 @@ O poder de veto previsto no art. 66, § 1º, da Constituição não pode ser exe
 {
   "cautelar": "NAO",
   "decisao": "MERITO",
-  "highlight": {
-    "tese": "O poder de veto previsto no art. 66, § 1º, da Constituição não pode ser exercido após o decurso do prazo constitucional de 15 (quinze) dias.",
-    "tese_snippet": "O poder de veto previsto no art. 66, § 1º, da Constituição não pode ser exercido após o decurso do prazo constitucional de 15 (quinze) dias."
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "stf-adpf-893",
   "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=762811182",
   "nr": "893",

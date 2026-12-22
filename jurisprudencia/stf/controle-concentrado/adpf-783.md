@@ -4,12 +4,11 @@ tribunal: "STF"
 tipo: "ADPF"
 numero: "783"
 data:
-situacao: ""
 id_bnp: "stf-adpf-783"
 atualizacao_fonte: "06/03/2023"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=stf&tipo=ADPF&nr=783"
+baixado_em: 2026-12-21
 ---
 
 # ADPF nº 783 do STF
@@ -24,26 +23,6 @@ São incompatíveis com a Constituição Federal de 1988 a concessão e, ainda, 
 {
   "cautelar": "NAO",
   "decisao": "MERITO",
-  "highlight": {
-    "tese": "São incompatíveis com a Constituição Federal de 1988 a concessão e, ainda, a continuidade do pagamento de pensões mensais vitalícias não decorrentes do RGPS a dependentes de prefeitos e vice-prefeitos, em razão do mero exercício do mandato eletivo.",
-    "tese_snippet": "São incompatíveis com a Constituição Federal de 1988 a concessão e, ainda, a continuidade do pagamento de pensões mensais vitalícias não decorrentes do RGPS a dependentes de prefeitos e vice-prefeitos, em razão do mero exercício do mandato eletivo."
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "stf-adpf-783",
   "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=767431518",
   "nr": "783",

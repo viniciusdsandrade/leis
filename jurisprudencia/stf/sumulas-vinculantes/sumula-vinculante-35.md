@@ -4,52 +4,25 @@ tribunal: "STF"
 tipo: "Súmula vinculante"
 numero: "35"
 data:
-situacao: "APROVADO"
+situacao: "Aprovado"
+revogada: false
 id_bnp: "stf-sv-35"
 atualizacao_fonte: "22/05/2025"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=stf&tipo=SV&nr=35"
+baixado_em: 2026-12-21
 ---
 
 # Súmula vinculante nº 35 do STF
 
-## Questão
+## Enunciado
 
-A homologação da transação penal prevista no artigo 76 da Lei 9.099/1995 não faz coisa julgada material e, descumpridas suas cláusulas, retoma-se a situação anterior, possibilitando-se ao Ministério Público a continuidade da persecução penal mediante oferecimento de denúncia ou requisição de inquérito policial. 
-
-## Tese
-
-não informado
-
-## Situação
-
-APROVADO
+A homologação da transação penal prevista no artigo 76 da Lei 9.099/1995 não faz coisa julgada material e, descumpridas suas cláusulas, retoma-se a situação anterior, possibilitando-se ao Ministério Público a continuidade da persecução penal mediante oferecimento de denúncia ou requisição de inquérito policial.
 
 ## Registro original do CNJ
 
 ```json
 {
-  "highlight": {
-    "tese": "não informado",
-    "tese_snippet": "não informado"
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "stf-sv-35",
   "nr": 35,
   "orgao": "STF",

@@ -6,17 +6,17 @@ numero: "83"
 data:
 situacao: "Não há repercussão geral. Leading case: transitado em julgado"
 id_bnp: "stf-rg-83"
-atualizacao_fonte: "06/10/2026"
+atualizacao_fonte: "15/10/2026"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=stf&tipo=RG&nr=83"
+baixado_em: 2026-12-21
 ---
 
 # Tema de repercussão geral nº 83 do STF
 
 ## Questão
 
-Responsabilidade civil do Estado por indenização em virtude de demora excessiva e injustificada na apreciação do pedido de aposentadoria de servidor público. 
+Responsabilidade civil do Estado por indenização em virtude de demora excessiva e injustificada na apreciação do pedido de aposentadoria de servidor público.
 
 ## Tese
 
@@ -30,64 +30,6 @@ Não há repercussão geral. Leading case: transitado em julgado
 
 ```json
 {
-  "highlight": {
-    "tese": "A questão da responsabilidade civil do Estado por indenização em virtude de demora excessiva e injustificada na apreciação do pedido de aposentadoria de servidor público não tem repercussão geral, pois ausente relevância econômica, política, social ou jurídica que transcenda ao interesse das partes.",
-    "tese_snippet": "A questão da responsabilidade civil do Estado por indenização em virtude de demora excessiva e injustificada na apreciação do pedido de aposentadoria de servidor público não tem repercussão geral, pois ausente relevância econômica, política, social ou jurídica que transcenda ao interesse das partes."
-  },
-  "historico": [
-    {
-      "dataCriacao": "2026-10-13T00:00:00.000-03:00",
-      "situacao": "Acórdão Publicado"
-    },
-    {
-      "dataCriacao": "2026-09-14T00:00:00.000-03:00",
-      "situacao": "Mérito Julgado"
-    },
-    {
-      "dataCriacao": "2026-09-10T00:00:00.000-03:00",
-      "situacao": "Afetado"
-    }
-  ],
-  "id": "stf-rg-83",
-  "nr": 83,
-  "orgao": "STF",
-  "processosParadigma": [
-    {
-      "classe": 1348,
-      "link": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=2611015",
-      "numero": "584186"
-    }
-  ],
-  "questao": "Responsabilidade civil do Estado por indenização em virtude de demora excessiva e injustificada na apreciação do pedido de aposentadoria de servidor público. ",
-  "situacao": "Não há repercussão geral. Leading case: transitado em julgado",
-  "tese": "A questão da responsabilidade civil do Estado por indenização em virtude de demora excessiva e injustificada na apreciação do pedido de aposentadoria de servidor público não tem repercussão geral, pois ausente relevância econômica, política, social ou jurídica que transcenda ao interesse das partes.",
-  "tipo": "RG",
-  "ultimaAtualizacao": "06/10/2026"
-}
-```
-
-## Outra versão oficial capturada pelo CNJ
-
-```json
-{
-  "highlight": {
-    "tese": "A questão da responsabilidade civil do Estado por indenização em virtude de demora excessiva e injustificada na apreciação do pedido de aposentadoria de servidor público não tem repercussão geral, pois ausente relevância econômica, política, social ou jurídica que transcenda ao interesse das partes.",
-    "tese_snippet": "A questão da responsabilidade civil do Estado por indenização em virtude de demora excessiva e injustificada na apreciação do pedido de aposentadoria de servidor público não tem repercussão geral, pois ausente relevância econômica, política, social ou jurídica que transcenda ao interesse das partes."
-  },
-  "historico": [
-    {
-      "dataCriacao": "2026-10-13T00:00:00.000-03:00",
-      "situacao": "Acórdão Publicado"
-    },
-    {
-      "dataCriacao": "2026-09-14T00:00:00.000-03:00",
-      "situacao": "Mérito Julgado"
-    },
-    {
-      "dataCriacao": "2026-09-10T00:00:00.000-03:00",
-      "situacao": "Afetado"
-    }
-  ],
   "id": "stf-rg-83",
   "nr": 83,
   "orgao": "STF",

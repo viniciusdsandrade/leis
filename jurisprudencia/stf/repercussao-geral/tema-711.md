@@ -6,10 +6,10 @@ numero: "711"
 data:
 situacao: "Não há repercussão geral (questão infraconstitucional). Leading case: transitado em julgado"
 id_bnp: "stf-rg-711"
-atualizacao_fonte: "06/10/2026"
+atualizacao_fonte: "15/10/2026"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=stf&tipo=RG&nr=711"
+baixado_em: 2026-12-21
 ---
 
 # Tema de repercussão geral nº 711 do STF
@@ -20,7 +20,7 @@ Possibilidade de percepção, por servidor público de universidade estadual, da
 
 ## Tese
 
-A questão do pagamento retroativo da Vantagem Promocional (VPRO) aos servidores estaduais autárquicos da Universidade Estadual Paulista Júlio Mesquita Filho - UNESP tem natureza  infraconstitucional e a ela se atribuem os efeitos da ausência de repercussão geral, nos termos do precedente fixado no RE n. 584.608, rel. a Ministra Ellen Gracie, DJe 13/03/2009.
+A questão do pagamento retroativo da Vantagem Promocional (VPRO) aos servidores estaduais autárquicos da Universidade Estadual Paulista Júlio Mesquita Filho - UNESP tem natureza infraconstitucional e a ela se atribuem os efeitos da ausência de repercussão geral, nos termos do precedente fixado no RE n. 584.608, rel. a Ministra Ellen Gracie, DJe 13/03/2009.
 
 ## Situação
 
@@ -30,64 +30,6 @@ Não há repercussão geral (questão infraconstitucional). Leading case: transi
 
 ```json
 {
-  "highlight": {
-    "tese": "A questão do pagamento retroativo da Vantagem Promocional (VPRO) aos servidores estaduais autárquicos da Universidade Estadual Paulista Júlio Mesquita Filho - UNESP tem natureza  infraconstitucional e a ela se atribuem os efeitos da ausência de repercussão geral, nos termos do precedente fixado no RE n. 584.608, rel. a Ministra Ellen Gracie, DJe 13/03/2009.",
-    "tese_snippet": "A questão do pagamento retroativo da Vantagem Promocional (VPRO) aos servidores estaduais autárquicos da Universidade Estadual Paulista Júlio Mesquita Filho - UNESP tem natureza infraconstitucional e a ela se atribuem os efeitos da ausência de repercussão geral, nos termos do precedente fixado no RE n. 584.608, rel. a Ministra Ellen Gracie, DJe 13/03/2009."
-  },
-  "historico": [
-    {
-      "dataCriacao": "2026-10-13T00:00:00.000-03:00",
-      "situacao": "Acórdão Publicado"
-    },
-    {
-      "dataCriacao": "2026-09-14T00:00:00.000-03:00",
-      "situacao": "Mérito Julgado"
-    },
-    {
-      "dataCriacao": "2026-09-10T00:00:00.000-03:00",
-      "situacao": "Afetado"
-    }
-  ],
-  "id": "stf-rg-711",
-  "nr": 711,
-  "orgao": "STF",
-  "processosParadigma": [
-    {
-      "classe": 11880,
-      "link": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=4478680",
-      "numero": "777323"
-    }
-  ],
-  "questao": "Possibilidade de percepção, por servidor público de universidade estadual, da denominada Vantagem Promoção (VPRO), referente a período retroativo no qual a regulamentação da gratificação permaneceu suspensa.",
-  "situacao": "Não há repercussão geral (questão infraconstitucional). Leading case: transitado em julgado",
-  "tese": "A questão do pagamento retroativo da Vantagem Promocional (VPRO) aos servidores estaduais autárquicos da Universidade Estadual Paulista Júlio Mesquita Filho - UNESP tem natureza  infraconstitucional e a ela se atribuem os efeitos da ausência de repercussão geral, nos termos do precedente fixado no RE n. 584.608, rel. a Ministra Ellen Gracie, DJe 13/03/2009.",
-  "tipo": "RG",
-  "ultimaAtualizacao": "06/10/2026"
-}
-```
-
-## Outra versão oficial capturada pelo CNJ
-
-```json
-{
-  "highlight": {
-    "tese": "A questão do pagamento retroativo da Vantagem Promocional (VPRO) aos servidores estaduais autárquicos da Universidade Estadual Paulista Júlio Mesquita Filho - UNESP tem natureza  infraconstitucional e a ela se atribuem os efeitos da ausência de repercussão geral, nos termos do precedente fixado no RE n. 584.608, rel. a Ministra Ellen Gracie, DJe 13/03/2009.",
-    "tese_snippet": "A questão do pagamento retroativo da Vantagem Promocional (VPRO) aos servidores estaduais autárquicos da Universidade Estadual Paulista Júlio Mesquita Filho - UNESP tem natureza infraconstitucional e a ela se atribuem os efeitos da ausência de repercussão geral, nos termos do precedente fixado no RE n. 584.608, rel. a Ministra Ellen Gracie, DJe 13/03/2009."
-  },
-  "historico": [
-    {
-      "dataCriacao": "2026-10-13T00:00:00.000-03:00",
-      "situacao": "Acórdão Publicado"
-    },
-    {
-      "dataCriacao": "2026-09-14T00:00:00.000-03:00",
-      "situacao": "Mérito Julgado"
-    },
-    {
-      "dataCriacao": "2026-09-10T00:00:00.000-03:00",
-      "situacao": "Afetado"
-    }
-  ],
   "id": "stf-rg-711",
   "nr": 711,
   "orgao": "STF",

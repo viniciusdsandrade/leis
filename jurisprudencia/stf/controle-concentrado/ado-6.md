@@ -4,12 +4,11 @@ tribunal: "STF"
 tipo: "ADO"
 numero: "6"
 data:
-situacao: ""
 id_bnp: "stf-ado-6"
 atualizacao_fonte: "01/07/2016"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=stf&tipo=ADO&nr=6"
+baixado_em: 2026-12-21
 ---
 
 # ADO nº 6 do STF
@@ -20,22 +19,6 @@ baixado_em: 2026-10-15
 {
   "cautelar": "NAO",
   "decisao": "EMBARGOS_DE_DECLARACAO",
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "stf-ado-6",
   "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=11603051",
   "nr": "6",
@@ -49,28 +32,12 @@ baixado_em: 2026-10-15
 }
 ```
 
-## Outra versão oficial capturada pelo CNJ
+## Outra decisão, no registro do CNJ
 
 ```json
 {
   "cautelar": "NAO",
   "decisao": "MERITO",
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "stf-ado-6",
   "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=8050953",
   "nr": "6",

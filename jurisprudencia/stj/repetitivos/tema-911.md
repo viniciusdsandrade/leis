@@ -8,8 +8,8 @@ situacao: "Sobrestado"
 sequencial_precedente: "1171"
 versao_texto: "dados abertos do tribunal"
 fonte: "https://dadosabertos.web.stj.jus.br/dataset/4238da2f-c07b-4c1a-b345-4402accacdcf/resource/df29da13-7d6b-41ba-ad96-cd1a5bbd191c/download/temas.csv"
-fonte_atualizada_em: "2026-10-09T17:18:11.676536"
-baixado_em: 2026-10-15
+fonte_atualizada_em: "2026-12-21T11:31:02.120915"
+baixado_em: 2026-12-21
 ---
 
 # Tema repetitivo nº 911 do STJ
@@ -74,4 +74,4 @@ S1
 
 ### descricaoRepercussaoGeral
 
-Adoção do piso nacional estipulado pela Lei federal 11.738/2008 como base para o vencimento inicial da carreira do magistério da Educação Básica estadual, com reflexos nos demais níveis, faixas e classes da carreira escalonada.
+<p>Adoção do piso nacional estipulado pela Lei federal 11.738/2008 como base para o vencimento inicial da carreira do magistério da Educação Básica estadual, com reflexos nos demais níveis, faixas e classes da carreira escalonada.</p>

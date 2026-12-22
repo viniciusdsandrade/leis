@@ -1,10 +1,10 @@
 # Progresso
 
-Gerado em 21/12/2026 21:09:31 (America/Recife). Escopo: `scripts/plano.py`.
+Gerado em 21/12/2026 22:21:30 (America/Recife). Escopo: `scripts/plano.py`.
 
 Percentuais usam somente documentos e metas das séries com universo estimado ou contado. Séries sem meta ficam fora do cálculo. Cada série contribui até sua própria meta. Volume não comprova integralidade das fontes ou qualidade das conversões.
 
-**1.589.680 documentos · 1.434.852 / ~12.895.015 nas séries com meta (11.1%) · 29.040 sem meta**
+**1.593.071 documentos · 1.438.248 / ~12.898.365 nas séries com meta (11.2%) · 29.040 sem meta**
 
 ![progresso](progresso.svg)
 
@@ -93,7 +93,7 @@ Decretos de promulgação de tratados: contados por esse índice, porque os arqu
 
 Diários oficiais e portais de órgãos e tribunais.
 
-896.019 documentos · 760.122 / ~1.991.536 nas séries com meta (38.2%) · 16.059 sem meta
+899.410 documentos · 763.518 / ~1.994.886 nas séries com meta (38.3%) · 16.059 sem meta
 
 ### Infralegal — tributário
 
@@ -255,28 +255,34 @@ Diários oficiais e portais de órgãos e tribunais.
 
 ### Jurisprudência vinculante
 
-11.701 documentos · 11.696 / ~14.802 nas séries com meta (79.0%) · 0 sem meta
+12.194 / ~15.254 documentos (79.9%)
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
 | ✅ | Súmulas vinculantes do STF | 62 | 62 | `jurisprudencia/stf/sumulas-vinculantes` | CNJ — Pangea/BNP (precedentes do STF) |
 | ✅ | Súmulas do STF | 736 | 736 | `jurisprudencia/stf/sumulas` | stf.jus.br |
-| ✅ | Temas de repercussão geral | 1.494 | 1.489 | `jurisprudencia/stf/repercussao-geral` | CNJ — Pangea/BNP (precedentes do STF) |
-| 🟦 | Controle concentrado com eficácia erga omnes (ADI, ADC, ADPF, ADO) | 5.198 | 8.000 | `jurisprudencia/stf/controle-concentrado` | stf.jus.br |
-| ✅ | Súmulas do STJ | 649 | 649 | `jurisprudencia/stj/sumulas` | stj.jus.br |
+| ✅ | Temas de repercussão geral | 1.510 | 1.510 | `jurisprudencia/stf/repercussao-geral` | CNJ — Pangea/BNP (precedentes do STF) |
+| 🟦 | Controle concentrado com eficácia erga omnes (ADI, ADC, ADPF, ADO) | 5.242 | 8.000 | `jurisprudencia/stf/controle-concentrado` | CNJ — Pangea/BNP (ações do STF com decisão cadastrada) |
+| ✅ | Súmulas do STJ | 676 | 676 | `jurisprudencia/stj/sumulas` | stj.jus.br (caderno, até a 649) e CNJ — Pangea/BNP |
 | ✅ | Temas de recursos repetitivos (STJ) | 1.474 | 1.474 | `jurisprudencia/stj/repetitivos` | STJ — dados abertos, Temas.csv (números únicos) |
-| ✅ | Súmulas, orientações jurisprudenciais e precedentes normativos do TST | 1.292 | 1.292 | `jurisprudencia/tst` | tst.jus.br (livro de setembro de 2025) |
-| 🟦 | Súmulas do TCU, TNU, STM e TSE | 398 | 700 | `jurisprudencia/outros-tribunais`, `jurisprudencia/tnu/sumulas` | tcu.gov.br, cjf.jus.br, stm.jus.br, tse.jus.br |
+| ✅ | Temas de relevância da questão federal (STJ) | 28 | 28 | `jurisprudencia/stj/relevancia` | STJ — dados abertos, Temas.csv (números únicos) |
+| ✅ | Assunção de competência e uniformização de interpretação de lei (STJ) | 49 | 49 | `jurisprudencia/stj/assuncao-de-competencia`, `jurisprudencia/stj/uniformizacao` | STJ — dados abertos, Temas.csv (números únicos) |
+| ✅ | Súmulas, orientações jurisprudenciais e precedentes normativos do TST | 1.292 | 1.292 | `jurisprudencia/tst/sumulas`, `jurisprudencia/tst/orientacoes-jurisprudenciais`, `jurisprudencia/tst/precedentes-normativos` | tst.jus.br (livro de setembro de 2025) |
+| ✅ | Recursos repetitivos, IAC e IRDR do TST | 327 | 327 | `jurisprudencia/tst/repetitivos`, `jurisprudencia/tst/assuncao-de-competencia`, `jurisprudencia/tst/irdr` | CNJ — Pangea/BNP (precedentes do TST) |
+| 🟦 | Súmulas do TCU, TNU, STM e TSE | 400 | 700 | `jurisprudencia/outros-tribunais`, `jurisprudencia/tnu/sumulas` | tcu.gov.br, cjf.jus.br, stm.jus.br, tse.jus.br |
 | 🟦 | Regimentos internos dos tribunais superiores | 4 | 6 | `jurisprudencia/regimentos` | portais dos tribunais |
 | ✅ | Temas de uniformização da TNU, incluindo cancelados | 394 | 394 | `jurisprudencia/tnu/uniformizacao` | CNJ — Pangea/BNP (precedentes da TNU) |
 
-### Súmulas do TRF4
+### Precedentes dos tribunais regionais e estaduais
 
-136 / ~136 documentos (100.0%)
+3.034 / ~3.034 documentos (100.0%)
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
-| ✅ | Súmulas, incluindo canceladas | 136 | 136 | `jurisprudencia/trf4/sumulas` | https://www.trf4.jus.br/trf4/controlador.php?acao=sumulas_trf4 |
+| ✅ | Súmulas do TRF4, incluindo canceladas | 136 | 136 | `jurisprudencia/trf4/sumulas` | https://www.trf4.jus.br/trf4/controlador.php?acao=sumulas_trf4 |
+| ✅ | IRDR, IAC e súmulas dos tribunais regionais federais | 285 | 285 | `jurisprudencia/trf*/irdr`, `jurisprudencia/trf*/assuncao-de-competencia`, `jurisprudencia/trf3/sumulas` | CNJ — Pangea/BNP (o que cada tribunal cadastra) |
+| ✅ | IRDR, IAC, súmulas e orientações dos tribunais de justiça | 1.683 | 1.683 | `jurisprudencia/tj*` | CNJ — Pangea/BNP (o que cada tribunal cadastra) |
+| ✅ | IRDR, IAC, súmulas e orientações dos tribunais regionais do trabalho | 930 | 930 | `jurisprudencia/trt*` | CNJ — Pangea/BNP (o que cada tribunal cadastra) |
 
 ### Decretos dos governadores
 

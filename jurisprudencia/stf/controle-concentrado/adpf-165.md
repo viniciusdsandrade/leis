@@ -4,12 +4,11 @@ tribunal: "STF"
 tipo: "ADPF"
 numero: "165"
 data:
-situacao: ""
 id_bnp: "stf-adpf-165"
-atualizacao_fonte: "22/06/2011"
+atualizacao_fonte: "26/05/2025"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=stf&tipo=ADPF&nr=165"
+baixado_em: 2026-12-21
 ---
 
 # ADPF nº 165 do STF
@@ -19,57 +18,7 @@ baixado_em: 2026-10-15
 ```json
 {
   "cautelar": "NAO",
-  "decisao": "AGRAVO_REGIMENTAL",
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
-  "id": "stf-adpf-165",
-  "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=AC&docID=626412",
-  "nr": "165",
-  "orgao": "STF",
-  "possuiDecisoes": true,
-  "textoDecisao": "O Tribunal, por unanimidade e nos termos do voto do Relator, não conheceu do recurso de agravo. Votou o Presidente, Ministro Cezar Peluso. Impedido o Senhor Ministro Luiz Fux. Ausentes a Senhora Ministra Ellen Gracie, em participação no World Justice Forum III, em Barcelona, na Espanha; o Senhor Ministro Joaquim Barbosa, licenciado; o Senhor Ministro Dias Toffoli, justificadamente e, neste julgamento, o Senhor Ministro Gilmar Mendes. Plenário, 22.06.2011.",
-  "textoEmenta": "Ementa: ARGUIÇÃO DE DESCUMPRIMENTO DE PRECEITO FUNDAMENTAL. LIMINAR INDEFERIDA. AGRAVO REGIMENTAL. DESISTÊNCIA. NÃO CONHECIDO. I - Agravo regimental não conhecido, em virtude de pedido de desistência.",
-  "tipo": "ADPF",
-  "ultimaAtualizacao": "22/06/2011"
-}
-```
-
-## Outra versão oficial capturada pelo CNJ
-
-```json
-{
-  "cautelar": "NAO",
   "decisao": "MERITO",
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "stf-adpf-165",
   "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=787809719",
   "nr": "165",
@@ -80,5 +29,42 @@ baixado_em: 2026-10-15
   "textoEmenta": "Ementa: DIREITO CONSTITUCIONAL E ECONÔMICO. ARGUIÇÃO DE DESCUMPRIMENTO DE PRECEITO FUNDAMENTAL. PLANOS ECONÔMICOS. EXPURGOS INFLACIONÁRIOS EM CADERNETAS DE POUPANÇA. CONSTITUCIONALIDADE DOS PLANOS BRESSER, VERÃO, COLLOR I E COLLOR II. HOMOLOGAÇÃO DE ACORDO COLETIVO. PROCEDÊNCIA DO PEDIDO. I. Caso em exame 1. Arguição de Descumprimento de Preceito Fundamental (ADPF) ajuizada pela Confederação Nacional do Sistema Financeiro – CONSIF, com a participação de múltiplos amici curiae, para questionar a constitucionalidade dos planos econômicos adotados entre 1986 e 1991 — Cruzado, Bresser, Verão, Collor I e Collor II — e a eventual existência de direito à recomposição de diferenças de correção monetária nos depósitos de caderneta de poupança em decorrência dos chamados expurgos inflacionários. A ação foi suspensa por sucessivos acordos firmados entre instituições bancárias e poupadores, homologados pelo STF, com a interveniência da AGU, FEBRABAN, IDEC e FEBRAPO, alcançando mais de 326 mil adesões e pagamentos superiores a cinco bilhões de reais. II. Questão em discussão 2. Há duas questões em discussão: (i) definir se os Planos Econômicos Bresser, Verão, Collor I e Collor II são compatíveis com a Constituição Federal; (ii) estabelecer os efeitos jurídicos do acordo coletivo homologado no curso da ADPF, especialmente quanto à sua aplicação aos poupadores que ainda não aderiram. III. Razões de decidir 3. O julgamento definitivo da ADPF se impõe, mesmo após o amplo êxito do acordo coletivo, para assegurar a segurança jurídica e extinguir a relação processual inaugurada. 4. A constitucionalidade dos planos econômicos deve ser aferida à luz do contexto socioeconômico vivido entre 1986 e 1991, período de tentativa de controle da hiperinflação, com políticas heterodoxas de congelamento de preços, contenção da emissão de moeda e reformas institucionais. 5. Os planos econômicos são compatíveis com o art. 170 da CF/88, que impõe ao Estado o dever de preservar a ordem econômica e financeira. 6. O Supremo já reconheceu a constitucionalidade de normas associadas à mudança do regime monetário, como o art. 38 da Lei 8.880/94 (Plano Real), em precedentes como a ADPF 77. 7. A autocomposição homologada no curso da ADPF, apesar de não tratar da constitucionalidade dos planos, teve papel central na solução consensual de conflitos massificados e na pacificação social, consolidando a jurisdição constitucional consensual como caminho legítimo no STF. 8. A representatividade das entidades signatárias do acordo coletivo foi validamente reconhecida no momento da homologação, conferindo eficácia coletiva à solução negociada. 9. O STF reafirma a constitucionalidade dos planos e a validade do acordo coletivo como instrumento legítimo e eficaz de superação de litígios estruturais. IV. Dispositivo e tese 10. Pedido procedente. Tese de julgamento: “1. É constitucional a adoção dos Planos Econômicos Bresser, Verão, Collor I e Collor II, por configurarem medidas legítimas de política econômica voltadas à preservação da ordem monetária. 2. A homologação do acordo coletivo firmado entre instituições financeiras e entidades representativas de poupadores possui eficácia para a solução de demandas individuais e coletivas relativas aos expurgos inflacionários, sem necessidade de manifestação individual de todos os interessados. 3. A jurisdição constitucional admite a autocomposição como método legítimo e eficaz para a resolução de litígios complexos e estruturais, inclusive no controle abstrato de constitucionalidade.” _________ Dispositivos relevantes citados: CF/1988, arts. 5º, caput e XXXVI; 21, VII e VIII; 22, VI, VII e XIX; 48, XIII e XIV; 170. CPC/2015, arts. 3º, § 3º, e 139, V. Jurisprudência relevante citada: STF, ADPF 77, Rel. Min. Dias Toffoli, DJe 05.05.2020; STF, RE 206048, Rel. Min. Marco Aurélio, Rel. p/ Acórdão Min. Nelson Jobim, Tribunal Pleno, DJ 19.10.2001; STF, ADIs 5.956/DF, 5.959/DF e 5.964/DF, Rel. Min. Luiz Fux; STF, ADOs 52/DF e 58/DF, Rel. Min. Dias Toffoli; STF, ADPFs 829/RS e 165/DF, Rel. Min. Ricardo Lewandowski.",
   "tipo": "ADPF",
   "ultimaAtualizacao": "26/05/2025"
+}
+```
+
+## Outra decisão, no registro do CNJ
+
+```json
+{
+  "cautelar": "NAO",
+  "decisao": "ACORDO",
+  "id": "stf-adpf-165",
+  "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=753014930",
+  "nr": "165",
+  "orgao": "STF",
+  "possuiDecisoes": true,
+  "textoAtoImpugnado": "LEG-FED CF ANO-1988 ART-00005 INC-00055 ART-00102 PAR-00001 ART-00127 CF-1988 CONSTITUIÇÃO FEDERAL LEG-FED LEI-007347 ANO-1985 ART-00016 LEI ORDINÁRIA LEG-FED LEI-008078 ANO-1990 ART-00094 ART-00097 ART-00098 ART-00099 ART-00100 ART-00103 CDC-1990 CÓDIGO DE DEFESA DO CONSUMIDOR LEG-FED LEI-009307 ANO-1996 ART-00004 PAR-00002 ART-00013 PAR-00006 LA-1996 LEI DE ARBITRAGEM LEG-FED LEI-009882 ANO-1999 LEI ORDINÁRIA LEG-FED LEI-013105 ANO-2015 ART-00189 INC-00004 ART-00487 INC-00003 ART-00515 INC-00002 ART-00516 INC-00001 CPC-2015 CÓDIGO DE PROCESSO CIVIL",
+  "textoDecisao": "O Tribunal, por unanimidade, homologou o Termo Aditivo ao Acordo Coletivo de Planos Econômicos, com fulcro no art. 487, III, do Código de Processo Civil, pelo prazo de 30 meses, ao término do qual as partes deverão prestar contas do número de aderentes e valores recebidos e a receber, para eventual prorrogação por mais 30 meses, devendo as controvérsias que possam surgir no curso da execução da avença ser solucionadas nestes mesmos autos, nos termos do voto do Relator. Não participou deste julgamento, por motivo de licença médica, o Ministro Dias Toffoli (Presidente). Impedido o Ministro Roberto Barroso. Afirmou suspeição o Ministro Edson Fachin. Plenário, Sessão Virtual de 22.05.2020 a 28.05.2020.",
+  "textoEmenta": "Ementa: TERMO ADITIVO AO ACORDO COLETIVO DE PLANOS ECONÔMICOS. EXPURGOS INFLACIONÁRIOS. VIABILIDADE. LEGITIMADOS COLETIVOS PRIVADOS. NATUREZA DELIBATÓRIA DA HOMOLOGAÇÃO. REQUISITOS FORMAIS PRESENTES. REPRESENTATIVIDADE ADEQUADA. PUBLICIDADE AMPLA. PARECER FAVORÁVEL DO PARQUET. SALVAGUARDAS PROCESSUAIS PRESENTES. PROCESSO COLETIVO COMO INSTRUMENTO DE DEMOCRATIZAÇÃO DO ACESSO À JUSTIÇA. PLEITO GENÉRICO DE SUSPENSÃO DE PROCESSOS. INDEFERIMENTO. HONORÁRIOS ADVOCATÍCIOS CONTINGENTES DEVIDOS. REGRAS RELATIVAS AO CONTRATO DE MANDATO. INCENTIVOS FINANCEIROS PARA ATUAÇÃO NA SOCIEDADE CIVIL NA TUTELA DE DIREITOS COLETIVOS. JUSTA REMUNERAÇÃO DOS PATRONOS DE AÇÕES COLETIVAS. APRIMORAMENTO DO PROCESSO COLETIVO BRASILEIRO. BASE TERRITORIAL DA SENTENÇA COLETIVA. INTERPRETAÇÃO FAVORÁVEL AOS POUPADORES. NÃO VINCULAÇÃO ÀS TESES JURÍDICAS VEICULADAS NO ACORDO. CONTRATOS BANCÁRIOS DE ADESÃO. SUBMISSÃO À ARBITRAGEM. IMPOSSIBILIDADE NO CASO. CARÁTER SIGILOSO DO PROCEDIMENTO. EVENTUAL CONTROVÉRSIA HAVIDA NO CURSO DA EXECUÇÃO DO ADITIVO QUE DEVERÁ SER SOLUCIONADA NESTES MESMOS AUTOS. INCIDENTE PROCESSUAL RESOLVIDO COM A HOMOLOGAÇÃO DO ADITIVO COLETIVO PELO PRAZO DE 30 MESES, COM PRESTAÇÃO DE CONTAS, PARA ANÁLISE DE EVENTUAL PRORROGAÇÃO POR IGUAL PRAZO. I – Pedido de homologação de Termo Aditivo ao Acordo Coletivo de Planos Econômicos que aprimora as condições de anterior Instrumento de Acordo Coletivo, prevendo o pagamento das diferenças relativas aos Planos Econômicos Bresser, Verão, Collor I e Collor II. II – Viabilidade do acordo firmado por legitimados coletivos privados, em processo de índole objetiva, dada a existência de notável conflito intersubjetivo subjacente e a necessidade de conferir-se efetividade à prestação jurisdicional. III – Presença das formalidades extrínsecas e das salvaguardas necessárias para a chancela do acordo, notadamente das relativas à representatividade adequada, publicidade ampla dos atos processuais, admissão de amici curiae e complementação da atuação das partes pela fiscalização do Ministério Público. IV – Indeferimento do pedido genérico de suspensão de processos individuais e coletivos. V – Divergências entre a parte e seu advogado quanto à adesão do acordo solucionam-se por meio das regras relativas ao contrato de mandato. VI – Adoção de um sistema de honorários advocatícios contingentes que é de suma importância para fortalecer a posição do autor coletivo e, consequentemente, do próprio processo coletivo. VII – Cláusulas que fazem referência à base territorial abrangida pela sentença coletiva originária devem ser interpretadas favoravelmente aos poupadores, aplicando-se o art. 103 do Código de Defesa do Consumidor, em detrimento do art. 16 da Lei da Ação Civil Pública, prestigiando-se o atual posicionamento do STJ a respeito, tal como cristalizado no Recurso Especial 1.243.887/PR, julgado sob a sistemática dos recursos repetitivos (Tema 480). VIII – Necessidade de pacificação da controvérsia espelhada nestes autos, a qual, há décadas, se arrasta irresolvida nos distintos foros do País, possibilitando-se aos interessados aderir ou não ao ajuste, conforme a conveniência de cada um. IX – Ausência de comprometimento desta Suprema Corte com as teses jurídicas veiculadas na avença, especialmente aquelas que pretendam, explícita ou implicitamente, vincular terceiras pessoas ou futuras decisões do Poder Judiciário. X – Direitos dos poupadores que não podem estar sujeitos, ainda que indiretamente, à solução arbitral, sob pena de ofensa ao art. 4º, § 2º, da Lei da Arbitragem e, ainda, porque o interesse público que caracteriza este processo contrasta com o sigilo do procedimento arbitral, notadamente aquele levado a efeito pelo Centro de Arbitragem e Mediação da Câmara de Comércio Brasil-Canadá. XI – Eventual controvérsia havida no curso da execução da avença deverá ser solucionada nestes mesmos autos. XI – Homologação de acordo judicial, pelo prazo inicial de 30 meses, prorrogáveis por mais 30 meses, com prestação de contas na forma da fundamentação.",
+  "tipo": "ADPF",
+  "ultimaAtualizacao": "29/05/2020"
+}
+```
+
+## Outra decisão, no registro do CNJ
+
+```json
+{
+  "cautelar": "NAO",
+  "decisao": "AGRAVO_REGIMENTAL",
+  "id": "stf-adpf-165",
+  "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=AC&docID=626412",
+  "nr": "165",
+  "orgao": "STF",
+  "possuiDecisoes": true,
+  "textoDecisao": "O Tribunal, por unanimidade e nos termos do voto do Relator, não conheceu do recurso de agravo. Votou o Presidente, Ministro Cezar Peluso. Impedido o Senhor Ministro Luiz Fux. Ausentes a Senhora Ministra Ellen Gracie, em participação no World Justice Forum III, em Barcelona, na Espanha; o Senhor Ministro Joaquim Barbosa, licenciado; o Senhor Ministro Dias Toffoli, justificadamente e, neste julgamento, o Senhor Ministro Gilmar Mendes. Plenário, 22.06.2011.",
+  "textoEmenta": "Ementa: ARGUIÇÃO DE DESCUMPRIMENTO DE PRECEITO FUNDAMENTAL. LIMINAR INDEFERIDA. AGRAVO REGIMENTAL. DESISTÊNCIA. NÃO CONHECIDO. I - Agravo regimental não conhecido, em virtude de pedido de desistência.",
+  "tipo": "ADPF",
+  "ultimaAtualizacao": "22/06/2011"
 }
 ```

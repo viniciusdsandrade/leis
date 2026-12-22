@@ -1,0 +1,67 @@
+---
+titulo: "IRDR nº 3 do TRT15"
+tribunal: "TRT15"
+tipo: "IRDR"
+numero: "3"
+data:
+situacao: "Transitado em julgado"
+relator: "Desembargadora Luciane Storel"
+id_bnp: "trt15-irdr-3"
+atualizacao_fonte: "09/06/2026"
+versao_texto: "Banco Nacional de Precedentes do CNJ"
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=trt15&tipo=IRDR&nr=3"
+baixado_em: 2026-12-21
+---
+
+# IRDR nº 3 do TRT15
+
+## Questão
+
+ESTABILIDADE GESTANTE. PEDIDO DE INDENIZAÇÃO DO PERÍODO. AINDA QUE ESGOTADO O PERÍODO ESTABILITÁRIO, É DIREITO DA GESTANTE À INDENIZAÇÃO CORRESPONDENTE, MESMO QUE NÃO HAJA PEDIDO DE REINTEGRAÇÃO. RESPONSABILIDADE OBJETIVA DO EMPREGADOR. EXEGESE DO ART. 10, II, ADCT.
+
+## Tese
+
+GESTANTE E PERÍODO DE GARANTIA PROVISÓRIA DE EMPREGO. É DIREITO DA TRABALHADORA GESTANTE O RECEBIMENTO DA INDENIZAÇÃO DO PERÍODO DE GARANTIA PROVISÓRIA NO EMPREGO, MESMO NAS HIPÓTESES EM QUE AJUÍZA A AÇÃO APÓS O ESCOAMENTO DO PERÍODO OU FORMULA APENAS O PEDIDO DE INDENIZAÇÃO. RESPONSABILIDADE OBJETIVA DO EMPREGADOR. EXEGESE DO ART. 10, II, ADCT.". 22/10/2020. Refere- se à Tese Jurídica nº 01, deste Eg. Tribunal.
+
+## Situação
+
+Transitado em julgado
+
+## Decisão de admissão
+
+Considerando o limite de caracteres do campo, o inteiro teor do acórdão pode ser acessado pelo link <https://pje.trt15.jus.br/consultaprocessual/detalhe-processo/0007609-02.2017.5.15.0000/2#539d979>
+
+## Ementa de admissão
+
+TEMA: ESTABILIDADE GESTANTE. PEDIDO DE INDENIZAÇÃO DO PERÍODO. DIREITO DA GESTANTE À INDENIZAÇÃO DO PERÍODO ESTABILITÁRIO, MESMO QUE NÃO HAJA PEDIDO DE REINTEGRAÇÃO E O PERÍODO ESTEJA ESGOTADO. RESPONSABILIDADE OBJETIVA DO EMPREGADOR. EXEGESE DO ART. 10, II, ADCT.
+
+## Ementa de mérito
+
+DECIDO NOS AUTOS DO INCIDENTE DE DEMANDAS REPETITIVAS FIXAR A SEGUINTE TESE JURÍDICA SOBRE O TEMA: GESTANTE E PERÍODO DE GARANTIA PROVISÓRIA DE EMPREGO. É DIREITO DA TRABALHADORA GESTANTE O RECEBIMENTO DA INDENIZAÇÃO DO PERÍODO DE GARANTIA PROVISÓRIA NO EMPREGO, MESMO NAS HIPÓTESES EM QUE AJUÍZA A AÇÃO APÓS O ESCOAMENTO DO PERÍODO OU FORMULA APENAS O PEDIDO DE INDENIZAÇÃO. RESPONSABILIDADE OBJETIVA DO EMPREGADOR. EXEGESE DO ART. 10, II, ADCT., TUDO NOS TERMOS DA FUNDAMENTAÇÃO.
+
+## Acórdão de mérito
+
+Considerando o limite de caracteres do campo, o inteiro teor do acórdão pode ser acessado pelo link <https://pje.trt15.jus.br/consultaprocessual/detalhe-processo/0007609-02.2017.5.15.0000/2#6204da0>
+
+## Registro original do CNJ
+
+```json
+{
+  "id": "trt15-irdr-3",
+  "nr": 3,
+  "orgao": "TRT15",
+  "possuiDecisoes": true,
+  "processosParadigma": [
+    {
+      "classe": 12085,
+      "link": "https://pje.trt15.jus.br/consultaprocessual/detalhe-processo/0007609-02.2017.5.15.0000/2#e571523",
+      "numero": "00076090220175150000"
+    }
+  ],
+  "questao": "ESTABILIDADE GESTANTE. PEDIDO DE INDENIZAÇÃO DO PERÍODO. AINDA QUE ESGOTADO O PERÍODO ESTABILITÁRIO, É DIREITO DA GESTANTE À INDENIZAÇÃO CORRESPONDENTE, MESMO QUE NÃO HAJA PEDIDO DE REINTEGRAÇÃO. RESPONSABILIDADE OBJETIVA DO EMPREGADOR. EXEGESE DO ART. 10, II, ADCT.",
+  "situacao": "Transitado em julgado",
+  "tese": "GESTANTE E PERÍODO DE GARANTIA PROVISÓRIA DE EMPREGO. É DIREITO DA TRABALHADORA GESTANTE O RECEBIMENTO DA INDENIZAÇÃO DO PERÍODO DE GARANTIA PROVISÓRIA NO EMPREGO, MESMO NAS HIPÓTESES EM QUE AJUÍZA A AÇÃO APÓS O ESCOAMENTO DO PERÍODO OU FORMULA APENAS O PEDIDO DE INDENIZAÇÃO. RESPONSABILIDADE OBJETIVA DO EMPREGADOR. EXEGESE DO ART. 10, II, ADCT.\". 22/10/2020. Refere- se à Tese Jurídica nº 01, deste Eg. Tribunal.",
+  "tipo": "IRDR",
+  "ultimaAtualizacao": "09/06/2026"
+}
+```

@@ -9,25 +9,31 @@ versao_texto: "caderno consolidado do tribunal"
 fonte: "https://www.stf.jus.br/arquivo/cms/jurisprudenciaSumula/anexo/Enunciados_Sumulas_STF_1_a_736_Completo.pdf"
 baixado_em: 2026-10-15
 ---
+
 # Súmula nº 80 do STF
 
-SÚMULA 80
-Para a retomada de prédio situado fora do domicílio do locador exige-se a prova da
-necessidade.
+## Enunciado
 
-Data de Aprovação
+Para a retomada de prédio situado fora do domicílio do locador exige-se a prova da necessidade.
+
+## Data de aprovação
+
 Sessão Plenária de 13/12/1963
 
-Fonte de Publicação
-Súmula da Jurisprudência Predominante do Supremo Tribunal Federal - Anexo ao Regimento Interno.
+## Fonte de publicação
+
+Súmula da Jurisprudência Predominante do Supremo Tribunal Federal - Anexo ao Regimento Interno.  
 Edição: Imprensa Nacional, 1964, p. 59.
 
-Referência Legislativa
+## Referência legislativa
+
 Lei nº 1.300/1950, art. 15, V.
 
-Precedentes
-RE 54146
+## Precedentes
+
+RE 54146  
 Publicação: DJ de 24/10/1963
 
-Observação
+## Observação
+
 Veja Súmula 483.

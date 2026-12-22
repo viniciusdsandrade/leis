@@ -1,18 +1,18 @@
 ---
-titulo: "PUIL nº 45 do TNU"
+titulo: "Tema nº 45 da TNU"
 tribunal: "TNU"
 tipo: "PUIL"
 numero: "45"
 data:
 situacao: "Transitado em julgado"
 id_bnp: "tnu-puil-45"
-atualizacao_fonte: "14/10/2026"
+atualizacao_fonte: "20/12/2026"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=tnu&tipo=PUIL&nr=45"
+baixado_em: 2026-12-21
 ---
 
-# PUIL nº 45 do TNU
+# Tema nº 45 da TNU
 
 ## Questão
 
@@ -20,36 +20,20 @@ Saber se o ex-cônjuge que não percebe alimentos tem direito à pensão por mor
 
 ## Tese
 
-É devida pensão por morte ao ex-cônjuge que não percebe alimentos, desde que comprovada dependência econômica superveniente à separação, demonstrada em momento anterior ao óbito.<br>
+É devida pensão por morte ao ex-cônjuge que não percebe alimentos, desde que comprovada dependência econômica superveniente à separação, demonstrada em momento anterior ao óbito.
 
 ## Situação
 
 Transitado em julgado
 
+## Ementa de mérito
+
+[Inteiro teor](https://www2.jf.jus.br/phpdoc/virtus/uploads/IwMUgetr.pdf)
+
 ## Registro original do CNJ
 
 ```json
 {
-  "highlight": {
-    "tese": "É devida pensão por morte ao ex-cônjuge que não percebe alimentos, desde que comprovada dependência econômica superveniente à separação, demonstrada em momento anterior ao óbito.<br>",
-    "tese_snippet": "É devida pensão por morte ao ex-cônjuge que não percebe alimentos, desde que comprovada dependência econômica superveniente à separação, demonstrada em momento anterior ao óbito. "
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "tnu-puil-45",
   "nr": 45,
   "orgao": "TNU",
@@ -58,42 +42,6 @@ Transitado em julgado
   "situacao": "Transitado em julgado",
   "tese": "É devida pensão por morte ao ex-cônjuge que não percebe alimentos, desde que comprovada dependência econômica superveniente à separação, demonstrada em momento anterior ao óbito.<br>",
   "tipo": "PUIL",
-  "ultimaAtualizacao": "14/10/2026"
-}
-```
-
-## Outra versão oficial capturada pelo CNJ
-
-```json
-{
-  "highlight": {
-    "tese": "É devida pensão por morte ao ex-cônjuge que não percebe alimentos, desde que comprovada dependência econômica superveniente à separação, demonstrada em momento anterior ao óbito.<br>",
-    "tese_snippet": "É devida pensão por morte ao ex-cônjuge que não percebe alimentos, desde que comprovada dependência econômica superveniente à separação, demonstrada em momento anterior ao óbito. "
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
-  "id": "tnu-puil-45",
-  "nr": 45,
-  "orgao": "TNU",
-  "possuiDecisoes": true,
-  "questao": "Saber se o ex-cônjuge que não percebe alimentos tem direito à pensão por morte.",
-  "situacao": "Transitado em julgado",
-  "tese": "É devida pensão por morte ao ex-cônjuge que não percebe alimentos, desde que comprovada dependência econômica superveniente à separação, demonstrada em momento anterior ao óbito.<br>",
-  "tipo": "PUIL",
-  "ultimaAtualizacao": "19/10/2026"
+  "ultimaAtualizacao": "20/12/2026"
 }
 ```

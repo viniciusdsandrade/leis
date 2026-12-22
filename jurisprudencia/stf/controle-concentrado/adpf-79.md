@@ -4,12 +4,11 @@ tribunal: "STF"
 tipo: "ADPF"
 numero: "79"
 data:
-situacao: ""
 id_bnp: "stf-adpf-79"
-atualizacao_fonte: "18/06/2007"
+atualizacao_fonte: "28/06/2021"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=stf&tipo=ADPF&nr=79"
+baixado_em: 2026-12-21
 ---
 
 # ADPF nº 79 do STF
@@ -19,23 +18,26 @@ baixado_em: 2026-10-15
 ```json
 {
   "cautelar": "NAO",
+  "decisao": "MERITO",
+  "id": "stf-adpf-79",
+  "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=756598360",
+  "nr": "79",
+  "orgao": "STF",
+  "possuiDecisoes": true,
+  "textoAtoImpugnado": "LEG-FED CF ANO-1988 CF-1988 CONSTITUIÇÃO FEDERAL LEG-FED LEI-009882 ANO-1999 ART-00004 PAR-00001 LEI ORDINÁRIA LEG-FED DEC-067322 ANO-1970 DECRETO LEG-FED SUV-000037 SÚMULA VINCULANTE DO SUPREMO TRIBUNAL FEDERAL - STF LEG-EST LCP-000003 ANO-1990 LEI COMPLEMENTAR, PE",
+  "textoDecisao": "O Tribunal, por maioria, julgou parcialmente procedente a arguição de descumprimento de preceito fundamental para, tão somente, desconstituir os efeitos dos atos do poder público que conferiram aos professores e respectivos dependentes equiparação salarial, com base no princípio da isonomia, de modo a confirmar a decisão cautelar referendada pelo Plenário, mantendo a eficácia dos provimentos judiciais já revestidos por coisa julgada, bem como aqueles proferidos após o início da vigência da Lei Complementar Estadual nº 3, de 22.8.1990, nos termos do voto do Relator, vencido o Ministro Marco Aurélio, que inadmitia a arguição. Plenário, Sessão Virtual de 18.6.2021 a 25.6.2021.",
+  "textoEmenta": "Arguição de descumprimento de preceito fundamental. 2. Decisões judiciais que concederam aumento de vencimentos com base no princípio da isonomia. Inconstitucionalidade. 3. Violação à Súmula Vinculante 37. 4. Decisão monocrática que concedeu medida cautelar para suspender os efeitos das decisões judiciais. Referendo parcial, de modo a restabelecer os efeitos das decisões judiciais já transitadas em julgado e das decisões judiciais posteriores à publicação de lei estadual que previu o direito. Precedentes. 5. Arguição de descumprimento de preceito fundamental conhecida e julgada parcialmente procedente.",
+  "tipo": "ADPF",
+  "ultimaAtualizacao": "28/06/2021"
+}
+```
+
+## Outra decisão, no registro do CNJ
+
+```json
+{
+  "cautelar": "NAO",
   "decisao": "AGRAVO_REGIMENTAL",
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "stf-adpf-79",
   "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=AC&docID=479104",
   "nr": "79",

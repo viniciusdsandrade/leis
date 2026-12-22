@@ -23,16 +23,16 @@ atualização deste repositório.
 
 ## O acervo
 
-Em 21/12/2026 eram **1.589.680 documentos**. As contagens por série, com meta, fonte e pasta,
+Em 21/12/2026 eram **1.593.071 documentos**. As contagens por série, com meta, fonte e pasta,
 são regeneradas a cada commit em **[PROGRESSO.md](PROGRESSO.md)**, a partir do escopo definido em
 [`scripts/plano.py`](scripts/plano.py).
 
 | Fase | Escopo | Documentos | Cobertura da meta |
 | --- | --- | ---: | ---: |
 | 1 | Legislação federal e leis estaduais | 529.986 | 91,8% |
-| 2 | Infralegal e jurisprudência | 896.019 | 38,2% |
+| 2 | Infralegal e jurisprudência | 899.410 | 38,3% |
 | 3 | Direito municipal | 163.675 | 1,5% |
-| | **Total** | **1.589.680** | |
+| | **Total** | **1.593.071** | |
 
 [COBERTURA.md](COBERTURA.md) traz os números por esfera e tipo, com as lacunas.
 [estatisticas.html](estatisticas.html) reúne gráficos sobre o acervo num arquivo único, que abre
@@ -120,7 +120,7 @@ federal/<tipo>/AAAA/*.md             legislação federal, de 1822 a hoje
 estaduais/UF/<tipo>/AAAA/*.md        legislação estadual e distrital
 estaduais/PR/cadastros-repetidos.json  números do Paraná com mais de um registro na fonte (só os agrupa)
 reguladores/<orgao>/<tipo>/          atos infralegais federais (CONTRAN, ANVISA, RFB, CMN...)
-jurisprudencia/<tribunal>/           súmulas, temas vinculantes e controle concentrado
+jurisprudencia/<tribunal>/           súmulas, temas, incidentes (IRDR, IAC e PUIL) e controle concentrado
 tratados/                            tratados internacionais internalizados
 tratados/decretos-de-promulgacao.json  índice dos decretos de promulgação que já estão em federal/decretos
 municipais/UF/<municipio>/<tipo>/    legislação municipal

@@ -1,18 +1,18 @@
 ---
-titulo: "PUIL nº 281 do TNU"
+titulo: "Tema nº 281 da TNU"
 tribunal: "TNU"
 tipo: "PUIL"
 numero: "281"
 data:
 situacao: "Transitado em julgado"
 id_bnp: "tnu-puil-281"
-atualizacao_fonte: "14/10/2026"
+atualizacao_fonte: "20/12/2026"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=tnu&tipo=PUIL&nr=281"
+baixado_em: 2026-12-21
 ---
 
-# PUIL nº 281 do TNU
+# Tema nº 281 da TNU
 
 ## Questão
 
@@ -30,26 +30,6 @@ Transitado em julgado
 
 ```json
 {
-  "highlight": {
-    "tese": "É devido o seguro-desemprego no período de defeso para o pescador artesanal no biênio 2015/2016.",
-    "tese_snippet": "É devido o seguro-desemprego no período de defeso para o pescador artesanal no biênio 2015/2016."
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "tnu-puil-281",
   "nr": 281,
   "orgao": "TNU",
@@ -57,41 +37,6 @@ Transitado em julgado
   "situacao": "Transitado em julgado",
   "tese": "É devido o seguro-desemprego no período de defeso para o pescador artesanal no biênio 2015/2016.",
   "tipo": "PUIL",
-  "ultimaAtualizacao": "14/10/2026"
-}
-```
-
-## Outra versão oficial capturada pelo CNJ
-
-```json
-{
-  "highlight": {
-    "tese": "É devido o seguro-desemprego no período de defeso para o pescador artesanal no biênio 2015/2016.",
-    "tese_snippet": "É devido o seguro-desemprego no período de defeso para o pescador artesanal no biênio 2015/2016."
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
-  "id": "tnu-puil-281",
-  "nr": 281,
-  "orgao": "TNU",
-  "questao": "Saber se é devido o seguro-desemprego no período de defeso para o pescador artesanal no biênio 2015/2016.",
-  "situacao": "Transitado em julgado",
-  "tese": "É devido o seguro-desemprego no período de defeso para o pescador artesanal no biênio 2015/2016.",
-  "tipo": "PUIL",
-  "ultimaAtualizacao": "19/10/2026"
+  "ultimaAtualizacao": "20/12/2026"
 }
 ```

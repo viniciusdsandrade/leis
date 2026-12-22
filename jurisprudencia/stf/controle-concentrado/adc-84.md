@@ -4,12 +4,11 @@ tribunal: "STF"
 tipo: "ADC"
 numero: "84"
 data:
-situacao: ""
 id_bnp: "stf-adc-84"
 atualizacao_fonte: "14/10/2024"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=stf&tipo=ADC&nr=84"
+baixado_em: 2026-12-21
 ---
 
 # ADC nº 84 do STF
@@ -24,26 +23,6 @@ A incidência das alíquotas de 0,65% e 4% da contribuição ao PIS e da COFINS 
 {
   "cautelar": "NAO",
   "decisao": "MERITO",
-  "highlight": {
-    "tese": "A incidência das alíquotas de 0,65% e 4% da contribuição ao PIS e da COFINS previstas no art. 1º do Decreto n. 8.426/2015, repristinado pelo Decreto n. 11.374/2023, não está sujeita a anterioridade nonagesimal.",
-    "tese_snippet": "A incidência das alíquotas de 0,65% e 4% da contribuição ao PIS e da COFINS previstas no art. 1º do Decreto n. 8.426/2015, repristinado pelo Decreto n. 11.374/2023, não está sujeita a anterioridade nonagesimal."
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "stf-adc-84",
   "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=781321349",
   "nr": "84",
@@ -58,28 +37,12 @@ A incidência das alíquotas de 0,65% e 4% da contribuição ao PIS e da COFINS 
 }
 ```
 
-## Outra versão oficial capturada pelo CNJ
+## Outra decisão, no registro do CNJ
 
 ```json
 {
   "cautelar": "NAO",
   "decisao": "REFERENDO",
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "stf-adc-84",
   "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=768640669",
   "nr": "84",

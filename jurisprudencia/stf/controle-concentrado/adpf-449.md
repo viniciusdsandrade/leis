@@ -4,12 +4,11 @@ tribunal: "STF"
 tipo: "ADPF"
 numero: "449"
 data:
-situacao: ""
 id_bnp: "stf-adpf-449"
 atualizacao_fonte: "08/05/2019"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=stf&tipo=ADPF&nr=449"
+baixado_em: 2026-12-21
 ---
 
 # ADPF nº 449 do STF
@@ -20,22 +19,6 @@ baixado_em: 2026-10-15
 {
   "cautelar": "NAO",
   "decisao": "MERITO",
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "stf-adpf-449",
   "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=750684777",
   "nr": "449",
@@ -46,5 +29,24 @@ baixado_em: 2026-10-15
   "textoEmenta": "Ementa: DIREITO CONSTITUCIONAL, ADMINISTRATIVO E REGULATÓRIO. PROIBIÇÃO DO LIVRE EXERCÍCIO DA ATIVIDADE DE TRANSPORTE INDIVIDUAL DE PASSAGEIROS. INCONSTITUCIONALIDADE. ESTATUTO CONSTITUCIONAL DAS LIBERDADES. PRINCÍPIOS CONSTITUCIONAIS DA LIVRE INICIATIVA E DO VALOR SOCIAL DO TRABALHO (ART. 1º, IV), DA LIBERDADE PROFISSIONAL (ART. 5º, XIII), DA LIVRE CONCORRÊNCIA (ART. 170, CAPUT), DA DEFESA DO CONSUMIDOR (ART. 170, V) E DA BUSCA PELO PLENO EMPREGO (ART. 170, VIII). IMPOSSIBILIDADE DE ESTABELECIMENTO DE RESTRIÇÕES DE ENTRADA EM MERCADOS. MEDIDA DESPROPORCIONAL. NECESSIDADE DE REVISÃO JUDICIAL. MECANISMOS DE FREIOS E CONTRAPESOS. ADPF JULGADA PROCEDENTE. 1. A Arguição de Descumprimento de Preceito Fundamental é cabível em face de lei municipal, adotando-se como parâmetro de controle preceito fundamental contido na Carta da República, ainda que também cabível em tese o controle à luz da Constituição Estadual perante o Tribunal de Justiça competente. 2. A procuração sem poderes específicos para ajuizar a Arguição de Descumprimento de Preceito Fundamental pode ser regularizada no curso do processo, mercê da instrumentalidade do Direito Processual. 3. A Arguição de Descumprimento de Preceito Fundamental não carece de interesse de agir em razão da revogação da norma objeto de controle, máxime ante a necessidade de fixar o regime aplicável às relações jurídicas estabelecidas durante a vigência da lei, bem como no que diz respeito a leis de idêntico teor aprovadas em outros Municípios. Precedentes: ADI 3306, Relator(a): Min. GILMAR MENDES, Tribunal Pleno, julgado em 17/03/2011; ADI 2418, Relator(a): Min. TEORI ZAVASCKI, Tribunal Pleno, julgado em 04/05/2016; ADI 951 ED, Relator(a): Min. ROBERTO BARROSO, Tribunal Pleno, julgado em 27/10/2016; ADI 4426, Relator(a): Min. DIAS TOFFOLI, Tribunal Pleno, julgado em 09/02/2011; ADI 5287, Relator(a): Min. LUIZ FUX, Tribunal Pleno, julgado em 18/05/2016. 4. A União possui competência privativa para legislar sobre “diretrizes da política nacional de transportes”, “trânsito e transporte” e “condições para o exercício de profissões” (art. 22, IX, XI e XVI, da CRFB), sendo vedado tanto a Municípios dispor sobre esses temas quanto à lei ordinária federal promover a sua delegação legislativa para entes federativos menores, considerando que o art. 22, parágrafo único, da Constituição faculta à Lei complementar autorizar apenas os Estados a legislar sobre questões específicas das referidas matérias. Precedentes: ADI 3136, Relator(a): Min. Ricardo Lewandowski, Tribunal Pleno, julgado em 01/08/2006, DJ 10/11/2006; ADI 2.606, Rel. Min. Maurício Corrêa, Tribunal Pleno, DJ de 07/02/2003; ADI 3.135, Rel. Min. Gilmar Mendes, Tribunal Pleno, DJ de 08/09/2006; e ADI 3.679, Rel. Min. Sepúlveda Pertence, Tribunal Pleno, DJ de 03/08/2007; ARE 639496 RG, Relator(a): Min. Cezar Peluso, julgado em 16/06/2011; ADI 3049, Relator(a): Min. Cezar Peluso, Tribunal Pleno, julgado em 04/06/2007. 5. O motorista particular, em sua atividade laboral, é protegido pela liberdade fundamental insculpida no art. 5º, XIII, da Carta Magna, submetendo-se apenas à regulação proporcionalmente definida em lei federal, pelo que o art. 3º, VIII, da Lei Federal n.º 12.965/2014 (Marco Civil da Internet) e a Lei Federal n.º 12.587/2012, alterada pela Lei n.º 13.640 de 26 de março de 2018, garantem a operação de serviços remunerados de transporte de passageiros por aplicativos. 6. A liberdade de iniciativa garantida pelos artigos 1º, IV, e 170 da Constituição brasileira consubstancia cláusula de proteção destacada no ordenamento pátrio como fundamento da República e é característica de seleto grupo das Constituições ao redor do mundo, por isso que não pode ser amesquinhada para afastar ou restringir injustificadamente o controle judicial de atos normativos que afrontem liberdades econômicas básicas. 7. O constitucionalismo moderno se fundamenta na necessidade de restrição do poder estatal sobre o funcionamento da economia de mercado, sobrepondo-se o Rule of Law às iniciativas autoritárias destinadas a concentrar privilégios, impor o monopólio de meios de produção ou estabelecer salários, preços e padrões arbitrários de qualidade, por gerarem ambiente hostil à competição, à inovação, ao progresso e à distribuição de riquezas. Literatura: ACEMOGLU, Daron; ROBINSON, James. Por que as nações fracassam – As origens do poder, das prosperidade e da pobreza. Trad. Cristiana Serra. 1ª ed. Rio de Janeiro: Elsevier, 2012. 8. A teoria da escolha pública (public choice) vaticina que o processo politico por meio do qual regulações são editadas é frequentemente capturado por grupos de poder interessados em obter, por essa via, proveitos superiores ao que seria possível em um ambiente de livre competição, porquanto um recurso político comumente desejado por esses grupos é o poder estatal de controle de entrada de novos competidores em um dado mercado, a fim de concentrar benefícios em prol de poucos e dispersar prejuízos por toda a sociedade. Literatura: STIGLER, George. “The theory of economic regulation”. in: The Bell Journal of Economics and Management Science, Vol. 2, No. 1 (Spring,1971). 9. O exercício de atividades econômicas e profissionais por particulares deve ser protegido da coerção arbitrária por parte do Estado, competindo ao Judiciário, à luz do sistema de freios e contrapesos estabelecidos na Constituição brasileira, invalidar atos normativos que estabeleçam restrições desproporcionais à livre iniciativa e à liberdade profissional. Jurisprudência: RE nº 414426 Relator(a): Min. ELLEN GRACIE, Tribunal Pleno, julgado em 01/08/2011; RE 511961, Relator(a): Min. GILMAR MENDES, Tribunal Pleno, julgado em 17/06/2009. 10. O sistema constitucional de proteção de liberdades goza de prevalência prima facie, devendo eventuais restrições ser informadas por um parâmetro constitucionalmente legítimo e adequar-se ao teste da proporcionalidade, exi...",
   "tipo": "ADPF",
   "ultimaAtualizacao": "08/05/2019"
+}
+```
+
+## Outra decisão, no registro do CNJ
+
+```json
+{
+  "cautelar": "NAO",
+  "decisao": "AGRAVO_REGIMENTAL",
+  "id": "stf-adpf-449",
+  "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=15000782",
+  "nr": "449",
+  "orgao": "STF",
+  "possuiDecisoes": true,
+  "textoAtoImpugnado": "LEG-FED CF ANO-1988 ART-00005 INC-00078 CF-1988 CONSTITUIÇÃO FEDERAL LEG-FED LEI-006385 ANO-1976 LEI ORDINÁRIA LEG-FED LEI-009868 ANO-1999 ART-00007 PAR-00002 LEI ORDINÁRIA LEG-FED LEI-013105 ANO-2015 ART-00138 \"CAPUT\" CPC-2015 CÓDIGO DE PROCESSO CIVIL LEG-FED RGI ANO-1980 ART-00021 INC-00018 RISTF-1980 REGIMENTO INTERNO DO SUPREMO TRIBUNAL FEDERAL",
+  "textoDecisao": "O Tribunal, por maioria, vencido o Ministro Marco Aurélio, negou provimento ao agravo regimental, nos termos do voto do Relator. O Ministro Alexandre de Moraes acompanhou o Relator com ressalva de entendimento. Plenário, Sessão Virtual de 11.5.2018 a 17.5.2018.",
+  "textoEmenta": "Ementa: AGRAVO REGIMENTAL NA AÇÃO DIRETA DE INCONSTITUCIONALIDADE. PEDIDO DE INGRESSO NO FEITO NA QUALIDADE DE AMICUS CURIAE APÓS A LIBERAÇÃO DO PROCESSO PARA JULGAMENTO. INDEFERIMENTO. POSTULAÇÃO EXTEMPORÂNEA. MERA REITERAÇÃO DE RAZÕES OFERECIDAS POR OUTROS INTERESSADOS. HIPÓTESE QUE NÃO JUSTIFICA A HABILITAÇÃO DE AMICUS CURIAE. AGRAVO DESPROVIDO. 1. Compete ao relator admitir ou não pedido de manifestação de terceiros, na qualidade de amici curiae, nas ações de controle concentrado de constitucionalidade, tendo como norte a relevância da matéria e a representatividade adequada dos postulantes (artigo 7º, § 2º, da Lei Federal 9.868/1999 e artigo 138, caput, do Código de Processo Civil), bem como a conveniência para a instrução da causa e a duração razoável do processo (artigo 5º, LXXVIII, da Constituição Federal). 2. In casu, a agravante postulou o ingresso no feito em momento posterior à liberação do processo para julgamento, o que caracteriza pedido extemporâneo, conforme a jurisprudência sedimentada desta Corte. A admissão do amicus curiae nas ações de controle concentrado de constitucionalidade tem por escopo tão somente o fornecimento de subsídios para o aperfeiçoamento da prestação jurisdicional, não podendo implicar em prejuízo ao regular andamento do processo. 4. A mera reiteração de razões oferecidas por outros interessados, sem o acréscimo de subsídios fáticos ou jurídicos relevantes para a elucidação da controvérsia, não justifica a admissão da habilitação de amicus curiae. 5. Agravo desprovido.",
+  "tipo": "ADPF",
+  "ultimaAtualizacao": "18/05/2018"
 }
 ```

@@ -4,19 +4,18 @@ tribunal: "STF"
 tipo: "ADO"
 numero: "20"
 data:
-situacao: ""
 id_bnp: "stf-ado-20"
 atualizacao_fonte: "14/12/2023"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=stf&tipo=ADO&nr=20"
+baixado_em: 2026-12-21
 ---
 
 # ADO nº 20 do STF
 
 ## Tese
 
-1. Existe omissão inconstitucional relativamente à edição da lei regulamentadora da licença-paternidade, prevista no art. 7º, XIX, da Constituição. 2. Fica estabelecido o prazo de 18 meses para o Congresso Nacional sanar a omissão apontada, contados da publicação da ata de julgamento. 3. Não sobrevindo a lei regulamentadora no prazo acima estabelecido, caberá a este Tribunal fixar o período da licença paternidade.
+1\. Existe omissão inconstitucional relativamente à edição da lei regulamentadora da licença-paternidade, prevista no art. 7º, XIX, da Constituição. 2. Fica estabelecido o prazo de 18 meses para o Congresso Nacional sanar a omissão apontada, contados da publicação da ata de julgamento. 3. Não sobrevindo a lei regulamentadora no prazo acima estabelecido, caberá a este Tribunal fixar o período da licença paternidade.
 
 ## Registro original do CNJ
 
@@ -24,26 +23,6 @@ baixado_em: 2026-10-15
 {
   "cautelar": "NAO",
   "decisao": "MERITO",
-  "highlight": {
-    "tese": "1. Existe omissão inconstitucional relativamente à edição da lei regulamentadora da licença-paternidade, prevista no art. 7º, XIX, da Constituição. 2. Fica estabelecido o prazo de 18 meses para o Congresso Nacional sanar a omissão apontada, contados da publicação da ata de julgamento. 3. Não sobrevindo a lei regulamentadora no prazo acima estabelecido, caberá a este Tribunal fixar o período da licença paternidade.",
-    "tese_snippet": "1. Existe omissão inconstitucional relativamente à edição da lei regulamentadora da licença-paternidade, prevista no art. 7º, XIX, da Constituição. 2. Fica estabelecido o prazo de 18 meses para o Congresso Nacional sanar a omissão apontada, contados da publicação da ata de julgamento. 3. Não sobrevindo a lei regulamentadora no prazo acima estabelecido, caberá a este Tribunal fixar o período da licença paternidade."
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "stf-ado-20",
   "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=775639970",
   "nr": "20",

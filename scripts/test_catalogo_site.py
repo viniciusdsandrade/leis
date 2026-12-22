@@ -189,11 +189,10 @@ class Extracao(unittest.TestCase):
              "Substituição do polo ativo.\n\n### teseFirmada\n\nDispensa o consentimento.\n", "Substituição do polo ativo. Tese: Dispensa o consentimento."),
             ("## Registro SUMULA-LEGADA-5\n\n### NUMERO\n\n1\n\n### ENUNCIADO\n\nSÚMULA TCU 1: Não se compreendem como vencimento.\n",
              "Não se compreendem como vencimento."),
-            # cadernos em PDF: o enunciado, sem o rótulo nem o cabeçalho, ainda que em caixa alta
-            ("Súmula 1\n\nDIREITO CIVIL\n\nEnunciado\nO FORO DO DOMICILIO DO\nALIMENTANDO.\n\nÓrgão Julgador\nSEGUNDA SEÇÃO\n",
-             "O FORO DO DOMICILIO DO ALIMENTANDO."),
-            ("SÚMULA 1\nÉ vedada a expulsão de estrangeiro casado.\n\nData de Aprovação\nSessão Plenária de 13/12/1963\n",
-             "É vedada a expulsão de estrangeiro casado."),
+            # o STJ firmou a tese sem pergunta: é ela o assunto
+            ("## Registro 4782\n\n### numeroPrecedente\n\n1476\n\n### teseFirmada\n\nÉ de direito local a controvérsia.\n", "É de direito local a controvérsia."),
+            # cadernos do STF e do STJ e súmulas do CNJ: o enunciado, ainda que em caixa alta; os outros, sem o cabeçalho do PDF
+            ("## Enunciado\n\nO FORO DO DOMICILIO DO ALIMENTANDO.\n\n## Assunto\n\nDIREITO CIVIL\n", "O FORO DO DOMICILIO DO ALIMENTANDO."),
             ("PODER JUDICIÁRIO\nSUPERIOR TRIBUNAL MILITAR\n\nSÚMULA Nº 18 (DJe Nº 140, de 22.08.2022)\n\n“O art. 28-A do CPP não se aplica”.\n",
              "“O art. 28-A do CPP não se aplica”."),
             # livro do TST: o assunto e o que está em vigor do enunciado, sem publicação, tese que o reafirma nem histórico
@@ -407,7 +406,7 @@ def no_site(secoes, programa, entrada):
     with open(APP_JS, encoding="utf-8") as f:
         fonte = f.read()
     marca = "// ---------------------------------------------------------------- "
-    partes = [fonte[fonte.index("var UFS = {"):].split("};", 1)[0] + "};", "var stop = new Set(), INICIO_DO_TEXTO = 2;",
+    partes = [fonte[fonte.index("var UFS = {"):].split("};", 1)[0] + "};", "var stop = new Set(), SEM_VIGOR = 1, INICIO_DO_TEXTO = 2, OCR = 4, PENDENTE = 8;",
               "function numeroBR(n) { return Number(n).toLocaleString('pt-BR'); }", "function semMarcas(s) { return s; }",
               "function caminhoDe(pasta, arquivo) { return pasta ? pasta + '/' + arquivo : arquivo; }"]
     for secao in secoes:
@@ -445,8 +444,20 @@ class Citacoes(unittest.TestCase):
                                                               ["lei-6500", "Lei nº 6.500", "", "1993-12-29", "6500", 0, 0]],
         "municipais/MG/belo-horizonte/lei-organica/1990": [["lei-organica", "Lei Orgânica", "", "1990-03-21", "", 0, 0]],
         "federal/constituicoes-historicas/1969": [["constituicao-1967-emenda-1-1969", "Emenda nº 1", "", "1969-10-17", "1", 0, 0]],
+        "federal/constituicoes-historicas/1946": [["constituicao-1946", "Constituição de 1946", "", "1946-09-18", "", 0, 0]],
         "": [["constituicao", "Constituição de 1988", "", "", "", 0, 0]],
     }
+    # pasta de jurisprudencia/ -> arquivos
+    PRECEDENTES = {
+        "stf/sumulas": ["sumula-213", "sumula-282", "sumula-346", "sumula-356", "sumula-473"], "stf/sumulas-vinculantes": ["sumula-vinculante-10"],
+        "stf/repercussao-geral": ["tema-69", "tema-930", "tema-1046", "tema-1130"],
+        "stf/controle-concentrado": ["adi-7", "adi-1946", "adi-4357", "adi-4425", "adc-16", "ado-26", "adpf-528"],
+        "stj/sumulas": ["sumula-3", "sumula-7", "sumula-83", "sumula-98"], "stj/repetitivos": ["tema-531", "tema-905", "tema-1009"], "stj/relevancia": ["tema-1475"],
+        "tst/sumulas": ["sumula-267", "sumula-331", "sumula-343"], "tst/orientacoes-jurisprudenciais": ["oj-sdi1-42", "oj-sdi1t-72", "oj-sdi2-32", "oj-sdi2-33", "oj-sdc-5"],
+        "tnu/uniformizacao": ["puil-134", "puil-159"], "trf4/irdr": ["irdr-12"], "tjsp/irdr": ["irdr-4"], "tjrn/assuncao-de-competencia": ["iac-1"],
+        "outros-tribunais/tcu": ["sumula-10", "sumula-11", "sumula-222"],
+    }
+    CATALOGO.update({"jurisprudencia/" + p: [[a, a, "", "", "", 0, 0] for a in arquivos] for p, arquivos in PRECEDENTES.items()})
     PROGRAMA = """
         function docsDaPasta(pasta) { return Promise.resolve(entrada.catalogo[pasta] || []); }
         function anosDaPasta(pasta) {
@@ -455,7 +466,7 @@ class Citacoes(unittest.TestCase):
         }
         Promise.all(entrada.textos.map(function (t) {
           var quem = quemCita(t[0], t[1], t[2]);
-          var citacoes = completarDatas(lerCitacoes(t[2])).concat(lerConstituicoes(t[2])).sort(function (a, b) { return a.ini - b.ini; });
+          var citacoes = completarDatas(lerCitacoes(t[2])).concat(lerConstituicoes(t[2]), lerADCT(t[2], quem), lerPrecedentes(t[2], quem)).sort(function (a, b) { return a.ini - b.ini; });
           return Promise.all(citacoes.map(function (c) {
             return acharCitada(c, quem).then(function (n) {
               return [t[2].slice(c.ini, c.fim), n && n.caminho.replace(/[.]md$/, '') + (c.artigo ? '?art=' + c.artigo : '')];
@@ -532,6 +543,70 @@ class Citacoes(unittest.TestCase):
             # um item de lista que é só o nome
             (self.ACAO, "Constituição Federal de 1988", [("Constituição Federal de 1988", "constituicao")]))
 
+    def test_disposicoes_transitorias(self):
+        ato = "Ato das Disposições Constitucionais Transitórias"
+        self.conferir(
+            (self.FEDERAL, "art. 97 do " + ato + "; ADCT, art. 107-A; o ADCT passa a vigorar",
+             [(ato, "constituicao?art=adct-97"), ("ADCT", "constituicao?art=adct-107-a")]),
+            # os outros artigos da lista são do corpo da Constituição
+            (self.FEDERAL, "arts. 5º, caput, inciso XXIV, e 216, § 1º, da Constituição, e 68 do ADCT", [("Constituição", "constituicao?art=5"), ("ADCT", "constituicao?art=adct-68")]),
+            (self.FEDERAL, "arts. 80, §§ 1º e 2º, do ADCT", [("ADCT", "constituicao?art=adct-80")]),
+            (self.FEDERAL, "Vide art. 96 - ADCT; art. 19 do ADCT da Constituição Federal; art. 5º do ADCT, de 1946",
+             [("ADCT", "constituicao?art=adct-96"), ("ADCT da Constituição Federal", "constituicao?art=adct-19"),
+              ("ADCT, de 1946", "federal/constituicoes-historicas/1946/constituicao-1946?art=adct-5")]),
+            # sem o ano, é o da constituição que valia na data de quem cita, se ela tinha um
+            (("federal/decretos/1951/dec-1.md", "1951-07-25"), "artigo 29 do " + ato, [(ato, "federal/constituicoes-historicas/1946/constituicao-1946?art=adct-29")]),
+            (("federal/decretos/1970/dec-1.md", "1970-07-25"), "artigo 29 do " + ato, []),
+            # o estado e o município também têm um
+            (self.MUNICIPAL, "art. 76-B do ADCT, art. 19 do ADCT da Constituição Federal e art. 7º do ADCT da Constituição do Estado",
+             [("ADCT da Constituição Federal", "constituicao?art=adct-19"),
+              ("ADCT da Constituição do Estado", "estaduais/MG/constituicao/1989/constituicao-mg?art=adct-7")]))
+
+    def test_sumulas_temas_e_acoes(self):
+        stj, tst, tnu = [("jurisprudencia/" + p + "/x.md", "") for p in ("stj/repetitivos", "tst/sumulas", "tnu/uniformizacao")]
+
+        def j(*links):
+            return [(trecho, "jurisprudencia/" + destino) for trecho, destino in links]
+
+        self.conferir(
+            (self.FEDERAL, "Súmulas nos 346 e 473 do Supremo Tribunal Federal; Súmula 331, IV, do TST; Súmula Vinculante nº 10; Súmula 7 do Col. STJ",
+             j(("Súmulas nos 346", "stf/sumulas/sumula-346"), ("473 do Supremo Tribunal Federal", "stf/sumulas/sumula-473"), ("Súmula 331, IV, do TST", "tst/sumulas/sumula-331"),
+               ("Súmula Vinculante nº 10", "stf/sumulas-vinculantes/sumula-vinculante-10"), ("Súmula 7 do Col. STJ", "stj/sumulas/sumula-7"))),
+            (self.FEDERAL, "Súmulas n. 282 e 356-STF e 98-STJ, Súmulas TCU nºs 10 e 11, de 1973, e Enunciado 213 da Súmula da Jurisprudência Predominante do STF",
+             j(("Súmulas n. 282", "stf/sumulas/sumula-282"), ("356-STF", "stf/sumulas/sumula-356"), ("98-STJ", "stj/sumulas/sumula-98"),
+               ("Súmulas TCU nºs 10", "outros-tribunais/tcu/sumula-10"), ("11", "outros-tribunais/tcu/sumula-11"),
+               ("Enunciado 213 da Súmula da Jurisprudência Predominante do STF", "stf/sumulas/sumula-213"))),
+            (self.FEDERAL, "Tema 1.046 da Tabela de Temas de Repercussão Geral do STF, Tema RG nº 1.130, RE 574.706/PR (Tema 69), Tema 905 dos recursos especiais "
+                           "repetitivos, Temas repetitivos nº 531 e nº 1.009, Tema 1475/STJ e Tema 159/TNU",
+             j(("Tema 1.046 da Tabela de Temas de Repercussão Geral do STF", "stf/repercussao-geral/tema-1046"), ("Tema RG nº 1.130", "stf/repercussao-geral/tema-1130"),
+               ("Tema 69", "stf/repercussao-geral/tema-69"), ("Tema 905 dos recursos especiais repetitivos", "stj/repetitivos/tema-905"),
+               ("Temas repetitivos nº 531", "stj/repetitivos/tema-531"), ("1.009", "stj/repetitivos/tema-1009"), ("Tema 1475/STJ", "stj/relevancia/tema-1475"),
+               ("Tema 159/TNU", "tnu/uniformizacao/puil-159"))),
+            (self.FEDERAL, "ADI nº 1.946-5/DF, ADIs 4357 e 4425, ação direta de inconstitucionalidade por omissão nº 26, ADPF nº 528/2017 e ADC 16/DF",
+             j(("ADI nº 1.946-5/DF", "stf/controle-concentrado/adi-1946"), ("ADIs 4357", "stf/controle-concentrado/adi-4357"), ("4425", "stf/controle-concentrado/adi-4425"),
+               ("ação direta de inconstitucionalidade por omissão nº 26", "stf/controle-concentrado/ado-26"), ("ADPF nº 528/2017", "stf/controle-concentrado/adpf-528"),
+               ("ADC 16/DF", "stf/controle-concentrado/adc-16"))),
+            (stj, "Vide IAC 1/TJRN.Vide Súmula 7/STJ. REsp em IRDR 0023203-35.2016.8.26.0000/SP (TEMA 04/TJSP), IRDR n. 12 do TRF da 4ª Região, Súmula 83 desta Corte",
+             j(("IAC 1/TJRN", "tjrn/assuncao-de-competencia/iac-1"), ("Súmula 7/STJ", "stj/sumulas/sumula-7"), ("TEMA 04/TJSP", "tjsp/irdr/irdr-4"),
+               ("IRDR n. 12 do TRF da 4ª Região", "trf4/irdr/irdr-12"), ("Súmula 83 desta Corte", "stj/sumulas/sumula-83"))),
+            (tst, "Revista pela Súmula nº 343 - Res. 48/1995. Revisão do Enunciado nº 267. Ex-Ojs nºs 32 e 33 da SBDI-II, OJ nº 42, II, da SBDI-1, "
+                  "Orientação Jurisprudencial Transitória nº 72 da SBDI-I, OJ 5 da SDC",
+             j(("Súmula nº 343", "tst/sumulas/sumula-343"), ("Enunciado nº 267", "tst/sumulas/sumula-267"), ("Ojs nºs 32", "tst/orientacoes-jurisprudenciais/oj-sdi2-32"),
+               ("33 da SBDI-II", "tst/orientacoes-jurisprudenciais/oj-sdi2-33"), ("OJ nº 42, II, da SBDI-1", "tst/orientacoes-jurisprudenciais/oj-sdi1-42"),
+               ("Orientação Jurisprudencial Transitória nº 72 da SBDI-I", "tst/orientacoes-jurisprudenciais/oj-sdi1t-72"), ("OJ 5 da SDC", "tst/orientacoes-jurisprudenciais/oj-sdc-5"))),
+            (("jurisprudencia/stf/sumulas/sumula-1.md", ""), "Veja Súmula 213 e Súmula 346.", j(("Súmula 213", "stf/sumulas/sumula-213"), ("Súmula 346", "stf/sumulas/sumula-346"))),
+            (tnu, "Vide Tema 134. Vide Tema 905 do STJ", j(("Tema 134", "tnu/uniformizacao/puil-134"), ("Tema 905 do STJ", "stj/repetitivos/tema-905"))))
+
+    def test_precedente_de_tribunal_incerto_fica_sem_link(self):
+        self.conferir(
+            (self.FEDERAL, "Súmula 7; Súmula 7 do CARF; Tema 69; Tema 69 (AC 5); adi 7; ADC 16 bits; ADI nº 1.0000.20.510935-8/000; ADI 7 do Tribunal de Justiça; "
+                           "Enunciado 7 da I Jornada; Súmula 83/STJ, 7 de maio", [("Súmula 83/STJ", "jurisprudencia/stj/sumulas/sumula-83")]),
+            # o "Enunciado nº 3 do STJ" costuma ser o administrativo, e não a Súmula 3
+            (self.FEDERAL, "Enunciado nº 3 do STJ e Súmula 3 do STJ", [("Súmula 3 do STJ", "jurisprudencia/stj/sumulas/sumula-3")]),
+            # no município, a ação direta pode ser a do Tribunal de Justiça
+            (self.MUNICIPAL, "ADIN nº 7", []),
+            (self.MUNICIPAL, "ADI nº 7, julgada pelo STF", [("ADI nº 7", "jurisprudencia/stf/controle-concentrado/adi-7")]))
+
 
 @com_o_site
 class Julgados(unittest.TestCase):
@@ -568,6 +643,40 @@ class Julgados(unittest.TestCase):
                                 "- **Situação:** Trânsito em Julgado\n- **Órgão julgador:** Primeira Seção\n- **Julgamento:** 24/11/2010\n"
                                 "- **Repercussão geral no STF:** [Tema 13](../../stf/repercussao-geral/tema-13.md)\n- **campoNovo:** x_y\n")
 
+    def test_tema_ligado_a_dois_do_stf(self):
+        campos = "".join(f"### {k}\n\n{v}\n\n" for k, v in (("numeroRepercussaoGeralSTF", "852"), ("descricaoRepercussaoGeral", "Primeiro."),
+                                                          ("numeroRepercussaoGeralSTF", "1209"), ("descricaoRepercussaoGeral", "Segundo.")))
+        self.assertEqual(self.legivel("## Registro 1\n\n" + campos), "## Dados do registro\n\n"
+                         "- **Repercussão geral no STF:** [Tema 852](../../stf/repercussao-geral/tema-852.md). Primeiro.\n"
+                         "- **Repercussão geral no STF:** [Tema 1209](../../stf/repercussao-geral/tema-1209.md). Segundo.\n")
+
+    def test_verbete_do_caderno_do_stj(self):
+        def secoes(*pares):
+            return "".join(f"## {nome}\n\n{texto}\n\n" for nome, texto in pares)
+
+        self.assertEqual(self.legivel(secoes(
+            ("Enunciado", "Enunciado."), ("Observação", "Alterada."), ("Assunto", "DIREITO CIVIL"), ("Órgão julgador", "SEGUNDA SEÇÃO"),
+            ("Data da decisão", "11/05/2005"), ("Fonte", "DJ DATA:23/05/2005 PG:00371  \nRLTR VOL.:00012 DEZEMBRO/1996 PG:01635"),
+            ("Referências legislativas",
+             "LEG:FED LEI:005869 ANO:1973  \n***** CPC-73 CÓDIGO DE PROCESSO CIVIL DE 1973  \nART:00100 INC:00002\n\n"
+             "LEG:FED CFD:****** ANO:1988  \n***** CF-88 CONSTITUIÇÃO FEDERAL  \nART:00005 INC:00024\n\n"
+             "LEG:FED CFB:****** ANO:1988  \n***** ADCT-88 ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITORIAS  \nART:00008\n\n"
+             "LEG:FED SUM:******  \n***** SUM(STJ) SÚMULA DO SUPERIOR TRIBUNAL DE JUSTIÇA  \nSUM:000024 SUM:000030\n\n"
+             "LEG:FED ACO:******  \n***** GATT ACORDO GERAL"),
+            ("Precedentes", "REsp 676678 RS 2004/0086677-0 Decisão:18/11/2004  \nDJ DATA:06/12/2004 PG:00338  \nRSSTJ VOL.:00026 PG:00364\n\nCC 1 SP"))),
+            "## Enunciado\n\nEnunciado.\n\n## Observação\n\nAlterada.\n\n## Dados do verbete\n\n"
+            "- **Assunto:** DIREITO CIVIL\n- **Órgão julgador:** SEGUNDA SEÇÃO\n- **Decisão:** 11/05/2005\n"
+            "- **Publicação:** DJ de 23/05/2005, p. 371; RLTR, vol. 12, dezembro/1996, p. 1635\n\n## Referências legislativas\n\n"
+            "- Lei federal nº 5.869/1973, art. 100, II (CPC-73 CÓDIGO DE PROCESSO CIVIL DE 1973)\n"
+            "- Constituição Federal de 1988, art. 5º, XXIV\n- Ato das Disposições Constitucionais Transitórias, art. 8º\n"
+            "- Súmulas nº 24, 30 do STJ\n- FED ACO: GATT ACORDO GERAL\n\n"
+            "## Precedentes\n\n- REsp 676678 RS (2004/0086677-0), julgado em 18/11/2004: DJ de 06/12/2004, p. 338; RSSTJ, vol. 26, p. 364\n- CC 1 SP\n")
+
+    def test_verbete_do_caderno_do_stf_mantem_as_linhas_dos_precedentes(self):
+        precedentes = "## Precedentes\n\nHC 1 RE 2  \nPublicação: DJ de 09/07/1964\n"
+        self.assertEqual(self.legivel("## Enunciado\n\nEnunciado.\n\n## Data de aprovação\n\nSessão Plenária de 13/12/1963\n\n" + precedentes),
+                         "## Enunciado\n\nEnunciado.\n\n## Dados do verbete\n\n- **Aprovação:** Sessão Plenária de 13/12/1963\n\n" + precedentes)
+
     def test_texto_corrido_nao_muda(self):
         sumula = "SÚMULA 1\nÉ vedada a expulsão.\n\n## Precedentes\n\n- HC 38969\n"
         self.assertEqual(self.legivel(sumula), sumula)
@@ -575,6 +684,22 @@ class Julgados(unittest.TestCase):
     def test_ordem_das_decisoes_e_a_do_catalogo(self):
         ordem = no_site(["julgados"], "process.stdout.write(JSON.stringify(Object.keys(DECISOES)));", None)
         self.assertEqual(tuple(ordem), catalogo_site.DECISOES)
+
+
+@com_o_site
+class Pastas(unittest.TestCase):
+    def test_a_norma_seguinte_e_a_do_numero_seguinte(self):
+        # a ordem do catálogo é a do nome do arquivo; as duas sem número vêm depois das numeradas
+        docs = [["lei-1", "", "", "", "1"], ["lei-10", "", "", "", "10"], ["lei-1000", "", "", "", "1.000"], ["lei-2", "", "", "", "2"],
+                ["lei-2-a", "", "", "", "2-A"], ["lei-sn-a", "", "", "2001-01-01", ""], ["lei-sn-b", "", "", "2001-02-01", ""]]
+        programa = """process.stdout.write(JSON.stringify(entrada.map(function (d, k) {
+          return vizinhasPeloNumero(entrada, k, entrada[k][0].indexOf('ad') === 0).map(function (v) { return v && v[0]; });
+        })));"""
+        ordem = ["lei-1", "lei-2", "lei-2-a", "lei-10", "lei-1000", "lei-sn-a", "lei-sn-b"]
+        vizinhas = {d[0]: v for d, v in zip(docs, no_site(["pastas"], programa, docs))}
+        self.assertEqual([vizinhas[n] for n in ordem], [[a, b] for a, b in zip([None] + ordem[:-1], ordem[1:] + [None])])
+        acoes = [["adc-9", "", "", "", "9"], ["adi-10", "", "", "", "10"], ["adi-9", "", "", "", "9"], ["adpf-10", "", "", "", "10"]]
+        self.assertEqual(no_site(["pastas"], programa, acoes), [[None, None], ["adi-9", None], [None, "adi-10"], [None, None]])
 
 
 @com_o_site

@@ -4,12 +4,11 @@ tribunal: "STF"
 tipo: "ADPF"
 numero: "485"
 data:
-situacao: ""
 id_bnp: "stf-adpf-485"
 atualizacao_fonte: "07/12/2020"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=stf&tipo=ADPF&nr=485"
+baixado_em: 2026-12-21
 ---
 
 # ADPF nº 485 do STF
@@ -24,26 +23,6 @@ Verbas estaduais não podem ser objeto de bloqueio, penhora e/ou sequestro para 
 {
   "cautelar": "NAO",
   "decisao": "MERITO",
-  "highlight": {
-    "tese": "Verbas estaduais não podem ser objeto de bloqueio, penhora e/ou sequestro para pagamento de valores devidos em ações trabalhistas, ainda que as empresas reclamadas detenham créditos a receber da administração pública estadual, em virtude do disposto no art. 167, VI e X, da CF, e do princípio da separação de poderes (art. 2º da CF).",
-    "tese_snippet": "Verbas estaduais não podem ser objeto de bloqueio, penhora e/ou sequestro para pagamento de valores devidos em ações trabalhistas, ainda que as empresas reclamadas detenham créditos a receber da administração pública estadual, em virtude do disposto no art. 167, VI e X, da CF, e do princípio da separação de poderes (art. 2º da CF)."
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "stf-adpf-485",
   "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=754952958",
   "nr": "485",

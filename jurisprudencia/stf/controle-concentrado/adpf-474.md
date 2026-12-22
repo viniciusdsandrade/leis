@@ -4,12 +4,11 @@ tribunal: "STF"
 tipo: "ADPF"
 numero: "474"
 data:
-situacao: ""
 id_bnp: "stf-adpf-474"
 atualizacao_fonte: "09/09/2024"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=stf&tipo=ADPF&nr=474"
+baixado_em: 2026-12-21
 ---
 
 # ADPF nº 474 do STF
@@ -24,26 +23,6 @@ O art. 207 da Constituição exige que o regime financeiro-orçamentário aplic�
 {
   "cautelar": "NAO",
   "decisao": "MERITO",
-  "highlight": {
-    "tese": "O art. 207 da Constituição exige que o regime financeiro-orçamentário aplicável às universidades públicas lhes assegure um espaço mínimo de autogestão. Tal diretriz pode ser concretizada inclusive, mas não obrigatoriamente, pelo repasse orçamentário na forma de duodécimos.",
-    "tese_snippet": "O art. 207 da Constituição exige que o regime financeiro-orçamentário aplicável às universidades públicas lhes assegure um espaço mínimo de autogestão. Tal diretriz pode ser concretizada inclusive, mas não obrigatoriamente, pelo repasse orçamentário na forma de duodécimos."
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "stf-adpf-474",
   "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=780463411",
   "nr": "474",

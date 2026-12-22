@@ -1,18 +1,18 @@
 ---
-titulo: "PUIL nº 184 do TNU"
+titulo: "Tema nº 184 da TNU"
 tribunal: "TNU"
 tipo: "PUIL"
 numero: "184"
 data:
 situacao: "Transitado em julgado"
 id_bnp: "tnu-puil-184"
-atualizacao_fonte: "14/10/2026"
+atualizacao_fonte: "20/12/2026"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=tnu&tipo=PUIL&nr=184"
+baixado_em: 2026-12-21
 ---
 
-# PUIL nº 184 do TNU
+# Tema nº 184 da TNU
 
 ## Questão
 
@@ -26,30 +26,14 @@ Saber quais são os reflexos da propositura da ação coletiva na análise da pr
 
 Transitado em julgado
 
+## Ementa de mérito
+
+DIREITO ADMINISTRATIVO - PRESCRIÇÃO - INTERRUPÇÃO DO PRAZO PRESCRICIONAL PARA POSTULAÇÃO EM AÇÃO INDIVIDUAL DO PAGAMENTO DE PARCELAS VENCIDAS DECORRENTES DE VANTAGENS FUNCIONAIS OBTIDAS JUDICIALMENTE, TENDO COMO MARCO INICIAL A DATA DA PROPOSITURA DE AÇÃO CIVIL COLETIVA PELO SINDICATO DA CATEGORIA PROFISSIONAL - IMPOSSIBILIDADE - JURISPRUDÊNCIA PACIFICADA NO ÂMBITO DO C. STJ - TESE FIRMADA: a propositura de Ação Coletiva interrompe a prescrição apenas para o ajuizamento da ação individual, não interrompendo os efeitos da prescrição das parcelas pretéritas cujo marco inicial deve ser o da propositura da ação individual respectiva, ressalvando-se as hipóteses do art. 104 do CDC- RECURSO DA UNIÃO CONHECIDO E PROVIDO
+
 ## Registro original do CNJ
 
 ```json
 {
-  "highlight": {
-    "tese": "\"A propositura de Ação Coletiva interrompe a prescrição apenas para o ajuizamento da ação individual, não interrompendo os efeitos da prescrição das parcelas pretéritas cujo marco inicial deve ser o da propositura da ação individual respectiva, ressalvando-se as hipóteses do art. 104 do CDC.\"",
-    "tese_snippet": "\"A propositura de Ação Coletiva interrompe a prescrição apenas para o ajuizamento da ação individual, não interrompendo os efeitos da prescrição das parcelas pretéritas cujo marco inicial deve ser o da propositura da ação individual respectiva, ressalvando-se as hipóteses do art. 104 do CDC.\""
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "tnu-puil-184",
   "nr": 184,
   "orgao": "TNU",
@@ -65,49 +49,6 @@ Transitado em julgado
   "situacao": "Transitado em julgado",
   "tese": "\"A propositura de Ação Coletiva interrompe a prescrição apenas para o ajuizamento da ação individual, não interrompendo os efeitos da prescrição das parcelas pretéritas cujo marco inicial deve ser o da propositura da ação individual respectiva, ressalvando-se as hipóteses do art. 104 do CDC.\"",
   "tipo": "PUIL",
-  "ultimaAtualizacao": "14/10/2026"
-}
-```
-
-## Outra versão oficial capturada pelo CNJ
-
-```json
-{
-  "highlight": {
-    "tese": "\"A propositura de Ação Coletiva interrompe a prescrição apenas para o ajuizamento da ação individual, não interrompendo os efeitos da prescrição das parcelas pretéritas cujo marco inicial deve ser o da propositura da ação individual respectiva, ressalvando-se as hipóteses do art. 104 do CDC.\"",
-    "tese_snippet": "\"A propositura de Ação Coletiva interrompe a prescrição apenas para o ajuizamento da ação individual, não interrompendo os efeitos da prescrição das parcelas pretéritas cujo marco inicial deve ser o da propositura da ação individual respectiva, ressalvando-se as hipóteses do art. 104 do CDC.\""
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
-  "id": "tnu-puil-184",
-  "nr": 184,
-  "orgao": "TNU",
-  "possuiDecisoes": true,
-  "processosParadigma": [
-    {
-      "classe": 457,
-      "link": "https://eproctnu.cjf.jus.br/eproc/externo_controlador.php?acao=processo_seleciona_publica&acao_origem=processo_consulta_publica&acao_retorno=processo_consulta_publica&num_processo=50036339420164047122",
-      "numero": "50036339420164047122"
-    }
-  ],
-  "questao": "Saber quais são os reflexos da propositura da ação coletiva na análise da prescrição em relação às parcelas vencidas e às ações individuais que tenham por objeto a condenação ao pagamento de diferenças remuneratórias devidas a servidor público.",
-  "situacao": "Transitado em julgado",
-  "tese": "\"A propositura de Ação Coletiva interrompe a prescrição apenas para o ajuizamento da ação individual, não interrompendo os efeitos da prescrição das parcelas pretéritas cujo marco inicial deve ser o da propositura da ação individual respectiva, ressalvando-se as hipóteses do art. 104 do CDC.\"",
-  "tipo": "PUIL",
-  "ultimaAtualizacao": "19/10/2026"
+  "ultimaAtualizacao": "20/12/2026"
 }
 ```

@@ -4,12 +4,11 @@ tribunal: "STF"
 tipo: "ADC"
 numero: "4"
 data:
-situacao: ""
 id_bnp: "stf-adc-4"
-atualizacao_fonte: "11/02/1998"
+atualizacao_fonte: "01/10/2008"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=stf&tipo=ADC&nr=4"
+baixado_em: 2026-12-21
 ---
 
 # ADC nº 4 do STF
@@ -18,24 +17,27 @@ baixado_em: 2026-10-15
 
 ```json
 {
+  "cautelar": "NAO",
+  "decisao": "MERITO",
+  "id": "stf-adc-4",
+  "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=AC&docID=630103",
+  "nr": "4",
+  "orgao": "STF",
+  "possuiDecisoes": true,
+  "textoAtoImpugnado": "LEG-FED CF ANO-1988 ART-00005 INC-00035 ART-00062 PAR-ÚNICO ART-00100 PAR-00001 PAR-00002 ART-00100 PAR-00003 INCLUÍDO PELA EMC-20/1998 ART-00102 PAR-00002 INCLUÍDO PELA EMC-3/1993 ART-00163 INC-00001 CF-1988 CONSTITUIÇÃO FEDERAL LEG-FED EMC-000003 ANO-1993 EMENDA CONSTITUCIONAL LEG-FED EMC-000020 ANO-1998 EMENDA CONSTITUCIONAL LEG-FED LCP-000101 ANO-2000 LRF-2000 LEI DE RESPONSABILIDADE FISCAL LEG-FED LEI-004348 ANO-1694 ART-00005 PAR-ÚNICO ART-00007 LEI ORDINÁRIA LEG-FED LEI-005021 ANO-1966 ART-00001 PAR-00004 LEI ORDINÁRIA LEG-FED LEI-005869 ANO-1973 ART-00273 ART-00461 ART-00475 PAR-00002 INCLUÍDO PELA LEI-10352/2001 ART-00475 PAR-00003 INCLUÍDO PELA LEI-10352/2001 ART-00804 CPC-1973 CÓDIGO DE PROCESSO CIVIL LEG-FED LEI-008437 ANO-1992 ART-00001 ART-00003 ART-00004 LEI ORDINÁRIA LEG-FED LEI-009494 ANO-1997 ART-00001 LEI ORDINÁRIA LEG-FED LEI-010352 ANO-2001 LEI ORDINÁRIA LEG-FED MPR-000375 ANO-1993 MEDIDA PROVISÓRIA LEG-FED MPR-001570 ANO-1997 ART-00001 ART-00002 MEDIDA PROVISÓRIA - REEDIÇÃO Nº 5 - CONVERTIDA NA LEI-9494/1997 LEG-FED SUMSTF-000262 SÚMULA DO SUPREMO TRIBUNAL FEDERAL - STF",
+  "textoDecisao": "Após os votos dos Senhores Ministros Sydney Sanches (Relator), Nelson Jobim, Maurício Corrêa, Ilmar Galvão e Celso de Mello, julgando procedente a ação declaratória, e do voto do Senhor Ministro Marco Aurélio, julgando-a improcedente, o julgamento foi suspenso em virtude do pedido de vista do Senhor Ministro Sepúlveda Pertence. Plenário, 21.10.99. Decisão: Renovado o pedido de vista do Senhor Ministro Sepúlveda Pertence, justificadamente, nos termos do § 1º do artigo 1º da Resolução nº 278, de 15 de dezembro de 2003. Presidência do Senhor Ministro Maurício Corrêa. Plenário, 28.04.2004. Decisão: Prosseguindo no julgamento, o Tribunal, por maioria, vencido o Senhor Ministro Marco Aurélio, julgou procedente a ação declaratória, nos termos do voto do Relator. Votou o Presidente, Ministro Gilmar Mendes. Redigirá o acórdão o Senhor Ministro Celso de Mello. Não participaram da votação os Senhores Ministros Cezar Peluso, Carlos Britto, Eros Grau e a Senhora Ministra Cármen Lúcia, por sucederem, respectivamente, aos Senhores Ministros Sydney Sanches, Ilmar Galvão, Maurício Corrêa e Nelson Jobim. Plenário, 01.10.2008.",
+  "textoEmenta": "E M E N T A: AÇÃO DECLARATÓRIA DE CONSTITUCIONALIDADE – PROCESSO OBJETIVO DE CONTROLE NORMATIVO ABSTRATO – NATUREZA DÚPLICE DESSE INSTRUMENTO DE FISCALIZAÇÃO CONCENTRADA DE CONSTITUCIONALIDADE – POSSIBILIDADE JURÍDICO-PROCESSUAL DE CONCESSÃO DE MEDIDA CAUTELAR EM SEDE DE AÇÃO DECLARATÓRIA DE CONSTITUCIONALIDADE – INERÊNCIA DO PODER GERAL DE CAUTELA EM RELAÇÃO À ATIVIDADE JURISDICIONAL – CARÁTER INSTRUMENTAL DO PROVIMENTO CAUTELAR CUJA FUNÇÃO BÁSICA CONSISTE EM CONFERIR UTILIDADE E ASSEGURAR EFETIVIDADE AO JULGAMENTO FINAL A SER ULTERIORMENTE PROFERIDO NO PROCESSO DE CONTROLE NORMATIVO ABSTRATO – IMPORTÂNCIA DO CONTROLE JURISDICIONAL DA RAZOABILIDADE DAS LEIS RESTRITIVAS DO PODER CAUTELAR DEFERIDO AOS JUÍZES E TRIBUNAIS – INOCORRÊNCIA DE QUALQUER OFENSA, POR PARTE DA LEI Nº 9.494/97 (ART. 1º), AOS POSTULADOS DA PROPORCIONALIDADE E DA RAZOABILIDADE – LEGITIMIDADE DAS RESTRIÇÕES ESTABELECIDAS EM REFERIDA NORMA LEGAL E JUSTIFICADAS POR RAZÕES DE INTERESSE PÚBLICO – AUSÊNCIA DE VULNERAÇÃO À PLENITUDE DA JURISDIÇÃO E À CLÁUSULA DE PROTEÇÃO JUDICIAL EFETIVA – GARANTIA DE PLENO ACESSO À JURISDIÇÃO DO ESTADO NÃO COMPROMETIDA PELA CLÁUSULA RESTRITIVA INSCRITA NO PRECEITO LEGAL DISCIPLINADOR DA TUTELA ANTECIPATÓRIA EM PROCESSOS CONTRA A FAZENDA PÚBLICA – OUTORGA DE DEFINITIVIDADE AO PROVIMENTO CAUTELAR QUE SE DEFERIU, LIMINARMENTE, NA PRESENTE CAUSA – AÇÃO DECLARATÓRIA DE CONSTITUCIONALIDADE JULGADA PROCEDENTE PARA CONFIRMAR, COM EFEITO VINCULANTE E EFICÁCIA GERAL E “EX TUNC”, A INTEIRA VALIDADE JURÍDICO-CONSTITUCIONAL DO ART. 1º DA LEI 9.494, DE 10/09/1997, QUE “DISCIPLINA A APLICAÇÃO DA TUTELA ANTECIPADA CONTRA A FAZENDA PÚBLICA”.",
+  "tipo": "ADC",
+  "ultimaAtualizacao": "01/10/2008"
+}
+```
+
+## Outra decisão, no registro do CNJ
+
+```json
+{
   "cautelar": "SIM",
   "decisao": "MEDIDA_CAUTELAR",
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "stf-adc-4",
   "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=AC&docID=372905",
   "nr": "4",

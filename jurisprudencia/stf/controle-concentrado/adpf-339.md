@@ -4,12 +4,11 @@ tribunal: "STF"
 tipo: "ADPF"
 numero: "339"
 data:
-situacao: ""
 id_bnp: "stf-adpf-339"
 atualizacao_fonte: "18/05/2016"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=stf&tipo=ADPF&nr=339"
+baixado_em: 2026-12-21
 ---
 
 # ADPF nº 339 do STF
@@ -24,26 +23,6 @@ baixado_em: 2026-10-15
 {
   "cautelar": "NAO",
   "decisao": "MERITO",
-  "highlight": {
-    "tese": "É dever constitucional do Poder Executivo o repasse, sob a forma de duodécimos e até o dia 20 de cada mês (art. 168 da CRFB/88), da integralidade dos recursos orçamentários destinados a outros Poderes e órgãos constitucionalmente autônomos, como o Ministério Público e a Defensoria Pública, conforme previsão da respectiva Lei Orçamentária Anual.",
-    "tese_snippet": "É dever constitucional do Poder Executivo o repasse, sob a forma de duodécimos e até o dia 20 de cada mês (art. 168 da CRFB/88), da integralidade dos recursos orçamentários destinados a outros Poderes e órgãos constitucionalmente autônomos, como o Ministério Público e a Defensoria Pública, conforme previsão da respectiva Lei Orçamentária Anual."
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "stf-adpf-339",
   "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=11402259",
   "nr": "339",

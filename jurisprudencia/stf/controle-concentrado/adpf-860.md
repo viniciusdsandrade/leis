@@ -4,19 +4,18 @@ tribunal: "STF"
 tipo: "ADPF"
 numero: "860"
 data:
-situacao: ""
 id_bnp: "stf-adpf-860"
 atualizacao_fonte: "07/02/2023"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=stf&tipo=ADPF&nr=860"
+baixado_em: 2026-12-21
 ---
 
 # ADPF nº 860 do STF
 
 ## Tese
 
-O pagamento de `salário-esposa´ a trabalhadores urbanos e rurais, e a servidores públicos, viola regra expressa da Constituição de 1988 (art. 7º, XXX e art. 39, § 3º), e os princípios republicano, da igualdade, da moralidade e da razoabilidade.
+O pagamento de \`salário-esposa´ a trabalhadores urbanos e rurais, e a servidores públicos, viola regra expressa da Constituição de 1988 (art. 7º, XXX e art. 39, § 3º), e os princípios republicano, da igualdade, da moralidade e da razoabilidade.
 
 ## Registro original do CNJ
 
@@ -24,26 +23,6 @@ O pagamento de `salário-esposa´ a trabalhadores urbanos e rurais, e a servidor
 {
   "cautelar": "NAO",
   "decisao": "MERITO",
-  "highlight": {
-    "tese": "O pagamento de `salário-esposa´ a trabalhadores urbanos e rurais, e a servidores públicos, viola regra expressa da Constituição de 1988 (art. 7º, XXX e art. 39, § 3º), e os princípios republicano, da igualdade, da moralidade e da razoabilidade.",
-    "tese_snippet": "O pagamento de `salário-esposa´ a trabalhadores urbanos e rurais, e a servidores públicos, viola regra expressa da Constituição de 1988 (art. 7º, XXX e art. 39, § 3º), e os princípios republicano, da igualdade, da moralidade e da razoabilidade."
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "stf-adpf-860",
   "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=765481443",
   "nr": "860",

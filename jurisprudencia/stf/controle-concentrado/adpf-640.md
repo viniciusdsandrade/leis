@@ -4,12 +4,11 @@ tribunal: "STF"
 tipo: "ADPF"
 numero: "640"
 data:
-situacao: ""
 id_bnp: "stf-adpf-640"
-atualizacao_fonte: "20/09/2021"
+atualizacao_fonte: "09/10/2023"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=stf&tipo=ADPF&nr=640"
+baixado_em: 2026-12-21
 ---
 
 # ADPF nº 640 do STF
@@ -19,23 +18,26 @@ baixado_em: 2026-10-15
 ```json
 {
   "cautelar": "NAO",
+  "decisao": "EMBARGOS_DE_DECLARACAO",
+  "id": "stf-adpf-640",
+  "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=771756436",
+  "nr": "640",
+  "orgao": "STF",
+  "possuiDecisoes": true,
+  "textoAtoImpugnado": "LEG-FED CF ANO-1988 ART-00225 PAR-00001 INC-00007 CF-1988 CONSTITUIÇÃO FEDERAL LEG-FED LEI-009605 ANO-1998 ART-00025 PAR-00001 PAR-00002 ART-00032 PAR-00001 PAR-0001A PAR-00002 LEI ORDINÁRIA LEG-FED LEI-013105 ANO-2015 ART-01022 CPC-2015 CÓDIGO DE PROCESSO CIVIL LEG-FED DEC-016590 ANO-1924 DECRETO LEG-FED DEC-006514 ANO-2008 ART-00101 ART-00102 ART-00103 DECRETO",
+  "textoDecisao": "O Tribunal, por unanimidade, rejeitou os embargos de declaração, nos termos do voto do Relator. Plenário, Sessão Virtual de 29.9.2023 a 6.10.2023.",
+  "textoEmenta": "E M E N T A : ARGUIÇÃO DE DESCUMPRIMENTO DE PRECEITO FUNDAMENTAL. ABATE DE ANIMAIS APREENDIDOS EM SITUAÇÕES DE MAUS-TRATOS. INCONSTITUCIONALIDADE. RINHAS DE GALO. EMBARGOS DE DECLARAÇÃO REJEITADOS. 1. Os embargos de declaração são cabíveis para sanar a ocorrência de obscuridade, contradição ou, ainda, suprir omissão de ponto ou questão da decisão embargada, bem como para corrigir erro material (art. 1.022 do CPC). Hipóteses não verificadas. 2. Os embargos de declaração não constituem meio processual cabível para reforma do julgado, não sendo possível atribuir-lhes efeitos infringentes, salvo em situações excepcionais. Hipótese não vislumbrada. 3. Suposta obscuridade quanto aos efeitos da decisão que proibiu o abate de animais apreendidos em situação de maus-tratos no que concerne aos “Galos de Rinha”. 4. Destinação fim sob risco de reinserção dos “galos de rinha” no mercado de jogos de azar. Inobservância. 4. Soluções alternativas implementadas com sucesso no Brasil. 5. Embargos de Declaração rejeitados.",
+  "tipo": "ADPF",
+  "ultimaAtualizacao": "09/10/2023"
+}
+```
+
+## Outra decisão, no registro do CNJ
+
+```json
+{
+  "cautelar": "NAO",
   "decisao": "REFERENDO",
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "stf-adpf-640",
   "linkDecisao": "https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=758761538",
   "nr": "640",

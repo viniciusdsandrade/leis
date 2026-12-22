@@ -1,18 +1,18 @@
 ---
-titulo: "PUIL nº 8 do TNU"
+titulo: "Tema nº 8 da TNU"
 tribunal: "TNU"
 tipo: "PUIL"
 numero: "8"
 data:
 situacao: "Transitado em julgado"
 id_bnp: "tnu-puil-8"
-atualizacao_fonte: "14/10/2026"
+atualizacao_fonte: "20/12/2026"
 versao_texto: "Banco Nacional de Precedentes do CNJ"
-fonte: "https://pangeabnp.pdpj.jus.br/api/v1/precedentes"
-baixado_em: 2026-10-15
+fonte: "https://pangeabnp.pdpj.jus.br/pesquisa?orgao=tnu&tipo=PUIL&nr=8"
+baixado_em: 2026-12-21
 ---
 
-# PUIL nº 8 do TNU
+# Tema nº 8 da TNU
 
 ## Questão
 
@@ -20,36 +20,24 @@ Saber qual o termo inicial dos juros de mora em caso de danos morais por respons
 
 ## Tese
 
-Julgado (Súmula 54 do STJ)<br>Recurso interposto (RE n. 475726/ AM)<br>Os juros de mora, no caso de responsabilidade extracontratual, fluem a partir do evento danoso. Autos devolvidos à origem: SOBRESTAMENTO MATERIA ASSUNTO COM REPERCUSSÃO GERAL PENDENTE DE JULGAMENTO NO STF (Tema 19/STF).<br>
+Julgado (Súmula 54 do STJ)
+
+Recurso interposto (RE n. 475726/ AM)
+
+Os juros de mora, no caso de responsabilidade extracontratual, fluem a partir do evento danoso. Autos devolvidos à origem: SOBRESTAMENTO MATERIA ASSUNTO COM REPERCUSSÃO GERAL PENDENTE DE JULGAMENTO NO STF (Tema 19/STF).
 
 ## Situação
 
 Transitado em julgado
 
+## Ementa de mérito
+
+[Inteiro teor](https://www2.jf.jus.br/phpdoc/virtus/uploads/qKRBR6Wl.pdf)
+
 ## Registro original do CNJ
 
 ```json
 {
-  "highlight": {
-    "tese": "Julgado (Súmula 54 do STJ)<br>Recurso interposto (RE n. 475726/ AM)<br>Os juros de mora, no caso de responsabilidade extracontratual, fluem a partir do evento danoso. Autos devolvidos à origem: SOBRESTAMENTO MATERIA ASSUNTO COM REPERCUSSÃO GERAL PENDENTE DE JULGAMENTO NO STF (Tema 19/STF).<br>",
-    "tese_snippet": "Julgado (Súmula 54 do STJ) Recurso interposto (RE n. 475726/ AM) Os juros de mora, no caso de responsabilidade extracontratual, fluem a partir do evento danoso. Autos devolvidos à origem: SOBRESTAMENTO MATERIA ASSUNTO COM REPERCUSSÃO GERAL PENDENTE DE JULGAMENTO NO STF (Tema 19/STF). "
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
   "id": "tnu-puil-8",
   "nr": 8,
   "orgao": "TNU",
@@ -58,42 +46,6 @@ Transitado em julgado
   "situacao": "Transitado em julgado",
   "tese": "Julgado (Súmula 54 do STJ)<br>Recurso interposto (RE n. 475726/ AM)<br>Os juros de mora, no caso de responsabilidade extracontratual, fluem a partir do evento danoso. Autos devolvidos à origem: SOBRESTAMENTO MATERIA ASSUNTO COM REPERCUSSÃO GERAL PENDENTE DE JULGAMENTO NO STF (Tema 19/STF).<br>",
   "tipo": "PUIL",
-  "ultimaAtualizacao": "14/10/2026"
-}
-```
-
-## Outra versão oficial capturada pelo CNJ
-
-```json
-{
-  "highlight": {
-    "tese": "Julgado (Súmula 54 do STJ)<br>Recurso interposto (RE n. 475726/ AM)<br>Os juros de mora, no caso de responsabilidade extracontratual, fluem a partir do evento danoso. Autos devolvidos à origem: SOBRESTAMENTO MATERIA ASSUNTO COM REPERCUSSÃO GERAL PENDENTE DE JULGAMENTO NO STF (Tema 19/STF).<br>",
-    "tese_snippet": "Julgado (Súmula 54 do STJ) Recurso interposto (RE n. 475726/ AM) Os juros de mora, no caso de responsabilidade extracontratual, fluem a partir do evento danoso. Autos devolvidos à origem: SOBRESTAMENTO MATERIA ASSUNTO COM REPERCUSSÃO GERAL PENDENTE DE JULGAMENTO NO STF (Tema 19/STF). "
-  },
-  "historico": [
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-06-02T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Admitido"
-    },
-    {
-      "dataAdmissao": "2025-11-24",
-      "dataCriacao": "2026-08-21T00:00:00.000-03:00",
-      "dataJulgamento": "2026-04-29",
-      "dataPublicacao": "2026-04-30",
-      "situacao": "Acórdão Publicado"
-    }
-  ],
-  "id": "tnu-puil-8",
-  "nr": 8,
-  "orgao": "TNU",
-  "possuiDecisoes": true,
-  "questao": "Saber qual o termo inicial dos juros de mora em caso de danos morais por responsabilidade civil extracontratual.",
-  "situacao": "Transitado em julgado",
-  "tese": "Julgado (Súmula 54 do STJ)<br>Recurso interposto (RE n. 475726/ AM)<br>Os juros de mora, no caso de responsabilidade extracontratual, fluem a partir do evento danoso. Autos devolvidos à origem: SOBRESTAMENTO MATERIA ASSUNTO COM REPERCUSSÃO GERAL PENDENTE DE JULGAMENTO NO STF (Tema 19/STF).<br>",
-  "tipo": "PUIL",
-  "ultimaAtualizacao": "19/10/2026"
+  "ultimaAtualizacao": "20/12/2026"
 }
 ```
