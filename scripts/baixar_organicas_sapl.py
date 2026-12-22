@@ -7,13 +7,13 @@ import fcntl
 import json
 import os
 import re
-import subprocess
-import tempfile
 from pathlib import Path
 from urllib.parse import urlsplit
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from comum import AVISO_OCR_COLUNAS, decodificar, documento_para_md, normalizar_chave, ocr_disponivel, sem_html, yaml_str
+import riscos_pdf
+import transcricao_da_camara
 from robots_txt import RedeConformeRobots
 from granularidade_sapl import (EPIGRAFE, EPIGRAFES_ANTIGAS, alertas_multiplos_atos, alertas_outras_publicacoes, classe, normal,
                                 numero_base)
@@ -100,107 +100,10 @@ HOSTS_TIMBRE_COM_FIO = {"sapl.joaopessoa.pb.leg.br"}
 # histórico trazem às vezes outro documento anexado (o "Decreto Legislativo 17/2026" anexa o Ofício Legislativo
 # nº 17/2026; outros, a pauta ou a ata da sessão), e o número igual no começo do texto não basta para notar a troca.
 HOSTS_EPIGRAFE_PROPRIA = {"sapl.jarinu.sp.leg.br"}
-# SAPLs cujo PDF traz primeiro a transcrição do ato feita pela Câmara, fechada pela nota "Este texto não substitui o
-# publicado no DOM...", e depois as páginas do Diário Oficial em que o ato saiu, com os atos vizinhos nas colunas
-# (Manaus: o PDF da Lei 3.728/2026 traz, nas páginas do Diário, também a Lei 3.727). Só a transcrição vira texto.
+# SAPLs cujo PDF traz primeiro a transcrição do ato feita pela Câmara e depois as páginas do Diário Oficial em que o ato
+# saiu, com os atos vizinhos nas colunas, ou a digitalização do original (Manaus: o PDF da Lei 3.728/2026 traz, nas páginas do
+# Diário, também a Lei 3.727). Só a transcrição vira texto (transcricao_da_camara.py).
 HOSTS_TRANSCRICAO_E_DIARIO = {"sapl.cmm.am.gov.br"}
-CABECALHO_TRANSCRICAO = re.compile(r"(?i)(?:câmara municipal de manaus|diretoria legislativa)"
-                                   r"(?:\s+(?:câmara municipal de manaus|diretoria legislativa))?")
-# "Ester texto não substitui..." aparece assim em decretos de 2026
-FECHO_TRANSCRICAO = re.compile(r"(?i)\bEster? texto não substitui o publicado\b")
-# o anexo que a Câmara transcreve depois da nota: "ANEXO ÚNICO", "ANEXO I"; na Lei 3.665/2026, o "GRUPO I" e o
-# título da tabela vêm antes do "ANEXO II"
-TITULO_DE_ANEXO = re.compile(r"ANEXOS?\b")
-# a primeira linha da página do Diário Oficial depois da transcrição: a data da edição do DOM ("Manaus, segunda-feira,
-# 19 de outubro de 2026. Ano XXVII, Edição 6419 - R$ 1,00", às vezes sem a edição) ou o título do Diário Oficial
-# Eletrônico do Legislativo Municipal
-ABERTURA_DO_DIARIO = re.compile(r"Manaus, [\w-]+, \d{1,2} de \w+ de \d{4}\b|Diário Oficial Eletrônico\b")
-
-
-def _so_numero(linha):
-    return not re.sub(r"[\s\d]", "", linha)
-
-
-def paginas_da_transcricao(paginas):
-    """Quantas páginas, a partir da primeira, são a transcrição do ato.
-
-    `paginas`: o texto de cada página (pdftotext -layout). A transcrição são as páginas do começo que abrem com o
-    cabeçalho da Diretoria Legislativa ou da Câmara Municipal de Manaus. A nota de fecho vem no fim do corpo do ato,
-    e o anexo, quando há, vem depois dela, na mesma página ou nas seguintes, ainda com o cabeçalho; o texto depois da
-    nota precisa de um título de anexo. Depois da transcrição vem o Diário Oficial: a página abre com a data da edição
-    ou com o título do Diário Oficial Eletrônico, ou é digitalização sem camada de texto (o D.O.E. de 1998, no PDF da
-    Lei 459/1998). Sem a nota, o PDF inteiro é a transcrição se todas as páginas abrirem com o cabeçalho. Fora disso,
-    RuntimeError: não há como saber onde termina o ato. A página da transcrição que só tem o cabeçalho e o número
-    também é RuntimeError: o resto dela é imagem, que o texto perderia (os anexos da LDO de 2027, Lei 3.685/2026,
-    digitalizados em 10 páginas)."""
-    linhas = [[" ".join(linha.split()) for linha in texto.splitlines() if linha.strip()] for texto in paginas]
-    k = 0
-    while k < len(paginas) and linhas[k] and CABECALHO_TRANSCRICAO.fullmatch(linhas[k][0]):
-        k += 1
-    for i in range(k):
-        if all(CABECALHO_TRANSCRICAO.fullmatch(linha) or _so_numero(linha) for linha in linhas[i]):
-            raise RuntimeError(f"página {i + 1} da transcrição só com o cabeçalho e o número: o resto é imagem, que o "
-                               "texto perderia; conferir o anexo")
-    fecho = next((i for i in range(k) if FECHO_TRANSCRICAO.search(paginas[i])), None)
-    if fecho is None:
-        if k == len(paginas):
-            return k
-        if not linhas[k]:
-            raise RuntimeError(f"página {k + 1} do PDF sem camada de texto antes da nota que fecha a transcrição; "
-                               "conferir onde termina o ato")
-        raise RuntimeError(f"página {k + 1} do PDF não abre com o cabeçalho da transcrição da Câmara antes da nota "
-                           "que a fecha; conferir onde termina o ato")
-    resto = paginas[fecho][FECHO_TRANSCRICAO.search(paginas[fecho]).end():].split("\n", 1)[1:]
-    depois = [" ".join(linha.split()) for linha in "".join(resto).splitlines()]
-    depois += [linha for pagina in linhas[fecho + 1:k] for linha in pagina]
-    depois = [linha for linha in depois if not _so_numero(linha)]
-    if depois and not any(TITULO_DE_ANEXO.match(linha) for linha in depois):
-        raise RuntimeError(f"texto depois da nota que fecha a transcrição, na página {fecho + 1}, sem título de "
-                           "anexo; conferir o recorte")
-    if k < len(paginas) and linhas[k] and not ABERTURA_DO_DIARIO.match(linhas[k][0]):
-        raise RuntimeError(f"página {k + 1} do PDF, depois da transcrição, não abre com o cabeçalho da Câmara nem com "
-                           "a data do Diário Oficial; conferir onde termina o ato")
-    return k
-
-
-def textos_das_paginas(bruto):
-    """Texto de cada página do PDF, pelo pdftotext -layout, o mesmo modo do conversor do acervo."""
-    with tempfile.TemporaryDirectory() as tmp:
-        pdf = os.path.join(tmp, "a.pdf")
-        Path(pdf).write_bytes(bruto)
-        r = subprocess.run(["pdftotext", "-q", "-layout", "-enc", "UTF-8", pdf, "-"], capture_output=True, timeout=300)
-    if r.returncode:
-        raise RuntimeError("o pdftotext não leu o PDF página a página")
-    return r.stdout.decode("utf-8", "replace").split("\f")[:-1]
-
-
-def primeiras_paginas_do_pdf(bruto, n):
-    """O PDF só com as n primeiras páginas, pelo pdfseparate e pelo pdfunite do poppler."""
-    with tempfile.TemporaryDirectory() as tmp:
-        pdf = os.path.join(tmp, "a.pdf")
-        Path(pdf).write_bytes(bruto)
-        subprocess.run(["pdfseparate", "-f", "1", "-l", str(n), pdf, os.path.join(tmp, "p%d.pdf")],
-                       check=True, capture_output=True, timeout=300)
-        partes = [os.path.join(tmp, f"p{i}.pdf") for i in range(1, n + 1)]
-        if n == 1:
-            return Path(partes[0]).read_bytes()
-        saida = os.path.join(tmp, "recorte.pdf")
-        subprocess.run(["pdfunite", *partes, saida], check=True, capture_output=True, timeout=300)
-        return Path(saida).read_bytes()
-
-
-def recortar_transcricao(bruto):
-    """(PDF, nota): o PDF reduzido às páginas da transcrição e a nota para o versao_texto; sem recorte, (bruto, None)."""
-    paginas = textos_das_paginas(bruto)
-    k = paginas_da_transcricao(paginas)
-    resto = len(paginas) - k
-    if resto <= 0:
-        return bruto, None
-    nota = ("transcrição da Câmara " + ("na primeira página" if k == 1 else f"nas {k} primeiras páginas")
-            + " do PDF anexado no SAPL; " + ("a página seguinte" if resto == 1 else f"as {resto} páginas seguintes")
-            + ", do Diário Oficial em que o ato saiu, " + ("ficou" if resto == 1 else "ficaram")
-            + " fora do texto; o PDF inteiro está em fonte_texto")
-    return primeiras_paginas_do_pdf(bruto, k), nota
 
 
 def ficha_importada_com_data_provisoria(norma):
@@ -983,14 +886,20 @@ def executar(fontes, rps, modo="organicas", max_documentos=0, ano_filtro=None, s
                             if retencao:
                                 raise RuntimeError("fonte retida para revisão de integralidade: " + retencao)
                             livro_de_leis = host == "sapl.campinas.sp.leg.br" and 0 < ano_norma <= 1948
-                            b_texto, nota_recorte = b, None
+                            b_texto, nota_recorte, recorte = b, None, None
                             if host in HOSTS_TRANSCRICAO_E_DIARIO and b[:4] == b"%PDF":
-                                b_texto, nota_recorte = recortar_transcricao(b)
+                                b_texto, nota_recorte, recorte = transcricao_da_camara.recortar(b)
                             corpo, motivo = corpo_de_fonte(b_texto, url, colunas=livro_de_leis, carimbo_1doc=host in HOSTS_CARIMBO_1DOC,
                                                            timbre=host in HOSTS_TIMBRE_COM_FIO)
                             if motivo:
                                 raise RuntimeError(motivo)
                             notas_texto = [nota_recorte] if nota_recorte else []
+                            situacao = ""
+                            if recorte:
+                                corpo = riscos_pdf.riscar(transcricao_da_camara.so_a_lei(corpo, recorte.ate), riscos_pdf.palavras_do_pdf(b_texto),
+                                                          transcricao_da_camara.CABECALHO_SEM_ESPACOS)
+                                notas_texto += [recorte.falta[1]] if recorte.falta else []
+                                situacao = transcricao_da_camara.situacao(corpo)
                             if conferida.get("recorte"):
                                 corpo = recortar_entre(corpo, **conferida["recorte"])
                             if conferida.get("nota_do_texto"):
@@ -1085,6 +994,8 @@ def executar(fontes, rps, modo="organicas", max_documentos=0, ano_filtro=None, s
                                 itens = list(meta.items())
                                 lugar = list(meta).index("municipio")
                                 meta = dict(itens[:lugar] + [("ementa", ementa)] + itens[lugar:])
+                            if situacao:
+                                meta |= {"situacao": situacao, "revogada": True}
                             if conferida.get("observacao_numero"):
                                 if numero != sem_ponto_de_milhar(ficha["numero"]):
                                     meta["numero_no_cadastro"] = str(ficha["numero"])

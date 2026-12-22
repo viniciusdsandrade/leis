@@ -2006,6 +2006,12 @@ def cabecalhos_e_rodapes(paginas, topo=8, pe=5, manter_numeros=False):
     return achadas
 
 
+# a frase que passa de uma página para outra: a página acaba em letra minúscula, vírgula ou hífen e a seguinte começa em
+# minúscula, sem ser alínea ("a) ") nem inciso
+NO_MEIO_DA_FRASE = re.compile(r"[a-zà-ÿ,-]$")
+SEGUE_A_FRASE = re.compile(r"(?!(?:[a-z]{1,2}|[ivxlc]+) ?[-–—).])[a-zà-ÿ]")
+
+
 def texto_pdf_para_md(texto, topo=8, pe=5, manter_primeira=None, manter_numeros=False):
     """Reconstrói parágrafos de texto extraído de PDF e marca artigos/títulos.
 
@@ -2018,8 +2024,9 @@ def texto_pdf_para_md(texto, topo=8, pe=5, manter_primeira=None, manter_numeros=
     / 28 / DE Dezembro DE 1990")."""
     paginas = [p.split("\n") for p in uso_privado.ler(caracteres_invisiveis.do_pdf(texto)).split("\f")]
     correntes = cabecalhos_e_rodapes(paginas, topo, pe, manter_numeros)
-    linhas, vistas = [], set()
+    linhas, vistas, comecos = [], set(), []
     for np, p in enumerate(paginas):
+        comecos.append(len(linhas))
         idx = [i for i, x in enumerate(p) if x.strip()]
         pt = {idx[0], idx[-1]} if idx else set()
         for i, ln in enumerate(p):
@@ -2033,6 +2040,12 @@ def texto_pdf_para_md(texto, topo=8, pe=5, manter_primeira=None, manter_numeros=
             elif re.fullmatch(r"\d{1,3}", ln) and (i in pt or not manter_numeros):
                 ln = ""
             linhas.append(ln)
+    for a, b, c in zip(comecos, comecos[1:], comecos[2:] + [len(linhas)]):
+        antes = next((i for i in range(b - 1, a - 1, -1) if linhas[i]), None)
+        depois = next((i for i in range(b, c) if linhas[i]), None)
+        if None not in (antes, depois) and NO_MEIO_DA_FRASE.search(linhas[antes]) and SEGUE_A_FRASE.match(linhas[depois]):
+            linhas[antes + 1:depois] = [None] * (depois - antes - 1)  # a linha em branco que a troca de página deixou
+    linhas = [ln for ln in linhas if ln is not None]
     paras, atual = [], []
     inicio_bloco = re.compile(
         r"^(Art\.? ?\d|§ ?\d|Parágrafo único|[IVXLC]+ ?[-–—]|[a-z]\) |TÍTULO|CAPÍTULO|SEÇÃO|SUBSEÇÃO|LIVRO|ANEXO|"
