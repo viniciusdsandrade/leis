@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 14.707, de 24 de outubro de 2013"
+titulo: "Lei nº 14.707, de 23 de outubro de 2013"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "14707"
-data: "2013-10-24"
+data: "2013-10-23"
+data_da_ficha: "2013-10-24"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "98c25edc3a16f30122de6efec60f2039564402977926744287d8aec0e97b381e"
 baixado_em: "2026-10-21"
 ---
 
-# Lei nº 14.707, de 24 de outubro de 2013
+# Lei nº 14.707, de 23 de outubro de 2013
 
 Publicada no Diário Oficial do Município de Campinas em 24/10/2013
 

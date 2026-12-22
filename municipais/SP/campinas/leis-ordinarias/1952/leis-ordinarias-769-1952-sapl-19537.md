@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 769, de 08 de outubro de 1952"
+titulo: "Lei nº 769, de 27 de outubro de 1952"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "769"
-data: "1952-10-08"
+data: "1952-10-27"
+data_da_ficha: "1952-10-08"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "e2879788ba741d353aeda77ea796dff4c3d94dc80e31a4311b2660c8d0335233"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 769, de 08 de outubro de 1952
+# Lei nº 769, de 27 de outubro de 1952
 
 LEI Nº. 769 DE 27 DE OUTUBRO DE 1952 AUTORIZA A RECEBER DOAÇÃO DE UMA ÁREA DE TERRENO, PARA ALARGAMENTO DE RUA
 

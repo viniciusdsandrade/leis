@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 4.751, de 17 de setembro de 1977"
+titulo: "Lei nº 4.751, de 17 de novembro de 1977"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "4751"
-data: "1977-09-17"
+data: "1977-11-17"
+data_da_ficha: "1977-09-17"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "1670a491b5fe9d811e815011bb6fb53a650912369b0e205f7365384b5b7617f3"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 4.751, de 17 de setembro de 1977
+# Lei nº 4.751, de 17 de novembro de 1977
 
 LEI Nº 4751 DE 17 DE NOVEMBRO DE 1977
 

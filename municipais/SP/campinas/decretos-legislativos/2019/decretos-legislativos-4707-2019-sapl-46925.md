@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 4.707, de 17 de abril de 2019"
+titulo: "Decreto Legislativo nº 4.707, de 16 de abril de 2019"
 tipo: "Decreto legislativo"
 tipo_na_fonte: "Decreto Legislativo"
 numero: "4707"
-data: "2019-04-17"
+data: "2019-04-16"
+data_da_ficha: "2019-04-17"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "d6df017f6704e35866a9ea535f2561c9a544161fcb9623933b112772712e2993"
 baixado_em: "2026-10-30"
 ---
 
-# Decreto Legislativo nº 4.707, de 17 de abril de 2019
+# Decreto Legislativo nº 4.707, de 16 de abril de 2019
 
 DECRETO LEGISLATIVO Nº 4.707 DE 16 DE ABRIL DE 2019
 

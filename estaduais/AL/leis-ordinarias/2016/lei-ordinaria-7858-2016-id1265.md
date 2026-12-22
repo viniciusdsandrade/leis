@@ -1,9 +1,10 @@
 ---
-titulo: "LEI ORDINARIA nº 7.858, de 30 de dezembro de 2016"
+titulo: "LEI ORDINARIA nº 7.858, de 28 de dezembro de 2016"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7858"
-data: 2016-12-30
+data: 2016-12-28
+data_da_ficha: 2016-12-30
 ementa: "ESTABELECE NORMAS GERAIS PARA A REALIZAÇÃO DO CONCURSO PÚBLICO PELA ADMINISTRAÇÃO DIRETA, INDIRETA, AUTARQUIA E FUNDACIONAL DO ESTADO DE ALAGOAS"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE-AL"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.al.leg.br/norma/1265"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2016/1265/1265_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 7.858, de 30 de dezembro de 2016
+# LEI ORDINARIA nº 7.858, de 28 de dezembro de 2016
 
 LEI Nº 7.858, DE 28 DE DEZEMBRO DE 2016.
 

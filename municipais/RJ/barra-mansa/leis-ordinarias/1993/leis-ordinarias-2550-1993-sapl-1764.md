@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 2.550, de 26 de abril de 1993"
+titulo: "Lei Ordinária nº 2.550, de 26 de março de 1993"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei Ordinária"
 numero: "2550"
-data: "1993-04-26"
+data: "1993-03-26"
+data_da_ficha: "1993-04-26"
 municipio: "Barra Mansa"
 uf: "RJ"
 codigo_ibge: "3300407"
@@ -19,7 +20,7 @@ baixado_em: "2026-10-27"
 revogada: null
 ---
 
-# Lei Ordinária nº 2.550, de 26 de abril de 1993
+# Lei Ordinária nº 2.550, de 26 de março de 1993
 
 A CÂMARA MUNICIPAL DE BARRA MANSA APROVA E EU SANCIONO A SEGUINTE:
 

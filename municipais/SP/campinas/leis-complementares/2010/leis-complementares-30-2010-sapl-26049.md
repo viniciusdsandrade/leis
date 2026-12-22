@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Complementar nº 30, de 14 de janeiro de 2010"
+titulo: "Lei Complementar nº 30, de 13 de janeiro de 2010"
 tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar"
 numero: "30"
-data: "2010-01-14"
+data: "2010-01-13"
+data_da_ficha: "2010-01-14"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "08886a47493c975820dae703686afa721518d55f89efec1eaf734d5213c12c63"
 baixado_em: "2026-10-21"
 ---
 
-# Lei Complementar nº 30, de 14 de janeiro de 2010
+# Lei Complementar nº 30, de 13 de janeiro de 2010
 
 Publicada no Diário Oficial Municipal de Campinas em 14/01/2010
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 14.762, de 28 de março de 2014"
+titulo: "Lei nº 14.762, de 28 de fevereiro de 2014"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "14762"
-data: "2014-03-28"
+data: "2014-02-28"
+data_da_ficha: "2014-03-28"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "21a5fc472d8c76991116b09e46e61dadf9fb3385b88aef05ed4ddf7b7bc7a2bb"
 baixado_em: "2026-10-21"
 ---
 
-# Lei nº 14.762, de 28 de março de 2014
+# Lei nº 14.762, de 28 de fevereiro de 2014
 
 Publicada no Diário Oficial do Município de Campinas em 05/03/2014
 

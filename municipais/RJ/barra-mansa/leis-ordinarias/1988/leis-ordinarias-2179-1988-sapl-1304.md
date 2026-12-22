@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 2.179, de 02 de setembro de 1988"
+titulo: "Lei Ordinária nº 2.179, de 12 de setembro de 1988"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei Ordinária"
 numero: "2179"
-data: "1988-09-02"
+data: "1988-09-12"
+data_da_ficha: "1988-09-02"
 municipio: "Barra Mansa"
 uf: "RJ"
 codigo_ibge: "3300407"
@@ -19,7 +20,7 @@ baixado_em: "2026-10-27"
 revogada: null
 ---
 
-# Lei Ordinária nº 2.179, de 02 de setembro de 1988
+# Lei Ordinária nº 2.179, de 12 de setembro de 1988
 
 A CÂMARA MUNICIPAL DE BARRA MANSA APROVA E EU SANCIONO A SEGUINTE:
 

@@ -1,9 +1,10 @@
 ---
-titulo: "RESOLUÇÃO nº 563, de 16 de outubro de 2015"
+titulo: "RESOLUÇÃO nº 563, de 07 de outubro de 2015"
 uf: "AL"
 tipo: "Resolução"
 numero: "563"
-data: 2015-10-16
+data: 2015-10-07
+data_da_ficha: 2015-10-16
 ementa: "SOLICITA QUE SEJA CONCEDIDA A COMENDA TAVARES BASTOS AO SR MINISTRO MARCOS AURÉLIO MENDES DE FARIAS MELLO."
 publicacao: "DOE"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.al.leg.br/norma/780"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2015/780/780_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# RESOLUÇÃO nº 563, de 16 de outubro de 2015
+# RESOLUÇÃO nº 563, de 07 de outubro de 2015
 
 PUBLICADA NO DOE DE 14/10/2015
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 14.810, de 13 de maio de 2014"
+titulo: "Lei nº 14.810, de 12 de maio de 2014"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "14810"
-data: "2014-05-13"
+data: "2014-05-12"
+data_da_ficha: "2014-05-13"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "e9f1267c35ec40d66bacbbaf5bae02229420b8939fc50dcd2a7b63c5c1413754"
 baixado_em: "2026-10-21"
 ---
 
-# Lei nº 14.810, de 13 de maio de 2014
+# Lei nº 14.810, de 12 de maio de 2014
 
 Publicada no Diário Oficial do Município de Campinas em 13/05/2014
 

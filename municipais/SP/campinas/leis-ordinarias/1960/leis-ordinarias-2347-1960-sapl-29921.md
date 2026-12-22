@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 2.347, de 27 de setembro de 1960"
+titulo: "Lei nº 2.347, de 22 de setembro de 1960"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "2347"
-data: "1960-09-27"
+data: "1960-09-22"
+data_da_ficha: "1960-09-27"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "bb01d1c4ad7927255562dcbfc541d3f9a2928d0eee3dab913a298fcb53983b3d"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 2.347, de 27 de setembro de 1960
+# Lei nº 2.347, de 22 de setembro de 1960
 
 LEI Nº 2.347, DE 22 DE SETEMBRO DE 1960
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 1.914, de 17 de maio de 1985"
+titulo: "Lei Ordinária nº 1.914, de 17 de junho de 1985"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei Ordinária"
 numero: "1914"
-data: "1985-05-17"
+data: "1985-06-17"
+data_da_ficha: "1985-05-17"
 municipio: "Barra Mansa"
 uf: "RJ"
 codigo_ibge: "3300407"
@@ -19,7 +20,7 @@ baixado_em: "2026-10-27"
 revogada: null
 ---
 
-# Lei Ordinária nº 1.914, de 17 de maio de 1985
+# Lei Ordinária nº 1.914, de 17 de junho de 1985
 
 A CÂMARA MUNICIPAL DE BARRA MANSA ARROVA E EU SANCIONO A SEGUINTE
 

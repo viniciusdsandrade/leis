@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 199, de 12 de setembro de 1949"
+titulo: "Lei nº 199, de 13 de setembro de 1949"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "199"
-data: "1949-09-12"
+data: "1949-09-13"
+data_da_ficha: "1949-09-12"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "f56e3b8e624b1a0d0faa22ce7d886870f0481733d2bdab2423c8b02eaee84c97"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 199, de 12 de setembro de 1949
+# Lei nº 199, de 13 de setembro de 1949
 
 Publicada na Diretoria do Expediente da Prefeitura Municipal, em 13 de setembro de 1949.
 

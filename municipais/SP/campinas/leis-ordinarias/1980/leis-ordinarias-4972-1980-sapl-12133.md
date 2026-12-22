@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 4.972, de 07 de março de 1980"
+titulo: "Lei nº 4.972, de 04 de março de 1980"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "4972"
-data: "1980-03-07"
+data: "1980-03-04"
+data_da_ficha: "1980-03-07"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "e884058efc09a740c730a2c4881a823426871b4ff24ce42427814f4fb2ac6557"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 4.972, de 07 de março de 1980
+# Lei nº 4.972, de 04 de março de 1980
 
 LEI Nº 4972 DE 04 DE MARÇO DE 1980
 

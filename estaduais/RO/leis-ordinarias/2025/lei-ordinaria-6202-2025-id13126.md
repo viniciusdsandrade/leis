@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 6.202, de 09 de outubro de 2025"
+titulo: "Lei ordinária nº 6.202, de 10 de outubro de 2025"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "6202"
-data: 2025-10-09
+data: 2025-10-10
+data_da_ficha: 2025-10-09
 ementa: "Altera Anexos da Lei nº 5.982, de 29 de janeiro de 2025."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E nº 192"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/13126"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2025/13126/l6202.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 6.202, de 09 de outubro de 2025
+# Lei ordinária nº 6.202, de 10 de outubro de 2025
 
 Diário Oficial do Estado de Rondônia nº 193 Disponibilização: 13/10/2025 Publicação: 13/10/2025
 

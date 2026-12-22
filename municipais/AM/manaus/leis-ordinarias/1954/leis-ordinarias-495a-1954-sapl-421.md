@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 495A, de 15 de janeiro de 1954"
+titulo: "Lei Ordinária nº 495A, de 18 de janeiro de 1954"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei Ordinária"
 numero: "495A"
-data: "1954-01-15"
+data: "1954-01-18"
+data_da_ficha: "1954-01-15"
 ementa: "ALTERA disposição do Código de Posturas do Município de Manaus, e dá outras Providências."
 municipio: "Manaus"
 uf: "AM"
@@ -16,7 +17,7 @@ sha256_texto: "091c69d6b1243c935c82cf2308604299335b8ffe10c78dd39ec6fc8a34ff0133"
 baixado_em: "2026-12-22"
 ---
 
-# Lei Ordinária nº 495A, de 15 de janeiro de 1954
+# Lei Ordinária nº 495A, de 18 de janeiro de 1954
 
 LEI N. 495-A, DE 18 DE JANEIRO DE 1954
 

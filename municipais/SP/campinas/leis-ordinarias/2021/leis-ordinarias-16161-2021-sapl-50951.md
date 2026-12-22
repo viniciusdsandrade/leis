@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 16.161, de 02 de dezembro de 2021"
+titulo: "Lei nº 16.161, de 09 de dezembro de 2021"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "16161"
-data: "2021-12-02"
+data: "2021-12-09"
+data_da_ficha: "2021-12-02"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "dc99189e6b7287e6871858e8806bfd9c82934f0f0cd33a0c5256935dced383a7"
 baixado_em: "2026-10-21"
 ---
 
-# Lei nº 16.161, de 02 de dezembro de 2021
+# Lei nº 16.161, de 09 de dezembro de 2021
 
 LEI Nº 16.161, DE 9 DE DEZEMBRO DE 2021
 

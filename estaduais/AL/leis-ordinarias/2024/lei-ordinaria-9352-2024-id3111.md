@@ -1,9 +1,10 @@
 ---
-titulo: "LEI ORDINARIA nº 9.352, de 23 de agosto de 2024"
+titulo: "LEI ORDINARIA nº 9.352, de 22 de agosto de 2024"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "9352"
-data: 2024-08-23
+data: 2024-08-22
+data_da_ficha: 2024-08-23
 ementa: "CONCEDE O TÍTULO DE CIDADÃO DE HONORÁRIO DO ESTADO DE ALAGOAS AO SENHOR RANIERY MORENO DIAS CARNEIRO."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DIÁRIO OFICIAL DO ESTADO"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.al.leg.br/norma/3111"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2024/3111/lei_no_9.352_de_22_de_agosto_de_2024.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 9.352, de 23 de agosto de 2024
+# LEI ORDINARIA nº 9.352, de 22 de agosto de 2024
 
 ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 

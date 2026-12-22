@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 1.846, de 12 de dezembro de 1957"
+titulo: "Lei nº 1.846, de 18 de dezembro de 1957"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "1846"
-data: "1957-12-12"
+data: "1957-12-18"
+data_da_ficha: "1957-12-12"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "6c11d88bdcd33b3c7fe4e73a856f17bb5da86e4cfd11fa50ef47cf980228db19"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 1.846, de 12 de dezembro de 1957
+# Lei nº 1.846, de 18 de dezembro de 1957
 
 LEI Nº 1846, DE 18 DE DEZEMBRO DE 1957.
 

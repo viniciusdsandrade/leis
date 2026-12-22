@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 3.468, de 28 de junho de 1966"
+titulo: "Lei nº 3.468, de 22 de junho de 1966"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "3468"
-data: "1966-06-28"
+data: "1966-06-22"
+data_da_ficha: "1966-06-28"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "290be94bbf4a61650253c1f8651c545b63d7bec1cb5208edc10a1ca64ad2e7e7"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 3.468, de 28 de junho de 1966
+# Lei nº 3.468, de 22 de junho de 1966
 
 LEI Nº 3468, DE 22 DE JUNHO DE 1966
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 9.545, de 12 de setembro de 1997"
+titulo: "Lei nº 9.545, de 04 de dezembro de 1997"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "9545"
-data: "1997-09-12"
+data: "1997-12-04"
+data_da_ficha: "1997-09-12"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "a9cb57efd228f71bb1707d618fe71ada9c497414f62f163ec319f2ea00a1d192"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 9.545, de 12 de setembro de 1997
+# Lei nº 9.545, de 04 de dezembro de 1997
 
 LEI Nº 9545 DE 04 DE DEZEMBRO DE 1997
 

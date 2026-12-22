@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 4.229, de 29 de dezembro de 1972"
+titulo: "Lei nº 4.229, de 26 de dezembro de 1972"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "4229"
-data: "1972-12-29"
+data: "1972-12-26"
+data_da_ficha: "1972-12-29"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "31e7b7f4cb4709ee306a7b94f3bf6899223ecc0d50d51e3b69fb370d65fedccb"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 4.229, de 29 de dezembro de 1972
+# Lei nº 4.229, de 26 de dezembro de 1972
 
 RETIFICAÇÃO
 

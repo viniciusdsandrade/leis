@@ -1,9 +1,10 @@
 ---
-titulo: "Emenda à Lei Orgânica Municipal nº 2, de 27 de julho de 2016"
+titulo: "Emenda à Lei Orgânica Municipal nº 2, de 21 de junho de 2016"
 tipo: "Emenda à Lei Orgânica"
 tipo_na_fonte: "Emenda à Lei Orgânica Municipal"
 numero: "2"
-data: "2016-07-27"
+data: "2016-06-21"
+data_da_ficha: "2016-07-27"
 municipio: "Banzaê"
 uf: "BA"
 codigo_ibge: "2902658"
@@ -15,7 +16,7 @@ sha256_texto: "3fdd19ecd92b86fa1a063bbbe8f1d03414cdcf0c89671975c9db49066af7a7a3"
 baixado_em: "2026-10-15"
 ---
 
-# Emenda à Lei Orgânica Municipal nº 2, de 27 de julho de 2016
+# Emenda à Lei Orgânica Municipal nº 2, de 21 de junho de 2016
 
 Quarta-feira, 27 de Julho de 2016 | Edição N° 883 | Caderno I 4
 

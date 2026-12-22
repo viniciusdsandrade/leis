@@ -1,9 +1,10 @@
 ---
-titulo: "Emenda à Lei Orgânica nº 29, de 14 de novembro de 2017"
+titulo: "Emenda à Lei Orgânica nº 29, de 01 de novembro de 2017"
 tipo: "Emenda à Lei Orgânica"
 tipo_na_fonte: "Emenda à Lei Orgânica"
 numero: "29"
-data: "2017-11-14"
+data: "2017-11-01"
+data_da_ficha: "2017-11-14"
 municipio: "Rio de Janeiro"
 uf: "RJ"
 codigo_ibge: "3304557"
@@ -18,7 +19,7 @@ baixado_em: "2026-10-28"
 revogada: null
 ---
 
-# Emenda à Lei Orgânica nº 29, de 14 de novembro de 2017
+# Emenda à Lei Orgânica nº 29, de 01 de novembro de 2017
 
 A Mesa Diretora da Câmara Municipal, nos termos do art. 68, § 3º da Lei Orgânica do Município, em face da aprovação na Sessão de 31 de novembro de 2017, do Projeto de Emenda à Lei Orgânica nº 2-A, de 2013, de autoria do Senhor Vereador Cesar Maia, promulga a seguinte
 

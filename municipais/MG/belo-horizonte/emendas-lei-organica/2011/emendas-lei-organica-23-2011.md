@@ -1,9 +1,10 @@
 ---
-titulo: "Emenda à Lei Orgânica nº 23, de 13 de setembro de 2011"
+titulo: "Emenda à Lei Orgânica nº 23, de 14 de setembro de 2011"
 tipo: "Emenda à Lei Orgânica"
 tipo_na_fonte: "Emenda à Lei Orgânica"
 numero: "23"
-data: "2011-09-13"
+data: "2011-09-14"
+data_da_ficha: "2011-09-13"
 data_publicacao: "2011-09-15"
 municipio: "Belo Horizonte"
 uf: "MG"
@@ -17,7 +18,7 @@ baixado_em: "2026-10-28"
 revogada: null
 ---
 
-# Emenda à Lei Orgânica nº 23, de 13 de setembro de 2011
+# Emenda à Lei Orgânica nº 23, de 14 de setembro de 2011
 
 EMENDA À LEI ORGÂNICA N° 23, DE 14 DE SETEMBRO DE 2011
 

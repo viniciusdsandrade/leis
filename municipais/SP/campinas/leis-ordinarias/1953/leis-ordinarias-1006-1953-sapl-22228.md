@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 1.006, de 22 de setembro de 1953"
+titulo: "Lei nº 1.006, de 23 de setembro de 1953"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "1006"
-data: "1953-09-22"
+data: "1953-09-23"
+data_da_ficha: "1953-09-22"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "6802aa4dcd818ee5a13f18e52ffe335d8040f0b41ba0c143e7f5eb70f3eecaa2"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 1.006, de 22 de setembro de 1953
+# Lei nº 1.006, de 23 de setembro de 1953
 
 LEI Nº. 1006, DE 23 DE SETEMBRO DE 1953 AUTORIZA PERMUTA DE TERRENO COM PAULO VERGINELLI
 

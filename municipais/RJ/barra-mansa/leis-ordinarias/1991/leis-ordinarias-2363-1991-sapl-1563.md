@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 2.363, de 31 de janeiro de 1991"
+titulo: "Lei Ordinária nº 2.363, de 30 de janeiro de 1991"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei Ordinária"
 numero: "2363"
-data: "1991-01-31"
+data: "1991-01-30"
+data_da_ficha: "1991-01-31"
 municipio: "Barra Mansa"
 uf: "RJ"
 codigo_ibge: "3300407"
@@ -19,7 +20,7 @@ baixado_em: "2026-10-27"
 revogada: null
 ---
 
-# Lei Ordinária nº 2.363, de 31 de janeiro de 1991
+# Lei Ordinária nº 2.363, de 30 de janeiro de 1991
 
 A CÂMARA MUNICIPAL DE BARRA MANSA APROVA E EU SANCIONO A SEGUINTE
 

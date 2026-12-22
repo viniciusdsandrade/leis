@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 4.610, de 24 de maio de 1976"
+titulo: "Lei nº 4.610, de 21 de maio de 1976"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "4610"
-data: "1976-05-24"
+data: "1976-05-21"
+data_da_ficha: "1976-05-24"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "9c7450cb296ae9b288a1a0b0cc98eed39f71b061f4bcd5f3705bfaa8c0d8819c"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 4.610, de 24 de maio de 1976
+# Lei nº 4.610, de 21 de maio de 1976
 
 LEI N° 4610, DE 21 DE MAIO DE 1976.
 

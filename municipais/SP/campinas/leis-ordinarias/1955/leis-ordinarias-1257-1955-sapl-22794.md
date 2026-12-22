@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 1.257, de 22 de fevereiro de 1955"
+titulo: "Lei nº 1.257, de 25 de fevereiro de 1955"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "1257"
-data: "1955-02-22"
+data: "1955-02-25"
+data_da_ficha: "1955-02-22"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "cae3716abc5087409b8077fd19617d1d67a7ecce50da1e81e4dd620bc0446bdf"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 1.257, de 22 de fevereiro de 1955
+# Lei nº 1.257, de 25 de fevereiro de 1955
 
 LEI N°. 1257, DE 25 DE FEVEREIRO DE 1955 DÁ O NOME DE "PAUL HARRIS" A UMA PRAÇA DA CIDADE
 

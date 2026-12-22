@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Complementar nº 256, de 01 de abril de 2020"
+titulo: "Lei Complementar nº 256, de 31 de março de 2020"
 tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar"
 numero: "256"
-data: "2020-04-01"
+data: "2020-03-31"
+data_da_ficha: "2020-04-01"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "aad4804eb3e8243dba42bf4e90c36cf01f93702b5ebce791731403f82dac2d23"
 baixado_em: "2026-10-21"
 ---
 
-# Lei Complementar nº 256, de 01 de abril de 2020
+# Lei Complementar nº 256, de 31 de março de 2020
 
 LEI COMPLEMENTAR Nº 256, DE 31 DE MARÇO DE 2020
 

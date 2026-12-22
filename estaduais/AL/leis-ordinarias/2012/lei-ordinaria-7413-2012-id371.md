@@ -1,9 +1,10 @@
 ---
-titulo: "LEI ORDINARIA nº 7.413, de 20 de agosto de 2012"
+titulo: "LEI ORDINARIA nº 7.413, de 20 de setembro de 2012"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7413"
-data: 2012-08-20
+data: 2012-09-20
+data_da_ficha: 2012-08-20
 ementa: "CONCEDE TÍTULO DE CIDADÃO HONORÁRIO DO ESTADO DE ALAGOAS AO ILUSTRÍSSIMO SENHOR EMANUEL JOSÉ PEDROSA (CANETINHA)."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.al.leg.br/norma/371"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2012/371/371_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 7.413, de 20 de agosto de 2012
+# LEI ORDINARIA nº 7.413, de 20 de setembro de 2012
 
 ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 

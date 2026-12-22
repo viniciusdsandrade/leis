@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 15.972, de 10 de setembro de 2020"
+titulo: "Lei nº 15.972, de 09 de setembro de 2020"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "15972"
-data: "2020-09-10"
+data: "2020-09-09"
+data_da_ficha: "2020-09-10"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "425a29ceb5eae5ec1fbacacd60a8b24579ecd234964801b45c14fe05f71c32ef"
 baixado_em: "2026-10-21"
 ---
 
-# Lei nº 15.972, de 10 de setembro de 2020
+# Lei nº 15.972, de 09 de setembro de 2020
 
 LEI Nº 15.972 DE 9 DE SETEMBRO DE 2020
 

@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº 2505, de 11/12/1967"
+titulo: "Lei Ordinária nº 2505, de 10/12/1967"
 uf: "BA"
 tipo: "Lei Ordinária"
 numero: "2505"
-data: 1967-12-11
+data: 1967-12-10
+data_da_ficha: 1967-12-11
 ementa: "Fixa o efetivo da Polícia Militar do Estado para o ano de 1968 e dá outras providências."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-2505-de-11-de-dezembro-de-1967"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 2505, de 11/12/1967
+# Lei Ordinária nº 2505, de 10/12/1967
 
 LEI Nº 2.505 DE 10 DE DEZEMBRO DE 1967
 

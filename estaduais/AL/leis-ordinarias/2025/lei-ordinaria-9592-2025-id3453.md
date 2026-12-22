@@ -1,9 +1,10 @@
 ---
-titulo: "LEI ORDINARIA nº 9.592, de 15 de julho de 2025"
+titulo: "LEI ORDINARIA nº 9.592, de 14 de julho de 2025"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "9592"
-data: 2025-07-15
+data: 2025-07-14
+data_da_ficha: 2025-07-15
 ementa: "DISPÕE SOBRE O EXERCÍCIO E ACÚMULO EXTRAORDINÁRIO DE FUNÇÕES POLICIAIS E ADMINISTRATIVAS POR DELEGADOS DA POLÍCIA CIVIL DO ESTADO DE ALAGOAS -PC/AL."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DIÁRIO OFICIAL DA ASSEMBLEIA"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.al.leg.br/norma/3453"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2025/3453/lei_no_9.592_de_14_de_julho_de_2025__1.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 9.592, de 15 de julho de 2025
+# LEI ORDINARIA nº 9.592, de 14 de julho de 2025
 
 LEI Nº 9.592, DE 14 DE JULHO DE 2025.
 

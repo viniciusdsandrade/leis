@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 15.983, de 11 de setembro de 2020"
+titulo: "Lei nº 15.983, de 10 de setembro de 2020"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "15983"
-data: "2020-09-11"
+data: "2020-09-10"
+data_da_ficha: "2020-09-11"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "023dc5e080c3386e74004a109af867361df59faaec309e102522c4fb8aae5f3a"
 baixado_em: "2026-10-21"
 ---
 
-# Lei nº 15.983, de 11 de setembro de 2020
+# Lei nº 15.983, de 10 de setembro de 2020
 
 LEI Nº 15.983 DE 10 DE SETEMBRO DE 2020
 

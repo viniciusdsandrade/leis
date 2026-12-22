@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 997, de 14 de setembro de 1953"
+titulo: "Lei nº 997, de 19 de setembro de 1953"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "997"
-data: "1953-09-14"
+data: "1953-09-19"
+data_da_ficha: "1953-09-14"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "2ec54c4c24aa212a0ae90f9313f0af66e6bfc13dd47851a77e16c6ced7d33bce"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 997, de 14 de setembro de 1953
+# Lei nº 997, de 19 de setembro de 1953
 
 LEI Nº. 997, DE 19 DE SETEMBRO DE 1953 AUTORIZA A PERMUTA DE UMA FAIXA DE TERRENO COM JOÃO COELHO
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 3.001, de 20 de junho de 1998"
+titulo: "Lei Ordinária nº 3.001, de 20 de julho de 1998"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei Ordinária"
 numero: "3001"
-data: "1998-06-20"
+data: "1998-07-20"
+data_da_ficha: "1998-06-20"
 municipio: "Barra Mansa"
 uf: "RJ"
 codigo_ibge: "3300407"
@@ -19,7 +20,7 @@ baixado_em: "2026-10-27"
 revogada: null
 ---
 
-# Lei Ordinária nº 3.001, de 20 de junho de 1998
+# Lei Ordinária nº 3.001, de 20 de julho de 1998
 
 A CÂMARA MUNICIPAL DE BARRA MANSA APROVA E EU SANCIONO A SEGUINTЕ:
 

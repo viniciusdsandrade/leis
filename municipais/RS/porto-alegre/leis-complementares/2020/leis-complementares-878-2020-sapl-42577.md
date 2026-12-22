@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Complementar municipal nº 878, de 15 de maio de 2020"
+titulo: "Lei Complementar municipal nº 878, de 12 de março de 2020"
 tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "878"
-data: "2020-05-15"
+data: "2020-03-12"
+data_da_ficha: "2020-05-15"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -15,7 +16,7 @@ sha256_texto: "7dcaea18f3d46701ff42e58a3f5b72820497b57e037f856a57e41265b915eb37"
 baixado_em: "2026-10-28"
 ---
 
-# Lei Complementar municipal nº 878, de 15 de maio de 2020
+# Lei Complementar municipal nº 878, de 12 de março de 2020
 
 LEI COMPLEMENTAR Nº 878, DE 12 DE MARÇO DE 2020.
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 6.739, de 07 de novembro de 1991"
+titulo: "Lei nº 6.739, de 08 de novembro de 1991"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "6739"
-data: "1991-11-07"
+data: "1991-11-08"
+data_da_ficha: "1991-11-07"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "fea93e69e5c3fda44ca08ecdcf53a28f3fe4ea95935a5b07dd35f25a4825612f"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 6.739, de 07 de novembro de 1991
+# Lei nº 6.739, de 08 de novembro de 1991
 
 LEI Nº 6739 DE 08 DE NOVEMBRO DE 1.991.
 

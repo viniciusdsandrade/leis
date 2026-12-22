@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 3.480, de 11 de junho de 1966"
+titulo: "Lei nº 3.480, de 11 de julho de 1966"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "3480"
-data: "1966-06-11"
+data: "1966-07-11"
+data_da_ficha: "1966-06-11"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "e99f35acc29c30158ba26a9d0532eb6f39b4bdeeb731bada099e9693dd83c29a"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 3.480, de 11 de junho de 1966
+# Lei nº 3.480, de 11 de julho de 1966
 
 LEI Nº 3480, DE 11 DE JULHO DE 1966.
 

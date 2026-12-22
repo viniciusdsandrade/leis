@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 11.126, de 14 de dezembro de 2002"
+titulo: "Lei nº 11.126, de 14 de janeiro de 2002"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "11126"
-data: "2002-12-14"
+data: "2002-01-14"
+data_da_ficha: "2002-12-14"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "86e5be058ec56cd083ba63cc269ccb6e8806adfed9ba943b3b1c92894f9eb8fc"
 baixado_em: "2026-10-22"
 ---
 
-# Lei nº 11.126, de 14 de dezembro de 2002
+# Lei nº 11.126, de 14 de janeiro de 2002
 
 Publicada no Diário Oficial do Município de Campinas em 15/01/2002
 

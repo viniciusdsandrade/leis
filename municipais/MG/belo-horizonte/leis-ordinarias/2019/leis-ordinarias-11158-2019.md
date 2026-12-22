@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 11.158, de 13 de fevereiro de 2019"
+titulo: "Lei nº 11.158, de 13 de janeiro de 2019"
 tipo: "Lei Ordinária"
 tipo_na_fonte: "Lei"
 numero: "11158"
-data: "2019-02-13"
+data: "2019-01-13"
+data_da_ficha: "2019-02-13"
 data_publicacao: "2019-02-14"
 municipio: "Belo Horizonte"
 uf: "MG"
@@ -19,7 +20,7 @@ observacao_data: "Data da ficha do SIL, com publicação no dia seguinte; a epí
 revogada: null
 ---
 
-# Lei nº 11.158, de 13 de fevereiro de 2019
+# Lei nº 11.158, de 13 de janeiro de 2019
 
 **LEI Nº 11.158, DE 13 DE JANEIRO DE 2019**
 

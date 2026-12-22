@@ -1,9 +1,10 @@
 ---
-titulo: "LEI ORDINARIA nº 7.406, de 26 de agosto de 2012"
+titulo: "LEI ORDINARIA nº 7.406, de 23 de agosto de 2012"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7406"
-data: 2012-08-26
+data: 2012-08-23
+data_da_ficha: 2012-08-26
 ementa: "ALTERA DISPOSITIVOS DA LEI Nº 6.975/2008, E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.al.leg.br/norma/1364"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2012/1364/1364_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 7.406, de 26 de agosto de 2012
+# LEI ORDINARIA nº 7.406, de 23 de agosto de 2012
 
 LEI Nº 7.406, DE 23 DE AGOSTO DE 2012.
 

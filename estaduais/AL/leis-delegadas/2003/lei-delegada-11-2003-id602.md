@@ -1,9 +1,10 @@
 ---
-titulo: "LEI DELEGADA nº 11, de 17 de fevereiro de 2003"
+titulo: "LEI DELEGADA nº 11, de 17 de março de 2003"
 uf: "AL"
 tipo: "Lei Delegada"
 numero: "11"
-data: 2003-02-17
+data: 2003-03-17
+data_da_ficha: 2003-02-17
 ementa: "ALTERA O ANEXO ÚNICO DA LEI Nº 6.340, DE 03 DE DEZEMBRO DE 2002, E CRIA O CARGO DE ASSESSOR TÉCNICO DO CONSELHO ESTADUAL DE PROTEÇÃO AMBIENTAL – CEPRAM."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.al.leg.br/norma/602"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2003/602/602_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI DELEGADA nº 11, de 17 de fevereiro de 2003
+# LEI DELEGADA nº 11, de 17 de março de 2003
 
 ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 

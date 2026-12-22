@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 4.718, de 18 de maio de 1977"
+titulo: "Lei nº 4.718, de 31 de maio de 1977"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "4718"
-data: "1977-05-18"
+data: "1977-05-31"
+data_da_ficha: "1977-05-18"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "a343d3c0b33346d2d2887c291450d280ec053a3b55641a59d51fd8b464b4a907"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 4.718, de 18 de maio de 1977
+# Lei nº 4.718, de 31 de maio de 1977
 
 Publicada no Diário Oficial do Município de Campinas em 01/06/1977
 

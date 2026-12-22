@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 5.373, de 02 de dezembro de 1983"
+titulo: "Lei nº 5.373, de 09 de novembro de 1983"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "5373"
-data: "1983-12-02"
+data: "1983-11-09"
+data_da_ficha: "1983-12-02"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "772a9f20c04f685b676b72412ea4290fcbbde4a4ae7f0f1b53052aea0eaf16d3"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 5.373, de 02 de dezembro de 1983
+# Lei nº 5.373, de 09 de novembro de 1983
 
 LEI Nº 5373 DE 09 DE NOVEMBRO DE 1983.
 

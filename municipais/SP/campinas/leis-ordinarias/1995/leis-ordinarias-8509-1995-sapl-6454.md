@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 8.509, de 18 de setembro de 1995"
+titulo: "Lei nº 8.509, de 18 de outubro de 1995"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "8509"
-data: "1995-09-18"
+data: "1995-10-18"
+data_da_ficha: "1995-09-18"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "56bb3b0076dc417ae2e5fb311e6853b4628057b851427336e2e73ad57a21e4db"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 8.509, de 18 de setembro de 1995
+# Lei nº 8.509, de 18 de outubro de 1995
 
 LEI Nº 8509 DE 18 DE OUTUBRO DE 1995
 

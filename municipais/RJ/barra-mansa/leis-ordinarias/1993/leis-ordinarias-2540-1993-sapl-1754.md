@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 2.540, de 15 de janeiro de 1993"
+titulo: "Lei Ordinária nº 2.540, de 21 de janeiro de 1993"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei Ordinária"
 numero: "2540"
-data: "1993-01-15"
+data: "1993-01-21"
+data_da_ficha: "1993-01-15"
 municipio: "Barra Mansa"
 uf: "RJ"
 codigo_ibge: "3300407"
@@ -19,7 +20,7 @@ baixado_em: "2026-10-27"
 revogada: null
 ---
 
-# Lei Ordinária nº 2.540, de 15 de janeiro de 1993
+# Lei Ordinária nº 2.540, de 21 de janeiro de 1993
 
 A CÂMARA MUNICIPAL DE BARRA MANSA APROVA E EU SANCIONO A SEGUINTE:
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 5.165, de 25 de novembro de 2021"
+titulo: "Lei ordinária nº 5.165, de 29 de novembro de 2021"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "5165"
-data: 2021-11-25
+data: 2021-11-29
+data_da_ficha: 2021-11-25
 ementa: "Institui o Programa Mulher Protegida no âmbito do Estado de Rondônia, da Secretaria de Estado da Assistência e do Desenvolvimento Social - SEAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 233"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/10192"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2021/10192/l5165.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 5.165, de 25 de novembro de 2021
+# Lei ordinária nº 5.165, de 29 de novembro de 2021
 
 Diário Oficial do Estado de Rondônia nº 234 Disponibilização: 30/11/2021 Publicação: 29/11/2021
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 2.175, de 17 de setembro de 1959"
+titulo: "Lei nº 2.175, de 17 de novembro de 1959"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "2175"
-data: "1959-09-17"
+data: "1959-11-17"
+data_da_ficha: "1959-09-17"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "58bd1e3cb2d1f87534e52bd8ed77b2f3284ad480b71684ace24e41a53629fab0"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 2.175, de 17 de setembro de 1959
+# Lei nº 2.175, de 17 de novembro de 1959
 
 LEI Nº 2175 DE 17 DE NOVEMBRO DE 1959
 

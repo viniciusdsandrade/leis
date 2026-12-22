@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 3.081, de 26 de agosto de 1964"
+titulo: "Lei nº 3.081, de 25 de agosto de 1964"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "3081"
-data: "1964-08-26"
+data: "1964-08-25"
+data_da_ficha: "1964-08-26"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "ace66c4a5def4aadc74c9e19c24a70dbd166ad200065a063d11988bca8402b5e"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 3.081, de 26 de agosto de 1964
+# Lei nº 3.081, de 25 de agosto de 1964
 
 LEI N° 3081, DE 25 DE AGOSTO DE 1964
 

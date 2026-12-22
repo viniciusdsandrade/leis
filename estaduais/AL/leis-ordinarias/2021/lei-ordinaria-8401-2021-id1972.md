@@ -1,9 +1,10 @@
 ---
-titulo: "LEI ORDINARIA nº 8.401, de 03 de abril de 2021"
+titulo: "LEI ORDINARIA nº 8.401, de 09 de abril de 2021"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "8401"
-data: 2021-04-03
+data: 2021-04-09
+data_da_ficha: 2021-04-03
 ementa: "REESTRUTURA E AMPLIA O FUNDO ESPECIAL DE REGISTRO CIVIL (FERC), PASSANDO A DENOMINÁ-LO FUNDO ESPECIAL NOTARIAL E REGISTRAL (FUNOREG), DESTINADO A FINANCIAR A GRATUIDADE DE ATOS NOTARIAIS E REGISTRAIS E ADOTA PROVIDÊNCIAS CORRELATAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOEAL"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.al.leg.br/norma/1972"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2021/1972/lei_no_8.401_de_9_de_abril_de_2021.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 8.401, de 03 de abril de 2021
+# LEI ORDINARIA nº 8.401, de 09 de abril de 2021
 
 LEI Nº 8.401, DE 9 DE ABRIL DE 2021.
 

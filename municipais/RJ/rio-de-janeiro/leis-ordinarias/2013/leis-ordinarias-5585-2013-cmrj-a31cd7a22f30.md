@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 5585, de 23 de abril de 2013"
+titulo: "Lei Ordinária nº 5585, de 23 de maio de 2013"
 tipo: "Lei Ordinária"
 tipo_na_fonte: "Lei"
 numero: "5585"
-data: "2013-04-23"
+data: "2013-05-23"
+data_da_ficha: "2013-04-23"
 municipio: "Rio de Janeiro"
 uf: "RJ"
 codigo_ibge: "3304557"
@@ -18,7 +19,7 @@ baixado_em: "2026-10-29"
 revogada: null
 ---
 
-# Lei Ordinária nº 5585, de 23 de abril de 2013
+# Lei Ordinária nº 5585, de 23 de maio de 2013
 
 O Presidente da Câmara Municipal do Rio de Janeiro nos termos do art. 79, § 7º, da Lei Orgânica do Município do Rio de Janeiro, de 5 de abril de 1990, não exercida a disposição do § 5º do artigo acima, promulga a Lei nº 5.585, de 23 de abril de 2013, oriunda do Projeto de Lei 1558, de 2003, de autoria da Senhora Vereadora Leila do Flamengo.  
   

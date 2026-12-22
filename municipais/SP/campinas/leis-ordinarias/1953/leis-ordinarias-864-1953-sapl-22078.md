@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 864, de 12 de fevereiro de 1953"
+titulo: "Lei nº 864, de 12 de março de 1953"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "864"
-data: "1953-02-12"
+data: "1953-03-12"
+data_da_ficha: "1953-02-12"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "9a207acf4ca8a3cf3f064bde2e2f8937ac8f088f792a3ea6cef2df626a327eb9"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 864, de 12 de fevereiro de 1953
+# Lei nº 864, de 12 de março de 1953
 
 LEI Nº. 864, DE 12 DE MARÇO DE 1953 DÁ O NOME DE "JOSÉ BUSTAMANTE CAMARGO" A UMA RUA DA CIDADE
 

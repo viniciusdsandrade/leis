@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 9.477, de 17 de outubro de 1997"
+titulo: "Lei nº 9.477, de 17 de novembro de 1997"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "9477"
-data: "1997-10-17"
+data: "1997-11-17"
+data_da_ficha: "1997-10-17"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "f7be863d8fdc5f08e25012bdad5237ffadbdb1c75558b69b12510966ad4e4308"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 9.477, de 17 de outubro de 1997
+# Lei nº 9.477, de 17 de novembro de 1997
 
 REVOGADA P/ LEI 10.638
 

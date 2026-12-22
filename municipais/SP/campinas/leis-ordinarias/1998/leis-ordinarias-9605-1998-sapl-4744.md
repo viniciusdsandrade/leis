@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 9.605, de 06 de julho de 1998"
+titulo: "Lei nº 9.605, de 06 de janeiro de 1998"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "9605"
-data: "1998-07-06"
+data: "1998-01-06"
+data_da_ficha: "1998-07-06"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "408a766f2fe756822869155b1a68dce8567ddc27de437084d2076d88783d6104"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 9.605, de 06 de julho de 1998
+# Lei nº 9.605, de 06 de janeiro de 1998
 
 LEI Nº 9605 DE 06 DE JANEIRO DE 1998
 

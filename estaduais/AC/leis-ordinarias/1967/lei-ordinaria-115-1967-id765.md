@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 115, de 07 de julho de 1967"
+titulo: "Lei Ordinária nº 115, de 11 de julho de 1967"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "115"
-data: 1967-07-07
+data: 1967-07-11
+data_da_ficha: 1967-07-07
 ementa: "“CONCEDE O TÍTULO DE CIDADÃO ACREANO AO SR. RAUL ARANTES MEIRA.”"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ac.leg.br/norma/765"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/1967/765/765_texto_integral.doc"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 115, de 07 de julho de 1967
+# Lei Ordinária nº 115, de 11 de julho de 1967
 
 **LEI N. 115, DE 11 DE JULHO DE 1967**
 

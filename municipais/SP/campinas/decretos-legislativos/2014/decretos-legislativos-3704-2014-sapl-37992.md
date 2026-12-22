@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 3.704, de 18 de fevereiro de 2014"
+titulo: "Decreto Legislativo nº 3.704, de 17 de fevereiro de 2014"
 tipo: "Decreto legislativo"
 tipo_na_fonte: "Decreto Legislativo"
 numero: "3704"
-data: "2014-02-18"
+data: "2014-02-17"
+data_da_ficha: "2014-02-18"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "972cf165f07a36f31db3e64f769dedc73ce7fefb837e0360e80ee2ccfb2691ec"
 baixado_em: "2026-10-30"
 ---
 
-# Decreto Legislativo nº 3.704, de 18 de fevereiro de 2014
+# Decreto Legislativo nº 3.704, de 17 de fevereiro de 2014
 
 Publicada no Diário Oficial do Município de Campinas em 18/02/2014
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Resolução nº 3, de 01 de junho de 2020"
+titulo: "Resolução nº 3, de 02 de junho de 2020"
 tipo: "Resolução"
 tipo_na_fonte: "Resolução"
 numero: "3"
-data: "2020-06-01"
+data: "2020-06-02"
+data_da_ficha: "2020-06-01"
 municipio: "Mercedes"
 uf: "PR"
 codigo_ibge: "4115853"
@@ -15,7 +16,7 @@ sha256_texto: "a84613c677f666f194255f3ac545263ca780df5cbdaedcaf39e59417a4af5037"
 baixado_em: "2026-10-16"
 ---
 
-# Resolução nº 3, de 01 de junho de 2020
+# Resolução nº 3, de 02 de junho de 2020
 
 Resolução nº 003, de 2 de junho de 2020.
 

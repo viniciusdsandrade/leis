@@ -1,9 +1,10 @@
 ---
-titulo: "LEI ORDINARIA nº 9.886, de 05 de maio de 2026"
+titulo: "LEI ORDINARIA nº 9.886, de 19 de maio de 2026"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "9886"
-data: 2026-05-05
+data: 2026-05-19
+data_da_ficha: 2026-05-05
 ementa: "CONSIDERA DE UTILIDADE PÚBLICA ESTADUAL AO INSTITUTO DE PAIS E AMIGOS DOS AUTISTAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DIÁRIO OFICIAL DO ESTADO"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.al.leg.br/norma/3860"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/3860/lei_no_9.886_de_19_de_maio_de_2026.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 9.886, de 05 de maio de 2026
+# LEI ORDINARIA nº 9.886, de 19 de maio de 2026
 
 ESTADO DE ALAGOAS ASSEMBLEIA LEGISLATIVA ESTADUAL
 

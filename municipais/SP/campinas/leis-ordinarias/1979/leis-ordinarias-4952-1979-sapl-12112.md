@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 4.952, de 07 de novembro de 1979"
+titulo: "Lei nº 4.952, de 09 de novembro de 1979"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "4952"
-data: "1979-11-07"
+data: "1979-11-09"
+data_da_ficha: "1979-11-07"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "7ae3a33ad103c881cb0421296a95d4a5880aabad996613f5c3f02cc5eea0fbf6"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 4.952, de 07 de novembro de 1979
+# Lei nº 4.952, de 09 de novembro de 1979
 
 LEI Nº 4952 DE 09 DE NOVEMBRO DE 1979
 

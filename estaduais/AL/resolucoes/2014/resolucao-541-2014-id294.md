@@ -1,9 +1,10 @@
 ---
-titulo: "RESOLUÇÃO nº 541, de 20 de fevereiro de 2014"
+titulo: "RESOLUÇÃO nº 541, de 19 de fevereiro de 2014"
 uf: "AL"
 tipo: "Resolução"
 numero: "541"
-data: 2014-02-20
+data: 2014-02-19
+data_da_ficha: 2014-02-20
 ementa: "CONCEDE COMENDA TAVARES BASTOS AO DESEMBARGADOR JAMES MAGALHÃES DE MEDEIROS."
 publicacao: "DOE"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.al.leg.br/norma/294"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2014/294/294_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# RESOLUÇÃO nº 541, de 20 de fevereiro de 2014
+# RESOLUÇÃO nº 541, de 19 de fevereiro de 2014
 
 \*PUBLICADA NO DOE DE 24/03/2014
 

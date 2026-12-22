@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 14.770, de 13 de março de 2014"
+titulo: "Lei nº 14.770, de 12 de março de 2014"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "14770"
-data: "2014-03-13"
+data: "2014-03-12"
+data_da_ficha: "2014-03-13"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "22e5e841f821627532f9c5c7ff6dd29a3a78030af9b0b704f6c3153659c63c67"
 baixado_em: "2026-10-21"
 ---
 
-# Lei nº 14.770, de 13 de março de 2014
+# Lei nº 14.770, de 12 de março de 2014
 
 Publicada no Diário Oficial do Município de Campinas em 13/03/2014
 

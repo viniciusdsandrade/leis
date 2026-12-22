@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 915, de 19 de dezembro de 1988"
+titulo: "Lei Ordinária nº 915, de 29 de dezembro de 1988"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "915"
-data: 1988-12-19
+data: 1988-12-29
+data_da_ficha: 1988-12-19
 ementa: "“HOMOLOGA O CONVÊNIO ICMS N. 66/88.”"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ac.leg.br/norma/642"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/1988/642/642_texto_integral.doc"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 915, de 19 de dezembro de 1988
+# Lei Ordinária nº 915, de 29 de dezembro de 1988
 
 **LEI N. 915, DE 29 DE DEZEMBRO DE 1988**
 

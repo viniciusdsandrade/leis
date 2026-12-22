@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 6.495, de 03 de março de 1991"
+titulo: "Lei nº 6.495, de 03 de junho de 1991"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "6495"
-data: "1991-03-03"
+data: "1991-06-03"
+data_da_ficha: "1991-03-03"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -17,7 +18,7 @@ situacao: "Revogada pela Lei nº 6693"
 revogada: true
 ---
 
-# Lei nº 6.495, de 03 de março de 1991
+# Lei nº 6.495, de 03 de junho de 1991
 
 LEI Nº 6495 DE 03 DE JUNHO DE 1991.
 

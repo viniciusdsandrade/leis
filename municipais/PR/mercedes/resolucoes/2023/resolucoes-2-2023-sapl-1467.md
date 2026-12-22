@@ -1,9 +1,10 @@
 ---
-titulo: "Resolução nº 2, de 06 de março de 2023"
+titulo: "Resolução nº 2, de 07 de março de 2023"
 tipo: "Resolução"
 tipo_na_fonte: "Resolução"
 numero: "2"
-data: "2023-03-06"
+data: "2023-03-07"
+data_da_ficha: "2023-03-06"
 municipio: "Mercedes"
 uf: "PR"
 codigo_ibge: "4115853"
@@ -15,7 +16,7 @@ sha256_texto: "3a3f316bcacf75dac42740382ea1354b31040ce6956adc3baf80b4fb7b77fa79"
 baixado_em: "2026-10-16"
 ---
 
-# Resolução nº 2, de 06 de março de 2023
+# Resolução nº 2, de 07 de março de 2023
 
 Resolução nº 002, de 07 de março de 2023.
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 3.020, de 26 de fevereiro de 1964"
+titulo: "Lei nº 3.020, de 04 de março de 1964"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "3020"
-data: "1964-02-26"
+data: "1964-03-04"
+data_da_ficha: "1964-02-26"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "a269f27fee08311236aad8d43bf1a71912e9ffe28a1cb74f1b04b6fcf737bde5"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 3.020, de 26 de fevereiro de 1964
+# Lei nº 3.020, de 04 de março de 1964
 
 LEI Nº 3.020, DE 4 DE MARÇO DE 1964
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 775, de 19 de outubro de 1952"
+titulo: "Lei nº 775, de 29 de outubro de 1952"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "775"
-data: "1952-10-19"
+data: "1952-10-29"
+data_da_ficha: "1952-10-19"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "11eac89c8dc12e74953b1d60144616a192ef1d58f5937c4310295aab4ae112c1"
 baixado_em: "2026-11-01"
 ---
 
-# Lei nº 775, de 19 de outubro de 1952
+# Lei nº 775, de 29 de outubro de 1952
 
 LEI Nº. 775, DE 29 DE OUTUBRO DE 1952 APROVA OS PLANOS DE ARRUAMENTO E LOTEAMENTO DO «PARQUE TAQUARAL»
 

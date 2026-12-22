@@ -1,9 +1,10 @@
 ---
-titulo: "LEI ORDINARIA nº 7.936, de 10 de outubro de 2017"
+titulo: "LEI ORDINARIA nº 7.936, de 13 de outubro de 2017"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7936"
-data: 2017-10-10
+data: 2017-10-13
+data_da_ficha: 2017-10-10
 ementa: "CONSIDERA DE UTILIDADE PÚBLICA ESTADUAL O CENTRO DE APOIO AS COMUNIDADES - CAC."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE-AL"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.al.leg.br/norma/1376"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2017/1376/1376_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 7.936, de 10 de outubro de 2017
+# LEI ORDINARIA nº 7.936, de 13 de outubro de 2017
 
 ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 

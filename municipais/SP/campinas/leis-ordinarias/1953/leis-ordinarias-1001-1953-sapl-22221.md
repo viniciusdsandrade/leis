@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 1.001, de 19 de setembro de 1953"
+titulo: "Lei nº 1.001, de 22 de setembro de 1953"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "1001"
-data: "1953-09-19"
+data: "1953-09-22"
+data_da_ficha: "1953-09-19"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "b3662cdbdb8899c6ecb89827782f12d93468616b1a0b96e98d733f20b0511ee6"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 1.001, de 19 de setembro de 1953
+# Lei nº 1.001, de 22 de setembro de 1953
 
 LEI N. 1001, DE 22 DE SETEMBRO DE 1953 APROVA OS PLANOS DE ARRUAMENTO E LOTEAMENTO DO "JARDIM CALIFÓRNIA"
 

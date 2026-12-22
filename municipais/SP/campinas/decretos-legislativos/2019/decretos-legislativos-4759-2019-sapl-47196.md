@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 4.759, de 19 de junho de 2019"
+titulo: "Decreto Legislativo nº 4.759, de 18 de junho de 2019"
 tipo: "Decreto legislativo"
 tipo_na_fonte: "Decreto Legislativo"
 numero: "4759"
-data: "2019-06-19"
+data: "2019-06-18"
+data_da_ficha: "2019-06-19"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "9d21020d67f8e46c3226b6c5d04531504df806197392caaf8bf9ca6254b79dbc"
 baixado_em: "2026-10-30"
 ---
 
-# Decreto Legislativo nº 4.759, de 19 de junho de 2019
+# Decreto Legislativo nº 4.759, de 18 de junho de 2019
 
 DECRETO LEGISLATIVO Nº 4.759 DE 18 DE JUNHO DE 2019
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 3.130, de 16 de abril de 1964"
+titulo: "Lei nº 3.130, de 16 de novembro de 1964"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "3130"
-data: "1964-04-16"
+data: "1964-11-16"
+data_da_ficha: "1964-04-16"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "bee7dd5463f59aa6f6e03f7973555f57aa21a4bf83f291b82656bb4d52da1ed6"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 3.130, de 16 de abril de 1964
+# Lei nº 3.130, de 16 de novembro de 1964
 
 LEI N° 3130, DE 16 DE NOVEMBRO DE 1964
 

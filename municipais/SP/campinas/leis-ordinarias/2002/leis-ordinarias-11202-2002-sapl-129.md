@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 11.202, de 23 de abril de 2002"
+titulo: "Lei nº 11.202, de 22 de abril de 2002"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "11202"
-data: "2002-04-23"
+data: "2002-04-22"
+data_da_ficha: "2002-04-23"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "106715837ba25c265db445a2f26e413517de88e3785289526d0a6cd85741049c"
 baixado_em: "2026-10-22"
 ---
 
-# Lei nº 11.202, de 23 de abril de 2002
+# Lei nº 11.202, de 22 de abril de 2002
 
 Publicada no Diário Oficial do Município de Campinas em 23/04/2002
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 3.696, de 10 de novembro de 2013"
+titulo: "Decreto Legislativo nº 3.696, de 10 de dezembro de 2013"
 tipo: "Decreto legislativo"
 tipo_na_fonte: "Decreto Legislativo"
 numero: "3696"
-data: "2013-11-10"
+data: "2013-12-10"
+data_da_ficha: "2013-11-10"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "2e37f71b2c7826b77d2f3f29dfbfb413865ae55df5fe40941871ae81435dda07"
 baixado_em: "2026-10-30"
 ---
 
-# Decreto Legislativo nº 3.696, de 10 de novembro de 2013
+# Decreto Legislativo nº 3.696, de 10 de dezembro de 2013
 
 Publicada no Diário Oficial do Município de Campinas em 11/12/2013
 

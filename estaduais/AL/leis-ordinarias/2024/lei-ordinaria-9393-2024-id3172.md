@@ -1,9 +1,10 @@
 ---
-titulo: "LEI ORDINARIA nº 9.393, de 29 de outubro de 2024"
+titulo: "LEI ORDINARIA nº 9.393, de 30 de outubro de 2024"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "9393"
-data: 2024-10-29
+data: 2024-10-30
+data_da_ficha: 2024-10-29
 ementa: "CONCEDE TÍTULO DE CIDADÃO HONORÁRIO DO ESTADO DE ALAGOAS AO DR. FREDERICO MENDES JÚNIOR."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DIÁRIO OFICIAL DO ESTADO"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.al.leg.br/norma/3172"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2024/3172/lei_no_9.393_de_30_de_outubro_de_2024.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 9.393, de 29 de outubro de 2024
+# LEI ORDINARIA nº 9.393, de 30 de outubro de 2024
 
 ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 

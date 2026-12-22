@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 5.577, de 26 de setembro de 2023"
+titulo: "Decreto Legislativo nº 5.577, de 27 de setembro de 2023"
 tipo: "Decreto legislativo"
 tipo_na_fonte: "Decreto Legislativo"
 numero: "5577"
-data: "2023-09-26"
+data: "2023-09-27"
+data_da_ficha: "2023-09-26"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "3774d8eeb16f7342301197b3e4570f966f7803d74ce25149d42fd55148f6b8e3"
 baixado_em: "2026-10-30"
 ---
 
-# Decreto Legislativo nº 5.577, de 26 de setembro de 2023
+# Decreto Legislativo nº 5.577, de 27 de setembro de 2023
 
 DECRETO LEGISLATIVO Nº 5.577, DE 27 DE SETEMBRO DE 2023
 

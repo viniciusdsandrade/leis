@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 3.111, de 22 de outubro de 1964"
+titulo: "Lei nº 3.111, de 21 de outubro de 1964"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "3111"
-data: "1964-10-22"
+data: "1964-10-21"
+data_da_ficha: "1964-10-22"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "7b1c5a3bd0538b3f9d37e42d3b1c3e186df786ce8aa976da546229f62df9d8de"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 3.111, de 22 de outubro de 1964
+# Lei nº 3.111, de 21 de outubro de 1964
 
 LEI N° 3111, DE 21 DE OUTUBRO DE 1964
 

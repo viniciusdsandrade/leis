@@ -1,9 +1,10 @@
 ---
-titulo: "LEI ORDINARIA nº 8.768, de 12 de dezembro de 2022"
+titulo: "LEI ORDINARIA nº 8.768, de 09 de dezembro de 2022"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "8768"
-data: 2022-12-12
+data: 2022-12-09
+data_da_ficha: 2022-12-12
 ementa: "DISPÕE SOBRE A INTITUIÇÃO DO PROGRAMA ESCOLA 10 - CRIANÇA ALFABETIZADA, E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DIÁRIO OFICIAL DO ESTADO"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.al.leg.br/norma/2408"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2022/2408/lei_no_8.768_de_9_de_dezembro_de_2022.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 8.768, de 12 de dezembro de 2022
+# LEI ORDINARIA nº 8.768, de 09 de dezembro de 2022
 
 LEI Nº 8.768, DE 9 DE DEZEMBRO DE 2022.
 

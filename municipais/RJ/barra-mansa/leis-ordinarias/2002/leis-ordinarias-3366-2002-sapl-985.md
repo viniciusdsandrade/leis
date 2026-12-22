@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 3.366, de 04 de novembro de 2002"
+titulo: "Lei Ordinária nº 3.366, de 04 de dezembro de 2002"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei Ordinária"
 numero: "3366"
-data: "2002-11-04"
+data: "2002-12-04"
+data_da_ficha: "2002-11-04"
 municipio: "Barra Mansa"
 uf: "RJ"
 codigo_ibge: "3300407"
@@ -19,7 +20,7 @@ baixado_em: "2026-10-27"
 revogada: null
 ---
 
-# Lei Ordinária nº 3.366, de 04 de novembro de 2002
+# Lei Ordinária nº 3.366, de 04 de dezembro de 2002
 
 A CÂMARA MUNICIPAL DE BARRA MANSA APROVA E EU SANCIONO A SEGUINTE:
 

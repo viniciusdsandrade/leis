@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 6.876, de 23 de dezembro de 1991"
+titulo: "Lei nº 6.876, de 20 de dezembro de 1991"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "6876"
-data: "1991-12-23"
+data: "1991-12-20"
+data_da_ficha: "1991-12-23"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "0e3b5cf9bb88f4a728e6f82055ca152b0e380a8b02fdd7ce57bfb2da7d79eb9c"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 6.876, de 23 de dezembro de 1991
+# Lei nº 6.876, de 20 de dezembro de 1991
 
 LEI Nº 6876 DE 20 DE DEZEMBRO DE 1.991.
 

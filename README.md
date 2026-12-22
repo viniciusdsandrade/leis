@@ -212,7 +212,8 @@ nota para `situacao` e marca `revogada: true`; rode-o depois de cada coleta. `vi
 fonte dá a norma como sem vigor por outro motivo, como inconstitucionalidade ou efeitos cessados.
 
 Quando a ficha da fonte traz a data da publicação em vez da data da norma, `data` segue a epígrafe e `data_da_ficha`
-guarda a outra (`scripts/data_da_epigrafe.py`).
+guarda a outra (`scripts/data_da_epigrafe.py`). Com `--pelo-fecho`, o script também corrige a data digitada errada na ficha,
+quando a epígrafe e o fecho do texto concordam e a data cabe entre as das normas de número vizinho.
 
 O campo `tipo` usa o vocabulário canônico de `CANONICO`, em `scripts/comum.py`, que
 `scripts/normalizar.py` reaplica ao acervo gravado; por isso `lei-ordinaria` e

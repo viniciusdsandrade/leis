@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 3.681, de 06 de junho de 2007"
+titulo: "Lei Ordinária nº 3.681, de 06 de setembro de 2007"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei Ordinária"
 numero: "3681"
-data: "2007-06-06"
+data: "2007-09-06"
+data_da_ficha: "2007-06-06"
 municipio: "Barra Mansa"
 uf: "RJ"
 codigo_ibge: "3300407"
@@ -19,7 +20,7 @@ baixado_em: "2026-10-27"
 revogada: null
 ---
 
-# Lei Ordinária nº 3.681, de 06 de junho de 2007
+# Lei Ordinária nº 3.681, de 06 de setembro de 2007
 
 A CÂMARA MUNICIPAL DE BARRA MANSA APROVA E EU SANCIONO A SEGUINTE:
 

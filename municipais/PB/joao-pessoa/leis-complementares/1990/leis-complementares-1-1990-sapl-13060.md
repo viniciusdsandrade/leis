@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Complementar nº 1, de 01 de novembro de 1990"
+titulo: "Lei Complementar nº 1, de 12 de novembro de 1990"
 tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar"
 numero: "1"
-data: "1990-11-01"
+data: "1990-11-12"
+data_da_ficha: "1990-11-01"
 ementa: "INSTITUI O REGIME JURÍDICO NO ÂMBITO DA ADMINISTRAÇÃO MUNICIPAL E ADOTA OUTRAS PROVIDÊNCIAS CORRELATAS."
 municipio: "João Pessoa"
 uf: "PB"
@@ -16,7 +17,7 @@ sha256_texto: "8f234ecc05c85afda310eaac5ab374af4a807ae49a0a129575f2f936cb948bfb"
 baixado_em: "2026-12-22"
 ---
 
-# Lei Complementar nº 1, de 01 de novembro de 1990
+# Lei Complementar nº 1, de 12 de novembro de 1990
 
 LEI COMPLEMENTAR N.º 01, DE 12 DE NOVEMBRO DE 1990.
 

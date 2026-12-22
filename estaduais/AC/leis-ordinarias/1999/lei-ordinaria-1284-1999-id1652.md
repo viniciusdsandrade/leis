@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 1.284, de 02 de fevereiro de 1999"
+titulo: "Lei Ordinária nº 1.284, de 01 de fevereiro de 1999"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "1284"
-data: 1999-02-02
+data: 1999-02-01
+data_da_ficha: 1999-02-02
 ementa: "“AUTORIZA O PODER EXECUTIVO A CONTRAIR EMPRÉSTIMO, JUNTO A UNIÃO, DESTINADO A COMPENSAR AS PERDAS COM O FUNDO NACIONAL DE DESENVOLVIMENTO DE ENSINO FUNDAMENTAL - FUNDEF NOS TERMOS DA MEDIDA PROVISÓRIA N. 1.668, DE 16 DE JUNHO DE 1998, E, EM CONSONÂNCIA COM O DISPOSTO NA LEI N. 9.653, DE 27 DE MAIO DE 1998 E DÁ OUTRAS PROVIDÊNCIAS.”"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ac.leg.br/norma/1652"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/1999/1652/1652_texto_integral.doc"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 1.284, de 02 de fevereiro de 1999
+# Lei Ordinária nº 1.284, de 01 de fevereiro de 1999
 
 **LEI N. 1.284, DE 1º DE FEVEREIRO DE 1999**
 

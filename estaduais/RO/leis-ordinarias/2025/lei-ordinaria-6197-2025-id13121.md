@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 6.197, de 09 de outubro de 2025"
+titulo: "Lei ordinária nº 6.197, de 10 de outubro de 2025"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "6197"
-data: 2025-10-09
+data: 2025-10-10
+data_da_ficha: 2025-10-09
 ementa: "Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 27.821.892,80, em favor da unidade orçamentária Secretaria de Estado de Finanças - Sefin, e crédito adicional suplementar por anulação, até o valor de R$ 34.000.000,00, em favor da unidade orçamentária Secretaria de Estado de Obras e Serviços Públicos - Seosp."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E nº 192"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/13121"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2025/13121/l6197.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 6.197, de 09 de outubro de 2025
+# Lei ordinária nº 6.197, de 10 de outubro de 2025
 
 Diário Oficial do Estado de Rondônia nº 193 Disponibilização: 10/10/2025 Publicação: 10/10/2025
 

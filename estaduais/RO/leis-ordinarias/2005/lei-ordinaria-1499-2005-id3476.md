@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 1.499, de 05 de julho de 2005"
+titulo: "Lei ordinária nº 1.499, de 06 de julho de 2005"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "1499"
-data: 2005-07-05
+data: 2005-07-06
+data_da_ficha: 2005-07-05
 ementa: "AUTORIZA O PODER EXECUTIVO A ABRIR CRÉDITO ESPECIAL ATÉ O MONTANTE DE R$ 200.000,00 E CRIAR PROJETO/ATIVIDADE EM FAVOR DO INSTITUTO DE PESOS E MEDIDAS - IPEM."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O. n° 305, 08/07/05"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/3476"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2005/3476/3476_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 1.499, de 05 de julho de 2005
+# Lei ordinária nº 1.499, de 06 de julho de 2005
 
 T
 

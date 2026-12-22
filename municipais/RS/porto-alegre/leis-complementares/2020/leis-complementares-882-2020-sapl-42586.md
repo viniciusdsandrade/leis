@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Complementar municipal nº 882, de 21 de maio de 2020"
+titulo: "Lei Complementar municipal nº 882, de 20 de maio de 2020"
 tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "882"
-data: "2020-05-21"
+data: "2020-05-20"
+data_da_ficha: "2020-05-21"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -15,7 +16,7 @@ sha256_texto: "fb4429001e4cf095fddacbbe9f5899f3df0733534f1afd7c3cd42597c8480d8b"
 baixado_em: "2026-10-28"
 ---
 
-# Lei Complementar municipal nº 882, de 21 de maio de 2020
+# Lei Complementar municipal nº 882, de 20 de maio de 2020
 
 LEI COMPLEMENTAR Nº 882, DE 20 DE MAIO DE 2020.
 

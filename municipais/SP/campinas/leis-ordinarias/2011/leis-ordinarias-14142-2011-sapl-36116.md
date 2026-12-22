@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 14.142, de 26 de setembro de 2011"
+titulo: "Lei nº 14.142, de 26 de outubro de 2011"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "14142"
-data: "2011-09-26"
+data: "2011-10-26"
+data_da_ficha: "2011-09-26"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "8433225d707ecf11148496c7ffc8ca4650834a600fd6d7a065bc2ca1291cb4ca"
 baixado_em: "2026-10-21"
 ---
 
-# Lei nº 14.142, de 26 de setembro de 2011
+# Lei nº 14.142, de 26 de outubro de 2011
 
 LEI Nº 14.142 DE 26 DE OUTUBRO DE 2011
 

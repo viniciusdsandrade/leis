@@ -1,9 +1,10 @@
 ---
-titulo: "LEI ORDINARIA nº 6.217, de 26 de dezembro de 2000"
+titulo: "LEI ORDINARIA nº 6.217, de 27 de dezembro de 2000"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "6217"
-data: 2000-12-26
+data: 2000-12-27
+data_da_ficha: 2000-12-26
 ementa: "AUTORIZA O INSTITUTO DE PREVIDÊNCIA E ASSISTÊNCIA DOS SERVIDORES DO ESTADO DE ALAGOAS-IPASEAL, A PROMOVER A ALIENAÇÃO DE BENS IMÓVEIS INSCRITOS EM SEU PATRIMÔNIO, NA FORMA QUE MENCIONA, E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.al.leg.br/norma/195"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2000/195/195_texto_integral.doc"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 6.217, de 26 de dezembro de 2000
+# LEI ORDINARIA nº 6.217, de 27 de dezembro de 2000
 
 **ESTADO DE ALAGOAS**
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 3.651, de 08 de setembro de 2013"
+titulo: "Decreto Legislativo nº 3.651, de 08 de outubro de 2013"
 tipo: "Decreto legislativo"
 tipo_na_fonte: "Decreto Legislativo"
 numero: "3651"
-data: "2013-09-08"
+data: "2013-10-08"
+data_da_ficha: "2013-09-08"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "c3bb1b43e4625b8a27d4b92788f283f16e7b051400c87c6b8ccc45a4cb0a70f0"
 baixado_em: "2026-10-30"
 ---
 
-# Decreto Legislativo nº 3.651, de 08 de setembro de 2013
+# Decreto Legislativo nº 3.651, de 08 de outubro de 2013
 
 Publicada no Diário Oficial do Município de Campinas em 09/10/2013
 

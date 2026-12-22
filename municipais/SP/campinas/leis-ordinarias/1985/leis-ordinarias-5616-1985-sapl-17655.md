@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 5.616, de 16 de outubro de 1985"
+titulo: "Lei nº 5.616, de 22 de outubro de 1985"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "5616"
-data: "1985-10-16"
+data: "1985-10-22"
+data_da_ficha: "1985-10-16"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "e42c566670013c62c559378351260eb364751a95420fb02c2fffb93beeef2152"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 5.616, de 16 de outubro de 1985
+# Lei nº 5.616, de 22 de outubro de 1985
 
 LEI Nº 5616 DE 22 DE OUTUBRO DE 1.985.
 

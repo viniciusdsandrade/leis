@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 7.166, de 24 de setembro de 1992"
+titulo: "Lei nº 7.166, de 21 de setembro de 1992"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "7166"
-data: "1992-09-24"
+data: "1992-09-21"
+data_da_ficha: "1992-09-24"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "6b649e19d7b1e43b76cb2b8017c8e4ec772e5628479ddcd4aefed01f4754f8c2"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 7.166, de 24 de setembro de 1992
+# Lei nº 7.166, de 21 de setembro de 1992
 
 LEI Nº 7166 DE 21 DE SETEMBRO DE 1992
 

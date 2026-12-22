@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 1.411, de 20 de setembro de 2004"
+titulo: "Lei ordinária nº 1.411, de 15 de outubro de 2004"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "1411"
-data: 2004-09-20
+data: 2004-10-15
+data_da_ficha: 2004-09-20
 ementa: "AUTORIZA O PODER EXECUTIVO A ABRIR CRÉDITO ADICIONAL SUPLEMENTAR ATÉ O MONTANTE DE R$ 136.250,00 E CRIAR ELEMENTO DE DESPESA EM FAVOR DA SECRETARIA DE ESTADO DA AGRICULTURA, PRODUÇÃO E DO DESENVOLVIMENTO ECONÔMICO SOCIAL - SEAPES."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O. nº  133, 15/10/04"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/3388"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2004/3388/3388_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 1.411, de 20 de setembro de 2004
+# Lei ordinária nº 1.411, de 15 de outubro de 2004
 
 LEI N° 1411, DE 15 DE OUTUBRO DE 2004.
 

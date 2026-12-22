@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 364, de 03 de julho de 2021"
+titulo: "Lei Ordinária nº 364, de 03 de setembro de 2021"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei Ordinária"
 numero: "364"
-data: "2021-07-03"
+data: "2021-09-03"
+data_da_ficha: "2021-07-03"
 municipio: "Araci"
 uf: "BA"
 codigo_ibge: "2902104"
@@ -19,7 +20,7 @@ baixado_em: "2026-10-27"
 revogada: null
 ---
 
-# Lei Ordinária nº 364, de 03 de julho de 2021
+# Lei Ordinária nº 364, de 03 de setembro de 2021
 
 LEI Nº 364 DE 03 DE SETEMBRO DE 2021
 

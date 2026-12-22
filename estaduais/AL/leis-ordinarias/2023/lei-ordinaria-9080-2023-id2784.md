@@ -1,9 +1,10 @@
 ---
-titulo: "LEI ORDINARIA nº 9.080, de 27 de novembro de 2023"
+titulo: "LEI ORDINARIA nº 9.080, de 28 de novembro de 2023"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "9080"
-data: 2023-11-27
+data: 2023-11-28
+data_da_ficha: 2023-11-27
 ementa: "ALTERA A LEI DELEGADA Nº 48, DE 30 DE DEZEMBRO DE 2022, QUE INSTITUI O MODELO DE GESTÃO DA ADMINISTRAÇÃO PÚBLICA ESTADUAL DO PODER EXECUTIVO, E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DIÁRIO OFICIAL DO ESTADO"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.al.leg.br/norma/2784"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2023/2784/lei_no_9.080_de_28_de_dezembro_de_2023_1.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 9.080, de 27 de novembro de 2023
+# LEI ORDINARIA nº 9.080, de 28 de novembro de 2023
 
 LEI Nº 9.080, DE 28 DE NOVEMBRO DE 2023
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 1.786, de 13 de junho de 1957"
+titulo: "Lei nº 1.786, de 13 de julho de 1957"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "1786"
-data: "1957-06-13"
+data: "1957-07-13"
+data_da_ficha: "1957-06-13"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "82646a46754e3c4c194954b45bccf1e41434bb595739ba4855242488644b6a90"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 1.786, de 13 de junho de 1957
+# Lei nº 1.786, de 13 de julho de 1957
 
 Publicada na Secretaria da Câmara Municipal de Campinas, em 13 de julho de 1957.
 

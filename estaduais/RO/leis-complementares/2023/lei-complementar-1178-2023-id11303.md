@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Complementar nº 1.178, de 15 de fevereiro de 2023"
+titulo: "Lei Complementar nº 1.178, de 28 de fevereiro de 2023"
 uf: "RO"
 tipo: "Lei Complementar"
 numero: "1178"
-data: 2023-02-15
+data: 2023-02-28
+data_da_ficha: 2023-02-15
 ementa: "Altera o artigo 20 e acrescenta o § 4º ao artigo 19, todos da Lei Complementar nº 1.056, de 26 de fevereiro de 2020, que \"Estabelece a Estrutura Organizacional Político-Administrativa da Assembleia Legislativa do Estado de Rondônia.\""
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 39"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/11303"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2023/11303/lc1178.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 1.178, de 15 de fevereiro de 2023
+# Lei Complementar nº 1.178, de 28 de fevereiro de 2023
 
 Diário Oficial do Estado de Rondônia nº 39 Disponibilização: 01/03/2023 Publicação: 01/03/2023
 

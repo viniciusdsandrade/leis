@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 6.298, de 24 de outubro de 1990"
+titulo: "Lei nº 6.298, de 26 de outubro de 1990"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "6298"
-data: "1990-10-24"
+data: "1990-10-26"
+data_da_ficha: "1990-10-24"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "37d18b3952189d7cbd0d94a6424716016e5aa65c46ecce30fb0c349885999258"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 6.298, de 24 de outubro de 1990
+# Lei nº 6.298, de 26 de outubro de 1990
 
 ALTERADA PELA LEI 6322
 

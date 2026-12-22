@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 2.032, de 08 de setembro de 1986"
+titulo: "Lei Ordinária nº 2.032, de 05 de setembro de 1986"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei Ordinária"
 numero: "2032"
-data: "1986-09-08"
+data: "1986-09-05"
+data_da_ficha: "1986-09-08"
 municipio: "Barra Mansa"
 uf: "RJ"
 codigo_ibge: "3300407"
@@ -19,7 +20,7 @@ baixado_em: "2026-10-27"
 revogada: null
 ---
 
-# Lei Ordinária nº 2.032, de 08 de setembro de 1986
+# Lei Ordinária nº 2.032, de 05 de setembro de 1986
 
 A CÂMARA MUNICIPAL DEEBARRA: MANSArAPROVA E EUSANCIONO A SEGUINTE
 

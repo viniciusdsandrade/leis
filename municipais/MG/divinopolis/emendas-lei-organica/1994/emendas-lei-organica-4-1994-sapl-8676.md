@@ -1,9 +1,10 @@
 ---
-titulo: "Emenda à Lei Orgânica nº 4, de 07 de setembro de 1994"
+titulo: "Emenda à Lei Orgânica nº 4, de 07 de junho de 1994"
 tipo: "Emenda à Lei Orgânica"
 tipo_na_fonte: "Emenda à Lei Orgânica"
 numero: "4"
-data: "1994-09-07"
+data: "1994-06-07"
+data_da_ficha: "1994-09-07"
 municipio: "Divinópolis"
 uf: "MG"
 codigo_ibge: "3122306"
@@ -15,7 +16,7 @@ sha256_texto: "e6a65d145b38e62e61212d8dbe671c5037b2911e6f24b316f10bb8dedf3fb3a3"
 baixado_em: "2026-10-15"
 ---
 
-# Emenda à Lei Orgânica nº 4, de 07 de setembro de 1994
+# Emenda à Lei Orgânica nº 4, de 07 de junho de 1994
 
 CÂMARA MUNICIPAL DE DIVINÓPOLIS
 

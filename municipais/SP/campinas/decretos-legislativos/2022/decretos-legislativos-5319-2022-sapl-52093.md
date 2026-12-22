@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 5.319, de 19 de agosto de 2022"
+titulo: "Decreto Legislativo nº 5.319, de 18 de agosto de 2022"
 tipo: "Decreto legislativo"
 tipo_na_fonte: "Decreto Legislativo"
 numero: "5319"
-data: "2022-08-19"
+data: "2022-08-18"
+data_da_ficha: "2022-08-19"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "fc2343a0442c8f50b32ac0177efd04e29fe121c952e47d3341264ea70f0c84e4"
 baixado_em: "2026-10-30"
 ---
 
-# Decreto Legislativo nº 5.319, de 19 de agosto de 2022
+# Decreto Legislativo nº 5.319, de 18 de agosto de 2022
 
 DECRETO LEGISLATIVO Nº 5.319, DE 18 DE AGOSTO DE 2022
 

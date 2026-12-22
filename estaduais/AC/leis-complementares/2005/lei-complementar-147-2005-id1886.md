@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Complementar nº 147, de 14 de junho de 2005"
+titulo: "Lei Complementar nº 147, de 14 de julho de 2005"
 uf: "AC"
 tipo: "Lei Complementar"
 numero: "147"
-data: 2005-06-14
+data: 2005-07-14
+data_da_ficha: 2005-06-14
 ementa: "“ALTERA DISPOSITIVOS DA LEI COMPLEMENTAR N. 4, DE 16 DE DEZEMBRO DE 1981.”"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ac.leg.br/norma/1886"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2005/1886/1886_texto_integral.doc"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 147, de 14 de junho de 2005
+# Lei Complementar nº 147, de 14 de julho de 2005
 
 **LEI COMPLEMENTAR N. 147, DE 14 DE JULHO DE 2005**
 

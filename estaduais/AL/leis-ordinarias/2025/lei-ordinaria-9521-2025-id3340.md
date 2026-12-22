@@ -1,9 +1,10 @@
 ---
-titulo: "LEI ORDINARIA nº 9.521, de 11 de abril de 2025"
+titulo: "LEI ORDINARIA nº 9.521, de 10 de abril de 2025"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "9521"
-data: 2025-04-11
+data: 2025-04-10
+data_da_ficha: 2025-04-11
 ementa: "DISPÕE SOBRE O COMPARECIMENTO DE MILITARES ESTADUAIS Á JUSTIÇA FEDERAL OU ESTADUAL, EM RAZÃO DE INTIMAÇÃO, NA CONDIÇÃO DE TESTEMUNHA, CONDUTORES DE ACUSADOS PRESOS EM FLAGRANTE DELITO, NO ÂMBITO DO ESTADO DE ALAGOAS, E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DIÁRIO OFICIAL DA ASSEMBLEIA"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.al.leg.br/norma/3340"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2025/3340/lei_no_9.521_de_11_de_abril_de_2025.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 9.521, de 11 de abril de 2025
+# LEI ORDINARIA nº 9.521, de 10 de abril de 2025
 
 ESTADO DE ALAGOAS ASSEMBLEIA LEGISLATIVA ESTADUAL
 

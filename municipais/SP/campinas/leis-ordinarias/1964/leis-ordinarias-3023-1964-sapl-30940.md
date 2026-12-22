@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 3.023, de 20 de fevereiro de 1964"
+titulo: "Lei nº 3.023, de 20 de março de 1964"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "3023"
-data: "1964-02-20"
+data: "1964-03-20"
+data_da_ficha: "1964-02-20"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "cb44bf3ed52d14b0b68b23388ab489d2faeb4af965afb6049a8b10d3aad7fd81"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 3.023, de 20 de fevereiro de 1964
+# Lei nº 3.023, de 20 de março de 1964
 
 LEI Nº 3.023, DE 20 DE MARÇO DE 1964
 

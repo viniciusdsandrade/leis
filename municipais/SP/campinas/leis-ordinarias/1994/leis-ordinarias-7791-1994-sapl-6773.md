@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 7.791, de 24 de março de 1994"
+titulo: "Lei nº 7.791, de 21 de março de 1994"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "7791"
-data: "1994-03-24"
+data: "1994-03-21"
+data_da_ficha: "1994-03-24"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "3934935a730361d20b5aa8b7ce5337cd79f5d79816fc3ca63df4f79c867f7965"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 7.791, de 24 de março de 1994
+# Lei nº 7.791, de 21 de março de 1994
 
 LEI Nº 7.791, DE 21 DE MARÇO DE 1994.
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 3.061, de 01 de junho de 1964"
+titulo: "Lei nº 3.061, de 01 de julho de 1964"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "3061"
-data: "1964-06-01"
+data: "1964-07-01"
+data_da_ficha: "1964-06-01"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "1e615cdc5c10f5676e57502ad07030eafb6e0fb0ae6179412d025ba3fde146ea"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 3.061, de 01 de junho de 1964
+# Lei nº 3.061, de 01 de julho de 1964
 
 LEI N° 3061, DE 1° DE JULHO DE 1964.
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 4.629, de 09 de julho de 1976"
+titulo: "Lei nº 4.629, de 08 de julho de 1976"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "4629"
-data: "1976-07-09"
+data: "1976-07-08"
+data_da_ficha: "1976-07-09"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "d5042d2ab684b7a22d320889fd3b7933f15e3fed872450ad846c0d490ac1f76b"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 4.629, de 09 de julho de 1976
+# Lei nº 4.629, de 08 de julho de 1976
 
 LEI N.° 4629 DE 8 DE JULHO DE 1976
 

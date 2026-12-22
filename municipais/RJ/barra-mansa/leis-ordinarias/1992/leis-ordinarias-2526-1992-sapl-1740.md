@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 2.526, de 06 de novembro de 1992"
+titulo: "Lei Ordinária nº 2.526, de 09 de novembro de 1992"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei Ordinária"
 numero: "2526"
-data: "1992-11-06"
+data: "1992-11-09"
+data_da_ficha: "1992-11-06"
 municipio: "Barra Mansa"
 uf: "RJ"
 codigo_ibge: "3300407"
@@ -19,7 +20,7 @@ baixado_em: "2026-10-27"
 revogada: null
 ---
 
-# Lei Ordinária nº 2.526, de 06 de novembro de 1992
+# Lei Ordinária nº 2.526, de 09 de novembro de 1992
 
 A CÂMARA MUNICIPAL DE BARRA MANSA APROVA E EU SANCIONO A SEGUINTE:
 

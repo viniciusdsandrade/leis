@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 778, de 29 de outubro de 1952"
+titulo: "Lei nº 778, de 30 de outubro de 1952"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "778"
-data: "1952-10-29"
+data: "1952-10-30"
+data_da_ficha: "1952-10-29"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "67887e6ac595913914e62865f4d1aac61fb0822620240b29016d8b2ce887bd2d"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 778, de 29 de outubro de 1952
+# Lei nº 778, de 30 de outubro de 1952
 
 LEI Nº.778, DE 30 DE OUTUBRO DE 1952 RETIFICA A LEI N. 758 E DÁ OUTRAS PROVIDÊNCIAS
 

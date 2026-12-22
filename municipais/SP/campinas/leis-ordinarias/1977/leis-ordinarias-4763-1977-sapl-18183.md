@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 4.763, de 28 de dezembro de 1977"
+titulo: "Lei nº 4.763, de 29 de dezembro de 1977"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "4763"
-data: "1977-12-28"
+data: "1977-12-29"
+data_da_ficha: "1977-12-28"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "2322050c57740e3cc0e53da5ed4fd2714364462b9438db29264a856a41ad9967"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 4.763, de 28 de dezembro de 1977
+# Lei nº 4.763, de 29 de dezembro de 1977
 
 LEI Nº 4763 DE 29 DE DEZEMBRO DE 1977
 

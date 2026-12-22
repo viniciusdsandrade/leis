@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 14.714, de 07 de novembro de 2013"
+titulo: "Lei nº 14.714, de 06 de novembro de 2013"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "14714"
-data: "2013-11-07"
+data: "2013-11-06"
+data_da_ficha: "2013-11-07"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "b77f142f09e7feb216452f16cf9e1d95c3fcae1f99ccde0b12b915703fe0546e"
 baixado_em: "2026-10-21"
 ---
 
-# Lei nº 14.714, de 07 de novembro de 2013
+# Lei nº 14.714, de 06 de novembro de 2013
 
 Publicada no Diário Oficial do Município de Campinas em 07/11/2013
 

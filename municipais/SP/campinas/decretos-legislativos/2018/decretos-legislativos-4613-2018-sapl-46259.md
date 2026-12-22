@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 4.613, de 26 de julho de 2018"
+titulo: "Decreto Legislativo nº 4.613, de 26 de setembro de 2018"
 tipo: "Decreto legislativo"
 tipo_na_fonte: "Decreto Legislativo"
 numero: "4613"
-data: "2018-07-26"
+data: "2018-09-26"
+data_da_ficha: "2018-07-26"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "f890342e44250bab141e77628e2b35824e0df37592666420ce5e19180eb1dc57"
 baixado_em: "2026-10-30"
 ---
 
-# Decreto Legislativo nº 4.613, de 26 de julho de 2018
+# Decreto Legislativo nº 4.613, de 26 de setembro de 2018
 
 DECRETO LEGISLATIVO Nº 4.613, DE 26 DE SETEMBRO DE 2018
 

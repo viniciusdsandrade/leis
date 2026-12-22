@@ -1,9 +1,10 @@
 ---
-titulo: "LEI ORDINARIA nº 8.093, de 09 de fevereiro de 2019"
+titulo: "LEI ORDINARIA nº 8.093, de 11 de fevereiro de 2019"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "8093"
-data: 2019-02-09
+data: 2019-02-11
+data_da_ficha: 2019-02-09
 ementa: "DISPÕE SOBRE O RATEIO DAS SOBRAS DE RECURSOS DO FUNDO DE MANUTENÇÃO E DESENVOLVIMENTO DA EDUCAÇÃO BÁSICA E DE VALORIZAÇÃO DOS PROFISSIONAIS DA EDUCAÇÃO - FUNDEB COM OS SERVIDORES EM EFETIVO EXERCÍCIO NO MAGISTÉRIO DA EDUCAÇÃO BÁSICA E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O-ALE"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.al.leg.br/norma/1561"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2019/1561/lei_no_8.093_de_11.02.2019_-_rateio_fundeb_1.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 8.093, de 09 de fevereiro de 2019
+# LEI ORDINARIA nº 8.093, de 11 de fevereiro de 2019
 
 LEI Nº 8.093, DE 11 DE FEVEREIRO DE 2019.
 

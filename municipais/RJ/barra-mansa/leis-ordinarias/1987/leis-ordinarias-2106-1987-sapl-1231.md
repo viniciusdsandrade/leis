@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 2.106, de 13 de junho de 1987"
+titulo: "Lei Ordinária nº 2.106, de 13 de agosto de 1987"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei Ordinária"
 numero: "2106"
-data: "1987-06-13"
+data: "1987-08-13"
+data_da_ficha: "1987-06-13"
 municipio: "Barra Mansa"
 uf: "RJ"
 codigo_ibge: "3300407"
@@ -19,7 +20,7 @@ baixado_em: "2026-10-27"
 revogada: null
 ---
 
-# Lei Ordinária nº 2.106, de 13 de junho de 1987
+# Lei Ordinária nº 2.106, de 13 de agosto de 1987
 
 A CÂMARA MUNICIPAL DE BARRA MANSA APROVA E EU SANCIONO A SEGUINTE
 

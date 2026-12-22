@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 1.984, de 19 de dezembro de 1958"
+titulo: "Lei nº 1.984, de 29 de dezembro de 1958"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "1984"
-data: "1958-12-19"
+data: "1958-12-29"
+data_da_ficha: "1958-12-19"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "eab3e2870c272a92c92bd29acb5cc7cbb545a7719a1608428e19cfcb062753a2"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 1.984, de 19 de dezembro de 1958
+# Lei nº 1.984, de 29 de dezembro de 1958
 
 LEI Nº 1984, DE 29 DE DEZEMBRO DE 1958
 

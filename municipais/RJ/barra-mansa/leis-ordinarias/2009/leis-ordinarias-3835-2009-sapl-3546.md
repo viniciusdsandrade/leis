@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 3.835, de 13 de setembro de 2009"
+titulo: "Lei Ordinária nº 3.835, de 13 de agosto de 2009"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei Ordinária"
 numero: "3835"
-data: "2009-09-13"
+data: "2009-08-13"
+data_da_ficha: "2009-09-13"
 municipio: "Barra Mansa"
 uf: "RJ"
 codigo_ibge: "3300407"
@@ -19,7 +20,7 @@ baixado_em: "2026-10-27"
 revogada: null
 ---
 
-# Lei Ordinária nº 3.835, de 13 de setembro de 2009
+# Lei Ordinária nº 3.835, de 13 de agosto de 2009
 
 A CÂMARA MUNICIPAL DE BARRA MANSA APROVA E EU SANCIONO A SEGUINTE:
 

@@ -1,9 +1,10 @@
 ---
-titulo: "LEI ORDINARIA nº 6.211, de 24 de dezembro de 2000"
+titulo: "LEI ORDINARIA nº 6.211, de 26 de dezembro de 2000"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "6211"
-data: 2000-12-24
+data: 2000-12-26
+data_da_ficha: 2000-12-24
 ementa: "DISPÕE SOBRE OS CRITÉRIOS E AS CONDIÇÕES QUE ASSEGURAM AOS CABOS E SOLDADOS DA ATIVA DA POLÍCIA MILITAR E CORPO DE BOMBEIROS MILITAR DO ESTADO DE ALAGOAS O ACESSO NA HIERARQUIA MILITAR, PELOS CRITÉRIOS DE ANTIGUIDADE E MERECIMENTO, E ADOTA OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.al.leg.br/norma/189"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2000/189/189_texto_integral.doc"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 6.211, de 24 de dezembro de 2000
+# LEI ORDINARIA nº 6.211, de 26 de dezembro de 2000
 
 **ESTADO DE ALAGOAS**
 

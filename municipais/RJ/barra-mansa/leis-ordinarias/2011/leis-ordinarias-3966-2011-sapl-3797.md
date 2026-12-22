@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 3.966, de 16 de fevereiro de 2011"
+titulo: "Lei Ordinária nº 3.966, de 08 de julho de 2011"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei Ordinária"
 numero: "3966"
-data: "2011-02-16"
+data: "2011-07-08"
+data_da_ficha: "2011-02-16"
 municipio: "Barra Mansa"
 uf: "RJ"
 codigo_ibge: "3300407"
@@ -19,7 +20,7 @@ baixado_em: "2026-10-27"
 revogada: null
 ---
 
-# Lei Ordinária nº 3.966, de 16 de fevereiro de 2011
+# Lei Ordinária nº 3.966, de 08 de julho de 2011
 
 A CÂMARA MUNICIPAL DE BARRA MANSA APROVA E EU SANCIONO A SEGUINTE:
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 2.564, de 12 de dezembro de 1961"
+titulo: "Lei nº 2.564, de 18 de setembro de 1961"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "2564"
-data: "1961-12-12"
+data: "1961-09-18"
+data_da_ficha: "1961-12-12"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "92837a6c7c4043a27b04c97497e88e1899cca031f2621aa0484aca641a7b5ae9"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 2.564, de 12 de dezembro de 1961
+# Lei nº 2.564, de 18 de setembro de 1961
 
 LEI Nº 2564, DE 18 DE SETEMBRO DE 1961.
 
