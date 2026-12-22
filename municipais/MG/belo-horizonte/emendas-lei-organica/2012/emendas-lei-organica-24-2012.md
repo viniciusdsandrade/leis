@@ -1,9 +1,10 @@
 ---
-titulo: "Emenda à Lei Orgânica nº 24, de 18 de abril de 2012"
+titulo: "Emenda à Lei Orgânica nº 24, de 13 de abril de 2012"
 tipo: "Emenda à Lei Orgânica"
 tipo_na_fonte: "Emenda à Lei Orgânica"
 numero: "24"
-data: "2012-04-18"
+data: "2012-04-13"
+data_da_ficha: "2012-04-18"
 data_publicacao: "2012-04-19"
 municipio: "Belo Horizonte"
 uf: "MG"
@@ -17,7 +18,7 @@ baixado_em: "2026-10-28"
 revogada: null
 ---
 
-# Emenda à Lei Orgânica nº 24, de 18 de abril de 2012
+# Emenda à Lei Orgânica nº 24, de 13 de abril de 2012
 
 EMENDA À LEI ORGÂNICA Nº 24, DE 13 DE ABRIL DE 2012
 

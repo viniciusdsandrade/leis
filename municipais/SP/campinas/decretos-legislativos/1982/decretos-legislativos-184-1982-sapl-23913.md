@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 184, de 28 de maio de 1982"
+titulo: "Decreto Legislativo nº 184, de 02 de julho de 1982"
 tipo: "Decreto legislativo"
 tipo_na_fonte: "Decreto Legislativo"
 numero: "184"
-data: "1982-05-28"
+data: "1982-07-02"
+data_da_ficha: "1982-05-28"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "0197a35bab34d3d881d42646ed243ab89e3c4d84f2bdb488cbc11222326aff6b"
 baixado_em: "2026-10-30"
 ---
 
-# Decreto Legislativo nº 184, de 28 de maio de 1982
+# Decreto Legislativo nº 184, de 02 de julho de 1982
 
 Publicada no Diário Oficial do Município de Campinas em 03/07/1982
 

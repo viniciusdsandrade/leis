@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 15.973, de 10 de setembro de 2020"
+titulo: "Lei nº 15.973, de 09 de setembro de 2020"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "15973"
-data: "2020-09-10"
+data: "2020-09-09"
+data_da_ficha: "2020-09-10"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "06c9eb4da728c22f3be872d7f3385c19ef7c0c7fffd45111fd8886e4a08e3608"
 baixado_em: "2026-10-21"
 ---
 
-# Lei nº 15.973, de 10 de setembro de 2020
+# Lei nº 15.973, de 09 de setembro de 2020
 
 LEI Nº 15.973 DE 9 DE SETEMBRO DE 2020
 

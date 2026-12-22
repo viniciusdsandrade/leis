@@ -1,9 +1,10 @@
 ---
-titulo: "LEI ORDINARIA nº 10.020, de 18 de agosto de 2026"
+titulo: "LEI ORDINARIA nº 10.020, de 20 de agosto de 2026"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "10020"
-data: 2026-08-18
+data: 2026-08-20
+data_da_ficha: 2026-08-18
 ementa: "CONCEDE O TÍTULO DE CIDADÃO HONORÁRIO DO ESTADO DE ALAGOAS AO ILUSTRÍSSIMO SR. JÚLIO CEZAR DA SILVA."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DIÁRIO OFICIAL DA ASSEMBLEIA"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.al.leg.br/norma/4024"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4024/lei_no_10.020_de_20_de_agosto_de_2026.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 10.020, de 18 de agosto de 2026
+# LEI ORDINARIA nº 10.020, de 20 de agosto de 2026
 
 ESTADO DE ALAGOAS ASSEMBLEIA LEGISLATIVA ESTADUAL
 

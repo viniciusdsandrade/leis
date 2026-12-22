@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 93, de 25 de março de 1973"
+titulo: "Decreto Legislativo nº 93, de 25 de maio de 1973"
 tipo: "Decreto legislativo"
 tipo_na_fonte: "Decreto Legislativo"
 numero: "93"
-data: "1973-03-25"
+data: "1973-05-25"
+data_da_ficha: "1973-03-25"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "18014992b1747d166f70a0eff1b016dcfe655ebddb4ba13ac1a8d8b854e8415b"
 baixado_em: "2026-10-30"
 ---
 
-# Decreto Legislativo nº 93, de 25 de março de 1973
+# Decreto Legislativo nº 93, de 25 de maio de 1973
 
 Publicada no Diário Oficial do Município de Campinas em 26/05/1973
 

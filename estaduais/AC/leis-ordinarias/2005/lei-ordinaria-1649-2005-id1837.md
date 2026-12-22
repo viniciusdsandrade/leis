@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 1.649, de 14 de junho de 2005"
+titulo: "Lei Ordinária nº 1.649, de 14 de julho de 2005"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "1649"
-data: 2005-06-14
+data: 2005-07-14
+data_da_ficha: 2005-06-14
 ementa: "“ALTERA DISPOSITIVOS DA LEI N. 1.566, DE 4 DE JUNHO DE 2004.”"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ac.leg.br/norma/1837"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2005/1837/1837_texto_integral.doc"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 1.649, de 14 de junho de 2005
+# Lei Ordinária nº 1.649, de 14 de julho de 2005
 
 **LEI N. 1.649, DE 14 DE JULHO DE 2005**
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 6.740, de 07 de novembro de 1991"
+titulo: "Lei nº 6.740, de 08 de novembro de 1991"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "6740"
-data: "1991-11-07"
+data: "1991-11-08"
+data_da_ficha: "1991-11-07"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "6ae846cf3835cd54d29874fe1b8d9f7feb3a69a9d3a17ae3371f66ef69177306"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 6.740, de 07 de novembro de 1991
+# Lei nº 6.740, de 08 de novembro de 1991
 
 LEI Nº 6740 DE 08 DE NOVEMBRO DE 1.991.
 

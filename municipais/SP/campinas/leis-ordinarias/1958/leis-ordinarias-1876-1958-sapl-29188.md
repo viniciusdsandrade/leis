@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 1.876, de 05 de abril de 1958"
+titulo: "Lei nº 1.876, de 05 de maio de 1958"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "1876"
-data: "1958-04-05"
+data: "1958-05-05"
+data_da_ficha: "1958-04-05"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "7e9b22a1f570bbb5c36f3154e0995da6d5ed1ae6d3d0d73417ffdba281e998d0"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 1.876, de 05 de abril de 1958
+# Lei nº 1.876, de 05 de maio de 1958
 
 LEI Nº 1876, DE 5 DE MAIO DE 1958
 

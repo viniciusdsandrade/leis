@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 9.707, de 24 de março de 1998"
+titulo: "Lei nº 9.707, de 24 de abril de 1998"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "9707"
-data: "1998-03-24"
+data: "1998-04-24"
+data_da_ficha: "1998-03-24"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "0cc3e5aa9251837ac6b474d4f03c25dddfce2fa1611835f55b4efa83b9a23f19"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 9.707, de 24 de março de 1998
+# Lei nº 9.707, de 24 de abril de 1998
 
 LEI Nº 9707 DE 24 DE ABRIL DE 1998
 

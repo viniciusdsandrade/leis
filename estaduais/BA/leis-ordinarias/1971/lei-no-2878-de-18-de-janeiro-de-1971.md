@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº 2878, de 18/01/1971"
+titulo: "Lei Ordinária nº 2878, de 20/01/1971"
 uf: "BA"
 tipo: "Lei Ordinária"
 numero: "2878"
-data: 1971-01-18
+data: 1971-01-20
+data_da_ficha: 1971-01-18
 ementa: "Modifica a Lei nº 2.798, de 03 de junho de 1970 ."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-2878-de-18-de-janeiro-de-1971"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 2878, de 18/01/1971
+# Lei Ordinária nº 2878, de 20/01/1971
 
 LEI Nº 2.878 DE 20 DE JANEIRO DE 1971
 

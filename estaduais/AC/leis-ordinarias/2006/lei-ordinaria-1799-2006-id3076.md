@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 1.799, de 04 de dezembro de 2006"
+titulo: "Lei Ordinária nº 1.799, de 05 de dezembro de 2006"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "1799"
-data: 2006-12-04
+data: 2006-12-05
+data_da_ficha: 2006-12-04
 ementa: "\"AMPLIA O MIX DE PRODUTOS COMERCIALIZADOS PELAS FARMÁCIAS E DROGARIAS DO ESTADO DO ACRE\"."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ac.leg.br/norma/3076"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2006/3076/3076_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 1.799, de 04 de dezembro de 2006
+# Lei Ordinária nº 1.799, de 05 de dezembro de 2006
 
 LEI N. 1.799, DE 5 DE DEZEMBRO DE 2006
 

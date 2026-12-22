@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 3.133, de 30 de abril de 2000"
+titulo: "Lei Ordinária nº 3.133, de 30 de maio de 2000"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei Ordinária"
 numero: "3133"
-data: "2000-04-30"
+data: "2000-05-30"
+data_da_ficha: "2000-04-30"
 municipio: "Barra Mansa"
 uf: "RJ"
 codigo_ibge: "3300407"
@@ -19,7 +20,7 @@ baixado_em: "2026-10-27"
 revogada: null
 ---
 
-# Lei Ordinária nº 3.133, de 30 de abril de 2000
+# Lei Ordinária nº 3.133, de 30 de maio de 2000
 
 A CÂMARA MUNICIPAL DE BARRA MANSA APROVA E EU SANCIONO A SEGUINTE:
 

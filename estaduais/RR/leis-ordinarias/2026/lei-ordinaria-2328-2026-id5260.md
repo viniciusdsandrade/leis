@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 2.328, de 27 de janeiro de 2026"
+titulo: "Lei Ordinária nº 2.328, de 23 de janeiro de 2026"
 uf: "RR"
 tipo: "Lei Ordinária"
 numero: "2328"
-data: 2026-01-27
+data: 2026-01-23
+data_da_ficha: 2026-01-27
 ementa: "Altera a Lei nº 1.914, de 18 de janeiro de 2024, que dispõe sobre o Plano Plurianual – PPA 2024 – 2027."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.ALERR"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.rr.leg.br/norma/5260"
 arquivo: "https://sapl.al.rr.leg.br/media/sapl/public/normajuridica/2026/5260/lei_no_2328_de_23_de_janeiro_de_2026_-_altera_a_lei_1.914_de_2024_dispoe_sobre_o_plano_plurianual_1.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 2.328, de 27 de janeiro de 2026
+# Lei Ordinária nº 2.328, de 23 de janeiro de 2026
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 

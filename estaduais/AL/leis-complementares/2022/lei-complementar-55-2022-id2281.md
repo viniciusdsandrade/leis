@@ -1,9 +1,10 @@
 ---
-titulo: "LEI COMPLEMENTAR nº 55, de 18 de março de 2022"
+titulo: "LEI COMPLEMENTAR nº 55, de 17 de março de 2022"
 uf: "AL"
 tipo: "Lei Complementar"
 numero: "55"
-data: 2022-03-18
+data: 2022-03-17
+data_da_ficha: 2022-03-18
 ementa: "REVOGA A LEI COMPLEMENTAR Nº 21 DE 30 DE ABRIL DE 2002, QUE DISPÕE SOBRE A ELEIÇÃO, NO ÂMBITO DO MINISTÉRIO PÚBLICO PARA O CARGO DE PROCURADOR GERAL DE JUSTIÇA."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DIÁRIO OFICIAL DO ESTADO"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.al.leg.br/norma/2281"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2022/2281/lei_complementar_no_55_de_17_de_marco_de_2022.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI COMPLEMENTAR nº 55, de 18 de março de 2022
+# LEI COMPLEMENTAR nº 55, de 17 de março de 2022
 
 ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 

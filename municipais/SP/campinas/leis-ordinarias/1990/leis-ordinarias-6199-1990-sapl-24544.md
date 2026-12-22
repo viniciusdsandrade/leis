@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 6.199, de 28 de março de 1990"
+titulo: "Lei nº 6.199, de 27 de março de 1990"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "6199"
-data: "1990-03-28"
+data: "1990-03-27"
+data_da_ficha: "1990-03-28"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "6f747bbc632f346dea68839b5ebaad2d50b8c4adb930e3ad758fa2315ac4ce15"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 6.199, de 28 de março de 1990
+# Lei nº 6.199, de 27 de março de 1990
 
 Publicada no Diário Oficial do Município de Campinas em 28/03/1990
 

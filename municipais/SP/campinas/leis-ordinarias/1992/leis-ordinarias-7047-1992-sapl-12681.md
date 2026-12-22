@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 7.047, de 07 de julho de 1992"
+titulo: "Lei nº 7.047, de 03 de julho de 1992"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "7047"
-data: "1992-07-07"
+data: "1992-07-03"
+data_da_ficha: "1992-07-07"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "f63ba4a268eb7f88c1a2114918badb25ccbeb5f95cfc9a5e9c6ffaf188db27c3"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 7.047, de 07 de julho de 1992
+# Lei nº 7.047, de 03 de julho de 1992
 
 LEI Nº 7047 DE 03 DE JULHO DE 1992
 

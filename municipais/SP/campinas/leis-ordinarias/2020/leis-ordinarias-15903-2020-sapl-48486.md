@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 15.903, de 17 de abril de 2020"
+titulo: "Lei nº 15.903, de 16 de abril de 2020"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "15903"
-data: "2020-04-17"
+data: "2020-04-16"
+data_da_ficha: "2020-04-17"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "825e54fff3c0450408aa107185b271b604c666ba487a6d6dc6c1021dd80ba2a0"
 baixado_em: "2026-10-21"
 ---
 
-# Lei nº 15.903, de 17 de abril de 2020
+# Lei nº 15.903, de 16 de abril de 2020
 
 LEI Nº 15.903, DE 16 DE ABRIL DE 2020
 

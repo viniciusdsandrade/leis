@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 14.820, de 23 de maio de 2014"
+titulo: "Lei nº 14.820, de 26 de maio de 2014"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "14820"
-data: "2014-05-23"
+data: "2014-05-26"
+data_da_ficha: "2014-05-23"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "73215ce20a88a1cd060d4ecc8a473be747bc533733b6950075f542878fb41fcc"
 baixado_em: "2026-10-21"
 ---
 
-# Lei nº 14.820, de 23 de maio de 2014
+# Lei nº 14.820, de 26 de maio de 2014
 
 Publicada no Diário Oficial do Município de Campinas em 27/05/2014
 

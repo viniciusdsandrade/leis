@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 5.167, de 25 de novembro de 2021"
+titulo: "Lei ordinária nº 5.167, de 29 de novembro de 2021"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "5167"
-data: 2021-11-25
+data: 2021-11-29
+data_da_ficha: 2021-11-25
 ementa: "Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Excesso de Arrecadação e Crédito Adicional Suplementar por Anulação, até o valor de R$ 183.600.000,00."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 233"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/10194"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2021/10194/l5167.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 5.167, de 25 de novembro de 2021
+# Lei ordinária nº 5.167, de 29 de novembro de 2021
 
 Diário Oficial do Estado de Rondônia nº 234 Disponibilização: 30/11/2021 Publicação: 29/11/2021
 

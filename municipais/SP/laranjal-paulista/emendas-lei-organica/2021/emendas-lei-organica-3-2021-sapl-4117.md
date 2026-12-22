@@ -1,9 +1,10 @@
 ---
-titulo: "Emenda à Lei Orgânica nº 3, de 22 de março de 2021"
+titulo: "Emenda à Lei Orgânica nº 3, de 22 de fevereiro de 2021"
 tipo: "Emenda à Lei Orgânica"
 tipo_na_fonte: "Emenda à Lei Orgânica"
 numero: "3"
-data: "2021-03-22"
+data: "2021-02-22"
+data_da_ficha: "2021-03-22"
 municipio: "Laranjal Paulista"
 uf: "SP"
 codigo_ibge: "3526407"
@@ -15,7 +16,7 @@ sha256_texto: "9832e3c8e3f9853ab97df577d6f6cb66d135fc0f4f9ded2b63f6f1ed00d9d87b"
 baixado_em: "2026-10-16"
 ---
 
-# Emenda à Lei Orgânica nº 3, de 22 de março de 2021
+# Emenda à Lei Orgânica nº 3, de 22 de fevereiro de 2021
 
 CÂMARA MUNICIPAL DE LARANJAL PAULISTA Secretaria Legislativa
 

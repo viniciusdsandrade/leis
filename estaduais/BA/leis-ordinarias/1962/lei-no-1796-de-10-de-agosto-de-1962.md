@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº 1796, de 10/08/1962"
+titulo: "Lei Ordinária nº 1796, de 17/08/1962"
 uf: "BA"
 tipo: "Lei Ordinária"
 numero: "1796"
-data: 1962-08-10
+data: 1962-08-17
+data_da_ficha: 1962-08-10
 ementa: "Autoriza desapropriações de terrenos que se consideram de utilidade pública e dá outras providências."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-1796-de-10-de-agosto-de-1962"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 1796, de 10/08/1962
+# Lei Ordinária nº 1796, de 17/08/1962
 
 LEI Nº 1.796 DE 17 DE AGOSTO DE 1962
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 14.766, de 28 de março de 2014"
+titulo: "Lei nº 14.766, de 28 de fevereiro de 2014"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "14766"
-data: "2014-03-28"
+data: "2014-02-28"
+data_da_ficha: "2014-03-28"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "8556e67116bb3da1ff0bd2cfcd47c1119b8eae7230ca88b28ade79d291bc2ed2"
 baixado_em: "2026-10-21"
 ---
 
-# Lei nº 14.766, de 28 de março de 2014
+# Lei nº 14.766, de 28 de fevereiro de 2014
 
 Publicada no Diário Oficial do Município de Campinas em 05/03/2014
 

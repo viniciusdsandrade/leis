@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 6.267, de 30 de agosto de 1990"
+titulo: "Lei nº 6.267, de 05 de setembro de 1990"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "6267"
-data: "1990-08-30"
+data: "1990-09-05"
+data_da_ficha: "1990-08-30"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "4a58e989e2e4fe0664f496c8a973be4c2a1852781549e8616dfb0eb62c3f401c"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 6.267, de 30 de agosto de 1990
+# Lei nº 6.267, de 05 de setembro de 1990
 
 LEI Nº 6267, DE 05 DE SETEMBRO DE 1990.
 

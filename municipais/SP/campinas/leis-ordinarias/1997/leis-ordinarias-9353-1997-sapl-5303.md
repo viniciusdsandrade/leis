@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 9.353, de 19 de julho de 1997"
+titulo: "Lei nº 9.353, de 19 de agosto de 1997"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "9353"
-data: "1997-07-19"
+data: "1997-08-19"
+data_da_ficha: "1997-07-19"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "4dfffb56a1414e34938bfe5fa14a42beb52c3e1bef06a59e0172b7894c6f9b7e"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 9.353, de 19 de julho de 1997
+# Lei nº 9.353, de 19 de agosto de 1997
 
 LEI Nº 9353 DE 19 DE AGOSTO DE 1997
 

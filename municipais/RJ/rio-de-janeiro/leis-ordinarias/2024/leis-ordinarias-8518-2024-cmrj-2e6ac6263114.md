@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 8518, de 23 de julho de 2024"
+titulo: "Lei Ordinária nº 8518, de 24 de julho de 2024"
 tipo: "Lei Ordinária"
 tipo_na_fonte: "Lei"
 numero: "8518"
-data: "2024-07-23"
+data: "2024-07-24"
+data_da_ficha: "2024-07-23"
 municipio: "Rio de Janeiro"
 uf: "RJ"
 codigo_ibge: "3304557"
@@ -18,7 +19,7 @@ baixado_em: "2026-10-29"
 revogada: null
 ---
 
-# Lei Ordinária nº 8518, de 23 de julho de 2024
+# Lei Ordinária nº 8518, de 24 de julho de 2024
 
 O Presidente da Câmara Municipal do Rio de Janeiro nos termos do art. 56, IV combinado com o art. 79, § 3º, da Lei Orgânica do Município do Rio de Janeiro, de 5 de abril de 1990, não exercida a disposição do § 7º do art. 79, promulga a Lei nº 8.518, de 23 de julho de 2024, oriunda do Projeto de Lei nº 66, de 2017, de autoria dos Senhores Vereadores Felipe Michel e Dr. Carlos Eduardo.
 

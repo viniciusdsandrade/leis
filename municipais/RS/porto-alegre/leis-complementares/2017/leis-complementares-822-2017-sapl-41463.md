@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Complementar municipal nº 822, de 12 de dezembro de 2017"
+titulo: "Lei Complementar municipal nº 822, de 13 de dezembro de 2017"
 tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "822"
-data: "2017-12-12"
+data: "2017-12-13"
+data_da_ficha: "2017-12-12"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -15,7 +16,7 @@ sha256_texto: "d6b97c1dfb8e70d27680661eca35f31c7c61de2b174e58eeeaa4261caa76a56f"
 baixado_em: "2026-10-28"
 ---
 
-# Lei Complementar municipal nº 822, de 12 de dezembro de 2017
+# Lei Complementar municipal nº 822, de 13 de dezembro de 2017
 
 LEI COMPLEMENTAR Nº 822, DE 13 DE DEZEMBRO DE 2017.
 

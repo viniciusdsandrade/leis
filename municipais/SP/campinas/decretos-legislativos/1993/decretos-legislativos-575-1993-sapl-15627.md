@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 575, de 29 de setembro de 1993"
+titulo: "Decreto Legislativo nº 575, de 29 de outubro de 1993"
 tipo: "Decreto legislativo"
 tipo_na_fonte: "Decreto Legislativo"
 numero: "575"
-data: "1993-09-29"
+data: "1993-10-29"
+data_da_ficha: "1993-09-29"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "7af4c3283deaa0547886fa0a4b0d4e657d58cbad191b842c5834bdddb9e7194a"
 baixado_em: "2026-10-30"
 ---
 
-# Decreto Legislativo nº 575, de 29 de setembro de 1993
+# Decreto Legislativo nº 575, de 29 de outubro de 1993
 
 Publicada no Diário Oficial do Município de Campinas em 30/10/1993
 

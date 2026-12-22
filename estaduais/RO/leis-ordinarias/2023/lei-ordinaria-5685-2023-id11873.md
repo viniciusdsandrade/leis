@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 5.685, de 14 de dezembro de 2023"
+titulo: "Lei ordinária nº 5.685, de 15 de dezembro de 2023"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "5685"
-data: 2023-12-14
+data: 2023-12-15
+data_da_ficha: 2023-12-14
 ementa: "Autoriza o Poder Executivo a abrir crédito adicional especial por superávit financeiro, até o valor de R$ 2.000.000,00, e cria programa e ação, em favor da unidade orçamentária Fundo de Aperfeiçoamento dos Serviços Judiciários – FUJU."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 236"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/11873"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2023/11873/l5685.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 5.685, de 14 de dezembro de 2023
+# Lei ordinária nº 5.685, de 15 de dezembro de 2023
 
 Diário Oficial do Estado de Rondônia nº 236 Disponibilização: 15/12/2023 Publicação: 15/12/2023
 

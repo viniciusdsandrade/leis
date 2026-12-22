@@ -1,9 +1,10 @@
 ---
-titulo: "LEI ORDINARIA nº 7.653, de 27 de julho de 2014"
+titulo: "LEI ORDINARIA nº 7.653, de 24 de julho de 2014"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7653"
-data: 2014-07-27
+data: 2014-07-24
+data_da_ficha: 2014-07-27
 ementa: "DISPÕE SOBRE AS ATIVIDADES PERTINENTES AO CONTROLE DA POLUIÇÃO ATMOSFÉRICA, PADRÕES E GESTÃO DA QUALIDADE DO AR, CONFORME ESPECIFICA E ADOTA OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.al.leg.br/norma/409"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2014/409/409_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 7.653, de 27 de julho de 2014
+# LEI ORDINARIA nº 7.653, de 24 de julho de 2014
 
 LEI Nº 7.653, DE 24 DE JULHO DE 2014.
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 1.416, de 19 de novembro de 1955"
+titulo: "Lei nº 1.416, de 24 de novembro de 1955"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "1416"
-data: "1955-11-19"
+data: "1955-11-24"
+data_da_ficha: "1955-11-19"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "0899e0dbd41a95ebd2df3769a0d824548f9bc92eb30f2f5dfbf655e8c59262ed"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 1.416, de 19 de novembro de 1955
+# Lei nº 1.416, de 24 de novembro de 1955
 
 LEI Nº. 1416, DE 24 DE NOVEMBRO DE 1955 ABRE UM CRÉDITO ESPECIAL DE CR$ 95.750,8()
 

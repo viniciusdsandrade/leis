@@ -1,9 +1,10 @@
 ---
-titulo: "LEI ORDINARIA nº 10.065, de 13 de outubro de 2026"
+titulo: "LEI ORDINARIA nº 10.065, de 06 de outubro de 2026"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "10065"
-data: 2026-10-13
+data: 2026-10-06
+data_da_ficha: 2026-10-13
 ementa: "DISPÕE SOBRE A REORGANIZAÇÃO DAS SERVENTIAS EXTRAJUDICIAIS DO ESTADO DE ALAGOAS E DÁ OUTRAS PROVIDÊNCIAS."
 publicacao: "DIÁRIO OFICIAL DO ESTADO"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.al.leg.br/norma/4072"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/4072/lei_no_10.065_de_6_de_outubro_de_2026.pdf"
 baixado_em: 2026-10-15
 ---
-# LEI ORDINARIA nº 10.065, de 13 de outubro de 2026
+# LEI ORDINARIA nº 10.065, de 06 de outubro de 2026
 
 LEI Nº 10.065, DE 6 DE OUTUBRO DE 2026.
 

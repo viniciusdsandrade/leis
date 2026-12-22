@@ -1,9 +1,10 @@
 ---
-titulo: "LEI ORDINARIA nº 8.470, de 15 de julho de 2021"
+titulo: "LEI ORDINARIA nº 8.470, de 16 de julho de 2021"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "8470"
-data: 2021-07-15
+data: 2021-07-16
+data_da_ficha: 2021-07-15
 ementa: "INSTITUI O PROGRAMA ESCOLA 10 - VEM QUE DÁ TEMPO, NO ÂMBITO DA EDUCAÇÃO DE JOVENS E ADULTOS - EJA DO ESTADO DE ALAGOAS, E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DIÁRIO OFICIAL DO ESTADO"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.al.leg.br/norma/2062"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2021/2062/lei_no_8.470_de_16_de_julho_de_2021_.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 8.470, de 15 de julho de 2021
+# LEI ORDINARIA nº 8.470, de 16 de julho de 2021
 
 LEI Nº 8.470, DE 16 DE JULHO DE 2021.
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 5.320, de 23 de agosto de 2022"
+titulo: "Decreto Legislativo nº 5.320, de 25 de agosto de 2022"
 tipo: "Decreto legislativo"
 tipo_na_fonte: "Decreto Legislativo"
 numero: "5320"
-data: "2022-08-23"
+data: "2022-08-25"
+data_da_ficha: "2022-08-23"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "a9e9a50c18414b23e17e998b0eae0f5a88f1d534cb8073b1fdc5223fb15d54f3"
 baixado_em: "2026-10-30"
 ---
 
-# Decreto Legislativo nº 5.320, de 23 de agosto de 2022
+# Decreto Legislativo nº 5.320, de 25 de agosto de 2022
 
 DECRETO LEGISLATIVO Nº 5.320, DE 25 DE AGOSTO DE 2022
 

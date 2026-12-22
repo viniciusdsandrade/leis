@@ -1,9 +1,10 @@
 ---
-titulo: "Resolução nº 26, de 06 de junho de 2010"
+titulo: "Resolução nº 26, de 06 de julho de 2010"
 tipo: "Resolução"
 tipo_na_fonte: "Resolução"
 numero: "26"
-data: "2010-06-06"
+data: "2010-07-06"
+data_da_ficha: "2010-06-06"
 municipio: "Araucária"
 uf: "PR"
 codigo_ibge: "4101804"
@@ -19,7 +20,7 @@ baixado_em: "2026-10-27"
 revogada: null
 ---
 
-# Resolução nº 26, de 06 de junho de 2010
+# Resolução nº 26, de 06 de julho de 2010
 
 Disposições Preliminares
 

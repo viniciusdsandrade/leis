@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 5.741, de 12 de dezembro de 1986"
+titulo: "Lei nº 5.741, de 16 de dezembro de 1986"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "5741"
-data: "1986-12-12"
+data: "1986-12-16"
+data_da_ficha: "1986-12-12"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "bf1fb5e87a159386a77ba0ab31d93c2db9d178ff160340b3e10745137e291c4d"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 5.741, de 12 de dezembro de 1986
+# Lei nº 5.741, de 16 de dezembro de 1986
 
 LEI Nº 5.741 DE 16 DE DEZEMBRO DE 1986
 

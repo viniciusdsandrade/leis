@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 14.691, de 02 de outubro de 2013"
+titulo: "Lei nº 14.691, de 01 de outubro de 2013"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "14691"
-data: "2013-10-02"
+data: "2013-10-01"
+data_da_ficha: "2013-10-02"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "2fd7bc600efd3a5db31557524d77268f2236fd3bb846461fd9225ef0fc0eafde"
 baixado_em: "2026-10-21"
 ---
 
-# Lei nº 14.691, de 02 de outubro de 2013
+# Lei nº 14.691, de 01 de outubro de 2013
 
 Publicada no Diário Oficial do Município de Campinas em 02/10/2013
 

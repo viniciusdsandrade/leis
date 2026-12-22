@@ -1,9 +1,10 @@
 ---
-titulo: "LEI ORDINARIA nº 9.678, de 02 de outubro de 2025"
+titulo: "LEI ORDINARIA nº 9.678, de 03 de outubro de 2025"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "9678"
-data: 2025-10-02
+data: 2025-10-03
+data_da_ficha: 2025-10-02
 ementa: "INCLUI NO CALENDÁRIO OFICIAL DE EVENTOS DO ESTADO DE ALAGOAS O DIA ESTADUAL DA PROFESSORA E DO PROFESSOR INDÍGENA."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE SUPLEMENTO"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.al.leg.br/norma/3572"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2025/3572/lei_no_9.678_de_2_de_outubro_de_2025.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 9.678, de 02 de outubro de 2025
+# LEI ORDINARIA nº 9.678, de 03 de outubro de 2025
 
 ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 

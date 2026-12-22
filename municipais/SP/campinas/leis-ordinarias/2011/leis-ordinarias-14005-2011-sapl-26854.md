@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 14.005, de 08 de janeiro de 2011"
+titulo: "Lei nº 14.005, de 07 de janeiro de 2011"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "14005"
-data: "2011-01-08"
+data: "2011-01-07"
+data_da_ficha: "2011-01-08"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "88a3bbeea1c41aa77cb6fcf9a0ea333a8ccc66a83487b2f0b133444eef3cd7cb"
 baixado_em: "2026-10-21"
 ---
 
-# Lei nº 14.005, de 08 de janeiro de 2011
+# Lei nº 14.005, de 07 de janeiro de 2011
 
 Publicada no Diário Oficial Municipal de Campinas em 08/01/2011
 

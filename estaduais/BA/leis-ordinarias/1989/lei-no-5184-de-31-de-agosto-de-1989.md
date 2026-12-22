@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº 5184, de 31/08/1989"
+titulo: "Lei Ordinária nº 5184, de 26/07/1989"
 uf: "BA"
 tipo: "Lei Ordinária"
 numero: "5184"
-data: 1989-08-31
+data: 1989-07-26
+data_da_ficha: 1989-08-31
 ementa: "Autoriza o Poder Executivo a instituir a Fundação de Hematologia e Hemoterapia da Bahia - HEMOBA, e dá outras providências."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-5184-de-31-de-agosto-de-1989"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 5184, de 31/08/1989
+# Lei Ordinária nº 5184, de 26/07/1989
 
 LEI Nº 5.184 DE 26 DE JULHO DE 1989
 

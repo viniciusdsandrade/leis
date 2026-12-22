@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Complementar nº 148, de 14 de junho de 2005"
+titulo: "Lei Complementar nº 148, de 14 de julho de 2005"
 uf: "AC"
 tipo: "Lei Complementar"
 numero: "148"
-data: 2005-06-14
+data: 2005-07-14
+data_da_ficha: 2005-06-14
 ementa: "“ALTERA DISPOSITIVOS DA LEI COMPLEMENTAR N. 45, DE 26 DE JULHO DE 1994 E DÁ OUTRAS PROVIDÊNCIAS.”"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ac.leg.br/norma/1887"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2005/1887/1887_texto_integral.doc"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 148, de 14 de junho de 2005
+# Lei Complementar nº 148, de 14 de julho de 2005
 
 **LEI COMPLEMENTAR N. 148, DE 14 DE JULHO DE 2005**
 

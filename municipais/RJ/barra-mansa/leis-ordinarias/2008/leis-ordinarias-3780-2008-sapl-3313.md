@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 3.780, de 29 de dezembro de 2008"
+titulo: "Lei Ordinária nº 3.780, de 30 de dezembro de 2008"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei Ordinária"
 numero: "3780"
-data: "2008-12-29"
+data: "2008-12-30"
+data_da_ficha: "2008-12-29"
 municipio: "Barra Mansa"
 uf: "RJ"
 codigo_ibge: "3300407"
@@ -19,7 +20,7 @@ baixado_em: "2026-10-27"
 revogada: null
 ---
 
-# Lei Ordinária nº 3.780, de 29 de dezembro de 2008
+# Lei Ordinária nº 3.780, de 30 de dezembro de 2008
 
 A CÂMARA MUNICIPAL DE BARRA MANSA APROVA E EU SANCIONO A SEGUINTE:
 

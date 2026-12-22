@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 1.416, de 02 de maio de 1979"
+titulo: "Lei Ordinária nº 1.416, de 04 de maio de 1979"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei Ordinária"
 numero: "1416"
-data: "1979-05-02"
+data: "1979-05-04"
+data_da_ficha: "1979-05-02"
 ementa: "ALTERA a Lei n. 1.094, de 21 de outubro de 1970, modificada pelas Leis n. 1.240, de 20 de novembro de 1975 e 1.371, de 08 de julho de 1978, e dá outras providências."
 municipio: "Manaus"
 uf: "AM"
@@ -17,7 +18,7 @@ baixado_em: "2026-12-22"
 observacao_data: "Data da ficha do SAPL; a epígrafe traz 04/05/1979, e o fecho, outra data."
 ---
 
-# Lei Ordinária nº 1.416, de 02 de maio de 1979
+# Lei Ordinária nº 1.416, de 04 de maio de 1979
 
 LEI N.1.416, DE 04 DE MAIO DE 1979 (DOE 17.05.1979 – N. 24.269 – ANO LXXXVI).
 

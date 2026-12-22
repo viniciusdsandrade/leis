@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 7.198, de 20 de novembro de 1992"
+titulo: "Lei nº 7.198, de 20 de outubro de 1992"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "7198"
-data: "1992-11-20"
+data: "1992-10-20"
+data_da_ficha: "1992-11-20"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "4fc4cf4cec1cd09212fbbdc47a7c00dc08b11b90514729b9e00bde231d3fcf26"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 7.198, de 20 de novembro de 1992
+# Lei nº 7.198, de 20 de outubro de 1992
 
 LEI Nº 7198 DE 20 DE OUTUBRO DE 1992
 

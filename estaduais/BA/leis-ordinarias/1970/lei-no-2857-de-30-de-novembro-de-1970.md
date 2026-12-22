@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº 2857, de 30/11/1970"
+titulo: "Lei Ordinária nº 2857, de 29/11/1970"
 uf: "BA"
 tipo: "Lei Ordinária"
 numero: "2857"
-data: 1970-11-30
+data: 1970-11-29
+data_da_ficha: 1970-11-30
 ementa: "Modifica a Lei número 2.790 de 07 de abril de 1970."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-2857-de-30-de-novembro-de-1970"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 2857, de 30/11/1970
+# Lei Ordinária nº 2857, de 29/11/1970
 
 LEI Nº 2.857 DE 29 DE NOVEMBRO DE 1970
 

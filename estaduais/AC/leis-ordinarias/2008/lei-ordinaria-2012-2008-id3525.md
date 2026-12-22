@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 2.012, de 12 de julho de 2008"
+titulo: "Lei Ordinária nº 2.012, de 18 de julho de 2008"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "2012"
-data: 2008-07-12
+data: 2008-07-18
+data_da_ficha: 2008-07-12
 ementa: "\"ALTERA A LEI N. 1.317, DE 29 DE DEZEMBRO DE 1999.\""
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ac.leg.br/norma/3525"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2008/3525/3525_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 2.012, de 12 de julho de 2008
+# Lei Ordinária nº 2.012, de 18 de julho de 2008
 
 LEI N. 2.012, DE 18 DE JULHO DE 2008
 

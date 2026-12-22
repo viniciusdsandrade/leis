@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 14.793, de 08 de outubro de 2014"
+titulo: "Lei nº 14.793, de 08 de abril de 2014"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "14793"
-data: "2014-10-08"
+data: "2014-04-08"
+data_da_ficha: "2014-10-08"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "694530e9e91583aa7ce01e4aa7763f96d5afe2c340d47ffdbf00916edf22b735"
 baixado_em: "2026-10-21"
 ---
 
-# Lei nº 14.793, de 08 de outubro de 2014
+# Lei nº 14.793, de 08 de abril de 2014
 
 Publicada no Diário Oficial do Município de Campinas em 09/04/2014
 

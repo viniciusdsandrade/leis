@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 1.771, de 17 de junho de 1957"
+titulo: "Lei nº 1.771, de 14 de junho de 1957"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "1771"
-data: "1957-06-17"
+data: "1957-06-14"
+data_da_ficha: "1957-06-17"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "429f8b333fb6ec3f65dd1d85e8986a566cdd948ba61127a3c6b1b8be7b7be477"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 1.771, de 17 de junho de 1957
+# Lei nº 1.771, de 14 de junho de 1957
 
 Publicada na Secretaria da Câmara Municipal de Campinas, em 14 de junho de 1957.
 

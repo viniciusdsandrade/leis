@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 6.199, de 09 de outubro de 2025"
+titulo: "Lei ordinária nº 6.199, de 10 de outubro de 2025"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "6199"
-data: 2025-10-09
+data: 2025-10-10
+data_da_ficha: 2025-10-09
 ementa: "Autoriza o poder executivo a abrir crédito adicional suplementar por operação de crédito, até o valor de R$ 252.536.159,59, em favor da unidade orçamentária Departamento de Estradas de Rodagem e Transporte - DER."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E nº 192"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/13123"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2025/13123/l6199.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 6.199, de 09 de outubro de 2025
+# Lei ordinária nº 6.199, de 10 de outubro de 2025
 
 Diário Oficial do Estado de Rondônia nº 193 Disponibilização: 10/10/2025 Publicação: 10/10/2025
 

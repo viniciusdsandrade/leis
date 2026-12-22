@@ -1,9 +1,10 @@
 ---
-titulo: "Resolução nº 1, de 13 de abril de 2020"
+titulo: "Resolução nº 1, de 14 de abril de 2020"
 tipo: "Resolução"
 tipo_na_fonte: "Resolução"
 numero: "1"
-data: "2020-04-13"
+data: "2020-04-14"
+data_da_ficha: "2020-04-13"
 municipio: "Mercedes"
 uf: "PR"
 codigo_ibge: "4115853"
@@ -15,7 +16,7 @@ sha256_texto: "f4f6158a5b5b52208f0fba43cb819291f271a3f584d92b0159c50bef2dc5ca05"
 baixado_em: "2026-10-16"
 ---
 
-# Resolução nº 1, de 13 de abril de 2020
+# Resolução nº 1, de 14 de abril de 2020
 
 Resolução nº 001, de 14 de abril de 2020.
 

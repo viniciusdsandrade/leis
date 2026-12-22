@@ -1,9 +1,10 @@
 ---
-titulo: "Emenda a Lei Organica nº 29, de 31 de março de 2001"
+titulo: "Emenda a Lei Organica nº 29, de 30 de março de 2001"
 tipo: "Emenda à Lei Orgânica"
 tipo_na_fonte: "Emenda a Lei Organica"
 numero: "29"
-data: "2001-03-31"
+data: "2001-03-30"
+data_da_ficha: "2001-03-31"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "386ba05c4fafc677d0e015982ef9031046cc13b79aac62845952d8f7e04bcec5"
 baixado_em: "2026-10-21"
 ---
 
-# Emenda a Lei Organica nº 29, de 31 de março de 2001
+# Emenda a Lei Organica nº 29, de 30 de março de 2001
 
 EMENDA À LEI ORGÂNICA Nº. 29 DE 30 DE MARÇO DE 2001.
 

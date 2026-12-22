@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Complementar municipal nº 1.062, de 15 de dezembro de 2025"
+titulo: "Lei Complementar municipal nº 1.062, de 22 de dezembro de 2025"
 tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "1062"
-data: "2025-12-15"
+data: "2025-12-22"
+data_da_ficha: "2025-12-15"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -15,7 +16,7 @@ sha256_texto: "cf7e7893760aee9df5a9379b153abaea8b32b049b8e6dfe979bff90be7dcaa2e"
 baixado_em: "2026-10-28"
 ---
 
-# Lei Complementar municipal nº 1.062, de 15 de dezembro de 2025
+# Lei Complementar municipal nº 1.062, de 22 de dezembro de 2025
 
 PLCL Nº 017/25
 

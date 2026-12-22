@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 2.011, de 02 de julho de 2008"
+titulo: "Lei Ordinária nº 2.011, de 10 de julho de 2008"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "2011"
-data: 2008-07-02
+data: 2008-07-10
+data_da_ficha: 2008-07-02
 ementa: "\"CRIA A RESIDÊNCIA MULTIPROFISSIONAL EM SAÚDE NO ÂMBITO DA SECRETARIA DE ESTADO DE SAÚDE - SESACRE E DA FUNDAÇÃO HOSPITAL ESTADUAL DO ACRE - FUNDHACRE.\""
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ac.leg.br/norma/3521"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2008/3521/3521_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 2.011, de 02 de julho de 2008
+# Lei Ordinária nº 2.011, de 10 de julho de 2008
 
 LEI N. 2.011, DE 10 DE JULHO DE 2008
 

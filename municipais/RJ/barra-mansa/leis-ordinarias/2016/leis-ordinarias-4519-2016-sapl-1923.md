@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 4.519, de 02 de fevereiro de 2016"
+titulo: "Lei Ordinária nº 4.519, de 01 de fevereiro de 2016"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei Ordinária"
 numero: "4519"
-data: "2016-02-02"
+data: "2016-02-01"
+data_da_ficha: "2016-02-02"
 municipio: "Barra Mansa"
 uf: "RJ"
 codigo_ibge: "3300407"
@@ -19,7 +20,7 @@ baixado_em: "2026-10-27"
 revogada: null
 ---
 
-# Lei Ordinária nº 4.519, de 02 de fevereiro de 2016
+# Lei Ordinária nº 4.519, de 01 de fevereiro de 2016
 
 FAÇO SABER QUE A CÂMARA APROVOU E EU PROMULGO A SEGUINTE:
 

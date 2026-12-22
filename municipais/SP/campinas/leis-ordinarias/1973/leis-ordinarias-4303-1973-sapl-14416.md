@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 4.303, de 05 de junho de 1973"
+titulo: "Lei nº 4.303, de 05 de julho de 1973"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "4303"
-data: "1973-06-05"
+data: "1973-07-05"
+data_da_ficha: "1973-06-05"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "eb1e2a753e855f07eb2a8d6c46618c5222d45d396acd38b5201e63acbd17053a"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 4.303, de 05 de junho de 1973
+# Lei nº 4.303, de 05 de julho de 1973
 
 LEI Nº 4303, DE 5 DE JULHO DE 1973
 

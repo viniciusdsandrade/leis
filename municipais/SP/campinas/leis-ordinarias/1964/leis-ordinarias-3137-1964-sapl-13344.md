@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 3.137, de 22 de novembro de 1964"
+titulo: "Lei nº 3.137, de 23 de novembro de 1964"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "3137"
-data: "1964-11-22"
+data: "1964-11-23"
+data_da_ficha: "1964-11-22"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "4af56cf876d839807cfab2454862866e24383fabcbeeefa289ba65e08136bc4d"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 3.137, de 22 de novembro de 1964
+# Lei nº 3.137, de 23 de novembro de 1964
 
 ALTERADA PELA LEI 5.980
 

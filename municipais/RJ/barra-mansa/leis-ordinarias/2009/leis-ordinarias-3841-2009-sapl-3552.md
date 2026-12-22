@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 3.841, de 25 de outubro de 2009"
+titulo: "Lei Ordinária nº 3.841, de 25 de setembro de 2009"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei Ordinária"
 numero: "3841"
-data: "2009-10-25"
+data: "2009-09-25"
+data_da_ficha: "2009-10-25"
 municipio: "Barra Mansa"
 uf: "RJ"
 codigo_ibge: "3300407"
@@ -19,7 +20,7 @@ baixado_em: "2026-10-27"
 revogada: null
 ---
 
-# Lei Ordinária nº 3.841, de 25 de outubro de 2009
+# Lei Ordinária nº 3.841, de 25 de setembro de 2009
 
 A CÂMARA MUNICIPAL DE BARRA MANSA APROVA E EU SANCIONO A SEGUINTE:
 

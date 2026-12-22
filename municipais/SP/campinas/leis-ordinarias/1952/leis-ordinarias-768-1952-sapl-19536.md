@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 768, de 08 de outubro de 1952"
+titulo: "Lei nº 768, de 18 de outubro de 1952"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "768"
-data: "1952-10-08"
+data: "1952-10-18"
+data_da_ficha: "1952-10-08"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "98bc864b67f3d1ebcd8ee31c7abdfd158667449b4d2502f4dee596f50744bd17"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 768, de 08 de outubro de 1952
+# Lei nº 768, de 18 de outubro de 1952
 
 LEI Nº. 768, DE 18 DE OUTUBRO DE 1952 APROVA PLANOS DE ARRUAMENTO E LOTEAMENTO DA VILA AEROPORTO. (3.A GLEBA)
 

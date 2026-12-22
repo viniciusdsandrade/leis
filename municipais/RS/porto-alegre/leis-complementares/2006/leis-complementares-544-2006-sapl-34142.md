@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Complementar municipal nº 544, de 26 de janeiro de 2006"
+titulo: "Lei Complementar municipal nº 544, de 25 de janeiro de 2006"
 tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar municipal"
 numero: "544"
-data: "2006-01-26"
+data: "2006-01-25"
+data_da_ficha: "2006-01-26"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
@@ -15,7 +16,7 @@ sha256_texto: "0e107ce801b78f3d0f86a43a4c4b9ec27399413ba6caedd033c62c4f63128640"
 baixado_em: "2026-12-07"
 ---
 
-# Lei Complementar municipal nº 544, de 26 de janeiro de 2006
+# Lei Complementar municipal nº 544, de 25 de janeiro de 2006
 
 LEI COMPLEMENTAR Nº 544, de 25 de janeiro de 2006.
 

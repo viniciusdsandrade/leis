@@ -1,9 +1,10 @@
 ---
-titulo: "LEI ORDINARIA nº 7.606, de 03 de abril de 2014"
+titulo: "LEI ORDINARIA nº 7.606, de 04 de abril de 2014"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7606"
-data: 2014-04-03
+data: 2014-04-04
+data_da_ficha: 2014-04-03
 ementa: "CONCEDE O TÍTULO DE CIDADÃ HONORÁRIA DO ESTADO DE ALAGOAS À EXCELENTÍSSIMA SENHORA DOUTORA DESEMBARGADORA FEDERAL MARGARIDA DE OLIVEIRA CANTARELLI."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.al.leg.br/norma/248"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2014/248/248_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 7.606, de 03 de abril de 2014
+# LEI ORDINARIA nº 7.606, de 04 de abril de 2014
 
 ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 

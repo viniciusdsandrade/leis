@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 6.503, de 07 de agosto de 2026"
+titulo: "Lei ordinária nº 6.503, de 27 de agosto de 2026"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "6503"
-data: 2026-08-07
+data: 2026-08-27
+data_da_ficha: 2026-08-07
 ementa: "Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o valor de R$ 6.000.000,00, em favor da unidade orçamentária Procuradoria-Geral do Estado de Rondônia - PGE"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E nº 167"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/14215"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2026/14215/l6503.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 6.503, de 07 de agosto de 2026
+# Lei ordinária nº 6.503, de 27 de agosto de 2026
 
 Diário Oficial do Estado de Rondônia nº 167 Disponibilização: 28/08/2026 Publicação: 28/08/2026
 

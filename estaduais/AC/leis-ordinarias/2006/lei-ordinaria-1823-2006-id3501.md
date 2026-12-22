@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 1.823, de 02 de abril de 2007"
+titulo: "Lei Ordinária nº 1.823, de 20 de março de 2007"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "1823"
-data: 2007-04-02
+data: 2007-03-20
+data_da_ficha: 2007-04-02
 ementa: "\"CONCEDE TÍTULO DE CIDADÃ ACREANA À SRA. MARIA JOSÉ BEZERRA.\""
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ac.leg.br/norma/3501"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2006/3501/3501_texto_integral.doc"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 1.823, de 02 de abril de 2007
+# Lei Ordinária nº 1.823, de 20 de março de 2007
 
 **LEI N. 1.823, DE 20 DE MARÇO DE 2007**
 

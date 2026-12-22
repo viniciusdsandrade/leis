@@ -1,9 +1,10 @@
 ---
-titulo: "LEI ORDINARIA nº 9.272, de 10 de junho de 2024"
+titulo: "LEI ORDINARIA nº 9.272, de 11 de junho de 2024"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "9272"
-data: 2024-06-10
+data: 2024-06-11
+data_da_ficha: 2024-06-10
 ementa: "DISPÕE SOBRE O GOVERNO DIGITAL NA ADMINISTRAÇÃO PÚBLICA DIRETA E INDIRETA DO PODER EXECUTIVO ESTADUAL."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DIÁRIO OFICIAL DO ESTADO"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.al.leg.br/norma/3028"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2024/3028/lei_no_9.272_de_11_de_junho_de_2024.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 9.272, de 10 de junho de 2024
+# LEI ORDINARIA nº 9.272, de 11 de junho de 2024
 
 LEI Nº 9.272, DE 11 DE JUNHO DE 2024.
 

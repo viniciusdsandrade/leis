@@ -1,9 +1,10 @@
 ---
-titulo: "LEI ORDINARIA nº 9.968, de 17 de junho de 2026"
+titulo: "LEI ORDINARIA nº 9.968, de 16 de junho de 2026"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "9968"
-data: 2026-06-17
+data: 2026-06-16
+data_da_ficha: 2026-06-17
 ementa: "DISPÕE SOBRE A CONCESSÃO DO TÍTULO DE UTILIDADE PÚBLICA AO INSTITUTO DR. SEBASTIÃO LESSA."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DIÁRIO OFICIAL DO ESTADO"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.al.leg.br/norma/3972"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/3972/lei_no_9.968_de_16_de_junho_de_2026_3.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 9.968, de 17 de junho de 2026
+# LEI ORDINARIA nº 9.968, de 16 de junho de 2026
 
 ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 

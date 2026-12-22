@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 6.977, de 06 de abril de 1992"
+titulo: "Lei nº 6.977, de 06 de maio de 1992"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "6977"
-data: "1992-04-06"
+data: "1992-05-06"
+data_da_ficha: "1992-04-06"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "8d5fd081e2d62446704a0efdb743c94aea33cf5241b1b3b4efa813a2e8e94e95"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 6.977, de 06 de abril de 1992
+# Lei nº 6.977, de 06 de maio de 1992
 
 LEI Nº 6977 DE 06 DE MAIO DE 1992
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 1.648, de 14 de junho de 2005"
+titulo: "Lei Ordinária nº 1.648, de 14 de julho de 2005"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "1648"
-data: 2005-06-14
+data: 2005-07-14
+data_da_ficha: 2005-06-14
 ementa: "“ALTERA DISPOSITIVOS DA LEI N. 533, DE 19 DE JUNHO DE 1974.”"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ac.leg.br/norma/1836"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2005/1836/1836_texto_integral.doc"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 1.648, de 14 de junho de 2005
+# Lei Ordinária nº 1.648, de 14 de julho de 2005
 
 **LEI N. 1.648, DE 14 DE JULHO DE 2005**
 

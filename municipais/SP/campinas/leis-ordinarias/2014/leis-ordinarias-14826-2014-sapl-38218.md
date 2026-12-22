@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 14.826, de 27 de maio de 2014"
+titulo: "Lei nº 14.826, de 26 de maio de 2014"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "14826"
-data: "2014-05-27"
+data: "2014-05-26"
+data_da_ficha: "2014-05-27"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "6a92e80258b24ce55d56a9b08397cf167d281f075471a3cc6a55e044e8897183"
 baixado_em: "2026-10-21"
 ---
 
-# Lei nº 14.826, de 27 de maio de 2014
+# Lei nº 14.826, de 26 de maio de 2014
 
 Publicada no Diário Oficial do Município de Campinas em 28/05/2014
 

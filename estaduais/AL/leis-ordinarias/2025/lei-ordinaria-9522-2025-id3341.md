@@ -1,9 +1,10 @@
 ---
-titulo: "LEI ORDINARIA nº 9.522, de 11 de abril de 2025"
+titulo: "LEI ORDINARIA nº 9.522, de 10 de abril de 2025"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "9522"
-data: 2025-04-11
+data: 2025-04-10
+data_da_ficha: 2025-04-11
 ementa: "OBRIGATORIEDADE DE FORMAÇÃO EM PRIMEIROS SOCORROS PARA PROFISSIONAIS DA REDE ESTADUAL DE ENSINO, E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DIÁRIO OFICIAL DA ASSEMBLEIA"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.al.leg.br/norma/3341"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2025/3341/lei_no_9.522_de_10_de_abril_de_2025_.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 9.522, de 11 de abril de 2025
+# LEI ORDINARIA nº 9.522, de 10 de abril de 2025
 
 LEI Nº 9.522, DE 10 DE ABRIL DE 2025.
 

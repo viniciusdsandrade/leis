@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 5.729, de 24 de abril de 2024"
+titulo: "Decreto Legislativo nº 5.729, de 23 de abril de 2024"
 tipo: "Decreto legislativo"
 tipo_na_fonte: "Decreto Legislativo"
 numero: "5729"
-data: "2024-04-24"
+data: "2024-04-23"
+data_da_ficha: "2024-04-24"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "49589d804cebd05ce586348e7bdb1e89130fe5079f590a6208c690221e065881"
 baixado_em: "2026-10-30"
 ---
 
-# Decreto Legislativo nº 5.729, de 24 de abril de 2024
+# Decreto Legislativo nº 5.729, de 23 de abril de 2024
 
 DECRETO LEGISLATIVO Nº 5.729, DE 23 DE ABRIL DE 2024
 

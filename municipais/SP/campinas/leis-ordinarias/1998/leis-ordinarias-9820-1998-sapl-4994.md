@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 9.820, de 26 de julho de 1998"
+titulo: "Lei nº 9.820, de 26 de agosto de 1998"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "9820"
-data: "1998-07-26"
+data: "1998-08-26"
+data_da_ficha: "1998-07-26"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "f129e7067d451fe7aa8f682982f321b481e76d6f745d8dcaa73d523a9de9881e"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 9.820, de 26 de julho de 1998
+# Lei nº 9.820, de 26 de agosto de 1998
 
 LEI Nº 9820 DE 26 DE AGOSTO DE 1998
 

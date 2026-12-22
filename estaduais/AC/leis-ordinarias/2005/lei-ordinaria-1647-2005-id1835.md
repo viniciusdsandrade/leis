@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 1.647, de 14 de junho de 2005"
+titulo: "Lei Ordinária nº 1.647, de 14 de julho de 2005"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "1647"
-data: 2005-06-14
+data: 2005-07-14
+data_da_ficha: 2005-06-14
 ementa: "“ALTERA GRATIFICAÇÃO DE PRODUTIVIDADE DOS SERVIDORES DO GRUPO TRIBUTAÇÃO E FISCO DA SECRETARIA DE ESTADO DE FAZENDA E GESTÃO PÚBLICA E DÁ OUTRAS PROVIDÊNCIAS.”"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ac.leg.br/norma/1835"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2005/1835/1835_texto_integral.doc"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 1.647, de 14 de junho de 2005
+# Lei Ordinária nº 1.647, de 14 de julho de 2005
 
 **LEI N. 1.647, DE 14 DE JULHO DE 2005**
 

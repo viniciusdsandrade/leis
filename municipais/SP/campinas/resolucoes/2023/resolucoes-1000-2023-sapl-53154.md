@@ -1,9 +1,10 @@
 ---
-titulo: "Resolução nº 1.000, de 19 de abril de 2023"
+titulo: "Resolução nº 1.000, de 18 de abril de 2023"
 tipo: "Resolução"
 tipo_na_fonte: "Resolução"
 numero: "1000"
-data: "2023-04-19"
+data: "2023-04-18"
+data_da_ficha: "2023-04-19"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "e05abd54b276fbb60ce25dded5ad40d62e5eaf7455dce00f068bf1574e4027f6"
 baixado_em: "2026-10-30"
 ---
 
-# Resolução nº 1.000, de 19 de abril de 2023
+# Resolução nº 1.000, de 18 de abril de 2023
 
 RESOLUÇÃO Nº 1.000, DE 18 DE ABRIL DE 2023
 

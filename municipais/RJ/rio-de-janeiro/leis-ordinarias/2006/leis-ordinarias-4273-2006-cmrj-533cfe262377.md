@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 4273, de 16 de dezembro de 2006"
+titulo: "Lei Ordinária nº 4273, de 16 de janeiro de 2006"
 tipo: "Lei Ordinária"
 tipo_na_fonte: "Lei"
 numero: "4273"
-data: "2006-12-16"
+data: "2006-01-16"
+data_da_ficha: "2006-12-16"
 municipio: "Rio de Janeiro"
 uf: "RJ"
 codigo_ibge: "3304557"
@@ -18,7 +19,7 @@ baixado_em: "2026-10-29"
 revogada: null
 ---
 
-# Lei Ordinária nº 4273, de 16 de dezembro de 2006
+# Lei Ordinária nº 4273, de 16 de janeiro de 2006
 
 O Presidente da Câmara Municipal do Rio de Janeiro nos termos do artigo 56, inciso IV combinado com o art. 79, § 7º, todos da Lei Orgânica do Município, de 5 de abril de 1990, promulga a Lei nº 4.273, de 16 de dezembro de 2006, oriunda do Projeto de Lei nº 658, de 2005, de autoria da Mesa Diretora.  
   

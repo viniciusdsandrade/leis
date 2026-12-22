@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 14.316, de 05 de julho de 2012"
+titulo: "Lei nº 14.316, de 03 de julho de 2012"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "14316"
-data: "2012-07-05"
+data: "2012-07-03"
+data_da_ficha: "2012-07-05"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "1cef0c8a0ecd0675395fe9c3454bac4c42afbfd62a79f8e9dbfe6e1d9d75069b"
 baixado_em: "2026-10-21"
 ---
 
-# Lei nº 14.316, de 05 de julho de 2012
+# Lei nº 14.316, de 03 de julho de 2012
 
 Publicada no Diário Oficial do Município de Campinas em 05/07/2012
 

@@ -1,9 +1,10 @@
 ---
-titulo: "LEI COMPLEMENTAR nº 25, de 14 de julho de 2007"
+titulo: "LEI COMPLEMENTAR nº 25, de 14 de fevereiro de 2007"
 uf: "AL"
 tipo: "Lei Complementar"
 numero: "25"
-data: 2007-07-14
+data: 2007-02-14
+data_da_ficha: 2007-07-14
 ementa: "INSTITUI A SISTEMÁTICA DE AVALIAÇÃO PARA O DESEMPENHO FUNCIONAL DOS SERVIDORES INTEGRANTES DAS CARREIRAS DO MAGISTÉRIO PÚBLICO ESTADUAL E DOS CARGOS DE APOIO E ADMINISTRATIVOS DOS PROFISSIONAIS EM EDUCAÇÃO, DA SECRETARIA DE ESTADO DA EDUCAÇÃO E DO ESPORTE DO ESTADO DE ALAGOAS E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.al.leg.br/norma/22"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2007/22/22_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI COMPLEMENTAR nº 25, de 14 de julho de 2007
+# LEI COMPLEMENTAR nº 25, de 14 de fevereiro de 2007
 
 LEI COMPLEMENTAR Nº 25, DE 14 DE FEVEREIRO DE 2007.
 

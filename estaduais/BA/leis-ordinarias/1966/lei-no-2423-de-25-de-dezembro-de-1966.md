@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº 2423, de 25/12/1966"
+titulo: "Lei Ordinária nº 2423, de 24/12/1966"
 uf: "BA"
 tipo: "Lei Ordinária"
 numero: "2423"
-data: 1966-12-25
+data: 1966-12-24
+data_da_ficha: 1966-12-25
 ementa: "Fixa a Despesa e orça a Receita do Estado da Bahia para o exercício de 1967, autoriza a abertura de créditos suplementares e dá outras providências de caráter financeiro, todas autorizadas pelo artigo 86, § 1º, da Constituição do Estado ."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-2423-de-25-de-dezembro-de-1966"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 2423, de 25/12/1966
+# Lei Ordinária nº 2423, de 24/12/1966
 
 LEI Nº 2.423 DE 24 DE DEZEMBRO DE 1966
 

@@ -1,9 +1,10 @@
 ---
-titulo: "LEI DELEGADA nº 15, de 17 de março de 2003"
+titulo: "LEI DELEGADA nº 15, de 18 de março de 2003"
 uf: "AL"
 tipo: "Lei Delegada"
 numero: "15"
-data: 2003-03-17
+data: 2003-03-18
+data_da_ficha: 2003-03-17
 ementa: "DISPÕE SOBRE A ESTRUTURA DA SECRETARIA COORDENADORA DE SAÚDE E BEM-ESTAR SOCIAL E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.al.leg.br/norma/606"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2003/606/606_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI DELEGADA nº 15, de 17 de março de 2003
+# LEI DELEGADA nº 15, de 18 de março de 2003
 
 LEI DELEGADA Nº 15, DE 18 DE MARÇO DE 2003.
 

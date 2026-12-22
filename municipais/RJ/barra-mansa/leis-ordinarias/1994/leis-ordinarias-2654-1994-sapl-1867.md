@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 2.654, de 01 de março de 1994"
+titulo: "Lei Ordinária nº 2.654, de 19 de março de 1994"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei Ordinária"
 numero: "2654"
-data: "1994-03-01"
+data: "1994-03-19"
+data_da_ficha: "1994-03-01"
 municipio: "Barra Mansa"
 uf: "RJ"
 codigo_ibge: "3300407"
@@ -19,7 +20,7 @@ baixado_em: "2026-10-27"
 revogada: null
 ---
 
-# Lei Ordinária nº 2.654, de 01 de março de 1994
+# Lei Ordinária nº 2.654, de 19 de março de 1994
 
 A CÂMARA MUNICIPAL DE BARRA MANSA APROVA E EU SANCIONO A SEGUINTE
 

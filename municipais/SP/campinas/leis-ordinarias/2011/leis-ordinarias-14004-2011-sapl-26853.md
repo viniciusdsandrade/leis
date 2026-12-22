@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 14.004, de 13 de janeiro de 2011"
+titulo: "Lei nº 14.004, de 07 de janeiro de 2011"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "14004"
-data: "2011-01-13"
+data: "2011-01-07"
+data_da_ficha: "2011-01-13"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "1371a309e72e70a79a32cc373b17e6051eaedeebc171b16a4d0f050976e85f07"
 baixado_em: "2026-10-21"
 ---
 
-# Lei nº 14.004, de 13 de janeiro de 2011
+# Lei nº 14.004, de 07 de janeiro de 2011
 
 Publicada no Diário Oficial Municipal de Campinas em 08/01/2011
 

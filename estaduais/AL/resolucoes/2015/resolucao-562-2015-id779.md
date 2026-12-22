@@ -1,9 +1,10 @@
 ---
-titulo: "RESOLUÇÃO nº 562, de 16 de outubro de 2015"
+titulo: "RESOLUÇÃO nº 562, de 07 de outubro de 2015"
 uf: "AL"
 tipo: "Resolução"
 numero: "562"
-data: 2015-10-16
+data: 2015-10-07
+data_da_ficha: 2015-10-16
 ementa: "APROVA A APRESENTAÇÃO À CÂMARA DOS DEPUTADOS DE PROPOSTA DE EMENDA À CONSTITUIÇÃO FEDERAL, VISANDO ALTERAR OS ARTS. 166 E 198 DA CONSTITUIÇÃO FEDERAL, PARA O FIM DE ESTABELECER QUE A UNIÃO DESTINE, NO MÍNIMO, 10 % (DEZ POR CENTO) DA SUA RECEITA CORRENTE BRUTA ÀS AÇÕES E SERVIÇOS PÚBLICOS DE SAÚDE, EXCLUINDO DO CÔMPUTO DESSE PERCENTUAL AS EMENDAS PARLAMENTARES AO ORÇAMENTO FEDERAL."
 publicacao: "DOE"
 versao_texto: "original (arquivo anexado ao SAPL)"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.al.leg.br/norma/779"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2015/779/779_texto_integral.pdf"
 baixado_em: 2026-10-15
 ---
-# RESOLUÇÃO nº 562, de 16 de outubro de 2015
+# RESOLUÇÃO nº 562, de 07 de outubro de 2015
 
 RESOLUÇÃO Nº 562 DE 07 DE OUTUBRO DE 2015. Autor: Mesa Diretora.
 

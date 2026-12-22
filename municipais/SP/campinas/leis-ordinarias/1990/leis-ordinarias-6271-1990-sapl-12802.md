@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 6.271, de 14 de dezembro de 1990"
+titulo: "Lei nº 6.271, de 14 de setembro de 1990"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "6271"
-data: "1990-12-14"
+data: "1990-09-14"
+data_da_ficha: "1990-12-14"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "1229bdfe7537020137c1a45c438b12f895d5307fec87335e2121b9c0f49bcfe3"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 6.271, de 14 de dezembro de 1990
+# Lei nº 6.271, de 14 de setembro de 1990
 
 LEI Nº 6271 DE 14 DE SETEMBRO DE 1990
 

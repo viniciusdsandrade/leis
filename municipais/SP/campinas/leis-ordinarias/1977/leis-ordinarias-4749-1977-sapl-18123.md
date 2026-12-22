@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 4.749, de 11 de setembro de 1977"
+titulo: "Lei nº 4.749, de 11 de novembro de 1977"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "4749"
-data: "1977-09-11"
+data: "1977-11-11"
+data_da_ficha: "1977-09-11"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "8aee9050cd782d4fb817607d8aef3b1fec02cd07270ecc54d80f1a3601e1c600"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 4.749, de 11 de setembro de 1977
+# Lei nº 4.749, de 11 de novembro de 1977
 
 LEI Nº 4749 DE 11 DE NOVEMBRO DE 1977
 

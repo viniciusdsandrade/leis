@@ -1,9 +1,10 @@
 ---
-titulo: "LEI COMPLEMENTAR nº 60, de 05 de janeiro de 2024"
+titulo: "LEI COMPLEMENTAR nº 60, de 04 de janeiro de 2024"
 uf: "AL"
 tipo: "Lei Complementar"
 numero: "60"
-data: 2024-01-05
+data: 2024-01-04
+data_da_ficha: 2024-01-05
 ementa: "ALTERA DISPOSITIVOS DA LEI COMPLEMENTAR N° 7, DE 18 DE JULHO DE 1991, QUE INSTITUI A LEI ORGÂNICA DA ADVOCACIA GERAL DO ESTADO DE ALAGOAS, E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DIÁRIO OFICIAL DO ESTADO"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.al.leg.br/norma/2896"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2024/2896/lei_complementar_no_60_de_4_de_janeiro_de_2024.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI COMPLEMENTAR nº 60, de 05 de janeiro de 2024
+# LEI COMPLEMENTAR nº 60, de 04 de janeiro de 2024
 
 LEI COMPLEMENTAR Nº 60, DE 4 DE JANEIRO DE 2024.
 

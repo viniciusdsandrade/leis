@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Complementar nº 25, de 25 de setembro de 1989"
+titulo: "Lei Complementar nº 25, de 14 de setembro de 1989"
 uf: "AC"
 tipo: "Lei Complementar"
 numero: "25"
-data: 1989-09-25
+data: 1989-09-14
+data_da_ficha: 1989-09-25
 ementa: "“DISPÕE SOBRE A ORGANIZAÇÃO DO TRIBUNAL DE CONTAS DO ESTADO E DÁ OUTRAS PROVIDÊNCIAS.”"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ac.leg.br/norma/1812"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/1989/1812/1812_texto_integral.doc"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 25, de 25 de setembro de 1989
+# Lei Complementar nº 25, de 14 de setembro de 1989
 
 **LEI COMPLEMENTAR N. 25, DE 14 DE SETEMBRO DE 1989**
 

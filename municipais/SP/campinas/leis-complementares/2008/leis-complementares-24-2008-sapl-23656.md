@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Complementar nº 24, de 24 de julho de 2008"
+titulo: "Lei Complementar nº 24, de 21 de julho de 2008"
 tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar"
 numero: "24"
-data: "2008-07-24"
+data: "2008-07-21"
+data_da_ficha: "2008-07-24"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "e7a2c90f408c7fb29bd1a047980bb4840b785adbcc9225e30d356ab7a98d5c40"
 baixado_em: "2026-10-21"
 ---
 
-# Lei Complementar nº 24, de 24 de julho de 2008
+# Lei Complementar nº 24, de 21 de julho de 2008
 
 Publicada no Diário Oficial Municipal de Campinas em 22/07/2008
 

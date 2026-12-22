@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 6.430, de 16 de abril de 1991"
+titulo: "Lei nº 6.430, de 18 de abril de 1991"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "6430"
-data: "1991-04-16"
+data: "1991-04-18"
+data_da_ficha: "1991-04-16"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "1e0c5d8077e82d55fe8ec7e2bb5f4a6a447eb89e9fe6ac11f2f7761ef0bded5a"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 6.430, de 16 de abril de 1991
+# Lei nº 6.430, de 18 de abril de 1991
 
 Publicada no Diário Oficial do Município de Campinas em 19/04/1991
 

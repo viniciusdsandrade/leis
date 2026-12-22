@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 2.378, de 14 de novembro de 1960"
+titulo: "Lei nº 2.378, de 14 de dezembro de 1960"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "2378"
-data: "1960-11-14"
+data: "1960-12-14"
+data_da_ficha: "1960-11-14"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "ef0863feb2083aa8137f6675450856b47e28f684927737cf19010c375b58c61c"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 2.378, de 14 de novembro de 1960
+# Lei nº 2.378, de 14 de dezembro de 1960
 
 LEI Nº 2.378, DE 14 DE DEZEMBRO DE 1960
 

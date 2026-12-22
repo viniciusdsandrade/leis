@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 14.782, de 31 de março de 2014"
+titulo: "Lei nº 14.782, de 26 de março de 2014"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "14782"
-data: "2014-03-31"
+data: "2014-03-26"
+data_da_ficha: "2014-03-31"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "61605578b6bbc24dd53db0a75256ab44eafae94f68cc2863591da52d4a0db8b9"
 baixado_em: "2026-10-21"
 ---
 
-# Lei nº 14.782, de 31 de março de 2014
+# Lei nº 14.782, de 26 de março de 2014
 
 Publicada no Diário Oficial do Município de Campinas em 27/03/2014
 

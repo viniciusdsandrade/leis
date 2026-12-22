@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 4.723, de 23 de março de 2020"
+titulo: "Lei ordinária nº 4.723, de 06 de abril de 2020"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4723"
-data: 2020-03-23
+data: 2020-04-06
+data_da_ficha: 2020-03-23
 ementa: "Institui 20 de novembro como o dia de Alcoólicos Anônimos e dá outras providências."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O Nº 66"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/9299"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2020/9299/l4723.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 4.723, de 23 de março de 2020
+# Lei ordinária nº 4.723, de 06 de abril de 2020
 
 07/04/2020 SEI/ABC - 0010835767 - Lei
 

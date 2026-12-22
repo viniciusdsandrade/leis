@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 4.025, de 23 de junho de 1971"
+titulo: "Lei nº 4.025, de 23 de setembro de 1971"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "4025"
-data: "1971-06-23"
+data: "1971-09-23"
+data_da_ficha: "1971-06-23"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "970ba94f66b14a21d7b153b191a86c3e881b7210787861647ed42b2f31e68274"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 4.025, de 23 de junho de 1971
+# Lei nº 4.025, de 23 de setembro de 1971
 
 LEI Nº 4025, DE 23 DE SETEMBRO DE 1971.
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 14.408, de 27 de setembro de 2012"
+titulo: "Lei nº 14.408, de 26 de setembro de 2012"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "14408"
-data: "2012-09-27"
+data: "2012-09-26"
+data_da_ficha: "2012-09-27"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "9d9b078356a625b99c2e5950b6bd1247d01b00645e96fb303c92bf12262d7f90"
 baixado_em: "2026-10-21"
 ---
 
-# Lei nº 14.408, de 27 de setembro de 2012
+# Lei nº 14.408, de 26 de setembro de 2012
 
 LEI Nº 14.408 DE 26 DE SETEMBRO DE 2012 AUTORIZA A CONCESSÃO DE DIREITO REAL DE USO DE BEM PÚBLICO DE USO ESPECIAL EM FAVOR DO GOVERNO DO ESTADO DE SÃO PAULO.
 

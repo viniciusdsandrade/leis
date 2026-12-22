@@ -1,9 +1,10 @@
 ---
-titulo: "Decreto Legislativo nº 5.581, de 28 de setembro de 2023"
+titulo: "Decreto Legislativo nº 5.581, de 29 de setembro de 2023"
 tipo: "Decreto legislativo"
 tipo_na_fonte: "Decreto Legislativo"
 numero: "5581"
-data: "2023-09-28"
+data: "2023-09-29"
+data_da_ficha: "2023-09-28"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "59d8c2eecf606d44e71e4a63106a2a703a4a9cde8bfdb8c6b7fefe441a5e010d"
 baixado_em: "2026-10-30"
 ---
 
-# Decreto Legislativo nº 5.581, de 28 de setembro de 2023
+# Decreto Legislativo nº 5.581, de 29 de setembro de 2023
 
 DECRETO LEGISLATIVO Nº 5.581, DE 29 DE SETEMBRO DE 2023
 

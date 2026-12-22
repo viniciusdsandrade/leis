@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 5.494, de 24 de outubro de 1984"
+titulo: "Lei nº 5.494, de 29 de outubro de 1984"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "5494"
-data: "1984-10-24"
+data: "1984-10-29"
+data_da_ficha: "1984-10-24"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "5a83403433dfc77e9630b267f870aec3ca08bc99bb124ed14a6ea315e33e5bd6"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 5.494, de 24 de outubro de 1984
+# Lei nº 5.494, de 29 de outubro de 1984
 
 REVOGADA P/ LEI 7558.
 

@@ -1,9 +1,10 @@
 ---
-titulo: "LEI ORDINARIA nº 9.400, de 14 de novembro de 2024"
+titulo: "LEI ORDINARIA nº 9.400, de 13 de novembro de 2024"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "9400"
-data: 2024-11-14
+data: 2024-11-13
+data_da_ficha: 2024-11-14
 ementa: "ALTERA A LEI ESTADUAL N° 9.147, DE 16 DE JANEIRO DE 2024, QUE ESTIMA A RECEITA E FIXA A DESPESA DO ESTADO DE ALAGOAS PARA O EXERCÍCIO FINANCEIRO DE 2024, E DÁ OUTRAS PROVIDÊNCIAS.''"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DIÁRIO OFICIAL DO ESTADO"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.al.leg.br/norma/3186"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2024/3186/lei_no_9.400_de_13_de_novembro_de_2024.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 9.400, de 14 de novembro de 2024
+# LEI ORDINARIA nº 9.400, de 13 de novembro de 2024
 
 ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 

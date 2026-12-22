@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 9.313, de 30 de maio de 1997"
+titulo: "Lei nº 9.313, de 30 de junho de 1997"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "9313"
-data: "1997-05-30"
+data: "1997-06-30"
+data_da_ficha: "1997-05-30"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "2dd28118d964b2e1cf64e0f39063b5f459347a4c244d71d3c75919710d46cecf"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 9.313, de 30 de maio de 1997
+# Lei nº 9.313, de 30 de junho de 1997
 
 LEI Nº 9313 DE 30 DE JUNHO DE 1997
 

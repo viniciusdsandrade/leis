@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 10.295, de 19 de outubro de 1999"
+titulo: "Lei nº 10.295, de 26 de outubro de 1999"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "10295"
-data: "1999-10-19"
+data: "1999-10-26"
+data_da_ficha: "1999-10-19"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "bf3dc468c7b0f2f47343681c5a02f986ca5cc8c8a712c2c912ad2b9f89bb4905"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 10.295, de 19 de outubro de 1999
+# Lei nº 10.295, de 26 de outubro de 1999
 
 REGULAMENTADA P/ DEC. 13390
 

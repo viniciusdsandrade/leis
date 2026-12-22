@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 6.029, de 20 de maio de 2025"
+titulo: "Lei ordinária nº 6.029, de 23 de maio de 2025"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "6029"
-data: 2025-05-20
+data: 2025-05-23
+data_da_ficha: 2025-05-20
 ementa: "Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, em favor da unidade orçamentária Secretaria de Estado de Finanças - Sefin, e abrir crédito adicional suplementar por anulação, em favor da unidade orçamentária Secretaria de Estado de Segurança, Defesa e Cidadania - Sesdec, até o valor de R$ 1.168.919,98."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 96"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/12721"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2025/12721/l6029.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 6.029, de 20 de maio de 2025
+# Lei ordinária nº 6.029, de 23 de maio de 2025
 
 Diário Oficial do Estado de Rondônia nº 96 Disponibilização: 23/05/2025 Publicação: 23/05/2025
 

@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 3.101, de 30 de outubro de 1964"
+titulo: "Lei nº 3.101, de 06 de outubro de 1964"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "3101"
-data: "1964-10-30"
+data: "1964-10-06"
+data_da_ficha: "1964-10-30"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -17,7 +18,7 @@ situacao: "Revogada pela Lei n° 3.253"
 revogada: true
 ---
 
-# Lei nº 3.101, de 30 de outubro de 1964
+# Lei nº 3.101, de 06 de outubro de 1964
 
 REVOGADA PELA LEI N° 3.253
 

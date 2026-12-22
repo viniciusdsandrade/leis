@@ -42,6 +42,21 @@ class DataDaEpigrafe(unittest.TestCase):
         self.assertEqual(novo, antigo.replace("05 de julho", "01 de julho").replace("data: 2021-07-05", "data: 2021-07-01\ndata_da_ficha: 2021-07-05"))
         self.assertIsNone(d.arquivo_corrigido(novo))
 
+    def test_pelo_fecho(self):
+        corpo = "RESOLUÇÃO Nº 3.116, DE 26 DE MAIO DE 2013.\n\n" + "Concede título. " * 30 + "\n\nAssembleia Legislativa do Estado, em Cuiabá, 26 de maio de 2013.\n"
+        self.assertEqual(d.data_pelo_fecho("2013-06-28", corpo, "3116"), "2013-05-26")
+        self.assertIsNone(d.data_pelo_fecho("2014-05-26", corpo, "3116"))  # o ano fica com a ficha
+        self.assertIsNone(d.data_pelo_fecho("2013-06-28", corpo.replace("26 de maio de 2013.\n", "28 de junho de 2013.\n"), "3116"))
+        self.assertIsNone(d.data_pelo_fecho("2013-06-28", corpo + "\nCuiabá, 28 de junho de 2013.\n", "3116"))
+        arquivo = f'---\ntitulo: "Resolução nº 3116/2013"\nnumero: "3116"\ndata: 2013-06-28\n---\n# Resolução nº 3116/2013\n\n{corpo}'
+        self.assertIn("\ndata: 2013-05-26\ndata_da_ficha: 2013-06-28\n", d.arquivo_corrigido(arquivo, d.data_pelo_fecho))
+
+    def test_a_data_nova_cabe_entre_as_vizinhas(self):
+        serie = {111: [{"1998-01-12"}], 112: [{"1998-01-12", "1998-04-12"}], 126: [{"1998-07-30"}], 127: [{"1998-08-03", "1998-01-03"}], 128: [{"1998-09-25"}]}
+        self.assertFalse(d.cabe_na_sequencia(127, "1998-08-03", "1998-01-03", serie))
+        self.assertTrue(d.cabe_na_sequencia(127, "1998-08-03", "1998-08-13", serie))
+        self.assertTrue(d.cabe_na_sequencia(5, "1998-08-03", "1998-01-03", serie))
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,9 +1,10 @@
 ---
-titulo: "Resolução nº 1.047, de 05 de setembro de 2026"
+titulo: "Resolução nº 1.047, de 04 de setembro de 2026"
 tipo: "Resolução"
 tipo_na_fonte: "Resolução"
 numero: "1047"
-data: "2026-09-05"
+data: "2026-09-04"
+data_da_ficha: "2026-09-05"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "0c40bd345d6aa214d5bf9888a891c0e6c699bb95a3a2a1cc226cff58fbca96ef"
 baixado_em: "2026-10-30"
 ---
 
-# Resolução nº 1.047, de 05 de setembro de 2026
+# Resolução nº 1.047, de 04 de setembro de 2026
 
 RESOLUÇÃO Nº 1.047, DE 4 DE SETEMBRO DE 2026
 

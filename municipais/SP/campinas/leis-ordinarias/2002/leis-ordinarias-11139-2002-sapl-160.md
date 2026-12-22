@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 11.139, de 14 de janeiro de 2002"
+titulo: "Lei nº 11.139, de 14 de fevereiro de 2002"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "11139"
-data: "2002-01-14"
+data: "2002-02-14"
+data_da_ficha: "2002-01-14"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "16b28d05bc2bd477b563eada51990a892a7a557dace7b90517f434bb00125177"
 baixado_em: "2026-10-22"
 ---
 
-# Lei nº 11.139, de 14 de janeiro de 2002
+# Lei nº 11.139, de 14 de fevereiro de 2002
 
 Publicada no Diário Oficial do Município de Campinas em 15/02/2002
 

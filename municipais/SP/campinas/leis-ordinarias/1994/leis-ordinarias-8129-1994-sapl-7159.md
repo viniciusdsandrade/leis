@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 8.129, de 09 de dezembro de 1994"
+titulo: "Lei nº 8.129, de 12 de dezembro de 1994"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "8129"
-data: "1994-12-09"
+data: "1994-12-12"
+data_da_ficha: "1994-12-09"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "0aea20e9cfe995d7e8fbe256aff75806f268d92cf58a7b6400bceaea04ae08d6"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 8.129, de 09 de dezembro de 1994
+# Lei nº 8.129, de 12 de dezembro de 1994
 
 VER DECRETO Nº 11.992 ALTERADO PELA LEI Nº 8.715
 

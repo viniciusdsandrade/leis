@@ -1,9 +1,10 @@
 ---
-titulo: "Lei ordinária nº 6.203, de 09 de outubro de 2025"
+titulo: "Lei ordinária nº 6.203, de 10 de outubro de 2025"
 uf: "RO"
 tipo: "Lei Ordinária"
 numero: "6203"
-data: 2025-10-09
+data: 2025-10-10
+data_da_ficha: 2025-10-09
 ementa: "Altera e acresce dispositivos à Lei nº 6.084, de 21 de julho de 2025."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E nº 192"
@@ -11,7 +12,7 @@ fonte: "https://sapl.al.ro.leg.br/norma/13127"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2025/13127/l6203.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei ordinária nº 6.203, de 09 de outubro de 2025
+# Lei ordinária nº 6.203, de 10 de outubro de 2025
 
 Diário Oficial do Estado de Rondônia nº 193 Disponibilização: 10/10/2025 Publicação: 10/10/2025
 

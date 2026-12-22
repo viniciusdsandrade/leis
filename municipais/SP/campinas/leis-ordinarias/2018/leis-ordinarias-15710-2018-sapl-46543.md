@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 15.710, de 28 de dezembro de 2018"
+titulo: "Lei nº 15.710, de 27 de dezembro de 2018"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "15710"
-data: "2018-12-28"
+data: "2018-12-27"
+data_da_ficha: "2018-12-28"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "e0f8ed78921317289563ae840a79dc1873aaaf0ec48dbc6e20731b9bd4751a7c"
 baixado_em: "2026-10-21"
 ---
 
-# Lei nº 15.710, de 28 de dezembro de 2018
+# Lei nº 15.710, de 27 de dezembro de 2018
 
 LEI Nº 15.710 DE 27 DE DEZEMBRO DE 2018
 

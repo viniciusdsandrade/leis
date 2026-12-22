@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 4.960, de 06 de dezembro de 1979"
+titulo: "Lei nº 4.960, de 07 de dezembro de 1979"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "4960"
-data: "1979-12-06"
+data: "1979-12-07"
+data_da_ficha: "1979-12-06"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "2e65ef2292a6410fc7a56c7768eafd0a77adcaf1ec631adf419d2b0ac19bceb2"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 4.960, de 06 de dezembro de 1979
+# Lei nº 4.960, de 07 de dezembro de 1979
 
 LEI Nº 4960 DE 07 DE DEZEMBRO DE 1979
 

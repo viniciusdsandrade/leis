@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 929, de 27 de maio de 1953"
+titulo: "Lei nº 929, de 28 de maio de 1953"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "929"
-data: "1953-05-27"
+data: "1953-05-28"
+data_da_ficha: "1953-05-27"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "50e36d5993d3d9f573333999deb973fb4017398650532e74568c9903dd6436a7"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 929, de 27 de maio de 1953
+# Lei nº 929, de 28 de maio de 1953
 
 LEI N. 929, DE 28 DE MAIO DE 1953 AUTORIZA A PERMUTA DE TERRENO COM ALBANO BERNARDAS GOUVEIA
 

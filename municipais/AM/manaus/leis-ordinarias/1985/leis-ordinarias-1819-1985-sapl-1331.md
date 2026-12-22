@@ -1,9 +1,10 @@
 ---
-titulo: "Lei Ordinária nº 1.819, de 18 de dezembro de 1985"
+titulo: "Lei Ordinária nº 1.819, de 23 de dezembro de 1985"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei Ordinária"
 numero: "1819"
-data: "1985-12-18"
+data: "1985-12-23"
+data_da_ficha: "1985-12-18"
 ementa: "REAJUSTA vencimentos, salários, proventos, funções gratificadas e representações dos servidores da Câmara Municipal de Manaus."
 municipio: "Manaus"
 uf: "AM"
@@ -17,7 +18,7 @@ baixado_em: "2026-12-22"
 observacao_data: "Data da ficha do SAPL, que cabe na sequência das leis; a epígrafe e o fecho trazem 23/12/1985."
 ---
 
-# Lei Ordinária nº 1.819, de 18 de dezembro de 1985
+# Lei Ordinária nº 1.819, de 23 de dezembro de 1985
 
 (\*)LEI N. 1819, DE 23 DE DEZEMBRO DE 1985 (D.O.E. 30.12.1985 – N. 25.901, ANO XCII)
 

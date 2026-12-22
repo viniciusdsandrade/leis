@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 4.944, de 21 de outubro de 1979"
+titulo: "Lei nº 4.944, de 31 de outubro de 1979"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "4944"
-data: "1979-10-21"
+data: "1979-10-31"
+data_da_ficha: "1979-10-21"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "bb8d81d7b2a569b7569f5e092a18fc4e0c718e24276342106f8d26dc9ed9df5e"
 baixado_em: "2026-10-30"
 ---
 
-# Lei nº 4.944, de 21 de outubro de 1979
+# Lei nº 4.944, de 31 de outubro de 1979
 
 LEI Nº 4944 DE 31 DE OUTUBRO DE 1979
 

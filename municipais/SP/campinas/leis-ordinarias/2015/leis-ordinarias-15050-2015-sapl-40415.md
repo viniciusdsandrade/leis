@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 15.050, de 26 de agosto de 2015"
+titulo: "Lei nº 15.050, de 27 de agosto de 2015"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "15050"
-data: "2015-08-26"
+data: "2015-08-27"
+data_da_ficha: "2015-08-26"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "df17755aef3a8a5684d2d851350b67d9cfbdaf3eed83b4e1d4af27846ea5102b"
 baixado_em: "2026-10-21"
 ---
 
-# Lei nº 15.050, de 26 de agosto de 2015
+# Lei nº 15.050, de 27 de agosto de 2015
 
 Publicada no Diário Oficial do Município de Campinas em 28/082015
 

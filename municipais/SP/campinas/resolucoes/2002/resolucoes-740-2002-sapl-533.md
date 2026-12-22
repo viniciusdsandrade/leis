@@ -1,9 +1,10 @@
 ---
-titulo: "Resolução nº 740, de 09 de março de 2002"
+titulo: "Resolução nº 740, de 07 de março de 2002"
 tipo: "Resolução"
 tipo_na_fonte: "Resolução"
 numero: "740"
-data: "2002-03-09"
+data: "2002-03-07"
+data_da_ficha: "2002-03-09"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "8faeca05a1c5ead5e5ed72cc77ee0a126aa8db5d0c8fdabc754e88ca4b6e104e"
 baixado_em: "2026-10-30"
 ---
 
-# Resolução nº 740, de 09 de março de 2002
+# Resolução nº 740, de 07 de março de 2002
 
 Publicada no Diário Oficial do Município de Campinas em 09/03/2002
 

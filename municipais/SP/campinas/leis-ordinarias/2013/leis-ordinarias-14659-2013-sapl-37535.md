@@ -1,9 +1,10 @@
 ---
-titulo: "Lei nº 14.659, de 17 de julho de 2013"
+titulo: "Lei nº 14.659, de 18 de julho de 2013"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "14659"
-data: "2013-07-17"
+data: "2013-07-18"
+data_da_ficha: "2013-07-17"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
@@ -15,7 +16,7 @@ sha256_texto: "8f171c1b227eecbe6f0b01eff3e1c4315cacf6cdf5a39e7ab26eb7117da13c09"
 baixado_em: "2026-10-21"
 ---
 
-# Lei nº 14.659, de 17 de julho de 2013
+# Lei nº 14.659, de 18 de julho de 2013
 
 Publicada no Diário Oficial do Município de Campinas em 19/07/2013
 
