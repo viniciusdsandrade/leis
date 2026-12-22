@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar"
 numero: "30"
 data: "2002-12-27"
+ementa: "INTRODUZ MODIFICAÇÕES A ITENS DO ART. 39, REVOGA O § 7º, DO ART. 23 E ALTERA O § 2º DO ART. 237, TODOS DA LEI COMPLEMENTAR Nº 02/91, INSERE MODALIDADES DE PAGAMENTO PARA CRÉDITOS TRIBUTÁRIOS, ALTERA OS COEFICIENTES UTILIZADOS NA FÓRMULA DE APURAÇÃO DA TAXA DE COLETA DE RESÍDUOS CONSTANTES DO ANEXO II. - ( LEI REVOGADA ATRAVÉS DA LEI COMPLEMENTAR Nº 053, DE 23 DE DEZEMBRO DE 2008)"
 municipio: "João Pessoa"
 uf: "PB"
 codigo_ibge: "2507507"
@@ -12,7 +13,9 @@ fonte: "https://sapl.joaopessoa.pb.leg.br/norma/1067"
 fonte_texto: "https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/2002/1067/1067_texto_integral.pdf"
 sha256_fonte: "76b04963144b72c69640397e154db760e874f54ceda71bfe1de28ff51c9420f7"
 sha256_texto: "f229c6b9bc4d08bac537cc850b9757def6768622f89e2f81623b66c6f6e67875"
-baixado_em: "2026-12-07"
+baixado_em: "2026-12-22"
+situacao: "Revogada através da Lei Complementar nº 053, de 23 de dezembro de 2008"
+revogada: true
 ---
 
 # Lei Complementar nº 30, de 27 de dezembro de 2002

@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar"
 numero: "11"
 data: "1997-01-13"
+ementa: "DISPÕE SOBRE A ESTRUTURA ORGANIZACIONAL BÁSICA DO PODER EXECUTIVO"
 municipio: "João Pessoa"
 uf: "PB"
 codigo_ibge: "2507507"
@@ -12,7 +13,7 @@ fonte: "https://sapl.joaopessoa.pb.leg.br/norma/13066"
 fonte_texto: "https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/1997/13066/13066_texto_integral.pdf"
 sha256_fonte: "f5bc789134d508eeaf93196a453475d06b589fb85120c8aaf4d2a17aa41fcf5c"
 sha256_texto: "d49c3d10d27158b5fe4a7fee34703652c292e33078276b3e4cd8d038b549cbb2"
-baixado_em: "2026-12-07"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar nº 11, de 13 de janeiro de 1997

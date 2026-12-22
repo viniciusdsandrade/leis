@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar"
 numero: "8"
 data: "1995-12-28"
+ementa: "CÓDIGO TRIBUTÁRIO E DE RENDAS DO MUNICÍPIO DE JOÃO PESSOA -REVOGA DISPOSITIVOS E DÁ NOVA REDAÇÃO AOS ARTIGOS 18, 24 E 54."
 municipio: "João Pessoa"
 uf: "PB"
 codigo_ibge: "2507507"
@@ -12,7 +13,7 @@ fonte: "https://sapl.joaopessoa.pb.leg.br/norma/13064"
 fonte_texto: "https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/1995/13064/13064_texto_integral.pdf"
 sha256_fonte: "1bb0ac0ef75801ba3d6d08d12aba11236ee4727b704a0e0cf3595de9a75c65dd"
 sha256_texto: "456d570e0ac6cd9f627b0d6c0c20b5d40381bdb24b974b193b16fb82d2266af1"
-baixado_em: "2026-12-07"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar nº 8, de 28 de dezembro de 1995

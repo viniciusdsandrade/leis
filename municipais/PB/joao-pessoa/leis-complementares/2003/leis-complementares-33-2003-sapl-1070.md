@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar"
 numero: "33"
 data: "2003-12-30"
+ementa: "ALTERA DISPOSITIVOS DA LEI COMPLEMENTAR Nº 02, DE 17 DE DEZEMBRO DE 1991 (CÓDIGO TRIBUTÁRIO MUNICIPAL) - ISENÇÃO DE IPTU A HABITAÇÃO DESTINADA A MORADA DE MENOR ADOTADO-ART. 113, INCISO XI"
 municipio: "João Pessoa"
 uf: "PB"
 codigo_ibge: "2507507"
@@ -12,7 +13,7 @@ fonte: "https://sapl.joaopessoa.pb.leg.br/norma/1070"
 fonte_texto: "https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/2003/1070/1070_texto_integral.pdf"
 sha256_fonte: "00e8f326e49ac5fd8fdb7fb77072b8f5ff149b0f3a9f32de921ed7d6fdce9f0c"
 sha256_texto: "c17c012b3b163ddde3f81b708ba9d9f0e41eee732aa3a92bb5a7e0649bb06c6b"
-baixado_em: "2026-12-07"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar nº 33, de 30 de dezembro de 2003

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Leva para o cabeçalho a nota de revogação que a fonte escreveu no alto do texto.
+"""Leva para o cabeçalho a nota de revogação que a fonte escreveu no alto do texto ou no fim da ementa.
 
 O portal da Casa Civil do Paraná, a Assembleia de Mato Grosso, a Câmara de Campinas e outras fontes não têm um campo com a situação da norma, e
 escrevem no texto, antes do primeiro artigo: "(Revogado pelo Decreto 3438 de 15/09/2023)". Sem o campo no cabeçalho, o site e a busca não sabem
@@ -67,13 +67,27 @@ def situacao_da_nota(corpo, hoje):
         ano += 0 if ano > 99 else 1900 if ano > 30 else 2000
         if f"{ano:04d}-{mes:02d}-{dia:02d}" > hoje:
             return None
-    m = re.search(r"(?i)revogad|declarad", frase)
-    frase = frase[m.start():]
+    return _frase(frase[re.search(r"(?i)revogad|declarad", frase).start():])
+
+
+def _frase(frase):
     if frase.isupper() or re.match(r"[A-Z]{4}", frase):
         frase = frase.lower()
         frase = re.sub(r"\b(lei|leis|decreto|resolução|portaria|complementar|legislativo)\b", lambda x: x[1].capitalize(), frase)
+        frase = re.sub(r"\b(?:adin?|adpf)\b", lambda x: x[0].upper(), frase)
     frase = frase[:1].upper() + frase[1:]
     return re.sub(r"^(Revogad|Declarad)", lambda x: "Parcialmente " + x[1].lower(), frase) if RESSALVA.search(frase) else frase
+
+
+# "… - ( LEI REVOGADA ATRAVÉS DA LEI COMPLEMENTAR Nº 053, DE 23 DE DEZEMBRO DE 2008)", no fim da ementa. O parêntese logo depois do número de uma
+# lei fala dela, e não da norma: "Altera a Lei nº 5/1990 (revogada pela Lei nº 6/1991)"
+NOTA_DA_EMENTA = re.compile(r"(?:^\(|(?<!\d)(?<!\d )\(|[-–] ?\(?) ?(?:(?:esta )?(?:lei|norma|decreto|resolução) )?((?:revogad[ao]|declarad[ao] inconstitucional)\b"
+                            r"(?:,? (?:pel[ao]|atrav[ée]s d[aeo]|em|- adin?) ?[^()]*)?)\)?\.?$", re.I)
+
+
+def situacao_da_ementa(ementa):
+    m = NOTA_DA_EMENTA.search(" ".join(ementa.split()))
+    return m and _frase(m[1].rstrip(" .,;"))
 
 
 # As palavras da própria fonte para a norma que perdeu o vigor sem que o cabeçalho o diga em `revogada`
@@ -105,6 +119,8 @@ def com_a_situacao(texto):
         return None
     coletado = re.search(r'(?m)^baixado_em: "?(\d{4}-\d{2}-\d{2})', cabecalho)
     situacao = situacao_da_nota(re.sub(r"\A\n---\n+(?:# [^\n]*\n)?", "", resto), coletado[1] if coletado else "9999-12-31")
+    ementa = re.search(r'(?m)^ementa: "?(.*?)"?$', cabecalho)
+    situacao = situacao or ementa and situacao_da_ementa(ementa[1])
     if not situacao:
         return None
     linhas = [x for x in cabecalho.split("\n") if not re.match(r"(?:situacao|revogada):", x)]

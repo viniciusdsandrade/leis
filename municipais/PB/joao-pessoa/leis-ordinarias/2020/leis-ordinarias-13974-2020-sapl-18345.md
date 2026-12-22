@@ -1,0 +1,124 @@
+---
+titulo: "Lei nº 13.974, de 22 de junho de 2020"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei"
+numero: "13974"
+data: "2020-06-22"
+ementa: "AUTORIZA ABERTURA DE CRÉDITO ESPECIAL NA SECRETARIA DE DESENVOLVIMENTO SOCIAL E NA SECRETARIA MUNICIPAL DE PROTEÇÃO E DEFESA DO CONSUMIDOR (1,3 MILHÃO)."
+municipio: "João Pessoa"
+uf: "PB"
+codigo_ibge: "2507507"
+versao_texto: "texto integral anexado no SAPL municipal; LEI Nº 13.974 DE 22 DE JUNHO DE 2020."
+fonte: "https://sapl.joaopessoa.pb.leg.br/norma/18345"
+fonte_texto: "https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/2020/18345/lei_no_13.974-2020.pdf"
+sha256_fonte: "a026e55422e1cd5dd236ce99ded61416fbc91178072cbe0250aa02ddadf186a6"
+sha256_texto: "e5aca2ae1edd0e62a533ee062538f72a5cf0202a007f1872904028fec1e1cda2"
+baixado_em: "2026-12-22"
+---
+
+# Lei nº 13.974, de 22 de junho de 2020
+
+> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+
+LEI ORDINÁRIA N° 13.974, 22 DE JUNHO DE 2020.
+
+AUTORIZA ABERTURA DE CRÉDITO ESPECIAL NA SECRETARIA MUNICIPAL DE DESENVOLVIMENTO SOCIAL E NA SECRETARIA MUNICIPAL DE PROTEÇÃO E DEFESA DO CONSUMIDOR
+
+O PREFEITO DO MUNICÍPIO DE JOÃO PESSOA, ESTADO DA PARAÍBA, FAÇO SABER QUE O PODER LEGISLATIVO DECRETA E EU SANCIONO A SEGUINTE LEI:
+
+**Art. 1°** Fica o Poder Executivo Municipal autorizado a abrir Crédito Especial para inclusão de novas Naturezas da Despesa (dotações orçamentárias) em Ações de Governo já existentes na Estrutura Orçamentária da Secretaria Municipal de Desenvolvimento Social e na da Secretaria Municipal de Proteção e Defesa do Consumidor no valor global de R$ 1.308.000,00 (um milhão, trezentos e oito mil reais), na forma abaixo discriminada:
+
+14.000 - SECRETARIA MUNICIPAL DE DESENVOLVIMENTO SOCIAL 14.302 - FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL
+
+R$
+
+04.122.5001.2849 - ENCARGOS PREVIDENCIARIOS INSS
+
+3.1.90.13 - 1311 - OBRIGAÇÕES PATRONAIS 640.000,00 08.243.5585 - 4124 - PROTEÇÃO SOCIAL ESPECIAL DE MEDIA E DE ALTA
+
+COMPLEXIDADE (PFMC, PTMC, ACOLHIMENTO INSTITUCIONAL E FAMILIA ACOLHEDORA)
+
+3.3.90.14 - 1311 - DIÁRIAS CIVIL 10.000,00 3.3.90.33 - 1311 - PASSAGENS E DESPESAS COM LOCOMOÇÃO 230.000,00
+
+08.244.5570.2937 - ÍNDICE DE GESTÃO DESCENTRALIZADA PARA
+
+MUNICÍPIOS / IGD-SUAS E ÍNDICE DE GESTÃO DESCENTRALIZADA DO PROGRAMA BOLSA FAMÍLIA / IGD-PBF
+
+3.3.90.14 - 1311 - DIÁRIAS CIVIL 10.000,00 3.3.90.33 - 1311 - PASSAGENS E DESPESAS COM LOCOMOÇÃO 95.000,00
+
+08.244.5570.4369 - PROGRAMA NACIONAL DE PROMOÇÃO DO ACESSO
+
+AO MUNDO DO TRABALHO - ACESSUAS/TRABALHO
+
+| 3.3.90.04 - 1311 - CONTRATAÇÃO POR TEMPO DETERMINADO | 80.000,00 |
+|---|---|
+| 3.3.90.33 - 1311 - PASSAGENS E DESPESAS COM LOCOMOÇÃO | 10.000,00 |
+| 08.244.5570.4370 - PISO BÁSICO FIXO I - PROTEÇÃO SOCIAL BÁSICA E SCFV |  |
+| 3.3.90.30 - 1312 - MATERIAL DE CONSUMO | 23.000,00 |
+| 3.3.90.14 - 1311 - DIÁRIAS CIVIL | 10.000,00 |
+| 3.3.90.33 - 1311- PASSAGENS E DESPESAS COM LOCOMOÇÃO | 160.000,00 |
+
+31.000 - SECRETARIA MUNICIPAL DE PROTEÇÃO E DEFESA
+
+DO CONSUMIDOR
+
+31.301 - FUNDO MUNICIPAL DE DEFESA DOS DIREITOS
+
+DIFUSOS DO CONSUMIDOR
+
+14.422.5030.2093 - CUMPRIR O CODIGO DO CONSUMIDOR
+
+| 3.3.90.49 - 1090 - AUXÍLIO TRANSPORTE |  | 40.000,00 |
+|---|---|---|
+| TOTAL | ...... | 1.308.000,00 |
+
+**Art. 2°** Os recursos necessários à abertura do Crédito Especial de que trata o artigo anterior correrão por conta da anulação de dotações orçamentárias, de acordo com o artigo 43, § 1°, inciso III, da Lei Federal n° 4.320/64, conforme discriminação a seguir:
+
+14.000 - SECRETARIA MUNICIPAL DE DESENVOLVIMENTO SOCIAL 14.302 - FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL
+
+RS
+
+08.243.5585 - 4124 - PROTEÇÃO SOCIAL ESPECIAL DE MEDIA E DE ALTA
+
+COMPLEXIDADE (PFMC, PTMC, ACOLHIMENTO INSTITUCIONAL E FAMILIA ACOLHEDORA) 3.3.90.30 - 1312- MATERIAL DE CONSUMO 23.000,00 3.3.90.39 - 1311- OUTROS SERVIÇOS DE TERCEIROS - 240.000,00
+
+PESSOA JURÍDICA
+
+08.244.5570.4370 - PISO BÁSICO FIXO I - PROTEÇÃO SOCIAL BÁSICA E
+
+SCFV
+
+3.1.90.04 - 1311 - CONTRATAÇÃO POR TEMPO DETERMINADO 80.000,00 3.3.90.39 - 1311- OUTROS SERVIÇOS DE TERCEIROS - 285.000,00
+
+PESSOA JURÍDICA
+
+28.845.5154.7060 - DESPESAS COM CONTRIBUIÇÕES, AUXÍLIO E/OU
+
+SUBVENÇÕES SOCIAIS
+
+3.3.50.43 - 1311 - SUBVENÇÕES SOCIAS 640.000,00
+
+31.000 - SECRETARIA MUNICIPAL DE PROTEÇÃO E DEFESA
+
+DO CONSUMIDO 31.301 - FUNDO MUNICIPAL DE DEFESA DOS DIREITOS
+
+DIFUSOS DO CONSUMIDOR
+
+14.422.5030.2093 - CUMPRIR O CODIGO DO CONSUMIDOR
+
+3.3.90.33 - 1090- PASSAGENS E DESPESAS COM LOCOMOÇÃO 40.000,00
+
+**Art. 3°** As novas Naturezas das Despesas (dotações orçamentárias) em Ações de Governo já existentes, referenciada no artigo 1°, serão alocadas na programação constante do Plano Plurianual e da Lei Orçamentária Anual, relativa ao exercício financeiro de 2020.
+
+**Art. 4°** Esta Lei entra em vigor na data de sua publicação.
+
+**Art. 5º** Revogam-se as disposições em contrário.
+
+PAÇO DO GABINETE DA PREFEITURA MUNICIPAL DE JOÃO PESSOA-PB, em 22 de junho de 2020.
+
+PREFEITO
+
+Autoria: Executivo Municipal
+
+PUBLICADO NO SEMANARIC OFICIAL N.° ED. ESPECAL de = a 26 de. 0,6 de 2020
+

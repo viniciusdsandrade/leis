@@ -1,0 +1,166 @@
+---
+titulo: "Lei nº 14.322, de 07 de dezembro de 2021"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei"
+numero: "14322"
+data: "2021-12-07"
+ementa: "AUTORIZA A REALOCAÇÃO DE DOTAÇÕES ORÇAMENTÁRIAS NA SECRETARIA MUNICIPAL DE SAÚDE ATRAVÉS DOS INSTRUMENTOS DA TRANSPOSIÇÃO E DA TRANSFERÊNCIA DE RECURSOS DE UMA CATEGORIA DE PROGRAMAÇÃO PARA OUTRA NO VIGENTE ORÇAMENTO, EM OBSERVÂNCIA AO INCISO VI, DO ARTIGO 167, DA CONSTITUIÇÃO FEDERAL , E DÁ OUTRAS PROVIDÊNCIAS. (71,4 MI)"
+municipio: "João Pessoa"
+uf: "PB"
+codigo_ibge: "2507507"
+versao_texto: "texto integral anexado no SAPL municipal; "
+fonte: "https://sapl.joaopessoa.pb.leg.br/norma/18717"
+fonte_texto: "https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/2021/18717/lei_no_14.322_de_07-12-2021.pdf"
+sha256_fonte: "5267b58178dc0fa59d76bf5ffad59944cd9f185cbfef5ca0d5ba163dfcb5eef1"
+sha256_texto: "65dfbeaed946b2d30468e665ed10de1b07bd2a6ff4bf6697737cd47d27977e7b"
+baixado_em: "2026-12-22"
+---
+
+# Lei nº 14.322, de 07 de dezembro de 2021
+
+> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+
+LEI ORDINÁRIA N° 14.322, DE 07 DE DEZEMBRO DE 2021.
+
+AUTORIZA A REALOCAÇÃO DE DOTAÇÕES ORÇAMENTÁRIAS NA SECRETARIA MUNICIPAL DE SAÚDE/FUNDO MUNICIPAL DE SAÚDE ATRAVÉS DOS INSTRUMENTOS DA TRANSPOSIÇÃO E DA TRANSFERÊNCIA DE RECURSOS DE UMA CATEGORIA DE PROGRAMAÇÃO PARA OUTRA NO VIGENTE ORÇAMENTO, EM OBSERVÂNCIA AO INCISO VI, DO ARTIGO 167, DA CONSTITUIÇÃO FEDERAL, E DÁ OUTRAS PROVIDÊNCIAS..
+
+O PREFEITO DO MUNICÍPIO DE JOÃO PESSOA, ESTADO DA PARAÍBA, FAÇO SABER QUE A CÂMARA MUNICIPAL APROVOU E EU SANCIONO A SEGUINTE LEI:
+
+**Art. 1°** Fica o Poder Executivo Municipal autorizado a Realocar Dotações Orçamentárias na Secretaria Municipal de Saúde/Fundo Municipal de Saúde através dos Instrumentos da Transposição e da Transferência de Recursos de uma Categoria de Programação para Outra no valor global de R$ 71.466.625,00 (setenta e um milhões, quatrocentos e sessenta e seis mil e seiscentos e vinte e cinco reais), exclusivamente para atender às insuficiências registradas nas dotações orçamentárias relativas aos Grupos de Natureza da Despesa:
+
+1 - PESSOAL E ENCARGOS SOCIAIS;
+
+3 - OUTRAS DESPESAS CORRENTES.
+
+**Parágrafo único** - A Secretaria Municipal de Saúde/Fundo Municipal de Saúde que será objeto da Realocação de Dotações Orçamentárias de que trata o caput, está especificado nos Anexos I - para os Acréscimos e o Anexo II - para as Reduções de que trata esta Lei.
+
+**Art. 2°** A Realocação de Dotações Orçamentárias ocorrerá nas Classificações Funcionais e Programas integrantes da Secretaria Municipal/Fundo Municipal de Saúde na estrita obediência aos limites e às condições fixadas no artigo 1° desta Lei.
+
+**Art. 3°** O Decreto de Realocação de Dotações Orçamentárias Autorizado por esta Lei, explicitara as Classificações Institucionais e Funcionais, bem como as Dotações Orçamentárias a serem estornadas e os Programas e as Despesas para as quais serão transpostos e transferidos os valores daquelas dotações.
+
+**Art. 4°** Esta Lei entra em vigor na data de sua publicação.
+
+**Art. 5°** Revogam-se as disposições em contrário.
+
+PAÇO DO GABINETE DA PREFEITURA MUNICIPAL DE JOÃO PESSOA, Estado da Paraíba, em 07 de dezembro de 2021.
+
+LEOPOLDO DE ARA O BEZERRA CAVALCANTI
+
+PREFEITO EM EXERCÍCIO
+
+Autoria: Executivo Municipal
+
+PUPLICADO NO SEMANAIS
+
+OFICIAL Especial 2- 08 12 0 2021 Orleide Maria de Oliveira Lins •ciete de Unidade de Atos Ofciais - SEGGOVJP VS:639052
+
+| PREFEITURA MUNICIPAL DE JOÃO PESSOA |  | Relatório Ato Normativo - Projeto de Lei |
+|---|---|---|
+|  | Anexo l |  |
+|  | Acréscimo | Ano Base: 2021 |
+| Órgão / UO | DESCRIÇÃO | VALOR (R$1,00) |
+| Classificação Funcional |  |  |
+| 13000 | SECRETARIA MUNICIPAL DE SAUDE |  |
+| 13301 | 13301-FUNDO MUNICIPAL DE SAÚDE |  |
+| 10.122.5280.462403 | ENCARGOS COM A PREVIDÊNCIA SOCIAL DA ÁREA DE SAÚDE | 9.500.000,00 |
+|  | - IPM E INSS - FMS |  |
+| 10.122.5001.462602 | ENCARGOS COM PESSOAL ATIVO DA SAÚDE - FMS | 21.295.000,00 |
+| 10.302.5414.462871 | MAC - REDE CONVENIADA/CONTRATADA/SUPLEMENTAR- | 105.325,00 |
+|  | MANTER E IMPLEMENTAR A REDE SUPLEMENTAR DE |  |
+| 10.301.5005.464275 | AB - ACS - MANTER E IMPLEMENTAR AS AÇÕES DOS AGENTES | 1.500.000,00 |
+|  | COMUNITÁRIOS DE SAÚDE |  |
+| 10.302.5005.464278 | MAC - SAMU - MANTER E IMPLEMENTAR AS AÇÕES DO | 1.131.000,00 |
+|  | SERVIÇO MÓVEL DE ATENDIMENTO ÀS URGÊNCIAS - |  |
+| 10.301.5005.464497 | AB - PISO DA ATENÇÃO BÁSICA EM SAÚDE - MANTER E | 15.843.500,00 |
+|  | IMPLEMENTAR AS AÇÕES DA ATENÇÃO BÁSICA EM |  |
+| 10.302.5005.464499 | MAC - AÇÕES DE MÉDIA E ALTA COMPLEXIDADE - MANTER E | 11.041.300,00 |
+|  | IMPLEMENTAR OS SERVIÇOS DE MÉDIA E AL |  |
+| 10.305.5033.464500 | VS - VIGILÂNCIA EM SAÚDE - MANUTENÇÃO E | 1.640.500,00 |
+|  | IMPLEMENTAÇÃO DAS AÇÕES DE VIGILÂNCIA EM SAÚDE EM |  |
+| 10.122.5005.464511 | COVID - MANTER E IMPLEMENTAR AÇÕES RELACIONADAS AO | 9.410.000,00 |
+|  | COMBATE AO COVID - 19 |  |
+| TOTAL GERAL |  | 71.466.625,00 |
+
+Página: 1 de 3 PREFEITURA MUNICIPAL DE JOÃO PESSOA Relatório Ato Normativo - Projeto de Lei
+
+## Anexo lI
+
+|  | Redução | Ano Base: 2021 |
+|---|---|---|
+| Orgão / UO | DESCRIÇÃO | VALOR (R$1,00) |
+| Classificação Funcional |  |  |
+| 13000 | SECRETARIA MUNICIPAL DE SAUDE |  |
+| 13301 | 13301-FUNDO MUNICIPAL DE SAÚDE |  |
+| 10.301.5139.461212 | INV -MELHORIA DAS UNIDADES BÁSICAS DE SAÚDE - | 1.700.000,00 |
+|  | PROGRAMA DE REQUALIFICAÇÃO DE UNIDADES DE SA |  |
+| 10.302.5139.461484 | INV - HOSPITALAR E AMBULATORIAL - CONSTRUÇÃO, | 1.364.000,00 |
+|  | REFORMA, AMPLIAÇÃO E AQUISIÇÃO DE EQUIPAMENT |  |
+| 10.302.5139.461485 | INV - UPA - CONSTRUIR, REFORMAR, AMPLIAR, ADEQUAR E | 30,00 |
+|  | EQUIPAR UNIDADES DE PRONTO ATENDIMENTO |  |
+| 10.302.5139.461491 | INV - SAMU - REFORMAR, AMPLIAR, ADEQUAR E EQUIPAR O | 30,00 |
+|  | SERVIÇO DE ATENDIMENTO MÓVEL ÀS URGÊNC |  |
+| 10.303.5018.461562 | AF - APL - ARRANJO PRODUTIVO LOCAL - CULTIVO DE | 308.000,00 |
+|  | PLANTAS MEDICINAIS E FITOTERÁPICOS - FMS |  |
+| 10.305.5139.461568 | INV - ZOONOSES - REPASSE PARA O FORTALECIMENTO DAS | 10,00 |
+|  | AÇÕES DE VIGILÂNCIA DAS ZOONOSES |  |
+| 10.302.5139.461577 | INV - CONSTRUÇÃO DE CENTRO DE PARTO NORMAL | 20,00 |
+|  | PERI-HOSPITALAR - FMS |  |
+| 10.303.5139.461584 | INV - APL - ARRANJO PRODUTIVO LOCAL - - FMS | 155.200,00 |
+| 10.303.5018.462042 | AF - FARMÁCIA BÁSICA - MANTER E IMPLEMENTAR A | 671.523,00 |
+|  | ASSISTÊNCIA FARMACÊUTICA BÁSICA - FMS |  |
+| 10.305.5033.462064 | VS - PAM - INCENTIVO ÀS AÇÕES DE VIGILÂNCIA, PREVENÇÃO | 677.614,00 |
+|  | E CONTROLE DAS DST/AIDS E HEPATITES |  |
+| 10.128.5082.462126 | REDE ESCOLA - CONSTRUÇÃO DA POLÍTICA DE | 156.150,00 |
+|  | REDE-ESCOLA/FORMAÇÃO DOS PROFISSIONAIS DE SAÚDE |  |
+| CO |  |  |
+| 10.122.5001.462412 | ENCARGOS COM AUXÍLIO TRANSPORTE DA SECRETARIA | 1.113.990,00 |
+|  | MUNICIPAL DE SAÚDE - SMS - FMS |  |
+| 10.122.5001.462602 | ENCARGOS COM PESSOAL ATIVO DA SAÚDE - FMS | 101.000,00 |
+| 10.694.5320.462609 | ENCARGOS DE EXERCÍCIOS ANTERIORES INERENTES AS | 1.300.020,00 |
+|  | AÇÕES DO FUNDO MUNICIPAL DE SAÚDE - FMS |  |
+| 10.846.5335.462635 | EXECUÇÃO DE SENTENÇAS JUDICIAIS DA SAÚDE - FMS | 56.078,00 |
+| 10.304.5397.462792 | VS - VIGILÂNCIA SANITÁRIA - MANUTENÇÃO E | 554.133,00 |
+|  | IMPLEMENTAÇÃO DAS AÇÕES DE VIGILÂNCIA SANITÁRIA E |  |
+| 10.302.5414.462871 | MAC - REDE CONVENIADA/CONTRATADA/SUPLEMENTAR- | 22.934.412,00 |
+|  | MANTER E IMPLEMENTAR A REDE SUPLEMENTAR DE |  |
+| 10.128.5082.464239 | GSUS - CIR/MATA ATLÂNTICA-COMISSÃO INTERGESTORES | 10,00 |
+|  | REGIONAL -EDUCAÇÃO PERMANENTE EM SAUDE - |  |
+| 10.301.5005.464242 | AB - SB - MANTER E IMPLEMENTAR A SAÚDE BUCAL NA | 3.018.463,00 |
+|  | ATENÇÃO BÁSICA |  |
+| 10.302.5414.464244 | FAEC - MAC - MANTER E IMPLEMENTAR AS AÇÕES | 10.321.765,00 |
+|  | ESTRATÉGICAS DE MÉDIA E ALTA COMPLEXIDADE - FMS |  |
+| 10.301.5005.464275 | AB - ACS - MANTER E IMPLEMENTAR AS AÇÕES DOS AGENTES | 2.225.239,00 |
+|  | COMUNITÁRIOS DE SAÚDE |  |
+| 10.302.5005.464278 | MAC - SAMU - MANTER E IMPLEMENTAR AS AÇÕES DO | 926.698,00 |
+|  | SERVIÇO MÓVEL DE ATENDIMENTO ÀS URGÊNCIAS - |  |
+| 10.306.5005.464433 | GSUS - FAN - MANTER E IMPLEMENTAR AS AÇÕES DO FUNDO | 10.000,00 |
+|  | DE ALIMENTAÇÃO E NUTRIÇÃO EM JOÃO PESS |  |
+| 10.128.5082.464445 | GSUS - PRÓ-SAÚDE - FORMAÇÃO PROFISSIONAL EM SAÚDE - | 10,00 |
+|  | GESTÃO DE EDUCAÇÃO EM SAÚDE NO MUNICIP |  |
+| 10.301.5005.464497 | AB - PISO DA ATENÇÃO BÁSICA EM SAÚDE - MANTER E | 2.315.749,00 |
+|  | IMPLEMENTAR AS AÇÕES DA ATENÇÃO BÁSICA EM |  |
+| 10.302.5005.464498 | MAC - REDE HOSPITALAR - MANTER E IMPLEMENTAR OS | 4.943.473,00 |
+|  | SERVIÇOS DE MÉDIA E ALTA COMPLEXIDADE - FM |  |
+| 10.302.5005.464499 | MAC - AÇÕES DE MÉDIA E ALTA COMPLEXIDADE - MANTER E | 3.871.541,00 |
+|  | IMPLEMENTAR OS SERVIÇOS DE MÉDIA E AL |  |
+| 10.305.5033.464500 | VS - VIGILÂNCIA EM SAÚDE - MANUTENÇÃO E | 3.642.071,00 |
+|  | IMPLEMENTAÇÃO DAS AÇÕES DE VIGILÂNCIA EM SAÚDE EM |  |
+| 10.302.5414.464501 | MAC - REGULAÇÃO EM SAÚDE - IMPLANTAÇÃO E/OU | 417.906,00 |
+
+IMPLEMENTAÇÃO DO COMPLEXO REGULADOR MUNICIPAL
+
+Página: 2 de 3
+
+| PREFEITURA MUNICIPAL DE JOÃO PESSOA |  | Relatório Ato Normativo - Projeto de Lei |
+|---|---|---|
+|  | Anexo l |  |
+|  | Redução | Ano Base: 2021 |
+| Órgão / UO | DESCRIÇÃO | VALOR (R$1,00) |
+| Classificação Funcional |  |  |
+| 10.122.5005.464511 | COVID - MANTER E IMPLEMENTAR AÇÕES RELACIONADAS AO | 7.125.464,00 |
+|  | COMBATE AO COVID - 19 |  |
+| 28.846.7001.467005 | ENCARGOS COM INDENIZAÇÕES E RESTITUIÇÕES - FMS | 1.556.026,00 |
+| TOTAL GERAL |  | 71.466.625,00 |
+
+Página: 3 de 3
+

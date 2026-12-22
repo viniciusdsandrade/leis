@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar"
 numero: "35"
 data: "2004-07-07"
+ementa: "CONCEDE INCENTIVOS FISCAIS, EXECUÇÃO E DESENVOLVIMENTO DO PROGRAMA DE ARRENDAMENTO RESIDENCIAL – PAR, NO ÂMBITO DESTE MUNICÍPIO"
 municipio: "João Pessoa"
 uf: "PB"
 codigo_ibge: "2507507"
@@ -12,7 +13,7 @@ fonte: "https://sapl.joaopessoa.pb.leg.br/norma/1072"
 fonte_texto: "https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/2004/1072/1072_texto_integral.pdf"
 sha256_fonte: "d1f1f2bde882ee0459d5b7d4b7e12faabe5d1126a321695f306c5a6216e48475"
 sha256_texto: "63db1c4b7587a178a2ed997d036d43013d3597bb11a193d84d8d3452ac9a3c52"
-baixado_em: "2026-12-07"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar nº 35, de 07 de julho de 2004

@@ -1,0 +1,172 @@
+---
+titulo: "Lei nº 14.287, de 29 de outubro de 2021"
+tipo: "Lei ordinária"
+tipo_na_fonte: "Lei"
+numero: "14287"
+data: "2021-10-29"
+ementa: "AUTORIZA A REALOCAÇÃO DE DOTAÇÕES ORÇAMENTÁRIAS NA SECRETARIA MUNICIPAL DE SAÚDE/FUNDO MUNICIPAL DE SAÚDE ATRAVÉS DOS INSTRUMENTOS DA TRANSPOSIÇÃO E DA TRANSFERÊNCIA DE RECURSOS DE UMA CATEGORIA DE PROGRAMAÇÃO PARA OUTRA NO ORGÃO, NO VIGENTE ORÇAMENTO, EM OBSERVÂNCIA AO INCISO VI, DO ARTIGO 167, DA CONSTITUIÇÃO FEDERAL E DÁ OUTRAS PROVIDÊNCIAS (26 MI)."
+municipio: "João Pessoa"
+uf: "PB"
+codigo_ibge: "2507507"
+versao_texto: "texto integral anexado no SAPL municipal; "
+fonte: "https://sapl.joaopessoa.pb.leg.br/norma/18777"
+fonte_texto: "https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/2021/18777/lei_no_14.287_de_29-10-2021.pdf"
+sha256_fonte: "91b797f0227df0a9d83ee1b5c4a6332167d8a78f23657cf3b063ae3e41373088"
+sha256_texto: "f4b3de7b3fad697915e854e6813280a0b49029bff78341218330213b1415d5f3"
+baixado_em: "2026-12-22"
+---
+
+# Lei nº 14.287, de 29 de outubro de 2021
+
+> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+
+LEI ORDINÁRIA N° 14.287, DE 29 DE OUTUBRO DE 2021.
+
+AUTORIZA A REALOCAÇÃO DE DOTAÇÕES ORÇAMENTARIAS NA SECRETARIA MUNICIPAL DE SAÚDE/FUNDO MUNICIPAL DE SAÚDE ATRAVÉS DOS INSTRUMENTOS DA TRANSPOSIÇÃO E DA TRANSFERÊNCIA DE RECURSOS DE UMA CATEGORIA DE PROGRAMAÇÃO PARA OUTRA NO ÓRGÃO, NO VIGENTE ORÇAMENTO, EM OBSERVÂNCIA AO INCISO VI, DO ARTIGO 167, DA CONSTITUIÇÃO FEDERAL, E DA OUTRASPROVIDÊNCIAS.
+
+O PREFEITO DO MUNICÍPIO DE JOÃO PESSOA, ESTADO DA PARAÍBA, FAÇO SABER QUE A CÂMARA MUNICIPAL APROVOU E EU SANCIONO A SEGUINTE LEI:
+
+**Art. 1°** Fica o Poder Executivo Municipal autorizado a Realocar Dotações Orçamentárias na Secretaria Municipal de Saúde/Fundo Municipal de Saúdeatravés dos Instrumentos da Transposição e da Transferência de Recursos de uma Categoria de Programação para Outra no Orgão no valor global de R$ 26.846.150,00 (vinte e seis milhões, oitocentos e quarenta e seis mil, cento e cinquenta reais), exclusivamente para atender às insuficiências registradas nas dotações orçamentárias relativas aos Grupos de Natureza da Despesa:
+
+1 - PESSOAL E ENCARGOS SOCIAIS;
+
+3 - OUTRAS DESPESAS CORRENTES.
+
+**Parágrafo único.** A Secretaria Municipal de Saúde/Fundo Municipal de Saúde que será objeto da Realocação de Dotações Orçamentárias de que trata o caput, está especificado nos Anexos I - para os Acréscimos e o Anexo II - para as Reduções de que trata esta Lei.
+
+**Art. 2°** A Realocação de Dotações Orçamentárias ocorrerá nas Classificações Funcionais e Programas integrantes da Secretaria Municipal/Fundo Municipal de Saúde na estrita obediência aos limites e às condições fixadas no artigo 1° desta Lei.
+
+**Art. 3°** O Decreto de Realocação de Dotações Orçamentárias Autorizado por esta Lei, explicitará as Classificações Institucionais e Funcionais, bem como as Dotações Orçamentárias a serem estornadas e os Programas e as Despesas para as quais serão/ transpostos e/ou transferidos, os valores daquelas dotações.
+
+**Art. 4°** Esta Lei entra em vigor na data de sua publicação.
+
+**Art. 5°** Revogam-se as disposições em contrário.
+
+PAÇO DO GABINETE DA PREFEITURA MUNICIPAL DE JOÃO PESSOA, Estado da Paraíba, em 29 de outubro de 2021.
+
+CÍCERO DE LUCENA FILHO
+
+PREFEITO
+
+Autoria:Executivo Municipal
+
+PUBLICADO NOSEMAN
+
+TAN Especia.
+
+\_ 29 10 0 2021
+
+сит.
+
+Orieide Maria de Oliveira Lins
+
+Chefe da Unidade de Atos Oficiais - SEGGOVJP
+
+V8.: 61,915-2
+
+## Anexo l
+
+|  | Acréscimo | Ano Base: 2021 |
+|---|---|---|
+| Orgão/VO | DESCRIÇÃO | VALOR (R$1,00) |
+| Classificação Funcional |  |  |
+| 13000 | SECRETARIA MUNICIPAL DE SAUDE |  |
+| 13301 | 13301-FUNDO MUNICIPAL DE SAÚDE |  |
+| 10.302.5414.462871 | MAC - REDE CONVENIADA/CONTRATADA SUPLEMENTAR- | 11.938.450,00 |
+|  | MANTER E IMPLEMENTAR A REDE SUPLEMENTAR DE |  |
+| 10.302.5414.464244 | FAEC - MAC - MANTER E IMPLEMENTAR AS AÇÕES | 2.223.117,00 |
+|  | ESTRATÉGICAS DE MÉDIA E ALTA COMPLEXIDADE - FMS |  |
+| 10.302.5005.464498 | MAC - REDE HOSPITALAR - MANTER E IMPLEMENTAR OS | 996.840,00 |
+|  | SERVIÇOS DE MÉDIA E ALTA COMPLEXIDADE - FM |  |
+| 10.302.5005.464499 | MAC - AÇÕES DE MÉDIA E ALTA COMPLEXIDADE - MANTER E | 11.687.743,00 |
+|  | IMPLEMENTAR OS SERVIÇOS DE MÉDIA E AL |  |
+| TOTAL GERAL |  | 26 846 |
+
+Página: 1 de 3
+
+## Anexo II
+
+|  | Redução | Ano Base: 2021 |
+|---|---|---|
+| Órgão / UO | DESCRIÇÃO | VALOR (R$1,00) |
+| Classificação Funcional |  |  |
+| 13000 | SECRETARIA MUNICIPAL DE SAUDE |  |
+| 13301 | 13301-FUNDO MUNICIPAL DE SAÚDE |  |
+| 10.301.5139.461212 | INV -MELHORIA DAS UNIDADES BÁSICAS DE SAÚDE - | 3.000.000,00 |
+|  | PROGRAMA DE REQUALIFICAÇÃO DE UNIDADES DE SA |  |
+| 10.302.5139.461485 | INV - UPA - CONSTRUIR, REFORMAR, AMPLIAR, ADEQUAR E | 500.020,00 |
+|  | EQUIPAR UNIDADES DE PRONTO ATENDIMENTO |  |
+| 10.302.5139.461491 | INV - SAMU - REFORMAR, AMPLIAR, ADEQUAR E EQUIPAR O | 23.020,00 |
+|  | SERVIÇO DE ATENDIMENTO MÓVEL ÀS URGÊNC |  |
+| 10.302.5139.461566 | INV - MAC - IMPLEMENTAÇÕES DO BLOCO DE | 30,00 |
+|  | INVESTIMENTOS NA SAÚDE MUNICIPAL |  |
+| 10.305.5139.461568 | INV - ZOONOSES - REPASSE PARA O FORTALECIMENTO DAS | 400.000,00 |
+|  | AÇÕES DE VIGILÂNCIA DAS ZOONOSES |  |
+| 10.302.5139.461577 | INV - CONSTRUÇÃO DE CENTRO DE PARTO NORMAL | 20,00 |
+|  | PERI-HOSPITALAR - FMS |  |
+| 10.305.5139.461583 | INV - CONSTRUÇÃO DA CENTRAL DA REDE DE FRIO | 300.000,00 |
+|  | MUNICIPAL - FMS |  |
+| 10.301.5139.461622 | INV - AB IMPLEMENTAÇÕES DO BLOCO DE INVESTIMENTOS | 30,00 |
+|  | NA SAÚDE MUNICIPAL |  |
+| 10.305.5139.461623 | INV - VS - IMPLEMENTAÇÕES DO BLOCO DE INVESTIMENTOS | 500.020,00 |
+|  | NA SAÚDE MUNICIPAL |  |
+| 10.304.5139.461624 | INV - VIGILÂNCIA SANITÁRIA - IMPLEMENTAÇÕES DO BLOCO | 30,00 |
+|  | DE INVESTIMENTOS NA SAÚDE MUNICIPAL |  |
+| 10.122.5139.461625 | INV - GSUS IMPLEMENTAÇÕES DO BLOCO DE | 30,00 |
+|  | INVESTIMENTOS NA SAÚDE MUNICIPAL |  |
+| 10.303.5018.462042 | AF - FARMÁCIA BÁSICA - MANTER E IMPLEMENTAR A |  |
+|  | ASSISTÊNCIA FARMACÊUTICA BÁSICA - FMS |  |
+| 10.305.5033.462064 | VS - PAM - INCENTIVO ÀS AÇÕES DE VIGILÂNCIA, PREVENÇÃO | 416.020,001 |
+|  | E CONTROLE DAS DST/AIDS E HEPATITES |  |
+| 10.122.5013.462079 | GSUS - PLANEJASUS - PROMOVER AS AÇÕES DE | 20.000,00 |
+|  | PLANEJAMENTO, MONITORAMENTO E AVALIAÇÃO EM SAÚDE |  |
+| 10.694.5320.462609 | ENCARGOS DE EXERCÍCIOS ANTERIORES INERENTES AS | 3.642.463,00 |
+|  | AÇÕES DO FUNDO MUNICIPAL DE SAÚDE - FMS |  |
+| 10.304.5397.462792 | VS - VIGILANCIA SANITÁRIA - MANUTENÇÃO E | 247.673,38 |
+|  | IMPLEMENTAÇÃO DAS AÇÕES DE VIGILÂNCIA SANITÁRIA E |  |
+| 10.302.5414.462871 | MAC - REDE CONVENIADA/CONTRATADA/SUPLEMENTAR_ | 104.501,00 |
+|  | MANTER E IMPLEMENTAR A REDE SUPLEMENTAR DE |  |
+| 10.128.5082.464239 | GSUS - CIR/MATA ATLÂNTICA-COMISSÃO INTERGESTORES | 90,00 |
+|  | REGIONAL -EDUCAÇÃO PERMANENTE EM SAÚDE - |  |
+| 10.302.5414 464244 | FAEC - MAC - MANTER E IMPLEMENTAR AS AÇÕES | 568.254,00 |
+|  | ESTRATÉGICAS DE MÉDIA E ALTA COMPLEXIDADE - FMS |  |
+| 10.302.5005.464278 | MAC - SAMU - MANTER E IMPLEMENTAR AS AÇÕES DO | 3.320.272,00 |
+|  | SERVIÇO MÓVEL DE ATENDIMENTO ÀS URGÊNCIAS - |  |
+| 10.032.5012.464352 | GSUS - PARTICIPASUS - MANTER E IMPLEMENTAR A GESTÃO | 28.094,00 |
+|  | ESTRATÉGICA E PARTICIPATIVA DO SUS MUN |  |
+| 10.306.5005.464433 | GSUS - FAN - MANTER E IMPLEMENTAR AS AÇÕES DO FUNDO | 11.010,00 |
+|  | DE ALIMENTAÇÃO E NUTRIÇÃO EM JOÃO PESS |  |
+| 10.122.5013.464443 | GSUS - OUTRAS IMPLEMENTAÇÕES DO BLOCO DE GESTÃO, | 80,00 |
+|  | NA SAÚDE MUNICIPAL - FMS |  |
+| 10.128.5082 464445 | GSUS - PRÓ-SAÚDE - FORMAÇÃO PROFISSIONAL EM SAÚDE - | 77.000,00 |
+|  | GESTÃO DE EDUCAÇÃO EM SAÚDE NO MUNICIP |  |
+| 10.303.5018.464447 | AF - OUTRAS AÇÕES DE MANUTENÇÃO E IMPLEMENTAÇÃO DA | 110,00 |
+|  | ASSISTÊNCIA FARMACÊUTICA MUNICIPAL - FM |  |
+| 10.128.5082.464465 | GSUS - EDUCAÇÃO PERMANENTE EM SAÚDE - FMS | 88.000,00 |
+| 10.301.5005.464497 | AB - PISO DA ATENÇÃO BÁSICA EM SAÚDE - MANTER E | 17.000,00 |
+|  | IMPLEMENTAR AS AÇÕES DA ATENÇÃO BÁSICA EM |  |
+| 10.302.5005.464498 | MAC - REDE HOSPITALAR - MANTER E IMPLEMENTAR OS | 398.000,00 |
+|  | SERVIÇOS DE MÉDIA E ALTA COMPLEXIDADE - FM |  |
+| 10.302.5005.464499 | MAC - AÇÕES DE MÉDIA E ALTA COMPLEXIDADE - MANTER E | 8.153.915,62 |
+
+IMPLEMENTAR OS SERVIÇOS DE MÉDIA E AL
+
+Página: 2 de 3
+
+## Anexo II
+
+|  | Redução | Ano Base: 2021 |
+|---|---|---|
+| Órgão / UO | DESCRIÇÃO | VALOR (R$1,00) |
+| Classificação Funcional |  |  |
+| 10.305.5033.464500 | VS - VIGILÂNCIA EM SAÚDE - MANUTENÇÃO E | 979.484,00 |
+|  | IMPLEMENTAÇÃO DAS AÇÕES DE VIGILÂNCIA EM SAÚDE EM |  |
+| 10.302.5414.464501 | MAC - REGULAÇÃO EM SAÚDE - IMPLANTAÇÃO E/OU | 1.189.983,00 |
+|  | IMPLEMENTAÇÃO DO COMPLEXO REGULADOR MUNICIPAL |  |
+| 10.122.5005.464511 | COVID - MANTER E IMPLEMENTAR AÇÕES RELACIONADAS AO | 946.000,00 |
+|  | COMBATE AO COVID - 19 |  |
+| 28.846.7001.467005 | ENCARGOS COM INDENIZAÇÕES E RESTITUIÇÕES - FMS | 1.515.000,00 |
+| TOTAL GERAL |  | 26,846.150,00 |
+
+Página: 3 de 3
+

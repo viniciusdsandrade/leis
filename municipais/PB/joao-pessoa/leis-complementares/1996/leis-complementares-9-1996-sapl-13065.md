@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar"
 numero: "9"
 data: "1996-07-18"
+ementa: "CÓDIGO TRIBUTÁRIO DO MUNICÍPIO DE JOÃO PESSOA - ALTERA A REDAÇÃO DOS ARTIGOS 24 E 54 E RESTABELECE A VIGÊNCIA DO ARTIGO 55. - ( LEI REVOGADA ATRAVÉS DA LEI COMPLEMENTAR Nº 053, DE 23 DE DEZEMBRO DE 2008)"
 municipio: "João Pessoa"
 uf: "PB"
 codigo_ibge: "2507507"
@@ -12,7 +13,9 @@ fonte: "https://sapl.joaopessoa.pb.leg.br/norma/13065"
 fonte_texto: "https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/1996/13065/13065_texto_integral.pdf"
 sha256_fonte: "3172945df6b0dabed67af8cefc62b28357d99ea3055a8a2a09c78d81b98656fb"
 sha256_texto: "073ca4a5f37e8e2c00dc22eb22fd74ce7f85f1ece85033ca78edc29446af1180"
-baixado_em: "2026-12-07"
+baixado_em: "2026-12-22"
+situacao: "Revogada através da Lei Complementar nº 053, de 23 de dezembro de 2008"
+revogada: true
 ---
 
 # Lei Complementar nº 9, de 18 de julho de 1996

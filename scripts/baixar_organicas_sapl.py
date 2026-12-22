@@ -12,6 +12,7 @@ from urllib.parse import urlsplit
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from comum import AVISO_OCR_COLUNAS, decodificar, documento_para_md, normalizar_chave, ocr_disponivel, sem_html, yaml_str
+from leiaute_ocr import artigo_ausente
 import riscos_pdf
 import transcricao_da_camara
 from robots_txt import RedeConformeRobots
@@ -96,6 +97,14 @@ HOSTS_CARIMBO_1DOC = {"sapl.jarinu.sp.leg.br", "sapl.joaopessoa.pb.leg.br"}
 # Também tira o timbre sem fio que vem antes da epígrafe, inclusive da camada de texto do PDF: nas leis até os anos
 # 2000, o da Câmara, "ESTADO DA PARAÍBA / Câmara Municipal de João Pessoa / Casa de Napoleão Laureano".
 HOSTS_TIMBRE_COM_FIO = {"sapl.joaopessoa.pb.leg.br"}
+# SAPLs cujo PDF escaneado é lido pelos dois leitores do Vision e montado pela posição na página (comum.escaneado_para_md), com
+# as frases do timbre e as do rodapé: (timbre, rodapé). Vale antes do recorte do carimbo e do timbre, que segue no PDF com texto.
+HOSTS_LEIAUTE = {"sapl.joaopessoa.pb.leg.br": (
+    ("intrépida ab origine", "prefeitura de", "joão pessoa", "joão", "pessoa", "é joão", "pra viver melhor", "cidade em", "crescimento",
+     "cidade em crescimento", "cidade que cuida", "estado da paraíba", "prefeitura municipal de joão pessoa", "gabinete do prefeito",
+     "câmara municipal de joão pessoa", "casa de napoleão laureano"),
+    ("prefeitura municipal de joão pessoa", "centro administrativo municipal de joão pessoa",
+     "rua diógenes chianca, 1777, água fria - joão pessoa-pb. cep: 58053-900"))}
 # SAPLs em que o anexo tem de abrir com a epígrafe da própria norma: em Jarinu, as fichas importadas do acervo
 # histórico trazem às vezes outro documento anexado (o "Decreto Legislativo 17/2026" anexa o Ofício Legislativo
 # nº 17/2026; outros, a pauta ou a ata da sessão), e o número igual no começo do texto não basta para notar a troca.
@@ -118,18 +127,19 @@ def ficha_importada_com_data_provisoria(norma):
     return importada and (norma.get("data") or "")[5:] == "01-01"
 
 
-def corpo_de_fonte(bruto, url, content_type="", colunas=False, carimbo_1doc=False, timbre=False):
+def corpo_de_fonte(bruto, url, content_type="", colunas=False, carimbo_1doc=False, timbre=False, leiaute=None):
     """Converte o anexo oficial; logotipos em HTML do SIREL não são texto da norma.
 
     `colunas`: OCR por coluna das páginas em duas colunas (livros de leis digitalizados em dupla).
     `carimbo_1doc`: tira o carimbo de assinatura da plataforma 1Doc (HOSTS_CARIMBO_1DOC).
     `timbre`: no PDF sem camada de texto, lê cada página abaixo do fio do timbre (HOSTS_TIMBRE_COM_FIO); com ou sem
-    camada de texto, tira o timbre sem fio que vem antes da epígrafe."""
+    camada de texto, tira o timbre sem fio que vem antes da epígrafe.
+    `leiaute`: (timbre, rodapé, vocabulário), para a leitura dupla do PDF escaneado (HOSTS_LEIAUTE)."""
     cabeca = bruto.lstrip()[:15].lower()
     if url.lower().endswith((".html", ".htm")) or cabeca.startswith(b"<html") or cabeca.startswith(b"<!doctype"):
         html = html_sem_imagens(decodificar(bruto, content_type))
         return documento_para_md(html.encode("utf-8"), url, "text/html; charset=utf-8")
-    return documento_para_md(bruto, url, content_type, colunas=colunas, carimbo_1doc=carimbo_1doc, timbre=timbre)
+    return documento_para_md(bruto, url, content_type, colunas=colunas, carimbo_1doc=carimbo_1doc, timbre=timbre, leiaute=leiaute)
 
 
 def categoria_norma(tipo, norma=None):
@@ -230,6 +240,7 @@ def ficha_conferida(host, identificador):
     `observacao_numero` e `observacao_data`; `recorte` ({"de", "ate"}) tira o ato de um anexo com outros atos;
     `epigrafes_conferidas` são os números de outras normas que o anexo traz sem ser outro ato;
     `artigo_inicial_conferido` aceita o ato que não abre com o art. 1º (a promulgação só dos artigos vetados);
+    `artigos_que_a_lei_nao_tem` são os números que ela salta, conferidos na imagem;
     `situacao` é a da norma inteira, quando a nota do anexo a diz."""
     if not FICHAS_CONFERIDAS.exists():
         return {}
@@ -241,7 +252,7 @@ def com_a_ficha_conferida(norma, conferida):
     nova = {**norma, **{c: conferida[c] for c in ("numero", "data", "ementa") if c in conferida}}
     if "numero" in conferida:
         milhar = f"{int(conferida['numero']):,}".replace(",", ".")
-        nova["__str__"] = re.sub(r"(?i)(n[º°o.]+\s*)\d[\d.]*", lambda m: m[1] + milhar, nova["__str__"], count=1)
+        nova["__str__"] = re.sub(r"(?i)(n[º°o.]+\s*)\d(?:[\d.,]*\d)?", lambda m: m[1] + milhar, nova["__str__"], count=1)
     if "data" in conferida:
         nova["__str__"] = titulo_com_data(nova["__str__"], conferida["data"])
     return nova
@@ -736,6 +747,9 @@ def legibilidade(corpo, lexico):
 
 
 LEGIBILIDADE_MINIMA = 0.85
+# no texto lido duas vezes (HOSTS_LEIAUTE), quem mede a leitura é o acordo dos dois leitores (leitura_dupla.acordo): a lei que dá
+# nome a trinta ruas, com aves e flores que o léxico não tem, fica em 0,6
+LEGIBILIDADE_MINIMA_LEITURA_DUPLA = 0.6
 
 
 def esfera_municipal(descricao):
@@ -894,8 +908,11 @@ def executar(fontes, rps, modo="organicas", max_documentos=0, ano_filtro=None, s
                             b_texto, nota_recorte, recorte = b, None, None
                             if host in HOSTS_TRANSCRICAO_E_DIARIO and b[:4] == b"%PDF":
                                 b_texto, nota_recorte, recorte = transcricao_da_camara.recortar(b)
+                            if host in HOSTS_LEIAUTE and lexico is None:
+                                lexico = lexico_do_municipio(pasta_municipio, cache)
                             corpo, motivo = corpo_de_fonte(b_texto, url, colunas=livro_de_leis, carimbo_1doc=host in HOSTS_CARIMBO_1DOC,
-                                                           timbre=host in HOSTS_TIMBRE_COM_FIO)
+                                                           timbre=host in HOSTS_TIMBRE_COM_FIO,
+                                                           leiaute=(*HOSTS_LEIAUTE[host], lexico, conferida.get("artigos_que_a_lei_nao_tem", ())) if host in HOSTS_LEIAUTE else None)
                             if motivo:
                                 raise RuntimeError(motivo)
                             notas_texto = [nota_recorte] if nota_recorte else []
@@ -910,6 +927,9 @@ def executar(fontes, rps, modo="organicas", max_documentos=0, ano_filtro=None, s
                                 corpo = riscos_pdf.riscar(corpo, palavras) if palavras else corpo
                             if conferida.get("recorte"):
                                 corpo = recortar_entre(corpo, **conferida["recorte"])
+                                ausente = host in HOSTS_LEIAUTE and artigo_ausente(corpo, conferida.get("artigos_que_a_lei_nao_tem", ()))
+                                if ausente:  # o artigo do outro ato do anexo escondia a falta deste
+                                    raise RuntimeError(f"o art. {ausente} não aparece no texto recortado; conferir na imagem")
                             situacao = conferida.get("situacao", situacao)
                             if conferida.get("nota_do_texto"):
                                 notas_texto.append(conferida["nota_do_texto"])
@@ -935,7 +955,7 @@ def executar(fontes, rps, modo="organicas", max_documentos=0, ano_filtro=None, s
                                 if lexico is None:
                                     lexico = lexico_do_municipio(pasta_municipio, cache)
                                 leg = legibilidade(corpo, lexico)
-                                if leg is not None and leg < LEGIBILIDADE_MINIMA:
+                                if leg is not None and leg < (LEGIBILIDADE_MINIMA_LEITURA_DUPLA if host in HOSTS_LEIAUTE else LEGIBILIDADE_MINIMA):
                                     raise RuntimeError(f"OCR com baixa legibilidade ({leg:.0%} das palavras conhecidas no acervo do município); revisar")
                             if host in HOSTS_EPIGRAFE_PROPRIA and not abre_com_a_propria_epigrafe(corpo, tipo["descricao"], n["numero"]):
                                 raise RuntimeError("o anexo não abre com a epígrafe da própria norma; conferir a identidade do documento")

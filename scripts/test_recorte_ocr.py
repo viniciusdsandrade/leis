@@ -275,11 +275,11 @@ class ServidorDeOCR(unittest.TestCase):
 
     def test_o_mesmo_processo_le_varios_arquivos(self):
         s = self.servidor()
-        lidos = [s.ler(f"{i}.png", linhas=True) for i in range(3)]
+        lidos = [s.ler(f"{i}.png", "--linhas") for i in range(3)]
         self.assertEqual({t.split()[0] for t, _ in lidos}, {lidos[0][0].split()[0]})
         self.assertTrue(lidos[2][0].endswith("['--linhas', '--servidor'] 2.png ção\n"))
         self.assertNotEqual(s.ler("x.png")[0].split()[0], lidos[0][0].split()[0])  # sem --linhas, outro processo
-        self.assertEqual(s.ler("ruim", linhas=True), ("", "documento não reconhecido"))
+        self.assertEqual(s.ler("ruim", "--linhas"), ("", "documento não reconhecido"))
 
     def test_troca_o_processo_depois_de_muitos_arquivos(self):
         s = self.servidor()
@@ -479,7 +479,7 @@ class SaplJoaoPessoa(unittest.TestCase):
         import baixar_organicas_sapl as b
         with patch.object(b, "documento_para_md", return_value=("corpo", None)) as conversao:
             b.corpo_de_fonte(b"%PDF-1.4", "https://x/a.pdf", carimbo_1doc=True, timbre=True)
-        self.assertEqual(conversao.call_args.kwargs, {"colunas": False, "carimbo_1doc": True, "timbre": True})
+        self.assertEqual(conversao.call_args.kwargs, {"colunas": False, "carimbo_1doc": True, "timbre": True, "leiaute": None})
 
     def test_executar_liga_o_timbre_pelo_host(self):
         import ast

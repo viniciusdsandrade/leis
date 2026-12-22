@@ -4,6 +4,7 @@ tipo: "Lei complementar"
 tipo_na_fonte: "Lei Complementar"
 numero: "28"
 data: "2001-12-28"
+ementa: "DÁ NOVA REDAÇÃO AO ART. 108, DÁ LEI COMPLEMENTAR Nº 02/91, E AO ART. 8º DA LEI COMPLEMENTAR Nº 16/98, ALTERA OS COEFICIENTES UTILIZADOS NA FÓRMULA DE APURAÇÃO DA TAXA DE COLETA DE RESÍDUOS CONSTANTE DO ANEXO II, DÁ NOVA REDAÇÃO AO ART. 25 DA LEI COMPLEMENTAR Nº 02/91"
 municipio: "João Pessoa"
 uf: "PB"
 codigo_ibge: "2507507"
@@ -12,7 +13,7 @@ fonte: "https://sapl.joaopessoa.pb.leg.br/norma/10802"
 fonte_texto: "https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/2001/10802/10802_texto_integral.pdf"
 sha256_fonte: "3e299a9e3005e2dd9ad6f22046ab3674e1165f41a6b19af1b395cc8fcaf31f64"
 sha256_texto: "d7ec4297392c60021e59f8159a6e075424299cf157549031e3d98eb5470f29e1"
-baixado_em: "2026-12-07"
+baixado_em: "2026-12-22"
 ---
 
 # Lei Complementar nº 28, de 28 de dezembro de 2001
