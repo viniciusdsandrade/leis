@@ -1,0 +1,392 @@
+{
+  "conferidas_em": "2026-12-22",
+  "temas": {
+    "compras": "Compras e dívidas",
+    "trabalho": "Trabalho",
+    "escola": "Escola e ingressos",
+    "transito": "Trânsito e viagem",
+    "saude": "Saúde e família",
+    "idosa": "60 anos ou mais e prioridade",
+    "moradia": "Aluguel e vizinhos",
+    "governo": "Governo e seus dados"
+  },
+  "capa": ["arrependimento", "escala-6x1", "preco-diferente", "faltas", "barulho", "nome-sujo", "dirigir-de-chinelo", "onibus-de-graca"],
+  "perguntas": [
+    {
+      "slug": "arrependimento", "tema": "compras", "caminho": "federal/leis-ordinarias/1990/lei-8078-1990-09-11", "art": "49",
+      "pergunta": "Comprei pela internet e me arrependi. Posso devolver?",
+      "resposta": "Sim.",
+      "texto": "São 7 dias para desistir de compra feita fora da loja, contados da assinatura ou do recebimento, com o dinheiro de volta.",
+      "trecho": ["O consumidor pode desistir do contrato, no prazo de 7 dias a contar de sua assinatura ou do ato de recebimento do produto ou serviço, sempre que a contratação", "ocorrer fora do estabelecimento comercial"],
+      "chaves": ["arrependimento", "devolver compra", "devolver produto", "devolver internet", "desistir compra", "cancelar compra", "compra internet", "compra online", "comprei internet"]
+    },
+    {
+      "slug": "produto-com-defeito", "tema": "compras", "caminho": "federal/leis-ordinarias/1990/lei-8078-1990-09-11", "art": "18",
+      "pergunta": "Veio com defeito. Quanto tempo a loja tem para resolver?",
+      "resposta": "Até 30 dias.",
+      "texto": "Depois disso, você escolhe: produto novo, dinheiro de volta ou abatimento no preço. Se o produto é essencial, não precisa esperar.",
+      "trecho": ["Não sendo o vício sanado no prazo máximo de trinta dias, pode o consumidor exigir, alternativamente e à sua escolha:"],
+      "chaves": ["produto defeito", "produto defeituoso", "produto quebrado", "defeito", "trocar produto", "troca produto", "troca defeito", "assistencia tecnica conserto", "conserto produto", "veio defeito"]
+    },
+    {
+      "slug": "prazo-para-reclamar", "tema": "compras", "caminho": "federal/leis-ordinarias/1990/lei-8078-1990-09-11", "art": "26",
+      "pergunta": "Até quando posso reclamar de um defeito?",
+      "resposta": "Por 90 dias ou por 30.",
+      "texto": "São 90 para o que dura, como geladeira, e 30 para o que acaba, como comida. Se o defeito estava escondido, o prazo só começa quando ele aparece.",
+      "trecho": ["trinta dias, tratando-se de fornecimento de serviço e de produtos não duráveis;", "noventa dias, tratando-se de fornecimento de serviço e de produtos duráveis"],
+      "chaves": ["garantia", "garantia legal", "garantia produto", "garantia 90 dias", "reclamar defeito", "vicio oculto", "defeito oculto"]
+    },
+    {
+      "slug": "preco-diferente", "tema": "compras", "caminho": "federal/leis-ordinarias/2004/lei-10962-2004-10-11", "art": "5",
+      "pergunta": "Na prateleira é um preço, no caixa é outro. Qual vale?",
+      "resposta": "O menor.",
+      "texto": "Se a loja mostra dois preços para o mesmo produto, você paga o mais baixo.",
+      "trecho": ["No caso de divergência de preços para o mesmo produto entre os sistemas de informação de preços utilizados pelo estabelecimento, o consumidor pagará o menor dentre eles"],
+      "chaves": ["preco diferente", "preco errado", "preco prateleira", "preco caixa", "preco etiqueta", "preco gondola", "divergencia preco", "dois precos"]
+    },
+    {
+      "slug": "venda-casada", "tema": "compras", "caminho": "federal/leis-ordinarias/1990/lei-8078-1990-09-11", "art": "39",
+      "pergunta": "A loja pode vender uma coisa só se eu levar outra?",
+      "resposta": "Não.",
+      "texto": "É a venda casada: condicionar um produto ou serviço à compra de outro é prática abusiva.",
+      "trecho": ["condicionar o fornecimento de produto ou de serviço ao fornecimento de outro produto ou serviço"],
+      "chaves": ["venda casada", "obrigado comprar", "obrigar comprar", "pratica abusiva", "praticas abusivas"]
+    },
+    {
+      "slug": "produto-que-nao-pedi", "tema": "compras", "caminho": "federal/leis-ordinarias/1990/lei-8078-1990-09-11", "art": "39",
+      "pergunta": "Chegou o que eu não pedi. Tenho de pagar?",
+      "resposta": "Não.",
+      "texto": "O produto entregue ou o serviço prestado sem pedido seu vale como amostra grátis.",
+      "trecho": ["Os serviços prestados e os produtos remetidos ou entregues ao consumidor, na hipótese prevista no inciso III, equiparam-se às amostras grátis, inexistindo obrigação de pagamento"],
+      "chaves": ["nao pedi", "nao solicitado", "nao solicitada", "amostra gratis", "cartao nao solicitado", "produto nao solicitado", "servico nao solicitado"]
+    },
+    {
+      "slug": "cobranca-abusiva", "tema": "compras", "caminho": "federal/leis-ordinarias/1990/lei-8078-1990-09-11", "art": "42",
+      "pergunta": "Podem me cobrar na frente dos outros?",
+      "resposta": "Não.",
+      "texto": "A cobrança não pode expor ao ridículo, constranger nem ameaçar. E quem pagou cobrança indevida recebe em dobro o que pagou a mais, salvo engano justificável.",
+      "trecho": ["o consumidor inadimplente não será exposto a ridículo, nem será submetido a qualquer tipo de constrangimento ou ameaça"],
+      "chaves": ["cobranca indevida", "cobranca abusiva", "cobranca vexatoria", "cobrado indevidamente", "cobrar divida", "devolucao dobro", "ligacao cobranca", "ameaca cobranca"]
+    },
+    {
+      "slug": "nome-sujo", "tema": "compras", "caminho": "federal/leis-ordinarias/1990/lei-8078-1990-09-11", "art": "43",
+      "pergunta": "Por quanto tempo o nome pode ficar sujo?",
+      "resposta": "No máximo 5 anos.",
+      "texto": "O registro tem de ser comunicado a você por escrito, e você pode exigir a correção do que estiver errado.",
+      "trecho": ["não podendo conter informações negativas referentes a período superior a cinco anos"],
+      "chaves": ["nome sujo", "limpar nome", "nome negativado", "negativado", "negativacao", "serasa", "spc", "divida caduca", "divida 5 anos", "divida prescreve", "cadastro inadimplentes"]
+    },
+    {
+      "slug": "desconto-no-pix", "tema": "compras", "caminho": "federal/leis-ordinarias/2017/lei-13455-2017-06-26", "art": "1",
+      "pergunta": "A loja pode cobrar menos no Pix do que no cartão?",
+      "resposta": "Pode.",
+      "texto": "A lei autoriza preço diferente conforme o prazo e a forma de pagamento.",
+      "trecho": ["Fica autorizada a diferenciação de preços de bens e serviços oferecidos ao público em função do prazo ou do instrumento de pagamento utilizado"],
+      "chaves": ["desconto pix", "preco pix", "preco cartao", "desconto dinheiro", "desconto vista", "pix cartao", "taxa cartao", "acrescimo cartao"]
+    },
+    {
+      "slug": "escala-6x1", "apelidos": ["6x1"], "tema": "trabalho", "caminho": "federal/emendas-constitucionais/2026/emc-141-2026-10-16", "art": "1",
+      "pergunta": "A escala 6x1 acabou?",
+      "resposta": "Como regra, sim.",
+      "texto": "Desde dezembro de 2026, são 2 dias de descanso por semana, sem corte no salário. Convenção ou acordo coletivo pode distribuir esses dias dentro do mês.",
+      "trecho": ["repouso semanal remunerado de 2 (dois) dias, um dos quais preferencialmente aos domingos"],
+      "chaves": ["6x1", "escala 6x1", "fim 6x1", "5x2", "escala 5x2", "folga semanal", "descanso semanal", "repouso semanal", "dois dias folga"]
+    },
+    {
+      "slug": "horas-por-semana", "vale_ate": "2027-12-15", "tema": "trabalho", "caminho": "federal/emendas-constitucionais/2026/emc-141-2026-10-16", "art": "6",
+      "pergunta": "Qual é o limite de horas de trabalho por semana?",
+      "resposta": "42 horas, como regra.",
+      "texto": "Em dezembro de 2027, o limite cai para 40. Antes da emenda de 2026, eram 44, e a redução não pode diminuir o salário.",
+      "trecho": ["a duração do trabalho normal não excederá a 42 (quarenta e duas) horas semanais;", "1 (um) ano após o decurso do prazo de que trata o inciso I deste artigo, a duração do trabalho normal não excederá a 40 (quarenta) horas semanais"],
+      "chaves": ["jornada trabalho", "jornada semanal", "horas semanais", "horas semana", "horas trabalho", "40 horas", "42 horas", "44 horas", "reducao jornada"]
+    },
+    {
+      "slug": "faltas", "tema": "trabalho", "caminho": "federal/decretos-lei/1943/del-5452-1943-05-01", "art": "473",
+      "pergunta": "Quais faltas não descontam do salário?",
+      "resposta": "As da lista da CLT.",
+      "texto": "Entre elas: casamento (3 dias), doação de sangue (1 dia por ano), filho de até 6 anos no médico (1 dia por ano) e exame preventivo de câncer (3 dias por ano).",
+      "trecho": ["O empregado poderá deixar de comparecer ao serviço sem prejuízo do salário"],
+      "chaves": ["faltas", "faltar trabalho", "falta trabalho", "falta justificada", "abono falta", "licenca casamento", "licenca luto", "licenca nojo", "licenca gala", "doacao sangue folga", "doar sangue folga", "filho medico falta"]
+    },
+    {
+      "slug": "ferias", "tema": "trabalho", "caminho": "federal/decretos-lei/1943/del-5452-1943-05-01", "art": "134",
+      "pergunta": "Posso dividir as férias?",
+      "resposta": "Sim, em até 3 períodos.",
+      "texto": "Você precisa concordar. Um período tem pelo menos 14 dias corridos, e os outros, pelo menos 5 cada um.",
+      "trecho": ["Desde que haja concordância do empregado, as férias poderão ser usufruídas em até três períodos, sendo que um deles não poderá ser inferior a quatorze dias corridos e os demais não poderão ser inferiores a cinco dias corridos, cada um"],
+      "chaves": ["ferias", "dividir ferias", "divisao ferias", "parcelar ferias", "fracionar ferias", "ferias tres periodos", "ferias trabalhador", "ferias empregado"]
+    },
+    {
+      "slug": "vender-ferias", "tema": "trabalho", "caminho": "federal/decretos-lei/1943/del-5452-1943-05-01", "art": "143",
+      "pergunta": "Posso vender parte das férias?",
+      "resposta": "Sim, um terço delas.",
+      "texto": "São 10 dias, para quem tem 30. O pedido vai até 15 dias antes de completar o ano de trabalho que dá direito às férias.",
+      "trecho": ["É facultado ao empregado converter 1/3 (um terço) do período de férias a que tiver direito em abono pecuniário"],
+      "chaves": ["vender ferias", "venda ferias", "abono ferias", "abono pecuniario", "vender 10 dias"]
+    },
+    {
+      "slug": "decimo-terceiro", "apelidos": ["13-salario"], "tema": "trabalho", "caminho": "federal/leis-ordinarias/1965/lei-4749-1965-08-12", "art": "1",
+      "pergunta": "Até quando o 13º tem de ser pago?",
+      "resposta": "Até 20 de dezembro.",
+      "texto": "Metade sai antes, como adiantamento, entre fevereiro e novembro.",
+      "trecho": ["será paga pelo empregador até o dia 20 de dezembro de cada ano"],
+      "chaves": ["13 salario", "decimo terceiro", "13 terceiro", "gratificacao natalina", "gratificacao natal"]
+    },
+    {
+      "slug": "hora-extra", "tema": "trabalho", "caminho": "federal/decretos-lei/1943/del-5452-1943-05-01", "art": "59",
+      "pergunta": "Quanto vale a hora extra?",
+      "resposta": "Pelo menos 50% a mais que a hora normal.",
+      "texto": "O limite é de 2 horas extras por dia. No banco de horas, elas viram folga em vez de dinheiro.",
+      "trecho": ["A remuneração da hora extra será, pelo menos, 50% (cinquenta por cento) superior à da hora normal"],
+      "chaves": ["hora extra", "hora extraordinaria", "banco horas"]
+    },
+    {
+      "slug": "rescisao", "tema": "trabalho", "caminho": "federal/decretos-lei/1943/del-5452-1943-05-01", "art": "477",
+      "pergunta": "Saí do emprego. Em quanto tempo a empresa me paga?",
+      "resposta": "Em até 10 dias.",
+      "texto": "O prazo conta do fim do contrato. Se a empresa atrasar, deve a você uma multa no valor do seu salário, salvo se o atraso for culpa sua.",
+      "trecho": ["deverão ser efetuados até dez dias contados a partir do término do contrato"],
+      "chaves": ["rescisao", "rescisao trabalho", "rescisao contrato trabalho", "verbas rescisorias", "pagamento rescisao", "prazo rescisao", "acerto trabalhista", "acerto demissao", "demissao pagamento", "fui demitido"]
+    },
+    {
+      "slug": "aviso-previo", "tema": "trabalho", "caminho": "federal/leis-ordinarias/2011/lei-12506-2011-10-11", "art": "1",
+      "pergunta": "De quantos dias é o aviso prévio?",
+      "resposta": "30 dias, mais 3 por ano na empresa.",
+      "texto": "Os dias a mais vão até 60, o que dá um total de até 90.",
+      "trecho": ["serão acrescidos 3 (três) dias por ano de serviço prestado na mesma empresa, até o máximo de 60 (sessenta) dias, perfazendo um total de até 90 (noventa) dias"],
+      "chaves": ["aviso previo", "aviso proporcional"]
+    },
+    {
+      "slug": "licenca-paternidade", "vale_ate": "2027-12-31", "tema": "trabalho", "caminho": "federal/leis-ordinarias/2026/lei-15371-2026-03-31", "art": "11",
+      "pergunta": "Quantos dias o pai tem de licença?",
+      "resposta": "10 dias, em 2027.",
+      "texto": "Em 2028 são 15 e, de 2029 em diante, 20, se a meta fiscal for cumprida. Até o fim de 2026, são 5.",
+      "trecho": ["10 (dez) dias, a partir de 1º de janeiro de 2027;", "15 (quinze) dias, a partir de 1º de janeiro de 2028;", "20 (vinte) dias, a partir de 1º de janeiro de 2029"],
+      "chaves": ["licenca paternidade", "licenca pai", "salario paternidade", "paternidade"]
+    },
+    {
+      "slug": "licenca-maternidade", "tema": "trabalho", "caminho": "federal/decretos-lei/1943/del-5452-1943-05-01", "art": "392",
+      "pergunta": "Quanto tempo dura a licença-maternidade?",
+      "resposta": "120 dias.",
+      "texto": "É sem prejuízo do emprego e do salário. Se a internação ligada ao parto passa de 2 semanas, a licença pode ir até 120 dias depois da alta.",
+      "trecho": ["A empregada gestante tem direito à licença-maternidade de 120 (cento e vinte) dias, sem prejuízo do emprego e do salário"],
+      "chaves": ["licenca maternidade", "licenca gestante", "licenca mae", "maternidade"]
+    },
+    {
+      "slug": "material-escolar", "tema": "escola", "caminho": "federal/leis-ordinarias/1999/lei-9870-1999-11-23", "art": "1",
+      "pergunta": "A escola pode pedir material de uso coletivo?",
+      "resposta": "Não.",
+      "texto": "O contrato não pode obrigar a família a pagar nem a fornecer material de uso coletivo: esse custo já entra no cálculo da mensalidade.",
+      "trecho": ["Será nula cláusula contratual que obrigue o contratante ao pagamento adicional ou ao fornecimento de qualquer material escolar de uso coletivo dos estudantes ou da instituição"],
+      "chaves": ["material escolar", "lista material", "material uso coletivo", "material coletivo"]
+    },
+    {
+      "slug": "mensalidade-atrasada", "tema": "escola", "caminho": "federal/leis-ordinarias/1999/lei-9870-1999-11-23", "art": "6",
+      "pergunta": "Mensalidade atrasada: a escola pode barrar a prova?",
+      "resposta": "Não.",
+      "texto": "Também não pode reter documentos, e só pode desligar o aluno no fim do ano letivo (ou do semestre, no curso superior semestral).",
+      "trecho": ["São proibidas a suspensão de provas escolares, a retenção de documentos escolares ou a aplicação de quaisquer outras penalidades pedagógicas por motivo de inadimplemento"],
+      "chaves": ["mensalidade atrasada", "mensalidade escolar", "mensalidade faculdade", "divida escola", "divida faculdade", "escola documento", "reter documento", "reter historico", "reter diploma", "inadimplencia escolar"]
+    },
+    {
+      "slug": "celular-na-escola", "tema": "escola", "caminho": "federal/leis-ordinarias/2025/lei-15100-2025-01-13", "art": "2",
+      "pergunta": "Aluno pode usar celular na escola?",
+      "resposta": "Na educação básica, não.",
+      "texto": "Nem na aula, nem no recreio. Ficam de fora o uso em aula com orientação do professor, as emergências e os casos de saúde, inclusão e acessibilidade.",
+      "trecho": ["Fica proibido o uso, por estudantes, de aparelhos eletrônicos portáteis pessoais durante a aula, o recreio ou intervalos entre as aulas, para todas as etapas da educação básica"],
+      "chaves": ["celular escola", "celular aula", "celular sala", "celular recreio", "proibido celular", "proibicao celular"]
+    },
+    {
+      "slug": "ferias-de-estagiario", "tema": "escola", "caminho": "federal/leis-ordinarias/2008/lei-11788-2008-09-25", "art": "13",
+      "pergunta": "Estagiário tem férias?",
+      "resposta": "Tem recesso.",
+      "texto": "São 30 dias por ano de estágio, de preferência nas férias escolares. Quem recebe bolsa continua recebendo.",
+      "trecho": ["É assegurado ao estagiário, sempre que o estágio tenha duração igual ou superior a 1 (um) ano, período de recesso de 30 (trinta) dias, a ser gozado preferencialmente durante suas férias escolares"],
+      "chaves": ["ferias estagiario", "ferias estagio", "recesso estagio", "recesso estagiario", "direitos estagiario", "estagiario"]
+    },
+    {
+      "slug": "meia-entrada", "tema": "escola", "caminho": "federal/leis-ordinarias/2013/lei-12933-2013-12-26", "art": "1",
+      "pergunta": "Quem paga meia-entrada?",
+      "resposta": "Estudantes e mais três grupos.",
+      "texto": "São as pessoas com deficiência (e o acompanhante, quando necessário), os jovens de 15 a 29 anos de baixa renda no CadÚnico e quem tem 60 anos ou mais, pelo Estatuto da Pessoa Idosa.",
+      "trecho": ["É assegurado aos estudantes o acesso a salas de cinema, cineclubes, teatros, espetáculos musicais e circenses e eventos educativos, esportivos, de lazer e de entretenimento", "mediante pagamento da metade do preço do ingresso"],
+      "chaves": ["meia entrada", "ingresso meia", "meia cinema", "carteira estudante", "carteirinha estudante", "id jovem"]
+    },
+    {
+      "slug": "dirigir-de-chinelo", "tema": "transito", "caminho": "federal/leis-ordinarias/1997/lei-9503-1997-09-23", "art": "252",
+      "pergunta": "Posso dirigir de chinelo?",
+      "resposta": "Depende do chinelo.",
+      "texto": "A infração é usar calçado que não se firme nos pés ou que atrapalhe os pedais. O artigo não fala em dirigir descalço.",
+      "trecho": ["usando calçado que não se firme nos pés ou que comprometa a utilização dos pedais"],
+      "chaves": ["chinelo", "dirigir chinelo", "dirigir descalco", "dirigir salto", "dirigir sandalia", "multa chinelo"]
+    },
+    {
+      "slug": "pontos-na-cnh", "tema": "transito", "caminho": "federal/leis-ordinarias/1997/lei-9503-1997-09-23", "art": "261",
+      "pergunta": "Com quantos pontos a CNH é suspensa?",
+      "resposta": "Com 20, 30 ou 40 em 12 meses.",
+      "texto": "São 20 pontos com duas infrações gravíssimas ou mais, 30 com uma e 40 com nenhuma. Para motorista profissional, são sempre 40.",
+      "trecho": ["20 (vinte) pontos, caso constem 2 (duas) ou mais infrações gravíssimas na pontuação;", "30 (trinta) pontos, caso conste 1 (uma) infração gravíssima na pontuação;", "40 (quarenta) pontos, caso não conste nenhuma infração gravíssima na pontuação"],
+      "chaves": ["pontos cnh", "pontos carteira", "pontos habilitacao", "cnh suspensa", "suspensao cnh", "carteira suspensa", "perder carteira", "perder cnh", "suspensao direito dirigir", "40 pontos", "20 pontos"]
+    },
+    {
+      "slug": "renovar-cnh", "tema": "transito", "caminho": "federal/leis-ordinarias/1997/lei-9503-1997-09-23", "art": "147",
+      "pergunta": "De quanto em quanto tempo renovo a CNH?",
+      "resposta": "A cada 10, 5 ou 3 anos.",
+      "texto": "São 10 anos para quem tem menos de 50, 5 dos 50 aos 69 e 3 a partir dos 70. O exame médico pode encurtar o prazo.",
+      "trecho": ["a cada 10 (dez) anos, para condutores com idade inferior a 50 (cinquenta) anos;", "a cada 5 (cinco) anos,", "a cada 3 (três) anos, para condutores com idade igual ou superior a 70 (setenta) anos"],
+      "chaves": ["renovar cnh", "renovacao cnh", "validade cnh", "cnh vencida", "cnh validade", "renovar carteira", "renovacao carteira", "validade carteira motorista", "cnh idoso"]
+    },
+    {
+      "slug": "crianca-no-banco-da-frente", "apelidos": ["cadeirinha"], "tema": "transito", "caminho": "federal/leis-ordinarias/1997/lei-9503-1997-09-23", "art": "64",
+      "pergunta": "Criança pode ir no banco da frente?",
+      "resposta": "A partir de 10 anos ou de 1,45 m.",
+      "texto": "Antes disso, vai no banco de trás, na cadeirinha ou no assento adequado ao tamanho dela, salvo exceções do Contran.",
+      "trecho": ["As crianças com idade inferior a 10 (dez) anos que não tenham atingido 1,45 m (um metro e quarenta e cinco centímetros) de altura devem ser transportadas nos bancos traseiros"],
+      "chaves": ["cadeirinha", "crianca banco", "crianca banco frente", "crianca carro", "cadeirinha carro", "assento elevacao", "bebe conforto", "banco dianteiro crianca"]
+    },
+    {
+      "slug": "lei-seca", "tema": "transito", "caminho": "federal/leis-ordinarias/1997/lei-9503-1997-09-23", "art": "165",
+      "pergunta": "Qual é a punição para quem bebe e dirige?",
+      "resposta": "Multa de 10 vezes e 12 meses sem dirigir.",
+      "texto": "A infração é gravíssima, e a multa dobra se acontecer de novo em 12 meses. Com a capacidade alterada pelo álcool, também é crime (art. 306).",
+      "trecho": ["multa (dez vezes) e suspensão do direito de dirigir por 12 (doze) meses"],
+      "chaves": ["lei seca", "bafometro", "multa bafometro", "beber dirigir", "bebe dirige", "dirigir bebado", "dirigir embriagado", "dirigir alcool", "embriaguez volante", "alcool volante", "alcool direcao"]
+    },
+    {
+      "slug": "multa-que-demorou", "tema": "transito", "caminho": "federal/leis-ordinarias/1997/lei-9503-1997-09-23", "art": "281",
+      "pergunta": "A multa demorou a chegar. Ainda vale?",
+      "resposta": "Só se foi enviada a tempo.",
+      "texto": "Se a notificação da autuação não for expedida em até 30 dias, o auto é arquivado. O que conta é a data do envio, e não a da chegada.",
+      "trecho": ["O auto de infração será arquivado e seu registro julgado insubsistente:", "se, no prazo máximo de trinta dias, não for expedida a notificação da autuação"],
+      "chaves": ["multa demorou", "multa atrasada", "multa prazo", "multa 30 dias", "notificacao multa", "notificacao autuacao", "recorrer multa", "multa transito", "multa caduca"]
+    },
+    {
+      "slug": "voo-atrasado", "tema": "transito", "caminho": "federal/leis-ordinarias/1986/lei-7565-1986-12-19", "art": "230",
+      "pergunta": "O voo atrasou mais de 4 horas. O que a empresa me deve?",
+      "resposta": "Outro voo ou o dinheiro de volta.",
+      "texto": "A escolha é sua: embarque em voo equivalente, se houver, ou devolução imediata do valor da passagem.",
+      "trecho": ["restituirá, de imediato, se o passageiro o preferir, o valor do bilhete de passagem"],
+      "chaves": ["voo atrasado", "atraso voo", "voo atrasou", "voo atraso", "aviao atrasado", "aviao atrasou", "atraso aviao"]
+    },
+    {
+      "slug": "acompanhante", "tema": "saude", "caminho": "federal/leis-ordinarias/1990/lei-8080-1990-09-19", "art": "19-j",
+      "pergunta": "Mulher pode levar acompanhante na consulta?",
+      "resposta": "Pode.",
+      "texto": "Vale em consulta, exame ou procedimento, na rede pública ou particular. Quem escolhe é ela: qualquer pessoa maior de idade, sem avisar antes.",
+      "trecho": ["toda mulher tem o direito de fazer-se acompanhar por pessoa maior de idade, durante todo o período do atendimento, independentemente de notificação prévia"],
+      "chaves": ["acompanhante consulta", "acompanhante parto", "acompanhante mulher", "acompanhante exame", "acompanhante medico", "acompanhante hospital", "acompanhante"]
+    },
+    {
+      "slug": "carencia-do-plano", "tema": "saude", "caminho": "federal/leis-ordinarias/1998/lei-9656-1998-06-03", "art": "12",
+      "pergunta": "Quanto tempo de carência o plano de saúde pode exigir?",
+      "resposta": "No máximo 180 dias.",
+      "texto": "Esse é o teto geral. Para urgência e emergência, são 24 horas, e para parto a termo, 300 dias.",
+      "trecho": ["prazo máximo de trezentos dias para partos a termo;", "prazo máximo de cento e oitenta dias para os demais casos;", "prazo máximo de vinte e quatro horas para a cobertura dos casos de urgência e emergência"],
+      "chaves": ["carencia", "carencia plano", "carencia saude", "carencia parto", "carencia convenio", "carencia urgencia"]
+    },
+    {
+      "slug": "pensao-atrasada", "tema": "saude", "caminho": "federal/leis-ordinarias/2015/lei-13105-2015-03-16", "art": "528",
+      "pergunta": "Quem não paga pensão pode ser preso?",
+      "resposta": "Pode, de 1 a 3 meses.",
+      "texto": "Acontece quando a pessoa não paga em 3 dias e o juiz não aceita a justificativa. A prisão não apaga a dívida.",
+      "trecho": ["Se o executado não pagar ou se a justificativa apresentada não for aceita, o juiz,", "decretar-lhe-á a prisão pelo prazo de 1 (um) a 3 (três) meses"],
+      "chaves": ["pensao alimenticia", "pensao atrasada", "pensao prisao", "pensao preso", "prisao pensao", "preso pensao", "divida pensao", "nao paga pensao", "devedor alimentos", "devedor pensao"]
+    },
+    {
+      "slug": "certidao-de-nascimento", "tema": "saude", "caminho": "federal/leis-ordinarias/1973/lei-6015-1973-12-31", "art": "30",
+      "pergunta": "Quanto custa a certidão de nascimento?",
+      "resposta": "A primeira é grátis.",
+      "texto": "O registro também, e o mesmo vale para o óbito. As outras vias são pagas, menos para quem declara não poder pagar.",
+      "trecho": ["Não serão cobrados emolumentos pelo registro civil de nascimento e pelo assento de óbito, bem como pela primeira certidão respectiva"],
+      "chaves": ["certidao nascimento", "registro nascimento", "certidao obito", "certidao gratis", "certidao gratuita", "segunda via certidao", "registrar filho", "registrar bebe"]
+    },
+    {
+      "slug": "medida-protetiva", "tema": "saude", "caminho": "federal/leis-ordinarias/2006/lei-11340-2006-08-07", "art": "19",
+      "pergunta": "Preciso de boletim de ocorrência para pedir medida protetiva?",
+      "resposta": "Não.",
+      "texto": "Vale o depoimento na delegacia ou o relato por escrito, e o juiz decide em até 48 horas (art. 18). Em perigo, ligue 190. Para orientação, ligue 180.",
+      "trecho": ["As medidas protetivas de urgência serão concedidas independentemente da tipificação penal da violência, do ajuizamento de ação penal ou cível, da existência de inquérito policial ou do registro de boletim de ocorrência"],
+      "chaves": ["medida protetiva", "medidas protetivas", "violencia domestica", "violencia mulher", "boletim ocorrencia mulher", "agressao mulher"]
+    },
+    {
+      "slug": "onibus-de-graca", "tema": "idosa", "caminho": "federal/leis-ordinarias/2003/lei-10741-2003-10-01", "art": "39",
+      "pergunta": "Com que idade o ônibus urbano é de graça?",
+      "resposta": "A partir dos 65 anos.",
+      "texto": "Basta qualquer documento que prove a idade. Dos 60 aos 65, depende da lei da cidade.",
+      "trecho": ["Aos maiores de 65 (sessenta e cinco) anos fica assegurada a gratuidade dos transportes coletivos públicos urbanos e semi-urbanos"],
+      "chaves": ["onibus graca", "onibus gratis", "onibus gratuito", "onibus idoso", "onibus 65 anos", "onibus 60 anos", "passagem idoso", "transporte idoso", "gratuidade idoso", "gratuidade onibus", "passe idoso", "metro idoso"]
+    },
+    {
+      "slug": "viagem-entre-estados", "tema": "idosa", "caminho": "federal/leis-ordinarias/2003/lei-10741-2003-10-01", "art": "40",
+      "pergunta": "Pessoa idosa viaja de graça entre estados?",
+      "resposta": "Com renda de até 2 salários mínimos, sim.",
+      "texto": "Cada ônibus interestadual reserva 2 vagas grátis. Se já estiverem ocupadas, o desconto é de pelo menos 50%.",
+      "trecho": ["a reserva de 2 (duas) vagas gratuitas por veículo para pessoas idosas com renda igual ou inferior a 2 (dois) salários mínimos"],
+      "chaves": ["passagem interestadual", "onibus interestadual", "viagem idoso", "viajar idoso", "idoso interestadual", "passagem gratis idoso", "vaga gratuita idoso"]
+    },
+    {
+      "slug": "fila-preferencial", "tema": "idosa", "caminho": "federal/leis-ordinarias/2000/lei-10048-2000-11-08", "art": "1",
+      "pergunta": "Quem tem direito à fila preferencial?",
+      "resposta": "Quem tem 60 anos ou mais, entre outros.",
+      "texto": "Também pessoas com deficiência, autismo, obesidade ou mobilidade reduzida, gestantes, lactantes e quem está com criança de colo. Doador de sangue vem depois, com comprovante.",
+      "trecho": ["as pessoas com criança de colo, os obesos, as pessoas com mobilidade reduzida e os doadores de sangue terão atendimento prioritário"],
+      "chaves": ["fila preferencial", "fila prioritaria", "fila prioridade", "atendimento prioritario", "atendimento preferencial", "caixa preferencial", "prioridade autista", "prioridade idoso", "prioridade gestante", "doador sangue prioridade"]
+    },
+    {
+      "slug": "multa-do-aluguel", "tema": "moradia", "caminho": "federal/leis-ordinarias/1991/lei-8245-1991-10-18", "art": "4",
+      "pergunta": "Vou sair do aluguel antes do fim. Pago a multa toda?",
+      "resposta": "Não, só uma parte.",
+      "texto": "Ela diminui conforme o tempo de contrato já cumprido. E não há multa se o emprego transferiu você para outro lugar e o dono foi avisado por escrito 30 dias antes.",
+      "trecho": ["poderá devolvê-lo, pagando a multa pactuada, proporcional ao período de cumprimento do contrato"],
+      "chaves": ["multa aluguel", "sair aluguel", "quebrar contrato aluguel", "quebra contrato aluguel", "rescindir aluguel", "rescisao aluguel", "devolver imovel", "contrato aluguel"]
+    },
+    {
+      "slug": "garantia-do-aluguel", "tema": "moradia", "caminho": "federal/leis-ordinarias/1991/lei-8245-1991-10-18", "art": "37",
+      "pergunta": "O dono pode pedir fiador e caução juntos?",
+      "resposta": "Não.",
+      "texto": "O contrato só pode ter uma garantia. Se for caução em dinheiro, o limite é de 3 meses de aluguel (art. 38).",
+      "trecho": ["É vedada, sob pena de nulidade, mais de uma das modalidades de garantia num mesmo contrato de locação"],
+      "chaves": ["caucao aluguel", "fiador caucao", "fiador aluguel", "garantia aluguel", "garantia locacao", "deposito aluguel", "seguro fianca", "caucao tres meses"]
+    },
+    {
+      "slug": "obra-do-predio", "tema": "moradia", "caminho": "federal/leis-ordinarias/1991/lei-8245-1991-10-18", "art": "22",
+      "pergunta": "Quem paga a obra do prédio, o inquilino ou o dono?",
+      "resposta": "O dono.",
+      "texto": "Reforma da estrutura, pintura da fachada, decoração e fundo de reserva são despesas extraordinárias. Ao inquilino cabem as de rotina.",
+      "trecho": ["pagar as despesas extraordinárias de condomínio"],
+      "chaves": ["despesa extraordinaria", "despesas extraordinarias", "obra predio", "obra condominio", "reforma predio", "fundo reserva condominio", "inquilino condominio", "condominio inquilino", "taxa extra condominio"]
+    },
+    {
+      "slug": "barulho", "tema": "moradia", "caminho": "federal/decretos-lei/1941/del-3688-1941-10-03", "art": "42",
+      "pergunta": "O vizinho pode fazer barulho até as 22h?",
+      "resposta": "A lei federal não marca horário.",
+      "texto": "Perturbar o sossego com gritaria, som alto ou barulho de animal é contravenção. O horário de silêncio, quando existe, vem da regra da cidade ou do condomínio.",
+      "trecho": ["Perturbar alguém o trabalho ou o sossego alheios:", "abusando de instrumentos sonoros ou sinais acústicos;", "provocando ou não procurando impedir barulho produzido por animal de que tem a guarda"],
+      "chaves": ["barulho", "barulho vizinho", "vizinho barulhento", "som alto", "som alto vizinho", "silencio", "silencio 22", "perturbacao sossego", "cachorro latindo", "festa vizinho"]
+    },
+    {
+      "slug": "informacao-do-governo", "tema": "governo", "caminho": "federal/leis-ordinarias/2011/lei-12527-2011-11-18", "art": "10",
+      "pergunta": "Preciso dizer por que quero uma informação do governo?",
+      "resposta": "Não.",
+      "texto": "O órgão não pode exigir o motivo. A resposta sai em até 20 dias, prorrogáveis por mais 10, e o serviço é gratuito (arts. 11 e 12).",
+      "trecho": ["São vedadas quaisquer exigências relativas aos motivos determinantes da solicitação de informações de interesse público"],
+      "chaves": ["acesso informacao", "pedir informacao", "pedido informacao", "informacao publica", "informacao governo", "transparencia pedido", "lai prazo", "prazo lai"]
+    },
+    {
+      "slug": "meus-dados", "tema": "governo", "caminho": "federal/leis-ordinarias/2018/lei-13709-2018-08-14", "art": "19",
+      "pergunta": "Posso saber que dados uma empresa tem sobre mim?",
+      "resposta": "Pode.",
+      "texto": "A empresa responde na hora, em formato simplificado, ou em até 15 dias, com a origem dos dados e a finalidade do uso. Não custa nada (art. 18).",
+      "trecho": ["em formato simplificado, imediatamente; ou", "fornecida no prazo de até 15 (quinze) dias, contado da data do requerimento do titular"],
+      "chaves": ["meus dados", "dados pessoais", "dados empresa", "vazamento dados", "excluir dados", "apagar dados", "lgpd direitos"]
+    },
+    {
+      "slug": "firma-reconhecida", "tema": "governo", "caminho": "federal/leis-ordinarias/2018/lei-13726-2018-10-08", "art": "3",
+      "pergunta": "Órgão público pode exigir firma reconhecida?",
+      "resposta": "Não.",
+      "texto": "O servidor compara a assinatura com a do documento de identidade ou vê você assinar. Cópia autenticada também não: ele mesmo compara com o original.",
+      "trecho": ["é dispensada a exigência de:", "reconhecimento de firma,", "autenticação de cópia de documento"],
+      "chaves": ["firma reconhecida", "reconhecer firma", "reconhecimento firma", "copia autenticada", "autenticar copia", "autenticar documento", "autenticacao copia"]
+    }
+  ]
+}

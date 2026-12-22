@@ -208,6 +208,7 @@ details.tecnico > p { margin: 6px 0 0; font-family: var(--mono); font-size: .812
 .vazio.grande .busca-grande { margin-top: 20px; }
 .acoes-vazio { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 16px 0 0 !important; }
 .vazio.grande .acoes-vazio { justify-content: flex-start; margin-top: 20px !important; }
+.vazio.grande .acoes-vazio + p { margin-top: 20px; }
 
 /* ------------------------------------------------------------------ trilha, cabeças e blocos */
 .trilha { margin: 20px 0 12px; font-size: .875rem; color: var(--suave); }
@@ -282,6 +283,26 @@ details.tecnico > p { margin: 6px 0 0; font-family: var(--mono); font-size: .812
 .curiosas .recente strong { font-size: 1.125rem; }
 .curiosas .recente span { color: var(--texto-2); font-size: .9375rem; }
 .curiosas .recente .de-onde { margin-top: auto; padding-top: 6px; font-size: .8125rem; color: var(--suave); }
+/* perguntas do dia a dia: na capa, a resposta abre com um toque; em /direitos, fica à vista */
+.duvidas, .direitos { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 400px), 1fr)); gap: 10px 12px; }
+.duvidas { align-items: start; }
+.bloco:has(> .duvidas:empty) { display: none; }
+.duvida { border: 1px solid var(--borda); border-radius: 10px; background: var(--superficie); }
+.duvida:hover { border-color: var(--realce); }
+.duvida summary { display: flex; align-items: center; min-height: 52px; padding: 10px 14px; border-radius: 10px; font: 600 1.0625rem/1.3 var(--serifa); }
+.duvida summary::before { color: var(--realce); }
+.duvida p { margin: 0; padding: 0 16px 4px 34px; color: var(--texto-2); line-height: 1.5; }
+.duvida p strong { color: var(--texto); }
+.duvida .direito-fonte { padding-bottom: 8px; }
+.direito { display: flex; flex-direction: column; gap: 10px; min-width: 0; padding: 18px 20px 10px; border: 1px solid var(--borda); border-radius: 12px; background: var(--superficie); }
+.direito:target { border-color: var(--realce); box-shadow: 0 0 0 4px var(--anel); }
+.direito h3 { margin: 0; font: 600 1.1875rem/1.28 var(--serifa); letter-spacing: -.008em; }
+.direito p { margin: 0; }
+.direito blockquote { margin: 0; padding-left: 14px; border-left: 3px solid var(--realce-borda); color: var(--texto-2); font: 400 .9375rem/1.5 var(--serifa); overflow-wrap: anywhere; }
+.direito-fonte { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 12px; font-size: .875rem; }
+.direito-fonte a { display: inline-flex; align-items: center; min-height: var(--alvo); }
+.direito > .direito-fonte { margin-top: auto; }
+.direito-fonte .botao { margin: 0 -10px; padding: 0 10px; font-size: .875rem; }
 .rota-interna #capa { display: none; }
 .sem-dados { margin-top: 16px; }
 .nota-local { margin: 12px 0 0; font-size: .8125rem; color: var(--suave); }
@@ -396,6 +417,12 @@ select:focus-visible { outline: 2px solid var(--foco); outline-offset: -1px; box
 .melhor strong { grid-column: 1; font: 600 1.125rem/1.3 var(--serifa); }
 .melhor-ref { grid-column: 1; font-size: .875rem; color: var(--texto-2); }
 .melhor > svg.icone { grid-column: 2; grid-row: 1 / span 3; width: 22px; height: 22px; color: var(--realce); }
+
+.resposta { max-width: 720px; margin: 0 0 24px; padding: 14px 18px 6px; border: 1px solid var(--realce-borda); border-radius: 10px; background: var(--realce-fundo); }
+.resposta h2 { margin: 4px 0 6px; font-size: 1.1875rem; line-height: 1.3; }
+.resposta h2 a { color: inherit; text-decoration: none; }
+.resposta h2 a:hover { text-decoration: underline; }
+.resposta p { margin: 0; line-height: 1.5; }
 
 /* o contador e a ordem no alto, os filtros embaixo deles e as pastas na coluna da esquerda; em tela estreita, tudo menos o contador abre por um botão */
 .busca-grade { display: grid; grid-template: auto auto 1fr / 240px minmax(0, 1fr) auto; column-gap: 40px; align-items: start; }
@@ -709,6 +736,8 @@ dialog.folha.sem-modal { position: fixed; inset: auto 0 0 0; z-index: 60; margin
   .busca-grande .busca-caixa { height: 54px; padding-left: 14px; }
   .busca-grande .botao { padding: 0 16px; }
   .exemplos a, .ficha-link { padding: 0 14px; }
+  .fichas.corridas { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: calc(50% - 50vw); padding: 4px calc(50vw - 50%); }  /* numa linha só, de ponta a ponta da tela */
+  .fichas.corridas a { flex: none; }
   .da-busca h1 { font-size: 1.375rem; }  /* o que a pessoa buscou já está no campo, logo abaixo */
   .trilha .meio { display: none; }
   .trilha .reticencias { display: flex; }
@@ -768,7 +797,7 @@ dialog.folha.sem-modal { position: fixed; inset: auto 0 0 0; z-index: 60; margin
   @page { margin: 18mm 16mm; }
   html { scroll-padding-top: 0; }
   body { display: block; font-size: 11pt; }
-  .topo, .rodape, .pular, .recados, .trilha, .busca, .acoes, .doc-leitura, .lateral, .flutuante, .vizinhas, .detalhes, .norma-atual, .procurar, dialog, .esqueleto { display: none !important; }
+  .topo, .rodape, .pular, .recados, .trilha, .busca, .acoes, .doc-leitura, .lateral, .flutuante, .vizinhas, .detalhes, .norma-atual, .procurar, .fichas.corridas, .direito .botao, dialog, .esqueleto { display: none !important; }
   main { padding: 0; }
   .env { max-width: none; padding: 0; }
   .doc { max-width: none; }
@@ -784,6 +813,8 @@ dialog.folha.sem-modal { position: fixed; inset: auto 0 0 0; z-index: 60; margin
   .texto pre { max-height: none; white-space: pre-wrap; }
   .texto a[target="_blank"]::after { content: " <" attr(href) ">"; font-size: 8.5pt; word-break: break-all; vertical-align: 0; }
   .aviso, .selo { background: none; border-color: #999; break-inside: avoid; }
+  .direitos { display: block; }
+  .direito { margin-bottom: 8pt; break-inside: avoid; }
   .so-impressao { display: block; margin-top: 12pt; padding-top: 6pt; border-top: 1px solid #999; color: #333; font-size: 9pt; }
 }
 

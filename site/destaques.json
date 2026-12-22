@@ -1,5 +1,5 @@
 {
-  "capa": ["caramelo", "arrependimento", "tatuagem-em-animal", "capoeira-ja-foi-crime", "capital-do-pe-de-moleque", "opala"],
+  "capa": ["caramelo", "feriado-na-copa", "tatuagem-em-animal", "capoeira-ja-foi-crime", "capital-do-pe-de-moleque", "opala"],
   "codigos": [
     {"slug": "constituicao", "apelidos": ["constituicao-federal", "cf"], "buscas": ["constituição federal de 1988", "constituição de 1988", "cf 88", "cf 1988", "carta magna"], "sigla": "CF", "nome": "Constituição Federal", "ref": "de 1988, com o ADCT", "caminho": "constituicao", "descricao": "Constituição Federal de 1988 na íntegra, com o ADCT, sumário, link para cada artigo e para o texto do Planalto.", "fonte": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"},
     {"slug": "codigo-civil", "apelidos": ["cc"], "sigla": "CC", "nome": "Código Civil", "ref": "Lei 10.406/2002", "caminho": "federal/leis-ordinarias/2002/lei-10406-2002-01-10"},
@@ -55,11 +55,5 @@
     {"slug": "proibido-para-mulheres", "caminho": "federal/decretos-lei/1941/del-3199-1941-04-14", "art": "54", "tema": "historia", "titulo": "1941: esporte proibido para mulheres", "texto": "O decreto-lei vetava às mulheres os esportes “incompativeis com as condições de sua natureza”. Não vale mais."},
     {"slug": "lei-aurea", "caminho": "federal/leis-ordinarias/1888/lei-3353-1888-05-13", "art": "1", "tema": "historia", "titulo": "A lei que acabou com a escravidão tem dois artigos", "texto": "É a Lei Áurea, de 13 de maio de 1888. Cabe inteira na tela do celular."},
     {"slug": "escolas-de-1827", "caminho": "federal/leis-ordinarias/1827/lei-sn-1827-10-15-s27", "art": "1", "tema": "historia", "titulo": "A lei de 1827 que mandou abrir escolas pelo Império", "texto": "É de 15 de outubro, o mesmo dia em que hoje se comemora o Dia do Professor."}
-  ],
-  "direitos": [
-    {"slug": "arrependimento", "caminho": "federal/leis-ordinarias/1990/lei-8078-1990-09-11", "art": "49", "tema": "compras", "titulo": "Comprei pela internet e me arrependi. Posso devolver?", "texto": "Sim. São 7 dias para desistir de compra feita fora da loja, contados da assinatura ou do recebimento, com o dinheiro de volta."},
-    {"slug": "material-escolar", "caminho": "federal/leis-ordinarias/1999/lei-9870-1999-11-23", "art": "1", "tema": "escola", "titulo": "A escola pode pedir material de uso coletivo?", "texto": "Não. O contrato não pode obrigar a família a pagar nem a fornecer material de uso coletivo."},
-    {"slug": "faltas", "caminho": "federal/decretos-lei/1943/del-5452-1943-05-01", "art": "473", "tema": "trabalho", "titulo": "Quais faltas não descontam do salário?", "texto": "A CLT lista doze casos, como casamento, doação de sangue e levar filho pequeno ao médico."},
-    {"slug": "dirigir-de-chinelo", "caminho": "federal/leis-ordinarias/1997/lei-9503-1997-09-23", "art": "252", "tema": "transito", "titulo": "Posso dirigir de chinelo?", "texto": "Depende do chinelo: a infração é usar calçado que não se firme nos pés ou atrapalhe os pedais."}
   ]
 }

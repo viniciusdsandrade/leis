@@ -14,7 +14,9 @@ palavras da ementa, navegação pelas pastas e leitura de cada norma, com sumár
 cada artigo, para as normas que o texto cita e para a fonte oficial. A Constituição, os códigos, as
 leis federais desde 1988 e as normas mais citadas têm página própria, com endereço curto nos casos
 mais procurados ([/leis/cdc](https://viniciusdsandrade.github.io/leis/cdc),
-[/leis/clt](https://viniciusdsandrade.github.io/leis/clt)); para agentes de IA, há o
+[/leis/clt](https://viniciusdsandrade.github.io/leis/clt)). As
+[perguntas do dia a dia](https://viniciusdsandrade.github.io/leis/direitos) trazem uma resposta curta,
+o trecho da lei e o link do artigo. Para agentes de IA, há o
 [llms.txt](https://viniciusdsandrade.github.io/leis/llms.txt). O site é refeito a cada
 atualização deste repositório. A página
 [O que o acervo cobre](https://viniciusdsandrade.github.io/leis/#/cobertura) mostra os anos de cada
@@ -143,6 +145,8 @@ scripts/catalogo_site.py             catálogo e índice de busca do site de con
 scripts/paginas_site.py              páginas das normas, capa, mapa do site e llms.txt
 scripts/marcacao_site.py             o Markdown de uma norma em HTML, com as mesmas âncoras do leitor
 site/                                o site de consulta, publicado no GitHub Pages
+site/direitos.json                   as perguntas do dia a dia: se a lei muda, a pergunta sai do site, com
+                                     um aviso na geração, até alguém rever a resposta e a data da conferência
 .github/workflows/auditoria.yml      auditoria e testes no CI
 .github/workflows/site.yml           gera o catálogo e publica o site a cada atualização da main
 .githooks/pre-commit                 regenera PROGRESSO.md, progresso.svg e a tabela "O acervo" a cada commit
