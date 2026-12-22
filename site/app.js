@@ -205,6 +205,12 @@
     return location.origin + location.pathname + codificar(caminho.replace(/\.md$/, '')) + (artigo ? '#art-' + artigo : '');
   }
 
+  // Onde a norma se lê: na página própria, se o catálogo diz que ela tem uma, ou aqui no leitor.
+  function linkDeLeitura(caminho, marcas, artigo) {
+    if (marcas & TEM_PAGINA) return codificar(caminho.replace(/\.md$/, '')) + (artigo ? '#art-' + artigo : '');
+    return '#/d/' + codificar(caminho) + (artigo ? '?art=' + artigo : '');
+  }
+
   function urlTexto(caminho) {
     return 'https://raw.githubusercontent.com/' + estado.repo + '/' + estado.commit + '/' + codificar(caminho);
   }
@@ -272,7 +278,7 @@
     var v = ler('recentes', []), saida = [];
     if (!Array.isArray(v)) return saida;
     v.forEach(function (r) {
-      if (r && caminhoValido(r.c) && typeof r.t === 'string' && r.t) saida.push({ c: r.c, t: r.t, e: typeof r.e === 'string' ? r.e : '' });
+      if (r && caminhoValido(r.c) && typeof r.t === 'string' && r.t) saida.push({ c: r.c, t: r.t, e: typeof r.e === 'string' ? r.e : '', p: r.p ? 1 : 0 });
     });
     return saida;
   }
@@ -706,7 +712,7 @@
         saida.push({ icone: 'relogio', nome: b, extra: 'Busca recente', href: '#/busca?q=' + encodeURIComponent(b) });
       });
       recentesGuardados().slice(0, 3).forEach(function (r) {
-        saida.push({ icone: 'documento', nome: r.t, extra: 'Vista há pouco', href: '#/d/' + codificar(r.c) });
+        saida.push({ icone: 'documento', nome: r.t, extra: 'Vista há pouco', href: linkDeLeitura(r.c, r.p && TEM_PAGINA) });
       });
       return saida.slice(0, limite);
     }
@@ -722,7 +728,7 @@
     });
     codigos.sort(function (a, b) { return (b === exato) - (a === exato); });
     codigos.slice(0, 3).forEach(function (c) {
-      saida.push({ icone: 'documento', nome: completar(c.nome, palavras), extra: c.ref, fim: c.sigla, href: '#/d/' + codificar(c.caminho) });
+      saida.push({ icone: 'documento', nome: completar(c.nome, palavras), extra: c.ref, fim: c.sigla, href: linkDeLeitura(c.caminho, TEM_PAGINA) });
     });
     var pastas = pastasParaSugerir().filter(function (p) { return comeca.every(function (re) { return re.test(p.chave); }); });
     var primeira = comeca[0];
@@ -985,7 +991,7 @@
           anunciar('Histórico apagado deste navegador.');
         } }, 'Limpar histórico')),
       docs.length ? el('ul', { class: 'recentes' }, docs.slice(0, 6).map(function (r) {
-        return el('li', null, el('a', { class: 'recente', href: '#/d/' + codificar(r.c) }, el('strong', null, r.t), r.e ? el('span', null, r.e) : null));
+        return el('li', null, el('a', { class: 'recente', href: linkDeLeitura(r.c, r.p && TEM_PAGINA) }, el('strong', null, r.t), r.e ? el('span', null, r.e) : null));
       })) : null,
       buscas.length ? el('p', { class: 'fichas' }, el('span', null, 'Buscas recentes:'), buscas.slice(0, 6).map(function (b) {
         return el('a', { class: 'ficha-link', href: '#/busca?q=' + encodeURIComponent(b) }, b);
@@ -1426,7 +1432,7 @@
       el('span', { class: 'norma-data' }, doc[3] ? dataBR(doc[3]) : ''),
       el('div', { class: 'norma-corpo' },
         noDaPasta && noDaPasta !== arvore ? el('a', { class: 'norma-local', href: '#/p/' + codificar(noDaPasta.caminho) }, nomeDaPasta(noDaPasta)) : null,
-        el('a', { class: 'norma-titulo' + (caixaAlta(titulo) ? ' caixa-alta' : ''), href: '#/d/' + codificar(caminho) }, realce(titulo, re)),
+        el('a', { class: 'norma-titulo' + (caixaAlta(titulo) ? ' caixa-alta' : ''), href: linkDeLeitura(caminho, doc[6]) }, realce(titulo, re)),
         resumo ? el('p', { class: 'norma-resumo' + (doTexto ? ' do-texto' : '') + (caixaAlta(resumo) ? ' caixa-alta' : '') },
           doTexto ? el('span', { class: 'visualmente-oculto' }, 'Início do texto: ') : null, realce(resumo, re)) : null,
         el('p', { class: 'norma-meta' },
@@ -1546,9 +1552,9 @@
     return -1;
   }
 
-  function registrarRecente(caminho, titulo, ementa) {
+  function registrarRecente(caminho, titulo, ementa, marcas) {
     var lista = recentesGuardados().filter(function (r) { return r.c !== caminho; });
-    lista.unshift({ c: caminho, t: titulo, e: ementa ? (ementa.length > 140 ? ementa.slice(0, 139).trim() + '…' : ementa) : '' });
+    lista.unshift({ c: caminho, t: titulo, e: ementa ? (ementa.length > 140 ? ementa.slice(0, 139).trim() + '…' : ementa) : '', p: marcas & TEM_PAGINA ? 1 : 0 });
     gravar('recentes', lista.slice(0, MAX_RECENTES));
   }
 
@@ -1742,16 +1748,16 @@
       var aoLado = vizinhasPeloNumero(dados.docs, indice, /^jurisprudencia\//.test(ctx.pasta)), ant = aoLado[0], prox = aoLado[1];
       if (ant || prox) {
         vizinhas = el('nav', { class: 'vizinhas', 'aria-label': 'Outras normas desta pasta' },
-          ant ? el('a', { class: 'vizinha', rel: 'prev', href: '#/d/' + codificar(caminhoDe(ctx.pasta, ant[0] + '.md')) },
+          ant ? el('a', { class: 'vizinha', rel: 'prev', href: linkDeLeitura(caminhoDe(ctx.pasta, ant[0] + '.md'), ant[6]) },
             el('small', null, icone('seta-esq'), 'Anterior na pasta'), el('strong', null, semMarcas(ant[1]))) : null,
-          prox ? el('a', { class: 'vizinha proxima', rel: 'next', href: '#/d/' + codificar(caminhoDe(ctx.pasta, prox[0] + '.md')) },
+          prox ? el('a', { class: 'vizinha proxima', rel: 'next', href: linkDeLeitura(caminhoDe(ctx.pasta, prox[0] + '.md'), prox[6]) },
             el('small', null, 'Próxima na pasta', icone('seta-dir')), el('strong', null, semMarcas(prox[1]))) : null);
       }
     }
     trocar(ctx.corpo, grade, vizinhas,
       el('p', { class: 'so-impressao' }, 'Texto informativo, que não substitui a publicação oficial' + (fonte ? ' (' + fonte + ')' : '') +
         '. Impresso de ' + enderecoDaNorma(ctx.caminho, marcas, true) + ' em ' + dataBR(new Date().toISOString().slice(0, 10)) + '.'));
-    registrarRecente(ctx.caminho, titulo, ementa);
+    registrarRecente(ctx.caminho, titulo, ementa, marcas);
     cabecaPronta(ctx.minha);
 
     function abrirRelacoes() {
@@ -3701,7 +3707,7 @@
     faixa.setStart(ini.no, ini.pos);
     faixa.setEnd(fim.no, fim.pos);
     if (faixa.cloneContents().querySelector('a')) return;  // link dentro de link não existe em HTML
-    var link = el('a', { class: 'citada', href: '#/d/' + codificar(achada.caminho) + (c.artigo ? '?art=' + c.artigo : ''),
+    var link = el('a', { class: 'citada', href: linkDeLeitura(achada.caminho, achada.marcas, c.artigo),
       title: (c.artigo ? 'Art. ' + nomeDoArtigo(c.artigo) + ' · ' : '') + achada.titulo + (achada.resumo ? '. ' + achada.resumo : '') +
         (achada.marcas & SEM_VIGOR ? ' (sem vigor, segundo a fonte)' : '') });
     link.appendChild(faixa.extractContents());
@@ -3979,7 +3985,7 @@
 
     var itens = analisarConsulta(consulta);
     var melhor = consulta ? apelidos.get(semPontuacao(consulta)) : null;
-    var cartao = melhor ? el('a', { class: 'melhor', href: '#/d/' + codificar(melhor.caminho) },
+    var cartao = melhor ? el('a', { class: 'melhor', href: linkDeLeitura(melhor.caminho, TEM_PAGINA) },
       el('span', { class: 'melhor-rotulo' }, 'Talvez você procure'), el('strong', null, melhor.nome), el('span', { class: 'melhor-ref' }, melhor.ref), icone('seta-dir')) : null;
     if (!itens.length) {
       if (!consulta && !nav.inicial && !nav.restaurar) proximoFoco = '.busca-grande input';
