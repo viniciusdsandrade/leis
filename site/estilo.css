@@ -332,6 +332,14 @@ select:focus-visible { outline: 2px solid var(--foco); outline-offset: -1px; box
 .ferramentas .contador { margin-left: auto; min-height: 44px; display: flex; align-items: center; gap: .3em; }
 .ferramentas .contador:empty { display: none; }
 .resultados .ferramentas .contador { margin-left: 0; margin-right: auto; }
+.filtro-busca { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; margin: 0 0 16px; font-size: .9375rem; color: var(--texto-2); }
+.filtro-periodo { display: flex; align-items: center; gap: 8px; }
+.filtro-periodo input { width: 72px; height: 44px; padding: 0 10px; font-size: 1rem; font-variant-numeric: tabular-nums; color: var(--texto); background: var(--superficie); border: 1px solid var(--borda-campo); border-radius: 10px; }
+.filtro-periodo input::placeholder { color: var(--suave); opacity: 1; }
+.filtro-periodo input:invalid { border-color: var(--perigo); }
+.filtro-vigor { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; }
+.filtro-vigor input { width: 18px; height: 18px; margin: 0; accent-color: var(--realce); }
+.filtro-limpar { display: inline-flex; align-items: center; min-height: 44px; }
 .rotulado { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
 .rotulado label { font-size: .8125rem; font-weight: 600; color: var(--texto-2); }
 .rotulado .campo { width: min(320px, 100%); }
