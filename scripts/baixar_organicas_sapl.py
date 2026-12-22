@@ -239,6 +239,7 @@ def ficha_conferida(host, identificador):
     `observacao_numero` e `observacao_data`; `recorte` ({"de", "ate"}) tira o ato de um anexo com outros atos;
     `epigrafes_conferidas` são os números de outras normas que o anexo traz sem ser outro ato;
     `artigo_inicial_conferido` aceita o ato que não abre com o art. 1º (a promulgação só dos artigos vetados);
+    `artigos_que_a_lei_nao_tem` são os números que ela salta, conferidos na imagem;
     `situacao` é a da norma inteira, quando a nota do anexo a diz."""
     if not FICHAS_CONFERIDAS.exists():
         return {}
@@ -250,7 +251,7 @@ def com_a_ficha_conferida(norma, conferida):
     nova = {**norma, **{c: conferida[c] for c in ("numero", "data", "ementa") if c in conferida}}
     if "numero" in conferida:
         milhar = f"{int(conferida['numero']):,}".replace(",", ".")
-        nova["__str__"] = re.sub(r"(?i)(n[º°o.]+\s*)\d[\d.]*", lambda m: m[1] + milhar, nova["__str__"], count=1)
+        nova["__str__"] = re.sub(r"(?i)(n[º°o.]+\s*)\d(?:[\d.,]*\d)?", lambda m: m[1] + milhar, nova["__str__"], count=1)
     if "data" in conferida:
         nova["__str__"] = titulo_com_data(nova["__str__"], conferida["data"])
     return nova
@@ -910,7 +911,7 @@ def executar(fontes, rps, modo="organicas", max_documentos=0, ano_filtro=None, s
                                 lexico = lexico_do_municipio(pasta_municipio, cache)
                             corpo, motivo = corpo_de_fonte(b_texto, url, colunas=livro_de_leis, carimbo_1doc=host in HOSTS_CARIMBO_1DOC,
                                                            timbre=host in HOSTS_TIMBRE_COM_FIO,
-                                                           leiaute=(*HOSTS_LEIAUTE[host], lexico) if host in HOSTS_LEIAUTE else None)
+                                                           leiaute=(*HOSTS_LEIAUTE[host], lexico, conferida.get("artigos_que_a_lei_nao_tem", ())) if host in HOSTS_LEIAUTE else None)
                             if motivo:
                                 raise RuntimeError(motivo)
                             notas_texto = [nota_recorte] if nota_recorte else []

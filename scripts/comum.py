@@ -2169,9 +2169,9 @@ def ocr_vision(caminho, linhas=False, prazo=600):
     return r.stdout.decode("utf-8", "replace"), erro
 
 
-def ocr_dupla(bruto):
+def ocr_dupla(bruto, dpi=None):
     """As páginas do PDF escaneado, cada uma com as duas leituras do Vision e a posição das linhas (ocr.swift --dupla), ou None
-    sem o Vision nesta máquina. A página girada vai como imagem, que o pdftoppm já endireita."""
+    sem o Vision nesta máquina. A página girada vai como imagem, que o pdftoppm já endireita; com `dpi`, vão todas, nessa resolução."""
     if not os.path.exists(OCR_BIN):
         return None
     with _ocr_vagas, tempfile.TemporaryDirectory() as tmp:
@@ -2179,8 +2179,8 @@ def ocr_dupla(bruto):
         with open(pdf, "wb") as f:
             f.write(bruto)
         arquivos = [pdf]
-        if any(rotacao_das_paginas(pdf)):
-            arquivos = [_pagina_em_imagem(pdf, k, tmp, f"g{k}", "-png", "-r", "300") for k in range(1, numero_de_paginas(pdf) + 1)]
+        if dpi or any(rotacao_das_paginas(pdf)):
+            arquivos = [_pagina_em_imagem(pdf, k, tmp, f"g{k}", "-png", "-r", str(dpi or 300)) for k in range(1, numero_de_paginas(pdf) + 1)]
         paginas = []
         for arquivo in arquivos:
             lido = _servidor_ocr.ler(arquivo, "--dupla", 1800) if arquivo else None
@@ -2194,9 +2194,9 @@ def ocr_dupla(bruto):
 VERIFICACAO_1DOC = re.compile(r"(?i)c[óo]digo para verifica[çc][ãa]o\b.*assinado digitalmente")
 
 
-def escaneado_para_md(paginas, topo, pe, vocabulario):
+def escaneado_para_md(paginas, topo, pe, vocabulario, saltos=()):
     """(corpo, None) ou (None, motivo) das páginas de ocr_dupla, com os parágrafos e as tabelas pela posição na página. `topo` e
-    `pe`: as frases do timbre e do rodapé do órgão (leiaute_ocr.sem_timbre)."""
+    `pe`: as frases do timbre e do rodapé do órgão (leiaute_ocr.sem_timbre); `saltos`: os artigos que a lei não tem."""
     paginas = [p for p in paginas if not (p and VERIFICACAO_1DOC.search(" ".join(linha[6] for linha in p["t"])))]
     palavras, acordo = leitura_dupla.acordo(paginas)
     if palavras > 500 and acordo < 0.8:
@@ -2211,7 +2211,7 @@ def escaneado_para_md(paginas, topo, pe, vocabulario):
         return None, "artigos dentro de tabela: página do diário em duas colunas; revisar"
     texto = leiaute_ocr.rotulos_em_sequencia(leiaute_ocr.separar_artigos(leiaute_ocr.sem_restos_do_timbre(texto)))
     corpo = leiaute_ocr.com_tabelas(texto_pdf_para_md(texto, manter_numeros=True), tabelas)
-    ausente = leiaute_ocr.artigo_ausente(corpo)
+    ausente = leiaute_ocr.artigo_ausente(corpo, saltos)
     if ausente:
         return None, f"o art. {ausente} não aparece no texto que o OCR leu; conferir na imagem"
     return corpo, None
@@ -2232,12 +2232,24 @@ def camada_de_ocr(bruto):
                     for c in imagens))
 
 
+# o trecho que o Vision pula numa resolução ele costuma ler em outra: das 122 leis de João Pessoa retidas por isso, 1 em cada 2 se resolve a 200 dpi
+RELEITURAS_DPI, PAGINAS_DA_RELEITURA = (200, 300, 150), 25
+LEITURA_INCOMPLETA = re.compile(r"não aparece no texto que o OCR leu|há texto que o OCR não leu|os dois leitores do OCR só concordam")
+
+
 def pdf_lido_da_imagem(bruto, leiaute):
-    """(corpo, motivo) do PDF pela imagem das páginas, com `leiaute` = (frases do timbre, frases do rodapé, vocabulário)."""
+    """(corpo, motivo) do PDF pela imagem das páginas, com `leiaute` = (frases do timbre, frases do rodapé, vocabulário e, se houver, os
+    artigos que a lei não tem). A leitura incompleta é refeita em outras resoluções."""
     paginas = ocr_dupla(bruto)
     if paginas is None:
         return None, "PDF escaneado, e a leitura dupla do Vision só roda no macOS"
     corpo, motivo = escaneado_para_md(paginas, *leiaute)
+    if motivo and LEITURA_INCOMPLETA.search(motivo) and len(paginas) <= PAGINAS_DA_RELEITURA:
+        for dpi in RELEITURAS_DPI:
+            relido, outro = escaneado_para_md(ocr_dupla(bruto, dpi), *leiaute)
+            if not outro:
+                corpo, motivo = relido, None
+                break
     if motivo or len(re.sub(r"\W", "", corpo)) < 80:
         return None, motivo or "PDF sem texto legível (nem por OCR)"
     if CARIMBO_1DOC_OCR.search(corpo):

@@ -2449,5 +2449,651 @@
    "data": "2026-06-23",
    "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 19/06/2026."
   }
+ },
+ "sapl.joaopessoa.pb.leg.br": {
+  "79": {
+   "sha256_fonte": "93757019992470e53a59e8bb8774aceaad9ac8e98397f358df834f3fd58ebbd2",
+   "data": "2005-05-25",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 01/06/2005."
+  },
+  "80": {
+   "sha256_fonte": "93f12250de7b6f66741a84eb036086aa5a90132e07de131e5c267e1533bcd17d",
+   "data": "2005-05-25",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 01/06/2005."
+  },
+  "105": {
+   "sha256_fonte": "1393020caa710c25e5b8b73370704a911099167cf8a4867436c06a5810881d13",
+   "data": "2004-07-07",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 07/07/2005."
+  },
+  "165": {
+   "sha256_fonte": "0da60acd1ff6f65ec70c0ad02ea58185e41727f80763b18c208faf9730d81bf1",
+   "epigrafes_conferidas": [
+    "10326"
+   ],
+   "observacao_numero": "Número da ficha do SAPL, que cabe na sequência das leis; a epígrafe do anexo traz 10.326, que é de outra lei."
+  },
+  "177": {
+   "sha256_fonte": "205981bb4ea60352436e3ebf14975fec38e0be86693d02bdcd8d4233e1144e65",
+   "retida": "o anexo é o da Lei 10.221, e não o desta"
+  },
+  "209": {
+   "sha256_fonte": "086f56318b209ca184e92c4f231ccbf7724e7446d255e7f762a5ed7feb863d6d",
+   "data": "2004-12-20",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 28/12/2004."
+  },
+  "232": {
+   "sha256_fonte": "ff30fd7a9213c9a72fa75029d10b27fafea599241f1b17ec0032307ff4685b65",
+   "epigrafes_conferidas": [
+    "10288"
+   ],
+   "observacao_numero": "Número da ficha do SAPL, que cabe na sequência das leis; a epígrafe do anexo traz 10.288, que é de outra lei."
+  },
+  "428": {
+   "sha256_fonte": "8e45c76b27f6c9afa7d54de2ea6276a7f10882dcf5f6baf9821aedd8bbf52eea",
+   "data": "2002-10-31",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 31/10/2005."
+  },
+  "437": {
+   "sha256_fonte": "71d882994e7111d776ebd31641c0e1b46801adb9b1e677be6f217907506abf6d",
+   "data": "2002-12-27",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 27/12/2005."
+  },
+  "450": {
+   "sha256_fonte": "4a7d6f01685ef68890bb776a30d4dd274d1031a7f6e075565288a81dfda4f849",
+   "data": "2002-12-27",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 27/12/2005."
+  },
+  "607": {
+   "sha256_fonte": "ee7ac9015ce7bd1a5d017c6bd6d82552800d560c96414f62ac7b257a2b252479",
+   "data": "2003-11-28",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 01/12/2003."
+  },
+  "651": {
+   "sha256_fonte": "f9880554356f21c23d8e0e65447de53a345214e1911346be19fc3137d40676df",
+   "data": "2003-12-30",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 30/12/2005."
+  },
+  "789": {
+   "sha256_fonte": "2fa0d5ebde0c5588157d18e7266c39f818c874e2aec49198eec014a725bd5351",
+   "data": "2003-07-22",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 22/07/2005."
+  },
+  "1027": {
+   "sha256_fonte": "11266cb7d6eb3bf5d1fe36f756129c0e36f8cabac19f30d7f50239df463d666c",
+   "retida": "o anexo é o da Lei 10.688, e não o desta"
+  },
+  "1033": {
+   "sha256_fonte": "8b9f77604a938bf6ae0375bd3fa2ffe3d0875c835e1eda1d292a9e9d9a7bce58",
+   "data": "2005-12-12",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 20/12/2005."
+  },
+  "1176": {
+   "sha256_fonte": "8b40a96fca295fc9def9e5f8277b84eed6f2b6bfbaea5e329daa6c4a05a03b95",
+   "data": "2005-12-26",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 26/11/2005."
+  },
+  "12536": {
+   "sha256_fonte": "df7ca631b4f251506bd3db01b0b3030d02b04cda74ba4cd1b9068abefd3d2222",
+   "data": "2006-06-05",
+   "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 05/06/2004."
+  },
+  "13020": {
+   "sha256_fonte": "5331fd90c7eefba56fc96cf4b435d0ef6494f1f3bbcc3e555587a73ee4b956db",
+   "data": "2003-12-15",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 29/12/2003."
+  },
+  "13021": {
+   "sha256_fonte": "1c8faa3556ef5516fee7c0ef661943b559e180b995a1d96a01c46cdd054db158",
+   "data": "2003-12-15",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 29/12/2003."
+  },
+  "13040": {
+   "sha256_fonte": "3b8524cae73487e389de3b9c6860b90cf2a0573de12d2f1380323de8640a70d0",
+   "retida": "o anexo é o da Lei 10.823, e não o desta"
+  },
+  "13128": {
+   "sha256_fonte": "6aa4dbe2fa7edbaa1bda989648d0e4307a5b5701a8513cf6e58db2e90f7006c0",
+   "retida": "o anexo é o da Lei 10.860, e não o desta"
+  },
+  "13210": {
+   "sha256_fonte": "b8b57dadecbf2541f6660be51bc765334fb3772015fd25500154224a55ff6500",
+   "data": "2006-11-22",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 22/12/2006."
+  },
+  "13224": {
+   "sha256_fonte": "a52bff46425c4624b2d3c1ae68801cd2d8af859c75339c6e7b52387290144b32",
+   "data": "2006-12-04",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 09/12/2006."
+  },
+  "13250": {
+   "sha256_fonte": "35564312bf1b01ae44e7896f8435c5dd8d751ac722b76537cf3e4fe6d97c9b7d",
+   "numero": "10927",
+   "observacao_numero": "Número da epígrafe, que falta na sequência das fichas; a ficha do SAPL traz 10948."
+  },
+  "13257": {
+   "sha256_fonte": "4cf056d5165dbddc60f5be1dfc85532afd7618cbf5db9b43e247e4167f6c78b8",
+   "numero": "10934",
+   "observacao_numero": "Número da epígrafe, que falta na sequência das fichas; a ficha do SAPL traz 10947."
+  },
+  "13267": {
+   "sha256_fonte": "9d1ca77ef9b5b41e34d97da90bf35ca510190dd5cfe6b780a7cad42fb6dadf8b",
+   "data": "2006-12-28",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 31/12/2006."
+  },
+  "13334": {
+   "sha256_fonte": "b8ad273fa0268545d289b29ad089c770b23823463228020f456a04ab081a1cde",
+   "retida": "o anexo é o da Lei 10.898, e não o desta"
+  },
+  "13380": {
+   "sha256_fonte": "070a0c9274db80b0c320a167f183eb60960b29e4e91ff55c2ef6793ee6ebd3f7",
+   "data": "2007-04-30",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 30/05/2007."
+  },
+  "13686": {
+   "sha256_fonte": "4d8831e0ea767977a1a4914c14a3417c64f3fde902c8a4f6212ad165ba800606",
+   "data": "2007-10-26",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 25/10/2007."
+  },
+  "13752": {
+   "sha256_fonte": "abaf80e8a2ab45e8294488fefcd027d159701285289917940cd3fdc20a5f6b55",
+   "numero": "11281",
+   "observacao_numero": "Número da epígrafe, que falta na sequência das fichas; a ficha do SAPL traz 11302."
+  },
+  "14153": {
+   "sha256_fonte": "d3b40608192b4af481283c8894ed7cfd09848e34ba999902a36540d81eda7e81",
+   "data": "2008-11-07",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 01/11/2008."
+  },
+  "14310": {
+   "sha256_fonte": "242d76a06efa36cea37a137c144cdc93318c77c0eaf820437dc7360f3985bedb",
+   "recorte": {
+    "ate": "LEI N° 11.710"
+   }
+  },
+  "14334": {
+   "sha256_fonte": "e2ebe42ef1bcf451324bcb108eca63dd677e4ca8d96a57811e7e69219df7871b",
+   "data": "2008-12-18",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 18/12/2009."
+  },
+  "14362": {
+   "sha256_fonte": "3167329641ed3f9ddd1c28d0960d5deb3decef55c3106267b1c28a24a21da3a1",
+   "epigrafes_conferidas": [
+    "8305"
+   ]
+  },
+  "14400": {
+   "sha256_fonte": "bf9d58d8a3576b800e3fde7a15013d8c90af8ddf4039dfa31d513309a323c370",
+   "data": "2009-09-25",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 21/09/2009."
+  },
+  "14401": {
+   "sha256_fonte": "34e50edaf873d8059fb12dd47d8c995276103d2dd74686fae3d762a1ec9d7aa2",
+   "data": "2009-09-25",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 21/09/2009."
+  },
+  "14402": {
+   "sha256_fonte": "806ec3350dd0701f2f9ab760ed900099b1a7b9f91ad811fffac893bf42efcbd8",
+   "data": "2009-09-25",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 21/09/2009."
+  },
+  "14403": {
+   "sha256_fonte": "92e999c9bc7e0afeacdf05b770611764eb2c23af3049099885cfd3d06168f2d4",
+   "data": "2009-09-25",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 21/09/2009."
+  },
+  "15242": {
+   "sha256_fonte": "3d54b4a754cfbadd70b71314b8aede59c67c405dfcbee6c2dfaa947335a91fc8",
+   "data": "2012-01-20",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 20/12/2012."
+  },
+  "15289": {
+   "sha256_fonte": "74e26479750d4d464bb50babb8d0c6a3bba2e2f3a9b8c199170f19ce22a31133",
+   "recorte": {
+    "ate": "LEI N° 12.343"
+   }
+  },
+  "15316": {
+   "sha256_fonte": "f8d32c15112d7a8fb255a065f5fbf48c2d012e7492a664699dfe885ae75afa93",
+   "data": "2012-02-14",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 13/02/2012."
+  },
+  "15317": {
+   "sha256_fonte": "1d23b541c1bdffad983d5166bb8d14eb7c823c04783c1d75975470f454898daf",
+   "data": "2012-02-14",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 13/02/2012."
+  },
+  "15318": {
+   "sha256_fonte": "a68ab60f51cf55992fc79b52fd251135e6a1b23c6d91f7527c162a107e93c370",
+   "data": "2012-02-14",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 13/02/2012."
+  },
+  "15319": {
+   "sha256_fonte": "ab628b510c3e29b40019f4f152379bdb09c3d2822c57abdf780f51819356db7e",
+   "data": "2012-02-14",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 13/02/2012."
+  },
+  "15320": {
+   "sha256_fonte": "7adba042f07380ed0e3dcbb2dc23012a714995f5a87dddfbd7fe7a7a50a40f13",
+   "data": "2012-02-14",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 13/02/2012."
+  },
+  "15321": {
+   "sha256_fonte": "f67443e0ab6ba0458462d2a4084d885c071fd16f5b4ab1f418f3c685ec288499",
+   "data": "2012-02-14",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 13/02/2012."
+  },
+  "15322": {
+   "sha256_fonte": "b634e1bf82e761eb03ae6a9add783eed13bd7e4faacd37fd661f77c06786172f",
+   "data": "2012-02-14",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 13/02/2012."
+  },
+  "15323": {
+   "sha256_fonte": "80ab52d3842526479b9106a03a2727d59fe5284a47629fc47ac0148a9800362d",
+   "data": "2012-02-14",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 13/02/2012."
+  },
+  "15324": {
+   "sha256_fonte": "3292c37c932ab39de5d1ab091cd217b399adee9cd0ed4c803f82775c2f8b334b",
+   "data": "2012-02-14",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 13/02/2012."
+  },
+  "15325": {
+   "sha256_fonte": "2f5d42abad74bea7ad7c149d8fde9aca0c58de38b591332d34ba88fbcd11d21e",
+   "data": "2012-02-14",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 13/02/2012."
+  },
+  "15326": {
+   "sha256_fonte": "2cc210b5b3c2243576050ce4f51c3079c4a7874cb9cdfcff732bc41baee42771",
+   "data": "2012-02-14",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 13/02/2012."
+  },
+  "15327": {
+   "sha256_fonte": "05c385962baf1b9d3518066a59d5f0accddfe99cd9757883c8d0136b65ccbde6",
+   "data": "2012-02-14",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 13/02/2012."
+  },
+  "15328": {
+   "sha256_fonte": "49d7fd92eb9cf3d851dcc52947e76bfac1088c3367b073f0d2234c706037a03a",
+   "data": "2012-02-14",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 13/02/2012."
+  },
+  "15329": {
+   "sha256_fonte": "e6bd4455d3f8a40369e43066682b597a3de3484a7b37047fb93ec2985ea1b090",
+   "data": "2012-02-14",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 13/02/2012."
+  },
+  "15839": {
+   "sha256_fonte": "8c0775c92fd153b8248799513d41628c6b65678b2839eddef6357d1b5b74ba6e",
+   "epigrafes_conferidas": [
+    "1872"
+   ],
+   "observacao_numero": "Número da ficha do SAPL, que cabe na sequência das leis; a epígrafe do anexo traz 1.872, que é de outra lei."
+  },
+  "15957": {
+   "sha256_fonte": "15abe4ce0fb4763a38a741a78ea9e4c079e7f01ce8acf28d786e751f254a7cb4",
+   "data": "2013-08-26",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 16/08/2013."
+  },
+  "16175": {
+   "sha256_fonte": "d05ac05406d44baa2ae05126466e98731bbdc47b799622842f1a2495b320994d",
+   "retida": "o anexo é o da Lei 12.768, e não o desta"
+  },
+  "16361": {
+   "sha256_fonte": "31aed2e74237b343e8cf66a9e8c10deeffbbe9871f559a79f296eb925151d624",
+   "data": "2014-07-10",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 26/06/2014."
+  },
+  "16362": {
+   "sha256_fonte": "0f1e15ec73a9f3411b8dd0120fa6af151acd1ee963c8f9e891648faa75451102",
+   "numero": "12853",
+   "observacao_numero": "Número da epígrafe, que falta na sequência das fichas; a ficha do SAPL traz 12."
+  },
+  "16373": {
+   "sha256_fonte": "3ef59c390de291a3cbe0a75ed5dad1a02a1f76737314ae0b0f2d11b6e511ca96",
+   "retida": "o anexo é o da Lei 12.764, e não o desta"
+  },
+  "16395": {
+   "sha256_fonte": "c7e1b4791c211e13df1e1593e7a4c46bb699b3612d2004740e28fe7ae8f8c4ed",
+   "data": "2014-09-04",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 09/09/2014."
+  },
+  "16509": {
+   "sha256_fonte": "1b381a0fd0807a20a7958a3ed76380f68f19a3000bbb147e9c2acaca66fbdf3c",
+   "data": "2015-01-20",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 14/02/2015."
+  },
+  "16514": {
+   "sha256_fonte": "15263d58667d60033d3b14289405c2a277b71da8dbb8aa08c71f4d3c409b3882",
+   "data": "2015-01-20",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 14/02/2015."
+  },
+  "16523": {
+   "sha256_fonte": "e9d0089ce703cdb91f4e076b9003cae61fd21aedca4d4e673bc84491a3db0058",
+   "data": "2015-01-15",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 10/01/2015."
+  },
+  "16537": {
+   "sha256_fonte": "702a8d38ddfabad4a19d5e3225b8f076d156c4bc1207cadbb9e0c67f7ad371ed",
+   "data": "2015-01-15",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 15/02/2015."
+  },
+  "16818": {
+   "sha256_fonte": "19cc9f20ba355665c8a539f4f42b92b122072ad6eef7649523597b15c0a2da44",
+   "retida": "o anexo é o da Lei 12.971, e não o desta"
+  },
+  "16852": {
+   "sha256_fonte": "5c1a35c2e4c64f01ca2dc23f17e154788af5b2650cf8d43b4587c247919c9b75",
+   "data": "2015-11-12",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 29/10/2015."
+  },
+  "16862": {
+   "sha256_fonte": "2b5df9b147e256cd896f027c51de5773fcaa14e85d8116f44a3600d83a3a0212",
+   "data": "2015-11-30",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 30/11/2016."
+  },
+  "16870": {
+   "sha256_fonte": "b8a9cec8746ce51d85e1b45daea799d4fc7f9ac86bd928a4bbfd28de5e22c2e7",
+   "data": "2015-12-11",
+   "observacao_data": "Data da epígrafe no texto integral, que cabe na sequência das leis; a ficha do SAPL traz 19/12/2015, a da publicação."
+  },
+  "16877": {
+   "sha256_fonte": "00c5a6747650289d6ec463826129621530ecb22ba75b84da0be134f7f49c4141",
+   "numero": "13118",
+   "observacao_numero": "Número da epígrafe, que falta na sequência das fichas; a ficha do SAPL traz 1178."
+  },
+  "16883": {
+   "sha256_fonte": "0aa94220cfbe4c7e707329d93c40947aba19176af8f006c09f53416a15de4f7a",
+   "data": "2015-12-22",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 26/12/2015."
+  },
+  "16890": {
+   "sha256_fonte": "188b34058a240b2d3bb1c4e15703702bafc8e6297a0fde1117a1108beba2a79c",
+   "data": "2015-12-22",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 22/01/2015."
+  },
+  "16934": {
+   "sha256_fonte": "fabe0477ffd4349cb4a499c3d6521f09a101293aad51f346663b6872792a10c9",
+   "retida": "decreto legislativo cadastrado como lei"
+  },
+  "16935": {
+   "sha256_fonte": "3532108007c1c0d5d0dfd05b7e13e392498da28591b940b0861cda34198c576a",
+   "retida": "decreto legislativo cadastrado como lei"
+  },
+  "16959": {
+   "sha256_fonte": "134ae99a7f4025bfb5fd665c46916bd2f4017adf9d72f8dd278ca84b5db9f236",
+   "data": "2016-01-22",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 22/12/2016."
+  },
+  "17029": {
+   "sha256_fonte": "4e2e2ed9685d0632228481a391786268f34b30c2bdbe4883aed9997f6b913498",
+   "epigrafes_conferidas": [
+    "13091",
+    "11089"
+   ]
+  },
+  "17080": {
+   "sha256_fonte": "faa569173384e8dc3875d0ea1a298df1d59531c7a181c85b2375b97724306f62",
+   "data": "2016-05-30",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 30/04/2016."
+  },
+  "17087": {
+   "sha256_fonte": "cc110d37e08eb9e15f889696f61cbdc43301cf5dc296978b5d73386199173150",
+   "data": "2016-07-01",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 16/07/2016."
+  },
+  "17252": {
+   "sha256_fonte": "c382dd134ab7d29099019e2f74469d56e926519c2d21a0b8bad0d625346b0776",
+   "data": "2016-09-12",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 11/09/2016."
+  },
+  "17399": {
+   "sha256_fonte": "dcb33a27410caa9c8829975a0c5cb53230659d399152d1d7c374aa661e4692b6",
+   "data": "2017-03-24",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 24/04/2017."
+  },
+  "17400": {
+   "sha256_fonte": "70af27f50962f48f4309b52c588e0c3e80d9ab77dc745df02161400796458876",
+   "data": "2017-03-24",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 24/04/2017."
+  },
+  "17401": {
+   "sha256_fonte": "718960fc6a72ddbc0b897ac0cb98ab9973e9d4c7540fef4adc7391262ca71bf9",
+   "data": "2017-03-24",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 24/04/2017."
+  },
+  "17405": {
+   "sha256_fonte": "dcbce59905abbe2732833e7966a573df959c15b155d8bf7d7d02593c020f16d9",
+   "data": "2017-03-24",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 24/04/2017."
+  },
+  "17466": {
+   "sha256_fonte": "d2711ad0980852f4ea164e916dbc520be80f2cc5d90cfee95e1f40d84473f2b3",
+   "observacao_data": "Data da ficha do SAPL, que cabe na sequência das leis e na data da publicação; a epígrafe e o fecho do anexo trazem 16/08/2017."
+  },
+  "17468": {
+   "sha256_fonte": "154a65d796ba0ffd1e42f65d242ad664434edbb60ba76ca2ecb6da9cf3b09b8b",
+   "data": "2017-06-09",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 06/06/2017."
+  },
+  "17572": {
+   "sha256_fonte": "e2a4e773dcfc0679091a3b4dfd82c0bc7f991f022b873aeb8dd18a6581338736",
+   "data": "2017-09-06",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 06/10/2017."
+  },
+  "17736": {
+   "sha256_fonte": "d24a534d9f315888af9c2f6e7d8b558585b5fbb5468783d3b8b458bba1be0fd3",
+   "data": "2017-10-20",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 20/09/2017."
+  },
+  "17737": {
+   "sha256_fonte": "14a1d98e33c4168ed684be1e53b5a575991c7bc30bcf1ce79a8fe4e03e6cec60",
+   "data": "2018-02-21",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 06/12/2017."
+  },
+  "17751": {
+   "sha256_fonte": "a879aee22df0c8e17f280eb7cc594b5d3da915e2c8ce236db01aa739e76d6a43",
+   "data": "2018-04-18",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 24/04/2018."
+  },
+  "17793": {
+   "sha256_fonte": "2c2aeeba72aa3c954ba8b1ee5a10a81e51d1f20272d0e1b3ab9a58c1474aadad",
+   "retida": "decreto legislativo cadastrado como lei"
+  },
+  "17825": {
+   "sha256_fonte": "ea77d7b8166de3d8a6d0ce34c7b52f432d7b5b1ca909d88e7764b66e1a747f3c",
+   "data": "2018-06-11",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 11/07/2018."
+  },
+  "17924": {
+   "sha256_fonte": "6b967e1f865f904e6c2eb3c7607bf17803aea8c5809a51c98de9986bd328f589",
+   "numero": "13673",
+   "observacao_numero": "Número da epígrafe, que falta na sequência das fichas; a ficha do SAPL traz 13691."
+  },
+  "17989": {
+   "sha256_fonte": "c8e9bb48662f87b0947ed308a77e004adf211d751417ab52edb37bb72f7eb57b",
+   "epigrafes_conferidas": [
+    "11388"
+   ]
+  },
+  "18041": {
+   "sha256_fonte": "19d9a0eb5e4f967d1b4387b54e6b3038339e1e243517046fbff56754b6cbd541",
+   "data": "2019-06-04",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 04/07/2019."
+  },
+  "18201": {
+   "sha256_fonte": "c84f68282ab7a76e98c91c69983e604e8a5440287a1f7c66717cba80b1e61ff5",
+   "data": "2019-11-21",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 23/11/2019."
+  },
+  "18206": {
+   "sha256_fonte": "c07d18ef2cf78c1c9c4292247f027706fa61358bb89a469e742cc094126a770e",
+   "epigrafes_conferidas": [
+    "13379"
+   ],
+   "observacao_numero": "Número da ficha do SAPL, que cabe na sequência das leis; a epígrafe do anexo traz 13.379, que é de outra lei."
+  },
+  "18262": {
+   "sha256_fonte": "a062189c2363c2a7f453c0d6a463029e43bf23408bb4295edfcee6614f973eed",
+   "numero": "13900",
+   "observacao_numero": "Número da epígrafe, que falta na sequência das fichas; a ficha do SAPL traz 13910."
+  },
+  "18339": {
+   "sha256_fonte": "a3b2cee7752a0cdb358e742ea1e28e3f2690837c613cb7c0ef2366665b0a1658",
+   "data": "2020-06-11",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 14/06/2020."
+  },
+  "18349": {
+   "sha256_fonte": "b608b4fed6ecf1a0a29fcc78253df33c2c6961922abb2be622ff2a08af92d69d",
+   "data": "2020-07-02",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 16/07/2020."
+  },
+  "18372": {
+   "sha256_fonte": "a6ce2a78eeffd7d5562eba8970de34157fd87cc75604782f5879929cd6e4f2a1",
+   "data": "2020-08-24",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 21/08/2020."
+  },
+  "18479": {
+   "sha256_fonte": "b27fc5bc323934bb50fe7abbc3fc8ece0878beaaa1d6e7a5b196e3dc41ce8255",
+   "data": "2020-12-30",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 31/12/2020."
+  },
+  "18557": {
+   "sha256_fonte": "b288663df87df98708c2c63838577a0f1a9b580a9e8490eb288f473c66ec98cd",
+   "data": "2021-06-08",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 06/06/2021."
+  },
+  "18744": {
+   "sha256_fonte": "d665cedc6a230fcd58f66bc475d6b5909b6241a8026ee468fec16367e2f3546f",
+   "data": "2021-08-10",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 28/12/2021."
+  },
+  "18994": {
+   "sha256_fonte": "300c609667c74ac628586a516334027737a591a079ac903547d0959d6bacae54",
+   "observacao_data": "Data da ficha do SAPL, que cabe na sequência das leis e na data da publicação; a epígrafe e o fecho do anexo trazem 17/11/2022."
+  },
+  "19147": {
+   "sha256_fonte": "070b40b364bf58563144d35c726ddc4c03722a1dd3fbdd090983149d2793f393",
+   "retida": "mesma lei da ficha 17970 (Lei 13.719/2019), com o número de outra"
+  },
+  "19255": {
+   "sha256_fonte": "2fccdc55fe39089f78c2ec6d7744a7d24c8a9849ba5317fa77b164c2f85b80eb",
+   "data": "2022-05-05",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 11/11/2022."
+  },
+  "19300": {
+   "sha256_fonte": "fcfe3160b73377bf91543212eb03845c103cdc0693b9ce79ffb1a4a546223f4a",
+   "data": "2023-03-22",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 20/03/2023."
+  },
+  "19301": {
+   "sha256_fonte": "d89972b4a437b6537d53e62c59fc44f644374557e369cc0a14bc6bfbee0517cf",
+   "data": "2023-03-22",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 20/03/2023."
+  },
+  "19398": {
+   "sha256_fonte": "2b16b11feb80f2842c0553c9146c3c168fdd89ade31b7493839c4d734777a755",
+   "data": "2023-05-26",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 23/05/2023."
+  },
+  "19399": {
+   "sha256_fonte": "999daca7b571301bb65747d41073143f74f1f9006f1efc3c027b678b87925ade",
+   "data": "2023-05-26",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 23/05/2023."
+  },
+  "19400": {
+   "sha256_fonte": "752e47bbf4490341717811543aae3a6ce8f7cecc70711322986dd0d953e34327",
+   "data": "2023-05-26",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 23/05/2023."
+  },
+  "19451": {
+   "sha256_fonte": "96c6f4d170f10b428a685f3fcdb1346974638cc693f2cb76668c561ffde9238d",
+   "observacao_data": "Data da ficha do SAPL, que cabe na sequência das leis e na data da publicação; a epígrafe e o fecho do anexo trazem 17/11/2022."
+  },
+  "19452": {
+   "sha256_fonte": "f1dd19bc32c94add9fcee0c168c0ad69d763ae3838b80de7081fc2896f04335d",
+   "observacao_data": "Data da ficha do SAPL, que cabe na sequência das leis e na data da publicação; a epígrafe e o fecho do anexo trazem 11/11/2022."
+  },
+  "19577": {
+   "sha256_fonte": "30ed3cedfd1bf3ba2be4ce4e56367a3ba287b8d4a771eb82b97688ae553d16e0",
+   "data": "2023-10-05",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 06/10/2023."
+  },
+  "19697": {
+   "sha256_fonte": "71ea6bd28ffe207af53fa9e69cd1783bae9b30b6efe5032dad2f6b96e093e757",
+   "epigrafes_conferidas": [
+    "203"
+   ]
+  },
+  "19834": {
+   "sha256_fonte": "09736e647f1941c81056906a6204c3e95b1aec044f567cf05be7e50ec23a4e2c",
+   "data": "2024-03-08",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 15/03/2024."
+  },
+  "19880": {
+   "sha256_fonte": "def7f12b764c7c8f3e03ce6b17606078556107dbbff539b13fdcd28bdb15fb1d",
+   "retida": "o anexo é o da Lei 15.142, e não o desta"
+  },
+  "19884": {
+   "sha256_fonte": "ad9cdc6a14b7a9fe5890a1fe65b406590f90d3f69bebc69c8eb50a2876db70c2",
+   "data": "2024-04-09",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 10/04/2024."
+  },
+  "21706": {
+   "sha256_fonte": "d31f99889c58b34e1f259b2b3c3eab9227d5b823d1e875bd68842a1042789239",
+   "epigrafes_conferidas": [
+    "15322"
+   ],
+   "observacao_numero": "Número da ficha do SAPL, que cabe na sequência das leis; a epígrafe do anexo traz 15.322, que é de outra lei."
+  },
+  "22010": {
+   "sha256_fonte": "85aefeb1c811259574d6c1cfe5ce9de1295dd25d356fff05f17cfdb078469408",
+   "data": "2025-01-08",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 09/01/2025."
+  },
+  "22127": {
+   "sha256_fonte": "e2e8d94e939aea3b7bc12d083fc5b05d919555e3b60d4787284b3c161c42a41b",
+   "retida": "mesma lei da ficha 13855 (Lei 11.390/2008), com o número de outra"
+  },
+  "22321": {
+   "sha256_fonte": "cf672f82a62ea1696e41ded83288dfb095679bfc96ca97f11a92f27909225d2b",
+   "data": "2017-11-29",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 29/11/2018."
+  },
+  "22342": {
+   "sha256_fonte": "5e8a65acb5d222fbdc6f95a611b3fe4e30f906c4bde1975032a729872ef191bc",
+   "retida": "o anexo é o da Lei 15.624, e não o desta"
+  },
+  "22398": {
+   "sha256_fonte": "701fc1bdaa4dc9e01ffe4c69a0a94b9d6626cf9dc88aaaf00d88845d6178a63b",
+   "numero": "15649",
+   "observacao_numero": "Número da epígrafe, que falta na sequência das fichas; a ficha do SAPL traz 15,649."
+  },
+  "22603": {
+   "sha256_fonte": "6c8222242efa564c4189f95825657bd322303e3541ef8043ef07033aaee0ad89",
+   "data": "2026-02-26",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 27/02/2026."
+  },
+  "22664": {
+   "sha256_fonte": "f78bdca695c6df6317b7fcbf13846c487b7c137b808b10b9d85040f15129dd29",
+   "recorte": {
+    "ate": "LEI ORDINÁRIA N° 15.816"
+   }
+  },
+  "22799": {
+   "sha256_fonte": "4683f3ccfaa387da2d6f099b9e1e7891da960aeae8556fa982d6943e55421fad",
+   "data": "2026-06-18",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 19/06/2026."
+  },
+  "22804": {
+   "sha256_fonte": "79a3a94090d05f161343be02c5a2ffff106696ed7ea5cf54f993a58403c03a1d",
+   "data": "2026-06-19",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 18/06/2026."
+  },
+  "22873": {
+   "sha256_fonte": "174e535637975d1d0a96e5342ba424cbe127c31a628bbb8594a039f38fbed53f",
+   "data": "2026-08-17",
+   "observacao_data": "Data da epígrafe e do fecho no texto integral; a ficha do SAPL traz 24/08/2026."
+  }
  }
 }

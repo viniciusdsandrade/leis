@@ -403,13 +403,13 @@ def artigos_que_faltam(texto):
     return texto
 
 
-def artigo_ausente(corpo):
+def artigo_ausente(corpo, saltos=()):
     """O número do artigo que falta entre dois dos dispositivos do Markdown ("**Art. 3º**", "**Art. 5º**"), ou None. O começo da lei
-    conta: a que abre no art. 2º perdeu o 1º."""
+    conta: a que abre no art. 2º perdeu o 1º. `saltos`: os números que a própria lei não tem, conferidos na imagem."""
     numeros = [int(n) for n in re.findall(r"(?m)^\*\*Art\. ?(\d{1,3})\b", corpo.replace("º", " ").replace("°", " "))]
-    if numeros and numeros[0] == 2 and not re.search(r"(?i)\*\*artigo [úu]nico|\*\*art\. [úu]nico", corpo):
+    if numeros and numeros[0] == 2 and 1 not in saltos and not re.search(r"(?i)\*\*artigo [úu]nico|\*\*art\. [úu]nico", corpo):
         return 1
-    return next((a + 1 for a, b in zip(numeros, numeros[1:]) if b == a + 2 and a + 1 not in numeros), None)
+    return next((a + 1 for a, b in zip(numeros, numeros[1:]) if b == a + 2 and a + 1 not in numeros and a + 1 not in saltos), None)
 
 
 def rotulos_em_sequencia(texto):

@@ -185,6 +185,28 @@ class NoConversor(unittest.TestCase):
         self.assertIsNone(motivo)
         self.assertNotIn("verificação", corpo)
 
+    def test_artigo_que_o_leitor_pulou_e_procurado_em_outra_resolucao(self):
+        lidas = []
+
+        def ocr(_, dpi=None):
+            lidas.append(dpi)
+            return [dpi]
+
+        faltando, inteira = (None, "o art. 2 não aparece no texto que o OCR leu; conferir na imagem"), ("**Art. 1º** Fica criada. " * 9, None)
+        with mock.patch.object(comum, "ocr_dupla", ocr), mock.patch.object(
+                comum, "escaneado_para_md", lambda paginas, *_: inteira if paginas == [300] else faltando):
+            corpo, motivo = comum.pdf_lido_da_imagem(b"%PDF", (TOPO, PE, VOCABULARIO))
+        self.assertIsNone(motivo)
+        self.assertIn("Fica criada", corpo)
+        self.assertEqual(lidas, [None, 200, 300])
+        with mock.patch.object(comum, "ocr_dupla", ocr), mock.patch.object(comum, "escaneado_para_md", lambda *_: faltando):
+            self.assertEqual(comum.pdf_lido_da_imagem(b"%PDF", (TOPO, PE, VOCABULARIO)), faltando)
+
+    def test_artigo_que_a_lei_nao_tem(self):
+        corpo = "**Art. 1º** Fica denominada.\n\n**Art. 3º** Esta Lei entra em vigor.\n"
+        self.assertEqual(leiaute.artigo_ausente(corpo), 2)
+        self.assertIsNone(leiaute.artigo_ausente(corpo, [2]))
+
     def test_sem_o_vision_o_documento_fica_retido(self):
         with mock.patch.object(comum, "extrair_texto", return_value=(None, "")), mock.patch.object(comum, "ocr_dupla", return_value=None):
             self.assertEqual(comum.documento_para_md(b"%PDF-1.4", "x.pdf", leiaute=(TOPO, PE, VOCABULARIO)),
