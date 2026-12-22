@@ -18,6 +18,7 @@ Saída, dentro de --saida (com --estatico, os arquivos do site vão junto):
 
     dados/atual.json                 a versão publicada; o site o lê sem cache
     dados/<versão>/estado.json       commit, datas, totais e parâmetros da busca
+    novidades.xml                    feed Atom das normas federais mais recentes (só com --estatico)
     dados/<versão>/arvore.json       árvore de pastas, com contagens e intervalos de ids
     dados/<versão>/datas.json        ano e vigência de cada norma, em sequências na ordem dos ids
     dados/<versão>/p/<pasta>.json    normas da pasta (`p/_raiz.json` para a Constituição)
@@ -48,12 +49,16 @@ import threading
 import time
 import unicodedata
 from array import array
+from xml.sax.saxutils import escape
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 AREAS = ("federal", "estaduais", "municipais", "reguladores", "jurisprudencia", "tratados")
 SOLTOS = ("constituicao.md",)
 PENDENCIAS = "scripts/dados/pendencias-integralidade-publicadas/"
 RELACOES = "federal/_relacoes/"  # relacoes_federais.py
+# as pastas federais das normas recentes, na ordem em que saem as do mesmo dia. Os decretos legislativos, quase todos de concessão de rádio, encheriam a lista
+RECENTES = ("emendas-constitucionais", "leis-complementares", "leis-ordinarias", "medidas-provisorias", "decretos")
+RECENTES_NA_CAPA, RECENTES_NO_FEED = 6, 60
 LIMITE_RELACOES = 500  # relações listadas por norma: um decreto de 1991 revoga, sozinho, 49 mil
 LETRA_DA_RELACAO = {"revoga": "r", "altera": "a", "acrescenta": "c", "regulamenta": "g", "retifica": "t", "consolida": "o", "sucede": "s", "menciona": "m",
                     "converte": "v"}
@@ -730,6 +735,39 @@ def deltas(ids):
     return saida
 
 
+def normas_recentes(por_pasta_docs, hoje):
+    """[(pasta, doc), …] das normas federais mais novas, da mais recente à mais antiga. A data depois de `hoje` é erro do cadastro."""
+    lista = []
+    for pasta, docs in por_pasta_docs.items():
+        partes = pasta.split("/")
+        if partes[0] == "federal" and len(partes) > 1 and partes[1] in RECENTES:
+            lista += [(pasta, d) for d in docs if re.fullmatch(r"\d{4}-\d{2}-\d{2}", d[3] or "") and d[3] <= hoje]
+    lista.sort(key=lambda x: (x[1][3], -RECENTES.index(x[0].split("/")[1]), int(re.sub(r"\D", "", x[1][4]) or 0)), reverse=True)
+    return lista[:RECENTES_NO_FEED]
+
+
+def feed(recentes, url, data_commit):
+    """O Atom das normas recentes. A data de cada entrada é a da norma, e não a da coleta."""
+    entradas = "".join(f"""<entry>
+<id>{escape(url)}#/d/{escape(pasta)}/{escape(d[0])}.md</id>
+<title>{escape(d[1])}</title>
+<link href="{escape(url)}#/d/{escape(pasta)}/{escape(d[0])}.md"/>
+<updated>{d[3]}T00:00:00-03:00</updated>
+<summary>{escape(d[2])}</summary>
+</entry>
+""" for pasta, d in recentes)
+    return f"""<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="pt-BR">
+<id>{escape(url)}novidades.xml</id>
+<title>Legislação brasileira: normas federais recentes</title>
+<link rel="self" href="{escape(url)}novidades.xml"/>
+<link href="{escape(url)}"/>
+<updated>{data_commit}</updated>
+<author><name>Legislação brasileira em texto aberto</name></author>
+{entradas}</feed>
+"""
+
+
 def versionar_referencias(pagina, estatico):
     """Acrescenta ?v=<hash do conteúdo> aos .js e .css locais da página.
 
@@ -750,6 +788,15 @@ def versionar_referencias(pagina, estatico):
 
     with open(pagina, "w", encoding="utf-8") as f:
         f.write(REFERENCIA.sub(versionar, html))
+
+
+def endereco_do_site(pagina):
+    """O endereço público, que a página declara em og:url, ou None."""
+    if not os.path.isfile(pagina):
+        return None
+    with open(pagina, encoding="utf-8") as f:
+        m = re.search(r'<meta property="og:url" content="([^"]+/)">', f.read())
+    return m and m[1]
 
 
 def repo_github(repo):
@@ -804,6 +851,7 @@ def gerar(args):
     postings = collections.defaultdict(lambda: array("I"))
     municipios = collections.defaultdict(collections.Counter)
     inicio_pasta = {}
+    docs_federais = {}  # {pasta: docs}, para as normas recentes
     federais = {}  # {caminho: (título, data, sem vigor?)}, para as relações
     contagem = collections.Counter()
     anos, sem_vigor = array("H"), array("B")  # por id
@@ -846,6 +894,8 @@ def gerar(args):
             contagem["pendentes"] += bool(marcas & PENDENTE)
             i += 1
         dados = {"tipos": tipos, "docs": docs}
+        if pasta.startswith("federal/"):
+            docs_federais[pasta] = docs
         if pend:
             dados["pend"] = pend
         gravar_json(os.path.join(base, arquivo_pasta(pasta)), dados)
@@ -918,12 +968,13 @@ def gerar(args):
         gravar_json(os.path.join(base, "b", prefixo + ".json"), termos_balde)
 
     frequentes = sorted(postings, key=lambda t: -len(postings[t]))[:40]
+    recentes = normas_recentes(docs_federais, data_commit[:10])
     estado = {
         "versao": versao, "commit": commit, "data_commit": data_commit,
         "gerado_em": datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat(),
         "repo": args.repo_github or repo_github(repo), "total": total, "pastas": len(pastas),
         "marcas": {"sem_vigor": SEM_VIGOR, "inicio_do_texto": INICIO_DO_TEXTO, "ocr": OCR, "pendente": PENDENTE},
-        "contagem": dict(contagem),
+        "contagem": dict(contagem), "recentes": recentes[:RECENTES_NA_CAPA],
         "busca": {"versao_termos": VERSAO_TERMOS, "prefixo": PREFIXO, "stop": sorted(STOP),
                   "termos": len(postings), "arquivos_proprios": proprios, "baldes": len(baldes)},
     }
@@ -939,6 +990,10 @@ def gerar(args):
                 os.makedirs(os.path.dirname(destino), exist_ok=True)
                 shutil.copyfile(origem, destino)
         versionar_referencias(os.path.join(saida, "index.html"), args.estatico)
+        url = endereco_do_site(os.path.join(saida, "index.html"))
+        if url:
+            with open(os.path.join(saida, "novidades.xml"), "w", encoding="utf-8") as f:
+                f.write(feed(recentes, url, data_commit))
         open(os.path.join(saida, ".nojekyll"), "w").close()
 
     if args.cache:

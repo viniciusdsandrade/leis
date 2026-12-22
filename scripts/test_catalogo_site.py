@@ -10,6 +10,7 @@ import sys
 import tempfile
 import threading
 import unittest
+from xml.etree import ElementTree
 from unittest.mock import patch
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -277,6 +278,18 @@ class Geracao(unittest.TestCase):
             soma += d
             saida[soma >> 1] = soma & 1
         return saida
+
+    def test_normas_recentes(self):
+        doc = lambda nome, data, numero="1": [nome, "Título & " + nome, "Ementa <b>", data, numero, 0, 0]
+        docs = {"federal/decretos/2026": [doc("dec-2", "2026-12-03", "2"), doc("dec-futuro", "2062-01-01")],
+                "federal/leis-ordinarias/2026": [doc("lei-9", "2026-12-03", "9"), doc("lei-10", "2026-12-03", "10"), doc("lei-sd", "")],
+                "federal/resolucoes-senado/2026": [doc("rsf-1", "2026-12-04")]}
+        recentes = catalogo_site.normas_recentes(docs, "2026-12-22")
+        self.assertEqual([d[0] for _p, d in recentes], ["lei-10", "lei-9", "dec-2"])
+        raiz = ElementTree.fromstring(catalogo_site.feed(recentes, "https://exemplo.org/leis/", "2026-12-22T10:00:00-03:00"))
+        ns = {"a": "http://www.w3.org/2005/Atom"}
+        self.assertEqual(raiz.find("a:entry/a:title", ns).text, "Título & lei-10")
+        self.assertEqual(raiz.find("a:entry/a:link", ns).get("href"), "https://exemplo.org/leis/#/d/federal/leis-ordinarias/2026/lei-10.md")
 
     def test_versao_e_total(self):
         self.assertEqual(ler_json(self.tmp, "saida", "dados", "atual.json")["versao"], self.commit[:12])
