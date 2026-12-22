@@ -439,7 +439,6 @@ def no_site(secoes, programa, entrada):
     return json.loads(r.stdout)
 
 
-@com_o_site
 class MotivoDaPendencia(unittest.TestCase):
     def test_o_jargao_da_revisao_vira_frase_e_o_resto_fica_como_esta(self):
         for motivo, inicio in (("Suplemento próprio referido pelo decreto ausente da transcrição: somente fecho, assinaturas, nota", "O ato remete a um anexo que a página"),
@@ -453,6 +452,7 @@ class MotivoDaPendencia(unittest.TestCase):
                 self.assertTrue(catalogo_site.motivo_legivel(motivo).startswith(inicio), catalogo_site.motivo_legivel(motivo))
 
 
+@com_o_site
 class Situacao(unittest.TestCase):
     def test_a_pagina_da_norma_segue_a_mesma_regra(self):
         casos = [dict(revogada=None, forca_legal_fonte='["NotInForce"]'), dict(revogada=None, forca_legal_fonte="[]"),
