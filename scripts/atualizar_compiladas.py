@@ -8,6 +8,9 @@ ou foi copiado da fonte antes da última mudança. O texto da página do Portal 
     fica entre "~~" (se o arquivo só tem uma errata, não há o que comparar, e a data da epígrafe também tem de ser a mesma);
   - a página cita cada lei ou decreto que, segundo a base do Senado, mudou dispositivos dela depois do texto atual.
 
+Os anexos são comparados um a um. O que a página não traz continua no arquivo, depois do texto novo e com um aviso. As publicações que
+baixar_federal.py pôs depois do texto (`publicacoes_posteriores`: retificações e vetos derrubados) também continuam.
+
 Às vezes a base só diz que uma lei mudou a norma, sem o dispositivo, e a página não mostra mudança nenhuma: o arquivo fica com o texto original e
 ganha `texto_conferido_em`, o dia da conferência. O que não passa também fica como está, com o motivo em federal/_compiladas_pendentes.jsonl.
 As páginas ficam em federal/_fonte/planalto-compiladas/, fora do git: rodar de novo não as pede outra vez.
@@ -41,13 +44,29 @@ PARTE_DA_NORMA = re.compile(r"(?i)\b(?:art(?:s|igos?)?\b|incisos?|al[íi]neas?|p
 # o parágrafo que só avisa onde saíram os anexos ou por que o texto foi republicado, e o dispositivo que só tem uma nota: "Art. 19-X (Vide Lei nº 15.390)"
 ACESSORIO = re.compile(r"(?im)^.*\b(?:publicad[oa]s?|republica-se|republicad[oa]|republica[çc][ãa]o)\b.*\b(?:suplement|incorre[çc])\S*.*$|^\W*Art\.?\s*[\d.]+[ºo°]?(?:-[A-Z]{1,2})?\W*\([^()]*\)\W*$")
 MESES = ("janeiro", "fevereiro", "marco", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro")
-SECAO_POSTERIOR = re.compile(r"\n## ")
 RISCADO = re.compile(r"~~.*?~~", re.S)
-ARTIGO = re.compile(r"(?m)^[*“‘'\"_ ~|]*Art\.?\s*(\d[\d.]*)(?:\s*[ºo°])?(?:(?:-\s?|\s-|(?<=[\dº]))([A-Z]{1,2})\b)?(.*)")
+ARTIGO = re.compile(r"(?m)^[*“‘'\"_ ~|]*Art\s?\.?\s*(\d[\d.]*)(?:\s*[ºo°])?(?:(?:-\s?|\s-|(?<=[\dº]))([A-Z]{1,2})\b)?(.*)")
+DISPOSITIVO = re.compile(r"(?im)^\W*art(?:igo)?\b\W*(?:\d|[úu]nico\b|primeiro\b|l\s?[ºo°])")
+PREAMBULO = re.compile(r"(?i)\bdecretam?\b|\bfa[çc]o saber\b|\bno uso d|\busando d|\bresolvem?\b|\bsanciono\b|\bpromulg")
+ERRATA = re.compile(r"(?i)\bonde\s+se\s+l[êe]\b|\bleia-se\b")  # e não "a etiqueta onde se leia a expressão"
 SEM_EFEITO = re.compile(r"vetado|revogam-se as disposi[çc][õo]es em contr[áa]rio|^\W*\([^()]*\)\W*$", re.I)  # o Planalto deixa fora alguns destes
 MINIMO_DO_TEXTO = 0.95     # parte do texto atual que a página tem de trazer, em sequências de cinco palavras
 MINIMO_DE_PALAVRAS = 0.85  # ou em palavras na mesma ordem: a grafia atualizada e os erros de digitação partem as sequências
 MAIOR_FALTA = 25           # palavras seguidas do texto atual que podem não estar na página
+MAIOR_ERRATA = 1500        # palavras: a "errata" maior que isso traz junto o regulamento, que não seria comparado com a página
+ANEXO = re.compile(r"(?m)^(?:## *[*_~ ]*(?i:anexos?)|[*_~ ]*ANEXOS?)\b *(?:N[ºo°.]* *)?((?:[IVXLC]+|\d+|[A-Z])(?:-[A-Z]{1,2})?\b)?[^\n]{0,160}$")
+REVIGORADA = re.compile(r"(?i)\brevigorad[oa] pel[oa]\b[^\n]{0,80}?((?:19|20)\d\d)\b")
+ANEXO_MUDADO = re.compile(r"\((?:Reda[çc][ãa]o dada|Revogad|Inclu[íi]d|Substitu[íi]d|Acrescentad)", re.I)
+MARCA_DE_ANEXO = re.compile(r"&lt;(?:&lt;|mhtml:|file:)[^\n]*?>{1,2}|(?im:^\W*ANEXOS? A SEGUIR\W*$)")  # "<<ANEXO>>" e o endereço que a fonte deixou no texto
+# conferidas à mão: o que o texto do acervo tinha de diferente da página era erro da fonte dele
+ERRO_DO_TEXTO_ANTERIOR = {
+    "decretos/2003/dec-4607-2003-02-26": "os anexos do texto anterior eram os do Gabinete do Ministro de Segurança Alimentar, e o decreto é o da Casa Civil",
+}
+# a base do Senado diz que o decreto mudou a norma, mas ele só redistribui competências ou cargos, sem lhe dar redação nova
+NAO_MUDA_O_TEXTO = {
+    ("decretos/1972/dec-70235-1972-03-06", "decretos/2002/dec-4395-2002-09-27"),
+    ("decretos/1975/dec-75627-1975-04-18", "decretos/1982/dec-86863-1982-01-19"),
+}
 
 
 def campo(cabecalho, nome):
@@ -152,24 +171,41 @@ def epigrafe_confere(corpo, especie, numero, data=None):
     return bool(re.search(rf"\b{' '.join(re.findall('[a-z]+', sem_acentos(especie.lower())))} (?:n ?[oa]? ?)?{com_espaco}\b(?! ?\d{{3}}\b){quando}", palavras_do_topo))
 
 
+def sem_posteriores(cabecalho, resto):
+    """(o texto da norma, as publicações que baixar_federal.py pôs depois dele). O cabeçalho dá o nome de cada uma; os outros títulos "## " são
+    do próprio texto: "## LIVRO I", "## ANEXO"."""
+    nomes = campo(cabecalho, "publicacoes_posteriores").split("; ")
+    inicio = min((i for i in (resto.find(f"\n## {nome}\n") for nome in nomes if nome) if i >= 0), default=len(resto))
+    return resto[:inicio], resto[inicio:]
+
+
 def separar(texto, numero):
     """(versões do texto inteiro, erratas): a fonte às vezes junta num documento a publicação, a republicação e as retificações."""
     algarismos = f"{int(numero):,}".replace(",", r"\.?") if numero.isdigit() else re.escape(numero)
     marca = re.compile(rf"(?im)^\W*(?:(?:lei|decreto)\b[^\n]{{0,40}}?\b{algarismos}\b[^\n]{{0,60}}|(?:retifica(?:ção|ções)|errata)\W*|\(\\?\*\)[^\n]{{0,80}}retificação publicada[^\n]*)$")
     cortes = [0] + [m.start() for m in marca.finditer(texto) if m.start()] + [len(texto)]
-    versoes, erratas = [], []
+    versoes, erratas, topo = [], [], ""
     for a, b in zip(cortes, cortes[1:]):
-        parte = texto[a:b].strip()
-        errata = re.search(r"onde se l[êe]", parte, re.I) or not re.search(r"(?m)^\W*Art\.?\s*\d", parte) and (a or len(palavras(parte)) < 60)
-        (erratas if errata else versoes).append(parte)
-    return versoes, [e for e in erratas if e]
+        parte = f"{topo}\n\n{texto[a:b]}".strip()
+        errata = ERRATA.search(parte)
+        antes = parte[:errata.start()] if errata else parte
+        preambulo, dispositivo, topo = PREAMBULO.search(antes), DISPOSITIVO.search(antes), ""
+        if dispositivo and (preambulo or not errata and not versoes) or not errata and len(palavras(parte)) >= 60 and (preambulo or not versoes):
+            versoes.append(parte)
+        elif errata:
+            erratas.append(parte)
+        elif dispositivo:
+            versoes[-1] += "\n\n" + parte  # o anexo que começa pelo nome da norma: a republicação repete o preâmbulo
+        else:
+            topo = parte  # a epígrafe e a ementa que a fonte repete antes da errata ou da republicação
+    return versoes, erratas + [topo] * bool(topo)
 
 
 def palavras(texto):
     """As palavras do texto, sem marcas, notas, acentos e pontuação."""
-    limpo = re.sub(r"\*\([^*]*\)\*|\([^()]{0,160}\)|<[^>]+>|\.{4,}", " ", re.sub(r"(?<!\*)\*[ ,;]+\*(?!\*)", " ", texto.replace("~~", " ")))
-    limpo = re.sub(r"(?<!\w)(?:[^\W\d_] +){3,}[^\W\d_](?!\w)", lambda m: m[0].replace(" ", ""), limpo)  # "D E C R E T A"
-    return re.findall(r"[a-z0-9]+", sem_acentos(limpo.lower()))
+    limpo = re.sub(r"(?<!\w)(?:[^\W\d_] +){3,}[^\W\d_](?!\w)", lambda m: m[0].replace(" ", ""), texto.replace("~~", " "))  # "D E C R E T A"
+    limpo = re.sub(r"\*\([^*]*\)\*|\([^()]{0,160}\)|<[^>]+>|\.{4,}", " ", re.sub(r"(?<!\*)\*[ ,;]+\*(?!\*)", " ", limpo))
+    return re.findall(r"[a-z0-9]+", re.sub(r"(?<=\d)l(?=\d|\b)|\bl(?=\d)", "1", sem_acentos(limpo.lower())))  # "Art. 2l8", "dia l6"
 
 
 def seguidas(lista, n):
@@ -206,9 +242,61 @@ def trecho_ausente(antigo, novo):
 def artigos(texto):
     """{"5-A": o que vem depois do número}, com os riscados."""
     saida = {}
-    for numero, letra, resto in ARTIGO.findall(texto):
+    for numero, letra, resto in ARTIGO.findall(texto.replace("*", "")):  # "**Art**. 1º"
         saida.setdefault(numero.replace(".", "") + ("-" + letra if letra else ""), resto)
     return saida
+
+
+def sem_avisos(texto):
+    return ACESSORIO.sub("", MARCA_DE_ANEXO.sub(" ", texto))
+
+
+def o_que_falta(texto, pagina):
+    """O que do `texto` a `pagina` não traz, nem vigente nem riscado; "" se ela o traz inteiro."""
+    da_fonte = sem_avisos(pagina)
+    sequencias, em_ordem = parte_presente(texto, da_fonte)
+    if sequencias < MINIMO_DO_TEXTO and em_ordem < MINIMO_DE_PALAVRAS:
+        return f"a página só traz {em_ordem:.0%} das palavras do texto atual"
+    ausente = trecho_ausente(texto, da_fonte)
+    if ausente:
+        return f"a página não traz um trecho de {ausente.count(' ') + 1} palavras do texto atual: {ausente[:120]}"
+    da_pagina, sem_risco, tudo = artigos(pagina), RISCADO.sub("", pagina).replace(".", ""), " ".join(palavras(pagina))
+    ausentes = []
+    for n, resto in artigos(texto).items():
+        comeco = palavras(resto)[:12]
+        if not (n in da_pagina or SEM_EFEITO.search(resto) or "-" not in n and re.search(rf"\bArt\.?\s*{n}\b", sem_risco)
+                or len(comeco) >= 5 and " ".join(comeco) in tudo):  # está na página, com o número errado: "Art. 7ºA modificação do capital"
+            ausentes.append(n)
+    return "a página não tem o art. " + ", ".join(ausentes[:5]) if ausentes else ""
+
+
+def por_anexo(texto):
+    """(o texto até o primeiro anexo, [(número do anexo ou "", anexo)])."""
+    marcas = list(ANEXO.finditer(texto))
+    inicios = [m.start() for m in marcas] + [len(texto)]
+    return texto[:inicios[0]], [(m[1] or "", texto[a:b].strip()) for m, a, b in zip(marcas, inicios, inicios[1:])]
+
+
+def anexos_fora_da_pagina(texto, pagina):
+    """Os anexos do `texto` que a `pagina` não traz, se ela traz o resto; ValueError com o que falta. Num quadro, as palavras podem estar em
+    outra ordem, a das colunas; e o anexo que uma lei trocou ou revogou pode não estar na página com a redação antiga."""
+    falta = o_que_falta(texto, pagina)
+    if not falta:
+        return []
+    inicio, antigos = por_anexo(texto)
+    if not antigos or o_que_falta(inicio, pagina):
+        raise ValueError(falta)
+    fora, da_pagina, tudo_numerado = [], por_anexo(pagina)[1], all(n for n, _a in antigos)
+    for numero, anexo in antigos:
+        iguais = [a for n, a in da_pagina if n == numero or not n and tudo_numerado] or [a for _n, a in da_pagina if not numero]
+        contadas = collections.Counter(palavras(anexo))
+        if (not o_que_falta(anexo, pagina) or any(ANEXO_MUDADO.search(a[:400]) for a in iguais)
+                or any(sum((contadas - collections.Counter(palavras(a))).values()) <= MAIOR_FALTA for a in iguais)):
+            continue
+        if iguais or parte_presente(anexo, pagina)[0] > 0.6:
+            raise ValueError(falta)
+        fora.append(anexo)
+    return fora
 
 
 def numero_citado(quem, corpo):
@@ -240,30 +328,39 @@ def revogadora_confirma(nota, norma):
     return False
 
 
+def nomes_dos_anexos(anexos):
+    """"o anexo II"; "os anexos I, II e IV"; "um anexo", se a norma não os numera."""
+    numeros = list(dict.fromkeys(por_anexo(a)[1][0][0] for a in anexos))
+    if not all(numeros):
+        return "um anexo" if len(anexos) == 1 else f"{len(anexos)} anexos"
+    return f"o anexo {numeros[0]}" if len(numeros) == 1 else f"os anexos {', '.join(numeros[:-1])} e {numeros[-1]}"
+
+
 def conferir(norma, atual, novas, pagina):
-    """(texto novo ou None se o original é o que vale, nota de revogação, imagens, erratas), ou ValueError com o que impede a troca."""
+    """(texto novo ou None se o original é o que vale, nota de revogação, imagens, erratas, anexos que só o texto atual tem), ou ValueError com
+    o que impede a troca."""
     pasta, (numero, data) = norma.split("/")[0], numero_e_data(norma)
     corpo, nota, imagens = corpo_da_pagina(pagina, numero, ESPECIES[pasta])
+    volta = nota and REVIGORADA.search(corpo[:1500])
+    if volta and volta[1] >= max(re.findall(r"(?:19|20)\d\d", nota), default="9999"):  # a Lei da Usura: revogada em 25/4/1991, revigorada em 29/11/1991
+        com_risco = corpo_da_pagina(pagina, numero, ESPECIES[pasta], manter_risco=True)[0]
+        if artigos(RISCADO.sub("", com_risco)):
+            corpo, nota = com_risco, None
     corpo = re.sub(r"(?m)^(\W{0,4})([A-ZÀ-Ú]\w{0,2})~~(?=\w)", r"\1~~\2", corpo)  # o risco às vezes começa depois da primeira letra
-    versoes, erratas = separar(SECAO_POSTERIOR.split(atual.split("\n---\n", 1)[1])[0].split("\n", 2)[-1], numero)
-    versoes = [ACESSORIO.sub("", v) for v in versoes]
+    versoes, erratas = separar(sem_posteriores(*atual.split("\n---\n", 1))[0].split("\n", 2)[-1], numero)
+    maior = max((len(palavras(e)) for e in erratas), default=0)
+    if maior > MAIOR_ERRATA:
+        raise ValueError(f"o texto atual traz {maior} palavras depois de uma errata, que não dá para comparar com a página")
+    versoes = [sem_avisos(v) for v in versoes]
     if not epigrafe_confere(corpo, ESPECIES[pasta], numero, None if versoes else data):
         raise ValueError("a epígrafe da página não é a da norma")
-    if versoes:
-        da_fonte = ACESSORIO.sub("", corpo)
-        sequencias, em_ordem, versao = max(parte_presente(v, da_fonte) + (v,) for v in versoes)
-        if sequencias < MINIMO_DO_TEXTO and em_ordem < MINIMO_DE_PALAVRAS:
-            raise ValueError(f"a página só traz {em_ordem:.0%} das palavras do texto atual")
-        ausente = trecho_ausente(versao, da_fonte)
-        if ausente:
-            raise ValueError(f"a página não traz um trecho de {ausente.count(' ') + 1} palavras do texto atual: {ausente[:120]}")
-        da_pagina = artigos(corpo)
-        ausentes = [n for n, resto in artigos(versao).items() if n not in da_pagina and not SEM_EFEITO.search(resto)
-                    and not re.search(rf"\bArt\.?\s*{n.split('-')[0]}\b", RISCADO.sub("", corpo).replace(".", "") if "-" not in n else "")]
-        if ausentes:
-            raise ValueError("a página não tem o art. " + ", ".join(ausentes[:5]))
+    anexos = []
+    if versoes and norma not in ERRO_DO_TEXTO_ANTERIOR:
+        anexos = anexos_fora_da_pagina(max(versoes, key=lambda v: parte_presente(v, sem_avisos(corpo))), corpo)
     # a medida provisória que mudou a norma costuma dar lugar, na página, à lei em que foi convertida
-    certas = [q for q, com_dispositivo in novas.items() if com_dispositivo and not q.startswith("medidas-provisorias/")]
+    # e o decreto não muda o texto de uma lei: desde 1946, só lhe fixa alíquotas, valores e competências
+    certas = [q for q, com_dispositivo in novas.items() if com_dispositivo and not q.startswith("medidas-provisorias/") and (norma, q) not in NAO_MUDA_O_TEXTO
+              and not (q.startswith("decretos/") and pasta != "decretos" and q[-10:] > "1946-09-18")]
     faltam = [q for q in certas if not numero_citado(q, corpo)]
     mostra = ALTERACAO.search(corpo) or RISCADO.search(corpo)
     if faltam and (mostra or not nota):
@@ -271,17 +368,19 @@ def conferir(norma, atual, novas, pagina):
     if not mostra and not nota:
         if certas:
             raise ValueError("a página cita sem mostrar a mudança: " + ", ".join(q.rsplit("/", 1)[1] for q in sorted(certas)))
-        if not versoes:
-            return corpo, None, imagens, erratas  # o arquivo só tinha a errata: a página traz o texto que faltava
-        return None, None, 0, []
+        if not versoes or norma in ERRO_DO_TEXTO_ANTERIOR:
+            return corpo, None, imagens, erratas, []  # o arquivo só tinha a errata: a página traz o texto que faltava
+        if anexos:
+            raise ValueError("a página não traz " + nomes_dos_anexos(anexos) + ", nem mostra mudança no resto")
+        return None, None, 0, [], []
     vigentes = artigos(RISCADO.sub("", "\n".join(em_markdown(preparar(pagina))))) if nota else artigos(RISCADO.sub("", corpo))
     if nota and len(vigentes) > len(artigos(corpo)) / 3:  # nos decretos que revogaram centenas de uma vez, o Planalto só pôs a nota
         if not revogadora_confirma(nota, norma):
             raise ValueError("a página diz que a norma foi revogada, mas deixa artigos sem risco")
-        return corpo_da_pagina(pagina, numero, ESPECIES[pasta], manter_risco=True)[0], f"{nota}.", imagens, erratas
+        return corpo_da_pagina(pagina, numero, ESPECIES[pasta], manter_risco=True)[0], f"{nota}.", imagens, erratas, anexos
     if not nota and artigos(corpo) and not vigentes:
         raise ValueError("a página risca todos os artigos e não diz que a norma foi revogada")
-    return corpo, nota and f"{nota}. O Planalto risca o texto inteiro da norma revogada; aqui ela está sem o risco.", imagens, erratas
+    return corpo, nota and f"{nota}. O Planalto risca o texto inteiro da norma revogada; aqui ela está sem o risco.", imagens, erratas, anexos
 
 
 def trocar_campos(cabecalho, **valores):
@@ -306,23 +405,28 @@ def ementa_nova(corpo, ementa):
     return ""
 
 
-def texto_novo(atual, corpo, nota, imagens, erratas, url, hoje):
+def texto_novo(atual, corpo, nota, imagens, erratas, anexos, url, hoje):
     cabecalho, resto = atual.split("\n---\n", 1)
     if corpo is None:
         return trocar_campos(cabecalho, texto_conferido_em=hoje) + "\n---\n" + resto
     titulo = re.search(r"(?m)^# .+$", resto)[0]
-    depois = SECAO_POSTERIOR.search(resto)
+    posteriores = sem_posteriores(cabecalho, resto)[1]
     valores = {"versao_texto": yaml_str("compilada até a revogação" if nota else "compilada (texto vigente)"), "fonte": yaml_str(url), "baixado_em": hoje,
                **dict.fromkeys(DO_TEXTO_ANTERIOR)}
     ementa = ementa_nova(corpo, campo(cabecalho, "ementa"))
     if ementa:
         valores["ementa"] = yaml_str(ementa)
     if nota:
-        valores.update(revogada="true", observacao_fonte=yaml_str(nota))
+        valores["revogada"] = "true"
+    aviso = anexos and (f"A página do Planalto não traz {nomes_dos_anexos(anexos)}. O que está depois do texto vem da redação que o acervo tinha antes "
+                        f"({campo(cabecalho, 'fonte')}) e pode ter mudado.")
+    if nota or aviso:
+        valores["observacao_fonte"] = yaml_str(" ".join(filter(None, (nota, aviso))))
     if imagens:
         valores["imagens_nao_transcritas"] = yaml_str(f"{imagens} {'imagem' if imagens == 1 else 'imagens'} na página da fonte, sem transcrição neste arquivo")
-    junto = "".join(f"\n## Retificação\n\n{e}\n" for e in erratas)  # as que a fonte trazia no corpo do texto
-    return trocar_campos(cabecalho, **valores) + f"\n---\n{titulo}\n\n{corpo.strip()}\n{junto}" + (resto[depois.start():] if depois else "")
+    junto = f"\n> {aviso}\n" + "".join(f"\n{a}\n" for a in anexos) if anexos else ""
+    junto += "".join(f"\n## Retificação\n\n{e}\n" for e in erratas)  # as que a fonte trazia no corpo do texto
+    return trocar_campos(cabecalho, **valores) + f"\n---\n{titulo}\n\n{corpo.strip()}\n{junto}{posteriores}"
 
 
 def paginas(rede, norma, pasta):
@@ -389,7 +493,7 @@ def main():
     hoje = dt.date.today().isoformat()
     for i, (norma, atual, novas) in enumerate(lista, 1):
         try:
-            url, (corpo, nota, imagens, erratas) = procurar(rede, norma, atual, novas, os.path.join(RAIZ, "_fonte", "planalto-compiladas"))
+            url, (corpo, nota, imagens, erratas, anexos) = procurar(rede, norma, atual, novas, os.path.join(RAIZ, "_fonte", "planalto-compiladas"))
         except (ValueError, RuntimeError) as e:
             conta["pendente"] += 1
             pendentes.append({"norma": norma, "motivo": str(e.args[0]), "fonte": e.args[1] if len(e.args) > 1 else None,
@@ -398,7 +502,7 @@ def main():
             conta["original confirmado" if corpo is None else "revogada" if nota else "compilada"] += 1
             arq = os.path.join(RAIZ, norma + ".md")
             with open(arq + ".tmp", "w", encoding="utf-8") as f:
-                f.write(texto_novo(atual, corpo, nota, imagens, erratas, url, hoje))
+                f.write(texto_novo(atual, corpo, nota, imagens, erratas, anexos, url, hoje))
             os.replace(arq + ".tmp", arq)
         if i % 50 == 0 or i == len(lista):
             print(f"{i}/{len(lista)} {dict(conta)}", flush=True)

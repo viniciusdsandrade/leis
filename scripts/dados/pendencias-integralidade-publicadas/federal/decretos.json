@@ -546,7 +546,7 @@
     },
     {
       "path": "federal/decretos/1988/dec-95744-1988-02-23.md",
-      "sha256_md": "2b4b1e1ee12418cc34353d04dc1aa944a572a3f52c7f7bc89a46b16ab77fd8cc",
+      "sha256_md": "8bae5635f205a157ec2f85e6585ff178bd4324fe8a8bb97dea1134143cc831f5",
       "estado": "anexo_ausente_na_fonte_textual",
       "motivo": "Suplemento próprio baixado pelo decreto ausente do HTML: somente fecho, assinaturas e eventual nota de publicação; sem tabela, conteúdo visual ou link.",
       "evidencia": {
