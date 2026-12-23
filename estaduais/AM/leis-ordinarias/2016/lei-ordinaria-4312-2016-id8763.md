@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 4.312, de 10 de março de 2015"
+titulo: "Lei Ordinária nº 4.312, de 11 de março de 2016"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4312"
-data: 2015-03-10
+data: 2016-03-11
 ementa: "INSTITUI o Programa Primeira Infância Amazonense - PIA e dá outras providências."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE - n. 33.241"
+observacao_fonte: "A fonte dá a data 2015-03-10; a epígrafe do texto dá 2016-03-11."
 fonte: "https://sapl.al.am.leg.br/norma/8763"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2016/8763/8763_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.312, de 10 de março de 2015
+# Lei Ordinária nº 4.312, de 11 de março de 2016
 
 PODER LEGISLATIVO
 

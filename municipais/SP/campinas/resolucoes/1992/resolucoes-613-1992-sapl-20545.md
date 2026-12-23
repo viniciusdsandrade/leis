@@ -1,12 +1,14 @@
 ---
-titulo: "Resolução nº 613, de 15 de janeiro de 1992"
+titulo: "Resolução nº 613, de 15 de janeiro de 1993"
 tipo: "Resolução"
 tipo_na_fonte: "Resolução"
 numero: "613"
-data: "1992-01-15"
+data: "1993-01-15"
+data_da_ficha: "1992-01-15"
 municipio: "Campinas"
 uf: "SP"
 codigo_ibge: "3509502"
+observacao_fonte: "A fonte dá a data 1992-01-15; a epígrafe do texto dá 1993-01-15."
 versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da Câmara, sem valor legal"
 fonte: "https://sapl.campinas.sp.leg.br/norma/20545"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/20545/20545_texto_integral.pdf"
@@ -15,7 +17,7 @@ sha256_texto: "0e98d36a5543b7d6805b80971838d85254625d3a389381902f56f36ebef699b6"
 baixado_em: "2026-10-30"
 ---
 
-# Resolução nº 613, de 15 de janeiro de 1992
+# Resolução nº 613, de 15 de janeiro de 1993
 
 Publicado na Secretaria da Câmara Municipal de Campinas em 15/01/93
 

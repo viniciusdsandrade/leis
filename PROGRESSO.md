@@ -1,20 +1,20 @@
 # Progresso
 
-Gerado em 23/12/2026 14:38:32 (America/Recife). Escopo: `scripts/plano.py`.
+Gerado em 23/12/2026 15:00:28 (America/Recife). Escopo: `scripts/plano.py`.
 
 Percentuais usam somente documentos e metas das séries com universo estimado ou contado. Séries sem meta ficam fora do cálculo. Cada série contribui até sua própria meta. Volume não comprova integralidade das fontes ou qualidade das conversões.
 
-**1.633.245 documentos · 1.477.574 / ~12.915.029 nas séries com meta (11.4%) · 29.897 sem meta**
+**1.633.181 documentos · 1.477.497 / ~12.915.029 nas séries com meta (11.4%) · 29.897 sem meta**
 
 ![progresso](progresso.svg)
 
-Há 79.077 pendências de integralidade registradas em [registro auditável](scripts/dados/pendencias-integralidade-publicadas/), um arquivo por pasta do acervo. Esses documentos ficam fora da contagem até validação; seus textos e histórico são preservados.
+Há 79.070 pendências de integralidade registradas em [registro auditável](scripts/dados/pendencias-integralidade-publicadas/), um arquivo por pasta do acervo. Esses documentos ficam fora da contagem até validação; seus textos e histórico são preservados.
 
 ## Fase 1 — legislação federal e leis estaduais
 
 Planalto, Senado, Câmara e assembleias.
 
-539.080 documentos · 533.121 / ~587.430 nas séries com meta (90.8%) · 0 sem meta
+539.088 documentos · 533.111 / ~587.430 nas séries com meta (90.8%) · 0 sem meta
 
 ### Constituição Federal
 
@@ -80,23 +80,23 @@ Decretos de promulgação de tratados: contados por esse índice, porque os arqu
 
 ### Leis estaduais e distritais
 
-324.429 documentos · 318.499 / ~347.467 nas séries com meta (91.7%) · 0 sem meta
+324.437 documentos · 318.489 / ~347.467 nas séries com meta (91.7%) · 0 sem meta
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
 | ✅ | Constituições estaduais e Lei Orgânica do DF | 27 | 27 | `estaduais/*/constituicao`, `estaduais/*/lei-organica` | Assembleias e Casas Civis |
 | 🟦 | Constituições estaduais históricas | 15 | 40 | `estaduais/*/constituicoes-historicas` | Assembleias |
-| 🟦 | Emendas constitucionais estaduais | 2.168 | 2.200 | `estaduais/*/emendas-constitucionais` | Assembleias |
-| 🟦 | Leis ordinárias estaduais | 302.319 | 330.000 | `estaduais/*/leis-ordinarias` | 19 scripts, uma fonte por UF |
-| 🟦 | Leis complementares estaduais | 12.770 | 14.000 | `estaduais/*/leis-complementares` | 19 scripts, uma fonte por UF |
-| ✅ | Decretos-leis e leis delegadas estaduais | 5.076 | 600 | `estaduais/*/decretos-lei`, `estaduais/*/leis-delegadas`, `estaduais/*/decretos-lei-complementares` | Assembleias |
+| 🟦 | Emendas constitucionais estaduais | 2.166 | 2.200 | `estaduais/*/emendas-constitucionais` | Assembleias |
+| 🟦 | Leis ordinárias estaduais | 302.315 | 330.000 | `estaduais/*/leis-ordinarias` | 19 scripts, uma fonte por UF |
+| 🟦 | Leis complementares estaduais | 12.766 | 14.000 | `estaduais/*/leis-complementares` | 19 scripts, uma fonte por UF |
+| ✅ | Decretos-leis e leis delegadas estaduais | 5.094 | 600 | `estaduais/*/decretos-lei`, `estaduais/*/leis-delegadas`, `estaduais/*/decretos-lei-complementares` | Assembleias |
 | ✅ | Leis promulgadas, constitucionais e emendas à Lei Orgânica | 2.054 | 600 | `estaduais/*/leis-promulgadas`, `estaduais/*/leis-constitucionais`, `estaduais/*/emendas-lei-organica` | Assembleias |
 
 ## Fase 2 — infralegal e jurisprudência
 
 Diários oficiais e portais de órgãos e tribunais.
 
-899.472 documentos · 763.598 / ~1.994.886 nas séries com meta (38.3%) · 16.059 sem meta
+899.402 documentos · 763.533 / ~1.994.886 nas séries com meta (38.3%) · 16.059 sem meta
 
 ### Infralegal — tributário
 
@@ -289,7 +289,7 @@ Diários oficiais e portais de órgãos e tribunais.
 
 ### Decretos dos governadores
 
-464.685 documentos · 459.428 / ~1.519.588 nas séries com meta (30.2%) · 0 sem meta
+464.645 documentos · 459.388 / ~1.519.588 nas séries com meta (30.2%) · 0 sem meta
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
@@ -306,7 +306,7 @@ Diários oficiais e portais de órgãos e tribunais.
 | 🟦 | Minas Gerais (MG) | 51.902 | 67.578 | `estaduais/MG/decretos`, `estaduais/MG/decretos-nao-numerados` | ALMG (dados abertos) |
 | 🟦 | Mato Grosso do Sul (MS) | 15.173 | 16.806 | `estaduais/MS/decretos` | Legislação da Governadoria |
 | ⬜️ | Mato Grosso (MT) | 0 | 20.000 | `estaduais/MT/decretos` | IOMAT (módulo Legislação do Diário Oficial) |
-| 🟦 | Pará (PA) | 13.713 | 40.483 | `estaduais/PA/decretos` | Banco de Leis da ALEPA |
+| 🟦 | Pará (PA) | 13.671 | 40.483 | `estaduais/PA/decretos` | Banco de Leis da ALEPA |
 | 🟦 | Paraíba (PB) | 2 | 49.220 | `estaduais/PB/decretos` | DonaVera (desde 2023) e Diário Oficial |
 | 🟦 | Pernambuco (PE) | 34.356 | 61.462 | `estaduais/PE/decretos` | Alepe Legis |
 | 🟦 | Piauí (PI) | 139 | 24.870 | `estaduais/PI/decretos` | Diário Oficial |
@@ -315,7 +315,7 @@ Diários oficiais e portais de órgãos e tribunais.
 | ⬜️ | Rio Grande do Norte (RN) | 0 | 36.087 | `estaduais/RN/decretos` | Diário Oficial |
 | ⬜️ | Rondônia (RO) | 0 | 32.330 | `estaduais/RO/decretos` | Consulegis, da Casa Civil |
 | ⬜️ | Roraima (RR) | 0 | 42.004 | `estaduais/RR/decretos` | Diário Oficial |
-| 🟦 | Rio Grande do Sul (RS) | 30.357 | 66.960 | `estaduais/RS/decretos` | LEGIS da Assembleia |
+| 🟦 | Rio Grande do Sul (RS) | 30.359 | 66.960 | `estaduais/RS/decretos` | LEGIS da Assembleia |
 | 🟦 | Santa Catarina (SC) | 16.843 | 94.897 | `estaduais/SC/decretos` | Legislação SC, da ALESC |
 | 🟦 | Sergipe (SE) | 3.464 | 33.700 | `estaduais/SE/decretos` | LegisOn, da PGE |
 | ✅ | São Paulo (SP) | 129.176 | 123.919 | `estaduais/SP/decretos` | ALESP (dados abertos) |
@@ -323,7 +323,7 @@ Diários oficiais e portais de órgãos e tribunais.
 
 ### Infralegal estadual
 
-117.912 documentos · 87.198 / ~177.054 nas séries com meta (49.2%) · 0 sem meta
+117.882 documentos · 87.173 / ~177.054 nas séries com meta (49.2%) · 0 sem meta
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
@@ -332,20 +332,20 @@ Diários oficiais e portais de órgãos e tribunais.
 | ⬜️ | Resoluções e decisões normativas dos TCE | 0 | 10.000 | `estaduais/*/resolucoes-tce` | Tribunais de Contas estaduais |
 | ⬜️ | Resoluções e provimentos dos TJ e das Corregedorias | 0 | 8.000 | `estaduais/*/resolucoes-tj` | Tribunais de Justiça |
 | 🟦 | Regimentos internos das Assembleias | 18 | 27 | `estaduais/*/regimentos` | Assembleias |
-| 🟦 | Decretos legislativos estaduais | 19.411 | 20.000 | `estaduais/*/decretos-legislativos` | Assembleias (SAPL e sistemas próprios) |
-| ✅ | Resoluções das Assembleias | 55.714 | 25.000 | `estaduais/*/resolucoes` | Assembleias (SAPL e sistemas próprios) |
-| 🟦 | Portarias das administrações estaduais e distrital | 37.798 | 60.000 | `estaduais/*/portarias` | SINJ-DF, Legisla Goiás e sistemas equivalentes |
+| 🟦 | Decretos legislativos estaduais | 19.387 | 20.000 | `estaduais/*/decretos-legislativos` | Assembleias (SAPL e sistemas próprios) |
+| ✅ | Resoluções das Assembleias | 55.709 | 25.000 | `estaduais/*/resolucoes` | Assembleias (SAPL e sistemas próprios) |
+| 🟦 | Portarias das administrações estaduais e distrital | 37.797 | 60.000 | `estaduais/*/portarias` | SINJ-DF, Legisla Goiás e sistemas equivalentes |
 | 🟦 | Deliberações, súmulas administrativas, provimentos e pareceres normativos | 3.539 | 4.000 | `estaduais/*/deliberacoes`, `estaduais/*/sumulas`, `estaduais/*/provimentos`, `estaduais/*/pareceres-normativos` | SINJ-DF, Legisla Goiás e sistemas equivalentes |
 
 ## Fase 3 — direito municipal
 
 5.571 municípios no cadastro do IBGE, sem índice legislativo central.
 
-194.693 documentos · 180.855 / ~10.332.713 nas séries com meta (1.8%) · 13.838 sem meta
+194.691 documentos · 180.853 / ~10.332.713 nas séries com meta (1.8%) · 13.838 sem meta
 
 ### Legislação municipal
 
-194.693 documentos · 180.855 / ~10.332.713 nas séries com meta (1.8%) · 13.838 sem meta
+194.691 documentos · 180.853 / ~10.332.713 nas séries com meta (1.8%) · 13.838 sem meta
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
@@ -353,7 +353,7 @@ Diários oficiais e portais de órgãos e tribunais.
 | 🟦 | Planos diretores | 13 | 5.571 | `municipais/*/*/plano-diretor` | portais municipais |
 | 🟦 | Códigos tributários municipais | 18 | 5.571 | `municipais/*/*/codigo-tributario` | portais municipais |
 | 🟦 | Códigos de obras, posturas e zoneamento | 14 | 16.000 | `municipais/*/*/codigos` | portais municipais |
-| 🟦 | Leis ordinárias e complementares municipais (27 capitais primeiro) | 97.374 | 8.300.000 | `municipais/*/*/leis-ordinarias`, `municipais/*/*/leis-complementares` | Câmaras municipais |
+| 🟦 | Leis ordinárias e complementares municipais (27 capitais primeiro) | 97.372 | 8.300.000 | `municipais/*/*/leis-ordinarias`, `municipais/*/*/leis-complementares` | Câmaras municipais |
 | — | Decretos legislativos municipais | 9.147 | desconhecida | `municipais/*/*/decretos-legislativos` | SAPL/Interlegis; universo nacional ainda desconhecido |
 | — | Resoluções municipais | 4.691 | desconhecida | `municipais/*/*/resolucoes` | SAPL/Interlegis; universo nacional ainda desconhecido |
 | 🟦 | Decretos municipais | 81.142 | 2.000.000 | `municipais/*/*/decretos` | prefeituras e diários oficiais |

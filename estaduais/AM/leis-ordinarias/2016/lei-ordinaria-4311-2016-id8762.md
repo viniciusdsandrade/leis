@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Ordinária nº 4.311, de 23 de fevereiro de 2015"
+titulo: "Lei Ordinária nº 4.311, de 26 de fevereiro de 2016"
 uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4311"
-data: 2015-02-23
+data: 2016-02-26
 ementa: "DISPÕE sobre a fixação dos subsídios mensais dos Desembargadores e Juízes e dos vencimentos dos Servidores e Serventuários do Poder Judiciário do Estado do Amazonas. (Reproduzida em 14.3.16, D.O.E. n. 33.242)"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE - n. 33.231"
+observacao_fonte: "A fonte dá a data 2015-02-23; a epígrafe do texto dá 2016-02-26."
 fonte: "https://sapl.al.am.leg.br/norma/8762"
 arquivo: "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2016/8762/8762_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 4.311, de 23 de fevereiro de 2015
+# Lei Ordinária nº 4.311, de 26 de fevereiro de 2016
 
 PODER LEGISLATIVO
 

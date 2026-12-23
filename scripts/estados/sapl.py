@@ -20,7 +20,7 @@ import subprocess
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 from comum import (  # noqa: E402
-    RAIZ_ESTADUAIS, _ACENTOS, caminhos, canonico, documento_para_md, executar, gravar,
+    RAIZ_ESTADUAIS, _ACENTOS, caminhos, canonico, datas_conferidas, documento_para_md, executar, gravar,
     extrair_texto, html_para_md, imagem_bruta, sem_campo_pagina_word,
 )
 
@@ -138,6 +138,8 @@ def existentes(uf, pasta, n, tipo):
     for caminho in sorted(ano.glob(f"*-id{n['id']}.md")):
         meta = metadados(caminho)
         meta["data"] = meta.get("data_da_ficha") or meta.get("data", "")
+        if conferido := datas_conferidas()[1].get(os.path.relpath(caminho, RAIZ_ESTADUAIS)):  # o que a fonte dá, antes da conferência
+            meta.update({"data": conferido["data_anterior"], **conferido.get("anterior", {})})
         divergencias = [f"{k}: arquivo={meta.get(k, '')!r}, índice={v!r}"
                         for k, v in esperada.items() if str(meta.get(k, "")) != str(v)]
         if divergencias:

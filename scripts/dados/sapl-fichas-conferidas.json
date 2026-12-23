@@ -2448,6 +2448,10 @@
    "sha256_fonte": "efa7262866bb4a2b5877bfc6cfb7cc1d9e62f2a0599ec1f8dfbe014dd448a318",
    "data": "2026-06-23",
    "observacao_data": "Data da epígrafe e do fecho; a ficha do SAPL traz 19/06/2026."
+  },
+  "5681": {
+   "sha256_fonte": "dc344e5fc580aecb2ded771269f4149743e3af965a927ca98be53653a2b8a6ed",
+   "retida": "o anexo é o da Lei 436/2016 (ficha 5683)"
   }
  },
  "sapl.joaopessoa.pb.leg.br": {

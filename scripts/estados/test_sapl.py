@@ -58,6 +58,18 @@ class IdentidadeSAPL(unittest.TestCase):
         with patch.object(sapl, 'indice', return_value={'tipos': self.tipos, 'normas': [self.n]}), contextlib.redirect_stdout(io.StringIO()):
             return sapl.reconciliar('AL', aplicar=True)
 
+    def test_o_ato_conferido_e_reconhecido_pelo_que_a_fonte_da(self):
+        meta = sapl.identidade('AL', self.n, 'Emenda Constitucional')
+        anterior = {'numero': meta['numero']}
+        correcao = {'data_anterior': meta['data'], 'anterior': anterior}
+        meta.update(numero='7158', data='2010-06-17')
+        self.gravar(self.antigo, meta)
+        relativo = str(self.antigo.relative_to(sapl.RAIZ_ESTADUAIS))
+        with patch.object(sapl, 'datas_conferidas', return_value=({}, {relativo: correcao})):
+            self.assertEqual(sapl.existentes('AL', 'emendas-constitucionais', self.n, 'Emenda Constitucional'), [self.antigo])
+        with patch.object(sapl, 'datas_conferidas', return_value=({}, {})), self.assertRaisesRegex(ValueError, 'numero'):
+            sapl.existentes('AL', 'emendas-constitucionais', self.n, 'Emenda Constitucional')
+
     def test_reconciliacao_preserva_limpeza_e_e_idempotente(self):
         self.gravar(self.antigo, corpo=r'Art. 1º Texto \_\_\_\_\_ PRESIDENTE')
         self.gravar(self.alias, corpo='Art. 1º Texto PRESIDENTE')

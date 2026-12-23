@@ -1,5 +1,5 @@
 {
- "descricao": "Atos estaduais cuja data a fonte erra, conferida com a epígrafe e o fecho do texto, as normas vizinhas e as que os citam. comum.caminhos põe o ato no caminho da data conferida, e comum.gravar grava a data, o título e a nota daqui enquanto a fonte der data_anterior.",
+ "descricao": "Atos estaduais cuja data, número ou tipo a fonte erra, conferidos com a epígrafe e o fecho do texto, as normas vizinhas e as que os citam. comum.caminhos põe o ato no caminho conferido, e comum.gravar grava a data, o título e os campos daqui enquanto a fonte der data_anterior.",
  "atos": [
   {
    "caminho": "AC/leis-complementares/1987/lei-complementar-14-1987-id1752.md",
@@ -191,6 +191,34 @@
    }
   },
   {
+   "caminho": "AL/leis-ordinarias/2010/lei-ordinaria-7158-2010-id274.md",
+   "caminho_pela_fonte": "AL/leis-ordinarias/2010/lei-ordinaria-1758-2010-id274.md",
+   "data_anterior": "2010-06-17",
+   "data": "2010-06-17",
+   "titulo": "LEI ORDINARIA nº 7.158, de 17 de junho de 2010",
+   "campos": {
+    "numero": "7158",
+    "observacao_fonte": "A fonte dá o número 1758; a epígrafe do texto dá 7.158."
+   },
+   "anterior": {
+    "numero": "1758"
+   }
+  },
+  {
+   "caminho": "AL/leis-ordinarias/2010/lei-ordinaria-7159-2010-id275.md",
+   "caminho_pela_fonte": "AL/leis-ordinarias/2010/lei-ordinaria-1759-2010-id275.md",
+   "data_anterior": "2010-06-18",
+   "data": "2010-06-18",
+   "titulo": "LEI ORDINARIA nº 7.159, de 18 de junho de 2010",
+   "campos": {
+    "numero": "7159",
+    "observacao_fonte": "A fonte dá o número 1759; a epígrafe do texto dá 7.159."
+   },
+   "anterior": {
+    "numero": "1759"
+   }
+  },
+  {
    "caminho": "AL/leis-ordinarias/2013/lei-ordinaria-7556-2013-id661.md",
    "data_anterior": "2013-12-24",
    "data": "2013-10-24",
@@ -314,6 +342,20 @@
    "titulo": "LEI ORDINARIA nº 7.812, de 19 de setembro de 2016",
    "campos": {
     "observacao_fonte": "A fonte dá a data 2016-09-20; o fecho do texto dá 2016-09-19."
+   }
+  },
+  {
+   "caminho": "AL/leis-ordinarias/2018/lei-ordinaria-8018-2018-id1470.md",
+   "caminho_pela_fonte": "AL/leis-ordinarias/2018/lei-ordinaria-7018-2018-id1470.md",
+   "data_anterior": "2018-06-04",
+   "data": "2018-06-04",
+   "titulo": "LEI ORDINARIA nº 8.018, de 04 de junho de 2018",
+   "campos": {
+    "numero": "8018",
+    "observacao_fonte": "A fonte dá o número 7018; a epígrafe do texto dá 8.018."
+   },
+   "anterior": {
+    "numero": "7018"
    }
   },
   {
@@ -551,6 +593,20 @@
    }
   },
   {
+   "caminho": "AM/decretos-legislativos/2017/decreto-legislativo-799-2017-id9728.md",
+   "caminho_pela_fonte": "AM/resolucoes/2017/resolucao-legislativa-799-2017-id9728.md",
+   "data_anterior": "2017-03-08",
+   "data": "2017-03-09",
+   "titulo": "Decreto Legislativo nº 799, de 09 de março de 2017",
+   "campos": {
+    "tipo": "Decreto Legislativo",
+    "observacao_fonte": "A fonte dá a data 2017-03-08; a epígrafe do texto dá 2017-03-09. A fonte cataloga o ato como Resolução; a epígrafe do texto diz Decreto Legislativo."
+   },
+   "anterior": {
+    "tipo": "Resolução"
+   }
+  },
+  {
    "caminho": "AM/emendas-constitucionais/2026/emenda-a-ce-143-2026-id15065.md",
    "data_anterior": "2026-07-02",
    "data": "2026-07-01",
@@ -575,6 +631,20 @@
    "titulo": "Lei Complementar nº 256, de 13 de dezembro de 2023",
    "campos": {
     "observacao_fonte": "A fonte dá a data 2023-12-18; a epígrafe do texto dá 2023-12-13."
+   }
+  },
+  {
+   "caminho": "AM/leis-ordinarias/1981/lei-ordinaria-1449-1981-id11611.md",
+   "caminho_pela_fonte": "AM/leis-ordinarias/1981/lei-ordinaria-1504-1981-id11611.md",
+   "data_anterior": "1981-06-04",
+   "data": "1981-06-04",
+   "titulo": "Lei Ordinária nº 1.449, de 04 de junho de 1981",
+   "campos": {
+    "numero": "1449",
+    "observacao_fonte": "A fonte dá o número 1504; a epígrafe do texto dá 1.449."
+   },
+   "anterior": {
+    "numero": "1504"
    }
   },
   {
@@ -659,6 +729,24 @@
    }
   },
   {
+   "caminho": "AM/leis-ordinarias/2016/lei-ordinaria-4311-2016-id8762.md",
+   "data_anterior": "2015-02-23",
+   "data": "2016-02-26",
+   "titulo": "Lei Ordinária nº 4.311, de 26 de fevereiro de 2016",
+   "campos": {
+    "observacao_fonte": "A fonte dá a data 2015-02-23; a epígrafe do texto dá 2016-02-26."
+   }
+  },
+  {
+   "caminho": "AM/leis-ordinarias/2016/lei-ordinaria-4312-2016-id8763.md",
+   "data_anterior": "2015-03-10",
+   "data": "2016-03-11",
+   "titulo": "Lei Ordinária nº 4.312, de 11 de março de 2016",
+   "campos": {
+    "observacao_fonte": "A fonte dá a data 2015-03-10; a epígrafe do texto dá 2016-03-11."
+   }
+  },
+  {
    "caminho": "AM/leis-ordinarias/2016/lei-ordinaria-4387-2016-id9624.md",
    "data_anterior": "2016-11-01",
    "data": "2016-11-23",
@@ -683,6 +771,20 @@
    "titulo": "Lei Ordinária nº 4.557, de 27 de fevereiro de 2018",
    "campos": {
     "observacao_fonte": "A fonte dá a data 2018-02-21; a epígrafe do texto dá 2018-02-27."
+   }
+  },
+  {
+   "caminho": "AM/leis-ordinarias/2018/lei-ordinaria-4593-2018-id10080.md",
+   "caminho_pela_fonte": "AM/leis-ordinarias/2018/lei-ordinaria-9593-2018-id10080.md",
+   "data_anterior": "2018-04-20",
+   "data": "2018-04-20",
+   "titulo": "Lei Ordinária nº 4.593, de 20 de abril de 2018",
+   "campos": {
+    "numero": "4593",
+    "observacao_fonte": "A fonte dá o número 9593; a epígrafe do texto dá 4.593."
+   },
+   "anterior": {
+    "numero": "9593"
    }
   },
   {
@@ -1136,6 +1238,15 @@
    }
   },
   {
+   "caminho": "AM/resolucoes/2017/resolucao-legislativa-644-2017-id9954.md",
+   "data_anterior": "0017-02-11",
+   "data": "2017-10-18",
+   "titulo": "Resolução Legislativa nº 644, de 18 de outubro de 2017",
+   "campos": {
+    "observacao_fonte": "A fonte dá a data 0017-02-11; a epígrafe do texto dá 2017-10-18."
+   }
+  },
+  {
    "caminho": "AM/resolucoes/2021/resolucao-legislativa-790-2021-id11285.md",
    "data_anterior": "2021-05-26",
    "data": "2021-05-05",
@@ -1482,6 +1593,16 @@
    }
   },
   {
+   "caminho": "BA/leis-ordinarias/1965/lei-no-2257-de-16-de-dezembro-de-1965.md",
+   "caminho_pela_fonte": "BA/leis-ordinarias/1985/lei-no-2257-de-16-de-dezembro-de-1985.md",
+   "data_anterior": "1985-12-16",
+   "data": "1965-12-16",
+   "titulo": "Lei Ordinária nº 2257, de 16/12/1965",
+   "campos": {
+    "observacao_fonte": "A fonte dá a data 1985-12-16; a numeração (as Leis 2.253 a 2.261 são de dezembro de 1965; a epígrafe da fonte também diz 1985) dá 1965-12-16."
+   }
+  },
+  {
    "caminho": "BA/leis-ordinarias/1970/lei-no-2793-de-13-de-maio-de-1970.md",
    "data_anterior": "1970-05-13",
    "data": "1970-05-15",
@@ -1547,12 +1668,51 @@
    }
   },
   {
+   "caminho": "BA/leis-ordinarias/2020/lei-no-14277-de-12-de-agosto-de-2020.md",
+   "data_anterior": "2020-08-12",
+   "data": "2020-08-12",
+   "titulo": "Lei Ordinária nº 14277, de 12/08/2020",
+   "campos": {
+    "numero": "14277",
+    "observacao_fonte": "A fonte dá o número 14577; a epígrafe do texto dá 14.277."
+   },
+   "anterior": {
+    "numero": "14577"
+   }
+  },
+  {
    "caminho": "BA/leis-ordinarias/2021/lei-no-14387-de-10-de-dezembro-de-2021.md",
    "data_anterior": "2021-11-10",
    "data": "2021-12-10",
    "titulo": "Lei Ordinária nº 14387, de 10/12/2021",
    "campos": {
     "observacao_fonte": "A fonte dá a data 2021-11-10; a epígrafe e o fecho do texto dão 2021-12-10."
+   }
+  },
+  {
+   "caminho": "BA/leis-ordinarias/2024/lei-no-14701-de-08-de-maio-de-2024.md",
+   "data_anterior": "2024-05-08",
+   "data": "2024-05-08",
+   "titulo": "Lei Ordinária nº 14701, de 08/05/2024",
+   "campos": {
+    "numero": "14701",
+    "observacao_fonte": "A fonte dá o número 14071; a epígrafe do texto dá 14.701."
+   },
+   "anterior": {
+    "numero": "14071"
+   }
+  },
+  {
+   "caminho": "BA/leis-ordinarias/2024/lei-no-14717-de-08-de-maio-de-2024.md",
+   "data_anterior": "2024-05-08",
+   "data": "2024-05-08",
+   "titulo": "Lei Ordinária nº 14717, de 08/05/2024",
+   "campos": {
+    "numero": "14717",
+    "observacao_fonte": "A fonte dá o número 17717; a epígrafe do texto dá 14.717."
+   },
+   "anterior": {
+    "numero": "17717"
    }
   },
   {
@@ -4012,6 +4172,20 @@
    }
   },
   {
+   "caminho": "GO/decretos/1978/dec-1443-1978-id69357.md",
+   "caminho_pela_fonte": "GO/decretos/1975/dec--1975-id69357.md",
+   "data_anterior": "1978-05-09",
+   "data": "1978-05-09",
+   "titulo": "Decreto nº 1.443, de 09/05/1978",
+   "campos": {
+    "numero": "1.443",
+    "observacao_fonte": "A fonte dá o número em branco; a epígrafe do texto dá 1.443."
+   },
+   "anterior": {
+    "numero": "."
+   }
+  },
+  {
    "caminho": "GO/decretos/1979/dec-1724-1979-id67117.md",
    "data_anterior": "1979-12-17",
    "data": "1979-09-17",
@@ -4174,6 +4348,20 @@
    }
   },
   {
+   "caminho": "GO/decretos/2011/dec-7447-2011-id64938.md",
+   "caminho_pela_fonte": "GO/decretos/2011/dec-7547-2011-id64938.md",
+   "data_anterior": "2011-09-08",
+   "data": "2011-09-08",
+   "titulo": "Decreto nº 7.447, de 08/09/2011",
+   "campos": {
+    "numero": "7.447",
+    "observacao_fonte": "A fonte dá o número 7.547; a epígrafe do texto dá 7.447."
+   },
+   "anterior": {
+    "numero": "7.547"
+   }
+  },
+  {
    "caminho": "GO/decretos/2012/dec-orc-161-2012-id75809.md",
    "data_anterior": "2012-05-15",
    "data": "2012-05-17",
@@ -4228,6 +4416,15 @@
    }
   },
   {
+   "caminho": "GO/leis-ordinarias/1913/lei-444-1913-id99662.md",
+   "data_anterior": "2015-07-23",
+   "data": "1913-07-23",
+   "titulo": "Lei Ordinária nº 444, de 23/07/1913",
+   "campos": {
+    "observacao_fonte": "A fonte dá a data 2015-07-23; o ano da ficha e as leis de número vizinho (a epígrafe da fonte também diz 2015) dão 1913-07-23."
+   }
+  },
+  {
    "caminho": "GO/leis-ordinarias/1916/lei-536-1916-id99706.md",
    "caminho_pela_fonte": "GO/leis-ordinarias/1918/lei-536-1918-id99706.md",
    "data_anterior": "1918-07-19",
@@ -4235,6 +4432,24 @@
    "titulo": "Lei Ordinária nº 536, de 19/07/1916",
    "campos": {
     "observacao_fonte": "A fonte dá a data 1918-07-19; o texto do ato, conferido com as normas vizinhas e as que o citam, dá 1916-07-19."
+   }
+  },
+  {
+   "caminho": "GO/leis-ordinarias/1952/lei-663-1952-id97698.md",
+   "data_anterior": "2015-11-06",
+   "data": "1952-11-06",
+   "titulo": "Lei Ordinária nº 663, de 06/11/1952",
+   "campos": {
+    "observacao_fonte": "A fonte dá a data 2015-11-06; o ano da ficha e o valor em cruzeiros (a epígrafe da fonte também diz 2015) dão 1952-11-06."
+   }
+  },
+  {
+   "caminho": "GO/leis-ordinarias/1952/lei-664-1952-id97699.md",
+   "data_anterior": "2015-11-06",
+   "data": "1952-11-06",
+   "titulo": "Lei Ordinária nº 664, de 06/11/1952",
+   "campos": {
+    "observacao_fonte": "A fonte dá a data 2015-11-06; o ano da ficha e o valor em cruzeiros (a epígrafe da fonte também diz 2015) dão 1952-11-06."
    }
   },
   {
@@ -11503,6 +11718,20 @@
    }
   },
   {
+   "caminho": "MT/resolucoes/2022/res-7701-2022-06-22.md",
+   "caminho_pela_fonte": "MT/resolucoes/2022/res-7001-2022-06-22.md",
+   "data_anterior": "2022-06-22",
+   "data": "2022-06-22",
+   "titulo": "Resolução nº 7701, de 22/06/2022",
+   "campos": {
+    "numero": "7701",
+    "observacao_fonte": "A fonte dá o número 7001; a epígrafe do texto dá 7.701."
+   },
+   "anterior": {
+    "numero": "7001"
+   }
+  },
+  {
    "caminho": "MT/resolucoes/2023/res-8256-2023-06-02.md",
    "caminho_pela_fonte": "MT/resolucoes/2023/res-8256-2023-03-02.md",
    "data_anterior": "2023-03-02",
@@ -11580,6 +11809,20 @@
    "titulo": "Resolução nº 8704, de 28/09/2023",
    "campos": {
     "observacao_fonte": "A fonte dá a data 2023-10-02; o fecho do texto dá 2023-09-28, e a epígrafe, outra data."
+   }
+  },
+  {
+   "caminho": "MT/resolucoes/2023/res-9021-2023-12-07.md",
+   "caminho_pela_fonte": "MT/decretos-legislativos/2023/dlg-9021-2023-12-07.md",
+   "data_anterior": "2023-12-07",
+   "data": "2023-12-07",
+   "titulo": "Resolução nº 9021, de 07/12/2023",
+   "campos": {
+    "tipo": "Resolução",
+    "observacao_fonte": "A fonte cataloga o ato como Decreto Legislativo; a epígrafe do texto diz Resolução."
+   },
+   "anterior": {
+    "tipo": "Decreto Legislativo"
    }
   },
   {
@@ -11822,6 +12065,17 @@
    }
   },
   {
+   "caminho": "PA/decretos-legislativos/1978/dlg-48 - 2-1978-lei_20261128183539_62c842ca.md",
+   "caminho_pela_fonte": "PA/decretos-legislativos/2026/dlg-48 - 2-2026-lei_20261128183539_62c842ca.md",
+   "data_anterior": "1978-09-11",
+   "data": "1978-09-11",
+   "titulo": "Decreto Legislativo nº 48 - 2, de 1978",
+   "campos": {
+    "ano": "1978",
+    "observacao_fonte": "A fonte põe o ato no ano de 2026; a epígrafe do texto dá 1978-09-11."
+   }
+  },
+  {
    "caminho": "PA/decretos-legislativos/1985/dlg-840-1985-lei840_1985_93842.md",
    "data_anterior": "1985-06-04",
    "data": "1985-09-18",
@@ -11900,6 +12154,258 @@
    "titulo": "Decreto Legislativo nº 88, de 2020",
    "campos": {
     "observacao_fonte": "A fonte não dá a data certa; o texto do ato, conferido com as normas vizinhas e as que o citam, dá 2020-05-27."
+   }
+  },
+  {
+   "caminho": "PA/decretos-lei/1969/dl-10-1969-lei10_1969_51168.md",
+   "caminho_pela_fonte": "PA/decretos/1969/dec-10-1969-lei10_1969_51168.md",
+   "data_anterior": "1969-05-08",
+   "data": "1969-05-08",
+   "titulo": "Decreto-Lei nº 10, de 1969",
+   "campos": {
+    "tipo": "Decreto-Lei",
+    "observacao_fonte": "A fonte cataloga o ato como Decreto; a epígrafe do texto diz Decreto-Lei."
+   },
+   "anterior": {
+    "tipo": "Decreto"
+   }
+  },
+  {
+   "caminho": "PA/decretos-lei/1969/dl-11-1969-lei11_1969_47198.md",
+   "caminho_pela_fonte": "PA/decretos/1969/dec-11-1969-lei11_1969_47198.md",
+   "data_anterior": "1969-05-08",
+   "data": "1969-05-08",
+   "titulo": "Decreto-Lei nº 11, de 1969",
+   "campos": {
+    "tipo": "Decreto-Lei",
+    "observacao_fonte": "A fonte cataloga o ato como Decreto; a epígrafe do texto diz Decreto-Lei."
+   },
+   "anterior": {
+    "tipo": "Decreto"
+   }
+  },
+  {
+   "caminho": "PA/decretos-lei/1969/dl-158b-1969-lei158b_1969_74354.md",
+   "caminho_pela_fonte": "PA/decretos/1969/dec-158b-1969-lei158b_1969_74354.md",
+   "data_anterior": "1969-12-31",
+   "data": "1969-12-31",
+   "titulo": "Decreto-Lei nº 158b, de 1969",
+   "campos": {
+    "tipo": "Decreto-Lei",
+    "observacao_fonte": "A fonte cataloga o ato como Decreto; a epígrafe do texto diz Decreto-Lei."
+   },
+   "anterior": {
+    "tipo": "Decreto"
+   }
+  },
+  {
+   "caminho": "PA/decretos-lei/1969/dl-51-1969-lei51_1969_12537.md",
+   "caminho_pela_fonte": "PA/decretos/1969/dec-51-1969-lei51_1969_12537.md",
+   "data_anterior": "1969-08-19",
+   "data": "1969-08-19",
+   "titulo": "Decreto-Lei nº 51, de 1969",
+   "campos": {
+    "tipo": "Decreto-Lei",
+    "observacao_fonte": "A fonte cataloga o ato como Decreto; a epígrafe do texto diz Decreto-Lei."
+   },
+   "anterior": {
+    "tipo": "Decreto"
+   }
+  },
+  {
+   "caminho": "PA/decretos-lei/1969/dl-57-1969-lei57_1969_41993.md",
+   "caminho_pela_fonte": "PA/decretos/1969/dec-57-1969-lei57_1969_41993.md",
+   "data_anterior": "1969-08-22",
+   "data": "1969-08-22",
+   "titulo": "Decreto-Lei nº 57, de 1969",
+   "campos": {
+    "tipo": "Decreto-Lei",
+    "observacao_fonte": "A fonte cataloga o ato como Decreto; a epígrafe do texto diz Decreto-Lei."
+   },
+   "anterior": {
+    "tipo": "Decreto"
+   }
+  },
+  {
+   "caminho": "PA/decretos-lei/1969/dl-57-1969-lei57_1969_91775.md",
+   "caminho_pela_fonte": "PA/decretos/1969/dec-57-1969-lei57_1969_91775.md",
+   "data_anterior": "1969-08-22",
+   "data": "1969-08-22",
+   "titulo": "Decreto-Lei nº 57, de 1969",
+   "campos": {
+    "tipo": "Decreto-Lei",
+    "observacao_fonte": "A fonte cataloga o ato como Decreto; a epígrafe do texto diz Decreto-Lei."
+   },
+   "anterior": {
+    "tipo": "Decreto"
+   }
+  },
+  {
+   "caminho": "PA/decretos-lei/1969/dl-58-1969-lei58_1969_96455.md",
+   "caminho_pela_fonte": "PA/decretos/1969/dec-58-1969-lei58_1969_96455.md",
+   "data_anterior": "1969-08-22",
+   "data": "1969-08-22",
+   "titulo": "Decreto-Lei nº 58, de 1969",
+   "campos": {
+    "tipo": "Decreto-Lei",
+    "observacao_fonte": "A fonte cataloga o ato como Decreto; a epígrafe do texto diz Decreto-Lei."
+   },
+   "anterior": {
+    "tipo": "Decreto"
+   }
+  },
+  {
+   "caminho": "PA/decretos-lei/1969/dl-8-1969-lei8_1969_65339.md",
+   "caminho_pela_fonte": "PA/decretos/1969/dec-8-1969-lei8_1969_65339.md",
+   "data_anterior": "1969-05-02",
+   "data": "1969-05-02",
+   "titulo": "Decreto-Lei nº 8, de 1969",
+   "campos": {
+    "tipo": "Decreto-Lei",
+    "observacao_fonte": "A fonte cataloga o ato como Decreto; a epígrafe do texto diz Decreto-Lei."
+   },
+   "anterior": {
+    "tipo": "Decreto"
+   }
+  },
+  {
+   "caminho": "PA/decretos-lei/1970/dl-170-1970-lei170_1970_17786.md",
+   "caminho_pela_fonte": "PA/decretos/1970/dec-170-1970-lei170_1970_17786.md",
+   "data_anterior": "1970-02-20",
+   "data": "1970-02-20",
+   "titulo": "Decreto-Lei nº 170, de 1970",
+   "campos": {
+    "tipo": "Decreto-Lei",
+    "observacao_fonte": "A fonte cataloga o ato como Decreto; a epígrafe do texto diz Decreto-Lei."
+   },
+   "anterior": {
+    "tipo": "Decreto"
+   }
+  },
+  {
+   "caminho": "PA/decretos-lei/1970/dl-175-1970-lei175_1970_81165.md",
+   "caminho_pela_fonte": "PA/decretos/1970/dec-175-1970-lei175_1970_81165.md",
+   "data_anterior": "1970-02-26",
+   "data": "1970-02-26",
+   "titulo": "Decreto-Lei nº 175, de 1970",
+   "campos": {
+    "tipo": "Decreto-Lei",
+    "observacao_fonte": "A fonte cataloga o ato como Decreto; a epígrafe do texto diz Decreto-Lei."
+   },
+   "anterior": {
+    "tipo": "Decreto"
+   }
+  },
+  {
+   "caminho": "PA/decretos-lei/1970/dl-178-1970-lei178_1970_23117.md",
+   "caminho_pela_fonte": "PA/decretos/1970/dec-178-1970-lei178_1970_23117.md",
+   "data_anterior": "1970-03-13",
+   "data": "1970-03-13",
+   "titulo": "Decreto-Lei nº 178, de 1970",
+   "campos": {
+    "tipo": "Decreto-Lei",
+    "observacao_fonte": "A fonte cataloga o ato como Decreto; a epígrafe do texto diz Decreto-Lei."
+   },
+   "anterior": {
+    "tipo": "Decreto"
+   }
+  },
+  {
+   "caminho": "PA/decretos-lei/1970/dl-181-1970-lei181_1970_24493.md",
+   "caminho_pela_fonte": "PA/decretos/1970/dec-181-1970-lei181_1970_24493.md",
+   "data_anterior": "1970-03-13",
+   "data": "1970-03-13",
+   "titulo": "Decreto-Lei nº 181, de 1970",
+   "campos": {
+    "tipo": "Decreto-Lei",
+    "observacao_fonte": "A fonte cataloga o ato como Decreto; a epígrafe do texto diz Decreto-Lei."
+   },
+   "anterior": {
+    "tipo": "Decreto"
+   }
+  },
+  {
+   "caminho": "PA/decretos-lei/1970/dl-182-1970-lei182_1970_37952.md",
+   "caminho_pela_fonte": "PA/decretos/1970/dec-182-1970-lei182_1970_37952.md",
+   "data_anterior": "1970-03-14",
+   "data": "1970-03-14",
+   "titulo": "Decreto-Lei nº 182, de 1970",
+   "campos": {
+    "tipo": "Decreto-Lei",
+    "observacao_fonte": "A fonte cataloga o ato como Decreto; a epígrafe do texto diz Decreto-Lei."
+   },
+   "anterior": {
+    "tipo": "Decreto"
+   }
+  },
+  {
+   "caminho": "PA/decretos-lei/1970/dl-183-1970-lei183_1970_35624.md",
+   "caminho_pela_fonte": "PA/decretos/1970/dec-183-1970-lei183_1970_35624.md",
+   "data_anterior": "1970-03-24",
+   "data": "1970-03-24",
+   "titulo": "Decreto-Lei nº 183, de 1970",
+   "campos": {
+    "tipo": "Decreto-Lei",
+    "observacao_fonte": "A fonte cataloga o ato como Decreto; a epígrafe do texto diz Decreto-Lei."
+   },
+   "anterior": {
+    "tipo": "Decreto"
+   }
+  },
+  {
+   "caminho": "PA/decretos-lei/1970/dl-184-1970-lei184_1970_97533.md",
+   "caminho_pela_fonte": "PA/decretos/1970/dec-184-1970-lei184_1970_97533.md",
+   "data_anterior": "1970-03-24",
+   "data": "1970-03-24",
+   "titulo": "Decreto-Lei nº 184, de 1970",
+   "campos": {
+    "tipo": "Decreto-Lei",
+    "observacao_fonte": "A fonte cataloga o ato como Decreto; a epígrafe do texto diz Decreto-Lei."
+   },
+   "anterior": {
+    "tipo": "Decreto"
+   }
+  },
+  {
+   "caminho": "PA/decretos-lei/1970/dl-186-1970-lei186_1970_62852.md",
+   "caminho_pela_fonte": "PA/decretos/1970/dec-186-1970-lei186_1970_62852.md",
+   "data_anterior": "1970-03-24",
+   "data": "1970-03-24",
+   "titulo": "Decreto-Lei nº 186, de 1970",
+   "campos": {
+    "tipo": "Decreto-Lei",
+    "observacao_fonte": "A fonte cataloga o ato como Decreto; a epígrafe do texto diz Decreto-Lei."
+   },
+   "anterior": {
+    "tipo": "Decreto"
+   }
+  },
+  {
+   "caminho": "PA/decretos-lei/1970/dl-188-1970-lei188_1970_41144.md",
+   "caminho_pela_fonte": "PA/decretos/1970/dec-188-1970-lei188_1970_41144.md",
+   "data_anterior": "1970-03-24",
+   "data": "1970-03-24",
+   "titulo": "Decreto-Lei nº 188, de 1970",
+   "campos": {
+    "tipo": "Decreto-Lei",
+    "observacao_fonte": "A fonte cataloga o ato como Decreto; a epígrafe do texto diz Decreto-Lei."
+   },
+   "anterior": {
+    "tipo": "Decreto"
+   }
+  },
+  {
+   "caminho": "PA/decretos-lei/1970/dl-196-1970-lei196_1970_88698.md",
+   "caminho_pela_fonte": "PA/decretos/1970/dec-196-1970-lei196_1970_88698.md",
+   "data_anterior": "1970-03-24",
+   "data": "1970-03-24",
+   "titulo": "Decreto-Lei nº 196, de 1970",
+   "campos": {
+    "tipo": "Decreto-Lei",
+    "observacao_fonte": "A fonte cataloga o ato como Decreto; a epígrafe do texto diz Decreto-Lei."
+   },
+   "anterior": {
+    "tipo": "Decreto"
    }
   },
   {
@@ -12164,6 +12670,20 @@
    }
   },
   {
+   "caminho": "PA/leis-ordinarias/1996/lei-5980-1996-lei5980_1996_36692.md",
+   "caminho_pela_fonte": "PA/decretos/1996/dec-5980-1996-lei5980_1996_36692.md",
+   "data_anterior": "1996-07-19",
+   "data": "1996-07-19",
+   "titulo": "Lei Ordinária nº 5980, de 1996",
+   "campos": {
+    "tipo": "Lei Ordinária",
+    "observacao_fonte": "A fonte cataloga o ato como Decreto; a epígrafe do texto diz Lei Ordinária."
+   },
+   "anterior": {
+    "tipo": "Decreto"
+   }
+  },
+  {
    "caminho": "PA/leis-ordinarias/1996/lei-5981-1996-lei5981_1996_52553.md",
    "data_anterior": "1996-06-25",
    "data": "1996-07-25",
@@ -12215,6 +12735,34 @@
    "titulo": "Lei Ordinária nº 8222, de 2015",
    "campos": {
     "observacao_fonte": "A fonte dá a data 2015-07-15; o fecho do texto dá 2015-07-09, e a epígrafe, outra data."
+   }
+  },
+  {
+   "caminho": "PA/leis-ordinarias/2018/lei-8756-2018-lei8756_2018_78722.md",
+   "caminho_pela_fonte": "PA/decretos/2018/dec-8756-2018-lei8756_2018_78722.md",
+   "data_anterior": "2018-08-14",
+   "data": "2018-08-14",
+   "titulo": "Lei Ordinária nº 8756, de 2018",
+   "campos": {
+    "tipo": "Lei Ordinária",
+    "observacao_fonte": "A fonte cataloga o ato como Decreto; a epígrafe do texto diz Lei Ordinária."
+   },
+   "anterior": {
+    "tipo": "Decreto"
+   }
+  },
+  {
+   "caminho": "PA/leis-ordinarias/2019/lei-8937-2019-lei8937_2019_55513.md",
+   "caminho_pela_fonte": "PA/decretos/2019/dec-8937-2019-lei8937_2019_55513.md",
+   "data_anterior": "2019-12-02",
+   "data": "2019-12-02",
+   "titulo": "Lei Ordinária nº 8937, de 2019",
+   "campos": {
+    "tipo": "Lei Ordinária",
+    "observacao_fonte": "A fonte cataloga o ato como Decreto; a epígrafe do texto diz Lei Ordinária."
+   },
+   "anterior": {
+    "tipo": "Decreto"
    }
   },
   {
@@ -12441,6 +12989,15 @@
    "titulo": "Resolução nº 1.264, de 28 de agosto de 2007",
    "campos": {
     "observacao_fonte": "A fonte dá a data 2008-08-28; o fecho do texto dá 2007-08-28."
+   }
+  },
+  {
+   "caminho": "PB/resolucoes/2008/resolucao-1358-2008-id14759.md",
+   "data_anterior": "2009-10-14",
+   "data": "2008-06-19",
+   "titulo": "Resolução nº 1.358, de 19 de junho de 2008",
+   "campos": {
+    "observacao_fonte": "A fonte dá a data 2009-10-14; o fecho do texto, com as resoluções de número vizinho, dá 2008-06-19."
    }
   },
   {
@@ -13013,6 +13570,15 @@
    }
   },
   {
+   "caminho": "PI/leis-ordinarias/1995/lei-4815-1995-id1834.md",
+   "data_anterior": "1999-12-29",
+   "data": "1995-12-29",
+   "titulo": "Lei nº 4.815, de 29 de dezembro de 1995",
+   "campos": {
+    "observacao_fonte": "A fonte dá a data 1999-12-29; o ano da ficha, com as leis de número vizinho, dá 1995-12-29."
+   }
+  },
+  {
    "caminho": "PI/leis-ordinarias/1996/lei-4875-1996-id1932.md",
    "data_anterior": "1996-11-10",
    "data": "1996-12-10",
@@ -13109,6 +13675,21 @@
    "titulo": "Lei nº 6.373, de 02 de julho de 2013",
    "campos": {
     "observacao_fonte": "A fonte dá a data 2013-06-02; o texto do ato, conferido com as normas vizinhas e as que o citam, dá 2013-07-02."
+   }
+  },
+  {
+   "caminho": "PI/leis-ordinarias/2022/lei-7794-2022-id5277.md",
+   "caminho_pela_fonte": "PI/leis-ordinarias/2022/lei-7795-2022-id5277.md",
+   "data_anterior": "2022-05-25",
+   "data": "2022-05-25",
+   "titulo": "Lei nº 7.794, de 25 de maio de 2022",
+   "campos": {
+    "numero": "7794",
+    "ementa": "Reconhece de Utilidade Pública a ONG Comradio Brasil Instituto.",
+    "observacao_fonte": "A fonte dá o número 7795; a epígrafe do texto dá 7.794. É a Lei 7.794/2022, que a fonte liga à ficha da 7.795/2022."
+   },
+   "anterior": {
+    "numero": "7795"
    }
   },
   {
@@ -14275,6 +14856,15 @@
    }
   },
   {
+   "caminho": "PR/leis-ordinarias/1952/lei-876-1952-id15482.md",
+   "data_anterior": "1852-08-20",
+   "data": "1952-08-20",
+   "titulo": "Lei 876 - 20 de Agosto de 1952",
+   "campos": {
+    "observacao_fonte": "A fonte dá a data 1852-08-20; a publicação (Diário Oficial de 21 de agosto de 1952) dá 1952-08-20."
+   }
+  },
+  {
    "caminho": "PR/leis-ordinarias/1958/lei-3723-1958-id56126.md",
    "data_anterior": "1958-03-27",
    "data": "1958-06-27",
@@ -14779,6 +15369,16 @@
    "titulo": "Decreto Legislativo nº 18, de 29 de novembro de 1985",
    "campos": {
     "observacao_fonte": "A fonte não dá a data certa; o texto do ato, conferido com as normas vizinhas e as que o citam, dá 1985-11-29."
+   }
+  },
+  {
+   "caminho": "RO/decretos-legislativos/1988/decreto-legislativo-39-1988-id4032.md",
+   "caminho_pela_fonte": "RO/decretos-legislativos/1998/decreto-legislativo-39-1998-id4032.md",
+   "data_anterior": "1988-06-30",
+   "data": "1988-06-30",
+   "titulo": "Decreto Legislativo nº 39, de 30 de junho de 1988",
+   "campos": {
+    "observacao_fonte": "A fonte põe o ato no ano de 1998; a epígrafe do texto dá 1988-06-30."
    }
   },
   {
@@ -15349,6 +15949,19 @@
    }
   },
   {
+   "caminho": "RO/leis-complementares/2011/lei-complementar-553-2011-id7652.md",
+   "data_anterior": "2010-01-06",
+   "data": "2010-01-06",
+   "titulo": "Lei Complementar nº 553-B, de 06 de janeiro de 2010",
+   "campos": {
+    "numero": "553-B",
+    "observacao_fonte": "A fonte dá o número 553; a epígrafe do texto dá 553-B."
+   },
+   "anterior": {
+    "numero": "553"
+   }
+  },
+  {
    "caminho": "RO/leis-complementares/2011/lei-complementar-604-2011-id5171.md",
    "data_anterior": "2011-11-10",
    "data": "2011-01-10",
@@ -15373,6 +15986,19 @@
    "titulo": "Lei Complementar nº 606, de 10 de janeiro de 2011",
    "campos": {
     "observacao_fonte": "A fonte dá a data 2011-11-10; a epígrafe do texto dá 2011-01-10."
+   }
+  },
+  {
+   "caminho": "RO/leis-complementares/2012/lei-complementar-553-2012-id7653.md",
+   "data_anterior": "2010-01-06",
+   "data": "2010-01-06",
+   "titulo": "Lei Complementar nº 553-A, de 06 de janeiro de 2010",
+   "campos": {
+    "numero": "553-A",
+    "observacao_fonte": "A fonte dá o número 553; a epígrafe do texto dá 553-A."
+   },
+   "anterior": {
+    "numero": "553"
    }
   },
   {
@@ -15463,6 +16089,15 @@
    "titulo": "Lei ordinária nº 910, de 04 de julho de 2000",
    "campos": {
     "observacao_fonte": "A fonte dá a data 2000-04-04; a epígrafe e o fecho do texto dão 2000-07-04."
+   }
+  },
+  {
+   "caminho": "RO/leis-ordinarias/2001/lei-ordinaria-990-2001-id1513.md",
+   "data_anterior": "2007-07-19",
+   "data": "2001-07-19",
+   "titulo": "Lei ordinária nº 990, de 19 de julho de 2001",
+   "campos": {
+    "observacao_fonte": "A fonte dá a data 2007-07-19; a epígrafe e o fecho do texto dão 2001-07-19."
    }
   },
   {
@@ -16294,6 +16929,38 @@
    }
   },
   {
+   "caminho": "RS/decretos/1975/dec-23857-1975-id33505.md",
+   "caminho_pela_fonte": "RS/resolucoes/1975/res-1747A-1975-id33505.md",
+   "data_anterior": "1975-05-08",
+   "data": "1975-05-09",
+   "titulo": "Decreto nº 23.857, de 09/05/1975",
+   "campos": {
+    "numero": "23857",
+    "tipo": "Decreto",
+    "observacao_fonte": "A fonte dá o número 1747A; a epígrafe do texto dá 23.857. A fonte dá a data 1975-05-08; a epígrafe do texto dá 1975-05-09. A fonte cataloga o ato como Resolução; a epígrafe do texto diz Decreto."
+   },
+   "anterior": {
+    "numero": "1747A",
+    "tipo": "Resolução"
+   }
+  },
+  {
+   "caminho": "RS/decretos/1985/dec-31942-1985-id22115.md",
+   "caminho_pela_fonte": "RS/resolucoes/1985/res-mesa-209-1985-id22115.md",
+   "data_anterior": "1985-07-16",
+   "data": "1985-07-17",
+   "titulo": "Decreto nº 31.942, de 17/07/1985",
+   "campos": {
+    "numero": "31942",
+    "tipo": "Decreto",
+    "observacao_fonte": "A fonte dá o número 209; a epígrafe do texto dá 31.942. A fonte dá a data 1985-07-16; a epígrafe do texto dá 1985-07-17. A fonte cataloga o ato como Resolução; a epígrafe do texto diz Decreto."
+   },
+   "anterior": {
+    "numero": "209",
+    "tipo": "Resolução"
+   }
+  },
+  {
    "caminho": "RS/decretos/1989/dec-33307-1989-id18580.md",
    "data_anterior": "1989-09-26",
    "data": "1989-09-25",
@@ -16673,6 +17340,22 @@
    }
   },
   {
+   "caminho": "RS/resolucoes/1984/res-1970-1984-id22703.md",
+   "caminho_pela_fonte": "RS/decretos-legislativos/1984/dlg-5002-1984-id22703.md",
+   "data_anterior": "1984-11-21",
+   "data": "1984-11-21",
+   "titulo": "Resolução nº 1.970, de 21/11/1984",
+   "campos": {
+    "numero": "1970",
+    "tipo": "Resolução",
+    "observacao_fonte": "A fonte dá o número 5002; a epígrafe do texto dá 1.970. A fonte cataloga o ato como Decreto Legislativo; a epígrafe do texto diz Resolução."
+   },
+   "anterior": {
+    "numero": "5002",
+    "tipo": "Decreto Legislativo"
+   }
+  },
+  {
    "caminho": "RS/resolucoes/1992/res-2407-1992-id15616.md",
    "data_anterior": "1992-06-23",
    "data": "1992-06-30",
@@ -16925,6 +17608,20 @@
    "titulo": "Decreto Legislativo nº 497, de 09/12/1998",
    "campos": {
     "observacao_fonte": "A fonte dá a data 1998-12-10; a epígrafe e o fecho do texto dão 1998-12-09."
+   }
+  },
+  {
+   "caminho": "SP/decretos/1919/dec-3007-1919-01-01-id134344.md",
+   "caminho_pela_fonte": "SP/decretos/1919/dec-2307-1919-01-01-id134344.md",
+   "data_anterior": "1919-01-01",
+   "data": "1919-01-01",
+   "titulo": "Decreto nº 3.007, de 01/01/1919",
+   "campos": {
+    "numero": "3007",
+    "observacao_fonte": "A fonte dá o número 2307; a epígrafe do texto dá 3.007."
+   },
+   "anterior": {
+    "numero": "2307"
    }
   },
   {
@@ -17246,6 +17943,20 @@
    }
   },
   {
+   "caminho": "TO/leis-ordinarias/2022/lei-ordinaria-4057-2022-id518.md",
+   "caminho_pela_fonte": "TO/leis-ordinarias/2023/lei-ordinaria-1-2023-id518.md",
+   "data_anterior": "2023-01-27",
+   "data": "2022-12-21",
+   "titulo": "Lei Ordinária nº 4.057, de 21 de dezembro de 2022",
+   "campos": {
+    "numero": "4057",
+    "observacao_fonte": "A fonte dá o número 1; a epígrafe do texto dá 4.057. A fonte dá a data 2023-01-27; a epígrafe do texto dá 2022-12-21."
+   },
+   "anterior": {
+    "numero": "1"
+   }
+  },
+  {
    "caminho": "TO/leis-ordinarias/2022/lei-ordinaria-4058-2022-id564.md",
    "caminho_pela_fonte": "TO/leis-ordinarias/2023/lei-ordinaria-4058-2023-id564.md",
    "data_anterior": "2023-02-01",
@@ -17331,6 +18042,20 @@
    "titulo": "Lei Ordinária nº 4.080, de 27 de dezembro de 2022",
    "campos": {
     "observacao_fonte": "A fonte dá a data 2023-02-02; a epígrafe do texto dá 2022-12-27."
+   }
+  },
+  {
+   "caminho": "TO/leis-ordinarias/2022/lei-ordinaria-4088-2022-id616.md",
+   "caminho_pela_fonte": "TO/leis-ordinarias/2023/lei-ordinaria-4188-2023-id616.md",
+   "data_anterior": "2023-02-03",
+   "data": "2022-12-28",
+   "titulo": "Lei Ordinária nº 4.088, de 28 de dezembro de 2022",
+   "campos": {
+    "numero": "4088",
+    "observacao_fonte": "A fonte dá o número 4188; a epígrafe do texto dá 4.088. A fonte dá a data 2023-02-03; a epígrafe do texto dá 2022-12-28."
+   },
+   "anterior": {
+    "numero": "4188"
    }
   },
   {
@@ -17488,6 +18213,216 @@
    }
   },
   {
+   "caminho": "TO/leis-ordinarias/2023/lei-ordinaria-4139-2023-id632.md",
+   "caminho_pela_fonte": "TO/leis-ordinarias/2023/lei-ordinaria-4350-2023-id632.md",
+   "data_anterior": "2023-03-24",
+   "data": "2023-03-22",
+   "titulo": "Lei Ordinária nº 4.139, de 22 de março de 2023",
+   "campos": {
+    "numero": "4139",
+    "observacao_fonte": "A fonte dá o número 4350; a epígrafe do texto dá 4.139. A fonte dá a data 2023-03-24; a epígrafe do texto dá 2023-03-22."
+   },
+   "anterior": {
+    "numero": "4350"
+   }
+  },
+  {
+   "caminho": "TO/leis-ordinarias/2023/lei-ordinaria-4140-2023-id633.md",
+   "caminho_pela_fonte": "TO/leis-ordinarias/2023/lei-ordinaria-4351-2023-id633.md",
+   "data_anterior": "2023-03-24",
+   "data": "2023-03-22",
+   "titulo": "Lei Ordinária nº 4.140, de 22 de março de 2023",
+   "campos": {
+    "numero": "4140",
+    "observacao_fonte": "A fonte dá o número 4351; a epígrafe do texto dá 4.140. A fonte dá a data 2023-03-24; a epígrafe do texto dá 2023-03-22."
+   },
+   "anterior": {
+    "numero": "4351"
+   }
+  },
+  {
+   "caminho": "TO/leis-ordinarias/2023/lei-ordinaria-4141-2023-id634.md",
+   "caminho_pela_fonte": "TO/leis-ordinarias/2023/lei-ordinaria-4352-2023-id634.md",
+   "data_anterior": "2023-03-24",
+   "data": "2023-03-22",
+   "titulo": "Lei Ordinária nº 4.141, de 22 de março de 2023",
+   "campos": {
+    "numero": "4141",
+    "observacao_fonte": "A fonte dá o número 4352; a epígrafe do texto dá 4.141. A fonte dá a data 2023-03-24; a epígrafe do texto dá 2023-03-22."
+   },
+   "anterior": {
+    "numero": "4352"
+   }
+  },
+  {
+   "caminho": "TO/leis-ordinarias/2023/lei-ordinaria-4147-2023-id635.md",
+   "caminho_pela_fonte": "TO/leis-ordinarias/2023/lei-ordinaria-4363-2023-id635.md",
+   "data_anterior": "2023-05-09",
+   "data": "2023-04-12",
+   "titulo": "Lei Ordinária nº 4.147, de 12 de abril de 2023",
+   "campos": {
+    "numero": "4147",
+    "observacao_fonte": "A fonte dá o número 4363; a epígrafe do texto dá 4.147. A fonte dá a data 2023-05-09; a epígrafe do texto dá 2023-04-12."
+   },
+   "anterior": {
+    "numero": "4363"
+   }
+  },
+  {
+   "caminho": "TO/leis-ordinarias/2023/lei-ordinaria-4151-2023-id644.md",
+   "caminho_pela_fonte": "TO/leis-ordinarias/2023/lei-ordinaria-4354-2023-id644.md",
+   "data_anterior": "2023-05-26",
+   "data": "2023-04-28",
+   "titulo": "Lei Ordinária nº 4.151, de 28 de abril de 2023",
+   "campos": {
+    "numero": "4151",
+    "observacao_fonte": "A fonte dá o número 4354; a epígrafe do texto dá 4.151. A fonte dá a data 2023-05-26; a epígrafe do texto dá 2023-04-28."
+   },
+   "anterior": {
+    "numero": "4354"
+   }
+  },
+  {
+   "caminho": "TO/leis-ordinarias/2023/lei-ordinaria-4173-2023-id659.md",
+   "caminho_pela_fonte": "TO/leis-ordinarias/2023/lei-ordinaria-4355-2023-id659.md",
+   "data_anterior": "2023-06-20",
+   "data": "2023-06-20",
+   "titulo": "Lei Ordinária nº 4.173, de 20 de junho de 2023",
+   "campos": {
+    "numero": "4173",
+    "observacao_fonte": "A fonte dá o número 4355; a epígrafe do texto dá 4.173."
+   },
+   "anterior": {
+    "numero": "4355"
+   }
+  },
+  {
+   "caminho": "TO/leis-ordinarias/2023/lei-ordinaria-4174-2023-id660.md",
+   "caminho_pela_fonte": "TO/leis-ordinarias/2023/lei-ordinaria-4357-2023-id660.md",
+   "data_anterior": "2023-06-20",
+   "data": "2023-06-20",
+   "titulo": "Lei Ordinária nº 4.174, de 20 de junho de 2023",
+   "campos": {
+    "numero": "4174",
+    "observacao_fonte": "A fonte dá o número 4357; a epígrafe do texto dá 4.174."
+   },
+   "anterior": {
+    "numero": "4357"
+   }
+  },
+  {
+   "caminho": "TO/leis-ordinarias/2023/lei-ordinaria-4176-2023-id665.md",
+   "caminho_pela_fonte": "TO/leis-ordinarias/2023/lei-ordinaria-4358-2023-id665.md",
+   "data_anterior": "2023-06-20",
+   "data": "2023-06-20",
+   "titulo": "Lei Ordinária nº 4.176, de 20 de junho de 2023",
+   "campos": {
+    "numero": "4176",
+    "observacao_fonte": "A fonte dá o número 4358; a epígrafe do texto dá 4.176."
+   },
+   "anterior": {
+    "numero": "4358"
+   }
+  },
+  {
+   "caminho": "TO/leis-ordinarias/2023/lei-ordinaria-4177-2023-id662.md",
+   "caminho_pela_fonte": "TO/leis-ordinarias/2023/lei-ordinaria-4359-2023-id662.md",
+   "data_anterior": "2023-06-20",
+   "data": "2023-06-20",
+   "titulo": "Lei Ordinária nº 4.177, de 20 de junho de 2023",
+   "campos": {
+    "numero": "4177",
+    "observacao_fonte": "A fonte dá o número 4359; a epígrafe do texto dá 4.177."
+   },
+   "anterior": {
+    "numero": "4359"
+   }
+  },
+  {
+   "caminho": "TO/leis-ordinarias/2023/lei-ordinaria-4180-2023-id693.md",
+   "caminho_pela_fonte": "TO/leis-ordinarias/2023/lei-ordinaria-4231-2023-id693.md",
+   "data_anterior": "2023-06-20",
+   "data": "2023-06-23",
+   "titulo": "Lei Ordinária nº 4.180, de 23 de junho de 2023",
+   "campos": {
+    "numero": "4180",
+    "observacao_fonte": "A fonte dá o número 4231; a epígrafe do texto dá 4.180. A fonte dá a data 2023-06-20; a epígrafe do texto dá 2023-06-23."
+   },
+   "anterior": {
+    "numero": "4231"
+   }
+  },
+  {
+   "caminho": "TO/leis-ordinarias/2023/lei-ordinaria-4184-2023-id645.md",
+   "caminho_pela_fonte": "TO/leis-ordinarias/2023/lei-ordinaria-4360-2023-id645.md",
+   "data_anterior": "2023-07-14",
+   "data": "2023-07-14",
+   "titulo": "Lei Ordinária nº 4.184, de 14 de julho de 2023",
+   "campos": {
+    "numero": "4184",
+    "observacao_fonte": "A fonte dá o número 4360; a epígrafe do texto dá 4.184."
+   },
+   "anterior": {
+    "numero": "4360"
+   }
+  },
+  {
+   "caminho": "TO/leis-ordinarias/2023/lei-ordinaria-4189-2023-id649.md",
+   "caminho_pela_fonte": "TO/leis-ordinarias/2023/lei-ordinaria-4356-2023-id649.md",
+   "data_anterior": "2023-07-18",
+   "data": "2023-07-18",
+   "titulo": "Lei Ordinária nº 4.189, de 18 de julho de 2023",
+   "campos": {
+    "numero": "4189",
+    "observacao_fonte": "A fonte dá o número 4356; a epígrafe do texto dá 4.189."
+   },
+   "anterior": {
+    "numero": "4356"
+   }
+  },
+  {
+   "caminho": "TO/leis-ordinarias/2023/lei-ordinaria-4192-2023-id656.md",
+   "caminho_pela_fonte": "TO/leis-ordinarias/2023/lei-ordinaria-4365-2023-id656.md",
+   "data_anterior": "2023-07-18",
+   "data": "2023-07-18",
+   "titulo": "Lei Ordinária nº 4.192, de 18 de julho de 2023",
+   "campos": {
+    "numero": "4192",
+    "observacao_fonte": "A fonte dá o número 4365; a epígrafe do texto dá 4.192."
+   },
+   "anterior": {
+    "numero": "4365"
+   }
+  },
+  {
+   "caminho": "TO/leis-ordinarias/2023/lei-ordinaria-4202-2023-id651.md",
+   "caminho_pela_fonte": "TO/leis-ordinarias/2023/lei-ordinaria-4364-2023-id651.md",
+   "data_anterior": "2023-07-20",
+   "data": "2023-07-20",
+   "titulo": "Lei Ordinária nº 4.202, de 20 de julho de 2023",
+   "campos": {
+    "numero": "4202",
+    "observacao_fonte": "A fonte dá o número 4364; a epígrafe do texto dá 4.202."
+   },
+   "anterior": {
+    "numero": "4364"
+   }
+  },
+  {
+   "caminho": "TO/leis-ordinarias/2023/lei-ordinaria-4203-2023-id652.md",
+   "caminho_pela_fonte": "TO/leis-ordinarias/2023/lei-ordinaria-4366-2023-id652.md",
+   "data_anterior": "2023-07-20",
+   "data": "2023-07-20",
+   "titulo": "Lei Ordinária nº 4.203, de 20 de julho de 2023",
+   "campos": {
+    "numero": "4203",
+    "observacao_fonte": "A fonte dá o número 4366; a epígrafe do texto dá 4.203."
+   },
+   "anterior": {
+    "numero": "4366"
+   }
+  },
+  {
    "caminho": "TO/leis-ordinarias/2024/lei-ordinaria-4349-2024-id804.md",
    "data_anterior": "2024-01-09",
    "data": "2024-01-08",
@@ -17587,12 +18522,17 @@
    }
   },
   {
-   "caminho": "TO/leis-ordinarias/2025/lei-ordinaria-4887-2025-id1351.md",
+   "caminho": "TO/leis-ordinarias/2025/lei-ordinaria-4884-2025-id1351.md",
+   "caminho_pela_fonte": "TO/leis-ordinarias/2025/lei-ordinaria-4887-2025-id1351.md",
    "data_anterior": "2025-12-09",
    "data": "2025-11-26",
-   "titulo": "Lei Ordinária-ALTO nº 4.887, de 26 de novembro de 2025",
+   "titulo": "Lei Ordinária-ALTO nº 4.884, de 26 de novembro de 2025",
    "campos": {
-    "observacao_fonte": "A fonte dá a data 2025-12-09; o fecho do texto dá 2025-11-26."
+    "numero": "4884",
+    "observacao_fonte": "A fonte dá o número 4887; a epígrafe do texto dá 4.884. A fonte dá a data 2025-12-09; o fecho do texto dá 2025-11-26."
+   },
+   "anterior": {
+    "numero": "4887"
    }
   },
   {
@@ -17602,6 +18542,20 @@
    "titulo": "Lei Ordinária-ALTO nº 4.888, de 26 de novembro de 2025",
    "campos": {
     "observacao_fonte": "A fonte dá a data 2025-12-09; a epígrafe e o fecho do texto dão 2025-11-26."
+   }
+  },
+  {
+   "caminho": "TO/leis-ordinarias/2026/lei-ordinaria-5090-2026-id1620.md",
+   "caminho_pela_fonte": "TO/leis-ordinarias/2026/lei-ordinaria-5096-2026-id1620.md",
+   "data_anterior": "2026-07-27",
+   "data": "2026-07-27",
+   "titulo": "Lei Ordinária-ALTO nº 5.090, de 27 de julho de 2026",
+   "campos": {
+    "numero": "5090",
+    "observacao_fonte": "A fonte dá o número 5096; a epígrafe do texto dá 5.090."
+   },
+   "anterior": {
+    "numero": "5096"
    }
   },
   {

@@ -1,12 +1,14 @@
 ---
-titulo: "Lei nº 1.007, de 26 de janeiro de 2023"
+titulo: "Lei nº 1.007, de 26 de janeiro de 2024"
 tipo: "Lei ordinária"
 tipo_na_fonte: "Lei"
 numero: "1007"
-data: "2023-01-26"
+data: "2024-01-26"
+data_da_ficha: "2023-01-26"
 municipio: "Cerro Corá"
 uf: "RN"
 codigo_ibge: "2402709"
+observacao_fonte: "A fonte dá a data 2023-01-26; o texto (Lei Municipal nº 1007/2024) dá 2024-01-26."
 versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.cerrocora.rn.leg.br/norma/514"
 fonte_texto: "https://sapl.cerrocora.rn.leg.br/media/sapl/public/normajuridica/2023/514/lei_municipal_1007.2023.pdf"
@@ -15,7 +17,7 @@ sha256_texto: "2626eae3a3db55c55d0e3cae3769e2a3d0f0e6f6af238bf9a4f5c7becd7ff5a7"
 baixado_em: "2026-10-16"
 ---
 
-# Lei nº 1.007, de 26 de janeiro de 2023
+# Lei nº 1.007, de 26 de janeiro de 2024
 
 ESTADO DO RIO GRANDE DO NORTE PREFEITURA MUNICIPAL DE CERRO-CORÁ
 

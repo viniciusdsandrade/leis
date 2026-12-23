@@ -51,6 +51,28 @@ class DatasConferidas(unittest.TestCase):
         self.assertNotIn("observacao_fonte", texto)
 
 
+class NumeroETipoConferidos(unittest.TestCase):
+    CORRECAO = {"data_anterior": "1984-11-21", "data": "1984-11-21", "titulo": "Resolução nº 1.970, de 21/11/1984",
+                "campos": {"numero": "1970", "tipo": "Resolução", "observacao_fonte": "A fonte dá o número 5002; a epígrafe do texto dá 1.970."},
+                "anterior": {"numero": "5002", "tipo": "Decreto Legislativo"}}
+
+    def conferido(self, numero, tipo, titulo):
+        meta = [("titulo", titulo), ("tipo", tipo), ("numero", numero), ("data", "1984-11-21")]
+        meta, corpo = comum.com_data_conferida(meta, f"# {titulo}\n\ntexto\n", self.CORRECAO)
+        return dict(meta), corpo
+
+    def test_o_numero_e_o_tipo_errados_saem_corrigidos(self):
+        campos, corpo = self.conferido("5002", "Decreto Legislativo", "Decreto Legislativo nº 5.002, de 21/11/1984")
+        self.assertEqual((campos["numero"], campos["tipo"], campos["data"]), ("1970", "Resolução", "1984-11-21"))
+        self.assertEqual(corpo, "# Resolução nº 1.970, de 21/11/1984\n\ntexto\n")
+        self.assertIn("a epígrafe do texto dá 1.970", campos["observacao_fonte"])
+
+    def test_a_fonte_que_corrigiu_o_numero_vale_como_esta(self):
+        campos, corpo = self.conferido("1970", "Resolução", "Resolução nº 1.970, de 21/11/1984 (fonte)")
+        self.assertNotIn("observacao_fonte", campos)
+        self.assertTrue(corpo.startswith("# Resolução nº 1.970, de 21/11/1984 (fonte)"))
+
+
 class TextosTrocados(unittest.TestCase):
     def test_o_texto_de_outra_norma_nao_entra_e_o_corrigido_entra(self):
         with tempfile.TemporaryDirectory() as tmp:

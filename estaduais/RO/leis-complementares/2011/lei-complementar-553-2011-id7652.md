@@ -1,17 +1,18 @@
 ---
-titulo: "Lei Complementar nº 553, de 06 de janeiro de 2010"
+titulo: "Lei Complementar nº 553-B, de 06 de janeiro de 2010"
 uf: "RO"
 tipo: "Lei Complementar"
-numero: "553"
+numero: "553-B"
 data: 2010-01-06
 ementa: "ACRESCENTA DISPOSITIVOS DA LEI COMPLEMENTAR N° 94, DE 3 DE NOVEMBRO DE 1993, QUE DISPÕE SOBRE O CÓDIGO DE ORGANIZAÇÃO E DIVISÃO JUDICIÁRIA DO ESTADO DE RONDÔNIA E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E nº 1428"
+observacao_fonte: "A fonte dá o número 553; a epígrafe do texto dá 553-B."
 fonte: "https://sapl.al.ro.leg.br/norma/7652"
 arquivo: "https://sapl.al.ro.leg.br/media/sapl/public/normajuridica/2011/7652/7652_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# Lei Complementar nº 553, de 06 de janeiro de 2010
+# Lei Complementar nº 553-B, de 06 de janeiro de 2010
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 

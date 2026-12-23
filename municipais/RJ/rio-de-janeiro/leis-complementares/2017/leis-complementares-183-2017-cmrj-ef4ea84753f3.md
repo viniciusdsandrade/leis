@@ -1,14 +1,16 @@
 ---
-titulo: "Lei Complementar nº 183, de 14 de março de 2017"
+titulo: "Lei Complementar nº 183, de 14 de março de 2018"
 tipo: "Lei Complementar"
 tipo_na_fonte: "Lei Complementar"
 numero: "183"
-data: "2017-03-14"
+data: "2018-03-14"
+data_da_ficha: "2017-03-14"
 municipio: "Rio de Janeiro"
 uf: "RJ"
 codigo_ibge: "3304557"
 situacao: "Em Vigor"
 ementa: "Cria condições de incentivo ao aproveitamento e à conservação de edificações tombadas ou preservadas, localizadas no Beco e no Largo do Boticário, no bairro do Cosme Velho."
+observacao_fonte: "A fonte dá a data 2017-03-14; a epígrafe do texto dá 2018-03-14."
 versao_texto: "texto integral HTML da base de legislação da Câmara Municipal do Rio de Janeiro (Domino/contlei.nsf, view leicomp); a própria fonte declara que o texto não substitui o publicado no Diário Oficial"
 fonte: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/EF4EA84753F39C54832582500053778F?OpenDocument"
 fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/EF4EA84753F39C54832582500053778F?OpenDocument"
@@ -18,7 +20,7 @@ baixado_em: "2026-10-28"
 revogada: null
 ---
 
-# Lei Complementar nº 183, de 14 de março de 2017
+# Lei Complementar nº 183, de 14 de março de 2018
 
 O Presidente da Câmara Municipal do Rio de Janeiro nos termos do art. 56, IV combinado com o art. 79, § 3º, da Lei Orgânica do Município do Rio de Janeiro, de 5 de abril de 1990, promulga a Lei Complementar nº 183, de 14 de março de 2017, oriunda do Projeto de Lei Complementar nº 41 de 2017, de autoria dos Senhores Vereadores Fernando William e Cesar Maia.
 

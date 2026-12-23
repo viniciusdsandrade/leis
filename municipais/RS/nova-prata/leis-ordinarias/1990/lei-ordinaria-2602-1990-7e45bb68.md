@@ -1,20 +1,22 @@
 ---
-titulo: "Lei Municipal N.º 2602 de 12 de agosto de 1990."
+titulo: "Lei Municipal N.º 2602 de 12 de agosto de 1992."
 uf: "RS"
 municipio: "NOVA PRATA"
 tipo: "Lei Ordinária"
 numero: "2602"
-data: 1990-08-12
+data: 1992-08-12
+data_da_ficha: 1990-08-12
 ano: "1990"
 ementa: "AUTORIZA O EXECUTIVO MUNICIPAL A FIRMAR CONVÊNIO COM A SECRETARIA ESTADUAL DE SAÚDE E MEIO AMBIENTE PARA RECEBIMENTO DE VERBAS DO SUS, RELATIVO A 1991, E DÁ OUTRAS PROVIDÊNCIAS"
 revogada: null
+observacao_fonte: "A fonte dá a data 1990-08-12; a numeração (as leis de número vizinho são de agosto de 1992; a epígrafe da fonte repete o ano da ficha) dá 1992-08-12."
 versao_texto: "texto disponibilizado no Portal Legislativo da Câmara"
 sha256_pdf: "7e45bb68ac2c002fc27f5db6e5fd523745e383d9f1fabad15da351223f7f144e"
 documento_ged: "01a01b5c-d088-79f8-a9fd-4251197ed207"
 fonte: "https://cmnovaprata.cittatec.com.br/portal-legislativo/proposicoes/texto-original/5651"
 baixado_em: 2026-10-29
 ---
-# Lei Municipal N.º 2602 de 12 de agosto de 1990.
+# Lei Municipal N.º 2602 de 12 de agosto de 1992.
 
 Lei Municipal N.º 2602 de 12 de agosto de 1990.
 

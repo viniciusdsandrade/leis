@@ -2083,19 +2083,6 @@
       }
     },
     {
-      "path": "municipais/AM/manaus/leis-ordinarias/2016/leis-ordinarias-434-2016-sapl-5681.md",
-      "sha256_md": "4774560431129273bdfb7f534b4d3715179546584cc18412be051ba0f773b204",
-      "estado": "suplemento_ausente_na_transcricao",
-      "motivo": "O ato cita um anexo que a transcrição da Câmara não traz (\"essoas analfabetas. Art. 3.° Ao ocupante de cargo constante no Anexo Único, poderá ser concedida gratificaçã\"); pode estar nas páginas seguintes do PDF, digitalizadas ou do Diário Oficial.",
-      "evidencia": {
-        "fonte": "https://sapl.cmm.am.gov.br/media/sapl/public/normajuridica/2016/5681/lei_n_436_de_23_dez_2016.pdf",
-        "sha256_fonte": "dc344e5fc580aecb2ded771269f4149743e3af965a927ca98be53653a2b8a6ed",
-        "regra": "scripts/transcricao_da_camara.py, recortar: anexo citado no ato sem página na transcrição",
-        "detectado_por": "conversão dos PDFs do SAPL da Câmara de Manaus, 2026-12-22",
-        "trecho": "O ato cita um anexo que a transcrição da Câmara não traz (\"essoas analfabetas. Art. 3.° Ao ocupante de cargo constante no Anexo Único, poderá ser concedida gratificaçã\"); pode estar nas páginas seguin"
-      }
-    },
-    {
       "path": "municipais/AM/manaus/leis-ordinarias/2017/leis-ordinarias-2200-2017-sapl-2340.md",
       "sha256_md": "08b7a8b266f68e8aa59c657db2419fda0350d443828421247a07e3a38ae55af1",
       "estado": "conteudo_visual_sem_transcricao",
