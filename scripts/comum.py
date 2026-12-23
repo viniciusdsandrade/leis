@@ -40,6 +40,7 @@ import windows1252
 
 RAIZ_ESTADUAIS = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "estaduais"))
 DATAS_CONFERIDAS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "dados", "datas-conferidas-estaduais.json")
+TEXTOS_TROCADOS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "dados", "textos-trocados-estaduais.json")
 UA = "Mozilla/5.0 (compatible; constituicao-md/1.0)"
 
 
@@ -230,6 +231,19 @@ def datas_conferidas():
     return {a["caminho_pela_fonte"]: a["caminho"] for a in atos if "caminho_pela_fonte" in a}, {a["caminho"]: a for a in atos}
 
 
+@functools.lru_cache(maxsize=None)
+def textos_trocados():
+    """{caminho no acervo: o ato} das normas cujo arquivo, na fonte, é o de outra."""
+    if not os.path.exists(TEXTOS_TROCADOS):
+        return {}
+    with open(TEXTOS_TROCADOS, encoding="utf-8") as f:
+        return {a["caminho"]: a for a in json.load(f)["atos"]}
+
+
+def so_letras_e_numeros(texto):
+    return re.sub(r"[\W_]+", "", texto).lower()
+
+
 def caminhos(uf, pasta, ano, slug):
     """(.md, HTML da fonte). O ato cuja data a fonte erra fica no caminho da data conferida (scripts/dados/datas-conferidas-estaduais.json)."""
     base = os.path.join(RAIZ_ESTADUAIS, uf)
@@ -313,6 +327,9 @@ def com_data_conferida(meta, corpo_md, correcao):
 
 def gravar(md_path, fonte_path, html_bruto, meta, corpo_md):
     """Grava o HTML bruto (gzip) e o .md com front matter. `meta` é uma lista de pares (chave, valor)."""
+    if trocado := textos_trocados().get(os.path.relpath(md_path, RAIZ_ESTADUAIS)):
+        if so_letras_e_numeros(trocado["epigrafe"])[:40] in so_letras_e_numeros(corpo_md[:20000]):
+            raise ValueError(f"o arquivo da fonte é o de outra norma: {trocado['titulo_do_texto']}")
     if correcao := datas_conferidas()[1].get(os.path.relpath(md_path, RAIZ_ESTADUAIS)):
         meta, corpo_md = com_data_conferida(meta, corpo_md, correcao)
     meta = [(k, caracteres_invisiveis.limpar(windows1252.ler(sem_ligaduras(sem_html(v)) if k in DE_TEXTO else v)) if isinstance(v, str) and k != "fonte" else v) for k, v in meta]

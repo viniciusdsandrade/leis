@@ -31539,28 +31539,6 @@
       }
     },
     {
-      "path": "estaduais/GO/decretos-lei/1942/dl-5628-1942-id101817.md",
-      "sha256_md": "17c3a8ca47687e61704e784a27ff7ff4e826f0b6a47287d60aa15b9ed6ee50ad",
-      "estado": "pagina_em_imagem_sem_transcricao",
-      "motivo": "A página da fonte traz só a epígrafe e a ementa: o texto do ato está no arquivo digitalizado ligado a ela, sem transcrição.",
-      "evidencia": {
-        "manifesto": "estaduais/GO/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "7cf8d5a46c7b1c611dcbd1523b62795162eb5e8e8d4760813f038e3570aae9e2",
-        "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/101817",
-        "sha256_fonte": "9211b69a56d7d2c0e9d70c271db05b12b389f5321fdb304fc6f4d94b7019328d",
-        "regra": "scripts/estados/go.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
-        "detectado_por": "releitura por scripts/estados/go.py, 2026-12-04",
-        "trecho": {
-          "anexos": [
-            {
-              "nome": "texto do ato",
-              "url": "https://legisla.casacivil.go.gov.br/api/v1/arquivos/9423"
-            }
-          ]
-        }
-      }
-    },
-    {
       "path": "estaduais/GO/decretos-lei/1942/dl-5629-1942-id101818.md",
       "sha256_md": "1d147030263bb6aa0bcdf86a7a3f334c8f4419960cd71cfdbdf51269f6b2ee7f",
       "estado": "texto_por_ocr_sem_revisao",
@@ -48956,28 +48934,6 @@
       }
     },
     {
-      "path": "estaduais/GO/decretos-lei/1970/dl-156-1970-id101303.md",
-      "sha256_md": "20202cc2775d86d66c30ee8f32032eb3f92f423fb0dc7d0399e2e957e5b0fb5f",
-      "estado": "pagina_em_imagem_sem_transcricao",
-      "motivo": "A página da fonte traz só a epígrafe e a ementa: o texto do ato está no arquivo digitalizado ligado a ela, sem transcrição.",
-      "evidencia": {
-        "manifesto": "estaduais/GO/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "7cf8d5a46c7b1c611dcbd1523b62795162eb5e8e8d4760813f038e3570aae9e2",
-        "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/101303",
-        "sha256_fonte": "41a0aa5ed7ddfacadb9b484126ea5ff5d3c5ff9b6d0f6f40d535d4e2237d6ae6",
-        "regra": "scripts/estados/go.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
-        "detectado_por": "releitura por scripts/estados/go.py, 2026-12-04",
-        "trecho": {
-          "anexos": [
-            {
-              "nome": "texto do ato",
-              "url": "https://legisla.casacivil.go.gov.br/api/v1/arquivos/8914"
-            }
-          ]
-        }
-      }
-    },
-    {
       "path": "estaduais/GO/decretos-lei/1970/dl-157-1970-id101305.md",
       "sha256_md": "9ed629267ae32473163e5c93a3c7fa16d2f1e65596c3e41704cd20b12480ff69",
       "estado": "texto_por_ocr_sem_revisao",
@@ -49232,28 +49188,6 @@
             {
               "nome": "texto do ato",
               "url": "https://legisla.casacivil.go.gov.br/api/v1/arquivos/8924"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "path": "estaduais/GO/decretos-lei/1970/dl-168-1970-id101315.md",
-      "sha256_md": "0a64fc8138ff3d0fa3b94f0dcf592930a77bbaf357c71fd767ff3dc71e2f1779",
-      "estado": "pagina_em_imagem_sem_transcricao",
-      "motivo": "A página da fonte traz só a epígrafe e a ementa: o texto do ato está no arquivo digitalizado ligado a ela, sem transcrição.",
-      "evidencia": {
-        "manifesto": "estaduais/GO/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "7cf8d5a46c7b1c611dcbd1523b62795162eb5e8e8d4760813f038e3570aae9e2",
-        "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/101315",
-        "sha256_fonte": "ab4709ab6f3e8bbfa11d1b16f78e65edd312a90bfb1c14aa473df2a1571c432c",
-        "regra": "scripts/estados/go.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
-        "detectado_por": "releitura por scripts/estados/go.py, 2026-12-04",
-        "trecho": {
-          "anexos": [
-            {
-              "nome": "texto do ato",
-              "url": "https://legisla.casacivil.go.gov.br/api/v1/arquivos/8925"
             }
           ]
         }
@@ -49698,28 +49632,6 @@
             {
               "nome": "texto do ato",
               "url": "https://legisla.casacivil.go.gov.br/api/v1/arquivos/8987"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "path": "estaduais/GO/decretos-lei/1970/dl-187-1970-id101379.md",
-      "sha256_md": "eacbfddbe8e82944b82b9f6a96d106188e871968ca74e29c6eef5577d7b0cb43",
-      "estado": "pagina_em_imagem_sem_transcricao",
-      "motivo": "A página da fonte traz só a epígrafe e a ementa: o texto do ato está no arquivo digitalizado ligado a ela, sem transcrição.",
-      "evidencia": {
-        "manifesto": "estaduais/GO/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "7cf8d5a46c7b1c611dcbd1523b62795162eb5e8e8d4760813f038e3570aae9e2",
-        "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/101379",
-        "sha256_fonte": "80d4b5b14afb2461df7d9e3b1a97ab7b71af5a640a35d227c8f32a11b1b49cda",
-        "regra": "scripts/estados/go.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
-        "detectado_por": "releitura por scripts/estados/go.py, 2026-12-04",
-        "trecho": {
-          "anexos": [
-            {
-              "nome": "texto do ato",
-              "url": "https://legisla.casacivil.go.gov.br/api/v1/arquivos/8986"
             }
           ]
         }
@@ -59227,28 +59139,6 @@
             {
               "nome": "texto do ato",
               "url": "https://legisla.casacivil.go.gov.br/api/v1/arquivos/15514"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "path": "estaduais/GO/decretos/1933/dec-3751-1933-id71706.md",
-      "sha256_md": "0046cca4afaabfdbcc481299f0bffde77926ae37801d59d93f6c5dc9c05aaecd",
-      "estado": "pagina_em_imagem_sem_transcricao",
-      "motivo": "A página da fonte traz só a epígrafe e a ementa: o texto do ato está no arquivo digitalizado ligado a ela, sem transcrição.",
-      "evidencia": {
-        "manifesto": "estaduais/GO/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "7cf8d5a46c7b1c611dcbd1523b62795162eb5e8e8d4760813f038e3570aae9e2",
-        "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/71706",
-        "sha256_fonte": "c0e7cf0094798bb9c51db38d436955d03697593c9a721d8cef68402ee14fbdf7",
-        "regra": "scripts/estados/go.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
-        "detectado_por": "releitura por scripts/estados/go.py, 2026-12-04",
-        "trecho": {
-          "anexos": [
-            {
-              "nome": "Clique aqui",
-              "url": "https://legisla.casacivil.go.gov.br/api/v1/arquivos/17100"
             }
           ]
         }
@@ -116114,28 +116004,6 @@
       }
     },
     {
-      "path": "estaduais/GO/decretos/1974/dec-104-1974-id68523.md",
-      "sha256_md": "f0bcbffd40e3fdfd40894530810b3c57eb2d357761e05690d25429470c7f496f",
-      "estado": "pagina_em_imagem_sem_transcricao",
-      "motivo": "A página da fonte traz só a epígrafe e a ementa: o texto do ato está no arquivo digitalizado ligado a ela, sem transcrição.",
-      "evidencia": {
-        "manifesto": "estaduais/GO/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "7cf8d5a46c7b1c611dcbd1523b62795162eb5e8e8d4760813f038e3570aae9e2",
-        "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/68523",
-        "sha256_fonte": "7c97187951c7a41fbec9ec5cd18de746fd6f36d8aa606eb68a41f2c14f418789",
-        "regra": "scripts/estados/go.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
-        "detectado_por": "releitura por scripts/estados/go.py, 2026-12-04",
-        "trecho": {
-          "anexos": [
-            {
-              "nome": "texto do ato",
-              "url": "https://legisla.casacivil.go.gov.br/api/v1/arquivos/13364"
-            }
-          ]
-        }
-      }
-    },
-    {
       "path": "estaduais/GO/decretos/1974/dec-105-1974-id68524.md",
       "sha256_md": "1b1c846ef9bb53f588cf1dba20affa47aa23ab2a5ac1b376aae96a395fb24da7",
       "estado": "texto_por_ocr_sem_revisao",
@@ -171465,28 +171333,6 @@
       }
     },
     {
-      "path": "estaduais/GO/leis-ordinarias/1922/lei-694-1922-id104315.md",
-      "sha256_md": "68e83548ca8fac3558bae404c09654e905f172d2873c554934c52fedfc07d4cf",
-      "estado": "pagina_em_imagem_sem_transcricao",
-      "motivo": "A página da fonte traz só a epígrafe e a ementa: o texto do ato está no arquivo digitalizado ligado a ela, sem transcrição.",
-      "evidencia": {
-        "manifesto": "estaduais/GO/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "7cf8d5a46c7b1c611dcbd1523b62795162eb5e8e8d4760813f038e3570aae9e2",
-        "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/104315",
-        "sha256_fonte": "3259f980b3262bfe388ff3eeb26e31a0d2a100dc35b5e92b167f9664b989aa84",
-        "regra": "scripts/estados/go.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
-        "detectado_por": "releitura por scripts/estados/go.py, 2026-12-04",
-        "trecho": {
-          "anexos": [
-            {
-              "nome": "texto do ato",
-              "url": "https://legisla.casacivil.go.gov.br/api/v1/arquivos/17369"
-            }
-          ]
-        }
-      }
-    },
-    {
       "path": "estaduais/GO/leis-ordinarias/1922/lei-698-1922-id104295.md",
       "sha256_md": "d565fe999923b6e38decf86abbdee64e5898e8391a2577c38341c1cf6cc5bb20",
       "estado": "texto_por_ocr_sem_revisao",
@@ -224153,28 +223999,6 @@
       }
     },
     {
-      "path": "estaduais/GO/leis-ordinarias/1957/lei-1841-1957-id96906.md",
-      "sha256_md": "771b44715092bf60e4320abccb84081110acb26911a1e65a1bbf78260becec41",
-      "estado": "pagina_em_imagem_sem_transcricao",
-      "motivo": "A página da fonte traz só a epígrafe e a ementa: o texto do ato está no arquivo digitalizado ligado a ela, sem transcrição.",
-      "evidencia": {
-        "manifesto": "estaduais/GO/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "7cf8d5a46c7b1c611dcbd1523b62795162eb5e8e8d4760813f038e3570aae9e2",
-        "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/96906",
-        "sha256_fonte": "950a365ce34978faf41a4eb55d3f44f49f594d81f5f8ff30668b6a64d991b337",
-        "regra": "scripts/estados/go.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
-        "detectado_por": "releitura por scripts/estados/go.py, 2026-12-04",
-        "trecho": {
-          "anexos": [
-            {
-              "nome": "texto do ato",
-              "url": "https://legisla.casacivil.go.gov.br/api/v1/arquivos/12319"
-            }
-          ]
-        }
-      }
-    },
-    {
       "path": "estaduais/GO/leis-ordinarias/1957/lei-1842-1957-id96908.md",
       "sha256_md": "4ffdc566addeda9ccac629df5b0eac779af8389c97963195933179d8232c1d2c",
       "estado": "pagina_em_imagem_sem_transcricao",
@@ -241273,28 +241097,6 @@
       }
     },
     {
-      "path": "estaduais/GO/leis-ordinarias/1959/lei-2708-1959-id95767.md",
-      "sha256_md": "0e3d569afecafea3e2d9a4bc27a10bfb803ebb779c9f00863fcb30b1ab73b82c",
-      "estado": "pagina_em_imagem_sem_transcricao",
-      "motivo": "A página da fonte traz só a epígrafe e a ementa: o texto do ato está no arquivo digitalizado ligado a ela, sem transcrição.",
-      "evidencia": {
-        "manifesto": "estaduais/GO/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "7cf8d5a46c7b1c611dcbd1523b62795162eb5e8e8d4760813f038e3570aae9e2",
-        "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/95767",
-        "sha256_fonte": "1b8c28207db698a1f2d0e26ae17ddc73804fde74f4ee3258a7addc6487ad0561",
-        "regra": "scripts/estados/go.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
-        "detectado_por": "releitura por scripts/estados/go.py, 2026-12-04",
-        "trecho": {
-          "anexos": [
-            {
-              "nome": "texto do ato",
-              "url": "https://legisla.casacivil.go.gov.br/api/v1/arquivos/12064"
-            }
-          ]
-        }
-      }
-    },
-    {
       "path": "estaduais/GO/leis-ordinarias/1959/lei-2709-1959-id95768.md",
       "sha256_md": "7972abc23cc2a9cb03f269f01a3102c57749f1f568df15c2422ef095a83ae383",
       "estado": "pagina_em_imagem_sem_transcricao",
@@ -243771,28 +243573,6 @@
             {
               "nome": "texto do ato",
               "url": "https://legisla.casacivil.go.gov.br/api/v1/arquivos/10600"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "path": "estaduais/GO/leis-ordinarias/1959/lei-2816-1959-id95800.md",
-      "sha256_md": "adf5f9cb631cd5268adc50d08d5bc542e8694e4da6e0498498dc804dd99ff5a3",
-      "estado": "pagina_em_imagem_sem_transcricao",
-      "motivo": "A página da fonte traz só a epígrafe e a ementa: o texto do ato está no arquivo digitalizado ligado a ela, sem transcrição.",
-      "evidencia": {
-        "manifesto": "estaduais/GO/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "7cf8d5a46c7b1c611dcbd1523b62795162eb5e8e8d4760813f038e3570aae9e2",
-        "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/95800",
-        "sha256_fonte": "1da20f9b614b2a909927e9c310ccd9cb3771fc7cb1d775c4a583620a68039dac",
-        "regra": "scripts/estados/go.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
-        "detectado_por": "releitura por scripts/estados/go.py, 2026-12-04",
-        "trecho": {
-          "anexos": [
-            {
-              "nome": "texto do ato",
-              "url": "https://legisla.casacivil.go.gov.br/api/v1/arquivos/12080"
             }
           ]
         }
@@ -267489,28 +267269,6 @@
       }
     },
     {
-      "path": "estaduais/GO/leis-ordinarias/1961/lei-3775-1961-id94859.md",
-      "sha256_md": "a2a89ccd35d19c585d919eca678a5cb3a6b7c6d9fa9de8ba35f5b95d2a7ffc8b",
-      "estado": "pagina_em_imagem_sem_transcricao",
-      "motivo": "A página da fonte traz só a epígrafe e a ementa: o texto do ato está no arquivo digitalizado ligado a ela, sem transcrição.",
-      "evidencia": {
-        "manifesto": "estaduais/GO/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "7cf8d5a46c7b1c611dcbd1523b62795162eb5e8e8d4760813f038e3570aae9e2",
-        "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/94859",
-        "sha256_fonte": "f731d89f681a040a51b51fc9e0146507fd6acde56525461bbc0bc5a34604db99",
-        "regra": "scripts/estados/go.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
-        "detectado_por": "releitura por scripts/estados/go.py, 2026-12-04",
-        "trecho": {
-          "anexos": [
-            {
-              "nome": "Baixar arquivo",
-              "url": "https://legisla.casacivil.go.gov.br/api/v1/arquivos/6451"
-            }
-          ]
-        }
-      }
-    },
-    {
       "path": "estaduais/GO/leis-ordinarias/1961/lei-3776-1961-id95096.md",
       "sha256_md": "c3f8ec81010482fc87d41f4782540a3f7452687bbe33d9c823c73c6de57862f1",
       "estado": "pagina_em_imagem_sem_transcricao",
@@ -271521,50 +271279,6 @@
             {
               "nome": "texto do ato",
               "url": "https://legisla.casacivil.go.gov.br/api/v1/arquivos/6615"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "path": "estaduais/GO/leis-ordinarias/1961/lei-3934-1961-id95027.md",
-      "sha256_md": "834d9dbbc0e143b0c07963abf0e03f599edb32ebd0e39355e95969aa4330992a",
-      "estado": "pagina_em_imagem_sem_transcricao",
-      "motivo": "A página da fonte traz só a epígrafe e a ementa: o texto do ato está no arquivo digitalizado ligado a ela, sem transcrição.",
-      "evidencia": {
-        "manifesto": "estaduais/GO/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "7cf8d5a46c7b1c611dcbd1523b62795162eb5e8e8d4760813f038e3570aae9e2",
-        "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/95027",
-        "sha256_fonte": "9f03317e940cac9c175ab53e1608a930246542899750d0c198aeebf7b09e75e4",
-        "regra": "scripts/estados/go.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
-        "detectado_por": "releitura por scripts/estados/go.py, 2026-12-04",
-        "trecho": {
-          "anexos": [
-            {
-              "nome": "texto do ato",
-              "url": "https://legisla.casacivil.go.gov.br/api/v1/arquivos/6616"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "path": "estaduais/GO/leis-ordinarias/1961/lei-3935-1961-id95028.md",
-      "sha256_md": "c7d03331a523a71b716257983c7bc982532fa7d4fa2d966b56dbdb41ec0a7f47",
-      "estado": "pagina_em_imagem_sem_transcricao",
-      "motivo": "A página da fonte traz só a epígrafe e a ementa: o texto do ato está no arquivo digitalizado ligado a ela, sem transcrição.",
-      "evidencia": {
-        "manifesto": "estaduais/GO/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "7cf8d5a46c7b1c611dcbd1523b62795162eb5e8e8d4760813f038e3570aae9e2",
-        "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/95028",
-        "sha256_fonte": "d2be085a0960ce3246efe86a1677b80c6576540ad6012f33c358f560b1b470df",
-        "regra": "scripts/estados/go.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
-        "detectado_por": "releitura por scripts/estados/go.py, 2026-12-04",
-        "trecho": {
-          "anexos": [
-            {
-              "nome": "Baixar arquivo",
-              "url": "https://legisla.casacivil.go.gov.br/api/v1/arquivos/6617"
             }
           ]
         }
@@ -277715,28 +277429,6 @@
       }
     },
     {
-      "path": "estaduais/GO/leis-ordinarias/1962/lei-4181-1962-id94221.md",
-      "sha256_md": "8cc9ff7848b0514c89d75ca632734faaca49f0f5cd868e3f1a3010b4944a6162",
-      "estado": "pagina_em_imagem_sem_transcricao",
-      "motivo": "A página da fonte traz só a epígrafe e a ementa: o texto do ato está no arquivo digitalizado ligado a ela, sem transcrição.",
-      "evidencia": {
-        "manifesto": "estaduais/GO/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "7cf8d5a46c7b1c611dcbd1523b62795162eb5e8e8d4760813f038e3570aae9e2",
-        "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/94221",
-        "sha256_fonte": "33d981bdc580714154bc82bdb5fba8c4e25aa9918e01ad1a7632221e7d190b56",
-        "regra": "scripts/estados/go.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
-        "detectado_por": "releitura por scripts/estados/go.py, 2026-12-04",
-        "trecho": {
-          "anexos": [
-            {
-              "nome": "texto do ato",
-              "url": "https://legisla.casacivil.go.gov.br/api/v1/arquivos/17275"
-            }
-          ]
-        }
-      }
-    },
-    {
       "path": "estaduais/GO/leis-ordinarias/1962/lei-4182-1962-id94222.md",
       "sha256_md": "6ad66ed2d8c7eb3bd6a09aa16a81a5f4269692a7b690c057f09e225adec2d614",
       "estado": "pagina_em_imagem_sem_transcricao",
@@ -278689,28 +278381,6 @@
             {
               "nome": "texto do ato",
               "url": "https://legisla.casacivil.go.gov.br/api/v1/arquivos/5881"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "path": "estaduais/GO/leis-ordinarias/1962/lei-4224-1962-id94264.md",
-      "sha256_md": "ca8d6700061299d92557c18ba7e69eba4da6f34b5e7e3fcfa1ca64a0e8587db8",
-      "estado": "pagina_em_imagem_sem_transcricao",
-      "motivo": "A página da fonte traz só a epígrafe e a ementa: o texto do ato está no arquivo digitalizado ligado a ela, sem transcrição.",
-      "evidencia": {
-        "manifesto": "estaduais/GO/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "7cf8d5a46c7b1c611dcbd1523b62795162eb5e8e8d4760813f038e3570aae9e2",
-        "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/94264",
-        "sha256_fonte": "32f11df15a0369cd2d70135f2a84e7c03beea8adb38d44d6bf0a20e3b8985f74",
-        "regra": "scripts/estados/go.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
-        "detectado_por": "releitura por scripts/estados/go.py, 2026-12-04",
-        "trecho": {
-          "anexos": [
-            {
-              "nome": "texto do ato",
-              "url": "https://legisla.casacivil.go.gov.br/api/v1/arquivos/5899"
             }
           ]
         }
@@ -349895,28 +349565,6 @@
             {
               "nome": "- O Quadro Territorial - Anexo I (limites municipais e interdistritais), que acompanha esta Lei, está publicado no Suplemento do (DO de 13-12-1976), páginas. 1/80.",
               "url": "https://legisla.casacivil.go.gov.br/api/v1/arquivos/18395"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "path": "estaduais/GO/leis-ordinarias/1987/lei-10388-1987-id85347.md",
-      "sha256_md": "8bd98cf745994a944ddd9f0fc8d8dac5bb1ff715267c1cdff7a79707c04b1d83",
-      "estado": "anexo_em_arquivo_sem_transcricao",
-      "motivo": "A página da fonte liga a arquivo com anexo do ato, que não é transcrito.",
-      "evidencia": {
-        "manifesto": "estaduais/GO/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "7cf8d5a46c7b1c611dcbd1523b62795162eb5e8e8d4760813f038e3570aae9e2",
-        "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/85347",
-        "sha256_fonte": "deb303e2be50c614475a95ebb03b2b74c40c921d619bf99e4f7c13ed0a65fbd0",
-        "regra": "scripts/estados/go.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
-        "detectado_por": "releitura por scripts/estados/go.py, 2026-12-04",
-        "trecho": {
-          "anexos": [
-            {
-              "nome": "clique aqui",
-              "url": "https://legisla.casacivil.go.gov.br/api/v1/arquivos/17108"
             }
           ]
         }

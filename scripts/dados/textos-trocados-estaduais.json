@@ -1,0 +1,1973 @@
+{
+ "criterio": "O arquivo que a fonte liga à norma é o de outra: a epígrafe é a da outra, o texto é o do arquivo da outra no acervo, e o número da própria norma não aparece nele. Em 23/12/2026 saíram do acervo; comum.gravar recusa o mesmo texto numa coleta nova e aceita o arquivo que a fonte vier a corrigir.",
+ "atos": [
+  {
+   "caminho": "AC/leis-ordinarias/2009/lei-ordinaria-2135-2009-id3719.md",
+   "titulo": "Lei Ordinária nº 2.135, de 23 de julho de 2009",
+   "fonte": "https://sapl.al.ac.leg.br/norma/3719",
+   "texto_de": "AC/leis-ordinarias/2009/lei-ordinaria-2136-2009-id3720.md",
+   "titulo_do_texto": "Lei Ordinária nº 2.136, de 23 de julho de 2009",
+   "epigrafe": "LEI N° 2.136 DE 23 DE JULHO DE 2009 Altera a Lei n° 1.351, de 29 de de"
+  },
+  {
+   "caminho": "AL/leis-ordinarias/2010/lei-ordinaria-7163-2010-id279.md",
+   "titulo": "LEI ORDINARIA nº 7.163, de 18 de junho de 2010",
+   "fonte": "https://sapl.al.al.leg.br/norma/279",
+   "texto_de": "AL/leis-ordinarias/2010/lei-ordinaria-7162-2010-id278.md",
+   "titulo_do_texto": "LEI ORDINARIA nº 7.162, de 18 de junho de 2010",
+   "epigrafe": "LEI Nº 7.162, DE 18 DE JUNHO DE 2010."
+  },
+  {
+   "caminho": "AL/leis-ordinarias/2014/lei-ordinaria-7621-2014-id261.md",
+   "titulo": "LEI ORDINARIA nº 7.621, de 05 de maio de 2014",
+   "fonte": "https://sapl.al.al.leg.br/norma/261",
+   "texto_de": "AL/leis-ordinarias/2014/lei-ordinaria-7620-2014-id260.md",
+   "titulo_do_texto": "LEI ORDINARIA nº 7.620, de 05 de maio de 2014",
+   "epigrafe": "LEI Nº 7.620, DE 5 DE MAIO DE 2014."
+  },
+  {
+   "caminho": "AL/leis-ordinarias/2014/lei-ordinaria-7663-2014-id383.md",
+   "titulo": "LEI ORDINARIA nº 7.663, de 15 de dezembro de 2014",
+   "fonte": "https://sapl.al.al.leg.br/norma/383",
+   "texto_de": "AL/leis-ordinarias/2014/lei-ordinaria-7633-2014-id435.md",
+   "titulo_do_texto": "LEI ORDINARIA nº 7.633, de 17 de junho de 2014",
+   "epigrafe": "LEI Nº 7.633, DE 17 DE JUNHO DE 2014."
+  },
+  {
+   "caminho": "AL/leis-ordinarias/2015/lei-ordinaria-7691-2015-id83.md",
+   "titulo": "LEI ORDINARIA nº 7.691, de 06 de abril de 2015",
+   "fonte": "https://sapl.al.al.leg.br/norma/83",
+   "texto_de": "AL/leis-ordinarias/2015/lei-ordinaria-7692-2015-id84.md",
+   "titulo_do_texto": "LEI ORDINARIA nº 7.692, de 08 de abril de 2015",
+   "epigrafe": "LEI Nº 7.692, DE 8 DE ABRIL DE 2015."
+  },
+  {
+   "caminho": "AL/leis-ordinarias/2020/lei-ordinaria-8327-2020-id1894.md",
+   "titulo": "LEI ORDINARIA nº 8.327, de 20 de outubro de 2020",
+   "fonte": "https://sapl.al.al.leg.br/norma/1894",
+   "texto_de": "AL/leis-ordinarias/2020/lei-ordinaria-8257-2020-id1824.md",
+   "titulo_do_texto": "LEI ORDINARIA nº 8.257, de 27 de abril de 2020",
+   "epigrafe": "LEI Nº 8.257, DE 27 DE ABRIL DE 2020."
+  },
+  {
+   "caminho": "AL/leis-ordinarias/2020/lei-ordinaria-8358-2020-id1925.md",
+   "titulo": "LEI ORDINARIA nº 8.358, de 03 de dezembro de 2020",
+   "fonte": "https://sapl.al.al.leg.br/norma/1925",
+   "texto_de": "AL/leis-ordinarias/2020/lei-ordinaria-8357-2020-id1924.md",
+   "titulo_do_texto": "LEI ORDINARIA nº 8.357, de 03 de dezembro de 2020",
+   "epigrafe": "LEI Nº 8.357, DE 3 DE DEZEMBRO DE 2020."
+  },
+  {
+   "caminho": "AL/leis-ordinarias/2023/lei-ordinaria-8816-2023-id2464.md",
+   "titulo": "LEI ORDINARIA nº 8.816, de 20 de janeiro de 2023",
+   "fonte": "https://sapl.al.al.leg.br/norma/2464",
+   "texto_de": "AL/leis-ordinarias/2023/lei-ordinaria-8815-2023-id2463.md",
+   "titulo_do_texto": "LEI ORDINARIA nº 8.815, de 20 de janeiro de 2023",
+   "epigrafe": "LEI Nº 8.815, DE 20 DE JANEIRO DE 2023."
+  },
+  {
+   "caminho": "AL/leis-ordinarias/2024/lei-ordinaria-9275-2024-id3031.md",
+   "titulo": "LEI ORDINARIA nº 9.275, de 13 de junho de 2024",
+   "fonte": "https://sapl.al.al.leg.br/norma/3031",
+   "texto_de": "AL/leis-ordinarias/2024/lei-ordinaria-9274-2024-id3030.md",
+   "titulo_do_texto": "LEI ORDINARIA nº 9.274, de 13 de junho de 2024",
+   "epigrafe": "LEI Nº 9.274, DE 13 DE JUNHO DE 2024."
+  },
+  {
+   "caminho": "AL/leis-ordinarias/2025/lei-ordinaria-9580-2025-id3440.md",
+   "titulo": "LEI ORDINARIA nº 9.580, de 30 de junho de 2025",
+   "fonte": "https://sapl.al.al.leg.br/norma/3440",
+   "texto_de": "AL/leis-ordinarias/2025/lei-ordinaria-9581-2025-id3441.md",
+   "titulo_do_texto": "LEI ORDINARIA nº 9.581, de 30 de junho de 2025",
+   "epigrafe": "LEI Nº 9.581, DE 30 DE JUNHO DE 2025."
+  },
+  {
+   "caminho": "AL/leis-ordinarias/2025/lei-ordinaria-9626-2025-id3487.md",
+   "titulo": "LEI ORDINARIA nº 9.626, de 31 de julho de 2025",
+   "fonte": "https://sapl.al.al.leg.br/norma/3487",
+   "texto_de": "AL/leis-ordinarias/2025/lei-ordinaria-9625-2025-id3486.md",
+   "titulo_do_texto": "LEI ORDINARIA nº 9.625, de 31 de julho de 2025",
+   "epigrafe": "LEI Nº 9.625, DE 31 DE JULHO DE 2025."
+  },
+  {
+   "caminho": "AL/leis-ordinarias/2026/lei-ordinaria-10031-2026-id4035.md",
+   "titulo": "LEI ORDINARIA nº 10.031, de 25 de agosto de 2026",
+   "fonte": "https://sapl.al.al.leg.br/norma/4035",
+   "texto_de": "AL/leis-ordinarias/2026/lei-ordinaria-9931-2026-id3925.md",
+   "titulo_do_texto": "LEI ORDINARIA nº 9.931, de 08 de junho de 2026",
+   "epigrafe": "LEI Nº 9.931, DE 8 DE JUNHO DE 2026."
+  },
+  {
+   "caminho": "AL/leis-ordinarias/2026/lei-ordinaria-9831-2026-id3792.md",
+   "titulo": "LEI ORDINARIA nº 9.831, de 25 de março de 2026",
+   "fonte": "https://sapl.al.al.leg.br/norma/3792",
+   "texto_de": "AL/leis-ordinarias/2026/lei-ordinaria-9830-2026-id3791.md",
+   "titulo_do_texto": "LEI ORDINARIA nº 9.830, de 25 de março de 2026",
+   "epigrafe": "LEI Nº 9.830, DE 25 DE MARÇO DE 2026."
+  },
+  {
+   "caminho": "AL/resolucoes/2021/resolucao-664-2021-id2033.md",
+   "titulo": "RESOLUÇÃO nº 664, de 09 de setembro de 2021",
+   "fonte": "https://sapl.al.al.leg.br/norma/2033",
+   "texto_de": "AL/resolucoes/2021/resolucao-663-2021-id2031.md",
+   "titulo_do_texto": "RESOLUÇÃO nº 663, de 02 de setembro de 2021",
+   "epigrafe": "RESOLUÇÃO Nº 663, DE 02 DE SETEMBRO DE 2021."
+  },
+  {
+   "caminho": "AL/resolucoes/2022/resolucao-679-2022-id2361.md",
+   "titulo": "RESOLUÇÃO nº 679, de 09 de agosto de 2022",
+   "fonte": "https://sapl.al.al.leg.br/norma/2361",
+   "texto_de": "AL/resolucoes/2022/resolucao-678-2022-id2360.md",
+   "titulo_do_texto": "RESOLUÇÃO nº 678, de 09 de agosto de 2022",
+   "epigrafe": "RESOLUÇÃO Nº 678, DE 09 DE AGOSTO DE 2022."
+  },
+  {
+   "caminho": "AL/resolucoes/2023/resolucao-739-2023-id2879.md",
+   "titulo": "RESOLUÇÃO nº 739, de 12 de dezembro de 2023",
+   "fonte": "https://sapl.al.al.leg.br/norma/2879",
+   "texto_de": "AL/resolucoes/2023/resolucao-729-2023-id2762.md",
+   "titulo_do_texto": "RESOLUÇÃO nº 729, de 09 de novembro de 2023",
+   "epigrafe": "RESOLUÇÃO Nº 729, DE 09 DE NOVEMBRO DE 2023."
+  },
+  {
+   "caminho": "AL/resolucoes/2024/resolucao-750-2024-id2902.md",
+   "titulo": "RESOLUÇÃO nº 750, de 21 de março de 2024",
+   "fonte": "https://sapl.al.al.leg.br/norma/2902",
+   "texto_de": "AL/resolucoes/2024/resolucao-757-2024-id2909.md",
+   "titulo_do_texto": "RESOLUÇÃO nº 757, de 03 de abril de 2024",
+   "epigrafe": "RESOLUÇÃO Nº 757, DE 03 DE ABRIL DE 2024."
+  },
+  {
+   "caminho": "AM/decretos-legislativos/2019/decreto-legislativo-853-2019-id10376.md",
+   "titulo": "Decreto Legislativo nº 853, de 22 de março de 2019",
+   "fonte": "https://sapl.al.am.leg.br/norma/10376",
+   "texto_de": "AM/decretos-legislativos/2019/decreto-legislativo-851-2019-id10374.md",
+   "titulo_do_texto": "Decreto Legislativo nº 851, de 21 de março de 2019",
+   "epigrafe": "DECRETO LEGISLATIVO N. 851, DE 21 DE MARÇO DE 2019."
+  },
+  {
+   "caminho": "AM/leis-ordinarias/2001/lei-ordinaria-2337-2001-id6791.md",
+   "titulo": "Lei Ordinária nº 2.337, de 11 de julho de 2001",
+   "fonte": "https://sapl.al.am.leg.br/norma/6791",
+   "texto_de": "AM/leis-ordinarias/1995/lei-ordinaria-2336-1995-id6790.md",
+   "titulo_do_texto": "Lei Ordinária nº 2.336, de 11 de julho de 1995",
+   "epigrafe": "LEI Nº 2336 de 11/07/1995"
+  },
+  {
+   "caminho": "AM/leis-ordinarias/2005/lei-ordinaria-2953-2005-id7408.md",
+   "titulo": "Lei Ordinária nº 2.953, de 23 de maio de 2005",
+   "fonte": "https://sapl.al.am.leg.br/norma/7408",
+   "texto_de": "AM/leis-ordinarias/2019/lei-ordinaria-4953-2019-id10859.md",
+   "titulo_do_texto": "Lei Ordinária nº 4.953, de 11 de outubro de 2019",
+   "epigrafe": "LEI N. 4.953, DE 11 DE OUTUBRO DE 2019."
+  },
+  {
+   "caminho": "AM/leis-ordinarias/2019/lei-ordinaria-4996-2019-id10649.md",
+   "titulo": "Lei Ordinária nº 4.996, de 11 de novembro de 2019",
+   "fonte": "https://sapl.al.am.leg.br/norma/10649",
+   "texto_de": "AM/leis-ordinarias/2019/lei-ordinaria-4995-2019-id10648.md",
+   "titulo_do_texto": "Lei Ordinária nº 4.995, de 11 de novembro de 2019",
+   "epigrafe": "LEI N. 4.995, DE 11 DE NOVEMBRO DE 2019."
+  },
+  {
+   "caminho": "AM/leis-ordinarias/2019/lei-ordinaria-5066-2019-id10858.md",
+   "titulo": "Lei Ordinária nº 5.066, de 11 de outubro de 2019",
+   "fonte": "https://sapl.al.am.leg.br/norma/10858",
+   "texto_de": "AM/leis-ordinarias/2019/lei-ordinaria-4953-2019-id10859.md",
+   "titulo_do_texto": "Lei Ordinária nº 4.953, de 11 de outubro de 2019",
+   "epigrafe": "LEI N. 4.953, DE 11 DE OUTUBRO DE 2019."
+  },
+  {
+   "caminho": "AM/leis-ordinarias/2020/lei-ordinaria-5227-2020-id10999.md",
+   "titulo": "Lei Ordinária nº 5.227, de 03 de setembro de 2020",
+   "fonte": "https://sapl.al.am.leg.br/norma/10999",
+   "texto_de": "AM/leis-ordinarias/2026/lei-ordinaria-8527-2026-id15153.md",
+   "titulo_do_texto": "Lei Ordinária nº 8.527, de 10 de setembro de 2026",
+   "epigrafe": "LEI Nº 8.527, DE 10 DE SETEMBRO DE 2026."
+  },
+  {
+   "caminho": "AM/leis-ordinarias/2021/lei-ordinaria-5759-2021-id11714.md",
+   "titulo": "Lei Ordinária nº 5.759, de 23 de dezembro de 2021",
+   "fonte": "https://sapl.al.am.leg.br/norma/11714",
+   "texto_de": "AM/leis-ordinarias/2021/lei-ordinaria-5753-2021-id12092.md",
+   "titulo_do_texto": "Lei Ordinária nº 5.753, de 23 de dezembro de 2021",
+   "epigrafe": "LEI N. 5.753, DE 23 DE DEZEMBRO DE 2021."
+  },
+  {
+   "caminho": "AM/leis-ordinarias/2021/lei-ordinaria-5761-2021-id11712.md",
+   "titulo": "Lei Ordinária nº 5.761, de 23 de dezembro de 2021",
+   "fonte": "https://sapl.al.am.leg.br/norma/11712",
+   "texto_de": "AM/leis-ordinarias/2021/lei-ordinaria-5751-2021-id12088.md",
+   "titulo_do_texto": "Lei Ordinária nº 5.751, de 23 de dezembro de 2021",
+   "epigrafe": "LEI N. 5.751, DE 23 DE DEZEMBRO DE 2021."
+  },
+  {
+   "caminho": "AM/leis-ordinarias/2021/lei-ordinaria-5762-2021-id11711.md",
+   "titulo": "Lei Ordinária nº 5.762, de 23 de dezembro de 2021",
+   "fonte": "https://sapl.al.am.leg.br/norma/11711",
+   "texto_de": "AM/leis-ordinarias/2021/lei-ordinaria-5750-2021-id12087.md",
+   "titulo_do_texto": "Lei Ordinária nº 5.750, de 23 de dezembro de 2021",
+   "epigrafe": "LEI N. 5.750, DE 23 DE DEZEMBRO DE 2021."
+  },
+  {
+   "caminho": "AM/leis-ordinarias/2021/lei-ordinaria-5763-2021-id11709.md",
+   "titulo": "Lei Ordinária nº 5.763, de 23 de dezembro de 2021",
+   "fonte": "https://sapl.al.am.leg.br/norma/11709",
+   "texto_de": "AM/leis-ordinarias/2021/lei-ordinaria-5748-2021-id12089.md",
+   "titulo_do_texto": "Lei Ordinária nº 5.748, de 23 de dezembro de 2021",
+   "epigrafe": "LEI N. 5.748, DE 23 DE DEZEMBRO DE 2021."
+  },
+  {
+   "caminho": "AM/leis-ordinarias/2021/lei-ordinaria-5764-2021-id11704.md",
+   "titulo": "Lei Ordinária nº 5.764, de 22 de dezembro de 2021",
+   "fonte": "https://sapl.al.am.leg.br/norma/11704",
+   "texto_de": "AM/leis-ordinarias/2021/lei-ordinaria-5743-2021-id12090.md",
+   "titulo_do_texto": "Lei Ordinária nº 5.743, de 22 de dezembro de 2021",
+   "epigrafe": "LEI N. 5.743, DE 22 DE DEZEMBRO DE 2021."
+  },
+  {
+   "caminho": "AM/leis-ordinarias/2021/lei-ordinaria-5770-2021-id12086.md",
+   "titulo": "Lei Ordinária nº 5.770, de 23 de dezembro de 2021",
+   "fonte": "https://sapl.al.am.leg.br/norma/12086",
+   "texto_de": "AM/leis-ordinarias/2021/lei-ordinaria-5748-2021-id12089.md",
+   "titulo_do_texto": "Lei Ordinária nº 5.748, de 23 de dezembro de 2021",
+   "epigrafe": "LEI N. 5.748, DE 23 DE DEZEMBRO DE 2021."
+  },
+  {
+   "caminho": "AM/leis-ordinarias/2023/lei-ordinaria-6673-2023-id13075.md",
+   "titulo": "Lei Ordinária nº 6.673, de 22 de dezembro de 2023",
+   "fonte": "https://sapl.al.am.leg.br/norma/13075",
+   "texto_de": "AM/leis-ordinarias/2023/lei-ordinaria-6670-2023-id13076.md",
+   "titulo_do_texto": "Lei Ordinária nº 6.670, de 22 de dezembro de 2023",
+   "epigrafe": "LEI Nº 6.670, DE 22 DE DEZEMBRO DE 2023."
+  },
+  {
+   "caminho": "AM/leis-ordinarias/2025/lei-ordinaria-7904-2025-id14448.md",
+   "titulo": "Lei Ordinária nº 7.904, de 18 de novembro de 2025",
+   "fonte": "https://sapl.al.am.leg.br/norma/14448",
+   "texto_de": "AM/leis-ordinarias/2025/lei-ordinaria-7905-2025-id14449.md",
+   "titulo_do_texto": "Lei Ordinária nº 7.905, de 18 de novembro de 2025",
+   "epigrafe": "LEI Nº 7.905 DE 18 DE NOVEMBRO DE 2025. INSTITUI o Março Borgonha como"
+  },
+  {
+   "caminho": "AM/leis-ordinarias/2026/lei-ordinaria-8111-2026-id14711.md",
+   "titulo": "Lei Ordinária nº 8.111, de 18 de março de 2026",
+   "fonte": "https://sapl.al.am.leg.br/norma/14711",
+   "texto_de": "AM/leis-ordinarias/2026/lei-ordinaria-8110-2026-id14710.md",
+   "titulo_do_texto": "Lei Ordinária nº 8.110, de 18 de março de 2026",
+   "epigrafe": "LEI Nº 8.110, DE 18 DE MARÇO DE 2026."
+  },
+  {
+   "caminho": "AM/resolucoes/2020/resolucao-legislativa-1-2020-id10736.md",
+   "titulo": "Resolução Legislativa nº 1, de 19 de dezembro de 2019",
+   "fonte": "https://sapl.al.am.leg.br/norma/10736",
+   "texto_de": "AM/resolucoes/2019/resolucao-legislativa-741-2019-id10737.md",
+   "titulo_do_texto": "Resolução Legislativa nº 741, de 19 de dezembro de 2019",
+   "epigrafe": "RESOLUÇÃO LEGISLATIVA N. 741, DE 18 DE DEZEMBRO DE 2019."
+  },
+  {
+   "caminho": "AM/resolucoes/2020/resolucao-legislativa-771-2020-id11074.md",
+   "titulo": "Resolução Legislativa nº 771, de 28 de outubro de 2020",
+   "fonte": "https://sapl.al.am.leg.br/norma/11074",
+   "texto_de": "AM/decretos-legislativos/2020/decreto-legislativo-935-2020-id11084.md",
+   "titulo_do_texto": "Decreto Legislativo nº 935, de 28 de outubro de 2020",
+   "epigrafe": "DECRETO LEGISLATIVO N. 935, DE 28 DE OUTUBRO DE 2020."
+  },
+  {
+   "caminho": "AM/resolucoes/2021/resolucao-legislativa-816-2021-id11586.md",
+   "titulo": "Resolução Legislativa nº 816, de 11 de novembro de 2021",
+   "fonte": "https://sapl.al.am.leg.br/norma/11586",
+   "texto_de": "AM/resolucoes/2021/resolucao-legislativa-815-2021-id11574.md",
+   "titulo_do_texto": "Resolução Legislativa nº 815, de 04 de novembro de 2021",
+   "epigrafe": "RESOLUÇÃO LEGISLATIVA N. 815, DE 27 DE OUTUBRO DE 2021."
+  },
+  {
+   "caminho": "AP/decretos-legislativos/1995/dlg-0055-1995-p3308.md",
+   "titulo": "Decreto Legislativo nº 0055, de 12/12/95",
+   "fonte": "https://elegis.al.ap.leg.br/portal/proposicao/3308/texto-integral",
+   "texto_de": "AP/decretos-legislativos/1995/dlg-0054-1995-p2702.md",
+   "titulo_do_texto": "Decreto Legislativo nº 0054, de 12/12/95",
+   "epigrafe": "DECRETO LEGISLATIVO N.º 0054, DE 12 DE DEZEMBRO DE 1995"
+  },
+  {
+   "caminho": "AP/decretos-legislativos/1999/dlg-0102-1999-p1013.md",
+   "titulo": "Decreto Legislativo nº 0102, de 20/10/99",
+   "fonte": "https://elegis.al.ap.leg.br/portal/proposicao/1013/texto-integral",
+   "texto_de": "AP/decretos-legislativos/1999/dlg-0099-1999-p1046.md",
+   "titulo_do_texto": "Decreto Legislativo nº 0099, de 09/08/98",
+   "epigrafe": "DECRETO LEGISLATIVO Nº 0099, DE 09 DE AGOSTO DE 1999."
+  },
+  {
+   "caminho": "AP/decretos-legislativos/2002/dlg-0129-2002-p6238.md",
+   "titulo": "Decreto Legislativo nº 0129, de 23/07/02",
+   "fonte": "https://elegis.al.ap.leg.br/portal/proposicao/6238/texto-integral",
+   "texto_de": "AP/decretos-legislativos/2001/dlg-0114-2001-p5923.md",
+   "titulo_do_texto": "Decreto Legislativo nº 0114, de 25/10/01",
+   "epigrafe": "DECRETO LEGISLATIVO N. º 0114, DE 25 DE OUTUBRO DE 2001."
+  },
+  {
+   "caminho": "AP/decretos-legislativos/2003/dlg-0131-2003-p6261.md",
+   "titulo": "Decreto Legislativo nº 0131, de 25/02/03",
+   "fonte": "https://elegis.al.ap.leg.br/portal/proposicao/6261/texto-integral",
+   "texto_de": "AP/decretos-legislativos/2002/dlg-0116-2002-p6006.md",
+   "titulo_do_texto": "Decreto Legislativo nº 0116, de 02/01/02",
+   "epigrafe": "DECRETO LEGISLATIVO Nº 0116, DE 02 DE JANEIRO DE 2001"
+  },
+  {
+   "caminho": "AP/decretos-legislativos/2003/dlg-0135-2003-p6260.md",
+   "titulo": "Decreto Legislativo nº 0135, de 20/05/03",
+   "fonte": "https://elegis.al.ap.leg.br/portal/proposicao/6260/texto-integral",
+   "texto_de": "AP/decretos-legislativos/2002/dlg-0124-2002-p6005.md",
+   "titulo_do_texto": "Decreto Legislativo nº 0124, de 13/03/02",
+   "epigrafe": "DECRETO LEGISLATIVO Nº 0124, DE 13 DE MARÇO DE 2002"
+  },
+  {
+   "caminho": "AP/decretos-legislativos/2006/dlg-0250-2006-p2889.md",
+   "titulo": "Decreto Legislativo nº 0250, de 07/03/06",
+   "fonte": "https://elegis.al.ap.leg.br/portal/proposicao/2889/texto-integral",
+   "texto_de": "AP/decretos-legislativos/2002/dlg-0123-2002-p2888.md",
+   "titulo_do_texto": "Decreto Legislativo nº 0123, de 13/03/02",
+   "epigrafe": "DECRETO LEGISLATIVO Nº 0123, DE 13 DE MARÇO DE 2002"
+  },
+  {
+   "caminho": "AP/decretos-legislativos/2025/dlg-1691-2025-p102893.md",
+   "titulo": "Decreto Legislativo nº 1691, de 09/12/2025",
+   "fonte": "https://elegis.al.ap.leg.br/portal/proposicao/102893/texto-integral",
+   "texto_de": "AP/decretos-legislativos/2025/dlg-1690-2025-p102891.md",
+   "titulo_do_texto": "Decreto Legislativo nº 1690, de 09/12/2025",
+   "epigrafe": "DECRETO LEGISLATIVO Nº 1.690, DE 09 DE DEZEMBRO DE 2025"
+  },
+  {
+   "caminho": "AP/leis-ordinarias/1994/lei-0180-1994-p753.md",
+   "titulo": "Lei Ordinária nº 0180, de 01/12/94",
+   "fonte": "https://elegis.al.ap.leg.br/portal/proposicao/753/texto-integral",
+   "texto_de": "AP/leis-ordinarias/1994/lei-0181-1994-p752.md",
+   "titulo_do_texto": "Lei Ordinária nº 0181, de 01/12/94",
+   "epigrafe": "LEI N.º 0181, DE 01 DE DEZEMBRO DE 1994"
+  },
+  {
+   "caminho": "AP/leis-ordinarias/2003/lei-0769-2003-p6862.md",
+   "titulo": "Lei Ordinária nº 0769, de 21/07/03",
+   "fonte": "https://elegis.al.ap.leg.br/portal/proposicao/6862/texto-integral",
+   "texto_de": "AP/leis-ordinarias/2004/lei-0805-2004-p6424.md",
+   "titulo_do_texto": "Lei Ordinária nº 0805, de 10/01/04",
+   "epigrafe": "LEI Nº 0805, DE 10 DE JANEIRO DE 2004."
+  },
+  {
+   "caminho": "AP/leis-ordinarias/2007/lei-1111-2007-p8928.md",
+   "titulo": "Lei Ordinária nº 1111, de 21/09/07",
+   "fonte": "https://elegis.al.ap.leg.br/portal/proposicao/8928/texto-integral",
+   "texto_de": "AP/leis-ordinarias/2007/lei-1110-2007-p10271.md",
+   "titulo_do_texto": "Lei Ordinária nº 1110, de 21/08/07",
+   "epigrafe": "LEI Nº. 1.110, DE 21 DE AGOSTO DE 2007."
+  },
+  {
+   "caminho": "BA/leis-ordinarias/2004/lei-no-9197-de-28-de-julho-de-2004.md",
+   "titulo": "Lei Ordinária nº 9197, de 28/07/2004",
+   "fonte": "https://www.legislabahia.ba.gov.br/documentos/lei-no-9197-de-28-de-julho-de-2004",
+   "texto_de": "BA/leis-ordinarias/2004/lei-no-9198-de-29-de-julho-de-2004.md",
+   "titulo_do_texto": "Lei Ordinária nº 9198, de 29/07/2004",
+   "epigrafe": "LEI Nº 9.198 DE 29 DE JULHO DE 2004"
+  },
+  {
+   "caminho": "DF/decretos/2010/dec-31643-2010-05-05.md",
+   "titulo": "Decreto nº 31643, de 05/05/2010",
+   "fonte": "https://www.sinj.df.gov.br/sinj/Norma/62967/exec_dec_31644_2010.html",
+   "texto_de": "DF/decretos/2010/dec-31644-2010-05-06.md",
+   "titulo_do_texto": "Decreto nº 31644, de 06/05/2010",
+   "epigrafe": "DECRETO Nº 31.644, DE 06 DE MAIO DE 2010."
+  },
+  {
+   "caminho": "DF/decretos/2020/dec-40863-2020-06-05.md",
+   "titulo": "Decreto nº 40863, de 05/06/2020",
+   "fonte": "https://www.sinj.df.gov.br/sinj/Norma/2a1597baf3294265865e0ffec453daa0/exec_dec_40863_2020.html",
+   "texto_de": "DF/decretos/2020/dec-40862-2020-06-05.md",
+   "titulo_do_texto": "Decreto nº 40862, de 05/06/2020",
+   "epigrafe": "DECRETO Nº 40.862, DE 05 DE JUNHO DE 2020"
+  },
+  {
+   "caminho": "DF/decretos/2020/dec-40870-2020-06-05.md",
+   "titulo": "Decreto nº 40870, de 05/06/2020",
+   "fonte": "https://www.sinj.df.gov.br/sinj/Norma/2a79db9108024d4d883970bea7180963/exec_dec_40871_2020.html",
+   "texto_de": "DF/decretos/2020/dec-40871-2020-06-05.md",
+   "titulo_do_texto": "Decreto nº 40871, de 05/06/2020",
+   "epigrafe": "DECRETO Nº 40.871, DE 05 DE JUNHO DE 2020"
+  },
+  {
+   "caminho": "DF/decretos/2026/dec-48181-2026-01-22.md",
+   "titulo": "Decreto nº 48181, de 22/01/2026",
+   "fonte": "https://www.sinj.df.gov.br/sinj/Norma/6cc3c1aee8184602b60c2cd904d95b3b/exec_dec_48182_2026.html",
+   "texto_de": "DF/decretos/2026/dec-48182-2026-01-22.md",
+   "titulo_do_texto": "Decreto nº 48182, de 22/01/2026",
+   "epigrafe": "DECRETO Nº 48.182, DE 22 DE JANEIRO DE 2026"
+  },
+  {
+   "caminho": "DF/deliberacoes/2020/delib-26-2020-12-21.md",
+   "titulo": "Deliberação nº 26, de 21/12/2020",
+   "fonte": "https://www.sinj.df.gov.br/sinj/Norma/44f7fd379cad4bc7bfd1b25bb1abd17f/csdf_res_6_2020.html",
+   "texto_de": "DF/resolucoes/2020/res-6-2020-08-19.md",
+   "titulo_do_texto": "Resolução nº 6, de 19/08/2020",
+   "epigrafe": "RESOLUÇÃO Nº 06, DE 19 DE AGOSTO DE 2020"
+  },
+  {
+   "caminho": "DF/instrucoes-normativas/2012/in-5-2012-12-07.md",
+   "titulo": "Instrução Normativa nº 5, de 07/12/2012",
+   "fonte": "https://www.sinj.df.gov.br/sinj/Norma/72998/stc_prt_38_2014.html",
+   "texto_de": "DF/portarias/2014/port-38-2014-02-14.md",
+   "titulo_do_texto": "Portaria nº 38, de 14/02/2014",
+   "epigrafe": "PORTARIA Nº 38, DE 14 DE FEVEREIRO DE 2014."
+  },
+  {
+   "caminho": "DF/leis-ordinarias/2007/lei-99999901-2007-12-26.md",
+   "titulo": "Lei nº 99999901, de 26/12/2007",
+   "fonte": "https://www.sinj.df.gov.br/sinj/Norma/a22a636445324ceab9899a5ffbd7f78f/Lei_4069_2007.html",
+   "texto_de": "DF/leis-ordinarias/2007/lei-4069-2007-12-26.md",
+   "titulo_do_texto": "Lei nº 4069, de 26/12/2007",
+   "epigrafe": "LEI N° 4.069, DE 26 DE DEZEMBRO DE 2007"
+  },
+  {
+   "caminho": "DF/leis-ordinarias/2013/lei-51955555-2013-09-26.md",
+   "titulo": "Lei nº 51955555, de 26/09/2013",
+   "fonte": "https://www.sinj.df.gov.br/sinj/Norma/7ddb34da07cf4159ae6c4127144ddb8a/Lei_5195_2013.html",
+   "texto_de": "DF/leis-ordinarias/2013/lei-5195-2013-09-26.md",
+   "titulo_do_texto": "Lei nº 5195, de 26/09/2013",
+   "epigrafe": "LEI Nº 5.195, DE 26 DE SETEMBRO DE 2013"
+  },
+  {
+   "caminho": "DF/leis-ordinarias/2013/lei-5259-2013-12-20.md",
+   "titulo": "Lei nº 5259, de 20/12/2013",
+   "fonte": "https://www.sinj.df.gov.br/sinj/Norma/75981/Lei_5260_2013.html",
+   "texto_de": "DF/leis-ordinarias/2013/lei-5260-2013-12-20.md",
+   "titulo_do_texto": "Lei nº 5260, de 20/12/2013",
+   "epigrafe": "LEI Nº 5.260, DE 20 DE DEZEMBRO DE 2013"
+  },
+  {
+   "caminho": "DF/leis-ordinarias/2014/lei-5307-2014-02-14.md",
+   "titulo": "Lei nº 5307, de 14/02/2014",
+   "fonte": "https://www.sinj.df.gov.br/sinj/Norma/76212/Lei_5308_2014.html",
+   "texto_de": "DF/leis-ordinarias/2014/lei-5308-2014-02-13.md",
+   "titulo_do_texto": "Lei nº 5308, de 13/02/2014",
+   "epigrafe": "LEI Nº 5.308, DE 13 DE FEVEREIRO DE 2014"
+  },
+  {
+   "caminho": "DF/leis-ordinarias/2026/lei-78599999-2026-04-02.md",
+   "titulo": "Lei nº 78599999, de 02/04/2026",
+   "fonte": "https://www.sinj.df.gov.br/sinj/Norma/1ceeb29206904f869573289f991b5008/Lei_7859_2026.html",
+   "texto_de": "DF/leis-ordinarias/2026/lei-7859-2026-04-02.md",
+   "titulo_do_texto": "Lei nº 7859, de 02/04/2026",
+   "epigrafe": "LEI Nº 7.859, DE 02 DE ABRIL DE 2026"
+  },
+  {
+   "caminho": "DF/portarias/2004/port-16-2004-07-09.md",
+   "titulo": "Portaria nº 16, de 09/07/2004",
+   "fonte": "https://www.sinj.df.gov.br/sinj/Norma/45175/sdct_prt_18_2004.html",
+   "texto_de": "DF/portarias/2004/port-18-2004-07-09.md",
+   "titulo_do_texto": "Portaria nº 18, de 09/07/2004",
+   "epigrafe": "PORTARIA N° 18, DE 09 DE JULHO DE 2004"
+  },
+  {
+   "caminho": "DF/portarias/2005/port-conj-12-2005-09-22.md",
+   "titulo": "Portaria nº 12, de 22/09/2005",
+   "fonte": "https://www.sinj.df.gov.br/sinj/Norma/47601/sesol_sga_poc_12_2005.html",
+   "texto_de": "DF/portarias/2005/port-19-2005-03-07.md",
+   "titulo_do_texto": "Portaria nº 19, de 07/03/2005",
+   "epigrafe": "PORTARIA Nº 19, DE 07 DE MARÇO 2005."
+  },
+  {
+   "caminho": "DF/portarias/2007/port-conj-300-2007-10-24.md",
+   "titulo": "Portaria nº 300, de 24/10/2007",
+   "fonte": "https://www.sinj.df.gov.br/sinj/Norma/56128/seplag_sef_poc_304_2007.html",
+   "texto_de": "DF/portarias/2007/port-conj-304-2007-10-26.md",
+   "titulo_do_texto": "Portaria nº 304, de 26/10/2007",
+   "epigrafe": "PORTARIA CONJUNTA Nº 304, DE 26 DE OUTUBRO DE 2007."
+  },
+  {
+   "caminho": "DF/portarias/2008/port-6-2008-02-21.md",
+   "titulo": "Portaria nº 6, de 21/02/2008",
+   "fonte": "https://www.sinj.df.gov.br/sinj/Norma/57223/cbmdf_prt_07_2008.html",
+   "texto_de": "DF/portarias/2008/port-7-2008-02-21.md",
+   "titulo_do_texto": "Portaria nº 7, de 21/02/2008",
+   "epigrafe": "PORTARIA Nº 07, DE 21 DE FEVEREIRO DE 2008."
+  },
+  {
+   "caminho": "DF/portarias/2011/port-72-2011-06-08.md",
+   "titulo": "Portaria nº 72, de 08/06/2011",
+   "fonte": "https://www.sinj.df.gov.br/sinj/Norma/68443/seplan_prt_131_2011.html",
+   "texto_de": "DF/portarias/2011/port-131-2011-09-30.md",
+   "titulo_do_texto": "Portaria nº 131, de 30/09/2011",
+   "epigrafe": "PORTARIA Nº 131, DE 30 DE SETEMBRO DE 2011."
+  },
+  {
+   "caminho": "DF/portarias/2012/port-conj-6-2012-05-14.md",
+   "titulo": "Portaria nº 6, de 14/05/2012",
+   "fonte": "https://www.sinj.df.gov.br/sinj/Norma/71346/seplan_stc_poc_05_2012.html",
+   "texto_de": "DF/portarias/2012/port-conj-5-2012-05-14.md",
+   "titulo_do_texto": "Portaria nº 5, de 14/05/2012",
+   "epigrafe": "PORTARIA CONJUNTA Nº 5, DE 14 DE MAIO DE 2012."
+  },
+  {
+   "caminho": "DF/portarias/2013/port-202-2013-10-07.md",
+   "titulo": "Portaria nº 202, de 07/10/2013",
+   "fonte": "https://www.sinj.df.gov.br/sinj/Norma/75189/seplan_prt_205_2013.html",
+   "texto_de": "DF/portarias/2013/port-205-2013-10-17.md",
+   "titulo_do_texto": "Portaria nº 205, de 17/10/2013",
+   "epigrafe": "PORTARIA Nº 205, DE 17 DE OUTUBRO DE 2013"
+  },
+  {
+   "caminho": "DF/portarias/2015/port-13-2015-03-05.md",
+   "titulo": "Portaria nº 13, de 05/03/2015",
+   "fonte": "https://www.sinj.df.gov.br/sinj/Norma/79363/b105c993.html",
+   "texto_de": "DF/portarias/2015/port-14-2015-03-05.md",
+   "titulo_do_texto": "Portaria nº 14, de 05/03/2015",
+   "epigrafe": "PORTARIA Nº 14, DE 06 DE MARÇO DE 2015."
+  },
+  {
+   "caminho": "DF/portarias/2022/port-conj-2-2022-03-08.md",
+   "titulo": "Portaria nº 2, de 08/03/2022",
+   "fonte": "https://www.sinj.df.gov.br/sinj/Norma/9f61cc1fda1e45dbb906e573e034df14/pmdf_see_poc_3_2022.html",
+   "texto_de": "DF/portarias/2022/port-conj-3-2022-05-21.md",
+   "titulo_do_texto": "Portaria nº 3, de 21/05/2022",
+   "epigrafe": "PORTARIA CONJUNTA Nº 03, DE 21 DE MAIO DE 2022"
+  },
+  {
+   "caminho": "DF/portarias/2024/port-511-2024-12-12.md",
+   "titulo": "Portaria nº 511, de 12/12/2024",
+   "fonte": "https://www.sinj.df.gov.br/sinj/Norma/95e949cc3b0d4464ac327b1768e651b9/dpdf_prt_505_2024.html",
+   "texto_de": "DF/portarias/2024/port-505-2024-12-11.md",
+   "titulo_do_texto": "Portaria nº 505, de 11/12/2024",
+   "epigrafe": "PORTARIA Nº 505, DE 11 DE DEZEMBRO DE 2024"
+  },
+  {
+   "caminho": "DF/portarias/2025/port-conj-25-2025-11-14.md",
+   "titulo": "Portaria nº 25, de 14/11/2025",
+   "fonte": "https://www.sinj.df.gov.br/sinj/Norma/ee0620952f9f4780b4c1944d0fc99b5a/setur_secti_poc_25_2025.html",
+   "texto_de": "DF/portarias/2025/port-10-2025-11-14.md",
+   "titulo_do_texto": "Portaria nº 10, de 14/11/2025",
+   "epigrafe": "PORTARIA Nº 10, DE 14 DE NOVEMBRO DE 2025"
+  },
+  {
+   "caminho": "DF/portarias/2026/port-1-2026-01-05.md",
+   "titulo": "Portaria nº 1, de 05/01/2026",
+   "fonte": "https://www.sinj.df.gov.br/sinj/Norma/70af246756ee4b9194f8db4f3d4248ec/dpdf_prt_407_2025.html",
+   "texto_de": "DF/portarias/2025/port-407-2025-12-23.md",
+   "titulo_do_texto": "Portaria nº 407, de 23/12/2025",
+   "epigrafe": "PORTARIA Nº 407, DE 23 DE DEZEMBRO DE 2025"
+  },
+  {
+   "caminho": "DF/portarias/2026/port-37-2026-06-12.md",
+   "titulo": "Portaria nº 37, de 12/06/2026",
+   "fonte": "https://www.sinj.df.gov.br/sinj/Norma/aeaca9be695f4185b3e1bc2c31795d78/see_secex_prt_38_2026.html",
+   "texto_de": "DF/portarias/2026/port-38-2026-06-12.md",
+   "titulo_do_texto": "Portaria nº 38, de 12/06/2026",
+   "epigrafe": "PORTARIA Nº 38, DE 12 DE JUNHO DE 2026"
+  },
+  {
+   "caminho": "DF/portarias/2026/port-47-2026-07-08.md",
+   "titulo": "Portaria nº 47, de 08/07/2026",
+   "fonte": "https://www.sinj.df.gov.br/sinj/Norma/6f58880c0c6b49ed890e17ec8c17095d/see_secex_prt_48_2026.html",
+   "texto_de": "DF/portarias/2026/port-48-2026-07-08.md",
+   "titulo_do_texto": "Portaria nº 48, de 08/07/2026",
+   "epigrafe": "PORTARIA Nº 48, DE 08 DE JULHO DE 2026"
+  },
+  {
+   "caminho": "DF/resolucoes/2006/res-7-2006-08-30.md",
+   "titulo": "Resolução nº 7, de 30/08/2006",
+   "fonte": "https://www.sinj.df.gov.br/sinj/Norma/53612/sdct_cati_res_11_2006.html",
+   "texto_de": "DF/resolucoes/2006/res-11-2006-12-20.md",
+   "titulo_do_texto": "Resolução nº 11, de 20/12/2006",
+   "epigrafe": "RESOLUÇÃO N° 11, DE 20 DE DEZEMBRO DE 2006."
+  },
+  {
+   "caminho": "DF/resolucoes/2010/res-162-2010-09-21.md",
+   "titulo": "Resolução nº 162, de 21/09/2010",
+   "fonte": "https://www.sinj.df.gov.br/sinj/Norma/64365/codhab_res_09_2010.html",
+   "texto_de": "DF/resolucoes/2010/res-9-2010-09-20.md",
+   "titulo_do_texto": "Resolução nº 9, de 20/09/2010",
+   "epigrafe": "RESOLUÇÃO DE DIRETORIA Nº 09/2010, DE 20 DE SETEMBRO DE 2010 ()"
+  },
+  {
+   "caminho": "ES/leis-ordinarias/1954/lei-795-1954-id5668.md",
+   "titulo": "Lei Ordinária nº 795/1954",
+   "fonte": "https://www3.al.es.gov.br/legislacao/norma.aspx?id=5668",
+   "texto_de": "ES/leis-ordinarias/1954/lei-794-1954-id5667.md",
+   "titulo_do_texto": "Lei Ordinária nº 794/1954",
+   "epigrafe": "LEI Nº 794, DE 13 DE JANEIRO DE 1954"
+  },
+  {
+   "caminho": "ES/leis-ordinarias/2023/lei-11784-2023-id81568.md",
+   "titulo": "Lei Ordinária nº 11784/2023",
+   "fonte": "https://www3.al.es.gov.br/legislacao/norma.aspx?id=81568",
+   "texto_de": "ES/leis-ordinarias/2023/lei-11785-2023-id81598.md",
+   "titulo_do_texto": "Lei Ordinária nº 11785/2023",
+   "epigrafe": "LEI Nº 11.785, DE 23 de março DE 2023"
+  },
+  {
+   "caminho": "ES/leis-ordinarias/2023/lei-11837-2023-id81759.md",
+   "titulo": "Lei Ordinária nº 11837/2023",
+   "fonte": "https://www3.al.es.gov.br/legislacao/norma.aspx?id=81759",
+   "texto_de": "ES/leis-ordinarias/2023/lei-11836-2023-id81758.md",
+   "titulo_do_texto": "Lei Ordinária nº 11836/2023",
+   "epigrafe": "LEI Nº 11.836, DE 1º de junho DE 2023"
+  },
+  {
+   "caminho": "ES/resolucoes/2019/res-6242-2019-id39237.md",
+   "titulo": "Resolução nº 6242/2019",
+   "fonte": "https://www3.al.es.gov.br/legislacao/norma.aspx?id=39237",
+   "texto_de": "ES/resolucoes/2019/res-6260-2019-id39316.md",
+   "titulo_do_texto": "Resolução nº 6260/2019",
+   "epigrafe": "RESOLUÇÃO Nº 6.260, de 28 de junho de 2019"
+  },
+  {
+   "caminho": "ES/resolucoes/2019/res-6244-2019-id39240.md",
+   "titulo": "Resolução nº 6244/2019",
+   "fonte": "https://www3.al.es.gov.br/legislacao/norma.aspx?id=39240",
+   "texto_de": "ES/resolucoes/2019/res-6224-2019-id39219.md",
+   "titulo_do_texto": "Resolução nº 6224/2019",
+   "epigrafe": "RESOLUÇÃO Nº 6.224, DE 04 DE JUNHO DE 2019"
+  },
+  {
+   "caminho": "ES/resolucoes/2019/res-6462-2019-id40062.md",
+   "titulo": "Resolução nº 6462/2019",
+   "fonte": "https://www3.al.es.gov.br/legislacao/norma.aspx?id=40062",
+   "texto_de": "ES/resolucoes/2019/res-6762-2019-id55623.md",
+   "titulo_do_texto": "Resolução nº 6762/2019",
+   "epigrafe": "RESOLUÇÃO Nº 6.762, de 28 de novembro de 2019"
+  },
+  {
+   "caminho": "ES/resolucoes/2019/res-6656-2019-id40237.md",
+   "titulo": "Resolução nº 6656/2019",
+   "fonte": "https://www3.al.es.gov.br/legislacao/norma.aspx?id=40237",
+   "texto_de": "ES/resolucoes/2019/res-6655-2019-id40236.md",
+   "titulo_do_texto": "Resolução nº 6655/2019",
+   "epigrafe": "RESOLUÇÃO Nº 6.655, de 31 de outubro de 2019"
+  },
+  {
+   "caminho": "ES/resolucoes/2019/res-6732-2019-id40437.md",
+   "titulo": "Resolução nº 6732/2019",
+   "fonte": "https://www3.al.es.gov.br/legislacao/norma.aspx?id=40437",
+   "texto_de": "ES/resolucoes/2019/res-6731-2019-id40436.md",
+   "titulo_do_texto": "Resolução nº 6731/2019",
+   "epigrafe": "RESOLUÇÃO Nº 6.731, de 20 de novembro de 2019."
+  },
+  {
+   "caminho": "GO/decretos-lei/1942/dl-5628-1942-id101817.md",
+   "titulo": "Decreto-Lei nº 5.628, de 28/04/1942",
+   "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/101817",
+   "texto_de": "GO/decretos-lei/1942/dl-5627-1942-id101816.md",
+   "titulo_do_texto": "Decreto-Lei nº 5.627, de 28/04/1942",
+   "epigrafe": "DECRETO-LEI N° 5.627, DE 28 DE ABRIL DE 1942"
+  },
+  {
+   "caminho": "GO/decretos-lei/1970/dl-156-1970-id101303.md",
+   "titulo": "Decreto-Lei nº 156, de 23/03/1970",
+   "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/101303",
+   "texto_de": "GO/decretos-lei/1970/dl-157-1970-id101305.md",
+   "titulo_do_texto": "Decreto-Lei nº 157, de 23/03/1970",
+   "epigrafe": "DECRETO-LEI N° 157, DE 23 DE MARÇO DE 1970"
+  },
+  {
+   "caminho": "GO/decretos-lei/1970/dl-168-1970-id101315.md",
+   "titulo": "Decreto-Lei nº 168, de 15/04/1970",
+   "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/101315",
+   "texto_de": "GO/decretos-lei/1970/dl-169-1970-id101317.md",
+   "titulo_do_texto": "Decreto-Lei nº 169, de 15/04/1970",
+   "epigrafe": "DECRETO-LEI N° 169, DE 15 DE ABRIL DE 1970"
+  },
+  {
+   "caminho": "GO/decretos-lei/1970/dl-187-1970-id101379.md",
+   "titulo": "Decreto-Lei nº 187, de 14/05/1970",
+   "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/101379",
+   "texto_de": "GO/decretos-lei/1970/dl-186-1970-id101380.md",
+   "titulo_do_texto": "Decreto-Lei nº 186, de 14/05/1970",
+   "epigrafe": "DECRETO-LEI N° 186, DE 14 DE MAIO DE 1970"
+  },
+  {
+   "caminho": "GO/decretos/1933/dec-3751-1933-id71706.md",
+   "titulo": "Decreto nº 3.751, de 14/11/1940",
+   "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/71706",
+   "texto_de": "GO/decretos-lei/1940/dl-3752-1940-id102233.md",
+   "titulo_do_texto": "Decreto-Lei nº 3.752, de 14/11/1940",
+   "epigrafe": "DECRETO-LEI N° 3.752, DE 14 DE NOVEMBRO DE 1940."
+  },
+  {
+   "caminho": "GO/decretos/1974/dec-104-1974-id68523.md",
+   "titulo": "Decreto nº 104, de 24/05/1974",
+   "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/68523",
+   "texto_de": "GO/decretos/1974/dec-103-1974-id68522.md",
+   "titulo_do_texto": "Decreto nº 103, de 24/05/1974",
+   "epigrafe": "DECRETO N° 103, DE 24 DE MAIO DE 1974"
+  },
+  {
+   "caminho": "GO/decretos/1980/dec-1889-1980-id66942.md",
+   "titulo": "Decreto nº 1.889, de 31/12/1980",
+   "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/66942",
+   "texto_de": "GO/decretos/1981/dec-1920-1981-id66668.md",
+   "titulo_do_texto": "Decreto nº 1.920, de 12/06/1981",
+   "epigrafe": "DECRETO Nº 1.920, DE 12 DE JUNHO DE 1981. - Vide o Decreto nº 2.360, d"
+  },
+  {
+   "caminho": "GO/decretos/1982/dec-2058-1982-id66419.md",
+   "titulo": "Decreto nº 2.058, de 04/06/1982",
+   "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/66419",
+   "texto_de": "GO/decretos/1982/dec-2059-1982-id66422.md",
+   "titulo_do_texto": "Decreto nº 2.059, de 04/06/1982",
+   "epigrafe": "DECRETO Nº 2.059, DE 04 DE JUNHO DE 1982. - Tornado sem efeito pelo De"
+  },
+  {
+   "caminho": "GO/decretos/1986/dec-2645-1986-id65784.md",
+   "titulo": "Decreto nº 2.645, de 19/11/1986",
+   "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/65784",
+   "texto_de": "GO/decretos/1986/dec-2644-1986-id65783.md",
+   "titulo_do_texto": "Decreto nº 2.644, de 19/11/1986",
+   "epigrafe": "DECRETO Nº 2.644, DE 19 DE NOVEMBRO DE 1986. - Vide Decreto nº 2.663, "
+  },
+  {
+   "caminho": "GO/decretos/1989/dec-3165-1989-id64955.md",
+   "titulo": "Decreto nº 3.165, de 14/04/1989",
+   "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/64955",
+   "texto_de": "GO/decretos/1989/dec-3167-1989-id64957.md",
+   "titulo_do_texto": "Decreto nº 3.167, de 18/04/1989",
+   "epigrafe": "DECRETO Nº 3.167, DE 18 DE ABRIL DE 1989."
+  },
+  {
+   "caminho": "GO/decretos/2001/dec-5461-2001-id61695.md",
+   "titulo": "Decreto nº 5.461, de 03/08/2001",
+   "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/61695",
+   "texto_de": "GO/decretos/2001/dec-5465-2001-id61699.md",
+   "titulo_do_texto": "Decreto nº 5.465, de 31/08/2001",
+   "epigrafe": "DECRETO Nº 5.465, DE 31 DE AGOSTO DE 2001."
+  },
+  {
+   "caminho": "GO/decretos/2005/dec-6115-2005-id60859.md",
+   "titulo": "Decreto nº 6.115, de 04/04/2005",
+   "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/60859",
+   "texto_de": "GO/decretos/2005/dec-6116-2005-id60860.md",
+   "titulo_do_texto": "Decreto nº 6.116, de 04/04/2005",
+   "epigrafe": "DECRETO Nº 6.116, DE 04 DE ABRIL DE 2005. - Vide Instrução Normativa n"
+  },
+  {
+   "caminho": "GO/decretos/2018/dec-orc-024-2018-id78514.md",
+   "titulo": "Decreto nº 024, de 08/02/2018",
+   "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/78514",
+   "texto_de": "GO/decretos/2019/dec-orc-027-2019-id79186.md",
+   "titulo_do_texto": "Decreto nº 027, de 25/03/2019",
+   "epigrafe": "DECRETO ORÇAMENTÁRIO Nº 27, DE 25 DE MARÇO DE 2019"
+  },
+  {
+   "caminho": "GO/leis-ordinarias/1922/lei-694-1922-id104315.md",
+   "titulo": "Lei Ordinária nº 694, de 27/05/1922",
+   "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/104315",
+   "texto_de": "GO/leis-ordinarias/1922/lei-698-1922-id104295.md",
+   "titulo_do_texto": "Lei Ordinária nº 698, de 27/05/1922",
+   "epigrafe": "DECRETO N° 698, DE 27 DE MAIO DE 1922"
+  },
+  {
+   "caminho": "GO/leis-ordinarias/1957/lei-1841-1957-id96906.md",
+   "titulo": "Lei Ordinária nº 1.841, de 13/11/1957",
+   "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/96906",
+   "texto_de": "GO/leis-ordinarias/1957/lei-1842-1957-id96908.md",
+   "titulo_do_texto": "Lei Ordinária nº 1.842, de 13/11/1957",
+   "epigrafe": "LEI Nº 1.842 DE 13 DE NOVEMBRO DE 1957."
+  },
+  {
+   "caminho": "GO/leis-ordinarias/1959/lei-2708-1959-id95767.md",
+   "titulo": "Lei Ordinária nº 2.708, de 06/11/1959",
+   "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/95767",
+   "texto_de": "GO/leis-ordinarias/1959/lei-2709-1959-id95768.md",
+   "titulo_do_texto": "Lei Ordinária nº 2.709, de 06/11/1959",
+   "epigrafe": "LEI Nº 2.709 DE 06 DE NOVEMBRO DE 1959."
+  },
+  {
+   "caminho": "GO/leis-ordinarias/1959/lei-2816-1959-id95800.md",
+   "titulo": "Lei Ordinária nº 2.816, de 12/11/1959",
+   "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/95800",
+   "texto_de": "GO/leis-ordinarias/1959/lei-2817-1959-id95907.md",
+   "titulo_do_texto": "Lei Ordinária nº 2.817, de 12/11/1959",
+   "epigrafe": "LEI Nº 2.817, DE 12 DE NOVEMBRO DE 1959."
+  },
+  {
+   "caminho": "GO/leis-ordinarias/1961/lei-3775-1961-id94859.md",
+   "titulo": "Lei Ordinária nº 3.775, de 10/11/1961",
+   "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/94859",
+   "texto_de": "GO/leis-ordinarias/1961/lei-3777-1961-id95097.md",
+   "titulo_do_texto": "Lei Ordinária nº 3.777, de 10/11/1961",
+   "epigrafe": "LEI Nº 3.777, DE 10 DE NOVEMBRO DE 1961."
+  },
+  {
+   "caminho": "GO/leis-ordinarias/1961/lei-3934-1961-id95027.md",
+   "titulo": "Lei Ordinária nº 3.934, de 13/11/1961",
+   "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/95027",
+   "texto_de": "GO/leis-ordinarias/1961/lei-3933-1961-id95026.md",
+   "titulo_do_texto": "Lei Ordinária nº 3.933, de 13/11/1961",
+   "epigrafe": "LEI Nº 3.933, DE 13 DE NOVEMBRO DE 1961."
+  },
+  {
+   "caminho": "GO/leis-ordinarias/1961/lei-3935-1961-id95028.md",
+   "titulo": "Lei Ordinária nº 3.935, de 13/11/1961",
+   "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/95028",
+   "texto_de": "GO/leis-ordinarias/1961/lei-3936-1961-id95098.md",
+   "titulo_do_texto": "Lei Ordinária nº 3.936, de 13/11/1961",
+   "epigrafe": "LEI Nº 3.936, DE 13 DE NOVEMBRO DE 1961."
+  },
+  {
+   "caminho": "GO/leis-ordinarias/1962/lei-4181-1962-id94221.md",
+   "titulo": "Lei Ordinária nº 4.181, de 06/07/1962",
+   "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/94221",
+   "texto_de": "GO/leis-ordinarias/1962/lei-4179-1962-id94456.md",
+   "titulo_do_texto": "Lei Ordinária nº 4.179, de 06/07/1962",
+   "epigrafe": "LEI Nº 4.179, DE 6 DE JULHO DE 1962."
+  },
+  {
+   "caminho": "GO/leis-ordinarias/1962/lei-4224-1962-id94264.md",
+   "titulo": "Lei Ordinária nº 4.224, de 09/11/1962",
+   "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/94264",
+   "texto_de": "GO/leis-ordinarias/1962/lei-4223-1962-id94263.md",
+   "titulo_do_texto": "Lei Ordinária nº 4.223, de 09/11/1962",
+   "epigrafe": "LEI Nº 4.223, DE 9 DE NOVEMBRO DE 1962."
+  },
+  {
+   "caminho": "GO/leis-ordinarias/1987/lei-10388-1987-id85347.md",
+   "titulo": "Lei Ordinária nº 10.388, de 21/12/1987",
+   "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/85347",
+   "texto_de": "GO/leis-ordinarias/1988/lei-10462-1988-id83680.md",
+   "titulo_do_texto": "Lei Ordinária nº 10.462, de 22/02/1988",
+   "epigrafe": "LEI Nº 10.462, DE 22 DE FEVEREIRO DE 1988. - Revogada pela Lei nº 15.2"
+  },
+  {
+   "caminho": "GO/leis-ordinarias/1990/lei-11303-1990-id84628.md",
+   "titulo": "Lei Ordinária nº 11.303, de 28/08/1990",
+   "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/84628",
+   "texto_de": "GO/leis-ordinarias/1990/lei-11306-1990-id84631.md",
+   "titulo_do_texto": "Lei Ordinária nº 11.306, de 28/08/1990",
+   "epigrafe": "LEI Nº 11.306, DE 28 DE AGOSTO DE 1990. - Vide Lei nº 11.191 de 14-05-"
+  },
+  {
+   "caminho": "GO/leis-ordinarias/2005/lei-15116-2005-id80282.md",
+   "titulo": "Lei Ordinária nº 15.116, de 03/02/2005",
+   "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/80282",
+   "texto_de": "GO/decretos/1999/dec-5116-1999-id62038.md",
+   "titulo_do_texto": "Decreto nº 5.116, de 17/09/1999",
+   "epigrafe": "DECRETO Nº 5.116, DE 17 DE SETEMBRO DE 1999."
+  },
+  {
+   "caminho": "GO/leis-ordinarias/2014/lei-18428-2014-id90649.md",
+   "titulo": "Lei Ordinária nº 18.428, de 08/04/2014",
+   "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/90649",
+   "texto_de": "GO/leis-ordinarias/2014/lei-18427-2014-id90639.md",
+   "titulo_do_texto": "Lei Ordinária nº 18.427, de 08/04/2014",
+   "epigrafe": "LEI Nº 18.427, DE 08 DE ABRIL DE 2014"
+  },
+  {
+   "caminho": "GO/leis-ordinarias/2015/lei-18999-2015-id95809.md",
+   "titulo": "Lei Ordinária nº 18.999, de 22/09/2015",
+   "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/95809",
+   "texto_de": "GO/leis-ordinarias/2015/lei-18998-2015-id96019.md",
+   "titulo_do_texto": "Lei Ordinária nº 18.998, de 16/09/2015",
+   "epigrafe": "LEI Nº 18.998, DE 16 DE SETEMBRO DE 2015"
+  },
+  {
+   "caminho": "GO/leis-ordinarias/2017/lei-19769-2017-id99081.md",
+   "titulo": "Lei Ordinária nº 19.769, de 18/07/2017",
+   "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/99081",
+   "texto_de": "GO/leis-ordinarias/2017/lei-19768-2017-id99080.md",
+   "titulo_do_texto": "Lei Ordinária nº 19.768, de 18/07/2017",
+   "epigrafe": "LEI Nº 19.768, DE 18 DE JULHO DE 2017"
+  },
+  {
+   "caminho": "GO/portarias/2023/port-orc-373-2023-id107589.md",
+   "titulo": "Portaria nº 373, de 07/07/2023",
+   "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/107589",
+   "texto_de": "GO/portarias/2023/port-orc-372-2023-id107588.md",
+   "titulo_do_texto": "Portaria nº 372, de 07/07/2023",
+   "epigrafe": "Portaria Orçamentária nº 372/2023 - Economia"
+  },
+  {
+   "caminho": "GO/portarias/2023/port-orc-583-2023-id107983.md",
+   "titulo": "Portaria nº 583, de 20/10/2023",
+   "fonte": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/107983",
+   "texto_de": "GO/portarias/2023/port-orc-582-2023-id108028.md",
+   "titulo_do_texto": "Portaria nº 582, de 20/10/2023",
+   "epigrafe": "Portaria Orçamentária nº 582/2023 - Economia"
+  },
+  {
+   "caminho": "MA/leis-ordinarias/1969/lei-2994-1969.md",
+   "titulo": "Lei nº 2994, de 1969",
+   "fonte": "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_2994",
+   "texto_de": "MA/leis-ordinarias/1969/lei-2990-1969.md",
+   "titulo_do_texto": "Lei nº 2990, de 14/10/1969",
+   "epigrafe": "LEI Nº 2990, DE 14 DE OUTUBRO DE 1969"
+  },
+  {
+   "caminho": "MA/leis-ordinarias/1970/lei-3110-1970.md",
+   "titulo": "Lei nº 3110, de 1970",
+   "fonte": "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_3110",
+   "texto_de": "MA/leis-ordinarias/1970/lei-3109-1970.md",
+   "titulo_do_texto": "Lei nº 3109, de 28/12/1970",
+   "epigrafe": "LEI Nº 3109 DE 28 DE DEZEMBRO DE 1970"
+  },
+  {
+   "caminho": "MA/leis-ordinarias/1987/lei-4808-1987.md",
+   "titulo": "Lei nº 4808, de 1987",
+   "fonte": "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_4808",
+   "texto_de": "MA/leis-ordinarias/1987/lei-4807-1987.md",
+   "titulo_do_texto": "Lei nº 4807, de 24/09/1987",
+   "epigrafe": "LEI Nº 4.807, DE 24 DE SETEMBRO DE 1987"
+  },
+  {
+   "caminho": "MA/leis-ordinarias/1987/lei-4823-1987.md",
+   "titulo": "Lei nº 4823, de 19/11/1987",
+   "fonte": "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_4823",
+   "texto_de": "MA/leis-ordinarias/1987/lei-4822-1987.md",
+   "titulo_do_texto": "Lei nº 4822, de 19/11/1987",
+   "epigrafe": "LEI Nº 4.822, DE 19 DE NOVEMBRO DE 1987"
+  },
+  {
+   "caminho": "MA/leis-ordinarias/1998/lei-7070-1998.md",
+   "titulo": "Lei nº 7070, de 03/02/1998",
+   "fonte": "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_7070",
+   "texto_de": "MA/leis-ordinarias/1998/lei-7170-1998.md",
+   "titulo_do_texto": "Lei nº 7170, de 10/06/1998",
+   "epigrafe": "LEI Nº 7.170 DE 10 DE JUNHO DE 1998"
+  },
+  {
+   "caminho": "MA/leis-ordinarias/2010/lei-9133-2010.md",
+   "titulo": "Lei nº 9133, de 24/03/2010",
+   "fonte": "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_9133",
+   "texto_de": "MA/leis-ordinarias/2010/lei-9132-2010.md",
+   "titulo_do_texto": "Lei nº 9132, de 24/03/2010",
+   "epigrafe": "LEI Nº 9.132, DE 24 DE MARÇO DE 2010"
+  },
+  {
+   "caminho": "MA/leis-ordinarias/2012/lei-9668-2012.md",
+   "titulo": "Lei nº 9668, de 30/07/2012",
+   "fonte": "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_9668",
+   "texto_de": "MA/leis-ordinarias/2012/lei-9698-2012.md",
+   "titulo_do_texto": "Lei nº 9698, de 28/09/2012",
+   "epigrafe": "LEI Nº 9.698, DE 28 DE SETEMBRO DE 2012."
+  },
+  {
+   "caminho": "MA/leis-ordinarias/2012/lei-9669-2012.md",
+   "titulo": "Lei nº 9669, de 30/07/2012",
+   "fonte": "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_9669",
+   "texto_de": "MA/leis-ordinarias/2012/lei-9699-2012.md",
+   "titulo_do_texto": "Lei nº 9699, de 28/09/2012",
+   "epigrafe": "LEI Nº 9.699, DE 28 DE SETEMBRO DE 2012."
+  },
+  {
+   "caminho": "MA/leis-ordinarias/2024/lei-12215-2024.md",
+   "titulo": "Lei nº 12215, de 2024",
+   "fonte": "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_12215",
+   "texto_de": "MA/leis-ordinarias/2024/lei-12214-2024.md",
+   "titulo_do_texto": "Lei nº 12214, de 01/03/2024",
+   "epigrafe": "LEI Nº 12.214, DE 1º DE MARÇO DE 2024. Estabelece diretrizes para a cr"
+  },
+  {
+   "caminho": "MA/leis-ordinarias/2024/lei-12293-2024.md",
+   "titulo": "Lei nº 12293, de 2024",
+   "fonte": "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_12293",
+   "texto_de": "MA/leis-ordinarias/2024/lei-12292-2024.md",
+   "titulo_do_texto": "Lei nº 12292, de 28/05/2024",
+   "epigrafe": "LEI Nº 12.292, DE 28 DE MAIO DE 2024. Declara Patrimônio Cultural Imat"
+  },
+  {
+   "caminho": "MT/decretos-legislativos/1991/dlg-2711-1991-07-15.md",
+   "titulo": "Decreto Legislativo nº 2711, de 15/07/1991",
+   "fonte": "https://www.al.mt.gov.br/norma-juridica/urn:lex:br;mato.grosso:estadual:decreto.legislativo:1991-07-15;2711",
+   "texto_de": "MT/decretos-legislativos/1991/dlg-2710-1991-07-15.md",
+   "titulo_do_texto": "Decreto Legislativo nº 2710, de 08/07/1991",
+   "epigrafe": "DECRETO LEGISLATIVO Nº 2.710, DE 08 DE JULHO DE 1991 - D.O. 15.07.91."
+  },
+  {
+   "caminho": "MT/decretos-legislativos/2002/dlg-2992-2002-09-11.md",
+   "titulo": "Decreto Legislativo nº 2992, de 11/09/2002",
+   "fonte": "https://www.al.mt.gov.br/norma-juridica/urn:lex:br;mato.grosso:estadual:decreto.legislativo:2002-09-11;2992",
+   "texto_de": "MT/decretos-legislativos/2002/dlg-2991-2002-07-04.md",
+   "titulo_do_texto": "Decreto Legislativo nº 2991, de 04/09/2002",
+   "epigrafe": "DECRETO LEGISLATIVO Nº 2.991, DE 04 DE SETEMBRO DE 2002 - D.O. 11.09.0"
+  },
+  {
+   "caminho": "MT/leis-ordinarias/1988/lei-5237-1988-05-09.md",
+   "titulo": "Lei Ordinária nº 5237, de 09/05/1988",
+   "fonte": "https://www.al.mt.gov.br/norma-juridica/urn:lex:br;mato.grosso:estadual:lei.ordinaria:1988-05-09;5237",
+   "texto_de": "MT/leis-ordinarias/1988/lei-5273-1988-05-09.md",
+   "titulo_do_texto": "Lei Ordinária nº 5273, de 09/05/1988",
+   "epigrafe": "LEI Nº 5.273, DE 09 DE MAIO DE 1988 - D.O. 09.05.88."
+  },
+  {
+   "caminho": "MT/leis-ordinarias/1988/lei-5410-1988-12-22.md",
+   "titulo": "Lei Ordinária nº 5410, de 22/12/1988",
+   "fonte": "https://www.al.mt.gov.br/norma-juridica/urn:lex:br;mato.grosso:estadual:lei.ordinaria:1988-12-22;5410",
+   "texto_de": "MT/leis-ordinarias/1988/lei-5409-1988-12-22.md",
+   "titulo_do_texto": "Lei Ordinária nº 5409, de 22/12/1988",
+   "epigrafe": "LEI Nº 5.409, DE 22 DE DEZEMBRO 1988 - DO. 22.12.88."
+  },
+  {
+   "caminho": "MT/leis-ordinarias/1992/lei-5966-1992-04-27.md",
+   "titulo": "Lei Ordinária nº 5966, de 27/04/1992",
+   "fonte": "https://www.al.mt.gov.br/norma-juridica/urn:lex:br;mato.grosso:estadual:lei.ordinaria:1992-04-27;5966",
+   "texto_de": "MT/leis-ordinarias/1992/lei-5964-1992-04-27.md",
+   "titulo_do_texto": "Lei Ordinária nº 5964, de 27/04/1992",
+   "epigrafe": "LEI Nº 5.964, DE 27 DE ABRIL DE 1992 - D.O. 27.04.92."
+  },
+  {
+   "caminho": "MT/leis-ordinarias/2026/lei-13411-2026-06-08.md",
+   "titulo": "Lei Ordinária nº 13411, de 08/06/2026",
+   "fonte": "https://www.al.mt.gov.br/norma-juridica/urn:lex:br;mato.grosso:estadual:lei.ordinaria:2026-06-08;13411",
+   "texto_de": "MT/leis-ordinarias/2026/lei-13401-2026-06-08.md",
+   "titulo_do_texto": "Lei Ordinária nº 13401, de 08/06/2026",
+   "epigrafe": "LEI Nº 13.401, DE 8 DE JUNHO DE 2026 - D.O. 10.06.2026 E DOEAL/MT 10.0"
+  },
+  {
+   "caminho": "MT/leis-ordinarias/2026/lei-29269-2026-04-09.md",
+   "titulo": "Lei Ordinária nº 29269, de 09/04/2026",
+   "fonte": "https://www.al.mt.gov.br/norma-juridica/urn:lex:br;mato.grosso:estadual:lei.ordinaria:2026-04-09;29269",
+   "texto_de": "MT/leis-ordinarias/2026/lei-13269-2026-04-09.md",
+   "titulo_do_texto": "Lei Ordinária nº 13269, de 09/04/2026",
+   "epigrafe": "LEI Nº 13.269, DE 9 DE ABRIL DE 2026 - D.O. 15.04.2026."
+  },
+  {
+   "caminho": "MT/resolucoes/1994/res-219-1994-12-07.md",
+   "titulo": "Resolução nº 219, de 07/12/1994",
+   "fonte": "https://www.al.mt.gov.br/norma-juridica/urn:lex:br;mato.grosso:estadual:resolucao:1994-12-07;219",
+   "texto_de": "MT/resolucoes/1994/res-218-1994-12-07.md",
+   "titulo_do_texto": "Resolução nº 218, de 07/12/1994",
+   "epigrafe": "RESOLUÇÃO N° 218, DE 07 DE DEZEMBRO 1994 – D.O 15.12.94."
+  },
+  {
+   "caminho": "MT/resolucoes/2006/res-570-2006-08-24.md",
+   "titulo": "Resolução nº 570, de 24/08/2006",
+   "fonte": "https://www.al.mt.gov.br/norma-juridica/urn:lex:br;mato.grosso:estadual:resolucao:2006-08-24;570",
+   "texto_de": "MT/resolucoes/2006/res-569-2006-08-24.md",
+   "titulo_do_texto": "Resolução nº 569, de 16/08/2006",
+   "epigrafe": "RESOLUÇÃO N° 569, 16 DE AGOSTO DE 2006 – D.O. 24.08.06."
+  },
+  {
+   "caminho": "MT/resolucoes/2010/res-1889-2010-11-24.md",
+   "titulo": "Resolução nº 1889, de 24/11/2010",
+   "fonte": "https://www.al.mt.gov.br/norma-juridica/urn:lex:br;mato.grosso:estadual:resolucao:2010-11-24;1889",
+   "texto_de": "MT/resolucoes/2010/res-1899-2010-11-24.md",
+   "titulo_do_texto": "Resolução nº 1899, de 24/11/2010",
+   "epigrafe": "RESOLUÇÃO Nº 1.899, DE 24 DE NOVEMBRO DE 2010 – D.O. 30.11.10."
+  },
+  {
+   "caminho": "MT/resolucoes/2010/res-1894-2010-11-24.md",
+   "titulo": "Resolução nº 1894, de 24/11/2010",
+   "fonte": "https://www.al.mt.gov.br/norma-juridica/urn:lex:br;mato.grosso:estadual:resolucao:2010-11-24;1894",
+   "texto_de": "MT/resolucoes/2010/res-1884-2010-11-24.md",
+   "titulo_do_texto": "Resolução nº 1884, de 24/11/2010",
+   "epigrafe": "RESOLUÇÃO Nº 1.884, DE 24 DE NOVEMBRO DE 2010 – D.O. 30.11.10."
+  },
+  {
+   "caminho": "MT/resolucoes/2012/res-2482-2012-06-20.md",
+   "titulo": "Resolução nº 2482, de 20/06/2012",
+   "fonte": "https://www.al.mt.gov.br/norma-juridica/urn:lex:br;mato.grosso:estadual:resolucao:2012-06-20;2482",
+   "texto_de": "MT/resolucoes/2012/res-2582-2012-06-14.md",
+   "titulo_do_texto": "Resolução nº 2582, de 14/06/2012",
+   "epigrafe": "RESOLUÇÃO Nº 2.582, DE 14 DE JUNHO DE 2012 – D.O. 20.06.12."
+  },
+  {
+   "caminho": "MT/resolucoes/2012/res-442-2012-12-13.md",
+   "titulo": "Resolução nº 442, de 13/12/2012",
+   "fonte": "https://www.al.mt.gov.br/norma-juridica/urn:lex:br;mato.grosso:estadual:resolucao:2012-12-13;442",
+   "texto_de": "MT/resolucoes/2012/res-441-2012-12-13.md",
+   "titulo_do_texto": "Resolução nº 441, de 13/12/2012",
+   "epigrafe": "RESOLUÇÃO Nº 441, DE 13 DE DEZEMBRO DE 2012 - DO 19.12.2012."
+  },
+  {
+   "caminho": "MT/resolucoes/2013/res-486-2013-09-11.md",
+   "titulo": "Resolução nº 486, de 11/09/2013",
+   "fonte": "https://www.al.mt.gov.br/norma-juridica/urn:lex:br;mato.grosso:estadual:resolucao:2013-09-11;486",
+   "texto_de": "MT/resolucoes/2013/res-487-2013-09-12.md",
+   "titulo_do_texto": "Resolução nº 487, de 12/09/2013",
+   "epigrafe": "RESOLUÇÃO Nº 487, DE 12 DE SETEMBRO DE 2013 - DO 18.09.2013."
+  },
+  {
+   "caminho": "MT/resolucoes/2019/res-646-2019-11-26.md",
+   "titulo": "Resolução nº 646, de 26/11/2019",
+   "fonte": "https://www.al.mt.gov.br/norma-juridica/urn:lex:br;mato.grosso:estadual:resolucao:2019-11-26;646",
+   "texto_de": "MT/resolucoes/2019/res-764-2019-11-26.md",
+   "titulo_do_texto": "Resolução nº 764, de 26/11/2019",
+   "epigrafe": "RESOLUÇÃO Nº 764, DE 2019 - DOEAL/MT 12.12.2019."
+  },
+  {
+   "caminho": "MT/resolucoes/2024/res-506-2024-10-28.md",
+   "titulo": "Resolução nº 506, de 28/10/2024",
+   "fonte": "https://www.al.mt.gov.br/norma-juridica/urn:lex:br;mato.grosso:estadual:resolucao:2024-10-28;506",
+   "texto_de": "MT/resolucoes/2024/res-9506-2024-10-28.md",
+   "titulo_do_texto": "Resolução nº 9506, de 28/10/2024",
+   "epigrafe": "RESOLUÇÃO Nº 9.506, DE 2024 - DOEAL/MT 06.11.2024."
+  },
+  {
+   "caminho": "MT/resolucoes/2026/res-11239-2026-05-15.md",
+   "titulo": "Resolução nº 11239, de 15/05/2026",
+   "fonte": "https://www.al.mt.gov.br/norma-juridica/urn:lex:br;mato.grosso:estadual:resolucao:2026-05-15;11239",
+   "texto_de": "MT/resolucoes/2026/res-11329-2026-05-15.md",
+   "titulo_do_texto": "Resolução nº 11329, de 15/05/2026",
+   "epigrafe": "RESOLUÇÃO Nº 11.329, DE 2026 - DOEAL/MT 20.05.2026."
+  },
+  {
+   "caminho": "MT/resolucoes/2026/res-2043-2026-05-21.md",
+   "titulo": "Resolução nº 2043, de 21/05/2026",
+   "fonte": "https://www.al.mt.gov.br/norma-juridica/urn:lex:br;mato.grosso:estadual:resolucao:2026-05-21;2043",
+   "texto_de": "MT/resolucoes/2026/res-11200-2026-05-21.md",
+   "titulo_do_texto": "Resolução nº 11200, de 21/05/2026",
+   "epigrafe": "RESOLUÇÃO Nº 11.200, DE 2026 - DOEAL/MT 27.05.2026."
+  },
+  {
+   "caminho": "PA/decretos-legislativos/1999/dlg-23-1999-lei23_1999_31776.md",
+   "titulo": "Decreto Legislativo nº 23, de 1999",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei23_1999_31776.pdf",
+   "texto_de": "PA/decretos-legislativos/1999/dlg-24-1999-lei24_1999_27854.md",
+   "titulo_do_texto": "Decreto Legislativo nº 24, de 1999",
+   "epigrafe": "DECRETO LEGISLATIVO Nº 24, DE 03 DE AGOSTO DE 1999."
+  },
+  {
+   "caminho": "PA/decretos-legislativos/2021/dlg-83-2021-lei83_2021_42663.md",
+   "titulo": "Decreto Legislativo nº 83, de 2021",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei83_2021_42663.pdf",
+   "texto_de": "PA/decretos-legislativos/2021/dlg-81-2021-lei81_2021_19854.md",
+   "titulo_do_texto": "Decreto Legislativo nº 81, de 2021",
+   "epigrafe": "DECRETO LEGISLATIVO Nº 81, DE 07 DE DEZEMBRO DE 2021."
+  },
+  {
+   "caminho": "PA/decretos-legislativos/2024/dlg-22-2024-lei22_2024_53793.md",
+   "titulo": "Decreto Legislativo nº 22, de 2024",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei22_2024_53793.pdf",
+   "texto_de": "PA/decretos-legislativos/2024/dlg-13-2024-lei13_2024_71324.md",
+   "titulo_do_texto": "Decreto Legislativo nº 13, de 2024",
+   "epigrafe": "DECRETO LEGISLATIVO Nº 13, DE 21 DE MAIO DE 2024."
+  },
+  {
+   "caminho": "PA/decretos-legislativos/2026/dlg-23-2026-lei_20260609120625_eee66d27.md",
+   "titulo": "Decreto Legislativo nº 23, de 2026",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei_20260609120625_eee66d27.pdf",
+   "texto_de": "PA/decretos-legislativos/2026/dlg-22-2026-lei_20260609120542_8f6e296b.md",
+   "titulo_do_texto": "Decreto Legislativo nº 22, de 2026",
+   "epigrafe": "DECRETO LEGISLATIVO Nº 22, DE 12 DE MAIO DE 2026."
+  },
+  {
+   "caminho": "PA/decretos-legislativos/2026/dlg-33-2026-lei_20260805131614_ef2f3c8a.md",
+   "titulo": "Decreto Legislativo nº 33, de 2026",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei_20260805131614_ef2f3c8a.pdf",
+   "texto_de": "PA/decretos-legislativos/2026/dlg-29-2026-lei_20260805131329_e870c041.md",
+   "titulo_do_texto": "Decreto Legislativo nº 29, de 2026",
+   "epigrafe": "DECRETO LEGISLATIVO Nº 29, DE 02 DE JUNHO DE 2026."
+  },
+  {
+   "caminho": "PA/decretos/1992/dec-1082-1992-lei1082_1992_94253.md",
+   "titulo": "Decreto nº 1082, de 1992",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei1082_1992_94253.pdf",
+   "texto_de": "PA/decretos/1992/dec-601-1992-lei601_1992_58431.md",
+   "titulo_do_texto": "Decreto nº 601, de 1992",
+   "epigrafe": "DECRETO N.º 601, DE 07 DE JANEIRO DE 1992."
+  },
+  {
+   "caminho": "PA/decretos/2017/dec-1775-2017-lei1775_2017_87743.md",
+   "titulo": "Decreto nº 1775, de 2017",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei1775_2017_87743.pdf",
+   "texto_de": "PA/decretos/2017/dec-1895-2017-lei1895_2017_65624.md",
+   "titulo_do_texto": "Decreto nº 1895, de 2017",
+   "epigrafe": "DECRETO Nº 1895, DE 13 DE NOVEMBRO DE 2017 Abre no Orçamento Fiscal e "
+  },
+  {
+   "caminho": "PA/decretos/2017/dec-1914-2017-lei1914_2017_55933.md",
+   "titulo": "Decreto nº 1914, de 2017",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei1914_2017_55933.pdf",
+   "texto_de": "PA/decretos/2017/dec-1913-2017-lei1913_2017_79384.md",
+   "titulo_do_texto": "Decreto nº 1913, de 2017",
+   "epigrafe": "DECRETO Nº 1913, DE 20 DE NOVEMBRO DE 2017"
+  },
+  {
+   "caminho": "PA/decretos/2018/dec-2015-2018-lei2015_2018_88484.md",
+   "titulo": "Decreto nº 2015, de 2018",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei2015_2018_88484.pdf",
+   "texto_de": "PA/decretos/2018/dec-2018-2018-lei2018_2018_28255.md",
+   "titulo_do_texto": "Decreto nº 2018, de 2018",
+   "epigrafe": "DECRETO Nº 2018, DE 26 DE MARÇO DE 2018"
+  },
+  {
+   "caminho": "PA/decretos/2018/dec-2262-2018-lei2262_2018_53363.md",
+   "titulo": "Decreto nº 2262, de 2018",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei2262_2018_53363.pdf",
+   "texto_de": "PA/decretos/2018/dec-2264-2018-lei2264_2018_39628.md",
+   "titulo_do_texto": "Decreto nº 2264, de 2018",
+   "epigrafe": "DECRETO Nº 2264, DE 5 DE DEZEMBRO DE 2018"
+  },
+  {
+   "caminho": "PA/decretos/2021/dec-1613-2021-lei1613_2021_62647.md",
+   "titulo": "Decreto nº 1613, de 2021",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei1613_2021_62647.pdf",
+   "texto_de": "PA/decretos/2021/dec-1611-2021-lei1611_2021_81463.md",
+   "titulo_do_texto": "Decreto nº 1611, de 2021",
+   "epigrafe": "DECRETO Nº 1.611, DE 31 DE MAIO DE 2021."
+  },
+  {
+   "caminho": "PA/decretos/2022/dec-2699-2022-lei2699_2022_54564.md",
+   "titulo": "Decreto nº 2699, de 2022",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei2699_2022_54564.pdf",
+   "texto_de": "PA/decretos/2022/dec-2696-2022-lei2696_2022_76198.md",
+   "titulo_do_texto": "Decreto nº 2696, de 2022",
+   "epigrafe": "DECRETO Nº 2.696, DE 19 DE OUTUBRO DE 2022."
+  },
+  {
+   "caminho": "PA/decretos/2022/dec-2830-2022-lei2830_2022_59534.md",
+   "titulo": "Decreto nº 2830, de 2022",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei2830_2022_59534.pdf",
+   "texto_de": "PA/decretos/2022/dec-2820-2022-lei2820_2022_32449.md",
+   "titulo_do_texto": "Decreto nº 2820, de 2022",
+   "epigrafe": "DECRETO Nº 2.820, DE 16 DE DEZEMBRO DE 2022."
+  },
+  {
+   "caminho": "PA/decretos/2023/dec-3621-2023-lei3621_2023_88934.md",
+   "titulo": "Decreto nº 3621, de 2023",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei3621_2023_88934.pdf",
+   "texto_de": "PA/decretos/2023/dec-3021-2023-lei3021_2023_19217.md",
+   "titulo_do_texto": "Decreto nº 3021, de 2023",
+   "epigrafe": "DECRETO Nº 3.021, DE 17 DE ABRIL DE 2023."
+  },
+  {
+   "caminho": "PA/decretos/2024/dec-3677-2024-lei3677_2024_65569.md",
+   "titulo": "Decreto nº 3677, de 2024",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei3677_2024_65569.pdf",
+   "texto_de": "PA/decretos/2024/dec-3676-2024-lei3676_2024_59695.md",
+   "titulo_do_texto": "Decreto nº 3676, de 2024",
+   "epigrafe": "DECRETO Nº 3.676, DE 29 DE JANEIRO DE 2024."
+  },
+  {
+   "caminho": "PA/decretos/2024/dec-3888-2024-lei3888_2024_77628.md",
+   "titulo": "Decreto nº 3888, de 2024",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei3888_2024_77628.pdf",
+   "texto_de": "PA/decretos/2024/dec-3898-2024-lei3898_2024_98596.md",
+   "titulo_do_texto": "Decreto nº 3898, de 2024",
+   "epigrafe": "DECRETO Nº 3.898, DE 6 DE MAIO DE 2024."
+  },
+  {
+   "caminho": "PA/decretos/2024/dec-4048-2024-lei4048_2024_76861.md",
+   "titulo": "Decreto nº 4048, de 2024",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei4048_2024_76861.pdf",
+   "texto_de": "PA/decretos/2025/dec-5048-2025-lei5048_2025_54433.md",
+   "titulo_do_texto": "Decreto nº 5048, de 2025",
+   "epigrafe": "DECRETO Nº 5.048, DE 19 DE NOVEMBRO DE 2025."
+  },
+  {
+   "caminho": "PA/decretos/2025/dec-4577-2025-lei4577_2025_98538.md",
+   "titulo": "Decreto nº 4577, de 2025",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei4577_2025_98538.pdf",
+   "texto_de": "PA/decretos/2025/dec-4578-2025-lei4578_2025_51161.md",
+   "titulo_do_texto": "Decreto nº 4578, de 2025",
+   "epigrafe": "DECRETO Nº 4.578, DE 07 DE ABRIL DE 2025."
+  },
+  {
+   "caminho": "PA/decretos/2025/dec-5012-2025-lei5012_2025_71517.md",
+   "titulo": "Decreto nº 5012, de 2025",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei5012_2025_71517.pdf",
+   "texto_de": "PA/decretos/2025/dec-4512-2025-lei4512_2025_35974.md",
+   "titulo_do_texto": "Decreto nº 4512, de 2025",
+   "epigrafe": "DECRETO Nº 4.512, DE 07 DE MARÇO DE 2025."
+  },
+  {
+   "caminho": "PA/decretos/2026/dec-5290-2026-lei5290_2026_26846.md",
+   "titulo": "Decreto nº 5290, de 2026",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei5290_2026_26846.pdf",
+   "texto_de": "PA/decretos/2026/dec-5289-2026-lei5289_2026_93153.md",
+   "titulo_do_texto": "Decreto nº 5289, de 2026",
+   "epigrafe": "DECRETO Nº 5.289, DE 27 DE MARÇO DE 2026."
+  },
+  {
+   "caminho": "PA/decretos/2026/dec-5336-2026-lei_20260521130739_99aa2715.md",
+   "titulo": "Decreto nº 5336, de 2026",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei_20260521130739_99aa2715.pdf",
+   "texto_de": "PA/decretos/2026/dec-5335-2026-lei_20260521130739_99aa2715.md",
+   "titulo_do_texto": "Decreto nº 5335, de 2026",
+   "epigrafe": "DECRETO Nº 5.335, DE 15 DE ABRIL DE 2026."
+  },
+  {
+   "caminho": "PA/decretos/2026/dec-5351-2026-lei_20260521141654_a019a8c2.md",
+   "titulo": "Decreto nº 5351, de 2026",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei_20260521141654_a019a8c2.pdf",
+   "texto_de": "PA/decretos/2026/dec-5251-2026-lei5251_2026_31435.md",
+   "titulo_do_texto": "Decreto nº 5251, de 2026",
+   "epigrafe": "DECRETO Nº 5.251, DE 10 DE MARÇO DE 2026."
+  },
+  {
+   "caminho": "PA/decretos/2026/dec-5658-2026-lei_20260921125821_953e70a9.md",
+   "titulo": "Decreto nº 5658, de 2026",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei_20260921125821_953e70a9.pdf",
+   "texto_de": "PA/decretos/2026/dec-5657-2026-lei_20260921125821_953e70a9.md",
+   "titulo_do_texto": "Decreto nº 5657, de 2026",
+   "epigrafe": "DECRETO Nº 5.657, DE 16 DE SETEMBRO DE 2026."
+  },
+  {
+   "caminho": "PA/leis-complementares/2014/lc-90-2014-lei90_2014_74196.md",
+   "titulo": "Lei Complementar nº 90, de 2014",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei90_2014_74196.pdf",
+   "texto_de": "PA/leis-complementares/2014/lc-93-2014-lei93_2014_18645.md",
+   "titulo_do_texto": "Lei Complementar nº 93, de 2014",
+   "epigrafe": "LEI COMPLEMENTAR Nº 093, DE 15 DE JANEIRO DE 2014."
+  },
+  {
+   "caminho": "PA/leis-ordinarias/1952/lei-791-1952-lei791_1952_24126.md",
+   "titulo": "Lei Ordinária nº 791, de 1952",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei791_1952_24126.pdf",
+   "texto_de": "PA/leis-ordinarias/1952/lei-491-1952-lei491_1952_32567.md",
+   "titulo_do_texto": "Lei Ordinária nº 491, de 1952",
+   "epigrafe": "LEI N° 491, DE 12 DE JULHO DE 1952 Autoriza o Poder Executivo a abrir "
+  },
+  {
+   "caminho": "PA/leis-ordinarias/1955/lei-986-1955-lei986_1955_31152.md",
+   "titulo": "Lei Ordinária nº 986, de 1955",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei986_1955_31152.pdf",
+   "texto_de": "PA/leis-ordinarias/1955/lei-985-1955-lei985_1955_72574.md",
+   "titulo_do_texto": "Lei Ordinária nº 985, de 1955",
+   "epigrafe": "LEI N. 985, DE 27 DE JANEIRO DE 1955"
+  },
+  {
+   "caminho": "PA/leis-ordinarias/1956/lei-1274-1956-lei1274_1956_18576.md",
+   "titulo": "Lei Ordinária nº 1274, de 1956",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei1274_1956_18576.pdf",
+   "texto_de": "PA/leis-ordinarias/1956/lei-1275-1956-lei1275_1956_74682.md",
+   "titulo_do_texto": "Lei Ordinária nº 1275, de 1956",
+   "epigrafe": "LEI N° 1.275, DE 24 DE FEVEREIRO DE 1956 Autoriza a abertura do crédit"
+  },
+  {
+   "caminho": "PA/leis-ordinarias/1956/lei-1297-1956-lei1297_1956_93129.md",
+   "titulo": "Lei Ordinária nº 1297, de 1956",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei1297_1956_93129.pdf",
+   "texto_de": "PA/leis-ordinarias/1956/lei-1296-1956-lei1296_1956_58812.md",
+   "titulo_do_texto": "Lei Ordinária nº 1296, de 1956",
+   "epigrafe": "LEI N° 1.296, DE 16 DE MARÇO DE 1956. Abre o crédito especial de cem m"
+  },
+  {
+   "caminho": "PA/leis-ordinarias/1956/lei-1325-1956-lei1325_1956_51616.md",
+   "titulo": "Lei Ordinária nº 1325, de 1956",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei1325_1956_51616.pdf",
+   "texto_de": "PA/leis-ordinarias/1956/lei-1324-1956-lei1324_1956_27384.md",
+   "titulo_do_texto": "Lei Ordinária nº 1324, de 1956",
+   "epigrafe": "LEI N° 1.324, DE 25 DE ABRIL DE 1956. Autoriza o Poder Executivo a cri"
+  },
+  {
+   "caminho": "PA/leis-ordinarias/1959/lei-1810-1959-lei1809_1959_71124.md",
+   "titulo": "Lei Ordinária nº 1810, de 1959",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei1809_1959_71124.pdf",
+   "texto_de": "PA/leis-ordinarias/1959/lei-1809-1959-lei1809_1959_58361.md",
+   "titulo_do_texto": "Lei Ordinária nº 1809, de 1959",
+   "epigrafe": "LEI N° 1.809, DE 23 DE NOVEMBRO DE 1959."
+  },
+  {
+   "caminho": "PA/leis-ordinarias/1962/lei-2491-1962-lei2491_1962_49299.md",
+   "titulo": "Lei Ordinária nº 2491, de 1962",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei2491_1962_49299.pdf",
+   "texto_de": "PA/leis-ordinarias/1962/lei-2490-1962-lei2490_1962_45792.md",
+   "titulo_do_texto": "Lei Ordinária nº 2490, de 1962",
+   "epigrafe": "LEI N° 2.490, DE 12 DE JANEIRO DE 1962 Abre crédito especial de Cr$ 11"
+  },
+  {
+   "caminho": "PA/leis-ordinarias/1966/lei-3706-1966-lei3706_1966_13637.md",
+   "titulo": "Lei Ordinária nº 3706, de 1966",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei3706_1966_13637.pdf",
+   "texto_de": "PA/leis-ordinarias/1966/lei-3705-1966-lei3705_1966_26517.md",
+   "titulo_do_texto": "Lei Ordinária nº 3705, de 1966",
+   "epigrafe": "LEI N° 3.705, DE 21 DE SETEMBRO DE 1966 Autoriza o Poder Executivo a a"
+  },
+  {
+   "caminho": "PA/leis-ordinarias/1966/lei-3770-1966-lei3770_1966_97131.md",
+   "titulo": "Lei Ordinária nº 3770, de 1966",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei3770_1966_97131.pdf",
+   "texto_de": "PA/leis-ordinarias/1966/lei-3769-1966-lei3769_1966_56415.md",
+   "titulo_do_texto": "Lei Ordinária nº 3769, de 1966",
+   "epigrafe": "LEI N° 3.769, DE 12 DE DEZEMBRO DE 1966 Autoriza o Poder Executivo a a"
+  },
+  {
+   "caminho": "PA/leis-ordinarias/1994/lei-5810-1994-lei5809_1994_39869.md",
+   "titulo": "Lei Ordinária nº 5810, de 1994",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei5809_1994_39869.pdf",
+   "texto_de": "PA/leis-ordinarias/1994/lei-5809-1994-lei5809_1994_39869.md",
+   "titulo_do_texto": "Lei Ordinária nº 5809, de 1994",
+   "epigrafe": "LEI N. 5.809, DE 17 DE JANEIRO DE 1994."
+  },
+  {
+   "caminho": "PA/leis-ordinarias/2006/lei-6886-2006-lei6886_2006_45941.md",
+   "titulo": "Lei Ordinária nº 6886, de 2006",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei6886_2006_45941.pdf",
+   "texto_de": "PA/leis-ordinarias/2006/lei-6896-2006-lei6896_2006_24191.md",
+   "titulo_do_texto": "Lei Ordinária nº 6896, de 2006",
+   "epigrafe": "LEI N° 6.896, DE 03 DE AGOSTO DE 2006."
+  },
+  {
+   "caminho": "PA/leis-ordinarias/2019/lei-8893-2019-lei8893_2019_68972.md",
+   "titulo": "Lei Ordinária nº 8893, de 2019",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei8893_2019_68972.pdf",
+   "texto_de": "PA/leis-ordinarias/2019/lei-8892-2019-lei8892_2019_37145.md",
+   "titulo_do_texto": "Lei Ordinária nº 8892, de 2019",
+   "epigrafe": "LEI N° 8.892. DE 11 DE SETEMBRO DE 2019"
+  },
+  {
+   "caminho": "PA/leis-ordinarias/2021/lei-9173-2021-lei9173_2021_48965.md",
+   "titulo": "Lei Ordinária nº 9173, de 2021",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei9173_2021_48965.pdf",
+   "texto_de": "PA/leis-ordinarias/2021/lei-9172-2021-lei9172_2021_98813.md",
+   "titulo_do_texto": "Lei Ordinária nº 9172, de 2021",
+   "epigrafe": "LEI Nº 9.172, DE 13 DE JANEIRO DE 2021."
+  },
+  {
+   "caminho": "PA/leis-ordinarias/2022/lei-9548-2022-lei9548_2022_33712.md",
+   "titulo": "Lei Ordinária nº 9548, de 2022",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei9548_2022_33712.pdf",
+   "texto_de": "PA/leis-ordinarias/2022/lei-9549-2022-lei9549_2022_62118.md",
+   "titulo_do_texto": "Lei Ordinária nº 9549, de 2022",
+   "epigrafe": "LEI N° 9.549, DE 28 DE ABRIL DE 2022."
+  },
+  {
+   "caminho": "PA/leis-ordinarias/2025/lei-10850-2025-lei10850_2025_57791.md",
+   "titulo": "Lei Ordinária nº 10850, de 2025",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei10850_2025_57791.pdf",
+   "texto_de": "PA/leis-ordinarias/2025/lei-11287-2025-lei11287_2025_58572.md",
+   "titulo_do_texto": "Lei Ordinária nº 11287, de 2025",
+   "epigrafe": "LEI Nº 11.287, DE 16 DE DEZEMBRO DE 2025."
+  },
+  {
+   "caminho": "PA/leis-ordinarias/2025/lei-11122-2025-lei11122_2025_22348.md",
+   "titulo": "Lei Ordinária nº 11122, de 2025",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei11122_2025_22348.pdf",
+   "texto_de": "PA/leis-ordinarias/2025/lei-11121-2025-lei11121_2025_51458.md",
+   "titulo_do_texto": "Lei Ordinária nº 11121, de 2025",
+   "epigrafe": "LEI Nº 11.121, DE 1º DE SETEMBRO DE 2025."
+  },
+  {
+   "caminho": "PA/leis-ordinarias/2026/lei-11298-2026-lei11298_2026_27693.md",
+   "titulo": "Lei Ordinária nº 11298, de 2026",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei11298_2026_27693.pdf",
+   "texto_de": "PA/leis-ordinarias/2026/lei-11296-2026-lei11296_2026_64945.md",
+   "titulo_do_texto": "Lei Ordinária nº 11296, de 2026",
+   "epigrafe": "LEI Nº 11.296, DE 5 DE JANEIRO DE 2026."
+  },
+  {
+   "caminho": "PA/leis-ordinarias/2026/lei-11532-2026-lei_20260623113237_ae82b282.md",
+   "titulo": "Lei Ordinária nº 11532, de 2026",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei_20260623113237_ae82b282.pdf",
+   "texto_de": "PA/leis-ordinarias/2026/lei-11531-2026-lei_20260623113155_1619de22.md",
+   "titulo_do_texto": "Lei Ordinária nº 11531, de 2026",
+   "epigrafe": "LEI Nº 11.531, DE 15 DE JUNHO DE 2026."
+  },
+  {
+   "caminho": "PA/leis-ordinarias/2026/lei-11632-2026-lei_20260722085430_99cf76a8.md",
+   "titulo": "Lei Ordinária nº 11632, de 2026",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei_20260722085430_99cf76a8.pdf",
+   "texto_de": "PA/leis-ordinarias/2026/lei-11636-2026-lei_20260722085730_33553882.md",
+   "titulo_do_texto": "Lei Ordinária nº 11636, de 2026",
+   "epigrafe": "LEI Nº 11.636, DE 1º DE JULHO DE 2026."
+  },
+  {
+   "caminho": "PA/leis-ordinarias/2026/lei-11663-2026-lei_20260901101839_0a41c333.md",
+   "titulo": "Lei Ordinária nº 11663, de 2026",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei_20260901101839_0a41c333.pdf",
+   "texto_de": "PA/leis-complementares/2026/lc-209-2026-lei_20260901102155_23382170.md",
+   "titulo_do_texto": "Lei Complementar nº 209, de 2026",
+   "epigrafe": "LEI COMPLEMENTAR Nº 209, DE 20 DE JULHO DE 2026."
+  },
+  {
+   "caminho": "PA/resolucoes/1961/res-05-1961-lei05_1961_57786.md",
+   "titulo": "Resolução nº 05, de 1961",
+   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei05_1961_57786.pdf",
+   "texto_de": "PA/resolucoes/1961/res-06-1961-lei06_1961_34621.md",
+   "titulo_do_texto": "Resolução nº 06, de 1961",
+   "epigrafe": "RESOLUÇÃO N. 6"
+  },
+  {
+   "caminho": "PB/resolucoes/2003/resolucao-838-2003-id15518.md",
+   "titulo": "Resolução nº 838, de 10 de dezembro de 2003",
+   "fonte": "https://sapl.al.pb.leg.br/norma/15518",
+   "texto_de": "PB/resolucoes/2003/resolucao-845-2003-id15517.md",
+   "titulo_do_texto": "Resolução nº 845, de 10 de dezembro de 2003",
+   "epigrafe": "RESOLUÇÃO N° 845 /03"
+  },
+  {
+   "caminho": "PE/decretos/2023/dec-55636-2023-id74724.md",
+   "titulo": "Decreto do Executivo n° 55.636",
+   "fonte": "https://legis.alepe.pe.gov.br/texto.aspx?id=74724&tipo=TEXTOORIGINAL",
+   "texto_de": "PE/decretos/2023/dec-55363-2023-id74238.md",
+   "titulo_do_texto": "Decreto do Executivo n° 55.363",
+   "epigrafe": "DECRETO Nº 55.363, DE 20 DE SETEMBRO DE 2023."
+  },
+  {
+   "caminho": "PE/decretos/2024/dec-57255-2024-id80034.md",
+   "titulo": "Decreto do Executivo n° 57.255",
+   "fonte": "https://legis.alepe.pe.gov.br/texto.aspx?id=80034&tipo=TEXTOORIGINAL",
+   "texto_de": "PE/decretos/2024/dec-56255-2024-id76821.md",
+   "titulo_do_texto": "Decreto do Executivo n° 56.255",
+   "epigrafe": "DECRETO Nº 56.255, DE 13 DE MARÇO DE 2024."
+  },
+  {
+   "caminho": "PE/decretos/2025/dec-59545-2025-id84893.md",
+   "titulo": "Decreto do Executivo n° 59.545",
+   "fonte": "https://legis.alepe.pe.gov.br/texto.aspx?id=84893&tipo=TEXTOORIGINAL",
+   "texto_de": "PE/decretos/2025/dec-59546-2025-id84894.md",
+   "titulo_do_texto": "Decreto do Executivo n° 59.546",
+   "epigrafe": "DECRETO Nº 59.546, DE 7 DE OUTUBRO DE 2025."
+  },
+  {
+   "caminho": "PE/decretos/2026/dec-60465-2026-id88240.md",
+   "titulo": "Decreto do Executivo n° 60.465",
+   "fonte": "https://legis.alepe.pe.gov.br/texto.aspx?id=88240&tipo=TEXTOORIGINAL",
+   "texto_de": "PE/decretos/2026/dec-60645-2026-id88528.md",
+   "titulo_do_texto": "Decreto do Executivo n° 60.645",
+   "epigrafe": "DECRETO Nº 60.645, DE 14 DE MAIO DE 2026."
+  },
+  {
+   "caminho": "PE/decretos/2026/dec-60598-2026-id88459.md",
+   "titulo": "Decreto do Executivo n° 60.598",
+   "fonte": "https://legis.alepe.pe.gov.br/texto.aspx?id=88459&tipo=TEXTOORIGINAL",
+   "texto_de": "PE/decretos/2025/dec-59598-2025-id85032.md",
+   "titulo_do_texto": "Decreto do Executivo n° 59.598",
+   "epigrafe": "DECRETO Nº 59.598, DE 14 DE OUTUBRO DE 2025."
+  },
+  {
+   "caminho": "PE/decretos/2026/dec-60648-2026-id88536.md",
+   "titulo": "Decreto do Executivo n° 60.648",
+   "fonte": "https://legis.alepe.pe.gov.br/texto.aspx?id=88536&tipo=TEXTOORIGINAL",
+   "texto_de": "PE/decretos/2026/dec-60548-2026-id88382.md",
+   "titulo_do_texto": "Decreto do Executivo n° 60.548",
+   "epigrafe": "DECRETO Nº 60.548, DE 4 DE MAIO DE 2026."
+  },
+  {
+   "caminho": "PE/decretos/2026/dec-60749-2026-id88651.md",
+   "titulo": "Decreto do Executivo n° 60.749",
+   "fonte": "https://legis.alepe.pe.gov.br/texto.aspx?id=88651&tipo=TEXTOORIGINAL",
+   "texto_de": "PE/decretos/2026/dec-60746-2026-id88648.md",
+   "titulo_do_texto": "Decreto do Executivo n° 60.746",
+   "epigrafe": "DECRETO Nº 60.746, DE 27 DE MAIO DE 2026."
+  },
+  {
+   "caminho": "PE/decretos/2026/dec-60979-2026-id89053.md",
+   "titulo": "Decreto do Executivo n° 60.979",
+   "fonte": "https://legis.alepe.pe.gov.br/texto.aspx?id=89053&tipo=TEXTOORIGINAL",
+   "texto_de": "PE/decretos/2026/dec-60978-2026-id89051.md",
+   "titulo_do_texto": "Decreto do Executivo n° 60.978",
+   "epigrafe": "DECRETO Nº 60.978, DE 1º DE JULHO DE 2026."
+  },
+  {
+   "caminho": "PE/leis-ordinarias/2008/lei-13588-2008-id3167.md",
+   "titulo": "Lei Ordinária n° 13.588",
+   "fonte": "https://legis.alepe.pe.gov.br/texto.aspx?id=3167&tipo=TEXTOORIGINAL",
+   "texto_de": "PE/leis-ordinarias/1991/lei-10588-1991-id9400.md",
+   "titulo_do_texto": "Lei Ordinária n° 10.588",
+   "epigrafe": "LEI Nº. 10.588, DE 6 DE JUNHO DE 1991."
+  },
+  {
+   "caminho": "PI/decretos-legislativos/2019/decreto-legislativo-533-2019-id4504.md",
+   "titulo": "Decreto Legislativo nº 533, de 11 de setembro de 2019",
+   "fonte": "https://sapl.al.pi.leg.br/norma/4504",
+   "texto_de": "PI/decretos-legislativos/2019/decreto-legislativo-521-2019-id4490.md",
+   "titulo_do_texto": "Decreto Legislativo nº 521, de 04 de junho de 2019",
+   "epigrafe": "DECRETO LEGISLATIVO N° 521 DE 04 DE JUNHO DE 2019 Dispõe sobre a conce"
+  },
+  {
+   "caminho": "PI/decretos/2004/decreto-11435-2004-id4009.md",
+   "titulo": "Decreto nº 11.435, de 15 de julho de 2004",
+   "fonte": "https://sapl.al.pi.leg.br/norma/4009",
+   "texto_de": "PI/decretos/2004/decreto-11414-2004-id4007.md",
+   "titulo_do_texto": "Decreto nº 11.414, de 11 de junho de 2004",
+   "epigrafe": "Decreto N◙11.414 de 11/06/2004"
+  },
+  {
+   "caminho": "PI/emendas-constitucionais/2021/emenda-constitucional-58-2021-id5006.md",
+   "titulo": "Emenda Constitucional nº 58, de 22 de junho de 2021",
+   "fonte": "https://sapl.al.pi.leg.br/norma/5006",
+   "texto_de": "PI/leis-ordinarias/2021/lei-7521-2021-id4895.md",
+   "titulo_do_texto": "Lei nº 7.521, de 30 de junho de 2021",
+   "epigrafe": "LEI Nº 7.521, DE 30 DE JUNHO DE 2021"
+  },
+  {
+   "caminho": "PI/leis-complementares/2005/lei-complementar-48-2005-id83.md",
+   "titulo": "Lei Complementar nº 48, de 13 de julho de 2005",
+   "fonte": "https://sapl.al.pi.leg.br/norma/83",
+   "texto_de": "PI/leis-complementares/2005/lei-complementar-47-2005-id82.md",
+   "titulo_do_texto": "Lei Complementar nº 47, de 30 de junho de 2005",
+   "epigrafe": "LEI COMPLEMENTAR Nº 047, DE 30 DE JUNHO DE 2005."
+  },
+  {
+   "caminho": "PI/leis-ordinarias/1977/lei-3488-1977-id2713.md",
+   "titulo": "Lei nº 3.488, de 31 de maio de 1977",
+   "fonte": "https://sapl.al.pi.leg.br/norma/2713",
+   "texto_de": "PI/leis-ordinarias/1977/lei-3487-1977-id2712.md",
+   "titulo_do_texto": "Lei nº 3.487, de 31 de maio de 1977",
+   "epigrafe": "Lei N° 3.487 de 31 de Mais de 1977. Reconhece de utilidade publica a e"
+  },
+  {
+   "caminho": "PI/leis-ordinarias/1978/lei-3588-1978-id3242.md",
+   "titulo": "Lei nº 3.588, de 12 de junho de 1978",
+   "fonte": "https://sapl.al.pi.leg.br/norma/3242",
+   "texto_de": "PI/leis-ordinarias/1978/lei-3580-1978-id3219.md",
+   "titulo_do_texto": "Lei nº 3.580, de 23 de maio de 1978",
+   "epigrafe": "Lei N: 3.580 de 23 de Mais de 1978 Autoriza abertura de crédito especi"
+  },
+  {
+   "caminho": "PI/leis-ordinarias/1981/lei-3822-1981-id3045.md",
+   "titulo": "Lei nº 3.822, de 30 de novembro de 1981",
+   "fonte": "https://sapl.al.pi.leg.br/norma/3045",
+   "texto_de": "PI/leis-ordinarias/1981/lei-3825-1981-id3051.md",
+   "titulo_do_texto": "Lei nº 3.825, de 30 de novembro de 1981",
+   "epigrafe": "LEI N° 3.825 DE 30 DE OvembrODE 19.8). Dá denominação de Martiniano Bo"
+  },
+  {
+   "caminho": "PI/leis-ordinarias/1989/lei-4285-1989-id2424.md",
+   "titulo": "Lei nº 4.285, de 26 de junho de 1989",
+   "fonte": "https://sapl.al.pi.leg.br/norma/2424",
+   "texto_de": "PI/leis-ordinarias/1989/lei-4284-1989-id2420.md",
+   "titulo_do_texto": "Lei nº 4.284, de 26 de junho de 1989",
+   "epigrafe": "LEI N° 4 284 DE 26 DE JUNHO DE 1989"
+  },
+  {
+   "caminho": "PI/leis-ordinarias/1989/lei-4321-1989-id2545.md",
+   "titulo": "Lei nº 4.321, de 30 de novembro de 1989",
+   "fonte": "https://sapl.al.pi.leg.br/norma/2545",
+   "texto_de": "PI/leis-ordinarias/1989/lei-4322-1989-id2548.md",
+   "titulo_do_texto": "Lei nº 4.322, de 30 de novembro de 1989",
+   "epigrafe": "LEI N° 4 322 DE 30 DE NOVEMBRO DE 1989 Dispõe sobre a extinção da Asse"
+  },
+  {
+   "caminho": "PI/leis-ordinarias/1992/lei-4539-1992-id2447.md",
+   "titulo": "Lei nº 4.539, de 22 de dezembro de 1992",
+   "fonte": "https://sapl.al.pi.leg.br/norma/2447",
+   "texto_de": "PI/leis-ordinarias/1992/lei-4540-1992-id2452.md",
+   "titulo_do_texto": "Lei nº 4.540, de 28 de dezembro de 1992",
+   "epigrafe": "LEI N° 4.540 DE 28 DEdezembro DE 1992"
+  },
+  {
+   "caminho": "PI/leis-ordinarias/2022/lei-7732-2022-id5152.md",
+   "titulo": "Lei nº 7.732, de 10 de março de 2022",
+   "fonte": "https://sapl.al.pi.leg.br/norma/5152",
+   "texto_de": "PI/leis-ordinarias/2022/lei-7730-2022-id5150.md",
+   "titulo_do_texto": "Lei nº 7.730, de 08 de março de 2022",
+   "epigrafe": "LEI Nº 7.730, DE 08 DE MARÇO DE 2022"
+  },
+  {
+   "caminho": "PI/leis-ordinarias/2025/lei-8823-2025-id6805.md",
+   "titulo": "Lei nº 8.823, de 25 de setembro de 2025",
+   "fonte": "https://sapl.al.pi.leg.br/norma/6805",
+   "texto_de": "PI/leis-ordinarias/2025/lei-8819-2025-id6804.md",
+   "titulo_do_texto": "Lei nº 8.819, de 23 de setembro de 2025",
+   "epigrafe": "LEI Nº 8819, DE 23 DE SETEMBRO DE 2025"
+  },
+  {
+   "caminho": "RO/decretos-legislativos/1984/decreto-legislativo-3-1984-id3906.md",
+   "titulo": "Decreto Legislativo nº 3, de ",
+   "fonte": "https://sapl.al.ro.leg.br/norma/3906",
+   "texto_de": "RO/decretos-legislativos/1983/decreto-legislativo-1-1983-id3904.md",
+   "titulo_do_texto": "Decreto Legislativo nº 1, de 30 de novembro de 1983",
+   "epigrafe": "DECRETO LEGISLATIVO N° 001, DE 30 DE NOVEMBRO DE 1983."
+  },
+  {
+   "caminho": "RO/decretos-legislativos/1989/decreto-legislativo-5-1989-id4051.md",
+   "titulo": "Decreto Legislativo nº 5, de ",
+   "fonte": "https://sapl.al.ro.leg.br/norma/4051",
+   "texto_de": "RO/decretos-legislativos/1989/decreto-legislativo-52-1989-id4050.md",
+   "titulo_do_texto": "Decreto Legislativo nº 52, de ",
+   "epigrafe": "DECRETO LEGISLATIVO N° 052, DE 29 DE NOVEMBRO DE 1989."
+  },
+  {
+   "caminho": "RO/decretos-legislativos/2004/decreto-legislativo-207-2004-id4609.md",
+   "titulo": "Decreto Legislativo nº 207, de 30 de dezembro de 2004",
+   "fonte": "https://sapl.al.ro.leg.br/norma/4609",
+   "texto_de": "RO/decretos-legislativos/2004/decreto-legislativo-204-2004-id4606.md",
+   "titulo_do_texto": "Decreto Legislativo nº 204, de 30 de dezembro de 2004",
+   "epigrafe": "DECRETO LEGISLATIVO N° 204, DE 30 DE DEZEMBRO DE 2004."
+  },
+  {
+   "caminho": "RO/decretos-legislativos/2012/decreto-legislativo-420-2012-id5627.md",
+   "titulo": "Decreto Legislativo nº 420, de 01 de março de 2012",
+   "fonte": "https://sapl.al.ro.leg.br/norma/5627",
+   "texto_de": "RO/decretos-legislativos/2012/decreto-legislativo-421-2012-id5628.md",
+   "titulo_do_texto": "Decreto Legislativo nº 421, de 01 de março de 2012",
+   "epigrafe": "DECRETO LEGISLATIVO N° 421, DE 1° DE MARÇO DE 2012. Concede Título Hon"
+  },
+  {
+   "caminho": "RO/decretos-legislativos/2023/decreto-legislativo-2176-2023-id11400.md",
+   "titulo": "Decreto Legislativo nº 2.176, de 17 de maio de 2023",
+   "fonte": "https://sapl.al.ro.leg.br/norma/11400",
+   "texto_de": "RO/decretos-legislativos/2023/decreto-legislativo-2178-2023-id11402.md",
+   "titulo_do_texto": "Decreto Legislativo nº 2.178, de 17 de maio de 2023",
+   "epigrafe": "DECRETO LEGISLATIVO N° 2.178, DE 17 DE MAIO DE 2023. Concede a Medalha"
+  },
+  {
+   "caminho": "RO/decretos-legislativos/2023/decreto-legislativo-2474-2023-id11858.md",
+   "titulo": "Decreto Legislativo nº 2.474, de 13 de dezembro de 2023",
+   "fonte": "https://sapl.al.ro.leg.br/norma/11858",
+   "texto_de": "RO/decretos-legislativos/2023/decreto-legislativo-2475-2023-id11859.md",
+   "titulo_do_texto": "Decreto Legislativo nº 2.475, de 13 de dezembro de 2023",
+   "epigrafe": "DECRETO LEGISLATIVO N° 2.475, DE 13 DE DEZEMBRO DE 2023. Concede o Tít"
+  },
+  {
+   "caminho": "RO/decretos-legislativos/2025/decreto-legislativo-2872-2025-id12878.md",
+   "titulo": "Decreto Legislativo nº 2.872, de 30 de junho de 2025",
+   "fonte": "https://sapl.al.ro.leg.br/norma/12878",
+   "texto_de": "RO/decretos-legislativos/2025/decreto-legislativo-2871-2025-id12877.md",
+   "titulo_do_texto": "Decreto Legislativo nº 2.871, de 30 de junho de 2025",
+   "epigrafe": "DECRETO LEGISLATIVO N° 2.871, DE 30 DE JUNHO DE 2025. Concede a Medalh"
+  },
+  {
+   "caminho": "RO/decretos-legislativos/2026/decreto-legislativo-3444-2026-id13778.md",
+   "titulo": "Decreto Legislativo nº 3.444, de 15 de abril de 2026",
+   "fonte": "https://sapl.al.ro.leg.br/norma/13778",
+   "texto_de": "RO/decretos-legislativos/2026/decreto-legislativo-3442-2026-id13779.md",
+   "titulo_do_texto": "Decreto Legislativo nº 3.442, de 15 de abril de 2026",
+   "epigrafe": "DECRETO LEGISLATIVO N° 3.442, DE 15 DE ABRIL DE 2026. Concede o Título"
+  },
+  {
+   "caminho": "RO/leis-ordinarias/2007/lei-ordinaria-1727-2007-id3703.md",
+   "titulo": "Lei ordinária nº 1.727, de 10 de abril de 2007",
+   "fonte": "https://sapl.al.ro.leg.br/norma/3703",
+   "texto_de": "RO/leis-ordinarias/2006/lei-ordinaria-1627-2006-id3603.md",
+   "titulo_do_texto": "Lei ordinária nº 1.627, de 18 de maio de 2006",
+   "epigrafe": "LEI N° 1627, DE 18 DE MAIO DE 2006."
+  },
+  {
+   "caminho": "RO/leis-ordinarias/2014/lei-ordinaria-3056-2014-id6694.md",
+   "titulo": "Lei ordinária nº 3.056, de 06 de maio de 2013",
+   "fonte": "https://sapl.al.ro.leg.br/norma/6694",
+   "texto_de": "RO/leis-ordinarias/2013/lei-ordinaria-3026-2013-id6226.md",
+   "titulo_do_texto": "Lei ordinária nº 3.026, de 24 de abril de 2013",
+   "epigrafe": "LEI N. 3.026 , DE 24 DE ABRIL DE 2013. Declara de utilidade pública a "
+  },
+  {
+   "caminho": "RO/leis-ordinarias/2014/lei-ordinaria-3203-2014-id6691.md",
+   "titulo": "Lei ordinária nº 3.203, de 03 de outubro de 2013",
+   "fonte": "https://sapl.al.ro.leg.br/norma/6691",
+   "texto_de": "RO/leis-ordinarias/2010/lei-ordinaria-2303-2010-id5000.md",
+   "titulo_do_texto": "Lei ordinária nº 2.303, de 01 de junho de 2010",
+   "epigrafe": "LEI N° 2303, DE 1° DE JUNHO DE 2010. Altera dispositivo da Lei n° 2.11"
+  },
+  {
+   "caminho": "RO/leis-ordinarias/2016/lei-ordinaria-3940-2016-id7799.md",
+   "titulo": "Lei ordinária nº 3.940, de 06 de dezembro de 2016",
+   "fonte": "https://sapl.al.ro.leg.br/norma/7799",
+   "texto_de": "RO/leis-ordinarias/2016/lei-ordinaria-3939-2016-id7798.md",
+   "titulo_do_texto": "Lei ordinária nº 3.939, de 06 de dezembro de 2016",
+   "epigrafe": "LEI N. 3.939 , DE 6 DE DEZEMBRO DE 2016. Altera o artigo 1°; o caput e"
+  },
+  {
+   "caminho": "RO/leis-ordinarias/2018/lei-ordinaria-4402-2018-id8771.md",
+   "titulo": "Lei ordinária nº 4.402, de 01 de novembro de 2018",
+   "fonte": "https://sapl.al.ro.leg.br/norma/8771",
+   "texto_de": "RO/leis-ordinarias/2017/lei-ordinaria-4002-2017-id7848.md",
+   "titulo_do_texto": "Lei ordinária nº 4.002, de 23 de março de 2017",
+   "epigrafe": "LEI N. 4.002 , DE 23 DE MARÇO DE 2017. Autoriza o Poder Executivo a tr"
+  },
+  {
+   "caminho": "RO/leis-ordinarias/2018/lei-ordinaria-4433-2018-id8940.md",
+   "titulo": "Lei ordinária nº 4.433, de 14 de dezembro de 2018",
+   "fonte": "https://sapl.al.ro.leg.br/norma/8940",
+   "texto_de": "RO/leis-ordinarias/2018/lei-ordinaria-4333-2018-id8499.md",
+   "titulo_do_texto": "Lei ordinária nº 4.333, de 13 de julho de 2018",
+   "epigrafe": "LEI N° 4.333, DE 12 DE JULHO DE 2018. Dispõe sobre a recomposição sala"
+  },
+  {
+   "caminho": "RO/leis-ordinarias/2021/lei-ordinaria-5101-2021-id9897.md",
+   "titulo": "Lei ordinária nº 5.101, de 02 de setembro de 2021",
+   "fonte": "https://sapl.al.ro.leg.br/norma/9897",
+   "texto_de": "RO/leis-ordinarias/2021/lei-ordinaria-5102-2021-id9898.md",
+   "titulo_do_texto": "Lei ordinária nº 5.102, de 02 de setembro de 2021",
+   "epigrafe": "LEI N° 5.102, DE 2 DE SETEMBRO DE 2021. Autoriza o Poder Executivo a a"
+  },
+  {
+   "caminho": "RO/leis-ordinarias/2022/lei-ordinaria-5299-2022-id10395.md",
+   "titulo": "Lei ordinária nº 5.299, de 12 de janeiro de 2022",
+   "fonte": "https://sapl.al.ro.leg.br/norma/10395",
+   "texto_de": "RO/leis-ordinarias/2022/lei-ordinaria-5300-2022-id10396.md",
+   "titulo_do_texto": "Lei ordinária nº 5.300, de 13 de janeiro de 2022",
+   "epigrafe": "LEI N° 5.300, DE 13 DE JANEIRO DE 2022. Autoriza o Poder Executivo a i"
+  },
+  {
+   "caminho": "RO/leis-ordinarias/2022/lei-ordinaria-5337-2022-id10598.md",
+   "titulo": "Lei ordinária nº 5.337, de 26 de abril de 2022",
+   "fonte": "https://sapl.al.ro.leg.br/norma/10598",
+   "texto_de": "RO/leis-ordinarias/2023/lei-ordinaria-5537-2023-id11339.md",
+   "titulo_do_texto": "Lei ordinária nº 5.537, de 29 de março de 2023",
+   "epigrafe": "LEI N° 5.537, DE 29 DE MARÇO DE 2023. Dispõe sobre o direito da mulher"
+  },
+  {
+   "caminho": "RO/leis-ordinarias/2023/lei-ordinaria-5601-2023-id11627.md",
+   "titulo": "Lei ordinária nº 5.601, de 29 de agosto de 2023",
+   "fonte": "https://sapl.al.ro.leg.br/norma/11627",
+   "texto_de": "RO/leis-ordinarias/2023/lei-ordinaria-5602-2023-id11628.md",
+   "titulo_do_texto": "Lei ordinária nº 5.602, de 29 de agosto de 2023",
+   "epigrafe": "LEI N° 5.602, DE 29 DE AGOSTO DE 2023. Autoriza o Poder Executivo a ab"
+  },
+  {
+   "caminho": "RO/leis-ordinarias/2025/lei-ordinaria-5965-2025-id12461.md",
+   "titulo": "Lei ordinária nº 5.965, de 08 de janeiro de 2025",
+   "fonte": "https://sapl.al.ro.leg.br/norma/12461",
+   "texto_de": "RO/leis-ordinarias/2025/lei-ordinaria-5966-2025-id12462.md",
+   "titulo_do_texto": "Lei ordinária nº 5.966, de 08 de janeiro de 2025",
+   "epigrafe": "LEI N° 5.966, DE 8 DE JANEIRO DE 2025. Institui a Política Estadual de"
+  },
+  {
+   "caminho": "RO/leis-ordinarias/2025/lei-ordinaria-6097-2025-id12867.md",
+   "titulo": "Lei ordinária nº 6.097, de 11 de agosto de 2025",
+   "fonte": "https://sapl.al.ro.leg.br/norma/12867",
+   "texto_de": "RO/leis-ordinarias/2025/lei-ordinaria-6096-2025-id12866.md",
+   "titulo_do_texto": "Lei ordinária nº 6.096, de 11 de agosto de 2025",
+   "epigrafe": "LEI N° 6.096, DE 11 DE AGOSTO DE 2025."
+  },
+  {
+   "caminho": "RO/leis-ordinarias/2025/lei-ordinaria-6256-2025-id13305.md",
+   "titulo": "Lei ordinária nº 6.256, de 19 de novembro de 2025",
+   "fonte": "https://sapl.al.ro.leg.br/norma/13305",
+   "texto_de": "RO/leis-ordinarias/2025/lei-ordinaria-6257-2025-id13306.md",
+   "titulo_do_texto": "Lei ordinária nº 6.257, de 19 de novembro de 2025",
+   "epigrafe": "LEI N° 6.257, DE 19 DE NOVEMBRO DE 2025."
+  },
+  {
+   "caminho": "RS/leis-ordinarias/1976/lei-7048-1976-id31723.md",
+   "titulo": "Lei nº 7.048, de 21/12/1976",
+   "fonte": "https://www.al.rs.gov.br/legis/M010/M0100018.asp?Hid_IdNorma=31723&Texto=&Origem=1",
+   "texto_de": "RS/leis-ordinarias/1982/lei-7748-1982-id26688.md",
+   "titulo_do_texto": "Lei nº 7.748, de 27/12/1982",
+   "epigrafe": "LEI N.º 7.748, DE 27 DE DEZEMBRO DE 1982. (publicada no DOE nº 113, de"
+  },
+  {
+   "caminho": "RS/leis-ordinarias/1978/lei-7197-1978-id28567.md",
+   "titulo": "Lei nº 7.197, de 26/10/1978",
+   "fonte": "https://www.al.rs.gov.br/legis/M010/M0100018.asp?Hid_IdNorma=28567&Texto=&Origem=1",
+   "texto_de": "RS/leis-ordinarias/1978/lei-7194-1978-id28500.md",
+   "titulo_do_texto": "Lei nº 7.194, de 19/10/1978",
+   "epigrafe": "LEI Nº 7.194, DE 19 DE OUTUBRO DE 1978. (publicada no DOE nº 68, de 19"
+  },
+  {
+   "caminho": "RS/leis-ordinarias/1981/lei-7539-1981-id25211.md",
+   "titulo": "Lei nº 7.539, de 18/09/1981",
+   "fonte": "https://www.al.rs.gov.br/legis/M010/M0100018.asp?Hid_IdNorma=25211&Texto=&Origem=1",
+   "texto_de": "RS/leis-ordinarias/1982/lei-7739-1982-id26669.md",
+   "titulo_do_texto": "Lei nº 7.739, de 10/12/1982",
+   "epigrafe": "LEI Nº 7.739, DE 10 DE DEZEMBRO DE 1982. (publicada no DOE nº 102, de "
+  },
+  {
+   "caminho": "SC/leis-complementares/2006/lc-332-2006-id15482.md",
+   "titulo": "Lei Complementar nº 332, de 2 de março de 2006",
+   "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/15482",
+   "texto_de": "SC/leis-complementares/2006/lc-322-2006-id15471.md",
+   "titulo_do_texto": "LEI COMPLEMENTAR Nº 322, de 02 de março de 2006",
+   "epigrafe": "LEI COMPLEMENTAR Nº 322, de 02 de março de 2006"
+  },
+  {
+   "caminho": "SC/leis-ordinarias/1985/lei-6697-1985-id7913.md",
+   "titulo": "Lei nº 6.697, de 6 de dezembro de 1985",
+   "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/7913",
+   "texto_de": "SC/leis-ordinarias/1985/lei-6696-1985-id52721.md",
+   "titulo_do_texto": "LEI Nº 6.696, de 06 de dezembro de 1985",
+   "epigrafe": "LEI Nº 6.696, de 06 de dezembro de 1985"
+  },
+  {
+   "caminho": "SC/leis-ordinarias/2016/lei-16873-2016-id19429.md",
+   "titulo": "Lei nº 16.873, de 15 de janeiro de 2016",
+   "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/19429",
+   "texto_de": "SC/leis-ordinarias/2015/lei-16673-2015-id19197.md",
+   "titulo_do_texto": "LEI Nº 16.673, DE 11 DE AGOSTO DE 2015",
+   "epigrafe": "LEI Nº 16.673, DE 11 DE AGOSTO DE 2015"
+  },
+  {
+   "caminho": "SC/leis-ordinarias/2022/lei-18328-2022-id21326.md",
+   "titulo": "Lei nº 18.328, de 5 de janeiro de 2022",
+   "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/21326",
+   "texto_de": "SC/leis-ordinarias/2022/lei-18329-2022-id21327.md",
+   "titulo_do_texto": "LEI Nº 18.329, DE 5 DE JANEIRO DE 2022",
+   "epigrafe": "LEI Nº 18.329, DE 5 DE JANEIRO DE 2022"
+  },
+  {
+   "caminho": "SC/leis-ordinarias/2025/lei-19242-2025-id22776.md",
+   "titulo": "Lei nº 19.242, de 22 de janeiro de 2025",
+   "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/22776",
+   "texto_de": "SC/leis-ordinarias/2025/lei-19241-2025-id22775.md",
+   "titulo_do_texto": "LEI Nº 19.241, DE 22 DE JANEIRO DE 2025",
+   "epigrafe": "LEI Nº 19.241, DE 22 DE JANEIRO DE 2025"
+  },
+  {
+   "caminho": "SC/leis-ordinarias/2025/lei-19301-2025-id52587.md",
+   "titulo": "Lei nº 19.301, de 8 de maio de 2025",
+   "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/52587",
+   "texto_de": "SC/leis-ordinarias/2025/lei-19231-2025-id22764.md",
+   "titulo_do_texto": "LEI Nº 19.231, de 22 de janeiro de 2025",
+   "epigrafe": "LEI Nº 19.231, DE 22 DE JANEIRO DE 2025"
+  },
+  {
+   "caminho": "SC/leis-ordinarias/2025/lei-19302-2025-id52588.md",
+   "titulo": "Lei nº 19.302, de 8 de maio de 2025",
+   "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/52588",
+   "texto_de": "SC/leis-ordinarias/2021/lei-18302-2021-id21297.md",
+   "titulo_do_texto": "LEI Nº 18.302, DE 23 de dezembro de 2021",
+   "epigrafe": "LEI Nº 18.302, DE 23 DE DEZEMBRO DE 2021"
+  },
+  {
+   "caminho": "SP/decretos/1921/dec-3314-1921-02-22-id133848.md",
+   "titulo": "Decreto nº 3.314, de 22/02/1921",
+   "fonte": "https://www.al.sp.gov.br/norma/133848",
+   "texto_de": "SP/decretos/1921/dec-3315-1921-02-25-id133849.md",
+   "titulo_do_texto": "Decreto nº 3.315, de 25/02/1921",
+   "epigrafe": "DECRETO N.3.315, DE 25 DE FEVEREIRO DE 1921"
+  },
+  {
+   "caminho": "SP/decretos/1922/dec-3524-1922-11-10-id133798.md",
+   "titulo": "Decreto nº 3.524, de 10/11/1922",
+   "fonte": "https://www.al.sp.gov.br/norma/133798",
+   "texto_de": "SP/decretos/1922/dec-3525-1922-11-10-id133799.md",
+   "titulo_do_texto": "Decreto nº 3.525, de 10/11/1922",
+   "epigrafe": "DECRETO N.3.525, DE 10 NOVEMBRO DE 1922"
+  },
+  {
+   "caminho": "SP/decretos/1964/dec-43477-1964-06-25-id91450.md",
+   "titulo": "Decreto nº 43.477, de 25/06/1964",
+   "fonte": "https://www.al.sp.gov.br/norma/91450",
+   "texto_de": "SP/decretos/1964/dec-43447-1964-06-17-id91420.md",
+   "titulo_do_texto": "Decreto nº 43.447, de 17/06/1964",
+   "epigrafe": "DECRETO N. 43.447, DE 17 DE JUNHO DE 1964"
+  },
+  {
+   "caminho": "SP/decretos/1989/dec-30953-1989-12-14-id23669.md",
+   "titulo": "Decreto nº 30.953, de 14/12/1989",
+   "fonte": "https://www.al.sp.gov.br/norma/23669",
+   "texto_de": "SP/decretos/1989/dec-30952-1989-12-14-id23668.md",
+   "titulo_do_texto": "Decreto nº 30.952, de 14/12/1989",
+   "epigrafe": "DECRETO N. 30.952, DE 14 DE DEZEMBRO DE 1989"
+  },
+  {
+   "caminho": "TO/leis-ordinarias/1992/lei-488-1992.md",
+   "titulo": "Lei nº 488 de 1992 (ordinária)",
+   "fonte": "https://www.al.to.leg.br/arquivo/6745",
+   "texto_de": "TO/leis-ordinarias/1992/lei-388-1992.md",
+   "titulo_do_texto": "Lei nº 388 de 1992 (ordinária)",
+   "epigrafe": "LEI Nº 388, DE 09 DE ABRIL DE 1992. Publicado no Diário Oficial nº 134"
+  },
+  {
+   "caminho": "TO/leis-ordinarias/1993/lei-631-1993.md",
+   "titulo": "Lei nº 631 de 1993 (ordinária)",
+   "fonte": "https://www.al.to.leg.br/arquivo/6887",
+   "texto_de": "TO/leis-ordinarias/1993/lei-615-1993.md",
+   "titulo_do_texto": "Lei nº 615 de 1993 (ordinária)",
+   "epigrafe": "LEI Nº 615 DE 21 DE DEZEMBRO DE 1993 Publicado no Diário Oficial nº 29"
+  },
+  {
+   "caminho": "TO/leis-ordinarias/1998/lei-984-1998.md",
+   "titulo": "Lei nº 984 de 1998 (ordinária)",
+   "fonte": "https://www.al.to.leg.br/arquivo/7236",
+   "texto_de": "TO/leis-ordinarias/1998/lei-982-1998.md",
+   "titulo_do_texto": "Lei nº 982 de 1998 (ordinária)",
+   "epigrafe": "LEI Nº 982, DE 28 DE MAIO DE 1998. Publicado no Diário Oficial nº 701"
+  },
+  {
+   "caminho": "TO/leis-ordinarias/2024/lei-ordinaria-4528-2024-id1018.md",
+   "titulo": "Lei Ordinária nº 4.528, de 30 de setembro de 2024",
+   "fonte": "https://sapl.al.to.leg.br/norma/1018",
+   "texto_de": "TO/leis-ordinarias/2024/lei-ordinaria-4358-2024-id815.md",
+   "titulo_do_texto": "Lei Ordinária nº 4.358, de 08 de janeiro de 2024",
+   "epigrafe": "LEI Nº 4.358 DE 8 DE JANEIRO DE 2024. Publicado no Diário Oficial nº 6"
+  },
+  {
+   "caminho": "TO/leis-ordinarias/2025/lei-ordinaria-4640-2025-id1108.md",
+   "titulo": "Lei Ordinária nº 4.640, de 17 de janeiro de 2025",
+   "fonte": "https://sapl.al.to.leg.br/norma/1108",
+   "texto_de": "TO/leis-ordinarias/2025/lei-ordinaria-4644-2025-id1105.md",
+   "titulo_do_texto": "Lei Ordinária nº 4.644, de 17 de janeiro de 2025",
+   "epigrafe": "LEI Nº 4.644, DE 17 DE JANEIRO DE 2025. Publicado no Diário Oficial nº"
+  }
+ ]
+}

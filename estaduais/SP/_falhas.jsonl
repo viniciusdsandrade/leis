@@ -1640,3 +1640,7 @@
 {"id": "208306", "http": 404, "motivo": "api", "status": "sem_texto"}
 {"id": "210281", "http": 404, "motivo": "api", "status": "sem_texto"}
 {"id": "210579", "http": 404, "motivo": "api", "status": "sem_texto"}
+{"norma": "Decreto nº 3.314, de 22/02/1921", "fonte": "https://www.al.sp.gov.br/norma/133848", "motivo": "o arquivo da fonte é o de outra norma: Decreto nº 3.315, de 25/02/1921", "status": "sem_texto"}
+{"norma": "Decreto nº 3.524, de 10/11/1922", "fonte": "https://www.al.sp.gov.br/norma/133798", "motivo": "o arquivo da fonte é o de outra norma: Decreto nº 3.525, de 10/11/1922", "status": "sem_texto"}
+{"norma": "Decreto nº 43.477, de 25/06/1964", "fonte": "https://www.al.sp.gov.br/norma/91450", "motivo": "o arquivo da fonte é o de outra norma: Decreto nº 43.447, de 17/06/1964", "status": "sem_texto"}
+{"norma": "Decreto nº 30.953, de 14/12/1989", "fonte": "https://www.al.sp.gov.br/norma/23669", "motivo": "o arquivo da fonte é o de outra norma: Decreto nº 30.952, de 14/12/1989", "status": "sem_texto"}

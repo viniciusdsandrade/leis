@@ -51,5 +51,24 @@ class DatasConferidas(unittest.TestCase):
         self.assertNotIn("observacao_fonte", texto)
 
 
+class TextosTrocados(unittest.TestCase):
+    def test_o_texto_de_outra_norma_nao_entra_e_o_corrigido_entra(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tabela, raiz = os.path.join(tmp, "trocados.json"), os.path.join(tmp, "estaduais")
+            with open(tabela, "w", encoding="utf-8") as f:
+                json.dump({"atos": [{"caminho": "TO/leis-ordinarias/2023/lei-4363.md", "titulo_do_texto": "Lei nº 4.147, de 12/04/2023",
+                                     "epigrafe": "LEI Nº 4.147, DE 12 DE ABRIL DE 2023. Publicado no Diário"}]}, f)
+            self.addCleanup(comum.textos_trocados.cache_clear)
+            with mock.patch.object(comum, "TEXTOS_TROCADOS", tabela), mock.patch.object(comum, "RAIZ_ESTADUAIS", raiz):
+                comum.textos_trocados.cache_clear()
+                md, fonte = comum.caminhos("TO", "leis-ordinarias", 2023, "lei-4363")
+                meta = [("titulo", "Lei nº 4.363, de 09/05/2023"), ("fonte", "https://exemplo")]
+                with self.assertRaisesRegex(ValueError, "é o de outra norma: Lei nº 4.147"):
+                    comum.gravar(md, fonte, "<p>x</p>", meta, "# Lei nº 4.363\n\n**LEI Nº 4.147, DE 12 DE ABRIL DE 2023.**\n\nPublicado no Diário Oficial\n")
+                self.assertFalse(os.path.exists(md))
+                comum.gravar(md, fonte, "<p>x</p>", meta, "# Lei nº 4.363\n\n**LEI Nº 4.363, DE 9 DE MAIO DE 2023.**\n")
+                self.assertTrue(os.path.exists(md))
+
+
 if __name__ == "__main__":
     unittest.main()
