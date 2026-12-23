@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº 2529, de 03/05/1968"
+titulo: "Lei Ordinária nº 2529-A, de 03/05/1968"
 uf: "BA"
 tipo: "Lei Ordinária"
-numero: "2529"
+numero: "2529-A"
 data: 1968-05-03
 ementa: "Autoriza a abertura de crédito especial de NC$ 150.000,00 para auxiliar a construção do Monumento em Memória dos Mortos no Atlântico Sul."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
+observacao_fonte: "A fonte dá o número 2529; a epígrafe do texto dá 2529-A."
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-2529-a-de-03-de-maio-de-1968"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 2529, de 03/05/1968
+# Lei Ordinária nº 2529-A, de 03/05/1968
 
 LEI Nº 2.529-A DE 03 DE MAIO DE 1968
 

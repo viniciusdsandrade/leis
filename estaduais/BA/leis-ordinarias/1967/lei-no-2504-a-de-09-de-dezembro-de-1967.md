@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº 2504, de 09/12/1967"
+titulo: "Lei Ordinária nº 2504-A, de 09/12/1967"
 uf: "BA"
 tipo: "Lei Ordinária"
-numero: "2504"
+numero: "2504-A"
 data: 1967-12-09
 ementa: "Prevê a Receita e orça a Despesa do Estado da Bahia para o exercício de 1968, autoriza a abertura de créditos suplementares e dá outras providências de caráter financeiro e orçamentário."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
+observacao_fonte: "A fonte dá o número 2504; a epígrafe do texto dá 2504-A."
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-2504-a-de-09-de-dezembro-de-1967"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 2504, de 09/12/1967
+# Lei Ordinária nº 2504-A, de 09/12/1967
 
 LEI Nº 2.504-A DE 09 DE DEZEMBRO DE 1967
 

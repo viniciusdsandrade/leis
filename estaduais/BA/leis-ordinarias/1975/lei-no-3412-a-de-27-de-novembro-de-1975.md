@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº 3412, de 27/11/1975"
+titulo: "Lei Ordinária nº 3412-A, de 27/11/1975"
 uf: "BA"
 tipo: "Lei Ordinária"
-numero: "3412"
+numero: "3412-A"
 data: 1975-11-27
 ementa: "Altera a legislação sobre a EMCERBA e dá outras providências."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
+observacao_fonte: "A fonte dá o número 3412; a epígrafe do texto dá 3412-A."
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-3412-a-de-27-de-novembro-de-1975"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 3412, de 27/11/1975
+# Lei Ordinária nº 3412-A, de 27/11/1975
 
 LEI Nº 3.412-A DE 27 DE NOVEMBRO DE 1975
 

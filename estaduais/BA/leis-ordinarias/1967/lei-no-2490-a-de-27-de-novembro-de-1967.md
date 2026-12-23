@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº 2490, de 27/11/1967"
+titulo: "Lei Ordinária nº 2490-A, de 27/11/1967"
 uf: "BA"
 tipo: "Lei Ordinária"
-numero: "2490"
+numero: "2490-A"
 data: 1967-11-27
 ementa: "Majora vencimentos do pessoal da Polícia Judiciária e autoriza abrir crédito especial."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
+observacao_fonte: "A fonte dá o número 2490; a epígrafe do texto dá 2490-A."
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-2490-a-de-27-de-novembro-de-1967"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 2490, de 27/11/1967
+# Lei Ordinária nº 2490-A, de 27/11/1967
 
 LEI Nº 2.490-A DE 27 DE NOVEMBRO DE 1967
 

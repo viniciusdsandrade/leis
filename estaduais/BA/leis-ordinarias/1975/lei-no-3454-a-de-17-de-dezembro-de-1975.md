@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº 3454, de 17/12/1975"
+titulo: "Lei Ordinária nº 3454-A, de 17/12/1975"
 uf: "BA"
 tipo: "Lei Ordinária"
-numero: "3454"
+numero: "3454-A"
 data: 1975-12-17
 ementa: "Autoriza a instituição de empresa pública, sob a denominação de Empresa de Pesquisa Agropecuária da Bahia - EPABA - e dá outras providências."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
+observacao_fonte: "A fonte dá o número 3454; a epígrafe do texto dá 3454-A."
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-3454-a-de-17-de-dezembro-de-1975"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 3454, de 17/12/1975
+# Lei Ordinária nº 3454-A, de 17/12/1975
 
 LEI Nº 3.454-A DE 17 DE DEZEMBRO DE 1975
 

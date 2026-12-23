@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº 3202, de 29/11/1973"
+titulo: "Lei Ordinária nº 3202-A, de 29/11/1973"
 uf: "BA"
 tipo: "Lei Ordinária"
-numero: "3202"
+numero: "3202-A"
 data: 1973-11-29
 ementa: "Fixa os vencimentos dos cargos de Secretário de Estado e outros que indica e dá outras providências."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
+observacao_fonte: "A fonte dá o número 3202; a epígrafe do texto dá 3202-A."
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-3202-a-de-29-de-novembro-de-1973"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 3202, de 29/11/1973
+# Lei Ordinária nº 3202-A, de 29/11/1973
 
 LEI Nº 3.202-A DE 29 DE NOVEMBRO DE 1973
 

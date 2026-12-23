@@ -161,6 +161,9 @@ def arquivo_corrigido(texto, regra=data_da_norma):
     if not all(campo.values()):
         return None
     titulo, velha = campo["titulo"][1], campo["data"][1]
+    # a data já conferida com o fecho ou com a retificação vence a da epígrafe
+    if re.search(rf'(?m)^observacao_fonte: .*A fonte dá a data [^;"]*;[^"]*{velha}', cabecalho):
+        return None
     nova = regra(velha, corpo, campo["numero"][1])
     # "Lei Ordinária nº 10/1950" só traz o ano, que não muda
     titulo_novo = nova and (titulo_com_a_data(titulo, velha, nova) or (titulo if regra is data_pelo_fecho and titulo.endswith("/" + nova[:4]) else None))

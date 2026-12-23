@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº 3702, de 13/06/1979"
+titulo: "Lei Ordinária nº 3702-A, de 13/06/1979"
 uf: "BA"
 tipo: "Lei Ordinária"
-numero: "3702"
+numero: "3702-A"
 data: 1979-06-13
 ementa: "Cria os Conselhos Estaduais de Desenvolvimento Econômico (CEDE) e de Desenvolvimento Social (CEDS), extingue os órgãos colegiados que indica e dá outras providências."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
+observacao_fonte: "A fonte dá o número 3702; a epígrafe do texto dá 3702-A."
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-3702-a-de-13-de-junho-de-1979"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 3702, de 13/06/1979
+# Lei Ordinária nº 3702-A, de 13/06/1979
 
 LEI Nº 3.702-A DE 13 DE JUNHO DE 1979
 

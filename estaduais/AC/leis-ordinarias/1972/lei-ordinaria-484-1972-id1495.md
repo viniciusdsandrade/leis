@@ -5,8 +5,9 @@ tipo: "Lei Ordinária"
 numero: "484"
 data: 1972-11-06
 ementa: "\"AUTORIZA O GOVERNO DO ESTADO A CONTRAIR EMPRÉSTIMO NO VALOR DE CR$ 5.000.000,00 PELOS RECURSOS DO PASEP.\""
-versao_texto: "original (arquivo anexado ao SAPL)"
+versao_texto: "original (arquivo anexado ao SAPL); o ato recortado do arquivo, que traz também outro ato"
 publicacao: ""
+observacao_fonte: "O arquivo da fonte traz também a Lei nº 484-A, de 25 de novembro de 1972."
 fonte: "https://sapl.al.ac.leg.br/norma/1495"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/1972/1495/1495_texto_integral.doc"
 baixado_em: 2026-10-13
@@ -38,23 +39,3 @@ Nos exercícios seguintes, o orçamento consignará as verbas necessárias ao at
 **FRANCISCO WANDERLEY DANTAS**
 
 **Governador do Estado do Acre**
-
-**LEI N. 484-A, DE 25 DE NOVEMBRO DE 1972**
-
-**"Concede valor legal aos documentos de identificação funcional expedidos pela ALEA."**
-
-**O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO ACRE**
-
-**FAÇO SABER** que, na forma do § 2º do art. 27, da Constituição Estadual, o Poder Legislativo decreta e eu promulgo a seguinte Lei:
-
-**Art. 1º** Fica concedida a validade legal de "Carteira de Identidade" em todo o Estado do Acre, aos documentos de identificação funcional expedidos pela Secretaria da Assembléia Legislativa do Estado.
-
-**Art. 2º** Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-**Sala das Sessões "MILTON DE MATOS ROCHA",**
-
-25 de novembro de 1972
-
-**Deputado ENNIO AYRES FERREIRA**
-
-**Presidente da Assembléia Legislativa**

@@ -1,16 +1,17 @@
 ---
-titulo: "Lei Ordinária nº 2594, de 29/10/1968"
+titulo: "Lei Ordinária nº 2594-A, de 29/10/1968"
 uf: "BA"
 tipo: "Lei Ordinária"
-numero: "2594"
+numero: "2594-A"
 data: 1968-10-29
 ementa: "Transfere às Cooperativas Agropecuárias ou de pecuaristas, atendidas condições especiais, a receita proveniente da Lei nº 2.522, de 28/02/68 e dá outras providências."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
+observacao_fonte: "A fonte dá o número 2594; a epígrafe do texto dá 2594-A."
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-2594-a-de-29-de-outubro-de-1968"
 baixado_em: 2026-10-13
 ---
-# Lei Ordinária nº 2594, de 29/10/1968
+# Lei Ordinária nº 2594-A, de 29/10/1968
 
 LEI Nº 2.594-A DE 29 DE OUTUBRO DE 1968
 
