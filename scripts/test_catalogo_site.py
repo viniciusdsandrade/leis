@@ -397,6 +397,7 @@ class EmCaixaNormal(unittest.TestCase):
                 self.assertEqual(catalogo_site.titulo_legivel(fonte), legivel)
         for titulo in ("Lei nº 8.078 de 11/09/1990", "Portaria GM/MS nº 5", "PAUTA DE JULGAMENTO", "ADI 5.543", ""):
             self.assertEqual(catalogo_site.titulo_legivel(titulo), titulo)
+        self.assertEqual(catalogo_site.titulo_legivel("Decreto de 02/10/1998 ( seq-sf: 1 )"), "Decreto de 02/10/1998")
 
     def test_no_catalogo(self):
         longa = "AUTORIZA O PODER EXECUTIVO A ABRIR CRÉDITO SUPLEMENTAR " + "E A CELEBRAR CONVÊNIO COM O MUNICÍPIO " * 12
