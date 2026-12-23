@@ -98359,7 +98359,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/36029",
         "sha256_fonte": "11ba631651d55c531913f9e84ed8443990ba6dd0f5658e62b8f24024a5e080f0",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -98378,7 +98378,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/35154",
         "sha256_fonte": "9fcbce0171a333d625f633d1629aed893660e92a9aeb6d9d32de55df04a05008",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -98397,7 +98397,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/32320",
         "sha256_fonte": "2c645427552996edafc03e9671aa632609b0476c9ade2ec2d94447d5feeadd19",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -98416,7 +98416,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/33152",
         "sha256_fonte": "570a57a7bf5fccb74fa181e980c8aee5ff71098e74502bc9817fc3f6e3901267",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -98436,7 +98436,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/34579",
         "sha256_fonte": "51b80573cb7762116c8ec01dd431c5466177d1b801e592649091c29d5e1aaa14",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -98455,7 +98455,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/39298",
         "sha256_fonte": "ba41c75cc87cfc6f0579b00a80f2de486b52bdc96082d4b5aa5f60621419e729",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -98474,7 +98474,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/48154",
         "sha256_fonte": "5cfc2c10d49c151eb1b4de1db7f54d82e3539e55a44990955b45b6ca1d316023",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -98494,7 +98494,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/48925",
         "sha256_fonte": "a2e844d6de825c45224c380a8bbfa4d9056c9c57d56b570be48a9f31f216026c",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -98513,7 +98513,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/30563",
         "sha256_fonte": "b025b7183430a5eea7ea68e6a9f17169d7880db4f94cdc6362ad526ec7647105",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -98553,7 +98553,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/42646",
         "sha256_fonte": "17a4a827085bf885a5aad73d0e263687975a891cf120df0052c06b92a479895f",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -98572,7 +98572,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/40151",
         "sha256_fonte": "5a0e33e550e1f6b320a5035c544fd05126a8b9daffa55750f5edf44c6152f9c4",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -98591,7 +98591,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/38323",
         "sha256_fonte": "6899e5cc80b9b791c1ba7fd8f15457ba373995084a3ccc8332417ae34e0c16af",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -98617,7 +98617,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/41125",
         "sha256_fonte": "9666203f48cdf4d79f3d9bc3a2fb53215e7bbad633d00da38f7abfaf9126b157",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -98636,7 +98636,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/35474",
         "sha256_fonte": "8a2a9355f415f3a7d813753873afcd7a0df5da39b400ddd890b888fbf09a95eb",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -98655,7 +98655,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/37218",
         "sha256_fonte": "4ea687e641afa595d0d20ca4dc816dedc4b5ed5298eb353a8d51722f76df2405",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -98679,7 +98679,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/34394",
         "sha256_fonte": "b0959d0f20bb6952590e75e9657c99ab69937216f848c8a41d23ee57d9901fcc",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -98698,7 +98698,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/43993",
         "sha256_fonte": "e09370c32a1457a311aa2a382d8bde8c4490341ccd640b04fb990f507755af2e",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -98717,7 +98717,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/43143",
         "sha256_fonte": "485f7e0b2acd90ad278027cb7aa61bb238c3e259c2dc8fd8059370c95999ae5a",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -98736,7 +98736,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/45193",
         "sha256_fonte": "dcbcf59adec7916f534c24609d5e82c94f81a49439a68250b309ea08b9a2bc95",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -98755,7 +98755,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/44024",
         "sha256_fonte": "7a54d790120b5c8339ec45968528a007fce54b6cf143381d9e9841ef04ec53f4",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -98775,7 +98775,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/43659",
         "sha256_fonte": "1f2c4d17d4e378779724bcf4e5feb7e7ee54b7db422cfbb619a30ad16bc73e5b",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -98794,7 +98794,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/43171",
         "sha256_fonte": "b20558ce4086cdf7d6cd3378c594dd0008f2a0ec0ad955b87785ea8fea4d75b8",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -98815,7 +98815,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/41893",
         "sha256_fonte": "7b57f0175e7df920df4356c466b885665e7ccf003967de946f06ac8431bf2cd5",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -98834,7 +98834,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/43050",
         "sha256_fonte": "de05c90b6fb4726a1663ab0a4eaf0dbf0b9ebba9821dda996fdf424f9c3e7438",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -98853,7 +98853,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/43054",
         "sha256_fonte": "7e3db6fd2d8bd3bbea8c679415a3dbb334631a79f159ef99038397675e34e5a5",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -98875,7 +98875,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/43641",
         "sha256_fonte": "a82b5e9dffedea7a789a2c68c57ed03d5e15c452fd4351887fd953fcfb477567",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -98894,7 +98894,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/41387",
         "sha256_fonte": "a30f7263a6083363ed703824b2e3e34b13b301cd262406a067e41990f1a8648f",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -98913,7 +98913,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/44639",
         "sha256_fonte": "7c7561bff5bbda97ea051faca37208a24003e74e52b54793f0f514b4a7b0f0e7",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -98935,7 +98935,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/43692",
         "sha256_fonte": "ea5c7b932039e2a8d16aec3bfb7fb93707576c1c5e9089c0ad5fcf0d91b35504",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -98957,7 +98957,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/42339",
         "sha256_fonte": "0a6fc80db2d4c473beea3e96d55e4e2adc12ea0fdf0ae32e1cb5a4871461cbd9",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -98976,7 +98976,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/43720",
         "sha256_fonte": "b43f20056b4ebf59fa834f6e549fc0409793998b5c5ddf7edbc29b16841d321e",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -98995,7 +98995,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/44098",
         "sha256_fonte": "b445b862a7fbb077cbfb69b92ba1f28b82c2faf6da44e9110dd2da3f16868c38",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99020,7 +99020,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/43089",
         "sha256_fonte": "655e1c3f71cf40ab82bfdd1365b3df1546bf19816c02892bbaa7f406f9bf500a",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99039,7 +99039,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/44576",
         "sha256_fonte": "b94a1e66f36bb13efaa5f29d3f2d20686b52507bcb85872a447d777dfd1d7356",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99059,7 +99059,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/44171",
         "sha256_fonte": "1762ea31095de3a1e92dc77e982b2a1d0b2051243114d33d1163ae17e02c6e6d",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99079,7 +99079,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/42390",
         "sha256_fonte": "7f132c70cdb896a4695852bbfbb6541f21252c344ac5c7adb198c1827aab4de0",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99098,7 +99098,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/44945",
         "sha256_fonte": "b12e28873acf7ce1e6f4f5904b9008daabc31fa0850f7bdc970c3dc1a0efb26b",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99119,7 +99119,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/44052",
         "sha256_fonte": "566021fab22df47fa317de1921298e0e143f59caab986260476853175c26713f",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99138,7 +99138,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/43098",
         "sha256_fonte": "910a1d39e0a0a5573489c15993f54341713f7cfae8a11115d002469b902ebe3c",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99157,7 +99157,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/44613",
         "sha256_fonte": "399091c95c81159fa0fe4a50eb766a07900809b8a109c4dd4c6f97a4f0868c9b",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99177,7 +99177,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/45171",
         "sha256_fonte": "e5621c515de512236119648375e933eeff91954933d80d9ccefa4f21b6570051",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99197,7 +99197,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/45263",
         "sha256_fonte": "a44e3c76fabacc189b1a24833a7ef22244dcb1bd989cd7bc5bc353555f5db8d6",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99219,7 +99219,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/44768",
         "sha256_fonte": "4072567c682a8e7dd788016b47ed478050831560bfbaaaa5682c3ec0219f240a",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99246,7 +99246,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/42869",
         "sha256_fonte": "e5b8d8c4d7fc15b66a1772f76cad9a7583888a0c654642fac9bcbbf4fd2166da",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99265,7 +99265,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/42379",
         "sha256_fonte": "7a5349abbe0504199f86ae01327634d8c3de25656906c473f0845d128b41198c",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99285,7 +99285,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/44838",
         "sha256_fonte": "599a33bc585f6f30e17b722fba53291006085799f352e37db7cc57080560ea5f",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99305,7 +99305,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/44820",
         "sha256_fonte": "f4da79598090d485bc28523f3180949a5c82a65ce2c7e45d145b9fccc0cd0b5e",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99326,7 +99326,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/45927",
         "sha256_fonte": "6998d8fd0f3e4ebcb0a7a749b9dd2db85861e4094c1d0c30a76565a5199215e3",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99345,7 +99345,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/45922",
         "sha256_fonte": "89a23da9ca7d601a2fc6b385bf713a7812507d54f79aabba9dcba6e6d148018d",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99364,7 +99364,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/44309",
         "sha256_fonte": "af8ca37d0d6046c392aa9eddda3c9397de0a956488472b344afc2e17df70c63d",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99384,7 +99384,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/45334",
         "sha256_fonte": "0e33b74d131c62a78cf11af0ea98c104e8b6a5ccc6f74260fc1d86f6371ac963",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99437,7 +99437,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/44337",
         "sha256_fonte": "711734cb0fface98fec8a327f6bcc5e585184293a3ca27c9c4b2d9882a4e6bc3",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99457,7 +99457,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/44362",
         "sha256_fonte": "a823a54f5b359f46bc8278b162b05b2bdcb1f2c55c3f380e231bbee71172bedc",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99476,7 +99476,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/47423",
         "sha256_fonte": "cfcd444f87d9bc688fa97d2bbc2f23b1f4160d696645fc59fc318db7df7ac5fd",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99497,7 +99497,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/47416",
         "sha256_fonte": "b3b674db359cfc3fa038d9081d25f33342f0a9db863e650ff6583c4bdbdf4499",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99516,7 +99516,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/44857",
         "sha256_fonte": "70c0d2609ec7a6627e168b102cac1f9dc6975c5938aaeea0d3ebc8631eb0d52d",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99535,7 +99535,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/46373",
         "sha256_fonte": "99493dd6ce88cd79d44844c46c2824e63121292b375f3f429d9578cf090be61d",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99555,7 +99555,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/46017",
         "sha256_fonte": "b9a663851da0cb17edd4c3452a4ac1cc7619e1e6aff3f3951a087369b3730cdc",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99582,7 +99582,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/47551",
         "sha256_fonte": "7921c91bb7f0b79c396862ce244255aba2e231d87496e2485db9fda42c66d477",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99609,7 +99609,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/47512",
         "sha256_fonte": "baea02a41987b648ae5e18ead96203b6a8ca7d2066c051b3fb9172fdf677848f",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99628,7 +99628,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/46043",
         "sha256_fonte": "20685c0126b48d92cea13d014567d44a00e64b8d09e3d85cb0bd63b0f475bc9e",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99647,7 +99647,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/47127",
         "sha256_fonte": "f973cdb476afcbddc85705170dd99f05b7e2f5b5b100cc685cc66209688c4377",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99666,7 +99666,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/45497",
         "sha256_fonte": "c0eb8b270908e1d2ca366828425b58db70303c8e74fe1e6f47d40902512338e8",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99686,7 +99686,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/45986",
         "sha256_fonte": "e9d70948ab31fd53e4fcdf26de3f12b287000c922b7844aa736b43a87cabbfcf",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99705,7 +99705,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/46483",
         "sha256_fonte": "7d19c1b6c49ffae9622f9f84d9d94089966372f61bc847b565b5297f284ae84c",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99728,7 +99728,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/45967",
         "sha256_fonte": "26868524d721687a72874892d5f084024a6968e224e62b21bfe94af8b47c3433",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99747,7 +99747,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/39334",
         "sha256_fonte": "6258e90917fc46c81d61971673fa3f61cf640183d7242a7c1cf7b7586262d320",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99768,7 +99768,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/46202",
         "sha256_fonte": "231c630a9b073293b0b3a4c2203936c26382209e653fb1fcfce349a7810f97c5",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99787,7 +99787,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/45736",
         "sha256_fonte": "946c82dc2b98a38570e6db9bf66d2e338d6148df844bc8b8a099c00faae2f7a3",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99806,7 +99806,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/46491",
         "sha256_fonte": "ac52281da16b5d8bc28dcc27761d78de4b299380dad2603170291725bb664754",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99825,7 +99825,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/47585",
         "sha256_fonte": "41b8648dfed1c7cc6346e05daf6c2717921e4203ff859feedde729069a44f1e4",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99845,7 +99845,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/47690",
         "sha256_fonte": "b0b666b424c29c96cc356d180522464b88540577a619445197cc2388126fb0bf",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99864,7 +99864,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/46677",
         "sha256_fonte": "35b56b66903386e1256b453e8ad17e6ed0e6bd42c18893524945bbea0f77a5e4",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99883,7 +99883,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/47109",
         "sha256_fonte": "e8b90529b79e6f41650d4243814cfa0cba7da2e48fa1eba5d23b9a0a84848387",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99902,7 +99902,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/47111",
         "sha256_fonte": "2cae641c521e9111face8a148f8bbd104c2d2325be68a302a82ae3d76f5ecfdf",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99921,7 +99921,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/46714",
         "sha256_fonte": "36f8e772095696225e16012315effbdd1fb1c64351e73b4cf7e4b9bf7a64f37f",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99940,7 +99940,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/45727",
         "sha256_fonte": "38eeb17ebb9c3188cc98f462d81fd7089ee7e6d4d02c96ccdcb0c457cced29a4",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99959,7 +99959,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/46273",
         "sha256_fonte": "9228908f0b37f551f95f9692f83065efe8112017f169fbb226e61b7b34b94592",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99978,7 +99978,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/47255",
         "sha256_fonte": "ff821313b1b6693598a4e339848eb2224f78ff396cfd32eeb93a4dbbb1575dc0",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -99997,7 +99997,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/46240",
         "sha256_fonte": "a474dc14bba287d237c747004b2e36187adc0dfb8c6bd994282e7bdb348323ea",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100016,7 +100016,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/46780",
         "sha256_fonte": "26ec23896e10ee3857e38c38b290f468e35f64cbf467004b3d0af2a5835fe574",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100035,7 +100035,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/46749",
         "sha256_fonte": "fed6e8a56970f488b73ca7ae71928b894f6b451b0e3acb988921293d6044334d",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100054,7 +100054,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/45852",
         "sha256_fonte": "979fae4dbf630b8063cdcb9448b668b7750010ca4594d02aabe80057413ba4d8",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100073,7 +100073,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/47348",
         "sha256_fonte": "1bd85f55dc33c5b53a44b929c900b0ce22633ab8a29d9ee580be33391dea9ac4",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100092,7 +100092,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/47842",
         "sha256_fonte": "5045345455aec453e260c56f25a9ef313862ed7c8ddbe10144a4f6fb5bca76fc",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100111,7 +100111,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/49529",
         "sha256_fonte": "923336524a87c7fbcb97a4cdeb15986944dfb97b89166394a8d60c80c76d3707",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100130,7 +100130,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/50030",
         "sha256_fonte": "09c52c788717f01a34ff2dec3c5323f25ea0ce4d70c817efc617ba41cc33d18f",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100149,7 +100149,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/48294",
         "sha256_fonte": "87f71967bad587c35c77f45cc1887811d120d09bd12a598ef955e954d001754a",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100171,7 +100171,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/48920",
         "sha256_fonte": "b6f49627b13212a47eb57bd5037facc5bb106dbedcaa49870361854747428fa6",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100190,7 +100190,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/47879",
         "sha256_fonte": "33fb5623fc580860fa5405da10494c8f721fdb4f4b148d743dab386dc35715ca",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100209,7 +100209,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/45827",
         "sha256_fonte": "25d27a12dc1c179ef0648e738ca8095b98b50956210acf5233a893a917ee59f4",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100228,7 +100228,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/49236",
         "sha256_fonte": "92eecd4a579ad83f183d9cc28e128b394742c8104317417989195a354ce44d3c",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100247,7 +100247,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/48039",
         "sha256_fonte": "b2386ba99069d4f42b13bc139814b373a4acba99d43e88389da2c5a64e775dec",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100270,7 +100270,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/49940",
         "sha256_fonte": "6023fd96f13f7a15fe3bac4c32e789ac4a499654f54206ed21a50f594db17b50",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100290,7 +100290,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/48141",
         "sha256_fonte": "b7507665ac724c9b8ef463ddd8496a03cd29b0bdf25091b31e323c668f4d1349",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100311,7 +100311,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/46861",
         "sha256_fonte": "1a1cdbfe399780f7fc8e744909f17b4b968be4ec5519c5179dae20578ec7cb99",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100331,7 +100331,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/49716",
         "sha256_fonte": "e1120d988ade7388147f32a93e7f6fe4db8cef65b54b520582277563fd5256a3",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100351,7 +100351,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/50159",
         "sha256_fonte": "5fdec2e5404da06a55d699ccbe149968029aceba06905cc5f523eb1bd0c8d9f5",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100370,7 +100370,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/49664",
         "sha256_fonte": "1e962830251083ec6665bb369bc2e2ef8505ac64862f69058df39e63f64e4259",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100389,7 +100389,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/48469",
         "sha256_fonte": "94dabdb6cb7e53b4d17de36a5732fecd27c65446b832f27ad0178e1c222027b1",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100408,7 +100408,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/48446",
         "sha256_fonte": "8d9f213172636ec547ffa71728254b03c5c7e4f7b9858104cf5b88a096ce829b",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100427,7 +100427,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/48646",
         "sha256_fonte": "e3a76b65703701b745fed374e8b604747e8fbd1780e857809c0acc56ba4e8a32",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100446,7 +100446,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/49864",
         "sha256_fonte": "6b0b87066e647306d1755d7d4c1acc1a84dba5fc6df5c36818825385a284deb8",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100465,7 +100465,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/49865",
         "sha256_fonte": "fa6593bf4cc0cfde50c05bdab81c95d91f659ccd818cf2974a2c13f214a9a34e",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100484,7 +100484,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/50048",
         "sha256_fonte": "bd7edb4dfcbbd55e2ca963fc183a7a007c9ab9eec2a5cae9a0368656bfe22445",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100503,7 +100503,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/49333",
         "sha256_fonte": "cdd41e6bfb3bcb314b1f25f5cf2872ef073da463331b8bf52991bf10f65ae502",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100522,7 +100522,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/23551",
         "sha256_fonte": "e8311f5822bcbae014d7fbabb562ea8142f2ea06be9ccd37fc2a033749acdcae",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100541,7 +100541,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/51349",
         "sha256_fonte": "b7ff7efe82c6dfb989321a99dd3599a798c6ae6b6b3471f610000f187c86a0ae",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100560,7 +100560,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/32604",
         "sha256_fonte": "1a17fc07dc43a672c6993679b366f4163312dbedc5b873da792b09768fa1f134",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100579,7 +100579,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/51502",
         "sha256_fonte": "f385a86cb2c46405aafee54356dcf900999af20f701cce6c9ec145ec8edf4cee",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100598,7 +100598,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/50671",
         "sha256_fonte": "083ef6c95ce35609836d622a9cfaaebbff0f2a4cec72a684b91ff4051d517431",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100649,7 +100649,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/35689",
         "sha256_fonte": "f41e95cee2c1530ca50ba0ae0c08c90b4d6b8f47153143927be037a297563915",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100668,7 +100668,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/52033",
         "sha256_fonte": "3550fc21001f2d65e69cd862dd79acd93438bac97393d98a55eccf18f8c130e0",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100691,7 +100691,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/52433",
         "sha256_fonte": "089a2c41318a24d83842e7c864d36352ad096eaa1fd5f88042f4a80630e6a4be",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100710,7 +100710,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/51227",
         "sha256_fonte": "a2c24dd9e45d5773fdfedb94d89cc132c673c95d94ce4230be338f966c2fbf6d",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100729,7 +100729,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/34177",
         "sha256_fonte": "bf3780c717b932dee8a22a749b3bfdc7040668cfa53f41358c880d0c827032ec",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100748,7 +100748,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/50607",
         "sha256_fonte": "b332b410bb61e7b7bfa5dff99ec8a0d77e189e5c4e35f267c1c60c868e9bf1ef",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100774,7 +100774,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/52240",
         "sha256_fonte": "d2eb8e68d9cf91837c9a21b9ff740601f8893429875360864ca8178fcb277d6e",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100793,7 +100793,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/33217",
         "sha256_fonte": "4918677830f6d8414507034bfa78a100d955e35bc7b17b0d7f1034247211decf",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100812,7 +100812,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/51200",
         "sha256_fonte": "b63150c115e32dcf91774b223c4d721fe7b87b93ee2e164fa94f35d361a6c5b9",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100832,7 +100832,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/34698",
         "sha256_fonte": "1db5dd9b0b76602b72b4db245d6c128d5e68aae8f961e3224eed74baa298ed85",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100852,7 +100852,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/35449",
         "sha256_fonte": "4dbf4824f04bc42da854a0d67ab60a151c6758a18436d47a5731d3618268e6c0",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100871,7 +100871,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/49845",
         "sha256_fonte": "07f21b82aa6c750b38ea0d9be5812643b619d7946435a2dab130c297e4110bcd",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100890,7 +100890,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/51096",
         "sha256_fonte": "5e62f47a29d4bbedcf3476003857554e439f569ddd58034eae6eca13a821a86a",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100909,7 +100909,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/52434",
         "sha256_fonte": "563f3c843ad32973112a2fa6ac3b3468c5c8c67bbbfe7867daf1f1f6f4b2c200",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100929,7 +100929,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/34458",
         "sha256_fonte": "a4a9f8f3dc75b6a31b8df66cc0fdc97aac78df4bfa17237dc00e6becbf338425",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100948,7 +100948,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/50795",
         "sha256_fonte": "ea00ce92d004cd7912e042e8a950f45e827c24b85ec3d8e19a468cfcfeac418a",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100967,7 +100967,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/50777",
         "sha256_fonte": "abc1252c35c2a82a2365d33e199d8dea44c22d8346dcf46cd0ad9b1e827d478f",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -100986,7 +100986,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/34730",
         "sha256_fonte": "72249938c2afc5eb1a3f57f564b9126dda3f58fffc091a3d95542bf9c212eb41",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101005,7 +101005,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/50486",
         "sha256_fonte": "d8deaa500a00026d9dc94e1f0bd6647e52156d0968b883a41ee8deec64be907a",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101024,7 +101024,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/52358",
         "sha256_fonte": "cd1998141a94dc523687676cabb1d5a5b521fb90d65680e655e2bf7171281713",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101044,7 +101044,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/50674",
         "sha256_fonte": "77c37e2811d38091373749be1aaa909a62a06719a46a695877e263f391db4f3e",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101064,7 +101064,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/52009",
         "sha256_fonte": "b35f8a06f9d79f185e160241057080ba06044d13af9c5bb3c4cad53991e09635",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101083,7 +101083,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/51117",
         "sha256_fonte": "f1167c36552203e89b1704097dcd36c0832dda6c359e461a6715c5c728c2be6d",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101102,7 +101102,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/37032",
         "sha256_fonte": "2db706334c767d1088f194529a59fc0eee671c4e72f3ec6b4878334fc9221972",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101121,7 +101121,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/52427",
         "sha256_fonte": "58b5ebdedb1b7bd001565ce7334e34aa694ccfe2e0e9473afc1aea400f2de92c",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101141,7 +101141,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/49837",
         "sha256_fonte": "97bb65401e064a2cff139e24a525cd8f2080be456e37746a593720b11755f920",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101160,7 +101160,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/50542",
         "sha256_fonte": "59ba71e729628e53ebdda6d75657596052ecdefc55fbff23aea08297df685e98",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101179,7 +101179,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/51876",
         "sha256_fonte": "1677e4887d971b853be63c0857cf1cfc78530501fbf30e1a565ef3062a2568f5",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101198,7 +101198,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/52324",
         "sha256_fonte": "47d75fa28e795fbc3ef24d4b193640042d2a8fc4f00fdef68cd215549f5fb42e",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101217,7 +101217,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/33599",
         "sha256_fonte": "9f90e6e14418ec2ebc6596293ea2ba8c35df8e07124d105b407cfd68507e6ab0",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101236,7 +101236,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/33097",
         "sha256_fonte": "7ddce44f03386912af80d322c5cb785732e937204d98e1ad46110d33525ecb44",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101255,7 +101255,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/35106",
         "sha256_fonte": "d5e5bbae1a970621fd4e97baaf27c3b16a4a61ab4faa46c275e941de061ad9ea",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101274,7 +101274,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/33098",
         "sha256_fonte": "8e172c7893ac0711c2021ff104b9269827ac143d3e33b92d95ee4e0de0bf043a",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101293,7 +101293,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/35107",
         "sha256_fonte": "6227b66b544714fa202c478650479143327b215387715c2f7b0634b5788fca20",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101312,7 +101312,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/31844",
         "sha256_fonte": "21a5515757f38974aa9e2712cd3ad60e3e93757522dde48f92e47c770eecebe7",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101331,7 +101331,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/50832",
         "sha256_fonte": "075d0355cce18114b5f9b09892f11850d55338611c79de4dcb1ff5a741f4183d",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101350,7 +101350,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/32324",
         "sha256_fonte": "71a37d01ad9b956fa93d1303d666366f4fc2740ad2ab7465d98075b4265b3819",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101369,7 +101369,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/30230",
         "sha256_fonte": "20996545c43f84ee64f988834b8fb881a1e40fb9f0085bc9df85cff103552759",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101389,7 +101389,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/35702",
         "sha256_fonte": "5e4cdb7287e39650d62ac541629aeb1b38b65e107da2c9b1b2bf69a378ca9d7c",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101408,7 +101408,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/52390",
         "sha256_fonte": "8de3f196cce60136657938716831217348989d40e0e9fc09fbb6f74364fca502",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101429,7 +101429,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/50609",
         "sha256_fonte": "63e9b549e0f74a8eaaaec7917ee43d7f8fc9aa2f5871c09f3875eb49421e83ce",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101474,7 +101474,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/36578",
         "sha256_fonte": "b99dea47a76fb602825733b288c977e25dbc384c2d1ace4bc67af70008b101d3",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101493,7 +101493,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/36082",
         "sha256_fonte": "778364e92ed8e1e359d4033320fa6f43d0e20b9ba2cfbbb8da960bc926546343",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101512,7 +101512,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/48346",
         "sha256_fonte": "42bc123b9217b0b59c3fcd4313c0884af8c08aa40982bf4c4d258c24d1d5c431",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101531,7 +101531,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/36699",
         "sha256_fonte": "0538892ed6d8d70fc92c19b81ce2e62acdd200e65e8aea7c3068148f916a4751",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101550,7 +101550,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/51269",
         "sha256_fonte": "4204a1ed56b1c6ca73c817899a3e133915243f3168008ac4ed2e449ea95936eb",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101569,7 +101569,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/52288",
         "sha256_fonte": "e956eab6c68c58c0ee371cc65a549da44567e4d781a7230a45713f8d79727608",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101588,7 +101588,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/36273",
         "sha256_fonte": "815c7fbc7d9537c05de6a53872942e1ef904092c5ec544e7f65e66d6ecbc3e68",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101607,7 +101607,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/51013",
         "sha256_fonte": "051f73157ef317267d819a11ed585392a4e6d3934d5837c5ac81918e8c77df79",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101626,7 +101626,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/33593",
         "sha256_fonte": "614e0f636a3558e229d39c8696142eda4e49d4082a2ea566cf551d19c62c9a6e",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101645,7 +101645,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/34097",
         "sha256_fonte": "9d3dcab2aafedd9bb9fa816460542e292e22bf233cfed8a1750fe5b79032c021",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101664,7 +101664,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/34600",
         "sha256_fonte": "02232028d637a4c1f57a81c156962caaadf28096e1a7d3ab08bd6ae4f95c70a4",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101683,7 +101683,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/52654",
         "sha256_fonte": "ceb5eec12fc6e2eb643af7b21cae4e9cbc61beddb0241d810f3a772fc14cb9a0",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101702,7 +101702,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/52655",
         "sha256_fonte": "0924fb47fe3c008700499c53150ef385a64b44d6eb09bea203fe5064ad5c7d73",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101721,7 +101721,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/52800",
         "sha256_fonte": "5e50d73bb66e305b1ba35bc346764086fe7baf511e21894c3dae2702099b59fa",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101740,7 +101740,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/52801",
         "sha256_fonte": "325d35a34ac3aafa438b352770d4a790eb83be2b1f2bf1a998dd23d22c276991",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101759,7 +101759,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/52947",
         "sha256_fonte": "e6d37c5fc8f82ca13f023b7389ab4c29a14e29f9ffb78f9585cd63dec41d2f64",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101778,7 +101778,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/52948",
         "sha256_fonte": "795d399af1794e09e3d42072bd79c57bec01ee084777f6ed6f0fbbf99a5e5dae",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101797,7 +101797,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/53130",
         "sha256_fonte": "0085c1b07deea9061b7bf5cc946e05fb7f16086c48b33f5bdac1d4cb21a0fe4f",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101816,7 +101816,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/53203",
         "sha256_fonte": "b0eee0149e742b803dc6b1fa545584ce7b680977514a7ea1d027618d9071124e",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101835,7 +101835,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/53233",
         "sha256_fonte": "ff77115fdd505da376cce1ad99d851ba321214129e2dd46bb743e0d28c2789a8",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101857,7 +101857,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/53469",
         "sha256_fonte": "96a0bb3ba1f89ed8227f095e49485ad84d7485e9063fc3e39ce45516e38e5185",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101876,7 +101876,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/53493",
         "sha256_fonte": "f709479eb3e1f4b7d67478676ec064fe37e322505c9b48d79b589d54d3b73dc5",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101890,14 +101890,14 @@
     },
     {
       "path": "estaduais/SC/decretos/2025/dec-1306-2025-id53564.md",
-      "sha256_md": "40e1539789c457856c5c80050df7628046c6a48692f78293d59be38aefb2178e",
+      "sha256_md": "6bbd2f96af4c4188e71c2264d96657f2d9e080060ab34ebd88476a99dadafbd7",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/53564",
-        "sha256_fonte": "73f4a4bdc095d3cbe98b3f3f6b8dd101b52f52bb3a4ea1d7e64ee9d53cb6f6cd",
+        "sha256_fonte": "db4fdbe58ec25677b3847c9a061e39470688feb167b067286fa67810925b23d0",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
         "detectado_por": "releitura por scripts/estados/sc.py, 2026-12-03",
         "trecho": {
@@ -101914,7 +101914,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/51950",
         "sha256_fonte": "76b51928678656af151d2125d94e639602680d6aed7840db4e1b6a92e807f0f4",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101933,7 +101933,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/51059",
         "sha256_fonte": "ed20e9e6c25755123757378721b1a09859a30a430b2eea2cc3fd48b3631f0d6d",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101952,7 +101952,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/50873",
         "sha256_fonte": "920cfcea5c4cf94404eff3b7aa6fc6d60d938189a66b7a25023f6c944e5f4cdd",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101971,7 +101971,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/50481",
         "sha256_fonte": "184d119927797e6b455b0834d6224537f1a5c776124f8d7d77a9b9ee2036ecc6",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -101990,7 +101990,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/50765",
         "sha256_fonte": "d39240214931f36ffb0e27cfc4d192d77a49382e241199c457fddcafa775a57c",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -102009,7 +102009,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/52631",
         "sha256_fonte": "8579595f6ef59207b017fb40f6559ff269465efe51257271d3c36c9e65726f48",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -102028,7 +102028,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/53849",
         "sha256_fonte": "1da54fc5e8e0909beec70cf7fc823343d1ea7af444fc7c4c35084152fa89b364",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -102047,7 +102047,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/53996",
         "sha256_fonte": "636108531b052ac5c2a9aaf200dfeb223b69f9f2373d637480974e57339e39bc",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -102069,7 +102069,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/54206",
         "sha256_fonte": "fdd63ca1260dbb13fe3f8b7c9b7377864b599f787d5020e5025bdcff1f8f9e35",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -102088,7 +102088,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/54243",
         "sha256_fonte": "e54173d8df92576186d1c1310887f69a4f7e1c34bd53d994b068e1bc766f1ff3",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -102107,7 +102107,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/54351",
         "sha256_fonte": "92546824b6f84f797b26bb6df86e606eb54103a5dd1cf94643cd1836d30c11c8",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -102126,7 +102126,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/54387",
         "sha256_fonte": "2995d3e748f521b66971d1a1f94734145db3ba7f47bf022e3ce60e98e327919d",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -102145,7 +102145,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/15518",
         "sha256_fonte": "9baddd63b25090c043b91f21e52bf1bde949e53c0a31770901f95c071fcd4d23",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -102168,7 +102168,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/21363",
         "sha256_fonte": "6a10ec0a1bc29487e6b8638a31c1a5023d47dc26f9e9f4d11dfe150d1c62cc8f",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -102188,7 +102188,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/1112",
         "sha256_fonte": "cb6dae7a0bb79024ed989c7b6d9de96d8f0210a143f6923a21da2582bb29ca9b",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -102207,7 +102207,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/9768",
         "sha256_fonte": "9e30566f9951e472c6f486d0260f3c9e3af7a911ee4af06d618480d858edd13d",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -102226,7 +102226,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/10749",
         "sha256_fonte": "a781d52b5b05b084f1b93cb53562ef0dc97c85e46ee69d27c0a2383d42f532ee",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -102245,7 +102245,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/10916",
         "sha256_fonte": "28748d4020ad90b0dcb575c01d3b1e7aa9939a98ff2640dc8c56d9e1518c2951",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -102264,7 +102264,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/10919",
         "sha256_fonte": "8a5361ae3368b65e97b08b8f9f15c4c987e92f8043ff5f31c4dc560c56b3831e",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -102283,7 +102283,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/10920",
         "sha256_fonte": "a6627081911ff225d50fa99d361d2747d731c58d9cf7b3045c44ca2d1c4a08f1",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -102302,7 +102302,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/10921",
         "sha256_fonte": "3c86a72968f4a77225528a1cf4f5ab2ff6dc9148e363eb2cdfba52e374e69efb",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -102321,7 +102321,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/12256",
         "sha256_fonte": "ba46fbee0e2404aef4fefdc7ca9d648364d4ff5cde536210794ecb605f0ab4fc",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -102340,7 +102340,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/14012",
         "sha256_fonte": "2edea9e337df7bca2104b8d33ae9c34b26a724d42c650f2e26e0fba07922b1e1",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -102359,7 +102359,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/15430",
         "sha256_fonte": "c466d79b2ebd961aad1219ff23af3c37f85e05a3ab1736fb88a95bff64431c55",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -102378,7 +102378,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/15940",
         "sha256_fonte": "cb72c0df37506f93cca95d99c239649e1137534a099b8439b9c78923884083b9",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -102422,7 +102422,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/16110",
         "sha256_fonte": "0b28f62fc8598fbffc757276350855f00b24230fd03e7dab455fe441d0a6cf02",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -102441,7 +102441,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/16416",
         "sha256_fonte": "1edbf97ee077bee627d208828acdb40da08d9e468ada900806e7b8c18379d940",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -102479,7 +102479,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/16952",
         "sha256_fonte": "03044e80d8eae4bade1d378a249125f3b459cd77d81629ef61e1847b652ecd69",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -102498,7 +102498,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/17518",
         "sha256_fonte": "7d64a84c5743c91b692364fe4221afb33dcbeb4ceb1c33b23fc0339ad5939497",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -102519,7 +102519,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/19931",
         "sha256_fonte": "ad15ecb4f3a52d55abba292fdbe41d539b48263494ede41fed585edb22e3c3ac",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -102538,7 +102538,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/19952",
         "sha256_fonte": "d6fba509bc6c9b8fff461019fcaef899d5c786269b701b9bbfc014c6b67d7061",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -102561,7 +102561,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/20236",
         "sha256_fonte": "e7b614cfcd7221ebac4cbfc0375b2d20ed441494d43d04bdd270bd541c89b7f0",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -102580,7 +102580,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/21859",
         "sha256_fonte": "af4bd48cc9e419e7472e8c877b769837bc79f53dade1ede31ea6b806677f0f93",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -102599,7 +102599,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/15643",
         "sha256_fonte": "9799d522d5d61cc9940b23cc349ffb30f20e31d0caf12a438d13803727080ec0",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -102618,7 +102618,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/16352",
         "sha256_fonte": "aa08530046a490940e58f127f403e1a08c0bb3f9585baf303247a64da7049283",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -102637,7 +102637,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/17299",
         "sha256_fonte": "6080c812f90d879032659c59b0350cfe2409df9749782bad0b4a0f534ec882c1",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -102658,7 +102658,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/53026",
         "sha256_fonte": "eb951da4cbdd2d6a6623828830be3f96829c047c14b739e642ca80760d7f7b60",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -102678,7 +102678,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/21627",
         "sha256_fonte": "cca8c6843ef76892309bfcda2b52934e4f331d88f0987879d9889c8786418dd2",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -102706,7 +102706,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/44930",
         "sha256_fonte": "922b8b886aaafe107388fad1552a0d680ecd2b881b190bfb942feb1a76bb4192",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -102725,7 +102725,7 @@
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
         "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
-        "sha256_manifesto": "04dbf76a1be93f4aa1df35f7de4c98a3def2e7a12790e87abc8e346bd90a645d",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
         "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/53009",
         "sha256_fonte": "613b9ad869d4bf318651d5bead645a954113641eec5c001c73152c14833bed71",
         "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
@@ -102734,6 +102734,44 @@
           "imagens": [
             "data:image/png;base64, sha256 cc50d5ac129f31269b0bab65531cb287438e066363e7288aba5eb76658d20479",
             "data:image/png;base64, sha256 b19de4ae1687da6e35dceb3573e4949904c371b97a6ecb1b38539dbffd944e4e"
+          ]
+        }
+      }
+    },
+    {
+      "path": "estaduais/SC/decretos/2026/dec-1767-2026-id54591.md",
+      "sha256_md": "4217b67c1d0947fd1a2593c30cd426142437558ebdaf9ddfe4269dfabd1ab325",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
+        "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/54591",
+        "sha256_fonte": "fc712511f15db7e1d197b24f4710d03894c0337c3bc01de6fbef2ec686561be2",
+        "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
+        "detectado_por": "releitura por scripts/estados/sc.py, 2026-12-23",
+        "trecho": {
+          "imagens": [
+            "data:image/jpeg;base64, sha256 f0b619429f54b11ccc2dfb5b24ed5dc564c4a137b1e6724b5be55d74e4a363e8"
+          ]
+        }
+      }
+    },
+    {
+      "path": "estaduais/SC/decretos/2026/dec-1820-2026-id54682.md",
+      "sha256_md": "0619f5a097a653facceed438511ad37366b5c1caefaf8b484cb117896752febc",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "manifesto": "estaduais/SC/_anexos_pendentes.jsonl",
+        "sha256_manifesto": "00b68cd52291193a9d5ff4a1957a04de5c1e327c17365a994fb70d89b9082a78",
+        "fonte": "https://leis.alesc.sc.gov.br/ato-normativo/54682",
+        "sha256_fonte": "d52f29d972680d33510fb0eb733ca5d69e4255e7703bb1d036683dd3c0e41521",
+        "regra": "scripts/estados/sc.py: o anexo ou a imagem sem transcrição não retém o ato; as demais travas valem",
+        "detectado_por": "releitura por scripts/estados/sc.py, 2026-12-23",
+        "trecho": {
+          "imagens": [
+            "data:image/gif;base64, sha256 6ea4d98b64e3f5c3aa555bd4bf887207d996bea8debf083411aeda30be7d5ebe"
           ]
         }
       }

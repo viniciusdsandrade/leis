@@ -1,13 +1,15 @@
 """Santa Catarina — Legislação SC (ALESC, leis.alesc.sc.gov.br).
 
-Não há índice estruturado público: percorre os IDs de /ato-normativo/{id}, que devolvem o documento (Word convertido, com
-anotações de alterações) e, no og:title, o tipo, o número e a data do ato no catálogo. De cerca de um quinto dos atos, quase
-todos decretos da década de 1990, o catálogo só traz a ficha (data, publicação e ementa), sem o texto.
+Não há índice estruturado público: percorre os IDs de /ato-normativo/{id}. Desde outubro de 2026 essa página traz só a ficha do
+catálogo (tipo, número e data no og:title, ementa, vigência e publicação), e o documento (Word convertido, com anotações de
+alterações) vem num quadro, em /ato-normativo/{id}/documento. Antes, a própria página trazia o documento. De cerca de um quinto
+dos atos, quase todos decretos da década de 1990, a ALESC só tem a ficha (data, publicação e ementa), sem o texto.
 """
 import base64
 import collections
 import html as htmllib
 import datetime as dt
+import glob
 import gzip
 import hashlib
 import os
@@ -195,6 +197,26 @@ def norma_revogada(html, cabeca):
     return True if re.search(r"(?m)^\s*(?:CONSOLIDADA E )?REVOGAD[AO] (?:PELAS?|PELOS?|INTEGRALMENTE|TOTALMENTE)\b", notas) else None
 
 
+def informacoes(pagina):
+    """O que o painel "Informações" da página do ato diz: ementa, publicacao e data_publicacao ({} na página antiga)."""
+    def texto(trecho):
+        return " ".join(htmllib.unescape(re.sub(r"<[^>]+>", "", trecho)).split())
+
+    painel = re.search(r'<div class="ato-dados">(.*?)</aside>', pagina, re.S)
+    if not painel:
+        return {}
+    campos, m = {}, re.search(r'<p class="ato-dados-ementa">(.*?)</p>', painel[1], re.S)
+    if m and texto(m[1]):
+        campos["ementa"] = texto(m[1])
+    linhas = {texto(a): b for a, b in re.findall(r"<dt>(.*?)</dt><dd>(.*?)</dd>", painel[1], re.S)}
+    publicacoes = [texto(x) for x in re.findall(r"<a\b[^>]*>(.*?)</a>", linhas.get("Publicação", ""), re.S)] or [texto(linhas.get("Publicação", ""))]
+    m = re.search(r"\b(\d\d?)/(\d\d?)/(\d{4})\b", publicacoes[0])
+    if m:
+        campos["publicacao"] = "; ".join(publicacoes)
+        campos["data_publicacao"] = iso(m[3], m[2], m[1])
+    return campos
+
+
 def por_extenso(data):
     ano, mes, dia = data.split("-")
     nomes = [m for m in MESES if m not in ("marco", "agôsto")]
@@ -249,13 +271,17 @@ def primeira_linha(corpo):
     return next((ln for ln in map(limpar, corpo.splitlines()) if ln), "")[:150]
 
 
-def processar(id_):
-    url = f"{BASE}/ato-normativo/{id_}"
-    st, bruto, ctype = rede.get(url, timeout=180)
-    if st == 404:
-        return "inexistente", None
-    if st != 200 or not bruto:
-        return "sem_texto", {"id": id_, "http": st}
+def documento_de_outro_ato(pagina, corpo):
+    """O motivo, se o quadro traz o documento de outro ato: número e data da epígrafe diferentes dos da ficha (a da Lei 20.152/2026
+    serve a Lei 10.656/1998, que ela altera). Um dos dois sozinho pode ser erro de digitação."""
+    cat, ep = catalogo(pagina), epigrafe(corpo)
+    if cat and ep and cat["numero"] and cat["data"] and ep[2] and cat["numero"] != ep[0] and cat["data"] != ep[2]:
+        return f"a fonte serve o documento de outro ato: {primeira_linha(corpo)[:80]} (ficha: {cat['titulo'][:80]})"
+    return ""
+
+
+def guardar_captura(id_, bruto):
+    """A resposta como veio, em _fonte/respostas/<id>/<SHA-256>.html.gz."""
     captura = os.path.join(RAIZ_ESTADUAIS, UF, "_fonte", "respostas", str(id_), hashlib.sha256(bruto).hexdigest() + ".html.gz")
     os.makedirs(os.path.dirname(captura), exist_ok=True)
     try:
@@ -268,14 +294,33 @@ def processar(id_):
             temporario = f.name
             f.write(gzip.compress(bruto))
         os.replace(temporario, captura)
+
+
+def processar(id_):
+    url = f"{BASE}/ato-normativo/{id_}"
+    st, bruto, ctype = rede.get(url, timeout=180)
+    if st == 404:
+        return "inexistente", None
+    if st != 200 or not bruto:
+        return "sem_texto", {"id": id_, "http": st}
+    guardar_captura(id_, bruto)
+    pagina = decodificar(bruto, ctype)
+    quadro = re.search(rf'<iframe\b[^>]*\bsrc="(/ato-normativo/{id_}/documento)"', pagina)
+    if quadro:
+        st, bruto, ctype = rede.get(BASE + quadro[1], timeout=180)
+        if st != 200 or not bruto:
+            return "sem_texto", {"id": id_, "http": st, "motivo": "o quadro com o documento não respondeu"}
+        guardar_captura(id_, bruto)
     html = releitura.sem_ordinal_tachado(decodificar(bruto, ctype))  # a ALESC usa <s> para o "º" sobrescrito
     m = re.search(r'<meta name="dc:title" content="([^"]*)"', html)
     titulo = " ".join(htmllib.unescape(m.group(1)).split()) if m else ""
     corpo = html_para_md(html)
-    dados = cabecalho(html, corpo, titulo)
+    if quadro and (troca := documento_de_outro_ato(pagina, corpo)):
+        return "sem_texto", {"id": id_, "motivo": troca}
+    dados = cabecalho(pagina if quadro else html, corpo, titulo)
     if not dados:
         return "fora_escopo", None
-    campos = ficha(corpo)
+    campos, painel = ficha(corpo), informacoes(pagina)
     if campos:
         dados.update(numero=campos["numero"], data=campos["data"], ano=campos["data"][:4] or "sem-ano",
                      titulo=f"Decreto nº {com_ponto(campos['numero'])}, de {por_extenso(campos['data'])}")
@@ -293,10 +338,10 @@ def processar(id_):
         ("tipo", nome),
         ("numero", dados["numero"]),
         ("data", dados["data"]),
-        ("ementa", campos.get("ementa")),
+        ("ementa", campos.get("ementa") or painel.get("ementa")),
         ("revogada", campos.get("revogada", norma_revogada(html, cabeca))),
-        ("publicacao", campos.get("publicacao")),
-        ("data_publicacao", campos.get("data_publicacao") or None),
+        ("publicacao", campos.get("publicacao") or painel.get("publicacao")),
+        ("data_publicacao", campos.get("data_publicacao") or painel.get("data_publicacao") or None),
         ("versao_texto", VERSAO_FICHA if campos else "texto anotado da ALESC"),
         ("fonte", url),
     ]
@@ -416,6 +461,73 @@ def reler_ato(caminho, id_, hoje):
     return situacao, f"---\n{releitura.novo_cabecalho(cabecalho_, campos, hoje)}\n---\n{titulo}\n\n{novo}\n", imagens, sha
 
 
+def alterados(pagina, relacao="(?:Altera|Revoga)(?: Parcialmente)? Documento"):
+    """IDs dos atos que a ficha diz que este altera ou revoga."""
+    achados = set()
+    for grupo in re.findall(r'<section class="relacionamentos-grupo">(.*?)</section>', pagina, re.S):
+        if re.search(rf">{relacao}<", grupo):
+            achados.update(re.findall(r'href="/ato-normativo/(\d+)"', grupo))
+    return achados
+
+
+def nota_de_revogacao(novo, antigo):
+    """"Revogado pelo Decreto 1.820/2026", se o artigo de revogações do ato `novo` traz o `antigo` inteiro, e não um dispositivo dele. A ficha
+    do ato novo diz isso às vezes antes de a ALESC anotar o antigo."""
+    def campos(texto):
+        cab = releitura.cabecalho_e_corpo(texto)[0]
+        return [(re.search(rf'(?m)^{c}: "?([^"\n]*)', cab) or ["", ""])[1] for c in ("tipo", "numero", "data")]
+    tipo, numero, data = campos(novo)
+    alvo = re.escape(com_ponto(re.sub(r"\D", "", campos(antigo)[1]) or "0"))
+    corpo = " ".join(releitura.cabecalho_e_corpo(novo)[2].split())
+    for trecho in re.findall(r"(?i)\bficam? revogad[ao]s?\b(.{0,3000})", corpo):
+        trecho = re.split(r"\*\*Art\. |Florianópolis, \d", trecho)[0]
+        if re.search(rf"(?i)(?<!\w)[oa]s? (?:Decretos?|Leis?|Resolu[çc])[^;]{{0,40}}? n[º°o]s? {alvo}(?![\d.]\d)", trecho):
+            return f"Revogad{'o pelo' if tipo.startswith('Decreto') else 'o pela'} {tipo} {com_ponto(re.sub(r'[^0-9]', '', numero))}/{data[:4]}"
+    return ""
+
+
+def atualizar(novos, aplicar):
+    """Busca de novo o texto dos atos do acervo que os atos `novos` (IDs já coletados) alteram ou revogam, e regrava o que mudou."""
+    respostas, hoje = os.path.join(RAIZ_ESTADUAIS, UF, "_fonte", "respostas"), dt.date.today().isoformat()
+    arquivos = {}
+    for base, pastas, nomes in os.walk(os.path.join(RAIZ_ESTADUAIS, UF)):
+        pastas[:] = [x for x in pastas if not x.startswith("_")]
+        arquivos.update({m[1]: os.path.join(base, n) for n in nomes if (m := re.search(r"-id(\d+)\.md$", n))})
+    velhos, quem_revoga = set(), {}
+    for id_ in map(str, novos):
+        for captura in glob.glob(os.path.join(respostas, id_, "*.html.gz")):
+            with gzip.open(captura, "rb") as f:
+                pagina = f.read().decode("utf-8", "replace")
+            velhos |= alterados(pagina)
+            quem_revoga.update(dict.fromkeys(alterados(pagina, "Revoga Documento"), id_))
+    conta = collections.Counter()
+    for id_ in sorted((velhos - {str(x) for x in novos}) & set(arquivos), key=int):
+        st, bruto, _ = rede.get(f"{BASE}/ato-normativo/{id_}/documento", timeout=180)
+        if st != 200 or not bruto:
+            conta[f"http {st}"] += 1
+            continue
+        guardar_captura(id_, bruto)
+        with gzip.open(os.path.join(respostas, id_ + ".html.gz"), "wb") as f:  # a que reler_ato lê
+            f.write(bruto)
+        situacao, texto, _imagens, _sha = reler_ato(arquivos[id_], id_, hoje)
+        conta["a página não traz o que o arquivo tem" if situacao.startswith("a página") else situacao] += 1
+        if quem_revoga.get(id_) in arquivos:
+            with open(arquivos[id_], encoding="utf-8") as f, open(arquivos[quem_revoga[id_]], encoding="utf-8") as g:
+                atual, novo = texto or f.read(), g.read()
+            cabecalho_, titulo, corpo = releitura.cabecalho_e_corpo(atual)
+            if "\nrevogada: true" not in cabecalho_:
+                nota = nota_de_revogacao(novo, atual)
+                situacao += f"; {nota or 'a ficha a diz revogada, mas o texto do ato novo não prova'}"
+                if nota:
+                    texto = f"---\n{releitura.novo_cabecalho(cabecalho_, [('revogada', True), ('situacao', nota)], hoje)}\n---\n{titulo}\n\n{corpo}\n"
+        print(f"[{UF}] {os.path.basename(arquivos[id_])}: {situacao}", flush=True)
+        if texto and aplicar:
+            with open(arquivos[id_] + ".tmp", "w", encoding="utf-8") as f:
+                f.write(texto)
+            os.replace(arquivos[id_] + ".tmp", arquivos[id_])
+    print(f"[{UF}] atos alterados pelos {len(novos)} novos:", dict(conta), flush=True)
+
+
 def reler(aplicar):
     hoje, conta, linhas, raiz = dt.date.today().isoformat(), collections.Counter(), [], os.path.dirname(RAIZ_ESTADUAIS)
     for base, pastas, arquivos in os.walk(os.path.join(RAIZ_ESTADUAIS, UF)):
@@ -444,6 +556,10 @@ def reler(aplicar):
 if __name__ == "__main__":
     if "--reler" in sys.argv:  # relê as páginas em cache dos atos publicados; com --aplica, regrava
         reler(aplicar="--aplica" in sys.argv)
+        sys.exit()
+    if "--atualizar" in sys.argv:  # --atualizar 54570-54890: busca de novo os atos que esses, já coletados, alteram; com --aplica, regrava
+        primeiro, ultimo = map(int, sys.argv[sys.argv.index("--atualizar") + 1].split("-"))
+        atualizar(range(primeiro, ultimo + 1), aplicar="--aplica" in sys.argv)
         sys.exit()
     ids = list(range(ID_MAX, 0, -1))
     if "--inicio" in sys.argv:
