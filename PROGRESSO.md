@@ -1,20 +1,20 @@
 # Progresso
 
-Gerado em 23/12/2026 19:58:10 (America/Recife). Escopo: `scripts/plano.py`.
+Gerado em 23/12/2026 19:59:13 (America/Recife). Escopo: `scripts/plano.py`.
 
 Percentuais usam somente documentos e metas das séries com universo estimado ou contado. Séries sem meta ficam fora do cálculo. Cada série contribui até sua própria meta. Volume não comprova integralidade das fontes ou qualidade das conversões.
 
-**1.636.493 documentos · 1.480.771 / ~12.915.029 nas séries com meta (11.5%) · 29.897 sem meta**
+**1.636.491 documentos · 1.480.769 / ~12.915.029 nas séries com meta (11.5%) · 29.897 sem meta**
 
 ![progresso](progresso.svg)
 
-Há 79.153 pendências de integralidade registradas em [registro auditável](scripts/dados/pendencias-integralidade-publicadas/), um arquivo por pasta do acervo. Esses documentos ficam fora da contagem até validação; seus textos e histórico são preservados.
+Há 79.155 pendências de integralidade registradas em [registro auditável](scripts/dados/pendencias-integralidade-publicadas/), um arquivo por pasta do acervo. Esses documentos ficam fora da contagem até validação; seus textos e histórico são preservados.
 
 ## Fase 1 — legislação federal e leis estaduais
 
 Planalto, Senado, Câmara e assembleias.
 
-541.033 documentos · 535.056 / ~587.430 nas séries com meta (91.1%) · 0 sem meta
+541.032 documentos · 535.055 / ~587.430 nas séries com meta (91.1%) · 0 sem meta
 
 ### Constituição Federal
 
@@ -80,14 +80,14 @@ Decretos de promulgação de tratados: contados por esse índice, porque os arqu
 
 ### Leis estaduais e distritais
 
-326.382 documentos · 320.434 / ~347.467 nas séries com meta (92.2%) · 0 sem meta
+326.381 documentos · 320.433 / ~347.467 nas séries com meta (92.2%) · 0 sem meta
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
 | ✅ | Constituições estaduais e Lei Orgânica do DF | 27 | 27 | `estaduais/*/constituicao`, `estaduais/*/lei-organica` | Assembleias e Casas Civis |
 | 🟦 | Constituições estaduais históricas | 15 | 40 | `estaduais/*/constituicoes-historicas` | Assembleias |
 | 🟦 | Emendas constitucionais estaduais | 2.178 | 2.200 | `estaduais/*/emendas-constitucionais` | Assembleias |
-| 🟦 | Leis ordinárias estaduais | 304.197 | 330.000 | `estaduais/*/leis-ordinarias` | 19 scripts, uma fonte por UF |
+| 🟦 | Leis ordinárias estaduais | 304.196 | 330.000 | `estaduais/*/leis-ordinarias` | 19 scripts, uma fonte por UF |
 | 🟦 | Leis complementares estaduais | 12.817 | 14.000 | `estaduais/*/leis-complementares` | 19 scripts, uma fonte por UF |
 | ✅ | Decretos-leis e leis delegadas estaduais | 5.094 | 600 | `estaduais/*/decretos-lei`, `estaduais/*/leis-delegadas`, `estaduais/*/decretos-lei-complementares` | Assembleias |
 | ✅ | Leis promulgadas, constitucionais e emendas à Lei Orgânica | 2.054 | 600 | `estaduais/*/leis-promulgadas`, `estaduais/*/leis-constitucionais`, `estaduais/*/emendas-lei-organica` | Assembleias |
@@ -96,7 +96,7 @@ Decretos de promulgação de tratados: contados por esse índice, porque os arqu
 
 Diários oficiais e portais de órgãos e tribunais.
 
-900.769 documentos · 764.862 / ~1.994.886 nas séries com meta (38.3%) · 16.059 sem meta
+900.768 documentos · 764.861 / ~1.994.886 nas séries com meta (38.3%) · 16.059 sem meta
 
 ### Infralegal — tributário
 
@@ -289,7 +289,7 @@ Diários oficiais e portais de órgãos e tribunais.
 
 ### Decretos dos governadores
 
-465.878 documentos · 460.621 / ~1.519.588 nas séries com meta (30.3%) · 0 sem meta
+465.877 documentos · 460.620 / ~1.519.588 nas séries com meta (30.3%) · 0 sem meta
 
 | | Tipo de norma | Tem | Meta | Pasta | Fonte |
 | :-: | --- | ---: | ---: | --- | --- |
@@ -311,7 +311,7 @@ Diários oficiais e portais de órgãos e tribunais.
 | 🟦 | Pernambuco (PE) | 34.356 | 61.462 | `estaduais/PE/decretos` | Alepe Legis |
 | 🟦 | Piauí (PI) | 139 | 24.870 | `estaduais/PI/decretos` | Diário Oficial |
 | 🟦 | Paraná (PR) | 81.268 | 94.925 | `estaduais/PR/decretos` | Sistema Estadual de Legislação, da Casa Civil |
-| 🟦 | Rio de Janeiro (RJ) | 11.525 | 50.564 | `estaduais/RJ/decretos` | ALERJ (1994 a 2009) e Diário Oficial (desde 2010) |
+| 🟦 | Rio de Janeiro (RJ) | 11.524 | 50.564 | `estaduais/RJ/decretos` | ALERJ (1994 a 2009) e Diário Oficial (desde 2010) |
 | ⬜️ | Rio Grande do Norte (RN) | 0 | 36.087 | `estaduais/RN/decretos` | Diário Oficial |
 | ⬜️ | Rondônia (RO) | 0 | 32.330 | `estaduais/RO/decretos` | Consulegis, da Casa Civil |
 | ⬜️ | Roraima (RR) | 0 | 42.004 | `estaduais/RR/decretos` | Diário Oficial |

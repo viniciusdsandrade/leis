@@ -1009,6 +1009,30 @@
         "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
         "detectado_por": "releitura das páginas guardadas em 2026-12-23"
       }
+    },
+    {
+      "path": "estaduais/RJ/decretos/2001/dec-28674-2001-30937fb9af.md",
+      "sha256_md": "209ff91e6a721aadf5129d73a774c4da519626ad8dbc50b301164bad556e28ae",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "A página da fonte traz como imagem parte do ato (quadro, mapa, organograma ou fórmula), sem transcrição: o arquivo tem o texto do ato, sem o conteúdo da imagem.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2RlY2VzdC5uc2YvYTkxMmExZGViNTQwN2QzNjgzMjU2OWQwMDA2Zjk5ZDkvMzA5MzdmYjlhZmU5N2Y0MzgzMjU2ZDg3MDA2OWQ1NTQ%2FT3BlbkRvY3VtZW50",
+        "imagens": 3,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/RJ/leis-ordinarias/2005/lei-4620-2005-e6b71c2f18.md",
+      "sha256_md": "81361df37210ddca16fa80e876cadcfd988b0cc82387ffce053c548af25915f0",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "A página da fonte traz anexo em arquivo ligado ao texto, sem transcrição: o arquivo tem o texto do ato, sem o conteúdo do anexo.",
+      "evidencia": {
+        "fonte": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2U2YjcxYzJmMTg4M2YzNTk4MzI1NzA5OTAwNmEzZDU0P09wZW5Eb2N1bWVudA%3D%3D",
+        "imagens": 1,
+        "regra": "imagem no campo do texto que não é peça da página nem a rubrica entre a data e o nome de quem assina",
+        "detectado_por": "releitura das páginas guardadas em 2026-12-23"
+      }
     }
   ]
 }
