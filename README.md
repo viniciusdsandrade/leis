@@ -34,16 +34,16 @@ estado, município e órgão, e os anos sem nenhuma norma.
 
 ## O acervo
 
-Em 23/12/2026 eram **1.626.633 documentos**. As contagens por série, com meta, fonte e pasta,
+Em 23/12/2026 eram **1.641.378 documentos**. As contagens por série, com meta, fonte e pasta,
 são regeneradas a cada commit em **[PROGRESSO.md](PROGRESSO.md)**, a partir do escopo definido em
 [`scripts/plano.py`](scripts/plano.py).
 
 | Fase | Escopo | Documentos | Cobertura da meta |
 | --- | --- | ---: | ---: |
-| 1 | Legislação federal e leis estaduais | 532.530 | 92,2% |
+| 1 | Legislação federal e leis estaduais | 547.275 | 92,1% |
 | 2 | Infralegal e jurisprudência | 899.410 | 38,3% |
 | 3 | Direito municipal | 194.693 | 1,8% |
-| | **Total** | **1.626.633** | |
+| | **Total** | **1.641.378** | |
 
 [COBERTURA.md](COBERTURA.md) traz os números por esfera e tipo, com as lacunas.
 [estatisticas.html](estatisticas.html) reúne gráficos sobre o acervo num arquivo único, que abre
@@ -65,6 +65,7 @@ coletadas e conferidas aqui, além de 34.020 normas de colaboradores, revisadas 
 | **Paraná** | 125.083 normas líquidas no texto compilado da Casa Civil (`legislacao.pr.gov.br`): 24.478 leis ordinárias (1822 a 2026, já descontada 1 duplicata removida), 307 leis complementares (1972 a 2026), 54 emendas constitucionais (1993 a 2024; somam 61 com as 7 anteriores e 125.091 com a Constituição), 93.226 decretos (1988 a 2026 e os 10 anteriores que a fonte lista, de 1894 a 1987), 4.242 resoluções (1995 a 2026) e 2.776 portarias (1992 a 2026); o anexo em PDF com camada textual, em Word ou em LibreOffice entra transcrito no fim do ato, e o que não dá transcrição fiel (PDF escaneado ou com imagem, documento que só traz imagem, planilha, RTF, imagem solta) fica identificado no arquivo e no registro de pendências de integralidade, sem contar no progresso (12.675 atos); os 1.259 números que a fonte cadastra mais de uma vez estão agrupados em `estaduais/PR/cadastros-repetidos.json`; limite: 19 atos retidos com o motivo em `estaduais/PR/_falhas.jsonl`; o servidor bloqueia acima de cerca de 15 req/min | #59, #61, #64, #70 a #83, #85 a #88, #91, #94, #102, #107, #114, #119, #122 a #125, #135, #138, #142, #143, #145 a #147, #152, #156, #159, #160, #162, #165 a #187, #189 a #195, #200 a #207, #211 a #223, #226, #230 a #232 |
 | **São Paulo (capital)** | 6.738 atos do Catálogo de Legislação Municipal da Prefeitura (`legislacao.prefeitura.sp.gov.br`), no texto compilado: 1.039 leis ordinárias e 5.699 decretos de 2021 a 2026; 88 entram sem o anexo ou a imagem do corpo, como pendência de integralidade; limite: 8 atos retidos em `municipais/SP/sao-paulo/_falhas.jsonl`, e os anos anteriores a 2021 ainda não foram coletados | #225, #227 a #229, #233, #235, #241, #253 |
 | **Decretos federais** | 27.930 decretos do Executivo de 1889 a 2026, de `normas.leg.br`: 10.474 de 1889 a 1919, 6.120 de 1920 a 1939 e 1.143 de 1940 em diante nos primeiros lotes, 2.860 liberados por regra testada (1.196 pela epígrafe com defeito de grafia, 948 decretos de publicação, 452 com a data errada só na epígrafe e 264 publicados sem as imagens da página, como pendência de integralidade) e 7.333 que estavam retidos: 5.328 sem o anexo, que a página da fonte não traz (também pendência de integralidade), e 2.005 em que a ementa confirma o decreto apesar do erro de digitação no número, na data ou na epígrafe, com a divergência anotada no arquivo; limite: 2.129 normas federais que faltam, com o motivo em `federal/_falhas.jsonl` (1.885 não têm texto na base do Senado) | #126, #129, #131, #133, #136, #141, #148, #149, #154, #155, #375 |
+| **Atos do Império e do Reino** | 14.642 atos de 1811 a 1888: 9.728 decretos do Executivo (`normas.leg.br`) e, da base do Senado (`legis.senado.leg.br`), que transcreve a Coleção das Leis do Império, 3.915 decretos do Poder Legislativo, 813 decretos não numerados e 186 alvarás, cartas, manifestos e proclamações; da mesma base vêm 426 decretos do Poder Legislativo de 1895 a 1944 e 22 resoluções do Senado de 2026; 346 entram sem um anexo ou uma imagem que a fonte não transcreve, como pendência de integralidade; limite: cerca de 1.650 atos do Império estão fora, em `federal/_falhas.jsonl` e `federal/_falhas_senado.jsonl`; de 1.469 deles a fonte só tem a ficha, sem o texto | #414 |
 | **Banco Central e CMN** | 12.744 normativos do portal do Banco Central (`www.bcb.gov.br`): 4.825 resoluções (1965 a 2026), 3.752 circulares (1965 a 2020), 3.852 cartas circulares (1968 a 2020) e 315 instruções normativas (2020 a 2026); 485 entram sem o anexo em imagem, como pendência de integralidade; limite: 457 retidos em `reguladores/bcb/_falhas.jsonl` | #127, #130, #132, #144, #151, #153 |
 | **CONFAZ** | 15.741 atos do portal do conselho (`www.confaz.fazenda.gov.br`): 6.628 convênios (1970 a 2026), 3.119 protocolos (1967 a 2026), 836 ajustes SINIEF (1971 a 2026), 3.871 despachos (1999 a 2026) e 1.287 atos COTEPE (1977 a 2026); 389 entram sem as imagens do corpo, como pendência de integralidade; limite: 493 retidos em `reguladores/confaz/_falhas.jsonl` | #150, #157, #158, #161, #164, #196, #198, #208, #209 |
 | **CONAMA** | 471 resoluções de 1984 a 2016, do portal do conselho (`conama.mma.gov.br`), coletadas com a exceção ao `robots.txt` registrada no coletor; somam 497 com as 26 anteriores | #128, #134, #137, #139, #140 |
@@ -250,7 +251,7 @@ dia, não mostrava mudança nenhuma.
 | Esfera ou UF | Fonte | Texto |
 | --- | --- | --- |
 | Constituição | Planalto | texto compilado; edição e data no cabeçalho |
-| Federal | Dados abertos do Senado (índice), normas.leg.br (texto e relações entre as normas), a página de legislação do Senado (atos institucionais e complementares) e Planalto (decretos até 2000 e texto compilado das normas mudadas depois da publicação) | compilado vigente quando existe; senão, a publicação original |
+| Federal | Dados abertos do Senado (índice), normas.leg.br (texto e relações entre as normas), a página de legislação do Senado (atos institucionais e complementares, atos do Império e o que o normas.leg.br não tem) e Planalto (decretos até 2000 e texto compilado das normas mudadas depois da publicação) | compilado vigente quando existe; senão, a publicação original |
 | AC, AL, AM, PB, PI, RO, RR, TO | SAPL das Assembleias (API REST); no AC, também o Legis (`legis.ac.gov.br`), única fonte de 2010 em diante; no TO, até 2019, o portal da Assembleia (`www.al.to.leg.br`) | PDF anexado, com OCR quando escaneado. Na PB, 11.259 normas têm só o texto que o escâner reconheceu, e agora dizem isso no começo; as 1.646 mais estragadas foram lidas de novo da imagem; em RR são 2.814, com 997 relidas |
 | AP | e-Legis da Assembleia | HTML do texto integral (em 1.118 atos, o do projeto ou da redação final, único que a fonte traz, como diz `versao_texto`); Constituição consolidada em PDF |
 | BA | Portal de Legislação (Casa Civil) | HTML |
@@ -431,6 +432,7 @@ python3 -I scripts/estados/sp.py                  # um estado por script
 python3 -I scripts/estados/sapl.py baixar PB      # estados com SAPL
 python3 -I scripts/baixar_organicas_sapl.py --modo legislacao --host sapl.campinas.sp.leg.br --siglas LEI --ano 1995 --rps 1
 python3 -I scripts/baixar_bibjuri_campinas.py --tipo decreto --de 1970 --ate 1979
+python3 -I scripts/baixar_senado_publicacoes.py --tipos DPL-n,DEC-sn,ALV --rps 1.5   # o texto que só a base do Senado tem
 python3 -I scripts/baixar_dou.py --de 2026-10-01 --ate 2026-10-31 --orgaos contran
 
 # diários municipais da SIGPUB: duas colunas por página; lê pela geometria e remonta todas as normas de cada edição

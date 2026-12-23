@@ -1,0 +1,22 @@
+{
+  "data": "2026-12-23",
+  "criterio": "Textos preservados; integralidade não validada. Pendências não contam para progresso até revisão com fonte complementar. Estado conservador não afirma ausência definitiva.",
+  "pendentes": [
+    {
+      "path": "federal/decretos-legislativos/1918/dpl-3644-1918-12-31.md",
+      "sha256_md": "62b7a456c4cf11f9f37a7b09a28448f1b2e2d9cc2b7f29e7f37a67cec3af60ab",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "manifesto": "federal/_conteudo_visual_pendente.jsonl",
+        "sha256_manifesto": "1bd2135876c13ec4dc6e66c5c05a5006602a00585ba890307b476e800f7c1991",
+        "fonte": "https://legis.senado.leg.br/norma/598056",
+        "sha256_fonte": "7f9e81457d6603de31db63e6a61ff7fcaec4b243bad9669884054a0c01e12c4f",
+        "regra": "--visual-pendente",
+        "trecho": {
+          "imagens": 2
+        }
+      }
+    }
+  ]
+}

@@ -13,8 +13,8 @@ MESES = {nome: n for n, nome in enumerate(
 EPIGRAFE = re.compile(
     r"^DECRETO\s+(?:N(?:UMERO)?[.º°O\s]*)?"
     r"(?P<numero>\d[\d.,]*(?:\s*[-–]\s*[A-Z])?)"
-    r"\s*[,;:.–—-]*\s*(?:DE\s*)?"
-    r"(?P<dia>\d{1,2})[º°]?\s*(?:DE\s*)?(?P<mes>JANEIRO|FEVEREIRO|MARCO|ABRIL|MAIO|JUNHO|JULHO|AGOSTO|SETEMBRO|OUTUBRO|NOVEMBRO|DEZEMBRO)\s*[,;]?\s*(?:DE\s*)?"
+    r"\s*[,;:.–—-]*\s*(?:D[EO]\s*)?"
+    r"(?P<dia>\d{1,2})[º°]?\s*(?:DE\s*)?(?P<mes>JANEIRO|FEVEREIRO|MARCO|ABRIL|MAIO|JUNHO|JULHO|AGOSTO|SETEMBRO|OUTUBRO|NOVEMBRO|DEZEMBRO)\s*[,;]?\s*(?:D[EO]\s*)?"
     r"(?P<ano>[12]\.?\d{3})(?!\d)"
 )
 
@@ -34,8 +34,8 @@ EPIGRAFE_GRAFIA = re.compile(
     r"^(?:\(\s*\)\s*)?(?P<palavra>D[A-Z0]{4,8}?)\s*(?:DE\s+)?(?:N(?:UMERO)?\s*[.º°\uf0b0O]{0,3}\s*)?"
     r"(?P<numero>\d{1,3}(?:[.,]?\s?\d{3})+|\d+)"
     r"(?:\s*[-–]?\s*(?P<letra>[A-NP-Z])(?![A-Z0-9]))?(?:\s*\(\s*\))?"
-    r"[\s,;:.–—-]+(?:DE\s*)?"
-    r"(?P<dia>\d{1,2})[º°]?\s*(?:DE\s*)?(?P<mes>" + "|".join(MESES) + r")\s*[,;]?\s*(?:DE\s*)?"
+    r"[\s,;:.–—-]+(?:D[EO]\s*)?"
+    r"(?P<dia>\d{1,2})[º°]?\s*(?:DE\s*)?(?P<mes>" + "|".join(MESES) + r")\s*[,;]?\s*(?:D[EO]\s*)?"
     r"(?P<ano>[12]\.?\d{3})(?!\d)"
 )
 

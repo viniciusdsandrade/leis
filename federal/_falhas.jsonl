@@ -1,4 +1,3 @@
-{"id": "30812083", "norma": "LCP-1-1962-07-17", "urn": "urn:lex:br:federal:lei.complementar:1962-07-17;1", "status": "sem_texto"}
 {"id": "541196", "norma": "LEI-164-1947-12-05", "urn": "urn:lex:br:federal:lei:1947-12-05;164", "status": "sem_texto"}
 {"id": "524786", "norma": "DEL-1082-1939-01-30", "urn": "urn:lex:br:federal:decreto.lei:1939-01-30;1082", "status": "sem_texto"}
 {"id": "526874", "norma": "DEL-2132-1937-11-13", "urn": "urn:lex:br:federal:decreto.lei:1937-11-13;2132", "status": "sem_texto"}
@@ -104,462 +103,36 @@
 {"urn": "urn:lex:br:federal:lei:2012-08-06;12701", "status": "sem_texto", "motivo": "a fonte serve um documento vazio (só metadados preservados)"}
 {"urn": "urn:lex:br:federal:lei:2009-12-21;12140", "status": "sem_texto", "motivo": "a fonte serve um documento vazio (só metadados preservados)"}
 {"id": "593562", "norma": "DPL-17248-1944-11-27", "urn": "urn:lex:br:federal:decreto.legislativo:1944-11-27;17248", "status": "sem_texto"}
-{"id": "593550", "norma": "DPL-15848-1944-06-14", "urn": "urn:lex:br:federal:decreto.legislativo:1944-06-14;15848", "status": "sem_texto"}
-{"id": "593549", "norma": "DPL-15683-1944-05-29", "urn": "urn:lex:br:federal:decreto.legislativo:1944-05-29;15683", "status": "sem_texto"}
 {"id": "593547", "norma": "DPL-14964-1944-03-07", "urn": "urn:lex:br:federal:decreto.legislativo:1944-03-07;14964", "status": "sem_texto"}
 {"id": "593542", "norma": "DPL-13337-1943-09-06", "urn": "urn:lex:br:federal:decreto.legislativo:1943-09-06;13337", "status": "sem_texto"}
-{"id": "593546", "norma": "DPL-14231-1943-12-08", "urn": "urn:lex:br:federal:decreto.legislativo:1943-12-08;14231", "status": "sem_texto"}
-{"id": "593541", "norma": "DPL-12987-1943-07-21", "urn": "urn:lex:br:federal:decreto.legislativo:1943-07-21;12987", "status": "sem_texto"}
-{"id": "593540", "norma": "DPL-11667-1943-02-17", "urn": "urn:lex:br:federal:decreto.legislativo:1943-02-17;11667", "status": "sem_texto"}
-{"id": "593538", "norma": "DPL-9725-1942-06-17", "urn": "urn:lex:br:federal:decreto.legislativo:1942-06-17;9725", "status": "sem_texto"}
-{"id": "593539", "norma": "DPL-9733-1942-06-17", "urn": "urn:lex:br:federal:decreto.legislativo:1942-06-17;9733", "status": "sem_texto"}
-{"id": "593537", "norma": "DPL-9465-1942-05-22", "urn": "urn:lex:br:federal:decreto.legislativo:1942-05-22;9465", "status": "sem_texto"}
-{"id": "593536", "norma": "DPL-9286-1942-04-22", "urn": "urn:lex:br:federal:decreto.legislativo:1942-04-22;9286", "status": "sem_texto"}
 {"id": "593535", "norma": "DPL-8923-1942-03-04", "urn": "urn:lex:br:federal:decreto.legislativo:1942-03-04;8923", "status": "sem_texto"}
-{"id": "593534", "norma": "DPL-8664-1942-01-30", "urn": "urn:lex:br:federal:decreto.legislativo:1942-01-30;8664", "status": "sem_texto"}
-{"id": "593533", "norma": "DPL-8236-1941-11-19", "urn": "urn:lex:br:federal:decreto.legislativo:1941-11-19;8236", "status": "sem_texto"}
-{"id": "593532", "norma": "DPL-8110-1941-10-23", "urn": "urn:lex:br:federal:decreto.legislativo:1941-10-23;8110", "status": "sem_texto"}
-{"id": "599569", "norma": "DPL-5540-1940-04-22", "urn": "urn:lex:br:federal:decreto.legislativo:1940-04-22;5540", "status": "sem_texto"}
-{"id": "599552", "norma": "DPL-5516-1940-04-11", "urn": "urn:lex:br:federal:decreto.legislativo:1940-04-11;5516", "status": "sem_texto"}
 {"id": "603388", "norma": "DPL-4133-1939-05-23", "urn": "urn:lex:br:federal:decreto.legislativo:1939-05-23;4133", "status": "sem_texto"}
-{"id": "603390", "norma": "DPL-4134-1939-05-23", "urn": "urn:lex:br:federal:decreto.legislativo:1939-05-23;4134", "status": "sem_texto"}
-{"id": "603393", "norma": "DPL-4136-1939-05-23", "urn": "urn:lex:br:federal:decreto.legislativo:1939-05-23;4136", "status": "sem_texto"}
-{"id": "603395", "norma": "DPL-4137-1939-05-23", "urn": "urn:lex:br:federal:decreto.legislativo:1939-05-23;4137", "status": "sem_texto"}
 {"id": "599411", "norma": "DPL-1789-1937-07-09", "urn": "urn:lex:br:federal:decreto.legislativo:1937-07-09;1789", "status": "sem_texto"}
-{"id": "600320", "norma": "DPL-1075-1936-09-01", "urn": "urn:lex:br:federal:decreto.legislativo:1936-09-01;1075", "status": "sem_texto"}
-{"id": "596902", "norma": "DPL-102--1935-10-11", "urn": "urn:lex:br:federal:decreto.legislativo:1935-10-11;102", "status": "sem_texto"}
-{"id": "596298", "norma": "DPL-68-1935-06-15", "urn": "urn:lex:br:federal:decreto.legislativo:1935-06-15;68", "status": "sem_texto"}
-{"id": "596661", "norma": "DPL-42-1935-04-15", "urn": "urn:lex:br:federal:decreto.legislativo:1935-04-15;42", "status": "sem_texto"}
 {"id": "30819651", "norma": "DPL-39-1935-04-08", "urn": "urn:lex:br:federal:decreto.legislativo:1935-04-08;39", "status": "sem_texto"}
 {"id": "596644", "norma": "DPL-39-A-1935-04-08", "urn": "urn:lex:br:federal:decreto.legislativo:1935-04-08;39", "status": "sem_texto"}
-{"id": "597344", "norma": "DPL-18--1935-02-01", "urn": "urn:lex:br:federal:decreto.legislativo:1935-02-01;18", "status": "sem_texto"}
-{"id": "597325", "norma": "DPL-15--1935-01-31", "urn": "urn:lex:br:federal:decreto.legislativo:1935-01-31;15", "status": "sem_texto"}
-{"id": "597311", "norma": "DPL-13--1935-01-29", "urn": "urn:lex:br:federal:decreto.legislativo:1935-01-29;13", "status": "sem_texto"}
-{"id": "597272", "norma": "DPL-8--1935-01-25", "urn": "urn:lex:br:federal:decreto.legislativo:1935-01-25;8", "status": "sem_texto"}
-{"id": "597280", "norma": "DPL-9--1935-01-25", "urn": "urn:lex:br:federal:decreto.legislativo:1935-01-25;9", "status": "sem_texto"}
-{"id": "597287", "norma": "DPL-10--1935-01-25", "urn": "urn:lex:br:federal:decreto.legislativo:1935-01-25;10", "status": "sem_texto"}
-{"id": "597295", "norma": "DPL-11--1935-01-25", "urn": "urn:lex:br:federal:decreto.legislativo:1935-01-25;11", "status": "sem_texto"}
-{"id": "597303", "norma": "DPL-12--1935-01-25", "urn": "urn:lex:br:federal:decreto.legislativo:1935-01-25;12", "status": "sem_texto"}
-{"id": "597248", "norma": "DPL-5--1935-01-24", "urn": "urn:lex:br:federal:decreto.legislativo:1935-01-24;5", "status": "sem_texto"}
-{"id": "597256", "norma": "DPL-6--1935-01-24", "urn": "urn:lex:br:federal:decreto.legislativo:1935-01-24;6", "status": "sem_texto"}
-{"id": "597264", "norma": "DPL-7--1935-01-24", "urn": "urn:lex:br:federal:decreto.legislativo:1935-01-24;7", "status": "sem_texto"}
-{"id": "597240", "norma": "DPL-4--1935-01-23", "urn": "urn:lex:br:federal:decreto.legislativo:1935-01-23;4", "status": "sem_texto"}
-{"id": "597233", "norma": "DPL-3--1935-01-18", "urn": "urn:lex:br:federal:decreto.legislativo:1935-01-18;3", "status": "sem_texto"}
-{"id": "598569", "norma": "DPL-1--1935-01-16", "urn": "urn:lex:br:federal:decreto.legislativo:1935-01-16;1", "status": "sem_texto"}
-{"id": "598577", "norma": "DPL-2--1935-01-16", "urn": "urn:lex:br:federal:decreto.legislativo:1935-01-16;2", "status": "sem_texto"}
-{"id": "593565", "norma": "DPL-21252-1932-04-06", "urn": "urn:lex:br:federal:decreto.legislativo:1932-04-06;21252", "status": "sem_texto"}
-{"id": "593513", "norma": "DPL-5821-1930-10-20", "urn": "urn:lex:br:federal:decreto.legislativo:1930-10-20;5821", "status": "sem_texto"}
-{"id": "593503", "norma": "DPL-5814-1930-10-14", "urn": "urn:lex:br:federal:decreto.legislativo:1930-10-14;5814", "status": "sem_texto"}
 {"id": "593505", "norma": "DPL-5815-1930-10-14", "urn": "urn:lex:br:federal:decreto.legislativo:1930-10-14;5815", "status": "sem_texto"}
-{"id": "593507", "norma": "DPL-5816-1930-10-14", "urn": "urn:lex:br:federal:decreto.legislativo:1930-10-14;5816", "status": "sem_texto"}
-{"id": "593500", "norma": "DPL-5811-1930-10-13", "urn": "urn:lex:br:federal:decreto.legislativo:1930-10-13;5811", "status": "sem_texto"}
-{"id": "593498", "norma": "DPL-5809-1930-10-06", "urn": "urn:lex:br:federal:decreto.legislativo:1930-10-06;5809", "status": "sem_texto"}
-{"id": "593497", "norma": "DPL-5808-1930-10-04", "urn": "urn:lex:br:federal:decreto.legislativo:1930-10-04;5808", "status": "sem_texto"}
-{"id": "593496", "norma": "DPL-5807-1930-10-03", "urn": "urn:lex:br:federal:decreto.legislativo:1930-10-03;5807", "status": "sem_texto"}
-{"id": "593492", "norma": "DPL-5802-1930-09-29", "urn": "urn:lex:br:federal:decreto.legislativo:1930-09-29;5802", "status": "sem_texto"}
-{"id": "593483", "norma": "DPL-5793-1930-09-17", "urn": "urn:lex:br:federal:decreto.legislativo:1930-09-17;5793", "status": "sem_texto"}
-{"id": "593475", "norma": "DPL-5784-1930-09-08", "urn": "urn:lex:br:federal:decreto.legislativo:1930-09-08;5784", "status": "sem_texto"}
-{"id": "593474", "norma": "DPL-5783-1930-09-03", "urn": "urn:lex:br:federal:decreto.legislativo:1930-09-03;5783", "status": "sem_texto"}
-{"id": "593464", "norma": "DPL-5772-1930-08-21", "urn": "urn:lex:br:federal:decreto.legislativo:1930-08-21;5772", "status": "sem_texto"}
-{"id": "593451", "norma": "DPL-5756-1930-06-16", "urn": "urn:lex:br:federal:decreto.legislativo:1930-06-16;5756", "status": "sem_texto"}
-{"id": "593448", "norma": "DPL-5752-1929-12-27", "urn": "urn:lex:br:federal:decreto.legislativo:1929-12-27;5752", "status": "sem_texto"}
-{"id": "593441", "norma": "DPL-5744-1929-12-04", "urn": "urn:lex:br:federal:decreto.legislativo:1929-12-04;5744", "status": "sem_texto"}
-{"id": "593440", "norma": "DPL-5743-1929-12-03", "urn": "urn:lex:br:federal:decreto.legislativo:1929-12-03;5743", "status": "sem_texto"}
-{"id": "593564", "norma": "DPL-19006-1929-11-27", "urn": "urn:lex:br:federal:decreto.legislativo:1929-11-27;19006", "status": "sem_texto"}
-{"id": "593437", "norma": "DPL-5739-1929-11-22", "urn": "urn:lex:br:federal:decreto.legislativo:1929-11-22;5739", "status": "sem_texto"}
-{"id": "593563", "norma": "DPL-18993-1929-11-19", "urn": "urn:lex:br:federal:decreto.legislativo:1929-11-19;18993", "status": "sem_texto"}
-{"id": "593432", "norma": "DPL-5734-1929-10-30", "urn": "urn:lex:br:federal:decreto.legislativo:1929-10-30;5734", "status": "sem_texto"}
-{"id": "593431", "norma": "DPL-5733-1929-10-29", "urn": "urn:lex:br:federal:decreto.legislativo:1929-10-29;5733", "status": "sem_texto"}
-{"id": "593407", "norma": "DPL-5709-1929-09-10", "urn": "urn:lex:br:federal:decreto.legislativo:1929-09-10;5709", "status": "sem_texto"}
-{"id": "593403", "norma": "DPL-5705-1929-09-04", "urn": "urn:lex:br:federal:decreto.legislativo:1929-09-04;5705", "status": "sem_texto"}
-{"id": "593404", "norma": "DPL-5706-1929-09-04", "urn": "urn:lex:br:federal:decreto.legislativo:1929-09-04;5706", "status": "sem_texto"}
-{"id": "593400", "norma": "DPL-5702-1929-08-28", "urn": "urn:lex:br:federal:decreto.legislativo:1929-08-28;5702", "status": "sem_texto"}
-{"id": "593391", "norma": "DPL-5694-1929-08-16", "urn": "urn:lex:br:federal:decreto.legislativo:1929-08-16;5694", "status": "sem_texto"}
 {"id": "599134", "norma": "DPL-5691-A-1929-08-12", "urn": "urn:lex:br:federal:decreto.legislativo:1929-08-12;5691", "status": "sem_texto"}
-{"id": "599132", "norma": "DPL-5690-1929-08-05", "urn": "urn:lex:br:federal:decreto.legislativo:1929-08-05;5690", "status": "sem_texto"}
-{"id": "599122", "norma": "DPL-5680-1929-07-19", "urn": "urn:lex:br:federal:decreto.legislativo:1929-07-19;5680", "status": "sem_texto"}
-{"id": "599121", "norma": "DPL-5679-1929-07-18", "urn": "urn:lex:br:federal:decreto.legislativo:1929-07-18;5679", "status": "sem_texto"}
-{"id": "599115", "norma": "DPL-5673-1929-05-24", "urn": "urn:lex:br:federal:decreto.legislativo:1929-05-24;5673", "status": "sem_texto"}
-{"id": "599097", "norma": "DPL-5657-1929-01-10", "urn": "urn:lex:br:federal:decreto.legislativo:1929-01-10;5657", "status": "sem_texto"}
-{"id": "599095", "norma": "DPL-5655-1929-01-09", "urn": "urn:lex:br:federal:decreto.legislativo:1929-01-09;5655", "status": "sem_texto"}
-{"id": "599058", "norma": "DPL-5616-1928-12-28", "urn": "urn:lex:br:federal:decreto.legislativo:1928-12-28;5616", "status": "sem_texto"}
-{"id": "599035", "norma": "DPL-5592-1928-12-06", "urn": "urn:lex:br:federal:decreto.legislativo:1928-12-06;5592", "status": "sem_texto"}
-{"id": "599015", "norma": "DPL-5572-1928-11-14", "urn": "urn:lex:br:federal:decreto.legislativo:1928-11-14;5572", "status": "sem_texto"}
-{"id": "599013", "norma": "DPL-5570-1928-11-13", "urn": "urn:lex:br:federal:decreto.legislativo:1928-11-13;5570", "status": "sem_texto"}
-{"id": "599005", "norma": "DPL-5562-1928-11-01", "urn": "urn:lex:br:federal:decreto.legislativo:1928-11-01;5562", "status": "sem_texto"}
-{"id": "599006", "norma": "DPL-5563-1928-11-01", "urn": "urn:lex:br:federal:decreto.legislativo:1928-11-01;5563", "status": "sem_texto"}
-{"id": "599002", "norma": "DPL-5559-1928-10-30", "urn": "urn:lex:br:federal:decreto.legislativo:1928-10-30;5559", "status": "sem_texto"}
-{"id": "598996", "norma": "DPL-5553-1928-10-29", "urn": "urn:lex:br:federal:decreto.legislativo:1928-10-29;5553", "status": "sem_texto"}
-{"id": "599000", "norma": "DPL-5557-1928-10-29", "urn": "urn:lex:br:federal:decreto.legislativo:1928-10-29;5557", "status": "sem_texto"}
-{"id": "599568", "norma": "DPL-5540-1928-09-27", "urn": "urn:lex:br:federal:decreto.legislativo:1928-09-27;5540", "status": "sem_texto"}
-{"id": "599567", "norma": "DPL-5539-1928-09-26", "urn": "urn:lex:br:federal:decreto.legislativo:1928-09-26;5539", "status": "sem_texto"}
-{"id": "599526", "norma": "DPL-5492-1928-07-16", "urn": "urn:lex:br:federal:decreto.legislativo:1928-07-16;5492", "status": "sem_texto"}
-{"id": "599524", "norma": "DPL-5490-1928-07-09", "urn": "urn:lex:br:federal:decreto.legislativo:1928-07-09;5490", "status": "sem_texto"}
-{"id": "599517", "norma": "DPL-5483-1928-06-27", "urn": "urn:lex:br:federal:decreto.legislativo:1928-06-27;5483", "status": "sem_texto"}
-{"id": "599496", "norma": "DPL-5463-1928-02-09", "urn": "urn:lex:br:federal:decreto.legislativo:1928-02-09;5463", "status": "sem_texto"}
-{"id": "599497", "norma": "DPL-5464-1928-02-09", "urn": "urn:lex:br:federal:decreto.legislativo:1928-02-09;5464", "status": "sem_texto"}
-{"id": "599498", "norma": "DPL-5465-1928-02-09", "urn": "urn:lex:br:federal:decreto.legislativo:1928-02-09;5465", "status": "sem_texto"}
-{"id": "599490", "norma": "DPL-5457-1928-01-20", "urn": "urn:lex:br:federal:decreto.legislativo:1928-01-20;5457", "status": "sem_texto"}
-{"id": "599470", "norma": "DPL-5438-1928-01-12", "urn": "urn:lex:br:federal:decreto.legislativo:1928-01-12;5438", "status": "sem_texto"}
-{"id": "599471", "norma": "DPL-5439-1928-01-12", "urn": "urn:lex:br:federal:decreto.legislativo:1928-01-12;5439", "status": "sem_texto"}
-{"id": "599463", "norma": "DPL-5431-1928-01-10", "urn": "urn:lex:br:federal:decreto.legislativo:1928-01-10;5431", "status": "sem_texto"}
-{"id": "599465", "norma": "DPL-5433-1928-01-10", "urn": "urn:lex:br:federal:decreto.legislativo:1928-01-10;5433", "status": "sem_texto"}
-{"id": "599436", "norma": "DPL-5403-1927-12-29", "urn": "urn:lex:br:federal:decreto.legislativo:1927-12-29;5403", "status": "sem_texto"}
-{"id": "601510", "norma": "DPL-5367-1927-12-06", "urn": "urn:lex:br:federal:decreto.legislativo:1927-12-06;5367", "status": "sem_texto"}
-{"id": "601508", "norma": "DPL-5355-1927-12-05", "urn": "urn:lex:br:federal:decreto.legislativo:1927-12-05;5355", "status": "sem_texto"}
-{"id": "601505", "norma": "DPL-5351-1927-11-28", "urn": "urn:lex:br:federal:decreto.legislativo:1927-11-28;5351", "status": "sem_texto"}
-{"id": "601478", "norma": "DPL-5323-1927-11-09", "urn": "urn:lex:br:federal:decreto.legislativo:1927-11-09;5323", "status": "sem_texto"}
-{"id": "601482", "norma": "DPL-5327-1927-11-09", "urn": "urn:lex:br:federal:decreto.legislativo:1927-11-09;5327", "status": "sem_texto"}
-{"id": "601472", "norma": "DPL-5317-1927-11-08", "urn": "urn:lex:br:federal:decreto.legislativo:1927-11-08;5317", "status": "sem_texto"}
-{"id": "601473", "norma": "DPL-5318-1927-11-08", "urn": "urn:lex:br:federal:decreto.legislativo:1927-11-08;5318", "status": "sem_texto"}
-{"id": "601469", "norma": "DPL-5314-1927-11-03", "urn": "urn:lex:br:federal:decreto.legislativo:1927-11-03;5314", "status": "sem_texto"}
-{"id": "601455", "norma": "DPL-5301-1927-10-31", "urn": "urn:lex:br:federal:decreto.legislativo:1927-10-31;5301", "status": "sem_texto"}
-{"id": "601458", "norma": "DPL-5303-A-1927-10-31", "urn": "urn:lex:br:federal:decreto.legislativo:1927-10-31;5303", "status": "sem_texto"}
-{"id": "601454", "norma": "DPL-5300-1927-10-29", "urn": "urn:lex:br:federal:decreto.legislativo:1927-10-29;5300", "status": "sem_texto"}
-{"id": "601445", "norma": "DPL-5291-1927-10-17", "urn": "urn:lex:br:federal:decreto.legislativo:1927-10-17;5291", "status": "sem_texto"}
-{"id": "601439", "norma": "DPL-5286-1927-10-14", "urn": "urn:lex:br:federal:decreto.legislativo:1927-10-14;5286", "status": "sem_texto"}
-{"id": "601417", "norma": "DPL-5266-1927-09-26", "urn": "urn:lex:br:federal:decreto.legislativo:1927-09-26;5266", "status": "sem_texto"}
-{"id": "601421", "norma": "DPL-5270-1927-09-03", "urn": "urn:lex:br:federal:decreto.legislativo:1927-09-03;5270", "status": "sem_texto"}
-{"id": "601399", "norma": "DPL-5250-1927-08-31", "urn": "urn:lex:br:federal:decreto.legislativo:1927-08-31;5250", "status": "sem_texto"}
-{"id": "601398", "norma": "DPL-5249-1927-08-29", "urn": "urn:lex:br:federal:decreto.legislativo:1927-08-29;5249", "status": "sem_texto"}
-{"id": "601367", "norma": "DPL-5221-1927-08-12", "urn": "urn:lex:br:federal:decreto.legislativo:1927-08-12;5221", "status": "sem_texto"}
-{"id": "601365", "norma": "DPL-5219-1927-08-08", "urn": "urn:lex:br:federal:decreto.legislativo:1927-08-08;5219", "status": "sem_texto"}
-{"id": "601366", "norma": "DPL-5220-1927-08-08", "urn": "urn:lex:br:federal:decreto.legislativo:1927-08-08;5220", "status": "sem_texto"}
-{"id": "601339", "norma": "DPL-5193-1927-07-08", "urn": "urn:lex:br:federal:decreto.legislativo:1927-07-08;5193", "status": "sem_texto"}
-{"id": "601329", "norma": "DPL-5184-1927-02-16", "urn": "urn:lex:br:federal:decreto.legislativo:1927-02-16;5184", "status": "sem_texto"}
-{"id": "601328", "norma": "DPL-5183-1927-02-14", "urn": "urn:lex:br:federal:decreto.legislativo:1927-02-14;5183", "status": "sem_texto"}
-{"id": "601327", "norma": "DPL-5182-1927-02-09", "urn": "urn:lex:br:federal:decreto.legislativo:1927-02-09;5182", "status": "sem_texto"}
-{"id": "601322", "norma": "DPL-5179-1927-01-19", "urn": "urn:lex:br:federal:decreto.legislativo:1927-01-19;5179", "status": "sem_texto"}
 {"id": "601311", "norma": "DPL-5168-1927-01-13", "urn": "urn:lex:br:federal:decreto.legislativo:1927-01-13;5168", "status": "sem_texto"}
-{"id": "594240", "norma": "DPL-5150-1927-01-10", "urn": "urn:lex:br:federal:decreto.legislativo:1927-01-10;5150", "status": "sem_texto"}
-{"id": "594211", "norma": "DPL-5127-1926-12-31", "urn": "urn:lex:br:federal:decreto.legislativo:1926-12-31;5127", "status": "sem_texto"}
-{"id": "594191", "norma": "DPL-5107-1926-12-17", "urn": "urn:lex:br:federal:decreto.legislativo:1926-12-17;5107", "status": "sem_texto"}
-{"id": "594188", "norma": "DPL-5104-1926-12-15", "urn": "urn:lex:br:federal:decreto.legislativo:1926-12-15;5104", "status": "sem_texto"}
-{"id": "594190", "norma": "DPL-5106-1926-12-15", "urn": "urn:lex:br:federal:decreto.legislativo:1926-12-15;5106", "status": "sem_texto"}
-{"id": "594178", "norma": "DPL-5094-1926-12-07", "urn": "urn:lex:br:federal:decreto.legislativo:1926-12-07;5094", "status": "sem_texto"}
-{"id": "594162", "norma": "DPL-5075-1926-11-11", "urn": "urn:lex:br:federal:decreto.legislativo:1926-11-11;5075", "status": "sem_texto"}
-{"id": "594134", "norma": "DPL-5044-1926-10-28", "urn": "urn:lex:br:federal:decreto.legislativo:1926-10-28;5044", "status": "sem_texto"}
-{"id": "594129", "norma": "DPL-5038-B-1926-10-25", "urn": "urn:lex:br:federal:decreto.legislativo:1926-10-25;5038", "status": "sem_texto"}
-{"id": "594125", "norma": "DPL-5036-1926-10-20", "urn": "urn:lex:br:federal:decreto.legislativo:1926-10-20;5036", "status": "sem_texto"}
-{"id": "594126", "norma": "DPL-5037-1926-10-20", "urn": "urn:lex:br:federal:decreto.legislativo:1926-10-20;5037", "status": "sem_texto"}
-{"id": "594117", "norma": "DPL-5030-1926-10-09", "urn": "urn:lex:br:federal:decreto.legislativo:1926-10-09;5030", "status": "sem_texto"}
-{"id": "594102", "norma": "DPL-5015-1926-08-25", "urn": "urn:lex:br:federal:decreto.legislativo:1926-08-25;5015", "status": "sem_texto"}
-{"id": "588751", "norma": "DPL-4997-1926-06-16", "urn": "urn:lex:br:federal:decreto.legislativo:1926-06-16;4997", "status": "sem_texto"}
-{"id": "588748", "norma": "DPL-4994-1926-03-17", "urn": "urn:lex:br:federal:decreto.legislativo:1926-03-17;4994", "status": "sem_texto"}
-{"id": "588746", "norma": "DPL-4992-1926-01-27", "urn": "urn:lex:br:federal:decreto.legislativo:1926-01-27;4992", "status": "sem_texto"}
-{"id": "588744", "norma": "DPL-4990-1926-01-16", "urn": "urn:lex:br:federal:decreto.legislativo:1926-01-16;4990", "status": "sem_texto"}
-{"id": "588742", "norma": "DPL-4988-1926-01-08", "urn": "urn:lex:br:federal:decreto.legislativo:1926-01-08;4988", "status": "sem_texto"}
-{"id": "588738", "norma": "DPL-4984-1925-12-31", "urn": "urn:lex:br:federal:decreto.legislativo:1925-12-31;4984", "status": "sem_texto"}
-{"id": "588739", "norma": "DPL-4985-1925-12-31", "urn": "urn:lex:br:federal:decreto.legislativo:1925-12-31;4985", "status": "sem_texto"}
-{"id": "588712", "norma": "DPL-4962-1925-09-22", "urn": "urn:lex:br:federal:decreto.legislativo:1925-09-22;4962", "status": "sem_texto"}
-{"id": "588709", "norma": "DPL-4959-1925-09-16", "urn": "urn:lex:br:federal:decreto.legislativo:1925-09-16;4959", "status": "sem_texto"}
-{"id": "588696", "norma": "DPL-4946-1925-08-19", "urn": "urn:lex:br:federal:decreto.legislativo:1925-08-19;4946", "status": "sem_texto"}
-{"id": "588694", "norma": "DPL-4944-1925-08-12", "urn": "urn:lex:br:federal:decreto.legislativo:1925-08-12;4944", "status": "sem_texto"}
-{"id": "588679", "norma": "DPL-4930-1925-05-31", "urn": "urn:lex:br:federal:decreto.legislativo:1925-05-31;4930", "status": "sem_texto"}
-{"id": "588678", "norma": "DPL-4929-1925-03-03", "urn": "urn:lex:br:federal:decreto.legislativo:1925-03-03;4929", "status": "sem_texto"}
-{"id": "588677", "norma": "DPL-4928-A-1925-02-28", "urn": "urn:lex:br:federal:decreto.legislativo:1925-02-28;4928", "status": "sem_texto"}
-{"id": "588672", "norma": "DPL-4924-A-1925-02-05", "urn": "urn:lex:br:federal:decreto.legislativo:1925-02-05;4924", "status": "sem_texto"}
-{"id": "588637", "norma": "DPL-4896-1924-12-15", "urn": "urn:lex:br:federal:decreto.legislativo:1924-12-15;4896", "status": "sem_texto"}
-{"id": "588635", "norma": "DPL-4895-A-1924-12-04", "urn": "urn:lex:br:federal:decreto.legislativo:1924-12-04;4895", "status": "sem_texto"}
-{"id": "588628", "norma": "DPL-4889-1924-11-26", "urn": "urn:lex:br:federal:decreto.legislativo:1924-11-26;4889", "status": "sem_texto"}
-{"id": "588588", "norma": "DPL-4851-A-1924-09-05", "urn": "urn:lex:br:federal:decreto.legislativo:1924-09-05;4851", "status": "sem_texto"}
-{"id": "588579", "norma": "DPL-4845-A-1924-08-09", "urn": "urn:lex:br:federal:decreto.legislativo:1924-08-09;4845", "status": "sem_texto"}
-{"id": "588569", "norma": "DPL-4839-1924-07-21", "urn": "urn:lex:br:federal:decreto.legislativo:1924-07-21;4839", "status": "sem_texto"}
-{"id": "588567", "norma": "DPL-4838-1924-07-17", "urn": "urn:lex:br:federal:decreto.legislativo:1924-07-17;4838", "status": "sem_texto"}
-{"id": "588562", "norma": "DPL-4834-1924-06-22", "urn": "urn:lex:br:federal:decreto.legislativo:1924-06-22;4834", "status": "sem_texto"}
-{"id": "588552", "norma": "DPL-4826-B-1924-02-06", "urn": "urn:lex:br:federal:decreto.legislativo:1924-02-06;4826", "status": "sem_texto"}
-{"id": "588551", "norma": "DPL-4826-A-1924-01-31", "urn": "urn:lex:br:federal:decreto.legislativo:1924-01-31;4826", "status": "sem_texto"}
-{"id": "588554", "norma": "DPL-4826-D-1924-01-31", "urn": "urn:lex:br:federal:decreto.legislativo:1924-01-31;4826", "status": "sem_texto"}
-{"id": "588512", "norma": "DPL-4793-1924-01-07", "urn": "urn:lex:br:federal:decreto.legislativo:1924-01-07;4793", "status": "sem_texto"}
-{"id": "588513", "norma": "DPL-4793-A-1924-01-07", "urn": "urn:lex:br:federal:decreto.legislativo:1924-01-07;4793", "status": "sem_texto"}
-{"id": "598967", "norma": "DPL-4771-1923-12-21", "urn": "urn:lex:br:federal:decreto.legislativo:1923-12-21;4771", "status": "sem_texto"}
-{"id": "598964", "norma": "DPL-4768-1923-12-16", "urn": "urn:lex:br:federal:decreto.legislativo:1923-12-16;4768", "status": "sem_texto"}
-{"id": "593561", "norma": "DPL-16251-1923-12-12", "urn": "urn:lex:br:federal:decreto.legislativo:1923-12-12;16251", "status": "sem_texto"}
-{"id": "593558", "norma": "DPL-16224-1923-11-28", "urn": "urn:lex:br:federal:decreto.legislativo:1923-11-28;16224", "status": "sem_texto"}
-{"id": "593559", "norma": "DPL-16229-1923-11-28", "urn": "urn:lex:br:federal:decreto.legislativo:1923-11-28;16229", "status": "sem_texto"}
 {"id": "593560", "norma": "DPL-16236-1923-11-28", "urn": "urn:lex:br:federal:decreto.legislativo:1923-11-28;16236", "status": "sem_texto"}
-{"id": "593557", "norma": "DPL-16201-1923-10-31", "urn": "urn:lex:br:federal:decreto.legislativo:1923-10-31;16201", "status": "sem_texto"}
-{"id": "598935", "norma": "DPL-4744-1923-10-31", "urn": "urn:lex:br:federal:decreto.legislativo:1923-10-31;4744", "status": "sem_texto"}
-{"id": "593556", "norma": "DPL-16188-1923-10-29", "urn": "urn:lex:br:federal:decreto.legislativo:1923-10-29;16188", "status": "sem_texto"}
-{"id": "593555", "norma": "DPL-16187-1923-10-27", "urn": "urn:lex:br:federal:decreto.legislativo:1923-10-27;16187", "status": "sem_texto"}
-{"id": "593554", "norma": "DPL-16185-1923-10-26", "urn": "urn:lex:br:federal:decreto.legislativo:1923-10-26;16185", "status": "sem_texto"}
-{"id": "593553", "norma": "DPL-16158-1923-10-02", "urn": "urn:lex:br:federal:decreto.legislativo:1923-10-02;16158", "status": "sem_texto"}
-{"id": "593552", "norma": "DPL-16148-1923-09-12", "urn": "urn:lex:br:federal:decreto.legislativo:1923-09-12;16148", "status": "sem_texto"}
-{"id": "598919", "norma": "DPL-4729-1923-09-05", "urn": "urn:lex:br:federal:decreto.legislativo:1923-09-05;4729", "status": "sem_texto"}
-{"id": "598912", "norma": "DPL-4724-A-1923-08-23", "urn": "urn:lex:br:federal:decreto.legislativo:1923-08-23;4724", "status": "sem_texto"}
-{"id": "598900", "norma": "DPL-4713-1923-07-28", "urn": "urn:lex:br:federal:decreto.legislativo:1923-07-28;4713", "status": "sem_texto"}
-{"id": "598889", "norma": "DPL-4702-1923-05-30", "urn": "urn:lex:br:federal:decreto.legislativo:1923-05-30;4702", "status": "sem_texto"}
-{"id": "593551", "norma": "DPL-16019-1923-04-25", "urn": "urn:lex:br:federal:decreto.legislativo:1923-04-25;16019", "status": "sem_texto"}
-{"id": "598887", "norma": "DPL-4700-1923-03-30", "urn": "urn:lex:br:federal:decreto.legislativo:1923-03-30;4700", "status": "sem_texto"}
-{"id": "598886", "norma": "DPL-4699-1923-02-28", "urn": "urn:lex:br:federal:decreto.legislativo:1923-02-28;4699", "status": "sem_texto"}
 {"id": "598850", "norma": "DPL-4665-A-1923-01-29", "urn": "urn:lex:br:federal:decreto.legislativo:1923-01-29;4665", "status": "sem_texto"}
-{"id": "598862", "norma": "DPL-4675-1923-01-24", "urn": "urn:lex:br:federal:decreto.legislativo:1923-01-24;4675", "status": "sem_texto"}
-{"id": "598865", "norma": "DPL-4678-1923-01-24", "urn": "urn:lex:br:federal:decreto.legislativo:1923-01-24;4678", "status": "sem_texto"}
-{"id": "598870", "norma": "DPL-4683-1923-01-24", "urn": "urn:lex:br:federal:decreto.legislativo:1923-01-24;4683", "status": "sem_texto"}
-{"id": "598839", "norma": "DPL-4659-B-1923-01-19", "urn": "urn:lex:br:federal:decreto.legislativo:1923-01-19;4659", "status": "sem_texto"}
 {"id": "598817", "norma": "DPL-4640-A-1923-01-17", "urn": "urn:lex:br:federal:decreto.legislativo:1923-01-17;4640", "status": "sem_texto"}
 {"id": "598829", "norma": "DPL-4652-1923-01-17", "urn": "urn:lex:br:federal:decreto.legislativo:1923-01-17;4652", "status": "sem_texto"}
-{"id": "598840", "norma": "DPL-4659-C-1923-01-17", "urn": "urn:lex:br:federal:decreto.legislativo:1923-01-17;4659", "status": "sem_texto"}
-{"id": "598815", "norma": "DPL-4639-1923-01-13", "urn": "urn:lex:br:federal:decreto.legislativo:1923-01-13;4639", "status": "sem_texto"}
-{"id": "598812", "norma": "DPL-4636-1923-01-10", "urn": "urn:lex:br:federal:decreto.legislativo:1923-01-10;4636", "status": "sem_texto"}
-{"id": "598807", "norma": "DPL-4632-1923-01-06", "urn": "urn:lex:br:federal:decreto.legislativo:1923-01-06;4632", "status": "sem_texto"}
 {"id": "598800", "norma": "DPL-4625-1922-12-31", "urn": "urn:lex:br:federal:decreto.legislativo:1922-12-31;4625", "status": "sem_texto"}
-{"id": "598787", "norma": "DPL-4612-A-1922-11-29", "urn": "urn:lex:br:federal:decreto.legislativo:1922-11-29;4612", "status": "sem_texto"}
-{"id": "598781", "norma": "DPL-4607-1922-11-20", "urn": "urn:lex:br:federal:decreto.legislativo:1922-11-20;4607", "status": "sem_texto"}
-{"id": "598775", "norma": "DPL-4601-1922-10-30", "urn": "urn:lex:br:federal:decreto.legislativo:1922-10-30;4601", "status": "sem_texto"}
-{"id": "598774", "norma": "DPL-4600-1922-10-27", "urn": "urn:lex:br:federal:decreto.legislativo:1922-10-27;4600", "status": "sem_texto"}
-{"id": "598766", "norma": "DPL-4592-1922-10-10", "urn": "urn:lex:br:federal:decreto.legislativo:1922-10-10;4592", "status": "sem_texto"}
-{"id": "598761", "norma": "DPL-4587-1922-09-29", "urn": "urn:lex:br:federal:decreto.legislativo:1922-09-29;4587", "status": "sem_texto"}
-{"id": "598745", "norma": "DPL-4570-1922-08-26", "urn": "urn:lex:br:federal:decreto.legislativo:1922-08-26;4570", "status": "sem_texto"}
-{"id": "598743", "norma": "DPL-4568-1922-08-24", "urn": "urn:lex:br:federal:decreto.legislativo:1922-08-24;4568", "status": "sem_texto"}
-{"id": "598734", "norma": "DPL-4559-1922-08-21", "urn": "urn:lex:br:federal:decreto.legislativo:1922-08-21;4559", "status": "sem_texto"}
-{"id": "598739", "norma": "DPL-4564-1922-08-23", "urn": "urn:lex:br:federal:decreto.legislativo:1922-08-23;4564", "status": "sem_texto"}
-{"id": "603948", "norma": "DPL-4557-1922-08-18", "urn": "urn:lex:br:federal:decreto.legislativo:1922-08-18;4557", "status": "sem_texto"}
-{"id": "603947", "norma": "DPL-4556-1922-08-17", "urn": "urn:lex:br:federal:decreto.legislativo:1922-08-17;4556", "status": "sem_texto"}
-{"id": "603943", "norma": "DPL-4552-1922-07-19", "urn": "urn:lex:br:federal:decreto.legislativo:1922-07-19;4552", "status": "sem_texto"}
-{"id": "603941", "norma": "DPL-4550-1922-07-12", "urn": "urn:lex:br:federal:decreto.legislativo:1922-07-12;4550", "status": "sem_texto"}
-{"id": "593548", "norma": "DPL-15437-1922-04-08", "urn": "urn:lex:br:federal:decreto.legislativo:1922-04-08;15437", "status": "sem_texto"}
-{"id": "603934", "norma": "DPL-4543-1922-02-15", "urn": "urn:lex:br:federal:decreto.legislativo:1922-02-15;4543", "status": "sem_texto"}
-{"id": "603923", "norma": "DPL-4532-1922-01-28", "urn": "urn:lex:br:federal:decreto.legislativo:1922-01-28;4532", "status": "sem_texto"}
-{"id": "603906", "norma": "DPL-4514-1922-01-24", "urn": "urn:lex:br:federal:decreto.legislativo:1922-01-24;4514", "status": "sem_texto"}
-{"id": "603881", "norma": "DPL-4489-1922-01-18", "urn": "urn:lex:br:federal:decreto.legislativo:1922-01-18;4489", "status": "sem_texto"}
-{"id": "603875", "norma": "DPL-4483-1922-01-17", "urn": "urn:lex:br:federal:decreto.legislativo:1922-01-17;4483", "status": "sem_texto"}
-{"id": "603863", "norma": "DPL-4471-1922-01-14", "urn": "urn:lex:br:federal:decreto.legislativo:1922-01-14;4471", "status": "sem_texto"}
-{"id": "603864", "norma": "DPL-4472-1922-01-14", "urn": "urn:lex:br:federal:decreto.legislativo:1922-01-14;4472", "status": "sem_texto"}
-{"id": "603830", "norma": "DPL-4436-1921-12-30", "urn": "urn:lex:br:federal:decreto.legislativo:1921-12-30;4436", "status": "sem_texto"}
-{"id": "603807", "norma": "DPL-4413-1921-12-26", "urn": "urn:lex:br:federal:decreto.legislativo:1921-12-26;4413", "status": "sem_texto"}
-{"id": "603771", "norma": "DPL-4377-1921-11-26", "urn": "urn:lex:br:federal:decreto.legislativo:1921-11-26;4377", "status": "sem_texto"}
-{"id": "603759", "norma": "DPL-4365-1921-11-14", "urn": "urn:lex:br:federal:decreto.legislativo:1921-11-14;4365", "status": "sem_texto"}
-{"id": "603762", "norma": "DPL-4368-1921-11-18", "urn": "urn:lex:br:federal:decreto.legislativo:1921-11-18;4368", "status": "sem_texto"}
-{"id": "603747", "norma": "DPL-4353-1921-10-20", "urn": "urn:lex:br:federal:decreto.legislativo:1921-10-20;4353", "status": "sem_texto"}
-{"id": "603744", "norma": "DPL-4349-1921-10-12", "urn": "urn:lex:br:federal:decreto.legislativo:1921-10-12;4349", "status": "sem_texto"}
-{"id": "603737", "norma": "DPL-4342-1921-10-03", "urn": "urn:lex:br:federal:decreto.legislativo:1921-10-03;4342", "status": "sem_texto"}
-{"id": "603584", "norma": "DPL-4330-1921-09-10", "urn": "urn:lex:br:federal:decreto.legislativo:1921-09-10;4330", "status": "sem_texto"}
-{"id": "603571", "norma": "DPL-4317-1921-08-31", "urn": "urn:lex:br:federal:decreto.legislativo:1921-08-31;4317", "status": "sem_texto"}
-{"id": "603569", "norma": "DPL-4315-1921-08-28", "urn": "urn:lex:br:federal:decreto.legislativo:1921-08-28;4315", "status": "sem_texto"}
-{"id": "603570", "norma": "DPL-4316-1921-08-30", "urn": "urn:lex:br:federal:decreto.legislativo:1921-08-30;4316", "status": "sem_texto"}
-{"id": "603563", "norma": "DPL-4309-1921-08-17", "urn": "urn:lex:br:federal:decreto.legislativo:1921-08-17;4309", "status": "sem_texto"}
-{"id": "603541", "norma": "DPL-4287-1921-06-29", "urn": "urn:lex:br:federal:decreto.legislativo:1921-06-29;4287", "status": "sem_texto"}
-{"id": "603536", "norma": "DPL-4282-1921-06-11", "urn": "urn:lex:br:federal:decreto.legislativo:1921-06-11;4282", "status": "sem_texto"}
 {"id": "603534", "norma": "DPL-4280-1921-06-04", "urn": "urn:lex:br:federal:decreto.legislativo:1921-06-04;4280", "status": "sem_texto"}
-{"id": "603519", "norma": "DPL-4264-1921-01-14", "urn": "urn:lex:br:federal:decreto.legislativo:1921-01-14;4264", "status": "sem_texto"}
-{"id": "603483", "norma": "DPL-4225-1920-12-29", "urn": "urn:lex:br:federal:decreto.legislativo:1920-12-29;4225", "status": "sem_texto"}
-{"id": "603480", "norma": "DPL-4222-1920-12-23", "urn": "urn:lex:br:federal:decreto.legislativo:1920-12-23;4222", "status": "sem_texto"}
-{"id": "603424", "norma": "DPL-4166-1920-10-28", "urn": "urn:lex:br:federal:decreto.legislativo:1920-10-28;4166", "status": "sem_texto"}
-{"id": "603414", "norma": "DPL-4156-1920-10-15", "urn": "urn:lex:br:federal:decreto.legislativo:1920-10-15;4156", "status": "sem_texto"}
-{"id": "603392", "norma": "DPL-4136-1920-09-23", "urn": "urn:lex:br:federal:decreto.legislativo:1920-09-23;4136", "status": "sem_texto"}
-{"id": "603389", "norma": "DPL-4134-1920-09-18", "urn": "urn:lex:br:federal:decreto.legislativo:1920-09-18;4134", "status": "sem_texto"}
-{"id": "603376", "norma": "DPL-4121-1920-09-03", "urn": "urn:lex:br:federal:decreto.legislativo:1920-09-03;4121", "status": "sem_texto"}
-{"id": "603365", "norma": "DPL-4110-1920-08-24", "urn": "urn:lex:br:federal:decreto.legislativo:1920-08-24;4110", "status": "sem_texto"}
-{"id": "603366", "norma": "DPL-4111-1920-08-24", "urn": "urn:lex:br:federal:decreto.legislativo:1920-08-24;4111", "status": "sem_texto"}
-{"id": "603367", "norma": "DPL-4112-1920-08-24", "urn": "urn:lex:br:federal:decreto.legislativo:1920-08-24;4112", "status": "sem_texto"}
-{"id": "601011", "norma": "DPL-4092-1920-08-04", "urn": "urn:lex:br:federal:decreto.legislativo:1920-08-04;4092", "status": "sem_texto"}
-{"id": "601005", "norma": "DPL-4086-1920-07-29", "urn": "urn:lex:br:federal:decreto.legislativo:1920-07-29;4086", "status": "sem_texto"}
-{"id": "601007", "norma": "DPL-4088-1920-07-29", "urn": "urn:lex:br:federal:decreto.legislativo:1920-07-29;4088", "status": "sem_texto"}
-{"id": "600998", "norma": "DPL-4079-1920-06-18", "urn": "urn:lex:br:federal:decreto.legislativo:1920-06-18;4079", "status": "sem_texto"}
-{"id": "600973", "norma": "DPL-4055-1920-01-14", "urn": "urn:lex:br:federal:decreto.legislativo:1920-01-14;4055", "status": "sem_texto"}
-{"id": "600968", "norma": "DPL-4050-1920-01-13", "urn": "urn:lex:br:federal:decreto.legislativo:1920-01-13;4050", "status": "sem_texto"}
-{"id": "600910", "norma": "DPL-3991-1920-01-05", "urn": "urn:lex:br:federal:decreto.legislativo:1920-01-05;3991", "status": "sem_texto"}
-{"id": "600912", "norma": "DPL-3992-1920-01-05", "urn": "urn:lex:br:federal:decreto.legislativo:1920-01-05;3992", "status": "sem_texto"}
-{"id": "600908", "norma": "DPL-3989-1920-01-02", "urn": "urn:lex:br:federal:decreto.legislativo:1920-01-02;3989", "status": "sem_texto"}
-{"id": "600888", "norma": "DPL-3966-1919-12-25", "urn": "urn:lex:br:federal:decreto.legislativo:1919-12-25;3966", "status": "sem_texto"}
-{"id": "600874", "norma": "DPL-3948-1919-12-20", "urn": "urn:lex:br:federal:decreto.legislativo:1919-12-20;3948", "status": "sem_texto"}
-{"id": "600843", "norma": "DPL-3917-1919-12-03", "urn": "urn:lex:br:federal:decreto.legislativo:1919-12-03;3917", "status": "sem_texto"}
-{"id": "600835", "norma": "DPL-3909-1919-11-27", "urn": "urn:lex:br:federal:decreto.legislativo:1919-11-27;3909", "status": "sem_texto"}
-{"id": "600836", "norma": "DPL-3910-1919-11-27", "urn": "urn:lex:br:federal:decreto.legislativo:1919-11-27;3910", "status": "sem_texto"}
-{"id": "600774", "norma": "DPL-3847-1919-10-30", "urn": "urn:lex:br:federal:decreto.legislativo:1919-10-30;3847", "status": "sem_texto"}
-{"id": "600775", "norma": "DPL-3848-1919-10-30", "urn": "urn:lex:br:federal:decreto.legislativo:1919-10-30;3848", "status": "sem_texto"}
-{"id": "600748", "norma": "DPL-3821-1919-10-20", "urn": "urn:lex:br:federal:decreto.legislativo:1919-10-20;3821", "status": "sem_texto"}
-{"id": "600743", "norma": "DPL-3812-1919-10-18", "urn": "urn:lex:br:federal:decreto.legislativo:1919-10-18;3812", "status": "sem_texto"}
-{"id": "600740", "norma": "DPL-3809-A-1919-10-15", "urn": "urn:lex:br:federal:decreto.legislativo:1919-10-15;3809", "status": "sem_texto"}
-{"id": "600717", "norma": "DPL-3786-1919-10-02", "urn": "urn:lex:br:federal:decreto.legislativo:1919-10-02;3786", "status": "sem_texto"}
-{"id": "600697", "norma": "DPL-3766-1919-09-11", "urn": "urn:lex:br:federal:decreto.legislativo:1919-09-11;3766", "status": "sem_texto"}
-{"id": "600695", "norma": "DPL-3764-1919-09-10", "urn": "urn:lex:br:federal:decreto.legislativo:1919-09-10;3764", "status": "sem_texto"}
-{"id": "600696", "norma": "DPL-3765-1919-09-10", "urn": "urn:lex:br:federal:decreto.legislativo:1919-09-10;3765", "status": "sem_texto"}
-{"id": "600687", "norma": "DPL-3756-1919-08-27", "urn": "urn:lex:br:federal:decreto.legislativo:1919-08-27;3756", "status": "sem_texto"}
-{"id": "598154", "norma": "DPL-3746-1919-08-06", "urn": "urn:lex:br:federal:decreto.legislativo:1919-08-06;3746", "status": "sem_texto"}
-{"id": "598147", "norma": "DPL-3738-1919-05-28", "urn": "urn:lex:br:federal:decreto.legislativo:1919-05-28;3738", "status": "sem_texto"}
-{"id": "598150", "norma": "DPL-3741-1919-05-28", "urn": "urn:lex:br:federal:decreto.legislativo:1919-05-28;3741", "status": "sem_texto"}
-{"id": "598144", "norma": "DPL-3735-1919-05-21", "urn": "urn:lex:br:federal:decreto.legislativo:1919-05-21;3735", "status": "sem_texto"}
-{"id": "593545", "norma": "DPL-13421-1919-01-15", "urn": "urn:lex:br:federal:decreto.legislativo:1919-01-15;13421", "status": "sem_texto"}
-{"id": "598128", "norma": "DPL-3719-1919-01-15", "urn": "urn:lex:br:federal:decreto.legislativo:1919-01-15;3719", "status": "sem_texto"}
-{"id": "598118", "norma": "DPL-3707-1919-01-10", "urn": "urn:lex:br:federal:decreto.legislativo:1919-01-10;3707", "status": "sem_texto"}
-{"id": "593544", "norma": "DPL-13390-1919-01-08", "urn": "urn:lex:br:federal:decreto.legislativo:1919-01-08;13390", "status": "sem_texto"}
-{"id": "598090", "norma": "DPL-3679-1919-01-08", "urn": "urn:lex:br:federal:decreto.legislativo:1919-01-08;3679", "status": "sem_texto"}
-{"id": "598103", "norma": "DPL-3692-1919-01-08", "urn": "urn:lex:br:federal:decreto.legislativo:1919-01-08;3692", "status": "sem_texto"}
-{"id": "598104", "norma": "DPL-3693-1919-01-08", "urn": "urn:lex:br:federal:decreto.legislativo:1919-01-08;3693", "status": "sem_texto"}
-{"id": "598105", "norma": "DPL-3694-1919-01-08", "urn": "urn:lex:br:federal:decreto.legislativo:1919-01-08;3694", "status": "sem_texto"}
-{"id": "593543", "norma": "DPL-13384-1919-01-02", "urn": "urn:lex:br:federal:decreto.legislativo:1919-01-02;13384", "status": "sem_texto"}
-{"id": "598056", "norma": "DPL-3644-1918-12-31", "urn": "urn:lex:br:federal:decreto.legislativo:1918-12-31;3644", "status": "sem_texto"}
-{"id": "598057", "norma": "DPL-3644-A-1918-12-31", "urn": "urn:lex:br:federal:decreto.legislativo:1918-12-31;3644", "status": "sem_texto"}
-{"id": "598031", "norma": "DPL-3619-1918-12-23", "urn": "urn:lex:br:federal:decreto.legislativo:1918-12-23;3619", "status": "sem_texto"}
-{"id": "598032", "norma": "DPL-3620-1918-12-23", "urn": "urn:lex:br:federal:decreto.legislativo:1918-12-23;3620", "status": "sem_texto"}
-{"id": "598021", "norma": "DPL-3609-1918-12-18", "urn": "urn:lex:br:federal:decreto.legislativo:1918-12-18;3609", "status": "sem_texto"}
-{"id": "598019", "norma": "DPL-3607-1918-12-13", "urn": "urn:lex:br:federal:decreto.legislativo:1918-12-13;3607", "status": "sem_texto"}
 {"id": "600140", "norma": "DPL-3061-1918-12-11", "urn": "urn:lex:br:federal:decreto.legislativo:1918-12-11;3061", "status": "sem_texto"}
-{"id": "597990", "norma": "DPL-3577-1918-11-20", "urn": "urn:lex:br:federal:decreto.legislativo:1918-11-20;3577", "status": "sem_texto"}
-{"id": "597980", "norma": "DPL-3567-1918-11-13", "urn": "urn:lex:br:federal:decreto.legislativo:1918-11-13;3567", "status": "sem_texto"}
-{"id": "597983", "norma": "DPL-3570-1918-11-13", "urn": "urn:lex:br:federal:decreto.legislativo:1918-11-13;3570", "status": "sem_texto"}
-{"id": "597968", "norma": "DPL-3555-1918-10-16", "urn": "urn:lex:br:federal:decreto.legislativo:1918-10-16;3555", "status": "sem_texto"}
-{"id": "597946", "norma": "DPL-3533-1918-09-03", "urn": "urn:lex:br:federal:decreto.legislativo:1918-09-03;3533", "status": "sem_texto"}
-{"id": "597929", "norma": "DPL-3516-1918-08-16", "urn": "urn:lex:br:federal:decreto.legislativo:1918-08-16;3516", "status": "sem_texto"}
-{"id": "597921", "norma": "DPL-3508-1918-07-10", "urn": "urn:lex:br:federal:decreto.legislativo:1918-07-10;3508", "status": "sem_texto"}
-{"id": "597918", "norma": "DPL-3505-1918-01-29", "urn": "urn:lex:br:federal:decreto.legislativo:1918-01-29;3505", "status": "sem_texto"}
-{"id": "595402", "norma": "DPL-3492-1918-01-19", "urn": "urn:lex:br:federal:decreto.legislativo:1918-01-19;3492", "status": "sem_texto"}
-{"id": "595393", "norma": "DPL-3483-1918-01-10", "urn": "urn:lex:br:federal:decreto.legislativo:1918-01-10;3483", "status": "sem_texto"}
-{"id": "595364", "norma": "DPL-3454-1918-01-06", "urn": "urn:lex:br:federal:decreto.legislativo:1918-01-06;3454", "status": "sem_texto"}
-{"id": "595359", "norma": "DPL-3449-1918-01-02", "urn": "urn:lex:br:federal:decreto.legislativo:1918-01-02;3449", "status": "sem_texto"}
-{"id": "595327", "norma": "DPL-3418-A-1917-12-12", "urn": "urn:lex:br:federal:decreto.legislativo:1917-12-12;3418", "status": "sem_texto"}
-{"id": "595322", "norma": "DPL-3412-A-1917-12-10", "urn": "urn:lex:br:federal:decreto.legislativo:1917-12-10;3412", "status": "sem_texto"}
-{"id": "595299", "norma": "DPL-3399-1917-11-26", "urn": "urn:lex:br:federal:decreto.legislativo:1917-11-26;3399", "status": "sem_texto"}
-{"id": "595288", "norma": "DPL-3392-1917-11-14", "urn": "urn:lex:br:federal:decreto.legislativo:1917-11-14;3392", "status": "sem_texto"}
-{"id": "595273", "norma": "DPL-3385-1917-10-31", "urn": "urn:lex:br:federal:decreto.legislativo:1917-10-31;3385", "status": "sem_texto"}
-{"id": "597192", "norma": "DPL-3341-A-1917-09-15", "urn": "urn:lex:br:federal:decreto.legislativo:1917-09-15;3341", "status": "sem_texto"}
-{"id": "597179", "norma": "DPL-3335-1917-09-04", "urn": "urn:lex:br:federal:decreto.legislativo:1917-09-04;3335", "status": "sem_texto"}
-{"id": "597169", "norma": "DPL-3330-1917-08-30", "urn": "urn:lex:br:federal:decreto.legislativo:1917-08-30;3330", "status": "sem_texto"}
-{"id": "597163", "norma": "DPL-3327-1917-08-22", "urn": "urn:lex:br:federal:decreto.legislativo:1917-08-22;3327", "status": "sem_texto"}
-{"id": "597526", "norma": "DPL-3237-1917-01-10", "urn": "urn:lex:br:federal:decreto.legislativo:1917-01-10;3237", "status": "sem_texto"}
 {"id": "597489", "norma": "DPL-3216-1917-01-03", "urn": "urn:lex:br:federal:decreto.legislativo:1917-01-03;3216", "status": "sem_texto"}
-{"id": "597424", "norma": "DPL-3177-1916-10-25", "urn": "urn:lex:br:federal:decreto.legislativo:1916-10-25;3177", "status": "sem_texto"}
-{"id": "597397", "norma": "DPL-3163-1916-09-27", "urn": "urn:lex:br:federal:decreto.legislativo:1916-09-27;3163", "status": "sem_texto"}
-{"id": "601828", "norma": "DPL-3142-1916-08-23", "urn": "urn:lex:br:federal:decreto.legislativo:1916-08-23;3142", "status": "sem_texto"}
-{"id": "601831", "norma": "DPL-3144-1916-08-23", "urn": "urn:lex:br:federal:decreto.legislativo:1916-08-23;3144", "status": "sem_texto"}
-{"id": "601812", "norma": "DPL-3132-1916-06-26", "urn": "urn:lex:br:federal:decreto.legislativo:1916-06-26;3132", "status": "sem_texto"}
-{"id": "601805", "norma": "DPL-3128-1916-06-14", "urn": "urn:lex:br:federal:decreto.legislativo:1916-06-14;3128", "status": "sem_texto"}
-{"id": "601770", "norma": "DPL-3110-1916-05-25", "urn": "urn:lex:br:federal:decreto.legislativo:1916-05-25;3110", "status": "sem_texto"}
-{"id": "601761", "norma": "DPL-3106-1916-02-16", "urn": "urn:lex:br:federal:decreto.legislativo:1916-02-16;3106", "status": "sem_texto"}
-{"id": "601757", "norma": "DPL-3104-1916-01-31", "urn": "urn:lex:br:federal:decreto.legislativo:1916-01-31;3104", "status": "sem_texto"}
-{"id": "600173", "norma": "DPL-3081-1916-01-05", "urn": "urn:lex:br:federal:decreto.legislativo:1916-01-05;3081", "status": "sem_texto"}
-{"id": "600156", "norma": "DPL-3070-1915-12-31", "urn": "urn:lex:br:federal:decreto.legislativo:1915-12-31;3070", "status": "sem_texto"}
-{"id": "600080", "norma": "DPL-3031-1915-11-25", "urn": "urn:lex:br:federal:decreto.legislativo:1915-11-25;3031", "status": "sem_texto"}
-{"id": "602371", "norma": "DPL-2963-1915-01-20", "urn": "urn:lex:br:federal:decreto.legislativo:1915-01-20;2963", "status": "sem_texto"}
-{"id": "602373", "norma": "DPL-2964-1915-01-20", "urn": "urn:lex:br:federal:decreto.legislativo:1915-01-20;2964", "status": "sem_texto"}
-{"id": "602375", "norma": "DPL-2965-1915-01-20", "urn": "urn:lex:br:federal:decreto.legislativo:1915-01-20;2965", "status": "sem_texto"}
-{"id": "602329", "norma": "DPL-2942-1915-01-06", "urn": "urn:lex:br:federal:decreto.legislativo:1915-01-06;2942", "status": "sem_texto"}
-{"id": "599688", "norma": "DPL-2905-1914-12-23", "urn": "urn:lex:br:federal:decreto.legislativo:1914-12-23;2905", "status": "sem_texto"}
-{"id": "599671", "norma": "DPL-2896-1914-12-16", "urn": "urn:lex:br:federal:decreto.legislativo:1914-12-16;2896", "status": "sem_texto"}
-{"id": "599649", "norma": "DPL-2885-1914-11-18", "urn": "urn:lex:br:federal:decreto.legislativo:1914-11-18;2885", "status": "sem_texto"}
-{"id": "599615", "norma": "DPL-2867-1914-09-23", "urn": "urn:lex:br:federal:decreto.legislativo:1914-09-23;2867", "status": "sem_texto"}
-{"id": "599592", "norma": "DPL-2856-1914-06-10", "urn": "urn:lex:br:federal:decreto.legislativo:1914-06-10;2856", "status": "sem_texto"}
-{"id": "603184", "norma": "DPL-2844-1914-01-07", "urn": "urn:lex:br:federal:decreto.legislativo:1914-01-07;2844", "status": "sem_texto"}
-{"id": "603170", "norma": "DPL-2836-1913-12-24", "urn": "urn:lex:br:federal:decreto.legislativo:1913-12-24;2836", "status": "sem_texto"}
-{"id": "603154", "norma": "DPL-2828-1913-12-11", "urn": "urn:lex:br:federal:decreto.legislativo:1913-12-11;2828", "status": "sem_texto"}
-{"id": "603152", "norma": "DPL-2827-1913-12-03", "urn": "urn:lex:br:federal:decreto.legislativo:1913-12-03;2827", "status": "sem_texto"}
-{"id": "603084", "norma": "DPL-2793-1913-07-30", "urn": "urn:lex:br:federal:decreto.legislativo:1913-07-30;2793", "status": "sem_texto"}
-{"id": "603078", "norma": "DPL-2789-1913-07-09", "urn": "urn:lex:br:federal:decreto.legislativo:1913-07-09;2789", "status": "sem_texto"}
-{"id": "603064", "norma": "DPL-2782-1913-05-15", "urn": "urn:lex:br:federal:decreto.legislativo:1913-05-15;2782", "status": "sem_texto"}
-{"id": "603062", "norma": "DPL-2781-1913-05-08", "urn": "urn:lex:br:federal:decreto.legislativo:1913-05-08;2781", "status": "sem_texto"}
-{"id": "603058", "norma": "DPL-2779-1913-02-01", "urn": "urn:lex:br:federal:decreto.legislativo:1913-02-01;2779", "status": "sem_texto"}
-{"id": "602008", "norma": "DPL-2711-1912-12-31", "urn": "urn:lex:br:federal:decreto.legislativo:1912-12-31;2711", "status": "sem_texto"}
-{"id": "599293", "norma": "DPL-2693-1912-12-18", "urn": "urn:lex:br:federal:decreto.legislativo:1912-12-18;2693", "status": "sem_texto"}
-{"id": "599273", "norma": "DPL-2683-1912-12-11", "urn": "urn:lex:br:federal:decreto.legislativo:1912-12-11;2683", "status": "sem_texto"}
-{"id": "599275", "norma": "DPL-2684-1912-12-11", "urn": "urn:lex:br:federal:decreto.legislativo:1912-12-11;2684", "status": "sem_texto"}
-{"id": "599245", "norma": "DPL-2669-1912-11-13", "urn": "urn:lex:br:federal:decreto.legislativo:1912-11-13;2669", "status": "sem_texto"}
-{"id": "599191", "norma": "DPL-2641-1912-10-09", "urn": "urn:lex:br:federal:decreto.legislativo:1912-10-09;2641", "status": "sem_texto"}
-{"id": "598280", "norma": "DPL-2578-1912-03-23", "urn": "urn:lex:br:federal:decreto.legislativo:1912-03-23;2578", "status": "sem_texto"}
-{"id": "598215", "norma": "DPL-2544-A-1912-01-06", "urn": "urn:lex:br:federal:decreto.legislativo:1912-01-06;2544", "status": "sem_texto"}
-{"id": "598189", "norma": "DPL-2531-1911-12-30", "urn": "urn:lex:br:federal:decreto.legislativo:1911-12-30;2531", "status": "sem_texto"}
-{"id": "594560", "norma": "DPL-2456-1911-10-11", "urn": "urn:lex:br:federal:decreto.legislativo:1911-10-11;2456", "status": "sem_texto"}
-{"id": "594520", "norma": "DPL-2436-1911-09-11", "urn": "urn:lex:br:federal:decreto.legislativo:1911-09-11;2436", "status": "sem_texto"}
-{"id": "594478", "norma": "DPL-2414-1911-06-21", "urn": "urn:lex:br:federal:decreto.legislativo:1911-06-21;2414", "status": "sem_texto"}
-{"id": "594465", "norma": "DPL-2408-1911-01-25", "urn": "urn:lex:br:federal:decreto.legislativo:1911-01-25;2408", "status": "sem_texto"}
-{"id": "594449", "norma": "DPL-2400-1911-01-09", "urn": "urn:lex:br:federal:decreto.legislativo:1911-01-09;2400", "status": "sem_texto"}
-{"id": "594383", "norma": "DPL-2367-1911-01-04", "urn": "urn:lex:br:federal:decreto.legislativo:1911-01-04;2367", "status": "sem_texto"}
-{"id": "594444", "norma": "DPL-2397-A-1911-01-04", "urn": "urn:lex:br:federal:decreto.legislativo:1911-01-04;2397", "status": "sem_texto"}
-{"id": "594364", "norma": "DPL-2358-1910-12-31", "urn": "urn:lex:br:federal:decreto.legislativo:1910-12-31;2358", "status": "sem_texto"}
-{"id": "594326", "norma": "DPL-2338-1910-12-28", "urn": "urn:lex:br:federal:decreto.legislativo:1910-12-28;2338", "status": "sem_texto"}
 {"id": "594267", "norma": "DPL-2307-1910-10-23", "urn": "urn:lex:br:federal:decreto.legislativo:1910-10-23;2307", "status": "sem_texto"}
 {"id": "593566", "norma": "DPL-22270-1910-10-13", "urn": "urn:lex:br:federal:decreto.legislativo:1910-10-13;22270", "status": "sem_texto"}
 {"id": "600019", "norma": "DPL-579-1910-07-19", "urn": "urn:lex:br:federal:decreto.legislativo:1910-07-19;579", "status": "sem_texto"}
 {"id": "600021", "norma": "DPL-580-1910-07-19", "urn": "urn:lex:br:federal:decreto.legislativo:1910-07-19;580", "status": "sem_texto"}
-{"id": "600425", "norma": "DPL-2247-1910-04-27", "urn": "urn:lex:br:federal:decreto.legislativo:1910-04-27;2247", "status": "sem_texto"}
-{"id": "600423", "norma": "DPL-2246-1910-04-26", "urn": "urn:lex:br:federal:decreto.legislativo:1910-04-26;2246", "status": "sem_texto"}
-{"id": "600421", "norma": "DPL-2245-1910-03-03", "urn": "urn:lex:br:federal:decreto.legislativo:1910-03-03;2245", "status": "sem_texto"}
-{"id": "593530", "norma": "DPL-7842-A-1910-02-03", "urn": "urn:lex:br:federal:decreto.legislativo:1910-02-03;7842", "status": "sem_texto"}
-{"id": "593531", "norma": "DPL-7846-1910-02-03", "urn": "urn:lex:br:federal:decreto.legislativo:1910-02-03;7846", "status": "sem_texto"}
-{"id": "600419", "norma": "DPL-2244-1910-01-10", "urn": "urn:lex:br:federal:decreto.legislativo:1910-01-10;2244", "status": "sem_texto"}
-{"id": "601622", "norma": "DPL-2151-1909-11-18", "urn": "urn:lex:br:federal:decreto.legislativo:1909-11-18;2151", "status": "sem_texto"}
-{"id": "601592", "norma": "DPL-2136-1909-11-04", "urn": "urn:lex:br:federal:decreto.legislativo:1909-11-04;2136", "status": "sem_texto"}
-{"id": "601588", "norma": "DPL-2134-1909-11-03", "urn": "urn:lex:br:federal:decreto.legislativo:1909-11-03;2134", "status": "sem_texto"}
-{"id": "601580", "norma": "DPL-2130-1909-10-28", "urn": "urn:lex:br:federal:decreto.legislativo:1909-10-28;2130", "status": "sem_texto"}
-{"id": "601126", "norma": "DPL-2086-1909-08-10", "urn": "urn:lex:br:federal:decreto.legislativo:1909-08-10;2086", "status": "sem_texto"}
-{"id": "601112", "norma": "DPL-2079-1909-01-07", "urn": "urn:lex:br:federal:decreto.legislativo:1909-01-07;2079", "status": "sem_texto"}
-{"id": "601035", "norma": "DPL-2040-1908-12-30", "urn": "urn:lex:br:federal:decreto.legislativo:1908-12-30;2040", "status": "sem_texto"}
-{"id": "601023", "norma": "DPL-2033-1908-12-29", "urn": "urn:lex:br:federal:decreto.legislativo:1908-12-29;2033", "status": "sem_texto"}
 {"id": "595547", "norma": "DPL-2001-1908-11-26", "urn": "urn:lex:br:federal:decreto.legislativo:1908-11-26;2001", "status": "sem_texto"}
-{"id": "595523", "norma": "DPL-1988-A-1908-11-10", "urn": "urn:lex:br:federal:decreto.legislativo:1908-11-10;1988", "status": "sem_texto"}
-{"id": "602996", "norma": "DPL-1903-1908-07-30", "urn": "urn:lex:br:federal:decreto.legislativo:1908-07-30;1903", "status": "sem_texto"}
-{"id": "602950", "norma": "DPL-1880-1908-06-25", "urn": "urn:lex:br:federal:decreto.legislativo:1908-06-25;1880", "status": "sem_texto"}
 {"id": "602910", "norma": "DPL-1860-1908-01-04", "urn": "urn:lex:br:federal:decreto.legislativo:1908-01-04;1860", "status": "sem_texto"}
-{"id": "602868", "norma": "DPL-1838-1907-12-31", "urn": "urn:lex:br:federal:decreto.legislativo:1907-12-31;1838", "status": "sem_texto"}
-{"id": "599413", "norma": "DPL-1790-1907-12-05", "urn": "urn:lex:br:federal:decreto.legislativo:1907-12-05;1790", "status": "sem_texto"}
-{"id": "599335", "norma": "DPL-1749-1907-10-22", "urn": "urn:lex:br:federal:decreto.legislativo:1907-10-22;1749", "status": "sem_texto"}
-{"id": "602710", "norma": "DPL-1688-1907-08-16", "urn": "urn:lex:br:federal:decreto.legislativo:1907-08-16;1688", "status": "sem_texto"}
-{"id": "602717", "norma": "DPL-1692-1907-08-16", "urn": "urn:lex:br:federal:decreto.legislativo:1907-08-16;1692", "status": "sem_texto"}
-{"id": "602719", "norma": "DPL-1693-1907-08-16", "urn": "urn:lex:br:federal:decreto.legislativo:1907-08-16;1693", "status": "sem_texto"}
-{"id": "602702", "norma": "DPL-1684-1907-08-12", "urn": "urn:lex:br:federal:decreto.legislativo:1907-08-12;1684", "status": "sem_texto"}
 {"id": "602694", "norma": "DPL-1680-1907-07-31", "urn": "urn:lex:br:federal:decreto.legislativo:1907-07-31;1680", "status": "sem_texto"}
-{"id": "602684", "norma": "DPL-1675-1907-07-18", "urn": "urn:lex:br:federal:decreto.legislativo:1907-07-18;1675", "status": "sem_texto"}
-{"id": "599857", "norma": "DPL-1656-1907-06-20", "urn": "urn:lex:br:federal:decreto.legislativo:1907-06-20;1656", "status": "sem_texto"}
-{"id": "599846", "norma": "DPL-1650-1907-06-06", "urn": "urn:lex:br:federal:decreto.legislativo:1907-06-06;1650", "status": "sem_texto"}
-{"id": "599838", "norma": "DPL-1646-1907-01-11", "urn": "urn:lex:br:federal:decreto.legislativo:1907-01-11;1646", "status": "sem_texto"}
-{"id": "599821", "norma": "DPL-1638-1907-01-05", "urn": "urn:lex:br:federal:decreto.legislativo:1907-01-05;1638", "status": "sem_texto"}
-{"id": "599797", "norma": "DPL-1626-1907-01-02", "urn": "urn:lex:br:federal:decreto.legislativo:1907-01-02;1626", "status": "sem_texto"}
 {"id": "599718", "norma": "DPL-1584-A-1906-12-13", "urn": "urn:lex:br:federal:decreto.legislativo:1906-12-13;1584", "status": "sem_texto"}
-{"id": "602293", "norma": "DPL-1582-1906-12-13", "urn": "urn:lex:br:federal:decreto.legislativo:1906-12-13;1582", "status": "sem_texto"}
-{"id": "602219", "norma": "DPL-1545-1906-11-05", "urn": "urn:lex:br:federal:decreto.legislativo:1906-11-05;1545", "status": "sem_texto"}
-{"id": "602177", "norma": "DPL-1524-1906-10-08", "urn": "urn:lex:br:federal:decreto.legislativo:1906-10-08;1524", "status": "sem_texto"}
-{"id": "602156", "norma": "DPL-1513-1906-09-25", "urn": "urn:lex:br:federal:decreto.legislativo:1906-09-25;1513", "status": "sem_texto"}
-{"id": "595752", "norma": "DPL-1489-1906-08-06", "urn": "urn:lex:br:federal:decreto.legislativo:1906-08-06;1489", "status": "sem_texto"}
-{"id": "595728", "norma": "DPL-1477-1906-05-19", "urn": "urn:lex:br:federal:decreto.legislativo:1906-05-19;1477", "status": "sem_texto"}
-{"id": "595717", "norma": "DPL-1470-1906-01-09", "urn": "urn:lex:br:federal:decreto.legislativo:1906-01-09;1470", "status": "sem_texto"}
-{"id": "595722", "norma": "DPL-1474-1906-01-09", "urn": "urn:lex:br:federal:decreto.legislativo:1906-01-09;1474", "status": "sem_texto"}
-{"id": "595703", "norma": "DPL-1463-1906-01-08", "urn": "urn:lex:br:federal:decreto.legislativo:1906-01-08;1463", "status": "sem_texto"}
 {"id": "599835", "norma": "DPL-1645-1906-01-08", "urn": "urn:lex:br:federal:decreto.legislativo:1906-01-08;1645", "status": "sem_texto"}
-{"id": "595657", "norma": "DPL-1439-1905-12-14", "urn": "urn:lex:br:federal:decreto.legislativo:1905-12-14;1439", "status": "sem_texto"}
-{"id": "595630", "norma": "DPL-1425-A-1905-11-28", "urn": "urn:lex:br:federal:decreto.legislativo:1905-11-28;1425", "status": "sem_texto"}
-{"id": "595631", "norma": "DPL-1425-B-1905-11-28", "urn": "urn:lex:br:federal:decreto.legislativo:1905-11-28;1425", "status": "sem_texto"}
-{"id": "595021", "norma": "DPL-1381-1905-09-25", "urn": "urn:lex:br:federal:decreto.legislativo:1905-09-25;1381", "status": "sem_texto"}
-{"id": "595019", "norma": "DPL-1380-1905-09-21", "urn": "urn:lex:br:federal:decreto.legislativo:1905-09-21;1380", "status": "sem_texto"}
-{"id": "594977", "norma": "DPL-1359-1905-07-26", "urn": "urn:lex:br:federal:decreto.legislativo:1905-07-26;1359", "status": "sem_texto"}
-{"id": "594918", "norma": "DPL-1326-1905-01-02", "urn": "urn:lex:br:federal:decreto.legislativo:1905-01-02;1326", "status": "sem_texto"}
-{"id": "594920", "norma": "DPL-1327-1905-01-02", "urn": "urn:lex:br:federal:decreto.legislativo:1905-01-02;1327", "status": "sem_texto"}
-{"id": "594908", "norma": "DPL-1321-1904-12-31", "urn": "urn:lex:br:federal:decreto.legislativo:1904-12-31;1321", "status": "sem_texto"}
-{"id": "601300", "norma": "DPL-1297-1904-12-14", "urn": "urn:lex:br:federal:decreto.legislativo:1904-12-14;1297", "status": "sem_texto"}
 {"id": "601223", "norma": "DPL-1258-1904-11-29", "urn": "urn:lex:br:federal:decreto.legislativo:1904-11-29;1258", "status": "sem_texto"}
-{"id": "601246", "norma": "DPL-1270-1904-11-16", "urn": "urn:lex:br:federal:decreto.legislativo:1904-11-16;1270", "status": "sem_texto"}
-{"id": "601243", "norma": "DPL-1268-1904-11-12", "urn": "urn:lex:br:federal:decreto.legislativo:1904-11-12;1268", "status": "sem_texto"}
-{"id": "601187", "norma": "DPL-1236-1904-09-24", "urn": "urn:lex:br:federal:decreto.legislativo:1904-09-24;1236", "status": "sem_texto"}
-{"id": "603696", "norma": "DPL-1210-1904-07-30", "urn": "urn:lex:br:federal:decreto.legislativo:1904-07-30;1210", "status": "sem_texto"}
-{"id": "595830", "norma": "DPL-1113-1903-11-28", "urn": "urn:lex:br:federal:decreto.legislativo:1903-11-28;1113", "status": "sem_texto"}
-{"id": "597906", "norma": "DPL-996-1903-07-27", "urn": "urn:lex:br:federal:decreto.legislativo:1903-07-27;996", "status": "sem_texto"}
-{"id": "597869", "norma": "DPL-977-1903-01-03", "urn": "urn:lex:br:federal:decreto.legislativo:1903-01-03;977", "status": "sem_texto"}
-{"id": "597840", "norma": "DPL-962-1902-12-31", "urn": "urn:lex:br:federal:decreto.legislativo:1902-12-31;962", "status": "sem_texto"}
-{"id": "597810", "norma": "DPL-945-1902-12-29", "urn": "urn:lex:br:federal:decreto.legislativo:1902-12-29;945", "status": "sem_texto"}
-{"id": "595158", "norma": "DPL-889-1902-10-28", "urn": "urn:lex:br:federal:decreto.legislativo:1902-10-28;889", "status": "sem_texto"}
-{"id": "595135", "norma": "DPL-877-1902-09-23", "urn": "urn:lex:br:federal:decreto.legislativo:1902-09-23;877", "status": "sem_texto"}
-{"id": "595116", "norma": "DPL-867-1902-08-28", "urn": "urn:lex:br:federal:decreto.legislativo:1902-08-28;867", "status": "sem_texto"}
-{"id": "596830", "norma": "DPL-817-1901-12-26", "urn": "urn:lex:br:federal:decreto.legislativo:1901-12-26;817", "status": "sem_texto"}
-{"id": "596791", "norma": "DPL-799-1901-11-17", "urn": "urn:lex:br:federal:decreto.legislativo:1901-11-17;799", "status": "sem_texto"}
-{"id": "596793", "norma": "DPL-800-1901-11-17", "urn": "urn:lex:br:federal:decreto.legislativo:1901-11-17;800", "status": "sem_texto"}
-{"id": "595929", "norma": "DPL-707-1900-10-22", "urn": "urn:lex:br:federal:decreto.legislativo:1900-10-22;707", "status": "sem_texto"}
-{"id": "595918", "norma": "DPL-701-1900-10-10", "urn": "urn:lex:br:federal:decreto.legislativo:1900-10-10;701", "status": "sem_texto"}
-{"id": "597753", "norma": "DPL-684-1900-08-27", "urn": "urn:lex:br:federal:decreto.legislativo:1900-08-27;684", "status": "sem_texto"}
-{"id": "597744", "norma": "DPL-679-1900-08-23", "urn": "urn:lex:br:federal:decreto.legislativo:1900-08-23;679", "status": "sem_texto"}
-{"id": "599942", "norma": "DPL-537-1898-12-17", "urn": "urn:lex:br:federal:decreto.legislativo:1898-12-17;537", "status": "sem_texto"}
-{"id": "599881", "norma": "DPL-503-1898-09-30", "urn": "urn:lex:br:federal:decreto.legislativo:1898-09-30;503", "status": "sem_texto"}
-{"id": "596545", "norma": "DPL-491-1897-12-23", "urn": "urn:lex:br:federal:decreto.legislativo:1897-12-23;491", "status": "sem_texto"}
 {"id": "596493", "norma": "DPL-463-1897-11-25", "urn": "urn:lex:br:federal:decreto.legislativo:1897-11-25;463", "status": "sem_texto"}
-{"id": "596450", "norma": "DPL-441-1897-09-01", "urn": "urn:lex:br:federal:decreto.legislativo:1897-09-01;441", "status": "sem_texto"}
 {"id": "594822", "norma": "DPL-403-1896-10-24", "urn": "urn:lex:br:federal:decreto.legislativo:1896-10-24;403", "status": "sem_texto"}
-{"id": "594787", "norma": "DPL-383-1896-09-12", "urn": "urn:lex:br:federal:decreto.legislativo:1896-09-12;383", "status": "sem_texto"}
-{"id": "594677", "norma": "DPL-324-A-1895-11-09", "urn": "urn:lex:br:federal:decreto.legislativo:1895-11-09;324", "status": "sem_texto"}
-{"id": "594678", "norma": "DPL-324-B-1895-11-09", "urn": "urn:lex:br:federal:decreto.legislativo:1895-11-09;324", "status": "sem_texto"}
-{"id": "596236", "norma": "DPL-321-A-1895-11-07", "urn": "urn:lex:br:federal:decreto.legislativo:1895-11-07;321", "status": "sem_texto"}
-{"id": "596167", "norma": "DPL-283-1895-07-30", "urn": "urn:lex:br:federal:decreto.legislativo:1895-07-30;283", "status": "sem_texto"}
-{"id": "596158", "norma": "DPL-277-A-1895-07-18", "urn": "urn:lex:br:federal:decreto.legislativo:1895-07-18;277", "status": "sem_texto"}
-{"id": "594744", "norma": "DPL-360-A-1895-06-19", "urn": "urn:lex:br:federal:decreto.legislativo:1895-06-19;360", "status": "sem_texto"}
-{"id": "594745", "norma": "DPL-360-B-1895-06-19", "urn": "urn:lex:br:federal:decreto.legislativo:1895-06-19;360", "status": "sem_texto"}
 {"id": "597027", "norma": "DPL-136-1893-06-10", "urn": "urn:lex:br:federal:decreto.legislativo:1893-06-10;136", "status": "sem_texto"}
 {"id": "596697", "norma": "DPL-48-A-1892-06-07", "urn": "urn:lex:br:federal:decreto.legislativo:1892-06-07;48", "status": "sem_texto"}
 {"id": "600022", "norma": "DPL-581-1889-07-20", "urn": "urn:lex:br:federal:decreto.legislativo:1889-07-20;581", "status": "sem_texto"}
@@ -2090,30 +1663,8 @@
 {"id": "604061", "norma": "DEC-8889-1942-03-02", "urn": "urn:lex:br:federal:decreto:1942-03-02;8889", "url": "https://normas.leg.br/api/public/binario/67325946-e880-41f0-9a96-cd5fc0201f98/texto", "motivo": "Conteúdo visual exige validação", "elementos_visuais": ["svg", "svg", "svg"], "evidencia_anexo": null, "status": "sem_texto"}
 {"id": "431752", "norma": "DEC-16766-1925-01-02", "urn": "urn:lex:br:federal:decreto:1925-01-02;16766", "url": "https://normas.leg.br/api/public/binario/cdf59040-52f5-4141-9c1b-260883202b4d/texto", "motivo": "Epígrafe própria inconclusiva; identidade exige revisão documental explícita", "status": "sem_texto"}
 {"id": "400042", "norma": "DEC-3258-1899-04-11", "urn": "urn:lex:br:federal:decreto:1899-04-11;3258", "url": "https://normas.leg.br/api/public/binario/750e26ee-0505-44da-8463-73930fd602db/texto", "motivo": "Conteúdo visual exige validação", "elementos_visuais": ["svg"], "evidencia_anexo": null, "status": "sem_texto"}
-{"id": "44702625", "norma": "RSF-70-2026-12-18", "urn": "urn:lex:br:senado.federal:resolucao:2026-12-18;70", "status": "sem_texto"}
-{"id": "44702876", "norma": "RSF-68-2026-12-18", "urn": "urn:lex:br:senado.federal:resolucao:2026-12-18;68", "status": "sem_texto"}
-{"id": "44702913", "norma": "RSF-69-2026-12-18", "urn": "urn:lex:br:senado.federal:resolucao:2026-12-18;69", "status": "sem_texto"}
-{"id": "44702950", "norma": "RSF-71-2026-12-18", "urn": "urn:lex:br:senado.federal:resolucao:2026-12-18;71", "status": "sem_texto"}
-{"id": "44610594", "norma": "RSF-53-2026-12-10", "urn": "urn:lex:br:senado.federal:resolucao:2026-12-10;53", "status": "sem_texto"}
-{"id": "44610631", "norma": "RSF-54-2026-12-10", "urn": "urn:lex:br:senado.federal:resolucao:2026-12-10;54", "status": "sem_texto"}
-{"id": "44610668", "norma": "RSF-55-2026-12-10", "urn": "urn:lex:br:senado.federal:resolucao:2026-12-10;55", "status": "sem_texto"}
-{"id": "44612163", "norma": "RSF-52-2026-12-10", "urn": "urn:lex:br:senado.federal:resolucao:2026-12-10;52", "status": "sem_texto"}
-{"id": "44612226", "norma": "RSF-61-2026-12-10", "urn": "urn:lex:br:senado.federal:resolucao:2026-12-10;61", "status": "sem_texto"}
-{"id": "44612263", "norma": "RSF-62-2026-12-10", "urn": "urn:lex:br:senado.federal:resolucao:2026-12-10;62", "status": "sem_texto"}
-{"id": "44613452", "norma": "RSF-56-2026-12-10", "urn": "urn:lex:br:senado.federal:resolucao:2026-12-10;56", "status": "sem_texto"}
-{"id": "44613489", "norma": "RSF-57-2026-12-10", "urn": "urn:lex:br:senado.federal:resolucao:2026-12-10;57", "status": "sem_texto"}
-{"id": "44613526", "norma": "RSF-58-2026-12-10", "urn": "urn:lex:br:senado.federal:resolucao:2026-12-10;58", "status": "sem_texto"}
-{"id": "44613563", "norma": "RSF-59-2026-12-10", "urn": "urn:lex:br:senado.federal:resolucao:2026-12-10;59", "status": "sem_texto"}
-{"id": "44613600", "norma": "RSF-60-2026-12-10", "urn": "urn:lex:br:senado.federal:resolucao:2026-12-10;60", "status": "sem_texto"}
-{"id": "44613637", "norma": "RSF-63-2026-12-10", "urn": "urn:lex:br:senado.federal:resolucao:2026-12-10;63", "status": "sem_texto"}
-{"id": "44613674", "norma": "RSF-64-2026-12-10", "urn": "urn:lex:br:senado.federal:resolucao:2026-12-10;64", "status": "sem_texto"}
-{"id": "44613711", "norma": "RSF-65-2026-12-10", "urn": "urn:lex:br:senado.federal:resolucao:2026-12-10;65", "status": "sem_texto"}
-{"id": "44567624", "norma": "RSF-49-2026-12-04", "urn": "urn:lex:br:senado.federal:resolucao:2026-12-04;49", "status": "sem_texto"}
-{"id": "44567828", "norma": "RSF-50-2026-12-04", "urn": "urn:lex:br:senado.federal:resolucao:2026-12-04;50", "status": "sem_texto"}
 {"id": "44479900", "norma": "DLG-568-2026-11-27", "urn": "urn:lex:br:federal:decreto.legislativo:2026-11-27;568", "status": "sem_texto"}
 {"id": "44480034", "norma": "DLG-577-2026-11-27", "urn": "urn:lex:br:federal:decreto.legislativo:2026-11-27;577", "status": "sem_texto"}
-{"id": "44357635", "norma": "RSF-48-2026-11-05", "urn": "urn:lex:br:senado.federal:resolucao:2026-11-05;48", "status": "sem_texto"}
-{"id": "44327679", "norma": "RSF-46-2026-09-04", "urn": "urn:lex:br:senado.federal:resolucao:2026-09-04;46", "status": "sem_texto"}
 {"id": "400455", "norma": "DEC-3359-2000-02-07", "urn": "urn:lex:br:federal:decreto:2000-02-07;3359", "url": "https://normas.leg.br/api/public/binario/bc08da9e-daaf-4c8a-bf88-fd9e7df6c985/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
 {"id": "388540", "norma": "DEC-615-1992-07-23", "urn": "urn:lex:br:federal:decreto:1992-07-23;615", "url": "https://normas.leg.br/api/public/binario/c5e87d9d-3349-4cba-a045-9cca3364c91b/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
 {"id": "388218", "norma": "DEC-552-1992-05-29", "urn": "urn:lex:br:federal:decreto:1992-05-29;552", "url": "https://normas.leg.br/api/public/binario/591bf774-364f-458a-a1d6-3d5128be1126/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
@@ -2126,4 +1677,422 @@
 {"id": "495213", "norma": "DEC-72573-1973-08-02", "urn": "urn:lex:br:federal:decreto:1973-08-02;72573", "url": "https://normas.leg.br/api/public/binario/43e69c38-2597-4102-b42b-08f480102d20/texto", "motivo": "Epígrafe própria inconclusiva; identidade exige revisão documental explícita", "status": "sem_texto"}
 {"id": "492264", "norma": "DEC-69624-1971-11-30", "urn": "urn:lex:br:federal:decreto:1971-11-30;69624", "url": "https://normas.leg.br/api/public/binario/99ad505f-2b08-40d8-b22d-778b12def6e6/texto", "http": 200, "status": "sem_texto"}
 {"id": "460493", "norma": "DEC-37905-1955-09-16", "urn": "urn:lex:br:federal:decreto:1955-09-16;37905", "url": "https://normas.leg.br/api/public/binario/8c24c4d3-ccd1-450f-809d-500db53731d6/texto", "motivo": "Epígrafe própria inconclusiva; identidade exige revisão documental explícita", "status": "sem_texto"}
-{"id": "438725", "norma": "DEC-20297-1946-01-02", "urn": "urn:lex:br:federal:decreto:1946-01-02;20297", "status": "sem_texto"}
+{"id": "417518", "norma": "DEC-9829-A-1887-12-31", "urn": "urn:lex:br:federal:decreto:1887-12-31;9829-a", "url": "https://normas.leg.br/api/public/binario/d228da3d-afb6-425e-8e08-8eb6ea545f4b/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "417289", "norma": "DEC-9753-A-1887-05-06", "urn": "urn:lex:br:federal:decreto:1887-05-06;9753-a", "url": "https://normas.leg.br/api/public/binario/10c17112-e95a-4d7b-a097-464abed918f9/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "416721", "norma": "DEC-9563-1886-03-06", "urn": "urn:lex:br:federal:decreto:1886-03-06;9563", "status": "sem_texto"}
+{"id": "416736", "norma": "DEC-9568-1886-03-13", "urn": "urn:lex:br:federal:decreto:1886-03-13;9568", "status": "sem_texto"}
+{"id": "416108", "norma": "DEC-9327-1885-01-10", "urn": "urn:lex:br:federal:decreto:1885-01-10;9327", "status": "sem_texto"}
+{"id": "415839", "norma": "DEC-9266-1884-08-23", "urn": "urn:lex:br:federal:decreto:1884-08-23;9266", "status": "sem_texto"}
+{"id": "414704", "norma": "DEC-8826-1882-12-30", "urn": "urn:lex:br:federal:decreto:1882-12-30;8826", "status": "sem_texto"}
+{"id": "414708", "norma": "DEC-8827-1882-12-30", "urn": "urn:lex:br:federal:decreto:1882-12-30;8827", "status": "sem_texto"}
+{"id": "414712", "norma": "DEC-8828-1882-12-30", "urn": "urn:lex:br:federal:decreto:1882-12-30;8828", "status": "sem_texto"}
+{"id": "414716", "norma": "DEC-8829-1882-12-30", "urn": "urn:lex:br:federal:decreto:1882-12-30;8829", "status": "sem_texto"}
+{"id": "592280", "norma": "DEC-8816-1882-12-30", "urn": "urn:lex:br:federal:decreto:1882-12-30;8816", "status": "sem_texto"}
+{"id": "592284", "norma": "DEC-8817-1882-12-30", "urn": "urn:lex:br:federal:decreto:1882-12-30;8817", "status": "sem_texto"}
+{"id": "592288", "norma": "DEC-8818-1882-12-30", "urn": "urn:lex:br:federal:decreto:1882-12-30;8818", "status": "sem_texto"}
+{"id": "592292", "norma": "DEC-8819-1882-12-30", "urn": "urn:lex:br:federal:decreto:1882-12-30;8819", "status": "sem_texto"}
+{"id": "592296", "norma": "DEC-8820-1882-12-30", "urn": "urn:lex:br:federal:decreto:1882-12-30;8820", "status": "sem_texto"}
+{"id": "592300", "norma": "DEC-8821-1882-12-30", "urn": "urn:lex:br:federal:decreto:1882-12-30;8821", "status": "sem_texto"}
+{"id": "592304", "norma": "DEC-8822-1882-12-30", "urn": "urn:lex:br:federal:decreto:1882-12-30;8822", "status": "sem_texto"}
+{"id": "592308", "norma": "DEC-8823-1882-12-30", "urn": "urn:lex:br:federal:decreto:1882-12-30;8823", "status": "sem_texto"}
+{"id": "592312", "norma": "DEC-8824-1882-12-30", "urn": "urn:lex:br:federal:decreto:1882-12-30;8824", "status": "sem_texto"}
+{"id": "592317", "norma": "DEC-8825-1882-12-30", "urn": "urn:lex:br:federal:decreto:1882-12-30;8825", "status": "sem_texto"}
+{"id": "592234", "norma": "DEC-8804-1882-12-23", "urn": "urn:lex:br:federal:decreto:1882-12-23;8804", "status": "sem_texto"}
+{"id": "592238", "norma": "DEC-8805-1882-12-23", "urn": "urn:lex:br:federal:decreto:1882-12-23;8805", "status": "sem_texto"}
+{"id": "592242", "norma": "DEC-8806-1882-12-23", "urn": "urn:lex:br:federal:decreto:1882-12-23;8806", "status": "sem_texto"}
+{"id": "592246", "norma": "DEC-8807-1882-12-23", "urn": "urn:lex:br:federal:decreto:1882-12-23;8807", "status": "sem_texto"}
+{"id": "592250", "norma": "DEC-8808-1882-12-23", "urn": "urn:lex:br:federal:decreto:1882-12-23;8808", "status": "sem_texto"}
+{"id": "592253", "norma": "DEC-8809-1882-12-23", "urn": "urn:lex:br:federal:decreto:1882-12-23;8809", "status": "sem_texto"}
+{"id": "592256", "norma": "DEC-8810-1882-12-23", "urn": "urn:lex:br:federal:decreto:1882-12-23;8810", "status": "sem_texto"}
+{"id": "592260", "norma": "DEC-8811-1882-12-23", "urn": "urn:lex:br:federal:decreto:1882-12-23;8811", "status": "sem_texto"}
+{"id": "592264", "norma": "DEC-8812-1882-12-23", "urn": "urn:lex:br:federal:decreto:1882-12-23;8812", "status": "sem_texto"}
+{"id": "592268", "norma": "DEC-8813-1882-12-23", "urn": "urn:lex:br:federal:decreto:1882-12-23;8813", "status": "sem_texto"}
+{"id": "592272", "norma": "DEC-8814-1882-12-23", "urn": "urn:lex:br:federal:decreto:1882-12-23;8814", "status": "sem_texto"}
+{"id": "592276", "norma": "DEC-8815-1882-12-23", "urn": "urn:lex:br:federal:decreto:1882-12-23;8815", "status": "sem_texto"}
+{"id": "592218", "norma": "DEC-8800-1882-12-16", "urn": "urn:lex:br:federal:decreto:1882-12-16;8800", "status": "sem_texto"}
+{"id": "592222", "norma": "DEC-8801-1882-12-16", "urn": "urn:lex:br:federal:decreto:1882-12-16;8801", "status": "sem_texto"}
+{"id": "592226", "norma": "DEC-8802-1882-12-16", "urn": "urn:lex:br:federal:decreto:1882-12-16;8802", "status": "sem_texto"}
+{"id": "592230", "norma": "DEC-8803-1882-12-16", "urn": "urn:lex:br:federal:decreto:1882-12-16;8803", "status": "sem_texto"}
+{"id": "592178", "norma": "DEC-8790-1882-12-09", "urn": "urn:lex:br:federal:decreto:1882-12-09;8790", "status": "sem_texto"}
+{"id": "592182", "norma": "DEC-8791-1882-12-09", "urn": "urn:lex:br:federal:decreto:1882-12-09;8791", "status": "sem_texto"}
+{"id": "592186", "norma": "DEC-8792-1882-12-09", "urn": "urn:lex:br:federal:decreto:1882-12-09;8792", "status": "sem_texto"}
+{"id": "592190", "norma": "DEC-8793-1882-12-09", "urn": "urn:lex:br:federal:decreto:1882-12-09;8793", "status": "sem_texto"}
+{"id": "592194", "norma": "DEC-8794-1882-12-09", "urn": "urn:lex:br:federal:decreto:1882-12-09;8794", "status": "sem_texto"}
+{"id": "592198", "norma": "DEC-8795-1882-12-09", "urn": "urn:lex:br:federal:decreto:1882-12-09;8795", "status": "sem_texto"}
+{"id": "592202", "norma": "DEC-8796-1882-12-09", "urn": "urn:lex:br:federal:decreto:1882-12-09;8796", "status": "sem_texto"}
+{"id": "592206", "norma": "DEC-8797-1882-12-09", "urn": "urn:lex:br:federal:decreto:1882-12-09;8797", "status": "sem_texto"}
+{"id": "592210", "norma": "DEC-8798-1882-12-09", "urn": "urn:lex:br:federal:decreto:1882-12-09;8798", "status": "sem_texto"}
+{"id": "592214", "norma": "DEC-8799-1882-12-09", "urn": "urn:lex:br:federal:decreto:1882-12-09;8799", "status": "sem_texto"}
+{"id": "592172", "norma": "DEC-8788-1882-12-06", "urn": "urn:lex:br:federal:decreto:1882-12-06;8788", "status": "sem_texto"}
+{"id": "592153", "norma": "DEC-8783-1882-11-30", "urn": "urn:lex:br:federal:decreto:1882-11-30;8783", "status": "sem_texto"}
+{"id": "592157", "norma": "DEC-8784-1882-11-30", "urn": "urn:lex:br:federal:decreto:1882-11-30;8784", "status": "sem_texto"}
+{"id": "592161", "norma": "DEC-8785-1882-11-30", "urn": "urn:lex:br:federal:decreto:1882-11-30;8785", "status": "sem_texto"}
+{"id": "592165", "norma": "DEC-8786-1882-11-30", "urn": "urn:lex:br:federal:decreto:1882-11-30;8786", "status": "sem_texto"}
+{"id": "592168", "norma": "DEC-8787-1882-11-30", "urn": "urn:lex:br:federal:decreto:1882-11-30;8787", "status": "sem_texto"}
+{"id": "414675", "norma": "DEC-8775-1882-11-25", "urn": "urn:lex:br:federal:decreto:1882-11-25;8775", "status": "sem_texto"}
+{"id": "414679", "norma": "DEC-8776-1882-11-25", "urn": "urn:lex:br:federal:decreto:1882-11-25;8776", "status": "sem_texto"}
+{"id": "414683", "norma": "DEC-8777-1882-11-25", "urn": "urn:lex:br:federal:decreto:1882-11-25;8777", "status": "sem_texto"}
+{"id": "414687", "norma": "DEC-8778-1882-11-25", "urn": "urn:lex:br:federal:decreto:1882-11-25;8778", "status": "sem_texto"}
+{"id": "414691", "norma": "DEC-8779-1882-11-25", "urn": "urn:lex:br:federal:decreto:1882-11-25;8779", "status": "sem_texto"}
+{"id": "414695", "norma": "DEC-8780-1882-11-25", "urn": "urn:lex:br:federal:decreto:1882-11-25;8780", "status": "sem_texto"}
+{"id": "414699", "norma": "DEC-8781-1882-11-25", "urn": "urn:lex:br:federal:decreto:1882-11-25;8781", "status": "sem_texto"}
+{"id": "592149", "norma": "DEC-8782-1882-11-25", "urn": "urn:lex:br:federal:decreto:1882-11-25;8782", "status": "sem_texto"}
+{"id": "414565", "norma": "DEC-8747-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8747", "status": "sem_texto"}
+{"id": "414569", "norma": "DEC-8748-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8748", "status": "sem_texto"}
+{"id": "414573", "norma": "DEC-8749-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8749", "status": "sem_texto"}
+{"id": "414577", "norma": "DEC-8750-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8750", "status": "sem_texto"}
+{"id": "414581", "norma": "DEC-8751-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8751", "status": "sem_texto"}
+{"id": "414585", "norma": "DEC-8752-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8752", "status": "sem_texto"}
+{"id": "414589", "norma": "DEC-8753-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8753", "status": "sem_texto"}
+{"id": "414593", "norma": "DEC-8754-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8754", "status": "sem_texto"}
+{"id": "414597", "norma": "DEC-8755-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8755", "status": "sem_texto"}
+{"id": "414601", "norma": "DEC-8756-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8756", "status": "sem_texto"}
+{"id": "414605", "norma": "DEC-8757-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8757", "status": "sem_texto"}
+{"id": "414609", "norma": "DEC-8758-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8758", "status": "sem_texto"}
+{"id": "414613", "norma": "DEC-8759-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8759", "status": "sem_texto"}
+{"id": "414617", "norma": "DEC-8760-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8760", "status": "sem_texto"}
+{"id": "414621", "norma": "DEC-8761-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8761", "status": "sem_texto"}
+{"id": "414625", "norma": "DEC-8762-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8762", "status": "sem_texto"}
+{"id": "414629", "norma": "DEC-8763-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8763", "status": "sem_texto"}
+{"id": "414633", "norma": "DEC-8764-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8764", "status": "sem_texto"}
+{"id": "414637", "norma": "DEC-8765-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8765", "status": "sem_texto"}
+{"id": "414641", "norma": "DEC-8766-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8766", "status": "sem_texto"}
+{"id": "414645", "norma": "DEC-8767-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8767", "status": "sem_texto"}
+{"id": "414649", "norma": "DEC-8768-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8768", "status": "sem_texto"}
+{"id": "414653", "norma": "DEC-8769-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8769", "status": "sem_texto"}
+{"id": "414656", "norma": "DEC-8770-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8770", "status": "sem_texto"}
+{"id": "414659", "norma": "DEC-8771-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8771", "status": "sem_texto"}
+{"id": "414663", "norma": "DEC-8772-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8772", "status": "sem_texto"}
+{"id": "414667", "norma": "DEC-8773-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8773", "status": "sem_texto"}
+{"id": "414671", "norma": "DEC-8774-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8774", "status": "sem_texto"}
+{"id": "590364", "norma": "DEC-8735-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8735", "status": "sem_texto"}
+{"id": "590368", "norma": "DEC-8736-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8736", "status": "sem_texto"}
+{"id": "590372", "norma": "DEC-8737-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8737", "status": "sem_texto"}
+{"id": "590376", "norma": "DEC-8738-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8738", "status": "sem_texto"}
+{"id": "590380", "norma": "DEC-8739-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8739", "status": "sem_texto"}
+{"id": "590384", "norma": "DEC-8740-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8740", "status": "sem_texto"}
+{"id": "590388", "norma": "DEC-8741-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8741", "status": "sem_texto"}
+{"id": "590392", "norma": "DEC-8742-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8742", "status": "sem_texto"}
+{"id": "590396", "norma": "DEC-8743-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8743", "status": "sem_texto"}
+{"id": "590400", "norma": "DEC-8744-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8744", "status": "sem_texto"}
+{"id": "590404", "norma": "DEC-8745-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8745", "status": "sem_texto"}
+{"id": "590408", "norma": "DEC-8746-1882-11-18", "urn": "urn:lex:br:federal:decreto:1882-11-18;8746", "status": "sem_texto"}
+{"id": "590352", "norma": "DEC-8732-1882-11-11", "urn": "urn:lex:br:federal:decreto:1882-11-11;8732", "status": "sem_texto"}
+{"id": "590356", "norma": "DEC-8733-1882-11-11", "urn": "urn:lex:br:federal:decreto:1882-11-11;8733", "status": "sem_texto"}
+{"id": "590360", "norma": "DEC-8734-1882-11-11", "urn": "urn:lex:br:federal:decreto:1882-11-11;8734", "status": "sem_texto"}
+{"id": "590324", "norma": "DEC-8725-1882-11-04", "urn": "urn:lex:br:federal:decreto:1882-11-04;8725", "status": "sem_texto"}
+{"id": "590328", "norma": "DEC-8726-1882-11-04", "urn": "urn:lex:br:federal:decreto:1882-11-04;8726", "status": "sem_texto"}
+{"id": "590332", "norma": "DEC-8727-1882-11-04", "urn": "urn:lex:br:federal:decreto:1882-11-04;8727", "status": "sem_texto"}
+{"id": "590336", "norma": "DEC-8728-1882-11-04", "urn": "urn:lex:br:federal:decreto:1882-11-04;8728", "status": "sem_texto"}
+{"id": "590340", "norma": "DEC-8729-1882-11-04", "urn": "urn:lex:br:federal:decreto:1882-11-04;8729", "status": "sem_texto"}
+{"id": "590344", "norma": "DEC-8730-1882-11-04", "urn": "urn:lex:br:federal:decreto:1882-11-04;8730", "status": "sem_texto"}
+{"id": "590348", "norma": "DEC-8731-1882-11-04", "urn": "urn:lex:br:federal:decreto:1882-11-04;8731", "status": "sem_texto"}
+{"id": "590316", "norma": "DEC-8723-1882-11-02", "urn": "urn:lex:br:federal:decreto:1882-11-02;8723", "status": "sem_texto"}
+{"id": "590320", "norma": "DEC-8724-1882-11-02", "urn": "urn:lex:br:federal:decreto:1882-11-02;8724", "status": "sem_texto"}
+{"id": "590312", "norma": "DEC-8722-1882-10-30", "urn": "urn:lex:br:federal:decreto:1882-10-30;8722", "status": "sem_texto"}
+{"id": "590299", "norma": "DEC-8719-1882-10-28", "urn": "urn:lex:br:federal:decreto:1882-10-28;8719", "status": "sem_texto"}
+{"id": "590303", "norma": "DEC-8720-1882-10-28", "urn": "urn:lex:br:federal:decreto:1882-10-28;8720", "status": "sem_texto"}
+{"id": "590308", "norma": "DEC-8721-1882-10-28", "urn": "urn:lex:br:federal:decreto:1882-10-28;8721", "status": "sem_texto"}
+{"id": "590283", "norma": "DEC-8715-1882-10-21", "urn": "urn:lex:br:federal:decreto:1882-10-21;8715", "status": "sem_texto"}
+{"id": "590287", "norma": "DEC-8716-1882-10-21", "urn": "urn:lex:br:federal:decreto:1882-10-21;8716", "status": "sem_texto"}
+{"id": "590291", "norma": "DEC-8717-1882-10-21", "urn": "urn:lex:br:federal:decreto:1882-10-21;8717", "status": "sem_texto"}
+{"id": "590295", "norma": "DEC-8718-1882-10-21", "urn": "urn:lex:br:federal:decreto:1882-10-21;8718", "status": "sem_texto"}
+{"id": "590260", "norma": "DEC-8709-1882-10-17", "urn": "urn:lex:br:federal:decreto:1882-10-17;8709", "status": "sem_texto"}
+{"id": "590264", "norma": "DEC-8710-1882-10-17", "urn": "urn:lex:br:federal:decreto:1882-10-17;8710", "status": "sem_texto"}
+{"id": "590268", "norma": "DEC-8711-1882-10-17", "urn": "urn:lex:br:federal:decreto:1882-10-17;8711", "status": "sem_texto"}
+{"id": "590272", "norma": "DEC-8712-1882-10-17", "urn": "urn:lex:br:federal:decreto:1882-10-17;8712", "status": "sem_texto"}
+{"id": "590276", "norma": "DEC-8713-1882-10-17", "urn": "urn:lex:br:federal:decreto:1882-10-17;8713", "status": "sem_texto"}
+{"id": "590279", "norma": "DEC-8714-1882-10-17", "urn": "urn:lex:br:federal:decreto:1882-10-17;8714", "status": "sem_texto"}
+{"id": "590244", "norma": "DEC-8705-1882-10-14", "urn": "urn:lex:br:federal:decreto:1882-10-14;8705", "status": "sem_texto"}
+{"id": "590248", "norma": "DEC-8706-1882-10-14", "urn": "urn:lex:br:federal:decreto:1882-10-14;8706", "status": "sem_texto"}
+{"id": "590252", "norma": "DEC-8707-1882-10-14", "urn": "urn:lex:br:federal:decreto:1882-10-14;8707", "status": "sem_texto"}
+{"id": "590256", "norma": "DEC-8708-1882-10-14", "urn": "urn:lex:br:federal:decreto:1882-10-14;8708", "status": "sem_texto"}
+{"id": "414526", "norma": "DEC-8695-1882-10-07", "urn": "urn:lex:br:federal:decreto:1882-10-07;8695", "status": "sem_texto"}
+{"id": "414530", "norma": "DEC-8696-1882-10-07", "urn": "urn:lex:br:federal:decreto:1882-10-07;8696", "status": "sem_texto"}
+{"id": "414534", "norma": "DEC-8697-1882-10-07", "urn": "urn:lex:br:federal:decreto:1882-10-07;8697", "status": "sem_texto"}
+{"id": "414538", "norma": "DEC-8698-1882-10-07", "urn": "urn:lex:br:federal:decreto:1882-10-07;8698", "status": "sem_texto"}
+{"id": "414542", "norma": "DEC-8699-1882-10-07", "urn": "urn:lex:br:federal:decreto:1882-10-07;8699", "status": "sem_texto"}
+{"id": "414546", "norma": "DEC-8700-1882-10-07", "urn": "urn:lex:br:federal:decreto:1882-10-07;8700", "status": "sem_texto"}
+{"id": "414550", "norma": "DEC-8701-1882-10-07", "urn": "urn:lex:br:federal:decreto:1882-10-07;8701", "status": "sem_texto"}
+{"id": "414554", "norma": "DEC-8702-1882-10-07", "urn": "urn:lex:br:federal:decreto:1882-10-07;8702", "status": "sem_texto"}
+{"id": "414558", "norma": "DEC-8703-1882-10-07", "urn": "urn:lex:br:federal:decreto:1882-10-07;8703", "status": "sem_texto"}
+{"id": "590240", "norma": "DEC-8704-1882-10-07", "urn": "urn:lex:br:federal:decreto:1882-10-07;8704", "status": "sem_texto"}
+{"id": "414514", "norma": "DEC-8692-1882-10-04", "urn": "urn:lex:br:federal:decreto:1882-10-04;8692", "status": "sem_texto"}
+{"id": "414518", "norma": "DEC-8693-1882-10-04", "urn": "urn:lex:br:federal:decreto:1882-10-04;8693", "status": "sem_texto"}
+{"id": "414522", "norma": "DEC-8694-1882-10-04", "urn": "urn:lex:br:federal:decreto:1882-10-04;8694", "status": "sem_texto"}
+{"id": "414497", "norma": "DEC-8688-1882-09-30", "urn": "urn:lex:br:federal:decreto:1882-09-30;8688", "status": "sem_texto"}
+{"id": "414501", "norma": "DEC-8689-1882-09-30", "urn": "urn:lex:br:federal:decreto:1882-09-30;8689", "status": "sem_texto"}
+{"id": "414505", "norma": "DEC-8690-1882-09-30", "urn": "urn:lex:br:federal:decreto:1882-09-30;8690", "status": "sem_texto"}
+{"id": "414509", "norma": "DEC-8691-1882-09-30", "urn": "urn:lex:br:federal:decreto:1882-09-30;8691", "status": "sem_texto"}
+{"id": "414513", "norma": "DEC-8691-A-1882-09-30", "urn": "urn:lex:br:federal:decreto:1882-09-30;8691-a", "status": "sem_texto"}
+{"id": "414456", "norma": "DEC-8678-1882-09-23", "urn": "urn:lex:br:federal:decreto:1882-09-23;8678", "status": "sem_texto"}
+{"id": "414460", "norma": "DEC-8679-1882-09-23", "urn": "urn:lex:br:federal:decreto:1882-09-23;8679", "status": "sem_texto"}
+{"id": "414464", "norma": "DEC-8680-1882-09-23", "urn": "urn:lex:br:federal:decreto:1882-09-23;8680", "status": "sem_texto"}
+{"id": "414468", "norma": "DEC-8681-1882-09-23", "urn": "urn:lex:br:federal:decreto:1882-09-23;8681", "status": "sem_texto"}
+{"id": "414472", "norma": "DEC-8682-1882-09-23", "urn": "urn:lex:br:federal:decreto:1882-09-23;8682", "status": "sem_texto"}
+{"id": "414476", "norma": "DEC-8683-1882-09-23", "urn": "urn:lex:br:federal:decreto:1882-09-23;8683", "status": "sem_texto"}
+{"id": "414480", "norma": "DEC-8684-1882-09-23", "urn": "urn:lex:br:federal:decreto:1882-09-23;8684", "status": "sem_texto"}
+{"id": "414484", "norma": "DEC-8685-1882-09-23", "urn": "urn:lex:br:federal:decreto:1882-09-23;8685", "status": "sem_texto"}
+{"id": "414488", "norma": "DEC-8686-1882-09-23", "urn": "urn:lex:br:federal:decreto:1882-09-23;8686", "status": "sem_texto"}
+{"id": "414492", "norma": "DEC-8687-1882-09-23", "urn": "urn:lex:br:federal:decreto:1882-09-23;8687", "status": "sem_texto"}
+{"id": "414425", "norma": "DEC-8670-1882-09-16", "urn": "urn:lex:br:federal:decreto:1882-09-16;8670", "status": "sem_texto"}
+{"id": "414429", "norma": "DEC-8671-1882-09-16", "urn": "urn:lex:br:federal:decreto:1882-09-16;8671", "status": "sem_texto"}
+{"id": "414433", "norma": "DEC-8672-1882-09-16", "urn": "urn:lex:br:federal:decreto:1882-09-16;8672", "status": "sem_texto"}
+{"id": "414436", "norma": "DEC-8673-1882-09-16", "urn": "urn:lex:br:federal:decreto:1882-09-16;8673", "status": "sem_texto"}
+{"id": "414440", "norma": "DEC-8674-1882-09-16", "urn": "urn:lex:br:federal:decreto:1882-09-16;8674", "status": "sem_texto"}
+{"id": "414444", "norma": "DEC-8675-1882-09-16", "urn": "urn:lex:br:federal:decreto:1882-09-16;8675", "status": "sem_texto"}
+{"id": "414448", "norma": "DEC-8676-1882-09-16", "urn": "urn:lex:br:federal:decreto:1882-09-16;8676", "status": "sem_texto"}
+{"id": "414452", "norma": "DEC-8677-1882-09-16", "urn": "urn:lex:br:federal:decreto:1882-09-16;8677", "status": "sem_texto"}
+{"id": "584755", "norma": "DEC-8666-1882-09-16", "urn": "urn:lex:br:federal:decreto:1882-09-16;8666", "status": "sem_texto"}
+{"id": "584763", "norma": "DEC-8668-1882-09-16", "urn": "urn:lex:br:federal:decreto:1882-09-16;8668", "status": "sem_texto"}
+{"id": "584759", "norma": "DEC-8667-1882-09-16", "urn": "urn:lex:br:federal:decreto:1882-09-16;8667", "status": "sem_texto"}
+{"id": "584767", "norma": "DEC-8669-1882-09-16", "urn": "urn:lex:br:federal:decreto:1882-09-16;8669", "status": "sem_texto"}
+{"id": "584751", "norma": "DEC-8665-1882-09-14", "urn": "urn:lex:br:federal:decreto:1882-09-14;8665", "status": "sem_texto"}
+{"id": "584748", "norma": "DEC-8664-1882-09-13", "urn": "urn:lex:br:federal:decreto:1882-09-13;8664", "status": "sem_texto"}
+{"id": "584740", "norma": "DEC-8662-1882-09-09", "urn": "urn:lex:br:federal:decreto:1882-09-09;8662", "status": "sem_texto"}
+{"id": "584744", "norma": "DEC-8663-1882-09-09", "urn": "urn:lex:br:federal:decreto:1882-09-09;8663", "status": "sem_texto"}
+{"id": "584712", "norma": "DEC-8655-1882-09-02", "urn": "urn:lex:br:federal:decreto:1882-09-02;8655", "status": "sem_texto"}
+{"id": "584716", "norma": "DEC-8656-1882-09-02", "urn": "urn:lex:br:federal:decreto:1882-09-02;8656", "status": "sem_texto"}
+{"id": "584720", "norma": "DEC-8657-1882-09-02", "urn": "urn:lex:br:federal:decreto:1882-09-02;8657", "status": "sem_texto"}
+{"id": "584724", "norma": "DEC-8658-1882-09-02", "urn": "urn:lex:br:federal:decreto:1882-09-02;8658", "status": "sem_texto"}
+{"id": "584728", "norma": "DEC-8659-1882-09-02", "urn": "urn:lex:br:federal:decreto:1882-09-02;8659", "status": "sem_texto"}
+{"id": "584732", "norma": "DEC-8660-1882-09-02", "urn": "urn:lex:br:federal:decreto:1882-09-02;8660", "status": "sem_texto"}
+{"id": "584736", "norma": "DEC-8661-1882-09-02", "urn": "urn:lex:br:federal:decreto:1882-09-02;8661", "status": "sem_texto"}
+{"id": "584688", "norma": "DEC-8649-1882-08-24", "urn": "urn:lex:br:federal:decreto:1882-08-24;8649", "status": "sem_texto"}
+{"id": "584692", "norma": "DEC-8650-1882-08-24", "urn": "urn:lex:br:federal:decreto:1882-08-24;8650", "status": "sem_texto"}
+{"id": "584700", "norma": "DEC-8652-1882-08-24", "urn": "urn:lex:br:federal:decreto:1882-08-24;8652", "status": "sem_texto"}
+{"id": "584704", "norma": "DEC-8653-1882-08-24", "urn": "urn:lex:br:federal:decreto:1882-08-24;8653", "status": "sem_texto"}
+{"id": "584708", "norma": "DEC-8654-1882-08-24", "urn": "urn:lex:br:federal:decreto:1882-08-24;8654", "status": "sem_texto"}
+{"id": "584696", "norma": "DEC-8651-1882-08-24", "urn": "urn:lex:br:federal:decreto:1882-08-24;8651", "status": "sem_texto"}
+{"id": "584656", "norma": "DEC-8641-1882-08-19", "urn": "urn:lex:br:federal:decreto:1882-08-19;8641", "status": "sem_texto"}
+{"id": "584660", "norma": "DEC-8642-1882-08-19", "urn": "urn:lex:br:federal:decreto:1882-08-19;8642", "status": "sem_texto"}
+{"id": "584664", "norma": "DEC-8643-1882-08-19", "urn": "urn:lex:br:federal:decreto:1882-08-19;8643", "status": "sem_texto"}
+{"id": "584668", "norma": "DEC-8644-1882-08-19", "urn": "urn:lex:br:federal:decreto:1882-08-19;8644", "status": "sem_texto"}
+{"id": "584672", "norma": "DEC-8645-1882-08-19", "urn": "urn:lex:br:federal:decreto:1882-08-19;8645", "status": "sem_texto"}
+{"id": "584676", "norma": "DEC-8646-1882-08-19", "urn": "urn:lex:br:federal:decreto:1882-08-19;8646", "status": "sem_texto"}
+{"id": "584680", "norma": "DEC-8647-1882-08-19", "urn": "urn:lex:br:federal:decreto:1882-08-19;8647", "status": "sem_texto"}
+{"id": "584684", "norma": "DEC-8648-1882-08-19", "urn": "urn:lex:br:federal:decreto:1882-08-19;8648", "status": "sem_texto"}
+{"id": "584640", "norma": "DEC-8637-1882-08-12", "urn": "urn:lex:br:federal:decreto:1882-08-12;8637", "status": "sem_texto"}
+{"id": "584644", "norma": "DEC-8638-1882-08-12", "urn": "urn:lex:br:federal:decreto:1882-08-12;8638", "status": "sem_texto"}
+{"id": "584648", "norma": "DEC-8639-1882-08-12", "urn": "urn:lex:br:federal:decreto:1882-08-12;8639", "status": "sem_texto"}
+{"id": "584652", "norma": "DEC-8640-1882-08-12", "urn": "urn:lex:br:federal:decreto:1882-08-12;8640", "status": "sem_texto"}
+{"id": "584608", "norma": "DEC-8629-1882-08-05", "urn": "urn:lex:br:federal:decreto:1882-08-05;8629", "status": "sem_texto"}
+{"id": "584612", "norma": "DEC-8630-1882-08-05", "urn": "urn:lex:br:federal:decreto:1882-08-05;8630", "status": "sem_texto"}
+{"id": "584616", "norma": "DEC-8631-1882-08-05", "urn": "urn:lex:br:federal:decreto:1882-08-05;8631", "status": "sem_texto"}
+{"id": "584620", "norma": "DEC-8632-1882-08-05", "urn": "urn:lex:br:federal:decreto:1882-08-05;8632", "status": "sem_texto"}
+{"id": "584624", "norma": "DEC-8633-1882-08-05", "urn": "urn:lex:br:federal:decreto:1882-08-05;8633", "status": "sem_texto"}
+{"id": "584628", "norma": "DEC-8634-1882-08-05", "urn": "urn:lex:br:federal:decreto:1882-08-05;8634", "status": "sem_texto"}
+{"id": "584632", "norma": "DEC-8635-1882-08-05", "urn": "urn:lex:br:federal:decreto:1882-08-05;8635", "status": "sem_texto"}
+{"id": "584636", "norma": "DEC-8636-1882-08-05", "urn": "urn:lex:br:federal:decreto:1882-08-05;8636", "status": "sem_texto"}
+{"id": "414395", "norma": "DEC-8621-1882-07-28", "urn": "urn:lex:br:federal:decreto:1882-07-28;8621", "status": "sem_texto"}
+{"id": "414399", "norma": "DEC-8622-1882-07-28", "urn": "urn:lex:br:federal:decreto:1882-07-28;8622", "status": "sem_texto"}
+{"id": "414403", "norma": "DEC-8623-1882-07-28", "urn": "urn:lex:br:federal:decreto:1882-07-28;8623", "status": "sem_texto"}
+{"id": "414407", "norma": "DEC-8624-1882-07-28", "urn": "urn:lex:br:federal:decreto:1882-07-28;8624", "status": "sem_texto"}
+{"id": "414411", "norma": "DEC-8625-1882-07-28", "urn": "urn:lex:br:federal:decreto:1882-07-28;8625", "status": "sem_texto"}
+{"id": "414415", "norma": "DEC-8626-1882-07-28", "urn": "urn:lex:br:federal:decreto:1882-07-28;8626", "status": "sem_texto"}
+{"id": "584603", "norma": "DEC-8628-1882-07-28", "urn": "urn:lex:br:federal:decreto:1882-07-28;8628", "status": "sem_texto"}
+{"id": "414419", "norma": "DEC-8627-1882-07-28", "urn": "urn:lex:br:federal:decreto:1882-07-28;8627", "status": "sem_texto"}
+{"id": "584607", "norma": "DEC-8628-A-1882-07-28", "urn": "urn:lex:br:federal:decreto:1882-07-28;8628-a", "status": "sem_texto"}
+{"id": "414383", "norma": "DEC-8618-1882-07-22", "urn": "urn:lex:br:federal:decreto:1882-07-22;8618", "status": "sem_texto"}
+{"id": "414387", "norma": "DEC-8619-1882-07-22", "urn": "urn:lex:br:federal:decreto:1882-07-22;8619", "status": "sem_texto"}
+{"id": "414391", "norma": "DEC-8620-1882-07-22", "urn": "urn:lex:br:federal:decreto:1882-07-22;8620", "status": "sem_texto"}
+{"id": "414372", "norma": "DEC-8615-1882-07-15", "urn": "urn:lex:br:federal:decreto:1882-07-15;8615", "status": "sem_texto"}
+{"id": "414376", "norma": "DEC-8616-1882-07-15", "urn": "urn:lex:br:federal:decreto:1882-07-15;8616", "status": "sem_texto"}
+{"id": "414380", "norma": "DEC-8617-1882-07-15", "urn": "urn:lex:br:federal:decreto:1882-07-15;8617", "status": "sem_texto"}
+{"id": "414368", "norma": "DEC-8614-1882-07-10", "urn": "urn:lex:br:federal:decreto:1882-07-10;8614", "status": "sem_texto"}
+{"id": "414359", "norma": "DEC-8612-1882-07-01", "urn": "urn:lex:br:federal:decreto:1882-07-01;8612", "status": "sem_texto"}
+{"id": "414363", "norma": "DEC-8612-A-1882-07-01", "urn": "urn:lex:br:federal:decreto:1882-07-01;8612-a", "status": "sem_texto"}
+{"id": "414364", "norma": "DEC-8613-1882-07-01", "urn": "urn:lex:br:federal:decreto:1882-07-01;8613", "status": "sem_texto"}
+{"id": "415725", "norma": "DEC-8228-1881-08-26", "urn": "urn:lex:br:federal:decreto:1881-08-26;8228", "status": "sem_texto"}
+{"id": "413406", "norma": "DEC-8067-1881-04-17", "urn": "urn:lex:br:federal:decreto:1881-04-17;8067", "url": "https://normas.leg.br/api/public/binario/c6fb0caa-7eb2-49a3-919d-6fbd3dacc7af/texto", "motivo": "Epígrafe própria inconclusiva; identidade exige revisão documental explícita", "status": "sem_texto"}
+{"id": "588074", "norma": "DEC-7961-B-1880-12-29", "urn": "urn:lex:br:federal:decreto:1880-12-29;7961-b", "url": "https://normas.leg.br/api/public/binario/e538d9ea-d8bb-4a66-bb5c-374dd9ab020e/texto", "motivo": "Anexo próprio ausente do HTML", "elementos_visuais": [], "evidencia_anexo": {"motivo": "Suplemento próprio referido pelo decreto ausente da transcrição: somente fecho, assinaturas, nota ou rótulo/link vazio, sem corpo do objeto.", "remissao": " 1099 de 18 de setembro de 1860, que na extraccao das loterias, no anno de 1881, se observe a ordem marcada na relacao, que com este baixa, assignada por jose antonio saraiva, do meu conselho, senador do imperio, presidente do conselho de ministros, ministro", "fecho": "rio de janeiro em 29 de dezembro de 1880. - jose antonio saraiva.", "apos_fecho": [], "estado": "ausencia_na_transcricao"}, "status": "sem_texto"}
+{"id": "591244", "norma": "DEC-7724-1880-06-03", "urn": "urn:lex:br:federal:decreto:1880-06-03;7724", "status": "sem_texto"}
+{"id": "385365", "norma": "DEC-7-1880-02-21", "urn": "urn:lex:br:federal:decreto:1880-02-21;7", "status": "sem_texto"}
+{"id": "412570", "norma": "DEC-7605-1880-01-10", "urn": "urn:lex:br:federal:decreto:1880-01-10;7605", "url": "https://normas.leg.br/api/public/binario/da029f6a-3d31-4f95-8814-f80b3ddca238/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "583897", "norma": "DEC-7012-1878-08-31", "urn": "urn:lex:br:federal:decreto:1878-08-31;7012", "status": "sem_texto"}
+{"id": "583893", "norma": "DEC-7011-1878-08-24", "urn": "urn:lex:br:federal:decreto:1878-08-24;7011", "status": "sem_texto"}
+{"id": "571154", "norma": "DEC-6477-1877-01-18", "urn": "urn:lex:br:federal:decreto:1877-01-18;6477", "url": "https://normas.leg.br/api/public/binario/39dae7aa-59a1-4c33-9114-3de3945d0dfb/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "410478", "norma": "DEC-6453-1876-12-30", "urn": "urn:lex:br:federal:decreto:1876-12-30;6453", "url": "https://normas.leg.br/api/public/binario/749c2d5a-5932-4092-888c-d5e22833ff1c/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "410372", "norma": "DEC-6426-1876-12-22", "urn": "urn:lex:br:federal:decreto:1876-12-22;6426", "url": "https://normas.leg.br/api/public/binario/3d8e94c9-ca23-4d56-9bfb-70f622e313b0/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "568720", "norma": "DEC-6408-1876-12-13", "urn": "urn:lex:br:federal:decreto:1876-12-13;6408", "url": "https://normas.leg.br/api/public/binario/58d0a016-7d97-4784-a5fc-3a844f33ec7d/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "568728", "norma": "DEC-6410-1876-12-13", "urn": "urn:lex:br:federal:decreto:1876-12-13;6410", "url": "https://normas.leg.br/api/public/binario/105d2ef6-671e-496f-9e87-93da7e3f6797/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "571006", "norma": "DEC-6325-1876-09-20", "urn": "urn:lex:br:federal:decreto:1876-09-20;6325", "url": "https://normas.leg.br/api/public/binario/23d6c622-75bd-47d0-a4d6-60956cceb957/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "570348", "norma": "DEC-6153-1876-03-20", "urn": "urn:lex:br:federal:decreto:1876-03-20;6153", "url": "https://normas.leg.br/api/public/binario/763e3f3a-8bc1-482d-9185-47ff4fe42b76/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "570324", "norma": "DEC-6147-1876-03-10", "urn": "urn:lex:br:federal:decreto:1876-03-10;6147", "url": "https://normas.leg.br/api/public/binario/a48155f8-9c11-48e3-89f3-a60d9cf8f70f/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "409812", "norma": "DEC-6114-1876-02-02", "urn": "urn:lex:br:federal:decreto:1876-02-02;6114", "url": "https://normas.leg.br/api/public/binario/b8f1ef7f-3bb5-4aca-9860-770a56715682/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "569777", "norma": "DEC-6074-1875-12-24", "urn": "urn:lex:br:federal:decreto:1875-12-24;6074", "url": "https://normas.leg.br/api/public/binario/5043a565-5330-480d-a809-b5f2574c2778/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "409663", "norma": "DEC-6035-1875-11-20", "urn": "urn:lex:br:federal:decreto:1875-11-20;6035", "url": "https://normas.leg.br/api/public/binario/f6522413-673a-4fbf-800a-e944641e5ef1/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "574381", "norma": "DEC-5935-1875-06-03", "urn": "urn:lex:br:federal:decreto:1875-06-03;5935", "url": "https://normas.leg.br/api/public/binario/90a5db86-da65-4222-9b8e-f1893ee1ab63/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "574321", "norma": "DEC-5920-1875-05-22", "urn": "urn:lex:br:federal:decreto:1875-05-22;5920", "url": "https://normas.leg.br/api/public/binario/1bd476f5-fe67-4797-a509-b92099fa35f7/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "569081", "norma": "DEC-5787-1874-11-04", "urn": "urn:lex:br:federal:decreto:1874-11-04;5787", "status": "sem_texto"}
+{"id": "569054", "norma": "DEC-5780-1874-10-28", "urn": "urn:lex:br:federal:decreto:1874-10-28;5780", "url": "https://normas.leg.br/api/public/binario/b59eaf15-63c7-4736-942d-d24d3741bc28/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "574107", "norma": "DEC-5740-1874-09-03", "urn": "urn:lex:br:federal:decreto:1874-09-03;5740", "url": "https://normas.leg.br/api/public/binario/3f64460f-320c-4203-a3c4-9253bcfe7a42/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "408718", "norma": "DEC-5517-1873-12-31", "urn": "urn:lex:br:federal:decreto:1873-12-31;5517", "url": "https://normas.leg.br/api/public/binario/1cd2e7d8-fd7e-4b7c-9ebf-e0cca290137c/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "408728", "norma": "DEC-5519-1873-12-31", "urn": "urn:lex:br:federal:decreto:1873-12-31;5519", "status": "sem_texto"}
+{"id": "408733", "norma": "DEC-5520-1873-12-31", "urn": "urn:lex:br:federal:decreto:1873-12-31;5520", "status": "sem_texto"}
+{"id": "573733", "norma": "DEC-5495-1873-12-10", "urn": "urn:lex:br:federal:decreto:1873-12-10;5495", "url": "https://normas.leg.br/api/public/binario/87c2ec65-36ef-4704-a971-1924d3e43234/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "573269", "norma": "DEC-5390-1873-09-10", "urn": "urn:lex:br:federal:decreto:1873-09-10;5390", "url": "https://normas.leg.br/api/public/binario/fb530f12-82af-4218-8fff-06fa01f62f33/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "573231", "norma": "DEC-5380-1873-08-20", "urn": "urn:lex:br:federal:decreto:1873-08-20;5380", "url": "https://normas.leg.br/api/public/binario/8a49ecaa-7ebf-430b-a3fa-737dfee01de4/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "573235", "norma": "DEC-5381-1873-08-20", "urn": "urn:lex:br:federal:decreto:1873-08-20;5381", "url": "https://normas.leg.br/api/public/binario/0fa27c32-e6f8-4b37-8e7f-be6e6c7ff243/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "408374", "norma": "DEC-5338-1873-07-16", "urn": "urn:lex:br:federal:decreto:1873-07-16;5338", "status": "sem_texto"}
+{"id": "408378", "norma": "DEC-5339-1873-07-16", "urn": "urn:lex:br:federal:decreto:1873-07-16;5339", "status": "sem_texto"}
+{"id": "408310", "norma": "DEC-5322-1873-06-30", "urn": "urn:lex:br:federal:decreto:1873-06-30;5322", "status": "sem_texto"}
+{"id": "408282", "norma": "DEC-5315-1873-06-18", "urn": "urn:lex:br:federal:decreto:1873-06-18;5315", "url": "https://normas.leg.br/api/public/binario/71403b64-95c5-4ab4-b209-65a1d9c638ef/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "408250", "norma": "DEC-5307-1873-06-11", "urn": "urn:lex:br:federal:decreto:1873-06-11;5307", "url": "https://normas.leg.br/api/public/binario/fb3704e4-5b10-4c96-a428-8dd453b9c8a4/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "408175", "norma": "DEC-5288-1873-05-24", "urn": "urn:lex:br:federal:decreto:1873-05-24;5288", "url": "https://normas.leg.br/api/public/binario/5389d87b-ee0b-47ef-91ae-8363375fa853/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "408111", "norma": "DEC-5272-1873-04-26", "urn": "urn:lex:br:federal:decreto:1873-04-26;5272", "url": "https://normas.leg.br/api/public/binario/eb172317-56b2-4c65-806f-8a25d9759afa/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "407035", "norma": "DEC-5002-1873-01-13", "urn": "urn:lex:br:federal:decreto:1873-01-13;5002", "status": "sem_texto"}
+{"id": "407536", "norma": "DEC-5125-1872-10-30", "urn": "urn:lex:br:federal:decreto:1872-10-30;5125", "url": "https://normas.leg.br/api/public/binario/5b13c813-7975-4291-b267-998a07762f23/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "407466", "norma": "DEC-5108-1872-10-09", "urn": "urn:lex:br:federal:decreto:1872-10-09;5108", "url": "https://normas.leg.br/api/public/binario/dd43fe65-9fba-4a8b-90e5-753d11bca470/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "407291", "norma": "DEC-5065-1872-08-28", "urn": "urn:lex:br:federal:decreto:1872-08-28;5065", "url": "https://normas.leg.br/api/public/binario/78016064-9266-4428-98f7-e5b9a854415f/texto", "motivo": "Epígrafe própria diverge do número/data do índice e URN; revisão necessária; fonte preservada", "identidade_esperada": {"numero": "5065", "data": "1872-08-28"}, "epigrafe_encontrada": {"numero": "5065", "data": "1972-08-28", "epigrafe": "decreto n. 5065 - de 28 de agosto de 1972"}, "status": "sem_texto"}
+{"id": "407295", "norma": "DEC-5066-1872-08-28", "urn": "urn:lex:br:federal:decreto:1872-08-28;5066", "url": "https://normas.leg.br/api/public/binario/8f4f2b6f-2111-4cb3-87ef-c2e214a4e01b/texto", "motivo": "Epígrafe própria inconclusiva; identidade exige revisão documental explícita", "status": "sem_texto"}
+{"id": "407311", "norma": "DEC-5070-1872-08-28", "urn": "urn:lex:br:federal:decreto:1872-08-28;5070", "url": "https://normas.leg.br/api/public/binario/06a413fa-cb83-4c4b-897d-510760bdc35f/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "407315", "norma": "DEC-5071-1872-08-28", "urn": "urn:lex:br:federal:decreto:1872-08-28;5071", "url": "https://normas.leg.br/api/public/binario/0c1a410f-7564-40f1-89dc-b471759039aa/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "407646", "norma": "DEC-5153-1872-11-27", "urn": "urn:lex:br:federal:decreto:1872-11-27;5153", "url": "https://normas.leg.br/api/public/binario/b4031343-30b6-4659-87c4-1ab2c69c4b14/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "406789", "norma": "DEC-4941-1872-04-30", "urn": "urn:lex:br:federal:decreto:1872-04-30;4941", "status": "sem_texto"}
+{"id": "406749", "norma": "DEC-4931-1872-04-22", "urn": "urn:lex:br:federal:decreto:1872-04-22;4931", "url": "https://normas.leg.br/api/public/binario/dae34953-f0eb-4b1b-b4be-57e54a9ed79f/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "406656", "norma": "DEC-4908-1872-03-27", "urn": "urn:lex:br:federal:decreto:1872-03-27;4908", "url": "https://normas.leg.br/api/public/binario/d15e5be3-6295-4bb1-aa13-fc9f7da53288/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "406681", "norma": "DEC-4914-1872-03-27", "urn": "urn:lex:br:federal:decreto:1872-03-27;4914", "url": "https://normas.leg.br/api/public/binario/444b0854-bb15-4187-b06a-63e9953e560a/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "406427", "norma": "DEC-4850-1871-12-18", "urn": "urn:lex:br:federal:decreto:1871-12-18;4850", "url": "https://normas.leg.br/api/public/binario/d69a5274-dbd1-4bfd-9822-0680986c4649/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "406299", "norma": "DEC-4817-1871-11-15", "urn": "urn:lex:br:federal:decreto:1871-11-15;4817", "url": "https://normas.leg.br/api/public/binario/ce1ae21b-80f2-44da-bde6-5e9c64c30718/texto", "motivo": "Epígrafe própria inconclusiva; identidade exige revisão documental explícita", "status": "sem_texto"}
+{"id": "406228", "norma": "DEC-4799-1871-10-04", "urn": "urn:lex:br:federal:decreto:1871-10-04;4799", "url": "https://normas.leg.br/api/public/binario/1075d0f8-7d37-4559-9dcb-1c9012205d05/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "406001", "norma": "DEC-4741-1871-06-14", "urn": "urn:lex:br:federal:decreto:1871-06-14;4741", "url": "https://normas.leg.br/api/public/binario/7e5df557-f414-4251-a634-be86348ce70f/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "405888", "norma": "DEC-4713-1871-04-01", "urn": "urn:lex:br:federal:decreto:1871-04-01;4713", "url": "https://normas.leg.br/api/public/binario/6cbe6810-80ec-4e10-9903-cdf625174e6a/texto", "motivo": "Epígrafe própria inconclusiva; identidade exige revisão documental explícita", "status": "sem_texto"}
+{"id": "405659", "norma": "DEC-4656-1870-12-29", "urn": "urn:lex:br:federal:decreto:1870-12-29;4656", "url": "https://normas.leg.br/api/public/binario/312e37da-e068-405e-b1f8-df5d8cb20c44/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "405614", "norma": "DEC-4645-1870-12-24", "urn": "urn:lex:br:federal:decreto:1870-12-24;4645", "url": "https://normas.leg.br/api/public/binario/546c3dad-fd2c-4f0d-b346-6fd6f3957f0e/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "405542", "norma": "DEC-4626-A-1870-11-09", "urn": "urn:lex:br:federal:decreto:1870-11-09;4626-a", "url": "https://normas.leg.br/api/public/binario/4249e2a1-67be-4224-b934-1ebb37d6b302/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "405522", "norma": "DEC-4622-1870-11-04", "urn": "urn:lex:br:federal:decreto:1870-11-04;4622", "url": "https://normas.leg.br/api/public/binario/e6e691c1-6af5-48db-8fa9-a3a5ac16d00e/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "405462", "norma": "DEC-4607-1870-10-14", "urn": "urn:lex:br:federal:decreto:1870-10-14;4607", "url": "https://normas.leg.br/api/public/binario/a5db412a-940d-4521-8ce1-67abf0f0509f/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "405426", "norma": "DEC-4598-1870-09-15", "urn": "urn:lex:br:federal:decreto:1870-09-15;4598", "url": "https://normas.leg.br/api/public/binario/13a885a9-9fbc-4ca2-ab90-d0767ed7451a/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "405293", "norma": "DEC-4565-1870-08-08", "urn": "urn:lex:br:federal:decreto:1870-08-08;4565", "url": "https://normas.leg.br/api/public/binario/33d0cd16-5183-4d89-a106-7d37fe664cdd/texto", "motivo": "Epígrafe própria inconclusiva; identidade exige revisão documental explícita", "status": "sem_texto"}
+{"id": "404983", "norma": "DEC-4488-1870-03-17", "urn": "urn:lex:br:federal:decreto:1870-03-17;4488", "url": "https://normas.leg.br/api/public/binario/490ac44c-387e-450a-9ae3-3441cf5e6293/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "404817", "norma": "DEC-4447-1869-12-29", "urn": "urn:lex:br:federal:decreto:1869-12-29;4447", "url": "https://normas.leg.br/api/public/binario/3d00901b-d263-48fb-9c8b-a367ffcfda49/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "404821", "norma": "DEC-4448-1869-12-29", "urn": "urn:lex:br:federal:decreto:1869-12-29;4448", "url": "https://normas.leg.br/api/public/binario/0959a52c-4ade-4d21-ad09-09ac80246512/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "404602", "norma": "DEC-4393-1869-07-19", "urn": "urn:lex:br:federal:decreto:1869-07-19;4393", "url": "https://normas.leg.br/api/public/binario/e4ea24eb-d78f-4483-b800-11650173325d/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "404502", "norma": "DEC-4368-1869-05-16", "urn": "urn:lex:br:federal:decreto:1869-05-16;4368", "url": "https://normas.leg.br/api/public/binario/819951ea-227e-44db-bfc0-23e7195fe33e/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "404458", "norma": "DEC-4357-1869-04-24", "urn": "urn:lex:br:federal:decreto:1869-04-24;4357", "url": "https://normas.leg.br/api/public/binario/1b5f7b54-c555-448c-8d1f-7f71cf13a6af/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "404274", "norma": "DEC-4311-1868-12-31", "urn": "urn:lex:br:federal:decreto:1868-12-31;4311", "url": "https://normas.leg.br/api/public/binario/5b2155bc-4db6-4bf6-b032-9b35b978730e/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "404282", "norma": "DEC-4313-1868-12-31", "urn": "urn:lex:br:federal:decreto:1868-12-31;4313", "url": "https://normas.leg.br/api/public/binario/08c5cb34-b77d-4a2e-9c54-c9bde120ac6e/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "404246", "norma": "DEC-4304-1868-12-23", "urn": "urn:lex:br:federal:decreto:1868-12-23;4304", "url": "https://normas.leg.br/api/public/binario/d05f27c8-882c-473e-9f49-e538a0ad2e54/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "404011", "norma": "DEC-4245-1868-09-16", "urn": "urn:lex:br:federal:decreto:1868-09-16;4245", "url": "https://normas.leg.br/api/public/binario/9936b4b5-32c7-42c5-9074-b96ccff5e529/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "403971", "norma": "DEC-4235-1868-08-14", "urn": "urn:lex:br:federal:decreto:1868-08-14;4235", "url": "https://normas.leg.br/api/public/binario/879b813c-e88f-4fee-bebb-e52095ef29dc/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "403871", "norma": "DEC-4210-1868-06-13", "urn": "urn:lex:br:federal:decreto:1868-06-13;4210", "url": "https://normas.leg.br/api/public/binario/200cd179-3c94-4f9c-9f0a-96645754a05a/texto", "motivo": "Epígrafe própria diverge do número/data do índice e URN; revisão necessária; fonte preservada", "identidade_esperada": {"numero": "4210", "data": "1868-06-13"}, "epigrafe_encontrada": {"numero": "4210-E", "data": "1868-06-13", "epigrafe": "DECRETO N. 4210 - E 13 DE JUNHO DE 1868"}, "status": "sem_texto"}
+{"id": "403402", "norma": "DEC-4092-1868-01-29", "urn": "urn:lex:br:federal:decreto:1868-01-29;4092", "url": "https://normas.leg.br/api/public/binario/cf19010f-81ce-4c99-a273-ae2d53c8f1f5/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "403175", "norma": "DEC-4036-1867-12-04", "urn": "urn:lex:br:federal:decreto:1867-12-04;4036", "url": "https://normas.leg.br/api/public/binario/e09e68c9-e705-41c0-a2c0-53971ff02cfe/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "400401", "norma": "DEC-3347-1867-11-26", "urn": "urn:lex:br:federal:decreto:1867-11-26;3347", "status": "sem_texto"}
+{"id": "402178", "norma": "DEC-3788-1867-01-24", "urn": "urn:lex:br:federal:decreto:1867-01-24;3788", "url": "https://normas.leg.br/api/public/binario/b6d25911-8dfa-45c6-a5d8-8a67d0995f33/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "402064", "norma": "DEC-3760-1866-12-29", "urn": "urn:lex:br:federal:decreto:1866-12-29;3760", "url": "https://normas.leg.br/api/public/binario/579efced-da39-443c-a3d2-6d4fa1553686/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "401952", "norma": "DEC-3732-1866-11-10", "urn": "urn:lex:br:federal:decreto:1866-11-10;3732", "url": "https://normas.leg.br/api/public/binario/c7d90951-874b-4854-adbb-ab58e507ca0d/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "401875", "norma": "DEC-3713-1866-10-06", "urn": "urn:lex:br:federal:decreto:1866-10-06;3713", "url": "https://normas.leg.br/api/public/binario/f11ed993-4a9f-4532-89b2-675b89b22282/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "401522", "norma": "DEC-3625-1866-03-16", "urn": "urn:lex:br:federal:decreto:1866-03-16;3625", "url": "https://normas.leg.br/api/public/binario/754fbdd2-595f-44ad-bdda-974664d21daa/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "401153", "norma": "DEC-3532-A-1865-11-18", "urn": "urn:lex:br:federal:decreto:1865-11-18;3532-a", "status": "sem_texto"}
+{"id": "401100", "norma": "DEC-3520-1865-09-30", "urn": "urn:lex:br:federal:decreto:1865-09-30;3520", "url": "https://normas.leg.br/api/public/binario/6a0345fc-8398-49d1-833d-7153105e7ce1/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "400905", "norma": "DEC-3472-1865-06-06", "urn": "urn:lex:br:federal:decreto:1865-06-06;3472", "url": "https://normas.leg.br/api/public/binario/de08d67d-9df3-4e41-b0a5-842aec4b7943/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "400844", "norma": "DEC-3457-1865-04-27", "urn": "urn:lex:br:federal:decreto:1865-04-27;3457", "url": "https://normas.leg.br/api/public/binario/1e3e55c4-2007-4781-b272-6e457aef8d69/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "400757", "norma": "DEC-3435-1865-04-08", "urn": "urn:lex:br:federal:decreto:1865-04-08;3435", "url": "https://normas.leg.br/api/public/binario/e4e1661a-ca05-4bb1-bdf8-99ca7ee4f5e4/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "400673", "norma": "DEC-3414-1865-03-15", "urn": "urn:lex:br:federal:decreto:1865-03-15;3414", "url": "https://normas.leg.br/api/public/binario/62df863d-676e-4965-811c-9875a4d354bd/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "400681", "norma": "DEC-3416-1865-03-15", "urn": "urn:lex:br:federal:decreto:1865-03-15;3416", "url": "https://normas.leg.br/api/public/binario/f4b5ccf1-0351-4de6-b8aa-559ad28fd448/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "400361", "norma": "DEC-3337-1864-11-11", "urn": "urn:lex:br:federal:decreto:1864-11-11;3337", "url": "https://normas.leg.br/api/public/binario/3d204812-912b-4d5d-88d5-9a857ab182e4/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "400300", "norma": "DEC-3322-1864-10-22", "urn": "urn:lex:br:federal:decreto:1864-10-22;3322", "url": "https://normas.leg.br/api/public/binario/28e5abf2-32fe-4cc0-869f-3ccf338d9cf7/texto", "motivo": "Epígrafe própria inconclusiva; identidade exige revisão documental explícita", "status": "sem_texto"}
+{"id": "400153", "norma": "DEC-3286-1864-06-14", "urn": "urn:lex:br:federal:decreto:1864-06-14;3286", "url": "https://normas.leg.br/api/public/binario/aa69ae95-b8d8-49c2-96d5-1ed0650cc145/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "399988", "norma": "DEC-3245-1864-04-06", "urn": "urn:lex:br:federal:decreto:1864-04-06;3245", "url": "https://normas.leg.br/api/public/binario/1bb3a81b-2a86-4d67-a21c-05c2327ae530/texto", "motivo": "corpo vazio ou contém NUL; fonte preservada", "status": "sem_texto"}
+{"id": "399894", "norma": "DEC-3221-1864-01-23", "urn": "urn:lex:br:federal:decreto:1864-01-23;3221", "url": "https://normas.leg.br/api/public/binario/ddb96dc6-a6a7-4759-bf5f-74cdf9bedf93/texto", "motivo": "Anexo próprio ausente do HTML", "elementos_visuais": [], "evidencia_anexo": {"motivo": "Ponteiro bibliográfico isolado substitui ou remete a suplemento cuja representação exige confronto documental individual. Lista inline, outras tabelas ou regulamento transcrito não demonstram, por si, o objeto indicado; o marcador também não prova ausência definitiva.", "lacuna": "<<anexo>> clbr ano 1864 vol. i parte i pag. 10 tabela n.1", "estado": "revisao_documental_necessaria", "classe": "ponteiro_bibliografico_nao_certifica_integralidade", "ausencia_propria_demonstrada": false, "vinculos_das_remissoes": [], "contexto": "<td>\n........\n</td><td>\n........\n</td><td>\n........\n</td><td>\n8$\n</td><td>\n10$\n</td></tr><tr><td>\nsanta anna \n</td><td>\n........\n</td><td>\n........\n</td><td>\n........\n</td><td>\n........\n</td><td>\n........\n</td><td>\n........\n</td><td>\n........\n</td><td>\n........\n</td><td>\n........\n</td><td>\n........\n</td><td>\n8$\n</td></tr><tr><td>\nbarra \n</td><td>\n........\n</td><td>\n........\n</td><td>\n........\n</td><td>\n........\n</td><td>\n........\n</td><td>\n........\n</td><td>\n........\n</td><td>\n........\n</td><td>\n........\n</td><td>\n........\n</td><td>\n \n</td></tr></table>\n\nsecretaria de estado dos negocios da agricultura, commercio e obras publicas, 23 de janeiro de 1864. - o director, manoel da cunha galvao.\n\n<<anexo>> clbr ano 1864 vol. i parte i pag. 10 tabela n.1\n\n<<anexo>> clbr ano 1864 vol. i parte i pag. 11 tabela n.2\n\ntabella n. 3.\n\ncal, por alqueire.\n\n<table><tr><td>\n \n</td><td>\nengenho novo.\n</td><td>\ncascadura.\n</td><td>\nsapopemba.\n</td><td>\nmaxambomba.\n</td><td>\nqueimados.\n</td><td>\nbelem.\n</td><td>\nmacacos.\n</td><td>\nrodeio.\n</td><td>\nmendes.\n</td><td>\nsanta anna.\n</td><td>\nbarra.\n</td></tr><tr><td>\ncorte \n</td><td>\n50\n</td><td>\n80\n</td><td>\n11\n</td><td>\n150\n</td><td>\n200\n</td><td>\n250\n</td><td>\n300\n</td><td>\n300\n</td><td>\n350\n</td><td>\n400\n</td><td>\n450\n</td></tr><tr><td>\nengenho novo \n</td><td>\n........\n</td><td>\n50\n</td><td>\n80\n</td><td>\n11\n</td><td>\n150\n</td><td>\n200\n</td><td>\n250\n</td><td>\n250\n</td><td>\n300\n</td><td>\n350\n</td><td>\n400\n"}, "status": "sem_texto"}
+{"id": "399677", "norma": "DEC-3166-1863-10-26", "urn": "urn:lex:br:federal:decreto:1863-10-26;3166", "url": "https://normas.leg.br/api/public/binario/c49f6e8d-a46d-44e9-9172-00a5654a91fd/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "399499", "norma": "DEC-3121-1863-07-09", "urn": "urn:lex:br:federal:decreto:1863-07-09;3121", "url": "https://normas.leg.br/api/public/binario/f67d15c1-84aa-4c4b-bea9-9e2d6b970280/texto", "motivo": "Epígrafe própria inconclusiva; identidade exige revisão documental explícita", "status": "sem_texto"}
+{"id": "399276", "norma": "DEC-3065-1863-04-01", "urn": "urn:lex:br:federal:decreto:1863-04-01;3065", "url": "https://normas.leg.br/api/public/binario/ed090aa5-c0ff-4e65-b925-66d19bb8411c/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "399264", "norma": "DEC-3062-1863-03-16", "urn": "urn:lex:br:federal:decreto:1863-03-16;3062", "url": "https://normas.leg.br/api/public/binario/386bd995-ee33-4420-84a5-eca403e1acf7/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "399155", "norma": "DEC-3034-1862-12-17", "urn": "urn:lex:br:federal:decreto:1862-12-17;3034", "url": "https://normas.leg.br/api/public/binario/831fbc4d-3735-43e8-968d-897a0982c816/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "399035", "norma": "DEC-3004-1862-11-21", "urn": "urn:lex:br:federal:decreto:1862-11-21;3004", "url": "https://normas.leg.br/api/public/binario/780a8bb5-2077-45de-b66a-867273948b60/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "398951", "norma": "DEC-2982-1862-10-08", "urn": "urn:lex:br:federal:decreto:1862-10-08;2982", "url": "https://normas.leg.br/api/public/binario/a860c690-b917-421a-900f-b627ac1ad384/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "398830", "norma": "DEC-2952-1862-07-12", "urn": "urn:lex:br:federal:decreto:1862-07-12;2952", "url": "https://normas.leg.br/api/public/binario/08a87a4b-b6fb-4240-8cbb-f8b457440400/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "398770", "norma": "DEC-2937-1862-06-20", "urn": "urn:lex:br:federal:decreto:1862-06-20;2937", "url": "https://normas.leg.br/api/public/binario/65471237-4a45-4a73-b008-1b38a22c33d2/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "398492", "norma": "DEC-2866-1861-12-21", "urn": "urn:lex:br:federal:decreto:1861-12-21;2866", "url": "https://normas.leg.br/api/public/binario/e3164b08-98ed-490f-8cdf-28b3e710abeb/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "398406", "norma": "DEC-2844-1861-11-09", "urn": "urn:lex:br:federal:decreto:1861-11-09;2844", "url": "https://normas.leg.br/api/public/binario/8f448035-4ab8-4003-b448-d26061e67c1f/texto", "motivo": "Epígrafe própria inconclusiva; identidade exige revisão documental explícita", "status": "sem_texto"}
+{"id": "397981", "norma": "DEC-2737-1861-02-06", "urn": "urn:lex:br:federal:decreto:1861-02-06;2737", "url": "https://normas.leg.br/api/public/binario/6f2ec239-6191-4afc-af2a-6192a23bcaa7/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "397358", "norma": "DEC-2581-1860-04-21", "urn": "urn:lex:br:federal:decreto:1860-04-21;2581", "url": "https://normas.leg.br/api/public/binario/89ab8b64-11ca-4ad4-a9af-c4394db26bcb/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "397325", "norma": "DEC-2573-1860-04-14", "urn": "urn:lex:br:federal:decreto:1860-04-14;2573", "url": "https://normas.leg.br/api/public/binario/9c232869-c2aa-4ef3-9ef8-8bfb3a8a87c4/texto", "motivo": "Epígrafe própria inconclusiva; identidade exige revisão documental explícita", "status": "sem_texto"}
+{"id": "397286", "norma": "DEC-2563-1860-03-24", "urn": "urn:lex:br:federal:decreto:1860-03-24;2563", "url": "https://normas.leg.br/api/public/binario/2336ffd2-36fa-4d8d-a186-43a6ed03b31a/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "396801", "norma": "DEC-2441-1859-07-13", "urn": "urn:lex:br:federal:decreto:1859-07-13;2441", "url": "https://normas.leg.br/api/public/binario/642cf72c-de85-4b57-8e88-9403e8906f2d/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "396340", "norma": "DEC-2325-1858-12-30", "urn": "urn:lex:br:federal:decreto:1858-12-30;2325", "url": "https://normas.leg.br/api/public/binario/3ebc6956-67c6-4453-8b8c-e568ccb52865/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "396316", "norma": "DEC-2319-1858-12-24", "urn": "urn:lex:br:federal:decreto:1858-12-24;2319", "url": "https://normas.leg.br/api/public/binario/47e37541-7f8c-4c8b-a815-1a7c1c99b47b/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "396245", "norma": "DEC-2301-1858-11-10", "urn": "urn:lex:br:federal:decreto:1858-11-10;2301", "url": "https://normas.leg.br/api/public/binario/3e12aa2e-91b6-42ab-ab10-9934bf144eb3/texto", "motivo": "Anexo próprio ausente do HTML", "elementos_visuais": [], "evidencia_anexo": {"motivo": "Suplemento próprio referido pelo decreto ausente da transcrição: somente fecho, assinaturas, nota ou rótulo/link vazio, sem corpo do objeto.", "remissao": " do decreto de 8 de outubro de 1833, conceder-lhe privilegio exclusivo por dez annos para o dito fim, sob as condicoes, que com este baixao, assignadas pelo marquez de olinda, conselheiro d'estado, presidente do conselho de ministros, ministro e secretario d", "fecho": "rio de janeiro em 10 de novembro de 1858. - marquez de olinda.", "apos_fecho": [], "estado": "ausencia_na_transcricao"}, "status": "sem_texto"}
+{"id": "396146", "norma": "DEC-2276-1858-10-13", "urn": "urn:lex:br:federal:decreto:1858-10-13;2276", "url": "https://normas.leg.br/api/public/binario/4000cc14-6ef9-4545-960c-74a858c33de8/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "396150", "norma": "DEC-2277-1858-10-13", "urn": "urn:lex:br:federal:decreto:1858-10-13;2277", "url": "https://normas.leg.br/api/public/binario/e4cf2f5c-9ff6-48a8-b17b-13440fc2e9ea/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "395994", "norma": "DEC-2238-1858-08-28", "urn": "urn:lex:br:federal:decreto:1858-08-28;2238", "url": "https://normas.leg.br/api/public/binario/7537660a-6962-4653-9438-64a0ab65db91/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "395679", "norma": "DEC-2159-1858-05-01", "urn": "urn:lex:br:federal:decreto:1858-05-01;2159", "status": "sem_texto"}
+{"id": "395683", "norma": "DEC-2160-1858-05-01", "urn": "urn:lex:br:federal:decreto:1858-05-01;2160", "status": "sem_texto"}
+{"id": "395244", "norma": "DEC-2049-1857-12-09", "urn": "urn:lex:br:federal:decreto:1857-12-09;2049", "url": "https://normas.leg.br/api/public/binario/63f2250e-a2b3-49b5-bfea-4fa47249cb46/texto", "motivo": "Epígrafe própria inconclusiva; identidade exige revisão documental explícita", "status": "sem_texto"}
+{"id": "395062", "norma": "DEC-2009-1857-10-31", "urn": "urn:lex:br:federal:decreto:1857-10-31;2009", "url": "https://normas.leg.br/api/public/binario/b8615814-a8e4-4fd1-b047-ca5cdd4244f6/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "394889", "norma": "DEC-1967-1857-08-26", "urn": "urn:lex:br:federal:decreto:1857-08-26;1967", "url": "https://normas.leg.br/api/public/binario/91bd317f-b68d-4fb0-bcc7-c78cc16debe9/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "394877", "norma": "DEC-1964-1857-08-22", "urn": "urn:lex:br:federal:decreto:1857-08-22;1964", "url": "https://normas.leg.br/api/public/binario/876a598e-4624-4e77-a1c3-76fa4dca1d41/texto", "motivo": "Epígrafe própria inconclusiva; identidade exige revisão documental explícita", "status": "sem_texto"}
+{"id": "394983", "norma": "DEC-1989-1857-08-10", "urn": "urn:lex:br:federal:decreto:1857-08-10;1989", "url": "https://normas.leg.br/api/public/binario/c5d081fb-64a6-4243-880b-4f9fa2f9f4f2/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "394837", "norma": "DEC-1954-1857-08-05", "urn": "urn:lex:br:federal:decreto:1857-08-05;1954", "url": "https://normas.leg.br/api/public/binario/cfdd7a1c-1222-4df9-aa7e-3e960856c12a/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "394714", "norma": "DEC-1929-1857-04-29", "urn": "urn:lex:br:federal:decreto:1857-04-29;1929", "url": "https://normas.leg.br/api/public/binario/baf6f57a-ce2a-484b-8b9d-64b6b220b400/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "394649", "norma": "DEC-1912-1857-03-28", "urn": "urn:lex:br:federal:decreto:1857-03-28;1912", "url": "https://normas.leg.br/api/public/binario/3a5c866d-8d47-4456-80ae-1d00d142abdb/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "394567", "norma": "DEC-1891-1857-02-19", "urn": "urn:lex:br:federal:decreto:1857-02-19;1891", "url": "https://normas.leg.br/api/public/binario/2d796523-2a66-414b-9237-bf146043462b/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "394485", "norma": "DEC-1871-1857-01-31", "urn": "urn:lex:br:federal:decreto:1857-01-31;1871", "url": "https://normas.leg.br/api/public/binario/d0b3a5d1-97ef-48ba-ad3f-6083e17fa826/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "394271", "norma": "DEC-1817-1856-09-10", "urn": "urn:lex:br:federal:decreto:1856-09-10;1817", "url": "https://normas.leg.br/api/public/binario/757465ef-17f2-4636-8c43-01acf089eb8b/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "394149", "norma": "DEC-1786-1856-07-16", "urn": "urn:lex:br:federal:decreto:1856-07-16;1786", "url": "https://normas.leg.br/api/public/binario/a542d393-6828-46b1-bf08-390991d850bc/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "394092", "norma": "DEC-1772-1856-06-28", "urn": "urn:lex:br:federal:decreto:1856-06-28;1772", "url": "https://normas.leg.br/api/public/binario/de482e4a-c886-465a-9e6b-fe9c451bceb7/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "393977", "norma": "DEC-1743-1856-03-29", "urn": "urn:lex:br:federal:decreto:1856-03-29;1743", "url": "https://normas.leg.br/api/public/binario/6a983977-bc68-4a2c-b0af-79a8e287e2ea/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "393860", "norma": "DEC-1714-1855-12-26", "urn": "urn:lex:br:federal:decreto:1855-12-26;1714", "status": "sem_texto"}
+{"id": "393616", "norma": "DEC-1653-1855-10-10", "urn": "urn:lex:br:federal:decreto:1855-10-10;1653", "url": "https://normas.leg.br/api/public/binario/07f50e96-dc90-4527-a53a-726fd80a9e21/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "393619", "norma": "DEC-1654-1855-10-10", "urn": "urn:lex:br:federal:decreto:1855-10-10;1654", "url": "https://normas.leg.br/api/public/binario/6f15eee3-acd6-4e50-8f8d-d513b2140236/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "393583", "norma": "DEC-1645-1855-09-29", "urn": "urn:lex:br:federal:decreto:1855-09-29;1645", "url": "https://normas.leg.br/api/public/binario/951f0f9b-da4f-40b5-ae1c-56f0f0460be2/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "393449", "norma": "DEC-1611-1855-06-03", "urn": "urn:lex:br:federal:decreto:1855-06-03;1611", "url": "https://normas.leg.br/api/public/binario/a071b5ab-b8eb-4a6c-9fa3-93c402c97be1/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "393311", "norma": "DEC-1578-1855-03-10", "urn": "urn:lex:br:federal:decreto:1855-03-10;1578", "url": "https://normas.leg.br/api/public/binario/908c965f-d1da-43f5-88a7-2cfa3a659cd1/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "393100", "norma": "DEC-1529-1855-01-09", "urn": "urn:lex:br:federal:decreto:1855-01-09;1529", "url": "https://normas.leg.br/api/public/binario/885a223d-0210-4084-b32e-b347ba0601b8/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "393061", "norma": "DEC-1520-1855-01-05", "urn": "urn:lex:br:federal:decreto:1855-01-05;1520", "url": "https://normas.leg.br/api/public/binario/fa1994ca-c129-4cbd-8b41-b49279200ab2/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "392785", "norma": "DEC-1451-1854-10-11", "urn": "urn:lex:br:federal:decreto:1854-10-11;1451", "url": "https://normas.leg.br/api/public/binario/0b0df005-908e-45fc-b6f0-f6874da7bb01/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "392769", "norma": "DEC-1447-1854-10-02", "urn": "urn:lex:br:federal:decreto:1854-10-02;1447", "url": "https://normas.leg.br/api/public/binario/b7e07072-f3fd-4eb4-b470-c082f7202a89/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "392777", "norma": "DEC-1449-1854-10-02", "urn": "urn:lex:br:federal:decreto:1854-10-02;1449", "url": "https://normas.leg.br/api/public/binario/926db39d-c195-462b-b6d4-58524c590cf4/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "392725", "norma": "DEC-1436-1854-09-23", "urn": "urn:lex:br:federal:decreto:1854-09-23;1436", "url": "https://normas.leg.br/api/public/binario/bde7fcef-7f2c-4421-b697-d40b7d3a425b/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "392745", "norma": "DEC-1441-1854-09-23", "urn": "urn:lex:br:federal:decreto:1854-09-23;1441", "url": "https://normas.leg.br/api/public/binario/8bf6addb-60cc-4a7e-a06b-c33acf742fbc/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "392674", "norma": "DEC-1425-1854-09-02", "urn": "urn:lex:br:federal:decreto:1854-09-02;1425", "url": "https://normas.leg.br/api/public/binario/06b0ac4e-d1cf-46bb-8139-bee1cfaa7123/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "392664", "norma": "DEC-1423-1854-08-23", "urn": "urn:lex:br:federal:decreto:1854-08-23;1423", "url": "https://normas.leg.br/api/public/binario/227bc6f4-ed63-4fea-887b-dfd332348392/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "392573", "norma": "DEC-1406-1854-07-03", "urn": "urn:lex:br:federal:decreto:1854-07-03;1406", "url": "https://normas.leg.br/api/public/binario/417f4794-379a-491f-85f9-7adc480b2f5e/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "392544", "norma": "DEC-1400-1854-06-10", "urn": "urn:lex:br:federal:decreto:1854-06-10;1400", "url": "https://normas.leg.br/api/public/binario/f923c05d-4072-4bbe-a8a6-5601b129014e/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "392525", "norma": "DEC-1396-1854-06-03", "urn": "urn:lex:br:federal:decreto:1854-06-03;1396", "url": "https://normas.leg.br/api/public/binario/2f64f60d-5f20-4258-8e1f-a845d2e62542/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "392530", "norma": "DEC-1397-1854-06-03", "urn": "urn:lex:br:federal:decreto:1854-06-03;1397", "url": "https://normas.leg.br/api/public/binario/424db4c0-f664-4a27-9750-369f4a68bf78/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "392455", "norma": "DEC-1382-1854-04-26", "urn": "urn:lex:br:federal:decreto:1854-04-26;1382", "url": "https://normas.leg.br/api/public/binario/e2dba229-5772-41d6-8315-5cc2586b2c31/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "392466", "norma": "DEC-1384-1854-04-26", "urn": "urn:lex:br:federal:decreto:1854-04-26;1384", "url": "https://normas.leg.br/api/public/binario/45ed17c1-f549-415f-bf9d-fbf25d4ba4c1/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "392395", "norma": "DEC-1370-1854-04-18", "urn": "urn:lex:br:federal:decreto:1854-04-18;1370", "url": "https://normas.leg.br/api/public/binario/9a4a17f6-151f-41e6-8111-0ccca2c09825/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "392370", "norma": "DEC-1365-1854-04-15", "urn": "urn:lex:br:federal:decreto:1854-04-15;1365", "url": "https://normas.leg.br/api/public/binario/870f8f06-7bbd-486a-a915-35ea2b5cb540/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "392375", "norma": "DEC-1366-1854-04-15", "urn": "urn:lex:br:federal:decreto:1854-04-15;1366", "url": "https://normas.leg.br/api/public/binario/48d80f42-e19f-43d9-b905-6dbde9c3f158/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "392320", "norma": "DEC-1355-1854-04-06", "urn": "urn:lex:br:federal:decreto:1854-04-06;1355", "url": "https://normas.leg.br/api/public/binario/2312624c-faa0-4967-baff-ce1dcee1339a/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "392175", "norma": "DEC-1327-1854-02-10", "urn": "urn:lex:br:federal:decreto:1854-02-10;1327", "url": "https://normas.leg.br/api/public/binario/7c1d7869-245d-40d0-af50-954b2a2b78df/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "392183", "norma": "DEC-1328-1854-02-10", "urn": "urn:lex:br:federal:decreto:1854-02-10;1328", "url": "https://normas.leg.br/api/public/binario/0b0cf627-2060-48ea-b68e-4e5b262b41c8/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "392155", "norma": "DEC-1323-1854-02-03", "urn": "urn:lex:br:federal:decreto:1854-02-03;1323", "url": "https://normas.leg.br/api/public/binario/af0f0708-9187-4130-a48d-b3dc0308e0c5/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "392113", "norma": "DEC-1315-1854-01-30", "urn": "urn:lex:br:federal:decreto:1854-01-30;1315", "url": "https://normas.leg.br/api/public/binario/6d483c7e-98ef-4fe8-ad68-58879af6d6c1/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "392093", "norma": "DEC-1311-1854-01-05", "urn": "urn:lex:br:federal:decreto:1854-01-05;1311", "url": "https://normas.leg.br/api/public/binario/cdf25200-48b2-41ce-891b-d90daec65351/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "390694", "norma": "DEC-1035-1852-08-18", "urn": "urn:lex:br:federal:decreto:1852-08-18;1035", "url": "https://normas.leg.br/api/public/binario/de3b4f0d-21c6-4966-9bb5-c6ee8385726f/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "390362", "norma": "DEC-970-1852-04-24", "urn": "urn:lex:br:federal:decreto:1852-04-24;970", "url": "https://normas.leg.br/api/public/binario/fb30c0e4-eb8f-424a-99b3-7e160f432175/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "390129", "norma": "DEC-926-1852-03-05", "urn": "urn:lex:br:federal:decreto:1852-03-05;926", "url": "https://normas.leg.br/api/public/binario/0e300676-f517-4e71-bb67-7aaedd48a86c/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "389443", "norma": "DEC-793-1851-06-07", "urn": "urn:lex:br:federal:decreto:1851-06-07;793", "url": "https://normas.leg.br/api/public/binario/1f74ec1a-c1ed-448a-9849-450b180631f4/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "389231", "norma": "DEC-752-1851-01-08", "urn": "urn:lex:br:federal:decreto:1851-01-08;752", "url": "https://normas.leg.br/api/public/binario/deaa7a63-7077-43a4-99b7-3be1dfcb2b84/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "388832", "norma": "DEC-674-1850-06-15", "urn": "urn:lex:br:federal:decreto:1850-06-15;674", "url": "https://normas.leg.br/api/public/binario/5e5a76b5-b16c-41b7-bee2-bd7651585428/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "388740", "norma": "DEC-656-1849-12-05", "urn": "urn:lex:br:federal:decreto:1849-12-05;656", "url": "https://normas.leg.br/api/public/binario/75f8b58d-e0b6-4101-a6fc-60d0741ac23f/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "388761", "norma": "DEC-660-1849-12-05", "urn": "urn:lex:br:federal:decreto:1849-12-05;660", "url": "https://normas.leg.br/api/public/binario/6b895368-cd5b-4de0-a1eb-85540e5f2f47/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "388580", "norma": "DEC-624-1849-07-29", "urn": "urn:lex:br:federal:decreto:1849-07-29;624", "url": "https://normas.leg.br/api/public/binario/24a56ab5-a3b9-40d8-aa4d-8a3fa9260d3f/texto", "motivo": "Epígrafe própria inconclusiva; identidade exige revisão documental explícita", "status": "sem_texto"}
+{"id": "388435", "norma": "DEC-595-1849-03-18", "urn": "urn:lex:br:federal:decreto:1849-03-18;595", "url": "https://normas.leg.br/api/public/binario/d595365b-79ea-42fe-9fd8-6afc05b3d623/texto", "motivo": "Epígrafe própria inconclusiva; identidade exige revisão documental explícita", "status": "sem_texto"}
+{"id": "388117", "norma": "DEC-533-1847-09-03", "urn": "urn:lex:br:federal:decreto:1847-09-03;533", "url": "https://normas.leg.br/api/public/binario/2547ab17-c2b6-46ed-a6e2-d1e9a78c85a2/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "388057", "norma": "DEC-521-1847-07-01", "urn": "urn:lex:br:federal:decreto:1847-07-01;521", "url": "https://normas.leg.br/api/public/binario/4d2890dd-df27-4698-a882-dd7aa2b4ef7f/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "387816", "norma": "DEC-473-1846-09-12", "urn": "urn:lex:br:federal:decreto:1846-09-12;473", "url": "https://normas.leg.br/api/public/binario/123624bf-ef76-47fa-9bf7-866e1fb86ed9/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "387260", "norma": "DEC-365-1845-09-10", "urn": "urn:lex:br:federal:decreto:1845-09-10;365", "url": "https://normas.leg.br/api/public/binario/bd8e072b-0d33-4c66-b531-944dfeba1d73/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "387445", "norma": "DEC-401-1845-02-01", "urn": "urn:lex:br:federal:decreto:1845-02-01;401", "url": "https://normas.leg.br/api/public/binario/370a3ae6-6b85-4483-bc0f-9718e053f92d/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "387169", "norma": "DEC-346-A-1844-04-13", "urn": "urn:lex:br:federal:decreto:1844-04-13;346-a", "url": "https://normas.leg.br/api/public/binario/3ea4cd7b-660d-4e61-aa00-bd7438425850/texto", "motivo": "Epígrafe própria inconclusiva; identidade exige revisão documental explícita", "status": "sem_texto"}
+{"id": "387050", "norma": "DEC-323-1843-09-23", "urn": "urn:lex:br:federal:decreto:1843-09-23;323", "url": "https://normas.leg.br/api/public/binario/55f7ed12-3ccd-4006-834c-fb802d8ab4de/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "386728", "norma": "DEC-260-1842-12-17", "urn": "urn:lex:br:federal:decreto:1842-12-17;260", "url": "https://normas.leg.br/api/public/binario/b8f833f5-c2bb-43dc-b4c5-8426e4b28ff1/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "386340", "norma": "DEC-190-1842-07-01", "urn": "urn:lex:br:federal:decreto:1842-07-01;190", "url": "https://normas.leg.br/api/public/binario/a8eee984-1f38-4ee6-ade8-7dc2916e6242/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "386304", "norma": "DEC-184-1842-06-20", "urn": "urn:lex:br:federal:decreto:1842-06-20;184", "url": "https://normas.leg.br/api/public/binario/c754761c-334f-4b22-9264-fcc508a73443/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "386016", "norma": "DEC-137-1842-03-01", "urn": "urn:lex:br:federal:decreto:1842-03-01;137", "url": "https://normas.leg.br/api/public/binario/5a2111a2-2c37-4640-b2a5-641980fbbf36/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "385873", "norma": "DEC-112-1841-12-22", "urn": "urn:lex:br:federal:decreto:1841-12-22;112", "status": "sem_texto"}
+{"id": "385861", "norma": "DEC-110-1841-12-10", "urn": "urn:lex:br:federal:decreto:1841-12-10;110", "url": "https://normas.leg.br/api/public/binario/bf2fb85b-e3c4-4ebd-b641-c999029a3db3/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "385809", "norma": "DEC-100-1841-10-04", "urn": "urn:lex:br:federal:decreto:1841-10-04;100", "url": "https://normas.leg.br/api/public/binario/b93fbdc9-bf90-4821-910b-fc0d4ad9f5ff/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "385720", "norma": "DEC-81-1841-07-18", "urn": "urn:lex:br:federal:decreto:1841-07-18;81", "url": "https://normas.leg.br/api/public/binario/a3c39927-e21f-4a46-9203-10696ca614a3/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "385725", "norma": "DEC-82-1841-07-18", "urn": "urn:lex:br:federal:decreto:1841-07-18;82", "url": "https://normas.leg.br/api/public/binario/bda9656f-09bc-40d6-9f89-cb54208af824/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "385693", "norma": "DEC-76-1841-05-26", "urn": "urn:lex:br:federal:decreto:1841-05-26;76", "url": "https://normas.leg.br/api/public/binario/238a8446-50aa-4fd4-bfc7-d1750bef1a97/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "385649", "norma": "DEC-67-1841-03-06", "urn": "urn:lex:br:federal:decreto:1841-03-06;67", "url": "https://normas.leg.br/api/public/binario/b783cf2f-4221-4ad1-812c-1fa00dc8a176/texto", "motivo": "Sem artigo normativo próprio; íntegra/comando decisório exige revisão específica", "status": "sem_texto"}
+{"id": "587898", "norma": "DEC-A-1836-06-22", "erro": "elemento visual não extraído na tabela: img", "status": "erro"}
+{"id": "587897", "norma": "DEC-A-1836-05-30", "erro": "elemento visual não extraído na tabela: img", "status": "erro"}
+{"id": "587888", "norma": "DEC-A-1834-04-14", "erro": "elemento visual não extraído na tabela: img", "status": "erro"}

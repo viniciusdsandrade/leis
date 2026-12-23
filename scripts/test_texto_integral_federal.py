@@ -438,6 +438,26 @@ class DispositivoUnico(unittest.TestCase):
             with self.subTest(caso):
                 self.assertIn('Sem artigo', f.motivo_texto_parcial_decreto('DEC-n', corpo, numero, data))
 
+    def test_fecho_imperial_por_extenso(self):
+        def decreto(epigrafe, formula, fecho):
+            return (f"**DECRETO N. 5756 - {epigrafe}**\n\n***Concede permissão para explorar mineraes.***\n\nAttendendo ao que Me requereu Fulano, {formula} Conceder-lhe "
+                    f"permissão por dous annos.\n\nO Ministro assim o tenha entendido e faça executar. Palacio do Rio de Janeiro {fecho}.\n\nCom a rubrica de Sua Magestade o Imperador.")
+        casos = {
+            ("DE 30 DE SETEMBRO DE 1874", "Hei por bem", "em trinta de Setembro de mil oitocentos setenta e quatro, quinquagesimo terceiro da Independencia e do Imperio"): "1874-09-30",
+            ("DO 1º DE MAIO DE 1867", "Hei por bem", "em o primeiro de Maio de miI oitocentos e sessenta e sete, quadragesimo sexto da Independencia e do Imperio"): "1867-05-01",
+            ("DE 26 DE MARÇO DE 1839", "o Regente em Nome do Imperador Ha por bem", "em vinte seis de Março de mil oitocentos trinta e nove, decimo oitavo da Independencia e do Imperio"): "1839-03-26",
+            ("DE 27 DE JULHO DE 1863", "Hei por bem", "aos vinte sete dias do mez de Julho de mil oito-centos sessenta e tres, quadragesimo segundo da lndependencia e do lmperio"): "1863-07-27",
+        }
+        for (epigrafe, formula, fecho), data in casos.items():
+            with self.subTest(data):
+                self.assertIsNone(f.motivo_texto_parcial_decreto('DEC-n', decreto(epigrafe, formula, fecho), '5756', data))
+        epigrafe = "DE 17 DE DEZEMBRO DE 1862"
+        for fecho in ("em dezasete de Dezembro de mil oitocentos sessenta e dons, quadragesimo primeiro da Independencia",  # "dons" não é número
+                      "em dezoito de Dezembro de mil oitocentos sessenta e dous, quadragesimo primeiro da Independencia",
+                      "em dezasete de Dezembro de mil oitocentos sessenta e dous"):  # sem a marca da era
+            with self.subTest(fecho):
+                self.assertIn('Sem artigo', f.motivo_texto_parcial_decreto('DEC-n', decreto(epigrafe, "Hei por bem", fecho), '5756', '1862-12-17'))
+
     def test_errata_continua_retida(self):
         corpo = 'DECRETO N. 17.168 – DE 23 DE DEZEMBRO DE 1925\n\nRETIFICAÇÃO\n\nOnde se lê 58:374$918, leia-se 58:374$919.'
         self.assertIn('retificação', f.motivo_texto_parcial_decreto('DEC-n', corpo, '17168', '1925-12-23'))

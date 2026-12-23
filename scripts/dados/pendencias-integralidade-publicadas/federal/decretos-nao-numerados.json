@@ -1,0 +1,117 @@
+{
+  "data": "2026-12-23",
+  "criterio": "Textos preservados; integralidade não validada. Pendências não contam para progresso até revisão com fonte complementar. Estado conservador não afirma ausência definitiva.",
+  "pendentes": [
+    {
+      "path": "federal/decretos-nao-numerados/1829/dec-sn-1829-03-05-s0.md",
+      "sha256_md": "5dd80a6a3e051dac66d397617ecff55522c25134e35b1d7bab36c8d5d1b4df49",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "manifesto": "federal/_conteudo_visual_pendente.jsonl",
+        "sha256_manifesto": "1bd2135876c13ec4dc6e66c5c05a5006602a00585ba890307b476e800f7c1991",
+        "fonte": "https://legis.senado.leg.br/norma/375484",
+        "sha256_fonte": "1966657044b2f7181fe4e57dac2b6b19ade41516d49f67177b7adb2bb0b77d00",
+        "regra": "--visual-pendente",
+        "trecho": {
+          "imagens": 5
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-nao-numerados/1830/dec-sn-1830-12-03-s0.md",
+      "sha256_md": "44a8ec44149a7bb83ba83fc18494339368d0ef713c7b2d349b9a45abc5f0fc93",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "manifesto": "federal/_conteudo_visual_pendente.jsonl",
+        "sha256_manifesto": "1bd2135876c13ec4dc6e66c5c05a5006602a00585ba890307b476e800f7c1991",
+        "fonte": "https://legis.senado.leg.br/norma/582860",
+        "sha256_fonte": "bea3daa7a656e5bfe3770fee865439088cbf78d89448675760a316551dbdbc88",
+        "regra": "--visual-pendente",
+        "trecho": {
+          "imagens": 1
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-nao-numerados/1832/dec-sn-1832-02-17-s0.md",
+      "sha256_md": "c718e6e3516e856624b848d8abf0b4b9e09e6f809e13b12990d90732bb82b297",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "manifesto": "federal/_conteudo_visual_pendente.jsonl",
+        "sha256_manifesto": "1bd2135876c13ec4dc6e66c5c05a5006602a00585ba890307b476e800f7c1991",
+        "fonte": "https://legis.senado.leg.br/norma/576111",
+        "sha256_fonte": "f1ddd2ba62152357612959fbc47b1dc02a2109841fa97920ab2ba0efd8977104",
+        "regra": "--visual-pendente",
+        "trecho": {
+          "imagens": 12
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-nao-numerados/1832/dec-sn-1832-07-16-s0.md",
+      "sha256_md": "57fd42a20c210822ba6e0638dc15fb7a32a514e0c7b731a7dabf9dc2599a29c0",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "manifesto": "federal/_conteudo_visual_pendente.jsonl",
+        "sha256_manifesto": "1bd2135876c13ec4dc6e66c5c05a5006602a00585ba890307b476e800f7c1991",
+        "fonte": "https://legis.senado.leg.br/norma/576131",
+        "sha256_fonte": "f70f415e0615c002bf65eb5fbd00fd2da4d33cd9858c83cfe7645a841bcfc5cc",
+        "regra": "--visual-pendente",
+        "trecho": {
+          "imagens": 3
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-nao-numerados/1833/dec-sn-1833-03-26-s0.md",
+      "sha256_md": "0c38248c8e53c9400565a89c6e065dc16f8a1c2e93e2defc0a9643be6ba772c0",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "manifesto": "federal/_conteudo_visual_pendente.jsonl",
+        "sha256_manifesto": "1bd2135876c13ec4dc6e66c5c05a5006602a00585ba890307b476e800f7c1991",
+        "fonte": "https://legis.senado.leg.br/norma/576168",
+        "sha256_fonte": "35839661180a72960fcefd929dcd7528cd77ac48c61d55a74e5baeb2d371a36d",
+        "regra": "--visual-pendente",
+        "trecho": {
+          "imagens": 28
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-nao-numerados/1834/dec-sn-1834-09-20-s0.md",
+      "sha256_md": "4367d2aacc15675bfb4d4a3ffd670a9738ad5e31fa4ab9c9904714534d1f0b99",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
+      "evidencia": {
+        "manifesto": "federal/_conteudo_visual_pendente.jsonl",
+        "sha256_manifesto": "1bd2135876c13ec4dc6e66c5c05a5006602a00585ba890307b476e800f7c1991",
+        "fonte": "https://legis.senado.leg.br/norma/571725",
+        "sha256_fonte": "280aa0683e22c1dfb50c2272bb4d5261b213ef7880d674619aecc4f8dd0a4549",
+        "regra": "--visual-pendente",
+        "trecho": {
+          "imagens": 3
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-nao-numerados/1820/dec-sn-1820-01-22-s12.md",
+      "sha256_md": "3e96315f79f9b92e5885df6fa077e22980752bb48e4286fdaaeaf060faf899ac",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://legis.senado.leg.br/norma/576874",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Tabela"
+          ]
+        }
+      }
+    }
+  ]
+}
