@@ -102,3 +102,4 @@
 {"id": 693, "norma": "Lei Ordinária nº 154, de 19 de outubro de 1948", "motivo": "sem arquivo", "status": "sem_texto"}
 {"id": 1419, "norma": "Lei Complementar nº 212, de 10 de dezembro de 1941", "motivo": "sem arquivo", "status": "sem_texto"}
 {"id": 6346, "url": "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/1936/6346/6346_texto_integral.pdf", "motivo": "PDF sem texto legível (nem por OCR)", "status": "sem_texto"}
+{"norma": "Resolução nº 838, de 10 de dezembro de 2003", "fonte": "https://sapl.al.pb.leg.br/norma/15518", "motivo": "o arquivo da fonte é o de outra norma: Resolução nº 845, de 10 de dezembro de 2003", "status": "sem_texto"}

@@ -27,18 +27,6 @@
       }
     },
     {
-      "path": "estaduais/ES/leis-ordinarias/1954/lei-795-1954-id5668.md",
-      "sha256_md": "7df64cb1e200b3959ae1b1eb359d183d3a14dd6ef567124897ed498c896f706b",
-      "estado": "texto_de_outro_ato_na_fonte",
-      "motivo": "A página da fonte para este ato traz o texto de outro (\"LEI Nº 794, DE 13 DE JANEIRO DE 1954\"): falta o texto próprio.",
-      "evidencia": {
-        "fonte": "https://www3.al.es.gov.br/legislacao/norma.aspx?id=5668",
-        "epigrafe_da_pagina": "LEI Nº 794, DE 13 DE JANEIRO DE 1954",
-        "regra": "epígrafe do texto com espécie ou número diferentes dos da listagem da Assembleia, e o texto é o do outro ato, publicado em outra página",
-        "detectado_por": "releitura por scripts/estados/spl_agape.py, 2026-12-03"
-      }
-    },
-    {
       "path": "estaduais/ES/leis-ordinarias/1995/lei-5107-1995-id10006.md",
       "sha256_md": "cc101eb11469b1b6e2bc5498993dfaf297e000303083e1443e9f0ef21f35e213",
       "estado": "texto_de_outro_ato_na_fonte",
@@ -99,66 +87,6 @@
       }
     },
     {
-      "path": "estaduais/ES/resolucoes/2019/res-6242-2019-id39237.md",
-      "sha256_md": "6d6257756c06fa513ba1cc4290e23770eb111da46d19b23c5210ba0ee3c4af92",
-      "estado": "texto_de_outro_ato_na_fonte",
-      "motivo": "A página da fonte para este ato traz o texto de outro (\"RESOLUÇÃO Nº 6.260, de 28 de junho de 2019\"): falta o texto próprio.",
-      "evidencia": {
-        "fonte": "https://www3.al.es.gov.br/legislacao/norma.aspx?id=39237",
-        "epigrafe_da_pagina": "RESOLUÇÃO Nº 6.260, de 28 de junho de 2019",
-        "regra": "epígrafe do texto com espécie ou número diferentes dos da listagem da Assembleia, e o texto é o do outro ato, publicado em outra página",
-        "detectado_por": "releitura por scripts/estados/spl_agape.py, 2026-12-03"
-      }
-    },
-    {
-      "path": "estaduais/ES/resolucoes/2019/res-6244-2019-id39240.md",
-      "sha256_md": "5e7f40fbc2a204b8453c94fe12ea91e72cb50c2818dc3a3eb094c67a4e351476",
-      "estado": "texto_de_outro_ato_na_fonte",
-      "motivo": "A página da fonte para este ato traz o texto de outro (\"RESOLUÇÃO Nº 6.224, DE 04 DE JUNHO DE 2019\"): falta o texto próprio.",
-      "evidencia": {
-        "fonte": "https://www3.al.es.gov.br/legislacao/norma.aspx?id=39240",
-        "epigrafe_da_pagina": "RESOLUÇÃO Nº 6.224, DE 04 DE JUNHO DE 2019",
-        "regra": "epígrafe do texto com espécie ou número diferentes dos da listagem da Assembleia, e o texto é o do outro ato, publicado em outra página",
-        "detectado_por": "releitura por scripts/estados/spl_agape.py, 2026-12-03"
-      }
-    },
-    {
-      "path": "estaduais/ES/resolucoes/2019/res-6462-2019-id40062.md",
-      "sha256_md": "1bcdefdd501dc9950bfc702f4f5a2fc12351e1591daef927ad2a5c5f6177190b",
-      "estado": "texto_de_outro_ato_na_fonte",
-      "motivo": "A página da fonte para este ato traz o texto de outro (\"RESOLUÇÃO Nº 6.762, de 28 de novembro de 2019\"): falta o texto próprio.",
-      "evidencia": {
-        "fonte": "https://www3.al.es.gov.br/legislacao/norma.aspx?id=40062",
-        "epigrafe_da_pagina": "RESOLUÇÃO Nº 6.762, de 28 de novembro de 2019",
-        "regra": "epígrafe do texto com espécie ou número diferentes dos da listagem da Assembleia, e o texto é o do outro ato, publicado em outra página",
-        "detectado_por": "releitura por scripts/estados/spl_agape.py, 2026-12-03"
-      }
-    },
-    {
-      "path": "estaduais/ES/resolucoes/2019/res-6656-2019-id40237.md",
-      "sha256_md": "d853e55f79dfc6061442159ce26f47100abc892a8f75e3ebc01e869642634e8f",
-      "estado": "texto_de_outro_ato_na_fonte",
-      "motivo": "A página da fonte para este ato traz o texto de outro (\"RESOLUÇÃO Nº 6.655, de 31 de outubro de 2019\"): falta o texto próprio.",
-      "evidencia": {
-        "fonte": "https://www3.al.es.gov.br/legislacao/norma.aspx?id=40237",
-        "epigrafe_da_pagina": "RESOLUÇÃO Nº 6.655, de 31 de outubro de 2019",
-        "regra": "epígrafe do texto com espécie ou número diferentes dos da listagem da Assembleia, e o texto é o do outro ato, publicado em outra página",
-        "detectado_por": "releitura por scripts/estados/spl_agape.py, 2026-12-03"
-      }
-    },
-    {
-      "path": "estaduais/ES/resolucoes/2019/res-6732-2019-id40437.md",
-      "sha256_md": "3363ceac819f276cde3b8c54c7efcd5c12e60c8719d057841f98e6f1dd615e48",
-      "estado": "texto_de_outro_ato_na_fonte",
-      "motivo": "A página da fonte para este ato traz o texto de outro (\"RESOLUÇÃO Nº 6.731, de 20 de novembro de 2019\"): falta o texto próprio.",
-      "evidencia": {
-        "fonte": "https://www3.al.es.gov.br/legislacao/norma.aspx?id=40437",
-        "epigrafe_da_pagina": "RESOLUÇÃO Nº 6.731, de 20 de novembro de 2019.",
-        "regra": "epígrafe do texto com espécie ou número diferentes dos da listagem da Assembleia, e o texto é o do outro ato, publicado em outra página",
-        "detectado_por": "releitura por scripts/estados/spl_agape.py, 2026-12-03"
-      }
-    },
-    {
       "path": "estaduais/ES/resolucoes/2019/res-6733-2019-id40438.md",
       "sha256_md": "b6d7542dde525ef3397bd91200bf4296c9317212a47b8e40b7f0b2929468a9e4",
       "estado": "texto_de_outro_ato_na_fonte",
@@ -166,30 +94,6 @@
       "evidencia": {
         "fonte": "https://www3.al.es.gov.br/legislacao/norma.aspx?id=40438",
         "epigrafe_da_pagina": "RESOLUÇÃO Nº 6.731, de 20 de novembro de 2019.",
-        "regra": "epígrafe do texto com espécie ou número diferentes dos da listagem da Assembleia, e o texto é o do outro ato, publicado em outra página",
-        "detectado_por": "releitura por scripts/estados/spl_agape.py, 2026-12-03"
-      }
-    },
-    {
-      "path": "estaduais/ES/leis-ordinarias/2023/lei-11784-2023-id81568.md",
-      "sha256_md": "ae31ba7fdf93c8d2a49baef16676fcd22ca8b5fa0c76f6bb4e7702a794cccad3",
-      "estado": "texto_de_outro_ato_na_fonte",
-      "motivo": "A página da fonte para este ato traz o texto de outro (\"LEI Nº 11.785, DE 23 de março DE 2023\"): falta o texto próprio.",
-      "evidencia": {
-        "fonte": "https://www3.al.es.gov.br/legislacao/norma.aspx?id=81568",
-        "epigrafe_da_pagina": "LEI Nº 11.785, DE 23 de março DE 2023",
-        "regra": "epígrafe do texto com espécie ou número diferentes dos da listagem da Assembleia, e o texto é o do outro ato, publicado em outra página",
-        "detectado_por": "releitura por scripts/estados/spl_agape.py, 2026-12-03"
-      }
-    },
-    {
-      "path": "estaduais/ES/leis-ordinarias/2023/lei-11837-2023-id81759.md",
-      "sha256_md": "07bb3f19ab6b93e53e26d88729dd8399b991033152054893c5c9e1a1b9af74d1",
-      "estado": "texto_de_outro_ato_na_fonte",
-      "motivo": "A página da fonte para este ato traz o texto de outro (\"LEI Nº 11.836, DE 1º de junho DE 2023\"): falta o texto próprio.",
-      "evidencia": {
-        "fonte": "https://www3.al.es.gov.br/legislacao/norma.aspx?id=81759",
-        "epigrafe_da_pagina": "LEI Nº 11.836, DE 1º de junho DE 2023",
         "regra": "epígrafe do texto com espécie ou número diferentes dos da listagem da Assembleia, e o texto é o do outro ato, publicado em outra página",
         "detectado_por": "releitura por scripts/estados/spl_agape.py, 2026-12-03"
       }
