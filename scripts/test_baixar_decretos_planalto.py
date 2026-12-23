@@ -170,6 +170,25 @@ class Registro(unittest.TestCase):
             self.assertEqual(lacunas.atualizar(raiz, "2026-12-21"), ([], ["federal/decretos/2013/a.md"]))
             self.assertEqual(sorted(pendencias_integralidade.carregar(raiz)), ["federal/decretos/2013/b.md", "federal/decretos/2013/c.md"])
 
+    def test_o_marcador_sem_o_anexo_entra_e_sai_quando_o_anexo_chega(self):
+        nota = "Os anexos estão publicados no DO de 29.12.1992, págs. 18229/18232."
+        for texto, marcadores in (("Art. 1º\n\n&lt;&lt;ANEXOS>>\n", ["ANEXOS"]), (f"&lt;&lt;Anexo I>>\n\n<<Tabela >>\n\n{nota}\n", ["Anexo I", "Tabela"]),
+                                  ("&lt;&lt;ANEXO>>\n\n" + "RELAÇÃO NOMINAL " * 20, []),
+                                  ("&lt;&lt;ANEXO>>, CLBR, ANO 1852, VOL 01, TABELA (MODELO N. 06)\n\n" + "MODELO Nº 7 " * 20, ["ANEXO"]), ("&lt;&lt;Verba Especial>>\n", []), ("Art. 1º\n", [])):
+            self.assertEqual(lacunas.marcadores_sem_anexo(texto), marcadores)
+        with tempfile.TemporaryDirectory() as pasta:
+            raiz = Path(pasta)
+            md = raiz / "federal/leis-ordinarias/1992/lei-8547-1992-12-28.md"
+            md.parent.mkdir(parents=True)
+            md.write_text('---\nfonte: "https://normas.leg.br/?urn=x"\n---\n&lt;&lt;ANEXOS>>\n', encoding="utf-8")
+            pendencias_integralidade.gravar(raiz, [], "2026-12-23")
+            novos, _ = lacunas.atualizar(raiz, "2026-12-23")
+            self.assertEqual([(x["path"], x["evidencia"]["fonte"]) for x in novos],
+                             [("federal/leis-ordinarias/1992/lei-8547-1992-12-28.md", "https://normas.leg.br/?urn=x")])
+            pendencias_integralidade.carregar(raiz)
+            md.write_text("---\n---\n&lt;&lt;ANEXOS>>\n\n" + "Tabela com os cargos. " * 20, encoding="utf-8")
+            self.assertEqual(lacunas.atualizar(raiz, "2026-12-23"), ([], ["federal/leis-ordinarias/1992/lei-8547-1992-12-28.md"]))
+
 
 if __name__ == "__main__":
     unittest.main()

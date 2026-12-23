@@ -17,6 +17,475 @@
           "imagens": 2
         }
       }
+    },
+    {
+      "path": "federal/decretos-legislativos/1948/dlg-49-1948-12-11.md",
+      "sha256_md": "d0425884551f1123148a63ebe63c80b6d5d06b4cb9f117882150064ad4762157",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.legislativo:1948-12-11;49",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO",
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-legislativos/1956/dlg-35-1956-09-12.md",
+      "sha256_md": "59d007a84886577829a4de2793cd1b63d786666ba7329ecbc3f1df290ed36684",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.legislativo:1956-09-12;35",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-legislativos/1956/dlg-64-1956-12-19.md",
+      "sha256_md": "d0e1d659c103181f4f90132ccafe6a1bdf7965c291c31ce333524e304a6d9d69",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.legislativo:1956-12-19;64",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-legislativos/1956/dlg-68-1956-12-19.md",
+      "sha256_md": "59fa2fda86dda008260540d62d30a4a6b7ce758aff84e075cd678b7a11c05d0f",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.legislativo:1956-12-19;68",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "TABELA"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-legislativos/1971/dlg-89-1971-11-27.md",
+      "sha256_md": "4ac5cc0cc90ee98e419796494aad66900ba2031922ddf7ae80870e5645dcf4bb",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.legislativo:1971-11-27;89",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-legislativos/1972/dlg-42-1972-06-30.md",
+      "sha256_md": "ba21bbc44ad616cdf277266c42090bf22a1a1bf0b9a7454d08a73007e2482c67",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.legislativo:1972-06-30;42",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-legislativos/1972/dlg-84-1972-12-05.md",
+      "sha256_md": "4b8a9266af0a7d5466946e0f9ee7aa45803a99a3d30716d436cf8878a8b3751f",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.legislativo:1972-12-05;84",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-legislativos/1972/dlg-87-1972-12-05.md",
+      "sha256_md": "2321d7de639c94be074a2dd37cd80562df7d7fcd0f32459160e610e8a99631d1",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.legislativo:1972-12-05;87",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-legislativos/1973/dlg-23-1973-05-30.md",
+      "sha256_md": "f5d6133122fc3d621aa0a005b687adc1bfe1fed2c1103189bbb6a14c06f616c1",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.legislativo:1973-05-30;23",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-legislativos/1973/dlg-55-1973-09-13.md",
+      "sha256_md": "b276ef0f68060bb8c8b86807dbbd545a129e6de4f4f2dccf05d5e1e2ad3081c0",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.legislativo:1973-09-13;55",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-legislativos/1973/dlg-68-1973-11-23.md",
+      "sha256_md": "d409d1bdb66a58d09b49538ac9a43105e42e7ce87536f77e85454baf5dc809f3",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.legislativo:1973-11-23;68",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-legislativos/1975/dlg-101-1975-12-03.md",
+      "sha256_md": "4bc81179ea5de09326afdc2b44e0815354e888db116eeb3c9c70623de0329c32",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.legislativo:1975-12-03;101",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-legislativos/1975/dlg-102-1975-12-05.md",
+      "sha256_md": "e38d130255d212bf131c1ad2f4ddd6162559153f6892c25818bb2adc06c65b4c",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.legislativo:1975-12-05;102",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-legislativos/1975/dlg-54-1975-06-24.md",
+      "sha256_md": "db30c09db8313bdc17997d590e08e63dc8c60fe713616f9f47bb316419056dda",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.legislativo:1975-06-24;54",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-legislativos/1975/dlg-57-1975-06-30.md",
+      "sha256_md": "619a157c39ca2c9e948c78ce20a3e68aaaea6e85494da3860a590c797b985718",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.legislativo:1975-06-30;57",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "ANEXO"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-legislativos/1975/dlg-82-1975-09-30.md",
+      "sha256_md": "88dd40055d61829f05cb4fdadf575fd3844f91262a6121d9b103cd9d512538fb",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.legislativo:1975-09-30;82",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-legislativos/1975/dlg-86-1975-10-24.md",
+      "sha256_md": "76fe6bb73b9c992e58e413f22bb98f7e3457f0fe04660a90a4ebbc7c7a49fe7f",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.legislativo:1975-10-24;86",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-legislativos/1976/dlg-38-1976-05-14.md",
+      "sha256_md": "69a81120a5d6eef484258856844b98df40c1c7853b5ba1fdb626bd0fb24d704c",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.legislativo:1976-05-14;38",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-legislativos/1976/dlg-51-1976-06-03.md",
+      "sha256_md": "93653ff76c70ee45cd157e8a540805c90924a03282c19801559193aebbbadc21",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.legislativo:1976-06-03;51",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-legislativos/1976/dlg-52-1976-06-03.md",
+      "sha256_md": "6dc0a697a98a48beb6bfeece2ec7746f9d6416ca83a1a018e47a21e30cfe2848",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.legislativo:1976-06-03;52",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexos"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-legislativos/1976/dlg-70-1976-09-14.md",
+      "sha256_md": "33386378fcc3620572f7f383ff634fb2bfe6b3d47facc1f36cade0caf7b5fb95",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.legislativo:1976-09-14;70",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexos"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-legislativos/1976/dlg-81-1976-10-29.md",
+      "sha256_md": "f257b6f347418f3c79dcc02c95aecde42e531ae29724e7b236424ea2d03bb9b3",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.legislativo:1976-10-29;81",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexos"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-legislativos/1976/dlg-82-1976-10-29.md",
+      "sha256_md": "48b16aa8be4a4136804c7162116f122b8eb29834712a94536d0c8875d3f40fcc",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.legislativo:1976-10-29;82",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-legislativos/1976/dlg-84-1976-11-30.md",
+      "sha256_md": "dbaa14ce380bb4dc63961a87ce141b126682298404988cf4e748ab84a826f7a3",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.legislativo:1976-11-30;84",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-legislativos/1977/dlg-109-1977-11-25.md",
+      "sha256_md": "b3cbd4cc0f9e918ca0348b12c4a0ea84d6279fd20f80898e02b68b3c636efff1",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.legislativo:1977-11-25;109",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-legislativos/1977/dlg-68-1977-06-28.md",
+      "sha256_md": "20a1bbd7a7d8703674b5775d6015269fd27b3b693f960d6b9109d50ea8c2cf46",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.legislativo:1977-06-28;68",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-legislativos/1977/dlg-71-1977-06-29.md",
+      "sha256_md": "a5bc533c83422bedca5eb4b7099aef20e1854e9ad1a564ef9a09314cdf118725",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.legislativo:1977-06-29;71",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-legislativos/1977/dlg-73-1977-06-29.md",
+      "sha256_md": "f40d2ed4167475173afd7c80bf24157dc72a5d52fe5969e1dc7c2502e7d59c7c",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.legislativo:1977-06-29;73",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-legislativos/1977/dlg-76-1977-06-30.md",
+      "sha256_md": "4537b77439c6768ec48b0d694a04711cb83db6e0c28ecbd18ed15765c42de204",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.legislativo:1977-06-30;76",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-legislativos/1999/dlg-177-1999-12-13.md",
+      "sha256_md": "349c708c336ad06f6b576048c008ade0fcbba09a4c94def8473ac8ea65c89b63",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.legislativo:1999-12-13;177",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Anexo"
+          ]
+        }
+      }
+    },
+    {
+      "path": "federal/decretos-legislativos/2004/dlg-976-2004-11-16.md",
+      "sha256_md": "26de42835c582cad0a1634a4fafa1ec8d6a43aee9b551b7e057011a24a021a6d",
+      "estado": "anexo_ausente_na_fonte_textual",
+      "motivo": "A transcrição da fonte põe um marcador no lugar do anexo ou da tabela e não traz o conteúdo dele.",
+      "evidencia": {
+        "fonte": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.legislativo:2004-11-16;976",
+        "regra": "marcador no texto da fonte",
+        "trecho": {
+          "marcadores": [
+            "Tabela"
+          ]
+        }
+      }
     }
   ]
 }
