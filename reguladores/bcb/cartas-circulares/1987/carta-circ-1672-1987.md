@@ -38,9 +38,7 @@ SEÇÃO: Horário de Funcionamento – 12
 
 1 – É facultada ao banco de investimento a adoção do horário comercial da localidade em que este situado ou dos seguintes horários de atendimento ao público: (Circ. 1.014–1; Circ. 1.018–2)
 
-a) início nunca antes das 10:00 (dez) e encerramento no máximo às 16:30
-
-e no município de Osasco Circ. (SP); (Circ. 1.014–1-a)
+a) início nunca antes das 10:00 (dez) e encerramento no máximo às 16:30 (dezesseis e trinta) horas, nos municípios das capitais de estados e territórios, no Distrito Federal e no município de Osasco Circ. (SP); (Circ. 1.014–1-a)
 
 b) início às 11:30 (onze e trinta) e encerramento às 16:30 (dezesseis e trinta) horas nos demais municípios. (Circ. 1.014–1–b)
 
@@ -70,9 +68,7 @@ SEÇÃO: Horário de Funcionamento – 11
 
 1 – É facultada à sociedade de crédito, financiamento e investimento a adoção do horário comercial da localidade em que esteja situada ou dos seguintes horários de atendimento ao público: (Circ. 1.014–1; Circ. 1.018–2)
 
-a) início nunca antes das 10:00 (dez) e encerramento no máximo às 16:30
-
-e no município de Osasco (SP); (Circ. 1.014–1–a)
+a) início nunca antes das 10:00 (dez) e encerramento no máximo às 16:30 (dezesseis e trinta) horas, nos municípios das capitais de estados e territórios, no Distrito Federal e no município de Osasco (SP); (Circ. 1.014–1–a)
 
 b) início às 11:30 (onze e trinta) e encerramento às 16:30 (dezesseis e trinta) horas, nos demais municípios. (Circ. 1.014–1–b)
 
@@ -138,9 +134,7 @@ SEÇÃO: Horário de Funcionamento – 8
 
 1 – É facultada à sociedade de arrendamento mercantil a adoção do horário comercial da localidade em que esteja situada ou dos seguintes horários de atendimento ao público: (Circ. 1.014–1; Circ. 1.018–2)
 
-a) início nunca antes de 10:00 (dez) e encerramento no máximo às 16:30
-
-e no município de Osasco (SP); (Circ. 1.014–1–a)
+a) início nunca antes de 10:00 (dez) e encerramento no máximo às 16:30 (dezesseis e trinta) horas, nos municípios das capitais de estados e territórios, no Distrito Federal e no município de Osasco (SP); (Circ. 1.014–1–a)
 
 b) início às 11:30 (onze e trinta) e encerramento à 16:30 (dezesseis e trinta) horas, nos demais municípios. (Circ. n. 1.014–1–b)
 
@@ -164,9 +158,7 @@ SEÇÃO: Horário de Funcionamento – 6
 
 1 – A sociedade de crédito imobiliário deve observar os seguintes horários de atendimento ao público: (Circ. 1.014–1; Circ. 1.018–1)
 
-a) início nunca antes das 10:00 (dez) e encerramento no máximo às 16:30
-
-e no município de Osasco (SP); (Circ. 1.014–1–a)
+a) início nunca antes das 10:00 (dez) e encerramento no máximo às 16:30 (dezesseis e trinta) horas, nos municípios das capitais de estados e territórios, no Distrito Federal e no município de Osasco (SP); (Circ. 1.014–1–a)
 
 b) início às 11:30 (onze e trinta) e encerramento às 16:30 (dezesseis e trinta) horas, nos demais municípios. (Circ. 1.014–1–b)
 

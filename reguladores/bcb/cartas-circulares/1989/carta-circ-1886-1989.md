@@ -80,7 +80,11 @@ C – CONTAS DE COMPENSAÇÃO ATIVAS
 
 D – CREDORES DIVERSOS – PAÍS
 
+Reforma Monetária – Medida Provisória nº 32
+
 C – DEVEDORES DIVERSOS – PAÍS
+
+Reforma Monetária – Medida Provisória nº 32
 
 6 – Eliminação, após os procedimentos previstos nos itens anteriores, das unidades e centavos de cruzados em CREDORES DIVERSOS – PAÍS ou em DEVEDORES DIVERSOS – PAÍS, conforme o caso:
 
@@ -116,6 +120,8 @@ b. Transferência para conta de receita, no caso do saldo remanescente ser infer
 
 D – CREDORES DIVERSOS – PAÍS
 
+Reforma Monetária – Medida Provisória nº 32
+
 C – GANHOS DE CAPITAL
 
 Saldos em DEVEDORES DIVERSOS – PAÍS
@@ -125,6 +131,8 @@ C. transferência para conta de despesas qualquer que seja o valor:
 D – PERDAS DE CAPITAL
 
 C – DEVEDORES DIVERSOS – PAÍS
+
+Reforma Monetária – Medida Provisória nº 32
 
 Eliminação das unidades e centavos de cruzados nas contas de resultados:
 

@@ -36,17 +36,17 @@ Processo nº 02006.00944/89-21 Autuado: Ferroeste Ind. do Espírito Santo S/A De
 
 Processo nº 02009.003280/90-47 Autuado: Fiesa-Ferroeste Ind. do Espírito Santo S/A Decisão: Improvimento do recurso
 
-Processo nº 02009.006542/90-06 Autuado: Fiesa-Ferroeste Ind. do Espírito Santo S/A
+Processo nº 02009.006542/90-06 Autuado: Fiesa-Ferroeste Ind. do Espírito Santo S/A Decisão: Improvimento do recurso
 
-Processo nº 02015.005376/91-32 Autuado: Companhia Siderúrgica Pitangui
+Processo nº 02015.005376/91-32 Autuado: Companhia Siderúrgica Pitangui Decisão: Improvimento do recurso
 
 Processo nº 02015.031646/91-42
 
-Autuado: Companhia Brasileira Carbureto de Cálcio
+Autuado: Companhia Brasileira Carbureto de Cálcio Decisão: Improvimento do recurso
 
-Processo nº 02106.000008/92-41 Autuado: C.B.F Indústria de Gusa Ltda.
+Processo nº 02106.000008/92-41 Autuado: C.B.F Indústria de Gusa Ltda. Decisão: Improvimento do recurso
 
-Processo nº 02014.003831/93-18 Autuado: Companhia Siderúrgica Pitangui
+Processo nº 02014.003831/93-18 Autuado: Companhia Siderúrgica Pitangui Decisão: Improvimento do recurso
 
 Processo nº 02015.027977/93-68 Autuado: Metalsider Ltda. Decisão: Improvimento do recurso
 
@@ -70,11 +70,11 @@ Processo nº 02009.004421/95-17 Autuado: Jones Natanael Alves Decisão: provimen
 
 Processo nº 02023.002974/95-84
 
-Autuado: Engenho A M Ltda
+Autuado: Engenho A M Ltda Decisão: Improvimento do recurso
 
-Processo nº 02010.004114/95-33 Autuado: Siderúrgica Ferroeste Industrial Ltda
+Processo nº 02010.004114/95-33 Autuado: Siderúrgica Ferroeste Industrial Ltda Decisão: Improvimento do recurso
 
-Processo nº 02009.003595/95-62 Autuado: Jariston de Oliveira
+Processo nº 02009.003595/95-62 Autuado: Jariston de Oliveira Decisão: Improvimento do recurso
 
 Processo nº 02010.003645/95-54 Autuado: Ferroeste Industrial Ltda. Decisão: Improvimento do recurso
 
@@ -94,7 +94,7 @@ Processo nº 02009.004248/96-65 Autuado: Edmilson de Oliveira Matos Decisão: Im
 
 Processo nº 02009.000864/96-47 Autuado: Cical Carvão Ltda. Decisão: Improvimento do recurso
 
-Processo nº 02009.001611/96-27 Autuado: Gilmar Antônio Martins
+Processo nº 02009.001611/96-27 Autuado: Gilmar Antônio Martins Decisão: Improvimento do recurso
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

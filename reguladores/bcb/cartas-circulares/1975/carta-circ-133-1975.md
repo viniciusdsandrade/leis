@@ -46,9 +46,13 @@ Ativo de Compensação. Para registrar, em contrapartida com “ RESPONSABILIDAD
 
 04.1 — Investimento
 
+“TÍTULOS DE RAZÃO” — Definições
+
 RESPONSABILIDADES POR GARANTIAS RECEBIDAS — PROAGRO 9.20.55.00.8
 
 Passivo de Compensação. Para registrar, em contrapartida com “CRÉDITO AMPARADO PELO PROAGRO”, pelos valores dos respectivos créditos abertos, os financiamentos amparados pelo Programa de Garantia da Atividade Agropecuária — PROAGRO.
+
+“TÍTULOS DE RAZÃO” — Definições
 
 BANCO CENTRAL — RECEITAS PROAGRO
 

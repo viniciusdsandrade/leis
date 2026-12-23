@@ -48,11 +48,19 @@ Documentos .....................................................................
 
 8 – Demonstrativo das Aplicações Prioritárias ....................................................................................................................................
 
+Bancos Comerciais – 16
+
+Recolhimentos Compulsórios – 14
+
 Aplicações em Títulos Públicos Federais com Recursos do Compulsório – 4
 
 Item alterado
 
 1 – Para manutenção do nível regulamentar de recolhimento compulsório em títulos públicos federais, o banco comercial deve aplicar exclusivamente em financiamentos de capital de giro de pequenas e medis empresas industriais, comerciais e de prestação de serviços, importância equivalente, no mínimo, a 12% (doze por cento) do total de seus depósitos sujeitos a recolhimento compulsório, apurados de acordo com os critérios descritos em 16-9-3.
+
+Bancos Comerciais – 16
+
+Recolhimentos Compulsórios – 14
 
 Mapas de Apuração – 7
 

@@ -32,9 +32,7 @@ I — empresas que faturaram, no ano civil anterior ao da apresentação da prop
 
 II – instituições financeiras.
 
-CRÉDITO INDUSTRIAL E PROGRAMAS ESPECIAIS – 28 Programa de Desenvolvimento Agroindustrial (PRODAGRI) – 6 Finalidade dos Créditos – 5
-
-2 – Os financiamentos com recursos do programa darão cobertura aos investimentos relacionados com a execução da planta industrial incluída no projeto, tais como:
+CRÉDITO INDUSTRIAL E PROGRAMAS ESPECIAIS – 28 Programa de Desenvolvimento Agroindustrial (PRODAGRI) – 6 Finalidade dos Créditos – 5 Item alterado 2 – Os financiamentos com recursos do programa darão cobertura aos investimentos relacionados com a execução da planta industrial incluída no projeto, tais como:
 
 a) construção civil;
 
@@ -56,13 +54,9 @@ i) despesas de treinamento de pessoal que, em nível técnico, deverá vincular-
 
 j) veículos de carga, novos e de fabricação nacional, quando integrantes do projeto global; 1) custo de elaboração do projeto;
 
-m) outros, que o agente financeiro considerar indispensáveis. Item incluído 5 — O capital de giro, ainda que relativo a projeto já financiado com recursos do PRODAGRI, não poderá ser objeto de financiamento em caráter isolado. CRÉDITO INDUSTRIAL E PROGRAMAS ESPECIAIS — 28 Programa de Desenvolvimento Agroindustrial (PRODAGRI) — 6 Dotações — 6
+m) outros, que o agente financeiro considerar indispensáveis. Item incluído 5 — O capital de giro, ainda que relativo a projeto já financiado com recursos do PRODAGRI, não poderá ser objeto de financiamento em caráter isolado. CRÉDITO INDUSTRIAL E PROGRAMAS ESPECIAIS — 28 Programa de Desenvolvimento Agroindustrial (PRODAGRI) — 6 Dotações — 6 Item alterado 1 — Em função da disponibilidade de recursos e respeitadas as disposições legais e regulamentares aplicáveis à atuação de cada tipo de agente financeiro, as dotações serão estabelecidas pelo Banco Central observados os critérios indicados nesta seção.
 
-1 — Em função da disponibilidade de recursos e respeitadas as disposições legais e regulamentares aplicáveis à atuação de cada tipo de agente financeiro, as dotações serão estabelecidas pelo Banco Central observados os critérios indicados nesta seção.
-
-CRÉDITO INDUSTRIAL E PROGRAMAS ESPECIAIS — 28 Programa de Desenvolvimento Agroindustrial (PRODAGRI) — 6 Limite dos Financiamentos — 8
-
-4 — Para cálculo do limite do financiamento, os valores dos tens financiáveis serão previamente convertidos em unidades equivalentes de ORTNs, considerado o valor unitário destas no mês de ingresso do projeto no agente financeiro, desprezadas as frações no resultado obtido. CRÉDITO INDUSTRIAL E PROGRAMAS ESPECIAIS — 28 Programa de Desenvolvimento Agroindustrial (PRODAGRI) — 6 Empréstimos — Encargos Financeiros — 12 Itens alterados 2 — Sobre os financiamentos de que trata o inciso 1 da alínea ―b‖ do item anterior, incidirá também correção monetária, a taxa reajustável anualmente e determinada pelos percentuais a seguir indicados:
+CRÉDITO INDUSTRIAL E PROGRAMAS ESPECIAIS — 28 Programa de Desenvolvimento Agroindustrial (PRODAGRI) — 6 Limite dos Financiamentos — 8 Item alterado 4 — Para cálculo do limite do financiamento, os valores dos tens financiáveis serão previamente convertidos em unidades equivalentes de ORTNs, considerado o valor unitário destas no mês de ingresso do projeto no agente financeiro, desprezadas as frações no resultado obtido. CRÉDITO INDUSTRIAL E PROGRAMAS ESPECIAIS — 28 Programa de Desenvolvimento Agroindustrial (PRODAGRI) — 6 Empréstimos — Encargos Financeiros — 12 Itens alterados 2 — Sobre os financiamentos de que trata o inciso 1 da alínea ―b‖ do item anterior, incidirá também correção monetária, a taxa reajustável anualmente e determinada pelos percentuais a seguir indicados:
 
 a) até 60% (sessenta por cento) do índice de variação do valor unitário das Obrigações Reajustáveis do Tesouro Nacional, no período anual de dezembro a dezembro imediatamente anterior, limitado ao teto de 40% (quarenta por cento) ao ano, no caso de projeto localizado na área de atuação da SUDAM e SUDENE;
 
@@ -72,9 +66,7 @@ a) capitalização integral, para pagamento junto como principal e nas mesmas co
 
 b) exigência de 5 (cinco) pontos percentuais, capitalizando-se o restante na forma da alínea anterior, após o período de carência. Itens incluídos 5 — A opção pela capitalização ou não dos encargos financeiros deverá ser exercida previamente à assinatura do instrumento de crédito e terá caráter irrevogável, ressalvada a hipótese prevista no item seguinte. 6 — A opção pela capitalização poderá ser revista no curso da operação, a critério
 
-do mutuário ou quando ficar comprovada a disponibilidade de recursos às épocas estabelecidas, entendido que, nesse caso, não mais poderá retornar à condição anterior. 7 — Para efeito de capitalização do imposto sobre operações de crédito aplicar-se- ão os procedimentos indicados na alínea ―a‖ do item 4, observada ainda as instruções dos itens 5 e 6.
-
-8 — Em caso de mora, a taxa de juros pactuada será elevada de 1% (um por cento) ao ano, incidente sobre o saldo devedor do empréstimo durante o período de inadimplemento. Item excluído 5 — O Imposto sobre Operações de Crédito também será integralmente capitalizado, para pagamento junto com o principal e nas mesmas condições deste. CRÉDITO INDUSTRIAL E PROGRAMAS ESPECIAIS – 28 Programa de Desenvolvimento Agroindustrial (PRODAGRI) – 6 Empréstimos – Reembolso – 14 Item alterado 2 – Tratando-se de financiamento sujeito à capitalização dos encargos financeiros e do imposto sobre operações de crédito, o valor de cada prestação será representado pelo resultado obtido com a divisão do saldo devedor, às datas dos vencimentos parciais, pelo número de prestações a pagar. Itens incluídos 3 — Ressalvados os casos de que trata o item anterior, os esquemas de reembolso devem obedecer aos seguintes critérios:
+do mutuário ou quando ficar comprovada a disponibilidade de recursos às épocas estabelecidas, entendido que, nesse caso, não mais poderá retornar à condição anterior. 7 — Para efeito de capitalização do imposto sobre operações de crédito aplicar-se- ão os procedimentos indicados na alínea ―a‖ do item 4, observada ainda as instruções dos itens 5 e 6. Item alterado 8 — Em caso de mora, a taxa de juros pactuada será elevada de 1% (um por cento) ao ano, incidente sobre o saldo devedor do empréstimo durante o período de inadimplemento. Item excluído 5 — O Imposto sobre Operações de Crédito também será integralmente capitalizado, para pagamento junto com o principal e nas mesmas condições deste. CRÉDITO INDUSTRIAL E PROGRAMAS ESPECIAIS – 28 Programa de Desenvolvimento Agroindustrial (PRODAGRI) – 6 Empréstimos – Reembolso – 14 Item alterado 2 – Tratando-se de financiamento sujeito à capitalização dos encargos financeiros e do imposto sobre operações de crédito, o valor de cada prestação será representado pelo resultado obtido com a divisão do saldo devedor, às datas dos vencimentos parciais, pelo número de prestações a pagar. Itens incluídos 3 — Ressalvados os casos de que trata o item anterior, os esquemas de reembolso devem obedecer aos seguintes critérios:
 
 a) em função das estimativas de receita nos primeiros anos de funcionamento do projeto financiado, admitir-se-á o estabelecimento de prestações crescentes, observada a efetiva capacidade de pagamento do projeto;
 
@@ -82,7 +74,7 @@ b) as prestações serão ajustadas em percentuais do crédito aberto;
 
 c) os percentuais estipulados serão aplicados ao principal da dívida, apurado após a utilização da última parcela do crédito;
 
-d) os valores em cruzeiros assim encontrados deverão ser expressos em números redondos, feitos os ajustes necessários na primeira prestação. 4 — Os cronogramas de reembolso, em cruzeiros, ajustados na forma do item anterior serão encaminhados ao Banco Central tão logo efetivada a liberação da última parcela do crédito.
+d) os valores em cruzeiros assim encontrados deverão ser expressos em números redondos, feitos os ajustes necessários na primeira prestação. 4 — Os cronogramas de reembolso, em cruzeiros, ajustados na forma do item anterior serão encaminhados ao Banco Central tão logo efetivada a liberação da última parcela do crédito. Item alterado
 
 5 — O agente financeiro poderá admitir prorrogação de vencimento de prestações ajustadas, sob comunicação ao Banco Central, observado o seguinte:
 
@@ -124,9 +116,7 @@ a) durante o período de carência serão debitados nas contas de refinanciament
 
 b) após o período da carência, serão debitados e exigível 1 (um) ponto percentual ao final de cada semestre civil, no vencimento e na liquidação daquelas contas. 3 — Durante o período de carência das operações sujeitas à capitalização dos encargos financeiros e do imposto sobre operações de crédito, o Banco Central, a título de remuneração do agente financeiro, creditará ao final de cada semestre civil na conta ―RESERVAS BANCÁRIAS‖, importância correspondente a 4% (quatro por cento) ao ano sobre os saldos devedores das respectivas contas de refinanciamento. 4 – As quantias relativas aos encargos financeiros não capitalizados, devidos pelo agente financeiro, serão debitadas automaticamente na conta ―RESERVAS BANCÁRIAS‖, nas datas de sua exigibilidade. 5 – As despesas que o Banco Central efetuar para segurança, regularidade e realização de seus direitos creditórios serão debitadas às contas de refinanciamento e exigíveis ao final do semestre em que ocorridas, no vencimento e na liquidação da dívida, facultando-se,
 
-entretanto, ao agente financeiro proceder ao ressarcimento das despesas em época anterior à do pagamento dos encargos financeiros. CRÉDITO INDUSTRIAL E PROGRAMAS ESPECIAIS — 28 Programa de Desenvolvimento Agroindustrial (PRODAGRI) — 6 Refinanciamentos — Reembolso — 20
-
-5 — Na falta de carta-autorização para os débitos de que trata o tem anterior, o Banco Central poderá considerar o agente financeiro em mora, sujeitando-o ao pagamento dos seguintes encargos sobre os valores pendentes, durante o período de mora:
+entretanto, ao agente financeiro proceder ao ressarcimento das despesas em época anterior à do pagamento dos encargos financeiros. CRÉDITO INDUSTRIAL E PROGRAMAS ESPECIAIS — 28 Programa de Desenvolvimento Agroindustrial (PRODAGRI) — 6 Refinanciamentos — Reembolso — 20 Item alterado 5 — Na falta de carta-autorização para os débitos de que trata o tem anterior, o Banco Central poderá considerar o agente financeiro em mora, sujeitando-o ao pagamento dos seguintes encargos sobre os valores pendentes, durante o período de mora:
 
 a) juros de 6% (seis por cento) ao ano;
 
@@ -136,7 +126,7 @@ a) juros de 6% (seis por cento) ao ano;
 
 b) correção monetária plena, calculada em função da variação do valor unitário das Obrigações Reajustáveis do Tesouro Nacional no período anual de dezembro a dezembro imediatamente anterior ao evento. 7 — Os encargos previstos no item anterior incidirão sobre as quantias a serem devolvidas, desde a época de suas liberações, efetuando-se a compensação daqueles normalmente devidos pelo agente financeiro. CRÉDITO INDUSTRIAL E PROGRAMAS ESPECIAIS — 28 Programa de Desenvolvimento Agroindustrial (PRODAGRI) — 6 Documento alterado Documento n° 4 SÚMULA DA OPERAÇÃO
 
-3 — O PROJETO ...........................................................................................................................................................
+Item alterado 3 — O PROJETO ...........................................................................................................................................................
 
 e) Investimentos: Programado Financiável (1) DISCRIMINAÇÃO Em Cr$ mil Em ORTN Em Cr$ mil Em ORTN
 

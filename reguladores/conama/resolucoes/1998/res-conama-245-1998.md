@@ -36,13 +36,13 @@ Processo nº 02009.400267/94-75 Autuado: CBF - Indústria de Gusa S/A Decisão: 
 
 Processo nº 02009.400493/94-74 Autuado: CBF - Indústria de Gusa S/A Decisão: Improvimento do recurso
 
-Processo nº 02009.400278/94-91 Autuado: CBF - Indústria de Gusa S/A
+Processo nº 02009.400278/94-91 Autuado: CBF - Indústria de Gusa S/A Decisão: Improvimento do recurso
 
-Processo nº 02009.400491/94 - 49 Autuado: CBF - Indústria de Gusa S/A
+Processo nº 02009.400491/94 - 49 Autuado: CBF - Indústria de Gusa S/A Decisão: Improvimento do recurso
 
-Processo nº 02009. 001601/95-92 Autuado: Nilton Schacffer
+Processo nº 02009. 001601/95-92 Autuado: Nilton Schacffer Decisão: Improvimento do recurso
 
-Processo nº 02009.003108/95-80 Autuado: Danilo Perin
+Processo nº 02009.003108/95-80 Autuado: Danilo Perin Decisão: Improvimento do recurso
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação revogadas as disposições em contrário.
 

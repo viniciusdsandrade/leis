@@ -24,12 +24,8 @@ b) modelos D-30E-16B, D-50A-C, D-50A-15C,. D-60A-6B, D-60E-6B, D-65A- 6B e D-65E
 
 Este texto não substitui o publicado no DOU e no Sisbacen. ATUALIZAÇÃO MCR N° 053 CRÉDITO RURAL Créditos de Investimento - 10 Documento alterado Documento n° 1 1 — COLHEITADEIRAS AUTOMOTRIZES ...........................................................................................................................................................
 
-c) indústrias que têm projetos aprovados pelo Conselho de Desenvolvimento Industrial (CDI), conforme Certificado de Registro de Fabricação apresentado ao Banco Central, com prazo de validade até 31.12.81:
-
-— SLC S.A. INDÚSTRIA E COMÉRCIO SLC 2200 2 — TRATORES DE ESTEIRA
+c) indústrias que têm projetos aprovados pelo Conselho de Desenvolvimento Industrial (CDI), conforme Certificado de Registro de Fabricação apresentado ao Banco Central, com prazo de validade até 31.12.81: INDÚSTRIA MODELO Inclusão — SLC S.A. INDÚSTRIA E COMÉRCIO SLC 2200 2 — TRATORES DE ESTEIRA
 
 ...........................................................................................................................................................
 
-c) indústrias que têm projetos aprovados pelo Conselho de Desenvolvimento Industrial (CDI), conforme Certificado de Registro de Fabricação apresentado ao Banco Central, com prazo de validade até 31.12.81:
-
-— KOMATSU BRASIL S.A. KOMATSU D-30E – 16B KOMATSU D-50A - C KOMATSU D-50A – 15 C KOMATSU D-60A – 6 B KOMATSU D–60 E – 6 B KOMATSU D-65A – 6 B KOMATSU D-65E – 6 B
+c) indústrias que têm projetos aprovados pelo Conselho de Desenvolvimento Industrial (CDI), conforme Certificado de Registro de Fabricação apresentado ao Banco Central, com prazo de validade até 31.12.81: INDÚSTRIA MODELO Inclusão — KOMATSU BRASIL S.A. KOMATSU D-30E – 16B KOMATSU D-50A - C KOMATSU D-50A – 15 C KOMATSU D-60A – 6 B KOMATSU D–60 E – 6 B KOMATSU D-65A – 6 B KOMATSU D-65E – 6 B

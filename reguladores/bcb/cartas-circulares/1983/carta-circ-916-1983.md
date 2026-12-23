@@ -40,6 +40,8 @@ SUBTÍTULOS: São de uso obrigatório para registro das operações da espécie 
 
 - No Passivo 07.1 Comissões de Agentes sobre Exportação 14.3 Comissões de Agentes sobre Importação 21.5 Cotas de Contribuição em Moedas de Convênio 28.4 Fretes e Prêmios de Seguro sobre Exportação 35.6 Operações Simbólicas 42.8 Depósitos sob a Circular n° 349 56.9 Diversos - Operações sob a Resolução n° 851 (\* 84.4 Outras
 
+TÍTULO: CONTAS GRÂFICAS EM MOEDAS ESTRANGEIRAS
+
 OBSERVAÇÕES: O subtítulo “Outras” somente poderá ser utilizado quando autorizado pelo Departamento de Câmbio do Banco Central
 
 TÍTULO: CONTRATOS DE CÂMBIO BAIXADOS N° CÓDIGO: 9.00.43.00.8 POSICIONAMENTO: PASSIVO DE COMPENSAÇÃO FUNÇÃO: Registrar os contratos de câmbio objeto de baixa na posição cambial. FUNCIONAMENTO: Creditada pelos contratos baixados na posição cambial; Debitada pela solução da pendência ou quando se verifique a impossibilidade de solucioná-la. Faz contrapartida com DEVEDORES POR CONTRATOS DE CÂMBIO BAIXADOS.
@@ -47,6 +49,8 @@ TÍTULO: CONTRATOS DE CÂMBIO BAIXADOS N° CÓDIGO: 9.00.43.00.8 POSICIONAMENTO:
 SUBTÍTULOS: São de uso obrigatório para registro das operações de câmbio e elaboração do Balancete Analítico da Carteira de Câmbio, mas não figurarão nos Balancetes e Balanços Gerais, os seguintes subtítulos: 14.9 Protestados 42.4 Sem Protesto
 
 OBSERVAÇÕES:
+
+TÍTULO: CONTAS GRÂFICAS EM MOEDAS ESTRANGEIRAS
 
 FUNCIONAMENTO: pra de câmbio de natureza simbólica;
 
@@ -67,6 +71,10 @@ Creditada em lançamento conjunto ao do registro, em contas patrimoniais, da liq
 89.2 Outras
 
 PLANO CONTÁBIL DOS BANCOS COMERCIAIS - COBAN
+
+Capítulo 2 - Elenco de Contas
+
+TÍTULO: CONTAS GRÂFICAS EM MOEDAS ESTRANGEIRAS
 
 SUBTÍTULOS: - No Passivo
 

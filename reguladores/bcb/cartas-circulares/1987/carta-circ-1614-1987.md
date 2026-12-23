@@ -62,6 +62,8 @@ g) na hipótese em que devida a devolução das quantias depositadas no Banco Ce
 
 TÍTULO: BANCOS DE DESENVOLVIMENTO – 13
 
+CAPÍTULO: Capital – 3
+
 SEÇÃO: Aumento de Capital – 3
 
 1 — Os aumentos de capital do banco de desenvolvimento dependem de prévia autorização do Banco Central e podem ser realizados: (Lei 4.595/64-art. 28; Res. 394-art. 7º)
@@ -96,6 +98,10 @@ e) por ocasião do resgate dos títulos, o Banco Central procederá a transferê
 
 TÍTULO: BANCOS DE DESENVOLVIMENTO – 13
 
+CAPÍTULO: Capital – 3
+
+SEÇÃO: Aumento de Capital – 3
+
 f) os títulos e/ou recursos referidos na alínea anterior são liberados mediante autorização da Unidade do Banco Central que houver solucionado o processo; (Res. 1.287-III-f)
 
 g) na hipótese em que devida a devolução das quantias depositadas no Banco Central em títulos, as importâncias correspondentes são liberadas diretamente aos subscritores com acréscimo de eventuais rendimentos. (Res. 1.287-III-g)
@@ -121,6 +127,10 @@ b) nos Departamentos Regionais do Banco Central; (Res. 469)
 c) em agências do Banco do Brasil S.A., no caso previsto no item 6. (Circ. 989)
 
 TÍTULO: BANCOS COMERCIAIS – 16
+
+CAPÍTULO: Capital – 3
+
+SEÇÃO: Aumento de Capital – 3
 
 1 — Os aumentos de capital do banco comercial dependem de prévia autorização do Banco Central e podem ser realizados: (Lei 4.595/64-art. 28)
 
@@ -153,6 +163,10 @@ d) no caso de substituição, o valor líquido dos títulos a serem vinculados d
 e) por ocasião do resgate dos títulos, o Banco Central procederá a transferência do valor correspondente para a conta de recolhimento, em espécie, da instituição; (Res. 1.287-III-e)
 
 TÍTULO: BANCOS COMERCIAIS – 16
+
+CAPÍTULO: Capital – 3
+
+SEÇÃO: Aumento de Capital – 3
 
 f) os títulos e/ou recursos referidos na alínea anterior são liberados mediante autorização da Unidade do Banco Central que houver solucionado o processo; (Res. 1.287-III-f)
 

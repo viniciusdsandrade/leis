@@ -32,9 +32,7 @@ Gabinete da Presidência da Assembléia Legislativa do Estado do Pará, 9 de abr
 
 Prof. Dr. JOÃO RENATO FRANCO Vice-Governador - Presidente
 
-Deputado ANTÔNIO TEIXEIRA 1º Secretário
-
-2º Secretário
+Deputado ANTÔNIO TEIXEIRA 1º Secretário Deputado LOURENÇO ALVES DE LEMOS 2º Secretário
 
 — Gabinete do Vice-Governador — — ALVARÁ DE QUITAÇÃO —
 
@@ -44,7 +42,7 @@ Gabinete da Presidência da Assembléia Legislativa do Estado do Pará, 9 de abr
 
 Prof. Dr. JOÃO RENATO FRANCO Vice Governador - Presidente Deputado ANTÔNIO TEIXEIRA — 1º Secretário —
 
-— 2º Secretário —
+Deputado LOURENÇO ALVES DE LEMOS — 2º Secretário —
 
 DOE N° 21.789, DE 22/05/1970.
 

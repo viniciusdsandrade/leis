@@ -29,7 +29,7 @@ II - Vegetação arbustiva de Restinga:
 
 a) Estágio primário Allamanda blanchetii, Anacardium occidentale, Andira legalis, Bauhinia acuruana, Bauhinia dubia, Boehmeria cylindrica, Byrsonima gardnerana, Byrsonima intermedia, Byrsonima verbascifolia, Canavalia brasiliensis, Centrosema brasilianum, Chamaecrista desvauxii, Chiococca alba, Coccoloba ramosissima, Commelina erecta, Commelina obliqua, Cordia rufescens, Cordia taguahyensis, Crotalaria pallida, Davilla cearensis, Eugenia excelsa, Evolvulus ovatus, Evolvulus pterocaulon, Fridericia platyphylla, Helicteres heptandra, Licania tomentosa, Manihot dichotoma, Manihot pseudoglaziovii, Manihot tristis, Manilkara cavalcantei\*, Manilkara triflora, Maytenus robusta, Mouriri pusa, Myrcia guianensis, Myrcia splendens, Ouratea fieldingiana, Passiflora capsularis, Passiflora kermesina, Passiflora mucronata, Plumbago scandens, Poincianella pyramidallis, Psittacanthus robustus, Solanum paludosum, Solanum rhytidoandrum, Struthanthus flexicaulis, Swartzia simplex, Tabernaemontana laeta, Tillandsia gardneri, Tillandsia mallemontii, Tocoyena sellowiana, Tournefortia rubicunda, Urvillea stipitata, Vriesea procera.
 
-última impressão: Quarta-feira, 28 de Dezembro de 2011, às 11:57:00 1/4
+Settings\97785458120\Desktop\novas\_resolucoes\_correlatadas\RES\_445\_correlacoes .doc última impressão: Quarta-feira, 28 de Dezembro de 2011, às 11:57:00 1/4
 
 b) Estágio inicial de regeneração Borreria verticillata, Calopogonium mucunoides, Canavalia brasiliensis, Cassytha filiformis, Cenchrus ciliaris, Chamaecrista hispidula, Croton blanchetianus, Dalechampia pernambucensis, Desmodium glabrum, Elephantopus hirtiflorus, Galactia striata, Hybanthus calceolaria, Indigofera microcarpa, Ipomoea asaralifolia, Ipomoea procumbens, Jatropha mollissima, Macroptilium atropurpureum, Merremia aegyptia, Pectis oligocephala, Polygala variabilis, Spigelia anthelmia, Stylosanthes scabra, Tephrosia cinerea, Tephrosia purpurea, Wedelia alagoensis.
 
@@ -45,7 +45,7 @@ b) Estágio inicial de regeneração Axonopus polydactylus, Calopogonium mucunoi
 
 c) Estágio médio de regeneração Andira fraxinifolia, Boehmeria cylindrica, Casearia sylvestris, Cassytha filiformis, Cecropia pachystachya, Centrosema pascuorum, Chamaecrista hispidula, Crotalaria pallida, Croton blanchetianus, Dalechampia pernambucensis, Jatropha mollissima, Licania tomentosa, Mimosa caesalpiniifolia, Myrcia splendens, Passiflora cincinnata, Passiflora foetida, Passiflora kermesina, Senna obtusifolia, Senna splendida, Solanum paludosum, Spigelia anthelmia, Stigmaphyllon paralias, Tabernaemontana laeta, Tillandsia gardneri, Tillandsia mallemontii, Tournefortia candidula, Urvillea stipitata, Vriesea procera, Ximenia americana.
 
-última impressão: Quarta-feira, 28 de Dezembro de 2011, às 11:57:00 2/4
+Settings\97785458120\Desktop\novas\_resolucoes\_correlatadas\RES\_445\_correlacoes .doc última impressão: Quarta-feira, 28 de Dezembro de 2011, às 11:57:00 2/4
 
 d) Estágio avançado de regeneração Adenocalymma subsessilifolium, Amphilophium crucigerum, Anacardium occidentale, Andira fraxinifolia, Anemopaegma ataidei, Casearia sylvestris, Cecropia pachystachya, Cissus verticillata, Coccoloba ramosissima, Crotalaria pallida, Dioscorea ovata, Eugenia excelsa, Ficus gomelleira, Hippocratea volubilis, Ladenbergia hexandra, Licania tomentosa, Maclura tinctoria, Manilkara salzmannii, Myrcia multiflora, Passiflora cincinnata, Passiflora foetida, Passiflora kermesina, Phoradendron affine, Phoradendron bathyoryctum, Phoradendron quadrangulare, Pleonotoma jasminifolia, Poincianella pyramidallis, Psittacanthus robustus, Stigmaphyllon paralias, Struthanthus flexicaulis, Swartzia simplex, Tillandsia gardneri, Tillandsia mallemontii, Tournefortia andidula, Urvillea stipitata, Vriesea procera, Ximenia americana.
 
@@ -59,7 +59,7 @@ c) Estágio médio de regeneração Abrus precatorius, Amasonia campestris, Andi
 
 d) Estágio avançado de regeneração Abrus precatorius, Amasonia campestris, Amphilophium crucigerum, Anadenanthera
 
-última impressão: Quarta-feira, 28 de Dezembro de 2011, às 11:57:00 3/4
+Settings\97785458120\Desktop\novas\_resolucoes\_correlatadas\RES\_445\_correlacoes .doc última impressão: Quarta-feira, 28 de Dezembro de 2011, às 11:57:00 3/4
 
 colubrina, Andira fraxinifolia, Andira surinamensis, Anemopaegma ataidei, Brosimum gaudichaudii, Byrsonima gardnerana, Byrsonima intermedia, Byrsonima verbascifolia, Casearia javitensis, Casearia sylvestris, Cissus sulcicaulis, Cissus verticillata, Combretum glaucocarpum, Combretum laxum, Copaifera luetzelburgii, Davilla cearensis, Dioscorea ovata, Diplopterys lutea, Diplopterys pubipetala, Doliocarpus major, Eugenia punicifolia, Eugenia stictopetala, Guettarda platypoda, Hippocratea volubilis, Hymenaea courbaril, Jacaranda jasminoides, Libidibia ferrea, Maclura tinctoria, Metrodorea nigra, Mouriri pusa, Ocotea elegans, Ouratea cearensis, Ouratea fieldingiana, Passiflora cincinnata, Passiflora foetida, Passiflora kermesina, Peltogyne confertiflora, Phoradendron affine, Phoradendron bathyoryctum, Phoradendron quadrangulare, Piptadenia obliqua, Piptadenia stipulacea, Piptadenia viridiflora, Poincianella pyramidalis, Salacia elliptica, Solanum crinitum, Solanum depauperatum, Sterculia striata, Strychnos parvifolia, Tabebuia aurea, Taccarum peregrinum\*, Talisia esculenta, Tillandsia gardneri, Tillandsia mallemontii, Tournefortia rubicunda, Triplaris gardneriana, Ziziphus joazeiro.
 
@@ -71,4 +71,4 @@ FRANCISCO GAETANI Presidente do Conselho, Interino
 
 Este texto não substitui o publicado no DOU de 03/01/2012
 
-última impressão: Quarta-feira, 28 de Dezembro de 2011, às 11:57:00 4/4
+Settings\97785458120\Desktop\novas\_resolucoes\_correlatadas\RES\_445\_correlacoes .doc última impressão: Quarta-feira, 28 de Dezembro de 2011, às 11:57:00 4/4

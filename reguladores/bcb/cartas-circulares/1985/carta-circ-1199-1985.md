@@ -62,6 +62,10 @@ b) populares.
 
 TÍTULO: CAIXAS ECONÔMICAS - 11
 
+CAPÍTULO: Operações Ativas e Passivas - 9
+
+SEÇÃO: Depósitos à Vista - 12
+
 formalização, pelos depositantes, de "declaração de solidariedade".
 
 12 - Os depósitos são efetuados em dinheiro, cheques ou Letras do Tesouro Nacional (estas a partir do dia útil anterior ao seu vencimento), mediante o preenchimento de formulário próprio, pelo depositante. 13 - As caixas econômicas devem reservar, nos seus formulários para depósitos em cheques, espaço para indicação do nome do estabelecimento sacado e respectiva agência (ou do respectivo número de código junto ao Serviço de Compensação de Cheques e Outros Papéis) e do número e valor de cada cheque.
@@ -73,6 +77,10 @@ a) manutenção de contas de depósitos obrigatórios ou à ordem do poder judic
 b) fornecimento de talonário de cheques ou cheques avulsos para movimentação de contas de depósitos decorrentes de convênios de prestação de serviços de pagamentos e recebimentos de salários e benefícios pactuados com entidades públicas e privadas, facultada a cobrança de encargos da empresa conveniente.
 
 TÍTULO: CAIXAS ECONÔMICAS - 11
+
+CAPÍTULO: Operações Ativas e Passivas - 9
+
+SEÇÃO: Depósitos à Vista - 12
 
 15 - A cobrança de tarifa pela manutenção de contas inativas de depósitos à vista só pode ocorrer mediante expressa concordância do depositante, pactuando-se, na oportunidade, o período que caracterizará a inatividade, o saldo mínimo que, mantido inativo, determinará a cobrança, a base de cálculo da tarifa e o percentual que sobre o mesmo incidirá. (\*) 16 - As caixas econômicas e respectivos administradores ficam sujeitos a processo administrativo, instaurado pelo Banco Central, quando da admissão de operações "casadas" de empréstimos/depósitos que sejam identificáveis como tendo por objetivo:
 
@@ -104,6 +112,10 @@ Carta-Circular n° 1199, de 23.02.84 – At. MNI n° 728.
 
 TÍTULO: CAIXAS ECONÔMICAS - 11
 
+CAPÍTULO: Operações Ativas e Passivas - 9
+
+SEÇÃO: Depósitos à Vista - 12
+
 20 - É vedada a abertura de conta de depósito livremente movimentável por meio de cheque com o nome abreviado do depositante, salvo se titulada por firma individual devidamente registrada no órgão competente.
 
 21 - Obedecida a conveniência da instituição, a ficha-proposta pode ser utilizada como cartão de autógrafos.
@@ -115,6 +127,10 @@ TÍTULO: CAIXAS ECONÔMICAS - 11
 Carta-Circular n° 1199, de 23.02.84 – At. MNI n° 728.
 
 TÍTULO: CAIXAS ECONÔMICAS - 11
+
+CAPÍTULO: Operações Ativas e Passivas - 9
+
+SEÇÃO: Depósitos à Vista - 12
 
 1 - Os depósitos á vista são a principal fonte de recursos necessários à consecução dos objetivos do banco comercial.
 
@@ -142,6 +158,10 @@ b) fornecimento de talonário de cheques ou cheques avulsos para movimentação 
 
 TÍTULO: CAIXAS ECONÔMICAS - 11
 
+CAPÍTULO: Operações Ativas e Passivas - 9
+
+SEÇÃO: Depósitos à Vista - 12
+
 13 - O banco comercial deve reservar, nos seus formulários para depósitos em cheques, espaço para indicação do nome do estabelecimento sacado e respectiva agência (ou do respectivo número de código junto ao Serviço de Compensação de Cheques e Outros Papéis) e do número e valor de cada cheque. 14 - f indisponível a provisão de fundos decorrente de depósitos efetuados com cheques de emissão do próprio correntista, antes de os referidos cheques serem liquidados pelo Serviço de Compensação de Cheques e Outros Papéis, ou cobrados diretamente dos sacados.
 
 15 - A indisponibilidade de que trata o item anterior aplica-se igualmente aos cheques de emissão de pessoas ou firmas diretamente ligadas ao correntista, investidas de, poderes para a movimentação da conta.
@@ -151,6 +171,10 @@ TÍTULO: CAIXAS ECONÔMICAS - 11
 17 - A contabilização de depósito efetuado com cheques, como tendo sido feito em dinheiro, caracteriza-se como fraude de escrita, sujeitando o infrator às penalidades previstas em lei.
 
 TÍTULO: BANCOS COMERCIAIS - 16
+
+CAPÍTULO: Operações Ativas e Passivas - 9
+
+SEÇÃO: Depósitos à Vista - 12
 
 18 - Sujeita o banco comercial e respectivos administradores, a processo administrativo instaurado pelo Banco Central, a admissão de operações "casadas" de empréstimos/depósitos que sejam identificáveis como tendo por objetivo:
 
@@ -184,6 +208,10 @@ i) advertência ao cliente de que deverá comunicar ao banco qualquer mudança d
 
 TÍTULO: BANCOS COMERCIAIS - 16
 
+CAPÍTULO: Operações Ativas e Passivas - 9
+
+SEÇÃO: Depósitos à Vista - 12
+
 registrada no órgão competente.
 
 23 - Obedecida a conveniência do banco, a ficha-proposta pode ser utilizada como cartão de autógrafos.
@@ -201,6 +229,10 @@ d) m conta encerrada;
 Carta-Circular n° 1194, de 07.03.85 – At. MNI n° 840.
 
 TÍTULO: BANCOS COMERCIAIS - 16
+
+CAPÍTULO: Operações Ativas e Passivas - 9
+
+SEÇÃO: Depósitos à Vista - 12
 
 1 - As cooperativas de crédito podem receber exclusivamente depósitos de:
 
@@ -235,6 +267,10 @@ c) tenham formalizado declaração de solidariedade, no caso de contas conjuntas
 10 - Os saldos de depósitos sem limite, não movimentados ou reclamados pelos depositantes no prazo de 25 (vinte e cinco) anos, devem ser recolhidos ao Tesouro Nacional.
 
 TÍTULO: BANCOS COMERCIAIS - 16
+
+CAPÍTULO: Operações Ativas e Passivas - 9
+
+SEÇÃO: Depósitos à Vista - 12
 
 11 - Os depósitos populares são imprescritíveis.
 

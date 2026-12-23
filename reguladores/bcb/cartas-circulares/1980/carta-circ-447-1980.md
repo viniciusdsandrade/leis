@@ -38,9 +38,9 @@ CARNAÚBA (CERA)................. 15 kg 1979/80 615,00 AL, BA, CE, MA, PB, PE, P
 
 CASTANHA DE CAJU COM 1 kg 1979/80 6,00 AL, BA, CE, MA, PB, PE, PI, RN, SE – – CASCA.........................................
 
-CASTANHA DO BRASIL.......... 1 hl 1979/80 357,75 AC, AM, AP, PA, RO, RR 1979/80 357,75 MT CENTEIO..................................... 60 kg – – 1979/80 199,20 DF, ES, GO, MG, MS, MT, PR, RJ, RS,
+CASTANHA DO BRASIL.......... 1 hl 1979/80 357,75 AC, AM, AP, PA, RO, RR 1979/80 357,75 MT CENTEIO..................................... 60 kg – – 1979/80 199,20 DF, ES, GO, MG, MS, MT, PR, RJ, RS, SC, SP
 
-CEVADA CERVEJEIRA............ 60 kg – – 1979/80 243,00 DF, ES, GO, MG, MS, MT, PR, RJ, RS,
+CEVADA CERVEJEIRA............ 60 kg – – 1979/80 243,00 DF, ES, GO, MG, MS, MT, PR, RJ, RS, SC, SP
 
 FEIJÃO ANÃO (―BRANCO‖, ―CORES‖, ―RAJADO‖ e DF, ES, GO, MG, MS, MT, PR, RJ, RS, ―PRETO‖)..................................... 60 kg 1979/80 900,00 BA (2), RO 1979/80 900,00 SC, SP
 
@@ -94,9 +94,9 @@ SEMENTE DE SOJA................... 1 kg – – 1979/80 10,00 DF, GO, MG, MS, MT
 
 SISAL........................................... 1 kg 1979/80 9,00 AL, BA, CE, PB, PE, RN, SE – –
 
-SOJA............................................. 60 kg 1979/80 440,40 AL, BA, CE, MA, PB, PE, PI, RN, SE 1979/80 440,40 DF, ES, GO, MG, MS, MT, PR, RJ, RS,
+SOJA............................................. 60 kg 1979/80 440,40 AL, BA, CE, MA, PB, PE, PI, RN, SE 1979/80 440,40 DF, ES, GO, MG, MS, MT, PR, RJ, RS, SC, SP
 
-SORGO........................................ 60 kg 1979/80 157,80 BA (2) 1979/80 157,80 DF, ES, GO, MG, MS, MT, PR, RJ, RS,
+SORGO........................................ 60 kg 1979/80 157,80 BA (2) 1979/80 157,80 DF, ES, GO, MG, MS, MT, PR, RJ, RS, SC, SP
 
 UVA............................................. 1 kg – – 1979 1,90 MG, PR, SC, SP
 

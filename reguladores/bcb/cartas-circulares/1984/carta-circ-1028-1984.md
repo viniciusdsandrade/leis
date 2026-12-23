@@ -123,6 +123,8 @@ TÍTULO: BANCOS DE INVESTIMENTO – 18
 
 CAPÍTULO: Normas Operacionais - 7
 
+SEÇÃO: Disposições Preliminares - 1
+
 V – distribuição, intermediação ou colocação no mercado de títulos e valores mobiliários;
 
 VI - custódia e recebimento de rendimentos de títulos e valores mobiliários;
@@ -136,6 +138,8 @@ Carta-Circular nº 1014, de 23.04.84 – At. MNI nº 733
 TÍTULO: BANCOS DE INVESTIMENTO – 18
 
 CAPÍTULO: Normas Operacionais - 7
+
+SEÇÃO: Disposições Preliminares - 1
 
 n = número de vezes em que o subperíodo de capitalização (mensal, trimestral, semestral, etc.) está contido em um ano, ou seja, n=12 (doze) dividido pelo número de meses compreendidos no subperiodo; i = taxa anual contratada, expressa em percentagem; ie = taxa equivalente à taxa anual contratada, a ser aplicada na capitalização no subperíodo considerado, expressa em forma percentual. 5 - Para efeito de simplificação do cálculo dos juros com o uso de tabelas financeiras admite-se a aplicação da taxa equivalente mais aproximada imediatamente inferior aquela calculada pelo critério mencionado no item anterior, que pode ser arredondada ao milésimo.. 6 - A incidência de juros é sempre sobre o valor do capital corrigido monetariamente, segundo os critérios estabelecidos. 7 - O disposto nos itens 2 e 3 não se, aplica aos casos de captação e repasses de financiamentos regulados por normas específicas. 8 – No exame dos programas e projetos, o banco de investimento deve verificar objetivamente a adequação da relação entre recursos próprios e recursos de terceiros das empresas participantes do empreendimento a ser financiado. 9 - É vedado ao banco de investimento acolher aplicação das entidades definidas no art. 2° do Decreto n. 84.129 de 29.10.79 quer em títulos públicos ou privados, quer em depósitos a prazo fixo, visto que essas entidades somente podem efetuar aplicações de suas disponibilidades financeiras em títulos federais, através do Banco Central. 10 - Observado o disposto no MNI 4-7, o banco de investimento pode credenciar agentes autônomos de investimento que, em caráter individual, exerçam, sem vínculo empregatício por conta e ordem da instituição as seguintes atividades:
 
@@ -151,6 +155,8 @@ TÍTULO: BANCOS DE INVESTIMENTO – 18
 
 CAPÍTULO: Normas Operacionais - 7
 
+SEÇÃO: Disposições Preliminares - 1
+
 14 - O banco de investimento deve informar semanalmente a sua associação de classe, as taxas efetivas anuais cobradas suas operações de crédito pactuadas a taxas de mercado, bem como suas taxas de captação de recursos. 15 - Os bancos de investimento, por meio da sua associação de classe, devem dar semanalmente ampla divulgação, em jornais de grande circulação, as informações de que trata o item anterior, individualizadas as taxas operacionais praticadas. 16 - O Banco Central pode exigir a reformulação dos comunicados que, a seu juízo, não estejam atendendo ao propósito de bem informar o público a geral. 17 – É vedado vender a diversos clientes frações ideais de um mesmo título de renda fixa. (\*)
 
 TÍTULO: BANCOS DE INVESTIMENTO – 18
@@ -164,6 +170,8 @@ SEÇÃO: Administração de Carteira de Títulos em Valores Mobiliários - 4
 TÍTULO: SOCIEDADE DE CRÉDITO. FINANCIAMENTO E INVESTIMENTO - 19
 
 CAPÍTULO: Normas Operacionais – 7
+
+SEÇÃO: Disposições Preliminares - 1
 
 18 – É vedado à sociedade de crédito, financiamento e investimento acolher:
 
@@ -193,6 +201,8 @@ TÍTULO: SOCIEDADE DE CRÉDITO. FINANCIAMENTO E INVESTIMENTO - 19
 
 CAPÍTULO: Normas Operacionais – 7
 
+SEÇÃO: Disposições Preliminares - 1
+
 I - efetivar, por sua conta e risco, operações ativas de empréstimos ou financiamentos, sob qualquer modalidade;
 
 II - efetuar adiantamentos ao mutuário, por conta de recursos a serem liberados pela sociedade de crédito, financiamento e investimento;
@@ -207,6 +217,8 @@ TÍTULO: SOCIEDADE DE CRÉDITO. FINANCIAMENTO E INVESTIMENTO - 19
 
 CAPÍTULO: Normas Operacionais – 7
 
+SEÇÃO: Disposições Preliminares - 1
+
 25 - Observado o disposto no MNI 4-7, a sociedade de crédito, financiamento e investimento pode credenciar agentes autônomos de investimento que, em caráter individual, exerçam, sem vínculo empregatício por conta e ordem da instituição, as seguintes atividades:
 
 a) colocação ou venda de títulos de emissão ou coobrigação de instituição financeira;
@@ -220,6 +232,8 @@ d) outras atividades expressamente autorizadas pelo Banco Central. 26 - Na reali
 TÍTULO: SOCIEDADES DISTRIBUIDORAS - 21
 
 CAPÍTULO: Normas Operacionais – 5
+
+SEÇÃO: Disposições Preliminares - 1
 
 1 – À sociedade distribuidora é facultado:
 
@@ -250,6 +264,8 @@ e) utilizar práticas comerciais não eqüitativas. 3 - A sociedade distribuidor
 TÍTULO: SOCIEDADES DISTRIBUIDORAS - 21
 
 CAPÍTULO: Normas Operacionais – 5
+
+SEÇÃO: Disposições Preliminares - 1
 
 observar que a aplicação só pode ser efetuada na forma do disposto no Decreto-lei n. 1.376 de 12.12.74, e legislação posterior. 7 – É vedado à sociedade distribuidora acolher aplicações das entidades definidas no art. 2o do Decreto n. 84.128, de 29. „0.79, visto que essas entidades somente podem efetuar aplicações de suas disponibilidades financeiras em títulos federais, através do Banco central. 8 - Observado o disposto no MNI 4-7, a sociedade distribuidora pode credenciar agentes autônomos de investimento que, em caráter individual, exerçam, sem vínculo empregatício, por conta e ordem da instituição, as seguintes atividades:
 

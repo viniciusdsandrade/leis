@@ -76,6 +76,10 @@ VI - 25% (vinte e cinco por cento), nas operações realizadas por pessoas jurí
 
 TÍTULO: REGULAMENTOS E DISPOSIÇÕES TRANSITÓRIAS – 4
 
+CAPÍTULO: Imposto sobre Operações de Crédito, Câmbio e Seguro, e sobre Operações relativas a Títulos e Valores Mobiliários – 4
+
+SEÇÃO: Base de Cálculo e Pagamento – 4
+
 VII - 90% (noventa por cento) da alíquota prevista no inciso III, nas operações contratadas para pagamento de arrendamento mercantil de bens de capital sem similar nacional, obedecidas para seu ingresso no País, no que couberem, as normas que regem a importação;
 
 VIII - 0 (zero), nas operações fechadas para pagamento de importações, aprovadas pela Coordenação do Transporte Aéreo Civil (COTAC) de: – aparelhos, motores, reatores, peças e acessórios de aeronaves importadas por empresa com oficina especializada, comprovadamente destinadas a manutenção, revisão e reparo de aeronaves ou de seus componentes, bem como os equipamentos, aparelhos, instrumentos, máquinas, ferramentas especiais e materiais específicos indispensáveis à execução dos respectivos serviços; – aeronaves, suas partes, peças e demais materiais de manutenção e reparo, aparelhos e materiais de radio - comunicação, equipamentos de terra e equipamentos para treinamento de pessoal e segurança de vôo, materiais destinados às oficinas de manutenção e de reparo de aeronaves nos aeroportos, bases e hangares, importados por empresas nacionais concessionárias de transporte aéreo de linha regular e não regular; por aeroclubes considerados de utilidade pública, com funcionamento regular; e por empresas que explorem serviços de táxis aéreos;
@@ -129,6 +133,10 @@ XIII — 0 (zero), nas operações relativas a pagamento de importações de equ
 XIV — 0 (zero), nas operações relativas a pagamento de importações de óleo de soja, em bruto (NBM 15.07.01.01);
 
 TÍTULO: REGULAMENTOS E DISPOSIÇÕES TRANSITÓRIAS – 4
+
+CAPÍTULO: Imposto sobre Operações de Crédito, Câmbio e Seguro, e sobre Operações relativas a Títulos e Valores Mobiliários – 4
+
+SEÇÃO: Base de Cálculo e Pagamento – 4
 
 XV — 0 (zero), nas operações fechadas para pagamento de importação de máquinas e equipamentos, sem similar nacional e destinados a emissoras de rádio e televisão, quando para uso próprio do importador;
 

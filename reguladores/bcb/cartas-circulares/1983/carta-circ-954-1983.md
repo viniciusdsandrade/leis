@@ -66,6 +66,8 @@ V - cujo diretor ou administrador e seus respectivos parentes até o 2o. (segund
 
 CAPÍTULO: Fundos Mútuos de Investimento – 1
 
+SEÇÃO: Normas Operacionais – 6
+
 VI - cujo acionista com mais de 10% (dez por cento) do capital participe também do capital da instituição administradora com 10% (dez por cento) ou mais de seu capital, direta ou indiretamente;
 
 VII - cujos membros da diretoria, no todo ou em parte, sejam os mesmos da instituição administradora, ressalvados os cargos exercidos em órgãos colegiados, tais como conselho de administração ou semelhantes, previstos no estatuto ou regimento interno da sociedade, desde que seus titulares não exerçam funções executivas e seja ouvido previamente o Banco central;
@@ -81,6 +83,8 @@ a) taxas, impostos ou contribuições federais, estaduais, municipais ou autárq
 b) despesas com impressão, expedição e publicação de relatórios, formulários e informações periódicas, previstas no regulamento do fundo ou na regulamentação pertinente;
 
 CAPÍTULO: Fundos Mútuos de Investimento – 1
+
+SEÇÃO: Normas Operacionais – 6
 
 c) despesas com correspondência de interesse do fundo, inclusive comunicação aos condôminos;
 
@@ -116,6 +120,8 @@ f) demonstrativos das rendas e despesas que porventura ultrapassem a 5% (cinco p
 
 CAPÍTULO: Fundos Mútuos de Investimento – 1
 
+SEÇÃO: Normas Operacionais – 6
+
 9 - Os títulos e valores mobiliários componentes da carteira do fundo mútuo de investimento são, obrigatoriamente, custodiados em banco comercial, banco de investimento ou bolsa de valores. Os recursos do fundo, quando em espécie, devem ser - depositados em banco comercial.
 
 10 - A instituição que se encarrega da prestação dos serviços previstos no item anterior somente deve acatar ordens assinadas por dois diretores ou procuradores da administradora do fundo, devidamente credenciados junto a ela para tal fim.
@@ -132,6 +138,8 @@ b) liquidação do fundo.
 
 CAPÍTULO: Fundos Mútuos de Investimento – 1
 
+SEÇÃO: Normas Operacionais – 6
+
 14 - A administradora deve submeter previamente ao Banco Central o plano do execução das alternativas a serem apresentadas à assembléia geral, esclarecido que a adaptação ao disposto na alínea ―b‖ do item 26-1-4-1, dentro de cada grupo financeiro, independe de assembléia geral ou de consulta aos condôminos.
 
 15 - Decidida a liquidação do fundo, o Banco Central pode prestar assistência financeira à administradora, até o montante necessário ao resgate das respectivas quotas, estabelecendo condições cabíveis, visando a preservar os interesses do mercado de capitais e do público investidor.
@@ -145,6 +153,8 @@ CAPÍTULO: Fundos Mútuos de Investimento – 1
 19 - A realização de ―operações a preços fixos‖ pelos fundos mútuos de investimento está sujeita à observância das normas contidas no MIII 4-8.
 
 CAPÍTULO: Fundos Fiscais de Investimento – 2
+
+SEÇÃO: Normas Operacionais – 6
 
 1 - As ordens de compra e venda de títulos e valores mobiliários da carteira do fundo fiscal de investimento são sempre expedidas com especificação precisa do nome do fundo.
 

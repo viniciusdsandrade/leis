@@ -46,6 +46,8 @@ Carta-Circular nº 663, de 02.10.81 – At. MNI nº 570
 
 CAPÍTULO: Programa Agroindústria – 2
 
+SEÇÃO: Disposições Preliminares – 1
+
 8 - As operações de crédito contratadas ao amparo do PAGRI não poderão ser deduzidas dos recolhimentos compulsórios feitos junto ao Banco Central pelas instituições financeiras, por força do que dispõe o artigo 4º, inciso XIV, da Lei nº 4.595, de 31.12.64. 9 - Constituirão aspectos fundamentais a serem observados na aplicação dos recursos:
 
 a) adequação do projeto aos objetivos do PAGRI;
@@ -65,6 +67,8 @@ a) se os gastos ou os compromissos se referirem a itens financiáveis, integrant
 b) quando for possível comprovar, pela fiscalização ou por outro meio, que também os correspondentes serviços, obras ou aquisições tiveram início ou se efetivaram após a concessão da respectiva dotação ao agente financeiro.
 
 CAPÍTULO: PROCAL – Instalações Industriais e Estocagem – 3
+
+SEÇÃO: Disposições Preliminares – 1
 
 aplicados de modo a possibilitar a consecução das metas do programa. 6 - Serão considerados prioritários os projetos que propiciem preferencialmente:
 
@@ -92,6 +96,8 @@ Carta-Circular nº 778, de 15.07.82 – At. MNI nº 626
 
 CAPÍTULO: PROCAL – Instalações Industriais e Estocagem – 3
 
+SEÇÃO: Disposições Preliminares – 1
+
 10 - Para efeito do disposto na alínea “b” do item anterior, o reembolso de gastos ou a quitação de compromissos, efetuados ou assumidos após a concessão da respectiva dotação ao agente financeiro, não configurará recuperação de capital ou pagamento de dívida:
 
 a) se os gastos ou os compromissos se referirem a itens financiáveis, integrantes do orçamento vinculado ao projeto;
@@ -99,6 +105,8 @@ a) se os gastos ou os compromissos se referirem a itens financiáveis, integrant
 b) quando for possível comprovar, pela fiscalização ou por outro meio, que também os correspondentes serviços, obras ou aquisições tiveram início ou se efetivaram após a concessão da respectiva dotação ao agente financeiro. 11 - A linha de crédito industrial abrange todo o território nacional.
 
 CAPÍTULO: PRONAZEM – Armazenagem Coletora, Intermediária e Terminal – 4
+
+SEÇÃO: Disposições Preliminares – 1
 
 1 - O Subprograma de Armazenagem Coletora, Intermediária e Terminal tem como objetivos básicos:
 
@@ -128,6 +136,8 @@ Carta-Circular nº 655, de 18.11.81 – At. MNI nº 578
 
 CAPÍTULO: PRONAZEM – Armazenagem Coletora, Intermediária e Terminal – 4
 
+SEÇÃO: Disposições Preliminares – 1
+
 4 - Constituirão aspectos fundamentais a serem observados na aplicação dos recursos do subprograma:
 
 a) adequação do projeto aos objetivos do subprograma;
@@ -156,9 +166,13 @@ a) a Região Centro-Oeste, em plano especial;
 
 CAPÍTULO: PRONAZEM – Armazenagem Coletora, Intermediária e Terminal – 4
 
+SEÇÃO: Disposições Preliminares – 1
+
 b) os Estados de Santa Catarina e Minas Gerais e as Regiões-Norte e Nordeste, em plano de igualdade. 11 - O subprograma de armazenagem coletora, intermediária e terminal será executado pelos agentes financeiros selecionados pelo Banco Central.
 
 CAPÍTULO: Programa Nacional do Álcool – Operações Industriais – 5
+
+SEÇÃO: Disposições Preliminares – 1
 
 c) segurança de retorno dos capitais emprestados, avaliada inclusive em função da rentabilidade prevista para o empreendimento. 11 - Não se admitirá a concessão de crédito que configure:
 
@@ -173,6 +187,8 @@ a) se os gastos ou os compromissos se referirem a itens financiáveis, integrant
 b) quando for possível comprovar, pela fiscalização ou por outro meio, que também os correspondentes serviços, obras ou aquisições tiveram início ou se efetivaram após a concessão da respectiva dotação ao agente financeiro. 13 - A linha de crédito industrial abrange todo o território nacional.
 
 CAPÍTULO: Programa de Desenvolvimento Agroindustrial (PRODAGRI) – 6
+
+SEÇÃO: Disposições Preliminares – 1
 
 1 - O Programa de Desenvolvimento Agroindustrial (PRODAGRI) tem como objetivo básico aumentar a escala de industrialização de produtos de origem vegetal e animal, de forma a assegurar o atendimento de crescente faixa de consumo interno, com margem que permita ao País ampliar, em ritmo regular, sua participação no comércio internacional. 2 - O PRODAGRI apoiará inversões de capital em projetos de implantação, ampliação, reforma, modernização ou relocalização de unidades de produção dos seguintes segmentos industriais:
 
@@ -197,6 +213,8 @@ c) simples aumento nas aplicações do agente financeiro.
 Carta-Circular nº 661, de 07.12.81 – At. MNI nº 580
 
 CAPÍTULO: Programa de Desenvolvimento Agroindustrial (PRODAGRI) – 6
+
+SEÇÃO: Disposições Preliminares – 1
 
 5 - Para efeito do disposto na alínea “b” do item anterior, o reembolso de gastos ou a quitação de compromissos, efetuados ou assumidos após a concessão da respectiva dotação ao agente financeiro, não configurará recuperação de capital ou pagamento de dívida: (\*)
 

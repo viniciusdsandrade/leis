@@ -58,7 +58,7 @@ Comunicamos que fica suspenso o impedimento das seguintes pessoas físicas e jur
 
 – HENRIQUE HIRSCHFELD, CPF 001.551.108-10, São Paulo (SP);
 
-– HERVAL MARTINS DOS PASSOS, CPF 010.041.156-87, Presidente Olegário
+– HERVAL MARTINS DOS PASSOS, CPF 010.041.156-87, Presidente Olegário (MG);
 
 – HUMBERTO CARDOSO, CPF 082.702.607-20, São Mateus (ES);
 
@@ -100,7 +100,7 @@ Comunicamos que fica suspenso o impedimento das seguintes pessoas físicas e jur
 
 – MARCÍLIO XAVIER DA SILVA, CPF 050.981.731-91, Fátima do Sul (MS);
 
-– MARCOS DANILO PINTO DA ROCHA, CPF 215.577.136-34, Peçanha
+– MARCOS DANILO PINTO DA ROCHA, CPF 215.577.136-34, Peçanha (MG);
 
 – MARCOS PRISCILIANO DOS SANTOS, CPF 263.290.248–71, Formosa (GO);
 

@@ -32,11 +32,11 @@ Processo no: 02926.000068/93-82 Autuado: CBF - Indústria de Gusa S/A. Infraçã
 
 Processo no: 02106.000011/92-56 Autuado: CBF - Indústria de Gusa Ltda. Infração: Fabricação e transporte de 40m3 de carvão vegetal utilizando indevidamente a autorização de no 002258/91 G.F. Decisão: Improvimento do recurso.
 
-Processo no: 02009.500771/94-92 Autuado: CBF - Indústria de Gusa S/A Infração: Transporte de 50m3 de carvão vegetal, com o carimbo de modelo no 01 vencido.
+Processo no: 02009.500771/94-92 Autuado: CBF - Indústria de Gusa S/A Infração: Transporte de 50m3 de carvão vegetal, com o carimbo de modelo no 01 vencido. Decisão: Improvimento do recurso.
 
 Processo no: 02706.000129/93-97 Autuado: CBF - Indústria de Gusa Ltda. Infração: Comercialização de 50m3 de carvão vegetal sem licença emitida pelo IBAMA.
 
-Processo no: 02106.000197/93-05 Autuado: CBF - Indústria de Gusa S/A Infração: Transporte de 45m3 de carvão vegetal sem licença outorgada pelo IBAMA.
+Processo no: 02106.000197/93-05 Autuado: CBF - Indústria de Gusa S/A Infração: Transporte de 45m3 de carvão vegetal sem licença outorgada pelo IBAMA. Decisão: Improvimento do recurso.
 
 Processo no: 02009.004634/95-58 Autuado: Darcy Milbratz Bullershann Infração: Desmatamento de 01 (um) ha. de vegetação nativa sem autorização prévia do IBAMA. Decisão: Improvimento do recurso.
 
@@ -52,11 +52,11 @@ Processo no: 02026.001414/94-38 Autuado: Alimentícios Sasse Ltda. Infração: R
 
 Processo no: 02009.001044/96-17 Autuado: Coromado Hotéis Tur. Ltda. Infração: Armazenamento e conservação de 80 kg. de lagosta vermelha em período de defeso sem declaração de estoques. Decisão: Improvimento do recurso.
 
-Processo no: 02009.000459/96-29 Autuado: Laurito Coser e outro Infração: Degradação de 30,000 m2 com várias construções residenciais dispostas em formas de loteamento urbano.
+Processo no: 02009.000459/96-29 Autuado: Laurito Coser e outro Infração: Degradação de 30,000 m2 com várias construções residenciais dispostas em formas de loteamento urbano. Decisão: Improvimento do recurso.
 
 Processo no: 02010.001802/93-06 Autuado: Siderúrgica Ita-Min Ltda. Infração: Transporte de 60m3 de carvão vegetal sem cobertura da A.T.P.F.
 
-Processo no: 02009.000577/95-74 Autuado: Inácio Schuner Infração: Extração de madeiras nativas em toras em 10 ha. sem autorização do IBAMA.
+Processo no: 02009.000577/95-74 Autuado: Inácio Schuner Infração: Extração de madeiras nativas em toras em 10 ha. sem autorização do IBAMA. Decisão: Improvimento do recurso.
 
 Processo no: 02009.001650/91-74 Autuado: Rubens da Silva Infração: Extração de 50 (cinqüenta) árvores nativas em área de 7,0 ha. de mata primitiva Decisão: Provimento do recurso, devendo o acordo de recuperação florestal ser homologado pelo CONAMA, com base na norma do art. 8o, inciso IV, da Lei no 6.938/81, reduzindo-se a sanção pecuniária a 20% (vinte porcento) de seu valor originário.
 

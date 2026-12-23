@@ -26,7 +26,7 @@ SEÇÃO:
 
 SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO APLICAÇÕES (Ref.370 e Circ.691)
 
-Instituição CGC
+Instituição CGC NOME
 
 Valores em Cr$ milhões RUBRICAS REALIZADO PROGRAMADO DEZ/81 JAN/82 FEV/82 MAR/82 ABR/82 MAI/82 JUN/82 JUL/82 AGO/82 SET/82 OUT/82 NOV/82 DEZ/82 Financiamentos de Prest. De Serviços-1.07.27.00.5 Aquisição de Direito Creditório não Relacionados com fin-p/Compra de Bens........................................ Crédito Pessoal..........................................................
 
@@ -36,7 +36,7 @@ NOME CPE ASSINATURA CARGO
 
 SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO APLICAÇÕES (Res.730 e Circ.69)
 
-INSTITUIÇÃO CGC
+INSTITUIÇÃO CGC NOME
 
 Valores em Cr$ Milhões POSIÇÃO DEZ/81 DIA RUBRICAS
 

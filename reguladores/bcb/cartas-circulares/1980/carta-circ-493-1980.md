@@ -54,6 +54,8 @@ Item excluído
 
 6 — Se o valor da operação Cor objeto de glose por parte do Banco Central, a importância glosada será deduzida proporcionalmente às prestações do empréstimo vincendas.
 
+CRÉDITO INDUSTRIAL E PROGRAMAS ESPECIAIS — 28
+
 Programa Nacional do Álcool — Operações Industriais — 5
 
 Refinanciamentos — Encargos Financeiros e Despesas — 21
@@ -87,6 +89,8 @@ Item alterado
 Item incluído
 
 7 - Na ocorrência do disposto anterior, serão cobrados juros de 6% a.a. e correção monetária plena, calculada em função da variação da ORTN no período de dezembro a dezembro anterior, sobre as quantias a serem devolvidas, desde a época de suas liberações.
+
+CRÉDITO INDUSTRIAL E PROGRAMAS ESPECIAIS — 28
 
 Programa Nacional do Álcool — Operações Industriais —5
 

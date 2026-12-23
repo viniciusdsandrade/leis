@@ -28,7 +28,7 @@ CAPÍTULO: Cartas-Circulares Não Codificadas – 3
 
 SEÇÃO:
 
-RESOLUÇÃO Nº 761 DEMONSTRATIVO DO SALDO EXIGÍVEL – MAPA 1
+RESOLUÇÃO Nº 761 DEMONSTRATIVO DO SALDO EXIGÍVEL – MAPA 1 POSIÇÃO
 
 Identificação da Instituição
 
@@ -60,9 +60,13 @@ Nome Cargo
 
 Assinatura CPF
 
+Nome Cargo
+
+Local e Data
+
 Obs.: Este Mapa 1 deverá ser preenchido até que o valo do campo E seja igual ao do campo C. A partir de então, preencher o Mapa 2.
 
-DEMONSTRATIVO DO SALDO EXIGÍVEL - MAPA 2
+DEMONSTRATIVO DO SALDO EXIGÍVEL - MAPA 2 POSIÇÃO
 
 Identificação de Instituição
 
@@ -86,4 +90,10 @@ Os signatários deste documento se responsabilizam pela veracidade dos elementos
 
 Assinatura CPF
 
+Nome Cargo
+
 Assinatura CPF
+
+Nome Cargo
+
+Local e Data

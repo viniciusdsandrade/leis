@@ -42,6 +42,8 @@ III - das origens e apurações de recursos. 7 - Nenhum dado relativo a demonstr
 
 TÍTULO: SOCIEDADES CORRETORAS – 20
 
+CAPÍTULO: Normas Gerais de Contabilidade e Auditoria – 8
+
 SEÇÃO: Disposições Preliminares – 1
 
 revista especializada ou em boletim de sua entidade de classe, exclusivamente quando se tratar de sociedade corretora, com patrimônio líquido inferior ao valor nominal de 10.000 (dez mil) Obrigações Reajustáveis do Tesouro Nacional, e de firma individual. 11 - A sociedade corretora, quando participar de contratos de arrendamento, na qualidade de arrendatária, deve proceder da seguinte forma:
@@ -53,6 +55,8 @@ b) nas notas explicativas do balanço, fazer constar, obrigatoriamente, as infor
 c) registrar em conta diferencial, como custo ou despesa operacional, as contraprestações efetivamente pagas ou creditadas em virtude do contrato de arrendamento mercantil.
 
 TÍTULO: SOCIEDADES CORRETORAS – 20
+
+CAPÍTULO: Normas Gerais de Contabilidade e Auditoria – 8
 
 SEÇÃO: Auditoria Eterna - 2
 
@@ -66,11 +70,15 @@ c) relatório circunstanciado a respeito do descumprimento de normas legais e re
 
 TÍTULO: SOCIEDADES CORRETORAS – 20
 
+CAPÍTULO: Normas Gerais de Contabilidade e Auditoria – 8
+
 SEÇÃO: Auditoria Eterna - 2
 
 corretora não exclui nem limita a ação fiscalizadora do Banco Central. 12 - A auditoria independente fica restrita, exclusivamente em relação à sociedade corretora que se enquadrar no que dispõe o item 20-8-1-10, às demonstrações financeiras levantadas no último dia útil do mês de dezembro, devendo o trabalho de auditoria, em tal hipótese, abranger o período de janeiro a dezembro.
 
 TÍTULO: SOCIEDADES DISTRIBUIDORAS - 21
+
+CAPÍTULO: Normas Gerais de Contabilidade e Auditoria – 8
 
 SEÇÃO: Disposições Preliminares - 1
 
@@ -90,6 +98,8 @@ III - das origens e aplicações de recursos. 7 - Nenhum dado relativo a demonst
 
 TÍTULO: SOCIEDADES DISTRIBUIDORAS - 21
 
+CAPÍTULO: Normas Gerais de Contabilidade e Auditoria – 8
+
 SEÇÃO: Disposições Preliminares - 1
 
 revista especializada ou em boletim de sua. entidade de classe, exclusivamente quando se tratar de sociedade distribuidora, com patrim6nio líquido inferior ao valor nominal de 10.000 (dez mil) Obrigações Reajustáveis do Tesouro Nacional, e de firma individual. 11 - A sociedade distribuidora, quando participar de contratos de arrendamento, na qualidade de arrendatária, deve proceder da seguinte forma:
@@ -102,6 +112,8 @@ c) registrar em conta diferencial, como custo ou despesa operacional, as contrap
 
 TÍTULO: SOCIEDADES DISTRIBUIDORAS - 21
 
+CAPÍTULO: Normas Gerais de Contabilidade e Auditoria – 8
+
 SEÇÃO: Auditoria Externa - 2
 
 1 - A sociedade distribuidora deve ter as suas demonstrações financeiras auditadas por auditor independente registrado na comissão de Valores Mobiliários. 2 - A obrigatoriedade prevista no item anterior se refere às demonstrações financeiras exigidas pela legislação vigente, levantadas no último dia útil dos meses de junho e dezembro, ressalvados os casos previstos no item 12. 3 - A sociedade distribuidora é obrigada a preservar, pelo prazo mínimo de 5 (cinco) anos, o parecer de auditoria e os relatórios referidos no item 10, assim como outros documentos relacionados com a auditoria efetuada. 4 - Ao contratar serviços de auditoria, a sociedade distribuidora deve informar ao Banco Central/Departamento do Mercado de Capitais o nome do auditor contratado. 5 - Sempre que houver interrupção na prestação dos serviços referidos no item anterior, o fato deve ser comunicado por exposição firmada pela sociedade distribuidora, na qual conste a anuência do auditor. 6 - Caso não concorde com a exposição de que trata o item anterior, o auditor deve remeter ao banco Central/Departamento do Mercado de Capitais as justificativas de sua discordância. 7 - Eventuais talhas e irregularidades constatadas pela fiscalização do Banco Central, no trabalho executado pelo auditor, podem, a critério daquele Órgão, ser comunicadas ao Conselho Federal de Contabilidade e à Comissão de Valores Nobiliários, para a adoção das medidas previstas na regulamentação eis vigor. 8 - O Banco Central pode, a qualquer tempo, proibir, temporária ou permanentemente, a realização de trabalhos de auditoria na sociedade distribuidora por auditor cujo desempenho, a seu critério, não seja compatível com os interessas de segurança e fortalecimento do sistema financeiro, independentemente das providências de que, trata o item anterior. 9 - Na realização dos serviços de auditoria obrigatória de que trata o item 1, devem ser observados, uniformemente, as “Normas Gerais de Auditoria” e os “Princípios e Convenções Contábeis Geralmente Aceitos”. 10 - O auditor independente, como resultado do exame dos livros, registros contábeis e documentos da sociedade distribuidora auditada, apresentará:
@@ -113,6 +125,8 @@ b) relatório circunstanciado de suas observações relativamente às deficiênc
 c) relatório circunstanciado a respeito do descumprimento de normas legais e regulamentares. 11 - O parecer de auditoria nas demonstrações financeiras levantadas pela sociedade
 
 TÍTULO: SOCIEDADES DISTRIBUIDORAS - 21
+
+CAPÍTULO: Normas Gerais de Contabilidade e Auditoria – 8
 
 SEÇÃO: Auditoria Externa - 2
 

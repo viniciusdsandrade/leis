@@ -24,6 +24,8 @@ Comunicamos que, para efeito de contabilização das operações com carteira pr
 
 — Bônus de Subscrição de Companhias Abertas 1.1.30.03.06-6
 
+— Cotas de Fundos de Investimento 1.1.30.03.09-7
+
 — Ações a Receber — Mercado a Termo 1.1.30.03.12-1
 
 — Ações a Receber — Mercado Futuro 1.1.30.03.15-2
@@ -57,6 +59,8 @@ TÍTULOS DE RENDA VARIÁVEL 1.1.30.03.00-4
 — Ações de Companhias Abertas 1.1.30.03.03-5 (\*)
 
 — Bônus de Subscrição de Companhias Abertas 1.1.30.03.06-6 (\*)
+
+— Cotas de Fundos de Investimento 1.1.30.03.09-7
 
 — Ações a Receber — Mercado a Termo 1.1.30.03.12-1 (\*)
 

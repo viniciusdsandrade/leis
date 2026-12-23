@@ -82,11 +82,15 @@ C - CONTAS DE COMPENSAÇÃO ATIVAS
 
 a) se o menor valor estiver lançado em DEVEDORES DIVERSOS - PAÍS:
 
+D - CREDORES DIVERSOS - PAÍS
+
 “Reforma Monetária – Decreto-Lei nº. 2.283/86” C - DEVEDORES DIVERSOS - PAÍS
 
 “Reforma Monetária – Decreto-Lei nº. 2.283/86”
 
 b) se o menor valor estiver lançado em CREDORES DIVERSOS - PAÍS:
+
+D - CREDORES DIVERSOS - PAÍS
 
 “Reforma Monetária - Decreto-Lei nº. 2.283/86”
 
@@ -118,11 +122,15 @@ SALDO EM CREDORES DIVERSOS - PAÍS:
 
 a) recolhimento ao Tesouro Nacional, no caso do saldo remanescente ser superior ao salário mínimo:
 
+D - CREDORES DIVERSOS - PAÍS
+
 “Reforma Monetária – Decreto-Lei nº. 2.283/86”
 
 C - RESERVAS BANCÁRIAS ou OUTRA CONTA ADEQUADA
 
 b) transferência para conta de receita, no caso do saldo remanescente ser inferior ao salário mínimo:
+
+D - CREDORES DIVERSOS - PAÍS
 
 “Reforma Monetária – Decreto-Lei nº. 2.283/86”
 

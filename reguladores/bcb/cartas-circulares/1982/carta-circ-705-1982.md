@@ -18,6 +18,8 @@ baixado_em: 2026-11-21
 
 CARTA-CIRCULAR Nº. 705 Às Instituições Financeiras do Sistema Nacional de Crédito Rural MCR 19 - PROAGRO - Comunicamos que a falta de comprovação do seguro facultativo, no prazo regulamentar (MCR 19—5—7), determina:
 
+a) a exclusão do crédito da faixa de recursos obrigatórios, por inadimplemento;
+
 b) a ap1icação das demais cominações previstas no MCR;
 
 c) a não o admissão de posterior adesão ao PROAGRO. 2. Em conseqüência, anexamos a folha necessária à atua1ização do MCR. Brasília (DF), 06 de janeiro de 1982. DEPARTAMENTO DO CRÉDITO RURAL Geraldo Martins Teixeira CHEFE Este texto não substitui o publicado no DOU e no Sisbacen.
@@ -47,6 +49,8 @@ I -a prova do registro do vendedor, à época da elaboração do seu cadastro, o
 Circular nº. 570, de 19.09.80
 
 4 — Se o beneficiário cultivar área superior à financiada, deve entregar croqui ou mapa de localização da lavoura cultivada. 5 — A cédula deve consignar a seguinte cláusula: “PROAGRO- ADICIONAL - Obrigo-me (amo-nos) a pagar o adicional devido ao PROAGRO, de acordo com as normas regulamentares, calculado da seguinte forma: (indicar o percentual, a base de incidência e a época de cobrança)”. 6 — Faculta-se o enquadramento do crédito quando a exploração a financiar estiver sujeita a seguro obrigatório ou for amparada por seguro facultativo, segundo normas aprovadas pelo Conselho Nacional de Seguros Privados. 7 — Cabe à instituição financeira, na hipótese do item anterior, conceder o crédito sob a condição de o mutuário com provar a contratação do seguro no prazo de 60 (sessenta) dias. 8 — A falta de comprovação do seguro facultativo, no prazo estabelecido no item anterior, determina:
+
+a) a exclusão do crédito da faixa de recursos obrigatórios, por inadimplemento;
 
 b) a aplicação das demais cominações previstas no. MCR;
 

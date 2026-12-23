@@ -50,7 +50,19 @@ I – Letras do Tesouro Nacional;
 
 II – Empréstimos em Conta, Subtítulos:
 
+— Setor Privado-Indústria;
+
+— Setor Privado-Comércio;
+
+— Setor Privado-Outras Atividades;
+
 III — Títulos Descontados, Subtítulos:
+
+— Setor Privado-Indústria;
+
+— Setor Privado-Comércio;
+
+— Setor Privado-Outras Atividades;
 
 IV — Financiamentos Rurais;
 

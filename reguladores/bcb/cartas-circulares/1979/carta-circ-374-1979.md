@@ -50,6 +50,8 @@ Item alterado
 
 5 — A cessão ou locação de imóveis depende de prévia autorização do Banco Central/Departamento de Organização e Autorizações Bancárias.
 
+Item incluído
+
 11 — A prorrogação de que trata o item 2 é solicitada por meio de requerimento dirigido ao Departamento Regional do Banco Central a que estiver jurisdicionada a sede do estabelecimento.
 
 Bancos Comerciais — 16
@@ -97,5 +99,7 @@ Imobilizações — 7
 Item alterado
 
 12 — As autorizações de que trata o item 8 são solicitadas ao Banco Central/Departamento de Organização e Autorizações Bancárias.
+
+Item incluído
 
 11 — A prorrogação de que trata o item 4 é solicitada ao Departamento Regional do Banco Central a que estiver jurisdicionada a cooperativa.

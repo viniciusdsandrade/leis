@@ -255,6 +255,8 @@ TÍTULO: BANCOS DE INVESTIMNTO – 18
 
 CAPÍTULO: Normas Gerais de Contabilidade e Auditoria - 11
 
+SEÇÃO: Disposições Preliminares - 1
+
 7 - O banco de investimento deve publicar, no Diário Oficial da União ou da Unidade Federativa onde estiver localizada sua sede, bem como em jornal de grande circulação editado naquele local, as demonstrações financeiras e o parecer dos auditores independentes.
 
 8 - Nos balanços gerais de fim de ano, os bens não de uso próprio, classificados no Ativo Circulante, estão sujeitos aos seguintes procedimentos:
@@ -274,6 +276,8 @@ a) a documentação deve incluir elementos que certifiquem a posse e o domínio 
 TÍTULO: BANCOS DE INVESTIMNTO – 18
 
 CAPÍTULO: Normas Gerais de Contabilidade e Auditoria - 11
+
+SEÇÃO: Disposições Preliminares - 1
 
 b) a data-base de contabilização deve ser a do efetivo recebimento do bem e, conseqüentemente, da liquidação da operação;
 
@@ -304,6 +308,8 @@ c) impedimento à obtenção de novas autorizações para instalação, permuta 
 TÍTULO: BANCOS DE INVESTIMNTO – 18
 
 CAPÍTULO: Normas Gerais de Contabilidade e Auditoria - 11
+
+SEÇÃO: Disposições Preliminares - 1
 
 a) os bens adquiridos até 31.12.83 são corrigidos mensalmente a partir de janeiro de 1985, considerando-se como base para a correção o seu valor contábil constante do balanço de dezembro de 1984, dividido pala ORTN de dezembro de 1984:
 
@@ -437,6 +443,8 @@ TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
 
 CAPÍTULO: Normas Gerais de Contabilidade e Auditoria - 9
 
+SEÇÃO: Disposições Preliminares - 1
+
 1 - A sociedade de crédito, financiamento investimento deve levantar balancetes no último dia útil de cada mês, sendo que nos meses de junho e dezembro apura balanços semestrais.
 
 2 - Nos balanços semestrais de junho e dezembro, a sociedade de crédito, financiamento a investimento deve, obrigatoriamente, proceder à correção monetária e à avaliação do investimento em coligadas e controladas, de que tratam os artigos 185 e 248 da Lei n. 6.404, de 15.12.76, e 39, § 1o., do Decreto-Lei- n. 1.598, de 26.12.77.
@@ -469,6 +477,8 @@ TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
 
 CAPÍTULO: Normas Gerais de Contabilidade e Auditoria - 9
 
+SEÇÃO: Disposições Preliminares - 1
+
 7 - A sociedade de crédito, financiamento e investimento deve publicar, no Diário Oficial da União ou da Unidade Federativa onde estiver localizada sua sede, bem como em jornal de grande circulação editado naquele local, as demonstrações financeiras e o parecer dos auditores independentes.
 
 8 - Nos balanços gerais de fim de ano, os bens não de uso próprio: classificados no Ativo Circulante, estão sujeitos aos seguintes procedimentos:
@@ -486,6 +496,8 @@ d) na oportunidade em que referidos bens forem baixados contabilmente, deve ser 
 TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
 
 CAPÍTULO: Normas Gerais de Contabilidade e Auditoria - 9
+
+SEÇÃO: Disposições Preliminares - 1
 
 a) a documentação deve incluir elementos que certifiquem a posse e o domínio do bem;
 
@@ -517,6 +529,8 @@ TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
 
 CAPÍTULO: Normas Gerais de Contabilidade e Auditoria - 9
 
+SEÇÃO: Disposições Preliminares - 1
+
 16 - Os bens não de uso próprio adquiridos pela sociedade de crédito, financiamento e Investimento e ainda não alienados devem ser corrigidos monetariamente, observados os seguintes critérios: (\*)
 
 a) os bens adquiridos até 31.12.83 são corrigidos mensalmente a partir de janeiro de 1985, considerando-se como base para a correção o seu valor contábil constante do balanço de dezembro de 1984, dividido pela ORTN de dezembro de 1984;
@@ -532,6 +546,8 @@ e) os bens não alienados, após levados a leilão de acordo com o item 11, deve
 TÍTULO: SOCIEDADES CORRETORAS - 20
 
 CAPÍTULO: Normas Gerais de Contabilidade e Auditoria - 8
+
+SEÇÃO: Disposições Preliminares - 1
 
 1 - A sociedade corretora deve levantar balancetes mensais e demonstrações financeiras no último dia útil de junho e dezembro.
 
@@ -565,6 +581,8 @@ TÍTULO: SOCIEDADES CORRETORAS - 20
 
 CAPÍTULO: Normas Gerais de Contabilidade e Auditoria - 8
 
+SEÇÃO: Disposições Preliminares - 1
+
 7 - Nenhum dado relativo a demonstrações financeiras pode ser divulgado, a titulo de publicidade, antes da publicação exigida na forma dos modelos aprovados pelo Conselho Monetário Nacional e objeto do plano contábil, observados os prazos ali previstos.
 
 8 - Na hipótese de difusão de dados incompletos, cais incorreções ou imperfeições, deve ser providenciada nova divulgação, que se dará pelas mesmas vias e com os mesmos destaques, sob menção explícita dos fatos determinantes da republicação.
@@ -578,6 +596,8 @@ CAPÍTULO: Normas Gerais de Contabilidade e Auditoria - 8
 TÍTULO: SOCIEDADES CORRETORAS - 20
 
 CAPÍTULO: Normas Gerais de Contabilidade e Auditoria - 8
+
+SEÇÃO: Disposições Preliminares - 1
 
 12 - Cumpre à sociedade corretora autorizada a intermediar em operações de câmbio escriturar destacadamente as operações de câmbio e de títulos e valores mobiliários de bolsa.
 
@@ -609,6 +629,8 @@ TÍTULO: SOCIEDADES CORRETORAS - 20
 
 CAPÍTULO: Normas Gerais de Contabilidade e Auditoria - 8
 
+SEÇÃO: Disposições Preliminares - 1
+
 17 - Os bens não de uso próprio que, em 14.01.85, tenham permanecido 2 (dois) anos ou mais em poder da sociedade corretora, deves ser alienados dentro de no máximo 1 (um) ano.(\*)
 
 18 - Os bens não de uso próprio que, em 14.01.85, tenham permanecido menos de 2 (dois) anos em poder da sociedade corretora, podem ter seus prazos de alienação prorrogados até complementar um prazo total máximo de 3 (três) anos, desde que não extrapolem, sei mais de 2 (dois) anos, a referida data.(\*)
@@ -636,6 +658,8 @@ e) os bens não alienados, após levados a leilão de acordo com o item 16, deve
 TÍTULO: SOCIEDADES DISTRIBUIDORAS - 21
 
 CAPÍTULO: Normas Gerais de Contabilidade e Auditoria - 8
+
+SEÇÃO: Disposições Preliminares - 1
 
 1 - A sociedade distribuidora deve levantar balancetes no último dia útil de cada mês, sendo que nos meses de junho e dezembro apura balanços semestrais.
 
@@ -669,6 +693,8 @@ TÍTULO: SOCIEDADES DISTRIBUIDORAS - 21
 
 CAPÍTULO: Normas Gerais de Contabilidade e Auditoria - 8
 
+SEÇÃO: Disposições Preliminares - 1
+
 7 - Nenhum dado relativo a demonstrações financeiras pode ser divulgado, a título de publicidade, antes da publicação exigida na forma dos modelos aprovados pelo Conselho Monetário Nacional e objeto do plano contábil, observados os prazos ali previstos.
 
 8 - Na hipótese de difusão de dados incompletos, cais incorreções ou imperfeições, deve ser providenciada nova divulgação, que se dará pelas mesmas vias e com os mesmos destaques, sob menção explícita dos fatos determinantes da republicação.
@@ -682,6 +708,8 @@ CAPÍTULO: Normas Gerais de Contabilidade e Auditoria - 8
 TÍTULO: SOCIEDADES DISTRIBUIDORAS - 21
 
 CAPÍTULO: Normas Gerais de Contabilidade e Auditoria - 8
+
+SEÇÃO: Disposições Preliminares - 1
 
 a) até o final do ano-calendário em que forem adquiridos, devem ser avaliados pelo custo de aquisição ou pelo valor de mercado, se este for menor:
 
@@ -712,6 +740,8 @@ d) na hipótese inversa, o valor atribuído ao bem.
 TÍTULO: SOCIEDADES DISTRIBUIDORAS - 21
 
 CAPÍTULO: Normas Gerais de Contabilidade e Auditoria - 8
+
+SEÇÃO: Disposições Preliminares - 1
 
 17 - A manutenção de bens não de uso próprio, após o término dos prazos e prorrogações assinalados nos itens 14 a 16, sujeita a sociedade distribuidora às cominações legais cabíveis, além de subordiná-la às seguintes restrições:
 
@@ -811,6 +841,8 @@ TÍTULO: SOCIEDADES DISTRIBUIDORAS - 24
 
 CAPÍTULO: Normas Gerais de Contabilidade e Auditoria - 9
 
+SEÇÃO: Disposições Preliminares - 1
+
 1 - A sociedade de arrendamento mercantil deve levantar balancetes no último dia útil de cada mês, sendo que nos meses de junho e dezembro apura balanços semestrais.
 
 2 - Nos balanços semestrais de junho e dezembro, a sociedade de arrendamento mercantil deve, obrigatoriamente, proceder à correção monetária e A avaliação do investimento em coligadas e controladas, de que tratam os artigos 185 e 248 da Lei o. 6.404, de 15.12.76, e 39, 1o., do Decreto-Lei o.
@@ -845,6 +877,8 @@ TÍTULO: SOCIEDADES DISTRIBUIDORAS - 24
 
 CAPÍTULO: Normas Gerais de Contabilidade e Auditoria - 9
 
+SEÇÃO: Disposições Preliminares - 1
+
 circulação editado naquele local, as demonstrações financeiras e o perecer dos auditores independentes.
 
 8 - Nos balanços gerais de fim de ano, os bens não de uso próprio, classificados no Ativo Circulante, estão sujeitos aos seguintes procedimentos:
@@ -864,6 +898,8 @@ Carta-Circular n° 1274, de 05.09.85 - At. MNI n° 885.
 TÍTULO: SOCIEDADES DISTRIBUIDORAS - 24
 
 CAPÍTULO: Normas Gerais de Contabilidade e Auditoria - 9
+
+SEÇÃO: Disposições Preliminares - 1
 
 a) a documentação deve incluir elementos que certifiquem a posse e o domínio do bem:
 
@@ -895,6 +931,8 @@ TÍTULO: SOCIEDADES DISTRIBUIDORAS - 24
 
 CAPÍTULO: Normas Gerais de Contabilidade e Auditoria - 9
 
+SEÇÃO: Disposições Preliminares - 1
+
 a) os bens adquiridos até 31.12.83 são corrigidos mensalmente a partir de janeiro de 1985, considerando-se como base para a correção o seu valor contábil constante do balanço de dezembro de 1984, dividido pela ORTN de dezembro de 1984;
 
 b) os bens adquiridos a partir do ano de 1984, e não alienados até o término do exercício seguinte, são corrigidos no balanço de dezembro do ano seguinte à sua aquisição, e a partir daí, mensalmente, até a sua alienação ou baixa, considerando-se como base para a correção o seu valor contábil constante do balanço do mês de dezembro dividido pela ORTN do mesmo mês;
@@ -908,6 +946,8 @@ e) os bens não alienados, após levados a leilão de acordo com o item 11, deve
 TÍTULO: SOCIEDADES DE CRÉDITO IMOBILIÁRIO - 27
 
 CAPÍTULO: Normas Gerais de Contabilidade e Auditoria - 6
+
+SEÇÃO: Disposições Preliminares - 1
 
 1 - A sociedade de crédito imobiliário deve levantar balancetes no último dia útil de cada mês, sendo que nos meses de junho e dezembro apura balanços semestrais. (\*)
 

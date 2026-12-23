@@ -36,13 +36,13 @@ Processo no 02009.000060/97-19 Autuado: CBF Ind.de Gusa S/A Decisão: Improvimen
 
 Processo no 02009.000972/97-09 Autuado: CBF Ind. de Gusa S/A Decisão: Improvimento de recurso.
 
-Processo no 02026.002816/96-49 Autuado: Alvaro Venâncio Bernardes
+Processo no 02026.002816/96-49 Autuado: Alvaro Venâncio Bernardes Decisão: Improvimento de recurso.
 
-Processo no 02012.000064/97-01 Autuado: Roseane Porto Milhomem Sardinho
+Processo no 02012.000064/97-01 Autuado: Roseane Porto Milhomem Sardinho Decisão: Improvimento de recurso.
 
-Processo no 02009.000967/97-61 Autuado: C.B.F. Indústria de Gusa S/A
+Processo no 02009.000967/97-61 Autuado: C.B.F. Indústria de Gusa S/A Decisão: Improvimento de recurso.
 
-Processo: no 02009.001320/97-65 Autuado: C.B.F.Indústria de Gusa S/A
+Processo: no 02009.001320/97-65 Autuado: C.B.F.Indústria de Gusa S/A Decisão: Improvimento de recurso.
 
 Processo no 02012.000067/97-91 Autuado: José Rodrigues dos Santos Decisão: Improvimento de Recurso.
 

@@ -70,6 +70,10 @@ Carta-Circular nº 930, de 23.08.83 – At MNI nº 699
 
 TÍTULO: BANCOS DE INVESTIMENTO – 18
 
+CAPÍTULO: Operações Ativas e Passivas – 8
+
+SEÇÃO: Operações com Entidades Públicas – 8
+
 20 - Cabe ao Banco Central/Departamento de Fiscalização do Mercado de Capitais examinar, se houver, casos com características especiais, com vistas ao seu ajustamento aos objetivos do item 16.
 
 21 - O descumprimento das normas constantes nos itens 16 e 17 será considerado falta grave, expondo o banco de investimento às sanções previstas na legislação em vigor, sujeitando-o ainda:
@@ -83,6 +87,10 @@ b) a multa, cobrada à mesma taxa em vigor para pena pecuniária devida pelos ba
 Carta-Circular nº 930, de 23.08.83 – At MNI nº 699
 
 TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
+
+CAPÍTULO: Operações Ativas e Passivas – 8
+
+SEÇÃO: Operações com Entidades Públicas – 8
 
 1 - Á sociedade de crédito, financiamento e investimento somente são admitidos à realização, com as entidades públicas, das seguintes modalidades de operação:
 
@@ -112,6 +120,10 @@ Carta-Circular nº 911, de 26.07.83 – At. MNI nº 691
 
 TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
 
+CAPÍTULO: Operações Ativas e Passivas – 8
+
+SEÇÃO: Operações com Entidades Públicas – 8
+
 a) o montante global da dívida não pode exceder 70% (setenta por cento) da receita realizada no exercício financeiro anterior;
 
 b) o crescimento real anual da divida não pode ultrapassar 20% (vinte por cento) da receita realizada,
@@ -129,6 +141,10 @@ f) os limites de que tratam as alíneas ―a‖, ―b‖ e ―c‖ não se aplic
 Carta-Circular nº 911, de 26.07.83 – At. MNI nº 691
 
 TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
+
+CAPÍTULO: Operações Ativas e Passivas – 8
+
+SEÇÃO: Operações com Entidades Públicas – 8
 
 financiamento acompanhada de documentação hábil à comprovação de que e operação se enquadra nos limites fixados no item anterior.
 
@@ -159,6 +175,10 @@ b) no mês de julho/83 — 7% (sete por cento) dos saldos permitidos na alínea 
 Carta-Circular nº 930, de 23.08.83 – At. MNI nº 699
 
 TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
+
+CAPÍTULO: Operações Ativas e Passivas – 8
+
+SEÇÃO: Operações com Entidades Públicas – 8
 
 c) no mês de agosto/83 — 7% (sete por cento) dos saldos permitidos na alínea anterior.
 

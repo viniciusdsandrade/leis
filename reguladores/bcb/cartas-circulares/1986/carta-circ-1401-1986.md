@@ -165,6 +165,10 @@ Carta-Circular nº. 1.401, de 30.04.86 – At. MNI nº. 925
 
 TÍTULOS: REGULAMENTOS E DISPOSIÇÕES ESPECIAIS – 4
 
+CAPÍTULO: Padrão Monetário – 2
+
+SEÇÃO:
+
 11 - As moedas metálicas mencionadas no item anterior têm ainda:
 
 no anverso: - moedas de Cr$ 10 da era 1980 em diante.: dístico “BRASIL” e imagem do mapa do País, simbolizando e integração nacional através da intercomunicação, via rodoviária, das diversas regiões;;

@@ -68,6 +68,8 @@ c) o número de folhas; Carta-Circular n° 823, de 2610.82 – At. MNI n° 651.
 
 TÍTULOS: COOPERATIVAS DE CRÉDITO – 17
 
+CAPÍTULO: Normas de Contabilidade – 10
+
 SEÇÃO: Normas Gerais - 1
 
 d) o nome da cooperativa de crédito;
@@ -93,6 +95,8 @@ d) o respectivo nome da cooperativa de crédito.
 Carta-Circular n° 823, de 2610.82 – At. MNI n° 651.
 
 TÍTULO: COOPERATIVAS DE CRÉDITO – 17
+
+CAPÍTULO: Normas de Contabilidade – 10
 
 SEÇÃO: Normas Gerais
 
@@ -123,6 +127,8 @@ b) rateio das sobras líquidas ou dos prejuízos verificados no balanço do exer
 Carta-Circular n° 926, de 15.08.83 – At. MNI n°696.
 
 TÍTULO: COOPERATIVAS DE CRÉDITO – 17
+
+CAPÍTULO: Normas de Contabilidade – 10
 
 SEÇÃO: Normas Gerais
 

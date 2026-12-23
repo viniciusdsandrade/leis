@@ -50,17 +50,23 @@ C – LETRAS DO TESOURO NACIONAL
 
 II — apropriação da receita do período decorrente da fluência do prazo:
 
-D – BANCO CENTRAL – RESERVAS BANCÁRIAS EM TÍTULOS (Bancos
+D – BANCO CENTRAL – RESERVAS BANCÁRIAS EM TÍTULOS (Bancos Comerciais)
 
-D – BANCO CENTRAL — RECOLHIMENTO COMPULSÓRIO (Bancos de
+Em Letras do Tesouro Nacional
+
+D – BANCO CENTRAL — RECOLHIMENTO COMPULSÓRIO (Bancos de Desenvolvimento)
 
 Em Títulos
+
+C — RENDAS DE TÍTULOS DE RENDA FIXA
 
 III — Liberação dos Recolhimentos:
 
 D – LETRAS DO TESOURO NACIONAL
 
-C — BANCO CENTRAL – RESERVAS BANCÁRIAS EM TÍTULOS (Bancos
+C — BANCO CENTRAL – RESERVAS BANCÁRIAS EM TÍTULOS (Bancos Comerciais)
+
+Em Letras do Tesouro Nacional
 
 C — BANCO CENTRAL — RECOLHIMENTO COMPULSÓRIO (Bancos de Desenvolvimento)
 
@@ -88,13 +94,17 @@ D — BANCO CENTRAL - RESERVAS BANCÁRIAS EM TÍTULOS (Bancos Comerciais)
 
 Em Obrigações Reajustáveis do Tesouro Nacional
 
-D – BANCO CENTRAL - RECOLHIMENTO COMPULSÓRIO (Bancos de
+D – BANCO CENTRAL - RECOLHIMENTO COMPULSÓRIO (Bancos de Desenvolvimento)
 
 Em Títulos
+
+C — RENDAS DE TÍTULOS DE RENDA FIXA
 
 III — apropriação mensal dos juros:
 
 D — RENDAS A RECEBER
+
+C — RENDAS DE TÍTULOS DE RENDA FIXA
 
 IV — liberação dos recolhimentos:
 

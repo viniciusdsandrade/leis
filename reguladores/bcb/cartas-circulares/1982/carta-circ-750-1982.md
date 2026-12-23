@@ -26,7 +26,7 @@ CAPÍTULO: Entidades de Previdência Privada — 4
 
 SEÇÃO: Reservas Técnicas — Aplicações — 2
 
-1 — As reservas técnicas da entidade de previdência privada são aplicadas de acordo com as diretrizes estabelecidas pelo Conselho Monetário Nacional, de modo a lhes preservar segurança, rentabilidade e liquidez. 2 — No caso de entidade aberta de previdência privada, as reservas técnicas não
+1 — As reservas técnicas da entidade de previdência privada são aplicadas de acordo com as diretrizes estabelecidas pelo Conselho Monetário Nacional, de modo a lhes preservar segurança, rentabilidade e liquidez. 2 — No caso de entidade aberta de previdência privada, as reservas técnicas não comprometidas são aplicadas da seguinte forma:
 
 a) 15% (quinze por cento), no mínimo, em Letras do Tesouro Nacional, Obrigações Reajustáveis do Tesouro Nacional e títulos da dívida pública dos Estados;
 
@@ -46,7 +46,7 @@ III — cédulas hipotecárias, imóveis de uso próprio ou imóveis urbanos que
 
 Carta-Circular nº. 696, de 23.12.81.— At. NNI nº. 583
 
-3 — A soma das aplicações previstas na alínea “a” do item anterior com aquelas citadas no inciso II da alínea “c” do mesmo item não pode exceder 50% (cinqüenta por cento) do valor das reservas técnicas não comprometidas. 4 — No caso de entidade fechada de previdência privada, as reservas técnicas não
+3 — A soma das aplicações previstas na alínea “a” do item anterior com aquelas citadas no inciso II da alínea “c” do mesmo item não pode exceder 50% (cinqüenta por cento) do valor das reservas técnicas não comprometidas. 4 — No caso de entidade fechada de previdência privada, as reservas técnicas não comprometidas são aplicadas da seguinte forma:
 
 a) 30% (trinta por cento)., no mínimo, em Letras do Tesouro Nacional, Obrigações Reajustáveis do Tesouro Nacional e títulos da dívida pública dos Estados. As disposições desta alínea têm vigência até o final do exercício de 1983 e a adaptação deve ser feita até 31.12.82;
 

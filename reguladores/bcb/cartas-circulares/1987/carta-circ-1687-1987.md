@@ -116,6 +116,8 @@ TÍTULO: BANCOS DE DESENVOLVIMENTO – 13
 
 CAPÍTULO: Normas Operacionais – 6
 
+SEÇÃO: Operações Ativas – 2
+
 4 — As análises efetuadas devem evidenciar os seguintes requisitos mínimos: (Res. 394-14-§ único)
 
 a) existência de mercado para os bens e/ou serviços a serem produzidos;
@@ -151,6 +153,8 @@ h) ficha cadastral satisfatória da empresa, dos administradores e principais ac
 TÍTULO: BANCOS DE DESENVOLVIMENTO – 13
 
 CAPÍTULO: Normas Operacionais – 6
+
+SEÇÃO: Operações Ativas – 2
 
 que estiver jurisdicionada a instituição, até o dia 20 (vinte) do mês subseqüente ao da posição considerada. (Circ. 965)
 
@@ -228,6 +232,8 @@ TÍTULO: BANCOS COMERCIAIS – 16
 
 CAPÍTULO: Normas Operacionais – 7
 
+SEÇÃO: Operações Ativas – 2
+
 1 — O banco comercial, para fazer aplicações, deve: (Res. 469)
 
 a) nas operações de crédito, observar os princípios de seletividade, garantia, liquidez e diversificação de riscos; (Res. 469)
@@ -266,6 +272,8 @@ Carta-Circular nº 1.545, de 09.01.87 – At. MNI nº 969
 
 CAPÍTULO: Normas Operacionais – 7
 
+SEÇÃO: Operações Ativas – 2
+
 4 — O Conselho Monetário Nacional pede, em casos especiais, admitir que o percentual referido no item anterior seja aplicado em cada Estado ou Território, isoladamente ou por grupos de Estados e Territórios componentes da mesma região geo-econômica. (Lei 4.595-
 
 art. 29-§ 1º)
@@ -287,6 +295,8 @@ b) a pessoas jurídicas cuja maioria de capital votante pertença também, diret
 Carta-Circular nº 1.545, de 09.01.87 – At. MNI nº 969
 
 CAPÍTULO: Normas Operacionais – 7
+
+SEÇÃO: Operações Ativas – 2
 
 9 — Nas firmas cujo capital esteja em maioria representado por ações ao portador, a nacionalidade dos acionistas é apurada pela identificação, na última assembléia, sem prejuízo de outras comprovações. (Res. 469)
 
@@ -311,6 +321,8 @@ CAPÍTULO: Normas Operacionais – 7
 19 — O valor individual das operações tipo ―cheques especiais‖ fica limitado ao equivalente a 100 (cem) Obrigações do Tesouro Nacional (OTN). (Res. 1.096-IV)
 
 CAPÍTULO: Normas Operacionais – 7
+
+SEÇÃO: Operações Ativas – 2
 
 20 — As operações somente serão renovadas nas seguintes condições: (Res. 1.096-V)
 
@@ -339,6 +351,8 @@ II — aos parentes até o 2º (segundo) grau das pessoas a que se refere o inci
 III — às pessoas físicas ou jurídicas que participem com mais de 10% (dez por cento) do capital do banco comercial, salvo autorização específica do Banco Central, em cada caso, quando se tratar de operações lastreadas por efeitos comerciais, resultantes de transações de compra e venda ou penhor de mercadorias, em limites que forem fixados, pelo Conselho Monetário Nacional, em caráter geral; (Lei 4.595-art. 34-III)
 
 CAPÍTULO: Normas Operacionais – 7
+
+SEÇÃO: Operações Ativas – 2
 
 IV — às pessoas jurídicas de cujo capital o banco participe com mais de 10% (dez por cento); (Lei 4.595-art. 34-IV)
 
@@ -372,6 +386,8 @@ g) realizar ―operações triangulares‖, assim caracterizadas aquelas que imp
 
 CAPÍTULO: Normas Operacionais – 7
 
+SEÇÃO: Operações Ativas – 2
+
 24 — Não se incluem entre as operações vedadas de que trata o item anterior: (Dec.-lei 1.248/72-art. 9º)
 
 a) os empréstimos ou adiantamentos, previamente autorizados pelo Banco Central, a empresa comercial exportadora de cujo capital participem, com mais de 10% (dez por cento), o banco comercial ou quaisquer de seus administradores, bem como seus cônjuges e respectivos parentes até o 2º (segundo) grau, desde que a empresa preencha os seguintes requisitos: (Dec.-lei 1.248-art. 9º)
@@ -397,6 +413,8 @@ I — os encargos devem ser os normalmente cobrados em operações da espécie r
 II — tais operações não podem representar mais de 50% (cinqüenta por cento) do patrimônio líquido do banco comercial, nem ultrapassar 10% (dez por cento) do total de suas aplicações, (Res. 980 – 19-b)
 
 CAPÍTULO: Normas Operacionais – 7
+
+SEÇÃO: Operações Ativas – 2
 
 e) cessões e aquisições de crédito, com instituições financeiras, na forma do disposto no MNI 16-7-12; (Res. 1.004-I; Res. 1.017-I)
 
@@ -427,6 +445,8 @@ III — parentes até o 2º (segundo) grau, das pessoas de que tratam os incisos
 IV — participantes do capital do banco com mais de 10% (dez por cento); (Circ. 2-2-I-d)
 
 CAPÍTULO: Normas Operacionais – 7
+
+SEÇÃO: Operações Ativas – 2
 
 b) registro de pessoas jurídicas indicando, em ordem alfabética, nome, forma jurídica, sede, capital e administradores das pessoas jurídicas: (Circ. 2-2-II)
 

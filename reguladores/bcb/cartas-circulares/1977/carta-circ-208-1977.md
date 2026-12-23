@@ -22,9 +22,7 @@ Este texto não substitui o publicado no DOU e no Sisbacen.
 
 Anexo à Carta-Circular nº 208, de 19.01.77
 
-Anexo 1 QUADRO I Movimento mensal da Conta ―Crédito em Liquidação‖ Mês e Ano:
-
-Eventos Débito Crédito Saldo no início do mês $ Transferência das contas de curso normal $ Baixas procedidas no período: ― Recebimentos $ ― A débito de Provisão constituída $ ― Transferência para contas de curso normal (1) $ Saldo no fim do mês $
+Anexo 1 QUADRO I Movimento mensal da Conta ―Crédito em Liquidação‖ Mês e Ano: Valores em Cr$ mil Eventos Débito Crédito Saldo no início do mês $ Transferência das contas de curso normal $ Baixas procedidas no período: ― Recebimentos $ ― A débito de Provisão constituída $ ― Transferência para contas de curso normal (1) $ Saldo no fim do mês $
 
 (1) ― Se for o caso, informar nº e data do documento do Banco Central (DEFIM) que autorizou cada transferência.
 
@@ -32,8 +30,6 @@ QUADRO II Discriminação da Conta ―Crédito em Liquidação‖ Mês e Ano: Va
 
 TOTAIS
 
-Anexo 2 QUADRO III Quadro Demonstrativo de Operações de Curso Anormal
-
-Prestações Período vencidas a vencer Total
+Anexo 2 QUADRO III Quadro Demonstrativo de Operações de Curso Anormal Valores em Cr$ mil Prestações Período vencidas a vencer Total
 
 91 a 120 dias 121 a 180 dias 181 a 240 dias Total

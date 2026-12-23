@@ -42,6 +42,10 @@ c) 720 dias ou mais de prazo, a contar da data da emissão — 10% (dez por cent
 
 TÍTULO: BANCOS DE INVESTIMENTO – 18
 
+CAPÍTULO: Normas Operacionais – 7
+
+SEÇÃO: Operações Passivas – 3
+
 prazos:
 
 a) inferior a 12 meses 40%;
@@ -51,6 +55,10 @@ b) de 12 a 60 meses 35%
 c) superior a 60 meses 30%.
 
 TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
+
+CAPÍTULO: Normas Operacionais – 7
+
+SEÇÃO: Operações Passivas – 3
 
 1 — A sociedade de crédito, financiamento e investimento pode aceitar, para colocação no mercado, com base em suas operações de financiamento ao consumidor ou usuário final de bens e serviços, letras de câmbio com os seguintes prazos mínimos de resgate:
 

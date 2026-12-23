@@ -76,6 +76,8 @@ PLANO CONTÁBIL DOS BANCOS COMERCIAIS – COBAN
 
 Capítulo 2 – Elenco de Contas
 
+TÍTULO: CONTAS GRÁFICAS EM MOEDAS ESTRANGEIRAS
+
 FUNCIONAMENTO: • compra de câmbio ao Banco Central para fins de constituição de depósitos sob a Resolução nº 851 e sob a Circular nº 816; pela liquidação de compra de câmbio de natureza simbólica;
 
 Creditada em lançamento conjunto ao do registro, em contas patrimoniais, da liquidação do câmbio da exportação, pelo valor de comissão de agente, frete ou prêmio de seguro com pagamento conduzido em ―conta gráfica‖; em lançamento conjunto ao do registro, em contas patrimoniais, da liquidação de vendas de câmbio de importação, pelo valor de comissão de agente devida, a ser paga em cruzeiros, ao agente, no País; pela entrega de cota de contribuição em moeda de convênio ao Banco Central; pela liquidação de vendas de câmbio sujeitas a depósito no Banco Central, sob o regime da Resolução nº 851 pela liquidação de vendas de câmbio relacionadas com prêmios de seguros contratados em moedas estrangeiras no País, com interveniência do Instituto de Resseguros do Brasil; pela liquidação de vendas de câmbio de natureza simbólica.
@@ -91,6 +93,8 @@ SUBTÍTULOS: São de uso obrigatório para registro das operações da espécie 
 PLANO CONTÁBIL DOS BANCOS COMERCIAIS – COBAN
 
 Capítulo 2 – Elenco de Contas
+
+TÍTULO: CONTAS GRÁFICAS EM MOEDAS ESTRANGEIRAS
 
 SUBTÍTULOS: - No Ativo
 
@@ -130,6 +134,8 @@ CARTEIRA DE CÂMBIO – NORMAS CONTÁBEIS
 
 Capítulo 4 – Elenco de Contas
 
+TÍTULO: CONTAS GRÁFICAS EM MOEDAS ESTRANGEIRAS
+
 Nº CÓDIGO: - ATIVO: 1.05.45.00.5
 
 PASSIVO: 4.09.10.00.2
@@ -161,6 +167,8 @@ SUBTÍTULOS: São de uso obrigatório para registro das operações da espécie 
 CARTEIRA DE CÂMBIO – NORMAS CONTÁBEIS
 
 Capítulo 4 – Elenco de Contas
+
+TÍTULO: CONTAS GRÁFICAS EM MOEDAS ESTRANGEIRAS
 
 SUBTÍTULOS: No Ativo
 

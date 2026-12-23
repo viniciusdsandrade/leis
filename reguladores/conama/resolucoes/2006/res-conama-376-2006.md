@@ -44,11 +44,11 @@ c) Governos Municipais: da Região Nordeste;
 
 d) Governos Estaduais: do Amazonas;
 
-1. Ministério da Agricultura, Pecuária e Abastecimento; e 2. Ministério do Meio Ambiente.
+e) Governo Federal: 1. Ministério da Agricultura, Pecuária e Abastecimento; e 2. Ministério do Meio Ambiente.
 
 III - Unidades de Conservação e demais Áreas Protegidas:
 
-1. Entidades Ambientalistas da Região Norte: Grupo de Ação Ecológica Novos Curupiras- NOVOS CURUPIRAS;
+a) Entidades de Trabalhadores e da Sociedade Civil: 1. Entidades Ambientalistas da Região Norte: Grupo de Ação Ecológica Novos Curupiras- NOVOS CURUPIRAS;
 
 b) Entidades Empresariais: Confederação Nacional da Agricultura-CNA;
 
@@ -80,11 +80,11 @@ c) Governos Municipais: da Região Sudeste;
 
 d) Governos Estaduais: 1. de São Paulo; 2. do Rio Grande do Sul;
 
-1. Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis-IBAMA; 2. Ministério da Saúde;
+e) Governo Federal: 1. Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis-IBAMA; 2. Ministério da Saúde;
 
 VI - Saúde, Saneamento Ambiental e Gestão de Resíduos:
 
-1. Associação Brasileira de Engenharia Sanitária e Ambiental-ABES; 2. Entidades Ambientalistas da Região Nordeste: Instituto Maranhense de Meio Ambiente e Recursos Hídricos-IMARH;
+a) Entidades de Trabalhadores e da Sociedade Civil: 1. Associação Brasileira de Engenharia Sanitária e Ambiental-ABES; 2. Entidades Ambientalistas da Região Nordeste: Instituto Maranhense de Meio Ambiente e Recursos Hídricos-IMARH;
 
 b) Entidades Empresariais: Confederação Nacional da Indústria-CNI;
 
@@ -116,11 +116,11 @@ c) Governos Municipais: da Região Centro-Oeste;
 
 d) Governos Estaduais: de Goiás;
 
-1. Ministério do Desenvolvimento, Indústria e Comércio Exterior; e 2. Ministério do Turismo.
+e) Governo Federal: 1. Ministério do Desenvolvimento, Indústria e Comércio Exterior; e 2. Ministério do Turismo.
 
 IX - Educação Ambiental:
 
-1. Conselho Nacional de Comandantes Gerais das Polícias Militares e Corpos de Bombeiros Militares-CNCG; 2. Entidades Ambientalistas da Região Centro-Oeste: OCA Brasil A/C - OCA;
+a) Entidades de Trabalhadores e da Sociedade Civil: 1. Conselho Nacional de Comandantes Gerais das Polícias Militares e Corpos de Bombeiros Militares-CNCG; 2. Entidades Ambientalistas da Região Centro-Oeste: OCA Brasil A/C - OCA;
 
 b) Entidades Empresariais: Confederação Nacional da Indústria-CNI;
 
@@ -154,7 +154,7 @@ c) Governos Municipais de âmbito nacional - Associação Nacional de Município
 
 d) Governos Estaduais: 1. da Bahia; 2. do Ceará;
 
-1. IBAMA; e 2. Ministério da Justiça.
+e) Governo Federal: 1. IBAMA; e 2. Ministério da Justiça.
 
 **Art. 2o** Esta Resolução entra em vigor na data de sua publicação.
 

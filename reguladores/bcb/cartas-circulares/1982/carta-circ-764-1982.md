@@ -20,14 +20,10 @@ CARTA-CIRCULAR Nº 764 Aos Bancos Comerciais Comunicamos que a conta “DEPÓSIT
 
 Carta-Circular nº. 764, de 14 de junho de 1982.
 
-TÍTULO: DEPÓSITOS A PRAZO ― SEM CERTIFICADO Nº CÓDIGO: 4.01.90.00.4 POSICIONAMENTO: PASSIVO CIRCULANTE e PASSIVO EXIGÍVEL A LONGO ―PRAZO Depósitos FUNÇÃO: Registrar os depósitos sujeitos a condições definidas de prazo, juros e correção monetária, sem emissão de Certificado de Depósito Bancário. FUNCIONAMENTO: Creditada pelos depósitos captados, juros e correção monetária; Debitada pelas liquidações.
-
-OBSERVAÇÕES: O banco deve manter controle dos limites de captação de depósitos a prazo, adotando subtítulos de uso interno.
+TÍTULO: DEPÓSITOS A PRAZO ― SEM CERTIFICADO Nº CÓDIGO: 4.01.90.00.4 POSICIONAMENTO: PASSIVO CIRCULANTE e PASSIVO EXIGÍVEL A LONGO ―PRAZO Depósitos FUNÇÃO: Registrar os depósitos sujeitos a condições definidas de prazo, juros e correção monetária, sem emissão de Certificado de Depósito Bancário. FUNCIONAMENTO: Creditada pelos depósitos captados, juros e correção monetária; Debitada pelas liquidações. SUBTÍTULOS: OBSERVAÇÕES: O banco deve manter controle dos limites de captação de depósitos a prazo, adotando subtítulos de uso interno.
 
 Circular nº. 698, de 27.05.82
 
-Nº CÓDIGO: 4.01.85.00.2 POSICIONAMENTO: PASSIVO CIRCULANTE ― Depósitos FUNÇÃO: Registrar os valores relativos a depósitos decorrentes que, por sua significação e características de transitoriedade, possam ensejar, nos balanços, acréscimos no volume global de depósitos. FUNCIONAMENTO: Creditada pelos depósitos captados ou transferências, bem como pelo produto de eventuais liquidações ou recompra de títu1os de renda fixa; Debitada pelas retiradas e baixas ou transferências, bem como pelo valor de eventuais revendas ou aplicações em títulos de renda fixa.
-
-OBSERVAÇÕES:
+Nº CÓDIGO: 4.01.85.00.2 POSICIONAMENTO: PASSIVO CIRCULANTE ― Depósitos FUNÇÃO: Registrar os valores relativos a depósitos decorrentes que, por sua significação e características de transitoriedade, possam ensejar, nos balanços, acréscimos no volume global de depósitos. FUNCIONAMENTO: Creditada pelos depósitos captados ou transferências, bem como pelo produto de eventuais liquidações ou recompra de títu1os de renda fixa; Debitada pelas retiradas e baixas ou transferências, bem como pelo valor de eventuais revendas ou aplicações em títulos de renda fixa. SUBTÍTULOS: OBSERVAÇÕES:
 
 Circular nº. 764, de 27.05.82

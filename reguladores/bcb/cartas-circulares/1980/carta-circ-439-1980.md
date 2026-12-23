@@ -52,9 +52,7 @@ Operações Ativas — 2
 
 Item alterado
 
-30 — O mapa de que trata o item anterior deve ser remetido ao Banco Central/De-
-
-data do balanço ou balancete em que se baseou.
+30 — O mapa de que trata o item anterior deve ser remetido ao Banco Central/De- partamento de Fiscalização do Mercado de Capitais, dentro dos 20 (vinte) dias subseqüentes à data do balanço ou balancete em que se baseou.
 
 SOCIEDADES DE ARRENDAMENTO MERCANTIL — 24
 
@@ -64,6 +62,4 @@ Limites — 4
 
 Item alterado
 
-11 — O mapa de que trata o item anterior deve ser remetido ao Banco Central/De-
-
-data do balanço ou do balancete em que se baseou.
+11 — O mapa de que trata o item anterior deve ser remetido ao Banco Central/De- partamento de Fiscalização do Mercado de Capitais, dentro dos 20 (vinte) dias subseqüentes à data do balanço ou do balancete em que se baseou.

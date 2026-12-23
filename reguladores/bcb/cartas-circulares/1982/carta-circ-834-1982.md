@@ -38,6 +38,8 @@ TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
 
 CAPÍTULO: Normas Gerais de Contabilidade e Auditoria – 9
 
+SEÇÃO: Disposições Preliminares – 1
+
 1 - A sociedade de crédito, financiamento e investimento deve levantar balancetes no último dia útil de cada mês, sendo que nos meses de junho e dezembro apura balanços semestrais. 2 - Nos balanços semestrais de junho e dezembro, a sociedade de crédito, financiamento e investimento deve, obrigatoriamente, proceder à correção monetária e à avaliação do investimento em coligadas e controladas, de que tratam os artigos 185 e 248 da Lei n. 6.404, de 15.12.76, e 39, § 1°., do Decreto-lei n. 1.598, de 26.12.77. (\*) 3 - A sociedade de crédito, financiamento e investimento deve remeter ao Banco Central cópia dos documentos a seguir relacionados, observados os seguintes prazos máximos: (\*)
 
 a) balancetes mensais (modelo analítico) - até o dia 20 (vinte) do mês subseqüente ao do seu levantamento;
@@ -47,6 +49,8 @@ b) balanços semestrais (modelo analítico), juntamente com as demonstrações d
 TÍTULO: SOCIEDADES CORRETORAS – 20
 
 CAPÍTULO: Normas Gerais de Contabilidade e Auditoria – 8
+
+SEÇÃO: Disposições Preliminares – 1
 
 1 - A sociedade corretora deve levantar balancetes no último dia útil de cada mês, sendo que nos meses de junho e dezembro apura balanços semestrais. (\*) 2 - Nos balanços semestrais de junho e dezembro, a sociedade corretora deve, obrigatoriamente, proceder à correção monetária e à avaliação do investimento em coligadas e controladas, de que tratam os artigos 185 e 248 da Lei n. 6,404, de 15.12.76, e 39, § 1°., do Decreto-lei n. 1.598, de 26.12.77. (\*) 3 - Também é obrigatória, para a sociedade corretora constituída por cotas de responsabilidade limitada ou sob a forma de firma individual, a incorporação ao capital social da correção monetária do capital realizado, no prazo máximo de 120 (cento e vinte) dias, contado a partir da data do balanço geral encerrado no mês de dezembro. 4 - A sociedade corretora deve remeter ao Banco Central cópia dos documentos a seguir relacionados, no prazo máximo de 15 (quinze) dias, a contar da data do seu levantamento: (\*)
 
@@ -86,6 +90,8 @@ TÍTULO: SOCIEDADES DISTRIBUIDORAS – 21
 
 CAPÍTULO: Normas Gerais de Contabilidade e Auditoria – 8
 
+SEÇÃO: Disposições Preliminares – 1
+
 1 - A sociedade distribuidora deve levantar balancetes no último dia útil de cada mês, sendo que nos meses de junho e dezembro apura balanços semestrais. (\*) 2 - Nos balanços semestrais de junho e dezembro, a sociedade distribuidora deve, obrigatoriamente, proceder à correção monetária e à avaliação do investimento em coligadas e controladas, de que tratam os artigos 185 e 248 da Lei n. 6.404, de 15.12.76, e 39, § 1°., do Decreto-lei n. 1.598, de 26.12.77. (\*) 3 - Também é obrigatória, para a sociedade distribuidora constituída por cotas de responsabilidade limitada ou sob a forma de firma individual, a incorporação ao capital social da correção monetária do capital realizado, no prazo máximo de 120 (cento e vinte) dias, contado a partir da data do balanço geral encerrado no mês de dezembro. 4 - A sociedade distribuidora deve remeter ao Banco Central cópia dos documentos a seguir relacionados, observados os seguintes prazos máximos: (\*)
 
 a) balancetes mensais (modelo analítico) - até o dia 20 (vinte) do mês subseqüente ao do seu levantamento;
@@ -118,6 +124,8 @@ TÍTULO: SOCIEDADES DE INVESTIMENTO – D.L. n. 1.401 – 22
 
 CAPÍTULO: Normas Gerais de Contabilidade e Auditoria – 9
 
+SEÇÃO: Disposições Preliminares – 1
+
 1 - A sociedade de investimento - D.L. n. 1.401 está sujeita às normas de escrituração, demonstração financeira, apuração de lucros e auditoria expedidas pelo Conselho Monetário Nacional e pelo Banco Central. 2 - A sociedade de investimento - D.L. n. 1.401 deve levantar balancetes mensais e balanços semestrais, estes em 31 de março e 30 de setembro de cada ano. 3 - Até o dia 15 (quinze) de cada mês, a sociedade de investimento - D.L. 1.401 deve remeter ao Banco Central seu balancete analítico do mês anterior, acompanhado de demonstrativo da composição da carteira que deve especificar, entre outros, os seguintes dados sobre os títulos e valores mobiliários:
 
 a) quantidade;
@@ -140,6 +148,8 @@ TÍTULO: SOCIEDADES DE ARRENDAMENTO MERCANTIL – 24
 
 CAPÍTULO: Normas Gerais de Contabilidade e Auditoria – 9
 
+SEÇÃO: Disposições Preliminares – 1
+
 1 - A sociedade de arrendamento mercantil deve levantar balancetes no último dia útil de cada mas, sendo que nos meses de junho e dezembro apura balanços semestrais. 2 - Nos balanços semestrais de junho e dezembro, a sociedade de arrendamento mercantil deve, obrigatoriamente, proceder à correção monetária e à avaliação do investimento em coligadas e controladas, de que tratam os artigos 185 e 248 da Lei n. 6.404, de 15.12.76, e 39,
 
 § 1°., do Decreto-lei n. 1.598, de 26.12.77. (\*) 3 - A sociedade de arrendamento mercantil deve remeter ao Banco Central cópia dos documentos a seguir relacionados, observados os seguintes prazos máximos: (\*)
@@ -157,5 +167,7 @@ Atualização MNI nº 656, de 30.11.82
 TÍTULO: SOCIEDADES DE CRÉDITO IMOBILIÁRIO – 27
 
 CAPÍTULO: Normas Gerais de Contabilidade e Auditoria – 6
+
+SEÇÃO: Disposições Preliminares – 1
 
 1 - A sociedade de crédito imobiliário deve enviar seus balancetes e balanços ao Banco Central e ao Banco Nacional da Habitação, até 30 (trinta) dias após o seu levantamento. 2 - Nos balanços semestrais de junho e dezembro a sociedade de crédito imobiliário deve, obrigatoriamente, proceder à correção monetária, de que tratam os artigos 185 da Lei n. 6.404, de 15.12.76, e 39, § 1°., do Decreto-lei n. 1.598, de 26.12.77. 3 - A sociedade de crédito imobiliário deve publicar, no Diário Oficial da União ou da Unidade Federativa onde estiver localizada sua sede, bem como em jornal de grande circulação editado naquele local, as demonstrações financeiras e o parecer dos auditores independentes.

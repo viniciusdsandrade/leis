@@ -62,6 +62,10 @@ d) não haver sofrido protestos de títulos e nem ter sido condenado em ação j
 
 TÍTULO: CAIXAS ECONÔMICAS – 11
 
+CAPÍTULO: Administração – 4
+
+SEÇÃO:
+
 e) não estar incluído no Cadastro de Emitentes de Cheques sem Fundo; (Res. 1.021-IV-e)
 
 f) não ser falido, concordatário ou insolvente, nem ter pertencido à administração de firmas ou sociedades que se tenham subordinado àqueles regimes; (Res. 1.021-IV-f)
@@ -73,6 +77,10 @@ h) não exercer cargo de direção em cooperativa de crédito ou cooperativa mis
 5 – Nas hipóteses das alíneas “a”, “d”, “e”, “f” e “g” do item anterior, o Banco Central pode examinar e avaliar a situação individual do pretendente, com vistas a aceitar ou recusar seu nome. (Res. 1.02-V)
 
 TÍTULO: CAIXAS ECONÔMICAS – 11
+
+CAPÍTULO: Administração – 4
+
+SEÇÃO:
 
 6 - Os atos relativos à eleição ou nomeação (inclusive renúncias, remanejamentos de cargos e afastamentos temporários) de membros de órgãos estatutários devem ser objeto de comunicação ao Banco Central/Departamento de Organização e Autorizações Bancárias ou Departamento Regional a que estiver jurisdicionada a sede de caixa econômica, no prazo de 15 (quinze) dias de sua ocorrência, acompanhados dos formulários conforme documento n. 1 deste
 
@@ -98,6 +106,10 @@ b) nos casos de afastamentos, temporários ou definitivos, excetuados os decorre
 
 TÍTULO: CAIXAS ECONÔMICAS – 11
 
+CAPÍTULO: Administração – 4
+
+SEÇÃO:
+
 14 - A posse dos membros de órgãos estatutários depende da aceitação prévia dos seus nomes pelo Banco Central. (Res. 1.021-VIII-b)
 
 15 - O afastamento temporário de membros dos órgãos estatutários mio os exclui das vedações aplicáveis iguales em exercício. (Res. 1.021-VII - § único)
@@ -113,6 +125,10 @@ TÍTULO: CAIXAS ECONÔMICAS – 11
 20 - Ressalva-se das disposições contidas neste capitulo a Caixa Econômica Federal, cujos administradores são escolhidos na forma da legislação em vigor. (Res. 1.021-XI)
 
 TÍTULO: BANCOS DE DESENVOLVIMENTO - 13
+
+CAPÍTULO: Administração – 4
+
+SEÇÃO:
 
 1 - O banco de desenvolvimento está sujeita às normas de organização e de administração previstas na legislação específica, na legislação referente às sociedades anônimas e, no que couber, às demais normas aplicáveis is sociedades mercantis em geral. (Res. 469)
 
@@ -140,6 +156,10 @@ b) mio estar impedido por lei especiais, mexi ter sido condenado por crime falim
 
 TÍTULO: BANCOS DE DESENVOLVIMENTO - 13
 
+CAPÍTULO: Administração – 4
+
+SEÇÃO:
+
 economia popular, a fé pública ou a propriedade, ou pena criminal que vede, ainda que temporariamente, o acesso a cargos públicos; (Res. 1.021-IV-b)
 
 c) não estar inabilitado para cargos de administração em instituições financeiras e demais entidades autorizadas a funcionar pelo Banco Central, sociedade seguradora, entidades de previdência privada ou companhias abertas; (Res. 1.021-IV-c)
@@ -157,6 +177,10 @@ IV-g) (\*)
 h) não exercer cargo de direção em cooperativa de crédito ou cooperativa mista com seção de crédito. (Res. 1.021-IV-h)
 
 TÍTULO: BANCOS DE DESENVOLVIMENTO - 13
+
+CAPÍTULO: Administração – 4
+
+SEÇÃO:
 
 7 – Nas hipóteses das alíneas “a”, “d”, “e”, “f” e “g” do item anterior, o Banco Central pode examinar e avaliar a situação individual do pretendente, com vistas a aceitar ou recusar seu nome. (Res. 1.021-V)
 
@@ -180,6 +204,10 @@ b) nos casos de afastamentos, temporários ou definitivos, excetuados os decorre
 
 TÍTULO: BANCOS DE DESENVOLVIMENTO - 13
 
+CAPÍTULO: Administração – 4
+
+SEÇÃO:
+
 15 - A observância da determinação acima deverá constar da ata do conclave deliberativo da eleição ou, no caso de nomeação será objeto de declaração expressa, apresentada na instrução do processo. (Circ. 1.105-1-c)
 
 16 - Os atos relativos à eleição ou nomeação serão recusados pelo Banco Central quando não atendidas as condições de aceitação prévia para o exercício dos cargos. (Circ. 1.105- 1-d)
@@ -189,6 +217,10 @@ TÍTULO: BANCOS DE DESENVOLVIMENTO - 13
 18 - O afastamento temporário de membros dos órgãos estatutários mio os exclui das vedações aplicáveis Aqueles em exercício. (Res. 1.021-VII - § único)
 
 TÍTULO: BANCOS DE DESENVOLVIMENTO - 13
+
+CAPÍTULO: Administração – 4
+
+SEÇÃO:
 
 19 - Cabe ao Banco Central, quando houver indícios de cometimento de Infração incompatível com o exercício do cargo pare o qual foi eleito ou nomeado, ao instaurar o competente processo administrativo, determinar ao banco de desenvolvimento e imediato afastamento do administrador indiciado, até a conclusão do aludido processo administrativo. Não concluído o processo no prazo de 120 (cento e vinte) dias, o administrador poderá ser reintegrado em suas funções. (Res. 1.021-X)
 
@@ -218,9 +250,17 @@ d) serviços financeiros.
 
 TÍTULO: BANCOS DE DESENVOLVIMENTO - 13
 
+CAPÍTULO: Administração – 4
+
+SEÇÃO:
+
 27 - Ressalva-se das disposições contidas neste capítulo o Banco Nacional de Desenvolvimento Econômico e Social (BNDES), cujos administradores são escolhidos na forma da Legislação em vigor. (Res.1.021-XI)
 
 TÍTULO: BANCOS COMERCIAIS - 16
+
+CAPÍTULO: Administração – 4
+
+SEÇÃO:
 
 1 - O banco comercial quando sujeito às normas da organização e de administração previstas na legislação especifica, na legislação referente às sociedades anônimas e, no que couber, às demais normas aplicáveis às sociedades mercantis em gerei. (Res. 469)
 
@@ -248,6 +288,10 @@ a) ter reputação ilibada, aferida através do exame de informações cadastrai
 
 TÍTULO: BANCOS COMERCIAIS - 16
 
+CAPÍTULO: Administração – 4
+
+SEÇÃO:
+
 b) não estar impedido por lei especial, nem ter sido condenado por crime falimentar, de prevaricação, de corrupção, ativa ou passiva, de concussão, de peculato, contra a economia popular, a fé pública ou a propriedade, ou pena criminal que vede, ainda que temporariamente, o acesso a cargos públicos; (Res. 1.021-IV-b)
 
 c) não estar inabilitado para cargos de administração em instituições financeiras e demais entidades autorizadas a funcionar pelo Banco Central, sociedades seguradoras, entidades de previdência privada ou companhias abertas; (Res. 1.021-IV-e)
@@ -263,6 +307,10 @@ g) não ter participado da administração de entidade sujeita ao controle e fis
 IV-g)
 
 TÍTULO: BANCOS COMERCIAIS - 16
+
+CAPÍTULO: Administração – 4
+
+SEÇÃO:
 
 h) não exercer cargo de direção em cooperativa de crédito ou cooperativa mista com seção de crédito. (Res. 1.021-IV-h)
 
@@ -288,6 +336,10 @@ b) nos casos de afastamentos, temporários ou definitivos, excetuados os decorre
 
 TÍTULO: BANCOS COMERCIAIS - 16
 
+CAPÍTULO: Administração – 4
+
+SEÇÃO:
+
 15 - Os atos relativos à eleição eu nomeação seria recusados pelo Banco Central quando mio atendidas as condições de aceitação prévia para o exercício dos cargos. (Circ. 1.105- 1-d)
 
 16 - A posse dos membros de órgãos estatutários depende da aceitação prévia doa seus nomes pelo Banco Central. (Res. 1.021-VIII-b)
@@ -299,6 +351,10 @@ TÍTULO: BANCOS COMERCIAIS - 16
 19 - Cabe ao Banco Central, quando houver indícios de cometimento de infração incompatível com o exercício do cargo para o qual foi eleito ou nomeado, ao instaurar o competente processo administrativo, determinar ao banco comercial o imediato afastamento do administrador indiciado, até a conclusão do aludido processo administrativo. Não concluído o processo no prazo de 120 (cento e vinte) dias, o administrador poderá ser reintegrado em suas funções. (Res. 1.021-X)
 
 TÍTULO: BANCOS COMERCIAIS - 16
+
+CAPÍTULO: Administração – 4
+
+SEÇÃO:
 
 20 - Na eventualidade de casos de pretendentes a administradores que não se enquadrem perfeitamente nas disposições dos itens 4, 5 e 8, embora possas apresentar condições de capacitação técnica compatíveis com o exercício das funções pretendidas, somente o Conselho Monetário Nacional poderá decidir pela aprovação, ou não, de seus nomes. (Res. 1.021-XII)
 

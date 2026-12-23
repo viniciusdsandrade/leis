@@ -26,10 +26,8 @@ a) a entrega do documento n° 5 não se efetivar até o encerramento do horário
 
 b) falta de disponibilidade na conta-corrente do cliente até o encerramento do horário acima mencionado. 3. Em conseqüência, encontram-se anexas as folhas necessárias à atualização do Manual de Normas e Instruções (MNI). D.O.U. 04.08.81 Rio de Janeiro (RJ), 03 de agosto de 1981 DEPARTAMENTO DE OPERAÇÕES COM TÍTULOS E VALORES MOBILIÁRIOS Carlos Alberto Reis Queiroz Chefe Este texto não substitui o publicado no DOU e no Sisbacen. ATUALIZAÇÃO MNI N° 564 REGULAMENTOS E DISPOSIÇÕES ESPECIAIS — 4 Sistema Especial de Liquidação e de Custódia de LTN — 5 Documentos alterados Documento n° 5
 
-TÍTULO: AUTORIZAÇÃO PARA DÉBITO EM CONTA DE DEPÓSITOS À VISTA
+TÍTULO: AUTORIZAÇÃO PARA DÉBITO EM CONTA DE DEPÓSITOS À VISTA Alteração
 
 Este documento é utilizado para autorizar todos os débitos feitos nas contas de depósitos à vista de clientes (conta-2), relativos a operações liquidadas por meio do Sistema Especial de Liquidação e de Custódia e está disponível nas agências dos bancos custodiantes participantes do mencionado Sistema. O documento deve ser entregue, até o encerramento do horário bancário para o público, na agência onde o cliente mantém sua conta. Documento n° 8
 
-TÍTULO: SISTEMA ESPECIAL DE LIQUIDAÇÃO E DE CUSTÓDIA DE LTN
-
-Este documento é utilizado para instruir todas as operações comandadas por meio do Sistema. Em operações que envolvam a movimentação da conta “CLIENTE-2”, este documento deve ser entregue, até às 14 horas, na dependência do banco sacado onde são centralizadas as operações de mercado aberto, ou na sua agência principal da praça da instituição interveniente que não tenha representação no Rio de Janeiro.
+TÍTULO: SISTEMA ESPECIAL DE LIQUIDAÇÃO E DE CUSTÓDIA DE LTN Alteração Este documento é utilizado para instruir todas as operações comandadas por meio do Sistema. Em operações que envolvam a movimentação da conta “CLIENTE-2”, este documento deve ser entregue, até às 14 horas, na dependência do banco sacado onde são centralizadas as operações de mercado aberto, ou na sua agência principal da praça da instituição interveniente que não tenha representação no Rio de Janeiro.

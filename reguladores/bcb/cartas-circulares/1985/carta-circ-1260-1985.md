@@ -77,6 +77,8 @@ c) início nunca antes das 9:00 (nove) horas e encerramento, no máximo, às 16:
 
 TÍTULO: CAIXAS ECONÔMICAS – 11
 
+CAPÍTULO: Dependências – 5
+
 SEÇÃO: Horário de Funcionamento -6
 
 6 - Na quarta-feira de cinzas, o horário de funcionamento das caixas econômicas será das 12:00 às 18:00 horas, com um mínimo de 3 (três) horas para atendimento ao público.
@@ -102,6 +104,8 @@ b) em caso de reincidência, multa pecuniária de 200 (duzentas) vezes o MVR, be
 11 - No curso da ação fiscalizadora deste Banco Central, se for constatada inobservância às normas contidas nesta seção, será lavrado o respectivo auto de infração e fixado o prazo de 30 (trinta) dias para manifestação da instituição. (\*)
 
 TÍTULO: BANCOS DE DESENVOLVIMENTO – 13
+
+CAPÍTULO: Dependências – 5
 
 SEÇÃO: Horário de Funcionamento - 3
 
@@ -143,6 +147,8 @@ c) inicio nunca antes das 9:00 (nove) horas e encerramento, no máximo, às 16:0
 
 TÍTULO: BANCOS DE DESENVOLVIMENTO – 13
 
+CAPÍTULO: Dependências – 5
+
 SEÇÃO: Horário de Funcionamento - 3
 
 7 - Em 31 de dezembro não haverá expediente para o público, admitindo-se, somente, operações entre instituições financeiras.(\*)
@@ -164,6 +170,8 @@ b) em caso de reincidência, multa pecuniária de 200 (duzentas) vezes o MVR, be
 10 - No curso da ação fiscalizadora deste Banco Central, se for constatada inobservância às normas contidas nesta seção, será lavrado o respectivo auto de infração e fixado o prazo de 30 (trinta) dias para manifestação da instituição. (\*)
 
 TÍTULO: BANCOS COMERCIAIS - 16
+
+CAPÍTULO: Dependências – 5
 
 SEÇÃO: Agências - 2
 

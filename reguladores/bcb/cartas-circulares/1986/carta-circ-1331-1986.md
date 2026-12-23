@@ -446,6 +446,8 @@ e) simultaneamente à venda de Letras do Tesouro Nacional custodiadas no Banco C
 
 TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO - 19
 
+CAPÍTULO: Normas Operacionais - 7
+
 SEÇÃO: Limites - 4
 
 1 - O limite de endividamento da sociedade de crédito, financiamento e investimento estão fixados em montante equivalente a 12 (doze) vezes o patrimônio líquido ajustado, observado o seguinte:
@@ -487,6 +489,8 @@ a) 10% (dez por cento) do total das aplicações, desde que a responsabilidade d
 b) 25% (vinte e cinco por cento) do total das aplicações, no caso de operações em que as respectivas letras de câmbio sejam sacadas pelas firmas vendedores, na qualidade de interveniente-sacadoras, desde que o crédito concedido a cada cliente da vendedora não ultrapasse 0,05% (cinco centésimos por cento do total da aplicação; e
 
 TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO - 19
+
+CAPÍTULO: Normas Operacionais - 7
 
 SEÇÃO: Limites - 4
 
