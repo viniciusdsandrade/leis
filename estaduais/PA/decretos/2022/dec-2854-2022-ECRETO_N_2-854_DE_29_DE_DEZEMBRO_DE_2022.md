@@ -138,7 +138,7 @@ IV - nas operações com óleo diesel A ou GLP, o imposto caberá a UF onde ocor
 
 V - nas operações interestaduais com B100 ou GLGN, inclusive o contido nas misturas de GLP/GLGN, destinadas a não contribuinte, o imposto caberá à UF de origem; \*Inciso com redação alterada pelo Decreto nº 3.054, de 02 de maio de 2023, publicado no DOE Nº 35.384, de 03/05/2023.
 
-“Art. 3º .............................. ..........................................
+\*A redação anterior continha o seguinte teor: “Art. 3º .............................. ..........................................
 
 V - nas operações interestaduais com B100 ou GLGN, destinadas a não contribuinte, o imposto caberá a UF de origem;”
 
@@ -176,7 +176,7 @@ a) do dia 1º até o dia 5 do mês, a média apurada no segundo mês imediatamen
 
 b) do dia 6 até o último dia do mês, a média apurada no mês imediatamente anterior ao da remessa. \*Inciso II, do § 3º, do Art. 3º teve a redação alterada pelo Decreto nº 3.639, de 10 de janeiro de 2024, publicado no DOE Nº 35.676, DE 11/01/2024.
 
-“Art. 3º ...........................
+\*A redação anterior continha o seguinte teor: “Art. 3º ...........................
 
 **§ 3º** .................................
 
@@ -262,17 +262,17 @@ II - da saída de combustível de estabelecimento de contribuinte, exceto se imp
 
 I - para o diesel e biodiesel, em R$ 1,17; II - para o GLP/GLGN, inclusive o derivado do gás natural, em R$ 1,47. \*Inciso I com redação alterada pelo Decreto nº 5.035, de 13 de novembro de 2025, publicado no DOE Nº 36.435, de 14/11/2025.
 
-“Art. 8º ..............................
+\*A redação anterior continha o seguinte teor: “Art. 8º ..............................
 
 I - para o diesel e biodiesel, em R$ 1,12; e II - para o GLP/GLGN, inclusive o derivado do gás natural, em R$ 1,39. \*Inciso I com redação alterada pelo Decreto nº 4.448, de 31 de janeiro de 2025, publicado no DOE Nº 36.121, de 31/01/2025 – EDIÇÃO EXTRA.
 
-“Art. 8º ..............................
+\*A redação anterior continha o seguinte teor: “Art. 8º ..............................
 
 I - para o diesel e biodiesel, em R$ 1,0635;”
 
 II - para o GLP/GLGN, inclusive o derivado do gás natural, em R$ 1,4139. \*Incisos I e II com redação alterada pelo Decreto nº 3.507, de 21 de novembro de 2023, publicado no DOE Nº 35.617, de 22/11/2023.
 
-“Art. 8º ..............................
+\*A redação anterior continha o seguinte teor: “Art. 8º ..............................
 
 I - para o diesel e biodiesel, em R$ 0,9456;
 
@@ -296,7 +296,7 @@ a) do importador de Óleo Diesel A:
 
 \*Item 2, do inciso I, do Art. 11 teve a redação alterada pelo Decreto nº 3.054, de 02 de maio de 2023, publicado no DOE Nº 35.384, de 03/05/2023.
 
-“Art. 11. ..............................
+\*A redação anterior continha o seguinte teor: “Art. 11. ..............................
 
 I - ...............................
 
@@ -322,7 +322,7 @@ b) de destino do Óleo Diesel B resultante da mistura de Óleo Diesel A com B100
 
 2. correspondente à proporção definida na alínea “c” do inciso VI do caput do art. 3º, do imposto do B100, nos termos do art. 12; \*Item 2, do inciso II, do Art. 11 teve a redação alterada pelo Decreto nº 3.054, de 02 de maio de 2023, publicado no DOE Nº 35.384, de 03/05/2023.
 
-“Art. 11. ..............................
+\*A redação anterior continha o seguinte teor: “Art. 11. ..............................
 
 II - .......................................
 
@@ -336,7 +336,7 @@ c) de origem do GLGN:
 
 2. GLGNi (Importado), correspondente à proporção definida na alínea “a” do inciso VI do caput do art. 3º, nos casos em que a importação tenha ocorrido com diferimento, inclusive nas saídas de produto recebido de outro estabelecimento em transferência; \*Alínea “c”, do inciso II, do Art. 11 teve a redação alterada pelo Decreto nº 4.819, de 22 de julho de 2025, publicado no DOE Nº 36.307, de 23/07/2025.
 
-“Art. 11. ..............................
+\*A redação anterior continha o seguinte teor: “Art. 11. ..............................
 
 II - ........................................ ..............................................
 
@@ -348,7 +348,7 @@ d) de destino do GLP, do GLGN ou do GLP/GLGN:
 
 2. correspondente à proporção definida na alínea “c” do inciso VI do caput do art. 3º para o GLGNn (Nacional) comercializado puro ou contido na mistura; \*Item 2, da alínea “d”, do inciso II, do Art. 11 teve a redação alterada pelo Decreto nº 4.819, de 22 de julho de 2025, publicado no DOE Nº 36.307, de 23/07/2025.
 
-“Art. 11. ..............................
+\*A redação anterior continha o seguinte teor: “Art. 11. ..............................
 
 II - ........................................ ..............................................
 
@@ -366,17 +366,15 @@ IV - nas operações indicadas no § 2º do art. 4°, em relação ao volume de 
 
 **§ 1º** O recolhimento do imposto nas operações de importação de óleo diesel A, inclusive da parcela retida sobre o B100 que compuser a mistura do óleo diesel B, bem como nas operações com GLP e GLGN, realizadas pela refinaria de petróleo, pela CPQ ou, exclusivamente para GLP e GLGN, pela UPGN, fica diferido, devendo ser recolhido na operação subsequente, devidamente tributada nos termos deste Decreto. \*§ 1º, do Art. 11 teve a redação alterada pelo Decreto nº 4.819, de 22 de julho de 2025, publicado no DOE Nº 36.307, de 23/07/2025.
 
-“Art. 11. ..............................
+\*A redação anterior continha o seguinte teor: “Art. 11. ..............................
 
-**§ 1º** O recolhimento do imposto nas operações de importação de óleo diesel A, inclusive a parcela retida sobre o B100 que vier a compor a mistura do óleo diesel B, GLP e GLGN realizadas pela refinaria de petróleo e pela CPQ fica diferido, devendo ser recolhido por ocasião da operação subsequente, devidamente tributada nos termos deste decreto.” \*§ 1º do Art. 11 teve a redação alterada pelo Decreto nº 3.054, de 02 de maio de 2023, publicado no DOE Nº 35.384, de 03/05/2023.
-
-“Art. 11. .............................. ..............................................
+**§ 1º** O recolhimento do imposto nas operações de importação de óleo diesel A, inclusive a parcela retida sobre o B100 que vier a compor a mistura do óleo diesel B, GLP e GLGN realizadas pela refinaria de petróleo e pela CPQ fica diferido, devendo ser recolhido por ocasião da operação subsequente, devidamente tributada nos termos deste decreto.” \*§ 1º do Art. 11 teve a redação alterada pelo Decreto nº 3.054, de 02 de maio de 2023, publicado no DOE Nº 35.384, de 03/05/2023. \*A redação anterior continha o seguinte teor: “Art. 11. .............................. ..............................................
 
 **§ 1º** Fica diferido o recolhimento do imposto nas operações de importação de óleo diesel “A”, GLP e GLGN realizadas pela refinaria de petróleo e suas bases, pela CPQ, pela UPGN e pelo formulador de combustíveis, devendo ser recolhido por ocasião da operação subsequente.”
 
 **§ 1º-A** Tratando-se de bases vinculadas à refinaria de petróleo ou à UPGN, o diferimento no recolhimento do imposto nas operações de importação dos produtos mencionados no § 1º deste artigo somente ocorrerá se a importação for realizada na unidade federada onde houver instalada a UPGN ou a refinaria de petróleo, assim entendida como a pessoa jurídica com uma ou mais instalações de refino de petróleo autorizadas pela ANP (Resolução ANP no 43/2009). \*§ 1º-A, do Art. 11 teve a redação alterada pelo Decreto nº 4.819, de 22 de julho de 2025, publicado no DOE Nº 36.307, de 23/07/2025.
 
-“Art. 11. ..............................
+\*A redação anterior continha o seguinte teor: “Art. 11. ..............................
 
 **§ 1º-A** Tratando-se de bases vinculadas a refinaria de petróleo, o diferimento no recolhimento do imposto nas operações de importação dos produtos mencionados no § 1º deste artigo somente ocorrerá se a importação for realizada na unidade federada onde houver instalada refinaria de petróleo, assim entendida como a pessoa jurídica com uma ou mais instalações de refino de petróleo autorizadas pela ANP (Resolução ANP nº 43/2009).” \*§ 1º-A acrescido ao Art. 11 através do Decreto nº 3.054, de 02 de maio de 2023, publicado no DOE Nº 35.384, de 03/05/2023.
 
@@ -388,7 +386,7 @@ IV - nas operações indicadas no § 2º do art. 4°, em relação ao volume de 
 
 **§ 3º** À exceção do § 1º deste artigo, fica vedada a concessão de tratamento tributário que dispense o recolhimento do imposto no desembaraço aduaneiro de combustíveis de que trata este decreto em relação às operações realizadas pelo importador, conforme inciso VI do caput do art. 4º, e pelo distribuidor de combustíveis. \*§ 3º, do Art. 11 teve a redação alterada pelo Decreto nº 3.054, de 02 de maio de 2023, publicado no DOE Nº 35.384, de 03/05/2023.
 
-“Art. 11. .............................. ..............................................
+\*A redação anterior continha o seguinte teor: “Art. 11. .............................. ..............................................
 
 **§ 3º** À exceção dos §§ 2º e 3º deste artigo, fica vedada a concessão de tratamento tributário que dispense o recolhimento do imposto no desembaraço aduaneiro de combustíveis de que trata este Decreto em relação às operações realizadas pelo importador, conforme inciso VI do caput do art. 4º, e pelo distribuidor de combustíveis.”
 
@@ -420,7 +418,7 @@ II - à refinaria de petróleo ou suas bases, nas operações com Óleo Diesel B
 
 \*Art. 12, § 1º e caput do § 2º tiveram a redação alterada pelo Decreto nº 3.054, de 02 de maio de 2023, publicado no DOE Nº 35.384, de 03/05/2023.
 
-“Art. 12. Fica atribuída à refinaria de petróleo ou suas bases, a CPQ, a UPGN, ao Formulador de Combustíveis e ao importador, nas operações com Óleo Diesel A a responsabilidade pela retenção e pelo recolhimento do ICMS incidente nas importações de B100 ou sobre as saídas do estabelecimento produtor de B100.
+\*A redação anterior continha o seguinte teor: “Art. 12. Fica atribuída à refinaria de petróleo ou suas bases, a CPQ, a UPGN, ao Formulador de Combustíveis e ao importador, nas operações com Óleo Diesel A a responsabilidade pela retenção e pelo recolhimento do ICMS incidente nas importações de B100 ou sobre as saídas do estabelecimento produtor de B100.
 
 **§ 1º** O valor do imposto de que trata este artigo deverá ser retido englobadamente com o imposto devido pelas operações com Óleo Diesel A, de forma que componha integralmente o imposto devido as UF de destino do Óleo Diesel B resultantes da mistura, e o imposto devido as UF de origem do B100;
 
@@ -434,7 +432,7 @@ III - IM: índice de mistura do B100 no Óleo Diesel B instituído pelo órgão 
 
 IV - ALIQ: alíquota específica sobre o B100; \*Inciso IV, do § 2º, do Art. 12, teve a redação alterada pelo Decreto nº 3.054, de 02 de maio de 2023, publicado no DOE Nº 35.384, de 03/05/2023.
 
-“Art. 12. ...............................
+\*A redação anterior continha o seguinte teor: “Art. 12. ...............................
 
 **§ 2º** .......................................
 
@@ -444,7 +442,7 @@ V - PDEST: proporção devida à UF de destino definida na alínea “c” do in
 
 **§ 3º** O imposto retido nos termos deste artigo será recolhido em favor da UF de destino do Óleo Diesel B resultante da mistura, na proporção definida na alínea “c” do inciso VI do caput do art. 3º, nos prazos previstos no art. 11. \*§ 3º, do art. 12 teve a redação alterada pelo Decreto nº 3.054, de 02 de maio de 2023, publicado no DOE Nº 35.384, de 03/05/2023.
 
-“Art. 12. ..............................
+\*A redação anterior continha o seguinte teor: “Art. 12. ..............................
 
 **§ 3º** O imposto retido nos termos deste artigo será recolhido:
 
@@ -468,7 +466,7 @@ II - englobadamente com o imposto cobrado sobre o Óleo Diesel A, em favor da UF
 
 **Art. 13.** O recolhimento do imposto referente às operações de que trata este Decreto caberá: \*O caput do art. 13 teve a redação alterada pelo Decreto nº 3.054, de 02 de maio de 2023, publicado no DOE Nº 35.384, de 03/05/2023.
 
-“Art. 13. O recolhimento do imposto referente às operações de que trata este convênio caberá:”
+\*A redação anterior continha o seguinte teor: “Art. 13. O recolhimento do imposto referente às operações de que trata este convênio caberá:”
 
 I - à refinaria de petróleo ou suas bases, CPQ, UPGN e Formulador de Combustíveis, decorrentes de suas operações próprias com Óleo Diesel A:
 
@@ -484,7 +482,7 @@ b) em relação ao ICMS devido a UF de destino do Óleo Diesel B, nos termos da 
 
 II - à refinaria de petróleo ou suas bases, CPQ, UPGN e Formulador de Combustíveis, decorrentes de operações com Óleo Diesel A importado por outros contribuintes: \*O caput do inciso II do art. 13 teve a redação alterada pelo Decreto nº 3.054, de 02 de maio de 2023, publicado no DOE Nº 35.384, de 03/05/2023.
 
-“Art. 13. ............................... ..............................................
+\*A redação anterior continha o seguinte teor: “Art. 13. ............................... ..............................................
 
 II - à refinaria de petróleo ou suas bases, CPQ, UPGN e Formulador de Combustíveis, decorrentes de operações com Óleo Diesel A importado:”
 
@@ -498,7 +496,7 @@ a) em relação ao ICMS devido a UF de origem, quando diversa da UF do importado
 
 b) em relação ao ICMS devido à UF de destino do Óleo Diesel B, quando diversa da UF do importador do Óleo Diesel A, nos termos da alínea “b” do inciso II do caput do art. 11, observado o art. 12; \*A alínea “b”, do inciso II, do art. 13 teve a redação alterada pelo Decreto nº 3.054, de 02 de maio de 2023, publicado no DOE Nº 35.384, de 03/05/2023.
 
-“Art. 13. ............................ ...........................................
+\*A redação anterior continha o seguinte teor: “Art. 13. ............................ ...........................................
 
 II - ...................................... ............................................
 
@@ -512,7 +510,7 @@ a) de origem do GLGN comercializado puro ou na mistura de GLP/GLGN, nos termos d
 
 b) de destino do GLP ou do GLGN comercializados puros ou da mistura de GLP/GLGN, nos termos da alínea “d” do inciso II do caput do art. 11; \*As alíneas “a” e “b”, do inciso III, do art. 13 tiveram a redação alterada pelo Decreto nº 4.819, de 22 de julho de 2025, publicado no DOE Nº 36.307, de 23/07/2025.
 
-“Art. 13. ............................ ...........................................
+\*A redação anterior continha o seguinte teor: “Art. 13. ............................ ...........................................
 
 III - ...................................
 
@@ -530,13 +528,13 @@ V - ao importador ou produtor nacional de biocombustível em relação ao ICMS d
 
 **Parágrafo único.** Para fins de registro na Escrituração Fiscal Digital - EFD - o imposto destacado nos documentos fiscais, na tributação monofásica, será lançado na apuração de ICMS relativo à substituição tributária - ICMS-ST, exceto a parcela da tributação do B100 devido à UF de origem, nos termos do inciso V do caput deste artigo, que será lançada na apuração de ICMS referente às operações próprias, enquanto não desenvolvida apuração própria do regime tributário monofásico. \* Parágrafo único deste Art. 13 teve a redação alterada através do Decreto nº 3.639, de 10 de janeiro de 2024, publicado no DOE Nº 35.676, de 11/01/2024.
 
-“Art. 13. ...................................
+\*A redação anterior continha o seguinte teor: “Art. 13. ...................................
 
 **Parágrafo único.** O imposto destacado nos documentos fiscais, na tributação monofásica, será lançado na apuração de ICMS relativo à substituição tributária - ICMS-ST.” \*Inciso V e Parágrafo único acrescidos ao Art. 13 através do Decreto nº 3.054, de 02 de maio de 2023, publicado no DOE Nº 35.384, de 03/05/2023.
 
 CAPÍTULO III DAS OPERAÇÕES SUBSEQUENTES À OPERAÇÃO TRIBUTADA \*Descrição dada ao Capítulo III teve redação alterada através do Decreto nº 3.054, de 02 de maio de 2023, publicado no DOE Nº 35.384, de 03/05/2023.
 
-“CAPÍTULO III DAS OPERAÇÕES SUBSEQUENTES À OPERAÇÃO TRIBUTADA COM COMBUSTÍVEIS DERIVADOS DE PETRÓLEO”
+\*A redação anterior continha o seguinte teor: “CAPÍTULO III DAS OPERAÇÕES SUBSEQUENTES À OPERAÇÃO TRIBUTADA COM COMBUSTÍVEIS DERIVADOS DE PETRÓLEO”
 
 **Art. 14.** O disposto neste capítulo aplica-se às operações subsequentes à tributação monofásica, inclusive àquelas com atribuição de responsabilidade pela retenção e pelo recolhimento do ICMS incidente sobre as importações ou sobre as saídas do estabelecimento produtor de B100 nos termos do art. 12.
 
@@ -544,7 +542,7 @@ CAPÍTULO III DAS OPERAÇÕES SUBSEQUENTES À OPERAÇÃO TRIBUTADA \*Descrição
 
 I - quando efetuar operações internas ou interestaduais com combustível derivado de petróleo, B100 ou GLGN: \*Caput do Art. 15 e caput do seu inciso I tiveram redação alterada através do Decreto nº 3.054, de 02 de maio de 2023, publicado no DOE Nº 35.384, de 03/05/2023.
 
-“Art. 15. O estabelecimento que tiver importado ou recebido combustível derivado de petróleo ou GLGN diretamente do contribuinte sujeito passivo da tributação monofásica, deverá:
+\*A redação anterior continha o seguinte teor: “Art. 15. O estabelecimento que tiver importado ou recebido combustível derivado de petróleo ou GLGN diretamente do contribuinte sujeito passivo da tributação monofásica, deverá:
 
 I - quando efetuar operações internas ou interestaduais com combustível derivado de petróleo puro ou GLGN:”
 
@@ -558,7 +556,7 @@ II - quando não tiver realizado operações internas ou interestaduais e apenas
 
 **§ 1º** O disposto neste artigo aplica-se também ao estabelecimento que tiver recebido combustível derivado de petróleo, B100 ou GLGN daquele estabelecimento indicado no caput deste artigo e aos estabelecimentos subsequentes na cadeia de comercialização. \*§ 1º, do art. 15 teve a redação alterada pelo Decreto nº 4.819, de 22 de julho de 2025, publicado no DOE Nº 36.307, de 23/07/2025.
 
-“Art. 15. ................................ ...............................................
+\*A redação anterior continha o seguinte teor: “Art. 15. ................................ ...............................................
 
 **§ 1º** O disposto neste artigo aplica-se também ao estabelecimento que tiver recebido combustível derivado de petróleo, B100 ou GLGN daquele estabelecimento indicado no caput deste artigo.”
 
@@ -572,7 +570,7 @@ b) do dia 6 até o último dia, com base na média ponderada da alíquota espec�
 
 II - nos meses subsequentes, o valor da alíquota vigente. \*Incisos I e II, do § 2º, do art. 15 tiveram a redação alterada pelo Decreto nº 4.819, de 22 de julho de 2025, publicado no DOE Nº 36.307, de 23/07/2025.
 
-“Art. 15. ................................
+\*A redação anterior continha o seguinte teor: “Art. 15. ................................
 
 **§ 2º** ........................................
 
@@ -606,7 +604,7 @@ a) à UF de consumo de Óleo Diesel B;
 
 b) às UFs de origem e de consumo de GLP/GLGN; \*Inciso II deste Art. 17 teve sua redação alterada através do Decreto nº 3.054, de 02 de maio de 2023, publicado no DOE Nº 35.384, de 03/05/2023.
 
-“Art. 17. ..........................
+\*A redação anterior continha o seguinte teor: “Art. 17. ..........................
 
 I - .....................................
 
@@ -620,7 +618,7 @@ b) em relação às operações cujo imposto tenha sido anteriormente cobrado po
 
 Decreto nº 3.054, de 02 de maio de 2023, publicado no DOE Nº 35.384, de 03/05/2023.
 
-“Art. 17. ..........................
+\*A redação anterior continha o seguinte teor: “Art. 17. ..........................
 
 I - .....................................
 
@@ -652,7 +650,7 @@ II - o ICMS monofásico e o ICMS-ST devido por outro estabelecimento da refinari
 
 III - o ICMS próprio devido à unidade federada a sofrer a dedução, na parte que exceder o disposto no inciso II do caput deste parágrafo. \*§ 6º deste Art. 17 teve a redação alterada através do Decreto nº 3.054, de 02 de maio de 2023, publicado no DOE Nº 35.384, de 03/05/2023.
 
-“Art. 17. ......................... ........................................
+\*A redação anterior continha o seguinte teor: “Art. 17. ......................... ........................................
 
 **§ 6º** Se o imposto cobrado por tributação monofásica e retido por atribuição de responsabilidade for insuficiente para comportar a dedução do valor a ser repassado a UF de destino, a referida dedução poderá ser efetuada do ICMS cobrado por tributação monofásica e devido por outro estabelecimento da refinaria ou suas bases, da CPQ, da UPGN e do Formulador de Combustíveis, ainda que localizado em outra UF.”
 
@@ -664,7 +662,7 @@ III - o ICMS próprio devido à unidade federada a sofrer a dedução, na parte 
 
 **§ 10.** Para efeito do cálculo do imposto a ser recolhido ou repassado às UF de origem do B100 ou do GLGN e de consumo dos combustíveis derivados de petróleo, do GLGN e do B100 contido na mistura do Óleo Diesel B, serão consideradas as alíquotas específicas vigentes na data da operação tributada. \*§§ 9º e 10 deste Art. 17 tiveram a redação alterada através do Decreto nº 3.054, de 02 de maio de 2023, publicado no DOE Nº 35.384, de 03/05/2023.
 
-“Art. 17. ......................... ........................................
+\*A redação anterior continha o seguinte teor: “Art. 17. ......................... ........................................
 
 **§ 9º** Para efeitos de repasses a UF de destino, fica presumido o consumo interno na UF destinatária dos produtos caso não seja informada subsequente operação interestadual no mesmo período.
 
@@ -702,7 +700,7 @@ X - ANEXO X-M: informar as operações de saídas com GLP, GLGNn e GLGNi, realiz
 
 XI - ANEXO XI-M: informar o resumo das operações de saídas com GLP, GLGNn e GLGNi, realizadas por distribuidor de GLP e apurar os valores de imposto cobrado na operação tributada, imposto devido na UF de origem, imposto devido na UF de destino, imposto a repassar. \*Art. 19 teve a redação alterada através do Decreto nº 3.054, de 02 de maio de 2023, publicado no DOE Nº 35.384, de 03/05/2023.
 
-“Art. 19. A entrega das informações relativas às operações com combustíveis derivados de petróleo, GLGN e B100 em que o imposto tenha sido cobrado anteriormente por tributação monofásica ou retido por atribuição de responsabilidade, será efetuada, por transmissão eletrônica de dados, de acordo com as disposições deste capítulo e nos termos dos seguintes anexos, nos
+\*A redação anterior continha o seguinte teor: “Art. 19. A entrega das informações relativas às operações com combustíveis derivados de petróleo, GLGN e B100 em que o imposto tenha sido cobrado anteriormente por tributação monofásica ou retido por atribuição de responsabilidade, será efetuada, por transmissão eletrônica de dados, de acordo com as disposições deste capítulo e nos termos dos seguintes anexos, nos
 
 modelos aprovados em Ato COTEPE/ICMS e disponíveis nos sítios eletrônicos do CONFAZ e http://scanc.fazenda.mg.gov.br/scanc, destinados a:
 
@@ -730,7 +728,7 @@ XII - ANEXO XI-M-AJ: informar o resumo de ajuste das operações de saídas com 
 
 **Art. 20.** A entrega das informações relativas às operações com combustíveis derivados de petróleo ou GLGN em que o imposto tenha sido cobrado anteriormente por tributação monofásica, com B100, inclusive misturado no Óleo Diesel B, cuja retenção do ICMS devido a UF de destino tenha sido realizada por atribuição de responsabilidade, será efetuada, por transmissão eletrônica de dados, de acordo com as disposições deste capítulo. \*Caput do Art. 20 teve a redação alterada através do Decreto nº 3.054, de 02 de maio de 2023, publicado no DOE Nº 35.384, de 03/05/2023.
 
-“Art. 20. A entrega das informações relativas às operações com combustíveis derivados de petróleo ou GLGN em que o imposto tenha sido cobrado
+\*A redação anterior continha o seguinte teor: “Art. 20. A entrega das informações relativas às operações com combustíveis derivados de petróleo ou GLGN em que o imposto tenha sido cobrado
 
 anteriormente por tributação monofásica, com B100, inclusive misturado no Óleo Diesel B, cuja retenção do ICMS devido a UF de origem e de destino tenha sido realizada por atribuição de responsabilidade, será efetuada, por transmissão eletrônica de dados, de acordo com as disposições deste capítulo.”
 
@@ -748,7 +746,7 @@ art. 20 calculará:
 
 I - o imposto a ser repassado em favor da UF de destino decorrente das operações interestaduais com combustíveis derivados de petróleo e do B100 contido na mistura do Óleo Diesel B; \*Inciso I, do Art. 22 teve a redação alterada através do Decreto nº 3.054, de 02 de maio de 2023, publicado no DOE Nº 35.384, de 03/05/2023.
 
-“Art. 22. ................................
+\*A redação anterior continha o seguinte teor: “Art. 22. ................................
 
 I - o imposto a ser repassado em favor da UF de origem do B100 e de destino decorrente das operações interestaduais com combustíveis derivados de petróleo e do B100 contido na mistura do Óleo Diesel B;”
 
@@ -758,7 +756,7 @@ II - o imposto cobrado em favor da UF de origem da mercadoria, o imposto devido 
 
 **§ 2°** Tratando-se de Óleo Diesel B, da quantidade desse produto, será repassado 100% (cem inteiros por cento) do ICMS sobre o Óleo Diesel A em favor da UF de destino, e o ICMS incidente sobre o B100 contido na mistura devido à UF de destino será repassado em seu favor nas proporções definidas no inciso VI do caput do art. 3º. \*§§ 1º e 2º, do Art. 22 tiveram a redação alterada através do Decreto nº 3.054, de 02 de maio de 2023, publicado no DOE Nº 35.384, de 03/05/2023.
 
-“Art. 22. ................................ ...............................................
+\*A redação anterior continha o seguinte teor: “Art. 22. ................................ ...............................................
 
 **§ 1°** Para o cálculo do imposto a ser repassado em favor da UF de origem do B100 e de consumo dos combustíveis derivados de petróleo e do B100 contido na mistura do Óleo Diesel B, observado o § 11 do art. 17, o programa de computador de que trata o § 2º do art. 20 utilizará como base de cálculo, a quantidade comercializada, aplicando sobre a quantidade as respectivas alíquotas específicas, observado o art. 3º.
 
@@ -814,7 +812,7 @@ II - formar grupo de trabalho com a UF destinatária do imposto, para a realiza�
 
 **§ 6º** O ofício a ser encaminhado à refinaria ou suas bases, CPQ, UPGN e Formulador de Combustíveis, deverá informar: o CNPJ e a razão social do emitente dos relatórios, o tipo de relatório, se ANEXO III-M, ANEXO V-M-AJ ou ANEXO XI-M, o período de referência com indicação de mês e ano e os respectivos valores de repasse, bem como a unidade da refinaria, CPQ, UPGN e Formulador de Combustíveis com indicação do CNPJ que efetuará o repasse/dedução. \*§ 6º, do Art. 25 teve a redação alterada através do Decreto nº 3.054, de 02 de maio de 2023, publicado no DOE Nº 35.384, de 03/05/2023.
 
-“Art. 25. ................................ ............................................. “§ 6º O ofício a ser encaminhado à refinaria ou suas bases, CPQ, UPGN e Formulador de Combustíveis, deverá informar: o CNPJ e a razão social do emitente dos relatórios, o tipo de relatório, se Anexo III-A, Anexo V-A ou
+\*A redação anterior continha o seguinte teor: “Art. 25. ................................ ............................................. “§ 6º O ofício a ser encaminhado à refinaria ou suas bases, CPQ, UPGN e Formulador de Combustíveis, deverá informar: o CNPJ e a razão social do emitente dos relatórios, o tipo de relatório, se Anexo III-A, Anexo V-A ou
 
 Anexo XI, o período de referência com indicação de mês e ano e os respectivos valores de repasse, bem como a unidade da refinaria, CPQ, UPGN e Formulador de Combustíveis com indicação do CNPJ que efetuará o repasse/dedução.”
 
@@ -854,7 +852,7 @@ IV - cópias dos ANEXOS II-M e III-M, IV-M e V-M-AJ ou X-M e XI-M, de que trata 
 
 art. 19, conforme o caso. \*Inciso IV, do § 1º, do Art. 30 teve a redação alterada através do Decreto nº 3.054, de 02 de maio de 2023, publicado no DOE Nº 35.384, de 03/05/2023.
 
-“Art. 30. ................................
+\*A redação anterior continha o seguinte teor: “Art. 30. ................................
 
 **§ 1º** ........................................
 
@@ -868,7 +866,7 @@ IV - cópias dos Anexos II-A e III-A, IV-A e V-A ou X e XI, de que trata o art. 
 
 I - constatação de operações de recebimento do produto, cujo imposto não tenha sido recolhido pelo sujeito passivo da tributação monofásica ou repassado à UF que efetuar a comunicação; \*Inciso I, do Art. 32 teve a redação alterada pelo Decreto nº 4.819, de 22 de julho de 2025, publicado no DOE Nº 36.307, de 23/07/2025.
 
-“Art. 32. ..................................
+\*A redação anterior continha o seguinte teor: “Art. 32. ..................................
 
 I - constatação de operações de recebimento do produto, cujo imposto não tenha sido destacado pelo sujeito passivo da tributação monofásica;”
 
@@ -900,7 +898,7 @@ interestaduais, manifestar-se de forma escrita e motivada, contra a referida ded
 
 **Art. 34.** O disposto neste Decreto não dispensa o contribuinte da entrega da Guia Nacional de Informação e Apuração do ICMS Substituição Tributária (GIA-ST), prevista no Ajuste SINIEF nº 4, de 9 de dezembro de 1993, quando exigida, devendo a apuração do imposto de que trata este decreto estar inserida nesta declaração. \*Art. 34 teve a redação alterada através do Decreto nº 3.054, de 02 de maio de 2023, publicado no DOE Nº 35.384, de 03/05/2023.
 
-“Art. 34. O disposto neste Decreto não dispensa o contribuinte da entrega da Guia Nacional de Informação e Apuração do ICMS Substituição Tributária (GIA-ST), prevista no Ajuste SINIEF nº 4, de 9 de dezembro de 1993, quando exigida, devendo a apuração do imposto de que trata este convênio estar inserida nesta declaração.”
+\*A redação anterior continha o seguinte teor: “Art. 34. O disposto neste Decreto não dispensa o contribuinte da entrega da Guia Nacional de Informação e Apuração do ICMS Substituição Tributária (GIA-ST), prevista no Ajuste SINIEF nº 4, de 9 de dezembro de 1993, quando exigida, devendo a apuração do imposto de que trata este convênio estar inserida nesta declaração.”
 
 **Art. 34-A.** No primeiro mês de produção de efeitos deste decreto, para os combustíveis de que trata este decreto existentes em estoque com ICMS retido anteriormente por substituição tributária, os estabelecimentos deverão ajustar suas declarações, efetuando a transposição dos estoques de forma a zerar os valores de ICMS/ST retidos e compor os valores de ICMS sobre os estoques como cobrados por tributação monofásica, conforme alíquotas específicas aprovadas.
 
@@ -912,7 +910,7 @@ ressarcimento nem gerando obrigação de recolhimento complementar em virtude da
 
 **Art. 34-C.** No primeiro e segundo meses de produção de efeitos deste Decreto, em substituição às previsões dos §§ 2º e 5º do art. 3º, a indicação na nota fiscal deverá considerar a UF do emitente para 100% (cem por cento) do produto. \*Art. 34-C teve a redação alterada através do Decreto nº 3.639, de 10 de janeiro de 2024, publicado no DOE Nº 35.676, de 11/01/2024.
 
-“Art. 34-C. No primeiro e segundo meses de produção de efeitos deste decreto, em substituição à previsão do § 2º do art. 3º, a indicação na nota fiscal deverá considerar a UF do emitente para 100% do produto.”
+\*A redação anterior continha o seguinte teor: “Art. 34-C. No primeiro e segundo meses de produção de efeitos deste decreto, em substituição à previsão do § 2º do art. 3º, a indicação na nota fiscal deverá considerar a UF do emitente para 100% do produto.”
 
 **Art. 34-D.** No primeiro mês de produção de efeitos deste decreto, para cumprimento da previsão do § 3º do art. 3º, os distribuidores de gás poderão utilizar os percentuais apurados nos Anexos IX-A, calculados nos termos do Convênio ICMS 110/07 e Ato COTEPE ICMS 13/14, dos 4 (quatro) últimos períodos. \*Artigos de 34-A ao Art. D foram acrescidos através do Decreto nº 3.054, de 02 de maio de 2023, publicado no DOE Nº 35.384, de 03/05/2023.
 

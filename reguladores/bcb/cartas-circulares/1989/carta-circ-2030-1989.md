@@ -587,79 +587,41 @@ CAPÍTULO: Elenco de Contas – 2
 
 SEÇÃO: Função e Funcionamento das Contas – 2
 
-TÍTULO: RENDAS DE FINANCIAMENTOS DE INFRAESTRUTURA E DESENVOLVIMENTO
+TÍTULO: RENDAS DE FINANCIAMENTOS DE INFRAESTRUTURA E DESENVOLVIMENTO CÓDIGO: CLASSIFICAÇÃO: 7.1.1.70.00-0 CONTAS DE RESULTADO CREDORAS - Receitas Operacionais - Rendas de Operações de Crédito SUBTÍTULOS: FUNÇÃO: Registrar as rendas de financiamentos de infraestrutura e desenvolvimento, que constituam receita efetiva da instituição, no período. FUNCIONAMENTO: Creditada pelo valor das rendas auferidas, recebidas ou não. Debitada por ocasião do balanço, para apuração do resultado.
 
-7.1.1.70.00-0 CONTAS DE RESULTADO CREDORAS - Receitas Operacionais - Rendas de Operações de Crédito SUBTÍTULOS: FUNÇÃO: Registrar as rendas de financiamentos de infraestrutura e desenvolvimento, que constituam receita efetiva da instituição, no período. FUNCIONAMENTO: Creditada pelo valor das rendas auferidas, recebidas ou não. Debitada por ocasião do balanço, para apuração do resultado.
+RENDAS DE FINANCIAMENTOS DE INFRAESTRUTURA E DESENVOLVIMENTO A INCORPORAR CÓDIGO: CLASSIFICAÇÃO: 1.6.6.60.00-1 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Operações de Crédito – Financiamentos de Infraestrutura e Desenvolvimento SUBTÍTULOS: FUNÇÃO: Registrar os rendimentos a serem incorporados à adequada conta de Financiamento de Infraestrutura e Desenvolvimento. FUNCIONAMENTO: Debitada mensalmente, para registro das rendas a incorporar segundo o regime de competência. Creditada pela incorporação do seu valor ao principal.
 
-RENDAS DE FINANCIAMENTOS DE INFRAESTRUTURA E DESENVOLVIMENTO A INCORPORAR
+RENDAS DE FINANCIAMENTOS HIPOTECÁRIOS CÓDIGO: CLASSIFICAÇÃO: 7.1.1.75.00-5 CONTAS DE RESULTADO CREDORAS – Receitas Operacionais – Rendas de Operações de Crédito SUBTÍTULO: FUNÇÃO: Registrar as rendas de financiamentos hipotecários, que constituam receita efetiva da instituição, no período. FUNCIONAMENTO: Creditada pelo valor das rendas auferidas, recebidas ou não. Debitada por ocasião do balanço, para apuração do resultado.
 
-1.6.6.60.00-1 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Operações de Crédito – Financiamentos de Infraestrutura e Desenvolvimento SUBTÍTULOS: FUNÇÃO: Registrar os rendimentos a serem incorporados à adequada conta de Financiamento de Infraestrutura e Desenvolvimento. FUNCIONAMENTO: Debitada mensalmente, para registro das rendas a incorporar segundo o regime de competência. Creditada pela incorporação do seu valor ao principal.
+RENDAS DE FINANCIAMENTOS IMOBILIÁRIOS A INCORPORAR CÓDIGO: CLASSIFICAÇÃO: 1.6.4.60.00-5 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Operações de Crédito – Financiamentos Imobiliários SUBTÍTULOS: 1.6.4.60.10-8 Empreendimentos Imobiliários – Anteriores ao DL 2.291/86 1.6.4.60.20-1 Empreendimentos Imobiliários – Posteriores ao DL 2.291/86 1.6.4.60.30-4 Habitacionais 1.6.4.60.40-7 Hipotecários FUNÇÃO: Registrar os rendimentos a serem incorporados à adequada conta de Financiamentos Imobiliários. FUNCIONAMENTO: Debitada mensalmente, para registro das rendas a incorporar segundo o regime de competência. Creditada pela incorporação do seu valor ao principal.
 
-RENDAS DE FINANCIAMENTOS HIPOTECÁRIOS
+RENDAS DE OPERAÇÕES ESPECIAIS CÓDIGO: CLASSIFICAÇÃO: 7.1.9.75.00-9 CONTAS DE RESULTADO CREDORAS – Receitas Operacionais – Outras Receitas Operacionais SUBTÍTULOS: FUNÇÃO: Registrar as rendas do desdobramento do subgrupo Operações Especiais que não tenham conta própria e que constituam receita efetiva da instituição, no período. FUNCIONAMENTO: Creditada pelo valor das rendas auferidas, recebidas ou não. Debitada por ocasião do balanço, para apuração do resultado.
 
-7.1.1.75.00-5 CONTAS DE RESULTADO CREDORAS – Receitas Operacionais – Rendas de Operações de Crédito SUBTÍTULO: FUNÇÃO: Registrar as rendas de financiamentos hipotecários, que constituam receita efetiva da instituição, no período. FUNCIONAMENTO: Creditada pelo valor das rendas auferidas, recebidas ou não. Debitada por ocasião do balanço, para apuração do resultado.
+RESPONSABILIDADES POR BENS DE FUNDOS ADMINISTRADOS CÓDIGO: CLASSIFICAÇÃO: 9.0.9.20.00-4 PASSIVO DE COMPENSAÇÃO - Controle SUBTÍTULOS: FUNÇÃO: Registrar a responsabilidade da instituição, por bens de propriedade de fundos administrados. FUNCIONAMENTO: Creditada pela incorporação de bens ao patrimônio do fundo. Debitada pela baixa de bens do patrimônio do fundo.
 
-RENDAS DE FINANCIAMENTOS IMOBILIÁRIOS A INCORPORAR
+SFH – CONTA EMPRÉSTIMOS CÓDIGO: CLASSIFICAÇÃO: 4.6.1.50.00-0 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO – Obrigações por Empréstimos e Repasses – Empréstimos no País – Instituições Oficiais SUBTÍTULOS: FUNÇÃO: Registrar as obrigações assumidas em decorrência de empréstimos contraídos junto ao Sistema Financeiro da Habitação, conforme as modalidades previstas regulamentarmente. FUNCIONAMENTO: Creditada pelo valor das obrigações da espécie – principal e encargos. Debitada pelas baixas procedidas.
 
-1.6.4.60.00-5 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Operações de Crédito – Financiamentos Imobiliários SUBTÍTULOS: 1.6.4.60.10-8 Empreendimentos Imobiliários – Anteriores ao DL 2.291/86 1.6.4.60.20-1 Empreendimentos Imobiliários – Posteriores ao DL 2.291/86 1.6.4.60.30-4 Habitacionais 1.6.4.60.40-7 Hipotecários FUNÇÃO: Registrar os rendimentos a serem incorporados à adequada conta de Financiamentos Imobiliários. FUNCIONAMENTO: Debitada mensalmente, para registro das rendas a incorporar segundo o regime de competência. Creditada pela incorporação do seu valor ao principal.
+SFH – COTAS DO FUNDO DE ESTABILIZAÇÃO CÓDIGO: CLASSIFICAÇÃO: 1.4.2.50.00-4 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Relações Interfinanceiras – Créditos Vinculados. SUBTÍTULOS: FUNÇÃO: Registrar as participações da instituição no Fundo de Estabilização FUNCIONAMENTO: Debitada pela aquisição das cotas e correção monetária. Creditada pelo resgate ou venda das cotas.
 
-RENDAS DE OPERAÇÕES ESPECIAIS
+SFH – DEPÓSITOS NO FAL CÓDIGO: CLASSIFICAÇÃO: 1.4.2.57.00-7 ATIVO CIRCULANTE – Relações Interfinanceiras – Créditos Vinculados SUBTÍTULO: FUNÇÃO: Registrar os depósitos efetuados junto ao Fundo de Assistência de Liquidez (FAL) do Sistema Financeiro da Habitação, na forma de regulamentação própria. FUNCIONAMENTO: Debitada pelo valor dos depósitos efetuados e pelos rendimentos. Creditada pelas retiradas.
 
-7.1.9.75.00-9 CONTAS DE RESULTADO CREDORAS – Receitas Operacionais – Outras Receitas Operacionais SUBTÍTULOS: FUNÇÃO: Registrar as rendas do desdobramento do subgrupo Operações Especiais que não tenham conta própria e que constituam receita efetiva da instituição, no período. FUNCIONAMENTO: Creditada pelo valor das rendas auferidas, recebidas ou não. Debitada por ocasião do balanço, para apuração do resultado.
+SUBARRENDAMENTOS A RECEBER EM ATRASO CÓDIGO: CLASSIFICAÇÃO: 1.7.3.90.00-2 ATIVO CIRCULANTE – Operações de Arrendamento Mercantil – Subarrendamentos a Receber SUBTÍTULOS: 1.7.3.90.10-5 Subarrendamentos 1.7.3.90.60-0 Adiantamentos a Fornecedores por Conta de Subarrendatários 1.7.3.90.95-4 ( – ) Rendas a Apropriar FUNÇÃO: Registrar as operações realizadas sob a modalidade de subarrendamento mercantil em situação de inadimplemento, na forma da legislação e regulamentação vigentes. FUNCIONAMENTO: Debitada pelas transferências e rendas. Creditada pela amortização, liquidação ou transferência de saldo.
 
-RESPONSABILIDADES POR BENS DE FUNDOS ADMINISTRADOS
+SUPRIMENTOS PARA PROGRAMAS DE EXPORTAÇÃO COM RECURSOS DO MINIFAZ CÓDIGO: CLASSIFICAÇÃO: 1.8.6.70.00-6 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Outros Créditos – Operações Especiais 4.9.7.93.00-0 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO – Outras Obrigações – Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro dos recursos do FINEX originários do Ministério da Fazenda, entregues ao Banco para aplicação, através da CACEX, em operações previstas no Art. 60 da Lei 5.025/66. FUNCIONAMENTO: Debitada pela devolução dos recursos. Creditada pelo valor dos recursos obtidos e encargos.
 
-9.0.9.20.00-4 PASSIVO DE COMPENSAÇÃO - Controle SUBTÍTULOS: FUNÇÃO: Registrar a responsabilidade da instituição, por bens de propriedade de fundos administrados. FUNCIONAMENTO: Creditada pela incorporação de bens ao patrimônio do fundo. Debitada pela baixa de bens do patrimônio do fundo.
+SUPRIMENTOS PARA PROGRAMAS ESPECIAIS DE EXPORTAÇÃO (CACEX) CÓDIGO: CLASSIFICAÇÃO: 1.8.6.68.00-1 ATIVO CIRCULANTE – Outros Créditos – Operações Especiais 4.9.7.90.00-3 PASSIVO CIRCULANTE – Outras Obrigações – Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro das receitas, despesas e prejuízos das operações vinculadas aos recursos provenientes dos 2/3 da arrecadação de que cuida o Decreto-lei 1.416/75. FUNCIONAMENTO: Debitada pelas despesas e transferências de saldos. Creditada pelas receitas e transferências de saldos.
 
-SFH – CONTA EMPRÉSTIMOS
+TAXAS DE CONCURSOS A APROPRIAR CÓDIGO: CLASSIFICAÇÃO: 4.9.8.10.00-0 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO – Outras Obrigações – Obrigações Diversas – CEF/BNDES SUBTÍTULOS: FUNÇÃO: Registrar as taxas de inscrição para concurso público efetuado pela CEF, para admissão de empregados novos. FUNCIONAMENTO: Creditada pelo recebimento por parte das Unidades Operacionais, das taxas de inscrição do concurso público. Debitada pela amortização dos gastos efetuados com o concurso, e transferência para a conta de Resultado Credora.
 
-4.6.1.50.00-0 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO – Obrigações por Empréstimos e Repasses – Empréstimos no País – Instituições Oficiais SUBTÍTULOS: FUNÇÃO: Registrar as obrigações assumidas em decorrência de empréstimos contraídos junto ao Sistema Financeiro da Habitação, conforme as modalidades previstas regulamentarmente. FUNCIONAMENTO: Creditada pelo valor das obrigações da espécie – principal e encargos. Debitada pelas baixas procedidas.
+TESOURO NACIONAL – AVAIS HONRADOS CÓDIGO: CLASSIFICAÇÃO: 1.8.5.54.00-5 ATIVO CIRCULANTE – Outros Créditos – Créditos Específicos SUBTÍTULOS: FUNÇÃO: Registrar os valores de honra dos avais do Banco, dados em nome do Tesouro Nacional por inadimplência do avalizado e dos respectivos encargos. FUNCIONAMENTO: Debitada pela liberação dos recursos para honrar os avais, reajustes monetários, juros e outros encargos. Creditada pela amortização pelo avalizado ou pelo Tesouro Nacional.
 
-SFH – COTAS DO FUNDO DE ESTABILIZAÇÃO
+TESOURO NACIONAL – CONTAS BIRD CÓDIGO: CLASSIFICAÇÃO: 1.8.5.57.00-2 ATIVO CIRCULANTE – Outros Créditos – Créditos Específicos SUBTÍTULOS: FUNÇÃO: Registrar os valores do Tesouro Nacional oriundos do BIRD para repasse a mutuários finais. FUNCIONAMENTO: Debitada pela liberação dos recursos e rendas. Creditada pelas amortizações, liquidação ou transferência de saldo.
 
-1.4.2.50.00-4 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Relações Interfinanceiras – Créditos Vinculados. SUBTÍTULOS: FUNÇÃO: Registrar as participações da instituição no Fundo de Estabilização FUNCIONAMENTO: Debitada pela aquisição das cotas e correção monetária. Creditada pelo resgate ou venda das cotas.
+TESOURO NACIONAL – PAGAMENTOS A RESSARCIR CÓDIGO: CLASSIFICAÇÃO: 1.8.5.60.00-6 ATIVO CIRCULANTE – Outros Créditos – Créditos Específicos SUBTÍTULOS: FUNÇÃO: Registrar o montante de pagamentos de obrigações contratuais, e de outros encargos efetuados em nome do Tesouro Nacional e aguardando o reembolso do mesmo. FUNCIONAMENTO: Debitada pelos pagamentos de obrigações, reajustes monetários, juros e outros encargos. Creditada pelo reembolso do Tesouro Nacional.
 
-SFH – DEPÓSITOS NO FAL
+TESOURO NACIONAL – RECOLHIMENTO DE RECURSOS DO CRÉDITO RURAL CÓDIGO: CLASSIFICAÇÃO: 1.4.2.25.00-8 ATIVO CIRCULANTE – Relações Interfinanceiras – Créditos Vinculados SUBTÍTULOS: FUNÇÃO: Registrar os recolhimentos efetuados com base em legislação específica, correspondentes a recursos não aplicados em operações típicas de crédito rural. FUNCIONAMENTO: Debitada pelos recolhimentos efetuados e rendimentos, quando for o caso. Creditada pelas liberações.
 
-1.4.2.57.00-7 ATIVO CIRCULANTE – Relações Interfinanceiras – Créditos Vinculados SUBTÍTULO: FUNÇÃO: Registrar os depósitos efetuados junto ao Fundo de Assistência de Liquidez (FAL) do Sistema Financeiro da Habitação, na forma de regulamentação própria. FUNCIONAMENTO: Debitada pelo valor dos depósitos efetuados e pelos rendimentos. Creditada pelas retiradas.
-
-SUBARRENDAMENTOS A RECEBER EM ATRASO
-
-1.7.3.90.00-2 ATIVO CIRCULANTE – Operações de Arrendamento Mercantil – Subarrendamentos a Receber SUBTÍTULOS: 1.7.3.90.10-5 Subarrendamentos 1.7.3.90.60-0 Adiantamentos a Fornecedores por Conta de Subarrendatários 1.7.3.90.95-4 ( – ) Rendas a Apropriar FUNÇÃO: Registrar as operações realizadas sob a modalidade de subarrendamento mercantil em situação de inadimplemento, na forma da legislação e regulamentação vigentes. FUNCIONAMENTO: Debitada pelas transferências e rendas. Creditada pela amortização, liquidação ou transferência de saldo.
-
-SUPRIMENTOS PARA PROGRAMAS DE EXPORTAÇÃO COM RECURSOS DO MINIFAZ
-
-1.8.6.70.00-6 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Outros Créditos – Operações Especiais 4.9.7.93.00-0 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO – Outras Obrigações – Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro dos recursos do FINEX originários do Ministério da Fazenda, entregues ao Banco para aplicação, através da CACEX, em operações previstas no Art. 60 da Lei 5.025/66. FUNCIONAMENTO: Debitada pela devolução dos recursos. Creditada pelo valor dos recursos obtidos e encargos.
-
-SUPRIMENTOS PARA PROGRAMAS ESPECIAIS DE EXPORTAÇÃO (CACEX)
-
-1.8.6.68.00-1 ATIVO CIRCULANTE – Outros Créditos – Operações Especiais 4.9.7.90.00-3 PASSIVO CIRCULANTE – Outras Obrigações – Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro das receitas, despesas e prejuízos das operações vinculadas aos recursos provenientes dos 2/3 da arrecadação de que cuida o Decreto-lei 1.416/75. FUNCIONAMENTO: Debitada pelas despesas e transferências de saldos. Creditada pelas receitas e transferências de saldos.
-
-TAXAS DE CONCURSOS A APROPRIAR
-
-4.9.8.10.00-0 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO – Outras Obrigações – Obrigações Diversas – CEF/BNDES SUBTÍTULOS: FUNÇÃO: Registrar as taxas de inscrição para concurso público efetuado pela CEF, para admissão de empregados novos. FUNCIONAMENTO: Creditada pelo recebimento por parte das Unidades Operacionais, das taxas de inscrição do concurso público. Debitada pela amortização dos gastos efetuados com o concurso, e transferência para a conta de Resultado Credora.
-
-TESOURO NACIONAL – AVAIS HONRADOS
-
-1.8.5.54.00-5 ATIVO CIRCULANTE – Outros Créditos – Créditos Específicos SUBTÍTULOS: FUNÇÃO: Registrar os valores de honra dos avais do Banco, dados em nome do Tesouro Nacional por inadimplência do avalizado e dos respectivos encargos. FUNCIONAMENTO: Debitada pela liberação dos recursos para honrar os avais, reajustes monetários, juros e outros encargos. Creditada pela amortização pelo avalizado ou pelo Tesouro Nacional.
-
-TESOURO NACIONAL – CONTAS BIRD
-
-1.8.5.57.00-2 ATIVO CIRCULANTE – Outros Créditos – Créditos Específicos SUBTÍTULOS: FUNÇÃO: Registrar os valores do Tesouro Nacional oriundos do BIRD para repasse a mutuários finais. FUNCIONAMENTO: Debitada pela liberação dos recursos e rendas. Creditada pelas amortizações, liquidação ou transferência de saldo.
-
-TESOURO NACIONAL – PAGAMENTOS A RESSARCIR
-
-1.8.5.60.00-6 ATIVO CIRCULANTE – Outros Créditos – Créditos Específicos SUBTÍTULOS: FUNÇÃO: Registrar o montante de pagamentos de obrigações contratuais, e de outros encargos efetuados em nome do Tesouro Nacional e aguardando o reembolso do mesmo. FUNCIONAMENTO: Debitada pelos pagamentos de obrigações, reajustes monetários, juros e outros encargos. Creditada pelo reembolso do Tesouro Nacional.
-
-TESOURO NACIONAL – RECOLHIMENTO DE RECURSOS DO CRÉDITO RURAL
-
-1.4.2.25.00-8 ATIVO CIRCULANTE – Relações Interfinanceiras – Créditos Vinculados SUBTÍTULOS: FUNÇÃO: Registrar os recolhimentos efetuados com base em legislação específica, correspondentes a recursos não aplicados em operações típicas de crédito rural. FUNCIONAMENTO: Debitada pelos recolhimentos efetuados e rendimentos, quando for o caso. Creditada pelas liberações.
-
-TÍTULOS PATRIMONIAIS
-
-2.1.4.10.00-2 ATIVO PERMANENTE – Investimentos – Títulos Patrimoniais SUBTÍTULOS: 2.1.4.10.10-5 De Bolsas de Valores 2.1.4.10.20-8 De Bolsas de Mercadorias e de Futuros 2.1.4.10.90-9 Outros FUNÇÃO: Registrar os títulos patrimoniais de bolsas de valores, de mercadorias, de futuros e outros de propriedade da instituição. FUNCIONAMENTO: Debitada pelo custo de aquisição dos títulos, correção monetária e acréscimo por atualizações. Creditada pela alienação ou baixas procedidas.
-
-Ver itens 1.11.3.3 a 5 das Normas Básicas.
+TÍTULOS PATRIMONIAIS CÓDIGO: CLASSIFICAÇÃO: 2.1.4.10.00-2 ATIVO PERMANENTE – Investimentos – Títulos Patrimoniais SUBTÍTULOS: 2.1.4.10.10-5 De Bolsas de Valores 2.1.4.10.20-8 De Bolsas de Mercadorias e de Futuros 2.1.4.10.90-9 Outros FUNÇÃO: Registrar os títulos patrimoniais de bolsas de valores, de mercadorias, de futuros e outros de propriedade da instituição. FUNCIONAMENTO: Debitada pelo custo de aquisição dos títulos, correção monetária e acréscimo por atualizações. Creditada pela alienação ou baixas procedidas. OBSERVAÇÕES: Ver itens 1.11.3.3 a 5 das Normas Básicas.
 
 CAPÍTULO: Demonstrações Financeiras – 4
 
@@ -937,57 +899,31 @@ COSIF – 4 DOCUMENTO Nº. 15
 
 SETOR PÚBLICO FEDERAL 03.1.0.0.0-6 GOVERNO 03.1.1.0.0-5 Administração Direta 03.1.1.1.0-8 Administração Indireta 03.1.1.2.0-1
 
-OBRIGAÇÕES POR EMISSÃO DE DEBÊNTURES
+OBRIGAÇÕES POR EMISSÃO DE DEBÊNTURES CÓDIGO: CLASSIFICAÇÃO: 4.3.4.10.00-4 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO – Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures – Recursos de Debêntures SUBTÍTULOS: 4.3.4.10.10-7 Recursos em Moeda Estrangeira 4.3.4.10.20-0 Recursos em Moeda Nacional FUNÇÃO: Registrar as obrigações representadas por debêntures emitidas pela instituição, colocadas e a colocar no mercado. FUNCIONAMENTO: Creditada pelo valor das obrigações da espécie e dos encargos apropriados. Debitada pelas baixas procedidas.
 
-4.3.4.10.00-4 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO – Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures – Recursos de Debêntures SUBTÍTULOS: 4.3.4.10.10-7 Recursos em Moeda Estrangeira 4.3.4.10.20-0 Recursos em Moeda Nacional FUNÇÃO: Registrar as obrigações representadas por debêntures emitidas pela instituição, colocadas e a colocar no mercado. FUNCIONAMENTO: Creditada pelo valor das obrigações da espécie e dos encargos apropriados. Debitada pelas baixas procedidas.
+OBRIGAÇÕES POR EMISSÃO DE LETAS HIPOTECÁRIAS CÓDIGO: CLASSIFICAÇÃO: 4.3.3.15.00-6 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO – Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures – Recursos de Letras Hipotecárias SUBTÍTULOS: FUNÇÃO: Registrar as obrigações representadas por letras hipotecárias emitidas pela instituição, colocadas e a colocar no mercado. FUNCIONAMENTO: Creditada pelo valor das obrigações da espécie e dos encargos apropriados. Debitada pelas baixas procedidas.
 
-OBRIGAÇÕES POR EMISSÃO DE LETAS HIPOTECÁRIAS
+OBRIGAÇÕES POR EMISSÃO DE LETRAS IMOBILIÁRIAS CÓDIGO: CLASSIFICAÇÃO: 4.3.2.10.00-8 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO – Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures – Recursos de Letras Imobiliárias SUBTÍTULOS: FUNÇÃO: Registrar as obrigações representadas por letras imobiliárias emitidas pela instituição, colocadas e a colocar no mercado. FUNCIONAMENTO: Creditada pelo valor das obrigações da espécie e dos encargos apropriados. Debitada pelas baixas procedidas.
 
-4.3.3.15.00-6 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO – Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures – Recursos de Letras Hipotecárias SUBTÍTULOS: FUNÇÃO: Registrar as obrigações representadas por letras hipotecárias emitidas pela instituição, colocadas e a colocar no mercado. FUNCIONAMENTO: Creditada pelo valor das obrigações da espécie e dos encargos apropriados. Debitada pelas baixas procedidas.
+OBRIGAÇÕES POR REPASSES INTERFINANCEIROS CÓDIGO: CLASSIFICAÇÃO: 4.4.3.10.00-0 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO – Relações Interfinanceiras – Repasses Interfinanceiros SUBTÍTULOS: 4.4.3.10.10-3 Recursos Externos 4.4.3.10.20-6 Recursos do Crédito Rural 4.4.3.10.99-0 Outros Recursos FUNÇÃO: Registrar as obrigações decorrentes de recursos obtidos junto a instituições financeiras, para repasse. FUNCIONAMENTO: Creditada pelo valor das obrigações da espécie, principal e encargos. Debitada pelas baixas procedidas. OBSERVAÇÕES: 1 – No subtítulo ―Outros Recursos‖ registram-se, inclusive, repasses intercooperativas. 2 – O subtítulo ―Recursos do Crédito Rural‖ é próprio para o registro de recursos obrigatórios do crédito rural na forma do MCR – 18.
 
-OBRIGAÇÕES POR EMISSÃO DE LETRAS IMOBILIÁRIAS
+OBRIGAÇÕES POR REPASSES – TESOURO NACIONAL CÓDIGO: CLASSIFICAÇÃO: 4.6.4.10.00-1 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO – Obrigações por Empréstimos e Repasses – Repasses do País – Instituições Oficiais SUBTÍTULOS: 4.6.4.10.10-4 Crédito Rural 4.6.4.10.99-1 Outros Fundos e Programas FUNÇÃO: Registrar, na qualidade de agente financeiro, as obrigações por recursos obtidos junto ao Tesouro Nacional, para repasse. FUNCIONAMENTO: Creditada pelo valor dos recursos obtidos e encargos. Debitada pelas baixas procedidas.
 
-4.3.2.10.00-8 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO – Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures – Recursos de Letras Imobiliárias SUBTÍTULOS: FUNÇÃO: Registrar as obrigações representadas por letras imobiliárias emitidas pela instituição, colocadas e a colocar no mercado. FUNCIONAMENTO: Creditada pelo valor das obrigações da espécie e dos encargos apropriados. Debitada pelas baixas procedidas.
+OBRIGAÇÕES VINCULADAS AO TESOURO NACIONAL CÓDIGO: CLASSIFICAÇÃO: 4.9.8.55.00-3 PASSIVO CIRCULANTE – Outras Obrigações – Obrigações Diversas – CEF/BNDES SUBTÍTULOS: FUNÇÃO: Registrar as responsabilidades (Avais Honrados, Adicionais de Imposto de Renda – Lei 1.474/51, Fundo Nacional de Investimentos – Lei 4.242/63, Adicionais Imposto de Renda – Lei 62/66 e Outros) do BNDES junto ao Tesouro Nacional pendentes de resolução. FUNCIONAMENTO: Creditada pelas responsabilidades do banco, reajustes monetários e outros encargos. Debitada pelas liquidações das responsabilidades.
 
-OBRIGAÇÕES POR REPASSES INTERFINANCEIROS
+OPERAÇÕES COM MERCADORIAS E ATIVOS FINANCEIROS A LIQUIDAR CÓDIGO: CLASSIFICAÇÃO: 1.8.4.40.00-9 ATIVO CIRCULANTE – Outros Créditos – Negociação e Intermediação de Valores 4.9.5.40.00-2 PASSIVO CIRCULANTE – Outras Obrigações – Negociação e Intermediação de Valores SUBTÍTULOS: Esta conta requer os seguintes subtítulos de uso interno: - Bolsa de Mercadorias de São Paulo - Bolsa Mercantil & de Futuros - Bolsa Brasileira de Futuros FUNÇÃO: Registrar os valores referentes a operações realizadas com mercadorias e ativos financeiros nas bolsas de mercadorias e de futuros, por conta própria e de clientes, bem como as correspondentes liquidações. FUNCIONAMENTO: Debitada pelas operações de venda e de outros créditos da espécie, bem como pelas liquidações das compras. Creditada pelas operações de compra e de outros débitos da espécie, bem como pelas liquidações das vendas.
 
-4.4.3.10.00-0 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO – Relações Interfinanceiras – Repasses Interfinanceiros SUBTÍTULOS: 4.4.3.10.10-3 Recursos Externos 4.4.3.10.20-6 Recursos do Crédito Rural 4.4.3.10.99-0 Outros Recursos FUNÇÃO: Registrar as obrigações decorrentes de recursos obtidos junto a instituições financeiras, para repasse. FUNCIONAMENTO: Creditada pelo valor das obrigações da espécie, principal e encargos. Debitada pelas baixas procedidas. OBSERVAÇÕES: 1 – No subtítulo ―Outros Recursos‖ registram-se, inclusive, repasses intercooperativas. 2 – O subtítulo ―Recursos do Crédito Rural‖ é próprio para o registro de recursos obrigatórios do crédito rural na forma do MCR – 18.
+OPERAÇÕES DA CARTEIRA DE CÂMBIO CÓDIGO: CLASSIFICAÇÃO: 1.8.5.90.00-7 ATIVO CIRCULANTE – Outros Créditos – Créditos Específicos 4.9.8.90.00-6 PASSIVO CIRCULANTE – Outras Obrigações – Obrigações Diversas – CEF/BNDES SUBTÍTULOS: FUNÇÃO: Registrar as operações da Carteira de Câmbio efetuadas pelo BNDES em Bancos no Exterior. FUNCIONAMENTO: Debitada pela liquidação de compras de câmbio e depósitos de aviso prévio, a prazo em Bancos no Exterior. Creditada pela liquidação de vendas de câmbio, ordens de pagamentos e saques em Bancos no Exterior.
 
-OBRIGAÇÕES POR REPASSES – TESOURO NACIONAL
+OPERAÇÕES VINCULADAS A FUNDOS ADMINISTRADOS CÓDIGO: CLASSIFICAÇÃO: 1.8.5.36.00-9 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Outros Créditos – Créditos Específicos SUBTÍTULOS: FUNÇÃO: Registrar o valor dos direitos decorrentes da atuação do extinto Banco Nacional da Habitação sobre os fundos de sua administração transferidos para a Caixa Econômica Federal. FUNCIONAMENTO: Debitada pelo valor dos recursos. Creditada pelos pagamentos ou baixas procedidas.
 
-4.6.4.10.00-1 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO – Obrigações por Empréstimos e Repasses – Repasses do País – Instituições Oficiais SUBTÍTULOS: 4.6.4.10.10-4 Crédito Rural 4.6.4.10.99-1 Outros Fundos e Programas FUNÇÃO: Registrar, na qualidade de agente financeiro, as obrigações por recursos obtidos junto ao Tesouro Nacional, para repasse. FUNCIONAMENTO: Creditada pelo valor dos recursos obtidos e encargos. Debitada pelas baixas procedidas.
+PAGAMENTOS EM TRÂNSITO DE TERCEIROS CÓDIGO: CLASSIFICAÇÃO: 1.5.1.65.00-2 ATIVO CIRCULANTE – Relações Interdependências – Recursos em Trânsito de Terceiros SUBTÍTULOS: 1.5.1.65.10-5 Governo Federal 1.5.1.65.20-8 Governos Estaduais 1.5.1.65.30-1 Governos Municipais 1.5.1.65.40-4 Empresas Estatais Federais 1.5.1.65.50-7 Empresas Estatais Municipais 1.5.1.65.70-3 Setor Privado FUNÇÃO: Registrar os pagamentos realizados por conta de terceiros, em trânsito pelas dependências da instituição, no País. FUNCIONAMENTO: Debitada pelos pagamentos efetuados. Creditada pela correspondência dos pagamentos na agência detentora da respectiva conta de depósito. OBSERVAÇÕES: 1 – Conta de balanceamento obrigatório por ocasião de balancetes e balanços. 2 – Exclusivamente nos balancetes e balanços de agências, adota-se, em caráter obrigatório, o título PAGAMENTOS EM TRÂNSITO DE TERCEIROS (código 4.5.1.60.00-8), do Passivo Circulante – Relações Interdependências – Recursos em Trânsito de Terceiros, para consignar eventuais saldos credores. 3 – Adota-se, em caráter obrigatório, o subtítulo de uso interno Decorrentes do Exercício de Mandato para registro dos pagamentos realizados em exercício de mandato. 4 – Esta conta é de uso exclusivo do Banco do Brasil S.A.
 
-OBRIGAÇÕES VINCULADAS AO TESOURO NACIONAL
+PASEP – APLICAÇÕES FINANCEIRAS CÓDIGO: CLASSIFICAÇÃO: 1.8.6.53.00-9 ATIVO CIRCULANTE – Outros Créditos – Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro das aplicações efetuadas com recursos do PASEP na aquisição de títulos mobiliários. FUNCIONAMENTO: Debitada pelas aplicações financeiras. Creditada pela baixa das aplicações.
 
-4.9.8.55.00-3 PASSIVO CIRCULANTE – Outras Obrigações – Obrigações Diversas – CEF/BNDES SUBTÍTULOS: FUNÇÃO: Registrar as responsabilidades (Avais Honrados, Adicionais de Imposto de Renda – Lei 1.474/51, Fundo Nacional de Investimentos – Lei 4.242/63, Adicionais Imposto de Renda – Lei 62/66 e Outros) do BNDES junto ao Tesouro Nacional pendentes de resolução. FUNCIONAMENTO: Creditada pelas responsabilidades do banco, reajustes monetários e outros encargos. Debitada pelas liquidações das responsabilidades.
+PASEP – APROVISIONAMENTOS DE RECURSOS CÓDIGO: CLASSIFICAÇÃO: 4.9.7.75.00-4 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO – Outras Obrigações – Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro dos recursos retidos para aplicações em capital de giro, em investimentos fixos, para atendimento de saques, para aplicações através da GEROF e dos repassados ao BNDES. FUNCIONAMENTO: Creditada pelo aprovisionamento de recursos. Debitada pela aplicação de recursos e repasses ao BNDES.
 
-OPERAÇÕES COM MERCADORIAS E ATIVOS FINANCEIROS A LIQUIDAR
-
-1.8.4.40.00-9 ATIVO CIRCULANTE – Outros Créditos – Negociação e Intermediação de Valores 4.9.5.40.00-2 PASSIVO CIRCULANTE – Outras Obrigações – Negociação e Intermediação de Valores SUBTÍTULOS: Esta conta requer os seguintes subtítulos de uso interno: - Bolsa de Mercadorias de São Paulo - Bolsa Mercantil & de Futuros - Bolsa Brasileira de Futuros FUNÇÃO: Registrar os valores referentes a operações realizadas com mercadorias e ativos financeiros nas bolsas de mercadorias e de futuros, por conta própria e de clientes, bem como as correspondentes liquidações. FUNCIONAMENTO: Debitada pelas operações de venda e de outros créditos da espécie, bem como pelas liquidações das compras. Creditada pelas operações de compra e de outros débitos da espécie, bem como pelas liquidações das vendas.
-
-OPERAÇÕES DA CARTEIRA DE CÂMBIO
-
-1.8.5.90.00-7 ATIVO CIRCULANTE – Outros Créditos – Créditos Específicos 4.9.8.90.00-6 PASSIVO CIRCULANTE – Outras Obrigações – Obrigações Diversas – CEF/BNDES SUBTÍTULOS: FUNÇÃO: Registrar as operações da Carteira de Câmbio efetuadas pelo BNDES em Bancos no Exterior. FUNCIONAMENTO: Debitada pela liquidação de compras de câmbio e depósitos de aviso prévio, a prazo em Bancos no Exterior. Creditada pela liquidação de vendas de câmbio, ordens de pagamentos e saques em Bancos no Exterior.
-
-OPERAÇÕES VINCULADAS A FUNDOS ADMINISTRADOS
-
-1.8.5.36.00-9 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Outros Créditos – Créditos Específicos SUBTÍTULOS: FUNÇÃO: Registrar o valor dos direitos decorrentes da atuação do extinto Banco Nacional da Habitação sobre os fundos de sua administração transferidos para a Caixa Econômica Federal. FUNCIONAMENTO: Debitada pelo valor dos recursos. Creditada pelos pagamentos ou baixas procedidas.
-
-PAGAMENTOS EM TRÂNSITO DE TERCEIROS
-
-1.5.1.65.00-2 ATIVO CIRCULANTE – Relações Interdependências – Recursos em Trânsito de Terceiros SUBTÍTULOS: 1.5.1.65.10-5 Governo Federal 1.5.1.65.20-8 Governos Estaduais 1.5.1.65.30-1 Governos Municipais 1.5.1.65.40-4 Empresas Estatais Federais 1.5.1.65.50-7 Empresas Estatais Municipais 1.5.1.65.70-3 Setor Privado FUNÇÃO: Registrar os pagamentos realizados por conta de terceiros, em trânsito pelas dependências da instituição, no País. FUNCIONAMENTO: Debitada pelos pagamentos efetuados. Creditada pela correspondência dos pagamentos na agência detentora da respectiva conta de depósito. OBSERVAÇÕES: 1 – Conta de balanceamento obrigatório por ocasião de balancetes e balanços. 2 – Exclusivamente nos balancetes e balanços de agências, adota-se, em caráter obrigatório, o título PAGAMENTOS EM TRÂNSITO DE TERCEIROS (código 4.5.1.60.00-8), do Passivo Circulante – Relações Interdependências – Recursos em Trânsito de Terceiros, para consignar eventuais saldos credores. 3 – Adota-se, em caráter obrigatório, o subtítulo de uso interno Decorrentes do Exercício de Mandato para registro dos pagamentos realizados em exercício de mandato. 4 – Esta conta é de uso exclusivo do Banco do Brasil S.A.
-
-PASEP – APLICAÇÕES FINANCEIRAS
-
-1.8.6.53.00-9 ATIVO CIRCULANTE – Outros Créditos – Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro das aplicações efetuadas com recursos do PASEP na aquisição de títulos mobiliários. FUNCIONAMENTO: Debitada pelas aplicações financeiras. Creditada pela baixa das aplicações.
-
-PASEP – APROVISIONAMENTOS DE RECURSOS
-
-4.9.7.75.00-4 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO – Outras Obrigações – Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro dos recursos retidos para aplicações em capital de giro, em investimentos fixos, para atendimento de saques, para aplicações através da GEROF e dos repassados ao BNDES. FUNCIONAMENTO: Creditada pelo aprovisionamento de recursos. Debitada pela aplicação de recursos e repasses ao BNDES.
-
-PASEP – CONTA DE DESPESAS
-
-1.8.6.55.00-7 ATIVO CIRCULANTE – Outros Créditos – Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada aos seguintes registros:
+PASEP – CONTA DE DESPESAS CÓDIGO: CLASSIFICAÇÃO: 1.8.6.55.00-7 ATIVO CIRCULANTE – Outros Créditos – Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada aos seguintes registros:
 
 a) das compensações de créditos, expressamente autorizadas pela Direção Geral;
 
@@ -995,315 +931,149 @@ b) da remuneração devida ao Banco e ao BNDES;
 
 c) das anulações de receitas de exercícios anteriores. FUNCIONAMENTO: Debitada pelas despesas inerentes ao Programa e anulações de receitas. Creditada pela transferência para a Direção Geral.
 
-PASEP – CONTA DE MOVIMENTO
+PASEP – CONTA DE MOVIMENTO CÓDIGO: CLASSIFICAÇÃO: 4.9.7.78.00-1 PASSIVO CIRCULANTE – Outras Obrigações – Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro da movimentação dos recursos do PASEP. FUNCIONAMENTO: Creditada pelas contribuições recebidas e receitas auferidas. Debitada pelos pagamentos efetuados e despesas incorridas.
 
-4.9.7.78.00-1 PASSIVO CIRCULANTE – Outras Obrigações – Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro da movimentação dos recursos do PASEP. FUNCIONAMENTO: Creditada pelas contribuições recebidas e receitas auferidas. Debitada pelos pagamentos efetuados e despesas incorridas.
+PASEP – CONTA DE RECEITAS CÓDIGO: CLASSIFICAÇÃO: 4.9.7.81.00-5 PASSIVO CIRCULANTE – Outras Obrigações – Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada aos seguintes registros: juros e reajuste monetário incidentes sobre conta de empréstimos; recuperações de crédito e acessórios efetivamente realizadas, referente a financiamento de capital de trabalho e a operação de investimento; das receitas provenientes das aplicações financeiras; das anulações de despesas de exercícios anteriores; dos recolhimentos especiais relativos a ressarcimento de prejuízos causados a participantes. FUNCIONAMENTO: Creditada pelas receitas auferidas nas aplicações com recursos do Programa, recolhimentos especiais e anulações de despesas. Debitada pela transferência para a Direção Geral.
 
-PASEP – CONTA DE RECEITAS
+PASEP – RECURSOS REPASSADOS CÓDIGO: CLASSIFICAÇÃO: 1.8.6.58.00-4 ATIVO CIRCULANTE – Outros Créditos – Operações Especiais SUBTÍTULOS: 1.8.6.58.10-7 Setor Público 1.8.6.58.30-3 Setor Privado FUNÇÃO: Destinada ao registro dos recursos de conta do PASEP repassados a terceiros, na forma dos convênios firmados pelo Banco. FUNCIONAMENTO: Debitada pelo valor dos recursos repassados e encargos. Creditada pela amortização, liquidação ou tranferência de saldo.
 
-4.9.7.81.00-5 PASSIVO CIRCULANTE – Outras Obrigações – Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada aos seguintes registros: juros e reajuste monetário incidentes sobre conta de empréstimos; recuperações de crédito e acessórios efetivamente realizadas, referente a financiamento de capital de trabalho e a operação de investimento; das receitas provenientes das aplicações financeiras; das anulações de despesas de exercícios anteriores; dos recolhimentos especiais relativos a ressarcimento de prejuízos causados a participantes. FUNCIONAMENTO: Creditada pelas receitas auferidas nas aplicações com recursos do Programa, recolhimentos especiais e anulações de despesas. Debitada pela transferência para a Direção Geral.
+PASEP – RECURSOS TRANSFERIDOS PARA O BNDES CÓDIGO: CLASSIFICAÇÃO: 1.8.6.60.00-9 ATIVO CIRCULANTE – Outros Créditos – Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro dos repasses mensais ao BNDES – Lei Complementar 19/74 – referentes aos recursos líquidos disponíveis do PASEP, em poder do Banco. FUNCIONAMENTO: Debitada pelos recursos líquidos transferidos para o BNDES. Creditada pela transferência de saldo.
 
-PASEP – RECURSOS REPASSADOS
+PASEP – RECURSOS TRANSITÓRIOS CÓDIGO: CLASSIFICAÇÃO: 4.9.7.76.00-3 PASSIVO CIRCULANTE – Outras Obrigações – Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro transitório dos valores pertencentes ao PASEP. FUNCIONAMENTO: Creditada pelo registro transitório dos valores recebidos relativos ao PASEP. Debitada pela transferência para a conta de movimento do PASEP.
 
-1.8.6.58.00-4 ATIVO CIRCULANTE – Outros Créditos – Operações Especiais SUBTÍTULOS: 1.8.6.58.10-7 Setor Público 1.8.6.58.30-3 Setor Privado FUNÇÃO: Destinada ao registro dos recursos de conta do PASEP repassados a terceiros, na forma dos convênios firmados pelo Banco. FUNCIONAMENTO: Debitada pelo valor dos recursos repassados e encargos. Creditada pela amortização, liquidação ou tranferência de saldo.
+PATRIMÔNIO DE FUNDOS ADMINISTRADOS CÓDIGO: CLASSIFICAÇÃO: 3.0.9.20.00-2 ATIVO DE COMPENSAÇÃO - Controle SUBTÍTULOS: FUNÇÃO: Registrar o patrimônio de fundos administrados pela Caixa Econômica Federal. FUNCIONAMENTO: Debitada pela incorporação de bens ao patrimônio do fundo. Creditada pela baixa de bens do patrimônio do fundo.
 
-PASEP – RECURSOS TRANSFERIDOS PARA O BNDES
+PATRIMÔNIO LÍQUIDO DESTACADO CÓDIGO: CLASSIFICAÇÃO: 3.0.9.25.00-7 ATIVO DE COMPENSAÇÃO - Controle SUBTÍTULOS: FUNÇÃO: Registrar, em contrapartida à conta DESTAQUE DE PATRIMÔNIO LÍQUIDO, o valor da parcela do patrimônio líquido destacada para a prática de operações compromissadas no mês. FUNCIONAMENTO: Debitada para registro do patrimônio líquido destacado e de seus aumentos. Creditada pelas baixas procedidas. OBSERVAÇÕES: O valor registrado nesta conta é calculado com base nos dados do balancete/balanço do segundo mês imediatamente anterior.
 
-1.8.6.60.00-9 ATIVO CIRCULANTE – Outros Créditos – Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro dos repasses mensais ao BNDES – Lei Complementar 19/74 – referentes aos recursos líquidos disponíveis do PASEP, em poder do Banco. FUNCIONAMENTO: Debitada pelos recursos líquidos transferidos para o BNDES. Creditada pela transferência de saldo.
+PERDAS EM ARRENDAMENTOS A AMORTIZAR CÓDIGO: CLASSIFICAÇÃO: 2.4.1.80.00-9 ATIVO PERMANENTE – Diferido – Gastos de Organização e Expansão SUBTÍTULOS: FUNÇÃO: Registrar o valor do prejuízo apurado na venda do valor residual de bens arrendados, em contrapartida com AMORTIZAÇÃO DO DIFERIDO, subtítulo Perdas em Arrendamentos a Amortizar. FUNCIONAMENTO: Debitada pelo valor das perdas apuradas. Creditada pelas baixas procedidas.
 
-PASEP – RECURSOS TRANSITÓRIOS
+PROVISÃO PARA CRÉDITOS DE ARRENDAMENTO DE LIQUIDAÇÃO DUVIDOSA CÓDIGO: CLASSIFICAÇÃO: 1.7.9.99.00-1 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Operações de Arrendamento Mercantil – Retificadora de Créditos de Arrendamento Mercantil em Liquidação SUBTÍTULOS: FUNÇÃO: Registrar os valores provisionados que se destinem a amparar eventuais perdas com créditos de contratos de arrendamento mercantil. FUNCIONAMENTO: Creditada pela provisão constituída e ajustes por complemento. Debitada pelos valores utilizados para compensar créditos considerados incobráveis ou prescritos e ajustes por excesso. OBSERVAÇÕES: A instituição, no cálculo desta provisão, deve observar as características e reais condições de liquidez de cada uma das operações, de modo que a mesma reflita, adequadamente, as perdas potenciais na Carteira de Operações de Crédito, independentemente de limites fiscais.
 
-4.9.7.76.00-3 PASSIVO CIRCULANTE – Outras Obrigações – Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro transitório dos valores pertencentes ao PASEP. FUNCIONAMENTO: Creditada pelo registro transitório dos valores recebidos relativos ao PASEP. Debitada pela transferência para a conta de movimento do PASEP.
+PROVISÃO PARA DISTRIBUIÇÃO DE RESULTADOS AO TESOURO NACIONAL CÓDIGO: CLASSIFICAÇÃO: 4.9.3.15.00-0 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO – Outras Obrigações – Sociais e Estatutárias SUBTÍTULOS: FUNÇÃO: Registrar o valor da provisão constituída do resultado, para ser repassado ao Tesouro Nacional. FUNCIONAMENTO: Creditada pela constituição da provisão. Debitada pela baixa do valor provisionado.
 
-PATRIMÔNIO DE FUNDOS ADMINISTRADOS
+PROVISÃO PARA IMPOSTO DE RENDA DIFERIDO CÓDIGO: CLASSIFICAÇÃO: 4.9.4.30.00-2 PASSIVO EXIGÍVEL A LONGO PRAZO – Outras Obrigações – Fiscais e Previdenciárias SUBTÍTULOS: FUNÇÃO: Registrar o valor do Imposto de Renda incidente sobre receitas e lucros inflacionários somente pagáveis em períodos posteriores. FUNCIONAMENTO: Creditada pelo valor do imposto cujo pagamento esteja diferido. Debitada pelas transferências ou reversões efetuadas. OBSERVAÇÕES: Ver item 1.14.1.2 das Normas Básicas.
 
-3.0.9.20.00-2 ATIVO DE COMPENSAÇÃO - Controle SUBTÍTULOS: FUNÇÃO: Registrar o patrimônio de fundos administrados pela Caixa Econômica Federal. FUNCIONAMENTO: Debitada pela incorporação de bens ao patrimônio do fundo. Creditada pela baixa de bens do patrimônio do fundo.
+PROVISÃO PARA OPERAÇÕES DE CRÉDITO DE LIQUIDAÇÃO DUVIDOSA CÓDIGO: CLASSIFICAÇÃO: 1.6.9.99.00-2 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Operações de Crédito – Retificadora de Operações de Crédito em Liquidação SUBTÍTULOS: FUNÇÃO: Registrar os valores provisionados que se destinem a amparar eventuais perdas com créditos de liquidação duvidosa. FUNCIONAMENTO: Creditada pelas provisões constituídas e ajustes por complemento. Debitada pelos valores utilizados para compensar créditos considerados incobráveis ou prescritos e ajustes por excesso. OBSERVAÇÕES: A instituição, no cálculo desta provisão, deve observar as características e reais condições de liquidez de cada uma das operações, de modo que a mesma reflita, adequadamente, as perdas potenciais na Carteira de Operações de Crédito, independente de limites fiscais.
 
-PATRIMÔNIO LÍQUIDO DESTACADO
+PROVISÃO PARA OUTROS CRÉDITOS DE LIQUIDAÇÃO DUVIDOSA CÓDIGO: CLASSIFICAÇÃO: 1.8.9.99.00-0 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Outros Créditos – Retificadora de Outros Créditos em Liquidação SUBTÍTULOS: FUNÇÃO: Registrar os valores que se destinem a amparar eventuais perdas em outros créditos de liquidação duvidosa. FUNCIONAMENTO: Creditada pelas provisões constituídas e ajustes por complemento. Debitada pelos valores utilizados para compensar créditos considerados incobráveis ou prescritos e ajustes por excesso. OBSERVAÇÕES: 1 – A instituição, no cálculo desta provisão, deve observar as características e reais condições de liquidez de cada uma das operações, de modo quer a mesma reflita, adequadamente, as perdas potenciais na Carteira de Operações de Crédito, independentemente de limites fiscais. 2 – Esta conta se expressa, no Balancete Analítico da Carteira de Câmbio, pelo saldo apresentado no subtítulo de uso interno ―Câmbio‖, que deve ser utilizado para identificação dos valores que se vinculem a operações conduzidas pela Carteira de Câmbio.
 
-3.0.9.25.00-7 ATIVO DE COMPENSAÇÃO - Controle SUBTÍTULOS: FUNÇÃO: Registrar, em contrapartida à conta DESTAQUE DE PATRIMÔNIO LÍQUIDO, o valor da parcela do patrimônio líquido destacada para a prática de operações compromissadas no mês. FUNCIONAMENTO: Debitada para registro do patrimônio líquido destacado e de seus aumentos. Creditada pelas baixas procedidas.
+PROVISÃO PARA PERDAS EM APLICAÇÕES TEMPORÁRIAS EM OURO CÓDIGO: CLASSIFICAÇÃO: 1.1.4.99.00-2 ATIVO CIRCULANTE – Disponibilidades – Retificadora de Aplicações em Ouro SUBTÍTULOS: FUNÇÃO: Registrar o valor da provisão destinada a perdas em aplicações temporárias em ouro. FUNCIONAMENTO: Creditada pelo registro da provisão constituída e correção monetária. Debitada pelos valores utilizados para compensar as perdas efetivamente ocorridas, ou reversões.
 
-O valor registrado nesta conta é calculado com base nos dados do balancete/balanço do segundo mês imediatamente anterior.
+REFINANCIAMENTOS CÓDIGO: CLASSIFICAÇÃO: 4.6.1.30.00-6 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO – Obrigações por Empréstimos e Repasses – Empréstimos no País – Instituições Oficiais SUBTÍTULOS: 4.6.1.30.10-9 Banco Central – Área Bancária 4.6.1.30.20-2 Tesouro Nacional – Área Rural e Industrial 4.6.1.30.30-5 Recursos do SFH FUNÇÃO: Registrar as obrigações decorrentes de recursos captados pela instituição por meio de refinanciamentos de operações. FUNCIONAMENTO: Creditada pelo valor das obrigações da espécie – principal e encargos. Debitada pelas baixas procedidas.
 
-PERDAS EM ARRENDAMENTOS A AMORTIZAR
+RENDAS A APROPRIAR DE COMISSÕES DE COMPROMISSO DE ARRENDAMENTOS CÓDIGO: CLASSIFICAÇÃO: 1.7.1.98.00-8 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Operações de Arrendamento Mercantil – Retificadora de Arrendamento a Receber SUBTÍTULOS: FUNÇÃO: Registrar os valores dos rendimentos provenientes de comissões de compromisso de arrendamento, contabilizados na conta ARRENDAMENTOS A FORNECEDORES POR CONTA DE ARRENDATÁRIOS. FUNCIONAMENTO: Creditada pelas rendas a apropriar em função de competência mensal. Debitada pelas apropriações na data da sua exigibilidade, pelas transferências ou baixas.
 
-2.4.1.80.00-9 ATIVO PERMANENTE – Diferido – Gastos de Organização e Expansão SUBTÍTULOS: FUNÇÃO: Registrar o valor do prejuízo apurado na venda do valor residual de bens arrendados, em contrapartida com AMORTIZAÇÃO DO DIFERIDO, subtítulo Perdas em Arrendamentos a Amortizar. FUNCIONAMENTO: Debitada pelo valor das perdas apuradas. Creditada pelas baixas procedidas.
+RENDAS A APROPRIAR DE COMISSÕES DE COMPROMISSO DE SUBARRENDAMENTOS CÓDIGO: CLASSIFICAÇÃO: 1.7.3.98.00-4 ATIVO CIRCULANTE A LONGO PRAZO – Operações de Arrendamento Mercantil – Retificadora de Subarrendamentos a Receber SUBTÍTULOS: FUNÇÃO: Registrar os valores dos rendimentos provenientes de comissões de compromisso de arrendamento, contabilizados na conta ADIANTAMENTOS A FORNECEDORES POR CONTA DE SUBARRENDATÁRIOS. FUNCIONAMENTO: Creditada pela renda a apropriar em função de competência mensal. Debitada pelas apropriações na data da sua exigibilidade, pelas transferências ou baixas.
 
-PROVISÃO PARA CRÉDITOS DE ARRENDAMENTO DE LIQUIDAÇÃO DUVIDOSA
+RENDAS A APROPRIAR DE CRÉDITOS VINCULADOS CÓDIGO: CLASSIFICAÇÃO: 1.4.2.95.00-7 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Relações Interfinanceiras Retificadora de Créditos Vinculados SUBTÍTULOS: FUNÇÃO: Registrar as rendas a apropriar decorrentes de créditos vinculados, segundo o regime de competência. FUNCIONAMENTO: Creditada pelo valor das rendas a apropriar. Debitada pelas apropriações procedidas.
 
-1.7.9.99.00-1 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Operações de Arrendamento Mercantil – Retificadora de Créditos de Arrendamento Mercantil em Liquidação SUBTÍTULOS: FUNÇÃO: Registrar os valores provisionados que se destinem a amparar eventuais perdas com créditos de contratos de arrendamento mercantil. FUNCIONAMENTO: Creditada pela provisão constituída e ajustes por complemento. Debitada pelos valores utilizados para compensar créditos considerados incobráveis ou prescritos e ajustes por excesso.
+RENDAS A APROPRIAR DE FINANCIAMENTOS CÓDIGO: CLASSIFICAÇÃO: 1.6.2.95.00-5 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Operações de Crédito – Retificadora de Financiamentos SUBTÍTULOS: 1.6.2.95.10-8 Financiamentos 1.6.2.95.15-3 Financiamentos a Agentes Financeiros 1.6.2.95.20-1 Financiamentos à Exportação 1.6.2.95.30-4 Financiamentos com Interveniência 1.6.2.95.50-0 Refinanciamentos de Operações de Arrendamento FUNÇÃO: Registrar as rendas de juros, comissões, correção monetária e outras rendas, a serem mensalmente apropriadas segundo o regime de competência. FUNCIONAMENTO: Creditada pelo registro das rendas a apropriar, no ato da efetivação do financiamento. Debitada pela apropriação como renda efetiva, ou transferência.
 
-A instituição, no cálculo desta provisão, deve observar as características e reais condições de liquidez de cada uma das operações, de modo que a mesma reflita, adequadamente, as perdas potenciais na Carteira de Operações de Crédito, independentemente de limites fiscais.
+RENDAS A APROPRIAR DE FINANCIAMENTOS IMOBILIÁRIOS CÓDIGO: CLASSIFICAÇÃO: 1.6.4.95.00-1 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Operações de Crédito – Retificadora de Financiamentos Imobiliários SUBTÍTULOS: 1.6.4.95.10-4 Empreendimentos Imobiliários – Anteriores ao DL 2.291/86 1.6.4.95.20-7 Empreendimentos Imobiliários – Posteriores ao DL 2.291/86 1.6.4.95.30-0 Habitacionais 1.6.4.95.40-3 Hipotecários FUNÇÃO: Registrar os rendimentos a serem mensalmente apropriados segundo o regime de competência. FUNCIONAMENTO: Creditada pelas rendas a apropriar, no ato da efetivação do financiamento. Debitada pela apropriação como renda efetiva, ou transferência de saldo.
 
-PROVISÃO PARA DISTRIBUIÇÃO DE RESULTADOS AO TESOURO NACIONAL
+RENDAS DE CRÉDITOS ESPECÍFICOS CÓDIGO: CLASSIFICAÇÃO: 7.1.9.85.00-6 CONTAS DE RESULTADO CREDORAS – Receitas Operacionais – Outras Receitas Operacionais SUBTÍTULOS: FUNÇÃO: Registrar as rendas do desdobramentos do subgrupo Créditos Específicos que não tenham conta própria e que constituam receita da instituição, no período. FUNCIONAMENTO: Creditada pelo valor das rendas auferidas, recebidas ou não. Debitada por ocasião do balanço, para apuração do resultado.
 
-4.9.3.15.00-0 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO – Outras Obrigações – Sociais e Estatutárias SUBTÍTULOS: FUNÇÃO: Registrar o valor da provisão constituída do resultado, para ser repassado ao Tesouro Nacional. FUNCIONAMENTO: Creditada pela constituição da provisão. Debitada pela baixa do valor provisionado.
+RENDAS DE DIREITOS CREDITÓRIOS ADQUIRIDOS A INCORPORAR CÓDIGO: CLASSIFICAÇÃO: 1.6.7.60.00-4 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Operações de Crédito – Aquisição de Direitos Creditórios de Operações de Crédito SUBTÍTULOS: 1.6.7.60.10-7 Com Coobrigação - Habitacionais 1.6.7.60.20-0 Sem Coobrigação - Habitacionais FUNÇÃO: Registrar os rendimentos a serem incorporados aos subtítulos Financiamentos Habitacionais, das contas DIREITOS CREDITÓRIOS ADQUIRIDOS – COM COOBRIGAÇÃO e DIREITOS CREDITÓRIOS ADQUIRIDOS – SEM COOBRIGAÇÃO FUNCIONAMENTO: Debitada mensalmente, para registro das rendas a incorporar, segundo o regime de competência. Creditada pela incorporação do seu valor ao principal. OBSERVAÇÕES: Esta conta está sujeita à segregação para efeito da estatística econômico-financeira, na forma da Seção 19 do Capítulo 1 – Normas Básicas.
 
-PROVISÃO PARA IMPOSTO DE RENDA DIFERIDO
+RENDAS DE FINANCIAMENTOS A AGENTES FINANCEIROS CÓDIGO: CLASSIFICAÇÃO: 7.1.1.18.00-0 CONTAS DE RESULTADO CREDORAS – Receitas Operacionais – Rendas de Operações de Crédito SUBTÍTULOS: FUNÇÃO: Registrar as rendas de financiamentos a agentes financeiros, que constituam receita efetiva da instituição, no período. FUNCIONAMENTO: Creditada pelo valor das rendas auferidas, recebidas ou não. Debitada por ocasião do balanço, para apuração do resultado.
 
-4.9.4.30.00-2 PASSIVO EXIGÍVEL A LONGO PRAZO – Outras Obrigações – Fiscais e Previdenciárias SUBTÍTULOS: FUNÇÃO: Registrar o valor do Imposto de Renda incidente sobre receitas e lucros inflacionários somente pagáveis em períodos posteriores. FUNCIONAMENTO: Creditada pelo valor do imposto cujo pagamento esteja diferido. Debitada pelas transferências ou reversões efetuadas.
+RENDAS A APROPRIAR DE FINANCIAMENTOS DA INFRAESTRUTURA E DESENVOLVIMENTO CÓDIGO: CLASSIFICAÇÃO: 1.6.6.95.00-7 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Operações de Crédito – Retificadora de Financiamentos de Infraestrutura e Desenvolvimento SUBTÍTULOS: FUNÇÃO: Registrar os rendimentos a serem mensalmente apropriados segundo o regime de competência. FUNCIONAMENTO: Creditada pelas rendas a apropriar, no ato da efetivação do financiamento. Debitada pela apropriação como renda efetiva, ou transferência de saldo.
 
-Ver item 1.14.1.2 das Normas Básicas.
+DESPESAS DE OPERAÇÕES ESPECIAIS CÓDIGO: CLASSIFICAÇÃO: 8.1.9.75.00-6 CONTAS DE RESULTADO DEVEDORAS – Despesas Operacionais – Outras Despesas Operacionais SUBTÍTULOS: FUNÇÃO: Registrar as despesas do desdobramento do subgrupo Operações Especiais que não tenham conta própria e que constituam encargo efetivo da instituição, no período. FUNCIONAMENTO: Creditada pelo valor das despesas incorridas, pagas ou não. Debitada por ocasião do balanço, para apuração do resultado.
 
-PROVISÃO PARA OPERAÇÕES DE CRÉDITO DE LIQUIDAÇÃO DUVIDOSA
+DESPESAS DE REFINANCIAMENTOS CÓDIGO: CLASSIFICAÇÃO: 8.1.2.20.00-5 CONTAS DE RESULTADO DEVEDORAS – Despesas Operacionais – Despesas de Obrigações por Empréstimos e Repasses SUBTÍTULOS: 8.1.2.20.10-8 Banco Central – Área Bancária 8.1.2.20.20-1 Tesouro Nacional – Área Rural e Industrial 8.1.2.20.30-4 Recursos do SFH FUNÇÃO: Registrar as despesas de captação de recursos de refinanciamentos, que constituam custo efetivo da instituição, no período. FUNCIONAMENTO: Debitada pelo valor das despesas incorridas, pagas ou não. Creditada por ocasião do balanço, para apuração do resultado.
 
-1.6.9.99.00-2 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Operações de Crédito – Retificadora de Operações de Crédito em Liquidação SUBTÍTULOS: FUNÇÃO: Registrar os valores provisionados que se destinem a amparar eventuais perdas com créditos de liquidação duvidosa. FUNCIONAMENTO: Creditada pelas provisões constituídas e ajustes por complemento. Debitada pelos valores utilizados para compensar créditos considerados incobráveis ou prescritos e ajustes por excesso.
+DESPESAS DE REPASSES – TESOURO NACIONAL CÓDIGO: CLASSIFICAÇÃO: 8.1.2.45.00-4 CONTAS DE RESULTADO DEVEDORAS – Despesas Operacionais – Despesas de Obrigações por Empréstimos e Repasses SUBTÍTULOS: FUNÇÃO: Registrar as despesas de captação de recursos junto à Secretaria do Tesouro Nacional para repasses, que constituam custo efetivo da instituição, no período. FUNCIONAMENTO: Debitada pelo valor das despesas incorridas, pagas ou não. Creditada por ocasião do balanço, para apuração ou resultado.
 
-A instituição, no cálculo desta provisão, deve observar as características e reais condições de liquidez de cada uma das operações, de modo que a mesma reflita, adequadamente, as perdas potenciais na Carteira de Operações de Crédito, independente de limites fiscais.
+DESTAQUE DE PATRIMÔNIO LÍQUIDO CÓDIGO: CLASSIFICAÇÃO: 9.0.9.25.00-9 PASSIVO DE COMPENSAÇÃO - Controle SUBTÍTULOS: FUNÇÃO: Registrar, em contrapartida à conta PATRIMÔNIO LÍQUIDO DESTACADO, o valor da parcela do patrimônio líquido destacada para a prática de operações compromissadas no mês. FUNCIONAMENTO: Creditada para registro das contrapartidas. Debitada pelas baixas procedidas. OBSERVAÇÕES: O valor registrado nesta conta é calculado com base nos dados do balancete/balanço do segundo mês imediatamente anterior.
 
-PROVISÃO PARA OUTROS CRÉDITOS DE LIQUIDAÇÃO DUVIDOSA
+DEVEDORES – CONTA LIQUIDAÇÕES PENDENTES CÓDIGO: CLASSIFICAÇÃO: 1.8.4.30.00-2 ATIVO CIRCULANTE – Outros Créditos – Negociação e Intermediação de Valores SUBTÍTULOS: Esta conta requer os seguintes subtítulos de uso interno: - Diretores, Sócios-Gerentes, Acionistas e Cotistas - Instituições do Mercado - Pessoas Físicas e Jurídicas - Sociedades Ligadas FUNÇÃO: Registrar os saldos devedores de clientes, face a realização de operações com títulos de renda fixa, ações, mercadorias e ativos financeiros, pendentes de liquidação por ocasião dos balancetes/balanços. FUNCIONAMENTO: Ver o funcionamento da conta CREDORES – CONTA LIQUIDAÇÕES PENDENTES. OBSERVAÇÕES: Deve haver controle do saldo desta conta, diário e por cliente, de forma a evidenciar as operações vencidas e não liquidadas e as operações em ser em D+1 a D+5, pelo valor líquido da nota de operação.
 
-1.8.9.99.00-0 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Outros Créditos – Retificadora de Outros Créditos em Liquidação SUBTÍTULOS: FUNÇÃO: Registrar os valores que se destinem a amparar eventuais perdas em outros créditos de liquidação duvidosa. FUNCIONAMENTO: Creditada pelas provisões constituídas e ajustes por complemento. Debitada pelos valores utilizados para compensar créditos considerados incobráveis ou prescritos e ajustes por excesso. OBSERVAÇÕES: 1 – A instituição, no cálculo desta provisão, deve observar as características e reais condições de liquidez de cada uma das operações, de modo quer a mesma reflita, adequadamente, as perdas potenciais na Carteira de Operações de Crédito, independentemente de limites fiscais. 2 – Esta conta se expressa, no Balancete Analítico da Carteira de Câmbio, pelo saldo apresentado no subtítulo de uso interno ―Câmbio‖, que deve ser utilizado para identificação dos valores que se vinculem a operações conduzidas pela Carteira de Câmbio.
+DEVEDORES LOTÉRICOS – LOTERIA DE NÚMEROS CÓDIGO: CLASSIFICAÇÃO: 1.8.5.16.00-5 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Outros Créditos – Créditos Específicos SUBTÍTULOS: FUNÇÃO: Registrar, após o processamento dos acertos de contas dos revendedores lotéricos, as diferenças de prêmios pagos cobrados a maior da CEF, e outros débitos de responsabilidade dos revendedores junto à Caixa Econômica Federal. FUNCIONAMENTO: Debitada pelas diferenças apuradas através dos relatórios de premiados e prêmios pagos. E, pelos débitos a serem ressarcidos pelos revendedores lotéricos. Creditada pelo ressarcimento do débito.
 
-PROVISÃO PARA PERDAS EM APLICAÇÕES TEMPORÁRIAS EM OURO
+DEVEDORES LOTÉRICOS – LOTERIA ESPORTIVA CÓDIGO: CLASSIFICAÇÃO: 1.8.5.13.00-8 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Outros Créditos – Créditos Específicos SUBTÍTULOS: FUNÇÃO: Registrar, após o processamento dos acertos de contas dos revendedores lotéricos, as diferenças de prêmios pagos cobrados a maior da CEF, e outros débitos de responsabilidade dos revendedores junto à Caixa Econômica Federal. FUNCIONAMENTO: Debitada pelas diferenças apuradas através dos relatórios de premiados e prêmios pagos. E, pelos débitos a serem ressarcidos pelos revendedores lotéricos. Creditada pelo ressarcimento do débito.
 
-1.1.4.99.00-2 ATIVO CIRCULANTE – Disponibilidades – Retificadora de Aplicações em Ouro SUBTÍTULOS: FUNÇÃO: Registrar o valor da provisão destinada a perdas em aplicações temporárias em ouro. FUNCIONAMENTO: Creditada pelo registro da provisão constituída e correção monetária. Debitada pelos valores utilizados para compensar as perdas efetivamente ocorridas, ou reversões.
+DEVEDORES LOTÉRICOS – LOTERIAS FEDERAL E ESTADUAL CÓDIGO: CLASSIFICAÇÃO: 1.8.5.10.00-1 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Outros Créditos – Créditos Específicos SUBTÍTULOS: FUNÇÃO: Registrar, após o processamento dos acertos de contas dos revendedores lotéricos, as diferenças de prêmios pagos cobrados a maior da Caixa Econômica, os bilhetes entregues em consignação, e outros débitos de responsabilidade dos revendedores junto à Caixa Econômica. FUNCIONAMENTO: Debitada pelas diferenças apuradas através dos relatórios de premiados e prêmios pagos, pelos contratos de liberação de bilhetes especiais e sob consignação. E, pelos débitos a serem ressarcidos pelos revendedores lotéricos. Creditada pelo ressarcimento do débito.
 
-REFINANCIAMENTOS
+DEVEDORES POR OPERAÇÕES ESPECIAIS, COM RECURSOS DO GOVERNO FEDERAL CÓDIGO: CLASSIFICAÇÃO: 1.8.6.32.00-6 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Outros Créditos – Operações Especiais SUBTÍTULOS: 1.8.6.32.10-9 Governo Federal 1.8.6.32.20-2 Governos Estaduais 1.8.6.32.30-5 Governos Municipais 1.8.6.32.40-8 Empresas Estatais Federais 1.8.6.32.50-1 Empresas Estatais Estaduais 1.8.6.32.60-4 Empresas Estatais Municipais 1.8.6.32.70-7 Setor Privado FUNÇÃO: Destinada ao registro de empréstimos deferidos em condições especiais, com recursos do Governo Federal. FUNCIONAMENTO: Debitada pelo valor dos recursos aplicados e dos respectivos encargos financeiros. Creditada pela amortização, liquidação ou transferência de saldo.
 
-4.6.1.30.00-6 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO – Obrigações por Empréstimos e Repasses – Empréstimos no País – Instituições Oficiais SUBTÍTULOS: 4.6.1.30.10-9 Banco Central – Área Bancária 4.6.1.30.20-2 Tesouro Nacional – Área Rural e Industrial 4.6.1.30.30-5 Recursos do SFH FUNÇÃO: Registrar as obrigações decorrentes de recursos captados pela instituição por meio de refinanciamentos de operações. FUNCIONAMENTO: Creditada pelo valor das obrigações da espécie – principal e encargos. Debitada pelas baixas procedidas.
+DEVEDORES POR REPASSES A AGENTES FINANCEIROS CÓDIGO: CLASSIFICAÇÃO: 1.4.3.60.00-4 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Relações Interfinanceiras – Repasses Interfinanceiros SUBTÍTULOS: Esta conta requer os seguintes subtítulos de uso interno: - FINAME - Bancos Comerciais Oficiais – Federais - Bancos Comerciais Oficiais – Estaduais - Bancos Estaduais e Regionais de Desenvolvimento - Bancos de Investimento - Caixa Econômica Federal - Outras Instituições Financeiras FUNÇÃO: Registrar, por titular, o valor dos financiamentos a Agentes Financeiros para repasses a mutuários finais. FUNCIONAMENTO: Debitada pelos recursos aplicados e rendas. Creditada pela amortização, liquidação ou transferência de saldo.
 
-RENDAS A APROPRIAR DE COMISSÕES DE COMPROMISSO DE ARRENDAMENTOS
+DEVEDORES POR REPASSES DE RECURSOS RESULTANTES DE EMPRÉSTIMOS EXTERNOS CÓDIGO: CLASSIFICAÇÃO: 1.8.6.34.00-4 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Outros Créditos – Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro dos repasses de recursos resultantes de empréstimos contraídos pelo Governo Federal, no exterior, sob controle do CTRIN. FUNCIONAMENTO: Debitada pelo Crédito relativo às compras/aceites cambiais, bem como os relativos às taxas e reajustes cambiais. Creditada pela amortização/liquidação de operações.
 
-1.7.1.98.00-8 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Operações de Arrendamento Mercantil – Retificadora de Arrendamento a Receber SUBTÍTULOS: FUNÇÃO: Registrar os valores dos rendimentos provenientes de comissões de compromisso de arrendamento, contabilizados na conta ARRENDAMENTOS A FORNECEDORES POR CONTA DE ARRENDATÁRIOS. FUNCIONAMENTO: Creditada pelas rendas a apropriar em função de competência mensal. Debitada pelas apropriações na data da sua exigibilidade, pelas transferências ou baixas.
+EMPRÉSTIMOS PARA PAGAMENTO DE OBRIGAÇÕES EXTERNAS CÓDIGO: CLASSIFICAÇÃO: 1.8.6.23.00-8 ATIVO CIRCULANTE – Outros Créditos – Operações Especiais SUBTÍTULOS: 1.8.6.23.10-1 Governo Federal 1.8.6.23.20-4 Governos Estaduais 1.8.6.23.30-7 Governos Municipais 1.8.6.23.40-0 Empresas Estatais Federais 1.8.6.23.50-3 Empresas Estatais Estaduais 1.8.6.23.60-6 Empresas Estatais Municipais 1.8.6.23.70-9 Setor Privado FUNÇÃO: Destinada ao registro dos empréstimos concedidos sob expressa autorização da Direção Geral para honrar compromissos externos, de acordo com o Aviso MINIFAZ 030-R e sucedâneos. FUNCIONAMENTO: Debitada pelos recursos aplicados e rendas. Creditada pela amortização e liquidação.
 
-RENDAS A APROPRIAR DE COMISSÕES DE COMPROMISSO DE SUBARRENDAMENTOS
+ENCARGOS DE CONCURSOS A APROPRIAR CÓDIGO: CLASSIFICAÇÃO: 1.8.7.10.00-7 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Outros Créditos – Valores Específicos - CEF SUBTÍTULOS: FUNÇÃO: Registrar os valores pagos às entidades contratadas para a elaboração de concurso público, no que se concerne às provas, aluguel de salas, material, impressos, editais, entre outros pagamentos, a serem compensados com as taxas do concurso recebidas nas Unidades da CEF. FUNCIONAMENTO: Debitada pelo pagamento dos custos com o concurso público. Creditada pela compensação com as taxas arrecadadas, ou pela transferência para DESPESAS DE PESSOAL – TREINAMENTO.
 
-1.7.3.98.00-4 ATIVO CIRCULANTE A LONGO PRAZO – Operações de Arrendamento Mercantil – Retificadora de Subarrendamentos a Receber SUBTÍTULOS: FUNÇÃO: Registrar os valores dos rendimentos provenientes de comissões de compromisso de arrendamento, contabilizados na conta ADIANTAMENTOS A FORNECEDORES POR CONTA DE SUBARRENDATÁRIOS. FUNCIONAMENTO: Creditada pela renda a apropriar em função de competência mensal. Debitada pelas apropriações na data da sua exigibilidade, pelas transferências ou baixas.
+FINANCIAMENTOS A AGENTES FINANCEIROS CÓDIGO: CLASSIFICAÇÃO: 1.6.2.15.00-9 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Operações de Crédito - Financiamentos SUBTÍTULOS: FUNÇÃO: Registrar as operações sob a modalidade de financiamentos a agentes financeiros. FUNCIONAMENTO: Debitada pelo registro dos recursos aplicados e rendas. Creditada pela amortização, liquidação ou transferência de saldo.
 
-RENDAS A APROPRIAR DE CRÉDITOS VINCULADOS
+FINANCIAMENTOS DE INFRAESTRUTURA E DESENVOLVIMENTO CÓDIGO: CLASSIFICAÇÃO: 1.6.6.10.00-6 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Operações de Crédito – Financiamentos de Infraestrutura e Desenvolvimento SUBTÍTULOS: FUNÇÃO: Registrar as operações realizadas em condições especiais, para entidades governamentais e privadas, com recursos próprios, ou do SFH, SFS, FISANE, de instituições internacionais, ou outros recursos. FUNCIONAMENTO: Debitada pelos recursos aplicados e rendas. Creditada pela amortização, liquidação ou transferência de saldo.
 
-1.4.2.95.00-7 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Relações Interfinanceiras Retificadora de Créditos Vinculados SUBTÍTULOS: FUNÇÃO: Registrar as rendas a apropriar decorrentes de créditos vinculados, segundo o regime de competência. FUNCIONAMENTO: Creditada pelo valor das rendas a apropriar. Debitada pelas apropriações procedidas.
+FINANCIAMENTOS DE INFRAESTRUTURA E DESENVOLVIMENTO EM ATRASO CÓDIGO: CLASSIFICAÇÃO: 1.6.6.90.00-2 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Operações de Crédito - Financiamentos de Infraestrutura e Desenvolvimento SUBTÍTULOS: FUNÇÃO: Registrar as operações realizadas sob a modalidade de Financiamentos de Infraestrutura e Desenvolvimento em situação de inadimplemento, na forma da legislação e regulamentação vigentes. FUNCIONAMENTO: Debitada pelas transferências e rendas. Creditada pela amortização, liquidação ou transferência de saldo.
 
-RENDAS A APROPRIAR DE FINANCIAMENTOS
+FINANCIAMENTOS EM ATRASO CÓDIGO: CLASSIFICAÇÃO: 1.6.2.90.00-0 ATIVO CIRCULANTE - Operações de Crédito – Financiamentos SUBTÍTULOS: 1.6.2.90.10-3 Financiamentos 1.6.2.90.15-8 Financiamentos a Agentes Financeiros 1.6.2.90.20-6 Financiamentos à Exportação 1.6.2.90.30-9 Financiamentos com Interveniência 1.6.2.90.50-5 Refinanciamentos de Operações de Arrendamento 1.6.2.90.95-2 (-) Rendas a Apropriar FUNÇÃO: Registrar as operações de financiamentos em situação de inadimplência, observadas a legislação e regulamentação vigentes. FUNCIONAMENTO: Debitada pelas transferências e rendas. Creditada pela amortização, liquidação ou transferência de saldo.
 
-1.6.2.95.00-5 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Operações de Crédito – Retificadora de Financiamentos SUBTÍTULOS: 1.6.2.95.10-8 Financiamentos 1.6.2.95.15-3 Financiamentos a Agentes Financeiros 1.6.2.95.20-1 Financiamentos à Exportação 1.6.2.95.30-4 Financiamentos com Interveniência 1.6.2.95.50-0 Refinanciamentos de Operações de Arrendamento FUNÇÃO: Registrar as rendas de juros, comissões, correção monetária e outras rendas, a serem mensalmente apropriadas segundo o regime de competência. FUNCIONAMENTO: Creditada pelo registro das rendas a apropriar, no ato da efetivação do financiamento. Debitada pela apropriação como renda efetiva, ou transferência.
+FINANCIAMENTOS HIPOTECÁRIOS CÓDIGO: CLASSIFICAÇÃO: 1.6.4.40.00-1 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO - Operações de Crédito - Financiamentos Imobiliários SUBTÍTULOS: FUNÇÃO: Registrar as operações realizadas nas condições regulamentadas pelo Sistema Hipotecário, para construção, reforma, ampliação e aquisição de unidades habitacionais ou comerciais, quando não enquadráveis no Sistema Financeiro da Habitação. FUNCIONAMENTO: Debitada pelos recursos aplicados e encargos. Creditada pela amortização, liquidação ou transferência de saldo. OBSERVAÇÕES: Esta conta está sujeita à segregação para efeito da estatística econômico-financeira, na forma da Seção 19 do Capítulo 1 - Normas Básicas.
 
-RENDAS A APROPRIAR DE FINANCIAMENTOS IMOBILIÁRIOS
+FINANCIAMENTOS IMOBILIÁRIOS EM ATRASO CÓDIGO: CLASSIFICAÇÃO: 1.6.4.90.00-6 ATIVO CIRCULANTE - Operações de Crédito - Financiamentos Imobiliários SUBTÍTULOS: 1.6.4.90.10-9 Empreendimentos Imobiliários - Anteriores ao DL 2.291/86 1.6.4.90.20-2 Empreendimentos Imobiliários - Posteriores ao DL 2.291/86 1.6.4.90.30-5 Habitacionais 1.6.4.90.35-0 Sem Cobertura do FCVS - Decreto 97.222/88 1.6.4.90.40-8 Hipotecários 1.6.4.90.95-8 (-) Rendas a Apropriar FUNÇÃO: Registrar as operações realizadas sob a modalidade de financiamentos imobiliários em situação de inadimplemento, na forma da legislação e regulamentação vigentes. FUNCIONAMENTO: Debitada pelas transferências e rendas. Creditada pela amortização, liquidação ou transferência de saldo. OBSERVAÇÕES
 
-1.6.4.95.00-1 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Operações de Crédito – Retificadora de Financiamentos Imobiliários SUBTÍTULOS: 1.6.4.95.10-4 Empreendimentos Imobiliários – Anteriores ao DL 2.291/86 1.6.4.95.20-7 Empreendimentos Imobiliários – Posteriores ao DL 2.291/86 1.6.4.95.30-0 Habitacionais 1.6.4.95.40-3 Hipotecários FUNÇÃO: Registrar os rendimentos a serem mensalmente apropriados segundo o regime de competência. FUNCIONAMENTO: Creditada pelas rendas a apropriar, no ato da efetivação do financiamento. Debitada pela apropriação como renda efetiva, ou transferência de saldo.
+FINANCIAMENTOS SEM COBERTURA DO FCVS - DECRETO 97.222/88 CÓDIGO: CLASSIFICAÇÃO: 1.6.4.35.00-9 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO - Operações de Crédito - Financiamentos Imobiliários SUBTÍTULOS: FUNÇÃO: Registrar a diferença positiva apurada entre o saldo devedor contábil dos financiamentos habitacionais nos termos do item 4 da Circular SAF nº 34/74 do extinto Banco Nacional da Habitação - BNH que determinava o reconhecimento pela UPC "cheia" de todo trimestre e o saldo devedor extracontábil para fins de habilitação ao FCVS. FUNCIONAMENTO: Debitada pelos valores da espécie. Creditada pelas transferências.
 
-RENDAS DE CRÉDITOS ESPECÍFICOS
+FINEX - APLICAÇÕES DE RECURSOS EM DESPESAS PROGRAMADAS CÓDIGO: CLASSIFICAÇÃO: 1.8.6.36.00-2 ATIVO CIRCULANTE - Outros Créditos - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro dos recursos aplicados na cobertura de despesas de conta do FINEX, sob controle da CACEX. FUNCIONAMENTO: Debitada pelos recursos aplicados. Creditada pela transferência de saldos.
 
-7.1.9.85.00-6 CONTAS DE RESULTADO CREDORAS – Receitas Operacionais – Outras Receitas Operacionais SUBTÍTULOS: FUNÇÃO: Registrar as rendas do desdobramentos do subgrupo Créditos Específicos que não tenham conta própria e que constituam receita da instituição, no período. FUNCIONAMENTO: Creditada pelo valor das rendas auferidas, recebidas ou não. Debitada por ocasião do balanço, para apuração do resultado.
+TITULO: FUNDO DE INVESTIMENTOS SETORIAIS CÓDIGO: CLASSIFICAÇÃO: 4.9.7.45.00-3 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Outras Obrigações - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro da movimentação dos recursos do FISET, administrado e operado pelo Banco nos termos do Decreto-Lei 1.376/74. FUNCIONAMENTO: Creditada pela entrada dos recursos. Debitada pela aplicação dos recursos.
 
-RENDAS DE DIREITOS CREDITÓRIOS ADQUIRIDOS A INCORPORAR
+GARANTIAS VINCULADAS A ASSISTÊNCIA FINANCEIRA DO BANCO CENTRAL CÓDIGO: CLASSIFICAÇÃO: 9.0.9.30.00-1 PASSIVO DE COMPENSAÇÃO - Controle SUBTÍTULOS: FUNÇÃO: Registrar o valor das garantias vinculadas a assistência financeira. FUNCIONAMENTO: Creditada pelo valor das garantias de empréstimo. Debitada pelas baixas procedidas. OBSERVAÇÕES: 1 - Faz contrapartida com BANCO CENTRAL - GARANTIAS EM ASSISTÊNCIA FINANCEIRA. 2 - Ver item 1.18.2 das Normas Básicas.
 
-1.6.7.60.00-4 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Operações de Crédito – Aquisição de Direitos Creditórios de Operações de Crédito SUBTÍTULOS: 1.6.7.60.10-7 Com Coobrigação - Habitacionais 1.6.7.60.20-0 Sem Coobrigação - Habitacionais FUNÇÃO: Registrar os rendimentos a serem incorporados aos subtítulos Financiamentos Habitacionais, das contas DIREITOS CREDITÓRIOS ADQUIRIDOS – COM COOBRIGAÇÃO e DIREITOS CREDITÓRIOS ADQUIRIDOS – SEM COOBRIGAÇÃO FUNCIONAMENTO: Debitada mensalmente, para registro das rendas a incorporar, segundo o regime de competência. Creditada pela incorporação do seu valor ao principal.
+GARANTIAS VINCULADAS À EMISSÃO DE LETRAS HIPOTECÁRIAS CÓDIGO: CLASSIFICAÇÃO: 9.0.9.35.00-6 PASSIVO DE COMPENSAÇÃO - Controle SUBTÍTULOS: FUNÇÃO: Registrar, em contrapartida à conta LETRAS HIPOTECÁRIAS - GARANTIAS POR EMISSÃO, o valor das garantias vinculadas à emissão de letras hipotecárias, representadas por cédulas hipotecárias e outras. FUNCIONAMENTO: Creditada para registro do valor das garantias pela emissão de letras hipotecárias. Debitada pelas baixas procedidas.
 
-Esta conta está sujeita à segregação para efeito da estatística econômico-financeira, na forma da Seção 19 do Capítulo 1 – Normas Básicas.
+GOVERNO FEDERAL - ADIANTAMENTOS PARA OPERAÇÕES ESPECIAIS CÓDIGO: CLASSIFICAÇÃO: 1.8.6.38.00-0 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO - Outros Créditos - Operações Especiais SUBTÍTULOS: 1.8.6.38.10-3 Governo Federal 1.8.6.38.20-6 Governos Estaduais 1.8.6.38.30-9 Governos Municipais 1.8.6.38.40-2 Empresas Estatais Federais 1.8.6.38.50-5 Empresas Estatais Estaduais 1.8.6.38.60-8 Empresas Estatais Municipais 1.8.6.38.70-1 Setor Privado FUNÇÃO: Destinada ao registro dos adiantamentos feitos por ordem e risco do Governo Federal, para formação de estoques reguladores, subsídios de preços, etc. FUNCIONAMENTO: Debitada pelos adiantamentos concedidos e respectivos encargos financeiros. Creditada pela amortização, liquidação ou transferência de saldo.
 
-RENDAS DE FINANCIAMENTOS A AGENTES FINANCEIROS
+GOVERNO FEDERAL - APROVISIONAMENTOS DE RECURSOS PARA APLICAÇÕES ESPECIAIS CÓDIGO: CLASSIFICAÇÃO: 4.9.7.04.00-6 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Outras Obrigações - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro da movimentação dos recursos do Governo Federal a serem aplicados pelo Banco. FUNCIONAMENTO: Creditada pelo aprovisionamento dos recursos liberados pelo Tesouro Nacional. Debitada pela devolução dos recursos ao Tesouro Nacional.
 
-7.1.1.18.00-0 CONTAS DE RESULTADO CREDORAS – Receitas Operacionais – Rendas de Operações de Crédito SUBTÍTULOS: FUNÇÃO: Registrar as rendas de financiamentos a agentes financeiros, que constituam receita efetiva da instituição, no período. FUNCIONAMENTO: Creditada pelo valor das rendas auferidas, recebidas ou não. Debitada por ocasião do balanço, para apuração do resultado.
+GOVERNO FEDERAL, CRÉDITOS SOB ADMINISTRAÇÃO CÓDIGO: CLASSIFICAÇÃO: 1.8.6.22.00-9 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO - Outros Créditos - Operações Especiais SUBTÍTULOS: FUNÇÃO: Registrar as operações realizadas por conta e risco do Governo Federal, referentes a dívidas de terceiros perante o Tesouro Nacional, de cuja cobrança está incumbido o Banco. FUNCIONAMENTO: Debitada pelo valor das operações realizadas, das rendas do Tesouro e da comissão do Banco. Creditada pela liquidação ou baixa.
 
-RENDAS A APROPRIAR DE FINANCIAMENTOS DA INFRAESTRUTURA E DESENVOLVIMENTO
+GOVERNO FEDERAL - DESEMBOLSOS PARA OPERAÇÕES ESPECIAIS, A TRANSFERIR CÓDIGO: CLASSIFICAÇÃO: 1.8.6.40.00-5 ATIVO CIRCULANTE - Outros Créditos - Operações Especiais SUBTÍTULOS: 1.8.6.40.10-8 Governo Federal 1.8.6.40.20-1 Governos Estaduais 1.8.6.40.30-4 Governos Municipais 1.8.6.40.40-7 Empresas Estatais Federais 1.8.6.40.50-0 Empresas Estatais Estaduais 1.8.6.40.60-3 Empresas Estatais Municipais 1.8.6.40.70-6 Setor Privado FUNÇÃO: Destinada ao registro dos desembolsos efetuados pelo Banco, por conta de recursos orçamentários do Governo Federal, para execução de serviços/programas de interesse governamental. FUNCIONAMENTO: Debitada pelos desembolsos/pagamentos efetuados por conta de recursos oriundos do Tesouro Nacional. Creditada pela transferência de saldo.
 
-1.6.6.95.00-7 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Operações de Crédito – Retificadora de Financiamentos de Infraestrutura e Desenvolvimento SUBTÍTULOS: FUNÇÃO: Registrar os rendimentos a serem mensalmente apropriados segundo o regime de competência. FUNCIONAMENTO: Creditada pelas rendas a apropriar, no ato da efetivação do financiamento. Debitada pela apropriação como renda efetiva, ou transferência de saldo.
+GOVERNO FEDERAL - DESPESAS DA UNIÃO CÓDIGO: CLASSIFICAÇÃO: 1.8.6.43.00-2 ATIVO CIRCULANTE - Outros Créditos - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro dos pagamentos e das distribuições de cotas de despesa necessária à execução do Orçamento Geral da União, bem como de outros débitos imputáveis ao Governo Federal e, ainda, de importâncias originárias de operações por ele previamente garantidas ou que, por força da lei superveniente, venham a ser tornar de sua responsabilidade. FUNCIONAMENTO: Debitada pela distribuição das cotas de despesa e demais pagamentos da União. Creditada pelo encerramento do exercício financeiro da União.
 
-DESPESAS DE OPERAÇÕES ESPECIAIS
+TITULO: GOVERNO FEDERAL - FUNDO DE INDENIZAÇÕES (DECRETO 25.147/48) CÓDIGO: CLASSIFICAÇÃO: 4.9.7.48.00-0 PASSIVO CIRCULANTE - Outras Obrigações - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro dos recursos, em espécie, e pagamento das indenizações de que trata o Decreto 25.147/48, que dispõe sobre o Fundo e o Plano de Indenizações. FUNCIONAMENTO: Creditada pelo valor dos recursos e encargos. Debitada pelas baixas procedidas.
 
-8.1.9.75.00-6 CONTAS DE RESULTADO DEVEDORAS – Despesas Operacionais – Outras Despesas Operacionais SUBTÍTULOS: FUNÇÃO: Registrar as despesas do desdobramento do subgrupo Operações Especiais que não tenham conta própria e que constituam encargo efetivo da instituição, no período. FUNCIONAMENTO: Creditada pelo valor das despesas incorridas, pagas ou não. Debitada por ocasião do balanço, para apuração do resultado.
+GOVERNO FEDERAL - OBRIGAÇÕES EM MOEDAS ESTRANGEIRAS POR EMPRÉSTIMOS CONTRAÍDOS CÓDIGO: CLASSIFICAÇÃO: 4.9.7.54.00-1 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Outras Obrigações - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro do valor, em moeda nacional, da obrigação assumida pelo Banco, em nome do Governo Federal, em decorrência da importação de trigo, sob controle do CTRIN. FUNCIONAMENTO: Creditada pelo valor das compras/aceites cambiais, bem como os relativos a reajustes cambiais. Debitada pela amortização/liquidação de operações.
 
-DESPESAS DE REFINANCIAMENTOS
+GOVERNO FEDERAL - OBRIGAÇÕES VINCULADAS A CRÉDITOS SOB ADMINISTRAÇÃO CÓDIGO: CLASSIFICAÇÃO: 4.9.7.61.00-1 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Outras Obrigações - Operações Especiais SUBTÍTULOS: FUNÇÃO: Registrar as obrigações decorrentes de operações realizadas por conta e risco do Governo Federal, referentes a dívidas de terceiros perante o Tesouro Nacional. FUNCIONAMENTO: Creditada pelo valor das obrigações da espécie - principal e encargos. Debitada pelas baixas procedidas.
 
-8.1.2.20.00-5 CONTAS DE RESULTADO DEVEDORAS – Despesas Operacionais – Despesas de Obrigações por Empréstimos e Repasses SUBTÍTULOS: 8.1.2.20.10-8 Banco Central – Área Bancária 8.1.2.20.20-1 Tesouro Nacional – Área Rural e Industrial 8.1.2.20.30-4 Recursos do SFH FUNÇÃO: Registrar as despesas de captação de recursos de refinanciamentos, que constituam custo efetivo da instituição, no período. FUNCIONAMENTO: Debitada pelo valor das despesas incorridas, pagas ou não. Creditada por ocasião do balanço, para apuração do resultado.
+GOVERNO FEDERAL - RECEBIMENTOS DECORRENTES DE OPERAÇÕES ESPECIAIS, A RECOLHER CÓDIGO: CLASSIFICAÇÃO: 4.9.7.60.00-2 PASSIVO CIRCULANTE - Outras Obrigações - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro dos recebimentos em favor do Governo Federal, referentes a serviços/programas de interesse governamental. FUNCIONAMENTO: Creditada pelos recebimentos em favor do Tesouro Nacional. Debitada pela transferência de saldo.
 
-DESPESAS DE REPASSES – TESOURO NACIONAL
+GOVERNO FEDERAL - RECURSOS PARA ATENDIMENTO DE CONVÊNIOS CELEBRADOS PELO IBC/GERCA CÓDIGO: CLASSIFICAÇÃO: 4.9.7.63.00-9 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Outras Obrigações - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada à centralização da movimentação dos recursos para assistência à lavoura cafeeira, aplicáveis pelo GERCA e seus agentes, nos termos do Decreto 79/61. FUNCIONAMENTO: Creditada pelo valor dos recursos aprovisionados. Debitada pelo valor do desembolso das parcelas autorizadas pelo IBC/GERCA.
 
-8.1.2.45.00-4 CONTAS DE RESULTADO DEVEDORAS – Despesas Operacionais – Despesas de Obrigações por Empréstimos e Repasses SUBTÍTULOS: FUNÇÃO: Registrar as despesas de captação de recursos junto à Secretaria do Tesouro Nacional para repasses, que constituam custo efetivo da instituição, no período. FUNCIONAMENTO: Debitada pelo valor das despesas incorridas, pagas ou não. Creditada por ocasião do balanço, para apuração ou resultado.
+GOVERNO FEDERAL - SUPRIMENTOS EM TRÂNSITO CÓDIGO: CLASSIFICAÇÃO: 1.8.6.45.00-0 ATIVO CIRCULANTE - Outros Créditos - Operações Especiais 4.9.7.69.00-3 PASSIVO CIRCULANTE - Outras Obrigações - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro dos débitos e créditos interdepartamentais relacionados a suprimentos e recursos do Governo Federal. FUNCIONAMENTO: Debitada pela transferência dos recursos e suprimentos do Governo Federal a serem distribuídos. Creditada pelo correspondência das transferências efetuadas.
 
-DESTAQUE DE PATRIMÔNIO LÍQUIDO
+GOVERNO FEDERAL - SUPRIMENTO ESPECIAL (ART. 60 DA LEI 4.595/64) CÓDIGO: CLASSIFICAÇÃO: 4.9.7.21.00-3 PASSIVO CIRCULANTE - Outras Obrigações - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro dos recursos financeiros que, em 31.03.65, conforme Lei 4.595/64, passaram à responsabilidade do BACEN; tais valores permanecem em poder do Banco, configurando suprimento de recursos, nos termos do parágrafo 1º do art. 19, do citado diploma legal. FUNCIONAMENTO: Creditada pelo valor dos recursos obtidos e encargos. Debitada pela utilização ou devolução dos recursos.
 
-9.0.9.25.00-9 PASSIVO DE COMPENSAÇÃO - Controle SUBTÍTULOS: FUNÇÃO: Registrar, em contrapartida à conta PATRIMÔNIO LÍQUIDO DESTACADO, o valor da parcela do patrimônio líquido destacada para a prática de operações compromissadas no mês. FUNCIONAMENTO: Creditada para registro das contrapartidas. Debitada pelas baixas procedidas.
+GOVERNO FEDERAL - SUPRIMENTOS PARA OPERAÇÕES ESPECIAIS CÓDIGO: CLASSIFICAÇÃO: 4.9.7.40.00-8 PASSIVO CIRCULANTE - Outras Obrigações - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro dos recursos do Governo Federal, transferidos ao Banco para execução de serviços/programas de interesse governamental. FUNCIONAMENTO: Creditada pelo aporte de recursos. Debitada pelo valor da devolução dos recursos.
 
-O valor registrado nesta conta é calculado com base nos dados do balancete/balanço do segundo mês imediatamente anterior.
+GOVERNO FEDERAL - SUPRIMENTOS PARA OPERAÇÕES SOBRE EXPORTAÇÃO CÓDIGO: CLASSIFICAÇÃO: 1.8.6.16.00-8 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO - Outros Créditos - Operações Especiais 4.9.7.27.00-7 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Outras Obrigações - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro dos recursos do FINEX entregues ao Banco para aplicação, através da CACEX, em operações previstas no art. 60 da Lei 5.025/66. FUNCIONAMENTO: Debitada pela devolução dos recursos. Creditada pelo valor dos recursos obtidos e encargos.
 
-DEVEDORES – CONTA LIQUIDAÇÕES PENDENTES
+IAA - CONTA VINCULADA A EMPRÉSTIMOS SOB ADMINISTRAÇÃO CÓDIGO: CLASSIFICAÇÃO: 4.9.7.72.00-7 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Outras Obrigações - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro dos valores de principal e acessórios das composições de débitos de usinas de açúcar e álcool contraídos diretamente com o IAA, pactuadas na forma do Aviso Ministerial AV/GM 124/78. FUNCIONAMENTO: Creditada pelo valor dos débitos compostos e dos respectivos encargos financeiros. Debitada pela amortização, liquidação ou transferência de saldo.
 
-1.8.4.30.00-2 ATIVO CIRCULANTE – Outros Créditos – Negociação e Intermediação de Valores SUBTÍTULOS: Esta conta requer os seguintes subtítulos de uso interno: - Diretores, Sócios-Gerentes, Acionistas e Cotistas - Instituições do Mercado - Pessoas Físicas e Jurídicas - Sociedades Ligadas FUNÇÃO: Registrar os saldos devedores de clientes, face a realização de operações com títulos de renda fixa, ações, mercadorias e ativos financeiros, pendentes de liquidação por ocasião dos balancetes/balanços. FUNCIONAMENTO: Ver o funcionamento da conta CREDORES – CONTA LIQUIDAÇÕES PENDENTES.
+IAA - EMPRÉSTIMOS À AGROINDÚSTRIA DE AÇÚCAR E ÁLCOOL CÓDIGO: CLASSIFICAÇÃO: 1.8.6.50.00-2 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO - Outros Créditos - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro dos empréstimos, em conta corrente, deferidos pelo Banco, na qualidade de agente financeiro do IAA, nas operações de warrantagem de açúcar e álcool. FUNCIONAMENTO: Debitada pelo valor dos recursos aplicados e dos respectivos encargos financeiros. Creditada pela amortização, liquidação ou transferência de saldo.
 
-Deve haver controle do saldo desta conta, diário e por cliente, de forma a evidenciar as operações vencidas e não liquidadas e as operações em ser em D+1 a D+5, pelo valor líquido da nota de operação.
+IAA - EMPRÉSTIMOS SOB ADMINISTRAÇÃO CÓDIGO: CLASSIFICAÇÃO: 1.8.6.48.00-7 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO - Outros Créditos - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro das composições de débitos de usinas de açúcar e álcool contraídos diretamente com o IAA, pactuadas na forma do Aviso Ministerial AV/GM 124/78. FUNCIONAMENTO: Debitada pelo valor dos débitos compostos e respectivos encargos financeiros. Creditada pela amortização, liquidação ou transferência de saldo.
 
-DEVEDORES LOTÉRICOS – LOTERIA DE NÚMEROS
+IMOBILIZAÇÕES EM CURSO CÓDIGO: CLASSIFICAÇÃO: 2.2.2.10.00-5 ATIVO PERMANENTE - Imobilizado de Uso - Imobilizações em Curso SUBTÍTULOS: 2.2.2.10.10-8 Imóveis 2.2.2.10.20-1 Móveis e Equipamentos FUNÇÃO: Registrar os valores transferidos, pagos ou devidos que se destinem à aquisição para utilização futura de bens em fase de construção, fabricação, instalação, ou em processo de encomenda ou importação. FUNCIONAMENTO: Debitada pelo valor do recursos aplicados e correção monetária. Creditada pela transferência para Imóveis de Uso ou para outra conta adequada ou baixa. OBSERVAÇÕES: 1 - Ver o funcionamento da conta ADIANTAMENTOS POR CONTA DE IMOBILIZAÇÕES. 2 - As prestações de consórcio pagas para aquisição de bens devem ser registradas nesta conta.
 
-1.8.5.16.00-5 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Outros Créditos – Créditos Específicos SUBTÍTULOS: FUNÇÃO: Registrar, após o processamento dos acertos de contas dos revendedores lotéricos, as diferenças de prêmios pagos cobrados a maior da CEF, e outros débitos de responsabilidade dos revendedores junto à Caixa Econômica Federal. FUNCIONAMENTO: Debitada pelas diferenças apuradas através dos relatórios de premiados e prêmios pagos. E, pelos débitos a serem ressarcidos pelos revendedores lotéricos. Creditada pelo ressarcimento do débito.
+IMPOSTO DE RENDA CÓDIGO: CLASSIFICAÇÃO: 8.9.4.10.00-6 CONTAS DE RESULTADO DEVEDORAS - Apuração de Resultado - Imposto de Renda SUBTÍTULOS: FUNÇÃO: Registrar, mensalmente ou por ocasião do balanço, as parcelas necessárias à formação de provisão para imposto de renda. FUNCIONAMENTO: Debitada pelos valores da espécie. Creditada por ocasião do balanço semestral, pelo encerramento do saldo, em contrapartida com APURAÇÃO DE RESULTADO.
 
-DEVEDORES LOTÉRICOS – LOTERIA ESPORTIVA
+LETRAS DE CÂMBIO EM CARTEIRA CÓDIGO: CLASSIFICAÇÃO 4.3.1.30.00-9 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures - Retificadora de Recursos de Aceites Cambiais SUBTÍTULOS: FUNÇÃO: Registrar o valor das letras de câmbio aceitas, mantidas em carteira, ou entregues a mandatários para colocação no mercado. FUNCIONAMENTO: Debitada pelo valor das letras e dos encargos apropriados. Creditada pelas baixas procedidas. OBSERVAÇÕES: Os títulos entregues a mandatários para colocação no mercado devem, ainda, ser objeto de controle mediante registro em DEPOSITÁRIOS DE VALORES EM CUSTÓDIA.
 
-1.8.5.13.00-8 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Outros Créditos – Créditos Específicos SUBTÍTULOS: FUNÇÃO: Registrar, após o processamento dos acertos de contas dos revendedores lotéricos, as diferenças de prêmios pagos cobrados a maior da CEF, e outros débitos de responsabilidade dos revendedores junto à Caixa Econômica Federal. FUNCIONAMENTO: Debitada pelas diferenças apuradas através dos relatórios de premiados e prêmios pagos. E, pelos débitos a serem ressarcidos pelos revendedores lotéricos. Creditada pelo ressarcimento do débito.
+LETRAS HIPOTECÁRIAS EM CARTEIRA CÓDIGO: CLASSIFICAÇÃO: 4.3.3.30.00-5 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures - Retificadora de Recursos de Letras Hipotecárias SUBTÍTULOS: FUNÇÃO: Registrar o valor das letras hipotecárias mantidas em carteira, ou consignadas a terceiros para colocação no mercado. FUNCIONAMENTO: Debitada pelo valor das letras e dos encargos apropriados. Creditada pelas baixas procedidas. OBSERVAÇÕES: Os títulos entregues a mandatários para colocação no mercado devem, ainda, ser objeto de controle mediante registro em DEPOSITÁRIOS DE VALORES EM CUSTÓDIA.
 
-DEVEDORES LOTÉRICOS – LOTERIAS FEDERAL E ESTADUAL
+LETRAS HIPOTECÁRIAS - GARANTIAS POR EMISSÃO CÓDIGO: CLASSIFICAÇÃO: 3.0.9.35.00-4 ATIVO DE COMPENSAÇÃO - Controle SUBTÍTULOS: FUNÇÃO: Registrar, em contrapartida à conta GARANTIAS VINCULADAS À EMISSÃO DE LETRAS HIPOTECÁRIAS, o valor das garantias vinculadas à emissão de letras hipotecárias, representadas por cédulas hipotecárias e outras. FUNCIONAMENTO: Debitada para registro do valor das garantias pela emissão de letras hipotecárias. Creditada pelas baixas procedidas.
 
-1.8.5.10.00-1 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Outros Créditos – Créditos Específicos SUBTÍTULOS: FUNÇÃO: Registrar, após o processamento dos acertos de contas dos revendedores lotéricos, as diferenças de prêmios pagos cobrados a maior da Caixa Econômica, os bilhetes entregues em consignação, e outros débitos de responsabilidade dos revendedores junto à Caixa Econômica. FUNCIONAMENTO: Debitada pelas diferenças apuradas através dos relatórios de premiados e prêmios pagos, pelos contratos de liberação de bilhetes especiais e sob consignação. E, pelos débitos a serem ressarcidos pelos revendedores lotéricos. Creditada pelo ressarcimento do débito.
+LETRAS IMOBILIÁRIAS EM CARTEIRA CÓDIGO: CLASSIFICAÇÃO: 4.3.2.30.00-2 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures - Retificadora de Recursos de Letras Imobiliárias SUBTÍTULOS: FUNÇÃO: Registrar o valor das letras imobiliárias, mantidas em carteira, ou consignadas a terceiros para colocação no mercado. FUNCIONAMENTO: Debitada pelo valor das letras e dos encargos apropriados. Creditada pelas baixas procedidas. OBSERVAÇÕES: Os títulos entregues a mandatários para colocação no mercado devem, ainda, ser objeto de controle mediante registro em DEPOSITÁRIOS DE VALORES EM CUSTÓDIA.
 
-DEVEDORES POR OPERAÇÕES ESPECIAIS, COM RECURSOS DO GOVERNO FEDERAL
-
-1.8.6.32.00-6 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Outros Créditos – Operações Especiais SUBTÍTULOS: 1.8.6.32.10-9 Governo Federal 1.8.6.32.20-2 Governos Estaduais 1.8.6.32.30-5 Governos Municipais 1.8.6.32.40-8 Empresas Estatais Federais 1.8.6.32.50-1 Empresas Estatais Estaduais 1.8.6.32.60-4 Empresas Estatais Municipais 1.8.6.32.70-7 Setor Privado FUNÇÃO: Destinada ao registro de empréstimos deferidos em condições especiais, com recursos do Governo Federal. FUNCIONAMENTO: Debitada pelo valor dos recursos aplicados e dos respectivos encargos financeiros. Creditada pela amortização, liquidação ou transferência de saldo.
-
-DEVEDORES POR REPASSES A AGENTES FINANCEIROS
-
-1.4.3.60.00-4 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Relações Interfinanceiras – Repasses Interfinanceiros SUBTÍTULOS: Esta conta requer os seguintes subtítulos de uso interno: - FINAME - Bancos Comerciais Oficiais – Federais - Bancos Comerciais Oficiais – Estaduais - Bancos Estaduais e Regionais de Desenvolvimento - Bancos de Investimento - Caixa Econômica Federal - Outras Instituições Financeiras FUNÇÃO: Registrar, por titular, o valor dos financiamentos a Agentes Financeiros para repasses a mutuários finais. FUNCIONAMENTO: Debitada pelos recursos aplicados e rendas. Creditada pela amortização, liquidação ou transferência de saldo.
-
-DEVEDORES POR REPASSES DE RECURSOS RESULTANTES DE EMPRÉSTIMOS EXTERNOS
-
-1.8.6.34.00-4 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Outros Créditos – Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro dos repasses de recursos resultantes de empréstimos contraídos pelo Governo Federal, no exterior, sob controle do CTRIN. FUNCIONAMENTO: Debitada pelo Crédito relativo às compras/aceites cambiais, bem como os relativos às taxas e reajustes cambiais. Creditada pela amortização/liquidação de operações.
-
-EMPRÉSTIMOS PARA PAGAMENTO DE OBRIGAÇÕES EXTERNAS
-
-1.8.6.23.00-8 ATIVO CIRCULANTE – Outros Créditos – Operações Especiais SUBTÍTULOS: 1.8.6.23.10-1 Governo Federal 1.8.6.23.20-4 Governos Estaduais 1.8.6.23.30-7 Governos Municipais 1.8.6.23.40-0 Empresas Estatais Federais 1.8.6.23.50-3 Empresas Estatais Estaduais 1.8.6.23.60-6 Empresas Estatais Municipais 1.8.6.23.70-9 Setor Privado FUNÇÃO: Destinada ao registro dos empréstimos concedidos sob expressa autorização da Direção Geral para honrar compromissos externos, de acordo com o Aviso MINIFAZ 030-R e sucedâneos. FUNCIONAMENTO: Debitada pelos recursos aplicados e rendas. Creditada pela amortização e liquidação.
-
-ENCARGOS DE CONCURSOS A APROPRIAR
-
-1.8.7.10.00-7 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Outros Créditos – Valores Específicos - CEF SUBTÍTULOS: FUNÇÃO: Registrar os valores pagos às entidades contratadas para a elaboração de concurso público, no que se concerne às provas, aluguel de salas, material, impressos, editais, entre outros pagamentos, a serem compensados com as taxas do concurso recebidas nas Unidades da CEF. FUNCIONAMENTO: Debitada pelo pagamento dos custos com o concurso público. Creditada pela compensação com as taxas arrecadadas, ou pela transferência para DESPESAS DE PESSOAL – TREINAMENTO.
-
-FINANCIAMENTOS A AGENTES FINANCEIROS
-
-1.6.2.15.00-9 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Operações de Crédito - Financiamentos SUBTÍTULOS: FUNÇÃO: Registrar as operações sob a modalidade de financiamentos a agentes financeiros. FUNCIONAMENTO: Debitada pelo registro dos recursos aplicados e rendas. Creditada pela amortização, liquidação ou transferência de saldo.
-
-FINANCIAMENTOS DE INFRAESTRUTURA E DESENVOLVIMENTO
-
-1.6.6.10.00-6 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Operações de Crédito – Financiamentos de Infraestrutura e Desenvolvimento SUBTÍTULOS: FUNÇÃO: Registrar as operações realizadas em condições especiais, para entidades governamentais e privadas, com recursos próprios, ou do SFH, SFS, FISANE, de instituições internacionais, ou outros recursos. FUNCIONAMENTO: Debitada pelos recursos aplicados e rendas. Creditada pela amortização, liquidação ou transferência de saldo.
-
-FINANCIAMENTOS DE INFRAESTRUTURA E DESENVOLVIMENTO EM ATRASO
-
-1.6.6.90.00-2 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Operações de Crédito - Financiamentos de Infraestrutura e Desenvolvimento SUBTÍTULOS: FUNÇÃO: Registrar as operações realizadas sob a modalidade de Financiamentos de Infraestrutura e Desenvolvimento em situação de inadimplemento, na forma da legislação e regulamentação vigentes. FUNCIONAMENTO: Debitada pelas transferências e rendas. Creditada pela amortização, liquidação ou transferência de saldo.
-
-FINANCIAMENTOS EM ATRASO
-
-1.6.2.90.00-0 ATIVO CIRCULANTE - Operações de Crédito – Financiamentos SUBTÍTULOS: 1.6.2.90.10-3 Financiamentos 1.6.2.90.15-8 Financiamentos a Agentes Financeiros 1.6.2.90.20-6 Financiamentos à Exportação 1.6.2.90.30-9 Financiamentos com Interveniência 1.6.2.90.50-5 Refinanciamentos de Operações de Arrendamento 1.6.2.90.95-2 (-) Rendas a Apropriar FUNÇÃO: Registrar as operações de financiamentos em situação de inadimplência, observadas a legislação e regulamentação vigentes. FUNCIONAMENTO: Debitada pelas transferências e rendas. Creditada pela amortização, liquidação ou transferência de saldo.
-
-FINANCIAMENTOS HIPOTECÁRIOS
-
-1.6.4.40.00-1 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO - Operações de Crédito - Financiamentos Imobiliários SUBTÍTULOS: FUNÇÃO: Registrar as operações realizadas nas condições regulamentadas pelo Sistema Hipotecário, para construção, reforma, ampliação e aquisição de unidades habitacionais ou comerciais, quando não enquadráveis no Sistema Financeiro da Habitação. FUNCIONAMENTO: Debitada pelos recursos aplicados e encargos. Creditada pela amortização, liquidação ou transferência de saldo.
-
-Esta conta está sujeita à segregação para efeito da estatística econômico-financeira, na forma da Seção 19 do Capítulo 1 - Normas Básicas.
-
-FINANCIAMENTOS IMOBILIÁRIOS EM ATRASO
-
-1.6.4.90.00-6 ATIVO CIRCULANTE - Operações de Crédito - Financiamentos Imobiliários SUBTÍTULOS: 1.6.4.90.10-9 Empreendimentos Imobiliários - Anteriores ao DL 2.291/86 1.6.4.90.20-2 Empreendimentos Imobiliários - Posteriores ao DL 2.291/86 1.6.4.90.30-5 Habitacionais 1.6.4.90.35-0 Sem Cobertura do FCVS - Decreto 97.222/88 1.6.4.90.40-8 Hipotecários 1.6.4.90.95-8 (-) Rendas a Apropriar FUNÇÃO: Registrar as operações realizadas sob a modalidade de financiamentos imobiliários em situação de inadimplemento, na forma da legislação e regulamentação vigentes. FUNCIONAMENTO: Debitada pelas transferências e rendas. Creditada pela amortização, liquidação ou transferência de saldo. OBSERVAÇÕES
-
-FINANCIAMENTOS SEM COBERTURA DO FCVS - DECRETO 97.222/88
-
-1.6.4.35.00-9 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO - Operações de Crédito - Financiamentos Imobiliários SUBTÍTULOS: FUNÇÃO: Registrar a diferença positiva apurada entre o saldo devedor contábil dos financiamentos habitacionais nos termos do item 4 da Circular SAF nº 34/74 do extinto Banco Nacional da Habitação - BNH que determinava o reconhecimento pela UPC "cheia" de todo trimestre e o saldo devedor extracontábil para fins de habilitação ao FCVS. FUNCIONAMENTO: Debitada pelos valores da espécie. Creditada pelas transferências.
-
-FINEX - APLICAÇÕES DE RECURSOS EM DESPESAS PROGRAMADAS
-
-1.8.6.36.00-2 ATIVO CIRCULANTE - Outros Créditos - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro dos recursos aplicados na cobertura de despesas de conta do FINEX, sob controle da CACEX. FUNCIONAMENTO: Debitada pelos recursos aplicados. Creditada pela transferência de saldos.
-
-TITULO: FUNDO DE INVESTIMENTOS SETORIAIS
-
-4.9.7.45.00-3 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Outras Obrigações - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro da movimentação dos recursos do FISET, administrado e operado pelo Banco nos termos do Decreto-Lei 1.376/74. FUNCIONAMENTO: Creditada pela entrada dos recursos. Debitada pela aplicação dos recursos.
-
-GARANTIAS VINCULADAS A ASSISTÊNCIA FINANCEIRA DO BANCO CENTRAL
-
-9.0.9.30.00-1 PASSIVO DE COMPENSAÇÃO - Controle SUBTÍTULOS: FUNÇÃO: Registrar o valor das garantias vinculadas a assistência financeira. FUNCIONAMENTO: Creditada pelo valor das garantias de empréstimo. Debitada pelas baixas procedidas.
-
-1 - Faz contrapartida com BANCO CENTRAL - GARANTIAS EM ASSISTÊNCIA FINANCEIRA. 2 - Ver item 1.18.2 das Normas Básicas.
-
-GARANTIAS VINCULADAS À EMISSÃO DE LETRAS HIPOTECÁRIAS
-
-9.0.9.35.00-6 PASSIVO DE COMPENSAÇÃO - Controle SUBTÍTULOS: FUNÇÃO: Registrar, em contrapartida à conta LETRAS HIPOTECÁRIAS - GARANTIAS POR EMISSÃO, o valor das garantias vinculadas à emissão de letras hipotecárias, representadas por cédulas hipotecárias e outras. FUNCIONAMENTO: Creditada para registro do valor das garantias pela emissão de letras hipotecárias. Debitada pelas baixas procedidas.
-
-GOVERNO FEDERAL - ADIANTAMENTOS PARA OPERAÇÕES ESPECIAIS
-
-1.8.6.38.00-0 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO - Outros Créditos - Operações Especiais SUBTÍTULOS: 1.8.6.38.10-3 Governo Federal 1.8.6.38.20-6 Governos Estaduais 1.8.6.38.30-9 Governos Municipais 1.8.6.38.40-2 Empresas Estatais Federais 1.8.6.38.50-5 Empresas Estatais Estaduais 1.8.6.38.60-8 Empresas Estatais Municipais 1.8.6.38.70-1 Setor Privado FUNÇÃO: Destinada ao registro dos adiantamentos feitos por ordem e risco do Governo Federal, para formação de estoques reguladores, subsídios de preços, etc. FUNCIONAMENTO: Debitada pelos adiantamentos concedidos e respectivos encargos financeiros. Creditada pela amortização, liquidação ou transferência de saldo.
-
-GOVERNO FEDERAL - APROVISIONAMENTOS DE RECURSOS PARA APLICAÇÕES ESPECIAIS
-
-4.9.7.04.00-6 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Outras Obrigações - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro da movimentação dos recursos do Governo Federal a serem aplicados pelo Banco. FUNCIONAMENTO: Creditada pelo aprovisionamento dos recursos liberados pelo Tesouro Nacional. Debitada pela devolução dos recursos ao Tesouro Nacional.
-
-GOVERNO FEDERAL, CRÉDITOS SOB ADMINISTRAÇÃO
-
-1.8.6.22.00-9 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO - Outros Créditos - Operações Especiais SUBTÍTULOS: FUNÇÃO: Registrar as operações realizadas por conta e risco do Governo Federal, referentes a dívidas de terceiros perante o Tesouro Nacional, de cuja cobrança está incumbido o Banco. FUNCIONAMENTO: Debitada pelo valor das operações realizadas, das rendas do Tesouro e da comissão do Banco. Creditada pela liquidação ou baixa.
-
-GOVERNO FEDERAL - DESEMBOLSOS PARA OPERAÇÕES ESPECIAIS, A TRANSFERIR
-
-1.8.6.40.00-5 ATIVO CIRCULANTE - Outros Créditos - Operações Especiais SUBTÍTULOS: 1.8.6.40.10-8 Governo Federal 1.8.6.40.20-1 Governos Estaduais 1.8.6.40.30-4 Governos Municipais 1.8.6.40.40-7 Empresas Estatais Federais 1.8.6.40.50-0 Empresas Estatais Estaduais 1.8.6.40.60-3 Empresas Estatais Municipais 1.8.6.40.70-6 Setor Privado FUNÇÃO: Destinada ao registro dos desembolsos efetuados pelo Banco, por conta de recursos orçamentários do Governo Federal, para execução de serviços/programas de interesse governamental. FUNCIONAMENTO: Debitada pelos desembolsos/pagamentos efetuados por conta de recursos oriundos do Tesouro Nacional. Creditada pela transferência de saldo.
-
-GOVERNO FEDERAL - DESPESAS DA UNIÃO
-
-1.8.6.43.00-2 ATIVO CIRCULANTE - Outros Créditos - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro dos pagamentos e das distribuições de cotas de despesa necessária à execução do Orçamento Geral da União, bem como de outros débitos imputáveis ao Governo Federal e, ainda, de importâncias originárias de operações por ele previamente garantidas ou que, por força da lei superveniente, venham a ser tornar de sua responsabilidade. FUNCIONAMENTO: Debitada pela distribuição das cotas de despesa e demais pagamentos da União. Creditada pelo encerramento do exercício financeiro da União.
-
-TITULO: GOVERNO FEDERAL - FUNDO DE INDENIZAÇÕES (DECRETO 25.147/48)
-
-4.9.7.48.00-0 PASSIVO CIRCULANTE - Outras Obrigações - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro dos recursos, em espécie, e pagamento das indenizações de que trata o Decreto 25.147/48, que dispõe sobre o Fundo e o Plano de Indenizações. FUNCIONAMENTO: Creditada pelo valor dos recursos e encargos. Debitada pelas baixas procedidas.
-
-GOVERNO FEDERAL - OBRIGAÇÕES EM MOEDAS ESTRANGEIRAS POR EMPRÉSTIMOS CONTRAÍDOS
-
-4.9.7.54.00-1 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Outras Obrigações - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro do valor, em moeda nacional, da obrigação assumida pelo Banco, em nome do Governo Federal, em decorrência da importação de trigo, sob controle do CTRIN. FUNCIONAMENTO: Creditada pelo valor das compras/aceites cambiais, bem como os relativos a reajustes cambiais. Debitada pela amortização/liquidação de operações.
-
-GOVERNO FEDERAL - OBRIGAÇÕES VINCULADAS A CRÉDITOS SOB ADMINISTRAÇÃO
-
-4.9.7.61.00-1 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Outras Obrigações - Operações Especiais SUBTÍTULOS: FUNÇÃO: Registrar as obrigações decorrentes de operações realizadas por conta e risco do Governo Federal, referentes a dívidas de terceiros perante o Tesouro Nacional. FUNCIONAMENTO: Creditada pelo valor das obrigações da espécie - principal e encargos. Debitada pelas baixas procedidas.
-
-GOVERNO FEDERAL - RECEBIMENTOS DECORRENTES DE OPERAÇÕES ESPECIAIS, A RECOLHER
-
-4.9.7.60.00-2 PASSIVO CIRCULANTE - Outras Obrigações - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro dos recebimentos em favor do Governo Federal, referentes a serviços/programas de interesse governamental. FUNCIONAMENTO: Creditada pelos recebimentos em favor do Tesouro Nacional. Debitada pela transferência de saldo.
-
-GOVERNO FEDERAL - RECURSOS PARA ATENDIMENTO DE CONVÊNIOS CELEBRADOS PELO IBC/GERCA
-
-4.9.7.63.00-9 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Outras Obrigações - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada à centralização da movimentação dos recursos para assistência à lavoura cafeeira, aplicáveis pelo GERCA e seus agentes, nos termos do Decreto 79/61. FUNCIONAMENTO: Creditada pelo valor dos recursos aprovisionados. Debitada pelo valor do desembolso das parcelas autorizadas pelo IBC/GERCA.
-
-GOVERNO FEDERAL - SUPRIMENTOS EM TRÂNSITO
-
-1.8.6.45.00-0 ATIVO CIRCULANTE - Outros Créditos - Operações Especiais 4.9.7.69.00-3 PASSIVO CIRCULANTE - Outras Obrigações - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro dos débitos e créditos interdepartamentais relacionados a suprimentos e recursos do Governo Federal. FUNCIONAMENTO: Debitada pela transferência dos recursos e suprimentos do Governo Federal a serem distribuídos. Creditada pelo correspondência das transferências efetuadas.
-
-GOVERNO FEDERAL - SUPRIMENTO ESPECIAL (ART. 60 DA LEI 4.595/64)
-
-4.9.7.21.00-3 PASSIVO CIRCULANTE - Outras Obrigações - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro dos recursos financeiros que, em 31.03.65, conforme Lei 4.595/64, passaram à responsabilidade do BACEN; tais valores permanecem em poder do Banco, configurando suprimento de recursos, nos termos do parágrafo 1º do art. 19, do citado diploma legal. FUNCIONAMENTO: Creditada pelo valor dos recursos obtidos e encargos. Debitada pela utilização ou devolução dos recursos.
-
-GOVERNO FEDERAL - SUPRIMENTOS PARA OPERAÇÕES ESPECIAIS
-
-4.9.7.40.00-8 PASSIVO CIRCULANTE - Outras Obrigações - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro dos recursos do Governo Federal, transferidos ao Banco para execução de serviços/programas de interesse governamental. FUNCIONAMENTO: Creditada pelo aporte de recursos. Debitada pelo valor da devolução dos recursos.
-
-GOVERNO FEDERAL - SUPRIMENTOS PARA OPERAÇÕES SOBRE EXPORTAÇÃO
-
-1.8.6.16.00-8 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO - Outros Créditos - Operações Especiais 4.9.7.27.00-7 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Outras Obrigações - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro dos recursos do FINEX entregues ao Banco para aplicação, através da CACEX, em operações previstas no art. 60 da Lei 5.025/66. FUNCIONAMENTO: Debitada pela devolução dos recursos. Creditada pelo valor dos recursos obtidos e encargos.
-
-IAA - CONTA VINCULADA A EMPRÉSTIMOS SOB ADMINISTRAÇÃO
-
-4.9.7.72.00-7 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Outras Obrigações - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro dos valores de principal e acessórios das composições de débitos de usinas de açúcar e álcool contraídos diretamente com o IAA, pactuadas na forma do Aviso Ministerial AV/GM 124/78. FUNCIONAMENTO: Creditada pelo valor dos débitos compostos e dos respectivos encargos financeiros. Debitada pela amortização, liquidação ou transferência de saldo.
-
-IAA - EMPRÉSTIMOS À AGROINDÚSTRIA DE AÇÚCAR E ÁLCOOL
-
-1.8.6.50.00-2 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO - Outros Créditos - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro dos empréstimos, em conta corrente, deferidos pelo Banco, na qualidade de agente financeiro do IAA, nas operações de warrantagem de açúcar e álcool. FUNCIONAMENTO: Debitada pelo valor dos recursos aplicados e dos respectivos encargos financeiros. Creditada pela amortização, liquidação ou transferência de saldo.
-
-IAA - EMPRÉSTIMOS SOB ADMINISTRAÇÃO
-
-1.8.6.48.00-7 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO - Outros Créditos - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro das composições de débitos de usinas de açúcar e álcool contraídos diretamente com o IAA, pactuadas na forma do Aviso Ministerial AV/GM 124/78. FUNCIONAMENTO: Debitada pelo valor dos débitos compostos e respectivos encargos financeiros. Creditada pela amortização, liquidação ou transferência de saldo.
-
-IMOBILIZAÇÕES EM CURSO
-
-2.2.2.10.00-5 ATIVO PERMANENTE - Imobilizado de Uso - Imobilizações em Curso SUBTÍTULOS: 2.2.2.10.10-8 Imóveis 2.2.2.10.20-1 Móveis e Equipamentos FUNÇÃO: Registrar os valores transferidos, pagos ou devidos que se destinem à aquisição para utilização futura de bens em fase de construção, fabricação, instalação, ou em processo de encomenda ou importação. FUNCIONAMENTO: Debitada pelo valor do recursos aplicados e correção monetária. Creditada pela transferência para Imóveis de Uso ou para outra conta adequada ou baixa. OBSERVAÇÕES: 1 - Ver o funcionamento da conta ADIANTAMENTOS POR CONTA DE IMOBILIZAÇÕES. 2 - As prestações de consórcio pagas para aquisição de bens devem ser registradas nesta conta.
-
-IMPOSTO DE RENDA
-
-8.9.4.10.00-6 CONTAS DE RESULTADO DEVEDORAS - Apuração de Resultado - Imposto de Renda SUBTÍTULOS: FUNÇÃO: Registrar, mensalmente ou por ocasião do balanço, as parcelas necessárias à formação de provisão para imposto de renda. FUNCIONAMENTO: Debitada pelos valores da espécie. Creditada por ocasião do balanço semestral, pelo encerramento do saldo, em contrapartida com APURAÇÃO DE RESULTADO.
-
-LETRAS DE CÂMBIO EM CARTEIRA CÓDIGO: CLASSIFICAÇÃO 4.3.1.30.00-9 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures - Retificadora de Recursos de Aceites Cambiais SUBTÍTULOS: FUNÇÃO: Registrar o valor das letras de câmbio aceitas, mantidas em carteira, ou entregues a mandatários para colocação no mercado. FUNCIONAMENTO: Debitada pelo valor das letras e dos encargos apropriados. Creditada pelas baixas procedidas.
-
-Os títulos entregues a mandatários para colocação no mercado devem, ainda, ser objeto de controle mediante registro em DEPOSITÁRIOS DE VALORES EM CUSTÓDIA.
-
-LETRAS HIPOTECÁRIAS EM CARTEIRA
-
-4.3.3.30.00-5 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures - Retificadora de Recursos de Letras Hipotecárias SUBTÍTULOS: FUNÇÃO: Registrar o valor das letras hipotecárias mantidas em carteira, ou consignadas a terceiros para colocação no mercado. FUNCIONAMENTO: Debitada pelo valor das letras e dos encargos apropriados. Creditada pelas baixas procedidas.
-
-Os títulos entregues a mandatários para colocação no mercado devem, ainda, ser objeto de controle mediante registro em DEPOSITÁRIOS DE VALORES EM CUSTÓDIA.
-
-LETRAS HIPOTECÁRIAS - GARANTIAS POR EMISSÃO
-
-3.0.9.35.00-4 ATIVO DE COMPENSAÇÃO - Controle SUBTÍTULOS: FUNÇÃO: Registrar, em contrapartida à conta GARANTIAS VINCULADAS À EMISSÃO DE LETRAS HIPOTECÁRIAS, o valor das garantias vinculadas à emissão de letras hipotecárias, representadas por cédulas hipotecárias e outras. FUNCIONAMENTO: Debitada para registro do valor das garantias pela emissão de letras hipotecárias. Creditada pelas baixas procedidas.
-
-LETRAS IMOBILIÁRIAS EM CARTEIRA
-
-4.3.2.30.00-2 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures - Retificadora de Recursos de Letras Imobiliárias SUBTÍTULOS: FUNÇÃO: Registrar o valor das letras imobiliárias, mantidas em carteira, ou consignadas a terceiros para colocação no mercado. FUNCIONAMENTO: Debitada pelo valor das letras e dos encargos apropriados. Creditada pelas baixas procedidas.
-
-Os títulos entregues a mandatários para colocação no mercado devem, ainda, ser objeto de controle mediante registro em DEPOSITÁRIOS DE VALORES EM CUSTÓDIA.
-
-LUCROS OU PREJUÍZOS ACUMULADOS
-
-6.1.8.10.00-2 PATRIMÔNIO LÍQUIDO - Patrimônio Líquido - Lucros ou Prejuízos Acumulados SUBTÍTULOS: FUNÇÃO: Registrar o saldo remanescente dos lucros (ou prejuízos), após as reversões, ajustes e destinações. FUNCIONAMENTO: Creditada pelo registro:
+LUCROS OU PREJUÍZOS ACUMULADOS CÓDIGO: CLASSIFICAÇÃO: 6.1.8.10.00-2 PATRIMÔNIO LÍQUIDO - Patrimônio Líquido - Lucros ou Prejuízos Acumulados SUBTÍTULOS: FUNÇÃO: Registrar o saldo remanescente dos lucros (ou prejuízos), após as reversões, ajustes e destinações. FUNCIONAMENTO: Creditada pelo registro:
 
 a) dos ajustes de períodos anteriores;
 
@@ -1325,33 +1095,17 @@ c) correção monetária do saldo inicial ajustado;
 
 d) transferência do prejuízo do período;
 
-e) destinações do período, inclusive dividendos e bonificações em dinheiro.
+e) destinações do período, inclusive dividendos e bonificações em dinheiro. OBSERVAÇÕES: Ver itens 1.20.3 e 6 das Normas Básicas.
 
-Ver itens 1.20.3 e 6 das Normas Básicas.
+OBRIGAÇÕES POR ACEITES DE TÍTULOS CAMBIAIS CÓDIGO: CLASSIFICAÇÃO: 4.3.1.10.00-5 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures - Recursos de Aceites Cambiais SUBTÍTULOS: FUNÇÃO: Registrar as obrigações da instituição representadas por aceites de letras de câmbio emitidas, colocadas e a colocar no mercado. FUNCIONAMENTO: Creditada pelo valor das letras emitidas e dos encargos apropriados. Debitada pelas baixas procedidas.
 
-OBRIGAÇÕES POR ACEITES DE TÍTULOS CAMBIAIS
+OBRIGAÇÕES POR COMPRA DE OURO CÓDIGO: CLASSIFICAÇÃO: 4.9.8.40.00-1 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Outras Obrigações - Obrigações Diversas - CEF/BNDES SUBTÍTULOS: FUNÇÃO: Registrar as obrigações decorrentes do convênio CEF/BACEN para compra de ouro. FUNCIONAMENTO: Creditada pelo valor dos recursos. Debitada pelos pagamentos ou baixas procedidas.
 
-4.3.1.10.00-5 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures - Recursos de Aceites Cambiais SUBTÍTULOS: FUNÇÃO: Registrar as obrigações da instituição representadas por aceites de letras de câmbio emitidas, colocadas e a colocar no mercado. FUNCIONAMENTO: Creditada pelo valor das letras emitidas e dos encargos apropriados. Debitada pelas baixas procedidas.
+APE – DESPESAS DE DEPÓSITOS DE POUPANÇA A INCORPORAR CÓDIGO: CLASSIFICAÇÃO: 6.2.1.90.00-6 PATRIMÔNIO LÍQUIDO – APE – Patrimônio Social – APE – Recursos de Associados Poupadores SUBTÍTULOS: FUNÇÃO: Registrar os encargos a serem incorporados à adequada conta de depósitos de poupança. FUNCIONAMENTO: Creditada mensalmente, para registro das despesas a incorporar, segundo o regime de competência. Debitada pela incorporação do seu valor ao principal. OBSERVAÇÕES: Esta conta é de uso exclusivo das Associações de Poupança e Empréstimo – APEs.
 
-OBRIGAÇÕES POR COMPRA DE OURO
+APE - DESPESAS DE DEPÓSITOS ESPECIAIS CÓDIGO: CLASSIFICAÇÃO: 8.1.1.95.00-6 CONTAS DE RESULTADO DEVEDORAS - Despesas Operacionais - Despesas de Captação SUBTÍTULOS: FUNÇÃO: Registrar as despesas de captação de depósitos especiais, que constituam custo efetivo da instituição, no período. FUNCIONAMENTO: Debitada pelo valor das despesas incorridas, pagas ou não. Creditada por ocasião do balanço, para apuração do resultado. OBSERVAÇÕES: Esta conta é de uso exclusivo das Associações de Poupança e Empréstimo - APEs.
 
-4.9.8.40.00-1 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Outras Obrigações - Obrigações Diversas - CEF/BNDES SUBTÍTULOS: FUNÇÃO: Registrar as obrigações decorrentes do convênio CEF/BACEN para compra de ouro. FUNCIONAMENTO: Creditada pelo valor dos recursos. Debitada pelos pagamentos ou baixas procedidas.
-
-APE – DESPESAS DE DEPÓSITOS DE POUPANÇA A INCORPORAR
-
-6.2.1.90.00-6 PATRIMÔNIO LÍQUIDO – APE – Patrimônio Social – APE – Recursos de Associados Poupadores SUBTÍTULOS: FUNÇÃO: Registrar os encargos a serem incorporados à adequada conta de depósitos de poupança. FUNCIONAMENTO: Creditada mensalmente, para registro das despesas a incorporar, segundo o regime de competência. Debitada pela incorporação do seu valor ao principal.
-
-Esta conta é de uso exclusivo das Associações de Poupança e Empréstimo – APEs.
-
-APE - DESPESAS DE DEPÓSITOS ESPECIAIS
-
-8.1.1.95.00-6 CONTAS DE RESULTADO DEVEDORAS - Despesas Operacionais - Despesas de Captação SUBTÍTULOS: FUNÇÃO: Registrar as despesas de captação de depósitos especiais, que constituam custo efetivo da instituição, no período. FUNCIONAMENTO: Debitada pelo valor das despesas incorridas, pagas ou não. Creditada por ocasião do balanço, para apuração do resultado.
-
-Esta conta é de uso exclusivo das Associações de Poupança e Empréstimo - APEs.
-
-APE - LUCROS OU PREJUÍZOS ACUMULADOS
-
-6.2.8.10.00-1 PATRIMÔNIO LÍQUIDO - APE - Patrimônio Social - APE - Lucros ou Prejuízos Acumulados SUBTÍTULOS: FUNÇÃO: Registrar o saldo remanescente dos lucros (ou prejuízos), após as reversões ajustes e destinações. FUNCIONAMENTO: Creditada pelo registro:
+APE - LUCROS OU PREJUÍZOS ACUMULADOS CÓDIGO: CLASSIFICAÇÃO: 6.2.8.10.00-1 PATRIMÔNIO LÍQUIDO - APE - Patrimônio Social - APE - Lucros ou Prejuízos Acumulados SUBTÍTULOS: FUNÇÃO: Registrar o saldo remanescente dos lucros (ou prejuízos), após as reversões ajustes e destinações. FUNCIONAMENTO: Creditada pelo registro:
 
 a) dos ajustes de períodos anteriores;
 
@@ -1371,285 +1125,145 @@ c) correção monetária do saldo inicial ajustado;
 
 d) transferência do prejuízo do período;
 
-e) destinações do período, inclusive dividendos.
+e) destinações do período, inclusive dividendos. OBSERVAÇÕES: Esta conta é de uso exclusivo das Associações de Poupança e Empréstimo - APEs.
 
-Esta conta é de uso exclusivo das Associações de Poupança e Empréstimo - APEs.
-
-APE - RESERVA DE REAVALIAÇÃO DE IMÓVEIS DE USO PRÓPRIO
-
-6.2.4.10.00-9 PATRIMÔNIO LÍQUIDO - APE - Patrimônio Social - APE - Reservas de Reavaliação SUBTÍTULOS: FUNÇÃO: Registrar as contrapartidas de aumentos de valor atribuídos a imóveis de uso próprio, em virtude de novas avaliações, realizadas por peritos ou empresas especializadas. FUNCIONAMENTO: Creditada pelo registro da diferença entre a nova avaliação e o valor contábil do bem reavaliado e da correção monetária. Debitada pelas baixas nos casos de:
+APE - RESERVA DE REAVALIAÇÃO DE IMÓVEIS DE USO PRÓPRIO CÓDIGO: CLASSIFICAÇÃO: 6.2.4.10.00-9 PATRIMÔNIO LÍQUIDO - APE - Patrimônio Social - APE - Reservas de Reavaliação SUBTÍTULOS: FUNÇÃO: Registrar as contrapartidas de aumentos de valor atribuídos a imóveis de uso próprio, em virtude de novas avaliações, realizadas por peritos ou empresas especializadas. FUNCIONAMENTO: Creditada pelo registro da diferença entre a nova avaliação e o valor contábil do bem reavaliado e da correção monetária. Debitada pelas baixas nos casos de:
 
 a) reversão para APE - LUCROS OU PREJUÍZOS ACUMULADOS, na medida que for ocorrendo a respectiva realização, a qual pode ocorrer por depreciação, alienação ou baixa do imóvel reavaliado;
 
-b) utilização para aumento de capital.
+b) utilização para aumento de capital. OBSERVAÇÕES: Esta conta é de uso exclusivo das Associações de Poupança e Empréstimo - APEs.
 
-Esta conta é de uso exclusivo das Associações de Poupança e Empréstimo - APEs.
-
-APE - RESERVAS ESTATUTÁRIAS
-
-6.2.5.20.00-9 PATRIMÔNIO LÍQUIDO - APE - Patrimônio Social - APE - Reservas de Lucros SUBTÍTULOS: FUNÇÃO: Registrar as reservas constituídas por determinação do estatuto social. FUNCIONAMENTO: Creditada pelo valor da reserva constituída e da correção monetária. Debitada pelas baixas nos casos de:
+APE - RESERVAS ESTATUTÁRIAS CÓDIGO: CLASSIFICAÇÃO: 6.2.5.20.00-9 PATRIMÔNIO LÍQUIDO - APE - Patrimônio Social - APE - Reservas de Lucros SUBTÍTULOS: FUNÇÃO: Registrar as reservas constituídas por determinação do estatuto social. FUNCIONAMENTO: Creditada pelo valor da reserva constituída e da correção monetária. Debitada pelas baixas nos casos de:
 
 a) utilização nas finalidades previstas;
 
 b) utilização para absorção de prejuízos que ultrapassarem os lucros acumulados;
 
-c) utilização para aumento de capital.
+c) utilização para aumento de capital. OBSERVAÇÕES: Esta conta é de uso exclusivo das Associações de Poupança e Empréstimo - APEs.
 
-Esta conta é de uso exclusivo das Associações de Poupança e Empréstimo - APEs.
-
-APE - RESERVAS PARA CONTINGÊNCIAS
-
-6.2.5.30.00-6 PATRIMÔNIO LÍQUIDO - APE - Patrimônio Social - APE - Reservas de Lucros SUBTÍTULOS: FUNÇÃO: Registrar a reserva destinada a compensar, em exercícios futuros, a diminuição do lucro decorrente de perda futura, julgada provável, cujo valor possa ser estimado. FUNCIONAMENTO: Creditada pelo valor da reserva constituída e da correção monetária. Debitada pelas baixas nos casos de:
+APE - RESERVAS PARA CONTINGÊNCIAS CÓDIGO: CLASSIFICAÇÃO: 6.2.5.30.00-6 PATRIMÔNIO LÍQUIDO - APE - Patrimônio Social - APE - Reservas de Lucros SUBTÍTULOS: FUNÇÃO: Registrar a reserva destinada a compensar, em exercícios futuros, a diminuição do lucro decorrente de perda futura, julgada provável, cujo valor possa ser estimado. FUNCIONAMENTO: Creditada pelo valor da reserva constituída e da correção monetária. Debitada pelas baixas nos casos de:
 
 a) reversão para APE - LUCROS OU PREJUÍZOS ACUMULADOS quando deixarem de existir as razões que justificaram sua constituição ou ocorrer a perda prevista;
 
-b) utilização para absorção de prejuízos que ultrapassarem os lucros acumulados.
+b) utilização para absorção de prejuízos que ultrapassarem os lucros acumulados. OBSERVAÇÕES: Esta conta é de uso exclusivo das Associações de Poupança e Empréstimo - APEs.
 
-Esta conta é de uso exclusivo das Associações de Poupança e Empréstimo - APEs.
+BANCO CENTRAL - ASSISTÊNCIA FINANCEIRA CÓDIGO: CLASSIFICAÇÃO: 4.6.1.10.00-2 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Obrigações por Empréstimos e Repasses - Empréstimos no País - Instituições Oficiais SUBTÍTULOS: 4.6.1.10.10-5 Empréstimo de Liquidez 4.6.1.10.20-8 Empréstimo Especial 4.6.1.10.30-1 Empréstimo de Recuperação 4.6.1.10.99-2 Outras Operações FUNÇÃO: Registrar as obrigações assumidas em decorrência de assistência financeira contraída junto ao Banco Central, conforme as modalidades previstas regulamentarmente. FUNCIONAMENTO: Creditada pelo valor das obrigações da espécie - principal e encargos. Debitada pelas baixas procedidas.
 
-BANCO CENTRAL - ASSISTÊNCIA FINANCEIRA
+BANCO CENTRAL – EMISSÃO E RESGATE DE OBRIGAÇÕES CÓDIGO: CLASSIFICAÇÃO: 1.8.6.06.00-1 ATIVO CIRCULANTE – Outros Créditos – Operações Especiais 4.9.7.12.00-5 PASSIVO CIRCULANTE – Outras Obrigações – Operações Especiais SUBTÍTULOS: FUNÇÃO: Registrar a apuração e consolidação de todo o movimento das operações realizadas com títulos públicos federais, inclusive registro das retificações contábeis, das restituições de frações ou das devoluções das retenções. FUNCIONAMENTO: Debitada pelos pagamentos de juros e resgates dos títulos. Creditada pelas importâncias relativas a subscrições dos títulos.
 
-4.6.1.10.00-2 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Obrigações por Empréstimos e Repasses - Empréstimos no País - Instituições Oficiais SUBTÍTULOS: 4.6.1.10.10-5 Empréstimo de Liquidez 4.6.1.10.20-8 Empréstimo Especial 4.6.1.10.30-1 Empréstimo de Recuperação 4.6.1.10.99-2 Outras Operações FUNÇÃO: Registrar as obrigações assumidas em decorrência de assistência financeira contraída junto ao Banco Central, conforme as modalidades previstas regulamentarmente. FUNCIONAMENTO: Creditada pelo valor das obrigações da espécie - principal e encargos. Debitada pelas baixas procedidas.
+BANCO COMERCIAL - CONTA DE MOVIMENTO CÓDIGO: CLASSIFICAÇÃO: 1.5.3.10.00-8 ATIVO CIRCULANTE - Relações Interdependências - Relações com a Carteira de Desenvolvimento 4.5.3.10.00-9 PASSIVO CIRCULANTE - Relações Interdependências - Relações com a Carteira de Desenvolvimento SUBTÍTULOS: FUNÇÃO: Registrar os débitos e créditos resultantes da movimentação de recursos entre a carteira de desenvolvimento e o banco comercial. FUNCIONAMENTO: Debitada pela dotação estatutária e os recebimentos efetuados pelo banco comercial por conta da carteira. Creditada pelos pagamentos efetuados pelo banco comercial por conta da carteira. OBSERVAÇÕES: 1 - Título de uso exclusivo da carteira de desenvolvimento de banco comercial. 2 - O saldo desta conta deve evidenciar a situação líquida da movimentação de recursos entre o banco comercial e a carteira de desenvolvimento do que resultará saldo final devedor ou credor.
 
-BANCO CENTRAL – EMISSÃO E RESGATE DE OBRIGAÇÕES
+BANCO COMERCIAL - DOTAÇÃO ESTATUTÁRIA CÓDIGO: CLASSIFICAÇÃO: 4.5.3.30.00-3 PASSIVO EXIGÍVEL A LONGO PRAZO - Relações Interdependências - Relações com a Carteira de Desenvolvimento SUBTÍTULOS: FUNÇÃO: Registrar o valor das dotações apartadas dos recursos próprios do banco comercial e que se destinem, de conformidade com instruções específcas, às operações da Carteira de Desenvolvimento. FUNCIONAMENTO: Creditada pelo valor das dotações que o banco comercial atribuir à carteira e correção monetária. Debitada pela redução das dotações. OBSERVAÇÕES: 1 - Esta conta é de uso exclusivo das carteiras de desenvolvimento de banco comercial. 2 - A contrapartida da correção monetária do saldo desta conta se faz a débito de 8.6.1.10.00-0 RESULTADO DE CORREÇÃO MONETÁRIA.
 
-1.8.6.06.00-1 ATIVO CIRCULANTE – Outros Créditos – Operações Especiais 4.9.7.12.00-5 PASSIVO CIRCULANTE – Outras Obrigações – Operações Especiais SUBTÍTULOS: FUNÇÃO: Registrar a apuração e consolidação de todo o movimento das operações realizadas com títulos públicos federais, inclusive registro das retificações contábeis, das restituições de frações ou das devoluções das retenções. FUNCIONAMENTO: Debitada pelos pagamentos de juros e resgates dos títulos. Creditada pelas importâncias relativas a subscrições dos títulos.
+BANCO CENTRAL - GARANTIAS EM ASSISTÊNCIA FINANCEIRA CÓDIGO: CLASSIFICAÇÃO: 3.0.9.30.00-9 ATIVO DE COMPENSAÇÃO - Controle SUBTÍTULOS: FUNÇÃO: Registrar o valor das garantias vinculadas a contratos de assistência financeira. FUNCIONAMENTO: Debitada pelo valor dos contratos da espécie. Creditada pelas baixas procedidas. OBSERVAÇÕES: Faz contrapartida com GARANTIAS VINCULADAS A ASSISTÊNCIA FINANCEIRA DO BANCO CENTRAL.
 
-BANCO COMERCIAL - CONTA DE MOVIMENTO
+BANCO CENTRAL - LIQUIDAÇÃO DE OBRIGAÇÕES CÓDIGO: CLASSIFICAÇÃO: 1.8.6.08.00-9 ATIVO CIRCULANTE - Outros Créditos - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro dos resgates de títulos públicos federais, bem como das despesas com elas efetuadas, tais como comissões, juros, etc. FUNCIONAMENTO: Debitada pelo valor de resgate do título e despesas decorrentes. Creditada pela baixa, quando do resgate do título.
 
-1.5.3.10.00-8 ATIVO CIRCULANTE - Relações Interdependências - Relações com a Carteira de Desenvolvimento 4.5.3.10.00-9 PASSIVO CIRCULANTE - Relações Interdependências - Relações com a Carteira de Desenvolvimento SUBTÍTULOS: FUNÇÃO: Registrar os débitos e créditos resultantes da movimentação de recursos entre a carteira de desenvolvimento e o banco comercial. FUNCIONAMENTO: Debitada pela dotação estatutária e os recebimentos efetuados pelo banco comercial por conta da carteira. Creditada pelos pagamentos efetuados pelo banco comercial por conta da carteira. OBSERVAÇÕES: 1 - Título de uso exclusivo da carteira de desenvolvimento de banco comercial. 2 - O saldo desta conta deve evidenciar a situação líquida da movimentação de recursos entre o banco comercial e a carteira de desenvolvimento do que resultará saldo final devedor ou credor.
+BANCO CENTRAL - OPERAÇÕES DA ÁREA BANCÁRIA CÓDIGO: CLASSIFICAÇÃO: 1.8.6.09.00-8 ATIVO CIRCULANTE - Outros Créditos - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro das operações ativas e passivas originárias do BACEN. FUNCIONAMENTO: Debitada pela liberação dos recursos. Creditada pelo retorno dos recursos liberados e encargos correspondentes.
 
-BANCO COMERCIAL - DOTAÇÃO ESTATUTÁRIA
+BANCO CENTRAL - OPERAÇÕES DE CÂMBIO CÓDIGO: CLASSIFICAÇÃO: 1.8.6.10.00-4 ATIVO CIRCULANTE - Outros Créditos - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro das liquidações das operações de câmbio fechadas na antiga posição do BACEN até 18.07.69; registra, ainda, os pagamentos em liquidações de repasses ao BACEN e os recebimentos pelo fornecimento, por esse, de coberturas, conforme sistemática estabelecida para essas operações, em vigor a partir de 21.07.69. FUNCIONAMENTO: Debitada pelos repasses e transferências do BACEN. Creditada pelas coberturas e transferências ao BACEN.
 
-4.5.3.30.00-3 PASSIVO EXIGÍVEL A LONGO PRAZO - Relações Interdependências - Relações com a Carteira de Desenvolvimento SUBTÍTULOS: FUNÇÃO: Registrar o valor das dotações apartadas dos recursos próprios do banco comercial e que se destinem, de conformidade com instruções específcas, às operações da Carteira de Desenvolvimento. FUNCIONAMENTO: Creditada pelo valor das dotações que o banco comercial atribuir à carteira e correção monetária. Debitada pela redução das dotações. OBSERVAÇÕES: 1 - Esta conta é de uso exclusivo das carteiras de desenvolvimento de banco comercial. 2 - A contrapartida da correção monetária do saldo desta conta se faz a débito de 8.6.1.10.00-0 RESULTADO DE CORREÇÃO MONETÁRIA.
+BANCO CENTRAL - RECURSOS À ORDEM DO GOVERNO FEDERAL CÓDIGO: CLASSIFICAÇÃO: 1.8.6.12.00-2 ATIVO CIRCULANTE - Outros Créditos - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro da posição líquida do Tesouro Nacional, depositada no Banco Central do Brasil. FUNCIONAMENTO: Debitada pela entrada dos recursos. Creditada pela saída dos recursos.
 
-BANCO CENTRAL - GARANTIAS EM ASSISTÊNCIA FINANCEIRA
+BANCO CENTRAL - RESERVAS COMPULSÓRIAS EM ESPÉCIE CÓDIGO: CLASSIFICAÇÃO: 1.4.2.30.00-0 ATIVO CIRCULANTE - Relações Interfinanceiras - Créditos Vinculados SUBTÍTULOS: FUNÇÃO: Registrar as reservas em espécie, mantidas junto ao Banco Central. FUNCIONAMENTO: Debitada pelos recolhimentos efetuados, pelos depósitos, rendimentos quando for o caso, saldo credor do Serviço de Compensação, do SELIC e da CETIP, transferências, financiamentos, refinanciamentos, repasses e demais créditos deferidos. Creditada pelos saques, liberações, saldo devedor do Serviço de Compensação, do SELIC e da CETIP, transferências e demais débitos autorizados. OBSERVAÇÕES: 1 - Nos balancetes e balanços, observar o item 1.5.2.5. 2 - Eventuais saldos credores nesta conta devem ser transferidos, na data de sua ocorrência, para CREDORES DIVERSOS - PAÍS, em subtítulo de uso interno adequado.
 
-3.0.9.30.00-9 ATIVO DE COMPENSAÇÃO - Controle SUBTÍTULOS: FUNÇÃO: Registrar o valor das garantias vinculadas a contratos de assistência financeira. FUNCIONAMENTO: Debitada pelo valor dos contratos da espécie. Creditada pelas baixas procedidas.
+BANCO CENTRAL - RESERVAS LIVRES EM ESPÉCIE CÓDIGO: CLASSIFICAÇÃO: 1.1.3.10.00-2 ATIVO CIRCULANTE - Disponibilidades - Reservas Livres SUBTÍTULOS: FUNÇÃO: Registrar a parcela do saldo da reserva compulsória em espécie, excedente a exigibilidade relativa ao recolhimento compulsório, junto ao Banco Central no último dia do mês. FUNCIONAMENTO: Debitada pela transferência de parcela excedente à exigibilidade do recolhimento compulsório. Creditada pela reversão da transferência. OBSERVAÇÕES: Nos balancetes e balanços, observar o item 1.5.2.5.
 
-Faz contrapartida com GARANTIAS VINCULADAS A ASSISTÊNCIA FINANCEIRA DO BANCO CENTRAL.
+BANCO CENTRAL - SUBSCRIÇÃO DE OBRIGAÇÕES DO TESOURO CÓDIGO: CLASSIFICAÇÃO: 4.9.7.15.00-2 PASSIVO CIRCULANTE - Outras Obrigações - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro dos recolhimentos efetuados para subscrição de títulos públicos federais. FUNCIONAMENTO: Creditada pela subscrição do título. Debitada pelas baixas procedidas por ocasião do resgate.
 
-BANCO CENTRAL - LIQUIDAÇÃO DE OBRIGAÇÕES
+BANCO CENTRAL - SUPRIMENTOS DE RECURSOS CÓDIGO: CLASSIFICAÇÃO: 1.8.6.14.00-0 ATIVO CIRCULANTE - Outros Créditos - Operações Especiais 4.9.7.18.00-9 PASSIVO CIRCULANTE - Outras Obrigações - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro das relações entre as agências e a Direção Geral, concernentes a atividades do Banco por conta do BACEN. FUNCIONAMENTO: Debitada pela transferência dos pagamentos efetuados por conta do BACEN. Creditada pela transferência dos recebimentos efetuados por conta do BACEN.
 
-1.8.6.08.00-9 ATIVO CIRCULANTE - Outros Créditos - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro dos resgates de títulos públicos federais, bem como das despesas com elas efetuadas, tais como comissões, juros, etc. FUNCIONAMENTO: Debitada pelo valor de resgate do título e despesas decorrentes. Creditada pela baixa, quando do resgate do título.
+BENEFÍCIO - CORREÇÃO MONETÁRIA - DECRETO-LEI 1.452/76 e 1.679/79 CÓDIGO: CLASSIFICAÇÃO: 1.8.5.51.00-8 ATIVO CIRCULANTE - Outros Créditos - Créditos Específicos SUBTÍTULOS: FUNÇÃO: Registrar os débitos do Tesouro Nacional, decorrentes dos benefícios concedidos aos mutuários de financiamentos do BNDES, pelo excesso de correção monetária nos termos dos DLs. 1.452/76 e 1.679/79, a saber: - DL 1.452/76 - acima de 20% a.a.; - DL 1.679/79 - 30% da variação mensal da correção monetária. FUNCIONAMENTO: Debitada pela transferência do valor do excesso de correção monetária e reajuste do saldo. Creditada pelo ressarcimento ou restituição pelo Tesouro Nacional ou compensação do Imposto de Renda - Pessoa Jurídica.
 
-BANCO CENTRAL - OPERAÇÕES DA ÁREA BANCÁRIA
+BÔNUS DO SFH A APROPRIAR AO FUNDHAB CÓDIGO: CLASSIFICAÇÃO: 1.8.5.37.00-8 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Outros Créditos – Créditos Específicos SUBTÍTULOS: FUNÇÃO: Registrar o total, a ser futuramente imputado ao FUNDHAB, decorrente das parcelas do bônus já utilizado por mutuários quando da amortização dos respectivos financiamentos, à vista dos montantes informados pelos agentes. FUNCIONAMENTO: Debitada pelos valores das parcelas periodicamente informados pelos agentes e pelos encargos incorporados Creditada pelos pagamentos efetuados aos agentes.
 
-1.8.6.09.00-8 ATIVO CIRCULANTE - Outros Créditos - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro das operações ativas e passivas originárias do BACEN. FUNCIONAMENTO: Debitada pela liberação dos recursos. Creditada pelo retorno dos recursos liberados e encargos correspondentes.
+CÂMBIO DE CONTA DO BANCO CENTRAL CÓDIGO: CLASSIFICAÇÃO: 1.8.6.18.00-6 ATIVO CIRCULANTE - Outros Créditos - Operações Especiais 4.9.7.33.00-8 PASSIVO CIRCULANTE - Outras Obrigações - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro até 18.07.69 das operações de câmbio de conta do BACEN realizadas pela Sede e pelas agências autorizadas no País e de débitos e créditos em moeda nacional para com terceiros, vinculados às referidas operações, bem como de seu resultado. FUNCIONAMENTO: Debitada pela liquidação das operações de câmbio de conta do BACEN. Creditada pela liquidação das operações de câmbio de conta do BACEN.
 
-BANCO CENTRAL - OPERAÇÕES DE CÂMBIO
+CARTEIRA DE DESENVOLVIMENTO - CONTA DE MOVIMENTO CÓDIGO: CLASSIFICAÇÃO: 1.5.3.20.00-5 ATIVO CIRCULANTE - Relações Interdependências - Relações com a Carteira de Desenvolvimento 4.5.3.20.00-6 PASSIVO CIRCULANTE - Relações Interdependências - Relações com a Carteira de Desenvolvimento SUBTÍTULOS: FUNÇÃO: Registrar os créditos e débitos resultantes da movimentação de recursos entre o banco comercial e a carteira de desenvolvimento. FUNCIONAMENTO: Debitada pelos pagamentos efetuados pelo banco por conta da carteira. Creditada pelas dotações estatutárias e recebimentos efetuados pelo banco por conta da carteira. OBSERVAÇÕES: 1 - Título de uso exclusivo de bancos comerciais que mantém carteira de desenvolvimento. 2 - O saldo desta conta deve evidenciar a situação líquida da movimentação de recursos entre a carteira de desenvolvimento e o banco comercial do que resultará saldo final credor ou devedor.
 
-1.8.6.10.00-4 ATIVO CIRCULANTE - Outros Créditos - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro das liquidações das operações de câmbio fechadas na antiga posição do BACEN até 18.07.69; registra, ainda, os pagamentos em liquidações de repasses ao BACEN e os recebimentos pelo fornecimento, por esse, de coberturas, conforme sistemática estabelecida para essas operações, em vigor a partir de 21.07.69. FUNCIONAMENTO: Debitada pelos repasses e transferências do BACEN. Creditada pelas coberturas e transferências ao BACEN.
+CARTEIRA DE DESENVOLVIMENTO - DOTAÇÃO ESTATUTÁRIA CÓDIGO: CLASSIFICAÇÃO: 1.5.3.30.00-2 ATIVO REALIZÁVEL A LONGO PRAZO - Relações Interdependências - Relações com a Carteira de Desenvolvimento SUBTÍTULOS: FUNÇÃO: Registrar as dotações apartadas, no exercício, dos recursos próprios do banco e que se destinam, de conformidade com instruções específicas, às operações da carteira de desenvolvimento. FUNCIONAMENTO: Debitada pelas dotações atribuídas à carteira e correção monetária. Creditada pela redução das dotações. OBSERVAÇÕES: Esta conta é de uso exclusivo de bancos comerciais que mantém carteira de desenvolvimento.
 
-BANCO CENTRAL - RECURSOS À ORDEM DO GOVERNO FEDERAL
+COBAL - CONTA VINCULADA A EMPRÉSTIMOS SOB ADMINISTRAÇÃO CÓDIGO: CLASSIFICAÇÃO: 4.9.7.36.00-5 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Outras Obrigações - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro dos valores das composições de débitos de frigoríficos, cooperativas de carne e outras empresas, contraídos diretamente com a COBAL. FUNCIONAMENTO: Creditada pelo valor dos débitos compostos e dos respectivos encargos financeiros. Debitada pela amortização, liquidação ou transferência de saldo.
 
-1.8.6.12.00-2 ATIVO CIRCULANTE - Outros Créditos - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro da posição líquida do Tesouro Nacional, depositada no Banco Central do Brasil. FUNCIONAMENTO: Debitada pela entrada dos recursos. Creditada pela saída dos recursos.
+COBAL - EMPRÉSTIMOS SOB ADMINISTRAÇÃO CÓDIGO: CLASSIFICAÇÃO: 1.8.6.20.00-1 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO - Outros Créditos - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro das composições de débitos de frigoríficos, cooperativas de carne e outras empresas, contraídos diretamente com a COBAL. FUNCIONAMENTO: Debitada pelo valor dos débitos compostos e respectivos encargos financeiros. Creditada pela amortização, liquidação ou transferência de saldo.
 
-BANCO CENTRAL - RESERVAS COMPULSÓRIAS EM ESPÉCIE
+CONTAS DE BALANCEAMENTO CÓDIGO: CLASSIFICAÇÃO: 1.8.5.35.00-0 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO - Outros Créditos - Créditos Específicos SUBTÍTULOS: FUNÇÃO: Registrar o diferencial entre ATIVO e PASSIVO, das Unidades Operacionais, em decorrência dos remanejamentos de saldos e transferências de valores entre níveis organizacionais, efetuados automaticamente pelos diversos sistemas de processamento de dados, por ocasião do encerramento de balancetes e balanços. FUNCIONAMENTO: Debitada pelo remanejamento e transferências de valores das contas do Ativo. Creditada pelo remanejamento e transferências de valores das contas do Passivo. OBSERVAÇÕES: Conta de zeramento obrigatório nos balancetes e balanços consolidados da Instituição. Representa nas Unidades Operacionais os pagamentos e recebimentos efetuados de controle centralizado.
 
-1.4.2.30.00-0 ATIVO CIRCULANTE - Relações Interfinanceiras - Créditos Vinculados SUBTÍTULOS: FUNÇÃO: Registrar as reservas em espécie, mantidas junto ao Banco Central. FUNCIONAMENTO: Debitada pelos recolhimentos efetuados, pelos depósitos, rendimentos quando for o caso, saldo credor do Serviço de Compensação, do SELIC e da CETIP, transferências, financiamentos, refinanciamentos, repasses e demais créditos deferidos. Creditada pelos saques, liberações, saldo devedor do Serviço de Compensação, do SELIC e da CETIP, transferências e demais débitos autorizados.
+CORREÇÃO MONETÁRIA DE AUMENTOS DE CAPITAL CÓDIGO: CLASSIFICAÇÃO: 6.1.2.20.00-1 PATRIMÔNIO LÍQUIDO - Patrimônio Líquido - Correção Monetária do Capital SUBTÍTULOS: FUNÇÃO: Registrar a correção monetária dos aumentos de capital, realizados com a utilização de reservas e lucros acumulados. FUNCIONAMENTO: Creditada pelo registro da correção monetária. Debitada pela sua transferência para a conta CORREÇÃO MONETÁRIA DO CAPITAL REALIZADO ou incorporação ao capital, quando for o caso.
 
-1 - Nos balancetes e balanços, observar o item 1.5.2.5. 2 - Eventuais saldos credores nesta conta devem ser transferidos, na data de sua ocorrência, para CREDORES DIVERSOS - PAÍS, em subtítulo de uso interno adequado.
+CORREÇÃO MONETÁRIA DO CAPITAL REALIZADO CÓDIGO: CLASSIFICAÇÃO: 6.1.2.10.00-4 PATRIMÔNIO LÍQUIDO – Patrimônio Líquido – Correção Monetária do Capital SUBTÍTULOS: FUNÇÃO: Registrar a correção monetária do capital realizado. FUNCIONAMENTO: Creditada pelo registro da correção monetária. Debitada pela incorporação ao capital. OBSERVAÇÕES: A incorporação da correção monetária ao capital deve ser processada sempre pela sua totalidade.
 
-BANCO CENTRAL - RESERVAS LIVRES EM ESPÉCIE
+CRÉDITOS À EXPORTAÇÃO VINCULADOS AO FINEX CÓDIGO: CLASSIFICAÇÃO: 1.8.6.24.00-7 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO - Outros Créditos - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro dos descontos realizados com recursos do FINEX de cambiais (principal e juros) emitidas por países do leste europeu, em favor do Banco, vinculadas a exportações brasileiras. FUNCIONAMENTO: Debitada pelos recursos aplicados e rendas. Creditada pela amortização ou liquidação.
 
-1.1.3.10.00-2 ATIVO CIRCULANTE - Disponibilidades - Reservas Livres SUBTÍTULOS: FUNÇÃO: Registrar a parcela do saldo da reserva compulsória em espécie, excedente a exigibilidade relativa ao recolhimento compulsório, junto ao Banco Central no último dia do mês. FUNCIONAMENTO: Debitada pela transferência de parcela excedente à exigibilidade do recolhimento compulsório. Creditada pela reversão da transferência.
+CRÉDITOS DE ARRENDAMENTO MERCANTIL CEDIDOS COM COOBRIGAÇÃO CÓDIGO: CLASSIFICAÇÃO: 1.7.8.10.00-1 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO - Retificadora de Operações de Arrendamento Mercantil - Cessão de Créditos de Arrendamento Mercantil SUBTÍTULOS: 1.7.8.10.10-4 Arrendamentos a Receber - Recursos Internos 1.7.8.10.20-7 Arrendamentos a Receber - Recursos Externos 1.7.8.10.30-0 Subarrendamentos a Receber FUNÇÃO: Registrar as operações cedidas sob a modalidade de cessão de direitos creditórios, decorrentes de contratos de arrendamento mercantil com coobrigação da instituição cedente. FUNCIONAMENTO: Creditada pelos créditos cedidos e encargos. Debitada pela amortização, liquidação ou transferência de saldo.
 
-Nos balancetes e balanços, observar o item 1.5.2.5.
+CRÉDITOS DE ARRENDAMENTO MERCANTIL CEDIDOS SEM COOBRIGAÇÃO CÓDIGO: CLASSIFICAÇÃO: 1.7.8.20.00-8 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO - Retificadora de Operações de Arrendamento Mercantil - Cessão de Créditos de Arrendamento Mercantil SUBTÍTULOS: 1.7.8.20.10-1 Arrendamentos a Receber - Recursos Internos 1.7.8.20.20-4 Arrendamentos a Receber - Recursos Externos 1.7.8.20.30-7 Subarrendamentos a Receber FUNÇÃO: Registrar as operações cedidas sob a modalidade de cessão de direitos creditórios, decorrentes de contratos de arrendamento mercantil sem coobrigação da instituição cedente. FUNCIONAMENTO: Creditada pelos créditos cedidos e encargos. Debitada pela amortização, liquidação ou transferência de saldo.
 
-BANCO CENTRAL - SUBSCRIÇÃO DE OBRIGAÇÕES DO TESOURO
+CRÉDITOS SETORIAIS COM RECURSOS DO MINIFAZ CÓDIGO: CLASSIFICAÇÃO: 1.8.6.26.00-5 ATIVO CIRCULANTE - Outros Créditos - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro das operações de estímulo às exportações brasileiras, deferidas pela CACEX com recursos do FINEX originários do Ministério da Fazenda. FUNCIONAMENTO: Debitada pelos recursos aplicados e rendas. Creditada pela amortização ou liquidação.
 
-4.9.7.15.00-2 PASSIVO CIRCULANTE - Outras Obrigações - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro dos recolhimentos efetuados para subscrição de títulos públicos federais. FUNCIONAMENTO: Creditada pela subscrição do título. Debitada pelas baixas procedidas por ocasião do resgate.
+CREDORES – CONTA LIQUIDAÇÕES PENDENTES CÓDIGO: CLASSIFICAÇÃO: 4.9.5.30.00-5 PASSIVO CIRCULANTE – Outras Obrigações – Negociação e Intermediação de Valores SUBTÍTULOS: Esta conta requer os seguintes subtítulos de uso interno: - Diretores, Sócios-Gerentes, Acionistas e Cotistas - Instituições do Mercado - Pessoas Físicas e Jurídicas - Sociedades Ligadas - Outros FUNÇÃO: Registrar os valores recebidos e pagos destinados a realização de negócios com títulos de renda fixa, ações, mercadorias e ativos financeiros. FUNCIONAMENTO: Creditada pelas vendas, valores recebidos e transferência de saldo devedor por ocasião dos balancetes e balanços. Debitada pelas compras, pagamentos aos clientes, assim como encargos e taxas cobrados. OBSERVAÇÕES: 1 – Ver o funcionamento das contas DEVEDORES – CONTA LIQUIDAÇÕES PENDENTES e CERTIFICADOS DE INVESTIMENTO PARA CONVERSÃO. 2 – Deve haver controle do saldo desta conta, diário e por cliente, de forma a evidenciar as operações vencidas e não liquidadas e as operações em ser em D+1 a D+5, pelo valor líquido da nota de operação.
 
-BANCO CENTRAL - SUPRIMENTOS DE RECURSOS
+DEBÊNTURES EMITIDAS EM CARTEIRA CÓDIGO: CLASSIFICAÇÃO: 4.3.4.30.00-8 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures - Retificadora de Recursos de Debêntures SUBTÍTULOS: FUNÇÃO: Registrar as debêntures emitidas pela instituição em carteira, ou consignadas a terceiros para colocação no mercado. FUNCIONAMENTO: Debitada pelo valor das debêntures emitidas e dos encargos apropriados. Creditada pelas baixas procedidas. OBSERVAÇÕES: Os títulos entregues a mandatários para colocação no mercado, devem ser objeto de controle mediante registro em DEPOSITÁRIOS DE VALORES EM CUSTÓDIA.
 
-1.8.6.14.00-0 ATIVO CIRCULANTE - Outros Créditos - Operações Especiais 4.9.7.18.00-9 PASSIVO CIRCULANTE - Outras Obrigações - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro das relações entre as agências e a Direção Geral, concernentes a atividades do Banco por conta do BACEN. FUNCIONAMENTO: Debitada pela transferência dos pagamentos efetuados por conta do BACEN. Creditada pela transferência dos recebimentos efetuados por conta do BACEN.
+DEPÓSITOS BANCÁRIOS NO EXTERIOR CÓDIGO: CLASSIFICAÇÃO: 1.1.2.90.00-5 ATIVO CIRCULANTE - Disponibilidades - Depósitos Bancários SUBTÍTULOS: FUNÇÃO: Registrar os depósitos bancários de livre movimentação, mantidos pelo Banco no Exterior. FUNCIONAMENTO: Debitada pelos avisos de créditos emitidos pelo titular a ordem do BNDES. Creditada pelos avisos de débitos emitidos por esses estabelecimentos bancários.
 
-BENEFÍCIO - CORREÇÃO MONETÁRIA - DECRETO-LEI 1.452/76 e 1.679/79
+DEPÓSITOS DE FUNDOS E PROGRAMAS COM REMUNERAÇÃO CÓDIGO: CLASSIFICAÇÃO: 4.1.6.20.00-9 PASSIVO CIRCULANTE - Depósitos - Obrigações por Depósitos Especiais e de Fundos e Programas SUBTÍTULOS: Os subtítulos devem atender a cada Fundo ou Programa administrado pela CEF, tendo ou não contabilidade própria. Dentre eles, destacam-se: PIS, FAS, FE, FGOS, FGDLI, FISANE, PRODEC, FAL, PREVHAB, FAPE, FAMES, FINSOCIAL, FUNCEF e outros. FUNÇÃO: Registrar as disponibilidades dos fundos e programas administrados, cujos recursos se encontram aplicados pela entidade gestora, e pelos repasses aos fundos e programas efetuados de acordo com as origens específicas, pelos repasses dos fundos e programas às suas finalidades estatutárias, em contrapartida com a conta Aplicações no Mercado Financeiro, no disponível da contabilidade dos respectivos fundos e programas. FUNCIONAMENTO: Creditada pelos depósitos, pelas contribuições específicas, pelos repasses recebidos, pelos encargos creditados e pela remuneração e resgates das aplicações efetuadas. Debitada pelos reembolsos efetuados, pelas aplicações, pelos repasses efetuados e pela extinção do fundo ou programa.
 
-1.8.5.51.00-8 ATIVO CIRCULANTE - Outros Créditos - Créditos Específicos SUBTÍTULOS: FUNÇÃO: Registrar os débitos do Tesouro Nacional, decorrentes dos benefícios concedidos aos mutuários de financiamentos do BNDES, pelo excesso de correção monetária nos termos dos DLs. 1.452/76 e 1.679/79, a saber: - DL 1.452/76 - acima de 20% a.a.; - DL 1.679/79 - 30% da variação mensal da correção monetária. FUNCIONAMENTO: Debitada pela transferência do valor do excesso de correção monetária e reajuste do saldo. Creditada pelo ressarcimento ou restituição pelo Tesouro Nacional ou compensação do Imposto de Renda - Pessoa Jurídica.
+DEPÓSITOS DE FUNDOS E PROGRAMAS SEM REMUNERAÇÃO CÓDIGO: CLASSIFICAÇÃO: 4.1.6.25.00-4 PASSIVO CIRCULANTE - Depósitos - Obrigações por Depósitos Especiais e de Fundos e Programas SUBTÍTULOS: Os subtítulos devem atender a cada Fundo ou Programa administrado pela CEF, tendo ou não contabilidade própria. Dentre eles, destacam-se: FAS, PREVHAB, FINSOCIAL e outros. FUNÇÃO: Registrar as disponibilidades dos fundos e programas administrados, cujos recursos se encontram na entidade gestora, em contrapartida com a conta Banco, no disponível da contabilidade dos respectivos fundos e programas. FUNCIONAMENTO: Creditada pelos depósitos, pelas contribuições específicas e pelos repasses recebidos. Debitada pelos reembolsos efetuados, pelos saques, pelos repasses e pela extinção do fundo ou programa.
 
-BÔNUS DO SFH A APROPRIAR AO FUNDHAB
+DEPÓSITOS DO FGTS CÓDIGO: CLASSIFICAÇÃO: 4.1.6.30.00-6 PASSIVO CIRCULANTE - Depósitos - Obrigações por Depósitos Especiais e de Fundos e Programas SUBTÍTULOS: FUNÇÃO: Registrar a movimentação dos recursos do Fundo de Garantia do Tempo de Serviço (FGTS), representados pelas contas vinculadas ativas mantidas em poder da CEF e dos bancos depositários, e os valores assumidos em decorrência da não movimentação durante dois anos consecutivos (contas paralisadas), bem como dos depósitos decorrentes de cobrança judicial. FUNCIONAMENTO: Creditada pelos depósitos arrecadados no mês, pelo valor dos encargos e pelos demais depósitos a favor do fundo. Debitada pelo ressarcimento aos bancos depositários, dos saques efetuados pelos titulares nas contas vinculadas, nos casos de rescisão ou extinção do contrato de trabalho, ou pela utilização na aquisição de moradia própria ou redução do valor da prestação de financiamento, na forma das instruções em vigor.
 
-1.8.5.37.00-8 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Outros Créditos – Créditos Específicos SUBTÍTULOS: FUNÇÃO: Registrar o total, a ser futuramente imputado ao FUNDHAB, decorrente das parcelas do bônus já utilizado por mutuários quando da amortização dos respectivos financiamentos, à vista dos montantes informados pelos agentes. FUNCIONAMENTO: Debitada pelos valores das parcelas periodicamente informados pelos agentes e pelos encargos incorporados Creditada pelos pagamentos efetuados aos agentes.
+DEPÓSITOS ESPECIAIS COM REMUNERAÇÃO CÓDIGO: CLASSIFICAÇÃO: 4.1.6.10.00-2 PASSIVO CIRCULANTE - Depósitos - Obrigações por Depósitos Especiais e de Fundos e Programas SUBTÍTULOS: FUNÇÃO: Registrar os depósitos cuja movimentação está condicionada a contratos de aplicação, ou a legislação pertinente, sobre os quais incidem encargos, conforme a sua modalidade. FUNCIONAMENTO: Creditada pelo valor dos depósitos acolhidos e encargos apropriados. Debitada pelas retiradas efetuadas.
 
-CÂMBIO DE CONTA DO BANCO CENTRAL
+DESÁGIOS A APROPRIAR DE DEBÊNTURES CÓDIGO: CLASSIFICAÇÃO: 4.3.4.90.00-0 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures - Retificadora de Recursos de Debêntures SUBTÍTULOS: FUNÇÃO: Registrar os deságios concedidos na colocação de debêntures, a serem apropriados mensalmente e "pro rata temporis", de acordo com a fluência do prazo dos respectivos títulos. FUNCIONAMENTO: Debitada pelo valor dos deságios, no ato da colocação. Creditada pelas apropriações procedidas mensalmente, como despesa efetiva.
 
-1.8.6.18.00-6 ATIVO CIRCULANTE - Outros Créditos - Operações Especiais 4.9.7.33.00-8 PASSIVO CIRCULANTE - Outras Obrigações - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro até 18.07.69 das operações de câmbio de conta do BACEN realizadas pela Sede e pelas agências autorizadas no País e de débitos e créditos em moeda nacional para com terceiros, vinculados às referidas operações, bem como de seu resultado. FUNCIONAMENTO: Debitada pela liquidação das operações de câmbio de conta do BACEN. Creditada pela liquidação das operações de câmbio de conta do BACEN.
+DESÁGIOS A APROPRIAR DE LETRAS HIPOTECÁRIAS CÓDIGO: CLASSIFICAÇÃO: 4.3.3.90.00-7 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures - Retificadora de Recursos de Letras Hipotecárias SUBTÍTULOS: FUNÇÃO: Registrar os deságios concedidos na colocação de letras hipotecárias, a serem apropriados mensalmente e "pro rata temporis", de acordo com a fluência do prazo dos respectivos títulos. FUNCIONAMENTO: Debitada pelo valor dos deságios no ato da colocação. Creditada pelas apropriações procedidas mensalmente, como despesa efetiva.
 
-CARTEIRA DE DESENVOLVIMENTO - CONTA DE MOVIMENTO
+DESÁGIOS A APROPRIAR DE LETRAS IMOBILIÁRIAS CÓDIGO: CLASSIFICAÇÃO: 4.3.2.90.00-4 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures - Retificadora de Recursos de Letras Imobiliárias SUBTÍTULOS: FUNÇÃO: Registrar os deságios concedidos na colocação de letras imobiliárias, a serem apropriados mensalmente e "pro rata temporis", de acordo com a fluência do prazo dos respectivos títulos. FUNCIONAMENTO: Debitada pelo valor dos deságios, no ato da colocação. Creditada pelas apropriações procedidas mensalmente, como despesa efetiva.
 
-1.5.3.20.00-5 ATIVO CIRCULANTE - Relações Interdependências - Relações com a Carteira de Desenvolvimento 4.5.3.20.00-6 PASSIVO CIRCULANTE - Relações Interdependências - Relações com a Carteira de Desenvolvimento SUBTÍTULOS: FUNÇÃO: Registrar os créditos e débitos resultantes da movimentação de recursos entre o banco comercial e a carteira de desenvolvimento. FUNCIONAMENTO: Debitada pelos pagamentos efetuados pelo banco por conta da carteira. Creditada pelas dotações estatutárias e recebimentos efetuados pelo banco por conta da carteira. OBSERVAÇÕES: 1 - Título de uso exclusivo de bancos comerciais que mantém carteira de desenvolvimento. 2 - O saldo desta conta deve evidenciar a situação líquida da movimentação de recursos entre a carteira de desenvolvimento e o banco comercial do que resultará saldo final credor ou devedor.
+DESÁGIOS A APROPRIAR DE TÍTULOS CAMBIAIS CÓDIGO: CLASSIFICAÇÃO: 4.3.1.90.00-1 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO — Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures - Retificadora de Recursos de Aceites Cambiais SUBTÍTULOS: FUNÇÃO: Registrar os deságios concedidos na colocação de letras de câmbio, a serem apropriados mensalmente e "pro rata temporis", de acordo com a fluência do prazo dos respectivos títulos. FUNCIONAMENTO: Debitada pelo valor dos deságios no ato da colocação. Creditada pelas apropriações procedidas, mensalmente, como despesa efetiva.
 
-CARTEIRA DE DESENVOLVIMENTO - DOTAÇÃO ESTATUTÁRIA
+DESPESAS A APROPRIAR DE ACEITES CAMBIAIS CÓDIGO: CLASSIFICAÇÃO: 4.3.1.95.00-6 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO – Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures – Retificadora de Recursos de Aceites Cambiais SUBTÍTULOS: FUNÇÃO: Registrar as despesas a apropriar decorrentes de aceites cambiais. FUNCIONAMENTO: Debitada pelo valor das despesas a apropriar, no ato da operação. Creditada pelas apropriações procedidas.
 
-1.5.3.30.00-2 ATIVO REALIZÁVEL A LONGO PRAZO - Relações Interdependências - Relações com a Carteira de Desenvolvimento SUBTÍTULOS: FUNÇÃO: Registrar as dotações apartadas, no exercício, dos recursos próprios do banco e que se destinam, de conformidade com instruções específicas, às operações da carteira de desenvolvimento. FUNCIONAMENTO: Debitada pelas dotações atribuídas à carteira e correção monetária. Creditada pela redução das dotações.
+DESPESAS A APROPRIAR DE CRÉDITOS DE ARRENDAMENTO MERCANTIL CEDIDOS CÓDIGO: CLASSIFICAÇÃO: 1.7.8.95.00-2 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Operações de Arrendamento Mercantil – Cessão de Créditos de Arrendamento Mercantil SUBTÍTULOS: 1.7.8.95.10-5 Com Coobrigação 1.7.8.95.20-8 Sem Coobrigação FUNÇÃO: Registrar os encargos a serem mensalmente apropriados, segundo o regime de competência. FUNCIONAMENTO: Debitada para registro das despesas a apropriar, no ato da operação. Creditada pelas apropriações, transferências ou baixas. OBSERVAÇÕES: O saldo desta conta retifica o valor registrado em CRÉDITOS DE ARRENDAMENTO MERCANTIL CEDIDOS COM COOBRIGAÇÃO e CRÉDITOS DE ARRENDAMENTO MERCANTIL CEDIDOS SEM COOBRIGAÇÃO.
 
-Esta conta é de uso exclusivo de bancos comerciais que mantém carteira de desenvolvimento.
+DESPESAS A APROPRIAR DE DEBÊNTURES CÓDIGO: CLASSIFICAÇÃO: 4.3.4.95.00-5 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO – Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures – Retificadora de Recursos de Debêntures SUBTÍTULOS: FUNÇÃO: Registrar as despesas a apropriar decorrentes de debêntures emitidas pela instituição. FUNCIONAMENTO: Debitada pelo valor das despesas a apropriar, no ato da operação. Creditada pelas apropriações procedidas mensalmente, como despesa efetiva.
 
-COBAL - CONTA VINCULADA A EMPRÉSTIMOS SOB ADMINISTRAÇÃO
+DESPESAS A APROPRIAR DE DEPÓSITOS ESPECIAIS E DE FUNDOS E PROGRAMAS CÓDIGO: CLASSIFICAÇÃO: 4.1.6.95.00-3 PASSIVO CIRCULANTE – Depósitos – Retificadora de Obrigações por Depósitos Especiais e de Fundos e Programas SUBTÍTULOS: FUNÇÃO: Registrar as despesas a apropriar decorrentes de depósitos especiais e de fundos e programas. FUNCIONAMENTO: Debitada pelo valor das despesas a apropriar, no ato da operação. Creditada pelas apropriações procedidas.
 
-4.9.7.36.00-5 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Outras Obrigações - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro dos valores das composições de débitos de frigoríficos, cooperativas de carne e outras empresas, contraídos diretamente com a COBAL. FUNCIONAMENTO: Creditada pelo valor dos débitos compostos e dos respectivos encargos financeiros. Debitada pela amortização, liquidação ou transferência de saldo.
+DESPESAS A APROPRIAR DE LETRAS HIPOTECÁRIAS CÓDIGO: CLASSIFICAÇÃO: 4.3.3.95.00-2 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO – Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures – Retificadora de Recursos de Letras Hipotecárias SUBTÍTULOS: FUNÇÃO: Registrar as despesas a apropriar decorrentes de emissão de letras hipotecárias. FUNCIONAMENTO: Debitada pelo valor das despesas a apropriar, no ato da operação. Creditada pelas apropriações procedidas mensalmente, como despesa efetiva.
 
-COBAL - EMPRÉSTIMOS SOB ADMINISTRAÇÃO
+DESPESAS A APROPRIAR DE LETRAS IMOBILIÁRIAS CÓDIGO: CLASSIFICAÇÃO: 4.3.2.95.00-9 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO – Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures – Retificadora de Recursos de Letras Imobiliárias SUBTÍTULOS: FUNÇÃO: Registrar as despesas a apropriar decorrentes de emissão de letras imobiliárias. FUNCIONAMENTO: Debitada pelo valor das despesas a apropriar, no ato da operação. Creditada pelas apropriações procedidas.
 
-1.8.6.20.00-1 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO - Outros Créditos - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro das composições de débitos de frigoríficos, cooperativas de carne e outras empresas, contraídos diretamente com a COBAL. FUNCIONAMENTO: Debitada pelo valor dos débitos compostos e respectivos encargos financeiros. Creditada pela amortização, liquidação ou transferência de saldo.
+DESPESAS A APROPRIAR DE REPASSES INTERFINANCEIROS CÓDIGO: CLASSIFICAÇÃO: 4.4.3.95.00-1 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO – Relações Interfinanceiras – Retificadora de Repasse Interfinanceiros SUBTÍTULOS: FUNÇÃO: Registrar as despesas a apropriar decorrentes de operações classificadas no desdobramento Repasses Interfinanceiros a serem, mensalmente, apropriadas segundo o regime de competência. FUNCIONAMENTO: Debitada pelo valor das despesas a apropriar, no ato da operação. Creditada pelas apropriações procedidas.
 
-CONTAS DE BALANCEAMENTO
+DESPESAS DE ASSISTÊNCIA FINANCEIRA – BANCO CENTRAL CÓDIGO: CLASSIFICAÇÃO: 8.1.2.10.00-8 CONTAS DE RESULTADO DEVEDORAS – Despesas Operacionais – Despesas de Obrigações por Empréstimos e Repasses SUBTÍTULOS: FUNÇÃO: Registrar as despesas de operações de assistência financeira com o Banco Central, que constituam custo efetivo da instituição, no período. FUNCIONAMENTO: Debitada pelo valor das despesas incorridas, pagas ou não. Creditada por ocasião do balanço, para apuração do resultado.
 
-1.8.5.35.00-0 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO - Outros Créditos - Créditos Específicos SUBTÍTULOS: FUNÇÃO: Registrar o diferencial entre ATIVO e PASSIVO, das Unidades Operacionais, em decorrência dos remanejamentos de saldos e transferências de valores entre níveis organizacionais, efetuados automaticamente pelos diversos sistemas de processamento de dados, por ocasião do encerramento de balancetes e balanços. FUNCIONAMENTO: Debitada pelo remanejamento e transferências de valores das contas do Ativo. Creditada pelo remanejamento e transferências de valores das contas do Passivo.
-
-Conta de zeramento obrigatório nos balancetes e balanços consolidados da Instituição. Representa nas Unidades Operacionais os pagamentos e recebimentos efetuados de controle centralizado.
-
-CORREÇÃO MONETÁRIA DE AUMENTOS DE CAPITAL
-
-6.1.2.20.00-1 PATRIMÔNIO LÍQUIDO - Patrimônio Líquido - Correção Monetária do Capital SUBTÍTULOS: FUNÇÃO: Registrar a correção monetária dos aumentos de capital, realizados com a utilização de reservas e lucros acumulados. FUNCIONAMENTO: Creditada pelo registro da correção monetária. Debitada pela sua transferência para a conta CORREÇÃO MONETÁRIA DO CAPITAL REALIZADO ou incorporação ao capital, quando for o caso.
-
-CORREÇÃO MONETÁRIA DO CAPITAL REALIZADO
-
-6.1.2.10.00-4 PATRIMÔNIO LÍQUIDO – Patrimônio Líquido – Correção Monetária do Capital SUBTÍTULOS: FUNÇÃO: Registrar a correção monetária do capital realizado. FUNCIONAMENTO: Creditada pelo registro da correção monetária. Debitada pela incorporação ao capital.
-
-A incorporação da correção monetária ao capital deve ser processada sempre pela sua totalidade.
-
-CRÉDITOS À EXPORTAÇÃO VINCULADOS AO FINEX
-
-1.8.6.24.00-7 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO - Outros Créditos - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro dos descontos realizados com recursos do FINEX de cambiais (principal e juros) emitidas por países do leste europeu, em favor do Banco, vinculadas a exportações brasileiras. FUNCIONAMENTO: Debitada pelos recursos aplicados e rendas. Creditada pela amortização ou liquidação.
-
-CRÉDITOS DE ARRENDAMENTO MERCANTIL CEDIDOS COM COOBRIGAÇÃO
-
-1.7.8.10.00-1 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO - Retificadora de Operações de Arrendamento Mercantil - Cessão de Créditos de Arrendamento Mercantil SUBTÍTULOS: 1.7.8.10.10-4 Arrendamentos a Receber - Recursos Internos 1.7.8.10.20-7 Arrendamentos a Receber - Recursos Externos 1.7.8.10.30-0 Subarrendamentos a Receber FUNÇÃO: Registrar as operações cedidas sob a modalidade de cessão de direitos creditórios, decorrentes de contratos de arrendamento mercantil com coobrigação da instituição cedente. FUNCIONAMENTO: Creditada pelos créditos cedidos e encargos. Debitada pela amortização, liquidação ou transferência de saldo.
-
-CRÉDITOS DE ARRENDAMENTO MERCANTIL CEDIDOS SEM COOBRIGAÇÃO
-
-1.7.8.20.00-8 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO - Retificadora de Operações de Arrendamento Mercantil - Cessão de Créditos de Arrendamento Mercantil SUBTÍTULOS: 1.7.8.20.10-1 Arrendamentos a Receber - Recursos Internos 1.7.8.20.20-4 Arrendamentos a Receber - Recursos Externos 1.7.8.20.30-7 Subarrendamentos a Receber FUNÇÃO: Registrar as operações cedidas sob a modalidade de cessão de direitos creditórios, decorrentes de contratos de arrendamento mercantil sem coobrigação da instituição cedente. FUNCIONAMENTO: Creditada pelos créditos cedidos e encargos. Debitada pela amortização, liquidação ou transferência de saldo.
-
-CRÉDITOS SETORIAIS COM RECURSOS DO MINIFAZ
-
-1.8.6.26.00-5 ATIVO CIRCULANTE - Outros Créditos - Operações Especiais SUBTÍTULOS: FUNÇÃO: Destinada ao registro das operações de estímulo às exportações brasileiras, deferidas pela CACEX com recursos do FINEX originários do Ministério da Fazenda. FUNCIONAMENTO: Debitada pelos recursos aplicados e rendas. Creditada pela amortização ou liquidação.
-
-CREDORES – CONTA LIQUIDAÇÕES PENDENTES
-
-4.9.5.30.00-5 PASSIVO CIRCULANTE – Outras Obrigações – Negociação e Intermediação de Valores SUBTÍTULOS: Esta conta requer os seguintes subtítulos de uso interno: - Diretores, Sócios-Gerentes, Acionistas e Cotistas - Instituições do Mercado - Pessoas Físicas e Jurídicas - Sociedades Ligadas - Outros FUNÇÃO: Registrar os valores recebidos e pagos destinados a realização de negócios com títulos de renda fixa, ações, mercadorias e ativos financeiros. FUNCIONAMENTO: Creditada pelas vendas, valores recebidos e transferência de saldo devedor por ocasião dos balancetes e balanços. Debitada pelas compras, pagamentos aos clientes, assim como encargos e taxas cobrados. OBSERVAÇÕES: 1 – Ver o funcionamento das contas DEVEDORES – CONTA LIQUIDAÇÕES PENDENTES e CERTIFICADOS DE INVESTIMENTO PARA CONVERSÃO. 2 – Deve haver controle do saldo desta conta, diário e por cliente, de forma a evidenciar as operações vencidas e não liquidadas e as operações em ser em D+1 a D+5, pelo valor líquido da nota de operação.
-
-DEBÊNTURES EMITIDAS EM CARTEIRA
-
-4.3.4.30.00-8 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures - Retificadora de Recursos de Debêntures SUBTÍTULOS: FUNÇÃO: Registrar as debêntures emitidas pela instituição em carteira, ou consignadas a terceiros para colocação no mercado. FUNCIONAMENTO: Debitada pelo valor das debêntures emitidas e dos encargos apropriados. Creditada pelas baixas procedidas.
-
-Os títulos entregues a mandatários para colocação no mercado, devem ser objeto de controle mediante registro em DEPOSITÁRIOS DE VALORES EM CUSTÓDIA.
-
-DEPÓSITOS BANCÁRIOS NO EXTERIOR
-
-1.1.2.90.00-5 ATIVO CIRCULANTE - Disponibilidades - Depósitos Bancários SUBTÍTULOS: FUNÇÃO: Registrar os depósitos bancários de livre movimentação, mantidos pelo Banco no Exterior. FUNCIONAMENTO: Debitada pelos avisos de créditos emitidos pelo titular a ordem do BNDES. Creditada pelos avisos de débitos emitidos por esses estabelecimentos bancários.
-
-DEPÓSITOS DE FUNDOS E PROGRAMAS COM REMUNERAÇÃO
-
-4.1.6.20.00-9 PASSIVO CIRCULANTE - Depósitos - Obrigações por Depósitos Especiais e de Fundos e Programas SUBTÍTULOS: Os subtítulos devem atender a cada Fundo ou Programa administrado pela CEF, tendo ou não contabilidade própria. Dentre eles, destacam-se: PIS, FAS, FE, FGOS, FGDLI, FISANE, PRODEC, FAL, PREVHAB, FAPE, FAMES, FINSOCIAL, FUNCEF e outros. FUNÇÃO: Registrar as disponibilidades dos fundos e programas administrados, cujos recursos se encontram aplicados pela entidade gestora, e pelos repasses aos fundos e programas efetuados de acordo com as origens específicas, pelos repasses dos fundos e programas às suas finalidades estatutárias, em contrapartida com a conta Aplicações no Mercado Financeiro, no disponível da contabilidade dos respectivos fundos e programas. FUNCIONAMENTO: Creditada pelos depósitos, pelas contribuições específicas, pelos repasses recebidos, pelos encargos creditados e pela remuneração e resgates das aplicações efetuadas. Debitada pelos reembolsos efetuados, pelas aplicações, pelos repasses efetuados e pela extinção do fundo ou programa.
-
-DEPÓSITOS DE FUNDOS E PROGRAMAS SEM REMUNERAÇÃO
-
-4.1.6.25.00-4 PASSIVO CIRCULANTE - Depósitos - Obrigações por Depósitos Especiais e de Fundos e Programas SUBTÍTULOS: Os subtítulos devem atender a cada Fundo ou Programa administrado pela CEF, tendo ou não contabilidade própria. Dentre eles, destacam-se: FAS, PREVHAB, FINSOCIAL e outros. FUNÇÃO: Registrar as disponibilidades dos fundos e programas administrados, cujos recursos se encontram na entidade gestora, em contrapartida com a conta Banco, no disponível da contabilidade dos respectivos fundos e programas. FUNCIONAMENTO: Creditada pelos depósitos, pelas contribuições específicas e pelos repasses recebidos. Debitada pelos reembolsos efetuados, pelos saques, pelos repasses e pela extinção do fundo ou programa.
-
-DEPÓSITOS DO FGTS
-
-4.1.6.30.00-6 PASSIVO CIRCULANTE - Depósitos - Obrigações por Depósitos Especiais e de Fundos e Programas SUBTÍTULOS: FUNÇÃO: Registrar a movimentação dos recursos do Fundo de Garantia do Tempo de Serviço (FGTS), representados pelas contas vinculadas ativas mantidas em poder da CEF e dos bancos depositários, e os valores assumidos em decorrência da não movimentação durante dois anos consecutivos (contas paralisadas), bem como dos depósitos decorrentes de cobrança judicial. FUNCIONAMENTO: Creditada pelos depósitos arrecadados no mês, pelo valor dos encargos e pelos demais depósitos a favor do fundo. Debitada pelo ressarcimento aos bancos depositários, dos saques efetuados pelos titulares nas contas vinculadas, nos casos de rescisão ou extinção do contrato de trabalho, ou pela utilização na aquisição de moradia própria ou redução do valor da prestação de financiamento, na forma das instruções em vigor.
-
-DEPÓSITOS ESPECIAIS COM REMUNERAÇÃO
-
-4.1.6.10.00-2 PASSIVO CIRCULANTE - Depósitos - Obrigações por Depósitos Especiais e de Fundos e Programas SUBTÍTULOS: FUNÇÃO: Registrar os depósitos cuja movimentação está condicionada a contratos de aplicação, ou a legislação pertinente, sobre os quais incidem encargos, conforme a sua modalidade. FUNCIONAMENTO: Creditada pelo valor dos depósitos acolhidos e encargos apropriados. Debitada pelas retiradas efetuadas.
-
-DESÁGIOS A APROPRIAR DE DEBÊNTURES
-
-4.3.4.90.00-0 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures - Retificadora de Recursos de Debêntures SUBTÍTULOS: FUNÇÃO: Registrar os deságios concedidos na colocação de debêntures, a serem apropriados mensalmente e "pro rata temporis", de acordo com a fluência do prazo dos respectivos títulos. FUNCIONAMENTO: Debitada pelo valor dos deságios, no ato da colocação. Creditada pelas apropriações procedidas mensalmente, como despesa efetiva.
-
-DESÁGIOS A APROPRIAR DE LETRAS HIPOTECÁRIAS
-
-4.3.3.90.00-7 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures - Retificadora de Recursos de Letras Hipotecárias SUBTÍTULOS: FUNÇÃO: Registrar os deságios concedidos na colocação de letras hipotecárias, a serem apropriados mensalmente e "pro rata temporis", de acordo com a fluência do prazo dos respectivos títulos. FUNCIONAMENTO: Debitada pelo valor dos deságios no ato da colocação. Creditada pelas apropriações procedidas mensalmente, como despesa efetiva.
-
-DESÁGIOS A APROPRIAR DE LETRAS IMOBILIÁRIAS
-
-4.3.2.90.00-4 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures - Retificadora de Recursos de Letras Imobiliárias SUBTÍTULOS: FUNÇÃO: Registrar os deságios concedidos na colocação de letras imobiliárias, a serem apropriados mensalmente e "pro rata temporis", de acordo com a fluência do prazo dos respectivos títulos. FUNCIONAMENTO: Debitada pelo valor dos deságios, no ato da colocação. Creditada pelas apropriações procedidas mensalmente, como despesa efetiva.
-
-DESÁGIOS A APROPRIAR DE TÍTULOS CAMBIAIS
-
-4.3.1.90.00-1 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO — Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures - Retificadora de Recursos de Aceites Cambiais SUBTÍTULOS: FUNÇÃO: Registrar os deságios concedidos na colocação de letras de câmbio, a serem apropriados mensalmente e "pro rata temporis", de acordo com a fluência do prazo dos respectivos títulos. FUNCIONAMENTO: Debitada pelo valor dos deságios no ato da colocação. Creditada pelas apropriações procedidas, mensalmente, como despesa efetiva.
-
-DESPESAS A APROPRIAR DE ACEITES CAMBIAIS
-
-4.3.1.95.00-6 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO – Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures – Retificadora de Recursos de Aceites Cambiais SUBTÍTULOS: FUNÇÃO: Registrar as despesas a apropriar decorrentes de aceites cambiais. FUNCIONAMENTO: Debitada pelo valor das despesas a apropriar, no ato da operação. Creditada pelas apropriações procedidas.
-
-DESPESAS A APROPRIAR DE CRÉDITOS DE ARRENDAMENTO MERCANTIL CEDIDOS
-
-1.7.8.95.00-2 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Operações de Arrendamento Mercantil – Cessão de Créditos de Arrendamento Mercantil SUBTÍTULOS: 1.7.8.95.10-5 Com Coobrigação 1.7.8.95.20-8 Sem Coobrigação FUNÇÃO: Registrar os encargos a serem mensalmente apropriados, segundo o regime de competência. FUNCIONAMENTO: Debitada para registro das despesas a apropriar, no ato da operação. Creditada pelas apropriações, transferências ou baixas.
-
-O saldo desta conta retifica o valor registrado em CRÉDITOS DE ARRENDAMENTO MERCANTIL CEDIDOS COM COOBRIGAÇÃO e CRÉDITOS DE ARRENDAMENTO MERCANTIL CEDIDOS SEM COOBRIGAÇÃO.
-
-DESPESAS A APROPRIAR DE DEBÊNTURES
-
-4.3.4.95.00-5 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO – Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures – Retificadora de Recursos de Debêntures SUBTÍTULOS: FUNÇÃO: Registrar as despesas a apropriar decorrentes de debêntures emitidas pela instituição. FUNCIONAMENTO: Debitada pelo valor das despesas a apropriar, no ato da operação. Creditada pelas apropriações procedidas mensalmente, como despesa efetiva.
-
-DESPESAS A APROPRIAR DE DEPÓSITOS ESPECIAIS E DE FUNDOS E PROGRAMAS
-
-4.1.6.95.00-3 PASSIVO CIRCULANTE – Depósitos – Retificadora de Obrigações por Depósitos Especiais e de Fundos e Programas SUBTÍTULOS: FUNÇÃO: Registrar as despesas a apropriar decorrentes de depósitos especiais e de fundos e programas. FUNCIONAMENTO: Debitada pelo valor das despesas a apropriar, no ato da operação. Creditada pelas apropriações procedidas.
-
-DESPESAS A APROPRIAR DE LETRAS HIPOTECÁRIAS
-
-4.3.3.95.00-2 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO – Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures – Retificadora de Recursos de Letras Hipotecárias SUBTÍTULOS: FUNÇÃO: Registrar as despesas a apropriar decorrentes de emissão de letras hipotecárias. FUNCIONAMENTO: Debitada pelo valor das despesas a apropriar, no ato da operação. Creditada pelas apropriações procedidas mensalmente, como despesa efetiva.
-
-DESPESAS A APROPRIAR DE LETRAS IMOBILIÁRIAS
-
-4.3.2.95.00-9 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO – Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures – Retificadora de Recursos de Letras Imobiliárias SUBTÍTULOS: FUNÇÃO: Registrar as despesas a apropriar decorrentes de emissão de letras imobiliárias. FUNCIONAMENTO: Debitada pelo valor das despesas a apropriar, no ato da operação. Creditada pelas apropriações procedidas.
-
-DESPESAS A APROPRIAR DE REPASSES INTERFINANCEIROS
-
-4.4.3.95.00-1 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO – Relações Interfinanceiras – Retificadora de Repasse Interfinanceiros SUBTÍTULOS: FUNÇÃO: Registrar as despesas a apropriar decorrentes de operações classificadas no desdobramento Repasses Interfinanceiros a serem, mensalmente, apropriadas segundo o regime de competência. FUNCIONAMENTO: Debitada pelo valor das despesas a apropriar, no ato da operação. Creditada pelas apropriações procedidas.
-
-DESPESAS DE ASSISTÊNCIA FINANCEIRA – BANCO CENTRAL
-
-8.1.2.10.00-8 CONTAS DE RESULTADO DEVEDORAS – Despesas Operacionais – Despesas de Obrigações por Empréstimos e Repasses SUBTÍTULOS: FUNÇÃO: Registrar as despesas de operações de assistência financeira com o Banco Central, que constituam custo efetivo da instituição, no período. FUNCIONAMENTO: Debitada pelo valor das despesas incorridas, pagas ou não. Creditada por ocasião do balanço, para apuração do resultado.
-
-DESPESAS DE CESSÃO DE CRÉDITOS DE ARRENDAMENTO
-
-8.1.9.40.00-0 CONTAS DE RESULTADO DEVEDORAS – Despesas Operacionais – Outras Despesas Operacionais SUBTÍTULOS: FUNÇÃO: Registrar o valor das despesas incidentes sobre os créditos de arrendamento mercantil cedidos a terceiros, que constituam custo efetivo da instituição, no período. FUNCIONAMENTO: Debitada pelo valor das despesas da espécie, pagas ou não. Creditada por ocasião do balanço, para apuração do resultado.
+DESPESAS DE CESSÃO DE CRÉDITOS DE ARRENDAMENTO CÓDIGO: CLASSIFICAÇÃO: 8.1.9.40.00-0 CONTAS DE RESULTADO DEVEDORAS – Despesas Operacionais – Outras Despesas Operacionais SUBTÍTULOS: FUNÇÃO: Registrar o valor das despesas incidentes sobre os créditos de arrendamento mercantil cedidos a terceiros, que constituam custo efetivo da instituição, no período. FUNCIONAMENTO: Debitada pelo valor das despesas da espécie, pagas ou não. Creditada por ocasião do balanço, para apuração do resultado.
 
 DESPESAS DE DEPÓSITOS DE FUNDOS E PROGRAMAS CÓDIGO: CLASSIFICAÇÃO 8.1.1.46.00-0 CONTAS DE RESULTADO DEVEDORAS – Despesas Operacionais – Despesas de Captação SUBTÍTULOS: FUNÇÃO: Registrar as despesas de captação de depósitos de fundos e programas que constituam custo efetivo da instituição, no período. FUNCIONAMENTO: Debitada pelo valor das despesas incorridas, pagas ou não. Creditada por ocasião do balanço, para apuração do resultado.
 
-DESPESAS DE DEPÓSITOS DO FGTS
+DESPESAS DE DEPÓSITOS DO FGTS CÓDIGO: CLASSIFICAÇÃO: 8.1.1.47.00-9 CONTAS DE RESULTADO DEVEDORAS – Despesas Operacionais – Despesas de Captação SUBTÍTULOS: FUNÇÃO: Registrar as despesas de captação de depósitos do FGTS, que constituam custo efetivo da instituição, no período. FUNCIONAMENTO: Debitada pelo valor das despesas incorridas, pagas ou não. Creditada por ocasião do balanço, para apuração do resultado.
 
-8.1.1.47.00-9 CONTAS DE RESULTADO DEVEDORAS – Despesas Operacionais – Despesas de Captação SUBTÍTULOS: FUNÇÃO: Registrar as despesas de captação de depósitos do FGTS, que constituam custo efetivo da instituição, no período. FUNCIONAMENTO: Debitada pelo valor das despesas incorridas, pagas ou não. Creditada por ocasião do balanço, para apuração do resultado.
+DESPESAS DE DEPÓSITOS ESPECIAIS CÓDIGO: CLASSIFICAÇÃO: 8.1.1.45.00-1 CONTAS DE RESULTADO DEVEDORAS – Despesas Operacionais – Despesas de Captação SUBTÍTULOS: FUNÇÃO: Registrar as despesas de captação de depósitos especiais, que constituam custo efetivo da instituição, no período. FUNCIONAMENTO: Debitada pelo valor das despesas incorridas, pagas ou não. Creditada por ocasião do balanço, para apuração do resultado.
 
-DESPESAS DE DEPÓSITOS ESPECIAIS
+DESPESAS DE DEPÓSITOS DE POUPANÇA A INCORPORAR CÓDIGO: CLASSIFICAÇÃO: 4.1.2.90.00-6 PASSIVO CIRCULANTE – Depósitos – Depósitos de Poupança SUBTÍTULOS: FUNÇÃO: Registrar os encargos a serem incorporados à adequada conta de depósitos de poupança. FUNCIONAMENTO: Creditada mensalmente, para registro das despesas a incorporar, segundo o regime de competência. Debitada pela incorporação do seu valor ao principal.
 
-8.1.1.45.00-1 CONTAS DE RESULTADO DEVEDORAS – Despesas Operacionais – Despesas de Captação SUBTÍTULOS: FUNÇÃO: Registrar as despesas de captação de depósitos especiais, que constituam custo efetivo da instituição, no período. FUNCIONAMENTO: Debitada pelo valor das despesas incorridas, pagas ou não. Creditada por ocasião do balanço, para apuração do resultado.
-
-DESPESAS DE DEPÓSITOS DE POUPANÇA A INCORPORAR
-
-4.1.2.90.00-6 PASSIVO CIRCULANTE – Depósitos – Depósitos de Poupança SUBTÍTULOS: FUNÇÃO: Registrar os encargos a serem incorporados à adequada conta de depósitos de poupança. FUNCIONAMENTO: Creditada mensalmente, para registro das despesas a incorporar, segundo o regime de competência. Debitada pela incorporação do seu valor ao principal.
-
-DESPESAS DE EMPRÉSTIMOS NO EXTERIOR
-
-8.1.2.40.00-9 CONTAS DE RESULTADO DEVEDORAS – Despesas Operacionais – Despesas de Obrigações por Empréstimos e Repasses SUBTÍTULOS: FUNÇÃO: Registrar as despesas de variações cambiais e outros encargos incidentes sobre empréstimos contraídos no exterior para repasses no País, que constituam custo efetivo da instituição, no período. FUNCIONAMENTO: Debitada pelo valor das despesas incorridas, pagas ou não. Creditada por ocasião do balanço, para apuração do resultado.
+DESPESAS DE EMPRÉSTIMOS NO EXTERIOR CÓDIGO: CLASSIFICAÇÃO: 8.1.2.40.00-9 CONTAS DE RESULTADO DEVEDORAS – Despesas Operacionais – Despesas de Obrigações por Empréstimos e Repasses SUBTÍTULOS: FUNÇÃO: Registrar as despesas de variações cambiais e outros encargos incidentes sobre empréstimos contraídos no exterior para repasses no País, que constituam custo efetivo da instituição, no período. FUNCIONAMENTO: Debitada pelo valor das despesas incorridas, pagas ou não. Creditada por ocasião do balanço, para apuração do resultado.
 
 DESPESAS DE EMPRÉSTIMOS NO PAÍS – OUTRAS INSTITUIÇÕES CÓDIGO: CLASSIFICAÇÃO 8.1.2.30.00-2 CONTAS DE RESULTADO DEVEDORAS – Despesas Operacionais – Despesas de Obrigações por Empréstimos e Repasses SUBTÍTULOS: FUNÇÃO: Registrar as despesas de obrigações assumidas pela instituição por recursos internos de outras instituições, para cuja escrituração não exista conta específica, que constituam custo efetivo, no período. FUNCIONAMENTO: Debitada pelo valor das despesas incorridas, pagas ou não. Creditada por ocasião do balanço, para apuração do resultado.
 
-DESPESAS DE EMPRÉSTIMOS – SFH
+DESPESAS DE EMPRÉSTIMOS – SFH CÓDIGO: CLASSIFICAÇÃO: 8.1.2.05.00-6 CONTAS DE RESULTADO DEVEDORAS – Despesas Operacionais – Despesas de Obrigações por Empréstimos e Repasses SUBTÍTULOS: FUNÇÃO: Registrar as despesas de operações de empréstimos com recursos do Sistema Financeiro da Habitação, que constituam custo efetivo da instituição, no período. FUNCIONAMENTO: Debitada pelo valor das despesas incorridas, pagas ou não. Creditada por ocasião do balanço, para apuração do resultado.
 
-8.1.2.05.00-6 CONTAS DE RESULTADO DEVEDORAS – Despesas Operacionais – Despesas de Obrigações por Empréstimos e Repasses SUBTÍTULOS: FUNÇÃO: Registrar as despesas de operações de empréstimos com recursos do Sistema Financeiro da Habitação, que constituam custo efetivo da instituição, no período. FUNCIONAMENTO: Debitada pelo valor das despesas incorridas, pagas ou não. Creditada por ocasião do balanço, para apuração do resultado.
+DESPESAS DE LETRAS HIPOTECÁRIAS CÓDIGO: CLASSIFICAÇÃO: 8.1.1.80.00-4 CONTAS DE RESULTADO DEVEDORAS – Despesas Operacionais – Despesas de Captação SUBTÍTULOS: FUNÇÃO: Registrar as despesas de captação de recursos de letras hipotecárias, que constituam custo efetivo da instituição, no período. FUNCIONAMENTO: Debitada pelo valor das despesas incorridas, pagas ou não. Creditada por ocasião do balanço, para apuração do resultado. OBSERVAÇÕES: Ver item 1.12.9.1 das Normas Básicas relativamente às despesas de corretagens, taxas de colocação e outros encargos pagos e agentes do Sistema de Distribuição de Títulos e Valores Mobiliários.
 
-DESPESAS DE LETRAS HIPOTECÁRIAS
-
-8.1.1.80.00-4 CONTAS DE RESULTADO DEVEDORAS – Despesas Operacionais – Despesas de Captação SUBTÍTULOS: FUNÇÃO: Registrar as despesas de captação de recursos de letras hipotecárias, que constituam custo efetivo da instituição, no período. FUNCIONAMENTO: Debitada pelo valor das despesas incorridas, pagas ou não. Creditada por ocasião do balanço, para apuração do resultado.
-
-Ver item 1.12.9.1 das Normas Básicas relativamente às despesas de corretagens, taxas de colocação e outros encargos pagos e agentes do Sistema de Distribuição de Títulos e Valores Mobiliários.
-
-DESPESAS DE OBRIGAÇÕES DIVERSAS
-
-8.1.9.85.00-3 CONTAS DE RESULTADO DEVEDORAS – Despesas Operacionais – Outras Despesas Operacionais SUBTÍTULOS: FUNÇÃO: Registrar as despesas do desdobramento do subgrupo Obrigações Diversas – CEF/BNDES que não tenham conta própria e que constituam encargo efetivo da instituição, no período. FUNCIONAMENTO: Creditada pelo valor das despesas incorridas, pagas ou não. Debitada por ocasião do balanço, para apuração do resultado.
+DESPESAS DE OBRIGAÇÕES DIVERSAS CÓDIGO: CLASSIFICAÇÃO: 8.1.9.85.00-3 CONTAS DE RESULTADO DEVEDORAS – Despesas Operacionais – Outras Despesas Operacionais SUBTÍTULOS: FUNÇÃO: Registrar as despesas do desdobramento do subgrupo Obrigações Diversas – CEF/BNDES que não tenham conta própria e que constituam encargo efetivo da instituição, no período. FUNCIONAMENTO: Creditada pelo valor das despesas incorridas, pagas ou não. Debitada por ocasião do balanço, para apuração do resultado.
 
 SEÇÃO: Relação de Contas – 1 9.0.9.99.00-4 OUTRAS CONTAS DE UBDIFACTSERLMNXY – 800 --- COMPENSAÇÃO PASSIVAS
 
 9.9.9.99.99-5 TOTAL GERAL DO PASSIVO
 
-1 – Os atributos constantes da relação de contas representados pelas letras UBDIFACTSERLMNXY, identificam os títulos que cada instituição deve utilizar, conforme abaixo: U – Instituições Organizadas sob a Forma Múltipla; B – Bancos Comerciais; D – Bancos de Desenvolvimento;
+OBSERVAÇÕES: 1 – Os atributos constantes da relação de contas representados pelas letras UBDIFACTSERLMNXY, identificam os títulos que cada instituição deve utilizar, conforme abaixo: U – Instituições Organizadas sob a Forma Múltipla; B – Bancos Comerciais; D – Bancos de Desenvolvimento;
 
 I – Bancos de Investimento; F – Sociedades de Crédito, Financiamento e Investimento; A – Sociedades de Arrendamento Mercantil;
 
@@ -1661,101 +1275,43 @@ X – Carteira de Desenvolvimento; Y – Carteira de Câmbio. 2 – As aglutina�
 
 SEÇÃO: Relação de Contas – 1 P – Publicação (Doc. nº 2) 3 – As contas assinaladas com \* (asterisco) são de exclusivo uso interno, não devendo aparecer nos modelos analíticos de balancetes e balanços, porém devem ser consignadas, quando for o caso, no documento da Estatística Bancária das Agências.
 
-ADIANTAMENTOS A FORNECEDORES POR CONTA DE ARRENDATÁRIOS
+ADIANTAMENTOS A FORNECEDORES POR CONTA DE ARRENDATÁRIOS CÓDIGO: CLASSIFICAÇÃO: 1.7.1.60.00-5 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Operações de Arrendamento Mercantil – Arrendamentos a Receber SUBTÍTULOS: 1.7.1.60.10-8 Recursos Internos 1.7.1.60.20-1 Recursos Externos FUNÇÃO: Registrar os valores relativos a adiantamentos efetuados a fornecedores com recursos internos e externos, para fabricação de bens especificados pelos arrendatários e as respectivas comissões de compromisso. FUNCIONAMENTO: Debitada pelos valores adiantados e encargos. Creditada pelos recebimentos, baixas ou transferências procedidas.
 
-1.7.1.60.00-5 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Operações de Arrendamento Mercantil – Arrendamentos a Receber SUBTÍTULOS: 1.7.1.60.10-8 Recursos Internos 1.7.1.60.20-1 Recursos Externos FUNÇÃO: Registrar os valores relativos a adiantamentos efetuados a fornecedores com recursos internos e externos, para fabricação de bens especificados pelos arrendatários e as respectivas comissões de compromisso. FUNCIONAMENTO: Debitada pelos valores adiantados e encargos. Creditada pelos recebimentos, baixas ou transferências procedidas.
+ADIANTAMENTOS A FORNECEDORES POR CONTA DE SUBARRENDATÁRIOS CÓDIGO: CLASSIFICAÇÃO: 1.7.3.60.00-1 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Operações de Arrendamento Mercantil – Subarrendamentos a Receber SUBTÍTULOS: 1.7.3.60.10-4 Recursos Internos 1.7.3.60.20-7 Recursos Externos FUNÇÃO: Registrar os valores relativos a adiantamentos efetuados a fornecedores com recursos internos e externos, para fabricação de bens especificados pelos subarrendatários e as respectivas comissões de compromisso. FUNCIONAMENTO: Debitada pelos valores adiantados e encargos. Creditada pelos recebimentos, baixas ou transferências procedidas.
 
-ADIANTAMENTOS A FORNECEDORES POR CONTA DE SUBARRENDATÁRIOS
+ARRENDAMENTOS A RECEBER EM ATRASO CÓDIGO: CLASSIFICAÇÃO: 1.7.1.90.00-6 ATIVO CIRCULANTE – Operações de Arrendamento Mercantil – Arrendamentos a Receber SUBTÍTULOS: 1.7.1.90.10-9 Recursos Internos 1.7.1.90-20-2 Recursos Externos 1.7.1.90.60-4 Adiantamentos a Fornecedores por Conta de Arrendatários 1.7.1.90.95-8 (–) Rendas a Apropriar FUNÇÃO: Registrar as operações realizadas sob a modalidade de arrendamento mercantil em situação de inadimplemento, na forma da legislação e regulamentação vigentes. FUNCIONAMENTO: Debitada pelas transferências e rendas. Creditada pela amortização, liquidação ou transferência de saldo. OBSERVAÇÕES: Esta conta está sujeita à segregação para efeito da estatística econômico-financeira, na forma da Seção 19 do Capítulo 1 – Normas Básicas.
 
-1.7.3.60.00-1 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Operações de Arrendamento Mercantil – Subarrendamentos a Receber SUBTÍTULOS: 1.7.3.60.10-4 Recursos Internos 1.7.3.60.20-7 Recursos Externos FUNÇÃO: Registrar os valores relativos a adiantamentos efetuados a fornecedores com recursos internos e externos, para fabricação de bens especificados pelos subarrendatários e as respectivas comissões de compromisso. FUNCIONAMENTO: Debitada pelos valores adiantados e encargos. Creditada pelos recebimentos, baixas ou transferências procedidas.
+ADIANTAMENTOS PARA PAGAMENTO PIS/PASEP CÓDIGO: CLASSIFICAÇÃO: 1.8.5.30.00-5 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Outros Créditos – Créditos Específicos SUBTÍTULOS: 1.8.5.30.10-8 Adiantamentos a Bancos 1.8.5.30.20-1 Adiantamentos a Empresas FUNÇÃO: Registrar os adiantamentos concedidos por conta do PIS/PASEP, conforme contratos firmados com empresas, para pagamento aos seus empregados, e, para pagamento a participantes cadastrados nos demais bancos, a ser ressarcido pelo fundo após a prestação de contas dos adiantamentos liberados. FUNCIONAMENTO: Debitada pelos valores liberados conforme relatórios dos convênios. Creditada pela prestação de contas por parte das empresas e bancos.
 
-ARRENDAMENTOS A RECEBER EM ATRASO
+ÁGIOS A APROPRIAR DE DEBÊNTURES CÓDIGO: CLASSIFICAÇÃO: 4.3.4.20.00-1 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO – Recursos de Aceites Cambiais Letras Imobiliárias e Hipotecárias e Debêntures – Recursos de Debêntures SUBTÍTULOS: FUNÇÃO: Registrar os ágios obtidos na colocação de debêntures, a serem apropriados mensalmente e ―pro rata temporis‖, de acordo com a fluência do prazo dos respectivos títulos. FUNCIONAMENTO: Creditada pelo valor dos ágios obtidos, no ato da colocação. Debitada pelas apropriações procedidas mensalmente, como receita efetiva.
 
-1.7.1.90.00-6 ATIVO CIRCULANTE – Operações de Arrendamento Mercantil – Arrendamentos a Receber SUBTÍTULOS: 1.7.1.90.10-9 Recursos Internos 1.7.1.90-20-2 Recursos Externos 1.7.1.90.60-4 Adiantamentos a Fornecedores por Conta de Arrendatários 1.7.1.90.95-8 (–) Rendas a Apropriar FUNÇÃO: Registrar as operações realizadas sob a modalidade de arrendamento mercantil em situação de inadimplemento, na forma da legislação e regulamentação vigentes. FUNCIONAMENTO: Debitada pelas transferências e rendas. Creditada pela amortização, liquidação ou transferência de saldo.
+ÁGIOS A APROPRIAR DE LETRAS HIPOTECÁRIAS CÓDIGO: CLASSIFICAÇÃO: 4.3.3.20.00-8 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO – Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures – Recursos de Letras Hipotecárias SUBTÍTULOS: FUNÇÃO: Registrar os ágios obtidos na colocação de letras hipotecárias, a serem apropriados mensalmente e ―pro rata temporis‖, de acordo com a fluência do prazo dos respectivos títulos. FUNCIONAMENTO: Creditada pelo valor dos ágios obtidos, no ato da colocação. Debitada pelas apropriações procedidas mensalmente, como receita efetiva.
 
-Esta conta está sujeita à segregação para efeito da estatística econômico-financeira, na forma da Seção 19 do Capítulo 1 – Normas Básicas.
+ÁGIOS A APROPRIAR DE LETRAS IMOBILIÁRIAS CÓDIGO: CLASSIFICAÇÃO: 4.3.2.20.00-5 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures - Recursos de Letras Imobiliárias SUBTÍTULOS: FUNÇÃO: Registrar os ágios obtidos na colocação de letras imobiliárias, a serem apropriados mensalmente e "pro rata temporis", de acordo com a fluência do prazo dos respectivos títulos. FUNCIONAMENTO: Creditada no ato da colocação, para registro dos ágios obtidos, recebidos ou não. Debitada pelas apropriações procedidas, mensalmente, como receita efetiva.
 
-ADIANTAMENTOS PARA PAGAMENTO PIS/PASEP
+ÁGIOS A APROPRIAR DE TÍTULOS CAMBIAIS CÓDIGO: CLASSIFICAÇÃO: 4.3.1.20.00-2 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures - Recursos de Aceites Cambiais SUBTÍTULOS: FUNÇÃO: Registrar os ágios obtidos na colocação de letras de câmbio, a serem apropriados mensalmente e "pro rata temporis", de acordo com a fluência do prazo dos respectivos títulos. FUNCIONAMENTO: Creditada no ato da colocação, para registro dos ágios obtidos, recebidos ou não. Debitada pelas apropriações procedidas, mensalmente, como receita efetiva.
 
-1.8.5.30.00-5 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO – Outros Créditos – Créditos Específicos SUBTÍTULOS: 1.8.5.30.10-8 Adiantamentos a Bancos 1.8.5.30.20-1 Adiantamentos a Empresas FUNÇÃO: Registrar os adiantamentos concedidos por conta do PIS/PASEP, conforme contratos firmados com empresas, para pagamento aos seus empregados, e, para pagamento a participantes cadastrados nos demais bancos, a ser ressarcido pelo fundo após a prestação de contas dos adiantamentos liberados. FUNCIONAMENTO: Debitada pelos valores liberados conforme relatórios dos convênios. Creditada pela prestação de contas por parte das empresas e bancos.
+AMORTIZAÇÃO ACUMULADA DO DIFERIDO CÓDIGO: CLASSIFICAÇÃO: 2.4.1.99.00-7 ATIVO PERMANENTE - Diferido - Retificadora de Gastos de Organização e Expansão SUBTÍTULOS: 2.4.1.99.10-0 Ágios de Incorporação 2.4.1.99.20-3 Gastos em Imóveis de Terceiros 2.4.1.99.40-9 Constituição e Reestruturação da Sociedade 2.4.1.99.50-2 Direitos ao Exercício de Atividades Financeiras 2.4.1.99.60-5 Gastos com Aquisição e Desenvolvimento de Logiciais 2.4.1.99.70-8 Instalação e Adaptação de Dependências 2.4.1.99.80-1 Perdas em Arrendamentos a Amortizar 2.4.1.99.90-4 Outros Gastos Diferidos FUNÇÃO: Registrar o valor das amortizações acumuladas do Diferido. FUNCIONAMENTO: Creditada pelo valor da parcela de amortização do período e correção monetária. Debitada pelas baixas procedidas.
 
-ÁGIOS A APROPRIAR DE DEBÊNTURES
+APLICAÇÕES ESPECIAIS CÓDIGO: CLASSIFICAÇÃO: 1.8.7.50.00-5 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO - Outros Créditos - Valores Específicos - CEF SUBTÍTULOS: FUNÇÃO: Registrar as operações atinentes às aplicações especiais, efetuadas pelo extinto Banco Nacional da Habitação, no Banco Nacional de Desenvolvimento Econômico e Social e na PREVHAB. FUNCIONAMENTO: Debitada pelo valor dos desembolsos de parcelas das aplicações e pela incorporação dos encargos. Creditada pelo retorno das aplicações efetuadas.
 
-4.3.4.20.00-1 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO – Recursos de Aceites Cambiais Letras Imobiliárias e Hipotecárias e Debêntures – Recursos de Debêntures SUBTÍTULOS: FUNÇÃO: Registrar os ágios obtidos na colocação de debêntures, a serem apropriados mensalmente e ―pro rata temporis‖, de acordo com a fluência do prazo dos respectivos títulos. FUNCIONAMENTO: Creditada pelo valor dos ágios obtidos, no ato da colocação. Debitada pelas apropriações procedidas mensalmente, como receita efetiva.
+APE - DEPÓSITOS DE POUPANÇA ESPECIAL CÓDIGO: CLASSIFICAÇÃO: 6.2.1.80.00-9 PATRIMÔNIO LÍQUIDO - APE - Patrimônio Social - APE - Recursos de Associados Poupadores SUBTÍTULOS: FUNÇÃO: Registrar os depósitos de poupança com fim específico. FUNCIONAMENTO: Creditada pelo valor dos depósitos acolhidos e encargos apropriados. Debitada pelas retiradas. OBSERVAÇÕES: Esta conta é de uso exclusivo das Associações de Poupança e Empréstimo - APEs.
 
-ÁGIOS A APROPRIAR DE LETRAS HIPOTECÁRIAS
+APE - DEPÓSITOS DE POUPANÇA LIVRES - PESSOAS FÍSICAS CÓDIGO: CLASSIFICAÇÃO: 6.2.1.10.00-0 PATRIMÔNIO LÍQUIDO - APE - Patrimônio Social - APE - Recursos de Associados Poupadores SUBTÍTULOS: FUNÇÃO: Registrar os depósitos de poupança de livre movimentação mantidos exclusivamente pelos associados pessoas físicas. FUNCIONAMENTO: Creditada pelo valor dos depósitos acolhidos e encargos apropriados. Debitada pelas retiradas ou baixas. OBSERVAÇÕES: Esta conta é de uso exclusivo das Associações de Poupança e Empréstimo - APEs.
 
-4.3.3.20.00-8 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO – Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures – Recursos de Letras Hipotecárias SUBTÍTULOS: FUNÇÃO: Registrar os ágios obtidos na colocação de letras hipotecárias, a serem apropriados mensalmente e ―pro rata temporis‖, de acordo com a fluência do prazo dos respectivos títulos. FUNCIONAMENTO: Creditada pelo valor dos ágios obtidos, no ato da colocação. Debitada pelas apropriações procedidas mensalmente, como receita efetiva.
+APE - DEPÓSITOS DE POUPANÇA LIVRES - PESSOAS JURÍDICAS CÓDIGO: CLASSIFICAÇÃO: 6.2.1.20.00-7 PATRIMÔNIO LÍQUIDO - APE - Patrimônio Social - APE - Recursos de Associados Poupadores SUBTÍTULOS: FUNÇÃO: Registrar os depósitos de poupança de livre movimentação mantidos exclusivamente pelos associados pessoas jurídicas. FUNCIONAMENTO: Creditada pelo valor dos depósitos acolhidos e encargos apropriados. Debitada pelas retiradas ou baixas. OBSERVAÇÕES: Esta conta é de uso exclusivo das Associações de Poupança e Empréstimo - APEs.
 
-ÁGIOS A APROPRIAR DE LETRAS IMOBILIÁRIAS
+APE - DEPÓSITOS DE POUPANÇA PECÚLIO CÓDIGO: CLASSIFICAÇÃO: 6.2.1.30.00-4 PATRIMÔNIO LÍQUIDO - APE - Patrimônio Social - APE - Recursos de Associados Poupadores SUBTÍTULOS: FUNÇÃO: Registrar o valor dos depósitos de poupança pecúlio. FUNCIONAMENTO: Creditada pelo valor dos depósitos acolhidos e encargos apropriados. Debitada pelas retiradas. OBSERVAÇÕES: Esta conta é de uso exclusivo das Associações de Poupança e Empréstimo - APEs.
 
-4.3.2.20.00-5 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures - Recursos de Letras Imobiliárias SUBTÍTULOS: FUNÇÃO: Registrar os ágios obtidos na colocação de letras imobiliárias, a serem apropriados mensalmente e "pro rata temporis", de acordo com a fluência do prazo dos respectivos títulos. FUNCIONAMENTO: Creditada no ato da colocação, para registro dos ágios obtidos, recebidos ou não. Debitada pelas apropriações procedidas, mensalmente, como receita efetiva.
+APE - DEPÓSITOS DE POUPANÇA PROGRAMADA CÓDIGO: CLASSIFICAÇÃO: 6.2.1.40.00-1 PATRIMÔNIO LÍQUIDO - APE - Patrimônio Social - APE - Recursos de Associados Poupadores SUBTÍTULOS: FUNÇÃO: Registrar o valor dos depósitos de poupança programada. FUNCIONAMENTO: Creditada pelo valor dos depósitos acolhidos e encargos apropriados. Debitada pelas retiradas. OBSERVAÇÕES: Esta conta é de uso exclusivo das Associações de Poupança e Empréstimo - APEs.
 
-ÁGIOS A APROPRIAR DE TÍTULOS CAMBIAIS
+APE - DEPÓSITOS DE POUPANÇA - VALORES MÚLTIPLOS CÓDIGO: CLASSIFICAÇÃO: 6.2.1.50.00-8 PATRIMÔNIO LÍQUIDO - APE - Patrimônio Social - APE - Recursos de Associados Poupadores SUBTÍTULOS: FUNÇÃO: Registrar os depósitos de poupança programada para valores múltiplos. FUNCIONAMENTO: Creditada pelo valor dos depósitos acolhidos e encargos apropriados. Debitada pelas retiradas. OBSERVAÇÕES: Esta conta é de uso exclusivo das Associações de Poupança e Empréstimo - APEs.
 
-4.3.1.20.00-2 PASSIVO CIRCULANTE E EXIGÍVEL A LONGO PRAZO - Recursos de Aceites Cambiais, Letras Imobiliárias e Hipotecárias e Debêntures - Recursos de Aceites Cambiais SUBTÍTULOS: FUNÇÃO: Registrar os ágios obtidos na colocação de letras de câmbio, a serem apropriados mensalmente e "pro rata temporis", de acordo com a fluência do prazo dos respectivos títulos. FUNCIONAMENTO: Creditada no ato da colocação, para registro dos ágios obtidos, recebidos ou não. Debitada pelas apropriações procedidas, mensalmente, como receita efetiva.
+APE - DEPÓSITOS DE POUPANÇA VINCULADA CÓDIGO: CLASSIFICAÇÃO: 6.2.1.60.00-5 PATRIMÔNIO LÍQUIDO - APE - Patrimônio Social - APE - Recursos de Associados Poupadores SUBTÍTULOS: 6.2.1.60.10-8 Habitacionais 6.2.1.60.20-1 Cooperativas 6.2.1.60.30-4 Cooperativados 6.2.1.60.40-7 Vinculados a Carta de Crédito 6.2.1.60.99-5 Outros FUNÇÃO: Registrar os depósitos de poupança contratual e prêmios de seguro recebidos de adquirentes de casa própria, relativos a projetos habitacionais vinculados a programas específicos. FUNCIONAMENTO: Creditada pelo valor dos depósitos acolhidos e encargos apropriados. Debitada pelas retiradas. OBSERVAÇÕES: Esta conta é de uso exclusivo das Associações de Poupança e Empréstimo - APEs.
 
-AMORTIZAÇÃO ACUMULADA DO DIFERIDO
+APE - DEPÓSITOS ESPECIAIS CÓDIGO: CLASSIFICAÇÃO: 4.1.7.10.00-5 PASSIVO CIRCULANTE - Depósitos - APE - Depósitos Especiais SUBTÍTULOS: FUNÇÃO: Registrar os depósitos especiais do Fundo do Exército, do Fundo da Aeronáutica, da Fundação Habitacional do Exército e de outros fundos especiais e financeiros, depositados nos termos da legislação específica, não enquadráveis como depósitos de poupança. FUNCIONAMENTO: Creditada pelo valor dos depósitos acolhidos e encargos apropriados. Debitada pelas retiradas ou baixas. OBSERVAÇÕES: Esta conta é de uso exclusivo das Associações de Poupança e Empréstimo - APEs.
 
-2.4.1.99.00-7 ATIVO PERMANENTE - Diferido - Retificadora de Gastos de Organização e Expansão SUBTÍTULOS: 2.4.1.99.10-0 Ágios de Incorporação 2.4.1.99.20-3 Gastos em Imóveis de Terceiros 2.4.1.99.40-9 Constituição e Reestruturação da Sociedade 2.4.1.99.50-2 Direitos ao Exercício de Atividades Financeiras 2.4.1.99.60-5 Gastos com Aquisição e Desenvolvimento de Logiciais 2.4.1.99.70-8 Instalação e Adaptação de Dependências 2.4.1.99.80-1 Perdas em Arrendamentos a Amortizar 2.4.1.99.90-4 Outros Gastos Diferidos FUNÇÃO: Registrar o valor das amortizações acumuladas do Diferido. FUNCIONAMENTO: Creditada pelo valor da parcela de amortização do período e correção monetária. Debitada pelas baixas procedidas.
-
-APLICAÇÕES ESPECIAIS
-
-1.8.7.50.00-5 ATIVO CIRCULANTE E REALIZÁVEL A LONGO PRAZO - Outros Créditos - Valores Específicos - CEF SUBTÍTULOS: FUNÇÃO: Registrar as operações atinentes às aplicações especiais, efetuadas pelo extinto Banco Nacional da Habitação, no Banco Nacional de Desenvolvimento Econômico e Social e na PREVHAB. FUNCIONAMENTO: Debitada pelo valor dos desembolsos de parcelas das aplicações e pela incorporação dos encargos. Creditada pelo retorno das aplicações efetuadas.
-
-APE - DEPÓSITOS DE POUPANÇA ESPECIAL
-
-6.2.1.80.00-9 PATRIMÔNIO LÍQUIDO - APE - Patrimônio Social - APE - Recursos de Associados Poupadores SUBTÍTULOS: FUNÇÃO: Registrar os depósitos de poupança com fim específico. FUNCIONAMENTO: Creditada pelo valor dos depósitos acolhidos e encargos apropriados. Debitada pelas retiradas.
-
-Esta conta é de uso exclusivo das Associações de Poupança e Empréstimo - APEs.
-
-APE - DEPÓSITOS DE POUPANÇA LIVRES - PESSOAS FÍSICAS
-
-6.2.1.10.00-0 PATRIMÔNIO LÍQUIDO - APE - Patrimônio Social - APE - Recursos de Associados Poupadores SUBTÍTULOS: FUNÇÃO: Registrar os depósitos de poupança de livre movimentação mantidos exclusivamente pelos associados pessoas físicas. FUNCIONAMENTO: Creditada pelo valor dos depósitos acolhidos e encargos apropriados. Debitada pelas retiradas ou baixas.
-
-Esta conta é de uso exclusivo das Associações de Poupança e Empréstimo - APEs.
-
-APE - DEPÓSITOS DE POUPANÇA LIVRES - PESSOAS JURÍDICAS
-
-6.2.1.20.00-7 PATRIMÔNIO LÍQUIDO - APE - Patrimônio Social - APE - Recursos de Associados Poupadores SUBTÍTULOS: FUNÇÃO: Registrar os depósitos de poupança de livre movimentação mantidos exclusivamente pelos associados pessoas jurídicas. FUNCIONAMENTO: Creditada pelo valor dos depósitos acolhidos e encargos apropriados. Debitada pelas retiradas ou baixas.
-
-Esta conta é de uso exclusivo das Associações de Poupança e Empréstimo - APEs.
-
-APE - DEPÓSITOS DE POUPANÇA PECÚLIO
-
-6.2.1.30.00-4 PATRIMÔNIO LÍQUIDO - APE - Patrimônio Social - APE - Recursos de Associados Poupadores SUBTÍTULOS: FUNÇÃO: Registrar o valor dos depósitos de poupança pecúlio. FUNCIONAMENTO: Creditada pelo valor dos depósitos acolhidos e encargos apropriados. Debitada pelas retiradas.
-
-Esta conta é de uso exclusivo das Associações de Poupança e Empréstimo - APEs.
-
-APE - DEPÓSITOS DE POUPANÇA PROGRAMADA
-
-6.2.1.40.00-1 PATRIMÔNIO LÍQUIDO - APE - Patrimônio Social - APE - Recursos de Associados Poupadores SUBTÍTULOS: FUNÇÃO: Registrar o valor dos depósitos de poupança programada. FUNCIONAMENTO: Creditada pelo valor dos depósitos acolhidos e encargos apropriados. Debitada pelas retiradas.
-
-Esta conta é de uso exclusivo das Associações de Poupança e Empréstimo - APEs.
-
-APE - DEPÓSITOS DE POUPANÇA - VALORES MÚLTIPLOS
-
-6.2.1.50.00-8 PATRIMÔNIO LÍQUIDO - APE - Patrimônio Social - APE - Recursos de Associados Poupadores SUBTÍTULOS: FUNÇÃO: Registrar os depósitos de poupança programada para valores múltiplos. FUNCIONAMENTO: Creditada pelo valor dos depósitos acolhidos e encargos apropriados. Debitada pelas retiradas.
-
-Esta conta é de uso exclusivo das Associações de Poupança e Empréstimo - APEs.
-
-APE - DEPÓSITOS DE POUPANÇA VINCULADA
-
-6.2.1.60.00-5 PATRIMÔNIO LÍQUIDO - APE - Patrimônio Social - APE - Recursos de Associados Poupadores SUBTÍTULOS: 6.2.1.60.10-8 Habitacionais 6.2.1.60.20-1 Cooperativas 6.2.1.60.30-4 Cooperativados 6.2.1.60.40-7 Vinculados a Carta de Crédito 6.2.1.60.99-5 Outros FUNÇÃO: Registrar os depósitos de poupança contratual e prêmios de seguro recebidos de adquirentes de casa própria, relativos a projetos habitacionais vinculados a programas específicos. FUNCIONAMENTO: Creditada pelo valor dos depósitos acolhidos e encargos apropriados. Debitada pelas retiradas.
-
-Esta conta é de uso exclusivo das Associações de Poupança e Empréstimo - APEs.
-
-APE - DEPÓSITOS ESPECIAIS
-
-4.1.7.10.00-5 PASSIVO CIRCULANTE - Depósitos - APE - Depósitos Especiais SUBTÍTULOS: FUNÇÃO: Registrar os depósitos especiais do Fundo do Exército, do Fundo da Aeronáutica, da Fundação Habitacional do Exército e de outros fundos especiais e financeiros, depositados nos termos da legislação específica, não enquadráveis como depósitos de poupança. FUNCIONAMENTO: Creditada pelo valor dos depósitos acolhidos e encargos apropriados. Debitada pelas retiradas ou baixas.
-
-Esta conta é de uso exclusivo das Associações de Poupança e Empréstimo - APEs.
-
-APE - DESPESAS A APROPRIAR DE DEPÓSITOS ESPECIAIS
-
-4.1.7.95.00-6 PASSIVO CIRCULANTE - Depósitos - Retificadora de APE - Depósitos Especiais SUBTÍTULOS: FUNÇÃO: Registrar as despesas de depósitos especiais a serem apropriadas segundo o regime de competência. FUNCIONAMENTO: Debitada pelo valor dos encargos a apropriar. Creditada pela apropriação como despesa efetiva.
-
-Esta conta é de uso exclusivo das Associações de Poupança e Empréstimo - APEs.
+APE - DESPESAS A APROPRIAR DE DEPÓSITOS ESPECIAIS CÓDIGO: CLASSIFICAÇÃO: 4.1.7.95.00-6 PASSIVO CIRCULANTE - Depósitos - Retificadora de APE - Depósitos Especiais SUBTÍTULOS: FUNÇÃO: Registrar as despesas de depósitos especiais a serem apropriadas segundo o regime de competência. FUNCIONAMENTO: Debitada pelo valor dos encargos a apropriar. Creditada pela apropriação como despesa efetiva. OBSERVAÇÕES: Esta conta é de uso exclusivo das Associações de Poupança e Empréstimo - APEs.
 
 CAPÍTULO: Normas Básicas – 1
 

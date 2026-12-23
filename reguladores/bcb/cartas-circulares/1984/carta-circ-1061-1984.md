@@ -62,6 +62,8 @@ III - de comercialização, até o limite de 50 (cinqüenta) vezes o maior valor
 
 CAPÍTULO: Imposto sobre Operações de Crédito, Câmbio e Seguro, e sobre Operações relativas a Títulos e Valores Mobiliários – IOF – 4
 
+SEÇÃO: Alíquota - 5
+
 IV - de pré-comercialização, como extensão de custeio formalizado no mesmo instrumento;
 
 t) realizadas pelas caixas econômicas sob garantia de:
@@ -81,6 +83,8 @@ III - relativas à devolução antecipada do imposto indevidamente cobrado e rec
 h) realizadas por bancos comerciais ou bancos de investimento com outras instituições autorizadas a funcionar pelo Banco Central, mediante garantia de títulos ou valores mobiliários desde que tais operações estejam disciplinadas por regulamentação específica aprovada pelo Conselho Monetário Nacional:
 
 CAPÍTULO: Imposto sobre Operações de Crédito, Câmbio e Seguro, e sobre Operações relativas a Títulos e Valores Mobiliários – IOF – 4
+
+SEÇÃO: Alíquota - 5
 
 i) a estudantes realizadas na forma prevista no MNI 16-14-5,
 
@@ -116,6 +120,8 @@ Carta-Circular nº 775, de 18.05.83-At. MNI nº 679
 
 CAPÍTULO: Imposto sobre Operações de Crédito, Câmbio e Seguro, e sobre Operações relativas a Títulos e Valores Mobiliários – IOF – 4
 
+SEÇÃO: Alíquota - 5
+
 seqüência de suprimento. (\*)
 
 I - ultrapassado o limite fixado, torna-se devido o imposto sobre o valor internal do saldo devedor, e mio apenas sobre a parcela excedente ao referido limite;
@@ -131,6 +137,8 @@ u) realizada, ao amparo da Política de Garantia de Preços Mínimos (Empréstim
 Carta-Circular nº 775, de 18.05.83-At. MNI nº 679
 
 CAPÍTULO: Imposto sobre Operações de Crédito, Câmbio e Seguro, e sobre Operações relativas a Títulos e Valores Mobiliários – IOF – 4
+
+SEÇÃO: Alíquota - 5
 
 q) - pagamento de importações de feijão (N.B.M. 07.05.03.99), realizadas por empresas sediadas no Brasil, cujo produto seja destinado à compra pela Companhia de Financiamento da Produção (CFP), através de licitação pública, e, comprovadamente, internado até 31.07.84, inclusive;
 
@@ -149,6 +157,8 @@ x) pagamento de importações de óleo de amêndoa de palma, em bruto (N.B.M. 15
 z) pagamento de importações de carne de bovino N.B.M. 02.01.01.00), no interesse da ri política de abastecimento do Governo Federal, de nodo e complementar a oferta Interna desse produto desde que, comprovadamente, seja internado até 31.12.54, observada sua aplicação às importações cujas guias tenham sido emitidas pela CACEX a partir de 04. 07. 84 6 - Além do mencionado nos itens 4 e 5 anteriores, a alíquota é O (zero) nas operações de câmbio relativas a pagamento de importações de produtos originários procedentes do Uruguai, constantes ou que venham, a constar do Ajuste de Complementação Econômica denominado Protocolo de Expansão Comercial Brasil-Uruguai (PEC), Implementado pelo Decreto n. 88.419, de 20 06 83, observada aplicação aos produtos das espécies mencionados nos anexos ao Protocolo de Expansão Comercial (PEC). e, quando indicado, até o limite de quota anual atribuída para cada produto.(\*) 7 - Sobre operações de seguro, o imposto devido calculado pela aplicação das seguintes alíquotas sobre a base de cálculo definida no item 4-4-4-3:
 
 CAPÍTULO: Imposto sobre Operações de Crédito, Câmbio e Seguro, e sobre Operações relativas a Títulos e Valores Mobiliários – IOF – 4
+
+SEÇÃO: Alíquota - 5
 
 a) 2% (dois por cento) nos seguros de vida e congêneres e de acidentes pessoais;
 
@@ -181,6 +191,8 @@ IV – matérias-primas destinadas à fabricação de fertilizantes ou de defens
 d) nos casos das alíneas “a” e b” do item 5, exigir que os respectivos contratos de câmbio sejam instruídos com declaração fornecida pela Itaipu Binacional que contenha expressa indicação da destinação dos bens e serviços a cujo pagamento se refiram e de seu enquadramento nas condições ali previstas;
 
 CAPÍTULO: Imposto sobre Operações de Crédito, Câmbio e Seguro, e sobre Operações relativas a Títulos e Valores Mobiliários – IOF – 4
+
+SEÇÃO: Alíquota - 5
 
 e) no caso da alínea “c” do item 5, verificar a existência na Guia de Importação, de declaração expressa da Superintendência da Zona Franca de Manaus (SUFRAMA) quanto ao enquadramento da operação nas condições ali previstas;
 

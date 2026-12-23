@@ -22,9 +22,7 @@ CARTA-CIRCULAR Nº 699
 
 POLONORDESTE — Comunicamos que o PDRI do Delta do Parnaíba, constante do Documento nº 1 do MCR 26, passou a denominar-se PDRI Vale do Parnaíba, abrangendo os seguintes municípios:
 
-— Agricolândia, Água Branca, Altos, Amarante, Angical do Piauí, Barro Duro,
-
-Remédios, Palmeiras, Parnaíba, Porto, Regeneração, São Gonçalo do Piauí, Teresina e União.
+— Agricolândia, Água Branca, Altos, Amarante, Angical do Piauí, Barro Duro, Batalha, Buriti dos Lopes, Demerval Lobão, Esperantina, Hugo Napoleão, Joaquim Pires, Luís Correia, Luzilândia, Matias Olímpio, Miguel Alves, Monsenhor Gil, Nossa Senhora dos Remédios, Palmeiras, Parnaíba, Porto, Regeneração, São Gonçalo do Piauí, Teresina e União.
 
 2. Em conseqüência, anexamos as folhas necessárias à atualização do MCR.
 
@@ -56,9 +54,7 @@ ESTADO DO PIAUÍ
 
 a) PDRI VALE DO PARNAÍBA
 
-Batalha, Buriti dos Lopes, Demerval Lobão, Esperantina, Hugo Napolião, Joaquim Pires, Luís
-
-Remédios, Palmeiras, Parnaíba, Porto, Regeneração, São Gonçalo do Piauí, Teresina e União.
+Agricolândia, Água Branca, Altos, Amarante, Angical do Piauí, Barro Duro, Batalha, Buriti dos Lopes, Demerval Lobão, Esperantina, Hugo Napolião, Joaquim Pires, Luís Correia, Luzilândia, Matias Olímpio, Miguel Alves, Monsenhor Gil, Nossa Senhora dos Remédios, Palmeiras, Parnaíba, Porto, Regeneração, São Gonçalo do Piauí, Teresina e União.
 
 2. Em conseqüência, anexamos as folhas necessárias à atualização do MCR.
 
@@ -88,4 +84,4 @@ ESTADO DO PIAUÍ
 
 a) PDRI VALE DO PARNAÍBA
 
-Remédios, Palmeirais, Parnaíba, Porto, Regeneração, São Gonçalo do Piauí, Teresina e União.
+Agricolândia, Água Branca, Altos, Amarante, Angical do Piauí, Barro Duro, Batalha, Buriti dos Lopes, Demerval Lobão, Esperantina, Hugo Napoleão, Joaquim Pires, Luís Correia, Luzilândia, Matias Olímpio, Miguel Alves, Monsenhor Gil, Nossa Senhora dos Remédios, Palmeirais, Parnaíba, Porto, Regeneração, São Gonçalo do Piauí, Teresina e União.

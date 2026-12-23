@@ -22,20 +22,14 @@ Este texto não substitui o publicado no DOU e no Sisbacen.
 
 Carta-Circular nº 824 de 28 de outubro de 1982
 
-TÍTULO: BANCO CENTRAL - DEPÓSITOS EM MOEDAS ESTRANGEIRAS Nº CÓDIGO: 1.05.20.00.6 POSICIONAMENTO: ATIVO CIRCULANTE - Créditos Diversos FUNÇÃO: Registrar, pelo equivalente em cruzeiros, os depósitos em moeda estrangeira, efetuados junto ao Banco Central, decorrentes da não aplicação, em operações de repasse, de recursos oriundos de empréstimos externos. FUNCIONAMENTO: Debitada pelos depósitos efetuados; Creditada pelos levantamentos.
-
-OBSERVAÇÕES:
+TÍTULO: BANCO CENTRAL - DEPÓSITOS EM MOEDAS ESTRANGEIRAS Nº CÓDIGO: 1.05.20.00.6 POSICIONAMENTO: ATIVO CIRCULANTE - Créditos Diversos FUNÇÃO: Registrar, pelo equivalente em cruzeiros, os depósitos em moeda estrangeira, efetuados junto ao Banco Central, decorrentes da não aplicação, em operações de repasse, de recursos oriundos de empréstimos externos. FUNCIONAMENTO: Debitada pelos depósitos efetuados; Creditada pelos levantamentos. SUBTÍTULOS: OBSERVAÇÕES:
 
 Circular nº 393, 27.09.78
 
-TÍTULO: BANCO CENTRAL - RESERVAS BANCÁRIAS EM TÍTULOS Nº CÓDIGO: 1.05.25.00.1 POSICIONAMENTO: ATIVO CIRCULANTE - Créditos Diversos FUNÇÃO: Registrar os depósitos compulsórios à ordem do Banco Central, feitos mediante vinculação de Obrigações Reajustáveis do Tesouro Nacional. FUNCIONAMENTO: Debitada pelos depósitos efetuados; Creditada pelas liberações e resgates.
-
-OBSERVAÇÕES:
+TÍTULO: BANCO CENTRAL - RESERVAS BANCÁRIAS EM TÍTULOS Nº CÓDIGO: 1.05.25.00.1 POSICIONAMENTO: ATIVO CIRCULANTE - Créditos Diversos FUNÇÃO: Registrar os depósitos compulsórios à ordem do Banco Central, feitos mediante vinculação de Obrigações Reajustáveis do Tesouro Nacional. FUNCIONAMENTO: Debitada pelos depósitos efetuados; Creditada pelas liberações e resgates. SUBTÍTULOS: OBSERVAÇÕES:
 
 Circular nº 824, 28.10.82
 
-TÍTULO: BANCO COMERCIAL - CONTA DE MOVIMENTO Nº CÓDIGO: ATIVO:1.03.07.00.9 PASSIVO: 4.03.07.00.0 POSICIONAMENTO: ATIVO CIRCULANTE e PASSIVO CIRCULANTE - Relações Interbancárias e Interdepartamentais. FUNÇÃO: Registrar os débitos e créditos resultantes da movimentação de recursos entre a carteira e o banco comercial. FUNCIONAMENTO: Debitada pela dotação estatutária e os recebimentos efetuados pelo banco comercial por conta da carteira; Creditada pelos pagamentos efetuados pelo banco comercial por conta da carteira de desenvolvimento.
-
-OBSERVAÇÕES: Esta conta é de uso exclusivo da carteira de desenvolvimento dos bancos comerciais.
+TÍTULO: BANCO COMERCIAL - CONTA DE MOVIMENTO Nº CÓDIGO: ATIVO:1.03.07.00.9 PASSIVO: 4.03.07.00.0 POSICIONAMENTO: ATIVO CIRCULANTE e PASSIVO CIRCULANTE - Relações Interbancárias e Interdepartamentais. FUNÇÃO: Registrar os débitos e créditos resultantes da movimentação de recursos entre a carteira e o banco comercial. FUNCIONAMENTO: Debitada pela dotação estatutária e os recebimentos efetuados pelo banco comercial por conta da carteira; Creditada pelos pagamentos efetuados pelo banco comercial por conta da carteira de desenvolvimento. SUBTÍTULOS: OBSERVAÇÕES: Esta conta é de uso exclusivo da carteira de desenvolvimento dos bancos comerciais.
 
 Circular nº 393, 27.09.78

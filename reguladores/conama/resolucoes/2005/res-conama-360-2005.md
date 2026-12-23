@@ -46,6 +46,8 @@ c) Governos Municipais: Governos Municipais da Região Norte;
 
 d) Governos Estaduais: do Rio Grande do Norte;
 
+e) Governo Federal:
+
 1. Ministério da Ciência e Tecnologia;
 
 2. Secretaria Especial de Aqüicultura e Pesca da Presidência da República-SEAP/PR.
@@ -63,6 +65,8 @@ b) Entidades Empresariais: Confederação Nacional da Agricultura-CNA;
 c) Governos Municipais: da Região Nordeste;
 
 d) Governos Estaduais: do Amazonas;
+
+e) Governo Federal:
 
 1. Ministério da Agricultura, Pecuária e Abastecimento; e
 
@@ -104,13 +108,15 @@ d) Governos Estaduais:
 
 2. de Tocantins;
 
+e) Governo Federal:
+
 1. Ministério da Integração Nacional; e
 
 2. Ministério do Planejamento, Orçamento e Gestão.
 
 V - Controle e Qualidade Ambiental:
 
-Sul - Associação Gaúcha de Proteção ao Meio Ambiente Natural-AGAPAN;
+a) Entidades de Trabalhadores e da Sociedade Civil: Entidades Ambientalistas da Região Sul - Associação Gaúcha de Proteção ao Meio Ambiente Natural-AGAPAN;
 
 b) Entidades Empresariais: Confederação Nacional da IndústriaCNI;
 
@@ -150,7 +156,7 @@ e) Governo Federal: Ministério das Cidades;
 
 VII - Atividades Minerárias, Energéticas e de Infra-estrutura:
 
-Nordeste - Grupo de Resistência às Agressões ao Meio Ambiente-GRAMA;
+a) Entidades de Trabalhadores e da Sociedade Civil: Entidades Ambientalistas da Região Nordeste - Grupo de Resistência às Agressões ao Meio Ambiente-GRAMA;
 
 b) Entidades Empresariais: Confederação Nacional da IndústriaCNI;
 
@@ -162,13 +168,15 @@ d) Governos Estaduais:
 
 2. do Pará;
 
+e) Governo Federal:
+
 1. Ministério de Minas e Energia; e
 
 2. Ministério dos Transportes.
 
 VIII - Economia e Meio Ambiente:
 
-Centro-Oeste - Fundação Centro Brasileiro de Referência e Apoio Cultural-CEBRAC;
+a) Entidades de Trabalhadores e da Sociedade Civil: Entidades Ambientalistas da Região Centro-Oeste - Fundação Centro Brasileiro de Referência e Apoio Cultural-CEBRAC;
 
 b) Entidades Empresariais:
 
@@ -200,19 +208,23 @@ c) Governos Municipais: da Região Sul;
 
 d) Governos Estaduais: de Santa Catarina;
 
+e) Governo Federal:
+
 1. Ministério da Cultura; e
 
 2. Ministério da Educação.
 
 X - Assuntos Internacionais:
 
-Norte - Associação Ambientalista da Amazônia-ARGONAUTAS;
+a) Entidades de Trabalhadores e da Sociedade Civil: Entidades Ambientalistas da Região Norte - Associação Ambientalista da Amazônia-ARGONAUTAS;
 
 b) Entidades Empresariais: Confederação Nacional dos T ransportes-CNT;
 
 c) Governos Municipais: da Região Centro-Oeste;
 
 d) Governos Estaduais: do Distrito Federal;
+
+e) Governo Federal:
 
 1. Ministério da Justiça;
 

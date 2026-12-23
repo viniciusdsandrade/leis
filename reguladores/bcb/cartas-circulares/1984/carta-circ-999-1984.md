@@ -40,6 +40,8 @@ b) populares. 7 – Os depósitos populares somente podem ser mantidos por pesso
 
 TÍTULO: CAIXAS ECONÔMICAS – 11
 
+CAPÍTULO: Operações Ativas e Passivas – 9
+
 SEÇÃO: Depósito à Vista – 12
 
 Nacional (estas a partir do dia útil anterior ao seu vencimento), mediante o preenchimento de formulário próprio, pelo depositante. 13 – As caixas econômicas devem reservar, nos seus formulários para depósitos em cheques, espaço para indicação do nome do estabelecimento sacado e respectiva agência (ou do respectivo número de código junto ao Serviço de Compensação de Cheques e Outros Papéis) e do número e valor de cada cheque. 14 – É vedada a cobrança de qualquer remuneração pela prestação dos seguintes serviços: (\*)
@@ -65,6 +67,8 @@ e) assinatura do depositante;
 f) data da abertura da conta e respectivo número;
 
 TÍTULO: CAIXAS ECONÔMICAS – 11
+
+CAPÍTULO: Operações Ativas e Passivas – 9
 
 SEÇÃO: Depósito à Vista – 12
 
@@ -92,6 +96,8 @@ a) registrar no verso do cheque, em declaração datada e assinada por funcioná
 
 TÍTULO: CAIXAS ECONÔMICAS – 11
 
+CAPÍTULO: Operações Ativas e Passivas – 9
+
 SEÇÃO: Depósito à Vista – 12
 
 suficientes;
@@ -108,6 +114,8 @@ b) para o cheque devolvido em razão de conta encerrada. 29 – A primeira via d
 
 TÍTULO: CAIXAS ECONÔMICAS – 11
 
+CAPÍTULO: Operações Ativas e Passivas – 9
+
 SEÇÃO: Depósito à Vista – 12
 
 33 – O Serviço de Compensação de Cheques e Outros Papéis divulga, quinzenalmente, às instituições financeiras inscritas no Serviço em cada Câmara de Compensação, as ocorrências incluídas no Cadastro de Emitentes de Cheques sem Fundos na quinzena imediatamente anterior. Os estabelecimentos que necessitarem de quantidades extras de relações do Cadastro, para serem distribuídas às suas dependências, podem obtê-las mediante convênios com o Executante. 34 – As ocorrências referidas no item anterior devem ser consolidadas, cada mês, numa única relação elaborada em ordem alfabética de correntistas, o Executante também pode fornecer, através de convênios firmados com os interessados, arquivos em fitas magnéticas contendo os nomes que figuram no Cadastro de Emitentes de Cheques sem Fundos, ou as próprias relações consolidadas de nomes, já impressas, em quantidades extras para serem distribuídas às suas dependências. 35 – O Cadastro de Emitentes de Cheques sem Fundos tem função apenas gerencial, ficando a critério de cada instituição a abertura, a manutenção ou o encerramento de contas de depósitos à vista de cujo titular nele figure, ressalvado o direito de o Banco Central determinar o encerramento da conta, se comprovado que o seu titular venha adotando práticas irregulares no uso do cheque. 36 – Para efetivação do encerramento de contas de depósito à vista, se assim for decidido, a caixa econômica deve;
@@ -123,6 +131,8 @@ a) automaticamente, se incluídas há mais de 24 (vinte e quatro) meses;
 b) a pedido da instituição sacada ou por iniciativa do próprio Executante, se
 
 TÍTULO: CAIXAS ECONÔMICAS – 11
+
+CAPÍTULO: Operações Ativas e Passivas – 9
 
 SEÇÃO: Depósito à Vista – 12
 
@@ -156,6 +166,8 @@ a) a prestação de todo e qualquer serviço a Instituições Financeiras e a em
 
 b) a prestação de serviços de recebimento de contas de energia, gás, água, telefone e outros (estes a juízo do Banco Central), a Entidades Públicas ou Concessionárias de Serviços Públicos, Sociedades de Economia Mista não bancárias, Fundações etc., quando empenhadas em arrecadação ou pagamentos de comprovado interesse público. 3 – Os convênios de que trata a alínea “a” do item anterior, que devem conter obrigatoriamente cláusula indicativa da remuneração ao banco prestador do serviço, serão mantidos, na sede da instituição financeira, à disposição do Banco Central. (\*) 4 – A cobrança de tarifa pela manutenção de contas inativas de depósitos à vista só pode ocorrer mediante expressa concordância do depositante, pactuando-se, na oportunidade, o período que caracterizará a inatividade, o saldo que, mantido inativo, determinará a cobrança, a base de cálculo, a tarifa e o percentual que sobre o mesmo incidirá. (\*)
 
+CAPÍTULO: Operações Ativas e Passivas – 9
+
 SEÇÃO: Depósitos à vista – 12
 
 1 – Os depósitos à vista são a principal fonte de recursos necessários à consecução dos objetivos do banco comercial. 2 – O banco comercial não pode abonar juros, direta ou indiretamente, às contas de depósitos à vista. 3 – As contas de depósitos à vista são livremente movimentáveis por meio de ordens ou de cheques. 4 – O banco comercial deve subordinar suas contas de depósitos à vista aos seguintes grupamentos:
@@ -168,9 +180,13 @@ a) manutenção de contas de depósitos obrigatórios ou à ordem do poder judic
 
 b) fornecimento de talonário de cheques ou cheques avulsos para movimentação de contas de depósitos decorrentes de convênios de prestação de serviços de pagamentos e recebimentos de salários e benefícios pactuados com entidades públicas e privadas, facultada a cobrança de encargos da empresa conveniente. 13 – A cobrança de tarifa pela manutenção de contas inativas de depósitos à vista só pode ocorrer mediante expressa concordância do depositante, pactuando-se, na oportunidade, o período que caracterizará a inatividade, o saldo mínimo que, mantido inativo, determinará a cobrança, a base de cálculo da tarifa e o percentual que sobre o mesmo incidirá. (\*) 14 – Os depósitos são efetuados em dinheiro, cheques ou Letras do Tesouro
 
+CAPÍTULO: Operações Ativas e Passivas – 9
+
 SEÇÃO: Depósitos à vista – 12
 
 Nacional (estas a partir do dia útil anterior ao seu vencimento), mediante o preenchimento de formulário próprio, pelo depositante. 15 – O banco comercial deve reservar, nos seus formulários para depósitos em cheques, espaço para indicação do nome do estabelecimento sacado e respectiva agência (ou do respectivo número de código junto ao Serviço de Compensação tia Cheques e Outros Papéis) e do número e valor de cada cheque. 16 – É indisponível a provisão de fundos decorrente de depósitos efetuados com cheques de emissão do próprio correntista, antes de os referidos cheques serem liquidados pelo Serviço de Compensação de Cheques e Outros Papéis, ou cobrados diretamente dos sacados.
+
+CAPÍTULO: Operações Ativas e Passivas – 9
 
 SEÇÃO: Depósitos à vista – 12
 
@@ -197,6 +213,8 @@ g) despacho do administrador da dependência que autoriza a abertura da conta;
 h) autorização para, quando for o caso, o estabelecimento inutilizar os cheques microfilmados liquidados e não procurados no prazo previsto pela legislação em vigor;
 
 i) advertência ao cliente de que deverá comunicar ao banco qualquer mudança de endereço ou telefone. 23 – A exigência contida na alínea “a” do item anterior, relativamente à inclusão do CPF ou CGC na ficha-proposta, somente prevalece para as pessoas físicas ou jurídicas que sejam, ou venham a ser, alcançadas pela obrigatoriedade da inscrição no Cadastro de Pessoa Carta-Circular nº 868, de 12.04.83 – At. MNI nº 673
+
+CAPÍTULO: Operações Ativas e Passivas – 9
 
 SEÇÃO: Depósitos à vista – 12
 

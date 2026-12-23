@@ -59,6 +59,8 @@ Carta-Circular nº. 774, de 29.06.82 – At. MNI nº. 622
 
 TÍTULO: CRÉDITO INDUSTRIAL E PROGRAMAS ESPECIAIS - 28
 
+CAPÍTULO: PRONAZEM - Armazenagem Coletora, Intermediária e Terminal - 4
+
 SEÇÃO: Fiscalização - 17
 
 1 - As atividades dos mutuários, a aplicação dos recursos provenientes dos empréstimos concedidos para execução dos projetos e o progresso destes deverão ser objeto de fiscalização por parte do agente financeiro. 2 - A fiscalização será realizada:
@@ -84,6 +86,8 @@ capítulo.
 Carta-Circular nº. 774, de 29.06.82 – At. MNI nº. 622
 
 TÍTULO: CRÉDITO INDUSTRIAL E PROGRAMAS ESPECIAIS - 28
+
+CAPÍTULO: PRONAZEM - Armazenagem Coletora, Intermediária e Terminal - 4
 
 SEÇÃO: Refinanciamentos - Disposições Preliminares - 21
 
@@ -113,6 +117,8 @@ Carta-Circular nº. 774, de 29.06.82 – At. MNI nº. 622
 
 TÍTULO: CRÉDITO INDUSTRIAL E PROGRAMAS ESPECIAIS - 28
 
+CAPÍTULO: PRONAZEM - Armazenagem Coletora, Intermediária e Terminal - 4
+
 SEÇÃO: Refinanciamentos - Disposições Preliminares - 21
 
 b) relatório de fiscalização, quando exigível. 9 - A carta-proposta deve consignar separadamente as parcelas relativas a:
@@ -124,6 +130,8 @@ b) imposto sobre operações de crédito. 10 - Para permitir a capitalização d
 Carta-Circular nº. 774, de 29.06.82 – At. MNI nº. 622
 
 TÍTULO: CRÉDITO INDUSTRIAL E PROGRAMAS ESPECIAIS - 28
+
+CAPÍTULO: PRONAZEM - Armazenagem Coletora, Intermediária e Terminal - 4
 
 SEÇÃO, Refinanciamentos - Reembolso - 24
 
@@ -143,6 +151,8 @@ Carta-Circular nº. 774, de 29.06.82 – At. MNI nº. 622
 
 TÍTULO: CRÉDITO INDUSTRIAL E PROGRAMAS ESPECIAIS - 28
 
+CAPÍTULO: PRONAZEM - Armazenagem Coletora, Intermediária e Terminal - 4
+
 SEÇÃO, Refinanciamentos - Reembolso - 24
 
 6 - Prevalecerão às taxas anteriormente estipuladas, se superiores às resultantes da aplicação do disposto no item anterior. 7 - Se o valor da operação for objeto de glosa por parte do Banco Central, a importância glosada será deduzida proporcionalmente às prestações do empréstimo vincendas.
@@ -150,6 +160,8 @@ SEÇÃO, Refinanciamentos - Reembolso - 24
 Circular nº 655, de 18.11.81 - At. MNI nº 578
 
 TITULO: CRÉDITO INDUSTRIAL E PROGRAMAS ESPECIAIS - 28
+
+CAPÍTULO: PRONAZEM - Armazenagem Coletora, Intermediária e Terminal - 4
 
 SEÇÃO: Refinanciamentos - Disposições Gerais - 25
 
@@ -168,6 +180,8 @@ b) se o agente financeiro deixar de cumprir qualquer obrigação assumida com o 
 Circular nº 655, de 18.11.81 - At. MNI nº 578
 
 TITULO: CRÉDITO INDUSTRIAL E PROGRAMAS ESPECIAIS - 28
+
+CAPÍTULO: PRONAZEM - Armazenagem Coletora, Intermediária e Terminal - 4
 
 SEÇÃO: Refinanciamentos - Disposições Gerais - 25
 
@@ -188,6 +202,8 @@ b) os débitos feitos na conta "RESERVAS BANCÁRIAS", mediante carta- autorizaç
 c) os recibos que firmar. 11 - A certeza e liquidez da divida do agente financeiro para com o Banco Central ficarão expressa e plenamente assentadas pelos saldos das contas de refinanciamento, compreendendo principal, acessórios e despesas. 12 - Se o agente financeiro não cumprir qualquer de suas obrigações ou se ocorrer qualquer hipótese de antecipação legal de vencimento, o Banco Central poderá considerar vencida a divida e exigir o pronto pagamento dos saldos das contas de refinanciamento, acrescidos de todos os encargos previstos e eventuais despesas, independentemente de aviso extrajudicial ou interpelação judicial. 13 - Em caso de cobrança judicial, o agente financeiro responderá também pelo pagamento das custas processuais e de pena convencional fixada em 10% (dez por cento) dos saldos, das contas de refinanciamento, desde que despachada a petição inicial. 14 - O agente financeiro não poderá exigir processo especial de verificação dos Carta-Circular nº 774, de 29.06.82 - At. MNI nº 622
 
 TITULO: CRÉDITO INDUSTRIAL E PROGRAMAS ESPECIAIS - 28
+
+CAPÍTULO: PRONAZEM - Armazenagem Coletora, Intermediária e Terminal - 4
 
 SEÇÃO: Refinanciamentos - Disposições Gerais - 25
 

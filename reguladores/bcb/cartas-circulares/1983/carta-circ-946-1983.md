@@ -82,6 +82,10 @@ Carta-Circular nº. 946, de 13.10.83 – At. MNI nº. 704.
 
 TÍTULOS: BANCOS DE INVESTIMENTO – 18
 
+CAPÍTULO: Operações Ativas e Passivas – 8
+
+SEÇÃO: Operações com Entidades Públicas - 8
+
 a) ao recolhimento compulsório, em moeda, por período de 30 (trinta) dias, a partir do segundo mês subseqüente àquele em que for apurado excesso nas aplicações, em valor equivalente ao do excesso apurado, limitado a 10% (dez por Cento) dos seus depósitos a prazo;
 
 b) a multa, cobrada á mesma taxa em vigor para pena pecuniária devida pelos bancos comerciais por desenquadramentos nos recolhimentos compulsórios, incidente sobre o valor do excesso apurado, pelo prazo de 30 (trinta) dias, obedecidos os limites previstos no MNI 4-1-4.
@@ -91,6 +95,10 @@ b) a multa, cobrada á mesma taxa em vigor para pena pecuniária devida pelos ba
 Carta-Circular nº. 946, de 13.10.83 – At. MNI nº. 704.
 
 TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
+
+CAPÍTULO: Operações Ativas e Passivas – 8
+
+SEÇÃO: Operações com Entidades Públicas - 8
 
 1 - A sociedade do crédito, financiamento e investimento somente é admitida a realização, com as entidades públicas, das seguintes modalidades de operação: (\*)
 
@@ -120,6 +128,10 @@ a) o montante global da dívida não pode exceder 70% (setenta por cento) da rec
 
 TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
 
+CAPÍTULO: Operações Ativas e Passivas – 8
+
+SEÇÃO: Operações com Entidades Públicas - 8
+
 b) o crescimento real anual da dívida não pode ultrapassar 20% (vinte por cento) da receita realizada;
 
 c) o dispêndio anual com a respectiva liquidação, compreendendo principal e acessórios, não pode ultrapassar 15% (quinze por cento) da receita realizada no exercício financeiro anterior;
@@ -135,6 +147,10 @@ f) os limites de que tratem as alíneas “a”, “b” e “c” não se aplic
 Carta-Circular nº. 911 de 26.07.83 – At. MNI nº. 691
 
 TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
+
+CAPÍTULO: Operações Ativas e Passivas – 8
+
+SEÇÃO: Operações com Entidades Públicas - 8
 
 7 - Os estados, municípios e respectivas autarquias podem pleitear que os limites fixados nas alíneas “a”, “b” e “e” do item 5 sejam temporariamente elevados a fim de realizarem operações de crédito ou concederem garantias especificamente vinculadas a empreendimentos financeiramente viáveis e compatíveis com os objetivos e planos nacionais de desenvolvimento ou, ainda, em casos de excepcional necessidade e urgência, apresentada, em qualquer hipótese, cabal e minuciosa fundamentação técnica.
 
@@ -162,6 +178,10 @@ d) 1.1.50.21.00-8- Direitos por Cessão de Créditos (Setor Público).
 
 TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
 
+CAPÍTULO: Operações Ativas e Passivas – 8
+
+SEÇÃO: Operações com Entidades Públicas - 8
+
 15 - O descumprimento das normas constantes nos itens 11 e 12 é considerado falta grave, expondo a sociedade de crédito, financiamento e investimento às sanções previstas na legislação em vigor, sujeitando-a ainda:
 
 a) à aplicação em títulos federais no valor do excesso apurado, ficando tais títulos, custodiados no Banco Central, com cláusula de inegociabilidade, por período mínimo estabelecido de acordo com a seguinte esquematização:
@@ -175,6 +195,10 @@ III - 3a. ocorrência e seguintes - 360 (trezentos e sessenta) dias;
 Carta-Circular nº. 946 de 13.10.83 – At. MNI nº. 704
 
 TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
+
+CAPÍTULO: Operações Ativas e Passivas – 8
+
+SEÇÃO: Operações com Entidades Públicas - 8
 
 b) à multa, cobrada à mesma taxa em vigor para pena pecuniária devida pelos bancos comerciais por desenquadramentos compulsórios, incidente sobre o valor do excesso apurado, pelo prazo de 30 (trinta) dias, obedecidos os limites previstos no MMI 4-1-4.
 

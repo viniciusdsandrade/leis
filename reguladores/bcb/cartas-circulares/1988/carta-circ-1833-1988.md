@@ -64,6 +64,8 @@ TÍTULO: BANCOS DE INVESTIMENTO – 18
 
 CAPÍTULO: Administração – 3
 
+SEÇÃO:
+
 e) não catar incluído no Cadastro de Emitentes de Cheques sem Fundo; (Res. 1.021-IV-e)
 
 f) não ser falido, concordatário ou insolvente, recue ter pertencido à administração de firmas ou sociedades que se tenham subordinado aqueles regimes; (Res. 1.021-IV-e)
@@ -81,6 +83,8 @@ Carta-Circular n° 1611, de 24.04.87 – At. MNI n° 993.
 TÍTULO: BANCOS DE INVESTIMENTO – 18
 
 CAPÍTULO: Administração – 3
+
+SEÇÃO:
 
 6 - Os atos relativos à eleição à (inclusive renúncias, remanejamentos de cargas e afastamentos temporários) de membros de órgãos estatutários devem ser objeto de comunicação ao Banco Central, no prazo de 15 (quinze) dias de sua ocorrência, acompanhados dos formulários conforme documento n.1 deste capítulo. (Res. 18-XII; Res. 1.021-XII; Circ. 518-5)
 
@@ -110,6 +114,8 @@ TÍTULO: BANCOS DE INVESTIMENTO – 18
 
 CAPÍTULO: Administração – 3
 
+SEÇÃO:
+
 12 - Na eventualidade de cacos de pretendentes a administradores que não se enquadrem, perfeitamente, nas disposições dos itens 1, 2 e 3, embora possam apresentar condições de capacitação técnica compatíveis com o exercício das funções pretendidas, somente o Conselho Monetário Nacional podará decidir pela aprovação, ou não, de seus nomes. (Res. 1.021-1-XII)
 
 13 - A administração do banco deve dispor, obrigatoriamente, de setores especializados em: (Res. 18-V-a)
@@ -127,6 +133,8 @@ Carta-Circular n° 1833, de 14.09.88 – At. MNI n° 1.078.
 TÍTULO: BANCOS DE INVESTIMENTO – 18
 
 CAPÍTULO: Administração – 3
+
+SEÇÃO:
 
 14 - Os setores previstas no item anterior podeis ser mantidos diretamente pelo, banco, com pessoal próprio, ou mediante contrato com empresas ou consultores especializados. (Res. 18-V-b)
 
@@ -342,6 +350,8 @@ TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO - 19
 
 CAPÍTULO: Administração - 3
 
+SEÇÃO:
+
 1 - Somente podem exercer cargos administração na sociedade de crédito, financiamento e investimento pessoas naturais residentes no País, que preencham, cumulativamente, os seguintes requisitos: (Res. 1.021-I)
 
 a) sejam graduadas em curso superior, ou legalmente equiparado, realizado no País ou no exterior; (Res. 1.021-I-a)
@@ -368,6 +378,10 @@ d) não haver sofrido protestos de titulos e nem ter sido condenado em ação ju
 
 TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO - 19
 
+CAPÍTULO: Administração - 3
+
+SEÇÃO:
+
 e) não estar incluído no Cadastro de Emitentes de Cheques sem Fundo: (Res. 1.021-IV-e)
 
 f) não ser falido, concordatário ou insolvente, nem ter pertencido à administração de firmas ou sociedades que se tenham subordinado àqueles regimes; (Res. 1.021-IV-f)
@@ -385,6 +399,10 @@ h) não exercer cargo de direção em cooperativa de crédito ou cooperativa mis
 Carta-Circular n° 1.611 de 24.04.87 – At. MNI n° 993.
 
 TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO - 19
+
+CAPÍTULO: Administração - 3
+
+SEÇÃO:
 
 7 - O Banco Central, no prazo máximo de 60 (sessenta) dias, a que se refere o § 3o. do artigo 33 da Lei n. 4.595/64 – contado da data em que o processo estiver integralmente inastruído -, decidirá aceitar ou recusar os nomes dos eleitos. (Res. 1.021-IX; Res. 999-II)
 
@@ -415,6 +433,10 @@ b) nos casos de afastamentos, temporário ou definitivos, excetuados os decorren
 Carta-Circular n° 1.833 de 14.09.88 – At. MNI n° 1.078.
 
 TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO - 19
+
+CAPÍTULO: Administração - 3
+
+SEÇÃO:
 
 o Conselho Monetário Nacional poderá decidir pela aprovação, ou não, de seus nomes. (Res. 1.021-XII)
 
@@ -550,6 +572,10 @@ Carta-Circular n° 1.815 de 19.07.88 – At. MNI n° 1.073.
 
 TÍTULO: SOCIEDADES CORRETORAS - 20
 
+CAPÍTULO: Administração - 3
+
+SEÇÃO:
+
 1 - Somente podem exercer cargos de administração na sociedade corretora pessoas naturais, residentes no País, que preencham, cumulativamente, os seguintes requisitos: (Res. 922-Reg. Anexo-art. 29; Res. 1.021-I)
 
 a) sejam graduadas em curso superior, ou legalmente equiparado, realizado no País ou no exterior; (Res. 1.021-3-a)
@@ -576,6 +602,10 @@ d) não haver sofrido protestos de títulos e nem ter sido condenado es ação j
 
 TÍTULO: SOCIEDADES CORRETORAS - 20
 
+CAPÍTULO: Administração - 3
+
+SEÇÃO:
+
 e) não estar incluído no Cadastro de Emitentes de Cheques sem Fundo: (Res. 1.021-IV-e)
 
 f) não ser falido concordatário ou insolvente, nem ter pertencido à administração de firmas ou sociedades que se tenham subordinad, àqueles regimes; (Res. 1.021-IV-f)
@@ -593,6 +623,10 @@ seção de crédito. (Res. 1.021-IV-h)
 Carta-Circular n° 1.611 de 24.04.87 – At. MNI n° 993.
 
 TÍTULO: SOCIEDADES CORRETORAS - 20
+
+CAPÍTULO: Administração - 3
+
+SEÇÃO:
 
 6 - Os atos relativos à eleição ou nomeação (inclusive renúncias, remanejamentos de cargos e afastamentos temporários) de membros de órgãos estatutários devem ser objeto de comunicação ao Banco Central, no prazo de 15 (quinze) dias de sua ocorrência acompanhados dos formulários conforme documento n. 1 deste capítulo. (Res. 1.021-VII); Circ. 518-5)
 
@@ -620,6 +654,10 @@ b) nos casos de afastamentos, temporários ou definitivos, excetuados os decorre
 
 TÍTULO: SOCIEDADES CORRETORAS - 20
 
+CAPÍTULO: Administração - 3
+
+SEÇÃO:
+
 competente processo administrativo, determinar à sociedade o imediato afastamento do administrador ou sócio-gerente indiciado, até a conclusão do aludido processo administrativo. Não concluído o processo no prazo de 120 (cento e vinte) dias, o administrador ou sócio-gerente poderí ser reintegrado em suas funções. (Res. 1.021-X)
 
 12 - Na eventualidade de casos de pretendentes a administradores que não se enquadrem, perfeitamente, nas disposições dos itens 1, 2 e 3, embora possam apresentar condições de capacitação técnica compatíveis com o exercício das fuções pretendidas, somente o Conselho Monetário Nacional poderá decidir pela aprovação, ou não, de seus nomes. (Res. 1.021-XII)
@@ -644,11 +682,19 @@ Carta-Circular n° 1.833 de 14.09.88 – At. MNI n° 1.078.
 
 TÍTULO: SOCIEDADES CORRETORAS - 20
 
+CAPÍTULO: Administração - 3
+
+SEÇÃO:
+
 21 - Para fins de atualização de registros cadastrais deve ser formalmente indicado ao Banco Central/DECAD o nome do diretor responsável pela área contábil da sociedade, devendo a eventual substituição do referido responsável ser termpestivamente comunicada àquele Departamente.
 
 Carta-Circular n° 1.833 de 14.09.88 – At. MNI n° 1.078.
 
 TÍTULO: SOCIEDADES DISTRIBUIDORAS - 21
+
+CAPÍTULO: Administração - 3
+
+SEÇÃO:
 
 1 - Somente podem exercer cargos de administração na sociedade distribribuidora pessoas naturais, residentes no país, que preencham, cumulativamente, os seguintes requisitos: (Res. 1.021-I, Res. 1.120 – Reg. Anexo-art. 9o.)
 
@@ -676,6 +722,10 @@ d) não haver sofrido protestos de títulos e nem ter sido condenado em ação j
 
 TÍTULO: SOCIEDADES DISTRIBUIDORAS - 21
 
+CAPÍTULO: Administração - 3
+
+SEÇÃO:
+
 e) não estar incluido no Cadastro de Emitentes de Cheques sem Fundo: (Res. 1.021-IV-e)
 
 f) não ser falido, concordário ou insolvente, nem ter pertencido à administração de firmas ou sociedades que se tenhas subordinado àqueles regimes; (Res. 1.021-IV-f)
@@ -691,6 +741,10 @@ g) não exercer cargo de direção em corr.erattva de crédito ou cooperativa mi
 Carta-Circular n° 1.611, de 24.04.87 – At. MNI n° 993.
 
 TÍTULO: SOCIEDADES DISTRIBUIDORAS - 21
+
+CAPÍTULO: Administração - 3
+
+SEÇÃO:
 
 6 - Os atos relativos a eleição ou nomeação (inclusive renúncias, remanejamentos de cargos e afastamentos temporários) de membros de órgão estatutários devem ser objeto de comunicação ao Banco Central, no prazo de 15 (quinze) dias de sua ocorrência, acompanhados nos formulários conforme documento n. 1 deste capitulo. (Res. 1.021 - VII; Circ. 518-5)
 
@@ -720,6 +774,10 @@ Carta-Circular n° 1.833, de 14.09.88 – At. MNI n° 1.078.
 
 TÍTULO: SOCIEDADES DISTRIBUIDORAS - 21
 
+CAPÍTULO: Administração - 3
+
+SEÇÃO:
+
 11 - Cabe ao Banco Central, quando houver indícios de cometimento de infração incompatível com o exercício do cargo para o qual foi eleito ou nomeado, ao instaurar o competente processo administrativo, determinar à sociedade o imediato afastamento do administrador ou sócio-gerente indiciado, até a conclusão do aludido processo administrativo. Não concluído o processo no prazo de 120 (cento e vinte) dias, o administrador ou sócio-gerente poderá ser reintegrado em suas funções. (Res. 1.021-X)
 
 12 - Na eventualidade de casos de pretendentes a administradores que não se enquadrem, perfeitamente, nas disposições dos itens 1, 2 e 3, embora possam apresentar condições de capacitação técnica compatíveis cose o exercício nas funções pretendidas, somente o Conselho Monetário Nacional poderá decidir pela aprovação, ou não, da seus nomes. (Res. 1.021-XII)
@@ -741,6 +799,10 @@ TÍTULO: SOCIEDADES DISTRIBUIDORAS - 21
 Carta-Circular n° 1.833, de 14.09.88 – At. MNI n° 1.078.
 
 TÍTULO: SOCIEDADES DE ARRENDAMENTO MERCANTIL - 24
+
+CAPÍTULO: Administração - 3
+
+SEÇÃO:
 
 1 – Somente podem exercer cargos de administração na sociedade do arrendamento mercantil pessoas naturais, residentes no País, que preencham, cumulativamente, os seguintes requisitos: (Res. 1.021-I)
 
@@ -768,6 +830,10 @@ d) não haver sofrido protestos de títulos e nem ter udo condenado em ação ju
 
 TÍTULO: SOCIEDADES DE ARRENDAMENTO MERCANTIL - 24
 
+CAPÍTULO: Administração - 3
+
+SEÇÃO:
+
 e) nao estar incluído no Cadastro de Emitentes de Cheques sem Fundo; (Res. 1.021-IV-e)
 
 f) não ser falido, concordatário ou insolvente, nem ter pertencido a administração de firmas ou sociedades que se tenham subordinado àqueles regimes; (Res. 1.021-IV-f)
@@ -783,6 +849,10 @@ h) não exercer cargo de elireçlo es cooperativa de crédito ou cooperativa mis
 Carta-Circular n° 1.611, de 24.04.87 – At. MNI n° 993.
 
 TÍTULO: SOCIEDADES DE ARRENDAMENTO MERCANTIL - 24
+
+CAPÍTULO: Administração - 3
+
+SEÇÃO:
 
 7 - O Banco Central, no prazo máximo de 60 (sessenta) dias, a que se refere o § 3o. do artigo 33 da Lei n. 4.515/64 - contado da data em que o processo estiver integralmente instruído - , decidirá aceitar ou recusar os nomes dos eleitos. (Res. 1.021-IX, Res. 999-II)
 
@@ -812,6 +882,10 @@ b) nos casos de afastamentos, temporários ou definitivos, excetuados os decorre
 
 TÍTULO: SOCIEDADES DE ARRENDAMENTO MERCANTIL - 24
 
+CAPÍTULO: Administração - 3
+
+SEÇÃO:
+
 13 - Os membros dos órgãos estatutários da sociedade dcvam atualizar, anualmente, até 30 de abril, junto ao Banco Cantral/DECAD, os campos 50 a 65 do formulário cadastral, de que trata o documento n. 3 do capítulo 24-8, podendo a obrigatoriedade ser satisfeita com a remessa de cópia da última declaração de bens fornecida à Secretaria da Receita Federal, anexa à Declaração de Renda. (Circ. 556-2 e 3)
 
 14 - Os anúncios ou editais eia convocação das assenabléias gerais da sociedade devem conter, obrigatoriamente, além das informações exigidas por lei, os nomes dos administradores, conselheiros fiscais, liquidantes ou acionistas que fizeram a convocação. (Circ. 625)
@@ -827,6 +901,10 @@ TÍTULO: SOCIEDADES DE ARRENDAMENTO MERCANTIL - 24
 Carta-Circular n° 1.833, de 14.09.88 – At. MNI n° 1.078.
 
 TÍTULO: SOCIEDADES DE CRÉDITO IMOBILIÁRIO - 27
+
+CAPÍTULO: Administração - 3
+
+SEÇÃO:
 
 1 - Somente podem exercer cargos de administração na sociedade de crédito imobiliário pessoas naturais, residentes no País, que preencham, cumulativamente, os seguintes requisitos: (Res. 20-V Res. 1.021-1)
 
@@ -854,6 +932,10 @@ d) não haver sofrido protestos de títulos e nem ter sido condenado eis acão j
 
 TÍTULO: SOCIEDADES DE CRÉDITO IMOBILIÁRIO - 27
 
+CAPÍTULO: Administração - 3
+
+SEÇÃO:
+
 e) nao estar incluido no Cadastro de Emitentes de Cheques sem Fundo; (Res. 1.021-IV-e)
 
 f) não ser falido, concordatário ou insolvente, nem ter pertencido à administraçao de firmas ou sociedades que se tenham iubordinado aqueles regimes, (Res. 1.021-IV-f)
@@ -869,6 +951,10 @@ h) não exercer cargo de direção em cooperativa de crédito ou cooperativa mis
 Carta-Circular n° 1.611, de 24.04.87 – At. MNI n° 993.
 
 TÍTULO: SOCIEDADES DE CRÉDITO IMOBILIÁRIO - 27
+
+CAPÍTULO: Administração - 3
+
+SEÇÃO:
 
 6 - Os atos relativos à eleição (inclusive renúncias, remanejamentos de cargos e afastamentos temporários) de membros de orgãos estatutários de tem sor objeto de comunicação ao Banco Central, no prazo de 15 (quinze) dias de sua ocorrência, acompanhados dos formulários conforme documento n. 1 deste capítulo. (Res. 20-V-a; Res. 1021-VII; Circ. 518-5)
 
@@ -899,6 +985,10 @@ b) nos casos de afastamentos, temporários ou definitivos, excetuados os decorre
 Carta-Circular n° 1.833, de 14.09.88 – At. MNI n° 1.078.
 
 TÍTULO: SOCIEDADES DE CRÉDITO IMOBILIÁRIO - 27
+
+CAPÍTULO: Administração - 3
+
+SEÇÃO:
 
 12 - Na eventualidade de casos de pretendentes a administradores que nao se enquadrem, perfeitamente, nas disposições dos itens 1, 2 e 3, embora possas apresentar condições de capacitação técnica compatíveis com o exercício das funções pretendidas, somente o Conselho Monetário Nacional podera decidir pela aprovaçao, ou não, do seus nomes. (Res. 1.021-XII)
 

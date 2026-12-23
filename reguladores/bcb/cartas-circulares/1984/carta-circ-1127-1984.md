@@ -58,7 +58,7 @@ d) mais de 720 dias: 3,5%.
 
 5 - A rescisão de contratos de depósitos a prazo fixo, admitida em caráter de excepcionalidade e por iniciativa do depositante, através da apresentação de motivos prementes e irrecusáveis, é decidida pela caixa econômica depositária.
 
-6 - Nos casos de concordância da caixa econômica As rescisões nos termos do item anterior, não pode ser abonada qualquer remuneração, nem corrigido o valor do depósito, desde a data do contrato, cabendo-lhe abater do principal a devolver quaisquer parcelas
+6 - Nos casos de concordância da caixa econômica As rescisões nos termos do item anterior, não pode ser abonada qualquer remuneração, nem corrigido o valor do depósito, desde a data do contrato, cabendo-lhe abater do principal a devolver quaisquer parcelas eventualmente pagas àquele título.
 
 7 - A documentação referente à rescisão de contratos de que trata o item 5 será mantida, pela caixa econômica depositária, à disposição do Banco Central, para eventual
 
@@ -86,6 +86,6 @@ b) de 12 meses ou mais: 8% a.a. (oito por cento ao ano).
 
 7 - A rescisão de contratos de depósitos a prazo fixo, admitida em caráter de excepcionalidade e por iniciativa do depositante, através da apresentação de motivos prementes e irrecusáveis, é decidida pela cooperativa de crédito depositária.
 
-8 - Nos casos de concordância da cooperativa de crédito às rescisões nos termos do item anterior, não pode ser abonada qualquer remuneração, nem corrigido o valor do depósito, desde a data do contrato, cabendo-lhe abater do principal a devolver quaisquer parcelas
+8 - Nos casos de concordância da cooperativa de crédito às rescisões nos termos do item anterior, não pode ser abonada qualquer remuneração, nem corrigido o valor do depósito, desde a data do contrato, cabendo-lhe abater do principal a devolver quaisquer parcelas eventualmente pagas àquele título.
 
 9 - à documentação referente à rescisão de contratos de que trata o item 7 será mar.tida, pela cooperativa de crédito depositária, à disposição do Banco Central, para eventual

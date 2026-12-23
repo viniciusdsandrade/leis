@@ -63,6 +63,8 @@ Carta-Circular nº 687, de 09.12.81 – At. MNI nº 581
 
 TITULO: CRÉDITO INDUSTRIAL E PROGRAMAS ESPECIAIS – 28
 
+CAPÍTULO: Programa Nacional do Álcool – Operações Industriais – 5
+
 SEÇÃO: Fiscalização - 16
 
 1 - As atividades dos mutuários, a aplicação dos recursos provenientes dos empréstimos concedidos na execução dos projetos e o progresso destes deverão ser objeto de fiscalização por parte do agente financeiro. 2 - A fiscalização será realizada:

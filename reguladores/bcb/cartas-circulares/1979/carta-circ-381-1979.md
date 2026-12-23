@@ -50,13 +50,9 @@ ENCARGOS FINANCEIROS PROGRAMA/REGIÃO CORR. MONET. JUROS TOTAL 1. PROCAL (Indust
 
 II – BASES DE ADIANTAMENTO (%)
 
-PROGRAMA INVEST. FIXOS FINANCIÁVEIS 1. PROCAL (Industrial) – Instalações Industriais – Valor dos Projetos:
+PROGRAMA INVEST. FIXOS FINANCIÁVEIS 1. PROCAL (Industrial) – Instalações Industriais – Valor dos Projetos: – até 5.000 MVR 90 – entre 5.001 e 10.000 MVR 80 – acima de 10.000 MVR 75 – Estocagem 80(4)
 
-– entre 5.001 e 10.000 MVR 80 – acima de 10.000 MVR 75 – Estocagem 80(4)
-
-2. PRONAZÉM (Industrial) – Valor dos Projetos
-
-– acima de 5.000 MVR 80 3. FUNAGRI/OUTROS 80 4. PAGRI (BACEN/BIRD) 80
+2. PRONAZÉM (Industrial) – Valor dos Projetos – até 5.000 MVR 90 – acima de 5.000 MVR 80 3. FUNAGRI/OUTROS 80 4. PAGRI (BACEN/BIRD) 80
 
 OBSERVAÇÕES:
 

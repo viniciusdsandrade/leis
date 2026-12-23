@@ -40,9 +40,17 @@ b) apropriação de juros e da correção monetária postecipada ou variação c
 
 TÍTULO: BANCO DE INVESTIMENTO – 18
 
+CAPÍTULO: Operações Ativas e Passivas – 8
+
+SEÇÃO: Operações com Entidades Públicas – 8
+
 23 – A suspensão das penalidades citadas no item 21 somente ocorrerá quando os percentuais de crescimento das aplicações da instituição apenada estiverem dentro dos limites acumulados, mesmo que não tenha havido novas operações e/ou renovações não autorizadas no mês considerado.
 
 TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
+
+CAPÍTULO: Operações Ativas e Passivas – 8
+
+SEÇÃO: Operações com Entidades Públicas – 8
 
 1 – A sociedade de crédito, financiamento e investimento somente é admitida a realização, com as entidades públicas, das seguintes modalidades de operação; (\*)
 
@@ -68,6 +76,10 @@ Carta-Circular nº 911, de 26.07.83 – At. MNI nº 691
 
 TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
 
+CAPÍTULO: Operações Ativas e Passivas – 8
+
+SEÇÃO: Operações com Entidades Públicas – 8
+
 c) o dispêndio anual com a respectiva liquidação, compreendendo principal e acessórios, não pode ultrapassar 15% (quinze por cento) da receita realizada no exercício financeiro anterior;
 
 d) na apuração dos limites fixados nas alíneas “a”, “b” e “c” deve ser deduzido da receita o valor correspondente às operações de crédito;
@@ -80,6 +92,10 @@ Carta-Circular nº 911, de 26.07.83 – At. MNI nº 691
 
 TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
 
+CAPÍTULO: Operações Ativas e Passivas – 8
+
+SEÇÃO: Operações com Entidades Públicas – 8
+
 7 – Os estados, municípios e respectivas autarquias podem pleitear que os limites fixados nas alíneas “a”, “b” e “c” do item 5 sejam temporariamente elevados a fim de realizarem operações de crédito ou concederem garantias especificamente vinculadas a empreendimentos financeiramente viáveis e compatíveis com os objetivos e planos nacionais de desenvolvimento ou, ainda, em casos de excepcional necessidade e urgência, apresentada, em qualquer hipótese, cabal e minuciosa fundamentação técnica. 8 – A fundamentação técnica prevista no item anterior deve ser encaminhada ao Banco Central/Departamento de Operações com Títulos e Valores Mobiliários para apresentação ao Conselho Monetário Nacional, com antecedência mínima de 60 (sessenta) dias da data prevista para a contratação pretendida em caráter excepcional, a fim de que seja submetida à deliberação do Senado Federal. 9 – Devem ser submetidos ao pronunciamento prévio da Secretaria de Planejamento da Presidência da República os pleitos relativos às operações de crédito enquadradas no item 7, observado o disposto no item anterior. 10 – O descumprimento das normas consubstanciadas nos itens 2, 3, 4 e 9, bem como na alínea “a” do item 19–7–1–18, sujeita a sociedade de crédito, financiamento e investimento às sanções previstas na legislação em vigor e, em especial, à suspensão temporária dos repasses e refinanciamentos do Banco Central, até que seja sanada a irregularidade. 11 – O Banco Central, periodicamente, deve fixar para as sociedades de Crédito, financiamento e investimento tetos para expansão de operações com o setor público, contabilizadas nas contas relacionadas no documento n. 2 deste capítulo. 12 – O crescimento acumulado do saldo das operações da sociedade de crédito, financiamento e investimento, classificáveis nas contas de que trata o item anterior, até o final do mês de fevereiro, fica limitado a 89% (oitenta e nove por cento) dos saldos apurados em 31.05.83. (\*) 13 – A sociedade de crédito, financiamento e investimento deve instituir, a nível de controle interno, subtítulos para uso obrigatório, para o registro das operações de que trata o item 11, quando o COFIN não possibilitar sua identificação por meio das rubricas ora em uso. 14 – A Sociedade de crédito, financiamento e investimento deve encaminhar ao Banco Central/Departamento de Fiscalização do Mercado de Capitais, até o dia 10 (dez) de cada mês, as informações contidas na documento n. 2 deste capítulo, que deve ser subscrito pelo Diretor responsável, contendo os saldos do último dia útil do mês anterior. 15 – O descumprimento das normas constantes nos itens 11 e 12 é considerado falta grave, expondo a sociedade de crédito, financiamento e investimento às sanções previstas na 1egislação em vigor, sujeitando-a ainda:
 
 a) à aplicação em títulos federais no valor do excesso apurado, ficando tais títulos, custodiados no Banco Central, com cláusula de inegociabilidade, por período mínimo estabelecido de acordo com a seguinte esquematização:
@@ -89,6 +105,10 @@ I – 1ª. ocorrência – 90 (noventa) dias;
 II – 2ª. ocorrência – 180 (cento e oitenta) dias;
 
 TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
+
+CAPÍTULO: Operações Ativas e Passivas – 8
+
+SEÇÃO: Operações com Entidades Públicas – 8
 
 III – 3ª. ocorrência e seguintes – 360 (trezentos e sessenta) dias;
 

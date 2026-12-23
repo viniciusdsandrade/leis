@@ -184,6 +184,8 @@ TITULO: BANCOS DE INVESTIMENTO – 18
 
 CAPÍTULO: Normas Operacionais – 7
 
+SEÇÃO: Disposições Gerais - 1
+
 III - custódia e recebimento de rendimentos de títulos e valores mobiliários; (Res. 18-XVI-d)
 
 IV - operações compromissadas; (Res. 1.088)
@@ -207,6 +209,8 @@ a) estão excluídos daquela proibição os títulos referentes à aquisição d
 TITULO: BANCOS DE INVESTIMENTO – 18
 
 CAPÍTULO: Normas Operacionais – 7
+
+SEÇÃO: Disposições Gerais - 1
 
 b) a sua inobservância sujeita o banco a: (Res. 1.469-XI e XII-a, b,c)
 
@@ -242,6 +246,8 @@ TITULO: BANCOS DE INVESTIMENTO – 18
 
 CAPÍTULO: Normas Operacionais – 7
 
+SEÇÃO: Disposições Gerais - 1
+
 f) praticar operações de compra e venda no mercado físico de ouro, por conta própria ou de terceiros, observado o disposto no MNI 4-17-3. (Res. 1.428; Circ. 1.305) (\*)
 
 6 - O banco deve comunicar, de imediato, ao Banco Central/Departamento de Cadastro e Informações (DECAD), qualquer alteração: (Circ. 948)
@@ -263,6 +269,8 @@ III - de empresa prestadora de serviços integrante ou não do conglomerado a qu
 TITULO: BANCOS DE INVESTIMENTO – 18
 
 CAPÍTULO: Normas Operacionais – 7
+
+SEÇÃO: Disposições Gerais - 1
 
 a) o prazo para o reajustamento das taxas não pode ser inferior a 60 (sessenta) dias; (Res. 1.143-IV-a; Circ. 1.047-2)
 
@@ -378,6 +386,8 @@ TITULO: SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19.
 
 CAPÍTULO: Normas Operacionais - 7
 
+SEÇÃO: Disposições Gerais - 1
+
 1 - Para efeito deste título, as operações da sociedade de crédito, financiamento e investimento são grupadas da seguinte forma:
 
 a) passivas - assim entendidas aquelas que representam exigibilidade para a sociedade, propiciando-lhe recursos para atender is suas diversas funções: (Res. 469)
@@ -412,6 +422,8 @@ TITULO: SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19.
 
 CAPÍTULO: Normas Operacionais - 7
 
+SEÇÃO: Disposições Gerais - 1
+
 Municípios e suas respectivas entidades autárquicas, correspondentes a compromissos assumidos para com fornecedores, prestadores de serviços ou empreiteiras de obras. (Res. 346-VII)
 
 7 - Com relação ao disposto na alínea “b” do item anterior, deve ser observado: (Res. 346-VIII, Res. 1.469-XI e XII)
@@ -429,6 +441,8 @@ III - recolhimento em moeda ao Banco Central em valor equivalente a 25% (vinte e
 TITULO: SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19.
 
 CAPÍTULO: Normas Operacionais - 7
+
+SEÇÃO: Disposições Gerais - 1
 
 8 - A sociedade pode receber pedidos de financiamento encaminhados por sociedades prestadoras de serviços, observado o disposto nos itens 9 a 12. (Res. 562-1V)
 
@@ -466,6 +480,8 @@ TITULO: SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19.
 
 CAPÍTULO: Normas Operacionais - 7
 
+SEÇÃO: Disposições Gerais - 1
+
 com a sociedade deve observar as condições estipuladas no item 9 e, no que couber, o disposto no item anterior. (Res. 562-VIII)
 
 12 - A sociedade somente pode aceitar a representação dos mutuários, através de procuração outorgada a sociedades prestadoras de serviços, se o próprio instrumento de procuração mencionar, expressamente, os valores e prazos das respectivas prestações e a taxa efetiva do financiamento. (Res. 562-V)
@@ -485,6 +501,8 @@ d) adquirir ou receber em caução cédulas hipotecárias, desde que emitidas de
 TITULO: SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19.
 
 CAPÍTULO: Normas Operacionais - 7
+
+SEÇÃO: Disposições Gerais - 1
 
 e) realizar operações com títulos de renda fixa, observadas as disposições contidas no MNI 4-13; (Circ. 859-2; Circ. 897-1; Circ. 915)
 
@@ -518,6 +536,8 @@ TITULO: SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19.
 
 CAPÍTULO: Normas Operacionais - 7
 
+SEÇÃO: Disposições Gerais - 1
+
 20 - O controle das responsabilidades por aceites cambiais da sociedade, em confronto com os financiamentos concedidos, é feito pelos seus valores brutos. (Circ. 947-1-c)
 
 21 - Podem ser considerados no somatório dos financiamentos, para efeito do controle mencionado no item anterior, os recursos oriundos de cessão de créditos que estiverem aplicados em títulos da dívida pública federal, na forma prevista na alínea “f” do item 14, bem como os créditos adquiridos de outras sociedades de crédito, financiamento e investimento, provenientes de operações de financiamento realizadas pela cedente, com base em contratos de aceites cambiais. (Circ. 947-1-d)
@@ -532,6 +552,8 @@ TITULO: SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19.
 
 CAPÍTULO: Normas Operacionais - 7
 
+SEÇÃO: Disposições Gerais - 1
+
 23 - É vedado à sociedade estabelecer quaisquer custos adicionais, quando do reajustamento das taxas de que trata o item anterior, excetuados os contratualmente previstos, os quais devem ser aplicados uniformemente a todos os períodos de juros. (Circ. 1.047-4)
 
 24 - A movimentação de recursos entre o Banco Central e a sociedade que mão possui conta “Reservas Bancárias” deve ser efetuada, necessariamente, por intermédio da conta “Reservas Bancárias” de um banco comercial, mediante convênio entre as partes e submetido àquele Órgão. (Circ. 1.197-1)
@@ -541,6 +563,8 @@ CAPÍTULO: Normas Operacionais - 7
 TITULO: SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19.
 
 CAPÍTULO: Normas Operacionais - 7
+
+SEÇÃO: Disposições Gerais - 1
 
 1 - O financiamento para aquisição de bens deve ter por garantia principal a alienação fiduciária do bem objeto da transação. (Res. 45-IV; Res. 1.092-I)
 
@@ -574,6 +598,8 @@ TITULO: SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19.
 
 CAPÍTULO: Normas Operacionais - 7
 
+SEÇÃO: Disposições Gerais - 1
+
 mercado é destinado especificamente ao financiamento de clientes, para aquisição à vista de bens ou serviços; (Res. 45-V-a; Res. 1.092).
 
 b) contrato de financiamento ao cliente, do qual conste instrumento formal de adesão ao convênio mencionado na alínea anterior; (Res. 45-V-b; Res. 1.092).
@@ -589,6 +615,8 @@ e) o produto da cobrança dos títulos ou das amortizações dos contratos de ab
 TITULO: SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19.
 
 CAPÍTULO: Normas Operacionais - 7
+
+SEÇÃO: Disposições Gerais - 1
 
 1 - A sociedade de crédito, financiamento e investimento só pode realizar ou renovar operações de empréstimos ou financiamentos com as empresas estatais de que trata o artigo 20. do Decreto n. 84.128, de 29.10.79, e com os Territórios Federais, após expressa autorização da Secretaria de Planejamento da Presidência da República (SEPLAN), mediante pedido encaminhado àquela Secretaria de Estado pelos órgãos e entidades interessados, por intermédio do respectivo Ministério ou equivalente órgão integrante da Presidência da República. (Nas. 818-1)
 
@@ -618,6 +646,8 @@ TITULO: SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19.
 
 CAPÍTULO: Normas Operacionais - 7
 
+SEÇÃO: Disposições Gerais - 1
+
 c) o valor do empréstimo acrescido do valor total das operações da espécie e contratadas pelo mesmo mutuário junto a sociedade, não pode exceder 25% (vinte e cinco por cento) da receita a realizar no exercício, deduzido desta o valor consignado na Lei Orçamentária para operações de crédito; (Res. 346-I-c; Res. 1.366-I)
 
 d) o dispêndio mensal com a liquidação total ou parcial das operações de antecipação da receita, compreendendo principal e acessórios, não pode ser superior a 5% (cinco por cento) da receita apurada na forma da alínea anterior; (Res. 346-I-d)
@@ -633,6 +663,8 @@ b) o crescimento real anual da divida não pode ultrapassar 20% (vinte por cento
 TITULO: SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19.
 
 CAPÍTULO: Normas Operacionais - 7
+
+SEÇÃO: Disposições Gerais - 1
 
 c) o dispêndio anual com a respectiva liquidação, compreendendo principal e acessórios, não pode ultrapassar 15% (quinze por cento) da receita realizada no exercício financeiro anterior; (Res. 346-II-c; Res. 397-1V)
 
@@ -660,6 +692,8 @@ TITULO: SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19.
 
 CAPÍTULO: Normas Operacionais - 7
 
+SEÇÃO: Disposições Gerais - 1
+
 contrato de crédito firmado, acompanhada de documentação hábil à comprovação de que a operação se enquadra nos limites e condições fixados nos itens 5 e 6. (Res. 346-V)
 
 12 - Devem ser submetidos ao pronunciamento prévio da SEPLAN os pleitos relativos às operações de crédito enquadradas nos itens 6, alínea “f”, e 9, observado o disposto nos itens 7, 8 e 10. (Res. 818-VI e VI-a)
@@ -675,6 +709,8 @@ I - nos itens 1 a 4 e 13, bem como na alínea “a” do item 19-7-1-6, sujeita 
 TITULO: SOCIEDADE CORRETORAS - 20
 
 CAPÍTULO: Normas Operacionais - 5
+
+SEÇÃO: Disposições Gerais - 1
 
 1 - A sociedade corretora deve adotar o procedimento de comprovação de ocorrência de homonímia, a que se refere o Decreto n. 85.708, de 10.02.81, na realização de suas operações. (Circ. 627)
 
@@ -714,6 +750,8 @@ TITULO: SOCIEDADE CORRETORAS - 20
 
 CAPÍTULO: Normas Operacionais - 5
 
+SEÇÃO: Disposições Gerais - 1
+
 IV - carteiras de títulos e valores mobiliários de sociedades de investimento - capital estrangeiro e de investidores estrangeiros; (Res. 1.289)
 
 e) praticar operações de compra e venda no mercado físico de ouro, por conta própria ou de terceiros, observado o disposto no MNI 4-17-3. (Res. 1.428; Circ. 1.305)
@@ -741,6 +779,8 @@ III - de empresa prestadora de serviços integrante ou não do conglomerado a qu
 TITULO: SOCIEDADE DISTRIBUIDORAS - 21
 
 CAPÍTULO: Normas Operacionais - 5
+
+SEÇÃO: Disposições Gerais - 1
 
 1 - É vedado à sociedade distribuidora: (Res. 1.120-Reg. Anexo-art. 12; Res. 818- VII; Res. 922-Reg. Anexo-art. 59)
 
@@ -778,6 +818,8 @@ TITULO: SOCIEDADE DISTRIBUIDORAS - 21
 
 CAPÍTULO: Normas Operacionais - 5
 
+SEÇÃO: Disposições Gerais - 1
+
 a) observado o disposto no MNI 4-7, credenciar agentes autônomos de investimento; (Res. 238-I)
 
 b) realizar e intermediar operações compromissadas de acordo com as normas contidas no MNI 4-8; (Res. 1.088)
@@ -801,6 +843,8 @@ Carta-Circular n° 1.469, de 17.06.87 – At. MNI n° 1.011.
 TITULO: SOCIEDADE DISTRIBUIDORAS - 21
 
 CAPÍTULO: Normas Operacionais - 5
+
+SEÇÃO: Disposições Gerais - 1
 
 f) praticar operações de compra e venda no mercado físico de ouro, por conta própria ou de terceiros, observado o disposto no UNI 4-17-3. (Nas. 1.120 - Reg. Anexo-art. 2o.- XIII, Res. 1.428; Circ. 1.305) (\*)
 
@@ -852,6 +896,8 @@ TITULO: SOCIEDADE DE CRÉDITO, FINANCEIRO E INVESTIMENTO - 19
 
 CAPÍTULO: Normas Operacionais - 7
 
+SEÇÃO: Disposições Gerais - 1
+
 8 – A sociedade pode receber pedidos de financiamento encaminhados por sociedade prestadores de serviços, observado o disposto nos itens 9 a 12. (Res. 62-IV)
 
 9 – O relacionamento entre a sociedade e as prestadoras de serviços, para os fins de que trata o item anterior, restringe-se às seguintes operações: (Res. 562-VI)
@@ -887,6 +933,8 @@ IV – prestar aval ou qualquer outro tipo de garantia nas operações de que tr
 TITULO: SOCIEDADE DE CRÉDITO, FINANCEIRO E INVESTIMENTO - 19
 
 CAPÍTULO: Normas Operacionais - 7
+
+SEÇÃO: Disposições Gerais - 1
 
 com a sociedade deve observar as condições estipuladas no item 9 e, no que couber, o disposto no item anterior. (Res. 562-VIII)
 

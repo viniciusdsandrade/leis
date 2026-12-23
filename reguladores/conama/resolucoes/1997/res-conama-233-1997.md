@@ -34,15 +34,11 @@ Processo no: 02106,000219/92-57 Autuado: C.B.F. Indústria de Gusa Ltda. Infraç
 
 Processo no: 0296.000086/93-64 Autuado: C.B.F. Indústria de Gusa S/A. Infração: Transporte e desmatamento de madeira da Mata Atlântica e fabricação de carvão vegetal, sem autorização do IBAMA e sem cobertura da A.T.P.F. Decisão: Improvimento do recurso e manutenção da multa.
 
-Processo no: 02926.000072/93-50
+Processo no: 02926.000072/93-50 Autuado: C.B.F. Indústria de Gusa S/A Infração: Fabricação e transporte de 45m3 de carvão begetal sem prévia autorização do IBAMA e sem cobertura da A.T.P.F. Decisão: Improvimento do recurso e manutenção da multa.
 
-Infração: Fabricação e transporte de 45m3 de carvão begetal sem prévia autorização do IBAMA e sem cobertura da A.T.P.F.
+Processo no: 0296.000073/93-12 Autuado: C.B.F. Indústria de gusa S/A Infração: Desmatamento e transporte de 45m3 de carvão vegetal nativo sem cobertura da A.T.P.F. Decisão: Improvimento do recurso e manutenção da multa.
 
-Processo no: 0296.000073/93-12 Autuado: C.B.F. Indústria de gusa S/A Infração: Desmatamento e transporte de 45m3 de carvão vegetal nativo sem cobertura da A.T.P.F.
-
-Processo no: 02009.400280/94-33
-
-Infração: Desmatamento e transporte de 45m3 de carvão vegetal nativo sem cobertura da A.T.P.F. Decisão: Desprovimento do recurso e manutenção da multa. Processo no: 50007.000209/94-81 Autuado: Siderúrgica Itaferro Ltda. Infração: Transporte de 60m3 de carvão vegetal nativo sem cobertura da A.T.P.F. Decisão: Desprovimento do recurso e manutenção da multa.
+Processo no: 02009.400280/94-33 Autuado: C.B.F. Indústria de Gusa S/A Infração: Desmatamento e transporte de 45m3 de carvão vegetal nativo sem cobertura da A.T.P.F. Decisão: Desprovimento do recurso e manutenção da multa. Processo no: 50007.000209/94-81 Autuado: Siderúrgica Itaferro Ltda. Infração: Transporte de 60m3 de carvão vegetal nativo sem cobertura da A.T.P.F. Decisão: Desprovimento do recurso e manutenção da multa.
 
 Processo no: 02010.002387/93-63 Autuado: Siderúrgica Itaferro Ltda. Infração: Transporte de 1.650m3 de carvão vegetal sem cobertura da A.T.P.F. Decisão: Desprovimento do recurso e manutenção da multa.
 
@@ -54,13 +50,13 @@ Processo no: 50007.000255/94-96 Autuado: Siderúrgica Itaferro Ltda. Infração:
 
 Processo no: 02010.001901/93-80 Autuado: Siderúrgica Centro Oeste Ltda. Infração: Transporte de 60m3 de carvão vegetal sem o documento de regime especial expedido ou A.T.P.F. Decisão: Desprovimento do recurso e manutenção de multa.
 
-Processo no: 02010.000151/94-37 Autuado: Siderúrgica Centro Oeste Ltda. Infração: Desmatamento e transporte de 60m3 de carvão vegetal sem cobertura de A.T.P.F.
+Processo no: 02010.000151/94-37 Autuado: Siderúrgica Centro Oeste Ltda. Infração: Desmatamento e transporte de 60m3 de carvão vegetal sem cobertura de A.T.P.F. Decisão: Desprovimento do recurso e manutenção da multa.
 
-Processo no: 50007.000161/94-56 Autuado: Siderúrgica Itaferro Ltda. Infração: Transporte de 60m3 de carvão vegetal nativo sem cobertura da A.T.P.F.
+Processo no: 50007.000161/94-56 Autuado: Siderúrgica Itaferro Ltda. Infração: Transporte de 60m3 de carvão vegetal nativo sem cobertura da A.T.P.F. Decisão: Desprovimento do recurso e manutenção da multa.
 
-Processo no: 02010.002653/93-85 Autuado: Siderúrgica Centro Oeste Ltda. Infração: Transporte de 50m3 de carvão vegetal sem cobertura da A.T.P.F.
+Processo no: 02010.002653/93-85 Autuado: Siderúrgica Centro Oeste Ltda. Infração: Transporte de 50m3 de carvão vegetal sem cobertura da A.T.P.F. Decisão: Desprovimento do recurso e manutenção da multa.
 
-Processo no: 02010.001903/93-13 Autuado: Siderúrgica Centro Oeste Ltda. Infração: Transporte de 60m3 de carvão vegetal sem cobertura da A.T.P.F.
+Processo no: 02010.001903/93-13 Autuado: Siderúrgica Centro Oeste Ltda. Infração: Transporte de 60m3 de carvão vegetal sem cobertura da A.T.P.F. Decisão: Desprovimento do recurso e manutenção da multa.
 
 Processo no: 02010.002699/93-86 Autuado: Siderúrgica Centro Oeste Ltda. Infração: Transporte de 60m3 de carvão vegetal sem a cobertura da A.T.P.F. Decisão: Desprovimento do recurso e manutenção da multa.
 

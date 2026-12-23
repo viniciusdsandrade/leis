@@ -32,6 +32,8 @@ Geraldo Martins Teixeira CHEFE
 
 Este texto não substitui o publicado no DOU e no Sisbacen.
 
+Documentos
+
 1 - Municípios Integrantes
 
 2 - Perfuração e Instalação de Poços
@@ -67,6 +69,8 @@ Este texto não substitui o publicado no DOU e no Sisbacen.
 5 - Agentes Financeiros
 
 6 - Disposições Finais
+
+Documentos
 
 1 - POLAMAZÔNIA - Relação de Pólos e Municípios
 
@@ -126,6 +130,8 @@ Documentos
 
 3 - Financiamentos
 
+Documentos
+
 1 - PROINVEST — Taxas de Juros e de Correção Monetária
 
 2 - PROINVEST — Operação Refinanciada
@@ -159,6 +165,8 @@ Documentos
 6 - Disposições Especiais
 
 Carta-Circular nº. 800, de 19.07.83.
+
+Documentos
 
 1 - Área de Atuação do Crédito Rural — Relação dos Municípios
 
@@ -243,6 +251,8 @@ Documentos
 6 - Programa de Melhoria da Infra-estrutura Regional
 
 7 - Assistência Técnica
+
+Documentos
 
 1 - Programa de Plantio de Cafezais no Nordeste
 

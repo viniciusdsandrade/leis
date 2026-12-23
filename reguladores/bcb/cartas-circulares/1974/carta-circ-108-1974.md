@@ -58,11 +58,11 @@ a – modelo de Solicitação de Custódia (Cod. 01)
 
 b – novo modelo para Circ. 180.
 
-Inutilizar os espaços não preenchidos xx xx xx x xxx xxx xx
+Inutilizar os espaços não preenchidos xx xx xx x xxx xxx xx Baixa deste quadro DATA VENCTO. VALOR FACE
 
-deste quadro
+Entrada 31 01 74 1 000 000 00
 
-31 01 74 1 000 000 00
+DATA VENCTO. VALOR FACE
 
 2 – BAIXA DE CUSTÓDIA de LTNs de posição constituída na forma da Circular 180:
 
@@ -74,7 +74,7 @@ Inutilizar os espaços não preenchidos Baixa deste quadro. 31 01 74 1 000 000 0
 
 xx xx xx x xxx xxx xx
 
-Entrada
+Entrada DATA VENCTO. VALOR FACE
 
 3 – Compra no Mercado de LTNs, para constituir posição conforme previsto na Circular 180:
 
@@ -82,11 +82,11 @@ a – modelo de Transferência de Custódia (Cod. 03)
 
 b – novo modelo para Circular 180.
 
-Inutilizar os espaços não preenchidos xx xx xx x xxx xxx xx
+Inutilizar os espaços não preenchidos xx xx xx x xxx xxx xx Baixa deste quadro DATA VENCTO. VALOR FACE
 
-deste quadro
+Entrada 31 01 74 1 000 000 00
 
-31 01 74 1 000 000 00
+DATA VENCTO. VALOR FACE
 
 4 – Venda ao Mercado de posição de LTN constituída na forma prevista na Circular 180:
 
@@ -104,21 +104,21 @@ Obs.: O modelo de Transferência de Custódia deverá ser encaminhado pela insti
 
 a – novo modelo para Circular 180.
 
-Inutilizar os espaços não preenchidos xx xx xx x xxx xxx xx Baixa deste quadro
+Inutilizar os espaços não preenchidos xx xx xx x xxx xxx xx Baixa deste quadro DATA VENCTO. VALOR FACE
 
-31 01 74 1 000 000 00
+Entrada 31 01 74 1 000 000 00
+
+DATA VENCTO. VALOR FACE
 
 6 – Troca de Vencimento dentro da Circular 180.
 
 a – novo modelo para Circular 180.
 
-Inutilizar os espaços não preenchidos
-
-deste quadro. 31 01 74 1 000 000 00
+Inutilizar os espaços não preenchidos Baixa deste quadro. 31 01 74 1 000 000 00 DATA VENCTO. VALOR FACE
 
 1 000 000 00
 
-07 02 74
+Entrada 07 02 74
 
 DATA VENCTO. VALOR FACE
 
@@ -128,6 +128,8 @@ NOTA: No caso de resgate, a baixa será processada automaticamente, sem necessid
 
 a – novo modelo para Circular 180.
 
-Inutilizar os espaços não preenchidos Baixa deste quadro. 31 01 74 1 000 000 00
+Inutilizar os espaços não preenchidos Baixa deste quadro. 31 01 74 1 000 000 00 DATA VENCTO. VALOR FACE
 
 xx xx xx x xxx xxx xx
+
+Entrada DATA VENCTO. VALOR FACE

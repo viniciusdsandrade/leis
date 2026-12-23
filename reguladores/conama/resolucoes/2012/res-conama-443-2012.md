@@ -33,7 +33,7 @@ b) Estágio inicial de regeneração Cenchrus echinatus, Digitaria longiflora, S
 
 c) Estágio médio de regeneração Stigmaphyllon paralias, Tillandsia stricta.
 
-Chiococca nitida, Clidemia bullosa, Davilla flexuosa, Ouratea crassa, Passiflora galbana, Psychotria mapourioides, Serjania salzmanniana, Stigmaphyllon blanchetii, Stigmaphyllon paralias, Tillandsia gardneri, Tillandsia stricta, Tillandsia tenuifolia, Vriesea procera.
+d) Estágio avançado de regeneração Chiococca nitida, Clidemia bullosa, Davilla flexuosa, Ouratea crassa, Passiflora galbana, Psychotria mapourioides, Serjania salzmanniana, Stigmaphyllon blanchetii, Stigmaphyllon paralias, Tillandsia gardneri, Tillandsia stricta, Tillandsia tenuifolia, Vriesea procera.
 
 III - Vegetação arbórea de Restinga:
 
@@ -53,7 +53,7 @@ b) Estágio inicial de regeneração; Abarema jupunba, Chiococca nitida, Cissus 
 
 c) Estágio médio de regeneração Andira fraxinifolia, Byrsonima sericea, Casearia sylvestris, Cecropia pachystachya, Chamaecrista cytisoides, Chrysophyllum marginatum, Cissus erosa, Cissus paulliniifolia, Cupania racemosa, Cupania impressinervia, Davilla flexuosa, Guazuma ulmifolia, Heisteria perianthomega, Machaerium aculeatum, Passiflora foetida, Passiflora galbana, Pera glabrata, Piper arboreum, Schinus terebinthifolius, Senna splendida, Solanum palinacanthum, Tabebuia aurea, Tapirira guianensis, Tillandsia gardneri, Tillandsia tenuifolia, Trichilia lepidota, Ziziphus joazeiro.
 
-Andira fraxinifolia, Annona glabra, Annona pickelii, Bowdichia virgilioides, Byrsonima sericea, Campomanesia xanthocarpa, Casearia sylvestris, Chrysophyllum marginatum, Cissus paulliniifolia, Cupania racemosa, Cupania impressinervia, Davilla flexuosa, Eschweilera ovata, Esenbeckia grandiflora, Genipa americana, Guazuma ulmifolia, Gustavia augusta, Heisteria perianthomega, Hippocratea volubilis, Inga vera, Jacaranda obovata, Ocotea notata, Ocotea glomerata, Passiflora foetida, Passiflora galbana, Paullinia pinnata, Pera glabrata, Polyandrococos caudescens, Protium heptaphyllum, Sabicea grisea, Salzmannia nitida, Schefflera morototoni, Simarouba amara, Tabebuia aurea, Talisia esculenta, Tapirira guianensis, Tillandsia gardneri, Tillandsia recurvata, Tillandsia tenuifolia, Trichilia lepidota, Xylopia brasiliensis, Ziziphus joazeiro.
+d) Estágio avançado de regeneração Andira fraxinifolia, Annona glabra, Annona pickelii, Bowdichia virgilioides, Byrsonima sericea, Campomanesia xanthocarpa, Casearia sylvestris, Chrysophyllum marginatum, Cissus paulliniifolia, Cupania racemosa, Cupania impressinervia, Davilla flexuosa, Eschweilera ovata, Esenbeckia grandiflora, Genipa americana, Guazuma ulmifolia, Gustavia augusta, Heisteria perianthomega, Hippocratea volubilis, Inga vera, Jacaranda obovata, Ocotea notata, Ocotea glomerata, Passiflora foetida, Passiflora galbana, Paullinia pinnata, Pera glabrata, Polyandrococos caudescens, Protium heptaphyllum, Sabicea grisea, Salzmannia nitida, Schefflera morototoni, Simarouba amara, Tabebuia aurea, Talisia esculenta, Tapirira guianensis, Tillandsia gardneri, Tillandsia recurvata, Tillandsia tenuifolia, Trichilia lepidota, Xylopia brasiliensis, Ziziphus joazeiro.
 
 **Art. 2o** Esta Resolução entra em vigor na data de sua publicação.
 

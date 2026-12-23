@@ -50,9 +50,9 @@ Características e Constituição – 1
 
 Item alterado
 
-18 – A instrução de processo relativo a autorização para funcionar e credenciamento da administradora da carteira de títulos e valores mobiliários obedece ao seguinte roteiro:
+18 – A instrução de processo relativo a autorização para funcionar e credenciamento da administradora da carteira de títulos e valores mobiliários obedece ao seguinte roteiro: ....................................................................................................................................
 
-j) declaração de que se encontram arquivadas na sede da sociedade, à disposição
+j) declaração de que se encontram arquivadas na sede da sociedade, à disposição do Banco Central, as certidões negativas do imposto de renda e dívida ativa da União relativas aos administradores eleitos ou nomeados; ....................................................................................................................................
 
 Sociedades de Investimento – D.L. nº 1.401 – 22
 
@@ -76,7 +76,7 @@ l) declaração de que se encontram arquivadas na sede da sociedade, à disposi�
 
 14 — A instrução de processo relativo a autorização para funcionar obedece ao seguinte roteiro: ....................................................................................................................................
 
-m) declaração de que se encontram arquivadas na sede da sociedade, à disposição do Banco Central, as certidões negativas do imposto de renda e dívida ativa da União relativas aos administradores eleitos ou nomeados;
+m) declaração de que se encontram arquivadas na sede da sociedade, à disposição do Banco Central, as certidões negativas do imposto de renda e dívida ativa da União relativas aos administradores eleitos ou nomeados; ....................................................................................................................................
 
 Sociedades de Arrendamento Mercantil — 24
 
@@ -84,6 +84,6 @@ Administração — 4
 
 Item alterado
 
-10 — A instrução de processo relativo a eleição de administradores e membros de outros órgãos estatutários obedece ao seguinte roteiro:
+10 — A instrução de processo relativo a eleição de administradores e membros de outros órgãos estatutários obedece ao seguinte roteiro: ....................................................................................................................................
 
-1) declaração de que se encontram arquivadas na sede da sociedade, à disposição
+1) declaração de que se encontram arquivadas na sede da sociedade, à disposição do Banco Central, as certidões negativas do imposto de renda e dívida ativa da União relativas aos administradores eleitos ou nomeados; ....................................................................................................................................

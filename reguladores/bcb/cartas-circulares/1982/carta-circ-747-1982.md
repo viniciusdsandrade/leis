@@ -58,6 +58,8 @@ Carta-Circular nº.747, de 22 de abril de 1982.
 
 CAPÍTULO: Programa Nacional de Armazenamento ( PRONAZEM) — 30
 
+SEÇÃO: Financiamento — 3
+
 b) teto: 2.000 MWR por mutuário;
 
 c) prazo: até 10 anos, incluindo até 2 anos de carência. 4 — As operações contratadas a partir de 26.02.81 devem ter seus limites de adiantamento fixados em unidades de Obrigações Reajustáveis do Tesouro Nacional (ORTN), considerando seu valor no mês do ingresso do projeto definitivo no agente financeiro. 5 — Os desembolsos devem também ser expressos em unidades de ORTN, no seu equivalente em cruzeiros, adotando—se como fator de conversão o valor do mencionado título no mês da liberação. 6 — O resgate do crédito deve ter início após o término do período ao de carência, em prestações anuais e sucessivas, ajustando—se os vencimentos às épocas de obtenção dos rendimentos da atividade. 7 — Os projetos com inversões superiores ao teto máximo estabelecido podem ser financiados com recursos próprios do agente financeiro e sob as condições das linhas normais do crédito rural. 8 — A utilização dos créditos deve obedecer às necessidades das aquisições e obras projetadas, de acordo com as recomendações do estudo técnico, e a liberação de cada parcela depende sempre da comprovação da exata aplicação das anteriores. 9 — Não é financiável a construção ou ampliação de armazéns, silos ou similares, para guarda de café, cacau, açúcar e forrageiras.
@@ -65,6 +67,8 @@ c) prazo: até 10 anos, incluindo até 2 anos de carência. 4 — As operações
 Carta-Circular nº.681, de 04.03.82.
 
 CAPÍTULO: Programa Nacional do Álcool (PROÁLCOOL) — 32
+
+SEÇÃO: Financiamento — 3
 
 1 — Os financiamentos destinados à formação, ampliação ou renovação de lavouras de cana—de—açúcar devem ser formalizados em consonância com o período de plantio da respectiva região, não podendo exceder a 60 (sessenta) dias após a apresentação da proposta. 2 — Os encargos financeiros e os limites de adiantamento são os indicados no documento nº 1 do MCR 5. 3 — O prazo do financiamento deve ficar limitado a:
 

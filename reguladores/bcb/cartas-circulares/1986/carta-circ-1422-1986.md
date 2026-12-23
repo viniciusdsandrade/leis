@@ -36,9 +36,9 @@ CAPÍTULO: Normas Operacionais – 7
 
 SEÇÃO: Sigilo Bancário - 14
 
-1 - O banco comercial deve conservar sigilo em suas operações ativas e passivas e serviços
+1 - O banco comercial deve conservar sigilo em suas operações ativas e passivas e serviços prestados. (Lei 4595/64-art. 38)
 
-Central ou pelo banco comercial, e a exibição de livros e documentos em juízo devem Revestir-se sempre do mesmo caráter sigiloso, só podendo a eles ter acesso as partes legitimas na causa, que deles não podem servir-se para fins estranhos à mesma. (Lei 4595/64-art. 38-§ lº.)
+2 - As informações e esclarecimentos ordenados pelo Poder Judiciário, prestados pelo Banco Central ou pelo banco comercial, e a exibição de livros e documentos em juízo devem Revestir-se sempre do mesmo caráter sigiloso, só podendo a eles ter acesso as partes legitimas na causa, que deles não podem servir-se para fins estranhos à mesma. (Lei 4595/64-art. 38-§ lº.)
 
 3 - O banco Comercial público deve prestar informações ao Poder Legislativo, no caso de o pedido haver sido aprovado pelo Plenário da Câmara dos Deputados ou do Senado Federal, podendo solicitar sejam mantidas em reserva ou sigilo, desde que existam motivos relevantes. (Lei 4595/64-art. 38-§ 2o. e 4o.) (\*)
 
@@ -58,9 +58,9 @@ CAPÍTULO: Normas Operacionais – 8
 
 SEÇÃO: Sigilo Bancário - 12
 
-1 - A cooperativa de crédito deve conservar Sigilo em suas operações ativas, passivas e serviços
+1 - A cooperativa de crédito deve conservar Sigilo em suas operações ativas, passivas e serviços prestados. (Lei 4595/64-art. 38)
 
-Central ou pela cooperativa de crédito, e a exibição de livros e documentos em juízo, devem revertir-se sempre de caráter sigiloso, só podendo a eles ter acesso às partes legítimas na causa, que deles não podem servir-se para fins estranhos à mesma. (Lei 4595/64-art. 38-§ lo.) (\*)
+2 - As informações e esclarecimentos ordenados pelo Poder Judiciário, prestados pelo Banco Central ou pela cooperativa de crédito, e a exibição de livros e documentos em juízo, devem revertir-se sempre de caráter sigiloso, só podendo a eles ter acesso às partes legítimas na causa, que deles não podem servir-se para fins estranhos à mesma. (Lei 4595/64-art. 38-§ lo.) (\*)
 
 3 - As Comissões Parlamentares de Inquérito, no exercício da competência constitucional legal de ampla investigação, têm seus pedidos de informações, que forem aprovados pela maioria absoluta dos membros da’ Comissão, atendidos pela cooperativa de crédito, inclusive através do Banco Central. (Lei 4595/64-art. 38-§ 3o. e 4o.)
 

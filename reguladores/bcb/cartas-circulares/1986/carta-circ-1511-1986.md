@@ -66,6 +66,8 @@ b) sejam remunerados a taxas de mercado prefixadas; (Res. 1.102-III-b)
 
 TÍTULO: CAIXAS ECONÔMICAS – 11
 
+CAPÍTULO: Operações Ativas e Passivas – 9
+
 SEÇÃO: Disposições a Prazo - 13
 
 c) o montante dos depósitos efetuados por depositante junto à caixa econômica não poderá exceder a 20% (vinte por cento) do valor do patrimônio líquido ajustado da instituição depositante; (Circ. 1.083) (\*)
@@ -136,6 +138,8 @@ e) as operações de depósito deverão ser registradas e liquidadas financeiram
 
 TÍTULO: BANCOS COMERCIAIS - 16
 
+CAPÍTULO: Operações Ativas e Passivas – 9
+
 SEÇÃO: Depósitos a Prazo - 13
 
 1 - O banco comercial pode captar recursos sob a modalidade de depósitos a prazo, com ou sem emissão de certificado, desde que o prazo seja igual ou superior a 60 (sessenta) dias e a remuneração a taxas de mercado prefixadas. (Res. 1.102-I)
@@ -163,6 +167,8 @@ SEÇÃO: Depósitos a Prazo - 13
 12 - A documentação referente à rescisão de contratos de que trata o item 10 será mantida, pelo banco comercial depositário, à disposição do Banco Central, para eventual consulta. (Cta-Circ. 1.127-2)
 
 TÍTULO: BANCOS COMERCIAIS - 16
+
+CAPÍTULO: Operações Ativas e Passivas – 9
 
 SEÇÃO: Depósitos a Prazo - 13
 

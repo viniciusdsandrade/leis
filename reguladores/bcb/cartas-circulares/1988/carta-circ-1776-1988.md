@@ -66,6 +66,8 @@ TÍTULO: BANCOS DE INVESTIMENTO – 18
 
 CAPÍTULO: Capital – 2
 
+SEÇÃO: Normas Gerais - 1
+
 7 - Os aumentos de capital do banco podem ser realizados, também, mediante incorporação de reservas ou de lucros acumulados. (Res. 18-IV-a)
 
 8 - Por ocasião dos aumentos de capital, fusões, incorporações, transferências de controle ou outros atos que impliquem mudança de composição societária, o banco deve encaminhar ao Banco Central/Central de Recepção de Documentos • no prazo máximo de 15 (quinze) dias da data em que ocorrer qualquer modificação na posição anteriormente informada, mapa de composição de capital, na forma do documento n. 1 deste capítulo, discriminando: (Circ. 518-2 e 5; Circ. 624-1; Circ. 734)
@@ -79,6 +81,8 @@ c) independentemente de percentual, as participações no seu capital social de:
 TÍTULO: BANCOS DE INVESTIMENTO – 18
 
 CAPÍTULO: Capital – 2
+
+SEÇÃO: Normas Gerais - 1
 
 I - administradores do banco;
 
@@ -109,6 +113,8 @@ b) quando essa informação já tenha sido apresentada. (Circ. 624-2-b)
 TÍTULO: BANCOS DE INVESTIMENTO – 18
 
 CAPÍTULO: Capital – 2
+
+SEÇÃO: Normas Gerais - 1
 
 a) o banco ou seus administradores tenham sido punidos pelo Banco Central nos últimos 12 (doze) meses; (Res. 201-VIII-a)
 
@@ -156,6 +162,8 @@ TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO - 19
 
 CAPÍTULO: Capital - 2
 
+SEÇÃO: Normas Gerais - 1
+
 1 - O recolhimento das quantias recebidas na subscrição inicial e nos aumentos de capital em espécie da sociedade de crédito, financiamento a investimento pode ser efetuado em moeda corrente, em Letras Financeiras do Tesouro (LFT), em Letras do Banco Central (LBC), em Letras do Tesouro Nacional (LTN) e/ou em Obrigações do Tesouro Nacional (OTN) (Res. 1.287-1; Res. 1.458-1) (\*)
 
 2 - As quantias recebidas dos subscritores são recolhidas ao Banco Central, isolada ou conjuntamente, no prazo de até 5 (cinco) dias do seu recebimento. (Res. 1.287-II)
@@ -182,6 +190,10 @@ g) na hipótese em que devida a devolução das quantias depositadas no Banco Ce
 
 TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO - 19
 
+CAPÍTULO: Capital - 2
+
+SEÇÃO: Normas Gerais - 1
+
 a) o acionista controlador ou os acionistas que compõem o grupo controlador, independentemente do percentual de participação na forma prevista no artigo 116 da Lei n. 6.404, de 15.12.76v (Circ. 518-2-a; Circ. 624-1)
 
 b) outros acionistas, não controladores, detentores de 5% (cinco por cento) ou mais do capital votante ou não votante da sociedade; (Circ. 518-2-b; Circ. 624-1)
@@ -197,6 +209,10 @@ XII - acionistas estrangeiros.
 6 - As participações de pessoas jurídicas no capital da sociedade e de outras pessoas jurídicas no capital das primeiras, e assim sucessivamente, devem ser discriminadas até que fique claramente evidenciado o controle acionário da empresa participante pelo setor governamental, por pessoas físicas no País ou por acionistas residentes ou domiciliados no exterior. (Circ. 518-3)
 
 TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO - 19
+
+CAPÍTULO: Capital - 2
+
+SEÇÃO: Normas Gerais - 1
 
 7 - É dispensável e desdobramento a que se refere o item anterior nos seguintes casos: (Circ. 624-2).
 
@@ -225,6 +241,10 @@ c) circunstâncias especiais, a critério do Banco Central, desaconselhem a medi
 14 - Quando se tratar de emissão de títulos oferecida à subscrição pública, sua colocação no mercado de capitais deve ser feita com observância das disposições legais e regulamentares aplicáveis ao registro de emissões para oferta pública. (Res. 201-VII) Carta-Circular n° 1.616, de 30.04.87 – At. MNI n° 996.
 
 TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO - 19
+
+CAPÍTULO: Capital - 2
+
+SEÇÃO: Normas Gerais - 1
 
 15 - Na emissão pública de ações por sociedade não controlada por capitais nacionais é exigida contrapartida de ingresso de recursos externos, observados os seguintes critérios: (Res. 755-V e VI)
 
@@ -256,6 +276,10 @@ c) solucionar os casos omissos. (Res. 428-III-c)
 
 TÍTULO: SOCIEDADES CORRETORAS - 20
 
+CAPÍTULO: Capital - 2
+
+SEÇÃO: Normas Gerais - 1
+
 1 - O recolhimento das quantias recebidas na subscrição inicial e nos aumentos de capital em espécie da sociedade corretora pode ser efetuado em moeda corrente, em Letras Financeiras do Tesouro (LFT), em Letras do Banco Central (LBC), em Letras do Tesouro Nacional (LTN) e/ou em obrigações do Tesouro Nacional (OTN). (Res. 1.287-1; Res. 1.458-I)
 
 2 - As quantias recebidas dos subscritores são recolhidas ao Banco Central, isolada ou conjuntamente, no prazo de até 5 (cinco) dias do seu recebimento. (Res. 1.287-II)
@@ -282,6 +306,10 @@ g) na hipótese em que devida a devolução das quantias depositadas no Banco Ce
 
 TÍTULO: SOCIEDADES CORRETORAS - 20
 
+CAPÍTULO: Capital - 2
+
+SEÇÃO: Normas Gerais - 1
+
 a) o acionista controlador ou os acionistas que compõem o grupo controlador, independentemente do percentual de participação na forma prevista no artigo 116 da Lei n. 6.404, de 15.12.76; (Circ. 518-2-a; Circ. 624-1)
 
 b) outros acionistas, não controladores, detentores de 5% (cinco por cento) ou mais do capital votante ou não votante da sociedade; (Circ. 518-2-b; Circ. 624-1)
@@ -297,6 +325,10 @@ III - acionista estrangeiros.
 6 - As participações de pessoas jurídicas no capital da sociedade e de outras pessoas jurídicas no capital das primeiras, e assim sucessivamente, devem ser discriminadas até que fique claramente evidenciado o controle acionário da empresa participante pelo setor governamental, por pessoas físicas ou País ou por acionista sediados, residentes ou domiciliados no exterior. (Circ. 518-3)
 
 TÍTULO: SOCIEDADES CORRETORAS - 20
+
+CAPÍTULO: Capital - 2
+
+SEÇÃO: Normas Gerais - 1
 
 7 - É dispensável o desdobramento a que se refere o it anterior nos seguintes casos: (Circ. 624-2)
 
@@ -336,6 +368,10 @@ SEÇÃO: Horário de Funcionamento - 5
 
 TÍTULO: SOCIEDADES DISTRIBUIDORAS - 21
 
+CAPÍTULO: Capital - 2
+
+SEÇÃO: Normas Gerais - 1
+
 1 - O recolhimento das quantias recebidas na subscrição inicial e nos aumentos de capital em espécie da sociedade distribuidora pode ser efetuado em moeda corrente, em Letras Financeiras do Tesouro (LFT), em Letras do Banco Central (LBC), em Letras do Tesouro Nacional (LTN) e/ou em Obrigações do Tesouro Nacional (OTN). (Res. 1.287-I; Res. 1.458-1) (\*)
 
 2 - As quantias recebidas dos subscritores são recolhidas ao Banco Central, isolada ou conjuntamente, no prazo de até 5 (cinco) dias do seu recebimento. (Res. 1.287-II)
@@ -362,6 +398,10 @@ g) na hipótese em que devida a devolução das quantias depositadas no Banco Ce
 
 TÍTULO: SOCIEDADES DISTRIBUIDORAS - 21
 
+CAPÍTULO: Capital - 2
+
+SEÇÃO: Normas Gerais - 1
+
 a) o acionista controlador ou os acionistas que compõem o grupo controlador, independentemente do percentual de participação, na forma prevista no artigo 116 da Lei n. 6.404, de 15.12.76; (Circ. 518-2-a; Circ. 624-1)
 
 b) outros acionistas, mio controladores, detentores de 5% (cinco por cento) ou mais do capital votante ou não votante da sociedade; (Circ. 518-2-b; Circ. 624-1)
@@ -377,6 +417,10 @@ III - acionistas estrangeiros.
 6 - Às participações de pessoas jurídicas no capital da sociedade e de outras pessoas jurídicas no capital das primeiras, e assim sucessivamente, devem ser discriminadas até que fique claramente evidenciado o controle acionário da empresa participante pelo setor governamental, por pessoas físicas no País ou por acionistas sediados, residentes ou domiciliados no exterior. (Circ. 518-3)
 
 TÍTULO: SOCIEDADES DISTRIBUIDORAS - 21
+
+CAPÍTULO: Capital - 2
+
+SEÇÃO: Normas Gerais - 1
 
 7 - É dispensável o desdobramento a que se refere o item anterior nos seguintes casos: (Circ. 624-2)
 
@@ -420,6 +464,10 @@ SEÇÃO: Horário de Funcionamento - 4
 
 TÍTULO: SOCIEDADES DE ARRENDAMENTO MERCANTIL - 24
 
+CAPÍTULO: Capital - 2
+
+SEÇÃO: Normas Gerais - 1
+
 1 - O recolhimento das quantias recebidas na subscrição inicial e nos aumentos de capital em espécie da sociedade de arrendamento mercantil pode ser efetuado em moeda corrente, em Letras Financeiras do Tesouro (LFT), em Letras do Banco Central (LBC), Letras do / Tesouro Nacional (LTN) e/ou em Obrigações do Tesouro Nacional (OTN). (Res. 1.287-1; Res. 1.458-I)
 
 2 - As quantias recebidas dos subscritores são recolhidas ao Banco Central, isolada ou conjuntamente, no prazo de até 5 (cinco) dias do seu recebimento. (Res. 1.287-II)
@@ -446,6 +494,10 @@ g) na hipótese em que devida a devolução das quantias depositadas no Banco Ce
 
 TÍTULO: SOCIEDADES DE ARRENDAMENTO MERCANTIL - 24
 
+CAPÍTULO: Capital - 2
+
+SEÇÃO: Normas Gerais - 1
+
 a) o acionista controlador ou os acionistas que compõem o grupo controlador, independentemente do percentual de participação na forma prevista no artigo 116 da Lei n. 6.404, de 15.12.76; (Circ. 518-2-a; Circ. 624-1)
 
 b) outros acionistas, não controladores, detentores de 5% (cinco por cento) ou mais do capital votante ou não votante da sociedade; (Circ. 518-2-b, Circ. 624-1)
@@ -461,6 +513,10 @@ XII - acionistas estrangeiros.
 6 - As participações de pessoas jurídicas no capital da sociedade e de outras pessoas jurídicas no capital das primeiras, e assim sucessivamente, devam ser discriminadas até que fique claramente evidenciado o controle acionário da empresa participante pelo setor governamental, por pessoas físicas no País ou por acionistas sediados, residentes ou domiciliados no exterior. (Circ.518-3).
 
 TÍTULO: SOCIEDADES DE ARRENDAMENTO MERCANTIL - 24
+
+CAPÍTULO: Capital - 2
+
+SEÇÃO: Normas Gerais - 1
 
 7 - 1 dispensável o desdobramento a que se refere o item anterior nos seguintes casos: (Circ. 624-2)
 
@@ -489,6 +545,10 @@ c) circunstâncias especiais, a critério do Banco Central, desaconselhem a medi
 14 - Na emissão pública de ações por sociedade não controlada por capitais nacionais é exigida contrapartida de ingresso de recursos externos, observados os seguintes critérios: (Res. 755-V e VI) Carta-Circular n° 1.616, de 30.04.87 – At. MNI n° 996.
 
 TÍTULO: SOCIEDADES DE ARRENDAMENTO MERCANTIL - 24
+
+CAPÍTULO: Capital - 2
+
+SEÇÃO: Normas Gerais - 1
 
 a) a contrapartida deve corresponder a 3 (três) vezes o valor da emissão; (Res 75 5-V-c)
 
@@ -526,6 +586,10 @@ SEÇÃO: Horário de Funcionamento - 8
 
 TÍTULO: SOCIEDADES DE CRÉDITO IMOBILIÁRIO - 27
 
+CAPÍTULO: Capital - 2
+
+SEÇÃO: Normas Gerais - 1
+
 1 - Na subscrição do capital inicial da sociedade de crédito imobiliário, e na de seus aumentos, é exigida, sempre, no ato, e realização de pelo menos 50% (cinqüenta por cento) do montante subscrito, em moeda corrente. (Res. 20-VII e VII-a)
 
 2 - O remanescente, quando houver, deve ser integralizado, em moeda corrente, dentro de 1 (um) ano, da data de emissão da carta patente ou do despacho aprobatório do aumento do capital social, conforme o caso. (Res. 20-VII e VII-a)
@@ -554,6 +618,10 @@ g) na hipótese em que devida a devolução das quantias depositadas no Banco Ce
 
 TÍTULO: SOCIEDADES DE CRÉDITO IMOBILIÁRIO - 27
 
+CAPÍTULO: Capital - 2
+
+SEÇÃO: Normas Gerais - 1
+
 7 - Os aumentos de capital da sociedade podem ser realizados, também, mediante incorporação de reservas ou de lucros acumulados. (Res. 20-VIII)
 
 8 - Por ocasião dos aumentos de capital, fusões, incorporações, transferência de controle ou outros atos que impliquem mudança de composição societária, a sociedade deve encaminhar ao Banco Central/Central de Recepção de Documentos, no prazo máximo de 15 (quinze) dias da data em que ocorrer qualquer modificação na posição anteriormente informada, mapa de composição de capital, na forma do documento n. 1 deste capitulo, discriminando: (Circ. 518-2 e 5; Circ. 624-1; Circ. 734)
@@ -565,6 +633,10 @@ b) outros acionistas, não controladores, detentores de 5% (cinco por cento) ou 
 c) independentemente de percentual, as participações no seu capital social de: (Circ. 518-2-c-I-IX e III; Circ. 624-1)
 
 TÍTULO: SOCIEDADES DE CRÉDITO IMOBILIÁRIO - 27
+
+CAPÍTULO: Capital - 2
+
+SEÇÃO: Normas Gerais - 1
 
 I - administradores da sociedade,
 
@@ -593,6 +665,10 @@ b) quando essa informação já tenha sido apresentada. (Circ. 624-2-b)
 16 - O Banco Central, ao examinar o pedido de que trata o item anterior, pode deixar de atendê-lo quando: (Res. 201-VIII) Carta-Circular n° 1.616, de 30.04.87 – At. MNI n° 996.
 
 TÍTULO: SOCIEDADES DE CRÉDITO IMOBILIÁRIO - 27
+
+CAPÍTULO: Capital - 2
+
+SEÇÃO: Normas Gerais - 1
 
 a) a sociedade ou seus administradores tenham sido punidos pelo Banco Central nos últimos 12 (doze) meses; (Res. 201-VIII-a)
 

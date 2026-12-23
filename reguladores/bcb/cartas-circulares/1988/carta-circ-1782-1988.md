@@ -182,7 +182,7 @@ TÍTULO: CAIXAS ECONÔMICAS – 11
 
 CAPÍTULO: Operações Ativas e Passivas – 9
 
-SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 18
 
 II - até o valor acumulado de principal mais encargos do saldo de empréstimos da empresa junto à instituição, em 30.04.87; (Res. 1.335-V-b)
 
@@ -213,6 +213,8 @@ l) o saldo devedor da operação de financiamento é obtido observado o seguinte
 TÍTULO: CAIXAS ECONÔMICAS – 11
 
 CAPÍTULO: Operações Ativas e Passivas – 9
+
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 18
 
 SD1 = P [1 + X (Fcm – 1)] (1,005) – 0,03P
 
@@ -254,6 +256,8 @@ TÍTULO: CAIXAS ECONÔMICAS – 11
 
 CAPÍTULO: Operações Ativas e Passivas – 9
 
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 18
+
 - amortização ao final de cada mês, a partir do sétimo:
 
 [SD6 : (n – 6) Fcm. (1,005) m-6;
@@ -294,6 +298,8 @@ TÍTULO: CAIXAS ECONÔMICAS – 11
 
 CAPÍTULO: Operações Ativas e Passivas – 9
 
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 18
+
 respectiva operação de financiamento, sendo amortizadas nas mesmas datas correspondentes às amortizações da operação de financiamento. (Cta.-Circ. 1.647)
 
 18 - São os seguintes os custos para as operações de refinanciamento dos financiamentos de que trata esta seção: (Res. 1.335-IX; Cta.-Circ. 1.782) (\*)
@@ -329,6 +335,8 @@ P = valor creditado;
 TÍTULO: CAIXAS ECONÔMICAS – 11
 
 CAPÍTULO: Operações Ativas e Passivas – 9
+
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 18
 
 X - 0,45 (quarenta e cinco centésimos) ou 0,55 (cinqüenta e cinco centésimos), em conformidade com o disposto no inciso II, alínea “f” do item 14;
 
@@ -366,6 +374,8 @@ TÍTULO: CAIXAS ECONÔMICAS – 11
 
 CAPÍTULO: Operações Ativas e Passivas – 9
 
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 18
+
 FOTN = OTN2/OTN1, em que:
 
 OTN1 = valor da OTN fiscal que serviu de base para o cálculo da 6ª (sexta) amortização;
@@ -400,6 +410,8 @@ TÍTULO: CAIXAS ECONÔMICAS – 11
 
 CAPÍTULO: Operações Ativas e Passivas – 9
 
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 18
+
 do Estado de Minas Gerais situados na Região considerada como Nordeste para fins da Lei n. 4.239, do 27.06.63, devem ser relacionados em “Termos de Tradição”, distintos daqueles em que são relacionadas as operações com empresas localizadas em outras regiões. As operações com empresas localizadas nas regiões, Estados e Municípios antes mencionados - considerados, para os efeitos do programa de que se trata, áreas incentivadas -, devem também ser subtotalizadas por tipo de empresa (microempresas ou demais empresas). (Cta.-Circ. 1.647)
 
 27 - Os documentos de que trata o item 23 devem ser entregues ao Banco Central, no Departamento de Operações Bancárias ou nas suas representações regionais até às 14 horas. (Cta.-Circ. 1.647)
@@ -428,6 +440,8 @@ TÍTULO: CAIXAS ECONÔMICAS – 11
 
 CAPÍTULO: Operações Ativas e Passivas – 9
 
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 18
+
 34 - A CEF fica sujeita, igualmente, a custos adicionais de 30% (trinta por cento) ao ano, intransferíveis às beneficiárias, calculados pelo período de atraso, na ocorrência das seguintes situações: (Circ. 1.182-8-caput)
 
 a) deixar de efetuar, até o primeiro dia útil subseqüente, o recolhimento ao Banco Central, ou providenciá-lo com atraso, de valores cujos débitos tenham sido solicitados antecipadamente pelas empresas; e/ou (Circ. 1.182-8-a)
@@ -444,7 +458,7 @@ TÍTULO: BANCOS DE DESENVOLVIMENTO – 13
 
 CAPÍTULO: Operações Ativas e Passivas – 7
 
-Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 10
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 10
 
 II - até o valor acumulado de principal mais encargos do saldo de empréstimos da empresa junto à instituição, em 30.04.87; (Res. 1.335-v-b)
 
@@ -478,7 +492,7 @@ TÍTULO: BANCOS DE DESENVOLVIMENTO – 13
 
 CAPÍTULO: Operações Ativas e Passivas – 7
 
-Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 10
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 10
 
 - Saldo devedor ao final do 2º (segundo) mês;
 
@@ -518,7 +532,7 @@ TÍTULO: BANCOS DE DESENVOLVIMENTO – 13
 
 CAPÍTULO: Operações Ativas e Passivas – 7
 
-Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 10
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 10
 
 onde:
 
@@ -556,7 +570,7 @@ TÍTULO: BANCOS DE DESENVOLVIMENTO – 13
 
 CAPÍTULO: Operações Ativas e Passivas – 7
 
-Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 10
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 10
 
 a) durante os primeiros 6 (seis) meses, o saldo devedor é corrigido à razão de: (Res. 1.335-IX-a; Cta.-Circ. 1.782)
 
@@ -594,7 +608,7 @@ TÍTULO: BANCOS DE DESENVOLVIMENTO – 13
 
 CAPÍTULO: Operações Ativas e Passivas – 7
 
-Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 10
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 10
 
 Fcm = FLBC, para as operações contratadas com data anterior ao dia 01.10.87, ou FOTN = para as operações contratadas a partir de 01.10.87, inclusive, sendo:
 
@@ -632,7 +646,7 @@ TÍTULO: BANCOS DE DESENVOLVIMENTO – 13
 
 CAPÍTULO: Operações Ativas e Passivas – 7
 
-Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 10
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 10
 
 Obs.: O valor diário de OTN fiscal pode ser obtido diretamente na transação PTAX 860 do SISBACEN.
 
@@ -662,7 +676,7 @@ TÍTULO: BANCOS DE DESENVOLVIMENTO – 13
 
 CAPÍTULO: Operações Ativas e Passivas – 7
 
-Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 10
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 10
 
 24 - Os documentos de que trata o item 20 devem ser entregues ao Banco Central, no Departamento de Operações Bancárias ou nas suas representações regionais até às 14 horas. (Cta.-Circ. 1.647)
 
@@ -692,7 +706,7 @@ TÍTULO: BANCOS DE DESENVOLVIMENTO – 13
 
 CAPÍTULO: Operações Ativas e Passivas – 7
 
-Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 10
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 10
 
 a) deixar de efetuar, até o primeiro dia útil subseqüente, o recolhimento ao Banco Central, ou providenciá-lo com atraso, de valores cujos débitos tenham sido solicitados antecipadamente pelas empresas; e/ou (Circ. 1.182-3-a)
 
@@ -707,6 +721,8 @@ b) deixar de creditar o valor do financiamento às beneficiárias até a data da
 TÍTULO: BANCOS COMERCIAIS – 16
 
 CAPÍTULO: Operações Ativas e Passivas – 9
+
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 18
 
 II - até o valor acumulado de principal mais encargos do saldo de empréstimos da empresa junto à instituição, em 30.04.87; (Res. 1.335-V-b)
 
@@ -737,6 +753,8 @@ i) o saldo devedor da operação de financiamento é obtido observado o seguinte
 TÍTULO: BANCOS COMERCIAIS – 16
 
 CAPÍTULO: Operações Ativas e Passivas – 9
+
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 18
 
 SD1 = P [1 + X (Fcm – 1)] (1,005) – 0,03P
 
@@ -776,6 +794,8 @@ TÍTULO: BANCOS COMERCIAIS – 16
 
 CAPÍTULO: Operações Ativas e Passivas – 9
 
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 18
+
 - amortização ao final de cada mês, a partir do sétimo:
 
 [SD6 : (n – 6)] . Fcm . (1,005) m-6;
@@ -814,6 +834,8 @@ TÍTULO: BANCOS COMERCIAIS – 16
 
 CAPÍTULO: Operações Ativas e Passivas – 9
 
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 18
+
 respectiva operação de financiamento, sendo amortizadas nas mesmas datas correspondentes às amortizações da operação de financiamento. (Cta.-Circ. 1.647)
 
 17 - São os seguintes os custos para as operações de refinanciamento dos financiamentos de que trata esta seção: (Res. 1.335-IX; Cta.-Circ. 1.782) (\*)
@@ -850,6 +872,8 @@ TÍTULO: BANCOS COMERCIAIS – 16
 
 CAPÍTULO: Operações Ativas e Passivas – 9
 
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 18
+
 X = 0,45 (quarenta e cinco centésimos) ou 0,55 (cinqüenta e cinco centésimos), em conformidade com o disposto no inciso II, alínea “f” do item 14;
 
 SD1, SD2, SD3, SD4, SD5, SD6 = saldo devedor ao final, respectivamente, do 1º, 2º, 3º, 4º, 5º e 6º mês;
@@ -883,6 +907,8 @@ FLBC = fator acumulado correspondente à variação da LBC fiscal a partir da 6�
 TÍTULO: BANCOS COMERCIAIS – 16
 
 CAPÍTULO: Operações Ativas e Passivas – 9
+
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 18
 
 FOTN = OTN2/OTN1, em que:
 
@@ -920,6 +946,8 @@ TÍTULO: BANCOS COMERCIAIS – 16
 
 CAPÍTULO: Operações Ativas e Passivas – 9
 
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 18
+
 do Estado de Minas Gerais situados na Região considerada como Nordeste para fins da Lei n. 4.239, de 27.06.63, devem ser relacionados em “Termos de Tradição”, distintos daqueles em que são relacionadas as operações com empresas localizadas em outras regiões. As operações com empresas localizadas nas regiões, Estados e Municípios antes mencionados - considerados, para os efeitos do programa de que se trata, áreas incentivadas - devem também ser subtotalizadas por tipo de empresa (microempresas ou demais empresas). (Cta.-Circ. 1.647)
 
 26 - Os documentos de que trata o item 22 devem ser entregues ao Banco Central, no Departamento de Operações Bancárias ou nas suas representações regionais até às 14 horas. (Cta.-Circ. 1.647)
@@ -946,6 +974,8 @@ TÍTULO: BANCOS COMERCIAIS – 16
 
 CAPÍTULO: Operações Ativas e Passivas – 9
 
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 18
+
 33 - O banco comercial fica sujeito, igualmente, a custos adicionais de 30% (trinta por cento) ao ano, intransferíveis às beneficiárias, calculados pelo período de atraso, na ocorrência das seguintes situações: (Circ. 1.182-8-caput)
 
 a) deixar de efetuar, até o primeiro dia útil subseqüente, o recolhimento ao Banco Central, ou providenciá-la com atraso, de valores cujos débitos tenham sido solicitados antecipadamente pelas empresas; e/ou (Circ. 1.182-8-a)
@@ -961,6 +991,8 @@ b) deixar de creditar o valor do financiamento às beneficiárias até a data da
 TÍTULO: BANCOS DE INVESTIMENTO – 18
 
 CAPÍTULO: Operações Ativas e Passivas – 8
+
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 18
 
 II - até o valor acumulado de principal mais encargos do saldo de empréstimos da empresa junto à instituição, em 30.04.87; (Res. 1.335-V-b)
 
@@ -991,6 +1023,8 @@ i) o saldo devedor da operação de financiamento é obtido observado o seguinte
 TÍTULO: BANCOS DE INVESTIMENTO – 18
 
 CAPÍTULO: Operações Ativas e Passivas – 8
+
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 18
 
 SD1 = P [1 + X (Fcm – 1)] (1,005) – 0,03P
 
@@ -1030,6 +1064,8 @@ TÍTULO: BANCOS DE INVESTIMENTO – 18
 
 CAPÍTULO: Operações Ativas e Passivas – 8
 
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 18
+
 - amortização ao final de cada mês, a partir do sétimo:
 
 [SD6 : (n – 6)] Fcm . (1,005) m-6;
@@ -1068,6 +1104,8 @@ TÍTULO: BANCOS DE INVESTIMENTO – 18
 
 CAPÍTULO: Operações Ativas e Passivas – 8
 
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 18
+
 respectiva operação de financiamento, sendo amortizadas nas mesmas datas correspondentes às amortizações da operação de financiamento. (Cta.-Circ. 1.647)
 
 17 - São os seguintes os custos para as operações de refinanciamento dos financiamentos de que trata esta seção: (Res. 1.335-IX; Cta.-Circ. 1.782) (\*)
@@ -1103,6 +1141,8 @@ P = valor creditado;
 TÍTULO: BANCOS DE INVESTIMENTO – 18
 
 CAPÍTULO: Operações Ativas e Passivas – 8
+
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 18
 
 X = 0,45 (quarenta e cinco centésimos) ou 0,55 (cinqüenta e cinco centésimos), em conformidade com o disposto no inciso II, alínea “f” do item 14;
 
@@ -1140,6 +1180,8 @@ TÍTULO: BANCOS DE INVESTIMENTO – 18
 
 CAPÍTULO: Operações Ativas e Passivas – 8
 
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 18
+
 FOTN = OTN2/OTN1, em que:
 
 OTN1 = valor da OTN fiscal que serviu de base para o cálculo da 6ª (sexta) amortização;
@@ -1172,6 +1214,8 @@ TÍTULO: BANCOS DE INVESTIMENTO – 18
 
 CAPÍTULO: Operações Ativas e Passivas – 8
 
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 18
+
 25 - As operações realizadas com empresas localizadas no Norte/Nordeste, nos Estados do Espírito Santo, de Goiás, de Mato Grosso, do Mato Grosso do Sul e nos Municípios do Estado de Minas Gerais situados na Região considerada como Nordeste para fins da Lei n. 4.239, de 27.06.63, devem ser relacionados em “Termos de Tradição”, distintos daqueles em que são relacionadas as operações com empresas localizadas em outras regiões. As operações com empresas localizadas nas regiões, Estados e Municípios antes mencionados - considerados, para os efeitos do programa de que se trata, áreas incentivadas -, devem também ser subtotalizadas por tipo de empresa (microempresas ou demais empresas). (Cta.-Circ. 1.647)
 
 26 - Os documentos de que trata o item 22 devem ser entregues ao Banco Central, no Departamento de Operações Bancárias ou nas suas representações regionais até às 14 horas. (Cta.-Circ. 1.647)
@@ -1196,6 +1240,8 @@ TÍTULO: BANCOS DE INVESTIMENTO – 18
 
 CAPÍTULO: Operações Ativas e Passivas – 8
 
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 18
+
 33 - As operações realizadas em desacordo com as normas estabelecidas nesta
 
 seção ficam sujeitas a custo adicional de 30% (trinta por cento) ao ano, pelo período de refinanciamento. (Circ. 1.182-7)
@@ -1216,7 +1262,7 @@ TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
 
 CAPÍTULO: Operações Ativas e Passivas – 8
 
-Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 10
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 10
 
 II - até o valor acumulado de principal mais encargos do saldo de empréstimos da empresa junto à instituição, em 30.04.87: (Res. 1.335-V-b)
 
@@ -1248,7 +1294,7 @@ TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
 
 CAPÍTULO: Operações Ativas e Passivas – 8
 
-Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 10
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 10
 
 SD1 = P [1 + X (Fcm -1)] (1,005) – 0,03P
 
@@ -1288,7 +1334,7 @@ TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
 
 CAPÍTULO: Operações Ativas e Passivas – 8
 
-Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 10
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 10
 
 [SD6 : (n – 6)] Fcm . (1,005)m-6;
 
@@ -1326,7 +1372,7 @@ TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
 
 CAPÍTULO: Operações Ativas e Passivas – 8
 
-Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 10
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 10
 
 17 - São os seguintes os custos para as operações de refinanciamento dos financiamentos de que trata esta seção; (Res. 1.335-IX; Cta.-Circ. 1.782) (\*)
 
@@ -1364,7 +1410,7 @@ TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
 
 CAPÍTULO: Operações Ativas e Passivas – 8
 
-Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 10
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 10
 
 SD1, SD2, SD3, SD4, SD5, SD6 = saldo devedor ao final, respectivamente, do 1º, 2º, 3º, 4º, 5º e 6º mês;
 
@@ -1400,7 +1446,7 @@ TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
 
 CAPÍTULO: Operações Ativas e Passivas – 8
 
-Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 10
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 10
 
 OTN1 = valor da OTN fiscal que serviu de base para o cálculo da 6ª (sexta) amortização;
 
@@ -1434,7 +1480,7 @@ TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
 
 CAPÍTULO: Operações Ativas e Passivas – 8
 
-Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 10
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 10
 
 são relacionadas as operações com empresas localizadas em outras regiões. As operações com empresas localizadas nas regiões, Estados e Municípios antes mencionados - considerados, para os efeitos do programa de que se trata, áreas incentivadas - devem também ser subtotalizadas por tipo de empresa (microempresas ou demais empresas). (Cta.-Circ. 1.647)
 
@@ -1466,7 +1512,7 @@ TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
 
 CAPÍTULO: Operações Ativas e Passivas – 8
 
-Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 10
+SEÇÃO: Programa de Refinanciamento para Capital de Giro a Microempresas, Pequenas e Médias Empresas Comerciais, Industriais e de Prestação de Serviços (PROREB) – 10
 
 34 - A sociedade fica sujeita, igualmente, a custos adicionais de 30% (trinta por cento) ao ano, intransferíveis às beneficiárias, calculados pelo período de atraso, na ocorrência das seguintes situações: (Circ. 1.182-8-caput)
 

@@ -616,6 +616,8 @@ b) no caso de descaracterização, total ou parcial, do,regime especial de “dr
 
 TÍTULO: REGULAMENTOS E DISPOSIÇÕES ESPECIAIS – 4
 
+CAPÍTULO: Imposto sobre Operações de Crédito, Câmbio e Seguro, e sobre Operações relativas a Títulos e Valores Mobiliários – IOF – 4
+
 SEÇÃO: Registro e recolhimento - 7
 
 1 - Nas instituições responsáveis pela cobrança e pelo recolhimento, o imposto cobrado é creditado em título contábil apropriado, subtítulos adequados:
@@ -646,6 +648,8 @@ b) nos demais casos, mediante cheque nominativo ao Banco Central, de emissão da
 
 TÍTULO: REGULAMENTOS E DISPOSIÇÕES ESPECIAIS – 4
 
+CAPÍTULO: Imposto sobre Operações de Crédito, Câmbio e Seguro, e sobre Operações relativas a Títulos e Valores Mobiliários – IOF – 4
+
 SEÇÃO: Registro e recolhimento - 7
 
 5 - O imposto é recolhido, pela sede ou dependência centralizadora da instituição responsável pela cobrança, mediante guia (documento n. 1 deste capítulo) acompanhada de demonstrativo de recolhimento do IOF por Unidade Federativa (documento n. 7 deste capítulo), diretamente ao Banco Central/Departamento de Administração Financeira, ou a uma de suas representações regionais, devendo ser indicada ao referido Departamento a praça escolhida para tal fim; quando diferente daquela da sede.
@@ -657,6 +661,8 @@ SEÇÃO: Registro e recolhimento - 7
 Carta-Circular n° 1493, de 24.10.86. – At. MNI n° 952.
 
 TÍTULO: REGULAMENTOS E DISPOSIÇÕES ESPECIAIS – 4
+
+CAPÍTULO: Imposto sobre Operações de Crédito, Câmbio e Seguro, e sobre Operações relativas a Títulos e Valores Mobiliários – IOF – 4
 
 SEÇÃO: Registro e recolhimento - 7
 
@@ -683,6 +689,8 @@ e) relação mensal dos eventuais excessos de limite tributados, relativos aos c
 Carta-Circular n° 1155, de 28.12.86. – At. MNI n° 815.
 
 TÍTULO: REGULAMENTOS E DISPOSIÇÕES ESPECIAIS – 4
+
+CAPÍTULO: Imposto sobre Operações de Crédito, Câmbio e Seguro, e sobre Operações relativas a Títulos e Valores Mobiliários – IOF – 4
 
 SEÇÃO: Restituição - 9
 
@@ -722,6 +730,8 @@ e) documentação que comprove nas operações contratadas com as entidades menc
 
 TÍTULO: REGULAMENTOS E DISPOSIÇÕES ESPECIAIS – 4
 
+CAPÍTULO: Imposto sobre Operações de Crédito, Câmbio e Seguro, e sobre Operações relativas a Títulos e Valores Mobiliários – IOF – 4
+
 SEÇÃO: Restituição - 9
 
 f) documento que comprove no caso dc operação contratada com cooperativa, o registro desta como previsto no item 4-4-5-13-a; (\*)
@@ -742,6 +752,8 @@ Carta-Circular n° 1493, de 24.10.86. – At. MNI n° 952.
 
 TÍTULO: REGULAMENTOS E DISPOSIÇÕES ESPECIAIS – 4
 
+CAPÍTULO: Imposto sobre Operações de Crédito, Câmbio e Seguro, e sobre Operações relativas a Títulos e Valores Mobiliários – IOF – 4
+
 SEÇÃO: Restituição - 9
 
 8 - A autoridade de primeira instância deve recorrer de ofício ao Diretor de Fiscalização no caso de decisão favorável ao sujeito passivo em valor superior ao limite fixado pelo Ministro da Fazenda. (\*)
@@ -753,6 +765,8 @@ SEÇÃO: Restituição - 9
 Carta-Circular n° 1219, de 03.06.86. – At. MNI n° 853.
 
 TÍTULO: REGULAMENTOS E DISPOSIÇÕES ESPECIAIS – 4
+
+CAPÍTULO: Imposto sobre Operações de Crédito, Câmbio e Seguro, e sobre Operações relativas a Títulos e Valores Mobiliários – IOF – 4
 
 SEÇÃO: Disposições Finais e Transitórias - 14
 
@@ -786,6 +800,8 @@ c) importação de serviços amparada em Certificado emitido pelo Banco Central 
 
 TÍTULO: REGULAMENTOS E DISPOSIÇÕES ESPECIAIS – 4
 
+CAPÍTULO: Imposto sobre Operações de Crédito, Câmbio e Seguro, e sobre Operações relativas a Títulos e Valores Mobiliários – IOF – 4
+
 SEÇÃO: Disposições Finais e Transitórias - 14
 
 a) relativas a importação ele mercadoria embarcada no exterior no período de 22.04.00 a 31~12.8O;
@@ -805,6 +821,8 @@ f) destinadas ao pagamento de serviços ç fechadas até 71.12.00.
 Carta-Circular n° 940, de 22.09.86. – At. MNI n° 701.
 
 TÍTULO: REGULAMENTOS E DISPOSIÇÕES ESPECIAIS – 4
+
+CAPÍTULO: Imposto sobre Operações de Crédito, Câmbio e Seguro, e sobre Operações relativas a Títulos e Valores Mobiliários – IOF – 4
 
 SEÇÃO: Disposições Finais e Transitórias - 14
 

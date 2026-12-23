@@ -22,7 +22,7 @@ CARTA-CIRCULAR N° 1.411
 
 a) Bancos Comerciais. = RECEITAS OPERACIONAIS . + Rendas de Operações de Crédito + Rendas de Empréstimos em Conta + Rendas de Títulos Descontados + Rendas de Financiamentos Rurais + Outras Rendas de Operações de Crédito + Despesas de Obrigações por Empréstimos Externos (-)Despesas de Obrigações por empréstimos no País (-)Despesas de Redesconto + Resultados de Cêrnbio + Rendas de Serviços Bancários + Rendas de Valores Mobiliários + Rendas de Participações em Coligadas e Controladas. + Outras Receitas Operacionais + Rendas de Garantias Prestadas + Recuperação de Créditos Compensados + Recuperação de Encargos e Despesas + Rendas Diversas + Reversão de Provisões + Resultado de Transações com Valores Mobiliários + Lucros com Títulos de Renda Fixa + Lucros com Títulos de Renda Variável (-)Prejuízos com Títulos de Renda Fixa (\*\*)
 
-= RECEITAS NÃO OPERACIONAIS + Rendas de Aluguéis + Outras Receitas não Operacionais + Lucros na Alienação de Investimentos + Lucros na Alienação de Valores e Bens
+= RECEITAS NÃO OPERACIONAIS + Rendas de Aluguéis + Outras Receitas não Operacionais + Lucros na Alienação de Investimentos + Lucros na Alienação de Valores e Bens + Ganhos de Capital
 
 b) Bancos de Desenvolvimento = RECEITAS OPERACIONAIS + Rendas de Operações de Crédito + Rendas de Empréstimos e Financiamentos + Rendas de Empréstimos e Financiamentos + Rendas de Financiamentos Rurais + Outras Rendas de Operações (-)Despesas de Obrigações por Repasses – Banco Central (-)Despesas de Obrigações por Repasses – BNH (-)Despesas de Obrigações por Repasses – BNDES (-)Despesas de Obrigações por Repasses – FINAME (-)Despesas de Obrigações por Repasses – FINEP (-)Despesas de Obrigações por Repasses – Outras Instituições (-)Despesas de Obrigações por Empréstimos Externos + Rendas de Serviços Bancários + Rendas de Valores Mobiliários + Rendas de Arrendamento Mercantil + Outras Receitas Operacionais + Resultado de Transações com Valores e Bens + Lucros na Alienação de Bens Arrendados + Lucros na Cessão de Direitos Creditórios + Lucros com Participações Societárias +Lucros com Títulos de Renda Fixa + Lucros com Títulos de Renda Variável + Lucros na Alienação de Debêntures (-)Prejuízos com Títulos de Renda Fixa (\*\*)
 
@@ -32,9 +32,7 @@ c) Bancos de Investimento = RECEITAS OPERACIONAIS + Rendas de Financiamentos + R
 
 + Outras Rendas Operacionais
 
-= RECEITAS NÃO OPERACIONAIS
-
-+ Lucros não Operacionais com Empresas Ligadas + Recuperação de Créditos Compensados + Outras Rendas não Operacionais (-)Despesas com Recursos para Repasses (-)Despesas com Recursos Externos (-)Prejuízo em Operações Financeiras (\*)
+= RECEITAS NÃO OPERACIONAIS + Ganhos de Capital + Lucros não Operacionais com Empresas Ligadas + Recuperação de Créditos Compensados + Outras Rendas não Operacionais (-)Despesas com Recursos para Repasses (-)Despesas com Recursos Externos (-)Prejuízo em Operações Financeiras (\*)
 
 d) Sociedades de Crédito, Financiamento e Investimento = RECEITAS OPERACIONAIS + Rendas de Financiamentos + Rendas de Refinanciamentos + Rendas de Repasses + Rendas de Títulos e Valores Mobiliários + Rendas de Cessão de Créditos + Rendas de Prestação de Serviços + Lucros em Operações Financeiras + Lucros Operacionais com Empresas Ligadas + Ágios na Colocação de Letras + Ajustes de Investimentos em Coligadas e Controladas + Aprovisionamentos, Ajustes e Reversões do Exercício + Outras Rendas Operacionais
 
@@ -44,17 +42,13 @@ e) Sociedades de Arrendamento Mercantil = RECEITAS OPERACIONAIS + Rendas de Arre
 
 + Outras Rendas Operacionais
 
-= RECEITAS NÃO OPERACIONAIS
-
-+ Lucros não Operacionais com Empresas Ligadas + Recuperação de Créditos Compensados + Outras Rendas não Operacionais (-)Despesas com Recursos de Debêntures - Com Recursos em Moeda Estrangeira (-)Despesas com Recursos para Arrendamentos - Com Recursos em Moeda Estrangeira - Com Repasses de Recursos Governamentais - Com Repasses de Recursos Externos (-)Prejuízos em Operações Financeiras (\*)
+= RECEITAS NÃO OPERACIONAIS + Ganhos de Capital + Lucros não Operacionais com Empresas Ligadas + Recuperação de Créditos Compensados + Outras Rendas não Operacionais (-)Despesas com Recursos de Debêntures - Com Recursos em Moeda Estrangeira (-)Despesas com Recursos para Arrendamentos - Com Recursos em Moeda Estrangeira - Com Repasses de Recursos Governamentais - Com Repasses de Recursos Externos (-)Prejuízos em Operações Financeiras (\*)
 
 f) Sociedades Corretoras = RECEITAS OPERACIONAIS + Rendas de Repasses + Rendas de Títulos e Valores Mobiliários + Rendas de Prestação de Serviços + Lucros em Operações Financeiras. + Lucros Operacionais com Empresas Ligadas + Ajustes de InvestÍmentos em Coligadas e Controladas + Aprovisionamentos, Ajustes e Reversões do Exercício + Outras Rendas Operacionais = RECEITAS NÃO OPERACIONAIS + Ganhos de Capital + Lucros não Operacionais com Empresas Ligadas + Recuperação de Créditos Compensados + Outras Rendas não Operacionais (-) Despesas com Recursos para Repasses (-)Prejuízos em Operações Financeiras (\*)
 
 g) Sociedades Distribuidoras = RECEITAS OPERACIONAIS + Rendas de Repasses + Rendas de Títulos e Valores Mobiliários + Rendas de Prestação de Serviços + Lucros em Operações Financeiras + Lucros Operacionais com Empresas Ligadas + Ajustes de Investimentos em Coligadas e Controladas + Aprovisjonamentos Ajustes e Reversões do Exercício + Outras Rendas Operacionais
 
-= RECEITAS NÃO OPERACIONAIS
-
-+ Lucros não Operacionais com Empresas Ligadas + Recuperação de Créditos Compensados + Outras Rendas não Operacionais
+= RECEITAS NÃO OPERACIONAIS + Ganhos de Capital + Lucros não Operacionais com Empresas Ligadas + Recuperação de Créditos Compensados + Outras Rendas não Operacionais
 
 (-)Despesas com Recursos para Repasses (-)Prejuízos em Operações Financeiras (\*)
 

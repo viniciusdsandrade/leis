@@ -30,6 +30,10 @@ SEÇÃO: Repasses de Empréstimos Externos – 8
 
 1 — O processo relativo autorização para captar ou repassar recursos externos deve ser instruído com solicitação elaborada, no que couber, de acordo com o disposto em 13-7- 5 e 13-10-1, contendo as seguintes informações: (\*)
 
+a) valor em moeda estrangeira;
+
+b) condições contratuais (prazo, comissão, juros, forma de pagamento etc.);
+
 c) atividade da beneficiária;
 
 d) garantias a serem recebidas;
@@ -41,6 +45,10 @@ CAPÍTULO: Instrução de Processos – 17
 SEÇÃO: Repasses de Empréstimos Externos – 34
 
 1 — O processo relativo à autorização para captar ou repassar recursos externos deve ser instruído com solicitação elaborada, no que couber, de acordo com o disposto em 16-9- 9 e 16-17-1, contendo as seguintes informações:
+
+a) valor em moeda estrangeira;
+
+b) condições contratuais (prazo, comissão, juros, forma de pagamento etc.);
 
 c) atividade da beneficiária;
 

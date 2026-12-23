@@ -182,6 +182,10 @@ g) na hipótese em que devida a devolução das quantias depositadas no Banco Ce
 
 TÍTULO: BANCOS DE INVESTIMENTO – 18
 
+CAPÍTULO: Capital – 2
+
+SEÇÃO: Normas Gerais – 1
+
 7 — Os aumentos de capital do banco podem ser realizados, também, mediante incorporação de reservas ou de lucros acumulados. (Res. 18-IV-a)
 
 8 — Por ocasião dos aumentos de capital, fusões, incorporações, transferências de controle ou outros atos que impliquem mudança de composição societária, o banco deve encaminhar ao Banco Central/Central de Recepção de Documentos, no prazo máximo de 15 (quinze) dias da data em que ocorrer qualquer modificação na posição anteriormente informada, mapa de composição de capital, na forma do documento n. 1 deste capítulo, discriminando: (Circ. 518-2 e 5; Circ. 624-1; Circ. 734)
@@ -209,6 +213,10 @@ b) quando essa informação já tenha sido apresentada. (Circ. 624-2-b)
 11 — O banco credenciado como companhia aberta pode emitir, desde que previamente autorizado pelo Banco Central, ações preferenciais ao portador sem direito a voto. (Res. 201-I e IX; Res. 457-I)
 
 TÍTULO: BANCOS DE INVESTIMENTO – 18
+
+CAPÍTULO: Capital – 2
+
+SEÇÃO: Normas Gerais – 1
 
 12 — O total das ações preferenciais sem direito a voto, nas formas nominativa e ao portador, não pode exceder a 50% (cinqüenta por cento) do capital social. (Res. 201-III; Circ. 356)
 
@@ -238,11 +246,19 @@ c) o ingresso de recursos em moeda estrangeira deve ser considerado pelo seu val
 
 TÍTULO: BANCOS DE INVESTIMENTO – 18
 
+CAPÍTULO: Capital – 2
+
+SEÇÃO: Normas Gerais – 1
+
 d) a contrapartida deve ser em espécie e não pode estar vinculada a outras operações, devendo ter ingressado no País nos 6 (seis) meses que antecederem à data da autorização da Comissão de Valores Mobiliários. (Res. 755-V-f)
 
 19 — Ao banco não é facultada a utilização da prerrogativa prevista no artigo 168 da Lei n. 6.404/76, de fazer constar, do seu estatuto social, autorização para aumento do capital social, independentemente de reforma estatutária. (Circ. 890-2)
 
 TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
+
+CAPÍTULO: Capital – 2
+
+SEÇÃO: Normas Gerais – 1
 
 1 — O recolhimento das quantias recebidas na subscrição inicial e nos aumentos de capital em espécie da sociedade de crédito, financiamento e investimento pode ser efetuado em moeda corrente, em Letras do Banco Central (LBC), em Letras do Tesouro Nacional (LTN) e/ou em Obrigações do Tesouro Nacional (OTN). (Res. 1.287-I) (\*)
 
@@ -269,6 +285,10 @@ g) na hipótese em que devida a devolução das quantias depositadas no Banco Ce
 5 — Por ocasião dos aumentos de capital, fusões, incorporações, transferências de controle ou outros atos que impliquem mudança de composição societária, a sociedade deve encaminhar ao Banco Central/Central de Recepção de Documentos, no prazo máximo de 15 (quinze) dias da data em que ocorrer qualquer modificação na posição anteriormente informada, mapa de composição de capital, na forma do documento n. 1 deste capítulo, discriminando: (Circ. 518-2 e ; Circ. 624-1; Circ. 734)
 
 TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
+
+CAPÍTULO: Capital – 2
+
+SEÇÃO: Normas Gerais – 1
 
 a) o acionista controlador ou os acionistas que compõem o grupo controlador, independentemente do percentual de participação na forma prevista no artigo 116 da Lei n. 6.404, de 15.12.76: (Circ. 518-2-a; Circ. 624-1)
 
@@ -300,6 +320,10 @@ b) quando essa informação já tenha sido apresentada. (Circ. 624-2-b)
 
 TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
 
+CAPÍTULO: Capital – 2
+
+SEÇÃO: Normas Gerais – 1
+
 12 — Para obter autorização de emissão de ações preferenciais ao portador sem direito a voto, a sociedade deve submeter previamente ao Banco Central/Departamento de Organização do Mercado de Capitais (DEORC) ou Departamento Regional a que estiver jurisdicionada a sede da instituição a proposta da alteração estatutária a ser apresentada à assembléia geral de acionistas. (Res. 201-V; Circ. 556)
 
 13 — O Banco Central, ao examinar o pedido de que trata o item anterior, pode deixar de atendê-lo quando: (Res. 201-VIII)
@@ -326,6 +350,10 @@ d) a contrapartida deve ser em espécie e não pode estar vinculada a outras ope
 
 TÍTULO: SOCIEDADES CORRETORAS – 20
 
+CAPÍTULO: Capital – 2
+
+SEÇÃO: Normas Gerais – 1
+
 1 — O recolhimento das quantias recebidas na subscrição inicial e nos aumentos de capital em espécie da sociedade corretora pode ser efetuado em moeda corrente, em Letras do Banco Central (LBC), em Letras do Tesouro Nacional (LTN) e/ou em Obrigações do Tesouro Nacional (OTN). (Res. 1.287-I) (\*)
 
 2 — As quantias recebidas dos subscritores são recolhidas ao Banco Central, isolada ou conjuntamente, no prazo de até 5 (cinco) dias do seu recebimento. (Res. 1.287-II) (\*)
@@ -351,6 +379,10 @@ g) na hipótese em que devida a devolução das quantias depositadas no Banco Ce
 5 — Por ocasião dos aumentos de capital, fusões, incorporações, transferências de controle ou outros atos que impliquem mudança de composição societária, a sociedade deve encaminhar ao Banco Central/Central de Recepção de Documentos, no prazo máximo de 15 (quinze) dias da data em que ocorrer qualquer modificação na posição anteriormente informada, mapa de composição de capital, na forma do documento n. 1 deste capítulo, discriminando: (Circ. 518-2 e 5; Circ. 624-1; Circ. 734)
 
 TÍTULO: SOCIEDADES CORRETORAS – 20
+
+CAPÍTULO: Capital – 2
+
+SEÇÃO: Normas Gerais – 1
 
 a) o acionista controlador ou os acionistas que compõem o grupo controlador, independentemente do percentual de participação na forma prevista no artigo 116 da Lei n. 6.404, de 15.12.76; (Circ. 518-2-a; Circ. 624-1)
 
@@ -382,11 +414,19 @@ c) o ingresso de recursos em moeda estrangeira deve ser considerado pelo seu val
 
 TÍTULO: SOCIEDADES CORRETORAS – 20
 
+CAPÍTULO: Capital – 2
+
+SEÇÃO: Normas Gerais – 1
+
 d) a contrapartida deve ser em espécie e não pode estar vinculada a outras operações, devendo ter ingressado no País nos 6 (seis) meses que antecederem à data da autorização da Comissão de Valores Mobiliários. (Res. 755-V-f)
 
 9 — À sociedade não é facultada a utilização da prerrogativa prevista no artigo 168 da Lei n. 6.404/76, de fazer constar, do seu estatuto social, autorização para aumento do capital social, independentemente de reforma estatutária. (Circ. 890-2)
 
 TÍTULO: SOCIEDADES DISTRIBUIDORAS – 21
+
+CAPÍTULO: Capital – 2
+
+SEÇÃO: Normas Gerais – 1
 
 1 — O recolhimento das quantias recebidas na subscrição inicial e nos aumentos de capital em espécie da sociedade distribuidora pode ser efetuado em moeda corrente, em Letras do Banco Central (LBC), em Letras do Tesouro Nacional (LTN) e/ou em Obrigações do Tesouro Nacional (OTN). (Res. 1.287-I) (\*)
 
@@ -413,6 +453,10 @@ g) na hipótese em que devida a devolução das quantias depositadas no Banco Ce
 5 — Por ocasião dos aumentos de capital, fusões, incorporações, transferências de controle ou outros atos que impliquem mudança de composição societária, a sociedade deve encaminhar ao Banco Central/Central de Recepção de Documentos, no prazo máximo de 15 (quinze) dias da data em que ocorrer qualquer modificação na posição anteriormente informada, mapa de composição de capital, na forma do documento n. 1 deste capítulo, discriminando: (Circ. 518-2 e 5; Circ. 624-1; Circ. 734)
 
 TÍTULO: SOCIEDADES DISTRIBUIDORAS – 21
+
+CAPÍTULO: Capital – 2
+
+SEÇÃO: Normas Gerais – 1
 
 a) o acionista controlador ou os acionistas que compõem o grupo controlador, independentemente do percentual de participação, na forma prevista no artigo 116 da Lei n. 6.404, de 15.12.76; (Circ. 518-2-a; Circ. 624-1)
 
@@ -444,11 +488,19 @@ c) o ingresso de recursos em moeda estrangeira deve ser considerado pelo seu val
 
 TÍTULO: SOCIEDADES DISTRIBUIDORAS – 21
 
+CAPÍTULO: Capital – 2
+
+SEÇÃO: Normas Gerais – 1
+
 d) a contrapartida deve ser em espécie e não pode estar vinculada a outras operações, devendo ter ingressado no País nos 6 (seis) meses que antecederem a data da autorização da Comissão de Valores Mobiliários. (Res. 755-V-f)
 
 9 — A sociedade não é facultada a utilização da prerrogativa prevista no artigo 168 da Lei n. 6.404/76, de fazer constar, do seu estatuto social, autorização para aumento do capital social, independentemente de reforma estatutária. (Circ. 890-2)
 
 TÍTULO: SOCIEDADES DE ARRENDAMENTO MERCANTIL – 24
+
+CAPÍTULO: Capital – 2
+
+SEÇÃO: Normas Gerais – 1
 
 1 — O recolhimento das quantias recebidas na subscrição inicial e nos aumentos de capital em espécie da sociedade de arrendamento mercantil pode ser efetuado em moeda corrente, em Letras do Banco Central (LBC), em Letras do Tesouro Nacional (LTN) e/ou em Obrigações do Tesouro Nacional (OTN). (Res. 1.287-I) (\*)
 
@@ -475,6 +527,10 @@ g) na hipótese em que devida a devolução das quantias depositadas no Banco Ce
 5 — Por ocasião dos aumentos de capital, fusões, incorporações, transferências de controle ou outros atos que impliquem mudança de composição societária, a sociedade deve encaminhar ao Banco Central/Central de Recepção de Documentos, no prazo máximo de 15 (quinze) dias da data em que ocorrer qualquer modificação na posição anteriormente informada, mapa de composição de capital, na forma do documento n. 1 deste capítulo, discriminando: (Circ. 518-2 e 5; Circ. 624-1; Circ. 734)
 
 TÍTULO: SOCIEDADES DE ARRENDAMENTO MERCANTIL – 24
+
+CAPÍTULO: Capital – 2
+
+SEÇÃO: Normas Gerais – 1
 
 a) o acionista controlador ou os acionistas que compõem o grupo controlador, independentemente do percentual de participação na forma prevista no artigo 116 da Lei n. 6.404, de 15.12.76; (Circ. 518-2-a; Circ. 624-1)
 
@@ -505,6 +561,10 @@ b) quando essa informação já tenha sido apresentada. (Circ. 624-2-b)
 11 — Para obter autorização de emissão de ações preferenciais ao portador sem direito a voto, a sociedade deve submeter previamente ao Banco Central/Departamento de Organização do Mercado de Capitais (DEORC) ou Departamento Regional a que estiver
 
 TÍTULO: SOCIEDADES DE ARRENDAMENTO MERCANTIL – 24
+
+CAPÍTULO: Capital – 2
+
+SEÇÃO: Normas Gerais – 1
 
 jurisdicionada a sede da instituição a proposta da alteração estatutária a ser apresentada à assembléia geral de acionistas. (Res. 201-V; Circ. 556)
 
@@ -908,6 +968,10 @@ SEÇÃO: Subarrendamentos – 9 (\*)
 
 TÍTULO: SOCIEDADES DE CRÉDITO IMOBILIÁRIO – 27
 
+CAPÍTULO: Capital – 2
+
+SEÇÃO: Normas Gerais – 1
+
 1 — Na subscrição do capital inicial da sociedade de crédito imobiliário, e na de seus aumentos, é exigida, sempre, no ato, a realização de pelo menos 50% (cinqüenta por cento) do montante subscrito, em moeda corrente. (Res. 20-VII e VII-a)
 
 2 — O remanescente, quando houver, deve ser integralizado, em moeda corrente, dentro de 1 (um) ano, da data de emissão da carta patente ou do despacho aprobatório do aumento do capital social, conforme o caso. (Res. 20-VII e VII-a)
@@ -935,6 +999,10 @@ g) na hipótese em que devida a devolução das quantias depositadas no Banco Ce
 6 — O recolhimento previsto no item 4, quando em moeda corrente, pode ser efetuado junto ao Banco do Brasil S.A., nas praças em que o Banco Central não mantenha dependências operacionais. (Circ. 989) (\*)
 
 TÍTULO: SOCIEDADES DE CRÉDITO IMOBILIÁRIO – 27
+
+CAPÍTULO: Capital – 2
+
+SEÇÃO: Normas Gerais – 1
 
 7 — Os aumentos de capital da sociedade podem ser realizados, também, mediante incorporação de reservas ou de lucros acumulados. (Res. 20-VIII)
 
@@ -964,6 +1032,10 @@ b) quando essa informação já tenha sido apresentada. (Circ. 624-2-b)
 
 TÍTULO: SOCIEDADES DE CRÉDITO IMOBILIÁRIO – 27
 
+CAPÍTULO: Capital – 2
+
+SEÇÃO: Normas Gerais – 1
+
 12 — O total das ações preferenciais sem direito a voto, nas formas nominativa e ao portador, não pode exceder a 50% (cinqüenta por cento) do capital social. (Res. 201-III; Circ. 356)
 
 13 — A emissão de ações preferenciais ao portador pode ser feita em virtude de aumento de capital, conversão de ações ordinárias ou de ações preferenciais nominativas. (Res. 201-II e VI)
@@ -991,6 +1063,10 @@ b) a contrapartida de recursos externos pode ser feita sob a forma de empréstim
 c) o ingresso de recursos em moeda estrangeira deve ser considerado pelo seu valor correspondente em moeda nacional na data do fechamento do câmbio; (Res. 755-V-e)
 
 TÍTULO: SOCIEDADES DE CRÉDITO IMOBILIÁRIO – 27
+
+CAPÍTULO: Capital – 2
+
+SEÇÃO: Normas Gerais – 1
 
 d) a contrapartida deve ser em espécie e não pode estar vinculada a outras operações, devendo ter ingressado no País nos 6 (seis) meses que antecederem à data da autorização da Comissão de Valores Mobiliários. (Res. 755-V-f)
 

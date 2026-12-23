@@ -38,7 +38,7 @@ IV — ―natureza da operação‖
 
 – seguido da descrição da natureza relativa ao cliente;
 
-inscrito o número-código apropriado;
+— no campo ―14 — CÓDIGO DA NATUREZA DA OPERAÇÃO‖ deverá ser inscrito o número-código apropriado;
 
 V — entrega, pelo exportador, das cambiais relativas aos juros — deve ser
 
@@ -76,7 +76,7 @@ IV — ―natureza da operação‖
 
 — no campo para descrição da natureza da operação cambial deverá ser indicado ―RENDAS DE CAPITAIS — JUROS DE EXPORTAÇÃO DE SERVIÇOS‖ (seguido da descrição da natureza do cliente, na forma do ―Manual de Preenchimento e Utilização de Formulários de Contratos de Câmbio‖);
 
-inscrito o código ―35398‖ — seguido do código relativo à natureza do cliente e do dígito ―O‖;
+— no campo ―14 — CÓDIGO DA NATUREZA DA OPERAÇÃO‖ deverá ser inscrito o código ―35398‖ — seguido do código relativo à natureza do cliente e do dígito ―O‖;
 
 V — liquidação do câmbio — com base no recebimento do respectivo valor em moeda estrangeira.
 

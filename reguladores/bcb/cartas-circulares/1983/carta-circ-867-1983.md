@@ -68,6 +68,8 @@ TÍTULO: BANCOS DE DESENVOLVIMENTO – 13
 
 CAPÍTULO: Normas Operacionais – 6
 
+SEÇÃO: Disposições Preliminares – 1
+
 mercantil;
 
 b) os empréstimos ou adiantamentos concedidos às pessoas jurídicas de que participem membros dos Conselho Fiscal e Consultivo, seus cônjuges ou parentes até o segundo grau. 4 — Os impedimentos legais e regulamentares, relativos a empréstimos e adiantamentos, estendem-se também aos membros suplentes, considerado que as vedações são decorrentes da eleição para membro suplente, e não do eventual exercício efetivo das funções. 5 — Os empréstimos ou adiantamentos concedidos aos diretores, membros de conselhos — bem como aos respectivos suplentes — seus cônjuges ou parentes até o segundo grau, antes da posse, devem ser liquidados impreterivelmente nos vencimentos. 6 — A concessão de empréstimo ou adiantamento a diretores do banco, a membros de seu conselho consultivo, administrativo, fiscal ou semelhante, bem como aos respectivos cônjuges, constitui crime e sujeita os rssponsáveis pela transgressão à pena de reclusão de um a quatro anos, aplicando-se, no que couber, o Código Penal e o Código de Processo Penal, nos termos do artigo 34, § 1o., da Lei 4.595/64. 7 — O banco de desenvolvimento deve instituir registros especiais, em que se relacionem os nomes das pessoas físicas e jurídicas impedidas de operar com o banco, tendo em vista as vedações legais sobre empréstimos e adiantamentos. 8 — O registro de que trata o item anterior deve ser organizado e mantido rigorosamente em dia, contemplando:
@@ -92,11 +94,15 @@ TÍTULO: BANCOS DE DESENVOLVIMENTO – 13
 
 CAPÍTULO: Normas Operacionais – 6
 
+SEÇÃO: Disposições Preliminares – 1
+
 planos e orçamentos anuais. 11 — É vedado ao banco de desenvolvimento acolher aplicações das entidades da Administração Federal Indireta e das Fundações supervisionadas pela União, quer em títulos federais ou em quaisquer outros títulos públicos ou privados, bem como em depósitos de aviso prévio ou a prazo fixo, visto que essas entidades somente podem efetuar aplicações de suas disponibilidades financeiras em títulos federais, através do Banco Central, conforme estabelece o art. 2o. do Decreto-lei n. 1.290, de 03.12.73. 12 — É infringência ao disposto no item anterior será caracterizada como infração grave, sujeitando os administradores responsáveis da instituição financeira às penalidades previstas nos incisos III e IV do art. 44 da Lei n. 4.595, de 31.12.64. 13 — O banco de desenvolvimento deve adotar o procedimento de comprovação de ocorrência de homonímia, a que se refere o Decreto n. 85.708, de 10.02.81, na realização de suas operações. (\*)
 
 TÍTULO: BANCOS COMERCIAIS – 16
 
 CAPÍTULO: Normas Operacionais – 7
+
+SEÇÃO: Disposições Preliminares – 1
 
 1 — Para efeito deste Título, as operações do banco comercial são grupadas da seguinte forma:
 
@@ -110,6 +116,8 @@ TÍTULO: BANCOS COMERCIAIS – 16
 
 CAPÍTULO: Normas Operacionais – 7
 
+SEÇÃO: Disposições Preliminares – 1
+
 — Custódia de títulos e valores; — Aluguel de cofres;
 
 d) Prestação de serviços — compreendem aquelas em que, em decorrência de convênios, o banco comercial atua na arrecadação de tributos, pagamentos, recebimentos e outras atividades de interesse de órgãos públicos, concessionários de serviços públicos ou empresas privadas: — Arrecadação de tributos federais, estaduais e municipais; — Recebimentos diversos (Previdência Social, FGTS, FUNRURAL, PIS, contas de luz, gás, água, telefone, prêmios do seguros, contas de serviços públicos); — Agente Fiduciário; — Registro obrigatório de títulos; — Colocação de ações novas no mercado primário; — Serviços procuratórios; — Serviços a instituições financeiras e a empresas de atividades complementares ou subsidiárias, inclusive as de turismo, cartão-de-crédito, administração de bens, armazéns gerais e bureaux de camputação. 2 — É vedado ao banco comercial acolher aplicações das entidades da Administração Federal Indireta e das Fundações supervisionadas pela União, quer em títulos federais ou em quaisquer outros títulos públicos ou privados, bem como em depósitos de aviso prévio ou a prazo fixo, visto que essas entidades somente podem efetuar aplicações de suas disponibilidades financeiras em títulos federais, através do Banco Central, conforme estabelece o art. 2o. do Decreto-lei n. 1.290, de 03.12.73. 3 — A infringência ao disposto no item anterior será caracterizada como infração grave, sujeitando os administradores responsáveis da instituição financeira às penalidades previstas nos incisos III e IV do art. 44 da Lei n. 4.595, de 31.12.64. 4 — O banco comercial deve adotar o procedimento de comprovação de ocorrência de homonísia, a que se refere o Decreto n. 85.708, de 10.02.81, na realização de suas operações. (\*)
@@ -117,6 +125,8 @@ d) Prestação de serviços — compreendem aquelas em que, em decorrência de c
 TÍTULO: COOPERATIVAS DE CRÉDITO – 17
 
 CAPÍTULO: Normas Operacionais – 8
+
+SEÇÃO: Disposições Preliminares – 1
 
 1 — São denominados atos cooperativos os praticados mutuamente entre as cooperativas de crédito e seus associados, para a consecução dos objetivos sociais. 2 — O ato cooperativo não implica operação de mercado, nem contrato de compra e venda de produto ou mercadoria. 3 — Para efeito deste Título, as operações das cooperativas de crédito são grupadas da seguinte forma:
 

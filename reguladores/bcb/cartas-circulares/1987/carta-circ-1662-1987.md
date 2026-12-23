@@ -31,32 +31,8 @@ CAPÍTULO: Cartas-Circulares Não Codificadas – 3
 
 SEÇÃO:
 
-ANEXO I INSTRUÇÕES
+ANEXO I INSTRUÇÕES 1. Este demonstrativo mensal deverá ser assinado pelo Diretor responsável e remetido às Representações Regionais do Banco Central ou a sua Sede em Brasília, até o 5º (quinto) dia útil do mês subseqüente ao da posição a que se referir. 2. Para efeito de preenchimento deste formulário, os valores dos títulos de renda fixa deverão ser atualizados até o fim do mês a que se referirem. 3. Durante o preenchimento, não utilizar vírgulas ou casas decimais, exceto no campo 23, onde o valor da quota deverá ser apresentado com 5 (cinco) casas decimais. 4. Quando da reprodução deste formulário, deverão ser observados os seguintes procedimentos: - obedecer rigorosamente os padrões de dimensão, formato e estrutura. - imprimir também o verso, para que não se percam as instruções. OUTROS (Discriminação das informações do campo 15)
 
-remetido às Representações Regionais do Banco Central ou a sua Sede em Brasília, até o 5º
+INSTRUÇÕES ANEXO II 1. Este demonstrativo mensal deverá ser assinado pelo Diretor responsável e remetido às Representações Regionais do Banco Central ou a sua Sede em Brasília, até o 5º (quinto) dia útil do mês subseqüente ao da posição a que se referir. 2. AÇÕES - Para efeito de preenchimento deste formulário, o valor da carteira de ações deverá ser apurado a preços de mercado. 3. TÍTULOS DE RENDA FIXA - Os valores deverão ser atualizados até o final do mês a que se referirem. 4. NEGÓCIOS COM AÇÕES - MERCADO PRIMÁRIO - Todas as compras de ações novas, provenientes de emissões públicas registradas na Comissão de Valores Mobi liários ou mesmo no exercício de direitos de subscrição, deverão ser anotadas exclusivamente no campo 26. 5. Durante o preenchimento, não utilizar vírgulas ou decimais, exceto no campo 23, onde o valor da quota deverá ser apresentado com 5 (cinco) casas decimais. 6. Quando da reprodução deste formulário, deverão ser observados os seguintes procedimentos: - obedecer rigorosamente os padrões de dimensão, formato e estrutura. - imprimir também o verso, para que não se percam as instruções. OUTROS (Discriminação das informações do campo 14)
 
-2. Para efeito de preenchimento deste formulário, os valores dos títulos de renda fixa deverão ser atualizados até o fim do mês a que se referirem. 3. Durante o preenchimento, não utilizar vírgulas ou casas decimais, exceto no campo 23, onde o valor da quota deverá ser apresentado com 5 (cinco) casas decimais. 4. Quando da reprodução deste formulário, deverão ser observados os seguintes
-
-- obedecer rigorosamente os padrões de dimensão, formato e estrutura.
-
-OUTROS (Discriminação das informações do campo 15)
-
-INSTRUÇÕES ANEXO II
-
-remetido às Representações Regionais do Banco Central ou a sua Sede em Brasília, até o 5º
-
-2. AÇÕES - Para efeito de preenchimento deste formulário, o valor da carteira de ações deverá ser apurado a preços de mercado. 3. TÍTULOS DE RENDA FIXA - Os valores deverão ser atualizados até o final do mês a que se referirem. 4. NEGÓCIOS COM AÇÕES - MERCADO PRIMÁRIO - Todas as compras de ações novas, provenientes de emissões públicas registradas na Comissão de Valores Mobi liários ou mesmo no exercício de direitos de subscrição, deverão ser anotadas exclusivamente no campo 26. 5. Durante o preenchimento, não utilizar vírgulas ou decimais, exceto no campo 23, onde o valor da quota deverá ser apresentado com 5 (cinco) casas decimais. 6. Quando da reprodução deste formulário, deverão ser observados os seguintes
-
-- obedecer rigorosamente os padrões de dimensão, formato e estrutura.
-
-OUTROS (Discriminação das informações do campo 14)
-
-ANEXO III INSTRUÇÕES
-
-remetido às Representações Regionais do Banco Central ou a sua Sede, em Brasília, até o 5º
-
-2. Para efeito de preenchimento deste formulário, os valores dos títulos de renda fixa deverão ser atualizados até o fim do mês a que se referirem. 3. Durante o preenchimento, não utilizar vírgulas ou decimais, exceto no campo 27, onde o valor da quota deverá ser apresentado com 5 (cinco) casas decimais. 4. Quando da reprodução deste formulário, deverão ser observados os seguintes
-
-- obedecer rigorosamente os padrões da dimensão, formato e estrutura.
-
-OUTROS (Discriminação das informações do campo 19)
+ANEXO III INSTRUÇÕES 1. Este demonstrativo mensal deverá ser assinado pelo Diretor responsável e remetido às Representações Regionais do Banco Central ou a sua Sede, em Brasília, até o 5º (quinto) dia útil do mês subseqüente ao da posição a que se referir. 2. Para efeito de preenchimento deste formulário, os valores dos títulos de renda fixa deverão ser atualizados até o fim do mês a que se referirem. 3. Durante o preenchimento, não utilizar vírgulas ou decimais, exceto no campo 27, onde o valor da quota deverá ser apresentado com 5 (cinco) casas decimais. 4. Quando da reprodução deste formulário, deverão ser observados os seguintes procedimentos: - obedecer rigorosamente os padrões da dimensão, formato e estrutura. - imprimir também o verso, para que não se percam as instruções. OUTROS (Discriminação das informações do campo 19)

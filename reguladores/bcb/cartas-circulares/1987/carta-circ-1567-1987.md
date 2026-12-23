@@ -62,6 +62,10 @@ d) não haver sofrido protestos de títulos e nem ter sido condenado em ação j
 
 TÍTULO: CAIXAS ECONÔMICAS – 11
 
+CAPÍTULO: Administração – 4
+
+SEÇÃO:
+
 e) não estar incluído no Cadastro de Emitentes de Cheques sem Fundo; (Res. 1.021–IV–e)
 
 f) não ser falido, concordatário ou insolvente, nem ter pertencido à administração de firmas ou sociedades que se tenham subordinado àqueles regimes; (Res. 1.021–IV–f)
@@ -86,6 +90,10 @@ capítulo, observado o disposto no MNI 16–17–1–2. (Res. 1.021–VII; Circ.
 
 TÍTULO: CAIXAS ECONÔMICAS – 11
 
+CAPÍTULO: Administração – 4
+
+SEÇÃO:
+
 11 – A observância da determinação acima deverá constar da ata do conclave deliberativo da eleição ou, no caso de nomeação, será objeto de declaração expressa, apresentada na instrução do processo. (Circ. 1.105–1–c)
 
 12 – Os atos relativos à eleição ou nomeação serão recusados pelo Banco Central quando não atendidas as condições de aceitação prévia para o exercício dos cargos. (Circ. 1.105– 1–d)
@@ -105,6 +113,10 @@ TÍTULO: CAIXAS ECONÔMICAS – 11
 19 – Ressalva-se das disposições contidas neste capítulo a Caixa Econômica Federal, cujos administradores são escolhidos na forma da legislação em vigor. (Res. 1.021–XI)
 
 TÍTULO: BANCOS DE DESENVOLVIMENTO – 13
+
+CAPÍTULO: Administração – 4
+
+SEÇÃO:
 
 1 – O banco de desenvolvimento esta sujeito às normas de organização e de administração previstas na legislação específica, na legislação referente às sociedades anônimas e, no que couber, às demais normas aplicáveis às sociedades mercantis em geral. (Res. 469)
 
@@ -132,6 +144,10 @@ b) não estar impedido por lei especial, nem ter sido condenado por crime falime
 
 TÍTULO: BANCOS DE DESENVOLVIMENTO – 13
 
+CAPÍTULO: Administração – 4
+
+SEÇÃO:
+
 c) não estar inabilitado para cargos de administração em instituições financeiras e demais entidades autorizadas a funcionar pelo Banco Central, sociedade seguradora, entidades de previdência privada ou companhias abertas; (Res. 1.021–IV–c)
 
 d) não haver sofrido protestos de títulos e nem ter sido condenado em ação judicial de cobranças; (Res. 1.021–IV-d)
@@ -155,6 +171,10 @@ h) não exercer cargo de direção em cooperativa de crédito ou cooperativa mis
 11 – O Banco Central decidirá aceitar ou recusar o nome do eleito que não atender às condições para a posse e para e exercício de cargos de administração de instituições financeiras ou funções em órgãos consultivos, fiscais e semelhantes. (Res. 394-11– § 1o.)
 
 TÍTULO: BANCOS DE DESENVOLVIMENTO – 13
+
+CAPÍTULO: Administração – 4
+
+SEÇÃO:
 
 12 – Deverá o banco de desenvolvimento submeter ao Banco Central, previamente à sua eleição ou nomeação, o nome das pessoas pretendentes a cargos de órgãos estatutários. (Circ. 1.105–1–a)
 
@@ -182,6 +202,10 @@ art. 40 – § único)
 
 TÍTULO: BANCOS DE DESENVOLVIMENTO – 13
 
+CAPÍTULO: Administração – 4
+
+SEÇÃO:
+
 sujeito, sem prejuízo das sanções administrativas ou civis cabíveis, à multa igual, ao dobro do valor do empréstimo ou adiantamento concedido. (Lei 4.595/64 – art. 13)
 
 23 – A administração do banco e desenvolvimento deve dispor, obrigatoriamente, de setores especializados em: (Res. 394–9)
@@ -199,6 +223,10 @@ c) serviços jurídicos;
 26 – Ressalva-se das disposições cumpridas neste capítulo o Banco Nacional de Desenvolvimento Econômico e Social (BNDES), cujos administradores são escolhidos na forma da legislação em vigor. (Res. 1.021–XI)
 
 TÍTULO: BANCOS COMERCIAIS – 16
+
+CAPÍTULO: Administração – 4
+
+SEÇÃO:
 
 1 – O banco comercial está sujeito às normas de organização e de administração previstas na legislação específica, na legislação referente às sociedades anônimas e, no que couber, às demais normas aplicáveis às sociedades mercantis em geral. (Res. 469)
 
@@ -226,6 +254,10 @@ a) ter reputação ilibada, aferida através do exame de informações cadastrai
 
 TÍTULO: BANCOS COMERCIAIS – 16
 
+CAPÍTULO: Administração – 4
+
+SEÇÃO:
+
 b) não estar impedido por lei especial, nem ter sido condenado por crime falimentar, de prevaricação, de corrupção, ativa ou passiva, de concussão, de peculato contra a economia popular, a fé pública ou a propriedade, ou pena criminal que vede, ainda que temporariamente, o acesso a cargos públicos; (Res. 1.021–IV–b)
 
 c) não estar inabilitado para cargos de administração em instituições financeiros e demais entidades autorizadas a funcionar pelo Banco Central, sociedades seguradoras, entidades de previdência privada ou companhias abertas; (Res. 1.021–IV–c)
@@ -249,6 +281,10 @@ capítulo e da documentação indicada na seção 16–17–4, observado o dispo
 10 – Não pode ser eleito para o Conselho Fiscal membro de órgão de administração e empregado do banco ou de sociedade controlada ou do mesmo grupo, bem como o cônjuge ou parente, até 3o. (terceiro) grau, de administrador do banco; as mesmas regras são aplicáveis aos suplentes. (Lei 6.404/76 – art. 162 – § 2o.)
 
 TÍTULO: BANCOS COMERCIAIS – 16
+
+CAPÍTULO: Administração – 4
+
+SEÇÃO:
 
 11 – Deverá o banco comercial submeter ao Banco Central, previamente à sua eleição ou nomeação, o nome das pessoas pretendentes a cargos de órgãos estatutários. (Circ. 1.105–1–a)
 
@@ -275,6 +311,10 @@ I–d)
 21 – Os administradores de banco comercial respondem solidariamente pelas obrigações assumidas pela instituição durante sua gestão, até que se cumpram. A
 
 TÍTULO: BANCOS COMERCIAIS – 16
+
+CAPÍTULO: Administração – 4
+
+SEÇÃO:
 
 responsabilidade solidária se circunscreve ao montante dos prejuízos causados. (Lei 6.024/74 –
 

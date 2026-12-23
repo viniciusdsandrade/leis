@@ -80,6 +80,8 @@ V - distribuição, intermediação ou colocação no mercado de títulos e valo
 
 Carta-Circular nº 856, de 02.03.83 – At. MNI nº 665
 
+CAPÍTULO: Normas Operacionais – 7
+
 SEÇÃO: Disposições Preliminares – 1
 
 VI - custódia e recebimento de rendimentos de títulos e valores mobiliários;
@@ -95,6 +97,8 @@ b) a correção monetária deve ser idêntica à das Obrigações Reajustáveis 
 c) os juros incidentes sobre os saldos das contas sujeitas a correção monetária, na forma da alínea anterior, são contratados e expressos em base de taxas anuais e o seu pagamento ou crédito em períodos menores - mensal, trimestral ou semestral, conforme o caso - deve observar, rigorosamente, a equivalência necessária para que a sua capitalização no período de 12 (doze) meses não ultrapasse a taxa anual contratada. 3 - O disposto no item anterior aplica-se, igualmente, aos empréstimos e financiamentos concedidos com cláusula de correção monetária apurada "a posteriori".
 
 Carta-Circular nº 856, de 02.03.83 – At. MNI nº 665
+
+CAPÍTULO: Normas Operacionais – 7
 
 SEÇÃO: Disposições Preliminares – 1
 
@@ -112,9 +116,13 @@ b) colocação ou venda de valores mobiliários registrados na Comissão de Valo
 
 c) colocação de quotas de fundos de investimento;
 
+CAPÍTULO: Normas Operacionais – 7
+
 SEÇÃO: Disposições Preliminares – 1
 
 d) outras atividades expressamente autorizadas pelo Banco Central. 11 - A realização de "operações a preços fixos" por banco de investimento está sujeita à observância das normas contidas no Capítulo 4-8. 12 - Na realização de suas operações o banco de investimento deve adotar o procedimento de comprovação de ocorrência de homonímia, a que se refere o Decreto n. 85.708, de 10.02.81. 13 - O banco de investimento pode ser credenciado pelo Banco Central, mediante requerimento, nos termos do art. 30 do Decreto-lei n. 70, de 21.11.66, como agente fiduciário. 14 - O banco de investimento deve informar, semanalmente, a sua associação de classe, as taxas efetivas anuais cobradas em suas operações de crédito pactuadas a taxas de mercado, bem como suas taxas de captação de recursos. (\*) 15 - Os bancos de investimento, por meio da sua associação de classe, devem dar, semanalmente, ampla divulgação, em jornais de grande circulação, às informações de que trata o item anterior, individualizadas as taxas operacionais praticadas. (\*) 16 - O Banco Central pode exigir a reformulação dos comunicados que, a seu juízo, não estejam atendendo ao propósito de bem informar o público em geral.
+
+CAPÍTULO: Normas Operacionais – 7
 
 SEÇÃO: Operações Ativas – 2
 
@@ -128,6 +136,8 @@ d) o órgão público expropriante tenha sido imitido na posse do imóvel, compr
 
 e) sejam observados os limites operacionais previstos na seção 18-7-5. 32 - Tratando-se de financiamento a ser concedido à pessoa do promissário comprador, a garantia de que trata o item anterior somente é admitida se a promessa de compra e venda estiver quitada. 33 - Para os efeitos do disposto nos itens 31 e 32, equipara-se à promessa de compra e venda a cessão ou promessa de cessão dos respectivos direitos, observado o disposto no item anterior. 34 – É obrigatória a inclusão da taxa efetiva anual nos contratos de financiamento ou em qualquer outro documento básico das operações do banco de investimento de que possa estar ciente o mutuário ou o tomador do crédito. (\*) 35 – O banco de investimento deve refinanciar as pequenas e médias empresas que contraíram empréstimos ou financiamentos externos vencíveis no exercício de 1983 e que não tenham adquirido Obrigações Reajustáveis do Tesouro Nacional com cláusula cambial, na forma prevista no MNI 4-8-1-14 e 4-8-1-15, que tratam dessa cobertura. (\*) 36 - Estão contempladas nas disposições do item anterior as parcelas de empréstimos ou financiamentos externos vencíveis no corrente ano, referentes a contratos com vencimento após 31.12.83. (\*) 37 - O atendimento das exigências de crédito das pequenas e médias empresas, na forma dos itens 35 e 36, deve ser realizado a nível mínimo de 30% (trinta por cento) dos saldos em cruzeiros dos respectivos empréstimos externos contratados até 18.02.83. (\*) 38 - O nível de 30% (trinta por cento), estabelecido no item anterior, deve incidir, no momento da liquidação, sobre o respectivo saldo em cruzeiros do valor do empréstimo externo ou das parcelas vencíveis em 1983, em consonância com o que dispõem os itens 35 e 36. (\*) 39 - As operações de que tratam os itens 35 e 36, efetivadas mediante contratos de prazo mínimo de 360 (trezentos e sessenta) dias, estão sujeitas à incidência de juros de até 12% (doze por cento) ao ano e de correção monetária em função dos índices de variação das Obrigações Reajustáveis do Tesouro Nacional. (\*) 40 - As taxas referidas no item anterior, calculadas semestralmente sobre o
 
+CAPÍTULO: Normas Operacionais – 7
+
 SEÇÃO: Operações Ativas – 2
 
 respectivo saldo devedor, representam o custo total da operação para o financiado, excluídos apenas: (\*)
@@ -135,6 +145,8 @@ respectivo saldo devedor, representam o custo total da operação para o financi
 a) 0,5 (meio por cento) de comissão de abertura de crédito;
 
 b) as tarifas de serviços bancários. 41 – Para os efeitos do disposto no item 35, consideram-se pequenas e médias empresas aquelas cujo montante de vendas no ano civil imediatamente anterior - do qual se admite a exclusão dos valores relativos ao Imposto sobre Produtos Industrializados (IPI) e ao Imposto sobre Circulação de Mercadorias (ICM) - não tenha ultrapassado 85.000 (oitenta e cinco mil) vezes o MVR, tomado aquele vigente ao final do mencionado período. (\*) 42 - Não são consideradas pequenas e médias empresas, para efeito do disposto nos itens 35 e 36, aquelas coligadas ou controladas, direta ou indiretamente, por empresas que faturam mais de 85.000 (oitenta e cinco mil) vezes o MVR, ou por instituições financeiras. (\*) 43 - As operações realizadas na forma dos itens 35 e 36 não estão sujeitas aos limites de expansão de crédito. (\*) 44 - O banco de investimento deve diligenciar no sentido de prover as pequenas e médias empresas, em tempo próprio, de recursos originados da linha de crédito instituída pelos itens 35 e 36. (\*) 45 - As pequenas e médias empresas que tiveram empréstimos externos ou parcelas vencidas no período de 18.02.83 a 10.03.83 podem se candidatar aos financiamentos de que trata esta seção. (\*)
+
+CAPÍTULO: Normas Operacionais – 7
 
 SEÇÃO: Operações Passivas – 3
 
@@ -149,6 +161,8 @@ c) de 60 meses ou mais 20% 4 - O banco de investimento pode manter contas, sem j
 a) recebidos de clientes para aplicação em títulos ou valores mobiliários, ou referentes à movimentação dessas aplicações;
 
 b) vinculados à execução de suas operações ativas ou relacionados com a prestação de serviços.
+
+CAPÍTULO: Normas Operacionais – 7
 
 SEÇÃO: Limites – 5
 
@@ -186,6 +200,8 @@ b) incluem-se os recursos de terceiros recebidos para execução de operações 
 
 c) não se incluem as obrigações referentes a juros a decorrer nas operações Carta-Circular nº 856, de 02.03.83 – At. MNI nº 665
 
+CAPÍTULO: Normas Operacionais – 7
+
 SEÇÃO: Limites – 5
 
 passivas a prazo superior a 24 (vinte e quatro) meses, relativamente ao período que exceder o semestre que estiver em curso;
@@ -197,6 +213,8 @@ e) não se inclui a responsabilidade pela administração de fundos de investime
 f) não se incluem as responsabilidades por garantia de subscrição de títulos e valores mobiliários para revenda, observado o disposto em 18-8-3-2 e 3. 5 - As inversões em bens do ativo fixo não podem ser superiores a 30% (trinta por cento) do capital realizado e reservas.
 
 Carta-Circular nº 856, de 02.03.83 – At. MNI nº 665
+
+CAPÍTULO: Normas Operacionais – 7
 
 SEÇÃO: Limites – 5
 
@@ -210,6 +228,8 @@ a) a responsabilidade direta por cliente inclui o principal de todas as suas obr
 
 b) o montante total das aplicações do banco inclui as garantias por ele prestadas; excetuadas as responsabilidades por obrigações de "underwriting" (garantia de subscrição) e as aplicações efetuadas com recursos de terceiros entregues ou colocados à disposição do banco para determinada operação, desde que a exigibilidade desses recursos esteja subordinada ao integral recebimento do crédito decorrente da respectiva aplicação. 13 - Os repasses de empréstimos devem, também, conter-se nos limites de risco mencionados no item 11. 14 - O total dos créditos, dos empréstimos e das garantias, concedidos em moeda nacional ou estrangeira à sociedade de arrendamento mercantil coligada ou interdependente, fica
 
+CAPÍTULO: Normas Operacionais – 7
+
 SEÇÃO: Limites – 5
 
 subordinado, cumulativamente, às seguintes condições:
@@ -217,6 +237,8 @@ subordinado, cumulativamente, às seguintes condições:
 a) o financiamento deve ser efetuado aos custos normalmente cobrados pelo banco de investimento em operações da espécie realizadas com terceiros;
 
 b) não pode representar mais de 50% (cinqüenta por cento) do capital realizado e reservas do banco de investimento. 15 - É limitada a aplicação em debêntures, conversíveis ou não em ações, em 15% (quinze por cento) do total das aplicações do banco de investimento sujeitas aos limites de crescimento. 16 - O banco de investimento que se encontre com sua posição excedida em 13.08.82 fica impedida de adquirir debêntures até o respectivo enquadramento, enquanto que aquele que possua margem pode efetuar tais aplicações, desde que respeitado o limite máximo mensal de 1% (um por cento) do total de operações referido no item anterior.
+
+CAPÍTULO: Normas Operacionais – 7
 
 SEÇÃO: Créditos em Liquidação – 6
 
@@ -240,6 +262,8 @@ c) os saldos devedores não cobertos pela venda de bens obtidos através do ajui
 
 d) os créditos que, por circunstâncias conhecidas da instituição, sejam
 
+CAPÍTULO: Normas Operacionais – 7
+
 SEÇÃO: Créditos em Liquidação – 6
 
 considerados de difícil liquidação, ouvido previamente o Banco Central/Departamento de Fiscalização do Mercado de Capitais. 6 - Os créditos Inscritos há mais de 60 (sessenta) dias na conta "CRÉDITOS EM LIQUIDAÇÃO" podem ser baixados a débito da provisão constituída, observado o prazo máximo de 360 (trezentos e sessenta) dias da data da inscrição naquela conta para a baixa obrigatória a débito da respectiva provisão. 7 - No caso da não utilização da totalidade da provisão constituída em determinado exercício, faz-se obrigatoriamente, por ocasião do balanço, a reversão do saldo não utilizado para o crédito de "LUCROS E PERDAS", procedendo-se à constituição de nova provisão, na forma prevista no item 2. 8 - É facultado ao banco de investimento:
@@ -253,6 +277,8 @@ a) movimento mensal da conta "CRÉDITOS EM LIQUIDAÇÃO";
 b) discriminação da conta "CRÉDITOS EM LIQUIDAÇÃO";
 
 c) operações de curso anormal. 14 - Independentemente da remessa dos quadros referidos no item anterior, deve o
+
+CAPÍTULO: Normas Operacionais – 7
 
 SEÇÃO: Créditos em Liquidação – 6
 
@@ -406,6 +432,8 @@ c) 4% (quatro por cento), sobre os valores subscritos, para os títulos de mais 
 
 TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
 
+CAPÍTULO: Normas Operacionais – 7
+
 SEÇÃO: Disposições Preliminares – 1
 
 1 - Para efeito deste título, as operações da sociedade de crédito, financiamento e investimento são grupadas da seguinte forma:
@@ -432,6 +460,8 @@ c) o valor presente das letras de câmbio de aceite das sociedades de crédito, 
 
 TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
 
+CAPÍTULO: Normas Operacionais – 7
+
 SEÇÃO: Disposições Preliminares – 1
 
 dias. 6 - Na captação de recursos pela sociedade de crédito, financiamento e investimento, através da colocação de títulos de seu aceite, sujeitos a correção monetária apurada "a posteriori", são observadas as seguintes normas:
@@ -448,6 +478,8 @@ n = número de vezes em que o subperíodo de capitalização (mensal, trimestral
 
 TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
 
+CAPÍTULO: Normas Operacionais – 7
+
 SEÇÃO: Disposições Preliminares – 1
 
 de operações que beneficiem atividades imobiliárias, agropecuárias ou pessoas físicas (particulares), exceto os financiamentos diretamente concedidas ao consumidor ou usuário final ou relativos a prestação de serviços. 13 - É vedada a recompra antecipada, por sociedade de crédito, financiamento e investimento, de títulos de seu aceite. 14 - À sociedade de crédito, financiamento e investimento é vedado constituir, administrar ou gerir Fundo Mútuo de Financiamento ou Fundo de "Acceptance" que funcione sob o regime de sociedade em conta de participação, condomínio ou quaisquer outras formas, assim entendido, para os efeitos deste item, "uma comunhão de recursos destinados à aplicação em operações de crédito, com base em papéis comerciais". 15 -A realização de "operações a preços fixos" por sociedade de crédito, financiamento e investimento está sujeita à observância das normas contidas no capítulo 4-8. 16 - O descumprimento das normas sobre abertura de crédito, mediante aceite de letras de câmbio, sujeita a sociedade de crédito, financiamento e investimento, infratora, às penalidades previstas na Lei n. 4.595/64, art. 44 e seus incisos, respeitadas as seguintes condições:
@@ -461,6 +493,8 @@ a) aplicações das entidades definidas no art. 2o. do Decreto n. 84.128, de 29.
 b) em qualquer modalidade de financiamento ou refinanciamento, quer como garantia principal ou acessória das operações que realizar, notas promissórias, duplicatas, letras de câmbio ou outros títulos da espécie, de emissão, aceite ou aval de estados, municípios e suas respectivas entidades autárquicas, correspondentes a compromissos assumidos para com fornecedores, prestadores de serviços ou empreiteiras de obras. 19 - Estão excluídos da proibição de que trata a alínea "b" do item anterior os títulos referentes à aquisição de máquinas, equipamentos e implementos agrícolas ou de máquinas e equipamentos rodoviários que, comprovadamente, os estados, municípios e as respectivas entidades autárquicas tiverem emitido, aceito ou avalizado. 20 - A sociedade de crédito, financiamento e investimento pode receber pedidos de financiamento encaminhados por sociedades prestadoras de serviços, observado o disposto
 
 TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
+
+CAPÍTULO: Normas Operacionais – 7
 
 SEÇÃO: Disposições Preliminares – 1
 
@@ -492,6 +526,8 @@ IV - prestar aval ou qualquer outro tipo de garantia nas operações de que trat
 
 TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
 
+CAPÍTULO: Normas Operacionais – 7
+
 SEÇÃO: Disposições Preliminares – 1
 
 25 - Observado-o disposto no MNI 4-7, a sociedade de crédito, financiamento e investimento pode credenciar agentes autônomos de investimento que, em caráter individual, exerçam, sem vínculo empregatício, por conta e ordem da instituição, as seguintes atividades:
@@ -505,6 +541,8 @@ c) colocação de quotas de fundos de investimento;
 d) outras atividades expressamente autorizadas pelo Banco Central. 26 - Na realização de suas operações a sociedade de crédito, financiamento e investimento deve adotar o procedimento de comprovação de ocorrência de homonímia, a que se refere o Decreto n. 85.708, de 10.02.81. 27 - A sociedade de crédito, financiamento e investimento pode ser credenciada pelo Banco Central, mediante requerimento, nos termos do art. 30 do Decreto-lei n. 70, de 21.11.66, como agente fiduciário. 28 - A sociedade de crédito, financiamento e investimento deve informar, semanalmente, a sua associação de classe, as taxas efetivas anuais cobradas em operações de crédito pactuadas a taxas de mercado, bem como suas taxas de captação de recursos. (\*) 29 - As sociedades de crédito, financiamento e investimento, por meio da respectiva associação de classe, devem dar, semanalmente, ampla divulgação, em jornais de grande circulação, às informações de que trata o item anterior, individualizadas as taxas operacionais praticadas. (\*) 30 - O Banco Central pode exigir a reformulação dos comunicados que, a seu juízo, não estejam atendendo ao propósito de bem informar o público em geral. (\*)
 
 TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
+
+CAPÍTULO: Normas Operacionais – 7
 
 SEÇÃO: Operações Ativas – 2
 
@@ -524,6 +562,8 @@ a) a taxa efetiva anual;
 
 TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
 
+CAPÍTULO: Normas Operacionais – 7
+
 SEÇÃO: Operações Ativas – 2
 
 b) o valor total a ser pago pelo mutuário;
@@ -535,6 +575,8 @@ a) a pessoas físicas brasileiras residentes e domiciliadas no País; e/ou
 b) a pessoas jurídicas cuja maioria de capital votante pertença também, direta ou indiretamente, a pessoas físicas brasileiras residentes e domiciliadas no País. 17 - Para efeito dos itens 15 e 16, as pessoas físicas estrangeiras que residam e trabalhem no Brasil e apresentem condições de estabilidade, caracterizada pela fixação permanente, com vínculo de família e patrimônio constituído, equiparam-se às pessoas físicas brasileiras. (\*) 18 - Nas firmas cujo capital esteja em maioria representado por ações ao portador, a nacionalidade dos acionistas é apurada pela identificação, na última assembléia, sem prejuízo de outras comprovações.
 
 TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
+
+CAPÍTULO: Normas Operacionais – 7
 
 SEÇÃO: Operações Ativas – 2
 
@@ -562,6 +604,8 @@ b) utilização exclusiva de correção monetária "a posteriori", ou seja, tant
 
 TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
 
+CAPÍTULO: Normas Operacionais – 7
+
 SEÇÃO: Operações Ativas – 2
 
 a) correção monetária aos mesmos índices das Obrigações Reajustáveis do Tesouro Nacional;
@@ -583,6 +627,8 @@ d) às pessoas jurídicas de cujo capital a sociedade de crédito, financiamento
 e) às pessoas jurídicas de cujo capital participem com mais de 10% (dez por cento), quaisquer dos diretores ou administradores da sociedade de crédito, financiamento e
 
 TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
+
+CAPÍTULO: Normas Operacionais – 7
 
 SEÇÃO: Operações Ativas – 2
 
@@ -617,6 +663,8 @@ b) adquirir ações:
 I - cuja emissão tenha sido pública, devidamente registrada na Comissão de
 
 TÍTULO: SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO – 19
+
+CAPÍTULO: Normas Operacionais – 7
 
 SEÇÃO: Operações Ativas – 2
 

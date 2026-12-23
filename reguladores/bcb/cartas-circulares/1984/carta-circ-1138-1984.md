@@ -76,6 +76,10 @@ c) solucionar os casos omissos.
 
 TÍTULO: CAIXAS ECONÔMICAS – 11
 
+CAPÍTULO: Dependências – 5
+
+SEÇÃO: Horário de Funcionamento – 6
+
 4 — A inobservância do horário estabelecido, bem como o funcionamento em dias não úteis, será considerada falta grave, ficando as caixas econômicas e seus administradores sujeitos às seguintes penas, independentemente de outras sanções cabíveis: (\*)
 
 a) na 1a. infração, multa pecuniária de 50 (cinqüenta) vezes o MVR;
@@ -85,6 +89,8 @@ b) em caso de reincidência, multa pecuniária de 200 (duzentas) vezes o MVR, be
 5 — No curso da ação fiscalizadora desta Banco Central, se for constatada inobservância às normas contidas nos itens 1 e 2, será lavrado o respectivo auto de infração e fixado o prazo de 30 (trinta) dias para manifestação da instituição. (\*)
 
 TÍTULO: BANCOS DE DESENVOLVIMENTO – 13
+
+CAPÍTULO: Dependências – 5
 
 SEÇÃO: Horário de Funcionamento – 3
 
@@ -130,6 +136,8 @@ a) na 1a. infração multa pecuniária de 50 (cinqüenta) vezes o MVR;
 
 TÍTULO: BANCOS DE DESENVOLVIMENTO – 13
 
+CAPÍTULO: Dependências – 5
+
 SEÇÃO: Horário de Funcionamento – 3
 
 b) em caso de reincidência, multa pecuniária de 200 (duzentas) vezes o MVR, bem como restrição a quaisquer concessões pelo prazo de 180 dias.
@@ -137,6 +145,10 @@ b) em caso de reincidência, multa pecuniária de 200 (duzentas) vezes o MVR, be
 4 — No curso da ação fiscalizadora deste Banco Central, se for constatada inobservância normas contidas no item 1, será lavrado o respectivo auto de infração e fixado o prazo de 30 (trinta) dias para manifestação da instituição. (\*)
 
 TÍTULO: BANCOS COMERCIAIS – 16
+
+CAPÍTULO: Dependências – 5
+
+SEÇÃO: Horário de Funcionamento – 6
 
 1 — O horário para atendimento ao público em banco comercial está sujeito às seguintes limitações:
 

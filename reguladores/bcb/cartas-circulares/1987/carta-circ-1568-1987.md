@@ -100,6 +100,8 @@ TÍTULO: BANCOS DE DESENVOLVIMENTO – 13
 
 CAPÍTULO: Normas Operacionais – 6
 
+SEÇÃO: Operações Ativas – 2
+
 b) exeqüibilidade técnica do processo de produção e disponibilidade dos fatores necessários;
 
 c) rentabilidade operacional do empreendimento;
@@ -134,6 +136,8 @@ TÍTULO: BANCOS DE DESENVOLVIMENTO – 13
 
 CAPÍTULO: Normas Operacionais – 6
 
+SEÇÃO: Operações Ativas – 2
+
 legislação em vigor, “comissão de permanência”, que será calculada às mesmas taxas pactuadas no contrato original ou à taxa de mercado do dia do pagamento. (Res. 1.129–I)
 
 13 – Além dos encargos previstos no item anterior, não será permitida a cobrança de quaisquer outras quantias compensatórias pelo atraso no pagamento dos débitos vencidos. (Res. 1.129–II)
@@ -153,6 +157,8 @@ c) nas operações com encargos prefixados e vencidos após 27.02.86 – como se
 TÍTULO: BANCOS COMERCIAIS – 16
 
 CAPÍTULO: Normas Operacionais – 7
+
+SEÇÃO: Operações Ativas – 2
 
 27 – Ao banco comercial é facultada a aquisição de títulos de renda fixa, observado o disposto no MNI 16–9–1–2. (Res. 453–VI)
 
@@ -187,6 +193,8 @@ III – de cujo capital participa, com mais de 10% (dez por cento) diretores e a
 TÍTULO: BANCOS COMERCIAIS – 16
 
 CAPÍTULO: Normas Operacionais – 7
+
+SEÇÃO: Operações Ativas – 2
 
 vigor, “comissão de permanência”, que será calculada às mesmas taxas pactuadas ao contrato original ou à taxa de mercado do dia do pagamento. (Res. 1.129–I)
 
@@ -228,6 +236,8 @@ TÍTULO: COOPERATIVAS DE CRÉDITO – 17
 
 CAPÍTULO: Normas Operacionais – 8
 
+SEÇÃO: Operações Ativas – 2
+
 1 – A cooperativa de crédito, para fazer aplicações, deve: (Re. 469)
 
 a) nas operações de crédito, observar os princípios de seletividade, garantia, liquidez e diversificação de riscos;
@@ -266,6 +276,8 @@ TÍTULO: COOPERATIVAS DE CRÉDITO – 17
 
 CAPÍTULO: Normas Operacionais – 8
 
+SEÇÃO: Operações Ativas – 2
+
 7 – Além dos títulos mencionados no item5, a cooperativa de crédito pode negociar ou receber, em garantia, conhecimentos de embarque, “warrants” e os respectivos conhecimentos de depósito, duplicatas rurais promissórias rurais representativas do transporte, armazenamento ou venda de produção rural própria do cooperado. (Res. 11-IV–d)
 
 8 – Obedecem às taxas máximas esta estabelecidas em regulamentação específica as seguintes operações ativas da cooperativa de crédito: (Res. 389–II)
@@ -299,6 +311,8 @@ b) os depositários de bens;
 TÍTULO: COOPERATIVAS DE CRÉDITO – 17
 
 CAPÍTULO: Normas Operacionais – 8
+
+SEÇÃO: Operações Ativas – 2
 
 c) os emitentes da notas promissórias rurais e os sacados de duplicatas rurais, quando o valor desses títulos aconselhar a medida;
 

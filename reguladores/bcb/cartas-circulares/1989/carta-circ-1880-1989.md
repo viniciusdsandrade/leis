@@ -44,6 +44,8 @@ TÍTULO:
 
 BANCOS – CONTAS EM MOEDAS ESTRANGEIRAS
 
+CÓDIGO: CLASSIFICAÇÃO:
+
 1.1.2.70.00–1 ATIVO CIRCULANTE – Disponibilidades – Depósitos Bancários
 
 SUBTÍTULOS:
@@ -63,6 +65,8 @@ FUNCIONAMENTO:
 Creditada pela utilização dos recursos depositados bem como pelo valor das vendas de moeda estrangeira por intermédio de “traveller‟s checks‟, cheques, e outros documentos, enquanto não exigido o reembolso;
 
 Debitada pelo valor dos depósitos bem como pelo reembolso decorrente de vendas de moeda estrangeira por intermédio de “traveller‟s checks”, cheques, e outros documentos.
+
+OBSERVAÇÕES:
 
 TÍTULO: PLANO CONTÁBIL DAS INSTITUIÇÕES DO SISTEMA FINANCEIRO NACIONAL – COSIF
 
@@ -108,7 +112,11 @@ CAPÍTULO: Elenco de Contas – 2
 
 SEÇÃO: Função e Funcionamento de Contas – 2
 
+TÍTULO:
+
 CORRESPONDENTES NO EXTERIOR EM MOEDAS ESTRANGEIRAS – TAXAS FLUTUANTES
+
+CÓDIGO: CLASSIFICAÇÃO:
 
 1.4.4.40.00–3 ATIVO CIRCULANTE – Relações Interfinanceiras – Relações com Correspondentes
 
@@ -140,13 +148,19 @@ Debitada pelos ingressos que se verifiquem em contas disponíveis mantidas em co
 
 Creditada pelas retiradas que se efetuem sobre as contas da espécie.
 
+OBSERVAÇÕES:
+
 TÍTULO: PLANO CONTÁBIL DAS INSTITUIÇÕES DO SISTEMA FINANCEIRO NACIONAL – COSIF
 
 CAPÍTULO: Elenco de Contas – 2
 
 SEÇÃO: Função e Funcionamento de Contas – 2
 
+TÍTULO:
+
 DISPONIBILIDADES DE MOEDAS ESTRANGEIRAS – TAXAS FLUTUANTES
+
+CÓDIGO: CLASSIFICAÇÃO:
 
 1.9.8.60.00–4 ATIVO CIRCULANTE – Outros Valores e Bens – Outros Valores e Bens
 
@@ -170,13 +184,19 @@ Debitada pela aquisição de moeda estrangeira em espécie, cheques, traveller�
 
 Creditada pela venda de moeda estrangeira em espécie e pelo produto da cobrança de cheques e “traveller „s checks”.
 
+OBSERVAÇÕES:
+
 TÍTULO: PLANO CONTÁBIL DAS INSTITUIÇÕES DO SISTEMA FINANCEIRO NACIONAL – COSIF
 
 CAPÍTULO: Elenco de Contas – 2
 
 SEÇÃO: Função e Funcionamento de Contas – 2
 
+TÍTULO:
+
 ENDOSSOS PARA COBRANÇA – TAXAS FLUTUANTES
+
+CÓDIGO: CLASSIFICAÇÃO:
 
 9.0.5.60.00–4 PASSIVO DE COMPENSAÇÃO – Cobrança
 
@@ -192,6 +212,8 @@ Creditada pelo registro da remessa dos títulos e documentos;
 
 Debitada pelas baixas.
 
+OBSERVAÇÕES:
+
 Faz contrapartida com TÍTULOS EM COBRANÇA–TAXAS FLUTUANTES
 
 TÍTULO: PLANO CONTÁBIL DAS INSTITUIÇÕES DO SISTEMA FINANCEIRO NACIONAL – COSIF
@@ -200,7 +222,11 @@ CAPÍTULO: Elenco de Contas – 2
 
 SEÇÃO: Função e Funcionamento de Contas – 2
 
+TÍTULO:
+
 TÍTULOS EM COBRANÇA NO EXTERIOR
+
+CÓDIGO: CLASSIFICAÇÃO:
 
 3.0.5.50.00–1 ATIVO DE COMPENSAÇÃO – Cobrança
 
@@ -224,6 +250,8 @@ Debitada pelo registro do valor das cambiais e outros documentos em cobrança no
 
 Creditada pelas baixas em decorrência de cobrança ou devolução.
 
+OBSERVAÇÕES:
+
 Faz contrapartida com: COBRANÇA POR CONTA PRÓPRIA
 
 COBRANÇA POR CONTA DE TERCEIROS
@@ -236,7 +264,11 @@ CAPÍTULO: Elenco de Contas – 2
 
 SEÇÃO: Função e Funcionamento de Contas – 2
 
+TÍTULO:
+
 TÍTULOS EM COBRANÇA – TAXAS FLUTUANTES
+
+CÓDIGO: CLASSIFICAÇÃO:
 
 3.0.5.80.00–2 ATIVO DE COMPENSAÇÃO – Cobrança
 
@@ -251,6 +283,8 @@ FUNCIONAMENTO:
 Debitada pelo valor dos títulos e documentos em cobrança;
 
 Creditada pelas baixas em decorrência de cobrança ou devolução.
+
+OBSERVAÇÕES:
 
 Faz contrapartida com ENDOSSOS PARA COBRANÇA–TAXAS FLUTUANTES
 
@@ -414,6 +448,8 @@ CAPÍTULO: Elenco de Contas – 4
 
 SEÇÃO:
 
+TÍTULO:
+
 CONTAS EM MOEDAS ESTRANGEIRAS, NO PAÍS – TAXAS FLUTUANTES
 
 CÓDIGO CLASSIFICAÇÃO
@@ -450,7 +486,11 @@ CAPÍTULO: Elenco de Contas – 4
 
 SEÇÃO:
 
+TÍTULO:
+
 CORRESPONDENTES NO EXTERIOR EM MOEDAS ESTRANGEIRAS – TAXAS FLUTUANTES
+
+CÓDIGO: CLASSIFICAÇÃO:
 
 1.4.4.40.00–3 ATIVO CIRCULANTE – Relações Interfinanceiras – Relações com Correspondentes
 
@@ -482,13 +522,19 @@ Debitada pelos ingressos que se verifiquem em contas disponíveis mantidas em co
 
 Creditada pelas retiradas que se efetuem sobre as contas da espécie.
 
+OBSERVAÇÕES:
+
 TÍTULO: CARTEIRA DE CÂMBIO–NORMAS CONTÁBEIS – COCAM
 
 CAPÍTULO: Elenco de Contas – 4
 
 SEÇÃO:
 
+TÍTULO:
+
 DISPONIBILIDADES DE MOEDAS ESTRANGEIRAS – TAXAS FLUTUANTES
+
+CÓDIGO: CLASSIFICAÇÃO:
 
 1.9.8.60.00–4 ATIVO CIRCULANTE – Outros Valores e Bens – Outros Valores e Bens
 
@@ -512,13 +558,19 @@ Debitada pela aquisição de moeda estrangeira em espécie, cheques, “travelle
 
 Creditada pela venda de moeda estrangeira em espécie e pelo produto da cobrança de cheques e “traveller‟s checks”.
 
+OBSERVAÇÕES:
+
 TÍTULO: CARTEIRA DE CÂMBIO–NORMAS CONTÁBEIS – COCAM
 
 CAPÍTULO: Elenco de Contas – 4
 
 SEÇÃO:
 
+TÍTULO:
+
 TÍTULOS EM COBRANÇA NO EXTERIOR
+
+CÓDIGO: CLASSIFICAÇÃO:
 
 3.0.5.50.00–1 ATIVO DE COMPENSAÇÃO – Cobrança
 
@@ -541,6 +593,8 @@ FUNCIONAMENTO:
 Debitada pelo registro do valor das cambiais e outros documentos em cobrança no exterior;
 
 Creditada pelas baixas em decorrência de cobrança ou devolução.
+
+OBSERVAÇÕES:
 
 Faz contrapartida com: COBRANÇA POR CONTA PRÓPRIA
 

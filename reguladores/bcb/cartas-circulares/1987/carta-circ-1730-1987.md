@@ -64,6 +64,8 @@ a) (\*)
 
 TÍTULO: CAIXAS ECONÔMICAS – 11
 
+CAPÍTULO: Assistência Financeira – 12
+
 SEÇÃO: Empréstimo de Liquidez – Carteira Comercial – 1
 
 12 – O prazo de utilização dos recursos é o período compreendido entre a data do saque e o primeiro dia útil subseqüente. (Res. 1.008 – Reg. Anexo–art. 2o.)
@@ -95,6 +97,8 @@ c) taxa de 30% (trinta por cento) ao ano, nas operações que excedam 2 (duas) v
 17 – A caixa econômica que utilizar os recursos da faixa por mais de 30 (trinta) dias úteis, consecutivos ou não, no período compreendido nos 60 (sessenta) dias imediatamente antecedentes à data do saque respectivo, perde a prerrogativa de operar aos custos previstos no item anterior, passando a operar à taxa de remuneração das Letras do Banco Central – LBC Fiscal, verificada no dia do saque respectivo, com os seguintes acréscimos de juros: (Res. 1.110; Circ. 1.235–1–c) (\*)
 
 TÍTULO: CAIXAS ECONÔMICAS – 11
+
+CAPÍTULO: Assistência Financeira – 12
 
 SEÇÃO: Empréstimo de Liquidez – Carteira Comercial – 1
 
@@ -130,6 +134,8 @@ b) quando a operação, em qualquer hipótese, exceder o valor dos seus encaixes
 
 TÍTULO: BANCOS COMERCIAIS – 16
 
+CAPÍTULO: Assistência Financeira – 12
+
 SEÇÃO: Empréstimo de Liquidez – 1
 
 1 – O empréstimo de liquidez destina-se a atender eventuais momentos de iliquidez de natureza circunstancial e de caráter breve, experimentados pelo banco comercial. (Res. 1.008 – Reg. Anexo–art. 1o.–I)
@@ -157,6 +163,8 @@ b) independentemente do disposto na alínea anterior, a manutenção de bens nã
 10 – Pode ser admitido, em caráter excepcional e a juízo do Banco Central, crédito suplementar cuja concessão não implica, entretanto, qualquer alteração do limite operacional fixado. (Res. 1.008 – Reg. Anexo–art 2o.)
 
 TÍTULO: BANCOS COMERCIAIS – 16
+
+CAPÍTULO: Assistência Financeira – 12
 
 SEÇÃO: Empréstimo de Liquidez – 1
 
@@ -187,6 +195,8 @@ b) taxa de 24% (vinte e quatro por cento) ao ano, nas operações acima do limit
 c) taxa de 30% (trinta por cento) ao ano, nas operações que excedam 2 (duas) vezes o limite do contrato. (Res. 1.110; Circ. 1.235–1–1–III)
 
 TÍTULO: BANCOS COMERCIAIS – 16
+
+CAPÍTULO: Assistência Financeira – 12
 
 SEÇÃO: Empréstimo de Liquidez – 1
 

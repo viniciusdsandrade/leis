@@ -60,6 +60,8 @@ TÍTULO: BANCOS COMERCIAIS – 16
 
 CAPÍTULO: Operações Ativas e Passivas – 9
 
+SEÇÃO: Operações com Entidades da Administração Pública Federal, Estadual ou Municipal,
+
 1 – O banco comercial sé pode realizar ou renovar operações de empréstimos ou financiamentos com as empresas estatais de que trata o art. 2o. do Decreto n. 84.128, de 29.10.79, e com os Territórios Federais, após expressa autorização da Secretaria de Planejamento da Presidência da República (SEPLAN), mediante pedido encaminhado àquela Secretaria de Estado pelos órgãos e entidades interessados, por intermédio do respectivo Ministério ou equivalente órgão integrante da Presidência da República (Res. 818–I)
 
 2 – As operações de empréstimos ou financiamentos, bem como suas renovações, quando pleiteadas por entidades da administração indireta dos Estados, do Distrito Federal e dos Municípios – exceto autarquias, conforme art. 1o. da Resolução n. 62, de 28.10.75, do Senado Federal – e por fundações mantidas total ou parcialmente por esses entes públicos, somente podem ser realizadas após pronunciamento favorável da SEPLAN. (Res. 818–II)

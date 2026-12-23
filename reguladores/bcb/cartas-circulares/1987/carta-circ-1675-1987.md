@@ -130,6 +130,8 @@ N = 12 ou, no caso de contas de poupança programada, o número de meses a que s
 
 TÍTULO: BANCOS DE DESENVOLVIMENTO – 13
 
+CAPÍTULO: Dependências – 5
+
 SEÇÃO: Horário de Funcionamento – 3
 
 1 – Não haverá expediente nos feriados civis, de âmbito nacional, e nos feriados religiosos, de âmbito municipal, regulamentados nas respectivas legislações específicas. (Res. 1.344–I) (\*)
@@ -166,6 +168,8 @@ III–c; Circ. 1.014–2)
 
 TÍTULO: BANCOS COMERCIAIS – 16
 
+CAPÍTULO: Dependências – 5
+
 SEÇÃO: Agências – 2
 
 1 – As agências de bancos comerciais, exceto as de bancos públicos federais, classificam-se da seguinte forma: (Circ. 1.011–a)
@@ -194,6 +198,8 @@ g) Especial: as situadas nas cidades do Rio de Janeiro (RJ) e São Paulo (SP). (
 
 TÍTULO: BANCOS COMERCIAIS – 16
 
+CAPÍTULO: Dependências – 5
+
 SEÇÃO: Agências – 2
 
 observadas as exigências legais pertinentes, podendo a contabilização do seu movimento ficar a cargo de outra agência do banco concessionário, que incorporará periodicamente os lançamentos, sendo obrigatório esse procedimento por ocasião dos balancetes e balanços. (Circ. 1.042–1–c; Cta.–Circ. 1.490–1)
@@ -203,6 +209,8 @@ observadas as exigências legais pertinentes, podendo a contabilização do seu 
 7 – Serão dedutíveis para efeito de cálculo do recolhimento compulsório os depósitos coletados pelas agências pioneiras, desde que pelo menos 70% (setenta por cento) dos mesmos estejam aplicados, conforme posições registradas nos respectivos documentos contábeis, junto a pessoas físicas que residam ou desenvolvam atividades na área de jurisdição da agência ou pessoas jurídicas que ali estejam estabelecidas. (Circ. 1.042–1–d)
 
 TÍTULO: BANCOS COMERCIAIS – 16
+
+CAPÍTULO: Dependências – 5
 
 SEÇÃO: Agências – 2
 
@@ -234,6 +242,8 @@ Carta–Circular nº 1.565, de 17.02.87 – At. MNI nº 975
 
 TÍTULO: BANCOS COMERCIAIS – 16
 
+CAPÍTULO: Dependências – 5
+
 SEÇÃO: Agências – 2
 
 17 – As disposições desta seção se aplicam às instituições sob controle de capital estrangeiro ou às filiais de bancos do exterior instaladas no País, naquilo que não conflitar com as normas específicas em vigor. (Res. 1.060–XII)
@@ -247,6 +257,8 @@ SEÇÃO: Agências – 2
 Carta–Circular nº 1.565, de 17.02.87 – At. MNI nº 975
 
 TÍTULO: BANCOS COMERCIAIS – 16
+
+CAPÍTULO: Dependências – 5
 
 SEÇÃO: Horário de Funcionamento – 6
 
@@ -283,6 +295,8 @@ III–c; Circ. 1.014–2)
 9 – Sujeita-se às penas mencionadas no título 4–1 o banco comercial que funcionar em dias não úteis. (Circ. 1.066–1–b)
 
 TÍTULO: BANCOS COMERCIAIS – 16
+
+CAPÍTULO: Dependências – 5
 
 SEÇÃO: Horário de Funcionamento – 6
 

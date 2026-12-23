@@ -63,7 +63,7 @@ SEÇÃO: Função e Funcionamento das Contas - 3
 
 TITULO E SUBTÍTULOS Número-Código
 
-AJUSTES DO PROGRAMA DE ESTABILIZAÇÃO ECONÔMICA – DL 2:284/86
+AJUSTES DO PROGRAMA DE ESTABILIZAÇÃO ECONÔMICA – DL 2:284/86 CLASSIFICAÇÃO
 
 Passivo – Contas de Resultado – Receitas Operacionais 2.7.10.30.00-5 Passivo – Contas de Resultado – Despesas Operacionais 2.7.20.30.00-4
 
@@ -87,13 +87,21 @@ a) para refletir o reconhecimento da renda/ganho decorrente da aplicação do Pl
 
 b) por ocasião do balanço, para apuração do resultado.
 
+NOTAS
+
 1 - Esta conta será utilizada para registro do resultado do balanceamento entra as contas OUTROS
 
 TÍTULO: PLANO CONTÁBIL DOS BANCOS DE INVESTIMENTO - COBIN
 
+CAPÍTULO: Plano de Contas – 2
+
+SEÇÃO: Função e Funcionamento das Contas - 3
+
 TITULO E SUBTÍTULOS Números-Código
 
 AJUSTES DO PROGRAMA DE ESTABILIZAÇÃO ECONÔMICA - DL 2 284/86
+
+CLASSIFICAÇÃO
 
 Passivo - Contas de Resultado - Receitas Operacionais 2.7.10.30.00-5 Passivo - Contas de Resultado - Despesas 2.7.20.30.00-4
 
@@ -119,9 +127,15 @@ b) por ocasião do balanço, para apuração do resultado.
 
 TÍTULO: PLANO CONTÁBIL DAS SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO - COFIN
 
+CAPÍTULO: Plano de Contas – 2
+
+SEÇÃO: Função e Funcionamento das Contas - 3
+
 TÍTULO E SUBTÍTULOS Números-Código
 
 AJUSTES DO PROGRAMA DE ESTABILIZAÇÃO ECONÔMICA - DL 2.284/86
+
+CLASSIFICAÇÃO
 
 Passivo - Contas de Resultado - Receitas Operacionais 2.7.10.30.00-5 Passivo - Contas de Resultado - Despesas Operacionais 2.7.20.30.00-4
 
@@ -147,9 +161,13 @@ b) por ocasião do balanço, para apuração do resultado.
 
 TÍTULO: PLANO CONTÁBIL DAS SOCIEDADES DE ARRENDAMENTO MERCANTIL - CODAM
 
+CAPÍTULO: Plano de Contas – 2
+
+SEÇÃO: Função e Funcionamento das Contas - 3
+
 TÍTULO E SUBTÍTULOS Números-Código
 
-AJUSTES DO PROGRAMA DE ESTABILIZAÇÃO ECONÔMICA - DL 2.204/86
+AJUSTES DO PROGRAMA DE ESTABILIZAÇÃO ECONÔMICA - DL 2.204/86 CLASSIFICAÇÃO
 
 Passivo - Contas da Resultado - Receitas Operacionais 2.7.10.30.00-5 Passivo - Contas de Resultado - Despesas Operacionais 2.7.20.30.00-4
 
@@ -175,9 +193,15 @@ b) por ocasião do balanço, para apuração do resultado.
 
 TÍTULO: PLANO CONTÁBIL DAS SOCIEDADES CORRETORAS – CODIC
 
+CAPÍTULO: Plano de Contas – 2
+
+SEÇÃO: Função e Funcionamento das Contas - 3
+
 TÍTULO E SUBTÍTULOS Números-Código
 
 AJUSTES DO PROGRAMA DE ESTABILIZAÇÃO ECONÔMICA - DL 2:284/86
+
+CLASSIFICAÇÃO
 
 Passivo - Contas da Resultado - Receitas Operacionais 2.7.10.30.00-5 Passivo - Contas de Resultado - Despesas Operacionais 2.7.20.30.00-4
 

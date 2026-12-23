@@ -46,6 +46,8 @@ BANCO CENTRAL — RECEITAS DO PROAGRO 3.05.451
 
 Passivo Exigível. Para registrar, pelo exato valor, os encargos provenientes do adicional e das multas cobrados dos mutuários sobre financiamentos amparados pelo Programa de Garantia da Atividade Agropecuária — PROAGRO.
 
+Subtítulos a utilizar:
+
 01 — Adicional
 
 03 — Multas
@@ -54,9 +56,7 @@ TÍTULOS DE RAZÃO”— Definições
 
 CRÉDITOS AMPARADOS PELO PROAGRO 8.00.380
 
-Ativo de Compensação. Para registrar, em contrapartida com “RESPONSABILIDADES POR GARANTIAS RECEBIDAS — PROAGRO”, pelos valores dos respectivos créditos abertos, os financiamentos amparados pelo Programa de Garantia da Atividade Agropecuária — PROAGRO.
-
-02 — Custeio 04 — Investimento
+Ativo de Compensação. Para registrar, em contrapartida com “RESPONSABILIDADES POR GARANTIAS RECEBIDAS — PROAGRO”, pelos valores dos respectivos créditos abertos, os financiamentos amparados pelo Programa de Garantia da Atividade Agropecuária — PROAGRO. Subtítulos a utilizar: 02 — Custeio 04 — Investimento
 
 “TÍTULOS DE RAZÃO” Definições
 

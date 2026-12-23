@@ -56,15 +56,15 @@ e) Governo Federal: 1. Ministério da Agricultura, Pecuária e Abastecimento; e 
 
 III - Unidades de Conservação e demais Áreas Protegidas:
 
-Região Norte – NOVOS CURUPIRAS;
+a) Entidades de Trabalhadores e da Sociedade Civil: Entidades Ambientalistas da Região Norte – NOVOS CURUPIRAS;
 
 b) Entidades Empresariais: Confederação Nacional do Comércio - CNC;
 
 c) Governos Municipais: Confederação Nacional dos Municípios - CNM;
 
-1. do Distrito Federal; e 2. do Amazonas;
+d) Governos Estaduais: 1. do Distrito Federal; e 2. do Amazonas;
 
-1. Ministério da Defesa; e 2. Ministério do Turismo.
+e) Governo Federal: 1. Ministério da Defesa; e 2. Ministério do Turismo.
 
 IV - Gestão Territorial e Biomas:
 
@@ -116,15 +116,15 @@ e) Governo Federal: 1. Ministério da Integração Nacional; e 2. Ministério da
 
 VIII - Economia e Meio Ambiente:
 
-Região Sul - CAETÉ;
+a) Entidades de Trabalhadores e da Sociedade Civil: Entidades Ambientalistas da Região Sul - CAETÉ;
 
 b) Entidades Empresariais: Confederação Nacional da Indústria - CNI;
 
 c) Governos Municipais: da Região Centro-Oeste;
 
-1. de Sergipe; e 2. do Tocantins.
+d) Governos Estaduais: 1. de Sergipe; e 2. do Tocantins.
 
-1. Ministério do Turismo; e 2. Secretaria Especial dos Direitos Humanos da Presidência da República.
+e) Governo Federal: 1. Ministério do Turismo; e 2. Secretaria Especial dos Direitos Humanos da Presidência da República.
 
 IX - Educação Ambiental:
 
