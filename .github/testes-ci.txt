@@ -147,6 +147,7 @@ estados/test_rj_complementar.py
 estados/test_rj_conexao.py
 estados/test_rj_coleta.py
 estados/test_rn.py
+estados/test_rn_diario.py
 estados/test_rs_html.py
 estados/test_sapl.py
 estados/test_sapl_conversao.py
