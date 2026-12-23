@@ -18,8 +18,11 @@
 {"norma":"decretos/1904/dec-5396-1904-12-14","assuntos":["Crédito Extraordinário"]}
 {"norma":"decretos/1905/dec-5519-1905-04-18","sem_vigor":true}
 {"norma":"decretos/1905/dec-5525-1905-04-28","revoga":{"decretos/1899/dec-3392-1899-09-06":[]}}
+{"norma":"decretos/1906/dec-6103-1906-08-07","revoga":{"decretos/1939/dec-4989-1939-12-08":[]}}
 {"norma":"decretos/1906/dec-6105-1906-08-13","assuntos":["Crédito Extraordinário"]}
-{"norma":"decretos/1907/dec-6503-1907-06-11","regulamenta":{"decretos/1890/dec-430-1890-05-29":[]}}
+{"norma":"decretos/1907/dec-6503-1907-06-11","altera":{"decretos/1860/dec-2536-1860-02-25":[]},"regulamenta":{"decretos/1890/dec-430-1890-05-29":[]}}
+{"norma":"decretos/1907/dec-6505-1907-06-11","altera":{"decretos/1860/dec-2536-1860-02-25":[]}}
+{"norma":"decretos/1907/dec-6572-1907-07-25","altera":{"decretos/1885/dec-9371-1885-02-14":[]}}
 {"norma":"decretos/1907/dec-6616-1907-08-22","assuntos":["Crédito Extraordinário"]}
 {"norma":"decretos/1908/dec-6980-1908-06-05","altera":{"decretos/1907/dec-6496-1907-06-05":[]}}
 {"norma":"decretos/1909/dec-7369-a-1909-03-24","sem_vigor":true}
