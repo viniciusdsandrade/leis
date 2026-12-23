@@ -5707,7 +5707,7 @@
     },
     {
       "path": "estaduais/MS/decretos/2012/dec-13525-2012-c4a31f97db51.md",
-      "sha256_md": "93910df65c0ce87d9442237a85971e132f2f29a5bf067df456c220d58f44d96e",
+      "sha256_md": "069ccded05c9b7a9def567a12ead6af9909635117d0638373100c19f765baf1d",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Anexo do ato em arquivo sem transcrição fiel (PDF com imagem ou sem camada textual, documento com recurso que o leitor não representa ou arquivo que a fonte não entrega): o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -12837,7 +12837,7 @@
     },
     {
       "path": "estaduais/MS/decretos/2024/dec-16536-2024-f2e7eca9bacb.md",
-      "sha256_md": "091d97fccd5f5e49014c74460db7a17be11a2ea955988f3157df9a213abb1575",
+      "sha256_md": "684d272bbced6351f58ef953b877e4c9cb701962f0e09cb0f3b867b77252e9ff",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página ou anexo da fonte com imagem (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -13539,7 +13539,7 @@
     },
     {
       "path": "estaduais/MS/leis-ordinarias/1990/lei-1102-1990-d5cfc722c5b2.md",
-      "sha256_md": "77ed6cb3b94232bb03e30f8bf3d2b2a827b94e26d0e578faf451ba67c8cba3a7",
+      "sha256_md": "9aba94093dc0b20c979fc5b1820de760e3c728eea0ad97571e9bc938dafb11a3",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Anexo do ato em arquivo sem transcrição fiel (PDF com imagem ou sem camada textual, documento com recurso que o leitor não representa ou arquivo que a fonte não entrega): o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -13708,7 +13708,7 @@
     },
     {
       "path": "estaduais/MS/leis-ordinarias/1997/lei-1810-1997-037448c46af3.md",
-      "sha256_md": "eba5149b65158151cf8aa588b8356bae4e44c474c0ecadabfe68c992c5668538",
+      "sha256_md": "941a5327f5158dd4282978b37bf63def257fb2ddbabea29f3c36afc1dcd24aaf",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página ou anexo da fonte com imagem (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -14414,7 +14414,7 @@
     },
     {
       "path": "estaduais/MS/leis-ordinarias/2010/lei-3877-2010-e396b4c62476.md",
-      "sha256_md": "08bc08dd4a24ab97929035fdaa62853844f1461b6498d14eea5aa666f4c9d852",
+      "sha256_md": "5f3ba13d753cb48b458afb26bd6278a3e95d2f9bd13d4d3c1871fefd089420b1",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Anexo do ato em arquivo sem transcrição fiel (PDF com imagem ou sem camada textual, documento com recurso que o leitor não representa ou arquivo que a fonte não entrega): o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {

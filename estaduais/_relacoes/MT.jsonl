@@ -43,12 +43,14 @@
 {"norma":"MT/emendas-constitucionais/2004/ec-28-2004-11-30","acrescenta":{"MT/constituicao/1989/constituicao-mt":["Art. 302, § 4"]}}
 {"norma":"MT/emendas-constitucionais/2004/ec-29-2004-11-30","altera":{"MT/constituicao/1989/constituicao-mt":["Art. 164, § 6"]}}
 {"norma":"MT/emendas-constitucionais/2004/ec-30-2004-12-02","altera":{"MT/constituicao/1989/constituicao-mt":["Art. 92, § 1"]}}
+{"norma":"MT/emendas-constitucionais/2004/ec-31-2004-12-22","altera":{"MT/constituicao/1989/constituicao-mt":["Art. 96"]}}
 {"norma":"MT/emendas-constitucionais/2005/ec-32-2005-02-15","altera":{"MT/constituicao/1989/constituicao-mt":["Art. 106, Inciso II"]}}
 {"norma":"MT/emendas-constitucionais/2005/ec-33-2005-04-20","altera":{"MT/constituicao/1989/constituicao-mt":["Art. 83","Art. 84"]}}
 {"norma":"MT/emendas-constitucionais/2005/ec-34-2005-05-18","altera":{"MT/constituicao/1989/constituicao-mt":["Art. 56"]}}
 {"norma":"MT/emendas-constitucionais/2005/ec-35-2005-06-15","altera":{"MT/constituicao/1989/constituicao-mt":["Art. 116, Parágrafo Único","Art. 117"]}}
 {"norma":"MT/emendas-constitucionais/2005/ec-36-2005-06-15","acrescenta":{"MT/constituicao/1989/constituicao-mt":["Art. 100, § 3"]}}
 {"norma":"MT/emendas-constitucionais/2005/ec-37-2005-12-08","altera":{"MT/constituicao/1989/constituicao-mt":["Art. 92, Inciso VIII"]},"acrescenta":{"MT/constituicao/1989/constituicao-mt":["Art. 92, Inciso XI"]}}
+{"norma":"MT/emendas-constitucionais/2005/ec-38-2005-12-08","altera":{"MT/constituicao/1989/constituicao-mt":["Art. 106, Inciso I"]}}
 {"norma":"MT/emendas-constitucionais/2005/ec-39-2005-12-08","altera":{"MT/constituicao/1989/constituicao-mt":["Art. 49","Art. 50","Art. 51"]}}
 {"norma":"MT/emendas-constitucionais/2005/ec-40-2005-12-13","altera":{"MT/constituicao/1989/constituicao-mt":["Art. 307, § 1"]}}
 {"norma":"MT/emendas-constitucionais/2006/ec-41-2006-02-23","altera":{"MT/constituicao/1989/constituicao-mt":["Art. 257, Inciso III"]},"acrescenta":{"MT/constituicao/1989/constituicao-mt":["Art. 258, § 2"]}}
@@ -56,6 +58,7 @@
 {"norma":"MT/emendas-constitucionais/2006/ec-43-2006-02-23","altera":{"MT/constituicao/1989/constituicao-mt":["Art. 92, Inciso IV"]}}
 {"norma":"MT/emendas-constitucionais/2006/ec-44-2006-05-25","altera":{"MT/constituicao/1989/constituicao-mt":[]}}
 {"norma":"MT/emendas-constitucionais/2006/ec-45-2006-10-26","acrescenta":{"MT/constituicao/1989/constituicao-mt":["Art. 249, Parágrafo Único"]}}
+{"norma":"MT/emendas-constitucionais/2006/ec-46-2006-11-22","acrescenta":{"MT/constituicao/1989/constituicao-mt":["Art. 92, Inciso III"]}}
 {"norma":"MT/emendas-constitucionais/2006/ec-47-2006-11-22","altera":{"MT/constituicao/1989/constituicao-mt":["Art. 263"]}}
 {"norma":"MT/emendas-constitucionais/2006/ec-48-2006-11-28","altera":{"MT/constituicao/1989/constituicao-mt":[]}}
 {"norma":"MT/emendas-constitucionais/2006/ec-49-2006-12-07","altera":{"MT/constituicao/1989/constituicao-mt":["Art. 34","Art. 34, Caput"]}}
@@ -91,6 +94,7 @@
 {"norma":"MT/emendas-constitucionais/2018/ec-82-2018-12-19","altera":{"MT/constituicao/1989/constituicao-mt":["Art. 164"]},"revoga":{"MT/constituicao/1989/constituicao-mt":["Art. 164, § 10"]}}
 {"norma":"MT/emendas-constitucionais/2019/ec-84-2019-09-12","altera":{"MT/constituicao/1989/constituicao-mt":["Art. 129, Caput"]}}
 {"norma":"MT/emendas-constitucionais/2019/ec-85-2019-10-17","altera":{"MT/constituicao/1989/constituicao-mt":["Art. 49"]}}
+{"norma":"MT/emendas-constitucionais/2020/ec-86-2020-03-11","altera":{"MT/constituicao/1989/constituicao-mt":["Art. 96, Inciso I"]}}
 {"norma":"MT/emendas-constitucionais/2020/ec-87-2020-03-11","altera":{"MT/constituicao/1989/constituicao-mt":["Art. 224"]}}
 {"norma":"MT/emendas-constitucionais/2020/ec-88-2020-04-06","acrescenta":{"MT/constituicao/1989/constituicao-mt":["Art. 34, § 7"]}}
 {"norma":"MT/emendas-constitucionais/2020/ec-89-2020-04-06","acrescenta":{"MT/constituicao/1989/constituicao-mt":["Art. 164-A"]}}
@@ -112,7 +116,7 @@
 {"norma":"MT/emendas-constitucionais/2022/ec-105-2022-08-10","altera":{"MT/constituicao/1989/constituicao-mt":["Art. 49"]}}
 {"norma":"MT/emendas-constitucionais/2022/ec-106-2022-10-20","altera":{"MT/constituicao/1989/constituicao-mt":["Art. 51, § 2"]}}
 {"norma":"MT/emendas-constitucionais/2022/ec-107-2022-10-20","altera":{"MT/constituicao/1989/constituicao-mt":["Art. 49"]}}
-{"norma":"MT/emendas-constitucionais/2023/ec-108-2023-01-12","altera":{"MT/constituicao/1989/constituicao-mt":["Art. 24, § 3"]},"acrescenta":{"MT/constituicao/1989/constituicao-mt":["Art. 164, § 22","Art. 189, § 3"]}}
+{"norma":"MT/emendas-constitucionais/2023/ec-108-2023-01-12","altera":{"MT/constituicao/1989/constituicao-mt":["Art. 164, § 22","Art. 24, § 3","Art. 189, § 1","Art. 189, § 3"]},"acrescenta":{"MT/constituicao/1989/constituicao-mt":["Art. 164, § 22","Art. 189, § 3"]}}
 {"norma":"MT/emendas-constitucionais/2023/ec-109-2023-04-26","acrescenta":{"MT/constituicao/1989/constituicao-mt":["Art. 56-A","Art. 206-A"]}}
 {"norma":"MT/emendas-constitucionais/2023/ec-110-2023-06-21","altera":{"MT/constituicao/1989/constituicao-mt":["Art. 93, Inciso I"]}}
 {"norma":"MT/emendas-constitucionais/2023/ec-111-2023-09-20","altera":{"MT/constituicao/1989/constituicao-mt":["Art. 164, § 15"]},"acrescenta":{"MT/constituicao/1989/constituicao-mt":["Art. 218, § 1"]}}
@@ -864,6 +868,7 @@
 {"norma":"MT/leis-ordinarias/1990/lei-5605-1990-05-23","altera":{"MT/leis-ordinarias/1986/lei-5059-1986-10-13":[]}}
 {"norma":"MT/leis-ordinarias/1990/lei-5611-1990-06-12","altera":{"MT/leis-ordinarias/1980/lei-4184-1980-05-08":["Art. 10"],"MT/leis-ordinarias/1980/lei-4181-1980-04-23":["Art. 10"]}}
 {"norma":"MT/leis-ordinarias/1990/lei-5613-1990-06-18","altera":{"MT/leis-ordinarias/1986/lei-5082-1986-12-03":[]}}
+{"norma":"MT/leis-ordinarias/1990/lei-5629-1990-06-27","altera":{"MT/leis-ordinarias/1988/lei-5419-1988-12-27":["Art. 24"]}}
 {"norma":"MT/leis-ordinarias/1990/lei-5655-1990-07-26","altera":{"MT/leis-ordinarias/1990/lei-5604-1990-05-22":["Art. 5"]}}
 {"norma":"MT/leis-ordinarias/1990/lei-5662-1990-09-14","altera":{"MT/leis-ordinarias/1988/lei-5282-1988-05-24":[]}}
 {"norma":"MT/leis-ordinarias/1990/lei-5701-1990-12-19","altera":{"MT/leis-ordinarias/1989/lei-5560-1989-12-27":["Art. 6, § 2"]}}
@@ -1139,7 +1144,9 @@
 {"norma":"MT/leis-ordinarias/2003/lei-7883-2003-01-06","altera":{"MT/leis-ordinarias/2002/lei-7760-2002-11-22":["Art. 1"]}}
 {"norma":"MT/leis-ordinarias/2003/lei-7884-2003-01-06","altera":{"MT/leis-ordinarias/2000/lei-7370-2000-12-21":[]}}
 {"norma":"MT/leis-ordinarias/2003/lei-7885-2003-01-06","altera":{"MT/leis-ordinarias/2000/lei-7286-2000-05-23":[]}}
+{"norma":"MT/leis-ordinarias/2003/lei-7886-2003-01-08","altera":{"MT/leis-ordinarias/1995/lei-6696-1995-12-20":["Art. 5, Inciso II"]},"acrescenta":{"MT/leis-ordinarias/1995/lei-6696-1995-12-20":["Art. 2, Inciso VI"]}}
 {"norma":"MT/leis-ordinarias/2003/lei-7889-2003-01-15","altera":{"MT/leis-ordinarias/1999/lei-7155-1999-07-21":["Art. 15"]}}
+{"norma":"MT/leis-ordinarias/2003/lei-7892-2003-04-29","altera":{"MT/leis-ordinarias/2000/lei-7360-2000-12-14":["Art. 31, Inciso II"]}}
 {"norma":"MT/leis-ordinarias/2003/lei-7894-2003-05-13","revoga":{"MT/leis-ordinarias/2002/lei-7639-2002-01-25":[""]}}
 {"norma":"MT/leis-ordinarias/2003/lei-7900-2003-06-02","altera":{"MT/leis-ordinarias/1998/lei-7098-1998-12-30":[],"MT/leis-ordinarias/2000/lei-7301-2000-07-17":[],"MT/leis-ordinarias/2002/lei-7850-2002-12-18":[]},"revoga":{"MT/leis-ordinarias/2000/lei-7364-2000-12-20":["Art. 3","Art. 4"]}}
 {"norma":"MT/leis-ordinarias/2003/lei-7901-2003-06-02","altera":{"MT/leis-ordinarias/2000/lei-7263-2000-03-27":["Art. 12","Art. 12, Caput"]}}
@@ -1236,6 +1243,7 @@
 {"norma":"MT/leis-ordinarias/2005/lei-8300-2005-03-18","revoga":{"MT/leis-ordinarias/1985/lei-4837-1985-03-25":[""]}}
 {"norma":"MT/leis-ordinarias/2005/lei-8303-2005-03-18","revoga":{"MT/leis-ordinarias/2000/lei-7354-2000-12-13":["Art. 3","Art. 4","Art. 5"]}}
 {"norma":"MT/leis-ordinarias/2005/lei-8311-2005-04-18","altera":{"MT/leis-ordinarias/2004/lei-8261-2004-12-28":["Art. 3"]}}
+{"norma":"MT/leis-ordinarias/2005/lei-8313-2005-04-18","altera":{"MT/leis-ordinarias/2004/lei-8177-2004-08-26":["Art. 16, Parágrafo Único","Art. 29","Anexo II"]}}
 {"norma":"MT/leis-ordinarias/2005/lei-8318-2005-05-04","altera":{"MT/leis-ordinarias/1994/lei-6614-1994-12-22":[]}}
 {"norma":"MT/leis-ordinarias/2005/lei-8322-2005-05-13","altera":{"MT/leis-ordinarias/2004/lei-8257-2004-12-22":["Art. 1","Art. 3","Art. 6","Art. 7"]}}
 {"norma":"MT/leis-ordinarias/2005/lei-8334-2005-06-23","altera":{"MT/leis-ordinarias/2002/lei-7860-2002-12-19":["Art. 4","Anexo III","Anexo VI"]}}
@@ -1578,6 +1586,7 @@
 {"norma":"MT/leis-ordinarias/2011/lei-9651-2011-11-30","altera":{"MT/leis-ordinarias/1985/lei-4964-1985-12-26":["Art. 68, § 6"]}}
 {"norma":"MT/leis-ordinarias/2011/lei-9654-2011-12-06","acrescenta":{"MT/leis-ordinarias/2003/lei-7968-2003-09-25":["Art. 4, Inciso XVII"]}}
 {"norma":"MT/leis-ordinarias/2011/lei-9658-2011-12-09","altera":{"MT/leis-ordinarias/2011/lei-9561-2011-06-27":["Art. 3"]}}
+{"norma":"MT/leis-ordinarias/2011/lei-9659-2011-12-12","acrescenta":{"MT/leis-ordinarias/2011/lei-9526-2011-05-11":["Art. 1, Inciso I"]}}
 {"norma":"MT/leis-ordinarias/2011/lei-9660-2011-12-12","altera":{"MT/leis-ordinarias/2005/lei-8405-2005-12-27":["Art. 5"]}}
 {"norma":"MT/leis-ordinarias/2011/lei-9661-2011-12-12","revoga":{"MT/leis-ordinarias/2008/lei-9049-2008-12-11":["Art. 4"]}}
 {"norma":"MT/leis-ordinarias/2011/lei-9666-2011-12-13","altera":{"MT/leis-ordinarias/2001/lei-7554-2001-12-10":["Art. 3","Art. 7","Art. 9","Art. 10"]}}
@@ -1923,7 +1932,7 @@
 {"norma":"MT/leis-ordinarias/2019/lei-10906-2019-06-18","altera":{"MT/leis-ordinarias/2000/lei-7263-2000-03-27":["Art. 5, Inciso I","Art. 7","Art. 7-A, Caput","Art. 7-F, Caput","Art. 7-F","Art. 9, Caput","Art. 10, § 4"],"MT/leis-ordinarias/2018/lei-10708-2018-06-28":["Art. 2, § 2"]},"acrescenta":{"MT/leis-ordinarias/2000/lei-7263-2000-03-27":["Art. 7-I"]},"revoga":{"MT/leis-ordinarias/2018/lei-10708-2018-06-28":["Art. 2, § 2"]}}
 {"norma":"MT/leis-ordinarias/2019/lei-10912-2019-07-01","altera":{"MT/leis-ordinarias/2018/lei-10739-2018-08-10":[]},"acrescenta":{"MT/leis-ordinarias/2018/lei-10739-2018-08-10":["Art. 1-A","Art. 1-B","Art. 1-C"]}}
 {"norma":"MT/leis-ordinarias/2019/lei-10919-2019-07-01","altera":{"MT/leis-ordinarias/2001/lei-7580-2001-12-18":[]}}
-{"norma":"MT/leis-ordinarias/2019/lei-10920-2019-07-09","altera":{"MT/leis-ordinarias/2012/lei-9782-2012-07-19":["Art. 31, Caput"]}}
+{"norma":"MT/leis-ordinarias/2019/lei-10920-2019-07-09","altera":{"MT/leis-ordinarias/2012/lei-9782-2012-07-19":["Art. 5","Art. 31","Art. 31, Caput"]}}
 {"norma":"MT/leis-ordinarias/2019/lei-10924-2019-07-23","acrescenta":{"MT/leis-ordinarias/2016/lei-10483-2016-12-28":["Art. 4-A","Art. 4-B"]}}
 {"norma":"MT/leis-ordinarias/2019/lei-10932-2019-08-23","altera":{"MT/leis-ordinarias/2003/lei-8059-2003-12-29":["Art. 1","Art. 1-B","Art. 2","Art. 3","Art. 5, Caput","Art. 8","Art. 3, § 2","Art. 6","Art. 7","Art. 9"],"MT/leis-ordinarias/2003/lei-7958-2003-09-25":[],"MT/leis-ordinarias/2000/lei-7310-2000-08-02":[]},"acrescenta":{"MT/leis-ordinarias/2003/lei-8059-2003-12-29":["Art. 3-A"],"MT/leis-ordinarias/2003/lei-7958-2003-09-25":["Art. 10, Parágrafo Único","Art. 11, § 3"],"MT/leis-ordinarias/2000/lei-7310-2000-08-02":["Art. 2, § 1-A"]}}
 {"norma":"MT/leis-ordinarias/2019/lei-10936-2019-09-09","altera":{"MT/leis-ordinarias/2014/lei-10242-2014-12-30":[],"MT/leis-ordinarias/2019/lei-10861-2019-03-25":[]},"acrescenta":{"MT/leis-ordinarias/2014/lei-10242-2014-12-30":["Art. 7, Inciso VI"],"MT/leis-ordinarias/2019/lei-10861-2019-03-25":["Art. 22-A"]}}
@@ -2032,6 +2041,7 @@
 {"norma":"MT/leis-ordinarias/2021/lei-11311-2021-02-25","revoga":{"MT/leis-ordinarias/2019/lei-10935-2019-09-06":[""]}}
 {"norma":"MT/leis-ordinarias/2021/lei-11312-2021-02-25","altera":{"MT/leis-ordinarias/2019/lei-11071-2019-12-27":[]}}
 {"norma":"MT/leis-ordinarias/2021/lei-11313-2021-02-25","revoga":{"MT/leis-ordinarias/2002/lei-7817-2002-12-09":[""]}}
+{"norma":"MT/leis-ordinarias/2021/lei-11314-2021-02-25","acrescenta":{"MT/leis-ordinarias/2002/lei-7850-2002-12-18":["Art. 6, Inciso II"]}}
 {"norma":"MT/leis-ordinarias/2021/lei-11319-2021-03-15","altera":{"MT/leis-ordinarias/2008/lei-8823-2008-01-16":["Art. 6"]}}
 {"norma":"MT/leis-ordinarias/2021/lei-11323-2021-03-23","revoga":{"MT/leis-ordinarias/2009/lei-9107-2009-03-31":[""]}}
 {"norma":"MT/leis-ordinarias/2021/lei-11325-2021-03-23","altera":{"MT/leis-ordinarias/2006/lei-8620-2006-12-28":[]},"revoga":{"MT/leis-ordinarias/2006/lei-8620-2006-12-28":["Art. 5, § 4"]}}

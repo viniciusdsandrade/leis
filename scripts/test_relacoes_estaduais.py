@@ -124,6 +124,13 @@ class NoCorpo(unittest.TestCase):
                                   "Art. 2º Fica revogada a Lei nº 7, de 1980."), [("altera", "lei", "1234", ["Art. 5"]), ("revoga", "lei", "7", [""])])
         self.assertEqual(self.ler("~~Art. 2º Fica revogada a Lei nº 7, de 1980.~~"), [])
 
+    def test_a_letra_entre_aspas_nao_e_citacao(self):
+        self.assertEqual(r.da_frase("Altera a alínea “e” do inciso II do art. 14B da Lei nº 19.173, de 18 de outubro de 2017, que dispõe sobre a política da criança"),
+                         r.da_frase("Altera a alínea e do inciso II do art. 14B da Lei nº 19.173, de 18 de outubro de 2017, que dispõe sobre a política da criança"))
+        self.assertEqual([x[:3] for x in r.da_frase("Altera a alínea “e” do inciso II do art. 14B da Lei nº 19.173, de 18 de outubro de 2017")], [("altera", "lei", "19173")])
+        self.assertEqual([x[:3] for x in r.da_frase("Revoga os itens \"1\" e \"2.1\" do inciso 'XI-A' do art. 3º do Decreto nº 50, de 2 de maio de 2001")], [("altera", "decreto", "50")])
+        self.assertEqual(r.sem_citacao("Altera a Lei nº 5, que \"Dispõe sobre X e revoga a Lei nº 4\""), 'Altera a Lei nº 5, que ""')
+
 
 class NoAcervo(unittest.TestCase):
     def test_so_liga_a_que_so_uma_norma_pode_ser(self):
@@ -137,6 +144,17 @@ class NoAcervo(unittest.TestCase):
         # a data difere um dia, mas a Lei 5 de 1990 é uma só; das duas Leis 6 não se sabe qual; a portaria de outro dia pode ser de outro órgão; a Lei 8 é mais nova; a 7 é ela mesma
         self.assertEqual(registros, [{"norma": "SP/leis-ordinarias/2000/lei-7", "altera": {"SP/leis-ordinarias/1990/lei-5": ["Art. 1", "Art. 2"]}}])
         self.assertEqual((conta["fora do acervo"], conta["ela mesma ou mais nova"], sorted(faltam)), (2, 2, [("lei", "6", "1991-05-01"), ("portaria", "9", "2021-08-27")]))
+
+    def test_o_mesmo_ato_em_dois_cadastros_vale_nos_dois(self):
+        lei = "Art. 1º Fica criado o Código Estadual da Mulher Paranaense, que consolida a legislação. Art. 2º Esta Lei entra em vigor na data da publicação."
+        textos = {"PR/leis-ordinarias/2024/lei-1-id1": lei, "PR/leis-ordinarias/2024/lei-1-id2": lei + " Reproduzida por ter saído com incorreção.",
+                  "PR/leis-ordinarias/2024/lei-2-id3": lei, "PR/leis-ordinarias/2024/lei-2-id4": "Art. 1º Declara de utilidade pública a associação dos moradores do bairro.",
+                  "PR/leis-ordinarias/2024/lei-3-id5": lei, "PR/leis-ordinarias/2024/lei-3-id6": "CORRIGENDA. Na Lei nº 3, onde se lê X, leia-se Y."}
+        normas = [(c, c.split("/")[-1].split("-")[1], "2024-04-11", []) for c in textos] + [("PR/leis-ordinarias/2026/lei-9", "9", "2026-01-01", [
+            ("altera", "lei", n, "2024-04-11", "2024", ["Art. 1"]) for n in "123"])]
+        esperado = {"PR/leis-ordinarias/2024/lei-1-id1": ["Art. 1"], "PR/leis-ordinarias/2024/lei-1-id2": ["Art. 1"], "PR/leis-ordinarias/2024/lei-3-id5": ["Art. 1"]}
+        self.assertEqual(r.ligar("PR", normas, textos.get)[0], [{"norma": "PR/leis-ordinarias/2026/lei-9", "altera": esperado}])
+        self.assertEqual(r.ligar("PR", normas)[0], [])  # sem os textos, não há como saber
 
     def test_quem_revoga_a_norma_inteira_nao_a_altera(self):
         normas = [("SP/decretos/1990/dec-5", "5", "1990-05-01", []), ("SP/decretos/2000/dec-7", "7", "2000-01-01", [("altera", "decreto", "5", "", "1990", ["Art. 1"]), ("revoga", "decreto", "5", "", "1990", [""])])]

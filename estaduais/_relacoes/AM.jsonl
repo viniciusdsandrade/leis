@@ -92,6 +92,7 @@
 {"norma":"AM/emendas-constitucionais/2014/emenda-a-ce-89-2014-id9611","altera":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":["Art. 118"]},"acrescenta":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":["Art. 54, Inciso VI"]}}
 {"norma":"AM/emendas-constitucionais/2014/emenda-a-ce-90-2014-id9612","altera":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":["Art. 115, Caput"]}}
 {"norma":"AM/emendas-constitucionais/2015/emenda-a-ce-91-2015-id9613","acrescenta":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":["Art. 289-A"]}}
+{"norma":"AM/emendas-constitucionais/2015/emenda-a-ce-92-2015-id9734","altera":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":["Art. 33"]}}
 {"norma":"AM/emendas-constitucionais/2016/emenda-a-ce-93-2016-id9963","altera":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":[]}}
 {"norma":"AM/emendas-constitucionais/2016/emenda-a-ce-94-2016-id9964","altera":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":[]}}
 {"norma":"AM/emendas-constitucionais/2016/emenda-a-ce-95-2016-id9619","altera":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":["Art. 157"]}}
@@ -113,7 +114,7 @@
 {"norma":"AM/emendas-constitucionais/2019/emenda-a-ce-113-2019-id10545","altera":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":["Art. 1"]},"acrescenta":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":["Art. 1, Parágrafo Único"]}}
 {"norma":"AM/emendas-constitucionais/2019/emenda-a-ce-114-2019-id10596","altera":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":["Art. 151"]}}
 {"norma":"AM/emendas-constitucionais/2019/emenda-a-ce-115-2019-id10680","altera":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":["Art. 230"]},"acrescenta":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":["Art. 230, Inciso XIII"]}}
-{"norma":"AM/emendas-constitucionais/2020/emenda-a-ce-116-2020-id10828","altera":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":["Art. 116, Inciso II"]}}
+{"norma":"AM/emendas-constitucionais/2020/emenda-a-ce-116-2020-id10828","altera":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":["Art. 116, Inciso II"]},"acrescenta":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":["Art. 116, Inciso II"]}}
 {"norma":"AM/emendas-constitucionais/2020/emenda-a-ce-117-2020-id10849","altera":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":["Art. 83, Inciso IV","Art. 103-A"]}}
 {"norma":"AM/emendas-constitucionais/2020/emenda-a-ce-118-2020-id10850","altera":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":["Art. 114"]}}
 {"norma":"AM/emendas-constitucionais/2020/emenda-a-ce-119-2020-id10921","altera":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":[]}}
@@ -288,7 +289,7 @@
 {"norma":"AM/leis-complementares/2019/lei-complementar-194-2019-id10385","altera":{"AM/leis-complementares/1997/lei-complementar-17-1997-id10079":[]}}
 {"norma":"AM/leis-complementares/2019/lei-complementar-195-2019-id10387","altera":{"AM/leis-complementares/1993/lei-complementar-11-1993-id802":["Art. 92-A"]}}
 {"norma":"AM/leis-complementares/2019/lei-complementar-196-2019-id10428","altera":{"AM/leis-complementares/1990/lei-complementar-1-1990-id796":["Art. 22, Inciso I","Art. 40, § 3","Art. 74, § 3","Art. 89, Inciso VII","Art. 74"]},"revoga":{"AM/leis-complementares/1990/lei-complementar-1-1990-id796":["Art. 90, Inciso VIII"]}}
-{"norma":"AM/leis-complementares/2019/lei-complementar-199-2019-id10635","altera":{"AM/leis-complementares/1997/lei-complementar-17-1997-id10079":["Art. 62, Inciso I"]}}
+{"norma":"AM/leis-complementares/2019/lei-complementar-199-2019-id10635","altera":{"AM/leis-complementares/1997/lei-complementar-17-1997-id10079":["Art. 62, Inciso I"]},"acrescenta":{"AM/leis-complementares/1997/lei-complementar-17-1997-id10079":["Art. 62, Inciso I"]}}
 {"norma":"AM/leis-complementares/2019/lei-complementar-200-2019-id10636","altera":{"AM/leis-complementares/1997/lei-complementar-17-1997-id10079":["Art. 415"]},"revoga":{"AM/leis-complementares/1997/lei-complementar-17-1997-id10079":["Art. 420-G"]}}
 {"norma":"AM/leis-complementares/2019/lei-complementar-201-2019-id10713","altera":{"AM/leis-complementares/2001/lei-complementar-30-2001-id821":[]}}
 {"norma":"AM/leis-complementares/2019/lei-complementar-202-2019-id10714","altera":{"AM/leis-complementares/1997/lei-complementar-19-1997-id810":[]}}
@@ -509,6 +510,7 @@
 {"norma":"AM/leis-ordinarias/1996/lei-ordinaria-2377-1996-id6832","revoga":{"AM/leis-ordinarias/1987/lei-ordinaria-1821-1987-id6272":["Art. 15","Art. 16"]}}
 {"norma":"AM/leis-ordinarias/1996/lei-ordinaria-2378-1996-id6833","altera":{"AM/leis-ordinarias/1994/lei-ordinaria-2271-1994-id6725":["Art. 2"]}}
 {"norma":"AM/leis-ordinarias/1996/lei-ordinaria-2379-1996-id6834","altera":{"AM/leis-ordinarias/1994/lei-ordinaria-2271-1994-id6725":["Art. 50, Inciso II"]}}
+{"norma":"AM/leis-ordinarias/1996/lei-ordinaria-2380-1996-id6835","altera":{"AM/leis-ordinarias/1989/lei-ordinaria-1939-1989-id6391":["Art. 19, Inciso VII","Art. 34"]}}
 {"norma":"AM/leis-ordinarias/1996/lei-ordinaria-2381-1996-id6836","altera":{"AM/leis-ordinarias/1995/lei-ordinaria-2330-1995-id6784":["Art. 4, Inciso I"]}}
 {"norma":"AM/leis-ordinarias/1996/lei-ordinaria-2382-1996-id6837","altera":{"AM/leis-ordinarias/1981/lei-ordinaria-1503-1981-id5953":["Art. 203","Art. 206"],"AM/leis-ordinarias/1985/lei-ordinaria-1702-1985-id6152":[],"AM/leis-ordinarias/1994/lei-ordinaria-2289-1994-id6743":["Art. 35"]}}
 {"norma":"AM/leis-ordinarias/1996/lei-ordinaria-2383-1996-id6838","altera":{"AM/leis-ordinarias/1995/lei-ordinaria-2371-1995-id6826":["Art. 3","Art. 5"]}}
@@ -1510,12 +1512,14 @@
 {"norma":"AM/resolucoes/2017/resolucao-legislativa-636-2017-id9763","altera":{"AM/resolucoes/2010/resolucao-legislativa-469-2010-id1470":["Art. 10, § 1"]}}
 {"norma":"AM/resolucoes/2017/resolucao-legislativa-638-2017-id9815","acrescenta":{"AM/resolucoes/2010/resolucao-legislativa-469-2010-id1470":["Art. 33, Inciso VI"]}}
 {"norma":"AM/resolucoes/2017/resolucao-legislativa-640-2017-id9882","altera":{"AM/resolucoes/2010/resolucao-legislativa-469-2010-id1470":["Art. 83"]}}
+{"norma":"AM/resolucoes/2017/resolucao-legislativa-649-2017-id9981","acrescenta":{"AM/resolucoes/2010/resolucao-legislativa-469-2010-id1470":["Art. 83, Inciso III"]}}
 {"norma":"AM/resolucoes/2018/resolucao-legislativa-688-2018-id10288","altera":{"AM/resolucoes/2010/resolucao-legislativa-469-2010-id1470":["Art. 27, Inciso IV"]}}
 {"norma":"AM/resolucoes/2018/resolucao-legislativa-691-2018-id10291","altera":{"AM/resolucoes/2010/resolucao-legislativa-469-2010-id1470":["Art. 70"]}}
 {"norma":"AM/resolucoes/2019/resolucao-legislativa-693-2019-id10364","altera":{"AM/resolucoes/2010/resolucao-legislativa-469-2010-id1470":["Art. 27"]}}
 {"norma":"AM/resolucoes/2019/resolucao-legislativa-694-2019-id10365","altera":{"AM/resolucoes/2010/resolucao-legislativa-469-2010-id1470":[]}}
 {"norma":"AM/resolucoes/2019/resolucao-legislativa-696-2019-id10416","altera":{"AM/resolucoes/2010/resolucao-legislativa-469-2010-id1470":["Art. 27, Inciso XX"]}}
 {"norma":"AM/resolucoes/2019/resolucao-legislativa-700-2019-id10459","altera":{"AM/resolucoes/2010/resolucao-legislativa-469-2010-id1470":["Art. 27, Inciso XIII"]}}
+{"norma":"AM/resolucoes/2019/resolucao-legislativa-702-2019-id10466","altera":{"AM/resolucoes/2010/resolucao-legislativa-469-2010-id1470":["Art. 27, Inciso II"]}}
 {"norma":"AM/resolucoes/2019/resolucao-legislativa-714-2019-id10546","altera":{"AM/resolucoes/2015/resolucao-legislativa-588-2015-id1588":[]}}
 {"norma":"AM/resolucoes/2019/resolucao-legislativa-728-2019-id10677","altera":{"AM/resolucoes/2010/resolucao-legislativa-469-2010-id1470":[]}}
 {"norma":"AM/resolucoes/2019/resolucao-legislativa-744-2019-id11344","altera":{"AM/resolucoes/2010/resolucao-legislativa-469-2010-id1470":["Art. 27"]}}

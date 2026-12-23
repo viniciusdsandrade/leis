@@ -72,6 +72,7 @@ CATALOGO_NUMERICO = re.compile(r"^(?:DEC|RES)-0*(\d+)([A-Z]?)(?:\s+\d)?\s+(\d\d?
 # ficha do decreto no catálogo da ALESC: origem, vigência, situação, publicação e ementa, sem o texto do ato
 FICHA = re.compile(r"\bORIGEM\s+EXECUTIVO\.?\s*DEC-0*(\d+)([A-Z]?)(?:\s+\d)?\s+(\d\d?)/(\d\d?)/(\d{4})")
 VERSAO_FICHA = "ficha do catálogo da ALESC, sem o texto do ato"
+VERSAO_COMPILADA = "texto compilado da ALESC"  # do ato alterado, a página abre a versão compilada, no quadro /compilado
 AGENTE = "Mozilla/5.0 (compatible; coletor/1.0)"
 rede = Rede(rps=3, headers={"User-Agent": AGENTE})
 
@@ -188,6 +189,9 @@ def ficha(corpo):
 
 
 def norma_revogada(html, cabeca):
+    # "Versão consolidada / Revogado pelo Decreto: 2323/2014", logo abaixo da epígrafe dos decretos que a ALESC compilou.
+    if re.search(r"^\s*VERS[ÃA]O (?:CONSOLIDADA|COMPILADA)\s*\n\s*REVOGAD[AO] PEL[AO]S?\b", cabeca, re.M):
+        return True
     partes = re.split(r"\nFONTE\b", cabeca, maxsplit=1)
     notas = partes[0] if len(partes) > 1 else ""
     if re.search(r"(?m)^\s*(?:REVOGAD[AO] PARCIALMENTE|RESTABELECID[AO])\b", notas):
@@ -305,7 +309,7 @@ def processar(id_):
         return "sem_texto", {"id": id_, "http": st}
     guardar_captura(id_, bruto)
     pagina = decodificar(bruto, ctype)
-    quadro = re.search(rf'<iframe\b[^>]*\bsrc="(/ato-normativo/{id_}/documento)"', pagina)
+    quadro = re.search(rf'<iframe\b[^>]*\bsrc="(/ato-normativo/{id_}/(?:documento|compilado))"', pagina)
     if quadro:
         st, bruto, ctype = rede.get(BASE + quadro[1], timeout=180)
         if st != 200 or not bruto:
@@ -342,7 +346,7 @@ def processar(id_):
         ("revogada", campos.get("revogada", norma_revogada(html, cabeca))),
         ("publicacao", campos.get("publicacao") or painel.get("publicacao")),
         ("data_publicacao", campos.get("data_publicacao") or painel.get("data_publicacao") or None),
-        ("versao_texto", VERSAO_FICHA if campos else "texto anotado da ALESC"),
+        ("versao_texto", VERSAO_FICHA if campos else VERSAO_COMPILADA if quadro and quadro[1].endswith("/compilado") else "texto anotado da ALESC"),
         ("fonte", url),
     ]
     gravar(md, fonte, bruto, [(k, v) for k, v in meta if v is not None or k == "revogada"], f"# {dados['titulo']}\n\n{corpo}")

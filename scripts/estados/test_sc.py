@@ -205,6 +205,20 @@ class PaginaComQuadro(unittest.TestCase):
         self.assertIn("faixa de domínio", corpo)
         self.assertNotIn("Carregando", corpo)
 
+    def test_do_ato_alterado_o_texto_e_o_compilado(self):
+        html = "text/html; charset=utf-8"
+        pagina = self.PAGINA.replace("/54600/documento", "/54600/compilado")
+        (situacao, _), pedidos, gravados = self.processar({"/ato-normativo/54600": (200, pagina.encode(), html),
+                                                           "/ato-normativo/54600/compilado": (200, self.DOCUMENTO.encode(), html)})
+        self.assertEqual((situacao, pedidos), ("ok", ["/ato-normativo/54600", "/ato-normativo/54600/compilado"]))
+        self.assertEqual(gravados[0][2]["versao_texto"], sc.VERSAO_COMPILADA)
+
+    def test_a_versao_consolidada_diz_que_o_decreto_foi_revogado(self):
+        for nota, esperado in [("VERSÃO CONSOLIDADA\n\nREVOGADO PELO DECRETO: 2323/2014", True), ("VERSÃO COMPILADA\n\nALTERADO PELO DECRETO: 242/2015", None),
+                               ("VERSÃO COMPILADA\n\nREVOGADO PARCIALMENTE PELO DECRETO: 1/2015", None)]:
+            with self.subTest(nota=nota):
+                self.assertIs(sc.norma_revogada("", f"DECRETO Nº 2.141, DE 11 DE ABRIL DE 2014\n\n{nota}\n\nDISPÕE SOBRE PRAZO."), esperado)
+
     def test_o_quadro_que_nao_responde_e_falha(self):
         (situacao, falha), _, gravados = self.processar({"/ato-normativo/54600": (200, self.PAGINA.encode(), "text/html; charset=utf-8")})
         self.assertEqual((situacao, falha["http"], gravados), ("sem_texto", 404, []))

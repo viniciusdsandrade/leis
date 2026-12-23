@@ -2671,6 +2671,7 @@
 {"norma":"PE/decretos-lei/sem-ano/dl-120-sem-ano-id32917","altera":{"PE/leis-ordinarias/1967/lei-6064-1967-id34259":["Art. 3","Art. 5"]}}
 {"norma":"PE/decretos-lei/sem-ano/dl-155-sem-ano-id49071","altera":{"PE/decretos-lei/1969/dl-86-1969-id57389":["Art. 1"]}}
 {"norma":"PE/decretos-lei/sem-ano/dl-218-sem-ano-id46180","altera":{"PE/decretos-lei/1969/dl-132-1969-id47826":["Art. 1","Art. 2","Art. 3"]}}
+{"norma":"PE/decretos-lei/sem-ano/dl-225-sem-ano-id46215","altera":{"PE/decretos-lei/sem-ano/dl-23-sem-ano-id41026":["Art. 31"]}}
 {"norma":"PE/decretos-lei/sem-ano/dl-25-sem-ano-id57947","altera":{"PE/leis-ordinarias/1968/lei-6220-1968-id58390":["Anexo III"]}}
 {"norma":"PE/decretos-lei/sem-ano/dl-250-sem-ano-id45978","altera":{"PE/decretos-lei/sem-ano/dl-216-sem-ano-id46178":["Art. 1"]}}
 {"norma":"PE/decretos-lei/sem-ano/dl-27-sem-ano-id57886","altera":{"PE/leis-ordinarias/1967/lei-6043-1967-id66833":["Art. 35"],"PE/leis-ordinarias/1966/lei-5954-1966-id33523":["Art. 26"]}}
@@ -3053,6 +3054,7 @@
 {"norma":"PE/leis-ordinarias/1984/lei-9419-1984-id4924","altera":{"PE/leis-ordinarias/1983/lei-9376-1983-id3383":["Art. 1"]},"acrescenta":{"PE/leis-ordinarias/1983/lei-9376-1983-id3383":["Art. 1, Parágrafo Único"]}}
 {"norma":"PE/leis-ordinarias/1984/lei-9536-1984-id5373","altera":{"PE/leis-ordinarias/1981/lei-8918-1981-id5406":["Art. 9","Art. 10"]}}
 {"norma":"PE/leis-ordinarias/1984/lei-9553-1984-id6429","altera":{"PE/leis-ordinarias/1984/lei-9526-1984-id10345":["Art. 1"]}}
+{"norma":"PE/leis-ordinarias/1984/lei-9558-1984-id10126","altera":{"PE/leis-ordinarias/1967/lei-6078-1967-id7774":["Art. 36"]}}
 {"norma":"PE/leis-ordinarias/1984/lei-9616-1984-id7374","altera":{"PE/leis-ordinarias/1979/lei-8043-1979-id5569":["Art. 4, Inciso VI"]}}
 {"norma":"PE/leis-ordinarias/1985/lei-9643-1985-id5136","revoga":{"PE/leis-ordinarias/1982/lei-8946-1982-id6182":["Art. 15, § 2"]}}
 {"norma":"PE/leis-ordinarias/1985/lei-9669-1985-id1935","altera":{"PE/leis-ordinarias/1984/lei-9620-1984-id5074":["Art. 7"],"PE/leis-ordinarias/1978/lei-7710-1978-id9568":["Art. 10"]}}
@@ -3206,6 +3208,7 @@
 {"norma":"PE/leis-ordinarias/1999/lei-11629-1999-id1259","altera":{"PE/leis-ordinarias/1991/lei-10659-1991-id317":["Art. 5, Caput"]}}
 {"norma":"PE/leis-ordinarias/1999/lei-11640-1999-id3642","revoga":{"PE/leis-ordinarias/1994/lei-11193-1994-id73":["Art. 7"]}}
 {"norma":"PE/leis-ordinarias/1999/lei-11641-1999-id5012","revoga":{"PE/leis-ordinarias/1994/lei-11193-1994-id73":["Art. 4","Art. 6"]}}
+{"norma":"PE/leis-ordinarias/1999/lei-11661-1999-id9494","altera":{"PE/leis-ordinarias/1998/lei-11604-1998-id2613":["Art. 10, Inciso IV"]}}
 {"norma":"PE/leis-ordinarias/1999/lei-11666-1999-id9493","altera":{"PE/leis-ordinarias/1999/lei-11660-1999-id2672":[]}}
 {"norma":"PE/leis-ordinarias/1999/lei-11668-1999-id9484","altera":{"PE/leis-ordinarias/1999/lei-11629-1999-id1259":["Art. 23"]}}
 {"norma":"PE/leis-ordinarias/1999/lei-11671-1999-id4910","altera":{"PE/leis-ordinarias/1995/lei-11314-1995-id6944":["Art. 2","Art. 3","Art. 4","Art. 5","Art. 6"]}}
@@ -3234,6 +3237,7 @@
 {"norma":"PE/leis-ordinarias/2000/lei-11920-2000-id5628","revoga":{"PE/leis-ordinarias/1996/lei-11413-1996-id10215":["Art. 1"]}}
 {"norma":"PE/leis-ordinarias/2000/lei-11923-2000-id770","altera":{"PE/leis-ordinarias/1989/lei-10403-1989-id3311":["Art. 83"]}}
 {"norma":"PE/leis-ordinarias/2001/lei-11946-2001-id865","altera":{"PE/leis-ordinarias/2000/lei-11911-2000-id2345":["Art. 4"]}}
+{"norma":"PE/leis-ordinarias/2001/lei-11949-2001-id539","altera":{"PE/leis-ordinarias/2000/lei-11923-2000-id770":["Art. 83, § 2"]}}
 {"norma":"PE/leis-ordinarias/2001/lei-11991-2001-id4768","altera":{"PE/leis-ordinarias/1999/lei-11640-1999-id3642":["Art. 2, Parágrafo Único"]}}
 {"norma":"PE/leis-ordinarias/2001/lei-11997-2001-id6439","altera":{"PE/leis-ordinarias/1999/lei-11718-1999-id4891":["Art. 1"]}}
 {"norma":"PE/leis-ordinarias/2001/lei-12010-2001-id6974","altera":{"PE/leis-ordinarias/1995/lei-11216-1995-id3188":[]}}
@@ -5180,9 +5184,11 @@
 {"norma":"PE/leis-ordinarias/2026/lei-19328-2026-id89769","altera":{"PE/leis-ordinarias/2019/lei-16559-2019-id41601":["Art. 77-A"]}}
 {"norma":"PE/leis-ordinarias/2026/lei-19338-2026-id89822","altera":{"PE/leis-ordinarias/2008/lei-13494-2008-id856":["Art. 7","Art. 8","Art. 9"]}}
 {"norma":"PE/resolucoes/1991/res-145-1991-id48830","altera":{"PE/resolucoes/1991/res-143-1991-id48828":["Art. 5"]}}
+{"norma":"PE/resolucoes/2001/res-537-2001-id3198","altera":{"PE/resolucoes/2000/res-487-2000-id7741":["Art. 5"]}}
 {"norma":"PE/resolucoes/2001/res-541-2001-id7312","altera":{"PE/resolucoes/2000/res-487-2000-id7741":["Art. 5"]}}
 {"norma":"PE/resolucoes/2002/res-586-2002-id1617","altera":{"PE/resolucoes/2000/res-487-2000-id7741":["Art. 5"]}}
 {"norma":"PE/resolucoes/2003/res-642-2003-id7410","revoga":{"PE/resolucoes/2003/res-640-2003-id6554":[""]}}
+{"norma":"PE/resolucoes/2005/res-735-2005-id10246","altera":{"PE/resolucoes/2000/res-487-2000-id7741":["Art. 5, Caput"]}}
 {"norma":"PE/resolucoes/2007/res-851-2007-id9438","altera":{"PE/resolucoes/2003/res-646-2003-id10401":["Art. 6, Caput"]}}
 {"norma":"PE/resolucoes/2008/res-900-2008-id34","altera":{"PE/resolucoes/2008/res-878-2008-id6712":[]}}
 {"norma":"PE/resolucoes/2009/res-930-2009-id3394","altera":{"PE/resolucoes/2008/res-878-2008-id6712":["Art. 18"]}}

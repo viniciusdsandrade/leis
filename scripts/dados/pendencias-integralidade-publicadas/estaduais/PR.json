@@ -305388,6 +305388,76 @@
           ]
         }
       }
+    },
+    {
+      "path": "estaduais/PR/decretos/2026/dec-15940-2026-id412546.md",
+      "sha256_md": "be5f0f13c1c9fd1cd85a24ed3f58500f751b8b8f08c530bdd7893ebbb9d3e17a",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "estaduais/PR/_anexos_pendentes-20261223.jsonl",
+        "sha256_manifesto": "7a67ea34683579e5a0c231838dbda32e160560a8fab01871723e35a0f24677ce",
+        "fonte": "https://www.legislacao.pr.gov.br/legislacao/exibirAto.do?action=iniciarProcesso&codAto=412546",
+        "sha256_fonte": "59c00dea8722b65726b6e84b38d0539d7fc6f4b3b3ddd8b18dd7beb93d3111df",
+        "regra": "scripts/estados/pr.py: --anexo-pendente (o anexo sem transcrição fiel não retém o ato; as demais condições valem)",
+        "detectado_por": "coleta com --anexos --anexo-pendente, 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/PR/decretos/2026/dec-16034-2026-id413396.md",
+      "sha256_md": "4c66c8cb5328217c40e948ddb97e2845936ed9801d7d4e5f196b60c6ce7e9ffe",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "estaduais/PR/_anexos_pendentes-20261223.jsonl",
+        "sha256_manifesto": "7a67ea34683579e5a0c231838dbda32e160560a8fab01871723e35a0f24677ce",
+        "fonte": "https://www.legislacao.pr.gov.br/legislacao/exibirAto.do?action=iniciarProcesso&codAto=413396",
+        "sha256_fonte": "fe9dcab6b628b5fd884b3f5478185f4076348809f6237ed44f667e99fe7155ea",
+        "regra": "scripts/estados/pr.py: --anexo-pendente (o anexo sem transcrição fiel não retém o ato; as demais condições valem)",
+        "detectado_por": "coleta com --anexos --anexo-pendente, 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/PR/decretos/2026/dec-16072-2026-id414529.md",
+      "sha256_md": "088c585889a7d86154279a874b058e4ab9a5eac1be8542cb286af9ee175ec966",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "estaduais/PR/_anexos_pendentes-20261223.jsonl",
+        "sha256_manifesto": "7a67ea34683579e5a0c231838dbda32e160560a8fab01871723e35a0f24677ce",
+        "fonte": "https://www.legislacao.pr.gov.br/legislacao/exibirAto.do?action=iniciarProcesso&codAto=414529",
+        "sha256_fonte": "314dd0882e1bf028994216e92cd6e0759224f138b4de734d7a9620a779e38519",
+        "regra": "scripts/estados/pr.py: --anexo-pendente (o anexo sem transcrição fiel não retém o ato; as demais condições valem)",
+        "detectado_por": "coleta com --anexos --anexo-pendente, 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/PR/leis-ordinarias/2026/lei-23471-2026-id410440.md",
+      "sha256_md": "fe816804e403b19599374da7d04962734d01e2eac095486ab220a522b390ee02",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "estaduais/PR/_anexos_pendentes-20261223.jsonl",
+        "sha256_manifesto": "7a67ea34683579e5a0c231838dbda32e160560a8fab01871723e35a0f24677ce",
+        "fonte": "https://www.legislacao.pr.gov.br/legislacao/exibirAto.do?action=iniciarProcesso&codAto=410440",
+        "sha256_fonte": "22067de83be7965b8378a8f020019c35c53bf3b6709b43c49cc294c92ee89663",
+        "regra": "scripts/estados/pr.py: --anexo-pendente (o anexo sem transcrição fiel não retém o ato; as demais condições valem)",
+        "detectado_por": "coleta com --anexos --anexo-pendente, 2026-12-23"
+      }
+    },
+    {
+      "path": "estaduais/PR/leis-ordinarias/2026/lei-23537-2026-id412273.md",
+      "sha256_md": "113f580befb8538c0935c2e5ce4a0924800c0fb75b5fba5109f696c1cecabacd",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "Arquivo anexo do ato (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
+      "evidencia": {
+        "manifesto": "estaduais/PR/_anexos_pendentes-20261223.jsonl",
+        "sha256_manifesto": "7a67ea34683579e5a0c231838dbda32e160560a8fab01871723e35a0f24677ce",
+        "fonte": "https://www.legislacao.pr.gov.br/legislacao/exibirAto.do?action=iniciarProcesso&codAto=412273",
+        "sha256_fonte": "ee51b4a986da81222c82cda6b665a5abe3741cdbfeeccb0191190ff62afa9fea",
+        "regra": "scripts/estados/pr.py: --anexo-pendente (o anexo sem transcrição fiel não retém o ato; as demais condições valem)",
+        "detectado_por": "coleta com --anexos --anexo-pendente, 2026-12-23"
+      }
     }
   ]
 }

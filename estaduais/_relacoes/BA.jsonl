@@ -8,6 +8,7 @@
 {"norma":"BA/decretos/1976/decreto-no-25302-de-22-de-julho-de-1976","altera":{"BA/decretos/1973/decreto-no-23857-de-07-de-dezembro-de-1973":["Art. 2"]}}
 {"norma":"BA/decretos/1976/decreto-no-25320-de-30-de-julho-de-1976","altera":{"BA/decretos/1973/decreto-no-23864-de-13-de-dezembro-de-1973":["Art. 2"]}}
 {"norma":"BA/decretos/1976/decreto-no-25430-de-13-de-outubro-de-1976","altera":{"BA/decretos/1974/decreto-no-24398-de-25-de-outubro-de-1974":["Art. 8"]}}
+{"norma":"BA/decretos/1976/decreto-no-25439-de-15-de-outubro-de-1976","altera":{"BA/decretos/1976/decreto-no-25254-de-30-de-junho-de-1976":["Art. 1, Inciso I"]}}
 {"norma":"BA/decretos/1976/decreto-no-25527-de-03-de-dezembro-de-1976","altera":{"BA/leis-ordinarias/1971/lei-no-2961-de-27-de-outubro-de-1971":[]}}
 {"norma":"BA/decretos/1976/decreto-no-25548-de-29-de-dezembro-de-1976","altera":{"BA/decretos/1975/decreto-no-24600-de-23-de-janeiro-de-1975":["Art. 2"]}}
 {"norma":"BA/decretos/1977/decreto-no-25608-de-09-de-fevereiro-de-1977","altera":{"BA/decretos/1976/decreto-no-25463-de-29-de-outubro-de-1976":[]}}
@@ -702,6 +703,7 @@
 {"norma":"BA/decretos/2018/decreto-no-18800-de-20-de-dezembro-de-2018","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":["Anexo 1"]}}
 {"norma":"BA/decretos/2018/decreto-no-18801-de-20-de-dezembro-de-2018","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[],"BA/decretos/2018/decreto-no-18431-de-04-de-junho-de-2018":["Art. 1"]}}
 {"norma":"BA/decretos/2018/decreto-no-18822-de-27-de-dezembro-de-2018","altera":{"BA/decretos/2018/decreto-no-18801-de-20-de-dezembro-de-2018":[]}}
+{"norma":"BA/decretos/2019/decreto-no-18825-de-02-de-janeiro-de-2019","regulamenta":{"BA/leis-ordinarias/2001/lei-no-7990-de-27-de-dezembro-de-2001":["Art. 92, Inciso V"]}}
 {"norma":"BA/decretos/2019/decreto-no-18862-de-17-de-janeiro-de-2019","altera":{"BA/decretos/2017/decreto-no-18111-de-27-de-dezembro-de-2017":[]},"revoga":{"BA/decretos/2017/decreto-no-18111-de-27-de-dezembro-de-2017":["Art. 4, § 3"]}}
 {"norma":"BA/decretos/2019/decreto-no-18958-de-13-de-marco-de-2019","altera":{"BA/decretos/2017/decreto-no-17552-de-06-de-abril-de-2017":["Art. 1"]}}
 {"norma":"BA/decretos/2019/decreto-no-18999-de-02-de-abril-de-2019","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
@@ -1207,7 +1209,7 @@
 {"norma":"BA/decretos/2024/decreto-no-22839-de-24-de-maio-de-2024","altera":{"BA/decretos/2023/decreto-no-21972-de-21-de-marco-de-2023":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2024/decreto-no-22840-de-24-de-maio-de-2024","altera":{"BA/decretos/2023/decreto-no-22228-de-15-de-agosto-de-2023":["Art. 1, Caput","Anexo Único"]}}
 {"norma":"BA/decretos/2024/decreto-no-22849-de-24-de-maio-de-2024","regulamenta":{"BA/leis-ordinarias/2024/lei-no-14724-de-17-de-maio-de-2024":[]}}
-{"norma":"BA/decretos/2024/decreto-no-22863-de-10-de-junho-de-2024","regulamenta":{"BA/leis-ordinarias/1994/lei-no-6677-de-26-de-setembro-de-1994":["Art. 73, Inciso III","Art. 76"]}}
+{"norma":"BA/decretos/2024/decreto-no-22863-de-10-de-junho-de-2024","regulamenta":{"BA/leis-ordinarias/1994/lei-no-6677-de-26-de-setembro-de-1994":["Art. 73, Inciso III","Art. 76"],"BA/leis-ordinarias/2001/lei-no-7990-de-27-de-dezembro-de-2001":["Art. 92, Inciso V"]}}
 {"norma":"BA/decretos/2024/decreto-no-22874-de-13-de-junho-de-2024-0","altera":{"BA/decretos/2012/decreto-no-13780-de-16-de-marco-de-2012":[]}}
 {"norma":"BA/decretos/2024/decreto-no-22875-de-13-de-junho-de-2024","altera":{"BA/decretos/2018/decreto-no-18784-de-07-de-dezembro-de-2018":["Art. 1"]}}
 {"norma":"BA/decretos/2024/decreto-no-22876-de-13-de-junho-de-2024","altera":{"BA/decretos/2023/decreto-no-22266-de-05-de-setembro-de-2023":["Art. 1"]}}
@@ -1823,7 +1825,7 @@
 {"norma":"BA/leis-ordinarias/1983/lei-no-4156-de-13-de-outubro-de-1983","altera":{"BA/leis-ordinarias/1978/lei-no-3649-de-08-de-maio-de-1978":["Art. 5"]}}
 {"norma":"BA/leis-ordinarias/1983/lei-no-4175-de-07-de-dezembro-de-1983","altera":{"BA/leis-ordinarias/1974/lei-no-3358-de-30-de-dezembro-de-1974":["Art. 6","Art. 9","Art. 17"]}}
 {"norma":"BA/leis-ordinarias/1983/lei-no-4190-de-07-de-dezembro-de-1983","altera":{"BA/leis-ordinarias/1981/lei-no-3956-de-11-de-dezembro-de-1981":[]},"revoga":{"BA/leis-ordinarias/1981/lei-no-3956-de-11-de-dezembro-de-1981":["Art. 4, Inciso XIII"]}}
-{"norma":"BA/leis-ordinarias/1983/lei-no-4192-de-07-de-dezembro-de-1983","altera":{"BA/leis-ordinarias/1981/lei-no-3955-de-07-de-dezembro-de-1981":["Art. 31"]}}
+{"norma":"BA/leis-ordinarias/1983/lei-no-4192-de-07-de-dezembro-de-1983","altera":{"BA/leis-ordinarias/1975/lei-no-3406-de-26-de-setembro-de-1975":["Art. 26"],"BA/leis-ordinarias/1981/lei-no-3955-de-07-de-dezembro-de-1981":["Art. 31"]}}
 {"norma":"BA/leis-ordinarias/1983/lei-no-4193-de-09-de-dezembro-de-1983","altera":{"BA/leis-ordinarias/1981/lei-no-3956-de-11-de-dezembro-de-1981":["Art. 85","Art. 101"]}}
 {"norma":"BA/leis-ordinarias/1983/lei-no-4194-de-12-de-dezembro-de-1983","altera":{"BA/leis-ordinarias/1981/lei-no-3955-de-07-de-dezembro-de-1981":[]}}
 {"norma":"BA/leis-ordinarias/1983/lei-no-4195-de-14-de-dezembro-de-1983","altera":{"BA/leis-ordinarias/1975/lei-no-3373-de-29-de-janeiro-de-1975":[]}}
@@ -2128,6 +2130,7 @@
 {"norma":"BA/leis-ordinarias/2005/lei-no-9514-de-06-de-junho-de-2005","altera":{"BA/leis-ordinarias/2003/lei-no-8597-de-28-de-abril-de-2003":[]}}
 {"norma":"BA/leis-ordinarias/2005/lei-no-9522-de-21-de-junho-de-2005","altera":{"BA/leis-ordinarias/1998/lei-no-7357-de-04-de-novembro-de-1998":[],"BA/leis-ordinarias/1981/lei-no-3956-de-11-de-dezembro-de-1981":[]},"acrescenta":{"BA/leis-ordinarias/1981/lei-no-3956-de-11-de-dezembro-de-1981":["Art. 86, Inciso I"]},"revoga":{"BA/leis-ordinarias/1998/lei-no-7357-de-04-de-novembro-de-1998":["Art. 2, § 1"],"BA/leis-ordinarias/2000/lei-no-7667-de-14-de-junho-de-2000":["Art. 3"]}}
 {"norma":"BA/leis-ordinarias/2005/lei-no-9529-de-30-de-junho-de-2005","altera":{"BA/leis-ordinarias/2004/lei-no-9073-de-31-de-maio-de-2004":["Art. 1","Art. 2","Art. 3","Art. 4","Art. 5"]}}
+{"norma":"BA/leis-ordinarias/2005/lei-no-9582-de-12-de-julho-de-2005","altera":{"BA/leis-ordinarias/1986/lei-no-4662-de-29-de-abril-de-1986":["Art. 1","Art. 4","Art. 8"],"BA/leis-ordinarias/1986/lei-no-4662-de-29-de-abril-de-1986-download":["Art. 1","Art. 4","Art. 8"]}}
 {"norma":"BA/leis-ordinarias/2005/lei-no-9588-de-14-de-julho-de-2005","altera":{"BA/leis-ordinarias/2002/lei-no-8540-de-27-de-dezembro-de-2002":["Art. 1"]}}
 {"norma":"BA/leis-ordinarias/2005/lei-no-9589-de-18-de-julho-de-2005","altera":{"BA/leis-ordinarias/2001/lei-no-7800-de-13-de-fevereiro-de-2001":[]}}
 {"norma":"BA/leis-ordinarias/2005/lei-no-9643-de-02-de-agosto-de-2005","altera":{"BA/leis-ordinarias/2003/lei-no-8787-de-17-de-setembro-de-2003":["Art. 1"]}}
@@ -2515,7 +2518,7 @@
 {"norma":"BA/leis-ordinarias/2024/lei-no-14731-de-05-de-junho-de-2024","altera":{"BA/leis-ordinarias/2009/lei-no-11631-de-30-de-dezembro-de-2009":["Art. 5"],"BA/leis-ordinarias/2014/lei-no-13182-de-06-de-junho-de-2014":[]}}
 {"norma":"BA/leis-ordinarias/2024/lei-no-14756-de-26-de-junho-de-2024","altera":{"BA/leis-ordinarias/2023/lei-no-14647-de-26-de-dezembro-de-2023":["Anexo I","Anexo III","Art. 12, § 2","Art. 13, § 2"]}}
 {"norma":"BA/leis-ordinarias/2024/lei-no-14758-de-26-de-junho-de-2024","altera":{"BA/leis-ordinarias/2011/lei-no-12207-de-14-de-abril-de-2011":["Art. 3, Parágrafo Único"],"BA/leis-ordinarias/2014/lei-no-13205-de-17-de-dezembro-de-2014":["Anexo III"]},"acrescenta":{"BA/leis-ordinarias/2011/lei-no-12207-de-14-de-abril-de-2011":["Art. 6-A","Art. 6-B","Art. 6-C"]}}
-{"norma":"BA/leis-ordinarias/2024/lei-no-14760-de-24-de-julho-de-2024","altera":{"BA/leis-ordinarias/1996/lei-no-7015-de-09-de-dezembro-de-1996":[],"BA/leis-ordinarias/1999/lei-no-7539-de-24-de-novembro-de-1999":[]}}
+{"norma":"BA/leis-ordinarias/2024/lei-no-14760-de-24-de-julho-de-2024","altera":{"BA/leis-ordinarias/1996/lei-no-7015-de-09-de-dezembro-de-1996":[],"BA/leis-ordinarias/1999/lei-no-7539-de-24-de-novembro-de-1999":[],"BA/leis-ordinarias/1986/lei-no-4662-de-29-de-abril-de-1986":["Art. 1, Caput"],"BA/leis-ordinarias/1986/lei-no-4662-de-29-de-abril-de-1986-download":["Art. 1, Caput"]}}
 {"norma":"BA/leis-ordinarias/2024/lei-no-14763-de-14-de-agosto-de-2024","altera":{"BA/leis-ordinarias/2003/lei-no-8966-de-22-de-dezembro-de-2003":[],"BA/leis-complementares/1996/lei-complementar-no-011-de-18-de-janeiro-de-1996":["Anexo I"]}}
 {"norma":"BA/leis-ordinarias/2024/lei-no-14790-de-06-de-dezembro-de-2024","altera":{"BA/leis-ordinarias/1996/lei-no-7014-de-04-de-dezembro-de-1996":[]}}
 {"norma":"BA/leis-ordinarias/2024/lei-no-14791-de-06-de-dezembro-de-2024","altera":{"BA/leis-ordinarias/2001/lei-no-7990-de-27-de-dezembro-de-2001":[]}}

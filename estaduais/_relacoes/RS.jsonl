@@ -111,6 +111,7 @@
 {"norma":"RS/decretos/1973/dec-22382-1973-id35470","revoga":{"RS/decretos/1967/dec-18411-1967-id41528":[""]}}
 {"norma":"RS/decretos/1973/dec-22401-1973-id35492","altera":{"RS/decretos/1971/dec-21294-1971-id37115":[]}}
 {"norma":"RS/decretos/1973/dec-22411-1973-id35509","altera":{"RS/decretos/1973/dec-22351-1973-id35436":["Art. 6"]}}
+{"norma":"RS/decretos/1973/dec-22418-1973-id35516","altera":{"RS/decretos/1973/dec-22382-1973-id35470":["Art. 2, § 1","Art. 22"]}}
 {"norma":"RS/decretos/1973/dec-22428-1973-id37428","revoga":{"RS/decretos/1967/dec-18408-1967-id41525":[""]}}
 {"norma":"RS/decretos/1973/dec-22496-1973-id35621","altera":{"RS/decretos/1973/dec-22358-1973-id35444":[]}}
 {"norma":"RS/decretos/1973/dec-22599-1973-id35281","altera":{"RS/decretos/1969/dec-19900-1969-id39052":["Art. 2"]}}
@@ -220,6 +221,7 @@
 {"norma":"RS/decretos/1979/dec-29319-1979-id26766","altera":{"RS/decretos/1966/dec-17868-1966-id42171":[]}}
 {"norma":"RS/decretos/1979/dec-29329-1979-id26781","altera":{"RS/decretos/1979/dec-28578-1979-id27806":["Art. 1"]}}
 {"norma":"RS/decretos/1979/dec-29350-1979-id26816","revoga":{"RS/decretos/1974/dec-23571-1974-id34082":["Art. 2","Art. 3","Art. 4","Art. 5","Art. 6","Art. 7","Art. 8","Art. 9","Art. 10"]}}
+{"norma":"RS/decretos/1979/dec-29387-1979-id26872","regulamenta":{"RS/leis-ordinarias/1974/lei-6672-1974-id34462":["Art. 70"]}}
 {"norma":"RS/decretos/1979/dec-29461-1979-id26480","altera":{"RS/decretos/1974/dec-23685-1974-id33812":[]}}
 {"norma":"RS/decretos/1980/dec-29471-1980-id26502","altera":{"RS/decretos/1979/dec-28650-1979-id27878":["Art. 1"]}}
 {"norma":"RS/decretos/1980/dec-29472-1980-id26503","altera":{"RS/decretos/1979/dec-28652-1979-id27880":["Art. 1"],"RS/decretos/1979/dec-29041-1979-id27278":["Art. 9"]}}
@@ -464,6 +466,7 @@
 {"norma":"RS/decretos/1989/dec-33312-1989-id18584","altera":{"RS/decretos/1989/dec-33272-1989-id18970":["Art. 8, Inciso II","Art. 8"]}}
 {"norma":"RS/decretos/1989/dec-33314-1989-id18590","altera":{"RS/decretos/1987/dec-32516-1987-id21124":["Art. 1"]}}
 {"norma":"RS/decretos/1989/dec-33326-1989-id18610","altera":{"RS/decretos/1986/dec-32426-1986-id21001":["Art. 2, Inciso I"]}}
+{"norma":"RS/decretos/1989/dec-33331-1989-id18616","regulamenta":{"RS/leis-ordinarias/1974/lei-6672-1974-id34462":["Art. 70"]}}
 {"norma":"RS/decretos/1989/dec-33351-1989-id18760","altera":{"RS/decretos/1989/dec-33335-1989-id18652":[]}}
 {"norma":"RS/decretos/1989/dec-33353-1989-id18764","altera":{"RS/decretos/1989/dec-33178-1989-id19277":[]}}
 {"norma":"RS/decretos/1989/dec-33370-1989-id18339","revoga":{"RS/decretos/1985/dec-31990-1985-id21665":[""],"RS/decretos/1985/dec-31993-1985-id21676":[""]}}
@@ -804,6 +807,7 @@
 {"norma":"RS/decretos/1994/dec-35591-1994-id13129","altera":{"RS/decretos/1968/dec-19126-1968-id40583":[]},"acrescenta":{"RS/decretos/1968/dec-19126-1968-id40583":["Art. 4, Parágrafo Único"]}}
 {"norma":"RS/decretos/1994/dec-35592-1994-id13130","altera":{"RS/decretos/1992/dec-34572-1992-id15065":["Art. 14"],"RS/decretos/1981/dec-30462-1981-id25014":["Art. 55"]}}
 {"norma":"RS/decretos/1994/dec-35593-1994-id13131","altera":{"RS/decretos/1989/dec-33306-1989-id19068":[]}}
+{"norma":"RS/decretos/1994/dec-35595-1994-id12660","altera":{"RS/decretos/1994/dec-35439-1994-id12974":["Art. 5"]}}
 {"norma":"RS/decretos/1994/dec-35600-1994-id12667","altera":{"RS/decretos/1992/dec-34572-1992-id15065":["Art. 13, Inciso I"]}}
 {"norma":"RS/decretos/1994/dec-35619-1994-id12739","revoga":{"RS/decretos/1976/dec-24970-1976-id31978":[""]}}
 {"norma":"RS/decretos/1994/dec-35620-1994-id12740","altera":{"RS/decretos/1994/dec-35496-1994-id13175":["Art. 1"]}}
@@ -877,6 +881,7 @@
 {"norma":"RS/decretos/1995/dec-36006-1995-id12322","altera":{"RS/decretos/1976/dec-24392-1976-id32796":["Art. 1"]}}
 {"norma":"RS/decretos/1995/dec-36009-1995-id12332","regulamenta":{"RS/leis-ordinarias/1995/lei-10388-1995-id16244":[]}}
 {"norma":"RS/decretos/1995/dec-36010-1995-id12333","altera":{"RS/decretos/1989/dec-33317-1989-id18594":["Art. 4"]}}
+{"norma":"RS/decretos/1995/dec-36012-1995-id12335","altera":{"RS/decretos/1992/dec-34430-1992-id15282":["Art. 2"]}}
 {"norma":"RS/decretos/1995/dec-36021-1995-id13202","altera":{"RS/decretos/1995/dec-35804-1995-id12549":["Art. 2"]}}
 {"norma":"RS/decretos/1995/dec-36032-1995-id12356","altera":{"RS/decretos/1992/dec-34184-1992-id15999":["Art. 6"],"RS/decretos/1992/dec-34443-1992-id16227":["Art. 1"]}}
 {"norma":"RS/decretos/1995/dec-36038-1995-id12363","revoga":{"RS/decretos/1979/dec-28905-1979-id28725":[""],"RS/decretos/1983/dec-31125-1983-id24000":[""]}}
@@ -958,6 +963,7 @@
 {"norma":"RS/decretos/1996/dec-36437-1996-id11091","revoga":{"RS/decretos/1995/dec-36161-1995-id12107":[""]}}
 {"norma":"RS/decretos/1996/dec-36441-1996-id11095","altera":{"RS/decretos/1989/dec-33178-1989-id19277":[]}}
 {"norma":"RS/decretos/1996/dec-36455-1996-id11111","altera":{"RS/decretos/1994/dec-35442-1994-id12977":[]}}
+{"norma":"RS/decretos/1996/dec-36458-1996-id11114","altera":{"RS/decretos/1995/dec-36204-1995-id11655":["Art. 2"]}}
 {"norma":"RS/decretos/1996/dec-36463-1996-id11119","altera":{"RS/decretos/1995/dec-36374-1995-id11428":["Art. 1"]}}
 {"norma":"RS/decretos/1996/dec-36475-1996-id11134","altera":{"RS/decretos/1989/dec-33178-1989-id19277":[],"RS/decretos/1996/dec-36441-1996-id11095":[]}}
 {"norma":"RS/decretos/1996/dec-36478-1996-id11137","regulamenta":{"RS/leis-ordinarias/1995/lei-10356-1995-id12523":["Art. 23"]}}
@@ -1344,6 +1350,7 @@
 {"norma":"RS/decretos/1998/dec-39073-1998-id5221","altera":{"RS/decretos/1998/dec-38413-1998-id6861":["Art. 6"]}}
 {"norma":"RS/decretos/1998/dec-39074-1998-id5222","altera":{"RS/decretos/1998/dec-38538-1998-id6295":["Art. 2"]}}
 {"norma":"RS/decretos/1998/dec-39075-1998-id5223","revoga":{"RS/decretos/1992/dec-34334-1992-id15947":["Art. 8"]}}
+{"norma":"RS/decretos/1998/dec-39106-1998-id5316","altera":{"RS/decretos/1998/dec-38807-1998-id6117":["Art. 1"]}}
 {"norma":"RS/decretos/1998/dec-39114-1998-id5337","altera":{"RS/decretos/1988/dec-32774-1988-id20319":[]}}
 {"norma":"RS/decretos/1998/dec-39115-1998-id5338","altera":{"RS/decretos/1995/dec-36050-1995-id11878":["Art. 2, Inciso IV","Art. 6"]}}
 {"norma":"RS/decretos/1998/dec-39137-1998-id5030","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[],"RS/decretos/1998/dec-39047-1998-id5464":[]}}
@@ -1518,6 +1525,7 @@
 {"norma":"RS/decretos/2000/dec-40337-2000-id3080","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[],"RS/decretos/2000/dec-40323-2000-id3065":[]}}
 {"norma":"RS/decretos/2000/dec-40340-2000-id3508","revoga":{"RS/decretos/1997/dec-37394-1997-id9093":[""]}}
 {"norma":"RS/decretos/2000/dec-40350-2000-id3518","altera":{"RS/decretos/1995/dec-35837-1995-id13190":[]}}
+{"norma":"RS/decretos/2000/dec-40360-2000-id3089","altera":{"RS/decretos/1995/dec-35918-1995-id12171":["Art. 5, Inciso IV"]}}
 {"norma":"RS/decretos/2000/dec-40386-2000-id3116","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[],"RS/decretos/2000/dec-40372-2000-id47830":[]}}
 {"norma":"RS/decretos/2000/dec-40393-2000-id2602","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[],"RS/decretos/2000/dec-40386-2000-id3116":[]}}
 {"norma":"RS/decretos/2000/dec-40415-2000-id2625","altera":{"RS/decretos/2000/dec-40145-2000-id3302":[]}}
@@ -2244,6 +2252,7 @@
 {"norma":"RS/decretos/2006/dec-44641-2006-id50033","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2006/dec-44642-2006-id50034","altera":{"RS/decretos/2004/dec-43337-2004-id47951":["Art. 5"]}}
 {"norma":"RS/decretos/2006/dec-44643-2006-id50035","altera":{"RS/decretos/2004/dec-43338-2004-id47952":["Art. 2"]}}
+{"norma":"RS/decretos/2006/dec-44654-2006-id50056","altera":{"RS/decretos/2006/dec-44558-2006-id49910":[]}}
 {"norma":"RS/decretos/2006/dec-44666-2006-id50071","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2006/dec-44676-2006-id50091","altera":{"RS/decretos/2003/dec-42256-2003-id46382":[]}}
 {"norma":"RS/decretos/2006/dec-44687-2006-id50110","altera":{"RS/decretos/2003/dec-42603-2003-id46891":[]}}
@@ -5237,6 +5246,7 @@
 {"norma":"RS/emendas-constitucionais/1983/ec-29-1983-id23420","acrescenta":{"RS/constituicao/1989/constituicao-rs":["Art. 100"]}}
 {"norma":"RS/emendas-constitucionais/1985/ec-30-1985-id21729","acrescenta":{"RS/constituicao/1989/constituicao-rs":["Art. 20, Parágrafo Único"]}}
 {"norma":"RS/emendas-constitucionais/1985/ec-31-1985-id21741","altera":{"RS/constituicao/1989/constituicao-rs":["Art. 103"]}}
+{"norma":"RS/emendas-constitucionais/1985/ec-32-1985-id21853","altera":{"RS/constituicao/1989/constituicao-rs":["Art. 12"]}}
 {"norma":"RS/emendas-constitucionais/1985/ec-33-1985-id21854","altera":{"RS/constituicao/1989/constituicao-rs":["Art. 190"]}}
 {"norma":"RS/emendas-constitucionais/1985/ec-34-1985-id21877","altera":{"RS/constituicao/1989/constituicao-rs":["Art. 17"]}}
 {"norma":"RS/emendas-constitucionais/1986/ec-35-1986-id21598","acrescenta":{"RS/constituicao/1989/constituicao-rs":["Art. 184, Parágrafo Único"]}}
@@ -5267,6 +5277,7 @@
 {"norma":"RS/emendas-constitucionais/1997/ec-20-1997-id7543","altera":{"RS/constituicao/1989/constituicao-rs":["Art. 9"]}}
 {"norma":"RS/emendas-constitucionais/1997/ec-21-1997-id7330","altera":{"RS/constituicao/1989/constituicao-rs":["Art. 67"]}}
 {"norma":"RS/emendas-constitucionais/1997/ec-22-1997-id7331","altera":{"RS/constituicao/1989/constituicao-rs":["Art. 104, § 5"]}}
+{"norma":"RS/emendas-constitucionais/1998/ec-23-1998-id6407","altera":{"RS/constituicao/1989/constituicao-rs":["Art. 152"]}}
 {"norma":"RS/emendas-constitucionais/1998/ec-24-1998-id5426","altera":{"RS/emendas-constitucionais/1997/ec-22-1997-id7331":["Art. 3"]}}
 {"norma":"RS/emendas-constitucionais/1999/ec-25-1999-id4564","altera":{"RS/constituicao/1989/constituicao-rs":["Art. 244"]}}
 {"norma":"RS/emendas-constitucionais/1999/ec-26-1999-id4579","altera":{"RS/constituicao/1989/constituicao-rs":["Art. 19, § 1"]}}
@@ -5279,6 +5290,7 @@
 {"norma":"RS/emendas-constitucionais/2002/ec-33-2002-id655","altera":{"RS/constituicao/1989/constituicao-rs":["Art. 22"]}}
 {"norma":"RS/emendas-constitucionais/2002/ec-34-2002-id1719","altera":{"RS/constituicao/1989/constituicao-rs":["Art. 152"]}}
 {"norma":"RS/emendas-constitucionais/2003/ec-35-2003-id46851","altera":{"RS/constituicao/1989/constituicao-rs":["Art. 13, Inciso II"]}}
+{"norma":"RS/emendas-constitucionais/2003/ec-36-2003-id47110","altera":{"RS/constituicao/1989/constituicao-rs":["Art. 221, Inciso V"]}}
 {"norma":"RS/emendas-constitucionais/2003/ec-37-2003-id47111","altera":{"RS/constituicao/1989/constituicao-rs":["Art. 267"]},"acrescenta":{"RS/constituicao/1989/constituicao-rs":["Art. 267, Inciso VIII"]}}
 {"norma":"RS/emendas-constitucionais/2003/ec-38-2003-id51018","altera":{"RS/constituicao/1989/constituicao-rs":["Art. 251"]}}
 {"norma":"RS/emendas-constitucionais/2003/ec-39-2003-id47113","revoga":{"RS/constituicao/1989/constituicao-rs":["Art. 63, § 1"]}}
@@ -5708,6 +5720,7 @@
 {"norma":"RS/leis-ordinarias/1981/lei-7505-1981-id25476","revoga":{"RS/leis-ordinarias/1978/lei-7193-1978-id28850":["Art. 2"]}}
 {"norma":"RS/leis-ordinarias/1981/lei-7515-1981-id25557","altera":{"RS/leis-ordinarias/1969/lei-5747-1969-id39610":["Art. 17"]}}
 {"norma":"RS/leis-ordinarias/1981/lei-7516-1981-id25571","altera":{"RS/leis-ordinarias/1980/lei-7357-1980-id26549":[]}}
+{"norma":"RS/leis-ordinarias/1981/lei-7520-1981-id25070","altera":{"RS/leis-ordinarias/1979/lei-7288-1979-id27370":["Art. 8"]}}
 {"norma":"RS/leis-ordinarias/1981/lei-7525-1981-id25075","altera":{"RS/leis-ordinarias/1973/lei-6535-1973-id35437":["Art. 27"]}}
 {"norma":"RS/leis-ordinarias/1981/lei-7527-1981-id25077","altera":{"RS/leis-ordinarias/1979/lei-7329-1979-id26468":[]}}
 {"norma":"RS/leis-ordinarias/1981/lei-7532-1981-id25178","altera":{"RS/leis-ordinarias/1963/lei-4478-1963-id173":["Art. 38"]}}
@@ -5953,6 +5966,7 @@
 {"norma":"RS/leis-ordinarias/1989/lei-8793-1989-id19528","altera":{"RS/leis-ordinarias/1974/lei-6677-1974-id37480":["Art. 24"]}}
 {"norma":"RS/leis-ordinarias/1989/lei-8798-1989-id19535","altera":{"RS/leis-ordinarias/1982/lei-7705-1982-id24059":["Art. 6, Parágrafo Único"]}}
 {"norma":"RS/leis-ordinarias/1989/lei-8804-1989-id19541","altera":{"RS/leis-ordinarias/1988/lei-8704-1988-id19914":[]}}
+{"norma":"RS/leis-ordinarias/1989/lei-8808-1989-id19547","altera":{"RS/leis-ordinarias/1985/lei-7977-1985-id22381":["Art. 3","Art. 4"]}}
 {"norma":"RS/leis-ordinarias/1989/lei-8823-1989-id19069","altera":{"RS/leis-ordinarias/1969/lei-5836-1969-id39102":["Art. 1"]}}
 {"norma":"RS/leis-ordinarias/1989/lei-8827-1989-id19077","altera":{"RS/leis-ordinarias/1986/lei-8129-1986-id21487":["Art. 2"]}}
 {"norma":"RS/leis-ordinarias/1989/lei-8830-1989-id19080","altera":{"RS/leis-ordinarias/1987/lei-8421-1987-id20587":[]}}
@@ -5973,6 +5987,7 @@
 {"norma":"RS/leis-ordinarias/1989/lei-8886-1989-id18954","revoga":{"RS/leis-ordinarias/1972/lei-6499-1972-id35816":[""],"RS/leis-ordinarias/1985/lei-8057-1985-id21811":[""]}}
 {"norma":"RS/leis-ordinarias/1989/lei-8892-1989-id18971","altera":{"RS/leis-ordinarias/1989/lei-8820-1989-id19585":[]}}
 {"norma":"RS/leis-ordinarias/1989/lei-8894-1989-id18975","altera":{"RS/leis-ordinarias/1973/lei-6536-1973-id35438":["Art. 83"]}}
+{"norma":"RS/leis-ordinarias/1989/lei-8895-1989-id18976","altera":{"RS/leis-ordinarias/1975/lei-6929-1975-id33075":["Art. 86, Parágrafo Único"]}}
 {"norma":"RS/leis-ordinarias/1989/lei-8897-1989-id18978","altera":{"RS/leis-ordinarias/1988/lei-8686-1988-id19709":[],"RS/leis-ordinarias/1989/lei-8818-1989-id19577":[]}}
 {"norma":"RS/leis-ordinarias/1989/lei-8898-1989-id18979","altera":{"RS/leis-ordinarias/1985/lei-7973-1985-id22376":["Art. 3","Art. 5"]}}
 {"norma":"RS/leis-ordinarias/1989/lei-8900-1989-id19017","altera":{"RS/leis-ordinarias/1988/lei-8754-1988-id20387":[]}}
@@ -6199,6 +6214,7 @@
 {"norma":"RS/leis-ordinarias/1993/lei-9967-1993-id14417","altera":{"RS/leis-ordinarias/1992/lei-9610-1992-id16166":["Art. 2"]}}
 {"norma":"RS/leis-ordinarias/1993/lei-9970-1993-id13972","altera":{"RS/leis-ordinarias/1993/lei-9928-1993-id14236":["Art. 6"]}}
 {"norma":"RS/leis-ordinarias/1993/lei-9973-1993-id13984","altera":{"RS/leis-ordinarias/1992/lei-9774-1992-id15074":[]}}
+{"norma":"RS/leis-ordinarias/1993/lei-9980-1993-id14010","altera":{"RS/leis-ordinarias/1993/lei-9963-1993-id14402":["Anexo I"]}}
 {"norma":"RS/leis-ordinarias/1993/lei-9981-1993-id14012","altera":{"RS/leis-ordinarias/1989/lei-8957-1989-id18560":["Art. 1"]}}
 {"norma":"RS/leis-ordinarias/1993/lei-9998-1993-id15510","altera":{"RS/leis-ordinarias/1993/lei-9904-1993-id14683":["Art. 1"]}}
 {"norma":"RS/leis-ordinarias/1994/lei-10050-1994-id15540","altera":{"RS/leis-ordinarias/1980/lei-7356-1980-id26547":["Art. 84, Inciso I"]}}
@@ -6252,6 +6268,7 @@
 {"norma":"RS/leis-ordinarias/1994/lei-10295-1994-id12760","altera":{"RS/leis-ordinarias/1991/lei-9433-1991-id16715":["Art. 3, Inciso II"]},"acrescenta":{"RS/leis-ordinarias/1991/lei-9433-1991-id16715":["Art. 3, Inciso II"]}}
 {"norma":"RS/leis-ordinarias/1994/lei-10296-1994-id12779","altera":{"RS/leis-ordinarias/1992/lei-9798-1992-id14712":["Art. 4"]}}
 {"norma":"RS/leis-ordinarias/1994/lei-10297-1994-id12780","revoga":{"RS/leis-ordinarias/1992/lei-9703-1992-id15256":[""]}}
+{"norma":"RS/leis-ordinarias/1994/lei-10299-1994-id12782","altera":{"RS/leis-ordinarias/1993/lei-9910-1993-id14174":["Art. 1"]}}
 {"norma":"RS/leis-ordinarias/1994/lei-10300-1994-id12783","altera":{"RS/leis-ordinarias/1994/lei-10139-1994-id13537":["Art. 1"]}}
 {"norma":"RS/leis-ordinarias/1994/lei-10306-1994-id12825","altera":{"RS/leis-ordinarias/1994/lei-10236-1994-id12960":["Art. 3"]}}
 {"norma":"RS/leis-ordinarias/1994/lei-10310-1994-id12843","regulamenta":{"RS/constituicao/1989/constituicao-rs":["Art. 219"]}}
@@ -6342,6 +6359,7 @@
 {"norma":"RS/leis-ordinarias/1996/lei-10806-1996-id10372","altera":{"RS/leis-ordinarias/1995/lei-10360-1995-id12529":[]}}
 {"norma":"RS/leis-ordinarias/1996/lei-10810-1996-id10387","altera":{"RS/leis-ordinarias/1973/lei-6537-1973-id35454":[]}}
 {"norma":"RS/leis-ordinarias/1996/lei-10811-1996-id10388","altera":{"RS/leis-ordinarias/1995/lei-10529-1995-id12028":["Art. 18, § 1"]}}
+{"norma":"RS/leis-ordinarias/1996/lei-10812-1996-id10389","altera":{"RS/leis-ordinarias/1994/lei-10354-1994-id12505":["Art. 1"]}}
 {"norma":"RS/leis-ordinarias/1996/lei-10818-1996-id10394","altera":{"RS/leis-ordinarias/1995/lei-10600-1995-id11417":["Art. 1, Caput"]},"acrescenta":{"RS/leis-ordinarias/1995/lei-10600-1995-id11417":["Art. 1, Parágrafo Único","Art. 2, Parágrafo Único"]}}
 {"norma":"RS/leis-ordinarias/1996/lei-10821-1996-id10397","altera":{"RS/leis-ordinarias/1996/lei-10723-1996-id11083":["Art. 6","Art. 10"]}}
 {"norma":"RS/leis-ordinarias/1996/lei-10830-1996-id10414","altera":{"RS/leis-ordinarias/1995/lei-10356-1995-id12523":["Art. 19, Parágrafo Único"]}}
@@ -6847,7 +6865,7 @@
 {"norma":"RS/leis-ordinarias/2009/lei-13328-2009-id53592","altera":{"RS/leis-ordinarias/2007/lei-12763-2007-id50911":["Art. 5"]}}
 {"norma":"RS/leis-ordinarias/2009/lei-13329-2009-id53593","altera":{"RS/leis-ordinarias/2008/lei-12961-2008-id51686":["Art. 2"]}}
 {"norma":"RS/leis-ordinarias/2009/lei-13330-2009-id53594","altera":{"RS/leis-ordinarias/2006/lei-12427-2006-id49441":[]}}
-{"norma":"RS/leis-ordinarias/2009/lei-13337-2009-id53630","altera":{"RS/leis-ordinarias/1989/lei-8821-1989-id19586":[]}}
+{"norma":"RS/leis-ordinarias/2009/lei-13337-2009-id53630","altera":{"RS/leis-ordinarias/1989/lei-8821-1989-id19586":["Art. 4"]}}
 {"norma":"RS/leis-ordinarias/2010/lei-13339-2010-id53635","altera":{"RS/leis-ordinarias/2007/lei-12694-2007-id50502":[]}}
 {"norma":"RS/leis-ordinarias/2010/lei-13344-2010-id53640","altera":{"RS/leis-ordinarias/1997/lei-10942-1997-id9465":[]},"revoga":{"RS/leis-ordinarias/1997/lei-10942-1997-id9465":["Art. 4","Art. 6"]}}
 {"norma":"RS/leis-ordinarias/2010/lei-13363-2010-id53659","altera":{"RS/leis-ordinarias/2003/lei-12059-2003-id47163":[]}}
@@ -7715,7 +7733,7 @@
 {"norma":"RS/leis-ordinarias/2026/lei-16554-2026-id77310","altera":{"RS/leis-ordinarias/2019/lei-15266-2019-id65236":[]}}
 {"norma":"RS/leis-ordinarias/2026/lei-16557-2026-id77356","altera":{"RS/leis-ordinarias/2023/lei-15950-2023-id73177":[]}}
 {"norma":"RS/leis-ordinarias/2026/lei-16560-2026-id77383","altera":{"RS/leis-ordinarias/1985/lei-8109-1985-id21415":[]}}
-{"norma":"RS/leis-ordinarias/2026/lei-16563-2026-id77402","altera":{"RS/leis-ordinarias/2021/lei-15766-2021-id72286":[]}}
+{"norma":"RS/leis-ordinarias/2026/lei-16563-2026-id77402","altera":{"RS/leis-ordinarias/2021/lei-15766-2021-id72286":["Art. 1, Inciso II"]}}
 {"norma":"RS/leis-ordinarias/2026/lei-16564-2026-id77403","altera":{"RS/leis-ordinarias/2008/lei-12903-2008-id51348":[]}}
 {"norma":"RS/leis-ordinarias/2026/lei-16570-2026-id77610","altera":{"RS/leis-ordinarias/2021/lei-15737-2021-id72203":["Anexo II"],"RS/leis-ordinarias/1980/lei-7356-1980-id26547":[]},"revoga":{"RS/leis-ordinarias/1980/lei-7356-1980-id26547":["Art. 147"]}}
 {"norma":"RS/leis-ordinarias/2026/lei-16576-2026-id77616","altera":{"RS/leis-ordinarias/2018/lei-15172-2018-id64647":[]}}
@@ -7750,10 +7768,12 @@
 {"norma":"RS/resolucoes/1984/res-1961-1984-id22558","altera":{"RS/resolucoes/1980/res-1817-1980-id26238":["Art. 181"]}}
 {"norma":"RS/resolucoes/1984/res-mesa-182-1984-id22514","altera":{"RS/resolucoes/1984/res-mesa-177-1984-id22797":[]}}
 {"norma":"RS/resolucoes/1984/res-mesa-186-1984-id22571","altera":{"RS/resolucoes/1973/res-mesa-28-1973-id35528":["Art. 5"]}}
+{"norma":"RS/resolucoes/1985/res-1981-1985-id21927","altera":{"RS/resolucoes/1980/res-1819-1980-id25936":["Art. 75"]}}
 {"norma":"RS/resolucoes/1985/res-mesa-200-1985-id22436","altera":{"RS/resolucoes/1984/res-mesa-182-1984-id22514":[]}}
 {"norma":"RS/resolucoes/1985/res-mesa-204-1985-id21979","altera":{"RS/resolucoes/1985/res-mesa-200-1985-id22436":[]}}
 {"norma":"RS/resolucoes/1986/res-mesa-225-1986-id21590","altera":{"RS/resolucoes/1979/res-mesa-101-1979-id26975":["Anexo"]}}
 {"norma":"RS/resolucoes/1987/res-2077-1987-id20453","altera":{"RS/resolucoes/1980/res-1817-1980-id26238":[]}}
+{"norma":"RS/resolucoes/1987/res-2088-1987-id20584","altera":{"RS/resolucoes/1980/res-1817-1980-id26238":["Art. 15"]}}
 {"norma":"RS/resolucoes/1987/res-2090-1987-id23592","altera":{"RS/resolucoes/1980/res-1817-1980-id26238":["Art. 136"]}}
 {"norma":"RS/resolucoes/1987/res-2092-1987-id20205","altera":{"RS/resolucoes/1987/res-2057-1987-id20681":["Art. 5"]}}
 {"norma":"RS/resolucoes/1987/res-mesa-251-1987-id20721","altera":{"RS/resolucoes/1987/res-mesa-237-1987-id21095":["Art. 1"]}}

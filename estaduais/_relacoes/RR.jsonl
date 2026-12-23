@@ -7,6 +7,7 @@
 {"norma":"RR/emendas-constitucionais/2002/emenda-constituicao-12-2002-id1864","altera":{"RR/constituicao/1991/constituicao-rr-sapl-compilada":["Art. 152"]}}
 {"norma":"RR/emendas-constitucionais/2002/emenda-constituicao-13-2002-id1868","altera":{"RR/constituicao/1991/constituicao-rr-sapl-compilada":[]}}
 {"norma":"RR/emendas-constitucionais/2003/emenda-constituicao-14-2003-id1869","altera":{"RR/constituicao/1991/constituicao-rr-sapl-compilada":[]}}
+{"norma":"RR/emendas-constitucionais/2003/emenda-constituicao-15-2003-id1870","altera":{"RR/constituicao/1991/constituicao-rr-sapl-compilada":["Art. 34","Art. 77, Inciso X"]}}
 {"norma":"RR/emendas-constitucionais/2005/emenda-constituicao-16-2005-id1871","altera":{"RR/constituicao/1991/constituicao-rr-sapl-compilada":[]}}
 {"norma":"RR/emendas-constitucionais/2006/emenda-constituicao-17-2006-id1873","altera":{"RR/constituicao/1991/constituicao-rr-sapl-compilada":[]}}
 {"norma":"RR/emendas-constitucionais/2007/emenda-constituicao-18-2007-id1875","altera":{"RR/constituicao/1991/constituicao-rr-sapl-compilada":[]}}
@@ -44,7 +45,7 @@
 {"norma":"RR/emendas-constitucionais/2018/emenda-constituicao-59-2018-id2035","altera":{"RR/constituicao/1991/constituicao-rr-sapl-compilada":["Art. 154"]}}
 {"norma":"RR/emendas-constitucionais/2018/emenda-constituicao-60-2018-id2036","altera":{"RR/constituicao/1991/constituicao-rr-sapl-compilada":["Art. 154"]}}
 {"norma":"RR/emendas-constitucionais/2019/emenda-constituicao-61-2019-id2037","altera":{"RR/constituicao/1991/constituicao-rr-sapl-compilada":["Art. 113, § 3-A","Art. 113, § 7"]}}
-{"norma":"RR/emendas-constitucionais/2019/emenda-constituicao-62-2019-id2038","altera":{"RR/constituicao/1991/constituicao-rr-sapl-compilada":["Art. 41"]}}
+{"norma":"RR/emendas-constitucionais/2019/emenda-constituicao-62-2019-id2038","altera":{"RR/constituicao/1991/constituicao-rr-sapl-compilada":["Art. 77, Inciso X","Art. 41"]}}
 {"norma":"RR/emendas-constitucionais/2019/emenda-constituicao-63-2019-id2039","altera":{"RR/constituicao/1991/constituicao-rr-sapl-compilada":["Art. 46","Art. 46, § 2"]}}
 {"norma":"RR/emendas-constitucionais/2019/emenda-constituicao-64-2019-id2040","altera":{"RR/constituicao/1991/constituicao-rr-sapl-compilada":["Art. 40"]}}
 {"norma":"RR/emendas-constitucionais/2019/emenda-constituicao-65-2019-id2041","altera":{"RR/constituicao/1991/constituicao-rr-sapl-compilada":["Art. 33","Art. 40, Inciso II","Art. 47-A, § 3","Art. 47-B","Art. 47-C","Art. 47-D","Art. 47-E","Art. 49, Parágrafo Único"]}}
@@ -153,6 +154,7 @@
 {"norma":"RR/leis-complementares/2006/lei-complementar-92-2006-id1492","altera":{"RR/leis-complementares/1993/lei-complementar-2-1993-id102":["Art. 31","Art. 41","Art. 42"]},"revoga":{"RR/leis-complementares/1993/lei-complementar-2-1993-id102":["Art. 31"]}}
 {"norma":"RR/leis-complementares/2006/lei-complementar-93-2006-id1495","altera":{"RR/leis-complementares/2004/lei-complementar-79-2004-id1422":[]}}
 {"norma":"RR/leis-complementares/2006/lei-complementar-94-2006-id1497","altera":{"RR/leis-complementares/2001/lei-complementar-55-2001-id1027":[]}}
+{"norma":"RR/leis-complementares/2006/lei-complementar-97-2006-id1504","regulamenta":{"RR/leis-complementares/2001/lei-complementar-51-2001-id992":["Art. 28"]}}
 {"norma":"RR/leis-complementares/2006/lei-complementar-98-2006-id1505","regulamenta":{"RR/leis-complementares/2001/lei-complementar-55-2001-id1027":["Art. 76"]}}
 {"norma":"RR/leis-complementares/2006/lei-complementar-99-2006-id1508","altera":{"RR/leis-complementares/1993/lei-complementar-2-1993-id102":["Art. 127"]}}
 {"norma":"RR/leis-complementares/2007/lei-complementar-115-2007-id1562","altera":{"RR/leis-complementares/2003/lei-complementar-71-2003-id1155":["Art. 5, § 7","Art. 31, § 1"]}}
@@ -345,7 +347,7 @@
 {"norma":"RR/leis-ordinarias/1993/lei-ordinaria-43-1993-id513","altera":{"RR/leis-ordinarias/1991/lei-ordinaria-1-1991-id5":["Art. 13"]}}
 {"norma":"RR/leis-ordinarias/1994/lei-ordinaria-79-1994-id601","altera":{"RR/leis-ordinarias/1992/lei-ordinaria-17-1992-id72":[]}}
 {"norma":"RR/leis-ordinarias/1994/lei-ordinaria-81-1994-id605","altera":{"RR/leis-ordinarias/1992/lei-ordinaria-15-1992-id60":["Art. 3"]}}
-{"norma":"RR/leis-ordinarias/1995/lei-ordinaria-105-1995-id668","altera":{"RR/leis-ordinarias/1993/lei-ordinaria-59-1993-id557":["Art. 32"]}}
+{"norma":"RR/leis-ordinarias/1995/lei-ordinaria-105-1995-id668","altera":{"RR/leis-ordinarias/1993/lei-ordinaria-59-1993-id557":["Art. 32"]},"acrescenta":{"RR/leis-ordinarias/1993/lei-ordinaria-59-1993-id557":["Art. 32, Inciso I"]}}
 {"norma":"RR/leis-ordinarias/1995/lei-ordinaria-118-1995-id695","altera":{"RR/leis-ordinarias/1992/lei-ordinaria-34-1992-id471":[]}}
 {"norma":"RR/leis-ordinarias/1995/lei-ordinaria-94-1995-id640","altera":{"RR/leis-ordinarias/1992/lei-ordinaria-30-1992-id459":["Art. 16"]}}
 {"norma":"RR/leis-ordinarias/1996/lei-ordinaria-127-1996-id720","altera":{"RR/leis-ordinarias/1994/lei-ordinaria-68-1994-id578":[]}}
@@ -709,7 +711,7 @@
 {"norma":"RR/leis-ordinarias/2023/lei-ordinaria-1860-2023-id4397","altera":{"RR/leis-ordinarias/1993/lei-ordinaria-59-1993-id557":[]},"acrescenta":{"RR/leis-ordinarias/1993/lei-ordinaria-59-1993-id557":["Art. 132-C"]}}
 {"norma":"RR/leis-ordinarias/2023/lei-ordinaria-1864-2023-id4401","altera":{"RR/leis-ordinarias/1993/lei-ordinaria-59-1993-id557":["Art. 163"]}}
 {"norma":"RR/leis-ordinarias/2023/lei-ordinaria-1866-2023-id4404","altera":{"RR/leis-ordinarias/2020/lei-ordinaria-1446-2020-id1344":[]}}
-{"norma":"RR/leis-ordinarias/2023/lei-ordinaria-1869-2023-id4409","altera":{"RR/leis-ordinarias/1993/lei-ordinaria-59-1993-id557":["Art. 132, Inciso IV"]}}
+{"norma":"RR/leis-ordinarias/2023/lei-ordinaria-1869-2023-id4409","altera":{"RR/leis-ordinarias/1993/lei-ordinaria-59-1993-id557":["Art. 132, Inciso IV"]},"acrescenta":{"RR/leis-ordinarias/1993/lei-ordinaria-59-1993-id557":["Art. 132, Inciso IV"]}}
 {"norma":"RR/leis-ordinarias/2023/lei-ordinaria-1873-2023-id4415","altera":{"RR/leis-ordinarias/2021/lei-ordinaria-1514-2021-id3690":["Art. 1"]}}
 {"norma":"RR/leis-ordinarias/2023/lei-ordinaria-1875-2023-id4419","altera":{"RR/leis-ordinarias/2018/lei-ordinaria-1257-2018-id575":["Art. 25"]}}
 {"norma":"RR/leis-ordinarias/2023/lei-ordinaria-1887-2023-id4444","altera":{"RR/leis-ordinarias/2014/lei-ordinaria-965-2014-id652":[]},"acrescenta":{"RR/leis-ordinarias/2014/lei-ordinaria-965-2014-id652":["Art. 44-A"]}}

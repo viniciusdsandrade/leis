@@ -76,5 +76,29 @@ class RetomadaTests(unittest.TestCase):
             with self.subTest(body=body),self.assertRaises(ValueError):identidade_do_texto(self.item,body)
         self.assertEqual(identidade_do_texto(dict(self.item,nome='Resolução n° 00321'),'# RESOLUÇÃO Nº321, DE 2 DE JANEIRO DE 2000.')[1],'2000-01-02')
 
+    def test_data_com_o_de_colado_ou_o_negrito_no_meio(self):
+        item = dict(self.item, tipo='6', nome='Decreto do Executivo n° 48.988')
+        for resto, data in [('DE30DEABRILDE 2020.', '2020-04-30'), ('DE 5.DE OUTUBRODE 2017', '2017-10-05'), ('DE1ºDE JULHO DE 2020', '2020-07-01'),
+                            ('DE** 12 **DE SETEMBRO DE 2012.**', '2012-09-12'), ('DE 1**º **DE NOVEMBRO DE 2012.**', '2012-11-01'),
+                            ('DE 07, DE OUTUBRO DE 2011.', '2011-10-07')]:
+            with self.subTest(resto=resto):
+                self.assertEqual(identidade_do_texto(item, f'**DECRETO Nº48.988, {resto}')[1], data)
+        for corpo in ['DECRETO Nº 48.988', 'DECRETO Nº 48.988, que altera o Decreto nº 1, DE30DEABRILDE 2020', 'DECRETO Nº 48.988, DE31DEABRILDE 2020']:
+            with self.subTest(corpo=corpo), self.assertRaises(ValueError):
+                identidade_do_texto(item, corpo)
+
+    def test_numero_errado_so_no_texto_fica_o_da_ficha(self):
+        item = dict(self.item, id='10977', tipo='6', nome='Decreto do Executivo n° 41.850')
+        self.assertEqual(identidade_do_texto(item, 'DECRETO Nº 41.580, DE 23 DE JUNHO DE 2015.')[:2], ('41850', '2015-06-23'))
+        with self.assertRaises(ValueError):
+            identidade_do_texto(dict(item, id='1'), 'DECRETO Nº 41.580, DE 23 DE JUNHO DE 2015.')
+
+    def test_fio_de_tabela_sai_e_figura_deixa_marca(self):
+        trecho = ('<table><tr><td>Valor<img width=1 height=1 src="a.png"></td><td><img\nborder=0 width=566 height=354 src="b.jpg" alt="a > b"></td></tr></table>'
+                  '<img width=228 height=2 src="c.png">')
+        novo, quantas = pe.imagens(trecho)
+        self.assertEqual((quantas, '<img' in novo, novo.count('[imagem não transcrita]')), (1, False, 1))
+        self.assertIn('imagem não transcrita', pe.html_para_md(novo))
+
 
 if __name__=='__main__':unittest.main()

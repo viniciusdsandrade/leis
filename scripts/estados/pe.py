@@ -19,8 +19,8 @@ import urllib.request
 from html.parser import HTMLParser
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-from comum import RAIZ_ESTADUAIS, UA, Rede, caminhos, decodificar, executar, gravar, html_para_md  # noqa: E402
-from pe_identidade import identidade_do_texto, numero_indice
+from comum import IMAGEM_NAO_TRANSCRITA, RAIZ_ESTADUAIS, UA, Rede, caminhos, decodificar, executar, gravar, html_para_md  # noqa: E402
+from pe_identidade import NUMERO_ERRADO_NO_TEXTO, identidade_do_texto, numero_indice
 
 UF = "PE"
 BASE = "https://legis.alepe.pe.gov.br"
@@ -213,6 +213,22 @@ def _existente(it, esperado):
     return "pulado", {"id": str(it["id"]), "motivo": "ID oficial já existente; não criar alias nem refazer download", "paths": paths, "divergencias": divergencias}
 
 
+def imagens(trecho):
+    """(trecho, quantas): sem as imagens que são só fio ou espaço da tabela colada do Word, com um lado de até 3 pontos, e com
+    a marca de imagem não transcrita no lugar das outras."""
+    quantas = 0
+
+    def uma(m):
+        nonlocal quantas
+        lados = [int(v) for v in re.findall(r"""\b(?:width|height)\s*=\s*["']?(\d+)""", m[0], re.I)]
+        if len(lados) == 2 and min(lados) <= 3:
+            return ""
+        quantas += 1
+        return f" {IMAGEM_NAO_TRANSCRITA} "
+
+    return re.sub(r"""<img\b(?:"[^"]*"|'[^']*'|[^>"'])*>""", uma, trecho, flags=re.I), quantas
+
+
 def processar(it):
     pasta, nome, prefixo = TIPOS[it["tipo"]]
     num = re.search(r"n[°º]\s*([\d.]+(?:-[A-Za-z]+)?)", it["nome"])
@@ -244,6 +260,7 @@ def processar(it):
     trecho = texto_html(html)
     if not trecho:
         return "sem_texto", {"id": it["id"], "motivo": "sem divTexto"}
+    trecho, sem_transcricao = imagens(trecho)
     corpo = html_para_md(trecho)
     if len(re.sub(r"\W", "", corpo)) < 40:
         return "sem_texto", {"id": it["id"], "motivo": "texto vazio"}
@@ -288,12 +305,16 @@ def processar(it):
     ]
     if ano_indice and str(ano_indice) != ano:
         meta.append(("ano_indice", str(ano_indice)))
+    if errado := NUMERO_ERRADO_NO_TEXTO.get(str(it["id"])):
+        meta.append(("observacao_fonte", f"A fonte dá o número {num[1]}; a epígrafe do texto dá {errado[:-3]}.{errado[-3:]}."))
     if data and not data_publicacao:
         meta.append(("data_publicacao_na_fonte", "/".join(data.groups())))
     gravar(md, fonte, bruto, meta, f"# {titulo}\n\n{corpo}")
     with _ID_LOCK:
         _ID_PATHS.setdefault(str(it["id"]), []).append(md)
         _KEY_PATHS.setdefault(chave, []).append(md)
+    if sem_transcricao:  # a pendência é registrada na publicação, que percorre os arquivos
+        print(f"[{UF}] {os.path.relpath(md, RAIZ_ESTADUAIS)}: {sem_transcricao} imagem(ns) sem transcrição", flush=True)
     return "ok", None
 
 

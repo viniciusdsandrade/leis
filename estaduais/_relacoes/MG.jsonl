@@ -425,7 +425,7 @@
 {"norma":"MG/decretos/1974/dec-16860-1974","altera":{"MG/decretos/1974/dec-16738-1974":["Art. 2"]}}
 {"norma":"MG/decretos/1974/dec-16861-1974","altera":{"MG/decretos/1966/dec-9571-1966":[]}}
 {"norma":"MG/decretos/1974/dec-16864-1974","revoga":{"MG/decretos/1971/dec-13790-1971":[""]}}
-{"norma":"MG/decretos/1974/dec-16874-1974","altera":{"MG/decretos/1972/dec-15050-1972":["Art. 1, § 1"]}}
+{"norma":"MG/decretos/1974/dec-16874-1974","altera":{"MG/decretos/1972/dec-15050-1972":["Art. 1, § 1"]},"acrescenta":{"MG/decretos/1972/dec-15050-1972":["Art. 2, Inciso VII"]}}
 {"norma":"MG/decretos/1975/dec-16917-1975","altera":{"MG/decretos/1969/dec-11636-1969":[]}}
 {"norma":"MG/decretos/1975/dec-16919-1975","regulamenta":{"MG/leis-ordinarias/1974/lei-6421-1974":[]}}
 {"norma":"MG/decretos/1975/dec-16939-1975","regulamenta":{"MG/leis-ordinarias/1974/lei-6479-1974":[]}}
@@ -481,7 +481,7 @@
 {"norma":"MG/decretos/1976/dec-17723-1976","altera":{"MG/decretos/1974/dec-16686-1974":["Anexo"]}}
 {"norma":"MG/decretos/1976/dec-17724-1976","altera":{"MG/decretos/1974/dec-16686-1974":["Anexo I"]}}
 {"norma":"MG/decretos/1976/dec-17725-1976","altera":{"MG/decretos/1974/dec-16686-1974":["Anexo"]}}
-{"norma":"MG/decretos/1976/dec-17742-1976","altera":{"MG/decretos/1973/dec-15198-1973":["Art. 6"],"MG/decretos/1972/dec-14325-1972":["Art. 4, § 2","Art. 19, § 2","Art. 22","Art. 24, Parágrafo Único","Art. 26","Art. 28","Art. 21, § 1","Art. 22, Parágrafo Único","Art. 10, § 2","Art. 14"]}}
+{"norma":"MG/decretos/1976/dec-17742-1976","altera":{"MG/decretos/1972/dec-14325-1972":["Art. 4, § 2","Art. 19, § 2","Art. 22","Art. 24, Parágrafo Único","Art. 26","Art. 28","Art. 10, § 2","Art. 14","Art. 21, § 1","Art. 22, Parágrafo Único"],"MG/decretos/1973/dec-15198-1973":["Art. 6"]}}
 {"norma":"MG/decretos/1976/dec-17763-1976","revoga":{"MG/decretos/1976/dec-17726-1976":[""]}}
 {"norma":"MG/decretos/1976/dec-17768-1976","altera":{"MG/decretos/1974/dec-16686-1974":["Anexo"]}}
 {"norma":"MG/decretos/1976/dec-17777-1976","altera":{"MG/leis-ordinarias/1975/lei-6762-1975":["Anexo I"]}}
@@ -2417,6 +2417,7 @@
 {"norma":"MG/decretos/1996/dec-38578-1996","altera":{"MG/decretos/1996/dec-38104-1996":[]}}
 {"norma":"MG/decretos/1996/dec-38579-1996","altera":{"MG/decretos/1996/dec-38104-1996":[]}}
 {"norma":"MG/decretos/1997/dec-38603-1997","altera":{"MG/decretos/1993/dec-35329-1993":[]}}
+{"norma":"MG/decretos/1997/dec-38609-1997","revoga":{"MG/decretos/1997/dec-38597-1997":[""]}}
 {"norma":"MG/decretos/1997/dec-38623-1997","revoga":{"MG/decretos/1993/dec-34856-1993":["Art. 8"]}}
 {"norma":"MG/decretos/1997/dec-38625-1997","altera":{"MG/decretos/1990/dec-31365-1990":[]}}
 {"norma":"MG/decretos/1997/dec-38626-1997","altera":{"MG/decretos/1988/dec-27979-1988":[],"MG/decretos/1990/dec-31163-1990":[]}}
@@ -4202,6 +4203,7 @@
 {"norma":"MG/decretos/2011/dec-45655-2011","altera":{"MG/decretos/2011/dec-45548-2011":["Art. 1, Parágrafo Único","Art. 8, § 7","Art. 9","Art. 10"]}}
 {"norma":"MG/decretos/2011/dec-45656-2011","altera":{"MG/decretos/2002/dec-43080-2002":[]}}
 {"norma":"MG/decretos/2011/dec-45667-2011","altera":{"MG/decretos/2002/dec-43080-2002":[]}}
+{"norma":"MG/decretos/2011/dec-45669-2011","regulamenta":{"MG/leis-ordinarias/1998/lei-12984-1998":["Art. 3, Inciso I"]}}
 {"norma":"MG/decretos/2011/dec-45670-2011","revoga":{"MG/decretos/2009/dec-45039-2009":[""],"MG/decretos/2011/dec-45536-2011":["Art. 55"]}}
 {"norma":"MG/decretos/2011/dec-45671-2011","altera":{"MG/decretos/2008/dec-44906-2008":[]}}
 {"norma":"MG/decretos/2011/dec-45672-2011","altera":{"MG/decretos/2002/dec-43080-2002":[]}}
@@ -7402,6 +7404,7 @@
 {"norma":"MG/deliberacoes/2005/dlb-2354-2005","altera":{"MG/deliberacoes/2001/dlb-2113-2001":[]}}
 {"norma":"MG/deliberacoes/2005/dlb-2356-2005","altera":{"MG/deliberacoes/2001/dlb-2113-2001":[]}}
 {"norma":"MG/deliberacoes/2005/dlb-2357-2005","altera":{"MG/deliberacoes/1991/dlb-590-1991":["Art. 3","Art. 18"]}}
+{"norma":"MG/deliberacoes/2005/dlb-2359-2005","altera":{"MG/deliberacoes/2000/dlb-1892-2000":["Art. 3"]}}
 {"norma":"MG/deliberacoes/2005/dlb-2362-2005","altera":{"MG/deliberacoes/1986/dlb-307-1986":[]}}
 {"norma":"MG/deliberacoes/2005/dlb-2364-2005","acrescenta":{"MG/deliberacoes/2004/dlb-2348-2004":["Art. 37, § 3"]}}
 {"norma":"MG/deliberacoes/2005/dlb-2365-2005","acrescenta":{"MG/deliberacoes/1998/dlb-1541-1998":["Art. 8, § 2"]}}
@@ -7645,6 +7648,7 @@
 {"norma":"MG/emendas-constitucionais/2002/emc-55-2002","altera":{"MG/constituicao/1989/con-1989-1989":[]}}
 {"norma":"MG/emendas-constitucionais/2003/emc-56-2003","altera":{"MG/constituicao/1989/con-1989-1989":["Art. 62, Inciso XV","Art. 90, Inciso XXVI","Art. 118, § 5","Art. 128"]}}
 {"norma":"MG/emendas-constitucionais/2003/emc-57-2003","altera":{"MG/constituicao/1989/con-1989-1989":["Art. 14, § 11","Art. 31","Art. 285","Art. 32, § 1"]},"revoga":{"MG/constituicao/1989/con-1989-1989":["Art. 32, § 1"]}}
+{"norma":"MG/emendas-constitucionais/2003/emc-58-2003","altera":{"MG/constituicao/1989/con-1989-1989":["Art. 106, Inciso I"]}}
 {"norma":"MG/emendas-constitucionais/2003/emc-59-2003","altera":{"MG/constituicao/1989/con-1989-1989":[]}}
 {"norma":"MG/emendas-constitucionais/2003/emc-60-2003","altera":{"MG/constituicao/1989/con-1989-1989":["Art. 63"]},"acrescenta":{"MG/constituicao/1989/con-1989-1989":["Art. 63, Parágrafo Único"]}}
 {"norma":"MG/emendas-constitucionais/2003/emc-61-2003","altera":{"MG/constituicao/1989/con-1989-1989":["Art. 73"]}}
@@ -7662,6 +7666,7 @@
 {"norma":"MG/emendas-constitucionais/2005/emc-73-2005","altera":{"MG/constituicao/1989/con-1989-1989":["Art. 155, § 1"]}}
 {"norma":"MG/emendas-constitucionais/2006/emc-74-2006","altera":{"MG/constituicao/1989/con-1989-1989":["Art. 53"]}}
 {"norma":"MG/emendas-constitucionais/2006/emc-75-2006","altera":{"MG/constituicao/1989/con-1989-1989":["Art. 14","Art. 129"]},"revoga":{"MG/constituicao/1989/con-1989-1989":["Art. 14, § 6"]}}
+{"norma":"MG/emendas-constitucionais/2006/emc-76-2006","altera":{"MG/constituicao/1989/con-1989-1989":["Art. 106, Inciso I"]}}
 {"norma":"MG/emendas-constitucionais/2007/emc-77-2007","altera":{"MG/constituicao/1989/con-1989-1989":["Art. 36, § 1","Art. 38, Parágrafo Único"]}}
 {"norma":"MG/emendas-constitucionais/2007/emc-78-2007","altera":{"MG/constituicao/1989/con-1989-1989":["Art. 76, § 6","Art. 77, § 2","Art. 76","Art. 77, § 1","Art. 79, § 1"]}}
 {"norma":"MG/emendas-constitucionais/2008/emc-79-2008","altera":{"MG/constituicao/1989/con-1989-1989":["Art. 24, § 1"]}}
@@ -7708,6 +7713,7 @@
 {"norma":"MG/emendas-constitucionais/2025/emc-120-2025","altera":{"MG/constituicao/1989/con-1989-1989":[]}}
 {"norma":"MG/emendas-constitucionais/2025/emc-121-2025","altera":{"MG/constituicao/1989/con-1989-1989":["Art. 189"]}}
 {"norma":"MG/emendas-constitucionais/2026/emc-122-2026","altera":{"MG/constituicao/1989/con-1989-1989":["Art. 160, § 4"]}}
+{"norma":"MG/leis-complementares/1975/lcp-6-1975","altera":{"MG/leis-complementares/1972/lcp-3-1972":["Art. 99, Inciso I"]}}
 {"norma":"MG/leis-complementares/1975/lcp-7-1975","altera":{"MG/leis-complementares/1972/lcp-3-1972":["Art. 2"]}}
 {"norma":"MG/leis-complementares/1976/lcp-10-1976","altera":{"MG/leis-complementares/1972/lcp-3-1972":["Art. 219"]}}
 {"norma":"MG/leis-complementares/1976/lcp-8-1976","altera":{"MG/leis-complementares/1972/lcp-3-1972":["Art. 38"]}}
@@ -7934,10 +7940,10 @@
 {"norma":"MG/leis-delegadas/2007/ldl-135-2007","altera":{"MG/leis-ordinarias/2005/lei-15462-2005":["Art. 2, Inciso I","Art. 3","Anexo I","Anexo II","Anexo III"]}}
 {"norma":"MG/leis-delegadas/2007/ldl-136-2007","altera":{"MG/leis-delegadas/2003/ldl-99-2003":["Art. 1","Art. 2, Caput","Art. 3"]}}
 {"norma":"MG/leis-delegadas/2007/ldl-137-2007","altera":{"MG/leis-delegadas/2003/ldl-80-2003":["Art. 1","Art. 3"]},"revoga":{"MG/leis-delegadas/2003/ldl-80-2003":["Art. 9","Art. 10","Art. 11"]}}
-{"norma":"MG/leis-delegadas/2007/ldl-138-2007","altera":{"MG/leis-delegadas/2003/ldl-68-2003":[]}}
+{"norma":"MG/leis-delegadas/2007/ldl-138-2007","altera":{"MG/leis-delegadas/2003/ldl-68-2003":["Art. 1","Art. 2, Caput","Art. 3"]}}
 {"norma":"MG/leis-delegadas/2007/ldl-139-2007","altera":{"MG/leis-delegadas/2003/ldl-70-2003":[]},"revoga":{"MG/leis-delegadas/2003/ldl-70-2003":["Art. 10","Art. 11","Art. 12"]}}
 {"norma":"MG/leis-delegadas/2007/ldl-140-2007","altera":{"MG/leis-delegadas/2003/ldl-82-2003":["Art. 1","Art. 2","Art. 3"]}}
-{"norma":"MG/leis-delegadas/2007/ldl-141-2007","altera":{"MG/leis-delegadas/2003/ldl-84-2003":[]},"revoga":{"MG/leis-delegadas/2003/ldl-84-2003":["Art. 9","Art. 10","Art. 11"]}}
+{"norma":"MG/leis-delegadas/2007/ldl-141-2007","altera":{"MG/leis-delegadas/2003/ldl-84-2003":["Art. 1","Art. 2, Caput","Art. 3"]},"revoga":{"MG/leis-delegadas/2003/ldl-84-2003":["Art. 9","Art. 10","Art. 11"]}}
 {"norma":"MG/leis-delegadas/2007/ldl-142-2007","altera":{"MG/leis-delegadas/2003/ldl-90-2003":["Art. 1","Art. 2, Caput","Art. 3"]}}
 {"norma":"MG/leis-delegadas/2007/ldl-143-2007","altera":{"MG/leis-delegadas/2003/ldl-91-2003":["Art. 1","Art. 2, Caput","Art. 3"]}}
 {"norma":"MG/leis-delegadas/2007/ldl-144-2007","altera":{"MG/leis-delegadas/2003/ldl-98-2003":[]}}
@@ -7946,7 +7952,7 @@
 {"norma":"MG/leis-delegadas/2007/ldl-147-2007","altera":{"MG/leis-delegadas/2003/ldl-71-2003":["Art. 1","Art. 3"]}}
 {"norma":"MG/leis-delegadas/2007/ldl-148-2007","altera":{"MG/leis-delegadas/2003/ldl-89-2003":["Art. 4"]}}
 {"norma":"MG/leis-delegadas/2007/ldl-149-2007","altera":{"MG/leis-delegadas/2003/ldl-81-2003":["Art. 1","Art. 3"]},"revoga":{"MG/leis-delegadas/2003/ldl-81-2003":["Art. 12"]}}
-{"norma":"MG/leis-delegadas/2007/ldl-150-2007","altera":{"MG/leis-delegadas/2003/ldl-87-2003":[]}}
+{"norma":"MG/leis-delegadas/2007/ldl-150-2007","altera":{"MG/leis-delegadas/2003/ldl-87-2003":["Art. 1","Art. 2, Caput","Art. 3"]}}
 {"norma":"MG/leis-delegadas/2007/ldl-151-2007","altera":{"MG/leis-delegadas/2003/ldl-72-2003":["Art. 1, Caput","Art. 2","Art. 3"]},"revoga":{"MG/leis-delegadas/2003/ldl-72-2003":["Art. 9","Art. 10","Art. 11"]}}
 {"norma":"MG/leis-delegadas/2007/ldl-152-2007","altera":{"MG/leis-delegadas/2003/ldl-67-2003":["Art. 1","Art. 2","Art. 3"]},"revoga":{"MG/leis-delegadas/2003/ldl-67-2003":["Art. 9","Art. 10","Art. 11"]}}
 {"norma":"MG/leis-delegadas/2007/ldl-153-2007","altera":{"MG/leis-delegadas/2003/ldl-74-2003":["Art. 1","Art. 2","Art. 3"]},"revoga":{"MG/leis-delegadas/2003/ldl-74-2003":["Art. 9","Art. 10","Art. 11"]}}
@@ -7963,7 +7969,7 @@
 {"norma":"MG/leis-delegadas/2007/ldl-164-2007","altera":{"MG/leis-delegadas/2003/ldl-100-2003":[],"MG/leis-ordinarias/1994/lei-11403-1994":["Art. 3","Art. 6","Art. 7","Art. 12","Art. 16","Art. 17","Art. 18","Art. 21","Art. 22","Art. 24","Art. 25"]},"acrescenta":{"MG/leis-ordinarias/1994/lei-11403-1994":["Art. 11, § 4"]}}
 {"norma":"MG/leis-delegadas/2007/ldl-165-2007","altera":{"MG/leis-delegadas/2003/ldl-104-2003":[],"MG/leis-ordinarias/1994/lei-11660-1994":["Art. 8"]},"revoga":{"MG/leis-delegadas/2003/ldl-104-2003":["Art. 12","Art. 13","Art. 14"],"MG/leis-ordinarias/1994/lei-11660-1994":["Art. 3","Art. 4","Art. 5","Art. 6","Art. 12"]}}
 {"norma":"MG/leis-delegadas/2007/ldl-166-2007","revoga":{"MG/leis-ordinarias/1993/lei-11231-1993":[""]}}
-{"norma":"MG/leis-delegadas/2007/ldl-167-2007","altera":{"MG/leis-delegadas/2003/ldl-78-2003":[]},"revoga":{"MG/leis-delegadas/2003/ldl-78-2003":["Art. 8","Art. 9","Art. 10","Art. 11","Art. 12"]}}
+{"norma":"MG/leis-delegadas/2007/ldl-167-2007","altera":{"MG/leis-delegadas/2003/ldl-78-2003":["Art. 1, Caput","Art. 3"]},"revoga":{"MG/leis-delegadas/2003/ldl-78-2003":["Art. 8","Art. 9","Art. 10","Art. 11","Art. 12"]}}
 {"norma":"MG/leis-delegadas/2007/ldl-168-2007","altera":{"MG/leis-delegadas/2003/ldl-107-2003":["Art. 1","Art. 3"]},"revoga":{"MG/leis-delegadas/2003/ldl-107-2003":["Art. 8","Art. 9","Art. 10"]}}
 {"norma":"MG/leis-delegadas/2007/ldl-169-2007","altera":{"MG/leis-ordinarias/1991/lei-10473-1991":["Art. 2"]}}
 {"norma":"MG/leis-delegadas/2007/ldl-171-2007","altera":{"MG/leis-ordinarias/1996/lei-12237-1996":["Art. 1"]}}
@@ -7993,6 +7999,7 @@
 {"norma":"MG/leis-ordinarias/1950/lei-558-1950","revoga":{"MG/leis-ordinarias/1948/lei-341-1948":["Art. 2"]}}
 {"norma":"MG/leis-ordinarias/1950/lei-597-1950","altera":{"MG/leis-ordinarias/1949/lei-497-1949":["Art. 6","Art. 7"]}}
 {"norma":"MG/leis-ordinarias/1950/lei-606-1950","revoga":{"MG/leis-ordinarias/1947/lei-6-1947":["Art. 6"]}}
+{"norma":"MG/leis-ordinarias/1950/lei-643-1950","altera":{"MG/leis-ordinarias/1949/lei-552-1949":["Art. 6"]}}
 {"norma":"MG/leis-ordinarias/1950/lei-650-1950","revoga":{"MG/leis-ordinarias/1949/lei-542-1949":["Art. 2"]}}
 {"norma":"MG/leis-ordinarias/1950/lei-658-1950","altera":{"MG/leis-ordinarias/1948/lei-272-1948":["Art. 5"]}}
 {"norma":"MG/leis-ordinarias/1950/lei-660-1950","altera":{"MG/leis-ordinarias/1950/lei-578-1950":[]}}
@@ -8152,7 +8159,7 @@
 {"norma":"MG/leis-ordinarias/1967/lei-4575-1967","altera":{"MG/leis-ordinarias/1965/lei-3540-1965":["Art. 2, § 1","Art. 3","Art. 4"]}}
 {"norma":"MG/leis-ordinarias/1967/lei-4608-1967","revoga":{"MG/leis-ordinarias/1967/lei-4531-1967":[""]}}
 {"norma":"MG/leis-ordinarias/1967/lei-4609-1967","altera":{"MG/leis-ordinarias/1965/lei-3877-1965":["Art. 2, Parágrafo Único","Art. 3"]},"revoga":{"MG/leis-ordinarias/1965/lei-3877-1965":["Art. 5"]}}
-{"norma":"MG/leis-ordinarias/1967/lei-4633-1967","altera":{"MG/leis-ordinarias/1965/lei-3345-1965":[]}}
+{"norma":"MG/leis-ordinarias/1967/lei-4633-1967","altera":{"MG/leis-ordinarias/1950/lei-616-1950":["Art. 62"],"MG/leis-ordinarias/1965/lei-3345-1965":[]}}
 {"norma":"MG/leis-ordinarias/1967/lei-4647-1967","altera":{"MG/leis-ordinarias/1965/lei-3903-1965":["Art. 1","Art. 2","Art. 4","Art. 7"]}}
 {"norma":"MG/leis-ordinarias/1967/lei-4655-1967","altera":{"MG/leis-ordinarias/1963/lei-2825-1963":["Art. 12","Art. 13"]}}
 {"norma":"MG/leis-ordinarias/1967/lei-4675-1967","altera":{"MG/leis-ordinarias/1963/lei-3043-1963":["Art. 4","Art. 7, § 2"]},"revoga":{"MG/leis-ordinarias/1966/lei-4124-1966":[""]}}
@@ -8286,6 +8293,7 @@
 {"norma":"MG/leis-ordinarias/1976/lei-6776-1976","altera":{"MG/leis-ordinarias/1973/lei-6265-1973":["Art. 4, Inciso IV"]},"revoga":{"MG/leis-ordinarias/1969/lei-5228-1969":["Art. 1, Parágrafo Único"]}}
 {"norma":"MG/leis-ordinarias/1976/lei-6796-1976","altera":{"MG/leis-ordinarias/1972/lei-5999-1972":["Art. 3"]}}
 {"norma":"MG/leis-ordinarias/1976/lei-6806-1976","altera":{"MG/leis-ordinarias/1957/lei-1654-1957":["Art. 1","Art. 2"]}}
+{"norma":"MG/leis-ordinarias/1976/lei-6822-1976","altera":{"MG/leis-ordinarias/1958/lei-1826-1958":["Art. 1"]}}
 {"norma":"MG/leis-ordinarias/1976/lei-6826-1976","altera":{"MG/leis-ordinarias/1957/lei-1643-1957":["Art. 4, § 1","Art. 8"]},"revoga":{"MG/leis-ordinarias/1957/lei-1643-1957":["Art. 7"]}}
 {"norma":"MG/leis-ordinarias/1976/lei-6869-1976","altera":{"MG/leis-ordinarias/1965/lei-3903-1965":[]}}
 {"norma":"MG/leis-ordinarias/1976/lei-6871-1976","altera":{"MG/leis-ordinarias/1952/lei-869-1952":["Art. 13, Inciso VIII"]},"revoga":{"MG/leis-ordinarias/1952/lei-869-1952":["Art. 13, Parágrafo Único"]}}
@@ -8557,7 +8565,7 @@
 {"norma":"MG/leis-ordinarias/1994/lei-11475-1994","altera":{"MG/leis-ordinarias/1992/lei-10623-1992":["Anexo IX"]}}
 {"norma":"MG/leis-ordinarias/1994/lei-11484-1994","altera":{"MG/leis-ordinarias/1994/lei-11406-1994":["Art. 107"]}}
 {"norma":"MG/leis-ordinarias/1994/lei-11508-1994","altera":{"MG/leis-ordinarias/1975/lei-6763-1975":["Art. 4","Art. 92","Art. 94","Art. 96"]}}
-{"norma":"MG/leis-ordinarias/1994/lei-11511-1994","altera":{"MG/leis-ordinarias/1994/lei-11406-1994":["Art. 105","Art. 91"],"MG/leis-ordinarias/1993/lei-11258-1993":["Art. 7, Parágrafo Único"],"MG/leis-ordinarias/1994/lei-11456-1994":["Art. 12"]}}
+{"norma":"MG/leis-ordinarias/1994/lei-11511-1994","altera":{"MG/leis-ordinarias/1994/lei-11406-1994":["Art. 105","Art. 91"],"MG/leis-ordinarias/1993/lei-11258-1993":["Art. 7, Parágrafo Único"],"MG/leis-ordinarias/1994/lei-11456-1994":["Art. 12"],"MG/leis-ordinarias/1993/lei-11179-1993":["Art. 37, Caput"]}}
 {"norma":"MG/leis-ordinarias/1994/lei-11540-1994","altera":{"MG/leis-ordinarias/1992/lei-10759-1992":["Art. 1, Inciso II"]}}
 {"norma":"MG/leis-ordinarias/1994/lei-11544-1994","regulamenta":{"MG/constituicao/1989/con-1989-1989":["Art. 222, § 3"]}}
 {"norma":"MG/leis-ordinarias/1994/lei-11547-1994","revoga":{"MG/leis-ordinarias/1990/lei-10127-1990":[""]}}
@@ -8591,6 +8599,7 @@
 {"norma":"MG/leis-ordinarias/1995/lei-11825-1995","altera":{"MG/leis-ordinarias/1987/lei-9444-1987":["Art. 11, § 2"]}}
 {"norma":"MG/leis-ordinarias/1995/lei-11867-1995","revoga":{"MG/leis-ordinarias/1961/lei-2538-1961":[""]}}
 {"norma":"MG/leis-ordinarias/1995/lei-11869-1995","altera":{"MG/leis-ordinarias/1975/lei-6763-1975":["Art. 12"]}}
+{"norma":"MG/leis-ordinarias/1995/lei-11903-1995","altera":{"MG/leis-ordinarias/1992/lei-10850-1992":["Art. 7, Inciso I","Art. 8","Art. 9"]}}
 {"norma":"MG/leis-ordinarias/1995/lei-11932-1995","revoga":{"MG/leis-ordinarias/1991/lei-10536-1991":[""]}}
 {"norma":"MG/leis-ordinarias/1995/lei-11960-1995","altera":{"MG/leis-ordinarias/1995/lei-11803-1995":[]}}
 {"norma":"MG/leis-ordinarias/1995/lei-11968-1995","revoga":{"MG/leis-ordinarias/1984/lei-8655-1984":["Art. 4"]}}
@@ -8731,7 +8740,7 @@
 {"norma":"MG/leis-ordinarias/1999/lei-13314-1999","altera":{"MG/leis-ordinarias/1997/lei-12727-1997":["Art. 37"]}}
 {"norma":"MG/leis-ordinarias/1999/lei-13317-1999","revoga":{"MG/leis-ordinarias/1966/lei-4098-1966":[""]}}
 {"norma":"MG/leis-ordinarias/1999/lei-13330-1999","revoga":{"MG/leis-ordinarias/1999/lei-13244-1999":[""]}}
-{"norma":"MG/leis-ordinarias/1999/lei-13341-1999","altera":{"MG/decretos/1995/dec-37711-1995":[],"MG/leis-ordinarias/1996/lei-12398-1996":["Art. 6","Art. 8"],"MG/leis-ordinarias/1994/lei-11660-1994":["Art. 4"],"MG/leis-ordinarias/1998/lei-13049-1998":[]}}
+{"norma":"MG/leis-ordinarias/1999/lei-13341-1999","altera":{"MG/decretos/1995/dec-37711-1995":[],"MG/leis-ordinarias/1996/lei-12396-1996":["Art. 3","Art. 8"],"MG/leis-ordinarias/1996/lei-12398-1996":["Art. 6","Art. 8"],"MG/leis-ordinarias/1994/lei-11660-1994":["Art. 4"],"MG/leis-ordinarias/1998/lei-13049-1998":[]}}
 {"norma":"MG/leis-ordinarias/1999/lei-13342-1999","altera":{"MG/leis-ordinarias/1998/lei-12992-1998":["Art. 1","Art. 2"]}}
 {"norma":"MG/leis-ordinarias/1999/lei-13357-1999","altera":{"MG/leis-ordinarias/1979/lei-7658-1979":["Art. 2"]}}
 {"norma":"MG/leis-ordinarias/1999/lei-13367-1999","revoga":{"MG/leis-ordinarias/1997/lei-12705-1997":[""]}}
@@ -8798,7 +8807,7 @@
 {"norma":"MG/leis-ordinarias/2001/lei-13957-2001","altera":{"MG/leis-ordinarias/2000/lei-13735-2000":["Art. 1","Art. 2"]}}
 {"norma":"MG/leis-ordinarias/2001/lei-13962-2001","altera":{"MG/leis-ordinarias/1990/lei-10366-1990":["Art. 2","Art. 5","Art. 7"]}}
 {"norma":"MG/leis-ordinarias/2001/lei-13966-2001","altera":{"MG/leis-ordinarias/1998/lei-13083-1998":[]}}
-{"norma":"MG/leis-ordinarias/2001/lei-13967-2001","altera":{"MG/leis-ordinarias/1995/lei-11868-1995":["Art. 2, Inciso III"]}}
+{"norma":"MG/leis-ordinarias/2001/lei-13967-2001","altera":{"MG/leis-ordinarias/1995/lei-11868-1995":["Art. 2, Inciso III"]},"acrescenta":{"MG/leis-ordinarias/1995/lei-11868-1995":["Art. 2, Inciso III"]}}
 {"norma":"MG/leis-ordinarias/2001/lei-13968-2001","regulamenta":{"MG/constituicao/1989/con-1989-1989":["Art. 297"]}}
 {"norma":"MG/leis-ordinarias/2001/lei-14000-2001","altera":{"MG/leis-ordinarias/1975/lei-6763-1975":["Art. 12"]},"acrescenta":{"MG/leis-ordinarias/1975/lei-6763-1975":["Art. 12, § 18"]}}
 {"norma":"MG/leis-ordinarias/2001/lei-14001-2001","altera":{"MG/leis-ordinarias/1998/lei-12989-1998":["Art. 4"]}}
@@ -8904,7 +8913,7 @@
 {"norma":"MG/leis-ordinarias/2004/lei-15219-2004","altera":{"MG/leis-ordinarias/1975/lei-6763-1975":["Art. 24","Art. 91, § 3","Art. 96"]}}
 {"norma":"MG/leis-ordinarias/2004/lei-15261-2004","altera":{"MG/leis-ordinarias/2002/lei-14181-2002":["Art. 14"]}}
 {"norma":"MG/leis-ordinarias/2004/lei-15269-2004","revoga":{"MG/leis-ordinarias/2004/lei-15019-2004":["Art. 14"]}}
-{"norma":"MG/leis-ordinarias/2004/lei-15274-2004","altera":{"MG/leis-delegadas/2003/ldl-92-2003":["Art. 10"],"MG/leis-delegadas/2003/ldl-108-2003":["Art. 10"]}}
+{"norma":"MG/leis-ordinarias/2004/lei-15274-2004","altera":{"MG/leis-delegadas/2003/ldl-63-2003":["Art. 3, Inciso VIII"],"MG/leis-delegadas/2003/ldl-92-2003":["Art. 10"],"MG/leis-delegadas/2003/ldl-108-2003":["Art. 10"],"MG/leis-ordinarias/1993/lei-11050-1993":["Art. 5, Inciso II"]}}
 {"norma":"MG/leis-ordinarias/2004/lei-15275-2004","altera":{"MG/leis-ordinarias/2003/lei-14694-2003":["Art. 9","Art. 33, § 1"]}}
 {"norma":"MG/leis-ordinarias/2004/lei-15288-2004","altera":{"MG/leis-ordinarias/1999/lei-13317-1999":["Art. 101","Art. 101, § 1"]}}
 {"norma":"MG/leis-ordinarias/2004/lei-15289-2004","altera":{"MG/leis-ordinarias/1994/lei-11402-1994":["Art. 1","Art. 2","Art. 3","Art. 5","Art. 6","Art. 7"]}}
@@ -8925,7 +8934,7 @@
 {"norma":"MG/leis-ordinarias/2005/lei-15429-2005","altera":{"MG/leis-ordinarias/1964/lei-3227-1964":["Art. 8"]}}
 {"norma":"MG/leis-ordinarias/2005/lei-15430-2005","altera":{"MG/leis-ordinarias/1998/lei-12972-1998":["Art. 1"]}}
 {"norma":"MG/leis-ordinarias/2005/lei-15440-2005","altera":{"MG/leis-ordinarias/1998/lei-12903-1998":["Art. 3"]}}
-{"norma":"MG/leis-ordinarias/2005/lei-15441-2005","regulamenta":{"MG/constituicao/1989/con-1989-1989":["Art. 214"]}}
+{"norma":"MG/leis-ordinarias/2005/lei-15441-2005","revoga":{"MG/leis-ordinarias/1992/lei-10889-1992":[""]},"regulamenta":{"MG/constituicao/1989/con-1989-1989":["Art. 214"]}}
 {"norma":"MG/leis-ordinarias/2005/lei-15443-2005","altera":{"MG/leis-ordinarias/2001/lei-14126-2001":["Art. 1"]}}
 {"norma":"MG/leis-ordinarias/2005/lei-15452-2005","revoga":{"MG/leis-ordinarias/1985/lei-9098-1985":[""]}}
 {"norma":"MG/leis-ordinarias/2005/lei-15458-2005","altera":{"MG/leis-ordinarias/2000/lei-13448-2000":["Art. 1","Art. 3","Art. 5","Art. 6","Art. 3, Caput"]}}
@@ -8958,6 +8967,7 @@
 {"norma":"MG/leis-ordinarias/2005/lei-15806-2005","revoga":{"MG/leis-ordinarias/1999/lei-13204-1999":[""]}}
 {"norma":"MG/leis-ordinarias/2005/lei-15812-2005","revoga":{"MG/leis-ordinarias/1980/lei-7734-1980":[""]}}
 {"norma":"MG/leis-ordinarias/2005/lei-15890-2005","altera":{"MG/leis-ordinarias/2001/lei-14132-2001":["Art. 1"]}}
+{"norma":"MG/leis-ordinarias/2005/lei-15891-2005","altera":{"MG/leis-ordinarias/2000/lei-13687-2000":["Art. 4, Inciso I"]}}
 {"norma":"MG/leis-ordinarias/2005/lei-15892-2005","acrescenta":{"MG/leis-ordinarias/2002/lei-14540-2002":["Art. 2, Inciso I"]}}
 {"norma":"MG/leis-ordinarias/2005/lei-15909-2005","altera":{"MG/leis-ordinarias/1998/lei-12998-1998":["Art. 3"]}}
 {"norma":"MG/leis-ordinarias/2005/lei-15956-2005","altera":{"MG/leis-ordinarias/1975/lei-6763-1975":["Art. 55"],"MG/leis-ordinarias/2001/lei-14066-2001":["Art. 6, Inciso VI","Art. 10"],"MG/leis-ordinarias/1968/lei-4747-1968":["Art. 68"],"MG/leis-ordinarias/1994/lei-11403-1994":["Art. 30"],"MG/leis-ordinarias/1992/lei-10992-1992":["Art. 12"]},"acrescenta":{"MG/leis-ordinarias/1994/lei-11403-1994":["Art. 3, Inciso XIV"]},"revoga":{"MG/leis-ordinarias/1975/lei-6763-1975":["Art. 92, § 1"]}}
@@ -9549,7 +9559,7 @@
 {"norma":"MG/leis-ordinarias/2019/lei-23475-2019","altera":{"MG/leis-ordinarias/2013/lei-20618-2013":["Art. 3","Art. 4, § 1"]}}
 {"norma":"MG/leis-ordinarias/2019/lei-23478-2019","altera":{"MG/leis-ordinarias/1995/lei-12025-1995":["Art. 2"],"MG/leis-ordinarias/2000/lei-13467-2000":["Art. 2, Inciso I"],"MG/leis-ordinarias/2013/lei-20865-2013":["Art. 2"],"MG/leis-ordinarias/2002/lei-14336-2002":["Art. 1, § 1","Art. 3, § 1"]},"revoga":{"MG/leis-ordinarias/1994/lei-11617-1994":["Art. 2","Art. 8"],"MG/leis-ordinarias/2007/lei-16645-2007":["Art. 15"],"MG/leis-ordinarias/2013/lei-20842-2013":["Art. 1, Parágrafo Único","Art. 2, § 1"],"MG/leis-ordinarias/2013/lei-20865-2013":["Art. 6"],"MG/leis-ordinarias/2013/lei-20964-2013":["Art. 1, § 1"]}}
 {"norma":"MG/leis-ordinarias/2019/lei-23479-2019","altera":{"MG/leis-ordinarias/2004/lei-15424-2004":["Art. 21-A","Art. 21-B","Art. 30"]}}
-{"norma":"MG/leis-ordinarias/2019/lei-23511-2019","altera":{"MG/leis-ordinarias/2016/lei-22415-2016":[],"MG/leis-ordinarias/2002/lei-14310-2002":["Art. 94"]}}
+{"norma":"MG/leis-ordinarias/2019/lei-23511-2019","altera":{"MG/leis-ordinarias/2016/lei-22415-2016":["Art. 1","Art. 4, Caput"],"MG/leis-ordinarias/2002/lei-14310-2002":["Art. 94"]}}
 {"norma":"MG/leis-ordinarias/2019/lei-23515-2019","revoga":{"MG/leis-ordinarias/2002/lei-14349-2002":[""]}}
 {"norma":"MG/leis-ordinarias/2019/lei-23521-2019","altera":{"MG/leis-ordinarias/1975/lei-6763-1975":["Art. 181","Art. 187"],"MG/leis-ordinarias/2011/lei-19990-2011":["Art. 8"],"MG/leis-ordinarias/2019/lei-23422-2019":[]}}
 {"norma":"MG/leis-ordinarias/2020/lei-23525-2020","altera":{"MG/leis-ordinarias/2016/lei-22433-2016":[]},"acrescenta":{"MG/leis-ordinarias/2016/lei-22433-2016":["Art. 1-A"]}}
@@ -9587,6 +9597,7 @@
 {"norma":"MG/leis-ordinarias/2020/lei-23662-2020","acrescenta":{"MG/leis-ordinarias/2020/lei-23631-2020":["Art. 12, Inciso I"]}}
 {"norma":"MG/leis-ordinarias/2020/lei-23663-2020","altera":{"MG/leis-ordinarias/2020/lei-23631-2020":[]}}
 {"norma":"MG/leis-ordinarias/2020/lei-23664-2020","acrescenta":{"MG/leis-ordinarias/2020/lei-23631-2020":["Art. 3, Caput"]}}
+{"norma":"MG/leis-ordinarias/2020/lei-23665-2020","altera":{"MG/leis-ordinarias/2020/lei-23631-2020":["Art. 12, Inciso I"]}}
 {"norma":"MG/leis-ordinarias/2020/lei-23666-2020","altera":{"MG/leis-ordinarias/2020/lei-23631-2020":[]},"acrescenta":{"MG/leis-ordinarias/2020/lei-23631-2020":["Art. 19-A"]}}
 {"norma":"MG/leis-ordinarias/2020/lei-23667-2020","altera":{"MG/leis-ordinarias/2006/lei-16279-2006":["Art. 2"]},"acrescenta":{"MG/leis-ordinarias/2006/lei-16279-2006":["Art. 2, Caput"]}}
 {"norma":"MG/leis-ordinarias/2020/lei-23668-2020","altera":{"MG/leis-ordinarias/2020/lei-23631-2020":["Art. 14"]}}
